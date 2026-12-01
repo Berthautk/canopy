@@ -5,13 +5,8 @@
    "id": "fondations",
    "nom": "Fondations",
    "sous_titre": "Nouveau converti, affermissement et Bible",
-   "description": "Tu viens de donner ta vie à Jésus ? Commence par ENS1 et avance dans l'ordre. Rien n'est verrouillé : tu peux ouvrir n'importe quel enseignement.",
-   "parcours": [
-    "decouvrir-jesus",
-    "nouveau-converti",
-    "formation",
-    "disciple"
-   ],
+   "description": "Tu viens de donner ta vie à Jésus ? Commence par ENS1 et avance dans l'ordre. Tout y est : tes 30 premiers jours, les bases de l'Évangile, la vie quotidienne, la Bible. Rien n'est verrouillé.",
+   "parcours": [],
    "enseignements": [
     "enseignement-religieux-ou-chretien",
     "enseignement-sens-de-la-croix",
@@ -130,16 +125,108 @@
      "description": "Ce qui vient de se passer dans ta vie, et pourquoi tenir bon. Commence ici.",
      "items": [
       {
+       "id": "nc-1",
+       "type": "nc",
+       "n": 1,
+       "titre": "Tu as fait le bon choix"
+      },
+      {
+       "id": "nc-2",
+       "type": "nc",
+       "n": 2,
+       "titre": "Dieu t'aime sans condition"
+      },
+      {
        "id": "affermissement-1-le-salut",
        "titre": "Tu es sauvé : ce que Dieu vient de faire pour toi"
+      },
+      {
+       "id": "nc-5",
+       "type": "nc",
+       "n": 5,
+       "titre": "Une nouvelle naissance"
       },
       {
        "id": "affermissement-2-assurance-du-salut",
        "titre": "Être sûr de ton salut : ne doute plus"
       },
       {
-       "id": "jesus-01-auteur-de-la-vie",
-       "titre": "Qui est Jésus, celui que tu as choisi ?"
+       "id": "nc-8",
+       "type": "nc",
+       "n": 8,
+       "titre": "Les faits avant les sentiments"
+      },
+      {
+       "id": "nc-6",
+       "type": "nc",
+       "n": 6,
+       "titre": "En Christ, une nouvelle identité"
+      }
+     ]
+    },
+    {
+     "titre": "Tu comprends l'Évangile",
+     "description": "Qui est Dieu, le péché, Jésus, la croix, la repentance : les bases, pas à pas.",
+     "items": [
+      {
+       "id": "dj-1",
+       "type": "dj",
+       "n": 1,
+       "titre": "Qui est Dieu ?"
+      },
+      {
+       "id": "dj-2",
+       "type": "dj",
+       "n": 2,
+       "titre": "D'où vient le mal dans le monde ?"
+      },
+      {
+       "id": "dj-3",
+       "type": "dj",
+       "n": 3,
+       "titre": "Notre vrai problème : le péché"
+      },
+      {
+       "id": "dj-4",
+       "type": "dj",
+       "n": 4,
+       "titre": "Qui est Jésus ?"
+      },
+      {
+       "id": "dj-5",
+       "type": "dj",
+       "n": 5,
+       "titre": "Pourquoi Jésus est mort"
+      },
+      {
+       "id": "dj-6",
+       "type": "dj",
+       "n": 6,
+       "titre": "Jésus est vivant"
+      },
+      {
+       "id": "dj-7",
+       "type": "dj",
+       "n": 7,
+       "titre": "Se repentir : changer de direction"
+      },
+      {
+       "id": "dj-8",
+       "type": "dj",
+       "n": 8,
+       "titre": "Donner sa vie à Jésus"
+      },
+      {
+       "id": "dj-9",
+       "type": "dj",
+       "n": 9,
+       "titre": "Être sûr de son salut"
+      },
+      {
+       "id": "dj-10",
+       "type": "dj",
+       "n": 10,
+       "titre": "Mes premiers pas avec Jésus"
       },
       {
        "id": "enseignement-religieux-ou-chretien",
@@ -152,36 +239,76 @@
       {
        "id": "enseignement-renoncer-oeuvres-mortes",
        "titre": "Laisser ton ancienne vie : ce que veut dire se convertir"
+      },
+      {
+       "id": "classique-spurgeon-repentance-qui-mene-a-la-vie",
+       "titre": "La repentance qui mène à la vie"
+      },
+      {
+       "id": "classique-spurgeon-regardez-a-moi",
+       "titre": "Tourne-toi vers Jésus et sois sauvé"
       }
      ]
     },
     {
      "titre": "Tu marches avec Dieu chaque jour",
-     "description": "Les habitudes qui te font tenir : Jésus pour Seigneur, l'Esprit, la Bible, la prière.",
+     "description": "Les habitudes qui te font tenir : la prière, la Bible, l'Esprit, Jésus pour Seigneur.",
      "items": [
       {
-       "id": "affermissement-4-jesus-seigneur",
-       "titre": "Jésus, Seigneur de toute ta vie"
-      },
-      {
-       "id": "affermissement-5-vivre-par-l-esprit",
-       "titre": "Vivre par le Saint-Esprit"
-      },
-      {
-       "id": "affermissement-6-dieu-me-parle",
-       "titre": "Écouter Dieu : lire la Bible"
+       "id": "nc-3",
+       "type": "nc",
+       "n": 3,
+       "titre": "Prier, c'est parler avec Dieu"
       },
       {
        "id": "affermissement-7-je-parle-a-dieu",
        "titre": "Parler à Dieu : la prière"
       },
       {
+       "id": "nc-4",
+       "type": "nc",
+       "n": 4,
+       "titre": "Lire la Bible chaque jour"
+      },
+      {
+       "id": "affermissement-6-dieu-me-parle",
+       "titre": "Écouter Dieu : lire la Bible"
+      },
+      {
        "id": "affermissement-8-rendez-vous-quotidien",
        "titre": "Ton rendez-vous quotidien avec Dieu"
       },
       {
-       "id": "affermissement-3-la-tentation",
-       "titre": "Vaincre la tentation"
+       "id": "nc-7",
+       "type": "nc",
+       "n": 7,
+       "titre": "Le Saint-Esprit habite en toi"
+      },
+      {
+       "id": "affermissement-5-vivre-par-l-esprit",
+       "titre": "Vivre par le Saint-Esprit"
+      },
+      {
+       "id": "affermissement-4-jesus-seigneur",
+       "titre": "Jésus, Seigneur de toute ta vie"
+      },
+      {
+       "id": "nc-18",
+       "type": "nc",
+       "n": 18,
+       "titre": "La prière persévérante"
+      },
+      {
+       "id": "nc-20",
+       "type": "nc",
+       "n": 20,
+       "titre": "La louange et la reconnaissance"
+      },
+      {
+       "id": "nc-19",
+       "type": "nc",
+       "n": 19,
+       "titre": "Le jeûne"
       },
       {
        "id": "affermissement-13-suivre-jesus",
@@ -190,12 +317,70 @@
      ]
     },
     {
-     "titre": "Tu prends ta place dans la famille de Dieu",
-     "description": "L'Église, le baptême, ton témoignage, ton foyer.",
+     "titre": "Tu apprends à vaincre",
+     "description": "Quand tu tombes, et les trois ennemis : le monde, la chair, le diable.",
      "items": [
+      {
+       "id": "nc-9",
+       "type": "nc",
+       "n": 9,
+       "titre": "Quand je tombe : la confession"
+      },
+      {
+       "id": "nc-13",
+       "type": "nc",
+       "n": 13,
+       "titre": "Le premier ennemi : le monde"
+      },
+      {
+       "id": "nc-14",
+       "type": "nc",
+       "n": 14,
+       "titre": "Le deuxième ennemi : la chair"
+      },
+      {
+       "id": "nc-15",
+       "type": "nc",
+       "n": 15,
+       "titre": "Le troisième ennemi : le diable"
+      },
+      {
+       "id": "nc-16",
+       "type": "nc",
+       "n": 16,
+       "titre": "Vaincre la tentation"
+      },
+      {
+       "id": "affermissement-3-la-tentation",
+       "titre": "Vaincre la tentation"
+      },
+      {
+       "id": "nc-17",
+       "type": "nc",
+       "n": 17,
+       "titre": "L'armure de Dieu"
+      }
+     ]
+    },
+    {
+     "titre": "Tu prends ta place dans la famille de Dieu",
+     "description": "L'Église, le baptême, la cène, ton témoignage, ton service, ton foyer.",
+     "items": [
+      {
+       "id": "nc-11",
+       "type": "nc",
+       "n": 11,
+       "titre": "L'Église, ta nouvelle famille"
+      },
       {
        "id": "affermissement-9-mon-eglise-locale",
        "titre": "Ton église locale : pourquoi t'y attacher"
+      },
+      {
+       "id": "nc-10",
+       "type": "nc",
+       "n": 10,
+       "titre": "Le baptême"
       },
       {
        "id": "affermissement-11-bapteme-et-cene",
@@ -206,12 +391,84 @@
        "titre": "Les baptêmes dans la Bible"
       },
       {
+       "id": "nc-12",
+       "type": "nc",
+       "n": 12,
+       "titre": "Le repas du Seigneur"
+      },
+      {
+       "id": "nc-24",
+       "type": "nc",
+       "n": 24,
+       "titre": "Témoigner de sa foi"
+      },
+      {
        "id": "affermissement-10-temoigner",
        "titre": "Parler de Jésus autour de toi"
       },
       {
+       "id": "nc-25",
+       "type": "nc",
+       "n": 25,
+       "titre": "Servir Dieu avec ses dons"
+      },
+      {
+       "id": "nc-28",
+       "type": "nc",
+       "n": 28,
+       "titre": "Aimer et honorer les autres"
+      },
+      {
        "id": "affermissement-12-foyer-chretien",
        "titre": "Bâtir un foyer chrétien"
+      }
+     ]
+    },
+    {
+     "titre": "Tu deviens mûr",
+     "description": "Pardonner, maîtriser ta colère, vivre pur, bien gérer ton argent, persévérer.",
+     "items": [
+      {
+       "id": "nc-21",
+       "type": "nc",
+       "n": 21,
+       "titre": "Pardonner"
+      },
+      {
+       "id": "nc-22",
+       "type": "nc",
+       "n": 22,
+       "titre": "Maîtriser sa colère"
+      },
+      {
+       "id": "nc-23",
+       "type": "nc",
+       "n": 23,
+       "titre": "La pureté"
+      },
+      {
+       "id": "nc-26",
+       "type": "nc",
+       "n": 26,
+       "titre": "Gérer son argent selon Dieu"
+      },
+      {
+       "id": "nc-27",
+       "type": "nc",
+       "n": 27,
+       "titre": "Apprendre le contentement"
+      },
+      {
+       "id": "nc-29",
+       "type": "nc",
+       "n": 29,
+       "titre": "Jésus va revenir"
+      },
+      {
+       "id": "nc-30",
+       "type": "nc",
+       "n": 30,
+       "titre": "Persévérer jusqu'au bout"
       },
       {
        "id": "enseignement-doctrines-elementaires",
@@ -221,8 +478,12 @@
     },
     {
      "titre": "Tu connais mieux ton Sauveur",
-     "description": "Qui est Jésus : l'Agneau, le Berger, le Vivant, l'Avocat, le Roi.",
+     "description": "Jésus : l'auteur de la vie, l'Agneau, le Berger, le Vivant, l'Avocat, le Roi.",
      "items": [
+      {
+       "id": "jesus-01-auteur-de-la-vie",
+       "titre": "Qui est Jésus, celui que tu as choisi ?"
+      },
       {
        "id": "jesus-02-agneau-de-dieu",
        "titre": "Jésus, l'Agneau de Dieu"
@@ -246,14 +507,6 @@
       {
        "id": "classique-spurgeon-le-sang",
        "titre": "La puissance du sang de Jésus"
-      },
-      {
-       "id": "classique-spurgeon-repentance-qui-mene-a-la-vie",
-       "titre": "La repentance qui mène à la vie"
-      },
-      {
-       "id": "classique-spurgeon-regardez-a-moi",
-       "titre": "Tourne-toi vers Jésus et sois sauvé"
       }
      ]
     },
@@ -495,9 +748,7 @@
    "nom": "Maturité 2",
    "sous_titre": "Le caractère de Christ et le combat",
    "description": "La sanctification commence : ce n'est pas la religion ni les œuvres, c'est Christ formé en nous. L'intégrité, la douceur, le combat spirituel et le service.",
-   "parcours": [
-    "orizon"
-   ],
+   "parcours": [],
    "enseignements": [
     "disciple-v3-01-membres",
     "disciple-v3-02-s-aimer",
@@ -665,6 +916,46 @@
     "enseignement-chretien-et-polygamie",
     "enseignement-attrister-l-esprit",
     "enseignement-corps-temple"
+   ],
+   "etapes": [
+    {
+     "titre": "Sainteté et consécration",
+     "description": "Pour le chrétien qui pense être exemplaire : les péchés que la conscience ne reproche plus, la désobéissance au Saint-Esprit, le corps temple de Dieu. Des enseignements qui sondent le cœur. Des questions concrètes : musique, mode, copinage, polygamie.",
+     "items": [
+      {
+       "id": "enseignement-peches-subtils"
+      },
+      {
+       "id": "enseignement-chretien-et-musique"
+      },
+      {
+       "id": "enseignement-chretien-et-mode"
+      },
+      {
+       "id": "enseignement-chretien-et-copinage"
+      },
+      {
+       "id": "enseignement-chretien-et-polygamie"
+      },
+      {
+       "id": "enseignement-attrister-l-esprit"
+      },
+      {
+       "id": "enseignement-corps-temple"
+      }
+     ]
+    },
+    {
+     "titre": "Se libérer : 90 jours guidés",
+     "description": "Un enseignement et une prière chaque jour pour vaincre la masturbation et la pornographie. Le parcours s'ouvre jour après jour.",
+     "items": [
+      {
+       "id": "orizon",
+       "type": "orizon",
+       "titre": "90 jours pour se libérer de la masturbation et de la pornographie"
+      }
+     ]
+    }
    ]
   },
   {

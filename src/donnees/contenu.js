@@ -53,8 +53,11 @@ for (const n of NIVEAUX) n.etapes ||= (n.groupes?.length ? n.groupes : [{ titre:
 export const suiteDuNiveau = (n) => {
   const existe = new Set(ENSEIGNEMENTS.map((e) => e.id)), titreDe = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e.titre]));
   let num = 0;
-  return n.etapes.flatMap((et, ei) => et.items.filter((x) => existe.has(x.id)).map((x) => ({ num: ++num, id: x.id, titre: x.titre || titreDe[x.id], etape: ei })));
+  // Un élément est un enseignement (par défaut), une leçon de « Découvrir Jésus » (dj), un jour de « Nouveau converti » (nc) ou le parcours des 90 jours (orizon).
+  return n.etapes.flatMap((et, ei) => et.items.filter((x) => x.type || existe.has(x.id)).map((x) => ({ num: ++num, id: x.id, type: x.type || 'ens', n: x.n, titre: x.titre || titreDe[x.id], etape: ei })));
 };
+export const lienDe = (x) => (x.type === 'nc' ? '#/grandir/nouveau-converti/' + x.n : x.type === 'dj' ? '#/grandir/decouvrir-jesus/' + x.n : x.type === 'orizon' ? '#/orizon' : '#/grandir/enseignement/' + x.id);
+export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: 'Découvrir Jésus · leçon', orizon: 'Parcours guidé de 90 jours' };
 export const ORIZON = fichiers['/content/orizon-index.json'];
 export const POUR_QUELQUUN = fichiers['/content/programmes-index.json'];
 const corpsProgrammes = import.meta.glob('/content/programmes/*.json', { import: 'default' });   // textes des programmes, chargés à l'ouverture

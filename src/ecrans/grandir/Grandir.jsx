@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
-import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau } from '../../donnees/contenu.js';
+import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
@@ -188,10 +188,13 @@ const PLUS_LUS = ['enseignement-origine-islam', 'affermissement-1-le-salut', 'en
 
 const ouvrirNiveau = (n) => { try { localStorage.setItem('yeshaya:niveau-grandir', n); } catch {} aller('grandir/enseignements'); };
 
+// Un élément de la suite est « fait » selon sa nature : enseignement lu, leçon ou jour terminé.
+const estFait = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
+
 // Une carte par niveau : on voit tout de suite où l'on en est (« 5 lus sur 42 »).
-function CarteNiveau({ n, i, lus }) {
-  const suite = suiteDuNiveau(n), faits = suite.filter((x) => lus.includes(x.id)).length;
-  const img = ENSEIGNEMENTS.find((e) => e.id === suite[0]?.id)?.image;
+function CarteNiveau({ n, i, lus, p }) {
+  const suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;
+  const img = ENSEIGNEMENTS.find((e) => e.id === suite.find((x) => x.type === 'ens')?.id)?.image;
   return (
     <a class={'carte niveau-carte niveau-carte--' + i} href={'#/grandir/niveau/' + n.id}>
       {img && <img src={img} alt="" loading="lazy" />}
@@ -209,13 +212,14 @@ function CarteNiveau({ n, i, lus }) {
 
 // Une ligne de la suite d'un niveau : ENS3 + le titre. On sait tout de suite lequel est lu.
 function LigneEns({ x, lu, suivant }) {
-  const e = ENSEIGNEMENTS.find((y) => y.id === x.id), piste = AUDIOS[x.id];
+  const e = x.type === 'ens' ? ENSEIGNEMENTS.find((y) => y.id === x.id) : null, piste = x.type === 'ens' ? AUDIOS[x.id] : null;
+  const detail = x.type === 'ens' ? `${piste ? 'À écouter' : 'À lire ou écouter'}${e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : ''}` : `${ORIGINE_ENS[x.type]}${x.n ? ' ' + x.n : ''}`;
   return (
-    <a class={'carte ligne ens-ligne' + (lu ? ' ens-ligne--lu' : '') + (suivant ? ' ens-ligne--suivant' : '')} href={'#/grandir/enseignement/' + x.id}>
+    <a class={'carte ligne ens-ligne' + (lu ? ' ens-ligne--lu' : '') + (suivant ? ' ens-ligne--suivant' : '')} href={lienDe(x)}>
       <span class="ens-ligne__num">{lu ? <Icone nom="verifie" taille={15} /> : null}<b>ENS{x.num}</b></span>
       <span class="ligne__corps">
         <span class="ligne__titre" style="display:block">{x.titre}</span>
-        <span class="ligne__desc">{piste ? 'À écouter' : 'À lire ou écouter'}{e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : ''}{suivant ? ' · à faire maintenant' : ''}</span>
+        <span class="ligne__desc">{detail}{suivant ? ' · à faire maintenant' : ''}</span>
       </span>
       <Icone nom="chevron" taille={20} />
     </a>
@@ -224,10 +228,10 @@ function LigneEns({ x, lu, suivant }) {
 
 // La page d'un niveau : son nom en grand, puis tous ses enseignements, numérotés dans l'ordre, du premier au dernier.
 export function NiveauEnseignements({ id }) {
-  const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures);
+  const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures), p = useSignal(parcours);
   if (!n) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Niveau introuvable.</p></div>;
-  const i = NIVEAUX.indexOf(n), suite = suiteDuNiveau(n), faits = suite.filter((x) => lus.includes(x.id)).length;
-  const prochain = suite.find((x) => !lus.includes(x.id)), suivantNiveau = NIVEAUX[i + 1];
+  const i = NIVEAUX.indexOf(n), suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;
+  const prochain = suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
   return (
     <div class="page niveau-page">
       <header class="niveau-page__tete">
@@ -237,7 +241,7 @@ export function NiveauEnseignements({ id }) {
         <p>{n.description}</p>
         <p class="ligne__desc"><b>{suite.length} enseignements</b> · {faits} lu{faits > 1 ? 's' : ''}</p>
         <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
-        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={'#/grandir/enseignement/' + prochain.id}>{faits ? 'Continuer' : 'Commencer'} : ENS{prochain.num} <Icone nom="chevron" taille={18} /></a>}
+        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}>{faits ? 'Continuer' : 'Commencer'} : ENS{prochain.num} <Icone nom="chevron" taille={18} /></a>}
       </header>
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;
@@ -245,7 +249,7 @@ export function NiveauEnseignements({ id }) {
           <section>
             {et.titre && <h2 class="titre-section">{et.titre}</h2>}
             {et.description && <p class="ligne__desc" style="margin:-6px 4px 8px">{et.description}</p>}
-            <div class="liste">{l.map((x) => <LigneEns x={x} lu={lus.includes(x.id)} suivant={prochain?.id === x.id} />)}</div>
+            <div class="liste">{l.map((x) => <LigneEns x={x} lu={estFait(x, lus, p)} suivant={prochain?.id === x.id} />)}</div>
           </section>
         );
       })}
@@ -260,7 +264,7 @@ export function NiveauEnseignements({ id }) {
 // Écran 6 : Grandir. On ne voit que les blocs (Fondations, Maturité 1, 2…) ; chaque enseignement se cache derrière son bloc.
 // (Le suivi des nouveaux convertis, les parcours guidés et les outils de disciple sont dans « Plus ».)
 export function Grandir() {
-  const { lus, dernier } = useSignal(lectures);
+  const { lus, dernier } = useSignal(lectures), p = useSignal(parcours);
   const [q, setQ] = useState('');
   const reprise = dernier && !lus.includes(dernier) ? ENSEIGNEMENTS.find((e) => e.id === dernier) : null;
   const cherche = (e) => { e.preventDefault(); if (q.trim()) aller('grandir/enseignements?q=' + encodeURIComponent(q.trim())); };
@@ -280,7 +284,7 @@ export function Grandir() {
 
       <h2 class="titre-section">Choisis ton niveau</h2>
       <p class="ligne__desc" style="margin:-6px 4px 10px">Touche un niveau pour voir ses enseignements, dans l'ordre. Les niveaux montent comme des marches ; rien n'est verrouillé.</p>
-      <div class="liste">{NIVEAUX.map((n, i) => <CarteNiveau n={n} i={i} lus={lus} />)}</div>
+      <div class="liste">{NIVEAUX.map((n, i) => <CarteNiveau n={n} i={i} lus={lus} p={p} />)}</div>
 
       <form class="barre-recherche" style="margin-top:16px" onSubmit={cherche} role="search">
         <Icone nom="recherche" taille={18} />

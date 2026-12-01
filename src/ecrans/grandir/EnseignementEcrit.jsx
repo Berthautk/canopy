@@ -14,7 +14,7 @@ import { marquerOuvert, marquerLu, retenirPartie, lectures } from '../../donnees
 import { avancer, terminer } from '../../donnees/activites.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 import { useSignal } from '../../outils/signal.js';
-import { PRIERES, COMBAT, VEILLES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau } from '../../donnees/contenu.js';
+import { PRIERES, COMBAT, VEILLES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
 
 // Le niveau qui contient cet enseignement, son numéro (ENS3) et l'enseignement suivant dans la suite du niveau.
 function placeDans(id) {
@@ -167,7 +167,7 @@ export function EnseignementEcrit({ id, ecouter }) {
       {(() => { const pl = placeDans(e.id); return pl && (
         <section class="carte bloc suite-ens">
           <p class="ligne__desc" style="margin-top:0">ENS{pl.num} sur {pl.total} · {pl.nom}{pl.etape ? ' · ' + pl.etape : ''}</p>
-          {pl.suivant && <a class="bouton bouton--or" style="width:100%" href={'#/grandir/enseignement/' + pl.suivant.id}>Suite : ENS{pl.suivant.num} · {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
+          {pl.suivant && <a class="bouton bouton--or" style="width:100%" href={lienDe(pl.suivant)}>Suite : ENS{pl.suivant.num} · {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
           <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>
         </section>); })()}
       <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={() => partager({ titre: e.titre, texte: `${e.titre}\n${e.resume}${e.video ? '\nVidéo : ' + e.video : ''}`, chemin: 'grandir/enseignement/' + e.id })}>
