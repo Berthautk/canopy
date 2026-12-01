@@ -1,13 +1,13 @@
 {
  "id": "rencontre-accueil",
  "titre": "La rencontre d'accueil",
- "sous_titre": "Avant le pas 1 : accueillir, encourager, engager",
+ "sous_titre": "Avant le thème 1 : accueillir, encourager, engager",
  "duree": "Environ 1 heure",
  "but": [
   "Accueillir le nouveau converti dans la famille de Dieu et l'encourager.",
   "Lui faire comprendre qu'il a besoin de nourriture spirituelle pour grandir, et que la croissance demande de la constance.",
   "Lui présenter le parcours et la méthode, et obtenir son engagement.",
-  "Fixer le jour des rencontres, et lui remettre le pas 1."
+  "Fixer le jour des rencontres, et lui remettre le thème 1."
  ],
  "etapes": [
   {
@@ -57,9 +57,9 @@
    "minutes": 10,
    "points": [
     "« Pour t'aider à grandir dans ta foi, dans la connaissance de la Parole, dans la mémorisation des versets, afin que tu deviennes un chrétien équilibré, nous allons travailler ensemble avec ce parcours. »",
-    "Chaque semaine : un pas. Tu le travailles chez toi pendant la semaine (lecture de la Bible chaque jour, questions, verset à apprendre).",
-    "Puis nous nous retrouvons environ deux heures : nous reprenons tes réponses ensemble, tu récites ton verset, nous prions, et je te remets le pas suivant.",
-    "Montrer « Mon carnet » dans l'application (ou la fiche imprimée), et le bilan de vie qui accompagne le pas 1, en expliquant sa confidentialité."
+    "Chaque semaine : un thème. Tu le travailles chez toi pendant la semaine (lecture de la Bible chaque jour, questions, verset à apprendre).",
+    "Puis nous nous retrouvons environ deux heures : nous reprenons tes réponses ensemble, tu récites ton verset, nous prions, et je te remets le thème suivant.",
+    "Montrer « Mon carnet » dans l'application (ou la fiche imprimée), et le bilan de vie qui accompagne le thème 1, en expliquant sa confidentialité."
    ]
   },
   {
@@ -72,11 +72,11 @@
    ]
   },
   {
-   "titre": "6. Prier et remettre le pas 1",
+   "titre": "6. Prier et remettre le thème 1",
    "minutes": 5,
    "points": [
     "Prier pour lui : protection, faim de la Parole, persévérance, sa famille.",
-    "Lui remettre le pas 1 « Le salut » et lui montrer la lecture de la semaine (Jean 1 à 7)."
+    "Lui remettre le thème 1 « Le salut » et lui montrer la lecture de la semaine (Jean 1 à 7)."
    ]
   }
  ],

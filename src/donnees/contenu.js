@@ -56,6 +56,8 @@ export const suiteDuNiveau = (n) => {
   // Un élément est un enseignement (par défaut), une leçon de « Découvrir Jésus » (dj), un jour de « Nouveau converti » (nc) ou le parcours des 90 jours (orizon).
   return n.etapes.flatMap((et, ei) => et.items.filter((x) => x.type || existe.has(x.id)).map((x) => ({ num: ++num, id: x.id, type: x.type || 'ens', n: x.n, titre: x.titre || titreDe[x.id], etape: ei })));
 };
+// Où se trouve un enseignement : son niveau et son numéro (ENS3).
+export const numeroEns = (id) => { for (const n of NIVEAUX) { const s = suiteDuNiveau(n).find((x) => x.id === id); if (s) return { niv: n.id, nom: n.nom, num: s.num }; } return null; };
 export const lienDe = (x) => (x.type === 'nc' ? '#/grandir/nouveau-converti/' + x.n : x.type === 'dj' ? '#/grandir/decouvrir-jesus/' + x.n : x.type === 'orizon' ? '#/orizon' : '#/grandir/enseignement/' + x.id);
 export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: 'Découvrir Jésus · leçon', orizon: 'Parcours guidé de 90 jours' };
 export const ORIZON = fichiers['/content/orizon-index.json'];

@@ -5,8 +5,8 @@ import { useSignal } from '../outils/signal.js';
 
 // Tout ce qui ne mérite pas un onglet, rangé en trois groupes, avec des mots simples.
 const GROUPES = [
-  ['Parcours et suivi', [
-    ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Suivi des nouveaux convertis', 'Je suis un nouveau converti, ou je suis un berger : un pas par semaine, puis une rencontre à deux.'],
+  ['Suivi des nouveaux convertis', [
+    ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Suivi des nouveaux convertis', 'Je suis un nouveau converti, ou je suis un berger : un thème par semaine, puis une rencontre à deux.'],
     ['#/disciple', '/assets/nouveau-converti/liste-de-progres.webp', 'Mes outils de disciple', 'Défis de 21 jours, verset de la semaine, témoignages, ma liste des 5.'],
   ]],
   ['Partager et apprendre en jouant', [

@@ -3,11 +3,11 @@
   "titre": "Suivi des nouveaux convertis",
   "sous_titre": "Accompagner un nouveau converti, pas à pas",
   "presentation": [
-    "Un parcours d'affermissement à faire à deux : le disciple travaille un « pas » chez lui pendant une semaine (lecture de la Bible chaque jour, questions, verset à mémoriser), puis retrouve son berger pour une rencontre d'environ deux heures.",
-    "Pendant la rencontre, ils reprennent ensemble chaque réponse, récitent les versets, prient, et le berger remet le pas suivant. Le parcours complet dure un an et demi à deux ans.",
-    "Le pas 1 comprend un bilan de vie confidentiel, pour apporter à la croix ce qui vient de la lignée, des pratiques passées et des blessures, comme on le vit en Afrique."
+    "Un parcours d'affermissement à faire à deux : le disciple travaille un « thème » chez lui pendant une semaine, un pas de plus avec le Seigneur chaque semaine (lecture de la Bible chaque jour, questions, verset à mémoriser), puis retrouve son berger pour une rencontre d'environ deux heures.",
+    "Pendant la rencontre, ils reprennent ensemble chaque réponse, récitent les versets, prient, et le berger remet le thème suivant. Le parcours complet dure un an et demi à deux ans.",
+    "Le thème 1 comprend un bilan de vie confidentiel, pour apporter à la croix ce qui vient de la lignée, des pratiques passées et des blessures, comme on le vit en Afrique."
   ],
-  "source": "Méthode et plan des pas inspirés de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), volumes 1 à 6 et « Qui est Jésus-Christ ? ». Questions, explications, bilan de vie, enseignements et guides du berger rédigés par Yeshaya. Les manuels originaux sont disponibles gratuitement en plusieurs langues.",
+  "source": "Méthode et plan des thèmes inspirés de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), volumes 1 à 6 et « Qui est Jésus-Christ ? ». Questions, explications, bilan de vie, enseignements et guides du berger rédigés par Yeshaya. Les manuels originaux sont disponibles gratuitement en plusieurs langues.",
   "lien_source": "https://www.newlifediscipleship.com",
   "volumes": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "numero": 1,
-      "titre": "Volume 1 · Les pas de base",
+      "titre": "Volume 1 · Les thèmes de base",
       "sous_titre": "Les fondements de la vie chrétienne",
       "pas": [
         {
@@ -121,7 +121,7 @@
     },
     {
       "numero": 2,
-      "titre": "Volume 2 · Autres pas fondamentaux",
+      "titre": "Volume 2 · Autres thèmes fondamentaux",
       "sous_titre": "Connaître Dieu, le combat, la sainteté, l'avenir",
       "pas": [
         {

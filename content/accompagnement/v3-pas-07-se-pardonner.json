@@ -75,7 +75,7 @@
      "accompagnateur": {
       "attendu": "Soixante-dix fois sept fois : sans compter. Si ton frère se repent, pardonne-lui, même sept fois par jour.",
       "expliquer": [
-       "Rappel du pas 7 du volume 2 (pardonner pour être libre)."
+       "Rappel du thème 7 du volume 2 (pardonner pour être libre)."
       ],
       "relance": "Pardonnes-tu facilement ou difficilement ?"
      }
@@ -224,7 +224,7 @@
    "Éviter la médisance."
   ],
   "preparation": [
-   "Relire tes notes du pas 6.",
+   "Relire tes notes du thème 6.",
    "Connaître les conflits éventuels de la personne.",
    "Prier pour sa paix."
   ],
@@ -233,7 +233,7 @@
     "titre": "Accueil, prière, retour sur la semaine",
     "minutes": 15,
     "conseils": [
-     "Lecture. Retour sur le support mutuel (pas 6)."
+     "Lecture. Retour sur le support mutuel (thème 6)."
     ]
    },
    {
@@ -265,10 +265,10 @@
     ]
    },
    {
-    "titre": "Mon engagement et remise du pas 8",
+    "titre": "Mon engagement et remise du thème 8",
     "minutes": 10,
     "conseils": [
-     "Tableau et question 8. Remettre le pas 8 « S'accepter les uns les autres »."
+     "Tableau et question 8. Remettre le thème 8 « S'accepter les uns les autres »."
     ]
    }
   ],
