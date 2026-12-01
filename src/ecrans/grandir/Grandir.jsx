@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
-import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX } from '../../donnees/contenu.js';
+import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
@@ -189,40 +189,84 @@ const PLUS_LUS = ['enseignement-origine-islam', 'affermissement-1-le-salut', 'en
 const ouvrirNiveau = (n) => { try { localStorage.setItem('yeshaya:niveau-grandir', n); } catch {} aller('grandir/enseignements'); };
 
 // Une carte par niveau : on voit tout de suite où l'on en est (« 5 lus sur 42 »).
-function CarteNiveau({ n, i, parId, lus }) {
-  const ids = n.enseignements.filter((id) => parId[id]), faits = ids.filter((id) => lus.includes(id)).length;
-  const img = parId[ids[0]]?.image;
+function CarteNiveau({ n, i, lus }) {
+  const suite = suiteDuNiveau(n), faits = suite.filter((x) => lus.includes(x.id)).length;
+  const img = ENSEIGNEMENTS.find((e) => e.id === suite[0]?.id)?.image;
   return (
-    <button class={'carte niveau-carte niveau-carte--' + i} onClick={() => ouvrirNiveau(n.id)}>
+    <a class={'carte niveau-carte niveau-carte--' + i} href={'#/grandir/niveau/' + n.id}>
       {img && <img src={img} alt="" loading="lazy" />}
       <span class="ligne__corps">
         <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
-        <span class="ligne__titre" style="display:block">{n.nom} · {n.sous_titre}</span>
-        <span class="ligne__desc" style="display:block">{ids.length} enseignements{faits ? ` · ${faits} lu${faits > 1 ? 's' : ''}` : ''}</span>
-        {faits > 0 && <span class="progression progression--fine"><span style={{ width: (faits / ids.length) * 100 + '%' }} /></span>}
+        <span class="ligne__titre" style="display:block">{n.nom}</span>
+        <span class="ligne__desc" style="display:block">{n.sous_titre}</span>
+        <span class="ligne__desc" style="display:block"><b>{suite.length} enseignements</b>{faits ? ` · ${faits} lu${faits > 1 ? 's' : ''}` : ''}</span>
+        {faits > 0 && <span class="progression progression--fine"><span style={{ width: (faits / suite.length) * 100 + '%' }} /></span>}
       </span>
       <Icone nom="chevron" taille={20} />
-    </button>
+    </a>
   );
 }
 
-// Écran 6 : Grandir. Seulement les enseignements d'affermissement, bien rangés :
-// où j'en suis, chercher, les niveaux, les leçons sur deux ans, les plus lus.
+// Une ligne de la suite d'un niveau : ENS3 + le titre. On sait tout de suite lequel est lu.
+function LigneEns({ x, lu, suivant }) {
+  const e = ENSEIGNEMENTS.find((y) => y.id === x.id), piste = AUDIOS[x.id];
+  return (
+    <a class={'carte ligne ens-ligne' + (lu ? ' ens-ligne--lu' : '') + (suivant ? ' ens-ligne--suivant' : '')} href={'#/grandir/enseignement/' + x.id}>
+      <span class="ens-ligne__num">{lu ? <Icone nom="verifie" taille={15} /> : null}<b>ENS{x.num}</b></span>
+      <span class="ligne__corps">
+        <span class="ligne__titre" style="display:block">{x.titre}</span>
+        <span class="ligne__desc">{piste ? 'À écouter' : 'À lire ou écouter'}{e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : ''}{suivant ? ' · à faire maintenant' : ''}</span>
+      </span>
+      <Icone nom="chevron" taille={20} />
+    </a>
+  );
+}
+
+// La page d'un niveau : son nom en grand, puis tous ses enseignements, numérotés dans l'ordre, du premier au dernier.
+export function NiveauEnseignements({ id }) {
+  const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures);
+  if (!n) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Niveau introuvable.</p></div>;
+  const i = NIVEAUX.indexOf(n), suite = suiteDuNiveau(n), faits = suite.filter((x) => lus.includes(x.id)).length;
+  const prochain = suite.find((x) => !lus.includes(x.id)), suivantNiveau = NIVEAUX[i + 1];
+  return (
+    <div class="page niveau-page">
+      <header class="niveau-page__tete">
+        <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
+        <h1>{n.nom}</h1>
+        <p class="niveau-page__sous">{n.sous_titre}</p>
+        <p>{n.description}</p>
+        <p class="ligne__desc"><b>{suite.length} enseignements</b> · {faits} lu{faits > 1 ? 's' : ''}</p>
+        <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
+        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={'#/grandir/enseignement/' + prochain.id}>{faits ? 'Continuer' : 'Commencer'} : ENS{prochain.num} <Icone nom="chevron" taille={18} /></a>}
+      </header>
+      {n.etapes.map((et, ei) => {
+        const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;
+        return (
+          <section>
+            {et.titre && <h2 class="titre-section">{et.titre}</h2>}
+            {et.description && <p class="ligne__desc" style="margin:-6px 4px 8px">{et.description}</p>}
+            <div class="liste">{l.map((x) => <LigneEns x={x} lu={lus.includes(x.id)} suivant={prochain?.id === x.id} />)}</div>
+          </section>
+        );
+      })}
+      {suivantNiveau
+        ? <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href={'#/grandir/niveau/' + suivantNiveau.id}>Niveau suivant : {suivantNiveau.nom} <Icone nom="chevron" taille={18} /></a>
+        : null}
+      <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href="#/grandir">Tous les niveaux</a>
+    </div>
+  );
+}
+
+// Écran 6 : Grandir. On ne voit que les blocs (Fondations, Maturité 1, 2…) ; chaque enseignement se cache derrière son bloc.
 // (Le suivi des nouveaux convertis, les parcours guidés et les outils de disciple sont dans « Plus ».)
 export function Grandir() {
-  const p = useSignal(parcours), { lus, dernier } = useSignal(lectures);
+  const { lus, dernier } = useSignal(lectures);
   const [q, setQ] = useState('');
-  const parId = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
-  const reprise = dernier && !lus.includes(dernier) ? parId[dernier] : null;
+  const reprise = dernier && !lus.includes(dernier) ? ENSEIGNEMENTS.find((e) => e.id === dernier) : null;
   const cherche = (e) => { e.preventDefault(); if (q.trim()) aller('grandir/enseignements?q=' + encodeURIComponent(q.trim())); };
   return (
     <div class="page">
       <Banniere image="/assets/photos/banniere-grandir.webp" titre="Grandir dans la foi" sous="Les enseignements pour t'affermir, niveau après niveau." />
-
-      <form class="barre-recherche" style="margin-top:12px" onSubmit={cherche} role="search">
-        <Icone nom="recherche" taille={18} />
-        <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder={`Chercher parmi les ${ENSEIGNEMENTS.length} enseignements`} aria-label="Chercher un enseignement" />
-      </form>
 
       {reprise && (
         <a class="carte ligne carte-parcours" href={'#/grandir/enseignement/' + reprise.id} style="margin-top:12px">
@@ -235,26 +279,13 @@ export function Grandir() {
       )}
 
       <h2 class="titre-section">Choisis ton niveau</h2>
-      <p class="ligne__desc" style="margin:-6px 4px 10px">Les niveaux montent comme des marches. Tout est libre : tu peux ouvrir n'importe quel enseignement.</p>
-      <div class="liste">{NIVEAUX.map((n, i) => <CarteNiveau n={n} i={i} parId={parId} lus={lus} />)}</div>
+      <p class="ligne__desc" style="margin:-6px 4px 10px">Touche un niveau pour voir ses enseignements, dans l'ordre. Les niveaux montent comme des marches ; rien n'est verrouillé.</p>
+      <div class="liste">{NIVEAUX.map((n, i) => <CarteNiveau n={n} i={i} lus={lus} />)}</div>
 
-      <h2 class="titre-section">Sur deux ans</h2>
-      <CarteParcours id="formation" p={p} />
-
-      <h2 class="titre-section">Autres façons de chercher</h2>
-      <a class="carte parcours-carte" href="#/grandir/enseignements" style="margin-bottom:10px" onClick={() => { try { localStorage.setItem('yeshaya:niveau-grandir', 'tout'); } catch {} }}>
-        <img src="/assets/photos/bible-ouverte-table.webp" alt="" />
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tous les enseignements</span>
-          <span class="ligne__desc" style="display:block">{ENSEIGNEMENTS.length} enseignements : par thème, par auteur, ou la liste complète.</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>
-
-      <h2 class="titre-section">Les plus lus en ce moment</h2>
-      <div class="plus-lus">
-        {PLUS_LUS.map((id) => parId[id]).filter(Boolean).map((e) => (
-          <a class="plus-lu" href={'#/grandir/enseignement/' + e.id}><img src={e.image} alt="" loading="lazy" /><b>{e.titre}</b><span>{e.lecture_minutes} min</span></a>
-        ))}
-      </div>
+      <form class="barre-recherche" style="margin-top:16px" onSubmit={cherche} role="search">
+        <Icone nom="recherche" taille={18} />
+        <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder={`Chercher parmi les ${ENSEIGNEMENTS.length} enseignements`} aria-label="Chercher un enseignement" />
+      </form>
     </div>
   );
 }

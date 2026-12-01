@@ -9,6 +9,7 @@ const GROUPES = [
     ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Suivi des nouveaux convertis', 'Je suis un nouveau converti, ou je suis un berger : un pas par semaine, puis une rencontre à deux.'],
     ['#/grandir/decouvrir-jesus', '/assets/jesus/jesus-main-tendue.webp', 'Découvrir Jésus : 10 leçons', 'Pour connaître Jésus pas à pas, à ton rythme.'],
     ['#/grandir/nouveau-converti', '/assets/nouveau-converti/joie-de-la-rencontre.webp', 'Nouveau converti : 30 jours', 'Un jour, un enseignement, une prière : tes 30 premiers jours.'],
+    ['#/grandir/formation', '/assets/symboles/croix-coucher-de-soleil.webp', 'Leçons d\'affermissement : 38 leçons', 'L\'affermissement sur deux ans : enseignements, questions et travail de la semaine, à deux.'],
     ['#/orizon', '/assets/temoignage/chaines-brisees.webp', '90 jours pour se libérer', 'Vaincre la masturbation et la pornographie : un enseignement et une prière chaque jour.'],
     ['#/disciple', '/assets/nouveau-converti/liste-de-progres.webp', 'Mes outils de disciple', 'Défis de 21 jours, verset de la semaine, témoignages, ma liste des 5.'],
   ]],

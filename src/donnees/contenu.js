@@ -45,6 +45,16 @@ export const QUI_SUIS_JE = fichiers['/content/jeux/qui-suis-je.json']?.personnag
 export const DEFIS = dossier('defis').sort(parOrdre);
 export const FORMATION = fichiers['/content/series/former-le-disciple.json'];
 export const NIVEAUX = fichiers['/content/series/niveaux.json']?.niveaux ?? [];
+// Chaque niveau est une suite d'enseignements numérotés ENS1, ENS2… rangés en étapes. Sans « etapes » écrites à la main,
+// les séries du niveau deviennent ses étapes, dans l'ordre.
+for (const n of NIVEAUX) n.etapes ||= (n.groupes?.length ? n.groupes : [{ titre: null, enseignements: n.enseignements }])
+  .map((g) => ({ titre: g.titre, description: g.description, items: g.enseignements.map((id) => ({ id })) }));
+// La suite numérotée d'un niveau : [{ num, id, titre (renommé ou d'origine), etape }], limitée aux enseignements qui existent.
+export const suiteDuNiveau = (n) => {
+  const existe = new Set(ENSEIGNEMENTS.map((e) => e.id)), titreDe = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e.titre]));
+  let num = 0;
+  return n.etapes.flatMap((et, ei) => et.items.filter((x) => existe.has(x.id)).map((x) => ({ num: ++num, id: x.id, titre: x.titre || titreDe[x.id], etape: ei })));
+};
 export const ORIZON = fichiers['/content/orizon-index.json'];
 export const POUR_QUELQUUN = fichiers['/content/programmes-index.json'];
 const corpsProgrammes = import.meta.glob('/content/programmes/*.json', { import: 'default' });   // textes des programmes, chargés à l'ouverture

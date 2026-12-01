@@ -1429,3 +1429,16 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .niveau-carte__marche { display: inline-flex; gap: 3px; align-items: flex-end; margin-bottom: 3px; }
 .niveau-carte__marche i { width: 7px; height: 9px; background: var(--or); border-radius: 2px; }
 .niveau-carte__marche i:nth-child(2) { height: 13px; } .niveau-carte__marche i:nth-child(3) { height: 17px; } .niveau-carte__marche i:nth-child(4) { height: 21px; } .niveau-carte__marche i:nth-child(5) { height: 25px; }
+/* Page d'un niveau : ENS1, ENS2… */
+.niveau-page__tete { margin: 14px 0 8px; padding: 18px 16px; border-radius: 20px; background: linear-gradient(160deg, #1b2a4a, #2e4272); color: #fff; }
+.niveau-page__tete h1 { font-family: var(--police-titre); font-size: 2rem; line-height: 1.1; margin: 6px 0 2px; color: #fff; }
+.niveau-page__sous { font-weight: 700; color: var(--or); margin: 0 0 8px; }
+.niveau-page__tete p { margin: 0 0 6px; line-height: 1.5; }
+.niveau-page__tete .ligne__desc { color: #d8dff0; }
+.niveau-page__tete .progression { background: rgba(255,255,255,.2); }
+.niveau-page__tete .niveau-carte__marche i { background: var(--or); }
+.ens-ligne { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
+.ens-ligne__num { flex: none; min-width: 58px; height: 40px; padding: 0 8px; border-radius: 12px; background: var(--or); color: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 4px; font-size: .95rem; letter-spacing: .02em; }
+.ens-ligne--lu .ens-ligne__num { background: var(--sauge); }
+.ens-ligne--lu { opacity: .8; }
+.ens-ligne--suivant { border: 2px solid var(--or); }
