@@ -65,7 +65,7 @@ import { Badges } from './ecrans/jeux/Badges.jsx';
 import { QUIZ } from './donnees/contenu.js';
 import { PRIERES, EVANGELISATION, DIALOGUES, VEILLES, COMBAT, ENSEIGNEMENTS, NIVEAUX, OUTILS, APPROCHES, CONVERSATIONS, veilleDuMoment } from './donnees/contenu.js';
 import { lecteur } from './audio/lecteur.js';
-import { route, ONGLET_DE } from './outils/routeur.js';
+import { route, ongletDe } from './outils/routeur.js';
 import { useSignal } from './outils/signal.js';
 import { reglages, modifierReglages, demanderStockagePersistant } from './donnees/reglages.js';
 import { positionLecture } from './donnees/annotations.js';
@@ -200,7 +200,7 @@ export function App() {
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
       <MiniLecteur />
-      <BarreOnglets actif={ONGLET_DE[r.segments[0]] ?? 'accueil'} />
+      <BarreOnglets actif={ongletDe(r.segments)} />
       <Notification />
       <SortieAvantFin />
       <FenetreMiseAJour />

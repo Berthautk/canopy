@@ -25,7 +25,7 @@ import { ecrireReference } from '../bible/references.js';
 const TUILES = [
   ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const v = veilleDuMoment(); return v ? `${v.titre} · ${v.heures}` : 'Veilles, prières et combat spirituel'; }],
   ['#/accompagner', 'grandir-accompagnement', 'Nouveaux convertis', 'Je suis un nouveau converti, ou un berger'],
-  ['#/grandir', 'grandir-groupe-manguier', 'Grandir', 'Enseignements, parcours, accompagnement'],
+  ['#/grandir', 'grandir-groupe-manguier', 'Grandir', 'Les enseignements pour t\'affermir'],
   ['#/bible', 'bible-ouverte-table', 'La Bible', 'Lire, chercher, méditer'],
   ['#/evangeliser', 'partager-conversation-boutique', 'Évangéliser', 'Partager ma foi et parler de Jésus avec amour'],
   ['#/jouer', 'jouer-cartes-enfants', 'Jouer et apprendre', 'Quiz, défis, jeux pour tous âges'],

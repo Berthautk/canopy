@@ -1423,3 +1423,9 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .champ-prier__ligne .bouton { flex: none; width: 52px; padding: 0; }
 .champ-prier__idees { margin-top: 8px; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
 .champ-prier__idees .chip { flex: none; padding: 6px 12px; font-size: .85rem; }
+/* Grandir : cartes de niveaux */
+.niveau-carte { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 10px; font: inherit; color: inherit; }
+.niveau-carte img { width: 76px; height: 76px; border-radius: 12px; object-fit: cover; flex: none; }
+.niveau-carte__marche { display: inline-flex; gap: 3px; align-items: flex-end; margin-bottom: 3px; }
+.niveau-carte__marche i { width: 7px; height: 9px; background: var(--or); border-radius: 2px; }
+.niveau-carte__marche i:nth-child(2) { height: 13px; } .niveau-carte__marche i:nth-child(3) { height: 17px; } .niveau-carte__marche i:nth-child(4) { height: 21px; } .niveau-carte__marche i:nth-child(5) { height: 25px; }

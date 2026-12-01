@@ -93,5 +93,8 @@ export const retour = (defaut = 'accueil') => {
 // Onglet principal auquel appartient chaque écran (premier segment de la route).
 export const ONGLET_DE = {
   accueil: 'accueil', plus: 'plus', nouveautes: 'plus', jouer: 'plus', evangeliser: 'plus', equilibre: 'plus', parametres: 'plus', 'a-propos': 'plus', telechargements: 'plus', confidentialite: 'plus', admin: 'plus', ecouter: 'accueil',
-  priere: 'priere', grandir: 'grandir', orizon: 'grandir', disciple: 'grandir', accompagner: 'grandir', bible: 'bible', montrer: 'bible',
+  priere: 'priere', grandir: 'grandir', orizon: 'plus', disciple: 'plus', accompagner: 'plus', bible: 'bible', montrer: 'bible',
 };
+
+// Les parcours guidés déplacés dans « Plus » gardent leurs adresses (rien ne casse), mais allument l'onglet Plus.
+export const ongletDe = (segments) => (segments[0] === 'grandir' && ['decouvrir-jesus', 'nouveau-converti'].includes(segments[1]) ? 'plus' : ONGLET_DE[segments[0]] ?? 'accueil');
