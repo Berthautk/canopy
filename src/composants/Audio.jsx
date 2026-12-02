@@ -2,6 +2,7 @@ import { Icone } from './Icone.jsx';
 import { notifier } from './Notification.jsx';
 import { lecteur, jouer, basculer, fermer, formatTemps } from '../audio/lecteur.js';
 import { telecharges, enCours, telecharger, supprimer } from '../audio/telechargements.js';
+import { voix, pauseVoix, reprendreVoix, arreterVoix, sauterVoix } from '../audio/voix.js';
 import { useSignal } from '../outils/signal.js';
 import { route } from '../outils/routeur.js';
 
@@ -59,6 +60,26 @@ export function MiniLecteur() {
       <button class="mini-lecteur__btn" onClick={basculer} aria-label={l.lecture ? 'Pause' : 'Lecture'}><Icone nom={l.lecture ? 'pause' : 'lecture'} /></button>
       <button class="mini-lecteur__btn mini-lecteur__btn--fermer" onClick={fermer} aria-label="Fermer le lecteur"><Icone nom="fermer" taille={20} /></button>
       <span class="mini-lecteur__progression" style={{ width: pct + '%' }} />
+    </div>
+  );
+}
+
+// Mini-barre de la lecture à voix haute : reste visible quand on change de rubrique, ramène à l'enseignement.
+export function MiniVoix() {
+  const v = useSignal(voix), l = useSignal(lecteur);
+  if (!v.id || !v.fond || l.piste) return null;
+  return (
+    <div class="mini-lecteur mini-lecteur--voix" role="region" aria-label="Lecture à voix haute">
+      <a class="mini-lecteur__info" href={v.lien || '#/'}>
+        <span class="mini-lecteur__textes">
+          <span class="mini-lecteur__titre">{v.nom}</span>
+          <span class="mini-lecteur__auteur">{v.lecture ? 'Lecture en cours' : 'En pause'} · {v.index + 1} / {v.total} · revenir</span>
+        </span>
+      </a>
+      <button class="mini-lecteur__btn" onClick={() => sauterVoix(-1)} aria-label="Passage précédent"><Icone nom="precedent" taille={20} /></button>
+      <button class="mini-lecteur__btn" onClick={v.lecture ? pauseVoix : reprendreVoix} aria-label={v.lecture ? 'Pause' : 'Reprendre'}><Icone nom={v.lecture ? 'pause' : 'lecture'} /></button>
+      <button class="mini-lecteur__btn" onClick={() => sauterVoix(1)} aria-label="Passage suivant"><Icone nom="chevron" taille={20} /></button>
+      <button class="mini-lecteur__btn mini-lecteur__btn--fermer" onClick={arreterVoix} aria-label="Arrêter la lecture"><Icone nom="fermer" taille={20} /></button>
     </div>
   );
 }

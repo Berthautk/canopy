@@ -1465,3 +1465,8 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .semaine__carte small { opacity: .75; font-size: .75rem; }
 .semaine__icone { width: 100%; height: 82px; border-radius: 10px; background: var(--or); color: #fff; display: grid; place-items: center; }
 .semaine__carte--priere { background: #eef5f3; }
+.mini-lecteur--voix { gap: 4px; }
+.mini-lecteur--voix .mini-lecteur__btn { width: 38px; height: 38px; flex: none; }
+.mini-lecteur--voix .mini-lecteur__btn--fermer { width: 32px; height: 32px; }
+.mini-lecteur--voix .mini-lecteur__titre { font-size: .82rem; }
+.mini-lecteur--voix .mini-lecteur__auteur { font-size: .7rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

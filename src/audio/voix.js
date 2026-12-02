@@ -7,7 +7,7 @@ import { textePassage } from '../bible/bible.js';
 import { pause as pauseAudio } from './lecteur.js';
 
 export const VITESSES_VOIX = [0.8, 1, 1.2];
-export const voix = signal({ id: null, index: 0, total: 0, lecture: false, termine: false, phrases: [], iPhrase: 0, mot: null, vitesse: 1, disponible: typeof speechSynthesis !== 'undefined', aucuneVoixFr: false });
+export const voix = signal({ id: null, index: 0, total: 0, lecture: false, termine: false, phrases: [], iPhrase: 0, mot: null, lien: null, nom: null, fond: false, vitesse: 1, disponible: typeof speechSynthesis !== 'undefined', aucuneVoixFr: false });
 const maj = (c) => { voix.valeur = { ...voix.valeur, ...c }; };
 
 let blocs = [], phrases = [], iPhrase = 0, generation = 0;
@@ -19,6 +19,31 @@ async function garderEveille() {
 }
 function relacherEveil() { try { eveil?.release(); } catch {} eveil = null; }
 if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && voix.valeur.lecture) garderEveille(); });
+
+// Lecture « de fond » : un son silencieux en boucle + la Media Session font reconnaître la lecture comme un média
+// par le téléphone (notification avec Pause/Suivant, meilleure chance de continuer écran éteint ou dans une autre appli).
+let silence = null;
+function sonSilencieux() {
+  if (silence || typeof Audio === 'undefined') return silence;
+  const n = 8000, o = new DataView(new ArrayBuffer(44 + n)), e = (i, t) => [...t].forEach((c, k) => o.setUint8(i + k, c.charCodeAt(0)));
+  e(0, 'RIFF'); o.setUint32(4, 36 + n, true); e(8, 'WAVEfmt '); o.setUint32(16, 16, true); o.setUint16(20, 1, true); o.setUint16(22, 1, true);
+  o.setUint32(24, 8000, true); o.setUint32(28, 8000, true); o.setUint16(32, 1, true); o.setUint16(34, 8, true); e(36, 'data'); o.setUint32(40, n, true);
+  for (let i = 0; i < n; i++) o.setUint8(44 + i, 128);
+  silence = new Audio(URL.createObjectURL(new Blob([o.buffer], { type: 'audio/wav' }))); silence.loop = true; return silence;
+}
+function sessionMedia(actif) {
+  try {
+    if (!('mediaSession' in navigator)) return;
+    const a = sonSilencieux();
+    if (!actif) { a?.pause(); navigator.mediaSession.playbackState = 'paused'; return; }
+    a?.play().catch(() => {});
+    navigator.mediaSession.metadata = new MediaMetadata({ title: voix.valeur.nom || 'Écoute', artist: 'Yeshaya', artwork: [{ src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }] });
+    navigator.mediaSession.playbackState = 'playing';
+    for (const [k, f] of [['play', () => reprendreVoix()], ['pause', () => pauseVoix()], ['previoustrack', () => sauterVoix(-1)], ['nexttrack', () => sauterVoix(1)], ['stop', () => arreterVoix()]]) { try { navigator.mediaSession.setActionHandler(k, f); } catch {} }
+  } catch {}
+}
+// La barre d'écoute précise où revenir et comment s'appelle le contenu ; la lecture continue alors d'une rubrique à l'autre.
+export function decrireVoix(lien, nom) { maj({ lien, nom, fond: true }); sessionMedia(true); }
 
 // Le navigateur ne dit pas si une voix est d'homme ou de femme : on le devine par son nom.
 const FEMMES = /amélie|amelie|audrey|aurélie|aurelie|marie|julie|denise|hortense|céline|celine|léa|lea|virginie|chantal|sylvie|eloise|éloïse|vivienne|brigitte|claire|charline|ariane|josephine|joséphine|coralie|yvette|female|femme|wavenet-a|wavenet-c|wavenet-e|neural2-a|neural2-c|fr-fr-x-fra|fr-fr-x-frc|fr-fr-x-vlf/i;
@@ -75,7 +100,7 @@ function garderPos(id, index, phrase) {
 
 async function lireBloc(i, g, debutPhrase = 0) {
   if (g !== generation) return;
-  if (i >= blocs.length) { garderPos(voix.valeur.id, null); maj({ lecture: false, index: 0, termine: true }); relacherEveil(); return; }
+  if (i >= blocs.length) { garderPos(voix.valeur.id, null); maj({ lecture: false, index: 0, termine: true }); relacherEveil(); sessionMedia(false); return; }
   maj({ index: i, lecture: true });
   phrases = await preparerBloc(i); iPhrase = Math.max(0, Math.min(debutPhrase, phrases.length - 1));
   if (g !== generation) return;
@@ -126,16 +151,16 @@ export function lireAVoixHaute(id, listeBlocs, depuis = 0, depuisPhrase = 0) {
   speechSynthesis.cancel(); generation++;
   blocs = listeBlocs.map((b) => b || {});   // les blocs vides sont sautés à la lecture, sans décaler la numérotation
   garderEveille();
-  maj({ id, total: blocs.length, termine: false, aucuneVoixFr: speechSynthesis.getVoices().length > 0 && !voixFrancaise() });
+  maj({ id, total: blocs.length, termine: false, lien: null, nom: null, fond: false, aucuneVoixFr: speechSynthesis.getVoices().length > 0 && !voixFrancaise() });
   lireBloc(depuis, generation, depuisPhrase);
 }
 // Reprendre un contenu là où on l'avait laissé (même après avoir quitté la page).
 export function reprendreDepuisMemoire(id, listeBlocs) { const p = positionVoix(id); lireAVoixHaute(id, listeBlocs, p ? Math.min(p.index, listeBlocs.length - 1) : 0, p ? p.phrase : 0); }
 // « Pause » = arrêt en gardant la position exacte (passage et phrase) ; la vraie pause est peu fiable sur Android.
 let pausePhrase = 0;
-export function pauseVoix() { pausePhrase = iPhrase; generation++; speechSynthesis.cancel(); maj({ lecture: false }); relacherEveil(); }
-export function reprendreVoix() { if (voix.valeur.id) { garderEveille(); speechSynthesis.cancel(); generation++; lireBloc(voix.valeur.index, generation, pausePhrase); pausePhrase = 0; } }
-export function arreterVoix() { relacherEveil(); generation++; if (voix.valeur.disponible) speechSynthesis.cancel(); maj({ id: null, lecture: false, index: 0, total: 0 }); }
+export function pauseVoix() { pausePhrase = iPhrase; generation++; speechSynthesis.cancel(); maj({ lecture: false }); relacherEveil(); sessionMedia(false); }
+export function reprendreVoix() { if (voix.valeur.id) { garderEveille(); if (voix.valeur.fond) sessionMedia(true); speechSynthesis.cancel(); generation++; lireBloc(voix.valeur.index, generation, pausePhrase); pausePhrase = 0; } }
+export function arreterVoix() { relacherEveil(); sessionMedia(false); generation++; if (voix.valeur.disponible) speechSynthesis.cancel(); maj({ id: null, lecture: false, index: 0, total: 0, lien: null, nom: null, fond: false }); }
 export function sauterVoix(sens) { pausePhrase = 0; const i = Math.max(0, Math.min(blocs.length - 1, voix.valeur.index + sens)); speechSynthesis.cancel(); generation++; lireBloc(i, generation); }
 export function vitesseVoix(v) { maj({ vitesse: v }); if (voix.valeur.lecture) { pausePhrase = iPhrase; reprendreVoix(); } }
 if (typeof speechSynthesis !== 'undefined') speechSynthesis.onvoiceschanged = () => {};   // charge la liste des voix

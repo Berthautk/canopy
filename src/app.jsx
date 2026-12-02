@@ -19,7 +19,7 @@ import { Meditation } from './ecrans/bible/Meditation.jsx';
 import { Plan } from './ecrans/bible/Plan.jsx';
 import { Ecouter } from './ecrans/audio/Ecouter.jsx';
 import { Telechargements } from './ecrans/audio/Telechargements.jsx';
-import { MiniLecteur } from './composants/Audio.jsx';
+import { MiniLecteur, MiniVoix } from './composants/Audio.jsx';
 import { Priere, ThemePriere } from './ecrans/priere/Priere.jsx';
 import { Journal } from './ecrans/priere/Journal.jsx';
 import { Veille } from './ecrans/priere/Veille.jsx';
@@ -65,6 +65,7 @@ import { Badges } from './ecrans/jeux/Badges.jsx';
 import { QUIZ } from './donnees/contenu.js';
 import { PRIERES, EVANGELISATION, DIALOGUES, VEILLES, COMBAT, ENSEIGNEMENTS, NIVEAUX, OUTILS, APPROCHES, CONVERSATIONS, veilleDuMoment } from './donnees/contenu.js';
 import { lecteur } from './audio/lecteur.js';
+import { voix } from './audio/voix.js';
 import { route, ongletDe } from './outils/routeur.js';
 import { useSignal } from './outils/signal.js';
 import { reglages, modifierReglages, demanderStockagePersistant } from './donnees/reglages.js';
@@ -174,7 +175,7 @@ export function App() {
   const cleRoute = r.segments.join('/');
   useEffect(() => { compterPage(r.segments); suivreRubrique(r.segments); }, [cleRoute]);
   const reg = useSignal(reglages);
-  const l = useSignal(lecteur);
+  const l = useSignal(lecteur), vx = useSignal(voix);
   const [demarrage, setDemarrage] = useState(true);
   const accepte = reg.premierLancementVu && (reg.politiqueAcceptee || 0) >= VERSION_POLITIQUE;
 
@@ -197,11 +198,12 @@ export function App() {
   }
 
   return (
-    <div class={'app' + (l.piste && r.segments[0] !== 'ecouter' ? ' app--mini' : '')}>
+    <div class={'app' + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
       <Entete titre={titre(r.segments)} />
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
       <MiniLecteur />
+      <MiniVoix />
       <BarreOnglets actif={ongletDe(r.segments)} />
       <Notification />
       <SortieAvantFin />
