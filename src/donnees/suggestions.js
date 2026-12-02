@@ -42,8 +42,8 @@ export function pourLaSemaine(jour, semaine = semaineContinue(), nbEns = 3, nbPr
   const titres = note.filter((x) => x.n >= 3).sort((a, b) => b.n - a.n).map((x) => x.e);
   const resumes = note.filter((x) => x.n < 3 && x.r >= 2).sort((a, b) => b.r - a.r).map((x) => x.e);
   const ens = [...titres, ...resumes].slice(0, 12);
-  const pri = [...PRIERES.map((p) => ({ id: p.id, titre: p.titre, lien: '#/priere/theme/' + p.id, n: score(p.titre, ms, 2) })),
-    ...COMBAT.map((c) => ({ id: c.id, titre: c.titre, lien: '#/priere/combat/' + c.id, n: score(c.titre, ms, 2) }))]
+  const pri = [...PRIERES.map((p) => ({ id: p.id, titre: p.titre, image: p.image, lien: '#/priere/theme/' + p.id, n: score(p.titre, ms, 2) })),
+    ...COMBAT.map((c) => ({ id: c.id, titre: c.titre, image: '/assets/priere/combat-spirituel.webp', lien: '#/priere/combat/' + c.id, n: score(c.titre, ms, 2) }))]
     .filter((x) => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 6);
   const unique = (l) => { const v = new Set(); return l.filter((x) => { const k = simple(x.titre); if (v.has(k)) return false; v.add(k); return true; }); };
   return { enseignements: tourne(unique(ens), nbEns), prieres: tourne(unique(pri), nbPri) };

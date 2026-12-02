@@ -35,6 +35,7 @@ const TUILES = [
 
 const court = (s, n) => (s && s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s || '');
 
+const IMAGE_PRIERE = { 1: '/assets/priere/priere-en-famille.webp', 2: '/assets/priere/mains-levees.webp', 3: '/assets/priere/priere-pour-eglise.webp', 4: '/assets/priere/priere-pour-la-nation.webp', 5: '/assets/priere/priere-pour-le-monde.webp', 6: '/assets/priere/priere-pour-un-malade.webp', 7: '/assets/priere/mains-levees.webp' };
 const IMAGE_SEMAINE = { 1: '/assets/photos/prier-famille-repas.webp', 2: '/assets/photos/fardeau-factures.webp', 3: '/assets/photos/plus-famille-eglise.webp', 4: '/assets/photos/partager-marche-village.webp', 5: '/assets/photos/partager-conversation-boutique.webp', 6: '/assets/photos/fardeau-enfant-malade.webp', 7: '/assets/photos/prier-colline-soleil.webp' };
 
 // Les bannières du jour : ce qui change chaque matin, l'un après l'autre.
@@ -78,11 +79,11 @@ function ThemeDeLaSemaine() {
           </a>))}
         {prieresSeules.map((p) => (
           <a class="semaine__carte semaine__carte--priere" href={p.lien}>
-            <span class="semaine__icone"><Icone nom="priere" taille={26} /></span>
+            <img src={p.image || IMAGE_SEMAINE[jour.numero] || '/assets/priere/priere-en-groupe.webp'} alt="" loading="lazy" />
             <b>{p.titre}</b><small>Prière</small>
           </a>))}
         <a class="semaine__carte semaine__carte--priere" href={'#/priere/chercher?q=' + encodeURIComponent(mot)}>
-          <span class="semaine__icone"><Icone nom="priere" taille={26} /></span>
+          <img src={IMAGE_PRIERE[jour.numero] || '/assets/priere/mains-levees.webp'} alt="" loading="lazy" />
           <b>Prier pour {jour.court}</b><small>Un sujet à la fois</small>
         </a>
       </div>
