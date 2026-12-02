@@ -23,3 +23,15 @@ Nous nous engageons à respecter le texte sans modification, à afficher la ment
 
 Avec nos remerciements et en Christ,
 [Nom] · [e-mail] · Application : https://yeshaya.pages.dev
+
+## Contacts trouvés (2 décembre 2026) — à vérifier avant d'envoyer
+
+| Version(s) | Titulaire probable | Contact | Fiabilité |
+|---|---|---|---|
+| Bible en français courant, Nouvelle Français courant 2019, (Parole de Vie) | Société biblique française · Bibli'O (Villiers-le-Bel) | bible-info@societebiblique.com | Adresse lue dans un document de la Société biblique française : à vérifier |
+| Parole de Vie, Bible en français courant | Alliance biblique française, 6 rue Lhomond, 75005 Paris, tél. 09 72 56 15 30 | contact@alliancebiblique.fr | Adresse lue dans des documents de l'ABF : à vérifier |
+| Segond 21, Nouvelle Edition de Genève 1979 | Société biblique de Genève · La Maison de la Bible, Ch. de Praz-Roussy 4bis, CP 151, CH-1032 Romanel-sur-Lausanne | adresse non confirmée (à chercher sur leur site officiel) | Brouillon sans destinataire |
+| Bible du Semeur | Biblica, Inc. (Palmer Lake, Colorado) | formulaire en ligne : https://www.biblica.com/permission-request-form/ (hors Amérique du Nord et droits électroniques : bureau de Palmer Lake) | Formulaire officiel |
+
+Trois brouillons sont prêts dans Gmail (Société biblique française, Alliance biblique française, Société biblique de Genève).
+Pour la Bible du Semeur : remplir le formulaire de Biblica en reprenant le texte du modèle ci-dessus.
