@@ -1,420 +1,421 @@
 {
-  "id": "classique-murray-24-en-mon-nom",
-  "titre": "« En mon nom »",
-  "resume": "Prier au nom de Jésus, ce n'est pas ajouter une formule à la fin. C'est prier comme quelqu'un qui est uni à lui. Andrew Murray explique ce que veut dire porter le nom d'un autre, avec trois images simples : l'employé, le fils, l'épouse.",
-  "image": "/assets/objets-bibliques/croix-sur-colline.webp",
-  "verset_de_base": "Jn 14:13-14",
-  "lecture_minutes": 12,
-  "titre_original": "With Christ in the School of Prayer, vingt-quatrième leçon : « In my Name », or, the All-prevailing Plea",
-  "objectifs": [
-    "Comprendre ce que veut dire « prier au nom de Jésus ».",
-    "Voir pourquoi un nom donne un droit : par le travail, par la famille, par l'amour.",
-    "Comprendre que la place du nom de Jésus dans ma vie décide de sa place dans mes prières.",
-    "Savoir quoi faire dès aujourd'hui pour prier vraiment en son nom."
-  ],
-  "introduction": "Jésus a dit une chose énorme. « Tout ce que vous demanderez en mon nom, je le ferai » (Jean 14:13). Tout. Il ne met pas de limite.\n\nEt pourtant, beaucoup de chrétiens prient « au nom de Jésus » sans rien voir venir. Ils disent les mots à la fin de la prière, comme on signe une lettre. Puis rien.\n\nOù est le problème ? Andrew Murray répond dans cette leçon. Le problème n'est pas dans la promesse. Il est dans ce que nous mettons derrière ces mots.",
-  "sections": [
+ "id": "classique-murray-24-en-mon-nom",
+ "titre": "« En mon nom »",
+ "resume": "Prier au nom de Jésus, ce n'est pas ajouter une formule à la fin. C'est prier comme quelqu'un qui est uni à lui. Andrew Murray explique ce que veut dire porter le nom d'un autre, avec trois images simples : l'employé, le fils, l'épouse.",
+ "image": "/assets/objets-bibliques/croix-sur-colline.webp",
+ "verset_de_base": "Jn 14:13-14",
+ "lecture_minutes": 12,
+ "titre_original": "With Christ in the School of Prayer, vingt-quatrième leçon : « In my Name », or, the All-prevailing Plea",
+ "objectifs": [
+  "Comprendre ce que veut dire « prier au nom de Jésus ».",
+  "Voir pourquoi un nom donne un droit : par le travail, par la famille, par l'amour.",
+  "Comprendre que la place du nom de Jésus dans ma vie décide de sa place dans mes prières.",
+  "Savoir quoi faire dès aujourd'hui pour prier vraiment en son nom."
+ ],
+ "introduction": "Jésus a dit une chose énorme. « Tout ce que vous demanderez en mon nom, je le ferai » (Jean 14:13). Tout. Il ne met pas de limite.\n\nEt pourtant, beaucoup de chrétiens prient « au nom de Jésus » sans rien voir venir. Ils disent les mots à la fin de la prière, comme on signe une lettre. Puis rien.\n\nOù est le problème ? Andrew Murray répond dans cette leçon. Le problème n'est pas dans la promesse. Il est dans ce que nous mettons derrière ces mots.",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "Un nom, c'est quelqu'un",
+   "references": [
+    "Jn 16:24",
+    "Mt 18:20"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "Un nom, c'est quelqu'un",
-      "references": [
-        "Jn 16:24",
-        "Mt 18:20"
-      ],
-      "blocs": [
-        {
-          "sous_titre": "Jésus répète ce mot à la fin"
-        },
-        {
-          "texte": "Avant ses derniers jours, Jésus n'avait jamais dit « demandez en mon nom ». Les disciples ne priaient pas comme ça."
-        },
-        {
-          "texte": "Puis vient le dernier soir. Il va mourir. Il leur parle une dernière fois. Et là, il répète ce mot encore et encore : en mon nom, en mon nom, en mon nom. À chaque fois, il y attache une promesse sans limite : « tout ce que », « ce que vous voudrez »."
-        },
-        {
-          "texte": "C'est sa manière de leur dire : voilà votre seule carte. Mais elle suffit pour tout."
-        },
-        {
-          "sous_titre": "Qu'est-ce qu'un nom ?"
-        },
-        {
-          "texte": "Prends le nom de quelqu'un que tu connais bien. Quand on le prononce, tu ne penses pas à des lettres. Tu vois la personne. Tu revois son visage, sa façon de parler, ce qu'elle t'a fait de bien ou de mal."
-        },
-        {
-          "texte": "Un nom n'est pas une étiquette. Un nom fait venir quelqu'un devant toi."
-        },
-        {
-          "texte": "Quand on dit le nom d'un chef, on pense à son autorité. On pense à ce qu'il peut faire, à ceux qui lui obéissent. Son nom porte sa puissance."
-        },
-        {
-          "texte": "C'est pareil pour Jésus. Son nom porte tout ce qu'il est. Tout ce qu'il a fait à la croix. Tout ce qu'il fait encore aujourd'hui pour nous auprès du Père."
-        }
-      ]
+     "sous_titre": "Jésus répète ce mot à la fin"
     },
     {
-      "numero": "2",
-      "titre": "Porter le nom d'un autre",
-      "references": [
-        "Col 3:17",
-        "Ph 2:9-11"
-      ],
-      "blocs": [
-        {
-          "sous_titre": "Agir au nom de quelqu'un"
-        },
-        {
-          "texte": "Que veut dire faire une chose au nom d'un autre ? Cela veut dire agir à sa place, avec son autorité."
-        },
-        {
-          "texte": "Mais réfléchis. On ne donne pas son nom à n'importe qui. Si je te confie mon nom, c'est que je te fais confiance. C'est que nous voulons la même chose."
-        },
-        {
-          "texte": "Regarde ce qui se passe au quartier. Un homme part en voyage. Il laisse sa boutique à quelqu'un. À qui ? Pas au premier venu. Il la laisse à celui qui pense comme lui, qui veut que la boutique marche autant que lui."
-        },
-        {
-          "texte": "Voilà la clé. Un nom se prête quand deux personnes ont le même intérêt."
-        },
-        {
-          "sous_titre": "Trois images pour comprendre"
-        },
-        {
-          "texte": "Murray donne trois exemples. Ils vont du plus faible au plus fort. Suis-les bien, parce qu'ils expliquent tout."
-        }
-      ]
+     "texte": "Avant ses derniers jours, Jésus n'avait jamais dit « demandez en mon nom ». Les disciples ne priaient pas comme ça."
     },
     {
-      "numero": "3",
-      "titre": "Première image : l'employé",
-      "references": [
-        "Mt 25:14",
-        "1 Co 4:1-2"
-      ],
-      "blocs": [
-        {
-          "texte": "Un commerçant part en voyage pour six mois. Avant de partir, il donne une procuration à son employé de confiance. Avec ce papier, l'employé peut retirer de l'argent à la banque, signer des commandes, payer des fournisseurs. Tout cela au nom du patron."
-        },
-        {
-          "texte": "Pourquoi le patron accepte-t-il ? Parce que l'employé ne travaille pas pour lui-même. Il travaille pour la boutique. Il a abandonné ses propres affaires pour s'occuper de celles de son patron."
-        },
-        {
-          "texte": "Le patron peut dormir tranquille. Son employé ne va pas détourner l'argent, parce qu'il veut la même chose que lui."
-        },
-        {
-          "texte": "Tu vois le lien avec la prière ? Si j'ai abandonné mes propres projets pour m'occuper des affaires de Jésus, alors son nom marche dans ma bouche. Mais si je garde mes affaires d'un côté et les siennes de l'autre, son nom devient un mot vide."
-        },
-        {
-          "texte": "Cette première image reste faible. L'employé n'est qu'un employé. Il peut partir demain. Allons plus loin."
-        }
-      ]
+     "texte": "Puis vient le dernier soir. Il va mourir. Il leur parle une dernière fois. Et là, il répète ce mot encore et encore : en mon nom, en mon nom, en mon nom. À chaque fois, il y attache une promesse sans limite : « tout ce que », « ce que vous voudrez »."
     },
     {
-      "numero": "4",
-      "titre": "Deuxième image : le fils",
-      "references": [
-        "Ga 4:6-7",
-        "1 Co 6:17"
-      ],
-      "blocs": [
-        {
-          "texte": "L'employé et le patron sont liés par un papier. Mais le fils et le père sont liés par le sang."
-        },
-        {
-          "texte": "Un enfant porte le nom de son père sans avoir rien signé. Il le porte parce qu'il est né de lui. C'est la vie du père qui coule en lui. Personne ne peut lui retirer ce nom."
-        },
-        {
-          "texte": "Et ce nom lui ouvre des portes. Entre dans un village où ton père est connu, dis son nom, et on te reçoit. Ce n'est pas toi qu'on reçoit. C'est lui, à travers toi."
-        },
-        {
-          "texte": "Voilà ce que Dieu a fait pour nous. Nous sommes nés de nouveau. Sa vie est en nous. Nous portons le nom du Fils parce que nous avons sa nature."
-        },
-        {
-          "texte": "Andrew Jukes l'a dit d'une manière forte : demander au nom de Jésus, c'est demander selon sa nature. Pas à la fin de la prière, mais dans la prière elle-même. Si ma demande ressemble à Jésus, elle est à son nom. Si elle ne lui ressemble pas, dire son nom à la fin n'y change rien."
-        },
-        {
-          "texte": "Fais le test. Ta demande est-elle pleine d'amour ? Cherche-t-elle le bien des autres ou seulement le tien ? Est-ce que Jésus signerait cette prière ?"
-        }
-      ]
+     "texte": "C'est sa manière de leur dire : voilà votre seule carte. Mais elle suffit pour tout."
     },
     {
-      "numero": "5",
-      "titre": "Troisième image : l'épouse",
-      "references": [
-        "Ép 5:25-32",
-        "Os 2:21-22"
-      ],
-      "blocs": [
-        {
-          "texte": "La dernière image est la plus forte. Ici, ce n'est plus le travail. Ce n'est plus la naissance. C'est l'amour."
-        },
-        {
-          "texte": "Une femme pauvre épouse un homme riche. Le jour du mariage, elle laisse son nom de jeune fille. Elle prend le sien. Et à partir de ce jour, elle peut tout demander en son nom."
-        },
-        {
-          "texte": "Elle va à la banque avec ce nom. Elle entre dans la maison avec ce nom. Ce qui était à lui est maintenant à elle. Elle ne mendie pas : elle est chez elle."
-        },
-        {
-          "texte": "Pourquoi ? Parce qu'elle s'est donnée à lui, et lui à elle. Ils ne font plus deux vies séparées. Ils en font une seule."
-        },
-        {
-          "texte": "La Bible dit que l'Église est l'épouse de Christ. Ce n'est pas une belle phrase. C'est la base de notre droit de prier. Nous nous sommes donnés à lui. Il s'est donné à nous. Son nom est devenu notre nom."
-        }
-      ]
+     "sous_titre": "Qu'est-ce qu'un nom ?"
     },
     {
-      "numero": "6",
-      "titre": "Jésus n'est pas loin",
-      "references": [
-        "Hé 7:25",
-        "1 Jn 2:1"
-      ],
-      "blocs": [
-        {
-          "texte": "Beaucoup de gens imaginent la prière ainsi : je suis en bas, Dieu est en haut, et j'envoie un message en donnant le nom de Jésus pour être écouté. Comme on donne le nom d'un ami pour entrer quelque part."
-        },
-        {
-          "texte": "Ce n'est pas cela. Jésus n'est pas absent. Il est là, debout devant le Père, en ce moment même."
-        },
-        {
-          "texte": "Quand tu pries, il ne reçoit pas ton message plus tard. Il est déjà auprès du Père. Il parle pour toi pendant que tu parles. La Bible dit qu'il est toujours vivant pour intercéder pour nous (Hébreux 7:25)."
-        },
-        {
-          "texte": "Alors prier en son nom, ce n'est pas crier vers quelqu'un de très loin. C'est se joindre à quelqu'un qui est déjà en train de parler pour toi."
-        }
-      ]
+     "texte": "Prends le nom de quelqu'un que tu connais bien. Quand on le prononce, tu ne penses pas à des lettres. Tu vois la personne. Tu revois son visage, sa façon de parler, ce qu'elle t'a fait de bien ou de mal."
     },
     {
-      "numero": "7",
-      "titre": "La place du nom dans ma vie",
-      "references": [
-        "Mi 4:5",
-        "Ac 15:26"
-      ],
-      "blocs": [
-        {
-          "sous_titre": "Ce qui décide de tout"
-        },
-        {
-          "texte": "Voici la phrase la plus importante de cette leçon. Retiens-la."
-        },
-        {
-          "verset": "Mi 4:5"
-        },
-        {
-          "texte": "La force que le nom de Jésus a dans ma vie, c'est la force qu'il aura dans ma prière."
-        },
-        {
-          "texte": "Tu comprends ? Ce n'est pas une question de technique. Ce n'est pas une question de mots. C'est une question de place."
-        },
-        {
-          "texte": "Si le nom de Jésus commande ma semaine, il commandera dans ma prière. Si le nom de Jésus ne commande rien chez moi du lundi au samedi, il ne commandera rien le dimanche quand je prie."
-        },
-        {
-          "sous_titre": "Faites tout en son nom"
-        },
-        {
-          "texte": "Paul l'écrit simplement : « Quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus » (Colossiens 3:17). Tout. Pas seulement la prière."
-        },
-        {
-          "texte": "Ton travail au nom de Jésus. Ta manière de parler à ta femme au nom de Jésus. Ta façon de rendre la monnaie au nom de Jésus. Ta patience dans l'embouteillage au nom de Jésus."
-        },
-        {
-          "texte": "Celui qui vit ainsi toute la semaine n'a pas besoin de forcer sa prière. Son nom est déjà dans sa bouche, parce qu'il était déjà dans ses mains."
-        }
-      ]
+     "texte": "Un nom n'est pas une étiquette. Un nom fait venir quelqu'un devant toi."
     },
     {
-      "numero": "8",
-      "titre": "Une promesse qu'il faut prendre au mot",
-      "references": [
-        "Ac 3:6",
-        "Ac 4:12"
-      ],
-      "blocs": [
-        {
-          "sous_titre": "N'affaiblis pas la promesse"
-        },
-        {
-          "texte": "« Tout ce que vous demanderez en mon nom, je le ferai. » Jésus pensait vraiment ce qu'il disait."
-        },
-        {
-          "texte": "Beaucoup de chrétiens ont essayé de réduire cette phrase. Ils la trouvaient trop large. Ils disaient : Dieu ne peut quand même pas promettre tout à tout le monde."
-        },
-        {
-          "texte": "Mais réfléchis. Cette promesse se protège toute seule. Elle n'a pas besoin qu'on la rabote."
-        },
-        {
-          "texte": "Comment ? Par le nom lui-même. Celui qui n'est pas uni à Jésus ne peut pas vraiment prier en son nom. Il peut dire les mots, mais les mots ne portent rien. Et celui qui est uni à Jésus ne demandera pas des choses contraires à Jésus. Sa nature l'en empêche."
-        },
-        {
-          "texte": "La serrure est dans le nom. Pas besoin d'ajouter des conditions."
-        },
-        {
-          "sous_titre": "Ce que cela ouvre"
-        },
-        {
-          "texte": "Disciple de Jésus, laisse cette leçon descendre dans ton cœur. Le Maître dit : prie seulement en mon nom, et tu recevras."
-        },
-        {
-          "texte": "Le ciel t'est ouvert. Les richesses du monde spirituel sont à ta disposition, pour toi et pour les autres."
-        },
-        {
-          "texte": "Alors ne reste pas petit. Demande pour ta famille. Demande pour ton quartier. Demande pour ceux qui ne connaissent pas Jésus. Il n'y a de salut en aucun autre nom (Actes 4:12)."
-        }
-      ]
+     "texte": "Quand on dit le nom d'un chef, on pense à son autorité. On pense à ce qu'il peut faire, à ceux qui lui obéissent. Son nom porte sa puissance."
     },
     {
-      "numero": "9",
-      "titre": "Que faire dès aujourd'hui",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "Cette leçon ne sert à rien si elle reste dans ta tête. Voici quatre choses à faire, dans l'ordre."
-        },
-        {
-          "texte": "Premièrement, arrête de mettre « au nom de Jésus » à la fin par habitude. Demande-toi d'abord : est-ce que cette demande ressemble à Jésus ?"
-        },
-        {
-          "texte": "Deuxièmement, choisis une chose à faire aujourd'hui au nom de Jésus. Une seule. Un service, un pardon, un travail bien fait. Fais-la pour lui."
-        },
-        {
-          "texte": "Troisièmement, regarde ta semaine. Y a-t-il un endroit où le nom de Jésus ne commande rien ? Ton argent ? Ta colère ? Ton téléphone ? Remets cet endroit sous son nom."
-        },
-        {
-          "texte": "Quatrièmement, prie grand. Prends une personne qui ne connaît pas Jésus et demande son salut au nom de Jésus, chaque jour, cette semaine."
-        }
-      ]
-    },
-    {
-      "numero": "10",
-      "titre": "La prière d'Andrew Murray",
-      "references": [
-        "Jn 14:26"
-      ],
-      "blocs": [
-        {
-          "texte": "Seigneur, apprends-nous à prier."
-        },
-        {
-          "texte": "Seigneur béni, chacune de tes leçons est si profonde que si j'apprenais seulement celle-ci, je saurais prier comme il faut."
-        },
-        {
-          "texte": "Apprends-moi à tenir ferme ta promesse : tout ce que nous demandons en ton nom, tu le fais, et le Père le donne. Je ne comprends pas encore tout. Je ne vis pas encore tout. Mais je veux apprendre."
-        },
-        {
-          "texte": "Seigneur, que ton Saint-Esprit me l'enseigne. Tu as dit de lui : « Le Consolateur, l'Esprit-Saint, que le Père enverra en mon nom. » Il sait ce que c'est que d'être envoyé du ciel en ton nom. Qu'il me montre la puissance de ce nom dans ma vie."
-        },
-        {
-          "texte": "Seigneur Jésus, apprends-moi à prier en ton nom. Amen."
-        }
-      ]
+     "texte": "C'est pareil pour Jésus. Son nom porte tout ce qu'il est. Tout ce qu'il a fait à la croix. Tout ce qu'il fait encore aujourd'hui pour nous auprès du Père."
     }
-  ],
-  "sujets": [
+   ]
+  },
+  {
+   "numero": "2",
+   "titre": "Porter le nom d'un autre",
+   "references": [
+    "Col 3:17",
+    "Ph 2:9-11"
+   ],
+   "blocs": [
     {
-      "titre": "Tout faire en son nom",
-      "texte": "Prions pour vivre toute cette journée au nom du Seigneur Jésus, dans le travail comme dans les paroles (Colossiens 3:17)."
+     "sous_titre": "Agir au nom de quelqu'un"
     },
     {
-      "titre": "Selon sa nature",
-      "texte": "Prions pour que nos demandes ressemblent à Jésus : l'amour, l'oubli de soi, la volonté du Père (Jean 14:13)."
+     "texte": "Que veut dire faire une chose au nom d'un autre ? Cela veut dire agir à sa place, avec son autorité."
     },
     {
-      "titre": "Pour ceux qui ne le connaissent pas",
-      "texte": "Prions au nom de Jésus pour le salut d'une personne précise et pour notre quartier, car il n'y a de salut en aucun autre nom (Actes 4:12)."
+     "texte": "Mais réfléchis. On ne donne pas son nom à n'importe qui. Si je te confie mon nom, c'est que je te fais confiance. C'est que nous voulons la même chose."
+    },
+    {
+     "texte": "Regarde ce qui se passe au quartier. Un homme part en voyage. Il laisse sa boutique à quelqu'un. À qui ? Pas au premier venu. Il la laisse à celui qui pense comme lui, qui veut que la boutique marche autant que lui."
+    },
+    {
+     "texte": "Voilà la clé. Un nom se prête quand deux personnes ont le même intérêt."
+    },
+    {
+     "sous_titre": "Trois images pour comprendre"
+    },
+    {
+     "texte": "Murray donne trois exemples. Ils vont du plus faible au plus fort. Suis-les bien, parce qu'ils expliquent tout."
     }
-  ],
-  "questions": [
+   ]
+  },
+  {
+   "numero": "3",
+   "titre": "Première image : l'employé",
+   "references": [
+    "Mt 25:14",
+    "1 Co 4:1-2"
+   ],
+   "blocs": [
     {
-      "question": "Que veut dire « prier au nom de Jésus » ?",
-      "choix": [
-        "Ajouter cette formule à la fin de la prière",
-        "Prier en étant uni à Jésus, avec des demandes qui lui ressemblent",
-        "Prier très fort"
-      ],
-      "reponse": 1,
-      "explication": "Jean 14:13.",
-      "section": "2"
+     "texte": "Un commerçant part en voyage pour six mois. Avant de partir, il donne une procuration à son employé de confiance. Avec ce papier, l'employé peut retirer de l'argent à la banque, signer des commandes, payer des fournisseurs. Tout cela au nom du patron."
     },
     {
-      "question": "Dans l'image de l'employé, pourquoi le patron lui confie-t-il son nom ?",
-      "choix": [
-        "Parce qu'il est son parent",
-        "Parce qu'il a abandonné ses propres affaires pour celles du patron",
-        "Parce qu'il a payé"
-      ],
-      "reponse": 1,
-      "explication": "Il veut la même chose que son patron.",
-      "section": "3"
+     "texte": "Pourquoi le patron accepte-t-il ? Parce que l'employé ne travaille pas pour lui-même. Il travaille pour la boutique. Il a abandonné ses propres affaires pour s'occuper de celles de son patron."
     },
     {
-      "question": "Qu'est-ce qui donne au fils le droit de porter le nom de son père ?",
-      "choix": [
-        "Un papier signé",
-        "Il est né de lui : c'est la vie du père qui est en lui",
-        "Son travail"
-      ],
-      "reponse": 1,
-      "explication": "Galates 4:6-7.",
-      "section": "4"
+     "texte": "Le patron peut dormir tranquille. Son employé ne va pas détourner l'argent, parce qu'il veut la même chose que lui."
     },
     {
-      "question": "Pourquoi l'image de l'épouse est-elle la plus forte des trois ?",
-      "choix": [
-        "Parce que c'est la plus longue",
-        "Parce que les deux se donnent l'un à l'autre : c'est l'amour, pas le travail ni la naissance",
-        "Parce qu'elle est riche"
-      ],
-      "reponse": 1,
-      "explication": "Éphésiens 5:25-32.",
-      "section": "5"
+     "texte": "Tu vois le lien avec la prière ? Si j'ai abandonné mes propres projets pour m'occuper des affaires de Jésus, alors son nom marche dans ma bouche. Mais si je garde mes affaires d'un côté et les siennes de l'autre, son nom devient un mot vide."
     },
     {
-      "question": "Où est Jésus pendant que tu pries ?",
-      "choix": [
-        "Très loin, il reçoit ton message plus tard",
-        "Debout devant le Père, en train d'intercéder pour toi",
-        "Il attend le dimanche"
-      ],
-      "reponse": 1,
-      "explication": "Hébreux 7:25.",
-      "section": "6"
-    },
-    {
-      "question": "Quelle est la phrase la plus importante de cette leçon ?",
-      "choix": [
-        "Il faut prier longtemps",
-        "La force que le nom de Jésus a dans ma vie, c'est la force qu'il aura dans ma prière",
-        "Il faut prier à genoux"
-      ],
-      "reponse": 1,
-      "explication": "C'est une question de place, pas de technique.",
-      "section": "7"
-    },
-    {
-      "question": "Pourquoi la promesse « tout ce que vous demanderez » n'est-elle pas dangereuse ?",
-      "choix": [
-        "Parce que Dieu refuse souvent",
-        "Parce que celui qui est uni à Jésus ne demandera pas le contraire de Jésus",
-        "Parce qu'elle est symbolique"
-      ],
-      "reponse": 1,
-      "explication": "La serrure est dans le nom lui-même.",
-      "section": "8"
+     "texte": "Cette première image reste faible. L'employé n'est qu'un employé. Il peut partir demain. Allons plus loin."
     }
-  ],
-  "devoir": [
-    "Choisis une seule chose à faire aujourd'hui au nom de Jésus, et fais-la pour lui.",
-    "Trouve un endroit de ta semaine où le nom de Jésus ne commande rien, et remets-le sous son nom.",
-    "Prie chaque jour cette semaine pour le salut d'une personne précise, au nom de Jésus."
-  ],
-  "prieres_liees": [],
-  "auteur": "Andrew Murray",
-  "serie": "À l'école de la prière",
-  "theme": "Prière",
-  "theme_auteur": "Prière",
-  "autorisation": "domaine_public",
-  "date_ajout": "2026-11-25",
-  "relu": false,
-  "source": "Andrew Murray, « With Christ in the School of Prayer » (1885), vingt-quatrième leçon. Texte anglais du domaine public (Christian Classics Ethereal Library). Les notes citent Adolph Saphir et Andrew Jukes.",
-  "traduction": "Adaptation en français simple réalisée pour Yeshaya (avec l'aide d'une IA), à relire. Ce n'est pas une traduction mot à mot : les phrases d'Andrew Murray, très longues, ont été coupées et redites avec des mots d'aujourd'hui, et des exemples de la vie courante ont été ajoutés. Les idées, l'ordre et les images de l'auteur (l'employé, le fils, l'épouse) sont gardés. Les citations bibliques sont données dans la version Louis Segond 1910."
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Deuxième image : le fils",
+   "references": [
+    "Ga 4:6-7",
+    "1 Co 6:17"
+   ],
+   "blocs": [
+    {
+     "texte": "L'employé et le patron sont liés par un papier. Mais le fils et le père sont liés par le sang."
+    },
+    {
+     "texte": "Un enfant porte le nom de son père sans avoir rien signé. Il le porte parce qu'il est né de lui. C'est la vie du père qui coule en lui. Personne ne peut lui retirer ce nom."
+    },
+    {
+     "texte": "Et ce nom lui ouvre des portes. Entre dans un village où ton père est connu, dis son nom, et on te reçoit. Ce n'est pas toi qu'on reçoit. C'est lui, à travers toi."
+    },
+    {
+     "texte": "Voilà ce que Dieu a fait pour nous. Nous sommes nés de nouveau. Sa vie est en nous. Nous portons le nom du Fils parce que nous avons sa nature."
+    },
+    {
+     "texte": "Andrew Jukes l'a dit d'une manière forte : demander au nom de Jésus, c'est demander selon sa nature. Pas à la fin de la prière, mais dans la prière elle-même. Si ma demande ressemble à Jésus, elle est à son nom. Si elle ne lui ressemble pas, dire son nom à la fin n'y change rien."
+    },
+    {
+     "texte": "Fais le test. Ta demande est-elle pleine d'amour ? Cherche-t-elle le bien des autres ou seulement le tien ? Est-ce que Jésus signerait cette prière ?"
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Troisième image : l'épouse",
+   "references": [
+    "Ép 5:25-32",
+    "Os 2:21-22"
+   ],
+   "blocs": [
+    {
+     "texte": "La dernière image est la plus forte. Ici, ce n'est plus le travail. Ce n'est plus la naissance. C'est l'amour."
+    },
+    {
+     "texte": "Une femme pauvre épouse un homme riche. Le jour du mariage, elle laisse son nom de jeune fille. Elle prend le sien. Et à partir de ce jour, elle peut tout demander en son nom."
+    },
+    {
+     "texte": "Elle va à la banque avec ce nom. Elle entre dans la maison avec ce nom. Ce qui était à lui est maintenant à elle. Elle ne mendie pas : elle est chez elle."
+    },
+    {
+     "texte": "Pourquoi ? Parce qu'elle s'est donnée à lui, et lui à elle. Ils ne font plus deux vies séparées. Ils en font une seule."
+    },
+    {
+     "texte": "La Bible dit que l'Église est l'épouse de Christ. Ce n'est pas une belle phrase. C'est la base de notre droit de prier. Nous nous sommes donnés à lui. Il s'est donné à nous. Son nom est devenu notre nom."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Jésus n'est pas loin",
+   "references": [
+    "Hé 7:25",
+    "1 Jn 2:1"
+   ],
+   "blocs": [
+    {
+     "texte": "Beaucoup de gens imaginent la prière ainsi : je suis en bas, Dieu est en haut, et j'envoie un message en donnant le nom de Jésus pour être écouté. Comme on donne le nom d'un ami pour entrer quelque part."
+    },
+    {
+     "texte": "Ce n'est pas cela. Jésus n'est pas absent. Il est là, debout devant le Père, en ce moment même."
+    },
+    {
+     "texte": "Quand tu pries, il ne reçoit pas ton message plus tard. Il est déjà auprès du Père. Il parle pour toi pendant que tu parles. La Bible dit qu'il est toujours vivant pour intercéder pour nous (Hébreux 7:25)."
+    },
+    {
+     "texte": "Alors prier en son nom, ce n'est pas crier vers quelqu'un de très loin. C'est se joindre à quelqu'un qui est déjà en train de parler pour toi."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "La place du nom dans ma vie",
+   "references": [
+    "Mi 4:5",
+    "Ac 15:26"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Ce qui décide de tout"
+    },
+    {
+     "texte": "Voici la phrase la plus importante de cette leçon. Retiens-la."
+    },
+    {
+     "verset": "Mi 4:5"
+    },
+    {
+     "texte": "La force que le nom de Jésus a dans ma vie, c'est la force qu'il aura dans ma prière."
+    },
+    {
+     "texte": "Tu comprends ? Ce n'est pas une question de technique. Ce n'est pas une question de mots. C'est une question de place."
+    },
+    {
+     "texte": "Si le nom de Jésus commande ma semaine, il commandera dans ma prière. Si le nom de Jésus ne commande rien chez moi du lundi au samedi, il ne commandera rien le dimanche quand je prie."
+    },
+    {
+     "sous_titre": "Faites tout en son nom"
+    },
+    {
+     "texte": "Paul l'écrit simplement : « Quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus » (Colossiens 3:17). Tout. Pas seulement la prière."
+    },
+    {
+     "texte": "Ton travail au nom de Jésus. Ta manière de parler à ta femme au nom de Jésus. Ta façon de rendre la monnaie au nom de Jésus. Ta patience dans l'embouteillage au nom de Jésus."
+    },
+    {
+     "texte": "Celui qui vit ainsi toute la semaine n'a pas besoin de forcer sa prière. Son nom est déjà dans sa bouche, parce qu'il était déjà dans ses mains."
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Une promesse qu'il faut prendre au mot",
+   "references": [
+    "Ac 3:6",
+    "Ac 4:12"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "N'affaiblis pas la promesse"
+    },
+    {
+     "texte": "« Tout ce que vous demanderez en mon nom, je le ferai. » Jésus pensait vraiment ce qu'il disait."
+    },
+    {
+     "texte": "Beaucoup de chrétiens ont essayé de réduire cette phrase. Ils la trouvaient trop large. Ils disaient : Dieu ne peut quand même pas promettre tout à tout le monde."
+    },
+    {
+     "texte": "Mais réfléchis. Cette promesse se protège toute seule. Elle n'a pas besoin qu'on la rabote."
+    },
+    {
+     "texte": "Comment ? Par le nom lui-même. Celui qui n'est pas uni à Jésus ne peut pas vraiment prier en son nom. Il peut dire les mots, mais les mots ne portent rien. Et celui qui est uni à Jésus ne demandera pas des choses contraires à Jésus. Sa nature l'en empêche."
+    },
+    {
+     "texte": "La serrure est dans le nom. Pas besoin d'ajouter des conditions."
+    },
+    {
+     "sous_titre": "Ce que cela ouvre"
+    },
+    {
+     "texte": "Disciple de Jésus, laisse cette leçon descendre dans ton cœur. Le Maître dit : prie seulement en mon nom, et tu recevras."
+    },
+    {
+     "texte": "Le ciel t'est ouvert. Les richesses du monde spirituel sont à ta disposition, pour toi et pour les autres."
+    },
+    {
+     "texte": "Alors ne reste pas petit. Demande pour ta famille. Demande pour ton quartier. Demande pour ceux qui ne connaissent pas Jésus. Il n'y a de salut en aucun autre nom (Actes 4:12)."
+    }
+   ]
+  },
+  {
+   "numero": "9",
+   "titre": "Que faire dès aujourd'hui",
+   "references": [],
+   "blocs": [
+    {
+     "texte": "Cette leçon ne sert à rien si elle reste dans ta tête. Voici quatre choses à faire, dans l'ordre."
+    },
+    {
+     "texte": "Premièrement, arrête de mettre « au nom de Jésus » à la fin par habitude. Demande-toi d'abord : est-ce que cette demande ressemble à Jésus ?"
+    },
+    {
+     "texte": "Deuxièmement, choisis une chose à faire aujourd'hui au nom de Jésus. Une seule. Un service, un pardon, un travail bien fait. Fais-la pour lui."
+    },
+    {
+     "texte": "Troisièmement, regarde ta semaine. Y a-t-il un endroit où le nom de Jésus ne commande rien ? Ton argent ? Ta colère ? Ton téléphone ? Remets cet endroit sous son nom."
+    },
+    {
+     "texte": "Quatrièmement, prie grand. Prends une personne qui ne connaît pas Jésus et demande son salut au nom de Jésus, chaque jour, cette semaine."
+    }
+   ]
+  },
+  {
+   "numero": "10",
+   "titre": "La prière d'Andrew Murray",
+   "references": [
+    "Jn 14:26"
+   ],
+   "blocs": [
+    {
+     "texte": "Seigneur, apprends-nous à prier."
+    },
+    {
+     "texte": "Seigneur béni, chacune de tes leçons est si profonde que si j'apprenais seulement celle-ci, je saurais prier comme il faut."
+    },
+    {
+     "texte": "Apprends-moi à tenir ferme ta promesse : tout ce que nous demandons en ton nom, tu le fais, et le Père le donne. Je ne comprends pas encore tout. Je ne vis pas encore tout. Mais je veux apprendre."
+    },
+    {
+     "texte": "Seigneur, que ton Saint-Esprit me l'enseigne. Tu as dit de lui : « Le Consolateur, l'Esprit-Saint, que le Père enverra en mon nom. » Il sait ce que c'est que d'être envoyé du ciel en ton nom. Qu'il me montre la puissance de ce nom dans ma vie."
+    },
+    {
+     "texte": "Seigneur Jésus, apprends-moi à prier en ton nom. Amen."
+    }
+   ]
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Tout faire en son nom",
+   "texte": "Prions pour vivre toute cette journée au nom du Seigneur Jésus, dans le travail comme dans les paroles (Colossiens 3:17)."
+  },
+  {
+   "titre": "Selon sa nature",
+   "texte": "Prions pour que nos demandes ressemblent à Jésus : l'amour, l'oubli de soi, la volonté du Père (Jean 14:13)."
+  },
+  {
+   "titre": "Pour ceux qui ne le connaissent pas",
+   "texte": "Prions au nom de Jésus pour le salut d'une personne précise et pour notre quartier, car il n'y a de salut en aucun autre nom (Actes 4:12)."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Que veut dire « prier au nom de Jésus » ?",
+   "choix": [
+    "Ajouter cette formule à la fin de la prière",
+    "Prier en étant uni à Jésus, avec des demandes qui lui ressemblent",
+    "Prier très fort"
+   ],
+   "reponse": 1,
+   "explication": "Jean 14:13.",
+   "section": "2"
+  },
+  {
+   "question": "Dans l'image de l'employé, pourquoi le patron lui confie-t-il son nom ?",
+   "choix": [
+    "Parce qu'il est son parent",
+    "Parce qu'il a abandonné ses propres affaires pour celles du patron",
+    "Parce qu'il a payé"
+   ],
+   "reponse": 1,
+   "explication": "Il veut la même chose que son patron.",
+   "section": "3"
+  },
+  {
+   "question": "Qu'est-ce qui donne au fils le droit de porter le nom de son père ?",
+   "choix": [
+    "Un papier signé",
+    "Il est né de lui : c'est la vie du père qui est en lui",
+    "Son travail"
+   ],
+   "reponse": 1,
+   "explication": "Galates 4:6-7.",
+   "section": "4"
+  },
+  {
+   "question": "Pourquoi l'image de l'épouse est-elle la plus forte des trois ?",
+   "choix": [
+    "Parce que c'est la plus longue",
+    "Parce que les deux se donnent l'un à l'autre : c'est l'amour, pas le travail ni la naissance",
+    "Parce qu'elle est riche"
+   ],
+   "reponse": 1,
+   "explication": "Éphésiens 5:25-32.",
+   "section": "5"
+  },
+  {
+   "question": "Où est Jésus pendant que tu pries ?",
+   "choix": [
+    "Très loin, il reçoit ton message plus tard",
+    "Debout devant le Père, en train d'intercéder pour toi",
+    "Il attend le dimanche"
+   ],
+   "reponse": 1,
+   "explication": "Hébreux 7:25.",
+   "section": "6"
+  },
+  {
+   "question": "Quelle est la phrase la plus importante de cette leçon ?",
+   "choix": [
+    "Il faut prier longtemps",
+    "La force que le nom de Jésus a dans ma vie, c'est la force qu'il aura dans ma prière",
+    "Il faut prier à genoux"
+   ],
+   "reponse": 1,
+   "explication": "C'est une question de place, pas de technique.",
+   "section": "7"
+  },
+  {
+   "question": "Pourquoi la promesse « tout ce que vous demanderez » n'est-elle pas dangereuse ?",
+   "choix": [
+    "Parce que Dieu refuse souvent",
+    "Parce que celui qui est uni à Jésus ne demandera pas le contraire de Jésus",
+    "Parce qu'elle est symbolique"
+   ],
+   "reponse": 1,
+   "explication": "La serrure est dans le nom lui-même.",
+   "section": "8"
+  }
+ ],
+ "devoir": [
+  "Choisis une seule chose à faire aujourd'hui au nom de Jésus, et fais-la pour lui.",
+  "Trouve un endroit de ta semaine où le nom de Jésus ne commande rien, et remets-le sous son nom.",
+  "Prie chaque jour cette semaine pour le salut d'une personne précise, au nom de Jésus."
+ ],
+ "prieres_liees": [],
+ "auteur": "Andrew Murray",
+ "serie": "À l'école de la prière",
+ "theme": "Prière",
+ "theme_auteur": "Prière",
+ "autorisation": "domaine_public",
+ "date_ajout": "2026-11-25",
+ "relu": false,
+ "source": "Andrew Murray, « With Christ in the School of Prayer » (1885), vingt-quatrième leçon. Texte anglais du domaine public (Christian Classics Ethereal Library). Les notes citent Adolph Saphir et Andrew Jukes.",
+ "traduction": "Adaptation en français simple réalisée pour Yeshaya (avec l'aide d'une IA), à relire. Ce n'est pas une traduction mot à mot : les phrases d'Andrew Murray, très longues, ont été coupées et redites avec des mots d'aujourd'hui, et des exemples de la vie courante ont été ajoutés. Les idées, l'ordre et les images de l'auteur (l'employé, le fils, l'épouse) sont gardés. Les citations bibliques sont données dans la version Louis Segond 1910.",
+ "audio": "/audio/classique-murray-24-en-mon-nom.mp3"
 }
