@@ -1,0 +1,26 @@
+name: Fabriquer les audios
+# Se lance quand on modifie tools/audio/demande.txt sur cette branche (possible depuis le téléphone, sur github.com).
+on:
+  push:
+    branches: [ccr-485795c8-ead0ea]
+    paths: ['tools/audio/demande.txt']
+permissions:
+  contents: write
+jobs:
+  audios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: pip install piper-tts
+      - run: tools/audio/fabriquer.sh
+      - name: Ranger les audios dans le dépôt
+        run: |
+          git config user.name "audios-yeshaya"; git config user.email "audios@users.noreply.github.com"
+          printf 'tools/audio/.sortie\ntools/audio/.voix\n' >> .git/info/exclude
+          git add public/audio content/enseignements
+          git commit -m "Audios mp3 (voix libre Piper)" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"

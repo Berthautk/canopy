@@ -7,3 +7,5 @@ dist/
 .env.*
 # zips de livraison du design : trop lourds pour git, on garde les versions WebP dans /design
 *.zip
+tools/audio/.sortie
+tools/audio/.voix

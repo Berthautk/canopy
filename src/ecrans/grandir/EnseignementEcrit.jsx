@@ -6,9 +6,10 @@ import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { LienVideo } from '../../composants/LienVideo.jsx';
 import { useEffect, useState, useRef } from 'preact/hooks';
 import { lireAVoixHaute } from '../../audio/voix.js';
-import { chargerEnseignement } from '../../donnees/contenu.js';
+import { chargerEnseignement, AUDIOS } from '../../donnees/contenu.js';
 import { partager } from '../../outils/partage.js';
 import { SujetsACocher, blocsSujets } from '../priere/Veille.jsx';
+import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
 import { compter } from '../../donnees/mesure.js';
 import { marquerOuvert, marquerLu, retenirPartie, lectures } from '../../donnees/lectures.js';
 import { avancer, terminer } from '../../donnees/activites.js';
@@ -126,7 +127,17 @@ export function EnseignementEcrit({ id, ecouter }) {
       <p class="veille__theme" {...va(pos.titre)}>{e.resume}</p>
       {e.auteur && e.auteur !== 'Yeshaya' && <p class="auteur-ens">{e.auteur}{e.autorisation === 'oui' && <span class="ecouter__autorisation"><Icone nom="verifie" taille={14} /> Utilisé avec autorisation</span>}
         {e.autorisation === 'domaine_public' && <span class="ligne__desc">Domaine public · traduit de l'anglais</span>}</p>}
-      <BarreEcoute id={id} blocs={blocs} titre="Écouter l'enseignement" />
+      {AUDIOS[e.id] && (
+        <section class="carte barre-ecoute">
+          <div class="barre-ecoute__lancer" style="cursor:default">
+            <BoutonLecture piste={AUDIOS[e.id]} taille={44} />
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Écouter en audio</span>
+              <span class="ligne__desc">Continue avec l'écran éteint ou dans une autre application</span></span>
+            <BoutonTelecharger piste={AUDIOS[e.id]} compact />
+          </div>
+        </section>
+      )}
+      <BarreEcoute id={id} blocs={blocs} titre={AUDIOS[e.id] ? 'Lire avec surlignage' : "Écouter l'enseignement"} />
       <RepriseLecture id={e.id} total={e.sections.length} />
       <LienVideo url={e.video} duree={e.video_duree} auteur={e.auteur} />
       {e.verset_de_base && <div {...va(pos.base)}><CarteVerset reference={e.verset_de_base} /></div>}
