@@ -1,4 +1,5 @@
 import { useState } from 'preact/hooks';
+import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
@@ -102,7 +103,7 @@ export function Enseignements() {
   const [niv, setNiv] = useState(lireNiveau);
   const [vue, setVue] = useState('themes');
   const [q, setQ] = useState(() => route.valeur.params.q || '');
-  const p = useSignal(parcours), { lus, dernier } = useSignal(lectures);
+  const p = useSignal(parcours), { lus, dernier, dernierLe } = useSignal(lectures);
   const choisir = (n) => { setNiv(n); try { localStorage.setItem('yeshaya:niveau-grandir', n); } catch {} };
   const N = NIVEAUX.find((x) => x.id === niv);
   const parId = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
@@ -127,13 +128,14 @@ export function Enseignements() {
       </> : <>
 
       {reprise && (
+        <Fermable cle="grandir-reprise" date={dernierLe} enfants={
         <a class="carte ligne carte-parcours" href={'#/grandir/enseignement/' + reprise.id} style="margin-top:12px">
           <img src={reprise.image} alt="" loading="lazy" />
           <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Reprendre</span>
             <span class="ligne__titre" style="display:block">{reprise.titre}</span>
             <span class="ligne__desc">Là où tu t'es arrêté</span></span>
           <Icone nom="chevron" taille={20} />
-        </a>
+        </a>} />
       )}
 
       <h2 class="titre-section">Choisis ton niveau</h2>
@@ -264,7 +266,7 @@ export function NiveauEnseignements({ id }) {
 // Écran 6 : Grandir. On ne voit que les blocs (Fondations, Maturité 1, 2…) ; chaque enseignement se cache derrière son bloc.
 // (Le suivi des nouveaux convertis, les parcours guidés et les outils de disciple sont dans « Plus ».)
 export function Grandir() {
-  const { lus, dernier } = useSignal(lectures), p = useSignal(parcours);
+  const { lus, dernier, dernierLe } = useSignal(lectures), p = useSignal(parcours);
   const [q, setQ] = useState('');
   const reprise = dernier && !lus.includes(dernier) ? ENSEIGNEMENTS.find((e) => e.id === dernier) : null;
   const cherche = (e) => { e.preventDefault(); if (q.trim()) aller('grandir/enseignements?q=' + encodeURIComponent(q.trim())); };
@@ -273,13 +275,14 @@ export function Grandir() {
       <Banniere image="/assets/photos/banniere-grandir.webp" titre="Grandir dans la foi" sous="Les enseignements pour t'affermir, niveau après niveau." />
 
       {reprise && (
+        <Fermable cle="grandir-reprise" date={dernierLe} enfants={
         <a class="carte ligne carte-parcours" href={'#/grandir/enseignement/' + reprise.id} style="margin-top:12px">
           <img src={reprise.image} alt="" loading="lazy" />
           <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Reprendre</span>
             <span class="ligne__titre" style="display:block">{reprise.titre}</span>
             <span class="ligne__desc">Là où tu t'es arrêté</span></span>
           <Icone nom="chevron" taille={20} />
-        </a>
+        </a>} />
       )}
 
       <h2 class="titre-section">Choisis ton niveau</h2>

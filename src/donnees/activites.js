@@ -26,19 +26,21 @@ export function avancer({ cle, type, titre, lien, fraction = 0, libelle = '' }) 
   const v = activites.valeur, a = v[cle], t = new Date().toISOString();
   if (a?.fini) return;
   if (!a) compter('commence', type);
-  sauver({ ...v, [cle]: { cle, type, titre, lien, fraction: Math.max(a?.fraction || 0, fraction), libelle: libelle || a?.libelle || '', debut: a?.debut || t, maj: t, fini: false } });
+  sauver({ ...v, [cle]: { cle, type, titre, lien, fraction: Math.max(a?.fraction || 0, fraction), libelle: libelle || a?.libelle || '', debut: a?.debut || t, maj: t, fini: false } });   // (une nouvelle activité réaffiche le rappel)
 }
 export function terminer(cle) {
   const v = activites.valeur, a = v[cle]; if (!a || a.fini) return;
   compter('termine', a.type);
   sauver({ ...v, [cle]: { ...a, fraction: 1, fini: true, finiLe: new Date().toISOString() } });
 }
+// Cacher un rappel de l'accueil sans toucher à « Ma fidélité » : l'activité reste comptée.
+export function masquer(cle) { const a = activites.valeur[cle]; if (a) sauver({ ...activites.valeur, [cle]: { ...a, masque: true } }); }
 export function oublier(cle) { const { [cle]: _, ...reste } = activites.valeur; sauver(reste); }
 
 const JOURS = 864e5;
-// Ce qui est commencé et pas fini (depuis moins de trois semaines), le plus récent d'abord.
-export const enCours = (v = activites.valeur, maintenant = Date.now()) =>
-  Object.values(v).filter((a) => !a.fini && maintenant - new Date(a.maj) < 21 * JOURS).sort((a, b) => b.maj.localeCompare(a.maj));
+// Ce qui est commencé et pas fini, le plus récent d'abord. Sur l'accueil : 7 jours au plus, et pas les rappels fermés.
+export const enCours = (v = activites.valeur, maintenant = Date.now(), jours = 7, avecMasques = false) =>
+  Object.values(v).filter((a) => !a.fini && (avecMasques || !a.masque) && maintenant - new Date(a.maj) < jours * JOURS).sort((a, b) => b.maj.localeCompare(a.maj));
 
 // Ma fidélité : sur les 30 derniers jours, combien de choses commencées, combien terminées.
 export function fidelite(v = activites.valeur, maintenant = Date.now()) {

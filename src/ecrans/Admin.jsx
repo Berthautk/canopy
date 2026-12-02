@@ -1,5 +1,7 @@
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../composants/Icone.jsx';
+import { partager, copier } from '../outils/partage.js';
+import { notifier } from '../composants/Notification.jsx';
 import { ENSEIGNEMENTS, PRIERES, VEILLES, COMBAT, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES } from '../donnees/contenu.js';
 
 // Espace administrateur : lecture des statistiques anonymes (mot de passe défini dans Cloudflare).
@@ -27,18 +29,20 @@ export function Admin() {
   const [jours, setJours] = useState(30);
   const [etat, setEtat] = useState({ charge: false });
 
-  async function charger(m = mdp) {
-    setEtat({ charge: true });
+  async function charger(m = mdp, silencieux = false) {
+    if (!silencieux) setEtat({ charge: true });
     try {
       const r = await fetch('/api/stats?jours=' + jours, { headers: { authorization: 'Bearer ' + m }, cache: 'no-store', signal: AbortSignal.timeout?.(20000) });
       const d = await r.json().catch(() => ({}));
-      if (!r.ok || !d.ok) { setEtat({ erreur: d.erreur || 'Service indisponible (' + r.status + ').' }); return; }
+      if (!r.ok || !d.ok) { if (!silencieux) setEtat({ erreur: d.erreur || 'Service indisponible (' + r.status + ').' }); return; }
       try { sessionStorage.setItem('yeshaya:admin', m); } catch {}
       const q = await fetch('/api/priere', { headers: { authorization: 'Bearer ' + m }, cache: 'no-store', signal: AbortSignal.timeout?.(20000) }).then((x) => x.json()).catch(() => ({}));
-      setEtat({ lignes: d.lignes, depuis: d.depuis, suivi: d.suivi, requetes: q.requetes || [] });
-    } catch (e) { setEtat({ erreur: e?.name === 'TimeoutError' ? 'Le serveur ne répond pas (20 s). Réessaie dans un moment.' : 'Pas de connexion internet.' }); }
+      setEtat({ lignes: d.lignes, depuis: d.depuis, suivi: d.suivi, presence: d.presence, debut: d.depuisLeDebut, majLe: new Date().toISOString(), requetes: q.requetes || [] });
+    } catch (e) { if (silencieux) return; setEtat({ erreur: e?.name === 'TimeoutError' ? 'Le serveur ne répond pas (20 s). Réessaie dans un moment.' : 'Pas de connexion internet.' }); }
   }
   useEffect(() => { if (mdp && etat.lignes) charger(); }, [jours]);
+  // Les chiffres du moment se rafraîchissent tout seuls toutes les 30 secondes.
+  useEffect(() => { if (!etat.lignes) return; const t = setInterval(() => charger(mdp, true), 30000); return () => clearInterval(t); }, [!!etat.lignes, mdp, jours]);
 
   if (!etat.lignes) return (
     <div class="page">
@@ -71,12 +75,55 @@ export function Admin() {
   const moyenneActifs = valeursActifs.length ? Math.round(valeursActifs.reduce((a, b) => a + b, 0) / valeursActifs.length) : 0;
   const maxJour = Math.max(1, ...jourListe.map(([, o]) => o.v));
 
+  // Le rapport en texte : tout ce que montre cette page, sans aucune donnée personnelle.
+  const rapport = () => {
+    const l = [];
+    const pr = etat.presence, su = etat.suivi, ligne = (nom, v) => l.push(`- ${nom} : ${v}`);
+    l.push(`RAPPORT YESHAYA · ${new Date().toLocaleString('fr-FR')} · période : ${jours} derniers jours (depuis le ${new Date(etat.depuis).toLocaleDateString('fr-FR')})`);
+    if (pr) { l.push('', 'EN CE MOMENT'); ligne('Personnes connectées maintenant', pr.enLigne); ligne('Pointe de connectés aujourd\'hui', pr.pointeAujourdhui); ligne('Minutes passées dans l\'application aujourd\'hui', pr.minutesAujourdhui);
+      if (pr.parHeure.length) ligne('Pointe par heure (heure du Cameroun)', pr.parHeure.map((h) => `${(+h.h + 1) % 24}h:${h.pointe}`).join(' ')); }
+    l.push('', 'AUDIENCE');
+    if (etat.debut) ligne('Téléphones depuis le début', etat.debut.appareils);
+    ligne('Nouveaux téléphones sur la période', total((c) => c === 'nouvel-appareil'));
+    ligne('Actifs aujourd\'hui', actifsParJour[aujourdhui] || 0); ligne('Record d\'actifs en un jour', Math.max(0, ...valeursActifs)); ligne('Actifs par jour (moyenne)', moyenneActifs);
+    ligne('Décisions pour Jésus', decisions); ligne('Retours à Jésus', total((c) => c.startsWith('retour:')));
+    ligne('Sujets de prière priés', total((c) => c === 'sujet-prie')); ligne('Demandes de prière envoyées', total((c) => c === 'demande-priere'));
+    ligne('Enseignements ouverts', total((c) => c.startsWith('enseignement:'))); ligne('Enseignements terminés', total((c) => c.startsWith('enseignement-fini:')));
+    if (su) { l.push('', 'SUIVI DES NOUVEAUX CONVERTIS'); ligne('Suivis créés', su.crees); ligne('Convertis reliés', su.rejoints); ligne('Nouveaux suivis (7 j)', su.nouveaux7); ligne('Suivis actifs (14 j)', su.actifs14); ligne('Suivis endormis (30 j)', su.endormis); ligne('Codes jamais utilisés (3 j+)', su.attenteCode); ligne('Rendez-vous à venir', su.rdvAVenir); ligne('Thèmes du carnet remplis', su.carnets); }
+    const ct = parCle('commence');
+    if (ct.length) { l.push('', 'COMMENCER ET FINIR'); for (const [k, n] of ct) { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; ligne(k, `${f} terminés sur ${n} commencés (${Math.round((f / n) * 100)} %)`); } }
+    l.push('', 'OÙ VONT LES UTILISATEURS (ouvertures)'); for (const [k, n] of sections) ligne(SECTIONS[k], n);
+    for (const [t, libelle, liste] of TYPES) { const x = parCle(t); if (!x.length) continue; l.push('', libelle.toUpperCase()); for (const [k, n] of x.slice(0, 15)) ligne(t === 'parcours' ? nomParcours(k) : nomDe(liste, k), n); }
+    l.push('', 'DEMANDES DE PRIÈRE : ' + (etat.requetes || []).filter((r) => !r.lu).length + ' nouvelle(s) sur ' + (etat.requetes || []).length + ' (contenu non inclus dans ce rapport)');
+    return l.join('\n');
+  };
+
   return (
     <div class="page admin">
       <div class="segments" role="group" aria-label="Période" style="margin-top:12px">
         {[7, 30, 90, 365].map((j) => <button aria-pressed={jours === j} onClick={() => setJours(j)}>{j} j</button>)}
       </div>
-      <p class="ligne__desc" style="margin:8px 4px">Depuis le {new Date(etat.depuis).toLocaleDateString('fr-FR')}. Seules les personnes qui ont accepté les statistiques anonymes sont comptées : le vrai nombre est plus élevé.</p>
+      <p class="ligne__desc" style="margin:8px 4px">Depuis le {new Date(etat.depuis).toLocaleDateString('fr-FR')}. Tous les téléphones qui ouvrent Yeshaya sont comptés, sans nom ni identifiant. Chaque téléphone compte une fois par jour (une personne avec deux téléphones compte deux fois).</p>
+      {etat.presence && <section class="carte bloc admin__moment">
+        <h3>En ce moment</h3>
+        <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
+        <p class="ligne__desc">Aujourd'hui : pointe de <b>{nombre(etat.presence.pointeAujourdhui)}</b> connectés en même temps · <b>{nombre(etat.presence.minutesAujourdhui)}</b> minutes passées dans l'application.</p>
+        {etat.presence.parHeure.length > 0 && <div class="admin__jours admin__heures" title="Pointe de connectés, heure par heure (UTC)">{etat.presence.parHeure.map((h) => <span title={`${(+h.h + 1) % 24} h (Cameroun) : pointe ${h.pointe}`} style={{ height: Math.max(6, (h.pointe / Math.max(1, ...etat.presence.parHeure.map((x) => x.pointe))) * 100) + '%' }} />)}</div>}
+        <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>
+      </section>}
+      {etat.debut && <section class="carte bloc"><h3>Depuis le début</h3>
+        <p class="admin__ligne"><span>Téléphones qui ont ouvert Yeshaya</span><b>{nombre(etat.debut.appareils)}</b></p>
+        {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
+      </section>}
+      <div class="admin__actions carte bloc">
+        <h3>Envoyer ce rapport</h3>
+        <p class="ligne__desc">Tout ce que tu vois ici, en un seul texte, pour me l'envoyer sans captures.</p>
+        <div class="verset__actions">
+          <button class="bouton bouton--or bouton--petit" onClick={async () => { await copier(rapport()); notifier('Rapport copié : colle-le dans ta conversation'); }}><Icone nom="copier" taille={18} /> Copier le rapport</button>
+          <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre: 'Rapport Yeshaya', texte: rapport() })}><Icone nom="partager" taille={18} /> Partager</button>
+          <button class="bouton bouton--contour bouton--petit" onClick={() => window.print()}><Icone nom="telecharger" taille={18} /> Enregistrer en PDF</button>
+        </div>
+      </div>
       <div class="admin__chiffres">
         <div class="carte"><b>{nombre(total((c) => c === 'nouvel-appareil'))}</b><span>nouveaux téléphones sur la période</span></div>
         <div class="carte"><b>{nombre(actifsParJour[aujourdhui] || 0)}</b><span>personnes actives aujourd'hui</span></div>

@@ -6,7 +6,7 @@ const lire = () => { try { return { lus: [], dernier: null, parties: {}, ...JSON
 export const lectures = signal(lire());
 const sauver = (v) => { lectures.valeur = v; try { localStorage.setItem(CLE, JSON.stringify(v)); } catch { /* stockage indisponible */ } };
 
-export const marquerOuvert = (id) => { const v = lectures.valeur; if (v.dernier !== id) sauver({ ...v, dernier: id }); };
+export const marquerOuvert = (id) => { const v = lectures.valeur; if (v.dernier !== id || !v.dernierLe || Date.now() - v.dernierLe > 36e5) sauver({ ...v, dernier: id, dernierLe: Date.now() }); };
 export const marquerLu = (id) => { const v = lectures.valeur; if (!v.lus.includes(id)) sauver({ ...v, lus: [...v.lus, id] }); };
 export const estLu = (id) => lectures.valeur.lus.includes(id);
 // Dernière partie atteinte dans un enseignement (pour « Reprendre à la partie 3 »).

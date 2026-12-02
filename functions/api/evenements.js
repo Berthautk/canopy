@@ -7,9 +7,9 @@ export async function onRequestPost({ request, env }) {
   const corps = await corpsJson(request, 50000);
   if (corps === 'trop-long') return json({ ok: false }, 413);
   if (!corps) return json({ ok: false }, 400);
-  // Personne ne s'authentifie ici : on limite les envois par appareil pour qu'un seul
-  // ne puisse pas fausser les statistiques ni gonfler la base.
-  if (await tropDEssais(env.DB, await cleAnonyme(request, 'evenements'), 60)) return json({ ok: false }, 429);
+  // Personne ne s'authentifie ici : on limite les envois par adresse (large : plusieurs téléphones d'un même opérateur
+  // partagent souvent la même adresse) pour qu'un seul script ne puisse pas fausser les statistiques ni gonfler la base.
+  if (await tropDEssais(env.DB, await cleAnonyme(request, 'evenements'), 1500)) return json({ ok: false }, 429);
   const lignes = lignesValides(corps);
   if (lignes.length) await enregistrer(env.DB, lignes);
   return json({ ok: true, lignes: lignes.length });

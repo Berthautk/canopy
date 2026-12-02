@@ -1,3 +1,4 @@
+import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
@@ -64,11 +65,12 @@ export function Priere({ section = null }) {
       )}
 
       {!section && enCours && (
+        <Fermable cle="priere-veille" date={enCours.maj} enfants={
         <a class="carte veille-reprise" href={enCours.lien}>
           <span class="ligne__icone"><Icone nom="lecture" /></span>
           <span class="ligne__corps"><b>Tu as laissé ta prière à l'étape {enCours.etape} sur {enCours.total}.</b><span>{enCours.titre} : veux-tu continuer maintenant ?</span></span>
           <Icone nom="chevron" taille={20} />
-        </a>)}
+        </a>} />)}
 
       {!section && <>
         <h2 class="titre-section">Les trois veilles</h2>

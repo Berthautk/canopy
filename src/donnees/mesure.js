@@ -1,6 +1,8 @@
-// Statistiques anonymes : envoyées uniquement si l'utilisateur l'a accepté (choix à l'entrée, modifiable dans les Paramètres).
+// Comptage anonyme : actif pour tout le monde, sans question à l'entrée (l'information est dans la politique de confidentialité),
+// et désactivable dans Paramètres → Données et confidentialité (« Compter ma visite »).
 // Ce qui part : des compteurs par jour, par exemple « ouverture:priere = 3 » ou « decision = 1 ».
 // Ce qui ne part jamais : nom, profil, journal de prière, notes, adresse, pays, identifiant d'appareil.
+// En plus : un battement par minute tant que l'application est ouverte à l'écran (« personnes connectées en ce moment »).
 // Hors ligne, les compteurs attendent sur le téléphone et partent au retour d'internet.
 import { get, set, del } from 'idb-keyval';
 import { reglages, modifierReglages } from './reglages.js';
@@ -9,7 +11,7 @@ const CLE_FILE = 'yeshaya:mesure-file';
 const URL_ENVOI = '/api/evenements';
 let file = null, minuteur = null;
 
-const actif = () => reglages.valeur.statsAnonymes === true;   // uniquement avec le consentement de l'utilisateur
+const actif = () => reglages.valeur.compterVisite !== false;   // actif, sauf si la personne l'a coupé dans les Paramètres
 const jour = () => new Date().toISOString().slice(0, 10);
 const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 
@@ -38,10 +40,22 @@ export async function envoyer({ balise = false } = {}) {
   } catch { /* pas de réseau : on réessaiera */ }
 }
 
-export async function choisirStats(oui) {
-  await modifierReglages({ statsAnonymes: !!oui });
+export async function choisirComptage(oui) {
+  await modifierReglages({ compterVisite: !!oui });
   if (!oui) { file = { jours: {} }; try { await del(CLE_FILE); } catch {} }
-  else marquerPresence();
+  else { marquerPresence(); battre(); }
+}
+
+// Un battement par minute tant que l'application est ouverte à l'écran : le serveur compte ces battements
+// pour dire combien de personnes sont connectées en ce moment. Il ne reçoit rien d'autre : aucun identifiant.
+let rythme = null;
+function battre() {
+  if (!actif() || !navigator.onLine || document.visibilityState !== 'visible') return;
+  try { fetch('/api/presence', { method: 'POST', keepalive: true }).catch(() => {}); } catch { /* hors ligne */ }
+}
+function suivrePresence() {
+  clearInterval(rythme); rythme = null;
+  if (document.visibilityState === 'visible') { battre(); rythme = setInterval(battre, 60000); }
 }
 
 // Un appareil compte une seule fois par jour comme « actif », et une seule fois en tout comme « nouvel appareil ».
@@ -57,6 +71,8 @@ function marquerPresence() {
 
 export function demarrerMesure() {
   marquerPresence();
+  suivrePresence();
+  document.addEventListener('visibilitychange', suivrePresence);
   addEventListener('focus', marquerPresence);
   setTimeout(() => envoyer(), 8000);
   addEventListener('online', () => envoyer());

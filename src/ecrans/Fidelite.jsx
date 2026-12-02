@@ -1,6 +1,6 @@
 import { Icone } from '../composants/Icone.jsx';
 import { useSignal } from '../outils/signal.js';
-import { activites, enCours, fidelite, motFidelite, oublier, TYPES } from '../donnees/activites.js';
+import { activites, enCours, fidelite, motFidelite, masquer, TYPES } from '../donnees/activites.js';
 
 export const depuis = (iso, maintenant = Date.now()) => {
   const h = (maintenant - new Date(iso)) / 36e5;
@@ -19,14 +19,14 @@ export function LigneReprise({ a, oubliable }) {
         <span><b>{a.titre}</b><small>{a.libelle ? a.libelle + ' · ' : ''}{depuis(a.maj)}</small></span>
         <span class="reprises__bouton">Continuer</span>
       </a>
-      {oubliable && <button class="lien" aria-label="Retirer de la liste" onClick={() => oublier(a.cle)}>✕</button>}
+      {oubliable && <button class="reprises__masquer" aria-label="Fermer ce rappel" title="Fermer" onClick={() => masquer(a.cle)}>✕</button>}
     </div>
   );
 }
 
 export function Fidelite() {
   const v = useSignal(activites);
-  const f = fidelite(v), reste = enCours(v);
+  const f = fidelite(v), reste = enCours(v, Date.now(), 30, true);
   const finies = Object.values(v).filter((a) => a.fini).sort((a, b) => b.finiLe.localeCompare(a.finiLe)).slice(0, 12);
   return (
     <div class="page">

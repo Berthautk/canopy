@@ -121,12 +121,12 @@ const salutation = (prenom) => {
 function Reprises() {
   const v = useSignal(activites);
   const liste = enCours(v), f = fidelite(v);
-  if (!liste.length && !f.commencees) return null;
+  if (!liste.length) return f.commencees > 0 ? <a class="carte reprises reprises--mince" href="#/fidelite">Ma fidélité : {f.finies} terminé{f.finies > 1 ? 's' : ''} sur {f.commencees} commencé{f.commencees > 1 ? 's' : ''} ces 30 jours</a> : null;
   const h = liste.length ? (Date.now() - new Date(liste[0].maj)) / 36e5 : 0;
   const mot = !liste.length ? null : h >= 72 ? 'Bon retour ! Ça fait quelques jours : reprends doucement là où tu t\'étais arrêté.' : h >= 6 ? 'Bon retour ! Continue avec ce que tu avais commencé.' : 'Voici où tu étais.';
   return (
     <section class="carte reprises">
-      {liste.length > 0 && <><h2>{mot}</h2>{liste.slice(0, 3).map((a) => <LigneReprise a={a} />)}</>}
+      {liste.length > 0 && <><h2>{mot}</h2>{liste.slice(0, 3).map((a) => <LigneReprise a={a} oubliable />)}</>}
       {f.commencees > 0 && <a class="reprises__fidelite" href="#/fidelite" style="display:block;margin-top:8px;color:inherit;text-decoration:none">
         <small>Ma fidélité : {f.finies} terminé{f.finies > 1 ? 's' : ''} sur {f.commencees} commencé{f.commencees > 1 ? 's' : ''} ces 30 jours</small>
         <div class="fidelite__barre"><i style={{ width: Math.round(f.taux * 100) + '%' }} /></div></a>}

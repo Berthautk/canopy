@@ -11,8 +11,8 @@ const PROMESSES = [
 ];
 
 // Écran 1 : démarrage. Au premier lancement, affiche le bandeau des engagements et un bouton « Commencer ».
-export function Demarrage({ premierLancement, surCommencer }) {
-  const [etape, setEtape] = useState('vision');   // vision → accueil → politique
+export function Demarrage({ premierLancement, surCommencer, miseAJour }) {
+  const [etape, setEtape] = useState(miseAJour ? 'politique' : 'vision');   // vision → accueil → politique
   return (
     <div class="demarrage">
       <img class="demarrage__fond" src="/assets/lieux-bibliques/sentier-coucher-de-soleil.webp" alt="" />
@@ -41,10 +41,9 @@ export function Demarrage({ premierLancement, surCommencer }) {
           <h2>Confidentialité</h2>
           <ul>{RESUME_POLITIQUE.map((p) => <li>{p}</li>)}</ul>
           <details><summary>Lire la politique de confidentialité complète</summary><TextePolitique /></details>
-          <p class="ligne__desc">Acceptez-vous l'envoi de statistiques anonymes pour aider Yeshaya ? Votre choix ne change rien à l'utilisation de l'application, et vous pourrez le modifier dans les Paramètres.</p>
+          <p class="ligne__desc">Yeshaya compte, sans aucun nom ni identifiant, combien de personnes l'utilisent et quelles rubriques sont ouvertes, pour s'améliorer. Si tu préfères que ta visite ne soit pas comptée, tu peux l'arrêter dans Paramètres → Compter ma visite.</p>
           <div class="demarrage__choix">
-            <button class="bouton bouton--plein" onClick={() => surCommencer(true)}>J'accepte</button>
-            <button class="bouton bouton--plein" onClick={() => surCommencer(false)}>Je refuse</button>
+            <button class="bouton bouton--plein" onClick={() => surCommencer()}>{miseAJour ? 'Continuer' : 'Commencer'}</button>
           </div>
         </div>
       ) : (

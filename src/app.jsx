@@ -185,8 +185,8 @@ export function App() {
 
   if (demarrage) {
     return (
-      <Demarrage premierLancement={!accepte}
-        surCommencer={(oui) => { modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE, statsAnonymes: !!oui, dateChoixStats: new Date().toISOString() }); demanderStockagePersistant(); setDemarrage(false); }} />
+      <Demarrage premierLancement={!accepte} miseAJour={!!reg.premierLancementVu}
+        surCommencer={() => { modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); setDemarrage(false); }} />
     );
   }
 

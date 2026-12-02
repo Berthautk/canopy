@@ -1442,3 +1442,14 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .ens-ligne--lu .ens-ligne__num { background: var(--sauge); }
 .ens-ligne--lu { opacity: .8; }
 .ens-ligne--suivant { border: 2px solid var(--or); }
+/* Rappels qu'on peut fermer */
+.fermable { position: relative; }
+.fermable__croix { position: absolute; top: -8px; right: -4px; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--bord); background: var(--surface); color: var(--titre); font-size: .85rem; line-height: 1; display: grid; place-items: center; box-shadow: 0 1px 4px rgba(0,0,0,.2); z-index: 2; padding: 0; }
+.reprises__ligne { position: relative; }
+.reprises__ligne .reprises__masquer { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--bord); background: var(--surface); color: var(--titre); font-size: .8rem; display: grid; place-items: center; padding: 0; }
+/* Espace administrateur : en ce moment, export */
+.admin__direct { display: flex; align-items: center; gap: 14px; margin: 6px 0; }
+.admin__direct b { font-size: 3rem; line-height: 1; color: var(--sauge); font-family: var(--police-titre); }
+.admin__direct span { line-height: 1.35; }
+.admin__heures { height: 70px; margin-bottom: 4px; }
+@media print { .admin__actions { display: none !important; } }

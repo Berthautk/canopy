@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks';
 import { Banniere } from '../../composants/Banniere.jsx';
+import { Fermable } from '../../composants/Fermable.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { positionLecture } from '../../donnees/annotations.js';
 import { PAR_CODE } from '../../bible/references.js';
@@ -32,6 +33,7 @@ export function BibleAccueil() {
 
       <CartePlanJour style="margin-top:12px" />
       {pos && (
+        <Fermable cle="bible-lecture" date={pos.maj} enfants={
         <a class="carte reprendre" href={`#/bible/lire/${pos.code}/${pos.c}${pos.v ? '/' + pos.v : ''}`}>
           <span class="reprendre__icone"><Icone nom="lecture" taille={20} /></span>
           <span class="ligne__corps">
@@ -39,7 +41,7 @@ export function BibleAccueil() {
             <span class="ligne__titre">{PAR_CODE[pos.code].nom} {pos.c}{pos.v ? ', verset ' + pos.v : ''}</span>
           </span>
           <Icone nom="chevron" taille={20} />
-        </a>
+        </a>} />
       )}
 
       <div class="grille-cartes">
