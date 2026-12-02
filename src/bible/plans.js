@@ -125,11 +125,17 @@ export function etapesDeCles(p, cles) {
   return etapes;
 }
 export const etapesDuJour = (p) => etapesDeCles(p, bilan(p).aujourdhui);
+// Lire plus loin que le programme du jour : tous les chapitres pas encore lus, à partir d'aujourd'hui (dans l'ordre du plan).
+export function aLireEnAvance(p) {
+  const prog = programme(p), j = jourActuel(p), lus = new Set(p.lus);
+  return prog.slice(j - 1).flat().filter((k) => !lus.has(k));
+}
 // Ce qu'on lit d'un trait : « jour:N » (un jour précis), « retard » (tous les jours manqués, dans l'ordre, puis aujourd'hui) ou rien (aujourd'hui).
 export function etapesPortee(p, portee) {
   if (!portee) return etapesDuJour(p);
   if (portee === 'retard') return etapesDeCles(p, [...joursManques(p).flatMap((x) => x.cles), ...bilan(p).aujourdhui]);
   if (portee.startsWith('jour:')) return etapesDeCles(p, programme(p)[+portee.slice(5) - 1] || []);
+  if (portee.startsWith('avance:')) { const [, depuis, n] = portee.split(':'), flat = programme(p).flat(), i = Math.max(0, flat.indexOf(depuis)); return etapesDeCles(p, flat.slice(i, i + (+n || 1))); }
   return etapesDuJour(p);
 }
 export const lienLecture = (x, { ecoute = false, portee = '' } = {}) => `#/bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;

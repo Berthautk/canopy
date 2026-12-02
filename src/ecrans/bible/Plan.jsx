@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { PLANS } from '../../donnees/contenu.js';
-import { plan, commencerPlan, arreterPlan, bilan, basculerLu, rattraper, grouper, programme, JOURS, etapesDuJour, etapesPortee, joursManques, etatDuJour, lienLecture } from '../../bible/plans.js';
+import { plan, commencerPlan, arreterPlan, bilan, basculerLu, rattraper, grouper, programme, JOURS, etapesDuJour, etapesDeCles, etapesPortee, aLireEnAvance, joursManques, etatDuJour, lienLecture } from '../../bible/plans.js';
 import { useSignal } from '../../outils/signal.js';
 
 function Choix() {
@@ -107,6 +107,24 @@ export function Plan({ jourVu = '' }) {
             </>
           : etapes.length > 0 && <p class="plan-fait"><Icone nom="verifie" taille={18} /> Lecture du jour terminée. Bravo !</p>}
       </section>
+
+
+      {(() => {
+        const avance = aLireEnAvance(p);
+        if (!avance.length) return null;
+        const debut = etapesDeCles(p, avance.slice(0, 1))[0];
+        const lien = (n) => lienLecture(debut, { portee: 'avance:' + avance[0] + ':' + n });
+        return (
+          <section class="carte plan2__avance">
+            <h3>Lire plus loin</h3>
+            <p class="ligne__desc">Tu as du temps ? Lis autant de chapitres que tu veux. Tu peux t'arrêter quand tu veux et reprendre plus tard : le plan se souvient de ce que tu as lu. Finir avant un an, c'est très bien.</p>
+            <p class="ligne__desc"><b>Prochain passage : {grouper(avance.slice(0, 1))[0].libelle}</b></p>
+            <div class="plan2__avance-boutons">
+              {[3, 5, 10].filter((n) => n <= avance.length).map((n) => <a class="bouton bouton--contour" href={lien(n)}>{n} chapitres</a>)}
+              {avance.length < 3 && <a class="bouton bouton--contour" href={lien(avance.length)}>{avance.length} chapitre{avance.length > 1 ? 's' : ''}</a>}
+            </div>
+          </section>);
+      })()}
 
       {manques.length > 0 && (
         <section class="carte plan2__retard">

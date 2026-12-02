@@ -223,7 +223,7 @@ button.selecteur { font: inherit; cursor: pointer; }
 .plan2__tete-haut div { display: flex; flex-direction: column; line-height: 1.25; }
 .plan2__tete-haut small { opacity: .75; }
 .plan2__chiffres { margin: 8px 0 0; font-size: .92rem; }
-.plan2__aujourdhui, .plan2__retard, .plan2__semaine, .plan2__detail { padding: 14px; margin-top: 12px; }
+.plan2__aujourdhui, .plan2__avance, .plan2__retard, .plan2__semaine, .plan2__detail { padding: 14px; margin-top: 12px; }
 .plan2__aujourdhui { border: 2px solid var(--or); }
 .plan2__passages { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; }
 .plan2__passage { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 14px; background: var(--surface-2, #f4efe2); }
@@ -282,3 +282,6 @@ button.selecteur { font: inherit; cursor: pointer; }
 .rond--haut { width: 36px; height: 36px; flex: none; background: rgba(255,255,255,.14); border: 0; color: #fff; }
 .rond--haut:disabled { opacity: .35; }
 .lecture__barre { display: none; }
+.plan2__avance h3 { margin: 0 0 4px; font-family: var(--police-titre); color: var(--titre); }
+.plan2__avance-boutons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.plan2__avance-boutons .bouton { flex: 1 1 30%; min-width: 0; text-align: center; }
