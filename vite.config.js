@@ -48,7 +48,7 @@ export default defineConfig({
         // Les illustrations ne sont pas précachées (poids) : mises en cache à la demande, ou toutes d'un coup (Mes téléchargements).
         globIgnores: ['assets/**', 'bible/**'],   // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//, /^\/confidentialite\.html/],
+        navigateFallbackDenylist: [/^\/api\//, /^\/audio\//, /^\/confidentialite\.html/],
         runtimeCaching: [
           {
             // Texte des enseignements : téléchargé à l'ouverture, puis gardé pour la lecture hors ligne.
