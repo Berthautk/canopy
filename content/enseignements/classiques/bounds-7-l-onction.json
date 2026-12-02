@@ -4,7 +4,7 @@
  "resume": "La vraie prédication vient du cœur. Elle a besoin de l'onction du Saint-Esprit, qu'on obtient seulement par la prière.",
  "image": "/assets/symboles/colombe-dans-le-ciel.webp",
  "verset_de_base": "1 Jn 2:20",
- "lecture_minutes": 10,
+ "lecture_minutes": 30,
  "titre_original": "Power Through Prayer, chapitres XIII à XVI",
  "introduction": "Qu'est-ce qui rend une parole vivante ? John Berridge conseillait de regarder simplement à Jésus pour sa nourriture. Ce qui est nécessaire sera donné, et ce qui est donné sera béni. E. M. Bounds explique ce secret. Nous verrons d'abord que le cœur compte plus que la tête. Ensuite, ce qu'est l'onction du Saint-Esprit. Enfin, comment la recevoir et la garder.",
  "sections": [
@@ -17,13 +17,31 @@
    ],
    "blocs": [
     {
-     "texte": "Les têtes ne sauvent pas. Le génie et les dons naturels ne sauvent pas non plus. L'Évangile coule à travers des cœurs."
+     "texte": "Le cœur est le sauveur du monde. Les têtes ne sauvent pas. Le génie ne sauve pas. L'intelligence brillante, la force et les dons naturels ne sauvent pas non plus. L'Évangile coule à travers des cœurs."
     },
     {
-     "texte": "Dieu est amour. Il n'y a rien de plus grand que l'amour. C'est le cœur, et non la tête, qui fait les grands serviteurs de Dieu."
+     "texte": "Toutes les forces les plus puissantes sont des forces du cœur. Toutes les grâces les plus douces et les plus belles sont des grâces du cœur. Les grands cœurs font les grands caractères. Les grands cœurs font même des caractères divins."
     },
     {
-     "texte": "Une erreur est très répandue : on met plus de réflexion que de prière dans les sermons. Le berger conduit son peuple par son cœur. Son sceptre, c'est l'amour."
+     "texte": "Dieu est amour. Il n'y a rien de plus grand que l'amour. Il n'y a rien de plus grand que Dieu. Ce sont les cœurs qui font le ciel, car le ciel est amour. Il n'y a rien de plus élevé ni de plus doux que le ciel."
+    },
+    {
+     "texte": "C'est le cœur, et non la tête, qui fait les grands prédicateurs de Dieu. Dans la religion, le cœur compte beaucoup, de toutes les manières. C'est le cœur qui doit parler du haut de la chaire. C'est le cœur qui doit écouter sur les bancs de l'église."
+    },
+    {
+     "texte": "En vérité, nous servons Dieu avec notre cœur. L'hommage de la tête n'a pas cours au ciel."
+    },
+    {
+     "texte": "Voici une erreur grave, et très répandue dans la chaire d'aujourd'hui. On met dans les sermons plus de réflexion que de prière. On y met plus de tête que de cœur."
+    },
+    {
+     "texte": "Les grands cœurs font les grands prédicateurs. Les bons cœurs font les bons prédicateurs. Il faudrait une école qui élargisse et cultive le cœur. Voilà ce que l'Évangile désire plus que tout."
+    },
+    {
+     "texte": "Le pasteur attache son peuple à lui. Il le conduit par son cœur. Les gens peuvent admirer ses dons et être fiers de ses capacités. Ils peuvent aussi être touchés un temps par ses sermons."
+    },
+    {
+     "texte": "Mais la forteresse de sa puissance, c'est son cœur. Son sceptre, c'est l'amour. Le trône de sa puissance, c'est son cœur."
     }
    ]
   },
@@ -36,22 +54,34 @@
    ],
    "blocs": [
     {
-     "texte": "Le bon berger donne sa vie pour ses brebis. Les têtes ne font jamais de martyrs. Seul le cœur donne ce courage."
+     "texte": "Le bon Berger donne sa vie pour ses brebis. Les têtes ne font jamais de martyrs. C'est le cœur qui livre sa vie par amour et par fidélité."
     },
     {
-     "texte": "Il est plus facile de remplir la tête que de préparer le cœur. C'est le cœur qui a fait descendre le Fils de Dieu du ciel."
+     "texte": "Il faut un grand courage pour être un pasteur fidèle. Mais seul le cœur peut donner ce courage. Les dons et le génie peuvent être courageux. Dans ce cas, ce sont les dons et le génie du cœur, pas ceux de la tête."
     },
     {
-     "texte": "Le monde a besoin d'hommes de cœur, qui ont pitié de sa misère. Jésus était l'homme de douleur, parce qu'il était l'homme de cœur."
+     "texte": "Il est plus facile de remplir la tête que de préparer le cœur. Il est plus facile de faire un sermon de cerveau qu'un sermon de cœur. C'est le cœur qui a fait descendre le Fils de Dieu du ciel. C'est le cœur qui fera monter les hommes au ciel."
     },
     {
-     "texte": "« Donne-moi ton cœur » : voilà ce que Dieu demande à l'homme."
+     "texte": "Le monde a besoin d'hommes de cœur. Il a besoin de gens qui compatissent à son malheur. Il a besoin de gens qui essuient ses chagrins avec tendresse. Il a besoin de gens qui ont pitié de sa misère et soulagent sa douleur."
     },
     {
-     "texte": "Un ministère sans cœur devient un métier. Celui qui se met au premier plan met le cœur au dernier plan."
+     "texte": "Christ fut par excellence l'homme de douleur. Il l'était parce qu'il était, par-dessus tout, l'homme de cœur."
     },
     {
-     "texte": "Le lieu secret de la prière est l'école du cœur. On y apprend plus que dans une bibliothèque. « Jésus pleura » est le verset le plus court de la Bible, et l'un des plus grands."
+     "texte": "« Donne-moi ton cœur ! » Voilà ce que Dieu réclame des hommes. « Donne-moi ton cœur ! » Voilà aussi ce que l'homme réclame de l'homme."
+    },
+    {
+     "texte": "Un ministère de professionnel est un ministère sans cœur. Quand le salaire joue un grand rôle, le cœur joue un petit rôle. On peut faire de la prédication son métier sans y mettre son cœur."
+    },
+    {
+     "texte": "Celui qui met le moi au premier plan dans sa prédication met le cœur au dernier plan. Celui qui ne sème pas avec son cœur dans son lieu d'étude ne moissonnera jamais pour Dieu."
+    },
+    {
+     "texte": "Le lieu secret de la prière est le cabinet d'étude du cœur. Là, nous apprendrons plus sur la manière de prêcher que dans nos bibliothèques. Nous y apprendrons aussi plus sur ce qu'il faut prêcher."
+    },
+    {
+     "texte": "« Jésus pleura » est le verset le plus court de la Bible. C'est aussi l'un des plus grands. Celui qui marche en pleurant en portant la semence reviendra avec joie. Il portera alors ses gerbes. Ce n'est pas celui qui prêche de grands sermons qui reviendra ainsi."
     }
    ]
   },
@@ -64,10 +94,13 @@
    ],
    "blocs": [
     {
-     "texte": "La prière donne du bon sens et de la sagesse. Elle fortifie l'esprit."
+     "texte": "La prière donne du bon sens. Elle apporte la sagesse. Elle élargit et fortifie l'esprit."
     },
     {
-     "texte": "Pour le serviteur de Dieu, le lieu secret est une classe parfaite. On y apprend plus en une heure de vraie prière qu'en beaucoup d'heures d'étude."
+     "texte": "Pour le prédicateur, le lieu secret de la prière est une salle de classe parfaite. C'est aussi un maître d'école parfait. Là, la pensée est éclairée et rendue claire. Mais plus encore, la pensée y naît."
+    },
+    {
+     "texte": "Tu peux apprendre plus en une heure de prière que pendant beaucoup d'heures d'étude. Je parle d'une heure où l'on prie vraiment. Dans le lieu secret, il y a des livres qu'on ne trouve nulle part ailleurs. Là, Dieu fait des révélations qu'il ne fait pas ailleurs."
     },
     {
      "verset": "Ps 25:14"
@@ -83,19 +116,37 @@
    ],
    "blocs": [
     {
-     "texte": "Charles Spurgeon parlait de l'onction du Saint. La prière secrète la fait descendre sur le ministère. Sans elle, disait-il, nous serions des imposteurs."
+     "texte": "Voici ce que dit Charles Spurgeon. La prière secrète fait descendre sur le ministère une bénédiction éclatante. C'est quelque chose d'indescriptible et d'inimitable. C'est une onction de la part du Saint."
     },
     {
-     "texte": "Alexander Knox était un ami de Wesley. Il écrivait que la prédication intéressante se faisait rare en Angleterre, sauf chez les méthodistes."
+     "texte": "Si l'onction que nous portons ne vient pas de l'Éternel des armées, nous sommes des imposteurs. Car c'est seulement dans la prière que nous pouvons l'obtenir. Il dit alors : « Continuons d'être assidus, constants et fervents dans la supplication. Laisse ta toison étendue sur l'aire de la supplication, jusqu'à ce qu'elle soit mouillée de la rosée du ciel. »"
     },
     {
-     "texte": "Il parlait d'une affinité secrète entre la vérité bien annoncée et le fond du cœur humain. Il rappelait les disciples d'Emmaüs : « Notre cœur ne brûlait-il pas au-dedans de nous ? »"
+     "texte": "Alexander Knox était un philosophe chrétien du temps de Wesley. Il n'était pas membre de son mouvement. Mais il était un ami personnel proche de Wesley. Il était aussi en grande sympathie spirituelle avec le mouvement méthodiste."
     },
     {
-     "texte": "Selon lui, cette onction se trouvait plus souvent chez les méthodistes. C'est elle qui remplissait leurs salles."
+     "texte": "Voici ce qu'il écrit : « C'est étrange et regrettable. Mais je crois vraiment qu'il n'y a pas beaucoup de prédication intéressante en Angleterre. Il y en a seulement chez les méthodistes et chez les pasteurs qui leur ressemblent. Le clergé, en général, a complètement perdu cet art."
     },
     {
-     "texte": "Il disait du prédicateur méthodiste qu'il communiquait la vérité rendue vivante. On sentait qu'il vivait lui-même de ce qu'il annonçait."
+     "texte": "Il existe, je crois, dans les grandes lois du monde moral, une sorte d'entente secrète. Elle ressemble aux affinités en chimie. Elle lie la vérité religieuse bien annoncée aux sentiments les plus profonds de l'esprit humain. Là où l'une est présentée comme il faut, les autres répondent. « Notre cœur ne brûlait-il pas au-dedans de nous ? »"
+    },
+    {
+     "texte": "Mais ce sentiment pieux est indispensable chez celui qui parle. Or, je suis obligé de le constater d'après ma propre observation. Cette onction, comme les Français l'appellent assez justement, se trouve bien plus probablement dans une petite réunion méthodiste que dans une église paroissiale. La différence est sans comparaison possible. C'est cela, et cela seul, semble-t-il, qui remplit les salles méthodistes et vide les églises."
+    },
+    {
+     "texte": "Je ne suis pas, je crois sincèrement, un exalté. Je suis un membre très sincère et très attaché de l'Église d'Angleterre. Je suis un humble disciple de l'école de Hale et de Boyle, de Burnet et de Leighton."
+    },
+    {
+     "texte": "Je dois pourtant affirmer ceci. Quand j'étais dans ce pays, il y a deux ans, je n'ai pas entendu un seul prédicateur qui m'enseigne comme mes propres grands maîtres. Seuls ceux qu'on considère comme méthodistes y sont arrivés. Et maintenant, je désespère de recevoir le moindre enseignement pour le cœur d'aucune autre source."
+    },
+    {
+     "texte": "Les prédicateurs méthodistes répandent très certainement cette religion pure et sans tache. Je n'approuve pas toujours toutes leurs expressions. Mais ils la répandent. J'ai éprouvé une vraie joie dimanche dernier."
+    },
+    {
+     "texte": "Je peux témoigner que le prédicateur parlait des paroles de vérité et de bon sens. Il n'y avait pas d'éloquence. Le brave homme n'y avait jamais songé. Mais il y avait bien mieux : une communication cordiale de la vérité rendue vivante."
+    },
+    {
+     "texte": "Je dis rendue vivante, parce qu'il était impossible de ne pas le sentir. Il vivait lui-même de ce qu'il déclarait aux autres. »"
     }
    ]
   },
@@ -108,19 +159,34 @@
    ],
    "blocs": [
     {
-     "texte": "L'onction est l'art de prêcher. Sans elle, on peut garder tous les autres talents. On sait faire des sermons et parler avec éloquence. Mais on a perdu l'art divin de prêcher."
+     "texte": "Cette onction, c'est l'art de prêcher. Le prédicateur qui n'a jamais eu cette onction n'a jamais eu l'art de prêcher. Celui qui a perdu cette onction a perdu l'art de prêcher."
     },
     {
-     "texte": "Avec l'onction, la vérité de Dieu devient vivante. Elle attire, elle édifie, elle convainc, elle sauve."
+     "texte": "Il peut garder d'autres talents. Il peut savoir faire des sermons. Il peut avoir l'art de l'éloquence et d'une pensée grande et claire. Il peut savoir plaire à un auditoire. Mais il a perdu l'art divin de prêcher."
     },
     {
-     "texte": "Sans onction, même la vérité de Dieu reste morte. Elle peut être riche et brillante, mais elle aboutit à la mort."
+     "texte": "Cette onction rend la vérité de Dieu puissante et intéressante. Elle attire. Elle édifie. Elle convainc. Elle sauve."
     },
     {
-     "texte": "Spurgeon disait qu'on ne peut pas bien expliquer ce qu'est l'onction. Celui qui prêche sait quand elle est là. Celui qui écoute remarque vite quand elle manque."
+     "texte": "Cette onction donne vie à la vérité révélée de Dieu. Elle la rend vivante et donneuse de vie. Même la vérité de Dieu, dite sans cette onction, est légère et morte. Elle donne la mort."
     },
     {
-     "texte": "On ne peut pas la fabriquer. Ses imitations ne valent rien. Pourtant, elle est nécessaire pour édifier les croyants et amener les pécheurs à Christ."
+     "texte": "Une parole peut être riche en vérité. Elle peut être chargée de pensée et brillante de rhétorique. Elle peut être aiguisée par la logique et forte par la ferveur. Sans cette onction divine, elle aboutit à la mort et non à la vie."
+    },
+    {
+     "texte": "Voici ce que dit M. Spurgeon : « Je me demande combien de temps nous pourrions nous creuser la tête. Il nous faudrait du temps pour dire clairement ce que veut dire prêcher avec onction. Pourtant, celui qui prêche sait quand elle est présente. Celui qui écoute remarque vite son absence."
+    },
+    {
+     "texte": "Samarie dans la famine représente un discours sans onction. Jérusalem, avec son festin de mets succulents et pleins de moelle, peut représenter un sermon qui en est enrichi."
+    },
+    {
+     "texte": "Chacun sait ce qu'est la fraîcheur du matin. Des perles de rosée brillent sur chaque brin d'herbe. Mais qui peut la décrire ? Et qui peut la produire par lui-même ?"
+    },
+    {
+     "texte": "Tel est le mystère de l'onction spirituelle. Nous savons ce que c'est, mais nous ne pouvons pas l'expliquer aux autres. Il est aussi facile que stupide de l'imiter. L'onction est une chose que tu ne peux pas fabriquer. Ses contrefaçons valent moins que rien."
+    },
+    {
+     "texte": "Pourtant, elle est en elle-même d'une valeur inestimable. Elle est nécessaire au-delà de toute mesure si tu veux édifier les croyants. Elle l'est aussi pour amener les pécheurs à Christ. »"
     }
    ]
   },
@@ -133,19 +199,40 @@
    ],
    "blocs": [
     {
-     "texte": "McCheyne disait qu'une parole dite avec une conscience pure vaut dix mille paroles dites dans le péché."
+     "texte": "Voici un conseil de Robert Murray McCheyne : « Parle pour l'éternité. Par-dessus tout, cultive ton propre esprit. Une parole que tu prononces avec une conscience pure vaut dix mille paroles prononcées dans l'incrédulité et le péché. Il faut alors que ton cœur soit rempli de l'Esprit de Dieu."
     },
     {
-     "texte": "Un prédicateur écossais la décrivait ainsi. On ne peut l'attribuer ni au fond ni à la forme. Elle perce doucement jusqu'au cœur et vient du Seigneur."
+     "texte": "Souviens-toi que la gloire doit revenir à Dieu, et non à l'homme. Si le voile de la machinerie du monde était levé, nous découvririons beaucoup de choses. Nous verrions combien de choses se font en réponse aux prières des enfants de Dieu. »"
     },
     {
-     "texte": "Elle rend la Parole « vivante et efficace », plus tranchante qu'une épée. Sans elle, l'assemblée reste calme comme un tombeau."
+     "texte": "L'onction est ce quelque chose d'indéfinissable et d'indescriptible. Un ancien et célèbre prédicateur écossais la décrit ainsi. « Il y a parfois dans la prédication quelque chose qu'on ne peut attribuer ni au fond ni à la forme. On ne peut dire ce que c'est, ni d'où cela vient."
     },
     {
-     "texte": "Quand l'onction vient, la vie se met à battre. La conscience est touchée et le cœur est brisé."
+     "texte": "Mais avec une douce violence, cela perce jusqu'au cœur et aux affections. Cela vient directement du Seigneur. S'il y a un moyen d'obtenir une telle chose, c'est par la disposition céleste de celui qui parle. »"
     },
     {
-     "texte": "L'onction, c'est Dieu mis dans sa propre Parole et sur son propre serviteur. Elle s'obtient par une prière abondante et continuelle."
+     "texte": "Nous l'appelons l'onction. C'est elle qui rend la Parole de Dieu « vivante et efficace, plus tranchante qu'une épée quelconque à deux tranchants, pénétrante jusqu'à partager âme et esprit, jointures et moelles, juge des sentiments et des pensées du cœur »."
+    },
+    {
+     "texte": "C'est cette onction qui donne aux paroles du prédicateur une telle pointe. Elle leur donne un tel tranchant et une telle puissance. Elle crée une telle agitation dans bien des assemblées mortes."
+    },
+    {
+     "texte": "Imagine ceci. Les mêmes vérités sont dites dans la stricte exactitude de la lettre. Elles sont aussi lisses que l'huile humaine peut les rendre. Mais il n'y a aucun signe de vie, pas un battement de pouls. Tout est paisible comme le tombeau, et aussi mort."
+    },
+    {
+     "texte": "Puis le même prédicateur reçoit un baptême de cette onction. Le souffle divin est sur lui. La lettre de la Parole est embellie et embrasée par cette puissance mystérieuse. Alors les battements de la vie commencent. C'est une vie qui accueille, ou une vie qui résiste. L'onction pénètre et convainc la conscience. Elle brise le cœur."
+    },
+    {
+     "texte": "Cette onction divine est le trait qui sépare la vraie prédication de l'Évangile de toutes les autres manières de présenter la vérité. Elle crée un large fossé spirituel entre le prédicateur qui l'a et celui qui ne l'a pas. Elle soutient et imprègne la vérité révélée de toute l'énergie de Dieu."
+    },
+    {
+     "texte": "L'onction, c'est tout simplement Dieu mis dans sa propre Parole et sur son propre prédicateur. Elle devient pleinement efficace et personnelle pour le prédicateur par une prière puissante, abondante et continuelle."
+    },
+    {
+     "texte": "Elle inspire et clarifie son intelligence. Elle lui donne la perspicacité, la prise et la force de projection. Elle lui donne la puissance du cœur, qui est plus grande que celle de la tête. Par elle, la tendresse, la pureté et la force coulent du cœur."
+    },
+    {
+     "texte": "L'élargissement, la liberté et la plénitude de la pensée sont les fruits de cette onction. La franchise et la simplicité de la parole le sont aussi."
     }
    ]
   },
@@ -158,16 +245,28 @@
    ],
    "blocs": [
     {
-     "texte": "On confond souvent la ferveur et l'onction. Celui qui a l'onction est fervent. Mais on peut être très fervent sans onction."
+     "texte": "On confond souvent la ferveur avec cette onction. Celui qui a l'onction divine sera fervent, par la nature spirituelle même des choses. Mais il peut y avoir énormément de ferveur sans le moindre mélange d'onction."
     },
     {
-     "texte": "Elles se ressemblent, et il faut un œil spirituel pour les distinguer."
+     "texte": "Vues sous certains angles, la ferveur et l'onction se ressemblent. On peut facilement remplacer l'une par l'autre, sans que personne s'en aperçoive. On peut aussi les prendre l'une pour l'autre. Il faut un œil spirituel et un goût spirituel pour faire la différence."
     },
     {
-     "texte": "La ferveur peut être sincère et ardente. Mais elle reste humaine. Il y a beaucoup de l'homme, et peu de Dieu."
+     "texte": "La ferveur peut être sincère, sérieuse, ardente et persévérante. Elle s'attaque à une chose de bon cœur. Elle la poursuit avec persévérance et la presse avec ardeur. Elle y met de la force."
     },
     {
-     "texte": "On dit de certains prédicateurs qu'ils deviennent éloquents sur leurs propres idées. La ferveur peut cacher l'égoïsme."
+     "texte": "Mais toutes ces forces ne s'élèvent pas plus haut que le simplement humain. L'homme y est, l'homme tout entier. Il y met toute sa volonté et son cœur, son cerveau et son génie, ses plans, son travail et ses paroles."
+    },
+    {
+     "texte": "Il s'est fixé un but qui l'a dominé. Il le poursuit pour le maîtriser. Il peut n'y avoir rien de Dieu là-dedans. Il peut y avoir peu de Dieu, parce qu'il y a tant de l'homme."
+    },
+    {
+     "texte": "Il peut présenter des arguments pour défendre son but fervent. Ces arguments plaisent, touchent, émeuvent, ou accablent de conviction quant à leur importance. Dans tout cela, la ferveur peut avancer sur des chemins terrestres. Elle n'est poussée que par des forces humaines. Son autel est bâti par des mains terrestres. Son feu est allumé par des flammes terrestres."
+    },
+    {
+     "texte": "On dit d'un prédicateur assez célèbre et doué qu'il interprétait l'Écriture selon sa fantaisie ou ses projets. On disait qu'il « devenait très éloquent sur sa propre exégèse ». De même, des hommes deviennent extrêmement fervents à propos de leurs propres plans ou mouvements."
+    },
+    {
+     "texte": "La ferveur peut être de l'égoïsme déguisé."
     }
    ]
   },
@@ -180,22 +279,34 @@
    ],
    "blocs": [
     {
-     "texte": "L'onction rend la prédication divine. Elle blesse ceux qui ont besoin d'être blessés. Elle rafraîchit comme la rosée ceux qui ont soif."
+     "texte": "Et l'onction ? C'est cet indéfinissable dans la prédication qui en fait une prédication. C'est ce qui distingue la prédication de tous les discours simplement humains. C'est le divin dans la prédication."
     },
     {
-     "texte": "Un auteur la décrit comme une épée à deux tranchants. Elle est la mort pour le péché. Elle est la vie pour ceux qui pleurent sur leur péché."
+     "texte": "Elle rend la prédication tranchante pour ceux qui ont besoin d'être tranchés. Elle distille comme la rosée sur ceux qui ont besoin d'être rafraîchis. Quelqu'un l'a bien décrite ainsi :"
     },
     {
-     "texte": "Elle ne vient pas dans le bureau d'étude, mais dans le lieu secret de la prière. C'est le souffle le plus doux du Saint-Esprit."
+     "texte": "« … une épée à deux tranchants, d'une trempe céleste et aiguë. Doubles étaient les blessures qu'elle faisait partout où elle passait. Elle était la mort pour le péché. Elle était la vie pour tous ceux qui pleuraient sur le péché. Elle allumait et apaisait le combat. Elle faisait la guerre et la paix au-dedans. »"
     },
     {
-     "texte": "Elle fait pleurer l'auditeur comme un enfant, et vivre comme un géant. Elle ouvre son cœur, comme le printemps ouvre les feuilles."
+     "texte": "Cette onction vient au prédicateur, non dans le cabinet d'étude, mais dans le lieu secret de la prière. C'est une distillation du ciel en réponse à la prière. C'est le souffle le plus doux du Saint-Esprit."
     },
     {
-     "texte": "Ce n'est pas un don du génie. L'université ne la donne pas. Aucune éloquence ne la gagne. C'est le sceau que Dieu met sur ses messagers."
+     "texte": "Elle imprègne, baigne, adoucit et pénètre. Elle tranche et elle apaise. Elle porte la Parole comme de la dynamite, comme du sel, comme du sucre. Elle fait de la Parole un baume, un accusateur, un révélateur et un sondeur."
     },
     {
-     "texte": "Il faut plus que la ferveur, le génie ou la pensée pour briser le péché. Seule cette sainte onction le peut."
+     "texte": "Elle fait de l'auditeur un coupable ou un saint. Elle le fait pleurer comme un enfant et vivre comme un géant. Elle ouvre son cœur et sa bourse aussi doucement que le printemps ouvre les feuilles. Et pourtant, elle le fait avec force."
+    },
+    {
+     "texte": "Cette onction n'est pas un don du génie. On ne la trouve pas dans les salles des universités. Aucune éloquence ne peut la séduire. Aucune application ne peut la gagner. Aucune main de prélat ne peut la donner."
+    },
+    {
+     "texte": "Elle est le don de Dieu. Elle est le sceau qu'il appose sur ses propres messagers. C'est l'adoubement du ciel. Il est donné aux élus vrais et courageux. Ceux-là ont recherché cet honneur de l'onction pendant de nombreuses heures de prière pleine de larmes et de lutte."
+    },
+    {
+     "texte": "La ferveur est bonne et impressionnante. Le génie est doué et grand. La pensée allume et inspire. Mais il faut un don plus divin. Il faut une énergie plus puissante que la ferveur, le génie ou la pensée."
+    },
+    {
+     "texte": "Il faut cette puissance pour briser les chaînes du péché. Il la faut pour gagner à Dieu des cœurs éloignés et dépravés. Il la faut pour réparer les brèches et ramener l'Église à ses anciens chemins de pureté et de puissance. Rien, sinon cette sainte onction, ne peut le faire."
     }
    ]
   },
@@ -208,16 +319,28 @@
    ],
    "blocs": [
     {
-     "texte": "Richard Cecil disait que tous les efforts du serviteur sont vains sans l'onction. Elle doit descendre du ciel."
+     "texte": "Voici ce que dit Richard Cecil : « Tous les efforts du ministre seront vanité, ou pire que vanité, s'il n'a pas l'onction. L'onction doit descendre du ciel. Elle doit répandre sur son ministère une saveur, une sensibilité et un goût."
     },
     {
-     "texte": "L'onction est l'action du Saint-Esprit. Il met à part pour l'œuvre de Dieu et rend capable de l'accomplir."
+     "texte": "Parmi les autres moyens de se qualifier pour sa charge, la Bible doit tenir la première place. La dernière aussi doit être donnée à la Parole de Dieu et à la prière. »"
     },
     {
-     "texte": "Sans elle, il n'y a pas de vrai résultat spirituel. Un discours ordinaire a alors autant de puissance que la chaire."
+     "texte": "Dans la foi chrétienne, l'onction est l'action du Saint-Esprit. Il met à part pour l'œuvre de Dieu. Il rend aussi capable de l'accomplir. Cette onction est la seule capacité divine par laquelle le prédicateur atteint les buts particuliers et salutaires de la prédication."
     },
     {
-     "texte": "On peut l'imiter. L'émotion d'un sermon touchant lui ressemble. Mais elle ne brise pas le cœur et ne guérit pas le péché."
+     "texte": "Sans cette onction, aucun vrai résultat spirituel n'est obtenu. Les résultats et les forces de la prédication ne s'élèvent pas au-dessus de ceux d'une parole non sanctifiée. Sans onction, un discours ordinaire a autant de puissance que la chaire."
+    },
+    {
+     "texte": "Cette onction divine sur le prédicateur produit, à travers la Parole de Dieu, les résultats spirituels de l'Évangile. Sans elle, ces résultats ne sont pas obtenus. On peut produire beaucoup d'impressions agréables. Mais elles restent toutes très en dessous des buts de la prédication de l'Évangile."
+    },
+    {
+     "texte": "Cette onction peut être imitée. Il y a bien des choses qui lui ressemblent. Il y a bien des résultats qui rappellent ses effets. Mais ils sont étrangers à ses résultats et à sa nature."
+    },
+    {
+     "texte": "La ferveur peut naître d'un sermon pathétique ou émotionnel. L'attendrissement aussi. Cela peut ressembler aux mouvements de l'onction divine. Mais cela n'a pas sa force pénétrante qui brise le cœur."
+    },
+    {
+     "texte": "Il n'y a pas de baume qui guérit le cœur dans ces mouvements superficiels, sentimentaux et émotionnels. Ils ne vont pas à la racine. Ils ne sondent pas le péché et ne le guérissent pas."
     }
    ]
   },
@@ -230,16 +353,31 @@
    ],
    "blocs": [
     {
-     "texte": "L'onction sépare la vraie prédication de toutes les autres façons de parler. Elle éclaire la Parole et prépare le cœur du serviteur."
+     "texte": "Cette onction divine est le seul trait distinctif de la vraie prédication de l'Évangile. Elle la sépare de toutes les autres manières de présenter la vérité. Elle appuie et pénètre la vérité révélée de toute la force de Dieu."
     },
     {
-     "texte": "Elle lui donne une liberté et une franchise qu'aucun autre moyen ne donne."
+     "texte": "Elle éclaire la Parole. Elle élargit et enrichit l'intelligence. Elle lui donne la force de saisir et de comprendre la Parole."
     },
     {
-     "texte": "Sans onction, l'Évangile n'a pas plus de force qu'un autre système de pensée. L'onction met Dieu dans l'Évangile."
+     "texte": "Elle qualifie le cœur du prédicateur. Elle l'amène à l'état de tendresse, de pureté, de force et de lumière nécessaire pour obtenir les plus hauts résultats. Elle lui donne la liberté et l'élargissement de la pensée et de l'âme. Elle lui donne aussi une plénitude et une franchise de parole qu'aucun autre moyen ne peut procurer."
     },
     {
-     "texte": "C'est ici que l'Église échoue le plus souvent. Elle peut avoir le savoir, l'éloquence et la foule. Mais sans onction, c'est la vague qui frappe le rocher sans le bouger."
+     "texte": "Sans cette onction sur le prédicateur, l'Évangile n'a pas plus de puissance pour se répandre que n'importe quel autre système de vérité. C'est là le sceau de sa divinité. L'onction sur le prédicateur met Dieu dans l'Évangile."
+    },
+    {
+     "texte": "Sans l'onction, Dieu est absent. L'Évangile est alors laissé aux forces basses et insuffisantes. Ce sont celles que l'ingéniosité, l'intérêt ou les talents des hommes peuvent imaginer pour faire valoir et répandre ses doctrines."
+    },
+    {
+     "texte": "C'est sur ce point que la chaire échoue plus souvent que sur tout autre. C'est justement sur ce point capital qu'elle défaille."
+    },
+    {
+     "texte": "Elle peut avoir le savoir. L'éclat et l'éloquence peuvent ravir et charmer. Le sensationnel peut attirer les foules, et des méthodes moins choquantes aussi. La puissance intellectuelle peut imposer la vérité avec toutes ses ressources."
+    },
+    {
+     "texte": "Mais sans cette onction, tout cela ne sera que l'assaut agité des vagues contre le rocher de Gibraltar. L'écume et l'embrun peuvent le couvrir et le faire scintiller. Mais les rochers sont toujours là, intacts et inébranlables."
+    },
+    {
+     "texte": "Le cœur humain ne peut pas être débarrassé de sa dureté et de son péché par ces forces humaines. Les rochers ne peuvent pas non plus être emportés par le flot incessant de l'océan."
     }
    ]
   },
@@ -252,13 +390,25 @@
    ],
    "blocs": [
     {
-     "texte": "L'onction est la force de la consécration. Elle prouve que le serviteur est vraiment mis à part pour Dieu."
+     "texte": "Cette onction est la force de la consécration. Sa présence est l'épreuve continuelle de cette consécration. C'est cette onction divine sur le prédicateur qui assure sa consécration à Dieu et à son œuvre."
     },
     {
-     "texte": "Cette huile céleste doit pénétrer l'homme tout entier. Elle le sépare de tous les buts égoïstes et mondains."
+     "texte": "D'autres forces et d'autres motifs peuvent l'appeler à l'œuvre. Mais cela seul est consécration. Dieu ne reconnaît qu'une seule consécration comme légitime. C'est une mise à part pour son œuvre par la puissance du Saint-Esprit."
     },
     {
-     "texte": "Sans elle, tout est dur, sec et mort. Avec elle, la lettre de la Parole prend feu. La conscience s'éveille et le cœur se brise."
+     "texte": "L'onction, l'onction divine, cette onction céleste : voilà ce dont la chaire a besoin. Voilà ce qu'elle doit avoir. Cette huile divine et céleste est posée sur elle par l'imposition de la main de Dieu."
+    },
+    {
+     "texte": "Elle doit adoucir et pénétrer l'homme tout entier : le cœur, la tête et l'esprit. Elle doit le séparer d'une puissante séparation de tous les motifs et de tous les buts terrestres, séculiers, mondains et égoïstes. Elle le met à part pour tout ce qui est pur et semblable à Dieu."
+    },
+    {
+     "texte": "La présence de cette onction sur le prédicateur crée l'agitation et les remous dans bien des assemblées. Les mêmes vérités ont été dites dans la stricte exactitude de la lettre. Mais on n'a vu aucun frémissement. On n'a senti aucune douleur, aucun battement. Tout est calme comme un cimetière."
+    },
+    {
+     "texte": "Un autre prédicateur arrive, et cette influence mystérieuse est sur lui. La lettre de la Parole a été embrasée par l'Esprit. On sent les secousses d'un puissant mouvement. C'est l'onction qui pénètre et réveille la conscience. Elle brise le cœur."
+    },
+    {
+     "texte": "La prédication sans onction rend tout dur, sec, âcre et mort."
     }
    ]
   },
@@ -271,16 +421,25 @@
    ],
    "blocs": [
     {
-     "texte": "L'onction n'est pas un souvenir du passé. C'est une réalité présente et vécue. Elle transforme l'homme à l'image de son Maître."
+     "texte": "Cette onction n'est pas seulement un souvenir, ni une époque du passé. C'est une réalité présente, vécue et consciente. Elle appartient à l'expérience de l'homme aussi bien qu'à sa prédication."
     },
     {
-     "texte": "Ce n'est pas un don reçu une fois pour toutes. On la garde comme on l'a reçue. Il faut une prière sans arrêt et un grand désir de Dieu."
+     "texte": "C'est elle qui le transforme à l'image de son divin Maître. C'est aussi par elle qu'il annonce avec puissance les vérités de Christ. Elle est tellement la puissance du ministère que, sans elle, tout le reste paraît faible et vain. Par sa présence, elle compense l'absence de toutes les autres forces plus faibles."
     },
     {
-     "texte": "Elle vient directement de Dieu, en réponse à la prière. Seuls les cœurs qui prient reçoivent cette huile sainte."
+     "texte": "Cette onction n'est pas un don acquis une fois pour toutes. C'est un don conditionnel. Sa présence se maintient et s'accroît par le même moyen que celui qui l'a d'abord obtenue."
     },
     {
-     "texte": "Beaucoup de prière est le prix de l'onction. C'est aussi la seule condition pour la garder. Sans persévérance, elle devient comme la manne gardée trop longtemps : elle se remplit de vers."
+     "texte": "Ce moyen, c'est une prière incessante à Dieu. Ce sont des désirs passionnés de Dieu. C'est l'estime qu'on lui porte. C'est la chercher avec une ardeur infatigable, en considérant tout le reste comme une perte et un échec sans elle."
+    },
+    {
+     "texte": "Comment cette onction vient-elle ? D'où vient-elle ? Directement de Dieu, en réponse à la prière. Seuls les cœurs qui prient sont remplis de cette huile sainte. Seules les lèvres qui prient sont ointes de cette onction divine."
+    },
+    {
+     "texte": "La prière, beaucoup de prière, est le prix de l'onction dans la prédication. La prière, beaucoup de prière, est la seule et unique condition pour garder cette onction."
+    },
+    {
+     "texte": "Sans prière incessante, l'onction ne vient jamais au prédicateur. Sans persévérance dans la prière, l'onction devient comme la manne gardée trop longtemps. Elle engendre des vers."
     }
    ]
   }
