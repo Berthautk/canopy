@@ -4,7 +4,7 @@
  "resume": "Murray explique la parabole de l'ami qui vient à minuit. Prie avec hardiesse pour ceux qui ont faim, et persévère jusqu'à recevoir ce qu'il leur faut.",
  "image": "/assets/objets-bibliques/pain-et-raisin.webp",
  "verset_de_base": "Lc 11:8",
- "lecture_minutes": 11,
+ "lecture_minutes": 16,
  "titre_original": "With Christ in the School of Prayer, huitième leçon : « Because of his importunity », or, the Boldness of God's Friends",
  "introduction": "Imagine qu'un ami arrive chez toi en pleine nuit. Tu n'as rien à lui offrir. Que fais-tu ? Jésus raconte cette histoire pour nous apprendre à prier. Il dit : « Même s'il ne se levait pas pour les lui donner parce que c'est son ami, il se lèverait à cause de son importunité et lui donnerait tout ce dont il a besoin » (Luc 11:8). Dans cet enseignement, nous verrons d'abord ce que cette parabole dit de la prière pour les autres. Ensuite, nous verrons pourquoi Dieu veut être ton ami. Enfin, nous verrons pourquoi il faut persévérer.",
  "sections": [
@@ -17,16 +17,22 @@
    ],
    "blocs": [
     {
-     "texte": "Jésus avait déjà enseigné sur la prière dans le sermon sur la montagne. Près d'un an plus tard, ses disciples lui demandent de leur apprendre à prier."
+     "texte": "Jésus a donné son premier enseignement sur la prière dans le sermon sur la montagne. Environ un an plus tard, les disciples lui ont demandé de leur apprendre à prier."
     },
     {
-     "texte": "Il leur redonne alors le Notre Père. Il leur dit ce qu'il faut demander. Puis il parle de la manière de prier, et de la certitude d'être exaucé."
+     "texte": "Alors Jésus leur a donné une seconde fois le Notre Père. Il leur apprenait ainsi ce qu'il faut demander."
     },
     {
-     "texte": "Entre les deux, il ajoute l'histoire de l'ami à minuit. Elle donne deux leçons."
+     "texte": "Ensuite il leur parle de la manière de prier. Il répète ce qu'il avait déjà dit sur Dieu notre Père, et sur la certitude d'être exaucé."
     },
     {
-     "texte": "Premièrement, Dieu veut que tu pries aussi pour ceux qui se perdent autour de toi. Deuxièmement, dans cette prière, tu peux parler avec une grande hardiesse. Dieu l'aime."
+     "texte": "Mais entre les deux, il ajoute la belle parabole de l'ami à minuit. Elle donne aux disciples une double leçon."
+    },
+    {
+     "texte": "Première leçon : Dieu ne veut pas que nous priions seulement pour nous-mêmes. Il veut aussi que nous priions pour ceux qui périssent autour de nous."
+    },
+    {
+     "texte": "Deuxième leçon : dans cette prière pour les autres, il faut souvent beaucoup de hardiesse. Cette hardiesse est toujours permise. Elle plaît même à Dieu."
     }
    ]
   },
@@ -39,25 +45,37 @@
    ],
    "blocs": [
     {
-     "texte": "Cette parabole est un trésor sur la vraie prière pour les autres. Regarde ses six étapes."
+     "texte": "Cette parabole est comme une réserve pleine d'enseignements sur la vraie prière pour les autres. Il y a six leçons."
     },
     {
-     "texte": "D'abord, l'amour qui veut aider : un de mes amis est arrivé chez moi. Ensuite, le besoin qui pousse à crier : je n'ai rien à lui offrir."
+     "texte": "D'abord, il y a l'amour qui cherche à aider ceux qui sont dans le besoin autour de nous : « un de mes amis est arrivé chez moi »."
     },
     {
-     "texte": "Puis la confiance qu'on peut obtenir du secours : ami, prête-moi trois pains. Puis le refus qu'on n'attendait pas : je ne puis me lever."
+     "texte": "Ensuite, il y a le besoin qui pousse à crier : « je n'ai rien à lui offrir »."
     },
     {
-     "texte": "Ensuite, la persévérance qui refuse d'abandonner. Enfin, la récompense : il lui donnerait tout ce dont il a besoin."
+     "texte": "Puis vient la confiance que le secours peut être obtenu : « si l'un de vous a un ami, et lui dit : Ami, prête-moi trois pains »."
     },
     {
-     "texte": "Voilà le chemin de prière et de foi que tant de croyants ont suivi. Ils ont cherché la bénédiction de Dieu et ils l'ont trouvée."
+     "texte": "Après cela vient le refus qu'on n'attendait pas : « je ne puis me lever pour te donner »."
     },
     {
-     "texte": "Retenons l'idée principale : la prière fait appel à l'amitié de Dieu. Elle nous donne deux leçons."
+     "texte": "Puis il y a la persévérance, qui n'accepte pas le refus : « à cause de son importunité ». Importunité veut dire qu'on insiste sans se lasser."
     },
     {
-     "texte": "Si tu es ami de Dieu, tu dois être l'ami de ceux qui sont dans le besoin. Et si tu viens à lui ainsi, tu peux réclamer une réponse en toute liberté."
+     "texte": "Enfin, voici la récompense d'une telle prière : « il lui donnerait tout ce dont il a besoin »."
+    },
+    {
+     "texte": "Quelle belle description du chemin de prière et de foi ! Par ce chemin, tant de gens ont cherché et trouvé la bénédiction de Dieu."
+    },
+    {
+     "texte": "Gardons ici la pensée principale : la prière est un appel à l'amitié de Dieu. Deux leçons nous sont surtout données."
+    },
+    {
+     "texte": "La première : tu es l'ami de Dieu, et tu viens à lui comme tel. Alors tu dois te montrer l'ami de ceux qui sont dans le besoin. L'amitié de Dieu pour toi et ton amitié pour les autres vont ensemble."
+    },
+    {
+     "texte": "La seconde : quand tu viens ainsi, tu peux user d'une grande liberté pour réclamer une réponse."
     }
    ]
   },
@@ -70,22 +88,31 @@
    ],
    "blocs": [
     {
-     "texte": "La prière sert à deux choses. D'abord, à recevoir force et bénédiction pour ta propre vie."
+     "texte": "La prière sert à deux choses. La première, c'est d'obtenir force et bénédiction pour ta propre vie."
     },
     {
-     "texte": "Ensuite, et c'est plus élevé, à prier pour les autres. C'est la vraie gloire de la prière. Dans l'intercession, tu agis comme un enfant du Roi, pour les autres et pour le royaume."
+     "texte": "La seconde est plus élevée. C'est la vraie gloire de la prière. C'est pour elle que Christ t'a pris dans sa communion et dans son école. Cette seconde chose, c'est l'intercession. Intercéder, c'est prier pour les autres."
     },
     {
-     "texte": "La Bible le montre bien. Abraham, Moïse, Samuel et Élie ont prouvé leur force auprès de Dieu en priant pour les autres."
+     "texte": "Dans l'intercession, la prière est un pouvoir royal. Un enfant de Dieu l'exerce dans le ciel en faveur des autres, et même en faveur du royaume."
     },
     {
-     "texte": "Quand tu te donnes pour être une bénédiction, tu peux compter sur la bénédiction de Dieu. Quand tu viens en ami du pauvre, tu peux compter sur son amitié."
+     "texte": "La Bible le montre. Abraham et Moïse, Samuel et Élie, et tous les saints hommes d'autrefois, ont prouvé leur puissance auprès de Dieu dans l'intercession pour les autres. Ils l'ont emporté."
     },
     {
-     "texte": "Cela te donne une grande liberté. Tu peux dire : Seigneur, j'ai un ami dans le besoin. Je me suis engagé à l'aider. Toi, tu es mon Ami, et tes richesses n'ont pas de fin."
+     "texte": "Quand tu te donnes pour être une bénédiction, tu peux compter tout particulièrement sur la bénédiction de Dieu."
     },
     {
-     "texte": "Moi qui suis mauvais, je fais ce que je peux pour mon ami. Combien plus toi, mon Ami du ciel, feras-tu ce que je demande ?"
+     "texte": "Quand tu t'approches de Dieu comme l'ami du pauvre et de celui qui périt, tu peux compter sur son amitié. Celui qui est juste et ami du pauvre est tout particulièrement ami de Dieu."
+    },
+    {
+     "texte": "Cela donne une merveilleuse liberté dans la prière. Tu peux dire : « Seigneur ! J'ai un ami dans le besoin, et je dois l'aider. Comme ami, je me suis engagé à l'aider. »"
+    },
+    {
+     "texte": "« En toi, j'ai un Ami dont la bonté et les richesses sont infinies. Je suis sûr que tu me donneras ce que je demande. »"
+    },
+    {
+     "texte": "« Moi, je suis mauvais, et pourtant je suis prêt à faire pour mon ami tout ce que je peux. Combien plus toi, mon Ami du ciel, feras-tu maintenant pour ton ami ce qu'il demande ? »"
     }
    ]
   },
@@ -98,22 +125,34 @@
    ],
    "blocs": [
     {
-     "texte": "Tu te demandes peut-être : Dieu est mon Père, n'est-ce pas déjà plus qu'un ami ? C'est vrai. Pourtant, penser à son amitié ouvre de nouvelles richesses."
+     "texte": "Tu te demandes peut-être : « Dieu est mon Père. Cela ne me donne-t-il pas déjà toute confiance dans la prière ? Que m'apprend de plus son amitié ? Un père est plus qu'un ami. »"
     },
     {
-     "texte": "Un enfant qui demande à son père reçoit presque naturellement. On trouve cela normal. Avec un ami, la bonté est plus libre. Elle vient du cœur et de la sympathie."
+     "texte": "Pourtant, si nous y réfléchissons, faire appel à l'amitié de Dieu nous ouvre de nouvelles merveilles."
     },
     {
-     "texte": "L'enfant dépend entièrement de son père. Les amis, eux, sont plus proches l'un de l'autre. Jésus veut que tu viennes aussi à Dieu comme un ami. Ta pensée et ta vie doivent s'accorder avec les siennes."
+     "texte": "Un enfant qui obtient ce qu'il demande à son père, cela paraît très naturel. Nous pensons presque que le père a le devoir de donner."
     },
     {
-     "texte": "Mais alors, tu dois vivre en ami de Dieu. Je reste enfant même quand je m'égare. L'amitié, elle, dépend de la conduite."
+     "texte": "Avec un ami, c'est différent. Sa bonté est plus libre. Elle ne dépend pas de la nature, mais de la sympathie et du caractère."
     },
     {
-     "texte": "Jésus dit : vous êtes mes amis, si vous faites ce que je vous commande. Abraham a cru Dieu, et il a été appelé ami de Dieu."
+     "texte": "Et puis, un enfant dépend entièrement de son père. Deux amis sont davantage sur un pied d'égalité."
     },
     {
-     "texte": "Le même Esprit te conduit. Il te montre que Dieu t'accepte. Et il t'aide dans la prière."
+     "texte": "Notre Seigneur veut nous dévoiler le mystère spirituel de la prière. C'est pourquoi il veut que tu t'approches aussi de Dieu dans cette relation. Viens comme ceux qu'il a reconnus pour ses amis, dont la pensée et la vie sont en accord avec les siennes."
+    },
+    {
+     "texte": "Mais alors, tu dois vivre comme son ami. Je reste un enfant même quand je m'égare. Mais l'amitié dépend de la conduite."
+    },
+    {
+     "texte": "Jésus dit : « Vous êtes mes amis, si vous faites ce que je vous commande. »"
+    },
+    {
+     "texte": "Et Jacques écrit : « Tu vois que la foi agissait avec ses œuvres, et que par les œuvres la foi fut rendue parfaite. Ainsi s'accomplit ce que dit l'Écriture : Abraham crut à Dieu… et il fut appelé ami de Dieu. »"
+    },
+    {
+     "texte": "C'est le même Esprit qui nous conduit. C'est lui aussi qui témoigne que Dieu nous accepte. Et c'est encore lui qui nous aide dans la prière."
     }
    ]
   },
@@ -126,22 +165,31 @@
    ],
    "blocs": [
     {
-     "texte": "Une vie d'ami de Dieu te donne cette liberté. Tu peux dire : j'ai un ami chez qui j'ose aller même à minuit."
+     "texte": "Une vie d'ami de Dieu te donne cette merveilleuse liberté. Tu peux dire : « J'ai un ami chez qui je peux aller, même à minuit. »"
     },
     {
-     "texte": "Cette liberté est plus grande encore quand tu montres toi-même la bonté que tu attends de Dieu. Aide ton ami comme tu veux que Dieu t'aide."
+     "texte": "Et c'est encore mieux si tu viens dans l'esprit même de cette amitié. Montre toi-même la bonté que tu attends de Dieu. Cherche à aider ton ami comme tu veux que Dieu t'aide."
     },
     {
-     "texte": "Quand tu pries, Dieu regarde le but de ta demande. Si tu cherches seulement ton confort ou ta joie, tu ne reçois pas."
+     "texte": "Quand tu viens à Dieu dans la prière, il regarde toujours le but de ta demande."
     },
     {
-     "texte": "Si tu demandes pour que Dieu soit glorifié, quand tu donnes ses bénédictions aux autres, tu ne demanderas pas en vain."
+     "texte": "Si tu cherches sa grâce seulement pour ton confort ou ta joie, tu ne reçois pas."
     },
     {
-     "texte": "N'attends pas d'être riche pour aider. Commence l'œuvre d'amour dans ta pauvreté, parce que tu sais qu'un Ami t'aidera. Ta prière sera exaucée."
+     "texte": "Mais tu peux dire : « C'est pour que Dieu soit glorifié, quand je partagerai ses bénédictions avec les autres. » Alors tu ne demanderas pas en vain."
     },
     {
-     "texte": "Cet argument est très puissant : l'amitié de la terre, dans son besoin, se tourne vers l'amitié du ciel."
+     "texte": "Peut-être demandes-tu pour les autres, mais tu veux attendre que Dieu t'ait rendu si riche qu'aider ne coûte plus rien. Alors l'aide ne serait ni un sacrifice, ni un acte de foi. Dans ce cas, tu n'obtiendras pas."
+    },
+    {
+     "texte": "Mais tu peux dire : « Je me suis déjà engagé pour mon ami dans le besoin. Même dans ma pauvreté, j'ai déjà commencé l'œuvre de l'amour, parce que je savais que j'avais un Ami qui m'aiderait. » Alors ta prière sera exaucée."
+    },
+    {
+     "texte": "Nous ne savons pas combien cet argument est puissant ! C'est l'amitié de la terre qui, dans son besoin, regarde vers l'amitié du ciel."
+    },
+    {
+     "texte": "« Il lui donnerait tout ce dont il a besoin. »"
     }
    ]
   },
@@ -154,28 +202,40 @@
    ],
    "blocs": [
     {
-     "texte": "Mais la réponse ne vient pas toujours tout de suite. L'homme ne peut honorer Dieu et jouir de lui que par la foi. L'intercession est une école où la foi grandit."
+     "texte": "Mais la réponse ne vient pas toujours tout de suite."
     },
     {
-     "texte": "C'est là qu'on voit si ton amitié pour celui qui souffre est vraie. Prends-tu du temps pour lui ? Sacrifies-tu ton repos ? Vas-tu jusqu'à minuit, sans t'arrêter avant d'avoir obtenu pour lui ce qu'il lui faut ?"
+     "texte": "La seule chose par laquelle l'homme peut honorer son Dieu et jouir de lui, c'est la foi. L'intercession fait partie de l'école où la foi est formée."
     },
     {
-     "texte": "C'est là aussi qu'on voit si ton amitié avec Dieu est claire. Tu peux compter qu'il ne te renverra pas. Alors tu continues à prier jusqu'à ce qu'il donne."
+     "texte": "C'est là que notre amitié avec les hommes et avec Dieu est mise à l'épreuve."
     },
     {
-     "texte": "Quel mystère que la prière persévérante ! Dieu a promis. Il désire donner. Il a décidé de donner. Pourtant il retarde."
+     "texte": "On voit là si ton amitié pour celui qui est dans le besoin est vraie. Prendras-tu du temps pour lui ? Sacrifieras-tu ton repos ? Iras-tu même à minuit ? Continueras-tu jusqu'à obtenir pour lui ce qu'il lui faut ?"
     },
     {
-     "texte": "Pour lui, il est si important que ses amis le connaissent et lui fassent pleinement confiance. Il les forme donc à l'école de la réponse retardée."
+     "texte": "On voit aussi là si ton amitié avec Dieu est claire. Peux-tu compter qu'il ne te renverra pas ? Alors tu continues à prier jusqu'à ce qu'il donne."
     },
     {
-     "texte": "Ils découvrent ainsi que leur persévérance l'emporte vraiment, et quelle puissance ils ont dans le ciel."
+     "texte": "Quel profond mystère céleste que cette prière qui persévère ! Dieu a promis. Il désire ardemment donner la bénédiction. Il a fermement décidé de la donner. Et pourtant, il la retient."
     },
     {
-     "texte": "Il y a une foi qui voit la promesse, l'embrasse, et ne la reçoit pas encore. C'est l'épreuve de la foi, plus précieuse que l'or. Dans cette épreuve, la foi est purifiée et rendue plus forte."
+     "texte": "Pour lui, il est si important que ses amis sur la terre connaissent leur riche Ami du ciel. Il veut qu'ils se confient pleinement en lui. Alors il les forme à l'école de la réponse retardée."
     },
     {
-     "texte": "Elle tient la promesse jusqu'à recevoir ce qu'elle a réclamé, auprès du Dieu invisible mais vivant."
+     "texte": "Ils découvrent ainsi comment leur persévérance l'emporte vraiment. Ils découvrent quelle grande puissance ils peuvent exercer dans le ciel, s'ils s'y appliquent."
+    },
+    {
+     "texte": "Il y a une foi qui voit la promesse. Elle l'embrasse, et pourtant elle ne la reçoit pas encore."
+    },
+    {
+     "texte": "C'est quand la réponse ne vient pas que la foi est mise à l'épreuve. La promesse à laquelle nous nous fions le plus fermement semble sans effet. Cette épreuve de la foi est plus précieuse que l'or. La Bible le dit."
+    },
+    {
+     "texte": "Dans cette épreuve, la foi qui a embrassé la promesse est purifiée et fortifiée. Elle est préparée, dans une communion personnelle et sainte avec le Dieu vivant, à voir la gloire de Dieu."
+    },
+    {
+     "texte": "Elle prend la promesse et la retient. Elle la garde jusqu'à recevoir l'accomplissement de ce qu'elle avait réclamé. Elle le reçoit comme une vérité vivante, auprès du Dieu invisible mais vivant."
     }
    ]
   },
@@ -188,19 +248,31 @@
    ],
    "blocs": [
     {
-     "texte": "Prenez courage, vous tous qui portez des âmes affamées et perdues. Pensez au parent avec son enfant, à l'enseignant avec sa classe, au visiteur avec son quartier. Pensez au prédicateur avec ses auditeurs."
+     "texte": "Que chaque enfant de Dieu qui cherche à accomplir l'œuvre de l'amour pour son Père prenne courage."
     },
     {
-     "texte": "Il peut paraître étrange que Dieu demande une prière persévérante. Pourtant c'est un vrai besoin spirituel. C'est pour cela que Jésus raconte cette parabole presque étonnante."
+     "texte": "Pense au parent avec son enfant, à l'enseignant avec sa classe, au visiteur avec son quartier. Pense à celui qui lit la Bible avec un groupe, et au prédicateur avec ses auditeurs."
     },
     {
-     "texte": "L'insistance peut vaincre le mauvais vouloir d'un ami égoïste de la terre. Combien plus elle agit auprès de ton Ami du ciel ! Il aime donner. Mais il est retenu par notre manque de foi."
+     "texte": "Tous ceux qui, dans leur petit cercle, ont accepté de porter le fardeau d'âmes affamées et perdues : que tous prennent courage."
     },
     {
-     "texte": "Remercie-le de retarder sa réponse. Il t'apprend ainsi à vivre avec lui dans une foi sans doute. Il fait de toi un vrai ami de Dieu."
+     "texte": "Au début, une chose nous paraît très étrange. Dieu exige vraiment une prière qui persévère. Il y a une vraie nécessité spirituelle d'insister."
     },
     {
-     "texte": "Tiens ferme la corde à trois brins, qui ne se rompt pas. Il y a l'ami affamé qui a besoin d'aide. Il y a l'ami qui prie pour lui. Il y a l'Ami puissant qui aime donner."
+     "texte": "Pour nous l'enseigner, le Maître utilise cette parabole presque étrange. Un ami terrestre et égoïste ne veut pas se lever. Mais l'insistance peut vaincre sa mauvaise volonté."
+    },
+    {
+     "texte": "Combien plus l'insistance sera efficace auprès de l'Ami du ciel ! Il aime tant donner. Mais il est retenu par notre incapacité spirituelle, notre incapacité à posséder ce qu'il a à donner."
+    },
+    {
+     "texte": "Remercions-le de retarder sa réponse. Ainsi, il nous éduque jusqu'à notre vraie position, et à l'exercice de tout notre pouvoir auprès de lui."
+    },
+    {
+     "texte": "Il nous forme à vivre avec lui dans la communion, avec une foi et une confiance sans doute. Ainsi nous serons vraiment les amis de Dieu."
+    },
+    {
+     "texte": "Tiens ferme la corde à trois brins qui ne peut se rompre. Il y a l'ami affamé qui a besoin d'aide. Il y a l'ami qui prie et cherche cette aide. Et il y a l'Ami puissant, qui aime donner tout ce dont il a besoin."
     }
    ]
   },
@@ -215,19 +287,34 @@
      "texte": "« Seigneur, enseigne-nous à prier. »"
     },
     {
-     "texte": "Ô mon Seigneur et Maître, je dois venir à toi dans la prière. Ton enseignement est glorieux, mais trop grand pour moi. Mon cœur est trop petit pour comprendre cette hardiesse envers ton Père, mon Ami."
+     "texte": "Ô mon Seigneur et Maître béni ! Je dois venir à toi dans la prière. Ton enseignement est si glorieux, mais trop élevé pour que je le saisisse."
     },
     {
-     "texte": "Seigneur Jésus, donne-moi ton Esprit avec ta Parole. Rends-la vivante dans mon cœur. Je veux garder ta parole d'aujourd'hui : à cause de son insistance, il lui donnerait tout ce dont il a besoin."
+     "texte": "Je dois avouer que mon cœur est trop petit pour contenir ces pensées. Elles parlent de la merveilleuse hardiesse dont je peux user envers ton Père, comme envers mon Ami."
     },
     {
-     "texte": "Seigneur, apprends-moi la puissance de la prière persévérante. Je sais que le Père nous laisse le temps de grandir et de mûrir. Il veut que sa grâce devienne vraiment nôtre."
+     "texte": "Seigneur Jésus ! Je compte sur toi. Donne-moi ton Esprit avec ta Parole. Rends la Parole vivante et efficace dans mon cœur. Je désire garder ta parole d'aujourd'hui : « À cause de son importunité, il lui donnerait tout ce dont il a besoin. »"
     },
     {
-     "texte": "Je sais qu'il veut nous donner une foi forte, qui ne le lâche pas devant une déception. Je sais qu'il a fait dépendre de notre prière la distribution de ses dons. Apprends-moi à le voir en vérité."
+     "texte": "Seigneur ! Apprends-moi à mieux connaître la puissance de la prière qui persévère."
     },
     {
-     "texte": "Que ce soit ma joie de distribuer les dons de mon riche Ami du ciel. Je veux prendre soin de ceux qui ont faim et qui se perdent, même à minuit. Car je connais mon Ami. Il donne toujours à celui qui persévère. Amen."
+     "texte": "Je sais que, par elle, le Père s'adapte au temps dont notre vie intérieure a besoin pour grandir et mûrir. Ainsi sa grâce est vraiment assimilée et devient nôtre."
+    },
+    {
+     "texte": "Je sais qu'il veut nous former à exercer cette foi forte, qui ne le lâche pas, même devant une déception apparente."
+    },
+    {
+     "texte": "Je sais qu'il veut nous élever à cette merveilleuse liberté. Nous y comprenons combien il a fait dépendre de notre prière la distribution de ses dons."
+    },
+    {
+     "texte": "Seigneur ! je sais cela. Oh ! apprends-moi à le voir en esprit et en vérité."
+    },
+    {
+     "texte": "Que ce soit maintenant la joie de ma vie de distribuer les dons de mon riche Ami du ciel. Que je prenne soin de tous ceux qui ont faim et qui périssent, même à minuit."
+    },
+    {
+     "texte": "Car je connais mon Ami. Il donne toujours à celui qui persévère, à cause de son insistance, tout ce dont il a besoin. Amen."
     }
    ]
   }
