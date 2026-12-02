@@ -11,6 +11,8 @@ import { prochainParcours } from './grandir/NouveauConverti.jsx';
 import { CartePlanJour } from './bible/Plan.jsx';
 import { versetDuJour, veilleDuMoment, enseignementDuJour, meditationDuJour, ENSEIGNEMENTS, CYCLE_VEILLES } from '../donnees/contenu.js';
 import { jourDuCycle } from '../donnees/veilles.js';
+import { themeDeLaSemaine } from '../donnees/nuit.js';
+import { pourLaSemaine } from '../donnees/suggestions.js';
 import { orizon, jourCourant } from '../donnees/orizon.js';
 import { parcours } from '../donnees/priere.js';
 import { lectures } from '../donnees/lectures.js';
@@ -33,6 +35,8 @@ const TUILES = [
 
 const court = (s, n) => (s && s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s || '');
 
+const IMAGE_SEMAINE = { 1: '/assets/photos/prier-famille-repas.webp', 2: '/assets/photos/fardeau-factures.webp', 3: '/assets/photos/plus-famille-eglise.webp', 4: '/assets/photos/partager-marche-village.webp', 5: '/assets/photos/partager-conversation-boutique.webp', 6: '/assets/photos/fardeau-enfant-malade.webp', 7: '/assets/photos/prier-colline-soleil.webp' };
+
 // Les bannières du jour : ce qui change chaque matin, l'un après l'autre.
 function BannieresDuJour() {
   const etat = usePassage(versetDuJour());      // etat.ref : la référence analysée (code, chapitre, verset)
@@ -42,11 +46,49 @@ function BannieresDuJour() {
     etiquette="Verset du jour" titre={etat.texte ? '« ' + court(etat.texte, 95) + ' »' : 'Le verset de ce jour'} texte={ecrireReference(etat.ref) + ' · toucher pour le lire en grand'} />);
   if (v) diapos.push(<Diapo lien={'#/priere/veille/' + v.id.replace('veille-', '')} image={v.image}
     etiquette={'Prier maintenant · ' + v.heures} titre={v.titre} texte={(() => { const j = CYCLE_VEILLES.find((x) => x.numero === jourDuCycle()); return j ? `Aujourd'hui : ${j.priere} · jour ${j.numero} sur 7` : v.theme; })()} />);
+  const sem = CYCLE_VEILLES.length ? themeDeLaSemaine(CYCLE_VEILLES) : null;
+  if (sem) diapos.push(<Diapo lien={'#/priere/chercher?q=' + encodeURIComponent((sem.mots || [sem.court])[0])} image={IMAGE_SEMAINE[sem.numero] || '/assets/photos/banniere-priere.webp'} etiquette="Thème de la semaine" titre={sem.theme} texte={'Cette semaine, nous prions et nous apprenons sur ce thème'} />);
   if (ens) diapos.push(<Diapo lien={'#/grandir/enseignement/' + ens.id} image={ens.image}
     etiquette="Enseignement du jour" titre={ens.titre} texte={`${ens.lecture_minutes} min · à lire ou à écouter`} />);
   if (med) diapos.push(<Diapo lien="#/bible/meditation" image="/assets/photos/bible-ouverte-table.webp"
     etiquette="Méditation du jour" titre={med.titre} texte={`${med.reference} · un texte, une question, un verset à retenir`} />);
   return <Carrousel diapos={diapos} etiquette="À la une aujourd'hui" />;
+}
+
+// Le thème de la semaine : chaque semaine, un autre thème (la famille, le travail, l'Église, le pays…).
+// En dessous de la bannière : des enseignements surtout, une ou deux prières, qui changent d'une semaine à l'autre.
+function ThemeDeLaSemaine() {
+  if (!CYCLE_VEILLES.length) return null;
+  const jour = themeDeLaSemaine(CYCLE_VEILLES), { enseignements, prieres } = pourLaSemaine(jour);
+  const titresEns = new Set(enseignements.map((e) => e.titre.toLowerCase()));
+  const prieresSeules = prieres.filter((p) => !titresEns.has(p.titre.toLowerCase()));
+  const mot = (jour.mots || [jour.court])[0];
+  return (
+    <section class="carte semaine">
+      <span class="pastille pastille--or pastille--mini">Cette semaine</span>
+      <h2>{jour.theme}</h2>
+      <p class="ligne__desc">Des enseignements et des prières pour avancer ensemble sur ce thème, jusqu'à dimanche.</p>
+      <div class="semaine__liste">
+        {enseignements.map((e) => (
+          <a class="semaine__ligne" href={'#/grandir/enseignement/' + e.id}>
+            <img src={e.image} alt="" loading="lazy" />
+            <span><b>{e.titre}</b><small>Enseignement · {e.lecture_minutes} min, à lire ou écouter</small></span>
+            <Icone nom="chevron" taille={18} />
+          </a>))}
+        {prieresSeules.map((p) => (
+          <a class="semaine__ligne semaine__ligne--priere" href={p.lien}>
+            <span class="semaine__icone"><Icone nom="priere" taille={22} /></span>
+            <span><b>{p.titre}</b><small>Prière</small></span>
+            <Icone nom="chevron" taille={18} />
+          </a>))}
+        <a class="semaine__ligne semaine__ligne--priere" href={'#/priere/chercher?q=' + encodeURIComponent(mot)}>
+          <span class="semaine__icone"><Icone nom="priere" taille={22} /></span>
+          <span><b>Prier pour {jour.court}</b><small>Des sujets à prier, un par un</small></span>
+          <Icone nom="chevron" taille={18} />
+        </a>
+      </div>
+    </section>
+  );
 }
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
@@ -175,6 +217,8 @@ export function Accueil() {
       <RendezVous />
 
       <ProchaineEtape reprendre={reprendre} />
+
+      <ThemeDeLaSemaine />
 
       <h2 class="titre-section sous-rubrique">Que veux-tu faire ?</h2>
       <nav class="tuiles" aria-label="Rubriques">

@@ -18,7 +18,9 @@ export function semaineISO(d = new Date()) {
 }
 
 // Le thème de la semaine : chaque semaine met en avant l'un des sept thèmes des veilles.
-export const themeDeLaSemaine = (cycle, d = new Date()) => cycle[semaineISO(d) % cycle.length];
+// (Semaine comptée en continu : le thème suit sans saut au changement d'année.)
+export const semaineContinue = (d = new Date()) => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5 + 3) / 7);
+export const themeDeLaSemaine = (cycle, d = new Date()) => cycle[semaineContinue(d) % cycle.length];
 
 // La nuit conseillée : le vendredi soir (la veille d'un jour de repos).
 export function prochaineNuit(d = new Date()) {

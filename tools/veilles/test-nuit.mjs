@@ -1,4 +1,4 @@
-import { construireNuit, semaineISO, themeDeLaSemaine, prochaineNuit } from '../../src/donnees/nuit.js';
+import { construireNuit, semaineISO, semaineContinue, themeDeLaSemaine, prochaineNuit } from '../../src/donnees/nuit.js';
 import { readFileSync } from 'node:fs';
 const lire = (f) => JSON.parse(readFileSync(new URL('../../' + f, import.meta.url)));
 const cycle = lire('content/veilles/cycle.json').jours, adoration = lire('content/veilles/adoration.json'), contenu = lire('content/nuit-de-priere.json');
@@ -6,7 +6,12 @@ let ko = 0; const ok = (c, m) => { console.log((c ? '  ok : ' : '  KO : ') + m);
 const nuit = (d, o = {}) => construireNuit({ cycle, adoration, contenu, d: new Date(d), ...o });
 ok(semaineISO(new Date(2026, 0, 1)) === 1 && semaineISO(new Date(2026, 11, 28)) === 53, 'semaines ISO (1er janvier, fin décembre 2026)');
 ok(prochaineNuit(new Date(2026, 10, 26)).getDay() === 5 && prochaineNuit(new Date(2026, 10, 27)).getDate() === 27, 'la nuit conseillée est un vendredi');
-const a = nuit('2026-11-26T10:00:00'), b = nuit('2026-12-03T10:00:00');
+// Une semaine où le thème est « l'action de grâce » (7), et la suivante.
+let d7 = new Date('2026-11-26T10:00:00'); while (themeDeLaSemaine(cycle, d7).numero !== 7) d7 = new Date(d7.getTime() + 7 * 864e5);
+const d7b = new Date(d7.getTime() + 7 * 864e5);
+const a = nuit(d7), b = nuit(d7b);
+const suite = ['2026-12-28', '2027-01-04', '2027-01-11'].map((d) => themeDeLaSemaine(cycle, new Date(d + 'T10:00:00')).numero);
+ok(new Set([...suite, themeDeLaSemaine(cycle, new Date('2026-12-21T10:00:00')).numero]).size === 4, 'le thème ne se répète pas au changement d\'année (' + suite.join(',') + ')');
 ok(a.theme.numero !== b.theme.numero, `le thème change d'une semaine à l'autre (${a.theme.priere} → ${b.theme.priere})`);
 const sujA = JSON.stringify(a.phases.map((p) => p.sujets)), sujB = JSON.stringify(b.phases.map((p) => p.sujets));
 ok(sujA !== sujB, 'deux nuits consécutives ne sont pas identiques');
@@ -14,11 +19,11 @@ ok(a.phases[0].id === 'ouverture' && a.phases[1].id === 'graces' && a.phases[2].
 ok(a.phases.find((p) => p.id === 'louange').minutes >= 60, 'la louange dure au moins une heure (nuit complète)');
 ok(a.phases.filter((p) => p.id.startsWith('rubrique-')).length === 6, 'six autres rubriques en plus du thème de la semaine');
 ok(a.phases.every((p) => p.sujets.length > 0 && p.sujets.every((s) => s && s.texte)), 'chaque phase a des sujets complets');
-ok(a.phases[0].debut === '22h00' && a.fin === nuit('2026-11-26T10:00:00').fin, 'la nuit commence à 22 h');
-const c = nuit('2026-11-26T10:00:00', { longueur: 'courte' });
+ok(a.phases[0].debut === '22h00' && a.fin === nuit(d7).fin, 'la nuit commence à 22 h');
+const c = nuit(d7, { longueur: 'courte' });
 ok(c.total < a.total * 0.6 && c.total > 120, `nuit courte : ${c.total} min contre ${a.total} min`);
-ok(nuit('2026-11-26T10:00:00', { reglages: { louange: 120 } }).phases[3].minutes === 120, 'la durée d\'une phase se règle');
-ok(nuit('2026-11-26T10:00:00', { notes: ['Prier pour Marie'] }).phases.find((p) => p.id === 'semaine').sujets[0].texte === 'Prier pour Marie', 'les notes de la semaine entrent dans la nuit');
+ok(nuit(d7, { reglages: { louange: 120 } }).phases[3].minutes === 120, 'la durée d\'une phase se règle');
+ok(nuit(d7, { notes: ['Prier pour Marie'] }).phases.find((p) => p.id === 'semaine').sujets[0].texte === 'Prier pour Marie', 'les notes de la semaine entrent dans la nuit');
 ok(a.phases[1].titre === 'Action de grâce pour cette nuit' && /nuit/.test(a.phases[1].sujets[0].texte), "la première action de grâce remercie pour ce moment, cette nuit")
 ok(a.theme.numero === 7 && a.phases.find((p) => p.id === 'theme').titre === "Prière d'action de grâce", "le thème 7 s'appelle « Prière d'action de grâce »");
 ok(a.phases.find((p) => p.id === 'theme').sujets.some((s) => /dans ta famille|chez tes proches|dans l'Église/.test(s.titre)), "elle remercie pour ce que Dieu a fait chez les autres");
