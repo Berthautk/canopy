@@ -4,7 +4,7 @@
  "resume": "Si Dieu n'est pas le premier le matin, il sera le dernier toute la journée. Bounds parle de la prière matinale, de Brainerd et du cœur.",
  "image": "/assets/paysages/lever-soleil-collines.webp",
  "verset_de_base": "Ps 5:4",
- "lecture_minutes": 10,
+ "lecture_minutes": 34,
  "titre_original": "Power Through Prayer, chapitres IX à XII",
  "introduction": "À quelle heure pries-tu ? Robert McCheyne disait qu'il valait mieux voir Dieu avant de voir quiconque. Quand il tardait, son âme restait désaccordée. E. M. Bounds partage ce même désir. Nous verrons d'abord pourquoi chercher Dieu tôt. Ensuite, le feu de la consécration, avec l'exemple de David Brainerd. Enfin, pourquoi un cœur préparé vaut mieux qu'un beau sermon.",
  "sections": [
@@ -17,13 +17,22 @@
    ],
    "blocs": [
     {
-     "texte": "Les hommes qui ont le plus fait pour Dieu se levaient tôt pour prier. Si Dieu n'est pas le premier le matin, il sera le dernier toute la journée."
+     "texte": "Les hommes qui ont le plus fait pour Dieu dans ce monde se mettaient tôt à genoux. Certains gaspillent le petit matin, ses occasions et sa fraîcheur. Ils les donnent à d'autres occupations qu'à la recherche de Dieu. Ceux-là avanceront bien peu en le cherchant le reste de la journée. Si Dieu n'est pas le premier dans nos pensées et nos efforts le matin, il sera à la dernière place toute la journée."
     },
     {
-     "texte": "Se lever tôt montre un cœur qui a faim de Dieu. David brûlait pour lui et le cherchait avant le jour. Jésus se levait longtemps avant l'aube pour prier."
+     "texte": "Derrière l'habitude de se lever tôt et de prier tôt, il y a un désir ardent. C'est lui qui nous pousse à chercher Dieu. La mollesse du matin montre un cœur mou. Le cœur qui tarde à chercher Dieu le matin a perdu le goût de Dieu."
     },
     {
-     "texte": "Un désir de Dieu qui ne peut pas vaincre le sommeil est faible. Il ne rattrapera jamais le monde en retard."
+     "texte": "Le cœur de David brûlait pour Dieu. Il avait faim et soif de Dieu. C'est pourquoi il le cherchait de bonne heure, avant le jour. Le lit et le sommeil ne pouvaient pas enchaîner son âme, tant elle ardait pour Dieu."
+    },
+    {
+     "texte": "Christ désirait la communion avec Dieu. C'est pourquoi il se levait longtemps avant le jour. Il s'en allait sur la montagne pour prier. Les disciples, une fois bien réveillés et honteux de leur paresse, savaient où le trouver."
+    },
+    {
+     "texte": "Nous pourrions parcourir la liste des hommes qui ont puissamment marqué le monde pour Dieu. Nous les trouverions tous levés tôt pour chercher Dieu."
+    },
+    {
+     "texte": "Un désir de Dieu qui ne peut pas briser les chaînes du sommeil est faible. Il fera bien peu de bien pour Dieu, après s'être pleinement accordé ce qu'il voulait. Ce désir reste très loin derrière le diable et le monde au début de la journée. Il ne les rattrapera jamais."
     }
    ]
   },
@@ -36,16 +45,25 @@
    ],
    "blocs": [
     {
-     "texte": "Se lever ne suffit pas. Il faut un désir ardent qui brise la paresse. Mais le lever donne à ce désir de la force."
+     "texte": "Se lever ne suffit pas à mettre des hommes au premier rang. Cela ne fait pas d'eux des capitaines dans les armées de Dieu. C'est le désir ardent qui se réveille et brise toutes les chaînes de la complaisance envers soi-même."
     },
     {
-     "texte": "Ces hommes ont obéi à l'appel, et Dieu s'est révélé à eux. Leur foi a grandi. Nous profitons de leurs victoires, mais nous ne les suivons pas."
+     "texte": "Mais se lever donne à ce désir une issue, une croissance et une force. S'ils étaient restés au lit à se faire plaisir, ce désir se serait éteint."
     },
     {
-     "texte": "Nous avons besoin de serviteurs qui cherchent Dieu tôt. Ils lui donnent la fraîcheur de la matinée, et il leur donne sa force pour la journée."
+     "texte": "Le désir les réveillait et les tendait tout entiers vers Dieu. Cette obéissance à l'appel donnait à leur foi sa prise sur Dieu. Elle donnait à leur cœur la révélation de Dieu la plus douce et la plus pleine. Cette force de la foi et cette plénitude de révélation ont fait d'eux des saints éminents. L'éclat de leur sainteté est parvenu jusqu'à nous. Nous jouissons aujourd'hui du fruit de leurs conquêtes."
     },
     {
-     "texte": "Notre paresse à chercher Dieu est un grand péché. Les gens du monde travaillent tôt et tard. Personne n'obtient Dieu sans le poursuivre avec ardeur."
+     "texte": "Mais nous nous contentons d'en jouir, sans rien produire nous-mêmes. Nous bâtissons leurs tombeaux et nous écrivons leurs épitaphes. Pourtant nous prenons bien soin de ne pas suivre leur exemple."
+    },
+    {
+     "texte": "Nous avons besoin d'une génération de prédicateurs qui cherchent Dieu, et qui le cherchent tôt. Ils donneraient à Dieu la fraîcheur et la rosée de leurs efforts. En retour, ils recevraient la fraîcheur et la plénitude de sa puissance. Dieu serait pour eux comme la rosée, plein de joie et de force, pendant toute la chaleur et le travail de la journée."
+    },
+    {
+     "texte": "Notre paresse à chercher Dieu est notre péché criant. Les enfants de ce siècle sont bien plus sages que nous. Ils sont à l'œuvre tôt et tard. Nous, nous ne cherchons pas Dieu avec ardeur et diligence."
+    },
+    {
+     "texte": "Personne n'obtient Dieu sans le poursuivre avec ardeur. Et aucune âme ne poursuit Dieu avec ardeur si elle ne le cherche pas dès le matin."
     },
     {
      "verset": "Pr 8:17"
@@ -61,16 +79,25 @@
    ],
    "blocs": [
     {
-     "texte": "Richard Cecil disait que le grand défaut des serviteurs de Dieu est le manque d'habitude de dévotion."
+     "texte": "« Il y a un manque évident d'influence spirituelle dans le ministère d'aujourd'hui. Je le ressens dans mon propre cas, et je le vois chez les autres. Je crains qu'il n'y ait trop parmi nous d'un esprit bas, calculateur, habile à manœuvrer. Nous nous donnons plus de peine qu'il ne faut pour satisfaire le goût de l'un et les préjugés de l'autre. Le ministère est une chose grande et sainte. Il devrait trouver en nous un esprit simple, et une sainte et humble indifférence à toutes les conséquences. Le défaut principal des ministres chrétiens est le manque d'une habitude de dévotion. » (Richard Cecil)"
     },
     {
-     "texte": "Jamais le monde n'a eu autant besoin de saints. Satan travaille à tout faire servir à ses plans. La sainteté doit viser les plus hauts idéaux, par l'Esprit."
+     "texte": "Jamais on n'a eu si grand besoin d'hommes et de femmes saints. L'appel est plus pressant encore pour des prédicateurs saints, entièrement donnés à Dieu. Le monde avance à pas de géant. Satan a prise sur le monde et y exerce son empire. Il travaille à faire servir tous ses mouvements à ses desseins."
     },
     {
-     "texte": "Paul priait à genoux pour que l'Église d'Éphèse soit remplie de la plénitude de Dieu. Épaphras luttait dans la prière pour l'Église de Colosses."
+     "texte": "La religion doit faire son meilleur travail. Elle doit présenter ses modèles les plus attirants et les plus parfaits. Par tous les moyens, la sainteté de notre temps doit être inspirée par les idéaux les plus élevés. Elle doit l'être par les plus grandes possibilités, par l'Esprit."
     },
     {
-     "texte": "Dans l'Église d'autrefois, chacun devait grandir jusqu'à la stature parfaite de Christ. Personne ne devait rester un éternel bébé. Même les vieux devaient porter du fruit."
+     "texte": "Paul vivait à genoux. Il voulait que l'Église d'Éphèse puisse mesurer les hauteurs, les largeurs et les profondeurs d'une sainteté sans mesure. Il voulait qu'elle soit « remplie jusqu'à toute la plénitude de Dieu ». Épaphras se dépensait dans le labeur épuisant et le combat acharné d'une prière fervente. Il voulait que l'Église de Colosses demeure « parfaite et pleinement persuadée, pour faire toute la volonté de Dieu » (Colossiens 4:12)."
+    },
+    {
+     "texte": "Aux temps des apôtres, partout et en tout, tout était tendu vers un but. Chacun dans le peuple de Dieu devait parvenir, avec tous, « à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ »."
+    },
+    {
+     "texte": "On ne donnait aucune prime aux nains. On n'encourageait pas une éternelle petite enfance. Les bébés devaient grandir. Les vieillards ne devaient pas tomber dans la faiblesse et les infirmités. Ils devaient porter du fruit dans leur vieillesse, et être pleins de sève et verdoyants."
+    },
+    {
+     "texte": "Ce qu'il y a de plus divin dans la religion, ce sont des hommes saints et des femmes saintes."
     }
    ]
   },
@@ -83,16 +110,22 @@
    ],
    "blocs": [
     {
-     "texte": "L'argent, le génie et la culture n'avancent pas l'œuvre de Dieu. La puissance vient d'un cœur enflammé d'amour, de foi, de prière et de zèle."
+     "texte": "Aucune somme d'argent, aucun génie, aucune culture ne peuvent faire avancer les choses pour Dieu. Le secret de la puissance est ailleurs. C'est la sainteté qui donne de l'énergie à l'âme. C'est l'homme tout entier enflammé d'amour. Il désire plus de foi, plus de prière, plus de zèle, plus de consécration."
     },
     {
-     "texte": "Le char de notre Dieu est un char de feu. Seuls des hommes de feu peuvent le conduire. Brainerd était en feu pour Dieu et pour les âmes."
+     "texte": "C'est ce dont nous avons besoin. Nous devons l'avoir. Il faut des hommes qui soient l'incarnation de cette consécration enflammée par Dieu. L'avance de Dieu a été arrêtée, sa cause paralysée, son nom déshonoré, faute de tels hommes."
     },
     {
-     "texte": "La prière et la consécration vont ensemble, comme le corps et l'âme. L'une ne va pas sans l'autre."
+     "texte": "Le génie, même le plus élevé et le plus doué, n'y suffit pas. L'éducation, même la plus savante et la plus raffinée, n'y suffit pas. La position, la dignité, le rang, les noms honorés et les hauts dignitaires de l'Église ne le peuvent pas non plus. Ils ne peuvent pas faire avancer ce char de notre Dieu."
     },
     {
-     "texte": "Le serviteur de Dieu n'est pas un homme de métier. Il est consacré à Dieu. Pour lui, la prière est aussi nécessaire que la nourriture."
+     "texte": "C'est un char de feu, et seules des forces de feu peuvent le mouvoir. Le génie d'un Milton échoue. La puissance impériale d'un pape Léon échoue. L'esprit d'un Brainerd peut le mouvoir. L'esprit de Brainerd était en feu pour Dieu. Il était en feu pour les âmes. Rien de terrestre, de mondain ou d'égoïste ne diminuait, si peu que ce soit, l'intensité de cette force. Cette flamme entraînait et consumait tout."
+    },
+    {
+     "texte": "La prière est à la fois la créatrice et le canal de la consécration. L'esprit de consécration est l'esprit de prière. La prière et la consécration sont unies comme l'âme et le corps. Elles sont unies comme la vie et le cœur. Il n'y a pas de vraie prière sans consécration. Il n'y a pas non plus de consécration sans prière."
+    },
+    {
+     "texte": "Le prédicateur doit être livré à Dieu dans la plus sainte consécration. Il n'est pas un homme de métier. Son ministère n'est pas une profession. C'est une institution divine, une consécration divine. Il est consacré à Dieu. Son but, ses aspirations et son ambition sont pour Dieu et vers Dieu. Pour un tel homme, la prière est aussi essentielle que la nourriture l'est à la vie."
     }
    ]
   },
@@ -105,16 +138,19 @@
    ],
    "blocs": [
     {
-     "texte": "Le serviteur de Dieu doit d'abord être consacré à Dieu. Sa relation avec Dieu est sa vraie lettre de recommandation."
+     "texte": "Le prédicateur, avant toute chose, doit être consacré à Dieu. Ses relations avec Dieu sont les insignes et les lettres de créance de son ministère. Elles doivent être claires, convaincantes et indiscutables. Il ne doit pas avoir une piété ordinaire et superficielle."
     },
     {
-     "texte": "S'il n'excelle pas dans la grâce, il n'excelle en rien. Une piété légère rend la prédication légère, même si elle est belle."
+     "texte": "S'il n'excelle pas dans la grâce, il n'excelle en rien. S'il ne prêche pas par sa vie, son caractère et sa conduite, il ne prêche pas du tout. Sa piété peut être légère. Alors sa prédication peut être aussi douce que la musique, aussi brillante que celle d'Apollos. Mais son poids sera celui d'une plume. Ce sera une vision fugitive, comme la nuée du matin ou la rosée qui se dissipe de bonne heure."
     },
     {
-     "texte": "Être attaché à une Église ou à une doctrine ne suffit pas. Dieu doit être la source de tout son travail."
+     "texte": "Rien ne peut remplacer la consécration à Dieu dans le caractère et la conduite du prédicateur. On peut se consacrer à une Église, à des opinions, à une organisation, à l'orthodoxie. Tout cela est mesquin, trompeur et vain, quand cela devient la source de l'inspiration. Cela ne doit pas être le moteur d'un appel."
     },
     {
-     "texte": "Son seul désir est de voir Jésus glorifié. Alors la prière devient sa lumière et la mesure de son succès."
+     "texte": "Dieu doit être le ressort de l'effort du prédicateur. Il doit être la source et la couronne de tout son labeur. Le nom et l'honneur de Jésus-Christ, et l'avancement de sa cause, doivent être tout en tous. Le prédicateur ne doit avoir d'autre inspiration que le nom de Jésus-Christ. Il ne doit avoir d'autre ambition que de le voir glorifié. Il ne doit travailler que pour lui."
+    },
+    {
+     "texte": "Alors la prière sera la source de ses lumières. Elle sera le moyen d'un progrès constant. Elle sera la mesure de son succès. Le but permanent, la seule ambition que le prédicateur puisse nourrir, c'est d'avoir Dieu avec lui."
     }
    ]
   },
@@ -127,13 +163,22 @@
    ],
    "blocs": [
     {
-     "texte": "Notre époque a besoin de modèles de prière. Une époque sans prière n'aura que peu de signes de la puissance de Dieu."
+     "texte": "Jamais la cause de Dieu n'a eu plus besoin qu'aujourd'hui d'exemples parfaits de ce que peut la prière. Aucune époque et aucune personne ne montrera la puissance de l'Évangile, sauf par une prière profonde et fervente. Une époque sans prière n'aura que de rares modèles de la puissance divine. Des cœurs sans prière ne s'élèveront jamais jusqu'à ces sommets."
     },
     {
-     "texte": "Du temps de Jésus, les Juifs allaient bien en apparence. Ils avaient plus de prières et de cultes que jamais. Pourtant, ils ont crucifié Christ."
+     "texte": "Notre époque est peut-être meilleure que le passé. Mais il y a une distance infinie entre deux façons d'améliorer une époque. L'une passe par la force d'une civilisation qui progresse. L'autre passe par plus de sainteté et plus de ressemblance à Christ, par l'énergie de la prière."
     },
     {
-     "texte": "La prière fait les saints. Plus il y a de prière, plus il y a de vrais saints."
+     "texte": "Les Juifs se portaient bien mieux, quand Christ vint, qu'aux siècles précédents. C'était l'âge d'or de leur religion pharisienne. Mais leur âge d'or religieux a crucifié Christ."
+    },
+    {
+     "texte": "Jamais il n'y eut plus de prières, et jamais moins de prière. Jamais plus de sacrifices, et jamais moins d'esprit de sacrifice. Jamais moins d'idoles, et jamais plus d'idolâtrie. Jamais plus de culte au temple, et jamais moins de culte à Dieu. Jamais plus de service des lèvres, et jamais moins de service du cœur."
+    },
+    {
+     "texte": "Dieu était adoré par des lèvres dont les cœurs et les mains ont crucifié le Fils de Dieu ! Jamais plus de gens qui vont au culte, jamais moins de saints."
+    },
+    {
+     "texte": "C'est la force de la prière qui fait les saints. Les caractères saints sont formés par la puissance de la vraie prière. Plus il y a de vrais saints, plus il y a de prière. Plus il y a de prière, plus il y a de vrais saints."
     }
    ]
   },
@@ -146,13 +191,19 @@
    ],
    "blocs": [
     {
-     "texte": "Samuel Rutherford écrivait : « Creusez profond, peinez pour lui. Réservez-lui autant de temps que vous le pourrez. »"
+     "texte": "« Je vous exhorte à la communion avec Christ, une communion qui grandit. Il y a en Christ des rideaux à tirer que nous n'avons jamais vus. Il y a de nouveaux replis d'amour en lui. Je désespère de jamais arriver au bout de cet amour, tant il a de plis. C'est pourquoi creusez profond, peinez, travaillez, donnez-vous de la peine pour lui. Réservez-lui autant de temps dans la journée que vous le pourrez. On le gagne dans le labeur. » (Samuel Rutherford)"
     },
     {
-     "texte": "Dieu a eu beaucoup de serviteurs priants. Le monde a senti leur puissance, et Dieu l'a honorée."
+     "texte": "Dieu a aujourd'hui beaucoup de ces prédicateurs consacrés et priants. Il en a eu beaucoup aussi dans le passé. Dans leur vie, la prière a été une force puissante, souveraine et visible. Le monde a senti leur puissance. Dieu a reconnu et honoré leur puissance. Grâce à leurs prières, la cause de Dieu a avancé avec force et rapidité. La sainteté a brillé dans leur caractère d'un éclat divin."
     },
     {
-     "texte": "David Brainerd était l'un d'eux. Il aurait pu briller dans les plus belles églises. Jonathan Edwards le jugeait très doué et très instruit de la vraie religion. Il disait que sa manière de prier était presque inimitable."
+     "texte": "Dieu trouva l'un des hommes qu'il cherchait en David Brainerd. Son œuvre et son nom sont entrés dans l'histoire. Ce n'était pas un homme ordinaire. Il pouvait briller dans n'importe quelle compagnie. Il était l'égal des sages et des plus doués. Il était parfaitement apte à occuper les chaires les plus attirantes. Il aurait pu travailler parmi les gens raffinés et cultivés, qui désiraient tant l'avoir pour pasteur."
+    },
+    {
+     "texte": "Le président Edwards témoigne qu'il était « un jeune homme aux talents remarquables. Il avait une connaissance extraordinaire des hommes et des choses, et un rare talent de conversation. Il était excellent en théologie. Pour quelqu'un de si jeune, c'était vraiment un théologien extraordinaire, surtout pour tout ce qui touche à la religion vécue. »"
+    },
+    {
+     "texte": "« Je n'ai jamais connu son égal, à son âge et dans sa position, pour des notions claires et exactes sur la nature et l'essence de la vraie religion. Sa manière de prier était presque inimitable. Je l'ai très rarement vue égalée. Son savoir était très considérable, et il avait des dons extraordinaires pour la chaire. »"
     }
    ]
   },
@@ -165,16 +216,19 @@
    ],
    "blocs": [
     {
-     "texte": "Brainerd vivait seul dans les forêts d'Amérique, malade, avec un interprète païen. Il avait la Parole de Dieu et un lieu pour prier."
+     "texte": "Aucune histoire plus sublime n'a été écrite dans les annales de la terre que celle de David Brainerd. Aucun miracle ne prouve avec plus de force divine la vérité du christianisme que la vie et l'œuvre d'un tel homme."
     },
     {
-     "texte": "Les Indiens ont changé. Ils sont devenus des chrétiens purs. Le culte de famille et le jour du Seigneur ont été établis."
+     "texte": "Il était seul dans les étendues sauvages de l'Amérique. Il luttait jour et nuit contre une maladie mortelle. Il n'avait aucune formation pour le soin des âmes. Pendant une grande partie du temps, il ne pouvait parler aux Indiens que par un interprète païen, maladroit. Mais il avait la Parole de Dieu dans le cœur et dans la main. Son âme était embrasée de la flamme divine. Il avait un lieu et un temps pour répandre son âme devant Dieu dans la prière. Ainsi il établit pleinement le culte de Dieu, et il en obtint tous les fruits de grâce."
     },
     {
-     "texte": "Le secret, c'était l'homme Brainerd. Il était tout à Dieu, du premier au dernier jour. Dieu pouvait couler à travers lui sans obstacle."
+     "texte": "Les Indiens furent profondément changés. Ils vivaient dans l'abrutissement d'un paganisme ignorant et dégradé. Ils devinrent des chrétiens purs, pieux et éclairés. Tous les vices furent réformés. Les devoirs extérieurs du christianisme furent aussitôt adoptés et pratiqués. Le culte de famille fut instauré. Le jour du Seigneur fut établi et religieusement observé. Les grâces intérieures de la religion se montrèrent avec une douceur et une force croissantes."
     },
     {
-     "texte": "Dieu a changé un désert sauvage en jardin fleuri. Rien n'est trop difficile pour lui, s'il trouve l'homme qu'il faut."
+     "texte": "L'explication de ces résultats se trouve en David Brainerd lui-même. Elle ne vient pas des circonstances ni des hasards. Elle vient de l'homme Brainerd. Il était l'homme de Dieu, pour Dieu, du premier au dernier jour, tout le temps."
+    },
+    {
+     "texte": "Dieu pouvait couler à travers lui sans obstacle. La toute-puissance de la grâce n'était ni arrêtée ni rétrécie par les dispositions de son cœur. Tout le canal avait été élargi et nettoyé. Il laissait passer Dieu de la façon la plus pleine et la plus puissante. Ainsi Dieu pouvait descendre, avec toutes ses forces puissantes, sur ce désert sauvage et sans espoir. Il pouvait le transformer en son jardin fleuri et fertile. Car rien n'est trop difficile à Dieu, s'il trouve le genre d'homme qu'il faut pour le faire."
     }
    ]
   },
@@ -187,19 +241,25 @@
    ],
    "blocs": [
     {
-     "texte": "Brainerd priait plusieurs heures chaque jour. Son journal parle sans cesse de jeûne, de méditation et de retraite."
+     "texte": "Brainerd vécut une vie de sainteté et de prière. Son journal est rempli, de manière presque monotone, du récit de ses moments de jeûne, de méditation et de retraite. Le temps qu'il passait en prière secrète s'élevait à plusieurs heures par jour."
     },
     {
-     "texte": "Il écrivait : « Je n'ai rien à faire sur la terre, sinon travailler honnêtement pour Dieu. »"
+     "texte": "Il disait : « Quand je rentre chez moi, et que je me donne à la méditation, à la prière et au jeûne, mon âme aspire à la mortification. Elle aspire au renoncement à soi, à l'humilité et à la séparation d'avec toutes les choses du monde. » Il disait aussi : « Je n'ai rien à faire avec la terre, sinon y travailler honnêtement pour Dieu. Je ne désire pas vivre une seule minute pour quoi que ce soit que la terre puisse offrir. »"
     },
     {
-     "texte": "Un jour, il a jeûné et prié en secret. Le matin, il avait peu de force. Mais le soir, Dieu l'a visité dans la prière."
+     "texte": "Voici comment il priait. Il écrit : « Je ressentais un peu la douceur de la communion avec Dieu. Je sentais la force contraignante de son amour. Il captive admirablement l'âme et fait converger en lui tous les désirs et toutes les affections. Alors je mis à part ce jour pour le jeûne et la prière en secret. Je voulais supplier Dieu de me diriger et de me bénir pour la grande œuvre que j'ai en vue, la prédication de l'Évangile. Je voulais que le Seigneur revienne vers moi et me montre la lumière de sa face."
     },
     {
-     "texte": "Il intercédait pour ses amis absents et pour des multitudes d'âmes. Il était trempé de sueur. Il pensait pourtant n'avoir rien fait. Il disait : « Mon cher Sauveur a sué du sang pour de pauvres âmes ! »"
+     "texte": "« J'eus peu de vie et de puissance dans la matinée. Vers le milieu de l'après-midi, Dieu me rendit capable de lutter ardemment dans l'intercession pour mes amis absents. Mais juste à la tombée de la nuit, le Seigneur me visita merveilleusement dans la prière. Je crois que mon âme n'avait jamais été dans une telle agonie. Je ne ressentais aucune contrainte, car les trésors de la grâce divine m'étaient ouverts."
     },
     {
-     "texte": "Cette prière a donné à son ministère une puissance merveilleuse."
+     "texte": "« Je luttai pour mes amis absents. Je luttai pour la moisson des âmes, et pour des multitudes de pauvres âmes. Je luttai aussi pour beaucoup que je croyais enfants de Dieu, personnellement, en bien des lieux lointains. Je fus dans une telle agonie, depuis que le soleil n'était plus qu'à une demi-heure au-dessus de l'horizon jusqu'à presque la nuit, que j'étais tout trempé de sueur. Pourtant il me semblait n'avoir rien fait."
+    },
+    {
+     "texte": "« Oh ! mon cher Sauveur a sué du sang pour de pauvres âmes ! Je désirais plus de compassion pour elles. Je me sentais encore dans une douce disposition, sous le sentiment de l'amour et de la grâce divine. J'allai me coucher dans cet état, le cœur fixé sur Dieu. »"
+    },
+    {
+     "texte": "C'est la prière qui donna à sa vie et à son ministère leur puissance merveilleuse."
     }
    ]
   },
@@ -212,13 +272,19 @@
    ],
    "blocs": [
     {
-     "texte": "Les hommes de grande prière ont une grande puissance spirituelle. Les prières ne meurent jamais."
+     "texte": "Les hommes de grande prière sont des hommes de grande puissance spirituelle. Les prières ne meurent jamais. Toute la vie de Brainerd fut une vie de prière. Le jour et la nuit, il priait. Avant de prêcher et après avoir prêché, il priait."
     },
     {
-     "texte": "Brainerd priait jour et nuit. Il priait avant de prêcher, après avoir prêché, et en chevauchant dans les forêts. Même mort, il parle encore."
+     "texte": "En chevauchant à travers les solitudes interminables des forêts, il priait. Sur son lit de paille, il priait. En se retirant dans les forêts épaisses et solitaires, il priait. Heure après heure, jour après jour, tôt le matin et tard le soir, il priait et jeûnait. Il répandait son âme, il intercédait, en communion avec Dieu."
     },
     {
-     "texte": "Jonathan Edwards disait de lui qu'il luttait avec Dieu en secret, comme un vrai fils de Jacob. Il persévérait jusqu'à ce que Christ soit formé dans le cœur des gens."
+     "texte": "Il était puissamment avec Dieu dans la prière, et Dieu était puissamment avec lui. Par sa prière, quoique mort, il parle encore et il agit encore. Il parlera et agira jusqu'à la fin. Parmi les glorieux de ce jour glorieux, il sera parmi les premiers."
+    },
+    {
+     "texte": "Jonathan Edwards dit de lui : « Sa vie montre le vrai chemin du succès dans l'œuvre du ministère. Il le recherchait comme le soldat recherche la victoire dans un siège ou une bataille. Il le recherchait comme un homme qui court dans une course pour un grand prix."
+    },
+    {
+     "texte": "« Il était animé d'amour pour Christ et pour les âmes. Comment travaillait-il ? Toujours avec ferveur. Il ne travaillait pas seulement en parole et en doctrine, en public et en particulier. Il travaillait dans les prières de jour et de nuit. Il luttait avec Dieu dans le secret. Il éprouvait les douleurs de l'enfantement, avec des soupirs et des angoisses inexprimables. Il continuait jusqu'à ce que Christ soit formé dans le cœur des gens vers qui il était envoyé. Comme un vrai fils de Jacob, il persévérait dans la lutte à travers toutes les ténèbres de la nuit, jusqu'au lever du jour ! »"
     }
    ]
   },
@@ -231,19 +297,25 @@
    ],
    "blocs": [
     {
-     "texte": "William Penn disait : « Rien n'atteint le cœur que ce qui vient du cœur. »"
+     "texte": "« Car rien n'atteint le cœur que ce qui vient du cœur. Rien ne perce la conscience que ce qui vient d'une conscience vivante. » (William Penn)"
     },
     {
-     "texte": "McCheyne écrivait : « J'étais plus occupé à préparer ma tête que mon cœur. Seigneur, élargis mon cœur, et je prêcherai. »"
+     "texte": "« Ce matin, j'étais plus occupé à préparer ma tête que mon cœur. Cela a souvent été mon erreur. J'en ai toujours senti le mal, surtout dans la prière. Réforme cela, Seigneur ! Élargis mon cœur, et je prêcherai. » (Robert Murray McCheyne)"
     },
     {
-     "texte": "La prière met le cœur du prédicateur dans son sermon. Elle met aussi le sermon dans son cœur."
+     "texte": "« Un sermon dans lequel on a mis plus de tête que de cœur n'atteindra pas les auditeurs avec efficacité. » (Richard Cecil)"
     },
     {
-     "texte": "Il faut prier pour la bouche du prédicateur. Une bouche sainte et courageuse se forme par beaucoup de prière. Paul devait sa puissance à la prière."
+     "texte": "La prière a des forces nombreuses et variées. Elle aide la bouche à dire la vérité dans sa plénitude et sa liberté. Il faut prier pour le prédicateur. Le prédicateur est formé par la prière. Il faut prier pour sa bouche. Elle doit être ouverte et remplie par la prière."
     },
     {
-     "texte": "Les hommes au grand cœur sont de grands prédicateurs. Le bon berger, avec un cœur de berger, bénit vraiment les brebis."
+     "texte": "Une bouche sainte se forme par la prière, par beaucoup de prière. Une bouche courageuse se forme par la prière, par beaucoup de prière. L'Église et le monde, Dieu et le ciel, doivent beaucoup à la bouche de Paul. Et la bouche de Paul devait sa puissance à la prière."
+    },
+    {
+     "texte": "La prière est si variée, si large, si précieuse et si utile au prédicateur ! Elle l'aide de tant de manières, en tant de points, en tout ! L'une de ses grandes valeurs, c'est qu'elle aide son cœur. La prière fait du prédicateur un prédicateur du cœur. La prière met le cœur du prédicateur dans son sermon. La prière met aussi le sermon du prédicateur dans son cœur."
+    },
+    {
+     "texte": "Le cœur fait le prédicateur. Les hommes au grand cœur sont de grands prédicateurs. Les hommes au cœur mauvais peuvent faire un peu de bien, mais c'est rare. Le mercenaire et l'étranger peuvent aider les brebis sur certains points. Mais c'est le bon berger, avec un cœur de bon berger, qui bénira les brebis. Lui seul remplira pleinement la place du berger."
     }
    ]
   },
@@ -256,16 +328,25 @@
    ],
    "blocs": [
     {
-     "texte": "Nous avons trop préparé les sermons. Nous avons oublié de préparer le cœur. Un cœur préparé fera un message préparé."
+     "texte": "Nous avons tant insisté sur la préparation du sermon. Nous avons perdu de vue la chose importante à préparer : le cœur. Un cœur préparé vaut bien mieux qu'un sermon préparé. Un cœur préparé fera un sermon préparé."
     },
     {
-     "texte": "On a cherché le talent plutôt que la grâce. On a aimé l'éloquence plus que la piété. Nous avons ainsi perdu la puissance de la vraie prédication."
+     "texte": "On a écrit des volumes entiers sur la technique et le bon goût dans la fabrication des sermons. Nous en sommes venus à croire que l'échafaudage est le bâtiment. On a appris au jeune prédicateur à mettre toute sa force dans la forme, le goût et la beauté de son sermon. On l'a traité comme un produit mécanique et intellectuel."
     },
     {
-     "texte": "Il ne faut pas étudier moins. Mais notre grand manque n'est pas le savoir. C'est la sainteté. Nous ne méditons pas assez Dieu et sa Parole, et nous ne prions pas assez."
+     "texte": "Ainsi nous avons cultivé chez les gens un goût malsain. Nous avons fait naître la demande du talent au lieu de la grâce. On demande l'éloquence au lieu de la piété, la rhétorique au lieu de la révélation, la réputation et l'éclat au lieu de la sainteté."
     },
     {
-     "texte": "Un cœur dur arrête la vérité. Les paroles tombent à plat, sans puissance."
+     "texte": "Par là, nous avons perdu la vraie idée de la prédication. Nous avons perdu sa puissance. Nous avons perdu la conviction aiguë du péché, l'expérience riche et le caractère chrétien élevé. Nous avons perdu l'autorité sur les consciences et sur les vies, qui découle toujours d'une prédication authentique."
+    },
+    {
+     "texte": "Il ne faudrait pas dire que les prédicateurs étudient trop. Certains n'étudient pas du tout. D'autres n'étudient pas assez. Beaucoup n'étudient pas de la bonne manière, pour se présenter devant Dieu comme des ouvriers éprouvés."
+    },
+    {
+     "texte": "Mais notre grand manque n'est pas dans la culture de la tête. Il est dans la culture du cœur. Notre défaut, triste et révélateur, n'est pas le manque de connaissance. C'est le manque de sainteté. Ce n'est pas que nous en sachions trop. C'est que nous ne méditons pas assez Dieu et sa Parole. Nous ne veillons pas assez, nous ne jeûnons pas assez, nous ne prions pas assez."
+    },
+    {
+     "texte": "Le cœur est le grand obstacle à notre prédication. Des paroles chargées de vérité divine trouvent dans nos cœurs des isolants. Arrêtées, elles tombent à plat, sans puissance."
     }
    ]
   },
@@ -278,13 +359,22 @@
    ],
    "blocs": [
     {
-     "texte": "L'orgueilleux peut-il annoncer l'Évangile de celui qui est doux et humble ? Le cupide peut-il le prêcher sans avoir vidé son cœur ?"
+     "texte": "L'ambition convoite la louange et les places. Peut-elle prêcher l'Évangile de celui qui s'est dépouillé lui-même et a pris la forme d'un serviteur ? L'orgueilleux, le vaniteux et l'égoïste peuvent-ils prêcher l'Évangile de celui qui était doux et humble ?"
     },
     {
-     "texte": "La Parole de Dieu n'a pas besoin du brillant de l'homme. Elle demande la simplicité, l'humilité et la foi d'un enfant."
+     "texte": "L'homme de mauvaise humeur, emporté, égoïste, dur et mondain peut-il prêcher un message rempli de patience, de renoncement à soi et de tendresse ? Ce message exige la séparation d'avec l'inimitié et la crucifixion au monde."
     },
     {
-     "texte": "Paul et Wesley ont donné à Dieu leur intelligence. C'est ce qui leur a donné leur puissance."
+     "texte": "Le fonctionnaire mercenaire, sans cœur, fait son travail par routine. Peut-il prêcher l'Évangile qui exige que le Berger donne sa vie pour ses brebis ?"
+    },
+    {
+     "texte": "L'homme cupide compte son salaire et son argent. Peut-il prêcher l'Évangile tant qu'il n'a pas vidé son cœur ? Il doit pouvoir dire, dans l'esprit de Christ et de Paul, avec les mots de Wesley : « Je le considère comme de la boue et des ordures. Je le foule aux pieds. Moi, non pas moi, mais la grâce de Dieu en moi, je l'estime comme la boue des rues. Je ne le désire pas, je ne le recherche pas. »"
+    },
+    {
+     "texte": "La révélation de Dieu n'a pas besoin de la lumière du génie humain. Elle n'a pas besoin du poli et de la force de la culture humaine. Elle n'a pas besoin de l'éclat de la pensée humaine, ni de la puissance du cerveau humain pour l'orner ou l'imposer. Mais elle exige la simplicité, la docilité, l'humilité et la foi d'un cœur d'enfant."
+    },
+    {
+     "texte": "Cet abandon et cette soumission de l'intelligence et du génie aux forces divines et spirituelles ont fait de Paul un apôtre sans égal. C'est cela qui a donné à Wesley sa puissance. C'est cela qui a enraciné son œuvre dans l'histoire de l'humanité."
     }
    ]
   },
@@ -297,13 +387,25 @@
    ],
    "blocs": [
     {
-     "texte": "Luther disait : « Celui qui a bien prié a bien étudié. » Celui qui garde son cœur étudie mieux la Bible."
+     "texte": "Notre grand besoin, c'est la préparation du cœur. Luther tenait pour un axiome : « Celui qui a bien prié a bien étudié. »"
     },
     {
-     "texte": "La prédication est un canal, et le cœur est la source. Si la source est sale ou sèche, le canal le sera aussi."
+     "texte": "Nous ne disons pas que les hommes ne doivent pas réfléchir ni se servir de leur intelligence. Mais celui qui cultive le plus son cœur se servira le mieux de son intelligence."
     },
     {
-     "texte": "Beaucoup ont assez de bon sens pour prêcher. Très peu ont assez de grâce. Celui qui a vaincu son propre cœur sera le serviteur le plus fructueux."
+     "texte": "Nous ne disons pas que les prédicateurs ne doivent pas être des hommes d'étude. Mais leur grande étude doit être la Bible. Et celui qui étudie le mieux la Bible est celui qui a gardé son cœur avec soin."
+    },
+    {
+     "texte": "Nous ne disons pas que le prédicateur ne doit pas connaître les hommes. Mais celui qui aura sondé les profondeurs et les replis de son propre cœur sera le plus habile connaisseur de la nature humaine."
+    },
+    {
+     "texte": "Nous disons ceci. Le canal de la prédication est l'esprit, et sa source est le cœur. Tu peux élargir et approfondir le canal. Mais si tu ne veilles pas à la pureté et à la profondeur de la source, tu auras un canal sec ou pollué."
+    },
+    {
+     "texte": "Presque tout homme d'intelligence ordinaire a assez de bon sens pour prêcher l'Évangile. Mais très peu ont assez de grâce pour le faire."
+    },
+    {
+     "texte": "Celui qui a lutté avec son propre cœur et l'a vaincu sera, aux yeux de son Seigneur, le prédicateur le plus vrai et le plus fructueux. Il lui a enseigné l'humilité, la foi, l'amour, la vérité, la miséricorde, la compassion et le courage. Il peut déverser les riches trésors d'un cœur ainsi formé. Il les déverse à travers une intelligence virile, toute chargée de la puissance de l'Évangile, sur la conscience de ses auditeurs."
     }
    ]
   }
