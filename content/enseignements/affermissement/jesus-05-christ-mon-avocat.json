@@ -1,133 +1,308 @@
 {
  "id": "jesus-05-christ-mon-avocat",
- "titre": "Christ, mon Avocat",
+ "titre": "Quand l'accusateur parle, Jésus plaide pour toi",
  "serie": "Qui est Jésus-Christ ?",
  "theme": "Découvrir Jésus",
  "auteur": "Yeshaya",
- "resume": "Qui défendra ma cause devant Dieu ? Jésus, notre Avocat et seul médiateur.",
+ "resume": "Comment Jésus, notre avocat et notre grand prêtre, prend ta défense devant Dieu et te donne le droit de venir à lui sans peur.",
  "image": "/assets/jesus/jesus-portrait-serein.webp",
- "verset_de_base": "1 Jean 2:1",
- "lecture_minutes": 6,
+ "verset_de_base": "1 Jn 2:1",
+ "lecture_minutes": 10,
  "objectifs": [
-  "Comprendre le thème : Christ, mon Avocat.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre qui est l'accusateur et ce qu'il dit.",
+  "Savoir ce que Jésus fait pour toi comme avocat et intercesseur.",
+  "Venir à Dieu avec assurance, même après une chute.",
+  "Vivre saintement par amour, non par peur."
  ],
- "introduction": "Imaginons le jour du jugement. Chacun devra rendre compte de sa vie. Qui nous défendra ? Nos bonnes actions ne suffisent pas. Nos parents, nos chefs religieux, nos amis non plus. Il nous faut un avocat parfait.",
+ "introduction": "« Tu n'es pas digne. Dieu ne t'écoutera pas. Regarde ce que tu as fait. » As-tu déjà entendu cette voix après une faute ? Elle est puissante, parce qu'elle a l'air vraie. Pourtant, la Bible la démasque : c'est la voix de l'accusateur. Mais il y a une autre voix, plus forte : celle de Jésus, ton avocat auprès du Père. Dans cet enseignement, tu vas apprendre ce qu'il dit de toi devant Dieu, pourquoi tu peux venir à lui avec assurance, et comment vivre libre de la condamnation.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Pourquoi un avocat ?",
+   "titre": "L'accusateur et la honte",
    "references": [
-    "Romains 3:10-12",
-    "Romains 3:23",
-    "Ésaïe 64:5-6",
     "Apocalypse 12:10",
-    "Hébreux 9:27"
+    "Zacharie 3:1-5",
+    "Romains 8:33-34"
    ],
    "blocs": [
     {
-     "texte": "Lisons Romains 3:10-12, Romains 3:23 et Ésaïe 64:5-6. Personne n'est juste. Tous ont péché. Même nos belles actions sont comme un vêtement souillé."
+     "sous_titre": "Un procès invisible"
     },
     {
-     "texte": "Nous ne pourrions pas nous défendre seuls."
+     "texte": "Il y a une scène dans la Bible que peu de gens connaissent. Le grand prêtre Josué se tient devant l'ange de l'Éternel, vêtu d'habits sales, et Satan est à sa droite pour l'accuser."
     },
     {
-     "texte": "Lisons Apocalypse 12:10 et Hébreux 9:27. Le diable, l'accusateur, nous accuse devant Dieu jour et nuit. Chaque homme meurt une fois, puis vient le jugement."
+     "verset": "Za 3:1-4"
     },
     {
-     "texte": "Un avocat est nécessaire."
+     "texte": "Satan s'appelle l'accusateur. Son travail est de te rappeler ce que tu as fait : « Regarde-toi, tu n'es pas digne, Dieu ne t'écoutera pas. » Peut-être l'entends-tu souvent, surtout après une chute. L'Apocalypse dit qu'il accuse « jour et nuit »."
+    },
+    {
+     "verset": "Ap 12:10"
+    },
+    {
+     "texte": "Mais regarde ce que Dieu répond. Il ne dit pas : « Josué, c'est vrai, tu es sale. » Il dit : « Que l'Éternel te réprime, Satan ! Retirez-lui ses habits sales, je t'ai enlevé ton iniquité, je te revêts de vêtements de fête. » Dieu prend la défense de son enfant."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Mon avocat, mon médiateur",
+   "titre": "Nous avons un avocat",
    "references": [
     "1 Jean 2:1-2",
-    "1 Timothée 2:5-6",
-    "Hébreux 7:25",
-    "Romains 8:33-34",
-    "Hébreux 4:14-16"
+    "1 Timothée 2:5",
+    "Romains 8:33-34"
    ],
    "blocs": [
     {
-     "texte": "Lisons 1 Jean 2:1-2 et 1 Timothée 2:5-6. Jésus-Christ le juste. Il est la victime expiatoire pour nos péchés. Il est le seul médiateur entre Dieu et les hommes : il s'est donné en rançon."
+     "sous_titre": "Un avocat auprès du Père"
     },
     {
-     "texte": "Il ne plaide pas notre innocence : il montre qu'il a payé la dette."
+     "texte": "Imagine que tu es accusé devant un juge, sans argent ni appui. Soudain, un avocat se lève : le fils du juge. Il dit : « J'ai déjà payé la dette de cet homme. »"
     },
     {
-     "texte": "Lisons Hébreux 7:25 et Romains 8:33-34. Il est toujours vivant pour intercéder pour nous. Qui accusera ceux que Dieu a choisis ? Christ est mort, il est ressuscité, il intercède."
+     "verset": "1 Jn 2:1-2"
     },
     {
-     "texte": "Il prie pour nous maintenant."
+     "texte": "Jean écrit pour que nous ne péchions pas. Mais il ajoute : « Si quelqu'un a péché, nous avons un avocat auprès du Père, Jésus-Christ le juste. » Il est le propitiatoire pour nos péchés : il a payé le prix de la justice divine."
     },
     {
-     "texte": "Lisons Hébreux 4:14-16. Avec assurance, auprès du trône de la grâce, pour recevoir miséricorde et secours au bon moment, car Jésus compatit à nos faiblesses."
+     "sous_titre": "Un seul médiateur"
     },
     {
-     "texte": "Nous n'avons pas besoin d'autres intermédiaires."
+     "verset": "1 Tm 2:5"
+    },
+    {
+     "texte": "Il n'y a qu'un seul médiateur entre Dieu et les hommes. Pas les ancêtres, pas les saints, pas un homme de Dieu. Tu n'as pas besoin de passer par quelqu'un d'autre : tu viens directement au Père, au nom de Jésus."
+    },
+    {
+     "sous_titre": "Qui accusera ?"
+    },
+    {
+     "verset": "Rm 8:33-34"
+    },
+    {
+     "texte": "Paul pose la question : « Qui accusera les élus de Dieu ? » Réponse : Dieu les déclare justes. Et « qui les condamnera ? » Christ est mort, il est ressuscité, il est à la droite de Dieu, et il intercède pour nous. Aucune accusation ne tient devant ce défenseur."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "Il intercède pour toi",
+   "references": [
+    "Hébreux 7:25",
+    "Luc 22:31-32",
+    "Romains 8:34"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Il prie pour toi en ce moment"
+    },
+    {
+     "verset": "Hé 7:25"
+    },
+    {
+     "texte": "Jésus ne s'est pas retiré dans le ciel pour t'oublier. Il vit pour intercéder pour toi. Un jour, il a dit à Pierre :"
+    },
+    {
+     "verset": "Lc 22:31-32"
+    },
+    {
+     "texte": "Remarque : Jésus n'a pas dit « J'ai empêché Satan de te secouer ». Il a dit « J'ai prié pour que ta foi ne disparaisse pas ». Pierre est tombé, il a renié son Maître trois fois, mais sa foi n'a pas disparu, parce que Jésus avait prié. Quand tu tombes, ce n'est pas ta foi qui te relève d'abord, c'est la prière de Jésus pour toi."
+    },
+    {
+     "texte": "Imagine ce que cela veut dire : en ce moment, dans le ciel, Jésus prononce ton nom devant le Père."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Venir avec assurance",
+   "references": [
+    "Hébreux 4:14-16",
+    "Romains 5:1-2",
+    "1 Jean 1:9"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Le trône de la grâce"
+    },
+    {
+     "verset": "Hé 4:14-16"
+    },
+    {
+     "texte": "Parce que nous avons un grand prêtre qui a été tenté comme nous, mais sans péché, nous pouvons nous approcher du trône avec assurance. Le trône d'un roi fait peur. Mais celui-ci s'appelle le « trône de la grâce ». On y vient pour recevoir miséricorde et trouver du secours."
+    },
+    {
+     "texte": "Il ne dit pas : « Approche-toi quand tu es parfait. » Il dit : « Approche-toi au moment où tu en as besoin. »"
+    },
+    {
+     "sous_titre": "Quand tu as péché"
+    },
+    {
+     "verset": "1 Jn 1:9"
+    },
+    {
+     "texte": "Quand tu tombes, ne fuis pas Dieu. Cours vers lui. Dis-lui la vérité : « J'ai péché. » Il est fidèle et juste pour te pardonner. N'attends pas d'être meilleur pour prier : c'est le moment où tu as le plus besoin de lui."
+    },
+    {
+     "sous_titre": "La paix avec Dieu"
+    },
+    {
+     "verset": "Rm 5:1-2"
+    },
+    {
+     "texte": "Étant justifiés par la foi, nous avons la paix avec Dieu. Tu n'es pas un ennemi, tu es réconcilié. Ta relation avec lui ne dépend pas de tes performances de la semaine, mais de ce que Christ a fait."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Un avocat pour que nous vivions saintement",
+   "references": [
+    "1 Jean 2:1",
+    "Romains 6:1-2",
+    "Tite 2:11-12"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Pas une permission de pécher"
+    },
+    {
+     "texte": "Certains disent : « Si Jésus pardonne tout, je peux faire ce que je veux. » Paul répond clairement :"
+    },
+    {
+     "verset": "Rm 6:1-2"
+    },
+    {
+     "texte": "La grâce n'est pas une porte ouverte au péché. Elle est une puissance qui nous apprend à dire non."
+    },
+    {
+     "verset": "Tt 2:11-12"
+    },
+    {
+     "texte": "Celui qui comprend qu'il a un avocat qui l'a sauvé au prix de sa vie n'a plus envie de vivre dans le péché. L'amour de Jésus pour toi devient la raison pour laquelle tu veux lui plaire."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Un Défenseur dans ton cœur",
+   "references": [
+    "Jean 14:16-17",
+    "Romains 8:26-27"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un autre Défenseur"
+    },
+    {
+     "texte": "Avant de partir, Jésus a promis :"
+    },
+    {
+     "verset": "Jn 14:16-17"
+    },
+    {
+     "texte": "Le mot traduit « consolateur » veut dire aussi « celui qui est appelé à côté pour aider », un défenseur. Jésus est notre avocat dans le ciel, et le Saint-Esprit est notre défenseur sur la terre, dans notre cœur."
+    },
+    {
+     "verset": "Rm 8:26-27"
+    },
+    {
+     "texte": "Quand tu ne sais pas comment prier, quand les mots manquent, l'Esprit prie pour toi avec des soupirs. Tu n'es jamais seul : le Fils plaide pour toi dans le ciel, et l'Esprit prie en toi sur la terre."
+    }
+   ]
+  },
+  {
+   "numero": "7",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Jésus est notre Avocat : il a payé la dette. Il intercède pour nous. Nous pouvons nous approcher de Dieu avec assurance, sans autre intermédiaire."
+     "texte": "Satan accuse, mais Jésus défend. Il est notre avocat, notre médiateur, notre grand prêtre. Il a payé la dette et il intercède pour nous chaque jour. Tu peux venir à Dieu avec assurance, même quand tu as péché. Confesse, reçois le pardon, et marche dans la liberté."
     },
     {
-     "verset": "1 Jean 2:1"
+     "verset": "1 Jn 2:1"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "titre": "Notre Avocat",
-   "texte": "Prions afin que chacun confie sa cause à Jésus, l'Avocat qui plaide pour ceux qui croient (1 Jean 2:1)."
+   "titre": "Contre l'accusation",
+   "texte": "Prie : Père, je rejette toute accusation de Satan ; Jésus est mon avocat, et il a payé pour mes fautes (Romains 8:33-34)."
+  },
+  {
+   "titre": "Pour venir avec assurance",
+   "texte": "Prie : Seigneur, je m'approche de ton trône de grâce sans peur, pour recevoir miséricorde et secours (Hébreux 4:16)."
+  },
+  {
+   "titre": "Pour ceux qui se croient indignes",
+   "texte": "Prie : Seigneur, délivre ceux qui vivent dans la honte et fais-leur connaître leur avocat (1 Jean 2:1)."
   }
  ],
  "questions": [
   {
-   "question": "Au jugement de Dieu, nous aurons besoin de quelqu'un pour nous défendre : vrai ou faux ?",
+   "question": "Qui est l'accusateur selon Apocalypse 12:10 ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Satan",
+    "Un ami",
+    "Le pasteur"
    ],
    "reponse": 0,
-   "explication": "Romains 3:19-20 : personne n'est justifié par ses propres œuvres.",
+   "explication": "Apocalypse 12:10.",
    "section": "1"
   },
   {
-   "question": "Jésus défend seulement ceux qui sont coupables : vrai ou faux ?",
+   "question": "Qui est notre avocat auprès du Père ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Les ancêtres",
+    "Jésus-Christ le juste",
+    "Un homme de Dieu"
    ],
    "reponse": 1,
-   "explication": "Tous sont coupables ; Jésus défend ceux qui viennent à lui (1 Jean 2:1).",
-   "section": "1"
+   "explication": "1 Jean 2:1 et 1 Timothée 2:5.",
+   "section": "2"
   },
   {
-   "question": "Il y a plusieurs intermédiaires entre Dieu et les hommes : vrai ou faux ?",
+   "question": "Pour quoi Jésus a-t-il prié Pierre ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Pour qu'il soit riche",
+    "Pour que sa foi ne défaille pas",
+    "Pour qu'il ne souffre jamais"
    ],
    "reponse": 1,
-   "explication": "1 Timothée 2:5 : un seul médiateur, Jésus-Christ.",
-   "section": "1"
+   "explication": "Luc 22:32.",
+   "section": "3"
+  },
+  {
+   "question": "Quand peut-on approcher du trône de la grâce ?",
+   "choix": [
+    "Seulement quand on est parfait",
+    "Au moment où on en a besoin",
+    "Jamais"
+   ],
+   "reponse": 1,
+   "explication": "Hébreux 4:16.",
+   "section": "4"
+  },
+  {
+   "question": "La grâce permet-elle de continuer à pécher ?",
+   "choix": [
+    "Oui",
+    "Non, elle nous apprend à vivre saintement",
+    "Seulement parfois"
+   ],
+   "reponse": 1,
+   "explication": "Romains 6:1-2 ; Tite 2:11-12.",
+   "section": "5"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Ma réflexion.",
+  "Lis Romains 8:31-39 à voix haute et note ce qui te rassure.",
+  "Confesse à Dieu une faute dont tu as encore honte, puis remercie-le pour le pardon.",
   "Apprends par cœur 1 Jean 2:1.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Encourage une personne qui se sent condamnée."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

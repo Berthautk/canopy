@@ -1,131 +1,326 @@
 {
  "id": "jesus-04-il-est-vivant",
- "titre": "Il est vivant !",
+ "titre": "Il est vivant : le tombeau vide change tout",
  "serie": "Qui est Jésus-Christ ?",
  "theme": "Découvrir Jésus",
  "auteur": "Yeshaya",
- "resume": "La résurrection de Jésus, preuve de sa victoire, et espérance pour ceux qui croient.",
+ "resume": "Pourquoi la résurrection de Jésus est le cœur de la foi chrétienne, ce qui la prouve, et ce qu'elle change pour toi aujourd'hui.",
  "image": "/assets/jesus/jesus-portrait-serein.webp",
- "verset_de_base": "Jean 11:25-26",
- "lecture_minutes": 6,
+ "verset_de_base": "1 Co 15:20",
+ "lecture_minutes": 10,
  "objectifs": [
-  "Comprendre le thème : Il est vivant !.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre pourquoi la résurrection est le centre de la foi.",
+  "Connaître les preuves : tombeau vide, témoins, disciples transformés.",
+  "Savoir ce que la résurrection a changé pour toi.",
+  "Vivre dans la puissance et l'espérance de Jésus vivant."
  ],
- "introduction": "Le dimanche matin qui a suivi la crucifixion, le calme fut brisé : un tremblement de terre, un ange, une pierre roulée, un tombeau vide. Jésus était ressuscité. Cet événement est unique dans l'histoire du monde.",
+ "introduction": "Il y a des tombeaux dans tous les pays du monde, avec des fleurs, des pèlerins, des histoires. Mais il y a un tombeau que personne ne visite pour y trouver un corps : celui de Jésus. Il est vide. Pourquoi cela compte-t-il ? Parce que, si Jésus est ressuscité, il est vraiment ce qu'il disait : le Fils de Dieu. Et la mort n'a plus le dernier mot. Dans cet enseignement, tu vas voir ce que prouve la résurrection, ce qu'elle a changé pour toi, et comment vivre chaque jour avec un Sauveur vivant.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Il est ressuscité",
+   "titre": "Pourquoi la résurrection est le centre de tout",
    "references": [
-    "Matthieu 28:1-8",
-    "1 Corinthiens 15:3-8",
-    "1 Corinthiens 15:12-17"
+    "1 Corinthiens 15:14-20",
+    "Romains 1:4"
    ],
    "blocs": [
     {
-     "texte": "Lisons Matthieu 28:1-8. Un tremblement de terre, un ange descend et roule la pierre. Il dit : « Il n'est point ici, car il est ressuscité, comme il l'avait dit. »"
+     "sous_titre": "Si Christ n'est pas ressuscité"
     },
     {
-     "texte": "Jésus avait annoncé sa mort et sa résurrection (Matthieu 16:21)."
+     "texte": "Beaucoup pensent que le christianisme repose sur de bons conseils, comme aimer son prochain et pardonner. Mais l'apôtre Paul dit tout autre chose."
     },
     {
-     "texte": "Lisons 1 Corinthiens 15:3-8 et 1 Corinthiens 15:12-17. Christ est mort, a été enseveli, est ressuscité le troisième jour, et a été vu par plus de cinq cents personnes. Sans résurrection, notre foi est vaine et nous sommes encore dans nos péchés."
+     "verset": "1 Co 15:14"
     },
     {
-     "texte": "La résurrection est le fondement de la foi chrétienne."
+     "texte": "Paul est très clair : si Jésus n'est pas ressuscité, notre foi est sans valeur, nos prédications sont du vent, nous sommes encore dans nos péchés, et ceux qui sont morts en Christ sont perdus. Les autres religions ont des tombeaux de leurs fondateurs. Le christianisme annonce un tombeau vide."
+    },
+    {
+     "verset": "1 Co 15:20"
+    },
+    {
+     "texte": "Tout repose sur ce fait. Si Jésus est resté mort, il n'était qu'un homme de plus. Mais s'il est vraiment sorti vivant du tombeau, alors tout ce qu'il a dit est vrai : il est le Fils de Dieu, la croix a payé nos péchés, et la mort n'a plus le dernier mot."
+    },
+    {
+     "verset": "Rm 1:4"
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Ce que cela change",
+   "titre": "Les faits : le tombeau vide et les apparitions",
    "references": [
-    "Jean 11:25-26",
-    "Jean 5:28-29",
-    "1 Corinthiens 15:54-57",
-    "2 Corinthiens 4:14",
-    "Actes 17:30-32"
+    "Luc 24:1-8",
+    "Matthieu 28:11-15",
+    "Jean 20:19-20",
+    "1 Corinthiens 15:3-8"
    ],
    "blocs": [
     {
-     "texte": "Lisons Jean 11:25-26 et Jean 5:28-29. Celui qui croit vivra, même s'il meurt. Tous ressusciteront : certains pour la vie, d'autres pour le jugement."
+     "sous_titre": "Le tombeau était vide"
     },
     {
-     "texte": "Pour le croyant, la mort n'est pas la fin, mais le passage vers la vie avec Christ."
+     "verset": "Lc 24:1-3"
     },
     {
-     "texte": "Lisons 1 Corinthiens 15:54-57 et 2 Corinthiens 4:14. La mort est engloutie dans la victoire. Celui qui a ressuscité Jésus nous ressuscitera aussi."
+     "texte": "Les premiers témoins sont des femmes. À cette époque, leur témoignage n'était pas accepté devant un tribunal. Si les disciples avaient inventé l'histoire, ils n'auraient pas choisi des femmes comme premiers témoins. Ils ont écrit ce qui s'est vraiment passé, même si c'était gênant."
     },
     {
-     "texte": "On peut pleurer, mais avec espérance."
+     "texte": "Les chefs religieux, de leur côté, ont reconnu que le corps avait disparu. Ils ont payé les gardes pour dire : « Ses disciples sont venus le voler pendant que nous dormions. »"
     },
     {
-     "texte": "Lisons Actes 17:30-32. Certains se moquent, d'autres veulent en savoir plus, d'autres croient."
+     "verset": "Mt 28:11-15"
     },
     {
-     "texte": "Respecter la liberté, inviter à lire Jean 20."
+     "texte": "Pense à cette explication. Des soldats endormis qui savent ce qui s'est passé pendant leur sommeil ? Et des disciples terrorisés, cachés derrière des portes fermées, qui auraient osé affronter des gardes romains ? Cette explication ne tient pas."
+    },
+    {
+     "sous_titre": "Il est apparu à beaucoup de monde"
+    },
+    {
+     "verset": "1 Co 15:3-8"
+    },
+    {
+     "texte": "Paul écrit environ vingt-cinq ans après, alors que beaucoup de témoins vivaient encore. Il dit : « Il est apparu à plus de cinq cents frères à la fois, dont la plupart sont encore vivants. » C'est comme dire : « Allez leur demander. » Cinq cents personnes ne peuvent pas avoir la même hallucination au même moment."
+    },
+    {
+     "sous_titre": "Il a mangé, il a parlé, ils l'ont touché"
+    },
+    {
+     "verset": "Jn 20:19-20"
+    },
+    {
+     "texte": "Jésus n'était pas un fantôme. Il leur a montré ses mains et son côté. Il a mangé du poisson devant eux. Il leur a dit : « Touchez-moi et voyez. » Il était réel."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "Thomas et nos doutes",
+   "references": [
+    "Jean 20:24-29"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un disciple qui voulait des preuves"
+    },
+    {
+     "texte": "Thomas n'était pas avec les autres quand Jésus est apparu. Quand ils lui ont dit : « Nous avons vu le Seigneur », il a répondu avec franchise : « Si je ne vois pas la marque des clous, je ne croirai pas. »"
+    },
+    {
+     "verset": "Jn 20:27-28"
+    },
+    {
+     "texte": "Jésus ne l'a pas grondé. Il est revenu, huit jours plus tard, et il a dit : « Mets ton doigt ici. » Ce passage nous rassure : tes doutes ne font pas peur à Jésus. Apporte-lui tes questions, il y répond avec patience. Thomas a fini par prononcer la plus belle confession de l'Évangile : « Mon Seigneur et mon Dieu ! »"
+    },
+    {
+     "verset": "Jn 20:29"
+    },
+    {
+     "texte": "Et Jésus pense à nous : « Heureux ceux qui n'ont pas vu, et qui ont cru. » Nous n'avons pas vu, mais nous avons les témoins, la Parole, et surtout la présence du Saint-Esprit dans nos cœurs."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Ce que la résurrection a changé",
+   "references": [
+    "Actes 4:13",
+    "Romains 4:25",
+    "Ap 1:17-18",
+    "Hébreux 7:25"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Des disciples transformés"
+    },
+    {
+     "texte": "Avant la résurrection, les disciples avaient peur. Pierre a renié Jésus devant une servante. Après, ces mêmes hommes ont prêché devant les chefs, ont été battus, emprisonnés, et la plupart sont morts pour leur message. Personne ne meurt pour un mensonge qu'il a inventé lui-même. Ils ont donné leur vie parce qu'ils avaient vu Jésus vivant."
+    },
+    {
+     "sous_titre": "La mort a été vaincue"
+    },
+    {
+     "verset": "Ap 1:17-18"
+    },
+    {
+     "texte": "Jésus tient les clés de la mort. Cela veut dire que la mort n'est plus une impasse pour celui qui croit, c'est une porte. Quand un chrétien meurt, ce n'est pas la fin : c'est le passage vers la présence du Seigneur."
+    },
+    {
+     "sous_titre": "Nous sommes déclarés justes"
+    },
+    {
+     "verset": "Rm 4:25"
+    },
+    {
+     "texte": "Jésus est mort à cause de nos péchés, et il est ressuscité pour notre justification. La résurrection est la preuve que Dieu a accepté le sacrifice de son Fils. La dette est payée, le reçu est signé."
+    },
+    {
+     "sous_titre": "Il prie pour nous"
+    },
+    {
+     "verset": "Hé 7:25"
+    },
+    {
+     "texte": "Jésus vit toujours pour intercéder en notre faveur. Pendant que tu dors, il prie pour toi. Quand tu es découragé, il n'est pas loin."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "La puissance de la résurrection pour toi",
+   "references": [
+    "Romains 8:11",
+    "Philippiens 3:10",
+    "Éphésiens 1:19-20"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "La même puissance"
+    },
+    {
+     "verset": "Rm 8:11"
+    },
+    {
+     "texte": "Paul dit que le même Esprit qui a ressuscité Jésus habite en toi. Le Saint-Esprit n'est pas une petite force. Il est la puissance qui a fait sortir Jésus du tombeau. Elle est donnée à tous ceux qui croient."
+    },
+    {
+     "texte": "Que signifie cela concrètement ? Quand tu es tenté, tu as la puissance de dire non. Quand tu es malade, tu as un Dieu qui peut guérir. Quand tu perds un être cher, tu as l'espérance de le revoir. Quand tu es découragé, tu as une force que le monde ne comprend pas."
+    },
+    {
+     "verset": "Ph 3:10"
+    },
+    {
+     "texte": "Paul désire connaître Christ et la puissance de sa résurrection. Pas seulement en parler : la connaître chaque jour."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "L'espérance : il revient",
+   "references": [
+    "Jean 14:19",
+    "1 Thessaloniciens 4:13-18",
+    "1 Corinthiens 15:55-58"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Parce que je vis, vous vivrez aussi"
+    },
+    {
+     "verset": "Jn 14:19"
+    },
+    {
+     "texte": "Jésus a donné une promesse à ceux qui l'aiment : ta vie ne dépend pas de ta santé, elle dépend de la sienne. Parce qu'il vit, tu vivras."
+    },
+    {
+     "sous_titre": "Une espérance qui consolide"
+    },
+    {
+     "verset": "1 Th 4:13-14"
+    },
+    {
+     "texte": "Quand quelqu'un de ta famille meurt en croyant en Jésus, tu pleures, mais ce n'est pas comme ceux qui n'ont pas d'espérance. Tu sais que vous vous reverrez. La mort est un sommeil, et Jésus va réveiller ceux qui lui appartiennent."
+    },
+    {
+     "verset": "1 Co 15:57-58"
+    },
+    {
+     "texte": "Quelle est la conclusion de Paul ? « Soyez fermes, inébranlables, travaillez toujours à l'œuvre du Seigneur. » Car ton travail pour Dieu n'est pas vain. Rien de ce que tu fais pour lui ne sera perdu."
+    }
+   ]
+  },
+  {
+   "numero": "7",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Jésus est vivant. Il a vaincu la mort. Celui qui croit en lui vivra, même s'il meurt. La mort n'est pas la fin pour le croyant."
+     "texte": "Jésus est vraiment ressuscité : le tombeau vide, les témoins nombreux, et les disciples transformés le montrent. Cette résurrection prouve qu'il est Dieu, que la croix a payé nos péchés, et que la mort est vaincue. Le même Esprit habite en toi. Tu peux vivre dans la puissance et l'espérance de la résurrection."
     },
     {
-     "verset": "Jean 11:25-26"
+     "verset": "1 Co 15:20"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "titre": "Il est vivant",
-   "texte": "Prions pour ceux qui ont peur de la mort, afin qu'ils trouvent la vie en Jésus ressuscité (Jean 11:25)."
+   "titre": "Pour la certitude",
+   "texte": "Prie : Seigneur Jésus, tu es vivant. Affermis ma foi quand je doute, comme tu l'as fait pour Thomas (Jean 20:27-29)."
+  },
+  {
+   "titre": "Pour la puissance",
+   "texte": "Prie : Père, que la puissance qui a ressuscité Jésus agisse dans ma vie, dans mon corps et dans ma famille (Romains 8:11)."
+  },
+  {
+   "titre": "Pour ceux qui pleurent",
+   "texte": "Prie : Seigneur, console ceux qui ont perdu un être cher, et donne-leur l'espérance de la résurrection (1 Thessaloniciens 4:13-14)."
   }
  ],
  "questions": [
   {
-   "question": "Peu importe la manière dont je vis, la mort est la fin de tout : vrai ou faux ?",
+   "question": "Pourquoi la résurrection est-elle si importante ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "C'est un beau récit",
+    "Sans elle, la foi serait inutile et nous serions encore dans nos péchés",
+    "Elle ne change rien à notre vie"
    ],
    "reponse": 1,
-   "explication": "Hébreux 9:27 : après la mort vient le jugement.",
+   "explication": "1 Corinthiens 15:14-17.",
    "section": "1"
   },
   {
-   "question": "Tout le monde ressuscitera après la mort : vrai ou faux ?",
+   "question": "Qui a découvert le tombeau vide en premier ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Les chefs religieux",
+    "Des femmes",
+    "Les soldats romains"
    ],
-   "reponse": 0,
-   "explication": "Jean 5:28-29.",
-   "section": "1"
+   "reponse": 1,
+   "explication": "Luc 24:1-3.",
+   "section": "2"
   },
   {
-   "question": "On peut affronter la mort sans crainte et avec assurance : vrai ou faux ?",
+   "question": "Comment Jésus a-t-il traité le doute de Thomas ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Il l'a rejeté",
+    "Il est revenu et lui a montré ses mains",
+    "Il ne lui a rien dit"
+   ],
+   "reponse": 1,
+   "explication": "Jean 20:26-28.",
+   "section": "3"
+  },
+  {
+   "question": "Qu'est-ce que Jésus tient entre ses mains, d'après Apocalypse 1 ?",
+   "choix": [
+    "Les clés de la mort et du séjour des morts",
+    "Un sceptre d'or",
+    "Un livre fermé"
    ],
    "reponse": 0,
-   "explication": "Jean 11:25-26 ; 1 Corinthiens 15:55-57.",
-   "section": "1"
+   "explication": "Apocalypse 1:17-18.",
+   "section": "4"
+  },
+  {
+   "question": "Quelle puissance habite en celui qui croit ?",
+   "choix": [
+    "Celle du Saint-Esprit qui a ressuscité Jésus",
+    "Une énergie qu'il fabrique lui-même",
+    "Aucune"
+   ],
+   "reponse": 0,
+   "explication": "Romains 8:11.",
+   "section": "5"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Ma réflexion.",
-  "Apprends par cœur Jean 11:25-26.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Lis Luc 24 en entier et note ce qui te frappe.",
+  "Lis 1 Corinthiens 15:1-11 et compte les témoins.",
+  "Apprends par cœur 1 Corinthiens 15:20.",
+  "Dis à une personne que Jésus est vivant, avec tes propres mots."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

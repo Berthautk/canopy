@@ -1,86 +1,351 @@
 {
  "id": "jesus-01-auteur-de-la-vie",
- "titre": "Qui est Jésus-Christ ? Jésus, l'auteur de la vie",
+ "titre": "La vie que tu cherches a un nom : Jésus",
  "serie": "Qui est Jésus-Christ ?",
  "theme": "Découvrir Jésus",
  "auteur": "Yeshaya",
- "resume": "Qui est vraiment Jésus ? Il est la Parole faite chair, la source de la vie éternelle.",
+ "resume": "Pourquoi rien ne remplit ton cœur, et comment Jésus, la source de toute vie, te donne la vie qui ne finit jamais.",
  "image": "/assets/jesus/jesus-portrait-serein.webp",
- "verset_de_base": "Jean 1:12",
- "lecture_minutes": 6,
+ "verset_de_base": "Jn 1:12",
+ "lecture_minutes": 15,
  "objectifs": [
-  "Comprendre le thème : Jésus, l'auteur de la vie.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre pourquoi rien de ce qui passe ne remplit ton cœur.",
+  "Voir dans la Bible que Jésus est Dieu, le Créateur et la source de la vie.",
+  "Savoir ce que veut dire « recevoir la vie éternelle » et comment la recevoir.",
+  "Apprendre à vivre chaque jour attaché à Jésus."
  ],
- "introduction": "Si l'on demande à dix personnes qui est Jésus, on aura dix réponses. Certains disent : un grand homme, un maître. D'autres : le Fils de Dieu. Que dit la Bible ? Et que dit Jésus de lui-même ?",
+ "introduction": "Dix personnes, dix réponses : voilà ce qu'on obtient quand on demande « Qui est Jésus ? ». Pour certains, c'est un grand prophète. Pour d'autres, un bon maître. Mais toi, qu'est-ce que tu cherches vraiment dans la vie ? Cette question vient avant l'autre. Car celui qui cherche la vie découvre que Jésus n'est pas seulement un homme du passé : il se présente lui-même comme la vie. Dans cet enseignement, tu vas voir ce que Jésus dit de lui-même, pourquoi nous avons tous besoin de cette vie, ce qu'il donne, et comment la recevoir aujourd'hui.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Qui est Jésus ?",
+   "titre": "Une soif que rien ne remplit",
    "references": [
-    "Jean 1:1-4",
-    "Jean 1:14",
-    "Éphésiens 2:1-5",
-    "Jean 3:3",
-    "Jean 3:16"
+    "Ecclésiaste 3:11",
+    "Jean 4:13-14",
+    "Jérémie 2:13",
+    "Psaume 36:10"
    ],
    "blocs": [
     {
-     "texte": "Lisons Jean 1:1-4 et Jean 1:14. Au commencement était la Parole, elle était avec Dieu et elle était Dieu. Tout a été fait par elle. En elle était la vie. La Parole est devenue chair et a habité parmi nous."
+     "sous_titre": "Tout le monde cherche la vie"
     },
     {
-     "texte": "Jésus n'est pas un simple prophète : il est Dieu fait homme."
+     "texte": "Demande à dix personnes ce qu'elles cherchent dans la vie. Tu entendras : « Je veux réussir. Je veux de l'argent. Je veux la santé. Je veux être aimé. Je veux la paix. » Regarde bien : au fond, tout le monde cherche la même chose. On cherche une vraie vie, une vie qui vaut la peine d'être vécue, une vie qui ne s'éteint pas."
     },
     {
-     "texte": "Lisons Éphésiens 2:1-5, Jean 3:3 et Jean 3:16. Nous étions morts dans nos péchés. Dieu, riche en miséricorde, nous a rendus vivants avec Christ. Il faut naître de nouveau. Dieu a tant aimé le monde qu'il a donné son Fils."
+     "texte": "Et pourtant, beaucoup de gens qui ont obtenu l'argent, le diplôme, la maison ou la célébrité disent : « Il me manque quelque chose. » Pourquoi ? Parce que Dieu nous a créés avec un vide que lui seul peut remplir."
     },
     {
-     "texte": "La vie éternelle est un don, pas une récompense."
+     "verset": "Ec 3:11"
+    },
+    {
+     "texte": "Dieu a mis dans le cœur de l'homme la pensée de l'éternité. C'est pour cela que rien de ce qui passe ne te rassasie vraiment. Tu manges, et tu as faim de nouveau. Tu réussis, et tu veux plus. Tu gagnes, et tu as peur de perdre. Ce n'est pas que tu es mal fait. C'est que tu es fait pour davantage."
+    },
+    {
+     "sous_titre": "Les citernes crevassées"
+    },
+    {
+     "texte": "Le prophète Jérémie décrit notre erreur avec une image que tout village africain comprend. Imagine une source d'eau claire, qui coule toute l'année. Mais les gens la quittent, et ils creusent chacun leur propre trou pour garder l'eau. Et ces trous sont fendus : l'eau s'enfuit. On a creusé pour rien."
+    },
+    {
+     "verset": "Jr 2:13"
+    },
+    {
+     "texte": "La source, c'est Dieu. Les citernes crevassées, ce sont toutes les choses que nous mettons à sa place : l'argent, le plaisir, la réputation, une personne, une religion sans relation. Ces choses ne sont pas toutes mauvaises en elles-mêmes. Mais aucune d'elles ne peut te donner la vie. Elles te donnent un peu d'eau, puis elles se vident."
+    },
+    {
+     "sous_titre": "Jésus propose une eau qui ne s'épuise pas"
+    },
+    {
+     "texte": "Un jour, Jésus s'est assis près d'un puits, à midi, devant une femme qui venait chercher de l'eau. Elle avait eu plusieurs maris et elle vivait dans la honte. Jésus lui a dit quelque chose d'incroyable."
+    },
+    {
+     "verset": "Jn 4:13-14"
+    },
+    {
+     "texte": "Tu vois ce que Jésus dit ? Il ne dit pas : « Je vais te donner un conseil pour mieux vivre. » Il dit : « Je vais te donner une source en toi. » Une vie qui vient de l'intérieur, et qui continue même quand les circonstances sont dures. C'est de cette vie que nous allons parler dans cet enseignement."
+    },
+    {
+     "texte": "Retiens déjà cette vérité : ta soif n'est pas un problème. C'est une invitation. Elle te pousse vers celui qui peut la remplir."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Recevoir la vie",
+   "titre": "Jésus est la vie",
    "references": [
-    "Jean 1:11-13",
-    "Jean 5:24",
+    "Jean 1:1-4",
+    "Jean 1:14",
+    "Colossiens 1:16-17",
     "Jean 14:6",
-    "Jean 10:10",
-    "Jean 4:13-14"
+    "Jean 11:25-26"
    ],
    "blocs": [
     {
-     "texte": "Lisons Jean 1:11-13 et Jean 5:24. Le pouvoir de devenir enfant de Dieu. Il a la vie éternelle, ne vient pas en jugement, mais passe de la mort à la vie."
+     "sous_titre": "Au commencement était la Parole"
     },
     {
-     "texte": "Recevoir Jésus est un choix personnel."
+     "texte": "L'apôtre Jean commence son Évangile d'une manière extraordinaire. Il ne commence pas par la naissance de Jésus à Bethléem. Il remonte beaucoup plus loin, avant la création du monde."
     },
     {
-     "texte": "Lisons Jean 14:6 et Jean 10:10. Je suis le chemin, la vérité et la vie. Je suis venu pour que les brebis aient la vie en abondance."
+     "verset": "Jn 1:1-4"
     },
     {
-     "texte": "Ne pas presser la personne : la laisser réfléchir."
+     "texte": "Écoute bien chaque partie. « Au commencement était la Parole » : Jésus existait déjà avant toute chose. « La Parole était avec Dieu » : il est une personne distincte, auprès du Père. « La Parole était Dieu » : il est Dieu lui-même. « Tout a été fait par elle » : c'est lui le Créateur. « En elle était la vie » : toute vie vient de lui."
     },
     {
-     "texte": "Lisons Jean 4:13-14. Une réponse personnelle : paix, pardon, sens, famille, espérance."
+     "sous_titre": "Il est devenu l'un de nous"
     },
     {
-     "texte": "Écouter sans interrompre."
+     "texte": "Cette Parole éternelle, tout-puissante, s'est faite homme. Dieu n'est pas resté loin de nous. Il est venu vivre au milieu de nous."
+    },
+    {
+     "verset": "Jn 1:14"
+    },
+    {
+     "texte": "Jésus a eu faim, il a eu soif, il a pleuré, il a ri, il a été fatigué. Il a connu la pauvreté, le rejet, la trahison d'un ami. Il sait ce que tu vis. Mais il n'a jamais cessé d'être Dieu. C'est cela, le miracle de Noël : celui qui donne la vie est entré dans notre monde."
+    },
+    {
+     "sous_titre": "Tout tient par lui"
+    },
+    {
+     "texte": "L'apôtre Paul ajoute quelque chose de très beau dans sa lettre aux Colossiens."
+    },
+    {
+     "verset": "Col 1:16-17"
+    },
+    {
+     "texte": "Tout a été créé par lui et pour lui. Et tout subsiste en lui. Cela veut dire que le soleil se lève parce qu'il le permet. Ton cœur bat parce qu'il le permet. Jésus n'est pas seulement le sauveur de ton âme : il est la source de toute vie, de ta vie physique comme de ta vie éternelle."
+    },
+    {
+     "sous_titre": "Il se présente lui-même comme la vie"
+    },
+    {
+     "texte": "Jésus n'a pas laissé les autres parler à sa place. Il a dit lui-même qui il est, et ses mots sont clairs."
+    },
+    {
+     "verset": "Jn 14:6"
+    },
+    {
+     "texte": "Il ne dit pas : « Je vous montre le chemin. » Il dit : « Je suis le chemin, la vérité et la vie. » Les maîtres religieux disent : « Suivez mes enseignements. » Jésus dit : « Viens à moi. » La vie n'est pas une méthode, c'est une personne."
+    },
+    {
+     "texte": "Devant la tombe de son ami Lazare, il a dit la phrase la plus forte :"
+    },
+    {
+     "verset": "Jn 11:25-26"
+    },
+    {
+     "texte": "Et il a appelé Lazare, mort depuis quatre jours, et Lazare est sorti vivant. Aucun fondateur de religion n'a jamais dit : « Je suis la résurrection et la vie », et ne l'a prouvé en ressuscitant un mort, puis en ressuscitant lui-même."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "Pourquoi nous avons besoin de la vie",
+   "references": [
+    "Genèse 2:17",
+    "Romains 5:12",
+    "Éphésiens 2:1-5",
+    "Romains 6:23"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Nous étions morts"
+    },
+    {
+     "texte": "Peut-être te demandes-tu : « Mais je suis vivant ! Je mange, je travaille, je respire. Pourquoi aurais-je besoin que Jésus me donne la vie ? » La Bible parle de deux sortes de vie, et de deux sortes de mort."
+    },
+    {
+     "texte": "La première mort est celle du corps. La seconde est plus grave : c'est la séparation d'avec Dieu. Quand Adam a désobéi, Dieu avait dit qu'il mourrait. Il n'est pas mort physiquement ce jour-là, mais quelque chose s'est brisé : sa relation avec Dieu. Il est devenu mort spirituellement."
+    },
+    {
+     "verset": "Rm 5:12"
+    },
+    {
+     "texte": "Depuis ce jour, chaque homme naît avec ce problème. Il vit, mais il est séparé de Dieu. Il fonctionne, mais le lien avec sa source est coupé."
+    },
+    {
+     "verset": "Ép 2:1-5"
+    },
+    {
+     "texte": "Paul ne dit pas : « Vous étiez malades, et Dieu vous a donné un médicament. » Il dit : « Vous étiez morts. » Un mort ne peut rien faire pour se réveiller. Il ne peut pas prier assez fort, ni faire assez de bonnes actions. Il faut que quelqu'un lui donne la vie. C'est ce que Dieu a fait."
+    },
+    {
+     "sous_titre": "Le salaire et le don"
+    },
+    {
+     "verset": "Rm 6:23"
+    },
+    {
+     "texte": "Le péché paie un salaire : la mort. Mais Dieu offre un don : la vie éternelle. Un salaire, tu le gagnes par ton travail. Un don, tu le reçois gratuitement. Tu ne peux pas gagner la vie éternelle, même en travaillant toute ta vie pour Dieu. Tu peux seulement la recevoir."
+    },
+    {
+     "texte": "Cela change tout. Beaucoup de gens essaient de gagner leur place au ciel. Jésus dit : « Arrête de travailler pour cela. Reçois-la. »"
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Ce que Jésus donne",
+   "references": [
+    "Jean 10:10",
+    "Jean 3:16",
+    "Jean 5:24",
+    "Jean 17:3",
+    "1 Jean 5:11-12",
+    "Jean 10:27-28"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "La vie en abondance"
+    },
+    {
+     "verset": "Jn 10:10"
+    },
+    {
+     "texte": "Dans ce verset, Jésus compare deux personnes. Le voleur vient pour voler, tuer et détruire : c'est le diable. Jésus vient pour que nous ayons la vie, et la vie en abondance. Cela ne veut pas dire que tout est facile ou que tu seras riche. Cela veut dire une vie pleine de sens, de paix, de pardon et d'espérance, même au milieu des difficultés."
+    },
+    {
+     "sous_titre": "La vie éternelle"
+    },
+    {
+     "verset": "Jn 3:16"
+    },
+    {
+     "texte": "La vie éternelle ne commence pas seulement après la mort. Elle commence le jour où tu reçois Jésus. Regarde ce que Jésus dit :"
+    },
+    {
+     "verset": "Jn 5:24"
+    },
+    {
+     "texte": "Celui qui croit « a » la vie éternelle. Au présent. Il ne viendra pas en jugement. Il est déjà passé de la mort à la vie. Tu n'as pas à te demander toute ta vie si, peut-être, un jour, tu seras accepté. Jésus dit que c'est déjà fait pour celui qui croit."
+    },
+    {
+     "sous_titre": "Connaître Dieu"
+    },
+    {
+     "texte": "Et qu'est-ce que la vie éternelle ? Jésus répond dans sa prière :"
+    },
+    {
+     "verset": "Jn 17:3"
+    },
+    {
+     "texte": "La vie éternelle, ce n'est pas seulement vivre longtemps. C'est connaître Dieu, comme un enfant connaît son père, comme un ami connaît son ami. C'est une relation, qui commence maintenant et qui ne finit jamais."
+    },
+    {
+     "sous_titre": "Une vie sûre"
+    },
+    {
+     "verset": "1 Jn 5:11-12"
+    },
+    {
+     "texte": "Cette vie est dans le Fils. Si tu as le Fils, tu as la vie. Si tu n'as pas le Fils, tu n'as pas la vie. Jean n'écrit pas « peut-être ». Il écrit « celui qui a le Fils a la vie ». Et Jésus promet encore :"
+    },
+    {
+     "verset": "Jn 10:27-28"
+    },
+    {
+     "texte": "Personne ne pourra t'arracher de sa main. Ni la sorcellerie, ni la maladie, ni la pauvreté, ni la mort. Ceux qui sont à lui sont en sécurité."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Comment recevoir la vie",
+   "references": [
+    "Jean 1:11-13",
+    "Apocalypse 3:20",
+    "Romains 10:9-10",
+    "Actes 16:31"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Recevoir, ce n'est pas mériter"
+    },
+    {
+     "texte": "Jean nous dit comment devenir enfant de Dieu :"
+    },
+    {
+     "verset": "Jn 1:12"
+    },
+    {
+     "texte": "Deux mots : « recevoir » et « croire ». Recevoir, comme on reçoit un cadeau qu'on nous tend. Croire, c'est faire confiance à Jésus, à ce qu'il a fait sur la croix pour toi et à sa résurrection. Ce n'est pas être né dans une famille chrétienne. Ce n'est pas être baptisé comme bébé. Ce n'est pas faire du bien. C'est une décision personnelle."
+    },
+    {
+     "sous_titre": "Jésus frappe à la porte"
+    },
+    {
+     "verset": "Ap 3:20"
+    },
+    {
+     "texte": "Jésus ne force personne. Il se tient à la porte et il frappe. Il attend que tu ouvres. Ouvrir la porte, c'est lui dire : « Seigneur Jésus, entre dans ma vie. Je reconnais que j'ai péché. Je crois que tu es mort pour moi et ressuscité. Pardonne-moi et sois mon Seigneur. »"
+    },
+    {
+     "verset": "Rm 10:9-10"
+    },
+    {
+     "texte": "Reconnaître avec la bouche et croire avec le cœur : voilà ce qui sauve. Ce ne sont pas des mots magiques. C'est un cœur sincère qui parle à Dieu."
+    },
+    {
+     "texte": "Si tu n'as jamais fait cette prière, tu peux la faire maintenant, là où tu es. Dis-la à voix haute, avec tes mots. Jésus entend. Et si tu l'as déjà faite, remercie-le de nouveau pour ce cadeau."
+    },
+    {
+     "verset": "Ac 16:31"
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Vivre chaque jour de cette vie",
+   "references": [
+    "Jean 15:4-5",
+    "Galates 2:20",
+    "Jean 6:35"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Rester attaché à la source"
+    },
+    {
+     "texte": "Recevoir la vie, c'est le commencement. Ensuite, il faut la nourrir. Jésus utilise l'image de la vigne."
+    },
+    {
+     "verset": "Jn 15:4-5"
+    },
+    {
+     "texte": "Une branche coupée du cep se dessèche en quelques jours, même si elle était pleine de sève. Elle n'a pas besoin d'effort pour porter du fruit : elle a seulement besoin de rester attachée. Pour toi, c'est pareil. Reste attaché à Jésus : par la prière chaque jour, par la lecture de la Bible, par l'obéissance, par la communion avec les autres croyants."
+    },
+    {
+     "sous_titre": "Il vit en toi"
+    },
+    {
+     "verset": "Ga 2:20"
+    },
+    {
+     "texte": "Paul ne dit pas : « J'essaie de ressembler à Christ. » Il dit : « Christ vit en moi. » Le secret de la vie chrétienne n'est pas de faire de grands efforts pour imiter Jésus. C'est de laisser Jésus vivre en toi. Quand tu es fatigué, il est ta force. Quand tu es tenté, il est ta victoire. Quand tu es seul, il est avec toi."
+    },
+    {
+     "sous_titre": "Le pain de vie"
+    },
+    {
+     "verset": "Jn 6:35"
+    },
+    {
+     "texte": "Chaque jour, tu as faim et tu manges. De la même façon, chaque jour, ton âme a besoin d'être nourrie par Jésus. Prends quelques minutes ce soir ou demain matin : lis un passage de l'Évangile de Jean, parle à Dieu, et dis-lui : « Seigneur, je veux vivre de ta vie aujourd'hui. »"
+    }
+   ]
+  },
+  {
+   "numero": "7",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Jésus est Dieu fait homme, l'auteur de la vie. Il offre la vie éternelle à ceux qui le reçoivent. Chacun doit décider ce qu'il fait de lui."
+     "texte": "Voici l'essentiel en quelques phrases. Tout homme cherche la vie, et rien de ce qui passe ne peut la donner. Jésus est la Parole éternelle, le Créateur, la source de toute vie. Nous étions morts à cause du péché, mais Dieu offre la vie éternelle gratuitement à celui qui reçoit Jésus. Cette vie commence aujourd'hui et ne finit jamais. Et chaque jour, nous la vivons en restant attachés à lui."
     },
     {
-     "verset": "Jean 1:12"
+     "verset": "Jn 1:12"
     }
    ]
   }
@@ -88,46 +353,79 @@
  "sujets": [
   {
    "titre": "Pour ceux qui cherchent",
-   "texte": "Prions pour ceux qui cherchent la vie, afin qu'ils trouvent Jésus, l'auteur de la vie (Jean 1:4)."
+   "texte": "Prie : Seigneur, ouvre les yeux de ceux qui cherchent la vie dans les mauvais endroits, afin qu'ils trouvent Jésus, la vraie source (Jérémie 2:13)."
+  },
+  {
+   "titre": "Pour ma soif intérieure",
+   "texte": "Prie : Père, remplis le vide de mon cœur de ta présence, et apprends-moi à venir chaque jour à la source (Jean 4:14)."
+  },
+  {
+   "titre": "Pour ma famille",
+   "texte": "Prie : Seigneur Jésus, donne ta vie à ceux de ma famille qui ne te connaissent pas encore, et fais-moi un témoin fidèle (Actes 16:31)."
   }
  ],
  "questions": [
   {
-   "question": "La plupart des gens cherchent une vie meilleure : vrai ou faux ?",
+   "question": "Que veut dire Jésus quand il dit « Je suis la vie » ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Qu'il montre un bon chemin parmi d'autres",
+    "Qu'il est lui-même la source de la vie éternelle",
+    "Qu'il nous donne seulement de bons conseils"
+   ],
+   "reponse": 1,
+   "explication": "Jean 14:6 et Jean 11:25 : Jésus est la vie, et non seulement un guide.",
+   "section": "2"
+  },
+  {
+   "question": "Qu'est-ce que la mort dont parle Éphésiens 2 ?",
+   "choix": [
+    "La mort du corps seulement",
+    "La séparation d'avec Dieu à cause du péché",
+    "Une maladie grave"
+   ],
+   "reponse": 1,
+   "explication": "Éphésiens 2:1-5 : nous étions morts dans nos fautes, séparés de Dieu.",
+   "section": "3"
+  },
+  {
+   "question": "Peut-on gagner la vie éternelle par ses efforts ?",
+   "choix": [
+    "Oui, en faisant plus de bien que de mal",
+    "Non, c'est un don de Dieu qu'on reçoit par la foi",
+    "Oui, en allant régulièrement à l'église"
+   ],
+   "reponse": 1,
+   "explication": "Romains 6:23 : le salaire du péché, c'est la mort, mais le don de Dieu, c'est la vie éternelle.",
+   "section": "3"
+  },
+  {
+   "question": "Quand commence la vie éternelle pour celui qui croit ?",
+   "choix": [
+    "Seulement après la mort",
+    "Dès qu'il reçoit Jésus",
+    "Après des années de bonne conduite"
+   ],
+   "reponse": 1,
+   "explication": "Jean 5:24 : celui qui croit a la vie éternelle et est déjà passé de la mort à la vie.",
+   "section": "4"
+  },
+  {
+   "question": "Comment rester vivant spirituellement chaque jour ?",
+   "choix": [
+    "En restant attaché à Jésus par la prière et la Parole",
+    "En faisant de grands efforts tout seul",
+    "En attendant que ça vienne"
    ],
    "reponse": 0,
-   "explication": "Jean 10:10.",
-   "section": "1"
-  },
-  {
-   "question": "Toutes les religions mènent au ciel : vrai ou faux ?",
-   "choix": [
-    "Vrai",
-    "Faux"
-   ],
-   "reponse": 1,
-   "explication": "Jean 14:6 : nul ne vient au Père que par moi.",
-   "section": "1"
-  },
-  {
-   "question": "Si je fais de mon mieux, je pourrai gagner la vie éternelle : vrai ou faux ?",
-   "choix": [
-    "Vrai",
-    "Faux"
-   ],
-   "reponse": 1,
-   "explication": "Éphésiens 2:8-9 : par la grâce, non par les œuvres.",
-   "section": "1"
+   "explication": "Jean 15:4-5 : la branche attachée au cep porte du fruit.",
+   "section": "6"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Ma réflexion.",
-  "Apprends par cœur Jean 1:12.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Lis Jean 1:1-18 et note ce que tu apprends sur Jésus.",
+  "Écris en quelques lignes ce que tu cherchais avant de connaître Jésus, et ce que tu as trouvé.",
+  "Apprends par cœur Jean 10:10 et dis-le à voix haute.",
+  "Parle à une personne de ton entourage de la vie que Jésus t'a donnée."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",
