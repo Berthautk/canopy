@@ -7,6 +7,7 @@ import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
 import { installation, installer } from '../outils/telephone.js';
 import { aDuNouveau, dernierVu } from '../ecrans/Nouveautes.jsx';
+import { barreLecture } from './barreLecture.js';
 
 // Bandeau « Installer » sous l'en-tête, sur toutes les pages, tant que l'app n'est pas installée.
 // Un toucher : la fenêtre d'installation du téléphone s'ouvre. Sinon, on montre comment faire.
@@ -39,6 +40,7 @@ export function Logo() {
 // En-tête commun. `titre` ajoute la barre secondaire avec le bouton retour (écrans de détail).
 export function Entete({ titre }) {
   useSignal(dernierVu);
+  const lecture = useSignal(barreLecture);
   // Hauteur réelle de l'en-tête (elle varie avec le bandeau « Installer » et le titre) : les barres collantes se placent dessous.
   const ref = useRef(null);
   useEffect(() => {
@@ -55,7 +57,16 @@ export function Entete({ titre }) {
         <button class="entete__btn" onClick={() => aller('parametres')} aria-label="Paramètres"><Icone nom="reglages" /></button>
       </div>
       <BandeauInstaller />
-      {titre && (
+      {titre && lecture && (
+        <div class="sous-titre sous-titre--lecture">
+          <button class="entete__btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" /></button>
+          <button class="puce-version puce-version--haut" onClick={lecture.ouvrirVersions} aria-label={'Version de la Bible : ' + lecture.version + '. Changer de version'}>{lecture.version} <span aria-hidden="true">▾</span></button>
+          <button class="selecteur selecteur--haut" onClick={lecture.ouvrirPassage} aria-label="Choisir un autre livre ou chapitre">{lecture.livre} {lecture.c} <span aria-hidden="true">▾</span></button>
+          <button class="rond rond--haut" disabled={!lecture.prec} onClick={lecture.allerPrec} aria-label="Chapitre précédent"><Icone nom="precedent" taille={20} /></button>
+          <button class="rond rond--haut" disabled={!lecture.suiv} onClick={lecture.allerSuiv} aria-label="Chapitre suivant"><Icone nom="chevron" taille={20} /></button>
+        </div>
+      )}
+      {titre && !lecture && (
         <div class="sous-titre">
           <button class="entete__btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" /></button>
           <h1>{titre}</h1>

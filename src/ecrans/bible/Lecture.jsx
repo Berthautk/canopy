@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { chargerLivre } from '../../bible/bible.js';
-import { PuceVersion, ChoixVersion } from './Versions.jsx';
+import { ChoixVersion } from './Versions.jsx';
+import { barreLecture } from '../../composants/barreLecture.js';
 import { versionActive, PAR_ID } from '../../bible/versions.js';
 import { PAR_CODE, LIVRES, cleVerset, ecrireReference, lireReference } from '../../bible/references.js';
 import { annotations, COULEURS, surligner, basculerFavori, ecrireNote, memoriserPosition } from '../../donnees/annotations.js';
@@ -108,6 +109,17 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     return () => { actif = false; };
   }, [code, c, version]);
 
+  // La barre de lecture (version, livre, chapitre précédent/suivant) s'affiche tout en haut, dans l'en-tête.
+  useEffect(() => {
+    const p = voisin(code, c, -1), s = voisin(code, c, 1);
+    barreLecture.valeur = {
+      version, livre: livre?.nom || '', c, prec: !!p, suiv: !!s,
+      ouvrirVersions: () => setVersions(true), ouvrirPassage: () => setChoix(true),
+      allerPrec: () => p && aller(`bible/lire/${p[0]}/${p[1]}`), allerSuiv: () => s && aller(`bible/lire/${s[0]}/${s[1]}`),
+    };
+  }, [code, c, version]);
+  useEffect(() => () => { barreLecture.valeur = null; }, []);
+
   // Ouvert depuis le plan de lecture avec « Écouter » : la lecture démarre seule.
   useEffect(() => { if (chap && ecouter) setTimeout(() => lireAVoixHaute(`bible-${code}-${c}`, [{ texte: ecrireReference({ code, c }) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))]), 300); }, [chap]);
   useEffect(() => {        // aller au verset demandé
@@ -168,12 +180,6 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
 
   return (
     <div class="lecture">
-      <div class="lecture__barre">
-        <PuceVersion onClick={() => setVersions(true)} />
-        <button class="selecteur" onClick={() => setChoix(true)} aria-label="Choisir un autre livre ou chapitre"><Icone nom="bible" taille={18} /> {livre.nom} {c} ▾</button>
-        <button class="rond" disabled={!prec} onClick={() => prec && aller(`bible/lire/${prec[0]}/${prec[1]}`)} aria-label="Chapitre précédent"><Icone nom="precedent" taille={20} /></button>
-        <button class="rond" disabled={!suiv} onClick={() => suiv && aller(`bible/lire/${suiv[0]}/${suiv[1]}`)} aria-label="Chapitre suivant"><Icone nom="chevron" taille={20} /></button>
-      </div>
 
       {choix && <Selecteur code={code} c={c} fermer={() => setChoix(false)} />}
       {versions && <ChoixVersion fermer={() => setVersions(false)} />}

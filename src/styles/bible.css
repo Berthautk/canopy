@@ -275,3 +275,10 @@ button.selecteur { font: inherit; cursor: pointer; }
 .versions__pied { margin: 6px 2px 0; }
 .bible-version-ligne { display: flex; align-items: center; gap: 10px; margin: 10px 0 0; }
 .lecture__barre .puce-version { margin-right: 4px; }
+/* Barre de lecture dans l'en-tête */
+.sous-titre--lecture { gap: 6px; }
+.puce-version--haut { min-height: 36px; padding: 0 10px; border-width: 2px; background: #fff; color: #142340; flex: none; font-size: .95rem; }
+.selecteur--haut { flex: 1; min-width: 0; min-height: 36px; padding: 0 10px; border-radius: 999px; border: 0; background: rgba(255,255,255,.14); color: #fff; font: inherit; font-weight: 700; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rond--haut { width: 36px; height: 36px; flex: none; background: rgba(255,255,255,.14); border: 0; color: #fff; }
+.rond--haut:disabled { opacity: .35; }
+.lecture__barre { display: none; }
