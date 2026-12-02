@@ -89,6 +89,13 @@ export default defineConfig({
   // Le code de l'app va dans dist/app/ (et non dist/assets/, réservé aux illustrations de public/assets).
   build: {
     target: 'es2019', assetsInlineLimit: 0, assetsDir: 'app',
-    rollupOptions: { output: { chunkFileNames: (c) => (/\/content\/(enseignements|orizon|programmes)\//.test(c.facadeModuleId || '') ? 'contenus/[name]-[hash].js' : 'app/[name]-[hash].js') } },
+    rollupOptions: { output: {
+      // Le code de l'app change souvent ; les bibliothèques et les textes (prières, veilles, parcours…) rarement.
+      // En les séparant, une mise à jour ne fait retélécharger au téléphone que le code qui a changé (environ 3 fois moins).
+      manualChunks: (id) => {
+        if (id.includes('node_modules')) return 'bibliotheques';
+        if (/\/content\/(?!enseignements|orizon|programmes|accompagnement|_modeles)[^/]+.*\.json$/.test(id)) return 'textes';
+      },
+      chunkFileNames: (c) => (/\/content\/(enseignements|orizon|programmes)\//.test(c.facadeModuleId || '') ? 'contenus/[name]-[hash].js' : 'app/[name]-[hash].js') } },
   },
 });
