@@ -7,7 +7,7 @@ import { textePassage } from '../bible/bible.js';
 import { pause as pauseAudio } from './lecteur.js';
 
 export const VITESSES_VOIX = [0.8, 1, 1.2];
-export const voix = signal({ id: null, index: 0, total: 0, lecture: false, termine: false, phrases: [], iPhrase: 0, mot: null, lien: null, nom: null, fond: false, vitesse: 1, disponible: typeof speechSynthesis !== 'undefined', aucuneVoixFr: false });
+export const voix = signal({ id: null, index: 0, total: 0, lecture: false, termine: false, phrases: [], iPhrase: 0, mot: null, attente: 0, lien: null, nom: null, fond: false, vitesse: 1, disponible: typeof speechSynthesis !== 'undefined', aucuneVoixFr: false });
 const maj = (c) => { voix.valeur = { ...voix.valeur, ...c }; };
 
 let blocs = [], phrases = [], iPhrase = 0, generation = 0;
@@ -101,7 +101,7 @@ function garderPos(id, index, phrase) {
 async function lireBloc(i, g, debutPhrase = 0) {
   if (g !== generation) return;
   if (i >= blocs.length) { garderPos(voix.valeur.id, null); maj({ lecture: false, index: 0, termine: true }); relacherEveil(); sessionMedia(false); return; }
-  maj({ index: i, lecture: true });
+  maj({ index: i, lecture: true, attente: 0 });
   phrases = await preparerBloc(i); iPhrase = Math.max(0, Math.min(debutPhrase, phrases.length - 1));
   if (g !== generation) return;
   maj({ phrases, iPhrase, mot: null });
@@ -129,9 +129,23 @@ function suivreMot(p, g) {
   return u;
 }
 
+// Temps de prière : après un sujet de prière (bloc avec « pause »), la voix se tait pour laisser prier, avec un compte à rebours.
+let minuteurPause = null;
+function attendre(s, suite, g) {
+  clearInterval(minuteurPause); let reste = s; maj({ attente: reste, mot: null });
+  minuteurPause = setInterval(() => {
+    if (g !== generation) { clearInterval(minuteurPause); maj({ attente: 0 }); return; }
+    reste--; maj({ attente: Math.max(0, reste) });
+    if (reste <= 0) { clearInterval(minuteurPause); suite(); }
+  }, 1000);
+}
 function direPhrase(i, g) {
   if (g !== generation) return;
-  if (iPhrase >= phrases.length) { lireBloc(i + 1, g); return; }
+  if (iPhrase >= phrases.length) {
+    const p = blocs[i]?.pause;
+    if (p && i + 1 < blocs.length) { attendre(p, () => lireBloc(i + 1, g), g); return; }
+    lireBloc(i + 1, g); return;
+  }
   const u = new SpeechSynthesisUtterance(phrases[iPhrase]);
   maj({ iPhrase, mot: null });
   garderPos(voix.valeur.id, i, iPhrase);
@@ -158,9 +172,9 @@ export function lireAVoixHaute(id, listeBlocs, depuis = 0, depuisPhrase = 0) {
 export function reprendreDepuisMemoire(id, listeBlocs) { const p = positionVoix(id); lireAVoixHaute(id, listeBlocs, p ? Math.min(p.index, listeBlocs.length - 1) : 0, p ? p.phrase : 0); }
 // « Pause » = arrêt en gardant la position exacte (passage et phrase) ; la vraie pause est peu fiable sur Android.
 let pausePhrase = 0;
-export function pauseVoix() { pausePhrase = iPhrase; generation++; speechSynthesis.cancel(); maj({ lecture: false }); relacherEveil(); sessionMedia(false); }
+export function pauseVoix() { const enAttente = voix.valeur.attente > 0; pausePhrase = enAttente ? 0 : iPhrase; if (enAttente) maj({ index: Math.min(blocs.length - 1, voix.valeur.index + 1) }); clearInterval(minuteurPause); maj({ attente: 0 }); generation++; speechSynthesis.cancel(); maj({ lecture: false }); relacherEveil(); sessionMedia(false); }
 export function reprendreVoix() { if (voix.valeur.id) { garderEveille(); if (voix.valeur.fond) sessionMedia(true); speechSynthesis.cancel(); generation++; lireBloc(voix.valeur.index, generation, pausePhrase); pausePhrase = 0; } }
-export function arreterVoix() { relacherEveil(); sessionMedia(false); generation++; if (voix.valeur.disponible) speechSynthesis.cancel(); maj({ id: null, lecture: false, index: 0, total: 0, lien: null, nom: null, fond: false }); }
-export function sauterVoix(sens) { pausePhrase = 0; const i = Math.max(0, Math.min(blocs.length - 1, voix.valeur.index + sens)); speechSynthesis.cancel(); generation++; lireBloc(i, generation); }
+export function arreterVoix() { clearInterval(minuteurPause); relacherEveil(); sessionMedia(false); generation++; if (voix.valeur.disponible) speechSynthesis.cancel(); maj({ id: null, lecture: false, attente: 0, index: 0, total: 0, lien: null, nom: null, fond: false }); }
+export function sauterVoix(sens) { pausePhrase = 0; clearInterval(minuteurPause); maj({ attente: 0 }); const i = Math.max(0, Math.min(blocs.length - 1, voix.valeur.index + sens)); speechSynthesis.cancel(); generation++; lireBloc(i, generation); }
 export function vitesseVoix(v) { maj({ vitesse: v }); if (voix.valeur.lecture) { pausePhrase = iPhrase; reprendreVoix(); } }
 if (typeof speechSynthesis !== 'undefined') speechSynthesis.onvoiceschanged = () => {};   // charge la liste des voix

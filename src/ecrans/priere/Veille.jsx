@@ -267,4 +267,6 @@ export function MesDernieresNotes() {
   );
 }
 
-export const blocsSujets = (sujets, numerote) => sujets.map((s, i) => ({ texte: `${numerote ? (i + 1) + '. ' : ''}${s.titre ? s.titre + '. ' : ''}${s.texte}` }));
+// Chaque sujet est lu, puis la voix se tait un moment pour laisser prier (35 secondes par défaut).
+export const TEMPS_SUJET = 35;
+export const blocsSujets = (sujets, numerote) => sujets.map((s, i) => ({ texte: `${numerote ? (i + 1) + '. ' : ''}${s.titre ? s.titre + '. ' : ''}${s.texte}`, pause: TEMPS_SUJET }));

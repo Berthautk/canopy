@@ -73,7 +73,7 @@ export function MiniVoix() {
       <a class="mini-lecteur__info" href={v.lien || '#/'}>
         <span class="mini-lecteur__textes">
           <span class="mini-lecteur__titre">{v.nom}</span>
-          <span class="mini-lecteur__auteur">{v.lecture ? 'Lecture en cours' : 'En pause'} · {v.index + 1} / {v.total} · revenir</span>
+          <span class="mini-lecteur__auteur">{v.attente > 0 ? `Prie… ${v.attente} s` : v.lecture ? 'Lecture en cours' : 'En pause'} · {v.index + 1} / {v.total} · revenir</span>
         </span>
       </a>
       <button class="mini-lecteur__btn" onClick={() => sauterVoix(-1)} aria-label="Passage précédent"><Icone nom="precedent" taille={20} /></button>

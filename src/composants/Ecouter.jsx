@@ -47,7 +47,7 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
             <button class="rond" onClick={arreterVoix} aria-label="Arrêter la lecture"><Icone nom="fermer" taille={18} /></button>
           </div>
           <div class="barre-ecoute__pied">
-            <span class="ligne__desc">Passage {v.index + 1} / {v.total}</span>
+            <span class="ligne__desc">{v.attente > 0 ? `Temps de prière : ${v.attente} s` : `Passage ${v.index + 1} / ${v.total}`}</span>
             <span class="segments segments--mini" role="group" aria-label="Vitesse de la voix">
               {VITESSES_VOIX.map((x) => <button aria-pressed={v.vitesse === x} onClick={() => vitesseVoix(x)}>{String(x).replace('.', ',')}×</button>)}
             </span>
@@ -59,8 +59,10 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
     </section>
     {actif && horsVue && (
       <div class="ecoute-flottante" role="group" aria-label="Lecture à voix haute">
+        <button class="rond" onClick={() => sauterVoix(-1)} aria-label="Passage précédent"><Icone nom="precedent" taille={18} /></button>
         <button class="btn-lecture" onClick={v.lecture ? pauseVoix : reprendreVoix} aria-label={v.lecture ? 'Pause' : 'Reprendre'}><Icone nom={v.lecture ? 'pause' : 'lecture'} taille={22} /></button>
-        <span class="ecoute-flottante__texte">{v.lecture ? 'Lecture en cours' : 'En pause'} · {v.index + 1}/{v.total}</span>
+        <button class="rond" onClick={() => sauterVoix(1)} aria-label="Passage suivant"><Icone nom="chevron" taille={18} /></button>
+        <span class="ecoute-flottante__texte">{v.attente > 0 ? `Prie… ${v.attente} s` : v.lecture ? 'Lecture en cours' : 'En pause'} · {v.index + 1}/{v.total}</span>
         <button class="rond" onClick={() => ref.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })} aria-label="Afficher les commandes"><Icone nom="reglages" taille={18} /></button>
         <button class="rond" onClick={arreterVoix} aria-label="Arrêter"><Icone nom="fermer" taille={18} /></button>
       </div>
