@@ -1,4 +1,5 @@
 # Demande d'audios. Modifier ce fichier (depuis GitHub, sur téléphone) lance la fabrication des mp3.
+# Relance après réécriture complète des Murray et Bounds (2 déc.)
 # Voix retenues : fr_FR-siwis-medium (femme) · fr_FR-gilles-low (homme) · fr_FR-upmc-medium
 voix: fr_FR-siwis-medium fr_FR-gilles-low fr_FR-upmc-medium
 lenteur: 1.25
