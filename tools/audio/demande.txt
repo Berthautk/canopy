@@ -1,8 +1,11 @@
 # Demande d'audios. Modifier ce fichier (depuis GitHub, sur téléphone) lance la fabrication des mp3.
-# voix : fr_FR-siwis-medium (femme) · fr_FR-tom-medium (homme) · fr_FR-gilles-low · fr_FR-upmc-medium · fr_FR-mls-medium
-# Plusieurs voix séparées par des espaces + « essai: oui » = un court extrait de chaque voix pour comparer.
-voix: fr_FR-siwis-medium fr_FR-tom-medium fr_FR-gilles-low fr_FR-upmc-medium fr_FR-mls-medium
+# Voix retenues : fr_FR-siwis-medium (femme) · fr_FR-gilles-low (homme) · fr_FR-upmc-medium
+voix: fr_FR-siwis-medium fr_FR-gilles-low fr_FR-upmc-medium
 lenteur: 1.25
-essai: oui
-# Un identifiant d'enseignement par ligne (le champ "id" du fichier JSON dans content/enseignements).
-enseignement-combat-spirituel-2
+# Un enseignement par ligne : identifiant=voix (le champ "id" du JSON dans content/enseignements).
+affermissement-1-le-salut=fr_FR-siwis-medium
+affermissement-2-assurance-du-salut=fr_FR-gilles-low
+enseignement-religieux-ou-chretien=fr_FR-upmc-medium
+enseignement-sens-de-la-croix=fr_FR-siwis-medium
+enseignement-renoncer-oeuvres-mortes=fr_FR-gilles-low
+affermissement-7-je-parle-a-dieu=fr_FR-upmc-medium

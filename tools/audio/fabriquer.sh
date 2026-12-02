@@ -12,15 +12,16 @@ mkdir -p public/audio tools/audio/.voix
 for V in $VOIX; do python3 -m piper.download_voices "$V" --data-dir tools/audio/.voix; done
 npx vite build -c tools/audio/vite.texte.config.js >/dev/null
 synth() { python3 -m piper -m "$1" --data-dir tools/audio/.voix --length-scale "$LENT" --sentence-silence 0.45 -f /tmp/voix.wav < "$2"; ffmpeg -y -loglevel error -i /tmp/voix.wav -ac 1 -b:a 48k "$3"; }
-for ID in $(grep -vE '^\s*(#|[a-z]+:|$)' $D | tr -d '\r'); do
-  echo "=== $ID"
+for LIGNE in $(grep -vE '^\s*(#|[a-z]+:|$)' $D | tr -d '\r'); do
+  ID=${LIGNE%%=*}; VL=${LIGNE#*=}; [ "$VL" = "$LIGNE" ] && VL=${VOIX%% *}   # « id=voix » choisit la voix de cet enseignement
+  echo "=== $ID ($VL)"
   node tools/audio/.sortie/texte.mjs "$ID" /tmp/texte.txt
   if [ "$ESSAI" = "oui" ]; then
     mkdir -p public/audio/essais; head -c 900 /tmp/texte.txt > /tmp/court.txt
     for V in $VOIX; do synth "$V" /tmp/court.txt "public/audio/essais/$V.mp3"; ls -lh "public/audio/essais/$V.mp3"; done
     break
   fi
-  V=${VOIX%% *}; synth "$V" /tmp/texte.txt "public/audio/$ID.mp3"
+  synth "$VL" /tmp/texte.txt "public/audio/$ID.mp3"
   python3 - "$ID" <<'PY'
 import json, sys, glob
 i = sys.argv[1]
