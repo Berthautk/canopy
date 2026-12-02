@@ -84,8 +84,8 @@ export function Priere({ section = null }) {
             </span>
             <Icone nom="chevron" taille={20} />
           </a>))}</div>
-        <a class="carte ligne" href="#/priere/nuit" style="margin-top:8px">
-          <span class="ligne__icone"><Icone nom="lune" /></span>
+        <a class="carte theme" href="#/priere/nuit" style="margin-top:8px">
+          <img src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span><span class="ligne__desc">Veiller avec Dieu, étape par étape, selon le thème de la semaine.</span></span>
           <Icone nom="chevron" taille={20} />
         </a>
@@ -129,7 +129,7 @@ export function Priere({ section = null }) {
       </div>
 
       <a class="carte ligne" href="#/priere/nuit" style="margin-top:8px">
-        <span class="ligne__icone"><Icone nom="lune" /></span>
+        <img class="ligne__photo" src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span>
           <span class="ligne__desc">Veiller avec Dieu, étape par étape, selon le thème de la semaine.</span></span>
         <span class="veille-ligne__ouvrir">Ouvrir <Icone nom="chevron" taille={18} /></span>

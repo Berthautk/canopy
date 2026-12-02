@@ -7,6 +7,9 @@ import { PAR_CODE } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
 import { aller } from '../../outils/routeur.js';
 import { CartePlanJour } from './Plan.jsx';
+import { PuceVersion, ChoixVersion } from './Versions.jsx';
+import { versionActive, PAR_ID } from '../../bible/versions.js';
+import { reglages } from '../../donnees/reglages.js';
 
 const CARTES = [
   ['bible/livres', 'Lire la Bible', 'Tous les livres, chapitre par chapitre.', 'bible', '/assets/objets-bibliques/bible-ouverte.webp'],
@@ -19,11 +22,15 @@ const CARTES = [
 export function BibleAccueil() {
   const pos = useSignal(positionLecture);
   const [q, setQ] = useState('');
+  const [versions, setVersions] = useState(false);
+  useSignal(reglages);
   const chercher = (e) => { e.preventDefault(); if (q.trim()) aller('bible/recherche?q=' + encodeURIComponent(q.trim())); };
 
   return (
     <div class="page bible-accueil">
-      <Banniere image="/assets/photos/banniere-bible.webp" titre="La Bible" sous="Louis Segond 1910 · à lire et à écouter, même sans internet" />
+      <Banniere image="/assets/photos/banniere-bible.webp" titre="La Bible" sous={`${PAR_ID[versionActive()].nom} ${PAR_ID[versionActive()].annee} · à lire et à écouter, même sans internet`} />
+      <div class="bible-version-ligne"><PuceVersion onClick={() => setVersions(true)} /><span class="ligne__desc">Touche pour changer de version de la Bible</span></div>
+      {versions && <ChoixVersion fermer={() => setVersions(false)} />}
 
       <form class="barre-recherche" onSubmit={chercher} role="search">
         <Icone nom="recherche" taille={20} />
@@ -59,7 +66,7 @@ export function BibleAccueil() {
 
       <div class="liste" style="margin-top:12px">
         <a class="carte ligne" href="#/bible/ressources">
-          <span class="ligne__icone"><Icone nom="etoile" /></span>
+          <img class="ligne__photo" src="/assets/etude-biblique/bible-surlignee.webp" alt="" loading="lazy" />
           <span class="ligne__corps"><span class="ligne__titre">Mes favoris, surlignages et notes</span></span>
           <Icone nom="chevron" taille={20} />
         </a>
