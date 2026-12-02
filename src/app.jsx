@@ -156,13 +156,13 @@ function Ecran({ r }) {
   if (a === 'bible') {
     if (!b) return <BibleAccueil />;
     if (b === 'livres') return <Livres code={c} />;
-    if (b === 'lire') { if (!c || !d) { allerLecture(pos); return null; } return <Lecture code={c} c={+d} vise={e ? +e : null} ecouter={r.params.ecouter === '1'} depuisPlan={r.params.plan === '1'} />; }
+    if (b === 'lire') { if (!c || !d) { allerLecture(pos); return null; } return <Lecture code={c} c={+d} vise={e ? +e : null} ecouter={r.params.ecouter === '1'} depuisPlan={r.params.plan === '1'} portee={r.params.portee || ''} />; }
     if (b === 'recherche') return <Recherche q={r.params.q || ''} />;
     if (b === 'ressources') return <Ressources />;
     if (b === 'sujets') return <Sujets id={c} />;
     if (b === 'chemin') return <Chemin etape={c} />;
     if (b === 'meditation') return <Meditation />;
-    if (b === 'plan') return <Plan />;
+    if (b === 'plan') return <Plan jourVu={r.params.jour || ''} />;
   }
   const v = A_VENIR[a];
   if (v) return <div class="page" style="padding-top:12px"><Bientot titre={v[0]} image={v[1]} texte={v[2]} /></div>;

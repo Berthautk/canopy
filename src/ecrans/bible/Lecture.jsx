@@ -9,7 +9,7 @@ import { partager, copier, partagerImageVerset } from '../../outils/partage.js';
 import { aller, remplacer, retourVers } from '../../outils/routeur.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { lireAVoixHaute, voix } from '../../audio/voix.js';
-import { plan, basculerLu, etapesDuJour, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
+import { plan, basculerLu, etapesPortee, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
 
 // Pile des passages quittés (pour « Revenir à… ») : on peut aller voir une autre référence, puis revenir où l'on était.
@@ -80,7 +80,7 @@ function voisin(code, c, sens) {
 }
 
 // Écran 16 : lecture libre. Toucher (ou appui long) sur un verset ouvre les actions.
-export function Lecture({ code, c, vise, ecouter, depuisPlan }) {
+export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const livre = PAR_CODE[code];
   const [chap, setChap] = useState(null);
   const [erreur, setErreur] = useState(null);
@@ -108,19 +108,19 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan }) {
   useEffect(() => {        // aller au verset demandé
     if (chap && vise) {
       const el = document.getElementById('v' + vise);
-      if (el) { el.scrollIntoView({ block: 'center' }); el.classList.add('flash'); setSel(vise); }
+      if (el) { el.scrollIntoView({ block: 'center' }); el.classList.add('flash'); if (!depuisPlan) setSel(vise); }   // (dans le plan, on ne sélectionne pas le verset : la barre d'actions cacherait le bouton « J'ai lu »)
     }
   }, [chap, vise]);
 
   // Plan de lecture : clés du plan pour ce chapitre, étapes du jour, étape suivante.
   const vx = useSignal(voix), pl = useSignal(plan), rg = useSignal(reglages);
-  const clesPlan = clesDuChapitre(pl, code, c), dejaLu = clesPlan.length > 0 && clesPlan.every((k) => pl.lus.includes(k));
-  const etapes = pl && depuisPlan ? etapesDuJour(pl) : [];
+  const clesPlan = clesDuChapitre(pl, code, c, portee), dejaLu = clesPlan.length > 0 && clesPlan.every((k) => pl.lus.includes(k));
+  const etapes = pl && depuisPlan ? etapesPortee(pl, portee) : [];
   const iEtape = etapes.findIndex((x) => x.code === code && x.c === c);
   const etapeSuivante = iEtape >= 0 ? etapes.slice(iEtape + 1).find((x) => !x.lu) || etapes[iEtape + 1] : null;
-  const lienEtape = (x, ecoute) => `bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${ecoute ? '&ecouter=1' : ''}`;
+  const lienEtape = (x, ecoute) => `bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;
   const noterLu = (silence) => { if (pl && clesPlan.length && !dejaLu) { basculerLu(pl, clesPlan, true); if (!silence) notifier(`${ecrireReference({ code, c })} noté comme lu dans ton plan`); } };
-  const finDuPlan = () => { notifier('Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
+  const finDuPlan = () => { notifier(portee === 'retard' ? 'Retard rattrapé. Bravo !' : portee ? 'Lecture terminée. Bravo !' : 'Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
   const continuerPlan = (ecoute) => { noterLu(true); if (etapeSuivante) remplacer(lienEtape(etapeSuivante, ecoute)); else finDuPlan(); };
 
   // Arrivé en bas du chapitre : il est noté comme lu dans le plan, sans avoir à revenir cocher.
@@ -174,7 +174,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan }) {
         <button class="revenir-passage" onClick={revenir}><Icone nom="precedent" taille={16} /> Revenir à {ecrireReference({ code: retourA.code, c: retourA.c, v: retourA.v || undefined })}</button>
       )}
       <article class="page lecture__texte" lang="fr">
-        {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> Plan de lecture · jour {bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}
+        {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> {portee === 'retard' ? 'Je rattrape mon retard' : portee ? 'Plan de lecture · jour ' + portee.slice(5) : 'Plan de lecture · jour ' + bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}
         {chap && <BarreEcoute id={`bible-${code}-${c}`} titre={'Écouter ' + ecrireReference({ code, c })} blocs={blocsLecture} />}
         {chap && <details class="lecture__options-det"><summary class="lien">Options d'écoute : chapitres enchaînés, en boucle</summary><div class="lecture__options">
           <button class={'puce' + (rg.enchainerBible !== false ? ' puce--active' : '')} aria-pressed={rg.enchainerBible !== false} onClick={() => modifierReglages({ enchainerBible: rg.enchainerBible === false })}>⏭ Enchaîner les chapitres : {rg.enchainerBible !== false ? 'oui' : 'non'}</button>
@@ -203,7 +203,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan }) {
             <p class="ligne__desc" style="margin-top:0">{dejaLu ? '✓ Noté comme lu dans ton plan.' : 'En arrivant en bas du chapitre, il est noté comme lu.'}</p>
             {etapeSuivante
               ? <button class="bouton bouton--or" style="width:100%" onClick={() => continuerPlan(false)}><Icone nom="verifie" taille={18} /> J'ai lu · Suivant : {etapeSuivante.libelle}</button>
-              : <button class="bouton bouton--or" style="width:100%" onClick={() => { noterLu(true); finDuPlan(); }}><Icone nom="verifie" taille={18} /> J'ai lu · Terminer la lecture du jour</button>}
+              : <button class="bouton bouton--or" style="width:100%" onClick={() => { noterLu(true); finDuPlan(); }}><Icone nom="verifie" taille={18} /> J'ai lu · {portee ? 'Terminer' : 'Terminer la lecture du jour'}</button>}
             <button class="lien" style="margin-top:8px" onClick={() => retourVers('bible/plan')}>Revenir à mon plan</button>
           </section>
         ) : <>

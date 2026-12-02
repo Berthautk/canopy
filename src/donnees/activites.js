@@ -19,6 +19,7 @@ export const TYPES = {
   priere: { nom: 'Prière', icone: 'priere' },
   enseignement: { nom: 'Enseignement', icone: 'grandir' },
   jeune: { nom: 'Jeûne', icone: 'soleil' },
+  plan: { nom: 'Bible en un an', icone: 'bible' },
 };
 
 // Une activité avance : on la crée si besoin, sans jamais la « défaire » si elle est déjà terminée.
@@ -63,6 +64,7 @@ const AU_REVOIR = {
   priere: ["Reviens-nous vite. Quelques minutes devant Dieu changent toute une journée.", "Dieu ne se lasse pas de t'attendre. Reviens vite finir ta prière.", "Ton temps avec Dieu n'est pas perdu. Reviens le terminer : il t'y attend."],
   nuit: ["Ta nuit de prière t'attend. Reviens vite : Dieu a encore des choses à te dire.", "Reviens-nous vite. Un cœur qui veille est un cœur que Dieu visite."],
   enseignement: ["Cet enseignement t'attend. Reviens vite : la suite va t'affermir.", "Reviens-nous vite. Ce que tu apprends aujourd'hui te tiendra debout demain."],
+  plan: ["Ta lecture de la Bible t'attend. Reviens vite : quelques versets suffisent pour avancer.", "Reviens-nous vite. La Parole de Dieu nourrit : une petite lecture te remettra en route."],
   veille: ["Reviens-nous vite. Quelques minutes devant Dieu changent toute une journée.", "Ta veille t'attend. Reviens vite la terminer avec Dieu."],
 };
 export const auRevoir = (type) => { const l = AU_REVOIR[type] || AU_REVOIR.priere; return l[Math.floor(Date.now() / 1000) % l.length]; };

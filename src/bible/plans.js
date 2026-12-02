@@ -3,6 +3,8 @@ import { get, set } from 'idb-keyval';
 import { LIVRES, PAR_CODE, lireReference } from './references.js';
 import { PLAN_THEMATIQUE } from '../donnees/contenu.js';
 import { signal } from '../outils/signal.js';
+import { compter } from '../donnees/mesure.js';
+import { avancer, terminer } from '../donnees/activites.js';
 
 export const JOURS = 365;
 const chapitresDe = (livres) => livres.flatMap((l) => l.chapitres.map((_, i) => `${l.code}.${i + 1}`));
@@ -31,7 +33,7 @@ export async function chargerPlan() { try { plan.valeur = (await get(CLE)) || nu
 async function enregistrer(p) { plan.valeur = p; try { await set(CLE, p); } catch {} }
 
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-export const commencerPlan = (id) => enregistrer({ id, debut: iso(new Date()), lus: [] });
+export const commencerPlan = (id) => { compter('plan', 'commence-' + id); return enregistrer({ id, debut: iso(new Date()), lus: [] }); };
 export const arreterPlan = () => enregistrer(null);
 
 export function jourActuel(p, auj = new Date()) {
@@ -64,8 +66,35 @@ export function rattraper(p) {
 }
 
 export function basculerLu(p, chapitres, lu) {
+  const avant = bilan(p), finiAvant = avant.aujourdhui.length > 0 && avant.aujourdhui.every((k) => p.lus.includes(k));
   const s = new Set(p.lus); chapitres.forEach((k) => (lu ? s.add(k) : s.delete(k)));
-  return enregistrer({ ...p, lus: [...s] });
+  const suite = { ...p, lus: [...s] };
+  if (lu) {
+    chapitres.filter((k) => !p.lus.includes(k)).forEach(() => compter('plan', 'chapitre-lu'));
+    // La lecture d'aujourd'hui : en cours (rappel sur l'accueil) puis terminée (comptée une fois).
+    const b = bilan(suite), faits = b.aujourdhui.filter((k) => s.has(k)).length, cle = 'plan-' + iso(new Date());
+    if (b.aujourdhui.length) {
+      if (faits >= b.aujourdhui.length) { if (!finiAvant) compter('plan', 'jour-termine'); avancer({ cle, type: 'plan', titre: 'Bible en un an · jour ' + b.jour, lien: '#/bible/plan', fraction: 1 }); terminer(cle); }
+      else avancer({ cle, type: 'plan', titre: 'Bible en un an · jour ' + b.jour, lien: '#/bible/plan', fraction: faits / b.aujourdhui.length, libelle: `${faits} lecture${faits > 1 ? 's' : ''} sur ${b.aujourdhui.length}` });
+    }
+  }
+  return enregistrer(suite);
+}
+
+// Les jours déjà passés dont la lecture n'est pas finie : { jour, cles (restées à lire), libelle }.
+export function joursManques(p, auj = new Date()) {
+  const prog = programme(p), j = jourActuel(p, auj), lus = new Set(p.lus), l = [];
+  for (let d = 1; d < j; d++) {
+    const cles = (prog[d - 1] || []).filter((k) => !lus.has(k));
+    if (cles.length) l.push({ jour: d, cles, libelle: grouper(cles).map((g) => g.libelle).join(', ') });
+  }
+  return l;
+}
+// Pour chaque jour du plan : 'lu' (tout lu), 'manque' (passé, pas fini), 'aujourdhui', 'avenir'.
+export function etatDuJour(p, n, auj = new Date()) {
+  const j = jourActuel(p, auj), cles = programme(p)[n - 1] || [], lus = new Set(p.lus);
+  if (cles.length && cles.every((k) => lus.has(k))) return 'lu';
+  return n < j ? 'manque' : n === j ? 'aujourdhui' : 'avenir';
 }
 
 // Regroupe des chapitres consécutifs du même livre : « Genèse 1-3 »
@@ -85,9 +114,9 @@ export function grouper(chapitres) {
 
 // Étapes de lecture d'aujourd'hui, chapitre par chapitre (pour lire le plan d'un trait, sans revenir en arrière).
 // Chaque étape : { code, c, v, fin, cle, libelle }.
-export function etapesDuJour(p) {
-  const b = bilan(p), lus = new Set(p.lus), etapes = [];
-  for (const k of b.aujourdhui) {
+export function etapesDeCles(p, cles) {
+  const lus = new Set(p.lus), etapes = [];
+  for (const k of cles) {
     if (k.startsWith('T.')) {
       const j = PLAN_THEMATIQUE.jours[+k.slice(2)], r = lireReference(j.reference);
       if (r) etapes.push({ code: r.code, c: r.c, v: r.v || null, fin: r.fin || null, cle: k, libelle: j.reference, theme: j.theme, lu: lus.has(k) });
@@ -95,12 +124,21 @@ export function etapesDuJour(p) {
   }
   return etapes;
 }
+export const etapesDuJour = (p) => etapesDeCles(p, bilan(p).aujourdhui);
+// Ce qu'on lit d'un trait : « jour:N » (un jour précis), « retard » (tous les jours manqués, dans l'ordre, puis aujourd'hui) ou rien (aujourd'hui).
+export function etapesPortee(p, portee) {
+  if (!portee) return etapesDuJour(p);
+  if (portee === 'retard') return etapesDeCles(p, [...joursManques(p).flatMap((x) => x.cles), ...bilan(p).aujourdhui]);
+  if (portee.startsWith('jour:')) return etapesDeCles(p, programme(p)[+portee.slice(5) - 1] || []);
+  return etapesDuJour(p);
+}
+export const lienLecture = (x, { ecoute = false, portee = '' } = {}) => `#/bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;
 // Clés du plan qui correspondent à un chapitre (pour le noter comme lu depuis la lecture).
-export function clesDuChapitre(p, code, c) {
+export function clesDuChapitre(p, code, c, portee = '') {
   if (!p) return [];
   const prog = programme(p).flat();
   if (p.id !== 'thematique') { const k = `${code}.${c}`; return prog.includes(k) ? [k] : []; }
-  const aujourdhui = new Set(bilan(p).aujourdhui);
+  const dansLaPortee = new Set(etapesPortee(p, portee).map((x) => x.cle));
   const l = prog.filter((k) => { const r = lireReference(PLAN_THEMATIQUE.jours[+k.slice(2)]?.reference || ''); return r && r.code === code && r.c === c; });
-  return l.filter((k) => aujourdhui.has(k)).length ? l.filter((k) => aujourdhui.has(k)) : l.slice(0, 1);
+  return l.filter((k) => dansLaPortee.has(k)).length ? l.filter((k) => dansLaPortee.has(k)) : l.slice(0, 1);
 }

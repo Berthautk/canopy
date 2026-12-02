@@ -63,28 +63,27 @@ function ThemeDeLaSemaine() {
   const titresEns = new Set(enseignements.map((e) => e.titre.toLowerCase()));
   const prieresSeules = prieres.filter((p) => !titresEns.has(p.titre.toLowerCase()));
   const mot = (jour.mots || [jour.court])[0];
+  // Un rail qui se fait glisser du doigt : léger sur l'accueil (une seule ligne de petites cartes), sans défilement automatique.
   return (
-    <section class="carte semaine">
-      <span class="pastille pastille--or pastille--mini">Cette semaine</span>
-      <h2>{jour.theme}</h2>
-      <p class="ligne__desc">Des enseignements et des prières pour avancer ensemble sur ce thème, jusqu'à dimanche.</p>
-      <div class="semaine__liste">
+    <section class="semaine" aria-label={'Cette semaine : ' + jour.theme}>
+      <div class="semaine__tete">
+        <div><span class="pastille pastille--or pastille--mini">Cette semaine</span><h2>{jour.theme}</h2></div>
+        <a class="lien" href={'#/priere/chercher?q=' + encodeURIComponent(mot)}>Prier</a>
+      </div>
+      <div class="semaine__rail">
         {enseignements.map((e) => (
-          <a class="semaine__ligne" href={'#/grandir/enseignement/' + e.id}>
+          <a class="semaine__carte" href={'#/grandir/enseignement/' + e.id}>
             <img src={e.image} alt="" loading="lazy" />
-            <span><b>{e.titre}</b><small>Enseignement · {e.lecture_minutes} min, à lire ou écouter</small></span>
-            <Icone nom="chevron" taille={18} />
+            <b>{e.titre}</b><small>Enseignement · {e.lecture_minutes} min</small>
           </a>))}
         {prieresSeules.map((p) => (
-          <a class="semaine__ligne semaine__ligne--priere" href={p.lien}>
-            <span class="semaine__icone"><Icone nom="priere" taille={22} /></span>
-            <span><b>{p.titre}</b><small>Prière</small></span>
-            <Icone nom="chevron" taille={18} />
+          <a class="semaine__carte semaine__carte--priere" href={p.lien}>
+            <span class="semaine__icone"><Icone nom="priere" taille={26} /></span>
+            <b>{p.titre}</b><small>Prière</small>
           </a>))}
-        <a class="semaine__ligne semaine__ligne--priere" href={'#/priere/chercher?q=' + encodeURIComponent(mot)}>
-          <span class="semaine__icone"><Icone nom="priere" taille={22} /></span>
-          <span><b>Prier pour {jour.court}</b><small>Des sujets à prier, un par un</small></span>
-          <Icone nom="chevron" taille={18} />
+        <a class="semaine__carte semaine__carte--priere" href={'#/priere/chercher?q=' + encodeURIComponent(mot)}>
+          <span class="semaine__icone"><Icone nom="priere" taille={26} /></span>
+          <b>Prier pour {jour.court}</b><small>Un sujet à la fois</small>
         </a>
       </div>
     </section>
