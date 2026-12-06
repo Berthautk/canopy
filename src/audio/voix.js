@@ -70,6 +70,7 @@ const NOMS_LONGS = (r) => `${r.code === 'PSA' ? 'Psaume' : ecrireReference({ cod
 export function pourLaVoix(t) {
   return (t || '')
     .replace(/((?:[1-3]\s?)?[A-ZÉÈ][a-zéèëêïîôûüç]+\.?\s\d{1,3}:\d{1,3}(?:\s?[-–]\s?\d{1,3})?)/g, (m) => { const r = lireReference(m); return r ? NOMS_LONGS(r) : m; })
+    .replace(/\bCoran\s(\d{1,3}):(\d{1,3})/g, 'Coran, sourate $1, verset $2')
     .replace(/\[(?:\.\.\.|…|nom[^\]]*)\]/gi, '…').replace(/[«»"“”]/g, '').replace(/\s—\s|\s–\s/g, ', ').replace(/[✅✦§]/g, '').replace(/([.!?…])\s*\.+/g, '$1').replace(/\s+/g, ' ').trim();
 }
 // Découpe en phrases courtes : les longues phrases sont coupées par certains téléphones.

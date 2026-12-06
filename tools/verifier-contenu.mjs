@@ -33,5 +33,24 @@ for (const f of fichiers) {
 }
 erreursTexte.forEach((e) => console.log('  ✗ ' + e));
 erreurs += erreursTexte.length;
+
+// Hadiths cités dans « L'islam de A à Z » (ex. « Bukhari, numéro 5133 ») : chacun doit avoir une entrée dans content/islam/hadiths.json.
+{
+  const RECUEILS = { bukhari: 'bukhari', muslim: 'muslim', 'abu dawud': 'abudawud', tirmidhi: 'tirmidhi', 'nasaï': 'nasai', nasai: 'nasai', 'ibn majah': 'ibnmajah' };
+  const fh = path.join(RACINE, 'content/islam/hadiths.json');
+  const connus = new Set((fs.existsSync(fh) ? JSON.parse(fs.readFileSync(fh, 'utf8')) : []).map((h) => h.id));
+  const dossier = path.join(RACINE, 'content/enseignements/islam-az');
+  const manquants = new Set(); let cites = 0;
+  for (const f of fs.existsSync(dossier) ? fs.readdirSync(dossier).filter((x) => x.endsWith('.json')) : []) {
+    for (const m of fs.readFileSync(path.join(dossier, f), 'utf8').matchAll(/(Bukhari|Muslim|Abu Dawud|Tirmidhi|Nasaï|Ibn Majah),?\s(?:numéro|n°)\s?(\d{1,5})/gi)) {
+      cites++; const id = RECUEILS[m[1].toLowerCase()] + '-' + m[2];
+      if (!connus.has(id)) manquants.add(`${f} : hadith ${m[1]} ${m[2]} sans entrée dans content/islam/hadiths.json (tools/islam/ajouter-hadith.py ${RECUEILS[m[1].toLowerCase()]} ${m[2]} "thème")`);
+    }
+  }
+  console.log(`\n${cites} références de hadiths dans islam-az, ${manquants.size} sans entrée.`);
+  manquants.forEach((e) => console.log('  ✗ ' + e)); erreurs += manquants.size;
+  const vides = [...connus].length && JSON.parse(fs.readFileSync(fh, 'utf8')).filter((h) => !h.texte).map((h) => h.id);
+  if (vides?.length) console.log(`  (à compléter : ${vides.length} hadiths sans texte : ${vides.join(', ')})`);
+}
 console.log(`\n${total} références (champs) + ${totalTexte} références dans les textes vérifiées, ${erreurs} erreur(s).`);
 process.exit(erreurs ? 1 : 0);

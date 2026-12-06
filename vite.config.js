@@ -46,7 +46,7 @@ export default defineConfig({
         // Coquille de l'app : précachée pour fonctionner hors ligne dès la 1re visite.
         globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.png'],
         // Les illustrations ne sont pas précachées (poids) : mises en cache à la demande, ou toutes d'un coup (Mes téléchargements).
-        globIgnores: ['assets/**', 'bible/**'],   // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
+        globIgnores: ['assets/**', 'bible/**', 'islam/**'],   // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
         navigateFallback: '/index.html',
         navigateFallbackDenylist: [/^\/api\//, /^\/audio\//, /^\/confidentialite\.html/],
         runtimeCaching: [
@@ -61,6 +61,12 @@ export default defineConfig({
             urlPattern: ({ url }) => url.pathname.startsWith('/bible/'),
             handler: 'CacheFirst',
             options: { cacheName: 'yeshaya-bible' },
+          },
+          {
+            // Le Coran en français : une sourate par fichier, téléchargée à l'ouverture, puis lue depuis le téléphone.
+            urlPattern: ({ url }) => url.pathname.startsWith('/islam/coran/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'yeshaya-islam' },
           },
           {
             // Audios : servis depuis le téléphone s'ils ont été téléchargés (bouton « Télécharger »),
@@ -94,8 +100,8 @@ export default defineConfig({
       // En les séparant, une mise à jour ne fait retélécharger au téléphone que le code qui a changé (environ 3 fois moins).
       manualChunks: (id) => {
         if (id.includes('node_modules')) return 'bibliotheques';
-        if (/\/content\/(?!enseignements|orizon|programmes|accompagnement|_modeles)[^/]+.*\.json$/.test(id)) return 'textes';
+        if (/\/content\/(?!enseignements|orizon|programmes|accompagnement|islam|_modeles)[^/]+.*\.json$/.test(id)) return 'textes';
       },
-      chunkFileNames: (c) => (/\/content\/(enseignements|orizon|programmes)\//.test(c.facadeModuleId || '') ? 'contenus/[name]-[hash].js' : 'app/[name]-[hash].js') } },
+      chunkFileNames: (c) => (/\/content\/(enseignements|orizon|programmes|islam)\//.test(c.facadeModuleId || '') ? 'contenus/[name]-[hash].js' : 'app/[name]-[hash].js') } },
   },
 });

@@ -1081,6 +1081,14 @@
       "islam-25-suivi",
       "enseignement-mariage-chretien-musulman"
      ]
+    },
+    {
+     "titre": "Islam de A à Z (version en préparation)",
+     "description": "Les leçons déjà écrites de la nouvelle série, avec les textes du Coran et des hadiths cliquables.",
+     "enseignements": [
+      "islam-2-1-le-coran-se-presente",
+      "islam-5-7-aicha"
+     ]
     }
    ]
   }

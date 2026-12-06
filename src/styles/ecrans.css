@@ -1470,3 +1470,20 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .mini-lecteur--voix .mini-lecteur__btn--fermer { width: 32px; height: 32px; }
 .mini-lecteur--voix .mini-lecteur__titre { font-size: .82rem; }
 .mini-lecteur--voix .mini-lecteur__auteur { font-size: .7rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ===== Islam : Coran et hadiths ===== */
+/* Les références vers le Coran et les hadiths sont bleues (celles de la Bible restent vert sauge) ; elles peuvent passer à la ligne. */
+.ref-inline.ref-source { color: #1F5FA8; white-space: normal; }
+:root[data-theme='sombre'] .ref-inline.ref-source { color: #8DB8EE; }
+.islam-carte img { width: 88px; height: 76px; }
+.sourate-ligne { padding-top: 10px; padding-bottom: 10px; }
+.sourate-ligne__n { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); border: 1px solid var(--bord);
+  font-family: var(--police-titre); font-weight: 700; color: var(--titre); }
+.hadith-ligne .ligne__desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.coran-texte .v { cursor: default; -webkit-user-select: text; user-select: text; overflow-wrap: anywhere; }
+.coran-texte .v--vise { background: #F7E3A9; outline: 2px solid var(--or); outline-offset: -2px; color: #1E2733; }
+:root[data-theme='sombre'] .coran-texte .v--vise { background: #3A3020; color: #F3E7C4; }
+.islam-voisines { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.islam-voisines .bouton { min-width: 0; padding-left: 10px; padding-right: 10px; }
+.hadith-texte p { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 1.12rem; line-height: 1.6; }
+.hadith-verifier { border-style: dashed; }

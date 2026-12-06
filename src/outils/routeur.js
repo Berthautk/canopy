@@ -93,7 +93,7 @@ export const retour = (defaut = 'accueil') => {
 // Onglet principal auquel appartient chaque écran (premier segment de la route).
 export const ONGLET_DE = {
   accueil: 'accueil', plus: 'plus', nouveautes: 'plus', jouer: 'plus', evangeliser: 'plus', equilibre: 'plus', parametres: 'plus', 'a-propos': 'plus', telechargements: 'plus', confidentialite: 'plus', admin: 'plus', ecouter: 'accueil',
-  priere: 'priere', grandir: 'grandir', orizon: 'grandir', disciple: 'plus', accompagner: 'plus', bible: 'bible', montrer: 'bible',
+  priere: 'priere', grandir: 'grandir', orizon: 'grandir', disciple: 'plus', islam: 'plus', accompagner: 'plus', bible: 'bible', montrer: 'bible',
 };
 
 export const ongletDe = (segments) => ONGLET_DE[segments[0]] ?? 'accueil';
