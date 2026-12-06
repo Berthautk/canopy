@@ -2,7 +2,7 @@
 
 Consigne de l'utilisateur : garder ce texte tel quel, le rappeler dimanche après-midi ; il dira alors quoi en faire.
 Source et auteur : non précisés (à demander avant tout usage : droits, attribution).
-Statut : texte brut, non modifié, non publié, non utilisé dans l'application.
+Statut : publié dans Évangéliser > Approches (« La Salle des Morts Vivants », content/approches/salle-morts-vivants.json), nom du pasteur à ajouter dans le champ « source » quand on l'aura. Le texte brut ci-dessous reste la référence.
 
 ---
 
