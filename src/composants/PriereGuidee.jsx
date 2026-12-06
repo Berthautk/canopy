@@ -71,7 +71,7 @@ function Lecteur({ id, idPriere, titre, etapes, fermer, introduction }) {
           <p class="priere-guidee__etape">{s.phase ? s.phase + ' · ' : ''}Sujet {i + 1} sur {liste.length}</p>
           {s.titre && <h2>{s.titre}</h2>}
           <p class="priere-guidee__texte" {...va(iTexte)}><TexteRefs texte={s.texte} /></p>
-          <p class="priere-guidee__consigne"><Icone nom="priere" taille={20} /> {parle ? 'Écoute…' : 'Maintenant, prie. Puis appuie sur « J\'ai prié ».'}</p>
+          <p class="priere-guidee__consigne"><Icone nom="priere" taille={20} /> {parle && !v.muet ? 'Écoute…' : 'Maintenant, prie. Puis appuie sur « J\'ai prié ».'}</p>
         </>}
         {i >= liste.length && <><p class="priere-guidee__etape">Amen</p><h2>Tu as prié {faits} sujet{faits > 1 ? 's' : ''}</h2><p class="priere-guidee__texte">Que Dieu te bénisse et exauce tes prières, au nom de Jésus.</p></>}
       </div>

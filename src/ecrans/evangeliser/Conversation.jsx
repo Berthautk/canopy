@@ -91,7 +91,7 @@ export function Conversation({ id }) {
 
       {cour.choix.length > 0 && (lu
         ? <div class="conv__choix" role="group" aria-label="Ta réponse"><p class="conv__a-toi"><Icone nom="info" taille={18} /> À toi de répondre : touche ta réponse</p>{cour.choix.map((ch) => <button class="bouton bouton--plein" onClick={() => repondre(ch)}>{ch.texte}</button>)}</div>
-        : <p class="ligne__desc" style="text-align:center;margin-top:8px">{v.disponible ? (etape === 0 && !ici ? 'Touche « Écouter » pour commencer.' : 'Les réponses apparaîtront quand la voix aura fini.') : 'Lis le message ; les réponses apparaissent dans un instant.'}</p>)}
+        : <p class="ligne__desc" style="text-align:center;margin-top:8px">{v.disponible && !v.muet ? (etape === 0 && !ici ? 'Touche « Écouter » pour commencer.' : 'Les réponses apparaîtront quand la voix aura fini.') : 'Lis le message ; les réponses apparaissent dans un instant.'}</p>)}
 
       {cour.fin === 'priere' && lu && <>
         {p.decision
