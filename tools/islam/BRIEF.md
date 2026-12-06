@@ -90,3 +90,4 @@ L'application transforme automatiquement ces formes en liens vers le Coran et le
 5. **Ne dis pas « nous de majesté » ou toute autre explication musulmane comme si c'était la vérité.** Applique l'examen critique (2).
 6. **Le titre du fichier = le titre exact de la table des matières** (donné dans ta mission). Le `resume` donne envie de lire. L'`id` suit `islam-<partie>-<numéro>-<mot-clé>`.
 7. **Pas d'assurance du salut chez les musulmans = thème de dialogue.** Dans les leçons de la partie 9 (parler à un musulman), propose des thèmes de conversation dans un ordre qui progresse (voir ta mission).
+8. **Images** : mets `/assets/islam/a-venir.webp` ; je remplace par la bonne image à la fin (voir tools/islam/images.md, l'image de chaque leçon est déjà choisie).
