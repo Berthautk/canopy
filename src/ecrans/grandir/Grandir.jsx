@@ -54,13 +54,14 @@ const seriesDe = (N) => N.groupes?.length ? N.groupes : [{ titre: N.nom + ' · '
 // Carte d'une série : grande, visible, avec le nombre d'enseignements et la progression.
 function CarteSerie({ niv, gi, g, parId, lus }) {
   const l = g.enseignements.filter((id) => parId[id]), faits = l.filter((id) => lus.includes(id)).length, img = parId[l[0]]?.image;
-  if (!l.length) return null;   // série encore en préparation
+  const prevus = g.plan?.length || 0;   // plan complet annoncé : on montre aussi ce qui reste à venir
+  if (!l.length && !prevus) return null;   // série encore en préparation
   return (
     <a class="carte serie-carte" href={`#/grandir/serie/${niv}/${gi}`}>
       {img && <img src={img} alt="" loading="lazy" />}
       <span class="serie-carte__corps">
         <b>{g.titre}</b>
-        <span class="serie-carte__nb">{l.length} enseignement{l.length > 1 ? 's' : ''}{faits ? ` · ${faits} lu${faits > 1 ? 's' : ''}` : ''}</span>
+        <span class="serie-carte__nb">{prevus ? `${prevus} leçon${prevus > 1 ? 's' : ''} · ${l.length} prête${l.length > 1 ? 's' : ''}` : `${l.length} enseignement${l.length > 1 ? 's' : ''}`}{faits ? ` · ${faits} lu${faits > 1 ? 's' : ''}` : ''}</span>
         {faits > 0 && <span class="progression progression--fine"><span style={{ width: (faits / l.length) * 100 + '%' }} /></span>}
       </span>
       <Icone nom="chevron" taille={20} />
@@ -79,7 +80,11 @@ export function SerieEnseignements({ niv, gi }) {
       <p class="pastille pastille--or" style="margin-top:12px;display:inline-block">{N.nom} · série {+gi + 1} sur {series.length}</p>
       <h2 style="margin:8px 4px 4px">{g.titre}</h2>
       <p class="ligne__desc" style="margin:0 4px 12px">{g.description} L'ordre est conseillé, mais tout est libre.</p>
-      <div class="liste">{l.map((id, i) => <Enseignement e={parId[id]} n={i + 1} />)}</div>
+      <div class="liste">{g.plan?.length
+        ? g.plan.map((x, i) => parId[x.id]
+          ? <Enseignement e={parId[x.id]} n={i + 1} />
+          : <div class="carte ligne" style="opacity:.65"><span class="ligne__corps"><span class="ligne__titre" style="display:block">{i + 1}. {x.titre}</span><span class="ligne__desc">Bientôt disponible.</span></span></div>)
+        : l.map((id, i) => <Enseignement e={parId[id]} n={i + 1} />)}</div>
       {suivante
         ? <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href={`#/grandir/serie/${niv}/${+gi + 1}`}>Série suivante : {suivante.titre} <Icone nom="chevron" taille={18} /></a>
         : <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href="#/grandir/enseignements">Voir les autres niveaux</a>}

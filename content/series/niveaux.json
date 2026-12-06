@@ -983,7 +983,7 @@
    "id": "maturite-5",
    "nom": "Maturité 5",
    "sous_titre": "L'islam de A à Z",
-   "description": "Tout ce que le chrétien doit savoir sur l'islam, de A à Z : l'Arabie avant l'islam, les symboles et le nom d'Allah, la vie de Mahomet, le Coran et sa mise par écrit, les hadiths, les piliers, la vie quotidienne, la femme, le paradis, le djihad, les courants de l'islam, Issa du Coran et Jésus de l'Évangile, les techniques des débats, et enfin comment évangéliser, accueillir et suivre nos amis musulmans. Pour ne plus avoir peur, et pour annoncer Christ avec vérité et amour.",
+   "description": "Connaître l'islam à partir de ses propres sources, pour perdre la peur, comprendre les musulmans et leur présenter l'Évangile. Tout le plan est visible ; les leçons s'ouvrent au fur et à mesure qu'elles sont prêtes.",
    "parcours": [],
    "enseignements": [
     "islam-2-1-le-coran-se-presente",
@@ -991,12 +991,346 @@
    ],
    "groupes": [
     {
-     "titre": "L'islam de A à Z : la nouvelle série (en construction)",
-     "description": "Connaître l'islam à partir de ses propres sources, pour perdre la peur, comprendre les musulmans et leur présenter l'Évangile. Les leçons s'ajoutent une à une.",
+     "titre": "Partie 0 · Avant de commencer",
+     "description": "Pourquoi cette série existe, dans quel esprit elle est écrite, et comment lire les sources de l'islam sans les déformer.",
+     "plan": [
+      {
+       "titre": "Introduction : pourquoi cette série, n'ayez pas peur, lire sans déformer",
+       "id": null
+      }
+     ],
+     "enseignements": []
+    },
+    {
+     "titre": "Partie 1 · L'islam que vous croisez chaque jour",
+     "description": "Ce que tu vois chaque jour chez tes voisins : la prière, les ablutions, les fêtes, les marabouts, les confréries, les piliers.",
+     "plan": [
+      {
+       "titre": "Comment l'islam s'est répandu dans le monde",
+       "id": null
+      },
+      {
+       "titre": "La prière musulmane : ce que disent les mots",
+       "id": null
+      },
+      {
+       "titre": "Ablutions, pur et impur, toilettes : un monde de règles",
+       "id": null
+      },
+      {
+       "titre": "Ramadan et Tabaski : ce que cachent les deux grandes fêtes",
+       "id": null
+      },
+      {
+       "titre": "Marabouts, amulettes et eau du Coran",
+       "id": null
+      },
+      {
+       "titre": "Les confréries soufies : l'islam des saints et des chapelets",
+       "id": null
+      },
+      {
+       "titre": "Sunnites, chiites et les autres",
+       "id": null
+      },
+      {
+       "titre": "Les cinq piliers, et le pèlerinage que vous ne voyez pas",
+       "id": null
+      }
+     ],
+     "enseignements": []
+    },
+    {
+     "titre": "Partie 2 · Les livres de l'islam",
+     "description": "Le Coran, les hadiths, la vie de Mahomet : comment ces livres se présentent, comment ils ont été écrits, et comment on les lit.",
+     "plan": [
+      {
+       "titre": "Comment le Coran se présente",
+       "id": "islam-2-1-le-coran-se-presente"
+      },
+      {
+       "titre": "Réciter avant de comprendre",
+       "id": null
+      },
+      {
+       "titre": "Comment le Coran a été mis par écrit",
+       "id": null
+      },
+      {
+       "titre": "Plusieurs lectures du Coran",
+       "id": null
+      },
+      {
+       "titre": "L'abrogation et les versets disparus",
+       "id": null
+      },
+      {
+       "titre": "Des récits plus anciens dans le Coran",
+       "id": null
+      },
+      {
+       "titre": "Les hadiths : la deuxième source de l'islam",
+       "id": null
+      },
+      {
+       "titre": "La Sira : ce que l'on sait de la vie de Mahomet, et comment",
+       "id": null
+      },
+      {
+       "titre": "Les savants et les écoles de droit",
+       "id": null
+      }
+     ],
      "enseignements": [
-      "islam-2-1-le-coran-se-presente",
+      "islam-2-1-le-coran-se-presente"
+     ]
+    },
+    {
+     "titre": "Partie 3 · Mahomet selon ses propres sources",
+     "description": "La vie de Mahomet racontée par les sources musulmanes elles-mêmes, de sa jeunesse à sa mort.",
+     "plan": [
+      {
+       "titre": "Pourquoi chaque détail de sa vie compte",
+       "id": null
+      },
+      {
+       "titre": "Jeunesse : un orphelin, un moine chrétien et une riche veuve",
+       "id": null
+      },
+      {
+       "titre": "La première révélation",
+       "id": null
+      },
+      {
+       "titre": "La Mecque : persécution, exil et versets discutés",
+       "id": null
+      },
+      {
+       "titre": "Le voyage nocturne : de La Mecque au ciel",
+       "id": null
+      },
+      {
+       "titre": "Médine : le prophète devient chef",
+       "id": null
+      },
+      {
+       "titre": "Les batailles et les expéditions",
+       "id": null
+      },
+      {
+       "titre": "Les mariages de Mahomet",
+       "id": null
+      },
+      {
+       "titre": "La mort de Mahomet",
+       "id": null
+      }
+     ],
+     "enseignements": []
+    },
+    {
+     "titre": "Partie 4 · Le monde invisible de l'islam",
+     "description": "Allah, les anges, les djinns, le destin, la fin des temps, la tombe, le paradis et l'enfer.",
+     "plan": [
+      {
+       "titre": "Allah, ses 99 noms, et le nom qui manque",
+       "id": null
+      },
+      {
+       "titre": "Allah est-il le Dieu de la Bible ?",
+       "id": null
+      },
+      {
+       "titre": "Anges, djinns et le « compagnon » invisible",
+       "id": null
+      },
+      {
+       "titre": "Le destin : « c'était écrit »",
+       "id": null
+      },
+      {
+       "titre": "La fin des temps : le Mahdi, l'Antéchrist et le retour de Jésus",
+       "id": null
+      },
+      {
+       "titre": "La tombe, la balance et le pont",
+       "id": null
+      },
+      {
+       "titre": "Le paradis et l'enfer",
+       "id": null
+      }
+     ],
+     "enseignements": []
+    },
+    {
+     "titre": "Partie 5 · La loi musulmane et la vie en société",
+     "description": "La charia, le non-musulman, le jihad, l'apostasie, la femme, le mariage, les esclaves, la parole, la communauté.",
+     "plan": [
+      {
+       "titre": "Qu'est-ce que la charia ?",
+       "id": null
+      },
+      {
+       "titre": "Le non-musulman dans la loi musulmane",
+       "id": null
+      },
+      {
+       "titre": "Le jihad",
+       "id": null
+      },
+      {
+       "titre": "Apostasie et blasphème",
+       "id": null
+      },
+      {
+       "titre": "La femme dans les textes de l'islam",
+       "id": null
+      },
+      {
+       "titre": "Mariage, divorce et polygamie",
+       "id": null
+      },
+      {
+       "titre": "Aïcha et le mariage des fillettes",
+       "id": "islam-5-7-aicha"
+      },
+      {
+       "titre": "Maîtres, esclaves et captives",
+       "id": null
+      },
+      {
+       "titre": "Le vrai et le faux dans la parole",
+       "id": null
+      },
+      {
+       "titre": "La force de la communauté",
+       "id": null
+      }
+     ],
+     "enseignements": [
       "islam-5-7-aicha"
      ]
+    },
+    {
+     "titre": "Partie 6 · Jésus, la Bible et la croix",
+     "description": "Ce que le Coran dit de Jésus, de Marie, de la croix, et ce que l'islam dit de la Bible.",
+     "plan": [
+      {
+       "titre": "Le Jésus du Coran",
+       "id": null
+      },
+      {
+       "titre": "Marie dans le Coran",
+       "id": null
+      },
+      {
+       "titre": "« Fils de Dieu » : ce que l'islam refuse vraiment",
+       "id": null
+      },
+      {
+       "titre": "La croix",
+       "id": null
+      },
+      {
+       "titre": "La Bible a-t-elle été falsifiée ?",
+       "id": null
+      },
+      {
+       "titre": "Mahomet annoncé dans la Bible ?",
+       "id": null
+      },
+      {
+       "titre": "Les prophètes en commun : des ponts vers l'Évangile",
+       "id": null
+      }
+     ],
+     "enseignements": []
+    },
+    {
+     "titre": "Partie 7 · La grande question : le salut",
+     "description": "Comment on est sauvé selon l'islam, pourquoi il n'y a pas d'assurance, et la réponse de l'Évangile.",
+     "plan": [
+      {
+       "titre": "Comment on est sauvé selon l'islam",
+       "id": null
+      },
+      {
+       "titre": "Pas d'assurance, même pour Mahomet",
+       "id": null
+      },
+      {
+       "titre": "Le sacrifice sans le pardon",
+       "id": null
+      },
+      {
+       "titre": "La réponse de l'Évangile",
+       "id": null
+      }
+     ],
+     "enseignements": []
+    },
+    {
+     "titre": "Partie 8 · Vivre côte à côte",
+     "description": "Mariage mixte, fêtes, viande, salutations : vivre avec ses voisins musulmans, et se souvenir de ce qui a fait souffrir.",
+     "plan": [
+      {
+       "titre": "Le mariage mixte : ce que dit la loi musulmane",
+       "id": null
+      },
+      {
+       "titre": "Ce que les parents chrétiens doivent savoir",
+       "id": null
+      },
+      {
+       "titre": "Fêtes, viande et salutations",
+       "id": null
+      },
+      {
+       "titre": "Quand l'islam a fait souffrir",
+       "id": null
+      }
+     ],
+     "enseignements": []
+    },
+    {
+     "titre": "Partie 9 · Parler à un musulman et accompagner",
+     "description": "Le cœur avant la méthode, les sujets à aborder dans l'ordre, les objections, et l'accompagnement d'un musulman qui suit Jésus.",
+     "plan": [
+      {
+       "titre": "Le cœur avant la méthode",
+       "id": null
+      },
+      {
+       "titre": "Partir de ce qu'il croit déjà",
+       "id": null
+      },
+      {
+       "titre": "Par quels sujets commencer ? Le chemin de la conversation",
+       "id": null
+      },
+      {
+       "titre": "Répondre aux grandes objections",
+       "id": null
+      },
+      {
+       "titre": "Les erreurs à éviter",
+       "id": null
+      },
+      {
+       "titre": "Rêves et visions",
+       "id": null
+      },
+      {
+       "titre": "Accompagner un musulman qui suit Jésus",
+       "id": null
+      },
+      {
+       "titre": "Quand un chrétien devient musulman",
+       "id": null
+      }
+     ],
+     "enseignements": []
     }
    ]
   }
