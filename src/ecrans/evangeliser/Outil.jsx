@@ -11,6 +11,7 @@ import { partager } from '../../outils/partage.js';
 import { Presentation } from '../../composants/Presentation.jsx';
 import { LienVideo } from '../../composants/LienVideo.jsx';
 import { compter } from '../../donnees/mesure.js';
+import { FinEvangile } from '../../composants/DonnerSaVie.jsx';
 
 // Outil d'évangélisation en images (ex. « Le cœur de l'homme ») : une seule étape à la fois.
 // On écoute l'étape ; « Suivant » ne s'active que lorsque la voix a fini. L'étape suivante reste cachée jusque-là.
@@ -34,7 +35,7 @@ export function Outil({ id }) {
   const vid = `${id}-${ordre || ''}-e${k}`;
   const va = useVoixActive(vid);
   const ici = v.id === vid;
-  const lue = lues.includes(k) || !v.disponible || v.muet;   // sans voix : on lit à son rythme, rien ne bloque
+  const lue = lues.includes(k) || !v.disponible || v.muet || (priere && !o?.decision);   // sans voix : on lit à son rythme, rien ne bloque
 
   useEffect(() => { if (ici && v.termine) setLues((l) => (l.includes(k) ? l : [...l, k])); }, [v.termine, v.id]);
   // Sans voix sur le téléphone : on laisse le temps de lire le texte.
@@ -74,7 +75,7 @@ export function Outil({ id }) {
 
       <div class="etape-commandes etape-commandes--collant">
         <button class="rond rond--grand" disabled={k === 0} onClick={() => aller(k - 1)} aria-label="Étape précédente"><Icone nom="precedent" taille={24} /></button>
-        {v.disponible && (ici && v.lecture
+        {v.disponible && !(priere && !o.decision) && (ici && v.lecture
           ? <button class="bouton bouton--contour" onClick={pauseVoix}><Icone nom="pause" taille={20} /> Pause</button>
           : ici && !v.termine
             ? <button class="bouton bouton--contour" onClick={reprendreVoix}><Icone nom="lecture" taille={20} /> Reprendre</button>
@@ -105,15 +106,16 @@ export function Outil({ id }) {
             </>
           )}
         </section>
-      ) : (
+      ) : o.decision ? (
         <section class="carte bloc priere-modele" key={vid}>
-          <h3 {...va(0)}><span class="ligne__icone"><Icone nom="priere" /></span> {o.decision ? 'Prière' : 'Prière pour recevoir Jésus'}</h3>
+          <h3 {...va(0)}><span class="ligne__icone"><Icone nom="priere" /></span> Prière</h3>
           <p class="ligne__desc">Prions ensemble. Répète après moi, du fond de ton cœur.</p>
           <p {...va(1)}><em>{o.priere}</em></p>
         </section>
-      )}
+      ) : null}
 
-      {priere && lue && <>
+      {priere && !o.decision && <FinEvangile source={o.id} />}
+      {priere && o.decision && lue && <>
         <BoutonDecision o={o} p={p} fait={fait} setFait={setFait} style="width:100%;margin-top:12px" classe="bouton bouton--or" />
         <section class="carte bloc article" style="margin-top:12px">
           <h3>Et maintenant ?</h3>
@@ -121,6 +123,8 @@ export function Outil({ id }) {
           <a class="bouton bouton--plein" href="#/grandir/enseignement/affermissement-1-le-salut" style="width:100%">Grandir : « Le salut, ce que Dieu a fait pour toi »</a>
           <a class="bouton bouton--contour" href="#/grandir/nouveau-converti" style="width:100%;margin-top:8px">Commencer le parcours « Nouveau converti »</a>
         </section>
+      </>}
+      {priere && lue && <>
         {o.video && <LienVideo url={o.video} auteur={o.video_auteur} />}
         {o.source && <p class="source-mention">{o.source}</p>}
       </>}
@@ -131,8 +135,9 @@ export function Outil({ id }) {
       </div>
       {diapo && <Presentation id={o.id} titre={o.titre} fermer={() => setDiapo(false)}
         diapos={[...liste.map((x) => ({ image: x.image, titre: x.titre, blocs: [{ texte: x.titre.replace(/^\d+\.\s*/, '') + '.' }, ...x.texte.map((t) => ({ texte: t })), ...x.versets.map((r) => ({ reference: r }))] })),
-          { image: liste[nb - 1].image, titre: o.decision ? 'Prière' : 'Prière pour recevoir Jésus', blocs: [{ texte: 'Prions ensemble. Répète après moi, du fond de ton cœur.' }, { texte: o.priere }] }]}
-        finale={<BoutonDecision o={o} p={p} fait={fait} setFait={setFait} style="width:100%;margin:8px 0" classe="bouton bouton--or" />} />}
+          ...(o.decision ? [{ image: liste[nb - 1].image, titre: 'Prière', blocs: [{ texte: 'Prions ensemble. Répète après moi, du fond de ton cœur.' }, { texte: o.priere }] }] : [])]}
+        finale={o.decision ? <BoutonDecision o={o} p={p} fait={fait} setFait={setFait} style="width:100%;margin:8px 0" classe="bouton bouton--or" />
+          : <button class="bouton bouton--or" style="width:100%;margin:8px 0" onClick={() => { setDiapo(false); setLues(Array.from({ length: nb + 1 }, (_, i) => i)); setK(nb); setTimeout(() => document.getElementById('donner-sa-vie')?.scrollIntoView({ behavior: 'smooth' }), 150); }}><Icone nom="coeur" taille={20} /> Et toi, as-tu donné ta vie à Jésus ?</button>} />}
     </div>
   );
 }

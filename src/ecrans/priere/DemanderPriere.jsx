@@ -1,10 +1,12 @@
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { envoyerDemande, compter } from '../../donnees/mesure.js';
+import { route } from '../../outils/routeur.js';
 
 // « Demander la prière » : message envoyé à l'équipe de Yeshaya, qui prie (et répond si la personne le souhaite).
 export function DemanderPriere() {
-  const [f, setF] = useState({ texte: '', prenom: '', contact: '', repondre: false, accord: false });
+  const berger = route.valeur.params?.berger === '1';   // venu de « Je veux un berger » après avoir donné sa vie à Jésus
+  const [f, setF] = useState({ texte: berger ? 'Je viens de donner ma vie à Jésus. J\'aimerais qu\'une personne me suive et prie avec moi (un berger).' : '', prenom: '', contact: '', repondre: berger, accord: false });
   const [etat, setEtat] = useState(null);
   const maj = (k) => (e) => setF({ ...f, [k]: e.currentTarget.type === 'checkbox' ? e.currentTarget.checked : e.currentTarget.value });
   async function envoyer(e) {
@@ -25,7 +27,7 @@ export function DemanderPriere() {
   return (
     <div class="page">
       <section class="carte bloc" style="margin-top:12px">
-        <h3><span class="ligne__icone"><Icone nom="priere" /></span> Demander la prière</h3>
+        <h3><span class="ligne__icone"><Icone nom="priere" /></span> {berger ? 'Je veux un berger' : 'Demander la prière'}</h3>
         <p class="ligne__desc">Confie ton sujet de prière à l'équipe de Yeshaya. Nous prierons pour toi. Ton message n'est lu que par le responsable de l'application.</p>
         <form onSubmit={envoyer}>
           <label class="etiquette-champ" for="dp-texte">Ton sujet de prière</label>

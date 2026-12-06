@@ -1,3 +1,4 @@
+import { FinEvangile } from '../../composants/DonnerSaVie.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { CarteVerset } from '../../composants/Verset.jsx';
 import { BoutonLecture } from '../../composants/Audio.jsx';
@@ -41,6 +42,7 @@ export function Dialogue({ id }) {
         })}
       </div>
       {d.verset_a_partager && <><h2 class="titre-section">Le verset à partager</h2><CarteVerset reference={d.verset_a_partager} /></>}
+      <FinEvangile source={d.id} />
       <h2 class="titre-section">Autres situations</h2>
       <div class="liste">
         {DIALOGUES.filter((x) => x.id !== d.id).map((x) => (

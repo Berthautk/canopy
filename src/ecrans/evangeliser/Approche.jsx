@@ -6,6 +6,7 @@ import { APPROCHES } from '../../donnees/contenu.js';
 import { useState } from 'preact/hooks';
 import { Presentation } from '../../composants/Presentation.jsx';
 import { arreterVoix } from '../../audio/voix.js';
+import { FinEvangile } from '../../composants/DonnerSaVie.jsx';
 
 // Approche d'évangélisation pour un public donné : comprendre, comment s'y prendre, objections, dialogue écoutable.
 export function Approche({ id }) {
@@ -76,6 +77,7 @@ export function Approche({ id }) {
       </>}
 
       {a.versets?.length > 0 && <><h2 class="titre-section">Versets utiles</h2><div class="liste">{a.versets.map((r) => <CarteVerset reference={r} />)}</div></>}
+      <FinEvangile source={a.id} />
       <a class="carte ligne" href="#/evangeliser/outil/outil-coeur-de-l-homme" style="margin-top:14px">
         <span class="ligne__icone"><Icone nom="coeur" /></span>
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">Présenter l'Évangile : « Le cœur de l'homme »</span>

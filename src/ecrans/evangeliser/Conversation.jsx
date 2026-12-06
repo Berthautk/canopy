@@ -1,3 +1,4 @@
+import { FinEvangile } from '../../composants/DonnerSaVie.jsx';
 import { useState, useEffect, useRef } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { CarteVerset } from '../../composants/Verset.jsx';
@@ -93,16 +94,8 @@ export function Conversation({ id }) {
         ? <div class="conv__choix" role="group" aria-label="Ta réponse"><p class="conv__a-toi"><Icone nom="info" taille={18} /> À toi de répondre : touche ta réponse</p>{cour.choix.map((ch) => <button class="bouton bouton--plein" onClick={() => repondre(ch)}>{ch.texte}</button>)}</div>
         : <p class="ligne__desc" style="text-align:center;margin-top:8px">{v.disponible && !v.muet ? (etape === 0 && !ici ? 'Touche « Écouter » pour commencer.' : 'Les réponses apparaîtront quand la voix aura fini.') : 'Lis le message ; les réponses apparaissent dans un instant.'}</p>)}
 
-      {cour.fin === 'priere' && lu && <>
-        {p.decision
-          ? <p class="carte bloc" style="text-align:center;margin-top:12px"><Icone nom="verifie" /> Tu as noté le {new Date(p.decision).toLocaleDateString('fr-FR')} que tu as donné ta vie à Jésus. Bienvenue dans la famille de Dieu !</p>
-          : <button class="bouton bouton--or" style="width:100%;margin-top:12px" onClick={() => { noterDecision(c.id); notifier('Bienvenue dans la famille de Dieu !'); }}><Icone nom="coeur" taille={20} /> J'ai prié pour recevoir le Seigneur Jésus</button>}
-        <section class="carte bloc article" style="margin-top:12px">
-          <h3>Et maintenant ?</h3>
-          {c.apres.map((t) => <p>{t}</p>)}
-          <a class="bouton bouton--plein" href="#/grandir/nouveau-converti" style="width:100%">Commencer le parcours « Nouveau converti »</a>
-        </section>
-      </>}
+      {cour.fin === 'priere' && lu && <FinEvangile source={c.id} depart="non" />}
+      {cour.fin === 'pas-encore' && lu && <FinEvangile source={c.id} />}
       {cour.fin === 'pas-encore' && lu && <a class="bouton bouton--contour" href="#/grandir/decouvrir-jesus" style="width:100%;margin-top:10px">Découvrir Jésus (10 leçons)</a>}
       {etape > 0 && <button class="lien" style="display:block;margin:16px auto 0" onClick={recommencer}>Recommencer la conversation</button>}
       {cour.fin && <p class="source-mention">{c.source}</p>}
