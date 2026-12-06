@@ -36,15 +36,15 @@ export function Conversation({ id }) {
   const etape = hist.length - 1, cour = c?.noeuds[hist[etape].n];
   const vid = `${id}-${etape}`;
   const va = useVoixActive(vid);
-  const ici = v.id === vid, lu = lus.includes(etape);
+  const ici = v.id === vid, lu = lus.includes(etape) || !v.disponible || v.muet;
 
   useEffect(() => { if (ici && v.termine) setLus((l) => (l.includes(etape) ? l : [...l, etape])); }, [v.termine, v.id]);
   useEffect(() => {
-    if (!c || v.disponible || lu) return;
+    if (!c || (v.disponible && !v.muet) || lu) return;
     const n = cour.dit.map((t) => (typeof t === 'string' ? t : '')).join(' ').length + ((cour.versets || []).length + cour.dit.filter((t) => typeof t !== 'string').length) * 150;
     const t = setTimeout(() => setLus((l) => [...l, etape]), Math.max(2500, (n / 16) * 1000));
     return () => clearTimeout(t);
-  }, [etape]);
+  }, [etape, v.muet, v.disponible]);
   useEffect(() => { if (etape) setTimeout(() => bas.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 60); if (cour?.fin) compter('conversation-fin', id + ':' + cour.fin); }, [etape]);
   useEffect(() => () => arreterVoix(), []);
   if (!c) return <div class="page"><p class="ligne__desc">Contenu introuvable.</p></div>;

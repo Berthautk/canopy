@@ -17,7 +17,7 @@ export function Presentation({ id, titre, diapos, fermer, finale, surEtape }) {
   // « fini » ne vaut que pour la diapo en cours (évite qu'un double appui saute une image).
   const [lue, setLue] = useState(-1);
   useEffect(() => { if (ici && v.termine) setLue(k); }, [v.termine, v.id]);
-  const fini = !v.disponible || lue === k;
+  const fini = !v.disponible || v.muet || lue === k;   // sans voix sur le téléphone : on lit à son rythme, rien ne bloque
   const derniere = k === diapos.length - 1;
 
   useEffect(() => { if (v.disponible) lireAVoixHaute(vid, d.blocs); surEtape?.(k); }, [k]);

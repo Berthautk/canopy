@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icone } from './Icone.jsx';
-import { voix, lireAVoixHaute, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, decrireVoix, VITESSES_VOIX, positionVoix, reprendreDepuisMemoire } from '../audio/voix.js';
+import { voix, lireAVoixHaute, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, decrireVoix, essayerVoix, VITESSES_VOIX, positionVoix, reprendreDepuisMemoire } from '../audio/voix.js';
 import { lecteur } from '../audio/lecteur.js';
 import { useSignal } from '../outils/signal.js';
 
@@ -17,7 +17,6 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
     if (!ref.current || typeof IntersectionObserver === 'undefined') return;
     const o = new IntersectionObserver(([e]) => setHorsVue(!e.isIntersecting && e.boundingClientRect.top < 0)); o.observe(ref.current); return () => o.disconnect();
   }, [actif]);
-  if (!v.disponible) return null;
   const memoire = !actif ? positionVoix(id) : null;
   return (
     <>
@@ -35,7 +34,7 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
         <button class="barre-ecoute__lancer" onClick={() => lancer(() => lireAVoixHaute(id, blocs))}>
           <span class="btn-lecture" style="width:44px;height:44px"><Icone nom="lecture" taille={20} /></span>
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">{titre}</span>
-            <span class="ligne__desc">Lecture à voix haute · voix de synthèse du téléphone</span></span>
+            <span class="ligne__desc">{v.muet ? 'Lecture guidée du texte · sans voix sur ce téléphone' : 'Lecture à voix haute · voix de synthèse du téléphone'}</span></span>
         </button>
       )) : (
         <>
@@ -53,7 +52,8 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
             </span>
           </div>
           <p class="ligne__desc" style="margin:6px 0 0">La pause garde ta place : « Lecture » reprend exactement là où tu t'es arrêté.</p>
-          {v.aucuneVoixFr && <p class="ligne__desc">Aucune voix française trouvée : dans les réglages du téléphone, installez la voix française de « Synthèse vocale ».</p>}
+          {v.muet && <p class="ligne__desc">Ce téléphone n'a pas de voix de lecture : le texte défile et se colore à ton rythme de lecture. La pause, « précédent » et « suivant » marchent comme d'habitude.{typeof speechSynthesis !== 'undefined' && <> <button class="lien" onClick={essayerVoix}>Essayer avec la voix</button></>}</p>}
+          {v.aucuneVoixFr && !v.muet && <p class="ligne__desc">Aucune voix française trouvée : dans les réglages du téléphone, installez la voix française de « Synthèse vocale ».</p>}
         </>
       )}
     </section>

@@ -34,16 +34,16 @@ export function Outil({ id }) {
   const vid = `${id}-${ordre || ''}-e${k}`;
   const va = useVoixActive(vid);
   const ici = v.id === vid;
-  const lue = lues.includes(k);
+  const lue = lues.includes(k) || !v.disponible || v.muet;   // sans voix : on lit à son rythme, rien ne bloque
 
   useEffect(() => { if (ici && v.termine) setLues((l) => (l.includes(k) ? l : [...l, k])); }, [v.termine, v.id]);
   // Sans voix sur le téléphone : on laisse le temps de lire le texte.
   useEffect(() => {
-    if (!o || v.disponible || lue) return;
+    if (!o || (v.disponible && !v.muet) || lue) return;
     const n = blocs.reduce((s, b) => s + (b.texte || '').length + (b.reference ? 160 : 0), 0);
     const t = setTimeout(() => setLues((l) => [...l, k]), Math.max(4000, (n / 14) * 1000));
     return () => clearTimeout(t);
-  }, [k, ordre]);
+  }, [k, ordre, v.muet, v.disponible]);
   useEffect(() => () => arreterVoix(), []);
   if (!o) return <div class="page"><p class="ligne__desc">Contenu introuvable.</p></div>;
 
@@ -82,7 +82,7 @@ export function Outil({ id }) {
         {!priere && <button class="bouton bouton--plein" disabled={!lue} onClick={() => aller(k + 1)}>
           <>Suivant <Icone nom="chevron" taille={20} /></></button>}
       </div>
-      {!lue && <p class="ligne__desc" style="text-align:center;margin:6px 0 0">{v.disponible ? '« Suivant » s\'active quand la voix a fini.' : 'Prends le temps de lire ; « Suivant » s\'active dans un instant.'}</p>}
+      {!lue && <p class="ligne__desc" style="text-align:center;margin:6px 0 0">{v.disponible && !v.muet ? '« Suivant » s\'active quand la voix a fini.' : 'Prends le temps de lire ; « Suivant » s\'active dans un instant.'}</p>}
 
       {!priere ? (
         <section class="carte etape-outil etape-outil--scene" key={vid} data-sans-defilement>
