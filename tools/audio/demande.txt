@@ -1,5 +1,5 @@
 # Demande d'audios. Modifier ce fichier (depuis GitHub, sur téléphone) lance la fabrication des mp3.
-# Relance après relecture des 40 textes de Fondations (6 déc.)
+# Relance après correction du rangement des audios (6 déc.)
 # Voix retenues : fr_FR-siwis-medium (femme) · fr_FR-gilles-low (homme) · fr_FR-upmc-medium
 voix: fr_FR-siwis-medium fr_FR-gilles-low fr_FR-upmc-medium
 lenteur: 1.25
