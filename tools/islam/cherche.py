@@ -17,10 +17,10 @@ def main(a):
         n = 0
         for h in charge(a[1], langue):
             # Muslim : la numérotation standard (1422a, 1422b…) est dans arabicnumber (1422.01…)
-            ok = int(float(h['arabicnumber'])) == int(a[2]) if a[1] == 'muslim' else h['hadithnumber'] == int(a[2])
+            ok = int(float(h.get('arabicnumber') or 0)) == int(a[2]) if a[1] == 'muslim' else h['hadithnumber'] == int(a[2])
             if ok:
                 n += 1; g = '; '.join(f"{x['name']}: {x['grade']}" for x in h.get('grades', []))
-                print(a[1], h['arabicnumber'], h.get('reference', ''), g, '\n', h['text'])
+                print(a[1], h.get('arabicnumber'), h.get('reference', ''), g, '\n', h['text'])
         if not n: print('introuvable')
     elif a[0] == 'q':
         for v in json.load(open(f'{D}/coran-fr.json'))['quran']:
@@ -30,6 +30,6 @@ def main(a):
         n = 0
         for h in charge(a[1]):
             if all(w.lower() in h['text'].lower() for w in a[2].split()):
-                print(h['arabicnumber'], '|', h['text'][:260]); n += 1
+                print(h.get('arabicnumber'), '|', h['text'][:260]); n += 1
                 if n >= 15: break
 main(sys.argv[1:])

@@ -1,0 +1,72 @@
+# Brief : écrire une leçon de « L'islam de A à Z » (Maturité 5)
+
+Tu écris UN enseignement complet pour l'application Yeshaya, à partir d'une leçon-squelette du document `/tmp/claude-0/src-islam/doc-claudeai.md` (ligne de départ donnée dans ta mission). Le squelette fait 600 à 1500 mots. **Tu ne retires rien. Tu étoffes**, jusqu'à **3500 à 5000 mots** (lecture 25 à 35 minutes).
+
+## Le but de la série
+Faire connaître l'islam à partir de ses propres sources (Coran, hadiths, biographie de Mahomet) pour que le chrétien perde sa peur, comprenne les musulmans, ait de la compassion et sache présenter l'Évangile. Douceur et respect, mais dans la vérité. Le lecteur est un frère ou une sœur du Nord-Cameroun, sur un téléphone, qui écoute souvent le texte à voix haute.
+
+## Ce qu'on attend (le niveau)
+Le chrétien qui écoute doit se dire : « Je ne savais pas ça. » Donc :
+- Sur le thème, tu dis **tout ce qu'un chrétien devrait savoir** : le contexte, l'histoire, les textes exacts, les débats entre musulmans, les objections, ce que les musulmans en vivent.
+- Tu creuses ce qui n'est pas creusé d'habitude. Tu ne répètes pas ce que tout chrétien sait déjà (« les musulmans prient cinq fois par jour »).
+- Tu restes vrai et précis. Aucune généralité vague.
+
+## Le modèle d'écriture : UB David (ubdavid.org)
+- **L'introduction commence par une accroche** : une scène de la vie d'ici (le taxi, le marché, la classe, le quartier, une conversation avec un voisin musulman), ou une question qui touche, ou un fait étonnant. Jamais par une définition.
+- Ensuite, un enseignement **par points** (5 à 7 sections). Chaque section a un titre court, puis des **sous-titres** (« # ... ») qui découpent la section en petites étapes. Un sous-titre toutes les 120 à 250 mots.
+- On avance **verset par verset, texte par texte** : on lit le texte, on l'explique phrase par phrase, on le redit autrement (sans écrire « en d'autres termes »), on donne un exemple d'ici, puis on applique.
+- Les sous-titres sont des phrases ou des mots complets, sans abréviation.
+- On revient sur l'idée principale à la fin de chaque section, en une ou deux phrases.
+- La dernière section s'appelle « Pour le chrétien » : quoi faire, quoi dire, quoi ne pas faire. Elle termine par un appel clair et doux.
+- Il y a toujours un moment de compassion : ce que ressent la personne musulmane concernée.
+
+## Règles de langue (obligatoires, voir design/documentation/Style-Yeshaya.md)
+1. Phrases courtes, quinze mots en moyenne, vingt-cinq au maximum. **Chaque phrase finit par un point** (ou « ? » ou « ! »). Le téléphone fait une pause à chaque point.
+2. Mots simples, comme à un ami. Tout mot arabe ou savant est expliqué tout de suite.
+3. On dit puis on redit autrement.
+4. Exemples de la vie d'ici, jamais d'ailleurs.
+5. **Les questions sont des phrases entières**, qui finissent par « ? », car le téléphone les lit.
+6. Pas de phrase à tiroirs, pas d'incises empilées.
+7. Écris les chiffres et les noms de façon lisible à l'oreille : « neuf ans », « Sourate 65, verset 4 », « le recueil de Bukhari, numéro 5133 ». Pas de symboles (ni emoji, ni flèche, ni « → »).
+8. Le niveau de lisibilité mesuré par `node tools/lisibilite.mjs <id>` doit être **75 ou plus**. Corrige les phrases signalées.
+
+## Les trois sortes d'informations (toujours séparées, dites avec des mots)
+- **Ce que disent les sources.** Tu écris par exemple : « Voici ce que dit le recueil de Bukhari. » ou « Voici ce que dit le Coran. » avec la référence.
+- **Un témoignage.** « Voici ce que raconte une personne. » Ce n'est jamais une règle pour tous.
+- **À vérifier.** Ce qui circule sans preuve. Tu le dis, et tu ne le présentes jamais comme un fait.
+Ne jamais écrire « les musulmans sont… » ou « les musulmans font… ». Écrire : « le texte dit… », « certains musulmans… », « beaucoup de musulmans pensent… ». Aucune moquerie, aucune insulte, jamais. Mahomet est nommé « Mahomet » ou « le Prophète des musulmans ».
+
+## Vérification des citations (règle la plus importante)
+**Tu ne cites rien de mémoire.** Chaque hadith et chaque verset du Coran est lu dans les sources locales avec l'outil `tools/islam/cherche.py` (lis son en-tête) :
+- `python3 tools/islam/cherche.py h bukhari 5133` (anglais) ou `... h bukhari 5133 fr` (français). Livres : bukhari, muslim, tirmidhi, abudawud, nasai, ibnmajah. Le numéro est le numéro standard utilisé par les musulmans (sunnah.com). Pour Muslim, c'est le numéro du type « 1422 ». L'outil montre aussi les degrés d'authenticité quand ils existent (surtout Abu Dawud, Tirmidhi).
+- `python3 tools/islam/cherche.py q 65 4` : le Coran en français (traduction Hamidullah).
+- `python3 tools/islam/cherche.py g bukhari "mots anglais"` : retrouver un hadith par des mots.
+Si le squelette donne un numéro qui ne correspond pas au texte, **tu corriges le numéro** (ou tu retires la citation). Si tu ne peux pas vérifier, tu écris « selon la tradition » sans numéro, ou tu retires. **Tu n'inventes jamais une citation, un numéro, un chiffre, un nom de savant ou une date.** Les faits d'histoire, tu ne les donnes que si tu en es sûr. Dans le doute : « les historiens ne sont pas d'accord » ou tu retires.
+Citation : tu donnes le texte simplifié en français oral, fidèle au sens, entre guillemets, suivi de la référence dite à voix haute : « (Coran, sourate 4, verset 24) » ou « (Bukhari, numéro 5133) ». Tu précises le degré d'authenticité quand il est connu et utile.
+Quand les savants musulmans lisent un texte autrement que toi, tu le dis.
+
+## Les versets de la Bible
+Dans les listes d'items du constructeur, une ligne `@Jean 3:16` affiche le verset (Segond) dans l'application. Utilise des noms de livres complets (« Jean », « 1 Corinthiens », « Éphésiens »). Mets aussi les références de la section dans la liste `refs` de `sec()`. Les paroles de la Bible citées dans un paragraphe doivent être exactes (vérifie avec l'outil Bible du projet si besoin, sinon cite seulement par référence avec `@`).
+
+## Structure du fichier
+Utilise `tools/islam/construire.py` (lis son en-tête). Le fichier est écrit dans `content/enseignements/islam-az/<id>.json`.
+- `id` : `islam-<partie>-<numéro>-<mot-clé>`, par exemple `islam-5-7-aicha`.
+- `resume` : 2 phrases qui donnent envie.
+- `base` : un verset biblique.
+- `image` : choisis dans `public/assets/` un fichier .webp qui existe (ls pour vérifier), en commençant par `/assets/`.
+- `objectifs` : 4 phrases qui commencent par un verbe (« Comprendre… »).
+- `intro` : accroche + annonce du plan, 150 à 250 mots.
+- `sections` : 5 à 7, comme dit plus haut.
+- `sujets` : 3 à 5 sujets de prière du style « Prions afin que… », avec référence biblique entre parenthèses.
+- `questions` : 8 à 10, trois choix, une seule bonne réponse, `reponse` = index (0, 1 ou 2) **en variant la place de la bonne réponse**, explication courte, `section` = numéro de la section.
+- `devoir` : 4 à 5 tâches pratiques.
+
+## Contrôles avant de rendre
+1. `node tools/verifier-contenu.mjs` : 0 erreur.
+2. `node tools/lisibilite.mjs <id>` : 75 ou plus.
+3. Compte de mots : 3500 à 5000.
+4. Chaque citation du Coran et des hadiths a été lue avec `cherche.py`.
+5. Aucune phrase sans point final. Aucune question qui ne soit une phrase entière.
+
+## Ce que tu rends
+Un message court : le nombre de mots, la note de lisibilité, la liste des citations que tu as **corrigées ou retirées** par rapport au squelette (avec la raison), et les points que tu as laissés à vérifier. Ne fais aucun commit : je m'en charge.
