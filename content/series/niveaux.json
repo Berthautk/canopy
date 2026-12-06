@@ -986,105 +986,13 @@
    "description": "Tout ce que le chrétien doit savoir sur l'islam, de A à Z : l'Arabie avant l'islam, les symboles et le nom d'Allah, la vie de Mahomet, le Coran et sa mise par écrit, les hadiths, les piliers, la vie quotidienne, la femme, le paradis, le djihad, les courants de l'islam, Issa du Coran et Jésus de l'Évangile, les techniques des débats, et enfin comment évangéliser, accueillir et suivre nos amis musulmans. Pour ne plus avoir peur, et pour annoncer Christ avec vérité et amour.",
    "parcours": [],
    "enseignements": [
-    "enseignement-origine-islam",
-    "islam-01-arabie-avant-islam",
-    "islam-22-symboles",
-    "islam-02-mahomet-hira",
-    "islam-03-mahomet-medine",
-    "islam-03b-medine-batailles",
-    "islam-04-mahomet-mort",
-    "islam-05-revelation",
-    "islam-06-coran",
-    "islam-07-coran-ecrit",
-    "islam-08-hadiths",
-    "islam-09-piliers",
-    "islam-10-vie-quotidienne",
-    "islam-11-femme",
-    "islam-12-paradis-enfer",
-    "islam-13-djihad",
-    "islam-26-mensonge",
-    "islam-14-courants",
-    "islam-15-jesus-coran",
-    "islam-23-issa-jesus",
-    "islam-16-allah-dieu",
-    "islam-17-coran-bible",
-    "islam-18-comprendre",
-    "islam-19-objections",
-    "islam-24-dawa",
-    "islam-20-evangeliser",
-    "islam-21-accueillir",
-    "islam-25-suivi",
-    "enseignement-mariage-chretien-musulman"
+    "islam-2-1-le-coran-se-presente",
+    "islam-5-7-aicha"
    ],
    "groupes": [
     {
-     "titre": "Les origines et le prophète",
-     "description": "Le monde où l'islam est né, la vie de Mahomet de sa naissance à sa mort, et la manière dont il recevait ses « révélations ».",
-     "enseignements": [
-      "enseignement-origine-islam",
-      "islam-01-arabie-avant-islam",
-      "islam-22-symboles",
-      "islam-02-mahomet-hira",
-      "islam-03-mahomet-medine",
-      "islam-03b-medine-batailles",
-      "islam-04-mahomet-mort",
-      "islam-05-revelation"
-     ]
-    },
-    {
-     "titre": "Le Coran et les hadiths",
-     "description": "Ce qu'est le Coran, comment il a été mis par écrit, et le rôle des hadiths dans la vie du musulman.",
-     "enseignements": [
-      "islam-06-coran",
-      "islam-07-coran-ecrit",
-      "islam-08-hadiths"
-     ]
-    },
-    {
-     "titre": "La foi et la vie du musulman",
-     "description": "Les piliers, la vie quotidienne réglée par la loi, la femme, le paradis et l'enfer.",
-     "enseignements": [
-      "islam-09-piliers",
-      "islam-10-vie-quotidienne",
-      "islam-11-femme",
-      "islam-12-paradis-enfer"
-     ]
-    },
-    {
-     "titre": "Les visages de l'islam",
-     "description": "Le djihad et la violence ; sunnites, chiites, soufis, salafistes, et l'islam des marabouts en Afrique.",
-     "enseignements": [
-      "islam-13-djihad",
-      "islam-26-mensonge",
-      "islam-14-courants"
-     ]
-    },
-    {
-     "titre": "Face à face",
-     "description": "Jésus dans le Coran, Allah et le Dieu de la Bible, le Coran et la Bible comparés.",
-     "enseignements": [
-      "islam-15-jesus-coran",
-      "islam-23-issa-jesus",
-      "islam-16-allah-dieu",
-      "islam-17-coran-bible"
-     ]
-    },
-    {
-     "titre": "Aimer et évangéliser le musulman",
-     "description": "Comprendre son ami musulman, répondre à ses objections, lui annoncer Jésus, accueillir celui qui quitte l'islam.",
-     "enseignements": [
-      "islam-18-comprendre",
-      "islam-19-objections",
-      "islam-24-dawa",
-      "islam-20-evangeliser",
-      "islam-21-accueillir",
-      "islam-25-suivi",
-      "enseignement-mariage-chretien-musulman"
-     ]
-    },
-    {
-     "titre": "Islam de A à Z (version en préparation)",
-     "description": "Les leçons déjà écrites de la nouvelle série, avec les textes du Coran et des hadiths cliquables.",
+     "titre": "L'islam de A à Z : la nouvelle série (en construction)",
+     "description": "Connaître l'islam à partir de ses propres sources, pour perdre la peur, comprendre les musulmans et leur présenter l'Évangile. Les leçons s'ajoutent une à une.",
      "enseignements": [
       "islam-2-1-le-coran-se-presente",
       "islam-5-7-aicha"

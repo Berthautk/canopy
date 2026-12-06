@@ -186,7 +186,7 @@ export function Enseignements() {
 }
 
 // Les sujets que les lecteurs ouvrent le plus (d'après les statistiques anonymes de l'espace administrateur).
-const PLUS_LUS = ['enseignement-origine-islam', 'affermissement-1-le-salut', 'enseignement-religieux-ou-chretien', 'enseignement-chretien-et-copinage'];
+const PLUS_LUS = ['affermissement-1-le-salut', 'enseignement-religieux-ou-chretien', 'enseignement-chretien-et-copinage'];
 
 const ouvrirNiveau = (n) => { try { localStorage.setItem('yeshaya:niveau-grandir', n); } catch {} aller('grandir/enseignements'); };
 
