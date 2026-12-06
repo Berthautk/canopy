@@ -1,112 +1,55 @@
 {
  "id": "islam-0-introduction",
- "titre": "Introduction : pourquoi cette série",
+ "titre": "Introduction : découvrir l'islam",
  "serie": "L'islam de A à Z",
  "theme": "Islam",
  "auteur": "Yeshaya",
- "resume": "Pourquoi connaître l'islam à partir de ses propres livres ? Comment perdre la peur, et lire un texte sans le déformer ? Une première leçon pour aimer avant de parler.",
+ "resume": "Qui sont les musulmans, qui est Mahomet, quels sont leurs deux livres, leurs cinq piliers et leurs grands courants ? Tout ce qu'il faut pour entrer dans la série.",
  "image": "/assets/islam/homme-soleil.webp",
  "verset_de_base": "Jean 8:32",
- "lecture_minutes": 33,
+ "lecture_minutes": 19,
  "objectifs": [
-  "Comprendre le but de la série et la manière dont chaque leçon est faite.",
-  "Remplacer la peur par la connaissance et par l'amour, comme Paul à Athènes.",
-  "Appliquer cinq règles pour lire le Coran et les hadiths sans les déformer.",
-  "Savoir distinguer ce que disent les sources, un témoignage, et ce qu'il faut vérifier."
+  "Savoir combien sont les musulmans et où ils vivent.",
+  "Connaître en quelques mots la vie de Mahomet.",
+  "Comprendre le rôle du Coran et celui des hadiths.",
+  "Distinguer les sunnites, les chiites, les soufis et les autres."
  ],
- "introduction": "Un lundi matin, tu montes dans un taxi collectif. À côté de toi, un homme égrène un chapelet. Devant, une femme voilée tient son bébé. Le chauffeur a posé un petit tapis plié sur le tableau de bord. Personne ne dit rien. Puis, à l'arrêt suivant, la radio annonce une mauvaise nouvelle. Une attaque a eu lieu quelque part, et on prononce le mot « islam ». Dans le taxi, l'air change. Tu sens ta gorge se serrer. Tu regardes ton voisin. Il regarde par la vitre. Que se passe-t-il dans son cœur à lui, et dans le tien ?\n\nBeaucoup de chrétiens vivent ce moment. Ils connaissent des musulmans. Ils ont travaillé avec eux, acheté chez eux, partagé la même cour. Mais ils ne savent presque rien de ce que ces voisins croient vraiment. Alors la peur remplit le vide. Les rumeurs aussi.\n\nCette série veut remplir le vide autrement. Elle veut te donner ce que disent les livres des musulmans eux-mêmes. Elle veut te donner des faits que tu peux vérifier. Et elle veut te donner un cœur qui aime.\n\nDans cette première leçon, tu vas voir trois choses. D'abord, pourquoi cette série existe et comment chaque leçon est faite. Ensuite, pourquoi tu n'as pas à avoir peur, et ce que Paul a fait à Athènes. Enfin, comment lire un texte sans le déformer, avec cinq règles simples et deux exemples difficiles. À la fin, tu auras de quoi tester chaque chose que tu entendras sur l'islam, même ce que nous te dirons ici.",
+ "introduction": "Tu connais peut-être un musulman. Il habite ton quartier, il travaille avec toi, ou il est dans ta famille. Mais sais-tu ce qu'il croit vraiment ? Sais-tu d'où vient sa religion, quels livres il lit, pourquoi il prie comme il prie ? Beaucoup de chrétiens n'osent pas poser ces questions. Cette première leçon te donne les bases. Nous verrons qui sont les musulmans, qui est l'homme qui a tout commencé, quels sont leurs deux livres, ce qu'ils croient et font, et quels sont leurs grands courants. Ensuite, nous irons beaucoup plus loin.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Pourquoi cette série ?",
+   "titre": "Qui sont les musulmans ?",
    "references": [
     "Jean 8:32",
-    "Matthieu 22:39"
+    "Romains 12:18"
    ],
    "blocs": [
     {
-     "sous_titre": "Connaître pour aimer"
+     "sous_titre": "Combien sont-ils ?"
     },
     {
-     "texte": "Beaucoup de chrétiens vivent à côté de musulmans. Ils travaillent avec eux. Ils achètent chez eux. Ils partagent le même quartier, parfois la même famille. Et pourtant, beaucoup de chrétiens connaissent très peu l'islam. Ce qu'ils savent vient souvent de rumeurs, de peurs, ou de ce qu'ils ont vu à la télévision."
+     "texte": "Les musulmans sont environ deux milliards. C'est presque une personne sur quatre sur la terre. Seuls les chrétiens sont plus nombreux. Si tu prends dix personnes au hasard dans le monde, deux ou trois sont musulmanes."
     },
     {
-     "texte": "Pense à ton propre quartier. Combien de fois as-tu parlé de Dieu avec ton voisin musulman ? Combien de fois as-tu osé lui poser une vraie question sur sa foi ? Beaucoup n'osent pas. Ils ont peur de se tromper. Ils ont peur de blesser. Alors ils se taisent, et les années passent."
+     "sous_titre": "Où vivent-ils ?"
     },
     {
-     "texte": "Cette série a un but simple. Elle veut te faire connaître l'islam à partir de ses propres sources. Pas à partir de ce que disent ses ennemis. Pas non plus à partir de ce que disent ses défenseurs les plus enthousiastes. Elle part de ce que disent le Coran, les hadiths et la biographie de Mahomet. Ce sont les livres que les musulmans eux-mêmes respectent."
+     "texte": "Beaucoup de gens pensent que tous les musulmans sont des Arabes. C'est faux. Les Arabes ne sont qu'environ un musulman sur cinq. Les pays qui comptent le plus de musulmans sont en Asie : l'Indonésie, le Pakistan, l'Inde et le Bangladesh. En Afrique, il y a de très grands peuples musulmans : le Nigeria, l'Égypte, le Sénégal, le Mali, le Niger, le Tchad, le Soudan et bien d'autres. Un musulman peut donc être noir, blanc, brun ou jaune. Il peut parler arabe, mais il peut aussi parler peul, haoussa, wolof, turc, persan, malais ou français."
     },
     {
-     "texte": "Un mot sur ces trois sources, pour que tu les reconnaisses. Le Coran est le livre que les musulmans croient dicté par Dieu à Mahomet. Les hadiths sont de courts récits qui rapportent ce que Mahomet a dit ou fait. La biographie de Mahomet, on l'appelle la Sira. Elle a été écrite plus tard, par des auteurs musulmans. Nous apprendrons à lire chacune de ces sources."
+     "sous_titre": "Que veut dire « musulman » ?"
     },
     {
-     "sous_titre": "Ce que cette série n'est pas"
+     "texte": "Le mot vient de l'arabe. Il veut dire « celui qui se soumet ». Le musulman est celui qui se remet entièrement entre les mains d'Allah. Allah est le nom que les musulmans donnent à Dieu. Les chrétiens arabes disent aussi Allah quand ils parlent de Dieu, en arabe. Le mot « islam » vient de la même racine. Il veut dire « soumission », « abandon à Dieu ». Dans la langue arabe, ce mot est aussi lié au mot « paix ». Les musulmans disent d'ailleurs « Que la paix soit sur toi » quand ils se saluent."
     },
     {
-     "texte": "Nous ne voulons pas t'apprendre à combattre les musulmans. Nous ne voulons pas gagner des disputes. Nous voulons t'apprendre à les comprendre, à perdre ta peur, à avoir de la compassion, et à leur présenter l'Évangile avec douceur et vérité."
+     "sous_titre": "Sont-ils tous pareils ?"
     },
     {
-     "texte": "Pourquoi la douceur et la vérité ensemble ? Parce que les deux sont nécessaires. Une vérité sans douceur blesse et ferme la porte. Une douceur sans vérité ne donne rien à celui qui l'écoute. Jean dit de Jésus qu'il était plein de grâce et de vérité. Nous voulons faire comme lui."
+     "texte": "Non. Il y a des musulmans très pieux, qui prient cinq fois par jour et qui connaissent leurs livres. Il y a des musulmans qui prient seulement le vendredi. Il y a ceux qui sont musulmans parce que leur famille l'est, sans avoir jamais ouvert le Coran. Il y a des savants, des paysans, des commerçants, des mères de famille. Il y a des hommes doux et des hommes durs. Il y en a qui cherchent Dieu de tout leur cœur. Chez les chrétiens aussi, on trouve toutes ces sortes de personnes. Retiens donc dès le début : un musulman n'est pas un modèle copié mille fois. C'est une personne, avec son histoire et ses questions."
     },
     {
-     "verset": "Jean 1:14"
-    },
-    {
-     "sous_titre": "Ce que tu trouveras dans chaque leçon"
-    },
-    {
-     "texte": "Chaque leçon veut t'apprendre quelque chose que tu ne savais pas. Si, à la fin, tu te dis « je ne savais pas ça », alors la leçon a atteint son but."
-    },
-    {
-     "texte": "Dans chaque leçon, tu trouveras trois sortes d'informations. Nous les séparons toujours avec soin. Elles n'ont pas la même valeur. Nous les disons avec des mots, parce que tu écoutes peut-être au lieu de lire."
-    },
-    {
-     "texte": "La première sorte, c'est ce que disent les sources. Nous écrivons par exemple : « Voici ce que dit le Coran. » ou « Voici ce que dit le recueil de Bukhari. » Chaque citation est donnée avec sa référence exacte, pour que tu puisses la vérifier. Un musulman qui écoute cette série doit pouvoir ouvrir ses propres livres et trouver le même texte."
-    },
-    {
-     "texte": "La deuxième sorte, c'est un témoignage. Nous écrivons : « Voici ce que raconte une personne. » Un témoignage est précieux. Mais il raconte l'expérience d'une seule personne. Il ne dit pas ce que vivent tous les musulmans. Il ne devient jamais une règle pour tous."
-    },
-    {
-     "texte": "La troisième sorte, c'est ce qu'il faut vérifier. C'est une histoire qui circule, mais qui n'est pas prouvée. Nous la signalons pour que tu ne la répètes pas comme une vérité. Nous disons alors : « Cela circule, mais ce n'est pas prouvé. »"
-    },
-    {
-     "sous_titre": "Trois temps pour les affirmations importantes"
-    },
-    {
-     "texte": "Il y a une chose de plus. Pour chaque affirmation importante, nous allons faire trois pas, toujours dans le même ordre. D'abord, ce que dit la source : le texte exact, avec sa référence. Ensuite, ce que les musulmans en disent : l'explication des savants, des imams, ou l'usage de tous les jours. Enfin, une question honnête : est-ce que cette explication tient ?"
-    },
-    {
-     "texte": "Pour répondre à cette dernière question, nous regarderons des faits qu'on peut vérifier. Nous regarderons le texte lui-même : ce qui vient avant, ce qui vient après, les autres endroits où le même mot apparaît. Nous regarderons l'histoire : comment on parlait et on faisait à l'époque. Nous comparerons avec la Bible. Et nous utiliserons la logique."
-    },
-    {
-     "texte": "Quand ce que nous disons est un raisonnement, nous le dirons : « Voici la question qu'on peut poser. » Quand c'est un fait, nous donnerons sa source. Quand un point reste discuté entre savants, nous écrirons « discuté ». Et nous ne dirons jamais qu'un point est solide s'il ne l'est pas."
-    },
-    {
-     "texte": "Cela veut dire aussi une chose pour toi. Tu n'as pas besoin de nous croire sur parole. Tu peux vérifier. C'est le meilleur respect qu'on puisse offrir à un lecteur."
-    },
-    {
-     "sous_titre": "Une règle importante pour les mots"
-    },
-    {
-     "texte": "Dans cette série, nous ne dirons jamais « les musulmans sont ceci » ou « les musulmans font cela », comme si tous étaient pareils. Les musulmans sont près de deux milliards. Ils sont différents les uns des autres, comme les chrétiens sont différents les uns des autres. Un musulman du Nord-Cameroun ne vit pas comme un musulman d'Indonésie ou de France."
-    },
-    {
-     "texte": "Nous dirons plutôt : « Le texte dit… », « certains musulmans pensent… », « beaucoup de musulmans disent… ». C'est plus juste, et c'est plus honnête. Nous ne nous moquerons de personne. Nous appellerons Mahomet par son nom, ou « le Prophète des musulmans ». Nous le disons ainsi parce que c'est ainsi que ses fidèles le nomment, et sans que cela veuille dire que nous sommes d'accord."
-    },
-    {
-     "sous_titre": "Une série pour ici"
-    },
-    {
-     "texte": "Cette série est écrite pour nous, ici. Pour le chrétien de Garoua, de Maroua, de Ngaoundéré, de Yaoundé. Pour celui dont le patron est musulman, dont la belle-famille est musulmane, ou dont le fils veut épouser une fille musulmane. Elle est écrite pour celui qui a peur et pour celui qui est curieux. Elle est aussi écrite pour qu'un musulman qui l'entendrait puisse dire : « Ce n'est pas comme ça que je vois les choses, mais ils ont été honnêtes avec nous. »"
-    },
-    {
-     "texte": "Une remarque pour finir cette section. Beaucoup de musulmans, ici, vivent dans la peur de ne pas être pardonnés au Jour du jugement. Le Coran lui-même dit que tout le monde doit passer par l'enfer, avant que Dieu délivre les pieux (Coran, sourate 19, versets 71 et 72). Nous reviendrons sur ce verset. Il explique pourquoi la bonne nouvelle de Jésus peut toucher si profondément un musulman sincère."
-    },
-    {
-     "sous_titre": "Pour l'essentiel"
-    },
-    {
-     "texte": "Cette série existe pour que tu connaisses avant de juger, et pour que tu aimes avant de parler. Jésus a dit : « Vous connaîtrez la vérité, et la vérité vous affranchira » (Jean 8:32). La vérité libère de la peur, des préjugés et des mensonges. Elle libère aussi le cœur pour aimer."
+     "texte": "Jésus a dit : « Vous connaîtrez la vérité, et la vérité vous affranchira. » Pour aimer ton voisin musulman, tu as d'abord besoin de le connaître. C'est ce que cette série veut t'offrir."
     },
     {
      "verset": "Jean 8:32"
@@ -115,474 +58,339 @@
   },
   {
    "numero": "2",
-   "titre": "N'ayez pas peur",
+   "titre": "L'homme qui a tout commencé.",
    "references": [
-    "Actes 17:16",
-    "Actes 17:22",
-    "Actes 17:28",
-    "1 Pierre 3:15",
-    "2 Timothée 1:7",
-    "1 Jean 4:18"
+    "Jean 1:14"
    ],
    "blocs": [
     {
-     "sous_titre": "La peur ferme le cœur"
+     "sous_titre": "Qui est Mahomet ?"
     },
     {
-     "texte": "Beaucoup de chrétiens ont peur de l'islam. Certains ont peur de la violence. Ils ont vu ou entendu ce que des groupes armés ont fait au nord du Cameroun, au Nigeria, au Tchad. D'autres ont peur que leurs enfants deviennent musulmans par le mariage. D'autres encore ont peur de discuter, parce qu'ils ne savent pas répondre."
+     "texte": "L'islam est né avec un homme, Mahomet. Son nom arabe est Muhammad. Il est né vers l'an 570 à La Mecque, une ville du désert d'Arabie. À cette époque, les Arabes adorent beaucoup d'idoles. La Mecque est une ville de marchands, et elle abrite un petit temple en forme de cube, la Kaaba, où ils gardent leurs statues."
     },
     {
-     "texte": "Cette peur est compréhensible. Elle a parfois des raisons réelles. Des familles ont été frappées. Des églises ont été brûlées. Il ne s'agit pas de nier cela. Il s'agit de ne pas laisser la peur nous gouverner."
+     "sous_titre": "Un orphelin devenu marchand."
     },
     {
-     "texte": "Car la peur ferme le cœur. Un cœur fermé ne peut ni aimer ni témoigner. Il fait deux choses seulement : fuir ou attaquer. Or Jésus ne nous a demandé ni de fuir ni d'attaquer. Il nous a demandé d'aimer, et de dire la vérité."
+     "texte": "Selon la tradition, Mahomet perd son père avant sa naissance. Il perd sa mère quand il est tout petit. Son grand-père, puis son oncle, l'élèvent. Il grandit dans le commerce des caravanes. Plus tard, une riche veuve nommée Khadija, qui est plus âgée que lui, l'engage, puis l'épouse. Il a alors environ vingt-cinq ans. Il vit tranquillement pendant longtemps. Rien ne le distingue des autres."
     },
     {
-     "sous_titre": "Les musulmans eux aussi ont peur"
+     "sous_titre": "La grotte."
     },
     {
-     "texte": "Voici une chose qui change le regard. Ton voisin musulman a peur, lui aussi. Il a peur du regard que tu portes sur lui. Quand une attaque est annoncée à la radio, il sait que des gens vont le regarder de travers. Il n'a rien fait. Mais il se sent soupçonné."
+     "texte": "Vers l'âge de quarante ans, vers l'an 610, il a l'habitude de se retirer dans une grotte de la montagne de Hira, près de La Mecque, pour prier seul. C'est là que tout bascule. Selon les récits musulmans, l'ange Gabriel lui apparaît et lui ordonne : « Lis ! ». C'est le début de la révélation du Coran. Le premier mot du Coran qui lui est donné est un ordre de lire : « Lis, au nom de ton Seigneur qui a créé. » (Coran, sourate 96, verset 1). Il a peur. Il court chez Khadija, qui le rassure. Elle sera la première à croire en lui."
     },
     {
-     "texte": "Les groupes armés de la région ont tué beaucoup de musulmans aussi, au Nigeria et ailleurs. Des familles musulmanes ont perdu des enfants et ont fui leurs villages. Les deux communautés ont pleuré. Il vaut mieux s'en souvenir avant de dire des mots durs."
+     "sous_titre": "Plus de dix ans de refus, puis la fuite."
     },
     {
-     "sous_titre": "L'exemple de Paul à Athènes"
+     "texte": "Pendant plus de dix ans, Mahomet annonce à La Mecque qu'il n'y a qu'un seul Dieu et qu'il faut abandonner les idoles. Les chefs de la ville le refusent, car les idoles attirent des pèlerins et font vivre le commerce. Ses disciples sont insultés, frappés, parfois chassés. En l'an 622, Mahomet quitte La Mecque pour la ville de Yathrib, qui prendra le nom de Médine. Ce départ s'appelle l'hégire. Les musulmans comptent leurs années à partir de ce moment. Pour eux, 622 est l'an 1."
     },
     {
-     "texte": "Prends un exemple dans la Bible. Quand Paul arrive à Athènes, il voit une ville pleine d'idoles. Son esprit s'irrite en lui. Voici ce que dit le livre des Actes."
+     "sous_titre": "Chef d'une cité, puis d'un peuple."
     },
     {
-     "verset": "Actes 17:16"
+     "texte": "À Médine, Mahomet n'est plus seulement un prédicateur. Il devient chef, juge et chef de guerre. Il organise la communauté, il lui donne ses lois, et il combat les gens de La Mecque. Peu à peu, la plupart des tribus d'Arabie se rallient à lui. Quand il revient à La Mecque en l'an 630, il détruit les idoles de la Kaaba."
     },
     {
-     "texte": "Paul a de bonnes raisons d'être en colère. Pourtant, il ne fuit pas. Il n'insulte pas. Que fait-il ? Il visite la ville. Il observe. Il lit les inscriptions. Il discute sur la place publique avec ceux qu'il rencontre. Et quand il parle devant les savants de l'Aréopage, il commence par un compliment vrai."
+     "sous_titre": "Sa mort."
     },
     {
-     "verset": "Actes 17:22"
+     "texte": "Mahomet meurt à Médine en 632. Il avait environ soixante-trois ans. Sa tombe se trouve dans la grande mosquée de la ville. Il laisse un livre, une communauté, une loi, et une question que personne n'a encore réglée : qui doit lui succéder ?"
     },
     {
-     "texte": "Paul dit qu'ils sont très religieux. Il ne dit pas encore qu'ils ont tort. Il part de ce qu'ils font déjà. Il a trouvé un autel avec l'inscription « À un dieu inconnu ». Et il leur dit : ce Dieu que vous cherchez sans le connaître, je vous l'annonce."
-    },
-    {
-     "texte": "Paul va plus loin. Il cite même leurs propres poètes."
-    },
-    {
-     "verset": "Actes 17:28"
-    },
-    {
-     "texte": "Des chercheurs pensent que Paul cite ici un poète grec, souvent identifié comme Aratos. Paul connaissait la culture et les écrits de ceux à qui il parlait. Il partait de ce qu'ils savaient déjà pour les conduire à Jésus. Il ne disait pas que le poète avait tout juste. Il utilisait une phrase vraie pour ouvrir une porte."
-    },
-    {
-     "texte": "C'est exactement ce que cette série veut t'apprendre. Connaître les sources de l'autre, non pour se moquer, mais pour construire un pont. Quand tu pourras dire à un voisin musulman : « J'ai lu ce que dit ton livre sur Jésus, et je veux comprendre comment tu le lis », tu auras fait ce que Paul a fait."
-    },
-    {
-     "sous_titre": "Douceur et respect"
-    },
-    {
-     "texte": "L'apôtre Pierre donne une règle pour ces conversations."
-    },
-    {
-     "verset": "1 Pierre 3:15"
-    },
-    {
-     "texte": "Remarque trois choses. D'abord, il faut être prêt. Cela demande de la préparation, comme un élève prépare son examen. C'est pour cela que tu écoutes cette série. Ensuite, c'est l'autre qui demande. Notre vie doit donner envie de poser des questions. Si ton voisin voit ta paix, ton honnêteté, ta patience, il finira par demander d'où elle vient. Enfin, la manière compte autant que le contenu : avec douceur et respect."
-    },
-    {
-     "texte": "Une vérité dite avec un visage dur ne passe pas. On a tous vécu cela. Un conseil donné avec mépris, même s'il est juste, nous fait fermer la porte. Alors pense à la façon dont tu aimerais qu'on te parle de ta propre foi."
-    },
-    {
-     "sous_titre": "Dieu est plus grand que nos peurs"
-    },
-    {
-     "texte": "La Bible ne nous dit pas de n'avoir aucune émotion. Elle nous dit où trouver la force."
-    },
-    {
-     "verset": "2 Timothée 1:7"
-    },
-    {
-     "verset": "1 Jean 4:18"
-    },
-    {
-     "texte": "Remarque que Jean ne dit pas : « Tu ne dois plus avoir peur. » Il dit : l'amour parfait bannit la crainte. L'amour chasse la peur comme la lumière chasse l'obscurité. Plus tu aimes ton voisin musulman, moins tu le crains. Plus tu pries pour lui, moins tu as peur de lui."
-    },
-    {
-     "texte": "Ton voisin musulman n'est pas ton ennemi. C'est une personne créée à l'image de Dieu. Dieu l'aime. Jésus est mort pour lui. Le seul ennemi, c'est celui qui aveugle les cœurs."
-    },
-    {
-     "verset": "2 Corinthiens 4:4"
-    },
-    {
-     "texte": "Et contre cet ennemi, nos armes ne sont pas celles de la chair."
-    },
-    {
-     "verset": "2 Corinthiens 10:4"
-    },
-    {
-     "texte": "Cela veut dire : nous ne nous battons pas contre des personnes. Nous ne gagnons pas par la force, ni par les mots durs, ni par les moqueries. Nous gagnons en priant, en disant la vérité, et en aimant."
-    },
-    {
-     "sous_titre": "Ce que la peur nous fait faire de mal"
-    },
-    {
-     "texte": "Regardons honnêtement ce que la peur produit chez beaucoup de chrétiens. Elle fait répéter des rumeurs. Elle fait dire « les musulmans sont tous pareils ». Elle fait éviter le voisin. Elle fait raconter des histoires terribles dont on n'a jamais vérifié la source. Chaque fois, nous manquons une occasion de montrer l'amour du Christ."
-    },
-    {
-     "sous_titre": "Pour l'essentiel"
-    },
-    {
-     "texte": "La peur ferme le cœur. Paul nous montre un autre chemin : regarder, écouter, apprendre, honorer ce qui est vrai, puis annoncer Jésus. Pierre nous demande d'être prêts, avec douceur et respect. Jean nous rappelle que l'amour parfait bannit la crainte."
+     "texte": "Nous raconterons toute sa vie en détail dans la troisième partie de cette série. Ici, retiens seulement ceci : pour les musulmans, il est le dernier des prophètes. Ils ne l'adorent pas. Mais ils l'aiment et le respectent plus que n'importe quel autre homme."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Le danger du verset isolé",
+   "titre": "Les deux livres.",
    "references": [
-    "Psaumes 14:1",
-    "Psaumes 137:9"
+    "Psaumes 119:105"
    ],
    "blocs": [
     {
-     "sous_titre": "Le danger du verset isolé"
+     "sous_titre": "Le Coran."
     },
     {
-     "texte": "Il est très facile de prendre un verset du Coran, de le sortir de son contexte, et de lui faire dire ce qu'on veut. Des musulmans le font parfois avec la Bible. Des chrétiens le font parfois avec le Coran. Dans les deux cas, c'est malhonnête."
+     "texte": "Le Coran est le livre saint de l'islam. Il compte cent quatorze chapitres, qu'on appelle des sourates. Chaque sourate est divisée en versets. Pour les musulmans, ce livre n'a pas été écrit par Mahomet. Ils croient que c'est la parole même d'Allah, qu'il a envoyée à Mahomet par l'ange Gabriel, petit à petit, pendant environ vingt-trois ans. Mahomet récitait ce qu'il recevait. Ses compagnons le retenaient par cœur et l'écrivaient."
     },
     {
-     "texte": "Imagine qu'un musulman te dise : « Ta Bible dit : Il n'y a point de Dieu. » C'est vrai, ces mots sont dans le Psaume 14, verset 1. Mais le verset complet dit autre chose."
+     "sous_titre": "Les hadiths."
     },
     {
-     "verset": "Psaumes 14:1"
+     "texte": "Le deuxième livre est en fait une bibliothèque. Ce sont les hadiths. Un hadith est un récit court. Il rapporte une parole de Mahomet, une chose qu'il a faite, ou une chose qu'il a approuvée. Les compagnons de Mahomet les racontaient à leurs enfants, qui les racontaient à leurs enfants. Environ deux cents ans après la mort de Mahomet, des savants ont rassemblé ces récits dans de grands recueils. Les plus connus sont ceux de Bukhari, mort en 870, et de Muslim, mort en 875. Les sunnites tiennent ces deux recueils pour les plus sûrs après le Coran. Le recueil de Bukhari contient plus de sept mille hadiths."
     },
     {
-     "texte": "Voilà ! L'insensé dit en son cœur qu'il n'y a point de Dieu. Sortir des mots de leur contexte, c'est mentir avec des mots vrais."
+     "sous_titre": "Pourquoi les hadiths comptent autant."
     },
     {
-     "texte": "Il y a un exemple plus dur, qui vient de la Bible elle-même. Le Psaume 137 se termine par un verset terrible sur les petits enfants des ennemis."
+     "texte": "Voici une chose que beaucoup de chrétiens ignorent : le Coran ne dit presque rien de la manière de prier. Il ne donne pas le nombre de prières, ni leurs heures précises, ni les gestes, ni les mots à dire. Tout cela vient des hadiths. Il en est de même pour beaucoup de règles de la vie de tous les jours : comment se laver, comment manger, comment se marier, comment se comporter avec les autres. Sans les hadiths, l'islam tel que les musulmans le vivent n'existerait pas. Voilà pourquoi, dans cette série, nous lirons autant les hadiths que le Coran."
     },
     {
-     "verset": "Psaumes 137:9"
+     "sous_titre": "La vie de Mahomet."
     },
     {
-     "texte": "Si un lecteur isolait ce verset, il dirait que la Bible bénit celui qui tue des bébés. Mais ce psaume est le cri d'un peuple exilé et blessé. Il n'est pas un ordre de Dieu. Il raconte ce que ressent le cœur humain devant la haine. Un chrétien honnête doit expliquer cela quand on le lui demande. Il ne doit pas répondre : « Ce n'est pas ce que cela veut dire », sans montrer pourquoi. Il doit lire le psaume entier, et dire à qui il parle et pourquoi."
+     "texte": "Il existe un troisième ensemble de textes, la Sira, qui est la biographie de Mahomet. La plus ancienne qui nous soit parvenue a été écrite plus d'un siècle après sa mort. Nous en parlerons dans la deuxième partie."
     },
     {
-     "texte": "La même règle s'applique au Coran. Nous allons voir un exemple pour nous entraîner."
+     "sous_titre": "Un livre pour les musulmans, un livre pour toi."
     },
     {
-     "texte": "Les règles qui suivent t'aideront à ne pas tomber dans ce piège, des deux côtés."
+     "texte": "Ces livres sont ceux des musulmans. Chaque fois que nous citerons le Coran ou un hadith, nous donnerons la référence exacte. Un musulman pourra ouvrir son propre livre et trouver le même texte. Tu pourras aussi cliquer sur la référence en bleu. Elle t'emmènera vers le texte, dans la rubrique Islam de l'application."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Un exemple difficile : le verset du sabre",
+   "titre": "Ce qu'ils croient et ce qu'ils font.",
    "references": [
-    "Exode 20:16"
+    "Éphésiens 2:8-9"
    ],
    "blocs": [
     {
-     "sous_titre": "Un exemple difficile : le verset du sabre"
+     "sous_titre": "Six choses à croire."
     },
     {
-     "texte": "Voici ce que dit le Coran, sourate 9, verset 5. Quand les mois sacrés seront passés, tuez les polythéistes là où vous les trouverez. Capturez-les, assiégez-les, guettez-les dans toute embuscade. Mais s'ils se repentent, s'ils font la prière et donnent l'aumône, laissez-leur la voie libre (Coran, sourate 9, verset 5)."
+     "texte": "Un jour, selon un hadith célèbre, un inconnu vêtu de blanc vient poser des questions à Mahomet devant ses compagnons. À la fin, Mahomet dit que c'était l'ange Gabriel, venu leur enseigner leur religion (Muslim, numéro 8). Dans ce récit, Mahomet dit que la foi consiste à croire en six choses : en Allah, en ses anges, en ses livres, en ses messagers, au dernier jour, et au destin, le bon comme le mauvais. Les musulmans disent que les livres d'Allah sont la Torah, les Psaumes, l'Évangile et le Coran. Mais ils croient que la Bible des chrétiens a été changée. Nous reviendrons là-dessus."
     },
     {
-     "texte": "Pris tout seul, ce verset fait peur. On l'utilise souvent dans les polémiques, des deux côtés. Alors, que faire ? Nous faisons les trois temps."
+     "sous_titre": "Cinq piliers."
     },
     {
-     "sous_titre": "Ce que dit la source"
+     "texte": "Les actes que doit accomplir un musulman sont résumés en cinq piliers. Mahomet a dit : « L'islam est bâti sur cinq choses » (Bukhari, numéro 8). Le premier pilier est la profession de foi : « Il n'y a de dieu qu'Allah, et Mahomet est son messager. » Le deuxième est la prière, cinq fois par jour. Le troisième est l'aumône obligatoire, qu'on appelle la zakat. Le quatrième est le jeûne du mois de Ramadan. Le cinquième est le pèlerinage à La Mecque, une fois dans la vie, si on en a les moyens."
     },
     {
-     "texte": "D'abord, lisons ce qui vient avant. Le début de la sourate 9 parle d'un désaveu envers les polythéistes avec qui les musulmans avaient conclu un pacte (Coran, sourate 9, verset 1). On leur donne quatre mois pour parcourir le pays (Coran, sourate 9, verset 2)."
+     "sous_titre": "Ce que cela change dans la vie."
     },
     {
-     "texte": "Puis, juste avant notre verset, une exception est posée. Les polythéistes qui ont respecté leur pacte, et qui n'ont aidé personne contre les musulmans, gardent leur pacte jusqu'au terme (Coran, sourate 9, verset 4)."
+     "texte": "Ces cinq piliers donnent un rythme à la vie. Le musulman pieux se lève avant l'aube pour prier. Il fait ses ablutions avant chaque prière. Il se tourne vers La Mecque. Il jeûne tout un mois de lever à coucher du soleil. Il donne une partie de ses biens aux pauvres. Il ne mange pas de porc et ne boit pas d'alcool. Quand tu vois ton voisin agir ainsi, tu vois ces règles à l'œuvre. Dans la première partie, nous verrons de près ces gestes, et nous comprendrons ce qu'ils veulent dire pour lui."
     },
     {
-     "texte": "Et juste après, le verset 6 dit que si un polythéiste demande asile, il faut le lui accorder, pour qu'il entende la parole d'Allah. Puis on doit le conduire en lieu sûr (Coran, sourate 9, verset 6)."
+     "sous_titre": "Une seule chose manque."
     },
     {
-     "sous_titre": "Ce que les musulmans en disent"
-    },
-    {
-     "texte": "Beaucoup de musulmans, aujourd'hui, lisent ce passage ainsi : il parle d'un moment précis, vers l'an 630 de notre ère, et de tribus précises d'Arabie qui avaient rompu leurs pactes. Ce n'est pas, disent-ils, un ordre de tuer tout non-musulman, partout, toujours. Ils rappellent aussi le verset 6, qui protège celui qui demande asile."
-    },
-    {
-     "texte": "Mais d'autres savants, dans l'histoire, ont lu ce verset autrement. Ils l'appelaient « le verset du sabre ». Selon eux, il annule les versets plus doux qui l'avaient précédé. Les savants musulmans appellent cela l'abrogation. Cette lecture a été défendue par des juristes anciens. Elle a été rejetée par d'autres, y compris dans le passé."
-    },
-    {
-     "sous_titre": "Est-ce que cela tient ?"
-    },
-    {
-     "texte": "Voici ce qu'on peut vérifier dans le texte. Le verset a un contexte clair : un pacte, des tribus précises, des exceptions, une protection pour qui demande asile. Cela rend la lecture « un ordre pour tous les temps contre tout le monde » difficile à tenir. Le texte lui-même pose des limites. Sur ce point, ceux qui lisent le verset dans son contexte ont un argument solide."
-    },
-    {
-     "texte": "Mais voici aussi une question honnête. Si le verset ne concernait qu'un moment passé, pourquoi des savants respectés l'ont-ils lu comme une règle plus large pendant des siècles ? La réponse montre que le texte, seul, n'a pas empêché cette lecture. C'est pourquoi il faut toujours demander : quelle lecture suit mon interlocuteur ? Les deux lectures existent. Elles sont toutes les deux anciennes. Un chrétien honnête ne dit ni « le Coran ordonne de tuer tous les non-musulmans », ni « ce verset ne veut rien dire ». Il dit : « Voici ce que dit le texte, voici comment des musulmans le lisent, voici la question qui reste. »"
-    },
-    {
-     "texte": "Retiens ceci. Lire dans le contexte ne protège pas le Coran de toute critique. Il ne le condamne pas non plus d'avance. Cela nous oblige à être justes."
+     "texte": "Il y a un point sur lequel cette foi est très différente de la foi chrétienne : l'assurance du salut. Un musulman peut faire tout ce qu'on lui demande, et malgré cela, il ne peut pas dire : « Je sais que je serai sauvé. » Il espère en la miséricorde d'Allah. Il ne sait pas. Nous irons voir ce que dit le Coran à ce sujet. Retiens seulement que c'est le cœur de la différence."
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "Cinq règles et un test",
+   "titre": "Les grands courants.",
    "references": [
-    "Exode 20:16"
+    "Jean 17:21"
    ],
    "blocs": [
     {
-     "sous_titre": "Cinq règles pour lire honnêtement"
+     "sous_titre": "Pourquoi des courants ?"
     },
     {
-     "texte": "Voici maintenant cinq règles simples, que tu pourras garder toute ta vie."
+     "texte": "Quand Mahomet meurt en 632, il ne laisse pas de consigne claire sur la personne qui doit lui succéder. Les musulmans se divisent dès cette question. Au fil des siècles, d'autres désaccords s'ajoutent. Voici les grands groupes que tu rencontreras."
     },
     {
-     "texte": "La première règle : lire le verset entier, puis les versets autour. Un verset du Coran se comprend souvent avec ce qui vient avant et après. C'est ce que nous venons de faire pour la sourate 9."
+     "sous_titre": "Les sunnites."
     },
     {
-     "texte": "La deuxième règle : chercher le contexte. Les musulmans parlent des « circonstances de la révélation ». Cela veut dire : à quel moment, à quelle occasion un verset a été donné. Un verset donné en temps de guerre ne se lit pas comme un verset donné en temps de paix. Attention : ces circonstances viennent souvent des hadiths et des commentaires, écrits plus tard. Nous les vérifierons chaque fois que nous le pourrons."
+     "texte": "Ce sont de loin les plus nombreux : environ neuf musulmans sur dix. Leur nom vient de la « sunna », c'est-à-dire la manière de faire de Mahomet. Ils disent que la communauté devait choisir un successeur parmi les compagnons. Les quatre premiers chefs, qu'ils appellent les califes bien guidés, sont Abu Bakr, Omar, Othman et Ali. Les sunnites se rattachent à quatre grandes écoles de droit, qui n'ont pas exactement les mêmes règles. Ce sont les hanafites, les malikites, les chaféites et les hanbalites."
     },
     {
-     "texte": "La troisième règle : consulter l'explication des savants musulmans. Le commentaire du Coran s'appelle le « tafsir ». Les plus connus sont ceux de Tabari, d'Ibn Kathir, et des deux savants appelés « les Jalalayn ». Avant de dire « ce verset veut dire ceci », il faut savoir ce que les savants musulmans eux-mêmes en disent. Mais attention : savoir ce qu'ils disent ne veut pas dire que nous sommes d'accord. Ensuite, nous posons nos questions."
+     "sous_titre": "Les chiites."
     },
     {
-     "texte": "La quatrième règle : pour un hadith, vérifier sa valeur. Les savants musulmans classent les hadiths. Certains sont jugés authentiques. On dit « sahih ». D'autres sont jugés bons, « hasan ». D'autres sont faibles, « da'if ». D'autres sont jugés inventés. Citer un hadith faible comme s'il était authentique est une faute. Dans cette série, quand un hadith est discuté, nous le disons."
+     "texte": "Ils sont environ un musulman sur dix. Ils pensent que Mahomet a désigné son cousin et gendre Ali pour lui succéder, et que le pouvoir devait rester dans sa famille. Le mot « chiite » vient de « shia », qui veut dire « le parti » d'Ali. Leur grande douleur est la mort de Hussein, petit-fils de Mahomet, tué à Kerbala en 680. Ils sont majoritaires en Iran et en Irak. Ils ont leurs propres recueils de hadiths et leurs propres savants, qu'on appelle des ayatollahs."
     },
     {
-     "texte": "La cinquième règle : appliquer la même règle à la Bible. Si nous demandons aux musulmans de lire la Bible dans son contexte, nous devons lire le Coran dans son contexte. C'est une question de justice."
+     "sous_titre": "Les ibadites."
     },
     {
-     "sous_titre": "Comment sont numérotés les textes"
+     "texte": "C'est un petit courant, très ancien, qui n'est ni sunnite ni chiite. Il est surtout présent à Oman. Tu en rencontreras très rarement."
     },
     {
-     "texte": "Le Coran est cité par sourate et verset. Une sourate est un chapitre. Il y en a cent quatorze. Un verset est une phrase du chapitre. Quand on dit « Coran, sourate 2, verset 256 », on veut dire : chapitre 2, verset 256. Attention : certaines anciennes traductions ont une numérotation des versets légèrement différente. Si tu ne trouves pas un verset, regarde un ou deux versets avant ou après."
+     "sous_titre": "Les soufis."
     },
     {
-     "texte": "Les hadiths sont cités par recueil et numéro. Un recueil, c'est un livre où un savant a rassemblé des hadiths. Les deux plus respectés s'appellent Bukhari et Muslim. Bukhari est mort en 870, et Muslim en 875 environ. Ils ont donc écrit plus de deux siècles après Mahomet. Nous y reviendrons dans une autre leçon."
+     "texte": "Les soufis ne forment pas un courant à part, comme les sunnites et les chiites. Le soufisme est une manière de vivre l'islam : on cherche Dieu par la prière du cœur, la répétition des noms d'Allah, et l'obéissance à un maître spirituel. Il y a des soufis chez les sunnites comme chez les chiites. Les soufis sont organisés en confréries. En Afrique, beaucoup de musulmans appartiennent à une confrérie. Nous y consacrerons une leçon."
     },
     {
-     "texte": "Prenons un exemple de numéro. Le premier hadith du recueil de Bukhari est celui des intentions (Bukhari, numéro 1). Il dit que la valeur des actes dépend des intentions. Dans cette série, nous disons « Bukhari, numéro 1 ». Mais selon les éditions, un même hadith peut porter des numéros différents. Nous suivons la numérotation la plus courante, celle du site sunnah.com. Un musulman peut y vérifier chaque hadith."
+     "sous_titre": "Les mouvements stricts."
     },
     {
-     "sous_titre": "Le test du voisin, et son défaut"
+     "texte": "À partir du dix-huitième siècle, des réformateurs ont voulu revenir à l'islam des premières générations, sans les saints, sans les tombes visitées, sans les amulettes. L'un des plus connus est Muhammad ibn Abd al-Wahhab, en Arabie. Ses disciples sont appelés wahhabites, ou salafistes. Ils sont souvent en conflit avec les soufis. Quand tu entends parler de tensions entre musulmans, c'est souvent de ceci qu'il s'agit."
     },
     {
-     "texte": "Voici un test pratique. Avant de répéter quelque chose sur l'islam, pose-toi cette question : « Si mon voisin musulman était assis à côté de moi, pourrait-il dire : c'est vrai, c'est bien ce que dit notre livre ? »"
+     "sous_titre": "Pourquoi c'est utile."
     },
     {
-     "texte": "Si la réponse est oui, tu peux en parler, même si le sujet est difficile. Si la réponse est non, tu es peut-être en train de déformer, ou de répéter une rumeur."
-    },
-    {
-     "texte": "Mais voici une question honnête sur ce test. Est-ce qu'il suffit ? Ton voisin peut ignorer ce que dit son propre livre. Beaucoup de gens, de toutes religions, connaissent mal les textes. Ils les écoutent, mais ne les ont jamais lus. Alors le test ne dit pas toute la vérité. Il protège contre la déformation et la rumeur. Mais il ne prouve pas que le texte est juste. Pour cela, il faut la deuxième vérification : lire le texte, regarder le contexte, lire le commentaire."
-    },
-    {
-     "texte": "Il y a un autre défaut. Parfois ton voisin dira « ce n'est pas ce que nous croyons », alors que le texte dit bien cela. Il peut avoir une autre lecture. Dans ce cas, ne l'accuse pas de mentir. Dis : « Je comprends que tu le vois ainsi. Voici ce que j'ai lu. Peux-tu m'aider à comprendre ? »"
+     "texte": "Quand tu parles avec un musulman, ne dis pas : « Les musulmans croient que… ». Demande-lui plutôt : « Toi, de quelle tradition es-tu ? ». Tu verras que les réponses sont très différentes d'une personne à l'autre. Et tu éviteras de lui prêter des idées qui ne sont pas les siennes."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "Pour le chrétien",
+   "titre": "Où va cette série ?",
    "references": [
-    "Exode 20:16",
-    "Jean 8:32",
-    "Matthieu 22:39",
-    "1 Pierre 3:15"
+    "1 Jean 4:18",
+    "2 Timothée 1:7"
    ],
    "blocs": [
     {
-     "sous_titre": "Aussi pour notre propre camp"
+     "sous_titre": "Neuf étapes."
     },
     {
-     "texte": "Cette règle s'applique à nous aussi. Quand nous parlons de notre foi à un musulman, il a le droit de nous dire : « Montre-moi dans ta Bible ». Et nous devons pouvoir le montrer. Si nous disons « la Bible dit que Jésus est Dieu », nous devons pouvoir ouvrir les textes. Si nous ne savons pas, nous devons dire : « Je ne sais pas, je vais chercher. »"
+     "texte": "Cette série suit un chemin. Nous allons d'abord regarder l'islam que tu croises tous les jours : comment il s'est répandu, comment on y prie, comment on s'y lave, pourquoi on jeûne, ce que sont les marabouts, les amulettes et les confréries. Puis nous ouvrirons les livres : le Coran, les hadiths, la vie de Mahomet. Nous entrerons ensuite dans le monde invisible des musulmans : Allah, les anges, les djinns, le destin, le jugement, le paradis et l'enfer. Nous lirons ce que disent leurs lois sur les non-musulmans, la guerre, le mariage, les femmes, les esclaves, la parole et la communauté. Nous verrons ce que le Coran dit de Jésus, de sa mère et de la croix. Nous poserons la grande question du salut. Enfin, nous parlerons de la vie côte à côte, et de la manière de parler à un musulman et de l'accompagner."
     },
     {
-     "texte": "Le mensonge, même pour une bonne cause, ne sert pas l'Évangile. Un chrétien qui répète une fausse histoire sur l'islam fait du mal à son témoignage. Quand la rumeur est démasquée, ce n'est pas seulement lui qui perd la face. C'est le Christ qu'on a mis en jeu."
+     "sous_titre": "Une règle simple."
     },
     {
-     "sous_titre": "Pour l'essentiel"
+     "texte": "Nous ne dirons jamais « les musulmans sont comme ceci ». Nous dirons : « voici ce que dit tel texte », et « voici ce que beaucoup de musulmans en font ». C'est plus juste. Et nous séparerons toujours ce que disent les sources de ce que des personnes ont vécu, et de ce qui reste une rumeur. Ce que nous ne pouvons pas vérifier, nous le dirons."
     },
     {
-     "texte": "Lire honnêtement veut dire : lire le texte entier, chercher le contexte, écouter les savants du livre, vérifier la valeur des hadiths, et appliquer la même règle à la Bible. Ce n'est pas facile. Mais c'est le chemin de la justice."
+     "sous_titre": "Pas de peur."
     },
     {
-     "sous_titre": "Ne porte pas de faux témoignage"
+     "texte": "Certains chrétiens ont peur de l'islam. D'autres le méprisent. La Bible demande autre chose. « La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte. » Et aussi : « Ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse. »"
     },
     {
-     "texte": "Le neuvième commandement dit : tu ne porteras point de faux témoignage contre ton prochain."
+     "verset": "1 Jean 4:18"
     },
     {
-     "verset": "Exode 20:16"
+     "verset": "2 Timothée 1:7"
     },
     {
-     "texte": "Ce commandement s'applique aussi quand nous parlons de la religion de notre prochain. Dire la vérité sur l'islam, même quand elle est dure, et refuser les mensonges, même quand ils nous arrangent, c'est obéir à Dieu."
+     "sous_titre": "Une seule espérance."
     },
     {
-     "sous_titre": "Ce que tu peux faire dès aujourd'hui"
+     "texte": "Nous ne lisons pas ces livres pour nous moquer de qui que ce soit. Nous les lisons pour comprendre, pour avoir de la compassion, et pour savoir comment présenter l'Évangile avec douceur et dans la vérité. Ce « quiconque » de Jésus inclut ton voisin musulman."
     },
     {
-     "texte": "Voici des gestes simples. Pense à un musulman que tu connais, par son nom. Pas « les musulmans ». Un homme, une femme, avec un visage et une histoire. Demande à Dieu de remplacer ta peur par son amour pour cette personne. Prie pour lui maintenant."
-    },
-    {
-     "texte": "Puis écoute avant de parler. Pose une question vraie, sans piège. Par exemple : « Qu'est-ce qui est le plus important pour toi dans ta foi ? » Écoute la réponse jusqu'au bout. Ne dis rien contre. Remercie-le pour sa franchise."
-    },
-    {
-     "sous_titre": "Ce que tu ne dois pas faire"
-    },
-    {
-     "texte": "Ne répète pas une rumeur que tu n'as pas vérifiée. Ne dis pas « les musulmans sont tous… ». Ne te moque jamais de ses gestes, de sa langue ou de son livre. Ne gagne pas une dispute pour le plaisir de gagner. Ne commence pas par attaquer sa foi. Commence par l'écouter, et par vivre de façon que Dieu soit honoré."
-    },
-    {
-     "sous_titre": "Un appel clair et doux"
-    },
-    {
-     "texte": "Tu as maintenant la carte de cette série. Chaque leçon te donnera des faits, des textes, des questions honnêtes, et des gestes à faire. Tu ne seras pas obligé de tout retenir. Mais si tu retiens ceci, ce sera déjà beaucoup : connaître pour aimer, aimer pour témoigner, témoigner avec douceur et vérité."
-    },
-    {
-     "texte": "Prends un moment maintenant. Dis à Dieu : « Seigneur, je te donne ma peur. Donne-moi ton amour pour mes voisins musulmans. Apprends-moi à connaître ta Parole et leurs livres, pour que je parle avec vérité et douceur. » Puis, cette semaine, dis bonjour à un voisin musulman, en le regardant dans les yeux. Ce sera ton premier pas."
+     "verset": "Jean 3:16"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "titre": "Pour vaincre la peur",
-   "texte": "Prions afin que Dieu remplace notre peur de l'islam par son amour parfait pour nos voisins musulmans (1 Jean 4:18)."
+   "titre": "Les musulmans",
+   "texte": "Prions afin que le Seigneur ouvre le cœur de nos voisins musulmans à la vérité de l'Évangile (Jean 14:6)."
   },
   {
-   "titre": "Pour la vérité",
-   "texte": "Prions afin que nous apprenions à parler de l'islam avec vérité, sans rumeur ni moquerie (Exode 20:16)."
+   "titre": "Notre regard",
+   "texte": "Prions afin que nous les regardions sans peur et sans mépris, avec l'amour de Christ (1 Jean 4:18)."
   },
   {
-   "titre": "Pour nos voisins musulmans",
-   "texte": "Prions afin que chaque musulman que nous connaissons rencontre la vérité qui rend libre (Jean 8:32)."
-  },
-  {
-   "titre": "Pour la douceur",
-   "texte": "Prions afin que nos paroles soient toujours pleines de douceur et de respect (1 Pierre 3:15)."
+   "titre": "Les chrétiens",
+   "texte": "Prions afin que les chrétiens connaissent la vérité sur l'islam et qu'ils soient prêts à répondre avec douceur (1 Pierre 3:15)."
   }
  ],
  "questions": [
   {
-   "question": "Dans cette série, que fait-on d'abord quand on donne une citation du Coran ou d'un hadith ?",
+   "question": "Environ combien de musulmans y a-t-il dans le monde ?",
    "choix": [
-    "On la donne de mémoire, sans référence.",
-    "On donne la référence exacte pour qu'on puisse la vérifier.",
-    "On la donne sans dire d'où elle vient."
+    "Environ deux cents millions",
+    "Environ deux milliards",
+    "Environ vingt milliards"
    ],
    "reponse": 1,
-   "explication": "Chaque citation est donnée avec sa référence exacte. Un musulman doit pouvoir ouvrir son livre et trouver le même texte.",
+   "explication": "Il y en a environ deux milliards, soit presque une personne sur quatre.",
    "section": "1"
   },
   {
-   "question": "Quelles sont les trois sortes d'informations séparées dans chaque leçon ?",
+   "question": "Quel est le premier mot du Coran donné à Mahomet, selon la tradition ?",
    "choix": [
-    "La source, le témoignage, ce qu'il faut vérifier.",
-    "La source, la rumeur, la mode.",
-    "Le sermon, la chanson, le conte."
-   ],
-   "reponse": 0,
-   "explication": "Il y a les sources, les témoignages d'une personne, et ce qui circule sans preuve. Elles n'ont pas la même valeur.",
-   "section": "1"
-  },
-  {
-   "question": "Pourquoi cette série évite-t-elle de dire « les musulmans sont… » ?",
-   "choix": [
-    "Parce que tous les musulmans sont pareils.",
-    "Parce que ce serait trop long à écrire.",
-    "Parce que les musulmans sont presque deux milliards et différents les uns des autres."
-   ],
-   "reponse": 2,
-   "explication": "Les musulmans sont très différents entre eux, comme les chrétiens. On dit : le texte dit, certains musulmans pensent.",
-   "section": "1"
-  },
-  {
-   "question": "Qu'a fait Paul à Athènes devant une ville pleine d'idoles ?",
-   "choix": [
-    "Il a observé, lu, puis parlé en partant de ce qu'ils savaient.",
-    "Il a insulté les idoles dans la rue.",
-    "Il a quitté la ville tout de suite."
-   ],
-   "reponse": 0,
-   "explication": "Paul a visité la ville, lu les inscriptions, cité leurs poètes, puis annoncé Jésus (Actes 17).",
-   "section": "2"
-  },
-  {
-   "question": "Que dit 1 Pierre 3:15 sur la manière de répondre ?",
-   "choix": [
-    "Avec force, pour gagner la dispute.",
-    "Avec douceur et respect.",
-    "Seulement si l'autre est d'accord avec nous."
+    "Prie !",
+    "Lis !",
+    "Combats !"
    ],
    "reponse": 1,
-   "explication": "Pierre demande d'être prêt, de répondre quand on demande, avec douceur et respect.",
+   "explication": "Coran, sourate 96, verset 1 : « Lis, au nom de ton Seigneur qui a créé. »",
    "section": "2"
   },
   {
-   "question": "Que fait l'amour parfait, selon 1 Jean 4:18 ?",
+   "question": "Qu'est-ce que l'hégire ?",
    "choix": [
-    "Il rend la crainte plus forte.",
-    "Il ne change rien à la peur.",
-    "Il bannit la crainte."
-   ],
-   "reponse": 2,
-   "explication": "L'amour parfait bannit la crainte. Plus on aime son voisin, moins on le craint.",
-   "section": "2"
-  },
-  {
-   "question": "Dans le Coran, sourate 9, versets 4 et 6, que lit-on autour du verset 5 ?",
-   "choix": [
-    "Que les pactes respectés restent valables, et que celui qui demande asile doit être protégé.",
-    "Qu'il faut tuer tout le monde sans exception.",
-    "Que ce passage parle seulement des chrétiens."
-   ],
-   "reponse": 0,
-   "explication": "Le contexte du verset 5 contient des exceptions et une protection. Mais des savants l'ont lu aussi comme une règle plus large. Les deux lectures existent.",
-   "section": "3"
-  },
-  {
-   "question": "Que veut dire « sahih » pour un hadith ?",
-   "choix": [
-    "Qu'il est faible.",
-    "Qu'il est inventé.",
-    "Qu'il est jugé authentique."
-   ],
-   "reponse": 2,
-   "explication": "Les savants musulmans classent les hadiths : sahih (authentique), hasan (bon), da'if (faible) et d'autres jugés inventés.",
-   "section": "3"
-  },
-  {
-   "question": "Quel est le défaut du test du voisin ?",
-   "choix": [
-    "Le voisin peut ignorer ce que dit son propre livre.",
-    "Il est trop difficile à faire.",
-    "Il demande de moquer le voisin."
-   ],
-   "reponse": 0,
-   "explication": "Le test protège contre la rumeur. Mais il ne remplace pas la lecture du texte, du contexte et du commentaire.",
-   "section": "3"
-  },
-  {
-   "question": "Que dit le Psaume 137, verset 9, pris tout seul, et pourquoi faut-il le lire en entier ?",
-   "choix": [
-    "C'est un ordre de Dieu pour tous.",
-    "C'est le cri d'un peuple exilé, et non un ordre de Dieu.",
-    "Ce verset n'existe pas dans la Bible."
+    "Le pèlerinage à La Mecque",
+    "Le départ de Mahomet de La Mecque vers Médine, en 622",
+    "La mort de Mahomet"
    ],
    "reponse": 1,
-   "explication": "Le psaume entier montre un peuple blessé en exil. Isoler un verset trompe le lecteur, dans la Bible comme dans le Coran.",
+   "explication": "L'hégire est le départ de Mahomet vers Médine. Le calendrier musulman commence à cette année.",
+   "section": "2"
+  },
+  {
+   "question": "D'où viennent la plupart des règles sur la manière de prier ?",
+   "choix": [
+    "Du Coran seulement",
+    "Des hadiths",
+    "Des écoles chrétiennes"
+   ],
+   "reponse": 1,
+   "explication": "Le Coran donne peu de détails. Les gestes et les heures viennent surtout des hadiths.",
    "section": "3"
+  },
+  {
+   "question": "Quels sont les deux recueils de hadiths que les sunnites placent juste après le Coran ?",
+   "choix": [
+    "Ceux de Bukhari et de Muslim",
+    "Ceux d'Abu Bakr et d'Omar",
+    "Ceux de Hussein et d'Ali"
+   ],
+   "reponse": 0,
+   "explication": "Les recueils de Bukhari et de Muslim sont tenus pour les plus sûrs.",
+   "section": "3"
+  },
+  {
+   "question": "Combien y a-t-il de piliers dans l'islam ?",
+   "choix": [
+    "Trois",
+    "Cinq",
+    "Sept"
+   ],
+   "reponse": 1,
+   "explication": "Il y a cinq piliers : la profession de foi, la prière, l'aumône, le jeûne et le pèlerinage (Bukhari, numéro 8).",
+   "section": "4"
+  },
+  {
+   "question": "Quel courant regroupe environ neuf musulmans sur dix ?",
+   "choix": [
+    "Les chiites",
+    "Les sunnites",
+    "Les ibadites"
+   ],
+   "reponse": 1,
+   "explication": "Les sunnites sont de loin les plus nombreux.",
+   "section": "5"
+  },
+  {
+   "question": "Que sont les soufis ?",
+   "choix": [
+    "Un peuple d'Arabie",
+    "Des musulmans qui cherchent Dieu par la prière du cœur et un maître, souvent dans des confréries",
+    "Les gardiens de la Kaaba"
+   ],
+   "reponse": 1,
+   "explication": "Le soufisme est une manière de vivre l'islam, présente chez les sunnites comme chez les chiites.",
+   "section": "5"
+  },
+  {
+   "question": "Que doit-on demander à un musulman plutôt que de dire « les musulmans croient que… » ?",
+   "choix": [
+    "Tu es de quelle tradition ?",
+    "Tu as combien de femmes ?",
+    "Tu connais le français ?"
+   ],
+   "reponse": 0,
+   "explication": "Les musulmans sont très différents les uns des autres. Il vaut mieux demander à la personne ce qu'elle croit.",
+   "section": "6"
   }
  ],
  "devoir": [
-  "Écris le prénom d'un musulman que tu connais. Prie pour lui chaque jour cette semaine.",
-  "Cette semaine, dis bonjour à un voisin ou à un collègue musulman, en le regardant dans les yeux. Pose-lui une question simple sur sa famille.",
-  "Lis le Psaume 14 en entier, puis le Psaume 137 en entier. Écris deux phrases : que se passerait-il si on citait un seul verset ?",
-  "Relis Actes 17, versets 16 à 34. Note trois choses que Paul a faites avant de parler.",
-  "Écris sur un papier les rumeurs sur l'islam que tu as entendues. Pour chacune, écris : « Je n'ai pas vérifié » ou « J'ai vérifié ». Ne les répète plus tant que tu n'as pas vérifié."
+  "Écris sur une feuille les noms de trois musulmans que tu connais, et prie pour chacun.",
+  "Demande à l'un d'eux, avec respect : « Toi, de quelle tradition es-tu ? Sunnite, soufi, autre ? »",
+  "Lis Jean 8:32 et 1 Jean 4:18, et note ce qui te fait peur dans l'islam.",
+  "Ouvre la rubrique Islam dans Plus, et lis la sourate 1 (la Fatiha)."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya à partir des textes musulmans (Coran, hadiths, biographie de Mahomet), citations vérifiées, à relire par un pasteur.",

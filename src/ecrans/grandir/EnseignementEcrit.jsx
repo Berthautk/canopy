@@ -36,7 +36,7 @@ function plan(e) {
   if (e.objectifs?.length) ajout('objectifs', { texte: 'Objectifs. ' + e.objectifs.join('. ') });
   if (e.introduction) ajout('intro', { texte: e.introduction });
   e.sections.forEach((s, i) => {
-    ajout(`s${i}`, { texte: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${s.titre}.` });
+    ajout(`s${i}`, { texte: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${s.titre}${/[.!?…]$/.test(s.titre) ? '' : '.'}` });
     s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || (b.sous_titre && /[.!?…:;»)]$/.test(b.sous_titre.trim()) ? b.sous_titre : b.sous_titre + '.') }));
   });
   if (e.sujets?.length) { ajout('sujets', { texte: 'Sujets de prière.' }); blocsSujets(e.sujets).forEach((b) => blocs.push(b)); }

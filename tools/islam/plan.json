@@ -43,7 +43,7 @@
     "id": "islam-1-3-ablutions-pur-impur-toilettes",
     "debut": 603,
     "fin": 723,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/ablutions.webp"
    },
    {
@@ -52,7 +52,7 @@
     "id": "islam-1-4-ramadan-tabaski-cachent-deux",
     "debut": 724,
     "fin": 843,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/ramadan-famille.webp"
    },
    {
@@ -61,7 +61,7 @@
     "id": "islam-1-5-marabouts-amulettes-eau-coran",
     "debut": 844,
     "fin": 942,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/lanterne-chapelet.webp"
    },
    {
@@ -103,7 +103,7 @@
     "id": "islam-2-1-le-coran-se-presente",
     "debut": 1241,
     "fin": 1352,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/coran-pupitre.webp"
    },
    {
@@ -400,7 +400,7 @@
     "id": "islam-5-7-aicha",
     "debut": 3996,
     "fin": 4062,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/enfant-poupee.webp"
    },
    {

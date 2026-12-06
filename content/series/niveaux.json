@@ -1,1350 +1,1343 @@
 {
- "id": "niveaux-grandir",
- "niveaux": [
-  {
-   "id": "fondations",
-   "nom": "Fondations",
-   "sous_titre": "Nouveau converti, affermissement et Bible",
-   "description": "Tu viens de donner ta vie à Jésus ? Commence par ENS1 et avance dans l'ordre. Tout y est : tes 30 premiers jours, les bases de l'Évangile, la vie quotidienne, la Bible. Rien n'est verrouillé.",
-   "parcours": [],
-   "enseignements": [
-    "enseignement-religieux-ou-chretien",
-    "enseignement-sens-de-la-croix",
-    "enseignement-doctrines-elementaires",
-    "enseignement-renoncer-oeuvres-mortes",
-    "enseignement-doctrine-baptemes",
-    "classique-spurgeon-regardez-a-moi",
-    "classique-spurgeon-repentance-qui-mene-a-la-vie",
-    "classique-spurgeon-le-sang",
-    "affermissement-1-le-salut",
-    "affermissement-2-assurance-du-salut",
-    "affermissement-3-la-tentation",
-    "affermissement-4-jesus-seigneur",
-    "affermissement-5-vivre-par-l-esprit",
-    "affermissement-6-dieu-me-parle",
-    "affermissement-7-je-parle-a-dieu",
-    "affermissement-8-rendez-vous-quotidien",
-    "affermissement-9-mon-eglise-locale",
-    "affermissement-10-temoigner",
-    "affermissement-11-bapteme-et-cene",
-    "affermissement-12-foyer-chretien",
-    "affermissement-13-suivre-jesus",
-    "bible-01-plan-de-la-bible",
-    "enseignement-origine-de-la-bible",
-    "bible-03-inspiree-de-dieu",
-    "bible-04-le-canon",
-    "bible-05-manuscrits-ancien-testament",
-    "bible-06-manuscrits-nouveau-testament",
-    "bible-07-traductions",
-    "bible-08-archeologie",
-    "bible-09-propheties-accomplies",
-    "bible-10-contradictions",
-    "bible-11-bible-et-science",
-    "bible-12-grandes-objections",
-    "bible-13-evangiles-caches",
-    "bible-14-grands-chretiens-et-la-bible",
-    "bible-15-bien-lire-et-interpreter",
-    "jesus-01-auteur-de-la-vie",
-    "jesus-02-agneau-de-dieu",
-    "jesus-03-bon-berger",
-    "jesus-04-il-est-vivant",
-    "jesus-05-christ-mon-avocat",
-    "jesus-06-christ-mon-roi"
-   ],
-   "groupes": [
+  "id": "niveaux-grandir",
+  "niveaux": [
     {
-     "titre": "Les bases du salut",
-     "description": "Être chrétien, pas seulement religieux : la croix, les fondements de la foi, le renoncement aux œuvres mortes et le baptême.",
-     "enseignements": [
-      "enseignement-religieux-ou-chretien",
-      "enseignement-sens-de-la-croix",
-      "enseignement-doctrines-elementaires",
-      "enseignement-renoncer-oeuvres-mortes",
-      "enseignement-doctrine-baptemes",
-      "classique-spurgeon-regardez-a-moi",
-      "classique-spurgeon-repentance-qui-mene-a-la-vie",
-      "classique-spurgeon-le-sang"
-     ]
+      "id": "fondations",
+      "nom": "Fondations",
+      "sous_titre": "Nouveau converti, affermissement et Bible",
+      "description": "Tu viens de donner ta vie à Jésus ? Commence par ENS1 et avance dans l'ordre. Tout y est : tes 30 premiers jours, les bases de l'Évangile, la vie quotidienne, la Bible. Rien n'est verrouillé.",
+      "parcours": [],
+      "enseignements": [
+        "enseignement-religieux-ou-chretien",
+        "enseignement-sens-de-la-croix",
+        "enseignement-doctrines-elementaires",
+        "enseignement-renoncer-oeuvres-mortes",
+        "enseignement-doctrine-baptemes",
+        "classique-spurgeon-regardez-a-moi",
+        "classique-spurgeon-repentance-qui-mene-a-la-vie",
+        "classique-spurgeon-le-sang",
+        "affermissement-1-le-salut",
+        "affermissement-2-assurance-du-salut",
+        "affermissement-3-la-tentation",
+        "affermissement-4-jesus-seigneur",
+        "affermissement-5-vivre-par-l-esprit",
+        "affermissement-6-dieu-me-parle",
+        "affermissement-7-je-parle-a-dieu",
+        "affermissement-8-rendez-vous-quotidien",
+        "affermissement-9-mon-eglise-locale",
+        "affermissement-10-temoigner",
+        "affermissement-11-bapteme-et-cene",
+        "affermissement-12-foyer-chretien",
+        "affermissement-13-suivre-jesus",
+        "bible-01-plan-de-la-bible",
+        "enseignement-origine-de-la-bible",
+        "bible-03-inspiree-de-dieu",
+        "bible-04-le-canon",
+        "bible-05-manuscrits-ancien-testament",
+        "bible-06-manuscrits-nouveau-testament",
+        "bible-07-traductions",
+        "bible-08-archeologie",
+        "bible-09-propheties-accomplies",
+        "bible-10-contradictions",
+        "bible-11-bible-et-science",
+        "bible-12-grandes-objections",
+        "bible-13-evangiles-caches",
+        "bible-14-grands-chretiens-et-la-bible",
+        "bible-15-bien-lire-et-interpreter",
+        "jesus-01-auteur-de-la-vie",
+        "jesus-02-agneau-de-dieu",
+        "jesus-03-bon-berger",
+        "jesus-04-il-est-vivant",
+        "jesus-05-christ-mon-avocat",
+        "jesus-06-christ-mon-roi"
+      ],
+      "groupes": [
+        {
+          "titre": "Les bases du salut",
+          "description": "Être chrétien, pas seulement religieux : la croix, les fondements de la foi, le renoncement aux œuvres mortes et le baptême.",
+          "enseignements": [
+            "enseignement-religieux-ou-chretien",
+            "enseignement-sens-de-la-croix",
+            "enseignement-doctrines-elementaires",
+            "enseignement-renoncer-oeuvres-mortes",
+            "enseignement-doctrine-baptemes",
+            "classique-spurgeon-regardez-a-moi",
+            "classique-spurgeon-repentance-qui-mene-a-la-vie",
+            "classique-spurgeon-le-sang"
+          ]
+        },
+        {
+          "titre": "Affermissement : bien grandir",
+          "description": "Treize enseignements pour poser les bases de la vie chrétienne : salut, prière, Bible, Église, témoignage.",
+          "enseignements": [
+            "affermissement-1-le-salut",
+            "affermissement-2-assurance-du-salut",
+            "affermissement-3-la-tentation",
+            "affermissement-4-jesus-seigneur",
+            "affermissement-5-vivre-par-l-esprit",
+            "affermissement-6-dieu-me-parle",
+            "affermissement-7-je-parle-a-dieu",
+            "affermissement-8-rendez-vous-quotidien",
+            "affermissement-9-mon-eglise-locale",
+            "affermissement-10-temoigner",
+            "affermissement-11-bapteme-et-cene",
+            "affermissement-12-foyer-chretien",
+            "affermissement-13-suivre-jesus"
+          ]
+        },
+        {
+          "titre": "Connaître la Bible",
+          "description": "D'où vient la Bible, pourquoi lui faire confiance, et comment répondre aux critiques. Quinze enseignements pour comprendre et défendre ta foi.",
+          "enseignements": [
+            "bible-01-plan-de-la-bible",
+            "enseignement-origine-de-la-bible",
+            "bible-03-inspiree-de-dieu",
+            "bible-04-le-canon",
+            "bible-05-manuscrits-ancien-testament",
+            "bible-06-manuscrits-nouveau-testament",
+            "bible-07-traductions",
+            "bible-08-archeologie",
+            "bible-09-propheties-accomplies",
+            "bible-10-contradictions",
+            "bible-11-bible-et-science",
+            "bible-12-grandes-objections",
+            "bible-13-evangiles-caches",
+            "bible-14-grands-chretiens-et-la-bible",
+            "bible-15-bien-lire-et-interpreter"
+          ]
+        },
+        {
+          "titre": "Qui est Jésus-Christ ?",
+          "description": "Six enseignements pour découvrir Jésus : l'auteur de la vie, l'Agneau de Dieu, le Bon Berger, le vivant, l'Avocat et le Roi.",
+          "enseignements": [
+            "jesus-01-auteur-de-la-vie",
+            "jesus-02-agneau-de-dieu",
+            "jesus-03-bon-berger",
+            "jesus-04-il-est-vivant",
+            "jesus-05-christ-mon-avocat",
+            "jesus-06-christ-mon-roi"
+          ]
+        }
+      ],
+      "etapes": [
+        {
+          "titre": "Tu viens de naître de nouveau",
+          "description": "Ce qui vient de se passer dans ta vie, et pourquoi tenir bon. Commence ici.",
+          "items": [
+            {
+              "id": "nc-1",
+              "type": "nc",
+              "n": 1,
+              "titre": "Tu as fait le bon choix"
+            },
+            {
+              "id": "nc-2",
+              "type": "nc",
+              "n": 2,
+              "titre": "Dieu t'aime sans condition"
+            },
+            {
+              "id": "affermissement-1-le-salut",
+              "titre": "Tu es sauvé : ce que Dieu vient de faire pour toi"
+            },
+            {
+              "id": "nc-5",
+              "type": "nc",
+              "n": 5,
+              "titre": "Une nouvelle naissance"
+            },
+            {
+              "id": "affermissement-2-assurance-du-salut",
+              "titre": "Être sûr de ton salut : ne doute plus"
+            },
+            {
+              "id": "nc-8",
+              "type": "nc",
+              "n": 8,
+              "titre": "Les faits avant les sentiments"
+            },
+            {
+              "id": "nc-6",
+              "type": "nc",
+              "n": 6,
+              "titre": "En Christ, une nouvelle identité"
+            }
+          ]
+        },
+        {
+          "titre": "Tu comprends l'Évangile",
+          "description": "Qui est Dieu, le péché, Jésus, la croix, la repentance : les bases, pas à pas.",
+          "items": [
+            {
+              "id": "dj-1",
+              "type": "dj",
+              "n": 1,
+              "titre": "Qui est Dieu ?"
+            },
+            {
+              "id": "dj-2",
+              "type": "dj",
+              "n": 2,
+              "titre": "D'où vient le mal dans le monde ?"
+            },
+            {
+              "id": "dj-3",
+              "type": "dj",
+              "n": 3,
+              "titre": "Notre vrai problème : le péché"
+            },
+            {
+              "id": "dj-4",
+              "type": "dj",
+              "n": 4,
+              "titre": "Qui est Jésus ?"
+            },
+            {
+              "id": "dj-5",
+              "type": "dj",
+              "n": 5,
+              "titre": "Pourquoi Jésus est mort"
+            },
+            {
+              "id": "dj-6",
+              "type": "dj",
+              "n": 6,
+              "titre": "Jésus est vivant"
+            },
+            {
+              "id": "dj-7",
+              "type": "dj",
+              "n": 7,
+              "titre": "Se repentir : changer de direction"
+            },
+            {
+              "id": "dj-8",
+              "type": "dj",
+              "n": 8,
+              "titre": "Donner sa vie à Jésus"
+            },
+            {
+              "id": "dj-9",
+              "type": "dj",
+              "n": 9,
+              "titre": "Être sûr de son salut"
+            },
+            {
+              "id": "dj-10",
+              "type": "dj",
+              "n": 10,
+              "titre": "Mes premiers pas avec Jésus"
+            },
+            {
+              "id": "enseignement-religieux-ou-chretien",
+              "titre": "Chrétien, et pas seulement religieux"
+            },
+            {
+              "id": "enseignement-sens-de-la-croix",
+              "titre": "Pourquoi Jésus devait mourir pour toi"
+            },
+            {
+              "id": "enseignement-renoncer-oeuvres-mortes",
+              "titre": "Laisser ton ancienne vie : ce que veut dire se convertir"
+            },
+            {
+              "id": "classique-spurgeon-repentance-qui-mene-a-la-vie",
+              "titre": "La repentance qui mène à la vie"
+            },
+            {
+              "id": "classique-spurgeon-regardez-a-moi",
+              "titre": "Tourne-toi vers Jésus et sois sauvé"
+            }
+          ]
+        },
+        {
+          "titre": "Tu marches avec Dieu chaque jour",
+          "description": "Les habitudes qui te font tenir : la prière, la Bible, l'Esprit, Jésus pour Seigneur.",
+          "items": [
+            {
+              "id": "nc-3",
+              "type": "nc",
+              "n": 3,
+              "titre": "Prier, c'est parler avec Dieu"
+            },
+            {
+              "id": "affermissement-7-je-parle-a-dieu",
+              "titre": "Parler à Dieu : la prière"
+            },
+            {
+              "id": "nc-4",
+              "type": "nc",
+              "n": 4,
+              "titre": "Lire la Bible chaque jour"
+            },
+            {
+              "id": "affermissement-6-dieu-me-parle",
+              "titre": "Écouter Dieu : lire la Bible"
+            },
+            {
+              "id": "affermissement-8-rendez-vous-quotidien",
+              "titre": "Ton rendez-vous quotidien avec Dieu"
+            },
+            {
+              "id": "nc-7",
+              "type": "nc",
+              "n": 7,
+              "titre": "Le Saint-Esprit habite en toi"
+            },
+            {
+              "id": "affermissement-5-vivre-par-l-esprit",
+              "titre": "Vivre par le Saint-Esprit"
+            },
+            {
+              "id": "affermissement-4-jesus-seigneur",
+              "titre": "Jésus, Seigneur de toute ta vie"
+            },
+            {
+              "id": "nc-18",
+              "type": "nc",
+              "n": 18,
+              "titre": "La prière persévérante"
+            },
+            {
+              "id": "nc-20",
+              "type": "nc",
+              "n": 20,
+              "titre": "La louange et la reconnaissance"
+            },
+            {
+              "id": "nc-19",
+              "type": "nc",
+              "n": 19,
+              "titre": "Le jeûne"
+            },
+            {
+              "id": "affermissement-13-suivre-jesus",
+              "titre": "Suivre Jésus chaque jour"
+            }
+          ]
+        },
+        {
+          "titre": "Tu apprends à vaincre",
+          "description": "Quand tu tombes, et les trois ennemis : le monde, la chair, le diable.",
+          "items": [
+            {
+              "id": "nc-9",
+              "type": "nc",
+              "n": 9,
+              "titre": "Quand je tombe : la confession"
+            },
+            {
+              "id": "nc-13",
+              "type": "nc",
+              "n": 13,
+              "titre": "Le premier ennemi : le monde"
+            },
+            {
+              "id": "nc-14",
+              "type": "nc",
+              "n": 14,
+              "titre": "Le deuxième ennemi : la chair"
+            },
+            {
+              "id": "nc-15",
+              "type": "nc",
+              "n": 15,
+              "titre": "Le troisième ennemi : le diable"
+            },
+            {
+              "id": "nc-16",
+              "type": "nc",
+              "n": 16,
+              "titre": "Vaincre la tentation"
+            },
+            {
+              "id": "affermissement-3-la-tentation",
+              "titre": "Vaincre la tentation"
+            },
+            {
+              "id": "nc-17",
+              "type": "nc",
+              "n": 17,
+              "titre": "L'armure de Dieu"
+            }
+          ]
+        },
+        {
+          "titre": "Tu prends ta place dans la famille de Dieu",
+          "description": "L'Église, le baptême, la cène, ton témoignage, ton service, ton foyer.",
+          "items": [
+            {
+              "id": "nc-11",
+              "type": "nc",
+              "n": 11,
+              "titre": "L'Église, ta nouvelle famille"
+            },
+            {
+              "id": "affermissement-9-mon-eglise-locale",
+              "titre": "Ton église locale : pourquoi t'y attacher"
+            },
+            {
+              "id": "nc-10",
+              "type": "nc",
+              "n": 10,
+              "titre": "Le baptême"
+            },
+            {
+              "id": "affermissement-11-bapteme-et-cene",
+              "titre": "Le baptême et la sainte cène"
+            },
+            {
+              "id": "enseignement-doctrine-baptemes",
+              "titre": "Les baptêmes dans la Bible"
+            },
+            {
+              "id": "nc-12",
+              "type": "nc",
+              "n": 12,
+              "titre": "Le repas du Seigneur"
+            },
+            {
+              "id": "nc-24",
+              "type": "nc",
+              "n": 24,
+              "titre": "Témoigner de sa foi"
+            },
+            {
+              "id": "affermissement-10-temoigner",
+              "titre": "Parler de Jésus autour de toi"
+            },
+            {
+              "id": "nc-25",
+              "type": "nc",
+              "n": 25,
+              "titre": "Servir Dieu avec ses dons"
+            },
+            {
+              "id": "nc-28",
+              "type": "nc",
+              "n": 28,
+              "titre": "Aimer et honorer les autres"
+            },
+            {
+              "id": "affermissement-12-foyer-chretien",
+              "titre": "Bâtir un foyer chrétien"
+            }
+          ]
+        },
+        {
+          "titre": "Tu deviens mûr",
+          "description": "Pardonner, maîtriser ta colère, vivre pur, bien gérer ton argent, persévérer.",
+          "items": [
+            {
+              "id": "nc-21",
+              "type": "nc",
+              "n": 21,
+              "titre": "Pardonner"
+            },
+            {
+              "id": "nc-22",
+              "type": "nc",
+              "n": 22,
+              "titre": "Maîtriser sa colère"
+            },
+            {
+              "id": "nc-23",
+              "type": "nc",
+              "n": 23,
+              "titre": "La pureté"
+            },
+            {
+              "id": "nc-26",
+              "type": "nc",
+              "n": 26,
+              "titre": "Gérer son argent selon Dieu"
+            },
+            {
+              "id": "nc-27",
+              "type": "nc",
+              "n": 27,
+              "titre": "Apprendre le contentement"
+            },
+            {
+              "id": "nc-29",
+              "type": "nc",
+              "n": 29,
+              "titre": "Jésus va revenir"
+            },
+            {
+              "id": "nc-30",
+              "type": "nc",
+              "n": 30,
+              "titre": "Persévérer jusqu'au bout"
+            },
+            {
+              "id": "enseignement-doctrines-elementaires",
+              "titre": "Les six fondements de la foi (Hébreux 6)"
+            }
+          ]
+        },
+        {
+          "titre": "Tu connais mieux ton Sauveur",
+          "description": "Jésus : l'auteur de la vie, l'Agneau, le Berger, le Vivant, l'Avocat, le Roi.",
+          "items": [
+            {
+              "id": "jesus-01-auteur-de-la-vie",
+              "titre": "Qui est Jésus, celui que tu as choisi ?"
+            },
+            {
+              "id": "jesus-02-agneau-de-dieu",
+              "titre": "Jésus, l'Agneau de Dieu"
+            },
+            {
+              "id": "jesus-03-bon-berger",
+              "titre": "Jésus, le Bon Berger"
+            },
+            {
+              "id": "jesus-04-il-est-vivant",
+              "titre": "Il est vivant !"
+            },
+            {
+              "id": "jesus-05-christ-mon-avocat",
+              "titre": "Christ, ton Avocat"
+            },
+            {
+              "id": "jesus-06-christ-mon-roi",
+              "titre": "Christ, ton Roi"
+            },
+            {
+              "id": "classique-spurgeon-le-sang",
+              "titre": "La puissance du sang de Jésus"
+            }
+          ]
+        },
+        {
+          "titre": "Tu connais ta Bible",
+          "description": "D'où vient la Bible, pourquoi lui faire confiance, comment la lire et répondre aux critiques.",
+          "items": [
+            {
+              "id": "bible-01-plan-de-la-bible",
+              "titre": "S'y retrouver dans la Bible : le plan de la grande histoire"
+            },
+            {
+              "id": "enseignement-origine-de-la-bible",
+              "titre": "D'où vient la Bible, et peut-on lui faire confiance ?"
+            },
+            {
+              "id": "bible-03-inspiree-de-dieu",
+              "titre": "Pourquoi la Bible a autorité : inspirée de Dieu"
+            },
+            {
+              "id": "bible-04-le-canon",
+              "titre": "Comment les livres de la Bible ont été reconnus"
+            },
+            {
+              "id": "bible-05-manuscrits-ancien-testament",
+              "titre": "Les manuscrits de l'Ancien Testament"
+            },
+            {
+              "id": "bible-06-manuscrits-nouveau-testament",
+              "titre": "Les manuscrits du Nouveau Testament"
+            },
+            {
+              "id": "bible-07-traductions",
+              "titre": "De l'hébreu à nos langues : les traductions"
+            },
+            {
+              "id": "bible-08-archeologie",
+              "titre": "Ce que l'archéologie a découvert"
+            },
+            {
+              "id": "bible-09-propheties-accomplies",
+              "titre": "Des prophéties accomplies"
+            },
+            {
+              "id": "bible-10-contradictions",
+              "titre": "La Bible se contredit-elle ?"
+            },
+            {
+              "id": "bible-11-bible-et-science",
+              "titre": "La Bible et la science"
+            },
+            {
+              "id": "bible-12-grandes-objections",
+              "titre": "Répondre aux grandes objections"
+            },
+            {
+              "id": "bible-13-evangiles-caches",
+              "titre": "Les « évangiles cachés » : Thomas, Judas, Marie…"
+            },
+            {
+              "id": "bible-14-grands-chretiens-et-la-bible",
+              "titre": "Les grands chrétiens et la Bible"
+            },
+            {
+              "id": "bible-15-bien-lire-et-interpreter",
+              "titre": "Bien lire et bien interpréter la Bible"
+            }
+          ]
+        }
+      ]
     },
     {
-     "titre": "Affermissement : bien grandir",
-     "description": "Treize enseignements pour poser les bases de la vie chrétienne : salut, prière, Bible, Église, témoignage.",
-     "enseignements": [
-      "affermissement-1-le-salut",
-      "affermissement-2-assurance-du-salut",
-      "affermissement-3-la-tentation",
-      "affermissement-4-jesus-seigneur",
-      "affermissement-5-vivre-par-l-esprit",
-      "affermissement-6-dieu-me-parle",
-      "affermissement-7-je-parle-a-dieu",
-      "affermissement-8-rendez-vous-quotidien",
-      "affermissement-9-mon-eglise-locale",
-      "affermissement-10-temoigner",
-      "affermissement-11-bapteme-et-cene",
-      "affermissement-12-foyer-chretien",
-      "affermissement-13-suivre-jesus"
-     ]
+      "id": "maturite-1",
+      "nom": "Maturité 1",
+      "sous_titre": "Marcher avec Dieu",
+      "description": "La prière, la Parole, le jeûne et la foi : apprendre à vivre chaque jour dans la communion avec Dieu.",
+      "parcours": [],
+      "enseignements": [
+        "disciple-v2-01-connaitre-dieu",
+        "disciple-v2-02-jesus-mon-modele",
+        "disciple-v2-03-appele-a-servir",
+        "disciple-v2-04-qui-je-suis-en-christ",
+        "disciple-v2-05-le-combat-spirituel",
+        "disciple-v2-06-les-armes-de-dieu",
+        "disciple-v2-07-le-pardon",
+        "disciple-v2-09-chretien-et-argent",
+        "disciple-v2-11-le-discernement",
+        "disciple-v2-12-parler-de-christ",
+        "disciple-v2-13-l-avenir",
+        "disciple-v2-14-retour-et-eternite",
+        "enseignement-personne-n-intercede",
+        "enseignement-nuit-de-priere",
+        "enseignement-retraite-spirituelle",
+        "classique-murray-enseigne-nous-a-prier",
+        "classique-murray-2-en-esprit-et-en-verite",
+        "classique-murray-3-seul-avec-dieu",
+        "classique-murray-4-le-notre-pere",
+        "classique-murray-5-demandez",
+        "classique-murray-6-combien-plus",
+        "classique-murray-7-le-saint-esprit",
+        "classique-murray-8-l-ami-a-minuit",
+        "classique-murray-9-maitre-de-la-moisson",
+        "classique-murray-10-que-veux-tu",
+        "classique-murray-11-croyez-que-vous-avez-recu",
+        "classique-murray-12-ayez-foi-en-dieu",
+        "classique-murray-13-priere-et-jeune",
+        "classique-murray-14-pardonnez",
+        "classique-murray-15-si-deux-s-accordent",
+        "classique-murray-16-promptement",
+        "classique-murray-17-tu-m-exauces-toujours",
+        "classique-murray-18-de-qui-est-cette-effigie",
+        "classique-murray-19-je-m-en-vais-au-pere",
+        "classique-murray-20-la-gloire-du-pere",
+        "classique-murray-21-si-vous-demeurez-en-moi",
+        "classique-murray-22-mes-paroles-en-vous",
+        "classique-murray-23-portez-du-fruit",
+        "classique-murray-24-en-mon-nom",
+        "classique-murray-25-en-ce-jour-la",
+        "classique-murray-26-j-ai-prie-pour-toi",
+        "classique-murray-27-pere-je-veux",
+        "classique-murray-28-non-ce-que-je-veux",
+        "classique-murray-29-selon-sa-volonte",
+        "classique-murray-30-un-saint-sacerdoce",
+        "classique-murray-31-priez-sans-cesse",
+        "classique-murray-32-george-muller-1",
+        "classique-murray-33-george-muller-2",
+        "classique-bounds-dieu-cherche-des-hommes",
+        "classique-bounds-2-la-lettre-tue",
+        "classique-bounds-3-parler-a-dieu-pour-les-hommes",
+        "classique-bounds-4-la-priere-avant-la-parole",
+        "classique-bounds-5-donner-du-temps-a-dieu",
+        "classique-bounds-6-de-bon-matin",
+        "classique-bounds-7-l-onction",
+        "classique-bounds-8-mettre-l-eglise-a-genoux",
+        "jeune-0-troisieme-force",
+        "jeune-1-repentance",
+        "jeune-2-consecration",
+        "jeune-3-puissance",
+        "jeune-4-riposte",
+        "jeune-5-intercession"
+      ],
+      "groupes": [
+        {
+          "titre": "Affermissement, deuxième étape",
+          "description": "Connaître Dieu, son identité en Christ, le combat, le pardon, l'argent, l'avenir.",
+          "enseignements": [
+            "disciple-v2-01-connaitre-dieu",
+            "disciple-v2-02-jesus-mon-modele",
+            "disciple-v2-03-appele-a-servir",
+            "disciple-v2-04-qui-je-suis-en-christ",
+            "disciple-v2-05-le-combat-spirituel",
+            "disciple-v2-06-les-armes-de-dieu",
+            "disciple-v2-07-le-pardon",
+            "disciple-v2-09-chretien-et-argent",
+            "disciple-v2-11-le-discernement",
+            "disciple-v2-12-parler-de-christ",
+            "disciple-v2-13-l-avenir",
+            "disciple-v2-14-retour-et-eternite"
+          ]
+        },
+        {
+          "titre": "La vie de prière",
+          "description": "Intercéder, veiller une nuit, faire une retraite : des enseignements pratiques pour entrer dans la prière.",
+          "enseignements": [
+            "enseignement-personne-n-intercede",
+            "enseignement-nuit-de-priere",
+            "enseignement-retraite-spirituelle"
+          ]
+        },
+        {
+          "titre": "Andrew Murray : l'école de la prière",
+          "description": "Les 31 leçons de « With Christ in the School of Prayer » (1885), traduites en entier, et l'annexe sur George Müller. Une leçon par jour pendant un mois.",
+          "enseignements": [
+            "classique-murray-enseigne-nous-a-prier",
+            "classique-murray-2-en-esprit-et-en-verite",
+            "classique-murray-3-seul-avec-dieu",
+            "classique-murray-4-le-notre-pere",
+            "classique-murray-5-demandez",
+            "classique-murray-6-combien-plus",
+            "classique-murray-7-le-saint-esprit",
+            "classique-murray-8-l-ami-a-minuit",
+            "classique-murray-9-maitre-de-la-moisson",
+            "classique-murray-10-que-veux-tu",
+            "classique-murray-11-croyez-que-vous-avez-recu",
+            "classique-murray-12-ayez-foi-en-dieu",
+            "classique-murray-13-priere-et-jeune",
+            "classique-murray-14-pardonnez",
+            "classique-murray-15-si-deux-s-accordent",
+            "classique-murray-16-promptement",
+            "classique-murray-17-tu-m-exauces-toujours",
+            "classique-murray-18-de-qui-est-cette-effigie",
+            "classique-murray-19-je-m-en-vais-au-pere",
+            "classique-murray-20-la-gloire-du-pere",
+            "classique-murray-21-si-vous-demeurez-en-moi",
+            "classique-murray-22-mes-paroles-en-vous",
+            "classique-murray-23-portez-du-fruit",
+            "classique-murray-24-en-mon-nom",
+            "classique-murray-25-en-ce-jour-la",
+            "classique-murray-26-j-ai-prie-pour-toi",
+            "classique-murray-27-pere-je-veux",
+            "classique-murray-28-non-ce-que-je-veux",
+            "classique-murray-29-selon-sa-volonte",
+            "classique-murray-30-un-saint-sacerdoce",
+            "classique-murray-31-priez-sans-cesse",
+            "classique-murray-32-george-muller-1",
+            "classique-murray-33-george-muller-2"
+          ]
+        },
+        {
+          "titre": "E. M. Bounds : la puissance par la prière",
+          "description": "« Power Through Prayer » (vers 1907), traduit en entier : la prière dans la vie de ceux qui servent Dieu.",
+          "enseignements": [
+            "classique-bounds-dieu-cherche-des-hommes",
+            "classique-bounds-2-la-lettre-tue",
+            "classique-bounds-3-parler-a-dieu-pour-les-hommes",
+            "classique-bounds-4-la-priere-avant-la-parole",
+            "classique-bounds-5-donner-du-temps-a-dieu",
+            "classique-bounds-6-de-bon-matin",
+            "classique-bounds-7-l-onction",
+            "classique-bounds-8-mettre-l-eglise-a-genoux"
+          ]
+        },
+        {
+          "titre": "Le jeûne",
+          "description": "Six enseignements sur les différentes formes de jeûne biblique.",
+          "enseignements": [
+            "jeune-0-troisieme-force",
+            "jeune-1-repentance",
+            "jeune-2-consecration",
+            "jeune-3-puissance",
+            "jeune-4-riposte",
+            "jeune-5-intercession"
+          ]
+        }
+      ]
     },
     {
-     "titre": "Connaître la Bible",
-     "description": "D'où vient la Bible, pourquoi lui faire confiance, et comment répondre aux critiques. Quinze enseignements pour comprendre et défendre ta foi.",
-     "enseignements": [
-      "bible-01-plan-de-la-bible",
-      "enseignement-origine-de-la-bible",
-      "bible-03-inspiree-de-dieu",
-      "bible-04-le-canon",
-      "bible-05-manuscrits-ancien-testament",
-      "bible-06-manuscrits-nouveau-testament",
-      "bible-07-traductions",
-      "bible-08-archeologie",
-      "bible-09-propheties-accomplies",
-      "bible-10-contradictions",
-      "bible-11-bible-et-science",
-      "bible-12-grandes-objections",
-      "bible-13-evangiles-caches",
-      "bible-14-grands-chretiens-et-la-bible",
-      "bible-15-bien-lire-et-interpreter"
-     ]
+      "id": "maturite-2",
+      "nom": "Maturité 2",
+      "sous_titre": "Le caractère de Christ et le combat",
+      "description": "La sanctification commence : ce n'est pas la religion ni les œuvres, c'est Christ formé en nous. L'intégrité, la douceur, le combat spirituel et le service.",
+      "parcours": [],
+      "enseignements": [
+        "disciple-v3-01-membres",
+        "disciple-v3-02-s-aimer",
+        "disciple-v3-03-amour-en-actes",
+        "disciple-v3-04-s-encourager",
+        "disciple-v3-05-se-servir",
+        "disciple-v3-06-se-supporter",
+        "disciple-v3-07-s-accepter",
+        "disciple-v3-08-s-exhorter",
+        "disciple-v3-09-reprendre-avec-douceur",
+        "disciple-v3-10-saluer-accueillir",
+        "disciple-v3-11-hospitalite",
+        "enseignement-sanctification",
+        "classique-spurgeon-doux-et-humble",
+        "enseignement-combat-spirituel-2",
+        "enseignement-ruses-malin",
+        "enseignement-ko-ennemi",
+        "enseignement-origine-demons",
+        "enseignement-differents-cieux",
+        "enseignement-evangelisation",
+        "classique-spurgeon-contrains-les-d-entrer",
+        "mensonges-01-mensonges-qui-nous-lient",
+        "mensonges-02-la-verite-qui-libere",
+        "mensonges-03-je-suis-seul",
+        "mensonges-04-c-est-impossible",
+        "mensonges-05-je-peux",
+        "mensonges-06-j-ai-peur",
+        "mensonges-07-tout-le-monde-le-fait",
+        "mensonges-08-pas-de-justice",
+        "mensonges-09-dieu-ne-pardonnera-pas",
+        "mensonges-10-je-ne-peux-pas-supporter",
+        "mensonges-11-si-seulement-plus-d-argent",
+        "mensonges-12-toutes-les-religions",
+        "mensonges-13-ne-juge-pas-sois-tolerant",
+        "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
+        "mensonges-15-hypocrisie-dans-l-eglise",
+        "mensonges-16-le-machisme",
+        "mensonges-17-hommes-de-verite",
+        "mensonges-18-la-femme-moderne",
+        "mensonges-19-l-evangile-et-la-prosperite",
+        "mensonges-20-la-prosperite-2",
+        "mensonges-21-suis-je-encore-sauve",
+        "mensonges-22-questions-avant-de-recevoir-christ",
+        "mensonges-23-la-verite-ou-le-mensonge",
+        "missions-01-le-defi-des-missions",
+        "missions-02-pionniers-des-missions",
+        "missions-03-le-pere-des-missions-modernes",
+        "missions-04-comment-entendront-ils",
+        "missions-05-pourquoi-pas-plus-de-missionnaires",
+        "missions-06-possible-ou-impossible",
+        "missions-07-peuples-non-atteints",
+        "missions-08-comment-commencer",
+        "missions-09-une-seule-vie",
+        "missions-10-recompenses"
+      ],
+      "groupes": [
+        {
+          "titre": "Les uns les autres",
+          "description": "Vivre l'Église au quotidien : s'aimer, s'encourager, se servir, se supporter, s'accueillir.",
+          "enseignements": [
+            "disciple-v3-01-membres",
+            "disciple-v3-02-s-aimer",
+            "disciple-v3-03-amour-en-actes",
+            "disciple-v3-04-s-encourager",
+            "disciple-v3-05-se-servir",
+            "disciple-v3-06-se-supporter",
+            "disciple-v3-07-s-accepter",
+            "disciple-v3-08-s-exhorter",
+            "disciple-v3-09-reprendre-avec-douceur",
+            "disciple-v3-10-saluer-accueillir",
+            "disciple-v3-11-hospitalite"
+          ]
+        },
+        {
+          "titre": "Le caractère de Christ",
+          "description": "La sanctification : Christ formé en nous, doux et humble de cœur.",
+          "enseignements": [
+            "enseignement-sanctification",
+            "classique-spurgeon-doux-et-humble"
+          ]
+        },
+        {
+          "titre": "Le combat spirituel",
+          "description": "Se tenir à la brèche, détecter les ruses de l'ennemi, comprendre le monde invisible.",
+          "enseignements": [
+            "enseignement-combat-spirituel-2",
+            "enseignement-ruses-malin",
+            "enseignement-ko-ennemi",
+            "enseignement-origine-demons",
+            "enseignement-differents-cieux"
+          ]
+        },
+        {
+          "titre": "Évangéliser",
+          "description": "Le secret de l'évangélisation et l'urgence d'annoncer Christ.",
+          "enseignements": [
+            "enseignement-evangelisation",
+            "classique-spurgeon-contrains-les-d-entrer"
+          ]
+        },
+        {
+          "titre": "Réponses bibliques aux mensonges",
+          "description": "Douze enseignements pour reconnaître les mensonges les plus courants (je suis seul, c'est impossible, j'ai peur, tout le monde le fait, Dieu ne me pardonnera pas…) et y répondre par la Parole de Dieu.",
+          "enseignements": [
+            "mensonges-01-mensonges-qui-nous-lient",
+            "mensonges-02-la-verite-qui-libere",
+            "mensonges-03-je-suis-seul",
+            "mensonges-04-c-est-impossible",
+            "mensonges-05-je-peux",
+            "mensonges-06-j-ai-peur",
+            "mensonges-07-tout-le-monde-le-fait",
+            "mensonges-08-pas-de-justice",
+            "mensonges-09-dieu-ne-pardonnera-pas",
+            "mensonges-10-je-ne-peux-pas-supporter",
+            "mensonges-11-si-seulement-plus-d-argent",
+            "mensonges-12-toutes-les-religions"
+          ]
+        },
+        {
+          "titre": "Plus de réponses aux mensonges : couple, église, prospérité",
+          "description": "Ne juge pas, l'hypocrisie dans l'église, le machisme, la femme, l'Évangile de la prospérité, la vraie foi, l'assurance du salut.",
+          "enseignements": [
+            "mensonges-13-ne-juge-pas-sois-tolerant",
+            "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
+            "mensonges-15-hypocrisie-dans-l-eglise",
+            "mensonges-16-le-machisme",
+            "mensonges-17-hommes-de-verite",
+            "mensonges-18-la-femme-moderne",
+            "mensonges-19-l-evangile-et-la-prosperite",
+            "mensonges-20-la-prosperite-2",
+            "mensonges-21-suis-je-encore-sauve",
+            "mensonges-22-questions-avant-de-recevoir-christ",
+            "mensonges-23-la-verite-ou-le-mensonge"
+          ]
+        },
+        {
+          "titre": "Les missions mondiales",
+          "description": "Dix enseignements sur l'ordre de Jésus d'aller vers toutes les nations : Paul, William Carey, la chaîne du salut, les peuples non atteints, une seule vie.",
+          "enseignements": [
+            "missions-01-le-defi-des-missions",
+            "missions-02-pionniers-des-missions",
+            "missions-03-le-pere-des-missions-modernes",
+            "missions-04-comment-entendront-ils",
+            "missions-05-pourquoi-pas-plus-de-missionnaires",
+            "missions-06-possible-ou-impossible",
+            "missions-07-peuples-non-atteints",
+            "missions-08-comment-commencer",
+            "missions-09-une-seule-vie",
+            "missions-10-recompenses"
+          ]
+        }
+      ]
     },
     {
-     "titre": "Qui est Jésus-Christ ?",
-     "description": "Six enseignements pour découvrir Jésus : l'auteur de la vie, l'Agneau de Dieu, le Bon Berger, le vivant, l'Avocat et le Roi.",
-     "enseignements": [
-      "jesus-01-auteur-de-la-vie",
-      "jesus-02-agneau-de-dieu",
-      "jesus-03-bon-berger",
-      "jesus-04-il-est-vivant",
-      "jesus-05-christ-mon-avocat",
-      "jesus-06-christ-mon-roi"
-     ]
+      "id": "maturite-3",
+      "nom": "Maturité 3",
+      "sous_titre": "Sainteté et consécration",
+      "description": "Pour le chrétien qui pense être exemplaire : les péchés que la conscience ne reproche plus, la désobéissance au Saint-Esprit, le corps temple de Dieu. Des enseignements qui sondent le cœur. Des questions concrètes : musique, mode, copinage, polygamie.",
+      "parcours": [],
+      "enseignements": [
+        "enseignement-peches-subtils",
+        "enseignement-chretien-et-musique",
+        "enseignement-chretien-et-mode",
+        "enseignement-chretien-et-copinage",
+        "enseignement-chretien-et-polygamie",
+        "enseignement-attrister-l-esprit",
+        "enseignement-corps-temple"
+      ],
+      "etapes": [
+        {
+          "titre": "Sainteté et consécration",
+          "description": "Pour le chrétien qui pense être exemplaire : les péchés que la conscience ne reproche plus, la désobéissance au Saint-Esprit, le corps temple de Dieu. Des enseignements qui sondent le cœur. Des questions concrètes : musique, mode, copinage, polygamie.",
+          "items": [
+            {
+              "id": "enseignement-peches-subtils"
+            },
+            {
+              "id": "enseignement-chretien-et-musique"
+            },
+            {
+              "id": "enseignement-chretien-et-mode"
+            },
+            {
+              "id": "enseignement-chretien-et-copinage"
+            },
+            {
+              "id": "enseignement-chretien-et-polygamie"
+            },
+            {
+              "id": "enseignement-attrister-l-esprit"
+            },
+            {
+              "id": "enseignement-corps-temple"
+            }
+          ]
+        },
+        {
+          "titre": "Se libérer : 90 jours guidés",
+          "description": "Un enseignement et une prière chaque jour pour vaincre la masturbation et la pornographie. Le parcours s'ouvre jour après jour.",
+          "items": [
+            {
+              "id": "orizon",
+              "type": "orizon",
+              "titre": "90 jours pour se libérer de la masturbation et de la pornographie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maturite-4",
+      "nom": "Maturité 4",
+      "sous_titre": "L'enseignement des apôtres",
+      "description": "« Ils persévéraient dans l'enseignement des apôtres » (Actes 2:42). Ce que Pierre, Paul, Jean et les autres apôtres enseignaient aux premières églises : la repentance, le Saint-Esprit, la grâce, la sainteté, la communion, la souffrance, la saine doctrine et le retour du Seigneur.",
+      "parcours": [],
+      "enseignements": [
+        "apotres-01-jesus-le-christ",
+        "apotres-02-croix-resurrection",
+        "apotres-03-repentance-restitution",
+        "apotres-04-promesse-saint-esprit",
+        "apotres-05-sauves-par-grace",
+        "apotres-06-fuir-impudicite",
+        "apotres-07-communion-fraternelle",
+        "apotres-08-fraction-du-pain-et-prieres",
+        "apotres-09-souffrir-pour-son-nom",
+        "apotres-10-saine-doctrine",
+        "apotres-11-retour-du-seigneur",
+        "apotres-12-ordre-dans-l-eglise"
+      ]
+    },
+    {
+      "id": "maturite-5",
+      "nom": "Maturité 5",
+      "sous_titre": "L'islam de A à Z",
+      "description": "Connaître l'islam à partir de ses propres sources, pour perdre la peur, comprendre les musulmans et leur présenter l'Évangile. Tout le plan est visible ; les leçons s'ouvrent au fur et à mesure qu'elles sont prêtes.",
+      "parcours": [],
+      "enseignements": [
+        "islam-0-introduction",
+        "islam-1-1-comment-islam-s-repandu",
+        "islam-1-3-ablutions-pur-impur-toilettes",
+        "islam-1-4-ramadan-tabaski-cachent-deux",
+        "islam-1-5-marabouts-amulettes-eau-coran",
+        "islam-2-1-le-coran-se-presente",
+        "islam-5-7-aicha"
+      ],
+      "groupes": [
+        {
+          "titre": "Partie 0 · Avant de commencer",
+          "description": "Pourquoi cette série existe, dans quel esprit elle est écrite, et comment lire les sources de l'islam sans les déformer.",
+          "plan": [
+            {
+              "titre": "Introduction : pourquoi cette série, n'ayez pas peur, lire sans déformer",
+              "id": "islam-0-introduction"
+            }
+          ],
+          "enseignements": [
+            "islam-0-introduction"
+          ]
+        },
+        {
+          "titre": "Partie 1 · L'islam que vous croisez chaque jour",
+          "description": "Ce que tu vois chaque jour chez tes voisins : la prière, les ablutions, les fêtes, les marabouts, les confréries, les piliers.",
+          "plan": [
+            {
+              "titre": "Comment l'islam s'est répandu dans le monde",
+              "id": "islam-1-1-comment-islam-s-repandu"
+            },
+            {
+              "titre": "La prière musulmane : ce que disent les mots",
+              "id": null
+            },
+            {
+              "titre": "Ablutions, pur et impur, toilettes : un monde de règles",
+              "id": null
+            },
+            {
+              "titre": "Ramadan et Tabaski : ce que cachent les deux grandes fêtes",
+              "id": null
+            },
+            {
+              "titre": "Marabouts, amulettes et eau du Coran",
+              "id": null
+            },
+            {
+              "titre": "Les confréries soufies : l'islam des saints et des chapelets",
+              "id": null
+            },
+            {
+              "titre": "Sunnites, chiites et les autres",
+              "id": null
+            },
+            {
+              "titre": "Les cinq piliers, et le pèlerinage que vous ne voyez pas",
+              "id": null
+            }
+          ],
+          "enseignements": [
+            "islam-1-1-comment-islam-s-repandu"
+          ]
+        },
+        {
+          "titre": "Partie 2 · Les livres de l'islam",
+          "description": "Le Coran, les hadiths, la vie de Mahomet : comment ces livres se présentent, comment ils ont été écrits, et comment on les lit.",
+          "plan": [
+            {
+              "titre": "Comment le Coran se présente",
+              "id": null
+            },
+            {
+              "titre": "Réciter avant de comprendre",
+              "id": null
+            },
+            {
+              "titre": "Comment le Coran a été mis par écrit",
+              "id": null
+            },
+            {
+              "titre": "Plusieurs lectures du Coran",
+              "id": null
+            },
+            {
+              "titre": "L'abrogation et les versets disparus",
+              "id": null
+            },
+            {
+              "titre": "Des récits plus anciens dans le Coran",
+              "id": null
+            },
+            {
+              "titre": "Les hadiths : la deuxième source de l'islam",
+              "id": null
+            },
+            {
+              "titre": "La Sira : ce que l'on sait de la vie de Mahomet, et comment",
+              "id": null
+            },
+            {
+              "titre": "Les savants et les écoles de droit",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        },
+        {
+          "titre": "Partie 3 · Mahomet selon ses propres sources",
+          "description": "La vie de Mahomet racontée par les sources musulmanes elles-mêmes, de sa jeunesse à sa mort.",
+          "plan": [
+            {
+              "titre": "Pourquoi chaque détail de sa vie compte",
+              "id": null
+            },
+            {
+              "titre": "Jeunesse : un orphelin, un moine chrétien et une riche veuve",
+              "id": null
+            },
+            {
+              "titre": "La première révélation",
+              "id": null
+            },
+            {
+              "titre": "La Mecque : persécution, exil et versets discutés",
+              "id": null
+            },
+            {
+              "titre": "Le voyage nocturne : de La Mecque au ciel",
+              "id": null
+            },
+            {
+              "titre": "Médine : le prophète devient chef",
+              "id": null
+            },
+            {
+              "titre": "Les batailles et les expéditions",
+              "id": null
+            },
+            {
+              "titre": "Les mariages de Mahomet",
+              "id": null
+            },
+            {
+              "titre": "La mort de Mahomet",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        },
+        {
+          "titre": "Partie 4 · Le monde invisible de l'islam",
+          "description": "Allah, les anges, les djinns, le destin, la fin des temps, la tombe, le paradis et l'enfer.",
+          "plan": [
+            {
+              "titre": "Allah, ses 99 noms, et le nom qui manque",
+              "id": null
+            },
+            {
+              "titre": "Allah est-il le Dieu de la Bible ?",
+              "id": null
+            },
+            {
+              "titre": "Anges, djinns et le « compagnon » invisible",
+              "id": null
+            },
+            {
+              "titre": "Le destin : « c'était écrit »",
+              "id": null
+            },
+            {
+              "titre": "La fin des temps : le Mahdi, l'Antéchrist et le retour de Jésus",
+              "id": null
+            },
+            {
+              "titre": "La tombe, la balance et le pont",
+              "id": null
+            },
+            {
+              "titre": "Le paradis et l'enfer",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        },
+        {
+          "titre": "Partie 5 · La loi musulmane et la vie en société",
+          "description": "La charia, le non-musulman, le jihad, l'apostasie, la femme, le mariage, les esclaves, la parole, la communauté.",
+          "plan": [
+            {
+              "titre": "Qu'est-ce que la charia ?",
+              "id": null
+            },
+            {
+              "titre": "Le non-musulman dans la loi musulmane",
+              "id": null
+            },
+            {
+              "titre": "Le jihad",
+              "id": null
+            },
+            {
+              "titre": "Apostasie et blasphème",
+              "id": null
+            },
+            {
+              "titre": "La femme dans les textes de l'islam",
+              "id": null
+            },
+            {
+              "titre": "Mariage, divorce et polygamie",
+              "id": null
+            },
+            {
+              "titre": "Aïcha et le mariage des fillettes",
+              "id": null
+            },
+            {
+              "titre": "Maîtres, esclaves et captives",
+              "id": null
+            },
+            {
+              "titre": "Le vrai et le faux dans la parole",
+              "id": null
+            },
+            {
+              "titre": "La force de la communauté",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        },
+        {
+          "titre": "Partie 6 · Jésus, la Bible et la croix",
+          "description": "Ce que le Coran dit de Jésus, de Marie, de la croix, et ce que l'islam dit de la Bible.",
+          "plan": [
+            {
+              "titre": "Le Jésus du Coran",
+              "id": null
+            },
+            {
+              "titre": "Marie dans le Coran",
+              "id": null
+            },
+            {
+              "titre": "« Fils de Dieu » : ce que l'islam refuse vraiment",
+              "id": null
+            },
+            {
+              "titre": "La croix",
+              "id": null
+            },
+            {
+              "titre": "La Bible a-t-elle été falsifiée ?",
+              "id": null
+            },
+            {
+              "titre": "Mahomet annoncé dans la Bible ?",
+              "id": null
+            },
+            {
+              "titre": "Les prophètes en commun : des ponts vers l'Évangile",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        },
+        {
+          "titre": "Partie 7 · La grande question : le salut",
+          "description": "Comment on est sauvé selon l'islam, pourquoi il n'y a pas d'assurance, et la réponse de l'Évangile.",
+          "plan": [
+            {
+              "titre": "Comment on est sauvé selon l'islam",
+              "id": null
+            },
+            {
+              "titre": "Pas d'assurance, même pour Mahomet",
+              "id": null
+            },
+            {
+              "titre": "Le sacrifice sans le pardon",
+              "id": null
+            },
+            {
+              "titre": "La réponse de l'Évangile",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        },
+        {
+          "titre": "Partie 8 · Vivre côte à côte",
+          "description": "Mariage mixte, fêtes, viande, salutations : vivre avec ses voisins musulmans, et se souvenir de ce qui a fait souffrir.",
+          "plan": [
+            {
+              "titre": "Le mariage mixte : ce que dit la loi musulmane",
+              "id": null
+            },
+            {
+              "titre": "Ce que les parents chrétiens doivent savoir",
+              "id": null
+            },
+            {
+              "titre": "Fêtes, viande et salutations",
+              "id": null
+            },
+            {
+              "titre": "Quand l'islam a fait souffrir",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        },
+        {
+          "titre": "Partie 9 · Parler à un musulman et accompagner",
+          "description": "Le cœur avant la méthode, les sujets à aborder dans l'ordre, les objections, et l'accompagnement d'un musulman qui suit Jésus.",
+          "plan": [
+            {
+              "titre": "Le cœur avant la méthode",
+              "id": null
+            },
+            {
+              "titre": "Partir de ce qu'il croit déjà",
+              "id": null
+            },
+            {
+              "titre": "Par quels sujets commencer ? Le chemin de la conversation",
+              "id": null
+            },
+            {
+              "titre": "Répondre aux grandes objections",
+              "id": null
+            },
+            {
+              "titre": "Les erreurs à éviter",
+              "id": null
+            },
+            {
+              "titre": "Rêves et visions",
+              "id": null
+            },
+            {
+              "titre": "Accompagner un musulman qui suit Jésus",
+              "id": null
+            },
+            {
+              "titre": "Quand un chrétien devient musulman",
+              "id": null
+            }
+          ],
+          "enseignements": []
+        }
+      ]
     }
-   ],
-   "etapes": [
-    {
-     "titre": "Tu viens de naître de nouveau",
-     "description": "Ce qui vient de se passer dans ta vie, et pourquoi tenir bon. Commence ici.",
-     "items": [
-      {
-       "id": "nc-1",
-       "type": "nc",
-       "n": 1,
-       "titre": "Tu as fait le bon choix"
-      },
-      {
-       "id": "nc-2",
-       "type": "nc",
-       "n": 2,
-       "titre": "Dieu t'aime sans condition"
-      },
-      {
-       "id": "affermissement-1-le-salut",
-       "titre": "Tu es sauvé : ce que Dieu vient de faire pour toi"
-      },
-      {
-       "id": "nc-5",
-       "type": "nc",
-       "n": 5,
-       "titre": "Une nouvelle naissance"
-      },
-      {
-       "id": "affermissement-2-assurance-du-salut",
-       "titre": "Être sûr de ton salut : ne doute plus"
-      },
-      {
-       "id": "nc-8",
-       "type": "nc",
-       "n": 8,
-       "titre": "Les faits avant les sentiments"
-      },
-      {
-       "id": "nc-6",
-       "type": "nc",
-       "n": 6,
-       "titre": "En Christ, une nouvelle identité"
-      }
-     ]
-    },
-    {
-     "titre": "Tu comprends l'Évangile",
-     "description": "Qui est Dieu, le péché, Jésus, la croix, la repentance : les bases, pas à pas.",
-     "items": [
-      {
-       "id": "dj-1",
-       "type": "dj",
-       "n": 1,
-       "titre": "Qui est Dieu ?"
-      },
-      {
-       "id": "dj-2",
-       "type": "dj",
-       "n": 2,
-       "titre": "D'où vient le mal dans le monde ?"
-      },
-      {
-       "id": "dj-3",
-       "type": "dj",
-       "n": 3,
-       "titre": "Notre vrai problème : le péché"
-      },
-      {
-       "id": "dj-4",
-       "type": "dj",
-       "n": 4,
-       "titre": "Qui est Jésus ?"
-      },
-      {
-       "id": "dj-5",
-       "type": "dj",
-       "n": 5,
-       "titre": "Pourquoi Jésus est mort"
-      },
-      {
-       "id": "dj-6",
-       "type": "dj",
-       "n": 6,
-       "titre": "Jésus est vivant"
-      },
-      {
-       "id": "dj-7",
-       "type": "dj",
-       "n": 7,
-       "titre": "Se repentir : changer de direction"
-      },
-      {
-       "id": "dj-8",
-       "type": "dj",
-       "n": 8,
-       "titre": "Donner sa vie à Jésus"
-      },
-      {
-       "id": "dj-9",
-       "type": "dj",
-       "n": 9,
-       "titre": "Être sûr de son salut"
-      },
-      {
-       "id": "dj-10",
-       "type": "dj",
-       "n": 10,
-       "titre": "Mes premiers pas avec Jésus"
-      },
-      {
-       "id": "enseignement-religieux-ou-chretien",
-       "titre": "Chrétien, et pas seulement religieux"
-      },
-      {
-       "id": "enseignement-sens-de-la-croix",
-       "titre": "Pourquoi Jésus devait mourir pour toi"
-      },
-      {
-       "id": "enseignement-renoncer-oeuvres-mortes",
-       "titre": "Laisser ton ancienne vie : ce que veut dire se convertir"
-      },
-      {
-       "id": "classique-spurgeon-repentance-qui-mene-a-la-vie",
-       "titre": "La repentance qui mène à la vie"
-      },
-      {
-       "id": "classique-spurgeon-regardez-a-moi",
-       "titre": "Tourne-toi vers Jésus et sois sauvé"
-      }
-     ]
-    },
-    {
-     "titre": "Tu marches avec Dieu chaque jour",
-     "description": "Les habitudes qui te font tenir : la prière, la Bible, l'Esprit, Jésus pour Seigneur.",
-     "items": [
-      {
-       "id": "nc-3",
-       "type": "nc",
-       "n": 3,
-       "titre": "Prier, c'est parler avec Dieu"
-      },
-      {
-       "id": "affermissement-7-je-parle-a-dieu",
-       "titre": "Parler à Dieu : la prière"
-      },
-      {
-       "id": "nc-4",
-       "type": "nc",
-       "n": 4,
-       "titre": "Lire la Bible chaque jour"
-      },
-      {
-       "id": "affermissement-6-dieu-me-parle",
-       "titre": "Écouter Dieu : lire la Bible"
-      },
-      {
-       "id": "affermissement-8-rendez-vous-quotidien",
-       "titre": "Ton rendez-vous quotidien avec Dieu"
-      },
-      {
-       "id": "nc-7",
-       "type": "nc",
-       "n": 7,
-       "titre": "Le Saint-Esprit habite en toi"
-      },
-      {
-       "id": "affermissement-5-vivre-par-l-esprit",
-       "titre": "Vivre par le Saint-Esprit"
-      },
-      {
-       "id": "affermissement-4-jesus-seigneur",
-       "titre": "Jésus, Seigneur de toute ta vie"
-      },
-      {
-       "id": "nc-18",
-       "type": "nc",
-       "n": 18,
-       "titre": "La prière persévérante"
-      },
-      {
-       "id": "nc-20",
-       "type": "nc",
-       "n": 20,
-       "titre": "La louange et la reconnaissance"
-      },
-      {
-       "id": "nc-19",
-       "type": "nc",
-       "n": 19,
-       "titre": "Le jeûne"
-      },
-      {
-       "id": "affermissement-13-suivre-jesus",
-       "titre": "Suivre Jésus chaque jour"
-      }
-     ]
-    },
-    {
-     "titre": "Tu apprends à vaincre",
-     "description": "Quand tu tombes, et les trois ennemis : le monde, la chair, le diable.",
-     "items": [
-      {
-       "id": "nc-9",
-       "type": "nc",
-       "n": 9,
-       "titre": "Quand je tombe : la confession"
-      },
-      {
-       "id": "nc-13",
-       "type": "nc",
-       "n": 13,
-       "titre": "Le premier ennemi : le monde"
-      },
-      {
-       "id": "nc-14",
-       "type": "nc",
-       "n": 14,
-       "titre": "Le deuxième ennemi : la chair"
-      },
-      {
-       "id": "nc-15",
-       "type": "nc",
-       "n": 15,
-       "titre": "Le troisième ennemi : le diable"
-      },
-      {
-       "id": "nc-16",
-       "type": "nc",
-       "n": 16,
-       "titre": "Vaincre la tentation"
-      },
-      {
-       "id": "affermissement-3-la-tentation",
-       "titre": "Vaincre la tentation"
-      },
-      {
-       "id": "nc-17",
-       "type": "nc",
-       "n": 17,
-       "titre": "L'armure de Dieu"
-      }
-     ]
-    },
-    {
-     "titre": "Tu prends ta place dans la famille de Dieu",
-     "description": "L'Église, le baptême, la cène, ton témoignage, ton service, ton foyer.",
-     "items": [
-      {
-       "id": "nc-11",
-       "type": "nc",
-       "n": 11,
-       "titre": "L'Église, ta nouvelle famille"
-      },
-      {
-       "id": "affermissement-9-mon-eglise-locale",
-       "titre": "Ton église locale : pourquoi t'y attacher"
-      },
-      {
-       "id": "nc-10",
-       "type": "nc",
-       "n": 10,
-       "titre": "Le baptême"
-      },
-      {
-       "id": "affermissement-11-bapteme-et-cene",
-       "titre": "Le baptême et la sainte cène"
-      },
-      {
-       "id": "enseignement-doctrine-baptemes",
-       "titre": "Les baptêmes dans la Bible"
-      },
-      {
-       "id": "nc-12",
-       "type": "nc",
-       "n": 12,
-       "titre": "Le repas du Seigneur"
-      },
-      {
-       "id": "nc-24",
-       "type": "nc",
-       "n": 24,
-       "titre": "Témoigner de sa foi"
-      },
-      {
-       "id": "affermissement-10-temoigner",
-       "titre": "Parler de Jésus autour de toi"
-      },
-      {
-       "id": "nc-25",
-       "type": "nc",
-       "n": 25,
-       "titre": "Servir Dieu avec ses dons"
-      },
-      {
-       "id": "nc-28",
-       "type": "nc",
-       "n": 28,
-       "titre": "Aimer et honorer les autres"
-      },
-      {
-       "id": "affermissement-12-foyer-chretien",
-       "titre": "Bâtir un foyer chrétien"
-      }
-     ]
-    },
-    {
-     "titre": "Tu deviens mûr",
-     "description": "Pardonner, maîtriser ta colère, vivre pur, bien gérer ton argent, persévérer.",
-     "items": [
-      {
-       "id": "nc-21",
-       "type": "nc",
-       "n": 21,
-       "titre": "Pardonner"
-      },
-      {
-       "id": "nc-22",
-       "type": "nc",
-       "n": 22,
-       "titre": "Maîtriser sa colère"
-      },
-      {
-       "id": "nc-23",
-       "type": "nc",
-       "n": 23,
-       "titre": "La pureté"
-      },
-      {
-       "id": "nc-26",
-       "type": "nc",
-       "n": 26,
-       "titre": "Gérer son argent selon Dieu"
-      },
-      {
-       "id": "nc-27",
-       "type": "nc",
-       "n": 27,
-       "titre": "Apprendre le contentement"
-      },
-      {
-       "id": "nc-29",
-       "type": "nc",
-       "n": 29,
-       "titre": "Jésus va revenir"
-      },
-      {
-       "id": "nc-30",
-       "type": "nc",
-       "n": 30,
-       "titre": "Persévérer jusqu'au bout"
-      },
-      {
-       "id": "enseignement-doctrines-elementaires",
-       "titre": "Les six fondements de la foi (Hébreux 6)"
-      }
-     ]
-    },
-    {
-     "titre": "Tu connais mieux ton Sauveur",
-     "description": "Jésus : l'auteur de la vie, l'Agneau, le Berger, le Vivant, l'Avocat, le Roi.",
-     "items": [
-      {
-       "id": "jesus-01-auteur-de-la-vie",
-       "titre": "Qui est Jésus, celui que tu as choisi ?"
-      },
-      {
-       "id": "jesus-02-agneau-de-dieu",
-       "titre": "Jésus, l'Agneau de Dieu"
-      },
-      {
-       "id": "jesus-03-bon-berger",
-       "titre": "Jésus, le Bon Berger"
-      },
-      {
-       "id": "jesus-04-il-est-vivant",
-       "titre": "Il est vivant !"
-      },
-      {
-       "id": "jesus-05-christ-mon-avocat",
-       "titre": "Christ, ton Avocat"
-      },
-      {
-       "id": "jesus-06-christ-mon-roi",
-       "titre": "Christ, ton Roi"
-      },
-      {
-       "id": "classique-spurgeon-le-sang",
-       "titre": "La puissance du sang de Jésus"
-      }
-     ]
-    },
-    {
-     "titre": "Tu connais ta Bible",
-     "description": "D'où vient la Bible, pourquoi lui faire confiance, comment la lire et répondre aux critiques.",
-     "items": [
-      {
-       "id": "bible-01-plan-de-la-bible",
-       "titre": "S'y retrouver dans la Bible : le plan de la grande histoire"
-      },
-      {
-       "id": "enseignement-origine-de-la-bible",
-       "titre": "D'où vient la Bible, et peut-on lui faire confiance ?"
-      },
-      {
-       "id": "bible-03-inspiree-de-dieu",
-       "titre": "Pourquoi la Bible a autorité : inspirée de Dieu"
-      },
-      {
-       "id": "bible-04-le-canon",
-       "titre": "Comment les livres de la Bible ont été reconnus"
-      },
-      {
-       "id": "bible-05-manuscrits-ancien-testament",
-       "titre": "Les manuscrits de l'Ancien Testament"
-      },
-      {
-       "id": "bible-06-manuscrits-nouveau-testament",
-       "titre": "Les manuscrits du Nouveau Testament"
-      },
-      {
-       "id": "bible-07-traductions",
-       "titre": "De l'hébreu à nos langues : les traductions"
-      },
-      {
-       "id": "bible-08-archeologie",
-       "titre": "Ce que l'archéologie a découvert"
-      },
-      {
-       "id": "bible-09-propheties-accomplies",
-       "titre": "Des prophéties accomplies"
-      },
-      {
-       "id": "bible-10-contradictions",
-       "titre": "La Bible se contredit-elle ?"
-      },
-      {
-       "id": "bible-11-bible-et-science",
-       "titre": "La Bible et la science"
-      },
-      {
-       "id": "bible-12-grandes-objections",
-       "titre": "Répondre aux grandes objections"
-      },
-      {
-       "id": "bible-13-evangiles-caches",
-       "titre": "Les « évangiles cachés » : Thomas, Judas, Marie…"
-      },
-      {
-       "id": "bible-14-grands-chretiens-et-la-bible",
-       "titre": "Les grands chrétiens et la Bible"
-      },
-      {
-       "id": "bible-15-bien-lire-et-interpreter",
-       "titre": "Bien lire et bien interpréter la Bible"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "maturite-1",
-   "nom": "Maturité 1",
-   "sous_titre": "Marcher avec Dieu",
-   "description": "La prière, la Parole, le jeûne et la foi : apprendre à vivre chaque jour dans la communion avec Dieu.",
-   "parcours": [],
-   "enseignements": [
-    "disciple-v2-01-connaitre-dieu",
-    "disciple-v2-02-jesus-mon-modele",
-    "disciple-v2-03-appele-a-servir",
-    "disciple-v2-04-qui-je-suis-en-christ",
-    "disciple-v2-05-le-combat-spirituel",
-    "disciple-v2-06-les-armes-de-dieu",
-    "disciple-v2-07-le-pardon",
-    "disciple-v2-09-chretien-et-argent",
-    "disciple-v2-11-le-discernement",
-    "disciple-v2-12-parler-de-christ",
-    "disciple-v2-13-l-avenir",
-    "disciple-v2-14-retour-et-eternite",
-    "enseignement-personne-n-intercede",
-    "enseignement-nuit-de-priere",
-    "enseignement-retraite-spirituelle",
-    "classique-murray-enseigne-nous-a-prier",
-    "classique-murray-2-en-esprit-et-en-verite",
-    "classique-murray-3-seul-avec-dieu",
-    "classique-murray-4-le-notre-pere",
-    "classique-murray-5-demandez",
-    "classique-murray-6-combien-plus",
-    "classique-murray-7-le-saint-esprit",
-    "classique-murray-8-l-ami-a-minuit",
-    "classique-murray-9-maitre-de-la-moisson",
-    "classique-murray-10-que-veux-tu",
-    "classique-murray-11-croyez-que-vous-avez-recu",
-    "classique-murray-12-ayez-foi-en-dieu",
-    "classique-murray-13-priere-et-jeune",
-    "classique-murray-14-pardonnez",
-    "classique-murray-15-si-deux-s-accordent",
-    "classique-murray-16-promptement",
-    "classique-murray-17-tu-m-exauces-toujours",
-    "classique-murray-18-de-qui-est-cette-effigie",
-    "classique-murray-19-je-m-en-vais-au-pere",
-    "classique-murray-20-la-gloire-du-pere",
-    "classique-murray-21-si-vous-demeurez-en-moi",
-    "classique-murray-22-mes-paroles-en-vous",
-    "classique-murray-23-portez-du-fruit",
-    "classique-murray-24-en-mon-nom",
-    "classique-murray-25-en-ce-jour-la",
-    "classique-murray-26-j-ai-prie-pour-toi",
-    "classique-murray-27-pere-je-veux",
-    "classique-murray-28-non-ce-que-je-veux",
-    "classique-murray-29-selon-sa-volonte",
-    "classique-murray-30-un-saint-sacerdoce",
-    "classique-murray-31-priez-sans-cesse",
-    "classique-murray-32-george-muller-1",
-    "classique-murray-33-george-muller-2",
-    "classique-bounds-dieu-cherche-des-hommes",
-    "classique-bounds-2-la-lettre-tue",
-    "classique-bounds-3-parler-a-dieu-pour-les-hommes",
-    "classique-bounds-4-la-priere-avant-la-parole",
-    "classique-bounds-5-donner-du-temps-a-dieu",
-    "classique-bounds-6-de-bon-matin",
-    "classique-bounds-7-l-onction",
-    "classique-bounds-8-mettre-l-eglise-a-genoux",
-    "jeune-0-troisieme-force",
-    "jeune-1-repentance",
-    "jeune-2-consecration",
-    "jeune-3-puissance",
-    "jeune-4-riposte",
-    "jeune-5-intercession"
-   ],
-   "groupes": [
-    {
-     "titre": "Affermissement, deuxième étape",
-     "description": "Connaître Dieu, son identité en Christ, le combat, le pardon, l'argent, l'avenir.",
-     "enseignements": [
-      "disciple-v2-01-connaitre-dieu",
-      "disciple-v2-02-jesus-mon-modele",
-      "disciple-v2-03-appele-a-servir",
-      "disciple-v2-04-qui-je-suis-en-christ",
-      "disciple-v2-05-le-combat-spirituel",
-      "disciple-v2-06-les-armes-de-dieu",
-      "disciple-v2-07-le-pardon",
-      "disciple-v2-09-chretien-et-argent",
-      "disciple-v2-11-le-discernement",
-      "disciple-v2-12-parler-de-christ",
-      "disciple-v2-13-l-avenir",
-      "disciple-v2-14-retour-et-eternite"
-     ]
-    },
-    {
-     "titre": "La vie de prière",
-     "description": "Intercéder, veiller une nuit, faire une retraite : des enseignements pratiques pour entrer dans la prière.",
-     "enseignements": [
-      "enseignement-personne-n-intercede",
-      "enseignement-nuit-de-priere",
-      "enseignement-retraite-spirituelle"
-     ]
-    },
-    {
-     "titre": "Andrew Murray : l'école de la prière",
-     "description": "Les 31 leçons de « With Christ in the School of Prayer » (1885), traduites en entier, et l'annexe sur George Müller. Une leçon par jour pendant un mois.",
-     "enseignements": [
-      "classique-murray-enseigne-nous-a-prier",
-      "classique-murray-2-en-esprit-et-en-verite",
-      "classique-murray-3-seul-avec-dieu",
-      "classique-murray-4-le-notre-pere",
-      "classique-murray-5-demandez",
-      "classique-murray-6-combien-plus",
-      "classique-murray-7-le-saint-esprit",
-      "classique-murray-8-l-ami-a-minuit",
-      "classique-murray-9-maitre-de-la-moisson",
-      "classique-murray-10-que-veux-tu",
-      "classique-murray-11-croyez-que-vous-avez-recu",
-      "classique-murray-12-ayez-foi-en-dieu",
-      "classique-murray-13-priere-et-jeune",
-      "classique-murray-14-pardonnez",
-      "classique-murray-15-si-deux-s-accordent",
-      "classique-murray-16-promptement",
-      "classique-murray-17-tu-m-exauces-toujours",
-      "classique-murray-18-de-qui-est-cette-effigie",
-      "classique-murray-19-je-m-en-vais-au-pere",
-      "classique-murray-20-la-gloire-du-pere",
-      "classique-murray-21-si-vous-demeurez-en-moi",
-      "classique-murray-22-mes-paroles-en-vous",
-      "classique-murray-23-portez-du-fruit",
-      "classique-murray-24-en-mon-nom",
-      "classique-murray-25-en-ce-jour-la",
-      "classique-murray-26-j-ai-prie-pour-toi",
-      "classique-murray-27-pere-je-veux",
-      "classique-murray-28-non-ce-que-je-veux",
-      "classique-murray-29-selon-sa-volonte",
-      "classique-murray-30-un-saint-sacerdoce",
-      "classique-murray-31-priez-sans-cesse",
-      "classique-murray-32-george-muller-1",
-      "classique-murray-33-george-muller-2"
-     ]
-    },
-    {
-     "titre": "E. M. Bounds : la puissance par la prière",
-     "description": "« Power Through Prayer » (vers 1907), traduit en entier : la prière dans la vie de ceux qui servent Dieu.",
-     "enseignements": [
-      "classique-bounds-dieu-cherche-des-hommes",
-      "classique-bounds-2-la-lettre-tue",
-      "classique-bounds-3-parler-a-dieu-pour-les-hommes",
-      "classique-bounds-4-la-priere-avant-la-parole",
-      "classique-bounds-5-donner-du-temps-a-dieu",
-      "classique-bounds-6-de-bon-matin",
-      "classique-bounds-7-l-onction",
-      "classique-bounds-8-mettre-l-eglise-a-genoux"
-     ]
-    },
-    {
-     "titre": "Le jeûne",
-     "description": "Six enseignements sur les différentes formes de jeûne biblique.",
-     "enseignements": [
-      "jeune-0-troisieme-force",
-      "jeune-1-repentance",
-      "jeune-2-consecration",
-      "jeune-3-puissance",
-      "jeune-4-riposte",
-      "jeune-5-intercession"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "maturite-2",
-   "nom": "Maturité 2",
-   "sous_titre": "Le caractère de Christ et le combat",
-   "description": "La sanctification commence : ce n'est pas la religion ni les œuvres, c'est Christ formé en nous. L'intégrité, la douceur, le combat spirituel et le service.",
-   "parcours": [],
-   "enseignements": [
-    "disciple-v3-01-membres",
-    "disciple-v3-02-s-aimer",
-    "disciple-v3-03-amour-en-actes",
-    "disciple-v3-04-s-encourager",
-    "disciple-v3-05-se-servir",
-    "disciple-v3-06-se-supporter",
-    "disciple-v3-07-s-accepter",
-    "disciple-v3-08-s-exhorter",
-    "disciple-v3-09-reprendre-avec-douceur",
-    "disciple-v3-10-saluer-accueillir",
-    "disciple-v3-11-hospitalite",
-    "enseignement-sanctification",
-    "classique-spurgeon-doux-et-humble",
-    "enseignement-combat-spirituel-2",
-    "enseignement-ruses-malin",
-    "enseignement-ko-ennemi",
-    "enseignement-origine-demons",
-    "enseignement-differents-cieux",
-    "enseignement-evangelisation",
-    "classique-spurgeon-contrains-les-d-entrer",
-    "mensonges-01-mensonges-qui-nous-lient",
-    "mensonges-02-la-verite-qui-libere",
-    "mensonges-03-je-suis-seul",
-    "mensonges-04-c-est-impossible",
-    "mensonges-05-je-peux",
-    "mensonges-06-j-ai-peur",
-    "mensonges-07-tout-le-monde-le-fait",
-    "mensonges-08-pas-de-justice",
-    "mensonges-09-dieu-ne-pardonnera-pas",
-    "mensonges-10-je-ne-peux-pas-supporter",
-    "mensonges-11-si-seulement-plus-d-argent",
-    "mensonges-12-toutes-les-religions",
-    "mensonges-13-ne-juge-pas-sois-tolerant",
-    "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
-    "mensonges-15-hypocrisie-dans-l-eglise",
-    "mensonges-16-le-machisme",
-    "mensonges-17-hommes-de-verite",
-    "mensonges-18-la-femme-moderne",
-    "mensonges-19-l-evangile-et-la-prosperite",
-    "mensonges-20-la-prosperite-2",
-    "mensonges-21-suis-je-encore-sauve",
-    "mensonges-22-questions-avant-de-recevoir-christ",
-    "mensonges-23-la-verite-ou-le-mensonge",
-    "missions-01-le-defi-des-missions",
-    "missions-02-pionniers-des-missions",
-    "missions-03-le-pere-des-missions-modernes",
-    "missions-04-comment-entendront-ils",
-    "missions-05-pourquoi-pas-plus-de-missionnaires",
-    "missions-06-possible-ou-impossible",
-    "missions-07-peuples-non-atteints",
-    "missions-08-comment-commencer",
-    "missions-09-une-seule-vie",
-    "missions-10-recompenses"
-   ],
-   "groupes": [
-    {
-     "titre": "Les uns les autres",
-     "description": "Vivre l'Église au quotidien : s'aimer, s'encourager, se servir, se supporter, s'accueillir.",
-     "enseignements": [
-      "disciple-v3-01-membres",
-      "disciple-v3-02-s-aimer",
-      "disciple-v3-03-amour-en-actes",
-      "disciple-v3-04-s-encourager",
-      "disciple-v3-05-se-servir",
-      "disciple-v3-06-se-supporter",
-      "disciple-v3-07-s-accepter",
-      "disciple-v3-08-s-exhorter",
-      "disciple-v3-09-reprendre-avec-douceur",
-      "disciple-v3-10-saluer-accueillir",
-      "disciple-v3-11-hospitalite"
-     ]
-    },
-    {
-     "titre": "Le caractère de Christ",
-     "description": "La sanctification : Christ formé en nous, doux et humble de cœur.",
-     "enseignements": [
-      "enseignement-sanctification",
-      "classique-spurgeon-doux-et-humble"
-     ]
-    },
-    {
-     "titre": "Le combat spirituel",
-     "description": "Se tenir à la brèche, détecter les ruses de l'ennemi, comprendre le monde invisible.",
-     "enseignements": [
-      "enseignement-combat-spirituel-2",
-      "enseignement-ruses-malin",
-      "enseignement-ko-ennemi",
-      "enseignement-origine-demons",
-      "enseignement-differents-cieux"
-     ]
-    },
-    {
-     "titre": "Évangéliser",
-     "description": "Le secret de l'évangélisation et l'urgence d'annoncer Christ.",
-     "enseignements": [
-      "enseignement-evangelisation",
-      "classique-spurgeon-contrains-les-d-entrer"
-     ]
-    },
-    {
-     "titre": "Réponses bibliques aux mensonges",
-     "description": "Douze enseignements pour reconnaître les mensonges les plus courants (je suis seul, c'est impossible, j'ai peur, tout le monde le fait, Dieu ne me pardonnera pas…) et y répondre par la Parole de Dieu.",
-     "enseignements": [
-      "mensonges-01-mensonges-qui-nous-lient",
-      "mensonges-02-la-verite-qui-libere",
-      "mensonges-03-je-suis-seul",
-      "mensonges-04-c-est-impossible",
-      "mensonges-05-je-peux",
-      "mensonges-06-j-ai-peur",
-      "mensonges-07-tout-le-monde-le-fait",
-      "mensonges-08-pas-de-justice",
-      "mensonges-09-dieu-ne-pardonnera-pas",
-      "mensonges-10-je-ne-peux-pas-supporter",
-      "mensonges-11-si-seulement-plus-d-argent",
-      "mensonges-12-toutes-les-religions"
-     ]
-    },
-    {
-     "titre": "Plus de réponses aux mensonges : couple, église, prospérité",
-     "description": "Ne juge pas, l'hypocrisie dans l'église, le machisme, la femme, l'Évangile de la prospérité, la vraie foi, l'assurance du salut.",
-     "enseignements": [
-      "mensonges-13-ne-juge-pas-sois-tolerant",
-      "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
-      "mensonges-15-hypocrisie-dans-l-eglise",
-      "mensonges-16-le-machisme",
-      "mensonges-17-hommes-de-verite",
-      "mensonges-18-la-femme-moderne",
-      "mensonges-19-l-evangile-et-la-prosperite",
-      "mensonges-20-la-prosperite-2",
-      "mensonges-21-suis-je-encore-sauve",
-      "mensonges-22-questions-avant-de-recevoir-christ",
-      "mensonges-23-la-verite-ou-le-mensonge"
-     ]
-    },
-    {
-     "titre": "Les missions mondiales",
-     "description": "Dix enseignements sur l'ordre de Jésus d'aller vers toutes les nations : Paul, William Carey, la chaîne du salut, les peuples non atteints, une seule vie.",
-     "enseignements": [
-      "missions-01-le-defi-des-missions",
-      "missions-02-pionniers-des-missions",
-      "missions-03-le-pere-des-missions-modernes",
-      "missions-04-comment-entendront-ils",
-      "missions-05-pourquoi-pas-plus-de-missionnaires",
-      "missions-06-possible-ou-impossible",
-      "missions-07-peuples-non-atteints",
-      "missions-08-comment-commencer",
-      "missions-09-une-seule-vie",
-      "missions-10-recompenses"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "maturite-3",
-   "nom": "Maturité 3",
-   "sous_titre": "Sainteté et consécration",
-   "description": "Pour le chrétien qui pense être exemplaire : les péchés que la conscience ne reproche plus, la désobéissance au Saint-Esprit, le corps temple de Dieu. Des enseignements qui sondent le cœur. Des questions concrètes : musique, mode, copinage, polygamie.",
-   "parcours": [],
-   "enseignements": [
-    "enseignement-peches-subtils",
-    "enseignement-chretien-et-musique",
-    "enseignement-chretien-et-mode",
-    "enseignement-chretien-et-copinage",
-    "enseignement-chretien-et-polygamie",
-    "enseignement-attrister-l-esprit",
-    "enseignement-corps-temple"
-   ],
-   "etapes": [
-    {
-     "titre": "Sainteté et consécration",
-     "description": "Pour le chrétien qui pense être exemplaire : les péchés que la conscience ne reproche plus, la désobéissance au Saint-Esprit, le corps temple de Dieu. Des enseignements qui sondent le cœur. Des questions concrètes : musique, mode, copinage, polygamie.",
-     "items": [
-      {
-       "id": "enseignement-peches-subtils"
-      },
-      {
-       "id": "enseignement-chretien-et-musique"
-      },
-      {
-       "id": "enseignement-chretien-et-mode"
-      },
-      {
-       "id": "enseignement-chretien-et-copinage"
-      },
-      {
-       "id": "enseignement-chretien-et-polygamie"
-      },
-      {
-       "id": "enseignement-attrister-l-esprit"
-      },
-      {
-       "id": "enseignement-corps-temple"
-      }
-     ]
-    },
-    {
-     "titre": "Se libérer : 90 jours guidés",
-     "description": "Un enseignement et une prière chaque jour pour vaincre la masturbation et la pornographie. Le parcours s'ouvre jour après jour.",
-     "items": [
-      {
-       "id": "orizon",
-       "type": "orizon",
-       "titre": "90 jours pour se libérer de la masturbation et de la pornographie"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "maturite-4",
-   "nom": "Maturité 4",
-   "sous_titre": "L'enseignement des apôtres",
-   "description": "« Ils persévéraient dans l'enseignement des apôtres » (Actes 2:42). Ce que Pierre, Paul, Jean et les autres apôtres enseignaient aux premières églises : la repentance, le Saint-Esprit, la grâce, la sainteté, la communion, la souffrance, la saine doctrine et le retour du Seigneur.",
-   "parcours": [],
-   "enseignements": [
-    "apotres-01-jesus-le-christ",
-    "apotres-02-croix-resurrection",
-    "apotres-03-repentance-restitution",
-    "apotres-04-promesse-saint-esprit",
-    "apotres-05-sauves-par-grace",
-    "apotres-06-fuir-impudicite",
-    "apotres-07-communion-fraternelle",
-    "apotres-08-fraction-du-pain-et-prieres",
-    "apotres-09-souffrir-pour-son-nom",
-    "apotres-10-saine-doctrine",
-    "apotres-11-retour-du-seigneur",
-    "apotres-12-ordre-dans-l-eglise"
-   ]
-  },
-  {
-   "id": "maturite-5",
-   "nom": "Maturité 5",
-   "sous_titre": "L'islam de A à Z",
-   "description": "Connaître l'islam à partir de ses propres sources, pour perdre la peur, comprendre les musulmans et leur présenter l'Évangile. Tout le plan est visible ; les leçons s'ouvrent au fur et à mesure qu'elles sont prêtes.",
-   "parcours": [],
-   "enseignements": [
-    "islam-0-introduction",
-    "islam-1-1-comment-islam-s-repandu",
-    "islam-1-3-ablutions-pur-impur-toilettes",
-    "islam-1-4-ramadan-tabaski-cachent-deux",
-    "islam-1-5-marabouts-amulettes-eau-coran",
-    "islam-2-1-le-coran-se-presente",
-    "islam-5-7-aicha"
-   ],
-   "groupes": [
-    {
-     "titre": "Partie 0 · Avant de commencer",
-     "description": "Pourquoi cette série existe, dans quel esprit elle est écrite, et comment lire les sources de l'islam sans les déformer.",
-     "plan": [
-      {
-       "titre": "Introduction : pourquoi cette série, n'ayez pas peur, lire sans déformer",
-       "id": "islam-0-introduction"
-      }
-     ],
-     "enseignements": [
-      "islam-0-introduction"
-     ]
-    },
-    {
-     "titre": "Partie 1 · L'islam que vous croisez chaque jour",
-     "description": "Ce que tu vois chaque jour chez tes voisins : la prière, les ablutions, les fêtes, les marabouts, les confréries, les piliers.",
-     "plan": [
-      {
-       "titre": "Comment l'islam s'est répandu dans le monde",
-       "id": "islam-1-1-comment-islam-s-repandu"
-      },
-      {
-       "titre": "La prière musulmane : ce que disent les mots",
-       "id": null
-      },
-      {
-       "titre": "Ablutions, pur et impur, toilettes : un monde de règles",
-       "id": "islam-1-3-ablutions-pur-impur-toilettes"
-      },
-      {
-       "titre": "Ramadan et Tabaski : ce que cachent les deux grandes fêtes",
-       "id": "islam-1-4-ramadan-tabaski-cachent-deux"
-      },
-      {
-       "titre": "Marabouts, amulettes et eau du Coran",
-       "id": "islam-1-5-marabouts-amulettes-eau-coran"
-      },
-      {
-       "titre": "Les confréries soufies : l'islam des saints et des chapelets",
-       "id": null
-      },
-      {
-       "titre": "Sunnites, chiites et les autres",
-       "id": null
-      },
-      {
-       "titre": "Les cinq piliers, et le pèlerinage que vous ne voyez pas",
-       "id": null
-      }
-     ],
-     "enseignements": [
-      "islam-1-1-comment-islam-s-repandu",
-      "islam-1-3-ablutions-pur-impur-toilettes",
-      "islam-1-4-ramadan-tabaski-cachent-deux",
-      "islam-1-5-marabouts-amulettes-eau-coran"
-     ]
-    },
-    {
-     "titre": "Partie 2 · Les livres de l'islam",
-     "description": "Le Coran, les hadiths, la vie de Mahomet : comment ces livres se présentent, comment ils ont été écrits, et comment on les lit.",
-     "plan": [
-      {
-       "titre": "Comment le Coran se présente",
-       "id": "islam-2-1-le-coran-se-presente"
-      },
-      {
-       "titre": "Réciter avant de comprendre",
-       "id": null
-      },
-      {
-       "titre": "Comment le Coran a été mis par écrit",
-       "id": null
-      },
-      {
-       "titre": "Plusieurs lectures du Coran",
-       "id": null
-      },
-      {
-       "titre": "L'abrogation et les versets disparus",
-       "id": null
-      },
-      {
-       "titre": "Des récits plus anciens dans le Coran",
-       "id": null
-      },
-      {
-       "titre": "Les hadiths : la deuxième source de l'islam",
-       "id": null
-      },
-      {
-       "titre": "La Sira : ce que l'on sait de la vie de Mahomet, et comment",
-       "id": null
-      },
-      {
-       "titre": "Les savants et les écoles de droit",
-       "id": null
-      }
-     ],
-     "enseignements": [
-      "islam-2-1-le-coran-se-presente"
-     ]
-    },
-    {
-     "titre": "Partie 3 · Mahomet selon ses propres sources",
-     "description": "La vie de Mahomet racontée par les sources musulmanes elles-mêmes, de sa jeunesse à sa mort.",
-     "plan": [
-      {
-       "titre": "Pourquoi chaque détail de sa vie compte",
-       "id": null
-      },
-      {
-       "titre": "Jeunesse : un orphelin, un moine chrétien et une riche veuve",
-       "id": null
-      },
-      {
-       "titre": "La première révélation",
-       "id": null
-      },
-      {
-       "titre": "La Mecque : persécution, exil et versets discutés",
-       "id": null
-      },
-      {
-       "titre": "Le voyage nocturne : de La Mecque au ciel",
-       "id": null
-      },
-      {
-       "titre": "Médine : le prophète devient chef",
-       "id": null
-      },
-      {
-       "titre": "Les batailles et les expéditions",
-       "id": null
-      },
-      {
-       "titre": "Les mariages de Mahomet",
-       "id": null
-      },
-      {
-       "titre": "La mort de Mahomet",
-       "id": null
-      }
-     ],
-     "enseignements": []
-    },
-    {
-     "titre": "Partie 4 · Le monde invisible de l'islam",
-     "description": "Allah, les anges, les djinns, le destin, la fin des temps, la tombe, le paradis et l'enfer.",
-     "plan": [
-      {
-       "titre": "Allah, ses 99 noms, et le nom qui manque",
-       "id": null
-      },
-      {
-       "titre": "Allah est-il le Dieu de la Bible ?",
-       "id": null
-      },
-      {
-       "titre": "Anges, djinns et le « compagnon » invisible",
-       "id": null
-      },
-      {
-       "titre": "Le destin : « c'était écrit »",
-       "id": null
-      },
-      {
-       "titre": "La fin des temps : le Mahdi, l'Antéchrist et le retour de Jésus",
-       "id": null
-      },
-      {
-       "titre": "La tombe, la balance et le pont",
-       "id": null
-      },
-      {
-       "titre": "Le paradis et l'enfer",
-       "id": null
-      }
-     ],
-     "enseignements": []
-    },
-    {
-     "titre": "Partie 5 · La loi musulmane et la vie en société",
-     "description": "La charia, le non-musulman, le jihad, l'apostasie, la femme, le mariage, les esclaves, la parole, la communauté.",
-     "plan": [
-      {
-       "titre": "Qu'est-ce que la charia ?",
-       "id": null
-      },
-      {
-       "titre": "Le non-musulman dans la loi musulmane",
-       "id": null
-      },
-      {
-       "titre": "Le jihad",
-       "id": null
-      },
-      {
-       "titre": "Apostasie et blasphème",
-       "id": null
-      },
-      {
-       "titre": "La femme dans les textes de l'islam",
-       "id": null
-      },
-      {
-       "titre": "Mariage, divorce et polygamie",
-       "id": null
-      },
-      {
-       "titre": "Aïcha et le mariage des fillettes",
-       "id": "islam-5-7-aicha"
-      },
-      {
-       "titre": "Maîtres, esclaves et captives",
-       "id": null
-      },
-      {
-       "titre": "Le vrai et le faux dans la parole",
-       "id": null
-      },
-      {
-       "titre": "La force de la communauté",
-       "id": null
-      }
-     ],
-     "enseignements": [
-      "islam-5-7-aicha"
-     ]
-    },
-    {
-     "titre": "Partie 6 · Jésus, la Bible et la croix",
-     "description": "Ce que le Coran dit de Jésus, de Marie, de la croix, et ce que l'islam dit de la Bible.",
-     "plan": [
-      {
-       "titre": "Le Jésus du Coran",
-       "id": null
-      },
-      {
-       "titre": "Marie dans le Coran",
-       "id": null
-      },
-      {
-       "titre": "« Fils de Dieu » : ce que l'islam refuse vraiment",
-       "id": null
-      },
-      {
-       "titre": "La croix",
-       "id": null
-      },
-      {
-       "titre": "La Bible a-t-elle été falsifiée ?",
-       "id": null
-      },
-      {
-       "titre": "Mahomet annoncé dans la Bible ?",
-       "id": null
-      },
-      {
-       "titre": "Les prophètes en commun : des ponts vers l'Évangile",
-       "id": null
-      }
-     ],
-     "enseignements": []
-    },
-    {
-     "titre": "Partie 7 · La grande question : le salut",
-     "description": "Comment on est sauvé selon l'islam, pourquoi il n'y a pas d'assurance, et la réponse de l'Évangile.",
-     "plan": [
-      {
-       "titre": "Comment on est sauvé selon l'islam",
-       "id": null
-      },
-      {
-       "titre": "Pas d'assurance, même pour Mahomet",
-       "id": null
-      },
-      {
-       "titre": "Le sacrifice sans le pardon",
-       "id": null
-      },
-      {
-       "titre": "La réponse de l'Évangile",
-       "id": null
-      }
-     ],
-     "enseignements": []
-    },
-    {
-     "titre": "Partie 8 · Vivre côte à côte",
-     "description": "Mariage mixte, fêtes, viande, salutations : vivre avec ses voisins musulmans, et se souvenir de ce qui a fait souffrir.",
-     "plan": [
-      {
-       "titre": "Le mariage mixte : ce que dit la loi musulmane",
-       "id": null
-      },
-      {
-       "titre": "Ce que les parents chrétiens doivent savoir",
-       "id": null
-      },
-      {
-       "titre": "Fêtes, viande et salutations",
-       "id": null
-      },
-      {
-       "titre": "Quand l'islam a fait souffrir",
-       "id": null
-      }
-     ],
-     "enseignements": []
-    },
-    {
-     "titre": "Partie 9 · Parler à un musulman et accompagner",
-     "description": "Le cœur avant la méthode, les sujets à aborder dans l'ordre, les objections, et l'accompagnement d'un musulman qui suit Jésus.",
-     "plan": [
-      {
-       "titre": "Le cœur avant la méthode",
-       "id": null
-      },
-      {
-       "titre": "Partir de ce qu'il croit déjà",
-       "id": null
-      },
-      {
-       "titre": "Par quels sujets commencer ? Le chemin de la conversation",
-       "id": null
-      },
-      {
-       "titre": "Répondre aux grandes objections",
-       "id": null
-      },
-      {
-       "titre": "Les erreurs à éviter",
-       "id": null
-      },
-      {
-       "titre": "Rêves et visions",
-       "id": null
-      },
-      {
-       "titre": "Accompagner un musulman qui suit Jésus",
-       "id": null
-      },
-      {
-       "titre": "Quand un chrétien devient musulman",
-       "id": null
-      }
-     ],
-     "enseignements": []
-    }
-   ]
-  }
- ]
+  ]
 }

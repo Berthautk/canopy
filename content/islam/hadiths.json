@@ -1382,5 +1382,25 @@
   "texte": "",
   "explication": [],
   "authenticite": ""
+ },
+ {
+  "id": "muslim-8",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 8,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-8",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 8,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
  }
 ]

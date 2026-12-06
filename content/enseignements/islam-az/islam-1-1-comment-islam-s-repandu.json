@@ -4,783 +4,394 @@
  "serie": "L'islam de A à Z",
  "theme": "Islam",
  "auteur": "Yeshaya",
- "resume": "Par l'épée, ou par la paix ? Les deux phrases sont fausses. Une histoire qui va d'un roi chrétien d'Éthiopie aux lamidats du Nord-Cameroun, avec des textes à lire et des questions honnêtes.",
+ "resume": "Du désert d'Arabie aux cinq continents : l'histoire racontée dans l'ordre, des guerres qui ont suivi la mort de Mahomet aux marchands, aux confréries et aux empires.",
  "image": "/assets/islam/caravane-desert.webp",
  "verset_de_base": "Matthieu 28:19",
- "lecture_minutes": 53,
+ "lecture_minutes": 17,
  "objectifs": [
-  "Connaître les grandes étapes de l'expansion de l'islam, de Mahomet à aujourd'hui.",
-  "Comprendre la différence entre les terres conquises vite et les cœurs convertis lentement.",
-  "Examiner honnêtement deux versets sur la contrainte et la jizya, et les lectures des musulmans.",
-  "Savoir parler avec respect et sans légendes de cette histoire, y compris de celle de notre région."
+  "Raconter dans l'ordre comment l'islam est sorti d'Arabie.",
+  "Comprendre ce que furent les conquêtes, et ce qu'elles ne furent pas.",
+  "Voir le rôle des marchands, des confréries et des familles.",
+  "Savoir pourquoi un chrétien n'a pas à avoir peur d'une invasion."
  ],
- "introduction": "Tu es au marché, un samedi. Un vieux commerçant musulman t'explique, en riant, que sa famille est là depuis toujours. Puis il ajoute, sérieusement : « Vous les chrétiens, vous dites que l'islam s'est répandu par l'épée. » Un autre homme, derrière, répond : « Non, non, l'islam est entré partout par la paix. » Les deux te regardent. Ils attendent ton avis. Que réponds-tu ?\n\nAujourd'hui, environ deux milliards de personnes se disent musulmanes. C'est à peu près un humain sur quatre. Elles vivent sur tous les continents. Une foi née dans une ville du désert d'Arabie a donc fait le tour du monde. Comment ? Et si vite ?\n\nDans cette leçon, tu vas voir que les deux phrases entendues au marché sont fausses, parce qu'elles sont trop simples. L'histoire réelle est plus riche. Elle te surprendra.\n\nNous irons pas à pas, des premiers musulmans jusqu'à aujourd'hui, avec un arrêt dans le Nord-Cameroun. À chaque pas, nous lirons ce que disent les sources, nous écouterons ce qu'en disent les musulmans, puis nous poserons des questions honnêtes.",
+ "introduction": "Comment une religion née dans le désert d'Arabie est-elle arrivée à deux milliards de personnes ? Beaucoup de gens répondent : par l'épée. D'autres répondent : par la douceur. Les faits sont plus intéressants que ces deux réponses. Voici l'histoire, racontée dans l'ordre. Elle commence à la mort de Mahomet, en 632, et nous mène jusqu'à aujourd'hui.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le point de départ : un message pour le monde entier",
+   "titre": "Mahomet meurt, et tout peut s'effondrer.",
    "references": [
-    "Matthieu 28:19",
-    "Matthieu 15:24",
-    "Jean 18:36"
+    "Coran 2:256"
    ],
    "blocs": [
     {
-     "sous_titre": "Où et quand tout commence"
+     "sous_titre": "Qui va diriger ?"
     },
     {
-     "texte": "L'islam commence vers l'an 610, à La Mecque, en Arabie. Mahomet a environ quarante ans. Il dit recevoir des révélations de Dieu par l'ange Gabriel. Les musulmans croient que ces paroles forment le Coran."
+     "texte": "Nous sommes en l'an 632, à Médine. Mahomet vient de mourir. Il n'a laissé aucun fils vivant. La communauté musulmane compte quelques milliers de personnes, dans une région où les tribus se méfient les unes des autres. Les gens se réunissent en hâte pour choisir un chef. Après des discussions vives, ils choisissent Abu Bakr, le plus ancien compagnon de Mahomet et le père de sa femme Aïcha. On l'appelle le calife, ce qui veut dire « le successeur ». Ce choix est le début d'une division qui dure encore : les chiites diront que le chef aurait dû être Ali."
     },
     {
-     "sous_titre": "Ce que dit la source : un message pour tous"
+     "sous_titre": "Des tribus qui s'en vont."
     },
     {
-     "texte": "Dès le départ, le Coran présente ce message comme un message pour toute l'humanité. Voici deux versets. Le premier : « Nous ne t'avons envoyé qu'en tant qu'annonciateur et avertisseur pour toute l'humanité » (Coran, sourate 34, verset 28). Le second : « Nous ne t'avons envoyé qu'en miséricorde pour l'Univers » (Coran, sourate 21, verset 107)."
+     "texte": "Très vite, un autre problème apparaît. Beaucoup de tribus arabes s'étaient jointes à Mahomet parce qu'il était fort. Maintenant qu'il est mort, elles se demandent si elles doivent encore obéir. Certaines refusent de payer l'aumône obligatoire, la zakat, à Médine. Pour elles, c'est un impôt versé à un chef, pas un acte de foi. D'autres suivent de nouveaux prophètes qui se lèvent, comme Musaylima en Arabie centrale."
     },
     {
-     "sous_titre": "Ce que les musulmans en disent"
+     "sous_titre": "La décision d'Abu Bakr."
     },
     {
-     "texte": "Les musulmans expliquent que Mahomet est le dernier des prophètes (Coran, sourate 33, verset 40). Son message vient donc, pour eux, achever tous les autres et s'adresse à tous les peuples. Ils en tirent un devoir : le faire connaître. C'est la da'wa, l'appel à l'islam."
+     "texte": "Le calife décide de les combattre. Omar, un compagnon proche, hésite. Il rappelle que Mahomet a dit qu'il fallait épargner ceux qui disent « il n'y a de dieu qu'Allah ». Abu Bakr lui répond : « Par Allah, je combattrai celui qui sépare la prière de la zakat. Par Allah, s'ils refusent de me donner même un chevreau qu'ils donnaient au Messager d'Allah, je les combattrai pour cela » (Bukhari, numéro 1399). Autrement dit : quitter le paiement, c'est quitter l'islam, et on doit le payer de sa vie."
     },
     {
-     "sous_titre": "Est-ce que cela tient ?"
+     "sous_titre": "Les guerres de l'apostasie."
     },
     {
-     "texte": "Regardons le Coran de plus près. D'autres versets disent le contraire, ou semblent le dire. Voici ce que dit la sourate 42, verset 7. Dieu a révélé un Coran arabe, pour que Mahomet avertisse « la Mère des cités et ses alentours ». La Mère des cités est La Mecque. On trouve la même idée dans Coran, sourate 6, verset 92. Le Coran insiste aussi sur sa langue arabe (Coran, sourate 12, verset 2, et Coran, sourate 43, verset 3)."
+     "texte": "Ces guerres durent environ un an, en 632 et 633. On les appelle les guerres de la ridda, ce qui veut dire « le retour en arrière », ou l'apostasie. Elles sont menées surtout par Khalid ibn al-Walid, un général brillant. À la fin, toute l'Arabie est soumise. Retiens bien ce fait. Les premiers à être combattus par le premier calife n'étaient ni des chrétiens, ni des juifs, ni des idolâtres. C'étaient des Arabes qui avaient été musulmans et qui voulaient s'en aller. Quelques années plus tard, Ali, le quatrième calife, fera lui aussi la guerre à des musulmans. L'islam commence ainsi : par la contrainte, à l'intérieur de sa propre maison."
     },
     {
-     "texte": "Voici donc un point à examiner honnêtement. Le livre parle tantôt d'un message pour La Mecque et ses alentours, tantôt d'un message pour tous les hommes. Des musulmans répondent qu'il n'y a pas de contradiction : le message commence chez les siens et s'élargit ensuite. C'est possible. Cela donne même une image d'un message qui grandit avec le temps. Mais la question reste ouverte pour celui qui lit le livre : le Coran a-t-il été pensé d'abord pour les Arabes, puis étendu ?"
+     "sous_titre": "Un verset qui dit le contraire."
     },
     {
-     "texte": "Compare avec la Bible. Jésus dit une fois : « Je n'ai été envoyé qu'aux brebis perdues de la maison d'Israël » (Matthieu 15:24). Après sa résurrection, il envoie ses disciples vers toutes les nations (Matthieu 28:19). Le christianisme aussi a connu cet élargissement. Les deux religions sont missionnaires. La vraie question est : par quels moyens ?"
-    },
-    {
-     "verset": "Matthieu 15:24"
-    },
-    {
-     "verset": "Matthieu 28:19"
-    },
-    {
-     "sous_titre": "Les premiers musulmans fuient chez un roi chrétien"
-    },
-    {
-     "texte": "À La Mecque, les premiers musulmans sont peu nombreux et persécutés. Vers l'an 615, Mahomet conseille à un groupe d'entre eux de partir en Abyssinie, l'actuelle Éthiopie. Là-bas règne un roi chrétien, appelé le Négus."
-    },
-    {
-     "texte": "Voici ce que raconte la biographie de Mahomet, la Sira d'Ibn Hichâm. Les envoyés de La Mecque demandent au Négus de livrer les réfugiés. Le Négus écoute les musulmans réciter des versets sur Marie, la mère de Jésus. Il est touché. Il refuse de les livrer. Souviens-toi : la Sira est un livre écrit plus tard. Mais les musulmans la respectent beaucoup."
-    },
-    {
-     "texte": "Les hadiths parlent aussi du Négus. À sa mort, Mahomet annonce la nouvelle à ses compagnons le jour même. Il va au lieu de prière, et prononce la prière funéraire, avec quatre « Allahou akbar » (Bukhari, numéro 1245). Voilà une chose que peu de chrétiens savent. La première sortie de l'islam hors d'Arabie n'est pas une conquête. C'est une fuite. Et ce sont des chrétiens qui ont protégé les premiers musulmans."
-    },
-    {
-     "sous_titre": "Ce que les musulmans en disent, et est-ce que cela tient ?"
-    },
-    {
-     "texte": "Beaucoup de musulmans rappellent un verset : « Tu trouveras certes que les plus disposés à aimer les croyants sont ceux qui disent : Nous sommes chrétiens » (Coran, sourate 5, verset 82). Certains commentateurs le relient au Négus. Ce lien est discuté."
-    },
-    {
-     "texte": "Alors, est-ce que cela tient ? Voici ce qu'on peut vérifier. Le fait est solide : des musulmans ont bien trouvé refuge en Abyssinie. Plusieurs sources anciennes le disent. Mais la suite est moins sûre. Les sources musulmanes disent que le Négus serait devenu musulman en secret. Nous n'avons pas de preuve éthiopienne de cela. Les historiens discutent même de son nom."
-    },
-    {
-     "texte": "Et voici une question honnête, à l'intérieur du Coran. Dans la sourate 5, les chrétiens sont décrits comme proches des croyants. Mais dans Coran, sourate 9, verset 30, on lit « Qu'Allah les anéantisse ! » à propos de ceux qui disent que le Messie est fils d'Allah. Des musulmans expliquent que le ton change avec les circonstances. D'autres savants disent que les versets de la fin remplacent ceux du début. Demande à ton ami quel verset il suit, avec respect."
-    },
-    {
-     "sous_titre": "Médine : quand le prophète devient chef"
-    },
-    {
-     "texte": "En 622, Mahomet quitte La Mecque pour la ville de Yathrib, qui sera appelée Médine. C'est l'Hégire, c'est-à-dire l'émigration. Cette date est si importante que le calendrier musulman commence à partir d'elle."
-    },
-    {
-     "texte": "À Médine, tout change. Mahomet n'est plus seulement un prédicateur. Il devient chef de communauté, juge et chef militaire. Les musulmans combattent les Mecquois : Badr en 624, Ouhoud en 625, la Tranchée en 627. Puis vient la trêve de Houdaybiya, en 628, que le Coran appelle une victoire : « En vérité Nous t'avons accordé une victoire éclatante » (Coran, sourate 48, verset 1)."
-    },
-    {
-     "texte": "En 630, Mahomet entre à La Mecque presque sans combat. Les idoles de la Kaaba sont détruites. Dans les deux années suivantes, les tribus d'Arabie viennent l'une après l'autre lui faire allégeance. Le Coran dit : « Lorsque vient le secours d'Allah ainsi que la victoire, et que tu vois les gens entrer en foule dans la religion d'Allah… » (Coran, sourate 110, versets 1 et 2)."
-    },
-    {
-     "sous_titre": "Religion et pouvoir : est-ce que cela tient ?"
-    },
-    {
-     "texte": "Ce qu'il faut comprendre : à Médine, la religion et le pouvoir politique se rejoignent. Le chef religieux est aussi le chef de l'État. Ce modèle va marquer toute l'histoire de l'expansion de l'islam."
-    },
-    {
-     "texte": "Beaucoup de musulmans disent que l'islam est un chemin complet pour la vie : la prière, la loi et le gouvernement. Ils citent l'ordre d'obéir à Allah, au Messager et à ceux qui détiennent l'autorité, et l'exemple de Médine."
-    },
-    {
-     "texte": "Mais tous ne pensent pas ainsi. En 1925, un juge égyptien, Ali Abd al-Raziq, a écrit un livre célèbre. Il disait que Mahomet avait été prophète, et non roi, et que l'islam n'impose pas un seul modèle de gouvernement. Il a été chassé de son poste. La question est donc discutée parmi les musulmans eux-mêmes."
-    },
-    {
-     "texte": "Compare avec Jésus. Devant Pilate, il dit : « Mon royaume n'est pas de ce monde » (Jean 18:36). Il ne prend ni armée ni pouvoir. Voilà une différence profonde, que le chrétien peut dire avec douceur. Mais il faut rester honnête. Dans l'histoire, des royaumes chrétiens ont aussi mélangé religion et pouvoir, et ont parfois fait la guerre au nom de la croix. Nous y reviendrons."
-    },
-    {
-     "verset": "Jean 18:36"
-    },
-    {
-     "sous_titre": "Des lettres envoyées aux rois"
-    },
-    {
-     "texte": "Voici ce que dit le recueil de Bukhari. Mahomet envoie une lettre à Héraclius, l'empereur chrétien de Byzance (Bukhari, numéro 7). Le récit est long. Il est raconté par Abou Soufyan, alors encore ennemi de Mahomet. L'empereur l'interroge sur le prophète. Puis il fait lire la lettre. Elle commence ainsi : « Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. De la part de Mahomet, serviteur d'Allah et son messager, à Héraclius, chef des Byzantins. Que la paix soit sur celui qui suit la bonne direction. Je t'invite à l'islam. Deviens musulman et tu seras sain et sauf. »"
-    },
-    {
-     "texte": "La lettre continue : Allah doublera ta récompense, et si tu refuses, tu porteras aussi le péché de ton peuple. Elle cite enfin le verset qui invite les gens du Livre à venir à une parole commune : n'adorer qu'Allah, ne rien Lui associer, ne pas prendre des hommes pour seigneurs (Coran, sourate 3, verset 64). D'après la Sira, d'autres lettres semblables sont envoyées au roi de Perse, au gouverneur d'Égypte et à d'autres chefs."
-    },
-    {
-     "sous_titre": "Est-ce que cela tient ?"
-    },
-    {
-     "texte": "Voici ce que disent les musulmans : c'est une invitation, pas une menace. Ils soulignent la politesse de la lettre et le verset de la parole commune. Beaucoup de musulmans y voient un modèle de la da'wa : on invite, on ne force pas."
-    },
-    {
-     "texte": "Voici ce qu'on peut observer. La lettre dit « tu seras sain et sauf », et elle ajoute un avertissement pour le peuple. Elle vient d'un chef qui a déjà une communauté armée. Un empereur lit-il cela comme une simple invitation ? C'est la question qu'on peut poser. Les historiens discutent aussi de ces lettres. Bukhari écrit plus de deux cents ans après les faits. Nous ne pouvons pas trancher avec certitude."
-    },
-    {
-     "sous_titre": "Les premiers combats contre Byzance"
-    },
-    {
-     "texte": "En 629, une première bataille oppose les musulmans aux troupes byzantines, à Mu'ta, dans l'actuelle Jordanie. En 630, Mahomet conduit une grande expédition vers Tabouk, au nord de l'Arabie. Il y a là des armées, mais pas de grande bataille."
-    },
-    {
-     "texte": "Mahomet meurt en 632. À ce moment-là, l'islam n'a pas encore quitté l'Arabie par les armes. Mais la direction est donnée."
-    },
-    {
-     "sous_titre": "En deux mots"
-    },
-    {
-     "texte": "Le message de l'islam se veut universel dès le départ. Des chrétiens ont protégé les premiers musulmans. À Médine, la religion et le pouvoir se sont rejoints."
-    },
-    {
-     "texte": "Le message de l'islam se veut universel dès le départ. Les premiers musulmans ont trouvé refuge chez un roi chrétien. À Médine, la religion et le pouvoir se sont rejoints. Les lettres aux rois ont annoncé la suite."
+     "texte": "Pourtant le Coran dit : « Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement » (Coran, sourate 2, verset 256). Comment comprendre cela ? Les musulmans répondent que ce verset s'applique à ceux qui n'ont pas encore choisi l'islam. Quand on est entré, on ne peut plus en sortir. Cette réponse est donnée très tôt, et elle explique beaucoup de choses sur la suite de cette histoire."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Après Mahomet : la Ridda et les grandes conquêtes",
+   "titre": "Du désert à trois continents.",
    "references": [
-    "Matthieu 26:52"
+    "Matthieu 24:6"
    ],
    "blocs": [
     {
-     "sous_titre": "Le premier combat après sa mort : contre ceux qui partent"
+     "sous_titre": "Pourquoi quitter l'Arabie ?"
     },
     {
-     "texte": "À la mort de Mahomet, beaucoup de tribus arabes quittent la communauté. Certaines refusent de payer l'aumône obligatoire, la zakat. D'autres hommes se déclarent prophètes à leur tour. Le premier calife, Abou Bakr, décide de les combattre. Ce sont les guerres de la Ridda, c'est-à-dire les guerres contre l'apostasie, le départ de la foi."
+     "texte": "Une fois l'Arabie calmée, les Arabes se tournent vers l'extérieur. Leurs voisins sont deux grands empires : à l'ouest, l'empire byzantin, chrétien, dont la capitale est Constantinople. À l'est, l'empire perse, qui adore le feu. Pendant plus de vingt ans, ces deux empires se sont fait la guerre, jusqu'en 628. Ils sont épuisés, endettés, et leurs peuples paient de lourds impôts."
     },
     {
-     "texte": "Voici ce que dit le recueil de Bukhari. Omar s'inquiète de combattre des gens qui disent encore « il n'y a de dieu qu'Allah ». Il rappelle une parole de Mahomet : « J'ai reçu l'ordre de combattre les gens jusqu'à ce qu'ils disent qu'il n'y a de dieu qu'Allah. » Abou Bakr répond qu'il combattra ceux qui séparent la prière de la zakat. Même pour une jeune chèvre qu'on payait du temps du Prophète, il les combattra (Bukhari, numéro 1399, et Bukhari, numéro 1400). Omar reconnaît ensuite que Dieu a ouvert le cœur d'Abou Bakr."
+     "sous_titre": "La Syrie."
     },
     {
-     "texte": "Ce point surprend beaucoup de chrétiens. La toute première campagne militaire après Mahomet n'est pas dirigée contre des chrétiens ou des païens. Elle est dirigée contre des Arabes qui voulaient quitter la communauté ou ne plus payer."
+     "texte": "Les armées arabes entrent en Syrie vers 634. En 636, près du fleuve Yarmouk, elles battent l'armée byzantine. Damas tombe. Quelques années plus tard, vers 638, le calife Omar entre lui-même à Jérusalem. Le patriarche chrétien Sophrone lui remet la ville, après avoir négocié un traité qui protège les églises et la vie des habitants."
     },
     {
-     "sous_titre": "Ce que les musulmans en disent"
+     "sous_titre": "La Perse."
     },
     {
-     "texte": "Pour beaucoup de musulmans, ces guerres étaient justes. Les tribus ne refusaient pas seulement un impôt. Elles refusaient l'autorité de la communauté et l'une des obligations de l'islam. Abou Bakr est vu comme un sauveur de l'unité. Certains musulmans ajoutent que des faux prophètes devaient être arrêtés."
+     "texte": "À l'est, les Arabes battent l'armée perse à Qadisiyya, vers 636. Quelques années plus tard, la grande victoire de Nahavand ouvre la route du plateau iranien. L'empire perse, vieux de plusieurs siècles, disparaît à la mort de son dernier roi, en 651."
     },
     {
-     "sous_titre": "Est-ce que cela tient ?"
+     "sous_titre": "L'Égypte et l'Afrique du Nord."
     },
     {
-     "texte": "Voici ce que l'on peut vérifier. Le récit de Bukhari lui-même montre que la décision n'était pas évidente. Omar, un des plus proches de Mahomet, s'y oppose d'abord. Cela montre que les premiers musulmans n'étaient pas d'accord. C'est un fait solide, car le récit vient du recueil le plus respecté."
+     "texte": "En 639, un général nommé Amr ibn al-As entre en Égypte avec quelques milliers d'hommes. En 642, Alexandrie est prise. L'Égypte, riche et chrétienne, devient une province musulmane. Ensuite, les armées avancent le long de la côte africaine. En 670, un général fonde la ville de Kairouan, qui devient la base de la conquête du Maghreb."
     },
     {
-     "texte": "Ensuite, voici la question qu'on peut poser. Est-ce un combat pour la foi, ou une guerre politique et financière pour garder l'unité de l'État ? Beaucoup d'historiens y voient les deux. Les tribus qui ne voulaient plus payer menaçaient les finances de Médine. Ce n'est pas un détail. Mais les récits de ces guerres ont été écrits plus tard, surtout par des historiens du neuvième siècle comme Tabari. Les historiens discutent donc de beaucoup de détails."
+     "sous_titre": "Jusqu'en Espagne et en Inde."
     },
     {
-     "texte": "Et il y a un résultat clair. Cela aide à comprendre pourquoi, dans la loi musulmane classique, quitter l'islam est vu comme une trahison grave. Nous verrons cela dans une autre leçon, sur l'apostasie. Souviens-toi seulement de ceci : au début de l'histoire, quitter la communauté pouvait déjà coûter la vie."
+     "texte": "En 711, une armée venue du Maroc traverse le détroit et entre en Espagne. Elle conquiert presque toute la péninsule en quelques années. La même année, une autre armée arrive sur les bords de l'Indus, dans l'actuel Pakistan. Les Arabes avancent en France, et ils sont arrêtés par Charles Martel près de Poitiers en 732. Cent ans après la mort de Mahomet, le monde musulman va des portes de la France aux portes de la Chine."
     },
     {
-     "sous_titre": "En deux mots"
+     "sous_titre": "Les califes de Damas, puis de Bagdad."
     },
     {
-     "texte": "Les guerres de la Ridda ont montré que quitter la communauté pouvait coûter cher. Les conquêtes ont été rapides, parce que deux empires étaient épuisés."
-    },
-    {
-     "sous_titre": "Les deux empires fatigués"
-    },
-    {
-     "texte": "Après l'Arabie, les armées musulmanes sortent vers le nord, l'est et l'ouest. À cette époque, deux grands empires dominent la région. L'Empire byzantin est chrétien. L'Empire perse est zoroastrien. Ces deux empires sortent d'une très longue guerre l'un contre l'autre, qui a duré jusqu'en 628. Ils sont épuisés. C'est l'une des raisons de la rapidité des conquêtes."
-    },
-    {
-     "sous_titre": "Vingt ans qui changent le monde"
-    },
-    {
-     "texte": "Voici les grandes étapes, sous les califes Abou Bakr, Omar et Othman. Les dates varient parfois d'une source à l'autre de quelques mois ou de quelques années."
-    },
-    {
-     "texte": "En 635, Damas est prise. En 636, à la bataille du Yarmouk, l'armée byzantine est battue. La Syrie est perdue pour Byzance. Vers 636 ou 637, à Qadisiyya, l'armée perse est battue. La capitale perse, Ctésiphon, tombe peu après. Vers 637 ou 638, Jérusalem se rend au calife Omar. Entre 639 et 642, l'Égypte est conquise. En 642, à Nahavand, l'Empire perse s'effondre. Son dernier roi meurt en fuite en 651. En 649, une première expédition par mer part vers l'île de Chypre."
-    },
-    {
-     "sous_titre": "Un hadith qui parle de la mer"
-    },
-    {
-     "texte": "Voici ce que dit le recueil de Bukhari. Mahomet annonce que le paradis est accordé à la première troupe de sa communauté qui combattra sur mer. Il dit aussi que la première armée qui attaquera « la ville de César » sera pardonnée (Bukhari, numéro 2924). Une femme, Oum Haram, demande si elle en sera. Pour la première troupe, il répond oui. Pour la seconde, il répond non."
-    },
-    {
-     "texte": "Un autre récit raconte la suite. Oum Haram part sur la mer avec l'armée de Mouawiya. Au retour, sa monture la jette à terre, et elle meurt (Bukhari, numéro 2799). La tradition musulmane situe cela à Chypre, et on montre encore un tombeau là-bas. Le récit de Bukhari ne dit pas « Chypre ». Cette précision vient de la tradition, pas du texte."
-    },
-    {
-     "texte": "Est-ce que cela tient ? Voici les deux manières de lire. Pour les musulmans croyants, c'est un signe : le Prophète a annoncé avant les faits ce qui allait arriver. Pour un historien prudent, il faut remarquer que Bukhari a mis ce hadith par écrit environ deux siècles après. On ne peut pas prouver qu'il n'a pas été mis en forme après les événements. On ne peut pas non plus prouver le contraire. Nous le disons : discuté."
-    },
-    {
-     "sous_titre": "Une légende à ne pas répéter"
-    },
-    {
-     "texte": "On entend souvent qu'Omar aurait fait brûler la bibliothèque d'Alexandrie. Ce récit n'apparaît que plusieurs siècles plus tard. La plupart des historiens le tiennent pour une légende. Ne l'utilise pas."
-    },
-    {
-     "sous_titre": "Jérusalem et le pacte d'Omar"
-    },
-    {
-     "texte": "Jérusalem se rend au calife Omar. Selon l'historien musulman Tabari, Omar donne aux chrétiens de la ville une garantie de protection pour leurs vies, leurs églises et leurs croix. C'est un récit apprécié des musulmans, qui y voient la preuve de la bonne conduite d'Omar."
-    },
-    {
-     "texte": "Il existe aussi un texte appelé le « Pacte d'Omar ». Il impose aux chrétiens de nombreuses règles : pas de nouvelles églises, pas de cloches fortes, pas les mêmes vêtements que les musulmans. Beaucoup d'historiens pensent que ce texte a été rédigé plus tard et attribué à Omar. On sait qu'il a été appliqué à certaines époques. À vérifier : ne le présente jamais comme un texte écrit par Omar lui-même."
-    },
-    {
-     "texte": "Les guerres de la Ridda ont montré que quitter la communauté se payait cher. Les conquêtes ont été rapides parce que deux empires étaient épuisés et que les armées arabes étaient fortes. Les dates sont à peu près sûres, les détails sont discutés. Les légendes doivent être écartées."
+     "texte": "Les califes de cette période règnent depuis Damas. On les appelle les Omeyyades. En 750, une autre famille les renverse. Elle fonde en 762 une nouvelle capitale, Bagdad, qui devient pour quelques siècles la plus grande ville du monde."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Les chrétiens sous le pouvoir musulman",
+   "titre": "Quand les gens ont-ils changé de religion ?",
    "references": [
-    "Jean 18:36",
-    "Matthieu 26:52"
+    "2 Corinthiens 10:4"
    ],
    "blocs": [
     {
-     "sous_titre": "Le statut de dhimmi"
+     "sous_titre": "Une question honnête."
     },
     {
-     "texte": "Voici un point très important. Dans la plupart des régions conquises, les chrétiens et les juifs n'ont pas été forcés de devenir musulmans. Ils recevaient un statut appelé « dhimmi », c'est-à-dire « protégé ». En échange, ils payaient un impôt spécial, la jizya. Ils gardaient leurs églises, leurs prêtres, leurs lois privées."
+     "texte": "Beaucoup pensent que l'islam s'est répandu uniquement par l'épée. D'autres disent que tout s'est fait par la persuasion. Que disent les faits ?"
     },
     {
-     "texte": "Mais ils vivaient comme des citoyens de second rang. Leur témoignage valait moins devant les juges. Il leur était difficile de construire de nouvelles églises. Et un chrétien ne pouvait pas épouser une musulmane. Ces règles ont varié selon les époques et les pays. Il y a eu des temps de paix. Il y a eu aussi des temps de dureté."
+     "sous_titre": "Les conquêtes étaient des guerres."
     },
     {
-     "sous_titre": "Ce que dit la source : deux versets"
+     "texte": "Les armées arabes ont fait la guerre. Les villes qui refusaient de se rendre étaient prises de force. Il y a eu des morts, des pillages, des captifs. C'est le sens même du mot « conquête ». Le Coran lui-même demande de combattre des gens de ces régions (Coran, sourate 9, verset 29)."
     },
     {
-     "texte": "Voici ce que dit le Coran, sourate 9, verset 29. Je le donne en français simple. Combattez ceux qui ne croient ni en Allah ni au Jour dernier, et qui ne suivent pas la religion de la vérité, parmi ceux qui ont reçu le Livre, jusqu'à ce qu'ils versent la jizya de leurs propres mains, en état d'humiliation (Coran, sourate 9, verset 29)."
+     "sous_titre": "Mais les conversions n'ont pas été immédiates."
     },
     {
-     "texte": "Et voici un autre verset du même livre : « Nulle contrainte en religion ! Car le bon chemin s'est distingué de l'égarement » (Coran, sourate 2, verset 256). Les deux versets existent. Il faut les lire ensemble, avec ce qui les entoure."
+     "texte": "Pourtant, les villes conquises ne sont pas devenues musulmanes du jour au lendemain. En Égypte, en Syrie, en Irak et en Perse, la majorité de la population est restée chrétienne ou zoroastrienne pendant plusieurs siècles. Les historiens pensent que les peuples sont devenus musulmans progressivement, sur dix, vingt, parfois trente générations."
     },
     {
-     "sous_titre": "Ce que les musulmans en disent"
+     "sous_titre": "Pourquoi ont-ils fini par changer ?"
     },
     {
-     "texte": "Les savants musulmans ont expliqué ces deux versets de plusieurs manières."
+     "texte": "Plusieurs raisons ont joué. D'abord, les non-musulmans devaient payer une taxe spéciale, la jizya, dont le Coran parle en ces termes : « jusqu'à ce qu'ils versent la capitation par leurs propres mains, en état d'humiliation » (Coran, sourate 9, verset 29). Se convertir permettait d'y échapper. Ensuite, devenir musulman ouvrait les portes du pouvoir et des bonnes places. Enfin, quand un homme épousait une femme chrétienne, ses enfants étaient musulmans. Petit à petit, les familles ont changé."
     },
     {
-     "texte": "Voici trois lectures. Pour la première, 2:256 est une vraie liberté de croire, et la jizya est un impôt de protection pour ceux qui refusent l'islam mais vivent sous son autorité. Pour la deuxième, certains anciens savants disent que 2:256 a été remplacé par des versets plus durs, dont 9:29. C'est l'abrogation, que nous verrons plus tard. Pour la troisième, d'autres disent que 2:256 n'a jamais été remplacé et garde toute sa valeur. Beaucoup de musulmans d'aujourd'hui la préfèrent."
+     "sous_titre": "Ceux qui sont restés."
     },
     {
-     "sous_titre": "Est-ce que cela tient ?"
+     "texte": "Les chrétiens et les juifs qui ne se convertissaient pas gardaient le droit de pratiquer leur religion. Mais ils avaient un statut inférieur. On les appelait les dhimmis, ce qui veut dire « les protégés ». Ils payaient la taxe, ne pouvaient pas construire de nouvelles églises sans autorisation, et ne pouvaient pas témoigner de leur foi à des musulmans. Nous parlerons de ce statut dans la cinquième partie."
     },
     {
-     "texte": "Regardons le texte. Le verset 2:256 a une occasion de révélation. Voici ce que dit le recueil d'Abou Daoud. Des femmes d'avant l'islam avaient promis de faire de leur enfant un juif s'il vivait. Quand la tribu juive des Banou Nadir fut chassée de Médine, des enfants des Ansar, les musulmans de Médine, étaient parmi eux. Les parents voulaient les garder. Alors le verset a été révélé : « Nulle contrainte en religion » (Abou Daoud, numéro 2682). Des savants le jugent authentique."
+     "sous_titre": "La réponse."
     },
     {
-     "texte": "Cela soutient ceux qui lisent 2:256 comme une vraie liberté. Voilà un point solide."
-    },
-    {
-     "texte": "Mais voici ce qu'il faut aussi dire. Le verset 9:29 dit « combattez », et cela jusqu'à un but : la jizya, « en état d'humiliation ». Cela donne à la jizya un caractère de soumission, et non seulement de protection. Voilà ce que dit le texte. Des musulmans le reconnaissent. D'autres expliquent le mot « humiliation » comme un simple état de sujétion légale."
-    },
-    {
-     "texte": "Et voici la question honnête : si tout le monde est libre de croire, pourquoi un impôt spécial, et un statut inférieur, pour ceux qui ne croient pas ? Les deux lectures peuvent se défendre. Mais elles ne disent pas la même chose. Donc, à ton ami musulman, ne dis ni « votre livre ordonne de forcer », ni « il n'y a aucun problème ». Dis : « Je vois deux versets. Peux-tu m'aider à comprendre comment tu les lis ensemble ? »"
-    },
-    {
-     "sous_titre": "Comparer avec la Bible, honnêtement"
-    },
-    {
-     "texte": "Jésus a refusé la force. Quand Pierre tire l'épée pour le défendre, il lui dit de la remettre à sa place (Matthieu 26:52). Mais le chrétien ne doit pas se cacher derrière Jésus pour oublier l'histoire. Des rois chrétiens ont forcé des juifs et des musulmans à se convertir, par exemple en Espagne, à la fin du quinzième siècle et au début du seizième. C'est une honte pour l'Église. La différence est dans le texte fondateur : Jésus n'a jamais ordonné de contraindre."
-    },
-    {
-     "sous_titre": "Alors pourquoi tant de gens sont-ils devenus musulmans ?"
-    },
-    {
-     "texte": "Les historiens donnent plusieurs raisons, qui se sont ajoutées les unes aux autres pendant des siècles. D'abord, pour ne plus payer la jizya. Ensuite, pour avoir accès aux postes, au commerce et au pouvoir. Aussi par mariage : un homme musulman peut épouser une chrétienne, et les enfants sont musulmans. Chez certains, par conviction sincère. Et par la pression sociale, quand les chrétiens devenaient minoritaires."
-    },
-    {
-     "texte": "Voici un fait surprenant. À certaines époques, des gouverneurs musulmans ne voulaient pas que les chrétiens se convertissent, parce que cela faisait baisser les impôts. D'après des historiens, le calife Omar II, qui règne de 717 à 720, a ordonné que ceux qui devenaient musulmans ne paient plus la jizya."
-    },
-    {
-     "texte": "Autre fait surprenant : la conversion a été très lente. Les historiens pensent qu'en Égypte, en Syrie ou en Irak, les musulmans ne sont devenus majoritaires qu'après plusieurs siècles. Au début, une petite élite musulmane gouvernait une majorité de chrétiens."
-    },
-    {
-     "sous_titre": "En deux mots"
-    },
-    {
-     "texte": "En général, on ne forçait pas à croire. Mais le statut de dhimmi mettait une pression douce et constante, et le Coran contient deux versets que les musulmans lisent de plusieurs façons."
-    },
-    {
-     "texte": "La conversion n'était en général pas forcée. Mais le statut de dhimmi mettait une pression douce et constante. Le Coran contient les deux versets, et les musulmans les lisent de plusieurs façons. Une honnête lecture reconnaît cette différence, au lieu de la cacher."
+     "texte": "On ne peut donc pas dire que l'islam s'est répandu seulement par l'épée. L'épée a ouvert la porte. La taxe, les avantages et le temps ont fait le reste. Quand tu parles avec un musulman, évite de lui dire que ses ancêtres ont été convertis de force. Les historiens sont plus nuancés. Dis plutôt : « Je veux comprendre comment tout cela s'est passé. »"
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Des Omeyyades aux Ottomans",
+   "titre": "Les marchands et les caravanes.",
    "references": [
-    "Matthieu 16:18"
+    "Proverbes 13:11"
    ],
    "blocs": [
     {
-     "sous_titre": "Les Omeyyades : de l'Atlantique jusqu'à l'Inde"
+     "sous_titre": "Une autre route."
     },
     {
-     "texte": "Après les quatre premiers califes, le pouvoir passe à une famille, les Omeyyades. Ils règnent depuis Damas, de 661 à 750. Sous eux, l'expansion devient immense."
+     "texte": "Pendant que les armées avançaient, une autre histoire se déroulait, plus silencieuse. Les marchands arabes étaient des gens de caravanes depuis toujours. Ils ont emporté leur religion avec leurs marchandises."
     },
     {
-     "texte": "Vers l'ouest, en Afrique du Nord. Vers 670, on fonde la ville de Kairouan, dans l'actuelle Tunisie. Les peuples berbères résistent longtemps. Une reine berbère, appelée la Kahina, mène la résistance à la fin du septième siècle. En 698, Carthage tombe."
+     "sous_titre": "Vers l'est."
     },
     {
-     "texte": "Vers l'Europe. En 711, le chef berbère Tariq ibn Ziyad traverse la mer vers l'Espagne. Le rocher où il débarque porte encore son nom : « Jabal Tariq », devenu « Gibraltar ». En quelques années, presque toute l'Espagne est conquise. En 732, les armées musulmanes sont arrêtées en France, près de Poitiers."
+     "texte": "Dès le septième et le huitième siècle, des marchands musulmans naviguent sur l'océan Indien, jusqu'en Inde, en Chine, et le long des côtes d'Afrique de l'Est. Ils s'installent dans les ports, épousent des femmes du pays, et leurs enfants deviennent musulmans. C'est ainsi que l'islam est arrivé en Indonésie, aujourd'hui le pays qui compte le plus de musulmans. Aucune armée arabe n'y est jamais allée."
     },
     {
-     "texte": "Vers l'est. En 711 et 712, on conquiert le Sind, dans l'actuel Pakistan. Vers 712, Samarcande est prise, en Asie centrale. En 751, à la bataille de Talas, les musulmans affrontent l'armée chinoise."
+     "sous_titre": "Vers le sud, à travers le Sahara."
     },
     {
-     "texte": "Vers Constantinople, la capitale chrétienne : deux grands sièges échouent, dans les années 670 et en 717 et 718."
+     "texte": "À l'ouest, les caravanes traversent le grand désert avec des chameaux. Elles échangent du sel du Nord contre de l'or du Sud. Les marchands arrivent avec leur foi, leurs livres, et leur écriture. Les rois d'Afrique de l'Ouest ont besoin de gens qui savent lire et compter. Ils leur ouvrent leur cour. Peu à peu, les rois se convertissent. Le peuple, lui, garde longtemps ses anciennes croyances."
     },
     {
-     "sous_titre": "Le Dôme du Rocher : un monument qui parle aux chrétiens"
+     "sous_titre": "Les grands royaumes."
     },
     {
-     "texte": "En 691, le calife Abd al-Malik fait construire le Dôme du Rocher à Jérusalem. Les historiens le datent de 691 ou 692. À l'intérieur, de longues inscriptions en arabe citent des passages du Coran. L'une d'elles reprend l'appel que nous connaissons : « Ne dites pas : Trois. Cessez ! » et elle affirme que Dieu n'a pas d'enfant (comparer avec Coran, sourate 4, verset 171). Les inscriptions du Dôme comptent parmi les plus anciennes inscriptions coraniques que nous connaissons. Leur texte diffère un peu, par endroits, du Coran d'aujourd'hui. Les spécialistes en discutent."
+     "texte": "Le royaume du Mali, au quatorzième siècle, est l'un des plus riches du monde. En 1324, son roi Mansa Moussa part en pèlerinage à La Mecque avec une immense caravane. Il dépense tant d'or au Caire que le prix de l'or baisse pendant des années. À son retour, il fait venir des savants et des architectes. La ville de Tombouctou devient un grand centre d'études de l'islam. Après lui, l'empire songhaï continue."
     },
     {
-     "texte": "Le monument est placé au cœur d'une ville chrétienne, près des lieux de la mort et de la résurrection de Jésus. Certains historiens pensent que ces inscriptions s'adressent aussi aux chrétiens. D'autres pensent qu'elles s'adressent d'abord aux musulmans. Nous ne pouvons pas trancher. Retiens seulement ceci : le désaccord avec la foi chrétienne a été gravé très tôt."
+     "sous_titre": "Une conversion par le haut."
     },
     {
-     "sous_titre": "Les Abbassides : Bagdad et le savoir"
-    },
-    {
-     "texte": "En 750, une autre famille prend le pouvoir : les Abbassides. Ils fondent Bagdad en 762. Cette période est souvent appelée « l'âge d'or » de la civilisation musulmane : sciences, médecine, mathématiques, philosophie."
-    },
-    {
-     "texte": "Voici ce que peu de chrétiens savent. Une grande partie de ce savoir vient de la traduction des livres grecs en arabe. Beaucoup de ces traducteurs étaient des chrétiens. Le plus célèbre, Hunayn ibn Ishaq, qui a vécu de 809 à 873, était un médecin chrétien. Les chrétiens ont donc joué un grand rôle dans cette civilisation, tout en restant dhimmis."
-    },
-    {
-     "texte": "À la même époque, des musulmans prennent la Sicile, à partir de 827, et lancent des attaques sur les côtes d'Italie. Mais l'unité ne dure pas. L'empire se divise en plusieurs royaumes, parfois en guerre les uns contre les autres. En Espagne, un émirat omeyyade indépendant se maintient. En Égypte, une dynastie chiite, les Fatimides, crée son propre califat au dixième siècle."
-    },
-    {
-     "sous_titre": "Les Turcs, les croisades et les Mongols"
-    },
-    {
-     "texte": "Au onzième siècle, des peuples turcs venus d'Asie centrale deviennent musulmans et prennent le pouvoir. En 1071, à Manzikert, les Turcs seldjoukides battent l'armée byzantine. L'Anatolie, l'actuelle Turquie, s'ouvre à eux."
-    },
-    {
-     "texte": "En 1095, l'Europe chrétienne lance la première croisade. Les croisades durent environ deux siècles. Il faut le dire honnêtement : les croisés ont aussi commis de grands massacres, y compris contre des chrétiens d'Orient et des juifs. Un chrétien ne défend pas cela. Jésus n'a jamais envoyé personne en croisade."
-    },
-    {
-     "texte": "Puis arrive un événement que l'on n'attendait pas. En 1258, les Mongols, qui ne sont pas musulmans, détruisent Bagdad et tuent le calife. Mais quelques dizaines d'années plus tard, plusieurs chefs mongols deviennent eux-mêmes musulmans, par exemple Ghazan en 1295."
-    },
-    {
-     "texte": "Les vainqueurs ont adopté la religion des vaincus. C'est un fait important : l'islam ne s'est pas seulement répandu par la conquête. Il a aussi conquis ses conquérants."
-    },
-    {
-     "sous_titre": "L'Empire ottoman : Constantinople tombe"
-    },
-    {
-     "texte": "À partir d'environ 1300, une dynastie turque, les Ottomans, grandit en Anatolie. Le 29 mai 1453, le sultan Mehmet II prend Constantinople. La grande église Sainte-Sophie devient une mosquée. La ville s'appellera Istanbul. Les Ottomans conquièrent les Balkans, la Grèce, une partie de la Hongrie. Ils assiègent Vienne en 1529, puis en 1683, sans succès."
-    },
-    {
-     "texte": "À vérifier : on dit souvent que Mehmet II voulait accomplir un hadith qui annonce la prise de Constantinople et loue le chef qui la prendra. Ce hadith se trouve dans le Musnad d'Ahmad, un grand recueil. Les savants musulmans du hadith ne sont pas d'accord sur sa valeur. Certains le jugent faible, d'autres l'acceptent. Il faut donc le dire ainsi."
-    },
-    {
-     "sous_titre": "Quand la conversion n'était pas libre"
-    },
-    {
-     "texte": "Un fait douloureux pour les familles chrétiennes : le « devchirmé ». Du quatorzième au dix-septième siècle, l'Empire ottoman prélevait des garçons dans des familles chrétiennes des Balkans. Ces enfants étaient convertis à l'islam et formés pour devenir soldats, les janissaires, ou administrateurs. Ici, la conversion n'était pas libre."
-    },
-    {
-     "texte": "Autre exemple de conversion forcée : au douzième siècle, en Afrique du Nord et en Espagne, la dynastie des Almohades a obligé des juifs et des chrétiens à se convertir ou à partir. Le grand savant juif Maïmonide a dû fuir."
-    },
-    {
-     "texte": "Ces cas montrent que la règle générale, pas de conversion forcée pour les gens du Livre, n'a pas toujours été respectée. Pendant ce temps, à l'autre bout de l'Europe, les royaumes chrétiens d'Espagne reprennent peu à peu le pays. En 1492, Grenade, le dernier royaume musulman d'Espagne, tombe."
-    },
-    {
-     "sous_titre": "En deux mots"
-    },
-    {
-     "texte": "Les empires musulmans se sont succédé. Aucun n'est resté."
-    },
-    {
-     "texte": "Les empires musulmans se sont succédé. Ils ont ouvert des écoles, des villes et des sciences, et ils ont aussi conquis, taxé et parfois forcé. Aucun n'est resté. Les chrétiens ont servi dans leur civilisation et ont souffert dans leurs mains."
+     "texte": "Retiens cette manière de faire. Souvent, l'islam entre par le roi, par la cour et par les villes. Les villages gardent leurs coutumes. C'est pourquoi, encore aujourd'hui, dans beaucoup de régions, on trouve un islam mêlé de pratiques plus anciennes. Nous le verrons quand nous parlerons des marabouts et des amulettes."
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "L'Inde, l'Asie du Sud-Est et l'Afrique, jusque chez nous",
+   "titre": "Les confréries et les guerres saintes.",
    "references": [
-    "Actes 2:8",
-    "Matthieu 24:14"
+    "Éphésiens 6:12"
    ],
    "blocs": [
     {
-     "sous_titre": "L'Inde : par les armes et par les mystiques"
+     "sous_titre": "Des hommes qui voyagent."
     },
     {
-     "texte": "L'islam entre dans le nord de l'Inde par des campagnes militaires. Vers l'an 1000, le sultan Mahmoud de Ghazni lance de nombreuses expéditions. Ensuite viennent le sultanat de Delhi, en 1206, et l'Empire moghol, en 1526."
+     "texte": "Une troisième force a répandu l'islam : les confréries soufies. Ce sont des groupes de disciples réunis autour d'un maître spirituel. Les maîtres voyagent, ils s'installent dans les villages, ils enseignent, ils guérissent, ils prient pour les malades. Les gens les aiment, car ils parlent leur langue et respectent leurs coutumes. En Afrique, deux confréries sont très importantes : la Qadiriyya et la Tijaniyya. Nous leur consacrerons une leçon."
     },
     {
-     "texte": "Mais les conversions en masse ne se sont pas faites surtout près des capitales. Elles se sont faites souvent dans des régions plus éloignées, comme le Bengale, grâce aux mystiques musulmans, les soufis. Ces hommes vivaient pauvrement, priaient, soignaient, et attiraient des foules. Les historiens discutent encore des raisons exactes de ces conversions."
+     "sous_titre": "Les réveils armés."
     },
     {
-     "texte": "Résultat : aujourd'hui, le Pakistan, le Bangladesh et l'Inde comptent ensemble plus de cinq cents millions de musulmans."
+     "texte": "À partir du dix-huitième siècle, d'autres musulmans trouvent que l'islam des villages est trop mélangé. Ils veulent le purifier, parfois par les armes. En 1804, un savant peul nommé Ousmane dan Fodio lève une armée dans le pays haoussa, dans le nord de l'actuel Nigeria. Il accuse les rois haoussa de mélanger l'islam avec les anciennes croyances. Il gagne, et il fonde un grand État, le califat de Sokoto, qui durera un siècle. D'autres mouvements du même genre ont lieu ailleurs en Afrique de l'Ouest."
     },
     {
-     "sous_titre": "L'Asie du Sud-Est : sans armée venue d'Arabie"
+     "sous_titre": "Une expansion qui continue."
     },
     {
-     "texte": "Voici peut-être le fait le plus surprenant de cette leçon. Le pays qui compte aujourd'hui le plus grand nombre de musulmans au monde, l'Indonésie, n'a pas été conquis par une armée musulmane venue d'Arabie."
-    },
-    {
-     "texte": "L'islam y est arrivé par les commerçants, à partir du treizième siècle. Des marchands venus d'Arabie, d'Inde et de Perse s'installaient dans les ports. Ils épousaient des femmes du pays. Des prédicateurs soufis les accompagnaient. Puis des rois locaux sont devenus musulmans, et leurs peuples ont suivi peu à peu."
-    },
-    {
-     "texte": "Les grands ports, comme Malacca au quinzième siècle, sont devenus des centres de diffusion. Sur l'île de Java, la tradition parle de neuf saints prédicateurs, les « Wali Songo ». Là aussi, il y a eu ensuite des guerres entre royaumes. Mais l'entrée première s'est faite par le commerce."
-    },
-    {
-     "texte": "L'islam est aussi entré en Chine par les routes du commerce, sur terre et sur mer. Des communautés musulmanes y vivent depuis plus de mille ans."
-    },
-    {
-     "sous_titre": "L'Afrique : plusieurs chemins"
-    },
-    {
-     "texte": "En Afrique, l'islam est arrivé par plusieurs chemins différents. Regardons-les un par un."
-    },
-    {
-     "sous_titre": "Par la conquête, au nord"
-    },
-    {
-     "texte": "L'Égypte et l'Afrique du Nord ont été conquises au septième siècle, comme nous l'avons vu. Ces terres étaient très chrétiennes. C'est là qu'avait vécu saint Augustin. Peu à peu, l'Église d'Afrique du Nord a presque entièrement disparu."
-    },
-    {
-     "texte": "En Égypte, en revanche, une Église ancienne, l'Église copte, a survécu jusqu'à aujourd'hui. Elle compte encore des millions de fidèles. Pourquoi l'Église a-t-elle disparu dans un pays et survécu dans l'autre ? Certains historiens proposent une explication : en Égypte, la Bible et la liturgie existaient dans la langue du peuple, le copte. En Afrique du Nord, l'Église utilisait surtout le latin, la langue de l'élite. Ce n'est qu'une explication proposée. Mais elle fait réfléchir."
-    },
-    {
-     "sous_titre": "Les royaumes chrétiens qui ont résisté"
-    },
-    {
-     "texte": "Au sud de l'Égypte se trouvaient des royaumes chrétiens, en Nubie. En 652, les armées musulmanes ne réussissent pas à les vaincre. Un traité est signé, appelé le « baqt ». Ces royaumes chrétiens ont résisté pendant plusieurs siècles, jusqu'aux quatorzième et quinzième siècles."
-    },
-    {
-     "texte": "Le royaume chrétien d'Éthiopie, lui, n'a jamais été conquis de façon durable. Au seizième siècle, un chef musulman, Ahmad Gragn, l'envahit presque entièrement, de 1529 à 1543. L'Éthiopie est sauvée de justesse, avec l'aide de soldats portugais."
-    },
-    {
-     "sous_titre": "Par le commerce, à l'est"
-    },
-    {
-     "texte": "Sur la côte de l'océan Indien, des marchands arabes et persans s'installent dès les premiers siècles de l'islam. Des villes comme Kilwa, Mombasa ou Zanzibar deviennent des centres de commerce et d'islam. La langue swahilie est née de cette rencontre, et elle contient beaucoup de mots arabes."
-    },
-    {
-     "sous_titre": "Par le désert, à l'ouest"
-    },
-    {
-     "texte": "De l'autre côté du continent, l'islam traverse le Sahara avec les caravanes de chameaux. Les commerçants transportent le sel, l'or, les tissus, et leur religion. Vers 1068, le géographe musulman al-Bakri décrit la capitale de l'empire du Ghana. Elle a deux villes : une ville du roi, qui n'est pas musulman, et une ville des marchands musulmans, avec douze mosquées. Le roi utilise des musulmans comme conseillers et écrivains."
-    },
-    {
-     "texte": "Voici donc comment cela se passait souvent : d'abord les commerçants, puis les conseillers du roi, puis le roi, puis le peuple, lentement."
-    },
-    {
-     "texte": "Au onzième siècle, le mouvement des Almoravides, venu du désert, répand un islam plus strict. L'empire du Mali devient musulman. En 1324, l'empereur Mansa Moussa fait le pèlerinage à La Mecque. Il distribue tant d'or en passant par Le Caire que le prix de l'or y baisse pendant des années. Tombouctou devient une grande ville de savoir et de manuscrits. L'empire Songhaï, puis le royaume du Kanem-Bornou, sont aussi dirigés par des rois musulmans."
-    },
-    {
-     "texte": "Pendant longtemps, dans ces royaumes, l'islam est la religion des rois, des villes et des commerçants. Beaucoup de paysans gardent leurs religions traditionnelles, ou mélangent les deux."
-    },
-    {
-     "sous_titre": "Les jihads du dix-huitième et du dix-neuvième siècle"
-    },
-    {
-     "texte": "Aux dix-huitième et dix-neuvième siècles, des savants musulmans dénoncent ce mélange. Ils lancent des guerres saintes pour imposer un islam plus pur et pour créer des États gouvernés selon la loi islamique. Ces mouvements naissent dans plusieurs régions d'Afrique de l'Ouest. Le plus célèbre est celui d'Ousmane dan Fodio, à partir de 1804, qui fonde le califat de Sokoto. D'autres suivent, comme celui d'El Hadj Oumar Tall au milieu du dix-neuvième siècle."
-    },
-    {
-     "sous_titre": "Chez nous : le Nord-Cameroun"
-    },
-    {
-     "texte": "Cette histoire n'est pas lointaine. Elle est la nôtre. Dans le nord du Cameroun, l'islam est arrivé par plusieurs chemins. D'abord, à travers les royaumes qui entouraient le lac Tchad, le Kanem-Bornou et le Wandala. Selon les historiens, ces royaumes étaient musulmans depuis des siècles. Les dates exactes sont discutées."
-    },
-    {
-     "texte": "Puis, au dix-neuvième siècle, est venu le jihad peul. Un disciple d'Ousmane dan Fodio, Modibo Adama, a reçu de lui un drapeau. Il a fondé l'émirat de l'Adamaoua, dont la capitale fut Yola, à partir de 1841. Ses lieutenants ont établi des chefferies peules, les lamidats. Ngaoundéré, Garoua, Maroua, Rey Bouba, Tibati, Banyo : ces noms sont ceux de nos villes."
-    },
-    {
-     "sous_titre": "Ce que dit l'histoire, et ce que ressentent certains frères"
-    },
-    {
-     "texte": "Voici un fait que les historiens ont étudié. Les peuples qui ne se soumettaient pas à ces pouvoirs étaient appelés « kirdi », un mot qui veut dire « païens ». Aujourd'hui, beaucoup de gens trouvent ce mot blessant. Ces peuples ont subi des razzias, c'est-à-dire des expéditions pour capturer des personnes. Plusieurs ont été réduits en esclavage. Des peuples entiers se sont réfugiés dans les montagnes. Les historiens décrivent ces faits dans le Diamaré et les monts Mandara, avec des détails qui varient d'un endroit à l'autre."
-    },
-    {
-     "texte": "Cette histoire explique une méfiance qui existe encore parfois. Il faut écouter les deux côtés, sans accuser personne aujourd'hui des fautes d'hier. Il faut aussi rester juste : la traite menée par des Européens, qui se disaient chrétiens, a pris des millions d'Africains."
-    },
-    {
-     "sous_titre": "Un fait paradoxal : la colonisation"
-    },
-    {
-     "texte": "Voici un fait que beaucoup ignorent. L'islam a beaucoup progressé en Afrique pendant la période coloniale. Les routes nouvelles, la paix imposée, le commerce et l'usage des chefs musulmans par certaines administrations coloniales ont favorisé sa diffusion. Dans certaines régions, l'islam est apparu comme une religion africaine, face au christianisme vu comme la religion du colonisateur."
-    },
-    {
-     "texte": "L'islam est arrivé par la guerre, par le commerce, par le mariage, par les prédicateurs mystiques, et par les pouvoirs en place. Il s'est répandu sans armée en Asie du Sud-Est, et en grande partie en Afrique de l'Ouest. Chez nous, le jihad peul du dix-neuvième siècle a laissé des mémoires douloureuses. Des Églises ont survécu là où la Bible existait dans la langue du peuple."
+     "texte": "La conquête coloniale de l'Afrique par les puissances européennes met fin à ces États. Mais l'islam continue de croître. Les routes sont plus sûres, les écoles coraniques se multiplient, et beaucoup d'Africains choisissent l'islam, car ils y trouvent une religion simple, qui s'adapte aux coutumes africaines et qui n'est pas la religion du colonisateur."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "Aujourd'hui : comment l'islam continue de grandir",
+   "titre": "Les empires, puis le monde d'aujourd'hui.",
    "references": [
-    "Matthieu 24:14"
+    "Actes 17:26"
    ],
    "blocs": [
     {
-     "sous_titre": "Les chiffres : ce que dit un institut sérieux"
+     "sous_titre": "Les derniers grands empires."
     },
     {
-     "texte": "Voici ce que dit le Pew Research Center, un institut américain de statistiques. Entre 2010 et 2020, la part des musulmans dans la population mondiale est passée d'environ vingt-quatre pour cent à vingt-six pour cent. Ils sont environ deux milliards. Les chrétiens, eux, sont passés d'environ trente et un pour cent à environ vingt-neuf pour cent. L'islam est la grande religion qui grandit le plus vite."
+     "texte": "Du quinzième au dix-septième siècle, trois grands empires musulmans dominent le monde : l'empire ottoman, qui prend Constantinople en 1453 et règne de la Turquie au Maghreb, l'empire safavide en Perse, et l'empire moghol en Inde. C'est pour les musulmans un âge d'or. Ensuite, l'Europe devient plus forte, et ces empires déclinent."
     },
     {
-     "texte": "Mais attention à la cause. Selon ces mêmes études, cette croissance vient surtout des naissances. Les populations musulmanes sont plus jeunes et ont en moyenne plus d'enfants. Elle ne vient pas surtout des conversions. Chez les chrétiens, la baisse vient surtout de gens qui quittent toute religion."
+     "sous_titre": "Aujourd'hui."
     },
     {
-     "texte": "Les projections pour l'avenir existent, mais elles changent à chaque étude. Ne retiens pas un chiffre précis pour l'an 2070. Retiens la raison : les naissances."
+     "texte": "Aujourd'hui, l'islam ne grandit plus par la conquête. Il grandit surtout parce que les familles musulmanes ont beaucoup d'enfants, et parce que leurs pays ont une population très jeune. D'après les études sur la population, l'islam est la religion qui augmente le plus vite dans le monde. Il y a aussi des conversions, mais elles sont une petite partie de la croissance."
     },
     {
-     "sous_titre": "Ce qui circule sans preuve"
+     "sous_titre": "Comment résumer ?"
     },
     {
-     "texte": "À vérifier : on entend parfois « des millions de chrétiens deviennent musulmans chaque année ». Ou l'inverse : « des millions de musulmans deviennent chrétiens chaque année. » Ces chiffres circulent beaucoup, mais ils sont rarement prouvés. Il faut toujours demander : quelle est la source ? Si personne ne peut la donner, ne répète pas le chiffre."
-    },
-    {
-     "sous_titre": "Les moyens d'aujourd'hui"
-    },
-    {
-     "texte": "Aujourd'hui, l'islam se répand aussi par les migrations vers l'Europe, l'Amérique et l'Australie. Il se répand par la construction de mosquées et d'écoles, souvent financées par des pays riches du Golfe. Il se répand par la prédication, appelée « da'wa », y compris sur Internet et sur les réseaux sociaux. Il se répand par les mariages. Et il se répand par la conversion sincère de certaines personnes."
-    },
-    {
-     "sous_titre": "Ce qu'il faut retenir"
-    },
-    {
-     "texte": "Premièrement, l'islam se présente dès le départ comme un message pour toute l'humanité, mais le Coran parle aussi de La Mecque et de ses alentours. Deuxièmement, les terres ont souvent été conquises vite, par les armes. Les cœurs, eux, ont souvent changé lentement, sur plusieurs siècles."
-    },
-    {
-     "texte": "Troisièmement, les chrétiens et les juifs n'étaient en général pas forcés de se convertir. Mais ils vivaient comme des protégés de second rang, avec un impôt spécial. Il y a eu aussi des cas de conversion forcée. Quatrièmement, dans de grandes parties du monde, comme l'Asie du Sud-Est et une partie de l'Afrique, l'islam s'est répandu sans armée venue d'Arabie, par le commerce, le mariage et les prédicateurs mystiques."
-    },
-    {
-     "texte": "Cinquièmement, des royaumes chrétiens, en Nubie et en Éthiopie, ont résisté pendant des siècles. Sixièmement, aujourd'hui, l'islam grandit surtout par les naissances."
+     "texte": "Pour résumer cette histoire, on peut dire que l'islam s'est répandu de trois manières. Par les armées, qui ont ouvert les pays. Par les marchands, qui ont porté la foi sur les routes. Et par les maîtres soufis, qui ont gagné les villages. La naissance a fait le reste : un enfant né dans une famille musulmane est musulman, et il le reste. Beaucoup de musulmans ne l'ont donc pas choisi. Ils sont nés dedans."
     }
    ]
   },
   {
    "numero": "7",
-   "titre": "Pour le chrétien",
+   "titre": "Pour le chrétien.",
    "references": [
-    "Matthieu 16:18",
-    "Matthieu 24:14",
-    "Apocalypse 7:9",
-    "Matthieu 22:39"
+    "Matthieu 28:19-20"
    ],
    "blocs": [
     {
-     "sous_titre": "N'aie pas peur"
+     "sous_titre": "Ne pas avoir peur d'une invasion."
     },
     {
-     "texte": "L'histoire montre que des empires se sont levés et sont tombés : Byzantins, Perses, califes, Mongols, Ottomans. Aucun n'est resté. Jésus a promis quelque chose de plus solide."
+     "texte": "Certains chrétiens pensent que l'islam avance comme une armée qui veut les écraser. L'histoire montre que les choses sont plus complexes. Il y a eu des conquêtes, mais l'islam s'est répandu aussi par le commerce, par les familles, et par les naissances. La plupart des musulmans que tu rencontres n'ont jamais pris une arme."
     },
     {
-     "verset": "Matthieu 16:18"
+     "sous_titre": "Se souvenir des armes de l'Évangile."
     },
     {
-     "sous_titre": "Aie de la compassion"
+     "texte": "Jésus n'a pas envoyé ses disciples avec des épées. Il leur a dit d'aller faire des disciples. Et Paul écrit : « Car les armes avec lesquelles nous combattons ne sont pas charnelles, mais elles sont puissantes devant Dieu, pour renverser des forteresses. » Ton arme est la vérité dite avec amour."
     },
     {
-     "texte": "La plupart des musulmans que tu connais n'ont pas choisi l'islam. Ils l'ont reçu à la naissance, de leurs parents, qui l'avaient reçu des leurs, parfois depuis mille ans. Peut-être que leurs ancêtres lointains étaient chrétiens. Ton voisin musulman n'est pas un ennemi. C'est une personne à qui Dieu veut parler."
+     "verset": "Matthieu 28:19-20"
     },
     {
-     "texte": "Pense aussi à ce que vit son cœur. Dans l'histoire que nous avons vue, plusieurs textes promettent le paradis à ceux qui font un grand effort pour l'islam, comme celui qui prend la mer (Bukhari, numéro 2924). Pourquoi une telle promesse a-t-elle autant de force ? Parce que, dans le Coran, personne n'est sûr d'y entrer. Le Coran dit : « Il n'y a personne parmi vous qui ne passera par l'Enfer », puis Dieu délivrera ceux qui étaient pieux (Coran, sourate 19, versets 71 et 72). Et Mahomet lui-même dit, devant le corps d'un compagnon : « Par Allah, bien que je sois le messager d'Allah, je ne sais pas ce qu'Allah fera de moi » (Bukhari, numéro 3929). Le Coran lui fait dire la même chose : « Je ne sais pas ce que l'on fera de moi, ni de vous » (Coran, sourate 46, verset 9)."
+     "verset": "2 Corinthiens 10:4"
     },
     {
-     "texte": "Ton ami musulman porte souvent cette inquiétude en silence. Ne la lui jette pas à la figure. Ne dis jamais : « Tu vas en enfer. » Pose plutôt une question douce, plus tard, dans une conversation calme : « Est-ce que tu es sûr que Dieu te pardonne ? » Puis écoute. Ce sera l'occasion de lui parler de la certitude que donne Jésus."
+     "sous_titre": "Aimer des gens qui sont nés dedans."
     },
     {
-     "sous_titre": "Retiens la leçon de l'Afrique du Nord"
-    },
-    {
-     "texte": "Là où l'Église n'avait pas la Parole dans la langue du peuple, elle a presque disparu. Là où elle l'avait, elle a tenu. Lis la Bible. Enseigne-la à tes enfants, dans la langue de leur cœur."
-    },
-    {
-     "sous_titre": "Regarde la fin de l'histoire"
-    },
-    {
-     "texte": "La Bible annonce que cette bonne nouvelle sera prêchée dans le monde entier, pour servir de témoignage à toutes les nations."
-    },
-    {
-     "verset": "Matthieu 24:14"
-    },
-    {
-     "texte": "Et Jean a vu au ciel une grande foule que personne ne pouvait compter."
-    },
-    {
-     "verset": "Apocalypse 7:9"
-    },
-    {
-     "texte": "Dans cette foule, il y aura des hommes et des femmes venus de familles musulmanes. Dieu a commencé, et il continue."
-    },
-    {
-     "sous_titre": "Ce que tu peux faire cette semaine"
-    },
-    {
-     "texte": "Évite deux phrases. La première : « L'islam s'est répandu uniquement par l'épée. » La seconde : « L'islam s'est répandu uniquement par la paix. » Dis plutôt : « L'histoire est plus riche que cela. » Tu auras l'air sage, et tu seras vrai."
-    },
-    {
-     "sous_titre": "Un appel doux"
-    },
-    {
-     "texte": "Seigneur, merci parce que l'histoire est entre tes mains. Ôte de mon cœur la peur. Donne-moi ton amour pour mes voisins musulmans. Apprends-moi à connaître ta Parole, à la vivre, et à la partager avec douceur et respect. Au nom de Jésus. Amen."
+     "texte": "Beaucoup de musulmans n'ont pas choisi leur religion. Ils l'ont reçue de leurs parents, comme toi tu as peut-être reçu la tienne. Cela change le regard. Ton voisin musulman n'est pas ton ennemi. C'est un homme qui a hérité d'un chemin, et qui ne sait pas toujours où il mène. Prie pour lui. Pose-lui des questions. Écoute-le. Et quand viendra le moment, dis-lui ce que tu as trouvé en Jésus."
     }
    ]
   }
  ],
  "sujets": [
   {
-   "titre": "Pour la paix",
-   "texte": "Prions afin que chrétiens et musulmans de notre région vivent en paix et se respectent (Romains 12:18)."
+   "titre": "Les nations",
+   "texte": "Prions afin que l'Évangile atteigne les peuples musulmans par des témoins pleins d'amour (Matthieu 28:19)."
   },
   {
-   "titre": "Pour les mémoires blessées",
-   "texte": "Prions afin que Dieu guérisse les blessures laissées par les razzias et par la violence du passé (Psaumes 147:3)."
+   "titre": "Nos voisins",
+   "texte": "Prions afin que les musulmans que nous connaissons rencontrent Jésus par la douceur et la vérité (1 Pierre 3:15)."
   },
   {
-   "titre": "Pour la Parole dans chaque langue",
-   "texte": "Prions afin que la Bible soit lue et enseignée dans la langue du cœur de chaque peuple (Actes 2:8)."
-  },
-  {
-   "titre": "Pour nos voisins musulmans",
-   "texte": "Prions afin que nos voisins musulmans rencontrent Jésus et connaissent la paix du pardon (Jean 14:6)."
+   "titre": "Notre cœur",
+   "texte": "Prions afin que notre peur de l'islam disparaisse et que l'amour de Christ la remplace (1 Jean 4:18)."
   }
  ],
  "questions": [
   {
-   "question": "Selon cette leçon, où les premiers musulmans persécutés ont-ils trouvé refuge vers l'an 615 ?",
+   "question": "Qui fut le premier calife, après la mort de Mahomet ?",
    "choix": [
-    "En Abyssinie, chez un roi chrétien.",
-    "À Jérusalem, chez les Byzantins.",
-    "En Perse, chez un roi zoroastrien."
+    "Ali",
+    "Abu Bakr",
+    "Omar"
    ],
-   "reponse": 0,
-   "explication": "Mahomet a conseillé à un groupe de partir en Abyssinie, chez le Négus. Cet épisode est raconté dans la Sira.",
+   "reponse": 1,
+   "explication": "Abu Bakr fut choisi comme premier calife, en 632.",
    "section": "1"
   },
   {
-   "question": "Quelle est la première campagne militaire après la mort de Mahomet ?",
+   "question": "Pourquoi Abu Bakr a-t-il combattu certaines tribus arabes après la mort de Mahomet ?",
    "choix": [
-    "Contre les Byzantins à Damas.",
-    "Contre des Arabes qui quittaient la communauté ou refusaient la zakat.",
-    "Contre les Perses à Ctésiphon."
+    "Parce qu'elles étaient chrétiennes",
+    "Parce qu'elles refusaient de payer la zakat ou suivaient d'autres prophètes",
+    "Parce qu'elles voulaient aller à La Mecque"
    ],
    "reponse": 1,
-   "explication": "Ce sont les guerres de la Ridda. Le recueil de Bukhari, numéros 1399 et 1400, raconte la discussion entre Omar et Abou Bakr.",
+   "explication": "Ces guerres s'appellent les guerres de la ridda. Elles étaient menées contre des Arabes qui avaient été musulmans (Bukhari, numéro 1399).",
+   "section": "1"
+  },
+  {
+   "question": "Vers quelle année les armées arabes battent-elles les Byzantins au Yarmouk ?",
+   "choix": [
+    "Vers 436",
+    "Vers 636",
+    "Vers 936"
+   ],
+   "reponse": 1,
+   "explication": "La bataille du Yarmouk a lieu vers 636, en Syrie.",
    "section": "2"
   },
   {
-   "question": "Que disent les deux versets 9:29 et 2:256 réunis ?",
+   "question": "En quelle année la ville de Poitiers arrête-t-elle l'avancée arabe vers le nord ?",
    "choix": [
-    "Ils disent la même chose avec les mêmes mots.",
-    "Il n'y a aucun verset sur la contrainte.",
-    "Ils existent tous les deux, et les savants musulmans les lisent de plusieurs façons."
-   ],
-   "reponse": 2,
-   "explication": "Le verset 9:29 parle de combattre jusqu'à la jizya. Le verset 2:256 dit : nulle contrainte en religion. Les savants les expliquent différemment.",
-   "section": "3"
-  },
-  {
-   "question": "Que dit le recueil d'Abou Daoud, numéro 2682, sur le verset « nulle contrainte en religion » ?",
-   "choix": [
-    "Il fut révélé à propos d'enfants des Ansar élevés dans le judaïsme.",
-    "Il fut révélé après la prise de Constantinople.",
-    "Il fut révélé pour justifier la jizya."
+    "En 732",
+    "En 1204",
+    "En 1453"
    ],
    "reponse": 0,
-   "explication": "Ce récit, jugé authentique par des savants, relie le verset à des enfants des Ansar parmi les Banou Nadir.",
-   "section": "3"
+   "explication": "Charles Martel arrête une armée arabe près de Poitiers en 732.",
+   "section": "2"
   },
   {
-   "question": "Quel statut recevaient en général les chrétiens dans les terres conquises ?",
+   "question": "Dans les pays conquis, les gens sont-ils devenus musulmans du jour au lendemain ?",
    "choix": [
-    "Ils étaient tous forcés de devenir musulmans.",
-    "Ils avaient les mêmes droits que les musulmans.",
-    "Ils recevaient le statut de dhimmi, avec un impôt spécial."
-   ],
-   "reponse": 2,
-   "explication": "Le dhimmi est un protégé. Il paie la jizya et vit comme un citoyen de second rang. Il y a eu aussi des cas de conversion forcée.",
-   "section": "3"
-  },
-  {
-   "question": "Qui était Hunayn ibn Ishaq ?",
-   "choix": [
-    "Un général mongol.",
-    "Un médecin chrétien traducteur de livres grecs.",
-    "Un sultan ottoman."
+    "Oui, tout de suite",
+    "Non, progressivement, sur plusieurs siècles",
+    "Non, ils n'ont jamais changé"
    ],
    "reponse": 1,
-   "explication": "Hunayn ibn Ishaq, de 809 à 873, a traduit des livres grecs en arabe à l'époque des Abbassides.",
-   "section": "4"
+   "explication": "Les historiens pensent que les peuples sont devenus musulmans petit à petit.",
+   "section": "3"
+  },
+  {
+   "question": "Comment s'appelle la taxe que devaient payer les non-musulmans protégés ?",
+   "choix": [
+    "La zakat",
+    "La jizya",
+    "La hadj"
+   ],
+   "reponse": 1,
+   "explication": "La jizya est citée dans le Coran, sourate 9, verset 29.",
+   "section": "3"
   },
   {
    "question": "Comment l'islam est-il arrivé en Indonésie ?",
    "choix": [
-    "Par une armée venue d'Arabie.",
-    "Par la guerre contre l'Inde.",
-    "Surtout par les commerçants, les mariages et les prédicateurs soufis."
-   ],
-   "reponse": 2,
-   "explication": "L'Indonésie, qui compte le plus de musulmans, n'a pas été conquise par une armée d'Arabie. Les commerçants et les soufis ont joué un grand rôle.",
-   "section": "5"
-  },
-  {
-   "question": "Qui est Modibo Adama, dans l'histoire du Nord-Cameroun ?",
-   "choix": [
-    "Un disciple d'Ousmane dan Fodio qui a fondé l'émirat de l'Adamaoua.",
-    "Le premier président du Cameroun.",
-    "Un roi chrétien du Wandala."
-   ],
-   "reponse": 0,
-   "explication": "Il a reçu de dan Fodio un drapeau et fondé l'émirat de l'Adamaoua, avec Yola comme capitale à partir de 1841. Ses lieutenants ont établi des lamidats.",
-   "section": "5"
-  },
-  {
-   "question": "D'après les études de Pew citées dans la leçon, d'où vient surtout la croissance actuelle de l'islam ?",
-   "choix": [
-    "Des naissances.",
-    "Des conversions en masse.",
-    "Des guerres."
-   ],
-   "reponse": 0,
-   "explication": "Les populations musulmanes sont plus jeunes et ont plus d'enfants. Les conversions pèsent peu au niveau mondial.",
-   "section": "6"
-  },
-  {
-   "question": "Quelle phrase d'un chrétien honnête convient pour parler de l'histoire de l'islam ?",
-   "choix": [
-    "« L'islam s'est répandu uniquement par la paix. »",
-    "« L'histoire est plus riche que cela. »",
-    "« L'islam s'est répandu uniquement par l'épée. »"
+    "Par une armée arabe",
+    "Par des marchands musulmans",
+    "Par un voyage de Mahomet"
    ],
    "reponse": 1,
-   "explication": "Les deux phrases simples sont fausses. L'histoire mêle guerre, commerce, mariage, prédication et pouvoir.",
-   "section": "7"
+   "explication": "Ce sont surtout des marchands qui ont porté l'islam sur les côtes de l'Asie du Sud-Est.",
+   "section": "4"
+  },
+  {
+   "question": "Quel roi du Mali est parti en pèlerinage à La Mecque en 1324 avec une immense caravane d'or ?",
+   "choix": [
+    "Mansa Moussa",
+    "Ousmane dan Fodio",
+    "Abu Bakr"
+   ],
+   "reponse": 0,
+   "explication": "Mansa Moussa a fait de Tombouctou un centre d'études de l'islam.",
+   "section": "4"
+  },
+  {
+   "question": "Quel moyen a le plus fait grandir l'islam au vingtième siècle ?",
+   "choix": [
+    "Les conquêtes",
+    "Les naissances dans les familles musulmanes",
+    "Les chemins de fer"
+   ],
+   "reponse": 1,
+   "explication": "Aujourd'hui, la croissance vient surtout des naissances et d'une population jeune.",
+   "section": "6"
   }
  ],
  "devoir": [
-  "Demande à un voisin musulman depuis combien de générations sa famille est musulmane, et comment elle l'est devenue. Écoute sans l'interrompre. Note trois choses que tu as apprises.",
-  "Relis les deux versets Coran, sourate 9, verset 29, et Coran, sourate 2, verset 256. Écris une question calme que tu pourrais poser à un ami musulman pour comprendre comment il les lit ensemble.",
-  "Lis Matthieu 26:52 et Jean 18:36. Écris deux phrases sur ce que Jésus a refusé, et sur ce que cela change pour ta manière de partager l'Évangile.",
-  "Cherche dans ton église ou ta ville l'histoire du peuple de ton village et de la manière dont l'islam ou le christianisme y est arrivé. Écoute un ancien. Note ce qu'il raconte.",
-  "Prie chaque jour cette semaine pour la paix entre chrétiens et musulmans dans ta région, et pour un voisin musulman, par son nom."
+  "Trace sur une feuille une frise avec les dates 632, 636, 711, 732, 1324 et 1453, et écris à côté ce qui s'est passé.",
+  "Lis Matthieu 28:19-20 et 2 Corinthiens 10:4, et note les armes que Dieu te donne.",
+  "Demande à un voisin musulman comment sa famille est devenue musulmane, et écoute sans l'interrompre.",
+  "Prie pour un peuple musulman que tu ne connais pas encore."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya à partir des textes musulmans (Coran, hadiths, biographie de Mahomet), citations vérifiées, à relire par un pasteur.",
