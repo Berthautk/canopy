@@ -7,7 +7,7 @@
  "resume": "Du désert d'Arabie aux cinq continents : l'histoire racontée dans l'ordre, des guerres qui ont suivi la mort de Mahomet aux marchands, aux confréries et aux empires.",
  "image": "/assets/islam/caravane-desert.webp",
  "verset_de_base": "Matthieu 28:19",
- "lecture_minutes": 17,
+ "lecture_minutes": 19,
  "objectifs": [
   "Raconter dans l'ordre comment l'islam est sorti d'Arabie.",
   "Comprendre ce que furent les conquêtes, et ce qu'elles ne furent pas.",
@@ -102,46 +102,52 @@
   },
   {
    "numero": "3",
-   "titre": "Quand les gens ont-ils changé de religion ?",
+   "titre": "Est-ce que l'islam s'est répandu par l'épée ?",
    "references": [
-    "2 Corinthiens 10:4"
+    "Coran 9:5"
    ],
    "blocs": [
     {
-     "sous_titre": "Une question honnête."
+     "sous_titre": "La réponse est oui."
     },
     {
-     "texte": "Beaucoup pensent que l'islam s'est répandu uniquement par l'épée. D'autres disent que tout s'est fait par la persuasion. Que disent les faits ?"
+     "texte": "Il faut le dire clairement : c'est d'abord par l'épée que l'islam est sorti d'Arabie. Ce ne sont pas des historiens hostiles qui l'affirment. Ce sont les récits musulmans eux-mêmes, et le Coran les soutient."
     },
     {
-     "sous_titre": "Les conquêtes étaient des guerres."
+     "sous_titre": "Ce que dit le Coran."
     },
     {
-     "texte": "Les armées arabes ont fait la guerre. Les villes qui refusaient de se rendre étaient prises de force. Il y a eu des morts, des pillages, des captifs. C'est le sens même du mot « conquête ». Le Coran lui-même demande de combattre des gens de ces régions (Coran, sourate 9, verset 29)."
+     "texte": "Le Coran contient des ordres de combat. Par exemple : « Après que les mois sacrés expirent, tuez les polythéistes où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade » (Coran, sourate 9, verset 5). Ce verset parle des idolâtres d'Arabie. Autrement dit : ils ont le choix entre l'islam et la guerre."
     },
     {
-     "sous_titre": "Mais les conversions n'ont pas été immédiates."
+     "texte": "Un autre verset vise les chrétiens et les juifs : « Combattez ceux qui ne croient ni en Allah ni au Jour dernier [...] parmi ceux qui ont reçu le Livre, jusqu'à ce qu'ils versent la capitation par leurs propres mains, en état d'humiliation » (Coran, sourate 9, verset 29). Autrement dit : les chrétiens peuvent garder leur foi, mais ils doivent payer et se tenir en bas."
     },
     {
-     "texte": "Pourtant, les villes conquises ne sont pas devenues musulmanes du jour au lendemain. En Égypte, en Syrie, en Irak et en Perse, la majorité de la population est restée chrétienne ou zoroastrienne pendant plusieurs siècles. Les historiens pensent que les peuples sont devenus musulmans progressivement, sur dix, vingt, parfois trente générations."
+     "texte": "Un troisième verset donne le but : « Combattez-les jusqu'à ce qu'il ne subsiste plus d'association, et que la religion soit entièrement à Allah » (Coran, sourate 8, verset 39). Un quatrième ordonne d'avancer de proche en proche : « Combattez ceux des mécréants qui sont près de vous ; et qu'ils trouvent de la dureté en vous » (Coran, sourate 9, verset 123). Autrement dit : la guerre n'est pas un accident. Elle est écrite dans le livre."
     },
     {
-     "sous_titre": "Pourquoi ont-ils fini par changer ?"
+     "sous_titre": "Mahomet a montré le chemin."
     },
     {
-     "texte": "Plusieurs raisons ont joué. D'abord, les non-musulmans devaient payer une taxe spéciale, la jizya, dont le Coran parle en ces termes : « jusqu'à ce qu'ils versent la capitation par leurs propres mains, en état d'humiliation » (Coran, sourate 9, verset 29). Se convertir permettait d'y échapper. Ensuite, devenir musulman ouvrait les portes du pouvoir et des bonnes places. Enfin, quand un homme épousait une femme chrétienne, ses enfants étaient musulmans. Petit à petit, les familles ont changé."
+     "texte": "Mahomet lui-même a fait la guerre. À Badr, en 624, puis à Khaybar, une oasis habitée par des juifs, en 628, il a combattu et pris des biens. Les califes qui l'ont suivi ont donc pensé qu'ils faisaient ce que leur prophète avait fait."
     },
     {
-     "sous_titre": "Ceux qui sont restés."
+     "sous_titre": "Des chrétiens divisés."
     },
     {
-     "texte": "Les chrétiens et les juifs qui ne se convertissaient pas gardaient le droit de pratiquer leur religion. Mais ils avaient un statut inférieur. On les appelait les dhimmis, ce qui veut dire « les protégés ». Ils payaient la taxe, ne pouvaient pas construire de nouvelles églises sans autorisation, et ne pouvaient pas témoigner de leur foi à des musulmans. Nous parlerons de ce statut dans la cinquième partie."
+     "texte": "Quand les armées arrivent, les chrétiens d'Orient sont affaiblis. Depuis des siècles, ils se disputent sur la personne de Jésus : a-t-il une seule nature, ou deux ? Ces querelles ont divisé les Églises de Syrie, d'Égypte et de Byzance. Des fidèles se sont sentis persécutés par leur propre empire. Pendant qu'on discutait, les armées sont entrées."
     },
     {
-     "sous_titre": "La réponse."
+     "sous_titre": "Mais le peuple n'a pas changé tout de suite."
     },
     {
-     "texte": "On ne peut donc pas dire que l'islam s'est répandu seulement par l'épée. L'épée a ouvert la porte. La taxe, les avantages et le temps ont fait le reste. Quand tu parles avec un musulman, évite de lui dire que ses ancêtres ont été convertis de force. Les historiens sont plus nuancés. Dis plutôt : « Je veux comprendre comment tout cela s'est passé. »"
+     "texte": "Après la victoire, les villes n'ont pas été converties en un jour. En Égypte, en Syrie, en Irak et en Perse, la majorité est restée chrétienne ou zoroastrienne pendant plusieurs siècles. Les gens sont devenus musulmans petit à petit, sur dix, vingt, parfois trente générations. L'épée a ouvert la porte. Ce sont ensuite la taxe, les avantages et le temps qui ont fait changer les familles."
+    },
+    {
+     "sous_titre": "Le statut de ceux qui restent."
+    },
+    {
+     "texte": "Les chrétiens et les juifs qui ne se convertissaient pas gardaient le droit de pratiquer leur religion, mais comme des gens de second rang. On les appelait les dhimmis, ce qui veut dire « les protégés ». Ils payaient la taxe, la jizya, ne pouvaient pas bâtir de nouvelles églises sans permission, et ne pouvaient pas parler de leur foi à des musulmans. Se convertir permettait d'échapper à tout cela. Nous reparlerons de ce statut dans la cinquième partie."
     }
    ]
   },
@@ -225,16 +231,28 @@
      "texte": "Du quinzième au dix-septième siècle, trois grands empires musulmans dominent le monde : l'empire ottoman, qui prend Constantinople en 1453 et règne de la Turquie au Maghreb, l'empire safavide en Perse, et l'empire moghol en Inde. C'est pour les musulmans un âge d'or. Ensuite, l'Europe devient plus forte, et ces empires déclinent."
     },
     {
-     "sous_titre": "Aujourd'hui."
+     "sous_titre": "Aujourd'hui, la guerre ne marche plus."
     },
     {
-     "texte": "Aujourd'hui, l'islam ne grandit plus par la conquête. Il grandit surtout parce que les familles musulmanes ont beaucoup d'enfants, et parce que leurs pays ont une population très jeune. D'après les études sur la population, l'islam est la religion qui augmente le plus vite dans le monde. Il y a aussi des conversions, mais elles sont une petite partie de la croissance."
+     "texte": "Aujourd'hui, les armées ne conquièrent plus de pays. L'islam grandit autrement, et d'abord par les avantages. Dans beaucoup de régions, pour avoir un poste, un marché ou une aide, il vaut mieux être musulman. Des témoignages racontent que certains responsables offrent une boutique, un petit capital ou un travail à celui qui se convertit. On rapporte aussi que des chefs d'État musulmans en Afrique ont donné des postes à ceux qui devenaient musulmans. Je n'ai pas de preuve écrite pour citer un nom, mais ces récits reviennent souvent, et il est bon de les connaître."
+    },
+    {
+     "sous_titre": "Le poids du regard."
+    },
+    {
+     "texte": "Il y a aussi la pression de tous les jours. Dans certaines régions, celui qui n'est pas musulman reçoit un nom qui veut dire « l'étranger ». On le désigne ainsi devant tout le monde. Il comprend vite qu'il n'est pas chez lui. Beaucoup finissent par changer de religion pour échapper à cette gêne. Cette habitude vient de loin : c'est le statut du protégé, vu plus haut, qui rappelle que le non-musulman est « en bas »."
+    },
+    {
+     "sous_titre": "La naissance."
+    },
+    {
+     "texte": "Enfin, il y a la naissance. Les familles musulmanes ont beaucoup d'enfants, et un enfant né dans une famille musulmane est musulman. Il le reste en général toute sa vie, car quitter l'islam est très dur. Ces deux moyens, les avantages et la naissance, sont aujourd'hui les plus forts."
     },
     {
      "sous_titre": "Comment résumer ?"
     },
     {
-     "texte": "Pour résumer cette histoire, on peut dire que l'islam s'est répandu de trois manières. Par les armées, qui ont ouvert les pays. Par les marchands, qui ont porté la foi sur les routes. Et par les maîtres soufis, qui ont gagné les villages. La naissance a fait le reste : un enfant né dans une famille musulmane est musulman, et il le reste. Beaucoup de musulmans ne l'ont donc pas choisi. Ils sont nés dedans."
+     "texte": "Pour résumer, l'islam s'est répandu par l'épée, d'abord. Puis par les marchands, par les maîtres soufis, et par les avantages offerts à ceux qui se convertissent. Aujourd'hui, ce sont surtout les avantages et la naissance qui le font grandir. Beaucoup de musulmans ne l'ont donc pas choisi : ils sont nés dedans."
     }
    ]
   },
@@ -249,13 +267,13 @@
      "sous_titre": "Ne pas avoir peur d'une invasion."
     },
     {
-     "texte": "Certains chrétiens pensent que l'islam avance comme une armée qui veut les écraser. L'histoire montre que les choses sont plus complexes. Il y a eu des conquêtes, mais l'islam s'est répandu aussi par le commerce, par les familles, et par les naissances. La plupart des musulmans que tu rencontres n'ont jamais pris une arme."
+     "texte": "Certains chrétiens pensent que l'islam avance encore comme une armée. Les conquêtes sont réelles, mais elles appartiennent au passé. Aujourd'hui, la plupart des musulmans que tu rencontres n'ont jamais pris une arme. Ce sont des gens qui ont reçu leur religion de leurs parents."
     },
     {
      "sous_titre": "Se souvenir des armes de l'Évangile."
     },
     {
-     "texte": "Jésus n'a pas envoyé ses disciples avec des épées. Il leur a dit d'aller faire des disciples. Et Paul écrit : « Car les armes avec lesquelles nous combattons ne sont pas charnelles, mais elles sont puissantes devant Dieu, pour renverser des forteresses. » Ton arme est la vérité dite avec amour."
+     "texte": "Jésus n'a pas envoyé ses disciples avec des épées. Il leur a dit d'aller faire des disciples. Notre mission n'est pas de faire connaître « Dieu », car tout le monde pense déjà le connaître. Elle est de faire connaître Jésus, pour que les gens le reçoivent dans leur vie. Et Paul écrit : « Car les armes avec lesquelles nous combattons ne sont pas charnelles, mais elles sont puissantes devant Dieu, pour renverser des forteresses. » Ton arme est la vérité dite avec amour."
     },
     {
      "verset": "Matthieu 28:19-20"
@@ -332,7 +350,7 @@
    "section": "2"
   },
   {
-   "question": "Dans les pays conquis, les gens sont-ils devenus musulmans du jour au lendemain ?",
+   "question": "Après les conquêtes, les gens sont-ils devenus musulmans du jour au lendemain ?",
    "choix": [
     "Oui, tout de suite",
     "Non, progressivement, sur plusieurs siècles",
@@ -376,14 +394,14 @@
    "section": "4"
   },
   {
-   "question": "Quel moyen a le plus fait grandir l'islam au vingtième siècle ?",
+   "question": "Qu'est-ce qui fait grandir l'islam aujourd'hui ?",
    "choix": [
-    "Les conquêtes",
-    "Les naissances dans les familles musulmanes",
+    "Les armées",
+    "Les avantages offerts et les naissances",
     "Les chemins de fer"
    ],
    "reponse": 1,
-   "explication": "Aujourd'hui, la croissance vient surtout des naissances et d'une population jeune.",
+   "explication": "Aujourd'hui, la guerre ne marche plus. Les avantages et la naissance sont les moyens les plus forts.",
    "section": "6"
   }
  ],
