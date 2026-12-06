@@ -5,85 +5,95 @@ import { EVANGELISATION, DIALOGUES, OUTILS, APPROCHES, CONVERSATIONS } from '../
 import { partager } from '../../outils/partage.js';
 import { BarreEcoute } from '../../composants/Ecouter.jsx';
 
-const SECTIONS = [
-  ['presenter', 'Présenter', 'croix', "Des outils pour annoncer l'Évangile, étape par étape, jusqu'à la prière pour recevoir Jésus."],
-  ['approches', 'Approches', 'cible', 'Comment parler de Jésus selon la personne : musulman, athée, religieux, traditionnel, bouddhiste, dans la rue…'],
-  ['temoignages', 'Témoignages', 'radio', 'Des témoignages à écouter, et le tien à écrire en trois minutes.'],
-  ['dialogues', 'Dialogues', 'groupe', 'Exemples de conversations réelles et bienveillantes.'],
-  ['motivation', 'Motivation', 'coeur', 'Pourquoi et dans quel esprit partager sa foi.'],
-  ['formation', 'Formation', 'ampoule', 'Des outils simples pour témoigner.'],
-  ['objection', 'Objections', 'info', 'Répondre avec douceur et respect aux questions difficiles.'],
-];
-const EST_TEMOIGNAGE = (x) => x.public === 'Témoignage';
+// Rubriques d'Évangéliser. L'accueil n'affiche que les blocs ; un clic ouvre la rubrique avec tout son contenu.
 const liensArticle = (x) => '#/evangeliser/article/' + x.id;
+const EST_TEMOIGNAGE = (x) => x.public === 'Témoignage';
+const RUBRIQUES = [
+  { id: 'presenter', titre: "Annoncer l'Évangile pas à pas", icone: 'croix', image: '/assets/coeur-de-l-homme/3-la-croix.webp',
+    desc: "Des outils à montrer ou à lire avec la personne, du début jusqu'à la prière pour recevoir Jésus : « Le cœur de l'homme », « La route des Romains », « Le pont »…",
+    liste: () => [...CONVERSATIONS, ...OUTILS], lien: (x) => '#/evangeliser/' + (x.noeuds ? 'conversation' : 'outil') + '/' + x.id },
+  { id: 'approches', titre: "Parler à quelqu'un selon sa religion", icone: 'cible', image: '/assets/personnages/homme-lunettes-reflexion.webp',
+    desc: 'Comment parler de Jésus à un musulman, un athée, un bouddhiste, un religieux, un croyant traditionnel, ou à un inconnu dans la rue.',
+    liste: () => APPROCHES.filter((x) => !EST_TEMOIGNAGE(x)), lien: (x) => '#/evangeliser/approche/' + x.id },
+  { id: 'temoignages', titre: 'Témoignages à écouter, et le mien', icone: 'radio', image: '/assets/evangelisation/temoignage-au-micro.webp',
+    desc: "Deux témoignages forts à écouter, chacun avec son appel à donner sa vie à Jésus. Et un outil pour écrire ton propre témoignage en trois minutes.",
+    liste: () => APPROCHES.filter(EST_TEMOIGNAGE), lien: (x) => '#/evangeliser/approche/' + x.id,
+    plus: [{ titre: 'Mon témoignage en 3 minutes', resume: "Écris ton histoire avec Jésus en trois parties (avant, la rencontre, depuis), écoute-la et partage-la.", image: '/assets/temoignage/temoignage-au-micro.webp', href: '#/evangeliser/temoignage' }] },
+  { id: 'dialogues', titre: 'Exemples de conversations', icone: 'groupe', image: '/assets/evangelisation/dialogue-avec-un-ancien.webp',
+    desc: 'Des conversations réelles et bienveillantes, à écouter pour apprendre quoi dire à un ami qui souffre ou qui cherche un sens à sa vie.',
+    liste: () => DIALOGUES, lien: (x) => '#/evangeliser/dialogue/' + x.id },
+  { id: 'motivation', titre: 'Pourquoi partager sa foi', icone: 'coeur', image: '/assets/evangelisation/etreinte.webp',
+    desc: "Pourquoi et dans quel esprit parler de Jésus : par amour, pas pour gagner une discussion.",
+    liste: () => EVANGELISATION.filter((x) => x.type === 'motivation'), lien: liensArticle },
+  { id: 'formation', titre: 'Apprendre à témoigner', icone: 'ampoule', image: '/assets/evangelisation/enseignement-au-tableau.webp',
+    desc: 'Des outils simples pour raconter son témoignage et expliquer le salut en quelques phrases.',
+    liste: () => EVANGELISATION.filter((x) => x.type === 'formation'), lien: liensArticle },
+  { id: 'objection', titre: 'Répondre aux questions difficiles', icone: 'info', image: '/assets/evangelisation/partage-bible-dans-la-rue.webp',
+    desc: '« Toutes les religions se valent », « Pourquoi Dieu permet-il la souffrance ? », « Jésus est-il Dieu ? » : des réponses douces et respectueuses.',
+    liste: () => EVANGELISATION.filter((x) => x.type === 'objection'), lien: liensArticle },
+  { id: 'suite', titre: 'Après la décision : accompagner', icone: 'grandir', image: '/assets/evangelisation/joie-de-la-conversion.webp',
+    desc: "Quelqu'un veut connaître Jésus ou vient de lui donner sa vie : les 10 leçons « Découvrir Jésus », le chemin du salut, et le parcours « Nouveau converti ».",
+    liste: () => [], plus: [
+      { titre: 'Découvrir Jésus (10 leçons)', resume: 'À partager à un ami qui veut connaître Jésus.', image: '/assets/jesus/jesus-main-tendue.webp', href: '#/grandir/decouvrir-jesus' },
+      { titre: 'Le chemin du salut', resume: '8 versets à montrer, un par un.', image: '/assets/evangelisation/don-de-livre.webp', href: '#/bible/chemin' },
+      { titre: 'Parcours « Nouveau converti » (30 jours)', resume: 'Pour grandir pas à pas après avoir donné sa vie à Jésus.', image: '/assets/evangelisation/joie-de-la-conversion.webp', href: '#/grandir/nouveau-converti' }] },
+];
+const nbElements = (r) => r.liste().length + (r.plus?.length || 0);
 
-// Écran 8 : Évangéliser. Tout est visible d'un coup : chaque rubrique avec sa liste, rien n'est caché derrière un onglet.
+// Écran 8 : Évangéliser. Seulement des blocs clairement nommés : un clic ouvre la rubrique.
 export function Evangeliser() {
-  const rubriques = {
-    presenter: { liste: [...CONVERSATIONS, ...OUTILS], lien: (x) => '#/evangeliser/' + (x.noeuds ? 'conversation' : 'outil') + '/' + x.id },
-    approches: { liste: APPROCHES.filter((x) => !EST_TEMOIGNAGE(x)), lien: (x) => '#/evangeliser/approche/' + x.id },
-    temoignages: { liste: APPROCHES.filter(EST_TEMOIGNAGE), lien: (x) => '#/evangeliser/approche/' + x.id },
-    dialogues: { liste: DIALOGUES, lien: (x) => '#/evangeliser/dialogue/' + x.id },
-    motivation: { liste: EVANGELISATION.filter((x) => x.type === 'motivation'), lien: liensArticle },
-    formation: { liste: EVANGELISATION.filter((x) => x.type === 'formation'), lien: liensArticle },
-    objection: { liste: EVANGELISATION.filter((x) => x.type === 'objection'), lien: liensArticle },
-  };
-  const aller = (id) => document.getElementById('evang-' + id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   return (
     <div class="page">
       <Banniere image="/assets/photos/banniere-evangeliser.webp" titre="Partager l'espérance" sous="Évangéliser, c'est aimer et partager la bonne nouvelle autour de soi." />
-      <h2 class="titre-section" style="margin-top:4px">Commence ici</h2>
-      <a class="carte theme" href="#/evangeliser/outil/outil-coeur-de-l-homme">
-        <img src={OUTILS.find((o) => o.id === 'outil-coeur-de-l-homme')?.image || '/assets/photos/partager-conversation-boutique.webp'} alt="" loading="lazy" />
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Présenter l'Évangile : « Le cœur de l'homme »</span>
-          <span class="ligne__desc">8 images, une à la fois. L'outil le plus utilisé.</span></span><Icone nom="chevron" taille={20} />
-      </a>
-      <h2 class="titre-section">Toutes les rubriques</h2>
-      <nav class="grille-evang" aria-label="Rubriques">
-        {SECTIONS.map(([id, libelle, icone]) => (
-          <button class="carte tuile-evang" onClick={() => aller(id)}><Icone nom={icone} taille={26} /><span>{libelle}</span></button>
+      <p class="ligne__desc" style="margin:10px 4px 4px">Touche un bloc pour voir tout ce qu'il contient. Pour commencer, choisis le premier : « Annoncer l'Évangile pas à pas ».</p>
+      <div class="liste" style="margin-top:8px">
+        {RUBRIQUES.map((r) => (
+          <a class="carte niveau-carte" href={'#/evangeliser/rubrique/' + r.id}>
+            <img src={r.image} alt="" loading="lazy" />
+            <span class="ligne__corps">
+              <span class="ligne__titre" style="display:block">{r.titre}</span>
+              <span class="ligne__desc" style="display:block">{r.desc}</span>
+              <span class="ligne__desc" style="display:block"><b>{nbElements(r)} élément{nbElements(r) > 1 ? 's' : ''}</b></span>
+            </span>
+            <Icone nom="chevron" taille={20} />
+          </a>
         ))}
-      </nav>
-      {SECTIONS.map(([id, libelle, icone, desc]) => {
-        const r = rubriques[id];
-        return (
-          <section id={'evang-' + id} style="scroll-margin-top:70px">
-            <h2 class="titre-section" style="display:flex;align-items:center;gap:8px;margin-top:22px"><Icone nom={icone} taille={22} /> {libelle}</h2>
-            <p class="ligne__desc" style="margin:0 4px 8px">{desc}</p>
-            <div class="liste">
-              {r.liste.map((x) => (
-                <a class="carte theme" href={r.lien(x)}>
-                  <img src={x.image} alt="" loading="lazy" />
-                  <span class="ligne__corps">
-                    <span class="ligne__titre" style="display:block">{x.titre} {x.exemple && <span class="etiquette-exemple">EXEMPLE</span>}</span>
-                    <span class="ligne__desc">{x.resume || x.question || x.situation || (x.texte && x.texte[0])}</span>
-                  </span>
-                  <Icone nom="chevron" taille={20} />
-                </a>
-              ))}
-              {id === 'temoignages' && <a class="carte theme" href="#/evangeliser/temoignage">
-                <img src="/assets/temoignage/temoignage-au-micro.webp" alt="" loading="lazy" />
-                <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mon témoignage en 3 minutes</span>
-                  <span class="ligne__desc">Écris ton histoire avec Jésus en trois parties (avant, la rencontre, depuis), écoute-la et partage-la.</span></span>
-                <Icone nom="chevron" taille={20} />
-              </a>}
-            </div>
-          </section>
-        );
-      })}
-      <h2 class="titre-section" style="margin-top:22px">Pour aller plus loin</h2>
-      <a class="carte ligne" href="#/grandir/decouvrir-jesus">
-        <span class="ligne__icone"><Icone nom="coeur" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Découvrir Jésus (10 leçons)</span>
-          <span class="ligne__desc">À partager à un ami qui veut connaître Jésus.</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>
-      <a class="carte ligne" href="#/bible/chemin" style="margin-top:8px">
-        <span class="ligne__icone"><Icone nom="croix" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Le chemin du salut</span>
-          <span class="ligne__desc">8 versets à montrer, un par un.</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>
+      </div>
+    </div>
+  );
+}
+
+// Une rubrique ouverte : tous ses éléments.
+export function Rubrique({ id }) {
+  const r = RUBRIQUES.find((x) => x.id === id);
+  if (!r) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Rubrique introuvable.</p><a class="bouton bouton--contour" href="#/evangeliser">Toutes les rubriques</a></div>;
+  return (
+    <div class="page niveau-page">
+      <header class="niveau-page__tete">
+        <h1>{r.titre}</h1>
+        <p>{r.desc}</p>
+        <p class="ligne__desc"><b>{nbElements(r)} élément{nbElements(r) > 1 ? 's' : ''}</b></p>
+      </header>
+      <div class="liste">
+        {r.liste().map((x) => (
+          <a class="carte theme" href={r.lien(x)}>
+            <img src={x.image} alt="" loading="lazy" />
+            <span class="ligne__corps">
+              <span class="ligne__titre" style="display:block">{x.titre} {x.exemple && <span class="etiquette-exemple">EXEMPLE</span>}</span>
+              <span class="ligne__desc">{x.resume || x.question || x.situation || (x.texte && x.texte[0])}</span>
+            </span>
+            <Icone nom="chevron" taille={20} />
+          </a>
+        ))}
+        {(r.plus || []).map((x) => (
+          <a class="carte theme" href={x.href}>
+            <img src={x.image} alt="" loading="lazy" />
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}</span><span class="ligne__desc">{x.resume}</span></span>
+            <Icone nom="chevron" taille={20} />
+          </a>
+        ))}
+      </div>
+      <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href="#/evangeliser">Toutes les rubriques d'Évangéliser</a>
     </div>
   );
 }
@@ -96,7 +106,7 @@ export function Article({ id }) {
     <div class="page">
       <div class="theme-hero">
         <img src={a.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{SECTIONS.find((s) => s[0] === a.type)?.[1]}</span><h2>{a.titre}</h2></div>
+        <div class="theme-hero__texte"><span class="pastille pastille--or">{RUBRIQUES.find((s) => s.id === a.type)?.titre}</span><h2>{a.titre}</h2></div>
       </div>
       {a.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
       <BarreEcoute id={a.id} titre="Écouter" blocs={[{ texte: a.titre + (a.question ? '. La question : ' + a.question : '') }, ...a.texte.map((t) => ({ texte: t })), ...a.versets.map((r) => ({ reference: r }))]} />

@@ -28,7 +28,7 @@ export function Approche({ id }) {
     <div class="page">
       <div class="theme-hero">
         <img src={a.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">Approche · {a.public}</span><h2>{a.titre}</h2></div>
+        <div class="theme-hero__texte"><span class="pastille pastille--or">{a.public === 'Témoignage' ? 'Témoignage' : 'Approche · ' + a.public}</span><h2>{a.titre}</h2></div>
       </div>
       <p class="guide-phase" style="margin-top:12px"><Icone nom="info" taille={18} /><span>{a.resume}</span></p>
       <button class="carte priere-guidee__lancer" onClick={() => { arreterVoix(); setPres(true); }}>
