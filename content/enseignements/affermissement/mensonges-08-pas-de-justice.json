@@ -7,75 +7,468 @@
  "resume": "Dieu est juste. Il voit l'injustice, et un jour il jugera. Comment attendre sans se venger.",
  "image": "/assets/paysages/cascade.webp",
  "verset_de_base": "Psaume 37:9",
- "lecture_minutes": 6,
+ "lecture_minutes": 28,
  "objectifs": [
-  "Comprendre le thème : Mensonge : il n'y a pas de justice.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre pourquoi le mensonge « il n'y a pas de justice » est à moitié vrai.",
+  "Voir que Dieu voit, qu'il juge, et que Jésus reviendra remettre toute chose en ordre.",
+  "Apprendre à attendre la justice de Dieu sans se venger, en faisant le bien."
  ],
- "introduction": "Corruption, violence, pauvreté, criminalité : le monde est plein d'injustices. Le mensonge dit : « La justice n'existe pas. Les méchants gagnent. Pourquoi faire le bien ? » C'est un mensonge à moitié vrai : il est vrai que les méchants prospèrent parfois. Mais l'histoire ne s'arrête pas là.",
+ "introduction": "Tu connais sûrement cette histoire, sous une forme ou une autre. Un homme honnête travaille dur. Il paie ses impôts, il ne vole personne. À côté de lui, un autre homme triche, soudoie les agents, écrase les petits. Et c'est le tricheur qui construit une grande maison et qui roule en belle voiture. Alors l'homme honnête se dit : « À quoi bon rester droit ? La justice n'existe pas. »\n\nNous avons tous vu des choses comme cela. Un pauvre qui perd son champ parce qu'un riche a payé un papier. Une veuve chassée de la maison de son mari par la famille. Un jeune diplômé qui ne trouve pas de travail parce qu'il ne connaît personne. Un innocent qui reste en prison pendant que le coupable rentre chez lui. Cela fait mal. Cela met en colère.\n\nLe mensonge dit : « Il n'y a pas de justice. Les méchants gagnent toujours. Fais comme eux, ou tu seras perdant. » Ce mensonge est à moitié vrai, et c'est ce qui le rend dangereux. Il est vrai que, sur la terre, les méchants réussissent parfois. La Bible le dit elle-même, sans cacher la douleur. Mais l'histoire ne s'arrête pas ici. Dieu voit tout. Dieu est juste. Et un jour, il remettra toute chose en ordre. Dans cet enseignement, nous allons regarder ce que la Bible dit, pas à pas, et apprendre à attendre la justice de Dieu sans nous venger et sans perdre courage.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Ce que je vois, ce que Dieu voit",
+   "titre": "Une question que la Bible pose elle-même",
    "references": [
-    "Psaume 73:1-17",
-    "Psaume 37:1-2",
-    "Psaume 37:9-10",
-    "Psaume 37:20"
+    "Habacuc 1:2-4",
+    "Ecclésiaste 8:14"
    ],
    "blocs": [
     {
-     "texte": "Lisons Psaume 73:1-17. La prospérité des méchants. Il a compris en entrant dans le sanctuaire de Dieu : il a vu leur fin."
+     "sous_titre": "La Bible ne fait pas semblant"
     },
     {
-     "texte": "Quand on regarde seulement les apparences, on s'égare. Dans la présence de Dieu, on voit plus loin."
+     "texte": "Beaucoup de gens pensent qu'un chrétien ne doit jamais se poser cette question. Ce n'est pas vrai. La Bible est pleine de croyants qui ont crié vers Dieu à cause de l'injustice. Ils n'ont pas caché leur colère. Ils l'ont portée devant Dieu. Cela doit nous rassurer : si tu te demandes pourquoi les méchants réussissent, tu n'es pas un mauvais chrétien. Tu fais ce que les saints ont fait avant toi."
     },
     {
-     "texte": "Lisons Psaume 37:1-2, Psaume 37:9-10 et Psaume 37:20. Les méchants seront retranchés, ils disparaîtront comme l'herbe. Ceux qui espèrent en l'Éternel hériteront la terre."
+     "texte": "Le prophète Habacuc, par exemple, dit à Dieu : jusqu'à quand vais-je crier sans que tu écoutes ? Pourquoi me fais-tu voir l'injustice et regarder la violence ? Il parle franchement à Dieu, comme un fils parle à son père."
     },
     {
-     "texte": "Le temps de Dieu n'est pas le nôtre, mais sa justice vient."
+     "verset": "Habacuc 1:2-4"
+    },
+    {
+     "sous_titre": "Un sage qui a vu la même chose"
+    },
+    {
+     "texte": "L'auteur de l'Ecclésiaste a vu la même chose que nous. Il a regardé la vie sur la terre et il a écrit qu'il y a des justes à qui il arrive ce que méritent les méchants, et des méchants à qui il arrive ce que méritent les justes. Il n'a pas essayé d'expliquer cela avec de belles phrases. Il l'a dit tel quel. Voilà un livre honnête."
+    },
+    {
+     "verset": "Ecclésiaste 8:14"
+    },
+    {
+     "sous_titre": "La part de vérité du mensonge"
+    },
+    {
+     "texte": "Soyons donc clairs. Le mensonge « il n'y a pas de justice » ne sort pas de nulle part. Il est vrai que le monde est tordu à cause du péché. Il est vrai que des juges se vendent, que des chefs volent, que des innocents souffrent. Si quelqu'un te dit que tout va bien, il ne te dit pas la vérité. La Bible ne dit pas que tout va bien. Elle dit que Dieu est juste, ce qui est très différent."
+    },
+    {
+     "texte": "Le mensonge prend une chose vraie, « les méchants réussissent parfois », et il en tire une chose fausse : « donc Dieu ne voit pas et ne jugera pas ». C'est cette deuxième partie qu'il faut refuser. Les prochaines sections vont nous aider à le faire."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Attendre la justice de Dieu",
+   "titre": "Entrer dans le sanctuaire de Dieu",
    "references": [
-    "Romains 12:17-21",
-    "Apocalypse 19:11-16",
-    "Apocalypse 20:11-15",
-    "Psaume 37:3-7"
+    "Psaume 73:2-3",
+    "Psaume 73:16-17",
+    "Psaume 73:18-20",
+    "Psaume 73:21-22",
+    "Psaume 73:25-28"
    ],
    "blocs": [
     {
-     "texte": "Lisons Romains 12:17-21. Ne pas rendre le mal pour le mal, ne pas me venger, laisser agir la colère de Dieu, vaincre le mal par le bien."
+     "sous_titre": "L'homme qui a failli tomber"
     },
     {
-     "texte": "On peut chercher la justice par les voies légitimes sans haine. Dieu juge en dernier."
+     "texte": "Le Psaume 73 est écrit par un homme appelé Asaph. Il dit au début que Dieu est bon pour ceux qui ont le cœur pur. Mais tout de suite il avoue : ses pieds ont presque glissé. Pourquoi ? Parce qu'il était jaloux de ceux qui font le mal et qui sont à l'aise. Il les voyait en bonne santé, sans soucis, bien habillés, et il se disait que cela ne servait à rien de garder son cœur pur."
     },
     {
-     "texte": "Lisons Apocalypse 19:11-16 et Apocalypse 20:11-15. Il vient avec justice juger et combattre. Il est Roi des rois. Tous les morts sont jugés selon leurs œuvres devant le grand trône blanc."
+     "verset": "Psaume 73:2-3"
     },
     {
-     "texte": "Aucune injustice n'échappera à Dieu."
+     "texte": "Imagine un jeune homme dans un village. Il refuse de tricher à l'examen. Son voisin, lui, paie le surveillant et obtient un meilleur résultat. Un an plus tard, le voisin a un bon poste et le jeune honnête n'a rien. Que va-t-il penser ? Exactement ce qu'Asaph pensait. Il va se demander si cela vaut la peine d'être honnête."
     },
     {
-     "texte": "Lisons Psaume 37:3-7. Me confier en l'Éternel, faire le bien, me réjouir en lui, remettre ma voie à lui, me tenir tranquille devant lui."
+     "sous_titre": "Ce qui a tout changé"
     },
     {
-     "texte": "Ne pas s'irriter contre ceux qui réussissent par le mal."
+     "texte": "Asaph dit que ce problème était une peine à ses yeux, jusqu'au moment où il est entré dans le sanctuaire de Dieu. Là, il a compris la fin des méchants. Que veut dire « entrer dans le sanctuaire » ? Cela veut dire se placer devant Dieu, prier, écouter sa Parole, regarder la vie avec les yeux de Dieu et non avec nos seuls yeux."
+    },
+    {
+     "verset": "Psaume 73:16-17"
+    },
+    {
+     "texte": "Quand nous regardons seulement ce qui se voit aujourd'hui, nous nous égarons. Le méchant semble solide, mais il est sur un sol glissant. Asaph le dit : Dieu les place sur des pentes glissantes, et ils tombent d'un coup. Ce qui brillait si fort disparaît comme un rêve au réveil."
+    },
+    {
+     "verset": "Psaume 73:18-20"
+    },
+    {
+     "sous_titre": "Ce qui se passe dans le cœur"
+    },
+    {
+     "texte": "Asaph est honnête jusqu'au bout. Il reconnaît que son cœur s'était aigri et qu'il était devenu comme une bête devant Dieu, sans comprendre. Voilà un danger que nous oublions : en regardant trop l'injustice des autres, nous pouvons laisser pousser l'amertume dans notre propre cœur. Et l'amertume est un poison qui nous abîme plus que celui que nous détestons."
+    },
+    {
+     "verset": "Psaume 73:21-22"
+    },
+    {
+     "sous_titre": "La conclusion d'Asaph"
+    },
+    {
+     "texte": "À la fin, Asaph dit une chose magnifique : « Qui ai-je dans les cieux, si ce n'est toi ? Et sur la terre, je ne prends plaisir qu'en toi. » Il a retrouvé la paix, non parce que sa situation avait changé, mais parce qu'il avait retrouvé Dieu. Il dit que s'approcher de Dieu, voilà son bonheur."
+    },
+    {
+     "verset": "Psaume 73:25-28"
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Ce que nous retenons",
-   "references": [],
+   "titre": "Ce que Dieu dit de la fin des méchants",
+   "references": [
+    "Psaume 37:1-2",
+    "Psaume 37:9-10",
+    "Psaume 37:20",
+    "Luc 16:19-25"
+   ],
    "blocs": [
     {
-     "texte": "Dieu voit, Dieu juge, et Jésus reviendra pour mettre fin à toute injustice. En attendant, nous ne nous vengeons pas : nous faisons le bien et nous remettons notre cause à Dieu."
+     "sous_titre": "Comme l'herbe qu'on coupe"
+    },
+    {
+     "texte": "Le Psaume 37 est écrit par David. Il commence par un conseil simple : ne t'irrite pas à cause de ceux qui font le mal, ne sois pas jaloux de ceux qui commettent l'injustice. Pourquoi ? Parce qu'ils seront bientôt fauchés comme l'herbe et ils se faneront comme la verdure."
+    },
+    {
+     "verset": "Psaume 37:1-2"
+    },
+    {
+     "texte": "Pense à l'herbe au bord de la route. Après les pluies, elle est verte, haute, belle. Quelques semaines de soleil, et elle est sèche. Personne ne la pleure. C'est l'image que Dieu donne de la réussite du méchant : elle peut paraître grande, mais elle n'a pas de racines."
+    },
+    {
+     "sous_titre": "Un peu de temps"
+    },
+    {
+     "texte": "Le psaume dit encore : encore un peu de temps, et le méchant ne sera plus. Tu regarderas sa place, et il ne sera plus là. Et ceux qui espèrent en l'Éternel posséderont le pays. Dieu ne promet pas que cela arrivera demain matin. Il promet que cela arrivera."
+    },
+    {
+     "verset": "Psaume 37:9-10"
+    },
+    {
+     "verset": "Psaume 37:20"
+    },
+    {
+     "sous_titre": "Le riche et le pauvre Lazare"
+    },
+    {
+     "texte": "Jésus a raconté une histoire qui montre cela très bien. Un homme riche s'habillait de beaux habits et faisait la fête tous les jours. À sa porte était couché un pauvre malade nommé Lazare, qui voulait seulement les miettes de la table. Les deux sont morts. Le pauvre a été porté auprès d'Abraham, et le riche s'est retrouvé dans la souffrance. Les rôles ont été renversés."
+    },
+    {
+     "texte": "Jésus raconte cette histoire pour nous rappeler une chose : la vie ne s'arrête pas à la tombe. Ce qui paraît injuste aujourd'hui sera rendu juste devant Dieu. Le riche n'était pas condamné parce qu'il était riche, mais parce qu'il avait fermé son cœur au pauvre qui était devant sa porte."
+    },
+    {
+     "verset": "Luc 16:19-25"
+    },
+    {
+     "sous_titre": "Une erreur à éviter"
+    },
+    {
+     "texte": "Attention : cela ne veut pas dire que tous les pauvres sont bons et que tous les riches sont mauvais. Il y a des riches qui craignent Dieu et des pauvres qui volent. Dieu juge le cœur et les actes de chacun, pas le compte en banque. Le Psaume 37 parle de ceux qui font le mal, quel que soit leur niveau de vie."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Dieu voit, Dieu connaît, Dieu se souvient",
+   "references": [
+    "Proverbes 15:3",
+    "Hébreux 4:13",
+    "Exode 3:7-8",
+    "Psaume 10:14",
+    "1 Rois 21:17-19",
+    "Genèse 18:25"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Dieu n'est pas aveugle"
+    },
+    {
+     "texte": "Le mensonge suppose que Dieu ne voit pas. Mais la Bible dit le contraire. Les yeux de l'Éternel sont en tout lieu, et ils observent les méchants et les bons. Rien n'est caché devant lui : ni le papier acheté en secret, ni l'argent pris dans une enveloppe, ni la parole dite dans l'ombre."
+    },
+    {
+     "verset": "Proverbes 15:3"
+    },
+    {
+     "verset": "Hébreux 4:13"
+    },
+    {
+     "sous_titre": "Il entend le cri des opprimés"
+    },
+    {
+     "texte": "Quand le peuple d'Israël était esclave en Égypte, Dieu a dit à Moïse : j'ai vu la souffrance de mon peuple, j'ai entendu ses cris, je connais ses douleurs, et je suis descendu pour le délivrer. Notre Dieu n'est pas loin des victimes. Il connaît chaque larme. Le psalmiste dit aussi que Dieu voit la peine et le chagrin, pour prendre les choses en main. Le malheureux s'abandonne à lui, et c'est lui qui est le secours de l'orphelin."
+    },
+    {
+     "verset": "Exode 3:7-8"
+    },
+    {
+     "verset": "Psaume 10:14"
+    },
+    {
+     "sous_titre": "L'histoire de Naboth"
+    },
+    {
+     "texte": "Dans le premier livre des Rois, nous trouvons l'histoire d'un homme simple, Naboth. Il avait une vigne, héritée de ses pères. Le roi Achab la voulait. Naboth a refusé de la vendre. Alors la reine Jézabel a organisé un faux procès : des menteurs ont accusé Naboth, et il a été tué. Le roi a pris la vigne. On pourrait dire : le puissant a gagné. Mais Dieu a vu. Il a envoyé le prophète Élie dire à Achab : tu as tué, et en plus tu prends possession ! Et la justice de Dieu est tombée sur la maison d'Achab."
+    },
+    {
+     "verset": "1 Rois 21:17-19"
+    },
+    {
+     "texte": "Cette histoire nous apprend deux choses. D'abord, l'injustice des puissants n'échappe pas à Dieu. Ensuite, Dieu agit à son heure, parfois après un temps qui nous semble long. Mais il ne dort pas."
+    },
+    {
+     "sous_titre": "Abraham a posé la bonne question"
+    },
+    {
+     "texte": "Quand Dieu a voulu juger Sodome, Abraham a dit : celui qui juge toute la terre ne fera-t-il pas ce qui est juste ? Voilà notre confiance. Nous ne savons pas tout. Nous ne comprenons pas toujours. Mais nous savons que le juge de toute la terre est parfaitement juste."
+    },
+    {
+     "verset": "Genèse 18:25"
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Attendre sans se venger",
+   "references": [
+    "Romains 12:17-19",
+    "Deutéronome 32:35",
+    "Romains 12:20-21",
+    "1 Pierre 2:21-23",
+    "Luc 23:34",
+    "Genèse 50:19-20"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "L'ordre de Dieu est clair"
+    },
+    {
+     "texte": "Quand on subit une injustice, la première réaction est de rendre le coup. Prenons le cas d'un commerçant dont un voisin a volé la marchandise. Il a envie de le frapper, de l'humilier devant tout le marché, de lui faire perdre ses clients en parlant mal de lui. La Bible dit autre chose. Elle dit : ne rendez à personne le mal pour le mal. Ne vous vengez pas vous-mêmes, laissez agir la colère de Dieu."
+    },
+    {
+     "verset": "Romains 12:17-19"
+    },
+    {
+     "sous_titre": "Pourquoi laisser la vengeance à Dieu ?"
+    },
+    {
+     "texte": "D'abord, parce que Dieu juge mieux que nous. Nous ne voyons qu'une partie des faits. Dieu voit tout. Ensuite, parce que quand nous nous vengeons, nous devenons comme celui qui nous a blessés. Nous prenons sa place. Enfin, parce que la vengeance ne finit jamais : un coup en appelle un autre, et les familles se déchirent pendant des années."
+    },
+    {
+     "verset": "Deutéronome 32:35"
+    },
+    {
+     "sous_titre": "Vaincre le mal par le bien"
+    },
+    {
+     "texte": "Paul ajoute quelque chose de très fort : si ton ennemi a faim, donne-lui à manger ; s'il a soif, donne-lui à boire. Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien. Cela ne veut pas dire que le mal est bon. Cela veut dire que nous refusons de répondre par la haine. Nous répondons par une force plus grande : la bonté."
+    },
+    {
+     "verset": "Romains 12:20-21"
+    },
+    {
+     "sous_titre": "Jésus nous a montré le chemin"
+    },
+    {
+     "texte": "Quand on l'insultait, Jésus ne rendait pas l'insulte. Quand il souffrait, il ne menaçait pas, mais il s'en remettait à celui qui juge avec justice. Pierre écrit cela pour nous : Christ nous a laissé un exemple, afin que nous suivions ses traces. Sur la croix, il a même prié pour ceux qui le tuaient."
+    },
+    {
+     "verset": "1 Pierre 2:21-23"
+    },
+    {
+     "verset": "Luc 23:34"
+    },
+    {
+     "sous_titre": "L'histoire de Joseph"
+    },
+    {
+     "texte": "Joseph a été vendu par ses frères, accusé à tort, jeté en prison. Quand il a enfin pu se venger, il ne l'a pas fait. Il a dit à ses frères : vous aviez pensé le mal contre moi, Dieu l'a changé en bien. Joseph avait remis sa cause à Dieu pendant des années, et son cœur est resté libre de haine."
+    },
+    {
+     "verset": "Genèse 50:19-20"
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Chercher la justice sans haine",
+   "references": [
+    "Proverbes 31:8-9",
+    "Actes 25:10-11",
+    "Romains 13:3-4",
+    "Michée 6:8"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Se taire n'est pas toujours la bonne réponse"
+    },
+    {
+     "texte": "Attention : ne pas se venger ne veut pas dire accepter toutes les injustices en silence. La Bible demande aussi de défendre ceux qui sont faibles. Elle dit : ouvre ta bouche pour le muet, pour la cause de tous les délaissés. Ouvre ta bouche, juge avec justice, défends le malheureux et le pauvre."
+    },
+    {
+     "verset": "Proverbes 31:8-9"
+    },
+    {
+     "sous_titre": "Utiliser les voies légitimes"
+    },
+    {
+     "texte": "Que faire, alors, si on t'a pris ton terrain, ou si ton employeur ne te paie pas ? Tu peux aller voir les chefs de la famille ou du quartier. Tu peux aller à la justice, si elle est accessible. Tu peux demander conseil à des frères de l'église et à ton pasteur. Paul lui-même, accusé à tort, a fait valoir ses droits devant le gouverneur et il a fait appel à César. Ce n'était pas un manque de foi."
+    },
+    {
+     "verset": "Actes 25:10-11"
+    },
+    {
+     "texte": "Ce qui compte, c'est la manière. On cherche la justice sans mentir, sans menacer, sans payer d'argent en cachette, et sans haine dans le cœur. On dit la vérité, on laisse les autorités faire leur travail, et on prie pour que justice soit faite."
+    },
+    {
+     "sous_titre": "Les autorités doivent servir la justice"
+    },
+    {
+     "texte": "La Bible dit que l'autorité est au service de Dieu pour faire le bien et pour punir celui qui fait le mal. Quand les responsables font leur travail honnêtement, c'est un don de Dieu. Quand ils trahissent leur mission, ils auront à répondre devant Dieu, et nous pouvons prier pour eux."
+    },
+    {
+     "verset": "Romains 13:3-4"
+    },
+    {
+     "sous_titre": "Pratiquer nous-mêmes la justice"
+    },
+    {
+     "texte": "Dieu ne nous demande pas seulement d'attendre sa justice. Il nous demande d'être justes nous-mêmes. Le prophète Michée résume : pratiquer la justice, aimer la miséricorde, marcher humblement avec ton Dieu. Si tu es chef de famille, commerçant, enseignant, ou chef d'équipe, tu as le pouvoir d'être juste là où Dieu t'a placé."
+    },
+    {
+     "verset": "Michée 6:8"
+    },
+    {
+     "texte": "Pense au marché : tu peux refuser de tromper sur le poids, rendre la monnaie exacte, payer tes ouvriers à temps. Ce sont de petits actes. Mais là où il y a un croyant honnête, un peu de justice du ciel entre dans le monde."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Le jour où tout sera remis en ordre",
+   "references": [
+    "Apocalypse 19:11-16",
+    "Apocalypse 20:11-15",
+    "2 Pierre 3:8-9",
+    "Romains 3:23-26",
+    "Apocalypse 21:4"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Jésus reviendra comme juge"
+    },
+    {
+     "texte": "Le livre de l'Apocalypse nous montre Jésus qui revient. Il est appelé Fidèle et Véritable, et il juge et combat avec justice. Il porte le nom de Roi des rois et Seigneur des seigneurs. Aucun tribunal de la terre ne lui échappera, et aucun puissant ne pourra lui acheter le verdict."
+    },
+    {
+     "verset": "Apocalypse 19:11-16"
+    },
+    {
+     "sous_titre": "Le grand trône blanc"
+    },
+    {
+     "texte": "Plus loin, Jean voit un grand trône blanc et tous les morts, petits et grands, debout devant Dieu. Des livres sont ouverts, et chacun est jugé selon ses œuvres. Il n'y aura ni corruption, ni faux témoin, ni oubli. Chaque injustice sera jugée, chaque larme sera comptée."
+    },
+    {
+     "verset": "Apocalypse 20:11-15"
+    },
+    {
+     "sous_titre": "Pourquoi Dieu attend-il ?"
+    },
+    {
+     "texte": "On peut demander : si Dieu est juste, pourquoi ne punit-il pas tout de suite ? Pierre répond : le Seigneur n'a pas de retard dans sa promesse, mais il use de patience envers nous, ne voulant pas qu'aucun périsse, mais que tous arrivent à la repentance. Dieu attend parce qu'il veut sauver même le méchant. Cela nous dérange peut-être, mais souviens-toi : sans cette patience, nous aurions tous été jugés depuis longtemps."
+    },
+    {
+     "verset": "2 Pierre 3:8-9"
+    },
+    {
+     "sous_titre": "Et moi, suis-je juste ?"
+    },
+    {
+     "texte": "Voici une question honnête. Si Dieu juge tous les injustes, que dire de moi ? Nous avons tous péché, nous avons tous menti, trompé, gardé de la rancune. Devant un juge parfait, personne ne tient seul. La bonne nouvelle, c'est que la justice de Dieu a déjà été rendue pour nous à la croix : Jésus a pris la punition de nos fautes. Dieu reste juste, et il justifie celui qui croit en Jésus."
+    },
+    {
+     "verset": "Romains 3:23-26"
+    },
+    {
+     "sous_titre": "La fin des larmes"
+    },
+    {
+     "texte": "À la fin, Dieu essuiera toute larme de nos yeux. Il n'y aura plus de mort, ni de deuil, ni de cri, ni de douleur. Voilà notre espérance. L'injustice a un temps, mais elle n'aura pas le dernier mot."
+    },
+    {
+     "verset": "Apocalypse 21:4"
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Comment attendre : vivre en confiance",
+   "references": [
+    "Psaume 37:3-7",
+    "Psaume 37:8",
+    "Jacques 5:7-8",
+    "Habacuc 2:3"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Le conseil du Psaume 37"
+    },
+    {
+     "texte": "Le psaume nous donne des ordres pratiques. Confie-toi en l'Éternel et fais le bien. Fais de l'Éternel tes délices. Remets ton sort entre ses mains. Garde le silence devant lui et espère en lui. Ne t'irrite pas contre celui qui réussit dans ses voies. Cela fait beaucoup de verbes : confier, faire, remettre, se taire, espérer. Attendre, ce n'est donc pas rester sans rien faire."
+    },
+    {
+     "verset": "Psaume 37:3-7"
+    },
+    {
+     "sous_titre": "Garder la colère sous contrôle"
+    },
+    {
+     "texte": "Le psaume dit encore : laisse la colère, abandonne la fureur, ne t'irrite pas, ce serait mal faire. La colère n'est pas un péché en soi, mais elle devient dangereuse quand on la nourrit. Chaque jour, remets à Dieu ce qui t'a blessé. Dis-lui : Seigneur, tu as vu, c'est à toi de juger. Je le laisse entre tes mains."
+    },
+    {
+     "verset": "Psaume 37:8"
+    },
+    {
+     "sous_titre": "La patience du cultivateur"
+    },
+    {
+     "texte": "Jacques prend l'exemple du paysan. Il attend le précieux fruit de la terre, il patiente jusqu'à ce que viennent les pluies. Il ne peut pas hâter la pluie, mais il continue de travailler son champ. De même, nous attendons le retour du Seigneur, sans nous décourager, en gardant le cœur ferme."
+    },
+    {
+     "verset": "Jacques 5:7-8"
+    },
+    {
+     "sous_titre": "Prenons le cas d'une femme injustement licenciée"
+    },
+    {
+     "texte": "Prenons le cas imaginaire d'une femme que nous appellerons Rachel. Elle travaille dans un petit bureau. Un collègue l'accuse à tort d'avoir volé, et le patron la renvoie sans l'écouter. Rachel pleure, elle est furieuse. Elle veut dire du mal de lui partout. Mais elle prie. Elle demande conseil à son pasteur. Elle va calmement expliquer sa version, avec des preuves, et elle refuse de mentir en retour. Elle ne retrouve pas son poste tout de suite. Pourtant, son cœur reste en paix, et elle continue de bien faire son travail ailleurs. Elle ne sait pas comment Dieu rendra justice, mais elle sait qu'il le fera."
+    },
+    {
+     "sous_titre": "La promesse de Dieu pour son peuple"
+    },
+    {
+     "texte": "Dieu ne promet pas que nous ne subirons jamais d'injustice. Il promet d'être avec nous, et de rendre justice à son heure. Garde ton cœur pur, continue de faire le bien, et ne laisse personne, même un méchant très puissant, te voler ta paix."
+    },
+    {
+     "verset": "Habacuc 2:3"
+    }
+   ]
+  },
+  {
+   "numero": "9",
+   "titre": "Ce que nous retenons",
+   "references": [
+    "Psaume 37:9"
+   ],
+   "blocs": [
+    {
+     "texte": "Le mensonge dit qu'il n'y a pas de justice. La Parole de Dieu répond : Dieu voit, Dieu juge, et Jésus reviendra pour mettre fin à toute injustice."
+    },
+    {
+     "texte": "En attendant ce jour, nous faisons quatre choses. Premièrement, nous regardons avec les yeux de Dieu, dans sa présence, et non seulement avec nos yeux. Deuxièmement, nous ne nous vengeons pas, mais nous faisons le bien. Troisièmement, nous défendons les faibles et nous cherchons la justice par des voies honnêtes. Quatrièmement, nous remettons notre cause à Dieu, et nous gardons la paix."
+    },
+    {
+     "texte": "Et n'oublions pas que nous aussi, nous avons besoin de la justice et de la miséricorde de Dieu. C'est Jésus qui a porté notre jugement. Celui qui s'appuie sur lui n'a rien à craindre au jour du jugement."
     },
     {
      "verset": "Psaume 37:9"
@@ -91,39 +484,153 @@
  ],
  "questions": [
   {
-   "question": "Parfois les méchants prospèrent plus que les justes : vrai ou faux ?",
+   "question": "Que dit l'auteur du Psaume 73 sur ses pieds, quand il voyait les méchants réussir ?",
    "choix": [
-    "Vrai",
-    "Faux"
-   ],
-   "reponse": 0,
-   "explication": "Psaume 73:3.",
-   "section": "1"
-  },
-  {
-   "question": "Un jour les injustes devront rendre des comptes : vrai ou faux ?",
-   "choix": [
-    "Vrai",
-    "Faux"
-   ],
-   "reponse": 0,
-   "explication": "Psaume 37:9-10 ; Apocalypse 20:12.",
-   "section": "1"
-  },
-  {
-   "question": "Être juste n'en vaut pas la peine si le mal rapporte plus : vrai ou faux ?",
-   "choix": [
-    "Vrai",
-    "Faux"
+    "Ils étaient solides",
+    "Ils avaient presque glissé",
+    "Ils couraient vers eux"
    ],
    "reponse": 1,
-   "explication": "Psaume 37:3-4 : confie-toi en l'Éternel, fais le bien.",
-   "section": "1"
+   "explication": "Psaume 73:2-3 : il était jaloux de ceux qui font le mal.",
+   "section": "2"
+  },
+  {
+   "question": "Qu'est-ce qui a changé le regard d'Asaph sur les méchants ?",
+   "choix": [
+    "Il a reçu de l'argent",
+    "Il est entré dans le sanctuaire de Dieu et a compris leur fin",
+    "Il a quitté son village"
+   ],
+   "reponse": 1,
+   "explication": "Psaume 73:16-17.",
+   "section": "2"
+  },
+  {
+   "question": "À quoi le Psaume 37 compare-t-il les méchants qui réussissent ?",
+   "choix": [
+    "À un grand arbre",
+    "À l'herbe qui se fane",
+    "À une montagne"
+   ],
+   "reponse": 1,
+   "explication": "Psaume 37:1-2.",
+   "section": "3"
+  },
+  {
+   "question": "Pourquoi le riche de la parabole s'est-il retrouvé dans la souffrance ?",
+   "choix": [
+    "Parce qu'il était riche",
+    "Parce qu'il avait fermé son cœur au pauvre à sa porte",
+    "Parce qu'il était malade"
+   ],
+   "reponse": 1,
+   "explication": "Luc 16:19-25.",
+   "section": "3"
+  },
+  {
+   "question": "Que fit le roi Achab après la mort de Naboth, et que fit Dieu ?",
+   "choix": [
+    "Il prit la vigne, et Dieu envoya Élie pour le juger",
+    "Il rendit la vigne, et Dieu le bénit",
+    "Rien ne se passa"
+   ],
+   "reponse": 0,
+   "explication": "1 Rois 21:17-19.",
+   "section": "4"
+  },
+  {
+   "question": "Que dit Abraham de celui qui juge toute la terre ?",
+   "choix": [
+    "Qu'il est lointain",
+    "Qu'il fera ce qui est juste",
+    "Qu'il oublie parfois"
+   ],
+   "reponse": 1,
+   "explication": "Genèse 18:25.",
+   "section": "4"
+  },
+  {
+   "question": "Que dit Romains 12:19 à celui qui a été blessé ?",
+   "choix": [
+    "Rends-lui la pareille",
+    "Ne te venge pas, laisse agir la colère de Dieu",
+    "Ne parle plus jamais à personne"
+   ],
+   "reponse": 1,
+   "explication": "Romains 12:19.",
+   "section": "5"
+  },
+  {
+   "question": "Comment Joseph a-t-il réagi quand il a pu se venger de ses frères ?",
+   "choix": [
+    "Il les a punis",
+    "Il leur a dit que Dieu avait changé leur mal en bien",
+    "Il les a chassés"
+   ],
+   "reponse": 1,
+   "explication": "Genèse 50:19-20.",
+   "section": "5"
+  },
+  {
+   "question": "Est-il permis de chercher la justice devant les autorités ?",
+   "choix": [
+    "Non, jamais",
+    "Oui, par des voies honnêtes et sans haine",
+    "Oui, en payant en cachette"
+   ],
+   "reponse": 1,
+   "explication": "Actes 25:10-11 ; Romains 13:3-4.",
+   "section": "6"
+  },
+  {
+   "question": "Que demande Michée 6:8 ?",
+   "choix": [
+    "Pratiquer la justice, aimer la miséricorde, marcher humblement avec Dieu",
+    "Gagner beaucoup d'argent",
+    "Éviter les autres"
+   ],
+   "reponse": 0,
+   "explication": "Michée 6:8.",
+   "section": "6"
+  },
+  {
+   "question": "Pourquoi Dieu n'a-t-il pas encore jugé tous les méchants, selon 2 Pierre 3:9 ?",
+   "choix": [
+    "Il est faible",
+    "Il est patient et veut que tous arrivent à la repentance",
+    "Il ne voit pas"
+   ],
+   "reponse": 1,
+   "explication": "2 Pierre 3:9.",
+   "section": "7"
+  },
+  {
+   "question": "Comment la justice de Dieu a-t-elle été rendue pour nos péchés ?",
+   "choix": [
+    "Par nos efforts",
+    "Par Jésus qui a porté la punition à la croix",
+    "Par le temps qui passe"
+   ],
+   "reponse": 1,
+   "explication": "Romains 3:23-26.",
+   "section": "7"
+  },
+  {
+   "question": "Que nous conseille le Psaume 37:7 ?",
+   "choix": [
+    "De nous irriter contre celui qui réussit",
+    "De garder le silence devant Dieu et d'espérer en lui",
+    "De nous cacher"
+   ],
+   "reponse": 1,
+   "explication": "Psaume 37:7.",
+   "section": "8"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
+  "Relis le Psaume 73 en entier, et note les trois choses qui te touchent le plus.",
+  "Pense à une injustice qui t'a fait mal. Prie à voix haute : « Seigneur, tu as vu. Je te laisse juger. »",
+  "Si tu gardes de la rancune contre quelqu'un, demande à Dieu la force de lui faire un geste de bonté cette semaine.",
   "Apprends par cœur Psaume 37:9.",
   "Parle de ce que tu as découvert à une personne de confiance."
  ],

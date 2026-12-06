@@ -4,77 +4,377 @@
  "serie": "Les missions mondiales",
  "theme": "Missions",
  "auteur": "Yeshaya",
- "resume": "Qui n'a pas encore entendu l'Évangile ? La fenêtre 10/40 et le cœur de Dieu pour toutes les nations.",
+ "resume": "Qui n'a pas encore entendu l'Évangile ? Le cœur de Dieu pour toutes les nations, et ce que nous pouvons faire : prier, donner, parler, aller.",
  "image": "/assets/lieux-bibliques/marche-de-village.webp",
  "verset_de_base": "Psaume 96:3",
- "lecture_minutes": 6,
+ "lecture_minutes": 30,
  "objectifs": [
-  "Comprendre le thème : Le défi des peuples non atteints.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre que Dieu veut que toutes les nations le connaissent et le louent.",
+  "Voir ce que la Bible dit de ceux qui n'ont pas encore entendu l'Évangile, et de notre part dans cette mission.",
+  "Choisir un peuple pour qui prier chaque jour, et prendre un petit engagement concret."
  ],
- "introduction": "Une grande partie de la population mondiale se dit chrétienne, mais seule une petite part a une relation vraie avec Christ. Des milliers de peuples n'ont presque pas de témoignage chrétien. Beaucoup vivent dans la zone appelée « fenêtre 10/40 », où l'on trouve la majorité des musulmans, hindous et bouddhistes.",
+ "introduction": "Quand Jésus a envoyé ses disciples, il ne leur a pas dit : « Allez dans votre village, et restez-y. » Il leur a dit : « Faites de toutes les nations des disciples. » Toutes. Pas seulement les gens qui nous ressemblent, qui parlent notre langue, qui mangent comme nous et qui prient comme nous.\n\nDans le monde, il existe beaucoup de peuples, avec leurs langues, leurs coutumes, leurs religions. Certains ont déjà beaucoup d'églises, beaucoup de Bibles, beaucoup de prédicateurs. D'autres ont très peu de témoignage chrétien, ou presque pas. Dans ces endroits, on peut naître, vivre et mourir sans jamais avoir entendu clairement qui est Jésus. Même dans notre pays, il y a des régions et des peuples où l'Évangile est encore peu connu. Pense au nord et au sud du Cameroun : les réalités ne sont pas les mêmes, et beaucoup de gens sont encore loin de Jésus.\n\nCet enseignement ne veut pas te faire peur avec des chiffres. Il veut te montrer le cœur de Dieu. Dieu aime tous les peuples. Il veut que tous le connaissent. Et il nous invite, nous, à être ses mains, sa voix et ses pieds. Nous verrons ce que dit la Bible, du premier livre jusqu'au dernier. Nous verrons aussi ce que chacun peut faire. À la fin, tu choisiras un peuple, et tu le porteras devant Dieu.\n\nPrions avant de commencer : « Seigneur, donne-moi ton cœur pour les nations. Amen. »",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le cœur de Dieu pour les nations",
+   "titre": "Une adoration qui touche toutes les nations",
    "references": [
-    "Psaume 67",
-    "Psaume 96:1-10",
-    "Apocalypse 5:9-10",
-    "Matthieu 24:14"
+    "Psaume 67"
    ],
    "blocs": [
     {
-     "texte": "Lisons Psaume 67 et Psaume 96:1-10. Que toutes les nations le connaissent, le louent et se réjouissent. Que sa gloire soit racontée parmi tous les peuples."
+     "sous_titre": "Une prière qui ne s'arrête pas à nous"
     },
     {
-     "texte": "La mission est une adoration : que Dieu reçoive la louange de tous."
+     "texte": "Le Psaume 67 commence comme une prière pour soi-même : « Que Dieu ait pitié de nous et qu'il nous bénisse ! » Mais regarde la suite. Le psalmiste ne demande pas la bénédiction pour la garder. Il dit pourquoi : « Afin que l'on connaisse sur la terre ta voie, et parmi toutes les nations ton salut. » La bénédiction de Dieu sur nous a un but : que les autres peuples le connaissent."
     },
     {
-     "texte": "Lisons Apocalypse 5:9-10 et Matthieu 24:14. Des gens de toute tribu, langue, peuple et nation rachetés par le sang de l'Agneau. L'Évangile sera prêché dans le monde entier, puis viendra la fin."
+     "verset": "Psaume 67:2-3"
     },
     {
-     "texte": "Nous pouvons hâter ce jour par la mission (2 Pierre 3:12)."
+     "texte": "Cela change notre manière de prier. Souvent, nous disons : « Seigneur, bénis-moi, bénis ma famille, bénis mon église. » C'est bon. Mais le psaume nous apprend à aller plus loin : « Seigneur, bénis-nous pour que ton nom soit connu chez ceux qui ne te connaissent pas. » Une église bénie n'est pas une église fermée sur elle-même. C'est une église qui déborde vers les autres."
+    },
+    {
+     "sous_titre": "Que tous les peuples te louent"
+    },
+    {
+     "texte": "Le psaume répète deux fois : « Que les peuples te louent, ô Dieu ! Que tous les peuples te louent ! » Il dit aussi que les nations se réjouissent et chantent de joie, parce que Dieu juge avec droiture et conduit les nations sur la terre. Le rêve de Dieu est un monde où tous les peuples chantent sa louange, chacun dans sa langue, avec ses propres chants."
+    },
+    {
+     "verset": "Psaume 67:4-6"
+    },
+    {
+     "texte": "Imagine une grande fête de village, où l'on voit arriver des gens de toutes les régions. Chacun apporte son tambour, son chant, ses danses. Ils ne se ressemblent pas. Pourtant, ils chantent le même nom. Voilà ce que Dieu désire. Cela n'efface pas les cultures. Dieu aime la diversité des peuples. Il veut seulement que tous reviennent à lui."
+    },
+    {
+     "texte": "Le psaume finit par une promesse : « Dieu nous bénit, et toutes les extrémités de la terre le craindront. » Le but est la crainte de Dieu, c'est-à-dire le respect et l'amour, jusqu'aux extrémités de la terre. C'est la mission."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Ceux qui sont encore loin",
+   "titre": "Raconter sa gloire parmi les peuples",
    "references": [
-    "Romains 15:20-21",
-    "2 Timothée 2:2",
-    "Matthieu 9:36-38"
+    "Psaume 96:1-10"
    ],
    "blocs": [
     {
-     "texte": "Lisons Romains 15:20-21. Le nom d'un peuple, sa religion, sa région, ses besoins. Une recherche simple."
+     "sous_titre": "Chantez, annoncez"
     },
     {
-     "texte": "La « fenêtre 10/40 » désigne une zone où vivent la majorité des musulmans, hindous et bouddhistes, avec beaucoup de pauvreté."
+     "texte": "Le Psaume 96 est plein de verbes d'action. « Chantez à l'Éternel, bénissez son nom, annoncez de jour en jour son salut ! Racontez parmi les nations sa gloire, parmi tous les peuples ses merveilles ! » Remarque bien : on ne chante pas seulement entre nous. On raconte parmi les nations. Louer Dieu et annoncer Dieu vont ensemble."
     },
     {
-     "texte": "Lisons Romains 15:20-21 et 2 Timothée 2:2. En allant vers ceux qui n'ont pas entendu, et en formant des croyants fidèles qui enseigneront à d'autres."
+     "verset": "Psaume 96:1-3"
     },
     {
-     "texte": "On ne vient pas seulement évangéliser : on forme des disciples qui forment d'autres."
+     "texte": "Notre verset de base est : « Racontez parmi les nations sa gloire. » Raconter, c'est ce qu'on fait avec les mots simples. Quand tu reviens d'un voyage, tu racontes à ta famille ce que tu as vu. Quand Dieu a fait quelque chose pour toi, tu peux le raconter à ceux qui ne le connaissent pas. Pas besoin d'être un grand prédicateur. Il suffit de dire ce que Dieu a fait."
     },
     {
-     "texte": "Lisons Matthieu 9:36-38. Choisir un peuple et prier chaque jour, soutenir un missionnaire, en parler à l'église."
+     "sous_titre": "Il n'y a qu'un seul vrai Dieu"
     },
     {
-     "texte": "Faire un petit engagement."
+     "texte": "Le psaume dit pourquoi : « Car l'Éternel est grand et très digne de louange ; il est redoutable par-dessus tous les dieux. Tous les dieux des peuples sont des idoles. Mais l'Éternel a fait les cieux. » Les peuples ont leurs dieux, leurs esprits, leurs ancêtres qu'ils craignent. Le psaume ne se moque pas des gens. Il dit simplement : ces dieux ne peuvent pas sauver. Seul l'Éternel a fait le ciel et la terre."
+    },
+    {
+     "verset": "Psaume 96:4-5"
+    },
+    {
+     "texte": "Cela nous parle chez nous. Beaucoup de personnes ont peur des esprits, des mauvais sorts, de la colère des ancêtres. Elles font des offrandes pour se protéger. Elles ne sont pas stupides, elles ont peur et cherchent la paix. Quand nous leur parlons de Jésus, nous leur parlons du seul qui libère. Nous ne nous moquons pas d'elles. Nous les aimons assez pour leur dire la vérité avec douceur."
+    },
+    {
+     "sous_titre": "Apportez une offrande"
+    },
+    {
+     "texte": "Le psaume continue : « Familles des peuples, rendez à l'Éternel gloire et honneur ! » Il parle des « familles des peuples ». Chaque peuple est comme une famille que Dieu connaît. Il dit aussi : « Dites parmi les nations : l'Éternel règne. » C'est le message : Dieu est roi. Il règne. Il invite tous à se tourner vers lui."
+    },
+    {
+     "verset": "Psaume 96:7-10"
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "La promesse faite à Abraham",
+   "references": [
+    "Genèse 12:1-3"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Une bénédiction pour toutes les familles"
+    },
+    {
+     "texte": "Pour comprendre le cœur de Dieu, il faut revenir au début. Dieu appelle Abraham, qui s'appelait encore Abram, et lui dit de quitter son pays. Il lui fait des promesses. La dernière est très grande : « Toutes les familles de la terre seront bénies en toi. » Dieu n'a pas appelé Abraham seulement pour le bénir lui. Il l'a appelé pour que, par lui, toutes les familles de la terre soient bénies."
+    },
+    {
+     "verset": "Genèse 12:1-3"
+    },
+    {
+     "texte": "Cela veut dire que, dès le commencement, le plan de Dieu pour les nations était présent. La mission n'a pas commencé avec le Nouveau Testament. Elle est dans le cœur de Dieu depuis toujours. Plus tard, Paul dit que cette promesse trouve son accomplissement en Jésus : par lui, la bénédiction d'Abraham vient jusqu'aux nations."
+    },
+    {
+     "texte": "Quand nous disons « mission », nous ne parlons donc pas d'une activité ajoutée à la vie de l'église. Nous parlons du projet même de Dieu. Dieu a choisi un homme pour bénir toute la terre. Il a envoyé son Fils pour sauver le monde. Et il nous envoie, nous qui croyons, pour que le monde connaisse son salut."
+    },
+    {
+     "texte": "Imagine une rivière qui passe devant un village. Le village boit, se lave, arrose ses champs. Si les gens construisent un barrage pour garder toute l'eau, la rivière ne coule plus vers le village suivant, et les gens d'en bas meurent de soif. La bénédiction de Dieu est comme cette rivière. Elle nous est donnée, mais elle doit continuer à couler vers les autres. C'est une image pour comprendre, pas un récit réel."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Une foule de toute tribu, langue, peuple et nation",
+   "references": [
+    "Apocalypse 5:9-10",
+    "Apocalypse 7:9"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Le chant nouveau du ciel"
+    },
+    {
+     "texte": "Le dernier livre de la Bible nous montre le but de l'histoire. Au ciel, des êtres chantent un cantique nouveau à l'Agneau, c'est-à-dire à Jésus : « Tu es digne de prendre le livre, et d'en ouvrir les sceaux ; car tu as été immolé, et tu as racheté pour Dieu, par ton sang, des hommes de toute tribu, de toute langue, de tout peuple, et de toute nation. » Ils sont rachetés par le sang de Jésus, et ils viennent de tous les peuples."
+    },
+    {
+     "verset": "Apocalypse 5:9-10"
+    },
+    {
+     "texte": "Voilà un résultat que Dieu veut. Pas un peuple à la place des autres. Des gens de toutes les tribus, de toutes les langues. Le sang de Jésus n'est pas réservé à une race ou à une région. Il est assez puissant pour sauver chaque peuple."
+    },
+    {
+     "sous_titre": "Une grande foule que personne ne peut compter"
+    },
+    {
+     "texte": "Plus loin, Jean voit encore cette scène : « Après cela, je regardai, et voici, il y avait une grande foule, que personne ne pouvait compter, de toute nation, de toute tribu, de tout peuple, et de toute langue. Ils se tenaient devant le trône et devant l'Agneau. » Jean ne donne pas de chiffre. Il dit seulement que la foule est immense, et qu'elle vient de partout."
+    },
+    {
+     "verset": "Apocalypse 7:9"
+    },
+    {
+     "texte": "Quand tu es dans l'église, rappelle-toi cette scène. Un jour, tu ne chanteras pas seulement avec ta famille et tes amis. Tu chanteras avec des gens de tous les pays que tu n'as jamais vus, et dont certains sont, aujourd'hui, très loin de l'Évangile. Parmi eux, il y aura peut-être des gens du nord de notre pays, des voisins qui ont aujourd'hui une autre religion, des peuples dont tu n'as même pas entendu le nom."
+    },
+    {
+     "texte": "Cette image nous donne de l'espérance. La mission n'est pas un travail sans fin. Elle a un but sûr : la foule devant le trône. Dieu accomplira ce qu'il a promis. Et il nous invite à y participer."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "L'Évangile sera prêché dans le monde entier",
+   "references": [
+    "Matthieu 24:14",
+    "Matthieu 28:19-20",
+    "2 Pierre 3:12"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Puis viendra la fin"
+    },
+    {
+     "texte": "Jésus dit : « Cette bonne nouvelle du royaume sera prêchée dans le monde entier, pour servir de témoignage à toutes les nations. Alors viendra la fin. » Il lie l'annonce de l'Évangile à toutes les nations avec le retour du Seigneur. Il ne nous donne pas de date. Il nous donne un travail."
+    },
+    {
+     "verset": "Matthieu 24:14"
+    },
+    {
+     "texte": "Certaines personnes passent beaucoup de temps à chercher la date de la fin du monde. Jésus, lui, dit : occupez-vous de la mission. Les disciples lui demandaient quand il reviendrait. Il leur a répondu : « Ce n'est pas à vous de connaître les temps et les moments que le Père a fixés. Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins. » Retiens cela : au lieu de calculer, annonçons."
+    },
+    {
+     "sous_titre": "Toutes les nations"
+    },
+    {
+     "texte": "Dans Matthieu 28, Jésus emploie la même expression : « Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint-Esprit, et leur apprenant à observer tout ce que je vous ai prescrit. » Faire des disciples ne veut pas dire seulement faire lever la main. Cela veut dire baptiser, enseigner, accompagner."
+    },
+    {
+     "verset": "Matthieu 28:19-20"
+    },
+    {
+     "sous_titre": "Hâter la venue du jour de Dieu"
+    },
+    {
+     "texte": "Pierre écrit que nous devons vivre saints et pieux, « attendant et hâtant l'avènement du jour de Dieu ». Le mot « hâter » est fort. Il suggère que nos actes comptent. Beaucoup de chrétiens comprennent cela ainsi : en faisant avancer l'Évangile parmi toutes les nations, nous nous préparons au retour de Jésus. Nous n'avons pas à forcer Dieu, mais à marcher avec lui."
+    },
+    {
+     "verset": "2 Pierre 3:12"
+    },
+    {
+     "texte": "Imagine un frère de village qui prépare la maison pour la venue d'un grand invité. Il balaie la cour, prépare la nourriture, appelle les voisins. Il ne sait pas à quelle heure l'invité arrive. Mais il se prépare, et il aime que tout soit prêt. Voilà ce que nous faisons en annonçant l'Évangile : nous préparons le monde pour le retour du Roi. Ce n'est qu'une histoire pour comprendre."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Ceux qui sont encore loin",
+   "references": [
+    "Romains 15:20-21",
+    "Romains 10:14-15"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Là où Christ n'a pas été nommé"
+    },
+    {
+     "texte": "Paul dit quelque chose de précis sur sa façon de travailler : « Je me suis fait un point d'honneur d'annoncer l'Évangile là où Christ n'avait pas été nommé, afin de ne pas bâtir sur le fondement d'autrui. » Il écrit aussi qu'il cite une parole du prophète : « Ceux à qui il n'avait point été annoncé verront, et ceux qui n'en avaient point entendu parler comprendront. »"
+    },
+    {
+     "verset": "Romains 15:20-21"
+    },
+    {
+     "texte": "Paul aimait les églises déjà fondées, il les fortifiait. Mais il avait aussi un cœur pour les endroits où personne n'avait encore parlé de Jésus. Il y avait pour lui une priorité : aller là où personne n'était allé. Dans toute église, il faut des gens qui prennent soin des croyants, et d'autres qui ouvrent de nouveaux chemins."
+    },
+    {
+     "sous_titre": "Comment croiront-ils ?"
+    },
+    {
+     "texte": "Un peu plus haut dans la même lettre, Paul pose des questions simples : « Comment invoqueront-ils celui en qui ils n'ont pas cru ? Et comment croiront-ils en celui dont ils n'ont pas entendu parler ? Et comment en entendront-ils parler, s'il n'y a personne qui prêche ? Et comment y aura-t-il des prédicateurs, s'ils ne sont pas envoyés ? »"
+    },
+    {
+     "verset": "Romains 10:14-15"
+    },
+    {
+     "texte": "Cette chaîne est très claire. Pour que quelqu'un croie, il doit entendre. Pour qu'il entende, quelqu'un doit parler. Pour que quelqu'un parle, il faut qu'il soit envoyé. Et celui qui envoie, c'est l'église. Voilà pourquoi la prière, le soutien et l'envoi ont leur place : sans eux, la chaîne se casse."
+    },
+    {
+     "texte": "Pour connaître un peuple, on peut commencer par des questions simples. Comment s'appelle-t-il ? Où vit-il ? Quelle langue parle-t-il ? Quelle est sa religion ? Quels sont ses besoins : l'eau, les écoles, la santé ? Y a-t-il déjà des chrétiens parmi lui ? A-t-il une Bible dans sa langue ? Ces réponses nous aident à prier de façon précise. Une église peut demander à un frère ou à une sœur de faire cette petite recherche et d'en parler à tous."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Former des disciples qui forment d'autres",
+   "references": [
+    "2 Timothée 2:2"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Quatre générations dans un seul verset"
+    },
+    {
+     "texte": "Paul écrit à Timothée : « Ce que tu as entendu de moi en présence de beaucoup de témoins, confie-le à des hommes fidèles, qui soient capables de l'enseigner aussi à d'autres. » Compte avec moi. Paul enseigne Timothée. Timothée enseigne des hommes fidèles. Ces hommes enseignent d'autres. Cela fait quatre personnes, et la chaîne continue."
+    },
+    {
+     "verset": "2 Timothée 2:2"
+    },
+    {
+     "texte": "Voilà la manière de faire de Jésus. Il n'a pas essayé de tout faire lui-même. Il a formé douze disciples, qui à leur tour en ont formé d'autres. Quand on veut atteindre un peuple, le but n'est pas qu'un étranger vienne faire tout le travail pour toujours. Le but est que des croyants de ce peuple puissent, un jour, annoncer l'Évangile à leur propre peuple, dans leur propre langue, avec leurs propres mots."
+    },
+    {
+     "texte": "On le comprend facilement. Un frère qui vient de loin ne peut pas parler à un village aussi bien qu'un fils du village. Le fils connaît les proverbes, les coutumes, les façons de dire. Il sait ce qui blesse et ce qui touche. Un bon missionnaire cherche donc à former des disciples locaux, et à les laisser avancer. Il ne cherche pas à rester le chef."
+    },
+    {
+     "texte": "Imagine un missionnaire, Daniel, qui arrive dans une région éloignée. Ce n'est pas une personne réelle, c'est une histoire pour comprendre. Pendant deux ans, il apprend la langue, il rend visite aux familles, il aide à puiser de l'eau, il écoute. Un homme, Joseph, croit en Jésus. Daniel l'enseigne, prie avec lui, lui donne des conseils. Joseph parle à son frère, puis à ses voisins. Quand Daniel quitte la région, des disciples sont là, et l'œuvre continue. Voilà ce que Paul demande à Timothée : transmettre."
+    },
+    {
+     "texte": "Cela nous concerne aussi dans l'église locale. Quand tu reçois un enseignement, ne le garde pas pour toi. Confie-le à quelqu'un de fidèle. Ce que tu as reçu, donne-le."
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Voir les foules avec compassion",
+   "references": [
+    "Matthieu 9:36-38"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Jésus voit les foules"
+    },
+    {
+     "texte": "Matthieu écrit : « Voyant la foule, il fut ému de compassion pour elle, parce qu'elle était languissante et abattue, comme des brebis qui n'ont point de berger. » Jésus ne voit pas seulement des masses de gens. Il voit des personnes fatiguées, perdues, sans guide. Cela lui fait mal. Son cœur est touché."
+    },
+    {
+     "verset": "Matthieu 9:36"
+    },
+    {
+     "texte": "La compassion est le début de la mission. Si nous ne voyons que des chiffres, nous ne bougeons pas. Si nous voyons des visages, notre cœur s'émeut. Pense à un enfant qui n'a jamais entendu parler de Jésus, à une femme qui meurt sans connaître le pardon, à un vieil homme qui a peur de la mort. Voilà ce que Jésus voit. Demandons-lui de nous donner son regard."
+    },
+    {
+     "sous_titre": "La moisson est grande"
+    },
+    {
+     "texte": "Puis Jésus dit à ses disciples : « La moisson est grande, mais il y a peu d'ouvriers. Priez donc le maître de la moisson d'envoyer des ouvriers dans sa moisson. » Observe que la première chose demandée est de prier. Avant même d'organiser, avant de collecter, avant de partir : prier. C'est Dieu qui envoie. Nous demandons, et nous restons disponibles."
+    },
+    {
+     "verset": "Matthieu 9:37-38"
+    },
+    {
+     "texte": "Un détail : ceux qui prient pour des ouvriers deviennent souvent eux-mêmes des ouvriers. Les disciples qui ont reçu cette parole de Jésus ont été envoyés peu après, dans le chapitre suivant. Prends garde : si tu pries pour que Dieu envoie des ouvriers, Dieu peut te répondre en t'envoyant, toi, ou ton enfant, ou ton frère."
+    },
+    {
+     "texte": "Voici une façon pratique de prier pour un peuple. Chaque jour de la semaine, on prie pour une chose. Le lundi, pour que des chrétiens aillent vers lui. Le mardi, pour que Dieu ouvre les cœurs. Le mercredi, pour que la Bible soit traduite et lue dans sa langue. Le jeudi, pour la protection de ceux qui y travaillent. Le vendredi, pour que de nouveaux croyants soient affermis. Le samedi, pour que les familles soient touchées. Le dimanche, pour louer Dieu d'avance. Cela prend peu de temps, et cela change le cœur."
+    }
+   ]
+  },
+  {
+   "numero": "9",
+   "titre": "Et notre pays, et nos voisins ?",
+   "references": [
+    "Actes 1:8"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Jérusalem, la Judée, la Samarie, et les extrémités de la terre"
+    },
+    {
+     "texte": "Jésus dit à ses disciples : « Vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu'aux extrémités de la terre. » Il y a plusieurs cercles : la ville, la région voisine, le peuple voisin et souvent méprisé, puis le monde. Nous ne devons pas choisir entre eux. Nous les vivons ensemble."
+    },
+    {
+     "verset": "Actes 1:8"
+    },
+    {
+     "texte": "Pour nous, cela peut vouloir dire : mon quartier, mon village, la région voisine, un autre peuple de mon pays, puis d'autres pays. Au Cameroun, il y a de nombreux peuples avec leurs langues et leurs coutumes. Dans le nord du pays, beaucoup de gens sont musulmans. Dans certaines régions, les gens suivent surtout la religion de leurs ancêtres. Dans le sud, beaucoup de gens se disent chrétiens, mais tous ne connaissent pas vraiment Jésus. Partout, il y a du travail."
+    },
+    {
+     "sous_titre": "Quelques idées concrètes"
+    },
+    {
+     "texte": "Un chrétien du sud peut apprendre quelques mots de la langue d'un peuple du nord, saluer un voisin avec respect, refuser les mauvaises blagues sur les autres religions, et lui rendre service. Il peut inviter une famille à manger, sans arrière-pensée. Il peut prier chaque jour pour un peuple précis. Une église peut organiser, quelques fois par an, un temps de prière pour les peuples qui n'ont pas entendu. Elle peut aussi mettre de côté une petite somme pour soutenir un frère qui part."
+    },
+    {
+     "texte": "Imagine un jeune, Marc, qui travaille dans une grande ville. Ce n'est pas une personne réelle. Dans son immeuble, plusieurs familles viennent du nord. Au début, il évite de leur parler. Un jour, la femme d'une de ces familles tombe malade, et il va la visiter avec un voisin. Peu à peu, il les connaît. Un jour, un des fils lui demande pourquoi il prie si souvent. Marc répond avec douceur. Il n'a pas fait de grand voyage. Il a simplement ouvert son cœur à un peuple qui vivait à sa porte."
+    },
+    {
+     "texte": "Ne pense pas que ton pays n'a pas besoin de missionnaires, parce qu'il y a beaucoup d'églises. Les églises sont souvent réunies dans les mêmes quartiers, tandis que d'autres régions et d'autres peuples en ont très peu. La mission commence là où nous sommes, et elle va loin."
+    }
+   ]
+  },
+  {
+   "numero": "10",
+   "titre": "Faire un petit engagement",
+   "references": [
+    "Matthieu 9:38",
+    "Philippiens 1:3-5"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Quatre mots : prier, donner, parler, aller"
+    },
+    {
+     "texte": "Face à tout cela, que faire ? Quatre petits mots nous aident. D'abord, prier : choisis un peuple et prie pour lui chaque jour. Ensuite, donner : donne un peu régulièrement pour soutenir ceux qui annoncent l'Évangile. Troisièmement, parler : parle de la mission à ta famille, à ton groupe de jeunes, à ton église. Enfin, aller : si le Seigneur te conduit, va, avec l'accord de ton église."
+    },
+    {
+     "texte": "Une objection revient souvent : « Je n'ai pas d'argent. » Alors prie. Prier est gratuit, et cela change le monde. Une autre objection : « Je ne sais pas parler. » Alors commence par écouter, aider, rendre service. Une troisième : « Ce n'est pas pour moi. » Alors demande à Dieu quelle est ta part. Il n'y a pas de chrétien sans part dans la mission."
+    },
+    {
+     "verset": "Philippiens 1:3-5"
+    },
+    {
+     "texte": "Paul remercie les Philippiens pour leur « coopération à l'Évangile ». Ils ne sont pas tous partis avec lui. Mais ils ont donné, prié, envoyé de l'aide. Il les considère comme ses partenaires. Voilà notre place possible : partenaires de la mission, là où nous sommes."
+    },
+    {
+     "sous_titre": "Écris ton engagement"
+    },
+    {
+     "texte": "Prends un papier. Écris le nom d'un peuple ou d'une région. Écris : « Je prierai pour lui chaque jour pendant un mois. » Écris un petit montant que tu pourras donner chaque mois, même très petit. Écris le nom d'une personne à qui tu parleras de la mission. Cela ne prend que quelques minutes. Garde ce papier dans ta Bible. Et, dans un mois, relis-le, et remercie Dieu pour ce qu'il aura fait."
+    }
+   ]
+  },
+  {
+   "numero": "11",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Dieu veut que toutes les nations le connaissent. Nous pouvons prier, donner, parler, aller. Choisissons un peuple et portons-le devant Dieu."
+     "texte": "Dieu veut que toutes les nations le connaissent et le louent. Il l'a promis à Abraham, il l'a montré dans les Psaumes, et il le montre dans l'Apocalypse, où une foule de tous les peuples se tient devant son trône. Nous sommes invités à y participer : prier, donner, parler, aller. Choisissons un peuple et portons-le devant Dieu chaque jour."
     },
     {
      "verset": "Psaume 96:3"
@@ -90,41 +390,121 @@
  ],
  "questions": [
   {
-   "question": "Il n'y a plus de peuples qui n'ont jamais entendu l'Évangile : vrai ou faux ?",
+   "question": "Pourquoi le psalmiste demande-t-il la bénédiction de Dieu en Psaume 67 ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Pour garder cette bénédiction pour lui seul",
+    "Afin que toutes les nations connaissent la voie et le salut de Dieu",
+    "Pour devenir plus riche que les autres"
    ],
    "reponse": 1,
-   "explication": "Des milliers de peuples n'ont pas encore de témoignage suffisant.",
+   "explication": "(Psaume 67:2-3)",
    "section": "1"
   },
   {
-   "question": "Dieu veut que toutes les nations le louent : vrai ou faux ?",
+   "question": "Que dit Psaume 96:3 de la gloire de Dieu ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Il faut la raconter parmi les nations",
+    "Il faut la garder secrète",
+    "Il faut seulement la chanter à l'église"
    ],
    "reponse": 0,
-   "explication": "Psaume 67:4-6.",
-   "section": "1"
+   "explication": "(Psaume 96:3)",
+   "section": "2"
   },
   {
-   "question": "Mon pays n'a pas besoin de missionnaires : il est déjà évangélisé : vrai ou faux ?",
+   "question": "Que promet Dieu à Abraham en Genèse 12:3 ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Que seul son peuple sera béni",
+    "Que toutes les familles de la terre seront bénies en lui",
+    "Qu'il aura une grande richesse seulement"
    ],
    "reponse": 1,
-   "explication": "Même dans nos pays, il y a des régions et des peuples peu atteints.",
-   "section": "1"
+   "explication": "(Genèse 12:3)",
+   "section": "3"
+  },
+  {
+   "question": "Qui voit-on devant le trône dans Apocalypse 7:9 ?",
+   "choix": [
+    "Seulement les gens d'un même peuple",
+    "Une grande foule de toute nation, tribu, peuple et langue",
+    "Des anges seulement"
+   ],
+   "reponse": 1,
+   "explication": "(Apocalypse 7:9)",
+   "section": "4"
+  },
+  {
+   "question": "Que dit Jésus en Matthieu 24:14 ?",
+   "choix": [
+    "La bonne nouvelle sera prêchée dans le monde entier, puis viendra la fin",
+    "On connaîtra bientôt la date de la fin",
+    "La mission n'est plus nécessaire"
+   ],
+   "reponse": 0,
+   "explication": "(Matthieu 24:14)",
+   "section": "5"
+  },
+  {
+   "question": "Que faisait Paul selon Romains 15:20 ?",
+   "choix": [
+    "Il annonçait l'Évangile là où Christ n'avait pas été nommé",
+    "Il évitait les endroits difficiles",
+    "Il restait toujours dans la même ville"
+   ],
+   "reponse": 0,
+   "explication": "(Romains 15:20)",
+   "section": "6"
+  },
+  {
+   "question": "Que dit Romains 10:14-15 sur la chaîne qui mène à la foi ?",
+   "choix": [
+    "Il faut entendre, donc il faut quelqu'un qui prêche, donc quelqu'un qui est envoyé",
+    "On peut croire sans jamais avoir entendu",
+    "Il n'est pas nécessaire d'envoyer qui que ce soit"
+   ],
+   "reponse": 0,
+   "explication": "(Romains 10:14-15)",
+   "section": "6"
+  },
+  {
+   "question": "Que demande Paul à Timothée en 2 Timothée 2:2 ?",
+   "choix": [
+    "De garder pour lui ce qu'il a appris",
+    "De confier ce qu'il a entendu à des hommes fidèles qui enseigneront à d'autres",
+    "De ne plus enseigner"
+   ],
+   "reponse": 1,
+   "explication": "(2 Timothée 2:2)",
+   "section": "7"
+  },
+  {
+   "question": "Que ressent Jésus quand il voit les foules en Matthieu 9:36 ?",
+   "choix": [
+    "De l'indifférence",
+    "De la compassion",
+    "De la colère"
+   ],
+   "reponse": 1,
+   "explication": "(Matthieu 9:36)",
+   "section": "8"
+  },
+  {
+   "question": "Que dire à quelqu'un qui pense que son pays n'a pas besoin de missionnaires parce qu'il y a déjà des églises ?",
+   "choix": [
+    "Qu'il a raison",
+    "Qu'il reste des régions et des peuples qui ont encore besoin d'entendre l'Évangile",
+    "Que seuls les pays étrangers comptent"
+   ],
+   "reponse": 1,
+   "explication": "Actes 1:8 : témoins à Jérusalem, en Judée, en Samarie et jusqu'aux extrémités de la terre.",
+   "section": "9"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
-  "Apprends par cœur Psaume 96:3.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Lis lentement Psaume 67 et Psaume 96, et note les mots qui parlent des nations.",
+  "Choisis un peuple ou une région pour qui tu vas prier chaque jour pendant un mois. Écris son nom sur un papier, dans ta Bible.",
+  "Cherche à connaître ce peuple : sa langue, sa religion, ses besoins. Demande à ton pasteur ou à un frère de t'aider.",
+  "Apprends par cœur Psaume 96:3 et parle de ce que tu as découvert à une personne de confiance."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

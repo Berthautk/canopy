@@ -7,77 +7,318 @@
  "resume": "L'assurance du salut : ce que Jésus promet, et ce que signifie être un vrai croyant.",
  "image": "/assets/jesus/jesus-etreinte-enfant.webp",
  "verset_de_base": "Jean 5:24",
- "lecture_minutes": 6,
+ "lecture_minutes": 25,
  "objectifs": [
-  "Comprendre le thème : Suis-je encore sauvé ?.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre pourquoi des croyants doutent de leur salut et d'où viennent ces doutes.",
+  "Voir que le salut est un don de Dieu, gardé par sa main et non par nos efforts.",
+  "Distinguer la vraie foi, qui produit une vie qui change, d'une simple parole de bouche.",
+  "Savoir quoi faire quand un croyant tombe dans le péché : se confesser, se relever, revenir à Dieu.",
+  "Aider avec douceur celui qui doute de son salut."
  ],
- "introduction": "Connaissez-vous quelqu'un qui a confessé sa foi, marché avec le Seigneur, puis s'est éloigné ? A-t-il perdu son salut ? Ou peut-être es-tu toi-même un croyant qui vit dans la crainte parce que tu n'as pas atteint la sainteté que tu voudrais ? Les chrétiens sont divisés sur cette question.",
+ "introduction": "Connaissez-vous quelqu'un qui a confessé sa foi, qui a marché avec le Seigneur pendant un temps, puis qui s'est éloigné ? Il ne vient plus à l'église. Il boit de nouveau, ou il vit comme avant. A-t-il perdu son salut ? Et vous, peut-être êtes-vous un croyant sincère, mais vous vivez dans la crainte. Vous avez menti, vous êtes retombé dans un péché que vous détestez, et une voix vous dit : « Tu n'es pas vraiment sauvé. Dieu en a fini avec toi. »\n\nCette question fait mal, et elle trouble beaucoup de chrétiens. Certains enseignent que l'on peut gagner et reperdre son salut chaque semaine, comme on remplit et vide un seau. D'autres disent que, une fois sauvé, on peut vivre comme on veut. La Bible ne dit ni l'un ni l'autre.\n\nDans cet enseignement, nous allons regarder ce que Jésus promet à ceux qui croient en lui. Nous verrons que le salut tient dans la main de Dieu. Nous verrons aussi que la vraie foi change la vie, même si cette vie est encore imparfaite. Et nous verrons comment se relever quand on tombe. Prenez votre temps. Si vous doutez, lisez doucement, et laissez la Parole vous rassurer.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le salut est sûr",
+   "titre": "D'où vient le doute ?",
    "references": [
-    "Jean 5:24",
-    "Jean 10:27-30",
-    "Éphésiens 1:13-14",
-    "Romains 8:38-39"
+    "Romains 8:1",
+    "1 Jean 3:20"
    ],
    "blocs": [
     {
-     "texte": "Lisons Jean 5:24 et Jean 10:27-30. Ils ont la vie éternelle et ne viennent pas en jugement. Personne ne peut les arracher de la main de Jésus ni de celle du Père."
+     "sous_titre": "Des causes très simples"
     },
     {
-     "texte": "Le salut tient à la main de Dieu, pas à la mienne."
+     "texte": "Le doute sur le salut ne vient pas toujours du même endroit. Parfois il vient d'une chute. Imaginons Daniel, un jeune chrétien. Il a donné sa vie à Christ à l'église. Trois mois plus tard, il se met en colère et dit des paroles dures à sa mère. Le soir, il pense : « Un vrai chrétien ne fait pas cela. Je ne suis pas sauvé. » Parfois le doute vient des sentiments : certains jours, on n'a pas envie de prier, on se sent vide, et on pense que Dieu est parti. Parfois il vient de ce que d'autres disent : « Tu as perdu ton salut. »"
     },
     {
-     "texte": "Lisons Éphésiens 1:13-14 et Romains 8:38-39. Le Saint-Esprit est le sceau et le gage de notre héritage. Rien ne peut nous séparer de l'amour de Dieu en Christ."
+     "texte": "Parfois il vient de l'ennemi. La Bible appelle le diable « l'accusateur » (Apocalypse 12:10). Il aime nous dire : « Regarde ce que tu as fait ! Dieu ne peut plus t'aimer. » Il connaît nos fautes et il les utilise pour nous écraser. Mais la Parole de Dieu dit : « Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ » (Romains 8:1). Celui qui nous condamne n'a pas le dernier mot."
     },
     {
-     "texte": "Voir aussi le pas 2 du volume 1."
+     "verset": "Romains 8:1"
+    },
+    {
+     "sous_titre": "Deux mauvaises réponses"
+    },
+    {
+     "texte": "Face à cette question, deux erreurs sont fréquentes. La première erreur dit : « Je dois faire mieux pour rester sauvé. » On compte ses prières, ses jeûnes, ses offrandes comme des points sur une feuille. On vit dans la peur. On finit épuisé ou on abandonne. La deuxième erreur dit : « Je suis sauvé, donc mon péché n'a plus d'importance. » On prend la grâce comme un permis de faire n'importe quoi. Paul répond fermement à cette erreur : « Demeurerions-nous dans le péché, afin que la grâce abonde ? Loin de là ! » (Romains 6:1-2). La vérité se tient entre les deux."
+    },
+    {
+     "sous_titre": "Un point de départ"
+    },
+    {
+     "texte": "Une question aide à y voir clair : sur quoi est-ce que je m'appuie ? Sur ce que j'ai fait, ou sur ce que Christ a fait ? Si je m'appuie sur moi, mon assurance monte et descend avec mon humeur. Si je m'appuie sur Christ, elle est aussi solide que Christ lui-même. Voilà ce que nous allons découvrir."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Foi vraie et vie qui change",
+   "titre": "Le salut est un don de Dieu",
    "references": [
-    "Romains 6:1-6",
-    "Matthieu 7:21-23",
-    "Hébreux 12:5-11",
-    "1 Corinthiens 3:11-15",
-    "Philippiens 1:6",
-    "1 Jean 5:13"
+    "Éphésiens 2:8-9",
+    "Tite 3:5",
+    "Romains 5:1"
    ],
    "blocs": [
     {
-     "texte": "Lisons Romains 6:1-6 et Matthieu 7:21-23. Le vrai croyant est uni à Christ, il hait le péché et cherche à obéir. Celui qui dit « Seigneur, Seigneur » sans faire la volonté du Père n'est pas connu de Jésus."
+     "sous_titre": "Par la grâce, par la foi"
     },
     {
-     "texte": "La foi vraie produit une vie qui change, même imparfaite."
+     "texte": "Éphésiens 2:8-9 dit : « Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie. » Un don ne se gagne pas. On le reçoit. Si un père offre une moto à son fils pour son anniversaire, le fils ne peut pas dire : « Je l'ai méritée. » Il dit : « Merci. » Le salut est ce don. Nous n'avons rien payé, et nous ne pouvons rien payer."
     },
     {
-     "texte": "Lisons Hébreux 12:5-11 et 1 Corinthiens 3:11-15. Il le corrige comme un père. Les œuvres sont éprouvées : certaines brûlent, mais le croyant est sauvé, comme au travers du feu."
+     "verset": "Éphésiens 2:8-9"
     },
     {
-     "texte": "Le péché d'un croyant a des conséquences, mais n'annule pas sa naissance."
+     "sous_titre": "Si le salut commence par Dieu, il tient par Dieu"
     },
     {
-     "texte": "Lisons Philippiens 1:6 et 1 Jean 5:13. Pour que nous sachions que nous avons la vie éternelle. Celui qui a commencé en nous une bonne œuvre la rendra parfaite."
+     "texte": "Réfléchissons. Si je n'ai pas pu me sauver moi-même au départ, comment pourrais-je me garder sauvé par mes seuls efforts ? Paul dit aux Galates : « Êtes-vous tellement dépourvus de sens ? Après avoir commencé par l'Esprit, voulez-vous maintenant finir par la chair ? » (Galates 3:3). Dieu qui commence est aussi celui qui continue. Tite 3:5 dit : « Il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde. » La base de notre salut n'est pas notre fidélité, mais sa miséricorde."
     },
     {
-     "texte": "Prier ensemble pour celui qui doute, et lui proposer de remettre sa vie à Christ s'il n'est pas sûr d'avoir vraiment cru."
+     "verset": "Tite 3:5"
+    },
+    {
+     "sous_titre": "La paix avec Dieu"
+    },
+    {
+     "texte": "« Étant donc justifiés par la foi, nous avons la paix avec Dieu par notre Seigneur Jésus-Christ » (Romains 5:1). Justifié veut dire déclaré juste devant Dieu, comme si on n'avait jamais péché, à cause de ce que Christ a fait sur la croix. Notre paix ne dépend pas de notre humeur du jour. Elle dépend de l'œuvre terminée de Christ. Quand il a dit sur la croix : « Tout est accompli » (Jean 19:30), il a voulu dire exactement cela."
+    },
+    {
+     "verset": "Romains 5:1"
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "Dans la main de Jésus et dans la main du Père",
+   "references": [
+    "Jean 5:24",
+    "Jean 10:27-30",
+    "Jean 6:37"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Il est passé de la mort à la vie"
+    },
+    {
+     "texte": "Jésus dit : « En vérité, en vérité, je vous le dis, celui qui écoute ma parole, et qui croit à celui qui m'a envoyé, a la vie éternelle et ne vient point en jugement, mais il est passé de la mort à la vie » (Jean 5:24). Remarquez le temps du verbe : il a la vie éternelle. Au présent. Il ne dit pas : « il l'aura peut-être s'il se tient bien ». Et il est déjà passé de la mort à la vie. Ce passage est un événement fait, non un sentiment qui monte et descend."
+    },
+    {
+     "verset": "Jean 5:24"
+    },
+    {
+     "sous_titre": "Personne ne peut les ravir"
+    },
+    {
+     "texte": "Jean 10:27-30 est un des plus beaux textes. Jésus dit : « Mes brebis entendent ma voix ; je les connais, et elles me suivent. Je leur donne la vie éternelle ; et elles ne périront jamais, et personne ne les ravira de ma main. Mon Père, qui me les a données, est plus grand que tous ; et personne ne peut les ravir de la main de mon Père. » Voyez : deux mains. La main du Fils et la main du Père. Une brebis est tenue deux fois. Aucun voleur, aucun démon, aucun malheur, aucune mauvaise pensée ne peut la sortir de là."
+    },
+    {
+     "verset": "Jean 10:27-30"
+    },
+    {
+     "texte": "Imaginons un petit enfant qui traverse la rue avec son père. Si c'est l'enfant qui tient la main du père, il peut lâcher et se perdre. Mais si c'est le père qui serre la main de l'enfant, même si l'enfant se débat, le père ne le lâche pas. Le salut est comme cette seconde situation : c'est Dieu qui nous tient. Notre prise est faible, la sienne est solide."
+    },
+    {
+     "sous_titre": "Il ne met pas dehors celui qui vient"
+    },
+    {
+     "texte": "Jésus promet aussi : « Je ne mettrai pas dehors celui qui vient à moi » (Jean 6:37). Il ne nous chasse pas à cause de nos fautes. Il ne claque pas la porte au premier faux pas. Il a dit ces mots pour ceux qui viennent à lui, et il les tient."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Le sceau, le gage et la promesse",
+   "references": [
+    "Éphésiens 1:13-14",
+    "Romains 8:15-17",
+    "Romains 8:38-39",
+    "Philippiens 1:6",
+    "1 Pierre 1:3-5",
+    "2 Timothée 1:12"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Le Saint-Esprit est un sceau"
+    },
+    {
+     "texte": "Éphésiens 1:13-14 dit que, après avoir cru, vous avez été « scellés du Saint-Esprit qui avait été promis, lequel est un gage de notre héritage ». Un sceau marque que quelque chose appartient à quelqu'un. Au marché, un commerçant met sa marque sur ses sacs. Un gage, c'est un acompte, une première part qui garantit que le reste viendra. Le Saint-Esprit en nous est la marque de Dieu : « Celui-ci m'appartient. » Et il est l'acompte de ce que nous recevrons pleinement dans le ciel."
+    },
+    {
+     "verset": "Éphésiens 1:13-14"
+    },
+    {
+     "sous_titre": "L'Esprit rend témoignage"
+    },
+    {
+     "texte": "« Vous avez reçu un Esprit d'adoption, par lequel nous crions : Abba ! Père ! L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu » (Romains 8:15-16). Beaucoup de croyants ressentent, au fond d'eux, une certitude paisible : « Dieu est mon Père. » Cette voix intérieure s'accorde avec la Parole. Elle n'est pas faite de peur. Elle est une paix simple."
+    },
+    {
+     "verset": "Romains 8:15-17"
+    },
+    {
+     "sous_titre": "Rien ne peut nous séparer"
+    },
+    {
+     "texte": "Paul écrit : « J'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur » (Romains 8:38-39). Faisons la liste : la mort, les esprits mauvais, la maladie, le chômage, la peur de demain, les malédictions dont on nous menace, nos propres fautes. « Aucune autre créature » : nous-mêmes en faisons partie. Rien dans cette liste n'est plus fort que l'amour de Dieu."
+    },
+    {
+     "verset": "Romains 8:38-39"
+    },
+    {
+     "sous_titre": "Gardés par la puissance de Dieu"
+    },
+    {
+     "texte": "Pierre dit que nous avons un héritage « qui ne se peut ni corrompre, ni souiller, ni flétrir, réservé dans les cieux, à vous qui, par la puissance de Dieu, êtes gardés par la foi pour le salut » (1 Pierre 1:4-5). Paul dit : « Je sais en qui j'ai cru, et je suis persuadé qu'il a la puissance de garder mon dépôt jusqu'à ce jour-là » (2 Timothée 1:12). Et : « Celui qui a commencé en vous cette bonne œuvre la rendra parfaite pour le jour de Jésus-Christ » (Philippiens 1:6). Dieu ne commence pas un travail pour l'abandonner à moitié."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Une foi vraie produit une vie qui change",
+   "references": [
+    "Romains 6:1-6",
+    "Matthieu 7:21-23",
+    "1 Jean 2:3-6",
+    "1 Jean 2:19",
+    "Jean 15:5-8",
+    "2 Corinthiens 5:17"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Dire « Seigneur, Seigneur » ne suffit pas"
+    },
+    {
+     "texte": "Jésus dit : « Ceux qui me disent : Seigneur, Seigneur ! n'entreront pas tous dans le royaume des cieux, mais celui-là seul qui fait la volonté de mon Père » (Matthieu 7:21). Il y a des gens qui disent des mots religieux, qui vont à l'église, qui chantent, qui connaissent des versets, mais qui n'ont jamais livré leur cœur à Christ. Ils pensent être sauvés, mais Jésus dit qu'il ne les a jamais connus (Matthieu 7:23). Ce n'est pas un croyant qui a perdu son salut : c'est quelqu'un qui ne l'a jamais reçu."
+    },
+    {
+     "verset": "Matthieu 7:21-23"
+    },
+    {
+     "sous_titre": "Une nouvelle création"
+    },
+    {
+     "texte": "« Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées ; voici, toutes choses sont devenues nouvelles » (2 Corinthiens 5:17). Quand on est vraiment né de nouveau, quelque chose a changé au dedans, même si c'est encore petit. On commence à haïr le péché qu'on aimait. On a faim de la Parole. On veut plaire à Dieu. Romains 6:1-6 dit que nous avons été unis à Christ dans sa mort et sa résurrection, pour marcher en nouveauté de vie. Un vrai croyant peut tomber, mais il ne se plaît plus dans le péché comme avant."
+    },
+    {
+     "verset": "Romains 6:1-6"
+    },
+    {
+     "sous_titre": "Ceux qui s'éloignent"
+    },
+    {
+     "texte": "Jean écrit à propos de certains qui avaient quitté l'église : « Ils sont sortis du milieu de nous, mais ils n'étaient pas des nôtres ; car s'ils eussent été des nôtres, ils seraient demeurés avec nous » (1 Jean 2:19). Quand quelqu'un s'éloigne totalement et ne revient jamais, nous devons prier pour lui avec amour, mais aussi garder cette parole en tête : parfois, celui qui est parti n'avait jamais vraiment cru. Nous ne pouvons pas lire dans le cœur des gens. Dieu seul sait. C'est pour cela que nous prions et que nous espérons leur retour, comme le père du fils prodigue."
+    },
+    {
+     "sous_titre": "Le fruit prouve la vie"
+    },
+    {
+     "texte": "Jésus dit : « Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit » (Jean 15:5). Le fruit n'est pas ce qui nous sauve, il montre qu'on est lié à la vigne. Jean écrit : « Si nous gardons ses commandements, par là nous savons que nous l'avons connu » (1 Jean 2:3). Un arbre de manguier ne fait pas des mangues pour devenir manguier : il en fait parce qu'il l'est déjà. De même, un croyant porte du fruit parce qu'il a la vie de Christ. Jacques dit : « La foi, si elle n'a pas les œuvres, est morte en elle-même » (Jacques 2:17). Le fruit peut être petit, lent, imparfait. Mais il y en a."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Quand le croyant tombe : se relever",
+   "references": [
+    "1 Jean 1:9",
+    "1 Jean 2:1-2",
+    "Hébreux 12:5-11",
+    "1 Corinthiens 3:11-15",
+    "Proverbes 24:16"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un avocat auprès du Père"
+    },
+    {
+     "texte": "Jean écrit ses lettres « afin que vous ne péchiez point ». Puis il ajoute : « Et si quelqu'un a péché, nous avons un avocat auprès du Père, Jésus-Christ le juste » (1 Jean 2:1). Un croyant qui tombe n'est pas jeté dehors : il a un défenseur qui plaide pour lui. Et le chemin est clair : « Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité » (1 Jean 1:9). Confesser, c'est dire à Dieu la vérité, sans excuse et sans cacher, puis recevoir le pardon. Il est fidèle, il tient parole."
+    },
+    {
+     "verset": "1 Jean 1:9"
+    },
+    {
+     "sous_titre": "Un père qui corrige"
+    },
+    {
+     "texte": "Le péché d'un croyant a des conséquences. Hébreux 12:5-11 dit : « Le Seigneur châtie celui qu'il aime, et il frappe de la verge tous ceux qu'il reconnaît pour ses fils. » Un père qui ne corrige pas son enfant ne l'aime pas. Dieu nous reprend par sa Parole, par notre conscience, par un frère qui nous parle, par les conséquences de nos actes. Cette correction n'est pas une condamnation. Elle est le signe que nous sommes ses enfants, et son but est de nous rendre meilleurs, « afin que nous participions à sa sainteté » (Hébreux 12:10)."
+    },
+    {
+     "verset": "Hébreux 12:5-11"
+    },
+    {
+     "sous_titre": "Les œuvres seront éprouvées"
+    },
+    {
+     "texte": "Paul dit que chacun bâtit sur le fondement qui est Christ. Le jour viendra où le feu éprouvera l'œuvre de chacun. « Si l'œuvre bâtie par quelqu'un sur le fondement subsiste, il recevra une récompense. Si l'œuvre de quelqu'un est consumée, il perdra sa récompense ; pour lui, il sera sauvé, mais comme au travers du feu » (1 Corinthiens 3:14-15). Ainsi, les œuvres inutiles brûlent, mais la personne est sauvée. Cela nous encourage à bien vivre, car il y a une récompense, et cela nous rassure : notre salut ne repose pas sur la qualité de notre travail."
+    },
+    {
+     "verset": "1 Corinthiens 3:11-15"
+    },
+    {
+     "sous_titre": "Pierre a renié, mais Jésus l'a relevé"
+    },
+    {
+     "texte": "Jésus avait dit à Pierre : « J'ai prié pour toi, afin que ta foi ne défaille point ; et toi, quand tu seras converti, affermis tes frères » (Luc 22:32). Pierre a quand même renié Jésus trois fois. Il a pleuré amèrement. Après la résurrection, Jésus l'a rencontré au bord du lac et lui a demandé trois fois : « M'aimes-tu ? » Puis il lui a confié ses brebis : « Pais mes agneaux » (Jean 21:15). Pierre n'a pas perdu sa place. Il est devenu un des piliers de l'Église. Comme dit Proverbes 24:16 : « Sept fois le juste tombe, et il se relève. »"
+    },
+    {
+     "sous_titre": "Le fils prodigue est resté un fils"
+    },
+    {
+     "texte": "Dans la parabole de Luc 15:11-24, le fils s'en va, dépense tout, finit par garder des cochons. Mais même dans la boue, il est toujours le fils de son père. Quand il revient, « son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa » (Luc 15:20). Il n'a pas été adopté une deuxième fois. Il a seulement été accueilli de nouveau. Si tu es éloigné de Dieu, ne dis pas : « C'est fini pour moi. » Rentre à la maison. Ton Père t'attend."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Comment être sûr, et comment aider celui qui doute",
+   "references": [
+    "1 Jean 5:11-13",
+    "Romains 10:9-10",
+    "Apocalypse 3:20",
+    "Romains 8:16"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Écrit pour que vous sachiez"
+    },
+    {
+     "texte": "1 Jean 5:13 dit : « Je vous ai écrit ces choses, afin que vous sachiez que vous avez la vie éternelle, vous qui croyez au nom du Fils de Dieu. » Dieu veut que nous soyons sûrs. Il ne veut pas que nous restions dans le doute. Et le verset précédent est simple : « Celui qui a le Fils a la vie ; celui qui n'a pas le Fils de Dieu n'a pas la vie » (1 Jean 5:12). La question n'est pas : « Ai-je assez fait ? » mais : « Ai-je le Fils ? »"
+    },
+    {
+     "verset": "1 Jean 5:11-13"
+    },
+    {
+     "sous_titre": "Si tu n'es pas sûr d'avoir vraiment cru"
+    },
+    {
+     "texte": "Peut-être as-tu prononcé une prière un jour sans bien comprendre. Ou tu as vécu une cérémonie, un baptême, une confirmation, sans jamais mettre toute ta confiance en Christ. Dans ce cas, ne reste pas dans l'incertitude. Tu peux le faire maintenant. « Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé » (Romains 10:9). Dis-lui avec tes mots : « Seigneur Jésus, je reconnais que je suis pécheur. Je crois que tu es mort pour moi et que tu es ressuscité. Je te reçois comme Sauveur et Seigneur. » Jésus dit : « Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui » (Apocalypse 3:20)."
+    },
+    {
+     "verset": "Romains 10:9-10"
+    },
+    {
+     "sous_titre": "Comment accompagner un frère qui doute"
+    },
+    {
+     "texte": "Quand quelqu'un nous dit : « Je ne sais plus si je suis sauvé », ne le grondons pas. Écoutons-le d'abord. Demandons-lui : « Peux-tu me raconter ce qui te trouble ? » Lisons avec lui Jean 5:24 et 1 Jean 5:13. Aidons-le à voir la différence entre ses sentiments et la promesse de Dieu. Prions avec lui. Si sa vie s'est éloignée de Dieu, parlons avec douceur de la repentance et du retour. Si on a un doute sur sa conversion, proposons-lui de remettre sa vie à Christ. Ne le laissons pas seul avec ses pensées."
+    },
+    {
+     "sous_titre": "Éviter deux pièges"
+    },
+    {
+     "texte": "Ne disons pas à tout le monde : « Tu es sûrement sauvé » sans savoir. Ce serait de la légèreté. Ne disons pas non plus : « Tu as perdu ton salut » à celui qui est tombé, ce serait de la dureté. Nous pouvons dire : « Tu as la promesse de Dieu. Voyons ce que tu as à faire : te confesser, te relever, revenir à Dieu. » Voilà la voie de la grâce, qui rassure sans endormir."
+    }
+   ]
+  },
+  {
+   "numero": "8",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Le salut est l'œuvre de Dieu, sûr entre ses mains. Les vrais croyants portent du fruit, imparfait mais réel. Celui qui doute peut remettre sa vie à Christ et se reposer sur sa Parole."
+     "texte": "Le salut est l'œuvre de Dieu, sûr entre ses mains. Celui qui croit en Christ a la vie éternelle dès maintenant, et personne ne peut l'arracher de la main du Père. Les vrais croyants portent du fruit, imparfait mais réel. Quand nous tombons, nous confessons, nous nous relevons, et Dieu nous pardonne. Celui qui doute peut remettre sa vie à Christ aujourd'hui et se reposer sur sa Parole."
     },
     {
      "verset": "Jean 5:24"
@@ -100,7 +341,7 @@
    ],
    "reponse": 1,
    "explication": "Elle dépend de la fidélité de Dieu et de l'œuvre de Christ (Jean 10:28-29).",
-   "section": "1"
+   "section": "3"
   },
   {
    "question": "Croire que le salut ne se perd pas donne le droit de pécher : vrai ou faux ?",
@@ -119,15 +360,102 @@
     "Faux"
    ],
    "reponse": 0,
-   "explication": "Matthieu 7:21-23 ; 1 Jean 2:19.",
-   "section": "1"
+   "explication": "Matthieu 7:21-23 ; 1 Jean 2:19. Dieu seul connaît les cœurs.",
+   "section": "5"
+  },
+  {
+   "question": "Selon Éphésiens 2:8-9, comment sommes-nous sauvés ?",
+   "choix": [
+    "Par nos œuvres",
+    "Par la grâce, au moyen de la foi",
+    "Par nos efforts de sainteté"
+   ],
+   "reponse": 1,
+   "explication": "Le salut est le don de Dieu, afin que personne ne se glorifie.",
+   "section": "2"
+  },
+  {
+   "question": "Combien de mains tiennent la brebis de Jésus, d'après Jean 10:28-29 ?",
+   "choix": [
+    "Aucune",
+    "Celle de Jésus et celle du Père",
+    "Seulement la sienne"
+   ],
+   "reponse": 1,
+   "explication": "Personne ne peut les ravir de la main du Fils ni de la main du Père.",
+   "section": "3"
+  },
+  {
+   "question": "À quoi sert le Saint-Esprit reçu à la conversion, selon Éphésiens 1:13-14 ?",
+   "choix": [
+    "De sceau et de gage de notre héritage",
+    "De décoration",
+    "D'outil pour obtenir des miracles"
+   ],
+   "reponse": 0,
+   "explication": "Le Saint-Esprit marque que nous appartenons à Dieu et garantit notre héritage.",
+   "section": "4"
+  },
+  {
+   "question": "Que doit faire un croyant qui est tombé dans le péché, selon 1 Jean 1:9 ?",
+   "choix": [
+    "Se cacher de Dieu",
+    "Confesser son péché, car Dieu est fidèle pour pardonner",
+    "Attendre d'être parfait pour prier"
+   ],
+   "reponse": 1,
+   "explication": "Dieu est fidèle et juste pour nous pardonner et nous purifier.",
+   "section": "6"
+  },
+  {
+   "question": "Pierre a renié Jésus trois fois, et Jésus l'a rejeté pour toujours : vrai ou faux ?",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "reponse": 1,
+   "explication": "Jésus l'a relevé et lui a confié ses brebis (Jean 21:15-17).",
+   "section": "6"
+  },
+  {
+   "question": "Qu'est-ce que la correction de Dieu dans Hébreux 12:6 ?",
+   "choix": [
+    "Un signe qu'il nous rejette",
+    "Un signe qu'il nous aime comme ses fils",
+    "Une punition éternelle"
+   ],
+   "reponse": 1,
+   "explication": "Le Seigneur châtie celui qu'il aime.",
+   "section": "6"
+  },
+  {
+   "question": "Que dit 1 Jean 5:13 sur la raison pour laquelle ces choses sont écrites ?",
+   "choix": [
+    "Pour que nous doutions",
+    "Pour que nous sachions que nous avons la vie éternelle",
+    "Pour que nous ayons peur"
+   ],
+   "reponse": 1,
+   "explication": "Dieu veut que nous soyons sûrs de notre salut.",
+   "section": "7"
+  },
+  {
+   "question": "Un croyant qui doute doit rester seul et patienter : vrai ou faux ?",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "reponse": 1,
+   "explication": "Il faut l'écouter, lire avec lui la Parole, prier et l'accompagner.",
+   "section": "7"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
-  "Apprends par cœur Jean 5:24.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Lis Jean 10:27-30 trois fois, lentement. Écris en une phrase ce que ce passage te dit sur la main de Dieu.",
+  "Prends un moment seul. Dis à Dieu tout ce qui te pèse, sans rien cacher, puis lis 1 Jean 1:9 et remercie-le pour son pardon.",
+  "Si tu n'es pas sûr d'avoir vraiment remis ta vie à Christ, prie avec Romains 10:9. Puis dis-le à un responsable de ton église.",
+  "Pense à quelqu'un qui s'est éloigné du Seigneur. Prie pour lui chaque jour cette semaine, et envoie-lui un message simple et gentil.",
+  "Apprends par cœur Jean 5:24 et parle de ce que tu as découvert à une personne de confiance."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

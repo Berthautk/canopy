@@ -7,74 +7,341 @@
  "resume": "Comment un mari aime, honore et écoute sa femme selon la Bible.",
  "image": "/assets/personnages/famille-lit-la-bible.webp",
  "verset_de_base": "1 Pierre 3:7",
- "lecture_minutes": 6,
+ "lecture_minutes": 24,
  "objectifs": [
-  "Comprendre le thème : Hommes de vérité.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre ce que la Bible demande au mari : aimer, honorer, écouter et rester fidèle.",
+  "Voir le lien entre la manière dont un mari traite sa femme et la vie de prière de sa maison.",
+  "Reconnaître les paroles et les habitudes qui blessent l'épouse, et les remplacer par des actes d'amour.",
+  "Prendre des décisions précises pour devenir un homme de vérité dans son foyer."
  ],
- "introduction": "On entend souvent : « La femme doit obéir. L'homme décide. » Ou : « Ce qu'une femme veut, c'est de beaux habits. » La Bible dit autre chose. Un homme de vérité est celui qui reconnaît la valeur de sa femme et la traite avec amour et honneur.",
+ "introduction": "On entend souvent : « La femme doit obéir. L'homme décide. » Ou : « Ce que veut une femme, c'est de beaux habits et de l'argent. » Ou encore : « Un homme qui écoute sa femme n'est pas un homme. » Ces phrases sont très répandues, dans les maisons, au marché, dans les bars, et parfois aussi à l'église.\n\nLa Bible dit autre chose. Elle appelle « homme de vérité » celui qui reconnaît la vraie valeur de sa femme et la traite avec amour et honneur. Pierre va même plus loin : il dit que le mari qui traite mal sa femme gêne ses propres prières. Cela veut dire que notre manière de vivre à la maison touche notre relation avec Dieu.\n\nDans cet enseignement, nous allons parler surtout aux maris, aux jeunes qui se préparent au mariage, et aussi aux femmes qui veulent comprendre ce que Dieu attend de leur mari. Nous verrons ce que veut dire aimer sans s'aigrir, honorer, écouter, rester fidèle, et ce que Dieu pense de l'infidélité, de la polygamie et du divorce. Ce n'est pas un enseignement contre les hommes. C'est un enseignement pour des maisons bénies.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Aimer et ne pas s'aigrir",
+   "titre": "Aimer, et ne pas s'aigrir",
    "references": [
     "Colossiens 3:19",
+    "Éphésiens 5:25",
     "Éphésiens 5:28-29"
    ],
    "blocs": [
     {
-     "texte": "Lisons Colossiens 3:19. Aimez vos femmes et ne vous aigrissez pas contre elles. L'amertume, la dureté et la colère s'installent facilement dans un foyer."
+     "sous_titre": "Un ordre simple et difficile"
     },
     {
-     "texte": "Les cris, les coups, le silence méprisant, la jalousie : l'amour ne s'aigrit pas."
+     "texte": "Paul écrit : « Maris, aimez vos femmes, et ne vous aigrissez pas contre elles. » Il ne dit pas : « Faites-vous obéir. » Il ne dit pas : « Faites-vous craindre. » Il dit : « Aimez. » Et il ajoute un avertissement : « Ne vous aigrissez pas. » L'aigreur, c'est un cœur devenu amer, comme un fruit qui a mal tourné. Elle s'installe petit à petit : un reproche gardé, une dispute qui n'a jamais été réglée, une blessure dont on n'a jamais parlé. Un jour, le mari ne parle plus à sa femme qu'avec des cris ou avec du mépris."
     },
     {
-     "texte": "Lisons Éphésiens 5:28-29. Une liste concrète : écouter, aider à la maison, parler avec respect, passer du temps, être fidèle, prier ensemble, consulter pour les décisions."
+     "verset": "Colossiens 3:19"
     },
     {
-     "texte": "Aider la personne à passer des idées aux actes. Faire choisir une chose pour cette semaine."
+     "sous_titre": "Les formes de l'aigreur"
+    },
+    {
+     "texte": "Les cris, les coups, le silence méprisant, la jalousie, les menaces : voilà des formes d'aigreur. Beaucoup de maris pensent : « Je n'ai jamais frappé ma femme, donc je suis un bon mari. » Mais un silence de plusieurs jours, un regard qui rabaisse, des mots comme « tu ne sers à rien », font aussi très mal. Pense à une maison où le mari rentre du travail fatigué. Sa femme lui parle de sa journée. Il ne lève pas les yeux de son téléphone et dit : « Laisse-moi tranquille. » Cela se répète chaque jour. Après quelques mois, elle ne lui parle plus. Il pense : « Elle est calme. » Elle est seulement triste."
+    },
+    {
+     "sous_titre": "Aimer comme son propre corps"
+    },
+    {
+     "texte": "Lisons Éphésiens 5:28-29. Paul dit : « Les maris doivent aimer leurs femmes comme leurs propres corps. Celui qui aime sa femme s'aime lui-même. Car jamais personne n'a haï sa propre chair ; mais il la nourrit et en prend soin, comme Christ le fait pour l'Église. » Quand tu as faim, tu manges. Quand tu as mal à la dent, tu cherches un remède. Tu prends soin de ton corps. Dieu demande de prendre soin de ta femme avec le même sérieux. Si elle est malade, tu cherches le médecin. Si elle est fatiguée, tu l'aides. Si elle est triste, tu l'écoutes."
+    },
+    {
+     "verset": "Éphésiens 5:28-29"
+    },
+    {
+     "verset": "Éphésiens 5:25"
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Honorer sa femme",
+   "titre": "L'amour se voit dans les actes",
    "references": [
-    "1 Pierre 3:7",
-    "Proverbes 12:4",
-    "Proverbes 31:28-30",
-    "Malachie 2:13-16",
-    "Proverbes 5:15-20"
+    "Jean 13:14-15",
+    "Proverbes 18:13",
+    "Jacques 1:19",
+    "Proverbes 12:15"
    ],
    "blocs": [
     {
-     "texte": "Lisons 1 Pierre 3:7. Avec connaissance, la traitant avec honneur comme le vase le plus faible et cohéritière de la grâce de la vie, afin que ses prières ne soient pas empêchées."
+     "sous_titre": "Une liste concrète"
     },
     {
-     "texte": "Un mari qui méprise sa femme gêne sa propre prière. L'honneur se voit dans les actes."
+     "texte": "L'amour n'est pas seulement un sentiment. Il se voit dans des choses précises. Voici quelques exemples. Écouter ta femme quand elle parle, sans l'interrompre. Aider à la maison : porter l'eau, s'occuper des enfants, préparer un repas de temps en temps. Lui parler avec respect, même quand tu es en colère. Passer du temps avec elle, pas seulement le dimanche. Rester fidèle. Prier avec elle. La consulter avant de prendre les décisions importantes. Chacune de ces choses est simple, mais ensemble elles bâtissent une maison solide."
     },
     {
-     "texte": "Lisons Proverbes 12:4 et Proverbes 31:28-30. Elle est la couronne de son mari. Ses enfants et son mari la louent. La grâce est trompeuse, la beauté vaine, mais la femme qui craint l'Éternel sera louée."
+     "sous_titre": "Savoir écouter"
     },
     {
-     "texte": "Reconnaître et dire en public la valeur de sa femme."
+     "texte": "Proverbes dit : « Celui qui répond avant d'avoir écouté fait un acte de folie et s'attire la confusion. » Et Jacques : « Que tout homme soit prompt à écouter, lent à parler. » Beaucoup d'hommes pensent que l'écoute est faite pour les femmes. Mais la Bible dit que l'homme sage écoute. Écouter, ce n'est pas seulement se taire en attendant son tour. C'est regarder la personne, poser une question, répéter ce qu'on a compris : « Si je comprends bien, tu as eu peur parce que… » La femme qui se sent écoutée respire. Elle se sent aimée."
     },
     {
-     "texte": "Lisons Malachie 2:13-16 et Proverbes 5:15-20. Dieu hait la répudiation et la trahison de l'épouse de sa jeunesse. Se réjouir de la femme de sa jeunesse."
+     "verset": "Proverbes 18:13"
     },
     {
-     "texte": "Parler franchement de l'infidélité, de la polygamie, des maîtresses : ce que Dieu dit ne change pas."
+     "verset": "Jacques 1:19"
+    },
+    {
+     "verset": "Proverbes 12:15"
+    },
+    {
+     "sous_titre": "Servir comme Jésus"
+    },
+    {
+     "texte": "Jésus, la veille de sa mort, lave les pieds de ses disciples et dit : « Je vous ai donné l'exemple, afin que vous fassiez comme je vous ai fait. » Si le Maître sert, le mari peut servir. Prenons le cas d'un homme, appelons-le Emmanuel. Sa femme rentre du marché très fatiguée, avec les courses sur la tête. Au lieu de s'asseoir pour attendre le repas, il se lève, prend les sacs, met de l'eau à chauffer, joue avec les enfants. Ses voisins se moquent un peu de lui. Mais sa femme sait qu'elle est aimée, et ses enfants apprennent ce qu'est un homme."
+    },
+    {
+     "verset": "Jean 13:14-15"
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "Honorer sa femme : la prière en dépend",
+   "references": [
+    "1 Pierre 3:7",
+    "Matthieu 5:23-24",
+    "Psaume 66:18"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Vivre avec connaissance"
+    },
+    {
+     "texte": "Lisons 1 Pierre 3:7. « Maris, vivez avec vos femmes en reconnaissant que la femme est un vase plus faible, et traitez-les avec honneur, comme devant aussi hériter avec vous de la grâce de la vie, afin que rien ne mette obstacle à vos prières. » Pierre dit d'abord : « vivre avec connaissance ». Cela veut dire connaître sa femme : ses peurs, ses espoirs, ses fatigues, ses joies, ce qui la blesse. Beaucoup de couples vivent trente ans ensemble sans vraiment se connaître. Demande-lui : « Qu'est-ce qui te pèse en ce moment ? » Et écoute vraiment la réponse."
+    },
+    {
+     "verset": "1 Pierre 3:7"
+    },
+    {
+     "sous_titre": "Un vase plus faible, mais aussi héritier"
+    },
+    {
+     "texte": "Quand Pierre parle d'un « vase plus faible », il parle surtout de la force du corps et de la vulnérabilité. Cela ne veut pas dire moins intelligente ni moins précieuse. Un vase fragile est souvent le plus beau : on le range avec soin, on ne le jette pas. Et Pierre ajoute tout de suite : « cohéritière de la grâce de la vie ». La femme chrétienne reçoit de Dieu le même héritage que son mari. Devant Dieu, ils sont égaux."
+    },
+    {
+     "sous_titre": "Des prières empêchées"
+    },
+    {
+     "texte": "Le plus fort est la fin du verset : « afin que rien ne mette obstacle à vos prières. » Un mari qui méprise sa femme, la bat, la trompe ou lui parle durement, gêne sa propre prière. Il peut chanter à l'église, lever les mains, jeûner, mais sa relation avec Dieu est abîmée. Le psalmiste dit : « Si j'avais conçu l'iniquité dans mon cœur, le Seigneur ne m'aurait point écouté. » Et Jésus dit : si tu te souviens que ton frère a quelque chose contre toi, va d'abord te réconcilier. Si cela est vrai pour un frère, combien plus pour l'épouse avec qui tu partages ta maison. Quand un homme vient demander pardon à sa femme, il se rapproche de Dieu."
+    },
+    {
+     "verset": "Matthieu 5:23-24"
+    },
+    {
+     "verset": "Psaume 66:18"
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "La valeur de la femme selon la Bible",
+   "references": [
+    "Proverbes 12:4",
+    "Proverbes 18:22",
+    "Proverbes 31:28-30",
+    "Ecclésiaste 9:9"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Une couronne pour son mari"
+    },
+    {
+     "texte": "Proverbes dit : « Une femme vertueuse est la couronne de son mari. » Une couronne se porte avec fierté, on la protège. Un mari qui a une femme vertueuse peut marcher la tête haute. Proverbes ajoute : « Celui qui trouve une femme trouve le bonheur, c'est une grâce qu'il obtient de l'Éternel. » Dans la Bible, une épouse est un cadeau de Dieu, pas un fardeau ni une domestique."
+    },
+    {
+     "verset": "Proverbes 12:4"
+    },
+    {
+     "verset": "Proverbes 18:22"
+    },
+    {
+     "sous_titre": "Reconnaître et dire sa valeur"
+    },
+    {
+     "texte": "À la fin de Proverbes 31, il est écrit : « Ses fils se lèvent et la disent heureuse, son mari aussi, et il la loue. » Louer, c'est dire du bien à voix haute. Beaucoup de femmes passent leur vie à travailler dans l'ombre, à préparer, laver, cultiver, vendre, élever les enfants, et ne reçoivent jamais un « merci ». Un mari qui dit en public : « Ma femme est une femme de valeur », donne à sa femme une grande joie. Le même texte dit : « La grâce est trompeuse, et la beauté est vaine ; la femme qui craint l'Éternel est celle qui sera louée. » La vraie beauté est la crainte de Dieu."
+    },
+    {
+     "verset": "Proverbes 31:28-30"
+    },
+    {
+     "sous_titre": "Ce que veut vraiment une femme"
+    },
+    {
+     "texte": "Certains pensent que ce que veut une femme, c'est de beaux habits, de l'argent et des cadeaux. Un cadeau est agréable. Mais le plus grand besoin d'une femme est d'être aimée, respectée, écoutée, en sécurité. Elle a besoin de savoir que son mari est fidèle, qu'il sera là dans la maladie, qu'il ne la quittera pas quand elle vieillira. Il faut le demander à sa propre épouse plutôt que de supposer. Beaucoup d'hommes seraient surpris de ses réponses."
+    },
+    {
+     "sous_titre": "Jouir de la vie avec elle"
+    },
+    {
+     "texte": "L'Ecclésiaste dit : « Jouis de la vie avec la femme que tu aimes, pendant tous les jours de ta vie de vanité. » Dieu veut que les époux profitent de la vie ensemble : rire, manger ensemble, se promener, faire des projets. Pas seulement supporter les difficultés."
+    },
+    {
+     "verset": "Ecclésiaste 9:9"
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Rester fidèle : la parole de Dieu sur l'infidélité",
+   "references": [
+    "Proverbes 5:15-20",
+    "Malachie 2:13-16",
+    "Hébreux 13:4",
+    "Matthieu 5:27-28",
+    "Job 31:1",
+    "Proverbes 6:32"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Boire à sa propre source"
+    },
+    {
+     "texte": "Proverbes 5 parle de façon très imagée : « Bois les eaux de ta citerne, les eaux qui coulent du milieu de ton puits. » Et plus loin : « Que ta source soit bénie, et fais ta joie de la femme de ta jeunesse. » Dieu veut que le mari trouve sa joie auprès de sa femme. Il ne dit pas : « Supporte-la. » Il dit : « Fais ta joie d'elle. » Il invite à rester enthousiaste de son épouse, même après des années."
+    },
+    {
+     "verset": "Proverbes 5:15-20"
+    },
+    {
+     "sous_titre": "Dieu hait la trahison"
+    },
+    {
+     "texte": "Dans Malachie, Dieu refuse les offrandes de ceux qui ont trahi la femme de leur jeunesse : « L'Éternel a été témoin entre toi et la femme de ta jeunesse, à laquelle tu es infidèle, bien qu'elle soit ta compagne et la femme de ton alliance. » Dieu voit chaque promesse de mariage. Il dit aussi : « Je hais la répudiation, dit l'Éternel. » Il ne s'agit pas de condamner les personnes blessées, mais de montrer le sérieux de la fidélité à Dieu."
+    },
+    {
+     "verset": "Malachie 2:13-16"
+    },
+    {
+     "sous_titre": "Le mariage doit être honoré"
+    },
+    {
+     "texte": "Hébreux dit : « Que le mariage soit honoré de tous, et le lit conjugal exempt de souillure. » Jésus va au cœur : « Quiconque regarde une femme pour la convoiter a déjà commis l'adultère avec elle dans son cœur. » L'infidélité commence par les yeux et par les pensées. Job dit : « J'avais fait un pacte avec mes yeux. » Un mari qui veut rester fidèle protège ses yeux, évite les situations dangereuses, et se tient à distance des tentations."
+    },
+    {
+     "verset": "Hébreux 13:4"
+    },
+    {
+     "verset": "Matthieu 5:27-28"
+    },
+    {
+     "verset": "Job 31:1"
+    },
+    {
+     "sous_titre": "Maîtresses et secrets"
+    },
+    {
+     "texte": "Parlons franchement. Dans beaucoup de milieux, on pense qu'un homme important a une ou plusieurs maîtresses, que c'est normal, que c'est un signe de réussite. La Bible n'est pas d'accord. Proverbes dit que celui qui commet l'adultère est dépourvu de sens et qu'il se perd lui-même (Proverbes 6:32). Ce que Dieu dit ne change pas selon la mode ou la coutume. Les secrets ne restent pas cachés : ils détruisent la confiance, font souffrir la femme et les enfants, apportent du chagrin et de la honte. Si tu es tombé dans cela, la porte du pardon est ouverte : confesse à Dieu, romps avec cette relation, demande pardon à ta femme, et cherche un frère mûr qui t'accompagne."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "La polygamie et les maisons divisées",
+   "references": [
+    "Genèse 2:24",
+    "Matthieu 19:4-6",
+    "Genèse 16:1-6",
+    "Genèse 29:30-31",
+    "1 Rois 11:1-4",
+    "1 Timothée 3:2"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Ce que Dieu a prévu au départ"
+    },
+    {
+     "texte": "Dieu a fait un homme et une femme. Genèse dit : « L'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair. » Jésus rappelle ce texte : « Ce que Dieu a uni, que l'homme ne le sépare pas. » Le plan de Dieu au commencement est un homme et une femme, unis pour la vie."
+    },
+    {
+     "verset": "Genèse 2:24"
+    },
+    {
+     "verset": "Matthieu 19:4-6"
+    },
+    {
+     "sous_titre": "Ce que la Bible raconte des maisons à plusieurs femmes"
+    },
+    {
+     "texte": "Il est vrai que, dans l'Ancien Testament, des hommes comme Abraham, Jacob ou David ont eu plusieurs femmes. Mais regardons ce que la Bible raconte de ces maisons. Abraham prend Agar, et la jalousie éclate entre Sara et elle. Jacob a Léa et Rachel : leur rivalité remplit toute sa maison de souffrance. Salomon a des centaines de femmes qui détournent son cœur de l'Éternel. La Bible raconte ces histoires sans les approuver. Elles montrent le prix de la polygamie : jalousies, disputes, enfants blessés, cœurs partagés."
+    },
+    {
+     "verset": "Genèse 16:1-6"
+    },
+    {
+     "verset": "Genèse 29:30-31"
+    },
+    {
+     "verset": "1 Rois 11:1-4"
+    },
+    {
+     "sous_titre": "Pour les responsables de l'Église"
+    },
+    {
+     "texte": "Paul dit qu'un surveillant doit être « mari d'une seule femme ». Cela montre que l'idéal de Dieu pour le foyer chrétien est l'union d'un homme avec une seule femme. Certains se demandent : « J'ai déjà plusieurs épouses avant de connaître Jésus, que faire ? » Ces cas sont difficiles et demandent beaucoup de prière, de sagesse et de douceur. Parlez-en avec votre pasteur et des chrétiens mûrs. Il ne s'agit jamais de jeter des femmes et des enfants dans la misère. Chaque cas demande de protéger les personnes et de chercher la volonté de Dieu avec droiture."
+    },
+    {
+     "verset": "1 Timothée 3:2"
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Les erreurs fréquentes et les réponses",
+   "references": [
+    "Genèse 3:12",
+    "Proverbes 15:1",
+    "Jacques 5:16"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "« C'est elle qui m'a provoqué »"
+    },
+    {
+     "texte": "Quand Adam est pris en faute, il dit : « C'est la femme que tu as mise auprès de moi. » Rejeter la faute sur sa femme est un vieux réflexe. Si un homme lève la main, crie ou insulte, la faute est la sienne. Il peut y avoir des disputes, des tensions, des paroles blessantes des deux côtés, mais personne ne peut dire : « Elle m'a obligé à la frapper. » Dieu demande à chacun de répondre de ses actes."
+    },
+    {
+     "sous_titre": "« Si je l'écoute, je perds mon autorité »"
+    },
+    {
+     "texte": "C'est le contraire. Un homme qui écoute gagne le respect. Un chef qui n'écoute jamais prend de mauvaises décisions, car il ne voit qu'un seul côté. Proverbes dit : « La voie de l'insensé est droite à ses yeux, mais celui qui écoute les conseils est sage. » Écouter sa femme est souvent la voie de la sagesse. Après avoir écouté, le mari peut décider, mais il décide en connaissance de cause et avec amour."
+    },
+    {
+     "sous_titre": "« Dans ma famille, on a toujours fait ainsi »"
+    },
+    {
+     "texte": "Nos pères ont peut-être battu leurs épouses, ou les ont trompées. Cela ne veut pas dire que Dieu approuve. Avec Christ, une chaîne peut être brisée. Un homme qui décide de changer devient un exemple pour ses fils et ses petits-fils. Cela demande du courage, car les autres hommes se moqueront peut-être de toi. Mais ta maison sera bénie."
+    },
+    {
+     "sous_titre": "« Je ne sais pas comment faire »"
+    },
+    {
+     "texte": "C'est normal. Personne ne nous a appris. Commence petit. Choisis un geste cette semaine : demander à ta femme comment elle va et écouter sans interrompre, ou aider à préparer le repas, ou dire « merci », ou demander pardon pour une parole dure. Proverbes dit qu'une réponse douce calme la fureur. Et Jacques invite à confesser ses fautes les uns aux autres. Demande aussi de l'aide à un frère plus âgé qui a un bon foyer. Dieu donne la force à celui qui veut changer."
+    },
+    {
+     "verset": "Proverbes 15:1"
+    },
+    {
+     "verset": "Jacques 5:16"
+    },
+    {
+     "sous_titre": "Pour les femmes qui lisent"
+    },
+    {
+     "texte": "Si ton mari ne ressemble pas à ce portrait, ne te décourage pas. Prie pour lui, parle-lui avec douceur, et cherche l'aide d'un pasteur ou d'un ancien de confiance. Ta valeur ne dépend pas de ce que ton mari te dit. Dieu te voit, t'aime et te traite avec honneur. Et si tu es en danger, cherche du secours : Dieu n'oblige personne à subir la violence."
+    }
+   ]
+  },
+  {
+   "numero": "8",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Aimer, honorer, écouter, rester fidèle : c'est cela, un mari selon le cœur de Dieu. Quand on méprise sa femme, on se ferme la porte de la prière. Quand on l'honore, la maison est bénie."
+     "texte": "Aimer, honorer, écouter, rester fidèle : c'est cela, un mari selon le cœur de Dieu. Le mari de vérité ne s'aigrit pas, il reconnaît la valeur de sa femme et le dit. Quand on méprise sa femme, on se ferme la porte de la prière. Quand on l'honore, la maison est bénie."
+    },
+    {
+     "texte": "Si tu es un mari, choisis aujourd'hui une action précise pour aimer ta femme. Si tu es une jeune personne, prends l'habitude de respecter les femmes autour de toi. Si tu es une épouse, prie pour ton mari et pour ta maison. Dieu aime les foyers qui lui ressemblent."
     },
     {
      "verset": "1 Pierre 3:7"
@@ -90,39 +357,155 @@
  ],
  "questions": [
   {
-   "question": "La femme est plus fragile et doit être traitée avec considération : vrai ou faux ?",
+   "question": "Que demande Colossiens 3:19 aux maris ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Aimer leurs femmes et ne pas s'aigrir contre elles",
+    "Les commander avec fermeté",
+    "Les éviter quand ils sont fâchés"
    ],
    "reponse": 0,
-   "explication": "1 Pierre 3:7 : le vase le plus faible.",
+   "explication": "Colossiens 3:19.",
    "section": "1"
   },
   {
-   "question": "Ce qui compte le plus pour une femme, ce sont les beaux habits et les relations sexuelles : vrai ou faux ?",
+   "question": "Comment Éphésiens 5:28-29 dit-il que le mari doit aimer sa femme ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Comme son propre corps, en la nourrissant et en prenant soin d'elle",
+    "Comme une servante",
+    "Seulement avec des mots"
    ],
-   "reponse": 1,
-   "explication": "Elle a besoin d'amour, de respect, de dialogue, de sécurité.",
+   "reponse": 0,
+   "explication": "Éphésiens 5:28-29.",
    "section": "1"
   },
   {
-   "question": "Un homme sage écoute sa femme : vrai ou faux ?",
+   "question": "Que dit Proverbes 18:13 de celui qui répond avant d'avoir écouté ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Il fait un acte de folie et s'attire la confusion",
+    "Il est un homme sage",
+    "Il gagne du temps"
    ],
    "reponse": 0,
-   "explication": "Proverbes 12:15 ; 1 Pierre 3:7.",
-   "section": "1"
+   "explication": "Proverbes 18:13.",
+   "section": "2"
+  },
+  {
+   "question": "Quel exemple Jésus donne-t-il dans Jean 13:14-15 ?",
+   "choix": [
+    "Il lave les pieds de ses disciples pour qu'ils fassent de même",
+    "Il demande qu'on le serve",
+    "Il ne dit rien"
+   ],
+   "reponse": 0,
+   "explication": "Jean 13:14-15.",
+   "section": "2"
+  },
+  {
+   "question": "Que veut dire « vivre avec connaissance » dans 1 Pierre 3:7 ?",
+   "choix": [
+    "Connaître sa femme, ses besoins et ses peines",
+    "Avoir fait de longues études",
+    "Savoir ce que veulent les autres hommes"
+   ],
+   "reponse": 0,
+   "explication": "1 Pierre 3:7.",
+   "section": "3"
+  },
+  {
+   "question": "Que dit 1 Pierre 3:7 sur la femme ?",
+   "choix": [
+    "Elle est cohéritière de la grâce de la vie",
+    "Elle est inférieure à son mari",
+    "Elle ne peut pas prier"
+   ],
+   "reponse": 0,
+   "explication": "1 Pierre 3:7.",
+   "section": "3"
+  },
+  {
+   "question": "Que se passe-t-il pour les prières du mari qui traite mal sa femme, selon 1 Pierre 3:7 ?",
+   "choix": [
+    "Elles peuvent être empêchées",
+    "Elles sont plus fortes",
+    "Elles ne changent rien"
+   ],
+   "reponse": 0,
+   "explication": "1 Pierre 3:7 : afin que rien ne mette obstacle à vos prières.",
+   "section": "3"
+  },
+  {
+   "question": "Que dit Proverbes 12:4 d'une femme vertueuse ?",
+   "choix": [
+    "Elle est la couronne de son mari",
+    "Elle est un fardeau",
+    "Elle doit rester cachée"
+   ],
+   "reponse": 0,
+   "explication": "Proverbes 12:4.",
+   "section": "4"
+  },
+  {
+   "question": "Que dit Proverbes 31:28-30 à propos de la louange de l'épouse ?",
+   "choix": [
+    "Son mari et ses fils la louent, et la femme qui craint l'Éternel sera louée",
+    "Il ne faut jamais la louer",
+    "Seule sa beauté compte"
+   ],
+   "reponse": 0,
+   "explication": "Proverbes 31:28-30.",
+   "section": "4"
+  },
+  {
+   "question": "Que dit Hébreux 13:4 du mariage ?",
+   "choix": [
+    "Qu'il soit honoré de tous, et le lit conjugal exempt de souillure",
+    "Qu'il est facultatif",
+    "Qu'il est un fardeau"
+   ],
+   "reponse": 0,
+   "explication": "Hébreux 13:4.",
+   "section": "5"
+  },
+  {
+   "question": "Où commence l'infidélité d'après Matthieu 5:27-28 ?",
+   "choix": [
+    "Dans le regard et le cœur",
+    "Seulement dans les actes",
+    "Seulement au lit"
+   ],
+   "reponse": 0,
+   "explication": "Matthieu 5:27-28.",
+   "section": "5"
+  },
+  {
+   "question": "Que dit Genèse 2:24 du mariage au commencement ?",
+   "choix": [
+    "L'homme s'attache à sa femme et ils deviennent une seule chair",
+    "L'homme prend plusieurs femmes",
+    "L'homme reste chez ses parents"
+   ],
+   "reponse": 0,
+   "explication": "Genèse 2:24.",
+   "section": "6"
+  },
+  {
+   "question": "Que montrent les histoires d'Abraham, de Jacob et de Salomon avec plusieurs femmes ?",
+   "choix": [
+    "Des jalousies, des disputes et des cœurs partagés",
+    "Que Dieu approuvait la polygamie",
+    "Que tout allait bien"
+   ],
+   "reponse": 0,
+   "explication": "Genèse 16 ; 29 ; 1 Rois 11.",
+   "section": "6"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
+  "Lis lentement 1 Pierre 3:7, Colossiens 3:19 et Éphésiens 5:25-29. Souligne les mots qui te parlent.",
+  "Si tu es marié : écris trois qualités de ta femme que tu apprécies et dis-les-lui à voix haute cette semaine, devant les enfants si possible.",
+  "Choisis une action précise pour cette semaine : écouter ta femme sans l'interrompre pendant dix minutes, ou l'aider dans une tâche de la maison, ou prier avec elle chaque soir.",
+  "Si tu as blessé ta femme par des paroles, des coups ou une infidélité, confesse-le à Dieu, demande-lui pardon à elle, et cherche l'aide d'un frère mûr ou de ton pasteur.",
+  "Si tu n'es pas marié : écris comment tu veux traiter ta future épouse et commence dès maintenant à respecter les femmes autour de toi.",
   "Apprends par cœur 1 Pierre 3:7.",
   "Parle de ce que tu as découvert à une personne de confiance."
  ],

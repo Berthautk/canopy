@@ -7,76 +7,353 @@
  "resume": "Bilan des mensonges : comment le monde présente la vérité, et pourquoi choisir la Parole de Dieu chaque jour.",
  "image": "/assets/personnages/homme-lunettes-reflexion.webp",
  "verset_de_base": "Jean 8:32",
- "lecture_minutes": 6,
+ "lecture_minutes": 25,
  "objectifs": [
-  "Comprendre le thème : Et maintenant ? La vérité ou le mensonge ?.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Faire le bilan des mensonges les plus courants et de la vérité que Dieu leur oppose.",
+  "Comprendre d'où vient le mensonge et pourquoi le monde appelle « vérité » des choses qui mènent à la perdition.",
+  "Apprendre à examiner ce que nous entendons, à la lumière de la Parole de Dieu.",
+  "Choisir la vérité chaque jour par des habitudes simples : lire, mémoriser, prier, en parler.",
+  "Écrire un petit plan personnel : trois mensonges, trois versets, une phrase vraie à lire chaque matin."
  ],
- "introduction": "Nous avons vu beaucoup de mensonges : je suis seul, c'est impossible, j'ai peur, tout le monde le fait, il n'y a pas de justice, Dieu ne me pardonnera pas, toutes les religions se valent… Et maintenant ? Que faire de tout cela ?",
+ "introduction": "Nous avons vu beaucoup de mensonges au fil de cette série. Quelqu'un dit : « Je suis seul, personne ne m'aime. » Un autre : « C'est impossible, je n'y arriverai jamais. » Un troisième : « J'ai peur, tout peut m'arriver. » On entend aussi : « Tout le monde le fait, pourquoi pas moi ? » ; « Il n'y a pas de justice dans ce monde » ; « Dieu ne me pardonnera pas après ce que j'ai fait » ; « Toutes les religions se valent. »\n\nChacun de ces mensonges a été éprouvé à la lumière de la Bible. Et maintenant ? Que faire de tout cela ? Si nous fermons le livre et que la semaine suivante nous retombons dans les mêmes pensées, rien n'aura changé. Les mensonges sont comme des mauvaises herbes dans un champ : si on ne continue pas à arracher et à semer du bon grain, elles reviennent.\n\nCet enseignement sert de bilan et de lancement. Nous allons voir d'où vient le mensonge, comment le monde présente la vérité, et surtout comment choisir la vérité chaque jour de manière pratique. À la fin, tu écriras ton petit plan personnel. Lis lentement, avec un stylo et un cahier si possible.",
  "sections": [
   {
    "numero": "1",
-   "titre": "La vérité et le monde",
+   "titre": "Un bilan : le mensonge et la vérité qui lui répond",
    "references": [
-    "1 Corinthiens 1:18-19",
-    "Romains 1:21-25",
-    "1 Timothée 4:1-3",
-    "2 Corinthiens 11:13-15"
+    "Hébreux 13:5",
+    "Matthieu 19:26",
+    "Psaume 27:1",
+    "Matthieu 7:13-14",
+    "Romains 12:19",
+    "1 Jean 1:9",
+    "Jean 14:6"
    ],
    "blocs": [
     {
-     "texte": "Lisons 1 Corinthiens 1:18-19 et Romains 1:21-25. La croix paraît une folie à ceux qui périssent. Ceux qui connaissent Dieu ne l'ont pas glorifié : ils ont changé la vérité de Dieu en mensonge."
+     "sous_titre": "Sept mensonges, sept réponses"
     },
     {
-     "texte": "Le monde appelle vérité ce qui mène à la perdition."
+     "texte": "Reprenons en quelques mots les mensonges les plus fréquents, et ce que Dieu dit. Premier mensonge : « Je suis seul. » Dieu répond : « Je ne te délaisserai point, et je ne t'abandonnerai point » (Hébreux 13:5). Deuxième : « C'est impossible. » Jésus répond : « Aux hommes cela est impossible, mais à Dieu tout est possible » (Matthieu 19:26). Troisième : « J'ai peur. » La Parole dit : « L'Éternel est ma lumière et mon salut : de qui aurais-je crainte ? » (Psaume 27:1)."
     },
     {
-     "texte": "Lisons 1 Timothée 4:1-3 et 2 Corinthiens 11:13-15. Dans les derniers temps, certains abandonneront la foi pour des doctrines de démons. Satan se déguise en ange de lumière."
+     "texte": "Quatrième mensonge : « Tout le monde le fait. » Jésus dit : « Large est la porte, spacieux est le chemin qui mènent à la perdition, et il y en a beaucoup qui entrent par là » (Matthieu 7:13). La foule n'est pas un guide sûr. Cinquième : « Il n'y a pas de justice. » Romains 12:19 dit : « Ne vous vengez point vous-mêmes, bien-aimés, mais laissez agir la colère ; car il est écrit : À moi la vengeance, à moi la rétribution, dit le Seigneur. » Dieu voit, Dieu jugera. Sixième : « Dieu ne me pardonnera pas. » La réponse est : « Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner » (1 Jean 1:9). Septième : « Toutes les religions se valent. » Jésus dit : « Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi » (Jean 14:6)."
     },
     {
-     "texte": "Rester vigilants, examiner."
+     "verset": "Jean 14:6"
+    },
+    {
+     "sous_titre": "Une chose en commun"
+    },
+    {
+     "texte": "Tous ces mensonges ont quelque chose en commun. Ils font croire que Dieu est loin, indifférent, faible ou injuste. Et chaque fois, la Bible répond en présentant le vrai visage de Dieu : présent, puissant, bon, juste, pardonnant. Si nous connaissons Dieu tel qu'il est, les mensonges perdent leur pouvoir. Voilà pourquoi la vérité n'est pas d'abord une idée. C'est une personne que l'on connaît."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Choisir la vérité chaque jour",
+   "titre": "D'où vient le mensonge ?",
    "references": [
-    "Psaume 119:18",
-    "Psaume 119:28-30",
-    "Éphésiens 5:25-27",
-    "Marc 8:36",
-    "Jean 8:32"
+    "Jean 8:44",
+    "Genèse 3:1-5",
+    "2 Corinthiens 11:3",
+    "Apocalypse 12:9"
    ],
    "blocs": [
     {
-     "texte": "Lisons Psaume 119:18 et Psaume 119:28-30. Ouvre mes yeux. Éloigne de moi la voie du mensonge. J'ai choisi la voie de la vérité."
+     "sous_titre": "Le père du mensonge"
     },
     {
-     "texte": "La vérité se choisit chaque jour."
+     "texte": "Jésus dit du diable : « Il a été meurtrier dès le commencement, et il ne se tient pas dans la vérité, parce qu'il n'y a pas de vérité en lui. Lorsqu'il profère le mensonge, il parle de son propre fonds ; car il est menteur et le père du mensonge » (Jean 8:44). Le mensonge a une origine. Ce n'est pas seulement de la mauvaise information. Il y a un adversaire qui cherche à nous éloigner de Dieu."
     },
     {
-     "texte": "Lisons Éphésiens 5:25-27 et Marc 8:36. Une réponse personnelle : sur la solitude, la peur, l'argent, le pardon, le couple, l'église."
+     "verset": "Jean 8:44"
     },
     {
-     "texte": "Laisser la personne parler longuement."
+     "sous_titre": "La première attaque"
     },
     {
-     "texte": "Lisons Jean 8:32. Trois mensonges personnels et trois versets. Un plan pour rester dans la vérité."
+     "texte": "Revenons au jardin d'Éden. Le serpent dit à Ève : « Dieu a-t-il réellement dit : Vous ne mangerez pas de tous les arbres du jardin ? » (Genèse 3:1). Remarquez comment il commence. Il ne dit pas tout de suite un gros mensonge. Il sème un doute : « Dieu a-t-il réellement dit ? » Il laisse entendre que Dieu cache quelque chose de bon. Puis il ajoute : « Vous ne mourrez point » (Genèse 3:4). Il mélange un peu de vérité, un peu de flatterie, un peu d'envie. C'est toujours sa méthode. Paul écrit : « De même que le serpent séduisit Ève par sa ruse, je crains que vos pensées ne se corrompent et ne se détournent de la simplicité à l'égard de Christ » (2 Corinthiens 11:3)."
     },
     {
-     "texte": "Aider à écrire une affirmation vraie à lire chaque matin."
+     "verset": "Genèse 3:1-5"
+    },
+    {
+     "sous_titre": "Il se déguise"
+    },
+    {
+     "texte": "Les mensonges ne se présentent pas avec une étiquette « mensonge ». Ils ont une belle apparence. Paul dit que « Satan lui-même se déguise en ange de lumière » (2 Corinthiens 11:14). Le mensonge qui nous tente est rarement évident. Il dit : « C'est pour ton bien. » « Ce n'est pas si grave. » « Dieu comprendra. » « Tu l'as bien mérité. » C'est pourquoi il faut un point de repère fixe, la Parole, pour juger."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "La vérité et le monde",
+   "references": [
+    "1 Corinthiens 1:18-19",
+    "Romains 1:21-25",
+    "1 Timothée 4:1-3",
+    "2 Corinthiens 11:13-15",
+    "Colossiens 2:8",
+    "Proverbes 14:12"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "La croix paraît une folie"
+    },
+    {
+     "texte": "Paul écrit : « La prédication de la croix est une folie pour ceux qui périssent ; mais pour nous qui sommes sauvés, elle est une puissance de Dieu » (1 Corinthiens 1:18). Beaucoup de gens trouvent l'Évangile naïf, dépassé, bon pour les faibles. Ils disent : « Moi, je compte sur mon intelligence, mon argent, mes relations. » Ce qui paraît sage au monde peut mener à l'échec. Ce qui paraît folie, la croix, est la puissance de Dieu."
+    },
+    {
+     "verset": "1 Corinthiens 1:18-19"
+    },
+    {
+     "sous_titre": "Changer la vérité en mensonge"
+    },
+    {
+     "texte": "Romains 1:21-25 décrit comment les hommes ont connu Dieu, mais ne l'ont pas glorifié et ne lui ont pas rendu grâces. Ils se sont égarés dans leurs pensées. « Se vantant d'être sages, ils sont devenus fous. » Ils ont « changé la vérité de Dieu en mensonge, et adoré et servi la créature au lieu du Créateur ». Voilà ce que nous voyons autour de nous : on adore l'argent, la célébrité, le plaisir, le pouvoir, les amulettes, au lieu du Créateur."
+    },
+    {
+     "verset": "Romains 1:21-25"
+    },
+    {
+     "sous_titre": "Une voie qui paraît droite"
+    },
+    {
+     "texte": "« Telle voie paraît droite à un homme, mais son issue, c'est la voie de la mort » (Proverbes 14:12). Le monde appelle vérité ce qui paraît bon à celui qui le dit : « Chacun a sa vérité. » « Fais ce qui te fait plaisir. » « Il n'y a pas de bien ni de mal. » Mais Ésaïe dit : « Malheur à ceux qui appellent le mal bien, et le bien mal » (Ésaïe 5:20). Une chose n'est pas vraie parce que beaucoup la croient ni parce que je la ressens fortement. Elle est vraie si elle correspond à la réalité, c'est-à-dire à ce que Dieu a dit."
+    },
+    {
+     "verset": "Proverbes 14:12"
+    },
+    {
+     "sous_titre": "Des doctrines qui séduisent"
+    },
+    {
+     "texte": "Paul prévient : « Dans les derniers temps, quelques-uns abandonneront la foi, pour s'attacher à des esprits séducteurs et à des doctrines de démons » (1 Timothée 4:1). Il parle aussi de « faux apôtres, des ouvriers trompeurs, déguisés en apôtres de Christ » (2 Corinthiens 11:13). Et il écrit aux Colossiens : « Prenez garde que personne ne fasse de vous sa proie par la philosophie et par une vaine tromperie, s'appuyant sur la tradition des hommes, sur les rudiments du monde, et non sur Christ » (Colossiens 2:8). Il faut rester éveillé et examiner, sans devenir méfiant envers tout le monde."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Jésus, la vérité",
+   "references": [
+    "Jean 14:6",
+    "Jean 8:31-32",
+    "Jean 17:17",
+    "Jean 18:37-38",
+    "Psaume 119:160"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Pilate et la grande question"
+    },
+    {
+     "texte": "Devant Pilate, Jésus dit : « Je suis né et je suis venu dans le monde pour rendre témoignage à la vérité. Quiconque est de la vérité écoute ma voix. » Pilate répond : « Qu'est-ce que la vérité ? » Puis il sort sans attendre la réponse (Jean 18:37-38). Pilate avait devant lui celui qui est la vérité, et il n'a pas voulu l'écouter. Beaucoup font de même. Ils posent la question, mais ne cherchent pas vraiment la réponse."
+    },
+    {
+     "sous_titre": "Il est la vérité, et sa Parole l'est aussi"
+    },
+    {
+     "texte": "Jésus dit : « Je suis le chemin, la vérité, et la vie » (Jean 14:6). Il ne dit pas qu'il enseigne la vérité, mais qu'il est la vérité. Et il prie pour ses disciples : « Sanctifie-les par ta vérité : ta parole est la vérité » (Jean 17:17). Le psalmiste dit : « Le fondement de ta parole est la vérité » (Psaume 119:160). La Bible n'est pas un livre parmi d'autres. C'est la Parole de Dieu, qui ne ment pas et ne change pas."
+    },
+    {
+     "verset": "Jean 17:17"
+    },
+    {
+     "sous_titre": "La vérité libère"
+    },
+    {
+     "texte": "Jésus dit aux Juifs qui avaient cru en lui : « Si vous demeurez dans ma parole, vous êtes vraiment mes disciples ; vous connaîtrez la vérité, et la vérité vous affranchira » (Jean 8:31-32). Remarquez la condition : demeurer dans sa parole, y rester, y revenir tous les jours. Ce n'est pas une connaissance de cerveau, c'est une marche quotidienne. La vérité qui libère est celle qu'on vit. Un prisonnier peut savoir que la porte est ouverte, mais il n'est libre que s'il sort."
+    },
+    {
+     "verset": "Jean 8:32"
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Examiner ce que nous entendons",
+   "references": [
+    "1 Thessaloniciens 5:21",
+    "Actes 17:11",
+    "1 Jean 4:1",
+    "Éphésiens 4:14-15",
+    "Éphésiens 4:25"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Éprouver toutes choses"
+    },
+    {
+     "texte": "Paul écrit : « Examinez toutes choses ; retenez ce qui est bon » (1 Thessaloniciens 5:21). Jean ajoute : « Bien-aimés, n'ajoutez pas foi à tout esprit ; mais éprouvez les esprits, pour savoir s'ils sont de Dieu » (1 Jean 4:1). Nous recevons chaque jour beaucoup de paroles : sermons, chansons, vidéos, messages envoyés sur le téléphone, rumeurs du quartier, conseils d'un oncle, publicités. Certaines sont vraies, d'autres fausses, d'autres mélangées. Si nous les avalons toutes sans réfléchir, nous finirons par croire n'importe quoi."
+    },
+    {
+     "verset": "1 Jean 4:1"
+    },
+    {
+     "sous_titre": "Trois questions simples"
+    },
+    {
+     "texte": "Quand tu entends quelque chose, pose-toi trois questions. Un : est-ce que cela s'accorde avec la Bible lue en entier ? Deux : quel est le fruit de cette idée chez celui qui la suit ? Elle le rend-elle plus humble, plus honnête, plus aimant ? Trois : qui y gagne ? Si celui qui parle gagne de l'argent ou du pouvoir grâce à ce qu'il dit, sois attentif. Cela ne veut pas dire qu'il ment, mais il faut examiner."
+    },
+    {
+     "sous_titre": "Comme les gens de Bérée"
+    },
+    {
+     "texte": "Les Béréens « reçurent la parole avec beaucoup d'empressement, et ils examinaient chaque jour les Écritures, pour voir si ce qu'on leur disait était exact » (Actes 17:11). Ils ont écouté Paul avec joie, mais ils ont aussi vérifié. Leur attitude est un modèle : ni refus orgueilleux, ni acceptation aveugle. Prenons l'habitude de demander : « Où est-ce écrit dans la Bible ? » Un bon enseignant se réjouit de cette question."
+    },
+    {
+     "verset": "Actes 17:11"
+    },
+    {
+     "sous_titre": "Parler vrai à notre tour"
+    },
+    {
+     "texte": "Ne laissons pas le mensonge entrer chez nous par nos propres bouches. « Renoncez au mensonge, et que chacun de vous parle selon la vérité à son prochain ; car nous sommes membres les uns des autres » (Éphésiens 4:25). Cela concerne la petite excuse, le chiffre gonflé, la promesse non tenue, la rumeur répétée sans vérification. Nous ne pouvons pas dire aux autres que la vérité libère, si nous mentons nous-mêmes avec facilité. Paul dit encore : « Professant la vérité dans la charité, nous croissons à tous égards » (Éphésiens 4:15). La vérité sans amour blesse. L'amour sans vérité trompe. Les deux ensemble construisent."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Choisir la vérité chaque jour",
+   "references": [
+    "Psaume 119:18",
+    "Psaume 119:28-30",
+    "Psaume 119:103",
+    "Josué 1:8",
+    "Matthieu 4:4",
+    "Éphésiens 6:14-17"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Une prière du psalmiste"
+    },
+    {
+     "texte": "Le Psaume 119 est le long chant de l'amour de la Parole. Le psalmiste prie : « Ouvre mes yeux, pour que je contemple les merveilles de ta loi ! » (Psaume 119:18). Il demande : « Éloigne de moi la voie du mensonge, et accorde-moi la grâce de suivre ta loi ! » (Psaume 119:29). Puis il dit : « Je choisis la voie de la vérité » (Psaume 119:30). Remarquez le mot : je choisis. La vérité se choisit. Ce n'est pas automatique, et on le fait chaque jour."
+    },
+    {
+     "verset": "Psaume 119:28-30"
+    },
+    {
+     "sous_titre": "La Parole est douce et utile"
+    },
+    {
+     "texte": "Certains pensent que lire la Bible est ennuyeux. Le psalmiste dit : « Que tes paroles sont douces à mon palais, plus que le miel à ma bouche ! » (Psaume 119:103). Et : « Ta parole est une lampe à mes pieds, et une lumière sur mon sentier » (Psaume 119:105). Une lampe sert dans la nuit. Si je marche sans lampe, je me cogne. La Parole éclaire mes décisions : avec qui me marier, comment gérer l'argent, comment pardonner, comment élever mes enfants. Elle est pratique."
+    },
+    {
+     "verset": "Psaume 119:105"
+    },
+    {
+     "sous_titre": "L'exemple de Jésus"
+    },
+    {
+     "texte": "Quand le diable tente Jésus dans le désert, que fait Jésus ? Il répond à chaque fois : « Il est écrit » (Matthieu 4:4, 7, 10). Il connaît la Parole, il la cite, il s'y tient. Paul parle de l'« épée de l'Esprit, qui est la parole de Dieu » (Éphésiens 6:17) et de la vérité comme ceinture (Éphésiens 6:14). Si nous voulons résister aux mensonges, nous devons avoir la Parole en nous, dans la tête et dans le cœur, avant d'être attaqués. Le psalmiste dit : « Je serre ta parole dans mon cœur, afin de ne pas pécher contre toi » (Psaume 119:11)."
+    },
+    {
+     "verset": "Matthieu 4:4"
+    },
+    {
+     "sous_titre": "Des habitudes simples"
+    },
+    {
+     "texte": "Voici des gestes concrets. Lire un petit passage de la Bible chaque jour, même cinq minutes, de préférence le matin. Lire à haute voix, cela aide à retenir. Apprendre un verset par semaine, l'écrire sur un petit papier, le coller près du miroir ou dans ton portefeuille. Parler à Dieu avec tes propres mots. Aller à l'église régulièrement. Avoir un frère ou une sœur avec qui partager. Si tu ne sais pas lire, demande à quelqu'un de te lire un passage et répète-le. Josué 1:8 dit : « Que ce livre de la loi ne s'éloigne point de ta bouche ; médite-le jour et nuit. » Médite : repasse-le dans ta tête, comme on mâche lentement quelque chose de bon."
+    },
+    {
+     "verset": "Josué 1:8"
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Mon plan pour rester dans la vérité",
+   "references": [
+    "Jacques 1:22-25",
+    "Psaume 1:1-3",
+    "Colossiens 3:9-10"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Trois mensonges, trois versets"
+    },
+    {
+     "texte": "Prends une feuille ou un cahier. Écris trois mensonges auxquels tu as le plus tendance à croire. Par exemple : « Je ne vaux rien. » « Dieu m'a oublié. » « Je dois me venger. » « Je ne pourrai jamais arrêter de boire. » Sois honnête, c'est entre toi et Dieu. À côté de chaque mensonge, écris un verset qui le contredit. Pour « je ne vaux rien », tu peux écrire Psaume 139:14 ou Jean 3:16. Pour « Dieu m'a oublié », Hébreux 13:5. Pour « je ne pourrai jamais changer », Philippiens 1:6. Cherche tes propres versets, avec l'aide d'un frère si besoin."
+    },
+    {
+     "sous_titre": "Une phrase vraie pour chaque matin"
+    },
+    {
+     "texte": "Écris ensuite une affirmation courte, vraie, que tu liras chaque matin. Elle doit s'appuyer sur la Parole, pas sur ton humeur. Par exemple : « Je suis aimé de Dieu, il m'a pardonné en Jésus, il est avec moi aujourd'hui. » Ou : « Je ne suis pas seul : Dieu a dit qu'il ne me délaisserait point. » Ce n'est pas une formule magique. C'est un rappel pour ton cœur. Quand les vieilles pensées reviennent, dis-toi la vérité à voix haute, et prie."
+    },
+    {
+     "sous_titre": "Mettre en pratique"
+    },
+    {
+     "texte": "Jacques dit : « Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements » (Jacques 1:22). Il compare celui qui écoute sans pratiquer à un homme qui regarde son visage dans un miroir, puis s'en va et oublie qui il est. Un plan écrit ne sert à rien s'il reste dans un tiroir. Choisis une heure précise : par exemple, après le réveil, avant de prendre ton téléphone. Dis à une personne de confiance ton plan et demande-lui de te poser la question dans une semaine."
+    },
+    {
+     "verset": "Jacques 1:22-25"
+    },
+    {
+     "sous_titre": "Un arbre planté près de l'eau"
+    },
+    {
+     "texte": "Le Psaume 1 décrit l'homme heureux : il ne marche pas selon le conseil des méchants, mais il trouve son plaisir dans la loi de l'Éternel et la médite jour et nuit. « Il est comme un arbre planté près d'un courant d'eau, qui donne son fruit en sa saison, et dont le feuillage ne se flétrit point » (Psaume 1:3). Un arbre n'a pas besoin de faire des efforts pour porter du fruit. Il se tient près de l'eau. Reste près de la Parole, et le fruit viendra."
+    },
+    {
+     "verset": "Psaume 1:1-3"
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Marcher dans la lumière et aider les autres",
+   "references": [
+    "1 Jean 1:5-9",
+    "Jean 3:19-21",
+    "Éphésiens 5:8-11",
+    "1 Pierre 3:15-16",
+    "2 Timothée 2:24-25"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Venir à la lumière"
+    },
+    {
+     "texte": "Jean écrit : « Dieu est lumière, et il n'y a point en lui de ténèbres. Si nous disons que nous sommes en communion avec lui, et que nous marchions dans les ténèbres, nous mentons » (1 Jean 1:5-6). Marcher dans la lumière, c'est vivre dans la vérité, sans double vie. Jean 3:20-21 dit que celui qui fait le mal hait la lumière, de peur que ses œuvres soient dévoilées, mais que celui qui agit selon la vérité vient à la lumière. Si tu as caché un péché, un mensonge, une dette, une relation, viens à la lumière : confesse-le à Dieu, et si besoin à un frère mûr. Tu seras soulagé."
+    },
+    {
+     "verset": "1 Jean 1:5-9"
+    },
+    {
+     "sous_titre": "Marchez comme des enfants de lumière"
+    },
+    {
+     "texte": "Paul écrit : « Autrefois vous étiez ténèbres, et maintenant vous êtes lumière dans le Seigneur. Marchez comme des enfants de lumière ! Car le fruit de la lumière consiste en toute sorte de bonté, de justice et de vérité » (Éphésiens 5:8-9). Voilà ce que l'on attend d'un croyant : la bonté, la justice, la vérité. Dans notre quartier, au marché, au bureau, à l'école, les gens regardent comment nous vivons. Un croyant honnête sur les prix, ponctuel, fidèle dans ses promesses est une lumière."
+    },
+    {
+     "sous_titre": "Aider les autres avec douceur"
+    },
+    {
+     "texte": "Autour de nous, beaucoup de gens croient encore à ces mensonges. Ne les écrasons pas par des discours. Pierre dit d'être « toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous » (1 Pierre 3:15). Paul dit à Timothée que le serviteur du Seigneur « doit redresser avec douceur les adversaires, dans l'espérance que Dieu leur donnera la repentance pour arriver à la connaissance de la vérité » (2 Timothée 2:25). Écoute d'abord. Pose des questions. Raconte ce que Dieu a fait dans ta vie. Montre un verset. Laisse la personne parler longuement. Puis prie pour elle."
+    },
+    {
+     "verset": "1 Pierre 3:15-16"
+    },
+    {
+     "sous_titre": "Que Dieu nous garde"
+    },
+    {
+     "texte": "Nous ne pouvons pas vaincre le mensonge par notre seule intelligence. Nous avons besoin de l'aide de Dieu. Demandons-lui, comme le psalmiste : « Ouvre mes yeux. » Demandons-lui la sagesse pour discerner, le courage pour choisir la vérité même quand elle coûte, l'humilité pour recevoir la correction, et l'amour pour parler aux autres. Il répond à ceux qui le demandent avec un cœur sincère."
+    }
+   ]
+  },
+  {
+   "numero": "9",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Ce que le monde appelle vérité est une impasse. L'Évangile change la vie maintenant et pour l'éternité. Choisissons la vérité chaque jour : lisons la Parole, examinons ce que nous entendons, et marchons dans la lumière."
+     "texte": "Ce que le monde appelle vérité est souvent une impasse. Le diable est le père du mensonge, mais Jésus est la vérité, et sa Parole ne change pas. L'Évangile change la vie maintenant et pour l'éternité. Choisissons la vérité chaque jour : lisons la Parole, examinons ce que nous entendons, mettons-la en pratique, et marchons dans la lumière. « Vous connaîtrez la vérité, et la vérité vous affranchira. »"
     },
     {
      "verset": "Jean 8:32"
@@ -99,7 +376,7 @@
    ],
    "reponse": 1,
    "explication": "La vérité est dans la Parole, accessible à tous (Psaume 119:130).",
-   "section": "1"
+   "section": "4"
   },
   {
    "question": "La vérité est ma défense contre les forces du mal : vrai ou faux ?",
@@ -108,8 +385,8 @@
     "Faux"
    ],
    "reponse": 0,
-   "explication": "Éphésiens 6:14.",
-   "section": "1"
+   "explication": "Éphésiens 6:14 : ayez à vos reins la vérité pour ceinture.",
+   "section": "7"
   },
   {
    "question": "Étudier la Parole est ennuyeux et peu utile : vrai ou faux ?",
@@ -119,14 +396,102 @@
    ],
    "reponse": 1,
    "explication": "Psaume 119:103 : tes paroles sont douces à mon palais.",
-   "section": "1"
+   "section": "7"
+  },
+  {
+   "question": "Comment Jésus appelle-t-il le diable dans Jean 8:44 ?",
+   "choix": [
+    "Le père du mensonge",
+    "Le maître de la vérité",
+    "Un simple esprit"
+   ],
+   "reponse": 0,
+   "explication": "Jésus dit : il est menteur et le père du mensonge.",
+   "section": "2"
+  },
+  {
+   "question": "Comment commence le serpent sa conversation avec Ève dans Genèse 3:1 ?",
+   "choix": [
+    "Il l'insulte",
+    "Il sème un doute : Dieu a-t-il réellement dit ?",
+    "Il dit la vérité entière"
+   ],
+   "reponse": 1,
+   "explication": "Il sème un doute sur la parole de Dieu, puis il ajoute un mensonge.",
+   "section": "2"
+  },
+  {
+   "question": "Que dit Proverbes 14:12 ?",
+   "choix": [
+    "Telle voie paraît droite à un homme, mais son issue, c'est la voie de la mort",
+    "Toute voie est bonne",
+    "Il n'y a qu'un chemin facile"
+   ],
+   "reponse": 0,
+   "explication": "Ce qui paraît juste n'est pas toujours vrai. Il faut la Parole de Dieu pour juger.",
+   "section": "3"
+  },
+  {
+   "question": "Qui a dit : « Je suis le chemin, la vérité et la vie » ?",
+   "choix": [
+    "Paul",
+    "Jésus",
+    "Pilate"
+   ],
+   "reponse": 1,
+   "explication": "Jean 14:6 : nul ne vient au Père que par moi.",
+   "section": "4"
+  },
+  {
+   "question": "Que faisaient les gens de Bérée quand ils entendaient Paul ?",
+   "choix": [
+    "Ils acceptaient tout sans réfléchir",
+    "Ils examinaient chaque jour les Écritures pour voir si c'était exact",
+    "Ils refusaient d'écouter"
+   ],
+   "reponse": 1,
+   "explication": "Actes 17:11.",
+   "section": "5"
+  },
+  {
+   "question": "Une chose est vraie parce que beaucoup de gens la croient : vrai ou faux ?",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "reponse": 1,
+   "explication": "Matthieu 7:13 : large est le chemin qui mène à la perdition, et beaucoup y entrent.",
+   "section": "3"
+  },
+  {
+   "question": "Que répond Jésus au diable dans le désert ?",
+   "choix": [
+    "Il se tait",
+    "Il est écrit",
+    "Il discute avec lui"
+   ],
+   "reponse": 1,
+   "explication": "Matthieu 4:4, 7, 10 : Jésus répond avec la Parole.",
+   "section": "7"
+  },
+  {
+   "question": "Selon Jacques 1:22, que faut-il faire de la Parole ?",
+   "choix": [
+    "Seulement l'écouter",
+    "La mettre en pratique",
+    "La garder pour soi"
+   ],
+   "reponse": 1,
+   "explication": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter.",
+   "section": "8"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon bilan.",
-  "Apprends par cœur Jean 8:32.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Écris trois mensonges auxquels tu as le plus tendance à croire. À côté de chacun, écris un verset de la Bible qui lui répond et recopie-le sur un petit papier.",
+  "Écris une phrase vraie, courte, appuyée sur la Parole de Dieu. Lis-la à voix haute chaque matin pendant sept jours.",
+  "Choisis un moment fixe chaque jour pour lire quelques versets de l'Évangile de Jean. Dis à une personne de confiance de te demander dans une semaine si tu as tenu.",
+  "Pense à une personne qui croit un de ces mensonges. Prie pour elle chaque jour cette semaine et cherche une occasion de lui parler avec douceur.",
+  "Apprends par cœur Jean 8:32 et parle de ce que tu as découvert à une personne de confiance."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

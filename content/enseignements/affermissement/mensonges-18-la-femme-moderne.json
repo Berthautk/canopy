@@ -7,77 +7,393 @@
  "resume": "Deux modèles opposés de la femme : ce que dit la Bible de sa valeur, de sa place et de la soumission.",
  "image": "/assets/personnages/femme-biblique.webp",
  "verset_de_base": "Proverbes 31:30",
- "lecture_minutes": 6,
+ "lecture_minutes": 31,
  "objectifs": [
-  "Comprendre le thème : La femme moderne.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Voir que l'homme et la femme ont la même valeur devant Dieu, avec des rôles qui se complètent.",
+  "Découvrir dans Proverbes 31 une femme forte, active et respectée, et non une femme passive.",
+  "Comprendre ce que veut dire se soumettre, et ce que cela ne veut jamais dire.",
+  "Refuser deux erreurs : la femme qui se bat contre l'homme et la femme qui se tait en souffrant.",
+  "Prendre une décision concrète pour bâtir sa maison avec respect et sagesse."
  ],
- "introduction": "Deux images s'affrontent : la femme traditionnelle, pure, soumise, passive et sacrifiée ; la femme moderne, libérée, indépendante, qui défend ses droits. Aucune des deux n'est tout à fait celle de la Bible.",
+ "introduction": "Deux images s'affrontent aujourd'hui. D'un côté, la femme « traditionnelle » : elle est pure, soumise, elle ne parle pas, elle sert tout le monde et elle souffre en silence. De l'autre, la femme « moderne » : elle est libre, elle gagne son argent, elle défend ses droits, et parfois elle voit l'homme comme un adversaire qu'il faut vaincre.\n\nBeaucoup de femmes se sentent coincées entre les deux. À la maison, on leur dit : « Tais-toi, une femme n'a pas à discuter. » À la radio ou sur les réseaux, on leur dit : « Ne laisse jamais un homme décider pour toi. » Et beaucoup d'hommes, eux aussi, sont perdus. Certains ont peur de perdre leur place. D'autres abusent de leur force.\n\nDans cet enseignement, nous allons laisser la Bible parler. Elle ne dit pas ce que dit la coutume, et elle ne dit pas ce que dit la mode. Elle présente un troisième chemin : un homme et une femme qui ont la même valeur, qui se respectent et qui avancent ensemble, avec Christ au milieu. Lisez tranquillement, et laissez Dieu vous parler, que vous soyez une femme, un homme, marié ou célibataire.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Créés égaux, complémentaires",
+   "titre": "Deux images, deux erreurs",
    "references": [
-    "Genèse 1:26-28",
-    "Genèse 2:18-24",
-    "Proverbes 31:10-31"
+    "Genèse 3:16",
+    "Proverbes 31:30"
    ],
    "blocs": [
     {
-     "texte": "Lisons Genèse 1:26-28 et Genèse 2:18-24. Tous deux sont créés à l'image de Dieu. La femme est une aide qui correspond à l'homme, os de ses os, chair de sa chair."
+     "sous_titre": "La femme qui se tait et qui subit"
     },
     {
-     "texte": "Égalité de valeur, différence de rôle."
+     "texte": "Dans beaucoup de familles africaines, on a appris à la petite fille : « Baisse la tête. Ne réponds pas. Ton frère passe d'abord. » Elle mange après les hommes. Elle quitte l'école plus tôt pour aider à la maison. Plus tard, si son mari boit, la frappe ou prend une autre femme, on lui dit : « Supporte, c'est ça le mariage. » Certains appellent cela « la soumission biblique ». Mais ce n'est pas ce que la Bible enseigne. C'est une coutume, parfois très ancienne, que l'on a mise dans la bouche de Dieu."
     },
     {
-     "texte": "Lisons Proverbes 31:10-31. Elle est sage, travailleuse, entreprenante, bonne pour les pauvres, respectée de son mari, prépare l'avenir, craint l'Éternel."
+     "texte": "Prenons le cas d'une femme imaginaire, que nous appellerons Awa. Elle prie beaucoup. Son mari dépense l'argent de la famille et ne paie plus l'école des enfants. Awa se tait depuis dix ans, parce qu'on lui a dit qu'une bonne chrétienne ne parle pas. Résultat : elle est triste, fatiguée, et les enfants souffrent. Se taire n'a pas sauvé son foyer."
     },
     {
-     "texte": "Elle gère, achète, commerce, enseigne : ce n'est pas une femme passive."
+     "sous_titre": "La femme qui se bat"
+    },
+    {
+     "texte": "À l'autre bout, il y a une idée qui se répand : l'homme est un ennemi, il faut le dominer avant qu'il nous domine. Imaginons Mariam, qui gagne bien sa vie. Elle dit à son mari : « Je n'ai besoin de personne. C'est mon argent, c'est ma décision. » Elle a peut-être raison de refuser d'être traitée comme une servante. Mais dans cette maison, il n'y a plus d'équipe. Il y a deux personnes qui se surveillent, et chaque discussion devient une bataille."
+    },
+    {
+     "texte": "Les deux images ont le même défaut : elles oublient que l'homme et la femme ont été créés pour s'aider, et non pour s'écraser. Dès la chute, le péché a abîmé leur relation. Dieu avait annoncé : « Tes désirs se porteront vers ton mari, mais il dominera sur toi » (Genèse 3:16). Ce verset décrit ce que le péché produit : un homme qui veut dominer, une femme qui lutte. Ce n'est pas l'ordre voulu au départ. Jésus est venu réparer ce qui avait été abîmé."
+    },
+    {
+     "verset": "Genèse 3:16"
+    },
+    {
+     "sous_titre": "Ce que la Bible met à la place"
+    },
+    {
+     "texte": "La Bible donne un autre portrait : une femme dont la valeur vient de Dieu. « La grâce est trompeuse, et la beauté est vaine ; la femme qui craint l'Éternel est celle qui sera louée » (Proverbes 31:30). Sa valeur ne vient ni de sa beauté, ni de ses diplômes, ni de son salaire, ni de sa capacité à se taire. Elle vient de ce qu'elle est : une créature de Dieu, aimée de lui, qui le respecte. Gardons ce verset en tête pendant tout l'enseignement."
+    },
+    {
+     "verset": "Proverbes 31:30"
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Se soumettre sans perdre sa valeur",
+   "titre": "Créés égaux, créés pour se compléter",
    "references": [
-    "Éphésiens 5:21-24",
-    "1 Pierre 3:1-6",
-    "Philippiens 2:3-8",
-    "Matthieu 7:12",
-    "Proverbes 14:1",
-    "Proverbes 21:9",
-    "Éphésiens 4:29-32"
+    "Genèse 1:26-28",
+    "Genèse 2:18-24",
+    "Psaume 33:20",
+    "Galates 3:28"
    ],
    "blocs": [
     {
-     "texte": "Lisons Éphésiens 5:21-24 et 1 Pierre 3:1-6. Se soumettre les uns aux autres, et la femme à son mari comme au Seigneur : un choix libre d'amour et de respect, pas une servilité. Une vie pure et douce peut gagner son mari."
+     "sous_titre": "À l'image de Dieu, tous les deux"
     },
     {
-     "texte": "La soumission n'est jamais d'obéir au péché ou de subir la violence."
+     "texte": "Lisons Genèse 1:26-28. « Dieu créa l'homme à son image, il le créa à l'image de Dieu, il créa l'homme et la femme. » Remarquez bien : l'image de Dieu est donnée aux deux en même temps. Ce n'est pas l'homme d'abord, puis la femme en deuxième choix. Et Dieu leur confie ensemble la mission : être féconds, remplir la terre, la soumettre, dominer sur les animaux. La mission est donnée aux deux. Aucun des deux n'est le patron de l'autre dans ce passage."
     },
     {
-     "texte": "Lisons Philippiens 2:3-8 et Matthieu 7:12. Chacun regarde aux intérêts de l'autre, avec humilité, comme Christ. Traiter les autres comme on voudrait être traité."
+     "verset": "Genèse 1:26-28"
     },
     {
-     "texte": "Partenaires : on décide ensemble, on se respecte."
+     "sous_titre": "Une aide qui lui corresponde"
     },
     {
-     "texte": "Lisons Proverbes 14:1, Proverbes 21:9 et Éphésiens 4:29-32. La sagesse bâtit, la folie détruit. Les disputes, l'amertume et les paroles dures détruisent. Les paroles bonnes et la bonté bâtissent."
+     "texte": "Dans Genèse 2:18, Dieu dit : « Il n'est pas bon que l'homme soit seul ; je lui ferai une aide semblable à lui. » Certains pensent que le mot « aide » veut dire servante. Ce n'est pas vrai. Dans la Bible, le même mot est utilisé pour Dieu lui-même quand il vient au secours de son peuple. Le psalmiste dit : « Notre âme espère en l'Éternel ; il est notre secours et notre bouclier » (Psaume 33:20). Personne ne dirait que Dieu est inférieur parce qu'il secourt ! Une « aide » est quelqu'un de précieux, qui apporte ce qui manque."
     },
     {
-     "texte": "Dire les choses franchement mais avec respect."
+     "verset": "Psaume 33:20"
+    },
+    {
+     "texte": "Puis Adam s'écrie, en voyant Ève : « Voici cette fois celle qui est os de mes os et chair de ma chair » (Genèse 2:23). Il est joyeux. Il ne dit pas : « Voici ma servante. » Il reconnaît quelqu'un qui est de la même nature que lui. Et le texte se termine par une belle parole : l'homme quittera son père et sa mère, s'attachera à sa femme, et ils deviendront une seule chair (Genèse 2:24). Une seule chair : ce n'est pas un chef et un employé, c'est une union."
+    },
+    {
+     "verset": "Genèse 2:18-24"
+    },
+    {
+     "sous_titre": "Même valeur, rôles différents"
+    },
+    {
+     "texte": "Paul écrit : « Il n'y a plus ni Juif ni Grec, il n'y a plus ni esclave ni libre, il n'y a plus ni homme ni femme ; car tous vous êtes un en Jésus-Christ » (Galates 3:28). Devant Dieu, pour le salut, tous sont à égalité. La femme est pardonnée de la même façon que l'homme. Elle reçoit le même Saint-Esprit. Elle sera dans le même ciel."
+    },
+    {
+     "verset": "Galates 3:28"
+    },
+    {
+     "texte": "Mais être égaux ne veut pas dire être pareils. Dans une équipe de football, tous les joueurs ont la même valeur, mais le gardien ne joue pas comme l'attaquant. Dans une famille, le père et la mère n'ont pas exactement la même place, et pourtant l'un n'est pas plus important que l'autre. Égalité de valeur, différence de rôle : voilà ce que la Bible enseigne. Et pour que cela marche, il faut du respect des deux côtés."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "La femme de Proverbes 31 : forte, active, respectée",
+   "references": [
+    "Proverbes 31:10-31"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Elle n'est pas passive"
+    },
+    {
+     "texte": "Lisons Proverbes 31:10-31. Cette femme est un portrait de sagesse. Regardons ce qu'elle fait. Elle travaille de ses mains avec plaisir (verset 13). Elle se lève tôt pour nourrir sa maison (verset 15). Elle examine un champ et l'achète, puis elle plante une vigne avec le fruit de son travail (verset 16). Elle voit que ses affaires marchent bien (verset 18). Elle fabrique des vêtements et les vend aux marchands (verset 24). C'est une femme qui compte, qui achète, qui vend, qui gère. Elle ne reste pas assise à attendre qu'on décide pour elle."
+    },
+    {
+     "verset": "Proverbes 31:10-31"
+    },
+    {
+     "texte": "Pensez à une vendeuse du marché, qui se lève avant le soleil, qui calcule ses prix, qui connaît ses clients, qui économise pour acheter un petit terrain. Voilà une image proche de cette femme. La Bible ne la méprise pas. Elle la loue ! Une femme qui travaille avec sagesse honore Dieu."
+    },
+    {
+     "sous_titre": "Elle a un cœur pour les pauvres"
+    },
+    {
+     "texte": "Au verset 20, il est écrit : « Elle ouvre sa main au malheureux, elle tend ses mains au pauvre. » Son succès ne la rend pas dure. Ce qu'elle gagne, elle ne le garde pas pour elle seule. Elle voit la veuve, l'enfant sans père, le voisin sans nourriture. Voilà une richesse que le monde n'enseigne pas toujours : réussir pour pouvoir donner."
+    },
+    {
+     "sous_titre": "Elle parle avec sagesse"
+    },
+    {
+     "texte": "Verset 26 : « Elle ouvre la bouche avec sagesse, et des instructions aimables sont sur sa langue. » La femme de Proverbes 31 parle ! Elle conseille, elle enseigne, elle donne son avis. La soumission que la Bible demande n'est donc pas un silence. C'est une parole douce, sage, qui construit. Ce n'est ni le cri de celle qui veut gagner, ni le mutisme de celle qui a peur."
+    },
+    {
+     "sous_titre": "Elle est respectée par son mari"
+    },
+    {
+     "texte": "Le verset 11 dit que le cœur de son mari a confiance en elle. Le verset 23 dit que son mari est connu aux portes de la ville, c'est-à-dire parmi les anciens qui prennent les décisions. Et les versets 28 et 29 disent que ses enfants se lèvent pour la bénir, et que son mari la loue : « Plusieurs filles ont une conduite vertueuse, mais toi, tu les surpasses toutes. » Dans cette maison, personne n'a honte de l'autre. Le mari loue sa femme en public. Cela fait du bien à tout le monde."
+    },
+    {
+     "texte": "Et à la fin, le secret est donné au verset 30 : elle craint l'Éternel. Toutes ses qualités viennent de là. Quand on met Dieu à la première place, on n'a plus besoin de prouver sa valeur en se battant, ni de la cacher en se taisant."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Se soumettre : ce que cela veut dire et ce que cela ne veut pas dire",
+   "references": [
+    "Éphésiens 5:21-25",
+    "1 Pierre 3:1-6",
+    "Actes 5:29",
+    "Philippiens 2:3-8"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Commencer par le verset 21"
+    },
+    {
+     "texte": "Beaucoup citent Éphésiens 5:22 : « Femmes, soyez soumises à vos maris. » Mais ils oublient le verset d'avant. Éphésiens 5:21 dit : « vous soumettant les uns aux autres dans la crainte de Christ » Tous les croyants se soumettent les uns aux autres. La soumission n'est pas réservée aux femmes. Chacun apprend à céder, à écouter, à faire passer l'autre avant soi."
+    },
+    {
+     "verset": "Éphésiens 5:21-24"
+    },
+    {
+     "sous_titre": "Un choix libre, par amour"
+    },
+    {
+     "texte": "Quand Paul parle de la femme, il dit « comme au Seigneur ». Elle se soumet par respect pour Christ, librement, et non par peur. Une soumission forcée par les coups ou par la menace n'est plus de la soumission : c'est de la peur. Dieu veut un cœur qui choisit. Et regardez ce que Paul demande ensuite au mari : « Maris, aimez vos femmes, comme Christ a aimé l'Église, et s'est livré lui-même pour elle » (Éphésiens 5:25). Christ n'a pas écrasé l'Église, il a donné sa vie pour elle. Le chef selon la Bible est celui qui sert et qui se sacrifie."
+    },
+    {
+     "verset": "Éphésiens 5:25"
+    },
+    {
+     "sous_titre": "Un exemple : Christ lui-même"
+    },
+    {
+     "texte": "Lisons Philippiens 2:3-8. Christ était égal à Dieu, et pourtant il s'est abaissé, il a pris la forme d'un serviteur, il a obéi jusqu'à la mort. A-t-il perdu sa valeur ? Non ! Le Père l'a élevé très haut. Se soumettre par amour ne diminue pas celui qui le fait. Cela montre sa force. Une femme qui se soumet à son mari comme au Seigneur n'a pas moins de valeur. Elle suit le chemin de Jésus."
+    },
+    {
+     "verset": "Philippiens 2:3-8"
+    },
+    {
+     "sous_titre": "Une vie douce qui peut gagner le mari"
+    },
+    {
+     "texte": "Dans 1 Pierre 3:1-6, Pierre parle aux femmes dont le mari ne croit pas encore. Il leur dit de gagner leur mari, non par des discours, mais par leur conduite pure et respectueuse. La vraie parure n'est pas dans les tresses, les bijoux ou les beaux habits, mais dans l'être intérieur : un esprit doux et paisible, qui a une grande valeur devant Dieu. Pierre ne dit pas : « Supporte les coups. » Il dit : « Montre la vie de Christ. » Beaucoup de maris ont changé en voyant la patience et la paix de leur femme."
+    },
+    {
+     "verset": "1 Pierre 3:1-6"
+    },
+    {
+     "sous_titre": "Ce que la soumission n'est jamais"
+    },
+    {
+     "texte": "La soumission n'est jamais d'obéir au péché. Quand les chefs ont interdit aux apôtres de parler de Jésus, Pierre a répondu : « Il faut obéir à Dieu plutôt qu'aux hommes » (Actes 5:29). Si un mari demande à sa femme de mentir, de voler, de participer à des pratiques occultes, ou de se déshabiller devant d'autres, elle doit dire non, avec calme et respect. Son premier maître est Dieu."
+    },
+    {
+     "verset": "Actes 5:29"
+    },
+    {
+     "texte": "La soumission n'est pas non plus de subir la violence. Le psaume dit que l'Éternel « hait le méchant et celui qui se plaît à la violence » (Psaume 11:5). Si une femme est frappée, menacée ou en danger, elle n'a pas à « supporter pour plaire à Dieu ». Elle doit chercher de l'aide : le pasteur, les anciens, une famille de confiance, et si nécessaire se mettre à l'abri avec ses enfants. Demander de l'aide n'est pas un manque de foi, c'est de la sagesse."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Jésus et les femmes",
+   "references": [
+    "Jean 4:7-30",
+    "Luc 10:38-42",
+    "Jean 20:11-18",
+    "Luc 8:1-3"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Il parle à la Samaritaine"
+    },
+    {
+     "texte": "Du temps de Jésus, un maître juif ne parlait pas en public à une femme, surtout à une Samaritaine, d'un peuple méprisé. Pourtant Jésus s'assoit près du puits et il lui parle (Jean 4:7-30). Il lui révèle qui il est. Il lui parle de l'eau vivante. Cette femme, que les gens du village évitaient, devient la première à annoncer Jésus dans sa ville. Beaucoup de Samaritains ont cru grâce à ce qu'elle a dit."
+    },
+    {
+     "verset": "Jean 4:7-30"
+    },
+    {
+     "sous_titre": "Il laisse Marie apprendre"
+    },
+    {
+     "texte": "Dans Luc 10:38-42, Marthe s'agite dans la cuisine, et Marie s'assoit aux pieds de Jésus pour l'écouter. À cette époque, s'asseoir aux pieds d'un maître, c'était la place d'un élève. Jésus ne dit pas à Marie d'aller aider sa sœur. Il dit : « Marie a choisi la bonne part, qui ne lui sera point ôtée. » Il ne veut pas que la femme soit cantonnée à la cuisine. Elle a le droit d'apprendre la Parole de Dieu."
+    },
+    {
+     "verset": "Luc 10:38-42"
+    },
+    {
+     "sous_titre": "Elles sont les premières au tombeau"
+    },
+    {
+     "texte": "Après la résurrection, c'est à Marie de Magdala que Jésus apparaît en premier, et c'est elle qu'il envoie dire aux frères : « Je monte vers mon Père et votre Père » (Jean 20:11-18). Dieu a confié la plus grande nouvelle de l'histoire à une femme. Luc 8:1-3 nous dit aussi que plusieurs femmes accompagnaient Jésus et le servaient de leurs biens. Elles faisaient partie de l'équipe."
+    },
+    {
+     "verset": "Jean 20:11-18"
+    },
+    {
+     "sous_titre": "D'autres femmes que Dieu a utilisées"
+    },
+    {
+     "texte": "La Bible nomme Débora, qui jugeait Israël (Juges 4:4). Elle nomme Lydie, marchande d'étoffes de pourpre, qui a ouvert sa maison à Paul (Actes 16:14-15). Elle nomme Priscille, qui avec son mari Aquilas a expliqué la voie de Dieu plus exactement à Apollos, un homme instruit (Actes 18:26). Ce sont des femmes actives, utiles, respectées. Elles servaient Dieu à leur place, avec leurs dons, sans écraser personne."
+    },
+    {
+     "texte": "Alors, ne laissons jamais personne dire que Jésus méprise les femmes ou que la Bible les rabaisse. Jésus les a relevées. Chaque fois que l'on rabaisse une femme au nom de Dieu, on s'éloigne de lui."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Les mots qui construisent, les mots qui détruisent",
+   "references": [
+    "Proverbes 14:1",
+    "Proverbes 21:9",
+    "Éphésiens 4:29-32",
+    "Matthieu 7:12"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "La femme sage bâtit sa maison"
+    },
+    {
+     "texte": "« La femme sage bâtit sa maison, mais la femme insensée la renverse de ses propres mains » (Proverbes 14:1). Cela vaut aussi pour l'homme. Chacun peut construire ou détruire. On détruit avec des mots qui rabaissent, des comparaisons : « Regarde le mari de ma sœur. » On détruit en racontant les fautes de son conjoint aux voisins. On détruit en refusant de pardonner. On construit avec une parole d'encouragement, un merci, une excuse sincère, une prière faite ensemble."
+    },
+    {
+     "verset": "Proverbes 14:1"
+    },
+    {
+     "sous_titre": "Les disputes sans fin"
+    },
+    {
+     "texte": "Le livre des Proverbes dit : « Mieux vaut habiter à l'angle d'un toit que de partager la demeure d'une femme querelleuse » (Proverbes 21:9). Ce verset est dur, mais il s'applique aussi au mari querelleur ! Quand on crie sans cesse, la maison devient insupportable. Les enfants le sentent, ils se cachent ou ils crient à leur tour. Une dispute qui n'est jamais réglée laisse de l'amertume, et l'amertume est comme une racine mauvaise."
+    },
+    {
+     "verset": "Proverbes 21:9"
+    },
+    {
+     "sous_titre": "Parler franchement mais avec respect"
+    },
+    {
+     "texte": "Éphésiens 4:29-32 nous donne une règle simple : « Qu'il ne sorte de votre bouche aucune parole mauvaise, mais, s'il y a lieu, quelque bonne parole, qui serve à l'édification. » Et plus loin : « Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté disparaissent du milieu de vous. Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement. » Cela ne veut pas dire cacher ses sentiments. On peut dire : « Je suis blessée par ce que tu as fait. » Mais on ne dit pas : « Tu n'es qu'un incapable. » La première phrase ouvre un dialogue, la deuxième le ferme."
+    },
+    {
+     "verset": "Éphésiens 4:29-32"
+    },
+    {
+     "sous_titre": "La règle d'or"
+    },
+    {
+     "texte": "Jésus nous a laissé une règle simple : « Tout ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux » (Matthieu 7:12). Posons-nous la question : comment voudrais-je que mon conjoint me parle quand je me trompe ? Eh bien, parlons-lui de cette manière. Cette phrase seule peut changer une maison."
+    },
+    {
+     "verset": "Matthieu 7:12"
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Mettre cela en pratique dans la vie de tous les jours",
+   "references": [
+    "Colossiens 3:18-19",
+    "1 Pierre 3:7",
+    "Tite 2:3-5",
+    "1 Timothée 5:3-8"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Pour les maris"
+    },
+    {
+     "texte": "Ce message n'est pas seulement pour les femmes. Colossiens 3:19 dit : « Maris, aimez vos femmes, et ne vous aigrissez pas contre elles. » Et 1 Pierre 3:7 demande aux maris de vivre avec leur femme avec sagesse, en honorant la femme, qui est plus faible physiquement, et qui hérite avec lui de la grâce de la vie, afin que rien ne fasse obstacle à ses prières. Autrement dit : un mari qui maltraite sa femme a des prières qui ne montent plus librement. Respecter sa femme est une affaire de vie spirituelle."
+    },
+    {
+     "verset": "1 Pierre 3:7"
+    },
+    {
+     "texte": "Un homme peut se demander : est-ce que ma femme a le droit de donner son avis sur nos dépenses ? Est-ce que je l'écoute quand elle parle ? Est-ce que je l'aide avec les enfants, ou est-ce que je pense que « ce n'est pas un travail d'homme » ? Jésus a lavé les pieds de ses disciples. Il n'y a pas de travail trop petit pour celui qui aime."
+    },
+    {
+     "sous_titre": "Pour les femmes"
+    },
+    {
+     "texte": "Tite 2:3-5 demande aux femmes âgées d'enseigner les jeunes à aimer leur mari et leurs enfants, à être sages, pures, travailleuses dans leur maison, et bonnes. Une jeune femme peut chercher une aînée respectée dans l'église, une femme dont la maison est paisible, et apprendre auprès d'elle. Elle n'est pas obligée de tout porter seule."
+    },
+    {
+     "texte": "Imaginons Esther, jeune mère qui gagne un petit revenu en vendant des légumes. Son mari fait des travaux de maçonnerie, mais le travail est rare. Au lieu de lui dire : « Tu ne sers à rien », elle lui dit : « Mettons notre argent ensemble et prions pour trouver une solution. » Ils tiennent un petit cahier de comptes. Aucun des deux n'a perdu sa dignité. Ils sont devenus une équipe."
+    },
+    {
+     "sous_titre": "Pour les célibataires, les veuves, les mères seules"
+    },
+    {
+     "texte": "Toutes les femmes ne sont pas mariées. Certaines sont veuves, divorcées, ou mères seules. La Bible ne les oublie pas. 1 Timothée 5:3-8 demande à l'église de prendre soin des veuves qui sont vraiment seules, et à la famille de ne pas abandonner les siens. Si tu es dans cette situation, sache que ta valeur ne dépend pas de ta situation de mariage. Dieu est « le père des orphelins, le défenseur des veuves » (Psaume 68:6). Cherche une église où tu seras soutenue, et ne te laisse pas humilier par les remarques des gens."
+    },
+    {
+     "sous_titre": "Pour les parents : comment élever nos enfants"
+    },
+    {
+     "texte": "Les enfants apprennent surtout en regardant. Un garçon qui voit son père respecter sa mère devient un homme qui respecte les femmes. Une fille qui voit sa mère travailler avec sagesse et parler avec douceur apprend qu'elle a de la valeur. Envoyons nos filles à l'école, autant que nos garçons. Apprenons à nos garçons à partager les tâches de la maison. Cela fait partie de l'éducation chrétienne."
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Les questions qu'on pose souvent",
+   "references": [
+    "1 Corinthiens 11:3",
+    "Genèse 2:24",
+    "Proverbes 31:26",
+    "Actes 18:26"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "« Alors, qui décide dans la maison ? »"
+    },
+    {
+     "texte": "La Bible dit que le mari est la tête de sa femme comme Christ est la tête de l'Église (Éphésiens 5:23). Mais regardez comment Christ dirige : il écoute, il sert, il donne sa vie. Un bon mari écoute avant de décider. Il demande l'avis de sa femme, souvent elle voit ce qu'il n'a pas vu. Ils prient ensemble. Si après cela ils ne sont pas d'accord, le mari prend la responsabilité de la décision, mais jamais pour écraser sa femme. Une décision qui fait souffrir toute la famille n'est pas une décision dirigée par Christ."
+    },
+    {
+     "sous_titre": "« Et si mon mari n'est pas chrétien ? »"
+    },
+    {
+     "texte": "Pierre répond clairement : par ta conduite, ton respect, ta pureté, et ta douceur, tu peux gagner ton mari sans un mot (1 Pierre 3:1-2). Cela demande de la patience, parfois des années. Continue à prier pour lui, reste fidèle à ton église, et ne le provoque pas par des reproches sur sa religion. Si ton mari te demande de renier ta foi, souviens-toi qu'il faut obéir à Dieu avant les hommes. Cherche conseil auprès de ton pasteur."
+    },
+    {
+     "sous_titre": "« Et si ma femme gagne plus que moi ? »"
+    },
+    {
+     "texte": "Voilà une situation fréquente aujourd'hui. Certains hommes se sentent diminués. Mais la valeur d'un homme ne dépend pas de la taille de son salaire. Elle dépend de son caractère, de sa fidélité, de sa façon d'aimer. Remercions Dieu pour tout ce qui entre dans la maison, quelle que soit la personne qui le gagne. Proverbes 31 montre une femme qui gagne de l'argent, et son mari ne s'en trouve pas amoindri. Il est respecté aux portes."
+    },
+    {
+     "sous_titre": "« La femme peut-elle enseigner et servir dans l'église ? »"
+    },
+    {
+     "texte": "Nous avons vu que Priscille a aidé à instruire Apollos (Actes 18:26) et que des femmes ont servi Jésus. Les femmes ont une grande place dans l'église : elles prient, enseignent les enfants et les autres femmes, visitent les malades, accueillent, aident les pauvres, partagent l'Évangile. Sur la question précise des responsabilités d'autorité dans l'église, les chrétiens sérieux n'ont pas tous la même lecture de certains passages. Ce qui est sûr, c'est que Dieu donne des dons aux femmes comme aux hommes, et que l'église a besoin de tous. Parlons-en avec nos responsables, avec humilité, sans esprit de bataille."
+    }
+   ]
+  },
+  {
+   "numero": "9",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "La femme est créée à l'image de Dieu, avec une valeur égale à l'homme. Elle est une partenaire, pas une concurrente ni une servante. Celle qui craint l'Éternel est louée."
+     "texte": "L'homme et la femme sont tous deux créés à l'image de Dieu, avec la même valeur. La femme n'est ni une servante muette ni une rivale : elle est une partenaire. Se soumettre selon la Bible, c'est choisir librement, par amour pour Christ, de faire passer l'autre avant soi, et le mari est appelé à aimer comme Christ a aimé l'Église. La soumission ne veut jamais dire obéir au péché ou supporter la violence."
+    },
+    {
+     "texte": "Nous refusons deux mensonges : celui qui dit à la femme de se taire et de souffrir, et celui qui lui dit de se battre contre l'homme. Nous choisissons le chemin de Christ : le respect, la parole sage, le pardon, et un foyer qui se bâtit à deux. Celle qui craint l'Éternel sera louée."
     },
     {
      "verset": "Proverbes 31:30"
@@ -99,8 +415,8 @@
     "Faux"
    ],
    "reponse": 1,
-   "explication": "Elle suit l'exemple de Christ, égal au Père mais soumis par amour (Philippiens 2:6-8).",
-   "section": "1"
+   "explication": "Elle suit l'exemple de Christ, égal au Père mais soumis par amour (Philippiens 2:6-8). Sa valeur reste entière.",
+   "section": "4"
   },
   {
    "question": "Soumission veut dire obéir sans jamais donner son avis : vrai ou faux ?",
@@ -109,8 +425,8 @@
     "Faux"
    ],
    "reponse": 1,
-   "explication": "Proverbes 31:26 : elle ouvre la bouche avec sagesse.",
-   "section": "1"
+   "explication": "Proverbes 31:26 : la femme sage ouvre la bouche avec sagesse. Elle parle avec douceur et respect.",
+   "section": "3"
   },
   {
    "question": "Mari et femme sont des partenaires, pas des concurrents : vrai ou faux ?",
@@ -119,15 +435,103 @@
     "Faux"
    ],
    "reponse": 0,
-   "explication": "Genèse 2:18 : une aide qui lui corresponde.",
-   "section": "1"
+   "explication": "Genèse 2:18 : Dieu fait une aide semblable à l'homme. Ils sont faits pour avancer ensemble.",
+   "section": "2"
+  },
+  {
+   "question": "À qui est donnée l'image de Dieu dans Genèse 1:27 ?",
+   "choix": [
+    "À l'homme seulement",
+    "À l'homme et à la femme",
+    "Aux anges"
+   ],
+   "reponse": 1,
+   "explication": "Dieu créa l'homme à son image, il les créa homme et femme (Genèse 1:27).",
+   "section": "2"
+  },
+  {
+   "question": "Que doit faire une femme si son mari lui demande de commettre un péché ?",
+   "choix": [
+    "Obéir pour avoir la paix",
+    "Dire non avec respect, car il faut obéir à Dieu avant les hommes",
+    "Quitter sa maison sans rien dire"
+   ],
+   "reponse": 1,
+   "explication": "Actes 5:29 : il faut obéir à Dieu plutôt qu'aux hommes.",
+   "section": "4"
+  },
+  {
+   "question": "Que demande Éphésiens 5:25 aux maris ?",
+   "choix": [
+    "De se faire servir",
+    "D'aimer leur femme comme Christ a aimé l'Église",
+    "De décider sans écouter"
+   ],
+   "reponse": 1,
+   "explication": "Christ s'est livré lui-même pour l'Église. Le mari est appelé à servir et à se donner.",
+   "section": "4"
+  },
+  {
+   "question": "Une femme qui est frappée doit supporter en silence pour plaire à Dieu : vrai ou faux ?",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "reponse": 1,
+   "explication": "Psaume 11:5 : Dieu hait celui qui se plaît à la violence. Elle doit chercher de l'aide et se protéger.",
+   "section": "4"
+  },
+  {
+   "question": "Que montre l'histoire de Marie, assise aux pieds de Jésus dans Luc 10:38-42 ?",
+   "choix": [
+    "Que les femmes doivent rester à la cuisine",
+    "Que Jésus accueille les femmes comme élèves de la Parole",
+    "Que Marthe avait tort de travailler"
+   ],
+   "reponse": 1,
+   "explication": "Jésus dit que Marie a choisi la bonne part. Les femmes ont le droit d'apprendre.",
+   "section": "5"
+  },
+  {
+   "question": "Qui est le premier témoin de la résurrection de Jésus dans Jean 20 ?",
+   "choix": [
+    "Pierre",
+    "Jean",
+    "Marie de Magdala"
+   ],
+   "reponse": 2,
+   "explication": "Jésus apparaît d'abord à Marie de Magdala et l'envoie annoncer la nouvelle (Jean 20:14-18).",
+   "section": "5"
+  },
+  {
+   "question": "Quelle est la règle d'or que Jésus nous donne pour parler à notre conjoint ?",
+   "choix": [
+    "Faire pour les autres ce que nous voulons qu'on fasse pour nous",
+    "Répondre à chaque insulte par une insulte",
+    "Se taire toujours"
+   ],
+   "reponse": 0,
+   "explication": "Matthieu 7:12 : tout ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux.",
+   "section": "6"
+  },
+  {
+   "question": "D'où vient la vraie valeur de la femme selon Proverbes 31:30 ?",
+   "choix": [
+    "De sa beauté",
+    "De sa crainte de l'Éternel",
+    "De son salaire"
+   ],
+   "reponse": 1,
+   "explication": "La femme qui craint l'Éternel est celle qui sera louée (Proverbes 31:30).",
+   "section": "8"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
-  "Apprends par cœur Proverbes 31:30.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Lis lentement Proverbes 31:10-31 et note trois qualités de cette femme que tu veux voir grandir dans ta vie, ou, si tu es un homme, trois choses que tu peux faire pour honorer les femmes de ta famille.",
+  "Si tu es marié ou mariée, choisis un moment calme cette semaine. Dis à ton conjoint une chose pour laquelle tu le remercies, et demande-lui : « Qu'est-ce que je peux faire pour t'aider davantage ? »",
+  "Pense à une parole dure que tu as dite dans ta maison. Demande pardon à la personne concernée et remplace cette parole par une parole qui construit.",
+  "Si une femme de ton entourage subit des coups ou des menaces, parle-en à un responsable d'église de confiance. Prie pour elle et ne la laisse pas seule.",
+  "Apprends par cœur Proverbes 31:30 et parle de ce que tu as découvert à une personne de confiance."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

@@ -7,84 +7,452 @@
  "resume": "Jésus est le seul chemin vers Dieu. Pourquoi, et comment le dire avec amour.",
  "image": "/assets/jesus/jesus-portrait-serein.webp",
  "verset_de_base": "Actes 4:12",
- "lecture_minutes": 6,
+ "lecture_minutes": 28,
  "objectifs": [
-  "Comprendre le thème : Toutes les religions conduisent à Dieu ?.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Comprendre ce que le mensonge « toutes les religions mènent à Dieu » a de vrai et de faux.",
+  "Écouter ce que Jésus dit de lui-même et pourquoi il est le seul chemin.",
+  "Apprendre à parler de Jésus avec respect, douceur et clarté."
  ],
- "introduction": "« Toutes les religions mènent à Dieu. Il y a plusieurs chemins. Le plus important, c'est d'être sincère. » Tout cela sonne bien, et il est populaire de le penser. C'est le chemin facile. Mais qu'est-ce que Jésus a dit ?",
+ "introduction": "« Toutes les religions mènent à Dieu. Ce sont seulement des chemins différents vers la même montagne. Le plus important, c'est d'être sincère. » Tu as sûrement entendu cela. Peut-être l'as-tu dit toi-même. Dans nos quartiers, nos familles, nos lieux de travail, on trouve des voisins, des amis, des parents qui ont des croyances différentes. Ils prient, ils jeûnent, ils donnent aux pauvres, ils cherchent à vivre honnêtement. Beaucoup sont des gens très sérieux, très respectueux de Dieu. Et on se dit : comment dire que seul un chemin est bon ?\n\nCette façon de penser est agréable. Elle évite les disputes. Elle ne met personne mal à l'aise. Elle plaît aux gens, et c'est pourquoi elle est si répandue. C'est le chemin facile. Mais la question importante n'est pas : « Qu'est-ce qui est agréable à entendre ? » C'est : « Qu'est-ce que Jésus a dit ? » Et aussi : « Qu'est-ce qui est vrai ? »\n\nDans cet enseignement, nous allons écouter Jésus, l'un de ses apôtres, et la Bible entière. Nous apprendrons aussi à parler avec douceur, avec respect pour chaque personne, sans moquerie et sans peur. Car la parole de Jésus est dure à entendre pour certains, mais elle est aussi la plus belle nouvelle du monde : il y a un chemin, et il est ouvert à tous.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Ce que dit Jésus",
+   "titre": "Ce que le mensonge a de vrai, et ce qu'il a de faux",
    "references": [
-    "Jean 14:6",
-    "Actes 4:12",
-    "1 Timothée 2:5-6",
-    "Jean 3:3",
-    "Matthieu 7:13-14",
-    "Galates 1:8"
+    "Romains 1:19-20",
+    "Proverbes 14:12"
    ],
    "blocs": [
     {
-     "texte": "Lisons Jean 14:6 et Actes 4:12. Jésus : « Je suis le chemin, la vérité et la vie. Nul ne vient au Père que par moi. » Pierre : il n'y a de salut en aucun autre ; aucun autre nom n'a été donné parmi les hommes."
+     "sous_titre": "Des gens sincères et respectables"
     },
     {
-     "texte": "Ces paroles sont étroites, mais elles viennent de Celui qui est mort pour nous. Les dire avec amour, pas avec orgueil."
+     "texte": "Commençons par dire ce qui est vrai. Il y a, dans toutes les religions, des personnes sincères. Elles cherchent Dieu, elles veulent faire le bien, elles prient avec cœur. La Bible ne dit jamais que ces personnes sont méprisables. Elle dit que chaque être humain est créé à l'image de Dieu, et mérite le respect. Nous devons les aimer, les écouter, les servir."
     },
     {
-     "texte": "Lisons 1 Timothée 2:5-6 et Jean 3:3. Un seul médiateur entre Dieu et les hommes : Jésus-Christ, qui s'est donné en rançon. Il faut naître de nouveau."
+     "sous_titre": "Une soif de Dieu dans le cœur de tous"
     },
     {
-     "texte": "Aucune religion ne peut effacer nos péchés : Jésus l'a fait."
+     "texte": "Paul dit aux Romains que ce qu'on peut connaître de Dieu est manifeste parmi les hommes : la création le montre depuis toujours. Tout homme sent qu'il y a un Créateur. Cette soif de Dieu est universelle. C'est pourquoi il y a des religions partout dans le monde. Les hommes cherchent Dieu à tâtons, comme dans le noir."
     },
     {
-     "texte": "Lisons Matthieu 7:13-14 et Galates 1:8. Le chemin qui mène à la vie est étroit. Même un ange qui annoncerait un autre évangile serait maudit."
+     "verset": "Romains 1:19-20"
     },
     {
-     "texte": "La vérité n'est pas ce qui est populaire."
+     "sous_titre": "Où est l'erreur ?"
+    },
+    {
+     "texte": "L'erreur est dans la conclusion : « Donc tous les chemins mènent à Dieu. » Imagine un voyageur qui doit se rendre dans une grande ville, et qui trouve cinq routes. Quatre se perdent dans la forêt. Une seule arrive à la ville. Si tout le monde dit : « Toutes les routes sont bonnes ! », ce voyageur risque de se perdre, même s'il marche très sincèrement. La sincérité ne suffit pas pour arriver. Il faut aussi la bonne route."
+    },
+    {
+     "sous_titre": "Sincère, mais dans l'erreur"
+    },
+    {
+     "texte": "Le livre des Proverbes dit : telle voie paraît droite à un homme, mais son issue, c'est la voie de la mort. Une personne peut croire sincèrement une chose et se tromper. Un malade qui prend un faux médicament, même avec confiance, n'est pas guéri. Ce n'est pas notre foi qui sauve, mais celui en qui nous avons mis notre foi."
+    },
+    {
+     "verset": "Proverbes 14:12"
+    },
+    {
+     "sous_titre": "Deux idées différentes sur Dieu"
+    },
+    {
+     "texte": "Les religions ne disent pas toutes la même chose. Elles se contredisent sur des questions essentielles : qui est Dieu, comment il est, qui est Jésus, comment l'homme est sauvé, ce qui se passe après la mort. Si on respecte vraiment les autres religions, on les prend au sérieux. On ne dit pas qu'elles disent toutes la même chose, car ce serait ne pas les écouter. On accepte qu'il y ait de vraies différences, et on cherche la vérité."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Répondre avec amour",
+   "titre": "Ce que dit Jésus",
    "references": [
-    "Marc 7:8-9",
-    "Colossiens 2:8",
-    "1 Pierre 3:15-16",
-    "Matthieu 9:36-38",
-    "Jean 14:6"
+    "Jean 14:6",
+    "Jean 10:9",
+    "Actes 4:12",
+    "1 Timothée 2:5-6"
    ],
    "blocs": [
     {
-     "texte": "Lisons Marc 7:8-9 et Colossiens 2:8. Les traditions humaines peuvent remplacer le commandement de Dieu. Il faut se garder des philosophies et traditions qui éloignent du Christ."
+     "sous_titre": "« Je suis le chemin »"
     },
     {
-     "texte": "Aimer sa culture ne veut pas dire tout garder. Examiner ce qui est conforme à la Bible."
+     "texte": "Voici les paroles de Jésus à ses disciples, la veille de sa mort : je suis le chemin, la vérité et la vie. Nul ne vient au Père que par moi. Jésus ne dit pas : « Je montre le chemin. » Il ne dit pas : « Je suis un chemin parmi d'autres. » Il dit : « Je suis le chemin. » Il parle avec une autorité que personne d'autre n'a."
     },
     {
-     "texte": "Lisons 1 Pierre 3:15-16 et Matthieu 9:36-38. Avec douceur et respect, en rendant compte de notre espérance. Avec compassion, comme Jésus devant les foules sans berger."
+     "verset": "Jean 14:6"
     },
     {
-     "texte": "On respecte la personne sans cacher la vérité."
+     "sous_titre": "Pourquoi parle-t-il ainsi ?"
     },
     {
-     "texte": "Lisons Jean 14:6. Un nom, une phrase simple, un geste d'amitié."
+     "texte": "Thomas venait de dire : nous ne savons pas où tu vas ; comment pouvons-nous en savoir le chemin ? Jésus ne répond pas par un enseignement long. Il répond par lui-même. Le chemin vers Dieu, ce n'est pas une règle, ni un lieu, ni un rite. C'est une personne. Et cette personne dit qu'on ne peut pas aller au Père sans passer par elle."
     },
     {
-     "texte": "Proposer de s'exercer à voix haute."
+     "sous_titre": "La porte"
+    },
+    {
+     "texte": "Jésus dit aussi : je suis la porte. Si quelqu'un entre par moi, il sera sauvé. Une maison n'a pas dix portes pour entrer, elle en a une. Cela n'est pas fait pour exclure les gens. C'est fait pour que tous puissent entrer par la même porte, riches et pauvres, hommes et femmes, savants et illettrés."
+    },
+    {
+     "verset": "Jean 10:9"
+    },
+    {
+     "sous_titre": "Pierre fait la même déclaration"
+    },
+    {
+     "texte": "Pierre, devant les chefs de son peuple, dit une chose qui a dû les choquer : il n'y a de salut en aucun autre ; car il n'y a sous le ciel aucun autre nom qui ait été donné parmi les hommes, par lequel nous devions être sauvés. Aucun autre nom : pas un grand prophète, pas un fondateur, pas un saint, pas un ancêtre."
+    },
+    {
+     "verset": "Actes 4:12"
+    },
+    {
+     "sous_titre": "Un seul médiateur"
+    },
+    {
+     "texte": "Paul écrit à Timothée : il y a un seul Dieu, et aussi un seul médiateur entre Dieu et les hommes, Jésus-Christ homme, qui s'est donné lui-même en rançon pour tous. Un médiateur est quelqu'un qui se place entre deux personnes pour les réconcilier. Jésus peut le faire parce qu'il est vrai Dieu et vrai homme, et parce qu'il a payé le prix de notre péché."
+    },
+    {
+     "verset": "1 Timothée 2:5-6"
+    },
+    {
+     "sous_titre": "Ce n'est pas une idée de l'Église, mais de Jésus"
+    },
+    {
+     "texte": "Certains pensent que c'est une idée des missionnaires ou des églises. En réalité, c'est Jésus lui-même qui l'a dit, en des mots très simples. Le chrétien ne se réjouit pas que d'autres soient perdus. Il rapporte fidèlement ce que Jésus a dit, avec tristesse et avec amour."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Ce que nous retenons",
-   "references": [],
+   "titre": "Pourquoi un seul chemin ?",
+   "references": [
+    "Romains 3:23",
+    "Romains 6:23",
+    "Éphésiens 2:8-9",
+    "1 Corinthiens 15:3-4"
+   ],
    "blocs": [
     {
-     "texte": "Jésus est le seul chemin vers le Père. Nous le disons avec amour, avec respect pour chaque personne, et sans honte. C'est la meilleure nouvelle qui existe : il y a un chemin, et il est ouvert à tous."
+     "sous_titre": "Le problème est plus profond que ce qu'on pense"
+    },
+    {
+     "texte": "On pense souvent que notre problème est un manque de connaissances ou de bonnes habitudes. La Bible dit que notre problème, c'est le péché. Tous ont péché et sont privés de la gloire de Dieu. Et le salaire du péché, c'est la mort. Le péché nous sépare de Dieu, qui est saint. Nos efforts, même sincères, ne suffisent pas à effacer cette séparation."
+    },
+    {
+     "verset": "Romains 3:23"
+    },
+    {
+     "verset": "Romains 6:23"
+    },
+    {
+     "sous_titre": "Imagine une dette"
+    },
+    {
+     "texte": "Imagine un homme qui doit une très grosse dette à un riche propriétaire. Il peut décider de travailler dur, d'être honnête, de ne plus jamais voler. C'est très bien. Mais cela ne paie pas la dette qu'il a déjà. Pour qu'elle soit effacée, quelqu'un doit la payer. Les bonnes œuvres sont précieuses, mais elles ne remplacent pas ce paiement."
+    },
+    {
+     "sous_titre": "Les autres chemins disent : « Fais »"
+    },
+    {
+     "texte": "Sans les caricaturer, on peut dire que beaucoup de religions disent à l'homme : fais ceci, évite cela, prie tant de fois, donne telle somme, jeûne tel temps, et peut-être que Dieu t'acceptera. L'homme monte comme sur une échelle vers Dieu, sans jamais savoir s'il est arrivé en haut. Cela demande de grands efforts, et cela laisse souvent un doute."
+    },
+    {
+     "sous_titre": "L'Évangile dit : « C'est fait »"
+    },
+    {
+     "texte": "L'Évangile annonce autre chose : Dieu est descendu. Il est venu à nous en Jésus. Il a pris notre place sur la croix, il est ressuscité, et il offre le pardon gratuitement. C'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est pas par les œuvres, afin que personne ne se glorifie."
+    },
+    {
+     "verset": "Éphésiens 2:8-9"
+    },
+    {
+     "sous_titre": "Pourquoi les autres fondateurs ne peuvent pas faire la même chose"
+    },
+    {
+     "texte": "Jésus a dit qu'il donnait sa vie en rançon pour beaucoup. Il est mort pour nos péchés, il a été enseveli, il est ressuscité le troisième jour. Un chef qui meurt et reste dans la tombe ne peut pas donner la vie. Jésus, lui, est sorti du tombeau, et c'est pour cela que ses disciples ont tout quitté pour l'annoncer. La résurrection est la preuve que ce qu'il dit est vrai."
+    },
+    {
+     "verset": "1 Corinthiens 15:3-4"
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Naître de nouveau, plutôt que se rendre meilleur",
+   "references": [
+    "Jean 3:1-7",
+    "Jean 3:16-17",
+    "Jean 17:3",
+    "Jean 1:12",
+    "Matthieu 7:13-14"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Nicodème, un homme religieux"
+    },
+    {
+     "texte": "Nicodème était un homme très religieux et respecté. Il était maître en Israël. Il est venu voir Jésus de nuit. Jésus ne lui a pas dit : « Continue, tu es sur la bonne voie. » Il lui a dit : en vérité, si un homme ne naît de nouveau, il ne peut voir le royaume de Dieu. Même un homme très religieux a besoin d'une nouvelle naissance, d'un changement du cœur que Dieu seul peut donner."
+    },
+    {
+     "verset": "Jean 3:1-7"
+    },
+    {
+     "sous_titre": "La grande promesse"
+    },
+    {
+     "texte": "Peu après, Jésus dit les mots que beaucoup connaissent par cœur : Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle. Dieu ne s'est pas contenté de nous montrer un chemin. Il a donné son Fils."
+    },
+    {
+     "verset": "Jean 3:16-17"
+    },
+    {
+     "sous_titre": "Une relation, plus qu'une religion"
+    },
+    {
+     "texte": "Au fond, la foi chrétienne n'est pas d'abord une religion. C'est une relation avec Dieu, devenue possible par Jésus. Jésus dit : la vie éternelle, c'est qu'ils te connaissent, toi, le seul vrai Dieu, et celui que tu as envoyé, Jésus-Christ. Et Jean écrit : à tous ceux qui l'ont reçu, il a donné le pouvoir de devenir enfants de Dieu."
+    },
+    {
+     "verset": "Jean 17:3"
+    },
+    {
+     "verset": "Jean 1:12"
+    },
+    {
+     "sous_titre": "Ce que cela veut dire pour les chrétiens aussi"
+    },
+    {
+     "texte": "Attention : cela s'applique aussi à ceux qui sont nés dans une famille chrétienne. Être baptisé quand on est petit, porter un nom biblique, aller à l'église : tout cela ne sauve pas par soi-même. Il faut croire personnellement en Jésus et le recevoir. Le piège de la religion existe partout, y compris chez nous."
+    },
+    {
+     "sous_titre": "Le chemin est étroit, mais ouvert"
+    },
+    {
+     "texte": "Jésus dit : entrez par la porte étroite. Large est la porte, spacieux est le chemin qui mène à la perdition, et il y en a beaucoup qui y entrent. Étroite est la porte, resserré le chemin qui mène à la vie, et il y en a peu qui les trouvent. Il faut passer sans bagages encombrants : orgueil, fierté, bonnes œuvres sur lesquelles on compte. Mais la porte est ouverte à tous ceux qui veulent bien venir."
+    },
+    {
+     "verset": "Matthieu 7:13-14"
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Quand la vérité n'est pas populaire",
+   "references": [
+    "Galates 1:8",
+    "Marc 7:8-9",
+    "Colossiens 2:8",
+    "Exode 20:12",
+    "Matthieu 10:37"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un seul évangile"
+    },
+    {
+     "texte": "Paul est très ferme dans sa lettre aux Galates : quand nous-mêmes, quand un ange du ciel annoncerait un autre évangile que celui que nous vous avons annoncé, qu'il soit anathème ! Cela veut dire que même une voix très belle, même un messager qui semble venir du ciel, ne doit pas être écouté s'il change le message de Jésus. La vérité n'est pas ce qui est populaire ou à la mode."
+    },
+    {
+     "verset": "Galates 1:8"
+    },
+    {
+     "sous_titre": "Les traditions humaines"
+    },
+    {
+     "texte": "Jésus a dit aux chefs religieux de son temps : vous abandonnez le commandement de Dieu, et vous observez la tradition des hommes. Paul avertit : prenez garde que personne ne fasse de vous sa proie par la philosophie et par de vaines tromperies, s'appuyant sur la tradition des hommes, sur les rudiments du monde, et non sur Christ."
+    },
+    {
+     "verset": "Marc 7:8-9"
+    },
+    {
+     "verset": "Colossiens 2:8"
+    },
+    {
+     "sous_titre": "Aimer sa culture sans tout garder"
+    },
+    {
+     "texte": "Beaucoup de chrétiens africains se demandent : « Si je suis Jésus, je trahis ma famille, mes ancêtres ? » Il y a beaucoup de belles choses dans nos cultures : l'accueil, le respect des aînés, la solidarité, l'amour des enfants. Un chrétien peut aimer tout cela, et le garder. Mais il examine toute chose à la lumière de la Bible. Ce qui est contraire à la Parole de Dieu, il le laisse."
+    },
+    {
+     "sous_titre": "Honorer ses parents, et suivre Jésus"
+    },
+    {
+     "texte": "Dieu nous demande d'honorer notre père et notre mère. Un chrétien continue donc d'aimer, de respecter, de visiter, d'aider ses parents, même s'ils ne croient pas comme lui. Mais Jésus dit aussi : celui qui aime son père ou sa mère plus que moi n'est pas digne de moi. Quand les deux demandes sont en conflit, c'est Jésus qui passe en premier. On peut le faire avec douceur, avec patience, sans mépriser personne."
+    },
+    {
+     "verset": "Exode 20:12"
+    },
+    {
+     "verset": "Matthieu 10:37"
+    },
+    {
+     "sous_titre": "Le coût peut être réel"
+    },
+    {
+     "texte": "Il faut être honnête : dans certains endroits, suivre Jésus peut coûter cher. On peut perdre des amis, un héritage, la paix de la famille. Jésus l'a dit : si quelqu'un veut venir après moi, qu'il renonce à lui-même, qu'il se charge de sa croix et qu'il me suive. Mais il promet aussi que celui qui perd sa vie à cause de lui la trouvera. Si tu es dans cette situation, cherche une église, des frères, un pasteur qui prie avec toi."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Paul à Athènes : un modèle de respect",
+   "references": [
+    "Actes 17:16-17",
+    "Actes 17:22-23",
+    "Actes 17:30-31"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Il regarde d'abord avec attention"
+    },
+    {
+     "texte": "Paul est arrivé à Athènes, une ville pleine d'idoles. Il en a été irrité dans son cœur. Mais écoute ce qu'il a fait. Il n'a pas insulté la ville. Il a regardé les monuments, les inscriptions. Il a parlé à la place publique avec ceux qui s'y trouvaient. Il a écouté avant de parler."
+    },
+    {
+     "verset": "Actes 17:16-17"
+    },
+    {
+     "sous_titre": "Il part d'un point commun"
+    },
+    {
+     "texte": "Debout devant les sages d'Athènes, il leur a dit : j'ai remarqué que vous êtes à tous égards extrêmement religieux. Il a cité un autel avec l'inscription « au dieu inconnu », et il leur a dit : ce que vous honorez sans le connaître, c'est ce que je vous annonce. Il n'a pas commencé par dire : vous êtes tous dans l'erreur. Il a cherché un point de contact avec leur recherche de Dieu."
+    },
+    {
+     "verset": "Actes 17:22-23"
+    },
+    {
+     "sous_titre": "Puis il dit clairement la vérité"
+    },
+    {
+     "texte": "Paul n'en est pas resté là. Il a dit que Dieu est le Créateur, qu'il n'habite pas dans des temples faits de main d'homme, qu'il demande à tous les hommes de se repentir, et qu'il jugera le monde par un homme qu'il a désigné et qu'il a ressuscité. Certains se sont moqués, d'autres ont voulu l'entendre encore, et quelques-uns ont cru. Paul a fait son travail : il a dit la vérité avec respect, et il a laissé Dieu agir."
+    },
+    {
+     "verset": "Actes 17:30-31"
+    },
+    {
+     "sous_titre": "Ce que nous apprenons"
+    },
+    {
+     "texte": "D'abord, écouter. Ensuite, trouver ce que nous avons en commun : la soif de Dieu, le désir de bien vivre, la famille. Enfin, dire clairement et simplement qui est Jésus. Ne pas moquer, ne pas se montrer supérieur. Mais ne pas cacher la vérité non plus."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Répondre avec amour : comment parler",
+   "references": [
+    "1 Pierre 3:15-16",
+    "Matthieu 9:36-38",
+    "Colossiens 4:5-6"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Avec douceur et respect"
+    },
+    {
+     "texte": "Pierre écrit : sanctifiez dans vos cœurs Christ le Seigneur. Soyez toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous, et ayez une bonne conscience. Le ton compte autant que les mots. Un message juste dit avec arrogance fait fuir."
+    },
+    {
+     "verset": "1 Pierre 3:15-16"
+    },
+    {
+     "sous_titre": "Avec compassion"
+    },
+    {
+     "texte": "Quand Jésus voyait les foules, il avait compassion d'elles, parce qu'elles étaient languissantes et abattues, comme des brebis qui n'ont point de berger. Il disait que la moisson est grande, mais que peu d'ouvriers y travaillent. Nous ne parlons pas pour gagner une dispute. Nous parlons parce que nous aimons des personnes, et que nous voulons que ces personnes connaissent le berger."
+    },
+    {
+     "verset": "Matthieu 9:36-38"
+    },
+    {
+     "sous_titre": "Quelques conseils simples"
+    },
+    {
+     "texte": "Écoute avant de parler. Pose des questions : « Qu'est-ce qui est important pour toi dans ta foi ? » Raconte ce que Jésus a fait dans ta vie, avec simplicité. Ne dis pas du mal de la religion de l'autre. Ne te mets pas en colère. Il vaut mieux une conversation calme et un lien d'amitié que dix arguments gagnés et un ami perdu."
+    },
+    {
+     "sous_titre": "Une phrase simple à retenir"
+    },
+    {
+     "texte": "Tu peux dire quelque chose comme : « J'ai beaucoup de respect pour ce que tu crois. Pour moi, Jésus a changé ma vie. Il a dit qu'il est le chemin, la vérité et la vie. Je voudrais te raconter pourquoi je le crois. » Pas besoin de longs discours. Un nom, une phrase, un geste d'amitié."
+    },
+    {
+     "verset": "Colossiens 4:5-6"
+    },
+    {
+     "sous_titre": "Prenons le cas d'un collègue"
+    },
+    {
+     "texte": "Imagine que tu travailles avec un collègue appelé Ibrahim, un homme sérieux et respectueux, qui prie plusieurs fois par jour. Il te dit : « Pour moi, toutes les religions disent la même chose. » Tu ne te fâches pas. Tu lui dis : « Je respecte ta prière. Moi, ce qui m'a touché, c'est que Jésus ne dit pas seulement : fais des efforts. Il dit : j'ai payé pour toi. » Il ne change peut-être pas d'avis tout de suite. Mais tu as semé. Tu continues d'être son ami, de l'aider, et de prier pour lui."
+    },
+    {
+     "sous_titre": "S'exercer à voix haute"
+    },
+    {
+     "texte": "Il est utile de s'exercer, avec un frère ou une sœur de l'église, à dire à voix haute une courte phrase sur Jésus. Notre peur diminue quand nous avons déjà prononcé les mots une fois. Demande aussi à Dieu le courage et l'amour, car personne ne peut convaincre le cœur d'un autre : c'est le Saint-Esprit qui ouvre les cœurs."
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Les questions que l'on pose",
+   "references": [
+    "1 Timothée 2:3-4",
+    "Romains 10:13-15",
+    "Romains 3:10"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "« Et ceux qui n'ont jamais entendu parler de Jésus ? »"
+    },
+    {
+     "texte": "C'est une question honnête, souvent posée. Nous ne savons pas tout. Nous savons que Dieu est juste et aimant : celui qui juge toute la terre ne fera-t-il pas ce qui est juste ? Nous savons aussi que Dieu veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité. Cette question ne doit pas nous endormir. Elle doit nous pousser à annoncer l'Évangile, car comment croiront-ils en celui dont ils n'ont pas entendu parler ?"
+    },
+    {
+     "verset": "1 Timothée 2:3-4"
+    },
+    {
+     "verset": "Romains 10:13-15"
+    },
+    {
+     "sous_titre": "« C'est trop étroit, c'est de l'orgueil »"
+    },
+    {
+     "texte": "Dire « Jésus est le seul chemin » n'est pas de l'orgueil, si on le dit humblement. Quelqu'un qui a été sauvé d'une noyade ne dit pas : « Je suis meilleur que les autres. » Il dit : « Je me suis noyé, et quelqu'un m'a sauvé. » Le chrétien est d'abord quelqu'un qui reconnaît qu'il avait besoin d'être sauvé. Il ne se vante pas, il remercie."
+    },
+    {
+     "sous_titre": "« Mon père et mes ancêtres ont suivi autre chose »"
+    },
+    {
+     "texte": "Il est difficile de penser à des personnes qu'on aime et qui sont mortes. Nous ne jugeons pas. Nous laissons le jugement à Dieu, qui est parfaitement juste et miséricordieux. Notre rôle est d'aimer les vivants et de leur annoncer ce que Jésus a fait."
+    },
+    {
+     "sous_titre": "« Et les bonnes personnes d'autres religions ? »"
+    },
+    {
+     "texte": "Il y a de bonnes personnes partout. Mais la Bible dit que personne n'est juste devant Dieu par ses propres moyens. Le salut ne dépend pas de la qualité de notre vie, mais de ce que Jésus a fait pour nous. C'est pourquoi même le meilleur chrétien est sauvé par grâce, comme le plus grand pécheur."
+    },
+    {
+     "verset": "Romains 3:10"
+    },
+    {
+     "sous_titre": "« Pourquoi Dieu n'a-t-il pas rendu cela plus facile ? »"
+    },
+    {
+     "texte": "En fait, Dieu l'a rendu aussi facile que possible : il a envoyé son Fils, il a payé le prix, et il offre le salut gratuitement à tous. Il ne demande pas d'argent, ni de rituel compliqué, ni de longue marche. Il demande de croire et de recevoir. Le plus pauvre et le plus illettré peut le faire, aujourd'hui, dans sa maison."
+    }
+   ]
+  },
+  {
+   "numero": "9",
+   "titre": "Ce que nous retenons",
+   "references": [
+    "Actes 4:12"
+   ],
+   "blocs": [
+    {
+     "texte": "Le mensonge dit : « Toutes les religions mènent à Dieu. » Jésus répond : « Je suis le chemin, la vérité et la vie. Nul ne vient au Père que par moi. » Nous respectons chaque personne. Nous écoutons. Nous aimons. Mais nous ne cachons pas ce que Jésus a dit."
+    },
+    {
+     "texte": "Notre message n'est pas : « Voici une meilleure religion. » Il est : « Dieu est venu à nous en Jésus. Il a payé le prix de nos péchés. Il est ressuscité. Il t'invite. » C'est la meilleure nouvelle qui existe : il y a un chemin, et il est ouvert à tous."
     },
     {
      "verset": "Actes 4:12"
@@ -100,39 +468,153 @@
  ],
  "questions": [
   {
-   "question": "Le plus important n'est pas ce que je crois mais ma sincérité : vrai ou faux ?",
+   "question": "Que dit Jésus en Jean 14:6 ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Je suis un chemin parmi d'autres",
+    "Je suis le chemin, la vérité et la vie, nul ne vient au Père que par moi",
+    "Le chemin est dans vos efforts"
    ],
    "reponse": 1,
-   "explication": "On peut être sincèrement dans l'erreur (Proverbes 14:12).",
+   "explication": "Jean 14:6.",
+   "section": "2"
+  },
+  {
+   "question": "Que dit Pierre en Actes 4:12 ?",
+   "choix": [
+    "Il y a plusieurs noms qui sauvent",
+    "Il n'y a de salut en aucun autre que Jésus",
+    "Le salut vient de notre famille"
+   ],
+   "reponse": 1,
+   "explication": "Actes 4:12.",
+   "section": "2"
+  },
+  {
+   "question": "Qui est le seul médiateur entre Dieu et les hommes ?",
+   "choix": [
+    "Un prophète",
+    "Jésus-Christ",
+    "Un ancêtre"
+   ],
+   "reponse": 1,
+   "explication": "1 Timothée 2:5.",
+   "section": "2"
+  },
+  {
+   "question": "Pourquoi la sincérité ne suffit-elle pas ?",
+   "choix": [
+    "Parce que telle voie paraît droite à l'homme, mais mène à la mort",
+    "Parce que Dieu n'aime pas la sincérité",
+    "Parce que personne n'est sincère"
+   ],
+   "reponse": 0,
+   "explication": "Proverbes 14:12.",
    "section": "1"
   },
   {
-   "question": "Ce serait trahir ma famille de ne pas suivre ses traditions : vrai ou faux ?",
+   "question": "Quel est notre vrai problème devant Dieu, selon Romains 3:23 ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Le manque de savoir",
+    "Le péché, qui nous sépare de Dieu",
+    "Le manque d'argent"
    ],
    "reponse": 1,
-   "explication": "Jésus passe avant la famille (Matthieu 10:37). Mais on honore ses parents.",
-   "section": "1"
+   "explication": "Romains 3:23 ; Romains 6:23.",
+   "section": "3"
   },
   {
-   "question": "Il y a plusieurs chemins pour aller au ciel : vrai ou faux ?",
+   "question": "Comment sommes-nous sauvés, selon Éphésiens 2:8-9 ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Par la grâce, par le moyen de la foi",
+    "Par nos œuvres",
+    "Par nos rites"
+   ],
+   "reponse": 0,
+   "explication": "Éphésiens 2:8-9.",
+   "section": "3"
+  },
+  {
+   "question": "Que dit Jésus à Nicodème, homme très religieux ?",
+   "choix": [
+    "Continue comme tu fais",
+    "Il faut naître de nouveau",
+    "Tu es déjà sauvé"
    ],
    "reponse": 1,
-   "explication": "Jean 14:6 : nul ne vient au Père que par moi.",
-   "section": "1"
+   "explication": "Jean 3:3.",
+   "section": "4"
+  },
+  {
+   "question": "Que dit Matthieu 7:13-14 du chemin qui mène à la vie ?",
+   "choix": [
+    "Il est large et facile",
+    "Il est étroit, et peu le trouvent",
+    "Il n'existe pas"
+   ],
+   "reponse": 1,
+   "explication": "Matthieu 7:13-14.",
+   "section": "4"
+  },
+  {
+   "question": "Que dit Jésus à celui qui aime son père ou sa mère plus que lui ?",
+   "choix": [
+    "Il est digne de moi",
+    "Il n'est pas digne de moi",
+    "Cela n'a pas d'importance"
+   ],
+   "reponse": 1,
+   "explication": "Matthieu 10:37.",
+   "section": "5"
+  },
+  {
+   "question": "Comment Paul commence-t-il son discours à Athènes ?",
+   "choix": [
+    "Par des insultes",
+    "En remarquant que les Athéniens sont très religieux, et en citant leur autel",
+    "En fuyant la ville"
+   ],
+   "reponse": 1,
+   "explication": "Actes 17:22-23.",
+   "section": "6"
+  },
+  {
+   "question": "Comment doit-on répondre à celui qui nous demande raison de notre espérance ?",
+   "choix": [
+    "Avec douceur et respect",
+    "Avec colère",
+    "En se taisant toujours"
+   ],
+   "reponse": 0,
+   "explication": "1 Pierre 3:15-16.",
+   "section": "7"
+  },
+  {
+   "question": "Que ressentait Jésus devant les foules sans berger ?",
+   "choix": [
+    "De l'indifférence",
+    "De la compassion",
+    "De la colère"
+   ],
+   "reponse": 1,
+   "explication": "Matthieu 9:36.",
+   "section": "7"
+  },
+  {
+   "question": "Quelle est la bonne attitude quand on parle de Jésus à quelqu'un d'une autre religion ?",
+   "choix": [
+    "Se moquer de sa foi",
+    "Écouter, respecter, et dire clairement qui est Jésus",
+    "Éviter le sujet toujours"
+   ],
+   "reponse": 1,
+   "explication": "Actes 17 ; 1 Pierre 3:15.",
+   "section": "7"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
+  "Lis Jean 14:1-6 lentement, à voix haute.",
+  "Écris en une ou deux phrases ce que Jésus a fait pour toi. Prépare-toi à le dire à quelqu'un qui te le demande.",
+  "Pense à une personne qui croit autre chose que toi. Prie pour elle par son nom chaque jour cette semaine, et fais-lui un geste d'amitié.",
   "Apprends par cœur Actes 4:12.",
   "Parle de ce que tu as découvert à une personne de confiance."
  ],

@@ -7,13 +7,14 @@
  "resume": "Un cordonnier anglais que Dieu a utilisé pour réveiller l'Église à la mission.",
  "image": "/assets/lieux-bibliques/marche-de-village.webp",
  "verset_de_base": "Actes 1:8",
- "lecture_minutes": 6,
+ "lecture_minutes": 23,
  "objectifs": [
-  "Comprendre le thème : Le père des missions modernes.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Connaître l'histoire de William Carey, cordonnier anglais, parti en Inde en 1793.",
+  "Voir que Dieu utilise des gens ordinaires qui lui obéissent.",
+  "Apprendre à persévérer dans l'épreuve en regardant à Dieu.",
+  "Prendre une décision concrète : prier, donner, témoigner ou servir."
  ],
- "introduction": "William Carey est né en 1761 en Angleterre, dans une famille modeste. Cordonnier, il a étudié la Bible et les langues. Il était convaincu que tout croyant doit porter l'Évangile aux nations. En 1793, il part en Inde.",
+ "introduction": "William Carey est né en 1761 en Angleterre, dans une famille modeste. Cordonnier, il a étudié la Bible et les langues. Il était convaincu que tout croyant doit porter l'Évangile aux nations. En 1793, il part en Inde.\n\nOn l'appelle souvent « le père des missions modernes ». Ce n'est pas qu'il ait été le premier missionnaire de l'histoire : avant lui, il y avait eu Paul et bien d'autres. Mais son exemple a réveillé beaucoup d'églises protestantes qui dormaient sur ce sujet. Après lui, des sociétés missionnaires se sont formées, et des milliers de personnes sont parties à leur tour.\n\nPourquoi parler de Carey dans un enseignement pour des Africains ? Parce que son histoire nous montre qu'on n'a pas besoin d'être riche, ni célèbre, ni docteur pour être utilisé par Dieu. Elle nous montre aussi ce que veut dire persévérer dans l'épreuve. Et enfin, elle nous rappelle que l'Évangile est arrivé jusqu'à nous parce que des gens ordinaires ont obéi. Nous allons raconter cette histoire simplement, en nous en tenant aux faits bien connus, et nous la lirons à la lumière de la Bible. Chaque fois que nous dirons « imagine », ce sera pour t'aider à réfléchir. Ce ne seront pas des faits de l'histoire.",
  "sections": [
   {
    "numero": "1",
@@ -25,56 +26,300 @@
    ],
    "blocs": [
     {
-     "texte": "Lisons 1 Corinthiens 1:26-29. Ce qui est folie, faible, méprisé selon le monde, pour confondre les sages et les forts."
+     "sous_titre": "Un cordonnier anglais"
     },
     {
-     "texte": "Carey était cordonnier. Il étudiait les langues pendant qu'il travaillait."
+     "texte": "William Carey est né en 1761, dans un village d'Angleterre. Sa famille était modeste. Il n'a pas fait de longues études. Il a appris un métier : cordonnier, c'est-à-dire quelqu'un qui répare et fabrique des chaussures. Il passait ses journées assis à son établi, avec du cuir, des outils et de la colle."
     },
     {
-     "texte": "Lisons Actes 1:8 et Matthieu 28:19. Que chaque croyant a l'obligation de porter l'Évangile aux nations. Il est parti en Inde en 1793."
+     "texte": "Mais Carey avait la curiosité des langues. Pendant qu'il travaillait, il avait un livre ouvert devant lui. Il apprenait, petit à petit, le latin, le grec, l'hébreu. Il lisait la Bible avec soin. Il est devenu chrétien, puis pasteur dans une église baptiste. Voilà un jeune homme sans diplôme, sans argent, qui s'est mis à étudier tout seul, avec patience."
     },
     {
-     "texte": "On lui disait : « Si Dieu veut convertir les païens, il le fera sans toi. » Il a obéi."
+     "sous_titre": "Ce que Dieu choisit"
+    },
+    {
+     "texte": "Cela nous fait penser à ce que Paul écrit aux Corinthiens."
+    },
+    {
+     "verset": "1 Corinthiens 1:26-29"
+    },
+    {
+     "texte": "Paul leur dit : regardez qui vous êtes. Parmi vous, il n'y a pas beaucoup de sages selon la chair, pas beaucoup de puissants, pas beaucoup de nobles. Dieu a choisi ce qui est folie dans le monde pour confondre les sages. Il a choisi ce qui est faible pour confondre les forts. Il a choisi ce qui est méprisé. Pourquoi ? « Afin que nulle chair ne se glorifie devant Dieu. »"
+    },
+    {
+     "texte": "Dieu aime utiliser des gens simples, pour que la gloire lui revienne. Si Carey avait été un grand savant riche, on aurait dit : « Ce sont ses talents qui ont tout fait. » Mais comme il était cordonnier, il est clair que Dieu a agi."
+    },
+    {
+     "texte": "Cela doit nous encourager. Tu es peut-être cultivateur, mécanicien, couturière, petit commerçant, étudiant sans moyens. Tu penses : « Je ne suis rien, que peut faire Dieu avec moi ? » Dieu a déjà utilisé quelqu'un comme toi, dans l'histoire. Il peut recommencer."
+    },
+    {
+     "sous_titre": "Une conviction de la Bible"
+    },
+    {
+     "texte": "Qu'est-ce qui a poussé Carey ? Ce n'est pas l'aventure. C'est une conviction tirée de l'Écriture. Il a lu l'ordre de Jésus et il a pris cet ordre au sérieux."
+    },
+    {
+     "verset": "Matthieu 28:19"
+    },
+    {
+     "texte": "Autour de lui, beaucoup de chrétiens pensaient que cet ordre avait été donné seulement aux apôtres. Ils disaient que ce n'était plus pour aujourd'hui. Carey n'était pas d'accord. Il croyait que tout croyant a l'obligation de porter l'Évangile aux nations. Il a même écrit un petit livre sur ce sujet, en 1792, pour convaincre ses frères. À cette époque, des chrétiens baptistes ont fondé une société pour envoyer des missionnaires. Carey a été l'un des premiers envoyés."
+    },
+    {
+     "verset": "Actes 1:8"
+    },
+    {
+     "sous_titre": "Le départ pour l'Inde"
+    },
+    {
+     "texte": "En 1793, Carey part en Inde avec sa famille. Pense à ce que cela veut dire. Il n'y avait ni avion ni téléphone. Il fallait des mois en bateau. On quittait son pays, ses parents, son église, souvent sans espoir de les revoir. On ne savait pas ce qu'on mangerait, ni où l'on dormirait. Il ne parlait pas la langue du pays. Il avait seulement la promesse de Jésus : « Je suis avec vous tous les jours. »"
+    },
+    {
+     "texte": "On raconte qu'on lui a dit un jour : « Si Dieu veut convertir les païens, il le fera sans toi. » Beaucoup de gens, à cette époque, pensaient ainsi : si Dieu veut sauver les peuples, il n'a pas besoin de nous. Mais Carey a répondu par l'obéissance. Il a compris que Dieu choisit d'agir à travers des gens qui lui obéissent."
+    },
+    {
+     "texte": "Imagine ce que nous dirions aujourd'hui si un jeune de notre église disait : « Je pars vers un peuple lointain, je ne reviendrai pas avant plusieurs années. » Peut-être que certains diraient : « Tu es fou, reste ici, il y a du travail ici. » D'autres diraient : « Nous prierons pour toi et nous t'aiderons. » Carey a eu les deux sortes de personnes autour de lui. Les premiers ont voulu l'arrêter. Les seconds l'ont soutenu. Nous avons besoin d'être de ces derniers."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Persévérer",
+   "titre": "Un travail de longue haleine",
    "references": [
-    "2 Corinthiens 4:8-9",
-    "2 Corinthiens 4:16-18",
-    "Philippiens 3:12-14",
-    "Psaume 126:5-6"
+    "Psaume 126:5-6",
+    "Jean 12:24"
    ],
    "blocs": [
     {
-     "texte": "Lisons 2 Corinthiens 4:8-9 et 2 Corinthiens 4:16-18. Affligés mais non réduits à l'extrémité, persécutés mais non abandonnés, abattus mais non perdus. Regarder aux choses invisibles et éternelles."
+     "sous_titre": "La Bible dans la langue des gens"
     },
     {
-     "texte": "Carey a perdu des traductions dans un incendie : il a recommencé. Il a attendu sept ans avant le premier converti."
+     "texte": "En Inde, Carey s'est mis au travail avec courage. Il a appris les langues du pays, avec l'aide de gens du lieu. Et il a compris une chose importante : les gens ont besoin de lire la Bible dans leur propre langue. Ce n'est pas la même chose d'entendre l'Évangile dans une langue étrangère que dans celle de son cœur."
     },
     {
-     "texte": "Lisons Philippiens 3:12-14. J'oublie ce qui est en arrière et je cours vers le but pour remporter le prix."
+     "texte": "C'est pourquoi il a consacré une grande partie de sa vie à la traduction. Avec ses collègues, il a traduit la Bible ou des parties de la Bible dans une quarantaine de langues. Il a aussi fondé une imprimerie, pour pouvoir fabriquer les livres sur place. Imagine le travail : traduire, vérifier, composer, imprimer, relier, distribuer. Et cela dans un pays chaud, avec des maladies, et sans les outils d'aujourd'hui."
     },
     {
-     "texte": "Carey disait : « Attendez de grandes choses de Dieu ; entreprenez de grandes choses pour Dieu. »"
+     "texte": "Cela nous parle beaucoup à nous, Africains. Dans nos pays, il existe des centaines de langues. Une Bible dans la langue maternelle, c'est comme une lettre de Dieu écrite dans le dialecte de la maison. Dans beaucoup de villages, les gens comprennent mieux l'Évangile quand on le leur dit dans leur langue du cœur. Le travail de traduction se continue encore aujourd'hui. Et si Dieu t'appelait à y participer ?"
     },
     {
-     "texte": "Lisons Psaume 126:5-6. Ceux qui sèment avec larmes moissonnent avec chants de joie."
+     "sous_titre": "Sept ans sans fruit visible"
     },
     {
-     "texte": "Chaque petit pas compte : prière, don, témoignage, service."
+     "texte": "Voici une des parties les plus touchantes de l'histoire. Carey a attendu environ sept ans avant de voir son premier converti hindou. Sept ans de travail, de prière, de larmes, sans voir de fruit visible. Imagine un paysan qui sème et qui attend sept ans avant de récolter. Combien d'entre nous auraient abandonné ?"
+    },
+    {
+     "texte": "Dans la Bible, un psaume parle de cela."
+    },
+    {
+     "verset": "Psaume 126:5-6"
+    },
+    {
+     "texte": "« Ceux qui sèment avec larmes moissonneront avec chants de joie. Celui qui marche en pleurant, quand il porte la semence, revient avec joie, quand il apporte ses gerbes. » Ce n'est pas une promesse de réussite rapide. C'est une promesse de moisson, au temps de Dieu."
+    },
+    {
+     "texte": "Jésus lui-même a dit : si le grain de blé ne meurt pas, il reste seul. Mais s'il meurt, il porte beaucoup de fruit."
+    },
+    {
+     "verset": "Jean 12:24"
+    },
+    {
+     "texte": "Beaucoup de missionnaires ont connu ces années de semailles. Certains n'ont presque rien vu de leur vivant. Mais leurs semences ont porté du fruit plus tard. Pense à cela si tu travailles pour Dieu dans un lieu où rien ne bouge. Ce n'est pas inutile."
+    },
+    {
+     "sous_titre": "Les épreuves"
+    },
+    {
+     "texte": "La vie de Carey n'a pas été facile. Il a connu la maladie et des deuils dans sa famille. Il a eu des soucis d'argent. Un incendie a détruit une partie de son travail de traduction. Imagine : des années de travail parties en fumée. Beaucoup auraient dit : « C'est un signe, Dieu ne veut pas. » Carey a recommencé. Il a repris les traductions, une à une."
+    },
+    {
+     "texte": "Ce n'est pas qu'il ne souffrait pas. Il souffrait, comme tout homme. Mais il avait une raison plus forte que la souffrance. Paul décrit cela ainsi."
+    },
+    {
+     "verset": "2 Corinthiens 4:8-9"
+    },
+    {
+     "texte": "Paul dit : nous sommes affligés de toute manière, mais non réduits à l'extrémité ; dans la détresse, mais non dans le désespoir ; persécutés, mais non abandonnés ; abattus, mais non perdus. Il y a une force qui vient de Dieu, qui nous empêche de tomber complètement."
+    },
+    {
+     "texte": "Et il continue."
+    },
+    {
+     "verset": "2 Corinthiens 4:16-18"
+    },
+    {
+     "texte": "« C'est pourquoi nous ne perdons pas courage. » Même si l'homme extérieur se détruit, l'homme intérieur se renouvelle de jour en jour. Nous regardons non pas à ce qui se voit, mais à ce qui ne se voit pas. Car les choses visibles sont passagères, et les invisibles sont éternelles."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "Persévérer jusqu'au but",
+   "references": [
+    "Philippiens 3:12-14",
+    "Galates 6:9"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Oublier ce qui est en arrière"
+    },
+    {
+     "texte": "Paul avait une manière de voir la vie chrétienne comme une course."
+    },
+    {
+     "verset": "Philippiens 3:12-14"
+    },
+    {
+     "texte": "Il dit : je ne prétends pas avoir déjà atteint le but. Mais je fais une chose : j'oublie ce qui est en arrière, et je me porte vers ce qui est en avant. Je cours vers le but, pour remporter le prix. Ces mots conviennent bien à Carey. Il n'a pas passé sa vie à regarder en arrière avec regret, ni à pleurer sur ses pertes. Il a avancé."
+    },
+    {
+     "texte": "Toi aussi, tu as peut-être des choses en arrière : des échecs, des occasions manquées, des projets qui ont mal tourné. Dieu ne te demande pas de rester prisonnier de cela. Il te demande de continuer à courir."
+    },
+    {
+     "sous_titre": "Ne nous lassons pas"
+    },
+    {
+     "texte": "Il y a une autre phrase de la Bible qui encourage ceux qui travaillent longtemps."
+    },
+    {
+     "verset": "Galates 6:9"
+    },
+    {
+     "texte": "« Ne nous lassons pas de faire le bien ; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas. » Il y a un temps convenable. Ce n'est pas notre calendrier. C'est celui de Dieu. Notre part, c'est de ne pas nous relâcher."
+    },
+    {
+     "sous_titre": "Une parole de Carey"
+    },
+    {
+     "texte": "Carey disait : « Attendez de grandes choses de Dieu ; entreprenez de grandes choses pour Dieu. » Ces deux phrases vont ensemble. La première nous rappelle que Dieu est grand, qu'il peut tout, qu'il fait des miracles. La seconde nous rappelle que nous devons agir. Il ne suffit pas de croire que Dieu est grand : il faut oser entreprendre quelque chose pour lui."
+    },
+    {
+     "texte": "Si tu n'attends rien de Dieu, tu n'oseras jamais. Si tu attends tout de Dieu et que tu ne fais rien, tu seras comme quelqu'un qui prie pour une moisson mais ne sème pas. Il faut les deux."
+    },
+    {
+     "sous_titre": "Les petits pas comptent aussi"
+    },
+    {
+     "texte": "Certains diront : « Carey était un homme exceptionnel, moi je ne suis pas lui. » C'est vrai. Mais Carey a commencé par de petits pas. Il a prié. Il a lu. Il a parlé de la mission à ses frères. Il a mis de l'argent de côté. Il a donné son temps."
+    },
+    {
+     "texte": "Chaque petit pas compte. La prière : tu peux prier chaque jour pour un peuple. Le don : tu peux mettre une petite somme de côté chaque mois pour la mission. Le témoignage : tu peux parler de Jésus à un voisin. Le service : tu peux aider un missionnaire, en transportant son courrier, en l'accueillant, en lui écrivant."
+    },
+    {
+     "texte": "Imagine un groupe de cinq amis dans une église. Chacun met chaque semaine une petite somme dans une boîte, pour aider un évangéliste dans un village éloigné. Cela ne fait pas beaucoup au début. Mais au bout d'un an, la boîte permet de payer un voyage et des livres. Ce n'est pas du Carey, mais c'est la même foi."
+    },
+    {
+     "sous_titre": "D'autres ont suivi"
+    },
+    {
+     "texte": "Après Carey, beaucoup d'autres sont partis. Hudson Taylor, par exemple, est parti en Chine, et il a fondé en 1865 une mission pour atteindre l'intérieur du pays. Des missionnaires sont aussi venus en Afrique, au prix de grandes souffrances. C'est grâce à de tels hommes et de telles femmes que l'Évangile est arrivé dans nos pays, et que nous pouvons aujourd'hui lire la Bible en français et dans beaucoup de langues africaines."
+    },
+    {
+     "texte": "Ce que nous recevons, nous devons le transmettre. C'est cela, la mission : nous avons reçu gratuitement, nous donnons gratuitement. Si ceux qui nous ont précédés avaient gardé l'Évangile pour eux, nous ne l'aurions jamais connu."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Que retenir pour notre vie ?",
+   "references": [
+    "1 Timothée 4:12",
+    "2 Timothée 2:2"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Dieu peut utiliser les jeunes comme les anciens"
+    },
+    {
+     "texte": "Paul écrit à Timothée, un jeune responsable."
+    },
+    {
+     "verset": "1 Timothée 4:12"
+    },
+    {
+     "texte": "« Que personne ne méprise ta jeunesse ; mais sois un modèle pour les fidèles, en parole, en conduite, en charité, en foi, en pureté. » Que tu sois jeune ou plus âgé, ce que Dieu regarde, c'est ton exemple et ta fidélité. Tu n'as pas besoin d'un titre."
+    },
+    {
+     "sous_titre": "Transmettre à d'autres"
+    },
+    {
+     "texte": "Carey n'a pas seulement traduit. Il a aussi formé des collaborateurs. Il savait que son travail ne durerait que si d'autres prenaient la suite. Paul disait déjà la même chose à Timothée."
+    },
+    {
+     "verset": "2 Timothée 2:2"
+    },
+    {
+     "texte": "« Ce que tu as entendu de moi en présence de beaucoup de témoins, confie-le à des hommes fidèles, qui soient capables de l'enseigner aussi à d'autres. » Quatre générations apparaissent dans ce verset : Paul, Timothée, des hommes fidèles, et d'autres encore. Voilà comment l'Évangile avance : par des gens qui forment d'autres gens."
+    },
+    {
+     "sous_titre": "Trois décisions pour toi"
+    },
+    {
+     "texte": "Après cette histoire, voici trois décisions que tu peux prendre."
+    },
+    {
+     "texte": "Première décision : prier chaque jour pour la mission. Pas seulement quand tu y penses. Choisis une heure, et tiens-la."
+    },
+    {
+     "texte": "Deuxième décision : donner régulièrement, même peu. Dieu regarde le cœur, pas le montant. La veuve de l'Évangile a donné deux petites pièces, et Jésus a dit qu'elle avait donné plus que tous les autres."
+    },
+    {
+     "texte": "Troisième décision : être disponible. Dis à Dieu : « Si tu veux m'envoyer, je suis prêt. » Tu n'as pas à savoir où, ni quand. Tu dis seulement oui, et il te montrera le chemin."
+    },
+    {
+     "texte": "Imagine un jeune qui s'appelle Joseph. Il est apprenti mécanicien dans une ville. Un dimanche, un frère raconte l'histoire de Carey à l'église. Joseph rentre chez lui, ouvre sa Bible, lit Matthieu 28. Il dit à Dieu : « Je ne suis qu'un apprenti, mais me voici. » Dix ans plus tard, il aide à implanter une église dans un village éloigné. Cette histoire est imaginée, mais Dieu aime écrire des histoires comme celle-là."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Et si c'était toi ?",
+   "references": [
+    "Ésaïe 6:8",
+    "Romains 10:14-15"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Les mêmes questions aujourd'hui"
+    },
+    {
+     "texte": "Carey s'est posé des questions que nous pouvons nous poser. Qui ira vers ceux qui n'ont pas entendu ? Est-ce que je peux aider ? Que veut Dieu pour moi ? Regarde comment Ésaïe a répondu."
+    },
+    {
+     "verset": "Ésaïe 6:8"
+    },
+    {
+     "texte": "Ésaïe entend la voix du Seigneur : « Qui enverrai-je, et qui marchera pour nous ? » Et il répond : « Me voici, envoie-moi. » Remarque que Dieu ne nous force pas. Il pose une question, et il attend une réponse libre."
+    },
+    {
+     "sous_titre": "Les excuses de Carey"
+    },
+    {
+     "texte": "Carey aurait pu donner beaucoup d'excuses. « Je suis cordonnier. » « Je n'ai pas fait d'études. » « Ma famille a besoin de moi ici. » « Je ne connais pas la langue. » « On ne m'a rien demandé. » Mais il n'en a retenu aucune. Il a pris sa Bible, et il a obéi pas à pas."
+    },
+    {
+     "texte": "Pour toi, les excuses peuvent être : « Je n'ai pas d'argent. » « Ce n'est pas pour moi. » « Je suis trop jeune. » « Je suis trop âgé. » Pose-les devant Dieu une par une. Demande-lui : « Est-ce vraiment un obstacle, ou est-ce que tu veux me montrer que tu es plus grand ? »"
+    },
+    {
+     "sous_titre": "Le village voisin"
+    },
+    {
+     "texte": "Imagine un village à deux heures de marche de chez toi. Là-bas, on ne connaît pas Jésus. Il n'y a ni église ni Bible. Les gens sont gentils, ils travaillent, ils prient leurs ancêtres. Ils ne sont pas méchants, ils ne savent simplement pas. Un jour, un groupe de chrétiens de ton église décide d'y aller, un samedi, avec un petit film sur la vie de Jésus et quelques Évangiles. Ils sont reçus poliment. Ils reviennent la semaine suivante. Après plusieurs mois, deux familles demandent à en savoir plus. Voilà le début d'une église."
+    },
+    {
+     "texte": "Ce village existe peut-être. Il n'y a pas besoin d'aller en Inde pour commencer comme Carey. Il y a un village proche, il y a un quartier voisin. Et le Seigneur te demande : « Qui enverrai-je ? »"
+    },
+    {
+     "verset": "Romains 10:14-15"
+    }
+   ]
+  },
+  {
+   "numero": "6",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Dieu utilise des gens ordinaires qui lui obéissent. Carey a traduit la Bible, ou des parties de la Bible, en une quarantaine de langues, a fondé une imprimerie, et n'a pas abandonné malgré les épreuves."
+     "texte": "Dieu utilise des gens ordinaires qui lui obéissent. Carey a traduit la Bible, ou des parties de la Bible, en une quarantaine de langues, a fondé une imprimerie, et n'a pas abandonné malgré les épreuves. Il a attendu environ sept ans avant le premier converti, et il a recommencé après la perte de son travail. Nous aussi, nous pouvons prier, donner, témoigner et servir. Chaque petit pas compte, et Dieu fait grandir ce que nous semons."
     },
     {
      "verset": "Actes 1:8"
@@ -90,41 +335,111 @@
  ],
  "questions": [
   {
-   "question": "William Carey était un homme riche et instruit : vrai ou faux ?",
+   "question": "Quel était le métier de William Carey ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Médecin",
+    "Cordonnier",
+    "Soldat"
    ],
    "reponse": 1,
-   "explication": "Il était cordonnier d'origine modeste, né en 1761.",
+   "explication": "Il était cordonnier, d'origine modeste (né en 1761).",
    "section": "1"
   },
   {
-   "question": "Carey a traduit la Bible ou des parties de la Bible en environ quarante langues : vrai ou faux ?",
+   "question": "En quelle année Carey est-il parti en Inde ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "1793",
+    "1693",
+    "1893"
    ],
    "reponse": 0,
-   "explication": "Il a aussi fondé une imprimerie en Inde.",
+   "explication": "Carey est parti en Inde en 1793.",
    "section": "1"
   },
   {
-   "question": "Dieu utilise seulement les personnes très instruites : vrai ou faux ?",
+   "question": "Que dit 1 Corinthiens 1:27 sur les choix de Dieu ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Dieu choisit seulement les sages et les puissants",
+    "Dieu a choisi ce qui est faible et méprisé pour confondre les forts",
+    "Dieu ne choisit personne"
    ],
    "reponse": 1,
-   "explication": "1 Corinthiens 1:26-27.",
+   "explication": "1 Corinthiens 1:26-29.",
    "section": "1"
+  },
+  {
+   "question": "Quelle conviction avait Carey à propos de l'ordre de Jésus ?",
+   "choix": [
+    "Qu'il était donné seulement aux apôtres",
+    "Que tout croyant a l'obligation de porter l'Évangile aux nations",
+    "Qu'il n'était plus valable"
+   ],
+   "reponse": 1,
+   "explication": "Matthieu 28:19 ; Actes 1:8.",
+   "section": "1"
+  },
+  {
+   "question": "Pourquoi la traduction de la Bible était-elle si importante pour Carey ?",
+   "choix": [
+    "Pour que les gens lisent la Bible dans leur propre langue",
+    "Pour gagner de l'argent",
+    "Pour montrer son savoir"
+   ],
+   "reponse": 0,
+   "explication": "Il a traduit la Bible ou des parties de la Bible en une quarantaine de langues.",
+   "section": "2"
+  },
+  {
+   "question": "Combien de temps Carey a-t-il attendu avant son premier converti ?",
+   "choix": [
+    "Un mois",
+    "Environ sept ans",
+    "Une semaine"
+   ],
+   "reponse": 1,
+   "explication": "Il a persévéré longtemps avant de voir un fruit visible.",
+   "section": "2"
+  },
+  {
+   "question": "Que promet Psaume 126:5 à ceux qui sèment avec larmes ?",
+   "choix": [
+    "Ils moissonneront avec chants de joie",
+    "Ils perdront tout",
+    "Ils seront oubliés"
+   ],
+   "reponse": 0,
+   "explication": "Psaume 126:5-6.",
+   "section": "2"
+  },
+  {
+   "question": "Que dit Philippiens 3:13-14 de la manière de courir vers le but ?",
+   "choix": [
+    "Regarder toujours en arrière",
+    "Oublier ce qui est en arrière et se porter vers ce qui est en avant",
+    "S'arrêter au premier obstacle"
+   ],
+   "reponse": 1,
+   "explication": "Philippiens 3:12-14.",
+   "section": "3"
+  },
+  {
+   "question": "Selon 2 Timothée 2:2, que faut-il faire de ce que nous avons appris ?",
+   "choix": [
+    "Le garder pour nous",
+    "Le confier à des hommes fidèles qui l'enseigneront aussi à d'autres",
+    "L'oublier"
+   ],
+   "reponse": 1,
+   "explication": "2 Timothée 2:2.",
+   "section": "4"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
-  "Apprends par cœur Actes 1:8.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Relis 1 Corinthiens 1:26-29 et écris pourquoi Dieu peut t'utiliser, même si tu te trouves ordinaire.",
+  "Choisis une langue de ton pays qui n'a pas encore toute la Bible, et prie pour ceux qui travaillent à la traduction.",
+  "Mets de côté une petite somme chaque semaine pour la mission, et dis à ton église ce que tu fais.",
+  "Prends une décision pour cette semaine : prier, donner, témoigner ou servir. Note-la et dis-la à un ami.",
+  "Apprends par cœur Actes 1:8."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

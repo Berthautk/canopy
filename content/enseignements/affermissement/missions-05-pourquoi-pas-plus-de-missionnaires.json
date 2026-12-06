@@ -7,13 +7,14 @@
  "resume": "Les excuses courantes : « les autres le feront », « pas d'argent », « je ne suis pas qualifié ».",
  "image": "/assets/lieux-bibliques/marche-de-village.webp",
  "verset_de_base": "Matthieu 9:37-38",
- "lecture_minutes": 6,
+ "lecture_minutes": 24,
  "objectifs": [
-  "Comprendre le thème : Pourquoi n'y a-t-il pas plus de missionnaires ?.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Reconnaître honnêtement les excuses qui nous retiennent.",
+  "Voir comment Dieu a répondu à Moïse, aux Philippiens et aux chrétiens d'Antioche.",
+  "Comprendre que Dieu ne demande pas d'être capable, mais disponible.",
+  "Dire à Dieu : « Me voici, envoie-moi » et choisir un premier geste."
  ],
- "introduction": "Il y a beaucoup de raisons au manque de missionnaires. On entend : « D'autres le feront. » « Il n'y a pas assez d'argent. » « Je suis une personne simple. » « Je ne pourrais pas apprendre une langue. » « Il y a trop de travail chez nous. »",
+ "introduction": "Il y a beaucoup de raisons au manque de missionnaires. On entend : « D'autres le feront. » « Il n'y a pas assez d'argent. » « Je suis une personne simple. » « Je ne pourrais pas apprendre une langue. » « Il y a trop de travail chez nous. »\n\nCes phrases, nous les avons peut-être déjà dites. Nous les avons entendues dans la bouche de nos amis, de nos frères d'église, parfois dans la nôtre. Elles ne sont pas toujours fausses. Il y a des difficultés réelles. Mais Dieu n'a jamais cessé d'appeler et d'envoyer, malgré les difficultés.\n\nDans cet enseignement, nous n'allons pas nous moquer de ces excuses, ni faire sentir quelqu'un coupable. Nous allons les regarder honnêtement, à la lumière de la Bible. Nous verrons comment Dieu a répondu à des hommes qui disaient les mêmes choses : Moïse, qui disait « Qui suis-je ? » ; Paul, qui était soutenu par de petites églises pauvres ; des chrétiens simples, dispersés par la persécution, qui ont fondé une grande église. Et nous finirons par une prière : « Me voici, envoie-moi. »\n\nPrends un moment avant de lire. Demande à Dieu de te parler avec douceur et vérité. Écoute ce qu'il dit à ton cœur.",
  "sections": [
   {
    "numero": "1",
@@ -25,57 +26,294 @@
    ],
    "blocs": [
     {
-     "texte": "Lisons Luc 9:57-62. Une liste honnête : manque d'argent, peur, timidité, famille, confort, langue, maladies. Jésus répond à ceux qui font des excuses."
+     "sous_titre": "Jésus et ceux qui veulent le suivre"
     },
     {
-     "texte": "Ne pas se justifier : regarder honnêtement."
+     "texte": "Les excuses ne sont pas nouvelles. Jésus les a rencontrées sur la route."
     },
     {
-     "texte": "Lisons Exode 3:11-12 et Exode 4:10-12. Il dit : « Je serai avec toi. » Il rappelle qu'il a fait la bouche de l'homme et promet de l'enseigner."
+     "verset": "Luc 9:57-62"
     },
     {
-     "texte": "Dieu connaît nos faiblesses. Il ne demande pas d'être capables, mais d'être disponibles."
+     "texte": "Trois hommes se présentent à Jésus. Le premier dit : « Je te suivrai partout où tu iras. » Jésus lui répond que les renards ont des tanières et les oiseaux des nids, mais que le Fils de l'homme n'a pas où reposer sa tête. Il lui dit en quelque sorte : « Es-tu prêt à renoncer au confort ? » Le deuxième dit : « Permets-moi d'aller d'abord ensevelir mon père. » Jésus lui répond que l'annonce du royaume est plus urgente. Le troisième dit : « Je te suivrai, Seigneur, mais permets-moi d'abord de prendre congé de ma famille. » Jésus lui dit : « Quiconque met la main à la charrue, et regarde en arrière, n'est pas propre au royaume de Dieu. »"
+    },
+    {
+     "texte": "Que remarques-tu ? Aucun de ces hommes ne dit « non ». Ils disent « oui, mais d'abord… ». Le confort, la famille, les obligations. Ce sont de bonnes choses. Mais elles deviennent des excuses quand elles passent avant l'appel."
+    },
+    {
+     "texte": "Jésus ne se moque pas de ces hommes. Il leur parle avec vérité. Il leur montre que suivre Jésus a un prix, et que ce prix vaut la peine."
+    },
+    {
+     "sous_titre": "Une liste honnête"
+    },
+    {
+     "texte": "Prenons un moment pour écrire la liste des excuses que nous connaissons. Elles sont nombreuses : le manque d'argent, la peur, la timidité, la famille, le confort, la langue, la maladie, l'âge, le manque d'instruction, la fatigue, la crainte de ne pas être accepté."
+    },
+    {
+     "texte": "Ne te justifie pas. Regarde simplement ta liste avec honnêteté. Quelle est l'excuse qui revient le plus souvent chez toi ? Laquelle dit ton cœur quand tu entends parler de mission ? Quand tu l'as nommée, tu peux commencer à la remettre à Dieu."
+    },
+    {
+     "sous_titre": "Moïse : « Qui suis-je ? »"
+    },
+    {
+     "texte": "Un des plus grands exemples d'excuses dans la Bible, c'est Moïse. Dieu l'appelle depuis le buisson ardent pour délivrer son peuple."
+    },
+    {
+     "verset": "Exode 3:11-12"
+    },
+    {
+     "texte": "Moïse répond : « Qui suis-je pour aller vers Pharaon ? » Il pense à sa faiblesse. Il était berger, il avait fui l'Égypte, il avait quarante ans de désert derrière lui. Dieu ne lui dit pas : « Tu es plus fort que tu ne le crois. » Il lui dit : « Je serai avec toi. » La réponse de Dieu ne porte pas sur Moïse. Elle porte sur Dieu lui-même."
+    },
+    {
+     "texte": "Puis Moïse donne une deuxième excuse."
+    },
+    {
+     "verset": "Exode 4:10-12"
+    },
+    {
+     "texte": "« Je n'ai point la parole facile. Je suis lent à parler et la langue embarrassée. » Il pense à son manque d'éloquence. Dieu lui répond : « Qui a fait la bouche de l'homme ? … N'est-ce pas moi, l'Éternel ? Va donc, je serai avec ta bouche, et je t'enseignerai ce que tu auras à dire. »"
+    },
+    {
+     "texte": "Dieu connaît nos faiblesses. Il les connaît mieux que nous. Il ne demande pas d'être capables, mais d'être disponibles. C'est lui qui donne la capacité. Il a fait la bouche de l'homme, il peut enseigner à parler. Il a fait nos mains, nos jambes, notre intelligence. Il sait ce qu'il fait quand il nous appelle."
+    },
+    {
+     "texte": "Imagine un jeune homme timide, qui s'appelle Paul-Émile. Quand on lui demande de lire un verset à l'église, il tremble. Un jour, un ancien lui dit : « Veux-tu prier chaque semaine avec moi pour les villages qui n'ont pas d'église ? » Il dit oui. Peu à peu, sa voix devient plus ferme. Deux ans plus tard, il accompagne l'ancien dans un village et c'est lui qui lit l'Évangile à haute voix. Dieu n'a pas changé son caractère. Il l'a rendu disponible."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Les réponses",
+   "titre": "« Je n'ai pas d'argent »",
    "references": [
-    "2 Corinthiens 4:7",
-    "1 Corinthiens 1:27",
     "Philippiens 4:15-19",
-    "Ésaïe 6:8",
-    "Actes 11:19-21"
+    "2 Corinthiens 8:1-5"
    ],
    "blocs": [
     {
-     "texte": "Lisons 2 Corinthiens 4:7 et 1 Corinthiens 1:27. Pour que la puissance vienne de Dieu et non de nous. Nous portons le trésor dans des vases de terre."
+     "sous_titre": "Une excuse très courante"
     },
     {
-     "texte": "Les missionnaires ne sont pas des surhommes."
+     "texte": "« Il n'y a pas assez d'argent. » C'est sans doute l'excuse que l'on entend le plus. Elle n'est pas sans réalité : un voyage coûte cher, un missionnaire doit manger, soigner ses enfants, payer ses déplacements. Mais regardons ce que dit la Bible."
     },
     {
-     "texte": "Lisons Philippiens 4:15-19. Les Philippiens ont soutenu Paul. Dieu pourvoit à tous les besoins selon sa richesse. Chaque croyant peut donner."
+     "sous_titre": "L'exemple des Philippiens"
     },
     {
-     "texte": "Soutenir un missionnaire est une œuvre de foi : ce n'est pas une aumône, mais un partenariat."
+     "texte": "Paul écrit aux chrétiens de Philippes, une église qui l'a soutenu à plusieurs reprises."
     },
     {
-     "texte": "Lisons Ésaïe 6:8 et Actes 11:19-21. « Me voici, envoie-moi. » Les chrétiens dispersés par la persécution annonçaient la parole : des Grecs ont cru."
+     "verset": "Philippiens 4:15-19"
     },
     {
-     "texte": "Des gens simples ont fondé l'Église d'Antioche."
+     "texte": "Paul rappelle qu'au début de l'Évangile, quand il est parti de Macédoine, aucune église n'a eu part avec lui pour ce qui est de donner et de recevoir, si ce n'est les Philippiens seuls. Même à Thessalonique, ils lui ont envoyé de l'aide une fois et même deux fois. Il leur dit : « Ce n'est pas que je recherche les dons ; mais je recherche le fruit qui abonde pour votre compte. » Autrement dit, ce que vous donnez n'est pas perdu : cela porte du fruit pour vous aussi."
+    },
+    {
+     "texte": "Et il termine par une promesse : « Mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ. » Ce verset s'adresse à des donateurs. Ceux qui donnent n'appauvrissent pas leur maison. Dieu prend soin d'eux."
+    },
+    {
+     "sous_titre": "Une église pauvre qui a donné"
+    },
+    {
+     "texte": "Dans une autre lettre, Paul parle d'églises de Macédoine."
+    },
+    {
+     "verset": "2 Corinthiens 8:1-5"
+    },
+    {
+     "texte": "Il dit qu'au milieu de beaucoup d'afflictions, leur joie abondante et leur profonde pauvreté ont produit un trésor de libéralité. Ils ont donné selon leurs moyens, et même au-delà de leurs moyens. Ils ont d'abord donné leur propre personne au Seigneur. Voilà des églises pauvres qui sont généreuses. Il y a là une grande leçon : l'argent n'est pas le premier obstacle. Le cœur l'est."
+    },
+    {
+     "sous_titre": "Un petit don régulier"
+    },
+    {
+     "texte": "Dans nos églises, beaucoup de gens disent : « Je n'ai rien à donner. » Pourtant, si dix personnes donnent chacune une petite somme, cela fait déjà une somme utile. Si cent personnes donnent, elle devient importante. Un don régulier, même modeste, vaut mieux qu'un grand don une seule fois. Le missionnaire a besoin de pouvoir compter sur quelque chose chaque mois."
+    },
+    {
+     "texte": "Aussi, tout ne se compte pas en argent. Tu peux donner du temps pour écrire une lettre. Tu peux donner un travail manuel pour aider à préparer le départ d'un envoyé. Tu peux donner de la nourriture à sa famille pendant son absence. Tu peux accueillir un missionnaire chez toi quand il passe."
+    },
+    {
+     "texte": "Soutenir un missionnaire est une œuvre de foi. Ce n'est pas une aumône, mais un partenariat. Celui qui soutient partage la récompense de celui qui part."
+    },
+    {
+     "texte": "Imagine un petit groupe de jeunes dans une église. Ils sont étudiants et n'ont presque pas d'argent. Mais chaque mois, chacun met l'équivalent d'un petit repas dans une boîte, pour un évangéliste de leur région. À la fin de l'année, ils ont de quoi payer un billet de transport et quelques Bibles. L'évangéliste leur écrit pour les remercier. Ces jeunes ont compris que ce qui semble petit à nos yeux est grand aux yeux de Dieu."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "« Je ne suis pas qualifié »",
+   "references": [
+    "2 Corinthiens 4:7",
+    "1 Corinthiens 1:27"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un trésor dans des vases de terre"
+    },
+    {
+     "texte": "Beaucoup se disent : « Je ne suis pas assez fort, assez instruit, assez saint pour être missionnaire. » Voici ce que dit Paul."
+    },
+    {
+     "verset": "2 Corinthiens 4:7"
+    },
+    {
+     "texte": "« Nous portons ce trésor dans des vases de terre, afin que cette grande puissance soit attribuée à Dieu, et non pas à nous. » Le trésor, c'est l'Évangile. Les vases de terre, c'est nous, avec nos fragilités. Dans un village, un vase de terre n'est pas précieux. Il est facile à casser. Mais ce qui est dedans a de la valeur."
+    },
+    {
+     "texte": "Dieu choisit exprès des vases fragiles, pour qu'on ne dise pas : « Quelle belle personne ! » mais : « Quel grand Dieu ! » Si nous étions parfaits, les gens regarderaient nous. Comme nous sommes faibles, ils regardent Dieu."
+    },
+    {
+     "sous_titre": "Dieu choisit ce qui est faible"
+    },
+    {
+     "texte": "Paul le dit aussi aux Corinthiens."
+    },
+    {
+     "verset": "1 Corinthiens 1:27"
+    },
+    {
+     "texte": "« Dieu a choisi les choses folles du monde pour confondre les sages ; Dieu a choisi les choses faibles du monde pour confondre les fortes. » C'est une bonne nouvelle pour ceux qui se croient petits."
+    },
+    {
+     "texte": "Les missionnaires ne sont pas des surhommes. Ils ont peur, ils pleurent, ils tombent malades. Ils se trompent. Ils ont parfois envie de rentrer chez eux. Mais Dieu les tient. S'ils tiennent, ce n'est pas par leur force, mais par la sienne."
+    },
+    {
+     "sous_titre": "La langue ne sera pas un mur"
+    },
+    {
+     "texte": "« Je ne pourrais pas apprendre une langue. » C'est une crainte réelle. Mais beaucoup de gens, dans nos pays, parlent déjà deux, trois ou quatre langues, sans avoir fait de grandes écoles. Ils les ont apprises en vivant avec les gens, en écoutant, en répétant. Apprendre une langue demande du temps, de l'humilité et de la patience. Ce n'est pas réservé aux savants."
+    },
+    {
+     "texte": "Quand on veut parler à quelqu'un du cœur, on fait l'effort de comprendre sa langue. Les gens sont touchés quand l'étranger essaie de dire quelques mots dans leur parler. Même des erreurs deviennent des ponts quand elles sont faites avec respect."
+    },
+    {
+     "sous_titre": "Les « simples » ont fondé Antioche"
+    },
+    {
+     "texte": "Dieu utilise souvent des gens que personne ne remarque. Regardons un passage du livre des Actes."
+    },
+    {
+     "verset": "Actes 11:19-21"
+    },
+    {
+     "texte": "Après la mort d'Étienne, une persécution s'est levée. Les disciples ont été dispersés. Ils sont allés jusqu'en Phénicie, à Chypre et à Antioche. Au début, ils parlaient seulement aux Juifs. Mais quelques-uns d'entre eux, des hommes de Chypre et de Cyrène, sont venus à Antioche et ont parlé aux Grecs, en leur annonçant le Seigneur Jésus. La main du Seigneur était avec eux, et un grand nombre de personnes crurent et se convertirent."
+    },
+    {
+     "texte": "Remarque : la Bible ne donne pas les noms de ces hommes. Ils n'étaient ni apôtres connus ni docteurs célèbres. Des gens simples, chassés de chez eux, qui parlaient de Jésus partout où ils arrivaient. Et à cause d'eux, une église est née à Antioche, celle-là même qui enverra Paul et Barnabas. Dieu ne se sert pas seulement des grands noms. Il se sert de gens que personne ne remarque."
+    },
+    {
+     "texte": "Imagine une famille de chrétiens qui doit quitter son village à cause de la sécheresse ou d'un conflit. Elle s'installe dans une ville lointaine. Chaque soir, la mère prie à haute voix, et les voisins l'entendent. Un jour, une voisine vient lui demander : « Qu'est-ce que tu dis à ton Dieu ? » C'est le début d'une conversation. Un an plus tard, une petite assemblée se réunit dans leur cour. Cette famille n'a rien fait de spécial, sauf rester fidèle là où Dieu l'avait déplacée."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "« D'autres le feront » et « il y a trop à faire chez nous »",
+   "references": [
+    "Actes 13:1-3",
+    "Luc 10:2"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "« D'autres le feront »"
+    },
+    {
+     "texte": "Cette phrase est dangereuse. Si chacun la dit, personne ne fait rien. Pense à un puits dans ton village qui est cassé. Chacun dit : « Quelqu'un va le réparer. » Pendant des mois, personne n'agit. Les femmes marchent plus loin pour avoir de l'eau. Le travail n'est pas fait, parce que chacun comptait sur l'autre."
+    },
+    {
+     "texte": "Dans la mission, c'est pareil. Les églises du nord comptent sur celles du sud. Celles du sud comptent sur d'autres pays. Et on se retrouve avec des villages sans témoin. Dieu a dit : « Priez le maître de la moisson d'envoyer des ouvriers. » Cela veut dire : sois prêt à être envoyé toi-même. Quand tu pries, Dieu peut te répondre : « Je t'envoie. »"
+    },
+    {
+     "sous_titre": "« Il y a trop de travail chez nous »"
+    },
+    {
+     "texte": "Ce n'est pas faux. Une église a toujours du travail : les malades à visiter, les jeunes à former, le bâtiment à terminer, les conflits à régler. Mais regarde l'église d'Antioche."
+    },
+    {
+     "verset": "Actes 13:1-3"
+    },
+    {
+     "texte": "Elle avait aussi beaucoup à faire. Elle venait de naître. Elle avait besoin de ses enseignants. Pourtant, quand l'Esprit a parlé, elle a envoyé Barnabas et Saul, deux de ses meilleurs responsables. Elle n'a pas dit : « Nous avons trop de travail ici. » Et Dieu a béni cette église. Les églises qui donnent ne s'appauvrissent pas. Elles grandissent."
+    },
+    {
+     "texte": "Il y a une loi spirituelle dans la Bible : celui qui arrose sera lui-même arrosé. Une église qui ne pense qu'à elle-même devient petite. Une église qui pense aux nations devient grande dans le cœur."
+    },
+    {
+     "sous_titre": "« Je suis trop jeune » et « je suis trop vieux »"
+    },
+    {
+     "texte": "Certains disent : « Je suis trop jeune. » Dieu a utilisé Samuel, enfant, et Timothée, jeune responsable. Certains disent : « Je suis trop vieux. » Dieu a appelé Abraham à soixante-quinze ans. Il n'y a pas d'âge pour obéir. Les jeunes ont de l'énergie. Les anciens ont de l'expérience et de la prière. Tout le monde a une place."
+    },
+    {
+     "sous_titre": "Que dit Jésus à ceux qui hésitent ?"
+    },
+    {
+     "texte": "Jésus regarde les foules. Il voit la moisson. Et il dit encore :"
+    },
+    {
+     "verset": "Luc 10:2"
+    },
+    {
+     "texte": "« La moisson est grande, mais il y a peu d'ouvriers ; priez donc le maître de la moisson d'envoyer des ouvriers dans sa moisson. » Peu d'ouvriers : cela veut dire que chaque ouvrier compte. Si tu te retires, il en manque un. Si tu avances, il y en a un de plus."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "Me voici, envoie-moi",
+   "references": [
+    "Ésaïe 6:8",
+    "Philippiens 4:19"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "La réponse d'Ésaïe"
+    },
+    {
+     "texte": "Ésaïe voit la gloire de Dieu dans le temple. Il est frappé par sa propre faiblesse. Il dit : « Malheur à moi, je suis perdu, car je suis un homme dont les lèvres sont impures. » Un ange touche sa bouche avec un charbon ardent, et lui dit que sa faute est enlevée. Alors il entend la voix du Seigneur."
+    },
+    {
+     "verset": "Ésaïe 6:8"
+    },
+    {
+     "texte": "« Qui enverrai-je, et qui marchera pour nous ? » Ésaïe répond : « Me voici, envoie-moi. » Il n'a pas encore d'instructions. Il ne sait pas où il va, ni comment. Il dit seulement : « Me voici. » C'est la prière de tout croyant disponible."
+    },
+    {
+     "texte": "Remarque l'ordre : d'abord Ésaïe est purifié, ensuite il est envoyé. Dieu ne nous demande pas d'être parfaits avant de partir, mais de lui laisser toucher nos lèvres, notre cœur, notre vie. C'est lui qui nous rend aptes."
+    },
+    {
+     "sous_titre": "À chaque excuse, une réponse"
+    },
+    {
+     "texte": "Revenons sur ce que nous avons vu. À « Qui suis-je ? », Dieu répond : « Je serai avec toi. » À « Je ne sais pas parler », Dieu répond : « Je t'enseignerai ce que tu auras à dire. » À « Je n'ai pas d'argent », Dieu répond : « Je pourvoirai à tous vos besoins. » À « Je suis faible », Dieu répond : « Ma puissance s'accomplit dans la faiblesse. » À « D'autres le feront », Dieu répond : « Qui enverrai-je ? » Il n'y a pas une excuse que Dieu n'ait déjà rencontrée."
+    },
+    {
+     "texte": "Il y a une promesse pour ceux qui donnent et qui servent."
+    },
+    {
+     "verset": "Philippiens 4:19"
+    },
+    {
+     "texte": "« Mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ. » Cette promesse ne signifie pas que tout sera facile. Elle signifie que Dieu ne nous abandonnera pas au milieu du chemin."
+    },
+    {
+     "sous_titre": "Une prière pour aujourd'hui"
+    },
+    {
+     "texte": "Voici une prière simple que tu peux faire à haute voix. « Seigneur, je reconnais mes excuses. Je te les donne. Merci que tu connaisses mes faiblesses. Je ne sais pas ce que tu me demandes, mais je te dis : me voici, envoie-moi. Montre-moi ma part : prier, donner, accueillir, ou aller. Donne-moi le courage d'obéir. Amen. » Si tu pries sincèrement, Dieu entendra."
+    },
+    {
+     "texte": "Imagine une femme de ton église, qui s'appelle Rachel. Elle est veuve, pauvre, et elle a trois enfants. Elle pense : « Moi, je ne peux rien. » Mais après cet enseignement, elle dit à son pasteur : « Je ne peux pas partir. Je n'ai pas d'argent. Mais je peux prier chaque matin avec mes enfants pour un missionnaire. » Le pasteur lui donne le nom d'un frère qui travaille loin. Chaque matin, la famille prie pour lui. Un jour, ce frère écrit : « Au moment où vous priiez, j'étais dans le danger, et Dieu m'a gardé. » C'est une histoire imaginée, mais elle montre comment une petite part peut compter beaucoup."
+    }
+   ]
+  },
+  {
+   "numero": "6",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "À chaque excuse, Dieu a une réponse : « Je serai avec toi. » Il fournit les moyens. Il utilise les faibles. Disons-lui : « Me voici, envoie-moi. »"
+     "texte": "À chaque excuse, Dieu a une réponse : « Je serai avec toi. » Il fournit les moyens. Il utilise les faibles. Les missionnaires ne sont pas des surhommes, et soutenir un missionnaire est un partenariat. Disons-lui : « Me voici, envoie-moi. »"
     },
     {
      "verset": "Matthieu 9:37-38"
@@ -91,41 +329,111 @@
  ],
  "questions": [
   {
-   "question": "Si je suis une personne simple et timide, Dieu ne peut pas m'utiliser : vrai ou faux ?",
+   "question": "Que répond Dieu à Moïse qui dit « Qui suis-je ? » ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "« Tu es très fort »",
+    "« Je serai avec toi »",
+    "« Choisis un autre »"
    ],
    "reponse": 1,
-   "explication": "Moïse a dit « Qui suis-je ? » et Dieu a répondu « Je serai avec toi » (Exode 3:11-12).",
+   "explication": "Exode 3:11-12.",
    "section": "1"
   },
   {
-   "question": "Les missionnaires ne manquent jamais d'argent : vrai ou faux ?",
+   "question": "Que promet Dieu à Moïse quand celui-ci dit qu'il ne parle pas facilement ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Qu'il l'enseignera sur ce qu'il aura à dire",
+    "Qu'il lui donnera de l'argent",
+    "Qu'il le dispensera de partir"
    ],
-   "reponse": 1,
-   "explication": "Les missionnaires dépendent du soutien des Églises. Paul a été soutenu par les Philippiens (Philippiens 4:15-18).",
+   "reponse": 0,
+   "explication": "Exode 4:10-12.",
    "section": "1"
   },
   {
-   "question": "Il y a assez à faire chez nous, donc nous n'avons pas besoin d'envoyer : vrai ou faux ?",
+   "question": "Que disent les trois hommes qui parlent à Jésus dans Luc 9:57-62 ?",
    "choix": [
-    "Vrai",
-    "Faux"
+    "Ils disent « oui, mais d'abord… »",
+    "Ils refusent clairement",
+    "Ils sont déjà missionnaires"
+   ],
+   "reponse": 0,
+   "explication": "Luc 9:57-62.",
+   "section": "1"
+  },
+  {
+   "question": "Qui a soutenu Paul pendant ses voyages, selon Philippiens 4:15-16 ?",
+   "choix": [
+    "Personne",
+    "Les chrétiens de Philippes",
+    "Le roi"
    ],
    "reponse": 1,
-   "explication": "L'Église d'Antioche a envoyé ses meilleurs ouvriers (Actes 13:1-3).",
-   "section": "1"
+   "explication": "Philippiens 4:15-18.",
+   "section": "2"
+  },
+  {
+   "question": "Que promet Dieu à ceux qui donnent pour son œuvre selon Philippiens 4:19 ?",
+   "choix": [
+    "Qu'il pourvoira à tous leurs besoins selon sa richesse",
+    "Qu'ils seront riches comme des rois",
+    "Qu'ils n'auront jamais de problème"
+   ],
+   "reponse": 0,
+   "explication": "Philippiens 4:19.",
+   "section": "2"
+  },
+  {
+   "question": "Soutenir un missionnaire est-il une aumône ou un partenariat ?",
+   "choix": [
+    "Une aumône",
+    "Un partenariat dans l'œuvre de Dieu",
+    "Une obligation sans valeur"
+   ],
+   "reponse": 1,
+   "explication": "Philippiens 1:5 ; 4:15-18.",
+   "section": "2"
+  },
+  {
+   "question": "Que représentent les « vases de terre » dans 2 Corinthiens 4:7 ?",
+   "choix": [
+    "Les chrétiens fragiles qui portent le trésor de l'Évangile",
+    "Des objets de décoration",
+    "Les richesses de ce monde"
+   ],
+   "reponse": 0,
+   "explication": "2 Corinthiens 4:7.",
+   "section": "3"
+  },
+  {
+   "question": "Qui a fondé l'église d'Antioche selon Actes 11:19-21 ?",
+   "choix": [
+    "Des disciples simples dispersés par la persécution",
+    "Seulement les apôtres",
+    "Le roi"
+   ],
+   "reponse": 0,
+   "explication": "Actes 11:19-21.",
+   "section": "3"
+  },
+  {
+   "question": "Quand Dieu demande « Qui enverrai-je ? », que répond Ésaïe ?",
+   "choix": [
+    "« Me voici, envoie-moi »",
+    "« Envoie quelqu'un d'autre »",
+    "« Je suis trop faible »"
+   ],
+   "reponse": 0,
+   "explication": "Ésaïe 6:8.",
+   "section": "5"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
-  "Apprends par cœur Matthieu 9:37-38.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Écris sur un papier l'excuse que tu te donnes le plus souvent pour ne pas t'engager dans la mission. Puis cherche dans cet enseignement la réponse de Dieu à cette excuse.",
+  "Lis Exode 3 et Exode 4:1-17, et note chaque réponse de Dieu aux objections de Moïse.",
+  "Décide d'un geste concret : une prière quotidienne, un petit don régulier, ou une lettre à un missionnaire.",
+  "Prie à haute voix Ésaïe 6:8 : « Me voici, envoie-moi », et dis à Dieu ce que tu peux lui donner.",
+  "Apprends par cœur Matthieu 9:37-38."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",

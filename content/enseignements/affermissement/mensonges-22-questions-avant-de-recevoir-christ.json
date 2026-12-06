@@ -7,79 +7,349 @@
  "resume": "Répondre aux hésitations de ceux qui ne sont pas encore décidés à recevoir Christ.",
  "image": "/assets/jesus/jesus-main-tendue.webp",
  "verset_de_base": "Marc 8:36",
- "lecture_minutes": 6,
+ "lecture_minutes": 26,
  "objectifs": [
-  "Comprendre le thème : J'ai des questions avant de recevoir Christ.",
-  "Trouver dans la Bible la réponse à ce thème.",
-  "Mettre en pratique une décision précise cette semaine."
+  "Reconnaître les hésitations les plus courantes devant l'appel de Jésus : la peur des autres, la honte, le désir de « d'abord changer », l'envie de repousser.",
+  "Découvrir ce que la Bible répond à chacune de ces hésitations.",
+  "Comprendre que Jésus accueille chacun tel qu'il est, et qu'il donne lui-même la force de changer.",
+  "Voir pourquoi il ne faut pas attendre : le temps est court et le jour du salut, c'est aujourd'hui.",
+  "Savoir comment répondre à Jésus dans une prière simple et sincère."
  ],
- "introduction": "Quand nous parlons de l'Évangile, les mêmes questions reviennent : « J'ai peur de mes amis. » « Je vais d'abord mettre ma vie en ordre. » « Ce sera ennuyeux. » « Rien ne presse. » Certaines sont de vraies inquiétudes, d'autres des prétextes. Voici des réponses de la Bible.",
+ "introduction": "Quand on parle de l'Évangile, les mêmes phrases reviennent souvent : « J'ai peur de ce que diront mes amis. » « Je vais d'abord mettre ma vie en ordre. » « Si je deviens chrétien, ma vie sera ennuyeuse. » « Je suis encore jeune. » « Rien ne presse. » « Ma famille ne comprendrait pas. »\n\nCertaines de ces phrases sont de vraies inquiétudes. Il ne faut pas les mépriser. Quelqu'un qui hésite n'est pas forcément méchant. Il a peut-être peur de perdre sa famille, son travail, ses amis. D'autres phrases sont des prétextes, des excuses qu'on se donne pour retarder une décision qu'on sait importante. Mais Jésus ne se fâche pas contre ceux qui hésitent. Il les écoute, il leur répond avec douceur, et il leur dit : « Venez à moi. »\n\nDans cet enseignement, nous prenons une par une les hésitations les plus courantes. Pour chacune, nous écoutons ce que Dieu dit dans sa Parole. Si tu es croyant, tu pourras aider tes amis à y répondre avec amour. Si tu n'as pas encore reçu Christ, lis avec honnêteté, et demande à Dieu de te parler. Il n'y a ni piège ni pression ici, seulement une invitation.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Les hésitations courantes",
+   "titre": "Le vrai prix : ce que je gagne, ce que je perds",
    "references": [
-    "Marc 8:36-38",
-    "Psaume 27:10",
-    "Philippiens 4:13",
-    "1 Corinthiens 10:13",
-    "1 Jean 4:4",
-    "Jean 10:10",
-    "1 Jean 1:4"
+    "Marc 8:34-38",
+    "Luc 14:28-33",
+    "Marc 8:36"
    ],
    "blocs": [
     {
-     "texte": "Lisons Marc 8:36-38 et Psaume 27:10. Que sert-il de gagner le monde et perdre son âme ? Même si mon père et ma mère m'abandonnent, l'Éternel me recueillera. Je trouve en Christ une famille."
+     "sous_titre": "Une question à poser d'abord"
     },
     {
-     "texte": "Le prix est réel, mais Dieu donne une nouvelle famille."
+     "texte": "Jésus ne cache pas que le suivre a un prix. Il dit : « Si quelqu'un veut venir après moi, qu'il renonce à lui-même, qu'il se charge de sa croix, et qu'il me suive » (Marc 8:34). Il invite aussi à bien réfléchir, comme celui qui veut bâtir une tour et qui s'assied d'abord pour calculer la dépense (Luc 14:28). Un chrétien honnête ne dit pas à son ami : « Tout sera facile. » Il dit : « Jésus est digne de tout, et il vaut plus que tout ce que je pourrais perdre. »"
     },
     {
-     "texte": "Lisons Philippiens 4:13, 1 Corinthiens 10:13 et 1 Jean 4:4. Je peux tout par Christ qui me fortifie. Dieu donne toujours une issue. Celui qui est en vous est plus grand que celui qui est dans le monde."
+     "sous_titre": "Que sert-il de gagner tout le monde ?"
     },
     {
-     "texte": "On ne reçoit pas Christ avec ses propres forces, mais avec les siennes."
+     "texte": "Puis Jésus pose une question qui fait réfléchir : « Que sert-il à un homme de gagner tout le monde, s'il perd son âme ? » (Marc 8:36). Pensons à un commerçant qui a une grande boutique, une belle maison, beaucoup d'amis. Si, à la fin, il perd son âme, que lui reste-t-il ? Et si on lui demandait ce qu'il donnerait en échange de son âme, il n'aurait rien à offrir (Marc 8:37). Une âme n'a pas de prix, et personne ne peut l'acheter, ni la remplacer."
     },
     {
-     "texte": "Lisons Jean 10:10 et 1 Jean 1:4. Jésus donne la vie en abondance. Il nous écrit pour que notre joie soit complète."
+     "verset": "Marc 8:36"
     },
     {
-     "texte": "Beaucoup de témoignages parlent d'une joie nouvelle."
+     "sous_titre": "Perdre pour trouver"
+    },
+    {
+     "texte": "Jésus dit aussi : « Celui qui voudra sauver sa vie la perdra, mais celui qui perdra sa vie à cause de moi et de la bonne nouvelle la sauvera » (Marc 8:35). Il ne nous prive pas de quelque chose de bon pour nous rendre malheureux. Il nous enlève des choses qui nous détruisent et nous donne la vie. Le prix est réel, mais ce qu'on reçoit est bien plus grand."
+    },
+    {
+     "verset": "Marc 8:34-38"
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Ne pas attendre",
+   "titre": "« J'ai peur de ma famille et de mes amis »",
    "references": [
-    "Romains 5:8",
-    "Matthieu 6:33",
-    "Proverbes 27:1",
-    "2 Corinthiens 6:2",
-    "Apocalypse 3:20"
+    "Psaume 27:10",
+    "Matthieu 10:32-37",
+    "Marc 10:29-30",
+    "Jean 19:38",
+    "Proverbes 29:25"
    ],
    "blocs": [
     {
-     "texte": "Lisons Romains 5:8 et Matthieu 6:33. Christ est mort pour nous alors que nous étions pécheurs. Cherchons d'abord le royaume : le reste suivra."
+     "sous_titre": "Cette peur est réelle"
     },
     {
-     "texte": "On ne se nettoie pas avant de se laver : on vient à Jésus tel qu'on est."
+     "texte": "Dans beaucoup de villages et de quartiers, quitter la religion de ses parents est une affaire grave. On peut être moqué, chassé de la maison, privé d'héritage ou de mariage. Imaginons Fatou, qui a entendu l'Évangile à la radio et qui veut croire en Jésus. Son père dit : « Si tu abandonnes notre religion, tu n'es plus ma fille. » Elle pleure. Elle aime sa famille. Elle pense : « Je préfère garder le silence. » Nous ne pouvons pas dire que sa peur est ridicule. Jésus lui-même savait que cela arriverait."
     },
     {
-     "texte": "Lisons Proverbes 27:1, 2 Corinthiens 6:2 et Apocalypse 3:20. On ne sait pas ce que demain apportera. Aujourd'hui est le jour du salut. Jésus se tient à la porte et frappe."
+     "sous_titre": "Jésus connaît ce prix"
     },
     {
-     "texte": "Si la personne est prête, prier avec elle maintenant."
+     "texte": "Il dit : « Quiconque me confessera devant les hommes, je le confesserai aussi devant mon Père qui est dans les cieux ; mais quiconque me reniera devant les hommes, je le renierai aussi devant mon Père » (Matthieu 10:32-33). Et il ajoute : « Celui qui aime son père ou sa mère plus que moi n'est pas digne de moi » (Matthieu 10:37). Il ne demande pas de haïr nos parents. Il demande que son amour passe en premier. Lui seul peut être premier, car lui seul a donné sa vie pour nous."
+    },
+    {
+     "verset": "Matthieu 10:32-33"
+    },
+    {
+     "sous_titre": "Une nouvelle famille"
+    },
+    {
+     "texte": "Dieu promet de ne pas laisser seuls ceux qui perdent leur famille à cause de lui. Le psaume dit : « Car mon père et ma mère m'abandonnent, mais l'Éternel me recueillera » (Psaume 27:10). Jésus promet des frères, des sœurs, des mères et des maisons à ceux qui ont tout quitté à cause de lui (Marc 10:29-30). L'église locale doit être cette famille. Si tu viens à Christ, cherche une église où l'on t'accueillera, où des frères et sœurs t'entoureront. Si tu es membre d'une église, ouvre ta maison et ton cœur à celui qui arrive seul."
+    },
+    {
+     "verset": "Psaume 27:10"
+    },
+    {
+     "sous_titre": "Un secret ne garde pas du danger"
+    },
+    {
+     "texte": "Joseph d'Arimathée était « disciple de Jésus, mais en secret par crainte des Juifs » (Jean 19:38). Nicodème est venu à Jésus de nuit (Jean 3:2). La peur peut retarder la confession publique. Mais Dieu est patient. Joseph et Nicodème ont fini par agir ouvertement, au moment de la mort de Jésus, quand les autres disciples avaient fui. Dieu peut te donner du courage. « La crainte des hommes tend un piège, mais celui qui se confie en l'Éternel est protégé » (Proverbes 29:25). Prie pour avoir de la sagesse sur la façon de parler à ta famille : avec douceur, respect et patience, pas avec orgueil."
     }
    ]
   },
   {
    "numero": "3",
+   "titre": "« Je vais d'abord mettre ma vie en ordre »",
+   "references": [
+    "Romains 5:8",
+    "Matthieu 9:12-13",
+    "Ésaïe 1:18",
+    "Éphésiens 2:12-13"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "On ne se lave pas avant d'aller à la douche"
+    },
+    {
+     "texte": "Beaucoup pensent : « Je suis trop pécheur. Quand j'aurai arrêté de boire, quand j'aurai réglé mes problèmes, quand j'aurai changé, je viendrai à Dieu. » C'est comme dire : « Je vais me laver avant d'aller me laver. » On vient à l'eau pour se nettoyer. On vient à Jésus pour être changé par lui. Il dit : « Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades. Je ne suis pas venu appeler des justes, mais des pécheurs » (Marc 2:17)."
+    },
+    {
+     "sous_titre": "Il est mort pour nous quand nous étions pécheurs"
+    },
+    {
+     "texte": "Romains 5:8 dit : « Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous. » Il n'a pas attendu que nous soyons propres. Il est mort pour nous quand nous étions encore dans notre péché. Si tu attends d'être parfait pour venir, tu n'y viendras jamais. Ésaïe 1:18 dit : « Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige. » C'est lui qui nettoie, pas toi."
+    },
+    {
+     "verset": "Romains 5:8"
+    },
+    {
+     "sous_titre": "Un homme sur la croix"
+    },
+    {
+     "texte": "À côté de Jésus, sur la croix, il y avait un malfaiteur. Il n'avait plus le temps de changer sa vie, de se faire baptiser, d'aller à l'église, de réparer ses fautes. Il a seulement dit : « Souviens-toi de moi, quand tu viendras dans ton règne. » Jésus lui a répondu : « Aujourd'hui tu seras avec moi dans le paradis » (Luc 23:42-43). Le salut n'est pas le résultat de notre bonne conduite. C'est un cadeau qu'on reçoit par la foi."
+    },
+    {
+     "verset": "Luc 23:42-43"
+    },
+    {
+     "sous_titre": "Et après ?"
+    },
+    {
+     "texte": "Le changement vient après, avec l'aide de Dieu. Quand quelqu'un reçoit Jésus, le Saint-Esprit vient habiter en lui et commence à le transformer. Ce n'est pas immédiat, ni sans combat. Mais la force vient de Dieu, pas de nous. C'est pour cela que nous n'avons pas à nous réformer avant de venir."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "« Je n'aurai pas la force de tenir »",
+   "references": [
+    "Philippiens 4:13",
+    "1 Corinthiens 10:13",
+    "1 Jean 4:4",
+    "2 Timothée 1:7"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "On ne reçoit pas Christ avec ses propres forces"
+    },
+    {
+     "texte": "Certains disent : « J'ai déjà essayé de changer, je n'ai pas réussi. » Cela montre justement que nous avons besoin de Jésus. Il ne nous demande pas de changer seuls, puis de venir le voir. Il vient vivre en nous. Paul écrit : « Je puis tout par celui qui me fortifie » (Philippiens 4:13). Ce « tout » parle de ce que Christ nous donne la force de vivre, y compris l'obéissance, la patience, le courage."
+    },
+    {
+     "verset": "Philippiens 4:13"
+    },
+    {
+     "sous_titre": "Dieu prévoit toujours une issue"
+    },
+    {
+     "texte": "« Aucune tentation ne vous est survenue qui n'ait été humaine, et Dieu, qui est fidèle, ne permettra pas que vous soyez tentés au-delà de vos forces ; mais avec la tentation il préparera aussi le moyen d'en sortir, afin que vous puissiez la supporter » (1 Corinthiens 10:13). Quand on a envie de retourner à une vieille habitude, il y a une porte de sortie : appeler un frère, quitter l'endroit, prier à voix haute, s'occuper autrement. Dieu ne nous laisse pas sans secours. Il nous donne aussi l'église, pour ne pas lutter seul."
+    },
+    {
+     "verset": "1 Corinthiens 10:13"
+    },
+    {
+     "sous_titre": "Celui qui est en nous est plus grand"
+    },
+    {
+     "texte": "« Vous, petits enfants, vous êtes de Dieu, et vous les avez vaincus, parce que celui qui est en vous est plus grand que celui qui est dans le monde » (1 Jean 4:4). Il parle des forces du mal. Pour celui qui croit en Jésus, le Saint-Esprit est plus puissant que toute peur, toute tradition qui enchaîne, tout esprit mauvais. Paul écrit à Timothée : « Ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse » (2 Timothée 1:7)."
+    },
+    {
+     "verset": "1 Jean 4:4"
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "« Ce sera ennuyeux, et je perdrai ma joie »",
+   "references": [
+    "Jean 10:10",
+    "1 Jean 1:4",
+    "Matthieu 11:28-30",
+    "Ésaïe 55:1-3"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Une idée très répandue"
+    },
+    {
+     "texte": "Certains imaginent le chrétien comme quelqu'un de triste, qui ne rit jamais, qui n'a droit à rien. Ils pensent : « Je serai privé de fête, d'amis, de plaisir. Ma vie sera grise. » Il est vrai que certains plaisirs doivent être laissés : ceux qui blessent les autres, qui détruisent notre corps, qui nous éloignent de Dieu. Mais ce que Jésus offre en échange est bien meilleur."
+    },
+    {
+     "sous_titre": "La vie en abondance"
+    },
+    {
+     "texte": "Jésus dit : « Le voleur ne vient que pour dérober, égorger et détruire ; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance » (Jean 10:10). Remarquez : le voleur est celui qui détruit. Ce qui se présente comme du plaisir mène souvent à la ruine : la boisson qui détruit la famille, l'immoralité qui apporte la maladie et la honte, le mensonge qui isole. Jésus, lui, donne la vie. Une vie avec la paix dans le cœur, un pardon, un but, des amis vrais, une espérance."
+    },
+    {
+     "verset": "Jean 10:10"
+    },
+    {
+     "sous_titre": "Un joug doux et un fardeau léger"
+    },
+    {
+     "texte": "« Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur ; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger » (Matthieu 11:28-30). Quel appel ! Jésus ne promet pas une vie sans combat, mais il promet du repos pour l'âme. Beaucoup de gens épuisés par la culpabilité, la peur, les rites sans fin, la recherche de plaisirs qui ne satisfont pas, trouvent en lui un vrai repos."
+    },
+    {
+     "verset": "Matthieu 11:28-30"
+    },
+    {
+     "sous_titre": "La joie des croyants"
+    },
+    {
+     "texte": "Jean écrit : « Nous écrivons ces choses, afin que notre joie soit parfaite » (1 Jean 1:4). Les premiers chrétiens étaient persécutés, et pourtant ils chantaient. Aujourd'hui encore, beaucoup de croyants vivent des difficultés, mais ils ont une joie qui ne dépend pas de leurs conditions. On entend souvent d'anciens buveurs, d'anciens voleurs, d'anciennes personnes sans espoir dire : « J'ai trouvé une vraie paix. » Ils n'ont pas tous la même histoire, mais beaucoup parlent d'une paix nouvelle."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "« J'ai déjà une religion » et autres objections",
+   "references": [
+    "Jean 3:16",
+    "Romains 10:13",
+    "Actes 17:30",
+    "Luc 18:9-14",
+    "Jean 7:17"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "« Je suis déjà croyant, je suis baptisé, je vais à l'église »"
+    },
+    {
+     "texte": "Il est possible d'aller à l'église toute sa vie sans avoir jamais confié sa vie à Jésus. Dans la parabole de Luc 18:9-14, un pharisien prie dans le temple en parlant de ses bonnes œuvres : il jeûne, il donne la dîme. Un publicain, un collecteur d'impôts, se frappe la poitrine et dit : « O Dieu, sois apaisé envers moi qui suis un pécheur ! » Jésus dit que c'est le publicain qui est reparti justifié. Ce n'est pas la religion qui sauve, mais l'humble confiance en la grâce de Dieu."
+    },
+    {
+     "sous_titre": "« Toutes les religions mènent au même Dieu »"
+    },
+    {
+     "texte": "Jésus dit : « Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi » (Jean 14:6). Ce n'est pas par orgueil. C'est parce que lui seul est mort pour nos péchés et est ressuscité. Nous respectons chaque personne, mais nous ne pouvons pas dire que tous les chemins sont identiques, car Jésus lui-même a dit le contraire. Et « Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle » (Jean 3:16)."
+    },
+    {
+     "verset": "Jean 3:16"
+    },
+    {
+     "sous_titre": "« J'ai encore trop de questions »"
+    },
+    {
+     "texte": "Les questions ne sont pas un péché. Jésus dit : « Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu » (Jean 7:17). Ouvre l'Évangile de Jean. Lis un chapitre par jour. Pose tes questions à un chrétien mûr, ou à un pasteur. Dieu n'a pas peur de nos questions. Mais attention : il y a des gens qui posent des questions pendant vingt ans, sans jamais avancer. À un moment, il faut faire un pas de confiance, comme on s'assoit sur une chaise sans la tester dix fois."
+    },
+    {
+     "sous_titre": "« Dieu ne voudra pas de quelqu'un comme moi »"
+    },
+    {
+     "texte": "« Quiconque invoquera le nom du Seigneur sera sauvé » (Romains 10:13). Quiconque. Un voleur, une femme à la vie compliquée, un ancien criminel, un menteur, un orgueilleux, un homme riche, un pauvre. Il n'y a pas de limite. Jésus dit : « Je ne mettrai pas dehors celui qui vient à moi » (Jean 6:37). Et Luc 15:7 dit qu'il y a plus de joie dans le ciel pour un seul pécheur qui se repent que pour quatre-vingt-dix-neuf justes qui n'ont pas besoin de repentance. Le ciel fait la fête quand quelqu'un revient."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "« Rien ne presse »",
+   "references": [
+    "Proverbes 27:1",
+    "2 Corinthiens 6:2",
+    "Jacques 4:14",
+    "Hébreux 9:27",
+    "Actes 24:25",
+    "Actes 16:30-34"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Personne ne connaît son lendemain"
+    },
+    {
+     "texte": "« Ne te vante pas du lendemain, car tu ne sais pas ce qu'un jour peut enfanter » (Proverbes 27:1). Jacques dit : « Vous qui ne savez pas ce qui arrivera demain ! Car qu'est-ce que votre vie ? Vous êtes une vapeur qui paraît pour un peu de temps, et qui ensuite disparaît » (Jacques 4:14). Chacun de nous connaît quelqu'un qui est mort jeune, par accident, par maladie, par violence. Imaginons un jeune étudiant qui prend un moto-taxi pour aller en cours, un matin comme les autres, et qui ne rentre pas le soir. Ce genre de drame arrive, hélas. Personne ne peut dire : « J'ai encore dix ans pour décider. »"
+    },
+    {
+     "verset": "Proverbes 27:1"
+    },
+    {
+     "sous_titre": "Aujourd'hui"
+    },
+    {
+     "texte": "Paul écrit : « Voici maintenant le temps favorable, voici maintenant le jour du salut » (2 Corinthiens 6:2). Le mot est « maintenant ». Hébreux 3:15 dit : « Aujourd'hui, si vous entendez sa voix, n'endurcissez pas vos cœurs. » À chaque fois que nous repoussons l'appel de Dieu, notre cœur devient un peu plus dur. L'habitude de dire « plus tard » devient une prison."
+    },
+    {
+     "verset": "2 Corinthiens 6:2"
+    },
+    {
+     "sous_titre": "Un gouverneur qui a repoussé"
+    },
+    {
+     "texte": "Paul parlait de la justice, de la tempérance et du jugement à venir devant le gouverneur Félix. Félix, effrayé, répondit : « Pour le moment retire-toi ; quand j'en trouverai l'occasion, je te rappellerai » (Actes 24:25). La Bible ne dit pas qu'il l'a rappelé pour croire. Combien de gens attendent « une occasion plus favorable » qui ne vient jamais ! À l'inverse, le gardien de prison de Philippes a demandé : « Que faut-il que je fasse pour être sauvé ? » La réponse a été : « Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille. » Il a été baptisé la nuit même, avec toute sa maison, et il s'est réjoui (Actes 16:30-34)."
+    },
+    {
+     "verset": "Actes 16:30-34"
+    },
+    {
+     "sous_titre": "Il n'est jamais trop tard, mais il peut le devenir"
+    },
+    {
+     "texte": "Tant que nous vivons, la porte est ouverte. Mais « il est réservé aux hommes de mourir une seule fois, après quoi vient le jugement » (Hébreux 9:27). Cette vie est notre seule occasion de répondre à Dieu. L'Ecclésiaste dit : « Souviens-toi de ton créateur pendant les jours de ta jeunesse » (Ecclésiaste 12:1). Plus tôt on commence avec Dieu, plus on a de belles années à vivre avec lui."
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Répondre aujourd'hui à Jésus",
+   "references": [
+    "Apocalypse 3:20",
+    "Romains 10:9-13",
+    "Jean 1:12"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Il se tient à la porte"
+    },
+    {
+     "texte": "Jésus dit : « Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi » (Apocalypse 3:20). Il ne casse pas la porte. Il frappe, et il attend que nous ouvrions. Ouvrir la porte, c'est lui dire : « Entre dans ma vie, pardonne mes péchés, sois mon Sauveur et mon Seigneur. » Jean dit : « À tous ceux qui l'ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu » (Jean 1:12)."
+    },
+    {
+     "verset": "Apocalypse 3:20"
+    },
+    {
+     "sous_titre": "Une prière simple"
+    },
+    {
+     "texte": "Si tu veux répondre aujourd'hui, tu peux dire à Dieu, avec tes mots : « Seigneur Jésus, je reconnais que je suis pécheur. Je crois que tu es mort sur la croix pour mes péchés et que tu es ressuscité. Je me repens. Je t'ouvre ma vie. Pardonne-moi, entre en moi, sois mon Sauveur et mon Seigneur. Aide-moi à te suivre. Amen. » Ce ne sont pas des mots magiques. Ce qui compte, c'est la sincérité de ton cœur. « Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé » (Romains 10:9)."
+    },
+    {
+     "sous_titre": "Les pas qui suivent"
+    },
+    {
+     "texte": "Si tu as prié ainsi, dis-le à une personne de confiance : un pasteur, un ami chrétien. Commence à lire l'Évangile de Jean. Parle à Dieu chaque jour. Cherche une église fidèle à la Bible. Demande à te faire baptiser quand tu auras bien compris. Ne cache pas ta foi à ta famille, mais avec sagesse et douceur. Dieu a commencé quelque chose en toi, et il le continuera."
+    },
+    {
+     "sous_titre": "Si tu n'es pas encore prêt"
+    },
+    {
+     "texte": "Si tu sens que tu n'es pas encore prêt, ne ferme pas ce livre en disant : « Ça ne me regarde pas. » Demande à Dieu : « Si tu existes et si Jésus est vraiment ton Fils, montre-le-moi. » Continue de lire, d'écouter, de poser des questions. Dieu honore celui qui cherche honnêtement. Mais ne fais pas du « pas encore » une habitude pour toute ta vie."
+    }
+   ]
+  },
+  {
+   "numero": "9",
    "titre": "Ce que nous retenons",
    "references": [],
    "blocs": [
     {
-     "texte": "Christ accueille chacun tel qu'il est. Il donne la force, une famille, la joie et la vie éternelle. Aujourd'hui est le jour du salut. Ne remettons pas à demain."
+     "texte": "Christ accueille chacun tel qu'il est. Il donne la force, une famille, la joie et la vie éternelle. Les peurs sont réelles, mais Dieu est plus grand qu'elles. On ne se nettoie pas avant de venir : on vient, et c'est lui qui nettoie. Aujourd'hui est le jour du salut. Ne remettons pas à demain."
     },
     {
      "verset": "Marc 8:36"
@@ -102,7 +372,7 @@
    ],
    "reponse": 1,
    "explication": "Dieu t'accueille tel que tu es, puis te change (Romains 5:8).",
-   "section": "1"
+   "section": "3"
   },
   {
    "question": "Si j'accepte Christ, ma vie sera bonne mais ennuyeuse : vrai ou faux ?",
@@ -111,8 +381,8 @@
     "Faux"
    ],
    "reponse": 1,
-   "explication": "Jean 10:10 : je suis venu afin que les brebis aient la vie, et qu'elles l'aient en abondance.",
-   "section": "1"
+   "explication": "Jean 10:10 : je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance.",
+   "section": "5"
   },
   {
    "question": "Il y a beaucoup de temps pour recevoir Christ : vrai ou faux ?",
@@ -121,15 +391,103 @@
     "Faux"
    ],
    "reponse": 1,
-   "explication": "Proverbes 27:1 ; 2 Corinthiens 6:2 : aujourd'hui est le jour du salut.",
+   "explication": "Proverbes 27:1 ; 2 Corinthiens 6:2 : voici maintenant le jour du salut.",
+   "section": "7"
+  },
+  {
+   "question": "Que demande Jésus dans Marc 8:36 ?",
+   "choix": [
+    "Que sert-il de gagner tout le monde si l'on perd son âme ?",
+    "Combien d'argent as-tu ?",
+    "Où sont tes amis ?"
+   ],
+   "reponse": 0,
+   "explication": "Rien ne vaut une âme, ni l'argent, ni la réussite.",
    "section": "1"
+  },
+  {
+   "question": "Que promet le Psaume 27:10 à celui qui est abandonné de sa famille ?",
+   "choix": [
+    "Rien",
+    "L'Éternel le recueillera",
+    "Il retrouvera son père"
+   ],
+   "reponse": 1,
+   "explication": "Dieu devient un père pour celui qui est rejeté. L'église est une nouvelle famille.",
+   "section": "2"
+  },
+  {
+   "question": "Que dit Jésus du malade et du médecin dans Marc 2:17 ?",
+   "choix": [
+    "Que les justes n'ont pas besoin de lui, mais les malades, oui",
+    "Qu'il faut d'abord guérir seul",
+    "Qu'il n'est pas médecin"
+   ],
+   "reponse": 0,
+   "explication": "Jésus est venu appeler des pécheurs, pas des gens parfaits.",
+   "section": "3"
+  },
+  {
+   "question": "Que fait Dieu quand une tentation arrive, selon 1 Corinthiens 10:13 ?",
+   "choix": [
+    "Il nous laisse seuls",
+    "Il prépare aussi le moyen d'en sortir",
+    "Il nous punit"
+   ],
+   "reponse": 1,
+   "explication": "Dieu est fidèle et ne permet pas que nous soyons tentés au-delà de nos forces.",
+   "section": "4"
+  },
+  {
+   "question": "Le malfaiteur sur la croix a dû d'abord changer sa vie avant que Jésus ne le reçoive : vrai ou faux ?",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "reponse": 1,
+   "explication": "Jésus lui dit : aujourd'hui tu seras avec moi dans le paradis (Luc 23:43).",
+   "section": "3"
+  },
+  {
+   "question": "Quel est le « temps favorable » de 2 Corinthiens 6:2 ?",
+   "choix": [
+    "Plus tard",
+    "Maintenant",
+    "Quand on est vieux"
+   ],
+   "reponse": 1,
+   "explication": "Voici maintenant le temps favorable, voici maintenant le jour du salut.",
+   "section": "7"
+  },
+  {
+   "question": "Que fait Jésus à la porte du cœur, selon Apocalypse 3:20 ?",
+   "choix": [
+    "Il frappe et attend qu'on lui ouvre",
+    "Il entre de force",
+    "Il s'en va"
+   ],
+   "reponse": 0,
+   "explication": "Il frappe. Il entre quand nous ouvrons.",
+   "section": "8"
+  },
+  {
+   "question": "Selon Romains 10:13, qui peut être sauvé ?",
+   "choix": [
+    "Quiconque invoque le nom du Seigneur",
+    "Seulement les gens parfaits",
+    "Seulement ceux qui sont nés chrétiens"
+   ],
+   "reponse": 0,
+   "explication": "Il n'y a aucune limite : quiconque invoquera le nom du Seigneur sera sauvé.",
+   "section": "6"
   }
  ],
  "devoir": [
-  "Relis les passages de cette leçon et note ce qui te touche le plus.",
-  "Complète ton plan : Mon plan.",
-  "Apprends par cœur Marc 8:36.",
-  "Parle de ce que tu as découvert à une personne de confiance."
+  "Écris sur une feuille la raison principale pour laquelle tu hésites encore à suivre Jésus. Lis ensuite le passage de cet enseignement qui répond à cette raison.",
+  "Lis l'Évangile de Jean, chapitre 3, lentement. Souligne une phrase qui te touche et demande à Dieu de te la rendre claire.",
+  "Si tu es prêt, fais la prière simple de la dernière partie, à voix haute, seul avec Dieu. Puis dis-le à quelqu'un de confiance.",
+  "Si tu es déjà croyant, pense à un ami ou à un parent qui hésite. Prie pour lui chaque jour et invite-le avec douceur à venir à l'église ou à lire l'Évangile avec toi.",
+  "Apprends par cœur Marc 8:36 et parle de ce que tu as découvert à une personne de confiance."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",
