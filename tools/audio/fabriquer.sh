@@ -27,7 +27,7 @@ for LIGNE in $(grep -vE '^\s*(#|[a-z]+:|$)' $D | tr -d '\r'); do
   python3 - "$ID" <<'PY'
 import json, sys, glob
 i = sys.argv[1]
-for f in glob.glob('content/enseignements/**/*.json', recursive=True):
+for f in glob.glob('content/enseignements/**/*.json', recursive=True) + glob.glob('content/nouveau-converti/*.json') + glob.glob('content/decouvrir-jesus/*.json'):
     d = json.load(open(f, encoding='utf-8'))
     if d.get('id') == i:
         d['audio'] = f'/audio/{i}.mp3'
