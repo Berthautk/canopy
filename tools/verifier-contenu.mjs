@@ -48,7 +48,7 @@ erreurs += erreursTexte.length;
     }
   }
   console.log(`\n${cites} références de hadiths dans islam-az, ${manquants.size} sans entrée.`);
-  manquants.forEach((e) => console.log('  ✗ ' + e)); erreurs += manquants.size;
+  manquants.forEach((e) => console.log('  ✗ ' + e)); erreurs += manquants.size;   // chaque hadith cité doit avoir une entrée (même vide)
   const vides = [...connus].length && JSON.parse(fs.readFileSync(fh, 'utf8')).filter((h) => !h.texte).map((h) => h.id);
   if (vides?.length) console.log(`  (à compléter : ${vides.length} hadiths sans texte : ${vides.join(', ')})`);
 }

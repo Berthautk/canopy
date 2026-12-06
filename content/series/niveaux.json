@@ -986,6 +986,11 @@
    "description": "Connaître l'islam à partir de ses propres sources, pour perdre la peur, comprendre les musulmans et leur présenter l'Évangile. Tout le plan est visible ; les leçons s'ouvrent au fur et à mesure qu'elles sont prêtes.",
    "parcours": [],
    "enseignements": [
+    "islam-0-introduction",
+    "islam-1-1-comment-islam-s-repandu",
+    "islam-1-3-ablutions-pur-impur-toilettes",
+    "islam-1-4-ramadan-tabaski-cachent-deux",
+    "islam-1-5-marabouts-amulettes-eau-coran",
     "islam-2-1-le-coran-se-presente",
     "islam-5-7-aicha"
    ],
@@ -996,10 +1001,12 @@
      "plan": [
       {
        "titre": "Introduction : pourquoi cette série, n'ayez pas peur, lire sans déformer",
-       "id": null
+       "id": "islam-0-introduction"
       }
      ],
-     "enseignements": []
+     "enseignements": [
+      "islam-0-introduction"
+     ]
     },
     {
      "titre": "Partie 1 · L'islam que vous croisez chaque jour",
@@ -1007,7 +1014,7 @@
      "plan": [
       {
        "titre": "Comment l'islam s'est répandu dans le monde",
-       "id": null
+       "id": "islam-1-1-comment-islam-s-repandu"
       },
       {
        "titre": "La prière musulmane : ce que disent les mots",
@@ -1015,15 +1022,15 @@
       },
       {
        "titre": "Ablutions, pur et impur, toilettes : un monde de règles",
-       "id": null
+       "id": "islam-1-3-ablutions-pur-impur-toilettes"
       },
       {
        "titre": "Ramadan et Tabaski : ce que cachent les deux grandes fêtes",
-       "id": null
+       "id": "islam-1-4-ramadan-tabaski-cachent-deux"
       },
       {
        "titre": "Marabouts, amulettes et eau du Coran",
-       "id": null
+       "id": "islam-1-5-marabouts-amulettes-eau-coran"
       },
       {
        "titre": "Les confréries soufies : l'islam des saints et des chapelets",
@@ -1038,7 +1045,12 @@
        "id": null
       }
      ],
-     "enseignements": []
+     "enseignements": [
+      "islam-1-1-comment-islam-s-repandu",
+      "islam-1-3-ablutions-pur-impur-toilettes",
+      "islam-1-4-ramadan-tabaski-cachent-deux",
+      "islam-1-5-marabouts-amulettes-eau-coran"
+     ]
     },
     {
      "titre": "Partie 2 · Les livres de l'islam",

@@ -298,5 +298,1089 @@
    "Pour un chrétien : on peut en parler avec honnêteté, en disant « voici ce que dit le recueil de Bukhari »."
   ],
   "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4992",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4992,
+  "theme": "Les sept façons de réciter",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2664",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2664,
+  "theme": "L'âge pour combattre",
+  "texte": "Ibn Omar raconte que le Prophète l'a fait venir la veille de la bataille d'Uhud, quand il avait quatorze ans. Il ne l'a pas laissé combattre. Il l'a laissé combattre à la bataille de la Tranchée, quand il avait quinze ans.",
+  "explication": [
+   "Ce récit montre que le Prophète refusait les combattants de quatorze ans.",
+   "Le calife Omar ibn Abd al-Aziz en a tiré que quinze ans est la limite entre l'enfance et l'âge d'homme.",
+   "Il est cité dans la leçon sur Aïcha, à propos de la bataille d'Uhud."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4876",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4876,
+  "theme": "Aïcha, petite fille à La Mecque",
+  "texte": "Aïcha dit qu'un verset de la sourate 54 (« l'Heure est leur rendez-vous ») a été révélé à Mahomet à La Mecque, alors qu'elle était une petite fille qui jouait.",
+  "explication": [
+   "Des musulmans qui contestent le chiffre de neuf ans citent ce récit.",
+   "Le mot employé désigne une fille qui joue, sans donner d'âge.",
+   "La date exacte de cette sourate est discutée."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-1297",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1297,
+  "theme": "Apprenez vos rites en me voyant",
+  "texte": "Jabir raconte qu'il a vu le Prophète jeter des cailloux, assis sur son chameau, le jour du sacrifice. Le Prophète disait : « Apprenez vos rites en me voyant les faire. »",
+  "explication": [
+   "Ce récit est souvent cité pour dire que les musulmans doivent suivre l'exemple du Prophète (la sunna).",
+   "Il parle d'abord du pèlerinage."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-7280",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7280,
+  "theme": "Obéir au Prophète",
+  "texte": "Le Prophète dit : « Tous mes disciples entreront au paradis, sauf ceux qui refusent. » On demande qui refuse. Il répond : « Celui qui m'obéit entre au paradis, et celui qui me désobéit refuse. »",
+  "explication": [
+   "Ce récit montre le poids de l'exemple du Prophète pour les musulmans.",
+   "Il lie l'obéissance au Prophète à l'entrée au paradis."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-223",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 223,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-61",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 61,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-224",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 224,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-135",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 135,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-44",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 44,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-159",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 159,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-181",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 181,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-82",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 82,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-182",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 182,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-360",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 360,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-244",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 244,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-245",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 245,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-234",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 234,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-233",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 233,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5673",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5673,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2816",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2816,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3929",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3929,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-262",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 262,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-142",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 142,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-30",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 30,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-168",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 168,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-144",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 144,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-264",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 264,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-145",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 145,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-266",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 266,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-150",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 150,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-155",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 155,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-156",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 156,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-161",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 161,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-153",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 153,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-269",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 269,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-281",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 281,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-216",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 216,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-273",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 273,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2020",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2020,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-279",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 279,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3322",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3322,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-510",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 510,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-511",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 511,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-173",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 173,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2244",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2244,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-283",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 283,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2203",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2203,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-137",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 137,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-96",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 96,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1245",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1245,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-7",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1399",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1399,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1400",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1400,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2924",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2924,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2799",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2799,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2002",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2002,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2004",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2004,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1916",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1916,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1915",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1915,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4507",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4507,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1933",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1933,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1936",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1936,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1909",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1909,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1907",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1907,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1087",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1087,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-38",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 38,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1899",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1899,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1904",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1904,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1151",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1151,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1901",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1901,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-49",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 49,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2017",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2017,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1503",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1503,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-1609",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 1609,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1903",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1903,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5545",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5545,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5558",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5558,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1967",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1967,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "ibnmajah-3127",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 3127,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "ibnmajah-3123",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 3123,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5736",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5736,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-2063",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 2063,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2200",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2200,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5740",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5740,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2199",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2199,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-3902",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3902,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5705",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5705,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-220",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 220,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-3883",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3883,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "ibnmajah-3530",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 3530,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-2072",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 2072,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-3893",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3893,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2230",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2230,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-3904",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3904,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-135",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 135,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-3905",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3905,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-537",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 537,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5757",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5757,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5758",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5758,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5763",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5763,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4979",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4979,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-2954",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 2954,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5010",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5010,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-780",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 780,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-3121",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3121,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
  }
 ]

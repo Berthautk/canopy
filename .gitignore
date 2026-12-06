@@ -9,3 +9,4 @@ dist/
 *.zip
 tools/audio/.sortie
 tools/audio/.voix
+__pycache__/
