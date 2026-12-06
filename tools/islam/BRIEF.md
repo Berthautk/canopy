@@ -70,3 +70,10 @@ Utilise `tools/islam/construire.py` (lis son en-tête). Le fichier est écrit da
 
 ## Ce que tu rends
 Un message court : le nombre de mots, la note de lisibilité, la liste des citations que tu as **corrigées ou retirées** par rapport au squelette (avec la raison), et les points que tu as laissés à vérifier. Ne fais aucun commit : je m'en charge.
+
+## Format obligatoire des références (elles deviennent des liens bleus cliquables)
+L'application transforme automatiquement ces formes en liens vers le Coran et les hadiths de la rubrique Islam. Écris-les **exactement** ainsi, dans le texte des paragraphes :
+- Coran : `Coran, sourate 65, verset 4` ou, pour plusieurs versets, `Coran, sourate 4, versets 24 à 26`. (Forme courte acceptée : `Coran 65:4`.)
+- Hadiths : `Bukhari, numéro 5133`, `Muslim, numéro 1422`, `Abu Dawud, numéro 4932`, `Tirmidhi, numéro 1162`, `Nasaï, numéro 3000`, `Ibn Majah, numéro 1850`.
+Écris la référence **à chaque citation**, toujours sous cette forme, jamais « le numéro 3894 » tout seul. Ne cite que des hadiths lus avec `cherche.py` : chaque référence deviendra une page de la rubrique Islam.
+**Les numéros de sourate, de verset et de hadith s'écrivent TOUJOURS en chiffres** dans les références : `Bukhari, numéro 3`, `Coran, sourate 108, verset 1`. Jamais en lettres (« numéro trois », « sourate cent huit »), sinon le lien bleu ne se fait pas. Le téléphone lit bien les chiffres.
