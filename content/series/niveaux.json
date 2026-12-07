@@ -1062,15 +1062,15 @@
           "plan": [
             {
               "titre": "Comment le Coran se présente",
-              "id": null
+              "id": "islam-2-1-le-coran-se-presente"
             },
             {
               "titre": "Réciter avant de comprendre",
-              "id": null
+              "id": "islam-2-2-reciter-avant-comprendre"
             },
             {
               "titre": "Comment le Coran a été mis par écrit",
-              "id": null
+              "id": "islam-2-3-comment-coran-ete-mis"
             },
             {
               "titre": "Plusieurs lectures du Coran",
@@ -1098,6 +1098,9 @@
             }
           ],
           "enseignements": [
+            "islam-2-1-le-coran-se-presente",
+            "islam-2-2-reciter-avant-comprendre",
+            "islam-2-3-comment-coran-ete-mis",
             "islam-2-4-plusieurs-lectures-coran",
             "islam-2-5-abrogation-versets-disparus",
             "islam-2-6-recits-plus-anciens-dans",
@@ -1112,31 +1115,31 @@
           "plan": [
             {
               "titre": "Pourquoi chaque détail de sa vie compte",
-              "id": null
+              "id": "islam-3-1-pourquoi-chaque-detail-sa"
             },
             {
               "titre": "Jeunesse : un orphelin, un moine chrétien et une riche veuve",
-              "id": null
+              "id": "islam-3-2-jeunesse-orphelin-moine-chretien"
             },
             {
               "titre": "La première révélation",
-              "id": null
+              "id": "islam-3-3-premiere-revelation"
             },
             {
               "titre": "La Mecque : persécution, exil et versets discutés",
-              "id": null
+              "id": "islam-3-4-mecque-persecution-exil-versets"
             },
             {
               "titre": "Le voyage nocturne : de La Mecque au ciel",
-              "id": null
+              "id": "islam-3-5-voyage-nocturne-mecque-ciel"
             },
             {
               "titre": "Médine : le prophète devient chef",
-              "id": null
+              "id": "islam-3-6-medine-prophete-devient-chef"
             },
             {
               "titre": "Les batailles et les expéditions",
-              "id": null
+              "id": "islam-3-7-batailles-expeditions"
             },
             {
               "titre": "Les mariages de Mahomet",
@@ -1147,7 +1150,15 @@
               "id": null
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-3-1-pourquoi-chaque-detail-sa",
+            "islam-3-2-jeunesse-orphelin-moine-chretien",
+            "islam-3-3-premiere-revelation",
+            "islam-3-4-mecque-persecution-exil-versets",
+            "islam-3-5-voyage-nocturne-mecque-ciel",
+            "islam-3-6-medine-prophete-devient-chef",
+            "islam-3-7-batailles-expeditions"
+          ]
         },
         {
           "titre": "Partie 4 · Le monde invisible de l'islam",

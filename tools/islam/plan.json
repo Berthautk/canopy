@@ -103,7 +103,7 @@
     "id": "islam-2-1-le-coran-se-presente",
     "debut": 1241,
     "fin": 1352,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/coran-pupitre.webp"
    },
    {
@@ -112,7 +112,7 @@
     "id": "islam-2-2-reciter-avant-comprendre",
     "debut": 1353,
     "fin": 1428,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/enfant-coran.webp"
    },
    {
@@ -121,7 +121,7 @@
     "id": "islam-2-3-comment-coran-ete-mis",
     "debut": 1429,
     "fin": 1522,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/fille-ecrit.webp"
    },
    {
@@ -190,7 +190,7 @@
     "id": "islam-3-1-pourquoi-chaque-detail-sa",
     "debut": 2054,
     "fin": 2141,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/idoles-marche.webp"
    },
    {
@@ -199,7 +199,7 @@
     "id": "islam-3-2-jeunesse-orphelin-moine-chretien",
     "debut": 2142,
     "fin": 2228,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/caravane-desert.webp"
    },
    {
@@ -208,7 +208,7 @@
     "id": "islam-3-3-premiere-revelation",
     "debut": 2229,
     "fin": 2303,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/coran-lanterne.webp"
    },
    {
@@ -217,7 +217,7 @@
     "id": "islam-3-4-mecque-persecution-exil-versets",
     "debut": 2304,
     "fin": 2387,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/idoles-priere.webp"
    },
    {
@@ -226,7 +226,7 @@
     "id": "islam-3-5-voyage-nocturne-mecque-ciel",
     "debut": 2388,
     "fin": 2469,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/kaaba-foule.webp"
    },
    {
@@ -235,7 +235,7 @@
     "id": "islam-3-6-medine-prophete-devient-chef",
     "debut": 2470,
     "fin": 2569,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/mosquee-medine.webp"
    },
    {
@@ -244,7 +244,7 @@
     "id": "islam-3-7-batailles-expeditions",
     "debut": 2570,
     "fin": 2673,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/hommes-priere-afrique.webp"
    },
    {

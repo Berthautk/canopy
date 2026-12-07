@@ -949,9 +949,13 @@
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1245,
   "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "texte": "Abu Huraira raconte que le Prophète a annoncé aux gens la mort du Négus le jour même où il est mort. Il est allé au lieu de prière, les gens se sont mis en rangs derrière lui, et il a dit quatre fois « Allahou akbar ». C'est la prière pour les morts.",
+  "explication": [
+   "Le Négus est le roi chrétien d'Éthiopie qui avait protégé les premiers musulmans.",
+   "La prière pour les morts se fait debout, avec quatre « Allahou akbar ».",
+   "Certains savants musulmans discutent de ce hadith : le Négus était-il devenu musulman en secret ? Le hadith ne le dit pas."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-7",
@@ -2812,5 +2816,664 @@
    "Pour un chrétien : on voit que des compagnons ont discuté la décision d'Othman."
   ],
   "authenticite": "Al-Albani : authentique (sahih). Bashar Awad Maarouf : bon et authentique (hasan sahih). Zubair Ali Zai : authentique (sahih)."
+ },
+ {
+  "id": "ibnmajah-150",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 150,
+  "theme": "Les premiers à dire leur islam en public",
+  "texte": "Abdallah ibn Masoud raconte que sept personnes ont d'abord dit leur islam ouvertement : le Prophète, Abu Bakr, Ammar, sa mère Soumayya, Souhayb, Bilal et Miqdad. Le Prophète était protégé par son oncle Abu Talib, et Abu Bakr par son peuple. Les autres furent saisis, habillés de cottes de mailles et laissés au soleil brûlant. Tous finirent par céder, sauf Bilal. Les enfants le promenèrent dans les rues pendant qu'il répétait « Ahad, Ahad », ce qui veut dire « Unique, Unique ».",
+  "explication": [
+   "Ce récit montre que les premiers musulmans étaient souvent des gens faibles, sans clan pour les protéger.",
+   "« Ahad » veut dire « unique » : c'est le mot par lequel Bilal dit qu'Allah est un.",
+   "Le récit montre aussi deux protections : un oncle pour le Prophète, un peuple pour Abu Bakr.",
+   "Un hadith « hasan sahih » est un hadith que les savants jugent bon et solide."
+  ],
+  "authenticite": "Al-Albani le juge « hasan sahih » (bon et authentique)."
+ },
+ {
+  "id": "bukhari-1590",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1590,
+  "theme": "Le serment contre la famille de Mahomet",
+  "texte": "Abu Huraira raconte que le Prophète a parlé, à Mina, d'un lieu où les païens de La Mecque avaient juré de rester incroyants. Il s'agit d'un endroit où la tribu des Qouraych et le clan de Kinana avaient fait un accord contre le clan du Prophète. Ils avaient promis de ne pas se marier avec eux et de ne pas commercer avec eux, jusqu'à ce qu'ils leur livrent le Prophète.",
+  "explication": [
+   "Ce récit est le témoignage de Bukhari sur la mise à l'écart du clan de Mahomet à La Mecque.",
+   "Elle visait à obliger la famille du Prophète à le livrer.",
+   "Les biographies disent que cette mise à l'écart a duré environ trois ans, mais ce hadith ne donne pas de durée."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3876",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3876,
+  "theme": "Des musulmans chez le Négus",
+  "texte": "Abu Moussa raconte que lui et ses frères, qui vivaient au Yémen, ont appris le départ du Prophète pour Médine. Ils sont montés sur un bateau, mais le bateau les a emmenés chez le Négus, en Éthiopie. Ils y ont rencontré Jafar, le cousin du Prophète. Ils sont restés avec lui jusqu'à leur arrivée à Médine, au moment de la prise de Khaybar. Le Prophète leur a dit qu'ils auraient la récompense de deux émigrations.",
+  "explication": [
+   "Ce hadith montre que des musulmans ont vécu en Éthiopie, auprès du Négus, un roi chrétien.",
+   "Jafar est le cousin de Mahomet qui, selon les biographies, a parlé au roi.",
+   "Le Prophète dit aux gens du bateau qu'ils ont migré deux fois : vers l'Éthiopie, puis vers Médine."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3905",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3905,
+  "theme": "L'émigration vers Médine, racontée par Aïcha",
+  "texte": "Aïcha raconte l'histoire de l'émigration. Abu Bakr part pour l'Éthiopie, mais un chef païen, Ibn ad-Daghina, le ramène sous sa protection. Plus tard, le Prophète dit qu'il a vu en rêve le lieu de l'émigration : une terre de palmiers, entre deux terrains de pierres noires. Puis il vient un midi chez Abu Bakr, et dit qu'on lui a permis d'émigrer. Les deux hommes se cachent trois nuits dans une grotte du mont Thawr. Ils paient un guide resté païen, auquel ils font confiance.",
+  "explication": [
+   "Ce long récit d'Aïcha donne beaucoup de détails sur le départ de La Mecque.",
+   "Il montre que, même à La Mecque, un chef païen pouvait protéger un musulman.",
+   "Pendant les trois nuits dans la grotte, le fils d'Abu Bakr leur apportait des nouvelles et un berger du lait.",
+   "Le guide qu'ils paient n'est pas musulman, mais ils lui confient leurs chamelles."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4862",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4862,
+  "theme": "La prosternation à la fin de la sourate 53",
+  "texte": "Ibn Abbas raconte que le Prophète s'est prosterné après avoir fini de réciter la sourate 53, et que tous se sont prosternés avec lui : les musulmans, les polythéistes, les djinns et les humains.",
+  "explication": [
+   "La sourate 53 s'appelle « L'Étoile ». Elle finit par un ordre de se prosterner devant Allah.",
+   "Ce hadith dit que les païens se sont prosternés aussi, mais il ne dit pas pourquoi.",
+   "Il ne parle pas des « versets sataniques ». Certains historiens anciens rapportent cette histoire, et beaucoup de savants la rejettent."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3884",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3884,
+  "theme": "La mort d'Abu Talib",
+  "texte": "Quand Abu Talib va mourir, le Prophète vient le voir. Abu Jahl est assis à côté de lui. Le Prophète lui dit de prononcer « Il n'y a de divinité qu'Allah », et qu'il plaidera pour lui. Abu Jahl et un autre homme lui disent : « Vas-tu abandonner la religion d'Abdul Muttalib ? » Les derniers mots d'Abu Talib sont : « Je suis sur la religion d'Abdul Muttalib. » Le Prophète dit qu'il demandera pardon pour lui tant que cela ne lui sera pas interdit. Alors deux versets descendent : le verset 113 de la sourate 9, et le verset 56 de la sourate 28.",
+  "explication": [
+   "Abu Talib est l'oncle qui a élevé et protégé Mahomet.",
+   "Il meurt sans avoir dit la profession de foi.",
+   "Le verset 9:113 interdit de demander pardon pour les polythéistes, même proches.",
+   "Le verset 28:56 dit que le Prophète ne guide pas celui qu'il aime : c'est Allah qui guide."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3883",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3883,
+  "theme": "Abu Talib dans un feu peu profond",
+  "texte": "Al-Abbas dit au Prophète : « Tu n'as servi à rien pour ton oncle Abu Talib, alors qu'il te protégeait et se fâchait pour toi. » Le Prophète répond qu'Abu Talib est dans un feu peu profond, et que sans lui, il serait tout au fond de l'Enfer.",
+  "explication": [
+   "Ce hadith suit celui de la mort d'Abu Talib dans le recueil de Bukhari.",
+   "Il dit que l'intercession du Prophète adoucit le châtiment d'Abu Talib, mais ne l'efface pas.",
+   "Beaucoup de musulmans y voient une preuve du pouvoir d'intercession du Prophète, et d'autres le lisent avec crainte."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3885",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3885,
+  "theme": "Le feu aux chevilles d'Abu Talib",
+  "texte": "Abu Saïd al-Khudri entend le Prophète, quand on parle de son oncle Abu Talib, dire qu'il espère que son intercession lui servira le jour de la résurrection. Abu Talib sera alors mis dans un feu peu profond, qui lui arrive seulement aux chevilles, mais dont le cerveau bouillira.",
+  "explication": [
+   "Ce hadith est plus précis que le précédent sur le châtiment d'Abu Talib.",
+   "Il parle de l'intercession du Prophète le jour de la résurrection.",
+   "Pour un chrétien, c'est une occasion d'écouter la peine des musulmans qui ont des proches morts sans la foi."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2687",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2687,
+  "theme": "Le Prophète ne sait pas ce qu'on fera d'Outhman",
+  "texte": "Oum al-Ala raconte qu'Outhman ibn Madoun, un émigré, est mort chez elle. Elle dit : « Qu'Allah te fasse miséricorde, je témoigne qu'Allah t'a honoré. » Le Prophète lui demande comment elle le sait. Elle répond qu'elle ne sait pas. Il dit alors : « Par Allah, bien que je sois le Messager d'Allah, je ne sais pas ce qu'on fera de lui. » Oum al-Ala en est triste, et elle dit qu'elle ne garantira plus jamais le salut de personne.",
+  "explication": [
+   "Ce récit montre que, pour ce hadith, même le Prophète ne connaît pas le sort final d'un croyant.",
+   "Outhman ibn Madoun était un des premiers musulmans et un émigré.",
+   "Le Coran dit la même chose du Prophète en 46:9 : « Je ne sais pas ce que l'on fera de moi, ni de vous. »",
+   "Un chrétien peut y voir l'absence d'assurance du salut, et parler de la promesse de Jésus en Jean 5:24."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3231",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3231,
+  "theme": "Le jour le plus dur : Taïf et l'ange des montagnes",
+  "texte": "Aïcha demande au Prophète s'il a connu un jour plus dur que celui d'Uhud. Il répond que le pire fut le jour où il s'est présenté à Ibn Abd Yalil, qui ne lui a pas répondu. Il est parti, accablé de tristesse, jusqu'à Qarn ath-Thaalib. Il a levé la tête et vu un nuage, avec Gabriel. L'ange des montagnes lui a dit qu'il pouvait faire tomber sur eux deux montagnes. Le Prophète a refusé, et il a dit qu'il espérait que leurs enfants adoreraient Allah seul.",
+  "explication": [
+   "Ce hadith est la source la plus solide sur le rejet de Mahomet à Taïf.",
+   "Le récit des pierres lancées vient surtout des biographies, comme celle d'Ibn Ishaq.",
+   "Mahomet refuse de se venger, même quand on le lui propose.",
+   "Les biographies ajoutent un détail : un serviteur chrétien, Addas, lui aurait apporté du raisin. Ce détail est moins sûr."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3207",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3207,
+  "theme": "Le voyage nocturne et les sept cieux",
+  "texte": "Le Prophète raconte : « Pendant que j'étais à la Maison, entre le sommeil et l'éveil », un plateau d'or rempli de sagesse et de foi est apporté, et son corps est ouvert puis lavé avec l'eau de Zamzam. On lui amène Al-Bouraq, un animal blanc. Il monte avec Gabriel à travers sept cieux. Il y rencontre Adam, puis Jésus et Jean-Baptiste, Joseph, Idris, Aaron, Moïse et Abraham. Moïse pleure parce que plus de gens de la communauté de Mahomet entreront au paradis que de la sienne. Cinquante prières sont ordonnées, et Moïse conseille d'en demander moins, jusqu'à cinq.",
+  "explication": [
+   "Ce récit est la source principale du Mi'râj, la montée au ciel.",
+   "Il liste les prophètes de chaque ciel. Jésus est au deuxième ciel.",
+   "Les cinq prières par jour viennent de ce récit, car le Coran ne donne pas ce nombre.",
+   "D'autres hadiths racontent la même nuit un peu autrement : par exemple, Abraham est au sixième ciel dans Bukhari 349."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-162",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 162,
+  "theme": "Le voyage nocturne : Bouraq, Jérusalem et le lait",
+  "texte": "Anas raconte que le Prophète a dit : « On m'a amené Al-Bouraq, une monture blanche et longue, plus grande qu'un âne et plus petite qu'une mule, qui posait son sabot aussi loin que portait son regard. » Il est arrivé à Bayt al-Maqdis, à Jérusalem, a attaché l'animal à l'anneau des prophètes, est entré dans la mosquée et y a prié deux unités de prière. Gabriel lui a apporté un récipient de vin et un de lait. Il a choisi le lait, et Gabriel lui a dit : « Tu as choisi la voie naturelle. » Ensuite il est monté au ciel et a rencontré les prophètes.",
+  "explication": [
+   "Ce hadith est la source principale de l'étape de Jérusalem.",
+   "Il décrit Bouraq, sans visage de femme ni ailes : ces détails viennent de l'art populaire.",
+   "Jésus et Jean-Baptiste y sont appelés « cousins du côté maternel ».",
+   "Le même numéro 162 contient plusieurs versions, dont l'une place le début du récit dans la mosquée de La Mecque.",
+   "Le même numéro 162 contient aussi un autre récit d'Anas : Gabriel ouvre la poitrine de Mahomet enfant, en retire un caillot de sang (« la part de Satan en toi »), lave le cœur avec l'eau de Zamzam et le remet en place. Anas dit qu'il a vu les marques de l'aiguille sur sa poitrine. Beaucoup de musulmans y voient une purification dès l'enfance. Anas est né bien après ces faits."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3394",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3394,
+  "theme": "Jésus vu pendant la montée au ciel",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « La nuit de mon ascension au ciel, j'ai vu Moïse, mince, aux cheveux lisses. J'ai aussi vu Jésus, de taille moyenne, au visage rouge comme s'il sortait d'un bain. » Puis on lui a présenté deux coupes, l'une de lait et l'autre de vin. Il a pris le lait. Gabriel lui a dit : « Tu as choisi ce qui est naturel, et si tu avais pris le vin, ta communauté se serait égarée. »",
+  "explication": [
+   "C'est ici que le Prophète décrit Jésus tel qu'il l'a vu.",
+   "Le hadith dit aussi que Mahomet ressemble à Abraham plus que n'importe lequel de ses descendants.",
+   "Le choix du lait est vu comme le choix de la voie naturelle, c'est-à-dire de l'islam."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3448",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3448,
+  "theme": "Le retour de Jésus",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Par Celui qui tient mon âme dans sa main, le fils de Marie va bientôt descendre parmi vous, comme un juge juste. Il brisera la croix, tuera les porcs, et il n'y aura plus d'impôt pour ceux qui ne sont pas musulmans. » Abu Huraira ajoute qu'on peut lire le verset 159 de la sourate 4.",
+  "explication": [
+   "Dans ce hadith, Jésus doit revenir sur terre avant la fin du monde.",
+   "Ce hadith le montre comme un juge juste, qui gouverne selon la loi de l'islam.",
+   "« Briser la croix » est compris par beaucoup comme le rejet de la foi chrétienne en la croix.",
+   "Pour un chrétien, c'est un point de départ : Jésus reviendra, et la Bible dit pourquoi il est venu la première fois."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4716",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4716,
+  "theme": "La « vision » de la sourate 17, verset 60",
+  "texte": "Ibn Abbas explique le verset 60 de la sourate 17. Pour lui, la vision que Dieu a montrée à son prophète était une vision réelle, vue de ses propres yeux, pendant la nuit où il fut emmené en voyage. L'arbre maudit du verset est l'arbre de Zaqqoum, qui pousse au fond de l'Enfer.",
+  "explication": [
+   "Le mot « vision » du verset peut aussi vouloir dire « rêve ».",
+   "Ibn Abbas dit que c'était une vision des yeux, et soutient donc le voyage avec le corps.",
+   "D'autres récits anciens, plus discutés, disent que ce fut un rêve ou un voyage de l'esprit."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-1189",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1189,
+  "theme": "Les trois mosquées",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Ne prenez la route que pour trois mosquées : la Mosquée Sacrée, la mosquée du Messager d'Allah, et la mosquée al-Aqsa. »",
+  "explication": [
+   "Ce hadith est la base de la place de Jérusalem comme troisième ville sainte.",
+   "La Mosquée Sacrée est à La Mecque, la mosquée du Prophète à Médine.",
+   "La mosquée al-Aqsa est à Jérusalem."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2048",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2048,
+  "theme": "Abd al-Rahman et son frère de Médine",
+  "texte": "Abd al-Rahman ibn Awf raconte que, quand les émigrés sont arrivés à Médine, le Prophète a établi un lien de fraternité entre lui et Saad ibn ar-Rabi. Saad lui offre la moitié de ses biens, et de divorcer d'une de ses deux femmes pour qu'il l'épouse. Abd al-Rahman refuse, et demande où est le marché. Il y vend du lait caillé séché et du beurre, puis il se marie.",
+  "explication": [
+   "Ce hadith illustre le lien de fraternité entre émigrés et habitants de Médine.",
+   "Abd al-Rahman préfère travailler que recevoir.",
+   "Le marché dont il parle est celui des Banou Qaynouqa, à Médine."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3949",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3949,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3959",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3959,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3039",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3039,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3976",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3976,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4037",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4037,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4028",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4028,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4072",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4072,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4404",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4404,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4039",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4039,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2731",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2731,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2711",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2711,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-371",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 371,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1780",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1780,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4287",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4287,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1846",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1846,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3015",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3015,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3012",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3012,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-15",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 15,
+  "theme": "L'amour du Prophète",
+  "texte": "Anas rapporte que le Prophète a dit : « Aucun de vous n'aura la foi tant qu'il ne m'aimera pas plus que son père, ses enfants et tous les gens. »",
+  "explication": [
+   "Le hadith pose l'amour du Prophète comme une condition de la foi.",
+   "Il faut l'aimer plus que son père et plus que ses enfants.",
+   "Il explique pourquoi une insulte contre Mahomet blesse tant de musulmans.",
+   "Le Coran dit dans le même sens que le Prophète a plus de droit sur les croyants qu'ils n'en ont sur eux-mêmes (sourate 33, verset 6)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-247",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 247,
+  "theme": "Dormir sur le côté droit",
+  "texte": "Al-Bara ibn Azib raconte que le Prophète lui a dit : « Quand tu vas te coucher, fais les ablutions comme pour la prière, allonge-toi sur le côté droit, et dis cette prière : Ô Allah, je me remets à Toi... » Il lui a dit de faire de cette prière ses dernières paroles avant de dormir. Al-Bara a répété la prière devant lui et a dit « ton messager » au lieu de « ton prophète ». Le Prophète l'a corrigé.",
+  "explication": [
+   "Le hadith donne trois gestes pour le soir : se laver comme pour la prière, se coucher sur le côté droit, dire une prière.",
+   "C'est la source de l'habitude de dormir sur le côté droit chez beaucoup de musulmans.",
+   "La prière demande à Dieu de tout lui confier, avec espoir et crainte.",
+   "Le Prophète promet que celui qui meurt cette nuit-là meurt dans la foi."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-5892",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5892,
+  "theme": "La barbe et la moustache",
+  "texte": "Ibn Omar rapporte que le Prophète a dit : « Faites le contraire des païens : laissez pousser la barbe et taillez les moustaches. » Quand Ibn Omar faisait le pèlerinage, il serrait sa barbe dans sa main et coupait ce qui dépassait.",
+  "explication": [
+   "La raison donnée est de se distinguer des païens.",
+   "Beaucoup d'hommes musulmans laissent pousser la barbe à cause de ce hadith.",
+   "Les savants discutent si c'est un ordre ou une simple recommandation.",
+   "Ibn Omar, un compagnon, montre comment il l'appliquait."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-887",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 887,
+  "theme": "Le siwak avant la prière",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Si cela n'avait pas été difficile pour mes fidèles, je leur aurais ordonné de se nettoyer les dents avec le siwak avant chaque prière. »",
+  "explication": [
+   "Le siwak est un petit bâton que l'on mâche pour se nettoyer les dents.",
+   "Le Prophète dit qu'il l'aurait ordonné, mais il ne l'a pas ordonné.",
+   "Les savants en tirent que le siwak est recommandé, pas obligatoire.",
+   "Ce hadith montre la différence entre ce qui est ordonné et ce qui est seulement conseillé."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-2032",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2032,
+  "theme": "Manger avec trois doigts",
+  "texte": "Ka'b ibn Malik rapporte que le Messager d'Allah mangeait avec trois doigts, et qu'il les léchait après avoir fini son repas, avant de s'essuyer la main.",
+  "explication": [
+   "Le récit décrit un geste très simple du repas.",
+   "Plusieurs versions du même récit existent, avec des chaînes de transmetteurs différentes.",
+   "Beaucoup de musulmans mangent avec la main droite et lèchent leurs doigts, parce que le Prophète l'a fait.",
+   "Ce hadith montre comment les gestes les plus petits sont devenus des modèles."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3431",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3431,
+  "theme": "Satan et les enfants à la naissance",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Il n'est aucun enfant d'Adam que Satan ne touche à sa naissance. C'est pourquoi l'enfant crie en naissant, sauf Marie et son fils. » Abu Huraira a ensuite récité le verset où la mère de Marie demande à Dieu de la protéger du diable.",
+  "explication": [
+   "Selon ce hadith, Satan touche tout enfant à la naissance, et c'est pourquoi il crie.",
+   "Seuls Marie et son fils, Jésus, sont mis à part.",
+   "Le verset récité est la sourate 3, verset 36 : la mère de Marie place sa fille sous la protection de Dieu.",
+   "Beaucoup de musulmans ne tirent pas de ce hadith que Jésus serait plus grand que Mahomet. Mais le texte met Jésus et Marie à part.",
+   "Pour un chrétien, ce hadith peut ouvrir une conversation : pourquoi Jésus est-il épargné ?"
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3826",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3826,
+  "theme": "Zayd ibn Amr, un homme qui refusait les idoles",
+  "texte": "Abdallah ibn Omar raconte que le Prophète a rencontré Zayd ibn Amr ibn Nufayl avant la révélation. On a présenté un repas au Prophète, mais Zayd a refusé d'en manger la viande. Il a dit qu'il ne mangeait rien qui soit offert aux idoles, mais seulement ce sur quoi le nom d'Allah est dit. Il critiquait la manière des gens de Quraych d'égorger les animaux. Il disait : « Allah a créé le mouton, il a fait descendre l'eau du ciel pour lui, il a fait pousser l'herbe pour lui, et vous l'égorgez au nom d'autres que Allah. »",
+  "explication": [
+   "Zayd fait partie des « hanifs », les hommes de La Mecque qui refusaient les idoles avant l'islam.",
+   "Le récit montre qu'on connaissait déjà le nom d'Allah avant Mahomet.",
+   "Zayd cherchait la religion d'Abraham.",
+   "Les hadiths 3827 et 3828 de Bukhari complètent son histoire."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3827",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3827,
+  "theme": "Zayd ibn Amr cherche la vraie religion",
+  "texte": "Ibn Omar raconte que Zayd ibn Amr est allé en Syrie pour chercher une religion à suivre. Il a rencontré un savant juif, qui lui a dit qu'il devrait d'abord subir la colère d'Allah. Il a rencontré ensuite un savant chrétien, qui lui a dit qu'il devrait subir la malédiction d'Allah. Zayd a répondu qu'il refusait ces deux choses. Les deux savants lui ont parlé de la religion d'Abraham, qui n'était ni juive ni chrétienne et adorait Allah seul. Zayd a levé les mains et a dit : « Ô Allah, je te prends à témoin : je suis sur la religion d'Abraham. »",
+  "explication": [
+   "Le récit montre un homme qui cherche la vérité chez les juifs et chez les chrétiens.",
+   "Ni l'un ni l'autre ne lui donne sa religion. Ils lui parlent d'Abraham.",
+   "Il illustre l'idée musulmane que la vraie religion est celle d'Abraham, avant le judaïsme et le christianisme.",
+   "Pour un chrétien, il pose une question : que disaient ces savants chrétiens de Jésus ?"
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "tirmidhi-3620",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 3620,
+  "theme": "Le moine Bahira",
+  "texte": "Abu Musa al-Ash'ari raconte qu'Abu Talib est parti en Syrie avec le Prophète et des anciens de Quraych. Un moine chrétien est sorti vers eux. Il a pris la main du Prophète et a dit : « Celui-ci est le maître des hommes et des djinns, c'est le Messager du Seigneur des mondes. » Il a expliqué que les arbres et les pierres s'étaient inclinés devant lui. Il a conseillé à Abu Talib de le ramener à La Mecque, et Abu Talib l'a ramené en envoyant avec lui Abu Bakr et Bilal.",
+  "explication": [
+   "Tirmidhi dit lui-même que ce hadith est « bon mais rare » (hasan gharib).",
+   "D'autres savants sont plus sévères : al-Albani et Ahmad Shakir le disent « rejeté », Zubair Ali Zai le dit « faible ».",
+   "Un détail pose problème : le récit dit qu'Abu Talib envoie Abu Bakr et Bilal avec le garçon, alors que, selon les dates de la tradition, ces deux hommes étaient alors de petits enfants.",
+   "Le moine est nommé Bahira dans la biographie d'Ibn Ishaq. Il n'est pas nommé dans ce hadith.",
+   "Rien ne dit que ce moine ait enseigné quoi que ce soit à Mahomet."
+  ],
+  "authenticite": "Tirmidhi : bon mais rare (hasan gharib). Al-Albani : rejeté (munkar). Ahmad Shakir : rejeté (munkar). Zubair Ali Zai : faible (daif)."
+ },
+ {
+  "id": "bukhari-2262",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2262,
+  "theme": "Mahomet berger",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Allah n'a envoyé aucun prophète qui n'ait gardé des moutons. » Ses compagnons demandèrent : « Et toi ? » Il répondit : « Oui. J'ai gardé les moutons des gens de La Mecque pour quelques qirats. »",
+  "explication": [
+   "Le Prophète dit que tous les prophètes ont été bergers.",
+   "Il dit avoir gardé les moutons des gens de La Mecque contre un petit salaire.",
+   "Un qirat est une petite somme d'argent.",
+   "Ce récit rejoint la Bible : Moïse et David ont aussi gardé des troupeaux."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3818",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3818,
+  "theme": "Aïcha et la jalousie envers Khadija",
+  "texte": "Aïcha raconte : « Je n'ai été jalouse d'aucune des femmes du Prophète autant que de Khadija, bien que je ne l'aie pas vue. Le Prophète parlait très souvent d'elle. Quand il égorgeait un mouton, il en coupait des morceaux et les envoyait aux amies de Khadija. Quand je lui disais : « On dirait qu'il n'y a aucune autre femme au monde que Khadija », il répondait : « Khadija était telle et telle, et j'ai eu des enfants d'elle. »",
+  "explication": [
+   "Aïcha dit sa jalousie sans cacher quoi que ce soit.",
+   "Le Prophète gardait un grand souvenir de Khadija après sa mort.",
+   "Il envoyait de la viande aux amies de Khadija.",
+   "Le récit rappelle que Khadija était la mère de ses enfants."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3392",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3392,
+  "theme": "La première révélation, autre version",
+  "texte": "Aïcha raconte que le Prophète est revenu chez Khadija avec le cœur qui battait très fort. Elle l'a emmené chez Waraqa ibn Nawfal, un homme devenu chrétien qui lisait les Évangiles en arabe. Waraqa a demandé ce qu'il voyait. Quand le Prophète le lui a dit, Waraqa a répondu : « C'est le même ange qu'Allah a envoyé à Moïse. Si je vis jusqu'à ce que tu reçoives le message, je te soutiendrai de toutes mes forces. »",
+  "explication": [
+   "Ce récit est une autre version du récit de Bukhari 3.",
+   "Ici, Waraqa lit l'Évangile « en arabe ». Dans Bukhari 3, il le copie « en hébreu ».",
+   "Dans les deux versions, Waraqa parle de Moïse, et non de Jésus.",
+   "Les versions diffèrent un peu dans les mots, ce qui est fréquent dans les hadiths."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-6982",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6982,
+  "theme": "La première révélation, version longue",
+  "texte": "Aïcha raconte le début de la révélation : les rêves, la grotte de Hira, l'ange qui dit « Lis ! », la peur du Prophète, Khadija qui le rassure, puis la visite chez Waraqa. Le récit ajoute que Waraqa est mort peu après et que la révélation s'est interrompue. Il ajoute enfin, d'après le transmetteur : « comme nous l'avons appris », que le Prophète fut si triste qu'il voulut plusieurs fois se jeter du haut des montagnes, et que Gabriel lui apparaissait pour le rassurer.",
+  "explication": [
+   "C'est la version la plus longue du récit de la première révélation.",
+   "La fin, sur la tristesse et les montagnes, est introduite par « comme nous l'avons appris ». Elle ne vient pas d'Aïcha mais du transmetteur.",
+   "Les savants du hadith la jugent donc discutée.",
+   "Ici Waraqa écrit « l'écriture arabe », alors que dans Bukhari 3 il écrit en hébreu."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4,
+  "theme": "La reprise de la révélation",
+  "texte": "Jabir ibn Abdallah rapporte les paroles du Prophète à propos de la pause dans la révélation : « Pendant que je marchais, j'ai entendu une voix venant du ciel. J'ai levé la tête et j'ai vu l'ange qui était venu à moi à Hira, assis sur un siège entre le ciel et la terre. J'ai eu peur de lui, je suis rentré et j'ai dit : Enveloppez-moi ! » Alors Allah a fait descendre : « Ô toi, le revêtu d'un manteau ! Lève-toi et avertis ! » jusqu'à « fuis les idoles ». Après cela, la révélation est venue fort, souvent et régulièrement.",
+  "explication": [
+   "Le récit décrit la reprise de la révélation après la pause.",
+   "Le Prophète a de nouveau peur et se fait couvrir.",
+   "Les premiers versets de la sourate 74 sont descendus à ce moment.",
+   "Ce récit montre qu'après la pause, la révélation devient régulière."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4950",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4950,
+  "theme": "La pause de la révélation, autre explication",
+  "texte": "Jundub ibn Sufyan raconte que le Prophète est tombé malade et n'a pas prié la nuit pendant deux ou trois nuits. Une femme, l'épouse d'Abu Lahab, lui a dit : « Ô Muhammad ! Je crois que ton diable t'a abandonné, car je ne l'ai pas vu avec toi depuis deux ou trois nuits. » Alors Allah a fait descendre : « Par le jour montant, et par la nuit quand elle s'étend : ton Seigneur ne t'a ni abandonné, ni détesté. »",
+  "explication": [
+   "Ce hadith explique la sourate 93 par une scène précise.",
+   "La femme qui parle est l'épouse d'Abu Lahab, un ennemi de Mahomet.",
+   "Elle dit « ton diable » : les ennemis pensaient que Mahomet était inspiré par un esprit mauvais.",
+   "Ici, la pause n'a pas de lien avec la mort de Waraqa. Les récits sur la pause ne sont pas faciles à accorder."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2,
+  "theme": "Comment venait la révélation",
+  "texte": "Aïcha raconte qu'Al-Harith ibn Hicham a demandé au Messager d'Allah comment la révélation lui venait. Il a répondu : « Parfois elle vient comme le tintement d'une cloche. C'est la forme la plus dure pour moi. Puis cela me quitte, et j'ai retenu ce qui a été dit. Parfois l'ange prend pour moi la forme d'un homme, il me parle, et je retiens ce qu'il dit. » Aïcha ajoute qu'elle l'a vu recevoir la révélation un jour très froid, et que son front ruisselait de sueur quand cela le quittait.",
+  "explication": [
+   "Le Prophète décrit deux façons de recevoir la révélation.",
+   "La première, comme une cloche, est la plus pénible.",
+   "La seconde, l'ange sous forme d'homme, est plus douce.",
+   "Aïcha parle d'un fait qu'elle a vu : la sueur sur son front par un jour froid."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
  }
 ]
