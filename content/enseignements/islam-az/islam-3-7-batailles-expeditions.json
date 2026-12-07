@@ -18,7 +18,7 @@
  "sections": [
   {
    "numero": "1",
-   "titre": "Comment la guerre a-t-elle commencé ?",
+   "titre": "Médine, la première guerre, et Badr.",
    "references": [
     "Matthieu 26:52"
    ],
@@ -48,18 +48,8 @@
      "sous_titre": "Combien d'expéditions y a-t-il eu ?"
     },
     {
-     "texte": "Les chiffres varient. Un compagnon, Zayd ibn Arqam, répond à cette question : le Prophète a fait dix-neuf expéditions, dont lui-même a connu dix-sept (Bukhari, numéro 3949). La biographie plus tardive d'Ibn Ishaq et d'Ibn Hicham en compte vingt-sept. Celles que dirige le Prophète s'appellent des « ghazwa ». Celles qu'il confie à un autre s'appellent des « sariyya ». Toutes n'ont pas donné lieu à un combat."
-    }
-   ],
-   "image": "/assets/islam/mahomet-bataille.webp"
-  },
-  {
-   "numero": "2",
-   "titre": "Badr, la victoire qui change tout.",
-   "references": [
-    "Matthieu 26:52"
-   ],
-   "blocs": [
+     "texte": "Les chiffres varient. Un compagnon, Zayd ibn Arqam, répond à cette question : le Prophète a fait dix-neuf expéditions, dont lui-même a connu dix-sept (Bukhari, numéro 3949). La biographie plus tardive d'Ibn Ishaq et d'Ibn Hicham en compte vingt-sept. Celles qu'il dirige s'appellent « ghazwa », celles qu'il confie à un autre « sariyya ». Toutes n'ont pas donné lieu à un combat."
+    },
     {
      "sous_titre": "Pourquoi Badr est-il si important ?"
     },
@@ -91,10 +81,10 @@
      "texte": "Le troisième jour, il va vers les puits où l'on a jeté les corps de vingt-quatre chefs de Quraysh. Abu Talha raconte que le Prophète se tient au bord et appelle les morts par leur nom : « Ô un tel, fils d'un tel ! Auriez-vous aimé avoir obéi à Allah et à son Messager ? Nous avons trouvé vrai ce que notre Seigneur nous avait promis. Avez-vous trouvé vrai ce que votre Seigneur vous avait promis ? » Omar s'étonne : « Tu parles à des corps sans âme ! » Le Prophète répond : « Vous n'entendez pas mieux que ce qu'ils entendent » (Bukhari, numéro 3976)."
     }
    ],
-   "image": "/assets/islam/mahomet-ange-grotte.webp"
+   "image": "/assets/islam/mahomet-bataille.webp"
   },
   {
-   "numero": "3",
+   "numero": "2",
    "titre": "Les voix qu'on fait taire.",
    "references": [
     "Matthieu 5:44"
@@ -137,10 +127,11 @@
    "image": "/assets/islam/mahomet-discours-foule.webp"
   },
   {
-   "numero": "4",
-   "titre": "Ouhoud, la défaite, et l'exil d'une tribu.",
+   "numero": "3",
+   "titre": "Ouhoud, l'exil, et la Tranchée.",
    "references": [
-    "Matthieu 16:26"
+    "Matthieu 16:26",
+    "Matthieu 7:12"
    ],
    "blocs": [
     {
@@ -166,17 +157,7 @@
     },
     {
      "texte": "Peu après, les Banou Nadir, une autre tribu juive de Médine, sont accusés d'avoir voulu tuer le Prophète. Selon la sira, ils auraient voulu lui jeter une pierre du toit. Mahomet les assiège. Ils partent pour Khaybar, au nord. Le Coran mentionne cet exil : « C'est Lui qui a expulsé de leurs maisons, parmi les gens du Livre, ceux qui ne croyaient pas » (Coran, sourate 59, verset 2). Bukhari le rappelle aussi (Bukhari, numéro 4028)."
-    }
-   ],
-   "image": "/assets/islam/mahomet-predication-montagne.webp"
-  },
-  {
-   "numero": "5",
-   "titre": "La Tranchée et le sort des Banou Qourayza.",
-   "references": [
-    "Matthieu 7:12"
-   ],
-   "blocs": [
+    },
     {
      "sous_titre": "Pourquoi creuse-t-on une tranchée ?"
     },
@@ -193,7 +174,7 @@
      "sous_titre": "Qui juge les Banou Qourayza ?"
     },
     {
-     "texte": "Ils demandent un arbitre : Sa'd ibn Mou'adh, chef de la tribu des Aws, qui était leur allié avant l'arrivée de Mahomet. Abu Sa'id al-Khudri raconte la suite. Sa'd arrive monté sur un âne. Le Prophète lui dit : « Ces gens acceptent ton jugement. » Sa'd répond : « Je juge que leurs combattants soient tués, et que leurs enfants et leurs femmes soient pris. » Le Prophète lui dit : « Tu as jugé selon le jugement d'Allah » (Bukhari, numéro 3043)."
+     "texte": "Ils demandent un arbitre : Sa'd ibn Mou'adh, chef de la tribu des Aws, qui était leur allié avant l'arrivée de Mahomet. Abu Sa'id al-Khudri raconte la suite. Sa'd arrive monté sur un âne. Le Prophète lui dit : « Ces gens acceptent ton jugement. » Sa'd répond : « Je juge que leurs combattants soient tués, et que leurs enfants et leurs femmes soient pris. » Le Prophète lui dit : « Tu as jugé selon le jugement du Roi » (Bukhari, numéro 3043). Le Roi, ici, c'est Allah."
     },
     {
      "sous_titre": "Que dit le Coran de cet événement ?"
@@ -211,13 +192,13 @@
      "sous_titre": "Comment juger tout cela ?"
     },
     {
-     "texte": "Les musulmans répondent que les Banou Qourayza avaient trahi en pleine guerre, et que le jugement vient d'un ancien allié, pas de Mahomet. Ceux qui critiquent ce récit répondent que le résultat est une exécution de masse, et que le Prophète l'a approuvée. Les deux lectures existent. Dans la même période, un autre hadith de Bukhari décrit la mort d'Abou Râfi', un Juif accusé d'aider les ennemis du Prophète. Le Prophète envoie des hommes des Ansar. Ils entrent de nuit dans son château, le trouvent dans sa chambre et le tuent. Puis ils reviennent raconter l'histoire au Prophète (Bukhari, numéro 4039). La sira place ce château à Khaybar."
+     "texte": "Les musulmans répondent que les Banou Qourayza avaient trahi en pleine guerre, et que le jugement vient d'un ancien allié, pas de Mahomet. Ceux qui critiquent ce récit répondent que le résultat est une exécution de masse, et que le Prophète l'a approuvée.  Dans la même période, un autre hadith de Bukhari décrit la mort d'Abou Râfi', un Juif accusé d'aider les ennemis du Prophète. Le Prophète envoie des hommes des Ansar. Ils entrent de nuit dans son château, le trouvent dans sa chambre et le tuent. Puis ils reviennent raconter l'histoire au Prophète (Bukhari, numéro 4039). La sira place ce château à Khaybar."
     }
    ],
-   "image": "/assets/islam/mahomet-predication-ville.webp"
+   "image": "/assets/islam/mahomet-predication-montagne.webp"
   },
   {
-   "numero": "6",
+   "numero": "4",
    "titre": "Une trêve, une oasis, une frontière.",
    "references": [
     "Jean 18:36"
@@ -251,7 +232,7 @@
    "image": "/assets/islam/mahomet-predication-foule.webp"
   },
   {
-   "numero": "7",
+   "numero": "5",
    "titre": "La prise de La Mecque, et les derniers versets de guerre.",
    "references": [
     "Matthieu 5:44"
@@ -279,7 +260,7 @@
      "sous_titre": "Que se passe-t-il à Hounayn et à Tabouk ?"
     },
     {
-     "texte": "Quelques semaines plus tard, une tribu voisine attaque à Hounayn. Les musulmans, fiers de leur nombre, reculent d'abord. Le Coran le leur reproche (Coran, sourate 9, verset 25). Puis ils gagnent. À l'automne 630, Mahomet marche vers les Byzantins, à Tabouk. Il n'y a pas de combat. Mais le Coran gronde ceux qui n'ont pas voulu le suivre (Coran, sourate 9, verset 38)."
+     "texte": "Quelques semaines plus tard, une tribu voisine attaque à Hounayn. Les musulmans, fiers de leur nombre, reculent d'abord (Coran, sourate 9, verset 25), puis ils gagnent. À l'automne 630, Mahomet marche vers les Byzantins, à Tabouk. Il n'y a pas de combat. Mais le Coran gronde ceux qui n'ont pas voulu le suivre (Coran, sourate 9, verset 38)."
     },
     {
      "sous_titre": "Quels sont les derniers versets de guerre ?"
@@ -294,10 +275,10 @@
      "texte": "Il faut dire aussi ce qui l'honore. Un hadith dit que, lors d'une expédition, on trouva une femme tuée. Le Prophète défendit alors de tuer les femmes et les enfants (Bukhari, numéro 3015). Mais un autre hadith rapporte qu'on lui demanda s'il était permis de frapper de nuit des ennemis, au risque de toucher leurs femmes et leurs enfants. Il répondit : « Ils sont d'entre eux » (Bukhari, numéro 3012). Les savants musulmans expliquent que la première parole est la règle. La seconde concerne les cas où l'on ne peut pas distinguer. Le chrétien doit citer les deux."
     }
    ],
-   "image": "/assets/islam/mahomet-regard-soleil.webp"
+   "image": "/assets/islam/mahomet-predication-ville.webp"
   },
   {
-   "numero": "8",
+   "numero": "6",
    "titre": "Pour le chrétien.",
    "references": [
     "Jean 18:36",
@@ -336,7 +317,7 @@
      "texte": "La plus grande réponse à la violence n'est pas un argument. C'est la vie de Jésus. Ton voisin musulman est né dans une religion qu'il n'a pas choisie. Il a besoin de compassion, pas de moquerie. Notre mission n'est pas de faire connaître « Dieu », puisque tout le monde pense déjà le connaître. Elle est de faire connaître Jésus, afin qu'il le reçoive dans sa vie. Prie pour lui. Aime-le. Et quand il te demandera pourquoi tu n'as pas peur, parle-lui de celui qui a pardonné à ses bourreaux."
     }
    ],
-   "image": "/assets/islam/mahomet-ange-livre.webp"
+   "image": "/assets/islam/mahomet-ange-grotte.webp"
   }
  ],
  "sujets": [
@@ -374,7 +355,7 @@
    ],
    "reponse": 2,
    "explication": "Il s'est tenu au bord du puits et leur a parlé. Omar s'est étonné de le voir parler à des corps sans âme.",
-   "section": "2"
+   "section": "1"
   },
   {
    "question": "Pourquoi la sourate 8 reproche-t-elle quelque chose au Prophète, après Badr ?",
@@ -385,7 +366,7 @@
    ],
    "reponse": 0,
    "explication": "Le verset dit qu'un prophète ne devrait pas faire de prisonniers avant d'avoir prévalu sur la Terre (Coran, sourate 8, verset 67).",
-   "section": "2"
+   "section": "1"
   },
   {
    "question": "Que dit Bukhari, numéro 4037, au sujet de Ka'b ibn al-Achraf ?",
@@ -396,7 +377,7 @@
    ],
    "reponse": 0,
    "explication": "Un compagnon s'est proposé, a obtenu la permission de dire des choses fausses, puis l'a tué de nuit.",
-   "section": "3"
+   "section": "2"
   },
   {
    "question": "Que faut-il dire des récits sur Asma bint Marwan et Abu Afak ?",
@@ -407,7 +388,7 @@
    ],
    "reponse": 1,
    "explication": "Ces récits viennent d'auteurs tardifs. Le chrétien ne doit pas les citer comme des faits établis.",
-   "section": "3"
+   "section": "2"
   },
   {
    "question": "Pourquoi Ouhoud a-t-il été une défaite pour les musulmans, selon Bukhari, numéro 3039 ?",
@@ -418,7 +399,7 @@
    ],
    "reponse": 1,
    "explication": "Les archers ont désobéi à l'ordre du Prophète. La cavalerie ennemie a frappé par derrière.",
-   "section": "4"
+   "section": "3"
   },
   {
    "question": "Quel jugement Sa'd ibn Mou'adh a-t-il rendu sur les Banou Qourayza (Bukhari, numéro 3043) ?",
@@ -429,7 +410,7 @@
    ],
    "reponse": 2,
    "explication": "Le Prophète a dit : « Tu as jugé selon le jugement d'Allah ».",
-   "section": "5"
+   "section": "3"
   },
   {
    "question": "Que dit Muslim, numéro 1780, à propos de la prise de La Mecque ?",
@@ -440,7 +421,7 @@
    ],
    "reponse": 0,
    "explication": "Le récit parle aussi de gens tués ce jour-là. Le tableau est mélangé.",
-   "section": "7"
+   "section": "5"
   },
   {
    "question": "Quel est le modèle du chrétien devant la violence ?",
@@ -451,7 +432,7 @@
    ],
    "reponse": 2,
    "explication": "Jésus n'a jamais pris les armes. Sur la croix, il a prié pour ceux qui le tuaient (Luc 23:34).",
-   "section": "8"
+   "section": "6"
   }
  ],
  "devoir": [

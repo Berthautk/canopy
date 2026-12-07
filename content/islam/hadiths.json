@@ -3069,170 +3069,255 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3949,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le nombre des expéditions de Mahomet",
+  "texte": "On demande à Zayd ibn Arqam combien d'expéditions le Prophète a faites. Il répond : « Dix-neuf. » On lui demande à combien il a lui-même pris part. Il répond : « Dix-sept. » On lui demande quelle fut la première. Il répond : « Al-Ousheyra ».",
+  "explication": [
+   "Les expéditions que dirige le Prophète en personne s'appellent « ghazwa ».",
+   "Zayd en compte dix-neuf. La biographie plus tardive d'Ibn Ishaq et d'Ibn Hicham en compte vingt-sept.",
+   "Ce n'est pas une contradiction cachée : les auteurs ne comptent pas de la même manière.",
+   "Toutes ces expéditions n'ont pas donné lieu à un combat."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3959",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3959,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les compagnons de Badr",
+  "texte": "Al-Bara raconte que les combattants de Badr étaient un peu plus de trois cent dix. Il dit qu'ils étaient aussi nombreux que les compagnons de Saül qui ont traversé le fleuve avec lui, et que seuls des croyants l'ont traversé avec lui.",
+  "explication": [
+   "Badr est la première grande bataille de Mahomet, en 624.",
+   "Ce hadith donne un chiffre un peu plus bas que le chiffre de la tradition, trois cent treize.",
+   "Al-Bara compare avec les compagnons de Saül, c'est-à-dire du roi Saül de la Bible.",
+   "Le texte montre que les musulmans étaient bien moins nombreux que les Mecquois."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3039",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3039,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ouhoud : les archers qui quittent leur poste",
+  "texte": "Al-Bara raconte qu'à Ouhoud, le Prophète place cinquante archers sous la conduite d'Abdallah ibn Joubayr. Il leur ordonne de rester à leur place, même s'ils voient les oiseaux emporter les musulmans, jusqu'à ce qu'il les fasse appeler. Les ennemis sont d'abord battus. Alors les archers disent : « Le butin ! » Leur chef leur rappelle l'ordre du Prophète. Ils descendent quand même, et les musulmans sont repoussés. Soixante-dix hommes sont tués. À Badr, le Prophète et ses compagnons avaient fait perdre cent quarante hommes aux ennemis, soixante-dix tués et soixante-dix prisonniers.",
+  "explication": [
+   "Ce récit explique la défaite d'Ouhoud par la désobéissance des archers.",
+   "Il rejoint le Coran, sourate 3, verset 152.",
+   "Le texte donne aussi un chiffre pour Badr : soixante-dix tués et soixante-dix prisonniers chez les Mecquois.",
+   "Il montre que le butin pouvait faire désobéir à un ordre du Prophète."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3976",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3976,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mahomet parle aux morts de Badr",
+  "texte": "Abu Talha raconte qu'à Badr, le Prophète ordonne de jeter les corps de vingt-quatre chefs de Quraysh dans un puits. Le troisième jour, il se rend au bord du puits. Il appelle les morts par leur nom et par le nom de leur père : « Auriez-vous aimé avoir obéi à Allah et à son Messager ? Nous avons trouvé vrai ce que notre Seigneur nous avait promis. Avez-vous trouvé vrai ce que votre Seigneur vous avait promis ? » Omar dit : « Tu parles à des corps sans âme ! » Le Prophète répond : « Vous n'entendez pas mieux que ce qu'ils entendent. »",
+  "explication": [
+   "Le récit se passe après la victoire de Badr, en 624.",
+   "Les morts sont des chefs mecquois, jetés dans un puits.",
+   "Le Prophète leur parle comme à des gens qui entendent. Omar s'en étonne.",
+   "Qatada, un savant ancien, explique que Dieu les a fait vivre un instant pour qu'ils entendent. Ce commentaire n'est pas du Prophète."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4037",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4037,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La mort de Ka'b ibn al-Achraf",
+  "texte": "Jabir raconte que le Prophète dit : « Qui se charge de Ka'b ibn al-Achraf ? Car il a fait du mal à Allah et à son Messager. » Muhammad ibn Maslama se lève et propose de le faire. Il demande la permission de dire une chose fausse pour tromper Ka'b. Le Prophète répond : « Dis-la. » Il se rend chez Ka'b de nuit avec deux hommes, lui parle d'un emprunt, puis le fait sortir de sa forteresse. Ils le tuent, puis ils vont informer le Prophète.",
+  "explication": [
+   "Ka'b est un poète de Médine, hostile au Prophète selon la sira.",
+   "Le hadith montre un homme tué de nuit, par ruse, à la demande du Prophète.",
+   "La permission de tromper est donnée par le Prophète lui-même.",
+   "Les musulmans expliquent que Ka'b avait rompu un traité et soutenu l'ennemi. Ceux qui critiquent ce récit disent qu'il n'y a eu ni procès ni accusation publique."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4028",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4028,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'exil des tribus juives de Médine",
+  "texte": "Ibn Omar raconte que les Banou Nadir et les Banou Qourayza ont combattu le Prophète en violant le traité. Le Prophète a exilé les Banou Nadir. Il a laissé les Banou Qourayza dans leurs maisons, jusqu'à ce qu'ils le combattent de nouveau. Alors il a tué leurs hommes et partagé leurs femmes, leurs enfants et leurs biens entre les musulmans. Il a ensuite exilé tous les Juifs de Médine, dont les Banou Qaynouqa.",
+  "explication": [
+   "Le récit résume le sort des trois tribus juives de Médine.",
+   "Il dit clairement que les hommes des Banou Qourayza ont été tués, et les femmes et les enfants partagés.",
+   "Il rejoint le Coran, sourate 33, verset 26.",
+   "Le mot « exilé » veut dire qu'ils ont été chassés de la ville."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4072",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4072,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La mort de Hamza à Ouhoud",
+  "texte": "Wahshi raconte à des visiteurs comment il a tué Hamza, l'oncle du Prophète. Son maître lui avait promis la liberté s'il le tuait. À Ouhoud, Hamza tue d'abord un adversaire en duel. Wahshi se cache derrière un rocher et lui lance sa lance. Hamza meurt. Wahshi retourne à La Mecque.",
+  "explication": [
+   "Hamza est l'oncle du Prophète et l'un de ses plus braves compagnons.",
+   "Il est tué à Ouhoud, en 625, par un esclave qui voulait sa liberté.",
+   "Wahshi raconte aussi plus loin comment il est allé ensuite vers le Prophète.",
+   "Le récit est dit par Wahshi lui-même, des années plus tard."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-4404",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4404,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'examen des captifs des Banou Qourayza",
+  "texte": "Atiyya al-Qurazi raconte : « J'étais parmi les captifs des Banou Qourayza. Les compagnons nous examinèrent. Ceux qui avaient des poils furent tués. Ceux qui n'en avaient pas ne furent pas tués. J'étais parmi ceux qui n'en avaient pas. »",
+  "explication": [
+   "Atiyya est un survivant, qui parle de lui-même.",
+   "Le critère est l'âge : ceux qui sont devenus adultes sont tués.",
+   "Le récit montre comment le jugement de Sa'd a été appliqué.",
+   "Il ne donne pas de nombre précis."
+  ],
+  "authenticite": "Les savants al-Albani et Shuaib al-Arnaut le jugent sahih (authentique)."
  },
  {
   "id": "bukhari-4039",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4039,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La mort d'Abou Râfi'",
+  "texte": "Al-Bara raconte que le Prophète envoie des hommes des Ansar tuer Abou Râfi', un Juif qui faisait du mal au Prophète et aidait ses ennemis. Abdallah ibn Atik les conduit. Il entre de nuit dans le château, trouve Abou Râfi' dans l'obscurité et le frappe avec son épée. Il se casse la jambe en sortant. Au matin, on annonce la mort d'Abou Râfi'. Il retourne vers le Prophète, qui lui frotte la jambe, et elle est guérie.",
+  "explication": [
+   "Abou Râfi' vit dans un château, au pays du Hedjaz. La sira le place à Khaybar.",
+   "Le Prophète envoie des hommes le tuer, de nuit, dans sa maison.",
+   "Comme pour Ka'b, le récit ne parle ni de procès ni de défi public.",
+   "Les musulmans expliquent qu'il aidait les ennemis dans la guerre."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2731",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2731,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le traité de Houdaybiya : la chamelle qui s'arrête",
+  "texte": "Al-Miswar et Marwan racontent que le Prophète part vers La Mecque lors de l'accord de Houdaybiya. Il évite la cavalerie de Quraysh, conduite par Khalid ibn al-Walid. Sa chamelle s'arrête et ne veut plus avancer. Les gens disent qu'elle est têtue. Il répond : « Elle n'est pas têtue. Elle a été arrêtée par Celui qui a arrêté l'éléphant. » Il dit aussi que si Quraysh lui demande une chose qui respecte les interdits d'Allah, il la leur accordera.",
+  "explication": [
+   "Houdaybiya est un lieu près de La Mecque, où le Prophète signe un traité en 628.",
+   "Il évite la guerre et accepte de négocier.",
+   "« Celui qui a arrêté l'éléphant » renvoie à une histoire que le Coran raconte, dans la sourate 105.",
+   "Le texte montre le Prophète prêt à faire des concessions pour obtenir la paix."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2711",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2711,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le traité de Houdaybiya : la clause sur les fugitifs",
+  "texte": "Al-Miswar et Marwan racontent que Souhayl ibn Amr a posé une condition au traité : le Prophète rendra aux Mecquois tout homme qui viendra à lui de leur côté, même musulman. Les musulmans n'aiment pas cette condition. Mais le Prophète l'accepte et rend Abu Jandal à son père Souhayl. Il rend ensuite tous ceux qui viennent, même musulmans.",
+  "explication": [
+   "Cette clause choque beaucoup de compagnons.",
+   "Le Prophète l'applique, même pour Abu Jandal, un musulman maltraité.",
+   "Pourtant, le traité apporte dix ans de trêve et ouvre la voie à la prise de La Mecque.",
+   "Le récit continue sur le cas des femmes qui émigrent, que le Coran traite séparément."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-371",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 371,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La prise de Khaybar et Safiyya",
+  "texte": "Anas raconte que le Prophète attaque Khaybar à l'aube. Il crie : « Allah est le plus grand ! Khaybar est ruinée. Quand nous arrivons dans la cour d'un peuple, le matin des avertis est mauvais. » Les musulmans gagnent. Dihya demande une captive et le Prophète lui dit d'en prendre une. Il prend Safiyya, fille de Houyayy. Un homme dit alors qu'elle est noble et ne convient qu'au Prophète. Le Prophète la reprend, lui rend sa liberté, puis l'épouse. Son mariage a pour dot sa liberté.",
+  "explication": [
+   "Safiyya est une femme juive de Khaybar, prise lors de la conquête.",
+   "Le hadith dit que sa liberté fut sa dot.",
+   "Selon la sira, son père et son mari avaient été tués.",
+   "Ce récit se trouve dans un chapitre sur la prière, parce qu'il parle du moment de la prière du matin."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-1780",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1780,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La prise de La Mecque",
+  "texte": "Abu Hurayra raconte la conquête de La Mecque. Le Prophète envoie ses troupes par plusieurs côtés. Abu Sufyan vient lui dire que Quraysh est perdue. Le Prophète répond : « Celui qui entre dans la maison d'Abu Sufyan est en sûreté. » Les gens ferment leurs portes. Il fait le tour de la Kaaba, puis il s'approche d'une idole. Le récit dit aussi que les Mecquois qui se montrèrent ce jour-là furent tués.",
+  "explication": [
+   "La prise de La Mecque a lieu en janvier 630.",
+   "Le texte montre à la fois un pardon et une violence : certains sont en sûreté, d'autres sont tués.",
+   "Les Ansar craignent que le Prophète reste à La Mecque. Il répond qu'il vivra et mourra avec eux.",
+   "Le récit est long. Cette page en donne l'essentiel."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4287",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4287,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les idoles de la Kaaba",
+  "texte": "Abdallah raconte que lorsque le Prophète entre à La Mecque, au jour de la conquête, il y avait trois cent soixante idoles autour de la Kaaba. Il les frappait avec un bâton qu'il tenait, en disant : « La Vérité est venue, et l'erreur ne commence ni ne revient. »",
+  "explication": [
+   "Les paroles du Prophète rappellent le Coran, sourate 17, verset 81.",
+   "Les idoles sont détruites. La Kaaba devient un lieu pour un seul Dieu.",
+   "Le hadith dit qu'il les frappait avec un bâton. Il ne dit pas qu'il les a toutes brisées lui-même.",
+   "Ce geste ferme l'ancienne religion de La Mecque."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1846",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1846,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ibn Khatal, accroché à la Kaaba",
+  "texte": "Anas raconte que le Prophète entre à La Mecque le jour de la conquête, portant un casque. Quand il l'enlève, un homme vient lui dire : « Ibn Khatal est accroché aux tentures de la Kaaba. » Le Prophète répond : « Tuez-le. »",
+  "explication": [
+   "Ibn Khatal est un homme qui avait quitté l'islam, selon la sira.",
+   "Il cherche refuge dans la Kaaba. Le Prophète ordonne de le tuer quand même.",
+   "Le récit est très court. Les détails viennent de la sira.",
+   "Il montre qu'il y a eu des exceptions au pardon général de La Mecque."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3015",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3015,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Interdit de tuer les femmes et les enfants",
+  "texte": "Ibn Omar raconte qu'au cours de l'une des expéditions du Prophète, on trouve une femme tuée. Le Prophète interdit alors de tuer les femmes et les enfants.",
+  "explication": [
+   "Ce hadith pose la règle : on ne tue pas les femmes et les enfants.",
+   "Les savants musulmans le citent comme règle de la guerre.",
+   "Un autre hadith, Bukhari 3012, semble dire le contraire pour les attaques de nuit.",
+   "Les deux textes sont authentiques."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3012",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3012,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les attaques de nuit et les familles",
+  "texte": "As-Sab ibn Jaththama raconte qu'on demande au Prophète s'il est permis d'attaquer de nuit les païens, au risque de toucher leurs femmes et leurs enfants. Il répond : « Ils sont d'entre eux. »",
+  "explication": [
+   "Le Prophète ne dit pas « tuez-les ». Il dit qu'ils font partie de la famille ennemie.",
+   "Les savants musulmans disent que ce hadith concerne les cas où l'on ne peut pas distinguer les combattants de la nuit.",
+   "Les critiques y voient une porte ouverte à ce que le premier hadith interdit.",
+   "Il faut citer ce hadith avec le hadith 3015."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-15",
@@ -3475,5 +3560,770 @@
    "Aïcha parle d'un fait qu'elle a vu : la sueur sur son front par un jour froid."
   ],
   "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3817",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3817,
+  "theme": "La jalousie d'Aïcha envers Khadija",
+  "texte": "Aïcha raconte : « Je n'ai été jalouse d'aucune femme autant que de Khadija, parce que le Messager d'Allah parlait souvent d'elle. Il m'a épousée trois ans après sa mort. » Son Seigneur, ou Gabriel, lui avait ordonné d'annoncer à Khadija un palais de roseau au paradis.",
+  "explication": [
+   "Khadija est morte vers 619. Aïcha a épousé le Prophète trois ans plus tard.",
+   "Aïcha n'a jamais connu Khadija, et pourtant elle en est jalouse.",
+   "Le Prophète parle souvent de sa première épouse. Il lui reste fidèle dans son cœur.",
+   "Le palais de roseau est une promesse faite à Khadija."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-5212",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5212,
+  "theme": "Sawda donne son tour à Aïcha",
+  "texte": "Aïcha raconte que Sawda bint Zam'a lui a donné son jour. Le Prophète donnait donc à Aïcha son propre jour et celui de Sawda.",
+  "explication": [
+   "Le Prophète partageait ses nuits entre ses épouses à tour de rôle.",
+   "Sawda, déjà âgée, a cédé son jour à Aïcha.",
+   "Selon la tradition, elle craignait d'être répudiée et a préféré rester dans la maison.",
+   "Le récit montre l'affection du Prophète pour Aïcha."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-5122",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5122,
+  "theme": "Hafsa, fille d'Omar, est proposée à plusieurs hommes",
+  "texte": "Omar raconte que sa fille Hafsa est devenue veuve quand son mari Khounays est mort à Médine. Il la propose à Uthman, qui dit qu'il va réfléchir, puis refuse. Il la propose à Abu Bakr, qui reste silencieux. Omar est vexé. Plus tard, le Prophète la demande en mariage. Abu Bakr explique qu'il se taisait parce qu'il savait que le Prophète avait parlé d'elle et qu'il ne voulait pas dévoiler son secret. Si le Prophète l'avait refusée, il l'aurait acceptée.",
+  "explication": [
+   "Hafsa est la fille d'Omar, le futur deuxième calife.",
+   "Elle est veuve quand le Prophète l'épouse.",
+   "Le récit montre qu'un père cherchait un mari pour sa fille veuve.",
+   "Il montre aussi les liens entre le Prophète, Abu Bakr et Omar."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-918",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 918,
+  "theme": "Umm Salama et la demande en mariage du Prophète",
+  "texte": "Umm Salama raconte qu'après la mort de son mari, Abu Salama, elle a dit la prière que le Prophète avait enseignée : « Nous appartenons à Allah, et c'est vers Lui que nous retournerons. Ô Allah, récompense-moi dans mon épreuve et donne-moi mieux en échange. » Allah lui a donné le Messager d'Allah. Le Prophète lui envoie Hatib ibn Abi Balta'a pour la demander en mariage. Elle répond qu'elle a une fille à charge et qu'elle est jalouse. Il répond qu'il demandera à Allah de libérer sa fille de cette charge et de faire disparaître sa jalousie.",
+  "explication": [
+   "Umm Salama est une veuve avec des enfants.",
+   "Le mariage la protège, elle et ses enfants.",
+   "Elle dit sa jalousie sans détour, et le Prophète répond avec douceur.",
+   "Ce hadith est très cité dans le deuil. Cette page n'en donne que le début."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-7420",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7420,
+  "theme": "Zaynab : « Allah m'a mariée d'au-dessus des sept cieux »",
+  "texte": "Anas raconte que Zayd ibn Haritha vient se plaindre de sa femme. Le Prophète lui dit : « Crains Allah et garde ta femme. » Aïcha dit : « Si le Messager d'Allah cachait quelque chose du Coran, il aurait caché ce verset. » Zaynab se vantait auprès des épouses du Prophète : « Vos familles vous ont mariées. Moi, c'est Allah qui m'a mariée, d'au-dessus des sept cieux. » Le verset 33:37 est descendu à ce sujet.",
+  "explication": [
+   "Zayd est le fils adoptif du Prophète. Zaynab est la cousine du Prophète.",
+   "Le verset du Coran dit que le Prophète cachait quelque chose, et que cela devait être révélé.",
+   "Aïcha dit que le Prophète n'a rien caché, puisque le verset est dans le Coran.",
+   "Zaynab voit dans ce mariage un ordre venu de Dieu lui-même."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4787",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4787,
+  "theme": "Le verset sur Zaynab et Zayd",
+  "texte": "Anas dit que le verset : « Tu cachais en ton âme ce qu'Allah allait rendre public » (Coran, sourate 33, verset 37) a été révélé au sujet de Zaynab bint Jahsh et de Zayd ibn Haritha.",
+  "explication": [
+   "C'est une explication très courte, donnée par Anas.",
+   "Elle relie le verset aux personnes concernées.",
+   "Les commentateurs discutent de ce que le Prophète cachait.",
+   "Pour les musulmans, c'est son futur mariage avec Zaynab."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4788",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4788,
+  "theme": "Aïcha : « Ton Seigneur se hâte de satisfaire tes désirs »",
+  "texte": "Aïcha raconte qu'elle méprisait les femmes qui se donnaient au Prophète. Elle disait : « Une femme peut-elle se donner ? » Quand Allah révèle : « Tu fais attendre qui tu veux d'entre elles, et tu héberges chez toi qui tu veux » (Coran, sourate 33, verset 51), elle dit au Prophète : « Je vois que ton Seigneur se hâte de satisfaire tes désirs. »",
+  "explication": [
+   "Aïcha a elle-même prononcé cette phrase.",
+   "Elle est dite après le verset qui laisse au Prophète la liberté de choisir entre ses épouses.",
+   "Les savants musulmans y voient une parole de jalousie affectueuse.",
+   "Les critiques y voient l'impression que beaucoup de gens ont."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4912",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4912,
+  "theme": "L'histoire du miel et le début de la sourate 66",
+  "texte": "Aïcha raconte que le Prophète buvait du miel chez Zaynab bint Jahsh et y restait longtemps. Aïcha et Hafsa se mettent d'accord pour lui dire qu'il sent le maghafir, une résine à mauvaise odeur. Il répond qu'il a bu du miel chez Zaynab, et jure de ne plus en boire. Il leur demande de ne le dire à personne. Le verset descend alors : « Pourquoi t'interdis-tu ce qu'Allah t'a rendu licite ? »",
+  "explication": [
+   "La sourate 66 commence par cet épisode.",
+   "Les épouses du Prophète jouent entre elles et le trompent un peu.",
+   "Le Coran reproche au Prophète de s'interdire une chose licite pour plaire à ses épouses.",
+   "D'autres récits, hors de Bukhari, parlent de Maria la Copte à la place du miel."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2661",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2661,
+  "theme": "L'épreuve d'Aïcha : la fausse accusation",
+  "texte": "Aïcha raconte qu'elle accompagnait le Prophète lors d'une expédition, tirée au sort parmi ses épouses. À la fin, elle perd son collier et reste en arrière pour le chercher. L'armée repart sans elle. Safwan ibn Mu'attal la trouve et la ramène sur son chameau. Des gens l'accusent à tort, avec Abdallah ibn Ubayy à leur tête. Elle tombe malade un mois. Le Coran révèle ensuite son innocence.",
+  "explication": [
+   "Le récit est très long. Cette page en donne le début.",
+   "Le Coran innocente Aïcha dans la sourate 24, versets 11 à 20.",
+   "Le tirage au sort entre épouses pour les voyages est une habitude du Prophète.",
+   "Cet épisode montre que la vie de la maison du Prophète est regardée par tout Médine."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2541",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2541,
+  "theme": "L'attaque contre les Banou Moustaliq",
+  "texte": "Ibn Awn écrit à Nafi, qui répond que le Prophète a attaqué par surprise les Banou Moustaliq, alors que leurs troupeaux buvaient aux sources. Leurs combattants ont été tués, et leurs femmes et leurs enfants pris. Ce jour-là, le Prophète a reçu Juwayriya. Nafi dit que cela lui a été rapporté par Ibn Omar, qui faisait partie de l'armée.",
+  "explication": [
+   "Cette expédition a lieu en 626 ou 627.",
+   "Juwayriya est la fille du chef de la tribu. Elle devient plus tard l'épouse du Prophète.",
+   "Ce hadith dit que l'attaque a eu lieu par surprise.",
+   "Les détails de la rencontre viennent surtout de la sira."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "abudawud-3931",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3931,
+  "theme": "Juwayriya rachète sa liberté et épouse le Prophète",
+  "texte": "Aïcha raconte que Juwayriya, fille d'al-Harith, est échue à Thabit ibn Qays. Elle fait un contrat pour racheter sa liberté. Elle était très belle. Elle vient demander l'aide du Prophète. Aïcha sent qu'il la regardera comme elle l'a regardée. Juwayriya explique son cas. Le Prophète dit : « Voudrais-tu mieux que cela ? Je paierai ta rançon et je t'épouserai. » Elle accepte. Les gens apprennent le mariage et libèrent leurs captifs, en disant qu'ils sont devenus les parents du Prophète par alliance. Cent familles des Banou Moustaliq sont ainsi libérées.",
+  "explication": [
+   "Juwayriya est la fille du chef des Banou Moustaliq.",
+   "Le mariage a des effets politiques : la tribu devient proche des musulmans.",
+   "Aïcha reconnaît que Juwayriya était belle, et qu'elle en a été gênée.",
+   "Abu Dawud conclut que ce récit montre qu'un chef musulman peut épouser une esclave."
+  ],
+  "authenticite": "Les savants al-Albani et Shuaib al-Arnaut le jugent hasan (bon)."
+ },
+ {
+  "id": "muslim-2501",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2501,
+  "theme": "Abu Sufyan demande trois choses au Prophète",
+  "texte": "Ibn Abbas raconte que les musulmans ne regardaient plus Abu Sufyan avec respect. Il dit au Prophète : « Accorde-moi trois choses. » Il demande d'abord de lui donner pour épouse sa fille Umm Habiba. Il demande ensuite que Mu'awiya soit son scribe. Il demande enfin d'être chef d'armée pour combattre les incroyants, comme il avait combattu les musulmans. Le Prophète répond oui à chaque fois.",
+  "explication": [
+   "Umm Habiba est la fille d'Abu Sufyan et l'épouse du Prophète.",
+   "Ce récit pose un problème : le mariage avait eu lieu avant que Abu Sufyan ne devienne musulman.",
+   "Des savants anciens ont jugé cette partie du récit discutée.",
+   "Le texte montre comment le Prophète a gagné à lui un ancien ennemi."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique, mais ce passage est discuté par certains savants."
+ },
+ {
+  "id": "bukhari-4258",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4258,
+  "theme": "Le mariage de Maymouna et l'état de pèlerin",
+  "texte": "Ibn Abbas raconte que le Prophète a épousé Maymouna alors qu'il était en état d'ihram, la tenue de pèlerin. Il a consommé le mariage après être sorti de cet état. Maymouna est morte à Sarif, près de La Mecque.",
+  "explication": [
+   "Selon un autre hadith (Muslim 1411), Maymouna elle-même dit qu'il l'a épousée hors de l'ihram.",
+   "Les savants discutent de ces deux récits.",
+   "Ibn Abbas est le neveu de Maymouna.",
+   "Le mariage a lieu lors du petit pèlerinage de 629."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-1411",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1411,
+  "theme": "Maymouna dit qu'il l'a épousée hors de l'ihram",
+  "texte": "Yazid ibn al-Asamm rapporte que Maymouna bint al-Harith, qui était la sœur de sa mère et de celle d'Ibn Abbas, lui a raconté que le Prophète l'avait épousée alors qu'il n'était pas en état d'ihram.",
+  "explication": [
+   "Maymouna est ici la narratrice de son propre mariage.",
+   "Ce récit contredit celui d'Ibn Abbas (Bukhari 4258).",
+   "Beaucoup de savants préfèrent le récit de Maymouna, car elle est la personne concernée.",
+   "Le désaccord montre que même les témoins ne s'accordent pas."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1043",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1043,
+  "theme": "L'éclipse le jour de la mort d'Ibrahim",
+  "texte": "Al-Mughira raconte que le soleil s'est éclipsé le jour où Ibrahim, le fils du Prophète, est mort. Les gens disent que l'éclipse est due à sa mort. Le Prophète répond : « Le soleil et la lune ne s'éclipsent pas pour la mort ou la naissance de quelqu'un. Quand vous voyez une éclipse, priez et invoquez Allah. »",
+  "explication": [
+   "Ibrahim est le fils de Mahomet et de Maria la Copte, mort tout petit.",
+   "Le Prophète refuse de laisser croire que le ciel pleure son fils.",
+   "Il rejette une superstition, même quand elle le touche.",
+   "Le récit est cité pour montrer que l'islam ne veut pas de signes inventés."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-5068",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5068,
+  "theme": "Neuf épouses",
+  "texte": "Anas raconte que le Prophète faisait le tour de toutes ses épouses en une nuit, et qu'il avait neuf épouses.",
+  "explication": [
+   "Ce hadith donne le nombre d'épouses du Prophète à la fin de sa vie : neuf.",
+   "D'autres récits parlent de onze épouses.",
+   "Les sources en comptent onze en tout, plus des concubines.",
+   "Le texte est très court et ne donne pas de détails."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "tirmidhi-1128",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 1128,
+  "theme": "Choisir quatre épouses",
+  "texte": "Ibn Omar raconte que Ghaylan ibn Salama, de Taïf, se fait musulman. Il avait dix épouses avant l'islam, qui se font musulmanes avec lui. Le Prophète lui ordonne d'en choisir quatre.",
+  "explication": [
+   "Le Coran limite à quatre le nombre d'épouses d'un croyant (sourate 4, verset 3).",
+   "Ce hadith montre comment la limite est appliquée à un homme qui en avait dix.",
+   "Il montre aussi que le Prophète est une exception (sourate 33, verset 50).",
+   "Le hadith est discuté par certains savants, mais jugé sahih par d'autres."
+  ],
+  "authenticite": "Les savants Shakir et al-Albani le jugent sahih (authentique) ; d'autres le discutent."
+ },
+ {
+  "id": "bukhari-4249",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4249,
+  "theme": "Le mouton empoisonné de Khaybar",
+  "texte": "Abu Hurayra raconte qu'après la conquête de Khaybar, on a offert au Prophète un mouton cuit contenant du poison.",
+  "explication": [
+   "C'est le récit le plus court du poison de Khaybar.",
+   "Il date de 628.",
+   "D'autres hadiths racontent la suite : ce que le Prophète a fait de la femme.",
+   "Le poison revient dans la dernière maladie (Bukhari 4428)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2617",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2617,
+  "theme": "Le mouton empoisonné : « Non »",
+  "texte": "Anas raconte qu'une femme juive a apporté au Prophète un mouton cuit et empoisonné. Il en a mangé. On l'a amenée devant lui et on a demandé : « Faut-il la tuer ? » Il a répondu : « Non. » Anas dit qu'il continuait à voir l'effet du poison au palais du Prophète.",
+  "explication": [
+   "Dans ce récit, la femme n'est pas punie.",
+   "Un autre hadith (Abu Dawud 4511) dit qu'elle a été tuée après la mort d'un compagnon, Bishr.",
+   "Certains savants harmonisent en disant : d'abord pardonnée, puis tuée après la mort de Bishr.",
+   "Le texte confirme que le poison a laissé des traces."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "abudawud-4510",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4510,
+  "theme": "Le mouton empoisonné : récit de Jabir",
+  "texte": "Jabir raconte qu'une femme juive de Khaybar a empoisonné un mouton rôti et l'a offert au Prophète. Il en prend l'épaule et en mange. Il dit à ses compagnons de retirer leurs mains. Il fait appeler la femme et lui demande si elle l'a empoisonné. Elle répond : « Qui t'a informé ? » Il dit : « Cette épaule que j'ai dans la main m'a informé. » Elle explique : « Si tu es prophète, cela ne te nuira pas. Sinon, nous serons débarrassés de toi. » Le Prophète lui pardonne. Certains compagnons meurent.",
+  "explication": [
+   "Dans ce récit, la femme est pardonnée.",
+   "Le Prophète sait que la viande est empoisonnée parce que l'épaule le lui dit.",
+   "Des savants jugent ce récit faible, parce que la chaîne est coupée.",
+   "Il faut le lire avec Abu Dawud 4511, qui dit autre chose."
+  ],
+  "authenticite": "Les savants al-Albani, Zubair Ali Zai et d'autres le jugent daif (faible)."
+ },
+ {
+  "id": "abudawud-4511",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4511,
+  "theme": "Le mouton empoisonné : la femme est tuée",
+  "texte": "Abu Salama raconte qu'une femme juive a offert au Prophète un mouton rôti à Khaybar. Bishr ibn al-Bara ibn Ma'rur meurt après en avoir mangé. Le Prophète fait appeler la femme et lui demande ce qui l'a poussée. Il ordonne alors à son sujet, et elle est tuée.",
+  "explication": [
+   "Ce récit dit que la femme est tuée, après la mort d'un compagnon.",
+   "Il contredit le récit de Bukhari 2617, où le Prophète dit « Non ».",
+   "Les savants disent que le Prophète lui a d'abord pardonné, puis l'a fait tuer quand Bishr est mort.",
+   "Le texte est jugé bon par plusieurs savants."
+  ],
+  "authenticite": "Les savants al-Albani, Muhyi al-Din Abdul Hamid et d'autres le jugent hasan sahih."
+ },
+ {
+  "id": "abudawud-4512",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4512,
+  "theme": "Le mouton empoisonné : « Si tu étais un roi »",
+  "texte": "Abu Hurayra raconte que le Prophète acceptait les cadeaux, mais pas l'aumône. Une femme juive de Khaybar lui offre un mouton rôti empoisonné. Le Prophète en mange, et ses gens aussi. Il dit : « Retirez vos mains, car il m'a informé qu'il est empoisonné. » Bishr ibn al-Bara meurt. Le Prophète fait appeler la femme et lui demande pourquoi. Elle répond : « Si tu étais un prophète, cela ne te nuirait pas. Mais si tu étais un roi, j'en débarrasserais les gens. »",
+  "explication": [
+   "Ce récit donne la raison de la femme : savoir si Mahomet était un prophète ou un roi.",
+   "Il est une des versions du même événement, avec 4510 et 4511.",
+   "Le Prophète ne mange pas par ignorance : il est averti.",
+   "Les savants le jugent bon."
+  ],
+  "authenticite": "Les savants al-Albani, Muhyi al-Din Abdul Hamid et d'autres le jugent hasan sahih."
+ },
+ {
+  "id": "bukhari-4428",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4428,
+  "theme": "La douleur de Khaybar dans la dernière maladie",
+  "texte": "Aïcha raconte que dans la maladie dont il est mort, le Prophète disait : « Ô Aïcha, je ressens encore la douleur de la nourriture que j'ai mangée à Khaybar. En ce moment, j'ai l'impression que mon aorte est coupée par ce poison. »",
+  "explication": [
+   "Le Prophète relie sa dernière maladie au poison de Khaybar, trois ans plus tôt.",
+   "Beaucoup de musulmans en concluent qu'il est mort en martyr.",
+   "Des critiques chrétiens rapprochent ce hadith du Coran, sourate 69, versets 44 à 46. Les musulmans répondent que ce rapprochement est injuste.",
+   "Le chrétien doit citer ce sujet avec grande prudence."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4442",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4442,
+  "theme": "Il demande à être soigné chez Aïcha",
+  "texte": "Aïcha raconte que quand la maladie du Prophète s'est aggravée, il a demandé à ses épouses la permission d'être soigné chez elle. Elles ont accepté. Il est sorti en marchant entre deux hommes, les pieds traînant par terre. L'un était Abbas, et l'autre, dit Ibn Abbas, était Ali. Il a dit : « Versez sur moi de l'eau de sept outres dont on n'a pas défait les liens, pour que je puisse parler aux gens. »",
+  "explication": [
+   "Ce récit place la mort du Prophète dans la maison d'Aïcha.",
+   "Ses épouses acceptent de lui céder leurs tours.",
+   "Ali est l'un des deux hommes qui le soutiennent.",
+   "Le texte continue avec un discours aux gens, qui n'est pas repris ici."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4469",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4469,
+  "theme": "Usama, chef d'armée",
+  "texte": "Abdallah ibn Omar raconte que le Prophète envoie des troupes et place Usama ibn Zayd à leur tête. Les gens critiquent son commandement. Le Prophète se lève et dit : « Si vous critiquez son commandement, vous aviez critiqué le commandement de son père avant lui. Par Allah, il le méritait. Il était l'une des personnes qui m'étaient les plus chères, et son fils est l'une des plus chères après lui. »",
+  "explication": [
+   "Usama est très jeune, et fils de Zayd, ancien esclave et fils adopté du Prophète.",
+   "Le Prophète le nomme malgré les critiques.",
+   "L'armée devait aller vers la Syrie. Selon la tradition, elle n'était pas encore partie à la mort du Prophète.",
+   "Le texte montre le Prophète défendre un jeune chef."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-114",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 114,
+  "theme": "« Apportez-moi de quoi écrire »",
+  "texte": "Ibn Abbas raconte que, quand la maladie du Prophète s'est aggravée, il a dit : « Apportez-moi du papier, je vous écrirai quelque chose après quoi vous ne vous égarerez pas. » Omar a dit : « Le Prophète est très malade. Nous avons le Livre d'Allah, il nous suffit. » Les compagnons se sont disputés. Le Prophète a dit : « Allez-vous-en. Il ne convient pas de se disputer devant moi. » Ibn Abbas est sorti en disant : « C'était un grand malheur qu'on l'ait empêché d'écrire cet écrit à cause de leur désaccord et de leur bruit. »",
+  "explication": [
+   "On est le jeudi avant sa mort.",
+   "Les chiites pensent qu'il voulait écrire qu'Ali serait son successeur.",
+   "Les sunnites disent que le Prophète n'a pas insisté, et qu'il a vécu encore quelques jours sans l'écrire.",
+   "Le hadith ne dit pas ce que le Prophète voulait écrire."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3053",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3053,
+  "theme": "Les trois dernières recommandations",
+  "texte": "Ibn Abbas pleure en parlant de ce jeudi. Il raconte que le Prophète a demandé de quoi écrire. Les gens se sont disputés. Le Prophète a dit : « Laissez-moi. L'état où je suis est meilleur que ce à quoi vous m'appelez. » Il a alors donné trois ordres : « Chassez les païens de la péninsule arabique. Respectez les délégations étrangères et offrez-leur des cadeaux comme vous m'avez vu faire. » Le narrateur dit qu'il a oublié le troisième.",
+  "explication": [
+   "Le troisième ordre est oublié, et on ne sait pas lequel c'était.",
+   "Beaucoup de gens pensent que c'est le sujet de la succession, mais ce n'est pas dit.",
+   "Les païens sont chassés d'Arabie, selon cet ordre.",
+   "Le texte place ces ordres dans les derniers jours du Prophète."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-435",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 435,
+  "theme": "« Qu'Allah maudisse les Juifs et les Chrétiens »",
+  "texte": "Aïcha et Ibn Abbas racontent qu'au moment où la mort s'approchait, le Prophète mettait son manteau sur son visage. Quand il étouffait, il l'enlevait. Il disait : « Qu'Allah maudisse les Juifs et les Chrétiens, parce qu'ils ont fait des tombes de leurs prophètes des lieux de prière. » Il mettait en garde contre ce qu'ils avaient fait.",
+  "explication": [
+   "Ces paroles sont dites dans les derniers jours du Prophète.",
+   "Les musulmans les expliquent comme un avertissement : ne pas prier sur les tombes, ne pas adorer sa propre tombe.",
+   "Pour un chrétien, ces paroles sont dures à lire. Il faut les dire sans colère.",
+   "Le hadith ne parle pas de tous les juifs ni de tous les chrétiens, mais de ceux qui ont agi ainsi."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-1767",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1767,
+  "theme": "Chasser les Juifs et les Chrétiens de la péninsule",
+  "texte": "Omar ibn al-Khattab rapporte qu'il a entendu le Messager d'Allah dire : « Je chasserai les Juifs et les Chrétiens de la péninsule arabique, et je n'y laisserai que des musulmans. »",
+  "explication": [
+   "Ce hadith est rapporté par Omar, qui sera le deuxième calife.",
+   "Selon la tradition, Omar a appliqué cette parole.",
+   "Aujourd'hui, la région de La Mecque et de Médine est interdite aux non-musulmans.",
+   "Ce texte compte beaucoup pour les chrétiens qui vivent dans cette région."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4463",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4463,
+  "theme": "Les derniers mots : « Le Compagnon le plus élevé »",
+  "texte": "Aïcha raconte que le Prophète disait en bonne santé : « Aucun prophète ne meurt avant qu'on lui montre sa place au paradis, puis qu'on lui laisse le choix. » Quand la mort vient, sa tête est sur la cuisse d'Aïcha. Il perd connaissance, puis revient à lui. Il regarde le plafond de la maison et dit : « Ô Allah, avec le Compagnon le plus élevé. » Aïcha comprend qu'il n'a pas choisi de rester avec eux. Ce sont ses derniers mots.",
+  "explication": [
+   "Le Prophète meurt dans la maison d'Aïcha, à Médine.",
+   "« Le Compagnon le plus élevé » désigne Allah, ou les prophètes du paradis, selon les savants.",
+   "Le Coran parle de ces compagnons : les prophètes, les véridiques, les martyrs, les justes (sourate 4, verset 69).",
+   "Il y a plusieurs récits de ses derniers mots. Celui-ci est le plus connu."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4446",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4446,
+  "theme": "Mort entre la poitrine et le menton d'Aïcha",
+  "texte": "Aïcha raconte que le Prophète est mort entre sa poitrine et son menton. Elle dit : « Je ne trouve plus pénible l'agonie de personne après le Prophète. »",
+  "explication": [
+   "Aïcha insiste sur la douceur de cette mort.",
+   "Elle dit qu'après avoir vu cette mort, les autres lui semblent faciles.",
+   "D'autres récits disent que la tête était sur sa cuisse ou contre sa poitrine.",
+   "Les récits varient sur la position, mais s'accordent sur le lieu : la maison d'Aïcha."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4451",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4451,
+  "theme": "Le bâton à mâcher",
+  "texte": "Aïcha raconte que le Prophète est mort dans sa maison, le jour de son tour, appuyé contre sa poitrine. Son frère Abderrahman passe avec une branche de palmier fraîche. Le Prophète la regarde. Aïcha la prend, la mâche pour l'adoucir et la lui donne. Il se nettoie les dents mieux qu'il ne l'avait jamais fait. Puis sa main tombe. Il regarde le ciel et dit : « Avec le Compagnon le plus élevé. »",
+  "explication": [
+   "Le bâton à mâcher sert à nettoyer les dents. Les musulmans l'appellent siwak.",
+   "Le récit montre un geste très simple, dans les derniers instants.",
+   "Aïcha explique ainsi pourquoi elle a pu lui donner le bâton.",
+   "Les récits de Bukhari 4449 et 3100 racontent la même scène avec des détails proches."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3536",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3536,
+  "theme": "L'âge de Mahomet à sa mort",
+  "texte": "Aïcha raconte que le Prophète est mort à l'âge de soixante-trois ans.",
+  "explication": [
+   "C'est l'âge le plus connu, avec 632 pour date de la mort.",
+   "D'autres récits parlent de soixante ou de soixante-cinq ans.",
+   "Les savants choisissent soixante-trois ans, car Aïcha l'a su de près.",
+   "Ce texte est court et ne donne pas d'autre détail."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1387",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1387,
+  "theme": "Le jour de la mort du Prophète : un lundi",
+  "texte": "Aïcha raconte qu'elle est allée voir Abu Bakr dans sa dernière maladie. Il lui demande dans combien de vêtements on a enveloppé le Prophète. Elle répond : dans trois pièces de coton blanc, sans chemise ni turban. Il demande : « Quel jour le Prophète est-il mort ? » Elle répond : « Un lundi. » Il dit qu'il espère mourir lui aussi entre le matin et la nuit.",
+  "explication": [
+   "Ce récit donne le jour de la mort du Prophète : le lundi.",
+   "Il décrit aussi son enterrement : un linceul de trois pièces.",
+   "Abu Bakr demande que ses propres vêtements soient lavés et complétés de deux autres.",
+   "Abu Bakr meurt environ deux ans plus tard, en 634."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3668",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3668,
+  "theme": "Omar, Abu Bakr et la mort du Prophète",
+  "texte": "Aïcha raconte que le Prophète meurt alors qu'Abu Bakr est dans un autre quartier. Omar se lève et dit : « Par Allah, le Messager d'Allah n'est pas mort ! » Abu Bakr arrive, découvre le visage du Prophète, l'embrasse et dit : « Allah ne te fera jamais goûter deux morts. » Puis il sort et dit : « Celui qui adorait Mahomet, Mahomet est mort. Celui qui adorait Allah, Allah est vivant et ne meurt pas. » Il récite deux versets du Coran. Plus loin, le récit raconte la réunion des Ansar, qui veulent un chef chez eux. Abu Bakr, Omar et Abu Ubayda s'y rendent. Omar donne son serment à Abu Bakr, et les autres suivent.",
+  "explication": [
+   "Le récit est long. Cette page en donne l'essentiel.",
+   "Abu Bakr cite le Coran, sourate 39, verset 30, et sourate 3, verset 144.",
+   "La réunion des Ansar est le point de départ de la division entre sunnites et chiites.",
+   "Ali n'est pas présent à cette réunion."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2916",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2916,
+  "theme": "L'armure en gage",
+  "texte": "Aïcha raconte que le Messager d'Allah est mort alors que son armure de fer était en gage chez un Juif, contre trente mesures d'orge.",
+  "explication": [
+   "Le Prophète est mort sans grande richesse personnelle.",
+   "Il avait emprunté de la nourriture et laissé son armure en garantie.",
+   "Le prêteur est un Juif de Médine, ce qui montre que les relations d'affaires continuaient.",
+   "Le texte est cité pour montrer la vie simple du Prophète."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3093",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3093,
+  "theme": "L'héritage du Prophète et la colère de Fatima",
+  "texte": "Aïcha raconte qu'après la mort du Prophète, sa fille Fatima demande à Abu Bakr sa part de ce que le Prophète a laissé. Abu Bakr répond que le Prophète a dit : « Nos biens ne sont pas hérités. Ce que nous laissons est une aumône. » Fatima se fâche et ne lui parle plus jusqu'à sa mort, six mois plus tard. Elle réclamait sa part des biens de Khaybar, de Fadak et de Médine.",
+  "explication": [
+   "Ce récit montre une tension entre la famille du Prophète et Abu Bakr.",
+   "Les chiites s'en servent pour critiquer Abu Bakr. Les sunnites défendent sa décision.",
+   "Le texte dit que Fatima n'a vécu que six mois après son père.",
+   "La phrase « Nos biens ne sont pas hérités » est très discutée."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-2901",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2901,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4282",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4282,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4284",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4284,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4285",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4285,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-7131",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7131,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3439",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3439,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2937",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2937,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-832",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 832,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-155",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 155,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2940",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2940,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-3617",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 3617,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1338",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1338,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4753",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4753,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-1071",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 1071,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1377",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1377,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-2639",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 2639,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2496",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2496,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-7439",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7439,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-183",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 183,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-44",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 44,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4712",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4712,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
  }
 ]
