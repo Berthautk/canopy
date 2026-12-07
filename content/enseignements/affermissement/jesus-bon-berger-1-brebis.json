@@ -1,333 +1,403 @@
 {
  "id": "jesus-bon-berger-1-brebis",
- "titre": "Le bon berger (1) : nous sommes ses brebis",
+ "titre": "Le bon berger (1) : qui est berger, et quel berger es-tu ?",
  "serie": "Qui est Jésus-Christ ?",
  "theme": "Découvrir Jésus",
  "auteur": "Yeshaya",
- "resume": "Pourquoi la Bible nous compare à des brebis, qui est vraiment un berger, et à quoi on reconnaît le bon berger, celui qui donne sa vie.",
+ "resume": "Qui est un berger ? Où en trouve-t-on : à la maison, au bureau, dans l'église, dans le pays ? Pourquoi Jésus dit « bon », et ce que Dieu attend de toi si des gens dépendent de toi.",
  "image": "/assets/jesus/jesus-main-tendue.webp",
  "verset_de_base": "Jean 10:11",
- "lecture_minutes": 13,
+ "lecture_minutes": 21,
  "objectifs": [
-  "Comprendre pourquoi la Bible nous compare à des brebis.",
-  "Découvrir que tout homme qui a des responsabilités est un berger.",
-  "Reconnaître la différence entre un bon et un mauvais berger.",
-  "Demander à Jésus un cœur de bon berger."
+  "Définir ce qu'est un berger et reconnaître les bergers autour de nous.",
+  "Reconnaître les mauvais bergers : au bureau, à la maison, dans l'église, dans le pays.",
+  "Comprendre ce que veut dire « bon » berger et pourquoi Jésus ne s'enfuit pas.",
+  "Savoir ce que Dieu attend de toi dans ta propre responsabilité."
  ],
- "introduction": "Regarde un mouton au bord de la route. Il n'a ni griffes, ni cornes, et sa voix est faible. S'il arrive un danger, il ne peut rien faire. Il a besoin de quelqu'un qui le garde. Jésus dit de lui-même : « Je suis le bon berger. » Pourquoi se compare-t-il à un berger ? Pourquoi dit-il « bon » ? Et que veut-il dire pour toi qui diriges peut-être toi-même quelqu'un ? Dans cet enseignement, tu vas le découvrir pas à pas.",
+ "introduction": "Le chef de bureau ferme sa porte le soir. Dans sa poche, il y a un stylo qui n'est pas à lui. Ce n'est qu'un stylo, pense-t-il. Ce même homme est peut-être chrétien. Il pense que Jésus est son berger. Mais est-il, lui, un bon berger pour ceux qui travaillent sous ses ordres ? Quand Jésus dit : « Je suis le bon berger », il ne se contente pas de nous consoler. Il nous pose une question. Si lui est le bon berger, c'est qu'il y en a de mauvais. Et si tu as des gens qui dépendent de toi, tu es toi-même un berger. Quel berger es-tu ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "Pourquoi Jésus se compare-t-il à un berger ?",
+   "titre": "Pourquoi Jésus a-t-il choisi l'image d'un berger ?",
    "references": [
     "Ésaïe 53:6",
     "Psaume 100:3"
    ],
    "blocs": [
     {
-     "sous_titre": "Une brebis ne sait pas se défendre."
+     "sous_titre": "Une brebis ne se défend pas."
     },
     {
-     "texte": "Regarde un mouton au bord de la route. Il n'a ni griffes, ni cornes pour se battre. Ses pattes ne le portent pas bien loin. Sa voix est faible. Si un chien sauvage arrive, il ne peut ni fuir, ni crier fort. Il est à la merci de celui qui l'attaque."
+     "texte": "Regarde un mouton au bord de la route. Il n'a ni cornes, ni griffes. Il ne court pas vite. Sa voix est faible. Quand le danger arrive, il ne peut ni se battre, ni fuir, ni appeler à l'aide. Tout son bonheur dépend d'un seul homme : celui qui le garde. C'est lui qui trouve l'herbe, qui trouve l'eau, qui ferme l'enclos le soir."
     },
     {
-     "texte": "Voilà pourquoi la Bible nous compare à des brebis. Ce n'est pas une insulte. C'est une vérité sur nous. Devant la maladie, devant la mort, devant les mauvais esprits, nous sommes faibles. Nous croyons parfois être forts. Nous ne le sommes pas."
+     "texte": "Voilà pourquoi la Bible nous compare à des brebis. Ce n'est pas pour nous humilier. C'est pour nous dire la vérité sur notre vie. Devant la maladie, la mort, la peur, la faim, les mauvais esprits, nous sommes faibles. Nous aimons croire le contraire. Mais la brebis le sait, elle : seule, elle ne tient pas."
     },
     {
      "verset": "Ésaïe 53:6"
     },
     {
-     "texte": "Ce verset dit deux choses. Nous nous sommes tous égarés. Et chacun a pris son propre chemin. Une brebis qui part seule ne revient pas toute seule. Elle a besoin que quelqu'un vienne la chercher."
+     "sous_titre": "L'homme ne vit pas seul."
     },
     {
-     "sous_titre": "Nous sommes faits pour vivre en groupe."
-    },
-    {
-     "texte": "Regarde aussi comment les hommes vivent. Personne ne vit tout seul. Il y a la famille, le quartier, le village, l'église. Et dans chaque groupe, il y a toujours quelqu'un qui conduit. Un père, un chef, un aîné. Nous avons besoin d'un berger, comme les brebis."
+     "texte": "Regarde aussi comment les hommes s'organisent. Personne ne vit vraiment seul. Il y a la famille, le quartier, le village, le bureau, l'église. Et dans chaque groupe, il y a quelqu'un qui conduit. Quand il n'y a personne pour conduire, les gens s'en choisissent un. Autrement dit, nous sommes faits pour être conduits. Un groupe sans chef tourne en rond. Et celui qui conduit a un pouvoir énorme sur la vie des autres : il peut les rendre heureux ou malheureux."
     },
     {
      "verset": "Psaume 100:3"
     },
     {
-     "texte": "Ce verset dit que nous sommes le peuple de Dieu et le troupeau de son pâturage. Nous n'avons pas décidé de naître. C'est lui qui nous a faits. Et il ne nous a pas faits pour que nous restions sans guide."
+     "sous_titre": "Pourquoi Dieu a-t-il pris ce nom ?"
     },
     {
-     "sous_titre": "Nous sommes son trésor."
-    },
-    {
-     "texte": "Autre chose compte beaucoup. Un berger ne garde pas des brebis qui ne valent rien. Ses brebis sont sa richesse. La Bible dit que Dieu a pris son peuple comme sa part, comme son héritage. Autrement dit, nous sommes précieux à ses yeux. Quand tu as un problème, il ne reste pas loin. Il s'y met avec toi. À chaque épreuve, il se fait connaître sous un nom qui répond à ton besoin. Quand tu as faim, il est le pain. Quand tu es perdu, il est le berger."
-    },
-    {
-     "texte": "Retiens bien ceci : tu es faible, mais tu es précieux. C'est pour cela que tu as besoin de lui, et c'est pour cela qu'il veille sur toi."
+     "texte": "Jésus aurait pu se présenter comme un roi, un juge ou un maître. Il a choisi le nom de berger. Pourquoi ? Parce que ce nom parle à tout le monde, et parce qu'il nous dit ce que nous sommes : des gens fragiles qui ont besoin d'être gardés. Remarque une chose. Quand nous avons un problème, il prend un nom qui répond à ce problème. Tu as faim : il est le pain. Tu es dans le noir : il est la lumière. Tu es perdu : il est le berger. À chaque besoin, il prend le nom qui convient."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Qui est un berger ?",
+   "titre": "Qu'est-ce qu'un berger ? Et où en trouve-t-on ?",
    "references": [
-    "Hébreux 13:17",
+    "Jérémie 23:1-4",
     "Ézéchiel 34:2"
    ],
    "blocs": [
     {
-     "sous_titre": "Un berger, c'est celui dont les autres dépendent."
+     "sous_titre": "Une définition simple."
     },
     {
-     "texte": "Quand on dit « berger », beaucoup pensent tout de suite au pasteur de l'église. Mais le mot est bien plus large. Les gens qui ont écrit la Bible parlaient de bergers avant que les églises existent. Un berger, c'est toute personne dont le lendemain d'un autre dépend de lui."
+     "texte": "Beaucoup de gens pensent : le berger, c'est le pasteur de l'église. C'est trop petit. Dans la Bible, le mot est bien plus large. Voici une définition qui t'aidera. Un berger est toute personne dont le lendemain de quelqu'un dépend d'elle. Si ta décision change la vie d'un autre, tu es son berger. Tu n'as pas besoin d'un titre. Tu as seulement besoin que quelqu'un compte sur toi."
     },
     {
-     "texte": "Si quelqu'un compte sur toi pour manger, pour étudier, pour être protégé, tu es son berger. Tu n'as pas besoin d'un titre. Tu as seulement besoin d'avoir des gens sous ta garde."
+     "texte": "Fais un petit test. Demande-toi : « Si je ne venais pas demain, qui aurait des difficultés ? » Les noms qui te viennent à l'esprit sont tes brebis."
     },
     {
-     "sous_titre": "Il y a beaucoup de bergers autour de nous."
+     "sous_titre": "Les bergers de la Bible."
     },
     {
-     "texte": "Un père est le berger de sa maison. Une mère qui élève seule ses enfants est leur bergère. Quand le père et la mère ne sont plus là, le grand frère ou la grande sœur devient le berger des petits. Un chef de village est le berger du village. Un patron est le berger de ses employés. Un maître est le berger de ses élèves. Un gouverneur est le berger de sa région, et un président le berger de son pays. Même si tu n'as qu'une seule personne sous ta charge, tu es son berger."
+     "texte": "Dans la Bible, les rois sont appelés des bergers. Quand Dieu parle aux bergers d'Israël, il s'adresse aux chefs du peuple, pas seulement aux prêtres."
     },
     {
-     "texte": "Cela change la manière de se regarder. Tu n'es peut-être pas pasteur, mais tu es berger. La question est : quel berger es-tu ?"
+     "verset": "Jérémie 23:1-4"
     },
     {
-     "sous_titre": "Les brebis ne sont pas à nous."
+     "texte": "Dieu leur reproche d'avoir dispersé le troupeau. Il promet de leur donner de vrais bergers. Tu vois : le mot « berger » veut dire chef, responsable, gouvernant. C'est pour cela que ce qu'il dit sur les bergers te concerne si tu as la moindre responsabilité."
     },
     {
-     "texte": "Un berger oublie parfois que le troupeau ne lui appartient pas. Ceux que tu diriges ne sont pas tes brebis. Ce sont les brebis de Dieu. Tu n'as reçu qu'une chose : la responsabilité de les aider à vivre bien et à grandir."
+     "sous_titre": "Les bergers de la maison."
     },
     {
-     "verset": "Hébreux 13:17"
+     "texte": "Le père est le berger de sa famille. La mère qui élève seule ses enfants est leur bergère, et elle porte une charge double. Quand les parents ne sont plus là, le grand frère ou la grande sœur devient le berger des petits. L'oncle, la tante, la grand-mère qui prend un orphelin chez elle : tous sont des bergers."
     },
     {
-     "texte": "Ce verset dit que les conducteurs veillent sur nos âmes comme devant rendre compte. Tu rendras compte de ceux que Dieu t'a confiés. Ce n'est pas pour te faire peur. C'est pour te rappeler que ton rôle est sérieux."
+     "sous_titre": "Les bergers du travail."
+    },
+    {
+     "texte": "Le patron de l'entreprise est le berger de ses employés. Le chef de service, le directeur de l'école, le chef de chantier, le patron de la boutique, le maître qui forme un apprenti : tous ont des gens qui dépendent d'eux. Le comptable aussi : de lui dépend le jour où les familles mangent. Le caissier de la tontine aussi : les économies de plusieurs familles sont dans ses mains."
+    },
+    {
+     "sous_titre": "Les bergers de la société."
+    },
+    {
+     "texte": "Le chef de quartier, le chef de village, le maire, le gouverneur, le ministre, le président : tous sont des bergers. Le juge et le policier aussi, car des gens dépendent de ce qu'ils décident. Le médecin et l'infirmière aussi : un malade, couché, est une brebis. Celui qui reçoit l'argent des impôts pour construire des routes et des écoles est le berger de tout un peuple."
+    },
+    {
+     "sous_titre": "Les bergers de l'église."
+    },
+    {
+     "texte": "Le pasteur, l'ancien, le responsable des jeunes, la monitrice des enfants, le chef de la chorale. Ils ont des âmes à garder. Et celui qui a amené quelqu'un à Jésus est le berger de ce nouveau croyant, au moins un temps."
+    },
+    {
+     "sous_titre": "Un berger, même pour une seule personne."
+    },
+    {
+     "texte": "Tu peux n'avoir qu'une seule personne sous ta charge. Tu es quand même son berger. Et Dieu te regarde comme tel."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Pourquoi dit-il « bon » berger ?",
+   "titre": "À qui appartiennent les brebis ?",
    "references": [
-    "Jean 10:11-13",
-    "Ézéchiel 34:2-4"
+    "Luc 12:42-48",
+    "Hébreux 13:17"
    ],
    "blocs": [
     {
-     "sous_titre": "Parce qu'il y a de mauvais bergers."
+     "sous_titre": "Ce n'est pas ton troupeau."
     },
     {
-     "texte": "Jésus ne dit pas seulement : « Je suis le berger. » Il dit : « Je suis le bon berger. » Ce petit mot « bon » nous apprend quelque chose. S'il y a un bon berger, c'est qu'il y en a d'autres qui ne sont pas bons."
+     "texte": "Voici une chose que beaucoup de bergers oublient. Les gens que tu diriges ne sont pas à toi. Ton employé n'est pas ta propriété. Ton enfant n'est pas ta chose. Les citoyens ne sont pas le bien du ministre. Ils sont les brebis de Dieu. Tu en as la garde, pas la propriété."
     },
     {
-     "texte": "Tu les connais. Tu en as peut-être connu. Un père qui est très gentil quand il n'a pas d'argent, et qui devient dur quand il est payé. Il disparaît deux ou trois jours, parce qu'il a peur qu'on lui demande de l'argent. Un père qui cherche le pouvoir dans des pratiques cachées, et qui met sa famille en danger. Un patron qui pense : « Moi d'abord, les autres après. » Ces gens sont des bergers, mais pas de bons bergers."
+     "sous_titre": "Un jour, on rendra compte."
     },
     {
-     "sous_titre": "Ce que Dieu leur reproche."
+     "texte": "Jésus raconte l'histoire d'un chef de maison qui part en voyage et confie ses serviteurs à un intendant."
     },
     {
-     "texte": "Dieu parle de ces bergers dans le livre d'Ézéchiel."
+     "verset": "Luc 12:42-48"
     },
     {
-     "verset": "Ézéchiel 34:2-4"
+     "texte": "Si l'intendant est fidèle, il est récompensé. S'il se met à battre les serviteurs, à manger et à boire, le maître revient à l'heure où il ne l'attend pas, et le punit. Et Jésus conclut : à qui l'on a beaucoup donné, on demandera beaucoup. Plus ta charge est grande, plus tu rendras compte. Cela vaut pour un directeur comme pour un père de famille."
     },
     {
-     "texte": "Lis ce passage doucement. Ces bergers se nourrissaient eux-mêmes. Ils ne fortifiaient pas les brebis faibles. Ils ne soignaient pas la brebis malade. Ils ne cherchaient pas celle qui était perdue. Ils dominaient avec dureté. Autrement dit, ils prenaient tout et ne donnaient rien."
+     "verset": "Hébreux 13:17"
     },
     {
-     "sous_titre": "Le salarié et le berger."
-    },
-    {
-     "texte": "Jésus décrit une autre sorte de mauvais berger."
-    },
-    {
-     "verset": "Jean 10:11-13"
-    },
-    {
-     "texte": "Le salarié travaille pour son salaire. Quand le loup arrive, il s'enfuit. Les brebis ne sont pas à lui. Elles ne comptent pas pour lui. Le bon berger fait l'inverse. Il reste et il donne sa vie."
-    },
-    {
-     "texte": "Voilà la différence. Être berger ne suffit pas. Il faut être un bon berger. Tout le monde peut avoir une charge. Peu de gens savent aimer ceux qui sont sous leur charge."
+     "texte": "Ce verset dit que les responsables veillent sur nos âmes comme devant en rendre compte. Cela veut dire que ton titre n'est pas un cadeau. C'est une dette. Tu dois quelque chose à ceux qui dépendent de toi, et un jour tu devras le justifier devant le véritable propriétaire du troupeau."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "À quoi reconnaît-on le bon berger ?",
+   "titre": "Pourquoi Jésus dit-il « bon » berger ?",
    "references": [
-    "Matthieu 9:36",
-    "Psaume 139:4",
-    "Matthieu 23:37"
+    "Jean 10:11-13",
+    "Ézéchiel 34:2-4",
+    "Ézéchiel 22:27"
    ],
    "blocs": [
     {
-     "sous_titre": "Il a pitié."
+     "sous_titre": "Parce qu'il y en a de mauvais."
     },
     {
-     "texte": "Voyons Jésus quand il regarde la foule."
+     "texte": "Jésus ne dit pas seulement : « Je suis le berger. » Il dit : « Je suis le bon berger. » Ce mot « bon » est important. Si Jésus insiste, c'est que d'autres bergers ne sont pas bons. Et qui sont-ils ? Ce ne sont pas seulement le diable, ni seulement les pasteurs. Ce sont aussi des hommes et des femmes que tu croises tous les jours."
     },
     {
-     "verset": "Matthieu 9:36"
+     "sous_titre": "Le voleur de bureau."
     },
     {
-     "texte": "Il ne voit pas des gens qui dérangent. Il voit des brebis fatiguées et abattues. Son cœur se serre. Le bon berger se laisse toucher. Il ne dit pas : « Ce n'est pas mon problème. »"
+     "texte": "Il y a le chef de bureau qui rentre le soir avec un stylo de l'entreprise dans la poche. Un petit stylo, pense-t-il. Jésus dit : celui qui est fidèle dans les petites choses l'est aussi dans les grandes, et celui qui est injuste dans les petites choses l'est aussi dans les grandes (Luc 16:10). Le petit vol de la photocopie, du papier, du carburant, du temps de travail est le même vol que le grand, en plus petit."
     },
     {
-     "sous_titre": "Il souffre avec les brebis."
+     "sous_titre": "Celui qui mange l'argent du peuple."
     },
     {
-     "texte": "Un bon berger prend la place de ses brebis. Il pleure avec celui qui pleure. Il souffre avec celui qui souffre. Il tend la main au faible. Un mauvais berger regarde de loin et dit : « Débrouille-toi. » Le bon berger descend dans la difficulté avec toi."
+     "texte": "Il y a celui qui est chargé d'un budget public et qui s'achète des voitures avec l'argent des impôts. Il paie des nuits d'hôtel pour ses aventures avec les fonds de tous. Pendant ce temps, l'école du village n'a pas de toit et le dispensaire n'a pas de médicaments."
     },
     {
-     "sous_titre": "Il entend avant qu'on parle."
+     "verset": "Ézéchiel 22:27"
     },
     {
-     "texte": "Quand tu pries, tu penses parfois que Dieu n'entend pas. Mais écoute ce que dit le psalmiste."
+     "texte": "Dieu dit que les chefs d'un pays sont comme des loups qui déchirent leur proie, pour répandre le sang, pour détruire des âmes, pour faire un gain malhonnête. Le mot est dur. Mais il vient de Dieu. Il n'accepte pas que celui qui reçoit le pouvoir s'en serve pour manger les autres."
     },
     {
-     "verset": "Psaume 139:4"
+     "sous_titre": "Celui qui fait travailler sans payer."
     },
     {
-     "texte": "Avant même que tu ouvres la bouche, il connaît déjà ce que tu veux dire. Il entend même le silence. Il comprend le cri d'un cœur avant que ce cri sorte. Et quand un cœur pleure sans bruit, il entend ces larmes-là aussi."
+     "texte": "Il y a le patron qui fait travailler ses employés, mais qui ne les paie pas, ou qui les paie en retard, ou qui retient une partie sans raison. Il pense : « Ils ne peuvent pas partir, ils n'ont pas d'autre travail. » La Bible parle de cela avec colère. Elle dit : « Malheur à celui qui fait travailler son prochain sans le payer » (Jérémie 22:13). Jacques dit que le salaire retenu crie, et que ce cri est monté jusqu'aux oreilles du Seigneur (Jacques 5:4). Dieu entend le cri de l'ouvrier qui rentre chez lui sans argent."
     },
     {
-     "sous_titre": "Il protège comme une poule."
+     "sous_titre": "Le trésorier qui se sert."
     },
     {
-     "texte": "Jésus aime une image toute simple. Il dit qu'il voudrait rassembler les gens comme une poule rassemble ses poussins sous ses ailes."
+     "texte": "Il y a le trésorier de l'église, de l'association ou de la tontine qui prend un peu, « juste pour dépanner ». Judas tenait la bourse de Jésus et de ses disciples. Jean dit qu'il était voleur et qu'il prenait ce qu'on y mettait (Jean 12:6). Un homme peut être auprès de Jésus et voler en cachette."
     },
     {
-     "verset": "Matthieu 23:37"
+     "sous_titre": "Les bergers qui se nourrissent eux-mêmes."
     },
     {
-     "texte": "Pense à une poule qui a des poussins. D'habitude, elle a peur du moindre bruit. Mais si un danger menace ses petits, elle se dresse, même devant un animal plus grand. Si une poule fait cela pour ses poussins, que ne fera pas celui qui t'a créé ? Quand un berger ne protège pas ses brebis, il se montre moins responsable qu'une poule."
+     "verset": "Ézéchiel 34:2-4"
+    },
+    {
+     "texte": "Ces bergers se nourrissent eux-mêmes. Ils boivent le lait, s'habillent de la laine, sacrifient les bêtes grasses, mais ils ne soignent pas la brebis malade. Cela peut être un pasteur qui vit bien de la générosité des fidèles, un directeur qui s'enrichit, un père qui garde l'argent pour lui et laisse sa famille dans le besoin. Le péché est le même : ils se servent de leur charge pour eux, au lieu de servir ceux qui sont sous leur charge."
+    },
+    {
+     "sous_titre": "Le salarié qui s'enfuit."
+    },
+    {
+     "verset": "Jean 10:11-13"
+    },
+    {
+     "texte": "Jésus décrit encore une autre sorte de mauvais berger : le salarié. Il fait son travail pour recevoir son salaire. Quand le loup arrive, il s'enfuit, car les brebis ne sont pas à lui. Il ne les aime pas. Il suffit de regarder qui reste quand l'entreprise est en difficulté, quand le malade est contagieux, quand l'orphelin est turbulent : le salarié part, le vrai berger reste."
+    },
+    {
+     "sous_titre": "Une phrase à retenir."
+    },
+    {
+     "texte": "Être berger ne suffit pas. Il faut être un bon berger. Tout le monde peut avoir un poste, un titre, une charge. Peu de gens savent prendre soin de ceux qui sont sous leur charge."
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "Un bon berger a d'abord un bon cœur.",
+   "titre": "Qu'est-ce qu'un « bon » berger ?",
    "references": [
-    "Ézéchiel 36:26",
-    "Psaume 51:12"
+    "Jean 10:11-15",
+    "Actes 20:28"
    ],
    "blocs": [
     {
-     "sous_titre": "Le problème vient de l'intérieur."
+     "sous_titre": "Un mot plus riche qu'il n'y paraît."
     },
     {
-     "texte": "Pourquoi y a-t-il de si mauvais bergers ? Souvent, ce n'est pas un manque d'intelligence. C'est un problème de cœur. Certains ont dans la poitrine comme une pierre. Rien ne les touche. On ne peut pas être un bon berger avec un cœur dur. Tout vient de l'intérieur."
+     "texte": "Le mot que Jean utilise en grec pour dire « bon » veut dire à la fois bon, beau, noble, exemplaire. Ce n'est pas seulement un berger correct. C'est un berger qu'on admire, qu'on voudrait imiter. Un berger dont la manière de faire est belle à regarder."
     },
     {
-     "sous_titre": "Dieu change les cœurs."
+     "sous_titre": "Il est propriétaire, pas salarié."
     },
     {
-     "texte": "Il y a une bonne nouvelle. Une pierre ne devient pas chair par un effort. Mais Dieu peut le faire."
+     "texte": "La grande différence entre Jésus et le salarié est une question de propriété. Les brebis sont à lui. Il les a payées. Paul le dit aux responsables d'Éphèse."
     },
     {
-     "verset": "Ézéchiel 36:26"
+     "verset": "Actes 20:28"
     },
     {
-     "texte": "Dieu promet d'ôter le cœur de pierre et de donner un cœur de chair. Un cœur de chair sent la douleur des autres. Il peut aimer, pardonner et s'arrêter pour un petit."
+     "texte": "Il a acquis l'Église par son propre sang. Ce ne sont pas des brebis empruntées. Elles lui ont coûté la vie. Voilà pourquoi il ne s'enfuit pas."
     },
     {
-     "texte": "Le psalmiste le sait. Il prie : « Ô Dieu, crée en moi un cœur pur. »"
+     "sous_titre": "Il connaît, et il est connu."
     },
     {
-     "verset": "Psaume 51:12"
+     "verset": "Jean 10:11-15"
     },
     {
-     "texte": "Si tu as été un mauvais berger, il y a de l'espoir. Reconnais-le devant Dieu. Demande-lui un cœur nouveau. Il aime donner cela à ceux qui le demandent."
+     "texte": "Remarque la suite. Il connaît ses brebis, et elles le connaissent. Ce n'est pas seulement de l'information. C'est une relation. Un mauvais responsable ne connaît pas ses gens. Il ne sait pas leur nom, ni leur histoire, ni leurs soucis. Un bon berger connaît le nom de chacun."
     },
     {
-     "sous_titre": "Surveiller aussi ses paroles."
+     "sous_titre": "Il donne sa vie."
     },
     {
-     "texte": "Un berger blesse avec sa langue plus qu'avec ses mains. Insulter son employé, humilier son enfant, mépriser sa femme : tout cela laisse des blessures. Jésus dit que les hommes rendront compte de toute parole en l'air (Matthieu 12:36). Un vrai adorateur parle avec respect. Ses paroles sont pleines de grâce, comme assaisonnées de sel (Colossiens 4:6)."
+     "texte": "Dans notre vie de tous les jours, « donner sa vie » veut dire donner son temps, son sommeil, sa tranquillité, son argent, sa sécurité. Le bon berger n'attend pas d'être malade pour s'arrêter. Il se prive pour que ses brebis soient en paix. Un père qui se lève la nuit pour son enfant malade, un directeur qui renonce à sa prime pour payer ses employés, un maire qui refuse un pot-de-vin pour que la route soit bien faite : voilà des bergers qui donnent un peu de leur vie."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "Pour toi, aujourd'hui.",
+   "titre": "Des bergers qui nous montrent comment faire.",
    "references": [
-    "Jean 10:11",
-    "Psaume 23:1"
+    "Genèse 31:38-40",
+    "1 Samuel 17:34-35",
+    "Psaume 78:70-72"
    ],
    "blocs": [
     {
-     "sous_titre": "Quelle brebis es-tu ?"
+     "sous_titre": "Jacob : le berger fidèle sous un patron injuste."
     },
     {
-     "texte": "Peut-être te sens-tu comme une brebis sans berger. Tu as été blessé par un père, un patron, un chef. Peut-être n'as-tu plus personne sur qui t'appuyer. Écoute bien : tu n'es pas oublié. Il y a un berger au-dessus de tous les bergers. Il n'abandonne jamais ceux qui crient vers lui."
+     "texte": "Jacob a gardé les troupeaux de son oncle Laban pendant vingt ans. Voici ce qu'il dit."
     },
     {
-     "verset": "Psaume 23:1"
+     "verset": "Genèse 31:38-40"
     },
     {
-     "texte": "Dis cette phrase à voix haute : « L'Éternel est mon berger. » Dis-la lentement. Si Dieu est ton berger, alors tu ne manqueras de rien."
+     "texte": "Il n'a jamais mangé les béliers du troupeau. Il a remplacé ce que les bêtes sauvages déchiraient. Le jour, la chaleur le consumait. La nuit, le froid. Le sommeil fuyait ses yeux. Voilà un bon berger : il paie de sa personne. Et pourtant, son patron changeait son salaire dix fois (Genèse 31:7). Un bon berger peut avoir un mauvais patron. Il reste fidèle."
     },
     {
-     "sous_titre": "Quel berger es-tu ?"
+     "sous_titre": "David : le courage pour le petit agneau."
     },
     {
-     "texte": "Peut-être es-tu aussi berger de quelqu'un. Un enfant, une famille, un petit groupe, des employés. Pose-toi trois questions. Est-ce que je les écoute ? Est-ce que je les protège ? Est-ce que je les aime ? Si la réponse est non, tu peux changer. Demande à Jésus de te montrer comment faire. Il a donné sa vie pour ses brebis. Il peut t'apprendre à donner un peu de la tienne."
+     "verset": "1 Samuel 17:34-35"
     },
     {
-     "verset": "Jean 10:11"
+     "texte": "David n'était qu'un jeune garçon. Un lion est venu prendre un agneau. Il est allé après lui, l'a frappé et a délivré l'agneau. Pour une seule brebis, il a risqué sa vie. Quand tu es responsable, il y aura des jours où il faudra risquer quelque chose pour un petit qui n'a personne."
+    },
+    {
+     "sous_titre": "Une conduite d'intégrité."
+    },
+    {
+     "verset": "Psaume 78:70-72"
+    },
+    {
+     "texte": "Dieu a choisi David parmi les bergers. Il l'a fait paître son peuple « avec un cœur intègre » et l'a conduit « avec des mains intelligentes ». Le cœur et les mains. Un bon berger a les deux : une intention droite et une manière de faire sage."
+    },
+    {
+     "sous_titre": "Et au-dessus de tous, Jésus."
+    },
+    {
+     "texte": "Le Nouveau Testament donne trois noms à Jésus. Il est le bon berger : il donne sa vie à la croix. Il est le grand berger : il a été ramené des morts et il veille sur nous maintenant (Hébreux 13:20). Il est le souverain berger : il reviendra, et il donnera une couronne à ceux qui auront bien gardé le troupeau (1 Pierre 5:4). Passé, présent, avenir : à chaque moment, il est notre berger."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "Et toi, quel berger es-tu ?",
+   "references": [
+    "Colossiens 4:1",
+    "Éphésiens 6:4",
+    "Luc 3:12-14"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Si tu diriges un bureau, une entreprise, un service."
+    },
+    {
+     "texte": "Paie ceux qui travaillent pour toi, et paie-les à temps. Dis-leur la vérité sur l'argent de l'entreprise. Ne leur fais pas peur pour qu'ils se taisent. Ne prends pas ce qui n'est pas à toi, même un stylo. Écoute ceux qui te disent que quelque chose ne va pas. Pense à leurs familles : chaque salaire est la nourriture de plusieurs bouches. Paul dit aux maîtres de donner à leurs serviteurs ce qui est juste et équitable, sachant qu'eux aussi ont un maître dans le ciel (Colossiens 4:1)."
+    },
+    {
+     "sous_titre": "Si tu gères l'argent des autres."
+    },
+    {
+     "texte": "Si tu es comptable, trésorier, caissier, gestionnaire d'un budget public ou d'une tontine, chaque pièce a un propriétaire. Quand les soldats ont demandé à Jean-Baptiste ce qu'ils devaient faire, il a répondu : ne commettez ni violence ni fraude, et contentez-vous de votre solde (Luc 3:14). Tiens des comptes clairs. Accepte d'être contrôlé. Refuse les pots-de-vin. La Bible dit que les cadeaux de ce genre aveuglent ceux qui voient clair (Exode 23:8)."
+    },
+    {
+     "sous_titre": "Si tu es père, mère, aîné."
+    },
+    {
+     "texte": "Ne disparais pas à l'heure où l'on a besoin de toi. Ne sois pas gentil seulement quand tu n'as rien, et dur quand tu as de l'argent. Ne mets pas ta famille en danger par des pratiques cachées. Ne crie pas sur tes enfants jusqu'à les décourager (Éphésiens 6:4). Écoute-les. Sois là. Un enfant qui n'est pas aimé à la maison finit par chercher ailleurs."
+    },
+    {
+     "sous_titre": "Si tu es chef, élu, responsable public."
+    },
+    {
+     "texte": "Le pouvoir que tu as, tu l'as pour les autres. Dans le passage de Romains 13, Paul dit que l'autorité est « serviteur de Dieu pour ton bien ». Ton rôle est de servir, pas de te servir. Quand tu signes un marché, pense à l'enfant qui va dans cette école et au malade qui va dans ce dispensaire."
+    },
+    {
+     "sous_titre": "Si tu es pasteur ou responsable dans l'église."
+    },
+    {
+     "texte": "Pierre écrit aux anciens : paissez le troupeau de Dieu, non pour un gain sordide, non en dominant, mais en étant des modèles (1 Pierre 5:2-3). Les fidèles ne sont pas ton fonds de commerce."
+    },
+    {
+     "sous_titre": "Si tu ne diriges personne."
+    },
+    {
+     "texte": "Alors tu es sans doute une brebis, ou un peu des deux. Cherche un berger qui prenne soin de toi. Prie pour ceux qui te dirigent. Et regarde autour de toi : il y a probablement quelqu'un qui compte sur toi, même si tu ne l'as pas encore vu."
     },
     {
      "sous_titre": "Ce que nous retenons."
     },
     {
-     "texte": "Nous sommes des brebis : faibles, mais précieuses. Un berger est toute personne dont d'autres dépendent. Il existe de mauvais bergers, qui se servent eux-mêmes. Jésus est le bon berger : il a pitié, il souffre avec nous, il entend avant que nous parlions, il donne sa vie. Et il peut nous donner un cœur nouveau pour devenir, nous aussi, de bons bergers."
+     "texte": "Un berger est toute personne dont les autres dépendent. Les brebis sont à Dieu. Il y a de mauvais bergers partout : au bureau, dans les finances, à la maison, dans l'église. Le bon berger ne s'enfuit pas, il donne sa vie. Pose-toi la question : quel berger suis-je ? Et demande à Jésus de te rendre semblable à lui."
     }
    ]
   }
  ],
  "sujets": [
   {
-   "titre": "Un berger",
-   "texte": "Prions afin que Jésus soit notre berger, et que nous ne manquions de rien (Psaume 23:1)."
+   "titre": "Les responsables",
+   "texte": "Prions pour les chefs, les patrons, les pères, les mères et les pasteurs, afin qu'ils soient de bons bergers (Hébreux 13:17)."
   },
   {
-   "titre": "Nos responsables",
-   "texte": "Prions pour les pères, les chefs, les patrons et les pasteurs, afin qu'ils soient de bons bergers (Hébreux 13:17)."
+   "titre": "L'intégrité",
+   "texte": "Prions afin que Dieu nous garde de prendre ce qui ne nous appartient pas, même le plus petit objet (Luc 16:10)."
   },
   {
-   "titre": "Un cœur nouveau",
-   "texte": "Prions afin que Dieu nous donne un cœur de chair, plein de compassion (Ézéchiel 36:26)."
+   "titre": "Les travailleurs",
+   "texte": "Prions pour ceux qui travaillent sans être payés ou qui sont maltraités, afin que Dieu entende leur cri (Jacques 5:4)."
   }
  ],
  "questions": [
   {
-   "question": "Pourquoi la Bible compare-t-elle les hommes à des brebis ?",
-   "choix": [
-    "Parce que nous sommes faibles et que nous avons besoin d'un guide",
-    "Parce que nous sommes fiers et forts",
-    "Parce que nous vivons seuls"
-   ],
-   "reponse": 0,
-   "explication": "Une brebis ne sait pas se défendre ni retrouver seule son chemin. Nous avons besoin d'un berger.",
-   "section": "1"
-  },
-  {
-   "question": "Que dit Ésaïe 53:6 de nous ?",
-   "choix": [
-    "Nous suivons tous le même chemin",
-    "Nous nous sommes tous égarés, chacun suivant son propre chemin",
-    "Nous ne nous perdons jamais"
-   ],
-   "reponse": 1,
-   "explication": "Ésaïe 53:6 : chacun suivait son propre chemin, et nous nous sommes égarés.",
-   "section": "1"
-  },
-  {
-   "question": "Qui est un berger, selon cet enseignement ?",
+   "question": "Selon cet enseignement, qui est un berger ?",
    "choix": [
     "Seulement le pasteur de l'église",
-    "Seulement le chef du village",
-    "Toute personne dont d'autres dépendent"
+    "Toute personne dont d'autres dépendent pour leur lendemain",
+    "Seulement le chef de l'État"
    ],
-   "reponse": 2,
-   "explication": "Un père, une mère, un aîné, un patron, un chef sont des bergers.",
+   "reponse": 1,
+   "explication": "Un berger est toute personne dont le lendemain d'un autre dépend d'elle : père, patron, comptable, chef, pasteur.",
+   "section": "2"
+  },
+  {
+   "question": "Dans Jérémie 23:1-4, à qui Dieu s'adresse-t-il quand il parle des bergers ?",
+   "choix": [
+    "Aux chefs du peuple",
+    "Aux seuls gardiens de moutons",
+    "Aux enfants"
+   ],
+   "reponse": 0,
+   "explication": "Dans la Bible, les rois et les chefs sont appelés des bergers.",
    "section": "2"
   },
   {
@@ -335,84 +405,95 @@
    "choix": [
     "À toi",
     "À Dieu",
-    "À personne"
+    "À ton chef"
    ],
    "reponse": 1,
-   "explication": "Ce sont les brebis de Dieu. Tu rendras compte de ce qu'il t'a confié (Hébreux 13:17).",
-   "section": "2"
-  },
-  {
-   "question": "Pourquoi Jésus dit-il « bon » berger ?",
-   "choix": [
-    "Parce qu'il y a de mauvais bergers",
-    "Parce que c'est un joli mot",
-    "Parce que les bergers sont tous bons"
-   ],
-   "reponse": 0,
-   "explication": "Le mot « bon » nous apprend qu'il existe de faux bergers, qui se servent eux-mêmes.",
+   "explication": "Tu en as la garde, pas la propriété. Tu en rendras compte (Hébreux 13:17).",
    "section": "3"
   },
   {
-   "question": "Que fait le salarié quand le loup arrive, dans Jean 10 ?",
+   "question": "Que dit Jésus dans Luc 12:48 ?",
+   "choix": [
+    "À qui l'on a beaucoup donné, on demandera beaucoup",
+    "Tous seront jugés de la même façon",
+    "Les petits bergers n'auront pas de compte à rendre"
+   ],
+   "reponse": 0,
+   "explication": "Plus ta charge est grande, plus tu rendras compte.",
+   "section": "3"
+  },
+  {
+   "question": "Que montre Jean 12:6 sur Judas ?",
+   "choix": [
+    "Qu'il aidait les pauvres",
+    "Qu'il était voleur et prenait dans la bourse",
+    "Qu'il était très pauvre"
+   ],
+   "reponse": 1,
+   "explication": "Judas tenait la bourse et prenait ce qu'on y mettait. On peut être près de Jésus et voler en cachette.",
+   "section": "4"
+  },
+  {
+   "question": "Que fait le salarié quand le loup arrive, dans Jean 10:12-13 ?",
    "choix": [
     "Il défend les brebis",
-    "Il s'enfuit, car les brebis ne sont pas à lui",
-    "Il appelle des amis"
+    "Il s'enfuit, parce que les brebis ne sont pas à lui",
+    "Il appelle le propriétaire"
    ],
    "reponse": 1,
-   "explication": "Le salarié ne tient pas aux brebis. Le bon berger reste et donne sa vie.",
-   "section": "3"
-  },
-  {
-   "question": "Que ressent Jésus devant la foule, dans Matthieu 9:36 ?",
-   "choix": [
-    "De l'agacement",
-    "De l'indifférence",
-    "De la pitié"
-   ],
-   "reponse": 2,
-   "explication": "Il a pitié de la foule, comme de brebis fatiguées et sans berger.",
+   "explication": "Il ne tient pas aux brebis. Le bon berger reste.",
    "section": "4"
   },
   {
-   "question": "Que dit le Psaume 139:4 de la manière dont Dieu nous entend ?",
+   "question": "Pourquoi Jésus ne s'enfuit-il pas ?",
    "choix": [
-    "Il connaît nos paroles avant que nous les disions",
-    "Il n'entend que les prières bruyantes",
-    "Il n'entend pas le silence"
-   ],
-   "reponse": 0,
-   "explication": "Avant que la parole soit sur notre langue, il la connaît entièrement.",
-   "section": "4"
-  },
-  {
-   "question": "Que promet Dieu dans Ézéchiel 36:26 ?",
-   "choix": [
-    "Un cœur de pierre",
-    "Un cœur nouveau, un cœur de chair",
-    "Un cœur sans émotion"
+    "Parce qu'il n'a pas peur du loup",
+    "Parce que les brebis lui appartiennent : il les a acquises par son sang (Actes 20:28)",
+    "Parce qu'il est fort"
    ],
    "reponse": 1,
-   "explication": "Dieu enlève le cœur de pierre et donne un cœur de chair.",
+   "explication": "Ces brebis lui ont coûté la vie.",
    "section": "5"
   },
   {
-   "question": "Que peut faire celui qui a été un mauvais berger ?",
+   "question": "Que montre l'histoire de Jacob chez Laban ?",
    "choix": [
-    "Rien, il est trop tard",
-    "Se justifier devant les autres",
-    "Demander à Dieu un cœur nouveau et changer"
+    "Qu'un bon berger peut rester fidèle sous un patron injuste",
+    "Qu'il faut quitter son travail dès qu'on est mal payé",
+    "Que les bergers ne souffrent pas"
    ],
-   "reponse": 2,
-   "explication": "Dieu aime donner un cœur pur à celui qui le demande (Psaume 51:12).",
+   "reponse": 0,
+   "explication": "Jacob a gardé le troupeau jour et nuit, alors que son salaire a été changé dix fois.",
    "section": "6"
+  },
+  {
+   "question": "Quels sont les trois noms de Jésus comme berger ?",
+   "choix": [
+    "Bon, grand et souverain berger",
+    "Petit, moyen et grand berger",
+    "Jeune, vieux et sage berger"
+   ],
+   "reponse": 0,
+   "explication": "Bon (il donne sa vie), grand (il est ressuscité), souverain (il reviendra).",
+   "section": "6"
+  },
+  {
+   "question": "Que dit Jean-Baptiste aux soldats dans Luc 3:14 ?",
+   "choix": [
+    "Prenez ce que vous voulez",
+    "Ne commettez ni violence ni fraude, et contentez-vous de votre solde",
+    "Quittez l'armée"
+   ],
+   "reponse": 1,
+   "explication": "Un responsable doit se contenter de ce qu'il reçoit, sans abuser de sa position.",
+   "section": "7"
   }
  ],
  "devoir": [
-  "Lis Jean 10:1-18 doucement, et note ce que le bon berger fait pour ses brebis.",
-  "Écris le nom de trois personnes dont tu es le berger, et pour chacune une chose que tu peux faire cette semaine.",
-  "Dis le Psaume 23 à voix haute chaque matin.",
-  "Demande pardon à quelqu'un que tu as mal dirigé, et prie pour lui."
+  "Écris le nom de cinq personnes qui dépendent de toi, et une chose que tu peux faire pour chacune cette semaine.",
+  "Fais le test du stylo : y a-t-il quelque chose qui n'est pas à toi dans ton sac, ton bureau, ta maison ? Rends-le.",
+  "Lis Ézéchiel 34 en entier, et note ce que Dieu reproche aux bergers.",
+  "Si tu diriges un service, vérifie si tous ceux qui travaillent pour toi sont payés à temps et justement."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya, inspiré de l'enseignement « Jésus-Christ le bon berger » du pasteur Alain Moloton. À relire par un pasteur.",
