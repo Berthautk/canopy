@@ -6162,20 +6162,30 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5285,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ibn Omar et le mariage avec une chrétienne",
+  "texte": "Nafi raconte que, lorsqu'on demandait à Ibn Omar s'il est permis d'épouser une chrétienne ou une juive, il répondait qu'Allah a interdit aux croyants d'épouser les femmes qui associent d'autres à Allah. Il ajoutait qu'il ne connaissait rien de plus grave, en fait d'association, qu'une femme qui dit que Jésus est son Seigneur alors qu'il n'est qu'un serviteur d'Allah.",
+  "explication": [
+   "Ce n'est pas une parole de Mahomet. C'est l'avis d'Ibn Omar, un compagnon.",
+   "Il s'appuie sur le verset 2:221 qui interdit d'épouser des polythéistes.",
+   "Pour lui, dire que Jésus est Seigneur est une association à Allah.",
+   "La majorité des savants a pourtant permis le mariage avec une chrétienne, en s'appuyant sur le verset 5:5."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  },
  {
   "id": "bukhari-4775",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4775,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La nature originelle de l'enfant (fitra)",
+  "texte": "Abu Huraira rapporte que Mahomet a dit : « Aucun enfant ne naît sans être sur la nature (la fitra), puis ce sont ses parents qui en font un juif, un chrétien ou un mage. » Puis il a récité le verset sur la religion droite, la nature donnée par Allah aux hommes (Coran, sourate 30, verset 30).",
+  "explication": [
+   "La fitra est la nature pure que, pour les musulmans, Dieu a donnée à tout être humain.",
+   "Beaucoup de savants disent que cette nature est l'islam.",
+   "Ce hadith est cité pour dire que l'enfant naît musulman et que ce sont les parents qui l'éloignent.",
+   "La loi classique s'appuie sur cette idée pour rattacher l'enfant de père musulman à l'islam."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  },
  {
   "id": "bukhari-4625",
@@ -6197,20 +6207,30 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6749,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'enfant appartient au lit",
+  "texte": "Aïcha raconte une dispute au sujet d'un enfant né d'une esclave. Deux hommes disent qu'il est leur frère. Mahomet décide : « Cet enfant est pour toi, ô Abu bin Zam'a, car l'enfant appartient au propriétaire du lit, et l'adultère n'a que les pierres. »",
+  "explication": [
+   "« Le lit » veut dire le mariage, ou la maison du maître.",
+   "Ce hadith sert de base à une règle : l'enfant est rattaché au mari ou au maître, pas à l'homme qui a eu une relation hors mariage.",
+   "Pour beaucoup d'écoles de droit, l'enfant né hors mariage n'est donc pas rattaché à son père biologique.",
+   "Ce point touche des filles abandonnées après une relation : la loi classique ne donne pas au père les devoirs d'un père."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  },
  {
   "id": "bukhari-2620",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2620,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La mère polythéiste d'Asma",
+  "texte": "Asma, fille d'Abu Bakr, raconte que sa mère est venue la voir du vivant de Mahomet. Cette mère était encore polythéiste. Asma demande s'il faut garder de bonnes relations avec elle. Mahomet répond : « Oui, garde de bonnes relations avec elle. »",
+  "explication": [
+   "Asma est la fille d'Abu Bakr, le premier calife.",
+   "Sa mère n'était pas musulmane, mais Mahomet lui demande de rester bonne envers elle.",
+   "Ce hadith est cité pour dire que le musulman doit honorer ses parents, même s'ils ne partagent pas sa foi.",
+   "Il va avec le Coran, sourate 31, verset 15."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  },
  {
   "id": "bukhari-5554",
@@ -6231,39 +6251,59 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5478,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Manger dans les plats des gens du Livre",
+  "texte": "Abu Thalaba demande à Mahomet : « Nous vivons dans un pays dirigé par les gens du Livre. Pouvons-nous manger dans leurs plats ? » Mahomet répond que, si l'on trouve d'autres plats, on ne mange pas dans les leurs. Si l'on n'en trouve pas, on les lave, puis on mange. Il donne aussi des règles pour la chasse avec l'arc et avec le chien.",
+  "explication": [
+   "Ce récit parle d'un pays où vivent beaucoup de juifs et de chrétiens.",
+   "Il montre que la question de manger avec eux se posait déjà du temps de Mahomet.",
+   "Le Coran, sourate 5, verset 5, permet pourtant aux musulmans de manger la nourriture des gens du Livre.",
+   "Beaucoup de musulmans gardent une prudence, et demandent ce que contient le plat."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  },
  {
   "id": "bukhari-6258",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6258,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Répondre aux gens du Livre : « Wa 'alaykoum »",
+  "texte": "Anas rapporte que Mahomet a dit : « Si les gens du Livre vous saluent, répondez-leur : Wa 'alaykoum (Et sur vous). »",
+  "explication": [
+   "La réponse « Wa 'alaykoum » veut dire « et sur vous ».",
+   "Certains musulmans l'utilisent encore pour répondre à un chrétien.",
+   "D'autres répondent à un chrétien comme à un musulman, en s'appuyant sur le Coran, sourate 4, verset 86.",
+   "Il faut lire ce hadith avec le récit de Bukhari 6256, qui donne le décor."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  },
  {
   "id": "bukhari-6256",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6256,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les mots piégés : « As-samu 'alaykoum »",
+  "texte": "Aïcha raconte que des juifs sont venus voir Mahomet et lui ont dit : « As-samu 'alaika », ce qui veut dire « La mort soit sur toi ». Elle a compris et leur a répondu par la mort et la malédiction. Mahomet lui dit : « Reste calme, car Allah aime que l'on soit doux et bienveillant dans toutes les situations. » Il explique qu'il leur a simplement répondu : « Sur vous. »",
+  "explication": [
+   "Les mots « as-salam » (la paix) et « as-sam » (la mort) se ressemblent.",
+   "Mahomet répond calmement, sans insulter.",
+   "Il demande à Aïcha d'être douce.",
+   "Ce récit sert à expliquer pourquoi la réponse « Wa 'alaykoum » (sur vous) est devenue courante."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  },
  {
   "id": "bukhari-1311",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1311,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le cortège d'un Juif",
+  "texte": "Un cortège funèbre passe devant Mahomet et ses compagnons. Il se lève, et ils se lèvent avec lui. On lui dit : « C'est le cortège d'un Juif. » Il répond : « Chaque fois que vous voyez un cortège funéraire, levez-vous. »",
+  "explication": [
+   "Ce récit est rapporté par Jabir, un compagnon de Mahomet.",
+   "Mahomet se lève devant le cortège, sans demander quelle était la religion du mort.",
+   "Beaucoup de musulmans y voient un modèle de respect devant la mort.",
+   "Des savants discutent ensuite : certains disent qu'il faut se lever, d'autres que ce geste n'est plus demandé."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
  }
 ]
