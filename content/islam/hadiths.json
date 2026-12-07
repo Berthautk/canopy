@@ -560,10 +560,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2816,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Personne n'entre au paradis par ses seules œuvres",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Personne n'entrera au Paradis uniquement grâce à ses actions. » On lui demande : « Même toi, ô Messager d'Allah ? » Il répond : « Même moi, sauf si Allah m'enveloppe de Sa miséricorde. » Dans d'autres versions du même hadith, il dit : « sauf si Allah m'enveloppe de Sa grâce et de Sa miséricorde ».",
+  "explication": [
+   "Ce hadith existe sous plusieurs formes chez Muslim.",
+   "Il dit que les œuvres ne suffisent pas, même pour le Prophète.",
+   "Tout repose sur la miséricorde de Dieu.",
+   "C'est un point de contact avec Éphésiens 2:8-9, mais le texte ne dit pas comment on connaît cette miséricorde."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-3929",
@@ -1296,10 +1301,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1967,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mahomet sacrifie un bélier au nom de sa communauté",
+  "texte": "Aïcha rapporte que le Prophète a demandé qu'on lui apporte un bélier aux pattes noires, au ventre noir et avec des cercles noirs autour des yeux. Il a dit à Aïcha : « Donne-moi le grand couteau, et aiguise-le sur une pierre. » Il a pris le bélier, l'a couché et l'a sacrifié en disant : « Au nom d'Allah. Ô Allah, accepte ce sacrifice de la part de Muhammad, de la famille de Muhammad et de la communauté de Muhammad. »",
+  "explication": [
+   "Le Prophète offre le sacrifice au nom de sa famille et de sa communauté.",
+   "Les musulmans le comprennent comme une offrande et une prière, pas comme le paiement des péchés.",
+   "Ce récit montre pourtant qu'un sacrifice peut être offert au nom d'autres personnes.",
+   "On peut en parler avec un ami musulman pour passer à l'histoire d'Abraham."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "ibnmajah-3127",
@@ -4301,10 +4311,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2496,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Tous passeront par l'enfer, mais Allah sauvera les pieux",
+  "texte": "Umm Mubashshir rapporte que le Prophète a dit, devant Hafsa : « Si Allah le veut, aucun de ceux qui ont prêté serment sous l'arbre n'entrera dans le feu de l'enfer. » Hafsa demande : « Pourquoi pas, ô Messager d'Allah ? » Il la reprend. Hafsa dit : « Il n'y a personne parmi vous qui n'y passera. » Le Prophète répond que Dieu a dit : « Nous sauverons ceux qui étaient pieux, et Nous y laisserons les injustes agenouillés. »",
+  "explication": [
+   "Ce récit éclaire le Coran, sourate 19, versets 71 et 72.",
+   "Le Prophète promet aux gens de l'arbre, c'est-à-dire ceux qui lui ont prêté serment, qu'ils n'entreront pas en enfer.",
+   "Il ne dément pas que tous doivent passer, et il rappelle que Dieu sauve les pieux.",
+   "On y voit une assurance pour un petit groupe, pas pour tous les croyants."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-7439",
@@ -4341,10 +4356,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4712,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'intercession de Mahomet au jour du jugement",
+  "texte": "Le Prophète raconte le jour de la résurrection. Les gens, dans une grande angoisse, cherchent quelqu'un qui parle pour eux à Dieu. Ils vont voir Adam, Noé, Abraham, Moïse puis Jésus. Chacun répond : « Moi-même ! Moi-même ! Allez voir quelqu'un d'autre. » Adam, Noé, Abraham et Moïse rappellent une faute. Pour Jésus, le texte dit qu'il ne mentionne aucun péché. Les gens vont alors voir Mahomet. Il se prosterne sous le Trône, puis Dieu lui dit : « Demande, on te donnera. Intercède, on t'écoutera. » Il demande pour sa communauté.",
+  "explication": [
+   "C'est le grand récit de l'intercession. Il explique pourquoi beaucoup de musulmans espèrent en Mahomet.",
+   "Les autres prophètes ne se sentent pas assez dignes de parler à Dieu.",
+   "Pour Jésus, le texte précise qu'il ne cite aucun péché. C'est un point de contact avec les chrétiens.",
+   "Même ici, il s'agit d'une espérance : rien ne dit à chaque croyant qu'il sera écouté."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-3245",
@@ -4553,10 +4573,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3194,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La miséricorde de Dieu l'emporte sur sa colère",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Quand Allah a terminé la création, Il a écrit dans Son Livre, qui est auprès de Lui sur le Trône : Ma miséricorde l'emporte sur ma colère. »",
+  "explication": [
+   "Ce hadith est très cité pour montrer la bonté de Dieu.",
+   "Il dit que la miséricorde passe avant la colère.",
+   "Il donne de l'espoir, mais il ne dit pas à une personne précise qu'elle est pardonnée.",
+   "On le retrouve sous une autre forme dans Bukhari, numéro 7554."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-5999",
@@ -5942,120 +5967,180 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1358,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Tout enfant naît dans la nature pure (fitra)",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Tout enfant naît dans la vraie foi. Ce sont ses parents qui le rendent juif, chrétien ou mazdéen, comme un animal donne naissance à un petit sans défaut. Trouvez-vous qu'il soit mutilé ? » Abu Huraira récite ensuite un verset du Coran sur la nature pure avec laquelle Allah a créé les êtres humains.",
+  "explication": [
+   "Ce hadith est la base de l'idée musulmane que l'enfant naît sans faute.",
+   "Le mot arabe « fitra » veut dire la nature pure donnée par Dieu.",
+   "Il ne parle pas du péché d'Adam. L'islam n'enseigne pas de péché originel.",
+   "Pour un chrétien : Romains 3:23 dit que tous ont péché. C'est ici que les deux religions se séparent."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-6000",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6000,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Cent parts de miséricorde",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Allah a partagé la miséricorde en cent parties. Il en a gardé quatre-vingt-dix-neuf auprès de Lui et a fait descendre une seule partie sur la terre. C'est grâce à cette part que les créatures sont tendres entre elles, au point que la jument lève son sabot pour ne pas blesser son petit. »",
+  "explication": [
+   "Ce hadith donne une image de la grande miséricorde de Dieu.",
+   "Tout l'amour qu'on voit sur terre ne serait qu'un centième de la miséricorde de Dieu.",
+   "Il nourrit l'espoir des musulmans pour le jour du jugement.",
+   "Il ne dit pas qui sera pardonné."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-1237",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1237,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mourir sans associer personne à Dieu",
+  "texte": "Abu Dhar rapporte que le Prophète a dit : « Quelqu'un est venu à moi de la part de mon Seigneur et m'a annoncé que si l'un de mes fidèles meurt sans adorer personne d'autre qu'Allah, il entrera au Paradis. » Abu Dhar demande : « Même s'il a commis l'adultère et le vol ? » Le Prophète répond : « Même s'il a commis l'adultère et le vol. »",
+  "explication": [
+   "C'est l'un des textes qui donnent le plus d'espoir aux musulmans.",
+   "Il dit que le péché le plus grave est d'associer quelqu'un à Dieu. Celui qui meurt sans cela entre au paradis.",
+   "Il parle de « celui qui meurt ainsi », pas d'une promesse faite à une personne précise.",
+   "Les savants discutent comment l'accorder avec les textes sur la balance et le jugement des péchés."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "ibnmajah-4300",
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 4300,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La carte qui pèse plus lourd que les registres",
+  "texte": "Abdullah ibn Amr rapporte que le Prophète a dit : « Un homme de ma communauté sera appelé devant toute la création. Quatre-vingt-dix-neuf registres seront étalés devant lui, chacun aussi long que l'œil peut voir. Allah dira : Nies-tu quelque chose ? Mes scribes ont-ils été injustes ? L'homme, effrayé, dira non. Allah dira : Tu as une bonne action auprès de Nous. Alors une carte sera apportée, où est écrit : J'atteste qu'il n'y a de dieu qu'Allah et que Muhammad est Son serviteur et Messager. Les registres seront placés d'un côté de la balance, la carte de l'autre. Les registres seront légers, et la carte sera lourde. »",
+  "explication": [
+   "C'est l'un des textes qui donnent le plus d'espoir sur la balance.",
+   "Il montre que la profession de foi peut peser plus lourd que beaucoup de péchés.",
+   "Il parle d'un homme précis. Ce n'est pas une promesse écrite pour chaque croyant.",
+   "Le récit existe aussi chez Tirmidhi, numéro 2639."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique. Al-Albani : authentique (sahih)."
  },
  {
   "id": "bukhari-1243",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1243,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Prophète ne sait pas ce qu'Allah fera de lui (autre version)",
+  "texte": "Une femme des Ansar, Umm al-Ala, raconte la mort d'Uthman ibn Mazun, qui était logé chez elle. Elle lui dit : « Qu'Allah te fasse miséricorde, je témoigne qu'Allah t'a honoré. » Le Prophète demande : « Comment sais-tu qu'Allah l'a honoré ? » Elle répond : « Sur qui d'autre Allah accorderait-Il Son honneur ? » Il dit : « Par Allah, je lui souhaite du bien, mais je ne sais pas ce qu'Allah fera de moi, même si je suis le Messager d'Allah. » Elle dit qu'elle n'a plus jamais déclaré la piété de quelqu'un après cela.",
+  "explication": [
+   "C'est une autre version du récit de Bukhari, numéro 3929. Ici, la femme raconte à Kharija ibn Zayd.",
+   "Le Prophète n'ose pas dire avec certitude où se trouve un compagnon très pieux.",
+   "Il dit aussi qu'il ne sait pas ce qu'Allah fera de lui.",
+   "Ce récit rejoint le Coran, sourate 46, verset 9."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-7004",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 7004,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Prophète ne sait pas ce qu'Allah fera de lui (version d'Az-Zuhri)",
+  "texte": "Az-Zuhri rapporte à propos du récit d'Uthman ibn Mazun que le Prophète a dit : « Je ne sais pas ce qu'Allah fera de lui. » Umm al-Ala dit qu'elle en a été très peinée. Puis elle a dormi et vu en rêve une source d'eau qui coulait pour Uthman. Le Prophète lui a dit que cette source représentait ses bonnes actions.",
+  "explication": [
+   "Dans cette version, le Prophète parle d'Uthman : « de lui ». Dans d'autres versions, il dit : « de moi ».",
+   "Les transmetteurs ne rapportent donc pas tous les mêmes mots.",
+   "Dans les deux cas, le Prophète n'affirme pas avec certitude le sort final d'Uthman.",
+   "Le rêve de la source est une consolation, pas une promesse claire."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-7018",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 7018,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Prophète ne sait pas ce qui arrivera, ni à lui ni à vous",
+  "texte": "Umm al-Ala raconte la mort d'Uthman ibn Mazun. Elle lui dit : « Je témoigne qu'Allah t'a honoré. » Le Prophète demande : « Comment le sais-tu ? » Elle répond qu'elle ne le sait pas. Il dit : « Je lui souhaite tout le bien de la part d'Allah. Par Allah, même si je suis le Messager d'Allah, je ne sais pas ce qui m'arrivera, ni ce qui vous arrivera. » Plus tard, elle voit en rêve une source qui coule pour Uthman, et le Prophète dit que ce sont ses bonnes actions.",
+  "explication": [
+   "Dans cette version, le Prophète dit qu'il ne sait pas ce qui arrivera « à lui ni à vous ».",
+   "Ce mot ressemble à celui du Coran, sourate 46, verset 9.",
+   "Le texte montre que même les plus pieux n'ont pas de certitude annoncée.",
+   "Le rêve final apporte de la consolation."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-6467",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6467,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Pas même moi, sauf par la miséricorde d'Allah",
+  "texte": "Aïcha rapporte que le Prophète a dit : « Faites de bonnes actions de façon correcte, sincère et modérée, et recevez la bonne nouvelle. Car ce ne sont pas les bonnes actions qui feront entrer quelqu'un au Paradis. » Les compagnons demandent : « Même toi, ô Messager d'Allah ? » Il répond : « Même moi, sauf si Allah me fait miséricorde et me pardonne. »",
+  "explication": [
+   "Ce hadith dit que personne n'entre au paradis grâce à ses seules œuvres.",
+   "Mahomet se place lui-même dans cette règle.",
+   "Tout dépend alors de la miséricorde de Dieu.",
+   "Pour un chrétien : c'est proche d'Éphésiens 2:8-9, mais ce hadith ne dit pas comment on est sûr de recevoir cette miséricorde."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-2817",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2817,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ni sauvé du feu par ses seules œuvres",
+  "texte": "Jabir rapporte que le Prophète a dit : « Aucun d'entre vous n'entrera au Paradis grâce à ses seules bonnes actions. Il ne sera pas sauvé du Feu non plus, pas même moi, mais seulement par la miséricorde d'Allah. »",
+  "explication": [
+   "Ce hadith ajoute au précédent : les œuvres ne sauvent pas non plus du feu.",
+   "Le Prophète se compte avec les autres.",
+   "Tout dépend de la miséricorde de Dieu.",
+   "Il rejoint Muslim, numéro 2816."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-6535",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6535,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le pont entre le paradis et l'enfer",
+  "texte": "Abu Said al-Khudri rapporte que le Prophète a dit : « Les croyants, après avoir été sauvés du Feu, seront arrêtés sur un pont entre le Paradis et l'Enfer. Ils régleront entre eux les injustices qu'ils se sont faites dans ce monde. Quand ils seront purifiés, on les laissera entrer au Paradis. Chacun connaîtra sa place au Paradis mieux qu'il ne connaissait sa maison dans ce monde. »",
+  "explication": [
+   "Ce texte parle d'une dernière étape avant le paradis.",
+   "Les croyants doivent d'abord se réconcilier entre eux.",
+   "Il est lié à l'idée d'un passage sur le pont, dont parle le Coran, sourate 19, verset 71.",
+   "Il montre que le chemin vers le paradis comporte encore des épreuves après la mort."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-6537",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6537,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Celui dont on examine le compte sera puni",
+  "texte": "Aïcha rapporte que le Prophète a dit : « Toute personne dont le compte sera examiné le Jour de la Résurrection sera perdue. » Elle demande : « Allah n'a-t-Il pas dit que celui qui reçoit son livre dans la main droite aura un jugement facile ? » Le Prophète répond : « Ce verset parle seulement de la présentation des comptes. Mais toute personne dont le compte sera examiné sera sûrement punie. »",
+  "explication": [
+   "Aïcha pose une vraie question sur un verset qui parle d'un jugement facile.",
+   "Le Prophète explique que ce « jugement facile » veut dire seulement que le livre est présenté.",
+   "Si Dieu examine tous les comptes en détail, personne ne peut tenir.",
+   "Ce hadith aide à comprendre la crainte du jugement chez les musulmans."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "tirmidhi-3747",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 3747,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les dix à qui le paradis est annoncé",
+  "texte": "Abdurrahman ibn Awf rapporte que le Messager d'Allah a dit : « Abu Bakr est au Paradis, Omar est au Paradis, Uthman est au Paradis, Ali est au Paradis, Talha est au Paradis, Az-Zubayr est au Paradis, Abdurrahman ibn Awf est au Paradis, Sad ibn Abi Waqqas est au Paradis, Said ibn Zayd est au Paradis, et Abu Ubayda ibn al-Jarrah est au Paradis. »",
+  "explication": [
+   "Ce hadith donne les noms de dix compagnons à qui le paradis est annoncé.",
+   "C'est une promesse faite à des personnes précises, pas à tous les croyants.",
+   "Il sert de réponse quand on dit que personne ne peut être sûr du paradis.",
+   "Les autres croyants ne reçoivent pas une telle assurance écrite."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique. Al-Albani et Ahmad Shakir : authentique (sahih)."
  },
  {
   "id": "bukhari-3432",
@@ -6132,6 +6217,50 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5554,
+  "theme": "Mahomet sacrifie deux béliers",
+  "texte": "Anas rapporte que le Messager d'Allah a sacrifié de sa propre main deux béliers cornus, de couleur noire et blanche.",
+  "explication": [
+   "Ce récit très court rapporte ce que faisait Mahomet le jour de la fête.",
+   "Il montre que le sacrifice du mouton à la Tabaski suit son exemple.",
+   "Les musulmans y voient un acte d'obéissance et de partage, non un paiement pour les péchés."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-5478",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5478,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6258",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6258,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6256",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6256,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1311",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1311,
   "theme": "À classer",
   "texte": "",
   "explication": [],
