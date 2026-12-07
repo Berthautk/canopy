@@ -253,7 +253,7 @@
     "id": "islam-3-8-mariages-mahomet",
     "debut": 2674,
     "fin": 2773,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/trois-femmes.webp"
    },
    {
@@ -262,7 +262,7 @@
     "id": "islam-3-9-mort-mahomet",
     "debut": 2774,
     "fin": 2849,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/croissant-mosquee.webp"
    }
   ]
@@ -277,7 +277,7 @@
     "id": "islam-4-1-allah-ses-noms-nom",
     "debut": 2854,
     "fin": 2949,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/croissant-mosquee.webp"
    },
    {
@@ -286,7 +286,7 @@
     "id": "islam-4-2-allah-il-dieu-bible",
     "debut": 2950,
     "fin": 3032,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/homme-soleil.webp"
    },
    {
@@ -313,7 +313,7 @@
     "id": "islam-4-5-fin-temps-mahdi-antechrist",
     "debut": 3215,
     "fin": 3292,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/croissant-mosquee.webp"
    },
    {
@@ -322,7 +322,7 @@
     "id": "islam-4-6-tombe-balance-pont",
     "debut": 3293,
     "fin": 3375,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/homme-soleil.webp"
    },
    {
@@ -331,7 +331,7 @@
     "id": "islam-4-7-paradis-enfer",
     "debut": 3376,
     "fin": 3473,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/quatre-filles.webp"
    }
   ]

@@ -1143,11 +1143,11 @@
             },
             {
               "titre": "Les mariages de Mahomet",
-              "id": null
+              "id": "islam-3-8-mariages-mahomet"
             },
             {
               "titre": "La mort de Mahomet",
-              "id": null
+              "id": "islam-3-9-mort-mahomet"
             }
           ],
           "enseignements": [
@@ -1157,7 +1157,9 @@
             "islam-3-4-mecque-persecution-exil-versets",
             "islam-3-5-voyage-nocturne-mecque-ciel",
             "islam-3-6-medine-prophete-devient-chef",
-            "islam-3-7-batailles-expeditions"
+            "islam-3-7-batailles-expeditions",
+            "islam-3-8-mariages-mahomet",
+            "islam-3-9-mort-mahomet"
           ]
         },
         {
@@ -1166,11 +1168,11 @@
           "plan": [
             {
               "titre": "Allah, ses 99 noms, et le nom qui manque",
-              "id": null
+              "id": "islam-4-1-allah-ses-noms-nom"
             },
             {
               "titre": "Allah est-il le Dieu de la Bible ?",
-              "id": null
+              "id": "islam-4-2-allah-il-dieu-bible"
             },
             {
               "titre": "Anges, djinns et le « compagnon » invisible",
@@ -1182,18 +1184,24 @@
             },
             {
               "titre": "La fin des temps : le Mahdi, l'Antéchrist et le retour de Jésus",
-              "id": null
+              "id": "islam-4-5-fin-temps-mahdi-antechrist"
             },
             {
               "titre": "La tombe, la balance et le pont",
-              "id": null
+              "id": "islam-4-6-tombe-balance-pont"
             },
             {
               "titre": "Le paradis et l'enfer",
-              "id": null
+              "id": "islam-4-7-paradis-enfer"
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-4-1-allah-ses-noms-nom",
+            "islam-4-2-allah-il-dieu-bible",
+            "islam-4-5-fin-temps-mahdi-antechrist",
+            "islam-4-6-tombe-balance-pont",
+            "islam-4-7-paradis-enfer"
+          ]
         },
         {
           "titre": "Partie 5 · La loi musulmane et la vie en société",
