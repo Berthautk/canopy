@@ -130,7 +130,7 @@
     "id": "islam-2-4-plusieurs-lectures-coran",
     "debut": 1523,
     "fin": 1588,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/coran-lanterne.webp"
    },
    {
@@ -139,7 +139,7 @@
     "id": "islam-2-5-abrogation-versets-disparus",
     "debut": 1589,
     "fin": 1687,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/filles-lisent.webp"
    },
    {
@@ -148,7 +148,7 @@
     "id": "islam-2-6-recits-plus-anciens-dans",
     "debut": 1688,
     "fin": 1790,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/mosquee-medine.webp"
    },
    {
@@ -157,7 +157,7 @@
     "id": "islam-2-7-hadiths-deuxieme-source-islam",
     "debut": 1791,
     "fin": 1899,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/livres-lanterne.webp"
    },
    {
@@ -166,7 +166,7 @@
     "id": "islam-2-8-sira-on-sait-vie",
     "debut": 1900,
     "fin": 1973,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/caravane-desert.webp"
    },
    {
@@ -175,7 +175,7 @@
     "id": "islam-2-9-savants-ecoles-droit",
     "debut": 1974,
     "fin": 2049,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/femme-ecole.webp"
    }
   ]

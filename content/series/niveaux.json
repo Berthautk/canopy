@@ -1074,30 +1074,37 @@
             },
             {
               "titre": "Plusieurs lectures du Coran",
-              "id": null
+              "id": "islam-2-4-plusieurs-lectures-coran"
             },
             {
               "titre": "L'abrogation et les versets disparus",
-              "id": null
+              "id": "islam-2-5-abrogation-versets-disparus"
             },
             {
               "titre": "Des récits plus anciens dans le Coran",
-              "id": null
+              "id": "islam-2-6-recits-plus-anciens-dans"
             },
             {
               "titre": "Les hadiths : la deuxième source de l'islam",
-              "id": null
+              "id": "islam-2-7-hadiths-deuxieme-source-islam"
             },
             {
               "titre": "La Sira : ce que l'on sait de la vie de Mahomet, et comment",
-              "id": null
+              "id": "islam-2-8-sira-on-sait-vie"
             },
             {
               "titre": "Les savants et les écoles de droit",
-              "id": null
+              "id": "islam-2-9-savants-ecoles-droit"
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-2-4-plusieurs-lectures-coran",
+            "islam-2-5-abrogation-versets-disparus",
+            "islam-2-6-recits-plus-anciens-dans",
+            "islam-2-7-hadiths-deuxieme-source-islam",
+            "islam-2-8-sira-on-sait-vie",
+            "islam-2-9-savants-ecoles-droit"
+          ]
         },
         {
           "titre": "Partie 3 · Mahomet selon ses propres sources",

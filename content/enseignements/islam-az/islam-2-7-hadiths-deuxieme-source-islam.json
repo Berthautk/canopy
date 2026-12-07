@@ -1,0 +1,427 @@
+{
+ "id": "islam-2-7-hadiths-deuxieme-source-islam",
+ "titre": "Les hadiths : la deuxième source de l'islam",
+ "serie": "L'islam de A à Z",
+ "theme": "Islam",
+ "auteur": "Yeshaya",
+ "resume": "Beaucoup de gestes et de lois de l'islam ne viennent pas du Coran, mais des hadiths. Cette leçon explique ce qu'est un hadith, comment il a été transmis, pourquoi on peut l'examiner avec soin, et ce que cela change pour un chrétien.",
+ "image": "/assets/islam/livres-lanterne.webp",
+ "verset_de_base": "1 Corinthiens 15:6",
+ "lecture_minutes": 19,
+ "objectifs": [
+  "Expliquer ce qu'est un hadith et pourquoi il pèse si lourd.",
+  "Distinguer la chaîne et le texte d'un hadith.",
+  "Savoir quand et comment les grands recueils ont été écrits.",
+  "Citer un hadith avec précision, et dire quand il est discuté."
+ ],
+ "introduction": "Beaucoup de gens pensent que l'islam, c'est le Coran. Mais demande à un musulman pourquoi il prie cinq fois par jour. Le plus souvent, la réponse ne viendra pas d'un verset. Elle viendra d'un récit sur la vie de Mahomet : un hadith. Ces récits règlent la prière, les toilettes, le mariage et même des peines très graves. Sans eux, l'islam que nous connaissons n'existerait pas. D'où viennent-ils ? Qui les a écrits, et quand ? Peut-on s'y fier ? Voici l'histoire, dans l'ordre, pour que tu puisses parler juste à ton voisin musulman.",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "Sans les hadiths, l'islam ne serait pas l'islam.",
+   "references": [
+    "Coran 59:7"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un livre ne suffit pas."
+    },
+    {
+     "texte": "Beaucoup de chrétiens pensent que l'islam, c'est le Coran, et rien d'autre. C'est une erreur. Le Coran est le premier livre. Mais il ne dit pas tout. Il ne dit pas combien de fois il faut prier, ni comment se tenir, ni quels mots dire à chaque geste. Pour cela, les musulmans se tournent vers une deuxième source : les hadiths."
+    },
+    {
+     "sous_titre": "Qu'est-ce qu'un hadith ?"
+    },
+    {
+     "texte": "Un hadith est un petit récit. Il rapporte une parole de Mahomet, une chose qu'il a faite, ou une chose qu'il a vue sans rien dire, ce qui veut dire qu'il l'a acceptée. Le mot veut dire « nouvelle », « récit ». L'ensemble de la manière de vivre de Mahomet s'appelle la sounna, ce qui veut dire « la route habituelle ». Les sunnites sont ceux qui suivent cette route. Le mot « sunnite » vient de là."
+    },
+    {
+     "sous_titre": "Pourquoi lui obéir ?"
+    },
+    {
+     "texte": "Les musulmans s'appuient sur le Coran lui-même. Il dit : « Prenez ce que le Messager vous donne ; et ce qu'il vous interdit, abstenez-vous-en » (Coran, sourate 59, verset 7). Il dit aussi : « Obéissez à Allah, et obéissez au Messager » (Coran, sourate 4, verset 59). Et encore : « Vous avez dans le Messager d'Allah un excellent modèle » (Coran, sourate 33, verset 21). Autrement dit : suivre Mahomet, c'est suivre Allah. Les hadiths deviennent donc presque aussi forts que le Coran."
+    },
+    {
+     "sous_titre": "Des exemples qui viennent des hadiths."
+    },
+    {
+     "texte": "Prenons la prière. Le Coran ordonne de prier, mais il ne donne pas le chiffre cinq. Ce chiffre vient d'un hadith. Mahomet raconte sa montée au ciel. Allah demande d'abord cinquante prières. Moïse lui dit de revenir demander moins, car son peuple ne pourra pas. À la fin, il reste cinq prières, qui valent cinquante (Bukhari, numéro 349). Retiens bien ceci : le nombre des prières repose sur un récit, pas sur un verset."
+    },
+    {
+     "sous_titre": "Même les gestes les plus simples."
+    },
+    {
+     "texte": "Les petits gestes du jour viennent aussi des hadiths. Anas raconte que, chaque fois que Mahomet allait aux toilettes, il disait : « Ô Allah, je cherche refuge auprès de Toi contre ce qui est mauvais et impur » (Bukhari, numéro 142). Un musulman répète encore cette prière aujourd'hui. Il le fait parce que le Prophète l'a faite. Autrement dit : un hadith peut régler la vie de chaque jour, jusque dans les détails que personne ne voit."
+    },
+    {
+     "sous_titre": "Quand le hadith ajoute au Coran."
+    },
+    {
+     "texte": "Autre exemple, plus grave. Le Coran punit l'adultère de cent coups de fouet : « Fouettez-les chacun de cent coups de fouet » (Coran, sourate 24, verset 2). Mais dans la loi musulmane, l'homme et la femme mariés qui commettent l'adultère sont lapidés, c'est-à-dire tués à coups de pierres. Cette peine vient des hadiths. Le calife Omar affirme qu'elle était écrite dans le Livre, puis qu'on l'a oubliée (Muslim, numéro 1691). Autrement dit : ici, le hadith ajoute une peine que le Coran ne donne pas."
+    },
+    {
+     "texte": "Il en va de même pour la peine de mort contre celui qui quitte l'islam. On la trouve dans un hadith : « Celui qui change de religion, tuez-le » (Bukhari, numéro 6922). Nous en avons vu les suites dans la leçon sur la propagation de l'islam. Le verset « pas de contrainte en religion » ne suffit pas à l'arrêter, parce que le hadith est une source à part."
+    }
+   ],
+   "image": "/assets/islam/coran-pupitre.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Un hadith a deux parties.",
+   "references": [
+    "Coran 16:44"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "La chaîne et le texte."
+    },
+    {
+     "texte": "Chaque hadith est fait de deux parties. La première s'appelle la chaîne, en arabe l'isnad. C'est la liste des personnes qui ont passé le récit, l'une après l'autre, jusqu'à Mahomet. La seconde s'appelle le texte, en arabe le matn. C'est le contenu du récit. Pense à un message qui passe de bouche en bouche dans un village. On veut savoir qui l'a dit, et à qui il l'a dit. Si un maillon est douteux, tout le message devient douteux."
+    },
+    {
+     "sous_titre": "Un exemple : le premier hadith de Bukhari."
+    },
+    {
+     "texte": "Le tout premier hadith du recueil de Bukhari dit : « La récompense des actions dépend des intentions, et chacun sera récompensé selon son intention » (Bukhari, numéro 1). Sa chaîne remonte ainsi. Bukhari l'a reçu d'al-Humaydi, qui l'a reçu de Sufyan, qui l'a reçu de Yahya ibn Said, qui l'a reçu de Muhammad ibn Ibrahim, qui l'a reçu d'Alqama, qui l'a reçu d'Omar. Omar dit : « J'ai entendu le Messager d'Allah dire... »"
+    },
+    {
+     "sous_titre": "Une surprise."
+    },
+    {
+     "texte": "Selon les savants du hadith, ce récit très célèbre n'a été transmis au début que par une seule personne à chaque étape. Omar seul, puis Alqama seul, puis Muhammad ibn Ibrahim seul, puis Yahya ibn Said. Ce n'est qu'à partir de Yahya que beaucoup de gens le rapportent. Pourtant les savants le tiennent pour authentique, à cause de l'honnêteté de ceux qui l'ont passé. Autrement dit : ce qui compte pour eux, ce n'est pas le nombre de témoins, c'est la valeur de chacun."
+    },
+    {
+     "sous_titre": "Pourquoi cette méthode ?"
+    },
+    {
+     "texte": "Cette méthode est ingénieuse. Elle montre que les savants musulmans voulaient contrôler leurs sources. Mais elle a une limite. Une chaîne est une liste de noms écrite plus tard. Quand on la lit, on ne voit pas les gens. On doit faire confiance à ceux qui ont écrit leurs noms. Nous y reviendrons à la fin de cette leçon."
+    }
+   ],
+   "image": "/assets/islam/coran-lanterne.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Mahomet a-t-il permis d'écrire ses paroles ?",
+   "references": [
+    "Coran 53:3"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Une interdiction."
+    },
+    {
+     "texte": "Voici un fait qui étonne. Pendant longtemps, on n'a presque rien écrit. Un hadith rapporte cette parole de Mahomet : « Ne notez rien de ce que je dis, et celui qui a écrit quelque chose de moi en dehors du Coran, qu'il l'efface » (Muslim, numéro 3004). La raison est claire : on ne voulait pas mélanger le Coran et les paroles du Prophète."
+    },
+    {
+     "sous_titre": "Une permission."
+    },
+    {
+     "texte": "Mais d'autres hadiths disent le contraire. Abdallah ibn Amr écrivait tout ce qu'il entendait. Des gens de La Mecque l'ont arrêté en disant : le Prophète est un homme, il parle quand il est en colère comme quand il est content. Mahomet a montré sa bouche du doigt et lui a dit : « Écris ! Par Celui qui détient mon âme dans Sa main, il n'en sort que la vérité » (Abu Dawud, numéro 3646). Un autre compagnon, Abu Huraira, reconnaît qu'Abdallah en savait plus que lui, car lui-même n'écrivait pas (Bukhari, numéro 113)."
+    },
+    {
+     "sous_titre": "Comment les savants expliquent."
+    },
+    {
+     "texte": "Les savants disent que l'interdiction est venue au début, et que la permission est venue ensuite. Ils s'appuient aussi sur le Coran : « Il ne prononce rien sous l'effet de la passion. Ce n'est rien d'autre qu'une révélation » (Coran, sourate 53, versets 3 et 4). Pour eux, tout ce que dit Mahomet est donc inspiré. Cela donne aux hadiths un poids énorme."
+    },
+    {
+     "sous_titre": "Un point à garder."
+    },
+    {
+     "texte": "Pourtant, retiens ceci. Aucun de ces récits ne nous dit lequel est venu en premier. L'ordre « interdiction, puis permission » est une explication des savants. Elle est possible, mais elle est discutée. Ce qui est sûr, c'est que, pendant longtemps, les hadiths ont surtout passé de bouche en oreille. Et ce qui passe de bouche en oreille pendant cent ans change facilement."
+    }
+   ],
+   "image": "/assets/islam/hajj-kaaba.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Les grands livres, deux siècles plus tard.",
+   "references": [
+    "Jean 20:31"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Quand les hadiths ont été rassemblés."
+    },
+    {
+     "texte": "Mahomet est mort en 632. Les grands recueils de hadiths ont été rassemblés surtout aux huitième et neuvième siècles. Ils viennent donc de cent à deux cent cinquante ans après lui. Les sunnites tiennent six livres pour les plus importants. Ce sont le Sahih de Bukhari, mort en 870, et le Sahih de Muslim, mort en 875. Puis viennent Abu Dawud, mort en 889, Tirmidhi, mort en 892, Nasaï, mort en 915, et Ibn Majah, mort en 887."
+    },
+    {
+     "sous_titre": "D'autres livres anciens."
+    },
+    {
+     "texte": "Il faut ajouter le Muwatta de l'imam Malik, mort en 795, qui est plus ancien. Il faut aussi nommer le Musnad de l'imam Ahmad, mort en 855, qui est immense. Les deux premiers livres, Bukhari et Muslim, sont ceux que les sunnites estiment le plus. Pour eux, ce sont les livres les plus sûrs après le Coran."
+    },
+    {
+     "sous_titre": "Un tri énorme."
+    },
+    {
+     "texte": "Selon la tradition, Bukhari connaissait environ six cent mille récits. Il n'en a gardé que quelques milliers. Cela montre une chose : il savait que la plupart des récits qui circulaient n'étaient pas sûrs. Mais cela montre aussi autre chose. Si seulement une petite partie est gardée, la grande majorité de ce qui circulait était faux ou douteux. On peut donc se demander combien de faux ont pu passer à travers."
+    },
+    {
+     "sous_titre": "Les faux hadiths."
+    },
+    {
+     "texte": "Les savants musulmans eux-mêmes le disent : on a inventé beaucoup de hadiths. On les a inventés pour soutenir un parti politique, une école, une famille, ou même pour pousser les gens à la piété. Mahomet aurait lui-même averti : « Celui qui ment intentionnellement à mon sujet, qu'il prenne sa place en Enfer » (Bukhari, numéro 107). Les savants tiennent ce hadith pour l'un des mieux transmis de tous. Il prouve que le danger du mensonge était connu très tôt. Si on avait besoin de cet avertissement, c'est qu'on mentait déjà."
+    }
+   ],
+   "image": "/assets/islam/mosquee-medine.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Comment on trie les hadiths.",
+   "references": [
+    "Luc 1:1-4"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Une science du tri."
+    },
+    {
+     "texte": "Les savants ont créé une vraie science pour juger les hadiths. Elle regarde surtout la chaîne. Chaque personne était-elle honnête ? Avait-elle une bonne mémoire ? A-t-elle vraiment rencontré celui dont elle dit avoir reçu le récit ? Si une seule réponse est mauvaise, le hadith perd de sa valeur."
+    },
+    {
+     "sous_titre": "Quatre classes."
+    },
+    {
+     "texte": "Les savants rangent les hadiths en quatre grandes classes. Le hadith sahih est authentique. Le hadith hasan est bon, acceptable. Le hadith daif est faible. Le hadith mawdu est inventé. Un récit transmis par un très grand nombre de personnes à chaque génération s'appelle mutawatir. Il y en a très peu."
+    },
+    {
+     "sous_titre": "Les savants ne sont pas toujours d'accord."
+    },
+    {
+     "texte": "Même les livres de Bukhari et de Muslim ont été critiqués. Un savant ancien, ad-Daraqutni, a contesté un certain nombre de leurs récits : de cent dix à deux cents, selon la manière de compter. Plus près de nous, le savant al-Albani, mort en 1999, a revu les hadiths des autres recueils. Il en a déclaré beaucoup faibles. Un même hadith peut donc être « authentique » pour un savant et « faible » pour un autre. Cela veut dire qu'aucun chrétien ne doit dire « ce hadith est sûr » sans regarder qui l'a jugé."
+    },
+    {
+     "sous_titre": "Le hadith qudsi."
+    },
+    {
+     "texte": "Il existe une catégorie à part : le hadith qudsi, ce qui veut dire « saint ». Mahomet y rapporte une parole d'Allah. Mais cette parole ne fait pas partie du Coran. Un exemple se trouve dans le hadith sur le jeûne : « Allah a dit : Toutes les actions des fils d'Adam sont pour eux, sauf le jeûne qui est pour Moi » (Bukhari, numéro 1904). Autrement dit : Allah parle, mais ce n'est pas le Coran."
+    },
+    {
+     "sous_titre": "Attention aux numéros."
+    },
+    {
+     "texte": "Un même hadith peut porter des numéros différents selon l'édition du livre. Dans cette série, nous suivons la numérotation du site sunnah.com, très répandu. Si un numéro ne correspond pas dans ton livre, cherche le hadith par son texte."
+    }
+   ],
+   "image": "/assets/islam/enfant-coran.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Les hadiths et l'Évangile : une différence de temps.",
+   "references": [
+    "1 Corinthiens 15:6"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un contrôle difficile."
+    },
+    {
+     "texte": "Reprenons les faits. Entre la mort de Mahomet et les grands recueils, il y a cent à deux cent cinquante ans. Quand Bukhari travaille, tous les témoins sont morts depuis très longtemps. Il ne peut pas aller leur demander. Il doit juger des listes de noms. C'est une méthode sérieuse, mais elle reste un jugement sur des noms, pas une rencontre avec des témoins."
+    },
+    {
+     "sous_titre": "Deux idées de chercheurs."
+    },
+    {
+     "texte": "Des chercheurs occidentaux, comme Ignaz Goldziher et Joseph Schacht, ont pensé qu'une grande partie des hadiths est née plus tard, au fil des débats des savants. Ils disent que les chaînes ont pu être inventées pour donner du poids à des opinions. D'autres chercheurs, dont des musulmans, répondent que l'écriture a commencé très tôt. Ils citent le cas d'Abdallah ibn Amr. Nous ne pouvons pas trancher ici. Disons que le débat est ouvert, et que les savants musulmans sérieux eux-mêmes reconnaissent beaucoup de faux."
+    },
+    {
+     "sous_titre": "Ceux qui disent : le Coran suffit."
+    },
+    {
+     "texte": "Il existe même des musulmans, peu nombreux, qu'on appelle parfois coranistes. Ils rejettent les hadiths et disent que le Coran seul suffit. La grande majorité des musulmans pensent le contraire. Mais ce petit groupe montre que la question n'est pas simple, même chez eux."
+    },
+    {
+     "sous_titre": "Et l'Évangile ?"
+    },
+    {
+     "texte": "Le chrétien peut remarquer une différence de temps. Les Évangiles sont écrits quelques dizaines d'années après Jésus, quand beaucoup de témoins vivent encore. Les lettres de Paul sont plus anciennes encore. Paul écrit vers l'an 55 que Jésus ressuscité est apparu à plus de cinq cents frères à la fois, « dont la plupart sont encore vivants » (1 Corinthiens 15:6). Autrement dit : allez leur demander. Un livre qui invite à vérifier auprès des témoins ne ressemble pas à un livre rassemblé quand tous les témoins sont partis."
+    },
+    {
+     "sous_titre": "Ne pas aller trop loin."
+    },
+    {
+     "texte": "Attention. Cela ne veut pas dire que tous les hadiths sont faux. Beaucoup contiennent sans doute des souvenirs réels. Cela veut dire que, pour un chrétien, il faut parler avec précision : citer, vérifier, et dire quand un point est discuté. C'est la meilleure manière de rester crédible. Et c'est aussi une marque de respect envers la personne qui t'écoute."
+    }
+   ],
+   "image": "/assets/islam/homme-soleil.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Pour le chrétien.",
+   "references": [
+    "1 Pierre 3:15"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Cite juste."
+    },
+    {
+     "texte": "Quand tu cites un hadith, donne le recueil et le numéro. Dis aussi s'il est discuté. Un musulman respectera ton honnêteté. Et il verra que tu as lu, que tu ne répètes pas une rumeur. Ne dis jamais « le Coran dit » quand c'est un hadith qui le dit. Beaucoup de musulmans font cette différence avec soin."
+    },
+    {
+     "sous_titre": "Utilise la rubrique Hadiths de l'application."
+    },
+    {
+     "texte": "Tu y trouveras des hadiths très connus, avec leur référence, pour pouvoir les vérifier toi-même. Les liens bleus dans ces leçons t'y conduisent. Lis le texte entier. Ne te contente jamais d'une phrase prise seule."
+    },
+    {
+     "sous_titre": "Garde de la compassion."
+    },
+    {
+     "texte": "Beaucoup de musulmans reçoivent les hadiths comme la voix de leur prophète. Ils ne les ont pas choisis. Ils ont reçu une route toute tracée, avec beaucoup de règles, et ils essaient d'y rester fidèles. Cela demande des efforts, et parfois cela pèse lourd. Aie de la compassion pour eux."
+    },
+    {
+     "sous_titre": "Montre un témoin vivant."
+    },
+    {
+     "texte": "La différence que nous avons vue n'est pas là pour gagner une dispute. Elle est là pour te donner de la joie. Ta foi repose sur des témoins qui ont vu Jésus vivant, qui ont mangé avec lui, et qui ont écrit pour nous. Notre mission n'est pas de faire connaître « Dieu », car tout le monde pense déjà le connaître. Elle est de faire connaître Jésus, pour que les gens le reçoivent dans leur vie."
+    },
+    {
+     "verset": "1 Corinthiens 15:3-6"
+    },
+    {
+     "verset": "1 Pierre 3:15"
+    }
+   ],
+   "image": "/assets/islam/homme-fille.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Les musulmans sincères",
+   "texte": "Prions afin que les musulmans qui cherchent la vérité rencontrent Jésus, le témoin vivant (Jean 14:6)."
+  },
+  {
+   "titre": "Notre parole",
+   "texte": "Prions afin que nous parlions avec exactitude et avec amour (Éphésiens 4:15)."
+  },
+  {
+   "titre": "Notre foi",
+   "texte": "Prions afin que notre foi reste appuyée sur les témoins de Jésus et sur sa Parole (1 Corinthiens 15:3-6)."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Qu'est-ce qu'un hadith ?",
+   "choix": [
+    "Un verset du Coran",
+    "Un récit d'une parole ou d'un acte de Mahomet",
+    "Un nom de Dieu"
+   ],
+   "reponse": 1,
+   "explication": "Un hadith rapporte ce que Mahomet a dit, fait ou approuvé.",
+   "section": "1"
+  },
+  {
+   "question": "D'où vient le nombre de cinq prières par jour ?",
+   "choix": [
+    "D'un verset précis du Coran",
+    "D'un hadith",
+    "D'une décision des califes"
+   ],
+   "reponse": 1,
+   "explication": "Le Coran ordonne de prier, mais le chiffre cinq vient d'un hadith (Bukhari, numéro 349).",
+   "section": "1"
+  },
+  {
+   "question": "Pour quelle peine le hadith ajoute-t-il quelque chose au Coran ?",
+   "choix": [
+    "La lapidation pour l'adultère de personnes mariées",
+    "Le jeûne du Ramadan",
+    "Le pèlerinage"
+   ],
+   "reponse": 0,
+   "explication": "Le Coran donne cent coups de fouet (sourate 24, verset 2). La lapidation vient des hadiths (Muslim, numéro 1691).",
+   "section": "1"
+  },
+  {
+   "question": "Comment s'appelle la liste de ceux qui ont transmis un hadith ?",
+   "choix": [
+    "Le matn",
+    "L'isnad",
+    "La sounna"
+   ],
+   "reponse": 1,
+   "explication": "L'isnad est la chaîne. Le matn est le texte.",
+   "section": "2"
+  },
+  {
+   "question": "Que dit le premier hadith du recueil de Bukhari ?",
+   "choix": [
+    "Les actions dépendent des intentions",
+    "Il faut jeûner",
+    "Il faut voyager"
+   ],
+   "reponse": 0,
+   "explication": "Bukhari, numéro 1 : la récompense des actions dépend des intentions.",
+   "section": "2"
+  },
+  {
+   "question": "Que dit Muslim, numéro 3004, au sujet de l'écriture des paroles de Mahomet ?",
+   "choix": [
+    "Il faut tout écrire",
+    "Ne rien noter en dehors du Coran",
+    "Il faut écrire seulement la nuit"
+   ],
+   "reponse": 1,
+   "explication": "Ce hadith interdit de noter autre chose que le Coran. D'autres récits donnent une permission.",
+   "section": "3"
+  },
+  {
+   "question": "Quand ont été rassemblés les grands recueils de hadiths ?",
+   "choix": [
+    "Du vivant de Mahomet",
+    "Surtout aux huitième et neuvième siècles",
+    "Au vingtième siècle"
+   ],
+   "reponse": 1,
+   "explication": "Ils ont été rassemblés cent à deux cent cinquante ans après la mort de Mahomet.",
+   "section": "4"
+  },
+  {
+   "question": "Quels sont les deux recueils les plus estimés des sunnites ?",
+   "choix": [
+    "Bukhari et Muslim",
+    "Tirmidhi et Nasaï",
+    "Malik et Ahmad"
+   ],
+   "reponse": 0,
+   "explication": "Bukhari et Muslim sont tenus pour les livres les plus sûrs après le Coran.",
+   "section": "4"
+  },
+  {
+   "question": "Que veut dire « hadith daif » ?",
+   "choix": [
+    "Authentique",
+    "Faible",
+    "Inventé"
+   ],
+   "reponse": 1,
+   "explication": "Daif veut dire faible. Mawdu veut dire inventé. Sahih veut dire authentique.",
+   "section": "5"
+  },
+  {
+   "question": "Que montre l'avertissement « Celui qui ment à mon sujet... » (Bukhari, numéro 107) ?",
+   "choix": [
+    "Que le danger du mensonge sur Mahomet était connu très tôt",
+    "Que tous les hadiths sont faux",
+    "Que les hadiths n'existent pas"
+   ],
+   "reponse": 0,
+   "explication": "Si on a eu besoin de cet avertissement, c'est qu'on inventait déjà des récits.",
+   "section": "4"
+  }
+ ],
+ "devoir": [
+  "Écris en deux colonnes ce que le Coran dit sur la prière et ce que les hadiths ajoutent.",
+  "Lis 1 Corinthiens 15:3-8 et note combien de témoins sont cités.",
+  "Demande à un voisin musulman comment il a appris à prier, et écoute sans l'interrompre.",
+  "Prie pour qu'un musulman de ton entourage rencontre Jésus."
+ ],
+ "prieres_liees": [],
+ "source": "Enseignement rédigé pour Yeshaya à partir des textes musulmans (Coran, hadiths, biographie de Mahomet), citations vérifiées, à relire par un pasteur.",
+ "date_ajout": "2026-12-06",
+ "relu": false
+}

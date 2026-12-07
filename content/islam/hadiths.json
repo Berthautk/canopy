@@ -305,9 +305,14 @@
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4992,
   "theme": "Les sept façons de réciter",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "texte": "Omar entend Hicham réciter la sourate 25 d'une autre façon que celle que Mahomet lui avait apprise. Furieux, il le saisit par le vêtement et l'amène devant Mahomet. Mahomet fait réciter les deux hommes. Il dit à chacun : « Elle a été révélée ainsi. » Puis il ajoute : « Ce Coran a été révélé selon sept façons. Récitez celle qui vous est la plus facile. »",
+  "explication": [
+   "Ce récit est la base des « sept manières » (ahruf) dont parlent les savants.",
+   "Mahomet ne dit pas qu'un des deux se trompe : il approuve les deux récitations.",
+   "Les savants ne sont pas d'accord sur le sens exact de « sept manières » : dialectes, variantes de mots, ou chiffre qui veut dire « plusieurs ».",
+   "Ce hadith montre que le Coran a d'abord été une récitation vivante."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2664",
@@ -612,7 +617,7 @@
    "Il s'agit d'une demande de pardon, en une phrase.",
    "Il montre que chaque moment de la journée est vécu devant Dieu."
   ],
-  "authenticite": "Al-Albani : authentique (sahih). Muhyi al-Din Abdul Hamid : authentique (sahih). Shuaib Al-Arnaut : authentique (sahih). Zubair Ali Zai : chaîne authentique (sahih)."
+  "authenticite": "Al-Albani : authentique (sahih). Muhyi al-Din Abdul Hamid : authentique (sahih). Zubair Ali Zai : chaîne authentique (sahih)."
  },
  {
   "id": "bukhari-168",
@@ -1263,7 +1268,7 @@
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5558,
   "theme": "Mahomet égorge deux béliers",
-  "texte": "Anas raconte que le Prophète a égorgé deux béliers, l'un noir et l'autre blanc, en guise de sacrifice. Il les a vus, il a posé son pied sur le côté de chacun, a prononcé le nom d'Allah, puis a dit « Allah est plus grand ». Il les a égorgés de ses mains.",
+  "texte": "Anas raconte que le Prophète a égorgé deux béliers, l'un noir et blanc, en guise de sacrifice. Anas dit l'avoir vu poser le pied sur le côté de chacun, prononcer le nom d'Allah et dire « Allah est plus grand ». Puis il les a égorgés de ses propres mains.",
   "explication": [
    "Ce récit montre Mahomet accomplissant le sacrifice de la fête.",
    "Il dit le nom d'Allah et « Allah est plus grand » avant d'égorger.",
@@ -2335,5 +2340,267 @@
    "Les savants jugent ce hadith authentique ou faible, selon les cas."
   ],
   "authenticite": "Jugé authentique par Al-Albani et par Muhammad Muhyi Al-Din Abdul Hamid, et jugé faible par Zubair Ali Zai."
+ },
+ {
+  "id": "bukhari-6922",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6922,
+  "theme": "La peine de mort pour celui qui quitte l'islam",
+  "texte": "Ikrima raconte qu'on a amené à Ali des gens qu'il a brûlés. Ibn Abbas a dit qu'il ne les aurait pas brûlés, car le Prophète a interdit de punir par le feu. Il les aurait tués, car le Prophète a dit : « Celui qui change de religion, tuez-le. »",
+  "explication": [
+   "Ce récit est la base de la peine de mort pour l'apostat, c'est-à-dire celui qui quitte l'islam.",
+   "Il est rapporté par Ibn Abbas, un cousin de Mahomet.",
+   "Le même récit dit que le feu est interdit comme punition.",
+   "Le Coran ne donne pas cette peine dans un verset précis : elle vient du hadith."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
+ },
+ {
+  "id": "bukhari-107",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 107,
+  "theme": "Mentir sur le Prophète",
+  "texte": "Abdallah demande à son père az-Zubayr pourquoi il rapporte moins de hadiths que d'autres. Az-Zubayr répond qu'il était toujours avec le Prophète et qu'il l'a entendu dire : « Celui qui ment exprès à mon sujet, qu'il prenne sa place en Enfer. »",
+  "explication": [
+   "Ce récit montre une grande prudence : az-Zubayr préfère parler peu pour ne pas se tromper.",
+   "L'avertissement de Mahomet est connu par un très grand nombre de chaînes.",
+   "Il montre que le mensonge sur le Prophète était un danger dès les premiers temps."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
+ },
+ {
+  "id": "bukhari-113",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 113,
+  "theme": "Abdallah ibn Amr écrivait les hadiths",
+  "texte": "Abu Huraira dit qu'aucun compagnon du Prophète n'a rapporté plus de hadiths que lui, sauf Abdallah ibn Amr, car celui-ci écrivait et lui-même n'écrivait pas.",
+  "explication": [
+   "Ce récit montre qu'au moins un compagnon mettait les paroles de Mahomet par écrit.",
+   "Il est cité pour répondre à ceux qui disent que tout se transmettait seulement par la bouche.",
+   "Il s'oppose à un autre hadith qui interdit d'écrire (Muslim 3004)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
+ },
+ {
+  "id": "muslim-3004",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 3004,
+  "theme": "Écrire les paroles du Prophète : interdit ?",
+  "texte": "Abu Said al-Khudri rapporte que le Prophète a dit : « Ne notez rien de moi. Celui qui a écrit autre chose que le Coran, qu'il l'efface. Racontez ce que vous entendez de moi, cela ne pose pas de problème. Mais celui qui me prête un mensonge, qu'il prenne sa place en Enfer. »",
+  "explication": [
+   "Ce récit interdit de noter les paroles de Mahomet en dehors du Coran.",
+   "La raison donnée par les savants : ne pas mélanger le Coran et les hadiths.",
+   "Dans le même récit, il permet de raconter de bouche ce que l'on a entendu.",
+   "D'autres récits permettent d'écrire (Abu Dawud 3646)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Muslim)."
+ },
+ {
+  "id": "abudawud-3646",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3646,
+  "theme": "Le Prophète permet d'écrire",
+  "texte": "Abdallah ibn Amr écrivait tout ce qu'il entendait du Prophète, pour le retenir. Des gens de Quraych l'ont arrêté en lui disant que le Prophète est un homme qui parle dans la colère comme dans la joie. Il a donc cessé d'écrire. Il en a parlé au Prophète, qui a montré sa bouche du doigt et a dit : « Écris ! Il n'en sort que la vérité. »",
+  "explication": [
+   "Ce récit donne la permission d'écrire, contre l'interdiction de Muslim 3004.",
+   "Les savants disent que la permission est venue après l'interdiction. Cet ordre n'est pas certain.",
+   "Mahomet dit que tout ce qui sort de sa bouche est vrai, ce qui donne beaucoup de poids aux hadiths."
+  ],
+  "authenticite": "Les savants Al-Albani et Zubair Ali Zai le jugent authentique (sahih)."
+ },
+ {
+  "id": "muslim-1691",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1691,
+  "theme": "Le verset de la lapidation selon Omar",
+  "texte": "Ibn Abbas rapporte qu'Omar est monté sur la chaire du Prophète et a dit que le verset de la lapidation faisait partie de ce qui avait été révélé. Le Prophète a lapidé, et après lui on a lapidé aussi. Omar craint qu'on l'oublie et qu'on dise qu'il n'est pas dans le Livre d'Allah.",
+  "explication": [
+   "La lapidation est la peine de mort par jets de pierres, pour l'adultère de personnes mariées.",
+   "Le Coran donne seulement cent coups de fouet (sourate 24, verset 2).",
+   "Omar dit qu'un verset de lapidation existait, mais il n'est plus dans le Coran actuel.",
+   "Le même numéro contient aussi un récit où un homme est lapidé après avoir avoué."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Muslim)."
+ },
+ {
+  "id": "bukhari-3043",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3043,
+  "theme": "Le jugement de Saad sur les Banu Qurayza",
+  "texte": "Abu Said al-Khudri raconte que les Banu Qurayza ont accepté le jugement de Saad. Le Prophète l'a fait venir. Saad a dit : « Que leurs guerriers soient tués, et que leurs enfants et leurs femmes soient faits prisonniers. » Le Prophète a dit qu'il avait jugé selon le jugement du Roi.",
+  "explication": [
+   "Les Banu Qurayza étaient une tribu juive de Médine, assiégée après la bataille de la Tranchée.",
+   "Le verset 33:26 y fait allusion sans donner de chiffre.",
+   "Le nombre de tués (six à neuf cents) vient de la biographie d'Ibn Ishaq, pas de ce hadith.",
+   "Ce récit est plus ancien que la biographie, mais ce sont deux sources différentes."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
+ },
+ {
+  "id": "muslim-2003",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2003,
+  "theme": "Tout ce qui enivre est interdit",
+  "texte": "Ibn Omar rapporte que le Prophète a dit : « Tout ce qui enivre est du khamr, et tout ce qui enivre est interdit. Celui qui boit du vin dans ce monde, meurt sans se repentir, n'en boira pas dans l'au-delà. »",
+  "explication": [
+   "Le mot khamr veut dire vin.",
+   "Ce récit étend l'interdit du vin à toute boisson qui enivre.",
+   "Les savants s'en servent pour le raisonnement par comparaison (qiyas)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Muslim)."
+ },
+ {
+  "id": "abudawud-3592",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 3592,
+  "theme": "Le raisonnement de Muadh ibn Jabal",
+  "texte": "Des compagnons de Muadh racontent que le Prophète l'a envoyé au Yémen. Il lui a demandé comment il jugerait. Muadh a répondu : d'après le Livre d'Allah, puis d'après la sounna, puis en faisant tout son possible pour former son opinion. Le Prophète s'est réjoui.",
+  "explication": [
+   "Ce récit est souvent cité pour justifier l'effort de réflexion (ijtihad).",
+   "Les compagnons qui le rapportent ne sont pas nommés.",
+   "Le savant al-Albani le juge faible : il ne peut donc pas servir de preuve sûre."
+  ],
+  "authenticite": "Al-Albani et Zubair Ali Zai le jugent faible (daif)."
+ },
+ {
+  "id": "bukhari-740",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 740,
+  "theme": "La main droite sur la main gauche dans la prière",
+  "texte": "Sahl ibn Saad dit qu'on ordonnait aux gens de mettre la main droite sur l'avant-bras gauche dans la prière. Abu Hazim dit qu'il savait que l'ordre venait du Prophète.",
+  "explication": [
+   "Ce récit est la base du geste de croiser les mains dans la prière.",
+   "Il dit « on ordonnait » sans nommer qui, et la source est déduite par Abu Hazim.",
+   "Certaines écoles, comme l'école malikite, pratiquent aussi les bras le long du corps."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
+ },
+ {
+  "id": "bukhari-7352",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7352,
+  "theme": "La récompense du juge qui cherche honnêtement",
+  "texte": "Amr ibn al-As rapporte que le Prophète a dit : si un juge rend un verdict selon sa meilleure connaissance et qu'il a raison, il aura double récompense. S'il se trompe, il aura quand même une récompense.",
+  "explication": [
+   "Ce récit parle du juge qui fait un effort de réflexion (ijtihad).",
+   "Il explique pourquoi les écoles de droit se respectent malgré leurs différences.",
+   "Il montre aussi qu'un savant peut se tromper sans être puni."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
+ },
+ {
+  "id": "bukhari-5038",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5038,
+  "theme": "Mahomet oublie des versets",
+  "texte": "Mahomet entend un homme réciter le Coran pendant la nuit. Il dit : « Que Dieu lui fasse miséricorde. Il m'a rappelé tels et tels versets de telles et telles sourates que j'avais oubliés. »",
+  "explication": [
+   "Ce hadith montre que, selon les textes, le Prophète lui-même pouvait oublier des versets.",
+   "Les savants le rapprochent de Coran 2:106 et 87:6-7, où il est question de versets « oubliés » par la volonté de Dieu.",
+   "Il aide à comprendre pourquoi l'idée de versets oubliés ou retirés n'est pas étrange pour les savants musulmans."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4530",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4530,
+  "theme": "Un verset abrogé qui reste dans le Coran",
+  "texte": "Ibn az-Zubayr dit au calife Othman, pendant qu'on copie le Coran : « Ce verset de la sourate 2 (verset 240) a été abrogé par un autre. Pourquoi l'écris-tu ? » Othman répond : « Laisse-le, fils de mon frère. Je ne changerai rien de sa place. »",
+  "explication": [
+   "Il s'agit du verset sur la veuve à qui l'on doit un an d'entretien (2:240).",
+   "Selon ce récit, ce verset a été remplacé par celui qui fixe l'attente à quatre mois et dix jours (2:234).",
+   "Le verset qui remplace est placé avant le verset remplacé : l'ordre du livre n'est donc pas l'ordre du temps.",
+   "Othman laisse le verset à sa place : une règle abrogée peut rester écrite dans le Coran."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-1452",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1452,
+  "theme": "Le verset des tétées, selon Aïcha",
+  "texte": "Aïcha raconte qu'il avait été révélé dans le Coran : « dix tétées claires rendent le mariage interdit. » Ensuite, cela a été remplacé par « cinq tétées ». Elle ajoute que Mahomet est mort alors que ces paroles étaient encore récitées comme faisant partie du Coran.",
+  "explication": [
+   "Dans l'islam, deux enfants nourris au sein par la même femme ne peuvent pas se marier.",
+   "Le hadith dit combien de tétées sont nécessaires, et il parle d'un verset qui n'est plus dans le Coran actuel.",
+   "Selon Aïcha, ce verset était encore récité à la mort de Mahomet.",
+   "Les savants expliquent que le retrait de ce verset était récent. Ils discutent encore du nombre de tétées."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-1050",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1050,
+  "theme": "Une sourate oubliée",
+  "texte": "Abu Musa al-Ashari parle à trois cents récitants de Bassora. Il leur dit : « Nous récitions une sourate qui ressemblait en longueur et en sévérité à la sourate 9. Je l'ai oubliée, sauf ceci : si le fils d'Adam avait deux vallées pleines de richesses, il en voudrait une troisième. Rien ne remplit le ventre du fils d'Adam sauf la terre. » Il cite aussi un second passage d'une autre sourate oubliée.",
+  "explication": [
+   "Ce passage ne se trouve pas dans le Coran actuel.",
+   "La sourate 9 est l'une des plus longues du Coran : la sourate oubliée aurait été longue elle aussi.",
+   "Les savants musulmans y voient un cas de texte retiré par la volonté de Dieu (Coran 87:6-7).",
+   "Une phrase proche est aussi rapportée comme parole de Mahomet dans d'autres hadiths."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4095",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4095,
+  "theme": "Le verset de Bir Maouna",
+  "texte": "Mahomet invoque pendant trente jours le malheur sur les tribus qui ont tué ses compagnons au puits de Bir Maouna. Anas dit : « Dieu a révélé un verset du Coran au sujet de ces musulmans tués, et nous l'avons récité jusqu'à ce qu'il soit ensuite abrogé. » Le verset disait : « Informez notre peuple que nous avons rencontré notre Seigneur, qu'Il est satisfait de nous et que nous sommes satisfaits de Lui. »",
+  "explication": [
+   "Soixante-dix récitants du Coran avaient été tués par trahison.",
+   "Selon Anas, un verset a été révélé à leur sujet, puis retiré.",
+   "Ce verset ne se trouve pas dans le Coran actuel.",
+   "C'est un exemple de verset dont le texte a disparu, comme le disent les savants."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "ibnmajah-1944",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 1944,
+  "theme": "La feuille sous l'oreiller d'Aïcha",
+  "texte": "Aïcha dit : « Le verset de la lapidation et celui de l'allaitement d'un adulte dix fois ont été révélés. La feuille était sous mon oreiller. Quand le Messager de Dieu est mort, nous étions occupés par sa mort. Une brebis apprivoisée est entrée et l'a mangée. »",
+  "explication": [
+   "Ce récit est célèbre et souvent utilisé pour se moquer. Il ne faut pas s'en moquer.",
+   "Le savant al-Albani l'a jugé « bon » (hasan). D'autres savants discutent la chaîne de transmetteurs et le sens.",
+   "Les savants musulmans répondent que ces versets avaient déjà été retirés avant la mort de Mahomet.",
+   "Le chrétien ne doit pas le présenter comme un fait établi."
+  ],
+  "authenticite": "Recueil d'Ibn Majah. Le savant al-Albani l'a jugé hasan (bon). D'autres savants discutent ce récit."
+ },
+ {
+  "id": "muslim-2135",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2135,
+  "theme": "Marie, « sœur d'Aaron »",
+  "texte": "Al-Mughira raconte que des chrétiens de Najran lui ont dit : « Vous lisez dans le Coran : sœur de Harun, alors que Moïse est né bien avant Jésus. » Il a posé la question à Mahomet. Mahomet a répondu : « Les gens d'autrefois donnaient à leurs enfants les noms des prophètes et des personnes pieuses qui les avaient précédés. »",
+  "explication": [
+   "Il s'agit de Coran 19:28 : « Sœur d'Aaron, ton père n'était pas un homme de mal. »",
+   "Les chrétiens de Najran avaient remarqué la difficulté dès le début.",
+   "La réponse de Mahomet : on donnait des noms d'anciens prophètes aux enfants.",
+   "Pour les musulmans, « sœur d'Aaron » veut donc dire « du nom » ou « de la famille » d'Aaron."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  }
 ]
