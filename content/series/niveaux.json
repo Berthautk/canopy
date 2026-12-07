@@ -47,6 +47,8 @@
         "jesus-01-auteur-de-la-vie",
         "jesus-02-agneau-de-dieu",
         "jesus-03-bon-berger",
+        "jesus-bon-berger-1-brebis",
+        "jesus-bon-berger-2-gardien",
         "jesus-04-il-est-vivant",
         "jesus-05-christ-mon-avocat",
         "jesus-06-christ-mon-roi"
@@ -108,11 +110,13 @@
         },
         {
           "titre": "Qui est Jésus-Christ ?",
-          "description": "Six enseignements pour découvrir Jésus : l'auteur de la vie, l'Agneau de Dieu, le Bon Berger, le vivant, l'Avocat et le Roi.",
+          "description": "Découvrir Jésus par ses titres : l'auteur de la vie, l'Agneau de Dieu, le bon berger (trois enseignements), le vivant, l'Avocat et le Roi.",
           "enseignements": [
             "jesus-01-auteur-de-la-vie",
             "jesus-02-agneau-de-dieu",
             "jesus-03-bon-berger",
+            "jesus-bon-berger-1-brebis",
+            "jesus-bon-berger-2-gardien",
             "jesus-04-il-est-vivant",
             "jesus-05-christ-mon-avocat",
             "jesus-06-christ-mon-roi"
