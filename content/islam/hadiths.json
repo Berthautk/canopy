@@ -368,10 +368,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 223,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La propreté est la moitié de la foi",
+  "texte": "Abou Malik al-Achari rapporte que le Messager d'Allah a dit : « La propreté est la moitié de la foi. La louange à Allah remplit la balance. Gloire à Allah et louange à Allah remplissent ce qui est entre les cieux et la terre. La prière est une lumière, l'aumône est une preuve, la patience est une clarté, et le Coran est un témoin pour toi ou contre toi. Chaque homme part le matin et vend son âme : il la libère ou la perd. »",
+  "explication": [
+   "Cette parole place la propreté au rang de la moitié de la foi.",
+   "Elle la met à côté de la prière, de l'aumône et de la patience.",
+   "Elle finit par une image : chacun vend son âme, la libère ou la perd.",
+   "Pour un chrétien : on voit l'importance de la pureté. Jésus dit que la vraie pureté est celle du cœur (Marc 7:21-23)."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-61",
@@ -388,20 +393,30 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 224,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Pas de prière sans purification",
+  "texte": "Mous'ab ibn Saad raconte qu'Abdallah ibn Omar est venu rendre visite à Ibn Amir, malade. Ibn Amir lui a dit : « Ne vas-tu pas prier Allah pour moi ? » Ibn Omar a répondu : « J'ai entendu le Messager d'Allah dire : Aucune prière n'est acceptée sans purification, et aucune aumône n'est acceptée si elle vient d'un bien volé. Et toi, tu as été gouverneur de Bassora. »",
+  "explication": [
+   "Ce récit dit qu'une prière faite sans ablutions n'est pas acceptée.",
+   "Il dit aussi qu'une aumône prise sur un bien volé n'est pas acceptée.",
+   "Il est adressé à un ancien gouverneur : on lui rappelle qu'il a peut-être pris des biens qui ne lui revenaient pas.",
+   "Pour un chrétien : la règle explique pourquoi un musulman se lave avant de prier."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-135",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 135,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Sans ablutions, pas de prière acceptée",
+  "texte": "Abou Houraira rapporte que le Messager d'Allah a dit : « La prière de celui qui a une impureté (hadath) n'est pas acceptée, jusqu'à ce qu'il refasse ses ablutions. » Un homme de Hadramaout a demandé : « Qu'est-ce que le hadath, Abou Houraira ? » Il a répondu : « C'est un gaz qui sort. »",
+  "explication": [
+   "Ce récit dit que les ablutions sont à refaire après une impureté.",
+   "L'exemple donné est le plus petit : un gaz qui sort.",
+   "Il est la base de la règle sur ce qui annule les ablutions.",
+   "Pour un chrétien : voilà pourquoi un musulman peut interrompre son travail pour refaire ses ablutions."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-44",
@@ -428,10 +443,14 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 181,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Toucher son sexe annule-t-il les ablutions ? Oui",
+  "texte": "Busra, fille de Safwan, rapporte qu'elle a entendu le Messager d'Allah dire : « Celui qui touche son sexe, qu'il refasse ses ablutions. » Ce récit est dit à Marwan, qui demandait si le fait de toucher le sexe annule les ablutions. Orwa répondait qu'il ne le savait pas.",
+  "explication": [
+   "Ce récit dit que toucher son sexe oblige à refaire ses ablutions.",
+   "Il est en désaccord apparent avec Abu Dawud 182.",
+   "Les écoles retiennent l'un ou l'autre. Voilà pourquoi des voisins musulmans ne font pas toujours pareil."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Muhyi al-Din Abdul Hamid : authentique (sahih). Shuaib Al-Arnaut : authentique (sahih). Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "tirmidhi-82",
@@ -448,10 +467,14 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 182,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Toucher son sexe annule-t-il les ablutions ? Non",
+  "texte": "Talq raconte : « Nous sommes venus chez le Prophète. Un homme, qui semblait un bédouin, est venu et a dit : Prophète d'Allah, que penses-tu d'un homme qui touche son sexe après avoir fait ses ablutions ? » Il a répondu : « Ce n'est qu'une partie de son corps. »",
+  "explication": [
+   "Ce récit dit que toucher son sexe n'annule pas les ablutions.",
+   "Il s'oppose à Abu Dawud 181.",
+   "Les écoles musulmanes ne sont pas d'accord entre elles sur ce point."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Muhyi al-Din Abdul Hamid : authentique (sahih). Zubair Ali Zai : chaîne authentique (sahih)."
  },
  {
   "id": "muslim-360",
@@ -468,20 +491,29 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 244,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les péchés qui sortent avec l'eau",
+  "texte": "Abou Houraira rapporte que le Messager d'Allah a dit : « Quand le serviteur, musulman ou croyant, lave son visage dans les ablutions, toute faute que ses yeux ont regardée sort de son visage avec l'eau, ou avec la dernière goutte d'eau. Quand il lave ses mains, toute faute commise par ses mains sort avec l'eau. Quand il lave ses pieds, toute faute vers laquelle ses pieds ont marché sort avec l'eau. Il finit pur de ses péchés. »",
+  "explication": [
+   "Ce récit lie les ablutions au pardon des péchés.",
+   "Chaque partie du corps lavée voit partir ses fautes : yeux, mains, pieds.",
+   "Il explique pourquoi beaucoup de musulmans font leurs ablutions avec sérieux, en espérant être pardonnés.",
+   "Pour un chrétien : voilà une porte pour parler de celui qui purifie le cœur (1 Jean 1:7)."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-245",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 245,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les fautes sortent jusque sous les ongles",
+  "texte": "Othman ibn Affan rapporte que le Messager d'Allah a dit : « Celui qui fait bien ses ablutions voit ses fautes sortir de son corps, même de dessous ses ongles. »",
+  "explication": [
+   "Ce récit dit que de bonnes ablutions font partir les fautes du corps.",
+   "Il insiste sur la manière : bien faire ses ablutions.",
+   "Il complète le récit de Muslim 244 sur les péchés qui sortent avec l'eau."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-234",
@@ -543,90 +575,131 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 262,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mahomet enseigne même les toilettes",
+  "texte": "On a dit à Salman : « Votre prophète vous enseigne tout, même les excréments ? » Il a répondu : « Oui. Il nous a défendu, quand nous faisons nos besoins, de nous tourner vers la qibla, de nous nettoyer avec la main droite, de nous nettoyer avec moins de trois pierres, ou avec des crottes ou un os. » Dans une autre version, un païen lui dit : « Je vois que votre ami vous enseigne même cela. » Il répond : « Oui. »",
+  "explication": [
+   "Ce récit donne les règles principales du nettoyage après les besoins.",
+   "On ne se tourne pas vers la qibla, on n'utilise pas la main droite, on emploie au moins trois pierres.",
+   "On n'utilise ni crottes ni os.",
+   "Il montre qu'un païen se moquait de ces règles, et que le compagnon les assumait."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-142",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 142,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La prière avant d'entrer aux toilettes",
+  "texte": "Anas rapporte que, chaque fois que le Prophète allait faire ses besoins, il disait : « Ô Allah, je cherche refuge auprès de toi contre les mauvaises choses et les mauvais esprits. »",
+  "explication": [
+   "Ce récit donne la parole que dit un musulman avant d'entrer aux toilettes.",
+   "En arabe, les mots désignent, selon les commentateurs, des esprits mauvais, mâles et femelles.",
+   "Les toilettes sont vues comme un lieu où les mauvais esprits peuvent rôder.",
+   "Pour un chrétien : voilà pourquoi la protection spirituelle accompagne même les gestes les plus simples."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-30",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 30,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La parole en sortant des toilettes",
+  "texte": "Aïcha, mère des croyants, rapporte que, lorsque le Prophète sortait des toilettes, il disait : « Je te demande ton pardon. »",
+  "explication": [
+   "Ce récit donne la parole que dit un musulman en sortant des toilettes.",
+   "Il s'agit d'une demande de pardon, en une phrase.",
+   "Il montre que chaque moment de la journée est vécu devant Dieu."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Muhyi al-Din Abdul Hamid : authentique (sahih). Shuaib Al-Arnaut : authentique (sahih). Zubair Ali Zai : chaîne authentique (sahih)."
  },
  {
   "id": "bukhari-168",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 168,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Commencer par la droite",
+  "texte": "Aïcha raconte que le Prophète aimait commencer par la droite quand il mettait ses chaussures, se peignait ou se nettoyait, et dans tout ce qu'il faisait.",
+  "explication": [
+   "Ce récit dit que Mahomet aimait commencer par le côté droit.",
+   "Il donne un sens à la préférence de la main droite dans la vie de tous les jours.",
+   "Pour un chrétien : cela explique plusieurs habitudes de nos voisins musulmans."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-144",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 144,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Toilettes et qibla : la règle en plein air",
+  "texte": "Abou Ayyoub al-Ansari rapporte que le Messager d'Allah a dit : « Quand l'un de vous va dans un lieu dégagé pour faire ses besoins, qu'il ne se tourne pas vers la qibla et ne lui tourne pas le dos. Qu'il se tourne vers l'est ou vers l'ouest. »",
+  "explication": [
+   "Ce récit donne la règle : en plein air, ne pas faire face à la qibla ni lui tourner le dos.",
+   "Il dit de se tourner vers l'est ou l'ouest. Cela convient à Médine, qui est au nord de La Mecque.",
+   "D'autres récits montrent Mahomet faisant ses besoins tourné vers Jérusalem, dans une maison (Bukhari 145).",
+   "Les savants discutent donc si la règle vaut aussi dans une maison."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-264",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 264,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La qibla et les toilettes en Syrie",
+  "texte": "Abou Ayyoub rapporte que le Messager d'Allah a dit : « Quand vous allez au désert, ne tournez ni le visage ni le dos vers la qibla pour faire vos besoins. Tournez-vous vers l'est ou vers l'ouest. » Abou Ayyoub dit : « Quand nous sommes arrivés en Syrie, nous avons trouvé des toilettes construites face à la qibla. Nous nous sommes tournés de côté et nous avons demandé pardon à Allah. »",
+  "explication": [
+   "Ce récit donne la règle en plein air : ne pas faire face à la qibla ni lui tourner le dos.",
+   "Il montre que le compagnon, en Syrie, a tourné son corps de côté dans des toilettes mal orientées.",
+   "Médine est au nord de La Mecque : l'est et l'ouest sont donc les directions qui évitent la qibla.",
+   "Les savants discutent de la valeur de cette règle dans une maison."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-145",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 145,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mahomet tourné vers Jérusalem",
+  "texte": "Abdallah ibn Omar dit : « Les gens disent : Quand tu t'assieds pour faire tes besoins, ne te tourne ni vers la qibla ni vers Jérusalem. » Moi, je leur ai dit : « Un jour je suis monté sur le toit de notre maison et j'ai vu le Messager d'Allah assis sur deux briques, tourné vers Jérusalem. » (Une note dit qu'il y avait un écran qui le couvrait.)",
+  "explication": [
+   "Ce récit montre Mahomet assis, tourné vers Jérusalem, pour faire ses besoins.",
+   "Il est utilisé pour dire que la règle de la qibla ne vaut peut-être pas dans un bâtiment.",
+   "Les savants ne sont pas d'accord entre eux sur ce point.",
+   "Pour un chrétien : il montre qu'on ne peut pas dire « tous les musulmans font ceci »."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-266",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 266,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mahomet tourné vers Jérusalem aux toilettes",
+  "texte": "Wasi ibn Habban raconte : j'ai prié dans la mosquée, et Abdallah ibn Omar était assis, le dos tourné à la qibla. Quand j'ai fini, je suis allé à lui. Il a dit : « Les gens disent que, quand on fait ses besoins, on ne doit pas se tourner vers la qibla ni vers Jérusalem. Je suis monté sur le toit d'une maison, et j'ai vu le Messager d'Allah assis sur deux briques, tourné vers Jérusalem. » Dans une autre version : tourné vers la Syrie, le dos à la qibla.",
+  "explication": [
+   "Ce récit montre Mahomet faisant ses besoins tourné vers Jérusalem, dans une maison.",
+   "Il a servi aux savants pour dire que la règle de la qibla ne vaut peut-être pas dans un bâtiment.",
+   "Les savants ne sont pas d'accord : certains défendent la règle partout, d'autres seulement en plein air."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-150",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 150,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Un gobelet d'eau pour se nettoyer",
+  "texte": "Anas ibn Malik raconte : « Quand le Messager d'Allah allait faire ses besoins, j'allais avec un autre garçon, avec un gobelet plein d'eau. » Hicham ajoute : pour qu'il s'en lave le corps.",
+  "explication": [
+   "Ce récit montre que Mahomet se nettoyait à l'eau après avoir fait ses besoins.",
+   "Il explique l'usage du petit récipient d'eau que l'on trouve dans beaucoup de maisons musulmanes.",
+   "Pour un chrétien : voilà pourquoi tu peux voir une bouilloire ou un seau près des toilettes."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-155",
@@ -653,20 +726,29 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 161,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Se nettoyer avec un nombre impair de pierres",
+  "texte": "Abou Houraira rapporte que le Messager d'Allah a dit : « Celui qui fait ses ablutions, qu'il se nettoie le nez avec de l'eau en la soufflant. Celui qui se nettoie avec des pierres, qu'il le fasse en nombre impair. »",
+  "explication": [
+   "Ce récit parle de se nettoyer le nez dans les ablutions.",
+   "Il demande aussi un nombre impair de pierres pour le nettoyage sec.",
+   "Il montre la précision des règles d'hygiène rituelle."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-153",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 153,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La main droite et les toilettes",
+  "texte": "Abou Qatada rapporte que le Messager d'Allah a dit : « Quand l'un de vous boit, qu'il ne souffle pas dans le récipient. Quand il va aux toilettes, qu'il ne touche pas son sexe de la main droite et ne se nettoie pas avec la main droite. »",
+  "explication": [
+   "Ce récit donne deux règles : ne pas souffler dans le récipient, ne pas se nettoyer de la main droite.",
+   "La main droite est gardée pour manger, donner et saluer.",
+   "La main gauche sert aux choses impures.",
+   "Pour un chrétien : on comprend pourquoi un musulman peut être gêné si on lui tend quelque chose de la main gauche."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-269",
@@ -683,20 +765,29 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 281,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ne pas uriner dans une eau qui ne coule pas",
+  "texte": "Djabir rapporte que le Messager d'Allah a défendu d'uriner dans une eau stagnante.",
+  "explication": [
+   "Ce récit défend d'uriner dans une eau qui ne coule pas.",
+   "Il fait partie des règles de pureté du quotidien.",
+   "Pour un chrétien : cette règle protège l'eau que d'autres vont utiliser."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-216",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 216,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les deux tombes",
+  "texte": "Ibn Abbas raconte que le Prophète, passant près d'un cimetière de Médine ou de La Mecque, a entendu la voix de deux hommes que l'on châtiait dans leurs tombes. Il a dit : « Ils sont châtiés, et ce n'est pas pour un péché qu'ils jugeaient grave. Si : l'un ne se protégeait pas de son urine, l'autre allait répandre des calomnies. » Puis il a demandé une branche verte de palmier, l'a cassée en deux et en a mis une moitié sur chaque tombe. Il a dit : « J'espère que leur châtiment sera adouci tant que ces branches ne sont pas sèches. »",
+  "explication": [
+   "Ce récit dit que deux morts sont châtiés dans leurs tombes.",
+   "L'un ne se protégeait pas de l'urine, l'autre colportait des calomnies.",
+   "Il explique pourquoi un musulman pieux fait si attention à la moindre trace d'urine.",
+   "Pour un chrétien : on voit que la pureté du corps est liée ici à ce qui attend l'homme après la mort."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-273",
@@ -713,40 +804,60 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2020,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Manger de la main droite",
+  "texte": "Ibn Omar rapporte que le Messager d'Allah a dit : « Quand l'un de vous veut manger, qu'il mange de la main droite. Quand il veut boire, qu'il boive de la main droite, car Satan mange de la main gauche et boit de la main gauche. » Une autre version dit : « Ne mangez pas de la main gauche, ne buvez pas de la main gauche. » Nafi ajoute : ne prenez rien de la main gauche et ne donnez rien de la main gauche.",
+  "explication": [
+   "Ce récit donne la règle de la main droite pour manger et boire.",
+   "Il donne la raison : Satan mange de la main gauche.",
+   "Une version l'étend à prendre et à donner.",
+   "Pour un chrétien : on sert un musulman de la main droite. C'est un petit geste de respect."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-279",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 279,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le chien qui lèche un récipient",
+  "texte": "Abou Houraira rapporte que le Messager d'Allah a dit : « Quand un chien lèche le récipient de l'un de vous, qu'il le jette, puis le lave sept fois. » Une autre version dit : « Il doit le laver sept fois, la première avec de la terre. »",
+  "explication": [
+   "Ce récit donne la règle pour un récipient léché par un chien : le laver sept fois.",
+   "Une version ajoute de la terre la première fois.",
+   "Les écoles musulmanes ne sont pas d'accord : l'école malikite enseigne que le chien vivant n'est pas impur en lui-même, les autres sont plus strictes.",
+   "Pour un chrétien : on évite de dire « tous les musulmans pensent ceci »."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-3322",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3322,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les anges et le chien",
+  "texte": "Abou Talha rapporte que le Prophète a dit : « Les anges n'entrent pas dans une maison où il y a un chien ou une image. »",
+  "explication": [
+   "Ce récit dit que les anges n'entrent pas dans une maison où il y a un chien ou une image.",
+   "Les savants discutent de l'étendue de la règle : quel chien, quelle image.",
+   "Beaucoup de musulmans pieux évitent donc de garder un chien à l'intérieur.",
+   "Pour un chrétien : on comprend pourquoi un voisin peut être mal à l'aise devant un chien."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-510",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 510,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ce qui coupe la prière : âne, femme, chien noir",
+  "texte": "Abou Dharr rapporte que le Messager d'Allah a dit : « Quand l'un de vous se met debout pour prier, s'il n'a pas devant lui quelque chose de la hauteur d'un dos de selle, sa prière est coupée par le passage d'un âne, d'une femme ou d'un chien noir. » Abou Dharr dit avoir demandé : « Pourquoi le chien noir, plutôt que le rouge ou le jaune ? » Mahomet a répondu : « Le chien noir est un démon. »",
+  "explication": [
+   "Ce récit parle de ce qui peut couper la prière quand on n'a pas de barrière devant soi.",
+   "Il cite un âne, une femme ou un chien noir. Il dit que le chien noir est un démon.",
+   "Les savants discutent le sens de « couper » : certains disent que la prière est annulée, d'autres qu'elle est seulement troublée.",
+   "Pour un chrétien : on comprend pourquoi certains musulmans sont très prudents avec les chiens, et pourquoi d'autres, selon leur école, le sont moins."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-511",
@@ -763,10 +874,14 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 173,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Un homme pardonné pour avoir donné à boire à un chien",
+  "texte": "Abou Houraira rapporte que le Prophète a dit : « Un homme a vu un chien qui mangeait de la boue tant il avait soif. Il a pris sa chaussure, l'a remplie d'eau et il a continué à lui donner à boire jusqu'à ce qu'il soit désaltéré. Allah a approuvé son acte et l'a fait entrer au paradis. »",
+  "explication": [
+   "Ce récit montre qu'un acte de bonté envers un chien peut être récompensé.",
+   "Il contraste avec d'autres récits qui présentent le chien comme impur.",
+   "Pour un chrétien : il montre que la tradition islamique contient des nuances, et qu'il ne faut pas résumer l'islam à une seule phrase."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-2244",
@@ -803,10 +918,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 137,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le doute ne doit pas faire quitter la prière",
+  "texte": "Abbad ibn Tamim raconte que son oncle a demandé au Messager d'Allah à propos d'un homme qui croit avoir lâché un gaz pendant la prière. Il a répondu : « Qu'il ne quitte pas sa prière, tant qu'il n'a pas entendu un bruit ou senti une odeur. »",
+  "explication": [
+   "Ce récit dit que le doute seul n'annule pas les ablutions.",
+   "Il faut un signe sûr : un bruit ou une odeur.",
+   "Il aide les croyants tourmentés par le doute à ne pas recommencer sans cesse.",
+   "Pour un chrétien : on voit que le souci de la pureté peut devenir un tourment, et que le hadith veut le calmer."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-96",
@@ -908,10 +1028,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1916,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le fil blanc et le fil noir",
+  "texte": "Adi ibn Hatim raconte : quand ces mots ont été révélés : « jusqu'à ce que se distingue le fil blanc du fil noir », j'ai pris deux cordes, l'une noire et l'autre blanche, et je les ai mises sous mon oreiller. J'ai regardé toute la nuit sans arriver à les distinguer. Le matin, je suis allé voir le Messager d'Allah et je lui ai dit ce que j'avais fait. Il a dit : « Ce verset veut dire l'obscurité de la nuit et la blancheur du jour. »",
+  "explication": [
+   "Ce récit explique le verset de Coran, sourate 2, verset 187.",
+   "Un compagnon a pris l'image à la lettre. Mahomet lui a expliqué le sens.",
+   "Le jeûne commence donc à la clarté de l'aube.",
+   "Pour un chrétien : on voit comment les hadiths expliquent le Coran."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-1915",
@@ -948,20 +1073,30 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1936,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La faute grave pendant le jeûne",
+  "texte": "Abou Houraira raconte qu'un homme est venu dire : « Je suis perdu ! J'ai eu une relation avec ma femme pendant le jeûne. » Le Prophète lui a demandé : « Peux-tu libérer un esclave ? » — « Non. » — « Peux-tu jeûner deux mois de suite ? » — « Non. » — « Peux-tu nourrir soixante pauvres ? » — « Non. » Puis on a apporté un panier de dattes. Le Prophète a dit : « Prends-le et donne-le en aumône. » L'homme a dit : « Y a-t-il quelqu'un de plus pauvre que moi ? » Le Prophète a ri, puis a dit : « Nourris ta famille. »",
+  "explication": [
+   "Ce récit montre la réparation d'une relation conjugale en plein jeûne : libérer un esclave, jeûner deux mois ou nourrir soixante pauvres.",
+   "L'homme est trop pauvre pour tout. Mahomet lui donne alors un panier de dattes.",
+   "Il montre le sérieux de la règle et aussi la douceur de Mahomet.",
+   "Pour un chrétien : on voit combien le jeûne est vécu avec crainte et sérieux."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-1909",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1909,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Voir la lune pour commencer et finir le jeûne",
+  "texte": "Abou Houraira rapporte que le Prophète a dit : « Commencez à jeûner en voyant le croissant de lune, et cessez de jeûner en voyant le croissant du mois suivant. Si le ciel est couvert, complétez trente jours du mois de Chaaban. »",
+  "explication": [
+   "Ce récit lie le début et la fin du jeûne à l'observation de la lune.",
+   "Si le ciel est couvert, on complète trente jours.",
+   "Il explique pourquoi la date du Ramadan change chaque année et parfois d'un pays à l'autre.",
+   "Pour un chrétien : voilà pourquoi des voisins musulmans commencent parfois à des jours différents."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-1907",
@@ -988,30 +1123,45 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 38,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le jeûne du Ramadan efface les péchés passés",
+  "texte": "Abou Houraira rapporte que le Messager d'Allah a dit : « Celui qui jeûne le mois de Ramadan avec une vraie foi, en espérant la récompense d'Allah, tous ses péchés passés lui sont pardonnés. »",
+  "explication": [
+   "Ce récit lie le jeûne du Ramadan au pardon des péchés passés.",
+   "Il pose deux conditions : la foi et l'espoir de la récompense.",
+   "Il explique pourquoi beaucoup de musulmans jeûnent même quand ils prient peu.",
+   "Pour un chrétien : on voit que votre voisin jeûne pour obtenir le pardon. La Bible dit que le pardon est un don (Éphésiens 2:8)."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-1899",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1899,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les portes du ciel s'ouvrent au Ramadan",
+  "texte": "Abou Houraira rapporte que le Messager d'Allah a dit : « Quand le mois de Ramadan commence, les portes du ciel sont ouvertes, les portes de l'enfer sont fermées, et les démons sont enchaînés. »",
+  "explication": [
+   "Ce récit décrit le Ramadan comme un temps de grâce.",
+   "Il dit que les portes de l'enfer sont fermées et que les démons sont enchaînés.",
+   "Il aide à comprendre pourquoi ce mois est vécu comme un temps d'espoir.",
+   "Pour un chrétien : on voit que le Ramadan est un mois d'espérance, plus qu'un simple effort physique."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-1904",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1904,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le jeûne est pour Allah",
+  "texte": "Abou Houraira rapporte que le Messager d'Allah a dit : « Allah dit : Toutes les œuvres des fils d'Adam sont pour eux, sauf le jeûne : il est pour moi, et c'est moi qui en donne la récompense. Le jeûne est un bouclier contre le feu et contre le péché. Que celui qui jeûne évite les relations avec sa femme et les disputes. Si quelqu'un l'insulte ou le provoque, qu'il dise : Je jeûne. L'odeur de la bouche de celui qui jeûne est meilleure auprès d'Allah que l'odeur du musc. Celui qui jeûne a deux joies : quand il rompt le jeûne, et quand il rencontrera son Seigneur. »",
+  "explication": [
+   "Ce récit rapporte une parole qu'Allah aurait dite : le jeûne est pour lui.",
+   "Il compare le jeûne à un bouclier et dit comment se tenir pendant ce temps : pas de dispute.",
+   "Il promet deux joies : l'une à la rupture du jeûne, l'autre devant Dieu.",
+   "Pour un chrétien : on voit que le jeûne est vécu comme un lien personnel avec Dieu."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-1151",
@@ -1058,10 +1208,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1503,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'aumône de la fin du jeûne",
+  "texte": "Ibn Omar raconte que le Messager d'Allah a rendu obligatoire la zakat al-fitr : une mesure de dattes ou une mesure d'orge pour chaque musulman, esclave ou libre, homme ou femme, petit ou grand. Il a ordonné de la verser avant que les gens sortent pour la prière de la fête. Une mesure vaut environ trois kilos.",
+  "explication": [
+   "Ce récit rend obligatoire une aumône à la fin du Ramadan.",
+   "Elle est due pour chaque personne, même un enfant.",
+   "Elle doit être versée avant la prière de la fête, pour que les pauvres puissent aussi fêter.",
+   "Pour un chrétien : on voit que la fête est pensée pour être partagée."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-1609",
@@ -1078,30 +1233,44 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1903,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Jeûner sans renoncer au mensonge",
+  "texte": "Abou Houraira rapporte que le Prophète a dit : « Celui qui n'abandonne pas les paroles fausses et les mauvaises actions, Allah n'a pas besoin qu'il abandonne sa nourriture et sa boisson. »",
+  "explication": [
+   "Ce récit dit que le jeûne ne vaut rien si l'on garde le mensonge et le mal.",
+   "Il demande un jeûne du corps et un jeûne de la bouche et des mains.",
+   "Pour un chrétien : on retrouve ici une idée proche d'Ésaïe 58 et de Matthieu 6."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-5545",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5545,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le sacrifice de la fête vient après la prière",
+  "texte": "Al-Bara rapporte que le Prophète a dit, le jour de la fête du sacrifice : « La première chose que nous faisons en ce jour est de prier, puis de rentrer égorger. Celui qui fait ainsi suit notre voie. Celui qui égorge avant la prière, ce qu'il offre n'est que de la viande pour sa famille, ce n'est pas un sacrifice. » Abou Borda s'est levé : il avait égorgé avant la prière. Le Prophète lui a dit d'égorger un autre animal à la place.",
+  "explication": [
+   "Ce récit dit que l'on prie d'abord, et que l'on égorge ensuite.",
+   "Celui qui égorge avant la prière n'a pas fait un sacrifice, seulement de la viande pour sa famille.",
+   "Il montre que le moment et la manière comptent dans le rite.",
+   "Pour un chrétien : le sacrifice est une affaire d'obéissance, pas de pardon (Coran, sourate 22, verset 37)."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-5558",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5558,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mahomet égorge deux béliers",
+  "texte": "Anas raconte que le Prophète a égorgé deux béliers, l'un noir et l'autre blanc, en guise de sacrifice. Il les a vus, il a posé son pied sur le côté de chacun, a prononcé le nom d'Allah, puis a dit « Allah est plus grand ». Il les a égorgés de ses mains.",
+  "explication": [
+   "Ce récit montre Mahomet accomplissant le sacrifice de la fête.",
+   "Il dit le nom d'Allah et « Allah est plus grand » avant d'égorger.",
+   "Il sert de modèle pour les musulmans de la fête de Tabaski.",
+   "Pour un chrétien : c'est le geste que fait chaque famille le jour de la fête."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-1967",
@@ -1405,10 +1574,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les actes valent selon les intentions",
+  "texte": "Omar ibn al-Khattab dit avoir entendu le Messager d'Allah dire : « La valeur des actes dépend des intentions, et chacun aura selon ce qu'il a eu comme intention. Celui dont l'émigration est pour un gain de ce monde, ou pour épouser une femme, son émigration vaut ce pour quoi il a émigré. »",
+  "explication": [
+   "Ce récit est célèbre : il met l'intention au cœur de tout acte religieux.",
+   "Il donne l'exemple d'un homme qui a quitté son pays pour épouser une femme.",
+   "Beaucoup de savants s'en servent pour dire qu'il faut former l'intention avant de faire les ablutions ou de prier.",
+   "Pour un chrétien : on voit que l'islam connaît aussi la question du cœur."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-4979",
@@ -1425,10 +1599,15 @@
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 2954,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ceux qui ont encouru la colère et les égarés",
+  "texte": "Adi ibn Hatim rapporte que le Prophète a dit : « Les juifs sont ceux contre qui Allah est en colère, et les chrétiens sont ceux qui se sont égarés. »",
+  "explication": [
+   "Ce récit donne l'explication classique du dernier verset de la Fatiha : « ni de ceux qui ont encouru ta colère, ni des égarés ».",
+   "Les juifs sont « ceux qui ont encouru la colère », et les chrétiens « les égarés ».",
+   "Beaucoup de commentateurs reprennent cette explication. Certains musulmans d'aujourd'hui donnent un sens plus large.",
+   "Pour un chrétien : ce n'est pas une malédiction, mais une demande : « Ne nous fais pas suivre leur chemin. »"
+  ],
+  "authenticite": "Ahmad Muhammad Shakir : authentique (sahih). Al-Albani : bon (hasan)."
  },
  {
   "id": "bukhari-5010",
@@ -1775,170 +1954,254 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 225,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La prière de celui qui est impur",
+  "texte": "Hammam ibn Mounabbih rapporte ce que lui a transmis Abou Houraira de la part du Messager d'Allah. Il dit que le Messager d'Allah a dit : « La prière d'aucun de vous n'est acceptée tant qu'il est en état d'impureté, jusqu'à ce qu'il fasse ses ablutions. »",
+  "explication": [
+   "Ce récit dit qu'il faut refaire ses ablutions si l'on est devenu impur.",
+   "Il pose la base : sans ablutions, la prière n'est pas acceptée.",
+   "Pour un chrétien : on comprend pourquoi un musulman se lave plusieurs fois par jour."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-321",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 321,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les règles et les prières à rattraper",
+  "texte": "Mouadha raconte qu'une femme a demandé à Aïcha : « Dois-je rattraper les prières que je n'ai pas faites à cause de mes règles ? » Aïcha a répondu : « Es-tu de Haroura (une ville d'Irak) ? Nous avions nos règles du temps du Prophète, et il ne nous a jamais ordonné de les rattraper. » Elle a peut-être dit : « Nous ne les rattrapions pas. »",
+  "explication": [
+   "Ce récit dit que les femmes n'ont pas à rattraper les prières manquées pendant leurs règles.",
+   "Aïcha répond avec une certaine vivacité à la question de la femme.",
+   "Le jeûne manqué, lui, se rattrape. Les savants font cette distinction.",
+   "Pour un chrétien : on comprend pourquoi une musulmane ne prie pas pendant ses règles."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-164",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 164,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les ablutions d'Othman",
+  "texte": "Houmran, esclave libéré d'Othman, raconte qu'Othman a demandé de l'eau pour ses ablutions. Il s'est versé de l'eau sur les mains et les a lavées trois fois. Il a mis la main droite dans le récipient, s'est rincé la bouche et le nez. Il a lavé son visage trois fois, ses bras jusqu'aux coudes trois fois, passé les mains mouillées sur la tête, puis lavé chaque pied trois fois. Il a dit : « J'ai vu le Prophète faire ses ablutions comme cela, et il a dit : Celui qui fait ses ablutions comme les miennes, puis prie deux unités sans penser à autre chose, ses péchés passés lui sont pardonnés. »",
+  "explication": [
+   "Ce récit décrit les ablutions dans l'ordre : mains, bouche, nez, visage, bras, tête, pieds.",
+   "Chaque geste est fait trois fois, sauf le passage sur la tête.",
+   "Il promet le pardon des péchés passés à celui qui prie ensuite sans distraction.",
+   "Pour un chrétien : on voit que les ablutions sont liées à l'espoir du pardon."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-4",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La prière avant d'entrer aux toilettes (autre version)",
+  "texte": "Anas ibn Malik rapporte que, quand le Messager d'Allah entrait aux toilettes, il disait : « Ô Allah, je cherche refuge auprès de toi. » Dans une autre version, il disait : « Je cherche refuge auprès d'Allah contre les démons mâles et femelles. »",
+  "explication": [
+   "Ce récit donne une version de la prière avant les toilettes.",
+   "Une version précise : les démons mâles et femelles.",
+   "Il confirme que le lieu est vu comme un endroit où les mauvais esprits rôdent."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Muhyi al-Din Abdul Hamid : authentique (sahih). Shuaib Al-Arnaut : authentique (sahih). Zubair Ali Zai : authentique (sahih), avec renvoi à Bukhari 142 et Muslim 375."
  },
  {
   "id": "bukhari-3860",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3860,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Pas d'os, pas de crottes : la nourriture des djinns",
+  "texte": "Abou Houraira raconte qu'il suivait le Prophète avec une cruche d'eau pour ses ablutions et pour son nettoyage. Le Prophète lui a dit : « Apporte-moi des pierres pour me nettoyer. Ne m'apporte ni os ni crottes. » Quand il a fini, Abou Houraira a demandé : « Pourquoi ni os ni crottes ? » Il a dit : « Ils sont la nourriture des djinns. La délégation des djinns de Nisibe est venue vers moi, et ils étaient bons. Ils m'ont demandé les restes de nourriture des hommes. J'ai demandé à Allah qu'ils ne passent jamais près d'un os ou de crottes sans y trouver de la nourriture. »",
+  "explication": [
+   "Ce récit donne la raison pour laquelle on n'utilise pas d'os ou de crottes pour se nettoyer.",
+   "Il parle des djinns, des êtres invisibles dont parle le Coran.",
+   "Il montre un Mahomet qui rencontre des djinns et prie pour eux.",
+   "Pour un chrétien : on voit qu'en islam, même les gestes des toilettes touchent le monde invisible."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-499",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 499,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le rêve de l'appel à la prière",
+  "texte": "Abdallah ibn Zayd raconte : Mahomet avait ordonné de fabriquer une cloche pour réunir les gens à la prière. Dans son sommeil, un homme avec une cloche à la main lui est apparu. Il lui a demandé : « Tu me vends cette cloche ? » L'homme a répondu : « Que veux-tu en faire ? » — « Appeler les gens à la prière. » — « Je te propose mieux. » Il lui a alors appris les paroles de l'appel : Allah est plus grand, j'atteste qu'il n'y a de dieu qu'Allah, j'atteste que Mahomet est le messager d'Allah, venez à la prière, venez au succès. Au matin, Abdallah a tout raconté à Mahomet. Il a dit : « C'est une vision vraie. Lève-toi avec Bilal et apprends-lui ces mots, car sa voix porte plus que la tienne. »",
+  "explication": [
+   "Ce récit donne l'origine de l'appel à la prière, avec ses paroles.",
+   "Il passe par un rêve, que Mahomet déclare vrai.",
+   "Il parle d'une cloche abandonnée au profit d'une voix humaine, celle de Bilal.",
+   "Pour un chrétien : on voit que l'appel à la prière a été choisi pour ne pas être une cloche, mais le texte ne dit pas que ce soit par rejet des chrétiens."
+  ],
+  "authenticite": "Al-Albani : bon et authentique (hasan sahih). Muhyi al-Din Abdul Hamid : bon et authentique (hasan sahih). Shuaib Al-Arnaut : bon et authentique (hasan sahih). Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "abudawud-500",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 500,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'appel à la prière : la phrase de l'aube",
+  "texte": "Abou Mahdhoura demande à Mahomet de lui apprendre l'appel à la prière. Mahomet lui passe la main sur le front, puis lui fait dire : « Allah est plus grand » quatre fois, haut. Ensuite il dit le témoignage : « J'atteste qu'il n'y a de dieu qu'Allah » et « J'atteste que Mahomet est le messager d'Allah », d'abord à voix basse, puis à voix haute. Puis : « Venez à la prière, venez au succès. » Et il ajoute : pour la prière de l'aube, tu dis : « La prière est meilleure que le sommeil » deux fois.",
+  "explication": [
+   "Ce récit donne une version détaillée de l'appel à la prière.",
+   "Il est le texte qui ajoute la phrase « La prière est meilleure que le sommeil » à l'aube.",
+   "Les savants ne donnent pas tous le même degré : Al-Albani le dit authentique, d'autres le jugent faible.",
+   "Pour un chrétien : on comprend pourquoi, au petit matin, la voix du muezzin ajoute une phrase de plus."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Muhyi al-Din Abdul Hamid : authentique (sahih). Shuaib Al-Arnaut : faible (daif). Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "bukhari-604",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 604,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Comment l'appel à la prière a été choisi",
+  "texte": "Ibn Omar raconte : quand les musulmans sont arrivés à Médine, ils se réunissaient pour la prière en devinant l'heure. On n'appelait pas encore à la prière. Un jour, ils en ont parlé. Certains ont dit : « Une cloche, comme les chrétiens. » D'autres : « Une corne, comme les juifs. » Omar a dit : « Ne pouvez-vous pas envoyer un homme qui appelle à la prière ? » Le Messager d'Allah a dit : « Bilal, lève-toi et appelle à la prière. »",
+  "explication": [
+   "Ce récit raconte comment l'appel à la prière a été choisi à Médine.",
+   "Il cite la cloche des chrétiens et la corne des juifs, puis les met de côté.",
+   "Omar propose une voix humaine, et Mahomet demande à Bilal de le faire.",
+   "Pour un chrétien : le texte ne dit pas que c'était pour se séparer des chrétiens. Beaucoup de musulmans y voient pourtant le signe d'une marque propre."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-608",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 608,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'appel à la prière chasse Satan",
+  "texte": "Abou Houraira rapporte la parole de Mahomet : « Quand l'appel à la prière est lancé, Satan s'enfuit en faisant du bruit, pour ne pas entendre l'appel. Quand l'appel est fini, il revient. Quand on dit la deuxième formule avant la prière, il s'enfuit encore. Quand elle est finie, il revient et souffle dans le cœur de l'homme des pensées pour le distraire. Il lui rappelle des choses auxquelles il ne pensait pas avant la prière, jusqu'à ce que l'homme ne sache plus combien il a prié. »",
+  "explication": [
+   "Ce récit donne à l'appel à la prière une force contre Satan.",
+   "Satan fuit à l'appel, mais revient pour distraire celui qui prie.",
+   "Il explique pourquoi un musulman pieux lutte contre les pensées qui le distraient pendant la prière.",
+   "Pour un chrétien : on comprend que, pour ce voisin, l'appel du muezzin est un moment de combat spirituel, pas seulement un horaire."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-631",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 631,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "« Priez comme vous m'avez vu prier »",
+  "texte": "Malik ibn al-Houwayrith raconte : « Nous sommes venus vers le Prophète, jeunes et du même âge, et nous sommes restés vingt nuits avec lui. Il était très doux. Quand il a compris que notre famille nous manquait, il nous a demandé qui nous avions laissé, et nous le lui avons dit. Il nous a dit : Retournez auprès de vos familles, restez avec elles, enseignez-leur et ordonnez-leur le bien. Priez comme vous m'avez vu prier. Quand l'heure de la prière arrive, que l'un de vous lance l'appel, et que le plus âgé dirige la prière. »",
+  "explication": [
+   "Ce récit donne la règle : on prie comme on a vu Mahomet prier.",
+   "C'est pourquoi chaque geste de la prière est copié sur ce que les compagnons ont retenu.",
+   "Il dit aussi qui lance l'appel et qui dirige : le plus âgé.",
+   "Pour un chrétien : on comprend pourquoi la prière rituelle est la même partout, et pourquoi on n'y change rien."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-831",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 831,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les paroles à dire en s'asseyant dans la prière",
+  "texte": "Abdallah ibn Masoud raconte : « Quand nous priions derrière le Prophète, nous disions assis : Paix sur Gabriel, paix sur Michel, paix sur untel. Un jour le Messager d'Allah s'est retourné et a dit : Allah lui-même est la Paix. Quand l'un de vous prie, qu'il dise : Les salutations sont à Allah, ainsi que les prières et les bonnes choses. Que la paix soit sur toi, ô prophète, ainsi que la miséricorde d'Allah et ses bénédictions. Que la paix soit sur nous et sur les serviteurs pieux d'Allah. J'atteste qu'il n'y a de dieu qu'Allah, et j'atteste que Mahomet est son serviteur et son messager. »",
+  "explication": [
+   "Ce récit donne le texte du tachahhoud, la formule dite assis à la fin de la prière.",
+   "Il remplace une habitude plus ancienne : saluer des anges par leur nom.",
+   "On y salue Mahomet, puis on dit la profession de foi.",
+   "Pour un chrétien : cette formule contient, dans chaque prière, le témoignage qui fait d'un homme un musulman."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-3370",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3370,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Prier sur Mahomet, comme sur Abraham",
+  "texte": "Abderrahman ibn Abi Layla raconte que Kab ibn Ujra lui a dit : « Veux-tu que je te donne un cadeau reçu du Prophète ? » Il a répondu : « Oui. » Kab a dit : « Nous avons demandé au Messager d'Allah : Comment prier sur vous, les gens de la maison ? Allah nous a appris comment vous saluer. » Il a répondu : « Dites : Ô Allah, envoie ta miséricorde sur Mahomet et sur la famille de Mahomet, comme tu l'as envoyée sur Abraham et sur la famille d'Abraham. Tu es digne de louange et de gloire. Ô Allah, bénis Mahomet et la famille de Mahomet, comme tu as béni Abraham et la famille d'Abraham. »",
+  "explication": [
+   "Ce récit donne la prière pour Mahomet, dite à la fin de chaque prière rituelle.",
+   "Le nom d'Abraham y est répété. Un musulman le prononce donc plusieurs fois par jour.",
+   "Le croyant demande à Allah de bénir Mahomet : il prie pour son prophète.",
+   "Pour un chrétien : Jésus, lui, intercède pour nous (Hébreux 7:25). C'est une différence importante."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-40",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 40,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La direction de la prière : Jérusalem, puis La Mecque",
+  "texte": "Al-Bara ibn Azib raconte : quand Mahomet est arrivé à Médine, il a prié tourné vers Jérusalem pendant seize ou dix-sept mois, mais il désirait prier vers la Kaaba. La première prière faite tournée vers la Kaaba était celle de l'après-midi, avec des gens. L'un d'eux est sorti et a dit à des fidèles qui priaient tournés vers Jérusalem : « J'atteste que j'ai prié avec le Messager d'Allah vers La Mecque. » Ils se sont tournés aussitôt vers la Kaaba. Les juifs et les gens du Livre aimaient le voir prier vers Jérusalem. Quand il s'est tourné vers la Kaaba, ils n'ont pas aimé cela.",
+  "explication": [
+   "Ce récit dit que les premiers musulmans priaient tournés vers Jérusalem.",
+   "Le changement de direction vers La Mecque est ordonné en Coran, sourate 2, verset 144.",
+   "Le texte dit que les juifs et les gens du Livre ont été déçus du changement.",
+   "Pour un chrétien : l'islam a d'abord prié vers le même lieu que les juifs."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-82",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 82,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Abandonner la prière",
+  "texte": "Djabir rapporte avoir entendu le Messager d'Allah dire : « Entre l'homme et l'association à Dieu ou l'incroyance, il y a l'abandon de la prière. » Dans une autre version : « il y a l'abandon de la prière rituelle. »",
+  "explication": [
+   "Cette parole dit que négliger la prière met en danger la foi.",
+   "Les savants ne sont pas d'accord sur la gravité : pour certains, celui qui l'abandonne volontairement sort de l'islam. Pour d'autres, c'est un péché très grave.",
+   "Elle explique le sérieux avec lequel un musulman pieux garde ses heures de prière.",
+   "Pour un chrétien : on comprend pourquoi ton voisin s'arrête, même au milieu de son travail."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-528",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 528,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les cinq prières effacent les fautes",
+  "texte": "Abou Houraira dit avoir entendu le Messager d'Allah dire : « Si une rivière coulait devant la porte de l'un de vous, et qu'il s'y baignait cinq fois par jour, resterait-il une trace de saleté sur lui ? » Ils ont dit : « Aucune trace ne resterait. » Il a dit : « Voilà l'image des cinq prières, par lesquelles Allah efface les fautes. »",
+  "explication": [
+   "Ce récit compare les cinq prières à un bain dans une rivière, cinq fois par jour.",
+   "Il enseigne que la prière efface les fautes, comme l'eau enlève la saleté.",
+   "Pour un musulman, chaque prière est donc une occasion de pardon.",
+   "Pour un chrétien : le pardon, ici, vient d'une répétition d'actes. La Bible parle d'un sacrifice fait une fois pour toutes (Hébreux 10:10)."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-510",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 510,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ne pas passer devant quelqu'un qui prie",
+  "texte": "Busr ibn Said raconte que Zayd ibn Khalid l'a envoyé demander à Abou Djouhaym ce qu'il avait entendu du Messager d'Allah sur celui qui passe devant un homme en prière. Abou Djouhaym a dit : « Le Messager d'Allah a dit : Si celui qui passe devant un homme en prière savait la gravité de sa faute, il préférerait attendre quarante plutôt que passer devant lui. » Le narrateur dit ne plus savoir s'il a dit quarante jours, mois ou années.",
+  "explication": [
+   "Ce récit défend de passer devant quelqu'un qui prie.",
+   "Le texte dit « quarante », mais le narrateur ne se souvient plus de l'unité : jours, mois ou années.",
+   "Il montre le respect dû à celui qui prie.",
+   "Pour un chrétien : on évite de couper le passage devant un voisin en prière, ou on passe derrière lui."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-349",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 349,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le voyage de Mahomet au ciel et les cinq prières",
+  "texte": "Abou Dharr raconte que Mahomet a dit : « Pendant que j'étais à La Mecque, le toit de ma maison s'est ouvert. Gabriel est descendu, m'a ouvert la poitrine et l'a lavée avec l'eau de Zamzam. Puis il m'a emporté de ciel en ciel. » Mahomet rencontre Adam, Moïse, Jésus et Abraham. Puis il dit : « Allah a prescrit cinquante prières à ma communauté. Je suis passé devant Moïse. Il m'a dit : Retourne vers ton Seigneur, ils ne le supporteront pas. Je suis retourné, et Allah a réduit de moitié. Moïse m'a encore dit de retourner. Enfin Allah a dit : Ce sont cinq prières, et elles valent cinquante, car ma parole ne change pas. Moïse m'a dit de retourner encore, mais j'ai dit : J'ai honte devant mon Seigneur. »",
+  "explication": [
+   "Ce récit est la source la plus connue du nombre de cinq prières par jour.",
+   "Moïse conseille à Mahomet de demander une réduction, de cinquante à cinq.",
+   "Il dit aussi que Mahomet a rencontré Jésus et Abraham dans les cieux.",
+   "Le Coran seul ne donne pas ce nombre, et les musulmans le reçoivent par les hadiths.",
+   "Pour un chrétien : on voit combien la pratique de la prière en islam repose sur des récits rapportés."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-2014",
@@ -1946,9 +2209,14 @@
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2014,
   "theme": "La nuit du Destin",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "texte": "Abou Houraira rapporte que le Prophète a dit : « Celui qui jeûne le mois de Ramadan avec une vraie foi, en espérant la récompense d'Allah, tous ses péchés passés lui sont pardonnés. Et celui qui prie pendant la nuit du Destin avec une vraie foi, en espérant la récompense d'Allah, tous ses péchés passés lui sont pardonnés. »",
+  "explication": [
+   "Ce récit parle de la nuit du Destin, que le Coran dit meilleure que mille mois (sourate 97, verset 3).",
+   "Il promet le pardon à celui qui prie cette nuit avec foi.",
+   "Beaucoup de musulmans veillent plusieurs nuits à la fin du Ramadan pour la rencontrer.",
+   "Pour un chrétien : on voit combien ce mois est vécu dans l'espoir du pardon."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-3445",
