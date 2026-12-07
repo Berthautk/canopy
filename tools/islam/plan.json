@@ -34,7 +34,7 @@
     "id": "islam-1-2-priere-musulmane-disent-mots",
     "debut": 385,
     "fin": 602,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/priere-rangs.webp"
    },
    {
@@ -43,7 +43,7 @@
     "id": "islam-1-3-ablutions-pur-impur-toilettes",
     "debut": 603,
     "fin": 723,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/ablutions.webp"
    },
    {
@@ -52,7 +52,7 @@
     "id": "islam-1-4-ramadan-tabaski-cachent-deux",
     "debut": 724,
     "fin": 843,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/ramadan-famille.webp"
    },
    {
@@ -61,7 +61,7 @@
     "id": "islam-1-5-marabouts-amulettes-eau-coran",
     "debut": 844,
     "fin": 942,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/lanterne-chapelet.webp"
    },
    {
@@ -70,7 +70,7 @@
     "id": "islam-1-6-confreries-soufies-islam-saints",
     "debut": 943,
     "fin": 1049,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/hommes-priere-afrique.webp"
    },
    {
@@ -79,7 +79,7 @@
     "id": "islam-1-7-sunnites-chiites-autres",
     "debut": 1050,
     "fin": 1123,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/mosquee-blanche.webp"
    },
    {
@@ -88,7 +88,7 @@
     "id": "islam-1-8-cinq-piliers-pelerinage-vous",
     "debut": 1124,
     "fin": 1236,
-    "ecrite": false,
+    "ecrite": true,
     "image": "/assets/islam/hajj-kaaba.webp"
    }
   ]

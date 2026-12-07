@@ -528,10 +528,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3929,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Prophète ne sait pas ce qu'Allah fera de lui",
+  "texte": "Une femme des Ansar raconte la mort d'Uthman ibn Mazun, qu'elle soignait. Elle dit au corps : « Qu'Allah te fasse miséricorde. Je témoigne qu'Allah t'a honoré. » Le Prophète demande : « Comment le sais-tu ? » Elle répond qu'elle ne sait pas, mais qu'il ne peut y avoir plus digne. Il dit : « Par Allah, la mort l'a atteint et j'espère le meilleur pour lui. Mais par Allah, même si je suis le Messager d'Allah, je ne sais pas ce qu'Allah fera de moi. » La femme dit qu'elle ne déclarera plus jamais la piété de quelqu'un. Plus tard, elle voit en rêve un ruisseau qui coule pour Uthman. Le Prophète dit que c'est le signe de ses bonnes actions.",
+  "explication": [
+   "Uthman ibn Mazun est un compagnon très pieux du Prophète.",
+   "Même pour lui, le Prophète dit seulement : j'espère le meilleur.",
+   "Le Prophète ajoute qu'il ne sait pas non plus ce qu'Allah fera de lui.",
+   "Ce texte rejoint le Coran, sourate 46, verset 9, et montre qu'il n'y a pas d'assurance du salut."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-262",
@@ -888,10 +893,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2004,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le jeûne du jour d'Achoura",
+  "texte": "Ibn Abbas raconte que le Prophète est arrivé à Médine et a vu les juifs jeûner le jour d'Achoura. Ils lui ont dit : « C'est un jour béni. Allah a sauvé les enfants d'Israël de leur ennemi, et Moïse a jeûné ce jour. » Le Prophète a répondu : « Nous avons plus de droit sur Moïse que vous. » Il a jeûné ce jour et a ordonné de le jeûner.",
+  "explication": [
+   "Achoura est le dixième jour du mois de Muharram.",
+   "Pour les sunnites, ce jour rappelle la délivrance de Moïse.",
+   "Pour les chiites, le même jour rappelle la mort d'Hussein à Kerbala.",
+   "Le même jour a donc deux souvenirs différents."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1916",
@@ -1128,10 +1138,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5736,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La roqya : le scorpion et les moutons",
+  "texte": "Des compagnons du Prophète sont mal reçus par une tribu. Le chef de cette tribu est piqué par un scorpion, ou mordu par un serpent. Les compagnons veulent bien le soigner, mais contre un troupeau de moutons. L'un d'eux récite la Fatiha, la première sourate du Coran, sur le malade. Le chef guérit. Les compagnons n'osent pas garder les moutons avant d'avoir demandé au Prophète. Il sourit et dit : « Comment saviez-vous que la Fatiha est une roqya ? Prenez-les, et donnez-moi une part avec vous. »",
+  "explication": [
+   "La roqya est une prière de guérison : on récite des versets du Coran sur un malade.",
+   "Ici, c'est la première sourate, la Fatiha, qui est récitée.",
+   "Les compagnons demandent un salaire, et le Prophète trouve cela permis.",
+   "Le récit ne parle ni de papier cousu, ni de planchette, ni d'eau écrite."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "tirmidhi-2063",
@@ -1148,30 +1163,43 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2200,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La roqya permise, sans associationnisme",
+  "texte": "Awf ibn Malik dit au Prophète : « Avant l'islam, nous faisions des incantations. Qu'en penses-tu ? » Il répond : « Faites-moi connaître vos incantations. Il n'y a pas de mal dans une incantation qui ne contient pas d'associationnisme. »",
+  "explication": [
+   "Une incantation est une formule que l'on récite pour obtenir une guérison ou une protection.",
+   "L'associationnisme, ou shirk, c'est associer quelqu'un ou quelque chose à Dieu.",
+   "La règle est donc : on peut réciter, à condition de ne rien mettre à côté de Dieu.",
+   "Cette règle laisse entendre que certaines incantations sont interdites."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-5740",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5740,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le mauvais œil",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « L'effet du mauvais œil est une réalité. » Le même récit ajoute que le Prophète a aussi interdit le tatouage.",
+  "explication": [
+   "Le mauvais œil est l'idée qu'un regard envieux peut nuire à quelqu'un.",
+   "Ce hadith montre que le mauvais œil est reconnu dans les textes.",
+   "Beaucoup de gens s'appuient sur ce hadith pour porter des charmes contre le mauvais œil."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2199",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2199,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La roqya : une interdiction levée",
+  "texte": "Jabir ibn Abdallah raconte que le Prophète avait d'abord interdit les incantations. Des gens de la famille d'Amr ibn Hazm viennent lui dire : « Nous connaissons une incantation contre la piqûre de scorpion, mais tu l'as interdite. » Ils la récitent devant lui. Il dit : « Je n'y vois pas de mal. Celui d'entre vous qui peut rendre service à son frère, qu'il le fasse. »",
+  "explication": [
+   "Ce hadith montre que le Prophète a changé de position.",
+   "Il juge la formule d'après son contenu : il n'y trouve rien de mal.",
+   "Il parle de rendre service à son frère : la roqya est présentée comme un service."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-3902",
@@ -1188,10 +1216,13 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5705,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les soixante-dix mille et la roqya",
+  "texte": "Ibn Abbas rapporte que le Prophète a vu en vision des peuples entiers. Il a vu une immense foule, et on lui a dit : « C'est ta communauté. Soixante-dix mille d'entre eux entreront au paradis sans être jugés. » Il explique ensuite qui ils sont : « Ce sont ceux qui ne demandent pas la roqya, qui ne tirent pas de présage des oiseaux, qui ne se font pas brûler la peau, et qui mettent leur confiance en leur Seigneur. » Un compagnon, Ukasha, demande s'il en fait partie. Le Prophète répond oui.",
+  "explication": [
+   "Ce hadith met la confiance totale en Dieu au-dessus de la roqya.",
+   "Beaucoup de savants disent que la roqya reste permise, mais que ne rien demander est un degré plus haut."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-220",
@@ -1208,60 +1239,89 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 3883,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les amulettes sont de l'associationnisme",
+  "texte": "Zaynab, la femme d'Abdallah ibn Masud, rapporte qu'Abdallah a dit : « J'ai entendu le Messager d'Allah dire : les incantations, les amulettes et les philtres d'amour sont de l'associationnisme. » Zaynab raconte qu'elle allait voir un homme qui récitait une incantation sur son œil malade. Abdallah lui dit que c'était l'œuvre du Diable. Il lui conseille de dire la prière du Prophète : « Seigneur des hommes, enlève le mal et guéris. Tu es le Guérisseur. Il n'y a de remède que le tien. »",
+  "explication": [
+   "Le Prophète met ici dans la même liste les formules magiques, les amulettes et les philtres d'amour.",
+   "Le mot « associationnisme » désigne le péché de mettre quelqu'un ou quelque chose à côté de Dieu.",
+   "Abdallah propose à la place une simple prière à Dieu, le Guérisseur.",
+   "Les savants discutent la solidité de ce hadith."
+  ],
+  "authenticite": "Jugé authentique par Al-Albani et par Shuaib Al Arnaut (sahih lighairihi), et jugé faible par Zubair Ali Zai."
  },
  {
   "id": "ibnmajah-3530",
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 3530,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Abdallah brise l'amulette",
+  "texte": "Zaynab raconte qu'une vieille femme venait chez elle faire la roqya contre une maladie de peau. Un jour, son mari Abdallah entre et sent un fil à son cou. Il demande : « Qu'est-ce que c'est ? » Elle répond : « C'est une amulette contre cette maladie. » Il la prend, la casse et la jette. Il dit : « La famille d'Abdallah n'a pas besoin d'associationnisme. J'ai entendu le Messager d'Allah dire que les incantations, les amulettes et les charmes sont de l'associationnisme. » Puis il lui donne une prière à dire à la place.",
+  "explication": [
+   "Un compagnon proche du Prophète casse lui-même une amulette dans sa maison.",
+   "Il donne comme raison une parole du Prophète.",
+   "Le récit propose en remplacement une prière à Dieu, avec un peu d'eau sur l'œil.",
+   "Les savants discutent la solidité de ce récit."
+  ],
+  "authenticite": "Jugé authentique par Al-Albani et par Muhammad Fouad Abd al-Baqi, et jugé faible par Zubair Ali Zai."
  },
  {
   "id": "tirmidhi-2072",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 2072,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Celui qui suspend quelque chose",
+  "texte": "Isa ibn Abd ar-Rahman entre chez Abdallah ibn Ukaym, qui est malade. Il lui demande : « Pourquoi ne te suspends-tu rien ? » Abdallah répond : « La mort est meilleure que cela. Le Prophète a dit : celui qui se suspend quelque chose lui est confié. »",
+  "explication": [
+   "Suspendre quelque chose, c'est porter une amulette ou un charme.",
+   "« Lui est confié » veut dire que Dieu laisse cet homme à la chose qu'il a choisie.",
+   "Le malade préfère mourir plutôt que de porter une amulette.",
+   "Les savants jugent ce hadith bon ou faible, selon les cas."
+  ],
+  "authenticite": "Jugé bon (hasan) par Ahmad Shakir et par Al-Albani, et jugé faible par Zubair Ali Zai."
  },
  {
   "id": "abudawud-3893",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 3893,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Une prière écrite pour l'enfant",
+  "texte": "Abdallah ibn Amr rapporte que le Prophète leur apprenait des mots à dire en cas de peur : « Je cherche refuge dans les paroles parfaites d'Allah contre sa colère, contre le mal de ses serviteurs et contre les suggestions des démons. » Abdallah ibn Amr les apprenait à ses enfants assez grands. Pour l'enfant qui ne pouvait pas encore les dire, il les écrivait et les lui suspendait.",
+  "explication": [
+   "Les partisans de l'amulette en versets s'appuient sur ce récit.",
+   "Mais c'est un acte du compagnon Abdallah ibn Amr, et non une parole du Prophète.",
+   "Plusieurs savants jugent ce hadith faible.",
+   "Les savants ne sont pas d'accord entre eux sur ce point."
+  ],
+  "authenticite": "Jugé faible par Al-Albani et par Zubair Ali Zai, jugé bon (hasan) par Muhammad Muhyi Al-Din Abdul Hamid."
  },
  {
   "id": "muslim-2230",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2230,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Celui qui va chez un devin",
+  "texte": "Safiyya rapporte, d'après certaines épouses du Prophète, qu'il a dit : « Celui qui va chez un devin et l'interroge sur quelque chose, sa prière n'est pas acceptée pendant quarante nuits. »",
+  "explication": [
+   "Un devin est quelqu'un qui prétend connaître l'avenir ou les choses cachées.",
+   "Le texte parle de celui qui interroge, et pas seulement du devin.",
+   "La punition est que la prière n'est pas acceptée pendant quarante nuits.",
+   "Ce hadith est un des plus utilisés par les savants pour condamner la consultation des devins."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-3904",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 3904,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Croire un devin",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Celui qui va chez un devin et croit ce qu'il dit n'a plus rien à voir avec ce qui a été révélé à Mahomet. » Le même hadith ajoute d'autres interdits sur les relations conjugales.",
+  "explication": [
+   "Ce texte est plus fort que celui de Muslim : il parle de celui qui croit le devin.",
+   "« N'a plus rien à voir » est une expression très dure.",
+   "Elle veut dire que cet homme se coupe de ce qu'a apporté le Prophète."
+  ],
+  "authenticite": "Jugé authentique par Al-Albani, par Muhammad Muhyi Al-Din Abdul Hamid et par Shuaib Al Arnaut (sahih lighairihi), jugé bon par Zubair Ali Zai."
  },
  {
   "id": "tirmidhi-135",
@@ -1278,30 +1338,42 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 3905,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La science des étoiles",
+  "texte": "Ibn Abbas rapporte que le Prophète a dit : « Celui qui acquiert une part de la science des étoiles acquiert une part de la magie. Plus il en acquiert, plus il en reçoit. »",
+  "explication": [
+   "Il s'agit de l'astrologie, c'est-à-dire de lire l'avenir dans les étoiles.",
+   "Le hadith range cette pratique avec la magie."
+  ],
+  "authenticite": "Jugé bon (hasan) par Al-Albani, par Muhammad Muhyi Al-Din Abdul Hamid et par Zubair Ali Zai."
  },
  {
   "id": "muslim-537",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 537,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les lignes dans le sable et les devins",
+  "texte": "Muawiya ibn al-Hakam raconte qu'il a parlé pendant la prière derrière le Prophète. Celui-ci ne l'a ni grondé ni frappé. Il lui a seulement dit que la prière n'est pas faite pour parler. Plus tard, Muawiya dit : « Parmi nous, certains vont chez les devins. » Le Prophète répond : « Ne les consultez pas. » Muawiya dit : « Certains tirent des présages. » Le Prophète répond : « C'est quelque chose que l'on ressent dans le cœur : que cela ne vous arrête pas. » Muawiya dit : « Certains tracent des lignes. » Le Prophète répond : « Il y avait un prophète qui traçait des lignes. Ceux dont les lignes sont comme les siennes, c'est permis. »",
+  "explication": [
+   "Ce hadith est long. Il parle de trois pratiques d'avant l'islam : le devin, le présage, les lignes.",
+   "Pour les devins, la réponse est nette : ne les consultez pas.",
+   "Pour les lignes, la réponse est discutée.",
+   "Beaucoup de savants disent que personne ne peut savoir si ses lignes sont comme celles de ce prophète ancien."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-5757",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5757,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Il n'y a pas de présage",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Il n'y a pas d'adwa, ni de tiyara, ni de hama, ni de safar. »",
+  "explication": [
+   "La tiyara est le présage que l'on tire du vol des oiseaux.",
+   "Le texte rejette plusieurs croyances de l'ancienne Arabie.",
+   "Les savants ne sont pas tous d'accord sur le sens exact de chacun de ces mots."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-5758",
@@ -1318,10 +1390,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5763,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le sort jeté sur Mahomet",
+  "texte": "Aïcha raconte qu'un homme, Labid ibn al-Asam, a jeté un sort sur le Prophète. Le Prophète s'est mis à croire qu'il avait fait des choses qu'il n'avait pas faites. Un jour, il invoque Allah longtemps. Puis il dit : « Deux hommes sont venus. L'un s'est assis près de ma tête, l'autre près de mes pieds. L'un a dit : de quoi souffre cet homme ? L'autre : il est ensorcelé. Avec quoi ? Avec un peigne et des cheveux collés. Où cela ? Dans le puits de Dharwan. » Le Prophète s'y rend avec des compagnons, puis il ordonne de combler le puits.",
+  "explication": [
+   "Ce récit est utilisé par beaucoup de musulmans pour dire que personne n'est à l'abri de la sorcellerie.",
+   "Certains savants rejettent ce hadith, parce que le Coran présente comme une calomnie l'idée que Mahomet soit un homme ensorcelé (Coran, sourate 17, verset 47).",
+   "Ceux qui le défendent disent que le sort n'a touché que son corps, et non la révélation.",
+   "C'est un débat réel entre musulmans."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1",
@@ -1398,9 +1475,597 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 8,
+  "theme": "Les cinq piliers de l'islam",
+  "texte": "Ibn Omar rapporte que le Messager d'Allah a dit : « L'islam repose sur cinq principes : attester qu'il n'y a de dieu qu'Allah et que Mahomet est le Messager d'Allah, accomplir la prière, donner l'aumône obligatoire, faire le pèlerinage, et jeûner pendant le Ramadan. »",
+  "explication": [
+   "Ce sont les cinq piliers : la chahâda, la prière, la zakât, le hajj et le jeûne.",
+   "Ce sont des devoirs qui montrent la soumission à Dieu.",
+   "D'autres versions changent l'ordre du pèlerinage et du jeûne.",
+   "Le hadith ne dit pas que ces devoirs donnent l'assurance du paradis."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "abudawud-4596",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4596,
+  "theme": "Les groupes de la communauté",
+  "texte": "Le Prophète a dit : « Les juifs se sont divisés en soixante et onze ou soixante-douze groupes. Les chrétiens aussi. Et ma communauté se divisera en soixante-treize groupes. »",
+  "explication": [
+   "Le Prophète annonce que sa communauté se divisera, comme les juifs et les chrétiens avant elle.",
+   "Le chiffre des juifs et des chrétiens varie dans le récit : soixante et onze ou soixante-douze.",
+   "Ce hadith est connu dans toute la communauté musulmane. Chaque groupe pense souvent être le bon.",
+   "La suite, sur le feu et le paradis, est dans le numéro 4597."
+  ],
+  "authenticite": "Le savant al-Albani le juge hasan sahih (bon et authentique)."
+ },
+ {
+  "id": "abudawud-4597",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4597,
+  "theme": "Les groupes de la communauté",
+  "texte": "Mouawiya se lève et dit : « Le Messager d'Allah s'est levé parmi nous et a dit : Les gens du Livre avant vous se sont divisés en soixante-douze groupes. Cette communauté se divisera en soixante-treize. Soixante-douze iront en enfer, et un seul ira au paradis. C'est la majorité. »",
+  "explication": [
+   "Cette version est plus dure : un seul groupe sera sauvé.",
+   "Le groupe sauvé est appelé « la majorité », ou « la communauté ».",
+   "Chaque courant de l'islam pense être ce groupe.",
+   "Les savants discutent de la force de cette version, surtout de la partie sur l'enfer."
+  ],
+  "authenticite": "Le savant al-Albani le juge hasan (bon). Les savants discutent de sa force."
+ },
+ {
+  "id": "tirmidhi-3713",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 3713,
+  "theme": "Ali et Ghadir Khoumm",
+  "texte": "Le Prophète a dit : « Celui dont je suis le mawla, Ali est aussi son mawla. »",
+  "explication": [
+   "Le mot arabe mawla veut dire « maître », mais aussi « ami » ou « protecteur ».",
+   "Les chiites y voient la désignation d'Ali comme successeur.",
+   "Les sunnites acceptent le hadith, mais lisent le mot comme « ami ».",
+   "Le texte ne dit pas le mot « calife » ou « successeur »."
+  ],
+  "authenticite": "Les savants al-Albani et Shakir le jugent sahih (authentique)."
+ },
+ {
+  "id": "bukhari-664",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 664,
+  "theme": "Abu Bakr dirige la prière",
+  "texte": "Aïcha raconte que le Prophète, malade, a dit : « Dites à Abu Bakr de diriger la prière. » On lui répond qu'Abu Bakr a le cœur tendre. Il redit l'ordre trois fois. Abu Bakr dirige donc la prière. Le Prophète se sent mieux, vient s'asseoir à côté de lui et prie avec lui.",
+  "explication": [
+   "Pour les sunnites, ce récit montre que Mahomet a préféré Abu Bakr.",
+   "Celui qui dirige la prière est capable de diriger la communauté, disent-ils.",
+   "Les chiites ne tirent pas la même conclusion de ce récit.",
+   "Le texte ne parle pas du successeur dans la communauté."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6830",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6830,
+  "theme": "Le choix d'Abu Bakr",
+  "texte": "Au cours d'un pèlerinage, on dit au calife Omar : « Quelqu'un dit : si Omar meurt, je donnerai mon serment à un tel. Le serment fait à Abu Bakr fut un acte soudain, et il a réussi. » Omar répond : « C'est vrai, mais Allah nous a gardés de son mal. » Il ajoute qu'Ali, Zubayr et leurs amis s'étaient opposés, tandis que les émigrés se réunissaient autour d'Abu Bakr.",
+  "explication": [
+   "Le récit est long. Ce texte en donne l'essentiel sur Abu Bakr.",
+   "Omar reconnaît que le choix d'Abu Bakr a été rapide.",
+   "Il dit aussi qu'Ali et Zubayr n'étaient pas d'accord ce jour-là.",
+   "Les chiites s'appuient sur ce genre de récit pour dire que la succession fut contestée."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4416",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4416,
+  "theme": "Ali et Aaron",
+  "texte": "Sa'd rapporte que le Prophète est parti pour Tabouk et a laissé Ali à Médine. Ali dit : « Me laisses-tu avec les femmes et les enfants ? » Le Prophète répond : « N'es-tu pas content d'être pour moi ce qu'Aaron était pour Moïse ? Mais il n'y aura pas de prophète après moi. »",
+  "explication": [
+   "Aaron était le frère de Moïse et son aide. Il l'a remplacé pendant son absence.",
+   "Les chiites y voient un grand rang pour Ali.",
+   "Les sunnites disent que c'était un remplacement de quelques semaines, pour une expédition.",
+   "La phrase finale rappelle qu'Ali n'est pas prophète."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-45",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 45,
+  "theme": "Le verset « Aujourd'hui j'ai parachevé votre religion »",
+  "texte": "Un juif dit à Omar : « Il y a un verset dans votre livre que vous lisez tous. Si on nous l'avait révélé, nous en ferions un jour de fête. » C'est le verset : « Aujourd'hui, j'ai parachevé pour vous votre religion. » Omar répond : « Nous savons quand et où il a été révélé. C'était un vendredi, et le Prophète se tenait à Arafat. »",
+  "explication": [
+   "Il s'agit du Coran, sourate 5, verset 3.",
+   "Omar dit que le verset a été révélé à Arafat, pendant le pèlerinage.",
+   "Des chiites pensent qu'il a été révélé à Ghadîr Khoumm, au sujet d'Ali.",
+   "Le verset lui-même ne nomme personne."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-1406",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1406,
+  "theme": "Le mariage temporaire",
+  "texte": "Sabra raconte que le Prophète leur a permis le mariage temporaire, l'année de la conquête de La Mecque. Il a vécu trois nuits avec une femme, contre un manteau. Puis le Prophète a dit : « Je vous l'avais permis. Mais Allah l'a interdit jusqu'au jour de la résurrection. Que celui qui a une telle femme la laisse partir. »",
+  "explication": [
+   "Ce mariage a une durée et une somme fixées d'avance, ici un manteau.",
+   "Les sunnites disent que le Prophète l'a ensuite interdit pour toujours, comme ici.",
+   "Les chiites duodécimains le permettent encore et disent que c'est Omar qui l'a interdit.",
+   "Ce hadith est l'un de plusieurs récits de Muslim sur ce sujet."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-5115",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5115,
+  "theme": "Le mariage temporaire interdit",
+  "texte": "Ali dit à Ibn Abbas : « Pendant la bataille de Khaybar, le Prophète a interdit le mariage temporaire et la viande d'âne. »",
+  "explication": [
+   "Ce récit donne Khaybar comme moment de l'interdiction, et non la conquête de La Mecque.",
+   "Les récits ne s'accordent donc pas sur le moment de l'interdiction.",
+   "Ali est présenté comme témoin de l'interdiction.",
+   "Des chiites répondent que c'est Omar qui a interdit le mariage temporaire."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-2313",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2313,
+  "theme": "Les dons aux cœurs à gagner",
+  "texte": "Après la conquête de La Mecque et la bataille de Hunayn, le Prophète a donné cent chameaux à Safwan ibn Umayya, puis cent autres, puis cent autres. Safwan raconte : « Le Prophète m'a donné ce qu'il m'a donné, alors qu'il était pour moi l'homme le plus détesté. Mais il a continué à me donner, jusqu'à devenir pour moi le plus cher. »",
+  "explication": [
+   "Safwan venait de La Mecque et n'était pas encore un vrai croyant.",
+   "Le Prophète lui a donné beaucoup de biens pour gagner son cœur.",
+   "On rapproche ce fait du Coran, sourate 9, verset 60 : « ceux dont les cœurs sont à gagner ».",
+   "Les savants discutent encore de l'usage de cette part de la zakât."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3147",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3147,
+  "theme": "Les dons après Hunayn",
+  "texte": "Anas raconte que le Prophète a reçu le butin de la tribu Hawazin. Il a donné jusqu'à cent chameaux à certains hommes de Qoraïch. Des hommes de Médine ont dit : « Il donne à Qoraïch et nous laisse, alors que nos épées sont encore mouillées de leur sang. » Le Prophète les a réunis. Il a dit qu'il donnait à des gens tout proches de l'incroyance. Puis il leur a dit : « Ne voulez-vous pas que les gens s'en aillent avec des biens, et que vous reveniez chez vous avec le Messager d'Allah ? »",
+  "explication": [
+   "Ce récit est une version résumée de Bukhari 3147.",
+   "Le Prophète donne à des gens qui viennent de se convertir, pour raffermir leur foi.",
+   "Des hommes de Médine se plaignent, car ils ont combattu.",
+   "Le récit éclaire l'expression du Coran : « ceux dont les cœurs sont à gagner »."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1597",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1597,
+  "theme": "Omar et la Pierre Noire",
+  "texte": "`Abis ibn Rabia raconte qu'Omar s'est approché de la Pierre Noire, l'a embrassée et a dit : « Je sais que tu n'es qu'une pierre. Tu ne peux faire ni bien ni mal à personne. Si je n'avais pas vu le Messager d'Allah t'embrasser, je ne t'aurais pas embrassée. »",
+  "explication": [
+   "La Pierre Noire est un rocher encastré dans un coin de la Kaaba.",
+   "Omar dit que la pierre n'a aucun pouvoir.",
+   "Il l'embrasse seulement parce que le Prophète l'a fait.",
+   "Pour les musulmans, l'acte est une obéissance, non une adoration."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3364",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3364,
+  "theme": "Agar, Ismaël et Zamzam",
+  "texte": "Ibn Abbas rapporte que Abraham a amené la mère d'Ismaël et son bébé près de la Kaaba. Il leur a laissé des dattes et une gourde d'eau, et il est parti. Elle lui a demandé : « Allah te l'a-t-il ordonné ? » Il a répondu : « Oui. » Elle a dit : « Alors il ne nous abandonnera pas. » Quand l'eau a manqué, elle a couru sept fois entre Safâ et Marwa. Le Prophète a dit : « C'est l'origine de la marche entre ces deux collines. » Un ange a fait jaillir l'eau de Zamzam. Plus tard, des gens de la tribu de Jourhoum se sont installés près de la source.",
+  "explication": [
+   "Le récit est long. Ce texte en donne l'essentiel.",
+   "La course entre Safâ et Marwa vient de ce récit.",
+   "Le Coran ne raconte pas cette scène et ne nomme pas Agar.",
+   "La Bible raconte la détresse d'Agar dans le désert de Beer-Schéba (Genèse 21:14-19)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2478",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2478,
+  "theme": "Les idoles autour de la Kaaba",
+  "texte": "Abdallah ibn Masoud raconte que le Prophète est entré à La Mecque, où il y avait trois cent soixante idoles autour de la Kaaba. Il les frappait avec un bâton et disait : « La vérité est venue, et le mensonge a disparu. »",
+  "explication": [
+   "Cela se passe à la conquête de La Mecque.",
+   "Les Arabes païens venaient déjà en pèlerinage à la Kaaba avant l'islam.",
+   "Mahomet a nettoyé la Kaaba des idoles.",
+   "Il a gardé ensuite la Kaaba comme centre du pèlerinage."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-369",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 369,
+  "theme": "Plus de païens, plus d'hommes nus à la Kaaba",
+  "texte": "Abu Huraira raconte que, l'année avant le dernier pèlerinage du Prophète, Abu Bakr l'a envoyé à Mina avec d'autres. Ils ont annoncé : « Après cette année, aucun païen ne fera le pèlerinage, et aucun homme nu ne fera le tour de la Kaaba. » Puis le Prophète a envoyé Ali lire la sourate 9.",
+  "explication": [
+   "Cette annonce a eu lieu le jour du sacrifice, à Mina.",
+   "Elle montre que des païens faisaient le pèlerinage, et que certains faisaient le tour de la Kaaba nus.",
+   "Elle montre aussi que l'islam a changé les rites.",
+   "Elle est liée au Coran, sourate 9, versets 1 à 3."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4520",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4520,
+  "theme": "Arafat et Mouzdalifa",
+  "texte": "Aïcha raconte que les Qoraïch et ceux qui suivaient leur religion s'arrêtaient à Mouzdalifa et se nommaient les Hums. Le reste des Arabes s'arrêtait à Arafat. Quand l'islam est venu, Allah a ordonné à son Prophète d'aller à Arafat et d'y rester, puis de repartir de là. C'est le sens du verset : « Déferlez par où les gens déferlent. »",
+  "explication": [
+   "Il s'agit du Coran, sourate 2, verset 199.",
+   "Les Arabes connaissaient déjà Arafat avant l'islam.",
+   "Les Qoraïch s'en tenaient à l'écart, par fierté.",
+   "Mahomet a ordonné à tous de se tenir à Arafat."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1643",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1643,
+  "theme": "Safâ et Marwa, et l'idole Manat",
+  "texte": "Orwa demande à Aïcha le sens du verset sur Safâ et Marwa, qui dit qu'il n'y a pas de péché à y aller. Aïcha répond que le verset est venu pour des gens de Médine. Avant l'islam, ils faisaient le pèlerinage pour une idole nommée Manat, et ne couraient pas entre Safâ et Marwa. Devenus musulmans, ils ont demandé au Messager d'Allah s'ils pouvaient le faire. Allah a révélé le verset. Aïcha ajoute que le Prophète a fixé cette course comme règle.",
+  "explication": [
+   "Il s'agit du Coran, sourate 2, verset 158.",
+   "Un autre récit dit que tous les Arabes faisaient déjà cette course, sauf les gens de Manat.",
+   "Le hadith montre que ce rite était lié à des idoles chez certains, avant l'islam.",
+   "Aïcha insiste : la course est obligatoire, car le Prophète l'a établie."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1521",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1521,
+  "theme": "Le pèlerinage qui efface les péchés",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Celui qui fait le pèlerinage pour plaire à Allah, sans relations avec sa femme et sans péché, revient comme au jour où sa mère l'a mis au monde. »",
+  "explication": [
+   "C'est pour cela que le pèlerinage est le rêve de beaucoup de musulmans.",
+   "La promesse a des conditions : la sincérité, et l'absence de péché pendant le pèlerinage.",
+   "Le pèlerin ne peut pas savoir si Dieu a accepté son pèlerinage.",
+   "Le Coran dit aussi que tous passeront par l'enfer (sourate 19, versets 71 et 72)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-1349",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1349,
+  "theme": "Le pèlerinage accepté",
+  "texte": "Abu Huraira rapporte que le Messager d'Allah a dit : « Une petite visite efface les péchés commis entre elle et la suivante. Et un pèlerinage accepté n'a pas d'autre récompense que le paradis. »",
+  "explication": [
+   "La petite visite s'appelle l'omra. On peut la faire à tout moment de l'année.",
+   "Le grand pèlerinage s'appelle le hajj.",
+   "Le mot « accepté » est important : c'est Dieu qui accepte.",
+   "Personne ne peut être sûr que son pèlerinage soit accepté."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-225",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 225,
   "theme": "À classer",
   "texte": "",
   "explication": [],
   "authenticite": ""
+ },
+ {
+  "id": "bukhari-321",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 321,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-164",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 164,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3860",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3860,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-499",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 499,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-500",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 500,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-604",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 604,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-608",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 608,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-631",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 631,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-831",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 831,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3370",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3370,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-40",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 40,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-82",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 82,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-528",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 528,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-510",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 510,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-349",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 349,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2014",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2014,
+  "theme": "La nuit du Destin",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3445",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3445,
+  "theme": "Ne pas exagérer les louanges du Prophète",
+  "texte": "Omar rapporte qu'il a entendu le Prophète dire : « N'exagérez pas dans vos éloges envers moi, comme les chrétiens l'ont fait pour le fils de Marie. Je ne suis qu'un serviteur. Dites donc : le serviteur d'Allah et son messager. »",
+  "explication": [
+   "Le Prophète refuse d'être loué comme les chrétiens louent Jésus.",
+   "Il se présente comme un serviteur d'Allah.",
+   "Certains musulmans citent ce hadith contre la vénération des saints et des tombes.",
+   "Les chrétiens y voient un regard de l'islam sur leur foi en Jésus."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6502",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6502,
+  "theme": "Le serviteur qui s'approche d'Allah",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Allah a dit : Je déclare la guerre à celui qui s'en prend à l'un de Mes proches. Ce que J'aime le plus, pour que Mon serviteur se rapproche de Moi, c'est ce que Je lui ai rendu obligatoire. Et Mon serviteur continue de se rapprocher de Moi par des actes en plus de ce qui est obligatoire, jusqu'à ce que Je l'aime. Alors Je deviens son ouïe, sa vue, sa main et son pied. S'il Me demande, Je lui donne. S'il cherche refuge en Moi, Je le protège. »",
+  "explication": [
+   "Ce hadith est une parole d'Allah rapportée par le Prophète, qu'on appelle « hadith qudsi ».",
+   "Le mot arabe traduit par « proche » est « wali », que l'on traduit aussi par « saint » ou « allié ».",
+   "Les soufis y voient la base de l'idée de saint, et l'idée de se rapprocher de Dieu par des actes en plus.",
+   "Les savants musulmans ne s'accordent pas sur ce que ce hadith permet."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1330",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1330,
+  "theme": "Les tombes des prophètes comme lieux de prière",
+  "texte": "Aïcha raconte que, pendant sa dernière maladie, le Prophète a dit : « Qu'Allah maudisse les juifs et les chrétiens : ils ont pris les tombes de leurs prophètes comme lieux de prière. » Aïcha ajoute que, sans cela, on aurait rendu sa tombe visible, mais qu'elle craint qu'elle devienne un lieu de prière.",
+  "explication": [
+   "Ce hadith est dit dans les derniers jours du Prophète.",
+   "Il vise ceux qui font d'une tombe un lieu de prière.",
+   "Les musulmans qui rejettent la vénération des saints s'appuient sur lui."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-532",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 532,
+  "theme": "Ne prenez pas les tombes pour des mosquées",
+  "texte": "Jundub raconte qu'il a entendu le Prophète cinq jours avant sa mort. Il a dit qu'Allah l'avait pris comme ami, comme Il avait pris Abraham, et que s'il avait dû prendre un ami parmi les siens, c'aurait été Abu Bakr. Il a ajouté : « Prenez garde à ceux qui vous ont précédés et qui prenaient les tombes de leurs prophètes et de leurs hommes pieux comme lieux de prière. Ne prenez pas les tombes pour des mosquées. Je vous l'interdis. »",
+  "explication": [
+   "Cette parole est dite cinq jours avant la mort du Prophète.",
+   "Elle vise les tombes des prophètes et des hommes pieux, c'est-à-dire des saints.",
+   "Elle est utilisée par les musulmans qui rejettent la vénération des tombes.",
+   "Elle ne parle pas de la simple visite d'une tombe, qui est permise par un autre hadith."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-977",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 977,
+  "theme": "Visiter les tombes est permis",
+  "texte": "Ibn Buraida rapporte que son père a entendu le Prophète dire : « Je vous avais interdit de visiter les tombes, mais maintenant vous pouvez les visiter. Je vous avais interdit de manger la viande des animaux sacrifiés après trois jours, mais vous pouvez la garder aussi longtemps que vous voulez. Je vous avais interdit le nabidh dans certaines outres, mais vous pouvez en boire dans tous les récipients. Ne buvez rien d'enivrant. »",
+  "explication": [
+   "Le Prophète lève ici plusieurs interdictions qu'il avait posées auparavant.",
+   "Parmi elles, l'interdiction de visiter les tombes.",
+   "Le nabidh est une boisson faite de dattes ou de raisins trempés dans l'eau.",
+   "Les visites de tombes sont donc permises, mais d'autres hadiths interdisent d'y prier comme dans une mosquée."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2697",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2697,
+  "theme": "Ce qu'on ajoute à la religion est rejeté",
+  "texte": "Aïcha rapporte que le Prophète a dit : « Si quelqu'un invente quelque chose qui ne fait pas partie de notre religion, cela sera rejeté. »",
+  "explication": [
+   "Ce qu'on invente dans la religion s'appelle une « innovation », bid'a en arabe.",
+   "Beaucoup de musulmans réformistes citent ce hadith contre les fêtes et les pratiques qui n'existaient pas au temps du Prophète.",
+   "D'autres musulmans disent qu'il y a de bonnes innovations, comme les fêtes qui rappellent le Prophète.",
+   "Ce débat oppose souvent les confréries aux salafistes."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "muslim-2701",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2701,
+  "theme": "Les assemblées où l'on se souvient d'Allah",
+  "texte": "Muawiya va vers un cercle de gens assis dans la mosquée. Il leur demande ce qu'ils font. Ils répondent qu'ils sont assis pour se souvenir d'Allah. Il leur demande de jurer qu'ils n'ont pas d'autre but. Il explique ensuite que le Prophète avait fait de même avec un cercle de compagnons. Ceux-ci avaient dit qu'ils étaient là pour se souvenir d'Allah et Le louer de les avoir guidés vers l'islam. Le Prophète avait dit : « Gabriel est venu m'informer qu'Allah parle de vous aux anges avec fierté. »",
+  "explication": [
+   "Ce hadith montre le Prophète approuvant une assemblée où l'on se souvient d'Allah.",
+   "Les confréries soufies s'appuient sur ce récit pour leurs réunions de « dhikr ».",
+   "Les confréries et leurs critiques ne lisent pas ce hadith de la même façon."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "abudawud-1502",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 1502,
+  "theme": "Compter la louange sur les doigts",
+  "texte": "Abdallah ibn Amr raconte : « J'ai vu le Messager d'Allah compter la glorification d'Allah sur ses doigts. » Une version précise : avec la main droite.",
+  "explication": [
+   "Ce hadith montre une manière de compter les formules de louange : avec les doigts.",
+   "Les soufis utilisent un chapelet à grains. Ses défenseurs disent que c'est une aide pour compter.",
+   "Ses adversaires disent que le chapelet n'est pas la manière du Prophète.",
+   "Les savants jugent ce hadith authentique ou faible, selon les cas."
+  ],
+  "authenticite": "Jugé authentique par Al-Albani et par Muhammad Muhyi Al-Din Abdul Hamid, et jugé faible par Zubair Ali Zai."
  }
 ]

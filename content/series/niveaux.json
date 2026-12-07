@@ -1018,35 +1018,42 @@
             },
             {
               "titre": "La prière musulmane : ce que disent les mots",
-              "id": null
+              "id": "islam-1-2-priere-musulmane-disent-mots"
             },
             {
               "titre": "Ablutions, pur et impur, toilettes : un monde de règles",
-              "id": null
+              "id": "islam-1-3-ablutions-pur-impur-toilettes"
             },
             {
               "titre": "Ramadan et Tabaski : ce que cachent les deux grandes fêtes",
-              "id": null
+              "id": "islam-1-4-ramadan-tabaski-cachent-deux"
             },
             {
               "titre": "Marabouts, amulettes et eau du Coran",
-              "id": null
+              "id": "islam-1-5-marabouts-amulettes-eau-coran"
             },
             {
               "titre": "Les confréries soufies : l'islam des saints et des chapelets",
-              "id": null
+              "id": "islam-1-6-confreries-soufies-islam-saints"
             },
             {
               "titre": "Sunnites, chiites et les autres",
-              "id": null
+              "id": "islam-1-7-sunnites-chiites-autres"
             },
             {
               "titre": "Les cinq piliers, et le pèlerinage que vous ne voyez pas",
-              "id": null
+              "id": "islam-1-8-cinq-piliers-pelerinage-vous"
             }
           ],
           "enseignements": [
-            "islam-1-1-comment-islam-s-repandu"
+            "islam-1-1-comment-islam-s-repandu",
+            "islam-1-2-priere-musulmane-disent-mots",
+            "islam-1-3-ablutions-pur-impur-toilettes",
+            "islam-1-4-ramadan-tabaski-cachent-deux",
+            "islam-1-5-marabouts-amulettes-eau-coran",
+            "islam-1-6-confreries-soufies-islam-saints",
+            "islam-1-7-sunnites-chiites-autres",
+            "islam-1-8-cinq-piliers-pelerinage-vous"
           ]
         },
         {
