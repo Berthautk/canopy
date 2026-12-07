@@ -4751,120 +4751,185 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 3029,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La prostitution forcée des servantes",
+  "texte": "Jabir rapporte qu'Abdullah ibn Ubayy disait à sa servante d'aller gagner de l'argent en se prostituant. Il avait deux servantes, Musaika et Umaima, et il les forçait. Elles se sont plaintes au Prophète. Le verset est alors descendu : « Ne contraignez pas vos servantes à la prostitution » (Coran, sourate 24, verset 33).",
+  "explication": [
+   "Le récit explique la raison de la descente du verset 24:33.",
+   "Le maître est Abdullah ibn Ubayy, un notable de Médine.",
+   "Les servantes se sont plaintes au Prophète.",
+   "Le verset interdit de forcer les servantes.",
+   "Il montre que ces abus existaient."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-1456",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1456,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les captives de Hunayn et le verset 4:24",
+  "texte": "Abu Said al-Khudri raconte qu'après la bataille de Hunayn, l'armée a fait des prisonniers à Autas. Les compagnons hésitaient à avoir des relations avec les femmes capturées, car leurs maris étaient polythéistes. Alors est descendu le verset : « Et les femmes déjà mariées, sauf celles que possèdent vos mains droites » (Coran, sourate 4, verset 24).",
+  "explication": [
+   "Le récit donne la raison de la descente du verset 4:24.",
+   "Les femmes capturées avaient encore leur mari, resté chez les polythéistes.",
+   "Le verset rend ces femmes permises à ceux qui les ont prises.",
+   "Une version précise : après la fin de leur délai d'attente.",
+   "Les juristes en ont tiré la règle sur les captives de guerre."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-2229",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2229,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les captives et le coït interrompu",
+  "texte": "Abu Said al-Khudri raconte que des compagnons ont reçu des captives dans le butin et s'intéressent à leur valeur. Ils demandent au Prophète ce qu'il pense du coït interrompu. Il répond qu'il vaut mieux ne pas le faire, car toute âme que Dieu veut faire naître viendra à l'existence.",
+  "explication": [
+   "Les compagnons parlent de captives reçues comme part de butin.",
+   "Le récit laisse entendre qu'ils veulent éviter une grossesse, pour ne pas diminuer la valeur de la femme.",
+   "Le Prophète ne l'interdit pas, mais il dit qu'il vaut mieux s'en abstenir.",
+   "Le récit montre que les relations avec les captives étaient une pratique connue.",
+   "Il montre aussi que les captives avaient un prix, comme des biens."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-2517",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2517,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Affranchir un esclave",
+  "texte": "Abu Houraira rapporte une parole du Prophète : celui qui affranchit un esclave musulman, Dieu sauvera du feu de l'enfer chaque partie de son corps, comme il a libéré chaque partie du corps de l'esclave.",
+  "explication": [
+   "Libérer un esclave est présenté comme une œuvre qui sauve du feu.",
+   "Le texte parle d'un esclave musulman.",
+   "Il compare les membres de l'esclave libéré et ceux du maître sauvé.",
+   "Un récit ajoute qu'Ali ibn al-Husayn a libéré un esclave après avoir entendu ce hadith."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-30",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 30,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les esclaves sont des frères",
+  "texte": "Abu Dhar a insulté un homme en parlant de sa mère. Le Prophète lui dit qu'il a encore un trait de l'ignorance. Il ajoute que les esclaves sont des frères, que Dieu les a placés sous la responsabilité de leurs maîtres. Le maître doit les nourrir et les habiller comme lui, et ne pas leur demander plus que ce qu'ils peuvent faire.",
+  "explication": [
+   "Le Prophète dit : « Vos esclaves sont vos frères. »",
+   "Le maître doit donner à l'esclave la même nourriture et le même habit.",
+   "Il ne doit pas lui imposer un travail trop lourd, et doit l'aider s'il le fait.",
+   "Le texte demande la bonté envers l'esclave. Il ne demande pas de l'abolir.",
+   "Abu Dhar avait lui-même donné à son esclave un manteau pareil au sien."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-1657",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1657,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Frapper son esclave",
+  "texte": "Ibn Omar a libéré un esclave et dit qu'il n'a même pas de récompense pour cela. Il rapporte que le Prophète a dit : celui qui gifle ou frappe son esclave sans raison doit, pour réparer, le libérer. Dans un autre récit, il voit des marques de coups sur le dos de son esclave et lui dit : « Tu es libre. »",
+  "explication": [
+   "Frapper son esclave sans raison est une faute qu'il faut réparer.",
+   "La réparation est de libérer l'esclave.",
+   "Ibn Omar applique lui-même cette règle.",
+   "Le texte limite la violence des maîtres.",
+   "Il ne dit pas que la possession d'un esclave est interdite."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-1731",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1731,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les trois choix donnés à l'ennemi",
+  "texte": "Quand le Messager d'Allah envoyait un chef à la tête d'une troupe, il lui conseillait de craindre Allah et de bien traiter les musulmans. Il disait : « Combats au nom d'Allah. Ne vole pas le butin, ne trahis pas ton engagement, ne mutile pas, ne tue pas les enfants. Quand tu rencontres tes ennemis polythéistes, invite-les à trois choses. Invite-les à l'islam. S'ils refusent, demande-leur la jizya. S'ils refusent de la payer, demande l'aide d'Allah et combats-les. »",
+  "explication": [
+   "Ce hadith est la base des « trois choix » : islam, impôt (jizya) ou combat.",
+   "Il contient aussi des règles de guerre : ne pas trahir, ne pas mutiler, ne pas tuer les enfants.",
+   "Plus loin, il dit au chef de ne pas promettre la garantie d'Allah et du Prophète à une ville assiégée, mais sa propre garantie.",
+   "Le hadith parle des « polythéistes ». Les juristes l'ont appliqué aussi aux gens du Livre pour la jizya."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3162",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3162,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Respecter le pacte avec les protégés",
+  "texte": "Des gens disent au calife Omar : « Chef des croyants, donne-nous un conseil. » Il répond : « Je vous conseille de respecter le pacte d'Allah avec les protégés, car c'est le pacte de votre Prophète et la source de subsistance de vos familles. »",
+  "explication": [
+   "Les « protégés » (dhimmis) sont les non-musulmans qui vivent sous autorité musulmane.",
+   "Omar demande de respecter le pacte fait avec eux.",
+   "Il donne deux raisons : c'est le pacte du Prophète, et leurs impôts font vivre les familles des musulmans.",
+   "Ce texte est souvent cité par les musulmans qui disent que l'islam protège les chrétiens."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3166",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3166,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Celui qui tue un homme lié par un pacte",
+  "texte": "Le Prophète a dit : « Celui qui tue une personne qui a un pacte avec les musulmans ne sentira pas l'odeur du paradis, bien que cette odeur se sente à quarante ans de distance. »",
+  "explication": [
+   "Une personne « liée par un pacte » est un non-musulman protégé ou en paix avec les musulmans.",
+   "La menace est très grave : celui qui la tue ne sentira même pas l'odeur du paradis.",
+   "Les musulmans qui veulent défendre les chrétiens citent ce hadith.",
+   "Mais d'autres textes de la loi classique donnent au non-musulman un prix du sang moindre, ou refusent la peine de mort contre le meurtrier musulman."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-6915",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6915,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Un musulman n'est pas tué pour un non-croyant",
+  "texte": "Abu Juhayfa demande à Ali : « As-tu autre chose que le Coran ? » Ali répond : « Non, sauf la capacité de comprendre le Livre d'Allah et ce qui est écrit sur cette feuille. » Sur la feuille, il y a les règles du prix du sang, de la libération des captifs, et le jugement qu'on ne tue pas un musulman pour avoir tué un non-croyant.",
+  "explication": [
+   "Ali est le cousin et le gendre de Mahomet, et le quatrième calife.",
+   "La règle dit qu'on ne tue pas un musulman pour avoir tué un « kafir », un non-croyant.",
+   "Les écoles de droit discutent de ce point. L'école hanafite pense autrement et applique la peine aussi dans ce cas.",
+   "Beaucoup de juristes ont conclu que la vie d'un non-musulman n'avait pas la même valeur légale que celle d'un musulman."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-6764",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6764,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Un musulman et un non-croyant n'héritent pas l'un de l'autre",
+  "texte": "Le Prophète a dit : « Un musulman n'hérite pas d'un non-croyant, et un non-croyant n'hérite pas d'un musulman. »",
+  "explication": [
+   "Cette règle fait partie de la loi de l'héritage.",
+   "Si un fils devient chrétien, il ne peut pas hériter de son père musulman.",
+   "Elle explique une crainte de ceux qui pensent à quitter l'islam : perdre l'héritage.",
+   "La plupart des écoles de droit appliquent cette règle."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2167",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2167,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ne pas saluer les premiers les Juifs et les Chrétiens",
+  "texte": "Abu Huraira rapporte que le Messager d'Allah a dit : « Ne saluez pas les premiers les Juifs et les Chrétiens, et si vous en rencontrez un sur la route, poussez-le vers le côté le plus étroit. »",
+  "explication": [
+   "Le hadith donne deux règles : ne pas saluer le premier, et laisser le chrétien sur le côté du chemin.",
+   "Les savants discutent de l'usage de ce hadith. Certains disent qu'il parle d'un moment précis de la vie de Mahomet.",
+   "D'autres le prennent comme une règle générale.",
+   "Beaucoup de musulmans saluent les chrétiens les premiers, sans problème."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-2142",
@@ -4961,130 +5026,196 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6094,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La véracité et le mensonge",
+  "texte": "Abdullah rapporte que le Prophète a dit : la véracité mène à la droiture, et la droiture mène au paradis. Le mensonge mène à la perversité, et la perversité mène au feu. Un homme continue à dire la vérité jusqu'à être inscrit comme véridique auprès de Dieu, ou à mentir jusqu'à être inscrit comme menteur.",
+  "explication": [
+   "Le hadith lie la vérité au paradis et le mensonge au feu.",
+   "Il parle d'une habitude : on devient ce qu'on répète.",
+   "Il montre que le mensonge est un péché grave dans l'islam.",
+   "Il sert de base à l'idée que le mensonge est interdit en règle générale."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-33",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 33,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les signes de l'hypocrite",
+  "texte": "Abu Houraira rapporte que le Prophète a dit : l'hypocrite a trois signes. Quand il parle, il ment. Quand il promet, il ne tient pas sa promesse. Quand on lui confie quelque chose, il trahit.",
+  "explication": [
+   "Le texte compte le mensonge parmi les signes de l'hypocrisie.",
+   "Il y ajoute la promesse non tenue et la trahison de confiance.",
+   "Il montre que la parole fidèle est une valeur forte.",
+   "Il est cité pour rappeler que l'islam condamne le mensonge en règle générale."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-101",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 101,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Celui qui trompe n'est pas des nôtres",
+  "texte": "Abu Houraira rapporte que le Prophète a dit : celui qui prend les armes contre nous ne fait pas partie de nous, et celui qui agit de façon malhonnête envers nous ne fait pas partie de nous.",
+  "explication": [
+   "Le texte condamne la tromperie, y compris dans les affaires.",
+   "Il est souvent cité contre la fraude dans le commerce.",
+   "Il montre que la tromperie des autres n'est pas permise en général."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-2692",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2692,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Réconcilier les gens",
+  "texte": "Oumm Koulthoum a entendu le Prophète dire : celui qui réconcilie des gens en inventant de bonnes paroles, ou en disant de bonnes choses, n'est pas un menteur.",
+  "explication": [
+   "La réconciliation est une œuvre bonne.",
+   "On peut dire de bonnes paroles pour rapprocher deux personnes fâchées.",
+   "Les savants discutent : est-ce un vrai mensonge permis, ou une parole qui n'est pas toute la vérité ?",
+   "Le texte ne parle pas des non-musulmans."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-2605",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2605,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les trois cas où l'on peut dire des choses fausses",
+  "texte": "Oumm Koulthoum a entendu le Prophète dire : n'est pas menteur celui qui cherche à réconcilier les gens et qui dit de bonnes choses. Ibn Shihab ajoute qu'il n'a entendu d'exception pour les paroles fausses que dans trois cas : la guerre, la réconciliation et ce qu'un mari dit à sa femme ou une femme à son mari.",
+  "explication": [
+   "La première phrase est une parole du Prophète.",
+   "La liste des trois cas est ajoutée par Ibn Shihab, un transmetteur : les savants discutent de son statut.",
+   "Les savants discutent aussi du sens : vrai mensonge permis, ou parole qui n'est pas toute la vérité.",
+   "Le texte ne parle pas des non-musulmans en général.",
+   "Il ne donne donc aucune permission générale de tromper."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "abudawud-4921",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4921,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les trois cas du mensonge permis",
+  "texte": "Oumm Koulthoum dit qu'elle n'a pas entendu le Prophète permettre le mensonge dans ce que disent les gens, sauf dans trois cas. Il disait qu'il ne tenait pas pour menteur celui qui cherche à réconcilier les gens, ni celui qui parle en temps de guerre, ni le mari qui parle à sa femme ou la femme à son mari.",
+  "explication": [
+   "Le récit donne la liste des trois cas : réconciliation, guerre, vie de couple.",
+   "Dans ce recueil, c'est Oumm Koulthoum qui parle.",
+   "Les savants discutent du sens : vrai mensonge, ou parole qui n'est pas toute la vérité.",
+   "Ce texte ne donne pas de permission générale de mentir."
+  ],
+  "authenticite": "Al-Albani : sahih ; Zubair Ali Zai : sahih."
  },
  {
   "id": "bukhari-3029",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3029,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La guerre est tromperie",
+  "texte": "Abu Houraira rapporte que le Prophète a dit : « La guerre est tromperie. »",
+  "explication": [
+   "Cette phrase très courte est répétée dans le recueil (voir aussi Bukhari 3030).",
+   "Le mot arabe veut dire ruse, tromperie.",
+   "Les savants en ont tiré la règle qu'on peut tromper l'ennemi en guerre.",
+   "Elle ne parle pas des relations en temps de paix."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-3358",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3358,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les trois mensonges d'Abraham",
+  "texte": "Abu Houraira rapporte que Abraham n'a menti que trois fois : deux fois pour Dieu, quand il a dit « Je suis malade » et quand il a dit que la grande idole avait brisé les autres, et une fois quand il a dit à un roi que Sara était sa sœur.",
+  "explication": [
+   "Le hadith emploie bien le mot « mensonge » pour ces trois paroles.",
+   "Deux sont liées à sa lutte contre les idoles.",
+   "La troisième vise à protéger Sara d'un roi.",
+   "Les savants disent que ce sont des paroles à double sens ou des ruses.",
+   "La Bible raconte aussi l'épisode de Sara (Genèse 12:13)."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "muslim-2371",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2371,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les trois mensonges d'Abraham (Muslim)",
+  "texte": "Abu Houraira rapporte que le Prophète a dit : Abraham n'a menti que trois fois, deux fois pour Dieu (« Je suis malade », « C'est le plus grand d'entre eux qui a fait cela ») et une fois à cause de Sara, qu'il a présentée comme sa sœur devant un roi cruel.",
+  "explication": [
+   "C'est une autre version du hadith de Bukhari 3358.",
+   "Le mot employé est « mensonge ».",
+   "Abraham dit à Sara de se présenter comme sa sœur pour la protéger.",
+   "Le texte est cité pour montrer que la ruse pour une bonne cause est acceptée.",
+   "La Bible raconte aussi cet épisode (Genèse 12)."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-6622",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6622,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Rompre un serment pour faire mieux",
+  "texte": "Abdurrahman ibn Samura rapporte que le Prophète lui a dit de ne pas chercher à devenir chef. Il lui a dit aussi : si tu fais un serment, puis que tu vois que quelque chose d'autre est meilleur, fais ce qui est meilleur et accomplis l'expiation pour ton serment.",
+  "explication": [
+   "Le texte permet de rompre un serment pour faire un bien plus grand.",
+   "Il demande en contrepartie une expiation.",
+   "L'expiation est décrite dans Coran, sourate 5, verset 89.",
+   "Le Coran demande aussi de rester fidèle à ses pactes (sourate 16, verset 91)."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-6813",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6813,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La lapidation : avant ou après la sourate 24 ?",
+  "texte": "Un homme demande à Abdallah ibn Abi Awfa, un compagnon de Mahomet : « Le Messager d'Allah a-t-il appliqué la lapidation ? » Il répond : « Oui. » L'homme demande : « Avant ou après la sourate de la Lumière ? » Le compagnon répond : « Je ne sais pas. »",
+  "explication": [
+   "La sourate 24, dite « la Lumière », donne cent coups de fouet pour les relations hors mariage (verset 2).",
+   "La question est de savoir si ce verset est venu avant la lapidation ou après, c'est-à-dire s'il l'a remplacée ou non.",
+   "Le compagnon avoue qu'il ne le sait pas. Le doute existe donc depuis les premiers temps.",
+   "La plupart des savants disent que la lapidation est restée en vigueur pour la personne mariée."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-6773",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6773,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La peine pour l'alcool",
+  "texte": "Le Prophète a frappé un homme ivre avec des tiges de palmier et des sandales. Et Abu Bakr, le premier calife, a donné quarante coups de fouet dans un cas pareil.",
+  "explication": [
+   "Le Coran interdit le vin (sourate 5, verset 90), mais il ne fixe pas de peine.",
+   "Ce hadith est l'une des bases de la peine de coups de fouet pour l'alcool.",
+   "Le nombre de coups est discuté : quarante pour certaines écoles, quatre-vingts pour d'autres."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-6815",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6815,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'aveu d'un homme qui est lapidé",
+  "texte": "Un homme vient dans la mosquée et dit au Prophète : « J'ai commis l'adultère. » Le Prophète détourne le visage. L'homme répète quatre fois. Alors le Prophète lui demande : « Es-tu fou ? » Il dit non. « Es-tu marié ? » Il dit oui. Le Prophète ordonne alors : « Emmenez-le et lapidez-le. »",
+  "explication": [
+   "Le Prophète détourne le visage plusieurs fois. Les savants y voient un signe qu'il ne voulait pas punir.",
+   "La question « Es-tu fou ? » vérifie que l'aveu est fait en pleine conscience.",
+   "L'aveu répété quatre fois est devenu une règle dans la loi classique.",
+   "Ce récit sert de base à la lapidation de la personne mariée, que le Coran ne mentionne pas."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3017",
@@ -5161,6 +5292,323 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4362,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-123",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 123,
+  "theme": "Le combat dans le chemin d'Allah",
+  "texte": "Un homme demande au Prophète : « Quel est le vrai combat dans le chemin d'Allah ? Car certains d'entre nous combattent par colère, d'autres par orgueil. » Le Prophète lève la tête et répond : « Celui qui combat pour que la parole d'Allah soit la plus haute, c'est lui qui combat dans le chemin d'Allah. »",
+  "explication": [
+   "L'homme demande à quelles conditions un combat est vraiment pour Dieu.",
+   "La réponse met l'intention au premier plan : la parole d'Allah doit être la plus haute.",
+   "Les savants le citent pour dire qu'on ne peut pas se battre pour l'argent, la colère ou la gloire.",
+   "« La parole d'Allah la plus haute » veut dire, dans la pensée classique, que l'islam doit dominer."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-25",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 25,
+  "theme": "L'ordre de combattre les gens jusqu'à leur témoignage",
+  "texte": "Le Prophète a dit : « J'ai reçu l'ordre de combattre les gens jusqu'à ce qu'ils témoignent qu'il n'y a de dieu qu'Allah et que Mahomet est le Messager d'Allah, qu'ils fassent la prière et donnent l'aumône obligatoire. S'ils le font, ils protègent leur vie et leurs biens, sauf selon les lois de l'islam. Leur compte sera réglé par Allah. »",
+  "explication": [
+   "C'est l'un des hadiths les plus cités dans les débats sur le jihad.",
+   "Il relie le combat à trois actes : dire le témoignage de foi, prier, donner l'aumône.",
+   "Beaucoup de savants disent qu'il parle des polythéistes d'Arabie en guerre contre Mahomet.",
+   "Le premier calife, Abu Bakr, l'a cité quand il a combattu les tribus qui refusaient de payer l'aumône (Bukhari, numéro 1399)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2977",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2977,
+  "theme": "Rendu victorieux par la crainte",
+  "texte": "Le Prophète a dit : « J'ai été envoyé avec des paroles courtes et pleines de sens, et j'ai été rendu victorieux par la crainte jetée dans le cœur de l'ennemi. Pendant que je dormais, les clés des trésors du monde m'ont été apportées et mises dans ma main. »",
+  "explication": [
+   "Le Prophète parle de la crainte que ses armées faisaient naître chez l'ennemi.",
+   "Il dit que cette crainte est l'un des moyens de sa victoire.",
+   "Il parle aussi des trésors du monde, que les conquêtes ont ensuite apportés aux musulmans.",
+   "Ce hadith est cité par ceux qui disent que la peur fait partie de la stratégie de l'islam, mais d'autres savants l'expliquent comme un soutien de Dieu."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2818",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2818,
+  "theme": "Le paradis sous l'ombre des épées",
+  "texte": "Le Prophète a dit : « Sachez que le Paradis se trouve sous l'ombre des épées. »",
+  "explication": [
+   "La phrase est courte et très connue.",
+   "Elle veut dire que celui qui se bat dans le chemin d'Allah est proche du paradis.",
+   "Elle est souvent citée pour encourager les combattants.",
+   "Elle fait partie du chapitre du jihad dans le recueil de Bukhari."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3014",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3014,
+  "theme": "Ne pas tuer les femmes et les enfants",
+  "texte": "Pendant une expédition du Prophète, on a trouvé une femme tuée. Le Messager d'Allah a désapprouvé qu'on tue les femmes et les enfants.",
+  "explication": [
+   "Ce hadith est une limite posée à la guerre.",
+   "Les écoles de droit en ont tiré l'interdiction de tuer les femmes et les enfants qui ne combattent pas.",
+   "Beaucoup de musulmans le citent pour condamner les attentats contre des civils.",
+   "Le contexte est la guerre menée par Mahomet. Le hadith ne dit pas ce qui se passe si les femmes ou les enfants combattent."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2797",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2797,
+  "theme": "Désirer mourir en martyr plusieurs fois",
+  "texte": "Le Prophète a dit : « Par Celui qui tient ma vie dans Sa main ! Si certains croyants n'aimaient pas rester en arrière, et si je pouvais les équiper, je ne resterais jamais derrière une troupe partant dans le chemin d'Allah. Par Celui qui tient ma vie dans Sa main ! J'aimerais être tué dans le chemin d'Allah, puis ramené à la vie, puis tué, puis ramené à la vie, puis tué. »",
+  "explication": [
+   "Le Prophète dit qu'il aimerait mourir au combat, et plusieurs fois de suite.",
+   "Le martyr est celui qui meurt au combat dans le chemin d'Allah.",
+   "Ce hadith montre la valeur très haute que la tradition donne à cette mort.",
+   "Il est cité pour encourager au jihad, et aussi pour parler du courage."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6011",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6011,
+  "theme": "Les croyants sont comme un seul corps",
+  "texte": "An-Numan ibn Bashir rapporte que le Prophète a dit : vous voyez les croyants, dans leur compassion, leur amour et leur bonté les uns envers les autres, comme un seul corps. Si un membre souffre, tout le corps partage l'insomnie et la fièvre.",
+  "explication": [
+   "L'image du corps montre la solidarité des croyants.",
+   "La souffrance d'un membre touche tous les autres.",
+   "Le texte est cité pour la compassion dans la communauté.",
+   "Il s'adresse aux croyants entre eux."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2446",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2446,
+  "theme": "Un croyant est comme un bâtiment",
+  "texte": "Abu Moussa rapporte que le Prophète a dit : un croyant envers un autre croyant est comme un bâtiment dont les parties se soutiennent les unes les autres. Il a joint ses mains en croisant les doigts.",
+  "explication": [
+   "L'image du bâtiment montre l'entraide dans la communauté.",
+   "Le geste des doigts croisés rend l'image visible.",
+   "Le texte est souvent cité pour la solidarité des croyants.",
+   "Il est à lire avec le hadith sur le corps (Bukhari 6011)."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2442",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2442,
+  "theme": "Le musulman est le frère du musulman",
+  "texte": "Abdullah ibn Omar rapporte que le Prophète a dit : un musulman est le frère d'un autre musulman. Il ne doit pas lui faire de tort ni le livrer à un injuste. Celui qui satisfait les besoins de son frère, Dieu satisfera ses besoins. Celui qui soulage son frère d'une difficulté, Dieu le soulagera au jour de la résurrection. Celui qui couvre un musulman, Dieu le couvrira.",
+  "explication": [
+   "Le texte décrit la fraternité entre musulmans.",
+   "Il interdit de faire du tort à son frère et de le livrer à un injuste.",
+   "Il promet une récompense à celui qui aide.",
+   "Il est cité pour montrer la solidarité dans la communauté."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2443",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2443,
+  "theme": "Aide ton frère, injuste ou victime",
+  "texte": "Anas rapporte que le Prophète a dit : « Aide ton frère, qu'il soit injuste ou victime d'injustice. »",
+  "explication": [
+   "La phrase seule peut se comprendre comme « soutiens les tiens quoi qu'ils fassent ».",
+   "Le hadith suivant (Bukhari 2444) donne la suite qui change le sens.",
+   "La même phrase existait avant l'islam, dans les tribus arabes.",
+   "Le Prophète en change le sens."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2444",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2444,
+  "theme": "Comment aider celui qui est injuste ?",
+  "texte": "Anas rapporte la même parole du Prophète. Les gens demandent : « Il est normal de l'aider s'il est victime, mais comment l'aider s'il est injuste ? » Le Prophète répond : « En l'empêchant de commettre l'injustice. »",
+  "explication": [
+   "Aider l'injuste, c'est l'arrêter.",
+   "Ce n'est pas le soutenir dans son tort.",
+   "Le sens est donc très différent de la phrase de l'ancien temps.",
+   "Le texte met la justice avant la fidélité au clan."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4905",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4905,
+  "theme": "L'appel de chaque groupe, une chose de l'ignorance",
+  "texte": "Jabir raconte qu'au cours d'une expédition, un émigré a frappé un homme des Ansar. L'un a appelé les Ansar à l'aide, l'autre les émigrés. Le Prophète a dit : « Qu'est-ce que cet appel ? C'est une chose de l'époque de l'ignorance. Laissez cela, c'est détestable. » Abdullah ibn Ubayy a dit alors que le plus honorable chasserait le plus faible de Médine.",
+  "explication": [
+   "Chaque homme appelle son propre groupe à son secours.",
+   "Le Prophète condamne cet esprit de clan.",
+   "Il l'appelle « une chose de l'époque de l'ignorance ».",
+   "Le récit suit une dispute qui aurait pu devenir une guerre entre groupes.",
+   "Le texte montre que la solidarité de groupe sans justice est condamnée."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-1848",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1848,
+  "theme": "Se séparer de la communauté et l'esprit de clan",
+  "texte": "Abu Houraira rapporte que le Prophète a dit : celui qui se détourne de l'obéissance et se sépare du groupe des musulmans, et qui meurt ainsi, meurt comme à l'époque de l'ignorance. Celui qui combat sous une bannière aveugle, qui s'enflamme pour l'honneur de sa famille et soutient les siens, meurt aussi comme à l'époque de l'ignorance. Celui qui attaque ma communauté en frappant les pieux comme les mauvais n'est pas de moi.",
+  "explication": [
+   "Le texte a trois parties.",
+   "La première condamne celui qui se sépare de la communauté et de l'autorité.",
+   "La deuxième condamne l'esprit de clan qui combat pour l'honneur de la famille.",
+   "La troisième condamne la violence sans distinction contre la communauté.",
+   "Elle est souvent citée pour dire que quitter la communauté est grave."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-5141",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5141,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-2085",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 2085,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "ibnmajah-1853",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 1853,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-2241",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 2241,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-2155",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 2155,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5251",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5251,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5260",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5260,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-2076",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 2076,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1472",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1472,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5273",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5273,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-2562",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 2562,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "ibnmajah-4337",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 4337,
   "theme": "À classer",
   "texte": "",
   "explication": [],
