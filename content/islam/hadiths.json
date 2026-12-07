@@ -5800,5 +5800,285 @@
    "Le Coran ne donne pas ce chiffre."
   ],
   "authenticite": "Al-Albani, Muhammad Fouad Abd al-Baqi et Shuaib Arnaut : très faible. Zubair Ali Zai : faible (daif)."
+ },
+ {
+  "id": "bukhari-4485",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4485,
+  "theme": "Les gens du Livre : ni croire, ni rejeter",
+  "texte": "Abu Huraira raconte que des juifs lisaient la Torah en hébreu et l'expliquaient en arabe aux musulmans. Le Messager d'Allah a dit : « Ne croyez pas les gens du Livre, et ne les rejetez pas non plus. Dites : Nous croyons en Allah et en ce qui nous a été révélé. »",
+  "explication": [
+   "Les « gens du Livre » sont les juifs et les chrétiens.",
+   "Mahomet demande la prudence : on ne croit pas tout sur parole, et on ne dit pas non plus que tout est faux.",
+   "Ce hadith est souvent cité quand on parle de la Torah et de l'Évangile.",
+   "Il ne dit pas que leurs livres ont été changés mot pour mot."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2685",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2685,
+  "theme": "Ibn Abbas : « les gens du Livre ont changé de leurs mains »",
+  "texte": "Ibn Abbas, cousin de Mahomet, dit aux musulmans : « Pourquoi interrogez-vous les gens du Livre ? Votre Livre est le plus récent venant d'Allah, et il n'a pas été altéré. Allah vous a dit que les gens du Livre ont changé de leurs mains ce qui leur avait été révélé, pour en tirer un petit profit. » Il ajoute que la science reçue par les musulmans doit leur suffire.",
+  "explication": [
+   "Cette parole vient d'Ibn Abbas, un compagnon. Ce n'est pas une parole de Mahomet.",
+   "Elle s'appuie sur un verset du Coran (sourate 2, verset 79).",
+   "Beaucoup de prédicateurs la citent pour dire que la Bible a été changée.",
+   "Ibn Abbas ne donne ni date, ni lieu, ni passage précis. Les musulmans eux-mêmes en discutent le sens."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-7363",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7363,
+  "theme": "Ibn Abbas : le Livre des musulmans est resté pur",
+  "texte": "Ibn Abbas dit aux musulmans : « Pourquoi demandez-vous quelque chose aux gens de l'Écriture ? Votre Livre est plus récent, et vous le lisez pur, sans changement. Allah vous a dit que les gens de l'Écriture ont modifié leur livre, l'ont écrit de leurs mains et ont dit : Cela vient d'Allah, pour en tirer un petit profit. »",
+  "explication": [
+   "C'est une autre version de la parole d'Ibn Abbas rapportée dans Bukhari, numéro 2685.",
+   "Elle est dite par un compagnon, pas par Mahomet.",
+   "Elle sert souvent d'argument pour l'accusation de falsification.",
+   "Elle ne cite aucun manuscrit ni aucun passage changé."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3532",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3532,
+  "theme": "Les noms de Mahomet, dont Ahmad",
+  "texte": "Jubair ibn Mut'im rapporte que le Messager d'Allah a dit : « J'ai cinq noms : je suis Muhammad et Ahmad ; je suis Al-Mahi, par qui Allah effacera l'incroyance ; je suis Al-Hashir, le premier ressuscité, devant qui les gens seront ressuscités ; et je suis Al-Aqib, après qui il n'y a pas de prophète. »",
+  "explication": [
+   "Le nom « Ahmad » est celui que le Coran met dans la bouche de Jésus (sourate 61, verset 6).",
+   "Les musulmans y voient la preuve que Jésus a annoncé Mahomet.",
+   "« Al-Aqib » veut dire « celui qui vient après tous les autres ».",
+   "Ce hadith ne dit pas où se trouverait ce nom dans l'Évangile."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-2125",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2125,
+  "theme": "Mahomet décrit dans la Torah, selon Abdullah ibn Amr",
+  "texte": "Ata ibn Yasar demande à Abdullah ibn Amr la description du Messager d'Allah dans la Torah. Il répond qu'elle reprend des mots du Coran : « Ô Prophète, nous t'avons envoyé comme témoin, porteur de bonnes nouvelles, avertisseur et protecteur des illettrés. Tu es Mon serviteur et Mon messager. Je t'ai nommé Al-Mutawakkil. » Il ajoute que ce prophète ne sera ni dur, ni bruyant dans les marchés, et qu'il pardonnera le mal.",
+  "explication": [
+   "Abdullah ibn Amr dit citer la Torah.",
+   "Ces mots ne se trouvent pas tels quels dans nos Bibles.",
+   "Ils ressemblent un peu à Ésaïe 42, où le serviteur de Dieu ne crie pas dans les rues.",
+   "Aucun manuscrit biblique ne contient ce texte."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-4838",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4838,
+  "theme": "La même description de la Torah",
+  "texte": "Abdullah ibn Amr dit que le verset du Coran « Nous t'avons envoyé comme témoin, porteur de bonne nouvelle et avertisseur » est aussi dans la Torah, avec d'autres mots : « protecteur des illettrés, tu es Mon serviteur et Mon messager, Je t'ai nommé Al-Mutawakkil ». Il dit qu'Allah ne le reprendra pas avant d'avoir redressé les gens égarés.",
+  "explication": [
+   "C'est une autre version du récit de Bukhari, numéro 2125.",
+   "Elle vient de la même personne, Abdullah ibn Amr.",
+   "Ces mots ne se trouvent pas dans les manuscrits de la Bible.",
+   "Le texte rappelle le serviteur d'Ésaïe 42, mais il n'est pas le même."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3443",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3443,
+  "theme": "Les prophètes sont des frères",
+  "texte": "Abu Huraira rapporte que le Messager d'Allah a dit : « Dans ce monde comme dans l'au-delà, je suis le plus proche de Jésus, fils de Marie. Les prophètes sont des frères du même père. Leurs mères sont différentes, mais leur religion est la même. »",
+  "explication": [
+   "Pour l'islam, tous les prophètes apportent le même message de fond.",
+   "Mahomet dit être très proche de Jésus.",
+   "L'image des frères du même père montre une seule famille de prophètes.",
+   "Ce hadith aide à commencer une conversation avec un musulman sur les prophètes communs."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3412",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3412,
+  "theme": "« Ne dites pas que je suis meilleur que Jonas »",
+  "texte": "Abdullah rapporte que le Prophète a dit : « Aucun de vous ne doit dire que je suis meilleur que Yunus. » Musadded ajoute : « Jonas fils de Matta. »",
+  "explication": [
+   "Yunus est le nom arabe de Jonas.",
+   "Le hadith recommande de ne pas placer un prophète au-dessus de Jonas.",
+   "Il montre le respect des musulmans pour Jonas.",
+   "Dans l'Évangile, Jésus fait de Jonas un signe de sa sortie du tombeau (Matthieu 12:40)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-3442",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3442,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1358",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1358,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6000",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6000,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1237",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1237,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "ibnmajah-4300",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 4300,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1243",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1243,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-7004",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7004,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-7018",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7018,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6467",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6467,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2817",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2817,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6535",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6535,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6537",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6537,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-3747",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 3747,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3432",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3432,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5285",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5285,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4775",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4775,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
  }
 ]
