@@ -1653,10 +1653,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 8,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le hadith de Gabriel : islam, foi et destin",
+  "texte": "Omar raconte qu'un étranger tout vêtu de blanc est venu s'asseoir devant le Prophète. Il a demandé ce qu'est l'islam, puis ce qu'est la foi. Le Prophète a répondu que la foi, c'est croire en Allah, en ses anges, en ses livres, en ses messagers, au jour dernier, et croire au destin, en son bien et en son mal. L'étranger a aussi demandé ce qu'est « bien faire », et quand viendra l'Heure. C'était l'ange Gabriel. Dans le même récit, Abdallah, fils d'Omar, dit que celui qui nie le destin ne sera pas accepté d'Allah, même s'il donne de l'or comme la montagne d'Uhud.",
+  "explication": [
+   "Ce récit donne les cinq piliers de l'islam, et les six articles de foi.",
+   "Le sixième article est de croire au destin, en son bien et en son mal.",
+   "Le récit commence par la dispute de gens de Bassora qui niaient le destin. Cela montre que le débat est très ancien.",
+   "Ce hadith est repris dans les leçons sur les anges, les djinns et le destin."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-8",
@@ -4251,10 +4256,15 @@
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 1071,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mounkar et Nakîr dans la tombe",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : quand le mort est enterré, deux anges noirs aux yeux bleus viennent à lui. L'un s'appelle Mounkar, l'autre Nakîr. Ils lui demandent ce qu'il disait de cet homme, Mahomet. S'il répond qu'il est le serviteur et le messager d'Allah, sa tombe s'élargit et s'éclaire.",
+  "explication": [
+   "Ce récit parle de deux anges qui interrogent le mort dans sa tombe.",
+   "Les noms Mounkar et Nakîr viennent de ce hadith. Ils ne sont pas dans le Coran.",
+   "La question porte sur ce que le mort disait de Mahomet.",
+   "La suite du récit est lue dans la leçon sur la tombe."
+  ],
+  "authenticite": "Al-Albani : bon (hasan). Ahmad Shakir : bon (hasan). Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "bukhari-1377",
@@ -4511,6 +4521,646 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5999,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2996",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2996,
+  "theme": "Les trois sortes de créatures",
+  "texte": "Aïcha rapporte que le Prophète a dit : les anges ont été créés de lumière, les djinns d'une étincelle de feu, et Adam de ce qui a été décrit dans le Coran, c'est-à-dire d'argile.",
+  "explication": [
+   "Ce récit donne la matière de trois sortes d'êtres : lumière, feu et argile.",
+   "Un djinn est un être invisible fait de feu. Il n'est pas un ange.",
+   "Le Coran dit la même chose : les djinns viennent d'un feu sans fumée (sourate 55, verset 15).",
+   "Ce récit est repris dans la leçon sur les anges et les djinns."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-450",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 450,
+  "theme": "La nuit des djinns",
+  "texte": "Un compagnon raconte qu'une nuit, on n'a pas trouvé le Prophète. On l'a cherché partout. Au matin, il est revenu et il a dit : un envoyé des djinns est venu, et je suis allé leur réciter le Coran. Il leur a dit que tout os sur lequel on a prononcé le nom d'Allah est leur nourriture, et que les crottes des bêtes sont le fourrage de leurs animaux. Il a ajouté qu'on ne doit pas s'en servir pour se nettoyer, car c'est la nourriture de leurs frères.",
+  "explication": [
+   "Ce récit parle d'une nuit où le Prophète est allé retrouver un groupe de djinns.",
+   "Les djinns ont demandé de quoi ils vivaient. Le Prophète leur a donné les os et les crottes des bêtes.",
+   "C'est pourquoi on ne se sert pas de ces choses pour se nettoyer après les toilettes.",
+   "Le Coran parle aussi de djinns qui écoutent sa lecture (sourate 72, verset 1)."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2311",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2311,
+  "theme": "Satan et le verset du Trône",
+  "texte": "Abu Huraira garde les aumônes du Ramadan. Trois nuits de suite, un voleur vient. Chaque fois, il se plaint de sa pauvreté, et Abu Huraira le laisse partir. La troisième nuit, le voleur lui dit de réciter le verset du Trône avant de dormir : Allah mettra un gardien près de lui, et aucun diable ne s'approchera. Le Prophète dit : il t'a dit vrai, bien qu'il soit un grand menteur. C'était Satan.",
+  "explication": [
+   "Ce récit montre Satan sous la forme d'un voleur, pendant trois nuits.",
+   "Le verset du Trône est la sourate 2, verset 255.",
+   "Beaucoup de musulmans le récitent le soir, pour avoir un gardien pendant la nuit.",
+   "Le Prophète dit que Satan a dit vrai cette fois, mais qu'il reste menteur."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-2035",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2035,
+  "theme": "Satan circule comme le sang",
+  "texte": "Safiya, femme du Prophète, raconte qu'elle est venue le voir à la mosquée. Quand elle est repartie, il l'a accompagnée. Deux hommes sont passés. Il leur a dit : c'est ma femme Safiya. Ils ont été gênés. Il leur a dit : Satan circule dans l'homme comme le sang. J'ai eu peur qu'il ne jette un mauvais soupçon dans vos cœurs.",
+  "explication": [
+   "Ce récit parle d'un petit moment de la vie du Prophète avec sa femme.",
+   "Il explique aux deux hommes qu'il ne veut pas qu'ils aient un mauvais soupçon.",
+   "La phrase sur Satan et le sang est souvent citée pour dire que le mal parle aussi à l'intérieur de l'homme.",
+   "Il ne dit pas que Satan peut forcer quelqu'un."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3289",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3289,
+  "theme": "Le bâillement vient de Satan",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : le bâillement vient de Satan. Quand l'un de vous bâille, qu'il le retienne autant qu'il peut. Car si quelqu'un dit « Ha », Satan rit de lui.",
+  "explication": [
+   "Ce récit donne un conseil pour un geste très ordinaire.",
+   "Pour beaucoup de musulmans, il montre que Satan est présent dans les détails de la vie.",
+   "On trouve ce genre de récit pour le sommeil, le réveil et les gestes du matin."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3295",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3295,
+  "theme": "Satan dans le nez pendant la nuit",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : quand l'un de vous se réveille et fait ses ablutions, qu'il se rince le nez trois fois, car Satan a passé la nuit dans le haut de son nez.",
+  "explication": [
+   "Ce récit explique pourquoi on se rince le nez pendant les ablutions du réveil.",
+   "Il dit trois rinçages.",
+   "Il donne une raison liée à Satan, et pas seulement à la propreté."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-1144",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1144,
+  "theme": "Satan a uriné dans ses oreilles",
+  "texte": "Abdallah rapporte qu'on parla au Prophète d'un homme qui avait dormi jusqu'au matin sans se lever pour prier. Le Prophète dit : Satan a uriné dans ses oreilles.",
+  "explication": [
+   "Ce récit parle d'un homme qui a manqué la prière de la nuit.",
+   "La phrase du Prophète est une image forte pour parler du sommeil qui empêche de prier.",
+   "Les savants musulmans la lisent souvent comme un avertissement sur le sommeil et la paresse."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-2188",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2188,
+  "theme": "Le mauvais œil et le destin",
+  "texte": "Ibn Abbas rapporte que le Prophète a dit : l'effet du mauvais œil est une réalité. Si quelque chose devançait le destin, ce serait le mauvais œil. Et quand on vous demande de vous laver pour guérir du mauvais œil, lavez-vous.",
+  "explication": [
+   "Ce récit dit que le mauvais œil existe.",
+   "Il ajoute que le destin est plus fort que tout.",
+   "Il parle aussi d'un lavage fait pour guérir. Cette pratique est connue dans plusieurs pays."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-2814",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2814,
+  "theme": "Le compagnon djinn de chaque personne",
+  "texte": "Abdallah ibn Masoud rapporte que le Prophète a dit : il n'y a personne parmi vous à qui n'ait été attaché un compagnon parmi les djinns. On lui demanda : toi aussi ? Il dit : moi aussi. Mais Allah m'a aidé contre lui, et je suis à l'abri de lui. Il ne me commande que le bien.",
+  "explication": [
+   "Ce récit parle du « qarîn », le compagnon djinn attaché à chaque personne.",
+   "Le Prophète dit qu'il en a un aussi, mais qu'Allah l'a aidé contre lui.",
+   "Les savants lisent la fin de deux façons : « il s'est soumis » ou « je suis à l'abri de lui ».",
+   "Le Coran parle d'un compagnon diable dans la sourate 43, verset 36."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3208",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3208,
+  "theme": "Écrit dans le ventre de la mère",
+  "texte": "Abdallah ibn Masoud rapporte que le Prophète a dit : l'être humain se forme dans le ventre de sa mère en quarante jours, puis il devient un caillot de sang, puis un morceau de chair. Ensuite Allah envoie un ange, qui reçoit l'ordre d'écrire quatre choses : ses actes, sa subsistance, la date de sa mort, et s'il sera malheureux ou heureux. Puis l'âme est soufflée en lui. Un homme peut faire les actes des gens du Paradis, jusqu'à ce qu'il ne reste qu'une coudée entre lui et le Paradis. Alors ce qui est écrit l'emporte, et il fait les actes des gens de l'Enfer. L'inverse arrive aussi.",
+  "explication": [
+   "Ce récit parle d'un ange qui écrit quatre choses avant la naissance : actes, biens, mort, heureux ou malheureux.",
+   "Une coudée est la longueur d'un bras, du coude au bout des doigts.",
+   "La fin du récit dit que ce qui est écrit peut l'emporter à la fin de la vie.",
+   "Beaucoup de musulmans pieux disent qu'ils espèrent le Paradis, mais qu'ils ne peuvent pas en être sûrs."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-2653",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2653,
+  "theme": "Les mesures fixées cinquante mille ans avant",
+  "texte": "Abdallah ibn Amr rapporte qu'il a entendu le Prophète dire : Allah a fixé les mesures de la création cinquante mille ans avant de créer les cieux et la terre, alors que son Trône était sur l'eau.",
+  "explication": [
+   "Ce récit dit que le destin a été fixé très longtemps avant la création du monde.",
+   "Le nombre cinquante mille ans est donné par le texte. Les savants ne l'expliquent pas tous de la même façon.",
+   "Il est cité avec le Coran, sourate 57, verset 22, sur ce qui est écrit dans un Livre."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-4949",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4949,
+  "theme": "Agissez, chacun est facilité",
+  "texte": "Ali raconte que le Prophète était à un enterrement. Il a gratté le sol avec un petit bois et il a dit : chacun de vous a sa place écrite, au Paradis ou en Enfer. Les compagnons ont demandé : ne devons-nous pas compter sur ce qui est écrit, et laisser les œuvres ? Il a répondu : agissez, car chacun est rendu capable de faire ce pour quoi il a été créé. Puis il a récité des versets de la sourate 92.",
+  "explication": [
+   "Ce récit répond à la question : si tout est écrit, faut-il encore agir ?",
+   "Le Prophète répond : agissez.",
+   "Il ne nie pas le destin. Il demande d'agir en même temps.",
+   "Il est souvent cité contre ceux qui s'en servent pour ne rien faire."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-3409",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3409,
+  "theme": "La dispute entre Adam et Moïse",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : Adam et Moïse se sont disputés. Moïse lui a dit : tu es celui dont la faute nous a fait sortir du Paradis. Adam lui a répondu : tu es Moïse, choisi par Allah, à qui il a parlé. Et tu me reproches une chose qui était déjà écrite pour moi avant ma création ? Le Prophète a dit deux fois : Adam l'a emporté sur Moïse.",
+  "explication": [
+   "Ce récit met en scène Adam et Moïse qui parlent du destin.",
+   "Adam dit que sa faute était écrite d'avance.",
+   "Le Coran dit autrement : Adam reconnaît son tort et Allah accepte son repentir (sourate 7, verset 23 ; sourate 2, verset 37).",
+   "Des savants disent qu'Adam parle du malheur qui reste après le pardon, et non d'une excuse pour sa faute. Le sujet est discuté."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-5729",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5729,
+  "theme": "Omar et la peste",
+  "texte": "Ibn Abbas raconte qu'Omar partait pour la Syrie. En route, on lui apprit qu'une épidémie y sévissait. Après avoir consulté les compagnons, il décida de rentrer. Abu Ubayda lui dit : fuis-tu ce qu'Allah a décidé ? Omar répondit : nous fuyons un décret d'Allah vers un décret d'Allah. Puis Abderrahmane ibn Awf rappela que le Prophète avait dit : si vous apprenez que la peste est dans un pays, n'y allez pas. Si elle y arrive pendant que vous y êtes, n'en sortez pas.",
+  "explication": [
+   "Ce récit montre un chef qui fait demi-tour devant une maladie.",
+   "Omar dit que fuir le danger, c'est aussi un décret d'Allah.",
+   "Il montre que la croyance au destin n'empêche pas la prudence.",
+   "Il est cité dans les débats sur le destin et la responsabilité."
+  ],
+  "authenticite": "Recueil de Bukhari : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-2664",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2664,
+  "theme": "Ne dis pas « si seulement »",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : le croyant fort est meilleur et plus aimé d'Allah que le croyant faible, mais il y a du bien en chacun. Cherche ce qui t'est utile, demande l'aide d'Allah et ne te décourage pas. Si quelque chose t'arrive, ne dis pas : si j'avais fait ceci, cela serait arrivé. Dis plutôt : Allah l'a décrété, et ce qu'Il a voulu, Il l'a fait. Car « si » ouvre la porte à Satan.",
+  "explication": [
+   "Ce récit donne un conseil pour le moment du malheur.",
+   "Il dit de chercher l'aide d'Allah, de ne pas se décourager, et de ne pas ronger son regret.",
+   "Beaucoup de musulmans y trouvent une consolation devant le deuil.",
+   "Il demande aussi d'agir : « cherche ce qui t'est utile »."
+  ],
+  "authenticite": "Recueil de Muslim : les savants sunnites le tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "muslim-3029",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 3029,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1456",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1456,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2229",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2229,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2517",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2517,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-30",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 30,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1657",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1657,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1731",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1731,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3162",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3162,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3166",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3166,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6915",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6915,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6764",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6764,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2167",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2167,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-2142",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 2142,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "ibnmajah-1850",
+  "recueil": "ibnmajah",
+  "recueil_nom": "Sunan Ibn Majah",
+  "numero": 1850,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-2146",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 2146,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3237",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3237,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-2141",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 2141,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "tirmidhi-1159",
+  "recueil": "tirmidhi",
+  "recueil_nom": "Jami at-Tirmidhi",
+  "numero": 1159,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-1088",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1088,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4425",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4425,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2737",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2737,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6094",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6094,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-33",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 33,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-101",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 101,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2692",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2692,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2605",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2605,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4921",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4921,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3029",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3029,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3358",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3358,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-2371",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 2371,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6622",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6622,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6813",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6813,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6773",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6773,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6815",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6815,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-3017",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3017,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6923",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6923,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "muslim-1676",
+  "recueil": "muslim",
+  "recueil_nom": "Sahih Muslim",
+  "numero": 1676,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-6878",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6878,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4353",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4353,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4358",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4358,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4361",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4361,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "abudawud-4362",
+  "recueil": "abudawud",
+  "recueil_nom": "Sunan Abu Dawud",
+  "numero": 4362,
   "theme": "À classer",
   "texte": "",
   "explication": [],
