@@ -545,10 +545,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5673,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Même le Prophète entre par la miséricorde",
+  "texte": "Abu Huraira raconte que le Prophète a dit : « Les bonnes actions de quelqu'un ne lui feront pas entrer au Paradis. » Les compagnons demandent : « Même toi ? » Il répond : « Même moi, à moins qu'Allah ne m'accorde Sa faveur et Sa miséricorde. »",
+  "explication": [
+   "Aucun musulman ne peut donc dire qu'il entrera au paradis par ses œuvres.",
+   "Cela rejoint le Coran, sourate 19, versets 71 et 72.",
+   "Le Prophète dit d'être modéré dans la pratique religieuse.",
+   "Ce hadith explique pourquoi les musulmans n'ont pas d'assurance du salut."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2816",
@@ -972,10 +977,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1399,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Abu Bakr combat ceux qui refusent la zakat",
+  "texte": "Après la mort du Prophète, des Arabes sont revenus à l'incroyance. Omar dit à Abu Bakr qu'on ne doit pas combattre ceux qui disent « il n'y a de divinité qu'Allah ». Abu Bakr répond qu'il combattra ceux qui séparent la prière de la zakat, car la zakat est un droit sur les biens. Il dit qu'il les combattra même pour un chevreau refusé. Omar comprend alors que sa décision est juste.",
+  "explication": [
+   "La zakat est l'aumône obligatoire.",
+   "Ce récit ouvre les guerres de la ridda, c'est-à-dire du retour en arrière.",
+   "Les premiers combattus par le premier calife étaient des Arabes qui voulaient quitter l'islam ou son impôt.",
+   "Il est cité dans les débats sur la peine pour celui qui quitte l'islam."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1400",
@@ -4341,60 +4351,92 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3245,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les deux épouses des habitants du paradis",
+  "texte": "Abu Huraira raconte que le Prophète a dit : le premier groupe à entrer au Paradis brillera comme la pleine lune. Leurs peignes seront en or et en argent, leur sueur sentira le musc. Chacun aura deux épouses si belles que la moelle de leurs jambes se verra à travers la chair. Il n'y aura ni dispute ni haine entre eux.",
+  "explication": [
+   "Le texte décrit ce que reçoivent les hommes au paradis.",
+   "Il ne dit pas ce que reçoivent les femmes.",
+   "Un récit proche existe dans Muslim 2834.",
+   "Les savants y voient des images, ou des réalités, selon leur lecture."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2834",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2834,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Y a-t-il plus d'hommes ou de femmes au paradis ?",
+  "texte": "Des gens discutaient pour savoir s'il y aurait plus d'hommes ou plus de femmes au Paradis. Abu Huraira rapporte alors la parole du Prophète : le premier groupe entrera avec des visages brillants comme la pleine lune. Chacun aura deux épouses, et il n'y aura personne sans épouse au Paradis.",
+  "explication": [
+   "Le récit ne répond pas à la question posée.",
+   "Il parle des épouses des hommes.",
+   "Il ressemble à Bukhari 3245.",
+   "Il montre que le sujet était déjà débattu à l'époque."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "tirmidhi-1663",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 1663,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ce que reçoit le martyr",
+  "texte": "Al-Miqdam raconte que le Prophète a dit : le martyr reçoit auprès d'Allah plusieurs récompenses. Il est pardonné dès la première goutte de son sang. Il voit sa place au paradis. Il est protégé du châtiment de la tombe et de la grande terreur. Une couronne est posée sur sa tête. Il est marié à soixante-douze épouses avec les houris. Il intercède pour soixante-dix de ses proches.",
+  "explication": [
+   "Le Coran ne donne pas le chiffre de soixante-douze.",
+   "Ce hadith est la source la plus connue de ce chiffre.",
+   "Le martyr est celui qui meurt pour la cause d'Allah.",
+   "Les houris sont des compagnes du paradis, décrites dans le Coran.",
+   "Le texte dit « six choses » mais en énumère plus."
+  ],
+  "authenticite": "Tirmidhi : bon et authentique (hasan sahih). Al-Albani et Shakir : authentique (sahih). Zubair Ali Zai : bon (hasan)."
  },
  {
   "id": "bukhari-304",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 304,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La majorité des habitants de l'enfer et le manque de raison et de religion",
+  "texte": "Un jour de fête, le Prophète passe devant les femmes. Il dit : « Faites l'aumône, car j'ai vu que la majorité des habitants de l'enfer étaient des femmes. » Elles demandent pourquoi. Il répond : « Vous maudissez souvent, et vous êtes ingrates envers vos maris. Je n'ai jamais vu de personnes avec moins de raison et de religion que vous. » Il explique : le témoignage de deux femmes vaut celui d'un homme, et la femme ne prie pas et ne jeûne pas pendant ses règles.",
+  "explication": [
+   "Le Prophète s'adresse aux femmes pour les pousser à donner l'aumône.",
+   "Il donne lui-même le sens de « moins de raison » : le témoignage compté pour moitié.",
+   "Il donne le sens de « moins de religion » : les jours sans prière ni jeûne.",
+   "Beaucoup de savants disent que ce n'est pas un blâme sur la nature de la femme.",
+   "Beaucoup de musulmanes trouvent pourtant ce texte blessant."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-29",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 29,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les femmes ingrates envers leur mari",
+  "texte": "Ibn Abbas raconte que le Prophète a dit : « On m'a montré l'enfer, et la majorité de ses habitants étaient des femmes qui sont ingrates. » On lui demande si elles sont ingrates envers Allah. Il répond qu'elles sont ingrates envers leurs maris et envers le bien qu'on leur a fait.",
+  "explication": [
+   "C'est une version proche de Bukhari 304.",
+   "Le texte donne la cause : l'ingratitude envers les maris.",
+   "Il ne parle pas ici du manque de raison.",
+   "Les savants y voient un avertissement sur la conduite, non sur la nature de la femme."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3241",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3241,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le paradis des pauvres et l'enfer des femmes",
+  "texte": "Imran raconte que le Prophète a dit : « J'ai regardé le Paradis et j'ai vu que la majorité de ses habitants étaient des pauvres. Puis j'ai regardé l'Enfer et j'ai vu que la majorité de ses habitants étaient des femmes. »",
+  "explication": [
+   "C'est une autre version du hadith de l'enfer et des femmes.",
+   "Le texte ne donne pas ici de cause.",
+   "On le retrouve dans Muslim 2737.",
+   "Ce hadith est à lire avec Bukhari 304, qui donne l'explication."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-7434",
@@ -4936,90 +4978,135 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 2142,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les droits de l'épouse",
+  "texte": "Muawiya demande au Prophète quel est le droit de l'épouse sur son mari. Le Prophète répond : lui donner à manger quand on mange, l'habiller quand on s'habille, ne pas la frapper au visage, ne pas l'insulter, et ne s'éloigner d'elle que dans la maison.",
+  "explication": [
+   "Ce récit donne des devoirs du mari envers sa femme.",
+   "Il interdit de frapper au visage.",
+   "Il rappelle que la femme a des droits dans le contrat de mariage.",
+   "Un récit proche existe dans Ibn Majah 1850."
+  ],
+  "authenticite": "Al-Albani et Muhyi al-Din Abdul Hamid : bon et authentique (hasan sahih). Zubair Ali Zai : chaîne bonne."
  },
  {
   "id": "ibnmajah-1850",
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 1850,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les droits de l'épouse",
+  "texte": "Un homme demande au Prophète quel est le droit de la femme sur son mari. Le Prophète répond : qu'il la nourrisse comme il se nourrit, qu'il l'habille comme il s'habille, qu'il ne la frappe pas au visage, ne la défigure pas et ne l'abandonne que dans la maison.",
+  "explication": [
+   "Ce récit est proche de celui d'Abu Dawud 2142.",
+   "Il met des limites aux châtiments du mari.",
+   "Il est cité par les savants qui disent que les coups, s'il y en a, doivent rester légers.",
+   "Il ne règle pas toutes les questions sur la correction de la femme."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Shuaib Arnaut et Zubair Ali Zai : bon (hasan)."
  },
  {
   "id": "abudawud-2146",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 2146,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ne frappez pas les servantes d'Allah",
+  "texte": "Le Prophète a dit : « Ne frappez pas les servantes d'Allah. » Puis Omar est venu dire que les femmes devenaient hardies envers leurs maris. Alors le Prophète a permis de les frapper. Ensuite, beaucoup de femmes sont venues se plaindre de leurs maris auprès de la famille du Prophète. Il a dit : « Ceux-là ne sont pas les meilleurs parmi vous. »",
+  "explication": [
+   "Ce récit parle du verset 4:34 sur les coups.",
+   "Il montre d'abord une interdiction, puis une permission.",
+   "Il finit par un reproche aux maris qui frappent.",
+   "Les savants le citent des deux côtés du débat."
+  ],
+  "authenticite": "Al-Albani, Muhyi al-Din Abdul Hamid, Shuaib Arnaut et Zubair Ali Zai : authentique (sahih)."
  },
  {
   "id": "bukhari-3237",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3237,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La femme qui refuse le lit de son mari",
+  "texte": "Abu Huraira raconte que le Prophète a dit : si un mari appelle sa femme à son lit et qu'elle refuse, le laissant passer la nuit en colère, les anges la maudiront jusqu'au matin.",
+  "explication": [
+   "Ce récit parle d'un devoir de l'épouse dans le couple.",
+   "On le retrouve aussi dans Abu Dawud 2141.",
+   "Beaucoup de savants disent que le refus doit être sans excuse.",
+   "Des musulmans d'aujourd'hui trouvent ce texte à sens unique."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-2141",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 2141,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La femme qui refuse le lit de son mari",
+  "texte": "Le Prophète a dit : quand un homme appelle son épouse à son lit et qu'elle refuse, et qu'il passe la nuit fâché, les anges la maudissent jusqu'au matin.",
+  "explication": [
+   "Le même hadith se trouve dans Bukhari 3237.",
+   "Il parle du devoir de l'épouse envers son mari.",
+   "Beaucoup de savants disent qu'il vise un refus sans bonne raison.",
+   "Des musulmanes disent qu'il est dur, car il ne parle pas du refus du mari."
+  ],
+  "authenticite": "Al-Albani, Shuaib Arnaut et Zubair Ali Zai : authentique (sahih)."
  },
  {
   "id": "tirmidhi-1159",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 1159,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Si j'ordonnais de se prosterner devant quelqu'un",
+  "texte": "Abu Huraira raconte que le Prophète a dit : « Si je devais ordonner à quelqu'un de se prosterner devant quelqu'un, j'ordonnerais à la femme de se prosterner devant son mari. »",
+  "explication": [
+   "Le Prophète ne l'ordonne pas : il parle de ce qu'il ferait si cela était permis.",
+   "La prosternation est faite pour Allah seul.",
+   "La phrase montre l'importance donnée au droit du mari.",
+   "On trouve des récits proches dans Abu Dawud 2140 et Ibn Majah 1853."
+  ],
+  "authenticite": "Tirmidhi, Al-Albani et Shakir : bon et authentique (hasan sahih). Zubair Ali Zai : chaîne bonne."
  },
  {
   "id": "bukhari-1088",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1088,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le voyage de la femme",
+  "texte": "Abu Huraira raconte que le Prophète a dit : il n'est pas permis à une femme qui croit en Allah et au Jour dernier de voyager une journée et une nuit sans être accompagnée d'un proche parent à qui elle ne peut pas se marier.",
+  "explication": [
+   "Le proche parent s'appelle le mahram.",
+   "Plusieurs récits donnent des durées différentes de voyage.",
+   "Les écoles et les pays appliquent cette règle de façons différentes.",
+   "Des musulmanes la vivent comme une protection, d'autres comme une limite à leur liberté."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4425",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4425,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Un peuple dirigé par une femme",
+  "texte": "Abu Bakra raconte que, au temps de la bataille du Chameau, une parole du Prophète lui a servi. Quand le Prophète a appris que les Perses avaient couronné la fille de Khosrau, il a dit : « Un peuple dirigé par une femme ne réussira jamais. »",
+  "explication": [
+   "Les Perses avaient alors une reine.",
+   "Ce hadith est cité contre le pouvoir donné aux femmes.",
+   "D'autres musulmans disent qu'il parlait d'un cas précis, les Perses.",
+   "Beaucoup de pays musulmans ont eu des femmes à leur tête."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2737",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2737,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le paradis des pauvres et l'enfer des femmes",
+  "texte": "Ibn Abbas raconte que le Prophète a dit : « J'ai regardé dans le Paradis et j'y ai vu que la majorité des gens étaient pauvres. J'ai regardé dans le Feu et j'y ai vu que la majorité était composée de femmes. »",
+  "explication": [
+   "C'est une version proche de Bukhari 3241.",
+   "Elle ne donne pas la cause.",
+   "D'autres versions, comme Bukhari 304, la donnent.",
+   "Les savants sunnites tiennent Muslim pour un recueil authentique."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-6094",
@@ -5222,80 +5309,120 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3017,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La peine de mort pour celui qui quitte l'islam",
+  "texte": "Ikrima raconte qu'Ali a brûlé des gens. Ibn Abbas l'apprend et dit qu'il ne les aurait pas brûlés, car le Prophète a interdit de punir par le feu. Il dit qu'il les aurait tués, car le Prophète a dit : « Si quelqu'un abandonne sa religion, tuez-le. »",
+  "explication": [
+   "C'est une autre version du récit de Bukhari 6922.",
+   "Ibn Abbas, cousin du Prophète, interdit le feu mais permet la mort.",
+   "Ce récit est une base de la peine de mort pour l'apostat, celui qui quitte l'islam.",
+   "Des musulmans d'aujourd'hui disent que cette parole visait la trahison en temps de guerre."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-6923",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6923,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Muadh et le juif qui était revenu à sa religion",
+  "texte": "Abu Musa gouverne au Yémen. Muadh, envoyé par le Prophète, arrive chez lui. Il voit un homme enchaîné. Abu Musa dit : « Il était juif, il est devenu musulman, puis il est revenu au judaïsme. » Muadh répond qu'il ne s'assiéra pas tant que l'homme ne sera pas tué, car c'est le jugement d'Allah et de son Messager. L'homme est tué.",
+  "explication": [
+   "Ce récit montre comment la règle contre l'apostat a été appliquée au temps du Prophète.",
+   "L'homme n'est pas accusé d'avoir fait la guerre : il a seulement changé de religion.",
+   "Les défenseurs de la loi classique s'appuient sur ce texte.",
+   "Ceux qui lisent la peine comme visant la trahison le trouvent difficile à expliquer."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-1676",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1676,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les trois cas où le sang d'un musulman peut être versé",
+  "texte": "Abdallah ibn Masud raconte que le Prophète a dit : il n'est pas permis de prendre la vie d'un musulman qui atteste qu'il n'y a de dieu qu'Allah et que Mahomet est son Messager, sauf dans trois cas. L'adultère commis par une personne mariée, le meurtre, et celui qui abandonne sa religion et quitte la communauté.",
+  "explication": [
+   "Ce hadith est l'un des textes les plus cités pour la peine de l'apostat.",
+   "Il se trouve aussi dans Bukhari 6878.",
+   "Les savants lisent « quitte la communauté » de façons différentes.",
+   "Plusieurs versions existent, avec de petites différences de mots."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-6878",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 6878,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les trois cas où le sang d'un musulman peut être versé",
+  "texte": "Abdallah raconte que le Prophète a dit : le sang d'un musulman qui atteste qu'il n'y a de dieu qu'Allah et que Mahomet est son Messager ne peut être versé que dans trois cas. Le meurtre, l'adultère de la personne mariée, et celui qui quitte l'islam et abandonne les musulmans.",
+  "explication": [
+   "Le même texte se trouve dans Muslim 1676.",
+   "Les juristes l'utilisent pour la peine de l'apostat.",
+   "L'expression « abandonne les musulmans » est lue de deux façons : quitter la foi, ou rejoindre l'ennemi.",
+   "Une version d'Abu Dawud (4353) parle de « celui qui sort pour combattre Allah et son Messager »."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-4353",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4353,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Une version des trois cas avec « combattre Allah et son Messager »",
+  "texte": "Aïcha raconte que le Prophète a dit : il n'est permis de verser le sang d'un musulman que dans trois cas. L'homme marié qui commet l'adultère, et qui doit être lapidé. Celui qui sort pour combattre Allah et son Messager, et qui doit être tué, crucifié ou exilé. Celui qui commet un meurtre, et qui doit être tué.",
+  "explication": [
+   "Dans cette version, le deuxième cas est de faire la guerre à Allah et à son Messager, et non de quitter l'islam.",
+   "Cela rappelle le Coran, sourate 5, verset 33.",
+   "Des musulmans s'appuient sur cette version pour dire que la peine visait la trahison armée.",
+   "D'autres savants préfèrent les versions qui parlent de quitter la religion."
+  ],
+  "authenticite": "Al-Albani, Muhyi al-Din Abdul Hamid et Zubair Ali Zai : authentique (sahih)."
  },
  {
   "id": "abudawud-4358",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4358,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Un secrétaire de la révélation qui quitte l'islam, puis est protégé",
+  "texte": "Abdallah ibn Abi Sarh écrivait la révélation pour le Prophète. Satan l'a fait trébucher et il a rejoint les ennemis. Le Prophète a ordonné de le tuer le jour de la conquête de La Mecque. Othman a demandé la protection pour lui, et le Prophète la lui a accordée.",
+  "explication": [
+   "Un homme qui avait quitté l'islam a été sauvé grâce à l'intervention d'un proche du Prophète.",
+   "Il montre que le pardon était possible dans ce cas.",
+   "Il montre aussi que l'ordre de tuer avait été donné.",
+   "Les musulmans en tirent des lectures différentes sur la peine pour l'apostat."
+  ],
+  "authenticite": "Al-Albani et Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "abudawud-4361",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4361,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Une esclave qui insultait le Prophète est tuée par son maître",
+  "texte": "Un homme aveugle avait une esclave, mère de deux de ses fils, qui insultait le Prophète. Il l'en empêchait, mais elle continuait. Une nuit, il l'a tuée avec un couteau. Au matin, le Prophète a réuni les gens. L'homme s'est levé en tremblant et a tout raconté. Le Prophète a dit : « Soyez témoins, aucune vengeance n'est due pour son sang. »",
+  "explication": [
+   "C'est le récit le plus cité pour justifier la mort de celui qui insulte le Prophète.",
+   "L'homme a agi seul, sans juge.",
+   "Le Prophète ne punit pas l'homme.",
+   "Un récit proche, Abu Dawud 4362, est jugé faible."
+  ],
+  "authenticite": "Al-Albani, Muhyi al-Din Abdul Hamid : authentique (sahih). Zubair Ali Zai : chaîne authentique."
  },
  {
   "id": "abudawud-4362",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4362,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Une femme juive qui insultait le Prophète est étranglée",
+  "texte": "Ali raconte qu'une femme juive insultait le Prophète. Un homme l'a étranglée jusqu'à ce qu'elle meure. Le Prophète a déclaré qu'aucune compensation n'était due pour son sang.",
+  "explication": [
+   "Ce récit ressemble à celui d'Abu Dawud 4361.",
+   "Il parle d'une femme juive, et non d'une esclave.",
+   "Les savants le jugent faible.",
+   "On ne doit donc pas lui donner le même poids que 4361."
+  ],
+  "authenticite": "Al-Albani, Muhyi al-Din Abdul Hamid et Zubair Ali Zai : chaîne faible (daif)."
  },
  {
   "id": "bukhari-123",
@@ -5499,119 +5626,179 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5141,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La dot : même une bague en fer",
+  "texte": "Une femme vient proposer son mariage au Prophète. Il dit qu'il n'en a pas besoin. Un homme lui demande de la lui donner en mariage. Le Prophète demande ce qu'il peut offrir. L'homme n'a rien, pas même une bague en fer. Le Prophète demande ce qu'il connaît du Coran. Puis il le marie avec elle pour ce qu'il en connaît.",
+  "explication": [
+   "Le mahr est la dot que le mari doit à la femme.",
+   "Même un homme pauvre doit donner quelque chose.",
+   "Ici, c'est l'enseignement du Coran qui sert de dot.",
+   "Les écoles discutent encore si cet usage vaut pour tous."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-2085",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 2085,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Pas de mariage sans tuteur",
+  "texte": "Le Prophète a dit : « Il n'y a pas de mariage sans l'autorisation d'un tuteur. »",
+  "explication": [
+   "Le tuteur est le wali, en général le père de la femme.",
+   "La majorité des écoles suivent ce hadith.",
+   "L'école hanafite est plus souple pour la femme adulte.",
+   "Ce texte donne beaucoup de poids à la famille de la femme."
+  ],
+  "authenticite": "Al-Albani, Muhyi al-Din Abdul Hamid et Zubair Ali Zai : authentique (sahih)."
  },
  {
   "id": "ibnmajah-1853",
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 1853,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le devoir de la femme envers son mari",
+  "texte": "Muadh revient de Syrie et se prosterne devant le Prophète. Le Prophète lui dit de ne pas le faire. Il dit que, s'il devait ordonner de se prosterner devant quelqu'un d'autre qu'Allah, il l'ordonnerait aux femmes envers leurs maris. Il dit aussi qu'aucune femme n'accomplit son devoir envers Allah tant qu'elle n'a pas accompli son devoir envers son mari, même sur la selle d'un chameau.",
+  "explication": [
+   "Le Prophète refuse qu'on se prosterne devant lui.",
+   "Il utilise cette image pour dire combien le droit du mari est grand.",
+   "Un récit proche existe dans Tirmidhi 1159 et Abu Dawud 2140.",
+   "Ce hadith est souvent cité dans les débats sur l'obéissance de l'épouse."
+  ],
+  "authenticite": "Al-Albani : bon et authentique (hasan sahih). Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "abudawud-2241",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 2241,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Huit épouses : choisis-en quatre",
+  "texte": "Al-Harith ibn Qays raconte qu'il est devenu musulman alors qu'il avait huit épouses. Il en a parlé au Prophète, qui lui a dit : « Choisis-en quatre. »",
+  "explication": [
+   "Ce récit montre comment la limite de quatre épouses a été appliquée.",
+   "Un récit proche existe dans Tirmidhi 1128, avec un homme qui avait dix épouses.",
+   "Le nom du narrateur varie selon les chaînes.",
+   "Les savants jugent ce récit de façons différentes."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "abudawud-2155",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 2155,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les captives d'Awtas",
+  "texte": "Abu Said raconte que le Prophète a envoyé une expédition à Awtas, lors de la bataille de Hunayn. Les compagnons ont fait des prisonnières, dont les maris étaient polythéistes. Ils hésitaient à avoir des relations avec elles. Allah a alors révélé un verset qui les rend licites après leur période d'attente.",
+  "explication": [
+   "C'est une version proche de Muslim 1456.",
+   "Le verset en cause est le Coran, sourate 4, verset 24.",
+   "Il parle des femmes que « possède la main droite ».",
+   "Ce texte est utilisé pour expliquer la place de la captive dans la loi ancienne."
+  ],
+  "authenticite": "Al-Albani, Shuaib Arnaut et Zubair Ali Zai : authentique (sahih)."
  },
  {
   "id": "bukhari-5251",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5251,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le divorce pendant les règles",
+  "texte": "Abdallah, fils d'Omar, a divorcé sa femme pendant ses règles. Omar en parle au Prophète. Le Prophète dit de la reprendre et de la garder jusqu'à ce qu'elle soit purifiée, puis encore jusqu'à la fois suivante. Ensuite, s'il veut divorcer, il peut le faire avant d'avoir des rapports avec elle. C'est le temps fixé par Allah pour répudier.",
+  "explication": [
+   "Ce récit fixe le bon moment pour le talâq.",
+   "Il évite un divorce prononcé sous la colère.",
+   "Le divorce n'est pas permis pendant les règles selon ce hadith.",
+   "Il est lié au délai d'attente du Coran, sourate 65, verset 1."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-5260",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5260,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Après trois divorces : le deuxième mariage doit être réel",
+  "texte": "La femme de Rifa a dit au Prophète que son mari l'avait divorcée de façon définitive. Elle a épousé Abdurrahman, mais il était impuissant. Le Prophète lui dit qu'elle ne pourra pas retourner chez Rifa tant que le deuxième mariage n'aura pas été consommé.",
+  "explication": [
+   "Ce récit explique le Coran, sourate 2, verset 230.",
+   "Un simple contrat avec le deuxième mari ne suffit pas.",
+   "Le mariage doit être réellement vécu.",
+   "Un autre hadith maudit le faux mariage fait pour contourner la règle (Abu Dawud 2076)."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-2076",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 2076,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Maudit celui qui fait un mariage pour rendre la femme à son premier mari",
+  "texte": "Le Prophète a dit : « Qu'Allah maudisse celui qui épouse une femme divorcée dans le but de la rendre licite pour son premier mari, et celui pour qui elle est ainsi rendue licite. »",
+  "explication": [
+   "Ce hadith vise le faux mariage organisé pour contourner la règle des trois divorces.",
+   "On appelle cet homme le muhallil.",
+   "Il montre que la règle du Coran n'est pas un jeu.",
+   "Les savants ne sont pas d'accord sur le degré de ce récit."
+  ],
+  "authenticite": "Al-Albani : authentique (sahih). Shuaib Arnaut : authentique par d'autres chaînes. Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "muslim-1472",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1472,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Trois divorces d'un seul coup",
+  "texte": "Ibn Abbas raconte que, au temps du Prophète, puis sous Abu Bakr, puis pendant les premières années d'Omar, trois divorces prononcés d'un coup comptaient pour un seul. Omar a dit que les gens se précipitaient dans une affaire où ils devaient patienter. Il leur a imposé les trois divorces.",
+  "explication": [
+   "Omar a changé la règle pour punir ceux qui divorcent trop vite.",
+   "Voilà pourquoi le triple talâq d'un coup est devenu définitif pour beaucoup de musulmans.",
+   "Certains savants et les chiites le comptent encore pour un seul.",
+   "Plusieurs pays ont limité ou interdit cette pratique."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-5273",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5273,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le khul' : la femme rend la dot",
+  "texte": "La femme de Thabit vient voir le Prophète. Elle ne lui reproche ni son caractère ni sa religion. Mais elle ne veut plus vivre avec lui. Le Prophète lui demande si elle rendra le jardin que son mari lui a donné. Elle dit oui. Le Prophète dit à Thabit de reprendre son jardin et de la répudier d'un seul divorce.",
+  "explication": [
+   "Cette séparation s'appelle le khul'.",
+   "La femme obtient de partir en rendant la dot.",
+   "Le mari doit accepter la séparation.",
+   "Le Coran en parle dans la sourate 2, verset 229."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "tirmidhi-2562",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 2562,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Soixante-douze épouses pour le plus petit des habitants du paradis",
+  "texte": "Abu Said al-Khudri raconte que le Prophète a dit : le dernier en rang parmi les habitants du paradis a quatre-vingt mille serviteurs et soixante-douze épouses. Une tente de perles, de péridot et de corindon est dressée pour lui.",
+  "explication": [
+   "Ce récit donne aussi le chiffre de soixante-douze, mais pour tous les habitants du paradis, pas seulement le martyr.",
+   "Les savants le jugent de façons très différentes.",
+   "Il n'est pas la source la plus sûre pour ce chiffre.",
+   "Le Coran ne donne aucun nombre."
+  ],
+  "authenticite": "Al-Albani et Shakir : faible (daif). Zubair Ali Zai : bon (hasan)."
  },
  {
   "id": "ibnmajah-4337",
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 4337,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Soixante-douze épouses, dont deux houris",
+  "texte": "Abu Umama raconte que le Prophète a dit : Allah marie chaque homme qu'il fait entrer au Paradis à soixante-douze épouses, dont deux houris, et soixante-dix qui viennent de ceux de l'Enfer. Le texte ajoute des détails sur le corps de l'homme.",
+  "explication": [
+   "Ce récit parle de soixante-douze épouses, avec une répartition qu'on ne trouve pas ailleurs.",
+   "Les savants le jugent très faible.",
+   "Il ne doit pas être utilisé comme preuve.",
+   "Le Coran ne donne pas ce chiffre."
+  ],
+  "authenticite": "Al-Albani, Muhammad Fouad Abd al-Baqi et Shuaib Arnaut : très faible. Zubair Ali Zai : faible (daif)."
  }
 ]
