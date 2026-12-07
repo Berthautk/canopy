@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "Que se passe-t-il après la mort selon l'islam ? Les anges dans la tombe, le livre, la balance et le pont, puis la promesse de la Bible : celui qui croit en Jésus ne vient pas en jugement.",
- "image": "/assets/islam/a-venir.webp",
+ "image": "/assets/islam/homme-soleil.webp",
  "verset_de_base": "Jean 5:24",
  "lecture_minutes": 20,
  "objectifs": [
@@ -54,7 +54,7 @@
      "texte": "Il faut être honnête sur un point. Le Coran ne décrit pas clairement cet interrogatoire. Il parle d'une barrière, le « barzakh », entre la mort et la résurrection (Coran, sourate 23, verset 100). Il dit que Dieu affermit les croyants « par une parole ferme, dans la vie présente et dans l'au-delà » (Coran, sourate 14, verset 27). Les savants ont rattaché ce verset à l'interrogatoire. Le détail des anges et des questions vient des hadiths. Des théologiens anciens ont d'ailleurs refusé cette croyance, mais la grande majorité des musulmans l'accepte aujourd'hui."
     }
    ],
-   "image": "/assets/islam/homme-soleil.webp"
+   "image": "/assets/islam/mosquee-blanche.webp"
   },
   {
    "numero": "2",
@@ -281,7 +281,7 @@
      "verset": "2 Corinthiens 5:8"
     }
    ],
-   "image": "/assets/islam/mosquee-blanche.webp"
+   "image": "/assets/islam/croissant-mosquee.webp"
   },
   {
    "numero": "7",

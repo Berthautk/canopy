@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "Beaucoup de musulmans croient que le Coran n'a jamais changé. La leçon raconte, d'après les livres musulmans eux-mêmes, comment il a été rassemblé sous Abu Bakr puis sous Othman, et ce que montrent les manuscrits.",
- "image": "/assets/islam/coran-lanterne.webp",
+ "image": "/assets/islam/fille-ecrit.webp",
  "verset_de_base": "Matthieu 24:35",
  "lecture_minutes": 24,
  "objectifs": [
@@ -134,7 +134,7 @@
      "texte": "Un récit plus tardif, rapporté par Ibn Abi Dawud, dit que les feuilles de Hafsa ont été détruites à sa mort par le gouverneur de Médine. Selon ce récit, il craignait de nouveaux doutes. Les détails varient d'un récit à l'autre. Retenons simplement que la première copie n'existe plus."
     }
    ],
-   "image": "/assets/islam/enfant-coran.webp"
+   "image": "/assets/islam/coran-lanterne.webp"
   },
   {
    "numero": "4",
@@ -180,7 +180,7 @@
      "texte": "Il y a encore une difficulté. Les premiers Corans étaient écrits sans voyelles et presque sans points. Plusieurs lettres avaient la même forme. C'est comme si, en français, on écrivait seulement « mnstr » : on peut lire « ministre » ou « monastère ». Il fallait connaître le texte par cœur pour le lire juste. Peu à peu, pendant les premiers siècles, on a ajouté des points et des signes de voyelles. Cela explique en partie les différentes lectures du Coran."
     }
    ],
-   "image": "/assets/islam/livres-lanterne.webp"
+   "image": "/assets/islam/enfant-coran.webp"
   },
   {
    "numero": "5",
@@ -211,7 +211,7 @@
      "texte": "Les savants musulmans répondent que ce ne sont pas des pertes, mais des abrogations. Allah lui-même aurait retiré le texte, tout en gardant la règle, ou retiré les deux. C'est la doctrine de l'abrogation, que nous verrons à la leçon 2.5. Cette réponse est sérieuse. Mais elle pose une question : comment comprendre à la fois la promesse de garder le livre (Coran, sourate 15, verset 9) et ces récits ? Et que penser du récit de la feuille mangée par un animal ? Beaucoup de musulmans l'ignorent. Ceux qui le connaissent le discutent."
     }
    ],
-   "image": "/assets/islam/mosquee-blanche.webp"
+   "image": "/assets/islam/livres-lanterne.webp"
   },
   {
    "numero": "6",
@@ -254,7 +254,7 @@
      "texte": "Jésus a dit : « Le ciel et la terre passeront, mais mes paroles ne passeront point » (Matthieu 24:35). Notre confiance repose sur sa promesse, et sur le fait que Dieu veille sur sa Parole. Nous reverrons la question de la falsification de la Bible dans la leçon 6.5."
     }
    ],
-   "image": "/assets/islam/croissant-mosquee.webp"
+   "image": "/assets/islam/mosquee-blanche.webp"
   },
   {
    "numero": "7",

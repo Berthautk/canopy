@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "Plusieurs récits du Coran ressemblent à des évangiles apocryphes et à des traditions juives plus anciennes. Cette leçon les raconte un par un, dit les réponses musulmanes et ce qui reste discuté, et ramène le chrétien aux témoins de Jésus.",
- "image": "/assets/islam/homme-soleil.webp",
+ "image": "/assets/islam/mosquee-medine.webp",
  "verset_de_base": "Luc 1:3",
  "lecture_minutes": 21,
  "objectifs": [
@@ -48,7 +48,7 @@
      "texte": "Le Coran dit qu'il confirme ce qui l'a précédé : « Il a fait descendre sur toi le Livre avec la vérité, confirmant les Livres descendus avant Lui » (Coran, sourate 3, verset 3). Gardons ce verset en tête. Nous allons voir plusieurs récits. Pour chacun, nous poserons la même question simple : le Coran confirme-t-il ici la Bible, ou un autre livre ?"
     }
    ],
-   "image": "/assets/islam/mosquee-blanche.webp"
+   "image": "/assets/islam/homme-soleil.webp"
   },
   {
    "numero": "2",
@@ -184,7 +184,7 @@
      "texte": "Là encore, les détails ne sont pas identiques. Dans le Coran, c'est Zacharie qui reçoit Marie. Dans ce livre, c'est Joseph qui est désigné. Mais l'idée générale est la même : une enfant élevée au sanctuaire, nourrie de façon miraculeuse, et confiée à un homme par un tirage. Voilà pourquoi des chercheurs y voient des traditions communes."
     }
    ],
-   "image": "/assets/islam/croissant-mosquee.webp"
+   "image": "/assets/islam/mosquee-blanche.webp"
   },
   {
    "numero": "6",
@@ -252,7 +252,7 @@
      "texte": "Dernier exemple. Dans le Coran, Abraham brise les idoles de son peuple, puis on le jette dans le feu. Dieu dit : « Ô feu ! Sois pour Abraham une fraîcheur salutaire » (Coran, sourate 21, verset 69). Cette histoire n'est pas dans la Genèse. Mais elle se trouve dans un ancien commentaire juif de la Genèse, le Midrash Rabba. Là encore, un récit venu d'un livre juif plus ancien."
     }
    ],
-   "image": "/assets/islam/livres-lanterne.webp"
+   "image": "/assets/islam/croissant-mosquee.webp"
   },
   {
    "numero": "8",
@@ -335,7 +335,7 @@
      "verset": "Luc 1:1-4"
     }
    ],
-   "image": "/assets/islam/mosquee-medine.webp"
+   "image": "/assets/islam/livres-lanterne.webp"
   },
   {
    "numero": "10",

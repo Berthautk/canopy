@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "Quand un musulman dit « l'islam dit que... », il répète souvent un savant ou une école. Cette leçon présente les grands commentateurs, les sources de la loi, les quatre écoles sunnites et leurs différences.",
- "image": "/assets/islam/coran-pupitre.webp",
+ "image": "/assets/islam/femme-ecole.webp",
  "verset_de_base": "Actes 17:11",
  "lecture_minutes": 19,
  "objectifs": [
@@ -82,7 +82,7 @@
      "texte": "Quand tu veux savoir ce qu'un verset veut dire pour les musulmans, regarde ce que disent ces commentateurs. Ne te contente pas de ta propre lecture. Le Coran dit : « S'il provenait d'un autre qu'Allah, ils y trouveraient certes maintes contradictions » (Coran, sourate 4, verset 82). Beaucoup de commentaires ont été écrits pour montrer que ces contradictions n'existent pas. Autrement dit : quand deux versets semblent se contredire, le commentateur explique lequel prévaut. Il faut lire ses raisons avant de juger. C'est une marque d'honnêteté envers ton ami."
     }
    ],
-   "image": "/assets/islam/coran-lanterne.webp"
+   "image": "/assets/islam/coran-pupitre.webp"
   },
   {
    "numero": "3",
@@ -122,7 +122,7 @@
      "texte": "Pour justifier le raisonnement personnel, on cite souvent un récit. Mahomet envoie un compagnon, Muadh ibn Jabal, au Yémen. Il lui demande : « Comment jugeras-tu ? » Muadh répond : « D'après le Livre d'Allah. » « Et si tu ne trouves pas ? » « D'après la sounna. » « Et si tu ne trouves pas ? » « Je ferai tout mon possible pour former une opinion » (Abu Dawud, numéro 3592). Mahomet l'approuve. Mais le savant al-Albani classe ce hadith comme faible. Remarque bien ce fait : ce récit sert de base au raisonnement, et il est lui-même discuté."
     }
    ],
-   "image": "/assets/islam/enfant-coran.webp"
+   "image": "/assets/islam/coran-lanterne.webp"
   },
   {
    "numero": "4",

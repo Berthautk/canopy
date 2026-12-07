@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "Douze sujets de dialogue avec un musulman, dans un ordre qui progresse et sans jamais attaquer. Pour chacun : la question à poser, le texte, l'objection probable et la réponse douce, jusqu'à Jésus.",
- "image": "/assets/islam/homme-fille.webp",
+ "image": "/assets/islam/homme-soleil.webp",
  "verset_de_base": "1 Pierre 3:15",
  "lecture_minutes": 23,
  "objectifs": [
@@ -49,7 +49,7 @@
      "texte": "L'objection probable : « J'ai déjà la vérité. Pourquoi chercher ? » La réponse douce : « Je ne dis pas que tu ne cherches pas Dieu. Je vois que tu le cherches. Moi aussi, je continue à le chercher chaque jour. Peut-on chercher ensemble ? » Le respect de sa sincérité ouvre la porte aux sujets suivants."
     }
    ],
-   "image": "/assets/islam/homme-soleil.webp"
+   "image": "/assets/islam/mosquee-blanche.webp"
   },
   {
    "numero": "2",
@@ -178,7 +178,7 @@
      "texte": "L'objection probable : « La Bible a été falsifiée. » La réponse douce : « Quand ? Avant ou après Mahomet ? » Si c'est après, nous avons des manuscrits plus anciens que Mahomet, qui vivait vers 570 à 632. Les rouleaux de la mer Morte, trouvés à partir de 1947, contiennent des livres de l'Ancien Testament copiés bien avant Jésus. Les grands manuscrits du Nouveau Testament datent du quatrième siècle. Si c'est avant, comment le Coran peut-il dire de juger d'après l'Évangile (Coran, sourate 5, verset 47) ? Reste doux. C'est un sujet long, qui demande souvent plusieurs rencontres."
     }
    ],
-   "image": "/assets/islam/mosquee-blanche.webp"
+   "image": "/assets/islam/croissant-mosquee.webp"
   },
   {
    "numero": "5",
@@ -293,7 +293,7 @@
      "texte": "Parce que derrière chaque sujet, il y a une personne. Elle cherche la paix avec Dieu. Beaucoup n'ont aucune assurance. Jésus dit : « Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos » (Matthieu 11:28). Le but n'est pas de faire connaître un Dieu que tout le monde croit déjà connaître. Le but est de faire connaître Jésus. Alors marche avec patience, et laisse l'Esprit de Dieu faire le reste."
     }
    ],
-   "image": "/assets/islam/pere-fille.webp"
+   "image": "/assets/islam/homme-fille.webp"
   }
  ],
  "sujets": [

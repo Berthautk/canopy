@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "Le Coran n'a pas été transmis d'une seule façon : les savants musulmans reconnaissent dix lectures et vingt transmissions. Cette leçon raconte d'où elles viennent, en montre des exemples et dit comment en parler avec douceur.",
- "image": "/assets/islam/coran-pupitre.webp",
+ "image": "/assets/islam/coran-lanterne.webp",
  "verset_de_base": "Jean 1:14",
  "lecture_minutes": 20,
  "objectifs": [
@@ -42,7 +42,7 @@
      "texte": "Nous allons raconter dans l'ordre. D'abord une dispute entre deux compagnons de Mahomet. Ensuite la réponse de Mahomet, puis la naissance des lectures reconnues. Enfin quelques exemples, et un regard honnête sur ce que cela veut dire. Nous resterons justes. Les différences sont petites. Mais elles existent, et le texte lui-même les explique."
     }
    ],
-   "image": "/assets/islam/coran-lanterne.webp"
+   "image": "/assets/islam/coran-pupitre.webp"
   },
   {
    "numero": "2",

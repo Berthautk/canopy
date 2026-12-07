@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "Quand un musulman choisit de suivre Jésus, le plus dur commence : le danger, le rejet, le deuil. Cette leçon donne des repères simples pour protéger, aimer et enseigner avec douceur.",
- "image": "/assets/islam/a-venir.webp",
+ "image": "/assets/islam/pere-fille.webp",
  "verset_de_base": "Actes 9:17",
  "lecture_minutes": 22,
  "objectifs": [
@@ -260,7 +260,7 @@
      "texte": "Des anciens musulmans racontent que, des années après, leur famille a été touchée par leur douceur. D'autres racontent que la famille n'a pas changé. Nous ne pouvons rien promettre. Mais la douceur est souvent son plus beau témoignage."
     }
    ],
-   "image": "/assets/islam/pere-fille.webp"
+   "image": "/assets/islam/mosquee-blanche.webp"
   },
   {
    "numero": "6",
@@ -302,7 +302,7 @@
      "texte": "Il peut se demander : « Ai-je eu raison ? Et si l'islam était vrai ? » Il peut avoir peur la nuit, ou faire des cauchemars. Ne t'effraie pas. Écoute ses questions. Réponds simplement, avec la Bible. Et rappelle-toi qu'un doute sincère n'est pas une trahison."
     }
    ],
-   "image": "/assets/islam/mosquee-blanche.webp"
+   "image": "/assets/islam/croissant-mosquee.webp"
   },
   {
    "numero": "7",
@@ -343,7 +343,7 @@
      "verset": "Matthieu 11:28"
     }
    ],
-   "image": "/assets/islam/croissant-mosquee.webp"
+   "image": "/assets/islam/livres-lanterne.webp"
   }
  ],
  "sujets": [

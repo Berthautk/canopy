@@ -5,7 +5,7 @@
  "theme": "Islam",
  "auteur": "Yeshaya",
  "resume": "La viande de la Tabaski, le repas partagé, « As-salâm 'alaykoum », les bonnes fêtes, les deuils et les mosquées : ce que disent les textes de l'islam, ce que dit la Bible, et comment le chrétien peut vivre ces gestes sans blesser son voisin ni sa foi.",
- "image": "/assets/islam/mouton-tabaski.webp",
+ "image": "/assets/islam/ramadan-famille.webp",
  "verset_de_base": "1 Corinthiens 10:31",
  "lecture_minutes": 20,
  "objectifs": [
@@ -95,7 +95,7 @@
      "texte": "Beaucoup de chrétiens acceptent la viande avec reconnaissance, en remerciant Dieu à voix basse. C'est un signe d'amitié. Si votre conscience vous trouble, vous pouvez refuser avec douceur : « Merci beaucoup, ça me touche. Je ne peux pas la manger, mais je suis content que tu aies pensé à moi. » Ne dites pas : « Votre viande est impure. » Ne faites pas une leçon de théologie sur le seuil de la porte."
     }
    ],
-   "image": "/assets/islam/coran-pupitre.webp"
+   "image": "/assets/islam/mouton-tabaski.webp"
   },
   {
    "numero": "3",
@@ -129,7 +129,7 @@
      "texte": "Non. Remerciez Dieu comme vous le faites. Vous pouvez dire en quelques mots que vous remerciez le Père. Votre invité verra une famille qui vit sa foi tranquillement. C'est un beau témoignage, sans discours."
     }
    ],
-   "image": "/assets/islam/coran-lanterne.webp"
+   "image": "/assets/islam/coran-pupitre.webp"
   },
   {
    "numero": "4",
@@ -223,7 +223,7 @@
      "texte": "Certains voisins musulmans refusent de fêter la nouvelle année, d'autres la fêtent. Ne les jugez pas. Chacun a sa conscience. Ce qui compte est de rester simple, sans moquerie et sans pression."
     }
    ],
-   "image": "/assets/islam/ramadan-famille.webp"
+   "image": "/assets/islam/croissant-mosquee.webp"
   },
   {
    "numero": "6",
@@ -306,7 +306,7 @@
      "texte": "Que ta présence apporte la paix de Jésus, le Prince de la paix."
     }
    ],
-   "image": "/assets/islam/croissant-mosquee.webp"
+   "image": "/assets/islam/homme-fille.webp"
   }
  ],
  "sujets": [

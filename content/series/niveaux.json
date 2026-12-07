@@ -1176,11 +1176,11 @@
             },
             {
               "titre": "Anges, djinns et le « compagnon » invisible",
-              "id": null
+              "id": "islam-4-3-anges-djinns-compagnon-invisible"
             },
             {
               "titre": "Le destin : « c'était écrit »",
-              "id": null
+              "id": "islam-4-4-destin-c-etait-ecrit"
             },
             {
               "titre": "La fin des temps : le Mahdi, l'Antéchrist et le retour de Jésus",
@@ -1198,6 +1198,8 @@
           "enseignements": [
             "islam-4-1-allah-ses-noms-nom",
             "islam-4-2-allah-il-dieu-bible",
+            "islam-4-3-anges-djinns-compagnon-invisible",
+            "islam-4-4-destin-c-etait-ecrit",
             "islam-4-5-fin-temps-mahdi-antechrist",
             "islam-4-6-tombe-balance-pont",
             "islam-4-7-paradis-enfer"
@@ -1209,46 +1211,57 @@
           "plan": [
             {
               "titre": "Qu'est-ce que la charia ?",
-              "id": null
+              "id": "islam-5-1-charia"
             },
             {
               "titre": "Le non-musulman dans la loi musulmane",
-              "id": null
+              "id": "islam-5-2-non-musulman-dans-loi"
             },
             {
               "titre": "Le jihad",
-              "id": null
+              "id": "islam-5-3-jihad"
             },
             {
               "titre": "Apostasie et blasphème",
-              "id": null
+              "id": "islam-5-4-apostasie-blaspheme"
             },
             {
               "titre": "La femme dans les textes de l'islam",
-              "id": null
+              "id": "islam-5-5-femme-dans-textes-islam"
             },
             {
               "titre": "Mariage, divorce et polygamie",
-              "id": null
+              "id": "islam-5-6-mariage-divorce-polygamie"
             },
             {
               "titre": "Aïcha et le mariage des fillettes",
-              "id": null
+              "id": "islam-5-7-aicha"
             },
             {
               "titre": "Maîtres, esclaves et captives",
-              "id": null
+              "id": "islam-5-8-maitres-esclaves-captives"
             },
             {
               "titre": "Le vrai et le faux dans la parole",
-              "id": null
+              "id": "islam-5-9-vrai-faux-dans-parole"
             },
             {
               "titre": "La force de la communauté",
-              "id": null
+              "id": "islam-5-10-force-communaute"
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-5-1-charia",
+            "islam-5-2-non-musulman-dans-loi",
+            "islam-5-3-jihad",
+            "islam-5-4-apostasie-blaspheme",
+            "islam-5-5-femme-dans-textes-islam",
+            "islam-5-6-mariage-divorce-polygamie",
+            "islam-5-7-aicha",
+            "islam-5-8-maitres-esclaves-captives",
+            "islam-5-9-vrai-faux-dans-parole",
+            "islam-5-10-force-communaute"
+          ]
         },
         {
           "titre": "Partie 6 · Jésus, la Bible et la croix",
@@ -1256,34 +1269,42 @@
           "plan": [
             {
               "titre": "Le Jésus du Coran",
-              "id": null
+              "id": "islam-6-1-jesus-coran"
             },
             {
               "titre": "Marie dans le Coran",
-              "id": null
+              "id": "islam-6-2-marie-dans-coran"
             },
             {
               "titre": "« Fils de Dieu » : ce que l'islam refuse vraiment",
-              "id": null
+              "id": "islam-6-3-fils-dieu-islam-refuse"
             },
             {
               "titre": "La croix",
-              "id": null
+              "id": "islam-6-4-croix"
             },
             {
               "titre": "La Bible a-t-elle été falsifiée ?",
-              "id": null
+              "id": "islam-6-5-bible-t-elle-ete"
             },
             {
               "titre": "Mahomet annoncé dans la Bible ?",
-              "id": null
+              "id": "islam-6-6-mahomet-annonce-dans-bible"
             },
             {
               "titre": "Les prophètes en commun : des ponts vers l'Évangile",
-              "id": null
+              "id": "islam-6-7-prophetes-commun-ponts-vers"
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-6-1-jesus-coran",
+            "islam-6-2-marie-dans-coran",
+            "islam-6-3-fils-dieu-islam-refuse",
+            "islam-6-4-croix",
+            "islam-6-5-bible-t-elle-ete",
+            "islam-6-6-mahomet-annonce-dans-bible",
+            "islam-6-7-prophetes-commun-ponts-vers"
+          ]
         },
         {
           "titre": "Partie 7 · La grande question : le salut",
@@ -1291,22 +1312,27 @@
           "plan": [
             {
               "titre": "Comment on est sauvé selon l'islam",
-              "id": null
+              "id": "islam-7-1-comment-on-sauve-selon"
             },
             {
               "titre": "Pas d'assurance, même pour Mahomet",
-              "id": null
+              "id": "islam-7-2-assurance-meme-pour-mahomet"
             },
             {
               "titre": "Le sacrifice sans le pardon",
-              "id": null
+              "id": "islam-7-3-sacrifice-sans-pardon"
             },
             {
               "titre": "La réponse de l'Évangile",
-              "id": null
+              "id": "islam-7-4-reponse-evangile"
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-7-1-comment-on-sauve-selon",
+            "islam-7-2-assurance-meme-pour-mahomet",
+            "islam-7-3-sacrifice-sans-pardon",
+            "islam-7-4-reponse-evangile"
+          ]
         },
         {
           "titre": "Partie 8 · Vivre côte à côte",
@@ -1314,22 +1340,27 @@
           "plan": [
             {
               "titre": "Le mariage mixte : ce que dit la loi musulmane",
-              "id": null
+              "id": "islam-8-1-mariage-mixte-dit-loi"
             },
             {
               "titre": "Ce que les parents chrétiens doivent savoir",
-              "id": null
+              "id": "islam-8-2-parents-chretiens-doivent-savoir"
             },
             {
               "titre": "Fêtes, viande et salutations",
-              "id": null
+              "id": "islam-8-3-fetes-viande-salutations"
             },
             {
               "titre": "Quand l'islam a fait souffrir",
-              "id": null
+              "id": "islam-8-4-quand-islam-fait-souffrir"
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-8-1-mariage-mixte-dit-loi",
+            "islam-8-2-parents-chretiens-doivent-savoir",
+            "islam-8-3-fetes-viande-salutations",
+            "islam-8-4-quand-islam-fait-souffrir"
+          ]
         },
         {
           "titre": "Partie 9 · Parler à un musulman et accompagner",
@@ -1337,38 +1368,47 @@
           "plan": [
             {
               "titre": "Le cœur avant la méthode",
-              "id": null
+              "id": "islam-9-1-c-ur-avant-methode"
             },
             {
               "titre": "Partir de ce qu'il croit déjà",
-              "id": null
+              "id": "islam-9-2-partir-il-croit-deja"
             },
             {
               "titre": "Par quels sujets commencer ? Le chemin de la conversation",
-              "id": null
+              "id": "islam-9-0-sujets-dans-l-ordre"
             },
             {
               "titre": "Répondre aux grandes objections",
-              "id": null
+              "id": "islam-9-3-repondre-grandes-objections"
             },
             {
               "titre": "Les erreurs à éviter",
-              "id": null
+              "id": "islam-9-4-erreurs-eviter"
             },
             {
               "titre": "Rêves et visions",
-              "id": null
+              "id": "islam-9-5-reves-visions"
             },
             {
               "titre": "Accompagner un musulman qui suit Jésus",
-              "id": null
+              "id": "islam-9-6-accompagner-musulman-qui-suit"
             },
             {
               "titre": "Quand un chrétien devient musulman",
-              "id": null
+              "id": "islam-9-7-quand-chretien-devient-musulman"
             }
           ],
-          "enseignements": []
+          "enseignements": [
+            "islam-9-1-c-ur-avant-methode",
+            "islam-9-2-partir-il-croit-deja",
+            "islam-9-0-sujets-dans-l-ordre",
+            "islam-9-3-repondre-grandes-objections",
+            "islam-9-4-erreurs-eviter",
+            "islam-9-5-reves-visions",
+            "islam-9-6-accompagner-musulman-qui-suit",
+            "islam-9-7-quand-chretien-devient-musulman"
+          ]
         }
       ]
     }
