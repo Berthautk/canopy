@@ -388,10 +388,14 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 61,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La purification et la prière",
+  "texte": "Ali ibn Abi Talib rapporte que le Prophète a dit : « La clé de la prière, c'est la purification. Elle commence par le takbir et se termine par le salut. »",
+  "explication": [
+   "La purification (les ablutions) ouvre la porte de la prière : sans elle, on ne peut pas prier.",
+   "Le takbir, c'est dire « Allahu akbar » : la prière commence par ces mots.",
+   "Le salut, c'est dire « Que la paix soit sur vous » à la fin : la prière se termine par ces mots."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : bon et authentique (hasan sahih) ; Muhyi al-Din Abdul Hamid : bon et authentique (hasan sahih) ; Zubair Ali Zai : bon (hasan)."
  },
  {
   "id": "muslim-224",
@@ -428,20 +432,30 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 44,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La propreté après les besoins",
+  "texte": "Abu Hurayra raconte qu'un verset a été révélé au sujet des gens de Quba : « Il s'y trouve des hommes qui aiment se purifier » (sourate 9, verset 108). Abu Hurayra explique que ces gens se lavaient avec de l'eau après avoir fait leurs besoins.",
+  "explication": [
+   "Ce hadith explique à quelle occasion un verset du Coran a été révélé.",
+   "Les gens de Quba étaient un quartier près de Médine.",
+   "Ils se nettoyaient avec de l'eau après leurs besoins.",
+   "Le verset les félicite : ils aiment être propres."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Muhyi al-Din Abdul Hamid : authentique (sahih) ; Shuaib Arnaut : bon par d'autres chaînes (hasan lighairihi) ; Zubair Ali Zai : bon (hasan)."
  },
  {
   "id": "bukhari-159",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 159,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les ablutions",
+  "texte": "Humran, l'esclave affranchi d'Uthman, raconte. Il a vu Uthman demander de l'eau. Uthman s'est lavé les mains trois fois. Puis il s'est rincé la bouche et le nez. Il a lavé son visage trois fois, puis ses bras jusqu'aux coudes trois fois. Il a passé ses mains mouillées sur sa tête. Puis il a lavé ses pieds jusqu'aux chevilles trois fois. Il a dit : « J'ai vu le Prophète faire ses ablutions comme ça. Il a dit : celui qui fait ses ablutions comme moi, puis prie deux unités de prière sans penser à autre chose, ses péchés passés seront pardonnés. »",
+  "explication": [
+   "Ce hadith montre comment faire les ablutions, étape par étape.",
+   "Chaque partie est lavée trois fois, sauf la tête qui est seulement essuyée.",
+   "Prier deux unités (rakat) sans se laisser distraire a une grande récompense.",
+   "Le pardon promis est celui des petits péchés passés."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-181",
@@ -462,10 +476,14 @@
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 82,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ce qui annule les ablutions",
+  "texte": "Busra bint Safwan rapporte que le Prophète a dit : « Celui qui touche son sexe ne doit pas prier avant de refaire ses ablutions. »",
+  "explication": [
+   "Toucher son sexe est, selon ce hadith, une cause de refaire les ablutions.",
+   "Il faut refaire ses ablutions avant de prier.",
+   "Les savants ne sont pas tous du même avis sur ce point : certains pensent que cela annule les ablutions, d'autres non."
+  ],
+  "authenticite": "Degré donné par les savants : Ahmad Shakir : authentique (sahih) ; Al-Albani : authentique (sahih) ; Bashar Awad Maarouf : bon et authentique (hasan sahih) ; Zubair Ali Zai : chaîne authentique."
  },
  {
   "id": "abudawud-182",
@@ -486,10 +504,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 360,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les ablutions et le lieu de prière",
+  "texte": "Jabir ibn Samura raconte qu'un homme a demandé au Prophète : « Dois-je refaire mes ablutions après avoir mangé de la viande de mouton ? » Il a répondu : « Si tu veux. Sinon, ce n'est pas obligatoire. » L'homme a demandé pour la viande de chameau. Le Prophète a dit : « Oui, refais-les. » L'homme a demandé s'il pouvait prier dans les enclos des moutons. Le Prophète a dit : « Oui. » Puis dans les endroits où les chameaux se couchent. Le Prophète a dit : « Non. » Une seconde version dit seulement qu'il existe une autre chaîne de transmission.",
+  "explication": [
+   "Pour la viande de mouton, refaire les ablutions est facultatif.",
+   "Pour la viande de chameau, le Prophète dit de les refaire.",
+   "On peut prier dans un enclos de moutons, mais pas là où les chameaux se couchent.",
+   "Les savants ne sont pas tous d'accord sur la portée de ces règles."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-244",
@@ -525,20 +548,30 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 234,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les ablutions et le Paradis",
+  "texte": "Uqba ibn Amir raconte. Il a entendu le Prophète dire : « Si un musulman fait bien ses ablutions, puis se lève et prie deux unités de prière avec son cœur et son visage tournés vers Allah, le Paradis lui est garanti. » Omar a ajouté, d'après le Prophète : « Si l'un de vous fait bien ses ablutions, puis dit : J'atteste qu'il n'y a pas d'autre divinité qu'Allah et que Muhammad est Son serviteur et Son Messager, les huit portes du Paradis lui sont ouvertes. Il entre par celle qu'il veut. » Une seconde version ajoute « l'Unique, sans associé ».",
+  "explication": [
+   "Bien faire ses ablutions a une grande valeur.",
+   "Prier avec le cœur présent, pas seulement avec le corps, est ce qui compte.",
+   "Dire la chahada après les ablutions ouvre les huit portes du Paradis.",
+   "Le hadith rapporte deux paroles : l'une du Prophète, l'autre de Omar."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-233",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 233,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les prières effacent les péchés",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Les cinq prières, d'un vendredi à l'autre, et d'un Ramadan à l'autre, effacent les péchés commis entre elles, tant que l'on évite les grands péchés. » Il y a trois versions : la première parle des cinq prières et du vendredi, la dernière ajoute le Ramadan.",
+  "explication": [
+   "Les prières, le vendredi et le Ramadan effacent les fautes entre deux rendez-vous.",
+   "Cela vaut pour les petits péchés.",
+   "Il faut éviter les grands péchés pour que cela fonctionne.",
+   "Le texte donne trois versions : les mêmes idées avec un peu plus de détails à chaque fois."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-5673",
@@ -721,20 +754,28 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 155,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Se nettoyer avec des pierres",
+  "texte": "Abu Hurayra raconte. Il a suivi le Prophète qui sortait faire ses besoins. Le Prophète ne se retournait pas. Il lui a dit : « Apporte-moi des pierres pour me nettoyer. Ne m'apporte ni os ni excrément. » Abu Hurayra a apporté les pierres dans un pan de son vêtement et les a posées près de lui. Puis il s'est éloigné. Quand le Prophète a fini, il les a utilisées.",
+  "explication": [
+   "On peut se nettoyer avec des pierres quand on n'a pas d'eau.",
+   "Le Prophète interdit d'utiliser des os ou des excréments pour cela.",
+   "Abu Hurayra s'éloigne pour respecter l'intimité du Prophète."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-156",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 156,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Se nettoyer avec des pierres",
+  "texte": "Abdullah raconte que le Prophète est sorti faire ses besoins. Il lui a demandé trois pierres. Abdullah en a trouvé deux, mais pas la troisième. Il a alors pris un morceau d'excrément sec. Le Prophète a pris les deux pierres et a jeté l'excrément en disant : « Ceci est une chose impure. »",
+  "explication": [
+   "Le Prophète demande trois pierres pour se nettoyer.",
+   "L'excrément est impur : on ne s'en sert pas pour se nettoyer.",
+   "Ce hadith complète le précédent."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-161",
@@ -770,10 +811,14 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 269,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Respecter les lieux publics",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Méfiez-vous des deux choses qui attirent la malédiction. » Les compagnons ont demandé : « Quelles sont-elles ? » Il a répondu : « Faire ses besoins sur les chemins des gens, ou à l'ombre où ils se reposent. »",
+  "explication": [
+   "On ne doit pas salir les endroits où les gens passent ou se reposent.",
+   "Ces actes dérangent les autres : le Prophète les condamne fermement.",
+   "L'islam demande de respecter l'espace commun."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-281",
@@ -809,10 +854,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 273,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Uriner debout",
+  "texte": "Hudhayfa raconte qu'il était avec le Prophète. Le Prophète est allé sur un tas d'ordures et a uriné debout. Hudhayfa s'est écarté, mais le Prophète l'a appelé et il s'est placé derrière lui. Puis le Prophète a fait ses ablutions en essuyant ses chaussettes. Dans une seconde version, Abu Musa était très strict sur l'urine. Hudhayfa lui a rappelé que le Prophète avait uriné debout, simplement, comme tout le monde.",
+  "explication": [
+   "Le Prophète a uriné debout, dans un endroit sûr et discret.",
+   "Cela montre que ce n'est pas interdit.",
+   "Il a aussi essuyé ses chaussettes au lieu de les enlever, ce qui est permis.",
+   "Hudhayfa dit à Abu Musa de ne pas être trop strict."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2020",
@@ -879,10 +929,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 511,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Passer devant quelqu'un qui prie",
+  "texte": "Aïcha raconte qu'on a dit devant elle : « Ce qui annule la prière, c'est un chien, un âne et une femme qui passent devant. » Elle a répondu : « Vous nous comparez à des chiens ! J'ai vu le Prophète prier pendant que j'étais couchée sur mon lit, entre lui et la Qibla. Quand j'avais besoin de quelque chose, je me glissais discrètement, car je ne voulais pas être face à lui. »",
+  "explication": [
+   "Aïcha réfute l'idée que la femme annule la prière.",
+   "Elle raconte que le Prophète priait alors qu'elle était couchée devant lui.",
+   "Elle se levait discrètement pour ne pas le déranger.",
+   "Ce hadith est souvent cité pour la dignité de la femme dans l'islam."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-173",
@@ -903,30 +958,45 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2244,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La bonté envers les animaux",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Un homme avait très soif pendant un voyage. Il a trouvé un puits, y est descendu et a bu. En remontant, il a vu un chien qui haletait et mangeait la terre humide. Il s'est dit : Ce chien a soif comme moi. Il est redescendu, a rempli sa chaussure d'eau, l'a tenue avec sa bouche pour remonter, et a fait boire le chien. Allah l'en a remercié et lui a pardonné. » Les compagnons ont demandé : « Y a-t-il une récompense pour nous aussi avec les animaux ? » Il a dit : « Oui, pour toute créature vivante. »",
+  "explication": [
+   "Aider un animal qui a soif est une bonne action.",
+   "Allah a pardonné cet homme à cause de ce geste simple.",
+   "Il y a une récompense pour toute bonne action envers un être vivant.",
+   "L'islam demande d'être doux avec les animaux."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-283",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 283,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le croyant n'est jamais impur",
+  "texte": "Abu Hurayra raconte que le Prophète l'a croisé à Médine alors qu'il était en état de grande impureté (après un rapport). Il s'est éclipsé pour aller se laver. À son retour, le Prophète lui a dit : « Où étais-tu ? » Il a répondu : « J'étais en état d'impureté et je n'ai pas voulu m'asseoir avec toi. » Le Prophète a dit : « Gloire à Allah ! Le croyant n'est jamais impur. »",
+  "explication": [
+   "Abu Hurayra pensait qu'il ne pouvait pas rester près du Prophète sans s'être lavé.",
+   "Le Prophète lui dit que le croyant n'est pas impur par nature.",
+   "L'impureté demande un bain pour prier, mais ne rend pas la personne mauvaise.",
+   "On peut donc rester avec les autres dans cet état."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2203",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2203,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le démon qui trouble la prière",
+  "texte": "Uthman ibn Abi al-As raconte qu'il est venu voir le Prophète. Il a dit : « Le diable m'empêche de me concentrer dans ma prière et ma lecture du Coran. » Le Prophète a répondu : « C'est un démon qui s'appelle Khinzab. Quand tu le sens, cherche refuge auprès d'Allah contre lui et crache légèrement trois fois sur ta gauche. » Uthman l'a fait et Allah l'a débarrassé de ce trouble. Les deux autres versions sont très proches : l'une ne précise pas « trois fois ».",
+  "explication": [
+   "Les pensées qui nous distraient dans la prière peuvent venir d'un démon.",
+   "Le remède : chercher la protection d'Allah (« Je cherche refuge auprès d'Allah contre le diable maudit »).",
+   "Puis on souffle légèrement trois fois sur sa gauche.",
+   "Uthman a essayé et cela l'a aidé."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-137",
@@ -948,10 +1018,14 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 96,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Ne pas exagérer",
+  "texte": "Abdullah ibn Mughaffal a entendu son fils dire dans une invocation : « Ô Allah, je Te demande un palais blanc à droite du Paradis. » Il lui a dit : « Mon fils, demande à Allah le Paradis et cherche refuge auprès de Lui contre l'Enfer. J'ai entendu le Prophète dire : Dans cette communauté, il y aura des gens qui exagéreront dans la purification et dans les invocations. »",
+  "explication": [
+   "Il est inutile de demander des choses trop précises ou trop compliquées.",
+   "Il vaut mieux demander simplement le Paradis et la protection contre l'Enfer.",
+   "Le Prophète met en garde contre l'exagération, même dans la purification."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Muhyi al-Din Abdul Hamid : authentique (sahih) ; Zubair Ali Zai : chaîne authentique."
  },
  {
   "id": "bukhari-1245",
@@ -972,10 +1046,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 7,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Prophète et Héraclius (version résumée)",
+  "texte": "Ce hadith est très long. Je le résume. Abu Sufyan, alors ennemi du Prophète, était en voyage en Syrie. L'empereur byzantin Héraclius l'a fait venir et lui a posé des questions sur le Prophète : sa famille, ses adeptes, s'il mentait, s'il trahissait, ce qu'il ordonne. Abu Sufyan a répondu honnêtement : le Prophète vient d'une bonne famille, ses suivants sont de plus en plus nombreux, il ne ment pas, il ne trahit pas, et il ordonne d'adorer Allah seul, de prier, de dire la vérité et d'être chaste. Héraclius a conclu que ce serait bien un prophète. Il a lu la lettre du Prophète qui l'invitait à l'islam. Abu Sufyan raconte ensuite qu'il a commencé à se convaincre que le Prophète vaincrait, jusqu'à devenir musulman. La fin raconte qu'Héraclius a ensuite essayé de convaincre ses chefs de suivre ce Prophète. Ils ont refusé et il a renoncé.",
+  "explication": [
+   "Héraclius pose des questions pour savoir si le Prophète dit vrai.",
+   "Il en conclut que quelqu'un qui ne ment pas aux hommes ne mentirait pas sur Allah.",
+   "La lettre du Prophète invite à n'adorer qu'Allah.",
+   "Ce récit est long : ici, seul l'essentiel est donné."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1399",
@@ -997,40 +1076,59 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1400,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les premiers califes et la zakat",
+  "texte": "Abu Hurayra raconte. Après la mort du Prophète, Abu Bakr est devenu calife et certains Arabes sont revenus à l'incroyance. Omar lui a dit : « Comment peux-tu les combattre alors que le Prophète a dit : J'ai reçu l'ordre de combattre les gens jusqu'à ce qu'ils disent : Il n'y a de divinité qu'Allah, et celui qui le dit protège sa vie et ses biens, sauf s'il enfreint la loi ? » Abu Bakr a répondu : « Je combattrai ceux qui séparent la prière de la zakat, car la zakat est un droit sur les biens. Même s'ils me refusent un chevreau qu'ils donnaient au Prophète, je les combattrai. » Omar a dit : « Allah a ouvert la poitrine d'Abu Bakr à cette décision, et j'ai compris qu'il avait raison. »",
+  "explication": [
+   "Après la mort du Prophète, certains refusaient de payer la zakat.",
+   "Abu Bakr considère que la zakat est aussi obligatoire que la prière.",
+   "Omar cite un hadith, Abu Bakr explique la loi qui fait exception.",
+   "Omar finit par accepter la décision d'Abu Bakr."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2924",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2924,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La première expédition navale",
+  "texte": "Umayr ibn al-Aswad raconte ce qu'Umm Haram lui a dit : elle a entendu le Prophète dire : « Le Paradis est accordé au premier groupe de mes compagnons qui feront une expédition par la mer. » Umm Haram a demandé : « Serai-je parmi eux ? » Il a répondu : « Tu en fais partie. » Le Prophète a ajouté : « La première armée de ma communauté qui attaquera la ville de César verra ses péchés pardonnés. » Elle a demandé : « Serai-je parmi eux ? » Il a répondu : « Non. »",
+  "explication": [
+   "Le Prophète annonce deux événements futurs : une expédition navale et l'attaque de la ville de César (Constantinople).",
+   "Il promet le pardon ou le Paradis à ceux qui y participeront.",
+   "Umm Haram fera partie du premier groupe, mais pas du second."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2799",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2799,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Umm Haram et l'expédition navale",
+  "texte": "Anas ibn Malik raconte. Un jour, le Prophète a dormi chez Umm Haram et s'est réveillé en souriant. Il a dit : « On m'a montré, dans un rêve, certains de mes compagnons qui voyagent sur cette mer comme des rois sur leurs trônes. » Umm Haram a demandé : « Invoque Allah pour que je sois parmi eux. » Le Prophète a invoqué pour elle puis s'est rendormi. Il s'est réveillé en souriant de nouveau et a dit la même chose. Elle a redemandé et il lui a dit : « Tu seras parmi les premiers. » Plus tard, elle est partie avec son mari Ubada lors de la première expédition navale des musulmans, dirigée par Muawiya. Au retour, son animal l'a fait tomber et elle est morte.",
+  "explication": [
+   "Le Prophète voit en rêve des musulmans qui traversent la mer.",
+   "Il invoque pour qu'Umm Haram fasse partie du groupe.",
+   "Sa promesse s'est réalisée lors de la première expédition par la mer.",
+   "Umm Haram est morte à son retour, après une chute de monture."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2002",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2002,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le jeûne de Achoura",
+  "texte": "Aïcha raconte que les Qurayshites jeûnaient le jour de Achoura avant l'islam, et que le Prophète aussi. Quand il est arrivé à Médine, il l'a jeûné et a ordonné de le jeûner. Quand le jeûne du Ramadan a été prescrit, il a laissé Achoura. Chacun pouvait alors choisir de le jeûner ou non.",
+  "explication": [
+   "Achoura est un jour de jeûne ancien, déjà connu avant l'islam.",
+   "Il était obligatoire avant le Ramadan.",
+   "Une fois le Ramadan prescrit, Achoura est devenu facultatif.",
+   "On peut donc le jeûner pour la récompense, sans obligation."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2004",
@@ -1067,30 +1165,44 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1915,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Manger la nuit pendant le Ramadan",
+  "texte": "Al-Bara raconte qu'au début, si un compagnon s'endormait avant de manger à la rupture du jeûne, il ne mangeait plus rien jusqu'au coucher du soleil suivant. Qays ibn Sirma jeûnait. À la rupture, il a demandé à sa femme de la nourriture. Elle est allée en chercher. Épuisé par son travail, il s'est endormi. Le lendemain, vers midi, il s'est évanoui. On l'a dit au Prophète. Alors Allah a révélé le verset qui permet les relations avec les épouses la nuit du jeûne, puis celui qui dit : « Mangez et buvez jusqu'à ce que le fil blanc de l'aube se distingue du fil noir. » Les gens ont été très heureux.",
+  "explication": [
+   "Au début, la règle du jeûne était plus dure pour ceux qui s'endormaient avant de manger.",
+   "Allah l'a ensuite allégée par une révélation.",
+   "On peut manger, boire et avoir des relations avec son épouse la nuit, jusqu'à l'aube.",
+   "Ce hadith explique à quelle occasion ces versets ont été révélés."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4507",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4507,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Nourrir un pauvre à la place du jeûne",
+  "texte": "Salama raconte. Quand le verset a été révélé : « Ceux qui peuvent jeûner, [ils ont le choix] : jeûner ou nourrir un pauvre par jour » (2:184), on pouvait ne pas jeûner et nourrir un pauvre. Puis un verset suivant est venu abroger cette permission.",
+  "explication": [
+   "Au début du jeûne, on avait le choix : jeûner ou nourrir un pauvre.",
+   "Cette facilité a ensuite été retirée par un autre verset.",
+   "Depuis, celui qui peut jeûner doit jeûner.",
+   "« Abroger » veut dire qu'un verset remplace une règle précédente."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1933",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1933,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Manger par oubli pendant le jeûne",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Si quelqu'un mange ou boit par oubli, qu'il continue son jeûne. C'est Allah qui lui a donné à manger et à boire. »",
+  "explication": [
+   "Si on oublie qu'on jeûne et qu'on mange, le jeûne reste valable.",
+   "Il faut simplement arrêter de manger dès qu'on s'en souvient.",
+   "Allah ne punit pas un oubli."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1936",
@@ -1127,20 +1239,30 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1907,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Voir la lune pour commencer le jeûne",
+  "texte": "Abdullah ibn Omar rapporte que le Prophète a dit : « Le mois peut avoir 29 nuits. Ne commencez pas le jeûne avant d'avoir vu la lune. Si le ciel est couvert, complétez Chaaban à 30 jours. »",
+  "explication": [
+   "Un mois lunaire dure 29 ou 30 jours.",
+   "Le jeûne commence quand on voit la nouvelle lune de Ramadan.",
+   "Si le ciel est couvert et qu'on ne voit pas la lune, on compte 30 jours pour Chaaban.",
+   "Puis on commence le Ramadan."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-1087",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1087,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Chaque région voit sa lune ?",
+  "texte": "Kurayb raconte. Umm al-Fadl l'a envoyé en Syrie chez Muawiya. Il y était quand le Ramadan a commencé : il a vu le croissant dans la nuit du vendredi. De retour à Médine, Ibn Abbas lui a demandé quand il avait vu la lune. Il a dit : « Le vendredi soir, et les gens aussi, et Muawiya a jeûné. » Ibn Abbas a dit : « Mais nous, nous l'avons vue le samedi soir. Nous continuerons à jeûner jusqu'à 30 jours, ou jusqu'à voir la lune de Chawwal. » Kurayb a demandé : « La vision de Muawiya ne suffit pas ? » Ibn Abbas a dit : « Non. C'est ainsi que le Prophète nous l'a ordonné. »",
+  "explication": [
+   "Ibn Abbas refuse de suivre la vision de la lune faite en Syrie.",
+   "Pour lui, chaque région doit voir sa propre lune.",
+   "Il dit que c'est la consigne du Prophète.",
+   "Les savants discutent encore : certains suivent cet avis, d'autres acceptent la vision d'un autre pays."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-38",
@@ -1192,40 +1314,60 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 1151,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le jeûne : mérite et conduite",
+  "texte": "Ce texte rapporte plusieurs versions d'un même enseignement d'Abu Hurayra. Le jeûneur ne doit ni tenir de propos grossiers ni crier. Si quelqu'un l'insulte ou le provoque, il dit : « Je jeûne. » Le Prophète rapporte ces paroles d'Allah : « Chaque acte du fils d'Adam est pour lui, sauf le jeûne : il est pour Moi, et c'est Moi qui en donne la récompense. » Le Prophète ajoute : « Le jeûne est une protection. » Le jeûneur a deux joies : quand il rompt son jeûne, et quand il rencontre son Seigneur. L'haleine du jeûneur est plus agréable pour Allah que le parfum du musc. Une bonne action est multipliée de dix à sept cents fois.",
+  "explication": [
+   "Le jeûne protège de la colère, des disputes et des fautes.",
+   "Allah dit que le jeûne est pour Lui et qu'Il en donne Lui-même la récompense.",
+   "Le jeûneur est heureux deux fois : à la rupture et devant Allah.",
+   "L'haleine du jeûneur, qui peut sentir mauvais, est honorée par Allah.",
+   "Les bonnes actions sont multipliées de dix à sept cents fois."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1901",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1901,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Prier et jeûner pour le pardon",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Celui qui prie la nuit du Destin avec foi et en espérant la récompense d'Allah, ses péchés passés lui seront pardonnés. Celui qui jeûne le Ramadan avec foi et en espérant la récompense d'Allah, ses péchés passés lui seront pardonnés. »",
+  "explication": [
+   "La nuit du Destin (Laylat al-Qadr) est une nuit très importante du Ramadan.",
+   "Prier cette nuit-là avec foi efface les péchés passés.",
+   "Jeûner le Ramadan avec sincérité a la même récompense.",
+   "Il faut faire cela avec foi, pour Allah."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-49",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 49,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La nuit du Destin : sa date",
+  "texte": "Ubada ibn as-Samit raconte que le Prophète est sorti pour dire la date de la nuit du Destin. Deux musulmans se disputaient. Le Prophète a dit : « Je suis sorti pour vous dire la date de la nuit du Destin, mais untel et untel se sont disputés et sa connaissance m'a été retirée. Peut-être que c'est mieux pour vous. Cherchez-la la 7e, la 9e et la 5e nuit. » Cela veut dire dans les dix dernières nuits de Ramadan.",
+  "explication": [
+   "Le Prophète ne dit pas la date exacte de la nuit du Destin.",
+   "La dispute entre deux hommes l'a fait oublier.",
+   "Il dit qu'il est peut-être mieux de la chercher.",
+   "On la cherche dans les nuits impaires des dix dernières nuits du Ramadan."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2017",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2017,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La nuit du Destin : les nuits impaires",
+  "texte": "Aïcha rapporte que le Messager d'Allah a dit : « Cherchez la nuit du Destin dans les nuits impaires des dix derniers jours du Ramadan. »",
+  "explication": [
+   "La nuit du Destin est dans les dix dernières nuits du Ramadan.",
+   "Il faut la chercher surtout dans les nuits impaires : 21, 23, 25, 27, 29.",
+   "On ne connaît pas sa date exacte."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-1503",
@@ -1247,10 +1389,15 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 1609,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La zakat al-fitr",
+  "texte": "Ibn Abbas raconte que le Prophète a rendu obligatoire la sadaqa de la rupture du jeûne (zakat al-fitr). Elle purifie le jeûneur de ses paroles inutiles ou grossières, et elle nourrit les pauvres. Celui qui la donne avant la prière de l'Aïd, elle est acceptée comme zakat. Celui qui la donne après la prière, c'est une aumône ordinaire.",
+  "explication": [
+   "La zakat al-fitr se donne à la fin du Ramadan.",
+   "Elle sert à réparer les petites fautes faites pendant le jeûne.",
+   "Elle aide les pauvres à fêter l'Aïd.",
+   "Il faut la donner avant la prière de l'Aïd pour qu'elle soit comptée comme zakat."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : bon (hasan) ; Muhyi al-Din Abdul Hamid : bon (hasan) ; Shuaib Arnaut : bon (hasan) ; Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "bukhari-1903",
@@ -1316,20 +1463,28 @@
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 3127,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le mérite du sacrifice",
+  "texte": "Zayd ibn Arqam raconte que les compagnons ont demandé : « Ô Messager d'Allah, que sont ces sacrifices ? » Il a répondu : « C'est la tradition de votre père Ibrahim. » Ils ont demandé : « Que gagnons-nous ? » Il a dit : « Une récompense pour chaque poil. » Ils ont demandé pour la laine. Il a dit : « Une récompense pour chaque poil de laine. »",
+  "explication": [
+   "Le sacrifice de l'Aïd vient de la tradition d'Ibrahim.",
+   "Le hadith promet une récompense pour chaque poil de l'animal.",
+   "Ce hadith est jugé très faible par les savants : on ne peut pas s'appuyer dessus."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : très faible (daif) ; Fouad Abd al-Baqi : très faible (daif) ; Shuaib Arnaut : très faible (daif) ; Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "ibnmajah-3123",
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 3123,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Sacrifier si on en a les moyens",
+  "texte": "Abu Hurayra rapporte que le Messager d'Allah a dit : « Celui qui en a les moyens et ne fait pas le sacrifice, qu'il ne s'approche pas de notre lieu de prière. »",
+  "explication": [
+   "Si on en a les moyens, il faut faire le sacrifice de l'Aïd.",
+   "La phrase est dure pour montrer l'importance de ce geste.",
+   "Les savants ne sont pas d'accord : certains disent que c'est obligatoire, d'autres que c'est très recommandé."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : bon (hasan) ; Fouad Abd al-Baqi : bon (hasan) ; Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "bukhari-5736",
@@ -1351,10 +1506,15 @@
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 2063,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La roqya avec la sourate Al-Fatiha",
+  "texte": "Abu Said raconte que le Prophète les a envoyés en expédition. Ils se sont arrêtés chez des gens et ont demandé l'hospitalité, mais ils ont refusé. Leur chef a été piqué par un scorpion. Ils ont demandé : « Y a-t-il quelqu'un qui sait faire la roqya ? » Abu Said a dit : « Oui, mais pas avant que vous nous donniez des moutons. » Ils ont accepté trente moutons. Il a récité la Fatiha sept fois et le chef est allé mieux. Les compagnons ont hésité à prendre les moutons et ont décidé d'en parler au Prophète. Le Prophète a dit : « Comment as-tu su que c'était une roqya ? Prenez les moutons et donnez-moi aussi ma part. »",
+  "explication": [
+   "La Fatiha peut servir de roqya (récitation pour guérir).",
+   "Il est permis de recevoir un paiement pour une roqya.",
+   "Le Prophète valide ce que Abu Said a fait et demande sa part en plaisantant.",
+   "La guérison vient d'Allah."
+  ],
+  "authenticite": "Degré donné par les savants : Ahmad Shakir : authentique (sahih) ; Al-Albani : authentique (sahih) ; Bashar Awad Maarouf : bon et authentique (hasan sahih) ; Zubair Ali Zai : authentique (sahih)."
  },
  {
   "id": "muslim-2200",
@@ -1404,10 +1564,15 @@
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 3902,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La roqya du Prophète",
+  "texte": "Aïcha raconte que quand le Messager d'Allah avait mal, il récitait les sourates de protection (les dernières du Coran) et soufflait sur lui. Quand la douleur augmentait, c'est elle qui les récitait sur lui et lui passait sa propre main sur le corps, en espérant la bénédiction de cette main.",
+  "explication": [
+   "Le Prophète se protégeait en récitant les dernières sourates du Coran.",
+   "Il soufflait doucement sur lui-même.",
+   "Aïcha l'aidait en récitant et en lui passant sa main dessus.",
+   "Ce hadith est aussi rapporté par Bukhari et Muslim."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Muhyi al-Din Abdul Hamid : authentique (sahih) ; Shuaib Arnaut : authentique (sahih) ; Zubair Ali Zai : Sahih Bukhari (5016) Sahih Muslim (2192)."
  },
  {
   "id": "bukhari-5705",
@@ -1427,10 +1592,15 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 220,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les 70 000 sans compte",
+  "texte": "Ce hadith est long. Je le résume. Husayn raconte que Said ibn Jubayr lui a demandé ce qu'il avait fait quand un scorpion l'avait piqué. Il a dit avoir fait une roqya. Said lui a dit qu'Ibn Abbas rapporte ceci. Le Prophète a vu des communautés, puis une grande foule qu'il croyait être sa communauté. On lui a dit que c'était celle de Moïse. Puis il a vu une foule immense : c'est sa communauté. Parmi eux, soixante-dix mille entreront au Paradis sans compte ni châtiment. Les gens ont deviné qui ils étaient. Le Prophète a dit : « Ce sont ceux qui ne pratiquent pas les charmes, ne demandent pas aux autres de le faire, ne prennent pas de mauvais présages, et mettent leur confiance en leur Seigneur. » Ukkasha a demandé d'en faire partie. Le Prophète lui a dit : « Tu en fais partie. » Un autre a demandé la même chose. Le Prophète a dit : « Ukkasha t'a devancé. »",
+  "explication": [
+   "Soixante-dix mille personnes entreront au Paradis sans compte.",
+   "Ils ne demandent pas qu'on fasse des charmes pour eux et ne croient pas aux mauvais présages.",
+   "Ils mettent toute leur confiance en Allah.",
+   "Ce récit est long : l'essentiel est donné."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-3883",
@@ -1526,10 +1696,15 @@
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 135,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Consulter un devin",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Celui qui a des relations avec une femme pendant ses règles, ou par derrière, ou qui va voir un devin, a renié ce qui a été révélé à Muhammad. »",
+  "explication": [
+   "Le hadith condamne trois actes : relation pendant les règles, relation par derrière, et consulter un devin.",
+   "Aller voir un devin pour savoir l'avenir est très grave.",
+   "Les mots « a renié » sont une menace très forte.",
+   "Les savants discutent de la portée exacte de ces mots."
+  ],
+  "authenticite": "Degré donné par les savants : Ahmad Shakir : authentique (sahih) ; Al-Albani : authentique (sahih) ; Zubair Ali Zai : bon (hasan)."
  },
  {
   "id": "abudawud-3905",
@@ -1578,10 +1753,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5758,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les devins",
+  "texte": "Abu Hurayra raconte que le Prophète a jugé une affaire entre deux femmes de la tribu Hudhayl qui s'étaient battues. L'une avait frappé l'autre avec une pierre au ventre. Elle était enceinte et l'enfant est mort. Le Prophète a décidé qu'il fallait payer le prix du sang : un esclave ou une esclave. Le tuteur de la femme condamnée a dit : « Dois-je payer pour quelqu'un qui n'a ni bu, ni mangé, ni parlé, ni crié ? Une telle chose ne doit pas être payée. » Le Prophète a dit : « C'est un des frères des devins. »",
+  "explication": [
+   "Le Prophète juge une affaire de mort d'un enfant à naître.",
+   "Il fixe un prix du sang, comme pour un homicide.",
+   "Le tuteur répond avec des rimes. Le Prophète le compare à un devin, car les devins parlaient en rimes.",
+   "Il n'aime pas ce langage qui sert à éviter la justice."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-5763",
@@ -1618,10 +1798,14 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4979,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La durée de la révélation",
+  "texte": "Aïcha et Ibn Abbas rapportent que le Prophète est resté dix ans à La Mecque, pendant lesquels le Coran lui était révélé, puis dix ans à Médine.",
+  "explication": [
+   "Le Coran a été révélé en vingt ans environ.",
+   "Dix ans à La Mecque, dix ans à Médine.",
+   "D'autres récits donnent des chiffres un peu différents."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "tirmidhi-2954",
@@ -1643,30 +1827,42 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5010,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le verset du Trône protège",
+  "texte": "Abu Hurayra raconte que le Prophète lui a demandé de garder la zakat du Ramadan. Quelqu'un est venu et a pris de la nourriture. Il l'a attrapé et a dit : « Je vais te mener au Prophète ! » L'homme a dit : « Laisse-moi, je te dirai des paroles utiles. Quand tu vas te coucher, récite le verset du Trône (2:255). Un gardien d'Allah te protégera toute la nuit et Satan ne pourra pas s'approcher de toi jusqu'à l'aube. » Le Prophète a dit : « Il t'a dit la vérité, même s'il est un menteur. C'était Satan. »",
+  "explication": [
+   "Le verset du Trône (Ayat al-Kursi) protège celui qui le récite avant de dormir.",
+   "Le Prophète confirme cette vérité, même dite par Satan.",
+   "Le voleur était en réalité Satan."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-780",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 780,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La sourate Al-Baqara chasse le diable",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Ne faites pas de vos maisons des tombes. Le diable fuit la maison où la sourate Al-Baqara est récitée. »",
+  "explication": [
+   "Il faut prier et lire le Coran chez soi : une maison sans prière est comme une tombe.",
+   "La sourate Al-Baqara éloigne le diable.",
+   "Elle est la plus longue sourate du Coran."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-3121",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 3121,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Sourate Ya-Sin pour les mourants",
+  "texte": "Maqil ibn Yasar rapporte que le Prophète a dit : « Récitez la sourate Ya-Sin sur vos mourants. »",
+  "explication": [
+   "On lit Ya-Sin près d'une personne qui est sur le point de mourir.",
+   "Ce hadith est jugé faible par les savants.",
+   "C'est une pratique courante, mais elle ne repose pas sur une preuve solide."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : faible (daif) ; Muhyi al-Din Abdul Hamid : faible (daif) ; Shuaib Arnaut : faible (daif) ; Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "muslim-8",
@@ -4146,130 +4342,194 @@
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2901,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les dix signes de l'Heure",
+  "texte": "Hudhayfa ibn Usayd raconte que le Prophète est arrivé alors que les compagnons parlaient de l'Heure dernière. Il a dit : « Elle ne viendra pas avant que vous voyiez dix signes : la fumée, le Dajjal, la bête, le lever du soleil à l'ouest, la descente de Jésus fils de Marie, Gog et Magog, trois effondrements de terre (à l'est, à l'ouest, en Arabie), et enfin un feu qui sortira du Yémen et poussera les gens vers leur lieu de rassemblement. » Les autres versions donnent la même liste avec de petites différences sur le dernier signe : tantôt la descente de Jésus, tantôt un vent violent qui pousse les gens vers la mer.",
+  "explication": [
+   "Le Prophète liste dix grands signes avant la fin du monde.",
+   "On y trouve le Dajjal, la bête, Gog et Magog, et le retour de Jésus.",
+   "Le soleil se lèvera à l'ouest.",
+   "Les versions diffèrent un peu sur le dernier signe."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-4282",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4282,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Mahdi",
+  "texte": "Abdullah ibn Masud rapporte que le Prophète a dit : « Même s'il ne restait qu'un seul jour à ce monde, Allah prolongerait ce jour jusqu'à ce qu'Il envoie un homme de ma famille, dont le nom est le même que le mien. Il remplira la terre d'équité et de justice comme elle a été remplie d'injustice. » Dans une autre version : « Le monde ne disparaîtra pas avant que les Arabes soient gouvernés par un homme de ma famille dont le nom est mon nom. »",
+  "explication": [
+   "Le Prophète annonce l'arrivée d'un homme de sa famille avant la fin du monde.",
+   "Il s'appelle comme lui et il fera régner la justice.",
+   "Ce personnage est appelé le Mahdi.",
+   "Le hadith est jugé bon (hasan sahih) par al-Albani."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : bon et authentique (hasan sahih) ; Muhyi al-Din Abdul Hamid : bon et authentique (hasan sahih) ; Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "abudawud-4284",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4284,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Mahdi",
+  "texte": "Umm Salama rapporte que le Prophète a dit : « Le Mahdi fait partie de ma famille, des descendants de Fatima. »",
+  "explication": [
+   "Le Mahdi sera de la famille du Prophète.",
+   "Il descendra de Fatima, la fille du Prophète.",
+   "Ce hadith est très court mais précis sur l'origine du Mahdi."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Muhyi al-Din Abdul Hamid : authentique (sahih) ; Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "abudawud-4285",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4285,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Mahdi",
+  "texte": "Abu Said al-Khudri rapporte que le Prophète a dit : « Le Mahdi sera de ma descendance, avec un large front et un nez fin. Il remplira la terre d'équité et de justice comme elle a été remplie d'injustice. Il régnera sept ans. »",
+  "explication": [
+   "Le Mahdi est décrit physiquement : large front, nez fin.",
+   "Il fera régner la justice pendant sept ans.",
+   "Les savants ne sont pas d'accord sur la solidité de ce hadith."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : bon (hasan) ; Muhyi al-Din Abdul Hamid : bon (hasan) ; Shuaib Arnaut : faible (daif) ; Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "bukhari-7131",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 7131,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Dajjal est borgne",
+  "texte": "Anas rapporte que le Prophète a dit : « Chaque prophète a mis en garde son peuple contre le menteur borgne (le Dajjal). Il est aveugle d'un œil, alors que votre Seigneur n'est pas borgne. Entre ses yeux est écrit : Kafir (mécréant). » Ce hadith est aussi rapporté par Abu Hurayra et Ibn Abbas.",
+  "explication": [
+   "Tous les prophètes ont averti contre le Dajjal.",
+   "Il est aveugle d'un œil : c'est un signe pour le reconnaître.",
+   "Allah n'a aucun défaut, donc on voit que le Dajjal n'est pas Dieu.",
+   "Le mot « Kafir » est écrit entre ses yeux."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-3439",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3439,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Jésus et le Dajjal en rêve",
+  "texte": "Abdullah raconte que le Prophète a parlé du Dajjal devant les gens. Il a dit : « Allah n'est pas borgne, mais le Dajjal est aveugle de l'œil droit, comme un raisin saillant. Cette nuit, en dormant près de la Kaaba, j'ai vu en rêve un homme brun, très beau, avec de longs cheveux qui tombent sur les épaules, de l'eau coulait de sa tête. Il faisait le tour de la Kaaba en posant ses mains sur les épaules de deux hommes. J'ai demandé qui c'était. On m'a dit : C'est Jésus, fils de Marie. Derrière lui, il y avait un homme aux cheveux très frisés, aveugle de l'œil droit. On m'a dit : C'est le Dajjal. »",
+  "explication": [
+   "Le Prophète décrit le Dajjal : aveugle de l'œil droit.",
+   "Il décrit Jésus dans un rêve : un homme brun, très beau.",
+   "Le Dajjal est aussi montré faisant le tour de la Kaaba, dans le rêve.",
+   "Ce récit est un rêve, pas un événement réel."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2937",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2937,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Dajjal et le retour de Jésus (résumé)",
+  "texte": "Ce hadith est très long. Je le résume. An-Nawwas raconte que le Prophète a parlé du Dajjal avec une telle force que les compagnons ont eu peur. Le Prophète leur a dit qu'il craint pour eux d'autres choses plus que le Dajjal. Il décrit le Dajjal : un jeune homme aux cheveux crépus et un œil aveugle. Celui qui le voit doit réciter les premiers versets de la sourate Al-Kahf. Il restera quarante jours, dont un comme une année, un comme un mois et un comme une semaine. Il ira vite comme un nuage poussé par le vent. Il fera des choses extraordinaires pour tromper les gens. Puis Allah enverra Jésus, qui descendra près de Damas et tuera le Dajjal. Ensuite viendront Gog et Magog, qui seront détruits par Allah en réponse à la prière de Jésus. La terre redeviendra féconde. Puis Allah enverra un vent doux qui prendra l'âme de chaque croyant. Seuls les méchants resteront, et l'Heure viendra sur eux. Une seconde version précise que Gog et Magog lanceront des flèches vers le ciel.",
+  "explication": [
+   "Le Dajjal est une grande épreuve : il trompe les gens par des prodiges.",
+   "La sourate Al-Kahf protège de lui.",
+   "Jésus le tue, puis Gog et Magog sont détruits.",
+   "À la fin, les croyants meurent paisiblement et les méchants restent : l'Heure arrive."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-832",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 832,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Se protéger du Dajjal et des dettes",
+  "texte": "Aïcha raconte que le Prophète faisait cette invocation dans la prière : « Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe, contre l'épreuve du faux Messie (le Dajjal), contre les épreuves de la vie et de la mort. Ô Allah, je cherche refuge auprès de Toi contre le péché et la dette. » Quelqu'un lui a demandé pourquoi il demandait si souvent d'être protégé de la dette. Il a répondu : « Celui qui est endetté ment quand il parle et ne tient pas ses promesses. »",
+  "explication": [
+   "Le Prophète demande protection contre le châtiment de la tombe et contre le Dajjal.",
+   "Il demande aussi d'être protégé des péchés et des dettes.",
+   "Il explique que la dette pousse à mentir et à ne pas tenir ses promesses.",
+   "On peut dire cette invocation dans la prière, avant le salut final."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-155",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 155,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le retour de Jésus",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Par Celui qui tient mon âme dans Sa main, le fils de Marie descendra bientôt parmi vous comme un juge équitable. Il brisera la croix, tuera le porc et supprimera la jizya. La richesse sera si abondante que personne n'en voudra. » Dans une autre version : la rancune, la haine et la jalousie disparaîtront. Le Prophète dit aussi : « Que ferez-vous quand le fils de Marie descendra parmi vous, et que votre imam sera l'un des vôtres ? » On explique : il dirigera selon le Livre d'Allah et la Sunna du Prophète.",
+  "explication": [
+   "Jésus reviendra comme juge juste.",
+   "Il brisera la croix et supprimera la jizya : l'impôt des non-musulmans.",
+   "L'argent sera tellement abondant que personne n'en voudra.",
+   "Il dirigera les musulmans selon le Coran et la Sunna du Prophète, pas avec une nouvelle religion."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2940",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2940,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Dajjal, Jésus et la fin des temps (résumé)",
+  "texte": "Ce hadith est long. Je le résume. Abdullah ibn Amr dit qu'il ne racontera plus tout, mais qu'on verra bientôt un grand événement : la Kaaba sera brûlée. Le Prophète a dit : « Le Dajjal apparaîtra dans ma communauté et restera quarante (jours, mois ou ans, je ne sais pas). Puis Allah enverra Jésus, fils de Marie, qui le poursuivra et le tuera. Ensuite, les gens vivront sept ans sans haine entre eux. Puis Allah enverra un vent froid de Syrie et il ne restera personne ayant un grain de foi dans le cœur. Il ne restera que les pires, qui se conduiront comme des animaux. Satan leur ordonnera d'adorer les idoles. Puis la trompe sera soufflée. Tous mourront. Puis une seconde fois : ils se relèveront. Les gens seront rassemblés, et on dira : faites sortir un groupe pour le Feu. 999 sur 1000. » Cela rendra les enfants vieux.",
+  "explication": [
+   "Le Dajjal restera un certain temps puis Jésus le tuera.",
+   "Ensuite, un temps de paix de sept ans, sans haine.",
+   "Un vent fera mourir tous les croyants. Il ne restera que les pires.",
+   "Puis la trompe sonnera : tous mourront, puis ressusciteront pour le Jugement."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "tirmidhi-3617",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 3617,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La tombe à côté du Prophète",
+  "texte": "Abdallah ibn Salam rapporte que la description de Muhammad est écrite dans la Torah, et que Jésus sera enterré à côté de lui. Abu Mawdud, un des transmetteurs, dit qu'il y a encore un emplacement libre pour une tombe dans la chambre.",
+  "explication": [
+   "Ce récit dit que la Torah décrit le Prophète Muhammad.",
+   "Jésus serait enterré à côté de lui après son retour.",
+   "Il reste une place libre dans la chambre du Prophète.",
+   "Ce hadith est jugé faible par plusieurs savants."
+  ],
+  "authenticite": "Degré donné par les savants : Ahmad Shakir : faible (daif) ; Al-Albani : faible (daif) ; Bashar Awad Maarouf : bon (hasan) ; Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "bukhari-1338",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1338,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les deux anges dans la tombe",
+  "texte": "Anas rapporte que le Prophète a dit : « Quand le mort est placé dans sa tombe et que ses compagnons s'en vont, il entend le bruit de leurs pas. Deux anges viennent, le font asseoir et lui demandent : Que disais-tu de cet homme, Muhammad ? Le croyant répond : J'atteste qu'il est le serviteur d'Allah et Son Messager. On lui dit : Regarde ta place en Enfer, Allah t'a donné une place au Paradis à la place. Il voit les deux. Le non-croyant ou l'hypocrite répond : Je ne sais pas, je disais comme les gens. On lui dit : Tu n'as pas su et tu n'as pas suivi. Il est frappé avec un marteau de fer et pousse un cri qu'entendent tous sauf les hommes et les djinns. »",
+  "explication": [
+   "Après l'enterrement, deux anges interrogent le mort.",
+   "La question porte sur le Prophète Muhammad.",
+   "Le croyant répond avec confiance et reçoit sa place au Paradis.",
+   "Celui qui n'a pas cru est châtié."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "abudawud-4753",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 4753,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "L'épreuve de la tombe (résumé)",
+  "texte": "Al-Bara raconte qu'ils ont accompagné un enterrement avec le Prophète. Ils se sont assis autour de la tombe en silence. Le Prophète a dit plusieurs fois : « Cherchez la protection d'Allah contre le châtiment de la tombe. » Il a décrit les anges qui interrogent le mort : Qui est ton Seigneur ? Quelle est ta religion ? Qui est le Prophète envoyé chez vous ? Le croyant répond : Mon Seigneur est Allah, ma religion est l'islam, c'est le Messager d'Allah, j'ai lu le Livre d'Allah et j'y ai cru. Une voix venant du ciel dit : Mon serviteur a dit vrai, donnez-lui un lit du Paradis, ouvrez-lui une porte vers le Paradis. Pour le mécréant, il répond : Hélas, je ne sais pas. La voix dit : Il a menti, donnez-lui un lit de l'Enfer. Sa tombe est resserrée. Un être aveugle et sourd le frappe avec un marteau.",
+  "explication": [
+   "Le mort est interrogé sur son Seigneur, sa religion et son Prophète.",
+   "Le croyant répond bien et reçoit le bien du Paradis dans sa tombe.",
+   "Celui qui ne croyait pas ne sait pas répondre et est puni.",
+   "Le Prophète demande de se protéger du châtiment de la tombe.",
+   "Ce récit est long : l'essentiel est donné."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Zubair Ali Zai : bon (hasan)."
  },
  {
   "id": "tirmidhi-1071",
@@ -4291,20 +4551,29 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 1377,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Se protéger du châtiment de la tombe",
+  "texte": "Abu Hurayra rapporte que le Prophète faisait cette invocation : « Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe, contre le châtiment du Feu, contre les épreuves de la vie et de la mort, et contre l'épreuve du faux Messie, le Dajjal. »",
+  "explication": [
+   "C'est une invocation courte à dire dans la prière.",
+   "On demande à Allah de nous protéger de quatre dangers.",
+   "Les quatre : le châtiment de la tombe, le Feu, les épreuves de la vie et de la mort, le Dajjal."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "tirmidhi-2639",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 2639,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La carte contre les registres",
+  "texte": "Abdullah ibn Amr rapporte que le Prophète a dit : « Allah choisira un homme de ma communauté devant tous au Jour de la Résurrection. Il lui montrera quatre-vingt-dix-neuf registres, chacun grand comme la vue peut porter. Allah lui dira : Nies-tu quelque chose ? Mes scribes t'ont-ils fait du tort ? Il dira : Non, Seigneur. Allah dira : As-tu une excuse ? Il dira : Non. Allah dira : Mais tu as une bonne action chez Nous, et aujourd'hui tu ne seras pas lésé. Il sortira une carte où est écrit : J'atteste qu'il n'y a de divinité qu'Allah et que Muhammad est Son serviteur et Son Messager. L'homme dira : Qu'est-ce que cette carte à côté de ces registres ? Allah dira : Tu ne seras pas lésé. Les registres seront mis dans un plateau, la carte dans l'autre. Les registres seront légers, la carte sera lourde. Rien n'est plus lourd que le nom d'Allah. »",
+  "explication": [
+   "Un homme a beaucoup de péchés : 99 registres immenses.",
+   "Il a une seule petite carte avec la chahada.",
+   "Sur la balance, la carte pèse plus lourd que tous les registres.",
+   "Rien n'est plus lourd que le nom d'Allah."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Zubair Ali Zai : authentique (sahih)."
  },
  {
   "id": "muslim-2496",
@@ -4326,30 +4595,47 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 7439,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Voir Allah et le Jour du Jugement (résumé)",
+  "texte": "Ce hadith est très long. Je le résume. Abu Said al-Khudri raconte que les compagnons ont demandé s'ils verraient leur Seigneur au Jour de la Résurrection. Le Prophète a répondu : « Avez-vous du mal à voir le soleil et la lune quand le ciel est clair ? Alors vous verrez votre Seigneur de la même façon. » Chaque peuple suit ce qu'il adorait. Les chrétiens et les juifs sont questionnés puis jetés en Enfer. Il reste ceux qui adoraient Allah. Allah vient sous une forme qu'ils reconnaissent. Les vrais croyants se prosternent. Un pont est dressé au-dessus de l'Enfer : certains passent vite, d'autres sont égratignés, d'autres tombent. Les croyants intercèdent pour leurs frères : ils font sortir de l'Enfer ceux qui avaient un peu de foi dans le cœur. À la fin, Allah dit : « Il reste Mon intercession. » Il fait sortir encore des gens du Feu, qui sont plongés dans la rivière de la vie, puis entrent au Paradis.",
+  "explication": [
+   "Les croyants verront Allah au Jour de la Résurrection.",
+   "Chaque peuple suit ce qu'il adorait.",
+   "Le pont sur l'Enfer : on le traverse selon ses actes.",
+   "Les prophètes, les anges et les croyants intercèdent pour ceux qui avaient un peu de foi.",
+   "À la fin, Allah en sauve encore par Sa miséricorde."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-183",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 183,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Voir Allah, le pont et l'intercession (résumé)",
+  "texte": "Ce hadith est très long. Je le résume. Abu Said al-Khudri raconte la même scène que dans Bukhari 7439. Les compagnons demandent s'ils verront Allah. Le Prophète dit que oui, aussi clairement que le soleil et la lune sans nuage. Chaque peuple suit ce qu'il adorait. Juifs et chrétiens sont questionnés puis jetés dans le Feu. Il reste ceux qui adoraient Allah. Allah vient à eux et ils Le reconnaissent. Le pont est dressé sur l'Enfer. Les croyants le traversent à des vitesses différentes. Les croyants intercèdent pour leurs frères : Allah leur dit de faire sortir ceux qui ont le poids d'un dinar de bien, puis un demi-dinar, puis le poids d'une particule. Enfin, Allah fait sortir de l'Enfer, par Sa seule miséricorde, des gens qui n'ont jamais fait de bien. Ils entrent au Paradis. Allah leur dit : « Mon agrément est meilleur que tout cela. Je ne serai plus jamais en colère contre vous. »",
+  "explication": [
+   "Les croyants verront Allah.",
+   "Le pont est très glissant : on le traverse selon ses actes.",
+   "Les croyants intercèdent pour ceux qui avaient même un petit peu de foi.",
+   "Allah en sauve encore par Sa seule miséricorde.",
+   "Le plus grand cadeau du Paradis : l'agrément d'Allah."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-44",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 44,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Sortir de l'Enfer grâce à la foi",
+  "texte": "Anas rapporte que le Prophète a dit : « Celui qui dit : Il n'y a de divinité qu'Allah, et qui a dans son cœur un bien du poids d'un grain d'orge, sera sorti de l'Enfer. Celui qui dit : Il n'y a de divinité qu'Allah, et qui a dans son cœur un bien du poids d'un grain de blé, sera sorti de l'Enfer. Celui qui dit : Il n'y a de divinité qu'Allah, et qui a dans son cœur un bien du poids d'un atome, sera sorti de l'Enfer. »",
+  "explication": [
+   "Celui qui dit la chahada avec foi sera sorti de l'Enfer, même s'il y est entré.",
+   "Le poids de foi peut être très petit : un grain d'orge, de blé, ou un atome.",
+   "La foi du cœur compte, pas seulement les mots.",
+   "Ce hadith ne dit pas qu'on peut pécher sans crainte."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4712",
@@ -4463,110 +4749,157 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 7434,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Voir Allah comme la pleine lune",
+  "texte": "Jarir raconte qu'ils étaient assis avec le Prophète. Il a regardé la pleine lune et a dit : « Vous verrez votre Seigneur comme vous voyez cette lune, sans aucune gêne. Si vous pouvez ne pas manquer la prière avant le lever du soleil (Fajr) et celle avant le coucher du soleil (Asr), faites-le. »",
+  "explication": [
+   "Les croyants verront Allah au Paradis, aussi clairement qu'une pleine lune.",
+   "Le Prophète lie cette récompense aux prières de Fajr et Asr.",
+   "Ces deux prières sont donc très importantes."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-212",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 212,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Abu Talib en Enfer",
+  "texte": "Ibn Abbas rapporte que le Prophète a dit : « Parmi les gens du Feu, Abu Talib aura le châtiment le plus léger. Il portera deux sandales de feu qui feront bouillir son cerveau. »",
+  "explication": [
+   "Abu Talib est l'oncle du Prophète. Il l'a protégé mais n'est pas devenu musulman.",
+   "Son châtiment est le plus léger parmi les gens de l'Enfer.",
+   "Ce hadith montre que l'aide qu'il a donnée au Prophète lui a servi à alléger sa peine."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-153",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 153,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Entendre le message sans y croire",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Par Celui qui tient l'âme de Muhammad dans Sa main, quiconque, juif ou chrétien, entend parler de moi, ne croit pas à ce que j'ai apporté et meurt ainsi, sera parmi les gens de l'Enfer. »",
+  "explication": [
+   "Il s'agit de celui qui connaît vraiment le message et le refuse.",
+   "Les savants précisent que cela concerne celui à qui le message est bien arrivé.",
+   "Ce hadith est important dans les discussions sur le salut des non-musulmans."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-4731",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4731,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Gabriel ne descend que sur ordre",
+  "texte": "Ibn Abbas raconte que le Prophète a dit à Gabriel : « Pourquoi ne nous rends-tu pas visite plus souvent ? » Alors ce verset a été révélé : « Nous ne descendons que sur l'ordre de ton Seigneur. À Lui appartient ce qui est devant nous et ce qui est derrière nous. » (19:64)",
+  "explication": [
+   "Gabriel ne vient pas quand il le veut.",
+   "Il descend seulement quand Allah le lui ordonne.",
+   "Le verset répond à la question du Prophète."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2675",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2675,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Allah est proche de celui qui pense à Lui",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : Allah a dit : « Je suis comme Mon serviteur Me pense, et Je suis avec lui quand il se souvient de Moi. S'il Me mentionne dans son cœur, Je le mentionne dans Mon cœur. S'il Me mentionne devant des gens, Je le mentionne devant des gens meilleurs. S'il s'approche de Moi d'un empan, Je m'approche de lui d'une coudée. S'il s'approche d'une coudée, Je m'approche de la distance de deux bras. S'il vient à Moi en marchant, Je viens à lui en courant. » Plusieurs versions rapportent la même idée, avec des détails ajoutés : Allah est plus heureux du repentir de Son serviteur qu'un homme qui retrouve son chameau perdu dans le désert.",
+  "explication": [
+   "Allah répond à la façon dont on pense à Lui : on peut avoir confiance en Sa bonté.",
+   "Quand on se souvient d'Allah, Il se souvient de nous.",
+   "Si on fait un petit pas vers Lui, Il en fait un grand vers nous.",
+   "Allah est très heureux quand quelqu'un se repent."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "bukhari-2736",
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 2736,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les noms d'Allah",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Allah a quatre-vingt-dix-neuf noms, cent moins un. Celui qui les connaît entrera au Paradis. »",
+  "explication": [
+   "Allah a 99 noms.",
+   "Les connaître, les retenir et les comprendre mène au Paradis.",
+   "Le hadith ne donne pas la liste des noms."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2677",
   "recueil": "muslim",
   "recueil_nom": "Sahih Muslim",
   "numero": 2677,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les noms d'Allah",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Il y a quatre-vingt-dix-neuf noms d'Allah. Celui qui les retient par cœur entrera au Paradis. Allah est Impair et Il aime l'impair. » Une autre version dit : « Celui qui les énumère. »",
+  "explication": [
+   "Les 99 noms d'Allah ouvrent le Paradis à celui qui les retient.",
+   "Allah est Un (un nombre impair) et Il aime les nombres impairs.",
+   "Le verbe « retenir » veut dire les connaître, les comprendre et les mettre en pratique."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "tirmidhi-3507",
   "recueil": "tirmidhi",
   "recueil_nom": "Jami at-Tirmidhi",
   "numero": 3507,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La liste des 99 noms d'Allah",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Allah a quatre-vingt-dix-neuf noms, cent moins un. Celui qui les retient entrera au Paradis. » Le hadith donne ensuite la liste de ces noms, parmi lesquels : Allah, Ar-Rahman (le Tout Miséricordieux), Ar-Rahim (le Très Miséricordieux), Al-Malik (le Roi), As-Salam (la Paix), Al-Aziz (le Puissant), Al-Khaliq (le Créateur), Al-Ghaffar (le Grand Pardonneur), Ar-Razzaq (le Pourvoyeur), Al-Alim (l'Omniscient), As-Sami (Celui qui entend), Al-Basir (Celui qui voit), Al-Hakim (le Sage), Al-Wadud (le Très Aimant), Al-Hayy (le Vivant), Al-Qayyum (Celui qui subsiste par Lui-même). La liste complète est longue : seulement quelques noms sont donnés ici.",
+  "explication": [
+   "Ce hadith est le seul à donner une liste complète des 99 noms.",
+   "Les savants jugent que cette liste a été ajoutée par un transmetteur, pas par le Prophète.",
+   "Le hadith est jugé faible.",
+   "Le texte qui dit que celui qui retient les noms entre au Paradis se trouve aussi dans Bukhari et Muslim."
+  ],
+  "authenticite": "Degré donné par les savants : Ahmad Shakir : faible (daif) ; Al-Albani : faible (daif) ; Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "ibnmajah-3861",
   "recueil": "ibnmajah",
   "recueil_nom": "Sunan Ibn Majah",
   "numero": 3861,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Les 99 noms d'Allah (liste)",
+  "texte": "Abu Hurayra rapporte que le Prophète a dit : « Allah a quatre-vingt-dix-neuf noms, cent moins un, car Il est Un et aime l'impair. Celui qui les apprend entrera au Paradis. » Le hadith donne ensuite une longue liste de noms. Cette liste est plus longue que 99 : elle répète certains noms. Quelques noms : Allah, Al-Wahid (l'Unique), As-Samad (le Maître absolu), Al-Awwal (le Premier), Al-Akhir (le Dernier), Al-Khaliq (le Créateur), Al-Malik (le Roi), Ar-Rahman, Ar-Rahim, Al-Aziz, Al-Hakim, Al-Ghafur. La liste complète n'est pas recopiée ici car elle est très longue.",
+  "explication": [
+   "Cette liste de noms est plus longue et différente de celle de Tirmidhi.",
+   "Elle contient des répétitions : ce n'est donc pas une liste exacte de 99.",
+   "Les savants discutent de la liste, mais la promesse du Paradis est dans Bukhari et Muslim."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Fouad Abd al-Baqi : authentique (sahih) ; Shuaib Arnaut : bon et authentique (hasan sahih) ; Zubair Ali Zai : faible (daif)."
  },
  {
   "id": "abudawud-1495",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 1495,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Nom Suprême d'Allah",
+  "texte": "Anas ibn Malik raconte qu'il était assis avec le Prophète. Un homme a prié, puis a fait cette invocation : « Ô Allah, je Te demande parce que la louange T'appartient. Il n'y a de divinité que Toi, Celui qui donne les bienfaits, le Créateur des cieux et de la terre, Seigneur de la Majesté et de la Splendeur, le Vivant, l'Éternel. » Le Prophète a dit : « Il a invoqué Allah avec Son Nom Suprême. Quand on L'invoque par ce nom, Il répond. Quand on Lui demande par ce nom, Il donne. »",
+  "explication": [
+   "Il existe un Nom Suprême d'Allah.",
+   "Quand on invoque Allah avec ce nom, Il répond.",
+   "L'homme avait demandé en disant des noms d'Allah comme Al-Hayy (le Vivant) et Al-Qayyum (l'Éternel).",
+   "On ne sait pas exactement quel est ce nom."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : authentique (sahih) ; Muhyi al-Din Abdul Hamid : authentique (sahih) ; Shuaib Arnaut : authentique (sahih) ; Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "abudawud-1496",
   "recueil": "abudawud",
   "recueil_nom": "Sunan Abu Dawud",
   "numero": 1496,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Le Nom Suprême d'Allah",
+  "texte": "Asma bint Yazid rapporte que le Prophète a dit : « Le Nom Suprême d'Allah se trouve dans ces deux versets : Votre Dieu est un Dieu unique, il n'y a de divinité que Lui, le Tout Miséricordieux, le Très Miséricordieux (2:163), et au début de la sourate Al Imran : Alif Lam Mim. Allah, il n'y a de divinité que Lui, le Vivant, l'Éternel (3:1-2). »",
+  "explication": [
+   "Le Prophète dit où se trouve le Nom Suprême : dans deux versets du Coran.",
+   "On y voit les noms Ar-Rahman, Ar-Rahim, Al-Hayy et Al-Qayyum.",
+   "Ces noms reviennent dans plusieurs hadiths sur le Nom Suprême."
+  ],
+  "authenticite": "Degré donné par les savants : Al-Albani : bon (hasan) ; Muhyi al-Din Abdul Hamid : bon (hasan) ; Shuaib Arnaut : bon et authentique (hasan sahih) ; Zubair Ali Zai : chaîne bonne (hasan)."
  },
  {
   "id": "bukhari-3194",
@@ -4588,10 +4921,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 5999,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "La miséricorde d'Allah",
+  "texte": "Omar ibn al-Khattab raconte qu'on a amené au Prophète des prisonniers de guerre : des femmes et des enfants. Une femme cherchait son enfant. Quand elle trouvait un enfant parmi les captifs, elle le prenait et l'allaitait. Le Prophète leur a dit : « Pensez-vous que cette femme jetterait son enfant dans le feu ? » Ils ont répondu : « Non, si elle peut l'en empêcher. » Le Prophète a dit : « Allah est plus miséricordieux envers Ses serviteurs que cette femme envers son enfant. »",
+  "explication": [
+   "Une mère aime son enfant et le protège de tout danger.",
+   "Le Prophète compare cet amour à la miséricorde d'Allah.",
+   "Allah est encore plus miséricordieux envers Ses serviteurs.",
+   "Ce hadith donne de l'espoir aux croyants."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  },
  {
   "id": "muslim-2996",
@@ -6305,5 +6643,133 @@
    "Des savants discutent ensuite : certains disent qu'il faut se lever, d'autres que ce geste n'est plus demandé."
   ],
   "authenticite": "Recueil que les savants sunnites tiennent pour authentique (Bukhari)."
+ },
+ {
+  "id": "bukhari-3435",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 3435,
+  "theme": "La promesse à celui qui témoigne, et la place de Jésus",
+  "texte": "Ubada rapporte que le Prophète a dit : « Si quelqu'un atteste qu'il n'y a de dieu qu'Allah seul, sans associé, et que Mahomet est son serviteur et son messager, et que Jésus est le serviteur d'Allah et son messager, sa parole envoyée à Marie et un esprit venant de lui, et que le Paradis est vrai et l'Enfer est vrai, Allah le fera entrer au Paradis selon ses œuvres, même si elles sont peu nombreuses. »",
+  "explication": [
+   "Ce hadith donne une promesse à celui qui dit la profession de foi et croit à ces vérités.",
+   "Il parle de Jésus avec respect : serviteur, messager, parole et esprit. Il ne dit pas qu'il est le Fils de Dieu.",
+   "Le Coran dit pourtant que tous passent par l'enfer (sourate 19, verset 71). Les textes ne donnent donc pas la même assurance.",
+   "Les savants discutent de la façon d'accorder ces textes."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1356",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1356,
+  "theme": "Le jeune garçon juif qui entre dans l'islam",
+  "texte": "Anas raconte qu'un jeune garçon juif servait le Prophète. Il est tombé malade. Le Prophète est allé le voir, s'est assis près de sa tête et l'a invité à entrer dans l'islam. Le garçon a regardé son père, qui était là. Le père lui a dit d'obéir à Abul-Qasim, c'est-à-dire à Mahomet. Le garçon est entré dans l'islam. Le Prophète est sorti en disant : « Louange à Allah qui a sauvé ce garçon du Feu. »",
+  "explication": [
+   "Le récit montre une entrée dans l'islam par une parole, au moment d'une maladie.",
+   "Le père est présent et donne son accord. La famille et la foi sont liées.",
+   "Mahomet remercie Allah d'avoir sauvé l'enfant du Feu : pour lui, cette parole décide du destin dans l'au-delà.",
+   "Les musulmans y voient un modèle de compassion envers un malade."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6989",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6989,
+  "theme": "Le bon rêve et la prophétie",
+  "texte": "Abu Said al-Khudri a entendu le Messager d'Allah dire : un bon rêve est une des quarante-six parties de la prophétie.",
+  "explication": [
+   "Le Prophète classe le bon rêve parmi les signes qui viennent d'Allah.",
+   "Le chiffre « quarante-six » est une image : le bon rêve est une toute petite part de la prophétie.",
+   "Beaucoup de musulmans en retiennent qu'un rêve peut être un message et qu'il faut le prendre au sérieux."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6983",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6983,
+  "theme": "Le bon rêve de l'homme vertueux",
+  "texte": "Anas ibn Malik rapporte que le Messager d'Allah a dit : un bon rêve, qui se réalise, chez une personne vertueuse, est une des quarante-six parties de la prophétie.",
+  "explication": [
+   "Ce récit ajoute une condition : la personne qui rêve doit être vertueuse.",
+   "Le bon rêve est reconnu parce qu'il se réalise.",
+   "C'est une autre version de Bukhari 6989."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6984",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6984,
+  "theme": "Les rêves qui viennent d'Allah ou de Satan",
+  "texte": "Abu Qatada rapporte que le Prophète a dit : un vrai bon rêve vient d'Allah, et un mauvais rêve vient de Satan.",
+  "explication": [
+   "Pour ce hadith, tous les rêves n'ont pas la même origine.",
+   "Un bon rêve vient d'Allah, un mauvais rêve vient de Satan.",
+   "Le musulman apprend donc à distinguer ses rêves, ce qui prépare à les éprouver."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6990",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6990,
+  "theme": "Il ne reste que les bons rêves",
+  "texte": "Abu Huraira rapporte que le Messager d'Allah a dit : il ne reste de la prophétie que les « mubashshirat ». On lui a demandé ce que c'était. Il a répondu : les vrais bons rêves qui annoncent une bonne nouvelle.",
+  "explication": [
+   "Pour les musulmans, Mahomet est le dernier prophète : la prophétie est finie.",
+   "Il ne reste que les « mubashshirat », mot arabe qui veut dire « annonces de bonne nouvelle ».",
+   "Ce sont les bons rêves qui se réalisent."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-6994",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6994,
+  "theme": "Voir le Prophète en rêve",
+  "texte": "Anas rapporte que le Prophète a dit : celui qui m'a vu en rêve m'a vraiment vu, car Satan ne peut pas prendre mon apparence.",
+  "explication": [
+   "Beaucoup de musulmans croient que Satan ne peut pas se faire passer pour Mahomet en rêve.",
+   "Un rêve où l'on voit Mahomet est donc pris très au sérieux.",
+   "Ce récit ne dit rien sur d'autres figures vues en rêve."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-7047",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 7047,
+  "theme": "Le Prophète demande les rêves de ses compagnons",
+  "texte": "Samura ibn Jundub raconte que le Messager d'Allah demandait très souvent à ses compagnons : « L'un de vous a-t-il fait un rêve ? » Ceux qu'Allah voulait racontaient leur rêve. Un matin, il a raconté lui-même un long rêve de visions du châtiment et du paradis, expliquées par deux hommes qui l'accompagnaient.",
+  "explication": [
+   "Ce récit montre une habitude : le Prophète demandait leurs rêves aux compagnons, souvent le matin.",
+   "Les rêves étaient racontés et expliqués dans la communauté.",
+   "Le hadith complet est très long. Nous n'en gardons que le début."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
+ },
+ {
+  "id": "bukhari-1166",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 1166,
+  "theme": "La prière d'istikhara",
+  "texte": "Jabir ibn Abdullah rapporte que le Prophète leur enseignait la prière « istikhara » pour toutes les affaires, comme il leur enseignait les sourates du Coran. Avant une décision, on fait deux unités de prière libre (rak'at), puis on demande à Allah de guider vers ce qui est bon pour sa religion, sa vie et la suite, ou de détourner de ce qui est mauvais.",
+  "explication": [
+   "Le mot « istikhara » veut dire demander à Allah de nous guider dans un choix.",
+   "On fait deux unités de prière libre, puis on dit une demande à Allah.",
+   "Le texte ne dit pas qu'on doit voir un rêve. Certains musulmans y cherchent pourtant un signe en rêve, ce qui varie selon les personnes."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique."
  }
 ]
