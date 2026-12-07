@@ -5926,10 +5926,16 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3442,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Mahomet, le plus proche de Jésus",
+  "texte": "Abu Huraira rapporte que le Prophète a dit : « Je suis la personne la plus proche du fils de Marie. Les prophètes sont des frères du même père. Il n'y a pas eu de prophète entre lui et moi, c'est-à-dire Jésus. »",
+  "explication": [
+   "Le hadith nomme Jésus « le fils de Marie ».",
+   "« Frères du même père » veut dire que les prophètes ont la même religion, même s'ils sont venus à des époques différentes.",
+   "Mahomet dit qu'aucun prophète n'est venu entre Jésus et lui.",
+   "Beaucoup de musulmans y voient un honneur pour Jésus, sans le placer au-dessus de Mahomet.",
+   "Le chrétien peut demander avec douceur : qui est donc ce Jésus dont Mahomet se dit si proche ?"
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-1358",
@@ -6056,10 +6062,15 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 3432,
-  "theme": "À classer",
-  "texte": "",
-  "explication": [],
-  "authenticite": ""
+  "theme": "Marie, la meilleure des femmes",
+  "texte": "Ali rapporte que le Prophète a dit : « Marie, la fille d'Imran, était la meilleure des femmes de son temps. Et Khadija est la meilleure des femmes de cette communauté. »",
+  "explication": [
+   "Selon ce hadith, Marie est la meilleure des femmes de son époque.",
+   "Khadija, la première épouse de Mahomet, est dite la meilleure des femmes de la communauté musulmane.",
+   "Le Coran dit aussi qu'Allah a élu Marie au-dessus des femmes des mondes (sourate 3, verset 42).",
+   "Pour un chrétien, ce hadith montre que Marie est très honorée dans l'islam. Il peut ouvrir une conversation avec une musulmane."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
  },
  {
   "id": "bukhari-5285",
@@ -6076,6 +6087,51 @@
   "recueil": "bukhari",
   "recueil_nom": "Sahih al-Bukhari",
   "numero": 4775,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-4625",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 4625,
+  "theme": "Jésus et Mahomet, témoins du jugement",
+  "texte": "Ibn Abbas rapporte que le Prophète a prononcé un sermon. Il a dit que les gens seront rassemblés devant Allah pieds nus, nus et non circoncis, et qu'Abraham sera le premier habillé. Des hommes de sa communauté seront conduits vers l'Enfer. Il dira : « Ce sont mes compagnons ! » On lui répondra : « Tu ne sais pas ce qu'ils ont fait après toi. » Il dira alors comme le serviteur pieux, Jésus : « J'étais témoin contre eux tant que j'étais parmi eux. Quand Tu m'as rappelé, c'est Toi qui étais leur gardien. » Puis on dira : « Ils sont restés apostats depuis ton départ. »",
+  "explication": [
+   "Mahomet cite ici les paroles que le Coran fait dire à Jésus (sourate 5, verset 117).",
+   "Dans ces mots, « Tu m'as rappelé » vient du même verbe arabe que celui de la sourate 3, verset 55, discuté pour la mort de Jésus.",
+   "Mahomet les applique à sa propre mort, après laquelle certains de ses compagnons se sont éloignés.",
+   "Les musulmans comprennent le verbe de manières différentes pour Jésus. Le chrétien peut simplement remarquer l'emploi de ce verbe, sans en faire une dispute."
+  ],
+  "authenticite": "Recueil que les savants sunnites tiennent pour authentique (sahih)."
+ },
+ {
+  "id": "bukhari-6749",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 6749,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-2620",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 2620,
+  "theme": "À classer",
+  "texte": "",
+  "explication": [],
+  "authenticite": ""
+ },
+ {
+  "id": "bukhari-5554",
+  "recueil": "bukhari",
+  "recueil_nom": "Sahih al-Bukhari",
+  "numero": 5554,
   "theme": "À classer",
   "texte": "",
   "explication": [],
