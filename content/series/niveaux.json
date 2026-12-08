@@ -991,7 +991,8 @@
    "parcours": [],
    "enseignements": [
     "islam-01-introduction",
-    "islam-02-comment-islam-s-est-repandu"
+    "islam-02-comment-islam-s-est-repandu",
+    "islam-03-mahomet-sa-vie-racontee"
    ],
    "groupes": [
     {
@@ -1008,7 +1009,7 @@
       },
       {
        "titre": "Mahomet : sa vie racontée",
-       "id": null
+       "id": "islam-03-mahomet-sa-vie-racontee"
       },
       {
        "titre": "Le Coran : d'où vient-il, comment a-t-il été rassemblé ?",
@@ -1021,7 +1022,8 @@
      ],
      "enseignements": [
       "islam-01-introduction",
-      "islam-02-comment-islam-s-est-repandu"
+      "islam-02-comment-islam-s-est-repandu",
+      "islam-03-mahomet-sa-vie-racontee"
      ]
     },
     {
