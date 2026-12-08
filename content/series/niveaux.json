@@ -1005,12 +1005,10 @@
           "plan": [
             {
               "titre": "Introduction : pourquoi cette série, n'ayez pas peur, lire sans déformer",
-              "id": "islam-0-introduction"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-0-introduction"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 1 · L'islam que vous croisez chaque jour",
@@ -1018,47 +1016,38 @@
           "plan": [
             {
               "titre": "Comment l'islam s'est répandu dans le monde",
-              "id": "islam-1-1-comment-islam-s-repandu"
+              "id": null
             },
             {
               "titre": "La prière musulmane : ce que disent les mots",
-              "id": "islam-1-2-priere-musulmane-disent-mots"
+              "id": null
             },
             {
               "titre": "Ablutions, pur et impur, toilettes : un monde de règles",
-              "id": "islam-1-3-ablutions-pur-impur-toilettes"
+              "id": null
             },
             {
               "titre": "Ramadan et Tabaski : ce que cachent les deux grandes fêtes",
-              "id": "islam-1-4-ramadan-tabaski-cachent-deux"
+              "id": null
             },
             {
               "titre": "Marabouts, amulettes et eau du Coran",
-              "id": "islam-1-5-marabouts-amulettes-eau-coran"
+              "id": null
             },
             {
               "titre": "Les confréries soufies : l'islam des saints et des chapelets",
-              "id": "islam-1-6-confreries-soufies-islam-saints"
+              "id": null
             },
             {
               "titre": "Sunnites, chiites et les autres",
-              "id": "islam-1-7-sunnites-chiites-autres"
+              "id": null
             },
             {
               "titre": "Les cinq piliers, et le pèlerinage que vous ne voyez pas",
-              "id": "islam-1-8-cinq-piliers-pelerinage-vous"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-1-1-comment-islam-s-repandu",
-            "islam-1-2-priere-musulmane-disent-mots",
-            "islam-1-3-ablutions-pur-impur-toilettes",
-            "islam-1-4-ramadan-tabaski-cachent-deux",
-            "islam-1-5-marabouts-amulettes-eau-coran",
-            "islam-1-6-confreries-soufies-islam-saints",
-            "islam-1-7-sunnites-chiites-autres",
-            "islam-1-8-cinq-piliers-pelerinage-vous"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 2 · Les livres de l'islam",
@@ -1066,52 +1055,42 @@
           "plan": [
             {
               "titre": "Comment le Coran se présente",
-              "id": "islam-2-1-le-coran-se-presente"
+              "id": null
             },
             {
               "titre": "Réciter avant de comprendre",
-              "id": "islam-2-2-reciter-avant-comprendre"
+              "id": null
             },
             {
               "titre": "Comment le Coran a été mis par écrit",
-              "id": "islam-2-3-comment-coran-ete-mis"
+              "id": null
             },
             {
               "titre": "Plusieurs lectures du Coran",
-              "id": "islam-2-4-plusieurs-lectures-coran"
+              "id": null
             },
             {
               "titre": "L'abrogation et les versets disparus",
-              "id": "islam-2-5-abrogation-versets-disparus"
+              "id": null
             },
             {
               "titre": "Des récits plus anciens dans le Coran",
-              "id": "islam-2-6-recits-plus-anciens-dans"
+              "id": null
             },
             {
               "titre": "Les hadiths : la deuxième source de l'islam",
-              "id": "islam-2-7-hadiths-deuxieme-source-islam"
+              "id": null
             },
             {
               "titre": "La Sira : ce que l'on sait de la vie de Mahomet, et comment",
-              "id": "islam-2-8-sira-on-sait-vie"
+              "id": null
             },
             {
               "titre": "Les savants et les écoles de droit",
-              "id": "islam-2-9-savants-ecoles-droit"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-2-1-le-coran-se-presente",
-            "islam-2-2-reciter-avant-comprendre",
-            "islam-2-3-comment-coran-ete-mis",
-            "islam-2-4-plusieurs-lectures-coran",
-            "islam-2-5-abrogation-versets-disparus",
-            "islam-2-6-recits-plus-anciens-dans",
-            "islam-2-7-hadiths-deuxieme-source-islam",
-            "islam-2-8-sira-on-sait-vie",
-            "islam-2-9-savants-ecoles-droit"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 3 · Mahomet selon ses propres sources",
@@ -1119,52 +1098,42 @@
           "plan": [
             {
               "titre": "Pourquoi chaque détail de sa vie compte",
-              "id": "islam-3-1-pourquoi-chaque-detail-sa"
+              "id": null
             },
             {
               "titre": "Jeunesse : un orphelin, un moine chrétien et une riche veuve",
-              "id": "islam-3-2-jeunesse-orphelin-moine-chretien"
+              "id": null
             },
             {
               "titre": "La première révélation",
-              "id": "islam-3-3-premiere-revelation"
+              "id": null
             },
             {
               "titre": "La Mecque : persécution, exil et versets discutés",
-              "id": "islam-3-4-mecque-persecution-exil-versets"
+              "id": null
             },
             {
               "titre": "Le voyage nocturne : de La Mecque au ciel",
-              "id": "islam-3-5-voyage-nocturne-mecque-ciel"
+              "id": null
             },
             {
               "titre": "Médine : le prophète devient chef",
-              "id": "islam-3-6-medine-prophete-devient-chef"
+              "id": null
             },
             {
               "titre": "Les batailles et les expéditions",
-              "id": "islam-3-7-batailles-expeditions"
+              "id": null
             },
             {
               "titre": "Les mariages de Mahomet",
-              "id": "islam-3-8-mariages-mahomet"
+              "id": null
             },
             {
               "titre": "La mort de Mahomet",
-              "id": "islam-3-9-mort-mahomet"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-3-1-pourquoi-chaque-detail-sa",
-            "islam-3-2-jeunesse-orphelin-moine-chretien",
-            "islam-3-3-premiere-revelation",
-            "islam-3-4-mecque-persecution-exil-versets",
-            "islam-3-5-voyage-nocturne-mecque-ciel",
-            "islam-3-6-medine-prophete-devient-chef",
-            "islam-3-7-batailles-expeditions",
-            "islam-3-8-mariages-mahomet",
-            "islam-3-9-mort-mahomet"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 4 · Le monde invisible de l'islam",
@@ -1172,42 +1141,34 @@
           "plan": [
             {
               "titre": "Allah, ses 99 noms, et le nom qui manque",
-              "id": "islam-4-1-allah-ses-noms-nom"
+              "id": null
             },
             {
               "titre": "Allah est-il le Dieu de la Bible ?",
-              "id": "islam-4-2-allah-il-dieu-bible"
+              "id": null
             },
             {
               "titre": "Anges, djinns et le « compagnon » invisible",
-              "id": "islam-4-3-anges-djinns-compagnon-invisible"
+              "id": null
             },
             {
               "titre": "Le destin : « c'était écrit »",
-              "id": "islam-4-4-destin-c-etait-ecrit"
+              "id": null
             },
             {
               "titre": "La fin des temps : le Mahdi, l'Antéchrist et le retour de Jésus",
-              "id": "islam-4-5-fin-temps-mahdi-antechrist"
+              "id": null
             },
             {
               "titre": "La tombe, la balance et le pont",
-              "id": "islam-4-6-tombe-balance-pont"
+              "id": null
             },
             {
               "titre": "Le paradis et l'enfer",
-              "id": "islam-4-7-paradis-enfer"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-4-1-allah-ses-noms-nom",
-            "islam-4-2-allah-il-dieu-bible",
-            "islam-4-3-anges-djinns-compagnon-invisible",
-            "islam-4-4-destin-c-etait-ecrit",
-            "islam-4-5-fin-temps-mahdi-antechrist",
-            "islam-4-6-tombe-balance-pont",
-            "islam-4-7-paradis-enfer"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 5 · La loi musulmane et la vie en société",
@@ -1215,57 +1176,46 @@
           "plan": [
             {
               "titre": "Qu'est-ce que la charia ?",
-              "id": "islam-5-1-charia"
+              "id": null
             },
             {
               "titre": "Le non-musulman dans la loi musulmane",
-              "id": "islam-5-2-non-musulman-dans-loi"
+              "id": null
             },
             {
               "titre": "Le jihad",
-              "id": "islam-5-3-jihad"
+              "id": null
             },
             {
               "titre": "Apostasie et blasphème",
-              "id": "islam-5-4-apostasie-blaspheme"
+              "id": null
             },
             {
               "titre": "La femme dans les textes de l'islam",
-              "id": "islam-5-5-femme-dans-textes-islam"
+              "id": null
             },
             {
               "titre": "Mariage, divorce et polygamie",
-              "id": "islam-5-6-mariage-divorce-polygamie"
+              "id": null
             },
             {
               "titre": "Aïcha et le mariage des fillettes",
-              "id": "islam-5-7-aicha"
+              "id": null
             },
             {
               "titre": "Maîtres, esclaves et captives",
-              "id": "islam-5-8-maitres-esclaves-captives"
+              "id": null
             },
             {
               "titre": "Le vrai et le faux dans la parole",
-              "id": "islam-5-9-vrai-faux-dans-parole"
+              "id": null
             },
             {
               "titre": "La force de la communauté",
-              "id": "islam-5-10-force-communaute"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-5-1-charia",
-            "islam-5-2-non-musulman-dans-loi",
-            "islam-5-3-jihad",
-            "islam-5-4-apostasie-blaspheme",
-            "islam-5-5-femme-dans-textes-islam",
-            "islam-5-6-mariage-divorce-polygamie",
-            "islam-5-7-aicha",
-            "islam-5-8-maitres-esclaves-captives",
-            "islam-5-9-vrai-faux-dans-parole",
-            "islam-5-10-force-communaute"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 6 · Jésus, la Bible et la croix",
@@ -1273,42 +1223,34 @@
           "plan": [
             {
               "titre": "Le Jésus du Coran",
-              "id": "islam-6-1-jesus-coran"
+              "id": null
             },
             {
               "titre": "Marie dans le Coran",
-              "id": "islam-6-2-marie-dans-coran"
+              "id": null
             },
             {
               "titre": "« Fils de Dieu » : ce que l'islam refuse vraiment",
-              "id": "islam-6-3-fils-dieu-islam-refuse"
+              "id": null
             },
             {
               "titre": "La croix",
-              "id": "islam-6-4-croix"
+              "id": null
             },
             {
               "titre": "La Bible a-t-elle été falsifiée ?",
-              "id": "islam-6-5-bible-t-elle-ete"
+              "id": null
             },
             {
               "titre": "Mahomet annoncé dans la Bible ?",
-              "id": "islam-6-6-mahomet-annonce-dans-bible"
+              "id": null
             },
             {
               "titre": "Les prophètes en commun : des ponts vers l'Évangile",
-              "id": "islam-6-7-prophetes-commun-ponts-vers"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-6-1-jesus-coran",
-            "islam-6-2-marie-dans-coran",
-            "islam-6-3-fils-dieu-islam-refuse",
-            "islam-6-4-croix",
-            "islam-6-5-bible-t-elle-ete",
-            "islam-6-6-mahomet-annonce-dans-bible",
-            "islam-6-7-prophetes-commun-ponts-vers"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 7 · La grande question : le salut",
@@ -1316,27 +1258,22 @@
           "plan": [
             {
               "titre": "Comment on est sauvé selon l'islam",
-              "id": "islam-7-1-comment-on-sauve-selon"
+              "id": null
             },
             {
               "titre": "Pas d'assurance, même pour Mahomet",
-              "id": "islam-7-2-assurance-meme-pour-mahomet"
+              "id": null
             },
             {
               "titre": "Le sacrifice sans le pardon",
-              "id": "islam-7-3-sacrifice-sans-pardon"
+              "id": null
             },
             {
               "titre": "La réponse de l'Évangile",
-              "id": "islam-7-4-reponse-evangile"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-7-1-comment-on-sauve-selon",
-            "islam-7-2-assurance-meme-pour-mahomet",
-            "islam-7-3-sacrifice-sans-pardon",
-            "islam-7-4-reponse-evangile"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 8 · Vivre côte à côte",
@@ -1344,27 +1281,22 @@
           "plan": [
             {
               "titre": "Le mariage mixte : ce que dit la loi musulmane",
-              "id": "islam-8-1-mariage-mixte-dit-loi"
+              "id": null
             },
             {
               "titre": "Ce que les parents chrétiens doivent savoir",
-              "id": "islam-8-2-parents-chretiens-doivent-savoir"
+              "id": null
             },
             {
               "titre": "Fêtes, viande et salutations",
-              "id": "islam-8-3-fetes-viande-salutations"
+              "id": null
             },
             {
               "titre": "Quand l'islam a fait souffrir",
-              "id": "islam-8-4-quand-islam-fait-souffrir"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-8-1-mariage-mixte-dit-loi",
-            "islam-8-2-parents-chretiens-doivent-savoir",
-            "islam-8-3-fetes-viande-salutations",
-            "islam-8-4-quand-islam-fait-souffrir"
-          ]
+          "enseignements": []
         },
         {
           "titre": "Partie 9 · Parler à un musulman et accompagner",
@@ -1372,47 +1304,38 @@
           "plan": [
             {
               "titre": "Le cœur avant la méthode",
-              "id": "islam-9-1-c-ur-avant-methode"
+              "id": null
             },
             {
               "titre": "Partir de ce qu'il croit déjà",
-              "id": "islam-9-2-partir-il-croit-deja"
+              "id": null
             },
             {
               "titre": "Par quels sujets commencer ? Le chemin de la conversation",
-              "id": "islam-9-0-sujets-dans-l-ordre"
+              "id": null
             },
             {
               "titre": "Répondre aux grandes objections",
-              "id": "islam-9-3-repondre-grandes-objections"
+              "id": null
             },
             {
               "titre": "Les erreurs à éviter",
-              "id": "islam-9-4-erreurs-eviter"
+              "id": null
             },
             {
               "titre": "Rêves et visions",
-              "id": "islam-9-5-reves-visions"
+              "id": null
             },
             {
               "titre": "Accompagner un musulman qui suit Jésus",
-              "id": "islam-9-6-accompagner-musulman-qui-suit"
+              "id": null
             },
             {
               "titre": "Quand un chrétien devient musulman",
-              "id": "islam-9-7-quand-chretien-devient-musulman"
+              "id": null
             }
           ],
-          "enseignements": [
-            "islam-9-1-c-ur-avant-methode",
-            "islam-9-2-partir-il-croit-deja",
-            "islam-9-0-sujets-dans-l-ordre",
-            "islam-9-3-repondre-grandes-objections",
-            "islam-9-4-erreurs-eviter",
-            "islam-9-5-reves-visions",
-            "islam-9-6-accompagner-musulman-qui-suit",
-            "islam-9-7-quand-chretien-devient-musulman"
-          ]
+          "enseignements": []
         }
       ]
     }

@@ -10,7 +10,7 @@
     "debut": 5,
     "fin": 103,
     "sources": "leçons 0.1, 0.2 et 0.3 réunies",
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-soleil.webp"
    }
   ]
@@ -25,7 +25,7 @@
     "id": "islam-1-1-comment-islam-s-repandu",
     "debut": 108,
     "fin": 384,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/caravane-desert.webp"
    },
    {
@@ -34,7 +34,7 @@
     "id": "islam-1-2-priere-musulmane-disent-mots",
     "debut": 385,
     "fin": 602,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/priere-rangs.webp"
    },
    {
@@ -43,7 +43,7 @@
     "id": "islam-1-3-ablutions-pur-impur-toilettes",
     "debut": 603,
     "fin": 723,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/ablutions.webp"
    },
    {
@@ -52,7 +52,7 @@
     "id": "islam-1-4-ramadan-tabaski-cachent-deux",
     "debut": 724,
     "fin": 843,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/ramadan-famille.webp"
    },
    {
@@ -61,7 +61,7 @@
     "id": "islam-1-5-marabouts-amulettes-eau-coran",
     "debut": 844,
     "fin": 942,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/lanterne-chapelet.webp"
    },
    {
@@ -70,7 +70,7 @@
     "id": "islam-1-6-confreries-soufies-islam-saints",
     "debut": 943,
     "fin": 1049,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/hommes-priere-afrique.webp"
    },
    {
@@ -79,7 +79,7 @@
     "id": "islam-1-7-sunnites-chiites-autres",
     "debut": 1050,
     "fin": 1123,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mosquee-blanche.webp"
    },
    {
@@ -88,7 +88,7 @@
     "id": "islam-1-8-cinq-piliers-pelerinage-vous",
     "debut": 1124,
     "fin": 1236,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/hajj-kaaba.webp"
    }
   ]
@@ -103,7 +103,7 @@
     "id": "islam-2-1-le-coran-se-presente",
     "debut": 1241,
     "fin": 1352,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/coran-pupitre.webp"
    },
    {
@@ -112,7 +112,7 @@
     "id": "islam-2-2-reciter-avant-comprendre",
     "debut": 1353,
     "fin": 1428,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/enfant-coran.webp"
    },
    {
@@ -121,7 +121,7 @@
     "id": "islam-2-3-comment-coran-ete-mis",
     "debut": 1429,
     "fin": 1522,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/fille-ecrit.webp"
    },
    {
@@ -130,7 +130,7 @@
     "id": "islam-2-4-plusieurs-lectures-coran",
     "debut": 1523,
     "fin": 1588,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/coran-lanterne.webp"
    },
    {
@@ -139,7 +139,7 @@
     "id": "islam-2-5-abrogation-versets-disparus",
     "debut": 1589,
     "fin": 1687,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/filles-lisent.webp"
    },
    {
@@ -148,7 +148,7 @@
     "id": "islam-2-6-recits-plus-anciens-dans",
     "debut": 1688,
     "fin": 1790,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mosquee-medine.webp"
    },
    {
@@ -157,7 +157,7 @@
     "id": "islam-2-7-hadiths-deuxieme-source-islam",
     "debut": 1791,
     "fin": 1899,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/livres-lanterne.webp"
    },
    {
@@ -166,7 +166,7 @@
     "id": "islam-2-8-sira-on-sait-vie",
     "debut": 1900,
     "fin": 1973,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/caravane-desert.webp"
    },
    {
@@ -175,7 +175,7 @@
     "id": "islam-2-9-savants-ecoles-droit",
     "debut": 1974,
     "fin": 2049,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/femme-ecole.webp"
    }
   ]
@@ -190,7 +190,7 @@
     "id": "islam-3-1-pourquoi-chaque-detail-sa",
     "debut": 2054,
     "fin": 2141,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/idoles-marche.webp"
    },
    {
@@ -199,7 +199,7 @@
     "id": "islam-3-2-jeunesse-orphelin-moine-chretien",
     "debut": 2142,
     "fin": 2228,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/caravane-desert.webp"
    },
    {
@@ -208,7 +208,7 @@
     "id": "islam-3-3-premiere-revelation",
     "debut": 2229,
     "fin": 2303,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/coran-lanterne.webp"
    },
    {
@@ -217,7 +217,7 @@
     "id": "islam-3-4-mecque-persecution-exil-versets",
     "debut": 2304,
     "fin": 2387,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/idoles-priere.webp"
    },
    {
@@ -226,7 +226,7 @@
     "id": "islam-3-5-voyage-nocturne-mecque-ciel",
     "debut": 2388,
     "fin": 2469,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/kaaba-foule.webp"
    },
    {
@@ -235,7 +235,7 @@
     "id": "islam-3-6-medine-prophete-devient-chef",
     "debut": 2470,
     "fin": 2569,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mosquee-medine.webp"
    },
    {
@@ -244,7 +244,7 @@
     "id": "islam-3-7-batailles-expeditions",
     "debut": 2570,
     "fin": 2673,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/hommes-priere-afrique.webp"
    },
    {
@@ -253,7 +253,7 @@
     "id": "islam-3-8-mariages-mahomet",
     "debut": 2674,
     "fin": 2773,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/trois-femmes.webp"
    },
    {
@@ -262,7 +262,7 @@
     "id": "islam-3-9-mort-mahomet",
     "debut": 2774,
     "fin": 2849,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/croissant-mosquee.webp"
    }
   ]
@@ -277,7 +277,7 @@
     "id": "islam-4-1-allah-ses-noms-nom",
     "debut": 2854,
     "fin": 2949,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/croissant-mosquee.webp"
    },
    {
@@ -286,7 +286,7 @@
     "id": "islam-4-2-allah-il-dieu-bible",
     "debut": 2950,
     "fin": 3032,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-soleil.webp"
    },
    {
@@ -295,7 +295,7 @@
     "id": "islam-4-3-anges-djinns-compagnon-invisible",
     "debut": 3033,
     "fin": 3128,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/lanterne-chapelet.webp"
    },
    {
@@ -304,7 +304,7 @@
     "id": "islam-4-4-destin-c-etait-ecrit",
     "debut": 3129,
     "fin": 3214,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/fille-reve.webp"
    },
    {
@@ -313,7 +313,7 @@
     "id": "islam-4-5-fin-temps-mahdi-antechrist",
     "debut": 3215,
     "fin": 3292,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/croissant-mosquee.webp"
    },
    {
@@ -322,7 +322,7 @@
     "id": "islam-4-6-tombe-balance-pont",
     "debut": 3293,
     "fin": 3375,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-soleil.webp"
    },
    {
@@ -331,7 +331,7 @@
     "id": "islam-4-7-paradis-enfer",
     "debut": 3376,
     "fin": 3473,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/quatre-filles.webp"
    }
   ]
@@ -346,7 +346,7 @@
     "id": "islam-5-1-charia",
     "debut": 3478,
     "fin": 3568,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/livres-lanterne.webp"
    },
    {
@@ -355,7 +355,7 @@
     "id": "islam-5-2-non-musulman-dans-loi",
     "debut": 3569,
     "fin": 3645,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mosquee-blanche.webp"
    },
    {
@@ -364,7 +364,7 @@
     "id": "islam-5-3-jihad",
     "debut": 3646,
     "fin": 3735,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/caravane-desert.webp"
    },
    {
@@ -373,7 +373,7 @@
     "id": "islam-5-4-apostasie-blaspheme",
     "debut": 3736,
     "fin": 3818,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-soleil.webp"
    },
    {
@@ -382,7 +382,7 @@
     "id": "islam-5-5-femme-dans-textes-islam",
     "debut": 3819,
     "fin": 3903,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/femme-voilee.webp"
    },
    {
@@ -391,7 +391,7 @@
     "id": "islam-5-6-mariage-divorce-polygamie",
     "debut": 3904,
     "fin": 3995,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/pere-fille.webp"
    },
    {
@@ -400,7 +400,7 @@
     "id": "islam-5-7-aicha",
     "debut": 3996,
     "fin": 4062,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/enfant-poupee.webp"
    },
    {
@@ -409,7 +409,7 @@
     "id": "islam-5-8-maitres-esclaves-captives",
     "debut": 4063,
     "fin": 4150,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/idoles-marche.webp"
    },
    {
@@ -418,7 +418,7 @@
     "id": "islam-5-9-vrai-faux-dans-parole",
     "debut": 4151,
     "fin": 4228,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-fille.webp"
    },
    {
@@ -427,7 +427,7 @@
     "id": "islam-5-10-force-communaute",
     "debut": 4229,
     "fin": 4298,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/hommes-priere-afrique.webp"
    }
   ]
@@ -442,7 +442,7 @@
     "id": "islam-6-1-jesus-coran",
     "debut": 4303,
     "fin": 4408,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/coran-lanterne.webp"
    },
    {
@@ -451,7 +451,7 @@
     "id": "islam-6-2-marie-dans-coran",
     "debut": 4409,
     "fin": 4482,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mere-fille-livre.webp"
    },
    {
@@ -460,7 +460,7 @@
     "id": "islam-6-3-fils-dieu-islam-refuse",
     "debut": 4483,
     "fin": 4572,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/coran-pupitre.webp"
    },
    {
@@ -469,7 +469,7 @@
     "id": "islam-6-4-croix",
     "debut": 4573,
     "fin": 4657,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/lanterne-chapelet.webp"
    },
    {
@@ -478,7 +478,7 @@
     "id": "islam-6-5-bible-t-elle-ete",
     "debut": 4658,
     "fin": 4743,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/livres-lanterne.webp"
    },
    {
@@ -487,7 +487,7 @@
     "id": "islam-6-6-mahomet-annonce-dans-bible",
     "debut": 4744,
     "fin": 4813,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/femme-ecole.webp"
    },
    {
@@ -496,7 +496,7 @@
     "id": "islam-6-7-prophetes-commun-ponts-vers",
     "debut": 4814,
     "fin": 4880,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mosquee-medine.webp"
    }
   ]
@@ -511,7 +511,7 @@
     "id": "islam-7-1-comment-on-sauve-selon",
     "debut": 4885,
     "fin": 4971,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mosquee-blanche.webp"
    },
    {
@@ -520,7 +520,7 @@
     "id": "islam-7-2-assurance-meme-pour-mahomet",
     "debut": 4972,
     "fin": 5043,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/fille-reve.webp"
    },
    {
@@ -529,7 +529,7 @@
     "id": "islam-7-3-sacrifice-sans-pardon",
     "debut": 5044,
     "fin": 5117,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mouton-tabaski.webp"
    },
    {
@@ -538,7 +538,7 @@
     "id": "islam-7-4-reponse-evangile",
     "debut": 5118,
     "fin": 5188,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-fille.webp"
    }
   ]
@@ -553,7 +553,7 @@
     "id": "islam-8-1-mariage-mixte-dit-loi",
     "debut": 5193,
     "fin": 5264,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/trois-femmes.webp"
    },
    {
@@ -562,7 +562,7 @@
     "id": "islam-8-2-parents-chretiens-doivent-savoir",
     "debut": 5265,
     "fin": 5328,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/mere-fille-livre.webp"
    },
    {
@@ -571,7 +571,7 @@
     "id": "islam-8-3-fetes-viande-salutations",
     "debut": 5329,
     "fin": 5404,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/ramadan-famille.webp"
    },
    {
@@ -580,7 +580,7 @@
     "id": "islam-8-4-quand-islam-fait-souffrir",
     "debut": 5405,
     "fin": 5485,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/quatre-filles.webp"
    }
   ]
@@ -595,7 +595,7 @@
     "id": "islam-9-1-c-ur-avant-methode",
     "debut": 5490,
     "fin": 5555,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-fille.webp"
    },
    {
@@ -604,7 +604,7 @@
     "id": "islam-9-2-partir-il-croit-deja",
     "debut": 5556,
     "fin": 5621,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/filles-lisent.webp"
    },
    {
@@ -614,7 +614,7 @@
     "debut": 5490,
     "fin": 5555,
     "sources": "nouvelle leçon : voir la mission (thèmes dans l'ordre : l'assurance du salut, la prière et le pardon, le péché, Jésus dans le Coran, la croix, la Bible…)",
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/homme-soleil.webp"
    },
    {
@@ -623,7 +623,7 @@
     "id": "islam-9-3-repondre-grandes-objections",
     "debut": 5622,
     "fin": 5684,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/livres-lanterne.webp"
    },
    {
@@ -632,7 +632,7 @@
     "id": "islam-9-4-erreurs-eviter",
     "debut": 5685,
     "fin": 5748,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/femme-ecole.webp"
    },
    {
@@ -641,7 +641,7 @@
     "id": "islam-9-5-reves-visions",
     "debut": 5749,
     "fin": 5799,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/fille-reve.webp"
    },
    {
@@ -650,7 +650,7 @@
     "id": "islam-9-6-accompagner-musulman-qui-suit",
     "debut": 5800,
     "fin": 5873,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/pere-fille.webp"
    },
    {
@@ -659,7 +659,7 @@
     "id": "islam-9-7-quand-chretien-devient-musulman",
     "debut": 5874,
     "fin": 5925,
-    "ecrite": true,
+    "ecrite": false,
     "image": "/assets/islam/hommes-priere-afrique.webp"
    }
   ]

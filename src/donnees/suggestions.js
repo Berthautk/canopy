@@ -36,7 +36,8 @@ export function pourLaSemaine(jour, semaine = semaineContinue(), nbEns = 3, nbPr
   const tourne = (l, n) => (l.length ? Array.from({ length: Math.min(n, l.length) }, (_, i) => l[(semaine * n + i) % l.length]) : []);
   // Pertinence : le mot du thème doit être dans le TITRE. Les enseignements très spécialisés (L'islam de A à Z) ne viennent que pour « les perdus et les missions ».
   const islam = new Set(NIVEAUX.find((n) => n.id === 'maturite-5')?.enseignements || []);
-  const permis = ENSEIGNEMENTS.filter((e) => jour.numero === 5 || !islam.has(e.id));
+  const estIslam = (e) => islam.has(e.id) || e.theme === 'Islam' || /islam/i.test(e.serie || '');
+  const permis = ENSEIGNEMENTS.filter((e) => jour.numero === 5 ? false : !estIslam(e));
   const note = permis.map((e) => ({ e, n: score(e.titre, ms, 3) + score((e.theme || ''), ms, 1), r: score((e.resume || ''), ms, 1) }));
   // D'abord ceux dont le TITRE parle du thème ; s'il en manque, ceux dont le résumé en parle avec au moins deux mots du thème.
   const titres = note.filter((x) => x.n >= 3).sort((a, b) => b.n - a.n).map((x) => x.e);
@@ -52,7 +53,7 @@ export function pourLaSemaine(jour, semaine = semaineContinue(), nbEns = 3, nbPr
 // Enseignements et prières qui suivent la même direction (pour « aller plus loin »).
 export function suggerer(q, { exclure = [], max = 2 } = {}) {
   const ms = mots(q); if (!ms.length) return { enseignements: [], prieres: [] };
-  const ens = ENSEIGNEMENTS.filter((e) => !exclure.includes(e.id)).map((e) => ({ e, n: score(e.titre, ms, 3) + score((e.theme || '') + ' ' + (e.resume || ''), ms, 1) })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n).slice(0, max).map((x) => x.e);
+  const ens = ENSEIGNEMENTS.filter((e) => !exclure.includes(e.id) && e.theme !== 'Islam' && !/islam/i.test(e.serie || '')).map((e) => ({ e, n: score(e.titre, ms, 3) + score((e.theme || '') + ' ' + (e.resume || ''), ms, 1) })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n).slice(0, max).map((x) => x.e);
   const pri = [...PRIERES.map((p) => ({ id: p.id, titre: p.titre, lien: '#/priere/theme/' + p.id, n: score(p.titre + ' ' + (p.resume || ''), ms, 2) })),
     ...COMBAT.map((c) => ({ id: c.id, titre: c.titre, lien: '#/priere/combat/' + c.id, n: score(c.titre + ' ' + (c.introduction || ''), ms, 2) }))]
     .filter((x) => x.n > 0 && !exclure.includes(x.id)).sort((a, b) => b.n - a.n).slice(0, max);
