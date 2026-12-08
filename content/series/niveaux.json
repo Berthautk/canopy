@@ -993,7 +993,8 @@
     "islam-01-introduction",
     "islam-02-comment-islam-s-est-repandu",
     "islam-03-mahomet-sa-vie-racontee",
-    "islam-04-le-coran-d-ou-vient-il"
+    "islam-04-le-coran-d-ou-vient-il",
+    "islam-05-les-hadiths"
    ],
    "groupes": [
     {
@@ -1018,14 +1019,15 @@
       },
       {
        "titre": "Les hadiths : pourquoi tout revient à Mahomet",
-       "id": null
+       "id": "islam-05-les-hadiths"
       }
      ],
      "enseignements": [
       "islam-01-introduction",
       "islam-02-comment-islam-s-est-repandu",
       "islam-03-mahomet-sa-vie-racontee",
-      "islam-04-le-coran-d-ou-vient-il"
+      "islam-04-le-coran-d-ou-vient-il",
+      "islam-05-les-hadiths"
      ]
     },
     {
