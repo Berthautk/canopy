@@ -992,7 +992,8 @@
    "enseignements": [
     "islam-01-introduction",
     "islam-02-comment-islam-s-est-repandu",
-    "islam-03-mahomet-sa-vie-racontee"
+    "islam-03-mahomet-sa-vie-racontee",
+    "islam-04-le-coran-d-ou-vient-il"
    ],
    "groupes": [
     {
@@ -1013,7 +1014,7 @@
       },
       {
        "titre": "Le Coran : d'où vient-il, comment a-t-il été rassemblé ?",
-       "id": null
+       "id": "islam-04-le-coran-d-ou-vient-il"
       },
       {
        "titre": "Les hadiths : pourquoi tout revient à Mahomet",
@@ -1023,7 +1024,8 @@
      "enseignements": [
       "islam-01-introduction",
       "islam-02-comment-islam-s-est-repandu",
-      "islam-03-mahomet-sa-vie-racontee"
+      "islam-03-mahomet-sa-vie-racontee",
+      "islam-04-le-coran-d-ou-vient-il"
      ]
     },
     {
