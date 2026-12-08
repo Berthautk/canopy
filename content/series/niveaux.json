@@ -990,7 +990,8 @@
    "description": "Comprendre l'islam à partir de ses propres livres, pour perdre la peur, être fier de sa foi et aider les musulmans à découvrir la vérité. Quinze leçons, écrites une à une ; elles s'ouvrent au fur et à mesure.",
    "parcours": [],
    "enseignements": [
-    "islam-01-introduction"
+    "islam-01-introduction",
+    "islam-02-comment-islam-s-est-repandu"
    ],
    "groupes": [
     {
@@ -1003,7 +1004,7 @@
       },
       {
        "titre": "Comment l'islam s'est répandu : l'épée, les avantages, la naissance",
-       "id": null
+       "id": "islam-02-comment-islam-s-est-repandu"
       },
       {
        "titre": "Mahomet : sa vie racontée",
@@ -1019,7 +1020,8 @@
       }
      ],
      "enseignements": [
-      "islam-01-introduction"
+      "islam-01-introduction",
+      "islam-02-comment-islam-s-est-repandu"
      ]
     },
     {
