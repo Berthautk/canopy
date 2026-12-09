@@ -1,3 +1,4 @@
+import { compter } from '../donnees/mesure.js';
 import { Icone } from '../composants/Icone.jsx';
 import { useSignal } from '../outils/signal.js';
 import { activites, enCours, fidelite, motFidelite, masquer, TYPES } from '../donnees/activites.js';
@@ -14,7 +15,7 @@ export const depuis = (iso, maintenant = Date.now()) => {
 export function LigneReprise({ a, oubliable }) {
   return (
     <div class="reprises__ligne">
-      <a href={a.lien} style="display:contents;color:inherit;text-decoration:none">
+      <a href={a.lien} onClick={() => compter('reprendre', a.type)} style="display:contents;color:inherit;text-decoration:none">
         <span class="ligne__icone"><Icone nom={TYPES[a.type]?.icone || 'priere'} /></span>
         <span><b>{a.titre}</b><small>{a.libelle ? a.libelle + ' · ' : ''}{depuis(a.maj)}</small></span>
         <span class="reprises__bouton">Continuer</span>

@@ -11,7 +11,8 @@ const CLE_FILE = 'yeshaya:mesure-file';
 const URL_ENVOI = '/api/evenements';
 let file = null, minuteur = null;
 
-const actif = () => reglages.valeur.compterVisite !== false;   // actif, sauf si la personne l'a coupé dans les Paramètres
+const ecarte = () => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } };   // appareil de l'administrateur ou de test
+const actif = () => reglages.valeur.compterVisite !== false && !ecarte();   // actif, sauf si la personne l'a coupé dans les Paramètres
 const jour = () => new Date().toISOString().slice(0, 10);
 const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 
@@ -64,7 +65,9 @@ function marquerPresence() {
   if (!actif()) return;
   try {
     const j = jour();
-    if (!localStorage.getItem('yeshaya:premiere-visite')) { localStorage.setItem('yeshaya:premiere-visite', j); compter('nouvel-appareil'); }
+    const premiere = localStorage.getItem('yeshaya:premiere-visite');
+    if (premiere && premiere !== j && localStorage.getItem('yeshaya:dernier-jour-actif') !== j) compter('appareil-revenu');
+    if (!premiere) { localStorage.setItem('yeshaya:premiere-visite', j); compter('nouvel-appareil'); }
     if (localStorage.getItem('yeshaya:dernier-jour-actif') !== j) { localStorage.setItem('yeshaya:dernier-jour-actif', j); compter('appareil-actif'); }
   } catch { /* stockage indisponible */ }
 }

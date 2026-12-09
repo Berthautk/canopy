@@ -27,6 +27,7 @@ export function avancer({ cle, type, titre, lien, fraction = 0, libelle = '' }) 
   const v = activites.valeur, a = v[cle], t = new Date().toISOString();
   if (a?.fini) return;
   if (!a) compter('commence', type);
+  if (['veille', 'priere', 'nuit'].includes(type) && fraction > (a?.fraction || 0)) compter('etape-' + type, 'a-' + Math.round(fraction * 10) * 10);   // où les gens s'arrêtent
   sauver({ ...v, [cle]: { cle, type, titre, lien, fraction: Math.max(a?.fraction || 0, fraction), libelle: libelle || a?.libelle || '', debut: a?.debut || t, maj: t, fini: false } });   // (une nouvelle activité réaffiche le rappel)
 }
 export function terminer(cle) {
