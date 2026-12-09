@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { activites, enCours, fidelite } from '../donnees/activites.js';
+import { activites, enCours, fidelite, detailFidelite } from '../donnees/activites.js';
 import { LigneReprise } from './Fidelite.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
 import { rendezVousAVenir, quand, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
@@ -9,7 +9,7 @@ import { Carrousel, Diapo } from '../composants/Carrousel.jsx';
 import { BandeauTelephone } from '../composants/BandeauTelephone.jsx';
 import { prochainParcours } from './grandir/NouveauConverti.jsx';
 import { CartePlanJour } from './bible/Plan.jsx';
-import { versetDuJour, veilleDuMoment, enseignementDuJour, meditationDuJour, ENSEIGNEMENTS, CYCLE_VEILLES } from '../donnees/contenu.js';
+import { versetDuJour, veilleDuMoment, enseignementDuJour, meditationDuJour, ENSEIGNEMENTS, CYCLE_VEILLES, NIVEAUX } from '../donnees/contenu.js';
 import { jourDuCycle } from '../donnees/veilles.js';
 import { themeDeLaSemaine } from '../donnees/nuit.js';
 import { pourLaSemaine } from '../donnees/suggestions.js';
@@ -79,14 +79,28 @@ function Aujourdhui() {
 
 // Deux chiffres simples, calculés sur ce téléphone : ce que j'ai terminé, ce que j'ai commencé.
 function MesChiffres() {
-  const v = useSignal(activites), f = fidelite(v);
+  const v = useSignal(activites), f = fidelite(v), d = detailFidelite(v);
   if (!f.commencees) return null;
   return (
-    <a class="chiffres" href="#/fidelite" aria-label="Ma fidélité">
-      <span class="chiffre"><b>{f.finies}</b><small>terminé{f.finies > 1 ? 's' : ''} ces 30 jours</small></span>
-      <span class="chiffre"><b>{f.commencees}</b><small>commencé{f.commencees > 1 ? 's' : ''} ces 30 jours</small></span>
+    <a class="chiffres" href="#/fidelite" aria-label="Ma fidélité" style="flex-wrap:wrap">
+      <span class="chiffre"><b>{f.finies}</b><small>activité{f.finies > 1 ? 's' : ''} terminée{f.finies > 1 ? 's' : ''}</small></span>
+      <span class="chiffre"><b>{f.commencees}</b><small>activité{f.commencees > 1 ? 's' : ''} commencée{f.commencees > 1 ? 's' : ''}</small></span>
+      <small style="flex:1 1 100%;text-align:center;margin-top:6px;color:var(--texte)">Ces 30 derniers jours : {d.map(([nom, fini, tot]) => `${nom} ${fini}/${tot}`).join(' · ')}</small>
     </a>
   );
+}
+
+// Un enseignement par niveau (Fondations, Maturité 1 à 5), qui change chaque jour et défile toutes les 6 secondes.
+function BanniereNiveaux() {
+  const jour = Math.floor(Date.now() / 864e5), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
+  const diapos = NIVEAUX.map((n, k) => {
+    const liste = (n.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
+    if (!liste.length) return null;
+    const e = liste[(jour + k * 7) % liste.length];
+    return <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} etiquette={n.nom} titre={e.titre} texte={e.lecture_minutes ? e.lecture_minutes + ' min de lecture' : ''} />;
+  }).filter(Boolean);
+  if (diapos.length < 2) return null;
+  return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
 }
 
 // Un moyen simple de joindre l'équipe : un message WhatsApp.
@@ -256,6 +270,8 @@ export function Accueil() {
       </header>
 
       <Aujourdhui />
+
+      <BanniereNiveaux />
 
       <Reprises />
 

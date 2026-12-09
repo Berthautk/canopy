@@ -69,3 +69,14 @@ const AU_REVOIR = {
   veille: ["Reviens-nous vite. Quelques minutes devant Dieu changent toute une journée.", "Ta veille t'attend. Reviens vite la terminer avec Dieu."],
 };
 export const auRevoir = (type) => { const l = AU_REVOIR[type] || AU_REVOIR.priere; return l[Math.floor(Date.now() / 1000) % l.length]; };
+
+// Le détail de « Ma fidélité » par sorte d'activité : [nom, terminées, commencées], sur 30 jours.
+export function detailFidelite(v = activites.valeur, maintenant = Date.now()) {
+  const m = {};
+  for (const a of Object.values(v)) {
+    if (maintenant - new Date(a.debut) >= 30 * JOURS) continue;
+    const o = m[a.type] || (m[a.type] = [0, 0]); o[1]++; if (a.fini) o[0]++;
+  }
+  const noms = { enseignement: 'enseignements', veille: 'veilles', nuit: 'nuits de prière', priere: 'prières', jeune: 'jeûne', plan: 'Bible en un an' };
+  return Object.entries(m).sort((a, b) => b[1][1] - a[1][1]).map(([t, [f, n]]) => [noms[t] || t, f, n]);
+}

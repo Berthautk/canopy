@@ -11,7 +11,7 @@ const GROUPES = [
   ]],
   ['Partager et apprendre en jouant', [
     ['#/evangeliser', 'partager-marche-village', 'Évangéliser', "Partager ma foi, parler de Jésus avec amour : approches, dialogues, témoignage."],
-    ['#/islam', '/assets/evangelisation/dialogue-avec-un-ancien.webp', 'Islam : le Coran et les hadiths', 'Lire et écouter le Coran en français et des hadiths, pour comprendre et parler avec douceur.'],
+    ['#/islam', '/assets/islam/coran-pupitre.webp', 'Islam : le Coran et les hadiths', 'Lire et écouter le Coran en français et des hadiths, pour comprendre et parler avec douceur.'],
     ['#/jouer', 'jouer-duel', 'Jouer et apprendre', 'Quiz, défis et jeux bibliques, pour les petits et les grands.'],
   ]],
   ['Pour moi', [
