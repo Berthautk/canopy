@@ -43,7 +43,7 @@ export function Plus() {
           <h2 class="titre-section">{titre}</h2>
           <div class="liste">
             {lignes.map(([lien, photo, t, d]) => (
-              <a class="carte ligne" href={lien}>
+              <a class="carte ligne ligne--plus" href={lien}>
                 <img class="ligne__photo" src={photo.startsWith('/') ? photo : '/assets/photos/' + photo + '.webp'} alt="" loading="lazy" />
                 <span class="ligne__corps"><span class="ligne__titre" style="display:block">{t}</span><span class="ligne__desc">{d}</span></span>
                 <Icone nom="chevron" taille={20} />

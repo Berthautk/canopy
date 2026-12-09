@@ -1520,3 +1520,11 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 :root[data-theme='sombre'] .semaine__carte--priere { background: #1C3150; }
 :root[data-theme='sombre'] .plan2__jours-manques a { background: #3A3020; }
 :root[data-theme='sombre'] .versions__ligne--active { background: #2E2818; }
+
+/* Onglet Plus : lisible en plein soleil (cartes bien détachées du fond, texte plus foncé) */
+.ligne--plus { border: 1.5px solid #B7AA8C; box-shadow: 0 3px 10px rgba(23, 43, 73, .18); background: #FFFFFF; }
+.ligne--plus .ligne__titre { color: #101E36; font-weight: 700; }
+.ligne--plus .ligne__desc { color: #262C36; font-size: .9rem; font-weight: 500; }
+:root[data-theme='sombre'] .ligne--plus { border-color: #3C5073; background: var(--surface); box-shadow: 0 3px 10px rgba(0, 0, 0, .45); }
+:root[data-theme='sombre'] .ligne--plus .ligne__titre { color: var(--titre); }
+:root[data-theme='sombre'] .ligne--plus .ligne__desc { color: #D3D8E0; }
