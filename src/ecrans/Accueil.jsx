@@ -38,22 +38,67 @@ const court = (s, n) => (s && s.length > n ? s.slice(0, n).replace(/\s+\S*$/, ''
 const IMAGE_PRIERE = { 1: '/assets/priere/priere-en-famille.webp', 2: '/assets/priere/mains-levees.webp', 3: '/assets/priere/priere-pour-eglise.webp', 4: '/assets/priere/priere-pour-la-nation.webp', 5: '/assets/priere/priere-pour-le-monde.webp', 6: '/assets/priere/priere-pour-un-malade.webp', 7: '/assets/priere/mains-levees.webp' };
 const IMAGE_SEMAINE = { 1: '/assets/photos/prier-famille-repas.webp', 2: '/assets/photos/fardeau-factures.webp', 3: '/assets/photos/plus-famille-eglise.webp', 4: '/assets/photos/partager-marche-village.webp', 5: '/assets/photos/partager-conversation-boutique.webp', 6: '/assets/photos/fardeau-enfant-malade.webp', 7: '/assets/photos/prier-colline-soleil.webp' };
 
-// Les bannières du jour : ce qui change chaque matin, l'un après l'autre.
-function BannieresDuJour() {
-  const etat = usePassage(versetDuJour());      // etat.ref : la référence analysée (code, chapitre, verset)
+// « Aujourd'hui » : une seule grande action (prier maintenant), puis quatre portes vers ce qui change chaque jour.
+function Aujourdhui() {
+  const etat = usePassage(versetDuJour());
+  const pl = useSignal(plan);
   const ens = enseignementDuJour(new Date()), med = meditationDuJour(new Date()), v = veilleDuMoment();
-  const diapos = [];
-  if (etat.ref) diapos.push(<Diapo lien={'#/' + cheminMontrer(etat.ref)} image="/assets/photos/banniere-accueil.webp" bas="40%"
-    etiquette="Verset du jour" titre={etat.texte ? '« ' + court(etat.texte, 95) + ' »' : 'Le verset de ce jour'} texte={ecrireReference(etat.ref) + ' · toucher pour le lire en grand'} />);
-  if (v) diapos.push(<Diapo lien={'#/priere/veille/' + v.id.replace('veille-', '')} image={v.image}
-    etiquette={'Prier maintenant · ' + v.heures} titre={v.titre} texte={(() => { const j = CYCLE_VEILLES.find((x) => x.numero === jourDuCycle()); return j ? `Aujourd'hui : ${j.priere} · jour ${j.numero} sur 7` : v.theme; })()} />);
-  const sem = CYCLE_VEILLES.length ? themeDeLaSemaine(CYCLE_VEILLES) : null;
-  if (sem) diapos.push(<Diapo lien={'#/priere/chercher?q=' + encodeURIComponent((sem.mots || [sem.court])[0])} image={IMAGE_SEMAINE[sem.numero] || '/assets/photos/banniere-priere.webp'} etiquette="Thème de la semaine" titre={sem.theme} texte={'Cette semaine, nous prions et nous apprenons sur ce thème'} />);
-  if (ens) diapos.push(<Diapo lien={'#/grandir/enseignement/' + ens.id} image={ens.image}
-    etiquette="Enseignement du jour" titre={ens.titre} texte={`${ens.lecture_minutes} min · à lire ou à écouter`} />);
-  if (med) diapos.push(<Diapo lien="#/bible/meditation" image="/assets/photos/bible-ouverte-table.webp"
-    etiquette="Méditation du jour" titre={med.titre} texte={`${med.reference} · un texte, une question, un verset à retenir`} />);
-  return <Carrousel diapos={diapos} etiquette="À la une aujourd'hui" />;
+  const j = v ? CYCLE_VEILLES.find((x) => x.numero === jourDuCycle()) : null;
+  const hero = v
+    ? { lien: '#/priere/veille/' + v.id.replace('veille-', ''), image: v.image, titre: 'Prier maintenant', sous: v.titre + ' · ' + v.heures, bouton: 'Commencer' }
+    : etat.ref ? { lien: '#/' + cheminMontrer(etat.ref), image: '/assets/photos/banniere-accueil.webp', titre: 'Verset du jour', sous: etat.texte ? '« ' + court(etat.texte, 90) + ' »' : ecrireReference(etat.ref), bouton: 'Lire' } : null;
+  const portes = [
+    etat.ref && ['#/' + cheminMontrer(etat.ref), '/assets/photos/banniere-accueil.webp', 'Verset', 'Du jour · ' + ecrireReference(etat.ref)],
+    ens && ['#/grandir/enseignement/' + ens.id, ens.image, 'Enseignement', 'Du jour · ' + ens.lecture_minutes + ' min'],
+    med && ['#/bible/meditation', '/assets/photos/bible-ouverte-table.webp', 'Méditation', 'Du jour · ' + med.reference],
+    ['#/bible/plan', '/assets/photos/prier-femme-bible-matin.webp', 'Plan de lecture', pl ? 'Continuer mon plan' : 'Lire la Bible en un an'],
+  ].filter(Boolean);
+  return (
+    <>
+      {hero && (
+        <a class="hero" href={hero.lien}>
+          <img src={hero.image} alt="" loading="eager" />
+          <span class="hero__texte">
+            <b>{hero.titre}</b>
+            <span class="hero__sous">{hero.sous}</span>
+            {j && <span class="hero__jour">Aujourd'hui : {j.priere}</span>}
+            <span class="hero__bouton">{hero.bouton} <Icone nom="chevron" taille={18} /></span>
+          </span>
+        </a>)}
+      <h2 class="titre-section sous-rubrique">Aujourd'hui</h2>
+      <div class="portes">
+        {portes.map(([lien, image, titre, desc]) => (
+          <a class="porte" href={lien}>
+            <img src={image} alt="" loading="lazy" />
+            <span class="porte__texte"><b>{titre}</b><small>{desc}</small></span>
+          </a>))}
+      </div>
+    </>
+  );
+}
+
+// Deux chiffres simples, calculés sur ce téléphone : ce que j'ai terminé, ce que j'ai commencé.
+function MesChiffres() {
+  const v = useSignal(activites), f = fidelite(v);
+  if (!f.commencees) return null;
+  return (
+    <a class="chiffres" href="#/fidelite" aria-label="Ma fidélité">
+      <span class="chiffre"><b>{f.finies}</b><small>terminé{f.finies > 1 ? 's' : ''} ces 30 jours</small></span>
+      <span class="chiffre"><b>{f.commencees}</b><small>commencé{f.commencees > 1 ? 's' : ''} ces 30 jours</small></span>
+    </a>
+  );
+}
+
+// Un moyen simple de joindre l'équipe : un message WhatsApp.
+const LIEN_WHATSAPP = 'https://wa.me/message/MLZROIFZLESLK1';
+function EcrisNous() {
+  return (
+    <a class="ecris-nous" href={LIEN_WHATSAPP} target="_blank" rel="noopener noreferrer">
+      <Icone nom="partager" taille={22} />
+      <span><b>Une question ? Un problème ?</b><small>Écris-nous sur WhatsApp</small></span>
+      <Icone nom="chevron" taille={20} />
+    </a>
+  );
 }
 
 // Le thème de la semaine : chaque semaine, un autre thème (la famille, le travail, l'Église, le pays…).
@@ -210,13 +255,15 @@ export function Accueil() {
         <p>Que la paix de Dieu soit avec toi aujourd'hui.</p>
       </header>
 
-      <BannieresDuJour />
+      <Aujourdhui />
 
       <Reprises />
 
       <RendezVous />
 
       <ProchaineEtape reprendre={reprendre} />
+
+      <MesChiffres />
 
       <ThemeDeLaSemaine />
 
@@ -229,6 +276,8 @@ export function Accueil() {
           </a>
         ))}
       </nav>
+
+      <EcrisNous />
 
       <MesTemps />
       <BandeauTelephone />
