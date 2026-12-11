@@ -1530,10 +1530,55 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 :root[data-theme='sombre'] .ligne--plus .ligne__desc { color: #D3D8E0; }
 
 /* Accueil : « Comment vas-tu aujourd'hui ? » */
-.humeur { margin: 4px 0 14px; padding: 14px 14px 12px; }
-.humeur__titre { font-family: var(--police-serif); font-size: 1.15rem; color: var(--titre); margin: 0 0 10px; }
-.humeur__puces .puce { min-height: 38px; font-size: .9rem; }
-.humeur__reponse { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--bord); }
-.humeur__verset { font-family: var(--police-serif); font-size: 1.05rem; line-height: 1.5; color: var(--titre); margin: 0; }
-.humeur__ref { margin: 6px 0 10px; font-size: .82rem; font-weight: 600; color: var(--or-fonce); }
+.humeur { margin: 4px 0 16px; padding: 18px 16px 16px; border-radius: var(--rayon); color: #fff;
+  background: radial-gradient(120% 90% at 100% 0%, rgba(212,168,67,.28) 0%, rgba(212,168,67,0) 55%), linear-gradient(160deg, #1d2e52 0%, var(--bleu-nuit) 100%);
+  box-shadow: var(--ombre); }
+.humeur__titre { font-family: var(--police-serif); font-size: 1.3rem; line-height: 1.25; color: #fff; margin: 0 0 4px; }
+.humeur__sous { margin: 0 0 14px; font-size: .9rem; color: rgba(255,255,255,.78); }
+.humeur__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: 8px; }
+.humeur__tuile { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 12px; border-radius: 14px; text-align: left;
+  border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.07); color: #fff; font: inherit; font-size: .95rem; font-weight: 500; cursor: pointer; min-width: 0; }
+.humeur__tuile span { min-width: 0; overflow-wrap: anywhere; }
+.humeur__tuile svg { flex: none; color: var(--or); }
+.humeur__tuile--autre { grid-column: 1 / -1; justify-content: center; border-style: dashed; }
+.humeur__tuile--active { background: var(--or); border-color: var(--or); color: var(--bleu-nuit); }
+.humeur__tuile--active svg { color: var(--bleu-nuit); }
+.humeur__reponse { margin-top: 14px; padding: 14px; border-radius: 14px; background: rgba(255,255,255,.08); }
+.humeur__verset { display: block; font-family: var(--police-serif); font-size: 1.05rem; line-height: 1.5; color: #fff; margin: 0; }
+.humeur__ref { display: block; margin: 6px 0 10px; font-size: .82rem; font-weight: 600; color: var(--or); }
 .humeur__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.humeur .bouton--clair { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.4); }
+.humeur__label { display: block; font-weight: 600; margin-bottom: 8px; }
+.humeur__champ { width: 100%; box-sizing: border-box; min-height: 64px; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,.3);
+  background: rgba(0,0,0,.18); color: #fff; font: inherit; font-size: 1rem; resize: vertical; }
+.humeur__champ::placeholder { color: rgba(255,255,255,.55); }
+.humeur__resultats { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.humeur__trouve { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 10px 12px; border-radius: 12px; background: rgba(255,255,255,.08); color: #fff; text-decoration: none; }
+.humeur__trouve--verset { flex-direction: column; align-items: flex-start; }
+.humeur__type { flex-basis: 100%; font-size: .75rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; color: var(--or); }
+.humeur__nom { flex: 1; min-width: 0; font-weight: 500; }
+.humeur__voir { display: inline-flex; align-items: center; gap: 4px; font-size: .85rem; color: rgba(255,255,255,.85); }
+.humeur__rien { margin: 12px 0; font-size: .9rem; color: rgba(255,255,255,.8); }
+
+/* ===== Prière : les besoins ===== */
+.besoins { margin-top: 4px; }
+.besoin-semaine { position: relative; display: block; overflow: hidden; min-height: 170px; padding: 0; border: 0; }
+.besoin-semaine img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.besoin-semaine__voile { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,20,40,.15) 0%, rgba(10,20,40,.85) 100%); }
+.besoin-semaine__texte { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 170px; padding: 16px; color: #fff; }
+.besoin-semaine__titre { font-family: var(--police-titre); font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+.besoin-semaine__desc { font-size: .92rem; opacity: .92; }
+.grille-besoins { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+.besoin-tuile { position: relative; display: flex; align-items: flex-end; min-height: 104px; overflow: hidden; padding: 0; border: 0; }
+.besoin-tuile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.besoin-tuile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,20,40,0) 25%, rgba(10,20,40,.88) 100%); }
+.besoin-tuile__titre { position: relative; z-index: 1; padding: 10px; color: #fff; font-family: var(--police-titre); font-weight: 600; font-size: .95rem; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
+
+/* ===== Démarrage : accord court et politique en feuille ===== */
+.demarrage__accord { font-size: .88rem; line-height: 1.45; color: var(--texte-doux); margin: 10px 0 12px; }
+.lien-texte { background: none; border: 0; padding: 0; font: inherit; color: var(--or-fonce); text-decoration: underline; cursor: pointer; }
+.feuille-politique { position: fixed; inset: 0; z-index: 100; background: rgba(10,20,40,.6); display: flex; align-items: flex-end; justify-content: center; }
+.feuille-politique__corps { background: var(--surface); color: var(--texte, inherit); width: 100%; max-width: 560px; max-height: 88vh; overflow-y: auto;
+  border-radius: 18px 18px 0 0; padding: 0 18px calc(18px + env(safe-area-inset-bottom)); }
+.feuille-politique__tete { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 0 10px; background: var(--surface); border-bottom: 1px solid var(--bord); margin-bottom: 10px; }
+.feuille-politique__tete h2 { margin: 0; font-size: 1.05rem; color: var(--titre); }

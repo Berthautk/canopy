@@ -21,6 +21,7 @@ import { PRIERES, COMBAT, VEILLES, AUDIOS, veilleDuMoment } from '../../donnees/
 import { aiPrie, noterPriere, journal } from '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
+import { BESOINS, besoinDeLaSemaine, prieresDu, combatsDu } from '../../donnees/besoins.js';
 
 const ENTREES = [
   ['proche', 'prier-pour-un-ami', 'Prier pour un proche', 'Maladie, foyer, enfant, salut d\'un proche : un programme jour après jour.'],
@@ -49,6 +50,7 @@ export function Priere({ section = null }) {
   return (
     <div class="page">
       {!section && <Banniere image="/assets/photos/banniere-priere.webp" titre="Prière" sous="Approche-toi de Dieu, parle-lui et intercède pour les autres." />}
+      {!section && <GrilleBesoins />}
       {!section && <ChampPrier />}
 
       {v && !section && (
@@ -205,6 +207,65 @@ export function Priere({ section = null }) {
         ))}
       </div>
       </>}
+    </div>
+  );
+}
+
+// « De quoi as-tu besoin ? » : les sept besoins concrets, en tête de la page Prière.
+function GrilleBesoins() {
+  const semaine = besoinDeLaSemaine();
+  return (
+    <section class="besoins">
+      <h2 class="titre-section">De quoi as-tu besoin aujourd'hui ?</h2>
+      <a class="carte besoin-semaine" href={'#/priere/besoin/' + semaine.id}>
+        <img src={semaine.image} alt="" loading="lazy" />
+        <span class="besoin-semaine__voile" />
+        <span class="besoin-semaine__texte">
+          <span class="pastille pastille--or">Le besoin de la semaine</span>
+          <span class="besoin-semaine__titre">{semaine.titre}</span>
+          <span class="besoin-semaine__desc">{semaine.desc}</span>
+        </span>
+      </a>
+      <div class="grille-besoins">
+        {BESOINS.filter((b) => b.id !== semaine.id).map((b) => (
+          <a class="carte besoin-tuile" href={'#/priere/besoin/' + b.id}>
+            <img src={b.image} alt="" loading="lazy" />
+            <span class="besoin-tuile__titre">{b.titre}</span>
+          </a>))}
+      </div>
+    </section>
+  );
+}
+
+// Un besoin ouvert : les prières qui existent déjà pour ce besoin, puis les fiches de combat et les versets.
+export function BesoinPriere({ id }) {
+  const b = BESOINS.find((x) => x.id === id);
+  if (!b) return <div class="page"><p class="ligne__desc">Ce besoin n'existe pas.</p><a class="bouton bouton--contour" href="#/priere">Revenir à la prière</a></div>;
+  const prieres = prieresDu(b), combats = combatsDu(b);
+  return (
+    <div class="page">
+      <Banniere image={b.image} titre={b.titre} sous={b.desc} />
+      <h2 class="titre-section">Prier pour ce besoin</h2>
+      <div class="liste">{prieres.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>
+      {b.liens?.map(([lien, titre]) => (
+        <a class="carte ligne" href={lien} style="margin-top:8px">
+          <span class="ligne__icone"><Icone nom="coeur" /></span>
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">{titre}</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>))}
+      {combats.length > 0 && <>
+        <h2 class="titre-section">Combat spirituel</h2>
+        <div class="grille-combat">
+          {combats.map((c) => (
+            <a class="carte combat-tuile" href={'#/priere/combat/' + c.id}><span class="combat-tuile__emoji" aria-hidden="true">{c.emoji}</span><span>{c.titre}</span></a>
+          ))}
+        </div>
+      </>}
+      <a class="carte ligne" href={'#/bible/sujets/' + b.sujet} style="margin-top:14px">
+        <span class="ligne__icone"><Icone nom="bible" /></span>
+        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Les versets pour ce besoin</span><span class="ligne__desc">Des promesses de la Bible à lire et à garder.</span></span>
+        <Icone nom="chevron" taille={20} />
+      </a>
     </div>
   );
 }

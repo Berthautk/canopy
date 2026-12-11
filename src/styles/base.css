@@ -35,9 +35,10 @@ a { color: inherit; text-decoration: none; }
   background: var(--bleu-nuit); padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
   display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; border-radius: 18px 18px 0 0;
   box-shadow: 0 -4px 16px rgba(0,0,0,.18); }
-.onglet { height: 54px; border-radius: 12px; display: flex; flex-direction: column; align-items: center;
+.onglet { min-height: 54px; min-width: 0; padding: 4px 1px; border-radius: 12px; display: flex; flex-direction: column; align-items: center;
   justify-content: center; gap: 3px; color: #DCE3EE; font-family: var(--police-titre); font-weight: 500;
-  font-size: 10.5px; letter-spacing: -.02em; white-space: nowrap; }
+  font-size: 10.5px; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; }
+.onglet span { display: block; max-width: 100%; font-size: calc(10.5px * var(--reduc, 1)); line-height: 1.2; }
 .onglet svg { width: 24px; height: 24px; }
 .onglet[aria-current='page'] { background: var(--or); color: var(--bleu-nuit); font-weight: 600; }
 

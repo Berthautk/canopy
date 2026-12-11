@@ -22,6 +22,7 @@ import { rythme, temps, chargerRythme, bilan, ACTIVITES } from '../donnees/rythm
 import { derniereEcoute, jouer, formatTemps, lecteur } from '../audio/lecteur.js';
 import { useSignal } from '../outils/signal.js';
 import { ecrireReference } from '../bible/references.js';
+import { chercherBesoin } from '../donnees/chercherBesoin.js';
 
 // Quatre grandes portes, une par pilier de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
 const TUILES = [
@@ -32,40 +33,92 @@ const TUILES = [
 ];
 
 // « Comment vas-tu aujourd'hui ? » : un toucher, et la Parole répond tout de suite, avec une prière qui va avec.
+// [id, mot, icône, verset, route, libellé du bouton]
 const HUMEURS = [
-  ['inquiet', 'Inquiet', 'Philippiens 4:6-7', 'priere/theme/priere-angoisse', 'Prier contre l\'angoisse'],
-  ['malade', 'Malade', 'Ésaïe 53:5', 'priere/theme/priere-malades', 'Prier pour la guérison'],
-  ['decourage', 'Découragé', 'Ésaïe 40:31', 'priere/theme/priere-foi-et-confiance', 'Prier pour la foi et la confiance'],
-  ['seul', 'Seul', 'Deutéronome 31:8', 'priere/theme/priere-connaitre-jesus', 'Prier pour connaître Jésus'],
-  ['faute', 'Coupable', '1 Jean 1:9', 'priere/theme/priere-moment-de-repentance', 'Prier dans la repentance'],
-  ['merci', 'Reconnaissant', 'Psaume 103:1-2', 'priere/maintenant', 'Louer Dieu maintenant'],
+  ['inquiet', 'Inquiet', 'lune', 'Philippiens 4:6-7', 'priere/theme/priere-angoisse', 'Prier contre l\'angoisse'],
+  ['malade', 'Malade', 'croix', 'Ésaïe 53:5', 'priere/theme/priere-malades', 'Prier pour la guérison'],
+  ['decourage', 'Découragé', 'flamme', 'Ésaïe 40:31', 'priere/theme/priere-foi-et-confiance', 'Prier pour la foi'],
+  ['seul', 'Seul', 'groupe', 'Deutéronome 31:8', 'priere/theme/priere-connaitre-jesus', 'Prier pour connaître Jésus'],
+  ['faute', 'Coupable', 'coeur', '1 Jean 1:9', 'priere/theme/priere-moment-de-repentance', 'Prier dans la repentance'],
+  ['merci', 'Reconnaissant', 'soleil', 'Psaume 103:1-2', 'priere/maintenant', 'Louer Dieu maintenant'],
 ];
 
 function ReponseHumeur({ h }) {
-  const etat = usePassage(h[2]);
+  const etat = usePassage(h[3]);
   return (
     <div class="humeur__reponse" role="status">
       <p class="humeur__verset">{etat.texte ? '« ' + court(etat.texte, 260) + ' »' : etat.erreur ? '' : '…'}</p>
-      <p class="humeur__ref">{h[2]}</p>
+      <p class="humeur__ref">{h[3]}</p>
       <div class="humeur__actions">
-        <a class="bouton bouton--plein bouton--petit" href={'#/' + h[3]}>{h[4]}</a>
-        {etat.ref && <a class="bouton bouton--contour bouton--petit" href={'#/' + cheminMontrer(etat.ref)}>Lire le passage</a>}
+        <a class="bouton bouton--or bouton--petit" href={'#/' + h[4]}>{h[5]}</a>
+        {etat.ref && <a class="bouton bouton--clair bouton--petit" href={'#/' + cheminMontrer(etat.ref)}>Lire le passage</a>}
       </div>
+    </div>
+  );
+}
+
+// Le premier verset du sujet trouvé, pour donner tout de suite une parole.
+function VersetTrouve({ sujet }) {
+  const etat = usePassage(sujet.versets?.[0]);
+  return (
+    <a class="humeur__trouve humeur__trouve--verset" href={'#/bible/sujets/' + sujet.id}>
+      <span class="humeur__type">Versets · {sujet.titre}</span>
+      {etat.texte && <span class="humeur__verset">« {court(etat.texte, 200)} »</span>}
+      {etat.ref && <span class="humeur__ref">{ecrireReference(etat.ref)}</span>}
+      <span class="humeur__voir">Voir tous les versets <Icone nom="chevron" taille={16} /></span>
+    </a>
+  );
+}
+
+function Autre() {
+  const [texte, setTexte] = useState(() => sessionStorage.getItem('yeshaya:humeur-autre') || '');
+  const [trouve, setTrouve] = useState(null);
+  useEffect(() => {
+    sessionStorage.setItem('yeshaya:humeur-autre', texte);
+    const t = setTimeout(() => setTrouve(texte.trim().length >= 3 ? chercherBesoin(texte) : null), 250);
+    return () => clearTimeout(t);
+  }, [texte]);
+  const assez = texte.trim().length >= 3;
+  return (
+    <div class="humeur__reponse humeur__autre">
+      <label class="humeur__label" for="humeur-texte">Dis-le avec tes mots</label>
+      <textarea id="humeur-texte" class="humeur__champ" rows={2} value={texte} onInput={(e) => setTexte(e.currentTarget.value)}
+        placeholder="Par exemple : j'ai peur pour mon examen, mon mari est malade…" />
+      {assez && trouve && <div class="humeur__resultats" aria-live="polite">
+        {trouve.versets && <VersetTrouve key={trouve.versets.id} sujet={trouve.versets} />}
+        {trouve.prieres.map((x) => (
+          <a class="humeur__trouve" href={x.lien}><span class="humeur__type">{x.type === 'besoin' ? 'Prières' : 'Prière'}</span>
+            <span class="humeur__nom">{x.objet.nom_court ? x.objet.titre : x.objet.titre}</span><Icone nom="chevron" taille={16} /></a>))}
+        {trouve.enseignements.map((x) => (
+          <a class="humeur__trouve" href={x.lien}><span class="humeur__type">Enseignement</span>
+            <span class="humeur__nom">{x.objet.titre}</span><Icone nom="chevron" taille={16} /></a>))}
+      </div>}
+      {assez && !trouve && <p class="humeur__rien">Je n'ai pas trouvé de contenu avec ces mots. Essaie un autre mot, ou prie avec la prière sur mesure.</p>}
+      {assez && <a class="bouton bouton--or bouton--petit" href={'#/priere/chercher?q=' + encodeURIComponent(texte.trim())}>Prier pour ce que j'ai écrit</a>}
     </div>
   );
 }
 
 function CommentVasTu() {
   const [choix, setChoix] = useState(null);
+  const prenom = useSignal(profil).prenom;
   const h = HUMEURS.find((x) => x[0] === choix);
+  const basculer = (id) => setChoix(choix === id ? null : id);
   return (
-    <section class="carte humeur" aria-label="Comment vas-tu aujourd'hui ?">
-      <h2 class="humeur__titre">Comment vas-tu aujourd'hui ?</h2>
-      <div class="puces humeur__puces">
-        {HUMEURS.map(([id, mot]) => (
-          <button class={'puce' + (choix === id ? ' puce--active' : '')} aria-pressed={choix === id} onClick={() => setChoix(choix === id ? null : id)}>{mot}</button>))}
+    <section class="humeur" aria-label="Comment vas-tu aujourd'hui ?">
+      <h2 class="humeur__titre">Comment vas-tu aujourd'hui{prenom ? ', ' + prenom : ''} ?</h2>
+      <p class="humeur__sous">Dis-le à Dieu. Voici une parole et une prière pour ce que tu vis.</p>
+      <div class="humeur__grille">
+        {HUMEURS.map(([id, mot, icone]) => (
+          <button class={'humeur__tuile' + (choix === id ? ' humeur__tuile--active' : '')} aria-pressed={choix === id} onClick={() => basculer(id)}>
+            <Icone nom={icone} taille={22} /><span>{mot}</span>
+          </button>))}
+        <button class={'humeur__tuile humeur__tuile--autre' + (choix === 'autre' ? ' humeur__tuile--active' : '')} aria-pressed={choix === 'autre'} onClick={() => basculer('autre')}>
+          <Icone nom="note" taille={22} /><span>Autre chose…</span>
+        </button>
       </div>
       {h && <ReponseHumeur key={h[0]} h={h} />}
+      {choix === 'autre' && <Autre />}
     </section>
   );
 }

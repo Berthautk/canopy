@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'preact/hooks';
+import { useState, useEffect, useRef, useLayoutEffect } from 'preact/hooks';
 import { Icone, Embleme } from './Icone.jsx';
 import { aller, retour, revenir, provenance, route, viaOnglet } from '../outils/routeur.js';
 import { Avatar } from './Avatar.jsx';
@@ -99,8 +99,27 @@ export function BoutonRevenir() {
 }
 
 export function BarreOnglets({ actif }) {
+  // Sur certains téléphones, la taille du texte du système agrandit aussi la barre : on réduit alors
+  // tous les libellés du même facteur pour que chaque mot tienne en entier dans sa case.
+  const barre = useRef(null);
+  useLayoutEffect(() => {
+    const nav = barre.current; if (!nav) return;
+    const ajuster = () => {
+      nav.style.setProperty('--reduc', '1');
+      let k = 1;
+      nav.querySelectorAll('.onglet span').forEach((s) => {
+        const place = s.parentElement.clientWidth - 6, besoin = s.scrollWidth;
+        if (besoin > place && besoin > 0) k = Math.min(k, place / besoin);
+      });
+      nav.style.setProperty('--reduc', String(Math.max(0.55, Math.floor(k * 100) / 100)));
+    };
+    ajuster();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(ajuster); ro.observe(nav);
+    return () => ro.disconnect();
+  }, []);
   return (
-    <nav class="onglets" aria-label="Navigation principale">
+    <nav class="onglets" ref={barre} aria-label="Navigation principale">
       {ONGLETS.map(([id, libelle, icone]) => (
         <a class="onglet" href={'#/' + id} onClick={viaOnglet} aria-current={actif === id ? 'page' : undefined}>
           <Icone nom={icone} />

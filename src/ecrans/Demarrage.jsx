@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { Embleme } from '../composants/Icone.jsx';
-import { RESUME_POLITIQUE, TextePolitique } from './Confidentialite.jsx';
+import { TextePolitique } from './Confidentialite.jsx';
 
 const PROMESSES = [
   '100 % gratuit',
@@ -12,7 +12,8 @@ const PROMESSES = [
 
 // Écran 1 : démarrage. Au premier lancement, affiche le bandeau des engagements et un bouton « Commencer ».
 export function Demarrage({ premierLancement, surCommencer, miseAJour }) {
-  const [etape, setEtape] = useState(miseAJour ? 'politique' : 'vision');   // vision → accueil → politique
+  const [etape, setEtape] = useState(miseAJour ? 'politique' : 'vision');   // vision → accueil (engagements + accord)
+  const [politique, setPolitique] = useState(false);
   return (
     <div class="demarrage">
       <img class="demarrage__fond" src="/assets/lieux-bibliques/sentier-coucher-de-soleil.webp" alt="" />
@@ -29,25 +30,31 @@ export function Demarrage({ premierLancement, surCommencer, miseAJour }) {
           <p class="ligne__desc">Prière · Bible · Enseignements · Évangélisation · Jeux bibliques</p>
           <button class="bouton bouton--plein" onClick={() => setEtape('accueil')}>Découvrir Yeshaya</button>
         </div>
-      ) : premierLancement && etape === 'accueil' ? (
-        <div class="demarrage__bandeau carte">
-          <ul>
-            {PROMESSES.map((p) => <li>{p}</li>)}
-          </ul>
-          <button class="bouton bouton--plein" onClick={() => setEtape('politique')}>Commencer</button>
-        </div>
-      ) : premierLancement && etape === 'politique' ? (
+      ) : premierLancement && (etape === 'accueil' || etape === 'politique') ? (
         <div class="demarrage__bandeau carte demarrage__politique">
-          <h2>Confidentialité</h2>
-          <ul>{RESUME_POLITIQUE.map((p) => <li>{p}</li>)}</ul>
-          <details><summary>Lire la politique de confidentialité complète</summary><TextePolitique /></details>
-          <p class="ligne__desc">Yeshaya compte, sans aucun nom ni identifiant, combien de personnes l'utilisent et quelles rubriques sont ouvertes, pour s'améliorer. Si tu préfères que ta visite ne soit pas comptée, tu peux l'arrêter dans Paramètres → Compter ma visite.</p>
+          {miseAJour ? <h2>Notre politique de confidentialité a changé</h2> : <ul>{PROMESSES.map((p) => <li>{p}</li>)}</ul>}
+          <p class="demarrage__accord">
+            En {miseAJour ? 'continuant' : 'touchant Commencer'}, tu acceptes notre{' '}
+            <button type="button" class="lien-texte" onClick={() => setPolitique(true)}>politique de confidentialité</button>.
+            {' '}Les visites sont comptées sans nom ni identifiant ; tu peux l'arrêter dans les paramètres.
+          </p>
           <div class="demarrage__choix">
             <button class="bouton bouton--plein" onClick={() => surCommencer()}>{miseAJour ? 'Continuer' : 'Commencer'}</button>
           </div>
         </div>
       ) : (
         <div class="demarrage__chargement" role="progressbar" aria-label="Chargement"><span /></div>
+      )}
+      {politique && (
+        <div class="feuille-politique" role="dialog" aria-modal="true" aria-label="Politique de confidentialité">
+          <div class="feuille-politique__corps">
+            <div class="feuille-politique__tete">
+              <h2>Politique de confidentialité</h2>
+              <button class="bouton bouton--contour bouton--petit" onClick={() => setPolitique(false)}>Fermer</button>
+            </div>
+            <TextePolitique />
+          </div>
+        </div>
       )}
     </div>
   );
