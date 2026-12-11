@@ -1653,7 +1653,7 @@ body.sans-defilement { overflow: hidden; }
 .prier-plein__texte a, .prier-plein__phase a { color: #ffe08a; }
 .prier-plein__consigne { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 8px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.08); font-size: .95rem; }
 .prier-plein__consigne span { display: inline-flex; align-items: center; gap: 6px; }
-.prier-plein__consigne .lien { color: #ffe08a; font-weight: 700; min-height: 36px; }
+.prier-plein .prier-plein__consigne .lien { color: #ffe08a !important; font-weight: 700; min-height: 36px; }
 .prier-plein__minuteur { display: block !important; width: 100%; height: 6px; border-radius: 3px; background: rgba(255,255,255,.15); overflow: hidden; }
 .prier-plein__minuteur i { display: block; height: 100%; background: #ffe08a; transition: width 1s linear; }
 .prier-plein__commandes { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; padding-top: 10px; }
@@ -1666,7 +1666,9 @@ body.sans-defilement { overflow: hidden; }
 .prier-plein__large { width: 100%; min-height: 56px; justify-content: center; margin-top: 8px; }
 .prier-plein__petits { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .prier-plein__petits .bouton--contour { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
-.prier-plein__retour { color: #ffe08a; margin-top: 4px; }
+.prier-plein .prier-plein__retour { color: #ffe08a !important; margin-top: 4px; }
+.demarrer-priere .chips--deux { grid-template-columns: 1fr 1fr; }
+.demarrer-priere .chips--deux .chip { display: flex; align-items: center; justify-content: center; gap: 6px; }
 
 /* Enseignement d'un sujet de prière */
 .lecon-priere { display: grid; gap: 12px; }

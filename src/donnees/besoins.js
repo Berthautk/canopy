@@ -15,7 +15,7 @@ export const BESOINS = [
   { id: 'delivrance', titre: 'Délivrance et combat spirituel', desc: 'Dépendances, occultisme, attaques, captivités.', image: '/assets/priere/combat-spirituel.webp', sujet: 'tentation',
     prieres: ['priere-dependances', 'priere-occultisme'],
     combat: ['combat-brisement', 'combat-restauration', 'combat-cieux1', 'combat-cieux2', 'combat-elie', 'combat-poussiere', 'combat-tombes', 'combat-territoire'] },
-  { id: 'paix', titre: 'Paix, foi et vie avec Dieu', desc: 'Angoisse, deuil, pardon, sainteté, être rempli de l\'Esprit.', image: '/assets/priere/femme-en-priere.webp', sujet: 'paix',
+  { id: 'paix', titre: 'Paix, foi et vie avec Dieu', desc: 'Peur et soucis, deuil, pardon, sainteté, être rempli de l\'Esprit.', image: '/assets/priere/femme-en-priere.webp', sujet: 'paix',
     prieres: ['priere-angoisse', 'priere-deuil', 'priere-injustice', 'priere-foi-et-confiance', 'priere-connaitre-jesus', 'priere-moment-de-repentance', 'priere-repentance', 'priere-aimer-et-pardonner', 'priere-garder-son-coeur', 'priere-saintete', 'priere-humilite', 'priere-caractere-de-christ', 'priere-rempli-du-saint-esprit', 'priere-sang-de-jesus', 'priere-prier-sans-cesse', 'priere-aimer-la-parole', 'priere-bapteme-et-cene'],
     combat: ['combat-consecration', 'combat-cimes'] },
   { id: 'eglise', titre: 'Église, pays et âmes perdues', desc: 'Mon église, les serviteurs de Dieu, mon pays, le salut des perdus.', image: '/assets/priere/priere-pour-la-nation.webp', sujet: 'salut',

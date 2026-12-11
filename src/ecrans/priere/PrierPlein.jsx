@@ -16,7 +16,7 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
   const [rythme, setRythme] = useState(() => { const n = lire('yeshaya:pause-priere', 60); return RYTHMES.some((r) => r.s === n) ? n : 60; });
   const [avecVoix, setAvecVoix] = useState(() => !!lire('yeshaya:voix-priere', false));
   const choisir = (n) => { setRythme(n); garder('yeshaya:pause-priere', n); };
-  const basculer = () => { setAvecVoix(!avecVoix); garder('yeshaya:voix-priere', !avecVoix); };
+  const choisirVoix = (oui) => { setAvecVoix(oui); garder('yeshaya:voix-priere', oui); };
   const n = sujets.length, minutes = rythme ? Math.max(1, Math.round((n * (rythme + 15)) / 60)) : null;
   return (
     <section class="carte demarrer-priere">
@@ -24,9 +24,11 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
       {appel && <p class="demarrer-priere__appel"><TexteRefs texte={appel} /></p>}
       <p class="demarrer-priere__etiq">Combien de temps pour chaque sujet ?</p>
       <div class="chips" role="radiogroup">{RYTHMES.map((r) => <button role="radio" aria-checked={rythme === r.s} class={'chip' + (rythme === r.s ? ' chip--actif' : '')} onClick={() => choisir(r.s)}>{r.t}</button>)}</div>
-      <button class={'demarrer-priere__voix' + (avecVoix ? ' demarrer-priere__voix--oui' : '')} role="switch" aria-checked={avecVoix} onClick={basculer}>
-        <Icone nom={avecVoix ? 'son' : 'muet'} taille={20} /> {avecVoix ? 'La voix lit chaque sujet' : 'Je lis moi-même (sans voix)'}
-      </button>
+      <p class="demarrer-priere__etiq">Qui lit les sujets ?</p>
+      <div class="chips chips--deux" role="radiogroup">
+        <button role="radio" aria-checked={!avecVoix} class={'chip' + (!avecVoix ? ' chip--actif' : '')} onClick={() => choisirVoix(false)}><Icone nom="bible" taille={16} /> Je lis moi-même</button>
+        <button role="radio" aria-checked={avecVoix} class={'chip' + (avecVoix ? ' chip--actif' : '')} onClick={() => choisirVoix(true)}><Icone nom="son" taille={16} /> La voix me les lit</button>
+      </div>
       <button class="bouton bouton--or demarrer-priere__go" onClick={() => ouvrir({ rythme, avecVoix })}>
         <Icone nom="lecture" taille={20} /> Commencer la prière · {n} sujets{minutes ? ` · environ ${minutes} min` : ''}
       </button>
@@ -97,7 +99,7 @@ export function PrierPlein({ id, titre, sujets, rythme, avecVoix, fermer, suivan
             {ecoute ? <span><Icone nom="son" taille={18} /> Écoute le sujet…</span>
               : rythme ? <>
                   <span class="prier-plein__minuteur"><i style={{ width: `${(reste / rythme) * 100}%` }} /></span>
-                  <span>Prie maintenant, avec tes mots. {enPause ? 'En pause.' : `Sujet suivant dans ${reste} s.`}</span>
+                  <span>Prie maintenant, avec tes mots. {enPause ? 'En pause.' : i === total - 1 ? `Fin dans ${reste} s.` : `Sujet suivant dans ${reste} s.`}</span>
                   <button class="lien" onClick={() => setEnPause(!enPause)}>{enPause ? 'Reprendre' : 'Pause'}</button>
                 </>
               : <span><Icone nom="priere" taille={18} /> Prie maintenant, avec tes mots. Puis touche « Suivant ».</span>}
