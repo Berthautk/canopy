@@ -1599,3 +1599,25 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .mon-chemin__texte b { font-size: .95rem; }
 .mon-chemin__texte small { color: var(--texte-doux); font-size: .82rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mon-chemin__niveau { display: inline-block; margin: 10px 4px 0; font-size: .85rem; }
+
+/* Cartes de sujets de prière : toujours nom, phrase, contenu. */
+.theme--uniforme .theme__phrase { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.theme__contenu { display: block; margin-top: 4px; font-size: .78rem; font-weight: 600; color: var(--or-fonce); }
+
+/* Page d'un sujet de prière : 1 Comprendre, 2 Prier, 3 Terminer. */
+.theme-page__resume { margin: 12px 4px 8px; color: var(--texte-doux); font-size: .95rem; }
+.theme-plan { position: sticky; top: 0; z-index: 3; display: flex; gap: 6px; padding: 8px 0; background: var(--fond); }
+.theme-plan__pas { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 6px; border-radius: 999px; border: 1px solid var(--bord); background: var(--surface); color: var(--texte); font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; }
+.theme-plan__pas b { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--or); color: #142340; font-size: .78rem; flex: none; }
+.theme-etape { margin-top: 18px; scroll-margin-top: 60px; }
+.theme-etape__titre { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; margin: 0 4px 10px; }
+.theme-etape__num { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--bleu-nuit); color: #fff; font-size: .95rem; flex: none; }
+.theme-etape__corps > p:first-child { margin-top: 0; }
+.theme-etape__intertitre { margin: 14px 0 6px; font-weight: 700; font-size: .9rem; color: var(--or-fonce); text-transform: uppercase; letter-spacing: .04em; }
+.passage-cite { margin: 0 0 10px; padding: 10px 12px; border-left: 3px solid var(--or); background: var(--fond); border-radius: 0 var(--rayon-s) var(--rayon-s) 0; }
+.passage-cite p { margin: 0 0 6px; font-family: var(--police-serif); font-size: .98rem; line-height: 1.5; }
+.passage-cite__ref { display: inline-flex; align-items: center; gap: 4px; font-size: .82rem; font-weight: 600; }
+.theme-etape__suivant { width: 100%; margin-top: 12px; justify-content: center; }
+.theme-suivant { margin-top: 18px; }
+.theme-suivant .pastille { margin-bottom: 2px; }
+.theme-page__retour { display: block; text-align: center; margin: 14px 0 4px; }

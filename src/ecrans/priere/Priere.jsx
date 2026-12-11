@@ -2,7 +2,8 @@ import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { CarteVerset, usePassage, cheminLire } from '../../composants/Verset.jsx';
+import { ecrireReference } from '../../bible/references.js';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
@@ -23,11 +24,15 @@ import { useSignal, useMemoire } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
 import { BESOINS, besoinDeLaSemaine, prieresDu, combatsDu } from '../../donnees/besoins.js';
 
-const ENTREES = [
-  ['proche', 'prier-pour-un-ami', 'Prier pour un proche', 'Maladie, foyer, enfant, salut d\'un proche : un programme jour après jour.'],
-  ['themes', 'prier-famille-repas', 'Prier pour…', 'Ma famille, mon pays, mon église, la repentance, les malades…'],
-  ['journal', 'plus-bible-cahier', 'Mon journal et mes demandes', 'Mes requêtes, les réponses de Dieu, et demander la prière.'],
-  ['combat', 'prier-eglise-genoux', 'Combat spirituel', 'Des prières à prier avec persévérance, par l\'évangéliste Sophonie Blaise.'],
+const FACONS = [
+  ['#/priere/section/veilles', '/assets/photos/prier-colline-soleil.webp', 'Les veilles du jour'],
+  ['#/priere/section/themes', '/assets/photos/prier-famille-repas.webp', 'Tous les sujets de prière'],
+  ['#/priere/section/proche', '/assets/photos/prier-pour-un-ami.webp', 'Prier pour un proche'],
+  ['#/priere/section/combat', '/assets/photos/prier-eglise-genoux.webp', 'Combat spirituel'],
+  ['#/priere/nuit', '/assets/objets-bibliques/lanterne.webp', 'Nuit de prière'],
+  ['#/priere/jeune', '/assets/photos/grandir-notes-lampe.webp', 'Jeûne et prière'],
+  ['#/priere/section/journal', '/assets/photos/plus-bible-cahier.webp', 'Mon journal de prière'],
+  ['#/priere/demander', '/assets/photos/fardeau-paix-retrouvee.webp', 'Demander la prière'],
 ];
 
 // Ce que chaque veille veut dire, en une phrase : on choisit celle qui convient à l'heure.
@@ -50,9 +55,6 @@ export function Priere({ section = null }) {
   return (
     <div class="page">
       {!section && <Banniere image="/assets/photos/banniere-priere.webp" titre="Prière" sous="Approche-toi de Dieu, parle-lui et intercède pour les autres." />}
-      {!section && <GrilleBesoins />}
-      {!section && <ChampPrier />}
-
       {v && !section && (
         <a class="carte prier-maintenant" href={'#/priere/veille/' + v.id.replace('veille-', '')}>
           <img src={v.image} alt="" />
@@ -74,7 +76,30 @@ export function Priere({ section = null }) {
           <Icone nom="chevron" taille={20} />
         </a>} />)}
 
+      {!section && <GrilleBesoins />}
+
       {!section && <>
+        <h2 class="titre-section">Choisis ta façon de prier</h2>
+        <div class="grille-besoins">
+          {FACONS.map(([lien, image, titre]) => (
+            <a class="carte besoin-tuile" href={lien}>
+              <img src={image} alt="" loading="lazy" />
+              <span class="besoin-tuile__titre">{titre}</span>
+            </a>))}
+        </div>
+        <ChampPrier />
+
+        <h2 class="titre-section">Ma vie de prière</h2>
+        <SerieDeVeilles aiPrie={priees} />
+        <section class="carte bloc semaine-carte">
+          <h3 style="margin:0 0 8px;font-size:.95rem">Cette semaine</h3>
+          <SemaineDePriere aiPrie={priees} />
+          <p class="ligne__desc" style="margin:8px 0 0">{sujetsSemaine > 0 ? `${sujetsSemaine} sujet${sujetsSemaine > 1 ? 's' : ''} prié${sujetsSemaine > 1 ? 's' : ''} ces 7 derniers jours.` : "Aucun sujet prié ces 7 derniers jours : commence par une veille courte."}</p>
+        </section>
+        <p class="ligne__desc" style="margin:6px 4px 0">Ces chiffres restent sur ton téléphone, pour t'aider à rester fidèle.</p>
+        {v && <PrierEnsemble id={v.id} />}
+      </>}
+      {section === 'veilles' && <>
         <h2 class="titre-section">Les trois veilles</h2>
         <p class="ligne__desc" style="margin:-6px 4px 10px">Chaque jour a son thème de prière. Choisis la veille qui te convient : tu peux prier 7 minutes, 20 minutes ou plus.</p>
         <div class="liste">{VEILLES.map((x) => (
@@ -91,57 +116,6 @@ export function Priere({ section = null }) {
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span><span class="ligne__desc">Veiller avec Dieu, étape par étape, selon le thème de la semaine.</span></span>
           <Icone nom="chevron" taille={20} />
         </a>
-
-        <h2 class="titre-section">Autres façons de prier</h2>
-        <div class="liste">
-          <a class="carte theme" href="#/priere/jeune">
-            <img src="/assets/photos/grandir-notes-lampe.webp" alt="" loading="lazy" />
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Jeûne et prière</span><span class="ligne__desc">Pourquoi prier et jeûner ensemble (Matthieu 17:21), ton rythme de jeûne, et par où commencer.</span></span>
-            <Icone nom="chevron" taille={20} />
-          </a>
-          {ENTREES.map(([id, photo, titre, desc]) => (
-            <a class="carte theme" href={'#/priere/section/' + id}>
-              <img src={'/assets/photos/' + photo + '.webp'} alt="" loading="lazy" />
-              <span class="ligne__corps"><span class="ligne__titre" style="display:block">{titre}</span><span class="ligne__desc">{desc}</span></span>
-              <Icone nom="chevron" taille={20} />
-            </a>))}
-        </div>
-
-        <h2 class="titre-section">Ma vie de prière</h2>
-        <p class="ligne__desc" style="margin:-6px 4px 10px">Ces chiffres sont pour toi seul, sur ton téléphone. Ils ne sont pas là pour t'impressionner, mais pour t'aider à rester fidèle.</p>
-        <SerieDeVeilles aiPrie={priees} />
-        <section class="carte bloc semaine-carte">
-          <h3 style="margin:0 0 8px;font-size:.95rem">Cette semaine</h3>
-          <SemaineDePriere aiPrie={priees} />
-          <p class="ligne__desc" style="margin:8px 0 0">{sujetsSemaine > 0 ? `${sujetsSemaine} sujet${sujetsSemaine > 1 ? 's' : ''} prié${sujetsSemaine > 1 ? 's' : ''} ces 7 derniers jours.` : "Aucun sujet prié ces 7 derniers jours : commence par une veille courte."}</p>
-        </section>
-        <a class="carte ligne" href="#/equilibre" style="margin-top:12px">
-          <span class="ligne__icone"><Icone nom="calendrier" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mon équilibre avec Dieu</span><span class="ligne__desc">Mon rythme de prière, de Parole et de méditation, avec rappels.</span></span>
-          <Icone nom="chevron" taille={20} />
-        </a>
-        {v && <PrierEnsemble id={v.id} />}
-        <MesDernieresNotes />
-      </>}
-      {section === 'veilles' && <>
-      <h2 class="titre-section" id="p-veilles">{v ? 'Les autres veilles du jour' : 'Les trois veilles du jour'}</h2>
-      <div class="liste">
-        {VEILLES.filter((x) => x.id !== v?.id).map((x) => (
-          <a class={'carte ligne veille-ligne' + (x.id === v?.id ? ' veille-ligne--active' : '')} href={'#/priere/veille/' + x.id.replace('veille-', '')}>
-            <span class="ligne__icone"><Icone nom={x.id.endsWith('soir') ? 'lune' : 'soleil'} /></span>
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}</span><span class="ligne__desc">{x.heures} · {x.theme}</span></span>
-            <span class="veille-ligne__ouvrir">Ouvrir <Icone nom="chevron" taille={18} /></span>
-          </a>
-        ))}
-      </div>
-
-      <a class="carte ligne" href="#/priere/nuit" style="margin-top:8px">
-        <img class="ligne__photo" src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span>
-          <span class="ligne__desc">Veiller avec Dieu, étape par étape, selon le thème de la semaine.</span></span>
-        <span class="veille-ligne__ouvrir">Ouvrir <Icone nom="chevron" taille={18} /></span>
-      </a>
-
       </>}
       {section === 'proche' && <>
       <h2 class="titre-section" id="p-proche">Prier pour un proche</h2>
@@ -196,6 +170,7 @@ export function Priere({ section = null }) {
           <span class="ligne__desc">Confie ton sujet à l'équipe de Yeshaya, nous prierons pour toi.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>
+      <MesDernieresNotes />
 
       </>}
       {section === 'combat' && <>
@@ -270,16 +245,35 @@ export function BesoinPriere({ id }) {
   );
 }
 
+// Une carte de sujet de prière : toujours la même forme (nom, une phrase, ce qu'on y trouve).
+const sansPrefixe = (t) => (t || '').replace(/^Sujets de prière\s*:\s*/i, '').replace(/^./, (c) => c.toUpperCase());
+const contenuDe = (p) => {
+  const n = p.phases ? p.phases.reduce((a, ph) => a + ph.sujets.length, 0) : (p.sujets || []).length;
+  return [p.enseignement && 'Enseignement', p.phases ? p.phases.length + ' temps de prière' : n + ' sujets de prière'].filter(Boolean).join(' · ');
+};
 function CarteTheme({ p, lien }) {
+  const phrase = p.nom_court && p.nom_court !== p.titre ? p.titre : sansPrefixe(p.resume);
   return (
-    <a class="carte theme" href={lien}>
+    <a class="carte theme theme--uniforme" href={lien}>
       <img src={p.image} alt="" loading="lazy" />
       <span class="ligne__corps">
         <span class="ligne__titre" style="display:block">{p.nom_court || p.titre} {p.exemple && <span class="etiquette-exemple">EXEMPLE</span>}</span>
-        {!(p.nom_court && p.nom_court === p.titre) && <span class="ligne__desc">{p.nom_court ? p.titre : p.resume}</span>}
+        <span class="ligne__desc theme__phrase">{phrase}</span>
+        <span class="theme__contenu">{contenuDe(p)}</span>
       </span>
       <Icone nom="chevron" taille={20} />
     </a>
+  );
+}
+
+// Un passage cité, lu dans la Bible du téléphone, placé juste sous l'enseignement qui l'annonce.
+function PassageCite({ reference }) {
+  const e = usePassage(reference);
+  return (
+    <blockquote class="passage-cite">
+      <p>{e.texte ? '« ' + e.texte + ' »' : e.erreur ? e.erreur : 'Chargement…'}</p>
+      <a class="passage-cite__ref" href={e.ref ? '#/' + cheminLire(e.ref) : undefined}><Icone nom="bible" taille={16} /> {e.ref ? ecrireReference(e.ref) : reference}</a>
+    </blockquote>
   );
 }
 
@@ -300,7 +294,8 @@ function PiedPriere({ id, titre, texte, chemin }) {
   );
 }
 
-// Écran 4 : page d'un thème de prière, organisée selon les phases du Notre Père.
+// Écran 4 : page d'un sujet de prière. Toujours le même plan, quel que soit le sujet :
+// 1. Comprendre (l'enseignement, puis les passages qu'il annonce), 2. Prier (temps après temps), 3. Terminer.
 export function ThemePriere({ id, guide }) {
   const p0 = PRIERES.find((x) => x.id === id);
   // Bulletins adaptables : le nom de la ville ou de la localité remplace « {lieu} » dans les sujets.
@@ -310,73 +305,131 @@ export function ThemePriere({ id, guide }) {
   const p = p0.lieu_modifiable ? JSON.parse(JSON.stringify(p0).replaceAll('{lieu}', JSON.stringify(nomLieu).slice(1, -1))) : p0;
   const piste = AUDIOS[p.id];
   const tous = p.phases ? p.phases.flatMap((ph) => ph.sujets) : p.sujets || [];
+  const comprendre = !!(p.enseignement || piste || p.versets?.length || p.enseignement_lie || p.chaine);
+  const memes = PRIERES.filter((x) => x.categorie === p0.categorie), suivant = memes[memes.indexOf(p0) + 1] || null;
+  const temps = p.phases ? p.phases.map((ph, j) => ({ titre: ph.titre, sujets: ph.sujets, num: ph.num, j })) : [{ titre: 'Les ' + tous.length + ' sujets de prière', sujets: tous, j: 0 }];
+  const etapes = [comprendre && ['t-comprendre', 'Comprendre'], ['t-prier', 'Prier'], ['t-terminer', 'Terminer']].filter(Boolean);
+  const allerA = (ancre) => document.getElementById(ancre)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   return (
-    <div class="page">
+    <div class="page theme-page">
       <div class="theme-hero">
         <img src={p.image} alt="" />
         <div class="theme-hero__texte"><span class="pastille pastille--or">{p.categorie}</span><h2>{p.titre}</h2></div>
       </div>
+      <p class="theme-page__resume">{sansPrefixe(p.resume)}</p>
+      <nav class="theme-plan" aria-label="Plan de la page">
+        {etapes.map(([ancre, nom], k) => <button class="theme-plan__pas" onClick={() => allerA(ancre)}><b>{k + 1}</b> {nom}</button>)}
+      </nav>
       {p.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      {p0.lieu_modifiable && <section class="carte bloc lieu-priere">
-        <label class="ligne__titre" for="lieu">Pour quelle ville ou localité pries-tu ?</label>
-        <input id="lieu" class="champ" value={lieu} maxLength={60} placeholder="Ex. : Bafoussam, Douala, mon quartier…" onInput={(e) => { const v = e.currentTarget.value; setLieu(v); try { localStorage.setItem('yeshaya:lieu-' + id, v); } catch {} }} />
-        <p class="ligne__desc" style="margin:6px 0 0">Le nom sera repris dans chaque sujet de prière{lieu.trim() ? ` : « ${nomLieu} »` : ''}.</p>
-      </section>}
-      <PriereGuidee auto={guide} id={p.id} titre={p.titre} introduction={p.enseignement} etapes={p.phases ? p.phases.map((ph) => ({ titre: ph.titre, sujets: ph.sujets })) : [{ titre: p.titre, sujets: p.sujets }]} />
-      {(p.enseignement || piste) && (
-        <section class="carte bloc">
-          <h3><span class="ligne__icone"><Icone nom="ampoule" /></span> Enseignement</h3>
-          {p.enseignement && <p><TexteRefs texte={p.enseignement} /></p>}
-          {piste && (
-            <div class="bloc__audio">
-              <BoutonLecture piste={piste} taille={44} />
-              <a class="ligne__corps" href={'#/ecouter/' + piste.id}><span class="ligne__titre" style="display:block">Écouter l'enseignement</span>
-                <span class="ligne__desc">{piste.auteur}{piste.duree ? ' · ' + piste.duree : ''}</span></a>
-              <BoutonTelecharger piste={piste} compact />
-            </div>
-          )}
+
+      {comprendre && (
+        <section id="t-comprendre" class="theme-etape">
+          <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Comprendre</h2>
+          <div class="carte bloc theme-etape__corps">
+            {p.enseignement && <p><TexteRefs texte={p.enseignement} /></p>}
+            {p.versets?.length > 0 && <>
+              <p class="theme-etape__intertitre">Ce que dit la Bible</p>
+              {p.versets.map((r) => <PassageCite reference={r} />)}
+            </>}
+            {p.chaine && <><p class="theme-etape__intertitre">{p.chaine.titre}</p><p>{p.chaine.texte}</p></>}
+            {piste && (
+              <div class="bloc__audio">
+                <BoutonLecture piste={piste} taille={44} />
+                <a class="ligne__corps" href={'#/ecouter/' + piste.id}><span class="ligne__titre" style="display:block">Écouter l'enseignement</span>
+                  <span class="ligne__desc">{piste.auteur}{piste.duree ? ' · ' + piste.duree : ''}</span></a>
+                <BoutonTelecharger piste={piste} compact />
+              </div>
+            )}
+            {p.enseignement_lie && <a class="carte ligne" href={'#/grandir/enseignement/' + p.enseignement_lie} style="margin-top:10px">
+              <span class="ligne__icone"><Icone nom="ampoule" /></span>
+              <span class="ligne__corps"><span class="ligne__titre" style="display:block">Écouter d'abord le message</span>
+                <span class="ligne__desc">« Dieu s'étonne que personne n'intercède » · 16 min</span></span>
+              <Icone nom="chevron" taille={20} />
+            </a>}
+          </div>
         </section>
       )}
-      {p.enseignement_lie && <a class="carte ligne" href={'#/grandir/enseignement/' + p.enseignement_lie} style="margin-top:10px">
-        <span class="ligne__icone"><Icone nom="ampoule" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Écouter d'abord le message</span>
-          <span class="ligne__desc">« Dieu s'étonne que personne n'intercède » · 16 min</span></span>
+
+      <section id="t-prier" class="theme-etape">
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">{comprendre ? 2 : 1}</span> Prier</h2>
+        {p0.lieu_modifiable && <section class="carte bloc lieu-priere">
+          <label class="ligne__titre" for="lieu">Pour quelle ville ou localité pries-tu ?</label>
+          <input id="lieu" class="champ" value={lieu} maxLength={60} placeholder="Ex. : Bafoussam, Douala, mon quartier…" onInput={(e) => { const v = e.currentTarget.value; setLieu(v); try { localStorage.setItem('yeshaya:lieu-' + id, v); } catch {} }} />
+          <p class="ligne__desc" style="margin:6px 0 0">Le nom sera repris dans chaque sujet de prière{lieu.trim() ? ` : « ${nomLieu} »` : ''}.</p>
+        </section>}
+        <p class="guide-phase"><Icone nom="info" taille={18} /><span>{p.phases
+          ? <>Cette prière se fait en <b>{p.phases.length} temps</b>, dans l'ordre du <b>Notre Père</b> (Matthieu 6:9-13). Ouvre le temps 1, prie chaque sujet, puis passe au temps suivant.</>
+          : <>Prie les <b>{tous.length} sujets</b> un par un : lis la consigne, prie avec tes mots, puis touche la flèche.</>}</span></p>
+        <PriereGuidee auto={guide} id={p.id} titre={p.titre} introduction={p.enseignement} etapes={temps.map((t) => ({ titre: t.titre, sujets: t.sujets }))} />
+        <Accordeon ouvert={p.phases ? null : 0} mention="Touche pour prier" volets={temps.map((t) => ({ id: t.j,
+          titre: p.phases ? `Temps ${t.j + 1} sur ${temps.length} · ${t.titre}` : t.titre, icone: 'priere',
+          contenu: (ouvrirSuivant) => <>
+            {p.phases && <GuidePhase num={t.num} />}
+            <SujetsUnParUn sujets={t.sujets} voixId={p.phases ? `${p.id}-ph${t.j}` : p.id} intro={t.titre + '.'} />
+            {ouvrirSuivant && <button class="bouton bouton--contour theme-etape__suivant" onClick={ouvrirSuivant}>Passer au temps {t.j + 2} : {temps[t.j + 1].titre} <Icone nom="chevron" taille={18} /></button>}
+          </> }))} />
+        {p.priere && <section class="carte bloc priere-modele"><h3><span class="ligne__icone"><Icone nom="priere" /></span> Prière</h3><p><em>{p.priere}</em></p></section>}
+      </section>
+
+      <section id="t-terminer" class="theme-etape">
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">{etapes.length}</span> Terminer</h2>
+        <PiedPriere id={p.id} titre={p.titre} chemin={'priere/theme/' + p.id}
+          texte={`Prions ensemble : ${p.titre}\n\n${tous.slice(0, 8).map((s) => '• ' + (s.titre || s.texte)).join('\n')}`} />
+      </section>
+
+      {suivant && <a class="carte ligne theme-suivant" href={'#/priere/theme/' + suivant.id}>
+        <img class="ligne__photo" src={suivant.image} alt="" loading="lazy" />
+        <span class="ligne__corps"><span class="pastille pastille--mini">Sujet suivant · {p0.categorie}</span>
+          <span class="ligne__titre" style="display:block">{suivant.nom_court || suivant.titre}</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
-      {p.chaine && <section class="carte bloc"><h3><span class="ligne__icone"><Icone nom="calendrier" /></span> {p.chaine.titre}</h3><p>{p.chaine.texte}</p></section>}
-      {p.versets?.length > 0 && <><h2 class="titre-section">Versets clés</h2><div class="liste">{p.versets.map((r) => <CarteVerset reference={r} />)}</div></>}
-
-      {p.phases ? (() => { let k = 0; const debuts = p.phases.map((ph) => { const d = k + 1; k += ph.sujets.length + 1; return d; }); return (
-        <>
-          <p class="guide-phase" style="margin-top:14px"><Icone nom="info" taille={18} /><span>Touche une phase pour l'ouvrir. Les sujets suivent le <b>Notre Père</b> (Matthieu 6:9-13) : une consigne à la fois, tu pries, puis tu touches la flèche.</span></p>
-          <Accordeon mention="Touche pour prier" volets={p.phases.map((ph, j) => ({ id: j, titre: `${ph.num}. ${ph.titre}`, icone: 'priere',
-            contenu: <><GuidePhase num={ph.num} /><SujetsUnParUn sujets={ph.sujets} voixId={`${p.id}-ph${j}`} intro={ph.titre + '.'} /></> }))} />
-        </>); })() : (
-        <><h2 class="titre-section">Sujets de prière</h2>
-          <SujetsUnParUn sujets={p.sujets} voixId={p.id} intro={p.titre + '.'} /></>
-      )}
-      {p.priere && <section class="carte bloc priere-modele"><h3><span class="ligne__icone"><Icone nom="priere" /></span> Prière</h3><p><em>{p.priere}</em></p></section>}
-      <PiedPriere id={p.id} titre={p.titre} chemin={'priere/theme/' + p.id}
-        texte={`Prions ensemble : ${p.titre}\n\n${tous.slice(0, 8).map((s) => '• ' + (s.titre || s.texte)).join('\n')}`} />
+      <a class="lien theme-page__retour" href="#/priere/section/themes">Voir tous les sujets de prière</a>
       {p.source && <p class="source-mention">Source : {p.auteur}</p>}
     </div>
   );
 }
 
-// Fiche de combat spirituel.
+// Fiche de combat spirituel : le même plan qu'un sujet de prière (Comprendre, Prier, Terminer).
 export function FicheCombat({ id, guide }) {
   const c = COMBAT.find((x) => x.id === id);
   if (!c) return <div class="page"><p class="ligne__desc">Fiche introuvable.</p></div>;
+  const comprendre = !!(c.introduction || c.versets.length);
+  const i = COMBAT.indexOf(c), suivant = COMBAT[i + 1] || null;
+  const etapes = [comprendre && ['c-comprendre', 'Comprendre'], ['c-prier', 'Prier'], ['c-terminer', 'Terminer']].filter(Boolean);
+  const allerA = (ancre) => document.getElementById(ancre)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   return (
-    <div class="page">
+    <div class="page theme-page">
       <div class="bandeau-titre"><span class="combat-emoji" aria-hidden="true">{c.emoji}</span><div><h2>{c.titre}</h2><p>Combat spirituel · {c.sujets.length} sujets · {c.auteur}{c.ministere ? ', ' + c.ministere : ''}</p></div></div>
-      <PriereGuidee auto={guide} id={c.id} titre={c.titre} introduction={c.introduction} etapes={[{ titre: c.titre, sujets: c.sujets }]} />
-      {c.introduction && <section class="carte bloc"><p><TexteRefs texte={c.introduction} /></p></section>}
-      {c.versets.length > 0 && <><h2 class="titre-section">Versets de base</h2><div class="liste">{c.versets.map((r) => <CarteVerset reference={r} />)}</div></>}
-      <h2 class="titre-section">À prier</h2>
-      <p class="guide-phase"><Icone nom="info" taille={18} /><span>Prie chaque point avec foi, à voix haute si possible. Remplace « [...] » par les noms des personnes concernées.</span></p>
-      <SujetsUnParUn sujets={c.sujets} voixId={c.id} intro={c.titre + '.'} />
-      <PiedPriere id={c.id} titre={c.titre} chemin={'priere/combat/' + c.id} texte={`${c.titre}\n\n${c.sujets.slice(0, 6).map((s, i) => `${i + 1}. ${s.texte}`).join('\n')}`} />
+      <nav class="theme-plan" aria-label="Plan de la page">
+        {etapes.map(([ancre, nom], k) => <button class="theme-plan__pas" onClick={() => allerA(ancre)}><b>{k + 1}</b> {nom}</button>)}
+      </nav>
+      {comprendre && (
+        <section id="c-comprendre" class="theme-etape">
+          <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Comprendre</h2>
+          <div class="carte bloc theme-etape__corps">
+            {c.introduction && <p><TexteRefs texte={c.introduction} /></p>}
+            {c.versets.length > 0 && <><p class="theme-etape__intertitre">Ce que dit la Bible</p>{c.versets.map((r) => <PassageCite reference={r} />)}</>}
+          </div>
+        </section>
+      )}
+      <section id="c-prier" class="theme-etape">
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">{comprendre ? 2 : 1}</span> Prier</h2>
+        <p class="guide-phase"><Icone nom="info" taille={18} /><span>Prie les <b>{c.sujets.length} sujets</b> un par un, avec foi, à voix haute si possible. Remplace « [...] » par les noms des personnes concernées.</span></p>
+        <PriereGuidee auto={guide} id={c.id} titre={c.titre} introduction={c.introduction} etapes={[{ titre: c.titre, sujets: c.sujets }]} />
+        <Accordeon ouvert={0} mention="Touche pour prier" volets={[{ id: 0, titre: 'Les ' + c.sujets.length + ' sujets de prière', icone: 'priere',
+          contenu: <SujetsUnParUn sujets={c.sujets} voixId={c.id} intro={c.titre + '.'} /> }]} />
+      </section>
+      <section id="c-terminer" class="theme-etape">
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">{etapes.length}</span> Terminer</h2>
+        <PiedPriere id={c.id} titre={c.titre} chemin={'priere/combat/' + c.id} texte={`${c.titre}\n\n${c.sujets.slice(0, 6).map((s, i) => `${i + 1}. ${s.texte}`).join('\n')}`} />
+      </section>
+      {suivant && <a class="carte ligne theme-suivant" href={'#/priere/combat/' + suivant.id}>
+        <span class="ligne__icone" aria-hidden="true">{suivant.emoji}</span>
+        <span class="ligne__corps"><span class="pastille pastille--mini">Fiche suivante · Combat spirituel</span>
+          <span class="ligne__titre" style="display:block">{suivant.titre}</span></span>
+        <Icone nom="chevron" taille={20} />
+      </a>}
+      <a class="lien theme-page__retour" href="#/priere/section/combat">Voir toutes les fiches de combat</a>
       <p class="source-mention">{c.source || 'Source : ' + c.auteur}</p>
     </div>
   );
