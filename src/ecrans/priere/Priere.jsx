@@ -350,7 +350,8 @@ export function ThemePriere({ id, guide }) {
       </nav>}
       {p.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
 
-      {aLecon && <section id="t-comprendre" class="theme-etape">{lecon ? <LeconPriere id={id} l={lecon} titre={p.titre} /> : <p class="verset__attente">Chargement de l'enseignement…</p>}</section>}
+      {aLecon && <section id="t-comprendre" class="theme-etape">{lecon ? <LeconPriere id={id} l={lecon} titre={p.titre} /> : <p class="verset__attente">Chargement de l'enseignement…</p>}
+        {p.enseignement_lie && <MessageLie id={p.enseignement_lie} />}</section>}
       {!aLecon && comprendre && (
         <section id="t-comprendre" class="theme-etape">
           <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Enseignement</h2>
@@ -369,12 +370,7 @@ export function ThemePriere({ id, guide }) {
                 <BoutonTelecharger piste={piste} compact />
               </div>
             )}
-            {p.enseignement_lie && <a class="carte ligne" href={'#/grandir/enseignement/' + p.enseignement_lie} style="margin-top:10px">
-              <span class="ligne__icone"><Icone nom="ampoule" /></span>
-              <span class="ligne__corps"><span class="ligne__titre" style="display:block">Écouter d'abord le message</span>
-                <span class="ligne__desc">« Dieu s'étonne que personne n'intercède » · 16 min</span></span>
-              <Icone nom="chevron" taille={20} />
-            </a>}
+            {p.enseignement_lie && <MessageLie id={p.enseignement_lie} />}
           </div>
         </section>
       )}
@@ -399,6 +395,18 @@ export function ThemePriere({ id, guide }) {
       {p.source && <p class="source-mention">Source : {p.auteur}</p>}
       {pleinEcran}
     </div>
+  );
+}
+
+// Le message audio lié à un sujet (campagne d'évangélisation, mon pays).
+function MessageLie({ id }) {
+  return (
+    <a class="carte ligne" href={'#/grandir/enseignement/' + id} style="margin-top:10px">
+      <span class="ligne__icone"><Icone nom="ampoule" /></span>
+      <span class="ligne__corps"><span class="ligne__titre" style="display:block">Écouter aussi le message</span>
+        <span class="ligne__desc">« Dieu s'étonne que personne n'intercède » · 16 min</span></span>
+      <Icone nom="chevron" taille={20} />
+    </a>
   );
 }
 
