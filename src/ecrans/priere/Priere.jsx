@@ -276,7 +276,7 @@ function CarteTheme({ p, lien }) {
       <img src={p.image} alt="" loading="lazy" />
       <span class="ligne__corps">
         <span class="ligne__titre" style="display:block">{p.nom_court || p.titre} {p.exemple && <span class="etiquette-exemple">EXEMPLE</span>}</span>
-        <span class="ligne__desc">{p.nom_court ? p.titre : p.resume}</span>
+        {!(p.nom_court && p.nom_court === p.titre) && <span class="ligne__desc">{p.nom_court ? p.titre : p.resume}</span>}
       </span>
       <Icone nom="chevron" taille={20} />
     </a>

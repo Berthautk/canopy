@@ -1567,6 +1567,7 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .besoin-semaine img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .besoin-semaine__voile { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,20,40,.15) 0%, rgba(10,20,40,.85) 100%); }
 .besoin-semaine__texte { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 170px; padding: 16px; color: #fff; }
+.besoin-semaine__texte .pastille { align-self: flex-start; }
 .besoin-semaine__titre { font-family: var(--police-titre); font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
 .besoin-semaine__desc { font-size: .92rem; opacity: .92; }
 .grille-besoins { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
