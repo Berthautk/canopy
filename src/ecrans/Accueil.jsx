@@ -48,7 +48,7 @@ function ReponseHumeur({ h }) {
       <p class="humeur__verset">{etat.texte ? '« ' + court(etat.texte, 260) + ' »' : etat.erreur ? '' : '…'}</p>
       <p class="humeur__ref">{h[2]}</p>
       <div class="humeur__actions">
-        <a class="bouton bouton--petit" href={'#/' + h[3]}>{h[4]}</a>
+        <a class="bouton bouton--plein bouton--petit" href={'#/' + h[3]}>{h[4]}</a>
         {etat.ref && <a class="bouton bouton--contour bouton--petit" href={'#/' + cheminMontrer(etat.ref)}>Lire le passage</a>}
       </div>
     </div>
