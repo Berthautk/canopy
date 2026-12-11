@@ -176,11 +176,7 @@ export function Priere({ section = null }) {
       {section === 'combat' && <>
       <h2 class="titre-section" id="p-combat">Combat spirituel</h2>
       <p class="ligne__desc" style="margin:-4px 4px 8px">Des fiches de prière à prier avec persévérance. Rédigées par l'évangéliste Sophonie Blaise, ministère AJ (Amoureux de Jésus), et publiées avec son autorisation.</p>
-      <div class="grille-combat">
-        {COMBAT.map((c) => (
-          <a class="carte combat-tuile" href={'#/priere/combat/' + c.id}><span class="combat-tuile__emoji" aria-hidden="true">{c.emoji}</span><span>{c.titre}</span></a>
-        ))}
-      </div>
+      <div class="liste">{COMBAT.map((c) => <CarteCombat c={c} />)}</div>
       </>}
     </div>
   );
@@ -230,11 +226,7 @@ export function BesoinPriere({ id }) {
         </a>))}
       {combats.length > 0 && <>
         <h2 class="titre-section">Combat spirituel</h2>
-        <div class="grille-combat">
-          {combats.map((c) => (
-            <a class="carte combat-tuile" href={'#/priere/combat/' + c.id}><span class="combat-tuile__emoji" aria-hidden="true">{c.emoji}</span><span>{c.titre}</span></a>
-          ))}
-        </div>
+        <div class="liste">{combats.map((c) => <CarteCombat c={c} />)}</div>
       </>}
       <a class="carte ligne" href={'#/bible/sujets/' + b.sujet} style="margin-top:14px">
         <span class="ligne__icone"><Icone nom="bible" /></span>
@@ -267,6 +259,21 @@ function CarteTheme({ p, lien }) {
         <span class="ligne__titre" style="display:block">{p.nom_court || p.titre} {p.exemple && <span class="etiquette-exemple">EXEMPLE</span>}</span>
         <span class="ligne__desc theme__phrase">{phrase}</span>
         <span class="theme__contenu">{contenuDe(p)}</span>
+      </span>
+      <Icone nom="chevron" taille={20} />
+    </a>
+  );
+}
+
+// Une fiche de combat dans une liste : la même carte que les autres sujets de prière.
+function CarteCombat({ c }) {
+  return (
+    <a class="carte theme theme--uniforme" href={'#/priere/combat/' + c.id}>
+      <span class="theme__emoji" aria-hidden="true">{c.emoji}</span>
+      <span class="ligne__corps">
+        <span class="ligne__titre" style="display:block">{c.titre}</span>
+        <span class="ligne__desc theme__phrase">{premierePhrase(c.introduction) || 'Une fiche à prier avec persévérance.'}</span>
+        <span class="theme__contenu">Combat spirituel · {c.sujets.length} sujets de prière</span>
       </span>
       <Icone nom="chevron" taille={20} />
     </a>

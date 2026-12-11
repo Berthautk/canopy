@@ -1621,3 +1621,5 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .theme-suivant { margin-top: 18px; }
 .theme-suivant .pastille { margin-bottom: 2px; }
 .theme-page__retour { display: block; text-align: center; margin: 14px 0 4px; }
+
+.theme__emoji { width: 92px; height: 92px; flex: none; border-radius: 16px; display: grid; place-items: center; font-size: 2.4rem; background: linear-gradient(160deg, var(--bleu-nuit), #2c3e63); }
