@@ -77,14 +77,14 @@ export function Entete({ titre }) {
   );
 }
 
-// Les cinq onglets suivent les piliers de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
+// Les cinq onglets suivent les piliers de Yeshaya : prier, lire la Parole, être enseigné, accompagner et évangéliser.
 // Le reste (paramètres, journal, installation, à propos…) est dans le menu en haut à droite.
 const ONGLETS = [
   ['accueil', 'Accueil', 'accueil'],
   ['priere', 'Prière', 'priere'],
   ['bible', 'Bible', 'bible'],
   ['grandir', 'Enseignements', 'grandir'],
-  ['evangeliser', 'Évangéliser', 'evangeliser'],
+  ['evangeliser', 'Accompagner', 'groupe'],
 ];
 
 // Bouton « Revenir » : visible dans la Bible quand on y est arrivé depuis une autre page (un verset dans une prière…).

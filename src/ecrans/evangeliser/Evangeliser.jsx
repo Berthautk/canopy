@@ -40,12 +40,33 @@ const RUBRIQUES = [
 ];
 const nbElements = (r) => r.liste().length + (r.plus?.length || 0);
 
+// Onglet « Accompagner » : d'abord le suivi des nouveaux convertis, puis l'évangélisation.
+const SUIVI = [
+  ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Suivi des nouveaux convertis', 'Je suis un nouveau converti, ou je suis un berger : un thème par semaine, puis une rencontre à deux. Carnet, bilan de vie, rendez-vous.'],
+  ['#/grandir/nouveau-converti', '/assets/nouveau-converti/joie-de-la-rencontre.webp', 'Parcours « Nouveau converti » (30 jours)', 'À faire seul ou avec son berger, un jour à la fois.'],
+  ['#/disciple', '/assets/nouveau-converti/liste-de-progres.webp', 'Mes outils de disciple', 'Défi de 21 jours, verset de la semaine, mes témoignages, ma liste des 5.'],
+];
+
 // Écran 8 : Évangéliser. Seulement des blocs clairement nommés : un clic ouvre la rubrique.
 export function Evangeliser() {
   return (
     <div class="page">
-      <Banniere image="/assets/photos/banniere-evangeliser.webp" titre="Partager l'espérance" sous="Évangéliser, c'est aimer et partager la bonne nouvelle autour de soi." />
-      <p class="ligne__desc" style="margin:10px 4px 4px">Touche un bloc pour voir tout ce qu'il contient. Pour commencer, choisis le premier : « Annoncer l'Évangile pas à pas ».</p>
+      <Banniere image="/assets/photos/banniere-evangeliser.webp" titre="Accompagner" sous="Aider un nouveau converti à grandir, et parler de Jésus avec amour autour de soi." />
+      <h2 class="titre-section">Suivre un nouveau converti</h2>
+      <div class="liste">
+        {SUIVI.map(([lien, image, t, d]) => (
+          <a class="carte niveau-carte" href={lien}>
+            <img src={image} alt="" loading="lazy" />
+            <span class="ligne__corps">
+              <span class="ligne__titre" style="display:block">{t}</span>
+              <span class="ligne__desc" style="display:block">{d}</span>
+            </span>
+            <Icone nom="chevron" taille={20} />
+          </a>
+        ))}
+      </div>
+      <h2 class="titre-section">Parler de Jésus</h2>
+      <p class="ligne__desc" style="margin:0 4px 4px">Touche un bloc pour voir tout ce qu'il contient. Pour commencer, choisis le premier : « Annoncer l'Évangile pas à pas ».</p>
       <div class="liste" style="margin-top:8px">
         {RUBRIQUES.map((r) => (
           <a class="carte niveau-carte" href={'#/evangeliser/rubrique/' + r.id}>

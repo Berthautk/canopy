@@ -4,17 +4,18 @@ import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 
 // Menu (bouton en haut à droite) : tout ce qui ne mérite pas un onglet, avec des mots simples.
-// Les nouveaux convertis et le disciple sont dans Enseignements, l'islam dans Évangéliser, les jeux dans Bible.
+// Les nouveaux convertis, le disciple et l'islam sont dans Accompagner, les jeux dans Bible.
 const GROUPES = [
-  ['Pour moi', [
+  ['Moi', [
+    ['#/fidelite', 'prier-colline-soleil', 'Ma fidélité', 'Ma série de jours, ce que j\'ai commencé et terminé ces 30 derniers jours.'],
     ['#/priere/demander', 'fardeau-paix-retrouvee', 'Un fardeau ? Nous prions pour toi', "Écris ton sujet de prière en toute discrétion."],
     ['#/equilibre', 'prier-femme-bible-matin', 'Mon équilibre avec Dieu', 'Mon rythme de prière, de Parole et de méditation, avec rappels.'],
     ['#/priere/journal', 'plus-bible-cahier', 'Mon journal de prière', 'Mes requêtes et mes prières exaucées.'],
+    ['#/bible/ressources', 'bible-surligner', 'Mes favoris et mes notes', 'Les versets que j\'ai gardés, surlignés ou annotés.'],
+    ['#/telechargements', 'plus-telephone', 'Mes téléchargements', 'Garder Yeshaya, la Bible et les enseignements sur mon téléphone, sans internet.'],
+    ['#/parametres', 'plus-marche', 'Mes réglages', 'Mon prénom, la taille du texte, la voix, le thème, mes données.'],
   ]],
-  ["Mon application", [
-    ['#/fidelite', 'prier-colline-soleil', 'Ma fidélité', 'Ce que j\'ai commencé et terminé ces 30 derniers jours.'],
-    ['#/telechargements', 'plus-telephone', 'Installer et utiliser sans internet', 'Garder Yeshaya sur ton téléphone, avec la Bible et les enseignements.'],
-    ['#/parametres', 'plus-marche', 'Paramètres', 'Mon prénom, la taille du texte, la voix, le thème, mes données.'],
+  ["Yeshaya", [
     ['#/a-propos', 'plus-famille-eglise', 'À propos de Yeshaya', 'Qui sommes-nous ? Pour qui ? Pourquoi ?'],
     ['#/confidentialite', 'plus-lecture-banc', 'Confidentialité', 'Ce qui reste sur ton téléphone et ce que nous ne collectons pas.'],
     ['https://wa.me/message/MLZROIFZLESLK1', 'partager-conversation-boutique', 'Une question ? Un problème ?', 'Écris-nous sur WhatsApp.'],

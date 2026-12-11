@@ -9,7 +9,7 @@ import { Carrousel, Diapo } from '../composants/Carrousel.jsx';
 import { BandeauTelephone } from '../composants/BandeauTelephone.jsx';
 import { prochainParcours } from './grandir/NouveauConverti.jsx';
 import { CartePlanJour } from './bible/Plan.jsx';
-import { versetDuJour, veilleDuMoment, enseignementDuJour, meditationDuJour, ENSEIGNEMENTS, CYCLE_VEILLES, NIVEAUX } from '../donnees/contenu.js';
+import { versetDuJour, veilleDuMoment, enseignementDuJour, meditationDuJour, ENSEIGNEMENTS, CYCLE_VEILLES, NIVEAUX, suiteDuNiveau, lienDe } from '../donnees/contenu.js';
 import { jourDuCycle } from '../donnees/veilles.js';
 import { themeDeLaSemaine } from '../donnees/nuit.js';
 import { pourLaSemaine } from '../donnees/suggestions.js';
@@ -23,13 +23,14 @@ import { derniereEcoute, jouer, formatTemps, lecteur } from '../audio/lecteur.js
 import { useSignal } from '../outils/signal.js';
 import { ecrireReference } from '../bible/references.js';
 import { chercherBesoin } from '../donnees/chercherBesoin.js';
+import { besoinDeLaSemaine, prieresDu } from '../donnees/besoins.js';
 
 // Quatre grandes portes, une par pilier de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
 const TUILES = [
   ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const v = veilleDuMoment(); return v ? `${v.titre} · ${v.heures}` : 'Veilles, prières et combat spirituel'; }],
   ['#/bible', 'bible-ouverte-table', 'Lire la Bible', 'Lire, écouter, méditer, même sans internet'],
   ['#/grandir', 'grandir-groupe-manguier', 'Les enseignements', 'Pour t\'affermir, niveau après niveau'],
-  ['#/evangeliser', 'partager-conversation-boutique', 'Évangéliser', 'Parler de Jésus avec amour, et comprendre l\'islam'],
+  ['#/evangeliser', 'partager-conversation-boutique', 'Accompagner', 'Suivre un nouveau converti, parler de Jésus avec amour'],
 ];
 
 // « Comment vas-tu aujourd'hui ? » : un toucher, et la Parole répond tout de suite, avec une prière qui va avec.
@@ -241,6 +242,49 @@ function ThemeDeLaSemaine() {
 }
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
+// « Mon chemin » : chaque jour, trois pas d'environ 10 minutes (un verset, une prière, une leçon), selon mon niveau.
+// Tout reste sur ce téléphone : le niveau choisi dans Enseignements et les pas cochés aujourd'hui.
+const CLE_CHEMIN = 'yeshaya:chemin';
+const aujourdhui = () => new Date().toISOString().slice(0, 10);
+const lireChemin = () => { try { const c = JSON.parse(localStorage.getItem(CLE_CHEMIN) || '{}'); return c.date === aujourdhui() ? c.faits || [] : []; } catch { return []; } };
+const estFaitNiveau = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
+
+function MonChemin() {
+  const etat = usePassage(versetDuJour());
+  const { lus } = useSignal(lectures), p = useSignal(parcours);
+  const [faits, setFaits] = useState(lireChemin);
+  let niv = 'fondations'; try { niv = localStorage.getItem('yeshaya:niveau-grandir') || 'fondations'; } catch {}
+  const N = NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
+  const suite = suiteDuNiveau(N), fait = suite.filter((x) => estFaitNiveau(x, lus, p)).length;
+  const lecon = suite.find((x) => !estFaitNiveau(x, lus, p));
+  const b = besoinDeLaSemaine(), pr = prieresDu(b), priere = pr.length ? pr[new Date().getDay() % pr.length] : null;
+  const cocher = (id) => { const f = faits.includes(id) ? faits : [...faits, id]; setFaits(f); try { localStorage.setItem(CLE_CHEMIN, JSON.stringify({ date: aujourdhui(), faits: f })); } catch {} };
+  const pas = [
+    etat.ref && ['verset', '#/' + cheminMontrer(etat.ref), 'bible', 'Lire le verset du jour', ecrireReference(etat.ref)],
+    priere && ['priere', '#/priere/theme/' + priere.id, 'priere', 'Prier', priere.nom_court || priere.titre],
+    lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
+  ].filter(Boolean);
+  const nb = pas.filter(([id]) => faits.includes(id)).length;
+  return (
+    <section class="chemin" aria-label="Mon chemin">
+      <div class="chemin__tete">
+        <span class="pastille pastille--or pastille--mini">Mon chemin · {N.nom}</span>
+        <h2 class="chemin__titre">{nb === pas.length && pas.length ? 'Bravo, ton chemin du jour est fait' : '10 minutes avec Dieu aujourd\'hui'}</h2>
+        <p class="chemin__sous">{nb} sur {pas.length} aujourd'hui · {fait} sur {suite.length} leçons du niveau</p>
+      </div>
+      <ol class="chemin__pas">
+        {pas.map(([id, lien, icone, titre, desc]) => (
+          <li><a class={'chemin__lien' + (faits.includes(id) ? ' chemin__lien--fait' : '')} href={lien} onClick={() => cocher(id)}>
+            <span class="chemin__coche"><Icone nom={faits.includes(id) ? 'verifie' : icone} taille={18} /></span>
+            <span class="chemin__texte"><b>{titre}</b><small>{desc}</small></span>
+            <Icone nom="chevron" taille={18} />
+          </a></li>))}
+      </ol>
+      <a class="lien chemin__niveau" href="#/grandir/enseignements">Changer de niveau</a>
+    </section>
+  );
+}
+
 function ProchaineEtape({ reprendre }) {
   const p = useSignal(parcours), o = useSignal(orizon), pl = useSignal(plan), { lus, dernier } = useSignal(lectures);
   const carte = (lien, image, tag, titre, desc) => (
@@ -364,6 +408,8 @@ export function Accueil() {
       </header>
 
       <CommentVasTu />
+
+      <MonChemin />
 
       <Aujourdhui />
 
