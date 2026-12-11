@@ -1691,3 +1691,5 @@ body.sans-defilement { overflow: hidden; }
 .fiche-priere__contenu summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; font-weight: 700; color: #ffe08a; }
 .fiche-priere__contenu ul { margin: 4px 0 8px; padding-left: 20px; display: grid; gap: 4px; font-size: .93rem; color: rgba(255,255,255,.9); }
 .fiche-priere__temps-titre { margin: 10px 0 0; font-weight: 700; font-size: .9rem; color: #fff; }
+.demarrer-priere__go-txt { display: grid; text-align: left; line-height: 1.2; }
+.demarrer-priere__go-txt small { font-family: var(--police-texte, inherit); font-weight: 500; font-size: .85rem; opacity: .85; }

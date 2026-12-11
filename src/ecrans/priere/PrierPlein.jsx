@@ -30,7 +30,7 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
         <button role="radio" aria-checked={avecVoix} class={'chip' + (avecVoix ? ' chip--actif' : '')} onClick={() => choisirVoix(true)}><Icone nom="son" taille={16} /> La voix me les lit</button>
       </div>
       <button class="bouton bouton--or demarrer-priere__go" onClick={() => ouvrir({ rythme, avecVoix })}>
-        <Icone nom="lecture" taille={20} /> Commencer la prière · {n} sujets{minutes ? ` · environ ${minutes} min` : ''}
+        <Icone nom="lecture" taille={20} /><span class="demarrer-priere__go-txt">Commencer la prière<small>{n} sujets{minutes ? ` · environ ${minutes} min` : ''}</small></span>
       </button>
     </section>
   );
