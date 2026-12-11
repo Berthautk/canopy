@@ -1535,10 +1535,11 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
   box-shadow: var(--ombre); }
 .humeur__titre { font-family: var(--police-serif); font-size: 1.3rem; line-height: 1.25; color: #fff; margin: 0 0 4px; }
 .humeur__sous { margin: 0 0 14px; font-size: .9rem; color: rgba(255,255,255,.78); }
-.humeur__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: 8px; }
+.humeur__grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 480px) { .humeur__grille { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .humeur__tuile { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 12px; border-radius: 14px; text-align: left;
   border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.07); color: #fff; font: inherit; font-size: .95rem; font-weight: 500; cursor: pointer; min-width: 0; }
-.humeur__tuile span { min-width: 0; overflow-wrap: anywhere; }
+.humeur__tuile span { min-width: 0; overflow-wrap: break-word; hyphens: auto; }
 .humeur__tuile svg { flex: none; color: var(--or); }
 .humeur__tuile--autre { grid-column: 1 / -1; justify-content: center; border-style: dashed; }
 .humeur__tuile--active { background: var(--or); border-color: var(--or); color: var(--bleu-nuit); }
@@ -1555,7 +1556,7 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .humeur__resultats { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
 .humeur__trouve { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 10px 12px; border-radius: 12px; background: rgba(255,255,255,.08); color: #fff; text-decoration: none; }
 .humeur__trouve--verset { flex-direction: column; align-items: flex-start; }
-.humeur__type { flex-basis: 100%; font-size: .75rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; color: var(--or); }
+.humeur__type { width: 100%; font-size: .75rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; color: var(--or); }
 .humeur__nom { flex: 1; min-width: 0; font-weight: 500; }
 .humeur__voir { display: inline-flex; align-items: center; gap: 4px; font-size: .85rem; color: rgba(255,255,255,.85); }
 .humeur__rien { margin: 12px 0; font-size: .9rem; color: rgba(255,255,255,.8); }

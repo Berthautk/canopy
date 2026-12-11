@@ -40,7 +40,7 @@ const HUMEURS = [
   ['decourage', 'Découragé', 'flamme', 'Ésaïe 40:31', 'priere/theme/priere-foi-et-confiance', 'Prier pour la foi'],
   ['seul', 'Seul', 'groupe', 'Deutéronome 31:8', 'priere/theme/priere-connaitre-jesus', 'Prier pour connaître Jésus'],
   ['faute', 'Coupable', 'coeur', '1 Jean 1:9', 'priere/theme/priere-moment-de-repentance', 'Prier dans la repentance'],
-  ['merci', 'Reconnaissant', 'soleil', 'Psaume 103:1-2', 'priere/maintenant', 'Louer Dieu maintenant'],
+  ['merci', 'Heureux', 'soleil', 'Psaume 103:1-2', 'priere/maintenant', 'Louer Dieu maintenant'],
 ];
 
 function ReponseHumeur({ h }) {
@@ -72,20 +72,20 @@ function VersetTrouve({ sujet }) {
 
 function Autre() {
   const [texte, setTexte] = useState(() => sessionStorage.getItem('yeshaya:humeur-autre') || '');
-  const [trouve, setTrouve] = useState(null);
+  const [res, setRes] = useState({ pour: null, trouve: null });
   useEffect(() => {
     sessionStorage.setItem('yeshaya:humeur-autre', texte);
-    const t = setTimeout(() => setTrouve(texte.trim().length >= 3 ? chercherBesoin(texte) : null), 250);
+    const t = setTimeout(() => setRes({ pour: texte, trouve: texte.trim().length >= 3 ? chercherBesoin(texte) : null }), 250);
     return () => clearTimeout(t);
   }, [texte]);
-  const assez = texte.trim().length >= 3;
+  const assez = texte.trim().length >= 3, pret = res.pour === texte, trouve = res.trouve;
   return (
     <div class="humeur__reponse humeur__autre">
       <label class="humeur__label" for="humeur-texte">Dis-le avec tes mots</label>
       <textarea id="humeur-texte" class="humeur__champ" rows={2} value={texte} onInput={(e) => setTexte(e.currentTarget.value)}
         placeholder="Par exemple : j'ai peur pour mon examen, mon mari est malade…" />
       {assez && trouve && <div class="humeur__resultats" aria-live="polite">
-        {trouve.versets && <VersetTrouve key={trouve.versets.id} sujet={trouve.versets} />}
+        {trouve.versets && <VersetTrouve key={trouve.versets.objet.id} sujet={trouve.versets.objet} />}
         {trouve.prieres.map((x) => (
           <a class="humeur__trouve" href={x.lien}><span class="humeur__type">{x.type === 'besoin' ? 'Prières' : 'Prière'}</span>
             <span class="humeur__nom">{x.objet.nom_court ? x.objet.titre : x.objet.titre}</span><Icone nom="chevron" taille={16} /></a>))}
@@ -93,7 +93,7 @@ function Autre() {
           <a class="humeur__trouve" href={x.lien}><span class="humeur__type">Enseignement</span>
             <span class="humeur__nom">{x.objet.titre}</span><Icone nom="chevron" taille={16} /></a>))}
       </div>}
-      {assez && !trouve && <p class="humeur__rien">Je n'ai pas trouvé de contenu avec ces mots. Essaie un autre mot, ou prie avec la prière sur mesure.</p>}
+      {assez && pret && !trouve && <p class="humeur__rien">Je n'ai pas trouvé de contenu avec ces mots. Essaie un autre mot, ou prie avec la prière sur mesure.</p>}
       {assez && <a class="bouton bouton--or bouton--petit" href={'#/priere/chercher?q=' + encodeURIComponent(texte.trim())}>Prier pour ce que j'ai écrit</a>}
     </div>
   );
