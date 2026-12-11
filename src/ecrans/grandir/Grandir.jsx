@@ -269,7 +269,12 @@ export function NiveauEnseignements({ id }) {
 }
 
 // Écran 6 : Grandir. On ne voit que les blocs (Fondations, Maturité 1, 2…) ; chaque enseignement se cache derrière son bloc.
-// (Le suivi des nouveaux convertis, les parcours guidés et les outils de disciple sont dans « Plus ».)
+// En bas : le suivi des nouveaux convertis, les outils du disciple, le parcours de 90 jours.
+const SUIVI = [
+  ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Suivi des nouveaux convertis', 'Je suis un nouveau converti, ou je suis un berger : un thème par semaine, puis une rencontre à deux.'],
+  ['#/disciple', '/assets/nouveau-converti/liste-de-progres.webp', 'Mes outils de disciple', 'Défis de 21 jours, verset de la semaine, témoignages, ma liste des 5.'],
+  ['#/orizon', '/assets/temoignage/chaines-brisees.webp', 'Vaincre en 90 jours', 'Un parcours de 90 jours pour se libérer de la pornographie.'],
+];
 export function Grandir() {
   const { lus, dernier, dernierLe } = useSignal(lectures), p = useSignal(parcours);
   const [q, setQ] = useState('');
@@ -277,7 +282,7 @@ export function Grandir() {
   const cherche = (e) => { e.preventDefault(); if (q.trim()) aller('grandir/enseignements?q=' + encodeURIComponent(q.trim())); };
   return (
     <div class="page">
-      <Banniere image="/assets/photos/banniere-grandir.webp" titre="Grandir dans la foi" sous="Les enseignements pour t'affermir, niveau après niveau." />
+      <Banniere image="/assets/photos/banniere-grandir.webp" titre="Les enseignements" sous="Pour t'affermir dans la foi, niveau après niveau." />
 
       {reprise && (
         <Fermable cle="grandir-reprise" date={dernierLe} enfants={
@@ -290,14 +295,24 @@ export function Grandir() {
         </a>} />
       )}
 
-      <h2 class="titre-section">Choisis ton niveau</h2>
-      <p class="ligne__desc" style="margin:-6px 4px 10px">Touche un niveau pour voir ses enseignements, dans l'ordre. Les niveaux montent comme des marches ; rien n'est verrouillé.</p>
-      <div class="liste">{NIVEAUX.map((n, i) => <CarteNiveau n={n} i={i} lus={lus} p={p} />)}</div>
-
       <form class="barre-recherche" style="margin-top:16px" onSubmit={cherche} role="search">
         <Icone nom="recherche" taille={18} />
         <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder={`Chercher parmi les ${ENSEIGNEMENTS.length} enseignements`} aria-label="Chercher un enseignement" />
       </form>
+
+      <h2 class="titre-section">Choisis ton niveau</h2>
+      <p class="ligne__desc" style="margin:-6px 4px 10px">Touche un niveau pour voir ses enseignements, dans l'ordre. Les niveaux montent comme des marches ; rien n'est verrouillé.</p>
+      <div class="liste">{NIVEAUX.map((n, i) => <CarteNiveau n={n} i={i} lus={lus} p={p} />)}</div>
+
+      <h2 class="titre-section">Suivre et être suivi</h2>
+      <div class="liste">
+        {SUIVI.map(([lien, photo, t, d]) => (
+          <a class="carte ligne ligne--plus" href={lien}>
+            <img class="ligne__photo" src={photo} alt="" loading="lazy" />
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{t}</span><span class="ligne__desc">{d}</span></span>
+            <Icone nom="chevron" taille={20} />
+          </a>))}
+      </div>
     </div>
   );
 }

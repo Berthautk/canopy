@@ -1528,3 +1528,12 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 :root[data-theme='sombre'] .ligne--plus { border-color: #3C5073; background: var(--surface); box-shadow: 0 3px 10px rgba(0, 0, 0, .45); }
 :root[data-theme='sombre'] .ligne--plus .ligne__titre { color: var(--titre); }
 :root[data-theme='sombre'] .ligne--plus .ligne__desc { color: #D3D8E0; }
+
+/* Accueil : « Comment vas-tu aujourd'hui ? » */
+.humeur { margin: 4px 0 14px; padding: 14px 14px 12px; }
+.humeur__titre { font-family: var(--police-serif); font-size: 1.15rem; color: var(--titre); margin: 0 0 10px; }
+.humeur__puces .puce { min-height: 38px; font-size: .9rem; }
+.humeur__reponse { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--bord); }
+.humeur__verset { font-family: var(--police-serif); font-size: 1.05rem; line-height: 1.5; color: var(--titre); margin: 0; }
+.humeur__ref { margin: 6px 0 10px; font-size: .82rem; font-weight: 600; color: var(--or-fonce); }
+.humeur__actions { display: flex; flex-wrap: wrap; gap: 8px; }

@@ -113,6 +113,11 @@ export function Priere({ section = null }) {
           <SemaineDePriere aiPrie={priees} />
           <p class="ligne__desc" style="margin:8px 0 0">{sujetsSemaine > 0 ? `${sujetsSemaine} sujet${sujetsSemaine > 1 ? 's' : ''} prié${sujetsSemaine > 1 ? 's' : ''} ces 7 derniers jours.` : "Aucun sujet prié ces 7 derniers jours : commence par une veille courte."}</p>
         </section>
+        <a class="carte ligne" href="#/equilibre" style="margin-top:12px">
+          <span class="ligne__icone"><Icone nom="calendrier" /></span>
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mon équilibre avec Dieu</span><span class="ligne__desc">Mon rythme de prière, de Parole et de méditation, avec rappels.</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>
         {v && <PrierEnsemble id={v.id} />}
         <MesDernieresNotes />
       </>}

@@ -54,7 +54,7 @@ export function Entete({ titre }) {
       <div class="entete__ligne">
         <a class="entete__btn entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" />{aDuNouveau() && <i class="entete__pastille" aria-hidden="true" />}</a>
         <a href="#/accueil" aria-label="Yeshaya, accueil"><Logo /></a>
-        <button class="entete__btn" onClick={() => aller('parametres')} aria-label="Paramètres"><Icone nom="reglages" /></button>
+        <a class="entete__btn" href="#/plus" aria-label="Menu : paramètres, journal, installation et plus"><Icone nom="menu" /></a>
       </div>
       <BandeauInstaller />
       {titre && lecture && (
@@ -77,12 +77,14 @@ export function Entete({ titre }) {
   );
 }
 
+// Les cinq onglets suivent les piliers de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
+// Le reste (paramètres, journal, installation, à propos…) est dans le menu en haut à droite.
 const ONGLETS = [
   ['accueil', 'Accueil', 'accueil'],
   ['priere', 'Prière', 'priere'],
-  ['grandir', 'Grandir', 'grandir'],
   ['bible', 'Bible', 'bible'],
-  ['plus', 'Plus', 'plus'],
+  ['grandir', 'Enseignements', 'grandir'],
+  ['evangeliser', 'Évangéliser', 'evangeliser'],
 ];
 
 // Bouton « Revenir » : visible dans la Bible quand on y est arrivé depuis une autre page (un verset dans une prière…).

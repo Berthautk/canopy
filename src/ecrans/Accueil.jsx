@@ -23,15 +23,52 @@ import { derniereEcoute, jouer, formatTemps, lecteur } from '../audio/lecteur.js
 import { useSignal } from '../outils/signal.js';
 import { ecrireReference } from '../bible/references.js';
 
-// Six grandes portes, avec des mots simples : on sait où aller sans connaître l'application.
+// Quatre grandes portes, une par pilier de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
 const TUILES = [
   ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const v = veilleDuMoment(); return v ? `${v.titre} · ${v.heures}` : 'Veilles, prières et combat spirituel'; }],
-  ['#/accompagner', 'grandir-accompagnement', 'Nouveaux convertis', 'Je suis un nouveau converti, ou un berger'],
-  ['#/grandir', 'grandir-groupe-manguier', 'Grandir', 'Les enseignements pour t\'affermir'],
-  ['#/bible', 'bible-ouverte-table', 'La Bible', 'Lire, chercher, méditer'],
-  ['#/evangeliser', 'partager-conversation-boutique', 'Évangéliser', 'Partager ma foi et parler de Jésus avec amour'],
-  ['#/jouer', 'jouer-cartes-enfants', 'Jouer et apprendre', 'Quiz, défis, jeux pour tous âges'],
+  ['#/bible', 'bible-ouverte-table', 'Lire la Bible', 'Lire, écouter, méditer, même sans internet'],
+  ['#/grandir', 'grandir-groupe-manguier', 'Les enseignements', 'Pour t\'affermir, niveau après niveau'],
+  ['#/evangeliser', 'partager-conversation-boutique', 'Évangéliser', 'Parler de Jésus avec amour, et comprendre l\'islam'],
 ];
+
+// « Comment vas-tu aujourd'hui ? » : un toucher, et la Parole répond tout de suite, avec une prière qui va avec.
+const HUMEURS = [
+  ['inquiet', 'Inquiet', 'Philippiens 4:6-7', 'priere/theme/priere-angoisse', 'Prier contre l\'angoisse'],
+  ['malade', 'Malade', 'Ésaïe 53:5', 'priere/theme/priere-malades', 'Prier pour la guérison'],
+  ['decourage', 'Découragé', 'Ésaïe 40:31', 'priere/theme/priere-foi-et-confiance', 'Prier pour la foi et la confiance'],
+  ['seul', 'Seul', 'Deutéronome 31:8', 'priere/theme/priere-connaitre-jesus', 'Prier pour connaître Jésus'],
+  ['faute', 'Coupable', '1 Jean 1:9', 'priere/theme/priere-moment-de-repentance', 'Prier dans la repentance'],
+  ['merci', 'Reconnaissant', 'Psaume 103:1-2', 'priere/maintenant', 'Louer Dieu maintenant'],
+];
+
+function ReponseHumeur({ h }) {
+  const etat = usePassage(h[2]);
+  return (
+    <div class="humeur__reponse" role="status">
+      <p class="humeur__verset">{etat.texte ? '« ' + court(etat.texte, 260) + ' »' : etat.erreur ? '' : '…'}</p>
+      <p class="humeur__ref">{h[2]}</p>
+      <div class="humeur__actions">
+        <a class="bouton bouton--petit" href={'#/' + h[3]}>{h[4]}</a>
+        {etat.ref && <a class="bouton bouton--contour bouton--petit" href={'#/' + cheminMontrer(etat.ref)}>Lire le passage</a>}
+      </div>
+    </div>
+  );
+}
+
+function CommentVasTu() {
+  const [choix, setChoix] = useState(null);
+  const h = HUMEURS.find((x) => x[0] === choix);
+  return (
+    <section class="carte humeur" aria-label="Comment vas-tu aujourd'hui ?">
+      <h2 class="humeur__titre">Comment vas-tu aujourd'hui ?</h2>
+      <div class="puces humeur__puces">
+        {HUMEURS.map(([id, mot]) => (
+          <button class={'puce' + (choix === id ? ' puce--active' : '')} aria-pressed={choix === id} onClick={() => setChoix(choix === id ? null : id)}>{mot}</button>))}
+      </div>
+      {h && <ReponseHumeur key={h[0]} h={h} />}
+    </section>
+  );
+}
 
 const court = (s, n) => (s && s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s || '');
 
@@ -257,11 +294,15 @@ function RendezVous() {
   );
 }
 
+// L'accueil tient en quelques blocs : un mot, une question, une grande action, la suite de ce que j'ai commencé,
+// les quatre piliers, puis ce qui change chaque jour et chaque semaine. Les chiffres détaillés sont dans « Ma fidélité » (menu).
 export function Accueil() {
   const prenom = useSignal(profil).prenom;
   const derniere = useSignal(derniereEcoute);
-  const enCours = useSignal(lecteur).piste;
-  const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && enCours?.id !== derniere.piste.id ? derniere : null;
+  const piste = useSignal(lecteur).piste;
+  const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;
+  const v = useSignal(activites);
+  const aDesReprises = enCours(v).length > 0;
   return (
     <div class="page accueil">
       <header class="accueil__tete">
@@ -269,19 +310,13 @@ export function Accueil() {
         <p>Que la paix de Dieu soit avec toi aujourd'hui.</p>
       </header>
 
+      <CommentVasTu />
+
       <Aujourdhui />
 
-      <BanniereNiveaux />
-
-      <Reprises />
+      {aDesReprises ? <Reprises /> : <ProchaineEtape reprendre={reprendre} />}
 
       <RendezVous />
-
-      <ProchaineEtape reprendre={reprendre} />
-
-      <MesChiffres />
-
-      <ThemeDeLaSemaine />
 
       <h2 class="titre-section sous-rubrique">Que veux-tu faire ?</h2>
       <nav class="tuiles" aria-label="Rubriques">
@@ -293,9 +328,8 @@ export function Accueil() {
         ))}
       </nav>
 
-      <EcrisNous />
+      <ThemeDeLaSemaine />
 
-      <MesTemps />
       <BandeauTelephone />
     </div>
   );

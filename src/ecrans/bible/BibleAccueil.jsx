@@ -70,6 +70,11 @@ export function BibleAccueil() {
           <span class="ligne__corps"><span class="ligne__titre">Mes favoris, surlignages et notes</span></span>
           <Icone nom="chevron" taille={20} />
         </a>
+        <a class="carte ligne" href="#/jouer">
+          <img class="ligne__photo" src="/assets/photos/jouer-duel.webp" alt="" loading="lazy" />
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Jouer et apprendre la Bible</span><span class="ligne__desc">Quiz, défis et jeux bibliques, pour les petits et les grands.</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>
       </div>
 
     </div>

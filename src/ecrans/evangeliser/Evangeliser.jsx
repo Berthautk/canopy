@@ -58,6 +58,14 @@ export function Evangeliser() {
             <Icone nom="chevron" taille={20} />
           </a>
         ))}
+        <a class="carte niveau-carte" href="#/islam">
+          <img src="/assets/islam/coran-pupitre.webp" alt="" loading="lazy" />
+          <span class="ligne__corps">
+            <span class="ligne__titre" style="display:block">Comprendre l'islam</span>
+            <span class="ligne__desc" style="display:block">Lire le Coran en français et des hadiths, pour parler avec un musulman avec douceur et respect.</span>
+          </span>
+          <Icone nom="chevron" taille={20} />
+        </a>
       </div>
     </div>
   );
