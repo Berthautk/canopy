@@ -23,7 +23,7 @@ import { derniereEcoute, jouer, formatTemps, lecteur } from '../audio/lecteur.js
 import { useSignal } from '../outils/signal.js';
 import { ecrireReference } from '../bible/references.js';
 import { chercherBesoin } from '../donnees/chercherBesoin.js';
-import { besoinDeLaSemaine, prieresDu } from '../donnees/besoins.js';
+import { BESOINS, besoinDeLaSemaine, prieresDu } from '../donnees/besoins.js';
 
 // Quatre grandes portes, une par pilier de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
 const TUILES = [
@@ -257,7 +257,7 @@ function MonChemin() {
   const N = NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
   const suite = suiteDuNiveau(N), fait = suite.filter((x) => estFaitNiveau(x, lus, p)).length;
   const lecon = suite.find((x) => !estFaitNiveau(x, lus, p));
-  const b = besoinDeLaSemaine(), pr = prieresDu(b), priere = pr.length ? pr[new Date().getDay() % pr.length] : null;
+  const priere = prieresDu(BESOINS[new Date().getDay() % BESOINS.length])[0] || prieresDu(besoinDeLaSemaine())[0];
   const cocher = (id) => { const f = faits.includes(id) ? faits : [...faits, id]; setFaits(f); try { localStorage.setItem(CLE_CHEMIN, JSON.stringify({ date: aujourdhui(), faits: f })); } catch {} };
   const pas = [
     etat.ref && ['verset', '#/' + cheminMontrer(etat.ref), 'bible', 'Lire le verset du jour', ecrireReference(etat.ref)],
@@ -266,21 +266,21 @@ function MonChemin() {
   ].filter(Boolean);
   const nb = pas.filter(([id]) => faits.includes(id)).length;
   return (
-    <section class="chemin" aria-label="Mon chemin">
-      <div class="chemin__tete">
+    <section class="mon-chemin" aria-label="Mon chemin">
+      <div class="mon-chemin__tete">
         <span class="pastille pastille--or pastille--mini">Mon chemin · {N.nom}</span>
-        <h2 class="chemin__titre">{nb === pas.length && pas.length ? 'Bravo, ton chemin du jour est fait' : '10 minutes avec Dieu aujourd\'hui'}</h2>
-        <p class="chemin__sous">{nb} sur {pas.length} aujourd'hui · {fait} sur {suite.length} leçons du niveau</p>
+        <h2 class="mon-chemin__titre">{nb === pas.length && pas.length ? 'Bravo, ton chemin du jour est fait' : '10 minutes avec Dieu aujourd\'hui'}</h2>
+        <p class="mon-chemin__sous">{nb} sur {pas.length} aujourd'hui · {fait} sur {suite.length} leçons du niveau</p>
       </div>
-      <ol class="chemin__pas">
+      <ol class="mon-chemin__pas">
         {pas.map(([id, lien, icone, titre, desc]) => (
-          <li><a class={'chemin__lien' + (faits.includes(id) ? ' chemin__lien--fait' : '')} href={lien} onClick={() => cocher(id)}>
-            <span class="chemin__coche"><Icone nom={faits.includes(id) ? 'verifie' : icone} taille={18} /></span>
-            <span class="chemin__texte"><b>{titre}</b><small>{desc}</small></span>
+          <li><a class={'mon-chemin__lien' + (faits.includes(id) ? ' mon-chemin__lien--fait' : '')} href={lien} onClick={() => cocher(id)}>
+            <span class="mon-chemin__coche"><Icone nom={faits.includes(id) ? 'verifie' : icone} taille={18} /></span>
+            <span class="mon-chemin__texte"><b>{titre}</b><small>{desc}</small></span>
             <Icone nom="chevron" taille={18} />
           </a></li>))}
       </ol>
-      <a class="lien chemin__niveau" href="#/grandir/enseignements">Changer de niveau</a>
+      <a class="lien mon-chemin__niveau" href="#/grandir/enseignements">Changer de niveau</a>
     </section>
   );
 }

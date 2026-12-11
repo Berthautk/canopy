@@ -1586,16 +1586,16 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .feuille-politique__tete h2 { margin: 0; font-size: 1.05rem; color: var(--titre); }
 
 /* Mon chemin (accueil) : trois pas du jour, cochés sur ce téléphone. */
-.chemin { margin: 0 0 16px; padding: 16px 14px 12px; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bord); box-shadow: var(--ombre); }
-.chemin__tete .pastille { align-self: flex-start; }
-.chemin__titre { font-family: var(--police-serif); font-size: 1.2rem; line-height: 1.25; margin: 8px 0 2px; color: var(--titre); }
-.chemin__sous { margin: 0 0 10px; font-size: .85rem; color: var(--texte-doux); }
-.chemin__pas { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.chemin__lien { display: flex; align-items: center; gap: 10px; padding: 10px 8px; border-radius: var(--rayon-s); color: var(--texte); text-decoration: none; background: var(--fond); min-width: 0; }
-.chemin__coche { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--or); color: var(--or-fonce); }
-.chemin__lien--fait .chemin__coche { background: var(--or); color: #fff; }
-.chemin__lien--fait .chemin__texte b { text-decoration: line-through; opacity: .7; }
-.chemin__texte { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.chemin__texte b { font-size: .95rem; }
-.chemin__texte small { color: var(--texte-doux); font-size: .82rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.chemin__niveau { display: inline-block; margin: 10px 4px 0; font-size: .85rem; }
+.mon-chemin { margin: 0 0 16px; padding: 16px 14px 12px; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bord); box-shadow: var(--ombre); }
+.mon-chemin__tete .pastille { align-self: flex-start; }
+.mon-chemin__titre { font-family: var(--police-serif); font-size: 1.2rem; line-height: 1.25; margin: 8px 0 2px; color: var(--titre); }
+.mon-chemin__sous { margin: 0 0 10px; font-size: .85rem; color: var(--texte-doux); }
+.mon-chemin__pas { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.mon-chemin__lien { display: flex; align-items: center; gap: 10px; padding: 10px 8px; border-radius: var(--rayon-s); color: var(--texte); text-decoration: none; background: var(--fond); min-width: 0; }
+.mon-chemin__coche { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--or); color: var(--or-fonce); }
+.mon-chemin__lien--fait .mon-chemin__coche { background: var(--or); color: #fff; }
+.mon-chemin__lien--fait .mon-chemin__texte b { text-decoration: line-through; opacity: .7; }
+.mon-chemin__texte { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.mon-chemin__texte b { font-size: .95rem; }
+.mon-chemin__texte small { color: var(--texte-doux); font-size: .82rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mon-chemin__niveau { display: inline-block; margin: 10px 4px 0; font-size: .85rem; }
