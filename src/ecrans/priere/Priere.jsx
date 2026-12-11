@@ -246,13 +246,20 @@ export function BesoinPriere({ id }) {
 }
 
 // Une carte de sujet de prière : toujours la même forme (nom, une phrase, ce qu'on y trouve).
-const sansPrefixe = (t) => (t || '').replace(/^Sujets de prière\s*:\s*/i, '').replace(/^./, (c) => c.toUpperCase());
+const sansPrefixe = (t) => (t || '').replace(/^Sujets de prière( pour)?\s*:\s*/i, '').replace(/,? en suivant le Notre Père\.?$/i, '').replace(/^./, (c) => c.toUpperCase());
 const contenuDe = (p) => {
   const n = p.phases ? p.phases.reduce((a, ph) => a + ph.sujets.length, 0) : (p.sujets || []).length;
   return [p.enseignement && 'Enseignement', p.phases ? p.phases.length + ' temps de prière' : n + ' sujets de prière'].filter(Boolean).join(' · ');
 };
+const norme = (t) => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const premierePhrase = (t) => { const m = (t || '').match(/^.*?[.!?](\s|$)/); return (m ? m[0] : t || '').trim(); };
+// La phrase sous le nom : la première qui dit quelque chose de plus que le nom lui-même.
+const phraseDe = (p) => {
+  const nom = norme(p.nom_court || p.titre), redit = (t) => { const n = norme(t); return !n || nom.includes(n); };
+  return [p.titre, sansPrefixe(p.resume), premierePhrase(p.enseignement)].find((t) => !redit(t)) || (p.phases ? `Une prière en ${p.phases.length} temps, dans l'ordre du Notre Père.` : sansPrefixe(p.resume));
+};
 function CarteTheme({ p, lien }) {
-  const phrase = p.nom_court && p.nom_court !== p.titre ? p.titre : sansPrefixe(p.resume);
+  const phrase = phraseDe(p);
   return (
     <a class="carte theme theme--uniforme" href={lien}>
       <img src={p.image} alt="" loading="lazy" />
