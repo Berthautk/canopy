@@ -5,8 +5,26 @@
  "titre": "Malades et leurs familles",
  "nom_court": "Malades",
  "image": "/assets/famille-quotidien/visite-a-hopital.webp",
- "resume": "Sujets de prière pour : malades et leurs familles, en suivant le Notre Père.",
+ "resume": "D'où vient la maladie, Dieu qui guérit, comment prier pour un malade, la foi et les soins, puis prier pour une guérison complète.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "L'Éternel qui te guérit",
+     "texte": "Adore Dieu sous Son nom : « Je suis l'Éternel, qui te guérit. » Proclame que guérir fait partie de qui Il est. (Exode 15:26)"
+    },
+    {
+     "titre": "Celui qui a porté nos maladies",
+     "texte": "Bénis Jésus qui a pris nos infirmités et s'est chargé de nos maladies. C'est par Ses meurtrissures que nous sommes guéris. (Matthieu 8:17 ; Ésaïe 53:4-5)"
+    },
+    {
+     "titre": "Le même hier et aujourd'hui",
+     "texte": "Loue Jésus-Christ, le même hier, aujourd'hui et éternellement. Celui qui guérissait en Galilée guérit encore. (Hébreux 13:8)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -18,6 +36,18 @@
     {
      "titre": "Les hôpitaux et les soignants croyants",
      "texte": "Intercède pour les malades hospitalisés en ce moment. Demande à Dieu que des soignants croyants soient des instruments de Sa grâce — au-delà des médicaments. (Jacques 5:14-15)"
+    },
+    {
+     "titre": "Jésus qui allait de lieu en lieu",
+     "texte": "Proclame que Jésus, oint du Saint-Esprit et de force, va encore de lieu en lieu faisant du bien et guérissant ceux qui sont sous l'empire du diable. Invite-Le dans cette chambre, dans cet hôpital. (Actes 10:38)"
+    },
+    {
+     "titre": "Les églises qui prient pour les malades",
+     "texte": "Intercède pour que les églises reprennent l'habitude de prier pour les malades, d'oindre d'huile et d'imposer les mains avec foi. Que chaque malade de ton église soit visité et porté dans la prière. (Jacques 5:14-15 ; Marc 16:18)"
+    },
+    {
+     "titre": "Les malades sans personne",
+     "texte": "Prie pour les malades seuls, sans famille, sans argent, oubliés dans les hôpitaux. Demande à Dieu d'envoyer vers eux des visiteurs et des mains qui aident. (Matthieu 25:36 ; Psaume 68:6)"
     }
    ]
   },
@@ -36,6 +66,22 @@
     {
      "titre": "Soumettre les traitements médicaux à Dieu",
      "texte": "Remets à Dieu chaque traitement médical en cours. La foi et la médecine ne sont pas en opposition — Luc était médecin. Demande à Dieu de guider les mains et les prescriptions. (Colossiens 4:14)"
+    },
+    {
+     "titre": "Je le veux",
+     "texte": "Rappelle à Dieu la parole de Jésus au lépreux : « Je le veux, sois pur. » Présente le malade avec cette assurance que Jésus veut guérir. (Marc 1:41 ; Hébreux 13:8)"
+    },
+    {
+     "titre": "La sagesse des médecins",
+     "texte": "Prie pour les médecins, les infirmiers et les laborantins. Que Dieu leur donne de trouver le bon diagnostic, le bon traitement et la bonne dose. Qu'Il guide leurs mains et leur intelligence. (Jacques 1:5 ; 2 Rois 20:7)"
+    },
+    {
+     "titre": "Le bon diagnostic",
+     "texte": "Demande à Dieu de révéler ce qui est caché : la vraie cause de la maladie, les examens qui manquent, les erreurs à éviter. Rien n'est caché devant Lui. (Daniel 2:22 ; Hébreux 4:13)"
+    },
+    {
+     "titre": "La paix au milieu des résultats",
+     "texte": "Avant chaque résultat d'examen, remets ton cœur à Dieu. Demande la paix qui surpasse toute intelligence, quoi que dise le papier. (Philippiens 4:6-7 ; Psaume 112:7)"
     }
    ]
   },
@@ -54,6 +100,38 @@
     {
      "titre": "Le repos pour le malade et les proches soignants",
      "texte": "Demande à Dieu un vrai repos pour le malade cette nuit, et un soutien pour les proches qui veillent — les nuits blanches, l'épuisement, l'inquiétude. (Psaume 4:9 ; Matthieu 11:28)"
+    },
+    {
+     "titre": "La guérison de chaque organe",
+     "texte": "Nomme chaque partie du corps touchée : le cœur, le sang, les reins, le foie, les poumons, la tête. Demande à Dieu de guérir chacune complètement. Dis : « Guéris-moi, Éternel, et je serai guéri. » (Jérémie 17:14 ; Psaume 103:3)"
+    },
+    {
+     "titre": "La fièvre et le paludisme",
+     "texte": "Prie contre la fièvre, le paludisme et les infections qui frappent les enfants et les adultes. Jésus a menacé la fièvre de la belle-mère de Pierre, et la fièvre l'a quittée. (Luc 4:38-39)"
+    },
+    {
+     "titre": "Les enfants malades",
+     "texte": "Intercède pour les enfants malades et leurs parents angoissés. Comme Jésus a pris la main de la fille de Jaïrus, demande-Lui de relever chaque enfant. (Marc 5:41-42 ; Matthieu 19:14)"
+    },
+    {
+     "titre": "Les femmes enceintes et l'accouchement",
+     "texte": "Prie pour les femmes enceintes, pour une grossesse sans complication et un accouchement sans danger pour la mère et l'enfant. (Ésaïe 66:9 ; Exode 23:25-26)"
+    },
+    {
+     "titre": "Les maladies longues",
+     "texte": "Prie pour ceux qui souffrent depuis longtemps : le diabète, l'hypertension, le cancer, le VIH, la drépanocytose, les douleurs qui ne finissent pas. La femme malade depuis douze ans a été guérie en un instant. (Marc 5:25-29 ; Jean 5:5-9)"
+    },
+    {
+     "titre": "La santé mentale",
+     "texte": "Prie pour ceux dont l'esprit est malade : la dépression, les angoisses, la confusion. Demande à Dieu de guérir leur pensée et de les remettre dans leur bon sens. (Marc 5:15 ; 2 Timothée 1:7)"
+    },
+    {
+     "titre": "Les médicaments efficaces",
+     "texte": "Bénis chaque médicament et chaque traitement au nom de Jésus. Demande que le corps les reçoive bien, sans effets néfastes, et qu'ils accomplissent leur œuvre. (Psaume 41:4 ; 2 Rois 20:7)"
+    },
+    {
+     "titre": "La force de ceux qui veillent",
+     "texte": "Prie pour les proches qui veillent jour et nuit. Que Dieu renouvelle leurs forces, qu'ils montent avec des ailes comme les aigles, qu'ils courent et ne se lassent point. (Ésaïe 40:29-31)"
     }
    ]
   },
@@ -72,6 +150,18 @@
     {
      "titre": "Pardonner dans la maladie",
      "texte": "Dis à Dieu que tu pardonnes ceux qui t'ont abandonné, qui ont parlé négativement sur ton cas, les indifférents. L'amertume dans la maladie est un poids que le corps ne peut pas se permettre. (Éphésiens 4:32)"
+    },
+    {
+     "titre": "Confesser pour être guéri",
+     "texte": "Confesse tes péchés à Dieu, et si tu le peux, à un frère de confiance. Jacques lie la confession et la guérison : priez les uns pour les autres, afin que vous soyez guéris. (Jacques 5:16 ; Psaume 32:3-5)"
+    },
+    {
+     "titre": "Pardonner pour être libre",
+     "texte": "Pardonne à ceux qui t'ont blessé, même s'ils ne le méritent pas. Ne laisse aucune racine d'amertume troubler ton corps et ton âme. (Hébreux 12:15 ; Marc 11:25)"
+    },
+    {
+     "titre": "Prendre soin de son corps",
+     "texte": "Demande pardon si tu as négligé ton corps : l'alcool, le tabac, l'excès, le manque de repos. Ton corps est le temple du Saint-Esprit. (1 Corinthiens 6:19-20)"
     }
    ]
   },
@@ -90,6 +180,14 @@
     {
      "titre": "Arrêter les traitements par mauvaise foi",
      "texte": "Demande à Dieu de te garder de la tentation d'arrêter brutalement les traitements médicaux au nom d'une foi mal comprise. La foi et la médecine peuvent coopérer pour ta guérison. (Colossiens 4:14)"
+    },
+    {
+     "titre": "Ne pas abandonner la prière",
+     "texte": "Prie pour ne pas te décourager quand la guérison tarde. Comme la veuve qui revenait chez le juge, continue de frapper à la porte de Dieu. (Luc 18:1-7 ; Galates 6:9)"
+    },
+    {
+     "titre": "Ne pas accuser un proche",
+     "texte": "Demande à Dieu de te garder d'accuser un membre de ta famille d'être la cause de la maladie. Laisse Dieu révéler et juger. (Jean 9:2-3 ; Romains 12:19)"
     }
    ]
   },
@@ -108,6 +206,18 @@
     {
      "titre": "Tout agent occulte derrière la maladie",
      "texte": "Si cette maladie a une origine spirituelle, par le feu du Saint-Esprit, consume tout autel et tranche tout lien qui l'alimenterait. Déclare que le malade sortira vivant de cette épreuve avec un témoignage. (Jean 11:4 ; Apocalypse 12:11)"
+    },
+    {
+     "titre": "Délier ce que Satan a lié",
+     "texte": "Au nom de Jésus, ordonne à toute force qui lie ce corps de le relâcher, comme Jésus a délivré la femme courbée liée depuis dix-huit ans. (Luc 13:11-16)"
+    },
+    {
+     "titre": "Je ne mourrai pas",
+     "texte": "Déclare sur le malade la parole du psalmiste : « Je ne mourrai pas, je vivrai, et je raconterai les œuvres de l'Éternel. » (Psaume 118:17 ; Psaume 91:16)"
+    },
+    {
+     "titre": "La parole envoyée",
+     "texte": "Proclame la Parole sur le malade. Demande à Dieu d'envoyer Sa parole pour le guérir et le faire échapper de la fosse. (Psaume 107:20 ; Proverbes 4:20-22)"
     }
    ]
   },
@@ -122,6 +232,14 @@
     {
      "titre": "La guérison par anticipation",
      "texte": "Rends grâce à Dieu par la foi pour la guérison que tu ne vois pas encore mais que tu reçois dès maintenant. Sur la croix, c'est déjà accompli. Dis-Lui merci comme si c'était déjà fait. (És 53:5 ; Marc 11:24)"
+    },
+    {
+     "titre": "Bénir avant de voir",
+     "texte": "Bénis l'Éternel et n'oublie aucun de Ses bienfaits : c'est Lui qui guérit toutes tes maladies. Remercie-Le pour chaque petite amélioration. (Psaume 103:2-3)"
+    },
+    {
+     "titre": "Le témoignage qui vient",
+     "texte": "Remercie Dieu à l'avance pour le témoignage que le malade donnera. Comme le lépreux qui revint glorifier Dieu, prépare ton cœur à Lui rendre gloire. (Luc 17:15-16 ; Psaume 30:3)"
     }
    ]
   }
