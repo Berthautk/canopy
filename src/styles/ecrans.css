@@ -1674,3 +1674,20 @@ body.sans-defilement { overflow: hidden; }
 .lecon-priere { display: grid; gap: 12px; }
 .lecon-priere .carte.bloc h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
 .lecon-priere__point { margin-top: 10px; }
+
+/* Fiche de prière (sujet sans enseignement) : une page à part, sombre, qui dit quoi faire */
+.fiche-priere__carte { background: var(--bleu-nuit, #142340); color: #fff; border-radius: 18px; padding: 16px 14px 18px; display: grid; gap: 12px;
+  min-height: calc(100vh - 140px); align-content: start; }
+.fiche-priere__tete { display: grid; grid-template-columns: 84px 1fr; gap: 12px; align-items: center; }
+.fiche-priere__tete img { width: 84px; height: 84px; border-radius: 14px; object-fit: cover; }
+.fiche-priere__tete h2 { margin: 6px 0 2px; color: #fff; font-size: 1.3rem; line-height: 1.2; }
+.fiche-priere__tete p { margin: 0; font-size: .9rem; color: rgba(255,255,255,.78); }
+.fiche-priere__h { margin: 6px 0 0; font-size: 1.05rem; color: #ffe08a; }
+.fiche-priere__pas { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.fiche-priere__pas li { display: grid; grid-template-columns: 32px 1fr; gap: 10px; align-items: start; line-height: 1.45; font-size: 1rem; }
+.fiche-priere__pas b { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--or); color: var(--bleu-nuit); font-family: var(--police-titre); }
+.fiche-priere .demarrer-priere { margin-top: 4px; color: var(--texte); }
+.fiche-priere__contenu { background: rgba(255,255,255,.07); border-radius: 12px; padding: 10px 12px; }
+.fiche-priere__contenu summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; font-weight: 700; color: #ffe08a; }
+.fiche-priere__contenu ul { margin: 4px 0 8px; padding-left: 20px; display: grid; gap: 4px; font-size: .93rem; color: rgba(255,255,255,.9); }
+.fiche-priere__temps-titre { margin: 10px 0 0; font-weight: 700; font-size: .9rem; color: #fff; }

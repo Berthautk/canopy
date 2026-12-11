@@ -38,7 +38,7 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
 
 // Plein écran : un seul sujet à la fois, Précédent / Suivant, et la prière se valide toute seule à la fin.
 // sujets = [{ titre?, texte, phase? }]
-export function PrierPlein({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale }) {
+export function PrierPlein({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement" }) {
   const [i, setI] = useState(0);
   const [reste, setReste] = useState(rythme);
   const [enPause, setEnPause] = useState(false);
@@ -116,7 +116,7 @@ export function PrierPlein({ id, titre, sujets, rythme, avecVoix, fermer, suivan
             <a class="bouton bouton--contour bouton--petit" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
             {partage && <button class="bouton bouton--contour bouton--petit" onClick={() => partager(partage)}><Icone nom="partager" taille={18} /> Partager</button>}
           </div>
-          <button class="lien prier-plein__retour" onClick={fermer}>Revenir à l'enseignement</button>
+          <button class="lien prier-plein__retour" onClick={fermer}>{retour}</button>
         </div>
       )}
 
