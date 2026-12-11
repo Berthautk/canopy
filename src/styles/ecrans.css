@@ -1606,10 +1606,10 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 
 /* Page d'un sujet de prière : 1 Comprendre, 2 Prier, 3 Terminer. */
 .theme-page__resume { margin: 12px 4px 8px; color: var(--texte-doux); font-size: .95rem; }
-.theme-plan { position: sticky; top: 0; z-index: 3; display: flex; gap: 6px; padding: 8px 0; background: var(--fond); }
+.theme-plan { position: sticky; top: var(--haut-entete, 0px); z-index: 3; display: flex; gap: 6px; padding: 8px 0; background: var(--fond); }
 .theme-plan__pas { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 6px; border-radius: 999px; border: 1px solid var(--bord); background: var(--surface); color: var(--texte); font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; }
 .theme-plan__pas b { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--or); color: #142340; font-size: .78rem; flex: none; }
-.theme-etape { margin-top: 18px; scroll-margin-top: 60px; }
+.theme-etape { margin-top: 18px; scroll-margin-top: calc(var(--haut-entete, 0px) + 62px); }
 .theme-etape__titre { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; margin: 0 4px 10px; }
 .theme-etape__num { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--bleu-nuit); color: #fff; font-size: .95rem; flex: none; }
 .theme-etape__corps > p:first-child { margin-top: 0; }

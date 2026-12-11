@@ -1,6 +1,6 @@
 import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
-import { useState } from 'preact/hooks';
+import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { CarteVerset, usePassage, cheminLire } from '../../composants/Verset.jsx';
 import { ecrireReference } from '../../bible/references.js';
@@ -265,6 +265,19 @@ function CarteTheme({ p, lien }) {
   );
 }
 
+// La barre « 1 Comprendre · 2 Prier · 3 Terminer » reste visible juste sous l'en-tête, quelle que soit sa hauteur.
+function useHauteurEntete() {
+  useEffect(() => {
+    const e = document.querySelector('.entete');
+    if (!e) return;
+    const poser = () => document.documentElement.style.setProperty('--haut-entete', e.offsetHeight + 'px');
+    poser();
+    const r = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(poser) : null;
+    r?.observe(e);
+    return () => r?.disconnect();
+  }, []);
+}
+
 // Une fiche de combat dans une liste : la même carte que les autres sujets de prière.
 function CarteCombat({ c }) {
   return (
@@ -314,6 +327,7 @@ export function ThemePriere({ id, guide }) {
   const p0 = PRIERES.find((x) => x.id === id);
   // Bulletins adaptables : le nom de la ville ou de la localité remplace « {lieu} » dans les sujets.
   const [lieu, setLieu] = useState(() => { try { return localStorage.getItem('yeshaya:lieu-' + id) || ''; } catch { return ''; } });
+  useHauteurEntete();
   if (!p0) return <div class="page"><p class="ligne__desc">Thème introuvable.</p></div>;
   const nomLieu = lieu.trim() || 'notre ville';
   const p = p0.lieu_modifiable ? JSON.parse(JSON.stringify(p0).replaceAll('{lieu}', JSON.stringify(nomLieu).slice(1, -1))) : p0;
@@ -330,7 +344,7 @@ export function ThemePriere({ id, guide }) {
         <img src={p.image} alt="" />
         <div class="theme-hero__texte"><span class="pastille pastille--or">{p.categorie}</span><h2>{p.titre}</h2></div>
       </div>
-      <p class="theme-page__resume">{sansPrefixe(p.resume)}</p>
+      {!norme(p.titre).includes(norme(sansPrefixe(p.resume))) && <p class="theme-page__resume">{sansPrefixe(p.resume)}</p>}
       <nav class="theme-plan" aria-label="Plan de la page">
         {etapes.map(([ancre, nom], k) => <button class="theme-plan__pas" onClick={() => allerA(ancre)}><b>{k + 1}</b> {nom}</button>)}
       </nav>
@@ -379,7 +393,7 @@ export function ThemePriere({ id, guide }) {
           titre: p.phases ? `Temps ${t.j + 1} sur ${temps.length} · ${t.titre}` : t.titre, icone: 'priere',
           contenu: (ouvrirSuivant) => <>
             {p.phases && <GuidePhase num={t.num} />}
-            <SujetsUnParUn sujets={t.sujets} voixId={p.phases ? `${p.id}-ph${t.j}` : p.id} intro={t.titre + '.'} />
+            <SujetsUnParUn sujets={t.sujets} voixId={p.phases ? `${p.id}-ph${t.j}` : p.id} intro={t.titre + '.'} libelle={p.phases ? 'Écouter seulement ce temps' : 'Écouter à partir de ce sujet'} />
             {ouvrirSuivant && <button class="bouton bouton--contour theme-etape__suivant" onClick={ouvrirSuivant}>Passer au temps {t.j + 2} : {temps[t.j + 1].titre} <Icone nom="chevron" taille={18} /></button>}
           </> }))} />
         {p.priere && <section class="carte bloc priere-modele"><h3><span class="ligne__icone"><Icone nom="priere" /></span> Prière</h3><p><em>{p.priere}</em></p></section>}
@@ -406,6 +420,7 @@ export function ThemePriere({ id, guide }) {
 // Fiche de combat spirituel : le même plan qu'un sujet de prière (Comprendre, Prier, Terminer).
 export function FicheCombat({ id, guide }) {
   const c = COMBAT.find((x) => x.id === id);
+  useHauteurEntete();
   if (!c) return <div class="page"><p class="ligne__desc">Fiche introuvable.</p></div>;
   const comprendre = !!(c.introduction || c.versets.length);
   const i = COMBAT.indexOf(c), suivant = COMBAT[i + 1] || null;
