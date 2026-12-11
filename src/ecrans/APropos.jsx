@@ -40,6 +40,15 @@ export function APropos() {
         </div>
       </section>
 
+      <h2 class="titre-section">Pour qui est Yeshaya ?</h2>
+      <section class="carte apropos__texte">
+        <p>Yeshaya est un outil d'évangélisation, d'affermissement et d'accompagnement des nouveaux convertis.
+          Il aide chaque croyant à grandir dans la foi.</p>
+        <p>Yeshaya ne fait pas le travail à votre place. Il ne convient pas à celui qui attend qu'on lui mâche tout.
+          Il demande de lire, d'écouter, de prier et de mettre en pratique, un peu chaque jour.</p>
+        <p>Si vous voulez développer votre relation avec Dieu et vous y engager, Yeshaya va vous aider.</p>
+      </section>
+
       <h2 class="titre-section titre-orne">Nos 5 engagements</h2>
       <ol class="engagements">
         {ENGAGEMENTS.map(([icone, titre, texte, image], i) => (

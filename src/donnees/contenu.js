@@ -4,7 +4,7 @@ import { urlAudio } from './config.js';
 // Ces fichiers ne contiennent que des RÉFÉRENCES bibliques : le texte est toujours lu dans la Bible LSG 1910.
 import INDEX_ENSEIGNEMENTS from 'virtual:enseignements-index';
 // Les enseignements ne sont pas chargés ici (voir INDEX_ENSEIGNEMENTS et chargerEnseignement) : seuls les autres contenus le sont.
-const fichiers = import.meta.glob(['/content/**/*.json', '!/content/_modeles/**', '!/content/enseignements/**', '!/content/orizon/**', '!/content/programmes/**', '!/content/accompagnement/**', '!/content/islam/**'], { eager: true, import: 'default' });
+const fichiers = import.meta.glob(['/content/**/*.json', '!/content/_modeles/**', '!/content/enseignements/**', '!/content/orizon/**', '!/content/programmes/**', '!/content/accompagnement/**', '!/content/islam/**', '!/content/prieres-lecons/**'], { eager: true, import: 'default' });
 const corpsEnseignements = import.meta.glob('/content/enseignements/**/*.json', { import: 'default' });   // un fichier séparé par enseignement
 const dossier = (d) => Object.entries(fichiers).filter(([k]) => k.startsWith(`/content/${d}/`)).map(([, v]) => v);
 
@@ -19,6 +19,10 @@ export const ENSEIGNEMENTS = [...INDEX_ENSEIGNEMENTS].filter((e) => !e.exemple).
 export const AUTEURS = fichiers['/content/auteurs.json']?.auteurs ?? [];
 const parOrdre = (a, b) => (a.ordre ?? 99) - (b.ordre ?? 99) || a.titre.localeCompare(b.titre);
 export const PRIERES = dossier('prieres').sort(parOrdre);
+// Enseignement complet d'un sujet de prière (modèle UB David), chargé seulement à l'ouverture du sujet.
+const corpsLeconsPriere = import.meta.glob('/content/prieres-lecons/*.json', { import: 'default' });
+export const A_UNE_LECON = new Set(Object.keys(corpsLeconsPriere).map((k) => k.split('/').pop().replace('.json', '')));
+export const chargerLeconPriere = (id) => (corpsLeconsPriere[`/content/prieres-lecons/${id}.json`]?.() ?? Promise.resolve(null));
 export const NOUVEAU_CONVERTI = dossier('nouveau-converti').sort((a, b) => a.jour - b.jour);
 export const EVANGELISATION = dossier('evangelisation').sort(parOrdre);
 export const DIALOGUES = dossier('dialogues').sort(parOrdre);

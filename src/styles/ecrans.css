@@ -605,7 +605,7 @@
 .suivi__lu { color: var(--mot-lu, #ffe08a); }
 :root[data-theme='clair'] .priere-guidee .suivi__lu { color: #ffe08a; }
 .suivi__encours { color: #fff; background: rgba(224,179,36,.22); border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0 2px; }
-.suivi__avenir { color: rgba(255,255,255,.45); }
+.suivi__avenir { color: rgba(255,255,255,.78); }
 .suivi__mot { background: var(--mot-fond, #e0b324); color: var(--mot-texte, #142340); border-radius: 4px; padding: 0 2px; }
 .suivi--verset { font-family: var(--police-verset, serif); font-style: italic; }
 
@@ -613,7 +613,7 @@
 
 /* Mot prononcé, coloré partout où l'on écoute (voir src/audio/surlignage.js) */
 ::highlight(voix-mot) { background-color: var(--mot-fond, #E0B324); color: var(--mot-texte, #142340); }
-::highlight(voix-lu) { color: var(--mot-lu, #9A7408); }
+/* Les mots déjà lus gardent la couleur normale du texte : seul le mot prononcé est surligné, pour rester lisible. */
 .couleurs-mot { display: flex; gap: 8px; flex-wrap: wrap; }
 .couleurs-mot button { min-width: 58px; min-height: 40px; border-radius: 20px; font-size: .8rem; font-weight: 600; border: 2px solid transparent; display: grid; place-items: center; }
 .couleurs-mot button[aria-pressed='true'] { border-color: var(--titre); box-shadow: 0 0 0 2px var(--surface) inset; }
@@ -1623,3 +1623,52 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .theme-page__retour { display: block; text-align: center; margin: 14px 0 4px; }
 
 .theme__emoji { width: 92px; height: 92px; flex: none; border-radius: 16px; display: grid; place-items: center; font-size: 2.4rem; background: linear-gradient(160deg, var(--bleu-nuit), #2c3e63); }
+
+/* ===== Prière : « Prions maintenant » puis un sujet à la fois, en plein écran ===== */
+body.sans-defilement { overflow: hidden; }
+.demarrer-priere { margin-top: 18px; padding: 18px 16px; border: 2px solid var(--or); display: grid; gap: 12px; }
+.demarrer-priere h3 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 1.25rem; color: var(--titre); }
+.demarrer-priere h3 svg { color: var(--or-fonce); }
+.demarrer-priere__appel { margin: 0; line-height: 1.6; font-size: 1rem; }
+.demarrer-priere__etiq { margin: 4px 0 0; font-weight: 700; font-size: .92rem; color: var(--titre); }
+.demarrer-priere .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.demarrer-priere .chip { min-height: 44px; padding: 6px 4px; text-align: center; font-size: .9rem; line-height: 1.2; }
+.demarrer-priere__voix { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1.5px solid var(--bord); background: var(--surface); color: var(--titre); font: inherit; font-size: .95rem; text-align: left; cursor: pointer; }
+.demarrer-priere__voix--oui { border-color: var(--or); }
+.demarrer-priere__voix svg { color: var(--or-fonce); flex: none; }
+.demarrer-priere__go { width: 100%; min-height: 56px; font-size: 1.02rem; justify-content: center; }
+
+.prier-plein { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: var(--bleu-nuit, #142340); color: #fff;
+  padding: calc(10px + env(safe-area-inset-top)) 16px calc(14px + env(safe-area-inset-bottom)); max-width: 560px; margin: 0 auto; }
+.prier-plein__tete { display: flex; align-items: center; gap: 10px; }
+.prier-plein__titre { flex: 1; font-weight: 700; font-size: .95rem; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.prier-plein__quitter { display: flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: 20px; border: 1.5px solid rgba(255,255,255,.4); background: transparent; color: #fff; font: inherit; font-size: .9rem; cursor: pointer; }
+.prier-plein__progres { height: 6px; border-radius: 3px; background: rgba(255,255,255,.15); margin: 12px 0 4px; overflow: hidden; }
+.prier-plein__progres span { display: block; height: 100%; background: var(--or); transition: width .3s; }
+.prier-plein__corps { flex: 1; overflow-y: auto; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 12px 2px; }
+.prier-plein__etape { margin: 0; color: var(--or); font-weight: 700; font-size: .9rem; letter-spacing: .02em; }
+.prier-plein__phase { margin: 0; font-style: italic; opacity: .8; line-height: 1.5; }
+.prier-plein__corps h2 { margin: 0; color: #fff; font-size: 1.5rem; line-height: 1.25; }
+.prier-plein__texte { margin: 0; font-size: 1.2rem; line-height: 1.65; color: #fff; }
+.prier-plein__texte a, .prier-plein__phase a { color: #ffe08a; }
+.prier-plein__consigne { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 8px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.08); font-size: .95rem; }
+.prier-plein__consigne span { display: inline-flex; align-items: center; gap: 6px; }
+.prier-plein__consigne .lien { color: #ffe08a; font-weight: 700; min-height: 36px; }
+.prier-plein__minuteur { display: block !important; width: 100%; height: 6px; border-radius: 3px; background: rgba(255,255,255,.15); overflow: hidden; }
+.prier-plein__minuteur i { display: block; height: 100%; background: #ffe08a; transition: width 1s linear; }
+.prier-plein__commandes { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; padding-top: 10px; }
+.prier-plein__commandes .bouton { min-height: 56px; justify-content: center; font-size: 1.05rem; }
+.prier-plein__commandes .bouton--contour { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
+.prier-plein__commandes .bouton--contour:disabled { opacity: .35; }
+.prier-plein__fin { align-items: center; text-align: center; }
+.prier-plein__amen { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; background: var(--or); color: var(--bleu-nuit, #142340); }
+.prier-plein__priere { margin: 0; opacity: .85; line-height: 1.6; }
+.prier-plein__large { width: 100%; min-height: 56px; justify-content: center; margin-top: 8px; }
+.prier-plein__petits { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.prier-plein__petits .bouton--contour { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
+.prier-plein__retour { color: #ffe08a; margin-top: 4px; }
+
+/* Enseignement d'un sujet de prière */
+.lecon-priere { display: grid; gap: 12px; }
+.lecon-priere .carte.bloc h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+.lecon-priere__point { margin-top: 10px; }

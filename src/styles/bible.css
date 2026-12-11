@@ -285,3 +285,6 @@ button.selecteur { font: inherit; cursor: pointer; }
 .plan2__avance h3 { margin: 0 0 4px; font-family: var(--police-titre); color: var(--titre); }
 .plan2__avance-boutons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .plan2__avance-boutons .bouton { flex: 1 1 30%; min-width: 0; text-align: center; }
+
+/* Verset surligné : fond pâle, donc texte toujours foncé, même en thème sombre (sinon texte clair sur fond clair). */
+.v--surligne, .v--surligne .v__n { color: #1d2333 !important; }

@@ -7,18 +7,16 @@ import { ecrireReference } from '../../bible/references.js';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
-import { SujetsACocher, GuidePhase, blocsSujets } from './Veille.jsx';
-import { SujetsUnParUn } from './SujetsUnParUn.jsx';
+import { SujetsACocher, blocsSujets } from './Veille.jsx';
 import { ChampPrier } from './Mesure.jsx';
-import { Accordeon } from '../../composants/Accordeon.jsx';
-import { PriereGuidee } from '../../composants/PriereGuidee.jsx';
 import { SerieDeVeilles, SemaineDePriere, PrierEnsemble, MesDernieresNotes } from './Veille.jsx';
 import { lireEnCours } from '../../donnees/veilleEnCours.js';
 import { statistiques } from '../../donnees/priere.js';
 import { CYCLE_VEILLES } from '../../donnees/contenu.js';
 import { jourDuCycle } from '../../donnees/veilles.js';
-import { BarreEcoute } from '../../composants/Ecouter.jsx';
-import { PRIERES, COMBAT, VEILLES, AUDIOS, veilleDuMoment } from '../../donnees/contenu.js';
+import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
+import { PRIERES, COMBAT, VEILLES, AUDIOS, veilleDuMoment, A_UNE_LECON, chargerLeconPriere } from '../../donnees/contenu.js';
+import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
 import { aiPrie, noterPriere, journal } from '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
@@ -241,6 +239,7 @@ export function BesoinPriere({ id }) {
 const sansPrefixe = (t) => (t || '').replace(/^Sujets de prière( pour)?\s*:\s*/i, '').replace(/,? en suivant le Notre Père\.?$/i, '').replace(/^./, (c) => c.toUpperCase());
 const contenuDe = (p) => {
   const n = p.phases ? p.phases.reduce((a, ph) => a + ph.sujets.length, 0) : (p.sujets || []).length;
+  if (A_UNE_LECON.has(p.id)) return `Enseignement et prière · ${n} sujets`;
   return [p.enseignement && 'Enseignement', p.phases ? p.phases.length + ' temps de prière' : n + ' sujets de prière'].filter(Boolean).join(' · ');
 };
 const norme = (t) => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -304,22 +303,6 @@ function PassageCite({ reference }) {
   );
 }
 
-function PiedPriere({ id, titre, texte, chemin }) {
-  const fois = useSignal(aiPrie)[id] || [];
-  return (
-    <>
-      <button class="bouton bouton--or j-ai-prie" onClick={() => { noterPriere(id); notifier('Merci ! Dieu entend ta prière.'); }}>
-        <Icone nom="verifie" taille={20} /> J'ai prié</button>
-      <p class="ligne__desc" style="text-align:center;margin-top:6px">
-        {fois.length ? `Tu as prié pour ce sujet ${fois.length} fois. La dernière fois : ${new Date(fois[fois.length - 1]).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}.` : 'Prends le temps de prier, à ton rythme.'}
-      </p>
-      <div class="verset__actions" style="justify-content:center;margin-top:10px">
-        <a class="bouton bouton--contour bouton--petit" href="#/priere/journal?nouveau=1"><Icone nom="note" taille={18} /> Ajouter à mon journal</a>
-        <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre, texte, chemin })}><Icone nom="partager" taille={18} /> Partager</button>
-      </div>
-    </>
-  );
-}
 
 // Écran 4 : page d'un sujet de prière. Toujours le même plan, quel que soit le sujet :
 // 1. Comprendre (l'enseignement, puis les passages qu'il annonce), 2. Prier (temps après temps), 3. Terminer.
@@ -327,32 +310,44 @@ export function ThemePriere({ id, guide }) {
   const p0 = PRIERES.find((x) => x.id === id);
   // Bulletins adaptables : le nom de la ville ou de la localité remplace « {lieu} » dans les sujets.
   const [lieu, setLieu] = useState(() => { try { return localStorage.getItem('yeshaya:lieu-' + id) || ''; } catch { return ''; } });
+  const [priere, setPriere] = useState(null);            // { rythme, avecVoix } quand l'écran de prière est ouvert
+  const [lecon, setLecon] = useState(null);
   useHauteurEntete();
+  useEffect(() => {
+    setLecon(null); setPriere(null);
+    if (!A_UNE_LECON.has(id)) return;
+    let actif = true;
+    chargerLeconPriere(id).then((l) => actif && setLecon(l)).catch(() => {});
+    return () => { actif = false; };
+  }, [id]);
+  useEffect(() => { if (guide && p0) setPriere({ rythme: 60, avecVoix: true }); }, [id]);
   if (!p0) return <div class="page"><p class="ligne__desc">Thème introuvable.</p></div>;
   const nomLieu = lieu.trim() || 'notre ville';
   const p = p0.lieu_modifiable ? JSON.parse(JSON.stringify(p0).replaceAll('{lieu}', JSON.stringify(nomLieu).slice(1, -1))) : p0;
   const piste = AUDIOS[p.id];
-  const tous = p.phases ? p.phases.flatMap((ph) => ph.sujets) : p.sujets || [];
-  const comprendre = !!(p.enseignement || piste || p.versets?.length || p.enseignement_lie || p.chaine);
+  const sujets = p.phases ? p.phases.flatMap((ph) => ph.sujets.map((x) => ({ ...x, phase: `Temps ${ph.num || ''} · ${ph.titre}`.replace('Temps  · ', '') }))) : p.sujets || [];
+  const aLecon = A_UNE_LECON.has(id);
+  const comprendre = aLecon || !!(p.enseignement || piste || p.versets?.length || p.enseignement_lie || p.chaine);
   const memes = PRIERES.filter((x) => x.categorie === p0.categorie), suivant = memes[memes.indexOf(p0) + 1] || null;
-  const temps = p.phases ? p.phases.map((ph, j) => ({ titre: ph.titre, sujets: ph.sujets, num: ph.num, j })) : [{ titre: 'Les ' + tous.length + ' sujets de prière', sujets: tous, j: 0 }];
-  const etapes = [comprendre && ['t-comprendre', 'Comprendre'], ['t-prier', 'Prier'], ['t-terminer', 'Terminer']].filter(Boolean);
+  const nom = p.nom_court || p.titre;
+  const etapes = [comprendre && ['t-comprendre', 'Enseignement'], ['t-prier', 'Prière']].filter(Boolean);
   const allerA = (ancre) => document.getElementById(ancre)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   return (
     <div class="page theme-page">
       <div class="theme-hero">
         <img src={p.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{p.categorie}</span><h2>{p.titre}</h2></div>
+        <div class="theme-hero__texte"><span class="pastille pastille--or">{comprendre ? 'Enseignement et prière' : 'Prière'}{aLecon && lecon?.lecture_minutes ? ` · ${lecon.lecture_minutes} min` : ''}</span><h2>{p.titre}</h2></div>
       </div>
       {!norme(p.titre).includes(norme(sansPrefixe(p.resume))) && <p class="theme-page__resume">{sansPrefixe(p.resume)}</p>}
-      <nav class="theme-plan" aria-label="Plan de la page">
-        {etapes.map(([ancre, nom], k) => <button class="theme-plan__pas" onClick={() => allerA(ancre)}><b>{k + 1}</b> {nom}</button>)}
-      </nav>
+      {etapes.length > 1 && <nav class="theme-plan" aria-label="Plan de la page">
+        {etapes.map(([ancre, n], k) => <button class="theme-plan__pas" onClick={() => allerA(ancre)}><b>{k + 1}</b> {n}</button>)}
+      </nav>}
       {p.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
 
-      {comprendre && (
+      {aLecon && <section id="t-comprendre" class="theme-etape">{lecon ? <LeconPriere id={id} l={lecon} titre={p.titre} /> : <p class="verset__attente">Chargement de l'enseignement…</p>}</section>}
+      {!aLecon && comprendre && (
         <section id="t-comprendre" class="theme-etape">
-          <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Comprendre</h2>
+          <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Enseignement</h2>
           <div class="carte bloc theme-etape__corps">
             {p.enseignement && <p><TexteRefs texte={p.enseignement} /></p>}
             {p.versets?.length > 0 && <>
@@ -379,30 +374,13 @@ export function ThemePriere({ id, guide }) {
       )}
 
       <section id="t-prier" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">{comprendre ? 2 : 1}</span> Prier</h2>
         {p0.lieu_modifiable && <section class="carte bloc lieu-priere">
           <label class="ligne__titre" for="lieu">Pour quelle ville ou localité pries-tu ?</label>
           <input id="lieu" class="champ" value={lieu} maxLength={60} placeholder="Ex. : Bafoussam, Douala, mon quartier…" onInput={(e) => { const v = e.currentTarget.value; setLieu(v); try { localStorage.setItem('yeshaya:lieu-' + id, v); } catch {} }} />
           <p class="ligne__desc" style="margin:6px 0 0">Le nom sera repris dans chaque sujet de prière{lieu.trim() ? ` : « ${nomLieu} »` : ''}.</p>
         </section>}
-        <p class="guide-phase"><Icone nom="info" taille={18} /><span>{p.phases
-          ? <>Cette prière se fait en <b>{p.phases.length} temps</b>, dans l'ordre du <b>Notre Père</b> (Matthieu 6:9-13). Ouvre le temps 1, prie chaque sujet, puis passe au temps suivant.</>
-          : <>Prie les <b>{tous.length} sujets</b> un par un : lis la consigne, prie avec tes mots, puis touche la flèche.</>}</span></p>
-        <PriereGuidee auto={guide} id={p.id} titre={p.titre} introduction={p.enseignement} etapes={temps.map((t) => ({ titre: t.titre, sujets: t.sujets }))} />
-        <Accordeon ouvert={p.phases ? null : 0} mention="Touche pour prier" volets={temps.map((t) => ({ id: t.j,
-          titre: p.phases ? `Temps ${t.j + 1} sur ${temps.length} · ${t.titre}` : t.titre, icone: 'priere',
-          contenu: (ouvrirSuivant) => <>
-            {p.phases && <GuidePhase num={t.num} />}
-            <SujetsUnParUn sujets={t.sujets} voixId={p.phases ? `${p.id}-ph${t.j}` : p.id} intro={t.titre + '.'} libelle={p.phases ? 'Écouter seulement ce temps' : 'Écouter à partir de ce sujet'} />
-            {ouvrirSuivant && <button class="bouton bouton--contour theme-etape__suivant" onClick={ouvrirSuivant}>Passer au temps {t.j + 2} : {temps[t.j + 1].titre} <Icone nom="chevron" taille={18} /></button>}
-          </> }))} />
-        {p.priere && <section class="carte bloc priere-modele"><h3><span class="ligne__icone"><Icone nom="priere" /></span> Prière</h3><p><em>{p.priere}</em></p></section>}
-      </section>
-
-      <section id="t-terminer" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">{etapes.length}</span> Terminer</h2>
-        <PiedPriere id={p.id} titre={p.titre} chemin={'priere/theme/' + p.id}
-          texte={`Prions ensemble : ${p.titre}\n\n${tous.slice(0, 8).map((s) => '• ' + (s.titre || s.texte)).join('\n')}`} />
+        <DemarrerPriere sujets={sujets} ouvrir={setPriere}
+          appel={lecon?.appel || (p.phases ? `Cette prière se fait en ${p.phases.length} temps, dans l'ordre du Notre Père (Matthieu 6:9-13). Un sujet s'affiche à la fois.` : 'Un sujet s\'affiche à la fois. Lis-le, prie avec tes propres mots, puis passe au suivant.')} />
       </section>
 
       {suivant && <a class="carte ligne theme-suivant" href={'#/priere/theme/' + suivant.id}>
@@ -413,6 +391,51 @@ export function ThemePriere({ id, guide }) {
       </a>}
       <a class="lien theme-page__retour" href="#/priere/section/themes">Voir tous les sujets de prière</a>
       {p.source && <p class="source-mention">Source : {p.auteur}</p>}
+      {priere && <PrierPlein id={p.id} titre={nom} sujets={sujets} rythme={priere.rythme} avecVoix={priere.avecVoix} priereFinale={p.priere}
+        fermer={() => setPriere(null)} suivant={suivant && { titre: suivant.nom_court || suivant.titre, lien: '#/priere/theme/' + suivant.id }}
+        partage={{ titre: p.titre, chemin: 'priere/theme/' + p.id, texte: `Prions ensemble : ${p.titre}\n\n${sujets.slice(0, 8).map((x) => '• ' + (x.titre || x.texte)).join('\n')}` }} />}
+    </div>
+  );
+}
+
+// L'enseignement d'un sujet de prière, sur le modèle UB David : objectifs, introduction, points numérotés,
+// les versets dans le fil du texte. On peut l'écouter. Aucun sujet de prière ici : ils viennent ensuite, un par un.
+function planLecon(l, titre) {
+  const blocs = [], pos = {};
+  const ajout = (cle, b) => { pos[cle] = blocs.length; blocs.push(b); };
+  ajout('titre', { texte: titre + '.' });
+  if (l.objectifs?.length) ajout('objectifs', { texte: 'Dans cet enseignement, tu vas apprendre. ' + l.objectifs.join(' ') });
+  if (l.introduction) ajout('intro', { texte: l.introduction });
+  l.sections.forEach((s, i) => {
+    ajout(`s${i}`, { texte: `Point ${s.numero}. ${s.titre}` });
+    s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || b.sous_titre + '.' }));
+  });
+  if (l.appel) ajout('appel', { texte: l.appel });
+  return { blocs, pos };
+}
+function LeconPriere({ id, l, titre }) {
+  const va = useVoixActive(id + '-lecon');
+  const { blocs, pos } = planLecon(l, titre);
+  return (
+    <div class="lecon-priere">
+      <BarreEcoute id={id + '-lecon'} blocs={blocs} titre="Écouter l'enseignement" />
+      {l.objectifs?.length > 0 && (
+        <section class="carte bloc" {...va(pos.objectifs)}><h3><span class="ligne__icone"><Icone nom="cible" /></span> Dans cet enseignement, tu vas apprendre</h3>
+          <ul class="objectifs">{l.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
+      )}
+      {l.introduction && <section class="carte bloc ens-intro" {...va(pos.intro)}><h3><span class="ligne__icone"><Icone nom="info" /></span> Introduction</h3>
+        {l.introduction.split('\n\n').map((t) => <p><TexteRefs texte={t} /></p>)}</section>}
+      {l.sections.map((s, i) => (
+        <section class="section-ens lecon-priere__point">
+          <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{s.titre}</h2>
+          {s.blocs.map((b, j) => {
+            const attr = va(pos[`s${i}b${j}`]);
+            return b.verset ? <div {...attr}><CarteVerset reference={b.verset} /></div>
+              : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
+              : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
+          })}
+        </section>
+      ))}
     </div>
   );
 }
@@ -420,11 +443,13 @@ export function ThemePriere({ id, guide }) {
 // Fiche de combat spirituel : le même plan qu'un sujet de prière (Comprendre, Prier, Terminer).
 export function FicheCombat({ id, guide }) {
   const c = COMBAT.find((x) => x.id === id);
+  const [priere, setPriere] = useState(null);
   useHauteurEntete();
+  useEffect(() => { setPriere(guide && c ? { rythme: 60, avecVoix: true } : null); }, [id]);
   if (!c) return <div class="page"><p class="ligne__desc">Fiche introuvable.</p></div>;
   const comprendre = !!(c.introduction || c.versets.length);
   const i = COMBAT.indexOf(c), suivant = COMBAT[i + 1] || null;
-  const etapes = [comprendre && ['c-comprendre', 'Comprendre'], ['c-prier', 'Prier'], ['c-terminer', 'Terminer']].filter(Boolean);
+  const etapes = [comprendre && ['c-comprendre', 'Enseignement'], ['c-prier', 'Prière']].filter(Boolean);
   const allerA = (ancre) => document.getElementById(ancre)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   return (
     <div class="page theme-page">
@@ -434,7 +459,7 @@ export function FicheCombat({ id, guide }) {
       </nav>
       {comprendre && (
         <section id="c-comprendre" class="theme-etape">
-          <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Comprendre</h2>
+          <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Enseignement</h2>
           <div class="carte bloc theme-etape__corps">
             {c.introduction && <p><TexteRefs texte={c.introduction} /></p>}
             {c.versets.length > 0 && <><p class="theme-etape__intertitre">Ce que dit la Bible</p>{c.versets.map((r) => <PassageCite reference={r} />)}</>}
@@ -442,15 +467,8 @@ export function FicheCombat({ id, guide }) {
         </section>
       )}
       <section id="c-prier" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">{comprendre ? 2 : 1}</span> Prier</h2>
-        <p class="guide-phase"><Icone nom="info" taille={18} /><span>Prie les <b>{c.sujets.length} sujets</b> un par un, avec foi, à voix haute si possible. Remplace « [...] » par les noms des personnes concernées.</span></p>
-        <PriereGuidee auto={guide} id={c.id} titre={c.titre} introduction={c.introduction} etapes={[{ titre: c.titre, sujets: c.sujets }]} />
-        <Accordeon ouvert={0} mention="Touche pour prier" volets={[{ id: 0, titre: 'Les ' + c.sujets.length + ' sujets de prière', icone: 'priere',
-          contenu: <SujetsUnParUn sujets={c.sujets} voixId={c.id} intro={c.titre + '.'} /> }]} />
-      </section>
-      <section id="c-terminer" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">{etapes.length}</span> Terminer</h2>
-        <PiedPriere id={c.id} titre={c.titre} chemin={'priere/combat/' + c.id} texte={`${c.titre}\n\n${c.sujets.slice(0, 6).map((s, i) => `${i + 1}. ${s.texte}`).join('\n')}`} />
+        <DemarrerPriere sujets={c.sujets} ouvrir={setPriere}
+          appel="Prie chaque sujet avec foi, à voix haute si possible. Remplace « [...] » par les noms des personnes concernées. Un sujet s'affiche à la fois." />
       </section>
       {suivant && <a class="carte ligne theme-suivant" href={'#/priere/combat/' + suivant.id}>
         <span class="ligne__icone" aria-hidden="true">{suivant.emoji}</span>
@@ -460,6 +478,9 @@ export function FicheCombat({ id, guide }) {
       </a>}
       <a class="lien theme-page__retour" href="#/priere/section/combat">Voir toutes les fiches de combat</a>
       <p class="source-mention">{c.source || 'Source : ' + c.auteur}</p>
+      {priere && <PrierPlein id={c.id} titre={c.titre} sujets={c.sujets} rythme={priere.rythme} avecVoix={priere.avecVoix} fermer={() => setPriere(null)}
+        suivant={suivant && { titre: suivant.titre, lien: '#/priere/combat/' + suivant.id }}
+        partage={{ titre: c.titre, chemin: 'priere/combat/' + c.id, texte: `${c.titre}\n\n${c.sujets.slice(0, 6).map((x, k) => `${k + 1}. ${x.texte}`).join('\n')}` }} />}
     </div>
   );
 }

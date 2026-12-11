@@ -200,7 +200,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
           if (!t) return null;
           const v = i + 1, k = cleVerset(code, c, v), an = notes[k] || {};
           return (
-            <p id={'v' + v} {...va(v)} class={'v' + (sels.includes(v) ? ' v--sel' : '')} style={an.couleur ? { background: COULEURS[an.couleur] } : undefined}
+            <p id={'v' + v} {...va(v)} class={'v' + (sels.includes(v) ? ' v--sel' : '') + (an.couleur ? ' v--surligne' : '')} style={an.couleur ? { background: COULEURS[an.couleur] } : undefined}
               onClick={() => { if (appui.current === 'fait') { appui.current = null; return; } basculer(v); setPalette(false); setNote(null); }}
               onTouchStart={() => debutAppui(v)} onTouchEnd={finAppui} onTouchMove={finAppui}
               role="button" tabIndex={0} aria-pressed={sels.includes(v)} onKeyDown={(e) => e.key === 'Enter' && basculer(v)}>
