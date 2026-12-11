@@ -5,8 +5,22 @@
  "titre": "Mariés avec enfants",
  "nom_court": "Mariés avec enfants",
  "image": "/assets/priere/priere-en-famille.webp",
- "resume": "Sujets de prière pour : mariés avec enfants, en suivant le Notre Père.",
+ "resume": "Le foyer comme lieu de service, garder le couple vivant, éduquer avec amour, puis prier en famille.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Père de qui toute famille tire son nom",
+     "texte": "Adore Dieu, le Père de qui toute famille dans les cieux et sur la terre tire son nom. (Éphésiens 3:14-15)"
+    },
+    {
+     "titre": "Celui qui bâtit la maison",
+     "texte": "Bénis l'Éternel, car si l'Éternel ne bâtit la maison, ceux qui la bâtissent travaillent en vain. (Psaume 127:1)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -36,6 +50,14 @@
     {
      "titre": "Sa volonté dans l'éducation",
      "texte": "Demande à Dieu de te donner la sagesse d'élever tes enfants selon Ses principes. Que tu sois un canal de Sa volonté et non un obstacle à elle. (Éphésiens 6:4 ; 2 Corinthiens 12:9)"
+    },
+    {
+     "titre": "Moi et ma maison",
+     "texte": "Déclare avec Josué : « Moi et ma maison, nous servirons l'Éternel. » Demande que ta maison soit un lieu où Dieu est connu et servi. (Josué 24:15 ; Actes 10:2)"
+    },
+    {
+     "titre": "Le couple avant tout",
+     "texte": "Prie pour que ton couple reste vivant au milieu des enfants : du temps à deux, de la tendresse, des paroles de reconnaissance. (Genèse 2:24 ; Ecclésiaste 9:9)"
     }
    ]
   },
@@ -54,6 +76,14 @@
     {
      "titre": "La santé de chaque membre de la famille",
      "texte": "Intercède pour la santé de ton conjoint et de chaque enfant. Nomme toute fragilité connue. Demande à Dieu de garder chacun en bonne santé. (Exode 23:25 ; 3 Jean 1:2)"
+    },
+    {
+     "titre": "La sagesse pour éduquer",
+     "texte": "Demande à Dieu la sagesse pour corriger avec justice et amour, sans irriter ni décourager tes enfants. (Proverbes 22:6 ; Colossiens 3:21)"
+    },
+    {
+     "titre": "Le culte de famille",
+     "texte": "Prie pour que votre famille prenne l'habitude de prier ensemble, même quelques minutes, et que Jésus soit au milieu de vous. (Matthieu 18:20 ; Deutéronome 6:6-7)"
     }
    ]
   },
@@ -72,6 +102,10 @@
     {
      "titre": "Pardonner ton conjoint et tes enfants",
      "texte": "Dis à Dieu que tu pardonnes ton conjoint pour les manquements et les charges portées seul. Dis aussi que tu pardonnes tes enfants pour leur ingratitude et les inquiétudes causées. Nomme chacun. (Colossiens 3:13)"
+    },
+    {
+     "titre": "Se réconcilier devant les enfants",
+     "texte": "Demande pardon pour les paroles dures dites devant les enfants, et la grâce de vous réconcilier devant eux pour qu'ils apprennent le pardon. (Éphésiens 4:29-32)"
     }
    ]
   },
@@ -86,6 +120,10 @@
     {
      "titre": "La négligence conjugale du soir",
      "texte": "Intercède pour ne pas laisser la fatigue du foyer dévorer l'intimité conjugale. Que vous restiez proches l'un de l'autre malgré la charge des enfants et des responsabilités. (1 Corinthiens 7:5 ; Éphésiens 5:25)"
+    },
+    {
+     "titre": "Les écrans à la maison",
+     "texte": "Prie pour que les écrans ne volent pas le temps de la famille ni l'innocence des enfants. (Psaume 101:3 ; Éphésiens 5:15-16)"
     }
    ]
   },
@@ -118,6 +156,10 @@
     {
      "titre": "Chaque enfant nommé et remercié",
      "texte": "Prononce le prénom de chaque enfant devant Dieu et remercie-Le pour lui ou pour elle. Ces enfants sont un héritage précieux — et Dieu œuvre dans leur cœur même quand tu ne le vois pas. (Psaume 127:3 ; Proverbes 22:6)"
+    },
+    {
+     "titre": "Un héritage de l'Éternel",
+     "texte": "Remercie Dieu pour chaque enfant, héritage de l'Éternel et récompense. (Psaume 127:3)"
     }
    ]
   }

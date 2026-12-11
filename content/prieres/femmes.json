@@ -5,8 +5,22 @@
  "titre": "Femmes priant pour leurs maris",
  "nom_court": "Femmes",
  "image": "/assets/famille-quotidien/couple-en-priere.webp",
- "resume": "Sujets de prière pour : femmes priant pour leurs maris, en suivant le Notre Père.",
+ "resume": "Prier pour son mari plutôt que le reprendre, le respect sans violence, bâtir avec sa parole, puis prier.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Dieu qui entend",
+     "texte": "Adore Dieu qui entend la prière de la femme qui intercède, comme Il a entendu Anne. (1 Samuel 1:27 ; Psaume 65:3)"
+    },
+    {
+     "titre": "Celui qui change les cœurs",
+     "texte": "Bénis l'Éternel qui tient le cœur de l'homme dans Sa main et l'incline où Il veut. (Proverbes 21:1)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -36,6 +50,14 @@
     {
      "titre": "Sa volonté avant ses décisions précipitées",
      "texte": "Intercède pour que ton mari prenne le temps d'écouter Dieu avant d'agir, surtout dans les moments de pression. Qu'il ne soit pas précipité dans ses choix. (Jacques 1:5)"
+    },
+    {
+     "titre": "Son salut",
+     "texte": "Si ton mari ne connaît pas Jésus, demande à Dieu qu'il soit gagné, même sans parole, par ta conduite, ta paix et ta douceur. (1 Pierre 3:1-2 ; Actes 16:31)"
+    },
+    {
+     "titre": "Un homme de prière",
+     "texte": "Prie pour que ton mari devienne un homme de prière et le prêtre de sa maison. (Josué 24:15 ; Job 1:5)"
     }
    ]
   },
@@ -54,6 +76,10 @@
     {
      "titre": "La provision pour toute la famille",
      "texte": "Intercède pour que ce que Dieu donne à travers le travail de ton mari soit suffisant pour couvrir tous les besoins de votre foyer. (Deutéronome 28:8)"
+    },
+    {
+     "titre": "Sa santé",
+     "texte": "Prie pour la santé de ton mari, ses forces et son repos. (3 Jean 1:2 ; Psaume 103:3)"
     }
    ]
   },
@@ -72,6 +98,10 @@
     {
      "titre": "Pardonner ton mari",
      "texte": "Dis à Dieu que tu pardonnes ton mari — pour les paroles dures, les moments d'absence, les négligences émotionnelles, les manquements à ses responsabilités. Nomme ce que tu portes encore. Libère-le. (Éphésiens 4:32)"
+    },
+    {
+     "titre": "Bâtir avec ta langue",
+     "texte": "Demande pardon pour les paroles qui ont démoli ta maison. Prie pour ouvrir la bouche avec sagesse et des paroles aimables. (Proverbes 14:1 ; Proverbes 31:26)"
     }
    ]
   },
@@ -90,6 +120,10 @@
     {
      "titre": "L'orgueil et l'entêtement",
      "texte": "Intercède pour que ton mari soit gardé de l'orgueil qui l'empêche de demander de l'aide ou de reconnaître ses torts devant Dieu et devant toi. (Proverbes 11:2 ; Jacques 4:6)"
+    },
+    {
+     "titre": "Ne pas chercher hors de Dieu",
+     "texte": "Prie pour ne jamais chercher à changer ou à retenir ton mari par des pratiques occultes ou par la manipulation. Remets-le à Dieu. (Psaume 37:5 ; Deutéronome 18:10-12)"
     }
    ]
   },
@@ -108,6 +142,10 @@
     {
      "titre": "Le découragement et la démission",
      "texte": "Par le feu du Saint-Esprit, brûle et expulse tout esprit de paresse, de découragement et de démission. Déclare que ton mari est plus que vainqueur en Christ. (Romains 8:37)"
+    },
+    {
+     "titre": "La sécurité dans le foyer",
+     "texte": "Prie pour que la violence n'ait pas de place dans ton foyer. Si tu es en danger, demande à Dieu le courage de te mettre en sécurité et de demander de l'aide. (Psaume 11:5 ; Proverbes 22:3)"
     }
    ]
   },
@@ -122,6 +160,10 @@
     {
      "titre": "L'intercession reçue pour lui",
      "texte": "Rends grâce parce que ton mari est couvert par ta prière. Le Seigneur a entendu et Il agit — même avant que tu ne voies les résultats. (1 Pierre 3:1-2 ; Jacques 5:16)"
+    },
+    {
+     "titre": "Lui faire du bien",
+     "texte": "Remercie Dieu pour ton mari, et décide de lui faire du bien et non du mal tous les jours de ta vie. (Proverbes 31:12)"
     }
    ]
   }

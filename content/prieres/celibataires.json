@@ -5,8 +5,22 @@
  "titre": "Célibataires",
  "nom_court": "Célibataires",
  "image": "/assets/vie-chretienne/femme-en-priere.webp",
- "resume": "Sujets de prière pour : célibataires, en suivant le Notre Père.",
+ "resume": "Le célibat sans honte, vivre la saison, la pureté, attendre sans se précipiter, puis prier.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Celui qui ne laisse pas seul",
+     "texte": "Adore Dieu qui donne une famille à ceux qui étaient abandonnés, et qui a promis : « Je ne te délaisserai point. » (Psaume 68:7 ; Hébreux 13:5)"
+    },
+    {
+     "titre": "Le Dieu des temps",
+     "texte": "Bénis Dieu qui fait toute chose bonne en son temps. Dis-Lui : « Mes destinées sont dans ta main. » (Ecclésiaste 3:11 ; Psaume 31:16)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -18,6 +32,10 @@
     {
      "titre": "Ton milieu de fréquentations",
      "texte": "Intercède pour les personnes de ton réseau. Demande à Dieu d'utiliser ta vie, tes conversations, ton attitude pour faire rencontrer Christ à ceux qui t'entourent. (Romains 10:14)"
+    },
+    {
+     "titre": "Ta joie en Dieu",
+     "texte": "Demande à Dieu que ta joie vienne d'abord de Lui. Dis-Lui : « L'Éternel est mon partage », et laisse-Le combler ce qu'aucune personne ne peut combler. (Psaume 16:5-6 ; Psaume 37:4)"
     }
    ]
   },
@@ -36,6 +54,14 @@
     {
      "titre": "Sa volonté pour le conjoint",
      "texte": "Si tu es appelé au mariage, intercède pour que Dieu prépare et t'envoie la bonne personne en Son temps et non au tien. Lui seul voit ce que tu ne vois pas encore. (Proverbes 19:14)"
+    },
+    {
+     "titre": "Le discernement dans les relations",
+     "texte": "Demande à Dieu la sagesse pour discerner les intentions des personnes qui s'approchent de toi, et pour reconnaître la crainte de Dieu plus que la beauté ou l'argent. (Proverbes 31:30 ; Jacques 1:5)"
+    },
+    {
+     "titre": "Ne pas te mettre sous un joug étranger",
+     "texte": "Prie pour rester ferme et ne pas t'engager avec quelqu'un qui ne partage pas ta foi, même quand la pression est forte. (2 Corinthiens 6:14)"
     }
    ]
   },
@@ -54,6 +80,10 @@
     {
      "titre": "La provision quotidienne et la dignité",
      "texte": "Présente à Dieu tes besoins financiers concrets. Nomme ce dont tu as besoin. Demande que Sa provision maintienne ta dignité dans cette saison. (Philippiens 4:19 ; Psaume 37:25)"
+    },
+    {
+     "titre": "Des amitiés saines",
+     "texte": "Demande à Dieu de vraies amitiés, des frères et des sœurs qui t'encouragent et te gardent. Il donne une famille à ceux qui étaient seuls. (Psaume 68:7 ; Ecclésiaste 4:9-10)"
     }
    ]
   },
@@ -72,6 +102,10 @@
     {
      "titre": "Pardonner les anciennes relations",
      "texte": "Dis à Dieu que tu pardonnes les personnes qui t'ont blessé dans tes relations passées — ceux qui t'ont quitté, trahi, utilisé ou brisé ta confiance. Nomme-les. Libère-les. (Éphésiens 4:31-32)"
+    },
+    {
+     "titre": "Le pardon et le nouveau départ",
+     "texte": "Si tu es tombé dans l'impureté, confesse-le à Dieu. Reçois Son pardon et recommence aujourd'hui dans la pureté. (1 Jean 1:9 ; Psaume 51:12)"
     }
    ]
   },
@@ -90,6 +124,14 @@
     {
      "titre": "La mauvaise relation envoyée par l'ennemi",
      "texte": "Intercède pour être gardé de la tentation de t'attacher à quelqu'un que Dieu n'a pas choisi pour toi. Demande la force de refuser ce qui brille mais ne vient pas du ciel. (Proverbes 14:12)"
+    },
+    {
+     "titre": "Fuir comme Joseph",
+     "texte": "Demande la force de fuir les situations de tentation, comme Joseph qui a laissé son vêtement et s'est enfui. (Genèse 39:9-12 ; 1 Corinthiens 6:18)"
+    },
+    {
+     "titre": "La pression de la famille",
+     "texte": "Prie pour répondre avec douceur aux questions et aux remarques de la famille, sans amertume, et pour ne pas te précipiter à cause d'elles. (Proverbes 15:1 ; Psaume 27:14)"
     }
    ]
   },
@@ -122,6 +164,10 @@
     {
      "titre": "Sa présence comme compagnie suffisante",
      "texte": "Remercie Dieu pour Sa compagnie — l'Esprit Saint présent en toi, Jésus comme ami qui ne s'en va jamais. Tu n'es jamais vraiment seul. (Jean 15:15 ; Psaume 73:25-26)"
+    },
+    {
+     "titre": "Le temps pour servir",
+     "texte": "Remercie Dieu pour la liberté de cette saison, qui te permet de t'occuper des choses du Seigneur. (1 Corinthiens 7:32)"
     }
    ]
   }

@@ -5,8 +5,22 @@
  "titre": "Salut et formation spirituelle des enfants",
  "nom_court": "Salut des enfants",
  "image": "/assets/priere/priere-en-famille.webp",
- "resume": "Sujets de prière pour : salut et formation spirituelle des enfants, en suivant le Notre Père.",
+ "resume": "Un enfant peut connaître Jésus, le rôle des parents, les influences, puis prier pour le salut de chaque enfant.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "L'ami des enfants",
+     "texte": "Adore Jésus qui a dit : « Laissez les petits enfants, et ne les empêchez pas de venir à moi. » (Matthieu 19:14)"
+    },
+    {
+     "titre": "Le Dieu qui connaît chaque enfant",
+     "texte": "Bénis Dieu qui a formé chaque enfant dans le sein de sa mère et qui le connaît par son nom. (Psaume 139:13-14 ; Jérémie 1:5)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -18,6 +32,14 @@
     {
      "titre": "Son règne contre les fausses religions",
      "texte": "Intercède pour que le règne de Dieu protège chaque enfant contre l'attrait des fausses religions, des sectes et des pratiques déviantes. Que la lumière de l'Évangile soit plus forte. (Jean 10:28-29)"
+    },
+    {
+     "titre": "Chaque enfant par son nom",
+     "texte": "Nomme chacun de tes enfants devant Dieu. Demande que le règne de Christ entre dans son cœur et qu'il naisse de nouveau. (Jean 3:3 ; Jean 1:12)"
+    },
+    {
+     "titre": "Les écoles du dimanche",
+     "texte": "Prie pour les moniteurs d'école du dimanche et ceux qui enseignent les enfants à l'église. Qu'ils enseignent avec amour, clarté et fidélité. (Psaume 78:4 ; Matthieu 18:5)"
     }
    ]
   },
@@ -36,6 +58,18 @@
     {
      "titre": "Sa volonté dans leur caractère",
      "texte": "Intercède pour que la volonté de Dieu forme le caractère de Jésus en chaque enfant — l'amour, la patience, la douceur, l'honnêteté, la crainte de Dieu dès leur jeunesse. (Galates 5:22-23)"
+    },
+    {
+     "titre": "Une foi qui devient la leur",
+     "texte": "Demande à Dieu que tes enfants passent de la foi de leurs parents à leur propre foi, et qu'ils puissent dire : « Je sais en qui j'ai cru. » (2 Timothée 1:5 ; 2 Timothée 1:12)"
+    },
+    {
+     "titre": "Entendre la voix de Dieu",
+     "texte": "Prie pour que, comme Samuel, tes enfants apprennent tôt à reconnaître la voix de Dieu et à répondre : « Parle, car ton serviteur écoute. » (1 Samuel 3:10)"
+    },
+    {
+     "titre": "Les parents exemples",
+     "texte": "Demande à Dieu de faire de toi un exemple vivant de la foi. Que tes enfants voient Jésus dans ta façon de parler, de pardonner et de prier. (Deutéronome 6:6-7 ; 1 Corinthiens 11:1)"
     }
    ]
   },
@@ -46,6 +80,18 @@
     {
      "titre": "La grâce de connaître Jésus tôt",
      "texte": "Demande à Dieu d'accorder à chaque enfant la grâce de rencontrer Jésus personnellement dès son jeune âge — avant que le monde ne plante autre chose dans son cœur. (1 Samuel 3:4-10 ; Jérémie 1:5)"
+    },
+    {
+     "titre": "L'amour de la Parole",
+     "texte": "Prie pour que tes enfants aiment la Parole de Dieu et la gardent dans leur cœur dès leur enfance. (2 Timothée 3:15 ; Psaume 119:9-11)"
+    },
+    {
+     "titre": "La sagesse pour répondre à leurs questions",
+     "texte": "Demande à Dieu la sagesse pour répondre aux questions et aux doutes de tes enfants avec patience, sans les rejeter. (Jacques 1:5 ; 1 Pierre 3:15)"
+    },
+    {
+     "titre": "De bons amis",
+     "texte": "Prie pour que Dieu donne à tes enfants des amis qui craignent Dieu et les entraînent vers le bien. (Proverbes 13:20 ; 1 Corinthiens 15:33)"
     }
    ]
   },
@@ -56,6 +102,14 @@
     {
      "titre": "Les influences contre leur foi",
      "texte": "Demande à Dieu de garder tes enfants des contenus, des personnes et des environnements qui cherchent à détruire ou à ridiculiser leur foi. Que la Parole de Dieu en eux soit plus forte. (1 Jean 4:4)"
+    },
+    {
+     "titre": "Ce qu'ils voient sur les écrans",
+     "texte": "Prie pour que tes enfants soient gardés de ce qu'ils voient et entendent sur les téléphones et les écrans. Qu'ils ne mettent rien de mauvais devant leurs yeux. (Psaume 101:3 ; Proverbes 4:23)"
+    },
+    {
+     "titre": "Tenir ferme quand on se moque",
+     "texte": "Demande à Dieu de donner à tes enfants le courage de rester fidèles quand on se moque de leur foi à l'école ou dans le quartier. (Romains 1:16 ; Daniel 1:8)"
     }
    ]
   },
@@ -70,6 +124,10 @@
     {
      "titre": "Les fausses religions et l'impureté précoce",
      "texte": "Par l'épée de la Parole, tranche tout plan de l'ennemi de mener tes enfants vers les fausses religions ou les sectes. Par le feu du Saint-Esprit, expulse tout esprit d'impureté cherchant à les corrompre. (Hébreux 4:12 ; Jean 10:28 ; 1 Corinthiens 6:19)"
+    },
+    {
+     "titre": "Les enfants éloignés",
+     "texte": "Si un de tes enfants s'est éloigné de Dieu, ne cesse pas de prier. Réclame la promesse : « Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille. » (Actes 16:31 ; Luc 15:20)"
     }
    ]
   },
@@ -80,6 +138,14 @@
     {
      "titre": "Leur salut comme plus grande joie",
      "texte": "Remercie Dieu pour chaque signe de foi dans la vie de tes enfants — chaque question sur Dieu, chaque prière enfantine, chaque moment où leur cœur a été touché. Le salut d'un enfant est la plus grande récompense. (3 Jean 1:4)"
+    },
+    {
+     "titre": "Tous tes fils disciples",
+     "texte": "Remercie Dieu pour Sa promesse : tous tes fils seront disciples de l'Éternel, et grande sera la prospérité de tes fils. (Ésaïe 54:13)"
+    },
+    {
+     "titre": "La foi qui se transmet",
+     "texte": "Rends grâce pour la foi transmise de génération en génération dans ta famille, et prie pour qu'elle ne s'arrête pas avec toi. (Psaume 78:4-7 ; 2 Timothée 1:5)"
     }
    ]
   }

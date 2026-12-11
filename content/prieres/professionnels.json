@@ -5,8 +5,22 @@
  "titre": "Professionnels / Entrepreneurs",
  "nom_court": "Professionnels",
  "image": "/assets/famille-quotidien/travail-ordinateur.webp",
- "resume": "Sujets de prière pour : professionnels / entrepreneurs, en suivant le Notre Père.",
+ "resume": "Travailler pour le Seigneur, l'intégrité, l'argent à sa place, puis prier pour son travail.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Maître dans les cieux",
+     "texte": "Adore le Seigneur, le Maître de tous qui est dans les cieux, devant qui il n'y a point d'acception de personnes. (Éphésiens 6:9)"
+    },
+    {
+     "titre": "Celui qui bénit l'œuvre des mains",
+     "texte": "Bénis Dieu qui bénit l'œuvre de tes mains et affermit l'ouvrage de tes mains. (Psaume 90:17)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -36,6 +50,10 @@
     {
      "titre": "Son leadership serviteur",
      "texte": "Remets à Dieu ta façon d'exercer ton autorité. Demande-Lui de te garder d'un leadership fondé sur l'intimidation et de te former à un leadership fondé sur le service. (Marc 10:43-44)"
+    },
+    {
+     "titre": "Une entreprise intègre",
+     "texte": "Demande à Dieu que ton entreprise soit bâtie sur des poids et des balances justes, sans fausses factures ni pots-de-vin. (Proverbes 16:11 ; Proverbes 11:1)"
     }
    ]
   },
@@ -54,6 +72,14 @@
     {
      "titre": "La provision et la protection de tes actifs",
      "texte": "Présente à Dieu les besoins financiers précis de ton activité. Intercède pour la protection de tout ce que Dieu t'a confié — tes biens, tes investissements, ton entreprise. (Philippiens 4:19 ; Job 1:10)"
+    },
+    {
+     "titre": "La force d'acquérir",
+     "texte": "Reconnais que c'est Dieu qui donne la force d'acquérir des richesses. Demande-Lui la sagesse dans chaque décision. (Deutéronome 8:18 ; Jacques 1:5)"
+    },
+    {
+     "titre": "Les clients qui paient",
+     "texte": "Prie pour que les clients et les partenaires paient ce qu'ils doivent, et pour la sagesse dans la gestion des dettes. (Romains 13:8 ; Proverbes 27:23)"
     }
    ]
   },
@@ -72,6 +98,14 @@
     {
      "titre": "Pardonner dans le milieu professionnel",
      "texte": "Dis à Dieu que tu pardonnes les associés traîtres, les collègues saboteurs, les supérieurs injustes, les clients irrespectueux. L'amertume professionnelle peut bloquer la bénédiction de Dieu. (Éphésiens 4:31-32)"
+    },
+    {
+     "titre": "Rendre ce qui a été pris",
+     "texte": "Si tu as fait tort à quelqu'un dans tes affaires, demande pardon à Dieu et décide de réparer, comme Zachée. (Luc 19:8)"
+    },
+    {
+     "titre": "Le salaire des employés",
+     "texte": "Demande pardon si tu as retardé ou réduit injustement le salaire d'un employé, et décide de payer à temps et justement. (Jacques 5:4 ; Lévitique 19:13)"
     }
    ]
   },
@@ -90,6 +124,10 @@
     {
      "titre": "La tentation de mettre le travail avant tout",
      "texte": "Intercède pour ne pas laisser l'ambition professionnelle dévorer ta famille et ta relation avec Dieu. Que les priorités du Royaume restent premières dans ta vie. (Matthieu 6:33)"
+    },
+    {
+     "titre": "Deux maîtres",
+     "texte": "Prie pour que l'argent reste ton serviteur et jamais ton maître. Tu ne peux servir Dieu et Mamon. (Matthieu 6:24 ; 1 Timothée 6:17-18)"
     }
    ]
   },
@@ -118,6 +156,10 @@
     {
      "titre": "L'intégrité tenue dans les épreuves",
      "texte": "Rends grâce pour chaque moment où tu as choisi l'honnêteté malgré la pression, les clients fidèles que Dieu t'a donnés, et les compétences qu'Il a déposées en toi. (Proverbes 16:8 ; Psaume 84:12)"
+    },
+    {
+     "titre": "Les prémices",
+     "texte": "Honore l'Éternel avec tes biens et les prémices de ton revenu, et remercie-Le pour chaque contrat et chaque client. (Proverbes 3:9-10)"
     }
    ]
   }

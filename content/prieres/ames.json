@@ -5,8 +5,22 @@
  "titre": "Intercession pour les âmes perdues et guérison",
  "nom_court": "Salut des âmes",
  "image": "/assets/evangelisation/partage-bible-dans-la-rue.webp",
- "resume": "Sujets de prière pour : intercession pour les âmes perdues et guérison, en suivant le Notre Père.",
+ "resume": "Ce que Dieu veut pour les âmes perdues, pourquoi elles ne voient pas, se tenir à la brèche, puis prier nom après nom.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Dieu qui veut sauver",
+     "texte": "Adore Dieu notre Sauveur, qui veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité. (1 Timothée 2:3-4)"
+    },
+    {
+     "titre": "Celui qui cherche ce qui était perdu",
+     "texte": "Bénis Jésus, le Fils de l'homme venu chercher et sauver ce qui était perdu. (Luc 19:10)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -22,6 +36,14 @@
     {
      "titre": "Son règne contre les puissances qui aveuglent",
      "texte": "Prie pour que le règne de Dieu écrase toutes les puissances qui aveuglent les esprits incrédules. Que le voile du dieu de ce siècle soit ôté de devant les yeux des perdus. (2 Corinthiens 4:4)"
+    },
+    {
+     "titre": "Des noms sur ta liste",
+     "texte": "Nomme devant Dieu trois à dix personnes qui ne connaissent pas Jésus. Pour chacune, demande que le règne de Dieu entre dans sa vie et dans sa maison. (Romains 10:1 ; Actes 16:31)"
+    },
+    {
+     "titre": "Les familles entières",
+     "texte": "Prie pour que des familles entières viennent à Jésus, comme la maison de Corneille et celle du geôlier de Philippes. (Actes 10:44 ; Actes 16:33-34)"
     }
    ]
   },
@@ -36,6 +58,18 @@
     {
      "titre": "Sa volonté dans la rencontre divine",
      "texte": "Demande à Dieu d'orchestrer des rencontres divines — que des croyants soient mis sur la route des personnes prêtes à entendre. Que la bonne personne rencontre la bonne âme au bon moment. (Actes 8:26-29)"
+    },
+    {
+     "titre": "Le voile ôté",
+     "texte": "Demande à Dieu d'ôter le voile qui couvre l'intelligence de ceux qui ne croient pas, pour qu'ils voient briller la lumière de l'Évangile de la gloire de Christ. (2 Corinthiens 4:4-6)"
+    },
+    {
+     "titre": "Des témoins envoyés",
+     "texte": "Prie pour que Dieu envoie sur leur chemin un témoin fidèle au bon moment, comme Philippe vers l'eunuque éthiopien. (Actes 8:26-35 ; Romains 10:14-15)"
+    },
+    {
+     "titre": "Des rêves et des rencontres",
+     "texte": "Demande à Dieu de se révéler à eux comme Il s'est révélé à Saul sur la route de Damas : par une rencontre, un rêve, une parole qui les arrête. (Actes 9:3-6 ; Job 33:14-16)"
     }
    ]
   },
@@ -66,6 +100,14 @@
     {
      "titre": "Guérison du diabète et des maladies chroniques",
      "texte": "Intercède pour les personnes souffrant de diabète, d'hypertension et d'autres maladies chroniques de longue durée. Que le corps soit régulé par la puissance de l'Esprit Saint qui l'habite. (3 Jean 1:2 ; Exode 23:25)"
+    },
+    {
+     "titre": "Des guérisons qui ouvrent les cœurs",
+     "texte": "Prie pour les malades qui ne connaissent pas Jésus. Demande à Dieu de les guérir au nom de Jésus, pour que leur guérison les conduise à croire. (Actes 4:29-30 ; Actes 9:34-35)"
+    },
+    {
+     "titre": "La hardiesse pour parler",
+     "texte": "Demande à Dieu de te donner la hardiesse d'ouvrir la bouche et d'annoncer l'Évangile avec assurance et douceur. (Éphésiens 6:19 ; 1 Pierre 3:15)"
     }
    ]
   },
@@ -112,6 +154,14 @@
     {
      "titre": "Les forteresses mentales qui empêchent la conversion",
      "texte": "Par l'épée de la Parole, renverse toutes les forteresses d'orgueil intellectuel, de rationalisme, de blessures religieuses et de faux islam qui empêchent des âmes d'accepter Jésus. Que chaque pensée soit soumise à l'obéissance de Christ. (2 Corinthiens 10:4-5 ; Romains 1:21-22)"
+    },
+    {
+     "titre": "Les captifs relâchés",
+     "texte": "Au nom de Jésus, déclare que le butin du puissant lui sera enlevé. Demande à Dieu de délivrer ceux que l'ennemi tient captifs et de les ramener à Lui. (Ésaïe 49:24-25 ; Colossiens 1:13)"
+    },
+    {
+     "titre": "Le fils prodigue ramené",
+     "texte": "Prie pour ceux qui ont connu Dieu et se sont éloignés. Demande qu'ils rentrent en eux-mêmes et reviennent vers le Père. (Luc 15:17-20)"
     }
    ]
   },
@@ -126,6 +176,10 @@
     {
      "titre": "Les guérisons passées et à venir comme témoignages",
      "texte": "Rends grâce à Dieu pour chaque guérison accomplie et pour celles qui se produiront. Ces miracles sont des portes d'entrée pour l'Évangile — là où le corps est guéri, l'âme s'ouvre. (Jean 11:4 ; Actes 3:9-10)"
+    },
+    {
+     "titre": "La joie dans le ciel",
+     "texte": "Remercie Dieu à l'avance pour la joie qu'il y aura dans le ciel pour chaque pécheur qui se repent. (Luc 15:7 ; Psaume 126:5-6)"
     }
    ]
   }

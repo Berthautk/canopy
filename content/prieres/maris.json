@@ -5,8 +5,22 @@
  "titre": "Maris priant pour leurs femmes",
  "nom_court": "Maris",
  "image": "/assets/famille-quotidien/mariage.webp",
- "resume": "Sujets de prière pour : maris priant pour leurs femmes, en suivant le Notre Père.",
+ "resume": "Aimer sa femme comme Christ, l'honorer, rester fidèle, puis prier pour elle.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Celui qui a donné la femme",
+     "texte": "Adore Dieu qui a vu qu'il n'était pas bon que l'homme soit seul, et qui lui a fait une aide semblable à lui. (Genèse 2:18)"
+    },
+    {
+     "titre": "Le témoin de l'alliance",
+     "texte": "Bénis l'Éternel, témoin de l'alliance entre toi et ta femme. (Malachie 2:14)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -40,6 +54,14 @@
     {
      "titre": "Sa volonté dans votre unité",
      "texte": "Intercède pour que la volonté de Dieu sur votre mariage s'accomplisse dans vos paroles et vos attitudes. Que ce soit Lui qui gouverne votre relation. (Marc 10:9 ; Éphésiens 5:25-28)"
+    },
+    {
+     "titre": "Aimer comme Christ",
+     "texte": "Demande à Dieu de t'apprendre à aimer ta femme comme Christ a aimé l'Église, en te donnant toi-même. (Éphésiens 5:25-28)"
+    },
+    {
+     "titre": "L'honorer",
+     "texte": "Prie pour savoir honorer ta femme comme héritière avec toi de la grâce de la vie, afin que rien ne fasse obstacle à vos prières. (1 Pierre 3:7)"
     }
    ]
   },
@@ -58,6 +80,10 @@
     {
      "titre": "Sa dignité et sa faveur",
      "texte": "Intercède pour que la faveur de Dieu l'accompagne partout où elle ira. Demande à Dieu de combler tout manque pour que ta femme ne soit jamais humiliée par le besoin. (Psaume 5:13 ; Psaume 37:25)"
+    },
+    {
+     "titre": "Son cœur et sa joie",
+     "texte": "Prie pour la joie de ta femme, pour son repos et pour ses projets. Demande à Dieu de te montrer comment la soutenir. (Ecclésiaste 9:9 ; Proverbes 31:11)"
     }
    ]
   },
@@ -76,6 +102,10 @@
     {
      "titre": "Pardonner ta femme",
      "texte": "Dis à Dieu que tu pardonnes ta femme — pour les paroles qui t'ont rabaissé, les moments de manque de respect, les silences froids. Libère-la dans ton cœur devant Dieu. (Éphésiens 4:32 ; Colossiens 3:13)"
+    },
+    {
+     "titre": "La dureté et l'amertume",
+     "texte": "Demande pardon pour les paroles dures, les cris et l'amertume contre ta femme. Décide de ne plus t'aigrir contre elle. (Colossiens 3:19 ; Proverbes 15:1)"
     }
    ]
   },
@@ -94,6 +124,14 @@
     {
      "titre": "La tentation du découragement",
      "texte": "Prie pour que ta femme ne cède pas à la tentation du découragement dans ses tâches quotidiennes. Que Dieu la fortifie dans les moments où elle se sent seule ou épuisée. (Galates 6:9)"
+    },
+    {
+     "titre": "Ta propre fidélité",
+     "texte": "Demande à Dieu de garder tes yeux, ton téléphone et ton cœur. Fais ta joie de la femme de ta jeunesse. (Proverbes 5:18-21 ; Job 31:1)"
+    },
+    {
+     "titre": "La colère et la violence",
+     "texte": "Prie pour être délivré de toute colère qui conduit à la violence. Que jamais ta main ne se lève contre ta femme. (Éphésiens 4:31 ; Jacques 1:20)"
     }
    ]
   },
@@ -126,6 +164,10 @@
     {
      "titre": "La couverture accordée sur elle",
      "texte": "Rends grâce à Dieu pour la couverture spirituelle étendue sur ta femme aujourd'hui. Elle est gardée non par ta force mais par la grâce de Dieu. (Éphésiens 5:25-26)"
+    },
+    {
+     "titre": "La louer",
+     "texte": "Remercie Dieu pour ta femme, et décide de la louer devant les autres, comme le mari de la femme vertueuse. (Proverbes 31:28-29 ; Proverbes 18:22)"
     }
    ]
   }

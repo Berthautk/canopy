@@ -5,8 +5,22 @@
  "titre": "Enfants priant pour leurs parents",
  "nom_court": "Enfants",
  "image": "/assets/famille-quotidien/mere-et-enfants.webp",
- "resume": "Sujets de prière pour : enfants priant pour leurs parents, en suivant le Notre Père.",
+ "resume": "Honorer ses parents, ce qu'ils portent, quand ils se trompent, puis prier pour eux.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Mon Père céleste",
+     "texte": "Adore Dieu, ton Père céleste, qui t'aime et qui écoute ta prière même si tu es jeune. (Matthieu 6:9 ; Psaume 27:10)"
+    },
+    {
+     "titre": "Jésus qui aime les enfants",
+     "texte": "Bénis Jésus qui a dit : « Laissez les petits enfants venir à moi. » (Matthieu 19:14)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -32,6 +46,10 @@
     {
      "titre": "Sa volonté dans leur foyer demain",
      "texte": "Intercède pour que la volonté de Dieu gouverne les relations dans ta maison. Que la paix et l'harmonie entre tes parents soient le fruit de Sa volonté accomplie. (Psaume 133:1)"
+    },
+    {
+     "titre": "Le salut de mes parents",
+     "texte": "Si tes parents ne connaissent pas Jésus, prie pour leur salut. Réclame la promesse pour toute ta maison. (Actes 16:31)"
     }
    ]
   },
@@ -46,6 +64,14 @@
     {
      "titre": "Leur protection et leur santé",
      "texte": "Intercède pour que Dieu protège tes parents dans tous leurs déplacements et les garde en bonne santé. Nomme toute douleur ou fragilité que tu connais. (Psaume 121:8 ; Exode 23:25)"
+    },
+    {
+     "titre": "L'argent de la maison",
+     "texte": "Prie pour que Dieu pourvoie au loyer, à la nourriture et à la scolarité de ta famille. (Philippiens 4:19 ; Matthieu 6:31-33)"
+    },
+    {
+     "titre": "Être une aide à la maison",
+     "texte": "Demande à Dieu de t'aider à faire ta part à la maison et à dire merci à tes parents. (Luc 2:51 ; Colossiens 3:20)"
     }
    ]
   },
@@ -64,6 +90,10 @@
     {
      "titre": "Pardonner tes parents",
      "texte": "Dis à Dieu que tu pardonnes tes parents — pour les paroles dures, les moments d'incompréhension, les punitions qui t'ont blessé. Libère-les devant Dieu. (Matthieu 6:14 ; Éphésiens 4:32)"
+    },
+    {
+     "titre": "Honorer même quand c'est dur",
+     "texte": "Demande pardon pour les réponses méprisantes, et la force d'honorer tes parents même quand ils se trompent. (Exode 20:12 ; Proverbes 23:22)"
     }
    ]
   },
@@ -96,6 +126,10 @@
     {
      "titre": "Les plans de division dans le foyer",
      "texte": "Couvre le mariage de tes parents et renverse tout plan de l'ennemi visant à semer la discorde ou la division dans ta maison. (Marc 10:9 ; Colossiens 3:15)"
+    },
+    {
+     "titre": "Être protégé de tout abus",
+     "texte": "Demande à Dieu de te protéger de tout adulte qui voudrait te faire du mal, et le courage d'en parler à un adulte de confiance si cela arrive. (Psaume 27:10 ; Psaume 82:3-4)"
     }
    ]
   },
@@ -110,6 +144,10 @@
     {
      "titre": "La bénédiction sur leur nuit",
      "texte": "Rends grâce à Dieu parce que tes parents sont couverts par ta prière. Demande que Dieu leur donne un vrai repos cette nuit et les prépare pour demain. (Psaume 121:8)"
+    },
+    {
+     "titre": "La petite fille de Naaman",
+     "texte": "Remercie Dieu parce que même un enfant peut être une bénédiction pour toute une maison, comme la petite fille dans la maison de Naaman. (2 Rois 5:2-3 ; 1 Timothée 4:12)"
     }
    ]
   }

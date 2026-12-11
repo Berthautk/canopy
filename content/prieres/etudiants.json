@@ -5,8 +5,22 @@
  "titre": "Étudiants",
  "nom_court": "Étudiants",
  "image": "/assets/nouveau-converti/etude-de-la-bible.webp",
- "resume": "Sujets de prière pour : étudiants, en suivant le Notre Père.",
+ "resume": "La liberté du campus, la sagesse de Dieu, résister à la corruption, puis prier pour ses études et sa foi.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "La crainte de l'Éternel",
+     "texte": "Adore Dieu : la crainte de l'Éternel est le commencement de la science. (Proverbes 1:7)"
+    },
+    {
+     "titre": "Celui qui donne sans reproche",
+     "texte": "Bénis Dieu qui donne la sagesse à tous simplement et sans reproche. (Jacques 1:5)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -36,6 +50,10 @@
     {
      "titre": "Sa volonté dans la gestion de ta liberté",
      "texte": "Intercède pour que la volonté de Dieu gouverne les espaces de liberté que la vie universitaire t'offre — le temps, les relations, les choix de loisirs. (1 Corinthiens 6:12 ; Galates 5:13)"
+    },
+    {
+     "titre": "Le choix de ta filière",
+     "texte": "Remets à Dieu tes choix de filière, de stages et de métier. Recommande-Lui tes œuvres, et tes projets réussiront. (Proverbes 16:3 ; Proverbes 3:5-6)"
     }
    ]
   },
@@ -54,6 +72,14 @@
     {
      "titre": "La clarté d'esprit et l'intelligence",
      "texte": "Demande à Dieu de renouveler ton intelligence cette nuit. Que l'esprit de Daniel — excellence et sagesse dix fois supérieure — soit sur ta vie et ta formation. (Daniel 1:20)"
+    },
+    {
+     "titre": "Une église et des amis chrétiens",
+     "texte": "Prie pour trouver une église et un groupe chrétien sur le campus, et des amis qui t'aident à garder la foi. (Hébreux 10:24-25 ; Proverbes 13:20)"
+    },
+    {
+     "titre": "Le logement et la nourriture",
+     "texte": "Demande à Dieu de pourvoir au logement, à la nourriture, au transport et aux documents nécessaires pour tes études. (Philippiens 4:19 ; Matthieu 6:31-33)"
     }
    ]
   },
@@ -72,6 +98,10 @@
     {
      "titre": "Pardonner dans le milieu universitaire",
      "texte": "Dis à Dieu que tu pardonnes les professeurs et camarades injustes, ceux qui t'ont défavorisé ou trahis. Remets ta cause à Dieu qui est le juge juste. (Éphésiens 4:31-32 ; 1 Pierre 2:23)"
+    },
+    {
+     "titre": "Les notes achetées",
+     "texte": "Si tu as payé pour une note ou triché, confesse-le à Dieu et décide de marcher dans l'intégrité. (Proverbes 10:9 ; 1 Jean 1:9)"
     }
    ]
   },
@@ -86,6 +116,14 @@
     {
      "titre": "Le relâchement académique et la corruption",
      "texte": "Intercède pour ne pas céder à la paresse intellectuelle ni à la corruption académique. Que ta réputation d'étudiant intègre soit une porte que Dieu utilise pour Sa gloire. (Galates 6:9 ; Proverbes 10:22)"
+    },
+    {
+     "titre": "Le chantage et le harcèlement",
+     "texte": "Prie pour être protégé de tout enseignant qui demande de l'argent ou des faveurs contre une note, et pour avoir le courage de le signaler. (Exode 23:8 ; Psaume 10:17-18)"
+    },
+    {
+     "titre": "Les jeux d'argent et l'alcool",
+     "texte": "Demande la force de ne pas te laisser asservir par les paris, l'alcool ou les fêtes. Tout est permis, mais tout n'est pas utile. (1 Corinthiens 6:12 ; Éphésiens 5:18)"
     }
    ]
   },
@@ -114,6 +152,10 @@
     {
      "titre": "La préservation dans le milieu universitaire",
      "texte": "Rends grâce pour les tentations auxquelles tu n'as pas cédé. Chaque jour d'intégrité dans ce milieu difficile est une victoire que Dieu a remportée pour toi et en toi. (1 Corinthiens 10:13 ; 2 Corinthiens 2:14)"
+    },
+    {
+     "titre": "Daniel à Babylone",
+     "texte": "Remercie Dieu parce qu'on peut étudier toute la science du monde sans perdre sa foi, comme Daniel à Babylone. (Daniel 1:8 ; Daniel 1:20)"
     }
    ]
   }

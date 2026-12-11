@@ -5,8 +5,22 @@
  "titre": "Mariés sans enfants",
  "nom_court": "Mariés sans enfants",
  "image": "/assets/famille-quotidien/couple-en-priere.webp",
- "resume": "Sujets de prière pour : mariés sans enfants, en suivant le Notre Père.",
+ "resume": "Dieu voit l'attente, ce n'est pas une honte, Dieu ouvre le sein, rester unis, puis prier.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Dieu qui voit",
+     "texte": "Adore le Dieu qui voit, Atta-El-roï, qui a vu Agar dans le désert et qui voit tes larmes. (Genèse 16:13)"
+    },
+    {
+     "titre": "Celui qui se souvient",
+     "texte": "Bénis l'Éternel qui s'est souvenu de Sara, d'Anne et d'Élisabeth. (Genèse 21:1 ; 1 Samuel 1:19 ; Luc 1:13)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -32,6 +46,10 @@
     {
      "titre": "Sa volonté dans l'attente",
      "texte": "Demande à Dieu que Sa volonté renforce l'unité du couple dans cette saison d'attente. Que vous ne vous accusiez pas l'un l'autre mais que vous teniez ensemble dans la foi. (Ecclésiaste 4:9-10)"
+    },
+    {
+     "titre": "Persévérer comme Anne",
+     "texte": "Demande à Dieu la force de prier avec persévérance, comme Anne qui montait chaque année à la maison de Dieu et versait son cœur devant Lui. (1 Samuel 1:10-11 ; Luc 18:1)"
     }
    ]
   },
@@ -50,6 +68,18 @@
     {
      "titre": "La provision pour les frais médicaux",
      "texte": "Si des démarches médicales sont en cours, présente à Dieu les besoins financiers précis. Il pourvoit aussi dans ce domaine. (Philippiens 4:19 ; Matthieu 19:26)"
+    },
+    {
+     "titre": "La santé des deux conjoints",
+     "texte": "Prie pour la santé du mari et de la femme, et pour que les examens médicaux révèlent la vérité et ouvrent la voie au bon traitement. (Daniel 2:22 ; Jérémie 30:17)"
+    },
+    {
+     "titre": "Rien n'est étonnant pour Dieu",
+     "texte": "Rappelle à Dieu Sa parole à Abraham : « Y a-t-il rien qui soit étonnant de la part de l'Éternel ? » Demande-Lui d'ouvrir le sein au temps fixé. (Genèse 18:14 ; Genèse 21:1-2)"
+    },
+    {
+     "titre": "Il donne une maison à la stérile",
+     "texte": "Réclame la promesse : Il donne une maison à celle qui était stérile, et en fait une mère joyeuse au milieu de ses enfants. (Psaume 113:9 ; Exode 23:26)"
     }
    ]
   },
@@ -68,6 +98,10 @@
     {
      "titre": "Pardonner ceux qui ont aggravé ta douleur",
      "texte": "Dis à Dieu que tu pardonnes les personnes qui ont aggravé ta douleur — les questions indiscrètes, les regards de pitié, les condamnations. Nomme-les. Libère-les. (Romains 12:19)"
+    },
+    {
+     "titre": "Ne pas s'accuser l'un l'autre",
+     "texte": "Demande pardon pour les accusations et la colère entre vous. Prie pour vous protéger l'un l'autre au lieu de vous blesser. (Genèse 30:1-2 ; Éphésiens 4:32)"
     }
    ]
   },
@@ -86,6 +120,10 @@
     {
      "titre": "Le désespoir déguisé en prière",
      "texte": "Demande à Dieu de te garder de la tentation de prier avec incrédulité — répéter les mêmes prières sans espérance réelle. Que ta prière pour cet enfant soit vraiment ancrée dans la foi. (Marc 11:24)"
+    },
+    {
+     "titre": "Ne pas aider Dieu à sa place",
+     "texte": "Prie pour ne pas céder à la pression d'une deuxième femme, d'une relation hors du mariage ou d'une solution occulte. (Genèse 16:2 ; Habacuc 2:3)"
     }
    ]
   },
@@ -104,6 +142,10 @@
     {
      "titre": "Les paroles médicales négatives",
      "texte": "Par le Sang de Jésus, renverse et annule toute parole médicale contraire à la Parole de Dieu. Déclare que rien n'est trop difficile pour l'Éternel. (Jérémie 32:27 ; Luc 1:37)"
+    },
+    {
+     "titre": "Les paroles blessantes",
+     "texte": "Au nom de Jésus, rejette toute parole de honte et de malédiction prononcée sur votre couple. Déclare que vous êtes bénis. (Nombres 23:8 ; Ésaïe 54:17)"
     }
    ]
   },
@@ -118,6 +160,10 @@
     {
      "titre": "L'unité préservée dans l'épreuve",
      "texte": "Rends grâce à Dieu pour l'unité que vous avez maintenue malgré la pression de l'attente. Ce n'est pas anodin — beaucoup de couples se brisent face à cette épreuve. Votre unité est une œuvre de Dieu. (Psaume 133:1)"
+    },
+    {
+     "titre": "Mieux que dix fils",
+     "texte": "Remercie Dieu pour ton conjoint et pour l'amour qui ne dépend pas d'un enfant. (1 Samuel 1:8)"
     }
    ]
   }

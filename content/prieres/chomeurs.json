@@ -5,8 +5,22 @@
  "titre": "Chômeurs / Chercheurs d'emploi",
  "nom_court": "Chômeurs",
  "image": "/assets/temoignage/nouveau-depart.webp",
- "resume": "Sujets de prière pour : chômeurs / chercheurs d'emploi, en suivant le Notre Père.",
+ "resume": "Le travail comme bénédiction, Dieu pourvoit, garder son intégrité, chercher activement, puis prier.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Dieu qui pourvoit",
+     "texte": "Adore l'Éternel qui pourvoit, Jehova-Jiré, qui a pourvu sur la montagne. (Genèse 22:14)"
+    },
+    {
+     "titre": "Celui qui a donné le travail",
+     "texte": "Bénis Dieu qui a placé l'homme dans le jardin pour le cultiver et le garder, et qui donne la dignité du travail. (Genèse 2:15)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -32,6 +46,14 @@
     {
      "titre": "Sa volonté dans les cœurs des recruteurs",
      "texte": "Intercède pour que Dieu dirige Sa volonté à travers les personnes qui ont le pouvoir de t'ouvrir une porte. Le cœur du roi est dans Sa main. (Proverbes 21:1)"
+    },
+    {
+     "titre": "Chercher d'abord Son royaume",
+     "texte": "Demande à Dieu de t'aider à chercher d'abord Son royaume et Sa justice, sachant que le reste te sera donné. (Matthieu 6:33)"
+    },
+    {
+     "titre": "Une compétence nouvelle",
+     "texte": "Prie pour que Dieu te montre quelle compétence apprendre, et qu'Il te rende habile dans ton ouvrage. (Proverbes 22:29 ; Exode 35:31)"
     }
    ]
   },
@@ -46,6 +68,18 @@
     {
      "titre": "Une porte ouverte — concrète et de Sa main",
      "texte": "Intercède avec foi pour qu'une porte s'ouvre — la bonne porte, celle que Dieu a préparée. Nomme le poste que tu vises et remercie Dieu par anticipation. (Apocalypse 3:8 ; Psaume 5:13)"
+    },
+    {
+     "titre": "La farine et l'huile",
+     "texte": "Réclame la promesse faite à la veuve de Sarepta : la farine ne manquera point et l'huile ne diminuera point. (1 Rois 17:14-16)"
+    },
+    {
+     "titre": "La faveur comme Ruth",
+     "texte": "Demande à Dieu de te faire trouver grâce aux yeux de ceux qui peuvent t'employer, comme Ruth aux yeux de Boaz. (Ruth 2:2 ; Ruth 2:10)"
+    },
+    {
+     "titre": "Un petit travail honnête",
+     "texte": "Prie pour un travail honnête en attendant, même petit, et pour la bénédiction sur tes mains. (Zacharie 4:10 ; Proverbes 13:4)"
     }
    ]
   },
@@ -78,6 +112,10 @@
     {
      "titre": "L'oisiveté qui ouvre des portes dangereuses",
      "texte": "Demande à Dieu de te garder du danger de l'oisiveté prolongée — les heures vides qui ouvrent la porte à la tentation et à la dépression. Que ton temps d'attente soit rempli de Lui. (Proverbes 16:27)"
+    },
+    {
+     "titre": "Les arnaques et les faux recrutements",
+     "texte": "Prie pour être gardé des arnaques en ligne, des faux recruteurs, des diplômes falsifiés et de toute voie malhonnête. (Proverbes 28:6 ; Proverbes 10:9)"
     }
    ]
   },
@@ -92,6 +130,10 @@
     {
      "titre": "Les paroles de mort sur ton avenir",
      "texte": "Par le Sang de Jésus, annule toute parole prononcée sur toi annonçant l'échec ou l'inutilité. Déclare que tes mains sont bénies et que ta carrière est dans la main de l'Éternel. (Jérémie 29:11)"
+    },
+    {
+     "titre": "Le désespoir",
+     "texte": "Au nom de Jésus, rejette le désespoir. Dis à ton âme : « Espère en Dieu, car je le louerai encore. » (Psaume 42:6 ; Lamentations 3:25-26)"
     }
    ]
   },
@@ -106,6 +148,10 @@
     {
      "titre": "Les leçons de cette saison",
      "texte": "Rends grâce pour ce que cette saison difficile construit en toi — la patience, le caractère, la foi qui ne dépend pas des circonstances. Ce que tu deviens vaut ce que tu traverses. (Jacques 1:2-4 ; Romains 5:3-4)"
+    },
+    {
+     "titre": "L'élévation vient de Dieu",
+     "texte": "Remercie Dieu parce que l'élévation ne vient ni de l'orient ni de l'occident, mais de Lui qui élève. (Psaume 75:7-8)"
     }
    ]
   }

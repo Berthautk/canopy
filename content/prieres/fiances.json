@@ -5,8 +5,22 @@
  "titre": "Fiancés",
  "nom_court": "Fiancés",
  "image": "/assets/temoignage/couple-marie.webp",
- "resume": "Sujets de prière pour : fiancés, en suivant le Notre Père.",
+ "resume": "Préparer un mariage et pas seulement une fête, la pureté, apprendre à se parler, puis prier ensemble.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Dieu qui a créé le mariage",
+     "texte": "Adore Dieu qui a dit : « Il n'est pas bon que l'homme soit seul », et qui a institué le mariage. (Genèse 2:18 ; Genèse 2:24)"
+    },
+    {
+     "titre": "Christ et l'Église",
+     "texte": "Bénis Jésus qui a aimé l'Église et s'est livré pour elle, modèle de tout mariage. (Éphésiens 5:25)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -36,6 +50,14 @@
     {
      "titre": "Sa volonté dans ta pureté",
      "texte": "Demande la grâce de garder cette relation dans la volonté de Dieu jusqu'au jour du mariage. Que vous vous aidiez mutuellement à marcher dans la sainteté. (1 Thessaloniciens 4:3)"
+    },
+    {
+     "titre": "Une préparation au mariage",
+     "texte": "Prie pour que vous receviez une vraie préparation au mariage auprès d'un pasteur ou d'un couple mûr, et que vous sachiez quitter, vous attacher et devenir une seule chair. (Genèse 2:24 ; Proverbes 24:3-4)"
+    },
+    {
+     "titre": "Parler de tout avant le mariage",
+     "texte": "Demande à Dieu le courage de parler ensemble de l'argent, des enfants, de la foi, du travail et des familles, avant le mariage. (Luc 14:28 ; Amos 3:3)"
     }
    ]
   },
@@ -50,6 +72,10 @@
     {
      "titre": "La sagesse dans les préparatifs",
      "texte": "Demande à Dieu de vous donner la sagesse pour gérer les préparatifs du mariage — les priorités, les dépenses — sans vous épuiser et sans vous diviser. (Jacques 1:5)"
+    },
+    {
+     "titre": "Une fête sans dettes",
+     "texte": "Prie pour que les préparatifs ne vous mettent pas dans les dettes, et que vous ayez la sagesse de faire selon vos moyens. (Proverbes 21:5 ; Proverbes 22:7)"
     }
    ]
   },
@@ -68,6 +94,10 @@
     {
      "titre": "Pardonner ton futur conjoint",
      "texte": "Dis à Dieu que tu pardonnes ton futur conjoint — pour les paroles blessantes, les moments d'incompréhension, les comportements qui t'ont déçu. Un mariage qui commence sans pardon commence avec un poids. (Éphésiens 4:32)"
+    },
+    {
+     "titre": "Écouter avant de parler",
+     "texte": "Demande pardon pour les paroles dures et les colères. Prie pour être prompts à écouter, lents à parler et lents à vous mettre en colère. (Jacques 1:19 ; Éphésiens 4:26)"
     }
    ]
   },
@@ -82,6 +112,10 @@
     {
      "titre": "Les disputes destructrices",
      "texte": "Intercède pour que les tensions normales des fiançailles ne se transforment pas en disputes profondes qui ébranlent votre engagement. Que vous appreniez à gérer les conflits avec maturité. (Éphésiens 4:26-27)"
+    },
+    {
+     "titre": "Des limites claires",
+     "texte": "Demandez à Dieu la force de garder les limites que vous avez fixées ensemble, et des amis à qui rendre compte. (Hébreux 13:4 ; 1 Thessaloniciens 4:3-4)"
     }
    ]
   },
@@ -96,6 +130,14 @@
     {
      "titre": "Les obstacles aux préparatifs",
      "texte": "Par le Sang de l'Alliance, renverse tout obstacle financier, administratif ou logistique dressé contre les préparatifs de votre mariage. Déclare que ce que Dieu a planifié se réalisera. (Zacharie 9:11 ; Apocalypse 3:8)"
+    },
+    {
+     "titre": "Personne ne divise",
+     "texte": "Déclare que personne ne séparera ce que Dieu est en train d'unir : ni les familles, ni les jaloux, ni les forces des ténèbres. (Matthieu 19:6 ; Ésaïe 54:17)"
+    },
+    {
+     "titre": "La paix entre les familles",
+     "texte": "Prie pour que la dot et les cérémonies se fassent dans la paix, et que les deux familles soient en paix autant que cela dépend de vous. (Romains 12:18)"
     }
    ]
   },
@@ -110,6 +152,10 @@
     {
      "titre": "La pureté tenue jusqu'ici",
      "texte": "Rends grâce à Dieu pour chaque jour de pureté maintenu dans cette relation. Sa grâce vous a gardés — et Sa grâce vous portera jusqu'à la nuit de noces. (1 Thessaloniciens 4:3 ; 2 Corinthiens 12:9)"
+    },
+    {
+     "titre": "Le foyer qui vient",
+     "texte": "Remercie Dieu à l'avance pour le foyer qu'Il bâtit, car si l'Éternel ne bâtit la maison, ceux qui la bâtissent travaillent en vain. (Psaume 127:1)"
     }
    ]
   }

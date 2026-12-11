@@ -5,8 +5,22 @@
  "titre": "Élèves",
  "nom_court": "Élèves",
  "image": "/assets/famille-quotidien/mere-aide-aux-devoirs.webp",
- "resume": "Sujets de prière pour : élèves, en suivant le Notre Père.",
+ "resume": "Dieu donne l'intelligence, travailler sans tricher, choisir ses amis, puis prier pour ses études.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Celui qui donne la sagesse",
+     "texte": "Adore Dieu, car c'est Lui qui donne la sagesse ; de Sa bouche sortent la connaissance et l'intelligence. (Proverbes 2:6)"
+    },
+    {
+     "titre": "Le Dieu de Daniel",
+     "texte": "Bénis le Dieu de Daniel, qui révèle ce qui est profond et caché, et qui donne la sagesse aux sages. (Daniel 2:20-22)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -32,6 +46,10 @@
     {
      "titre": "Sa volonté dans tes fréquentations",
      "texte": "Intercède pour que Dieu place autour de toi les bonnes personnes à l'école — de bons amis, de bons modèles qui t'attirent vers le haut et non vers le bas. (Proverbes 13:20)"
+    },
+    {
+     "titre": "Étudier pour le Seigneur",
+     "texte": "Demande à Dieu de t'aider à étudier de bon cœur, comme pour le Seigneur, et pas seulement pour la note. (Colossiens 3:23)"
     }
    ]
   },
@@ -50,6 +68,18 @@
     {
      "titre": "La provision de tes besoins scolaires",
      "texte": "Présente à Dieu tes besoins matériels précis pour tes études — les fournitures, les frais, les livres. Il pourvoit aussi dans ces détails concrets. (Philippiens 4:19)"
+    },
+    {
+     "titre": "Grandir comme Jésus",
+     "texte": "Prie pour croître en sagesse, en stature et en grâce devant Dieu et devant les hommes, comme Jésus. (Luc 2:52)"
+    },
+    {
+     "titre": "L'intelligence de Daniel",
+     "texte": "Demande à Dieu de te donner, comme à Daniel et à ses amis, la science, l'intelligence et la sagesse. (Daniel 1:17 ; Jacques 1:5)"
+    },
+    {
+     "titre": "Le courage de réviser chaque jour",
+     "texte": "Prie pour avoir la discipline de la fourmi : travailler chaque jour, même sans surveillance. (Proverbes 6:6-8)"
     }
    ]
   },
@@ -86,6 +116,10 @@
     {
      "titre": "La peur des examens et le découragement",
      "texte": "Demande à Dieu de te garder de l'anxiété face aux évaluations et de la tentation d'abandonner quand c'est difficile. Que la persévérance forme ton caractère. (2 Timothée 1:7 ; Galates 6:9)"
+    },
+    {
+     "titre": "La curiosité sur internet",
+     "texte": "Prie pour être gardé de la curiosité dangereuse sur internet : les sites, les groupes et les sectes qui recrutent des élèves. Ne donne jamais ton nom pour voir. (Éphésiens 5:11 ; Proverbes 1:10)"
     }
    ]
   },
@@ -100,6 +134,10 @@
     {
      "titre": "La violence et le harcèlement à l'école",
      "texte": "Par le Sang de Jésus, protège chaque élève contre la violence et le harcèlement. Que les anges de Dieu soient déployés dans chaque salle de classe et chaque couloir. (Psaume 91:3 ; Psaume 34:8)"
+    },
+    {
+     "titre": "Les élèves harcelés",
+     "texte": "Intercède pour les élèves moqués, frappés ou rackettés. Demande à Dieu de les protéger et de leur donner le courage de parler à un adulte. (Psaume 82:3-4 ; Psaume 10:17-18)"
     }
    ]
   },
@@ -114,6 +152,10 @@
     {
      "titre": "La protection et la faveur reçues",
      "texte": "Rends grâce à Dieu pour Sa protection sur toi à l'école et pour la faveur qu'Il t'accorde auprès de tes enseignants. Chaque progrès, même petit, est une œuvre de Dieu en toi. (Philippiens 1:6)"
+    },
+    {
+     "titre": "Mes enseignants",
+     "texte": "Remercie Dieu pour tes enseignants et prie pour eux, leur patience et leur santé. (1 Thessaloniciens 5:12-13)"
     }
    ]
   }

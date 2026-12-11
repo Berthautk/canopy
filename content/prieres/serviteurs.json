@@ -5,8 +5,22 @@
  "titre": "Serviteurs de Dieu",
  "nom_court": "Serviteurs de Dieu",
  "image": "/assets/eglise/pasteur-predication.webp",
- "resume": "Sujets de prière pour : serviteurs de dieu, en suivant le Notre Père.",
+ "resume": "L'appel, veiller sur soi, les pièges de l'orgueil et de l'argent, puis prier pour ceux qui servent.",
  "phases": [
+  {
+   "num": "1",
+   "titre": "Que Ton nom soit sanctifié",
+   "sujets": [
+    {
+     "titre": "Le Bon Berger",
+     "texte": "Adore Jésus, le bon berger qui donne Sa vie pour Ses brebis, et le souverain pasteur de l'Église. (Jean 10:11 ; 1 Pierre 5:4)"
+    },
+    {
+     "titre": "Celui qui appelle",
+     "texte": "Bénis Dieu qui appelle et qui donne à Son Église des apôtres, des prophètes, des évangélistes, des pasteurs et des docteurs. (Éphésiens 4:11-12)"
+    }
+   ]
+  },
   {
    "num": "2",
    "titre": "Que Ton Règne vienne",
@@ -18,6 +32,14 @@
     {
      "titre": "L'unité des Églises de ta ville",
      "texte": "Intercède pour l'unité des pasteurs et des serviteurs de ta ville. Que les rivalités soient brisées, que la jalousie soit vaincue, que le corps de Christ présente un front uni face à l'ennemi. (Jean 17:21)"
+    },
+    {
+     "titre": "Ton pasteur par son nom",
+     "texte": "Nomme ton pasteur et ceux qui servent dans ton église. Demande que le règne de Dieu soit d'abord dans leur propre cœur et dans leur maison. (1 Thessaloniciens 5:12-13 ; Hébreux 13:17)"
+    },
+    {
+     "titre": "Les familles des serviteurs",
+     "texte": "Prie pour l'épouse ou l'époux et les enfants des serviteurs de Dieu. Que le ministère ne détruise pas leur foyer, et que leurs enfants aiment le Seigneur. (1 Timothée 3:4-5 ; Josué 24:15)"
     }
    ]
   },
@@ -32,6 +54,14 @@
     {
      "titre": "Sa volonté dans la Parole et les âmes",
      "texte": "Demande à Dieu de t'accorder une révélation fraîche de Sa Parole. Intercède pour les âmes que tu rencontreras — que Sa volonté s'accomplisse dans chacune d'elles. (Ézéchiel 34:15 ; Jean 16:8)"
+    },
+    {
+     "titre": "Être avec Lui avant d'être envoyé",
+     "texte": "Demande que les serviteurs de Dieu passent du temps avec Jésus avant de travailler pour Lui, dans la prière et la Parole. (Marc 3:14 ; Actes 6:4)"
+    },
+    {
+     "titre": "Des frères à qui rendre compte",
+     "texte": "Prie pour que chaque serviteur ait des frères fidèles à qui il rend compte et qui peuvent le reprendre avec amour. (Proverbes 27:17 ; Ecclésiaste 4:9-10)"
     }
    ]
   },
@@ -50,6 +80,14 @@
     {
      "titre": "L'onction fraîche pour le service",
      "texte": "Demande à Dieu de renouveler l'onction de Son Esprit sur toi pour le service. Que tu n'agisses pas dans ta propre force mais dans la puissance du Saint-Esprit. (Actes 1:8 ; Psaume 92:11)"
+    },
+    {
+     "titre": "Le repos des serviteurs",
+     "texte": "Prie pour que les serviteurs fatigués trouvent du repos, comme Élie que Dieu a nourri et fait dormir. (Marc 6:31 ; 1 Rois 19:5-8)"
+    },
+    {
+     "titre": "La parole hardie",
+     "texte": "Demande que, quand ils ouvrent la bouche, il leur soit donné d'annoncer hardiment le mystère de l'Évangile. (Éphésiens 6:19 ; Colossiens 4:3)"
     }
    ]
   },
@@ -82,6 +120,10 @@
     {
      "titre": "L'immoralité et le découragement ministériel",
      "texte": "Prie pour être gardé de toute tentation d'immoralité dans l'exercice du ministère. Que le Saint-Esprit te rappelle que la moisson appartient à Dieu et non à toi. (1 Corinthiens 6:18 ; Galates 6:9)"
+    },
+    {
+     "titre": "Un cœur de serviteur",
+     "texte": "Demande que les responsables ne dominent pas sur le troupeau, mais servent comme Jésus qui a lavé les pieds de Ses disciples. (Marc 10:43-45 ; 1 Pierre 5:3)"
     }
    ]
   },
@@ -96,6 +138,14 @@
     {
      "titre": "Les complots et la résistance dans les cœurs",
      "texte": "Par le Sang de Jésus, protège ta vie, ta famille et ton ministère de tout complot. Tranche toute résistance dans les cœurs de ceux qui entendront la Parole. (És 54:17 ; Hébreux 4:12)"
+    },
+    {
+     "titre": "Le relèvement de ceux qui sont tombés",
+     "texte": "Intercède pour les serviteurs qui sont tombés. Demande à Dieu de les relever dans un esprit de douceur et de restaurer ce qui peut l'être. (Galates 6:1 ; Psaume 37:24)"
+    },
+    {
+     "titre": "La protection contre les attaques",
+     "texte": "Demande à Dieu de couvrir les serviteurs contre les attaques, les accusations et les pièges de l'ennemi. Qu'aucune arme forgée contre eux ne réussisse. (Ésaïe 54:17 ; Luc 22:31-32)"
     }
    ]
   },
@@ -110,6 +160,10 @@
     {
      "titre": "Les âmes touchées et le repos comme don",
      "texte": "Rends grâce à Dieu pour chaque âme qu'Il a sauvée à travers ton ministère — elles sont Son œuvre, pas la tienne. Reçois aussi le repos de cette nuit sans culpabilité. (1 Corinthiens 3:6-7 ; 1 Rois 19:5-6)"
+    },
+    {
+     "titre": "Ceux qui nous ont conduits",
+     "texte": "Remercie Dieu pour ceux qui t'ont annoncé la Parole et conduit dans la foi. Souviens-toi d'eux et imite leur foi. (Hébreux 13:7)"
     }
    ]
   }
