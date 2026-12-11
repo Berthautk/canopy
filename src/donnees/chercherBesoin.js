@@ -19,12 +19,12 @@ const PROCHES = {
   celibat: ['celibataires', 'mariage'], fiance: ['fiances', 'mariage'], conjoint: ['celibataires', 'fiances'],
   enfant: ['enfants', 'parents', 'famille'], fils: ['enfants', 'enfant prodigue'], fille: ['enfants', 'enfant prodigue'], sterili: ['sansenfants', 'sans enfants'], grossesse: ['sansenfants', 'enfants'],
   famille: ['famille', 'foyer'], parent: ['parents', 'famille'], maison: ['famille', 'foyer'],
-  seul: ['solitude', 'connaitre jesus', 'courage'], solitude: ['solitude', 'courage'], abandon: ['solitude', 'courage'], rejet: ['blessures', 'pardon'],
+  seul: ['seul', 'solitude', 'connaitre', 'courage'], solitude: ['solitude', 'courage'], abandon: ['solitude', 'courage'], rejet: ['blessures', 'pardon'],
   colere: ['pardon', 'aimer et pardonner'], pardon: ['pardon', 'repentance'], vengean: ['pardon', 'injustice'], injust: ['injustice'], trahi: ['pardon', 'blessures'], blesse: ['blessures', 'pardon'],
   peche: ['repentance', 'pardon', 'saintete'], coupab: ['repentance', 'pardon'], honte: ['repentance', 'pardon', 'grace'],
   porno: ['tentation', 'dependances', 'purete'], sex: ['tentation', 'purete', 'saintete'], tent: ['tentation', 'saintete'], alcool: ['dependances'], drogue: ['dependances'], tabac: ['dependances'], addict: ['dependances'], dependan: ['dependances'],
   sorcel: ['occultisme', 'combat'], marabout: ['occultisme', 'combat'], cauchemar: ['occultisme', 'combat', 'paix'], attaque: ['combat', 'occultisme'], envout: ['occultisme', 'combat'], demon: ['occultisme', 'combat'],
-  doute: ['foi', 'foi et confiance'], foi: ['foi', 'foi et confiance'], loin: ['connaitre jesus', 'repentance'], froid: ['rempli du saint esprit', 'aimer la parole'], tiede: ['rempli du saint esprit', 'saintete'],
+  doute: ['foi', 'foi et confiance'], foi: ['foi', 'foi et confiance'], loin: ['connaitre', 'repentance'], froid: ['rempli du saint esprit', 'aimer la parole'], tiede: ['rempli du saint esprit', 'saintete'],
   priere: ['prier sans cesse', 'priere'], prier: ['prier sans cesse', 'priere'], bible: ['aimer la parole'], esprit: ['rempli du saint esprit'],
   eglise: ['mon eglise', 'serviteurs'], pasteur: ['serviteurs', 'mon eglise'], pays: ['nation', 'autorites'], guerre: ['nation', 'paix'], persecut: ['persecutes'],
   temoign: ['temoigner', 'evangelisation'], evangel: ['evangelisation', 'temoigner', 'ames'], musulman: ['musulmans'], salut: ['salut', 'ames'], convert: ['salut', 'ames'],
@@ -33,14 +33,23 @@ const PROCHES = {
 
 const mots = (t) => simplifier(t || '').replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((m) => m.length > 2 && !VIDES.has(m));
 
+// Pour chaque mot écrit : le mot lui-même et ses mots proches. Chaque mot écrit compte une seule fois,
+// pour qu'un mot qui a beaucoup de proches (« mari ») n'écrase pas les autres (« malade », « hôpital »).
 function cles(texte) {
-  const base = mots(texte), sortie = new Set(base);
-  for (const m of base) for (const [racine, liste] of Object.entries(PROCHES)) if (m.startsWith(racine)) liste.forEach((x) => mots(x).forEach((y) => sortie.add(y)));
-  return [...sortie];
+  return mots(texte).map((m) => {
+    const groupe = new Set([m]);
+    for (const [racine, liste] of Object.entries(PROCHES)) if (m.startsWith(racine)) liste.forEach((x) => mots(x).forEach((y) => groupe.add(y)));
+    return [...groupe];
+  });
 }
 
 // Deux mots « se rejoignent » s'ils commencent pareil (malade / maladie, enfant / enfants).
-const rejoint = (a, b) => { const n = Math.min(a.length, b.length, 6); return n >= 4 ? a.slice(0, n) === b.slice(0, n) : a === b; };
+const rejoint = (a, b) => {
+  if (a === b) return true;
+  const n = Math.min(a.length, b.length);
+  if (n < 5) return a + 's' === b || b + 's' === a;   // mots courts : seulement le pluriel (mari / maris, pas Marie)
+  return a.slice(0, Math.min(n, 6)) === b.slice(0, Math.min(n, 6));
+};
 
 let INDEX = null;
 function index() {
@@ -57,9 +66,9 @@ function index() {
 
 function note(e, q) {
   let s = 0;
-  for (const m of q) {
-    if (e.titre.some((t) => rejoint(m, t))) s += 3;
-    else if (e.reste.some((t) => rejoint(m, t))) s += 1;
+  for (const groupe of q) {
+    if (groupe.some((m) => e.titre.some((t) => rejoint(m, t)))) s += 3;
+    else if (groupe.some((m) => e.reste.some((t) => rejoint(m, t)))) s += 1;
   }
   return s;
 }
