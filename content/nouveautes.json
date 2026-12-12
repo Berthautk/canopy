@@ -1,6 +1,30 @@
 {
   "elements": [
     {
+      "id": "2026-12-12-lecture",
+      "date": "2026-12-12",
+      "titre": "Prier et lire sans distraction",
+      "texte": "La prière ou l'enseignement s'affiche seul, en plein écran, avec Écouter, Continuer et Recommencer. Les questions viennent après la lecture.",
+      "lien": "#/priere/section/veilles",
+      "image": "/assets/photos/plus-lecture-banc.webp"
+    },
+    {
+      "id": "2026-12-12-navigation",
+      "date": "2026-12-12",
+      "titre": "Une navigation plus simple",
+      "texte": "Quatre onglets en bas, une petite barre pour passer d'une rubrique à l'autre, et le bouton ⋮ qui range tout le reste.",
+      "lien": "#/accueil",
+      "image": "/assets/photos/plus-telephone.webp"
+    },
+    {
+      "id": "2026-12-12-accompagner",
+      "date": "2026-12-12",
+      "titre": "Accompagner : quoi faire cette semaine",
+      "texte": "Pour chaque personne que tu accompagnes, l'application propose les enseignements de la semaine et un message à lui envoyer.",
+      "lien": "#/accompagner",
+      "image": "/assets/photos/grandir-accompagnement.webp"
+    },
+    {
       "id": "2026-11-26-veilles",
       "date": "2026-11-26",
       "titre": "Les veilles de prière changent chaque jour",

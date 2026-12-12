@@ -30,8 +30,12 @@ function biblique(texte) {
   });
 }
 
-export function TexteRefs({ texte }) {
-  if (!texte) return null;
+// Typographie française : « » ; : ! ? ne restent jamais seuls en début ou en fin de ligne.
+export const insecables = (t) => t.replace(/« /g, '«\u00a0').replace(/ ([»:;!?])/g, '\u00a0$1');
+
+export function TexteRefs({ texte: brut }) {
+  if (!brut) return null;
+  const texte = insecables(brut);
   const sortie = []; let fin = 0;
   for (const m of texte.matchAll(SOURCES)) {
     const lien = lienSource(m); if (!lien) continue;

@@ -8,7 +8,6 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { SujetsACocher, blocsSujets } from './Veille.jsx';
-import { ChampPrier } from './Mesure.jsx';
 import { SerieDeVeilles, SemaineDePriere, PrierEnsemble, MesDernieresNotes } from './Veille.jsx';
 import { lireEnCours } from '../../donnees/veilleEnCours.js';
 import { statistiques } from '../../donnees/priere.js';
@@ -23,17 +22,6 @@ import { aiPrie, noterPriere, journal } from '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
 import { BESOINS, besoinDeLaSemaine, prieresDu, combatsDu } from '../../donnees/besoins.js';
-
-const FACONS = [
-  ['#/priere/section/veilles', '/assets/photos/prier-colline-soleil.webp', 'Les veilles du jour'],
-  ['#/priere/section/themes', '/assets/photos/prier-famille-repas.webp', 'Tous les sujets de prière'],
-  ['#/priere/section/proche', '/assets/photos/prier-pour-un-ami.webp', 'Prier pour un proche'],
-  ['#/priere/section/combat', '/assets/photos/prier-eglise-genoux.webp', 'Combat spirituel'],
-  ['#/priere/nuit', '/assets/objets-bibliques/lanterne.webp', 'Nuit de prière'],
-  ['#/priere/jeune', '/assets/photos/grandir-notes-lampe.webp', 'Jeûne et prière'],
-  ['#/priere/section/journal', '/assets/photos/plus-bible-cahier.webp', 'Mon journal de prière'],
-  ['#/priere/demander', '/assets/photos/fardeau-paix-retrouvee.webp', 'Demander la prière'],
-];
 
 // Ce que chaque veille veut dire, en une phrase : on choisit celle qui convient à l'heure.
 const EXPLICATION = {
@@ -79,16 +67,7 @@ export function Priere({ section = null }) {
       {!section && <GrilleBesoins />}
 
       {!section && <>
-        <h2 class="titre-section">Choisis ta façon de prier</h2>
-        <div class="grille-besoins">
-          {FACONS.map(([lien, image, titre]) => (
-            <a class="carte besoin-tuile" href={lien}>
-              <img src={image} alt="" loading="lazy" />
-              <span class="besoin-tuile__titre">{titre}</span>
-            </a>))}
-        </div>
-        <ChampPrier />
-
+        {/* « Choisis ta façon de prier » et le champ de recherche sont dans la petite barre (Les veilles, Sur mesure…) : on ne les répète plus ici. */}
         <h2 class="titre-section">Ma vie de prière</h2>
         <SerieDeVeilles aiPrie={priees} />
         <section class="carte bloc semaine-carte">

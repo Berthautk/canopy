@@ -1789,3 +1789,7 @@ body.sans-defilement { overflow: hidden; }
 .avant-lecture { margin: 14px 6px 0; text-align: center; color: var(--texte-doux); font-size: .9rem; line-height: 1.45; }
 .avant-lecture__retour { display: block; margin: 18px auto 0; text-align: center; }
 .page.accueil > :first-child { margin-top: 14px; }
+/* Lecture plus aérée : un vrai espace entre les paragraphes de l'introduction et des parties. */
+.ens-intro { display: grid; gap: 12px; padding: 12px 14px; border-radius: 12px; }
+.lecteur__corps .section-ens { gap: 14px; }
+.lecteur__corps .ens-intro p, .lecteur__corps .section-ens__texte { font-size: inherit; }
