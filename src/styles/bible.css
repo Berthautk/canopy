@@ -288,3 +288,18 @@ button.selecteur { font: inherit; cursor: pointer; }
 
 /* Verset surligné : fond pâle, donc texte toujours foncé, même en thème sombre (sinon texte clair sur fond clair). */
 .v--surligne, .v--surligne .v__n { color: #1d2333 !important; }
+/* Méditation par étapes : une seule étape à l'écran. */
+.meditation__etapes { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0 4px; padding: 0; }
+.meditation__etapes li { display: grid; justify-items: center; gap: 4px; font-size: .72rem; text-align: center; color: var(--texte-doux, #6b7280); line-height: 1.2; }
+.meditation__etapes li span { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .8rem; background: var(--surface-2, #eee); }
+.meditation__etapes li.actif { color: var(--titre); font-weight: 700; }
+.meditation__etapes li.actif span { background: var(--or, #c9a54c); color: #fff; }
+.meditation__etapes li.fait span { background: var(--sauge); color: #fff; }
+.meditation__suite { width: 100%; justify-content: center; margin-top: 8px; }
+.meditation__une-question { gap: 14px; padding: 18px 16px; }
+.meditation__q { font-size: 1.15rem; font-weight: 600; line-height: 1.45; margin: 0; }
+.meditation__une-question .champ--zone { min-height: 110px; }
+.meditation__nav { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.meditation__une-question .lien { justify-self: center; }
+.meditation__texte p { margin: 0; line-height: 1.6; }
+.meditation__texte { gap: 14px; }

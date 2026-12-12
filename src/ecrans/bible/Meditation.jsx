@@ -5,8 +5,6 @@ import { notifier } from '../../composants/Notification.jsx';
 import { usePassage, TextePassage, CarteVerset } from '../../composants/Verset.jsx';
 import { meditationDuJour } from '../../donnees/contenu.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
-import { voix } from '../../audio/voix.js';
-import { useSignal } from '../../outils/signal.js';
 import { ecrireReference } from '../../bible/references.js';
 import { partager } from '../../outils/partage.js';
 import { compter } from '../../donnees/mesure.js';
@@ -24,27 +22,37 @@ const QUESTIONS = [
 ];
 
 // Écran 19 : méditation du jour, accordée au verset du jour.
+// Une seule étape à l'écran : le texte, puis les questions une par une, puis la méditation, puis le défi et la prière.
+const ETAPES = ['Lire le texte', 'Méditer', 'La méditation', 'Pour aujourd\'hui'];
+const cleEtape = (id) => 'yeshaya:meditation-etape:' + id;
+
 export function Meditation() {
   const m = meditationDuJour();
   const etat = usePassage(m.reference);
-  const va = useVoixActive(m.id);
-  const v = useSignal(voix);
+  const [etape, setEtapeBrute] = useState(() => { try { return +localStorage.getItem(cleEtape(m.id)) || 0; } catch { return 0; } });
+  const [q, setQ] = useState(0);
+  const idVoix = m.id + ':' + etape;
+  const va = useVoixActive(idVoix);
   const [rep, setRep] = useState({});
-  const [lire, setLire] = useState(false);
   useEffect(() => { get(CLE).then((t) => { const x = (t || {})[m.id]; if (x?.reponses) setRep(x.reponses); }).catch(() => {}); }, [m.id]);
-  const enregistrer = async () => {
+  const enregistrer = async (silence) => {
     const t = (await get(CLE).catch(() => ({}))) || {};
     t[m.id] = { reponses: rep, date: new Date().toISOString() };
-    await set(CLE, t).catch(() => {}); notifier('Méditation enregistrée'); compter('meditation', m.id);
+    await set(CLE, t).catch(() => {}); if (!silence) notifier('Réponses enregistrées'); compter('meditation', m.id);
   };
+  const setEtape = (n) => { setEtapeBrute(n); try { localStorage.setItem(cleEtape(m.id), String(n)); } catch {} scrollTo(0, 0); };
   const d = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const date = d.charAt(0).toUpperCase() + d.slice(1);
-  const ouvert = lire || v.id === m.id;
-  // Ordre de lecture à voix haute : texte biblique, questions, méditation, défi, verset à mémoriser, prière.
-  const iQ = 2, iT = iQ + QUESTIONS.length + 1, iD = iT + m.texte.length, iM = iD + 1, iP = iM + 1;
-  const blocs = [{ texte: 'Méditation du jour. ' + m.titre + '.' }, { reference: m.reference },
-    { texte: 'Pose-toi ces questions, et prends le temps d\'y répondre.' }, ...QUESTIONS.map((q) => ({ texte: q })),
-    ...m.texte.map((t) => ({ texte: t })), { texte: 'Le défi du jour. ' + m.defi }, { texte: 'Le verset à mémoriser.' }, { texte: 'Prière. ' + m.priere }];
+  const toutes = [...QUESTIONS, 'Et pour aller plus loin : ' + m.question];
+  const cleQ = (i) => (i < QUESTIONS.length ? i : 'q');
+
+  // Ce que la voix lit à chaque étape (seulement ce qui est à l'écran).
+  const blocs = [
+    [{ texte: 'Méditation du jour. ' + m.titre + '.' }, { reference: m.reference }],
+    [{ texte: toutes[q] }],
+    m.texte.map((t) => ({ texte: t })),
+    [{ texte: 'Le défi du jour. ' + m.defi }, { texte: 'Le verset à mémoriser.' }, { texte: 'Prière. ' + m.priere }],
+  ][etape];
 
   return (
     <div class="page meditation">
@@ -52,55 +60,65 @@ export function Meditation() {
         <img src="/assets/paysages/lever-soleil-collines.webp" alt="" />
         <div><h2>{m.titre}</h2><p>Méditation du jour · {date}</p></div>
       </div>
-      <BarreEcoute id={m.id} titre="Écouter toute la méditation" blocs={blocs} />
+      <ol class="meditation__etapes" aria-label="Étapes de la méditation">
+        {ETAPES.map((t, i) => <li class={i === etape ? 'actif' : i < etape ? 'fait' : ''} aria-current={i === etape ? 'step' : undefined}><span>{i + 1}</span>{t}</li>)}
+      </ol>
+      <BarreEcoute id={idVoix} titre={etape === 1 ? 'Écouter la question' : 'Écouter cette étape'} blocs={blocs} />
 
-      <section class="carte meditation__verset" {...va(1)}>
-        <span class="pastille pastille--or"><Icone nom="bible" taille={16} /> 1 · Lis le texte, lentement</span>
-        {etat.ref && <h3>{ecrireReference(etat.ref)}</h3>}
-        <TextePassage etat={etat} />
-        <p class="ligne__desc" style="margin:6px 0 0">Verset du jour : {m.verset}</p>
-      </section>
+      {etape === 0 && (
+        <section class="carte meditation__verset">
+          {etat.ref && <h3 {...va(1)}>{ecrireReference(etat.ref)}</h3>}
+          <p class="ligne__desc" style="margin:0">Lis le texte lentement, une ou deux fois.</p>
+          <div {...va(1)}><TextePassage etat={etat} /></div>
+          <button class="bouton bouton--or meditation__suite" onClick={() => setEtape(1)}>J'ai lu le texte : méditer<Icone nom="chevron" taille={18} /></button>
+        </section>
+      )}
 
-      <section class="carte meditation__bloc">
-        <h3 {...va(iQ)}><span class="ligne__icone"><Icone nom="cible" /></span> 2 · Médite avec ces questions</h3>
-        <p class="ligne__desc" style="margin-top:0">Relis le texte, puis réponds pour toi-même. Tes réponses restent sur ton téléphone.</p>
-        {QUESTIONS.map((q, i) => (
-          <div class="meditation__question" {...va(iQ + 1 + i)}>
-            <p class="ligne__titre">{i + 1}. {q}</p>
-            <textarea class="champ champ--zone" rows={2} value={rep[i] || ''} placeholder="Ma réponse…" onInput={(e) => setRep({ ...rep, [i]: e.currentTarget.value })} />
+      {etape === 1 && (
+        <section class="carte meditation__bloc meditation__une-question">
+          <p class="pastille pastille--or pastille--mini">Question {q + 1} sur {toutes.length}</p>
+          <p class="meditation__q" {...va(0)}>{toutes[q]}</p>
+          <textarea class="champ champ--zone" rows={4} value={rep[cleQ(q)] || ''} placeholder="Ma réponse (elle reste sur ton téléphone)…"
+            onInput={(e) => setRep({ ...rep, [cleQ(q)]: e.currentTarget.value })} />
+          <div class="meditation__nav">
+            <button class="bouton bouton--contour" onClick={() => (q ? setQ(q - 1) : setEtape(0))}>Précédent</button>
+            {q < toutes.length - 1
+              ? <button class="bouton bouton--or" onClick={() => setQ(q + 1)}>Suivant</button>
+              : <button class="bouton bouton--or" onClick={() => { enregistrer(true); setEtape(2); }}>Continuer</button>}
           </div>
-        ))}
-        <div class="meditation__question">
-          <p class="ligne__titre">Et pour aller plus loin : {m.question}</p>
-          <textarea class="champ champ--zone" rows={2} value={rep.q || ''} placeholder="Ma réponse…" onInput={(e) => setRep({ ...rep, q: e.currentTarget.value })} />
-        </div>
-        <button class="bouton bouton--contour bouton--petit" onClick={enregistrer}><Icone nom="note" taille={16} /> Enregistrer mes réponses</button>
-      </section>
+          <button class="lien" onClick={() => { enregistrer(true); setEtape(2); }}>Passer les questions</button>
+        </section>
+      )}
 
-      <section class="carte meditation__bloc">
-        <h3><span class="ligne__icone"><Icone nom="grandir" /></span> 3 · La méditation</h3>
-        {!ouvert ? <button class="bouton bouton--or" style="width:100%" onClick={() => setLire(true)}><Icone nom="bible" taille={18} /> Lire la méditation</button>
-          : m.texte.map((t, i) => <p {...va(iT + i)}>{t}</p>)}
-      </section>
+      {etape === 2 && (
+        <section class="carte meditation__bloc meditation__texte">
+          {m.texte.map((t, i) => <p {...va(i)}>{t}</p>)}
+          <button class="bouton bouton--or meditation__suite" onClick={() => setEtape(3)}>Continuer<Icone nom="chevron" taille={18} /></button>
+        </section>
+      )}
 
-      <section class="carte meditation__bloc meditation__defi" {...va(iD)}>
-        <h3><span class="ligne__icone"><Icone nom="verifie" /></span> 4 · Le défi du jour</h3>
-        <p>{m.defi}</p>
-      </section>
-      <section class="meditation__bloc" {...va(iM)}>
-        <h3 style="margin:14px 4px 8px">5 · Le verset à mémoriser</h3>
-        <CarteVerset reference={m.memoriser} />
-        <a class="lien" href="#/jouer/memoriser" style="display:inline-block;margin:6px 4px 0">M'exercer à le mémoriser</a>
-      </section>
-      <section class="carte meditation__bloc meditation__priere" {...va(iP)}>
-        <h3><span class="ligne__icone"><Icone nom="priere" /></span> 6 · Prière</h3>
-        <p><em>{m.priere}</em></p>
-      </section>
-
-      <div class="verset__actions" style="justify-content:center;margin-top:12px">
-        {etat.texte && <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre: m.titre, texte: `${m.titre}\n« ${etat.texte} » — ${ecrireReference(etat.ref)} (LSG)\n\nDéfi du jour : ${m.defi}`, chemin: 'bible/meditation' })}>
-          <Icone nom="partager" taille={18} /> Partager</button>}
-      </div>
+      {etape === 3 && (
+        <>
+          <section class="carte meditation__bloc meditation__defi" {...va(0)}>
+            <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Le défi du jour</h3>
+            <p>{m.defi}</p>
+          </section>
+          <section class="meditation__bloc" {...va(1)}>
+            <h3 style="margin:14px 4px 8px">Le verset à mémoriser</h3>
+            <CarteVerset reference={m.memoriser} />
+            <a class="lien" href="#/jouer/memoriser" style="display:inline-block;margin:6px 4px 0">M'exercer à le mémoriser</a>
+          </section>
+          <section class="carte meditation__bloc meditation__priere" {...va(2)}>
+            <h3><span class="ligne__icone"><Icone nom="priere" /></span> Prière</h3>
+            <p><em>{m.priere}</em></p>
+          </section>
+          <div class="verset__actions" style="justify-content:center;margin-top:12px">
+            <button class="bouton bouton--contour bouton--petit" onClick={() => { setQ(0); setEtape(0); }}><Icone nom="rejouer" taille={18} /> Recommencer</button>
+            {etat.texte && <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre: m.titre, texte: `${m.titre}\n« ${etat.texte} » — ${ecrireReference(etat.ref)} (LSG)\n\nDéfi du jour : ${m.defi}`, chemin: 'bible/meditation' })}>
+              <Icone nom="partager" taille={18} /> Partager</button>}
+          </div>
+        </>
+      )}
     </div>
   );
 }
