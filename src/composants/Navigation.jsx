@@ -48,7 +48,7 @@ export const RUBRIQUES = {
   evangeliser: { libelle: 'Accompagner', icone: 'evangeliser', route: 'evangeliser', subs: [
     ['annoncer', 'Annoncer', 'evangeliser', 'Annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
     ['conv', 'Conversations', 'groupe', 'Des exemples pour savoir quoi dire', 'evangeliser/rubrique/dialogues', ['evangeliser/dialogue', 'evangeliser/conversation']],
-    ['questions', 'Questions difficiles', 'info', 'Répondre avec douceur et vérité', 'evangeliser/rubrique/objection', []],
+    ['questions', 'Questions difficiles', 'info', 'Répondre avec douceur et vérité', 'evangeliser/rubrique/objection', ['evangeliser/article/objection-']],
     ['religion', 'Selon sa religion', 'bible', 'Parler de Jésus avec respect', 'evangeliser/rubrique/approches', ['evangeliser/approche']],
     ['temoin', 'Mon témoignage', 'note', 'Mon témoignage en 3 minutes', 'evangeliser/temoignage', []],
     ['suivi', 'Nouveaux convertis', 'coeur', 'Je suis berger, je suis nouveau converti', 'accompagner', []],
@@ -83,7 +83,7 @@ const garderBarre = (b) => { barre.valeur = b; try { localStorage.setItem(CLE, J
 export const concentre = signal(0);
 
 // Onglet et rubrique de la page ouverte.
-const debut = (chemin, r) => chemin === r || chemin.startsWith(r + '/') || chemin.startsWith(r + '?');
+const debut = (chemin, r) => chemin === r || chemin.startsWith(r + '/') || chemin.startsWith(r + '?') || (r.endsWith('-') && chemin.startsWith(r));
 export function rubriqueDe(chemin, onglet) {
   const t = RUBRIQUES[onglet]; if (!t) return null;
   let meilleur = null, long = -1;
