@@ -402,13 +402,6 @@ export function Accueil() {
   const aDesReprises = enCours(v).length > 0;
   return (
     <div class="page accueil">
-      <header class="accueil__tete">
-        <h2>{salutation(prenom)}</h2>
-        <p>Que la paix de Dieu soit avec toi aujourd'hui.</p>
-      </header>
-
-      <CommentVasTu />
-
       <MonChemin />
 
       <Aujourdhui />

@@ -1784,3 +1784,7 @@ body.sans-defilement { overflow: hidden; }
 .acc-semaine__verset { margin: 12px 0 4px; display: flex; gap: 6px; align-items: flex-start; flex-wrap: wrap; }
 .acc-fin-rencontre .pile__choix { display: grid; gap: 8px; margin: 12px 0; }
 .acc-fin-rencontre .pile__option { text-align: left; }
+
+/* Avant la lecture : une seule ligne, la page reste aérée */
+.avant-lecture { margin: 14px 6px 0; text-align: center; color: var(--texte-doux); font-size: .9rem; line-height: 1.45; }
+.avant-lecture__retour { display: block; margin: 18px auto 0; text-align: center; }

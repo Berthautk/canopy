@@ -11,7 +11,7 @@ import { partager } from '../outils/partage.js';
 // [id, libellé, icône, description, route, autres débuts de route qui allument cette rubrique, élément à montrer]
 export const RUBRIQUES = {
   accueil: { libelle: 'Accueil', icone: 'accueil', route: 'accueil', subs: [
-    ['auj', 'Aujourd\'hui', 'soleil', 'Comment vas-tu, prier maintenant, la Parole du jour', 'accueil', ['ecouter']],
+    ['auj', 'Aujourd\'hui', 'soleil', 'Prier maintenant, la Parole du jour', 'accueil', ['ecouter']],
     ['chemin', 'Mon chemin', 'cible', 'Mes 10 minutes avec Dieu et ma leçon du jour', 'accueil', [], '.mon-chemin'],
     ['fid', 'Ma fidélité', 'flamme', 'Ma série de jours, ce que j\'ai commencé et terminé', 'fidelite', []],
     ['equi', 'Mon équilibre', 'calendrier', 'Mon rythme de prière, de Parole et de méditation, avec rappels', 'equilibre', []],

@@ -46,6 +46,18 @@ function plan(e) {
 
 // Enseignement : une page courte (titre, résumé, un seul bouton), puis la lecture seule, sur tout l'écran.
 // Avant de lire, des cartes une à la fois : reprendre ou recommencer, le sujet, lire ou écouter.
+// Avant la lecture, la page reste légère : les questions et le travail viennent après l'enseignement.
+export function AvantLecture({ questions, devoir, pl, retour }) {
+  const apres = [questions ? `${questions} question${questions > 1 ? 's' : ''} pour vérifier que tu as compris` : null, devoir ? 'le travail de la semaine' : null].filter(Boolean);
+  return (
+    <>
+      {apres.length > 0 && <p class="avant-lecture">Après la lecture : {apres.join(', puis ')}.</p>}
+      {pl && <a class="lien avant-lecture__retour" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>}
+      {retour}
+    </>
+  );
+}
+
 export function EnseignementEcrit({ id, ecouter }) {
   const [etat, setEtat] = useState({ chargement: true });
   const [pile, setPile] = useState(false);
@@ -98,7 +110,8 @@ export function EnseignementEcrit({ id, ecouter }) {
       {lu && <p class="hors-ligne-ok" style="justify-content:center;margin-top:8px"><Icone nom="verifie" taille={18} /> Enseignement lu</p>}
       <LienVideo url={e.video} duree={e.video_duree} auteur={e.auteur} />
 
-      <div id="apres-lecture">
+      {!lu && <AvantLecture questions={e.questions?.length} devoir={e.devoir?.length > 0} pl={pl} />}
+      {lu && <div id="apres-lecture">
         {e.questions?.length > 0 && <Questions e={e} />}
         {e.devoir?.length > 0 && (
           <section class="carte bloc devoir">
@@ -121,7 +134,7 @@ export function EnseignementEcrit({ id, ecouter }) {
         {e.titre_original && <p class="source-mention"><b>Titre original :</b> {e.titre_original}</p>}
         {e.traduction && <p class="source-mention">{e.traduction}</p>}
         {e.source && <p class="source-mention">{e.source === 'Yeshaya' ? 'Source : Yeshaya' : e.source}</p>}
-      </div>
+      </div>}
 
       {pile && <PileCartes etiquette={'Avant de lire : ' + e.titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
         terminer={() => ouvrir({ partie: 0, voix: voixChoisie, depuisDebut: true })}
