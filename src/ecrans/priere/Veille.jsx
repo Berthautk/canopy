@@ -8,14 +8,12 @@ import { veilleDuJour, nombreDeSujets, semaineEnCours, TAILLES, jourDuCycle, ser
 import { lireEnCours, ecrireEnCours, effacerEnCours } from '../../donnees/veilleEnCours.js';
 import { noterPriere, aiPrie } from '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
-import { SujetsUnParUn } from './SujetsUnParUn.jsx';
 import { coucherDuJour } from '../../donnees/coucher.js';
 import { avancer, terminer } from '../../donnees/activites.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
-import { FinDePriere } from './FinDePriere.jsx';
 import { Accordeon } from '../../composants/Accordeon.jsx';
+import { PrierPlein } from './PrierPlein.jsx';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
-import { PriereGuidee } from '../../composants/PriereGuidee.jsx';
 import { priantsDuJour, chargerPriants, phrasePriants } from '../../donnees/ensemble.js';
 import { notesVeilles, noteDuJour, ecrireNote, dernieresNotes, supprimerNote } from '../../donnees/notesVeilles.js';
 
@@ -75,19 +73,6 @@ function AfficheDuJour({ v }) {
   );
 }
 
-// Court, normal ou complet : on choisit selon le temps dont on dispose.
-function ChoixTaille({ valeur, surChoix, v }) {
-  return (
-    <section class="choix-taille" aria-label="Durée de la veille">
-      <h3>Combien de temps as-tu ?</h3>
-      <div class="segments" role="group" aria-label="Durée">
-        {TAILLES.map((x) => <button aria-pressed={valeur === x.id} onClick={() => surChoix(x.id)}>{x.nom}<small>~ {x.minutes} min</small></button>)}
-      </div>
-      <p class="ligne__desc">{TAILLES.find((x) => x.id === valeur)?.desc} <b>{nombreDeSujets(v)} sujets.</b></p>
-    </section>
-  );
-}
-
 // À la fin de la veille : on note ce que Dieu a dit, tant que c'est frais.
 const QUESTION = {
   'veille-aube': { titre: "Ce que Dieu m'a dit ce matin", aide: 'Un mot, une pensée, un verset, un rêve. Écris vite, comme ça vient.' },
@@ -106,7 +91,8 @@ function NoteDeFin({ id }) {
 }
 
 // Moment de prière guidé (veille de l'Aube, de Midi ou du Soir), phase par phase selon le Notre Père.
-// Chaque phase prie d'abord pour le thème du jour. On avance avec « Suivant » : ce qu'on vient de prier se coche tout seul.
+// La page dit l'essentiel et propose un seul bouton. Les choix viennent ensuite, une carte à la fois,
+// puis la prière seule, un sujet à la fois, sur tout l'écran.
 export function Veille({ id, guide }) {
   const v0 = VEILLES.find((x) => x.id === 'veille-' + id) || VEILLES[0];
   const [taille, setTaille] = useState(lireTaille);
@@ -114,93 +100,64 @@ export function Veille({ id, guide }) {
   const v = veilleDuJour(v0, CYCLE_VEILLES, new Date(), taille, ADORATION);
   const etapes = [...v.phases, { num: 'proc', titre: 'Proclamations', texte: 'Termine en déclarant à voix haute ces paroles de foi.', sujets: v.proclamations }];
   // La progression se range par veille, par taille et par jour : un nouveau jour repart du début.
-  const cleJour = `${v.id}-${taille}-${new Date().toISOString().slice(0, 10)}`;
-  const [n, setN] = useMemoire('etape-' + cleJour, -1);
-  const [coches, setCoches] = useMemoire('coches-' + cleJour, {});
-  const vaE = useVoixActive(`${cleJour}-${n}`);
-
-  const fait = (k) => etapes[k].sujets.length > 0 && etapes[k].sujets.every((_, i) => coches[k]?.[i]);
-  const nbFaites = etapes.filter((_, k) => fait(k)).length, tout = nbFaites === etapes.length;
-  const prochaine = Math.max(0, etapes.findIndex((_, k) => !fait(k)));
-  const toutCocher = (k) => setCoches({ ...coches, [k]: Object.fromEntries(etapes[k].sujets.map((_, i) => [i, true])) });
-  const aller = (k) => { setN(k); scrollTo(0, 0); };
-  const [fini, setFini] = useState(false);
+  const jour = new Date().toISOString().slice(0, 10);
+  const cleJour = `${v.id}-${taille}-${jour}`;
+  const [ouvert, setOuvert] = useState(guide ? { rythme: TEMPS_SUJET, avecVoix: true } : null);
+  const [enCours, setEnCours] = useState(-1);
+  const [faite, setFaite] = useMemoire('faite-' + cleJour, false);
   const cleActivite = 'veille-' + cleJour;
-  useEffect(() => {
-    if (n >= 0 && !fini) avancer({ cle: cleActivite, type: 'veille', titre: v0.titre, lien: '#/priere/veille/' + id, fraction: (n + 1) / etapes.length, libelle: `étape ${n + 1} sur ${etapes.length}` });
-  }, [n, fini]);
-  useGardeSortie(() => (n >= 0 && !fini ? { cle: cleActivite, type: 'veille', titre: v0.titre, libelle: `étape ${n + 1} sur ${etapes.length}`, lien: '#/priere/veille/' + id } : null));
-  // On garde la trace d'une veille commencée, pour inviter à la reprendre depuis la rubrique Prière.
-  useEffect(() => {
-    if (n >= 0 && !tout) ecrireEnCours({ id: v0.id, titre: v0.titre, taille, etape: n + 1, total: etapes.length, lien: '#/priere/veille/' + id });
-  }, [n, nbFaites]);
 
-  if (n < 0) return (
+  // Toutes les étapes à la suite : chaque sujet garde le nom de son étape et l'aide de l'étape.
+  const aideDe = (e) => [e.texte, GUIDE_PHASES?.phases?.[e.num === 'proc' ? 'proc' : 'p' + e.num]?.texte].filter(Boolean).join('\n\n');
+  const sujets = etapes.flatMap((e, k) => e.sujets.map((x) => ({
+    ...x, etape: k,
+    phase: e.num === 'proc' ? 'Proclamations' : `Étape ${e.num} · ${e.titre}`,
+    phaseTexte: e.theme ? "Aujourd'hui : " + e.theme : e.sous_titre || null,
+    aide: aideDe(e) || null,
+  })));
+  const etapeDe = (i) => (sujets[Math.min(i, sujets.length - 1)]?.etape ?? 0);
+
+  useGardeSortie(() => (ouvert && enCours >= 0 && !faite ? { cle: cleActivite, type: 'veille', titre: v0.titre, libelle: `étape ${etapeDe(enCours) + 1} sur ${etapes.length}`, lien: '#/priere/veille/' + id } : null));
+  const progres = (i) => {
+    setEnCours(i);
+    const k = etapeDe(i);
+    avancer({ cle: cleActivite, type: 'veille', titre: v0.titre, lien: '#/priere/veille/' + id, fraction: (i + 1) / sujets.length, libelle: `étape ${k + 1} sur ${etapes.length}` });
+    // On garde la trace d'une veille commencée, pour inviter à la reprendre depuis la rubrique Prière.
+    ecrireEnCours({ id: v0.id, titre: v0.titre, taille, etape: k + 1, total: etapes.length, lien: '#/priere/veille/' + id });
+  };
+  const fin = () => {
+    noterPriere(v.id); effacerEnCours(); terminer(cleActivite); setFaite(true);
+    const s = serieEnCours(aiPrie.valeur);
+    notifier(s.serie > 1 ? `Amen ! ${s.serie} jours de suite : continue.` : 'Amen ! Que Dieu exauce ta prière.');
+  };
+  const j = CYCLE_VEILLES.find((x) => x.numero === jourDuCycle());
+
+  return (
     <div class={'page veille veille--' + id}>
       <div class="theme-hero"><img src={v.image} alt="" />
         <div class="theme-hero__texte"><span class="pastille pastille--or">{v.heures}</span><h2>{v.titre}</h2></div></div>
       <p class="veille__theme"><span class="veille__humeur"><Icone nom={HUMEURS[v.id]?.icone || 'soleil'} taille={15} /> {HUMEURS[v.id]?.mot}</span>{v.theme}</p>
       <AfficheDuJour v={v} />
 
-      {tout
-        ? <section class="veille__fin"><Icone nom="verifie" taille={26} /><b>Amen. Tu as prié cette veille.</b><span>Que Dieu exauce ta prière. Tu peux la recommencer ou choisir une autre durée.</span></section>
-        : nbFaites > 0 && <section class="veille__reprise"><b>Tu as laissé ta prière à l'étape {prochaine + 1} sur {etapes.length}.</b><span>Veux-tu continuer maintenant ?</span>
-            <button class="bouton bouton--or" onClick={() => aller(prochaine)}>Reprendre : {etapes[prochaine].titre}</button></section>}
+      {faite && <section class="veille__fin"><Icone nom="verifie" taille={26} /><b>Amen. Tu as prié cette veille aujourd'hui.</b><span>Que Dieu exauce ta prière. Tu peux la recommencer quand tu veux.</span></section>}
+      <button class="bouton bouton--or veille__demarrer" onClick={() => setOuvert({})}><Icone nom="priere" taille={22} /> {faite ? 'Prier encore' : 'Commencer la veille'}</button>
+      <p class="ligne__desc veille__resume">{etapes.length} étapes · {sujets.length} sujets · environ {TAILLES.find((x) => x.id === taille)?.minutes} min</p>
 
-      <ChoixTaille valeur={taille} surChoix={choisir} v={v} />
-      {!nbFaites && <button class="bouton bouton--or veille__demarrer" onClick={() => aller(0)}><Icone nom="priere" taille={22} /> Commencer la veille</button>}
-      {nbFaites > 0 && <button class="bouton bouton--contour veille__demarrer" onClick={() => { setCoches({}); aller(0); }}>Recommencer depuis le début</button>}
-      <PriereGuidee auto={guide} id={cleJour} titre={v.titre} introduction={v.introduction} idPriere={v.id}
-        etapes={etapes.map((e) => ({ titre: e.titre, texte: e.num === 'proc' ? e.texte : null, sujets: e.sujets }))} />
-
-      <section class="carte bloc"><h3><span class="ligne__icone"><Icone nom="info" /></span> Avant de commencer</h3><p><TexteRefs texte={v.introduction} /></p></section>
-      <h2 class="titre-section">Le déroulement</h2>
-      <ol class="carte deroulement">
-        {etapes.map((e, i) => (
-          <li><button onClick={() => aller(i)}>
-            <span class={'deroulement__num' + (fait(i) ? ' deroulement__num--fait' : '')}>{fait(i) ? <Icone nom="verifie" taille={16} /> : e.num === 'proc' ? '✦' : e.num}</span>
-            <span>{e.titre}<small class="deroulement__nb">{e.sujets.length} sujet{e.sujets.length > 1 ? 's' : ''}</small></span><Icone nom="chevron" taille={18} /></button></li>))}
-      </ol>
-      <p class="source-mention">Source : {v.auteur}</p>
-    </div>
-  );
-
-  if (fini) {
-    const j = CYCLE_VEILLES.find((x) => x.numero === jourDuCycle());
-    return <FinDePriere titre={v0.titre} motsCles={(j?.mots || []).join(' ') + ' ' + (j?.court || '')} message="Que Dieu exauce ta prière. Tu l'as terminée : c'est un pas de fidélité." retour="#/priere" />;
-  }
-  const e = etapes[n], derniere = n === etapes.length - 1;
-  const suivant = () => { toutCocher(n); if (derniere) { noterPriere(v.id); effacerEnCours(); terminer(cleActivite); const s = serieEnCours(aiPrie.valeur); notifier(s.serie > 1 ? `Amen ! ${s.serie} jours de suite : continue.` : 'Amen ! Que Dieu exauce ta prière.'); setFini(true); scrollTo(0, 0); } else aller(n + 1); };
-  return (
-    <div class={'page veille veille--' + id}>
-      <div class="progression progression--fine" style="margin-top:12px"><span style={{ width: ((n + 1) / etapes.length) * 100 + '%' }} /></div>
-      <p class="quiz__compteur">Étape {n + 1} sur {etapes.length}</p>
-      <div {...vaE(0)}>
-        <h2 class="phase__titre">{e.num !== 'proc' && <span class="phase__num">{e.num}</span>}{e.titre}</h2>
-        {e.sous_titre && <p class="phase__sous-titre"><TexteRefs texte={e.sous_titre} /></p>}
-        {e.theme && <p class="phase__theme"><Icone nom="priere" taille={15} /> Aujourd'hui : {e.theme}</p>}
-      </div>
-      <p class="phase__consigne">{e.sujets.length > 1 ? e.sujets.length + ' consignes, une à la fois : lis, prie avec tes mots, puis touche la flèche dorée.' : 'Lis cette consigne, puis prie avec tes mots.'}</p>
-      <SujetsUnParUn key={n} sujets={e.sujets} voixId={`${cleJour}-${n}`} faits={coches[n] || {}} setFaits={(f) => setCoches({ ...coches, [n]: f })}
-        intro={`${e.titre}. ${e.theme ? "Aujourd'hui : " + e.theme + '.' : ''}`} />
-      {/* Les explications sont rangées dans des volets : on les ouvre si on en a besoin (un seul à la fois). */}
-      <Accordeon key={'a' + n} volets={[
-        e.texte && { id: 'aide', titre: "Pour t'aider dans cette étape", contenu: <p class="phase__texte"><TexteRefs texte={e.texte} /></p> },
-        GUIDE_PHASES?.phases?.['p' + e.num] && { id: 'guide', titre: GUIDE_PHASES.phases['p' + e.num].titre, icone: 'info', contenu: <p><TexteRefs texte={GUIDE_PHASES.phases['p' + e.num].texte} /></p> },
-        e.num === 'proc' && GUIDE_PHASES?.phases?.proc && { id: 'guide', titre: GUIDE_PHASES.phases.proc.titre, icone: 'info', contenu: <p><TexteRefs texte={GUIDE_PHASES.phases.proc.texte} /></p> },
-        id === 'soir' && derniere && { id: 'coucher', titre: 'Avant de dormir : ' + coucherDuJour().titre, icone: 'lune', contenu: <><p><TexteRefs texte={`Lis lentement ${coucherDuJour().psaume.replace('Ps ', 'Psaume ')}.`} /></p>{coucherDuJour().sujets.map((x) => <p><i>{x}</i></p>)}</> },
-        n === 0 && v.verset && { id: 'parole', titre: 'La parole du jour', icone: 'bible', contenu: <CarteVerset reference={v.verset} /> },
+      <Accordeon volets={[
+        { id: 'avant', titre: 'Avant de commencer', icone: 'info', contenu: <p><TexteRefs texte={v.introduction} /></p> },
+        { id: 'deroulement', titre: 'Le déroulement', icone: 'liste', contenu: <ol class="deroulement deroulement--simple">{etapes.map((e) => <li><b>{e.num === 'proc' ? '✦' : e.num}</b> {e.titre} <small class="deroulement__nb">{e.sujets.length} sujet{e.sujets.length > 1 ? 's' : ''}</small></li>)}</ol> },
+        v.verset && { id: 'parole', titre: 'La parole du jour', icone: 'bible', contenu: <CarteVerset reference={v.verset} /> },
+        id === 'soir' && { id: 'coucher', titre: 'Avant de dormir : ' + coucherDuJour().titre, icone: 'lune', contenu: <><p><TexteRefs texte={`Lis lentement ${coucherDuJour().psaume.replace('Ps ', 'Psaume ')}.`} /></p>{coucherDuJour().sujets.map((x) => <p><i>{x}</i></p>)}</> },
       ]} />
-      {derniere && <NoteDeFin id={v.id} />}
-      <nav class="nav-phase" aria-label="Changer de phase">
-        <button class="nav-phase__bouton" onClick={() => aller(n - 1)}>
-          <Icone nom="precedent" taille={26} />
-          <span><small>Retour à</small><b>{n === 0 ? 'Sommaire' : etapes[n - 1].titre}</b></span>
-        </button>
-        {derniere
-          ? <button class="nav-phase__bouton nav-phase__bouton--suivant nav-phase__bouton--fin" onClick={suivant}><Icone nom="verifie" taille={26} /><span><small>Terminer</small><b>J'ai prié</b></span></button>
-          : <button class="nav-phase__bouton nav-phase__bouton--suivant" onClick={suivant}><Icone nom="chevron" taille={26} /><span><small>Suivant</small><b>{etapes[n + 1].titre}</b></span></button>}
-      </nav>
+      <p class="source-mention">Source : {v.auteur}</p>
+
+      {ouvert && <PrierPlein id={v.id} cle={cleJour} titre={v0.titre} sujets={sujets} rythme={ouvert.rythme} avecVoix={ouvert.avecVoix}
+        appel={`${v.theme} ${etapes.length} étapes, dans l'ordre du Notre Père. Un seul sujet s'affiche à la fois : lis-le, puis prie avec tes mots.`}
+        cartes={[{ cle: 'taille', icone: 'calendrier', titre: 'Combien de temps as-tu ?', texte: 'Choisis selon le temps dont tu disposes. Tu pourras changer demain.',
+          choix: TAILLES.map((x) => ({ v: x.id, t: `${x.nom} · environ ${x.minutes} min`, d: x.desc })), valeur: taille, choisir }]}
+        surProgres={progres} surFin={fin} retour="Revenir à la veille" fermer={() => setOuvert(null)}
+        finExtra={<div class="prier-plein__note"><NoteDeFin id={v.id} /></div>}
+        partage={j ? { titre: v0.titre, chemin: 'priere/veille/' + id, texte: `J'ai prié ${v0.titre} sur Yeshaya.` } : null} />}
     </div>
   );
 }

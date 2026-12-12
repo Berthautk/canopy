@@ -1693,3 +1693,48 @@ body.sans-defilement { overflow: hidden; }
 .fiche-priere__temps-titre { margin: 10px 0 0; font-weight: 700; font-size: .9rem; color: #fff; }
 .demarrer-priere__go-txt { display: grid; text-align: left; line-height: 1.2; }
 .demarrer-priere__go-txt small { font-family: var(--police-texte, inherit); font-weight: 500; font-size: .85rem; opacity: .85; }
+
+/* ===== Pile de cartes (choix avant de prier ou de lire), style carte blanche arrondie ===== */
+.pile { position: fixed; inset: 0; z-index: 70; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.pile__fond { position: absolute; inset: 0; background: rgba(15, 26, 44, .62); }
+.pile__carte { position: relative; width: 100%; max-width: 420px; max-height: calc(100dvh - 32px); overflow-y: auto; background: #fff; color: #1E2733;
+  border-radius: 28px; padding: 28px 20px 18px; text-align: center; box-shadow: 0 18px 50px rgba(0,0,0,.3); animation: pile-entre .25s ease-out; }
+@keyframes pile-entre { from { transform: translateY(18px) scale(.98); opacity: 0; } to { transform: none; opacity: 1; } }
+.pile__fermer { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #F2EEE4; color: #172B49; display: grid; place-items: center; cursor: pointer; }
+.pile__illus { width: 96px; height: 96px; margin: 4px auto 14px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(145deg, #F6EBD0, #E7D3A3); color: #172B49; }
+.pile__titre { margin: 0 0 8px; font-family: var(--police-titre); font-size: 1.3rem; line-height: 1.3; color: #172B49; }
+.pile__texte { margin: 0 0 14px; font-size: 1rem; line-height: 1.55; color: #454B55; }
+.pile__choix { display: grid; gap: 8px; margin: 4px 0 12px; text-align: left; }
+.pile__option { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 10px 14px; border-radius: 16px; border: 2px solid #E6DDCB; background: #fff; color: #1E2733; font: inherit; cursor: pointer; }
+.pile__option span { flex: 1; display: flex; flex-direction: column; }
+.pile__option b { font-size: 1rem; }
+.pile__option small { color: #5B616B; font-size: .85rem; margin-top: 2px; }
+.pile__option--actif { border-color: var(--or); background: #FBF4E2; }
+.pile__option--actif > svg:last-child { color: var(--or-fonce); }
+.pile__points { display: flex; justify-content: center; gap: 6px; margin: 2px 0 14px; }
+.pile__points i { width: 8px; height: 8px; border-radius: 4px; background: #E0D7C4; transition: width .2s; }
+.pile__points i.actif { width: 22px; background: var(--or); }
+.pile__boutons { display: grid; grid-template-columns: 1fr 1.3fr; gap: 10px; }
+.pile__boutons .bouton { min-height: 54px; justify-content: center; font-size: 1.02rem; border-radius: 27px; }
+.pile__boutons .bouton--contour { color: #172B49; border-color: #CFC4AC; background: #fff; }
+
+.prier-plein__quitter { width: 44px; height: 44px; padding: 0; justify-content: center; border-radius: 50%; }
+.prier-plein__commandes--trois { grid-template-columns: 56px 1fr 1.2fr; }
+.prier-plein__ecouter { background: rgba(255,255,255,.12); color: #fff; border: 1.5px solid rgba(255,255,255,.55); }
+.prier-plein__ecouter--actif { background: #ffe08a; color: var(--bleu-nuit, #142340); border-color: #ffe08a; }
+.prier-plein__aide { margin: 0; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.08); line-height: 1.55; opacity: .92; }
+.prier-plein__aide-lien { color: #ffe08a !important; align-self: flex-start; display: inline-flex; gap: 6px; align-items: center; }
+.prier-plein__muet { display: block; color: #ffe08a; font-size: .9rem; }
+:root[data-theme='sombre'] .pile__carte { background: #182740; color: #E9E4D8; }
+:root[data-theme='sombre'] .pile__titre { color: #F3ECDC; }
+:root[data-theme='sombre'] .pile__texte, :root[data-theme='sombre'] .pile__option small { color: #B7BDC8; }
+:root[data-theme='sombre'] .pile__option { background: #1D2E4B; border-color: #2A3C5C; color: #E9E4D8; }
+:root[data-theme='sombre'] .pile__option--actif { background: #2B3550; border-color: var(--or); }
+:root[data-theme='sombre'] .pile__fermer { background: #22395E; color: #fff; }
+:root[data-theme='sombre'] .pile__boutons .bouton--contour { background: transparent; color: #F3ECDC; border-color: #3A4C6C; }
+.veille__resume { text-align: center; margin: 6px 0 14px; }
+.deroulement--simple { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.deroulement--simple li { display: flex; align-items: center; gap: 10px; }
+.deroulement--simple b { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); border: 1px solid var(--bord); font-size: .85rem; }
+.prier-plein__note { width: 100%; text-align: left; }
+.prier-plein__note .carte { background: rgba(255,255,255,.96); color: #1E2733; }
