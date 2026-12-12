@@ -1788,3 +1788,4 @@ body.sans-defilement { overflow: hidden; }
 /* Avant la lecture : une seule ligne, la page reste aérée */
 .avant-lecture { margin: 14px 6px 0; text-align: center; color: var(--texte-doux); font-size: .9rem; line-height: 1.45; }
 .avant-lecture__retour { display: block; margin: 18px auto 0; text-align: center; }
+.page.accueil > :first-child { margin-top: 14px; }
