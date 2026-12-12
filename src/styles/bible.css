@@ -303,3 +303,4 @@ button.selecteur { font: inherit; cursor: pointer; }
 .meditation__une-question .lien { justify-self: center; }
 .meditation__texte p { margin: 0; line-height: 1.6; }
 .meditation__texte { gap: 14px; }
+.meditation__une-question .pastille { justify-self: start; margin: 0; }
