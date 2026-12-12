@@ -690,7 +690,7 @@ export function Orientations() {
   return (
     <div class="page">
       <h2 style="margin:14px 4px 2px">Orientations par domaine</h2>
-      <p class="ligne__desc" style="margin:0 4px 10px">Ce ne sont pas des prières à réciter : ce sont des directions. Laissez le Saint-Esprit vous conduire dans les mots.</p>
+      <p class="ligne__desc" style="margin:0 4px 10px">Ce ne sont pas des prières à réciter : ce sont des directions. Laisse le Saint-Esprit te conduire dans les mots.</p>
       <section class="carte bloc acc-guide"><h3 style="margin-top:0">Règles du berger</h3><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></section>
       {Object.values(f.orientations).map((o) => (
         <details class="carte bloc acc-plus"><summary><b>{o.titre}</b></summary>
@@ -806,7 +806,7 @@ export function BilanSynthese() {
   return (
     <div class="page acc-synthese">
       <h2 style="margin:14px 4px 2px">Synthèse du bilan de vie</h2>
-      <p class="ligne__desc" style="margin:0 4px 10px">Pour le berger, avec l'accord du disciple. Ce ne sont pas des prières à réciter : ce sont des orientations. Laissez le Saint-Esprit vous conduire dans les mots.</p>
+      <p class="ligne__desc" style="margin:0 4px 10px">Pour le berger, avec l'accord du disciple. Ce ne sont pas des prières à réciter : ce sont des orientations. Laisse le Saint-Esprit te conduire dans les mots.</p>
       {urgent && <section class="carte bloc acc-urgent"><b>À traiter en priorité</b><p>Le bilan signale {parAxe.suicide ? 'des pensées suicidaires' : ''}{parAxe.suicide && parAxe.abus ? ' et ' : ''}{parAxe.abus ? 'des abus subis' : ''}. Commence par là, avec douceur, et suis les orientations ci-dessous.</p></section>}
       <section class="carte bloc acc-guide"><h3 style="margin-top:0">Règles du berger</h3><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></section>
       {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. <a class="lien" href="#/accompagner/bilan">Le remplir</a></p>}

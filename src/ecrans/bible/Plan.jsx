@@ -10,7 +10,7 @@ function Choix() {
     <div class="page">
       <div class="bandeau-titre">
         <img src="/assets/objets-quotidien/calendrier.webp" alt="" />
-        <div><h2>Lire la Bible en un an</h2><p>Quelques chapitres par jour, à votre rythme.</p></div>
+        <div><h2>Lire la Bible en un an</h2><p>Quelques chapitres par jour, à ton rythme.</p></div>
       </div>
       <h2 class="titre-section">Choisir un plan</h2>
       <div class="liste">
@@ -85,7 +85,9 @@ export function Plan({ jourVu = '' }) {
   const etapes = etapesDuJour(p), prochaine = etapes.find((x) => !x.lu);
   const lus = etapes.filter((x) => x.lu).length;
   const premiersManques = manques.slice(0, 4), restantsManques = manques.slice(4);
-  const semaine = Array.from({ length: 7 }, (_, i) => b.jour - 3 + i).map((n) => ((n < 1 ? n + 7 : n > JOURS ? n - 7 : n)));
+  const debutSemaine = Math.max(1, Math.min(b.jour - 3, JOURS - 6));
+  const semaine = Array.from({ length: 7 }, (_, i) => debutSemaine + i);
+  const unite = p.id === 'thematique' ? 'passage' : 'chapitre';
 
   return (
     <div class="page plan2">
@@ -93,7 +95,7 @@ export function Plan({ jourVu = '' }) {
         <div class="plan2__tete-haut"><span class="ligne__icone"><Icone nom="calendrier" /></span>
           <div><b>Ma Bible en un an</b><small>{nomPlan}</small></div></div>
         <div class="progression progression--fine"><span style={{ width: Math.max(b.lus ? 1 : 0, (b.lus / b.total) * 100) + '%' }} /></div>
-        <p class="plan2__chiffres"><b>Jour {b.jour}</b> sur {JOURS} · {b.lus} chapitre{b.lus > 1 ? 's' : ''} lu{b.lus > 1 ? 's' : ''} sur {b.total}</p>
+        <p class="plan2__chiffres"><b>Jour {b.jour}</b> sur {JOURS} · {b.lus} {unite}{b.lus > 1 ? 's' : ''} lu{b.lus > 1 ? 's' : ''} sur {b.total}</p>
       </section>
 
       <section class="carte plan2__aujourdhui">
@@ -117,11 +119,11 @@ export function Plan({ jourVu = '' }) {
         return (
           <section class="carte plan2__avance">
             <h3>Lire plus loin</h3>
-            <p class="ligne__desc">Tu as du temps ? Lis autant de chapitres que tu veux. Tu peux t'arrêter quand tu veux et reprendre plus tard : le plan se souvient de ce que tu as lu. Finir avant un an, c'est très bien.</p>
+            <p class="ligne__desc">Tu as du temps ? Lis plus loin : le plan se souvient de ce que tu as lu.</p>
             <p class="ligne__desc"><b>Prochain passage : {grouper(avance.slice(0, 1))[0].libelle}</b></p>
             <div class="plan2__avance-boutons">
-              {[3, 5, 10].filter((n) => n <= avance.length).map((n) => <a class="bouton bouton--contour" href={lien(n)}>{n} chapitres</a>)}
-              {avance.length < 3 && <a class="bouton bouton--contour" href={lien(avance.length)}>{avance.length} chapitre{avance.length > 1 ? 's' : ''}</a>}
+              {[3, 5, 10].filter((n) => n <= avance.length).map((n) => <a class="bouton bouton--contour" href={lien(n)}>{n} {unite}s</a>)}
+              {avance.length < 3 && <a class="bouton bouton--contour" href={lien(avance.length)}>{avance.length} {unite}{avance.length > 1 ? 's' : ''}</a>}
             </div>
           </section>);
       })()}
@@ -159,7 +161,7 @@ export function Plan({ jourVu = '' }) {
           {Array.from({ length: 7 }, (_, i) => b.jour + 1 + i).filter((n) => n <= JOURS).map((n) => <li><a href={'#/bible/plan?jour=' + n}><b>Jour {n}</b> {grouper(programme(p)[n - 1] || []).map((g) => g.libelle).join(', ') || '—'}</a></li>)}
         </ul>
       )}
-      <button class="lien" style="margin:10px auto;display:block" onClick={() => { if (confirm('Changer de plan ? Votre progression actuelle sera effacée.')) arreterPlan(); }}>Changer de plan</button>
+      <button class="lien" style="margin:10px auto;display:block" onClick={() => { if (confirm('Changer de plan ? Ta progression actuelle sera effacée.')) arreterPlan(); }}>Changer de plan</button>
     </div>
   );
 }

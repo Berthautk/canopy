@@ -78,7 +78,7 @@ export function EnseignementEcrit({ id, ecouter }) {
   const lance = useRef(false);
   const e = etat.e;
   if (etat.chargement) return <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement de l'enseignement…</p></div>;
-  if (etat.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Cet enseignement n'est pas encore sur votre téléphone. Connectez-vous une fois pour l'ouvrir : il restera ensuite disponible hors ligne.</p></div>;
+  if (etat.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Cet enseignement n'est pas encore sur ton téléphone. Connecte-toi une fois à Internet pour l'ouvrir : il restera ensuite disponible hors ligne.</p></div>;
   if (!e) return <div class="page"><p class="ligne__desc">Enseignement introuvable.</p></div>;
   const { blocs, pos } = plan(e);
   const imgs = illustrations(e);

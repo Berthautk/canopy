@@ -105,7 +105,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   useEffect(() => {
     let actif = true; setChap(null); setErreur(null); setSels([]); setNote(null); setPile(lirePile());
     chargerLivre(code, version).then((l) => { if (!actif) return; setChap(l.chapitres[c - 1]); memoriserPosition(code, c, vise || null); })
-      .catch(() => actif && setErreur('Ce livre n\'est pas encore sur votre téléphone. Connectez-vous une fois ou téléchargez la Bible.'));
+      .catch(() => actif && setErreur('Ce livre n\'est pas encore sur ton téléphone. Connecte-toi une fois à Internet ou télécharge la Bible.'));
     return () => { actif = false; };
   }, [code, c, version]);
 
