@@ -20,6 +20,7 @@ export function OrizonAccueil() {
   const courant = jourCourant();
   const e = etatJour(courant, o);
   const r = redige(courant);
+  const [phaseOuverte, setPhaseOuverte] = useState(null);
   return (
     <div class="page">
       <div class="orizon-hero">
@@ -49,19 +50,28 @@ export function OrizonAccueil() {
       </ol>
 
       <h2 class="titre-section">Les 90 jours</h2>
-      {[1, 2, 3].map((ph) => (
-        <section class="carte bloc">
-          <h3 style="margin-top:0">{PHASES[ph]}</h3>
-          <div class="orizon-grille">
+      {[1, 2, 3].map((ph) => {
+        // Une seule phase ouverte à la fois : celle du jour en cours, les autres se déplient au toucher.
+        const est = (phaseOuverte ?? phaseDe(courant)) === ph;
+        const faitsIci = o.faits.filter((j) => phaseDe(j) === ph).length;
+        return (
+        <section class={'carte niveau-etape' + (est ? ' niveau-etape--ouverte' : '')}>
+          <button class="niveau-etape__titre" aria-expanded={est} onClick={() => setPhaseOuverte(est ? 0 : ph)}>
+            <span class="niveau-etape__num">{faitsIci === 30 ? <Icone nom="verifie" taille={16} /> : ph}</span>
+            <span class="ligne__corps"><b>{PHASES[ph].replace(/^Phase \d+ · /, '')}</b><small>Jours {ph * 30 - 29} à {ph * 30}{faitsIci ? ` · ${faitsIci} vécu${faitsIci > 1 ? 's' : ''}` : ''}</small></span>
+            <span class="accordeon__rond"><Icone nom="chevron" taille={20} /></span>
+          </button>
+          {est && <div class="niveau-etape__corps"><div class="orizon-grille">
             {Array.from({ length: 30 }, (_, k) => ph * 30 - 29 + k).map((j) => {
               const t = typeJour(j, !!redige(j)), et = etatJour(j, o);
               const cl = 'orizon-case orizon-case--' + t + (o.faits.includes(j) ? ' orizon-case--fait' : '') + (j === courant && et === 'ouvert' ? ' orizon-case--courant' : '') + (et !== 'ouvert' ? ' orizon-case--fermee' : '');
               const label = `Jour ${j}${redige(j) ? ' : ' + redige(j).titre : t === 'sabbat' ? ' : sabbat' : ' : pratique'}${et !== 'ouvert' ? ' (pas encore ouvert)' : ''}`;
               return et === 'ouvert' ? <a href={'#/orizon/jour/' + j} class={cl} aria-label={label}>{j}</a> : <span class={cl} aria-label={label} aria-disabled="true">{j}</span>;
             })}
-          </div>
+          </div></div>}
         </section>
-      ))}
+        );
+      })}
       <p class="ligne__desc" style="margin:0 4px">Case pleine : jour avec enseignement · case claire : pratique libre · 🌅 : sabbat · case grisée : pas encore ouverte.</p>
 
       {RESSOURCES.map(([g, nom]) => (
