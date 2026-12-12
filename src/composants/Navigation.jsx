@@ -47,7 +47,7 @@ export const RUBRIQUES = {
     ['formation', 'Formation', 'trophee', 'Se former pour servir', 'grandir/formation', []],
   ] },
   evangeliser: { libelle: 'Accompagner', icone: 'evangeliser', route: 'evangeliser', subs: [
-    ['annoncer', 'Annoncer', 'evangeliser', 'Annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
+    ['annoncer', 'Tout voir', 'evangeliser', 'Toutes les rubriques : annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
     ['conv', 'Conversations', 'groupe', 'Des exemples pour savoir quoi dire', 'evangeliser/rubrique/dialogues', ['evangeliser/dialogue', 'evangeliser/conversation']],
     ['questions', 'Questions difficiles', 'info', 'Répondre avec douceur et vérité', 'evangeliser/rubrique/objection', ['evangeliser/article/objection-']],
     ['religion', 'Selon sa religion', 'bible', 'Parler de Jésus avec respect', 'evangeliser/rubrique/approches', ['evangeliser/approche']],

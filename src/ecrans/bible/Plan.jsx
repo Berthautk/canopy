@@ -177,7 +177,13 @@ export function CartePlanJour({ style }) {
       <span class="ligne__icone"><Icone nom={prochaine ? 'bible' : 'verifie'} /></span>
       <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Ma Bible en un an · jour {b.jour}</span>
         <span class="ligne__titre" style="display:block">{prochaine ? (etapes.some((x) => x.lu) ? 'Continuer : ' : 'Lire : ') + prochaine.libelle : 'Lecture du jour terminée'}</span>
-        <span class="ligne__desc">{libelle || 'Rien de prévu aujourd\'hui'}{retard > 0 ? ` · ${retard} jour${retard > 1 ? 's' : ''} à rattraper` : ''}</span></span>
+        {(() => {
+          // La ligne du dessous ne répète pas le passage déjà écrit au-dessus.
+          const tout = prochaine && libelle === prochaine.libelle ? '' : (libelle || 'Rien de prévu aujourd\'hui');
+          const r = retard > 0 ? `${retard} jour${retard > 1 ? 's' : ''} à rattraper` : '';
+          const txt = [tout, r].filter(Boolean).join(' · ');
+          return txt && <span class="ligne__desc">{txt}</span>;
+        })()}</span>
       <Icone nom="chevron" taille={20} />
     </a>
   );
