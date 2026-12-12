@@ -23,7 +23,7 @@ const QUESTIONS = [
 
 // Écran 19 : méditation du jour, accordée au verset du jour.
 // Une seule étape à l'écran : le texte, puis les questions une par une, puis la méditation, puis le défi et la prière.
-const ETAPES = ['Lire le texte', 'Méditer', 'La méditation', 'Pour aujourd\'hui'];
+const ETAPES = ['Lire le texte', 'Les questions', 'L\'explication', 'Pour aujourd\'hui'];
 const cleEtape = (id) => 'yeshaya:meditation-etape:' + id;
 
 export function Meditation() {
