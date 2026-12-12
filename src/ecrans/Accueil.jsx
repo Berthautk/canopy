@@ -311,7 +311,7 @@ function ProchaineEtape({ reprendre }) {
   if (pl) return <CartePlanJour style="margin:0" />;
   const reprise = dernier && !lus.includes(dernier) ? ENSEIGNEMENTS.find((e) => e.id === dernier) : null;
   if (reprise) return carte('#/grandir/enseignement/' + reprise.id, reprise.image, 'Ta prochaine étape', 'Reprendre : ' + reprise.titre, 'Là où tu t\'es arrêté.');
-  if (!(p.dj || []).length && !p.faits.length) return carte('#/grandir/decouvrir-jesus', '/assets/jesus/jesus-main-tendue.webp', 'Nouveau ici ?', 'Découvrir Jésus', 'Qui est-il vraiment ? Comment lui donner ta vie ? 10 courtes leçons.');
+  if (!(p.dj || []).length && !p.faits.length && !lus.length) return carte('#/grandir/niveau/fondations', '/assets/jesus/jesus-main-tendue.webp', 'Nouveau ici ?', 'Commence par les Fondations', 'Qui est Dieu, qui est Jésus, comment lui donner ta vie : les enseignements de base, dans l\'ordre.');
   return null;
 }
 

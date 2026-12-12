@@ -7,7 +7,7 @@
  "resume": "Deuxième enseignement des fondements : Dieu veut que tu saches que tu as la vie éternelle. Sur quoi repose cette certitude, comment la vérifier, et que faire quand le doute arrive.",
  "image": "/assets/symboles/ancre-esperance.webp",
  "verset_de_base": "1 Jn 5:13",
- "lecture_minutes": 30,
+ "lecture_minutes": 32,
  "objectifs": [
   "Comprendre que Dieu veut que ses enfants soient sûrs de leur salut.",
   "Savoir sur quoi repose l'assurance : la Parole de Dieu, l'œuvre de Jésus et le témoignage du Saint-Esprit.",
@@ -365,6 +365,30 @@
   },
   {
    "numero": "9",
+   "titre": "Assurance ou fausse sécurité ?",
+   "references": [
+    "Matthieu 7:21"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Ceux qui disent « Seigneur, Seigneur »"
+    },
+    {
+     "texte": "Jésus a averti que tous ceux qui l'appellent Seigneur n'entreront pas forcément dans le royaume. Il a dit : ceux qui me disent : Seigneur, Seigneur ! n'entreront pas tous dans le royaume des cieux, mais celui-là seul qui fait la volonté de mon Père (Matthieu 7:21). Certains se croient sauvés parce qu'ils ont fait une prière un jour, ou parce qu'ils vont à l'église. Mais leur vie n'a jamais changé, et ils n'ont aucun désir de Dieu."
+    },
+    {
+     "sous_titre": "La différence"
+    },
+    {
+     "texte": "La vraie assurance repose sur Jésus et produit une vie nouvelle. La fausse sécurité repose sur une cérémonie, une émotion ou une appartenance religieuse. Elle laisse la vie inchangée. La vraie assurance ne dit pas : je peux vivre comme je veux, puisque je suis sauvé. Elle dit : puisque je suis sauvé par tant d'amour, je veux vivre pour celui qui m'a sauvé."
+    },
+    {
+     "texte": "Imagine un jeune homme, nouveau converti, qui vient chaque semaine voir son pasteur. Il dit : je ne suis pas sûr d'être sauvé, je n'ai rien senti. Un jour, le pasteur lui donne une feuille. Il lui demande d'écrire Jean 5:24 en remplaçant « celui qui » par son prénom. Le jeune homme écrit lentement : Paul, qui écoute ma parole, et qui croit à celui qui m'a envoyé, a la vie éternelle. Le pasteur demande : écoutes-tu la parole de Jésus ? Oui. Crois-tu en celui qui l'a envoyé ? Oui. Alors qu'est-ce que tu as ? Le jeune homme relit la phrase et dit doucement : j'ai la vie éternelle. Il colle la feuille au-dessus de son lit. Il la relit chaque fois que le doute revient. Cette histoire est inventée pour t'aider à comprendre. Mais tu peux faire la même chose."
+    }
+   ]
+  },
+  {
+   "numero": "10",
    "titre": "Vivre chaque jour dans l'assurance",
    "references": [
     "Colossiens 3:16",
@@ -423,7 +447,7 @@
    ]
   },
   {
-   "numero": "10",
+   "numero": "11",
    "titre": "Les deux voyageurs sur le fleuve gelé : la foi et les sentiments",
    "references": [
     "2 Tm 2:13"
@@ -474,7 +498,7 @@
    ]
   },
   {
-   "numero": "11",
+   "numero": "12",
    "titre": "Rien ne peut nous séparer de son amour",
    "references": [
     "Romains 8:38-39",
@@ -575,5 +599,8 @@
   "Relève dans 1 Jean deux signes de la vie nouvelle et dis comment ils se voient (ou pas encore) dans ta vie.",
   "Apprends par cœur Jean 10:28.",
   "Écris ce que tu feras la prochaine fois que le doute viendra."
+ ],
+ "fusion": [
+  "decouvrir-jesus-09"
  ]
 }

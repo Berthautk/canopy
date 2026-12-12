@@ -30,7 +30,10 @@ export const OUTILS = dossier('outils-evangelisation').sort(parOrdre);
 export const CONVERSATIONS = dossier('conversations').sort(parOrdre);
 export const APPROCHES = dossier('approches').sort(parOrdre);
 export const JOURS_PARCOURS = 30;
+// Les leçons « Découvrir Jésus » ne forment plus un bloc à part : elles sont rangées dans Fondations (niveaux.json).
+// Quatre d'entre elles doublaient un enseignement et y ont été fondues (« fondu_dans ») : leur ancienne adresse mène à cet enseignement.
 export const DECOUVRIR_JESUS = dossier('decouvrir-jesus').sort((a, b) => a.jour - b.jour);
+export const DJ_FONDUS = Object.fromEntries(DECOUVRIR_JESUS.filter((d) => d.fondu_dans).map((d) => [d.jour, d.fondu_dans]));
 export const VEILLES = dossier('veilles').filter((v) => Array.isArray(v.phases)).sort((a, b) => a.ordre - b.ordre);
 export const GUIDE_PHASES = fichiers['/content/veilles/guide-des-phases.json'];
 export const ADORATION = fichiers['/content/veilles/adoration.json'] || { psaumes: [], cantiques: [] };
@@ -63,7 +66,9 @@ export const suiteDuNiveau = (n) => {
 // Où se trouve un enseignement : son niveau et son numéro (ENS3).
 export const numeroEns = (id) => { for (const n of NIVEAUX) { const s = suiteDuNiveau(n).find((x) => x.id === id); if (s) return { niv: n.id, nom: n.nom, num: s.num }; } return null; };
 export const lienDe = (x) => (x.type === 'nc' ? '#/grandir/nouveau-converti/' + x.n : x.type === 'dj' ? '#/grandir/decouvrir-jesus/' + x.n : x.type === 'orizon' ? '#/orizon' : '#/grandir/enseignement/' + x.id);
-export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: 'Découvrir Jésus · leçon', orizon: 'Parcours guidé de 90 jours' };
+export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: null, orizon: 'Parcours guidé de 90 jours' };
+// Où se trouve un élément (leçon, jour…) dans la suite d'un niveau : { niveau, suite, i }.
+export const placeDans = (type, n) => { for (const niv of NIVEAUX) { const suite = suiteDuNiveau(niv), i = suite.findIndex((x) => x.type === type && x.n === n); if (i >= 0) return { niveau: niv, suite, i }; } return null; };
 export const ORIZON = fichiers['/content/orizon-index.json'];
 export const POUR_QUELQUUN = fichiers['/content/programmes-index.json'];
 const corpsProgrammes = import.meta.glob('/content/programmes/*.json', { import: 'default' });   // textes des programmes, chargés à l'ouverture

@@ -32,9 +32,9 @@ const RUBRIQUES = [
     desc: '« Toutes les religions se valent », « Pourquoi Dieu permet-il la souffrance ? », « Jésus est-il Dieu ? » : des réponses douces et respectueuses.',
     liste: () => EVANGELISATION.filter((x) => x.type === 'objection'), lien: liensArticle },
   { id: 'suite', titre: 'Après la décision : accompagner', icone: 'grandir', image: '/assets/evangelisation/joie-de-la-conversion.webp',
-    desc: "Quelqu'un veut connaître Jésus ou vient de lui donner sa vie : les 10 leçons « Découvrir Jésus », le chemin du salut, et le parcours « Nouveau converti ».",
+    desc: "Quelqu'un veut connaître Jésus ou vient de lui donner sa vie : les enseignements de base des Fondations, le chemin du salut, et le parcours « Nouveau converti ».",
     liste: () => [], plus: [
-      { titre: 'Découvrir Jésus (10 leçons)', resume: 'À partager à un ami qui veut connaître Jésus.', image: '/assets/jesus/jesus-main-tendue.webp', href: '#/grandir/decouvrir-jesus' },
+      { titre: "Comprendre l'Évangile, pas à pas", resume: 'Les enseignements de base des Fondations, à partager à un ami qui veut connaître Jésus.', image: '/assets/jesus/jesus-main-tendue.webp', href: '#/grandir/niveau/fondations' },
       { titre: 'Le chemin du salut', resume: '8 versets à montrer, un par un.', image: '/assets/evangelisation/don-de-livre.webp', href: '#/bible/chemin' },
       { titre: 'Parcours « Nouveau converti » (30 jours)', resume: 'Pour grandir pas à pas après avoir donné sa vie à Jésus.', image: '/assets/evangelisation/joie-de-la-conversion.webp', href: '#/grandir/nouveau-converti' }] },
 ];

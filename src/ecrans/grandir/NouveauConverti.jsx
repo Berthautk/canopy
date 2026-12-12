@@ -6,7 +6,7 @@ import { BoutonLecture } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { SujetsACocher, blocsSujets } from '../priere/Veille.jsx';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
-import { NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS } from '../../donnees/contenu.js';
+import { NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans, lienDe } from '../../donnees/contenu.js';
 import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
 import { Questions } from './EnseignementEcrit.jsx';
 import { lireReference, ecrireReference } from '../../bible/references.js';
@@ -46,14 +46,14 @@ export function RappelParcours({ id }) {
 // Carte d'accueil : reprendre le parcours commencé (ou le commencer après une décision pour Jésus).
 // Le parcours commencé (ou à commencer après une décision pour Jésus) : { lien, image, tag, titre, desc } ou null.
 export function prochainParcours(p) {
-  for (const id of ['decouvrir-jesus', 'nouveau-converti']) {
+  for (const id of ['nouveau-converti']) {   // les leçons « Découvrir Jésus » sont dans Fondations : la suite du niveau les propose
     const cfg = PARCOURS[id], faits = p[cfg.cle] || [], total = cfg.total();
     if (!faits.length || faits.length >= total) continue;
     const prochain = Array.from({ length: total }, (_, i) => i + 1).find((n) => !faits.includes(n));
     const j = cfg.liste().find((x) => x.jour === prochain);
     return { lien: `#/grandir/${id}/${prochain}`, image: cfg.image, tag: `${cfg.unite} ${prochain} sur ${total}`, titre: j ? j.titre : cfg.titre, desc: `${cfg.titre} · ta ${cfg.unite.toLowerCase()} t'attend` };
   }
-  if (p.decision && !(p.dj || []).length) return { lien: '#/grandir/decouvrir-jesus/1', image: PARCOURS['decouvrir-jesus'].image, tag: 'Pour toi qui as donné ta vie à Jésus', titre: 'Commence « Découvrir Jésus »', desc: '10 leçons pour bâtir ta foi sur le roc.' };
+  if (p.decision && !(p.dj || []).length && !(p.faits || []).length) return { lien: '#/grandir/niveau/fondations', image: PARCOURS['decouvrir-jesus'].image, tag: 'Pour toi qui as donné ta vie à Jésus', titre: 'Commence les Fondations', desc: 'Les enseignements de base, dans l\'ordre, pour bâtir ta foi sur le roc.' };
   return null;
 }
 
@@ -155,16 +155,18 @@ function Etape({ cfg, id, n, faits, decision }) {
   const blocs = [{ texte: `${cfg.unite} ${n}. ${j.titre}.` }, ...corps, ...plus, ...j.versets.map((r) => ({ reference: r })), { texte: 'Pour réfléchir. ' + j.question },
     ...(j.sujets?.length ? [{ texte: 'Sujets de prière.' }, ...blocsSujets(j.sujets)] : []), ...(j.priere ? [{ texte: (j.decision ? 'Prière pour recevoir Jésus. ' : 'Prière. ') + j.priere }] : [])];
   const iPlus = 1 + corps.length, iV = iPlus + plus.length, iQ = iV + j.versets.length, iS = iQ + 1, iP = iS + (j.sujets?.length ? j.sujets.length + 1 : 0);
-  const terminer = () => { terminerJour(n, cfg.cle); notifier(`Bravo, ${cfg.unite.toLowerCase()} ${n} terminé${cfg.unite === 'Leçon' ? 'e' : ''} !`); };
-  const suivante = cfg.liste().find((x) => x.jour === n + 1);
+  const terminer = () => { terminerJour(n, cfg.cle); notifier(place ? 'Bravo, enseignement terminé !' : `Bravo, ${cfg.unite.toLowerCase()} ${n} terminé${cfg.unite === 'Leçon' ? 'e' : ''} !`); };
+  // Une leçon rangée dans un niveau (Fondations) : la suite est celle du niveau, pas celle de l'ancien parcours.
+  const place = cfg.cle === 'dj' ? placeDans('dj', n) : null, apres = place?.suite[place.i + 1];
+  const suivante = place ? null : cfg.liste().find((x) => x.jour === n + 1);
   return (
     <div class="page">
       <div class="theme-hero"><img src={j.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{cfg.unite} {n} sur {total}</span><h2>{j.titre}</h2></div></div>
+        <div class="theme-hero__texte"><span class="pastille pastille--or">{place ? `${place.niveau.nom} · ENS${place.suite[place.i].num}` : `${cfg.unite} ${n} sur ${total}`}</span><h2>{j.titre}</h2></div></div>
       {j.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      {!piste && <BarreEcoute id={vid} blocs={blocs} titre={'Écouter ' + (cfg.unite === 'Leçon' ? 'la leçon' : 'le jour')} />}
+      {!piste && <BarreEcoute id={vid} blocs={blocs} titre={'Écouter ' + (cfg.unite === 'Leçon' ? "l'enseignement" : 'le jour')} />}
       <section class="carte bloc enseignement-court">
-        {j.objectifs?.length > 0 && <div class="objectifs-lecon"><b>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir :" : 'Dans cette leçon, tu vas apprendre :'}</b><ul>{j.objectifs.map((o) => <li>{o}</li>)}</ul></div>}
+        {j.objectifs?.length > 0 && <div class="objectifs-lecon"><b>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir :" : 'Dans cet enseignement, tu vas apprendre :'}</b><ul>{j.objectifs.map((o) => <li>{o}</li>)}</ul></div>}
         {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
           : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{x.texte}</h4>
           : x.k === 'v' ? <div {...va(1 + k)}><CarteVerset reference={x.ref} /></div>
@@ -192,15 +194,18 @@ function Etape({ cfg, id, n, faits, decision }) {
         : <button class="bouton bouton--plein" style="width:100%;margin-top:12px" onClick={() => { noterDecision('parcours'); notifier('Bienvenue dans la famille de Dieu !'); }}>
             <Icone nom="coeur" taille={18} /> J'ai donné ma vie à Jésus</button>)}
       <section class="carte bloc suite-ens">
-        {fait ? <p class="hors-ligne-ok" style="justify-content:center;margin:0 0 10px"><Icone nom="verifie" taille={18} /> {cfg.unite === 'Leçon' ? 'Leçon terminée' : 'Jour terminé'}</p>
-          : <button class="bouton bouton--or" style="width:100%;margin-bottom:8px" onClick={terminer}><Icone nom="verifie" taille={18} /> J'ai terminé {cfg.unite === 'Leçon' ? 'cette leçon' : 'ce jour'}</button>}
+        {fait ? <p class="hors-ligne-ok" style="justify-content:center;margin:0 0 10px"><Icone nom="verifie" taille={18} /> {cfg.unite === 'Leçon' ? 'Enseignement terminé' : 'Jour terminé'}</p>
+          : <button class="bouton bouton--or" style="width:100%;margin-bottom:8px" onClick={terminer}><Icone nom="verifie" taille={18} /> J'ai terminé {cfg.unite === 'Leçon' ? 'cet enseignement' : 'ce jour'}</button>}
         {suivante && (fait
           ? <div class="felicitation"><b>Bravo, tu avances !</b><span>{cfg.unite === 'Leçon' ? 'Prochaine leçon' : 'Prochain jour'} : {suivante.titre}</span>
               <button class="bouton bouton--or" style="width:100%" onClick={() => aller(`grandir/${id}/${n + 1}`)}>Continuer : {cfg.unite.toLowerCase()} {n + 1} <Icone nom="chevron" taille={18} /></button></div>
           : <button class="bouton bouton--contour" style="width:100%" onClick={() => { terminer(); aller(`grandir/${id}/${n + 1}`); }}>{cfg.unite} suivant{cfg.unite === 'Leçon' ? 'e' : ''} : {suivante.titre} <Icone nom="chevron" taille={18} /></button>)}
         {fait && suivante && <RappelParcours id={id} />}
-        {!suivante && cfg.suite && fait && <a class="bouton bouton--or" style="width:100%" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
-        <button class="lien" style="margin-top:10px" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button>
+        {apres && <a class={'bouton ' + (fait ? 'bouton--or' : 'bouton--contour')} style="width:100%" href={lienDe(apres)} onClick={() => { if (!fait) terminerJour(n, cfg.cle); }}>Enseignement suivant : {apres.titre} <Icone nom="chevron" taille={18} /></a>}
+        {!place && !suivante && cfg.suite && fait && <a class="bouton bouton--or" style="width:100%" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
+        {place
+          ? <button class="lien" style="margin-top:10px" onClick={() => retourVers('grandir/niveau/' + place.niveau.id)}>Revenir à {place.niveau.nom}</button>
+          : <button class="lien" style="margin-top:10px" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button>}
       </section>
       {j.inspiration && <p class="source-mention">{j.inspiration}</p>}
     </div>

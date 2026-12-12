@@ -39,7 +39,7 @@ export const RUBRIQUES = {
   ] },
   grandir: { libelle: 'Enseignements', icone: 'grandir', route: 'grandir', subs: [
     ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement']],
-    ['fondations', 'Fondations', 'grandir', 'Découvrir Jésus, tes 30 premiers jours, l\'affermissement, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
+    ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
     ['vaincre', 'Vaincre en 90 jours', 'flamme', 'Un combat, un jour à la fois', 'orizon', []],
     ['outils', 'Outils de disciple', 'cible', 'Défi de 21 jours, verset de la semaine, ma liste des 5', 'disciple', []],

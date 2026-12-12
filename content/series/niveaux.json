@@ -110,7 +110,7 @@
     },
     {
      "titre": "Qui est Jésus-Christ ?",
-     "description": "Découvrir Jésus par ses titres : l'auteur de la vie, l'Agneau de Dieu, le bon berger (trois enseignements), le vivant, l'Avocat et le Roi.",
+     "description": "Connaître Jésus par ses titres : l'auteur de la vie, l'Agneau de Dieu, le bon berger (trois enseignements), le vivant, l'Avocat et le Roi.",
      "enseignements": [
       "jesus-01-auteur-de-la-vie",
       "jesus-02-agneau-de-dieu",
@@ -191,48 +191,6 @@
        "titre": "Notre vrai problème : le péché"
       },
       {
-       "id": "dj-4",
-       "type": "dj",
-       "n": 4,
-       "titre": "Qui est Jésus ?"
-      },
-      {
-       "id": "dj-5",
-       "type": "dj",
-       "n": 5,
-       "titre": "Pourquoi Jésus est mort"
-      },
-      {
-       "id": "dj-6",
-       "type": "dj",
-       "n": 6,
-       "titre": "Jésus est vivant"
-      },
-      {
-       "id": "dj-7",
-       "type": "dj",
-       "n": 7,
-       "titre": "Se repentir : changer de direction"
-      },
-      {
-       "id": "dj-8",
-       "type": "dj",
-       "n": 8,
-       "titre": "Donner sa vie à Jésus"
-      },
-      {
-       "id": "dj-9",
-       "type": "dj",
-       "n": 9,
-       "titre": "Être sûr de son salut"
-      },
-      {
-       "id": "dj-10",
-       "type": "dj",
-       "n": 10,
-       "titre": "Mes premiers pas avec Jésus"
-      },
-      {
        "id": "enseignement-religieux-ou-chretien",
        "titre": "Chrétien, et pas seulement religieux"
       },
@@ -241,12 +199,24 @@
        "titre": "Pourquoi Jésus devait mourir pour toi"
       },
       {
+       "id": "dj-7",
+       "type": "dj",
+       "n": 7,
+       "titre": "Se repentir : changer de direction"
+      },
+      {
        "id": "enseignement-renoncer-oeuvres-mortes",
        "titre": "Laisser ton ancienne vie : ce que veut dire se convertir"
       },
       {
        "id": "classique-spurgeon-repentance-qui-mene-a-la-vie",
        "titre": "La repentance qui mène à la vie"
+      },
+      {
+       "id": "dj-8",
+       "type": "dj",
+       "n": 8,
+       "titre": "Donner sa vie à Jésus"
       },
       {
        "id": "classique-spurgeon-regardez-a-moi",
@@ -482,8 +452,14 @@
     },
     {
      "titre": "Tu connais mieux ton Sauveur",
-     "description": "Jésus : l'auteur de la vie, l'Agneau, le Berger, le Vivant, l'Avocat, le Roi.",
+     "description": "Qui est Jésus, puis ses titres : l'auteur de la vie, l'Agneau de Dieu, le bon berger, le vivant, l'avocat et le roi.",
      "items": [
+      {
+       "id": "dj-4",
+       "type": "dj",
+       "n": 4,
+       "titre": "Qui est Jésus ?"
+      },
       {
        "id": "jesus-01-auteur-de-la-vie",
        "titre": "Qui est Jésus, celui que tu as choisi ?"
@@ -495,6 +471,12 @@
       {
        "id": "jesus-03-bon-berger",
        "titre": "Jésus, le Bon Berger"
+      },
+      {
+       "id": "jesus-bon-berger-1-brebis"
+      },
+      {
+       "id": "jesus-bon-berger-2-gardien"
       },
       {
        "id": "jesus-04-il-est-vivant",

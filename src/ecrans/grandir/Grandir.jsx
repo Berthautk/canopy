@@ -220,7 +220,7 @@ function CarteNiveau({ n, i, lus, p }) {
 // Une ligne de la suite d'un niveau : ENS3 + le titre. On sait tout de suite lequel est lu.
 function LigneEns({ x, lu, suivant }) {
   const e = x.type === 'ens' ? ENSEIGNEMENTS.find((y) => y.id === x.id) : null, piste = x.type === 'ens' ? AUDIOS[x.id] : null;
-  const detail = x.type === 'ens' ? `${piste ? 'À écouter' : 'À lire ou écouter'}${e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : ''}` : `${ORIGINE_ENS[x.type]}${x.n ? ' ' + x.n : ''}`;
+  const detail = x.type === 'ens' || !ORIGINE_ENS[x.type] ? `${piste ? 'À écouter' : 'À lire ou écouter'}${e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : ''}` : `${ORIGINE_ENS[x.type]}${x.n ? ' ' + x.n : ''}`;
   return (
     <a class={'carte ligne ens-ligne' + (lu ? ' ens-ligne--lu' : '') + (suivant ? ' ens-ligne--suivant' : '')} href={lienDe(x)}>
       <span class="ens-ligne__num">{lu ? <Icone nom="verifie" taille={15} /> : null}<b>ENS{x.num}</b></span>

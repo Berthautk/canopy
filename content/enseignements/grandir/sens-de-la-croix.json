@@ -7,7 +7,7 @@
  "resume": "Pourquoi Dieu ne pouvait-il pas simplement pardonner ? Pourquoi fallait-il du sang ? Ce qui s'est réellement passé à la croix, et ce que cela change pour toi aujourd'hui.",
  "image": "/assets/symboles/couronne-epines.webp",
  "verset_de_base": "1 Co 1:18",
- "lecture_minutes": 30,
+ "lecture_minutes": 34,
  "objectifs": [
   "Comprendre pourquoi le péché devait être puni.",
   "Voir comment la croix révèle à la fois la justice et l'amour de Dieu.",
@@ -157,6 +157,59 @@
   },
   {
    "numero": "4",
+   "titre": "Ce que Jésus a souffert",
+   "references": [
+    "Matthieu 26:39",
+    "Luc 22:44"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "À Gethsémané"
+    },
+    {
+     "texte": "La nuit de son arrestation, Jésus a prié dans le jardin de Gethsémané : mon Père, s'il est possible, que cette coupe s'éloigne de moi ! Toutefois, non pas ce que je veux, mais ce que tu veux (Matthieu 26:39). Il était dans l'angoisse, et il priait plus instamment. Sa sueur devint comme des grumeaux de sang qui tombaient à terre (Luc 22:44). Il n'avait pas seulement peur de la douleur du corps. Il allait porter le péché du monde."
+    },
+    {
+     "sous_titre": "Les souffrances du corps"
+    },
+    {
+     "texte": "On a frappé Jésus. On a craché sur son visage. On lui a mis une couronne d'épines sur la tête. Il a été flagellé avec un fouet romain, qui arrachait la peau et la chair. Il a dû porter sa croix. Puis on lui a enfoncé des clous dans les mains et les pieds. La crucifixion était le supplice le plus cruel et le plus honteux de l'Empire romain. Le condamné mourait lentement, étouffé, sous les moqueries."
+    },
+    {
+     "sous_titre": "L'abandon"
+    },
+    {
+     "verset": "Mt 27:45-46"
+    },
+    {
+     "texte": "Le plus terrible n'était pas la douleur du corps. Vers trois heures de l'après-midi, Jésus s'est écrié d'une voix forte : mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ? À ce moment-là, il portait nos péchés. Il a subi le jugement que méritent les pécheurs, loin de la face de son Père. C'est un mystère que nous ne comprenons pas entièrement. Mais nous savons pourquoi il l'a fait. Il a été abandonné, afin que nous ne soyons jamais abandonnés."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "« Tout est accompli »",
+   "references": [
+    "Jean 19:30",
+    "Colossiens 2:14"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Le dernier cri"
+    },
+    {
+     "texte": "Juste avant de mourir, Jésus a dit : tout est accompli. Puis il a baissé la tête et il a rendu l'esprit (Jean 19:30). Ce n'était pas le cri d'un vaincu. C'était le cri d'un vainqueur. En grec, ce mot s'employait dans le commerce. Il voulait dire : payé entièrement. On pouvait l'écrire sur une facture réglée."
+    },
+    {
+     "sous_titre": "Rien à ajouter"
+    },
+    {
+     "texte": "Cela veut dire que l'œuvre du salut est complète. Nous n'avons rien à ajouter. Ni nos bonnes œuvres, ni nos sacrifices, ni nos pèlerinages, ni nos souffrances. Paul écrit que Dieu a effacé l'acte qui nous condamnait et qui subsistait contre nous. Il l'a détruit en le clouant à la croix (Colossiens 2:14). La liste de nos dettes a été clouée sur la croix avec Jésus."
+    }
+   ]
+  },
+  {
+   "numero": "6",
    "titre": "Ce que la croix nous apporte",
    "references": [
     "Ép 1:7",
@@ -204,7 +257,7 @@
    ]
   },
   {
-   "numero": "5",
+   "numero": "7",
    "titre": "Le serpent d'airain : regarder et vivre",
    "references": [
     "Nb 21:4-9",
@@ -262,7 +315,7 @@
    ]
   },
   {
-   "numero": "6",
+   "numero": "8",
    "titre": "Le bouc qui emporte les péchés au loin",
    "references": [
     "Lv 16:7-10",
@@ -308,7 +361,7 @@
    ]
   },
   {
-   "numero": "7",
+   "numero": "9",
    "titre": "Barabbas : le coupable qui a été libéré",
    "references": [
     "Mc 15:6-15",
@@ -360,7 +413,30 @@
    ]
   },
   {
-   "numero": "8",
+   "numero": "10",
+   "titre": "La preuve de l'amour",
+   "references": [
+    "Jean 15:13",
+    "Romains 5:7-8",
+    "Galates 2:20"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Le plus grand amour"
+    },
+    {
+     "texte": "Jésus a dit : il n'y a pas de plus grand amour que de donner sa vie pour ses amis (Jean 15:13). Mais il a fait encore plus. Il a donné sa vie pour ses ennemis. Paul l'explique : à peine mourrait-on pour un juste. Peut-être mourrait-on pour un homme de bien. Mais Dieu prouve son amour envers nous en ceci : lorsque nous étions encore des pécheurs, Christ est mort pour nous (Romains 5:7-8)."
+    },
+    {
+     "sous_titre": "Pour moi"
+    },
+    {
+     "texte": "Paul n'a pas seulement dit : Christ est mort pour le monde. Il a écrit : le Fils de Dieu m'a aimé et s'est livré lui-même pour moi (Galates 2:20). La croix n'est pas seulement une vérité générale. Elle te concerne personnellement. Toi aussi, tu peux dire : il m'a aimé, et il s'est livré pour moi."
+    }
+   ]
+  },
+  {
+   "numero": "11",
    "titre": "Le voile déchiré et le cri du centenier",
    "references": [
     "Mc 15:37-39",
@@ -409,7 +485,7 @@
    ]
   },
   {
-   "numero": "9",
+   "numero": "12",
    "titre": "Vivre à la lumière de la croix",
    "references": [
     "Ga 2:20",
@@ -565,5 +641,8 @@
  ],
  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
  "date_ajout": "2026-11-14",
- "relu": false
+ "relu": false,
+ "fusion": [
+  "decouvrir-jesus-05"
+ ]
 }

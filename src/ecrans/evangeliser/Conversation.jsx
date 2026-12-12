@@ -96,7 +96,7 @@ export function Conversation({ id }) {
 
       {cour.fin === 'priere' && lu && <FinEvangile source={c.id} depart="non" />}
       {cour.fin === 'pas-encore' && lu && <FinEvangile source={c.id} />}
-      {cour.fin === 'pas-encore' && lu && <a class="bouton bouton--contour" href="#/grandir/decouvrir-jesus" style="width:100%;margin-top:10px">Découvrir Jésus (10 leçons)</a>}
+      {cour.fin === 'pas-encore' && lu && <a class="bouton bouton--contour" href="#/grandir/decouvrir-jesus/1" style="width:100%;margin-top:10px">Mieux connaître Dieu et Jésus</a>}
       {etape > 0 && <button class="lien" style="display:block;margin:16px auto 0" onClick={recommencer}>Recommencer la conversation</button>}
       {cour.fin && <p class="source-mention">{c.source}</p>}
     </div>

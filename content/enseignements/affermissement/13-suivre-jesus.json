@@ -7,7 +7,7 @@
  "resume": "Treizième et dernière leçon du volume 1 de « Former le disciple » : être disciple, ce n'est pas un jour de décision, c'est une marche quotidienne. Le prix à payer, demeurer en lui, ne pas regarder en arrière et courir jusqu'au bout.",
  "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp",
  "verset_de_base": "Lc 9:23",
- "lecture_minutes": 30,
+ "lecture_minutes": 32,
  "objectifs": [
   "Comprendre que suivre Jésus est une marche de chaque jour.",
   "Connaître le prix du disciple et l'accepter.",
@@ -345,6 +345,25 @@
   },
   {
    "numero": "8",
+   "titre": "Trouver un accompagnateur",
+   "references": [],
+   "blocs": [
+    {
+     "sous_titre": "Personne ne grandit seul"
+    },
+    {
+     "texte": "Dans la Bible, Moïse a formé Josué, Élie a formé Élisée, et Paul a formé Timothée. Le nouveau chrétien a besoin d'un frère ou d'une sœur plus avancé dans la foi. Cette personne prie pour lui et répond à ses questions. Elle l'encourage, et elle le reprend avec amour."
+    },
+    {
+     "sous_titre": "Comment le trouver"
+    },
+    {
+     "texte": "Demande au pasteur de ton église de te mettre en contact avec un chrétien mûr. Choisis de préférence une personne de ton sexe. Elle pourra te suivre pendant quelques mois. Rencontrez-vous régulièrement. Parlez des enseignements que tu lis. Partage-lui tes victoires, tes chutes et tes questions. Dans l'application, l'onglet Accompagner permet à ton accompagnateur de suivre tes rencontres avec toi."
+    }
+   ]
+  },
+  {
+   "numero": "9",
    "titre": "Courir jusqu'au bout",
    "references": [
     "Hé 12:1-2",
@@ -523,5 +542,8 @@
  ],
  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
  "date_ajout": "2026-11-14",
- "relu": false
+ "relu": false,
+ "fusion": [
+  "decouvrir-jesus-10"
+ ]
 }
