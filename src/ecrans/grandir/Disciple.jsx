@@ -104,8 +104,8 @@ export function VersetSemaine() {
       <CarteVerset reference={ref} />
       <section class="carte bloc">
         <h3>Apprendre par cœur</h3>
-        <p class="ligne__desc">Lis le verset à voix haute trois fois. Puis cache des mots, et récite-le sans regarder.</p>
-        {etat.texte && <p class="verset-memoire">« {masque} »</p>}
+        <p class="ligne__desc">Lis le verset ci-dessus à voix haute trois fois. Puis cache des mots, et récite-le sans regarder.</p>
+        {etat.texte && niveau > 0 && <p class="verset-memoire">« {masque} »</p>}
         <div class="segments" role="group" aria-label="Mots cachés">
           {[['0', 'Tout voir'], ['1', 'Un peu caché'], ['2', 'Bien caché'], ['4', 'Tout caché']].map(([v, l]) => <button aria-pressed={niveau === +v} onClick={() => setNiveau(+v)}>{l}</button>)}
         </div>
