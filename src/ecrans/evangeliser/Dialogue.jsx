@@ -29,12 +29,12 @@ export function Dialogue({ id }) {
       {!piste && <BarreEcoute id={d.id} titre="Écouter le dialogue" blocs={[{ texte: d.situation }, ...d.repliques.map((r) => ({ texte: `${r.personne} : ${r.texte}` }))]} />}
       <div class="bulles">
         {d.repliques.map((r, k) => {
-          const chretien = role[r.personne] === 'chretien';
+          const chretien = (role[r.personne] || '').startsWith('chretien');
           return (
             <div class={'bulle ' + (chretien ? 'bulle--chretien' : 'bulle--ami')} {...va(k + 1)}>
               <span class="bulle__avatar" aria-hidden="true">{r.personne[0]}</span>
               <div class="bulle__corps">
-                <span class="bulle__nom">{r.personne}{chretien ? ' (chrétien)' : ''}</span>
+                <span class="bulle__nom">{r.personne}{chretien ? (role[r.personne] === 'chretienne' ? ' (chrétienne)' : ' (chrétien)') : ''}</span>
                 <p>{r.texte}</p>
               </div>
             </div>

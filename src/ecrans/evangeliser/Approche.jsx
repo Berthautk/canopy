@@ -65,11 +65,11 @@ export function Approche({ id }) {
         <p class="ligne__desc" style="margin:0 4px 8px" {...va(iSituation)}>{d.situation}</p>
         <div class="bulles">
           {repliques.map((r) => {
-            const chretien = role[r.personne] === 'chretien';
+            const chretien = (role[r.personne] || '').startsWith('chretien');
             return (
               <div class={'bulle ' + (chretien ? 'bulle--chretien' : 'bulle--ami')} {...va(r.i)}>
                 <span class="bulle__avatar" aria-hidden="true">{r.personne[0]}</span>
-                <div class="bulle__corps"><span class="bulle__nom">{r.personne}{chretien ? ' (chrétien)' : ''}</span><p>{r.texte}</p></div>
+                <div class="bulle__corps"><span class="bulle__nom">{r.personne}{chretien ? (role[r.personne] === 'chretienne' ? ' (chrétienne)' : ' (chrétien)') : ''}</span><p>{r.texte}</p></div>
               </div>
             );
           })}
