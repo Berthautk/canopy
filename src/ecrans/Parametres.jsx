@@ -120,7 +120,7 @@ function MonProfil() {
       </div>
       <input ref={entree} type="file" accept="image/*" hidden onChange={choisir} />
       {message && <p class="profil__message" role="status">{message}</p>}
-      <p class="profil__note"><Icone nom="bouclier" taille={14} /> Votre photo reste sur ce téléphone. Elle n'est jamais envoyée sur internet.</p>
+      <p class="profil__note"><Icone nom="bouclier" taille={14} /> Ta photo reste sur ce téléphone. Elle n'est jamais envoyée sur internet.</p>
     </section>
   );
 }
@@ -160,7 +160,7 @@ export function Parametres() {
       <div class="carte param-bloc">
         <div class="param-bloc__titre"><span class="ligne__icone"><Icone nom="lune" /></span> Thème</div>
         <Segments libelle="Thème" options={THEMES} valeur={r.theme} surChoix={(theme) => modifierReglages({ theme })} />
-        <p class="ligne__desc" style="margin-top:8px">« Auto » suit le réglage de votre téléphone.</p>
+        <p class="ligne__desc" style="margin-top:8px">« Auto » suit le réglage de ton téléphone.</p>
       </div>
 
       <div class="carte param-bloc">

@@ -6,7 +6,7 @@ const PROMESSES = [
   '100 % gratuit',
   'Aucune publicité',
   'Aucun compte',
-  'Votre journal et vos notes restent sur votre téléphone',
+  'Ton journal et tes notes restent sur ton téléphone',
   'Fonctionne sans internet (la Bible et les images se téléchargent une seule fois)',
 ];
 

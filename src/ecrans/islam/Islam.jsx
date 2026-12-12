@@ -40,7 +40,7 @@ function Recherche({ valeur, surChangement, texte }) {
 }
 
 const Attente = ({ erreur, texte }) => erreur
-  ? <p class="verset__erreur" style="margin-top:16px">{texte || "Ce texte n'est pas encore sur votre téléphone. Connectez-vous une fois pour l'ouvrir : il restera ensuite disponible hors ligne."}</p>
+  ? <p class="verset__erreur" style="margin-top:16px">{texte || "Ce texte n'est pas encore sur ton téléphone. Connecte-toi une fois à internet pour l'ouvrir : il restera ensuite disponible hors ligne."}</p>
   : <p class="verset__attente" style="margin-top:16px">Chargement…</p>;
 
 // Liste des 114 sourates, avec recherche par nom ou par numéro.

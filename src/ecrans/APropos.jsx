@@ -2,13 +2,13 @@ import { Icone } from '../composants/Icone.jsx';
 
 const ENGAGEMENTS = [
   ['bible', 'Une Parole fiable', 'La Bible Louis Segond 1910 et des enseignements fondés sur l\'Écriture.', '/assets/objets-bibliques/bible-ouverte.webp'],
-  ['grandir', 'Une croissance réelle', 'Vous accompagner dans votre marche quotidienne avec Dieu.', '/assets/symboles/jeune-pousse.webp'],
-  ['groupe', 'Un témoignage concret', 'Vous équiper pour annoncer l\'Évangile avec confiance et simplicité.', '/assets/evangelisation/dialogue-avec-un-ancien.webp'],
+  ['grandir', 'Une croissance réelle', 'T\'accompagner dans ta marche quotidienne avec Dieu.', '/assets/symboles/jeune-pousse.webp'],
+  ['groupe', 'Un témoignage concret', 'T\'équiper pour annoncer l\'Évangile avec confiance et simplicité.', '/assets/evangelisation/dialogue-avec-un-ancien.webp'],
   ['horsligne', 'Un accès pour tous', 'Des contenus légers, disponibles hors ligne, même sans internet.', '/assets/personnages/femme-souriante.webp'],
-  ['bouclier', 'Un usage sûr et respectueux', 'Sans compte, sans publicité, et respectueux de votre vie privée.', null],
+  ['bouclier', 'Un usage sûr et respectueux', 'Sans compte, sans publicité, et respectueux de ta vie privée.', null],
 ];
 
-const PRINCIPES = ['100 % gratuit', 'Aucune publicité', 'Aucun compte', 'Votre journal et vos notes restent sur votre téléphone', 'Fonctionne sans internet'];
+const PRINCIPES = ['100 % gratuit', 'Aucune publicité', 'Aucun compte', 'Ton journal et tes notes restent sur ton téléphone', 'Fonctionne sans internet'];
 
 // Écran 14 : à propos.
 export function APropos() {
@@ -35,7 +35,7 @@ export function APropos() {
         <span class="apropos__mission-icone"><Icone nom="cible" taille={30} /></span>
         <div>
           <h3>Notre mission</h3>
-          <p>Vous aider à connaître Jésus-Christ, à grandir dans la foi et à partager l'Évangile autour de vous,
+          <p>T'aider à connaître Jésus-Christ, à grandir dans la foi et à partager l'Évangile autour de toi,
             de façon simple, pratique et accessible.</p>
         </div>
       </section>
@@ -44,9 +44,9 @@ export function APropos() {
       <section class="carte apropos__texte">
         <p>Yeshaya est un outil d'évangélisation, d'affermissement et d'accompagnement des nouveaux convertis.
           Il aide chaque croyant à grandir dans la foi.</p>
-        <p>Yeshaya ne fait pas le travail à votre place.
+        <p>Yeshaya ne fait pas le travail à ta place.
           Il demande de lire, d'écouter, de prier et de mettre en pratique, un peu chaque jour.</p>
-        <p>Si vous voulez développer votre relation avec Dieu et vous y engager, Yeshaya va vous aider.</p>
+        <p>Si tu veux développer ta relation avec Dieu et t'y engager, Yeshaya va t'aider.</p>
       </section>
 
       <h2 class="titre-section titre-orne">Nos 5 engagements</h2>
