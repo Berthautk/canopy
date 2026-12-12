@@ -13,6 +13,7 @@ export function Approche({ id }) {
   const a = APPROCHES.find((x) => x.id === id);
   const va = useVoixActive(a?.id);
   const [pres, setPres] = useState(false);
+  const [partie, setPartie] = useState(0), [dial, setDial] = useState(false);
   if (!a) return <div class="page"><p class="ligne__desc">Contenu introuvable.</p></div>;
 
   const blocs = [];
@@ -43,12 +44,22 @@ export function Approche({ id }) {
         ...(d ? [{ image: d.image || a.image, titre: 'Dialogue', blocs: [blocs[iSituation], ...repliques.map((r) => blocs[r.i])] }] : []),
       ]} />}
 
-      {parties.map((p) => (
-        <section class="carte bloc article">
-          <h3 {...va(p.iTitre)}>{p.titre}</h3>
-          {p.texte.map((t, k) => <p {...va(p.iTextes[k])}><TexteRefs texte={t} /></p>)}
-        </section>
-      ))}
+      <h2 class="titre-section">Comment s'y prendre</h2>
+      {parties.map((p, n) => {
+        const est = partie === n;
+        return (
+          <section class={'carte niveau-etape' + (est ? ' niveau-etape--ouverte' : '')}>
+            <button class="niveau-etape__titre" aria-expanded={est} onClick={() => setPartie(est ? -1 : n)}>
+              <span class="ligne__corps"><b {...va(p.iTitre)}>{p.titre}</b></span>
+              <span class="accordeon__rond" aria-hidden="true"><Icone nom="chevron" taille={18} /></span>
+            </button>
+            {est && <div class="niveau-etape__corps article">
+              {p.texte.map((t, k) => <p {...va(p.iTextes[k])}><TexteRefs texte={t} /></p>)}
+              {n < parties.length - 1 && <button class="bouton bouton--contour" style="width:100%" onClick={() => setPartie(n + 1)}>Partie suivante <Icone nom="chevron" taille={18} /></button>}
+            </div>}
+          </section>
+        );
+      })}
 
       {objections.length > 0 && <>
         <h2 class="titre-section">Questions et objections fréquentes</h2>
@@ -63,7 +74,8 @@ export function Approche({ id }) {
       {d && <>
         <h2 class="titre-section">Dialogue à écouter</h2>
         <p class="ligne__desc" style="margin:0 4px 8px" {...va(iSituation)}>{d.situation}</p>
-        <div class="bulles">
+        {!dial && <button class="bouton bouton--contour" style="width:100%" onClick={() => setDial(true)}>Lire le dialogue ({repliques.length} répliques)</button>}
+        {dial && <div class="bulles">
           {repliques.map((r) => {
             const chretien = (role[r.personne] || '').startsWith('chretien');
             return (
@@ -73,7 +85,7 @@ export function Approche({ id }) {
               </div>
             );
           })}
-        </div>
+        </div>}
       </>}
 
       {a.versets?.length > 0 && <><h2 class="titre-section">Versets utiles</h2><div class="liste">{a.versets.map((r) => <CarteVerset reference={r} />)}</div></>}
