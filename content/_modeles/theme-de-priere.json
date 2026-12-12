@@ -6,7 +6,6 @@
  "image": "/assets/priere/femme-en-priere.webp",
  "resume": "Une phrase qui résume le thème.",
  "enseignement": "Quelques phrases d'enseignement.",
- "audio": "prieres/mon-sujet.mp3",
  "duree": "12:30",
  "versets": [
   "Ph 4:6-7",
@@ -17,8 +16,7 @@
    "texte": "Premier sujet de prière."
   },
   {
-   "texte": "Deuxième sujet, avec son audio.",
-   "audio": "prieres/mon-sujet-2.mp3"
+   "texte": "Deuxième sujet, avec son audio."
   }
  ],
  "priere": "Texte d'une prière modèle. Amen.",
