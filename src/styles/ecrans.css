@@ -1803,6 +1803,9 @@ body.sans-defilement { overflow: hidden; }
 .niveau-etape--ouverte .niveau-etape__num { background: var(--or); color: #fff; }
 .niveau-etape--ouverte .accordeon__rond svg { transform: rotate(-90deg); }
 .niveau-etape__corps { padding: 0 12px 12px; }
+.niveau-etape__corps.article { display: grid; gap: 12px; }
+.niveau-etape__corps.article p { margin: 0; }
+.niveau-etape__corps.article .bouton { margin-top: 4px; }
 
 /* Défi de 21 jours : un seul jour à l'écran, la grille pour s'y retrouver. */
 .defi-jour { margin-top: 14px; border: 1.5px solid var(--or); }
