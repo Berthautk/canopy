@@ -8,6 +8,7 @@ import { disciple, cocherDefi, recommencerDefi, marquerVersetAppris, versetDeLaS
 import { journal, dateCourte, parcours } from '../../donnees/priere.js';
 import { compter } from '../../donnees/mesure.js';
 import { useSignal } from '../../outils/signal.js';
+import { ecrireReference } from '../../bible/references.js';
 
 // Outils du disciple : défis de 21 jours, verset de la semaine, mes témoignages, ma liste des 5.
 export function Disciple() {
@@ -100,11 +101,11 @@ export function VersetSemaine() {
   const masque = mots.map((m, i) => (niveau && (i * 7 + niveau * 3) % 4 < niveau ? m.replace(/[\p{L}\p{N}]/gu, '_') : m)).join(' ');
   return (
     <div class="page">
-      {niveau === 0 && <CarteVerset reference={ref} />}
+      <div style="margin-top:14px">{niveau === 0 && <CarteVerset reference={ref} />}</div>
       <section class="carte bloc">
         <h3>Apprendre par cœur</h3>
         <p class="ligne__desc">{niveau === 0 ? 'Lis le verset ci-dessus à voix haute trois fois. Puis cache des mots, et récite-le sans regarder.' : 'Récite le verset en remplissant les trous. Touche « Tout voir » pour vérifier.'}</p>
-        {etat.texte && niveau > 0 && <p class="verset-memoire">« {masque} »<br /><small>{ref}</small></p>}
+        {etat.texte && niveau > 0 && <p class="verset-memoire">« {masque} »<br /><small>{etat.ref ? ecrireReference(etat.ref) : ref}</small></p>}
         <div class="segments" role="group" aria-label="Mots cachés">
           {[['0', 'Tout voir'], ['1', 'Un peu caché'], ['2', 'Bien caché'], ['4', 'Tout caché']].map(([v, l]) => <button aria-pressed={niveau === +v} onClick={() => setNiveau(+v)}>{l}</button>)}
         </div>
