@@ -3,6 +3,7 @@ import { Icone } from './Icone.jsx';
 import { route, viaOnglet } from '../outils/routeur.js';
 import { useSignal, signal } from '../outils/signal.js';
 import { partager } from '../outils/partage.js';
+import { numeroEns } from '../donnees/contenu.js';
 
 // Navigation façon « grande app » : 4 boutons en bas + ⋮, une petite barre de rubriques au-dessus du bouton actif
 // (on la tire vers le haut pour tout voir, vers le bas pour la cacher), et une grille « Plus » qui permet de
@@ -86,6 +87,8 @@ export const concentre = signal(0);
 const debut = (chemin, r) => chemin === r || chemin.startsWith(r + '/') || chemin.startsWith(r + '?') || (r.endsWith('-') && chemin.startsWith(r));
 export function rubriqueDe(chemin, onglet) {
   const t = RUBRIQUES[onglet]; if (!t) return null;
+  // Un enseignement allume la rubrique de son niveau (Fondations, Maturité…), pas « Par niveau ».
+  if (chemin.startsWith('grandir/enseignement/')) { const n = numeroEns(chemin.slice(21).split('?')[0]); if (n) chemin = 'grandir/niveau/' + n.niv; }
   let meilleur = null, long = -1;
   for (const s of t.subs) for (const r of [s[4], ...s[5]]) {
     if (debut(chemin, r) && r.length > long && !s[6]) { meilleur = s; long = r.length; }
