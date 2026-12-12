@@ -1,6 +1,6 @@
-import { useState, useEffect, useRef, useLayoutEffect } from 'preact/hooks';
+import { useState, useEffect, useRef } from 'preact/hooks';
 import { Icone, Embleme } from './Icone.jsx';
-import { aller, retour, revenir, provenance, route, viaOnglet } from '../outils/routeur.js';
+import { aller, retour, revenir, provenance, route } from '../outils/routeur.js';
 import { Avatar } from './Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
@@ -54,7 +54,7 @@ export function Entete({ titre }) {
       <div class="entete__ligne">
         <a class="entete__btn entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" />{aDuNouveau() && <i class="entete__pastille" aria-hidden="true" />}</a>
         <a href="#/accueil" aria-label="Yeshaya, accueil"><Logo /></a>
-        <a class="entete__btn" href="#/plus" aria-label="Menu : paramètres, journal, installation et plus"><Icone nom="menu" /></a>
+        <a class="entete__btn entete__profil" href="#/parametres" aria-label="Mon profil et mes réglages"><Avatar taille={34} /></a>
       </div>
       <BandeauInstaller />
       {titre && lecture && (
@@ -77,16 +77,6 @@ export function Entete({ titre }) {
   );
 }
 
-// Les cinq onglets suivent les piliers de Yeshaya : prier, lire la Parole, être enseigné, accompagner et évangéliser.
-// Le reste (paramètres, journal, installation, à propos…) est dans le menu en haut à droite.
-const ONGLETS = [
-  ['accueil', 'Accueil', 'accueil'],
-  ['priere', 'Prière', 'priere'],
-  ['bible', 'Bible', 'bible'],
-  ['grandir', 'Enseignements', 'grandir'],
-  ['evangeliser', 'Accompagner', 'groupe'],
-];
-
 // Bouton « Revenir » : visible dans la Bible quand on y est arrivé depuis une autre page (un verset dans une prière…).
 export function BoutonRevenir() {
   const p = useSignal(provenance), r = useSignal(route);
@@ -95,38 +85,6 @@ export function BoutonRevenir() {
     <button class="revenir-pastille" onClick={revenir} aria-label={'Revenir à ' + (p.titre || 'la page précédente')}>
       <Icone nom="retour" taille={16} /><span>{p.titre || 'Revenir'}</span>
     </button>
-  );
-}
-
-export function BarreOnglets({ actif }) {
-  // Sur certains téléphones, la taille du texte du système agrandit aussi la barre : on réduit alors
-  // tous les libellés du même facteur pour que chaque mot tienne en entier dans sa case.
-  const barre = useRef(null);
-  useLayoutEffect(() => {
-    const nav = barre.current; if (!nav) return;
-    const ajuster = () => {
-      nav.style.setProperty('--reduc', '1');
-      let k = 1;
-      nav.querySelectorAll('.onglet span').forEach((s) => {
-        const place = s.parentElement.clientWidth - 6, besoin = s.scrollWidth;
-        if (besoin > place && besoin > 0) k = Math.min(k, place / besoin);
-      });
-      nav.style.setProperty('--reduc', String(Math.max(0.55, Math.floor(k * 100) / 100)));
-    };
-    ajuster();
-    if (typeof ResizeObserver === 'undefined') return;
-    const ro = new ResizeObserver(ajuster); ro.observe(nav);
-    return () => ro.disconnect();
-  }, []);
-  return (
-    <nav class="onglets" ref={barre} aria-label="Navigation principale">
-      {ONGLETS.map(([id, libelle, icone]) => (
-        <a class="onglet" href={'#/' + id} onClick={viaOnglet} aria-current={actif === id ? 'page' : undefined}>
-          <Icone nom={icone} />
-          <span>{libelle}</span>
-        </a>
-      ))}
-    </nav>
   );
 }
 

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
-import { Entete, BarreOnglets, Bientot } from './composants/Structure.jsx';
+import { Entete, Bientot } from './composants/Structure.jsx';
+import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
 import { Accueil } from './ecrans/Accueil.jsx';

@@ -32,7 +32,7 @@
 
   --rayon: 16px;
   --rayon-s: 10px;
-  --barre-h: 64px;
+  --barre-h: 120px;               /* hauteur de la navigation du bas (mesurée en direct) */
   --echelle: 1;                     /* taille du texte (Paramètres) */
 
   --police-titre: 'Poppins', system-ui, sans-serif;
