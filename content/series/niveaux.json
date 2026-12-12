@@ -151,14 +151,14 @@
        "titre": "Une nouvelle naissance"
       },
       {
-       "id": "affermissement-2-assurance-du-salut",
-       "titre": "Être sûr de ton salut : ne doute plus"
-      },
-      {
        "id": "nc-8",
        "type": "nc",
        "n": 8,
        "titre": "Les faits avant les sentiments"
+      },
+      {
+       "id": "affermissement-2-assurance-du-salut",
+       "titre": "Être sûr de ton salut : ne doute plus"
       },
       {
        "id": "nc-6",
@@ -357,18 +357,18 @@
        "titre": "Le baptême"
       },
       {
+       "id": "nc-12",
+       "type": "nc",
+       "n": 12,
+       "titre": "Le repas du Seigneur"
+      },
+      {
        "id": "affermissement-11-bapteme-et-cene",
        "titre": "Le baptême et la sainte cène"
       },
       {
        "id": "enseignement-doctrine-baptemes",
        "titre": "Les baptêmes dans la Bible"
-      },
-      {
-       "id": "nc-12",
-       "type": "nc",
-       "n": 12,
-       "titre": "Le repas du Seigneur"
       },
       {
        "id": "nc-24",
