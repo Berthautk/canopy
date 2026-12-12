@@ -36,7 +36,7 @@ export function PriereSurMesure({ q = '' }) {
   const cle = `mesure-${q.toLowerCase().trim()}-${new Date().toISOString().slice(0, 10)}`;
   const lien = '#/priere/chercher?q=' + encodeURIComponent(q);
   useEffect(() => { if (sujets.length && !fini) avancer({ cle, type: 'priere', titre: 'Prière : ' + q, lien, fraction: 0.1, libelle: 'prière sur mesure' }); }, [q]);
-  useGardeSortie(() => (sujets.length && !fini ? { cle, type: 'priere', titre: 'Prière : ' + q, libelle: 'prière sur mesure', lien } : null));
+  useGardeSortie(() => (sujets.length && priere && !fini ? { cle, type: 'priere', titre: 'Prière : ' + q, libelle: 'prière sur mesure', lien } : null));
   useEffect(() => { setFini(false); setPriere(null); scrollTo(0, 0); }, [q]);
   return (
     <div class="page">
