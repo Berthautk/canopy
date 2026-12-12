@@ -236,6 +236,7 @@ function LigneEns({ x, lu, suivant }) {
 // La page d'un niveau : son nom en grand, puis tous ses enseignements, numérotés dans l'ordre, du premier au dernier.
 export function NiveauEnseignements({ id }) {
   const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures), p = useSignal(parcours);
+  const [ouverte, setOuverte] = useState(null);
   if (!n) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Niveau introuvable.</p></div>;
   const i = NIVEAUX.indexOf(n), suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;
   const prochain = suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
@@ -252,11 +253,20 @@ export function NiveauEnseignements({ id }) {
       </header>
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;
+        const lusIci = l.filter((x) => estFait(x, lus, p)).length, est = (ouverte ?? (prochain ? prochain.etape ?? 0 : -1)) === ei;
+        // Pas d'étapes nommées : la liste s'affiche telle quelle.
+        if (!et.titre) return <div class="liste" style="margin-top:12px">{l.map((x) => <LigneEns x={x} lu={estFait(x, lus, p)} suivant={prochain?.id === x.id} />)}</div>;
         return (
-          <section>
-            {et.titre && <h2 class="titre-section">{et.titre}</h2>}
-            {et.description && <p class="ligne__desc" style="margin:-6px 4px 8px">{et.description}</p>}
-            <div class="liste">{l.map((x) => <LigneEns x={x} lu={estFait(x, lus, p)} suivant={prochain?.id === x.id} />)}</div>
+          <section class={'carte niveau-etape' + (est ? ' niveau-etape--ouverte' : '')}>
+            <button class="niveau-etape__titre" aria-expanded={est} onClick={() => setOuverte(est ? -1 : ei)}>
+              <span class="niveau-etape__num">{lusIci === l.length ? <Icone nom="verifie" taille={16} /> : ei + 1}</span>
+              <span class="ligne__corps"><b>{et.titre}</b><small>{l.length} enseignement{l.length > 1 ? 's' : ''}{lusIci ? ` · ${lusIci} lu${lusIci > 1 ? 's' : ''}` : ''}</small></span>
+              <span class="accordeon__rond"><Icone nom="chevron" taille={20} /></span>
+            </button>
+            {est && <div class="niveau-etape__corps">
+              {et.description && <p class="ligne__desc" style="margin:0 2px 10px">{et.description}</p>}
+              <div class="liste">{l.map((x) => <LigneEns x={x} lu={estFait(x, lus, p)} suivant={prochain?.id === x.id} />)}</div>
+            </div>}
           </section>
         );
       })}
