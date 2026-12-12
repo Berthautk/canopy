@@ -38,17 +38,17 @@ export function MonTemoignage() {
           <p class="ligne__desc">{p.aide}</p>
           <p class="ligne__desc"><i>Exemple : « {p.exemple} »</i></p>
           <textarea class="champ champ--zone" rows={5} value={t[p.cle]} disabled={!charge} placeholder="Écris ici…" onInput={(e) => maj(p.cle, e.currentTarget.value)} />
-          <p class="ligne__desc" style="text-align:right;margin:4px 0 0">{mots(t[p.cle])} mots</p>
+          <p class="ligne__desc" style="text-align:right;margin:4px 0 0">{mots(t[p.cle])} mot{mots(t[p.cle]) > 1 ? 's' : ''}</p>
         </section>
       ))}
       <section class="carte bloc" style="text-align:center">
-        <p style="margin:0"><b>{total} mots</b> · environ {minutes < 1 ? 'moins d\'une minute' : Math.round(minutes * 10) / 10 + ' min'} à l'oral</p>
+        <p style="margin:0"><b>{total} mot{total > 1 ? 's' : ''}</b>{total > 0 && <> · {minutes < 1 ? 'moins d\'une minute' : 'environ ' + Math.round(minutes) + ' min'} à l'oral</>}</p>
         {minutes > 4 && <p class="ligne__desc">Un peu long : essaie de garder l'essentiel pour rester autour de trois minutes.</p>}
       </section>
       {texte && <BarreEcoute id="mon-temoignage" titre="Écouter mon témoignage" blocs={PARTIES.map((p) => ({ texte: t[p.cle] || ' ' }))} />}
       {texte && <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => partager({ titre: 'Mon témoignage', texte, chemin: 'evangeliser' })}><Icone nom="partager" taille={18} /> Partager mon témoignage</button>}
       <h2 class="titre-section">Pour t'inspirer</h2>
-      <div class="liste">{['Ac 26:9-18', 'Mc 5:19', '1 P 3:15', 'Ap 12:11'].map((r) => <CarteVerset reference={r} />)}</div>
+      <div class="liste">{['Jn 9:25', 'Mc 5:19', '1 P 3:15', 'Ap 12:11'].map((r) => <CarteVerset reference={r} />)}</div>
     </div>
   );
 }
