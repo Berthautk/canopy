@@ -229,7 +229,6 @@ export function Rappels() {
 
   return (
     <div class="page">
-      <h2 class="titre-section">Mes rappels</h2>
       <p class="ligne__desc" style="margin:0 4px 10px">C'est toi qui choisis tes moments avec Dieu. Chaque jour peut être différent : ajoute, modifie ou supprime tes rappels selon ton programme.</p>
       {msg && <section class="carte bloc" style="border:2px solid #2e9d5b"><p style="margin:0"><Icone nom="verifie" /> {msg}</p></section>}
       <div class="liste">

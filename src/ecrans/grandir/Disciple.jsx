@@ -100,12 +100,11 @@ export function VersetSemaine() {
   const masque = mots.map((m, i) => (niveau && (i * 7 + niveau * 3) % 4 < niveau ? m.replace(/[\p{L}\p{N}]/gu, '_') : m)).join(' ');
   return (
     <div class="page">
-      <h2 class="titre-section">Le verset de la semaine</h2>
-      <CarteVerset reference={ref} />
+      {niveau === 0 && <CarteVerset reference={ref} />}
       <section class="carte bloc">
         <h3>Apprendre par cœur</h3>
-        <p class="ligne__desc">Lis le verset ci-dessus à voix haute trois fois. Puis cache des mots, et récite-le sans regarder.</p>
-        {etat.texte && niveau > 0 && <p class="verset-memoire">« {masque} »</p>}
+        <p class="ligne__desc">{niveau === 0 ? 'Lis le verset ci-dessus à voix haute trois fois. Puis cache des mots, et récite-le sans regarder.' : 'Récite le verset en remplissant les trous. Touche « Tout voir » pour vérifier.'}</p>
+        {etat.texte && niveau > 0 && <p class="verset-memoire">« {masque} »<br /><small>{ref}</small></p>}
         <div class="segments" role="group" aria-label="Mots cachés">
           {[['0', 'Tout voir'], ['1', 'Un peu caché'], ['2', 'Bien caché'], ['4', 'Tout caché']].map(([v, l]) => <button aria-pressed={niveau === +v} onClick={() => setNiveau(+v)}>{l}</button>)}
         </div>
@@ -121,7 +120,6 @@ export function Temoignages() {
   const j = useSignal(journal), t = j.filter((r) => r.exaucee);
   return (
     <div class="page">
-      <h2 class="titre-section">Mes témoignages</h2>
       <p class="ligne__desc" style="margin:0 4px 10px">Les prières exaucées de ton journal. Relis-les les jours de doute : « Mon âme, bénis l'Éternel, et n'oublie aucun de ses bienfaits ! » (Psaume 103:2)</p>
       {!t.length && <section class="carte bloc"><p>Pas encore de témoignage. Dans ton journal de prière, quand Dieu répond, appuie sur « Exaucée » et raconte ce qu'il a fait.</p>
         <a class="bouton bouton--contour" href="#/priere/journal">Ouvrir mon journal</a></section>}
@@ -142,7 +140,6 @@ export function ListeCinq() {
   const auj = new Date().toISOString().slice(0, 10);
   return (
     <div class="page">
-      <h2 class="titre-section">Ma liste des 5</h2>
       <p class="ligne__desc" style="margin:0 4px 10px">Note cinq personnes de ton entourage qui ne connaissent pas encore Jésus. Prie pour elles chaque jour, et cherche une occasion de leur parler de lui. Leurs prénoms restent sur ton téléphone.</p>
       <div class="liste">{d.cinq.map((p) => (
         <section class="carte bloc">
