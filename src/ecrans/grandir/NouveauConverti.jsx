@@ -5,7 +5,9 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { SujetsACocher, blocsSujets } from '../priere/Veille.jsx';
-import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
+import { useVoixActive } from '../../composants/Ecouter.jsx';
+import { PileCartes } from '../../composants/PileCartes.jsx';
+import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
 import { NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans, lienDe } from '../../donnees/contenu.js';
 import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
 import { Questions } from './EnseignementEcrit.jsx';
@@ -137,6 +139,10 @@ export function Parcours({ id, jour }) {
 function Etape({ cfg, id, n, faits, decision }) {
   const j = cfg.liste().find((x) => x.jour === n);
   const vid = `${id}-${n}`, va = useVoixActive(vid);
+  const [pile, setPile] = useState(false);
+  const [lecture, setLecture] = useState(null);
+  const [voixChoisie, setVoixChoisie] = useState(voixLectureAvant);
+  useEffect(() => { setPile(false); setLecture(null); }, [vid]);
   if (!j) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Cette étape est en préparation.</p></div>;
   const piste = AUDIOS[j.id], fait = faits.includes(n), total = cfg.total();
   // Corps de la leçon : introduction, points numérotés (un ou plusieurs paragraphes), conclusion.
@@ -159,27 +165,20 @@ function Etape({ cfg, id, n, faits, decision }) {
   // Une leçon rangée dans un niveau (Fondations) : la suite est celle du niveau, pas celle de l'ancien parcours.
   const place = cfg.cle === 'dj' ? placeDans('dj', n) : null, apres = place?.suite[place.i + 1];
   const suivante = place ? null : cfg.liste().find((x) => x.jour === n + 1);
-  return (
-    <div class="page">
-      <div class="theme-hero"><img src={j.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{place ? `${place.niveau.nom} · ENS${place.suite[place.i].num}` : `${cfg.unite} ${n} sur ${total}`}</span><h2>{j.titre}</h2></div></div>
-      {j.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      {!piste && <BarreEcoute id={vid} blocs={blocs} titre={'Écouter ' + (cfg.unite === 'Leçon' ? "l'enseignement" : 'le jour')} />}
-      <section class="carte bloc enseignement-court">
-        {j.objectifs?.length > 0 && <div class="objectifs-lecon"><b>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir :" : 'Dans cet enseignement, tu vas apprendre :'}</b><ul>{j.objectifs.map((o) => <li>{o}</li>)}</ul></div>}
-        {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
-          : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{x.texte}</h4>
-          : x.k === 'v' ? <div {...va(1 + k)}><CarteVerset reference={x.ref} /></div>
-          : <p {...va(1 + k)}><TexteRefs texte={x.texte} /></p>)}
-        {piste && <div class="bloc__audio"><BoutonLecture piste={piste} taille={44} /><span class="ligne__corps"><span class="ligne__titre">Écouter</span></span></div>}
-      </section>
+  const nbPoints = items.filter((x) => x.point).length;
+  const lecteur = (
+    <LecteurConcentre id={vid} titre={j.titre} blocs={blocs} depart={lecture || {}} nbParties={nbPoints} fermer={() => setLecture(null)}
+      finir={() => { if (!fait) terminer(); setLecture(null); setTimeout(() => document.getElementById('apres-lecture')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}
+      libelleFin={fait ? 'Fermer la lecture' : `J'ai terminé ${cfg.unite === 'Jour' ? 'ce jour' : 'cet enseignement'}`}>
+      <h1 class="lecteur__grand-titre" {...va(0)}>{j.titre}</h1>
+      {j.objectifs?.length > 0 && <section class="lecteur__objectifs"><h3>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir" : 'Dans cet enseignement'}</h3><ul class="objectifs">{j.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span>{o}</span></li>)}</ul></section>}
+      {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} data-partie={x.point || undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
+        : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{x.texte}</h4>
+        : x.k === 'v' ? <div {...va(1 + k)}><CarteVerset reference={x.ref} /></div>
+        : <p class="section-ens__texte" {...va(1 + k)}><TexteRefs texte={x.texte} /></p>)}
       {j.retenir?.length > 0 && <section class="carte bloc a-retenir" {...va(iPlus)}><h3><span class="ligne__icone"><Icone nom="ampoule" /></span> À retenir</h3><ul>{j.retenir.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></section>}
       {j.memoriser && <><h2 class="titre-section">Verset à apprendre par cœur</h2><div {...va(iPlus + (j.retenir?.length ? j.retenir.length + 1 : 0))}><CarteVerset reference={j.memoriser} /></div></>}
-      {j.quiz?.length > 0 && <Questions e={{ id: j.id, questions: j.quiz }} />}
-      {j.pratique && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="cible" /></span> {cfg.unite === 'Jour' ? 'À vivre aujourd\'hui' : 'À vivre cette semaine'}</h3><p><TexteRefs texte={j.pratique} /></p></section>}
-      {j.partage && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="coeur" /></span> Parles-en</h3><p>{j.partage}</p></section>}
-      <h2 class="titre-section">À lire</h2>
-      <div class="liste">{j.versets.map((r, k) => <div {...va(iV + k)}><CarteVerset reference={r} /></div>)}</div>
+      {j.versets.length > 0 && <><h2 class="titre-section">À lire dans la Bible</h2><div class="liste">{j.versets.map((r, k) => <div {...va(iV + k)}><CarteVerset reference={r} /></div>)}</div></>}
       <section class="carte bloc" style="margin-top:12px" {...va(iQ)}><h3><span class="ligne__icone"><Icone nom="cible" /></span> Pour réfléchir</h3><p>{j.question}</p></section>
       {j.sujets?.length > 0 && <><h2 class="titre-section">Sujets de prière</h2><SujetsACocher sujets={j.sujets} voixId={vid} debut={iS + 1} /></>}
       {j.priere && (
@@ -189,25 +188,53 @@ function Etape({ cfg, id, n, faits, decision }) {
           <p><em>{j.priere}</em></p>
         </section>
       )}
-      {j.decision && (decision
-        ? <p class="hors-ligne-ok" style="justify-content:center;margin-top:12px"><Icone nom="verifie" taille={18} /> Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>
-        : <button class="bouton bouton--plein" style="width:100%;margin-top:12px" onClick={() => { noterDecision('parcours'); notifier('Bienvenue dans la famille de Dieu !'); }}>
-            <Icone nom="coeur" taille={18} /> J'ai donné ma vie à Jésus</button>)}
-      <section class="carte bloc suite-ens">
-        {fait ? <p class="hors-ligne-ok" style="justify-content:center;margin:0 0 10px"><Icone nom="verifie" taille={18} /> {cfg.unite === 'Leçon' ? 'Enseignement terminé' : 'Jour terminé'}</p>
-          : <button class="bouton bouton--or" style="width:100%;margin-bottom:8px" onClick={terminer}><Icone nom="verifie" taille={18} /> J'ai terminé {cfg.unite === 'Leçon' ? 'cet enseignement' : 'ce jour'}</button>}
-        {suivante && (fait
-          ? <div class="felicitation"><b>Bravo, tu avances !</b><span>{cfg.unite === 'Leçon' ? 'Prochaine leçon' : 'Prochain jour'} : {suivante.titre}</span>
-              <button class="bouton bouton--or" style="width:100%" onClick={() => aller(`grandir/${id}/${n + 1}`)}>Continuer : {cfg.unite.toLowerCase()} {n + 1} <Icone nom="chevron" taille={18} /></button></div>
-          : <button class="bouton bouton--contour" style="width:100%" onClick={() => { terminer(); aller(`grandir/${id}/${n + 1}`); }}>{cfg.unite} suivant{cfg.unite === 'Leçon' ? 'e' : ''} : {suivante.titre} <Icone nom="chevron" taille={18} /></button>)}
-        {fait && suivante && <RappelParcours id={id} />}
-        {apres && <a class={'bouton ' + (fait ? 'bouton--or' : 'bouton--contour')} style="width:100%" href={lienDe(apres)} onClick={() => { if (!fait) terminerJour(n, cfg.cle); }}>Enseignement suivant : {apres.titre} <Icone nom="chevron" taille={18} /></a>}
-        {!place && !suivante && cfg.suite && fait && <a class="bouton bouton--or" style="width:100%" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
-        {place
-          ? <button class="lien" style="margin-top:10px" onClick={() => retourVers('grandir/niveau/' + place.niveau.id)}>Revenir à {place.niveau.nom}</button>
-          : <button class="lien" style="margin-top:10px" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button>}
-      </section>
+    </LecteurConcentre>
+  );
+  const r = repriseLecture(vid);
+  return (
+    <div class="page">
+      <div class="theme-hero"><img src={j.image} alt="" />
+        <div class="theme-hero__texte"><span class="pastille pastille--or">{place ? `${place.niveau.nom} · ENS${place.suite[place.i].num}` : `${cfg.unite} ${n} sur ${total}`}</span><h2>{j.titre}</h2></div></div>
+      {j.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
+      {j.objectifs?.length > 0 && <p class="veille__theme">{j.objectifs[0]}</p>}
+      <button class="carte ouvrir-lecture" onClick={() => setPile(true)}>
+        <span class="ouvrir-lecture__icone"><Icone nom={r ? 'rejouer' : 'lecture'} taille={28} /></span>
+        <span class="ligne__corps">
+          <span class="ouvrir-lecture__titre">{r ? 'Continuer la lecture' : fait ? 'Relire' : cfg.unite === 'Jour' ? 'Lire le jour ' + n : "Lire l'enseignement"}</span>
+          <span class="ligne__desc">{r?.partie >= 2 ? `Tu es au point ${r.partie} sur ${nbPoints}` : 'À lire ou à écouter, sur tout l\'écran'}</span>
+        </span>
+        <Icone nom="chevron" taille={22} />
+      </button>
+      {piste && <div class="bloc__audio"><BoutonLecture piste={piste} taille={44} /><span class="ligne__corps"><span class="ligne__titre">Écouter</span></span></div>}
+      <div id="apres-lecture">
+        {j.quiz?.length > 0 && <Questions e={{ id: j.id, questions: j.quiz }} />}
+        {j.pratique && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="cible" /></span> {cfg.unite === 'Jour' ? 'À vivre aujourd\'hui' : 'À vivre cette semaine'}</h3><p><TexteRefs texte={j.pratique} /></p></section>}
+        {j.partage && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="coeur" /></span> Parles-en</h3><p>{j.partage}</p></section>}
+        {j.decision && (decision
+          ? <p class="hors-ligne-ok" style="justify-content:center;margin-top:12px"><Icone nom="verifie" taille={18} /> Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>
+          : <button class="bouton bouton--plein" style="width:100%;margin-top:12px" onClick={() => { noterDecision('parcours'); notifier('Bienvenue dans la famille de Dieu !'); }}>
+              <Icone nom="coeur" taille={18} /> J'ai donné ma vie à Jésus</button>)}
+        <section class="carte bloc suite-ens">
+          {fait ? <p class="hors-ligne-ok" style="justify-content:center;margin:0 0 10px"><Icone nom="verifie" taille={18} /> {cfg.unite === 'Leçon' ? 'Enseignement terminé' : 'Jour terminé'}</p>
+            : <button class="bouton bouton--or" style="width:100%;margin-bottom:8px" onClick={terminer}><Icone nom="verifie" taille={18} /> J'ai terminé {cfg.unite === 'Leçon' ? 'cet enseignement' : 'ce jour'}</button>}
+          {suivante && (fait
+            ? <div class="felicitation"><b>Bravo, tu avances !</b><span>{cfg.unite === 'Leçon' ? 'Prochaine leçon' : 'Prochain jour'} : {suivante.titre}</span>
+                <button class="bouton bouton--or" style="width:100%" onClick={() => aller(`grandir/${id}/${n + 1}`)}>Continuer : {cfg.unite.toLowerCase()} {n + 1} <Icone nom="chevron" taille={18} /></button></div>
+            : <button class="bouton bouton--contour" style="width:100%" onClick={() => { terminer(); aller(`grandir/${id}/${n + 1}`); }}>{cfg.unite} suivant{cfg.unite === 'Leçon' ? 'e' : ''} : {suivante.titre} <Icone nom="chevron" taille={18} /></button>)}
+          {fait && suivante && <RappelParcours id={id} />}
+          {apres && <a class={'bouton ' + (fait ? 'bouton--or' : 'bouton--contour')} style="width:100%" href={lienDe(apres)} onClick={() => { if (!fait) terminerJour(n, cfg.cle); }}>Enseignement suivant : {apres.titre} <Icone nom="chevron" taille={18} /></a>}
+          {!place && !suivante && cfg.suite && fait && <a class="bouton bouton--or" style="width:100%" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
+          {place
+            ? <button class="lien" style="margin-top:10px" onClick={() => retourVers('grandir/niveau/' + place.niveau.id)}>Revenir à {place.niveau.nom}</button>
+            : <button class="lien" style="margin-top:10px" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button>}
+        </section>
+      </div>
       {j.inspiration && <p class="source-mention">{j.inspiration}</p>}
+      {pile && <PileCartes etiquette={'Avant de lire : ' + j.titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
+        terminer={() => { setPile(false); setLecture({ partie: 0, voix: voixChoisie, depuisDebut: true }); }}
+        cartes={cartesAvantLecture({ id: vid, titre: j.titre, icone: 'grandir', voixChoisie, choisirVoix: setVoixChoisie, ouvrir: (d) => { setPile(false); setLecture(d); },
+          texte: j.objectifs?.length ? (cfg.unite === 'Jour' ? "Aujourd'hui : " : 'Tu vas apprendre : ') + j.objectifs.slice(0, 3).map((o) => o.replace(/[.;]$/, '')).join(' ; ') + '.' : `${cfg.unite} ${n}. Lis tranquillement, ou laisse la voix du téléphone te lire le texte.` })} />}
+      {lecture && lecteur}
     </div>
   );
 }

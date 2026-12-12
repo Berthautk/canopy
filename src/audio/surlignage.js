@@ -32,6 +32,14 @@ const mesurerHaut = () => { let h = 0; document.querySelectorAll('.entete, .barr
 let dernierBloc = '';
 function suivre(el, rectMot) {
   if (el.closest('[data-sans-defilement]')) return;   // écrans en « scène » : l'image reste fixe
+  // Lecture plein écran : c'est la zone de texte qui défile, pas la page.
+  const boite = el.closest('[data-defile]');
+  if (boite) {
+    const b = boite.getBoundingClientRect(), r = rectMot || el.getBoundingClientRect(), haut = b.top + 24, bas = b.bottom - 40;
+    if (r.bottom > bas) boite.scrollBy({ top: Math.min(r.bottom - bas + 48, r.top - haut), behavior: 'smooth' });
+    else if (r.top < haut) boite.scrollBy({ top: r.top - haut, behavior: 'smooth' });
+    return;
+  }
   mesurerHaut();
   const r = rectMot || el.getBoundingClientRect();
   const h = innerHeight;
@@ -41,7 +49,8 @@ function suivre(el, rectMot) {
 function mettreAJour(v) {
   const elActif = v.id && v.lecture ? document.querySelector('[data-voix-actif="oui"]') : null;
   const cle = v.id + ':' + v.index;
-  if (elActif && cle !== dernierBloc) { dernierBloc = cle; mesurerHaut(); const r = elActif.getBoundingClientRect(); if (r.bottom < HAUT || r.top > innerHeight - BAS - 30) suivre(elActif); }
+  if (elActif && cle !== dernierBloc && elActif.closest('[data-defile]')) { dernierBloc = cle; suivre(elActif); }
+  else if (elActif && cle !== dernierBloc) { dernierBloc = cle; mesurerHaut(); const r = elActif.getBoundingClientRect(); if (r.bottom < HAUT || r.top > innerHeight - BAS - 30) suivre(elActif); }
   if (!possible) return;
   if (!v.id || !v.lecture || reglages.valeur.suivi === 'paragraphe' || !v.phrases?.length) { effacer(); return; }
   const el = document.querySelector('[data-voix-actif="oui"]');
@@ -57,7 +66,7 @@ function mettreAJour(v) {
   try {
     const r = new Range(); r.setStart(mots[k].n, mots[k].d); r.setEnd(mots[k].n, mots[k].f);
     CSS.highlights.set('voix-mot', new Highlight(r));
-    const rm = r.getBoundingClientRect(); if (rm.bottom > innerHeight - BAS) suivre(el, rm);
+    const rm = r.getBoundingClientRect(); if (el.closest('[data-defile]') || rm.bottom > innerHeight - BAS) suivre(el, rm);
     if (k > 0) { const lu = new Range(); lu.setStart(mots[0].n, mots[0].d); lu.setEnd(mots[k - 1].n, mots[k - 1].f); CSS.highlights.set('voix-lu', new Highlight(lu)); }
     else CSS.highlights.delete('voix-lu');
   } catch { effacer(); }

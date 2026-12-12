@@ -17,6 +17,8 @@ import { jourDuCycle } from '../../donnees/veilles.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { PRIERES, COMBAT, VEILLES, AUDIOS, veilleDuMoment, A_UNE_LECON, chargerLeconPriere } from '../../donnees/contenu.js';
 import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
+import { PileCartes, effacerProgres } from '../../composants/PileCartes.jsx';
+import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
 import { aiPrie, noterPriere, journal } from '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
@@ -462,28 +464,50 @@ function planLecon(l, titre) {
   return { blocs, pos };
 }
 function LeconPriere({ id, l, titre }) {
-  const va = useVoixActive(id + '-lecon');
+  const vid = id + '-lecon';
+  const va = useVoixActive(vid);
+  const [pile, setPile] = useState(false);
+  const [lecture, setLecture] = useState(null);
+  const [voixChoisie, setVoixChoisie] = useState(voixLectureAvant);
   const { blocs, pos } = planLecon(l, titre);
+  const r = repriseLecture(vid), nb = l.sections.length;
+  const ouvrir = (d) => { setPile(false); setLecture(d); };
   return (
     <div class="lecon-priere">
-      <BarreEcoute id={id + '-lecon'} blocs={blocs} titre="Écouter l'enseignement" />
-      {l.objectifs?.length > 0 && (
-        <section class="carte bloc" {...va(pos.objectifs)}><h3><span class="ligne__icone"><Icone nom="cible" /></span> Dans cet enseignement, tu vas apprendre</h3>
-          <ul class="objectifs">{l.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
+      <button class="carte ouvrir-lecture" onClick={() => setPile(true)}>
+        <span class="ouvrir-lecture__icone"><Icone nom={r ? 'rejouer' : 'lecture'} taille={28} /></span>
+        <span class="ligne__corps">
+          <span class="ouvrir-lecture__titre">{r ? 'Continuer l\'enseignement' : 'Lire l\'enseignement'}</span>
+          <span class="ligne__desc">{r?.partie >= 2 ? `Tu es à la partie ${r.partie} sur ${nb}` : `${nb} partie${nb > 1 ? 's' : ''}${l.lecture_minutes ? ` · environ ${l.lecture_minutes} min` : ''} · à lire ou à écouter`}</span>
+        </span>
+        <Icone nom="chevron" taille={22} />
+      </button>
+      {pile && <PileCartes etiquette={'Avant de lire : ' + titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
+        terminer={() => ouvrir({ partie: 0, voix: voixChoisie, depuisDebut: true })}
+        cartes={cartesAvantLecture({ id: vid, titre, icone: 'priere', voixChoisie, choisirVoix: setVoixChoisie, ouvrir,
+          texte: l.objectifs?.length ? 'Tu vas apprendre : ' + l.objectifs.slice(0, 3).map((o) => o.replace(/[.;]$/, '')).join(' ; ') + '. Ensuite, tu prieras.' : 'Lis l\'enseignement, puis passe à la prière.' })} />}
+      {lecture && (
+        <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} libelleFin="J'ai fini : passer à la prière"
+          finir={() => { effacerProgres('lecture:' + vid); setLecture(null); setTimeout(() => document.getElementById('t-prier')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}>
+          <h1 class="lecteur__grand-titre">{titre}</h1>
+          {l.objectifs?.length > 0 && (
+            <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Dans cet enseignement, tu vas apprendre</h3>
+              <ul class="objectifs">{l.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
+          )}
+          {l.introduction && <div class="ens-intro" {...va(pos.intro)}>{l.introduction.split('\n\n').map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div>}
+          {l.sections.map((s, i) => (
+            <section class="section-ens lecon-priere__point" data-partie={i + 1}>
+              <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{s.titre}</h2>
+              {s.blocs.map((b, j) => {
+                const attr = va(pos[`s${i}b${j}`]);
+                return b.verset ? <div {...attr}><CarteVerset reference={b.verset} /></div>
+                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
+                  : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
+              })}
+            </section>
+          ))}
+        </LecteurConcentre>
       )}
-      {l.introduction && <section class="carte bloc ens-intro" {...va(pos.intro)}><h3><span class="ligne__icone"><Icone nom="info" /></span> Introduction</h3>
-        {l.introduction.split('\n\n').map((t) => <p><TexteRefs texte={t} /></p>)}</section>}
-      {l.sections.map((s, i) => (
-        <section class="section-ens lecon-priere__point">
-          <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{s.titre}</h2>
-          {s.blocs.map((b, j) => {
-            const attr = va(pos[`s${i}b${j}`]);
-            return b.verset ? <div {...attr}><CarteVerset reference={b.verset} /></div>
-              : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
-              : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
-          })}
-        </section>
-      ))}
     </div>
   );
 }
