@@ -1803,3 +1803,16 @@ body.sans-defilement { overflow: hidden; }
 .niveau-etape--ouverte .niveau-etape__num { background: var(--or); color: #fff; }
 .niveau-etape--ouverte .accordeon__rond svg { transform: rotate(-90deg); }
 .niveau-etape__corps { padding: 0 12px 12px; }
+
+/* Défi de 21 jours : un seul jour à l'écran, la grille pour s'y retrouver. */
+.defi-jour { margin-top: 14px; border: 1.5px solid var(--or); }
+.defi-jour--fait { border-color: var(--sauge, #6f9a7d); }
+.defi-jour__num { margin: 0 0 4px; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--texte-doux); }
+.defi-jour h3 { margin: 0 0 14px; font-family: var(--police-titre); font-size: 1.3rem; color: var(--titre); }
+.defi-jour__ligne { display: grid; grid-template-columns: 4.2em 1fr; gap: 8px; margin: 0 0 12px; line-height: 1.55; }
+.defi-jour__ligne b { color: var(--titre); }
+.defi-jour__actions { display: grid; gap: 12px; margin-top: 14px; }
+.defi-grille { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+.defi-case { aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--bord); background: var(--surface, #fff); color: var(--titre); font-weight: 700; font-size: .9rem; display: grid; place-items: center; cursor: pointer; padding: 0; }
+.defi-case--fait { background: var(--sauge, #6f9a7d); border-color: transparent; color: #fff; }
+.defi-case--vu { outline: 2.5px solid var(--or); outline-offset: 2px; }

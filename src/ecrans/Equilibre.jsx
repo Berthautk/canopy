@@ -156,7 +156,7 @@ function Tableau({ r }) {
               <svg viewBox="0 0 120 48" role="img" aria-label={`${ACTIVITES[k].nom} : ${points.join(' %, ')} %`}>
                 <line x1="0" y1="44" x2="120" y2="44" class="courbe__axe" />
                 <polyline points={points.map((v, i) => `${i * 24},${44 - v * 0.4}`).join(' ')} class="courbe__ligne" />
-                {points.map((v, i) => <circle cx={i * 24} cy={44 - v * 0.4} r="3" class="courbe__point"><title>{`Il y a ${5 - i} semaine(s) : ${v} %`}</title></circle>)}
+                {points.map((v, i) => <circle cx={i * 24} cy={44 - v * 0.4} r="3" class="courbe__point"><title>{`${i === 5 ? "Cette semaine" : "Il y a " + (5 - i) + " semaine" + (5 - i > 1 ? "s" : "")} : ${v} %`}</title></circle>)}
               </svg>
               <figcaption>{ACTIVITES[k].nom} <b>{points[5]} %</b></figcaption>
             </figure>

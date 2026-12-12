@@ -38,9 +38,9 @@ export function Disciple() {
       <h2 class="titre-section">Les autres outils</h2>
       <div class="liste">
         <a class="carte ligne" href="#/disciple/verset"><span class="ligne__icone"><Icone nom="bible" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Le verset de la semaine</span><span class="ligne__desc">{Object.keys(d.versets).length} verset(s) appris par cœur</span></span><Icone nom="chevron" taille={20} /></a>
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Le verset de la semaine</span><span class="ligne__desc">{((n) => n ? `${n} verset${n > 1 ? 's' : ''} appris par cœur` : 'Un verset par semaine, à garder dans ton cœur')(Object.keys(d.versets).length)}</span></span><Icone nom="chevron" taille={20} /></a>
         <a class="carte ligne" href="#/disciple/temoignages"><span class="ligne__icone"><Icone nom="etoile" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mes témoignages</span><span class="ligne__desc">{temoignages.length} prière(s) exaucée(s) à relire les jours de doute</span></span><Icone nom="chevron" taille={20} /></a>
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mes témoignages</span><span class="ligne__desc">{temoignages.length ? `${temoignages.length} prière${temoignages.length > 1 ? 's' : ''} exaucée${temoignages.length > 1 ? 's' : ''} à relire les jours de doute` : 'Garde ici les prières exaucées, à relire les jours de doute'}</span></span><Icone nom="chevron" taille={20} /></a>
         <a class="carte ligne" href="#/disciple/cinq"><span class="ligne__icone"><Icone nom="groupe" /></span>
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Ma liste des 5</span><span class="ligne__desc">Cinq personnes pour qui prier et à qui parler de Jésus</span></span><Icone nom="chevron" taille={20} /></a>
         <a class="carte ligne" href="#/equilibre"><span class="ligne__icone"><Icone nom="calendrier" /></span>
@@ -52,32 +52,42 @@ export function Disciple() {
 
 export function DefiJour({ id }) {
   const x = DEFIS.find((y) => y.id === id), d = useSignal(disciple);
+  const [vu, setVu] = useState(null);
   if (!x) return <div class="page"><p class="ligne__desc">Défi introuvable.</p></div>;
   const faits = d.defis[id]?.faits || [];
   const prochain = x.jours.find((jr) => !faits.includes(jr.jour));
+  // Un seul jour à l'écran : celui du jour à vivre, ou celui qu'on a touché dans la grille.
+  const jr = x.jours.find((j) => j.jour === vu) || prochain || x.jours[x.jours.length - 1];
+  const fait = faits.includes(jr.jour);
+  const suivant = x.jours.find((j) => j.jour > jr.jour && !faits.includes(j.jour));
+  const vivre = () => { cocherDefi(id, jr.jour); compter('defi-jour', id); notifier(faits.length === 20 ? 'Défi terminé ! Bravo !' : 'Bravo ! Jour ' + jr.jour + ' vécu.'); };
   return (
     <div class="page">
       <div class="theme-hero"><img src={x.image} alt="" /><div class="theme-hero__texte"><span class="pastille pastille--or">{faits.length} / 21</span><h2>{x.titre}</h2></div></div>
-      <p class="guide-phase" style="margin-top:12px"><Icone nom="info" taille={18} /><span>{x.resume} Coche chaque jour vécu. Si tu en manques un, continue simplement le lendemain.</span></p>
       {faits.length === 21 && <section class="carte bloc fin-niveau fin-niveau--gagne"><p class="fin-niveau__emoji">🏆</p><h2>Défi terminé !</h2><p>Gloire à Dieu pour ces 21 jours. Garde cette habitude, et choisis un nouveau défi.</p>
-        <button class="bouton bouton--contour" onClick={() => recommencerDefi(id)}>Recommencer ce défi</button></section>}
-      <ol class="sujets">
-        {x.jours.map((jr) => {
-          const fait = faits.includes(jr.jour);
-          return (
-            <li class={'carte sujet-priere' + (fait ? ' sujet-priere--fait' : '') + (jr === prochain ? ' defi--prochain' : '')}>
-              <button class="sujet-priere__case" aria-pressed={fait} aria-label={fait ? 'Jour vécu' : 'Marquer comme vécu'}
-                onClick={() => { cocherDefi(id, jr.jour); if (!fait) { compter('defi-jour', id); if (faits.length === 20) notifier('Défi terminé ! Bravo !'); } }}>{fait ? <Icone nom="verifie" taille={16} /> : jr.jour}</button>
-              <div class="sujet-priere__corps">
-                <h4>Jour {jr.jour} · {jr.titre}</h4>
-                <p><b>Lire :</b> <TexteRefs texte={jr.lecture} /></p>
-                <p><b>Faire :</b> {jr.action}</p>
-                <p><b>Prier :</b> <TexteRefs texte={jr.priere} /></p>
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+        <button class="bouton bouton--contour" onClick={() => { recommencerDefi(id); setVu(null); }}>Recommencer ce défi</button></section>}
+      <section class={'carte bloc defi-jour' + (fait ? ' defi-jour--fait' : '')}>
+        <p class="defi-jour__num">Jour {jr.jour} sur 21{fait ? ' · vécu' : ''}</p>
+        <h3>{jr.titre}</h3>
+        <p class="defi-jour__ligne"><b>Lire</b><span><TexteRefs texte={jr.lecture} /></span></p>
+        <p class="defi-jour__ligne"><b>Faire</b><span>{jr.action}</span></p>
+        <p class="defi-jour__ligne"><b>Prier</b><span><TexteRefs texte={jr.priere} /></span></p>
+        {fait
+          ? <div class="defi-jour__actions">
+              <p class="ligne__desc" style="margin:0"><Icone nom="verifie" taille={16} /> Jour vécu. Si tu en manques un, continue simplement le lendemain.</p>
+              {suivant && <button class="bouton bouton--or" onClick={() => setVu(suivant.jour)}>Voir le jour {suivant.jour} <Icone nom="chevron" taille={18} /></button>}
+            </div>
+          : <button class="bouton bouton--or" style="width:100%;margin-top:14px" onClick={vivre}><Icone nom="verifie" taille={20} /> J'ai vécu ce jour</button>}
+      </section>
+      <h2 class="titre-section">Les 21 jours</h2>
+      <div class="defi-grille" role="list">
+        {x.jours.map((j) => (
+          <button role="listitem" class={'defi-case' + (faits.includes(j.jour) ? ' defi-case--fait' : '') + (j === jr ? ' defi-case--vu' : '')}
+            aria-label={`Jour ${j.jour} : ${j.titre}${faits.includes(j.jour) ? ' (vécu)' : ''}`} aria-current={j === jr ? 'true' : undefined} onClick={() => setVu(j.jour)}>
+            {faits.includes(j.jour) ? <Icone nom="verifie" taille={14} /> : j.jour}</button>
+        ))}
+      </div>
+      {fait && faits.length < 21 && <button class="lien" style="margin:12px auto 0;display:block" onClick={() => cocherDefi(id, jr.jour)}>Je ne l'ai pas encore vécu</button>}
     </div>
   );
 }
