@@ -23,6 +23,11 @@ export function Jeune() {
   return (
     <div class="page jeune">
       <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne et prière" sous="Se détacher du monde pour s'attacher à Dieu." />
+      <a class="carte ligne" href="#/priere/nuit" style="margin-top:10px">
+        <span class="ligne__icone"><Icone nom="lune" /></span>
+        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span><span class="ligne__desc">Veiller avec Dieu, étape par étape.</span></span>
+        <Icone nom="chevron" taille={20} />
+      </a>
       <CarteVerset reference={C.verset} />
 
       <section class="carte bloc jeune__rythme">
@@ -53,7 +58,7 @@ export function Jeune() {
         {semaine && <p class="jeune__merci"><Icone nom="priere" taille={18} /> Du {long(semaine.du)} au {long(semaine.au)} : semaine de jeûne et de prière. Prie plus longtemps (veilles « Complet ») et jeûne un ou plusieurs jours, selon ta santé.</p>}
       </section>
 
-      <Accordeon ouvert="pourquoi" volets={[
+      <Accordeon volets={[
         { id: 'pourquoi', titre: 'Pourquoi prier et jeûner ?', contenu: C.pourquoi.map((x) => <p><TexteRefs texte={x} /></p>) },
         { id: 'types', titre: 'Quel jeûne choisir ?', icone: 'liste', contenu: C.types.map((x) => <div class="jeune__type"><h4>{x.titre} <small>· {x.pour}</small></h4><p>{x.texte}</p></div>) },
         { id: 'sante', titre: 'Attention à ta santé', icone: 'bouclier', contenu: <ul>{C.precautions.map((x) => <li>{x}</li>)}</ul> },
