@@ -60,7 +60,7 @@ export function DefiJour({ id }) {
   const jr = x.jours.find((j) => j.jour === vu) || prochain || x.jours[x.jours.length - 1];
   const fait = faits.includes(jr.jour);
   const suivant = x.jours.find((j) => j.jour > jr.jour && !faits.includes(j.jour));
-  const vivre = () => { cocherDefi(id, jr.jour); compter('defi-jour', id); notifier(faits.length === 20 ? 'Défi terminé ! Bravo !' : 'Bravo ! Jour ' + jr.jour + ' vécu.'); };
+  const vivre = () => { setVu(jr.jour); cocherDefi(id, jr.jour); compter('defi-jour', id); notifier(faits.length === 20 ? 'Défi terminé ! Bravo !' : 'Bravo ! Jour ' + jr.jour + ' vécu.'); };
   return (
     <div class="page">
       <div class="theme-hero"><img src={x.image} alt="" /><div class="theme-hero__texte"><span class="pastille pastille--or">{faits.length} / 21</span><h2>{x.titre}</h2></div></div>
@@ -76,6 +76,7 @@ export function DefiJour({ id }) {
           ? <div class="defi-jour__actions">
               <p class="ligne__desc" style="margin:0"><Icone nom="verifie" taille={16} /> Jour vécu. Si tu en manques un, continue simplement le lendemain.</p>
               {suivant && <button class="bouton bouton--or" onClick={() => setVu(suivant.jour)}>Voir le jour {suivant.jour} <Icone nom="chevron" taille={18} /></button>}
+              {faits.length < 21 && <button class="lien" style="justify-self:center" onClick={() => { setVu(jr.jour); cocherDefi(id, jr.jour); }}>Je ne l'ai pas encore vécu</button>}
             </div>
           : <button class="bouton bouton--or" style="width:100%;margin-top:14px" onClick={vivre}><Icone nom="verifie" taille={20} /> J'ai vécu ce jour</button>}
       </section>
@@ -87,7 +88,6 @@ export function DefiJour({ id }) {
             {faits.includes(j.jour) ? <Icone nom="verifie" taille={14} /> : j.jour}</button>
         ))}
       </div>
-      {fait && faits.length < 21 && <button class="lien" style="margin:12px auto 0;display:block" onClick={() => cocherDefi(id, jr.jour)}>Je ne l'ai pas encore vécu</button>}
     </div>
   );
 }
