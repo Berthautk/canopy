@@ -1776,3 +1776,11 @@ body.sans-defilement { overflow: hidden; }
 .lecteur__vitesses button[aria-pressed='true'] { border-color: var(--or); background: #FBF4E2; color: #172B49; font-weight: 700; }
 :root[data-theme='sombre'] .lecteur__ecouter { background: #2B4A7A; }
 :root[data-theme='sombre'] .lecteur__ecouter--actif { background: var(--or); color: #172B49; }
+
+/* Accompagner : conseils pour la semaine */
+.acc-semaine__titre { margin: 14px 0 6px; font-weight: 700; color: var(--titre); }
+.acc-semaine__jours { display: flex; flex-wrap: wrap; gap: 6px; }
+.acc-semaine__jours .chip { text-decoration: none; }
+.acc-semaine__verset { margin: 12px 0 4px; display: flex; gap: 6px; align-items: flex-start; flex-wrap: wrap; }
+.acc-fin-rencontre .pile__choix { display: grid; gap: 8px; margin: 12px 0; }
+.acc-fin-rencontre .pile__option { text-align: left; }

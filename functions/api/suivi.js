@@ -19,7 +19,7 @@ const nouveauCode = () => hasard(3, LETTRES) + '-' + hasard(4, LETTRES);
 const nouvelleCle = () => hasard(32, 'abcdefghijklmnopqrstuvwxyz0123456789');
 const propre = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const lireCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^(.{3})(.{4})$/, '$1-$2');
-const PAS = /^pas-\d{2}-[a-z0-9-]{1,60}$/;
+const PAS = /^(v\d-)?pas-\d{2}-[a-z0-9-]{1,60}$/;   // volume 1 : pas-01-… ; autres volumes : v2-pas-01-…
 const MAX_CARNETS = 100;          // le parcours complet en compte environ 70
 const maintenant = () => new Date().toISOString();
 const lenteur = () => new Promise((r) => setTimeout(r, 600));
@@ -32,9 +32,10 @@ async function preparer(db) {
     await db.prepare('UPDATE suivis SET ouvert = 0 WHERE cle_disciple IS NOT NULL').run();
   } catch { /* la colonne existe déjà */ }
   // Rendez-vous fixé par le berger : date-heure locale (AAAA-MM-JJTHH:MM) et lieu.
-  for (const c of ['rdv TEXT', 'rdv_lieu TEXT', 'reco_n INTEGER NOT NULL DEFAULT 0', 'reco_dernier TEXT']) { try { await db.prepare('ALTER TABLE suivis ADD COLUMN ' + c).run(); } catch { /* déjà là */ } }
+  for (const c of ['rdv TEXT', 'rdv_lieu TEXT', 'reco_n INTEGER NOT NULL DEFAULT 0', 'reco_dernier TEXT', 'semaine TEXT']) { try { await db.prepare('ALTER TABLE suivis ADD COLUMN ' + c).run(); } catch { /* déjà là */ } }
 }
 const lire = (db, code) => db.prepare('SELECT * FROM suivis WHERE code = ?').bind(code).first();
+const semaineDe = (s) => { try { return s.semaine ? JSON.parse(s.semaine) : null; } catch { return null; } };
 
 export async function onRequestPost({ request, env }) {
   if (!memeOrigine(request)) return json({ ok: false }, 403);
@@ -96,7 +97,7 @@ export async function onRequestPost({ request, env }) {
       const { results } = await db.prepare('SELECT pas, data FROM carnets WHERE code = ?').bind(code).all();
       carnets = Object.fromEntries(results.map((x) => [x.pas, JSON.parse(x.data)]));
     }
-    return json({ ok: true, cle, prenom: s.prenom, pas: s.pas, rdv: s.rdv || null, lieu: s.rdv_lieu || null, carnets });
+    return json({ ok: true, cle, prenom: s.prenom, pas: s.pas, rdv: s.rdv || null, lieu: s.rdv_lieu || null, semaine: semaineDe(s), carnets });
   }
 
   const donnee = typeof c.cle === 'string' ? c.cle : '';
@@ -126,7 +127,7 @@ export async function onRequestPost({ request, env }) {
 
   // État du suivi : pas en cours ; pour le berger, aussi les carnets.
   if (c.action === 'etat') {
-    const r = { ok: true, prenom: s.prenom, pas: s.pas, rejoint: s.rejoint || null, rdv: s.rdv || null, lieu: s.rdv_lieu || null };
+    const r = { ok: true, prenom: s.prenom, pas: s.pas, rejoint: s.rejoint || null, rdv: s.rdv || null, lieu: s.rdv_lieu || null, semaine: semaineDe(s) };
     if (berger) {
       r.ouvert = !s.cle_disciple || !!s.ouvert;
       r.reconnexions = s.reco_dernier && Date.now() - new Date(s.reco_dernier) <= 30 * 864e5 ? s.reco_n || 0 : 0;
@@ -141,6 +142,16 @@ export async function onRequestPost({ request, env }) {
     if (!PAS.test(c.pas || '')) return json({ ok: false }, 400);
     await db.prepare('UPDATE suivis SET pas = ?, maj = ? WHERE code = ?').bind(c.pas, maintenant(), code).run();
     return json({ ok: true, pas: c.pas });
+  }
+
+  // Fin de rencontre : où le berger et le disciple se sont arrêtés (thème fini, ou après telle partie).
+  // Le disciple voit alors ce qu'il a à faire pendant la semaine. Rien d'autre n'est gardé.
+  if (c.action === 'semaine' && berger) {
+    const pas = String(c.pas || ''), partie = Number.isInteger(c.partie) ? c.partie : -1;
+    if (!PAS.test(pas) || partie < -1 || partie > 30) return json({ ok: false }, 400);
+    const semaine = JSON.stringify({ pas, fini: !!c.fini, partie, quand: maintenant() });
+    await db.prepare('UPDATE suivis SET semaine = ?, maj = ? WHERE code = ?').bind(semaine, maintenant(), code).run();
+    return json({ ok: true, semaine: JSON.parse(semaine) });
   }
 
   // Le berger fixe (ou annule) le rendez-vous. Le disciple le lira à l'ouverture de l'application.

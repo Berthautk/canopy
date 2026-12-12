@@ -16,8 +16,9 @@ import {
 } from '../../donnees/carnet.js';
 import {
   lienDisciple, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, etatEnvoi, formaterCode,
-  creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv,
+  creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
+import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 
 // Suivi des nouveaux convertis (« Former le chrétien ») : méthode inspirée de La Nouvelle Vie en Christ.
 // Deux chemins séparés : le nouveau converti (son carnet) et le berger (ses disciples, ses fiches).
@@ -81,6 +82,87 @@ const Attente = ({ etat }) => etat.chargement ? <div class="page"><p class="vers
   : <div class="page"><p class="verset__erreur" style="margin-top:16px">Cette fiche n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir.</p></div>;
 const ilYA = (iso) => { if (!iso) return ''; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : `le ${new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}`; };
 const Etapes = ({ n, total }) => <p class="acc-etapes">{Array.from({ length: total }, (_, k) => <i class={k < n ? 'fait' : ''} />)}<span>Étape {n} sur {total}</span></p>;
+
+// ---------- Pour la semaine : ce que le disciple fait jusqu'à la prochaine rencontre ----------
+function CarteSemaine({ s, fiche, prenom, pourBerger }) {
+  const c = conseilsSemaine(fiche, s);
+  if (!c) return null;
+  return (
+    <section class="carte bloc acc-semaine">
+      <h3 style="margin-top:0"><span class="ligne__icone"><Icone nom="calendrier" /></span> {pourBerger ? `Pour ${prenom}, cette semaine` : 'Pour cette semaine'}</h3>
+      <p class="ligne__desc" style="margin-top:0">{s.fini ? `Le thème précédent est fini. Nouveau thème : ${fiche.titre}.` : `Vous vous êtes arrêtés en cours de thème. ${pourBerger ? 'Il' : 'Tu'} continue${pourBerger ? '' : 's'} à la maison jusqu'à la prochaine rencontre.`}</p>
+      {c.restantes.length > 0 && <>
+        <p class="acc-semaine__titre">1. Finir le thème</p>
+        <ul class="acc-liste">{c.restantes.map((t) => <li>{t}</li>)}</ul>
+      </>}
+      {c.lecture?.jours?.length > 0 && <>
+        <p class="acc-semaine__titre">{c.restantes.length ? '2' : '1'}. Lire la Bible chaque jour</p>
+        <div class="acc-semaine__jours">{c.lecture.jours.map((j, k) => { const l = lienRef(j); return l ? <a class="chip" href={l}>J{k + 1} · {j}</a> : <span class="chip">J{k + 1} · {j}</span>; })}</div>
+      </>}
+      {c.verset && <p class="acc-semaine__verset"><Icone nom="coeur" taille={16} /> Verset à apprendre : <TexteRefs texte={c.verset} /></p>}
+      {c.lecons.length > 0 && <>
+        <p class="acc-semaine__titre">Enseignements conseillés</p>
+        <div class="liste">{c.lecons.map((x) => (
+          <a class="carte ligne" href={x.lien}>
+            <span class="ligne__icone"><Icone nom={x.principal ? 'grandir' : 'lecture'} /></span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}</span>
+              <span class="ligne__desc">{x.principal ? `L'enseignement de ce thème${x.minutes ? ' · ' + x.minutes + ' min' : ''}` : x.court ? 'Court, pour un jour de la semaine' : 'Pour aller plus loin'}</span></span>
+            <Icone nom="chevron" taille={20} />
+          </a>))}</div>
+      </>}
+      {pourBerger && <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => partager({ titre: 'Pour cette semaine', texte: messageSemaine(prenom, fiche, s, c) })}>
+        <Icone nom="partager" taille={18} /> Envoyer ces conseils à {prenom}</button>}
+    </section>
+  );
+}
+function ConseilsDeLaSemaine({ s, prenom, pourBerger }) {
+  const etat = useFiche(s.pas);
+  return etat.f ? <CarteSemaine s={s} fiche={etat.f} prenom={prenom} pourBerger={pourBerger} /> : null;
+}
+
+// Fin de rencontre : le berger dit où ils se sont arrêtés, puis voit ce que le disciple fera pendant la semaine.
+function FinRencontre({ f, d, suivant, id }) {
+  const [choix, setChoix] = useState(null);           // index de la dernière partie faite, ou 'fini'
+  const [envoi, setEnvoi] = useState(false);
+  const [fait, setFait] = useState(null);             // la semaine enregistrée
+  const enregistrer = async () => {
+    setEnvoi(true);
+    try {
+      const fini = choix === 'fini';
+      if (fini && suivant) await avancerDisciple(d, suivant.id);
+      const s = await fixerSemaine(d, fini ? { pas: suivant ? suivant.id : id, fini: true, partie: -1 } : { pas: id, fini: false, partie: choix });
+      compter(fini ? 'suivi-pas-fini' : 'suivi-pas-en-cours', id);
+      notifier(fini ? (suivant ? `Thème ${suivant.numero} remis à ${d.prenom}` : 'Parcours terminé !') : `C'est noté : ${d.prenom} continue ce thème cette semaine.`);
+      setFait(s);
+    } catch (err) { notifier(err.message); }
+    setEnvoi(false);
+  };
+  if (fait) return (
+    <section class="acc-fin-rencontre">
+      <ConseilsDeLaSemaine s={fait} prenom={d.prenom} pourBerger />
+      <p class="ligne__desc">{d.code ? `${d.prenom} voit ces conseils dans son application.` : `${d.prenom} n'est pas relié : envoie-lui ces conseils par WhatsApp.`}</p>
+      <button class="bouton bouton--or" style="width:100%" onClick={() => revenirOuRemplacer('accompagner/encadreur/' + d.id)}>Revenir à la fiche de {d.prenom}</button>
+    </section>
+  );
+  return (
+    <section class="carte bloc acc-fin-rencontre">
+      <h3 style="margin-top:0">Fin de la rencontre : où vous êtes-vous arrêtés ?</h3>
+      <p class="ligne__desc">Selon ta réponse, {d.prenom} saura quoi faire pendant la semaine : finir le thème ou commencer le suivant, lire la Bible, et les enseignements conseillés.</p>
+      <div class="pile__choix" role="radiogroup" aria-label="Où vous êtes-vous arrêtés ?">
+        {f.parties.slice(0, -1).map((p, k) => (
+          <button role="radio" aria-checked={choix === k} class={'pile__option' + (choix === k ? ' pile__option--actif' : '')} onClick={() => setChoix(k)}>
+            <span><b>Après : {p.titre}</b><small>{f.parties.length - k - 1} partie{f.parties.length - k - 1 > 1 ? 's' : ''} à finir à la maison</small></span>
+            {choix === k && <Icone nom="verifie" taille={18} />}
+          </button>))}
+        <button role="radio" aria-checked={choix === 'fini'} class={'pile__option' + (choix === 'fini' ? ' pile__option--actif' : '')} onClick={() => setChoix('fini')}>
+          <span><b>Tout le thème est fini</b><small>{suivant ? `Le thème ${suivant.numero} « ${suivant.titre} » sera remis à ${d.prenom}` : 'C\'était le dernier thème'}</small></span>
+          {choix === 'fini' && <Icone nom="verifie" taille={18} />}
+        </button>
+      </div>
+      <button class="bouton bouton--or" style="width:100%" disabled={choix === null || envoi} onClick={enregistrer}>{envoi ? 'Enregistrement…' : 'Enregistrer et voir les conseils'}</button>
+    </section>
+  );
+}
 
 // ---------- Choisir son chemin ----------
 export function AccompagnerAccueil() {
@@ -159,6 +241,7 @@ export function EspaceDisciple() {
         <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Mon thème de la semaine</span><b>{nomPas(p)}</b><span>Ouvrir mon carnet et travailler</span></span>
         <Icone nom="chevron" taille={22} />
       </a>
+      {l.semaine?.pas === p.id && <ConseilsDeLaSemaine s={l.semaine} prenom={l.prenom} />}
 
       {p.id === 'pas-01-le-salut' && <a class="carte ligne" href="#/accompagner/bilan" style="margin-top:10px">
         <span class="ligne__icone"><Icone nom="coeur" /></span>
@@ -324,6 +407,8 @@ export function FicheDisciple({ id }) {
         </a>
       )}
 
+      {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger />}
+
       {/* 2. Son code : la chose qu'on cherche le plus souvent */}
       {d.code && <CarteCode d={d} titre={`Le code de ${d.prenom}, à entrer dans son téléphone avec son prénom`}
         apres={serveur?.rejoint && (serveur.ouvert
@@ -426,12 +511,7 @@ export function Pas({ id, role, imprimer, disciple }) {
   const suivant = pasSuivant(id);
   const questions = f.parties.flatMap((p) => p.elements.filter((e) => e.type === 'question'));
   const faites = questions.filter((q) => (cv.r[q.id] || '').trim()).length;
-  const terminerRencontre = async () => {
-    if (!d) return;
-    if (!confirm(suivant ? `Rencontre terminée ? ${d.prenom} recevra le thème ${suivant.numero} « ${suivant.titre} ».` : 'Rencontre terminée ?')) return;
-    try { if (suivant) await avancerDisciple(d, suivant.id); compter('suivi-pas-fini', id); notifier(suivant ? `Thème ${suivant.numero} remis à ${d.prenom}` : 'Parcours terminé !'); revenirOuRemplacer('accompagner/encadreur/' + d.id); }
-    catch (err) { notifier(err.message); }
-  };
+
   return (
     <div class={'page acc-pas' + (acc ? ' acc-pas--acc' : '') + (vierge ? ' acc-pas--vierge' : '')}>
       {vierge && <section class="carte bloc acc-sans-impression"><b>Fiche vierge à imprimer</b><p class="ligne__desc">Sans aucune réponse, avec des lignes pour écrire à la main. Choisis « Enregistrer en PDF » pour l'envoyer, ou imprime-la directement.</p>
@@ -502,8 +582,9 @@ export function Pas({ id, role, imprimer, disciple }) {
         );
       })()}
 
+      {acc && d && !vierge && <FinRencontre f={f} d={d} suivant={suivant} id={id} />}
       {!vierge && <div class="acc-actions">
-        {acc && d && <button class="bouton bouton--or" onClick={terminerRencontre}><Icone nom="verifie" taille={18} /> Rencontre terminée{suivant ? ` · remettre le thème ${suivant.numero}` : ''}</button>}
+
         {!acc && lien?.mode === 'relie' && <p class="ligne__desc" style="text-align:center;margin:0">Ton berger te remettra le thème suivant à la fin de votre rencontre.</p>}
         {!acc && lien?.mode !== 'relie' && suivant && <a class="bouton bouton--contour" href={'#/accompagner/pas/' + suivant.id}>Thème suivant : {suivant.titre} <Icone nom="chevron" taille={18} /></a>}
         <button class="bouton bouton--contour" onClick={() => { compter('fiche-imprimee', id); print(); }}><Icone nom="telecharger" taille={18} /> {acc ? 'Imprimer ma fiche' : 'Imprimer mes réponses'}</button>

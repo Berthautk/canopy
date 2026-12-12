@@ -1,0 +1,22 @@
+{
+  "_note": "Proposition à valider : pour chaque thème du suivi, deux enseignements de plus à conseiller pendant la semaine, en plus de l'enseignement relié au thème. nc5 = jour 5 de « Nouveau converti », dj4 = leçon 4 de « Découvrir Jésus », sinon l'identifiant de l'enseignement. Volumes 2 à 6 : seulement l'enseignement relié, en attendant.",
+  "pas-01-le-salut": ["nc5", "nc2"],
+  "pas-02-assurance-du-salut": ["nc8", "nc6"],
+  "pas-03-la-tentation": ["nc16", "nc9"],
+  "pas-04-jesus-seigneur": ["jesus-06-christ-mon-roi", "nc26"],
+  "pas-05-vivre-par-l-esprit": ["nc7", "nc14"],
+  "pas-06-dieu-me-parle": ["nc4", "bible-01-plan-de-la-bible"],
+  "pas-07-je-parle-a-dieu": ["nc3", "nc18"],
+  "pas-08-rendez-vous-quotidien": ["nc20", "nc19"],
+  "pas-09-mon-eglise-locale": ["nc11", "nc28"],
+  "pas-10-temoigner": ["nc24", "nc25"],
+  "pas-11-bapteme-et-cene": ["nc10", "nc12"],
+  "pas-12-foyer-chretien": ["nc21", "nc22"],
+  "pas-13-suivre-jesus": ["nc30", "nc29"],
+  "v0-pas-01-jesus-auteur-de-la-vie": ["dj4", "dj1"],
+  "v0-pas-02-jesus-agneau-de-dieu": ["enseignement-sens-de-la-croix", "dj3"],
+  "v0-pas-03-jesus-bon-berger": ["jesus-bon-berger-1-brebis", "jesus-bon-berger-2-gardien"],
+  "v0-pas-04-il-est-vivant": ["nc29", "enseignement-doctrines-elementaires"],
+  "v0-pas-05-christ-mon-avocat": ["classique-spurgeon-le-sang", "nc9"],
+  "v0-pas-06-christ-mon-roi": ["affermissement-4-jesus-seigneur", "dj8"]
+}
