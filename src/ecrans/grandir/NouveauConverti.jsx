@@ -17,6 +17,7 @@ import { aller, retourVers } from '../../outils/routeur.js';
 import { rythme, chargerRythme, rappelParcours, aRappelParcours } from '../../donnees/rythme.js';
 import { useEffect, useState } from 'preact/hooks';
 import { compter } from '../../donnees/mesure.js';
+import { listeObjectifs } from '../../outils/typographie.js';
 
 // Bouton « Me rappeler chaque jour » : pour ne pas perdre le fil d'un parcours.
 export function RappelParcours({ id }) {
@@ -236,7 +237,7 @@ function Etape({ cfg, id, n, faits, decision }) {
       {pile && <PileCartes etiquette={'Avant de lire : ' + j.titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
         terminer={() => { setPile(false); setLecture({ partie: 0, voix: voixChoisie, depuisDebut: true }); }}
         cartes={cartesAvantLecture({ id: vid, titre: j.titre, icone: 'grandir', voixChoisie, choisirVoix: setVoixChoisie, ouvrir: (d) => { setPile(false); setLecture(d); },
-          texte: j.objectifs?.length ? (cfg.unite === 'Jour' ? "Aujourd'hui : " : 'Tu vas apprendre : ') + j.objectifs.slice(0, 3).map((o) => o.replace(/[.;]$/, '')).join(' ; ') + '.' : `${cfg.unite} ${n}. Lis tranquillement, ou laisse la voix du téléphone te lire le texte.` })} />}
+          texte: j.objectifs?.length ? (cfg.unite === 'Jour' ? "Aujourd'hui : " : 'Tu vas apprendre : ') + listeObjectifs(j.objectifs) + '.' : `${cfg.unite} ${n}. Lis tranquillement, ou laisse la voix du téléphone te lire le texte.` })} />}
       {lecture && lecteur}
     </div>
   );

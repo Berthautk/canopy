@@ -21,3 +21,12 @@ export function typographieFrancaise(racine) {
     }
   }).observe(racine, { childList: true, subtree: true, characterData: true });
 }
+
+// « Tu vas apprendre : comprendre… ; savoir… » : les objectifs commencent par un verbe à l'infinitif,
+// qu'on écrit en minuscule au milieu de la phrase (les noms propres gardent leur majuscule).
+export function listeObjectifs(objectifs, n = 3) {
+  return objectifs.slice(0, n).map((o) => {
+    const t = o.replace(/[.;]\s*$/, '');
+    return /^[A-ZÀ-Ý][a-zà-ÿ]+(er|ir|re|oir)\b/.test(t) && !/^(Pierre|Esther|Lazare)\b/.test(t) ? t[0].toLowerCase() + t.slice(1) : t;
+  }).join(' ; ');
+}

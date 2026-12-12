@@ -16,6 +16,7 @@ import { avancer, terminer } from '../../donnees/activites.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 import { useSignal } from '../../outils/signal.js';
 import { PRIERES, COMBAT, VEILLES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
+import { listeObjectifs } from '../../outils/typographie.js';
 
 // Le niveau qui contient cet enseignement, son numéro (ENS3) et l'enseignement suivant dans la suite du niveau.
 function placeDans(id) {
@@ -139,7 +140,7 @@ export function EnseignementEcrit({ id, ecouter }) {
       {pile && <PileCartes etiquette={'Avant de lire : ' + e.titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
         terminer={() => ouvrir({ partie: 0, voix: voixChoisie, depuisDebut: true })}
         cartes={cartesAvantLecture({ id, titre: e.titre, icone: 'grandir', voixChoisie, choisirVoix: setVoixChoisie, ouvrir,
-          texte: e.objectifs?.length ? 'Tu vas apprendre : ' + e.objectifs.slice(0, 3).map((o) => o.replace(/[.;]$/, '')).join(' ; ') + '.' : e.resume })} />}
+          texte: e.objectifs?.length ? 'Tu vas apprendre : ' + listeObjectifs(e.objectifs) + '.' : e.resume })} />}
 
       {lecture && (
         <LecteurConcentre id={id} titre={e.titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} finir={finir} surBas={() => { marquerLu(id); terminer('ens-' + id); }}

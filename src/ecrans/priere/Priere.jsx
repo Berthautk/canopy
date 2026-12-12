@@ -22,6 +22,7 @@ import { aiPrie, noterPriere, journal } from '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
 import { BESOINS, besoinDeLaSemaine, prieresDu, combatsDu } from '../../donnees/besoins.js';
+import { listeObjectifs } from '../../outils/typographie.js';
 
 // Ce que chaque veille veut dire, en une phrase : on choisit celle qui convient à l'heure.
 const EXPLICATION = {
@@ -464,7 +465,7 @@ function LeconPriere({ id, l, titre }) {
       {pile && <PileCartes etiquette={'Avant de lire : ' + titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
         terminer={() => ouvrir({ partie: 0, voix: voixChoisie, depuisDebut: true })}
         cartes={cartesAvantLecture({ id: vid, titre, icone: 'priere', voixChoisie, choisirVoix: setVoixChoisie, ouvrir,
-          texte: l.objectifs?.length ? 'Tu vas apprendre : ' + l.objectifs.slice(0, 3).map((o) => o.replace(/[.;]$/, '')).join(' ; ') + '. Ensuite, tu prieras.' : 'Lis l\'enseignement, puis passe à la prière.' })} />}
+          texte: l.objectifs?.length ? 'Tu vas apprendre : ' + listeObjectifs(l.objectifs) + '. Ensuite, tu prieras.' : 'Lis l\'enseignement, puis passe à la prière.' })} />}
       {lecture && (
         <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} libelleFin="J'ai fini : passer à la prière"
           finir={() => { effacerProgres('lecture:' + vid); setLecture(null); setTimeout(() => document.getElementById('t-prier')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}>
