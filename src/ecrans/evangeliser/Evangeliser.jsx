@@ -59,22 +59,20 @@ export function Evangeliser() {
             <img src={image} alt="" loading="lazy" />
             <span class="ligne__corps">
               <span class="ligne__titre" style="display:block">{t}</span>
-              <span class="ligne__desc" style="display:block">{d}</span>
+              <span class="ligne__desc ligne__desc--court">{d}</span>
             </span>
             <Icone nom="chevron" taille={20} />
           </a>
         ))}
       </div>
       <h2 class="titre-section">Parler de Jésus</h2>
-      <p class="ligne__desc" style="margin:0 4px 4px">Touche un bloc pour voir tout ce qu'il contient. Pour commencer, choisis le premier : « Annoncer l'Évangile pas à pas ».</p>
       <div class="liste" style="margin-top:8px">
         {RUBRIQUES.map((r) => (
           <a class="carte niveau-carte" href={'#/evangeliser/rubrique/' + r.id}>
             <img src={r.image} alt="" loading="lazy" />
             <span class="ligne__corps">
               <span class="ligne__titre" style="display:block">{r.titre}</span>
-              <span class="ligne__desc" style="display:block">{r.desc}</span>
-              <span class="ligne__desc" style="display:block"><b>{nbElements(r)} élément{nbElements(r) > 1 ? 's' : ''}</b></span>
+              <span class="ligne__desc ligne__desc--court">{r.desc}</span>
             </span>
             <Icone nom="chevron" taille={20} />
           </a>
@@ -109,7 +107,7 @@ export function Rubrique({ id }) {
             <img src={x.image} alt="" loading="lazy" />
             <span class="ligne__corps">
               <span class="ligne__titre" style="display:block">{x.titre} {x.exemple && <span class="etiquette-exemple">EXEMPLE</span>}</span>
-              <span class="ligne__desc">{x.resume || x.question || x.situation || (x.texte && x.texte[0])}</span>
+              <span class="ligne__desc ligne__desc--court">{x.resume || x.question || x.situation || (x.texte && x.texte[0])}</span>
             </span>
             <Icone nom="chevron" taille={20} />
           </a>
@@ -117,12 +115,12 @@ export function Rubrique({ id }) {
         {(r.plus || []).map((x) => (
           <a class="carte theme" href={x.href}>
             <img src={x.image} alt="" loading="lazy" />
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}</span><span class="ligne__desc">{x.resume}</span></span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}</span><span class="ligne__desc ligne__desc--court">{x.resume}</span></span>
             <Icone nom="chevron" taille={20} />
           </a>
         ))}
       </div>
-      <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href="#/evangeliser">Toutes les rubriques d'Évangéliser</a>
+      <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href="#/evangeliser">Toutes les rubriques d'Accompagner</a>
     </div>
   );
 }

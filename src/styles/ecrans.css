@@ -1816,3 +1816,6 @@ body.sans-defilement { overflow: hidden; }
 .defi-case { aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--bord); background: var(--surface, #fff); color: var(--titre); font-weight: 700; font-size: .9rem; display: grid; place-items: center; cursor: pointer; padding: 0; }
 .defi-case--fait { background: var(--sauge, #6f9a7d); border-color: transparent; color: #fff; }
 .defi-case--vu { outline: 2.5px solid var(--or); outline-offset: 2px; }
+
+/* Description courte dans une liste : deux lignes au plus, le détail est dans la page. */
+.ligne__desc--court { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
