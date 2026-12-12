@@ -1818,4 +1818,4 @@ body.sans-defilement { overflow: hidden; }
 .defi-case--vu { outline: 2.5px solid var(--or); outline-offset: 2px; }
 
 /* Description courte dans une liste : deux lignes au plus, le détail est dans la page. */
-.ligne__desc--court { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.ligne__desc.ligne__desc--court { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
