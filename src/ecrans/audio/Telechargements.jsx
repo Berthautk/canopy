@@ -74,7 +74,7 @@ export function Telechargements() {
         {!liste.length && (
           <div class="carte vide">
             <Icone nom="telecharger" taille={32} />
-            <p>Aucun audio téléchargé. Sur un enseignement, appuyez sur « Télécharger » pour l'écouter sans internet.</p>
+            <p>Aucun audio téléchargé. Sur un enseignement, appuie sur « Télécharger » pour l'écouter sans internet.</p>
           </div>
         )}
       </div>

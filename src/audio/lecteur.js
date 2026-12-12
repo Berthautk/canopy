@@ -46,7 +46,7 @@ export async function jouer(piste, { depuisDebut = false } = {}) {
 function erreurLecture(e) {
   if (e?.name === 'NotAllowedError') { maj({ chargement: false }); return; }   // lecture automatique bloquée : l'utilisateur appuiera sur ▶
   maj({ chargement: false, lecture: false,
-    erreur: navigator.onLine ? 'Impossible de lire cet audio pour le moment.' : 'Pas de connexion : téléchargez cet audio pour l\'écouter hors ligne.' });
+    erreur: navigator.onLine ? 'Impossible de lire cet audio pour le moment.' : 'Pas de connexion : télécharge cet audio pour l\'écouter hors ligne.' });
 }
 
 export const basculer = () => { if (!audio?.src) return; audio.paused ? audio.play().catch(erreurLecture) : audio.pause(); };

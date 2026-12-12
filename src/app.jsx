@@ -132,7 +132,7 @@ function titre([a, b, c, d]) {
   return {
     livres: c && PAR_CODE[c] ? PAR_CODE[c].nom : 'Livres de la Bible', lire: 'Lire la Bible', recherche: 'Rechercher dans la Bible',
     plan: 'Plan de lecture', meditation: 'Méditation du jour', sujets: c ? SUJETS.find((s) => s.id === c)?.titre ?? 'Versets par sujet' : 'Versets par sujet',
-    chemin: 'Le chemin du salut', ressources: 'Mes favoris, surlignages et notes',
+    chemin: 'Le chemin du salut', ressources: 'Mes favoris et notes',
   }[b] ?? 'Bible';
 }
 

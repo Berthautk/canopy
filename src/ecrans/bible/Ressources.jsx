@@ -51,7 +51,7 @@ export function Ressources() {
       {!liste.length && (
         <div class="carte vide">
           <Icone nom={ONGLETS.find((o) => o[0] === onglet)[2]} taille={32} />
-          <p>Rien pour l'instant. Dans la lecture, touchez un verset pour {onglet === 'favoris' ? "l'ajouter aux favoris" : onglet === 'notes' ? 'écrire une note' : 'le surligner'}.</p>
+          <p>Rien pour l'instant. Dans la lecture, touche un verset pour {onglet === 'favoris' ? "l'ajouter aux favoris" : onglet === 'notes' ? 'écrire une note' : 'le surligner'}.</p>
           <a class="bouton bouton--plein bouton--petit" href="#/bible/livres">Ouvrir la Bible</a>
         </div>
       )}

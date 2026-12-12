@@ -114,7 +114,7 @@ export function Recherche({ q: qInitial = '' }) {
           {theme && <p class="ligne__desc">Mots recherchés : {theme.mots.join(', ')}…</p>}
           {res.total > res.resultats.length && <p class="ligne__desc">Les {res.resultats.length} {theme ? 'plus proches du thème' : 'premiers'} sont affichés.{theme ? '' : ' Ajoutez un mot pour préciser.'}</p>}
           {res.racine && <p class="ligne__desc">Aucun verset ne contient ce mot exact : voici les versets avec des mots de la même famille.</p>}
-          {res.total === 0 && <p class="ligne__desc">Aucun verset ne contient ce mot. Essayez un mot proche, ou choisissez un thème ci-dessous.</p>}
+          {res.total === 0 && <p class="ligne__desc">Aucun verset ne contient ce mot. Essaie un mot proche, ou choisis un thème ci-dessous.</p>}
           {res.total === 0 && <div class="puces" style="margin-top:8px">{THEMES_BIBLE.map((t) => <button class="puce" onClick={() => remplacer('bible/recherche?q=' + encodeURIComponent(t.nom))}>{t.nom}</button>)}</div>}
           <div class="liste">
             {res.resultats.map((x) => (
@@ -137,7 +137,7 @@ export function Recherche({ q: qInitial = '' }) {
           <div class="puces">
             {THEMES_BIBLE.map((t) => <button class="puce" onClick={() => { setQ(t.nom); remplacer('bible/recherche?q=' + encodeURIComponent(t.nom)); }}>{t.nom}</button>)}
           </div>
-          <p class="ligne__desc" style="margin-top:10px">Astuce : tapez « Rom 8 », « 1 Co 13 » ou « Ps 23 » pour aller directement au passage. Les accents ne sont pas obligatoires.</p>
+          <p class="ligne__desc" style="margin-top:10px">Astuce : tape « Rom 8 », « 1 Co 13 » ou « Ps 23 » pour aller directement au passage. Les accents ne sont pas obligatoires.</p>
         </section>
       )}
     </div>

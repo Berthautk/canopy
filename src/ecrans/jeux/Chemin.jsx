@@ -89,7 +89,7 @@ export function NiveauChemin({ id }) {
   useEffect(() => { if (!estEtape(id)) return; setGen(null); genererEtape(numeroEtape(id)).then(setGen).catch(() => setGen({ erreur: true })); }, [id]);
   if (estEtape(id)) {
     if (!gen) return <div class="page"><p class="verset__attente" style="margin-top:16px">Préparation de l'étape…</p></div>;
-    if (gen.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Pour jouer aux étapes sans fin, la Bible doit être sur ce téléphone : connectez-vous une fois, ou téléchargez-la dans l'onglet Bible.</p></div>;
+    if (gen.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Pour jouer aux étapes sans fin, la Bible doit être sur ce téléphone : connecte-toi une fois à Internet, ou télécharge-la dans l'onglet Bible.</p></div>;
     return <Partie key={id + '-' + partie} n={gen} k={-1} rejouer={() => setPartie(partie + 1)} />;
   }
   const k = NIVEAUX_CHEMIN.findIndex((n) => n.id === id), n = NIVEAUX_CHEMIN[k];
@@ -215,7 +215,7 @@ export function DefiDuJour() {
   const [partie, setPartie] = useState(0);
   useEffect(() => { genererDefi(j).then(setD).catch(() => setD({ erreur: true })); }, [j]);
   if (!d) return <div class="page"><p class="verset__attente" style="margin-top:16px">Préparation du défi du jour…</p></div>;
-  if (d.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Pour le défi du jour, la Bible doit être sur ce téléphone : connectez-vous une fois, ou téléchargez-la dans l'onglet Bible.</p></div>;
+  if (d.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Pour le défi du jour, la Bible doit être sur ce téléphone : connecte-toi une fois à Internet, ou télécharge-la dans l'onglet Bible.</p></div>;
   const deja = (chemin.valeur.etoiles[d.id] || 0) > 0;
   return <>
     {deja && partie === 0 && <div class="page"><p class="guide-phase" style="margin-top:12px"><Icone nom="verifie" taille={18} /><span>Tu as déjà relevé le défi d'aujourd'hui. Tu peux rejouer pour faire mieux ; un nouveau défi arrive demain.</span></p></div>}

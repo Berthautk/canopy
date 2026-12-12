@@ -53,7 +53,7 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
           </div>
           <p class="ligne__desc" style="margin:6px 0 0">La pause garde ta place : « Lecture » reprend exactement là où tu t'es arrêté.</p>
           {v.muet && <p class="ligne__desc">Ce téléphone n'a pas de voix de lecture : le texte défile et se colore à ton rythme de lecture. La pause, « précédent » et « suivant » marchent comme d'habitude.{typeof speechSynthesis !== 'undefined' && <> <button class="lien" onClick={essayerVoix}>Essayer avec la voix</button></>}</p>}
-          {v.aucuneVoixFr && !v.muet && <p class="ligne__desc">Aucune voix française trouvée : dans les réglages du téléphone, installez la voix française de « Synthèse vocale ».</p>}
+          {v.aucuneVoixFr && !v.muet && <p class="ligne__desc">Aucune voix française trouvée : dans les réglages du téléphone, installe la voix française de « Synthèse vocale ».</p>}
         </>
       )}
     </section>
