@@ -141,7 +141,7 @@ export function Veille({ id, guide }) {
 
       {faite && <section class="veille__fin"><Icone nom="verifie" taille={26} /><b>Amen. Tu as prié cette veille aujourd'hui.</b><span>Que Dieu exauce ta prière. Tu peux la recommencer quand tu veux.</span></section>}
       <button class="bouton bouton--or veille__demarrer" onClick={() => setOuvert({})}><Icone nom="priere" taille={22} /> {faite ? 'Prier encore' : 'Commencer la veille'}</button>
-      <p class="ligne__desc veille__resume">{etapes.length} étapes · {sujets.length} sujets · environ {TAILLES.find((x) => x.id === taille)?.minutes} min</p>
+      <p class="ligne__desc veille__resume">{etapes.length} étapes · {sujets.length} sujets</p>
 
       <Accordeon volets={[
         { id: 'avant', titre: 'Avant de commencer', icone: 'info', contenu: <p><TexteRefs texte={v.introduction} /></p> },
@@ -152,9 +152,9 @@ export function Veille({ id, guide }) {
       <p class="source-mention">Source : {v.auteur}</p>
 
       {ouvert && <PrierPlein id={v.id} cle={cleJour} titre={v0.titre} sujets={sujets} rythme={ouvert.rythme} avecVoix={ouvert.avecVoix}
-        appel={`${v.theme} ${etapes.length} étapes, dans l'ordre du Notre Père. Un seul sujet s'affiche à la fois : lis-le, puis prie avec tes mots.`}
+        appel={`${v.theme}. ${etapes.length} étapes, dans l'ordre du Notre Père. Un seul sujet s'affiche à la fois : lis-le, puis prie avec tes mots.`}
         cartes={[{ cle: 'taille', icone: 'calendrier', titre: 'Combien de temps as-tu ?', texte: 'Choisis selon le temps dont tu disposes. Tu pourras changer demain.',
-          choix: TAILLES.map((x) => ({ v: x.id, t: `${x.nom} · environ ${x.minutes} min`, d: x.desc })), valeur: taille, choisir }]}
+          choix: TAILLES.map((x) => ({ v: x.id, t: x.nom, d: x.desc })), valeur: taille, choisir }]}
         surProgres={progres} surFin={fin} retour="Revenir à la veille" fermer={() => setOuvert(null)}
         finExtra={<div class="prier-plein__note"><NoteDeFin id={v.id} /></div>}
         partage={j ? { titre: v0.titre, chemin: 'priere/veille/' + id, texte: `J'ai prié ${v0.titre} sur Yeshaya.` } : null} />}

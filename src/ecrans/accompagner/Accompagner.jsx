@@ -130,7 +130,8 @@ function FinRencontre({ f, d, suivant, id }) {
     try {
       const fini = choix === 'fini';
       if (fini && suivant) await avancerDisciple(d, suivant.id);
-      const s = await fixerSemaine(d, fini ? { pas: suivant ? suivant.id : id, fini: true, partie: -1 } : { pas: id, fini: false, partie: choix });
+      if (fini && !suivant) { notifier('Parcours terminé ! Gloire à Dieu.'); revenirOuRemplacer('accompagner/encadreur/' + d.id); return; }
+      const s = await fixerSemaine(d, fini ? { pas: suivant.id, fini: true, partie: -1 } : { pas: id, fini: false, partie: choix });
       compter(fini ? 'suivi-pas-fini' : 'suivi-pas-en-cours', id);
       notifier(fini ? (suivant ? `Thème ${suivant.numero} remis à ${d.prenom}` : 'Parcours terminé !') : `C'est noté : ${d.prenom} continue ce thème cette semaine.`);
       setFait(s);
