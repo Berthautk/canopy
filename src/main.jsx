@@ -1,4 +1,5 @@
 import { surveillerMisesAJour } from './outils/miseAJour.js';
+import { typographieFrancaise } from './outils/typographie.js';
 import { render } from 'preact';
 import './styles/polices.css';
 import './styles/theme.css';
@@ -43,6 +44,7 @@ chargerDisciple();
 chargerStats();
 chargerChemin();
 render(<App />, document.getElementById('app'));
+typographieFrancaise(document.body);
 
 // Service worker : hors ligne après la première ouverture (uniquement dans la version construite).
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
