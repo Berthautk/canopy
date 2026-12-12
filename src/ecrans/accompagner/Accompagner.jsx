@@ -208,7 +208,7 @@ export function EspaceDisciple() {
   if (!l) return (
     <div class="page">
       <h2 style="margin:16px 4px 4px">Bienvenue !</h2>
-      <p class="ligne__desc" style="margin:0 4px 12px">Ton berger t'a donné un <b>code</b> de 7 signes (comme ABC-1234). Entre-le avec ton prénom, écrit comme il l'a noté. Tu as déjà été relié et tu as changé de téléphone, ou réinstallé l'application ? Entre le <b>même code</b> et le <b>même prénom</b> : tu seras relié de nouveau, et tes réponses déjà envoyées seront retrouvées par ton berger.</p>
+      <p class="ligne__desc" style="margin:0 4px 12px">Entre le <b>code</b> que ton berger t'a donné (comme ABC-1234) et ton prénom, écrit comme il l'a noté.</p>
       <form class="carte bloc acc-form" onSubmit={async (e) => { e.preventDefault(); setEtat({ envoi: true }); try { await rejoindre(code, prenom); compter('suivi-rejoint'); notifier('Tu es relié à ton berger'); setEtat({}); } catch (err) { setEtat({ erreur: err.message }); } }}>
         <label class="etiquette-champ" for="acc-code">Le code de ton berger</label>
         <input id="acc-code" class="champ acc-code" value={code} onInput={(e) => setCode(formaterCode(e.currentTarget.value))} placeholder="_ _ _ - _ _ _ _" autocapitalize="characters" autocomplete="off" inputmode="text" />
@@ -218,6 +218,8 @@ export function EspaceDisciple() {
         {etat.erreur && <p class="verset__erreur">{etat.erreur}</p>}
         <button class="bouton bouton--or" style="width:100%" disabled={code.replace('-', '').length < 7 || prenom.trim().length < 2 || etat.envoi}>{etat.envoi ? 'Vérification…' : 'Valider'}</button>
       </form>
+      <details class="carte bloc" style="margin-top:12px"><summary><b>Nouveau téléphone ou application réinstallée ?</b></summary>
+        <p class="ligne__desc" style="margin-bottom:0">Entre le <b>même code</b> et le <b>même prénom</b> qu'avant : tu seras relié de nouveau, et ton berger retrouvera tes réponses déjà envoyées.</p></details>
       <section class="carte bloc" style="margin-top:12px">
         <p class="ligne__desc" style="margin-top:0">Tu n'as pas encore de berger ? Tu peux commencer seul : écris ton prénom ci-dessus, puis touche ce bouton. Tu pourras entrer un code plus tard.</p>
         <button class="bouton bouton--contour" style="width:100%" disabled={prenom.trim().length < 2} onClick={() => travaillerSeul(prenom)}>Commencer seul</button>
