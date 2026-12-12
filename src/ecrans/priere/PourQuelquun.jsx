@@ -23,12 +23,14 @@ function Bloc({ b, c }) {
 }
 
 // Une carte de programme (choix ou changement de programme).
-function CarteProgramme({ e, actif, onClick, c }) {
+const premiere = (t) => { const m = (t || '').match(/^.*?[.!?](\s|$)/); return (m ? m[0] : t || '').trim(); };
+function CarteProgramme({ e, actif, onClick, c, court }) {
+  const desc = c ? adapter(e.description, c) : e.description.replace(/\{[a-z_]+\}/g, '…');
   return (
     <button class={'carte pq-choix' + (actif ? ' pq-choix--actif' : '')} onClick={onClick} aria-pressed={actif}>
       <span class="ligne__icone"><Icone nom={e.icone || 'priere'} /></span>
       <span class="ligne__corps"><span class="pq-choix__cat">{e.categorie}</span><b>{e.titre}</b>
-        <span class="ligne__desc" style="display:block">{c ? adapter(e.description, c) : e.description.replace(/\{[a-z_]+\}/g, '…')}</span></span>
+        <span class="ligne__desc" style="display:block">{court ? premiere(desc) : desc}</span></span>
     </button>
   );
 }
@@ -41,13 +43,14 @@ function Reglages({ c, fini }) {
   if (!c && !e) return (
     <section class="pq-reglages">
       <h3 class="titre-section" style="margin-top:4px">1 · Quelle est la situation ?</h3>
-      <div class="liste">{I.etapes.filter((x) => !x.cache).map((x) => <CarteProgramme e={x} onClick={() => { maj('etape', x.id); setTimeout(() => document.querySelector('.pq-reglages')?.scrollIntoView({ block: 'start' }), 50); }} />)}</div>
+      <div class="liste">{I.etapes.filter((x) => !x.cache).map((x) => <CarteProgramme e={x} court onClick={() => { maj('etape', x.id); setTimeout(() => document.querySelector('.pq-reglages')?.scrollIntoView({ block: 'start' }), 50); }} />)}</div>
     </section>
   );
   return (
     <section class="carte bloc pq-reglages">
       {!c && <><p class="ligne__desc" style="margin:0">Programme choisi</p>
         <p class="ligne__titre" style="margin:2px 0 4px">{e.titre}</p>
+        <p class="ligne__desc" style="margin:0 0 6px">{e.description.replace(/\{[a-z_]+\}/g, '…')}</p>
         <button class="lien" onClick={() => maj('etape', '')}>Choisir une autre situation</button>
         <h3>2 · Pour qui veux-tu prier ?</h3></>}
       {c && <h3 style="margin-top:0">Modifier</h3>}
@@ -85,7 +88,7 @@ export function PourQuelquun({ jour }) {
     <div class="page">
       <div class="theme-hero"><img src="/assets/priere/priere-en-famille.webp" alt="" />
         <div class="theme-hero__texte"><span class="pastille pastille--or">Programmes de prière</span><h2>{I.titre}</h2></div></div>
-      <p class="niveau-description">{I.resume}</p>
+      {!modif && <p class="niveau-description">Choisis la situation, écris le prénom : chaque jour, l'application te dit quoi lire, quoi proclamer et pour quoi prier.</p>}
       <Reglages c={modif ? c : null} fini={() => setModif(false)} />
       <a class="carte ligne" href="#/grandir/enseignement/jeune-0-troisieme-force" style="margin-top:12px">
         <span class="ligne__icone"><Icone nom="ampoule" /></span>

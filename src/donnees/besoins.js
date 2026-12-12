@@ -4,7 +4,7 @@ import { PRIERES, COMBAT } from './contenu.js';
 
 export const BESOINS = [
   { id: 'sante', titre: 'Santé et maladie', desc: 'Pour moi ou un proche malade, les maladies qui reviennent.', image: '/assets/priere/priere-pour-un-malade.webp', sujet: 'maladie',
-    prieres: ['priere-malades'], combat: ['combat-blessures1', 'combat-blessures2'], liens: [['#/priere/section/proche', 'Prier pour un proche']] },
+    prieres: ['priere-malades'], combat: ['combat-blessures1', 'combat-blessures2'], liens: [['#/priere/pour-quelqu-un', 'Prier pour un proche']] },
   { id: 'foyer', titre: 'Mon foyer et ma famille', desc: 'Mon couple, mes enfants, mes parents, la paix à la maison.', image: '/assets/priere/priere-en-famille.webp', sujet: 'famille',
     prieres: ['priere-ma-famille', 'priere-mariage-en-crise', 'priere-maris', 'priere-femmes', 'priere-avecenfants', 'priere-sansenfants', 'priere-parents', 'priere-enfants', 'priere-enfant-prodigue', 'priere-veuves-orphelins'],
     combat: ['combat-foyer', 'combat-famille', 'combat-maison'] },

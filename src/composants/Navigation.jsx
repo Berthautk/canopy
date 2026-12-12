@@ -21,7 +21,7 @@ export const RUBRIQUES = {
     ['besoin', 'Par besoin', 'coeur', 'Inquiet, malade, découragé… une parole et une prière', 'priere', ['priere/besoin']],
     ['themes', 'Prier pour…', 'liste', '47 thèmes, chacun avec son enseignement', 'priere/section/themes', ['priere/theme']],
     ['veilles', 'Les veilles', 'soleil', 'Aube, journée, soir : prier maintenant', 'priere/section/veilles', ['priere/veille', 'priere/maintenant']],
-    ['proche', 'Pour un proche', 'groupe', 'Prier pour quelqu\'un, un jour à la fois', 'priere/section/proche', ['priere/pour-quelqu-un']],
+    ['proche', 'Pour un proche', 'groupe', 'Prier pour quelqu\'un, un jour à la fois', 'priere/pour-quelqu-un', ['priere/section/proche']],
     ['combat', 'Combat spirituel', 'bouclier', 'Des fiches à prier avec persévérance', 'priere/section/combat', ['priere/combat']],
     ['jeune', 'Jeûne et nuit', 'lune', 'Jeûne et prière, nuit de prière', 'priere/jeune', ['priere/nuit', 'priere/sommeil']],
     ['mesure', 'Sur mesure', 'recherche', 'Écris ton besoin, trouve la bonne prière', 'priere/chercher', []],

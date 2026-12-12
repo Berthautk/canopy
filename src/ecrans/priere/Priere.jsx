@@ -80,7 +80,7 @@ export function Priere({ section = null }) {
       </>}
       {section === 'veilles' && <>
         <h2 class="titre-section">Les trois veilles</h2>
-        <p class="ligne__desc" style="margin:-6px 4px 10px">Chaque jour a son thème de prière. Choisis la veille qui te convient : tu peux prier 7 minutes, 20 minutes ou plus.</p>
+        <p class="ligne__desc" style="margin:-6px 4px 10px">Chaque jour a son thème de prière. Choisis la veille qui te convient : ensuite, tu prends la version « Court », « Normal » ou « Complet ».</p>
         <div class="liste">{VEILLES.map((x) => (
           <a class={'carte theme' + (v && x.id === v.id ? ' theme--maintenant' : '')} href={'#/priere/veille/' + x.id.replace('veille-', '')}>
             <img src={x.image} alt="" loading="lazy" />
