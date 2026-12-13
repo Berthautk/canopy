@@ -106,6 +106,8 @@ const simple = (t) => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 
 // Écran 6 : Grandir. Les enseignements sont rangés par niveaux qui montent (Fondations, puis Maturité 1, 2, 3).
 // Tout reste libre : on peut ouvrir n'importe quel enseignement, dans n'importe quel ordre.
+const PHOTOS_NIVEAUX = ['/assets/photos/grandir-planter-arbre.webp', '/assets/photos/grandir-groupe-manguier.webp', '/assets/photos/grandir-etude-bureau.webp', '/assets/photos/prier-colline-soleil.webp', '/assets/photos/grandir-notes-lampe.webp', '/assets/photos/grandir-accompagnement.webp', '/assets/photos/banniere-grandir.webp'];
+
 export function Enseignements() {
   const [niv, setNiv] = useState(lireNiveau);
   const [vue, setVue] = useState('themes');
@@ -121,13 +123,18 @@ export function Enseignements() {
   const reprise = dernier && !lus.includes(dernier) ? parId[dernier] : null;
   const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
   return (
-    <div class="page">
-      <Banniere image="/assets/photos/grandir-pasteur-enseigne.webp" titre="Les enseignements" sous="Rangés par niveaux, du nouveau converti au chrétien mûr." bas="20%" />
-
-      <form class="barre-recherche" style="margin-top:12px" onSubmit={(e) => e.preventDefault()} role="search">
-        <Icone nom="recherche" taille={18} />
-        <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder={`Chercher parmi les ${ENSEIGNEMENTS.length} enseignements`} aria-label="Chercher un enseignement" />
-      </form>
+    <div class="page cat">
+      <section class="cat-hero">
+        <img src="/assets/photos/grandir-pasteur-enseigne.webp" alt="" />
+        <div class="cat-hero__texte">
+          <h1>Enseignements</h1>
+          <p>Des leçons simples et profondes pour grandir avec Dieu.</p>
+        </div>
+        <form class="barre-recherche" onSubmit={(e) => e.preventDefault()} role="search">
+          <Icone nom="recherche" taille={18} />
+          <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder="Rechercher un enseignement…" aria-label="Chercher un enseignement" />
+        </form>
+      </section>
 
       {trouves ? <>
         <p class="ligne__desc" style="margin:10px 4px">{trouves.length} enseignement{trouves.length > 1 ? 's' : ''} trouvé{trouves.length > 1 ? 's' : ''}</p>
@@ -145,15 +152,17 @@ export function Enseignements() {
         </a>} />
       )}
 
-      <h2 class="titre-section">Choisis ton niveau</h2>
+      <h2 class="titre-section en-titre">Parcours de formation</h2>
       <div class="niveaux" role="tablist" aria-label="Niveaux">
         {NIVEAUX.map((n, i) => (
           <button role="tab" aria-selected={niv === n.id} class={'niveau-onglet niveau-onglet--' + i} onClick={() => { choisir(n.id); allerA('niveau-contenu'); }}>
+            <img src={PHOTOS_NIVEAUX[i]} alt="" loading="lazy" />
             <span class="niveau-onglet__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
             <b>{n.nom} <small class="niveau-onglet__nb">{n.enseignements.filter((id) => parId[id]).length}</small></b><span>{n.sous_titre}</span>
           </button>
         ))}
         <button role="tab" aria-selected={niv === 'tout'} class="niveau-onglet niveau-onglet--tout" onClick={() => { choisir('tout'); allerA('niveau-contenu'); }}>
+          <img src={PHOTOS_NIVEAUX[6]} alt="" loading="lazy" />
           <span class="niveau-onglet__marche" aria-hidden="true"><Icone nom="liste" taille={16} /></span>
           <b>Tout voir <small class="niveau-onglet__nb">{ENSEIGNEMENTS.length}</small></b><span>Par thème, par auteur, ou la liste complète</span>
         </button>

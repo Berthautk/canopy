@@ -50,18 +50,21 @@ export function Journal({ nouveau }) {
   const valider = async (e) => { e.preventDefault(); if (!titre.trim()) return; await ajouterRequete(titre, detail); setTitre(''); setDetail(''); setForm(false); setOnglet('requetes'); notifier('Requête ajoutée à ton journal'); };
 
   return (
-    <div class="page">
-      <div class="bandeau-titre">
-        <img src="/assets/vie-chretienne/mains-en-priere-sur-bible.webp" alt="" />
-        <div><h2>Mon journal de prière</h2><p>Garde la trace de tes prières et des réponses de Dieu. Il reste sur ton téléphone.</p></div>
-      </div>
+    <div class="page jr">
+      <section class="jr-hero">
+        <img src="/assets/photos/plus-bible-cahier.webp" alt="" />
+        <div class="jr-hero__texte">
+          <h1>Mon journal de prière</h1>
+          <p>J'écris, je prie, je me souviens de ce que Dieu fait dans ma vie. <small>Il reste sur ton téléphone.</small></p>
+        </div>
+      </section>
       <div class="onglets-internes onglets-internes--2" role="tablist">
         <button role="tab" aria-selected={onglet === 'requetes'} onClick={() => setOnglet('requetes')}>Mes requêtes<span class="onglets-internes__nb">{j.filter((r) => !r.exaucee).length}</span></button>
         <button role="tab" aria-selected={onglet === 'exaucees'} onClick={() => setOnglet('exaucees')}>Prières exaucées<span class="onglets-internes__nb">{j.filter((r) => r.exaucee).length}</span></button>
       </div>
 
       {form ? (
-        <form class="carte bloc" onSubmit={valider}>
+        <form class="carte bloc jr-form" onSubmit={valider}>
           <label class="ligne__titre" for="rq-titre">Pour quoi veux-tu prier ?</label>
           <input id="rq-titre" class="champ" value={titre} maxLength={80} onInput={(e) => setTitre(e.currentTarget.value)} placeholder="Ex. : La santé de maman" autoFocus />
           <label class="ligne__desc" for="rq-detail">Détails (facultatif)</label>
@@ -72,7 +75,7 @@ export function Journal({ nouveau }) {
           </div>
         </form>
       ) : (
-        <button class="bouton bouton--or" style="width:100%;margin-top:12px" onClick={() => setForm(true)}><Icone nom="note" taille={18} /> Écrire une nouvelle requête</button>
+        <button class="jr-nouvelle" onClick={() => setForm(true)}><span><Icone nom="note" taille={24} /></span><b>Nouvelle entrée</b><small>{dateCourte(Date.now())}</small><i>Écrire une nouvelle requête…</i></button>
       )}
 
       <div class="liste" style="margin-top:12px">{liste.map((r) => <Requete r={r} />)}</div>
