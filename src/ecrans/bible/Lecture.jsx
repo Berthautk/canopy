@@ -86,6 +86,19 @@ function voisin(code, c, sens) {
 
 // Écran 16 : lecture libre. Toucher (ou appui long) sur un verset ouvre les actions.
 export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
+  const [ratio, setRatio] = useState(0);
+  useEffect(() => {
+    const f = () => { const d = document.documentElement, m = Math.max(1, d.scrollHeight - innerHeight); setRatio(Math.min(1, Math.max(0, d.scrollTop / m))); };
+    f(); addEventListener('scroll', f, { passive: true }); return () => removeEventListener('scroll', f);
+  }, [code, c]);
+  const glisserBarre = (e) => { const d = document.documentElement, r = Number(e.currentTarget.value) / 1000; setRatio(r); scrollTo(0, r * Math.max(1, d.scrollHeight - innerHeight)); };
+  // Quand la voix lit ce chapitre, on la relance au verset qui est maintenant en haut de l'écran.
+  const lacherBarre = () => {
+    if (voix.valeur.id !== `bible-${code}-${c}`) return;
+    const haut = (document.querySelector('.sous-titre--lecture')?.getBoundingClientRect().bottom || 0) + 40;
+    for (const el of document.querySelectorAll('.lecture [data-voix]')) { if (el.getBoundingClientRect().bottom > haut) { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, +el.dataset.voix || 0); break; } }
+  };
+  const blocsLectureRef = useRef([]);
   const livre = PAR_CODE[code];
   useSignal(reglages);
   const version = versionActive(), langue = PAR_ID[version]?.langue || 'fr';
@@ -164,6 +177,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     if (reglages.valeur.enchainerBible !== false && suiv) { notifier('Chapitre suivant : ' + PAR_CODE[suiv[0]].nom + ' ' + suiv[1]); setTimeout(() => aller(`bible/lire/${suiv[0]}/${suiv[1]}?ecouter=1`), 1500); }
   }, [vx.termine, vx.id]);
   const blocsLecture = chap ? [{ texte: (code === 'PSA' ? ecrireReference({ code, c }) : ecrireReference({ code, c }).replace(/ (\d+)$/, ', chapitre $1')) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))] : [];
+  blocsLectureRef.current = blocsLecture;
   if (!livre) return <div class="page"><p>Livre inconnu.</p></div>;
   const prec = voisin(code, c, -1), suiv = voisin(code, c, 1);
   const cle = sel ? cleVerset(code, c, sel) : null;
@@ -188,6 +202,12 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       {retourA && !(retourA.code === code && retourA.c === c) && (
         <button class="revenir-passage" onClick={revenir}><Icone nom="precedent" taille={16} /> Revenir à {ecrireReference({ code: retourA.code, c: retourA.c, v: retourA.v || undefined })}</button>
       )}
+      <div class="lecture__barre">
+        <span>{ecrireReference({ code, c })}</span>
+        <input type="range" min="0" max="1000" value={Math.round(ratio * 1000)} style={{ '--pct': ratio * 100 + '%' }}
+          aria-label="Avancer ou reculer dans le chapitre" onInput={glisserBarre} onChange={lacherBarre} />
+        <span>{Math.round(ratio * 100)} %</span>
+      </div>
       <article class="page lecture__texte" lang={langue}>
         {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> {portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture · jour ' + portee.slice(5) : 'Plan de lecture · jour ' + bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}
         {chap && langue === 'fr' && version === 'LSG' && <BarreEcoute id={`bible-${code}-${c}`} titre={'Écouter ' + ecrireReference({ code, c })} blocs={blocsLecture} />}

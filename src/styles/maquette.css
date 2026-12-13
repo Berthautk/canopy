@@ -437,3 +437,18 @@
 .abr { min-height: 58px; min-width: 0; padding: 0; border: 0; color: #fff; font: inherit; font-weight: 800; font-size: 1.05rem; }
 .abr--ici { box-shadow: inset 0 0 0 4px #F2B722; }
 :root[data-theme='sombre'] .grille-abr { background: #0E1626; }
+
+/* ---------- Lecteur de la Bible ---------- */
+.sous-titre--lecture { background: linear-gradient(#0F766E, #0B5A54); }
+.lecture__barre { position: sticky; top: var(--haut-entete, 108px); z-index: 15; display: flex; align-items: center; gap: 8px; margin: 0 -12px; padding: 0 16px; background: var(--surface); border-bottom: 1px solid var(--bord); }
+.lecture__barre span { flex: none; min-width: 44px; font-size: .78rem; font-weight: 700; color: var(--titre); font-variant-numeric: tabular-nums; }
+.lecture__barre span:last-child { text-align: right; }
+.lecture__barre span:first-child { min-width: 90px; }
+.lecture__barre input[type='range'] { flex: 1; min-width: 0; height: 34px; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; touch-action: pan-y; }
+.lecture__barre input[type='range']::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, #F2B722 var(--pct, 0%), var(--bord) var(--pct, 0%)); }
+.lecture__barre input[type='range']::-moz-range-track { height: 6px; border-radius: 3px; background: var(--bord); }
+.lecture__barre input[type='range']::-moz-range-progress { height: 6px; border-radius: 3px; background: #F2B722; }
+.lecture__barre input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; margin-top: -8px; border-radius: 50%; background: #F7C948; border: 3px solid #fff; box-shadow: 0 1px 5px rgba(0, 0, 0, .35); }
+.lecture__barre input[type='range']::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #F7C948; border: 3px solid #fff; }
+.lecture__titre { font-family: var(--police-serif); font-weight: 800; font-size: 2rem; line-height: 1.05; color: var(--titre); display: inline-block; padding-bottom: 6px; border-bottom: 3px solid #F2B722; margin: 12px 4px 12px; }
+.v__n { color: #D9A21B; }
