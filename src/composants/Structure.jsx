@@ -53,7 +53,7 @@ export function Entete({ titre }) {
     <header class="entete" ref={ref}>
       <div class="entete__ligne">
         <a class="entete__btn entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" />{aDuNouveau() && <i class="entete__pastille" aria-hidden="true" />}</a>
-        <a href="#/accueil" aria-label="Yeshaya, accueil"><Logo /></a>
+        <a class="entete__logo" href="#/plus" aria-label="Yeshaya, mon espace"><Logo /></a>
         <a class="entete__btn entete__profil" href="#/parametres" aria-label="Mon profil et mes réglages"><Avatar taille={34} /></a>
       </div>
       <BandeauInstaller />

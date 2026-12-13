@@ -327,11 +327,6 @@ export function EspaceEncadreur() {
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tu accompagnes un ancien musulman ?</span><span class="ligne__desc">Méthode, précautions, thèmes à aborder pas à pas.</span></span>
           <Icone nom="chevron" taille={20} />
         </a>
-        <a class="carte ligne" href="#/accompagner/essai">
-          <span class="ligne__icone"><Icone nom="note" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tu fais partie de l'essai ?</span><span class="ligne__desc">La liste de ce que tu dois tester, et ton compte rendu à envoyer.</span></span>
-          <Icone nom="chevron" taille={20} />
-        </a>
       </div>
     </div>
   );

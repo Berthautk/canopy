@@ -87,15 +87,16 @@ function titre([a, b, c, d]) {
   if (a === 'a-propos') return 'À propos de Yeshaya';
   if (a === 'nouveautes') return 'Nouveautés';
   if (a === 'admin') return 'Espace administrateur';
+  if (a === 'plus') return 'Mon espace';
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
   if (a === 'orizon') return b === 'jour' ? 'Vaincre en 90 jours · Jour ' + c : 'Vaincre en 90 jours';
   if (a === 'confidentialite') return 'Confidentialité';
   if (a === 'fidelite') return 'Ma fidélité';
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
-  if (a === 'priere' && b === 'jeune') return 'Jeûne et prière';
+  if (a === 'priere' && b === 'jeune') return 'Jeûne';
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
-  if (a === 'priere' && b === 'section') return { veilles: 'Les veilles du jour', proche: 'Prier pour un proche', themes: 'Prier pour…', journal: 'Journal et demandes', combat: 'Combat spirituel' }[c] || 'Prière';
+  if (a === 'priere' && b === 'section') return { veilles: 'Les veilles du jour', proche: 'Prier pour un proche', themes: 'Tous les sujets de prière', journal: 'Journal et demandes', combat: 'Combat spirituel' }[c] || 'Prière';
   if (a === 'jouer') return {
     'quiz-du-jour': 'Quiz du jour', themes: c ? (QUIZ.find((q) => q.id === 'quiz-' + c)?.theme ?? 'Quiz') : 'Quiz par thème', complete: 'Complète le verset',
     petits: 'Petits enfants', course: 'La course de la vie', tribunal: 'Le Tribunal de la Parole', pelerin: 'Le Pèlerin', bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux',

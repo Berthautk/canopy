@@ -196,7 +196,6 @@ export function Parametres() {
           <span class="ligne__fin"><Icone nom="chevron" taille={20} /></span>
         </a>
       </div>
-      <p style="text-align:center;margin-top:18px"><a class="lien" href="#/admin" style="font-size:.8rem;color:var(--texte-doux)">Espace administrateur</a></p>
     </div>
   );
 }

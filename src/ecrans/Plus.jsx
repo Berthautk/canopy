@@ -3,7 +3,7 @@ import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 
-// Menu (bouton en haut à droite) : tout ce qui ne mérite pas un onglet, avec des mots simples.
+// Mon espace (on y arrive en touchant le logo) : mon profil, mes outils, et l'espace réservé aux responsables.
 // Les nouveaux convertis, le disciple et l'islam sont dans Accompagner, les jeux dans Bible.
 const GROUPES = [
   ['Moi', [
@@ -18,16 +18,16 @@ const GROUPES = [
   ["Yeshaya", [
     ['#/a-propos', 'plus-famille-eglise', 'À propos de Yeshaya', 'Qui sommes-nous ? Pour qui ? Pourquoi ?'],
     ['#/confidentialite', 'plus-lecture-banc', 'Confidentialité', 'Ce qui reste sur ton téléphone et ce que nous ne collectons pas.'],
-    ['https://wa.me/message/MLZROIFZLESLK1', 'partager-conversation-boutique', 'Une question ? Un problème ?', 'Écris-nous sur WhatsApp.'],
+    ['https://wa.me/message/MLZROIFZLESLK1', 'partager-conversation-boutique', 'Une idée, une question ?', 'Dis-nous ce que tu aimerais trouver dans Yeshaya, sur WhatsApp.'],
   ]],
 ];
 
-// Onglet « Plus ».
+// Page « Mon espace ».
 export function Plus() {
   const p = useSignal(profil);
   return (
     <div class="page">
-      <a class="carte ligne" href="#/parametres" style="margin-top:12px">
+      <a class="carte ligne" href="#/parametres">
         <Avatar taille={48} />
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">{p.prenom ? 'Bonjour ' + p.prenom : 'Mon profil'}</span>
           <span class="ligne__desc">Modifier ma photo et mon prénom</span></span>
@@ -47,6 +47,21 @@ export function Plus() {
           </div>
         </section>
       ))}
+      <section class="espace-reserve">
+        <h2 class="titre-section">Espace réservé</h2>
+        <div class="liste">
+          <a class="carte ligne espace-reserve__admin" href="#/admin">
+            <span class="ligne__icone"><Icone nom="cadenas" /></span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Espace administrateur</span><span class="ligne__desc">Pour les responsables de Yeshaya. Un mot de passe est demandé.</span></span>
+            <Icone nom="chevron" taille={20} />
+          </a>
+          <a class="carte ligne" href="#/accompagner/essai">
+            <span class="ligne__icone"><Icone nom="note" /></span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Fiche d'essai des bergers</span><span class="ligne__desc">Pour les bergers qui testent l'application : quoi tester, et le compte rendu.</span></span>
+            <Icone nom="chevron" taille={20} />
+          </a>
+        </div>
+      </section>
     </div>
   );
 }

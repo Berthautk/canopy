@@ -31,3 +31,6 @@ export function besoinDeLaSemaine(d = new Date()) {
 
 export const prieresDu = (b) => b.prieres.map((id) => PRIERES.find((p) => p.id === id)).filter(Boolean);
 export const combatsDu = (b) => b.combat.map((id) => COMBAT.find((c) => c.id === id)).filter(Boolean);
+
+// Le besoin auquel appartient un sujet de prière (pour le « sujet suivant »).
+export const besoinDe = (id) => BESOINS.find((b) => b.prieres.includes(id)) || null;

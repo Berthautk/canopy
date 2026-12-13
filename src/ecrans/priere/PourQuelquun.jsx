@@ -90,10 +90,10 @@ export function PourQuelquun({ jour }) {
         <div class="theme-hero__texte"><span class="pastille pastille--or">Programmes de prière</span><h2>{I.titre}</h2></div></div>
       {!modif && <p class="niveau-description">Choisis la situation, écris le prénom : chaque jour, l'application te dit quoi lire, quoi proclamer et pour quoi prier.</p>}
       <Reglages c={modif ? c : null} fini={() => setModif(false)} />
-      <a class="carte ligne" href="#/grandir/enseignement/jeune-0-troisieme-force" style="margin-top:12px">
-        <span class="ligne__icone"><Icone nom="ampoule" /></span>
+      <a class="carte ligne" href="#/priere/jeune" style="margin-top:12px">
+        <span class="ligne__icone"><Icone nom="lune" /></span>
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">Jeûner pendant ces jours ?</span>
-          <span class="ligne__desc">Série de 6 enseignements : le jeûne, troisième force d'intervention, et les cinq jeûnes de la Bible.</span></span>
+          <span class="ligne__desc">Tout sur le jeûne est réuni dans la rubrique Jeûne : comment jeûner, ta santé, l'enseignement.</span></span>
         <Icone nom="chevron" taille={20} /></a>
       <p class="source-mention">{I.source}</p>
     </div>

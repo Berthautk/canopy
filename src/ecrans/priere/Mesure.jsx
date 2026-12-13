@@ -12,19 +12,19 @@ import { aller } from '../../outils/routeur.js';
 export const IDEES = ['ma famille', 'mon travail', 'la santé', 'mon pays', "l'Église", 'un examen', 'les perdus', 'la peur', 'le pardon'];
 
 // Le champ « Pour quoi veux-tu prier ? » : la personne écrit un mot, la prière se compose toute seule.
-export function ChampPrier({ valeur = '' }) {
+export function ChampPrier({ valeur = '', compact = false }) {
   const [q, setQ] = useState(valeur);
   const chercher = (x) => { const m = (x ?? q).trim(); if (m) aller('priere/chercher?q=' + encodeURIComponent(m)); };
   return (
-    <section class="champ-prier">
+    <section class={'champ-prier' + (compact ? ' champ-prier--compact' : '')}>
       <form onSubmit={(e) => { e.preventDefault(); chercher(); }} role="search">
-        <label class="champ-prier__etiquette" for="champ-prier">Pour quoi veux-tu prier ?</label>
+        <label class={compact ? 'sr-only' : 'champ-prier__etiquette'} for="champ-prier">Pour quoi veux-tu prier ?</label>
         <div class="champ-prier__ligne">
-          <input id="champ-prier" class="champ" type="search" enterkeyhint="search" autocomplete="off" placeholder="Par exemple : famille, santé, examen…" value={q} onInput={(e) => setQ(e.currentTarget.value)} />
+          <input id="champ-prier" class="champ" type="search" enterkeyhint="search" autocomplete="off" placeholder={compact ? 'Pour quoi veux-tu prier ?' : 'Par exemple : famille, santé, examen…'} value={q} onInput={(e) => setQ(e.currentTarget.value)} />
           <button class="bouton bouton--or" type="submit" aria-label="Chercher"><Icone nom="recherche" taille={20} /></button>
         </div>
       </form>
-      <div class="chips champ-prier__idees">{IDEES.map((i) => <button class="chip" onClick={() => chercher(i)}>{i}</button>)}</div>
+      {!compact && <div class="chips champ-prier__idees">{IDEES.map((i) => <button class="chip" onClick={() => chercher(i)}>{i}</button>)}</div>}
     </section>
   );
 }

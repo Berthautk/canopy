@@ -1,3 +1,4 @@
+import { suggerer } from '../../donnees/suggestions.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
@@ -8,7 +9,7 @@ import { partager } from '../../outils/partage.js';
 import { PileCartes, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
 
 // Le rythme se choisit AVANT de prier : temps laissé pour chaque sujet, et voix ou non.
-export const RYTHMES = [{ s: 0, t: 'À mon rythme', d: 'Je touche « Suivant » quand j\'ai fini' }, { s: 30, t: '30 secondes', d: 'Pour prier vite' }, { s: 60, t: '1 minute', d: 'Le plus courant' }, { s: 120, t: '2 minutes', d: 'Pour prendre son temps' }];
+export const RYTHMES = [{ s: 0, t: 'À mon rythme', d: 'Je touche « Suivant » quand j\'ai fini' }, { s: 30, t: '30 secondes', d: 'Pour prier vite' }, { s: 60, t: '1 minute', d: 'Le plus courant' }, { s: 120, t: '2 minutes', d: 'Pour prendre son temps' }, { s: 300, t: '5 minutes', d: 'Pour prier longuement' }];
 const lire = (cle, defaut) => { try { const v = localStorage.getItem(cle); return v === null ? defaut : JSON.parse(v); } catch { return defaut; } };
 const garder = (cle, v) => { try { localStorage.setItem(cle, JSON.stringify(v)); } catch {} };
 
@@ -157,6 +158,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
           {priereFinale && <p class="prier-plein__priere"><em>{priereFinale}</em></p>}
           {finExtra}
           {suivant && <a class="bouton bouton--or prier-plein__large" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre} <Icone nom="chevron" taille={18} /></a>}
+          <PlusLoin titre={titre} id={id} fermer={fermer} />
           <div class="prier-plein__petits">
             <a class="bouton bouton--contour bouton--petit" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
             {partage && <button class="bouton bouton--contour bouton--petit" onClick={() => partager(partage)}><Icone nom="partager" taille={18} /> Partager</button>}
@@ -174,5 +176,19 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
         </div>
       )}
     </div>
+  );
+}
+
+// Fin de prière : ne pas laisser la personne devant un écran vide. Un enseignement, une autre prière, la Bible.
+function PlusLoin({ titre, id, fermer }) {
+  const { enseignements, prieres } = suggerer(String(titre || '').replace(/^Prière\s*:\s*/, ''), { exclure: [id], max: 1 });
+  const e = enseignements[0], p = prieres[0];
+  return (
+    <nav class="prier-plein__loin" aria-label="Pour aller plus loin">
+      <p class="prier-plein__loin-titre">Pour aller plus loin</p>
+      {e && <a href={'#/grandir/enseignement/' + e.id} onClick={fermer}><Icone nom="grandir" taille={20} /><span><b>{e.titre}</b><small>Un enseignement</small></span><Icone nom="chevron" taille={18} /></a>}
+      {p && <a href={p.lien} onClick={fermer}><Icone nom="priere" taille={20} /><span><b>{p.titre}</b><small>Une autre prière</small></span><Icone nom="chevron" taille={18} /></a>}
+      <a href="#/bible/sujets" onClick={fermer}><Icone nom="bible" taille={20} /><span><b>Lire la Bible</b><small>Les versets par sujet</small></span><Icone nom="chevron" taille={18} /></a>
+    </nav>
   );
 }

@@ -5,7 +5,7 @@
    "id": "fondations",
    "nom": "Fondations",
    "sous_titre": "Nouveau converti, affermissement et Bible",
-   "description": "Tu viens de donner ta vie à Jésus ? Commence par ENS1 et avance dans l'ordre. Tout y est : tes 30 premiers jours, les bases de l'Évangile, la vie quotidienne, la Bible. Rien n'est verrouillé.",
+   "description": "Tu viens de donner ta vie à Jésus ? Commence par ENS1 et avance dans l'ordre. Tout y est : tes premiers pas, les bases de l'Évangile, la vie quotidienne, la Bible. Rien n'est verrouillé. Les 30 jours complets du nouveau converti sont dans Accompagner.",
    "parcours": [],
    "enseignements": [
     "enseignement-religieux-ou-chretien",
@@ -229,20 +229,8 @@
      "description": "Les habitudes qui te font tenir : la prière, la Bible, l'Esprit, Jésus pour Seigneur.",
      "items": [
       {
-       "id": "nc-3",
-       "type": "nc",
-       "n": 3,
-       "titre": "Prier, c'est parler avec Dieu"
-      },
-      {
        "id": "affermissement-7-je-parle-a-dieu",
        "titre": "Parler à Dieu : la prière"
-      },
-      {
-       "id": "nc-4",
-       "type": "nc",
-       "n": 4,
-       "titre": "Lire la Bible chaque jour"
       },
       {
        "id": "affermissement-6-dieu-me-parle",
@@ -251,12 +239,6 @@
       {
        "id": "affermissement-8-rendez-vous-quotidien",
        "titre": "Ton rendez-vous quotidien avec Dieu"
-      },
-      {
-       "id": "nc-7",
-       "type": "nc",
-       "n": 7,
-       "titre": "Le Saint-Esprit habite en toi"
       },
       {
        "id": "affermissement-5-vivre-par-l-esprit",
@@ -277,12 +259,6 @@
        "type": "nc",
        "n": 20,
        "titre": "La louange et la reconnaissance"
-      },
-      {
-       "id": "nc-19",
-       "type": "nc",
-       "n": 19,
-       "titre": "Le jeûne"
       },
       {
        "id": "affermissement-13-suivre-jesus",
@@ -319,12 +295,6 @@
        "titre": "Le troisième ennemi : le diable"
       },
       {
-       "id": "nc-16",
-       "type": "nc",
-       "n": 16,
-       "titre": "Tenté, mais pas vaincu"
-      },
-      {
        "id": "affermissement-3-la-tentation",
        "titre": "Quand la tentation frappe : comprendre et vaincre"
       },
@@ -341,26 +311,8 @@
      "description": "L'Église, le baptême, la cène, ton témoignage, ton service, ton foyer.",
      "items": [
       {
-       "id": "nc-11",
-       "type": "nc",
-       "n": 11,
-       "titre": "L'Église, ta nouvelle famille"
-      },
-      {
        "id": "affermissement-9-mon-eglise-locale",
        "titre": "Ton église locale : pourquoi t'y attacher"
-      },
-      {
-       "id": "nc-10",
-       "type": "nc",
-       "n": 10,
-       "titre": "Le baptême"
-      },
-      {
-       "id": "nc-12",
-       "type": "nc",
-       "n": 12,
-       "titre": "Le repas du Seigneur"
       },
       {
        "id": "affermissement-11-bapteme-et-cene",
@@ -369,12 +321,6 @@
       {
        "id": "enseignement-doctrine-baptemes",
        "titre": "Les baptêmes dans la Bible"
-      },
-      {
-       "id": "nc-24",
-       "type": "nc",
-       "n": 24,
-       "titre": "Témoigner de sa foi"
       },
       {
        "id": "affermissement-10-temoigner",
@@ -454,12 +400,6 @@
      "titre": "Tu connais mieux ton Sauveur",
      "description": "Qui est Jésus, puis ses titres : l'auteur de la vie, l'Agneau de Dieu, le bon berger, le vivant, l'avocat et le roi.",
      "items": [
-      {
-       "id": "dj-4",
-       "type": "dj",
-       "n": 4,
-       "titre": "Qui est Jésus ?"
-      },
       {
        "id": "jesus-01-auteur-de-la-vie",
        "titre": "Qui est Jésus, celui que tu as choisi ?"
@@ -654,9 +594,15 @@
      ]
     },
     {
-     "titre": "La vie de prière",
-     "description": "Intercéder, veiller une nuit, faire une retraite : des enseignements pratiques pour entrer dans la prière.",
+     "titre": "La prière et le jeûne",
+     "description": "Un seul parcours : le jeûne et ses cinq formes bibliques, puis intercéder, veiller une nuit, faire une retraite. À la fin de chaque enseignement, la prière et les programmes de jeûne.",
      "enseignements": [
+      "jeune-0-troisieme-force",
+      "jeune-1-repentance",
+      "jeune-2-consecration",
+      "jeune-3-puissance",
+      "jeune-4-riposte",
+      "jeune-5-intercession",
       "enseignement-personne-n-intercede",
       "enseignement-nuit-de-priere",
       "enseignement-retraite-spirituelle"
@@ -713,18 +659,6 @@
       "classique-bounds-6-de-bon-matin",
       "classique-bounds-7-l-onction",
       "classique-bounds-8-mettre-l-eglise-a-genoux"
-     ]
-    },
-    {
-     "titre": "Le jeûne",
-     "description": "Six enseignements sur les différentes formes de jeûne biblique.",
-     "enseignements": [
-      "jeune-0-troisieme-force",
-      "jeune-1-repentance",
-      "jeune-2-consecration",
-      "jeune-3-puissance",
-      "jeune-4-riposte",
-      "jeune-5-intercession"
      ]
     }
    ]

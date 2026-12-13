@@ -9,6 +9,8 @@ import { useSignal } from '../../outils/signal.js';
 import { jeune, modifierJeune, prochainJeune, palierDe, semaineDeConges, noterJeune, commencerJeune, jourTexte } from '../../donnees/jeune.js';
 import { JEUNE_PRIERE as C } from '../../donnees/contenu.js';
 
+// Le groupe « La prière et le jeûne » dans le niveau Maturité 1.
+const GROUPE_JEUNE = 1;
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const long = (t) => { const [a, m, j] = t.split('-').map(Number); const d = new Date(a, m - 1, j); return `${JOURS[d.getDay()]} ${j} ${MOIS[m - 1]}`; };
@@ -22,10 +24,11 @@ export function Jeune() {
   const palier = etat.debut ? palierDe(C.paliers, etat.debut, auj) : null;
   return (
     <div class="page jeune">
-      <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne et prière" sous="Se détacher du monde pour s'attacher à Dieu." />
-      <a class="carte ligne" href="#/priere/nuit" style="margin-top:10px">
-        <span class="ligne__icone"><Icone nom="lune" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span><span class="ligne__desc">Veiller avec Dieu, étape par étape.</span></span>
+      <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne" sous="Se détacher du monde pour s'attacher à Dieu." />
+      <a class="carte ligne jeune__lecon" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>
+        <span class="ligne__icone"><Icone nom="ampoule" /></span>
+        <span class="ligne__corps"><span class="ligne__titre" style="display:block">L'enseignement : la prière et le jeûne</span>
+          <span class="ligne__desc">Pourquoi jeûner, les cinq jeûnes de la Bible, intercéder, veiller.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>
       <CarteVerset reference={C.verset} />
@@ -48,7 +51,14 @@ export function Jeune() {
         </>)}
       </section>
 
-      <section class="carte bloc jeune__conges">
+      <h2 class="titre-section">Programmes de jeûne</h2>
+      <a class="carte ligne" href="#/priere/pour-quelqu-un">
+        <span class="ligne__icone"><Icone nom="groupe" /></span>
+        <span class="ligne__corps"><span class="ligne__titre" style="display:block">21 jours de jeûne et de prière pour un proche</span>
+          <span class="ligne__desc">Maladie, foyer, enfant éloigné, emploi : chaque jour, quoi lire et pour quoi prier.</span></span>
+        <Icone nom="chevron" taille={20} />
+      </a>
+      <section class="carte bloc jeune__conges" style="margin-top:8px">
         <h3>{C.conges.titre}</h3>
         <p>{C.conges.texte}</p>
         <div class="jeune__dates">
@@ -58,21 +68,14 @@ export function Jeune() {
         {semaine && <p class="jeune__merci"><Icone nom="priere" taille={18} /> Du {long(semaine.du)} au {long(semaine.au)} : semaine de jeûne et de prière. Prie plus longtemps (veilles « Complet ») et jeûne un ou plusieurs jours, selon ta santé.</p>}
       </section>
 
+      <h2 class="titre-section">Comment jeûner</h2>
       <Accordeon volets={[
-        { id: 'pourquoi', titre: 'Pourquoi prier et jeûner ?', contenu: C.pourquoi.map((x) => <p><TexteRefs texte={x} /></p>) },
         { id: 'types', titre: 'Quel jeûne choisir ?', icone: 'liste', contenu: C.types.map((x) => <div class="jeune__type"><h4>{x.titre} <small>· {x.pour}</small></h4><p>{x.texte}</p></div>) },
         { id: 'sante', titre: 'Attention à ta santé', icone: 'bouclier', contenu: <ul>{C.precautions.map((x) => <li>{x}</li>)}</ul> },
         { id: 'jour', titre: 'Un jour de jeûne, pas à pas', icone: 'soleil', contenu: C.jour.map((x) => <div class="jeune__type"><h4>{x.moment}</h4><p><TexteRefs texte={x.texte} /></p></div>) },
         { id: 'convertis', titre: 'Si tu viens de te convertir', icone: 'coeur', contenu: <ol>{C.convertis.map((x) => <li>{x}</li>)}</ol> },
-        { id: 'rythme', titre: 'Le rythme qui grandit', icone: 'grandir', contenu: C.paliers.map((x) => <div class="jeune__type"><h4>{x.titre}</h4><p>{x.rythme}</p></div>) },
       ]} />
 
-      <h2 class="titre-section">Pour aller plus loin</h2>
-      <div class="liste">
-        <a class="carte ligne" href="#/grandir/enseignement/classique-murray-13-priere-et-jeune"><span class="ligne__corps"><span class="ligne__titre" style="display:block">« Par la prière et par le jeûne »</span><span class="ligne__desc">Andrew Murray : lire l'enseignement.</span></span><Icone nom="chevron" taille={20} /></a>
-        <a class="carte ligne" href="#/grandir/enseignement/jeune-0-troisieme-force"><span class="ligne__corps"><span class="ligne__titre" style="display:block">Le jeûne, troisième force</span><span class="ligne__desc">La série sur le jeûne, étape par étape.</span></span><Icone nom="chevron" taille={20} /></a>
-        <a class="carte ligne" href="#/priere/section/veilles"><span class="ligne__corps"><span class="ligne__titre" style="display:block">Prier maintenant</span><span class="ligne__desc">Les trois veilles du jour.</span></span><Icone nom="chevron" taille={20} /></a>
-      </div>
     </div>
   );
 }

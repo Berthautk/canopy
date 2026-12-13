@@ -19,13 +19,11 @@ export const RUBRIQUES = {
     ['nouv', 'Nouveautés', 'cloche', 'Ce qui vient d\'arriver dans Yeshaya', 'nouveautes', []],
   ] },
   priere: { libelle: 'Prière', icone: 'priere', route: 'priere', subs: [
-    ['besoin', 'Par besoin', 'coeur', 'Inquiet, malade, découragé… une parole et une prière', 'priere', ['priere/besoin']],
-    ['themes', 'Prier pour…', 'liste', '47 thèmes, chacun avec son enseignement', 'priere/section/themes', ['priere/theme']],
-    ['veilles', 'Les veilles', 'soleil', 'Aube, journée, soir : prier maintenant', 'priere/section/veilles', ['priere/veille', 'priere/maintenant']],
+    ['besoin', 'Par besoin', 'coeur', 'Santé, foyer, travail, délivrance… et les 47 sujets de prière', 'priere', ['priere/besoin', 'priere/section/themes', 'priere/theme', 'priere/chercher']],
+    ['maintenant', 'Prier maintenant', 'soleil', 'Les veilles de l\'aube, de midi et du soir, la nuit de prière', 'priere/section/veilles', ['priere/veille', 'priere/maintenant', 'priere/nuit', 'priere/sommeil']],
     ['proche', 'Pour un proche', 'groupe', 'Prier pour quelqu\'un, un jour à la fois', 'priere/pour-quelqu-un', ['priere/section/proche']],
+    ['jeune', 'Jeûne', 'lune', 'Mon rythme de jeûne, les programmes, l\'enseignement', 'priere/jeune', []],
     ['combat', 'Combat spirituel', 'bouclier', 'Des fiches à prier avec persévérance', 'priere/section/combat', ['priere/combat']],
-    ['jeune', 'Jeûne et nuit', 'lune', 'Jeûne et prière, nuit de prière', 'priere/jeune', ['priere/nuit', 'priere/sommeil']],
-    ['mesure', 'Sur mesure', 'recherche', 'Écris ton besoin, trouve la bonne prière', 'priere/chercher', []],
     ['journal', 'Mon journal', 'note', 'Mes requêtes, les réponses de Dieu, demander la prière', 'priere/section/journal', ['priere/journal', 'priere/demander']],
   ] },
   bible: { libelle: 'Bible', icone: 'bible', route: 'bible', subs: [
@@ -39,12 +37,11 @@ export const RUBRIQUES = {
     ['jouer', 'Jouer', 'trophee', 'Quiz, défis et jeux pour tous les âges', 'jouer', []],
   ] },
   grandir: { libelle: 'Enseignements', icone: 'grandir', route: 'grandir', subs: [
-    ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement']],
+    ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement', 'grandir/formation']],
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
     ['vaincre', 'Vaincre en 90 jours', 'flamme', 'Un combat, un jour à la fois', 'orizon', []],
     ['outils', 'Outils de disciple', 'cible', 'Défi de 21 jours, verset de la semaine, ma liste des 5', 'disciple', []],
-    ['formation', 'Formation', 'trophee', 'Se former pour servir', 'grandir/formation', []],
   ] },
   evangeliser: { libelle: 'Accompagner', icone: 'evangeliser', route: 'evangeliser', subs: [
     ['annoncer', 'Tout voir', 'evangeliser', 'Toutes les rubriques : annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
