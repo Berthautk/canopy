@@ -1,3 +1,4 @@
+import './essai-maquette.js';
 import { surveillerMisesAJour } from './outils/miseAJour.js';
 import { typographieFrancaise } from './outils/typographie.js';
 import { render } from 'preact';

@@ -22,6 +22,6 @@ export async function chargerPublications(force = false) {
   } catch { dernier = 0; etatPublications.valeur = { charge: false, erreur: true }; }
 }
 
-export const urlMedia = (id) => '/api/media/' + id;
+export const urlMedia = (id) => window.__essaiMedia?.[id] || '/api/media/' + id;
 export const miniatureYouTube = (id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 export const GENRES = { temoignage: { titre: 'Témoignages', un: 'Témoignage', route: 'temoignages', icone: 'radio' }, annonce: { titre: 'Annonces', un: 'Annonce', route: 'annonces', icone: 'annonce' } };
