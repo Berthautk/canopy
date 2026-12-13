@@ -186,7 +186,11 @@ export function MesChiffres() {
 // Un enseignement par niveau (Fondations, Maturité 1 à 5), qui change chaque jour et défile toutes les 6 secondes.
 export function BanniereNiveaux() {
   const jour = Math.floor(Date.now() / 864e5), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
-  const diapos = NIVEAUX.map((n, k) => {
+  // Les séries suivies (bouton « Suivi » dans un enseignement) passent en premier.
+  let suivies = []; try { suivies = JSON.parse(localStorage.getItem('yeshaya:series-suivies') || '[]'); } catch {}
+  const niveaux = [...NIVEAUX].sort((a, b) => (suivies.includes(b.id) ? 1 : 0) - (suivies.includes(a.id) ? 1 : 0));
+  const diapos = niveaux.map((n) => {
+    const k = NIVEAUX.indexOf(n);
     const liste = (n.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
     if (!liste.length) return null;
     const e = liste[(jour + k * 7) % liste.length];
