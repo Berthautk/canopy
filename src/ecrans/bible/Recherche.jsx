@@ -9,9 +9,11 @@ import { useBloc, PuceBloc, ChoixBloc } from './Blocs.jsx';
 import { usePassage, cheminLire } from '../../composants/Verset.jsx';
 
 // Un thème correspond-il à la recherche ? (« évangélisation », « pauvres », « argent »…)
-export function trouverTheme(q) {
+export function trouverTheme(q, large = false) {
   const s = simplifier(q.trim());
   if (s.length < 3) return null;
+  // Par défaut, seul le NOM du thème ouvre le thème : un mot (« heureux ») est cherché tel quel, sans élargir.
+  if (!large) return THEMES_BIBLE.find((t) => simplifier(t.nom) === s) || null;
   return THEMES_BIBLE.find((t) => simplifier(t.nom) === s || t.cles.some((c) => { const k = simplifier(c); return k === s || (s.length >= 5 && (k.startsWith(s) || (s.startsWith(k) && k.length >= 5))); })) || null;
 }
 
@@ -53,6 +55,7 @@ export function Recherche({ q: qInitial = '' }) {
   const [choixBloc, setChoixBloc] = useState(false);
   const ref = q.trim() ? lireReference(q) : null;
   const theme0 = qInitial ? trouverTheme(qInitial) : null;
+  const themeLie = qInitial && !theme0 ? trouverTheme(qInitial, true) : null;
   // Dans un bloc de livres, seuls les passages clés de ce bloc restent.
   const theme = theme0 && bloc.codes ? { ...theme0, versets: theme0.versets.filter((r) => bloc.codes.includes(lireReference(r)?.code)) } : theme0;
 
@@ -111,6 +114,10 @@ export function Recherche({ q: qInitial = '' }) {
         </section>
       )}
 
+      {themeLie && <a class="carte ligne" href={'#/bible/recherche?q=' + encodeURIComponent(themeLie.nom)} style="margin-top:10px">
+        <span class="ligne__icone"><Icone nom="ampoule" /></span>
+        <span class="ligne__corps"><span class="ligne__desc" style="display:block">Thème proche</span><span class="ligne__titre">{themeLie.nom}</span></span>
+        <Icone nom="chevron" taille={20} /></a>}
       {encours && <p class="verset__attente" style="margin-top:16px">Recherche dans toute la Bible…</p>}
       {res?.erreur && <p class="verset__erreur">{res.erreur}</p>}
       {res && !res.erreur && !encours && (

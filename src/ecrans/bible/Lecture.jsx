@@ -29,6 +29,8 @@ export function allerAuPassage(code, c, v, depuis) {
 }
 
 // Choisir un autre livre ou chapitre (ou taper une référence) sans quitter la lecture.
+import { couleurLivre } from './Blocs.jsx';
+
 function Selecteur({ code, c, fermer }) {
   const [livre, setLivre] = useState(null);
   const [q, setQ] = useState('');
@@ -62,10 +64,10 @@ function Selecteur({ code, c, fermer }) {
             {l.chapitres.map((_, i) => <button class={'carte pastille-chapitre' + (l.code === code && i + 1 === c ? ' pastille-chapitre--ici' : '')} onClick={() => choisir(l.code, i + 1)}>{i + 1}</button>)}
           </div>
         ) : (
-          <div class="grille-livres">
+          <div class="grille-abr">
             {(onglet === 'at' ? LIVRES.slice(0, 39) : LIVRES.slice(39)).map((x) => (
-              <button class={'carte livre' + (x.code === code ? ' livre--ici' : '')} onClick={() => (x.chapitres.length === 1 ? choisir(x.code, 1) : setLivre(x.code))}>
-                <span class="livre__nom">{x.nom}</span><span class="livre__ch">{x.chapitres.length} ch.</span>
+              <button class={'abr' + (x.code === code ? ' abr--ici' : '')} style={{ background: couleurLivre(x.n) }} aria-label={x.nom} onClick={() => (x.chapitres.length === 1 ? choisir(x.code, 1) : setLivre(x.code))}>
+                {x.abr[0][0].toUpperCase() + x.abr[0].slice(1)}
               </button>
             ))}
           </div>
@@ -114,7 +116,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     const p = voisin(code, c, -1), s = voisin(code, c, 1);
     barreLecture.valeur = {
       version, livre: livre?.nom || '', c, prec: !!p, suiv: !!s,
-      ouvrirVersions: () => setVersions(true), ouvrirPassage: () => setChoix(true),
+      ouvrirVersions: () => setVersions(true), ouvrirPassage: () => setChoix(true), chercher: () => aller('bible/recherche'),
       allerPrec: () => p && aller(`bible/lire/${p[0]}/${p[1]}`), allerSuiv: () => s && aller(`bible/lire/${s[0]}/${s[1]}`),
     };
   }, [code, c, version]);

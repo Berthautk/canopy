@@ -66,6 +66,7 @@ export function Entete({ titre }) {
           <button class="entete__btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" /></button>
           <button class="puce-version puce-version--haut" onClick={lecture.ouvrirVersions} aria-label={'Version de la Bible : ' + lecture.version + '. Changer de version'}>{lecture.version} <span aria-hidden="true">▾</span></button>
           <button class="selecteur selecteur--haut" onClick={lecture.ouvrirPassage} aria-label="Choisir un autre livre ou chapitre">{lecture.livre} {lecture.c} <span aria-hidden="true">▾</span></button>
+          <button class="rond rond--haut" onClick={lecture.chercher} aria-label="Rechercher dans la Bible"><Icone nom="recherche" taille={20} /></button>
           <button class="rond rond--haut" disabled={!lecture.prec} onClick={lecture.allerPrec} aria-label="Chapitre précédent"><Icone nom="precedent" taille={20} /></button>
           <button class="rond rond--haut" disabled={!lecture.suiv} onClick={lecture.allerSuiv} aria-label="Chapitre suivant"><Icone nom="chevron" taille={20} /></button>
         </div>

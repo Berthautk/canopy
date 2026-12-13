@@ -431,3 +431,9 @@
 .bloc-tuile--on { box-shadow: inset 0 0 0 4px #F2B722; }
 .bloc-tuile--titre.bloc-tuile--on { background: #FFF1C2; color: #172B49; }
 :root[data-theme='sombre'] .bloc-grille { background: #0E1626; }
+
+/* Sélecteur de livres : abréviations colorées par bloc */
+.grille-abr { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; background: #fff; }
+.abr { min-height: 58px; min-width: 0; padding: 0; border: 0; color: #fff; font: inherit; font-weight: 800; font-size: 1.05rem; }
+.abr--ici { box-shadow: inset 0 0 0 4px #F2B722; }
+:root[data-theme='sombre'] .grille-abr { background: #0E1626; }

@@ -21,6 +21,9 @@ export const BLOCS = [
   { id: 'generales', nom: 'Épîtres générales', sous: 'Hé – Jd', codes: entre(58, 65), couleur: '#A8209C' },
   { id: 'apocalypse', nom: 'Apocalypse', sous: 'Ap', codes: entre(66, 66), couleur: '#B01E52' },
 ];
+// Couleur du livre, d'après son bloc (comme dans le sélecteur de livres).
+const SPECIFIQUES = ['pentateuque', 'historiques', 'poetiques', 'majeurs', 'mineurs', 'evangiles', 'actes', 'paul', 'generales', 'apocalypse'];
+export const couleurLivre = (n) => (BLOCS.find((b) => SPECIFIQUES.includes(b.id) && b.codes.includes(LIVRES[n - 1].code)) || { couleur: '#6B7280' }).couleur;
 export const blocDe = (id) => BLOCS.find((b) => b.id === id) || BLOCS[0];
 
 const CLE = 'yeshaya:bible-bloc';
