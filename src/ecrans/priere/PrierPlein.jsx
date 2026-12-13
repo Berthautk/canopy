@@ -258,6 +258,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
 
 // Fin de prière, d'après la maquette : merci, mes sujets, que faire ensuite.
 function FinPriere({ refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer }) {
+  const [tousSujets, setTousSujets] = useState(false);
   return (
     <div class="prier-plein ps ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
       <header class="ps-tete">
@@ -282,8 +283,9 @@ function FinPriere({ refs = [], id, titre, sujets, fermer, suivant, partage, pri
         {priereFinale && <p class="ps-fin-priere"><em>{priereFinale}</em></p>}
         <div class="ps-fin-titre"><h2>Mes sujets de prière</h2><a class="ps-ajouter" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="ajouter" taille={16} /> Ajouter un sujet</a></div>
         <ul class="ps-fin-sujets">
-          {sujets.map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
+          {(tousSujets ? sujets : sujets.slice(0, 3)).map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
         </ul>
+        {sujets.length > 3 && <button class="ps-fin-tous" onClick={() => setTousSujets(!tousSujets)}>{tousSujets ? 'Voir moins' : `Voir les ${sujets.length} sujets priés`}</button>}
         {refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
         {finExtra}
         <div class="ps-fin-tuiles">

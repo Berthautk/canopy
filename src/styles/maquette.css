@@ -178,7 +178,7 @@
 .ps-sujet--fait .ps-sujet__num { background: #16A34A; border-color: #16A34A; color: #fff; }
 
 /* fin de prière */
-.ps--fin .ps-defile { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 12px; align-content: start; }
+.ps--fin .ps-defile { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: calc(20px + env(safe-area-inset-bottom)); display: grid; grid-template-columns: minmax(0, 1fr); overflow-x: hidden; gap: 12px; align-content: start; }
 .ps-hero--fin { min-height: 170px; }
 .ps-hero--fin > img { width: 70%; object-position: 50% 15%; }
 .ps--fin .ps-defile > :not(.ps-hero) { margin: 0 12px; }
@@ -680,3 +680,4 @@
 .jr-tuiles b { color: var(--titre); font-family: var(--police-titre); font-weight: 800; font-size: .78rem; line-height: 1.15; }
 :root[data-theme='sombre'] .jr-tuiles > *, :root[data-theme='sombre'] .jr-onglets button:not([aria-selected='true']) { background: var(--surface); }
 :root[data-theme='sombre'] .jr-tuiles b, :root[data-theme='sombre'] .jr-nouvelle-carte__tete { color: #fff; }
+.ps-fin-tous { justify-self: center; margin-top: -4px; border: 0; background: none; color: var(--mq-vert); font-weight: 700; font-size: .92rem; text-decoration: underline; padding: 6px 10px; }
