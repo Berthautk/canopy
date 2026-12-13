@@ -397,3 +397,4 @@
 .priere-guidee__progres span { background: linear-gradient(90deg, #F7D56B, #F2B722); }
 .priere-guidee__corps h2 { font-family: var(--police-serif); font-size: 1.6rem; }
 .priere-guidee__ok { background: linear-gradient(#27B36A, #178A4E); }
+.lecteur__fin--priere h2 { margin: 12px 0 0; font-family: var(--police-serif); color: var(--titre); }

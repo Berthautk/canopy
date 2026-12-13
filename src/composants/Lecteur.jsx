@@ -37,7 +37,7 @@ export function cartesAvantLecture({ id, titre, texte, icone = 'lecture', voixCh
 
 // Lecture sur tout l'écran : le texte seul, qui défile, un grand bouton Écouter, rien d'autre.
 // Les enfants portent les attributs data-voix (surlignage) et data-partie (pour retenir où l'on est).
-export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, passer, children }) {
+export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, passer, priere, children }) {
   const corps = useRef(null);
   const v = useSignal(voix);
   const [ratio, setRatio] = useState(0);
@@ -111,11 +111,21 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
 
       <div class="lecteur__corps" ref={corps} onScroll={defiler} data-defile>
         {children}
-        <div class="lecteur__fin">
-          <span class="lecteur__fin-icone"><Icone nom="verifie" taille={34} /></span>
-          <p>Tu es arrivé à la fin de la lecture.</p>
-          <button class="bouton bouton--or lecteur__large" onClick={finir}>{libelleFin}</button>
-        </div>
+        {priere ? (
+          <div class="lecteur__fin lecteur__fin--priere">
+            <span class="lecteur__fin-icone"><Icone nom="priere" taille={34} /></span>
+            <h2>L'enseignement est terminé</h2>
+            <p>Ce que tu viens d'apprendre doit devenir prière. Cherche un endroit calme, mets ton téléphone en mode silencieux, et prépare ton cœur à parler à Dieu.</p>
+            <button class="bouton bouton--or lecteur__large" onClick={priere.ouvrir}>Je me prépare à prier</button>
+            <button class="lien" style="margin-top:10px" onClick={finir}>{libelleFin}</button>
+          </div>
+        ) : (
+          <div class="lecteur__fin">
+            <span class="lecteur__fin-icone"><Icone nom="verifie" taille={34} /></span>
+            <p>Tu es arrivé à la fin de la lecture.</p>
+            <button class="bouton bouton--or lecteur__large" onClick={finir}>{libelleFin}</button>
+          </div>
+        )}
       </div>
 
       <div class="lecteur__bas">

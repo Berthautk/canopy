@@ -9,7 +9,7 @@ import { LienVideo } from '../../composants/LienVideo.jsx';
 import { useEffect, useState, useRef } from 'preact/hooks';
 import { chargerEnseignement } from '../../donnees/contenu.js';
 import { partager } from '../../outils/partage.js';
-import { SujetsACocher, blocsSujets } from '../priere/Veille.jsx';
+import { PrierPlein } from '../priere/PrierPlein.jsx';
 import { compter } from '../../donnees/mesure.js';
 import { marquerOuvert, marquerLu, retenirPartie, lectures } from '../../donnees/lectures.js';
 import { avancer, terminer } from '../../donnees/activites.js';
@@ -49,7 +49,6 @@ function plan(e) {
     ajout(`s${i}`, { texte: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${s.titre}${/[.!?…]$/.test(s.titre) ? '' : '.'}` });
     s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || (b.sous_titre && /[.!?…:;»)]$/.test(b.sous_titre.trim()) ? b.sous_titre : b.sous_titre + '.') }));
   });
-  if (e.sujets?.length) { ajout('sujets', { texte: 'Sujets de prière.' }); blocsSujets(e.sujets).forEach((b) => blocs.push(b)); }
   return { blocs, pos };
 }
 
@@ -71,7 +70,8 @@ export function AvantLecture({ questions, devoir, pl, retour }) {
 export function EnseignementEcrit({ id, ecouter }) {
   const [etat, setEtat] = useState({ chargement: true });
   const [pile, setPile] = useState(false);
-  const [lecture, setLecture] = useState(null);          // { partie, voix } quand la lecture est ouverte
+  const [lecture, setLecture] = useState(null);
+  const [priereOuverte, setPriereOuverte] = useState(false);          // { partie, voix } quand la lecture est ouverte
   const [voixChoisie, setVoixChoisie] = useState(voixLectureAvant);
   const l = useSignal(lectures);
   const [onglet, setOnglet] = useState('contenu');
@@ -79,7 +79,7 @@ export function EnseignementEcrit({ id, ecouter }) {
   const [note, setNote] = useState(() => { try { return localStorage.getItem(cleN) || ''; } catch { return ''; } });
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleN, t); } catch {} };
   useEffect(() => {
-    let actif = true; setEtat({ chargement: true }); setPile(false); setLecture(null);
+    let actif = true; setEtat({ chargement: true }); setPile(false); setLecture(null); setPriereOuverte(false);
     chargerEnseignement(id).then((e) => actif && setEtat({ e })).catch(() => actif && setEtat({ erreur: true }));
     return () => { actif = false; };
   }, [id]);
@@ -168,7 +168,6 @@ export function EnseignementEcrit({ id, ecouter }) {
             <a class="bouton bouton--contour bouton--petit" href="#/priere/journal?nouveau=1">Noter mes réponses dans mon journal</a>
           </section>
         )}
-        {e.prieres_liees?.length > 0 && <PrieresLiees liens={e.prieres_liees} />}
         {e.ressources?.length > 0 && <Ressources items={e.ressources} />}
         {pl && (
           <section class="carte bloc suite-ens">
@@ -188,8 +187,10 @@ export function EnseignementEcrit({ id, ecouter }) {
         cartes={cartesAvantLecture({ id, titre: e.titre, icone: 'grandir', voixChoisie, choisirVoix: setVoixChoisie, ouvrir,
           texte: e.objectifs?.length ? 'Tu vas apprendre : ' + listeObjectifs(e.objectifs) + '.' : e.resume })} />}
 
+      {priereOuverte && e.sujets?.length > 0 && <PrierPlein id={'ens-' + id} titre={'Prière : ' + e.titre} sujets={e.sujets} appel="L'enseignement est terminé. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPriereOuverte(false)} retour="Revenir à l'enseignement" />}
       {lecture && (
-        <LecteurConcentre id={id} titre={e.titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} finir={finir} surBas={() => { marquerLu(id); terminer('ens-' + id); }}
+        <LecteurConcentre id={id} titre={e.titre} blocs={blocs} depart={lecture} nbParties={nb}
+          priere={e.sujets?.length ? { ouvrir: () => { finir(); setPriereOuverte(true); } } : undefined} fermer={() => setLecture(null)} finir={finir} surBas={() => { marquerLu(id); terminer('ens-' + id); }}
           libelleFin={e.questions?.length ? 'J\'ai fini : répondre aux questions' : "J'ai fini de lire"}
           surPartie={(n, ratio) => { retenirPartie(id, n); avancer({ cle: 'ens-' + id, type: 'enseignement', titre: e.titre, lien: '#/grandir/enseignement/' + id, fraction: ratio, libelle: `partie ${n} sur ${nb}` }); }}>
           <h1 class="lecteur__grand-titre" {...va(pos.titre)}>{e.titre}</h1>
@@ -215,7 +216,6 @@ export function EnseignementEcrit({ id, ecouter }) {
               })}
             </section>
           ))}
-          {e.sujets?.length > 0 && <><h2 class="titre-section" {...va(pos.sujets)}>Sujets de prière</h2><SujetsACocher sujets={e.sujets} voixId={id} debut={pos.sujets + 1} /></>}
         </LecteurConcentre>
       )}
     </div>

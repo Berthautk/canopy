@@ -341,7 +341,7 @@ export function ThemePriere({ id, guide }) {
       {etapes.length > 1 && <PlanTheme etapes={etapes} />}
       {p.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
 
-      {aLecon && <section id="t-comprendre" class="theme-etape">{lecon ? <LeconPriere id={id} l={lecon} titre={p.titre} /> : <p class="verset__attente">Chargement de l'enseignement…</p>}
+      {aLecon && <section id="t-comprendre" class="theme-etape">{lecon ? <LeconPriere id={id} l={lecon} titre={p.titre} lancer={() => setPriere({})} /> : <p class="verset__attente">Chargement de l'enseignement…</p>}
         {p.enseignement_lie && <MessageLie id={p.enseignement_lie} />}</section>}
       {!aLecon && comprendre && (
         <section id="t-comprendre" class="theme-etape">
@@ -451,7 +451,7 @@ function planLecon(l, titre) {
   if (l.appel) ajout('appel', { texte: l.appel });
   return { blocs, pos };
 }
-function LeconPriere({ id, l, titre }) {
+function LeconPriere({ id, l, titre, lancer }) {
   const vid = id + '-lecon';
   const va = useVoixActive(vid);
   const [pile, setPile] = useState(false);
@@ -476,7 +476,8 @@ function LeconPriere({ id, l, titre }) {
           texte: l.objectifs?.length ? 'Tu vas apprendre : ' + listeObjectifs(l.objectifs) + '. Ensuite, tu prieras.' : 'Lis l\'enseignement, puis passe à la prière.' })} />}
       {lecture && (
         <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} libelleFin="J'ai fini : passer à la prière"
-          passer={() => { effacerProgres('lecture:' + vid); setLecture(null); setTimeout(() => document.getElementById('t-prier')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}
+          passer={lancer ? () => { effacerProgres('lecture:' + vid); setLecture(null); lancer(); } : undefined}
+          priere={lancer ? { ouvrir: () => { effacerProgres('lecture:' + vid); setLecture(null); lancer(); } } : undefined}
           finir={() => { effacerProgres('lecture:' + vid); setLecture(null); setTimeout(() => document.getElementById('t-prier')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}>
           <h1 class="lecteur__grand-titre">{titre}</h1>
           {l.objectifs?.length > 0 && (
