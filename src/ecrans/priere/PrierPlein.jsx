@@ -47,7 +47,8 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
   useEffect(() => () => arreterVoix(), []);
 
   if (phase === 'cartes') {
-    const minutes = (r) => (r ? ` · environ ${Math.max(1, Math.round((total * (r + 15)) / 60))} min en tout` : '');
+    const duree = (m) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''}`);
+    const minutes = (r) => (r ? ` · environ ${duree(Math.max(1, Math.round((total * (r + 15)) / 60)))} en tout` : '');
     const choisirR = (n) => { setRythme(n); garder('yeshaya:pause-priere', n); };
     const choisirV = (oui) => { setAvecVoix(oui); garder('yeshaya:voix-priere', oui); };
     const lancer = (i) => { setDepart(i); setPhase('prier'); };

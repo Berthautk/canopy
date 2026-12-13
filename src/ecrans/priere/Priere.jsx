@@ -1,6 +1,6 @@
 import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
-import { useState, useEffect } from 'preact/hooks';
+import { useState, useEffect, useRef } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { CarteVerset, usePassage, cheminLire } from '../../composants/Verset.jsx';
 import { ecrireReference } from '../../bible/references.js';
@@ -107,7 +107,7 @@ export function Priere({ section = null }) {
       <h2 class="titre-section" id="p-themes">Tous les sujets de prière</h2>
       <p class="ligne__desc" style="margin:-4px 4px 8px">Rangés par besoin. Touche un besoin pour voir ses sujets.</p>
       {BESOINS.map((bs) => {
-        const liste = prieresDu(bs), c = bs.id, deplie = ouvert === c || liste.length <= 2;
+        const liste = prieresDu(bs), c = bs.id, deplie = ouvert === c;
         return (
           <section class="categorie-priere">
             <button class="categorie-priere__tete" aria-expanded={deplie} onClick={() => setOuvert(ouvert === c ? null : c)}>
@@ -484,19 +484,20 @@ function LeconPriere({ id, l, titre }) {
 // Plan collant d'une fiche : l'étape où l'on se trouve (Enseignement ou Prière) est en surbrillance.
 function PlanTheme({ etapes }) {
   const [actif, setActif] = useState(etapes[0][0]);
+  const verrou = useRef(0);
   useEffect(() => {
     const maj = () => {
-      const haut = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--haut-entete')) || 0) + 90;
+      if (Date.now() < verrou.current) return;
+      const ligne = innerHeight * 0.45;
       let a = etapes[0][0];
-      for (const [ancre] of etapes) { const el = document.getElementById(ancre); if (el && el.getBoundingClientRect().top <= haut) a = ancre; }
-      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) a = etapes[etapes.length - 1][0];
+      for (const [ancre] of etapes) { const el = document.getElementById(ancre); if (el && el.getBoundingClientRect().top <= ligne) a = ancre; }
       setActif(a);
     };
     maj();
     addEventListener('scroll', maj, { passive: true });
     return () => removeEventListener('scroll', maj);
   }, [etapes.map((e) => e[0]).join()]);
-  const allerA = (ancre) => { setActif(ancre); document.getElementById(ancre)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  const allerA = (ancre) => { verrou.current = Date.now() + 900; setActif(ancre); document.getElementById(ancre)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   return (
     <nav class="theme-plan" aria-label="Plan de la page">
       {etapes.map(([ancre, nom], k) => <button class={'theme-plan__pas' + (actif === ancre ? ' theme-plan__pas--actif' : '')} aria-current={actif === ancre ? 'step' : undefined} onClick={() => allerA(ancre)}><b>{k + 1}</b> {nom}</button>)}

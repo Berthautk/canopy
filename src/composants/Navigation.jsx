@@ -85,6 +85,7 @@ const debut = (chemin, r) => chemin === r || chemin.startsWith(r + '/') || chemi
 export function rubriqueDe(chemin, onglet) {
   const t = RUBRIQUES[onglet]; if (!t) return null;
   // Un enseignement allume la rubrique de son niveau (Fondations, Maturité…), pas « Par niveau ».
+  if (chemin.startsWith('grandir/serie/')) chemin = 'grandir/niveau/' + chemin.split('/')[2];
   if (chemin.startsWith('grandir/enseignement/')) { const n = numeroEns(chemin.slice(21).split('?')[0]); if (n) chemin = 'grandir/niveau/' + n.niv; }
   let meilleur = null, long = -1;
   for (const s of t.subs) for (const r of [s[4], ...s[5]]) {
@@ -174,11 +175,15 @@ export function BarreOnglets({ actif }) {
   useLayoutEffect(() => { if (ligne.current) ligne.current.scrollLeft = 0; setEtat((e) => e === 'cache' ? 'cache' : 'ligne'); }, [onglet]);
   // Rubrique choisie plus loin dans la barre : on la ramène dans l'écran.
   useEffect(() => {
-    const l = ligne.current; if (!l) return;
-    const on = l.querySelector('[aria-current="page"]'); if (!on) return;
-    if (on === l.firstElementChild) { l.scrollLeft = 0; return; }
-    const a = on.offsetLeft, z = a + on.offsetWidth;
-    if (a < l.scrollLeft || z > l.scrollLeft + l.clientWidth) l.scrollTo({ left: Math.max(0, a - 24), behavior: 'smooth' });
+    const ramener = () => {
+      const l = ligne.current; if (!l) return;
+      const on = l.querySelector('[aria-current="page"]'); if (!on) return;
+      if (on === l.firstElementChild) { l.scrollLeft = 0; return; }
+      const a = on.getBoundingClientRect().left - l.getBoundingClientRect().left + l.scrollLeft, z = a + on.offsetWidth;
+      if (a < l.scrollLeft || z > l.scrollLeft + l.clientWidth - 8) l.scrollTo({ left: Math.max(0, a - 24), behavior: 'smooth' });
+    };
+    const t = setTimeout(ramener, 120);
+    return () => clearTimeout(t);
   }, [allumee, onglet]);
 
   // Tirer la petite barre vers le haut (tout voir) ou vers le bas (la cacher).
