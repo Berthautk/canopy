@@ -211,8 +211,8 @@ export function Publier({ mdp }) {
   const liste = etat.liste || [];
   return (
     <div>
-      <div class="verset__actions" style="margin-top:10px">
-        <button class="bouton bouton--plein" onClick={() => setForm({ genre: 'temoignage' })}><Icone nom="plus" taille={18} /> Nouveau témoignage</button>
+      <div class="admin-nouveau">
+        <button class="bouton bouton--plein" onClick={() => setForm({ genre: 'temoignage' })}><Icone nom="radio" taille={18} /> Nouveau témoignage</button>
         <button class="bouton bouton--contour" onClick={() => setForm({ genre: 'annonce' })}><Icone nom="annonce" taille={18} /> Nouvelle annonce</button>
       </div>
       <p class="ligne__desc" style="margin:8px 4px">Une vidéo reste sur YouTube (même « non répertoriée ») : Yeshaya garde seulement le lien. Photos, audios et textes sont gardés dans la base gratuite de Yeshaya.</p>
