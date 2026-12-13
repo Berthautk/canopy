@@ -656,3 +656,27 @@
 @media (max-width: 380px) { .ps-sujets-bandeau { flex-wrap: wrap; } .ps-sujets-bandeau__btn { width: 100%; justify-content: center; } }
 .ps-fin-verset-titre { margin: 16px 4px 0; font-family: var(--police-titre); font-weight: 800; font-size: 1.2rem; color: var(--titre); }
 :root[data-theme='sombre'] .ps-fin-verset-titre { color: #fff; }
+
+/* Journal spirituel (maquette 12) */
+.jr-hero { position: relative; }
+.jr-hero:has(.nc-hero__retour) .jr-hero__texte { padding-top: 54px; }
+.jr-onglets { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 12px -12px 0; padding: 2px 12px 6px; }
+.jr-onglets::-webkit-scrollbar { display: none; }
+.jr-onglets button { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--bord); background: var(--surface); color: var(--titre); font-weight: 700; font-size: .9rem; box-shadow: 0 2px 6px rgba(23, 43, 73, .08); }
+.jr-onglets button svg { color: #1F8A5B; }
+.jr-onglets button[aria-selected='true'] { background: linear-gradient(#F9D56A, #F2B722); border-color: transparent; color: #2b1a05; }
+.jr-onglets button[aria-selected='true'] svg { color: #2b1a05; }
+.jr-nouvelle-carte { margin-top: 12px; padding: 14px; border-radius: 20px; background: var(--surface); box-shadow: 0 2px 12px rgba(23, 43, 73, .12); display: grid; gap: 10px; }
+.jr-nouvelle-carte__tete { display: flex; align-items: center; gap: 8px; color: var(--titre); }
+.jr-nouvelle-carte__tete svg { color: #C9962E; }
+.jr-nouvelle-carte__tete b { flex: 1; font-family: var(--police-titre); font-weight: 800; font-size: 1.2rem; }
+.jr-nouvelle-carte__tete small { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: var(--surface-2); color: var(--texte); font-size: .8rem; }
+.jr-nouvelle-carte textarea { padding: 12px; border-radius: 14px; font-style: italic; min-height: 84px; }
+.jr-enregistrer { justify-self: end; display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; background: linear-gradient(#F9D56A, #F2B722); color: #2b1a05; font-weight: 800; font-size: 1rem; }
+.jr-enregistrer:disabled { opacity: .55; }
+.jr #jr-liste { margin-top: 14px; }
+.jr-tuiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 16px; }
+.jr-tuiles > * { display: grid; justify-items: center; align-content: center; gap: 6px; min-height: 104px; padding: 10px 4px; border: 1px solid var(--bord); border-radius: 16px; background: var(--mq-creme, #FFF8EA); color: #C9962E; text-align: center; box-shadow: 0 2px 8px rgba(23, 43, 73, .08); }
+.jr-tuiles b { color: var(--titre); font-family: var(--police-titre); font-weight: 800; font-size: .78rem; line-height: 1.15; }
+:root[data-theme='sombre'] .jr-tuiles > *, :root[data-theme='sombre'] .jr-onglets button:not([aria-selected='true']) { background: var(--surface); }
+:root[data-theme='sombre'] .jr-tuiles b, :root[data-theme='sombre'] .jr-nouvelle-carte__tete { color: #fff; }

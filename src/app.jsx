@@ -113,7 +113,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'pour-quelqu-un') return c === 'jour' ? 'Prier pour un proche · Jour ' + arguments[0][3] : 'Prier pour un proche';
   if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return 'Nuit de prière';
   if (a === 'priere' && b === 'maintenant') return 'Prier maintenant';
-  if (a === 'priere' && b === 'journal') return 'Mon journal de prière';
+  if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
   if (a === 'priere' && b === 'theme') return PRIERES.find((x) => x.id === c)?.nom_court ?? PRIERES.find((x) => x.id === c)?.titre ?? 'Prière';
   if (a === 'priere' && b === 'veille') return VEILLES.find((x) => x.id === 'veille-' + c)?.titre ?? 'Prier';
   if (a === 'priere' && b === 'combat') return 'Combat spirituel';
