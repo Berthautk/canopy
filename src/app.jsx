@@ -5,6 +5,7 @@ import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
 import { Accueil } from './ecrans/Accueil.jsx';
 import { Plus } from './ecrans/Plus.jsx';
+import { Publications } from './ecrans/Publications.jsx';
 import { Nouveautes } from './ecrans/Nouveautes.jsx';
 import { Parametres } from './ecrans/Parametres.jsx';
 import { APropos } from './ecrans/APropos.jsx';
@@ -86,6 +87,8 @@ function titre([a, b, c, d]) {
   if (a === 'parametres') return "Paramètres de l'application";
   if (a === 'a-propos') return 'À propos de Yeshaya';
   if (a === 'nouveautes') return 'Nouveautés';
+  if (a === 'temoignages') return b ? 'Témoignage' : 'Témoignages';
+  if (a === 'annonces') return b ? 'Annonce' : 'Annonces';
   if (a === 'admin') return 'Espace administrateur';
   if (a === 'plus') return 'Mon espace';
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
@@ -144,6 +147,8 @@ function Ecran({ r }) {
   if (a === 'accueil') return <Accueil />;
   if (a === 'plus') return <Plus />;
   if (a === 'nouveautes') return <Nouveautes />;
+  if (a === 'temoignages') return <Publications genre="temoignage" id={b} key={'t' + (b || '')} />;
+  if (a === 'annonces') return <Publications genre="annonce" id={b} key={'a' + (b || '')} />;
   if (a === 'fidelite') return <Fidelite />;
   if (a === 'parametres') return <Parametres />;
   if (a === 'admin') return <Admin />;

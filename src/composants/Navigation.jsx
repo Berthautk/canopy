@@ -16,6 +16,8 @@ export const RUBRIQUES = {
     ['chemin', 'Mon chemin', 'cible', 'Mes 10 minutes avec Dieu et ma leçon du jour', 'accueil', [], '.mon-chemin'],
     ['fid', 'Ma fidélité', 'flamme', 'Ma série de jours, ce que j\'ai commencé et terminé', 'fidelite', []],
     ['equi', 'Mon équilibre', 'calendrier', 'Mon rythme de prière, de Parole et de méditation, avec rappels', 'equilibre', []],
+    ['temoins', 'Témoignages', 'radio', 'Des vies changées, en vidéo, en audio ou par écrit', 'temoignages', []],
+    ['annonces', 'Annonces', 'annonce', 'Les nouvelles et les rendez-vous de l\'équipe', 'annonces', []],
     ['nouv', 'Nouveautés', 'cloche', 'Ce qui vient d\'arriver dans Yeshaya', 'nouveautes', []],
   ] },
   priere: { libelle: 'Prière', icone: 'priere', route: 'priere', subs: [

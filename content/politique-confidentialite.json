@@ -1,7 +1,7 @@
 {
- "version": 4,
+ "version": 5,
  "version_consentement": 3,
- "date": "2 décembre 2026",
+ "date": "13 décembre 2026",
  "contact": "yeshaya61@gmail.com",
  "resume": [
   "Yeshaya est gratuit, sans publicité et sans compte. Votre profil, votre journal, vos notes et votre progression restent sur votre téléphone.",
@@ -59,7 +59,8 @@
    [
     "L'application, les statistiques et les demandes de prière sont hébergées par Cloudflare, qui agit comme sous-traitant. Pour acheminer les données et protéger le service, ses serveurs traitent techniquement l'adresse IP de connexion ; nous ne l'enregistrons ni dans les statistiques, ni avec les demandes de prière, ni avec les carnets de suivi. Pour empêcher les envois abusifs et la devinette des codes et du mot de passe, le serveur garde pendant 24 heures au maximum un simple compteur d'essais rattaché à une empreinte irréversible (SHA-256) de l'adresse IP. Cette empreinte ne permet ni de retrouver l'adresse, ni de savoir ce qui a été lu ou écrit ; elle n'est jamais rapprochée des statistiques, des demandes de prière ni des carnets.",
     "Les serveurs de Cloudflare peuvent se trouver en dehors de votre pays, notamment aux États-Unis ; ces transferts sont encadrés par les garanties prévues par la loi (clauses contractuelles types de la Commission européenne et cadre de protection des données UE–États-Unis).",
-    "Les fichiers audio sont servis par GitHub Pages, qui traite techniquement l'adresse IP pour les transmettre ; aucune donnée personnelle ne lui est envoyée par l'application."
+    "Les fichiers audio sont servis par GitHub Pages, qui traite techniquement l'adresse IP pour les transmettre ; aucune donnée personnelle ne lui est envoyée par l'application.",
+    "Les vidéos de témoignages publiées par l'équipe sont hébergées par YouTube (Google). Quand une vidéo apparaît, sa miniature est chargée depuis YouTube ; le lecteur, en mode « confidentialité renforcée », ne se charge que si vous touchez le bouton de lecture. YouTube traite alors votre adresse IP selon ses propres règles ; l'application ne lui envoie aucune autre donnée."
    ]
   ],
   [

@@ -1,3 +1,4 @@
+import { NouvellesAccueil } from './Publications.jsx';
 import { useEffect, useState } from 'preact/hooks';
 import { activites, enCours, fidelite, detailFidelite } from '../donnees/activites.js';
 import { LigneReprise } from './Fidelite.jsx';
@@ -405,6 +406,8 @@ export function Accueil() {
       <MonChemin />
 
       <Aujourdhui />
+
+      <NouvellesAccueil />
 
       {aDesReprises ? <Reprises /> : <ProchaineEtape reprendre={reprendre} />}
 

@@ -2,6 +2,7 @@ import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../composants/Icone.jsx';
 import { partager, copier } from '../outils/partage.js';
 import { notifier } from '../composants/Notification.jsx';
+import { Publier } from './admin/Publier.jsx';
 import { ENSEIGNEMENTS, PRIERES, VEILLES, COMBAT, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES } from '../donnees/contenu.js';
 
 // Espace administrateur : lecture des statistiques anonymes (mot de passe défini dans Cloudflare).
@@ -44,6 +45,8 @@ export function Admin() {
   const [mdp, setMdp] = useState(() => { try { return sessionStorage.getItem('yeshaya:admin') || ''; } catch { return ''; } });
   const [jours, setJours] = useState(30);
   const [etat, setEtat] = useState({ charge: false });
+  const [onglet, setOnglet] = useState(() => { try { return sessionStorage.getItem('yeshaya:admin-onglet') || 'publier'; } catch { return 'publier'; } });
+  const changerOnglet = (o) => { setOnglet(o); try { sessionStorage.setItem('yeshaya:admin-onglet', o); } catch {} window.scrollTo(0, 0); };
 
   async function charger(m = mdp, silencieux = false) {
     if (!silencieux) setEtat({ charge: true });
@@ -64,10 +67,10 @@ export function Admin() {
     <div class="page">
       <section class="carte bloc">
         <h3><span class="ligne__icone"><Icone nom="cadenas" /></span> Espace administrateur</h3>
-        <p class="ligne__desc">Statistiques anonymes envoyées par les utilisateurs qui l'ont accepté : aucun nom, aucun contact, aucun pays.</p>
+        <p class="ligne__desc">Publier des témoignages et des annonces, lire les demandes de prière, voir les chiffres de l'application.</p>
         <form onSubmit={(e) => { e.preventDefault(); charger(); }}>
           <input class="champ" type="password" autocomplete="current-password" placeholder="Mot de passe" value={mdp} onInput={(e) => setMdp(e.currentTarget.value)} />
-          <button class="bouton bouton--plein" style="width:100%;margin-top:10px" disabled={!mdp || etat.charge}>{etat.charge ? 'Chargement…' : 'Voir les statistiques'}</button>
+          <button class="bouton bouton--plein" style="width:100%;margin-top:10px" disabled={!mdp || etat.charge}>{etat.charge ? 'Chargement…' : 'Entrer'}</button>
         </form>
         {etat.erreur && <p class="ligne__desc" style="color:var(--rouge, #b3261e);margin-top:8px">{etat.erreur}</p>}
       </section>
@@ -75,6 +78,7 @@ export function Admin() {
   );
 
   const L = etat.lignes;
+  const nouvelles = (etat.requetes || []).filter((r) => !r.lu).length;
   const total = (f) => L.filter((l) => f(l.cle)).reduce((s, l) => s + l.n, 0);
   const parCle = (prefixe) => {
     const m = {}; for (const l of L) if (l.cle.startsWith(prefixe + ':')) { const k = l.cle.slice(prefixe.length + 1); m[k] = (m[k] || 0) + l.n; }
@@ -116,6 +120,19 @@ export function Admin() {
 
   return (
     <div class="page admin">
+      <div class="segments admin-onglets" role="group" aria-label="Rubriques de l'administration">
+        {[['publier', 'Publier'], ['demandes', 'Demandes' + (nouvelles ? ' (' + nouvelles + ')' : '')], ['chiffres', 'Chiffres'], ['plus', 'Plus']].map(([k, t]) => <button aria-pressed={onglet === k} onClick={() => changerOnglet(k)}>{t}</button>)}
+      </div>
+      <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(actifsParJour[aujourdhui] || 0)}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>
+      {onglet === 'publier' && <Publier mdp={mdp} />}
+      {onglet === 'demandes' && <Requetes liste={etat.requetes} mdp={mdp} recharger={() => charger()} />}
+      {onglet === 'plus' && <>
+        <CetAppareil />
+        <section class="carte bloc"><h3>Quitter l'espace administrateur</h3>
+          <p class="ligne__desc">Sur un téléphone partagé, sors toujours de l'espace administrateur.</p>
+          <button class="bouton bouton--contour" onClick={() => { try { sessionStorage.removeItem('yeshaya:admin'); } catch {} setMdp(''); setEtat({ charge: false }); }}>Se déconnecter</button></section>
+      </>}
+      {onglet === 'chiffres' && <>
       <div class="segments" role="group" aria-label="Période" style="margin-top:12px">
         {[7, 30, 90, 365].map((j) => <button aria-pressed={jours === j} onClick={() => setJours(j)}>{j} j</button>)}
       </div>
@@ -131,7 +148,6 @@ export function Admin() {
         <p class="admin__ligne"><span>Téléphones qui ont ouvert Yeshaya</span><b>{nombre(etat.debut.appareils)}</b></p>
         {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
       </section>}
-      <CetAppareil />
       <div class="admin__actions carte bloc">
         <h3>Envoyer ce rapport</h3>
         <p class="ligne__desc">Tout ce que tu vois ici, en un seul texte, pour me l'envoyer sans captures.</p>
@@ -181,8 +197,8 @@ export function Admin() {
         <div class="admin__jours">{jourListe.map(([j, o]) => <span title={`${j} : ${o.v} ouvertures, ${o.d} décisions`} style={{ height: Math.max(4, (o.v / maxJour) * 100) + '%' }}>{o.d > 0 && <em />}</span>)}</div></section>}
       {TYPES.map(([t, libelle, liste]) => { const l = t.startsWith('etape-') ? parCle(t).sort((a, b) => +a[0].slice(2) - +b[0].slice(2)) : parCle(t); return l.length > 0 && (
         <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % du parcours atteint' : nomDe(liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
-      <Requetes liste={etat.requetes} mdp={mdp} recharger={() => charger()} />
-      <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => charger()}><Icone nom="rejouer" taille={18} /> Actualiser</button>
+      </>}
+      {onglet !== 'publier' && <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => charger()}><Icone nom="rejouer" taille={18} /> Actualiser</button>}
     </div>
   );
 }
@@ -193,6 +209,7 @@ function Requetes({ liste = [], mdp, recharger }) {
   return (
     <>
       <h2 class="titre-section">Demandes de prière ({nonLues} nouvelle{nonLues > 1 ? 's' : ''})</h2>
+      <p class="ligne__desc" style="margin:0 4px 8px">Envoyées depuis « Demander la prière ». Elles s'effacent toutes seules après 12 mois.</p>
       {!liste.length && <p class="ligne__desc">Aucune demande pour le moment.</p>}
       {liste.map((r) => (
         <section class={'carte bloc requete' + (r.lu ? ' requete--lue' : '')}>
