@@ -36,11 +36,11 @@
 
 /* bannière des enseignements du jour */
 .mq .carrousel { margin: 0 -12px; }
-.mq .diapo { aspect-ratio: 2.05 / 1; border-radius: 22px; }
+.mq .diapo { aspect-ratio: 2.6 / 1; border-radius: 22px; }
 .mq .diapo::after { background: linear-gradient(100deg, rgba(60, 20, 20, .72) 0%, rgba(60, 30, 20, .35) 55%, rgba(0, 0, 0, .06) 100%); }
 .mq .diapo__texte { left: 16px; right: 16px; top: 12px; bottom: 12px; align-content: end; gap: 4px; }
 .mq .diapo__etiquette { background: #FFE9A8; color: #172B49; text-transform: none; font-size: .78rem; letter-spacing: 0; padding: 4px 11px; }
-.mq .diapo__texte b { font-size: 1.45rem; line-height: 1.12; -webkit-line-clamp: 2; }
+.mq .diapo__texte b { font-size: 1.3rem; line-height: 1.12; -webkit-line-clamp: 2; }
 .mq .diapo__texte > span:last-child { color: #fff; font-size: .85rem; -webkit-line-clamp: 1; }
 .diapo__badge { position: absolute; top: 0; right: 0; padding: 4px 11px; border-radius: 999px; background: #FFE9A8; color: #172B49; font-weight: 700; font-size: .78rem; }
 .mq .carrousel__points { margin-top: 8px; }
@@ -644,3 +644,15 @@
 .cat-encours__go { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; border-radius: 999px; background: linear-gradient(#F9D56A, #F2B722); color: #2b1a05; font-weight: 800; }
 :root[data-theme='sombre'] .cat-theme { background: var(--surface); }
 :root[data-theme='sombre'] .cat-theme__txt b, :root[data-theme='sombre'] .cat-encours { color: #fff; }
+
+/* Séance de prière : verset et bandeau « Mes sujets de prière » (maquette 13), verset de fin (maquette 11) */
+.ps .cite { margin-top: 12px; }
+.ps-liste .cite + .cite { margin-top: 10px; }
+.ps-sujets-bandeau { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 14px; border-radius: 20px; background: linear-gradient(120deg, #0F5A4C, #157A66); color: #fff; }
+.ps-sujets-bandeau > span:nth-child(2) { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.ps-sujets-bandeau b { font-family: var(--police-titre); font-weight: 800; font-size: 1.1rem; }
+.ps-sujets-bandeau small { opacity: .9; font-size: .85rem; }
+.ps-sujets-bandeau__btn { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 0 14px; border-radius: 999px; background: linear-gradient(#F9D56A, #F2B722); color: #2b1a05; font-weight: 800; font-size: .9rem; }
+@media (max-width: 380px) { .ps-sujets-bandeau { flex-wrap: wrap; } .ps-sujets-bandeau__btn { width: 100%; justify-content: center; } }
+.ps-fin-verset-titre { margin: 16px 4px 0; font-family: var(--police-titre); font-weight: 800; font-size: 1.2rem; color: var(--titre); }
+:root[data-theme='sombre'] .ps-fin-verset-titre { color: #fff; }
