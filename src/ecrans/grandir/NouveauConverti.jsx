@@ -89,18 +89,50 @@ export function Parcours({ id, jour }) {
   if (jour) return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} />;
   const total = cfg.total(), pct = Math.round((faits.length / total) * 100);
   const prochain = Array.from({ length: total }, (_, i) => i + 1).find((n) => !faits.includes(n));
+  const jourProchain = prochain && cfg.liste().find((j) => j.jour === prochain);
+  const suivantes = prochain ? cfg.liste().filter((j) => j.jour > prochain && !faits.includes(j.jour)).slice(0, 3) : [];
   return (
-    <div class="page">
-      <div class="bandeau-titre"><img src={cfg.image} alt="" /><div><h2>{cfg.titre}</h2><p>{cfg.sousTitre}</p></div></div>
-      <section class="carte bloc">
-        <div class="progression-tete"><span class="ligne__titre">Ma progression</span><span class="ligne__desc">{faits.length} / {total} ({pct} %)</span></div>
-        <div class="progression progression--fine"><span style={{ width: pct + '%' }} /></div>
-        {prochain && cfg.liste().find((j) => j.jour === prochain) && (
-          <a class="bouton bouton--or" href={`#/grandir/${id}/${prochain}`} style="margin-top:10px">
-            {faits.length ? 'Reprendre' : 'Commencer'} : {cfg.unite.toLowerCase()} {prochain}</a>
-        )}
-        {!prochain && cfg.suite && <a class="bouton bouton--or" href={'#/' + cfg.suite.lien} style="margin-top:10px">{cfg.suite.texte}</a>}
+    <div class="page nc">
+      <section class="nc-hero">
+        <img src={cfg.image} alt="" />
+        <div class="nc-hero__texte">
+          <span class="en-chip">{id === 'nouveau-converti' ? 'Nouveau converti' : 'Parcours'}</span>
+          <h1>{cfg.titre}</h1>
+          <p>{cfg.sousTitre}</p>
+        </div>
       </section>
+      <section class="nc-prog">
+        <span class="nc-prog__ic"><Icone nom="calendrier" taille={26} /></span>
+        <div class="ligne__corps">
+          <b>Mon parcours : {prochain ? `${cfg.unite} ${prochain} sur ${total}` : `terminé (${total} sur ${total})`}</b>
+          <div class="nc-prog__ligne"><div class="progression progression--fine"><span style={{ width: pct + '%' }} /></div><i>{pct} %</i></div>
+        </div>
+      </section>
+      {prochain && jourProchain && <>
+        <h2 class="en-titre">Aujourd'hui : {cfg.unite} {prochain}</h2>
+        <a class="nc-jour" href={`#/grandir/${id}/${prochain}`}>
+          <img src={jourProchain.image || cfg.image} alt="" loading="lazy" />
+          <span class="nc-jour__corps">
+            <span class="pastille pastille--or pastille--mini">{cfg.unite} {prochain}</span>
+            <b>{jourProchain.titre}</b>
+            {jourProchain.objectifs?.[0] && <small>{jourProchain.objectifs[0]}</small>}
+            <span class="nc-jour__go"><Icone nom="lecture" taille={18} /> {faits.length ? 'Reprendre' : 'Commencer'}</span>
+          </span>
+        </a>
+      </>}
+      {!prochain && cfg.suite && <a class="bouton bouton--or" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
+      {suivantes.length > 0 && <>
+        <h2 class="en-titre">Les prochaines étapes</h2>
+        <div class="nc-suivantes">
+          {suivantes.map((j) => (
+            <a href={`#/grandir/${id}/${j.jour}`}>
+              <img src={j.image || cfg.image} alt="" loading="lazy" />
+              <span class="pastille pastille--or pastille--mini">{cfg.unite} {j.jour}</span>
+              <b>{j.titre}</b>
+              <Icone nom="chevron" taille={18} />
+            </a>))}
+        </div>
+      </>}
       {prochain && <RappelParcours id={id} />}
       <details class="carte bloc conseil-parcours">
         <summary><Icone nom="ampoule" taille={18} /> Comment profiter de ce parcours</summary>
@@ -115,6 +147,7 @@ export function Parcours({ id, jour }) {
         </ol>
         <p class="ligne__desc">Toutes les leçons sont ouvertes. L'ordre conseillé est le meilleur pour bâtir solidement, mais tu peux revenir sur une leçon quand tu veux.</p>
       </details>
+      <h2 class="en-titre" id="tout-le-parcours">Tout le parcours</h2>
       <ol class="jours">
         {Array.from({ length: total }, (_, i) => i + 1).map((n) => {
           const j = cfg.liste().find((x) => x.jour === n), fait = faits.includes(n);
@@ -193,19 +226,20 @@ function Etape({ cfg, id, n, faits, decision }) {
   );
   const r = repriseLecture(vid);
   return (
-    <div class="page">
-      <div class="theme-hero"><img src={j.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{place ? `${place.niveau.nom} · ENS${place.suite[place.i].num}` : `${cfg.unite} ${n} sur ${total}`}</span><h2>{j.titre}</h2></div></div>
+    <div class="page enseignement-ecrit">
+      <div class="en-hero"><img src={j.image} alt="" />
+        <div class="en-hero__texte">
+          <span class="en-chip">{place ? `${place.niveau.nom} · ENS${place.suite[place.i].num}` : `${cfg.unite} ${n} sur ${total}`}</span>
+          <h1>{j.titre}</h1>
+          {j.objectifs?.length > 0 && <p>{j.objectifs[0]}</p>}
+        </div>
+        <div class="en-lecteur">
+          <button class="en-play" onClick={() => setPile(true)} aria-label={r ? 'Continuer la lecture' : fait ? 'Relire' : 'Lire'}><Icone nom={r ? 'rejouer' : 'lecture'} taille={26} /></button>
+          <div class="en-barre"><span style={{ width: (fait ? 100 : r?.partie ? Math.min(100, (r.partie / Math.max(1, nbPoints)) * 100) : 0) + '%' }} /></div>
+          <span class="en-temps">{fait ? 'Terminé' : r?.partie >= 2 ? `${r.partie}/${nbPoints}` : 'À lire ou écouter'}</span>
+        </div>
+      </div>
       {j.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      {j.objectifs?.length > 0 && <p class="veille__theme">{j.objectifs[0]}</p>}
-      <button class="carte ouvrir-lecture" onClick={() => setPile(true)}>
-        <span class="ouvrir-lecture__icone"><Icone nom={r ? 'rejouer' : 'lecture'} taille={28} /></span>
-        <span class="ligne__corps">
-          <span class="ouvrir-lecture__titre">{r ? 'Continuer la lecture' : fait ? 'Relire' : cfg.unite === 'Jour' ? 'Lire le jour ' + n : "Lire l'enseignement"}</span>
-          <span class="ligne__desc">{r?.partie >= 2 ? `Tu es au point ${r.partie} sur ${nbPoints}` : 'À lire ou à écouter, sur tout l\'écran'}</span>
-        </span>
-        <Icone nom="chevron" taille={22} />
-      </button>
       {piste && <div class="bloc__audio"><BoutonLecture piste={piste} taille={44} /><span class="ligne__corps"><span class="ligne__titre">Écouter</span></span></div>}
       {!fait && <AvantLecture questions={j.quiz?.length} retour={place
         ? <button class="lien avant-lecture__retour" onClick={() => retourVers('grandir/niveau/' + place.niveau.id)}>Revenir à {place.niveau.nom}</button>
