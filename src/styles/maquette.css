@@ -375,3 +375,19 @@
 .nc-suivantes b { flex: 1; min-width: 0; font-size: .95rem; line-height: 1.2; }
 .nc .jours { margin-top: 0; }
 .nc-jour__corps .pastille, .nc-suivantes .pastille { justify-self: start; align-self: flex-start; flex: none; width: fit-content; }
+
+/* ---------- Mode sombre des nouveaux écrans ---------- */
+:root[data-theme='sombre'] .ps-sujet--actif { background: #5A4510; border-color: #F2B722; color: #fff; }
+:root[data-theme='sombre'] .ps-sujet { border-color: #3A4A68; color: #fff; }
+:root[data-theme='sombre'] .ps-sujet__num { background: #2A3B5C; border-color: #4A5C80; color: #fff; }
+:root[data-theme='sombre'] .ps-sujet--fait .ps-sujet__num { background: #16A34A; border-color: #16A34A; }
+:root[data-theme='sombre'] .ps-note, :root[data-theme='sombre'] .jr-nouvelle i, :root[data-theme='sombre'] .mq .champ-prier .champ, :root[data-theme='sombre'] .mq-prog { background: #14223B; color: #fff; border-color: #3A4A68; }
+:root[data-theme='sombre'] .en-onglets, :root[data-theme='sombre'] .ps-onglets { background: #1D2E4B; }
+:root[data-theme='sombre'] .en-onglets button, :root[data-theme='sombre'] .ps-onglets button { color: #fff; }
+:root[data-theme='sombre'] .en-onglets button.on, :root[data-theme='sombre'] .ps-onglets button.on, :root[data-theme='sombre'] .ps-onglets button[aria-selected='true'] { color: #172B49; }
+:root[data-theme='sombre'] .ps-cadre, :root[data-theme='sombre'] .jr-nouvelle, :root[data-theme='sombre'] .jr .requete, :root[data-theme='sombre'] .me-parcours { border-color: #3A4A68; }
+:root[data-theme='sombre'] .me-parcours b, :root[data-theme='sombre'] .nc-prog b { color: #fff; }
+:root[data-theme='sombre'] .nc-prog, :root[data-theme='sombre'] .nc-jour, :root[data-theme='sombre'] .nc-suivantes a, :root[data-theme='sombre'] .me-aide { background: #1D2E4B; color: #fff; }
+:root[data-theme='sombre'] .nc-jour b, :root[data-theme='sombre'] .nc-suivantes b, :root[data-theme='sombre'] .nc-prog__ligne i, :root[data-theme='sombre'] .en-titre, :root[data-theme='sombre'] .me-aide b { color: #fff; }
+:root[data-theme='sombre'] .bb-hero blockquote { background: #1D2E4B; color: #fff; }
+:root[data-theme='sombre'] .ps-cadre__fleche { background: #2A3B5C; color: #fff; border-color: #4A5C80; }
