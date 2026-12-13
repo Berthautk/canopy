@@ -20,7 +20,7 @@ export function ChampPrier({ valeur = '', compact = false }) {
       <form onSubmit={(e) => { e.preventDefault(); chercher(); }} role="search">
         <label class={compact ? 'sr-only' : 'champ-prier__etiquette'} for="champ-prier">Pour quoi veux-tu prier ?</label>
         <div class="champ-prier__ligne">
-          <input id="champ-prier" class="champ" type="search" enterkeyhint="search" autocomplete="off" placeholder={compact ? 'Pour quoi veux-tu prier ?' : 'Par exemple : famille, santé, examen…'} value={q} onInput={(e) => setQ(e.currentTarget.value)} />
+          <input id="champ-prier" class="champ" type="search" enterkeyhint="search" autocomplete="off" placeholder={compact ? 'De quoi veux-tu parler à Dieu ?' : 'Par exemple : famille, santé, examen…'} value={q} onInput={(e) => setQ(e.currentTarget.value)} />
           <button class="bouton bouton--or" type="submit" aria-label="Chercher"><Icone nom="recherche" taille={20} /></button>
         </div>
       </form>

@@ -42,31 +42,19 @@ export function Priere({ section = null }) {
   const v = veilleDuMoment();
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (
-    <div class="page">
+    <div class={'page' + (section ? '' : ' mq')}>
+      {!section && <EnteteHero />}
       {!section && enCours && (
-        <Fermable cle="priere-veille" date={enCours.maj} enfants={
-        <a class="carte veille-reprise" href={enCours.lien}>
-          <span class="ligne__icone"><Icone nom="lecture" /></span>
-          <span class="ligne__corps"><b>Reprendre ma prière → étape {enCours.etape} sur {enCours.total}.</b><span>{enCours.titre}</span></span>
+        <a class="mq-reprendre" href={enCours.lien}>
+          <span class="mq-play"><Icone nom="lecture" taille={22} /></span>
+          <span class="mq-reprendre__txt"><b>Reprendre ma prière</b><small>Étape {enCours.etape} sur {enCours.total}</small></span>
+          <span class="mq-barre" aria-hidden="true"><i style={{ width: Math.round((enCours.etape / enCours.total) * 100) + '%' }} /></span>
           <Icone nom="chevron" taille={20} />
-        </a>} />)}
-      {!section && v && (
-        <section class="carte prier-ici">
-          <span class="pastille pastille--or">Prier maintenant · {v.heures}</span>
-          <h2 class="prier-ici__titre">{v.titre}</h2>
-          {jourC && <p class="prier-ici__jour">Aujourd'hui : {jourC.priere}</p>}
-          <a class="bouton bouton--or prier-ici__bouton" href={'#/priere/veille/' + v.id.replace('veille-', '')}><Icone nom="lecture" taille={20} /> Commencer</a>
-          <a class="lien prier-ici__autres" href="#/priere/section/veilles">Autres moments : aube, midi, soir, nuit de prière, avant de dormir</a>
-        </section>
-      )}
+        </a>)}
+      {!section && v && <CartePriereMaintenant v={v} jourC={jourC} />}
       {!section && <ChampPrier compact />}
       {!section && <GrilleBesoins />}
-      {!section && <a class="carte ligne tous-sujets" href="#/priere/section/themes">
-        <span class="ligne__icone"><Icone nom="liste" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tous les thèmes de prière</span>
-          <span class="ligne__desc">Les {PRIERES.length} thèmes, rangés par besoin.</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>}
+      {!section && <a class="mq-tous" href="#/priere/section/themes"><Icone nom="lecture" taille={14} /> Tous les thèmes de prière</a>}
       {!section && <GrilleAcces />}
       {section === 'veilles' && <>
         <h2 class="titre-section">Les trois veilles</h2>
@@ -149,18 +137,51 @@ export function Priere({ section = null }) {
 }
 
 // « De quoi as-tu besoin ? » : les sept besoins concrets, en tête de la page Prière.
-const ICONE_BESOIN = { sante: 'coeur', foyer: 'groupe', mariage: 'coeur', travail: 'cible', delivrance: 'bouclier', paix: 'soleil', eglise: 'evangeliser' };
+function EnteteHero() {
+  return (
+    <section class="mq-prierehero">
+      <img src="/assets/maquette/h-priere-homme.webp" alt="" />
+      <div><h1>Prière</h1><p>Parle à Dieu, Il t'écoute.</p><i aria-hidden="true" /></div>
+    </section>
+  );
+}
+
+// « Prier maintenant » : la veille du moment, un seul gros bouton, et les autres moments en dessous.
+function CartePriereMaintenant({ v, jourC }) {
+  const aube = v.id === 'veille-aube';
+  return (
+    <section class="mq-pm-bloc">
+      <div class={'mq-pm' + (aube ? '' : ' mq-pm--photo')}>
+        {aube ? <img src="/assets/maquette/h-veille-femme.webp" alt="" /> : <img class="mq-pm__plein" src={v.image} alt="" />}
+        <div class="mq-pm__texte">
+          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> {v.titre}</span><span class="mq-pm__heure"><Icone nom="calendrier" taille={16} /> {String(v.heures).replace(/\s*[–-]\s*/g, ' – ')}</span></span>
+          {jourC && <small>Thème du jour :</small>}
+          {jourC && <h2>{jourC.priere.charAt(0).toUpperCase() + jourC.priere.slice(1)}</h2>}
+          <a class="mq-bouton mq-bouton--gauche" href={'#/priere/veille/' + v.id.replace('veille-', '')}><Icone nom="lecture" taille={20} /> Commencer</a>
+        </div>
+      </div>
+      <nav class="mq-autres" aria-label="Autres moments de prière">
+        <b>Autres moments :</b>
+        <a href="#/priere/veille/aube">Aube</a><a href="#/priere/veille/midi">Midi</a><a href="#/priere/veille/soir">Soir</a>
+        <a href="#/priere/nuit">Nuit de prière</a><a href="#/priere/veille/soir">Avant de dormir</a>
+      </nav>
+    </section>
+  );
+}
+
 function GrilleBesoins() {
   const semaine = besoinDeLaSemaine();
+  const rang = [...BESOINS];
   return (
-    <section class="besoins">
-      <h2 class="titre-section">De quoi as-tu besoin aujourd'hui ?</h2>
-      <div class="liste">
-        {BESOINS.map((b) => (
-          <a class="carte ligne besoin-ligne" href={'#/priere/besoin/' + b.id}>
-            <span class="ligne__icone"><Icone nom={ICONE_BESOIN[b.id] || 'priere'} /></span>
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{b.titre}{b.id === semaine.id && <span class="pastille pastille--or pastille--mini" style="margin-left:6px">Cette semaine</span>}</span></span>
-            <Icone nom="chevron" taille={20} />
+    <section class="besoins mq-besoins">
+      <h2 class="mq-titre">Mes besoins de prière ({BESOINS.length})</h2>
+      <div class="mq-besoins__grille">
+        {rang.map((b, k) => (
+          <a class={'mq-besoin' + (k === rang.length - 1 ? ' mq-besoin--large' : '')} href={'#/priere/besoin/' + b.id}>
+            <img src={b.image} alt="" loading="lazy" />
+            {b.id === semaine.id && <span class="mq-besoin__semaine">Cette semaine</span>}
+            <b>{b.titre}</b>
+            <Icone nom="chevron" taille={18} />
           </a>))}
       </div>
     </section>
@@ -169,10 +190,10 @@ function GrilleBesoins() {
 
 // Quatre accès, en grille : ce qui était dans l'ancienne petite barre.
 function GrilleAcces() {
-  const l = [['#/priere/pour-quelqu-un', 'groupe', 'Pour un proche'], ['#/priere/jeune', 'lune', 'Jeûne'], ['#/priere/section/combat', 'bouclier', 'Combat spirituel'], ['#/priere/journal', 'note', 'Mon journal']];
+  const l = [['#/priere/pour-quelqu-un', 'proche', 'Pour un proche'], ['#/priere/jeune', 'jeune', 'Jeûne'], ['#/priere/section/combat', 'combat', 'Combat spirituel'], ['#/priere/journal', 'journal', 'Mon journal']];
   return (
-    <div class="grille-acces">
-      {l.map(([lien, ic, t]) => <a class="carte grille-acces__el" href={lien}><Icone nom={ic} taille={26} /><b>{t}</b></a>)}
+    <div class="mq-acces">
+      {l.map(([lien, ic, t]) => <a href={lien}><img src={'/assets/maquette/ic-' + ic + '.webp'} alt="" /><b>{t}</b></a>)}
     </div>
   );
 }
