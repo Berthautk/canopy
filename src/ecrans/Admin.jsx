@@ -59,6 +59,8 @@ export function Admin() {
       setEtat({ lignes: d.lignes, depuis: d.depuis, suivi: d.suivi, presence: d.presence, debut: d.depuisLeDebut, majLe: new Date().toISOString(), requetes: q.requetes || [] });
     } catch (e) { if (silencieux) return; setEtat({ erreur: e?.name === 'TimeoutError' ? 'Le serveur ne répond pas (20 s). Réessaie dans un moment.' : 'Pas de connexion internet.' }); }
   }
+  // Mot de passe déjà donné pendant cette session : on entre directement en revenant dans l'espace administrateur.
+  useEffect(() => { if (mdp) charger(mdp); }, []);
   useEffect(() => { if (mdp && etat.lignes) charger(); }, [jours]);
   // Les chiffres du moment se rafraîchissent tout seuls toutes les 30 secondes.
   useEffect(() => { if (!etat.lignes) return; const t = setInterval(() => charger(mdp, true), 30000); return () => clearInterval(t); }, [!!etat.lignes, mdp, jours]);
