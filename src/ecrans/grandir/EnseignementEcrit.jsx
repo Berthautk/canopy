@@ -193,7 +193,11 @@ export function EnseignementEcrit({ id, ecouter }) {
           priere={e.sujets?.length ? { ouvrir: () => { finir(); setPriereOuverte(true); } } : undefined} fermer={() => setLecture(null)} finir={finir} surBas={() => { marquerLu(id); terminer('ens-' + id); }}
           libelleFin={e.questions?.length ? 'J\'ai fini : répondre aux questions' : "J'ai fini de lire"}
           surPartie={(n, ratio) => { retenirPartie(id, n); avancer({ cle: 'ens-' + id, type: 'enseignement', titre: e.titre, lien: '#/grandir/enseignement/' + id, fraction: ratio, libelle: `partie ${n} sur ${nb}` }); }}>
-          <h1 class="lecteur__grand-titre" {...va(pos.titre)}>{e.titre}</h1>
+          <div {...va(pos.titre)}>
+            <h1 class="lecteur__grand-titre">{e.titre}</h1>
+            {e.resume && <p class="lecteur__resume">{e.resume}</p>}
+            {e.auteur && e.auteur !== 'Yeshaya' && <p class="lecteur__resume lecteur__resume--auteur">{e.auteur.startsWith('Pasteur') ? 'Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : 'Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '')}</p>}
+          </div>
           {e.verset_de_base && <div {...va(pos.base)}><CarteVerset reference={e.verset_de_base} /></div>}
           {e.objectifs?.length > 0 && (
             <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Dans cet enseignement</h3>

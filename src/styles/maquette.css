@@ -491,3 +491,7 @@
 .calc__t--op { background: #ff9f0a; }
 
 .acc-volume__tete .ligne__corps b, .acc-volume__tete .ligne__corps span, .acc-choix .ligne__corps span, .acc-choix .ligne__corps b { display: block; }
+
+/* Lecteur d'enseignement : le résumé lu à voix haute après le titre est aussi écrit à l'écran. */
+.lecteur__resume { margin: -6px 0 14px; font-size: 1.02rem; line-height: 1.55; opacity: .9; }
+.lecteur__resume--auteur { font-style: italic; opacity: .75; margin-top: -8px; }
