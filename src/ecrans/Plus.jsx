@@ -7,18 +7,18 @@ import { useSignal } from '../outils/signal.js';
 // Les nouveaux convertis, le disciple et l'islam sont dans Accompagner, les jeux dans Bible.
 const GROUPES = [
   ['Moi', [
-    ['#/fidelite', 'prier-colline-soleil', 'Ma fidélité', 'Ma série de jours, ce que j\'ai commencé et terminé ces 30 derniers jours.'],
-    ['#/priere/demander', 'fardeau-paix-retrouvee', 'Un fardeau ? Nous prions pour toi', "Écris ton sujet de prière en toute discrétion."],
-    ['#/equilibre', 'prier-femme-bible-matin', 'Mon équilibre avec Dieu', 'Mon rythme de prière, de Parole et de méditation, avec rappels.'],
-    ['#/priere/journal', 'plus-bible-cahier', 'Mon journal de prière', 'Mes requêtes et mes prières exaucées.'],
-    ['#/bible/ressources', 'bible-surligner', 'Mes favoris et mes notes', 'Les versets que j\'ai gardés, surlignés ou annotés.'],
-    ['#/telechargements', 'plus-telephone', 'Mes téléchargements', 'Garder Yeshaya, la Bible et les enseignements sur mon téléphone, sans internet.'],
-    ['#/parametres', 'plus-marche', 'Mes réglages', 'Mon prénom, la taille du texte, la voix, le thème, mes données.'],
+    ['#/fidelite', 'flamme', 'Ma fidélité', 'Ma série de jours et ce que j\'ai terminé.'],
+    ['#/priere/demander', 'coeur', 'Un fardeau ? Nous prions pour toi', "Écris ton sujet de prière en toute discrétion."],
+    ['#/equilibre', 'soleil', 'Mon équilibre avec Dieu', 'Mon rythme de prière et de Parole, mes rappels.'],
+    ['#/priere/journal', 'note', 'Mon journal de prière', 'Mes requêtes et mes prières exaucées.'],
+    ['#/bible/ressources', 'surligner', 'Mes favoris et mes notes', 'Les versets que j\'ai gardés, surlignés ou annotés.'],
+    ['#/telechargements', 'telecharger', 'Mes téléchargements', 'Pour lire sans internet.'],
+    ['#/parametres', 'reglages', 'Mes réglages', 'Taille du texte, voix, thème, mes données.'],
   ]],
   ["Yeshaya", [
-    ['#/a-propos', 'plus-famille-eglise', 'À propos de Yeshaya', 'Qui sommes-nous ? Pour qui ? Pourquoi ?'],
-    ['#/confidentialite', 'plus-lecture-banc', 'Confidentialité', 'Ce qui reste sur ton téléphone et ce que nous ne collectons pas.'],
-    ['https://wa.me/message/MLZROIFZLESLK1', 'partager-conversation-boutique', 'Une idée, une question ?', 'Dis-nous ce que tu aimerais trouver dans Yeshaya, sur WhatsApp.'],
+    ['#/a-propos', 'info', 'À propos de Yeshaya', 'Qui sommes-nous ? Pour qui ? Pourquoi ?'],
+    ['#/confidentialite', 'bouclier', 'Confidentialité', 'Ce que nous ne collectons pas.'],
+    ['https://wa.me/message/MLZROIFZLESLK1', 'ampoule', 'Une idée, une question ?', 'Écris-nous sur WhatsApp.'],
   ]],
 ];
 
@@ -37,9 +37,9 @@ export function Plus() {
         <section>
           <h2 class="titre-section">{titre}</h2>
           <div class="liste">
-            {lignes.map(([lien, photo, t, d]) => (
-              <a class="carte ligne ligne--plus" href={lien}>
-                <img class="ligne__photo" src={photo.startsWith('/') ? photo : '/assets/photos/' + photo + '.webp'} alt="" loading="lazy" />
+            {lignes.map(([lien, icone, t, d]) => (
+              <a class="carte ligne" href={lien}>
+                <span class="ligne__icone"><Icone nom={icone} /></span>
                 <span class="ligne__corps"><span class="ligne__titre" style="display:block">{t}</span><span class="ligne__desc">{d}</span></span>
                 <Icone nom="chevron" taille={20} />
               </a>
@@ -57,7 +57,7 @@ export function Plus() {
           </a>
           <a class="carte ligne" href="#/accompagner/essai">
             <span class="ligne__icone"><Icone nom="note" /></span>
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Fiche d'essai des bergers</span><span class="ligne__desc">Pour les bergers qui testent l'application : quoi tester, et le compte rendu.</span></span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Fiche d'essai des bergers</span><span class="ligne__desc">Pour les bergers qui testent l'application.</span></span>
             <Icone nom="chevron" taille={20} />
           </a>
         </div>
