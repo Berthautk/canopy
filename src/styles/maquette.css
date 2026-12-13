@@ -1,0 +1,76 @@
+/* Habillage d'après les maquettes (Accueil, Prière…). Les classes mq-* ne servent qu'à ces écrans. */
+:root { --mq-vert: #0F766E; --mq-vert-fonce: #0B4F4A; --mq-or-haut: #F7D56B; --mq-or-bas: #E8A917; --mq-creme: #FFF8EA; --mq-ombre: 0 6px 18px rgba(23, 43, 73, .16); }
+:root[data-theme='sombre'] { --mq-creme: #1D2E4B; --mq-ombre: 0 6px 18px rgba(0, 0, 0, .45); }
+.mq { display: grid; gap: 14px; padding-top: 0; }
+.mq > * { margin: 0; min-width: 0; }
+.mq-titre { font-family: var(--police-titre); font-size: 1.15rem; font-weight: 700; color: var(--titre); margin: 6px 0 8px; padding-left: 10px; border-left: 4px solid var(--or); line-height: 1.1; }
+
+/* salutation + photo */
+.mq-salut { position: relative; overflow: hidden; margin: 0 -12px; padding: 18px 16px 58px; min-height: 150px; background: linear-gradient(120deg, #FFF3D6 0%, #FBD9A0 55%, #F3B86A 100%); }
+.mq-salut__photo { position: absolute; right: 0; bottom: 0; height: 100%; width: 62%; object-fit: cover; object-position: 78% center; -webkit-mask-image: linear-gradient(to right, transparent 0, #000 42%); mask-image: linear-gradient(to right, transparent 0, #000 42%); }
+.mq-salut__texte { position: relative; max-width: 60%; }
+.mq-salut h1 { font-family: var(--police-serif); font-weight: 800; font-size: 1.85rem; line-height: 1.05; color: #172B49; margin: 0; }
+.mq-salut p { margin: 6px 0 0; font-size: 1rem; line-height: 1.3; color: #1B2535; font-weight: 500; }
+.mq-salut i { display: block; width: 74px; height: 3px; border-radius: 3px; background: var(--or-fonce); margin-top: 10px; }
+
+/* carte Ma journée */
+.mq-journee { position: relative; overflow: hidden; margin-top: -46px; padding: 16px 14px 16px; border-radius: 24px; border: 2.5px solid #fff; box-shadow: var(--mq-ombre); color: #fff; isolation: isolate; background: #0b3d38; }
+.mq-journee__fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 78% 30%; z-index: -2; }
+.mq-journee::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, rgba(8, 60, 52, .94) 0%, rgba(8, 60, 52, .72) 45%, rgba(8, 60, 52, .06) 100%); }
+.mq-journee__haut { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.mq-journee h2 { font-family: var(--police-serif); font-weight: 800; font-size: 1.55rem; line-height: 1.05; margin: 0; color: #fff; text-shadow: 0 2px 8px rgba(0, 0, 0, .35); }
+.mq-duree { display: inline-block; vertical-align: middle; margin-left: 4px; padding: 2px 11px; border-radius: 999px; background: linear-gradient(#FBE08A, #F2B722); color: #172B49; font-family: var(--police-titre); font-style: italic; font-weight: 700; font-size: .95rem; text-shadow: none; }
+.mq-prog { flex: none; display: flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: #fff; color: #172B49; box-shadow: 0 2px 8px rgba(0, 0, 0, .2); }
+.mq-prog b { font-size: .95rem; }
+.mq-prog i { display: block; width: 46px; height: 10px; border-radius: 6px; background: #D9DDE2; overflow: hidden; }
+.mq-prog em { display: block; height: 100%; border-radius: 6px; background: linear-gradient(#34C759, #16A34A); }
+.mq-pas { list-style: none; margin: 14px 0 12px; padding: 0; display: grid; gap: 10px; position: relative; }
+.mq-pas::before { content: ''; position: absolute; left: 14px; top: 16px; bottom: 16px; width: 2px; background: rgba(255, 255, 255, .55); }
+.mq-pas a { display: flex; align-items: center; gap: 12px; min-height: 36px; color: #fff; text-decoration: none; position: relative; }
+.mq-coche { flex: none; width: 29px; height: 29px; border-radius: 50%; border: 2.5px solid #fff; background: rgba(8, 60, 52, .55); display: grid; place-items: center; color: #fff; }
+.mq-pas--fait .mq-coche { background: linear-gradient(#34C759, #16A34A); border-color: #fff; }
+.mq-pas__txt { font-size: .98rem; line-height: 1.25; text-shadow: 0 1px 4px rgba(0, 0, 0, .45); }
+.mq-pas__txt b { font-weight: 700; }
+.mq-bouton { display: flex; align-items: center; justify-content: center; gap: 8px; width: 78%; min-height: 54px; margin: 0 auto; border-radius: 999px; background: linear-gradient(#FBE08A, #EDAA13); color: #172B49; font-family: var(--police-titre); font-weight: 700; font-size: 1.18rem; text-decoration: none; box-shadow: 0 4px 12px rgba(0, 0, 0, .3), inset 0 1px 0 #fff8; }
+.mq-termine { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; margin: 0; font-weight: 700; font-size: 1.1rem; color: #fff; }
+
+/* bannière des enseignements du jour */
+.mq .carrousel { margin: 0 -12px; }
+.mq .diapo { aspect-ratio: 2.05 / 1; border-radius: 22px; }
+.mq .diapo::after { background: linear-gradient(100deg, rgba(60, 20, 20, .72) 0%, rgba(60, 30, 20, .35) 55%, rgba(0, 0, 0, .06) 100%); }
+.mq .diapo__texte { left: 16px; right: 16px; top: 12px; bottom: 12px; align-content: end; gap: 4px; }
+.mq .diapo__etiquette { background: #FFE9A8; color: #172B49; text-transform: none; font-size: .78rem; letter-spacing: 0; padding: 4px 11px; }
+.mq .diapo__texte b { font-size: 1.45rem; line-height: 1.12; -webkit-line-clamp: 2; }
+.mq .diapo__texte > span:last-child { color: #fff; font-size: .85rem; -webkit-line-clamp: 1; }
+.diapo__badge { position: absolute; top: 0; right: 0; padding: 4px 11px; border-radius: 999px; background: #FFE9A8; color: #172B49; font-weight: 700; font-size: .78rem; }
+.mq .carrousel__points { margin-top: 8px; }
+.mq .carrousel__points button[aria-current='true'] { background: var(--or-fonce); }
+
+/* reprendre */
+.mq-reprendre { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 18px; background: var(--mq-creme); border: 1.5px solid #E7D7B0; box-shadow: 0 3px 10px rgba(23, 43, 73, .1); color: var(--titre); text-decoration: none; min-height: 64px; }
+.mq-play { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(#FBE08A, #EDAA13); color: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .2); }
+.mq-reprendre__txt { flex: 1; min-width: 0; display: grid; }
+.mq-reprendre__txt b { font-size: 1rem; line-height: 1.2; }
+.mq-reprendre__txt small { font-size: .9rem; color: var(--texte); }
+.mq-barre { flex: none; width: 56px; height: 10px; border-radius: 6px; background: #D9DDE2; overflow: hidden; }
+.mq-barre i { display: block; height: 100%; border-radius: 6px; background: linear-gradient(#34C759, #16A34A); }
+
+/* de l'équipe */
+.mq-equipe__carte { display: flex; align-items: center; gap: 12px; padding: 8px 12px 8px 8px; border-radius: 20px; background: var(--mq-creme); border: 1.5px solid #E7D7B0; box-shadow: 0 3px 10px rgba(23, 43, 73, .1); color: var(--titre); text-decoration: none; }
+.mq-equipe__image { position: relative; flex: none; width: 38%; aspect-ratio: 16 / 10; border-radius: 14px; overflow: hidden; background: #0b3d38; }
+.mq-equipe__image img { width: 100%; height: 100%; object-fit: cover; }
+.mq-equipe__lire { position: absolute; inset: 0; margin: auto; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: rgba(0, 0, 0, .55); color: #fff; }
+.mq-equipe__txt { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.mq-equipe__txt b { font-size: 1.02rem; line-height: 1.2; }
+.mq-equipe__txt small { font-size: .85rem; color: var(--texte); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mq-puce { justify-self: start; padding: 2px 10px; border-radius: 999px; background: #CFEBDD; color: #0B4F4A; font-weight: 700; font-size: .78rem; }
+
+/* deux accès */
+.mq-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mq-duo a { display: flex; align-items: center; gap: 8px; min-height: 64px; padding: 6px 10px 6px 6px; border-radius: 18px; text-decoration: none; overflow: hidden; }
+.mq-duo b { flex: 1; font-size: .92rem; line-height: 1.15; min-width: 0; }
+.mq-duo a > svg { display: none; }
+.mq-duo__accompagner { background: linear-gradient(110deg, #0F766E, #14937F); color: #fff; box-shadow: 0 3px 10px rgba(15, 118, 110, .35); }
+.mq-duo__accompagner img { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; flex: none; }
+.mq-duo__wa { background: var(--mq-creme); color: var(--titre); border: 1.5px solid #E7D7B0; box-shadow: 0 3px 10px rgba(23, 43, 73, .1); }
+.mq-duo__wa-ic { flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: #25D366; color: #fff; }

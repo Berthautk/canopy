@@ -190,7 +190,7 @@ export function BanniereNiveaux() {
     const liste = (n.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
     if (!liste.length) return null;
     const e = liste[(jour + k * 7) % liste.length];
-    return <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} etiquette={n.nom} titre={e.titre} texte={e.lecture_minutes ? e.lecture_minutes + ' min de lecture' : ''} />;
+    return <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} etiquette="Enseignement du jour" badge={n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min · ' + n.nom : n.nom} />;
   }).filter(Boolean);
   if (diapos.length < 2) return null;
   return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
@@ -244,31 +244,47 @@ function ThemeDeLaSemaine() {
 }
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
+// ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
+function Salut() {
+  const prenom = useSignal(profil).prenom;
+  return (
+    <section class="mq-salut">
+      <img class="mq-salut__photo" src="/assets/maquette/h-accueil.webp" alt="" />
+      <div class="mq-salut__texte">
+        <h1>Bonjour{prenom ? ' ' + prenom : ''},</h1>
+        <p>Que la paix de Dieu soit avec toi aujourd'hui.</p>
+        <i aria-hidden="true" />
+      </div>
+    </section>
+  );
+}
+
 // « Ma journée avec Dieu » : trois pas (verset, prière, leçon), un seul bouton, et la progression.
 function MaJournee() {
   const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours);
-  const { pas, niveau } = pasDuJour();
+  const { pas } = pasDuJour();
   const nb = pas.filter(([id]) => faits.includes(id)).length, fini = pas.length > 0 && nb === pas.length;
   const suivant = pas.find(([id]) => !faits.includes(id));
   useEffect(() => { if (fini) noterJourneeFinie(); }, [fini]);
   return (
-    <section class="mon-chemin" aria-label="Ma journée avec Dieu">
-      <div class="mon-chemin__tete">
-        <span class="pastille pastille--or pastille--mini">{niveau.nom}</span>
-        <h2 class="mon-chemin__titre">Ma journée avec Dieu · 10 min.</h2>
-        <p class="mon-chemin__sous">{fini ? 'Journée terminée. Que Dieu te garde !' : nb + ' sur ' + pas.length + ' aujourd\'hui'}</p>
+    <section class="mq-journee" aria-label="Ma journée avec Dieu">
+      <img class="mq-journee__fond" src="/assets/priere/priere-et-bible.webp" alt="" loading="eager" />
+      <div class="mq-journee__haut">
+        <h2>Ma journée<br />avec Dieu <span class="mq-duree">10 min</span></h2>
+        <span class="mq-prog" aria-label={nb + ' sur ' + pas.length}><b>{nb}/{pas.length}</b><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i></span>
       </div>
-      <ol class="mon-chemin__pas">
-        {pas.map(([id, lien, icone, titre, desc]) => (
-          <li><a class={'mon-chemin__lien' + (faits.includes(id) ? ' mon-chemin__lien--fait' : '')} href={lien} onClick={() => cocherPas(id)}>
-            <span class="mon-chemin__coche"><Icone nom={faits.includes(id) ? 'verifie' : icone} taille={18} /></span>
-            <span class="mon-chemin__texte"><b>{titre}</b><small>{desc}</small></span>
-            <Icone nom="chevron" taille={18} />
-          </a></li>))}
+      <ol class="mq-pas">
+        {pas.map(([id, lien, , titre, desc]) => (
+          <li class={faits.includes(id) ? 'mq-pas--fait' : ''}>
+            <a href={lien} onClick={() => cocherPas(id)}>
+              <span class="mq-coche" aria-hidden="true">{faits.includes(id) && <Icone nom="verifie" taille={16} />}</span>
+              <span class="mq-pas__txt"><b>{titre}</b> : {desc}</span>
+            </a>
+          </li>))}
       </ol>
       {suivant
-        ? <a class="bouton bouton--or mon-chemin__bouton" href={suivant[1]} onClick={() => cocherPas(suivant[0])}>{nb === 0 ? 'Commencer' : 'Continuer'}</a>
-        : <p class="mon-chemin__termine"><Icone nom="verifie" taille={20} /> Journée terminée</p>}
+        ? <a class="mq-bouton" href={suivant[1]} onClick={() => cocherPas(suivant[0])}><Icone nom="lecture" taille={22} /> {nb === 0 ? 'Commencer' : 'Continuer'}</a>
+        : <p class="mq-termine"><Icone nom="verifie" taille={22} /> Journée terminée</p>}
     </section>
   );
 }
@@ -278,27 +294,23 @@ function Reprendre({ reprendre }) {
   const v = useSignal(activites); useSignal(faitsJour);
   const liens = pasDuJour().pas.map((x) => x[1]);
   const a = enCours(v).find((x) => !liens.includes(x.lien));
-  if (a) return <section class="carte reprises"><LigneReprise a={a} oubliable /></section>;
+  if (a) return (
+    <a class="mq-reprendre" href={a.lien}>
+      <span class="mq-play"><Icone nom="lecture" taille={22} /></span>
+      <span class="mq-reprendre__txt"><b>Reprendre : {a.titre}</b><small>{a.libelle ? a.libelle.charAt(0).toUpperCase() + a.libelle.slice(1) : 'Là où tu t\'étais arrêté'}</small></span>
+      <span class="mq-barre" aria-hidden="true"><i style={{ width: Math.max(8, Math.round((a.fraction || 0) * 100)) + '%' }} /></span>
+      <Icone nom="chevron" taille={20} />
+    </a>
+  );
   if (reprendre) return (
-    <button class="carte ligne carte-parcours prochaine-etape" onClick={() => jouer(reprendre.piste)} style="width:100%;text-align:left">
-      <span class="continuer__icone"><Icone nom="lecture" taille={22} /></span>
-      <span class="ligne__corps"><span class="ligne__titre" style="display:block">Reprendre : {reprendre.piste.titre}</span>
-        <span class="ligne__desc">{formatTemps(reprendre.position)} sur {formatTemps(reprendre.duree)}</span></span>
+    <button class="mq-reprendre" onClick={() => jouer(reprendre.piste)} style="width:100%;text-align:left">
+      <span class="mq-play"><Icone nom="lecture" taille={22} /></span>
+      <span class="mq-reprendre__txt"><b>Reprendre : {reprendre.piste.titre}</b><small>{formatTemps(reprendre.position)} sur {formatTemps(reprendre.duree)}</small></span>
+      <span class="mq-barre" aria-hidden="true"><i style={{ width: Math.round((reprendre.position / reprendre.duree) * 100) + '%' }} /></span>
       <Icone nom="chevron" taille={20} />
     </button>
   );
   return null;
-}
-
-// Une ligne pour ne pas cacher le pilier « Accompagner ».
-function LigneAccompagner() {
-  return (
-    <a class="carte ligne" href="#/evangeliser">
-      <span class="ligne__icone"><Icone nom="evangeliser" /></span>
-      <span class="ligne__corps"><span class="ligne__titre" style="display:block">Accompagner quelqu'un</span></span>
-      <Icone nom="chevron" taille={20} />
-    </a>
-  );
 }
 
 // « De l'équipe » : la dernière annonce ou le dernier témoignage, seulement s'il est nouveau. Une fois ouvert, il disparaît d'ici.
@@ -313,17 +325,41 @@ function DeLEquipe() {
   if (!p || dejaVu(p.id)) return null;
   const g = GENRES[p.genre] || GENRES.annonce;
   const vignette = p.video ? miniatureYouTube(p.video) : p.images?.[0] ? urlMedia(p.images[0]) : null;
+  const extrait = String(p.texte || '').replace(/\*\*/g, '').split('\n').find((l) => l.trim()) || '';
   return (
-    <section>
-      <h2 class="titre-section">De l'équipe</h2>
-      <a class="carte ligne pub-ligne" href={'#/' + g.route + '/' + p.id} onClick={() => { noterVu(p.id); force((n) => n + 1); }}>
-        {vignette ? <span class="pub-ligne__image"><img src={vignette} alt="" loading="lazy" />{p.video && <Icone nom="lecture" taille={18} />}</span>
-          : <span class="ligne__icone"><Icone nom={p.audio ? 'musique' : g.icone} /></span>}
-        <span class="ligne__corps"><span class="ligne__desc pub-ligne__genre">{g.un}{p.video ? ' en vidéo' : p.audio ? ' à écouter' : ''}</span>
-          <span class="ligne__titre" style="display:block">{p.titre}</span></span>
+    <section class="mq-equipe">
+      <h2 class="mq-titre">De l'équipe</h2>
+      <a class="mq-equipe__carte" href={'#/' + g.route + '/' + p.id} onClick={() => { noterVu(p.id); force((n) => n + 1); }}>
+        <span class="mq-equipe__image">
+          {vignette ? <img src={vignette} alt="" loading="lazy" /> : <img src="/assets/photos/partager-temoignage-arbre.webp" alt="" loading="lazy" />}
+          {(p.video || p.audio) && <span class="mq-equipe__lire"><Icone nom="lecture" taille={20} /></span>}
+        </span>
+        <span class="mq-equipe__txt">
+          <span class="mq-puce">{g.un}</span>
+          <b>{p.titre}</b>
+          {extrait && <small>{extrait}</small>}
+        </span>
         <Icone nom="chevron" taille={20} />
       </a>
     </section>
+  );
+}
+
+const LIEN_WA = 'https://wa.me/message/MLZROIFZLESLK1';
+function DeuxAcces() {
+  return (
+    <div class="mq-duo">
+      <a class="mq-duo__accompagner" href="#/evangeliser">
+        <img src="/assets/maquette/acc-duo.webp" alt="" loading="lazy" />
+        <b>Accompagner<br />quelqu'un</b>
+        <Icone nom="chevron" taille={22} />
+      </a>
+      <a class="mq-duo__wa" href={LIEN_WA} target="_blank" rel="noopener noreferrer">
+        <span class="mq-duo__wa-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" /><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-1.8-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-1.8z" /></svg></span>
+        <b>Écris-nous<br />sur WhatsApp</b>
+        <Icone nom="chevron" taille={22} />
+      </a>
+    </div>
   );
 }
 
@@ -440,11 +476,13 @@ export function Accueil() {
   const piste = useSignal(lecteur).piste;
   const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;
   return (
-    <div class="page accueil">
+    <div class="page accueil mq">
+      <Salut />
       <MaJournee />
+      <BanniereNiveaux />
       <Reprendre reprendre={reprendre} />
-      <LigneAccompagner />
       <DeLEquipe />
+      <DeuxAcces />
     </div>
   );
 }

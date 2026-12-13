@@ -1914,5 +1914,5 @@ body.sans-defilement { overflow: hidden; }
 .grille-acces__el { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 84px; padding: 12px 8px; text-align: center; color: var(--titre); text-decoration: none; }
 .grille-acces__el b { font-size: 1rem; }
 .lecteur__passer { margin-left: auto; margin-right: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--or); background: transparent; color: inherit; font-weight: 700; font-size: .9rem; }
-.onglet__lib { font-size: .66rem; letter-spacing: -.01em; }
+.onglet__lib { font-size: 9.6px; letter-spacing: -.035em; }
 .segments button { white-space: nowrap; font-size: .85rem; padding-left: 8px; padding-right: 8px; }

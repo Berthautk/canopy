@@ -93,12 +93,13 @@ export function Carrousel({ diapos, delai = 6000, etiquette = 'À la une aujourd
 }
 
 // Une bannière : photo, petite étiquette, titre, et une ligne d'explication.
-export function Diapo({ lien, image, etiquette, titre, texte, bas = 'center' }) {
+export function Diapo({ lien, image, etiquette, badge, titre, texte, bas = 'center' }) {
   return (
     <a class="diapo" href={lien}>
       <img src={image} alt="" loading="lazy" style={{ objectPosition: 'center ' + bas }} />
       <span class="diapo__texte">
         {etiquette && <span class="diapo__etiquette">{etiquette}</span>}
+        {badge && <span class="diapo__badge">{badge}</span>}
         <b>{titre}</b>
         {texte && <span>{texte}</span>}
       </span>

@@ -6,6 +6,7 @@ import './styles/theme.css';
 import './styles/base.css';
 import './styles/ecrans.css';
 import './styles/bible.css';
+import './styles/maquette.css';
 import { App } from './app.jsx';
 import './audio/surlignage.js';
 import { appliquer, chargerReglages } from './donnees/reglages.js';
