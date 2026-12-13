@@ -391,3 +391,9 @@
 :root[data-theme='sombre'] .nc-jour b, :root[data-theme='sombre'] .nc-suivantes b, :root[data-theme='sombre'] .nc-prog__ligne i, :root[data-theme='sombre'] .en-titre, :root[data-theme='sombre'] .me-aide b { color: #fff; }
 :root[data-theme='sombre'] .bb-hero blockquote { background: #1D2E4B; color: #fff; }
 :root[data-theme='sombre'] .ps-cadre__fleche { background: #2A3B5C; color: #fff; border-color: #4A5C80; }
+
+/* Prière guidée « une étape à la fois » (prier pour un proche) : mêmes couleurs que la séance */
+.priere-guidee { background: linear-gradient(#0B5A54 0, #0E3B4A 38%, #112544 100%); }
+.priere-guidee__progres span { background: linear-gradient(90deg, #F7D56B, #F2B722); }
+.priere-guidee__corps h2 { font-family: var(--police-serif); font-size: 1.6rem; }
+.priere-guidee__ok { background: linear-gradient(#27B36A, #178A4E); }
