@@ -5,6 +5,7 @@ import { chercherMot } from '../../bible/bible.js';
 import { remplacer, aller } from '../../outils/routeur.js';
 import { THEMES_BIBLE, ENSEIGNEMENTS } from '../../donnees/contenu.js';
 const ENS = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
+import { useBloc, PuceBloc, ChoixBloc } from './Blocs.jsx';
 import { usePassage, cheminLire } from '../../composants/Verset.jsx';
 
 // Un thème correspond-il à la recherche ? (« évangélisation », « pauvres », « argent »…)
@@ -48,22 +49,26 @@ export function Recherche({ q: qInitial = '' }) {
   const [q, setQ] = useState(qInitial);
   const [res, setRes] = useState(null);
   const [encours, setEncours] = useState(false);
+  const [bloc, setBloc] = useBloc();
+  const [choixBloc, setChoixBloc] = useState(false);
   const ref = q.trim() ? lireReference(q) : null;
-  const theme = qInitial ? trouverTheme(qInitial) : null;
+  const theme0 = qInitial ? trouverTheme(qInitial) : null;
+  // Dans un bloc de livres, seuls les passages clés de ce bloc restent.
+  const theme = theme0 && bloc.codes ? { ...theme0, versets: theme0.versets.filter((r) => bloc.codes.includes(lireReference(r)?.code)) } : theme0;
 
   useEffect(() => {
     setQ(qInitial);
     if (!qInitial.trim() || lireReference(qInitial)) { setRes(null); return; }
     let actif = true; setEncours(true);
     const t = trouverTheme(qInitial);
-    chercherMot(qInitial, 300, t ? [...new Set([simplifier(qInitial.trim()), ...t.mots])] : null).then(async (r) => {
+    chercherMot(qInitial, 300, t ? [...new Set([simplifier(qInitial.trim()), ...t.mots])] : null, bloc.codes).then(async (r) => {
       // Aucun verset avec ce mot exact : on essaie la racine du mot (« polygamie » → « polyg… »).
       const q0 = simplifier(qInitial.trim());
-      if (!t && r.total === 0 && q0.length > 5 && !q0.includes(' ')) { const r2 = await chercherMot(q0.slice(0, Math.max(4, q0.length - 3))); if (r2.total) r = { ...r2, racine: true }; }
+      if (!t && r.total === 0 && q0.length > 5 && !q0.includes(' ')) { const r2 = await chercherMot(q0.slice(0, Math.max(4, q0.length - 3)), 300, null, bloc.codes); if (r2.total) r = { ...r2, racine: true }; }
       if (actif) { setRes(r); setEncours(false); }
     });
     return () => { actif = false; };
-  }, [qInitial]);
+  }, [qInitial, bloc.id]);
 
   const valider = (e) => {
     e?.preventDefault();
@@ -81,6 +86,9 @@ export function Recherche({ q: qInitial = '' }) {
           placeholder="Mot ou référence" aria-label="Rechercher dans la Bible" enterkeyhint="search" />
         <button class="bouton bouton--or bouton--petit" type="submit">Chercher</button>
       </form>
+
+      <PuceBloc bloc={bloc} onClick={() => setChoixBloc(true)} />
+      {choixBloc && <ChoixBloc choisi={bloc.id} choisir={setBloc} fermer={() => setChoixBloc(false)} />}
 
       {ref && (
         <a class="carte ligne aller-ref" href={`#/bible/lire/${ref.code}/${ref.c}${ref.v ? '/' + ref.v : ''}`}>
@@ -108,7 +116,7 @@ export function Recherche({ q: qInitial = '' }) {
       {res && !res.erreur && !encours && (
         <>
           <div class="resultats__tete">
-            <h2>{theme ? 'Tous les versets sur ce thème' : <>Résultats pour « {qInitial} »</>}</h2>
+            <h2>{theme ? 'Tous les versets sur ce thème' : <>Résultats pour « {qInitial} »</>}{bloc.id !== 'tout' && <small class="bloc-dans"> dans {bloc.nom}</small>}</h2>
             <span class="pastille pastille--or">{res.total} verset{res.total > 1 ? 's' : ''}</span>
           </div>
           {theme && <p class="ligne__desc">Mots recherchés : {theme.mots.join(', ')}…</p>}

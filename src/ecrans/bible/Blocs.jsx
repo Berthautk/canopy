@@ -1,0 +1,71 @@
+import { useState } from 'preact/hooks';
+import { Icone } from '../../composants/Icone.jsx';
+import { LIVRES } from '../../bible/references.js';
+
+// Les lots de livres où l'on peut concentrer une recherche (numéros des livres, de 1 à 66).
+const entre = (a, b) => LIVRES.filter((l) => l.n >= a && l.n <= b).map((l) => l.code);
+export const BLOCS = [
+  { id: 'tout', nom: 'Bible entière', sous: 'Genèse – Apocalypse', codes: null, grand: true },
+  { id: 'at', nom: 'Ancien Testament', sous: 'Gn – Ml', codes: entre(1, 39), grand: true, couleur: '#8A5A12' },
+  { id: 'pentateuque', nom: 'Pentateuque', sous: 'Gn – Dt', codes: entre(1, 5), couleur: '#B5301E' },
+  { id: 'historiques', nom: 'Livres historiques', sous: 'Jos – Est', codes: entre(6, 17), couleur: '#B87E1E' },
+  { id: 'poetiques', nom: 'Livres poétiques', sous: 'Job – Ct', codes: entre(18, 22), couleur: '#8E9A1A' },
+  { id: 'prophetes', nom: 'Prophètes', sous: 'És – Ml', codes: entre(23, 39), couleur: '#3E9A26' },
+  { id: 'majeurs', nom: 'Prophètes majeurs', sous: 'És – Dn', codes: entre(23, 27), couleur: '#2E8E2A' },
+  { id: 'mineurs', nom: 'Prophètes mineurs', sous: 'Os – Ml', codes: entre(28, 39), couleur: '#17934B' },
+  { id: 'nt', nom: 'Nouveau Testament', sous: 'Mt – Ap', codes: entre(40, 66), grand: true, couleur: '#2B3A9A' },
+  { id: 'evangiles', nom: 'Évangiles', sous: 'Mt – Jn', codes: entre(40, 43), couleur: '#C0392B' },
+  { id: 'actes', nom: 'Actes', sous: 'Ac', codes: entre(44, 44), couleur: '#2C2DB0' },
+  { id: 'epitres', nom: 'Épîtres', sous: 'Rm – Jd', codes: entre(45, 65), couleur: '#6E22A8' },
+  { id: 'paul', nom: 'Épîtres de Paul', sous: 'Rm – Phm', codes: entre(45, 57), couleur: '#7B24AE' },
+  { id: 'generales', nom: 'Épîtres générales', sous: 'Hé – Jd', codes: entre(58, 65), couleur: '#A8209C' },
+  { id: 'apocalypse', nom: 'Apocalypse', sous: 'Ap', codes: entre(66, 66), couleur: '#B01E52' },
+];
+export const blocDe = (id) => BLOCS.find((b) => b.id === id) || BLOCS[0];
+
+const CLE = 'yeshaya:bible-bloc';
+export const blocChoisi = () => { try { return localStorage.getItem(CLE) || 'tout'; } catch { return 'tout'; } };
+const garderBloc = (id) => { try { localStorage.setItem(CLE, id); } catch {} };
+
+// Le bloc choisi, retenu d'une recherche à l'autre.
+export function useBloc() {
+  const [id, setId] = useState(blocChoisi);
+  return [blocDe(id), (x) => { garderBloc(x); setId(x); }];
+}
+
+// Bouton « Évangiles · Mt-Jn » sous le champ de recherche.
+export function PuceBloc({ bloc, onClick }) {
+  return (
+    <button type="button" class="bloc-puce" onClick={onClick} aria-label={'Chercher dans : ' + bloc.nom + '. Changer'}>
+      <Icone nom="bible" taille={22} />
+      <span><b>{bloc.nom}</b><small>{bloc.id === 'tout' ? 'Dans toute la Bible' : bloc.sous}</small></span>
+      <Icone nom="chevron" taille={18} />
+    </button>
+  );
+}
+
+// Page « Sélection d'un lot de livres » : on touche un bloc, la recherche se limite à ces livres.
+export function ChoixBloc({ choisi, choisir, fermer }) {
+  const tuile = (b) => (
+    <button class={'bloc-tuile' + (b.grand ? ' bloc-tuile--titre' : '') + (b.id === choisi ? ' bloc-tuile--on' : '')} style={b.couleur && !b.grand ? { background: b.couleur } : undefined}
+      onClick={() => { choisir(b.id); fermer(); }} aria-pressed={b.id === choisi}>
+      <b>{b.nom}</b>{!b.grand && <small>{b.sous}</small>}
+    </button>
+  );
+  const AT = BLOCS.slice(2, 8), NT = BLOCS.slice(9);
+  return (
+    <div class="bloc-choix" role="dialog" aria-modal="true" aria-label="Sélection d'un lot de livres">
+      <header class="bloc-choix__tete">
+        <button class="ps-btn" onClick={fermer} aria-label="Retour"><Icone nom="retour" taille={24} /></button>
+        <h2>Sélection d'un lot de livres</h2>
+      </header>
+      <div class="bloc-choix__corps">
+        {tuile(BLOCS[0])}
+        {tuile(BLOCS[1])}
+        <div class="bloc-grille">{AT.map(tuile)}</div>
+        {tuile(BLOCS[8])}
+        <div class="bloc-grille">{NT.map(tuile)}</div>
+      </div>
+    </div>
+  );
+}

@@ -23,15 +23,18 @@ async function construire() {
 
 const echapper = (m) => m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
 
-self.onmessage = async ({ data: { id, q, limite, champ } }) => {
+self.onmessage = async ({ data: { id, q, limite, champ, codes } }) => {
   try {
     if (!versets) await construire();
+    // Recherche limitée à un bloc de livres (Évangiles, Épîtres de Paul…)
+    const permis = codes?.length ? new Set(codes) : null;
+    const cible = permis ? versets.filter((x) => permis.has(x.code)) : versets;
     // Recherche par thème : tous les versets qui contiennent au moins un mot du champ lexical,
     // les plus riches en mots du thème d'abord.
     if (champ?.length) {
       const res = champ.map((m) => new RegExp(`(^|[^a-z0-9])${echapper(simplifier(m))}${m.length < 4 ? '(?![a-z])' : ''}`));
       const trouves = [];
-      for (const x of versets) {
+      for (const x of cible) {
         let n = 0; for (const r of res) if (r.test(x.simple)) n++;
         if (n) trouves.push([n, x]);
       }
@@ -43,7 +46,7 @@ self.onmessage = async ({ data: { id, q, limite, champ } }) => {
     // mot entier ou début de mot (« salut » trouve « salut », pas « salutation » ; « sauv » trouve « sauvé »)
     const res = mots.map((m) => new RegExp(`(^|[^a-z0-9])${echapper(m)}${m.length < 4 ? '(?![a-z])' : ''}`));
     const resultats = []; let total = 0;
-    for (const x of versets) {
+    for (const x of cible) {
       if (res.every((r) => r.test(x.simple))) { total++; if (resultats.length < limite) resultats.push({ code: x.code, c: x.c, v: x.v, texte: x.texte }); }
     }
     self.postMessage({ id, total, resultats, mots });

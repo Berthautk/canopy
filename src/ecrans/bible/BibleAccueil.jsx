@@ -6,6 +6,7 @@ import { positionLecture } from '../../donnees/annotations.js';
 import { PAR_CODE } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
 import { aller } from '../../outils/routeur.js';
+import { useBloc, PuceBloc, ChoixBloc } from './Blocs.jsx';
 import { CartePlanJour } from './Plan.jsx';
 import { PuceVersion, ChoixVersion } from './Versions.jsx';
 import { versionActive, PAR_ID } from '../../bible/versions.js';
@@ -24,6 +25,8 @@ export function BibleAccueil() {
   const pos = useSignal(positionLecture);
   const [q, setQ] = useState('');
   const [versions, setVersions] = useState(false);
+  const [bloc, setBloc] = useBloc();
+  const [choixBloc, setChoixBloc] = useState(false);
   useSignal(reglages);
   const chercher = (e) => { e.preventDefault(); if (q.trim()) aller('bible/recherche?q=' + encodeURIComponent(q.trim())); };
 
@@ -45,6 +48,8 @@ export function BibleAccueil() {
         <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)}
           placeholder="Mot ou référence (Jn 3 16)" aria-label="Rechercher dans la Bible" enterkeyhint="search" />
       </form>
+      <PuceBloc bloc={bloc} onClick={() => setChoixBloc(true)} />
+      {choixBloc && <ChoixBloc choisi={bloc.id} choisir={setBloc} fermer={() => setChoixBloc(false)} />}
 
       <CartePlanJour style="margin-top:12px" />
       {pos && (
