@@ -36,6 +36,8 @@ const P = {
   note: <><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z" /><path d="m13.5 6.5 4 4" /></>,
   agrandir: <><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" /></>,
   recherche: <><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></>,
+  sautprec: <><path d="M6 5v14" /><path d="M19 5 9 12l10 7z" fill="currentColor" /></>,
+  sautsuiv: <><path d="M18 5v14" /><path d="M5 5l10 7-10 7z" fill="currentColor" /></>,
   precedent: <><path d="m15 6-6 6 6 6" /></>,
   flamme: <><path d="M12 3c.5 3-2 4.5-3.5 6.5C7 11.5 6.5 13 6.5 14.5a5.5 5.5 0 0 0 11 0c0-2-1-3.5-2-4.7-.4 1-1 1.6-1.8 2 .6-3-.2-6.8-1.7-8.8z" /></>,
   video: <><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M10 9.2v5.6l4.8-2.8z" /></>,

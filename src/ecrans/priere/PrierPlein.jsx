@@ -80,13 +80,26 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
   return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra }} />;
 }
 
+const fmt = (n) => { const m = Math.floor(n / 60), x = Math.floor(n % 60); return String(m).padStart(2, '0') + ':' + String(x).padStart(2, '0'); };
+const VITESSES = [1, 1.5, 2];
+const court = (t, n = 46) => { const x = String(t || '').replace(/\s+/g, ' ').trim(); return x.length > n ? x.slice(0, n).replace(/\s+\S*$/, '') + '…' : x; };
+const cleNote = (c) => 'yeshaya:note-priere:' + c;
+
+// La séance de prière, d'après la maquette : photo et titre, barre qu'on peut faire glisser (le texte suit),
+// commandes, puis le texte dans son cadre (flèche pour tout voir), les versets, les notes et la liste des sujets.
 function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra }) {
   const [i, setI] = useState(depart);
   const [reste, setReste] = useState(rythme);
   const [enPause, setEnPause] = useState(false);
+  const [voixOn, setVoixOn] = useState(avecVoix);
   const [ecoute, setEcoute] = useState(avecVoix);
   const [aide, setAide] = useState(false);
-  const note = useRef(false);
+  const [ouvertTexte, setOuvertTexte] = useState(false);
+  const [onglet, setOnglet] = useState('texte');
+  const [vitesse, setVitesse] = useState(1);
+  const [note, setNote] = useState(() => { try { return localStorage.getItem(cleNote(cleP)) || ''; } catch { return ''; } });
+  const dejaNote = useRef(false);
+  const glisse = useRef(false);
   const v = useSignal(voix);
   const total = sujets.length, fini = i >= total, s = sujets[i];
   const vid = id + '-plein';
@@ -94,16 +107,16 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
 
   // Nouveau sujet : la voix le lit (si choisie), puis le temps de prière commence. Le progrès est gardé.
   useEffect(() => {
-    setAide(false);
+    setAide(false); setOuvertTexte(false);
     if (fini) {
       arreterVoix();
       effacerProgres(cleP);
-      if (!note.current) { note.current = true; cocherPas('priere'); surFin ? surFin() : noterPriere(id); }
+      if (!dejaNote.current) { dejaNote.current = true; cocherPas('priere'); surFin ? surFin() : noterPriere(id); }
       return;
     }
-    if (i > 0) garderProgres(cleP, { i, total, rythme, avecVoix });
+    if (i > 0) garderProgres(cleP, { i, total, rythme, avecVoix: voixOn });
     surProgres?.(i, total);
-    if (avecVoix) lireSujet();
+    if (voixOn && !glisse.current && !enPause) lireSujet();
   }, [i]);
   useEffect(() => { if (ecoute && v.id === vid && v.termine) setEcoute(false); }, [v.termine, v.id]);
   // Si le téléphone n'a pas de voix, ou si elle ne répond pas, le temps de prière commence quand même.
@@ -117,74 +130,163 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   useEffect(() => {
     if (fini || !rythme || enPause || ecoute) return;
     if (reste <= 0) { avancer(); return; }
-    const t = setTimeout(() => setReste(reste - 1), 1000);
+    const t = setTimeout(() => setReste(reste - 1), 1000 / vitesse);
     return () => clearTimeout(t);
-  }, [reste, enPause, ecoute, i]);
+  }, [reste, enPause, ecoute, i, vitesse]);
 
-  // Changer de sujet remet tout de suite le temps à zéro, pour que le compte à rebours ne saute pas un sujet.
-  const aller = (n) => { arreterVoix(); setReste(rythme); setEnPause(false); setEcoute(avecVoix && n < total); setI(n); };
+  const aller = (n) => { arreterVoix(); setReste(rythme); setEcoute(voixOn && !enPause && n < total); setI(n); };
   const avancer = () => { if (!fini) { noterSujetPrie(); aller(i + 1); } };
   const reculer = () => { if (i > 0) aller(i - 1); };
-  const ecouter = () => { if (ecoute && v.id === vid && v.lecture) { arreterVoix(); setEcoute(false); } else { setReste(rythme); setEcoute(true); lireSujet(); } };
+  const repeter = () => { arreterVoix(); setReste(rythme); setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } };
+  const jouerPause = () => {
+    if (enPause) { setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } }
+    else { setEnPause(true); setEcoute(false); arreterVoix(); }
+  };
+  const basculerVoix = () => { if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
+
+  // La barre : position = numéro du sujet + part du temps déjà écoulé. La faire glisser change le sujet affiché, et le texte suit.
+  const frac = rythme ? Math.min(1, Math.max(0, (rythme - reste) / rythme)) : 0;
+  const position = Math.min(total, i + (fini ? 0 : frac));
+  const glisser = (e) => {
+    glisse.current = true;
+    const p = Number(e.currentTarget.value) / 1000, n = Math.min(total - 1, Math.floor(p)), f = p - n;
+    if (n !== i) { arreterVoix(); setEcoute(false); }
+    setI(n); setReste(rythme ? Math.max(1, Math.round(rythme * (1 - f))) : rythme);
+  };
+  const lacher = () => { glisse.current = false; if (voixOn && !enPause && !fini) { setEcoute(true); lireSujet(); } };
+  const ecoule = rythme ? i * rythme + (rythme - reste) : 0, duree = rythme ? total * rythme : 0;
   const phaseChange = s?.phase && (i === 0 || sujets[i - 1].phase !== s.phase);
   const voixEnCours = ecoute && v.id === vid && !v.muet;
+  const enSon = !enPause;
+  const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleNote(cleP), t); } catch { /* stockage indisponible */ } };
+  const refs = [...new Set(sujets.flatMap((x) => (`${x.titre || ''} ${x.texte}`.match(/\b(?:[123]\s?)?[A-ZÉ][a-zéèêûôîïçà]+(?:\s[A-Za-zéèêûôîïç]+)?\s\d{1,3}[:.]\d{1,3}(?:[-–]\d{1,3})?/g) || [])))].slice(0, 12);
+
+  if (fini) return <FinPriere {...{ id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(rythme); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
 
   return (
-    <div class="prier-plein" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
-      <div class="prier-plein__tete">
-        <span class="prier-plein__titre">{titre}</span>
-        <button class="prier-plein__quitter" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
+    <div class="prier-plein ps" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
+      <header class="ps-tete">
+        <button class="ps-btn" onClick={fermer} aria-label="Fermer"><Icone nom="retour" taille={24} /></button>
+        <span class="ps-logo"><b>YESHAYA</b><small>L'ÉTERNEL EST SALUT</small></span>
+        <button class={'ps-btn' + (voixOn ? ' ps-btn--on' : '')} onClick={basculerVoix} aria-pressed={voixOn} aria-label={voixOn ? 'Couper la voix' : 'Écouter la voix'}><Icone nom="son" taille={22} /></button>
+        {partage ? <button class="ps-btn" onClick={() => partager(partage)} aria-label="Partager"><Icone nom="partager" taille={22} /></button> : <span class="ps-btn" />}
+      </header>
+
+      <section class="ps-hero">
+        <img src="/assets/maquette/h-seance.webp" alt="" />
+        <div class="ps-hero__texte">
+          <span class="ps-chip"><Icone nom="priere" taille={18} /> Prière guidée</span>
+          <h1>{titre}</h1>
+          <p>{s.phase ? s.phase : `Sujet ${i + 1} sur ${total}`}</p>
+        </div>
+        <div class="ps-lecteur">
+          <div class="ps-barre">
+            <span class="ps-temps">{rythme ? fmt(ecoule) : (i + 1) + '/' + total}</span>
+            <input type="range" min="0" max={total * 1000} step="1" value={Math.round(position * 1000)} onInput={glisser} onChange={lacher} onPointerUp={lacher} onTouchEnd={lacher}
+              aria-label="Avancer ou reculer dans la prière" style={{ '--pct': (position / total) * 100 + '%' }} />
+            <span class="ps-temps ps-temps--fin">{rythme ? fmt(duree) : ''}</span>
+          </div>
+          <div class="ps-cmd">
+            <button class="ps-cmd__petit" onClick={repeter}><Icone nom="rejouer" taille={26} /><small>Répéter</small></button>
+            <button class="ps-cmd__aux" onClick={reculer} disabled={i === 0} aria-label="Sujet précédent"><Icone nom="sautprec" taille={26} /></button>
+            <button class="ps-cmd__jouer" onClick={jouerPause} aria-label={enSon ? 'Pause' : 'Lecture'}><Icone nom={enSon ? 'pause' : 'lecture'} taille={34} /></button>
+            <button class="ps-cmd__aux" onClick={avancer} aria-label={i === total - 1 ? 'Terminer' : 'Sujet suivant'}><Icone nom="sautsuiv" taille={26} /></button>
+            <button class="ps-cmd__petit ps-cmd__vitesse" onClick={() => setVitesse(VITESSES[(VITESSES.indexOf(vitesse) + 1) % VITESSES.length])}><span>{String(vitesse).replace('.', ',')} ×</span><small>Vitesse</small></button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="ps-onglets" role="tablist" aria-label="Contenu de la prière">
+        {[['texte', 'bible', 'Texte de la prière'], ['versets', 'bible', 'Versets'], ['notes', 'note', 'Notes'], ['sujets', 'liste', 'Sujets']].map(([k, ic, l]) => (
+          <button role="tab" aria-selected={onglet === k} onClick={() => setOnglet(k)}><Icone nom={ic} taille={20} /><span>{k === 'texte' ? 'Texte' : l}</span></button>))}
+      </nav>
+
+      <div class="ps-corps">
+        {onglet === 'texte' && (
+          <>
+            {phaseChange && s.phaseTexte && <p class="ps-phase"><TexteRefs texte={s.phaseTexte} /></p>}
+            <section class={'ps-cadre' + (ouvertTexte ? ' ps-cadre--ouvert' : '')} key={i}>
+              <span class="ps-cadre__guillemet" aria-hidden="true">“</span>
+              <div class="ps-cadre__texte">
+                {s.titre && <h2>{s.titre}</h2>}
+                <p><TexteRefs texte={s.texte} /></p>
+                {ouvertTexte && s.aide && <p class="ps-cadre__aide"><b>Comment prier ce temps ?</b> <TexteRefs texte={s.aide} /></p>}
+              </div>
+              <button class="ps-cadre__fleche" onClick={() => setOuvertTexte(!ouvertTexte)} aria-expanded={ouvertTexte} aria-label={ouvertTexte ? 'Réduire le texte' : 'Voir tout le texte'}><Icone nom="chevron" taille={22} /></button>
+            </section>
+            <p class="ps-consigne">{v.muet && v.id === vid ? "Ton téléphone n'a pas de voix : lis le texte à l'écran. " : ''}{enPause ? 'En pause.' : voixEnCours ? 'La voix lit le sujet…' : rythme ? 'Prie maintenant, avec tes mots.' : 'Prie avec tes mots, puis touche le bouton suivant.'}</p>
+          </>
+        )}
+        {onglet === 'versets' && (
+          <section class="ps-liste">
+            {refs.length ? refs.map((r) => <p class="ps-verset"><Icone nom="bible" taille={20} /> <TexteRefs texte={r} /></p>) : <p class="ps-vide">Aucun verset n'est cité dans cette prière.</p>}
+          </section>
+        )}
+        {onglet === 'notes' && (
+          <section class="ps-liste">
+            <label class="ps-note__label" for="ps-note">Mes notes pour cette prière</label>
+            <textarea id="ps-note" class="ps-note" rows="6" value={note} onInput={(e) => garderNote(e.currentTarget.value)} placeholder="Écris ici ce que Dieu te met à cœur…" />
+            <a class="ps-lien" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
+          </section>
+        )}
+        {onglet === 'sujets' && (
+          <section class="ps-liste">
+            {sujets.map((x, k) => (
+              <button class={'ps-sujet' + (k === i ? ' ps-sujet--actif' : '') + (k < i ? ' ps-sujet--fait' : '')} onClick={() => { aller(k); setOnglet('texte'); }}>
+                <span class="ps-sujet__num">{k < i ? <Icone nom="verifie" taille={16} /> : k + 1}</span><span>{x.titre || court(x.texte)}</span>
+              </button>))}
+          </section>
+        )}
       </div>
-      <div class="prier-plein__progres" aria-hidden="true"><span style={{ width: `${(Math.min(i, total) / total) * 100}%` }} /></div>
+    </div>
+  );
+}
 
-      {!fini ? (
-        <div class="prier-plein__corps" key={i}>
-          <p class="prier-plein__etape">Sujet {i + 1} sur {total}{s.phase ? ' · ' + s.phase : ''}</p>
-          {phaseChange && s.phaseTexte && <p class="prier-plein__phase"><TexteRefs texte={s.phaseTexte} /></p>}
-          {s.titre && <h2>{s.titre}</h2>}
-          <p class="prier-plein__texte"><TexteRefs texte={s.texte} /></p>
-          {s.aide && (aide
-            ? <p class="prier-plein__aide"><TexteRefs texte={s.aide} /></p>
-            : <button class="lien prier-plein__aide-lien" onClick={() => setAide(true)}><Icone nom="ampoule" taille={16} /> Comment prier ce temps ?</button>)}
-          <div class="prier-plein__consigne">
-            {v.muet && v.id === vid && <span class="prier-plein__muet">Ton téléphone n'a pas de voix installée : lis le sujet à l'écran.</span>}
-            {voixEnCours ? <span><Icone nom="son" taille={18} /> La voix lit le sujet…</span>
-              : rythme ? <>
-                  <span class="prier-plein__minuteur"><i style={{ width: `${(reste / rythme) * 100}%` }} /></span>
-                  <span>Prie maintenant, avec tes mots. {enPause ? 'En pause.' : i === total - 1 ? `Fin dans ${reste} s.` : `Sujet suivant dans ${reste} s.`}</span>
-                  <button class="lien" onClick={() => setEnPause(!enPause)}>{enPause ? 'Reprendre' : 'Pause'}</button>
-                </>
-              : <span><Icone nom="priere" taille={18} /> Prie maintenant, avec tes mots. Puis touche « Suivant ».</span>}
+// Fin de prière, d'après la maquette : merci, mes sujets, que faire ensuite.
+function FinPriere({ id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer }) {
+  return (
+    <div class="prier-plein ps ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
+      <header class="ps-tete">
+        <button class="ps-btn" onClick={fermer} aria-label="Fermer"><Icone nom="retour" taille={24} /></button>
+        <span class="ps-logo"><b>YESHAYA</b><small>L'ÉTERNEL EST SALUT</small></span>
+        {partage ? <button class="ps-btn" onClick={() => partager(partage)} aria-label="Partager"><Icone nom="partager" taille={22} /></button> : <span class="ps-btn" />}
+      </header>
+      <div class="ps-defile">
+        <section class="ps-hero ps-hero--fin">
+          <img src="/assets/maquette/h-fin.webp" alt="" />
+          <div class="ps-hero__texte">
+            <span class="ps-chip"><Icone nom="priere" taille={18} /> Prière terminée</span>
+            <h1>{titre}</h1>
+            <p>Merci d'avoir pris ce temps devant Dieu.</p>
           </div>
+        </section>
+        <section class="ps-fin-carte">
+          <span class="ps-fin-carte__ok"><Icone nom="verifie" taille={26} /></span>
+          <div><b>Ta prière est terminée !</b><small>Confie tes sujets à Dieu et continue de lui faire confiance.</small></div>
+          <button class="ps-fin-carte__rejouer" onClick={recommencer}><Icone nom="rejouer" taille={20} /> Reprendre la prière</button>
+        </section>
+        {priereFinale && <p class="ps-fin-priere"><em>{priereFinale}</em></p>}
+        <div class="ps-fin-titre"><h2>Mes sujets de prière</h2><a class="ps-ajouter" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="coeur" taille={16} /> Ajouter un sujet</a></div>
+        <ul class="ps-fin-sujets">
+          {sujets.map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
+        </ul>
+        {finExtra}
+        <div class="ps-fin-tuiles">
+          <a href="#/priere/journal?nouveau=1" onClick={fermer}><img src="/assets/maquette/ic-journal.webp" alt="" /><b>Écrire mes notes spirituelles</b></a>
+          <a href="#/priere/journal" onClick={fermer}><Icone nom="grandir" taille={30} /><b>Noter une réponse de Dieu</b></a>
+          <a href="#/evangeliser/temoignage" onClick={fermer}><Icone nom="trophee" taille={30} /><b>Partager un témoignage</b></a>
         </div>
-      ) : (
-        <div class="prier-plein__corps prier-plein__fin">
-          <span class="prier-plein__amen"><Icone nom="verifie" taille={40} /></span>
-          <h2>Amen !</h2>
-          <p class="prier-plein__texte">Tu as prié les {total} sujets. C'est noté dans ta vie de prière.</p>
-          {priereFinale && <p class="prier-plein__priere"><em>{priereFinale}</em></p>}
-          {finExtra}
-          <button class="bouton bouton--or prier-plein__large" onClick={fermer}>Amen, terminer</button>
-          <SuiteJournee fermer={fermer} />
-          {suivant && <a class="lien" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
-          <PlusLoin titre={titre} id={id} fermer={fermer} />
-          <div class="prier-plein__petits">
-            <a class="bouton bouton--contour bouton--petit" href="#/priere/demander" onClick={fermer}><Icone nom="coeur" taille={18} /> Demander la prière</a>
-            <a class="bouton bouton--contour bouton--petit" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
-            {partage && <button class="bouton bouton--contour bouton--petit" onClick={() => partager(partage)}><Icone nom="partager" taille={18} /> Partager</button>}
-          </div>
-          <button class="lien prier-plein__retour" onClick={fermer}>{retour}</button>
-        </div>
-      )}
-
-      {!fini && (
-        <div class="prier-plein__commandes prier-plein__commandes--trois">
-          <button class="bouton bouton--contour" onClick={reculer} disabled={i === 0} aria-label="Sujet précédent"><Icone nom="retour" taille={20} /></button>
-          <button class={'bouton prier-plein__ecouter' + (voixEnCours ? ' prier-plein__ecouter--actif' : '')} onClick={ecouter}>
-            <Icone nom={voixEnCours ? 'pause' : 'son'} taille={22} /> {voixEnCours ? 'Arrêter' : 'Écouter'}</button>
-          <button class="bouton bouton--or" onClick={avancer}>{i === total - 1 ? 'Terminer' : 'Suivant'} <Icone nom={i === total - 1 ? 'verifie' : 'chevron'} taille={18} /></button>
-        </div>
-      )}
+        <button class="mq-bouton ps-fin-amen" onClick={fermer}>Amen, terminer</button>
+        <SuiteJournee fermer={fermer} />
+        <section class="ps-maintenant">
+          <Icone nom="ampoule" taille={30} />
+          <div><b>Et maintenant ?</b><small>Reste dans la paix, vis ce que tu as prié et attends la réponse de Dieu avec foi.</small></div>
+          <a class="ps-maintenant__bouton" href="#/priere" onClick={fermer}><Icone nom="bible" taille={18} /> Voir d'autres prières</a>
+        </section>
+        {suivant && <a class="ps-lien ps-lien--centre" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
+        <PlusLoin titre={titre} id={id} fermer={fermer} />
+        <button class="ps-lien ps-lien--centre" onClick={fermer}>{retour}</button>
+      </div>
     </div>
   );
 }
