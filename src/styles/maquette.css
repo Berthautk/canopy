@@ -618,3 +618,10 @@
 .bb-encours__go { justify-self: stretch; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 999px; background: linear-gradient(#F9D56A, #F2B722); color: #2b1a05; font-weight: 800; font-size: 1rem; }
 :root[data-theme='sombre'] .bb-encours__titre, :root[data-theme='sombre'] .bb-encours { color: #fff; }
 :root[data-theme='sombre'] .bb-encours__ligne .progression, :root[data-theme='sombre'] .nc-prog .progression { background: rgba(255,255,255,.18); }
+.mq-autres a + a::before { content: '|'; margin-right: 11px; color: var(--texte-doux); font-weight: 400; }
+.me-parcours .ligne__corps { flex: 1; min-width: 0; }
+.me-parcours__barre { display: block; margin-top: 6px; }
+.me-parcours__barre .progression { background: #E3E3E3; }
+.me-parcours__barre .progression span { background: #2E9E5B; }
+.me-parcours b.me-parcours__pct { font-size: 1.5rem; white-space: nowrap; }
+:root[data-theme='sombre'] .me-parcours__barre .progression { background: rgba(255,255,255,.18); }

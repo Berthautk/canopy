@@ -91,7 +91,7 @@ function titre([a, b, c, d]) {
   if (a === 'temoignages') return b ? 'Témoignage' : 'Témoignages';
   if (a === 'annonces') return b ? 'Annonce' : 'Annonces';
   if (a === 'admin') return 'Espace administrateur';
-  if (a === 'plus') return 'Mon espace';
+  if (a === 'plus') return null;  // le titre est dans l'image (maquette 06)
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
   if (a === 'orizon') return b === 'jour' ? 'Vaincre en 90 jours · Jour ' + c : 'Vaincre en 90 jours';

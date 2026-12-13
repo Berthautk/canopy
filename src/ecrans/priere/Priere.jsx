@@ -154,7 +154,7 @@ function CartePriereMaintenant({ v, jourC }) {
       <div class={'mq-pm' + (aube ? '' : ' mq-pm--photo')}>
         {aube ? <img src="/assets/maquette/h-veille-femme.webp" alt="" /> : <img class="mq-pm__plein" src={v.image} alt="" />}
         <div class="mq-pm__texte">
-          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> {v.titre}</span><span class="mq-pm__heure"><Icone nom="calendrier" taille={16} /> {String(v.heures).replace(/\s*[–-]\s*/g, ' – ')}</span></span>
+          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> {v.titre}</span><span class="mq-pm__heure"><Icone nom="horloge" taille={16} /> {String(v.heures).replace(/\s*[–-]\s*/g, ' – ')}</span></span>
           {jourC && <small>Thème du jour :</small>}
           {jourC && <h2>{jourC.priere.charAt(0).toUpperCase() + jourC.priere.slice(1)}</h2>}
           <a class="mq-bouton mq-bouton--gauche" href={'#/priere/veille/' + v.id.replace('veille-', '')}><Icone nom="lecture" taille={20} /> Commencer</a>
