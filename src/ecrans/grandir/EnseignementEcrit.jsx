@@ -1,6 +1,7 @@
 import { illustrations } from '../../donnees/illustrations.js';
-import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { Icone, Embleme } from '../../composants/Icone.jsx';
+import { retour } from '../../outils/routeur.js';
+import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
 import { PileCartes, effacerProgres } from '../../composants/PileCartes.jsx';
@@ -53,6 +54,67 @@ function plan(e) {
 }
 
 
+// Séries suivies (bouton « Suivi » de l'auteur) : l'accueil montre d'abord l'enseignement du jour de ces séries.
+const CLE_SUIVIES = 'yeshaya:series-suivies';
+export const seriesSuivies = () => { try { return JSON.parse(localStorage.getItem(CLE_SUIVIES) || '[]'); } catch { return []; } };
+function basculerSerie(niv) {
+  const l = seriesSuivies(), n = l.includes(niv) ? l.filter((x) => x !== niv) : [...l, niv];
+  try { localStorage.setItem(CLE_SUIVIES, JSON.stringify(n)); } catch {}
+  return n.includes(niv);
+}
+// Engagements pris avec « Je m'engage » (carte « Ma décision aujourd'hui ») : date par enseignement.
+const CLE_ENGAGEMENTS = 'yeshaya:engagements';
+const engagements = () => { try { return JSON.parse(localStorage.getItem(CLE_ENGAGEMENTS) || '{}'); } catch { return {}; } };
+
+// En-tête vert des enseignements (maquette 07) : retour, logo, partager, menu ⋮.
+function EnteteEns({ partage, menu }) {
+  const [ouvert, setOuvert] = useState(false);
+  const ref = useRef(null);
+  useEffect(() => {
+    const el = ref.current; if (!el) return;
+    const maj = () => document.documentElement.style.setProperty('--haut-entete', el.getBoundingClientRect().height + 'px');
+    maj(); if (typeof ResizeObserver === 'undefined') return;
+    const o = new ResizeObserver(maj); o.observe(el); return () => o.disconnect();
+  }, []);
+  return (
+    <header class="en-tete" ref={ref}>
+      <button class="ps-btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={26} /></button>
+      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme class="en-tete__embleme" /><span><b>YESHAYA</b><small>L'ÉTERNEL EST SALUT</small></span></a>
+      {partage ? <button class="ps-btn" onClick={partage} aria-label="Partager cet enseignement"><Icone nom="partager" taille={24} /></button> : <span class="ps-btn" />}
+      {menu?.length ? <button class="ps-btn" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert} aria-label="Plus d'options"><Icone nom="points" taille={24} /></button> : <span class="ps-btn" />}
+      {ouvert && <>
+        <div class="en-menu__fond" onClick={() => setOuvert(false)} />
+        <div class="en-menu" role="menu">
+          {menu.map(([t, ic, f]) => <button role="menuitem" onClick={() => { setOuvert(false); f(); }}><Icone nom={ic} taille={20} /> {t}</button>)}
+        </div>
+      </>}
+    </header>
+  );
+}
+
+// Carte « Ma décision aujourd'hui » : une décision concrète, écrite pour chaque enseignement, et « Je m'engage ».
+function Decision({ e }) {
+  const [quand, setQuand] = useState(() => engagements()[e.id] || null);
+  const engager = () => {
+    const l = engagements(), d = new Date().toISOString().slice(0, 10);
+    if (quand) delete l[e.id]; else l[e.id] = d;
+    try { localStorage.setItem(CLE_ENGAGEMENTS, JSON.stringify(l)); } catch {}
+    setQuand(quand ? null : d);
+    if (!quand) compter('engagement', e.id);
+  };
+  return (
+    <section class={'en-decision' + (quand ? ' en-decision--prise' : '')}>
+      <span class="en-decision__icone"><Icone nom="cible" taille={34} /></span>
+      <div class="en-decision__corps">
+        <h3>Ma décision aujourd'hui</h3>
+        <p>{e.decision}</p>
+        {quand && <small>Engagé le {new Date(quand + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}. Écris-le dans ton journal pour t'en souvenir.</small>}
+      </div>
+      <button class="en-decision__btn" onClick={engager} aria-pressed={!!quand}><Icone nom="verifie" taille={20} /> {quand ? 'Engagé' : "Je m'engage"}</button>
+    </section>
+  );
+}
+
 // Enseignement : une page courte (titre, résumé, un seul bouton), puis la lecture seule, sur tout l'écran.
 // Avant de lire, des cartes une à la fois : reprendre ou recommencer, le sujet, lire ou écouter.
 // Avant la lecture, la page reste légère : les questions et le travail viennent après l'enseignement.
@@ -68,6 +130,7 @@ export function AvantLecture({ questions, devoir, pl, retour }) {
 }
 
 export function EnseignementEcrit({ id, ecouter }) {
+  const [suivi, setSuivi] = useState(null);
   const [etat, setEtat] = useState({ chargement: true });
   const [pile, setPile] = useState(false);
   const [lecture, setLecture] = useState(null);
@@ -91,9 +154,9 @@ export function EnseignementEcrit({ id, ecouter }) {
   });
   const lance = useRef(false);
   const e = etat.e;
-  if (etat.chargement) return <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement de l'enseignement…</p></div>;
-  if (etat.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Cet enseignement n'est pas encore sur ton téléphone. Connecte-toi une fois à Internet pour l'ouvrir : il restera ensuite disponible hors ligne.</p></div>;
-  if (!e) return <div class="page"><p class="ligne__desc">Enseignement introuvable.</p></div>;
+  if (etat.chargement) return <><EnteteEns /><div class="page"><p class="verset__attente" style="margin-top:16px">Chargement de l'enseignement…</p></div></>;
+  if (etat.erreur) return <><EnteteEns /><div class="page"><p class="verset__erreur" style="margin-top:16px">Cet enseignement n'est pas encore sur ton téléphone. Connecte-toi une fois à Internet pour l'ouvrir : il restera ensuite disponible hors ligne.</p></div></>;
+  if (!e) return <><EnteteEns /><div class="page"><p class="ligne__desc">Enseignement introuvable.</p></div></>;
   const { blocs, pos } = plan(e);
   const imgs = illustrations(e);
   const nb = e.sections.length, lu = l.lus.includes(id), r = repriseLecture(id);
@@ -105,7 +168,19 @@ export function EnseignementEcrit({ id, ecouter }) {
     setTimeout(() => document.getElementById('apres-lecture')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
   };
   const pl = placeDans(e.id);
+  const estSuivie = pl && (suivi ?? seriesSuivies().includes(pl.niv));
+  const partagerEns = () => partager({ titre: e.titre, texte: `${e.titre}\n${e.resume}${e.video ? '\nVidéo : ' + e.video : ''}`, chemin: 'grandir/enseignement/' + e.id });
+  const menu = [
+    ['Écouter l\'enseignement', 'son', () => ouvrir({ partie: 0, voix: true, depuisDebut: true })],
+    ['Mes notes', 'note', () => setOnglet('notes')],
+    ['Les versets cités', 'bible', () => setOnglet('versets')],
+    pl && ['Tous les enseignements de ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
+    ['Écrire dans mon journal', 'note', () => { location.hash = '#/priere/journal?nouveau=1'; }],
+  ].filter(Boolean);
+  const photoResume = imgs.find((x) => x && x !== e.image);
   return (
+    <>
+    <EnteteEns partage={partagerEns} menu={menu} />
     <div class="page enseignement-ecrit">
       <div class="en-hero"><img src={e.image} alt="" />
         <div class="en-hero__texte">
@@ -124,6 +199,8 @@ export function EnseignementEcrit({ id, ecouter }) {
           <span class="en-auteur__rond">{(e.auteur || 'Y').replace(/^Pasteur\s+/, '').charAt(0)}</span>
           <span class="ligne__corps"><b>{e.auteur || 'Yeshaya'}</b>
             <small>{pl ? `Série : ${pl.nom} (${pl.num}/${pl.total})` : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
+          {pl && <button class={'en-suivi' + (estSuivie ? ' en-suivi--on' : '')} onClick={() => setSuivi(basculerSerie(pl.niv))} aria-pressed={!!estSuivie}
+            aria-label={estSuivie ? 'Ne plus suivre la série ' + pl.nom : 'Suivre la série ' + pl.nom}>{estSuivie ? <><Icone nom="verifie" taille={18} /> Suivi</> : '+ Suivre'}</button>}
         </div>
       )}
       <div class="en-onglets" role="tablist">
@@ -132,14 +209,18 @@ export function EnseignementEcrit({ id, ecouter }) {
       </div>
 
       {onglet === 'contenu' && <div class="en-contenu">
-        <h2 class="en-titre">Résumé de l'enseignement</h2>
-        <p class="en-resume">{e.resume}</p>
-        {e.verset_de_base && <div class="en-verset"><CarteVerset reference={e.verset_de_base} /></div>}
+        <div class="en-resume-bloc">
+          <div><h2 class="en-titre">Résumé de l'enseignement</h2>
+            <p class="en-resume">{e.resume}</p></div>
+          {photoResume && <img class="en-resume__photo" src={photoResume} alt="" loading="lazy" />}
+        </div>
+        {e.verset_de_base && <CarteCitation reference={e.verset_de_base} />}
         <h2 class="en-titre">Points clés</h2>
         <ol class="en-points">
           {e.sections.map((x, i) => (
             <li><button onClick={() => ouvrir({ partie: i + 1, voix: voixChoisie })}><span class="en-points__num">{x.numero}</span><span>{x.titre}</span><Icone nom="chevron" taille={18} /></button></li>))}
         </ol>
+        {e.decision && <Decision e={e} />}
         {!lu && <AvantLecture questions={e.questions?.length} devoir={e.devoir?.length > 0} pl={pl} />}
       </div>}
       {onglet === 'notes' && <div class="en-contenu">
@@ -148,7 +229,7 @@ export function EnseignementEcrit({ id, ecouter }) {
         <a class="ps-lien" href="#/priere/journal?nouveau=1"><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
       </div>}
       {onglet === 'versets' && <div class="en-contenu">
-        {refsEns(e).length ? refsEns(e).map((x) => <div class="en-verset"><CarteVerset reference={x} /></div>) : <p class="ps-vide">Aucun verset dans cet enseignement.</p>}
+        {refsEns(e).length ? refsEns(e).map((x) => <CarteCitation reference={x} />) : <p class="ps-vide">Aucun verset dans cet enseignement.</p>}
       </div>}
       {onglet === 'ressources' && <div class="en-contenu">
         {e.prieres_liees?.length > 0 && <PrieresLiees liens={e.prieres_liees} />}
@@ -175,7 +256,7 @@ export function EnseignementEcrit({ id, ecouter }) {
             {pl.suivant && <a class="bouton bouton--or" style="width:100%" href={lienDe(pl.suivant)}>Suite : ENS{pl.suivant.num} · {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
             <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>
           </section>)}
-        <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={() => partager({ titre: e.titre, texte: `${e.titre}\n${e.resume}${e.video ? '\nVidéo : ' + e.video : ''}`, chemin: 'grandir/enseignement/' + e.id })}>
+        <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={partagerEns}>
           <Icone nom="partager" taille={18} /> Partager cet enseignement</button>
         {e.titre_original && <p class="source-mention"><b>Titre original :</b> {e.titre_original}</p>}
         {e.traduction && <p class="source-mention">{e.traduction}</p>}
@@ -198,7 +279,7 @@ export function EnseignementEcrit({ id, ecouter }) {
             {e.resume && <p class="lecteur__resume">{e.resume}</p>}
             {e.auteur && e.auteur !== 'Yeshaya' && <p class="lecteur__resume lecteur__resume--auteur">{e.auteur.startsWith('Pasteur') ? 'Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : 'Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '')}</p>}
           </div>
-          {e.verset_de_base && <div {...va(pos.base)}><CarteVerset reference={e.verset_de_base} /></div>}
+          {e.verset_de_base && <div {...va(pos.base)}><CarteCitation reference={e.verset_de_base} /></div>}
           {e.objectifs?.length > 0 && (
             <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Dans cet enseignement</h3>
               <ul class="objectifs">{e.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
@@ -214,7 +295,7 @@ export function EnseignementEcrit({ id, ecouter }) {
               </div>
               {s.blocs.map((b, j) => {
                 const attr = va(pos[`s${i}b${j}`]);
-                return b.verset ? <div {...attr}><CarteVerset reference={b.verset} /></div>
+                return b.verset ? <div {...attr}><CarteCitation reference={b.verset} /></div>
                   : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
                   : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
               })}
@@ -223,6 +304,7 @@ export function EnseignementEcrit({ id, ecouter }) {
         </LecteurConcentre>
       )}
     </div>
+    </>
   );
 }
 

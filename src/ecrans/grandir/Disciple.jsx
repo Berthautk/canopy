@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset, usePassage } from '../../composants/Verset.jsx';
+import { CarteCitation, usePassage } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { DEFIS } from '../../donnees/contenu.js';
@@ -101,7 +101,7 @@ export function VersetSemaine() {
   const masque = mots.map((m, i) => (niveau && (i * 7 + niveau * 3) % 4 < niveau ? m.replace(/[\p{L}\p{N}]/gu, '_') : m)).join(' ');
   return (
     <div class="page">
-      <div style="margin-top:14px">{niveau === 0 && <CarteVerset reference={ref} />}</div>
+      <div style="margin-top:14px">{niveau === 0 && <CarteCitation reference={ref} />}</div>
       <section class="carte bloc">
         <h3>Apprendre par cœur</h3>
         <p class="ligne__desc">{niveau === 0 ? 'Lis le verset ci-dessus à voix haute trois fois. Puis cache des mots, et récite-le sans regarder.' : 'Récite le verset en remplissant les trous. Touche « Tout voir » pour vérifier.'}</p>
@@ -112,7 +112,7 @@ export function VersetSemaine() {
         {d.versets[ref] ? <p style="margin-top:12px"><Icone nom="verifie" /> Appris le {dateCourte(d.versets[ref])}.</p>
           : <button class="bouton bouton--or" style="width:100%;margin-top:12px" onClick={() => { marquerVersetAppris(ref); compter('verset-appris'); notifier('Bravo ! Ce verset est dans ton cœur.'); }}>Je le connais par cœur</button>}
       </section>
-      {Object.keys(d.versets).length > 0 && <><h2 class="titre-section">Mes versets appris</h2><div class="liste">{Object.keys(d.versets).map((r) => <CarteVerset reference={r} />)}</div></>}
+      {Object.keys(d.versets).length > 0 && <><h2 class="titre-section">Mes versets appris</h2><div class="liste">{Object.keys(d.versets).map((r) => <CarteCitation reference={r} />)}</div></>}
     </div>
   );
 }

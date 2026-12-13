@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { CarteCitation } from '../../composants/Verset.jsx';
 import { SUJETS } from '../../donnees/contenu.js';
 import { simplifier } from '../../bible/references.js';
 
@@ -17,7 +17,7 @@ export function Sujets({ id }) {
           <div><h2>{sujet.titre}</h2><p>{sujet.description}</p></div>
         </div>
         <p class="sujet__compte"><Icone nom="bible" taille={18} /> {sujet.versets.length} versets</p>
-        <div class="liste">{sujet.versets.map((r) => <CarteVerset reference={r} />)}</div>
+        <div class="liste">{sujet.versets.map((r) => <CarteCitation reference={r} />)}</div>
       </div>
     );
   }

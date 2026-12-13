@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'preact/hooks';
 import { PrierPlein } from '../ecrans/priere/PrierPlein.jsx';
 import { Icone } from './Icone.jsx';
-import { CarteVerset } from './Verset.jsx';
+import { CarteCitation } from './Verset.jsx';
 import { BarreEcoute, useVoixActive } from './Ecouter.jsx';
 import { voix, lireAVoixHaute, arreterVoix } from '../audio/voix.js';
 import { parcours, noterDecision } from '../donnees/priere.js';
@@ -84,7 +84,7 @@ export function FinEvangile({ source = 'evangelisation', depart = 'question' }) 
         {PARTIES.map((x, k) => <div style="margin-top:14px">
           <h4 {...va(idx[k][0])}>{x.titre}</h4>
           {x.texte.map((t, j) => <p {...va(idx[k][j + 1])}>{t}</p>)}
-          {x.versets && <div class="liste">{x.versets.map((r) => <CarteVerset reference={r} />)}</div>}
+          {x.versets && <div class="liste">{x.versets.map((r) => <CarteCitation reference={r} />)}</div>}
         </div>)}
         <h4 style="margin-top:16px" {...va(blocs.length - 1)}>Es-tu d'accord pour prier maintenant ?</h4>
         <button class="bouton bouton--or" style="width:100%" onClick={() => { arreterVoix(); compter('priere-salut-debut', source); setPrie(true); }}><Icone nom="priere" taille={20} /> Oui, je veux prier maintenant</button>

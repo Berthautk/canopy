@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { Accordeon } from '../../composants/Accordeon.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { useSignal } from '../../outils/signal.js';
@@ -31,7 +31,7 @@ export function Jeune() {
           <span class="ligne__desc">Pourquoi jeûner, les cinq jeûnes de la Bible, intercéder, veiller.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>
-      <CarteVerset reference={C.verset} />
+      <CarteCitation reference={C.verset} />
 
       <section class="carte bloc jeune__rythme">
         <h2>Mon rythme de jeûne</h2>

@@ -2,7 +2,7 @@ import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { useState, useEffect, useRef } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset, usePassage, cheminLire } from '../../composants/Verset.jsx';
+import { CarteCitation, usePassage, cheminLire } from '../../composants/Verset.jsx';
 import { ecrireReference } from '../../bible/references.js';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
@@ -490,7 +490,7 @@ function LeconPriere({ id, l, titre, lancer }) {
               <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{s.titre}</h2>
               {s.blocs.map((b, j) => {
                 const attr = va(pos[`s${i}b${j}`]);
-                return b.verset ? <div {...attr}><CarteVerset reference={b.verset} /></div>
+                return b.verset ? <div {...attr}><CarteCitation reference={b.verset} /></div>
                   : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
                   : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
               })}

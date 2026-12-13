@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { CarteCitation } from '../../composants/Verset.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { ACCOMPAGNEMENT, ENSEIGNEMENTS, chargerFiche, numeroEns } from '../../donnees/contenu.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
@@ -610,7 +610,7 @@ export function Pas({ id, role, imprimer, disciple }) {
 
       <section class="carte bloc">
         <h3 style="margin-top:0">Verset à mémoriser</h3>
-        <CarteVerset reference={f.verset_memoire} />
+        <CarteCitation reference={f.verset_memoire} />
         {!acc && <a class="lien" href="#/jouer/memoriser" style="display:inline-block;margin-top:6px">S'entraîner avec le jeu « Mémoriser »</a>}
       </section>
 

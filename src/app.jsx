@@ -217,7 +217,8 @@ export function App() {
 
   return (
     <div class={'app' + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
-      <Entete titre={titre(r.segments)} />
+      {/* Les enseignements ont leur propre en-tête vert (maquette 07) : retour, logo, partager, menu. */}
+      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || (r.segments[1] === 'decouvrir-jesus' && DJ_FONDUS[r.segments[2]]))) && <Entete titre={titre(r.segments)} />}
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
       <MiniLecteur />
