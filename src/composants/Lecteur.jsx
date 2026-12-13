@@ -49,7 +49,7 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
 
   useEffect(() => {
     // On se place à la partie où l'on s'était arrêté, puis la voix part si elle a été choisie.
-    if (depart.partie >= 2) {
+    if (depart.partie >= 1) {
       const el = corps.current?.querySelector(`[data-partie="${depart.partie}"]`);
       if (el) corps.current.scrollTop = el.offsetTop - 16;
     }
@@ -81,15 +81,33 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
   };
   const enLecture = actif && v.lecture;
 
+  // Barre glissante : le doigt sur la barre fait défiler le texte ; au relâcher, la voix reprend au passage visible.
+  const glisser = (e) => {
+    const c = corps.current; if (!c) return;
+    const r = Number(e.currentTarget.value) / 1000;
+    setRatio(r); c.scrollTop = r * Math.max(0, c.scrollHeight - c.clientHeight);
+  };
+  const lacher = () => {
+    const c = corps.current; if (!c || !actif) return;
+    const haut = c.getBoundingClientRect().top + 30;
+    for (const el of c.querySelectorAll('[data-voix]')) {
+      if (el.getBoundingClientRect().bottom > haut) { lireAVoixHaute(id, blocs, +el.dataset.voix || 0); break; }
+    }
+  };
+
   return (
     <div class="lecteur" role="dialog" aria-modal="true" aria-label={'Lecture : ' + titre}>
       <div class="lecteur__tete">
+        <button class="lecteur__fermer" onClick={fermer} aria-label="Fermer la lecture"><Icone nom="retour" taille={24} /></button>
         <span class="lecteur__titre">{titre}</span>
         {passer && <button class="lecteur__passer" onClick={passer}>Passer à la prière</button>}
-        <button class="lecteur__fermer" onClick={fermer} aria-label="Fermer la lecture"><Icone nom="fermer" taille={22} /></button>
       </div>
-      <div class="lecteur__progres" aria-hidden="true"><span style={{ width: ratio * 100 + '%' }} /></div>
-      {nbParties > 1 && <p class="lecteur__ou">{partie ? `Partie ${partie} sur ${nbParties}` : 'Début'}</p>}
+      <div class="lecteur__barre">
+        <span class="lecteur__ou">{partie ? `Partie ${partie}/${nbParties}` : 'Début'}</span>
+        <input type="range" min="0" max="1000" value={Math.round(ratio * 1000)} style={{ '--pct': ratio * 100 + '%' }}
+          aria-label="Avancer ou reculer dans la lecture" onInput={glisser} onChange={lacher} />
+        <span class="lecteur__ou">{Math.round(ratio * 100)} %</span>
+      </div>
 
       <div class="lecteur__corps" ref={corps} onScroll={defiler} data-defile>
         {children}

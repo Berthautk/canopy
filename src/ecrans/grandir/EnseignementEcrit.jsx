@@ -27,6 +27,15 @@ function placeDans(id) {
   return null;
 }
 
+// Tous les versets cités : le verset de base, ceux des blocs et les références des parties.
+function refsEns(e) {
+  const t = [];
+  const add = (x) => { if (x && !t.includes(x)) t.push(x); };
+  add(e.verset_de_base);
+  e.sections.forEach((s) => { s.blocs.forEach((b) => add(b.verset)); });
+  return t;
+}
+
 // Liste ordonnée de tout ce qui se lit à voix haute ; l'index sert aussi au surlignage.
 function plan(e) {
   const blocs = [], pos = {};
@@ -65,6 +74,10 @@ export function EnseignementEcrit({ id, ecouter }) {
   const [lecture, setLecture] = useState(null);          // { partie, voix } quand la lecture est ouverte
   const [voixChoisie, setVoixChoisie] = useState(voixLectureAvant);
   const l = useSignal(lectures);
+  const [onglet, setOnglet] = useState('contenu');
+  const cleN = 'yeshaya:note-ens:' + id;
+  const [note, setNote] = useState(() => { try { return localStorage.getItem(cleN) || ''; } catch { return ''; } });
+  const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleN, t); } catch {} };
   useEffect(() => {
     let actif = true; setEtat({ chargement: true }); setPile(false); setLecture(null);
     chargerEnseignement(id).then((e) => actif && setEtat({ e })).catch(() => actif && setEtat({ erreur: true }));
@@ -94,24 +107,57 @@ export function EnseignementEcrit({ id, ecouter }) {
   const pl = placeDans(e.id);
   return (
     <div class="page enseignement-ecrit">
-      <div class="theme-hero"><img src={e.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{e.theme} · {e.lecture_minutes} min de lecture</span><h2>{e.titre}</h2></div></div>
-      <p class="veille__theme">{e.resume}</p>
-      {e.auteur && e.auteur !== 'Yeshaya' && <p class="auteur-ens">{e.auteur}{e.autorisation === 'oui' && <span class="ecouter__autorisation"><Icone nom="verifie" taille={14} /> Utilisé avec autorisation</span>}
-        {e.autorisation === 'domaine_public' && <span class="ligne__desc">Domaine public · traduit de l'anglais</span>}</p>}
+      <div class="en-hero"><img src={e.image} alt="" />
+        <div class="en-hero__texte">
+          <span class="en-chip">Enseignement</span>
+          <h1>{e.titre}</h1>
+          <p>{e.theme} · {e.lecture_minutes} min de lecture</p>
+        </div>
+        <div class="en-lecteur">
+          <button class="en-play" onClick={() => setPile(true)} aria-label={r ? 'Continuer la lecture' : lu ? "Relire l'enseignement" : "Lire l'enseignement"}><Icone nom={r ? 'rejouer' : 'lecture'} taille={26} /></button>
+          <div class="en-barre"><span style={{ width: (lu ? 100 : r?.partie ? Math.min(100, (r.partie / nb) * 100) : 0) + '%' }} /></div>
+          <span class="en-temps">{lu ? 'Lu' : r?.partie >= 2 ? `${r.partie}/${nb}` : `${nb} parties`}</span>
+        </div>
+      </div>
+      {(e.auteur || pl) && (
+        <div class="en-auteur">
+          <span class="en-auteur__rond">{(e.auteur || 'Y').replace(/^Pasteur\s+/, '').charAt(0)}</span>
+          <span class="ligne__corps"><b>{e.auteur || 'Yeshaya'}</b>
+            <small>{pl ? `Série : ${pl.nom} (${pl.num}/${pl.total})` : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
+        </div>
+      )}
+      <div class="en-onglets" role="tablist">
+        {[['contenu', 'Contenu', 'bible'], ['notes', 'Notes', 'note'], ['versets', 'Versets', 'bible'], ['ressources', 'Ressources', 'telecharger']].map(([k, t, ic]) => (
+          <button role="tab" aria-selected={onglet === k} class={onglet === k ? 'on' : ''} onClick={() => setOnglet(k)}><Icone nom={ic} taille={20} /> {t}</button>))}
+      </div>
 
-      <button class="carte ouvrir-lecture" onClick={() => setPile(true)}>
-        <span class="ouvrir-lecture__icone"><Icone nom={r ? 'rejouer' : 'lecture'} taille={28} /></span>
-        <span class="ligne__corps">
-          <span class="ouvrir-lecture__titre">{r ? 'Continuer la lecture' : lu ? 'Relire l\'enseignement' : 'Lire l\'enseignement'}</span>
-          <span class="ligne__desc">{r?.partie >= 2 ? `Tu es à la partie ${r.partie} sur ${nb}` : `${nb} partie${nb > 1 ? 's' : ''} · environ ${e.lecture_minutes || 20} min · à lire ou à écouter`}</span>
-        </span>
-        <Icone nom="chevron" taille={22} />
-      </button>
+      {onglet === 'contenu' && <div class="en-contenu">
+        <h2 class="en-titre">Résumé de l'enseignement</h2>
+        <p class="en-resume">{e.resume}</p>
+        {e.verset_de_base && <div class="en-verset"><CarteVerset reference={e.verset_de_base} /></div>}
+        <h2 class="en-titre">Points clés</h2>
+        <ol class="en-points">
+          {e.sections.map((x, i) => (
+            <li><button onClick={() => ouvrir({ partie: i + 1, voix: voixChoisie })}><span class="en-points__num">{x.numero}</span><span>{x.titre}</span><Icone nom="chevron" taille={18} /></button></li>))}
+        </ol>
+        {!lu && <AvantLecture questions={e.questions?.length} devoir={e.devoir?.length > 0} pl={pl} />}
+      </div>}
+      {onglet === 'notes' && <div class="en-contenu">
+        <label class="ps-note__label" for="en-note">Mes notes pour cet enseignement</label>
+        <textarea id="en-note" class="ps-note" rows="8" value={note} onInput={(ev) => garderNote(ev.currentTarget.value)} placeholder="Écris ici ce que Dieu te dit…" />
+        <a class="ps-lien" href="#/priere/journal?nouveau=1"><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
+      </div>}
+      {onglet === 'versets' && <div class="en-contenu">
+        {refsEns(e).length ? refsEns(e).map((x) => <div class="en-verset"><CarteVerset reference={x} /></div>) : <p class="ps-vide">Aucun verset dans cet enseignement.</p>}
+      </div>}
+      {onglet === 'ressources' && <div class="en-contenu">
+        {e.prieres_liees?.length > 0 && <PrieresLiees liens={e.prieres_liees} />}
+        {e.ressources?.length > 0 && <Ressources items={e.ressources} />}
+        {pl && <a class="bouton bouton--contour" style="width:100%" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>}
+        {e.video && <LienVideo url={e.video} duree={e.video_duree} auteur={e.auteur} />}
+        {!e.prieres_liees?.length && !e.ressources?.length && !e.video && !pl && <p class="ps-vide">Pas de ressource pour cet enseignement.</p>}
+      </div>}
       {lu && <p class="hors-ligne-ok" style="justify-content:center;margin-top:8px"><Icone nom="verifie" taille={18} /> Enseignement lu</p>}
-      <LienVideo url={e.video} duree={e.video_duree} auteur={e.auteur} />
-
-      {!lu && <AvantLecture questions={e.questions?.length} devoir={e.devoir?.length > 0} pl={pl} />}
       {lu && <div id="apres-lecture">
         {e.questions?.length > 0 && <Questions e={e} />}
         {e.devoir?.length > 0 && (
