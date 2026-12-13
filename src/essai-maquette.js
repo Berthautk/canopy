@@ -1,4 +1,5 @@
 // BRANCHE D'ESSAI SEULEMENT (essai-publications) : imite le serveur pour voir les écrans sans base de données.
+try { if (!sessionStorage.getItem('yeshaya:admin')) sessionStorage.setItem('yeshaya:admin', 'essai'); } catch {}
 const M = (window.__essaiMedia = window.__essaiMedia || {});
 const CLE = 'essai:pubs';
 const lire = () => { try { return JSON.parse(localStorage.getItem(CLE)); } catch { return null; } };
