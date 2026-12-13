@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'preact/hooks';
+import { PrierPlein } from '../ecrans/priere/PrierPlein.jsx';
 import { Icone } from './Icone.jsx';
 import { CarteVerset } from './Verset.jsx';
 import { BarreEcoute, useVoixActive } from './Ecouter.jsx';
@@ -116,43 +117,10 @@ function Berger() {
   );
 }
 
-// La prière à répéter, une courte phrase à la fois : la voix dit la phrase, la personne la répète, puis touche « J'ai répété ».
+// La prière pour recevoir Jésus : la même séance que toutes les prières, une phrase à répéter à la fois, sur tout l'écran.
 function PriereSalut({ id, fermer, fin }) {
-  const [i, setI] = useState(-1);                 // -1 : consigne ; PHRASES.length : amen
-  const v = useSignal(voix);
-  const parle = v.id === id && v.lecture;
-  const dire = (n) => {
-    if (n < 0) return lireAVoixHaute(id, [{ texte: 'Prions ensemble. Je te donne une phrase. Tu la répètes à voix haute, du fond de ton cœur. Puis tu passes à la suivante.' }]);
-    if (n >= PHRASES.length) return lireAVoixHaute(id, [{ texte: 'Amen. Tu es devenu enfant de Dieu.' }]);
-    lireAVoixHaute(id, [{ texte: PHRASES[n] }]);
-  };
-  useEffect(() => { dire(i); }, [i]);
-  useEffect(() => () => arreterVoix(), []);
-  const dernier = i === PHRASES.length - 1;
-
-  return (
-    <div class="priere-guidee" role="dialog" aria-modal="true" aria-label="Prière pour recevoir Jésus">
-      <div class="priere-guidee__tete"><span>Prière pour recevoir Jésus</span>
-        <button class="rond" onClick={fermer} aria-label="Quitter"><Icone nom="fermer" taille={20} /></button></div>
-      <div class="priere-guidee__progres" aria-hidden="true"><span style={{ width: `${(Math.max(0, i) / PHRASES.length) * 100}%` }} /></div>
-      <div class="priere-guidee__corps">
-        {i < 0 && <><p class="priere-guidee__etape">Répète après moi</p>
-          <p class="priere-guidee__texte">Je te donne une phrase, une seule à la fois. Tu la répètes à voix haute, ou dans ton cœur, puis tu touches « J'ai répété ». Prends ton temps : Dieu t'écoute.</p></>}
-        {i >= 0 && i < PHRASES.length && <>
-          <p class="priere-guidee__etape">Phrase {i + 1} sur {PHRASES.length}</p>
-          <h2 style="font-size:1.6rem;line-height:1.4">{PHRASES[i]}</h2>
-          <p class="priere-guidee__consigne"><Icone nom="priere" taille={20} /> {parle && !v.muet ? 'Écoute…' : 'Maintenant, répète cette phrase. Puis touche « J\'ai répété ».'}</p></>}
-        {i >= PHRASES.length && <><p class="priere-guidee__etape">Amen</p><h2>Tu es devenu enfant de Dieu</h2>
-          <p class="priere-guidee__texte">Dieu l'a promis, et il tient toujours ses promesses.</p></>}
-      </div>
-      <div class="priere-guidee__commandes">
-        {i < PHRASES.length ? <>
-          <button class="rond rond--grand" onClick={() => setI(Math.max(-1, i - 1))} disabled={i < 0} aria-label="Phrase précédente"><Icone nom="precedent" taille={26} /></button>
-          <button class="rond rond--grand" onClick={() => dire(i)} aria-label="Réécouter"><Icone nom="rejouer" taille={26} /></button>
-          <button class="bouton bouton--plein priere-guidee__ok" onClick={() => setI(i + 1)}>
-            <Icone nom={i < 0 ? 'lecture' : 'verifie'} taille={26} /> {i < 0 ? 'Commencer' : dernier ? 'Amen' : "J'ai répété"}</button>
-        </> : <button class="bouton bouton--plein priere-guidee__ok" onClick={fin}><Icone nom="verifie" taille={26} /> Continuer</button>}
-      </div>
-    </div>
-  );
+  const sujets = PHRASES.map((t, k) => ({ titre: `Phrase ${k + 1} sur ${PHRASES.length}`, texte: t, phase: 'Répète après moi, à voix haute ou dans ton cœur' }));
+  return <PrierPlein id={id} cle={id} titre="Prière pour recevoir Jésus" sujets={sujets} rythme={0} avecVoix={true}
+    appel="Je te donne une phrase à la fois. Tu la répètes, puis tu passes à la suivante. Prends ton temps : Dieu t'écoute."
+    fermer={fermer} retour="Revenir" surFin={fin} />;
 }
