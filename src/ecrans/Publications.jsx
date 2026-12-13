@@ -90,7 +90,7 @@ export function Publications({ genre = 'temoignage', id }) {
   return (
     <div class="page pubs">
       <p class="ligne__desc pubs__intro">{genre === 'temoignage' ? 'Des vies changées par Jésus : en vidéo, en audio ou par écrit.' : 'Les nouvelles et les rendez-vous de l\'équipe de Yeshaya.'}</p>
-      {etat.erreur && <p class="ligne__desc pubs__reseau">Pas de réseau : voici ce qui était déjà sur ton téléphone.</p>}
+      {etat.erreur && miens.length > 0 && <p class="ligne__desc pubs__reseau">Pas de réseau : voici ce qui était déjà sur ton téléphone.</p>}
       {!miens.length && <p class="ligne__desc pubs__vide">{etat.charge ? 'Chargement…' : genre === 'temoignage' ? 'Les premiers témoignages arrivent bientôt.' : 'Aucune annonce pour le moment.'}</p>}
       {miens.map((p) => <PublicationCarte p={p} />)}
     </div>
