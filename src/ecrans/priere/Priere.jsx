@@ -69,8 +69,8 @@ export function Priere({ section = null }) {
       {!section && <GrilleBesoins />}
       {!section && <a class="carte ligne tous-sujets" href="#/priere/section/themes">
         <span class="ligne__icone"><Icone nom="liste" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tous les sujets de prière</span>
-          <span class="ligne__desc">Les {PRIERES.length} sujets, rangés par besoin.</span></span>
+        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tous les thèmes de prière</span>
+          <span class="ligne__desc">Les {PRIERES.length} thèmes, rangés par besoin.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
       {section === 'veilles' && <>
@@ -104,8 +104,8 @@ export function Priere({ section = null }) {
 
       </>}
       {section === 'themes' && <>
-      <h2 class="titre-section" id="p-themes">Tous les sujets de prière</h2>
-      <p class="ligne__desc" style="margin:-4px 4px 8px">Rangés par besoin. Touche un besoin pour voir ses sujets.</p>
+      <h2 class="titre-section" id="p-themes">Tous les thèmes de prière</h2>
+      <p class="ligne__desc" style="margin:-4px 4px 8px">Rangés par besoin. Touche un besoin pour voir ses thèmes.</p>
       {BESOINS.map((bs) => {
         const liste = prieresDu(bs), c = bs.id, deplie = ouvert === c;
         return (
@@ -362,7 +362,7 @@ export function ThemePriere({ id, guide }) {
           <span class="ligne__titre" style="display:block">{suivant.nom_court || suivant.titre}</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
-      <a class="lien theme-page__retour" href="#/priere/section/themes">Voir tous les sujets de prière</a>
+      <a class="lien theme-page__retour" href="#/priere/section/themes">Voir tous les thèmes de prière</a>
       {p.source && <p class="source-mention">Source : {p.auteur}</p>}
       {pleinEcran}
     </div>
@@ -410,7 +410,7 @@ function FichePriere({ p, sujets, ouvrir, suivant, children }) {
           <span class="ligne__titre" style="display:block">{suivant.nom_court || suivant.titre}</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
-      <a class="lien theme-page__retour" href="#/priere/section/themes">Voir tous les sujets de prière</a>
+      <a class="lien theme-page__retour" href="#/priere/section/themes">Voir tous les thèmes de prière</a>
       {p.source && <p class="source-mention">Source : {p.auteur}</p>}
       {children}
     </div>

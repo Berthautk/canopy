@@ -19,7 +19,7 @@ export const RUBRIQUES = {
     ['nouv', 'Nouveautés', 'cloche', 'Ce qui vient d\'arriver dans Yeshaya', 'nouveautes', []],
   ] },
   priere: { libelle: 'Prière', icone: 'priere', route: 'priere', subs: [
-    ['besoin', 'Par besoin', 'coeur', 'Santé, foyer, travail, délivrance… et les 47 sujets de prière', 'priere', ['priere/besoin', 'priere/section/themes', 'priere/theme', 'priere/chercher']],
+    ['besoin', 'Par besoin', 'coeur', 'Santé, foyer, travail, délivrance… et les 47 thèmes de prière', 'priere', ['priere/besoin', 'priere/section/themes', 'priere/theme', 'priere/chercher']],
     ['maintenant', 'Prier maintenant', 'soleil', 'Les veilles de l\'aube, de midi et du soir, la nuit de prière', 'priere/section/veilles', ['priere/veille', 'priere/maintenant', 'priere/nuit', 'priere/sommeil']],
     ['proche', 'Pour un proche', 'groupe', 'Prier pour quelqu\'un, un jour à la fois', 'priere/pour-quelqu-un', ['priere/section/proche']],
     ['jeune', 'Jeûne', 'lune', 'Mon rythme de jeûne, les programmes, l\'enseignement', 'priere/jeune', []],
