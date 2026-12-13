@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
+import { PrierPlein } from './PrierPlein.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
@@ -123,31 +124,13 @@ function NuitEnCours({ etat, sauve, fin }) {
     if (!atteint && !confirm(`Il reste ${mmss(cible - ecoule)} sur le temps prévu pour cette phase. Passer quand même à la suite ?`)) return;
     if (derniere) { terminer(cleNuit); notifier('Amen. Que Dieu exauce ta prière. Va te reposer.'); fin(); } else aller(n + 1);
   };
-  return (
-    <div class="page nuit">
-      <div class="progression progression--fine" style="margin-top:12px"><span style={{ width: ((n + 1) / nuit.phases.length) * 100 + '%' }} /></div>
-      <p class="quiz__compteur">Phase {n + 1} sur {nuit.phases.length} · prévue de {p.debut} à {p.fin}</p>
-      <h2 class="phase__titre">{p.titre}</h2>
-      {p.theme && <p class="phase__theme"><Icone nom="priere" taille={15} /> {p.theme}</p>}
-
-      <section class="carte nuit__chrono" aria-live="off">
-        <div class="nuit__temps"><b>{mmss(ecoule)}</b><span> / minimum {duree(p.minutes)}</span></div>
-        <div class="progression progression--fine"><span style={{ width: Math.min(100, (ecoule / cible) * 100) + '%' }} /></div>
-        <p class="ligne__desc" style="margin:6px 0">{atteint ? 'Temps atteint. Reste si Dieu te retient, ou passe à la suite.' : `Encore ${mmss(cible - ecoule)} pour atteindre le minimum.`}</p>
-        <div class="nuit__reglage"><button class="lien" onClick={() => regler(-5)}>− 5 min</button><button class="lien" onClick={() => regler(5)}>+ 5 min</button><button class="lien" onClick={() => regler(15)}>+ 15 min</button></div>
-      </section>
-
-      <p class="phase__consigne">{p.consigne}</p>
-      <SujetsUnParUn key={p.id} sujets={p.sujets} voixId={'nuit-' + p.id} intro={p.titre + '.'} />
-      <Accordeon key={'a' + p.id} volets={[{ id: 'aide', titre: "Pour t'aider dans cette phase", contenu: <p class="phase__texte"><TexteRefs texte={p.aide} /></p> }]} />
-
-      <nav class="nav-phase" aria-label="Changer de phase">
-        <button class="nav-phase__bouton" onClick={() => (n === 0 ? fin() : aller(n - 1))}>
-          <Icone nom="precedent" taille={26} /><span><small>Retour à</small><b>{n === 0 ? 'Préparer la nuit' : nuit.phases[n - 1].titre}</b></span></button>
-        {derniere
-          ? <button class="nav-phase__bouton nav-phase__bouton--suivant nav-phase__bouton--fin" onClick={suivant}><Icone nom="verifie" taille={26} /><span><small>Terminer</small><b>J'ai prié</b></span></button>
-          : <button class="nav-phase__bouton nav-phase__bouton--suivant" onClick={suivant}><Icone nom="chevron" taille={26} /><span><small>Suivant</small><b>{nuit.phases[n + 1].titre}</b></span></button>}
-      </nav>
-    </div>
-  );
+  // Même séance que toutes les prières : un sujet à la fois, sur tout l'écran. Chaque phase garde son temps minimum.
+  const sujets = nuit.phases.flatMap((ph) => {
+    const liste = ph.sujets?.length ? ph.sujets : [{ titre: ph.titre, texte: ph.consigne }];
+    const d = Math.max(30, Math.round((ph.minutes * 60) / liste.length));
+    return liste.map((x, k) => ({ ...x, phase: `${ph.titre} · ${ph.debut}`, duree: d, aide: k === 0 ? ph.aide : undefined }));
+  });
+  return <PrierPlein id={'nuit-' + cleNuit} cle={cleNuit} titre="Nuit de prière" sujets={sujets} rythme={60} avecVoix={false}
+    appel="Veiller avec Dieu pendant que le monde dort." fermer={fin} retour="Revenir à la nuit de prière"
+    surFin={() => { terminer(cleNuit); notifier('Amen. Que Dieu exauce ta prière. Va te reposer.'); }} />;
 }

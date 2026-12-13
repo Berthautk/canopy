@@ -89,7 +89,7 @@ const cleNote = (c) => 'yeshaya:note-priere:' + c;
 // commandes, puis le texte dans son cadre (flèche pour tout voir), les versets, les notes et la liste des sujets.
 function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra }) {
   const [i, setI] = useState(depart);
-  const [reste, setReste] = useState(rythme);
+  const [reste, setReste] = useState(() => (rythme ? (sujets[depart]?.duree ?? rythme) : rythme));
   const [enPause, setEnPause] = useState(false);
   const [voixOn, setVoixOn] = useState(avecVoix);
   const [ecoute, setEcoute] = useState(avecVoix);
@@ -102,6 +102,8 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   const glisse = useRef(false);
   const v = useSignal(voix);
   const total = sujets.length, fini = i >= total, s = sujets[i];
+  const dureeDe = (k) => sujets[k]?.duree ?? rythme;   // la nuit de prière donne un temps propre à chaque sujet
+  const dRythme = (k) => (rythme ? dureeDe(k) : 0);
   const vid = id + '-plein';
   const lireSujet = () => lireAVoixHaute(vid, [{ texte: `${s.titre ? s.titre + '. ' : ''}${s.texte}` }]);
 
@@ -134,10 +136,10 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
     return () => clearTimeout(t);
   }, [reste, enPause, ecoute, i, vitesse]);
 
-  const aller = (n) => { arreterVoix(); setReste(rythme); setEcoute(voixOn && !enPause && n < total); setI(n); };
+  const aller = (n) => { arreterVoix(); setReste(rythme ? dureeDe(n) : rythme); setEcoute(voixOn && !enPause && n < total); setI(n); };
   const avancer = () => { if (!fini) { noterSujetPrie(); aller(i + 1); } };
   const reculer = () => { if (i > 0) aller(i - 1); };
-  const repeter = () => { arreterVoix(); setReste(rythme); setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } };
+  const repeter = () => { arreterVoix(); setReste(dRythme(i)); setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } };
   const jouerPause = () => {
     if (enPause) { setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } }
     else { setEnPause(true); setEcoute(false); arreterVoix(); }
@@ -145,23 +147,24 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   const basculerVoix = () => { if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
 
   // La barre : position = numéro du sujet + part du temps déjà écoulé. La faire glisser change le sujet affiché, et le texte suit.
-  const frac = rythme ? Math.min(1, Math.max(0, (rythme - reste) / rythme)) : 0;
+  const frac = rythme ? Math.min(1, Math.max(0, (dRythme(i) - reste) / dRythme(i))) : 0;
   const position = Math.min(total, i + (fini ? 0 : frac));
   const glisser = (e) => {
     glisse.current = true;
     const p = Number(e.currentTarget.value) / 1000, n = Math.min(total - 1, Math.floor(p)), f = p - n;
     if (n !== i) { arreterVoix(); setEcoute(false); }
-    setI(n); setReste(rythme ? Math.max(1, Math.round(rythme * (1 - f))) : rythme);
+    setI(n); setReste(rythme ? Math.max(1, Math.round(dureeDe(n) * (1 - f))) : rythme);
   };
   const lacher = () => { glisse.current = false; if (voixOn && !enPause && !fini) { setEcoute(true); lireSujet(); } };
-  const ecoule = rythme ? i * rythme + (rythme - reste) : 0, duree = rythme ? total * rythme : 0;
+  const avant = (n) => sujets.slice(0, n).reduce((t, x) => t + (x.duree ?? rythme), 0);
+  const ecoule = rythme ? avant(i) + (dRythme(i) - reste) : 0, duree = rythme ? avant(total) : 0;
   const phaseChange = s?.phase && (i === 0 || sujets[i - 1].phase !== s.phase);
   const voixEnCours = ecoute && v.id === vid && !v.muet;
   const enSon = !enPause;
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleNote(cleP), t); } catch { /* stockage indisponible */ } };
   const refs = [...new Set(sujets.flatMap((x) => (`${x.titre || ''} ${x.texte}`.match(/\b(?:[123]\s?)?[A-ZÉ][a-zéèêûôîïçà]+(?:\s[A-Za-zéèêûôîïç]+)?\s\d{1,3}[:.]\d{1,3}(?:[-–]\d{1,3})?/g) || [])))].slice(0, 12);
 
-  if (fini) return <FinPriere {...{ id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(rythme); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
+  if (fini) return <FinPriere {...{ id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
 
   return (
     <div class="prier-plein ps" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
