@@ -10,13 +10,13 @@ import { CartePlanJour } from './Plan.jsx';
 import { PuceVersion, ChoixVersion } from './Versions.jsx';
 import { versionActive, PAR_ID } from '../../bible/versions.js';
 import { reglages } from '../../donnees/reglages.js';
-import { meditationDuJour } from '../../donnees/contenu.js';
+import { meditationDuJour, SUJETS } from '../../donnees/contenu.js';
 
 const CARTES = [
-  ['bible/livres', 'Lire la Bible', 'Tous les livres, chapitre par chapitre.', 'bible', '/assets/objets-bibliques/bible-ouverte.webp'],
-  ['bible/plan', 'Plan 1 an', 'Lire toute la Bible en 365 jours.', 'calendrier', '/assets/objets-quotidien/calendrier.webp'],
-  ['bible/meditation', 'Méditation du jour', 'Un texte, des questions, un défi, un verset à retenir.', 'soleil', '/assets/paysages/lever-soleil-collines.webp'],
-  ['bible/sujets', 'Versets par sujet', 'Paix, peur, deuil, pardon, foi…', 'coeur', '/assets/symboles/mains-ouvertes-lumiere.webp'],
+  ['bible/livres', 'Lire la Bible', 'Choisis un livre et commence ta lecture', 'bible', '/assets/objets-bibliques/bible-ouverte.webp'],
+  ['bible/meditation', 'Méditation du jour', 'Un texte, des questions, un défi', 'soleil', '/assets/paysages/lever-soleil-collines.webp'],
+  ['bible/recherche', 'Rechercher', 'Trouve vite un passage dans la Bible', 'recherche', '/assets/etude-biblique/loupe-et-carte.webp'],
+  ['bible/plan', 'Plan en 1 an', 'Lis la Bible en 365 jours', 'calendrier', '/assets/objets-quotidien/calendrier.webp'],
 ];
 
 // Écran 15 : accueil de la Bible.
@@ -29,8 +29,15 @@ export function BibleAccueil() {
 
   return (
     <div class="page bible-accueil">
-      <Banniere image="/assets/photos/banniere-bible.webp" titre="La Bible" sous={`${PAR_ID[versionActive()].nom} ${PAR_ID[versionActive()].annee} · à lire et à écouter, même sans internet`} />
-      <div class="bible-version-ligne"><PuceVersion onClick={() => setVersions(true)} /><span class="ligne__desc">Touche pour changer de version de la Bible</span></div>
+      <section class="bb-hero">
+        <img src="/assets/photos/prier-femme-bible-matin.webp" alt="" />
+        <div class="bb-hero__texte">
+          <h1>Bible</h1>
+          <p>Lis, médite, comprends et vis la Parole de Dieu.</p>
+          <blockquote>« Le salut est auprès de l'Éternel : que ta bénédiction soit sur ton peuple ! » <b>Psaume 3:9</b></blockquote>
+        </div>
+      </section>
+      <div class="bible-version-ligne"><PuceVersion onClick={() => setVersions(true)} /><span class="ligne__desc">{PAR_ID[versionActive()].nom} · touche pour changer de version</span></div>
       {versions && <ChoixVersion fermer={() => setVersions(false)} />}
 
       <form class="barre-recherche" onSubmit={chercher} role="search">
@@ -39,12 +46,6 @@ export function BibleAccueil() {
           placeholder="Mot ou référence (Jn 3 16)" aria-label="Rechercher dans la Bible" enterkeyhint="search" />
       </form>
 
-      {(() => { const m = meditationDuJour(new Date()); return m && (
-        <a class="carte ligne" href="#/bible/meditation" style="margin-top:12px">
-          <span class="ligne__icone"><Icone nom="ampoule" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Méditation du jour</span><span class="ligne__desc">{m.reference}</span></span>
-          <Icone nom="chevron" taille={20} />
-        </a>); })()}
       <CartePlanJour style="margin-top:12px" />
       {pos && (
         <Fermable cle="bible-lecture" date={pos.maj} enfants={
@@ -58,17 +59,18 @@ export function BibleAccueil() {
         </a>} />
       )}
 
-      <div class="grille-cartes">
+      <div class="bb-tuiles">
         {CARTES.map(([lien, titre, texte, icone, image]) => (
-          <a class="carte carte-image" href={'#/' + lien}>
+          <a class="bb-tuile" href={'#/' + lien}>
             <img src={image} alt="" loading="lazy" />
-            <span class="carte-image__corps">
-              <span class="carte-image__icone"><Icone nom={icone} taille={18} /></span>
-              <span class="carte-image__titre">{titre}</span>
-              <span class="carte-image__texte">{texte}</span>
-            </span>
-          </a>
-        ))}
+            <span class="bb-tuile__ic"><Icone nom={icone} taille={24} /></span>
+            <b>{titre}</b><small>{texte}</small>
+            <span class="bb-tuile__go"><Icone nom="chevron" taille={16} /></span>
+          </a>))}
+      </div>
+      <div class="bb-entete"><h2 class="en-titre">Versets par thème</h2><a href="#/bible/sujets">Tout voir ›</a></div>
+      <div class="bb-themes">
+        {SUJETS.slice(0, 4).map((x) => <a href={'#/bible/sujets/' + x.id}><img src={x.image} alt="" loading="lazy" /><b>{x.titre}</b></a>)}
       </div>
 
       <div class="liste" style="margin-top:12px">
