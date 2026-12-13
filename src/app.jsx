@@ -98,7 +98,7 @@ function titre([a, b, c, d]) {
   if (a === 'confidentialite') return 'Confidentialité';
   if (a === 'fidelite') return 'Ma fidélité';
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
-  if (a === 'priere' && b === 'jeune') return 'Jeûne';
+  if (a === 'priere' && b === 'jeune') return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
   if (a === 'priere' && b === 'section') return { veilles: 'Les veilles du jour', proche: 'Prier pour un proche', themes: 'Tous les thèmes de prière', journal: 'Journal et demandes', combat: 'Combat spirituel' }[c] || 'Prière';
   if (a === 'jouer') return {
@@ -107,7 +107,7 @@ function titre([a, b, c, d]) {
     'qui-suis-je': 'Qui suis-je ?', chemin: 'Le Chemin de la foi', defi: 'Défi biblique du jour', memoriser: 'Mémoriser un verset', ordre: "Remets dans l'ordre", duel: 'Duel à deux', badges: 'Mes badges',
   }[b] ?? (b ? 'Jouer et apprendre' : null);
   if (a === 'islam') return b === 'coran' ? (c ? `Sourate ${c}` : 'Le Coran en français')
-    : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : 'Comprendre l\'islam';
+    : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : null;  // titre et retour dans l'image
   if (a === 'telechargements') return 'Mon téléphone';
   if (a === 'ecouter') return 'Écouter';
   if (a === 'priere' && b === 'pour-quelqu-un') return c === 'jour' ? 'Prier pour un proche · Jour ' + arguments[0][3] : 'Prier pour un proche';
@@ -117,7 +117,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'theme') return PRIERES.find((x) => x.id === c)?.nom_court ?? PRIERES.find((x) => x.id === c)?.titre ?? 'Prière';
   if (a === 'priere' && b === 'veille') return VEILLES.find((x) => x.id === 'veille-' + c)?.titre ?? 'Prier';
   if (a === 'priere' && b === 'combat') return 'Combat spirituel';
-  if (a === 'priere' && b === 'besoin') return BESOINS.find((x) => x.id === c)?.titre ?? 'Prière';
+  if (a === 'priere' && b === 'besoin') return BESOINS.some((x) => x.id === c) ? null : 'Prière';  // titre et retour dans l'image
   if (a === 'accompagner') { const p = route.valeur.params || {}; const dsc = b === 'encadreur' && c && c !== 'nouveau' ? (JSON.parse(localStorage.getItem('yeshaya:disciples') || '[]').find((x) => x.id === c)?.prenom || 'Disciple') : null;
     return b === 'pas' ? (p.imprimer === 'vierge' ? 'Fiche vierge' : p.role === 'encadreur' || p.role === 'accompagnateur' ? 'Fiche du berger' : 'Mon carnet') : b === 'bilan' ? (c === 'synthese' ? 'Synthèse du bilan' : 'Mon bilan de vie') : b === 'disciple' ? 'Je suis un nouveau converti' : b === 'encadreur' ? (c === 'nouveau' ? 'Inscrire un nouveau converti' : d === 'accueil' ? 'Rencontre d\'accueil' : dsc || 'Je suis un berger') : b === 'disciples' ? 'Je suis un berger' : b === 'orientations' ? 'Orientations' : b === 'volumes' ? 'Les volumes' : b === 'essai' ? 'Fiche d\'essai' : b === 'accueil' ? 'Rencontre d\'accueil' : 'Suivi des nouveaux convertis'; }
   if (a === 'grandir' && b === 'enseignements') return null;  // le titre est dans l'image (maquette 14)

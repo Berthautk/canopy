@@ -24,7 +24,7 @@ export function Jeune() {
   const palier = etat.debut ? palierDe(C.paliers, etat.debut, auj) : null;
   return (
     <div class="page jeune">
-      <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne" sous="Se détacher du monde pour s'attacher à Dieu." />
+      <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne" sous="Se détacher du monde pour s'attacher à Dieu." retour="priere" />
       <a class="carte ligne jeune__lecon" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>
         <span class="ligne__icone"><Icone nom="ampoule" /></span>
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">L'enseignement : la prière et le jeûne</span>

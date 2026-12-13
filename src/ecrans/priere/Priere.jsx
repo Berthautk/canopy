@@ -205,7 +205,7 @@ export function BesoinPriere({ id }) {
   const prieres = prieresDu(b), combats = combatsDu(b);
   return (
     <div class="page">
-      <Banniere image={b.image} titre={b.titre} sous={b.desc} />
+      <Banniere image={b.image} titre={b.titre} sous={b.desc} retour="priere" />
       <h2 class="titre-section">Prier pour ce besoin</h2>
       <div class="liste">{prieres.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>
       {b.liens?.map(([lien, titre]) => (
