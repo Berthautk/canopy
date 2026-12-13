@@ -45,7 +45,7 @@ function Requete({ r }) {
 const ONGLETS_JR = [['ecrire', 'note', 'Écrire'], ['requetes', 'liste', 'Mes sujets'], ['exaucees', 'verifie', 'Réponses de Dieu'], ['temoignages', 'etoile', 'Témoignages']];
 export function Journal({ nouveau }) {
   const j = useSignal(journal);
-  const [onglet, setOnglet] = useState(nouveau ? 'ecrire' : 'requetes');
+  const [onglet, setOnglet] = useState('ecrire');
   const [texte, setTexte] = useState('');
   const liste = onglet === 'exaucees' ? j.filter((r) => r.exaucee) : onglet === 'temoignages' ? j.filter((r) => r.exaucee?.temoignage) : j.filter((r) => !r.exaucee);
   const valider = async (e) => {

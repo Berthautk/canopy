@@ -20,7 +20,7 @@ const GROUPES = [
 ];
 
 const TUILES = [
-  ['#/priere/journal', 'lecture', 'Mon journal spirituel', 'Mes prières, réflexions et décisions', '/assets/photos/plus-bible-cahier.webp'],
+  ['#/priere/journal', 'note', 'Mon journal spirituel', 'Mes prières, réflexions et décisions', '/assets/photos/plus-bible-cahier.webp'],
   ['#/bible/ressources', 'coeur', 'Mes favoris', 'Mes versets, enseignements et prières sauvegardés', '/assets/photos/bible-surligner.webp'],
   ['#/telechargements', 'telecharger', 'Mes téléchargements', 'Enseignements, Bible et plans à lire sans internet', '/assets/photos/bible-etagere-eglise.webp'],
   ['#/fidelite', 'rejouer', 'Mon historique', 'Ce que j\'ai lu, prié et terminé', '/assets/photos/prier-colline-soleil.webp'],
