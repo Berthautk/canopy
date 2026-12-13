@@ -48,7 +48,8 @@ import { RECUEILS } from './ecrans/islam/donnees.js';
 import { Admin } from './ecrans/Admin.jsx';
 import { Equilibre, Rappels } from './ecrans/Equilibre.jsx';
 import { Formation } from './ecrans/grandir/Formation.jsx';
-import { AccompagnerAccueil, RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, EspaceDisciple, EspaceEncadreur, NouveauDisciple, FicheDisciple, Orientations } from './ecrans/accompagner/Accompagner.jsx';
+import { EcranDiscret, BoutonDiscret } from './composants/EcranDiscret.jsx';
+import { AccompagnerAccueil, RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, EspaceDisciple, EspaceEncadreur, NouveauDisciple, FicheDisciple, Orientations, Volumes } from './ecrans/accompagner/Accompagner.jsx';
 import { Disciple, DefiJour, VersetSemaine, Temoignages, ListeCinq } from './ecrans/grandir/Disciple.jsx';
 import { OrizonAccueil, OrizonDoc, OrizonJour } from './ecrans/orizon/Orizon.jsx';
 import { suivreRubrique } from './donnees/rythme.js';
@@ -118,7 +119,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'combat') return 'Combat spirituel';
   if (a === 'priere' && b === 'besoin') return BESOINS.find((x) => x.id === c)?.titre ?? 'Prière';
   if (a === 'accompagner') { const p = route.valeur.params || {}; const dsc = b === 'encadreur' && c && c !== 'nouveau' ? (JSON.parse(localStorage.getItem('yeshaya:disciples') || '[]').find((x) => x.id === c)?.prenom || 'Disciple') : null;
-    return b === 'pas' ? (p.imprimer === 'vierge' ? 'Fiche vierge' : p.role === 'encadreur' || p.role === 'accompagnateur' ? 'Fiche du berger' : 'Mon carnet') : b === 'bilan' ? (c === 'synthese' ? 'Synthèse du bilan' : 'Mon bilan de vie') : b === 'disciple' ? 'Je suis un nouveau converti' : b === 'encadreur' ? (c === 'nouveau' ? 'Inscrire un nouveau converti' : d === 'accueil' ? 'Rencontre d\'accueil' : dsc || 'Je suis un berger') : b === 'disciples' ? 'Je suis un berger' : b === 'orientations' ? 'Orientations' : b === 'essai' ? 'Fiche d\'essai' : b === 'accueil' ? 'Rencontre d\'accueil' : 'Suivi des nouveaux convertis'; }
+    return b === 'pas' ? (p.imprimer === 'vierge' ? 'Fiche vierge' : p.role === 'encadreur' || p.role === 'accompagnateur' ? 'Fiche du berger' : 'Mon carnet') : b === 'bilan' ? (c === 'synthese' ? 'Synthèse du bilan' : 'Mon bilan de vie') : b === 'disciple' ? 'Je suis un nouveau converti' : b === 'encadreur' ? (c === 'nouveau' ? 'Inscrire un nouveau converti' : d === 'accueil' ? 'Rencontre d\'accueil' : dsc || 'Je suis un berger') : b === 'disciples' ? 'Je suis un berger' : b === 'orientations' ? 'Orientations' : b === 'volumes' ? 'Les volumes' : b === 'essai' ? 'Fiche d\'essai' : b === 'accueil' ? 'Rencontre d\'accueil' : 'Suivi des nouveaux convertis'; }
   if (a === 'grandir' && b === 'enseignements') return 'Les enseignements';
   if (a === 'grandir' && b === 'formation') return 'Formation';
   if (a === 'grandir' && b === 'serie') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Série';
@@ -155,7 +156,7 @@ function Ecran({ r }) {
   if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <Equilibre modifier={b === 'modifier'} />;
   if (a === 'accompagner') return b === 'pas' ? <Pas id={c} role={r.params.role} imprimer={r.params.imprimer} disciple={r.params.disciple} /> : b === 'bilan' ? (c === 'synthese' ? <BilanSynthese /> : <Bilan />)
     : b === 'disciple' ? <EspaceDisciple /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <NouveauDisciple /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c ? <FicheDisciple id={c} /> : <EspaceEncadreur />)
-    : b === 'orientations' ? <Orientations /> : b === 'essai' ? <Essai /> : b === 'accueil' ? <RencontreAccueil /> : <AccompagnerAccueil />;
+    : b === 'volumes' ? <Volumes /> : b === 'orientations' ? <Orientations /> : b === 'essai' ? <Essai /> : b === 'accueil' ? <RencontreAccueil /> : <AccompagnerAccueil />;
   if (a === 'disciple') return b === 'defi' ? <DefiJour id={c} /> : b === 'verset' ? <VersetSemaine /> : b === 'temoignages' ? <Temoignages /> : b === 'cinq' ? <ListeCinq /> : <Disciple />;
   if (a === 'orizon') return b === 'jour' ? <OrizonJour j={c} /> : b === 'doc' ? <OrizonDoc id={c} /> : <OrizonAccueil />;
   if (a === 'confidentialite') return <Confidentialite />;
@@ -211,7 +212,7 @@ export function App() {
   // Mode « Montrer » : plein écran, sans en-tête ni onglets.
   if (r.segments[0] === 'montrer') {
     const [, code, c, v] = r.segments;
-    return <><Montrer code={code} c={c} v={v} /><Notification /></>;
+    return <><Montrer code={code} c={c} v={v} /><Notification /><EcranDiscret /></>;
   }
 
   return (
@@ -225,6 +226,8 @@ export function App() {
       <Notification />
       <SortieAvantFin />
       <FenetreMiseAJour />
+      <BoutonDiscret />
+      <EcranDiscret />
     </div>
   );
 }

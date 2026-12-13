@@ -5,6 +5,7 @@ import { reglages, modifierReglages, COULEURS_MOT } from '../donnees/reglages.js
 import { useSignal } from '../outils/signal.js';
 import { voixFr, genreVoix, lireAVoixHaute } from '../audio/voix.js';
 import { profil, changerPhoto, retirerPhoto, changerPrenom } from '../donnees/profil.js';
+import { discret, reglerDiscret, codeValide, cacherMaintenant } from '../donnees/discret.js';
 import { Avatar } from '../composants/Avatar.jsx';
 import { notifier } from '../composants/Notification.jsx';
 import { telechargerSauvegarde, partagerSauvegarde, lireSauvegarde, restaurer, libelle } from '../donnees/sauvegarde.js';
@@ -141,6 +142,33 @@ function Segments({ options, valeur, surChoix, libelle }) {
 }
 
 // Écran 13 : paramètres. Pas de compte, pas de déconnexion, pas de choix de langue (application en français).
+function ModeDiscret() {
+  const d = useSignal(discret);
+  const [code, setCode] = useState(d.code || ''), [voir, setVoir] = useState(false);
+  const activer = () => {
+    if (!codeValide(code)) { notifier('Choisis un code de 4 à 8 chiffres'); return; }
+    reglerDiscret({ actif: true, code }); notifier('Mode discret activé');
+  };
+  return (
+    <div class="carte param-bloc">
+      <div class="param-bloc__titre"><span class="ligne__icone"><Icone nom="oeil" /></span> Mode discret</div>
+      <p class="ligne__desc">Pour cacher que tu utilises Yeshaya. Un bouton cache l'application derrière une calculatrice. <b>Rien n'est effacé</b> : tape ton code puis « = » et tu retrouves tout, exactement comme avant.</p>
+      <label class="etiquette-champ" for="discret-code">Ton code secret (4 à 8 chiffres)</label>
+      <input id="discret-code" class="champ" type={voir ? 'text' : 'password'} inputmode="numeric" maxlength="8" value={code} onInput={(e) => setCode(e.currentTarget.value.replace(/\D/g, ''))} autocomplete="off" />
+      <button type="button" class="lien" style="margin:4px 0 8px" onClick={() => setVoir(!voir)}>{voir ? 'Cacher le code' : 'Voir le code'}</button>
+      {d.actif ? <>
+        <p class="ligne__desc"><Icone nom="verifie" taille={15} /> Mode discret actif. Un petit œil barré apparaît dans l'application : touche-le pour tout cacher.</p>
+        <label class="acc-case-ligne" style="gap:10px;align-items:center"><input type="checkbox" checked={d.auSortir} onChange={(e) => reglerDiscret({ auSortir: e.currentTarget.checked })} /> Cacher aussi quand je quitte l'application</label>
+        <div style="display:flex;gap:8px;margin-top:10px">
+          <button type="button" class="bouton bouton--or" style="flex:1" onClick={() => { if (codeValide(code) && code !== d.code) reglerDiscret({ code }); cacherMaintenant(); }}>Cacher maintenant</button>
+          <button type="button" class="bouton bouton--contour" style="flex:1" onClick={() => reglerDiscret({ actif: false })}>Désactiver</button>
+        </div>
+      </> : <button type="button" class="bouton bouton--or" style="width:100%" onClick={activer}>Activer le mode discret</button>}
+      <p class="ligne__desc" style="margin-top:10px">Note ton code : si tu l'oublies, tu ne pourras plus rouvrir l'application depuis la calculatrice. Les rappels deviennent neutres (« Rappel »), sans le nom de l'application.</p>
+    </div>
+  );
+}
+
 export function Parametres() {
   const r = useSignal(reglages);
   const [persistant, setPersistant] = useState(null);
@@ -177,6 +205,9 @@ export function Parametres() {
         </div>
         <p class="param-apercu">« <span style={{ color: 'var(--mot-lu)' }}>Car Dieu a tant</span> <mark style={{ background: 'var(--mot-fond)', color: 'var(--mot-texte)', borderRadius: '4px', padding: '0 2px' }}>aimé</mark> le monde… »</p>
       </div>
+
+      <h2 class="titre-section">Discrétion</h2>
+      <ModeDiscret />
 
       <h2 class="titre-section">Mes données</h2>
       <div class="liste">

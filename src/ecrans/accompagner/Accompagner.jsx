@@ -84,40 +84,53 @@ const ilYA = (iso) => { if (!iso) return ''; const m = Math.round((Date.now() - 
 const Etapes = ({ n, total }) => <p class="acc-etapes">{Array.from({ length: total }, (_, k) => <i class={k < n ? 'fait' : ''} />)}<span>Étape {n} sur {total}</span></p>;
 
 // ---------- Pour la semaine : ce que le disciple fait jusqu'à la prochaine rencontre ----------
-function CarteSemaine({ s, fiche, prenom, pourBerger }) {
+// Les tâches de la semaine se cochent jour après jour ; la coche est gardée dans le carnet du thème
+// (champ « sem »), donc elle part toute seule chez le berger, qui voit ce qui est fait.
+function CarteSemaine({ s, fiche, prenom, pourBerger, fait }) {
+  const [sem, setSem] = useState(() => (pourBerger ? fait : lireCarnet(s.pas).sem) || {});
+  useEffect(() => { if (pourBerger) setSem(fait || {}); }, [fait]);
   const c = conseilsSemaine(fiche, s);
   if (!c) return null;
+  const coche = (k) => !!sem[k];
+  const basculer = (k) => { if (pourBerger) return; const n = { ...sem, [k]: !sem[k] }; setSem(n); ecrireCarnet(s.pas, { ...lireCarnet(s.pas), sem: n }); };
+  const Case = ({ k, children }) => (
+    <button type="button" class={'acc-case' + (coche(k) ? ' acc-case--faite' : '')} disabled={pourBerger} aria-pressed={coche(k)} onClick={() => basculer(k)}>
+      <i aria-hidden="true">{coche(k) ? '✓' : ''}</i><span>{children}</span>
+    </button>);
+  const total = c.restantes.length + (c.lecture?.jours?.length || 0) + (c.verset ? 1 : 0) + c.lecons.length;
+  const nFaits = Object.values(sem).filter(Boolean).length;
   return (
     <section class="carte bloc acc-semaine">
       <h3 style="margin-top:0"><span class="ligne__icone"><Icone nom="calendrier" /></span> {pourBerger ? `Pour ${prenom}, cette semaine` : 'Pour cette semaine'}</h3>
       <p class="ligne__desc" style="margin-top:0">{s.fini ? `Le thème précédent est fini. Nouveau thème : ${fiche.titre}.` : `Vous vous êtes arrêtés en cours de thème. ${pourBerger ? 'Il' : 'Tu'} continue${pourBerger ? '' : 's'} à la maison jusqu'à la prochaine rencontre.`}</p>
       {c.restantes.length > 0 && <>
         <p class="acc-semaine__titre">1. Finir le thème</p>
-        <ul class="acc-liste">{c.restantes.map((t) => <li>{t}</li>)}</ul>
+        <div class="acc-cases">{c.restantes.map((t, k) => <Case k={'R' + k}>{t}</Case>)}</div>
       </>}
       {c.lecture?.jours?.length > 0 && <>
         <p class="acc-semaine__titre">{c.restantes.length ? '2' : '1'}. Lire la Bible chaque jour</p>
-        <div class="acc-semaine__jours">{c.lecture.jours.map((j, k) => { const l = lienRef(j); return l ? <a class="chip" href={l}>J{k + 1} · {j}</a> : <span class="chip">J{k + 1} · {j}</span>; })}</div>
+        <div class="acc-cases">{c.lecture.jours.map((j, k) => { const l = lienRef(j); return <div class="acc-case-ligne"><Case k={'L' + k}>Jour {k + 1} · {j}</Case>{l && !pourBerger && <a class="chip" href={l}>Lire</a>}</div>; })}</div>
       </>}
-      {c.verset && <p class="acc-semaine__verset"><Icone nom="coeur" taille={16} /> Verset à apprendre : <TexteRefs texte={c.verset} /></p>}
+      {c.verset && <div class="acc-cases"><Case k="V"><Icone nom="coeur" taille={16} /> Apprendre le verset : <TexteRefs texte={c.verset} /></Case></div>}
       {c.lecons.length > 0 && <>
         <p class="acc-semaine__titre">Enseignements conseillés</p>
-        <div class="liste">{c.lecons.map((x) => (
-          <a class="carte ligne" href={x.lien}>
+        <div class="liste">{c.lecons.map((x, i) => (
+          <div class="acc-lecon-ligne"><Case k={'E' + i}>{''}</Case><a class="carte ligne" href={x.lien}>
             <span class="ligne__icone"><Icone nom={x.principal ? 'grandir' : 'lecture'} /></span>
             <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}</span>
               <span class="ligne__desc">{x.principal ? `L'enseignement de ce thème${x.minutes ? ' · ' + x.minutes + ' min' : ''}` : x.court ? 'Court, pour un jour de la semaine' : 'Pour aller plus loin'}</span></span>
             <Icone nom="chevron" taille={20} />
-          </a>))}</div>
+          </a></div>))}</div>
       </>}
+      {total > 0 && <p class="acc-semaine__bilan"><b>{Math.min(nFaits, total)} sur {total}</b> {pourBerger ? `fait${nFaits > 1 ? 's' : ''} par ${prenom}` : 'fait' + (nFaits > 1 ? 's' : '')}</p>}
       {pourBerger && <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => partager({ titre: 'Pour cette semaine', texte: messageSemaine(prenom, fiche, s, c) })}>
         <Icone nom="partager" taille={18} /> Envoyer ces conseils à {prenom}</button>}
     </section>
   );
 }
-function ConseilsDeLaSemaine({ s, prenom, pourBerger }) {
+function ConseilsDeLaSemaine({ s, prenom, pourBerger, fait }) {
   const etat = useFiche(s.pas);
-  return etat.f ? <CarteSemaine s={s} fiche={etat.f} prenom={prenom} pourBerger={pourBerger} /> : null;
+  return etat.f ? <CarteSemaine s={s} fiche={etat.f} prenom={prenom} pourBerger={pourBerger} fait={fait} /> : null;
 }
 
 // Fin de rencontre : le berger dit où ils se sont arrêtés, puis voit ce que le disciple fera pendant la semaine.
@@ -166,9 +179,17 @@ function FinRencontre({ f, d, suivant, id }) {
 }
 
 // ---------- Choisir son chemin ----------
+// Un seul choix par écran : « Qui es-tu ? », puis « Suivant ».
 export function AccompagnerAccueil() {
   const l = useSignal(lienDisciple), dsc = lireDisciples();
+  const [role, setRole] = useState(l ? 'disciple' : dsc.length ? 'berger' : null);
   const pasDisciple = l ? pasDe(l.pas) || pasDe('pas-01-le-salut') : null;
+  const Choix = ({ id, icone, titre, texte }) => (
+    <button type="button" class={'carte acc-chemin acc-choix' + (role === id ? ' acc-choix--actif' : '')} onClick={() => setRole(id)}>
+      <span class="acc-chemin__icone"><Icone nom={icone} taille={28} /></span>
+      <span class="ligne__corps"><b>{titre}</b><span>{texte}</span></span>
+      {role === id && <Icone nom="verifie" taille={22} />}
+    </button>);
   return (
     <div class="page">
       <div class="bandeau-titre">
@@ -176,24 +197,13 @@ export function AccompagnerAccueil() {
         <div><h2>Suivi des nouveaux convertis</h2><p>Former le chrétien, pas à pas, avec un berger</p></div>
       </div>
       <p class="acc-question-role">Qui es-tu ?</p>
-      <a class="carte acc-chemin" href="#/accompagner/disciple">
-        <span class="acc-chemin__icone"><Icone nom="note" taille={28} /></span>
-        <span class="ligne__corps"><b>Je suis un nouveau converti</b><span>{pasDisciple ? `Continuer : thème ${pasDisciple.numero} · ${pasDisciple.titre}` : 'Un berger m\'accompagne. Chaque semaine, je travaille un thème dans mon carnet.'}</span></span>
-        <Icone nom="chevron" taille={22} />
-      </a>
-      <a class="carte acc-chemin" href="#/accompagner/encadreur">
-        <span class="acc-chemin__icone"><Icone nom="groupe" taille={28} /></span>
-        <span class="ligne__corps"><b>Je suis un berger</b><span>{dsc.length ? `Mes disciples : ${dsc.map((x) => x.prenom).join(', ')}` : 'J\'accompagne un nouveau converti, comme Paul avec Timothée (2 Timothée 2:2).'}</span></span>
-        <Icone nom="chevron" taille={22} />
-      </a>
-      <details class="carte bloc acc-plus">
+      <Choix id="disciple" icone="note" titre="Je suis un nouveau converti" texte={pasDisciple ? `Continuer : thème ${pasDisciple.numero} · ${pasDisciple.titre}` : 'Un berger m\'accompagne.'} />
+      <Choix id="berger" icone="groupe" titre="Je suis berger ou bergère" texte={dsc.length ? `Mes disciples : ${dsc.map((x) => x.prenom).join(', ')}` : "J'accompagne un nouveau converti."} />
+      <button class="bouton bouton--or" style="width:100%;margin-top:14px" disabled={!role} onClick={() => aller(role === 'disciple' ? 'accompagner/disciple' : 'accompagner/encadreur')}>Suivant <Icone nom="chevron" taille={18} /></button>
+      <details class="carte bloc acc-plus" style="margin-top:14px">
         <summary><b>Comment se passe le suivi ?</b></summary>
         {ACCOMPAGNEMENT.presentation.map((t) => <p>{t}</p>)}
-        <p>Le berger inscrit son disciple et reçoit un <b>code</b>. Le disciple entre ce code avec son prénom : leurs deux applications sont alors reliées. Tout ce que le disciple écrit dans son carnet, bilan de vie compris, apparaît directement chez son berger, sans rien envoyer. Le bilan de vie, lui, reste toujours sur le téléphone du disciple.</p>
-      </details>
-      <details class="carte bloc acc-plus">
-        <summary><b>Les thèmes du parcours</b></summary>
-        {ACCOMPAGNEMENT.volumes.map((v) => <><h4 style="margin:10px 0 4px">{v.titre}</h4><ol class="acc-liste-pas">{v.pas.map((p) => <li class={p.id ? '' : 'a-venir'}>{p.titre}{p.id ? '' : ' (en préparation)'}</li>)}</ol></>)}
+        <p>Le berger inscrit son disciple et reçoit un <b>code</b>. Le disciple entre ce code avec son prénom : leurs deux applications sont alors reliées. Tout ce que le disciple écrit dans son carnet, bilan de vie compris, apparaît directement chez son berger, sans rien envoyer.</p>
       </details>
       <p class="source-mention">{ACCOMPAGNEMENT.source} <a class="lien" href={ACCOMPAGNEMENT.lien_source} target="_blank" rel="noopener">Manuel original</a></p>
     </div>
@@ -291,6 +301,7 @@ export function EspaceEncadreur() {
           <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
           <span class="ligne__corps"><b>{d.prenom}</b>
             <span>{!d.accueil ? "Rencontre d'accueil à faire" : nomPas(p)}</span>
+            {d.accueil && p && <span class="acc-prog"><i style={`width:${Math.round((p.numero / (ACCOMPAGNEMENT.volumes.find((v) => v.numero === p.volume)?.pas.length || 1)) * 100)}%`} /><em>{p.numero} sur {ACCOMPAGNEMENT.volumes.find((v) => v.numero === p.volume)?.pas.length} · volume {p.volume}</em></span>}
             <span class="ligne__desc">{d.code ? 'Code : ' + d.code : 'Sur papier, sans code'}{d.rdv ? ' · rendez-vous le ' + new Date(d.rdv).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : ''}</span></span>
           <Icone nom="chevron" taille={22} />
         </a>); })}</div>}
@@ -312,6 +323,11 @@ export function EspaceEncadreur() {
 
       <h2 class="titre-section">Pour t'aider</h2>
       <div class="liste">
+        <a class="carte ligne" href="#/accompagner/volumes">
+          <span class="ligne__icone"><Icone nom="lecture" /></span>
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Les volumes et leurs thèmes</span><span class="ligne__desc">Voir tous les thèmes et imprimer la fiche vierge de chacun.</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>
         <a class="carte ligne" href="#/accompagner/orientations">
           <span class="ligne__icone"><Icone nom="ampoule" /></span>
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Les orientations par domaine</span><span class="ligne__desc">Quoi dire et quoi faire selon ce que le bilan de vie révèle.</span></span>
@@ -332,40 +348,101 @@ export function EspaceEncadreur() {
   );
 }
 
-// Inscrire un nouveau converti : une chose à la fois (prénom → code → rencontre d'accueil).
+// Inscrire un nouveau converti : un écran, une chose (prénom → volume → thème → code → rencontre d'accueil).
 export function NouveauDisciple() {
-  const [prenom, setPrenom] = useState(''), [d, setD] = useState(null), [etat, setEtat] = useState({});
-  const valider = async (e) => {
-    e.preventDefault(); setEtat({ envoi: true });
-    try { setD(await creerDisciple(prenom)); compter('suivi-disciple-inscrit'); setEtat({}); }
-    catch (err) { setEtat({ erreur: err.message }); }
+  const [prenom, setPrenom] = useState(''), [vol, setVol] = useState(null), [pas, setPas] = useState(null), [ecran, setEcran] = useState(1);
+  const [d, setD] = useState(null), [etat, setEtat] = useState({});
+  const volume = ACCOMPAGNEMENT.volumes.find((v) => v.numero === vol);
+  const choisi = pasDe(pas);
+  const creer = async () => {
+    setEtat({ envoi: true });
+    try {
+      let n = await creerDisciple(prenom);
+      if (pas && pas !== n.pas) { await avancerDisciple(n, pas); n = { ...n, pas }; }
+      compter('suivi-disciple-inscrit'); setD(n); setEtat({});
+    } catch (err) { setEtat({ erreur: err.message }); }
   };
-  const sansCode = () => { const n = { id: 'd' + Date.now().toString(36), prenom: prenom.trim(), pas: 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false }; ecrireDisciples([...lireDisciples(), n]); remplacer('accompagner/encadreur/' + n.id + '/accueil'); };
-  if (!d) return (
+  const sansCode = () => { const n = { id: 'd' + Date.now().toString(36), prenom: prenom.trim(), pas: pas || 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false }; ecrireDisciples([...lireDisciples(), n]); remplacer('accompagner/encadreur/' + n.id + '/accueil'); };
+  const retour = (e) => <button type="button" class="lien" style="margin:10px 4px 0" onClick={() => setEcran(e)}>← Retour</button>;
+  if (d) return (
     <div class="page">
-      <Etapes n={1} total={3} />
-      <h2 style="margin:6px 4px 4px">Qui accompagnes-tu ?</h2>
-      <p class="ligne__desc" style="margin:0 4px 12px">Écris le prénom du nouveau converti. Il devra l'écrire de la même façon avec le code.</p>
-      <form class="carte bloc acc-form" onSubmit={valider}>
-        <label class="etiquette-champ" for="acc-prenom-d">Prénom du nouveau converti</label>
-        <input id="acc-prenom-d" class="champ" value={prenom} onInput={(e) => setPrenom(e.currentTarget.value)} autofocus />
-        {etat.erreur && <p class="verset__erreur">Le code n'a pas pu être créé : {etat.erreur} Tu peux réessayer quand tu auras du réseau, ou continuer sur papier juste en dessous.</p>}
-        <button class="bouton bouton--or" style="width:100%;margin-top:10px" disabled={prenom.trim().length < 2 || etat.envoi}>{etat.envoi ? 'Création du code…' : 'Créer son code'}</button>
-      </form>
-      <section class="carte bloc" style="margin-top:12px">
-        <h3 style="margin-top:0">Il n'a pas de téléphone ?</h3>
-        <p class="ligne__desc">Inscris-le quand même : tu suivras son avancée dans ton application, et tu lui imprimeras les fiches de chaque thème.</p>
-        <button type="button" class="bouton bouton--contour" style="width:100%" disabled={prenom.trim().length < 2} onClick={sansCode}>Continuer sur papier, sans code</button>
-      </section>
-    </div>
-  );
-  return (
-    <div class="page">
-      <Etapes n={2} total={3} />
+      <Etapes n={4} total={4} />
       <h2 style="margin:6px 4px 4px">Le code de {d.prenom}</h2>
       <CarteCode d={d} titre={`Donne ce code à ${d.prenom}. Dans Yeshaya, il touche « Suivi des nouveaux convertis », puis « Je suis un nouveau converti », et l'entre avec son prénom.`}
         apres={<p class="ligne__desc" style="margin-bottom:0">Dès qu'il l'aura entré, ses réponses apparaîtront dans ta fiche. Tu retrouves ce code à tout moment dans sa page.</p>} />
       <button class="bouton bouton--or" style="width:100%;margin-top:12px" onClick={() => remplacer('accompagner/encadreur/' + d.id + '/accueil')}>Suivant : la rencontre d'accueil <Icone nom="chevron" taille={18} /></button>
+    </div>
+  );
+  if (ecran === 1) return (
+    <div class="page">
+      <Etapes n={1} total={4} />
+      <h2 style="margin:6px 4px 4px">Qui accompagnes-tu ?</h2>
+      <p class="ligne__desc" style="margin:0 4px 12px">Écris le prénom du nouveau converti. Il devra l'écrire de la même façon avec le code.</p>
+      <form class="carte bloc acc-form" onSubmit={(e) => { e.preventDefault(); setEcran(2); }}>
+        <label class="etiquette-champ" for="acc-prenom-d">Prénom du nouveau converti</label>
+        <input id="acc-prenom-d" class="champ" value={prenom} onInput={(e) => setPrenom(e.currentTarget.value)} autofocus />
+        <button class="bouton bouton--or" style="width:100%;margin-top:10px" disabled={prenom.trim().length < 2}>Suivant <Icone nom="chevron" taille={18} /></button>
+      </form>
+    </div>
+  );
+  if (ecran === 2) return (
+    <div class="page">
+      <Etapes n={2} total={4} />
+      <h2 style="margin:6px 4px 4px">Quel volume pour {prenom.trim()} ?</h2>
+      <p class="ligne__desc" style="margin:0 4px 12px">Tu es libre de choisir. En général, on commence par le volume 1 : « Les thèmes de base ».</p>
+      <div class="liste">{ACCOMPAGNEMENT.volumes.filter((v) => v.pas.some((x) => x.id)).map((v) => (
+        <button type="button" class={'carte acc-chemin acc-choix' + (vol === v.numero ? ' acc-choix--actif' : '')} onClick={() => { setVol(v.numero); setPas(v.pas.find((x) => x.id)?.id); }}>
+          <span class="acc-chemin__icone acc-chemin__icone--lettre">{v.numero}</span>
+          <span class="ligne__corps"><b>{v.titre.replace(/^Volume \d+ · /, '')}</b><span>Volume {v.numero} · {v.pas.length} thèmes</span></span>
+          {vol === v.numero && <Icone nom="verifie" taille={20} />}
+        </button>))}</div>
+      <button class="bouton bouton--or" style="width:100%;margin-top:12px" disabled={vol === null} onClick={() => setEcran(3)}>Suivant <Icone nom="chevron" taille={18} /></button>
+      {retour(1)}
+    </div>
+  );
+  if (ecran === 3) return (
+    <div class="page">
+      <Etapes n={3} total={4} />
+      <h2 style="margin:6px 4px 4px">Par quel thème commencer ?</h2>
+      <p class="ligne__desc" style="margin:0 4px 12px">{volume?.titre}. Touche le thème que {prenom.trim()} va travailler en premier.</p>
+      <div class="liste">{volume?.pas.map((x) => (
+        <button type="button" disabled={!x.id} class={'carte acc-chemin acc-choix' + (pas === x.id ? ' acc-choix--actif' : '')} onClick={() => setPas(x.id)}>
+          <span class="acc-chemin__icone acc-chemin__icone--lettre">{x.numero}</span>
+          <span class="ligne__corps"><b>{x.titre}</b>{!x.id && <span>En préparation</span>}</span>
+          {pas === x.id && <Icone nom="verifie" taille={20} />}
+        </button>))}</div>
+      {etat.erreur && <p class="verset__erreur">Le code n'a pas pu être créé : {etat.erreur} Tu peux réessayer quand tu auras du réseau, ou continuer sur papier juste en dessous.</p>}
+      <button class="bouton bouton--or" style="width:100%;margin-top:12px" disabled={!choisi || etat.envoi} onClick={creer}>{etat.envoi ? 'Création du code…' : 'Créer son code'}</button>
+      <section class="carte bloc" style="margin-top:12px">
+        <h3 style="margin-top:0">Il n'a pas de téléphone ?</h3>
+        <p class="ligne__desc">Inscris-le quand même : tu suivras son avancée dans ton application, et tu lui imprimeras les fiches de chaque thème.</p>
+        <button type="button" class="bouton bouton--contour" style="width:100%" disabled={!choisi} onClick={sansCode}>Continuer sur papier, sans code</button>
+      </section>
+      {retour(2)}
+    </div>
+  );
+}
+
+// Tous les volumes, thème par thème : le berger les parcourt et imprime la fiche vierge de chaque thème.
+export function Volumes() {
+  const [ouvert, setOuvert] = useState(1);
+  return (
+    <div class="page">
+      <h2 style="margin:16px 4px 2px">Les volumes</h2>
+      <p class="ligne__desc" style="margin:0 4px 12px">Touche un volume pour voir ses thèmes. Pour chacun, tu peux imprimer la fiche vierge.</p>
+      {ACCOMPAGNEMENT.volumes.map((v) => (
+        <section class="carte bloc acc-volume">
+          <button type="button" class="acc-volume__tete" aria-expanded={ouvert === v.numero} onClick={() => setOuvert(ouvert === v.numero ? null : v.numero)}>
+            <span class="acc-chemin__icone acc-chemin__icone--lettre">{v.numero}</span>
+            <span class="ligne__corps"><b>{v.titre.replace(/^Volume \d+ · /, '')}</b><span>{v.pas.length} thèmes</span></span>
+            <Icone nom="chevron" taille={20} />
+          </button>
+          {ouvert === v.numero && <ol class="acc-volume__liste">{v.pas.map((x) => (
+            <li class={x.id ? '' : 'a-venir'}>
+              <span>{x.titre}{x.id ? '' : ' (en préparation)'}</span>
+              {x.id && <button type="button" class="chip" onClick={() => aller(`accompagner/pas/${x.id}?imprimer=vierge`)}><Icone nom="telecharger" taille={14} /> Fiche</button>}
+            </li>))}</ol>}
+        </section>))}
     </div>
   );
 }
@@ -405,7 +482,7 @@ export function FicheDisciple({ id }) {
         </a>
       )}
 
-      {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger />}
+      {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger fait={serveur?.carnets?.[d.pas]?.sem} />}
 
       {/* 2. Son code : la chose qu'on cherche le plus souvent */}
       {d.code && <CarteCode d={d} titre={`Le code de ${d.prenom}, à entrer dans son téléphone avec son prénom`}

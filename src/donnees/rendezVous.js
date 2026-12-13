@@ -2,6 +2,7 @@
 // Rappels : l'application les affiche à l'accueil et, si la personne l'a permis, envoie une notification
 // à l'ouverture (la veille et le jour même). Le fichier d'agenda (.ics) programme en plus un rappel dans
 // le calendrier du téléphone, qui sonne même application fermée.
+import { estDiscret } from './discret.js';
 import { lienDisciple } from './suivi.js';
 import { lireDisciples } from './carnet.js';
 
@@ -62,7 +63,7 @@ export async function rappelerSiProche(liste = rendezVousAVenir(), maintenant = 
     const etape = ecart <= 6 ? 'jour' : ecart <= 30 ? 'veille' : null;
     if (!etape || faits[r.rdv + r.id] === 'jour' || faits[r.rdv + r.id] === etape) continue;
     const corps = `${r.role === 'berger' ? 'Rencontre avec ' + r.avec : 'Rencontre avec ton berger'} : ${quand(r.rdv, maintenant)}${r.lieu ? ', ' + r.lieu : ''}.`;
-    try { await reg.showNotification('Rendez-vous', { body: corps, tag: 'rdv-' + r.id, icon: '/icons/apple-touch-icon.png' }); faits[r.rdv + r.id] = etape; } catch {}
+    try { await reg.showNotification(estDiscret() ? 'Rappel' : 'Rendez-vous', { body: estDiscret() ? 'Rendez-vous à venir.' : corps, tag: 'rdv-' + r.id, icon: '/icons/apple-touch-icon.png' }); faits[r.rdv + r.id] = etape; } catch {}
   }
   try { localStorage.setItem('yeshaya:rdv-rappels', JSON.stringify(faits)); } catch {}
 }

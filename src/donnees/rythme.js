@@ -1,5 +1,6 @@
 // « Mon équilibre avec Dieu » : rythme personnel (emploi du temps spirituel), temps passé par activité, rappels de calendrier.
 // Tout reste sur le téléphone.
+import { estDiscret } from './discret.js';
 import { get, set } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 
@@ -113,7 +114,7 @@ export function verifierRappels(notifier) {
     const texte = `C'est l'heure : ${it.libelle || ACTIVITES[it.activite].nom}`;
     try {
       if ('Notification' in window && Notification.permission === 'granted') {
-        navigator.serviceWorker?.ready.then((sw) => sw.showNotification('Yeshaya', { body: texte, icon: '/icons/icon-192.png', tag: cle, data: { lien: it.lien } })).catch(() => new Notification('Yeshaya', { body: texte }));
+        navigator.serviceWorker?.ready.then((sw) => sw.showNotification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte, icon: '/icons/icon-192.png', tag: cle, data: { lien: it.lien } })).catch(() => new Notification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte }));
       }
     } catch {}
     notifier?.(texte);

@@ -452,3 +452,42 @@
 .lecture__barre input[type='range']::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #F7C948; border: 3px solid #fff; }
 .lecture__titre { font-family: var(--police-serif); font-weight: 800; font-size: 2rem; line-height: 1.05; color: var(--titre); display: inline-block; padding-bottom: 6px; border-bottom: 3px solid #F2B722; margin: 12px 4px 12px; }
 .v__n { color: #D9A21B; }
+
+/* ===== Suivi des nouveaux convertis : choix, volumes, tâches de la semaine ===== */
+.acc-choix { width: 100%; text-align: left; cursor: pointer; font: inherit; color: inherit; }
+.acc-choix:disabled { opacity: .5; cursor: default; }
+.acc-choix--actif { border-color: #F2B722; box-shadow: inset 0 0 0 999px rgba(242,183,34,.14); }
+.acc-prog { display: block; position: relative; height: 22px; margin-top: 6px; }
+.acc-prog i { position: absolute; left: 0; top: 0; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #F2B722, #F7C948); max-width: 100%; }
+.acc-prog::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 6px; border-radius: 3px; background: rgba(120,130,150,.25); }
+.acc-prog em { position: absolute; top: 8px; left: 0; font-size: .78rem; font-style: normal; opacity: .8; }
+.acc-volume { padding: 0; overflow: hidden; margin-top: 10px; }
+.acc-volume__tete { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px; background: none; border: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.acc-volume__tete[aria-expanded='true'] svg:last-child { transform: rotate(90deg); }
+.acc-volume__liste { margin: 0; padding: 0 12px 12px 36px; }
+.acc-volume__liste li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 0; border-top: 1px solid rgba(120,130,150,.25); }
+.acc-volume__liste li.a-venir { opacity: .55; }
+.acc-cases { display: flex; flex-direction: column; gap: 6px; margin: 6px 0 10px; }
+.acc-case-ligne { display: flex; align-items: center; gap: 8px; }
+.acc-case-ligne .acc-case { flex: 1; }
+.acc-case { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; border-radius: 12px; border: 1.5px solid rgba(120,130,150,.4); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.acc-case i { flex: none; width: 24px; height: 24px; border-radius: 7px; border: 2px solid #F2B722; display: grid; place-items: center; font-style: normal; font-weight: 700; color: #142340; }
+.acc-case--faite { background: color-mix(in srgb, #0F766E 14%, transparent); border-color: #0F766E; }
+.acc-case--faite i { background: #F2B722; }
+.acc-case:disabled { cursor: default; }
+.acc-lecon-ligne { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
+.acc-lecon-ligne .acc-case { padding: 6px 12px; }
+.acc-lecon-ligne .acc-case span:empty { display: none; }
+.acc-semaine__bilan { margin: 8px 0 0; font-size: .95rem; }
+
+/* ===== Mode discret : calculatrice qui cache l'application ===== */
+.discret-bouton { position: fixed; left: 10px; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 60; width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.5); background: rgba(11,46,93,.78); color: #fff; display: grid; place-items: center; opacity: .8; }
+.calc { position: fixed; inset: 0; z-index: 99999; display: flex; flex-direction: column; background: #000; color: #fff; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+.calc__ecran { flex: 1; display: flex; align-items: flex-end; justify-content: flex-end; padding: 24px 22px 12px; font-size: 4rem; font-weight: 300; overflow: hidden; white-space: nowrap; }
+.calc__touches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 12px 14px 22px; }
+.calc__t { height: 68px; border: 0; border-radius: 34px; background: #333; color: #fff; font-size: 1.7rem; cursor: pointer; }
+.calc__t:active { filter: brightness(1.4); }
+.calc__t--haut { background: #a5a5a5; color: #000; }
+.calc__t--op { background: #ff9f0a; }
+
+.acc-volume__tete .ligne__corps b, .acc-volume__tete .ligne__corps span, .acc-choix .ligne__corps span, .acc-choix .ligne__corps b { display: block; }
