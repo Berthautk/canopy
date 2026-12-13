@@ -1,0 +1,43 @@
+// « Ma journée avec Dieu » : chaque jour, trois pas d'environ 10 minutes (un verset, une prière, une leçon).
+// Tout reste sur ce téléphone : le niveau choisi dans Enseignements et les pas faits aujourd'hui.
+import { signal } from '../outils/signal.js';
+import { lectures } from './lectures.js';
+import { parcours } from './priere.js';
+import { versetDuJour, NIVEAUX, suiteDuNiveau, lienDe } from './contenu.js';
+import { besoinDeLaSemaine, prieresDu, BESOINS } from './besoins.js';
+import { lireReference, ecrireReference } from '../bible/references.js';
+import { cheminMontrer } from '../composants/Verset.jsx';
+
+const CLE = 'yeshaya:chemin';          // même clé qu'avant : rien n'est perdu
+const CLE_FINIE = 'yeshaya:journee-finie';
+const aujourdhui = () => new Date().toISOString().slice(0, 10);
+const lire = () => { try { const c = JSON.parse(localStorage.getItem(CLE) || '{}'); return c.date === aujourdhui() ? c.faits || [] : []; } catch { return []; } };
+export const faitsJour = signal(lire());
+
+export const cocherPas = (id) => {
+  const f = faitsJour.valeur;
+  if (f.includes(id)) return;
+  faitsJour.valeur = [...f, id];
+  try { localStorage.setItem(CLE, JSON.stringify({ date: aujourdhui(), faits: faitsJour.valeur })); } catch { /* stockage indisponible */ }
+};
+export const journeeDejaFinie = () => { try { return !!localStorage.getItem(CLE_FINIE); } catch { return false; } };
+export const noterJourneeFinie = () => { try { localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } };
+
+const estFaitNiveau = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
+
+// Les trois pas du jour : [id, lien, icône, titre, description]. Le niveau et la leçon suivent la personne.
+export function pasDuJour() {
+  const { lus } = lectures.valeur, p = parcours.valeur;
+  let niv = 'fondations'; try { niv = localStorage.getItem('yeshaya:niveau-grandir') || 'fondations'; } catch { /* stockage indisponible */ }
+  const N = NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
+  const suite = suiteDuNiveau(N), lecon = suite.find((x) => !estFaitNiveau(x, lus, p));
+  const fait = suite.filter((x) => estFaitNiveau(x, lus, p)).length;
+  const priere = prieresDu(besoinDeLaSemaine())[0] || prieresDu(BESOINS[new Date().getDay() % BESOINS.length])[0];
+  const ref = lireReference(versetDuJour());
+  const pas = [
+    ref && ['verset', '#/' + cheminMontrer(ref), 'bible', 'Le verset du jour', ecrireReference(ref)],
+    priere && ['priere', '#/priere/theme/' + priere.id, 'priere', 'Ma prière', priere.nom_court || priere.titre],
+    lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
+  ].filter(Boolean);
+  return { pas, niveau: N, fait, total: suite.length };
+}

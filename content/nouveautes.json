@@ -1,6 +1,14 @@
 {
   "elements": [
     {
+      "id": "2026-12-13-accueil-simple",
+      "date": "2026-12-13",
+      "titre": "Où trouver quoi ? Un accueil plus simple",
+      "texte": "L'Accueil est maintenant « Ma journée avec Dieu » : un verset, une prière, une leçon, un seul bouton. La Méditation du jour est dans Bible, l'Enseignement du jour dans Enseignements, Ma fidélité, Mon équilibre et Mes rendez-vous dans Mon espace (ton portrait en haut à droite). Annonces et témoignages sont derrière la cloche.",
+      "lien": "#/accueil",
+      "image": "/assets/photos/plus-lecture-banc.webp"
+    },
+    {
       "id": "2026-12-12-lecture",
       "date": "2026-12-12",
       "titre": "Prier et lire sans distraction",

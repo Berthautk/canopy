@@ -6,15 +6,18 @@ import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
 import { installation, installer } from '../outils/telephone.js';
-import { aDuNouveau, dernierVu } from '../ecrans/Nouveautes.jsx';
+import { aDuNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
+import { publications, chargerPublications } from '../donnees/publications.js';
 import { barreLecture } from './barreLecture.js';
+import { journeeDejaFinie, faitsJour } from '../donnees/journee.js';
 
 // Bandeau « Installer » sous l'en-tête, sur toutes les pages, tant que l'app n'est pas installée.
 // Un toucher : la fenêtre d'installation du téléphone s'ouvre. Sinon, on montre comment faire.
 function BandeauInstaller() {
-  const i = useSignal(installation), r = useSignal(route);
+  const i = useSignal(installation), r = useSignal(route); useSignal(faitsJour);
   const [cache, setCache] = useState(() => { try { return Date.now() - Number(localStorage.getItem('yeshaya:installer-cache') || 0) < 7 * 864e5; } catch { return false; } });
   if (i.installee || cache || !['accueil', 'plus'].includes(r.segments[0]) || r.segments[0] === 'telechargements') return null;
+  if (r.segments[0] === 'accueil' && !journeeDejaFinie()) return null;   // proposé une fois la première journée finie
   const toucher = async () => { if (i.pret) { await installer(); } else aller('telechargements'); };
   return (
     <div class="bandeau-installer">
@@ -39,7 +42,8 @@ export function Logo() {
 
 // En-tête commun. `titre` ajoute la barre secondaire avec le bouton retour (écrans de détail).
 export function Entete({ titre }) {
-  useSignal(dernierVu);
+  useSignal(dernierVu); useSignal(pubsVues); useSignal(publications);
+  useEffect(() => { chargerPublications(); }, []);
   const lecture = useSignal(barreLecture);
   // Hauteur réelle de l'en-tête (elle varie avec le bandeau « Installer » et le titre) : les barres collantes se placent dessous.
   const ref = useRef(null);
@@ -53,8 +57,8 @@ export function Entete({ titre }) {
     <header class="entete" ref={ref}>
       <div class="entete__ligne">
         <a class="entete__btn entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" />{aDuNouveau() && <i class="entete__pastille" aria-hidden="true" />}</a>
-        <a class="entete__logo" href="#/plus" aria-label="Yeshaya, mon espace"><Logo /></a>
-        <a class="entete__btn entete__profil" href="#/parametres" aria-label="Mon profil et mes réglages"><Avatar taille={34} /></a>
+        <a class="entete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Logo /></a>
+        <a class="entete__btn entete__profil" href="#/plus" aria-label="Mon espace"><Avatar taille={34} /></a>
       </div>
       <BandeauInstaller />
       {titre && lecture && (

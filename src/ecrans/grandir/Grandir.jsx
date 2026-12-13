@@ -3,6 +3,8 @@ import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
+import { BanniereNiveaux } from '../Accueil.jsx';
+import { enseignementDuJour } from '../../donnees/contenu.js';
 import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
@@ -304,6 +306,16 @@ export function Grandir() {
           <Icone nom="chevron" taille={20} />
         </a>} />
       )}
+
+      <div style="margin-top:12px"><BanniereNiveaux /></div>
+      {(() => { const e = enseignementDuJour(new Date()); return e && (
+        <a class="carte ligne carte-parcours" href={'#/grandir/enseignement/' + e.id} style="margin-top:12px">
+          <img src={e.image} alt="" loading="lazy" />
+          <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Enseignement du jour</span>
+            <span class="ligne__titre" style="display:block">{e.titre}</span>
+            <span class="ligne__desc">{e.lecture_minutes ? e.lecture_minutes + ' min de lecture' : ''}</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>); })()}
 
       <form class="barre-recherche" style="margin-top:16px" onSubmit={cherche} role="search">
         <Icone nom="recherche" taille={18} />

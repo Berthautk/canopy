@@ -43,29 +43,23 @@ export function Priere({ section = null }) {
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (
     <div class="page">
-      {!section && <Banniere image="/assets/photos/banniere-priere.webp" titre="Prière" sous="Approche-toi de Dieu, parle-lui et intercède pour les autres." />}
-      {!section && <ChampPrier compact />}
-      {v && !section && (
-        <a class="carte prier-maintenant" href={'#/priere/veille/' + v.id.replace('veille-', '')}>
-          <img src={v.image} alt="" />
-          <span class="prier-maintenant__voile" />
-          <span class="prier-maintenant__texte">
-            <span class="pastille pastille--or">Prier maintenant · {v.heures}</span>
-            <span class="prier-maintenant__titre">{v.titre}</span>
-            {jourC && <span class="prier-maintenant__jour">Aujourd'hui : {jourC.priere}</span>}
-            <span class="prier-maintenant__bouton"><Icone nom="lecture" taille={18} /> Ouvrir et prier</span>
-          </span>
-        </a>
-      )}
-
       {!section && enCours && (
         <Fermable cle="priere-veille" date={enCours.maj} enfants={
         <a class="carte veille-reprise" href={enCours.lien}>
           <span class="ligne__icone"><Icone nom="lecture" /></span>
-          <span class="ligne__corps"><b>Tu as laissé ta prière à l'étape {enCours.etape} sur {enCours.total}.</b><span>{enCours.titre} : veux-tu continuer maintenant ?</span></span>
+          <span class="ligne__corps"><b>Reprendre ma prière → étape {enCours.etape} sur {enCours.total}.</b><span>{enCours.titre}</span></span>
           <Icone nom="chevron" taille={20} />
         </a>} />)}
-
+      {!section && v && (
+        <section class="carte prier-ici">
+          <span class="pastille pastille--or">Prier maintenant · {v.heures}</span>
+          <h2 class="prier-ici__titre">{v.titre}</h2>
+          {jourC && <p class="prier-ici__jour">Aujourd'hui : {jourC.priere}</p>}
+          <a class="bouton bouton--or prier-ici__bouton" href={'#/priere/veille/' + v.id.replace('veille-', '')}><Icone nom="lecture" taille={20} /> Commencer</a>
+          <a class="lien prier-ici__autres" href="#/priere/section/veilles">Autres moments : aube, midi, soir, nuit de prière, avant de dormir</a>
+        </section>
+      )}
+      {!section && <ChampPrier compact />}
       {!section && <GrilleBesoins />}
       {!section && <a class="carte ligne tous-sujets" href="#/priere/section/themes">
         <span class="ligne__icone"><Icone nom="liste" /></span>
@@ -73,6 +67,7 @@ export function Priere({ section = null }) {
           <span class="ligne__desc">Les {PRIERES.length} thèmes, rangés par besoin.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
+      {!section && <GrilleAcces />}
       {section === 'veilles' && <>
         <h2 class="titre-section">Les trois veilles</h2>
         {v && <PrierEnsemble id={v.id} />}
@@ -154,28 +149,31 @@ export function Priere({ section = null }) {
 }
 
 // « De quoi as-tu besoin ? » : les sept besoins concrets, en tête de la page Prière.
+const ICONE_BESOIN = { sante: 'coeur', foyer: 'groupe', mariage: 'coeur', travail: 'cible', delivrance: 'bouclier', paix: 'soleil', eglise: 'evangeliser' };
 function GrilleBesoins() {
   const semaine = besoinDeLaSemaine();
   return (
     <section class="besoins">
       <h2 class="titre-section">De quoi as-tu besoin aujourd'hui ?</h2>
-      <a class="carte besoin-semaine" href={'#/priere/besoin/' + semaine.id}>
-        <img src={semaine.image} alt="" loading="lazy" />
-        <span class="besoin-semaine__voile" />
-        <span class="besoin-semaine__texte">
-          <span class="pastille pastille--or">Le besoin de la semaine</span>
-          <span class="besoin-semaine__titre">{semaine.titre}</span>
-          <span class="besoin-semaine__desc">{semaine.desc}</span>
-        </span>
-      </a>
-      <div class="grille-besoins">
-        {BESOINS.filter((b) => b.id !== semaine.id).map((b) => (
-          <a class="carte besoin-tuile" href={'#/priere/besoin/' + b.id}>
-            <img src={b.image} alt="" loading="lazy" />
-            <span class="besoin-tuile__titre">{b.titre}</span>
+      <div class="liste">
+        {BESOINS.map((b) => (
+          <a class="carte ligne besoin-ligne" href={'#/priere/besoin/' + b.id}>
+            <span class="ligne__icone"><Icone nom={ICONE_BESOIN[b.id] || 'priere'} /></span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{b.titre}{b.id === semaine.id && <span class="pastille pastille--or pastille--mini" style="margin-left:6px">Cette semaine</span>}</span></span>
+            <Icone nom="chevron" taille={20} />
           </a>))}
       </div>
     </section>
+  );
+}
+
+// Quatre accès, en grille : ce qui était dans l'ancienne petite barre.
+function GrilleAcces() {
+  const l = [['#/priere/pour-quelqu-un', 'groupe', 'Pour un proche'], ['#/priere/jeune', 'lune', 'Jeûne'], ['#/priere/section/combat', 'bouclier', 'Combat spirituel'], ['#/priere/journal', 'note', 'Mon journal']];
+  return (
+    <div class="grille-acces">
+      {l.map(([lien, ic, t]) => <a class="carte grille-acces__el" href={lien}><Icone nom={ic} taille={26} /><b>{t}</b></a>)}
+    </div>
   );
 }
 
@@ -457,6 +455,7 @@ function LeconPriere({ id, l, titre }) {
           texte: l.objectifs?.length ? 'Tu vas apprendre : ' + listeObjectifs(l.objectifs) + '. Ensuite, tu prieras.' : 'Lis l\'enseignement, puis passe à la prière.' })} />}
       {lecture && (
         <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} libelleFin="J'ai fini : passer à la prière"
+          passer={() => { effacerProgres('lecture:' + vid); setLecture(null); setTimeout(() => document.getElementById('t-prier')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}
           finir={() => { effacerProgres('lecture:' + vid); setLecture(null); setTimeout(() => document.getElementById('t-prier')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}>
           <h1 class="lecteur__grand-titre">{titre}</h1>
           {l.objectifs?.length > 0 && (

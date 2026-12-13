@@ -1,5 +1,6 @@
 import { suggerer } from '../../donnees/suggestions.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { faitsJour, cocherPas, pasDuJour } from '../../donnees/journee.js';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { voix, lireAVoixHaute, arreterVoix } from '../../audio/voix.js';
@@ -43,6 +44,10 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
   const [rythme, setRythme] = useState(() => { if (direct) return rythme0; const n = lire('yeshaya:pause-priere', 60); return RYTHMES.some((r) => r.s === n) ? n : 60; });
   const [avecVoix, setAvecVoix] = useState(() => (direct ? !!voix0 : !!lire('yeshaya:voix-priere', false)));
   const [depart, setDepart] = useState(0);
+  // La durée et la voix déjà choisies sont gardées : on n'ose plus reposer la question, sauf si la personne veut changer.
+  const [changer, setChanger] = useState(false);
+  const dejaChoisi = (() => { try { return localStorage.getItem('yeshaya:pause-priere') !== null && !direct; } catch { return false; } })();
+  const court = dejaChoisi && !changer;
   useConcentre();
   useEffect(() => () => arreterVoix(), []);
 
@@ -61,13 +66,14 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
             { t: 'Continuer', principal: true, faire: () => { if (reprise.rythme !== undefined) setRythme(reprise.rythme); if (reprise.avecVoix !== undefined) setAvecVoix(reprise.avecVoix); lancer(reprise.i); } },
           ] },
         { cle: 'comment', icone: 'priere', titre: titre,
-          texte: appel || `${total} sujet${total > 1 ? 's' : ''}. Un seul s'affiche à la fois, sur tout l'écran. Lis-le, puis prie avec tes propres mots.` },
+          texte: (appel || `${total} sujet${total > 1 ? 's' : ''}. Un seul s'affiche à la fois, sur tout l'écran. Lis-le, puis prie avec tes propres mots.`) + (court ? ` Durée : ${(RYTHMES.find((x) => x.s === rythme) || RYTHMES[2]).t.toLowerCase()} par sujet.` : ''),
+          ...(court ? { actions: [{ t: 'Changer la durée', faire: () => setChanger(true) }, { t: 'Prier', principal: true, faire: () => lancer(0) }] } : {}) },
         ...cartes,
-        { cle: 'rythme', icone: 'calendrier', titre: 'Combien de temps pour chaque sujet ?', texte: 'Le sujet suivant vient tout seul quand le temps est passé. Tu peux toujours mettre en pause.',
+        ...(court ? [] : [{ cle: 'rythme', icone: 'calendrier', titre: 'Combien de temps pour chaque sujet ?', texte: 'Le sujet suivant vient tout seul quand le temps est passé. Tu peux toujours mettre en pause.',
           choix: RYTHMES.map((r) => ({ v: r.s, t: r.t, d: r.d + minutes(r.s) })), valeur: rythme, choisir: choisirR },
         { cle: 'voix', icone: 'son', titre: 'Qui lit les sujets ?', texte: 'Si ton téléphone n\'a pas de voix, le texte défile quand même, à ton rythme.',
           choix: [{ v: false, t: 'Je lis moi-même', d: 'Silencieux, idéal en public', icone: 'bible' }, { v: true, t: 'La voix me les lit', d: 'La voix du téléphone lit chaque sujet', icone: 'son' }],
-          valeur: avecVoix, choisir: choisirV },
+          valeur: avecVoix, choisir: choisirV }]),
       ]} />
     );
   }
@@ -92,7 +98,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
     if (fini) {
       arreterVoix();
       effacerProgres(cleP);
-      if (!note.current) { note.current = true; surFin ? surFin() : noterPriere(id); }
+      if (!note.current) { note.current = true; cocherPas('priere'); surFin ? surFin() : noterPriere(id); }
       return;
     }
     if (i > 0) garderProgres(cleP, { i, total, rythme, avecVoix });
@@ -158,9 +164,12 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
           <p class="prier-plein__texte">Tu as prié les {total} sujets. C'est noté dans ta vie de prière.</p>
           {priereFinale && <p class="prier-plein__priere"><em>{priereFinale}</em></p>}
           {finExtra}
-          {suivant && <a class="bouton bouton--or prier-plein__large" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre} <Icone nom="chevron" taille={18} /></a>}
+          <button class="bouton bouton--or prier-plein__large" onClick={fermer}>Amen, terminer</button>
+          <SuiteJournee fermer={fermer} />
+          {suivant && <a class="lien" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
           <PlusLoin titre={titre} id={id} fermer={fermer} />
           <div class="prier-plein__petits">
+            <a class="bouton bouton--contour bouton--petit" href="#/priere/demander" onClick={fermer}><Icone nom="coeur" taille={18} /> Demander la prière</a>
             <a class="bouton bouton--contour bouton--petit" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
             {partage && <button class="bouton bouton--contour bouton--petit" onClick={() => partager(partage)}><Icone nom="partager" taille={18} /> Partager</button>}
           </div>
@@ -181,6 +190,18 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
 }
 
 // Fin de prière : ne pas laisser la personne devant un écran vide. Un enseignement, une autre prière, la Bible.
+// Après la prière : la suite de « Ma journée avec Dieu », s'il reste un pas à faire.
+function SuiteJournee({ fermer }) {
+  useSignal(faitsJour);
+  const suite = pasDuJour().pas.find(([id]) => !faitsJour.valeur.includes(id));
+  if (!suite) return null;
+  return <a class="carte ligne" href={suite[1]} onClick={() => { cocherPas(suite[0]); fermer(); }}>
+    <span class="ligne__icone"><Icone nom={suite[2]} /></span>
+    <span class="ligne__corps"><span class="ligne__desc" style="display:block">Suite de ma journée</span><span class="ligne__titre">{suite[3]} : {suite[4]}</span></span>
+    <Icone nom="chevron" taille={20} />
+  </a>;
+}
+
 function PlusLoin({ titre, id, fermer }) {
   const { enseignements, prieres } = suggerer(String(titre || '').replace(/^Prière\s*:\s*/, ''), { exclure: [id], max: 1 });
   const e = enseignements[0], p = prieres[0];

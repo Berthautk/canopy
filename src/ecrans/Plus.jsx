@@ -2,11 +2,13 @@ import { Icone } from '../composants/Icone.jsx';
 import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
+import { RendezVous, MesChiffres } from './Accueil.jsx';
 
 // Mon espace (on y arrive en touchant le logo) : mon profil, mes outils, et l'espace réservé aux responsables.
 // Les nouveaux convertis, le disciple et l'islam sont dans Accompagner, les jeux dans Bible.
 const GROUPES = [
   ['Moi', [
+    ['#/grandir/enseignements', 'cible', 'Mon chemin', 'Mon niveau et mes leçons, une à une.'],
     ['#/fidelite', 'flamme', 'Ma fidélité', 'Ma série de jours et ce que j\'ai terminé.'],
     ['#/priere/demander', 'coeur', 'Un fardeau ? Nous prions pour toi', "Écris ton sujet de prière en toute discrétion."],
     ['#/equilibre', 'soleil', 'Mon équilibre avec Dieu', 'Mon rythme de prière et de Parole, mes rappels.'],
@@ -33,6 +35,8 @@ export function Plus() {
           <span class="ligne__desc">Modifier ma photo et mon prénom</span></span>
         <Icone nom="chevron" taille={20} />
       </a>
+      <RendezVous />
+      <MesChiffres />
       {GROUPES.map(([titre, lignes]) => (
         <section>
           <h2 class="titre-section">{titre}</h2>

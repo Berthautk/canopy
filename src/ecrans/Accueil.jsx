@@ -1,4 +1,5 @@
-import { NouvellesAccueil } from './Publications.jsx';
+import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
+import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
 import { useEffect, useState } from 'preact/hooks';
 import { activites, enCours, fidelite, detailFidelite } from '../donnees/activites.js';
 import { LigneReprise } from './Fidelite.jsx';
@@ -170,7 +171,7 @@ function Aujourdhui() {
 }
 
 // Deux chiffres simples, calculés sur ce téléphone : ce que j'ai terminé, ce que j'ai commencé.
-function MesChiffres() {
+export function MesChiffres() {
   const v = useSignal(activites), f = fidelite(v), d = detailFidelite(v);
   if (!f.commencees) return null;
   return (
@@ -183,7 +184,7 @@ function MesChiffres() {
 }
 
 // Un enseignement par niveau (Fondations, Maturité 1 à 5), qui change chaque jour et défile toutes les 6 secondes.
-function BanniereNiveaux() {
+export function BanniereNiveaux() {
   const jour = Math.floor(Date.now() / 864e5), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
   const diapos = NIVEAUX.map((n, k) => {
     const liste = (n.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
@@ -197,7 +198,7 @@ function BanniereNiveaux() {
 
 // Un moyen simple de joindre l'équipe : un message WhatsApp.
 const LIEN_WHATSAPP = 'https://wa.me/message/MLZROIFZLESLK1';
-function EcrisNous() {
+export function EcrisNous() {
   return (
     <a class="ecris-nous" href={LIEN_WHATSAPP} target="_blank" rel="noopener noreferrer">
       <Icone nom="partager" taille={22} />
@@ -243,45 +244,85 @@ function ThemeDeLaSemaine() {
 }
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
-// « Mon chemin » : chaque jour, trois pas d'environ 10 minutes (un verset, une prière, une leçon), selon mon niveau.
-// Tout reste sur ce téléphone : le niveau choisi dans Enseignements et les pas cochés aujourd'hui.
-const CLE_CHEMIN = 'yeshaya:chemin';
-const aujourdhui = () => new Date().toISOString().slice(0, 10);
-const lireChemin = () => { try { const c = JSON.parse(localStorage.getItem(CLE_CHEMIN) || '{}'); return c.date === aujourdhui() ? c.faits || [] : []; } catch { return []; } };
-const estFaitNiveau = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
-
-function MonChemin() {
-  const etat = usePassage(versetDuJour());
-  const { lus } = useSignal(lectures), p = useSignal(parcours);
-  const [faits, setFaits] = useState(lireChemin);
-  let niv = 'fondations'; try { niv = localStorage.getItem('yeshaya:niveau-grandir') || 'fondations'; } catch {}
-  const N = NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
-  const suite = suiteDuNiveau(N), fait = suite.filter((x) => estFaitNiveau(x, lus, p)).length;
-  const lecon = suite.find((x) => !estFaitNiveau(x, lus, p));
-  const priere = prieresDu(BESOINS[new Date().getDay() % BESOINS.length])[0] || prieresDu(besoinDeLaSemaine())[0];
-  const cocher = (id) => { const f = faits.includes(id) ? faits : [...faits, id]; setFaits(f); try { localStorage.setItem(CLE_CHEMIN, JSON.stringify({ date: aujourdhui(), faits: f })); } catch {} };
-  const pas = [
-    etat.ref && ['verset', '#/' + cheminMontrer(etat.ref), 'bible', 'Lire le verset du jour', ecrireReference(etat.ref)],
-    priere && ['priere', '#/priere/theme/' + priere.id, 'priere', 'Prier', priere.nom_court || priere.titre],
-    lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
-  ].filter(Boolean);
-  const nb = pas.filter(([id]) => faits.includes(id)).length;
+// « Ma journée avec Dieu » : trois pas (verset, prière, leçon), un seul bouton, et la progression.
+function MaJournee() {
+  const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours);
+  const { pas, niveau } = pasDuJour();
+  const nb = pas.filter(([id]) => faits.includes(id)).length, fini = pas.length > 0 && nb === pas.length;
+  const suivant = pas.find(([id]) => !faits.includes(id));
+  useEffect(() => { if (fini) noterJourneeFinie(); }, [fini]);
   return (
-    <section class="mon-chemin" aria-label="Mon chemin">
+    <section class="mon-chemin" aria-label="Ma journée avec Dieu">
       <div class="mon-chemin__tete">
-        <span class="pastille pastille--or pastille--mini">Mon chemin · {N.nom}</span>
-        <h2 class="mon-chemin__titre">{nb === pas.length && pas.length ? 'Bravo, ton chemin du jour est fait' : '10 minutes avec Dieu aujourd\'hui'}</h2>
-        <p class="mon-chemin__sous">{nb} sur {pas.length} aujourd'hui · {fait} sur {suite.length} leçons du niveau</p>
+        <span class="pastille pastille--or pastille--mini">{niveau.nom}</span>
+        <h2 class="mon-chemin__titre">Ma journée avec Dieu · 10 min.</h2>
+        <p class="mon-chemin__sous">{fini ? 'Journée terminée. Que Dieu te garde !' : nb + ' sur ' + pas.length + ' aujourd\'hui'}</p>
       </div>
       <ol class="mon-chemin__pas">
         {pas.map(([id, lien, icone, titre, desc]) => (
-          <li><a class={'mon-chemin__lien' + (faits.includes(id) ? ' mon-chemin__lien--fait' : '')} href={lien} onClick={() => cocher(id)}>
+          <li><a class={'mon-chemin__lien' + (faits.includes(id) ? ' mon-chemin__lien--fait' : '')} href={lien} onClick={() => cocherPas(id)}>
             <span class="mon-chemin__coche"><Icone nom={faits.includes(id) ? 'verifie' : icone} taille={18} /></span>
             <span class="mon-chemin__texte"><b>{titre}</b><small>{desc}</small></span>
             <Icone nom="chevron" taille={18} />
           </a></li>))}
       </ol>
-      <a class="lien mon-chemin__niveau" href="#/grandir/enseignements">Changer de niveau</a>
+      {suivant
+        ? <a class="bouton bouton--or mon-chemin__bouton" href={suivant[1]} onClick={() => cocherPas(suivant[0])}>{nb === 0 ? 'Commencer' : 'Continuer'}</a>
+        : <p class="mon-chemin__termine"><Icone nom="verifie" taille={20} /> Journée terminée</p>}
+    </section>
+  );
+}
+
+// « Reprendre » : seulement s'il y a quelque chose d'inachevé qui n'est pas déjà dans la carte du jour.
+function Reprendre({ reprendre }) {
+  const v = useSignal(activites); useSignal(faitsJour);
+  const liens = pasDuJour().pas.map((x) => x[1]);
+  const a = enCours(v).find((x) => !liens.includes(x.lien));
+  if (a) return <section class="carte reprises"><LigneReprise a={a} oubliable /></section>;
+  if (reprendre) return (
+    <button class="carte ligne carte-parcours prochaine-etape" onClick={() => jouer(reprendre.piste)} style="width:100%;text-align:left">
+      <span class="continuer__icone"><Icone nom="lecture" taille={22} /></span>
+      <span class="ligne__corps"><span class="ligne__titre" style="display:block">Reprendre : {reprendre.piste.titre}</span>
+        <span class="ligne__desc">{formatTemps(reprendre.position)} sur {formatTemps(reprendre.duree)}</span></span>
+      <Icone nom="chevron" taille={20} />
+    </button>
+  );
+  return null;
+}
+
+// Une ligne pour ne pas cacher le pilier « Accompagner ».
+function LigneAccompagner() {
+  return (
+    <a class="carte ligne" href="#/evangeliser">
+      <span class="ligne__icone"><Icone nom="evangeliser" /></span>
+      <span class="ligne__corps"><span class="ligne__titre" style="display:block">Accompagner quelqu'un</span></span>
+      <Icone nom="chevron" taille={20} />
+    </a>
+  );
+}
+
+// « De l'équipe » : la dernière annonce ou le dernier témoignage, seulement s'il est nouveau. Une fois ouvert, il disparaît d'ici.
+const CLE_VU = 'yeshaya:equipe-vu';
+const dejaVu = (id) => { try { return (JSON.parse(localStorage.getItem(CLE_VU) || '[]')).includes(id); } catch { return false; } };
+const noterVu = (id) => { try { const l = JSON.parse(localStorage.getItem(CLE_VU) || '[]'); localStorage.setItem(CLE_VU, JSON.stringify([...l, id].slice(-60))); } catch { /* stockage indisponible */ } };
+function DeLEquipe() {
+  const liste = useSignal(publications);
+  const [, force] = useState(0);
+  useEffect(() => { chargerPublications(); }, []);
+  const p = [...liste].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))[0];
+  if (!p || dejaVu(p.id)) return null;
+  const g = GENRES[p.genre] || GENRES.annonce;
+  const vignette = p.video ? miniatureYouTube(p.video) : p.images?.[0] ? urlMedia(p.images[0]) : null;
+  return (
+    <section>
+      <h2 class="titre-section">De l'équipe</h2>
+      <a class="carte ligne pub-ligne" href={'#/' + g.route + '/' + p.id} onClick={() => { noterVu(p.id); force((n) => n + 1); }}>
+        {vignette ? <span class="pub-ligne__image"><img src={vignette} alt="" loading="lazy" />{p.video && <Icone nom="lecture" taille={18} />}</span>
+          : <span class="ligne__icone"><Icone nom={p.audio ? 'musique' : g.icone} /></span>}
+        <span class="ligne__corps"><span class="ligne__desc pub-ligne__genre">{g.un}{p.video ? ' en vidéo' : p.audio ? ' à écouter' : ''}</span>
+          <span class="ligne__titre" style="display:block">{p.titre}</span></span>
+        <Icone nom="chevron" taille={20} />
+      </a>
     </section>
   );
 }
@@ -371,7 +412,7 @@ function Reprises() {
 }
 
 // Rendez-vous d'accompagnement : visible par le berger et par le disciple, avec rappel.
-function RendezVous() {
+export function RendezVous() {
   const lien = useSignal(lienDisciple);
   const [, force] = useState(0);
   useEffect(() => { actualiserDisciple().then(() => { force((n) => n + 1); rappelerSiProche(); }); }, []);
@@ -395,37 +436,15 @@ function RendezVous() {
 // L'accueil tient en quelques blocs : un mot, une question, une grande action, la suite de ce que j'ai commencé,
 // les quatre piliers, puis ce qui change chaque jour et chaque semaine. Les chiffres détaillés sont dans « Ma fidélité » (menu).
 export function Accueil() {
-  const prenom = useSignal(profil).prenom;
   const derniere = useSignal(derniereEcoute);
   const piste = useSignal(lecteur).piste;
   const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;
-  const v = useSignal(activites);
-  const aDesReprises = enCours(v).length > 0;
   return (
     <div class="page accueil">
-      <MonChemin />
-
-      <Aujourdhui />
-
-      <NouvellesAccueil />
-
-      {aDesReprises ? <Reprises /> : <ProchaineEtape reprendre={reprendre} />}
-
-      <RendezVous />
-
-      <h2 class="titre-section sous-rubrique">Que veux-tu faire ?</h2>
-      <nav class="tuiles" aria-label="Rubriques">
-        {TUILES.map(([lien, photo, titre, desc]) => (
-          <a class="tuile" href={lien}>
-            <img src={'/assets/photos/' + photo + '.webp'} alt="" loading="lazy" />
-            <b>{titre}</b><span>{typeof desc === 'function' ? desc() : desc}</span>
-          </a>
-        ))}
-      </nav>
-
-      <ThemeDeLaSemaine />
-
-      <BandeauTelephone />
+      <MaJournee />
+      <Reprendre reprendre={reprendre} />
+      <LigneAccompagner />
+      <DeLEquipe />
     </div>
   );
 }

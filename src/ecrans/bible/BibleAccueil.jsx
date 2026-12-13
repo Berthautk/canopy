@@ -10,6 +10,7 @@ import { CartePlanJour } from './Plan.jsx';
 import { PuceVersion, ChoixVersion } from './Versions.jsx';
 import { versionActive, PAR_ID } from '../../bible/versions.js';
 import { reglages } from '../../donnees/reglages.js';
+import { meditationDuJour } from '../../donnees/contenu.js';
 
 const CARTES = [
   ['bible/livres', 'Lire la Bible', 'Tous les livres, chapitre par chapitre.', 'bible', '/assets/objets-bibliques/bible-ouverte.webp'],
@@ -38,6 +39,12 @@ export function BibleAccueil() {
           placeholder="Mot ou référence (Jn 3 16)" aria-label="Rechercher dans la Bible" enterkeyhint="search" />
       </form>
 
+      {(() => { const m = meditationDuJour(new Date()); return m && (
+        <a class="carte ligne" href="#/bible/meditation" style="margin-top:12px">
+          <span class="ligne__icone"><Icone nom="ampoule" /></span>
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Méditation du jour</span><span class="ligne__desc">{m.reference}</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>); })()}
       <CartePlanJour style="margin-top:12px" />
       {pos && (
         <Fermable cle="bible-lecture" date={pos.maj} enfants={

@@ -37,7 +37,7 @@ export function cartesAvantLecture({ id, titre, texte, icone = 'lecture', voixCh
 
 // Lecture sur tout l'écran : le texte seul, qui défile, un grand bouton Écouter, rien d'autre.
 // Les enfants portent les attributs data-voix (surlignage) et data-partie (pour retenir où l'on est).
-export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, children }) {
+export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, passer, children }) {
   const corps = useRef(null);
   const v = useSignal(voix);
   const [ratio, setRatio] = useState(0);
@@ -85,6 +85,7 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
     <div class="lecteur" role="dialog" aria-modal="true" aria-label={'Lecture : ' + titre}>
       <div class="lecteur__tete">
         <span class="lecteur__titre">{titre}</span>
+        {passer && <button class="lecteur__passer" onClick={passer}>Passer à la prière</button>}
         <button class="lecteur__fermer" onClick={fermer} aria-label="Fermer la lecture"><Icone nom="fermer" taille={22} /></button>
       </div>
       <div class="lecteur__progres" aria-hidden="true"><span style={{ width: ratio * 100 + '%' }} /></div>

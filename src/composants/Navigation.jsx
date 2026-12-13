@@ -62,7 +62,8 @@ const SIMPLES = [
     ['journal', 'note', 'Mon journal', 'priere/journal'],
     ['demander', 'coeur', 'Demander la prière', 'priere/demander'],
     ['favoris', 'surligner', 'Mes favoris', 'bible/ressources'],
-    ['telephone', 'telecharger', 'Hors ligne', 'telechargements'],
+    ['telephone', 'telecharger', 'Installer l\'application', 'telechargements'],
+    ['espace', 'cible', 'Mon espace', 'plus'],
     ['reglages', 'reglages', 'Réglages', 'parametres'],
   ]],
   ['Yeshaya', [
@@ -75,9 +76,10 @@ const SIMPLES = [
 const SIMPLE = Object.fromEntries(SIMPLES.flatMap(([, l]) => l).map((x) => [x[0], x]));
 const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
 const CLE = 'yeshaya:barre-du-bas';
-const lireBarre = () => { try { const b = JSON.parse(localStorage.getItem(CLE)); if (Array.isArray(b) && b.length === 4 && b.every((x) => RUBRIQUES[x] || SIMPLE[x])) return b; } catch {} return DEFAUT; };
-const barre = signal(lireBarre());
-const garderBarre = (b) => { barre.valeur = b; try { localStorage.setItem(CLE, JSON.stringify(b)); } catch {} };
+// Les quatre onglets sont les mêmes pour tout le monde (on peut s'entraider et s'expliquer plus facilement).
+const barre = signal(DEFAUT);
+// Accueil et Prière n'ont plus de petite barre : tout est sur la page.
+const SANS_PETITE_BARRE = ['accueil', 'priere'];
 
 // Mode « concentré » : un écran de prière ou d'enseignement en plein écran cache toute la navigation.
 export const concentre = signal(0);
@@ -112,12 +114,10 @@ function ouvrirRoute(r, ancre) {
 
 function Plus({ ouvert, fermer }) {
   const b = useSignal(barre);
-  const [edit, setEdit] = useState(false), [case_, setCase] = useState(0);
-  useEffect(() => { if (!ouvert) setEdit(false); }, [ouvert]);
+  const edit = false;
   useEffect(() => { if (!ouvert) return; const k = (e) => e.key === 'Escape' && fermer(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [ouvert]);
   const lib = (id) => RUBRIQUES[id] ? [RUBRIQUES[id].icone, RUBRIQUES[id].libelle] : [SIMPLE[id][1], SIMPLE[id][2]];
   const choisir = (id) => {
-    if (edit) { if (b.includes(id)) return; const n = b.slice(); n[case_] = id; garderBarre(n); setCase(Math.min(case_ + 1, 3)); return; }
     fermer();
     if (id === 'partager') { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; }
     ouvrirRoute(RUBRIQUES[id] ? RUBRIQUES[id].route : SIMPLE[id][3]);
@@ -131,21 +131,8 @@ function Plus({ ouvert, fermer }) {
         <div class="plus-feuille__poignee" aria-hidden="true"><i /></div>
         <div class="plus-feuille__tete">
           <h2>Plus</h2>
-          {!edit && <button class="plus-feuille__perso" onClick={() => { setEdit(true); setCase(0); }}><Icone nom="reglages" taille={18} />Personnaliser la barre inférieure</button>}
           <button class="plus-feuille__fermer" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
         </div>
-        {edit && (
-          <div class="plus-edit">
-            <p>Touchez une case, puis un élément ci-dessous pour l'y mettre.</p>
-            <div class="plus-edit__cases">
-              {b.map((id, i) => { const [ic, l] = lib(id); return <button class={'plus-edit__case' + (case_ === i ? ' plus-edit__case--on' : '')} onClick={() => setCase(i)} aria-pressed={case_ === i}><Glyphe nom={ic} taille={20} /><span>{l}</span></button>; })}
-            </div>
-            <div class="plus-edit__actions">
-              <button class="bouton bouton--contour" onClick={() => garderBarre(DEFAUT)}>Rétablir</button>
-              <button class="bouton bouton--plein" onClick={() => setEdit(false)}>Terminé</button>
-            </div>
-          </div>
-        )}
         <div class="plus-grille">
           {horsBarre.length > 0 && <><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3>{horsBarre.map((id) => <Case id={id} />)}</>}
           {SIMPLES.map(([g, l]) => { const v = l.filter((x) => !edit || (!b.includes(x[0]) && x[3] && !/^https?:/.test(x[3]))); return v.length ? <><h3>{g}</h3>{v.map((x) => <Case id={x[0]} />)}</> : null; })}
@@ -161,7 +148,7 @@ export function BarreOnglets({ actif }) {
   const [plus, setPlus] = useState(false);
   const pile = useRef(null), ligne = useRef(null), feuille = useRef(null), glisse = useRef(0);
   const onglet = RUBRIQUES[actif] ? actif : null;
-  const t = onglet && RUBRIQUES[onglet];
+  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && RUBRIQUES[onglet];
   const sub = t ? rubriqueDe(r.chemin, onglet) : null;
   // Rubrique allumée : celle de la page, sinon la première (page d'accueil de l'onglet).
   const allumee = sub ? sub[0] : t ? t.subs[0][0] : null;

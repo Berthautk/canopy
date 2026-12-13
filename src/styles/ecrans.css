@@ -1895,3 +1895,24 @@ body.sans-defilement { overflow: hidden; }
 .admin-etiquette { display: inline-block; font-size: .72rem; padding: 2px 8px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--bord); margin-right: 4px; }
 .admin-etiquette--publie { background: rgba(61, 122, 90, .14); border-color: rgba(61, 122, 90, .4); }
 .admin-place { margin: 8px 4px; font-size: .8rem; color: var(--texte-doux); }
+
+/* Simplification Accueil / Prière */
+.mon-chemin__bouton { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; margin-top: 12px; font-size: 1.05rem; font-weight: 700; }
+.mon-chemin__termine { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; margin: 12px 0 0; font-weight: 700; color: var(--accent-texte); }
+.page.accueil { display: grid; gap: 14px; }
+.page.accueil > * { margin-top: 0; margin-bottom: 0; }
+.page.accueil .titre-section { margin: 4px 0 6px; }
+
+/* Prière simplifiée */
+.prier-ici { padding: 16px; display: grid; gap: 8px; margin: 12px 0; border: 2px solid var(--or); }
+.prier-ici__titre { font-family: var(--police-serif); font-size: 1.35rem; margin: 2px 0 0; color: var(--titre); }
+.prier-ici__jour { margin: 0; color: var(--texte-doux); font-size: .95rem; }
+.prier-ici__bouton { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; width: 100%; font-size: 1.05rem; font-weight: 700; }
+.prier-ici__autres { text-align: center; font-size: .95rem; padding: 8px 0 2px; }
+.besoin-ligne { min-height: 56px; }
+.grille-acces { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+.grille-acces__el { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 84px; padding: 12px 8px; text-align: center; color: var(--titre); text-decoration: none; }
+.grille-acces__el b { font-size: 1rem; }
+.lecteur__passer { margin-left: auto; margin-right: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--or); background: transparent; color: inherit; font-weight: 700; font-size: .9rem; }
+.onglet__lib { font-size: .66rem; letter-spacing: -.01em; }
+.segments button { white-space: nowrap; font-size: .85rem; padding-left: 8px; padding-right: 8px; }
