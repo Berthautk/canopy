@@ -164,7 +164,10 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   const voixEnCours = ecoute && v.id === vid && !v.muet;
   const enSon = !enPause;
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleNote(cleP), t); } catch { /* stockage indisponible */ } };
-  const refs = [...new Set(sujets.flatMap((x) => (`${x.titre || ''} ${x.texte}`.match(/\b(?:[123]\s?)?[A-ZÉ][a-zéèêûôîïçà]+(?:\s[A-Za-zéèêûôîïç]+)?\s\d{1,3}[:.]\d{1,3}(?:[-–]\d{1,3})?/g) || [])))].filter((r) => lireReference(r)).slice(0, 12);
+  const RE_REF = /\b(?:[123]\s?)?[A-ZÉ][a-zéèêûôîïçà]+(?:\s[A-Za-zéèêûôîïç]+)?\s\d{1,3}[:.]\d{1,3}(?:[-–]\d{1,3})?/g;
+  const refs = [...new Set(sujets.flatMap((x) => (`${x.titre || ''} ${x.texte}`.match(RE_REF) || [])))].filter((r) => lireReference(r)).slice(0, 12);
+  // Le verset affiché sous le sujet est celui du sujet en cours (sinon le premier de la prière).
+  const refSujet = s ? ((`${s.titre || ''} ${s.texte}`.match(RE_REF) || []).find((r) => lireReference(r)) || refs[0]) : refs[0];
 
   if (fini) return <FinPriere {...{ refs, id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
 
@@ -219,11 +222,11 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
               </div>
               <button class="ps-cadre__fleche" onClick={() => setOuvertTexte(!ouvertTexte)} aria-expanded={ouvertTexte} aria-label={ouvertTexte ? 'Réduire le texte' : 'Voir tout le texte'}><Icone nom="chevron" taille={22} /></button>
             </section>
-            {refs[0] && <CarteCitation reference={refs[0]} />}
+            {refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
             <a class="ps-sujets-bandeau" href="#/priere/journal?nouveau=1" onClick={fermer}>
               <Icone nom="priere" taille={30} />
               <span><b>Mes sujets de prière</b><small>Ajoute tes sujets pour cette prière.</small></span>
-              <span class="ps-sujets-bandeau__btn"><Icone nom="plus" taille={18} /> Ajouter un sujet</span>
+              <span class="ps-sujets-bandeau__btn"><Icone nom="ajouter" taille={18} /> Ajouter un sujet</span>
             </a>
             <p class="ps-consigne">{v.muet && v.id === vid ? "Ton téléphone n'a pas de voix : lis le texte à l'écran. " : ''}{enPause ? 'En pause.' : voixEnCours ? 'La voix lit le sujet…' : rythme ? 'Prie maintenant, avec tes mots.' : 'Prie avec tes mots, puis touche le bouton suivant.'}</p>
           </>
@@ -277,7 +280,7 @@ function FinPriere({ refs = [], id, titre, sujets, fermer, suivant, partage, pri
           <button class="ps-fin-carte__rejouer" onClick={recommencer}><Icone nom="rejouer" taille={20} /> Reprendre la prière</button>
         </section>
         {priereFinale && <p class="ps-fin-priere"><em>{priereFinale}</em></p>}
-        <div class="ps-fin-titre"><h2>Mes sujets de prière</h2><a class="ps-ajouter" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="plus" taille={16} /> Ajouter un sujet</a></div>
+        <div class="ps-fin-titre"><h2>Mes sujets de prière</h2><a class="ps-ajouter" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="ajouter" taille={16} /> Ajouter un sujet</a></div>
         <ul class="ps-fin-sujets">
           {sujets.map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
         </ul>
