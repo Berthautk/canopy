@@ -58,6 +58,11 @@ export const RUBRIQUES = {
 
 // Éléments simples de la grille Plus (une seule page, pas de petite barre).
 const SIMPLES = [
+  ['De l\'équipe', [
+    ['temoignages', 'radio', 'Témoignages', 'temoignages'],
+    ['annonces', 'annonce', 'Annonces', 'annonces'],
+    ['nouveautes', 'cloche', 'Nouveautés', 'nouveautes'],
+  ]],
   ['Moi', [
     ['journal', 'note', 'Mon journal', 'priere/journal'],
     ['demander', 'coeur', 'Demander la prière', 'priere/demander'],
