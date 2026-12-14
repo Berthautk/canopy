@@ -249,14 +249,44 @@ function ThemeDeLaSemaine() {
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
 // ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
+// Le mot d'accueil change chaque jour à minuit (heure du téléphone) : le message, la photo et les couleurs.
+// Les messages sont des bénédictions écrites ici, sans citation inventée.
+const MOTS = [
+  "Que la paix de Dieu soit avec toi aujourd'hui.",
+  "Dieu t'aime tel que tu es. Viens à lui avec confiance.",
+  "Que sa grâce te soutienne à chaque pas aujourd'hui.",
+  "Dieu est fidèle : il n'abandonne pas ceux qui le cherchent.",
+  "Aujourd'hui, remets tes soucis entre les mains de Dieu.",
+  "Que la joie du Seigneur soit ta force aujourd'hui.",
+  "Prends un moment pour te taire et écouter Dieu.",
+];
+// Une photo et ses couleurs : texte sombre sur fond clair, ou texte clair sur fond foncé. Le texte reste à gauche, hors du visage.
+const FONDS = [
+  { img: 'h-accueil', fond: 'linear-gradient(120deg,#FFF3D6 0%,#FBD9A0 55%,#F3B86A 100%)', texte: '#172B49', corps: '#1B2535', trait: '#A9780B', pos: '78% center' },
+  { img: 'h-veille-femme', fond: 'linear-gradient(120deg,#143B6B 0%,#1C4F86 55%,#2A6A9E 100%)', texte: '#FFFFFF', corps: '#EAF2FB', trait: '#F7C948', pos: '60% 30%' },
+  { img: 'h-priere-homme', fond: 'linear-gradient(120deg,#E7F5EF 0%,#BFE3D6 55%,#8CCDB8 100%)', texte: '#0B3B36', corps: '#12332F', trait: '#0F766E', pos: '8% center' },
+  { img: 'h-seance', fond: 'linear-gradient(120deg,#0E4D49 0%,#0F6B63 55%,#1A8378 100%)', texte: '#FFFFFF', corps: '#E6F6F3', trait: '#F7C948', pos: '65% 30%' },
+  { img: 'h-fin', fond: 'linear-gradient(120deg,#FFE9E0 0%,#F9C8B5 55%,#F0A58C 100%)', texte: '#4A1D14', corps: '#3B1A14', trait: '#B4472B', pos: '70% 25%' },
+];
+const jourLocal = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
 function Salut() {
   const prenom = useSignal(profil).prenom;
+  const [jour, setJour] = useState(jourLocal);
+  // À minuit pile, le mot change, même si l'application est restée ouverte ; et au retour sur l'application.
+  useEffect(() => {
+    let t;
+    const programmer = () => { const n = new Date(); const minuit = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); t = setTimeout(() => { setJour(jourLocal()); programmer(); }, minuit - n); };
+    const retour = () => { if (!document.hidden) setJour(jourLocal()); };
+    programmer(); document.addEventListener('visibilitychange', retour);
+    return () => { clearTimeout(t); document.removeEventListener('visibilitychange', retour); };
+  }, []);
+  const f = FONDS[jour % FONDS.length], mot = MOTS[jour % MOTS.length];
   return (
-    <section class="mq-salut">
-      <img class="mq-salut__photo" src="/assets/maquette/h-accueil.webp" alt="" />
+    <section class="mq-salut" style={{ '--salut-fond': f.fond, '--salut-texte': f.texte, '--salut-corps': f.corps, '--salut-trait': f.trait }}>
+      <img class="mq-salut__photo" src={`/assets/maquette/${f.img}.webp`} alt="" style={{ objectPosition: f.pos }} />
       <div class="mq-salut__texte">
         <h1>Bonjour{prenom ? ' ' + prenom : ''},</h1>
-        <p>Que la paix de Dieu soit avec toi aujourd'hui.</p>
+        <p>{mot}</p>
         <i aria-hidden="true" />
       </div>
     </section>
