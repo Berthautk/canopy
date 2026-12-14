@@ -681,3 +681,21 @@
 :root[data-theme='sombre'] .jr-tuiles > *, :root[data-theme='sombre'] .jr-onglets button:not([aria-selected='true']) { background: var(--surface); }
 :root[data-theme='sombre'] .jr-tuiles b, :root[data-theme='sombre'] .jr-nouvelle-carte__tete { color: #fff; }
 .ps-fin-tous { justify-self: center; margin-top: -4px; border: 0; background: none; color: var(--mq-vert); font-weight: 700; font-size: .92rem; text-decoration: underline; padding: 6px 10px; }
+
+/* ===== Programme du jour du nouveau converti ===== */
+.pgm { margin: 12px 0; padding: 14px; border-radius: 18px; background: #FFF8EA; border: 2px solid #F2B722; box-shadow: 0 6px 18px rgba(11,46,93,.10); color: #172B49; }
+.pgm__tete { display: flex; gap: 10px; align-items: flex-start; }
+.pgm__ic { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #F2B722; color: #142340; }
+.pgm h2 { margin: 0; font-family: var(--police-serif); font-size: 1.15rem; }
+.pgm p { margin: 2px 0 0; font-size: .9rem; opacity: .85; }
+.pgm__n { margin-left: auto; padding: 4px 10px; border-radius: 999px; background: #fff; border: 1.5px solid #F2B722; font-size: .85rem; }
+.pgm__attente { display: flex; gap: 6px; align-items: flex-start; margin: 10px 0 0; padding: 8px 10px; border-radius: 12px; background: rgba(15,118,110,.12); font-size: .88rem; }
+.pgm .acc-case { background: rgba(255,255,255,.7); border-color: rgba(23,43,73,.25); color: #172B49; }
+.pgm .acc-case span { display: flex; flex-direction: column; gap: 2px; }
+.pgm .acc-case small { font-size: .85rem; opacity: .85; }
+.pgm .acc-case--faite { background: rgba(15,118,110,.14); border-color: #0F766E; }
+.pgm .lien { display: inline-block; margin-top: 8px; }
+:root[data-theme='sombre'] .pgm { background: #1D2E4B; color: #F4F1E8; border-color: #C79A1E; }
+:root[data-theme='sombre'] .pgm .acc-case { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.25); color: #F4F1E8; }
+:root[data-theme='sombre'] .pgm__n { background: #142340; color: #F4F1E8; }
+:root[data-theme='sombre'] .pgm .acc-case--faite { background: rgba(15,118,110,.30); }

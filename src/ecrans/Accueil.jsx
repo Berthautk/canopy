@@ -1,3 +1,4 @@
+import { ProgrammeNC } from '../composants/ProgrammeNC.jsx';
 import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
 import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
 import { useEffect, useState } from 'preact/hooks';
@@ -549,6 +550,7 @@ export function Accueil() {
   return (
     <div class="page accueil mq">
       <Salut />
+      <ProgrammeNC compact />
       <MaJournee />
       <BanniereNiveaux />
       <Reprendre reprendre={reprendre} />

@@ -19,6 +19,7 @@ import {
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
+import { ProgrammeNC } from '../../composants/ProgrammeNC.jsx';
 
 // Suivi des nouveaux convertis (« Former le chrétien ») : méthode inspirée de La Nouvelle Vie en Christ.
 // Deux chemins séparés : le nouveau converti (son carnet) et le berger (ses disciples, ses fiches).
@@ -98,7 +99,7 @@ function CarteSemaine({ s, fiche, prenom, pourBerger, fait }) {
       <i aria-hidden="true">{coche(k) ? '✓' : ''}</i><span>{children}</span>
     </button>);
   const total = c.restantes.length + (c.lecture?.jours?.length || 0) + (c.verset ? 1 : 0) + c.lecons.length;
-  const nFaits = Object.values(sem).filter(Boolean).length;
+  const nFaits = Object.entries(sem).filter(([k, v]) => v && !k.startsWith('j:')).length;
   return (
     <section class="carte bloc acc-semaine">
       <h3 style="margin-top:0"><span class="ligne__icone"><Icone nom="calendrier" /></span> {pourBerger ? `Pour ${prenom}, cette semaine` : 'Pour cette semaine'}</h3>
@@ -254,6 +255,7 @@ export function EspaceDisciple() {
         <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Mon thème de la semaine</span><b>{nomPas(p)}</b><span>Ouvrir mon carnet et travailler</span></span>
         <Icone nom="chevron" taille={22} />
       </a>
+      <ProgrammeNC />
       {l.semaine?.pas === p.id && <ConseilsDeLaSemaine s={l.semaine} prenom={l.prenom} />}
 
       {p.id === 'pas-01-le-salut' && <a class="carte ligne" href="#/accompagner/bilan" style="margin-top:10px">
@@ -482,6 +484,7 @@ export function FicheDisciple({ id }) {
         </a>
       )}
 
+      {d.code && serveur?.carnets?.[d.pas]?.sem && (() => { const n = Object.entries(serveur.carnets[d.pas].sem).filter(([k, v]) => v && k.startsWith('j:') && Date.now() - Date.parse(k.slice(2, 12)) < 7 * 864e5).length; return <p class="acc-statut acc-statut--ok"><Icone nom="verifie" taille={16} /><span>{d.prenom} a fait {n} geste{n > 1 ? 's' : ''} de son programme ces 7 derniers jours.</span></p>; })()}
       {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger fait={serveur?.carnets?.[d.pas]?.sem} />}
 
       {/* 2. Son code : la chose qu'on cherche le plus souvent */}

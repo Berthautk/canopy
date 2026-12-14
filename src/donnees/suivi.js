@@ -22,7 +22,7 @@ export const lienDisciple = signal(lire('yeshaya:suivi-disciple', null));
 const garderLien = (l) => { lienDisciple.valeur = l; ecrire('yeshaya:suivi-disciple', l); };
 export async function rejoindre(code, prenom) {
   const d = await api('rejoindre', { code: formaterCode(code), prenom });
-  garderLien({ mode: 'relie', code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null });
+  garderLien({ mode: 'relie', code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null, depuis: new Date().toISOString() });
   // Reconnexion après un changement de téléphone : les réponses déjà envoyées reviennent sur ce téléphone.
   for (const [pas, data] of Object.entries(d.carnets || {})) { try { if (!localStorage.getItem('yeshaya:carnet:' + pas)) localStorage.setItem('yeshaya:carnet:' + pas, JSON.stringify(data)); } catch {} }
   // ce qui a déjà été écrit est envoyé tout de suite
@@ -30,7 +30,7 @@ export async function rejoindre(code, prenom) {
   envoyerTout();
   return d;
 }
-export const travaillerSeul = (prenom) => garderLien({ mode: 'seul', prenom: (prenom || '').trim(), pas: 'pas-01-le-salut' });
+export const travaillerSeul = (prenom) => garderLien({ mode: 'seul', prenom: (prenom || '').trim(), pas: 'pas-01-le-salut', depuis: new Date().toISOString() });
 export async function quitterLien(effacerServeur) {
   const l = lienDisciple.valeur;
   if (effacerServeur && l?.mode === 'relie') { try { await api('supprimer', { code: l.code, cle: l.cle }); } catch {} }
@@ -38,7 +38,7 @@ export async function quitterLien(effacerServeur) {
 }
 export async function actualiserDisciple() {
   const l = lienDisciple.valeur; if (l?.mode !== 'relie') return;
-  try { const d = await api('etat', { code: l.code, cle: l.cle }); if (d.pas !== l.pas || (d.rdv || '') !== (l.rdv || '') || (d.lieu || '') !== (l.lieu || '') || JSON.stringify(d.semaine || null) !== JSON.stringify(l.semaine || null)) garderLien({ ...l, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null }); } catch {}
+  try { const d = await api('etat', { code: l.code, cle: l.cle }); if (d.pas !== l.pas || (d.rdv || '') !== (l.rdv || '') || (d.lieu || '') !== (l.lieu || '') || JSON.stringify(d.semaine || null) !== JSON.stringify(l.semaine || null)) garderLien({ ...l, depuis: d.pas !== l.pas ? new Date().toISOString() : l.depuis, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null }); } catch {}
 }
 export const etatEnvoi = signal({ statut: 'ok', quand: null });   // 'ok' | 'envoi' | 'attente'
 const aEnvoyer = new Set(lire('yeshaya:suivi-a-envoyer', []));
