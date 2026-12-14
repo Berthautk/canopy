@@ -2,13 +2,13 @@ import { Icone } from './Icone.jsx';
 import { assiduite, CATS, quandDernier } from '../donnees/assiduite.js';
 
 // Tableau de bord du berger : la régularité de son disciple, pour en parler à la rencontre.
-export function Assiduite({ prenom, carnets, horsLigne }) {
+export function Assiduite({ prenom, carnets, horsLigne, moi = false }) {
   if (horsLigne) return <section class="asd"><h3 class="asd__titre">Son assiduité</h3><p class="asd__vide">Pas de réseau : l'assiduité s'affichera quand tu seras connecté.</p></section>;
   const a = assiduite(carnets);
   if (a.sansDonnee) return (
     <section class="asd">
-      <h3 class="asd__titre">Son assiduité</h3>
-      <p class="asd__vide">{prenom} n'a pas encore coché de geste de son programme. Dès qu'il le fera, tu verras ici sa régularité, jour après jour.</p>
+      <h3 class="asd__titre">{moi ? 'Mon évolution' : 'Son assiduité'}</h3>
+      <p class="asd__vide">{moi ? "Tu n'as pas encore coché de geste. Dès que tu le feras, tu verras ici ta régularité, jour après jour." : `${prenom} n'a pas encore coché de geste de son programme. Dès qu'il le fera, tu verras ici sa régularité, jour après jour.`}</p>
     </section>);
   const mieux = a.actifs > a.actifsPrec, moins = a.actifs < a.actifsPrec;
   // Sujets à aborder à la rencontre : les gestes presque jamais faits, et la régularité.
@@ -21,7 +21,7 @@ export function Assiduite({ prenom, carnets, horsLigne }) {
   if (faibles.length && a.actifs > 0) notes.push(`Gestes presque jamais faits : ${faibles.join(', ')}.`);
   return (
     <section class="asd">
-      <h3 class="asd__titre">Son assiduité</h3>
+      <h3 class="asd__titre">{moi ? 'Mon évolution' : 'Son assiduité'}</h3>
       <div class="asd__chiffres">
         <div><b>{a.actifs}<small>/7</small></b><span>jours actifs</span></div>
         <div><b>{a.serie}</b><span>{a.serie > 1 ? 'jours de suite' : 'jour de suite'}</span></div>
@@ -38,7 +38,9 @@ export function Assiduite({ prenom, carnets, horsLigne }) {
           </div>))}</div>
       </div>
       <p class="asd__legende">14 derniers jours · chaque colonne est un jour, un point plein est un geste fait.</p>
-      <div class="asd__notes"><b>À aborder à la rencontre</b>{notes.map((n) => <p>{n}</p>)}</div>
+      {moi
+        ? <div class="asd__notes"><b>Ton berger voit ces mêmes chiffres</b><p>{a.actifs >= 4 ? 'Continue : la régularité est ce qui fait grandir.' : 'Choisis un moment fixe dans ta journée pour tes gestes. Un petit pas chaque jour vaut mieux qu\'un grand effort une fois.'}</p></div>
+        : <div class="asd__notes"><b>À aborder à la rencontre</b>{notes.map((n) => <p>{n}</p>)}</div>}
     </section>
   );
 }

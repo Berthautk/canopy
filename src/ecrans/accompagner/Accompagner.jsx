@@ -21,7 +21,7 @@ import {
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 import { ProgrammeNC } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
-import { chargerEtats } from '../../donnees/assiduite.js';
+import { chargerEtats, carnetsLocaux } from '../../donnees/assiduite.js';
 
 // Suivi des nouveaux convertis (« Former le chrétien ») : méthode inspirée de La Nouvelle Vie en Christ.
 // Deux chemins séparés : le nouveau converti (son carnet) et le berger (ses disciples, ses fiches).
@@ -258,6 +258,7 @@ export function EspaceDisciple() {
         <Icone nom="chevron" taille={22} />
       </a>
       <ProgrammeNC />
+      <Assiduite moi prenom={l.prenom} carnets={carnetsLocaux()} />
       {l.semaine?.pas === p.id && <ConseilsDeLaSemaine s={l.semaine} prenom={l.prenom} />}
 
       {p.id === 'pas-01-le-salut' && <a class="carte ligne" href="#/accompagner/bilan" style="margin-top:10px">

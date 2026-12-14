@@ -1,4 +1,4 @@
-import { ProgrammeNC } from '../composants/ProgrammeNC.jsx';
+import { AccueilNC } from '../composants/ProgrammeNC.jsx';
 import { Pastilles } from '../composants/Assiduite.jsx';
 import { chargerEtats } from '../donnees/assiduite.js';
 import { lireDisciples } from '../donnees/carnet.js';
@@ -571,7 +571,7 @@ export function Accueil() {
   return (
     <div class="page accueil mq">
       <Salut />
-      <ProgrammeNC compact />
+      <AccueilNC />
       <MesDisciples />
       <MaJournee />
       <BanniereNiveaux />

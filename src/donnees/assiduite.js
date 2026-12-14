@@ -41,3 +41,10 @@ export const quandDernier = (a) => {
   const d = a.jours.length - 1 - a.jours.indexOf(a.derniere);
   return d === 0 ? "Actif aujourd'hui" : d === 1 ? 'Actif hier' : `Dernière activité il y a ${d} jours`;
 };
+
+// Les carnets de ce téléphone (pour le nouveau converti lui-même : ce sont les mêmes données que son berger reçoit).
+export function carnetsLocaux() {
+  const r = {};
+  try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('yeshaya:carnet:') && k !== 'yeshaya:carnet:en-cours') { try { r[k.slice(15)] = JSON.parse(localStorage.getItem(k)); } catch { /* carnet illisible */ } } } } catch { /* stockage indisponible */ }
+  return r;
+}
