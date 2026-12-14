@@ -317,23 +317,22 @@ function Reprendre({ reprendre }) {
   return null;
 }
 
-// « De l'équipe » : la dernière annonce ou le dernier témoignage, seulement s'il est nouveau. Une fois ouvert, il disparaît d'ici.
-const CLE_VU = 'yeshaya:equipe-vu';
-const dejaVu = (id) => { try { return (JSON.parse(localStorage.getItem(CLE_VU) || '[]')).includes(id); } catch { return false; } };
-const noterVu = (id) => { try { const l = JSON.parse(localStorage.getItem(CLE_VU) || '[]'); localStorage.setItem(CLE_VU, JSON.stringify([...l, id].slice(-60))); } catch { /* stockage indisponible */ } };
+// « De l'équipe » : la publication à la une, sinon la plus récente. Elle reste pour tout le monde, même après l'avoir ouverte,
+// jusqu'à sa date de fin (réglée dans l'espace administrateur), ou jusqu'à ce qu'elle soit retirée ou remplacée.
 function DeLEquipe() {
   const liste = useSignal(publications);
-  const [, force] = useState(0);
   useEffect(() => { chargerPublications(); }, []);
-  const p = [...liste].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))[0];
-  if (!p || dejaVu(p.id)) return null;
+  const maintenant = new Date().toISOString(), jour = maintenant.slice(0, 10);
+  const visibles = liste.filter((x) => (!x.date || x.date <= maintenant) && (!x.fin || x.fin >= maintenant || (x.fin.length === 10 && x.fin >= jour)));
+  const p = visibles.find((x) => x.epingle) || [...visibles].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))[0];
+  if (!p) return null;
   const g = GENRES[p.genre] || GENRES.annonce;
   const vignette = p.video ? miniatureYouTube(p.video) : p.images?.[0] ? urlMedia(p.images[0]) : null;
   const extrait = String(p.texte || '').replace(/\*\*/g, '').split('\n').find((l) => l.trim()) || '';
   return (
     <section class="mq-equipe">
       <h2 class="mq-titre">De l'équipe</h2>
-      <a class="mq-equipe__carte" href={'#/' + g.route + '/' + p.id} onClick={() => { noterVu(p.id); force((n) => n + 1); }}>
+      <a class="mq-equipe__carte" href={'#/' + g.route + '/' + p.id}>
         <span class="mq-equipe__image">
           {vignette ? <img src={vignette} alt="" loading="lazy" /> : <img src="/assets/photos/partager-temoignage-arbre.webp" alt="" loading="lazy" />}
           {(p.video || p.audio) && <span class="mq-equipe__lire"><Icone nom="lecture" taille={20} /></span>}
