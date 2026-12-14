@@ -91,14 +91,14 @@ function titre([a, b, c, d]) {
   if (a === 'temoignages') return b ? 'Témoignage' : 'Témoignages';
   if (a === 'annonces') return b ? 'Annonce' : 'Annonces';
   if (a === 'admin') return 'Espace administrateur';
-  if (a === 'plus') return 'Mon espace';
+  if (a === 'plus') return null;  // le titre est dans l'image (maquette 06)
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
   if (a === 'orizon') return b === 'jour' ? 'Vaincre en 90 jours · Jour ' + c : 'Vaincre en 90 jours';
   if (a === 'confidentialite') return 'Confidentialité';
   if (a === 'fidelite') return 'Ma fidélité';
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
-  if (a === 'priere' && b === 'jeune') return 'Jeûne';
+  if (a === 'priere' && b === 'jeune') return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
   if (a === 'priere' && b === 'section') return { veilles: 'Les veilles du jour', proche: 'Prier pour un proche', themes: 'Tous les thèmes de prière', journal: 'Journal et demandes', combat: 'Combat spirituel' }[c] || 'Prière';
   if (a === 'jouer') return {
@@ -107,26 +107,26 @@ function titre([a, b, c, d]) {
     'qui-suis-je': 'Qui suis-je ?', chemin: 'Le Chemin de la foi', defi: 'Défi biblique du jour', memoriser: 'Mémoriser un verset', ordre: "Remets dans l'ordre", duel: 'Duel à deux', badges: 'Mes badges',
   }[b] ?? (b ? 'Jouer et apprendre' : null);
   if (a === 'islam') return b === 'coran' ? (c ? `Sourate ${c}` : 'Le Coran en français')
-    : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : 'Comprendre l\'islam';
+    : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : null;  // titre et retour dans l'image
   if (a === 'telechargements') return 'Mon téléphone';
   if (a === 'ecouter') return 'Écouter';
   if (a === 'priere' && b === 'pour-quelqu-un') return c === 'jour' ? 'Prier pour un proche · Jour ' + arguments[0][3] : 'Prier pour un proche';
   if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return 'Nuit de prière';
   if (a === 'priere' && b === 'maintenant') return 'Prier maintenant';
-  if (a === 'priere' && b === 'journal') return 'Mon journal de prière';
+  if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
   if (a === 'priere' && b === 'theme') return PRIERES.find((x) => x.id === c)?.nom_court ?? PRIERES.find((x) => x.id === c)?.titre ?? 'Prière';
   if (a === 'priere' && b === 'veille') return VEILLES.find((x) => x.id === 'veille-' + c)?.titre ?? 'Prier';
   if (a === 'priere' && b === 'combat') return 'Combat spirituel';
-  if (a === 'priere' && b === 'besoin') return BESOINS.find((x) => x.id === c)?.titre ?? 'Prière';
+  if (a === 'priere' && b === 'besoin') return BESOINS.some((x) => x.id === c) ? null : 'Prière';  // titre et retour dans l'image
   if (a === 'accompagner') { const p = route.valeur.params || {}; const dsc = b === 'encadreur' && c && c !== 'nouveau' ? (JSON.parse(localStorage.getItem('yeshaya:disciples') || '[]').find((x) => x.id === c)?.prenom || 'Disciple') : null;
     return b === 'pas' ? (p.imprimer === 'vierge' ? 'Fiche vierge' : p.role === 'encadreur' || p.role === 'accompagnateur' ? 'Fiche du berger' : 'Mon carnet') : b === 'bilan' ? (c === 'synthese' ? 'Synthèse du bilan' : 'Mon bilan de vie') : b === 'disciple' ? 'Je suis un nouveau converti' : b === 'encadreur' ? (c === 'nouveau' ? 'Inscrire un nouveau converti' : d === 'accueil' ? 'Rencontre d\'accueil' : dsc || 'Je suis un berger') : b === 'disciples' ? 'Je suis un berger' : b === 'orientations' ? 'Orientations' : b === 'volumes' ? 'Les volumes' : b === 'essai' ? 'Fiche d\'essai' : b === 'accueil' ? 'Rencontre d\'accueil' : 'Suivi des nouveaux convertis'; }
-  if (a === 'grandir' && b === 'enseignements') return 'Les enseignements';
+  if (a === 'grandir' && b === 'enseignements') return null;  // le titre est dans l'image (maquette 14)
   if (a === 'grandir' && b === 'formation') return 'Formation';
   if (a === 'grandir' && b === 'serie') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Série';
   if (a === 'grandir' && b === 'niveau') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Enseignements';
   if (a === 'grandir' && b === 'enseignement') return ENSEIGNEMENTS.find((x) => x.id === c)?.titre ?? 'Enseignement';
-  if (a === 'grandir' && b === 'nouveau-converti') return c ? `Nouveau converti : jour ${c}` : 'Parcours Nouveau converti';
-  if (a === 'grandir' && b === 'decouvrir-jesus') return c ? ((DJ_FONDUS[c] ? ENSEIGNEMENTS.find((x) => x.id === DJ_FONDUS[c]) : DECOUVRIR_JESUS.find((x) => x.jour === +c))?.titre || 'Enseignement') : 'Fondations';
+  if (a === 'grandir' && b === 'nouveau-converti') return c ? `Nouveau converti : jour ${c}` : null;  // le parcours a son retour dans l'image (maquette 09)
+  if (a === 'grandir' && b === 'decouvrir-jesus') return c ? ((DJ_FONDUS[c] ? ENSEIGNEMENTS.find((x) => x.id === DJ_FONDUS[c]) : DECOUVRIR_JESUS.find((x) => x.jour === +c))?.titre || 'Enseignement') : null;
   if (a === 'evangeliser' && b === 'rubrique') return { presenter: 'Annoncer l\'Évangile', approches: 'Selon sa religion', temoignages: 'Témoignages', dialogues: 'Conversations', motivation: 'Pourquoi partager', formation: 'Apprendre à témoigner', objection: 'Questions difficiles', suite: 'Après la décision' }[c] ?? 'Évangéliser';
   if (a === 'evangeliser' && b === 'article') return EVANGELISATION.find((x) => x.id === c)?.titre ?? 'Évangéliser';
   if (a === 'evangeliser' && b === 'dialogue') return 'Dialogue';
@@ -169,7 +169,7 @@ function Ecran({ r }) {
   if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : b === 'veille' ? <Veille id={c} guide={r.params.guide === '1'} /> : b === 'combat' ? <FicheCombat id={c} guide={r.params.guide === '1'} /> : b === 'besoin' ? <BesoinPriere id={c} /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <Veille id={(veilleDuMoment() || VEILLES[0]).id.replace('veille-', '')} /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements id={c} />;
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
-  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' ? <Enseignements /> : <Grandir />;
+  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
   if (a === 'evangeliser') return b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
   if (a === 'ecouter') return <Ecouter id={b} />;
   if (a === 'bible') {
@@ -217,7 +217,8 @@ export function App() {
 
   return (
     <div class={'app' + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
-      <Entete titre={titre(r.segments)} />
+      {/* Les enseignements ont leur propre en-tête vert (maquette 07) : retour, logo, partager, menu. */}
+      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || (r.segments[1] === 'decouvrir-jesus' && DJ_FONDUS[r.segments[2]]))) && <Entete titre={titre(r.segments)} />}
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
       <MiniLecteur />

@@ -2,7 +2,7 @@ import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { useState, useEffect, useRef } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset, usePassage, cheminLire } from '../../composants/Verset.jsx';
+import { CarteCitation, usePassage, cheminLire } from '../../composants/Verset.jsx';
 import { ecrireReference } from '../../bible/references.js';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
@@ -154,7 +154,7 @@ function CartePriereMaintenant({ v, jourC }) {
       <div class={'mq-pm' + (aube ? '' : ' mq-pm--photo')}>
         {aube ? <img src="/assets/maquette/h-veille-femme.webp" alt="" /> : <img class="mq-pm__plein" src={v.image} alt="" />}
         <div class="mq-pm__texte">
-          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> {v.titre}</span><span class="mq-pm__heure"><Icone nom="calendrier" taille={16} /> {String(v.heures).replace(/\s*[–-]\s*/g, ' – ')}</span></span>
+          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> {v.titre}</span><span class="mq-pm__heure"><Icone nom="horloge" taille={16} /> {String(v.heures).replace(/\s*[–-]\s*/g, ' – ')}</span></span>
           {jourC && <small>Thème du jour :</small>}
           {jourC && <h2>{jourC.priere.charAt(0).toUpperCase() + jourC.priere.slice(1)}</h2>}
           <a class="mq-bouton mq-bouton--gauche" href={'#/priere/veille/' + v.id.replace('veille-', '')}><Icone nom="lecture" taille={20} /> Commencer</a>
@@ -205,7 +205,7 @@ export function BesoinPriere({ id }) {
   const prieres = prieresDu(b), combats = combatsDu(b);
   return (
     <div class="page">
-      <Banniere image={b.image} titre={b.titre} sous={b.desc} />
+      <Banniere image={b.image} titre={b.titre} sous={b.desc} retour="priere" />
       <h2 class="titre-section">Prier pour ce besoin</h2>
       <div class="liste">{prieres.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>
       {b.liens?.map(([lien, titre]) => (
@@ -490,7 +490,7 @@ function LeconPriere({ id, l, titre, lancer }) {
               <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{s.titre}</h2>
               {s.blocs.map((b, j) => {
                 const attr = va(pos[`s${i}b${j}`]);
-                return b.verset ? <div {...attr}><CarteVerset reference={b.verset} /></div>
+                return b.verset ? <div {...attr}><CarteCitation reference={b.verset} /></div>
                   : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
                   : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
               })}

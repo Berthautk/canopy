@@ -1,6 +1,6 @@
 import { Icone } from '../../composants/Icone.jsx';
 import { ChampHeure } from '../../composants/ChampHeure.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
@@ -13,7 +13,8 @@ import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
 import { Questions, AvantLecture } from './EnseignementEcrit.jsx';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
-import { aller, retourVers } from '../../outils/routeur.js';
+import { aller, retourVers, retour } from '../../outils/routeur.js';
+import { profil } from '../../donnees/profil.js';
 import { rythme, chargerRythme, rappelParcours, aRappelParcours } from '../../donnees/rythme.js';
 import { useEffect, useState } from 'preact/hooks';
 import { compter } from '../../donnees/mesure.js';
@@ -95,12 +96,18 @@ export function Parcours({ id, jour }) {
     <div class="page nc">
       <section class="nc-hero">
         <img src={cfg.image} alt="" />
+        <button class="nc-hero__retour" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={24} /></button>
         <div class="nc-hero__texte">
           <span class="en-chip">{id === 'nouveau-converti' ? 'Nouveau converti' : 'Parcours'}</span>
           <h1>{cfg.titre}</h1>
           <p>{cfg.sousTitre}</p>
         </div>
       </section>
+      {id === 'nouveau-converti' && (
+        <nav class="nc-piliers" aria-label="Ce que tu vas vivre dans ce parcours">
+          {[['#/grandir', 'grandir', 'Grandir', 'dans la foi'], ['#/bible', 'bible', 'Connaître', 'la Bible'], ['#/priere', 'priere', 'Apprendre', 'à prier'], ['#/disciple', 'groupe', 'Vivre en', 'chrétien']].map(([h, ic, a, b]) => (
+            <a href={h}><Icone nom={ic} taille={30} /><b>{a}<br />{b}</b></a>))}
+        </nav>)}
       <section class="nc-prog">
         <span class="nc-prog__ic"><Icone nom="calendrier" taille={26} /></span>
         <div class="ligne__corps">
@@ -109,14 +116,16 @@ export function Parcours({ id, jour }) {
         </div>
       </section>
       {prochain && jourProchain && <>
-        <h2 class="en-titre">Aujourd'hui : {cfg.unite} {prochain}</h2>
+        <div class="nc-titre-ligne"><h2 class="en-titre">Aujourd'hui : {cfg.unite} {prochain}</h2>
+          <a class="nc-voir-tout" href="#tout-le-parcours" onClick={(ev) => { ev.preventDefault(); document.getElementById('tout-le-parcours')?.scrollIntoView({ behavior: 'smooth' }); }}>Voir tout le parcours <Icone nom="chevron" taille={16} /></a></div>
         <a class="nc-jour" href={`#/grandir/${id}/${prochain}`}>
           <img src={jourProchain.image || cfg.image} alt="" loading="lazy" />
           <span class="nc-jour__corps">
             <span class="pastille pastille--or pastille--mini">{cfg.unite} {prochain}</span>
             <b>{jourProchain.titre}</b>
             {jourProchain.objectifs?.[0] && <small>{jourProchain.objectifs[0]}</small>}
-            <span class="nc-jour__go"><Icone nom="lecture" taille={18} /> {faits.length ? 'Reprendre' : 'Commencer'}</span>
+            <span class="nc-jour__bas"><span class="nc-duree"><Icone nom="horloge" taille={18} /> 10 min</span>
+            <span class="nc-jour__go"><Icone nom="lecture" taille={18} /> {faits.length ? 'Reprendre' : 'Commencer'}</span></span>
           </span>
         </a>
       </>}
@@ -129,10 +138,12 @@ export function Parcours({ id, jour }) {
               <img src={j.image || cfg.image} alt="" loading="lazy" />
               <span class="pastille pastille--or pastille--mini">{cfg.unite} {j.jour}</span>
               <b>{j.titre}</b>
+              <span class="nc-duree"><Icone nom="horloge" taille={16} /> 10 min</span>
               <Icone nom="chevron" taille={18} />
             </a>))}
         </div>
       </>}
+      {id === 'nouveau-converti' && <Recompense fini={!prochain} total={total} />}
       {prochain && <RappelParcours id={id} />}
       <details class="carte bloc conseil-parcours">
         <summary><Icone nom="ampoule" taille={18} /> Comment profiter de ce parcours</summary>
@@ -210,11 +221,11 @@ function Etape({ cfg, id, n, faits, decision }) {
       {j.objectifs?.length > 0 && <section class="lecteur__objectifs"><h3>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir" : 'Dans cet enseignement'}</h3><ul class="objectifs">{j.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span>{o}</span></li>)}</ul></section>}
       {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} data-partie={x.point || undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
         : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{x.texte}</h4>
-        : x.k === 'v' ? <div {...va(1 + k)}><CarteVerset reference={x.ref} /></div>
+        : x.k === 'v' ? <div {...va(1 + k)}><CarteCitation reference={x.ref} /></div>
         : <p class="section-ens__texte" {...va(1 + k)}><TexteRefs texte={x.texte} /></p>)}
       {j.retenir?.length > 0 && <section class="carte bloc a-retenir" {...va(iPlus)}><h3><span class="ligne__icone"><Icone nom="ampoule" /></span> À retenir</h3><ul>{j.retenir.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></section>}
-      {j.memoriser && <><h2 class="titre-section">Verset à apprendre par cœur</h2><div {...va(iPlus + (j.retenir?.length ? j.retenir.length + 1 : 0))}><CarteVerset reference={j.memoriser} /></div></>}
-      {j.versets.length > 0 && <><h2 class="titre-section">À lire dans la Bible</h2><div class="liste">{j.versets.map((r, k) => <div {...va(iV + k)}><CarteVerset reference={r} /></div>)}</div></>}
+      {j.memoriser && <><h2 class="titre-section">Verset à apprendre par cœur</h2><div {...va(iPlus + (j.retenir?.length ? j.retenir.length + 1 : 0))}><CarteCitation reference={j.memoriser} /></div></>}
+      {j.versets.length > 0 && <><h2 class="titre-section">À lire dans la Bible</h2><div class="liste">{j.versets.map((r, k) => <div {...va(iV + k)}><CarteCitation reference={r} /></div>)}</div></>}
       <section class="carte bloc" style="margin-top:12px" {...va(iQ)}><h3><span class="ligne__icone"><Icone nom="cible" /></span> Pour réfléchir</h3><p>{j.question}</p></section>
       {j.priere && (
         <section class={'carte bloc priere-modele' + (j.decision ? ' priere-decision' : '')} {...va(iP)}>
@@ -280,4 +291,32 @@ function Etape({ cfg, id, n, faits, decision }) {
 }
 
 // Compatibilité avec l'ancienne route
+// Carte « Ta récompense » : le certificat de parcours, à imprimer une fois les 30 jours terminés.
+function Recompense({ fini, total }) {
+  const pr = useSignal(profil);
+  const [voir, setVoir] = useState(false);
+  return (
+    <>
+      <section class="nc-recompense">
+        <span class="nc-recompense__cadeau"><Icone nom="cadeau" taille={40} /></span>
+        <div class="ligne__corps"><b>Ta récompense</b>
+          <span>{fini ? 'Bravo ! Tu as terminé les ' + total + ' jours. Ton certificat de croissance spirituelle est prêt.' : 'Termine les ' + total + ' jours et reçois un certificat de croissance spirituelle.'}</span>
+          {fini && <button class="nc-recompense__btn" onClick={() => setVoir(!voir)}>{voir ? 'Masquer' : 'Voir mon certificat'}</button>}</div>
+        <span class="nc-certif" aria-hidden="true"><small>Certificat</small><small>de parcours</small><i /></span>
+      </section>
+      {fini && voir && (
+        <section class="certificat" id="certificat">
+          <p class="certificat__haut">Yeshaya · L'Éternel est salut</p>
+          <h2>Certificat de croissance spirituelle</h2>
+          <p>Ce certificat est remis à</p>
+          <p class="certificat__nom">{pr.prenom || '…………………………'}</p>
+          <p>qui a suivi jusqu'au bout le parcours « Mes {total} premiers jours avec Christ ».</p>
+          <p class="certificat__verset">« Celui qui a commencé en vous cette bonne œuvre la rendra parfaite pour le jour de Jésus-Christ. » Philippiens 1:6</p>
+          <p class="certificat__date">Le {new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
+          <button class="bouton bouton--or" onClick={() => window.print()}>Imprimer ou enregistrer</button>
+        </section>)}
+    </>
+  );
+}
+
 export const NouveauConverti = ({ jour }) => <Parcours id="nouveau-converti" jour={jour} />;

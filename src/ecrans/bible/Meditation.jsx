@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { get, set } from 'idb-keyval';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
-import { usePassage, TextePassage, CarteVerset } from '../../composants/Verset.jsx';
+import { usePassage, TextePassage, CarteCitation } from '../../composants/Verset.jsx';
 import { meditationDuJour } from '../../donnees/contenu.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { ecrireReference } from '../../bible/references.js';
@@ -105,7 +105,7 @@ export function Meditation() {
           </section>
           <section class="meditation__bloc" {...va(1)}>
             <h3 style="margin:14px 4px 8px">Le verset à mémoriser</h3>
-            <CarteVerset reference={m.memoriser} />
+            <CarteCitation reference={m.memoriser} />
             <a class="lien" href="#/jouer/memoriser" style="display:inline-block;margin:6px 4px 0">M'exercer à le mémoriser</a>
           </section>
           <section class="carte meditation__bloc meditation__priere" {...va(2)}>

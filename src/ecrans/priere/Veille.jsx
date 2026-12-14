@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { VEILLES, GUIDE_PHASES, CYCLE_VEILLES, ADORATION } from '../../donnees/contenu.js';
@@ -146,7 +146,7 @@ export function Veille({ id, guide }) {
       <Accordeon volets={[
         { id: 'avant', titre: 'Avant de commencer', icone: 'info', contenu: <p><TexteRefs texte={v.introduction} /></p> },
         { id: 'deroulement', titre: 'Le déroulement', icone: 'liste', contenu: <ol class="deroulement deroulement--simple">{etapes.map((e) => <li><b>{e.num === 'proc' ? '✦' : e.num}</b> {e.titre} <small class="deroulement__nb">{e.sujets.length} sujet{e.sujets.length > 1 ? 's' : ''}</small></li>)}</ol> },
-        v.verset && { id: 'parole', titre: 'La parole du jour', icone: 'bible', contenu: <CarteVerset reference={v.verset} /> },
+        v.verset && { id: 'parole', titre: 'La parole du jour', icone: 'bible', contenu: <CarteCitation reference={v.verset} /> },
         id === 'soir' && { id: 'coucher', titre: 'Avant de dormir : ' + coucherDuJour().titre, icone: 'lune', contenu: <><p><TexteRefs texte={`Lis lentement ${coucherDuJour().psaume.replace('Ps ', 'Psaume ')}.`} /></p>{coucherDuJour().sujets.map((x) => <p><i>{x}</i></p>)}</> },
       ]} />
       <p class="source-mention">Source : {v.auteur}</p>

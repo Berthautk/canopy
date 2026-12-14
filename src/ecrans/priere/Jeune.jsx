@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { Accordeon } from '../../composants/Accordeon.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteVerset } from '../../composants/Verset.jsx';
+import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { useSignal } from '../../outils/signal.js';
@@ -24,14 +24,14 @@ export function Jeune() {
   const palier = etat.debut ? palierDe(C.paliers, etat.debut, auj) : null;
   return (
     <div class="page jeune">
-      <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne" sous="Se détacher du monde pour s'attacher à Dieu." />
+      <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne" sous="Se détacher du monde pour s'attacher à Dieu." retour="priere" />
       <a class="carte ligne jeune__lecon" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>
         <span class="ligne__icone"><Icone nom="ampoule" /></span>
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">L'enseignement : la prière et le jeûne</span>
           <span class="ligne__desc">Pourquoi jeûner, les cinq jeûnes de la Bible, intercéder, veiller.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>
-      <CarteVerset reference={C.verset} />
+      <CarteCitation reference={C.verset} />
 
       <section class="carte bloc jeune__rythme">
         <h2>Mon rythme de jeûne</h2>

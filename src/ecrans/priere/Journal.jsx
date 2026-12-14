@@ -3,6 +3,7 @@ import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { journal, ajouterRequete, marquerExaucee, remettreEnPriere, supprimerRequete, dateCourte } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
+import { retour } from '../../outils/routeur.js';
 
 function Requete({ r }) {
   const [ouvert, setOuvert] = useState(false);
@@ -40,51 +41,59 @@ function Requete({ r }) {
   );
 }
 
-// Écran 5 : journal de prière (mes requêtes / prières exaucées).
+// Écran 5 : mon journal spirituel (maquette 12) : écrire, mes sujets, les réponses de Dieu, les témoignages.
+const ONGLETS_JR = [['ecrire', 'note', 'Écrire'], ['requetes', 'liste', 'Mes sujets'], ['exaucees', 'verifie', 'Réponses de Dieu'], ['temoignages', 'etoile', 'Témoignages']];
 export function Journal({ nouveau }) {
   const j = useSignal(journal);
-  const [onglet, setOnglet] = useState('requetes');
-  const [form, setForm] = useState(!!nouveau);
-  const [titre, setTitre] = useState(''), [detail, setDetail] = useState('');
-  const liste = j.filter((r) => (onglet === 'requetes' ? !r.exaucee : r.exaucee));
-  const valider = async (e) => { e.preventDefault(); if (!titre.trim()) return; await ajouterRequete(titre, detail); setTitre(''); setDetail(''); setForm(false); setOnglet('requetes'); notifier('Requête ajoutée à ton journal'); };
+  const [onglet, setOnglet] = useState('ecrire');
+  const [texte, setTexte] = useState('');
+  const liste = onglet === 'exaucees' ? j.filter((r) => r.exaucee) : onglet === 'temoignages' ? j.filter((r) => r.exaucee?.temoignage) : j.filter((r) => !r.exaucee);
+  const valider = async (e) => {
+    e.preventDefault(); const t = texte.trim(); if (!t) return;
+    // La première ligne sert de titre (80 signes au plus), le reste de détail.
+    const [l1, ...reste] = t.split('\n'); const titre = l1.length > 80 ? l1.slice(0, 77).trimEnd() + '…' : l1;
+    const detail = (l1.length > 80 ? t : reste.join('\n')).trim();
+    await ajouterRequete(titre, detail); setTexte(''); setOnglet('requetes'); notifier('Ajouté à ton journal');
+  };
+  const choisir = (k) => { setOnglet(k); setTimeout(() => document.getElementById(k === 'ecrire' ? 'jr-texte' : 'jr-liste')?.[k === 'ecrire' ? 'focus' : 'scrollIntoView']?.({ behavior: 'smooth' }), 50); };
 
   return (
     <div class="page jr">
       <section class="jr-hero">
         <img src="/assets/photos/plus-bible-cahier.webp" alt="" />
+        <button class="nc-hero__retour" onClick={() => retour('priere')} aria-label="Retour"><Icone nom="retour" taille={24} /></button>
         <div class="jr-hero__texte">
-          <h1>Mon journal de prière</h1>
+          <h1>Mon journal spirituel</h1>
           <p>J'écris, je prie, je me souviens de ce que Dieu fait dans ma vie. <small>Il reste sur ton téléphone.</small></p>
         </div>
       </section>
-      <div class="onglets-internes onglets-internes--2" role="tablist">
-        <button role="tab" aria-selected={onglet === 'requetes'} onClick={() => setOnglet('requetes')}>Mes requêtes<span class="onglets-internes__nb">{j.filter((r) => !r.exaucee).length}</span></button>
-        <button role="tab" aria-selected={onglet === 'exaucees'} onClick={() => setOnglet('exaucees')}>Prières exaucées<span class="onglets-internes__nb">{j.filter((r) => r.exaucee).length}</span></button>
+      <div class="jr-onglets" role="tablist" aria-label="Mon journal">
+        {ONGLETS_JR.map(([k, ic, l]) => (
+          <button role="tab" aria-selected={onglet === k} onClick={() => choisir(k)}><Icone nom={ic} taille={18} /> {l}</button>))}
       </div>
 
-      {form ? (
-        <form class="carte bloc jr-form" onSubmit={valider}>
-          <label class="ligne__titre" for="rq-titre">Pour quoi veux-tu prier ?</label>
-          <input id="rq-titre" class="champ" value={titre} maxLength={80} onInput={(e) => setTitre(e.currentTarget.value)} placeholder="Ex. : La santé de maman" autoFocus />
-          <label class="ligne__desc" for="rq-detail">Détails (facultatif)</label>
-          <textarea id="rq-detail" class="champ" rows="3" value={detail} maxLength={1000} onInput={(e) => setDetail(e.currentTarget.value)} style="padding:10px" />
-          <div class="note-edition__pied">
-            <button type="button" class="bouton bouton--contour bouton--petit" onClick={() => setForm(false)}>Annuler</button>
-            <button type="submit" class="bouton bouton--plein bouton--petit" disabled={!titre.trim()}>Ajouter</button>
-          </div>
-        </form>
-      ) : (
-        <button class="jr-nouvelle" onClick={() => setForm(true)}><span><Icone nom="note" taille={24} /></span><b>Nouvelle entrée</b><small>{dateCourte(Date.now())}</small><i>Écrire une nouvelle requête…</i></button>
-      )}
+      <form class="jr-nouvelle-carte" onSubmit={valider}>
+        <div class="jr-nouvelle-carte__tete"><Icone nom="note" taille={24} /><b>Nouvelle entrée</b><small><Icone nom="calendrier" taille={16} /> {dateCourte(Date.now())}</small></div>
+        <label class="sr-only" for="jr-texte">Ce que tu veux écrire</label>
+        <textarea id="jr-texte" class="champ" rows="3" maxLength={1080} value={texte} onInput={(e) => setTexte(e.currentTarget.value)} placeholder="Écris ta prière, ta réflexion, ce que Dieu t'a enseigné aujourd'hui…" />
+        <button type="submit" class="jr-enregistrer" disabled={!texte.trim()}><Icone nom="sauvegarder" taille={20} /> Enregistrer</button>
+      </form>
 
-      <div class="liste" style="margin-top:12px">{liste.map((r) => <Requete r={r} />)}</div>
-      {!liste.length && !form && (
-        <div class="carte vide" style="margin-top:12px">
-          <Icone nom={onglet === 'requetes' ? 'priere' : 'verifie'} taille={32} />
-          <p>{onglet === 'requetes' ? 'Aucune requête pour le moment. Écris ce que tu veux confier à Dieu.' : 'Quand Dieu répond à une prière, marque-la ici : tu pourras te souvenir de sa fidélité.'}</p>
+      <div class="bb-entete" id="jr-liste"><h2 class="en-titre">{onglet === 'exaucees' ? 'Réponses de Dieu' : onglet === 'temoignages' ? 'Mes témoignages' : 'Mes entrées récentes'}</h2></div>
+      <div class="liste">{liste.map((r) => <Requete r={r} />)}</div>
+      {!liste.length && (
+        <div class="carte vide" style="margin-top:4px">
+          <Icone nom={onglet === 'exaucees' || onglet === 'temoignages' ? 'verifie' : 'priere'} taille={32} />
+          <p>{onglet === 'exaucees' ? 'Quand Dieu répond à une prière, marque-la ici : tu pourras te souvenir de sa fidélité.' : onglet === 'temoignages' ? 'Quand Dieu répond, écris comment : ton témoignage apparaîtra ici.' : 'Rien pour le moment. Écris ce que tu veux confier à Dieu.'}</p>
         </div>
       )}
+
+      <div class="jr-tuiles">
+        <button onClick={() => choisir('requetes')}><Icone nom="priere" taille={30} /><b>Mes sujets de prière</b></button>
+        <button onClick={() => choisir('exaucees')}><Icone nom="calendrier" taille={30} /><b>Suivi de mes prières</b></button>
+        <a href="#/fidelite"><Icone nom="trophee" taille={30} /><b>Voir mes progrès</b></a>
+        <button onClick={() => choisir('temoignages')}><Icone nom="lecture" taille={30} /><b>Mes témoignages</b></button>
+      </div>
     </div>
   );
 }

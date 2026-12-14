@@ -55,3 +55,30 @@ export function CarteVerset({ reference }) {
     </article>
   );
 }
+
+// Carte de verset au style des maquettes : fond vert d'eau, grands guillemets dorés, texte en italique, pastille de référence.
+// Un toucher sur la carte montre ses actions (Montrer, Partager, Favori) ; la pastille ouvre le passage dans la Bible.
+export function CarteCitation({ reference }) {
+  const etat = usePassage(reference);
+  const notes = useSignal(annotations);
+  const [actions, setActions] = useState(false);
+  const r = etat.ref;
+  const cle = r ? cleVerset(r.code, r.c, r.v) : null;
+  const favori = cle && notes[cle]?.favori;
+  return (
+    <figure class={'cite' + (actions ? ' cite--ouverte' : '')}>
+      <span class="cite__guillemet" aria-hidden="true">“</span>
+      <blockquote class="cite__texte" onClick={() => etat.texte && setActions(!actions)}>
+        {etat.erreur ? etat.erreur : etat.chargement ? 'Chargement du verset…' : '« ' + etat.texte + ' »'}
+      </blockquote>
+      <a class="cite__ref" href={r ? '#/' + cheminLire(r) : undefined}>{r ? ecrireReference(r) : reference}</a>
+      {actions && etat.texte && (
+        <div class="cite__actions">
+          <a class="cite__action" href={'#/' + cheminMontrer(r)}><Icone nom="agrandir" taille={16} /> Montrer</a>
+          <button class="cite__action" onClick={() => partager({ titre: ecrireReference(r), texte: `« ${etat.texte} » — ${ecrireReference(r)} (LSG)`, chemin: cheminLire(r) })}><Icone nom="partager" taille={16} /> Partager</button>
+          <button class={'cite__action' + (favori ? ' actif' : '')} onClick={() => basculerFavori(cle)} aria-pressed={!!favori}><Icone nom="coeur" taille={16} /> {favori ? 'Dans mes favoris' : 'Ajouter aux favoris'}</button>
+        </div>
+      )}
+    </figure>
+  );
+}

@@ -38,7 +38,7 @@ export const RUBRIQUES = {
     ['favoris', 'Mes favoris', 'surligner', 'Mes versets gardés, surlignés, annotés', 'bible/ressources', []],
     ['jouer', 'Jouer', 'trophee', 'Quiz, défis et jeux pour tous les âges', 'jouer', []],
   ] },
-  grandir: { libelle: 'Enseignements', icone: 'grandir', route: 'grandir', subs: [
+  grandir: { libelle: 'Enseignements', icone: 'couches', route: 'grandir', subs: [
     ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement', 'grandir/formation']],
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],

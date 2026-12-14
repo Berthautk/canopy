@@ -1093,7 +1093,7 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .theme img { width: 92px; height: 92px; border-radius: 16px; }
 .enseignement > a:first-child img { width: 86px; height: 86px; border-radius: 16px; }
 .ligne__photo { width: 88px; height: 88px; border-radius: 16px; }
-.theme .ligne__titre, .enseignement .ligne__titre, .carte.ligne:has(.ligne__photo) .ligne__titre { font-family: var(--police-serif); font-weight: 700; font-size: 1.04rem; line-height: 1.25; }
+.theme .ligne__titre, .enseignement .ligne__titre, .carte.ligne:has(.ligne__photo) .ligne__titre { font-family: var(--police-titre); font-weight: 800; font-size: 1.04rem; line-height: 1.25; }
 .theme > svg:last-child, .carte.ligne:has(.ligne__photo) > svg:last-child, .carte.ligne:has(.ligne__photo) > .ligne__fin {
   flex: none; width: 32px; height: 32px; padding: 6px; border-radius: 50%; color: var(--bleu-nuit); background: linear-gradient(145deg, #e3b94c, #c79a2c); }
 .ligne__desc, .theme .ligne__desc { font-size: .86rem; line-height: 1.4; }
@@ -1115,7 +1115,7 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 .plus-lus::-webkit-scrollbar { display: none; }
 .plus-lu { flex: 0 0 150px; scroll-snap-align: start; display: grid; gap: 4px; align-content: start; color: var(--titre); }
 .plus-lu img { width: 150px; height: 110px; object-fit: cover; border-radius: 16px; box-shadow: var(--ombre); }
-.plus-lu b { font-family: var(--police-serif); font-size: .92rem; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.plus-lu b { font-family: var(--police-titre); font-weight: 800; font-size: .92rem; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .plus-lu span { font-size: .76rem; color: var(--texte-doux); }
 .enseignement-ecrit .veille__theme { font-family: var(--police-texte); font-size: .98rem; font-weight: 400; color: var(--texte); text-align: left; line-height: 1.5; margin: 12px 4px 8px; }
 
@@ -1588,7 +1588,7 @@ html.yeux-proteges[data-theme='clair'] body { background: #efe6d2; }
 /* Mon chemin (accueil) : trois pas du jour, cochés sur ce téléphone. */
 .mon-chemin { margin: 0 0 16px; padding: 16px 14px 12px; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bord); box-shadow: var(--ombre); }
 .mon-chemin__tete .pastille { align-self: flex-start; }
-.mon-chemin__titre { font-family: var(--police-serif); font-size: 1.2rem; line-height: 1.25; margin: 8px 0 2px; color: var(--titre); }
+.mon-chemin__titre { font-family: var(--police-titre); font-weight: 800; font-size: 1.2rem; line-height: 1.25; margin: 8px 0 2px; color: var(--titre); }
 .mon-chemin__sous { margin: 0 0 10px; font-size: .85rem; color: var(--texte-doux); }
 .mon-chemin__pas { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .mon-chemin__lien { display: flex; align-items: center; gap: 10px; padding: 10px 8px; border-radius: var(--rayon-s); color: var(--texte); text-decoration: none; background: var(--fond); min-width: 0; }
@@ -1905,7 +1905,7 @@ body.sans-defilement { overflow: hidden; }
 
 /* Prière simplifiée */
 .prier-ici { padding: 16px; display: grid; gap: 8px; margin: 12px 0; border: 2px solid var(--or); }
-.prier-ici__titre { font-family: var(--police-serif); font-size: 1.35rem; margin: 2px 0 0; color: var(--titre); }
+.prier-ici__titre { font-family: var(--police-titre); font-weight: 800; font-size: 1.35rem; margin: 2px 0 0; color: var(--titre); }
 .prier-ici__jour { margin: 0; color: var(--texte-doux); font-size: .95rem; }
 .prier-ici__bouton { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; width: 100%; font-size: 1.05rem; font-weight: 700; }
 .prier-ici__autres { text-align: center; font-size: .95rem; padding: 8px 0 2px; }

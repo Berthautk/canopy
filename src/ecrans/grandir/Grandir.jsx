@@ -108,17 +108,56 @@ const simple = (t) => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 // Tout reste libre : on peut ouvrir n'importe quel enseignement, dans n'importe quel ordre.
 const PHOTOS_NIVEAUX = ['/assets/photos/grandir-planter-arbre.webp', '/assets/photos/grandir-groupe-manguier.webp', '/assets/photos/grandir-etude-bureau.webp', '/assets/photos/prier-colline-soleil.webp', '/assets/photos/grandir-notes-lampe.webp', '/assets/photos/grandir-accompagnement.webp', '/assets/photos/banniere-grandir.webp'];
 
+// Explorer par thèmes (maquette 14) : six grands thèmes, trouvés par mots dans le titre, le résumé et le thème.
+const THEMES_ENS = [
+  ['priere', 'priere', 'Prière et intimité avec Dieu', '/assets/maquette/h-priere-homme.webp', /pri[eè]re|intimit|adoration|louange|je[uû]ne|prier/],
+  ['famille', 'accueil', 'Famille, foyer et relations', '/assets/temoignage/famille-restauree.webp', /\bfamilles?\b|\bfoyers?\b|mariage|\bcouples?\b|\benfants?\b|\bparents\b|copinage|celibat|fian[cç]|\bami(s|tie)\b|\bepou/],
+  ['travail', 'cible', 'Travail, argent et projets', '/assets/temoignage/reussite-au-travail.webp', /travail|argent|riche|prosperit|dime|finance|projet|metier|pauvre|dette|economi/],
+  ['delivrance', 'bouclier', 'Délivrance et combat spirituel', '/assets/temoignage/chaines-brisees.webp', /delivr|combat|demon|diable|sorcel|occult|satan|ennemi|armure|liberat/],
+  ['foi', 'etoile', 'Foi, espérance et caractère', '/assets/symboles/jeune-pousse.webp', /\bfoi\b|esper|caract|sanctif|saintet|purete|humil|patience|pardon|colere|fruit/],
+  ['eglise', 'groupe', 'Église, service et évangélisation', '/assets/photos/plus-famille-eglise.webp', /\beglises?\b|\bservi(r|ce|teur)|evangel|mission|temoign|annoncer/],
+];
+const dansTheme = (e, re) => re.test(simple(e.titre + ' ' + e.resume + ' ' + e.theme));
+
+// Mon parcours en cours (maquette 14) : la série où l'on en est, la leçon, la progression et « Continuer ».
+function ParcoursEnCours({ lus, p, dernier }) {
+  let n = null, suite = [], e = null;
+  const niv = dernier ? NIVEAUX.find((x) => suiteDuNiveau(x).some((y) => y.id === dernier)) : null;
+  for (const x of niv ? [niv, ...NIVEAUX] : NIVEAUX) {
+    const s = suiteDuNiveau(x), faits = s.filter((y) => estFait(y, lus, p)).length;
+    if (faits < s.length && (x === niv || faits > 0)) { n = x; suite = s; break; }
+  }
+  if (!n) { n = NIVEAUX[0]; suite = suiteDuNiveau(n); }
+  e = (dernier && suite.find((y) => y.id === dernier && !estFait(y, lus, p))) || suite.find((y) => !estFait(y, lus, p)) || suite[0];
+  if (!e) return null;
+  const faits = suite.filter((y) => estFait(y, lus, p)).length, pct = Math.round((faits / suite.length) * 100);
+  const rang = suite.indexOf(e) + 1;
+  return (
+    <section class="cat-encours">
+      <a class="cat-encours__img" href={lienDe(e)}><img src={e.image || PHOTOS_NIVEAUX[0]} alt="" loading="lazy" /></a>
+      <div class="cat-encours__info">
+        <span class="pastille pastille--or pastille--mini">Série : {n.nom}</span>
+        <b>{n.sous_titre}</b>
+        <small>Leçon {rang} sur {suite.length} : {e.titre}</small>
+        <div class="bb-encours__ligne"><div class="progression progression--fine"><span style={{ width: Math.max(pct, 2) + '%' }} /></div><i>{pct} %</i></div>
+      </div>
+      <a class="cat-encours__go" href={lienDe(e)}><Icone nom="lecture" taille={18} /> {faits ? 'Continuer' : 'Commencer'}</a>
+    </section>
+  );
+}
+
 export function Enseignements() {
   const [niv, setNiv] = useState(lireNiveau);
   const [vue, setVue] = useState('themes');
   const [q, setQ] = useState(() => route.valeur.params.q || '');
+  const theme = THEMES_ENS.find((t) => t[0] === route.valeur.params.theme);
   const p = useSignal(parcours), { lus, dernier, dernierLe } = useSignal(lectures);
   const choisir = (n) => { setNiv(n); try { localStorage.setItem('yeshaya:niveau-grandir', n); } catch {} };
   const N = NIVEAUX.find((x) => x.id === niv);
   const parId = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
   const cle = vue === 'themes' ? 'theme' : 'serie';
   const mot = simple(q.trim());
-  const trouves = mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
+  const trouves = theme && mot.length < 2 ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
     .sort((a, b) => simple(b.titre).includes(mot) - simple(a.titre).includes(mot)) : null;
   const reprise = dernier && !lus.includes(dernier) ? parId[dernier] : null;
   const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
@@ -137,22 +176,12 @@ export function Enseignements() {
       </section>
 
       {trouves ? <>
+        {theme && mot.length < 2 && <h2 class="titre-section en-titre">{theme[2]}</h2>}
         <p class="ligne__desc" style="margin:10px 4px">{trouves.length} enseignement{trouves.length > 1 ? 's' : ''} trouvé{trouves.length > 1 ? 's' : ''}</p>
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
       </> : <>
 
-      {reprise && (
-        <Fermable cle="grandir-reprise" date={dernierLe} enfants={
-        <a class="carte ligne carte-parcours" href={'#/grandir/enseignement/' + reprise.id} style="margin-top:12px">
-          <img src={reprise.image} alt="" loading="lazy" />
-          <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Reprendre</span>
-            <span class="ligne__titre" style="display:block">{reprise.titre}</span>
-            <span class="ligne__desc">Là où tu t'es arrêté</span></span>
-          <Icone nom="chevron" taille={20} />
-        </a>} />
-      )}
-
-      <h2 class="titre-section en-titre">Parcours de formation</h2>
+      <div class="bb-entete"><h2 class="titre-section en-titre">Parcours de formation</h2><a href="#niveau-contenu" onClick={(ev) => { ev.preventDefault(); choisir('tout'); allerA('niveau-contenu'); }}>Voir tout ›</a></div>
       <div class="niveaux" role="tablist" aria-label="Niveaux">
         {NIVEAUX.map((n, i) => (
           <button role="tab" aria-selected={niv === n.id} class={'niveau-onglet niveau-onglet--' + i} onClick={() => { choisir(n.id); allerA('niveau-contenu'); }}>
@@ -167,6 +196,18 @@ export function Enseignements() {
           <b>Tout voir <small class="niveau-onglet__nb">{ENSEIGNEMENTS.length}</small></b><span>Par thème, par auteur, ou la liste complète</span>
         </button>
       </div>
+
+      <div class="bb-entete"><h2 class="titre-section en-titre">Explorer par thèmes</h2></div>
+      <div class="cat-themes">
+        {THEMES_ENS.map(([id, ic, nom, img]) => (
+          <a class="cat-theme" href={'#/grandir/enseignements?theme=' + id}>
+            <img src={img} alt="" loading="lazy" />
+            <span class="cat-theme__txt"><Icone nom={ic} taille={22} /><b>{nom}</b></span>
+          </a>))}
+      </div>
+
+      <h2 class="titre-section en-titre">Mon parcours en cours</h2>
+      <ParcoursEnCours lus={lus} p={p} dernier={dernier} />
 
       <div id="niveau-contenu" />
       {N && <>
@@ -196,6 +237,17 @@ export function Enseignements() {
               </section>
             ))}
       </>}
+      </>}
+      {!trouves && <>
+        <h2 class="titre-section en-titre">Pour aller plus loin</h2>
+        <div class="liste">
+          {SUIVI.map(([lien, photo, t, d]) => (
+            <a class="carte ligne ligne--plus" href={lien}>
+              <img class="ligne__photo" src={photo} alt="" loading="lazy" />
+              <span class="ligne__corps"><span class="ligne__titre" style="display:block">{t}</span><span class="ligne__desc">{d}</span></span>
+              <Icone nom="chevron" taille={20} />
+            </a>))}
+        </div>
       </>}
     </div>
   );
