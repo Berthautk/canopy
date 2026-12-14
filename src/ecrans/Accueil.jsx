@@ -252,21 +252,59 @@ function ThemeDeLaSemaine() {
 // Le mot d'accueil change chaque jour à minuit (heure du téléphone) : le message, la photo et les couleurs.
 // Les messages sont des bénédictions écrites ici, sans citation inventée.
 const MOTS = [
+  // La foi
   "Que la paix de Dieu soit avec toi aujourd'hui.",
   "Dieu t'aime tel que tu es. Viens à lui avec confiance.",
-  "Que sa grâce te soutienne à chaque pas aujourd'hui.",
   "Dieu est fidèle : il n'abandonne pas ceux qui le cherchent.",
-  "Aujourd'hui, remets tes soucis entre les mains de Dieu.",
-  "Que la joie du Seigneur soit ta force aujourd'hui.",
+  "Fais confiance à Dieu pour ce que tu ne comprends pas encore.",
+  "Tu n'es pas seul : Dieu marche avec toi aujourd'hui.",
+  "La foi commence par un petit pas. Fais-le aujourd'hui.",
+  "Dieu connaît ta situation. Il ne l'oublie pas.",
+  // La prière
   "Prends un moment pour te taire et écouter Dieu.",
+  "Parle à Dieu comme à un père. Il t'écoute.",
+  "Commence ta journée par la prière, même quelques minutes.",
+  "Aujourd'hui, remets tes soucis entre les mains de Dieu.",
+  "Prie pour quelqu'un que tu aimes. Dieu entend.",
+  "Dis merci à Dieu pour trois choses aujourd'hui.",
+  "Un cœur qui prie ne marche jamais seul.",
+  // La Parole
+  "Ouvre ta Bible aujourd'hui : Dieu a une parole pour toi.",
+  "Lis un passage lentement, et demande à Dieu de te parler.",
+  "La Parole de Dieu éclaire le chemin d'aujourd'hui.",
+  "Garde un verset dans ton cœur toute la journée.",
+  "Un chapitre aujourd'hui, c'est une force pour demain.",
+  "Médite la Parole : laisse-la descendre dans ton cœur.",
+  // La journée
+  "Bonne journée ! Que Dieu bénisse ce que tes mains vont faire.",
+  "Que ta journée soit remplie de la bonté de Dieu.",
+  "Sois un encouragement pour quelqu'un aujourd'hui.",
+  "Que ta journée soit douce, et ton cœur en paix.",
+  "Marche avec courage : Dieu va devant toi.",
+  "Que la joie du Seigneur soit ta force aujourd'hui.",
+  // L'espérance et l'amour
+  "Dieu peut changer ta situation. Garde espoir.",
+  "Même dans la difficulté, Dieu reste bon.",
+  "Aime ton prochain aujourd'hui, comme Dieu t'aime.",
+  "Pardonne, et sois libre : Dieu t'a pardonné le premier.",
+  "Que Dieu te donne du repos, de la force et de la joie.",
 ];
-// Une photo et ses couleurs : texte sombre sur fond clair, ou texte clair sur fond foncé. Le texte reste à gauche, hors du visage.
-const FONDS = [
-  { img: 'h-accueil', fond: 'linear-gradient(120deg,#FFF3D6 0%,#FBD9A0 55%,#F3B86A 100%)', texte: '#172B49', corps: '#1B2535', trait: '#A9780B', pos: '78% center' },
-  { img: 'h-veille-femme', fond: 'linear-gradient(120deg,#143B6B 0%,#1C4F86 55%,#2A6A9E 100%)', texte: '#FFFFFF', corps: '#EAF2FB', trait: '#F7C948', pos: '60% 30%' },
-  { img: 'h-priere-homme', fond: 'linear-gradient(120deg,#E7F5EF 0%,#BFE3D6 55%,#8CCDB8 100%)', texte: '#0B3B36', corps: '#12332F', trait: '#0F766E', pos: '8% center' },
-  { img: 'h-seance', fond: 'linear-gradient(120deg,#0E4D49 0%,#0F6B63 55%,#1A8378 100%)', texte: '#FFFFFF', corps: '#E6F6F3', trait: '#F7C948', pos: '65% 30%' },
-  { img: 'h-fin', fond: 'linear-gradient(120deg,#FFE9E0 0%,#F9C8B5 55%,#F0A58C 100%)', texte: '#4A1D14', corps: '#3B1A14', trait: '#B4472B', pos: '70% 25%' },
+// Les photos viennent de la bibliothèque de l'application (position = ce qu'on garde du cadre, pour montrer le visage).
+const PHOTOS = [
+  ['maquette/h-accueil', '78% center'], ['maquette/h-veille-femme', '60% 30%'], ['maquette/h-priere-homme', '8% center'], ['maquette/h-seance', '65% 30%'], ['maquette/h-fin', '70% 25%'],
+  ['photos/prier-colline-soleil', 'center 35%'], ['photos/prier-femme-bible-matin', 'center 25%'], ['photos/prier-mere-ainee', 'center 30%'], ['photos/plus-lecture-banc', 'center 30%'],
+  ['photos/bible-ouverte-table', 'center 45%'], ['photos/bible-enfant-lit', 'center 35%'], ['photos/bible-vieil-homme', 'center 30%'], ['photos/fardeau-paix-retrouvee', 'center 30%'],
+  ['photos/prier-famille-repas', 'center 35%'], ['photos/plus-bible-cahier', 'center 50%'], ['photos/grandir-notes-lampe', 'center 35%'], ['photos/grandir-groupe-manguier', 'center 40%'],
+  ['photos/grandir-pasteur-enseigne', 'center 40%'], ['priere/femme-en-priere', 'center 25%'], ['priere/mains-levees', 'center 30%'], ['priere/priere-en-famille', 'center 35%'],
+  ['priere/priere-en-groupe', 'center 35%'],
+];
+// Cinq palettes : le fond est toujours uni à gauche (là où est le texte), clair avec texte sombre ou foncé avec texte blanc.
+const PALETTES = [
+  { fond: 'linear-gradient(120deg,#FFF3D6 0%,#FBD9A0 55%,#F3B86A 100%)', texte: '#172B49', corps: '#1B2535', trait: '#A9780B' },
+  { fond: 'linear-gradient(120deg,#143B6B 0%,#1C4F86 55%,#2A6A9E 100%)', texte: '#FFFFFF', corps: '#EAF2FB', trait: '#F7C948' },
+  { fond: 'linear-gradient(120deg,#E7F5EF 0%,#BFE3D6 55%,#8CCDB8 100%)', texte: '#0B3B36', corps: '#12332F', trait: '#0F766E' },
+  { fond: 'linear-gradient(120deg,#0E4D49 0%,#0F6B63 55%,#1A8378 100%)', texte: '#FFFFFF', corps: '#E6F6F3', trait: '#F7C948' },
+  { fond: 'linear-gradient(120deg,#FFE9E0 0%,#F9C8B5 55%,#F0A58C 100%)', texte: '#4A1D14', corps: '#3B1A14', trait: '#B4472B' },
 ];
 const jourLocal = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
 function Salut() {
@@ -280,10 +318,10 @@ function Salut() {
     programmer(); document.addEventListener('visibilitychange', retour);
     return () => { clearTimeout(t); document.removeEventListener('visibilitychange', retour); };
   }, []);
-  const f = FONDS[jour % FONDS.length], mot = MOTS[jour % MOTS.length];
+  const [img, pos] = PHOTOS[jour % PHOTOS.length], f = PALETTES[jour % PALETTES.length], mot = MOTS[jour % MOTS.length];
   return (
     <section class="mq-salut" style={{ '--salut-fond': f.fond, '--salut-texte': f.texte, '--salut-corps': f.corps, '--salut-trait': f.trait }}>
-      <img class="mq-salut__photo" src={`/assets/maquette/${f.img}.webp`} alt="" style={{ objectPosition: f.pos }} />
+      <img class="mq-salut__photo" src={`/assets/${img}.webp`} alt="" style={{ objectPosition: pos }} />
       <div class="mq-salut__texte">
         <h1>Bonjour{prenom ? ' ' + prenom : ''},</h1>
         <p>{mot}</p>
