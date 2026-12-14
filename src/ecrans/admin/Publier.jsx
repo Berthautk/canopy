@@ -8,7 +8,10 @@ import { urlMedia, miniatureYouTube, chargerPublications } from '../../donnees/p
 // Repris de Vainqueur et DCCI : lien YouTube → miniature, photo réduite sur le téléphone, brouillon par défaut,
 // aperçu avant publication, saisie gardée sur le téléphone, suppression avec confirmation.
 
-const VIDE = { genre: 'temoignage', titre: '', sous_titre: '', texte: '', video: '', audio: '', images: [], lien: '', lien_texte: '', fin: '' };
+// Dates de l'accueil : le champ du téléphone parle en heure locale, le serveur en heure universelle.
+const enLocal = (iso) => { if (!iso) return ''; if (iso.length === 10) return iso + 'T23:59'; const d = new Date(iso); if (isNaN(d)) return ''; const z = (n) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}T${z(d.getHours())}:${z(d.getMinutes())}`; };
+const enIso = (loc) => { if (!loc) return ''; const d = new Date(loc); return isNaN(d) ? '' : d.toISOString(); };
+const VIDE = { genre: 'temoignage', titre: '', sous_titre: '', texte: '', video: '', audio: '', images: [], lien: '', lien_texte: '', fin: '', debut: '' };
 const CLE_SAISIE = 'yeshaya:admin-saisie';
 const TYPES_PAR_EXTENSION = { mp3: 'audio/mpeg', m4a: 'audio/mp4', mp4: 'audio/mp4', aac: 'audio/aac', ogg: 'audio/ogg', opus: 'audio/ogg', oga: 'audio/ogg', wav: 'audio/wav', webm: 'audio/webm' };
 const mo = (o) => (o / 1048576).toLocaleString('fr-FR', { maximumFractionDigits: 1 }) + ' Mo';
@@ -69,7 +72,7 @@ async function envoyerFichier(blob, type, mdp, progres) {
 
 function Formulaire({ initial, mdp, fermer }) {
   const [f, setF] = useState(() => {
-    if (initial.id) return { ...VIDE, ...initial };
+    if (initial.id) return { ...VIDE, ...initial, fin: enLocal(initial.fin), debut: initial.date && Date.parse(initial.date) > Date.now() ? enLocal(initial.date) : '' };
     try { const s = JSON.parse(localStorage.getItem(CLE_SAISIE) || 'null'); if (s && (s.titre || s.texte)) return { ...VIDE, ...s, repris: true }; } catch {}
     return { ...VIDE, ...initial };
   });
@@ -111,7 +114,7 @@ function Formulaire({ initial, mdp, fermer }) {
     if (yt === null) { setEnreg({ erreur: 'Le lien vidéo n\'est pas un lien YouTube.' }); return; }
     setEnreg({ charge: statut });
     try {
-      const corps = { ...f, statut, video: yt || '', audioLocal: undefined, repris: undefined };
+      const corps = { ...f, fin: enIso(f.fin), debut: enIso(f.debut), statut, video: yt || '', audioLocal: undefined, repris: undefined };
       const r = await fetch('/api/publications', { method: 'POST', headers: { authorization: 'Bearer ' + mdp, 'content-type': 'application/json' }, body: JSON.stringify(corps) });
       const d = await r.json().catch(() => ({}));
       if (!r.ok || !d.ok) { setEnreg({ erreur: d.erreur || 'Enregistrement refusé (' + r.status + ').' }); return; }
@@ -180,7 +183,9 @@ function Formulaire({ initial, mdp, fermer }) {
         <small>Une ligne vide = un nouveau paragraphe. Pour du gras : **ainsi**.</small></label>
       <label><span>Lien d'un bouton <i>(facultatif)</i></span><input class="champ" inputMode="url" value={f.lien} onInput={(e) => maj('lien', e.currentTarget.value)} placeholder="https://…" /></label>
       {f.lien && <label><span>Texte du bouton</span><input class="champ" maxLength={40} value={f.lien_texte} onInput={(e) => maj('lien_texte', e.currentTarget.value)} placeholder="Ex. : Nous écrire sur WhatsApp" /></label>}
-      {f.genre === 'annonce' && <label><span>Retirer l'annonce automatiquement après le <i>(facultatif)</i></span><input class="champ" type="date" value={f.fin} onInput={(e) => maj('fin', e.currentTarget.value)} /></label>}
+      <label><span>Afficher à partir du <i>(facultatif : sinon, dès la publication)</i></span><input class="champ" type="datetime-local" value={f.debut} onInput={(e) => maj('debut', e.currentTarget.value)} /></label>
+      <label><span>Rester à l'accueil jusqu'au <i>(facultatif : sinon, jusqu'à ce que tu le retires ou que tu en publies un autre)</i></span><input class="champ" type="datetime-local" value={f.fin} onInput={(e) => maj('fin', e.currentTarget.value)} /></label>
+      <p class="ligne__desc">À l'accueil, tout le monde le voit, même après l'avoir ouvert, jusqu'à la date de fin. Si tu cliques sur « Mettre à la une », il passe devant les autres.</p>
 
       {enreg.erreur && <p class="admin-media__erreur">{enreg.erreur}</p>}
       <div class="verset__actions">
@@ -230,7 +235,7 @@ export function Publier({ mdp }) {
                 <span class={'admin-etiquette' + (p.statut === 'publie' ? ' admin-etiquette--publie' : '')}>{p.statut === 'publie' ? 'Publié' : 'Brouillon'}</span>
                 {p.epingle && <span class="admin-etiquette">À la une</span>}
                 <p class="ligne__titre" style="margin:4px 0 0">{p.titre}</p>
-                <p class="ligne__desc">{[p.video && 'vidéo', p.audio && 'audio', p.images?.length && p.images.length + ' photo' + (p.images.length > 1 ? 's' : ''), p.texte && 'texte'].filter(Boolean).join(' · ')}{p.fin ? ' · retirée après le ' + new Date(p.fin).toLocaleDateString('fr-FR') : ''}</p>
+                <p class="ligne__desc">{[p.video && 'vidéo', p.audio && 'audio', p.images?.length && p.images.length + ' photo' + (p.images.length > 1 ? 's' : ''), p.texte && 'texte'].filter(Boolean).join(' · ')}{(p.date && Date.parse(p.date) > Date.now() ? ' · programmée pour le ' + new Date(p.date).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }) : '') + (p.fin ? ' · retirée après le ' + (p.fin.length === 10 ? new Date(p.fin).toLocaleDateString('fr-FR') : new Date(p.fin).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })) : '')}</p>
               </div>
             </div>
             <div class="verset__actions">

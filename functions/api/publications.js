@@ -15,8 +15,9 @@ export async function onRequestGet({ request, env }) {
     const place = await env.DB.prepare('SELECT COALESCE(SUM(taille), 0) AS o, COUNT(*) AS n FROM medias WHERE complet = 1').first();
     return json({ ok: true, publications: results.map((p) => ({ ...publique(p), statut: p.statut, cree: p.cree, modifie: p.modifie })), place: { octets: place.o, medias: place.n, budget: BUDGET_MEDIAS } });
   }
-  const jour = new Date().toISOString().slice(0, 10);
-  const { results } = await env.DB.prepare("SELECT * FROM publications WHERE statut = 'publie' AND (fin = '' OR fin >= ?) ORDER BY epingle DESC, publie_le DESC LIMIT 200").bind(jour).all();
+  // Visible : publié, dont l'heure de début est passée, et dont l'heure de fin n'est pas arrivée (une fin sans heure vaut « jusqu'à la fin du jour »).
+  const maintenant = new Date().toISOString(), jour = maintenant.slice(0, 10);
+  const { results } = await env.DB.prepare("SELECT * FROM publications WHERE statut = 'publie' AND (publie_le = '' OR publie_le <= ?) AND (fin = '' OR fin >= ? OR (length(fin) = 10 AND fin >= ?)) ORDER BY epingle DESC, publie_le DESC LIMIT 200").bind(maintenant, maintenant, jour).all();
   return new Response(JSON.stringify({ ok: true, publications: results.map(publique) }), {
     headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' } });
 }
@@ -38,7 +39,9 @@ export async function onRequestPost({ request, env }) {
   const video = prendre(youtube(c.video));
   const lien = prendre(lienHttps(c.lien));
   const lien_texte = prendre(texte(c.lien_texte, { max: 40, nom: 'Le texte du bouton' }));
-  const fin = /^\d{4}-\d{2}-\d{2}$/.test(c.fin || '') ? c.fin : '';
+  const dateOuHeure = (v) => (/^\d{4}-\d{2}-\d{2}$/.test(v || '') ? v : /^\d{4}-\d{2}-\d{2}T[\d:.]+Z$/.test(v || '') && !isNaN(Date.parse(v)) ? new Date(v).toISOString() : '');
+  const fin = dateOuHeure(c.fin);
+  const debut = /^\d{4}-\d{2}-\d{2}T/.test(c.debut || '') && !isNaN(Date.parse(c.debut)) ? new Date(c.debut).toISOString() : '';
   const audio = typeof c.audio === 'string' && ID_MEDIA.test(c.audio) ? c.audio : '';
   const images = Array.isArray(c.images) ? c.images.filter((x) => typeof x === 'string' && ID_MEDIA.test(x)).slice(0, 6) : [];
   const ids = [...images, ...(audio ? [audio] : [])];
@@ -54,14 +57,16 @@ export async function onRequestPost({ request, env }) {
   if (id) {
     const ancien = await env.DB.prepare('SELECT publie_le FROM publications WHERE id = ?').bind(id).first();
     if (!ancien) return json({ ok: false, erreur: 'Cette publication n\'existe plus.' }, 404);
+    const gardee = ancien.publie_le && ancien.publie_le <= maintenant ? ancien.publie_le : '';
+    const publieLe = statut === 'publie' ? (debut || gardee || maintenant) : (debut || ancien.publie_le || '');
     await env.DB.prepare(`UPDATE publications SET genre = ?, titre = ?, sous_titre = ?, texte = ?, video = ?, audio = ?, images = ?, lien = ?, lien_texte = ?, fin = ?,
       statut = ?, modifie = ?, publie_le = ? WHERE id = ?`).bind(genre, titre, sous_titre, corps, video, audio, JSON.stringify(images), lien, lien_texte, fin,
-      statut, maintenant, ancien.publie_le || (statut === 'publie' ? maintenant : ''), id).run();
+      statut, maintenant, publieLe, id).run();
     return json({ ok: true, id });
   }
   const r = await env.DB.prepare(`INSERT INTO publications (genre, titre, sous_titre, texte, video, audio, images, lien, lien_texte, fin, statut, cree, modifie, publie_le)
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`).bind(genre, titre, sous_titre, corps, video, audio, JSON.stringify(images), lien, lien_texte, fin,
-    statut, maintenant, maintenant, statut === 'publie' ? maintenant : '').run();
+    statut, maintenant, maintenant, debut || (statut === 'publie' ? maintenant : '')).run();
   return json({ ok: true, id: r.meta?.last_row_id });
 }
 
