@@ -3,6 +3,7 @@ import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 import { RendezVous } from './Accueil.jsx';
+import { lienDisciple } from '../donnees/suivi.js';
 import { lectures } from '../donnees/lectures.js';
 import { parcours } from '../donnees/priere.js';
 import { ENSEIGNEMENTS, DECOUVRIR_JESUS } from '../donnees/contenu.js';
@@ -31,6 +32,7 @@ const TUILES = [
 // Page « Mon espace », d'après la maquette : en-tête avec ma photo, mon parcours, six tuiles, aide.
 export function Plus() {
   const p = useSignal(profil);
+  const lien = useSignal(lienDisciple);
   // Progression globale : enseignements lus et jours des deux parcours (Fondations et Nouveau converti) terminés.
   const lu = useSignal(lectures), pa = useSignal(parcours);
   const fait = (lu.lus || []).length + (pa.faits || []).length + (pa.dj || []).length;
@@ -57,6 +59,7 @@ export function Plus() {
         <b class="me-parcours__pct">{pct} %</b>
         <Icone nom="chevron" taille={22} />
       </a>
+      {lien && <a class="me-parcours" href="#/accompagner/disciple"><span class="me-parcours__icone"><Icone nom="cible" taille={26} /></span><span class="ligne__corps"><b>Mon programme de nouveau converti</b><small>Mes gestes du jour et mon thème de la semaine</small></span><Icone nom="chevron" taille={22} /></a>}
       <RendezVous />
       <div class="me-tuiles">
         {TUILES.map(([lien, ic, t, d, img]) => (

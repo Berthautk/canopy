@@ -1,6 +1,11 @@
+import { AccueilNC } from '../composants/ProgrammeNC.jsx';
+import { Pastilles } from '../composants/Assiduite.jsx';
+import { chargerEtats } from '../donnees/assiduite.js';
+import { lireDisciples } from '../donnees/carnet.js';
 import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
 import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
 import { useEffect, useState } from 'preact/hooks';
+import MOTS from '../../content/series/mots-accueil.json';
 import { activites, enCours, fidelite, detailFidelite } from '../donnees/activites.js';
 import { LigneReprise } from './Fidelite.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
@@ -251,44 +256,6 @@ function ThemeDeLaSemaine() {
 // ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
 // Le mot d'accueil change chaque jour à minuit (heure du téléphone) : le message, la photo et les couleurs.
 // Les messages sont des bénédictions écrites ici, sans citation inventée.
-const MOTS = [
-  // La foi
-  "Que la paix de Dieu soit avec toi aujourd'hui.",
-  "Dieu t'aime tel que tu es. Viens à lui avec confiance.",
-  "Dieu est fidèle : il n'abandonne pas ceux qui le cherchent.",
-  "Fais confiance à Dieu pour ce que tu ne comprends pas encore.",
-  "Tu n'es pas seul : Dieu marche avec toi aujourd'hui.",
-  "La foi commence par un petit pas. Fais-le aujourd'hui.",
-  "Dieu connaît ta situation. Il ne l'oublie pas.",
-  // La prière
-  "Prends un moment pour te taire et écouter Dieu.",
-  "Parle à Dieu comme à un père. Il t'écoute.",
-  "Commence ta journée par la prière, même quelques minutes.",
-  "Aujourd'hui, remets tes soucis entre les mains de Dieu.",
-  "Prie pour quelqu'un que tu aimes. Dieu entend.",
-  "Dis merci à Dieu pour trois choses aujourd'hui.",
-  "Un cœur qui prie ne marche jamais seul.",
-  // La Parole
-  "Ouvre ta Bible aujourd'hui : Dieu a une parole pour toi.",
-  "Lis un passage lentement, et demande à Dieu de te parler.",
-  "La Parole de Dieu éclaire le chemin d'aujourd'hui.",
-  "Garde un verset dans ton cœur toute la journée.",
-  "Un chapitre aujourd'hui, c'est une force pour demain.",
-  "Médite la Parole : laisse-la descendre dans ton cœur.",
-  // La journée
-  "Bonne journée ! Que Dieu bénisse ce que tes mains vont faire.",
-  "Que ta journée soit remplie de la bonté de Dieu.",
-  "Sois un encouragement pour quelqu'un aujourd'hui.",
-  "Que ta journée soit douce, et ton cœur en paix.",
-  "Marche avec courage : Dieu va devant toi.",
-  "Que la joie du Seigneur soit ta force aujourd'hui.",
-  // L'espérance et l'amour
-  "Dieu peut changer ta situation. Garde espoir.",
-  "Même dans la difficulté, Dieu reste bon.",
-  "Aime ton prochain aujourd'hui, comme Dieu t'aime.",
-  "Pardonne, et sois libre : Dieu t'a pardonné le premier.",
-  "Que Dieu te donne du repos, de la force et de la joie.",
-];
 // Les photos viennent de la bibliothèque de l'application (position = ce qu'on garde du cadre, pour montrer le visage).
 const PHOTOS = [
   ['maquette/h-accueil', '78% center'], ['maquette/h-veille-femme', '60% 30%'], ['maquette/h-priere-homme', '8% center'], ['maquette/h-seance', '65% 30%'], ['maquette/h-fin', '70% 25%'],
@@ -327,6 +294,24 @@ function Salut() {
         <p>{mot}</p>
         <i aria-hidden="true" />
       </div>
+    </section>
+  );
+}
+
+// Pour le berger : où en sont ses disciples cette semaine, d'un coup d'œil (visible seulement s'il en a).
+function MesDisciples() {
+  const [l] = useState(lireDisciples), [etats, setEtats] = useState({});
+  useEffect(() => { if (l.length) chargerEtats(l).then(setEtats); }, []);
+  if (!l.length) return null;
+  return (
+    <section class="mq-disc">
+      <h2 class="mq-titre">Mes disciples cette semaine</h2>
+      <div class="mq-disc__liste">{l.map((d) => (
+        <a class="mq-disc__ligne" href={'#/accompagner/encadreur/' + d.id}>
+          <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
+          <span class="ligne__corps"><b>{d.prenom}</b>{d.code ? (etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">Chargement…</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
+          <Icone nom="chevron" taille={20} />
+        </a>))}</div>
     </section>
   );
 }
@@ -549,6 +534,8 @@ export function Accueil() {
   return (
     <div class="page accueil mq">
       <Salut />
+      <AccueilNC />
+      <MesDisciples />
       <MaJournee />
       <BanniereNiveaux />
       <Reprendre reprendre={reprendre} />

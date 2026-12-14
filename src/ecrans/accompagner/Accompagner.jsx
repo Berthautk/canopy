@@ -19,6 +19,9 @@ import {
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
+import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
+import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
+import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
 
 // Suivi des nouveaux convertis (« Former le chrétien ») : méthode inspirée de La Nouvelle Vie en Christ.
 // Deux chemins séparés : le nouveau converti (son carnet) et le berger (ses disciples, ses fiches).
@@ -98,7 +101,7 @@ function CarteSemaine({ s, fiche, prenom, pourBerger, fait }) {
       <i aria-hidden="true">{coche(k) ? '✓' : ''}</i><span>{children}</span>
     </button>);
   const total = c.restantes.length + (c.lecture?.jours?.length || 0) + (c.verset ? 1 : 0) + c.lecons.length;
-  const nFaits = Object.values(sem).filter(Boolean).length;
+  const nFaits = Object.entries(sem).filter(([k, v]) => v && !k.startsWith('j:')).length;
   return (
     <section class="carte bloc acc-semaine">
       <h3 style="margin-top:0"><span class="ligne__icone"><Icone nom="calendrier" /></span> {pourBerger ? `Pour ${prenom}, cette semaine` : 'Pour cette semaine'}</h3>
@@ -254,6 +257,9 @@ export function EspaceDisciple() {
         <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Mon thème de la semaine</span><b>{nomPas(p)}</b><span>Ouvrir mon carnet et travailler</span></span>
         <Icone nom="chevron" taille={22} />
       </a>
+      <ProgrammeNC />
+      <Assiduite moi prenom={l.prenom} carnets={carnetsLocaux()} />
+      <BilanSemaine />
       {l.semaine?.pas === p.id && <ConseilsDeLaSemaine s={l.semaine} prenom={l.prenom} />}
 
       {p.id === 'pas-01-le-salut' && <a class="carte ligne" href="#/accompagner/bilan" style="margin-top:10px">
@@ -289,19 +295,20 @@ export function EspaceDisciple() {
 
 // ---------- Chemin du berger ----------
 export function EspaceEncadreur() {
-  const [l, setL] = useState(lireDisciples);
-  useEffect(() => { setL(lireDisciples()); }, []);
+  const [l, setL] = useState(lireDisciples), [etats, setEtats] = useState({});
+  useEffect(() => { const x = lireDisciples(); setL(x); chargerEtats(x).then(setEtats); }, []);
   return (
     <div class="page">
       <h2 style="margin:16px 4px 2px">Mes disciples</h2>
       <p class="ligne__desc" style="margin:0 4px 12px">Les nouveaux convertis que tu accompagnes. Touche un prénom pour ouvrir son suivi : son code, où il en est, tes notes.</p>
 
-      {l.length > 0 && <div class="liste">{l.map((d) => { const p = pasDe(d.pas); return (
+      {l.length > 0 && <div class="liste">{[...l].sort((x, y) => (etats[y.id] ? assiduite(etats[y.id].carnets).inactif ?? 0 : 0) - (etats[x.id] ? assiduite(etats[x.id].carnets).inactif ?? 0 : 0)).map((d) => { const p = pasDe(d.pas); return (
         <a class="carte acc-chemin" href={'#/accompagner/encadreur/' + d.id}>
           <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
           <span class="ligne__corps"><b>{d.prenom}</b>
             <span>{!d.accueil ? "Rencontre d'accueil à faire" : nomPas(p)}</span>
             {d.accueil && p && <span class="acc-prog"><i style={`width:${Math.round((p.numero / (ACCOMPAGNEMENT.volumes.find((v) => v.numero === p.volume)?.pas.length || 1)) * 100)}%`} /><em>{p.numero} sur {ACCOMPAGNEMENT.volumes.find((v) => v.numero === p.volume)?.pas.length} · volume {p.volume}</em></span>}
+            {d.code && etats[d.id] && <Pastilles carnets={etats[d.id].carnets} />}
             <span class="ligne__desc">{d.code ? 'Code : ' + d.code : 'Sur papier, sans code'}{d.rdv ? ' · rendez-vous le ' + new Date(d.rdv).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : ''}</span></span>
           <Icone nom="chevron" taille={22} />
         </a>); })}</div>}
@@ -482,6 +489,8 @@ export function FicheDisciple({ id }) {
         </a>
       )}
 
+      {d.code && <Assiduite prenom={d.prenom} carnets={serveur?.carnets} horsLigne={serveur?.horsLigne || !serveur} />}
+      {d.code && (() => { const b = Object.entries(Object.values(serveur?.carnets || {}).reduce((o, c) => ({ ...o, ...(c?.bilan_sem || {}) }), {})).filter(([, v]) => String(v).trim()).sort().slice(-2).reverse(); return b.length ? <section class="carte bloc"><h3 style="margin-top:0">Ce que {d.prenom} a écrit sur sa semaine</h3>{b.map(([k, v]) => <><p class="ligne__desc" style="margin:8px 0 2px">Semaine du {new Date(k).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</p><p style="margin:0;white-space:pre-wrap">{v}</p></>)}</section> : null; })()}
       {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger fait={serveur?.carnets?.[d.pas]?.sem} />}
 
       {/* 2. Son code : la chose qu'on cherche le plus souvent */}
