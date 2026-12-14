@@ -1,3 +1,4 @@
+import { lireDisciples } from '../donnees/carnet.js';
 import { useState, useEffect, useRef, useLayoutEffect } from 'preact/hooks';
 import { Icone } from './Icone.jsx';
 import { route, viaOnglet } from '../outils/routeur.js';
@@ -64,6 +65,7 @@ const SIMPLES = [
     ['nouveautes', 'cloche', 'Nouveautés', 'nouveautes'],
   ]],
   ['Moi', [
+    ['disciples', 'groupe', 'Mes disciples', 'accompagner/encadreur'],
     ['journal', 'note', 'Mon journal', 'priere/journal'],
     ['demander', 'coeur', 'Demander la prière', 'priere/demander'],
     ['favoris', 'surligner', 'Mes favoris', 'bible/ressources'],
@@ -140,7 +142,7 @@ function Plus({ ouvert, fermer }) {
         </div>
         <div class="plus-grille">
           {horsBarre.length > 0 && <><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3>{horsBarre.map((id) => <Case id={id} />)}</>}
-          {SIMPLES.map(([g, l]) => { const v = l.filter((x) => !edit || (!b.includes(x[0]) && x[3] && !/^https?:/.test(x[3]))); return v.length ? <><h3>{g}</h3>{v.map((x) => <Case id={x[0]} />)}</> : null; })}
+          {SIMPLES.map(([g, l]) => { const v = l.filter((x) => (x[0] !== 'disciples' || lireDisciples().length > 0) && (!edit || (!b.includes(x[0]) && x[3] && !/^https?:/.test(x[3])))); return v.length ? <><h3>{g}</h3>{v.map((x) => <Case id={x[0]} />)}</> : null; })}
         </div>
       </div>
     </>

@@ -20,6 +20,8 @@ import {
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 import { ProgrammeNC } from '../../composants/ProgrammeNC.jsx';
+import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
+import { chargerEtats } from '../../donnees/assiduite.js';
 
 // Suivi des nouveaux convertis (« Former le chrétien ») : méthode inspirée de La Nouvelle Vie en Christ.
 // Deux chemins séparés : le nouveau converti (son carnet) et le berger (ses disciples, ses fiches).
@@ -291,8 +293,8 @@ export function EspaceDisciple() {
 
 // ---------- Chemin du berger ----------
 export function EspaceEncadreur() {
-  const [l, setL] = useState(lireDisciples);
-  useEffect(() => { setL(lireDisciples()); }, []);
+  const [l, setL] = useState(lireDisciples), [etats, setEtats] = useState({});
+  useEffect(() => { const x = lireDisciples(); setL(x); chargerEtats(x).then(setEtats); }, []);
   return (
     <div class="page">
       <h2 style="margin:16px 4px 2px">Mes disciples</h2>
@@ -304,6 +306,7 @@ export function EspaceEncadreur() {
           <span class="ligne__corps"><b>{d.prenom}</b>
             <span>{!d.accueil ? "Rencontre d'accueil à faire" : nomPas(p)}</span>
             {d.accueil && p && <span class="acc-prog"><i style={`width:${Math.round((p.numero / (ACCOMPAGNEMENT.volumes.find((v) => v.numero === p.volume)?.pas.length || 1)) * 100)}%`} /><em>{p.numero} sur {ACCOMPAGNEMENT.volumes.find((v) => v.numero === p.volume)?.pas.length} · volume {p.volume}</em></span>}
+            {d.code && etats[d.id] && <Pastilles carnets={etats[d.id].carnets} />}
             <span class="ligne__desc">{d.code ? 'Code : ' + d.code : 'Sur papier, sans code'}{d.rdv ? ' · rendez-vous le ' + new Date(d.rdv).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : ''}</span></span>
           <Icone nom="chevron" taille={22} />
         </a>); })}</div>}
@@ -484,7 +487,7 @@ export function FicheDisciple({ id }) {
         </a>
       )}
 
-      {d.code && serveur?.carnets?.[d.pas]?.sem && (() => { const n = Object.entries(serveur.carnets[d.pas].sem).filter(([k, v]) => v && k.startsWith('j:') && Date.now() - Date.parse(k.slice(2, 12)) < 7 * 864e5).length; return <p class="acc-statut acc-statut--ok"><Icone nom="verifie" taille={16} /><span>{d.prenom} a fait {n} geste{n > 1 ? 's' : ''} de son programme ces 7 derniers jours.</span></p>; })()}
+      {d.code && <Assiduite prenom={d.prenom} carnets={serveur?.carnets} horsLigne={serveur?.horsLigne || !serveur} />}
       {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger fait={serveur?.carnets?.[d.pas]?.sem} />}
 
       {/* 2. Son code : la chose qu'on cherche le plus souvent */}

@@ -1,4 +1,7 @@
 import { ProgrammeNC } from '../composants/ProgrammeNC.jsx';
+import { Pastilles } from '../composants/Assiduite.jsx';
+import { chargerEtats } from '../donnees/assiduite.js';
+import { lireDisciples } from '../donnees/carnet.js';
 import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
 import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
 import { useEffect, useState } from 'preact/hooks';
@@ -332,6 +335,24 @@ function Salut() {
   );
 }
 
+// Pour le berger : où en sont ses disciples cette semaine, d'un coup d'œil (visible seulement s'il en a).
+function MesDisciples() {
+  const [l] = useState(lireDisciples), [etats, setEtats] = useState({});
+  useEffect(() => { if (l.length) chargerEtats(l).then(setEtats); }, []);
+  if (!l.length) return null;
+  return (
+    <section class="mq-disc">
+      <h2 class="mq-titre">Mes disciples cette semaine</h2>
+      <div class="mq-disc__liste">{l.map((d) => (
+        <a class="mq-disc__ligne" href={'#/accompagner/encadreur/' + d.id}>
+          <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
+          <span class="ligne__corps"><b>{d.prenom}</b>{d.code ? (etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">Chargement…</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
+          <Icone nom="chevron" taille={20} />
+        </a>))}</div>
+    </section>
+  );
+}
+
 // « Ma journée avec Dieu » : trois pas (verset, prière, leçon), un seul bouton, et la progression.
 function MaJournee() {
   const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours);
@@ -551,6 +572,7 @@ export function Accueil() {
     <div class="page accueil mq">
       <Salut />
       <ProgrammeNC compact />
+      <MesDisciples />
       <MaJournee />
       <BanniereNiveaux />
       <Reprendre reprendre={reprendre} />
