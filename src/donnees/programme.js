@@ -98,3 +98,6 @@ export function tachesDuJour(l, fiche, date = new Date()) {
 // « Jean 3:16-18 » → « JHN/3/16 » pour ouvrir la Bible (repli : Bible).
 import { lireReference } from '../bible/references.js';
 function refLien(txt) { const r = lireReference(txt); return r ? `${r.code}/${r.c}${r.v ? '/' + r.v : ''}` : ''; }
+
+// Clé de la semaine (lundi de la semaine), pour le bilan de fin de semaine.
+export const semaineCle = (d = new Date()) => { const x = new Date(d); x.setHours(12, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return cleJour(x); };

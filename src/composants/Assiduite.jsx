@@ -1,5 +1,7 @@
 import { Icone } from './Icone.jsx';
-import { assiduite, CATS, quandDernier } from '../donnees/assiduite.js';
+import { assiduite, CATS, quandDernier, derniereMaj, ilYA, MOT_ENCOURAGEMENT, resumeSemaine } from '../donnees/assiduite.js';
+import { partager } from '../outils/partage.js';
+import { notifier } from './Notification.jsx';
 
 // Tableau de bord du berger : la régularité de son disciple, pour en parler à la rencontre.
 export function Assiduite({ prenom, carnets, horsLigne, moi = false }) {
@@ -27,6 +29,8 @@ export function Assiduite({ prenom, carnets, horsLigne, moi = false }) {
         <div><b>{a.serie}</b><span>{a.serie > 1 ? 'jours de suite' : 'jour de suite'}</span></div>
         <div><b>{a.taux}<small>%</small></b><span>des gestes faits</span></div>
       </div>
+      {!moi && a.inactif >= 3 && <div class="asd__alerte"><b>{prenom} n'a rien fait depuis {a.inactif} jours.</b><span>Un petit mot suffit souvent à le remettre en route.</span>
+        <button type="button" class="bouton bouton--or bouton--petit" onClick={() => partager({ titre: 'Un mot pour ' + prenom, texte: MOT_ENCOURAGEMENT(prenom) })}>Envoyer un mot d'encouragement</button></div>}
       <p class="asd__quand"><Icone nom={a.derniere?.auj ? 'verifie' : 'info'} taille={15} /> {quandDernier(a)}
         {(mieux || moins) && <em class={mieux ? 'asd__plus' : 'asd__moins'}>{mieux ? '↑ mieux que la semaine passée' : '↓ moins que la semaine passée'}</em>}</p>
       <div class="asd__grille" role="img" aria-label={`Gestes faits par ${prenom} sur 14 jours`}>
@@ -37,10 +41,11 @@ export function Assiduite({ prenom, carnets, horsLigne, moi = false }) {
             <small>{j.lettre}</small>
           </div>))}</div>
       </div>
-      <p class="asd__legende">14 derniers jours · chaque colonne est un jour, un point plein est un geste fait.</p>
+      <p class="asd__legende">14 derniers jours · une colonne par jour, un point plein est un geste fait. Le dimanche est un jour de repos.{!moi && derniereMaj(carnets) ? ' Mis à jour ' + ilYA(derniereMaj(carnets)) + '.' : ''}</p>
       {moi
         ? <div class="asd__notes"><b>Ton berger voit ces mêmes chiffres</b><p>{a.actifs >= 4 ? 'Continue : la régularité est ce qui fait grandir.' : 'Choisis un moment fixe dans ta journée pour tes gestes. Un petit pas chaque jour vaut mieux qu\'un grand effort une fois.'}</p></div>
-        : <div class="asd__notes"><b>À aborder à la rencontre</b>{notes.map((n) => <p>{n}</p>)}</div>}
+        : <div class="asd__notes"><b>À aborder à la rencontre</b>{notes.map((n) => <p>{n}</p>)}
+          <button type="button" class="bouton bouton--contour bouton--petit" onClick={async () => { const bil = Object.values(Object.values(carnets || {}).flatMap((c) => Object.values(c?.bilan_sem || {}))).slice(-2); partager({ titre: 'Résumé de la semaine : ' + prenom, texte: resumeSemaine(prenom, a, bil) }); }}>Envoyer ou copier le résumé de la semaine</button></div>}
     </section>
   );
 }
@@ -48,5 +53,6 @@ export function Assiduite({ prenom, carnets, horsLigne, moi = false }) {
 // Sept pastilles pour la liste : un coup d'œil sur la semaine.
 export function Pastilles({ carnets }) {
   const a = assiduite(carnets, 7);
-  return <span class="asd__mini" aria-label={`${a.actifs} jours actifs sur 7`}>{a.jours.map((j) => <span class={'asd__p' + (j.nb ? ' on' : '')} />)}<em>{a.sansDonnee ? 'Pas encore de geste' : quandDernier(a)}</em></span>;
+  const alerte = a.inactif >= 3;
+  return <span class="asd__mini" aria-label={`${a.actifs} jours actifs sur 7`}>{a.jours.map((j) => <span class={'asd__p' + (j.nb ? ' on' : '')} />)}<em class={alerte ? 'asd__rouge' : ''}>{a.sansDonnee ? 'Pas encore de geste' : alerte ? 'À contacter · ' + quandDernier(a).toLowerCase() : quandDernier(a)}</em></span>;
 }

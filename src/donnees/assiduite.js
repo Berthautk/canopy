@@ -21,13 +21,16 @@ export function assiduite(carnets, n = 14) {
   const sem = jours.slice(-7), prec = jours.slice(-14, -7);
   const actifs = sem.filter((j) => j.nb > 0).length, actifsPrec = prec.filter((j) => j.nb > 0).length;
   // Série : jours de suite avec au moins un geste (si aujourd'hui est encore vide, on part d'hier).
+  // Le dimanche est un jour de repos : un dimanche vide ne coupe pas la série.
+  const estDimanche = (j) => j.lettre === 'D';
   let serie = 0, i = jours.length - 1; if (jours[i].nb === 0) i--;
-  while (i >= 0 && jours[i].nb > 0) { serie++; i--; }
+  while (i >= 0 && (jours[i].nb > 0 || estDimanche(jours[i]))) { if (jours[i].nb > 0) serie++; i--; }
   const parCat = Object.fromEntries(CATS.map(([c]) => [c, sem.filter((j) => j.cats.has(c)).length]));
   const total = sem.reduce((a, j) => a + j.nb, 0);
   const derniere = [...jours].reverse().find((j) => j.nb > 0) || null;
   const sansDonnee = Object.keys(faits).length === 0;
-  return { jours, sem, actifs, actifsPrec, serie, parCat, total, derniere, sansDonnee, taux: Math.round((total / (CATS.length * 7)) * 100) };
+  const inactif = derniere ? jours.length - 1 - jours.indexOf(derniere) : (sansDonnee ? null : n);
+  return { inactif, jours, sem, actifs, actifsPrec, serie, parCat, total, derniere, sansDonnee, taux: Math.round((total / (CATS.length * 7)) * 100) };
 }
 
 // Les états des disciples reliés (une demande par disciple) : la liste et l'accueil du berger en ont besoin.
@@ -47,4 +50,19 @@ export function carnetsLocaux() {
   const r = {};
   try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('yeshaya:carnet:') && k !== 'yeshaya:carnet:en-cours') { try { r[k.slice(15)] = JSON.parse(localStorage.getItem(k)); } catch { /* carnet illisible */ } } } } catch { /* stockage indisponible */ }
   return r;
+}
+
+// Dernière mise à jour reçue du disciple (heure du serveur) : le berger sait si les données sont à jour.
+export const derniereMaj = (carnets) => Object.values(carnets || {}).map((c) => c?.maj).filter(Boolean).sort().pop() || null;
+export const ilYA = (iso) => { if (!iso) return ''; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : `il y a ${Math.round(m / 1440)} j`; };
+export const MOT_ENCOURAGEMENT = (prenom) => `Bonjour ${prenom} ! Je pense à toi et je prie pour toi. Comment vas-tu ? Ton programme dans l'application Yeshaya t'attend : même cinq minutes aujourd'hui te feront du bien. Je suis là si tu as une question.`;
+export function resumeSemaine(prenom, a, bilans = []) {
+  const l = [`Résumé de la semaine : ${prenom}`, '', `Jours actifs : ${a.actifs} sur 7`, `Jours de suite : ${a.serie}`, `Gestes faits : ${a.taux} %`, ''];
+  l.push('Gestes sur 7 jours :');
+  for (const [c, nom] of CATS) l.push(`• ${nom} : ${a.parCat[c]} jour${a.parCat[c] > 1 ? 's' : ''} sur 7`);
+  if (bilans.length) l.push('', 'Ce que ' + prenom + ' a écrit cette semaine :', ...bilans.map((b) => '« ' + b + ' »'));
+  const faibles = CATS.filter(([c]) => a.parCat[c] <= 1).map(([, n]) => n.toLowerCase());
+  l.push('', 'À aborder à la rencontre :', a.actifs >= 6 ? '• L\'encourager : très régulier.' : a.actifs >= 1 ? '• Chercher ensemble un moment fixe dans sa journée.' : '• Prendre de ses nouvelles avec douceur.');
+  if (faibles.length && a.actifs > 0) l.push('• Gestes presque jamais faits : ' + faibles.join(', ') + '.');
+  return l.join('\n');
 }
