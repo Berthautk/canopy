@@ -11,7 +11,7 @@ import { useSignal } from '../../outils/signal.js';
 import { partager, copier, partagerImageVerset } from '../../outils/partage.js';
 import { aller, remplacer, retourVers } from '../../outils/routeur.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
-import { lireAVoixHaute, voix } from '../../audio/voix.js';
+import { lireAVoixHaute, voix, pauseVoix } from '../../audio/voix.js';
 import { plan, basculerLu, etapesPortee, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
 
@@ -266,6 +266,9 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
             </div>
           )}
           <div class="actions-verset__boutons">
+            {vx.id === `bible-${code}-${c}` && vx.lecture
+              ? <button onClick={() => { pauseVoix(); setSels([]); }}><Icone nom="pause" /><span>Pause</span></button>
+              : <button onClick={() => { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, Math.min(...sels)); setSels([]); }}><Icone nom="lecture" /><span>Lire d'ici</span></button>}
             <button onClick={() => setPalette(!palette)}><Icone nom="surligner" /><span>Surligner</span></button>
             <button onClick={() => { basculerFavori(cles, !tousFavoris); notifier(tousFavoris ? 'Retiré des favoris' : sels.length > 1 ? sels.length + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); }} class={tousFavoris ? 'actif' : ''}>
               <Icone nom="coeur" /><span>Favori</span></button>
