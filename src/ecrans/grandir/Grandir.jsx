@@ -227,7 +227,11 @@ export function TousEnseignements() {
   const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
   return (
     <div class="page cat">
-      <h2 class="niveau-titre">Tous les enseignements <small>par thème, par auteur, ou la liste complète</small></h2>
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(14, 20, 40, .66), rgba(14, 20, 40, .9)), url(${PHOTOS_NIVEAUX[6]})` }}>
+        <h1>Tous les enseignements</h1>
+        <p class="niveau-page__sous">Par thème, par auteur, ou la liste complète</p>
+        <p class="ligne__desc"><b>{ENSEIGNEMENTS.length} enseignements</b></p>
+      </header>
       <div class="onglets-internes" role="tablist" style="margin-top:12px">
         <button role="tab" aria-selected={vue === 'themes'} onClick={() => setVue('themes')}>Par thème</button>
         <button role="tab" aria-selected={vue === 'series'} onClick={() => setVue('series')}>Auteurs</button>
@@ -297,14 +301,14 @@ export function NiveauEnseignements({ id }) {
   const prochain = suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
   return (
     <div class="page niveau-page">
-      <header class="niveau-page__tete">
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(14, 20, 40, .66), rgba(14, 20, 40, .9)), url(${PHOTOS_NIVEAUX[i]})` }}>
         <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
         <h1>{n.nom}</h1>
         <p class="niveau-page__sous">{n.sous_titre}</p>
         <p>{n.description}</p>
         <p class="ligne__desc"><b>{suite.length} enseignements</b> · {faits} lu{faits > 1 ? 's' : ''}</p>
         <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
-        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}>{faits ? 'Continuer' : 'Commencer'} : ENS{prochain.num} <Icone nom="chevron" taille={18} /></a>}
+        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}><span class="bouton__duo"><b>{faits ? 'Continuer' : 'Commencer'}</b><small>{prochain.titre}</small></span> <Icone nom="chevron" taille={18} /></a>}
       </header>
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;

@@ -1916,3 +1916,10 @@ body.sans-defilement { overflow: hidden; }
 .lecteur__passer { margin-left: auto; margin-right: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--or); background: transparent; color: inherit; font-weight: 700; font-size: .9rem; }
 .onglet__lib { font-size: 9.6px; letter-spacing: -.035em; }
 .segments button { white-space: nowrap; font-size: .85rem; padding-left: 8px; padding-right: 8px; }
+
+/* Page d'un niveau : la photo de sa tuile en fond du grand bloc du haut (assombrie pour garder le texte lisible) */
+.niveau-page__tete--photo { background-size: cover; background-position: center; background-color: #1b2a4a; text-shadow: 0 1px 6px rgba(0, 0, 0, .45); }
+.niveau-page__tete--photo .ligne__desc { color: #eef2fb; }
+.bouton__duo { display: grid; gap: 1px; text-align: left; min-width: 0; text-shadow: none; }
+.bouton__duo small { font-size: .78rem; font-weight: 600; opacity: .85; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.niveau-page__tete .bouton--or { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
