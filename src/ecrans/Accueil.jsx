@@ -273,7 +273,7 @@ function DeLEquipe() {
   return (
     <section class="mq-equipe">
       <div class="mq-equipe__entete"><h2 class="mq-titre">De l'équipe</h2><a href="#/nouveautes">Tout voir ›</a></div>
-      <Carrousel diapos={ordre.map((p) => <CartePub p={p} />)} delai={6000} etiquette="Publications de l'équipe" />
+      <Carrousel diapos={ordre.map((p) => <CartePub p={p} />)} delai={6000} decalage={3000} etiquette="Publications de l'équipe" />
     </section>
   );
 }
