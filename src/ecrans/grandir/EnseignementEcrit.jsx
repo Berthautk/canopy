@@ -373,7 +373,8 @@ function PrieresLiees({ liens }) {
     const x = type === 'theme' ? PRIERES.find((p) => p.id === id) : null;
     return x && { titre: x.titre, image: x.image, lien: `#/priere/${type}/${id}?guide=1` };
   }).filter(Boolean);
-  if (!items.length) return null;
+  // Les prières liées qui n'existent plus ne sont plus proposées : on offre à la place la prière du jour.
+  if (!items.length) items.push({ titre: 'Prier comme Paul : la prière du jour', image: '/assets/photos/prier-colline-soleil.webp', lien: '#/priere/jour/aujourdhui', desc: 'Une fiche de prière chaque jour, guidée à la voix' });
   return (
     <section class="carte bloc prieres-liees">
       <h3><span class="ligne__icone"><Icone nom="priere" /></span> Et maintenant, passe à la prière</h3>

@@ -214,8 +214,7 @@ export function Enseignements() {
         <h2 class="niveau-titre"><span class="niveau-titre__marche" aria-hidden="true">{Array.from({ length: NIVEAUX.indexOf(N) + 1 }, () => <i />)}</span>{N.nom} <small>{N.sous_titre}</small></h2>
         <p class="niveau-description">{N.description}</p>
         {N.parcours.includes('formation') && <><h2 class="titre-section">Commence ici</h2><CarteParcours id="formation" p={p} /></>}
-        <h2 class="titre-section" id="series">{N.nom} : {N.enseignements.filter((id) => parId[id]).length} enseignements en {seriesDe(N).length} série{seriesDe(N).length > 1 ? 's' : ''}</h2>
-        <p class="ligne__desc" style="margin:-4px 4px 10px">Touche une série pour voir tous ses enseignements.</p>
+        <p class="ligne__desc niveau-compte" id="series"><b>{N.enseignements.filter((id) => parId[id]).length} enseignements</b> en {seriesDe(N).length} série{seriesDe(N).length > 1 ? 's' : ''} : touche une série pour voir ses enseignements.</p>
         <div class="series-grille">{seriesDe(N).map((g, gi) => <CarteSerie niv={N.id} gi={gi} g={g} parId={parId} lus={lus} />)}</div>
         {NIVEAUX[NIVEAUX.indexOf(N) + 1] && <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => { choisir(NIVEAUX[NIVEAUX.indexOf(N) + 1].id); allerA('niveau-contenu'); }}>
           Niveau suivant : {NIVEAUX[NIVEAUX.indexOf(N) + 1].nom} <Icone nom="chevron" taille={18} /></button>}
