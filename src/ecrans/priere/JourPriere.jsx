@@ -35,6 +35,7 @@ export function JourPriere({ n, guide }) {
     <div class="page theme-page">
       <div class="theme-hero">
         <img src={IMAGE} alt="" />
+        <p class="jp-titre-fixe">Prier comme Paul</p>
         <div class="theme-hero__texte"><span class="pastille pastille--or">{dateLongue(j.jour)}</span><h2>{j.titre}</h2></div>
       </div>
       <PlanTheme etapes={[['t-comprendre', 'Enseignement'], ['t-prier', 'Prière']]} />
