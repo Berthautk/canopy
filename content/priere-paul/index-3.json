@@ -1,0 +1,185 @@
+{
+  "mois": 3,
+  "jours": [
+    {
+      "jour": 61,
+      "titre": "Je n'ai point honte de l'Évangile",
+      "passage": "Romains 1.8-17 (Habacuc 2.4)",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 62,
+      "titre": "Le Dieu vivant qui a fait le ciel et la terre",
+      "passage": "Actes 14.8-18 (Exode 20.11)",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 63,
+      "titre": "La bonté de Dieu nous pousse à la repentance",
+      "passage": "Romains 2.1-11",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 64,
+      "titre": "Tournés vers Dieu pour servir le Dieu vivant et vrai",
+      "passage": "1 Thessaloniciens 1.2-10",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 65,
+      "titre": "Christ, puissance de Dieu et sagesse de Dieu",
+      "passage": "1 Corinthiens 1.18-31 (Jérémie 9.23-24 ; Ésaïe 29.14)",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 66,
+      "titre": "Qui me délivrera ? Grâces soient rendues à Dieu !",
+      "passage": "Romains 7.14-25",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 67,
+      "titre": "Des ténèbres à la lumière",
+      "passage": "Actes 26.12-23",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 68,
+      "titre": "Ce que l'œil n'a point vu, Dieu l'a révélé par l'Esprit",
+      "passage": "1 Corinthiens 2.1-12 (Ésaïe 64.4)",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 69,
+      "titre": "La tristesse selon Dieu produit la repentance",
+      "passage": "2 Corinthiens 7.1-11",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 70,
+      "titre": "Le parfum de Christ en tout lieu",
+      "passage": "2 Corinthiens 2.12-17",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 71,
+      "titre": "Voici maintenant le jour du salut",
+      "passage": "2 Corinthiens 6.1-10 (Ésaïe 49.8)",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 72,
+      "titre": "Que chacun s'examine soi-même",
+      "passage": "1 Corinthiens 11.23-32",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 73,
+      "titre": "Il s'est fait pauvre pour nous enrichir",
+      "passage": "2 Corinthiens 8.1-9",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 74,
+      "titre": "Nous marchons par la foi et non par la vue",
+      "passage": "2 Corinthiens 5.1-10",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 75,
+      "titre": "Ayant commencé par l'Esprit, ne finissons pas par la chair",
+      "passage": "Galates 1.6-10 ; 3.1-5",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 76,
+      "titre": "Abba ! Père ! Non plus esclaves, mais fils",
+      "passage": "Galates 4.1-7",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 77,
+      "titre": "Fils du Dieu vivant, objets de sa miséricorde",
+      "passage": "Romains 9.14-26 (Exode 33.19 ; Osée 2.23 ; 1.10)",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 78,
+      "titre": "Appelés à la liberté, servez-vous par amour",
+      "passage": "Galates 5.1-15 (Lévitique 19.18)",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 79,
+      "titre": "Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien",
+      "passage": "Romains 12.13-21 (Deutéronome 32.35 ; Proverbes 25.21-22)",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 80,
+      "titre": "Dieu produit en nous le vouloir et le faire",
+      "passage": "Philippiens 2.12-18",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 81,
+      "titre": "Courir de manière à remporter le prix",
+      "passage": "1 Corinthiens 9.19-27",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 82,
+      "titre": "Que le Seigneur augmente notre amour",
+      "passage": "1 Thessaloniciens 3.6-13",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 83,
+      "titre": "Grand est le mystère de la piété",
+      "passage": "1 Timothée 3.14-16",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 84,
+      "titre": "Toute Écriture est inspirée de Dieu",
+      "passage": "2 Timothée 3.1-5 et 3.14-17",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 85,
+      "titre": "Mon Dieu pourvoira à tous nos besoins",
+      "passage": "Philippiens 4.10-20",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 86,
+      "titre": "Le nom du Seigneur Jésus était glorifié",
+      "passage": "Actes 19.11-20",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 87,
+      "titre": "Exerce-toi à la piété",
+      "passage": "1 Timothée 4.6-16",
+      "debut": "la repentance"
+    },
+    {
+      "jour": 88,
+      "titre": "Christ est ma vie",
+      "passage": "Philippiens 1.12-26",
+      "debut": "le remerciement"
+    },
+    {
+      "jour": 89,
+      "titre": "Choisis pour le salut, affermis par sa grâce",
+      "passage": "2 Thessaloniciens 2.13-17",
+      "debut": "l'adoration"
+    },
+    {
+      "jour": 90,
+      "titre": "J'ai combattu le bon combat, j'ai gardé la foi",
+      "passage": "2 Timothée 4.1-8 et 4.16-18",
+      "debut": "la repentance"
+    }
+  ]
+}
