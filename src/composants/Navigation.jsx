@@ -31,19 +31,14 @@ export const RUBRIQUES = {
   bible: { libelle: 'Bible', icone: 'bible', route: 'bible', subs: [
     ['lire', 'Lire', 'bible', 'Tous les livres, chapitre par chapitre, avec la voix', 'bible', ['bible/lire', 'bible/livres', 'montrer']],
     ['cherche', 'Rechercher', 'recherche', 'Un mot, un verset, une phrase', 'bible/recherche', []],
-    ['plan', 'Plan 1 an', 'calendrier', 'Lire toute la Bible en 365 jours', 'bible/plan', []],
-    ['medit', 'Méditation', 'ampoule', 'Le texte du jour, lu lentement', 'bible/meditation', []],
     ['sujets', 'Versets par sujet', 'etoile', 'Paix, peur, deuil, pardon, foi…', 'bible/sujets', []],
     ['salut', 'Chemin du salut', 'croix', 'L\'Évangile en quelques versets', 'bible/chemin', []],
     ['favoris', 'Mes favoris', 'surligner', 'Mes versets gardés, surlignés, annotés', 'bible/ressources', []],
-    ['jouer', 'Jouer', 'trophee', 'Quiz, défis et jeux pour tous les âges', 'jouer', []],
   ] },
   grandir: { libelle: 'Enseignements', icone: 'couches', route: 'grandir', subs: [
     ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/tous', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement', 'grandir/formation']],
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
-    ['vaincre', 'Vaincre en 90 jours', 'flamme', 'Un combat, un jour à la fois', 'orizon', []],
-    ['outils', 'Outils de disciple', 'cible', 'Défi de 21 jours, verset de la semaine, ma liste des 5', 'disciple', []],
   ] },
   evangeliser: { libelle: 'Accompagner', icone: 'evangeliser', route: 'evangeliser', subs: [
     ['annoncer', 'Tout voir', 'evangeliser', 'Toutes les rubriques : annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
@@ -52,7 +47,6 @@ export const RUBRIQUES = {
     ['religion', 'Selon sa religion', 'bible', 'Parler de Jésus avec respect', 'evangeliser/rubrique/approches', ['evangeliser/approche']],
     ['temoin', 'Mon témoignage', 'note', 'Mon témoignage en 3 minutes', 'evangeliser/temoignage', []],
     ['suivi', 'Nouveaux convertis', 'coeur', 'Je suis berger, je suis nouveau converti', 'accompagner', []],
-    ['islam', 'Comprendre l\'islam', 'texte', 'Le Coran et les hadiths en français', 'islam', []],
   ] },
 };
 
@@ -79,7 +73,24 @@ const SIMPLES = [
     ['confid', 'cadenas', 'Confidentialité', 'confidentialite'],
   ]],
 ];
-const SIMPLE = Object.fromEntries(SIMPLES.flatMap(([, l]) => l).map((x) => [x[0], x]));
+// Rubriques importantes qui n'étaient pas visibles : elles ouvrent directement leur espace, à côté d'« Accompagner ».
+const RACCOURCIS = [
+  ['jeux', 'jeu', 'Jeux', 'jouer'],
+  ['ecouter', 'casque', 'Écouter', 'ecouter'],
+  ['vaincre', 'drapeau', 'Vaincre en 90 jours', 'orizon'],
+  ['outils', 'cible', 'Outils de disciple', 'disciple'],
+  ['plan', 'calendrier', 'Plan Bible 1 an', 'bible/plan'],
+  ['meditation', 'ampoule', 'Méditation', 'bible/meditation'],
+  ['jeune', 'lune', 'Jeûne', 'priere/jeune'],
+  ['proche', 'groupe', 'Prier pour un proche', 'priere/pour-quelqu-un'],
+  ['equilibre', 'balance', 'Mon équilibre', 'equilibre'],
+  ['fidelite', 'flamme', 'Ma fidélité', 'fidelite'],
+  ['islam', 'bible', 'Comprendre l\'islam', 'islam'],
+];
+// Les images du panneau « Plus » (public/assets/plus/).
+const IMAGES = { evangeliser: 'accompagner', jeux: 'jeux', ecouter: 'ecouter', vaincre: 'vaincre90', outils: 'outils-disciple', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', fidelite: 'fidelite', islam: 'islam',
+  temoignages: 'temoignages', annonces: 'annonces', nouveautes: 'nouveautes', disciples: 'disciples', journal: 'journal', demander: 'demander-priere', favoris: 'favoris', telephone: 'installer', espace: 'mon-espace', reglages: 'reglages', partager: 'partager', ecrire: 'nous-ecrire', apropos: 'a-propos', confid: 'confidentialite' };
+const SIMPLE = Object.fromEntries([...SIMPLES.flatMap(([, l]) => l), ...RACCOURCIS].map((x) => [x[0], x]));
 const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
 const CLE = 'yeshaya:barre-du-bas';
 // Les quatre onglets sont les mêmes pour tout le monde (on peut s'entraider et s'expliquer plus facilement).
@@ -128,7 +139,7 @@ function Plus({ ouvert, fermer }) {
     if (id === 'partager') { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; }
     ouvrirRoute(RUBRIQUES[id] ? RUBRIQUES[id].route : SIMPLE[id][3]);
   };
-  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} onClick={() => choisir(id)}><span class="plus-grille__ic"><Glyphe nom={ic} taille={24} /></span><span>{l}</span></button>; };
+  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} onClick={() => choisir(id)}><span class="plus-grille__ic">{IMAGES[id] ? <img src={'/assets/plus/' + IMAGES[id] + '-v3.webp'} alt="" width="70" height="70" decoding="async" /> : <Glyphe nom={ic} taille={24} />}</span><span>{l}</span></button>; };
   const horsBarre = Object.keys(RUBRIQUES).filter((id) => !b.includes(id));
   return (
     <>
@@ -140,7 +151,7 @@ function Plus({ ouvert, fermer }) {
           <button class="plus-feuille__fermer" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
         </div>
         <div class="plus-grille">
-          {horsBarre.length > 0 && <><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3>{horsBarre.map((id) => <Case id={id} />)}</>}
+          {<><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3>{horsBarre.map((id) => <Case id={id} />)}{RACCOURCIS.map((x) => <Case id={x[0]} />)}</>}
           {SIMPLES.map(([g, l]) => { const v = l.filter((x) => (x[0] !== 'disciples' || lireDisciples().length > 0) && (!edit || (!b.includes(x[0]) && x[3] && !/^https?:/.test(x[3])))); return v.length ? <><h3>{g}</h3>{v.map((x) => <Case id={x[0]} />)}</> : null; })}
         </div>
       </div>

@@ -341,8 +341,6 @@ export function NiveauEnseignements({ id }) {
 // En bas : le suivi des nouveaux convertis, les outils du disciple, le parcours de 90 jours.
 const SUIVI = [
   ['#/evangeliser', '/assets/photos/grandir-accompagnement.webp', 'Suivre un nouveau converti', "C'est dans l'onglet Accompagner : suivi à deux, carnet, bilan de vie, rendez-vous."],
-  ['#/disciple', '/assets/nouveau-converti/liste-de-progres.webp', 'Mes outils de disciple', 'Défis de 21 jours, verset de la semaine, témoignages, ma liste des 5.'],
-  ['#/orizon', '/assets/temoignage/chaines-brisees.webp', 'Vaincre en 90 jours', 'Un parcours de 90 jours pour se libérer de la pornographie.'],
 ];
 export function Grandir() {
   const { lus, dernier, dernierLe } = useSignal(lectures), p = useSignal(parcours);

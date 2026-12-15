@@ -809,3 +809,12 @@
 .jeune__serie-titre { font-size: 1.05rem; margin: 6px 2px 2px; }
 .jeune__serie .ligne__icone { font-weight: 700; color: var(--or, #b88a1b); }
 .jeune__serie-suite { font-size: .9rem; font-weight: 600; text-align: center; padding: 6px; text-decoration: none; }
+
+/* Panneau « Plus » : une illustration par rubrique */
+.plus-grille { gap: 20px 6px; }
+.plus-grille h3 { display: flex; align-items: center; gap: 9px; margin: 10px 0 -4px; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 800; color: var(--texte-doux); }
+.plus-grille h3::before { content: ''; width: 4px; height: 17px; border-radius: 3px; background: var(--or, #e8b422); }
+.plus-grille__el { gap: 4px; font-size: .84rem; font-weight: 700; line-height: 1.18; -webkit-tap-highlight-color: transparent; }
+.plus-grille__ic { width: 70px; height: 70px; border-radius: 22%; border: 0; background: none; box-shadow: none; padding: 0; overflow: hidden; transition: transform .12s; }
+.plus-grille__ic img { display: block; width: 100%; height: 100%; }
+.plus-grille__el:active .plus-grille__ic { transform: scale(.94); }
