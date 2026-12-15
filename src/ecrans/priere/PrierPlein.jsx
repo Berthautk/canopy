@@ -146,7 +146,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
     if (enPause) { setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } }
     else { setEnPause(true); setEcoute(false); arreterVoix(); }
   };
-  const basculerVoix = () => { if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
+  const basculerVoix = () => { garder('yeshaya:voix-priere', !voixOn); if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
 
   // La barre : position = numéro du sujet + part du temps déjà écoulé. La faire glisser change le sujet affiché, et le texte suit.
   const frac = rythme ? Math.min(1, Math.max(0, (dRythme(i) - reste) / dRythme(i))) : 0;
