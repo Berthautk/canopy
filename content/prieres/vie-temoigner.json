@@ -1,5 +1,6 @@
 {
  "id": "priere-temoigner",
+ "lieu_modifiable": true,
  "categorie": "Ma vie avec Dieu",
  "ordre": 13,
  "titre": "Témoigner de Jésus",
@@ -47,7 +48,7 @@
   },
   {
    "titre": "Vous serez mes témoins",
-   "texte": "Prions pour la puissance du Saint-Esprit, afin d'être témoins dans notre ville et jusqu'aux extrémités de la terre. (Actes 1:8)"
+   "texte": "Prions pour la puissance du Saint-Esprit, afin d'être témoins dans {lieu} et jusqu'aux extrémités de la terre. (Actes 1:8)"
   },
   {
    "titre": "Les personnes à qui parler",

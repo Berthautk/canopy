@@ -1,5 +1,6 @@
 {
  "id": "priere-ames",
+ "lieu_modifiable": true,
  "categorie": "Salut et évangélisation",
  "ordre": 27,
  "titre": "Intercession pour les âmes perdues et guérison",
@@ -27,7 +28,7 @@
    "sujets": [
     {
      "titre": "Son règne sur les âmes égarées",
-     "texte": "Intercède pour que le règne de Dieu s'étende sur les âmes perdues de ta ville et de ta région. Que Sa lumière perce chaque obscurité spirituelle et que des milliers soient arrachés aux ténèbres. (Jean 16:8 ; Actes 2:21)"
+     "texte": "Intercède pour que le règne de Dieu s'étende sur les âmes perdues de {lieu} et de ta région. Que Sa lumière perce chaque obscurité spirituelle et que des milliers soient arrachés aux ténèbres. (Jean 16:8 ; Actes 2:21)"
     },
     {
      "titre": "Son règne sur les champs de moisson",
@@ -145,7 +146,7 @@
    "sujets": [
     {
      "titre": "Les puissances qui retiennent les âmes captives",
-     "texte": "Par le Sang de Jésus, renverse et lie toutes les puissances de l'air qui maintiennent des âmes captives dans ta ville — idolâtrie, sorcellerie, matérialisme, islamisme radical. Déclare que le Nom de Jésus brise toute chaîne. (Matthieu 12:29 ; Colossiens 2:15)"
+     "texte": "Par le Sang de Jésus, renverse et lie toutes les puissances de l'air qui maintiennent des âmes captives dans {lieu} — idolâtrie, sorcellerie, matérialisme, islamisme radical. Déclare que le Nom de Jésus brise toute chaîne. (Matthieu 12:29 ; Colossiens 2:15)"
     },
     {
      "titre": "L'esprit de mort et de maladie sur des personnes nommées",
