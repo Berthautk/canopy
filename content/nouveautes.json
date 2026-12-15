@@ -1,6 +1,14 @@
 {
   "elements": [
     {
+      "id": "2026-12-15-prier-comme-paul",
+      "date": "2026-12-15",
+      "titre": "Prier comme Paul : une fiche par jour",
+      "texte": "Chaque jour, un thème, un passage de la Bible et une prière guidée à la voix, en plusieurs temps. Une carte « Reprendre » sur l'accueil te ramène là où tu t'es arrêté.",
+      "lien": "#/priere/jour/aujourdhui",
+      "image": "/assets/photos/prier-colline-soleil.webp"
+    },
+    {
       "id": "2026-12-13-accueil-simple",
       "date": "2026-12-13",
       "titre": "Où trouver quoi ? Un accueil plus simple",
@@ -13,7 +21,7 @@
       "date": "2026-12-12",
       "titre": "Prier et lire sans distraction",
       "texte": "La prière ou l'enseignement s'affiche seul, en plein écran, avec Écouter, Continuer et Recommencer. Les questions viennent après la lecture.",
-      "lien": "#/priere/section/veilles",
+      "lien": "#/priere",
       "image": "/assets/photos/plus-lecture-banc.webp"
     },
     {
@@ -31,14 +39,6 @@
       "texte": "Pour chaque personne que tu accompagnes, l'application propose les enseignements de la semaine et un message à lui envoyer.",
       "lien": "#/accompagner",
       "image": "/assets/photos/grandir-accompagnement.webp"
-    },
-    {
-      "id": "2026-11-26-veilles",
-      "date": "2026-11-26",
-      "titre": "Les veilles de prière changent chaque jour",
-      "texte": "Un thème pour chaque jour de la semaine, trois durées au choix, ta série de jours de suite, un psaume d'adoration et un endroit pour noter ce que Dieu te dit.",
-      "lien": "#/priere/section/veilles",
-      "image": "/assets/photos/prier-colline-soleil.webp"
     },
     {
       "id": "2026-11-25-disposition",

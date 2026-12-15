@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks';
+import { useState, useEffect } from 'preact/hooks';
 import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
@@ -101,7 +101,6 @@ const allerA = (id) => setTimeout(() => {
   scrollTo({ top: el.getBoundingClientRect().top + scrollY - haut - 8, behavior: 'smooth' });
 }, 60);
 
-const lireNiveau = () => { try { return localStorage.getItem('yeshaya:niveau-grandir') || 'fondations'; } catch { return 'fondations'; } };
 const simple = (t) => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 // Écran 6 : Grandir. Les enseignements sont rangés par niveaux qui montent (Fondations, puis Maturité 1, 2, 3).
@@ -147,20 +146,14 @@ function ParcoursEnCours({ lus, p, dernier }) {
 }
 
 export function Enseignements() {
-  const [niv, setNiv] = useState(lireNiveau);
-  const [vue, setVue] = useState('themes');
   const [q, setQ] = useState(() => route.valeur.params.q || '');
   const theme = THEMES_ENS.find((t) => t[0] === route.valeur.params.theme);
   const p = useSignal(parcours), { lus, dernier, dernierLe } = useSignal(lectures);
-  const choisir = (n) => { setNiv(n); try { localStorage.setItem('yeshaya:niveau-grandir', n); } catch {} };
-  const N = NIVEAUX.find((x) => x.id === niv);
   const parId = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
-  const cle = vue === 'themes' ? 'theme' : 'serie';
   const mot = simple(q.trim());
   const trouves = theme && mot.length < 2 ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
     .sort((a, b) => simple(b.titre).includes(mot) - simple(a.titre).includes(mot)) : null;
   const reprise = dernier && !lus.includes(dernier) ? parId[dernier] : null;
-  const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
   return (
     <div class="page cat">
       <section class="cat-hero">
@@ -181,20 +174,22 @@ export function Enseignements() {
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
       </> : <>
 
-      <div class="bb-entete"><h2 class="titre-section en-titre">Parcours de formation</h2><a href="#niveau-contenu" onClick={(ev) => { ev.preventDefault(); choisir('tout'); allerA('niveau-contenu'); }}>Voir tout ›</a></div>
-      <div class="niveaux" role="tablist" aria-label="Niveaux">
+      <div class="bb-entete"><h2 class="titre-section en-titre">Parcours de formation</h2><a href="#/grandir/tous">Voir tout ›</a></div>
+      <div class="niveaux" aria-label="Niveaux">
         {NIVEAUX.map((n, i) => (
-          <button role="tab" aria-selected={niv === n.id} class={'niveau-onglet niveau-onglet--' + i} onClick={() => { choisir(n.id); allerA('niveau-contenu'); }}>
+          <a class={'niveau-onglet niveau-onglet--' + i} href={'#/grandir/niveau/' + n.id}>
             <img src={PHOTOS_NIVEAUX[i]} alt="" loading="lazy" />
-            <span class="niveau-onglet__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
-            <b>{n.nom} <small class="niveau-onglet__nb">{n.enseignements.filter((id) => parId[id]).length}</small></b><span>{n.sous_titre}</span>
-          </button>
+            <b>{n.nom}</b>
+            <small class="niveau-onglet__nb">{suiteDuNiveau(n).length} enseignements</small>
+            <span>{n.sous_titre}</span>
+          </a>
         ))}
-        <button role="tab" aria-selected={niv === 'tout'} class="niveau-onglet niveau-onglet--tout" onClick={() => { choisir('tout'); allerA('niveau-contenu'); }}>
+        <a class="niveau-onglet niveau-onglet--tout" href="#/grandir/tous">
           <img src={PHOTOS_NIVEAUX[6]} alt="" loading="lazy" />
-          <span class="niveau-onglet__marche" aria-hidden="true"><Icone nom="liste" taille={16} /></span>
-          <b>Tout voir <small class="niveau-onglet__nb">{ENSEIGNEMENTS.length}</small></b><span>Par thème, par auteur, ou la liste complète</span>
-        </button>
+          <b>Tout voir</b>
+          <small class="niveau-onglet__nb">{ENSEIGNEMENTS.length} enseignements</small>
+          <span>Par thème, par auteur, ou la liste complète</span>
+        </a>
       </div>
 
       <div class="bb-entete"><h2 class="titre-section en-titre">Explorer par thèmes</h2></div>
@@ -209,34 +204,6 @@ export function Enseignements() {
       <h2 class="titre-section en-titre">Mon parcours en cours</h2>
       <ParcoursEnCours lus={lus} p={p} dernier={dernier} />
 
-      <div id="niveau-contenu" />
-      {N && <>
-        <h2 class="niveau-titre"><span class="niveau-titre__marche" aria-hidden="true">{Array.from({ length: NIVEAUX.indexOf(N) + 1 }, () => <i />)}</span>{N.nom} <small>{N.sous_titre}</small></h2>
-        <p class="niveau-description">{N.description}</p>
-        {N.parcours.includes('formation') && <><h2 class="titre-section">Commence ici</h2><CarteParcours id="formation" p={p} /></>}
-        <h2 class="titre-section" id="series">{N.nom} : {N.enseignements.filter((id) => parId[id]).length} enseignements en {seriesDe(N).length} série{seriesDe(N).length > 1 ? 's' : ''}</h2>
-        <p class="ligne__desc" style="margin:-4px 4px 10px">Touche une série pour voir tous ses enseignements.</p>
-        <div class="series-grille">{seriesDe(N).map((g, gi) => <CarteSerie niv={N.id} gi={gi} g={g} parId={parId} lus={lus} />)}</div>
-        {NIVEAUX[NIVEAUX.indexOf(N) + 1] && <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => { choisir(NIVEAUX[NIVEAUX.indexOf(N) + 1].id); allerA('niveau-contenu'); }}>
-          Niveau suivant : {NIVEAUX[NIVEAUX.indexOf(N) + 1].nom} <Icone nom="chevron" taille={18} /></button>}
-      </>}
-
-      {niv === 'tout' && <>
-          <h2 class="niveau-titre">Tous les enseignements <small>par thème, par auteur, ou la liste complète</small></h2>
-          <div class="onglets-internes" role="tablist" style="margin-top:12px">
-            <button role="tab" aria-selected={vue === 'themes'} onClick={() => setVue('themes')}>Par thème</button>
-            <button role="tab" aria-selected={vue === 'series'} onClick={() => setVue('series')}>Auteurs</button>
-            <button role="tab" aria-selected={vue === 'tous'} onClick={() => setVue('tous')}>Tous<span class="onglets-internes__nb">{ENSEIGNEMENTS.length}</span></button>
-          </div>
-          {vue === 'tous'
-            ? <div class="liste" style="margin-top:10px">{ENSEIGNEMENTS.map((e) => <Enseignement e={e} />)}</div>
-            : groupes.map((g) => (
-              <section>
-                <h2 class="titre-section">{g}</h2>
-                <div class="liste">{ENSEIGNEMENTS.filter((e) => (e[cle] || 'Autres') === g).map((e) => <Enseignement e={e} />)}</div>
-              </section>
-            ))}
-      </>}
       </>}
       {!trouves && <>
         <h2 class="titre-section en-titre">Pour aller plus loin</h2>
@@ -253,10 +220,38 @@ export function Enseignements() {
   );
 }
 
+// La liste complète : par thème, par auteur, ou tous. Page à part (avec retour), ouverte par « Voir tout ».
+export function TousEnseignements() {
+  const [vue, setVue] = useState('themes');
+  const cle = vue === 'themes' ? 'theme' : 'serie';
+  const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
+  return (
+    <div class="page cat">
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(14, 20, 40, .66), rgba(14, 20, 40, .9)), url(${PHOTOS_NIVEAUX[6]})` }}>
+        <h1>Tous les enseignements</h1>
+        <p class="niveau-page__sous">Par thème, par auteur, ou la liste complète</p>
+        <p class="ligne__desc"><b>{ENSEIGNEMENTS.length} enseignements</b></p>
+      </header>
+      <div class="onglets-internes" role="tablist" style="margin-top:12px">
+        <button role="tab" aria-selected={vue === 'themes'} onClick={() => setVue('themes')}>Par thème</button>
+        <button role="tab" aria-selected={vue === 'series'} onClick={() => setVue('series')}>Auteurs</button>
+        <button role="tab" aria-selected={vue === 'tous'} onClick={() => setVue('tous')}>Tous<span class="onglets-internes__nb">{ENSEIGNEMENTS.length}</span></button>
+      </div>
+      {vue === 'tous'
+        ? <div class="liste" style="margin-top:10px">{ENSEIGNEMENTS.map((e) => <Enseignement e={e} />)}</div>
+        : groupes.map((g) => (
+          <section>
+            <h2 class="titre-section">{g}</h2>
+            <div class="liste">{ENSEIGNEMENTS.filter((e) => (e[cle] || 'Autres') === g).map((e) => <Enseignement e={e} />)}</div>
+          </section>
+        ))}
+    </div>
+  );
+}
+
 // Les sujets que les lecteurs ouvrent le plus (d'après les statistiques anonymes de l'espace administrateur).
 const PLUS_LUS = ['affermissement-1-le-salut', 'enseignement-religieux-ou-chretien', 'enseignement-chretien-et-copinage'];
 
-const ouvrirNiveau = (n) => { try { localStorage.setItem('yeshaya:niveau-grandir', n); } catch {} aller('grandir/enseignements'); };
 
 // Un élément de la suite est « fait » selon sa nature : enseignement lu, leçon ou jour terminé.
 const estFait = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
@@ -300,19 +295,20 @@ function LigneEns({ x, lu, suivant }) {
 export function NiveauEnseignements({ id }) {
   const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures), p = useSignal(parcours);
   const [ouverte, setOuverte] = useState(null);
+  useEffect(() => { if (n) try { localStorage.setItem('yeshaya:niveau-grandir', n.id); } catch { /* stockage indisponible */ } }, [id]);   // la leçon du jour suit le dernier niveau ouvert
   if (!n) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Niveau introuvable.</p></div>;
   const i = NIVEAUX.indexOf(n), suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;
   const prochain = suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
   return (
     <div class="page niveau-page">
-      <header class="niveau-page__tete">
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(14, 20, 40, .66), rgba(14, 20, 40, .9)), url(${PHOTOS_NIVEAUX[i]})` }}>
         <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
         <h1>{n.nom}</h1>
         <p class="niveau-page__sous">{n.sous_titre}</p>
         <p>{n.description}</p>
         <p class="ligne__desc"><b>{suite.length} enseignements</b> · {faits} lu{faits > 1 ? 's' : ''}</p>
         <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
-        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}>{faits ? 'Continuer' : 'Commencer'} : ENS{prochain.num} <Icone nom="chevron" taille={18} /></a>}
+        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}><span class="bouton__duo"><b>{faits ? 'Continuer' : 'Commencer'}</b><small>{prochain.titre}</small></span> <Icone nom="chevron" taille={18} /></a>}
       </header>
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;
