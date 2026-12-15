@@ -1,7 +1,7 @@
 // Comptage anonyme : actif pour tout le monde, sans question à l'entrée (l'information est dans la politique de confidentialité),
 // et désactivable dans Paramètres → Données et confidentialité (« Compter ma visite »).
 // Ce qui part : des compteurs par jour, par exemple « ouverture:priere = 3 » ou « decision = 1 ».
-// Ce qui ne part jamais : nom, profil, journal de prière, notes, adresse, pays, identifiant d'appareil.
+// Ce qui ne part jamais : nom, profil, journal de prière, notes, adresse, pays. L'identifiant du téléphone est un nombre aléatoire, sans lien avec la personne.
 // En plus : un battement par minute tant que l'application est ouverte à l'écran (« personnes connectées en ce moment »).
 // Hors ligne, les compteurs attendent sur le téléphone et partent au retour d'internet.
 import { numeroDuJour } from './priereDuJour.js';
@@ -17,7 +17,13 @@ const actif = () => reglages.valeur.compterVisite !== false && !ecarte();   // a
 const jour = () => new Date().toISOString().slice(0, 10);
 const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 
-async function charger() { if (!file) { try { file = (await get(CLE_FILE)) || { jours: {} }; } catch { file = { jours: {} }; } } return file; }
+// Une seule lecture, partagée : sinon deux compter() lancés en même temps lisent chacun leur copie et l'une écrase l'autre (compteurs perdus).
+let lecture = null;
+async function charger() {
+  if (file) return file;
+  lecture = lecture || (async () => { try { file = (await get(CLE_FILE)) || { jours: {} }; } catch { file = { jours: {} }; } return file; })();
+  return lecture;
+}
 function sauverPlusTard() { clearTimeout(minuteur); minuteur = setTimeout(() => set(CLE_FILE, file).catch(() => {}), 800); }
 
 // compter('ouverture', 'priere') ou compter('decision')
@@ -50,10 +56,19 @@ export async function choisirComptage(oui) {
 
 // Un battement par minute tant que l'application est ouverte à l'écran : le serveur compte ces battements
 // pour dire combien de personnes sont connectées en ce moment. Il ne reçoit rien d'autre : aucun identifiant.
-let rythme = null;
+let rythme = null, jourEnvoye = '', idMemoire = '';
+// Un identifiant ALÉATOIRE par téléphone (sans lien avec la personne), pour compter les personnes uniques sans compter deux fois la même.
+function idAppareil() {
+  try {
+    let id = localStorage.getItem('yeshaya:id-compteur');
+    if (!id) { id = (crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.getRandomValues(new Uint8Array(16)), (x) => x.toString(16).padStart(2, '0')).join('')); localStorage.setItem('yeshaya:id-compteur', id); }
+    return id;
+  } catch { return idMemoire || (idMemoire = Math.random().toString(16).slice(2).padEnd(20, '0') + Date.now().toString(16)); }
+}
 function battre() {
   if (!actif() || !navigator.onLine || document.visibilityState !== 'visible') return;
-  try { fetch('/api/presence', { method: 'POST', keepalive: true }).catch(() => {}); } catch { /* hors ligne */ }
+  const debut = jourEnvoye !== jour(), avant = jourEnvoye; jourEnvoye = jour();
+  try { fetch('/api/presence', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: idAppareil(), debut }), keepalive: true }).catch(() => { jourEnvoye = avant; }); } catch { /* hors ligne */ }
 }
 function suivrePresence() {
   clearInterval(rythme); rythme = null;
@@ -88,6 +103,7 @@ export function compterPage(segments) {
   const [a, b, c] = segments;
   if (!a) return;
   compter('ouverture', a);
+  if (b && /^[a-z0-9-]{2,30}$/.test(b)) compter('rubrique', a + '-' + (b === 'section' && c && /^[a-z0-9-]{2,30}$/.test(c) ? c : b));   // fréquence de chaque rubrique
   const contenus = { 'grandir/enseignement': 'enseignement', 'priere/theme': 'theme-priere',
     'evangeliser/outil': 'outil', 'evangeliser/approche': 'approche', 'evangeliser/article': 'article', 'evangeliser/dialogue': 'dialogue' };
   if (a === 'priere' && b === 'jour' && c) { const n = c === 'aujourdhui' ? numeroDuJour() : +c; if (n) compter('priere-du-jour', 'paul-' + n); return; }
