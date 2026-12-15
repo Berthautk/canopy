@@ -36,7 +36,7 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
 // sujets = [{ titre?, texte, phase?, phaseTexte?, aide? }]
 // rythme et avecVoix donnés d'avance (mode guidé) : on passe directement à la prière.
 export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement",
-  cle, appel, cartes = [], surFin, surProgres, finExtra }) {
+  cle, appel, cartes = [], surFin, surProgres, finExtra, versetBas }) {
   const cleP = 'priere:' + (cle || id);
   const total = sujets.length;
   const direct = rythme0 !== undefined;
@@ -79,9 +79,14 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
       ]} />
     );
   }
-  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra }} />;
+  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra, versetBas }} />;
 }
 
+// La phase de la prière (adoration, repentance…) : une pastille de couleur différente selon le temps, sans durée.
+const sansDuree = (t) => String(t || '').replace(/\s*\(\s*\d+\s*(?:min|minutes?|h)[^)]*\)/gi, '').trim();
+const PHASES = [[/remerci/i, 0], [/adorat/i, 1], [/repent|purific|pardon/i, 2], [/r[èe]gne|volont/i, 3], [/combat/i, 4], [/interc/i, 5], [/sceau|amen/i, 6]];
+const couleurPhase = (t) => { const n = sansDuree(t).split('·').pop(); const f = PHASES.find(([r]) => r.test(n)); if (f) return f[1]; let h = 0; for (const c of n) h = (h * 31 + c.charCodeAt(0)) % 7; return h; };
+const PastillePhase = ({ phase }) => <span class={'ps-pastille ps-pastille--' + couleurPhase(phase)}>{sansDuree(phase)}</span>;
 const fmt = (n) => { const m = Math.floor(n / 60), x = Math.floor(n % 60); return String(m).padStart(2, '0') + ':' + String(x).padStart(2, '0'); };
 const VITESSES = [1, 1.5, 2];
 const court = (t, n = 46) => { const x = String(t || '').replace(/\s+/g, ' ').trim(); return x.length > n ? x.slice(0, n).replace(/\s+\S*$/, '') + '…' : x; };
@@ -89,7 +94,7 @@ const cleNote = (c) => 'yeshaya:note-priere:' + c;
 
 // La séance de prière, d'après la maquette : photo et titre, barre qu'on peut faire glisser (le texte suit),
 // commandes, puis le texte dans son cadre (flèche pour tout voir), les versets, les notes et la liste des sujets.
-function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra }) {
+function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra, versetBas }) {
   const [i, setI] = useState(depart);
   const [reste, setReste] = useState(() => (rythme ? (sujets[depart]?.duree ?? rythme) : rythme));
   const [enPause, setEnPause] = useState(false);
@@ -146,7 +151,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
     if (enPause) { setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } }
     else { setEnPause(true); setEcoute(false); arreterVoix(); }
   };
-  const basculerVoix = () => { if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
+  const basculerVoix = () => { garder('yeshaya:voix-priere', !voixOn); if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
 
   // La barre : position = numéro du sujet + part du temps déjà écoulé. La faire glisser change le sujet affiché, et le texte suit.
   const frac = rythme ? Math.min(1, Math.max(0, (dRythme(i) - reste) / dRythme(i))) : 0;
@@ -165,11 +170,11 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   const enSon = !enPause;
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleNote(cleP), t); } catch { /* stockage indisponible */ } };
   const RE_REF = /\b(?:[123]\s?)?[A-ZÉ][a-zéèêûôîïçà]+(?:\s[A-Za-zéèêûôîïç]+)?\s\d{1,3}[:.]\d{1,3}(?:[-–]\d{1,3})?/g;
-  const refs = [...new Set(sujets.flatMap((x) => (`${x.titre || ''} ${x.texte}`.match(RE_REF) || [])))].filter((r) => lireReference(r)).slice(0, 12);
+  const refs = [...new Set(sujets.flatMap((x) => x.refs || (`${x.titre || ''} ${x.texte}`.match(RE_REF) || [])))].filter((r) => lireReference(r)).slice(0, versetBas ? 80 : 12);
   // Le verset affiché sous le sujet est celui du sujet en cours (sinon le premier de la prière).
   const refSujet = s ? ((`${s.titre || ''} ${s.texte}`.match(RE_REF) || []).find((r) => lireReference(r)) || refs[0]) : refs[0];
 
-  if (fini) return <FinPriere {...{ refs, id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
+  if (fini) return <FinPriere {...{ versetBas, refs, id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
 
   return (
     <div class="prier-plein ps" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
@@ -185,7 +190,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
         <div class="ps-hero__texte">
           <span class="ps-chip"><Icone nom="priere" taille={18} /> Prière guidée</span>
           <h1>{titre}</h1>
-          <p>{s.phase ? s.phase : `Sujet ${i + 1} sur ${total}`}</p>
+          {s.phase ? <PastillePhase phase={s.phase} /> : <p>{`Sujet ${i + 1} sur ${total}`}</p>}
         </div>
         <div class="ps-lecteur">
           <div class="ps-barre">
@@ -222,7 +227,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
               </div>
               <button class="ps-cadre__fleche" onClick={() => setOuvertTexte(!ouvertTexte)} aria-expanded={ouvertTexte} aria-label={ouvertTexte ? 'Réduire le texte' : 'Voir tout le texte'}><Icone nom="chevron" taille={22} /></button>
             </section>
-            {refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
+            {s.refs ? s.refs.filter((r) => lireReference(r)).map((r) => <CarteCitation reference={r} key={i + r} />) : refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
             <a class="ps-sujets-bandeau" href="#/priere/journal?nouveau=1" onClick={fermer}>
               <Icone nom="priere" taille={30} />
               <span><b>Mes sujets de prière</b><small>Ajoute tes sujets pour cette prière.</small></span>
@@ -245,10 +250,11 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
         )}
         {onglet === 'sujets' && (
           <section class="ps-liste">
-            {sujets.map((x, k) => (
+            {sujets.map((x, k) => [
+              x.phase && (k === 0 || sujets[k - 1].phase !== x.phase) && <div class="ps-liste__phase"><PastillePhase phase={x.phase} /></div>,
               <button class={'ps-sujet' + (k === i ? ' ps-sujet--actif' : '') + (k < i ? ' ps-sujet--fait' : '')} onClick={() => { aller(k); setOnglet('texte'); }}>
                 <span class="ps-sujet__num">{k < i ? <Icone nom="verifie" taille={16} /> : k + 1}</span><span>{x.titre || court(x.texte)}</span>
-              </button>))}
+              </button>])}
           </section>
         )}
       </div>
@@ -256,8 +262,18 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   );
 }
 
+// Le verset du jour, tel qu'écrit dans la fiche (texte et référence donnés tels quels).
+function VersetBas({ v }) {
+  return (
+    <blockquote class="passage-cite">
+      <p>« {v.texte} »</p>
+      <span class="passage-cite__ref"><Icone nom="bible" taille={16} /> {v.reference}</span>
+    </blockquote>
+  );
+}
+
 // Fin de prière, d'après la maquette : merci, mes sujets, que faire ensuite.
-function FinPriere({ refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer }) {
+function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer }) {
   const [tousSujets, setTousSujets] = useState(false);
   return (
     <div class="prier-plein ps ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
@@ -286,7 +302,7 @@ function FinPriere({ refs = [], id, titre, sujets, fermer, suivant, partage, pri
           {(tousSujets ? sujets : sujets.slice(0, 3)).map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
         </ul>
         {sujets.length > 3 && <button class="ps-fin-tous" onClick={() => setTousSujets(!tousSujets)}>{tousSujets ? 'Voir moins' : `Voir les ${sujets.length} sujets priés`}</button>}
-        {refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
+        {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
         {finExtra}
         <div class="ps-fin-tuiles">
           <a href="#/priere/journal?nouveau=1" onClick={fermer}><img src="/assets/maquette/ic-journal.webp" alt="" /><b>Écrire mes notes spirituelles</b></a>

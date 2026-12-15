@@ -11,6 +11,7 @@ import { SujetsACocher, blocsSujets } from './Veille.jsx';
 import { SerieDeVeilles, SemaineDePriere, PrierEnsemble, MesDernieresNotes } from './Veille.jsx';
 import { lireEnCours } from '../../donnees/veilleEnCours.js';
 import { statistiques } from '../../donnees/priere.js';
+import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue } from '../../donnees/priereDuJour.js';
 import { CYCLE_VEILLES } from '../../donnees/contenu.js';
 import { jourDuCycle } from '../../donnees/veilles.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
@@ -35,11 +36,10 @@ const EXPLICATION = {
 
 // Écran 3 : prier maintenant, thèmes par catégorie, combat spirituel.
 export function Priere({ section = null }) {
-  const j = useSignal(journal), priees = useSignal(aiPrie), jourC = CYCLE_VEILLES.find((x) => x.numero === jourDuCycle());
+  const j = useSignal(journal), priees = useSignal(aiPrie), jourC = null;
   const enCours = lireEnCours(), st = useSignal(statistiques);
   const sujetsSemaine = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return st.sujets?.[d.toISOString().slice(0, 10)] || 0; }).reduce((a, b) => a + b, 0);
   const [ouvert, setOuvert] = useMemoire('categorie', null);       // catégorie dépliée
-  const v = veilleDuMoment();
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (
     <div class={'page' + (section ? '' : ' mq')}>
@@ -51,29 +51,14 @@ export function Priere({ section = null }) {
           <span class="mq-barre" aria-hidden="true"><i style={{ width: Math.round((enCours.etape / enCours.total) * 100) + '%' }} /></span>
           <Icone nom="chevron" taille={20} />
         </a>)}
-      {!section && v && <CartePriereMaintenant v={v} jourC={jourC} />}
+      {!section && <CartePriereDuJour />}
       {!section && <ChampPrier compact />}
-      {!section && <GrilleBesoins />}
-      {!section && <a class="mq-tous" href="#/priere/section/themes"><Icone nom="lecture" taille={14} /> Tous les thèmes de prière</a>}
+      {!section && <CarteNuit />}
       {!section && <GrilleAcces />}
       {section === 'veilles' && <>
-        <h2 class="titre-section">Les trois veilles</h2>
-        {v && <PrierEnsemble id={v.id} />}
-        <p class="ligne__desc" style="margin:-6px 4px 10px">Chaque jour a son thème de prière. Choisis la veille qui te convient : ensuite, tu prends la version « Court », « Normal » ou « Complet ».</p>
-        <div class="liste">{VEILLES.map((x) => (
-          <a class={'carte theme' + (v && x.id === v.id ? ' theme--maintenant' : '')} href={'#/priere/veille/' + x.id.replace('veille-', '')}>
-            <img src={x.image} alt="" loading="lazy" />
-            <span class="ligne__corps">
-              <span class="ligne__titre" style="display:block">{x.titre}{v && x.id === v.id && <span class="pastille pastille--or pastille--mini">Maintenant</span>}</span>
-              <span class="ligne__desc"><b>{x.heures}</b> · {EXPLICATION[x.id]}</span>
-            </span>
-            <Icone nom="chevron" taille={20} />
-          </a>))}</div>
-        <a class="carte theme" href="#/priere/nuit" style="margin-top:8px">
-          <img src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span><span class="ligne__desc">Veiller avec Dieu, étape par étape, selon le thème de la semaine.</span></span>
-          <Icone nom="chevron" taille={20} />
-        </a>
+        <h2 class="titre-section">Prier maintenant</h2>
+        <CartePriereDuJour />
+        <CarteNuit />
       </>}
       {section === 'proche' && <>
       <h2 class="titre-section" id="p-proche">Prier pour un proche</h2>
@@ -84,22 +69,6 @@ export function Priere({ section = null }) {
         <Icone nom="chevron" taille={20} />
       </a>
 
-
-      </>}
-      {section === 'themes' && <>
-      <h2 class="titre-section" id="p-themes">Tous les thèmes de prière</h2>
-      <p class="ligne__desc" style="margin:-4px 4px 8px">Rangés par besoin. Touche un besoin pour voir ses thèmes.</p>
-      {BESOINS.map((bs) => {
-        const liste = prieresDu(bs), c = bs.id, deplie = ouvert === c;
-        return (
-          <section class="categorie-priere">
-            <button class="categorie-priere__tete" aria-expanded={deplie} onClick={() => setOuvert(ouvert === c ? null : c)}>
-              <span>{bs.titre}</span><span class="onglets-internes__nb">{liste.length}</span><span class="categorie-priere__voir">{deplie ? 'Masquer' : 'Voir'}</span><Icone nom="chevron" taille={18} class={deplie ? 'tourne' : ''} />
-            </button>
-            {deplie && <div class="liste">{liste.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>}
-          </section>
-        );
-      })}
 
       </>}
       {section === 'journal' && <>
@@ -146,45 +115,36 @@ function EnteteHero() {
   );
 }
 
-// « Prier maintenant » : la veille du moment, un seul gros bouton, et les autres moments en dessous.
-function CartePriereMaintenant({ v, jourC }) {
-  const aube = v.id === 'veille-aube';
+// « Prière du jour » : la fiche de « Prier comme Paul » d'aujourd'hui, un seul gros bouton.
+function CartePriereDuJour() {
+  const n = numeroDuJour() || 1, t = themeDuJour(), avant = avantLeDebut();
+  if (!t) return null;
   return (
     <section class="mq-pm-bloc">
-      <div class={'mq-pm' + (aube ? '' : ' mq-pm--photo')}>
-        {aube ? <img src="/assets/maquette/h-veille-femme.webp" alt="" /> : <img class="mq-pm__plein" src={v.image} alt="" />}
+      <div class="mq-pm mq-pm--photo">
+        <img class="mq-pm__plein" src="/assets/priere/mains-levees.webp" alt="" />
         <div class="mq-pm__texte">
-          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> {v.titre}</span><span class="mq-pm__heure"><Icone nom="horloge" taille={16} /> {String(v.heures).replace(/\s*[–-]\s*/g, ' – ')}</span></span>
-          {jourC && <small>Thème du jour :</small>}
-          {jourC && <h2>{jourC.priere.charAt(0).toUpperCase() + jourC.priere.slice(1)}</h2>}
-          <a class="mq-bouton mq-bouton--gauche" href={'#/priere/veille/' + v.id.replace('veille-', '')}><Icone nom="lecture" taille={20} /> Commencer</a>
+          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> Prier comme Paul</span><span class="mq-pm__heure"><Icone nom="horloge" taille={16} /> {avant ? 'Dès le ' + dateDuJour(1) : dateLongue(n)}</span></span>
+          <small>Thème du jour :</small>
+          <h2>{t.titre}</h2>
+          <a class="mq-bouton mq-bouton--gauche" href={avant ? '#/priere/jours' : '#/priere/jour/aujourdhui'}><Icone nom="lecture" taille={20} /> {avant ? 'Voir le parcours' : 'Commencer'}</a>
         </div>
       </div>
       <nav class="mq-autres" aria-label="Autres moments de prière">
-        <b>Autres moments :</b>
-        <a href="#/priere/veille/aube">Aube</a><a href="#/priere/veille/midi">Midi</a><a href="#/priere/veille/soir">Soir</a>
-        <a href="#/priere/nuit">Nuit de prière</a><a href="#/priere/veille/soir">Avant de dormir</a>
+        <b>Aussi :</b>
+        <a href="#/priere/jours">Tous les jours</a><a href="#/priere/nuit">Nuit de prière</a>
       </nav>
     </section>
   );
 }
 
-function GrilleBesoins() {
-  const semaine = besoinDeLaSemaine();
-  const rang = [...BESOINS];
+function CarteNuit() {
   return (
-    <section class="besoins mq-besoins">
-      <h2 class="mq-titre">Mes besoins de prière ({BESOINS.length})</h2>
-      <div class="mq-besoins__grille">
-        {rang.map((b, k) => (
-          <a class={'mq-besoin' + (k === rang.length - 1 ? ' mq-besoin--large' : '')} href={'#/priere/besoin/' + b.id}>
-            <img src={b.image} alt="" loading="lazy" />
-            {b.id === semaine.id && <span class="mq-besoin__semaine">Cette semaine</span>}
-            <b>{b.titre}</b>
-            <Icone nom="chevron" taille={18} />
-          </a>))}
-      </div>
-    </section>
+    <a class="carte theme" href="#/priere/nuit" style="margin:10px 0">
+      <img src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
+      <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span><span class="ligne__desc">Veiller avec Dieu, étape par étape.</span></span>
+      <Icone nom="chevron" taille={20} />
+    </a>
   );
 }
 
@@ -206,8 +166,8 @@ export function BesoinPriere({ id }) {
   return (
     <div class="page">
       <Banniere image={b.image} titre={b.titre} sous={b.desc} retour="priere" />
-      <h2 class="titre-section">Prier pour ce besoin</h2>
-      <div class="liste">{prieres.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>
+      {prieres.length > 0 && <><h2 class="titre-section">Prier pour ce besoin</h2>
+      <div class="liste">{prieres.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div></>}
       {b.liens?.map(([lien, titre]) => (
         <a class="carte ligne" href={lien} style="margin-top:8px">
           <span class="ligne__icone"><Icone nom="coeur" /></span>
@@ -258,7 +218,7 @@ function CarteTheme({ p, lien }) {
 }
 
 // La barre « 1 Comprendre · 2 Prier · 3 Terminer » reste visible juste sous l'en-tête, quelle que soit sa hauteur.
-function useHauteurEntete() {
+export function useHauteurEntete() {
   useEffect(() => {
     const e = document.querySelector('.entete');
     if (!e) return;
@@ -286,7 +246,7 @@ function CarteCombat({ c }) {
 }
 
 // Un passage cité, lu dans la Bible du téléphone, placé juste sous l'enseignement qui l'annonce.
-function PassageCite({ reference }) {
+export function PassageCite({ reference }) {
   const e = usePassage(reference);
   return (
     <blockquote class="passage-cite">
@@ -503,7 +463,7 @@ function LeconPriere({ id, l, titre, lancer }) {
 }
 
 // Plan collant d'une fiche : l'étape où l'on se trouve (Enseignement ou Prière) est en surbrillance.
-function PlanTheme({ etapes }) {
+export function PlanTheme({ etapes }) {
   const [actif, setActif] = useState(etapes[0][0]);
   const verrou = useRef(0);
   useEffect(() => {

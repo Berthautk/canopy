@@ -13,10 +13,30 @@ export const voix = signal({ id: null, index: 0, total: 0, lecture: false, termi
 const maj = (c) => { voix.valeur = { ...voix.valeur, ...c }; };
 
 let blocs = [], phrases = [], iPhrase = 0, generation = 0;
-const CPS_LECTURE = 13, DELAI_DEMARRAGE = 4500;   // rythme de lecture sans voix (caractères par seconde) ; attente avant de conclure que la voix est muette
+const CPS_LECTURE = 13, DELAI_DEMARRAGE = 9000;   // rythme de lecture sans voix (caractères par seconde) ; attente avant de conclure que la voix est muette
 const synthese = () => (typeof speechSynthesis !== 'undefined' ? speechSynthesis : null);
 const arretSynthese = () => { try { synthese()?.cancel(); } catch {} };
 let minuteurMuet = null;
+
+// Sur Android, la liste des voix est vide au premier appel : on attend l'événement « voiceschanged » (2 s au plus) avant de conclure.
+let voixAttendues = false, enAttenteVoix = null;
+const voixPretes = () => { try { return voixAttendues || speechSynthesis.getVoices().length > 0; } catch { return true; } };
+function attendreVoix() {
+  if (enAttenteVoix) return enAttenteVoix;
+  enAttenteVoix = new Promise((fin) => {
+    const sortir = () => { voixAttendues = true; enAttenteVoix = null; try { speechSynthesis.removeEventListener('voiceschanged', sortir); } catch {} fin(); };
+    try { speechSynthesis.addEventListener('voiceschanged', () => { if (speechSynthesis.getVoices().length) sortir(); }); speechSynthesis.getVoices(); } catch { sortir(); return; }
+    setTimeout(sortir, 2000);
+  });
+  return enAttenteVoix;
+}
+// Le navigateur refuse parfois de parler sans geste de la personne : on reprend dès qu'elle touche l'écran, au lieu de renoncer à la voix.
+let geste = null;
+function attendreGeste(i, g) {
+  if (geste) removeEventListener('pointerdown', geste, true);
+  geste = () => { removeEventListener('pointerdown', geste, true); geste = null; if (g === generation) { arretSynthese(); direPhrase(i, g); } };
+  addEventListener('pointerdown', geste, true);
+}
 
 // Garder l'écran allumé pendant la lecture : le navigateur coupe la voix de synthèse quand le téléphone se met en veille.
 let eveil = null;
@@ -154,6 +174,8 @@ function direPhrase(i, g) {
     lireBloc(i + 1, g); return;
   }
   if (voix.valeur.muet || !synthese()) { direMuet(i, g); return; }
+  if (!voixPretes()) { attendreVoix().then(() => { if (g === generation) direPhrase(i, g); }); return; }
+  try { synthese().resume(); } catch {}   // certains Android laissent la synthèse « en pause » : on la réveille
   const u = new SpeechSynthesisUtterance(phrases[iPhrase]);
   maj({ iPhrase, mot: null });
   garderPos(voix.valeur.id, i, iPhrase);
@@ -168,7 +190,8 @@ function direPhrase(i, g) {
   u.onend = () => { clearTimeout(garde); suivi.fin(true); if (g !== generation) return; iPhrase++; direPhrase(i, g); };
   u.onerror = (e) => {
     clearTimeout(garde); suivi.fin(); if (g !== generation || e.error === 'interrupted' || e.error === 'canceled') return;
-    if (!demarre || /not-allowed|unavailable|synthesis-failed|audio-|network|invalid-argument/.test(e.error || '')) { basculerMuet(i); return; }
+    if (e.error === 'not-allowed' && !demarre) { attendreGeste(i, g); return; }
+    if (!demarre || /unavailable|synthesis-failed|audio-|network|invalid-argument/.test(e.error || '')) { basculerMuet(i); return; }
     iPhrase++; direPhrase(i, g);
   };
   try { synthese().speak(u); } catch { clearTimeout(garde); basculerMuet(i); }
@@ -195,7 +218,7 @@ export function lireAVoixHaute(id, listeBlocs, depuis = 0, depuisPhrase = 0) {
   arretSynthese(); clearTimeout(minuteurMuet); generation++;
   blocs = listeBlocs.map((b) => b || {});   // les blocs vides sont sautés à la lecture, sans décaler la numérotation
   garderEveille();
-  maj({ id, total: blocs.length, termine: false, lien: null, nom: null, fond: false, aucuneVoixFr: !!synthese() && synthese().getVoices().length > 0 && !voixFrancaise() });
+  maj({ muet: typeof speechSynthesis === 'undefined', id, total: blocs.length, termine: false, lien: null, nom: null, fond: false, aucuneVoixFr: !!synthese() && synthese().getVoices().length > 0 && !voixFrancaise() });
   lireBloc(depuis, generation, depuisPhrase);
 }
 // Reprendre un contenu là où on l'avait laissé (même après avoir quitté la page).
@@ -207,4 +230,4 @@ export function reprendreVoix() { if (voix.valeur.id) { garderEveille(); if (voi
 export function arreterVoix() { clearInterval(minuteurPause); clearTimeout(minuteurMuet); relacherEveil(); sessionMedia(false); generation++; arretSynthese(); maj({ id: null, lecture: false, attente: 0, index: 0, total: 0, lien: null, nom: null, fond: false }); }
 export function sauterVoix(sens) { pausePhrase = 0; clearInterval(minuteurPause); maj({ attente: 0 }); clearTimeout(minuteurMuet); const i = Math.max(0, Math.min(blocs.length - 1, voix.valeur.index + sens)); arretSynthese(); generation++; lireBloc(i, generation); }
 export function vitesseVoix(v) { maj({ vitesse: v }); if (voix.valeur.lecture) { pausePhrase = iPhrase; reprendreVoix(); } }
-try { if (synthese()) speechSynthesis.onvoiceschanged = () => {}; } catch {}   // charge la liste des voix
+try { if (synthese()) { speechSynthesis.getVoices(); speechSynthesis.addEventListener('voiceschanged', () => {}); } } catch {}   // charge la liste des voix

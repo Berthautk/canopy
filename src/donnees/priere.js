@@ -1,5 +1,5 @@
 // Journal de prière, « J'ai prié » et parcours Nouveau converti : tout reste sur le téléphone.
-import { get, set } from 'idb-keyval';
+import { get, set, del } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 import { compter } from './mesure.js';
 
@@ -13,7 +13,20 @@ export const aiPrie = signal({});
 export const parcours = signal({ faits: [], dj: [], decision: null });
 export const statistiques = signal({ sujets: {} });
 
+// Nouvelle rubrique Prière (« Prier comme Paul ») : une seule fois, les compteurs de l'ancienne rubrique repartent de zéro
+// (« J'ai prié », sujets priés, séries de veilles, prières commencées). Le journal et les notes de la personne ne sont pas touchés.
+const CLE_REMISE = 'yeshaya:remise-priere-v2';
+async function remettreAZero() {
+  try {
+    if (localStorage.getItem(CLE_REMISE)) return;
+    await Promise.all([del(CLE_PRIE), del(CLE_STATS)]);
+    for (const k of Object.keys(localStorage)) if (k === 'yeshaya:veille-en-cours' || k.startsWith('yeshaya:progres:priere:')) localStorage.removeItem(k);
+    localStorage.setItem(CLE_REMISE, String(Date.now()));
+  } catch {}
+}
+
 export async function chargerPriere() {
+  await remettreAZero();
   try {
     journal.valeur = (await get(CLE_JOURNAL)) || [];
     aiPrie.valeur = (await get(CLE_PRIE)) || {};
