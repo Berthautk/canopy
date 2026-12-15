@@ -201,7 +201,7 @@ export function AccompagnerAccueil() {
       </div>
       <p class="acc-question-role">Qui es-tu ?</p>
       <Choix id="disciple" icone="note" titre="Je suis un nouveau converti" texte={pasDisciple ? `Continuer : thème ${pasDisciple.numero} · ${pasDisciple.titre}` : 'Un berger m\'accompagne.'} />
-      <Choix id="berger" icone="groupe" titre="Je suis berger ou bergère" texte={dsc.length ? `Mes disciples : ${dsc.map((x) => x.prenom).join(', ')}` : "J'accompagne un nouveau converti."} />
+      <Choix id="berger" icone="groupe" titre="Je suis berger" texte={dsc.length ? `Mes disciples : ${dsc.map((x) => x.prenom).join(', ')}` : "J'accompagne un nouveau converti."} />
       <button class="bouton bouton--or" style="width:100%;margin-top:14px" disabled={!role} onClick={() => aller(role === 'disciple' ? 'accompagner/disciple' : 'accompagner/encadreur')}>Suivant <Icone nom="chevron" taille={18} /></button>
       <details class="carte bloc acc-plus" style="margin-top:14px">
         <summary><b>Comment se passe le suivi ?</b></summary>
