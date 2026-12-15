@@ -31,19 +31,14 @@ export const RUBRIQUES = {
   bible: { libelle: 'Bible', icone: 'bible', route: 'bible', subs: [
     ['lire', 'Lire', 'bible', 'Tous les livres, chapitre par chapitre, avec la voix', 'bible', ['bible/lire', 'bible/livres', 'montrer']],
     ['cherche', 'Rechercher', 'recherche', 'Un mot, un verset, une phrase', 'bible/recherche', []],
-    ['plan', 'Plan 1 an', 'calendrier', 'Lire toute la Bible en 365 jours', 'bible/plan', []],
-    ['medit', 'Méditation', 'ampoule', 'Le texte du jour, lu lentement', 'bible/meditation', []],
     ['sujets', 'Versets par sujet', 'etoile', 'Paix, peur, deuil, pardon, foi…', 'bible/sujets', []],
     ['salut', 'Chemin du salut', 'croix', 'L\'Évangile en quelques versets', 'bible/chemin', []],
     ['favoris', 'Mes favoris', 'surligner', 'Mes versets gardés, surlignés, annotés', 'bible/ressources', []],
-    ['jouer', 'Jouer', 'trophee', 'Quiz, défis et jeux pour tous les âges', 'jouer', []],
   ] },
   grandir: { libelle: 'Enseignements', icone: 'couches', route: 'grandir', subs: [
     ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/tous', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement', 'grandir/formation']],
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
-    ['vaincre', 'Vaincre en 90 jours', 'flamme', 'Un combat, un jour à la fois', 'orizon', []],
-    ['outils', 'Outils de disciple', 'cible', 'Défi de 21 jours, verset de la semaine, ma liste des 5', 'disciple', []],
   ] },
   evangeliser: { libelle: 'Accompagner', icone: 'evangeliser', route: 'evangeliser', subs: [
     ['annoncer', 'Tout voir', 'evangeliser', 'Toutes les rubriques : annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
@@ -52,7 +47,6 @@ export const RUBRIQUES = {
     ['religion', 'Selon sa religion', 'bible', 'Parler de Jésus avec respect', 'evangeliser/rubrique/approches', ['evangeliser/approche']],
     ['temoin', 'Mon témoignage', 'note', 'Mon témoignage en 3 minutes', 'evangeliser/temoignage', []],
     ['suivi', 'Nouveaux convertis', 'coeur', 'Je suis berger, je suis nouveau converti', 'accompagner', []],
-    ['islam', 'Comprendre l\'islam', 'texte', 'Le Coran et les hadiths en français', 'islam', []],
   ] },
 };
 

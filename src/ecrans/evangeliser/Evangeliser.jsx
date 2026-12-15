@@ -45,7 +45,6 @@ const nbElements = (r) => r.liste().length + (r.plus?.length || 0);
 const SUIVI = [
   ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Suivi des nouveaux convertis', 'Je suis un nouveau converti, ou je suis un berger : un thème par semaine, puis une rencontre à deux. Carnet, bilan de vie, rendez-vous.'],
   ['#/grandir/nouveau-converti', '/assets/nouveau-converti/joie-de-la-rencontre.webp', 'Parcours « Nouveau converti » (30 jours)', 'À faire seul ou avec son berger, un jour à la fois.'],
-  ['#/disciple', '/assets/nouveau-converti/liste-de-progres.webp', 'Mes outils de disciple', 'Défi de 21 jours, verset de la semaine, mes témoignages, ma liste des 5.'],
 ];
 
 // Écran 8 : Évangéliser. Seulement des blocs clairement nommés : un clic ouvre la rubrique.
@@ -78,14 +77,6 @@ export function Evangeliser() {
             <Icone nom="chevron" taille={20} />
           </a>
         ))}
-        <a class="carte niveau-carte" href="#/islam">
-          <img src="/assets/islam/coran-pupitre.webp" alt="" loading="lazy" />
-          <span class="ligne__corps">
-            <span class="ligne__titre" style="display:block">Comprendre l'islam</span>
-            <span class="ligne__desc" style="display:block">Lire le Coran en français et des hadiths, pour parler avec un musulman avec douceur et respect.</span>
-          </span>
-          <Icone nom="chevron" taille={20} />
-        </a>
       </div>
     </div>
   );
