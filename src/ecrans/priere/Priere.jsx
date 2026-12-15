@@ -52,7 +52,6 @@ export function Priere({ section = null }) {
           <Icone nom="chevron" taille={20} />
         </a>)}
       {!section && <CartePriereDuJour />}
-      {!section && <ChampPrier compact />}
       {!section && <CarteNuit />}
       {!section && <GrilleAcces />}
       {section === 'veilles' && <>
@@ -96,10 +95,11 @@ export function Priere({ section = null }) {
       <p class="ligne__desc" style="margin:6px 4px 0">Ces chiffres restent sur ton téléphone, pour t'aider à rester fidèle.</p>
 
       </>}
-      {section === 'combat' && <>
-      <h2 class="titre-section" id="p-combat">Combat spirituel</h2>
-      <p class="ligne__desc" style="margin:-4px 4px 8px">Des fiches de prière à prier avec persévérance. Rédigées par l'évangéliste Sophonie Blaise, ministère AJ (Amoureux de Jésus), et publiées avec son autorisation.</p>
-      <div class="liste">{COMBAT.map((c) => <CarteCombat c={c} />)}</div>
+      {(section === 'evangelisation' || section === 'combat') && <>
+      <h2 class="titre-section" id="p-evangelisation">Évangélisation</h2>
+      <p class="ligne__desc" style="margin:-4px 4px 8px">Des sujets de prière à prier avant de partir évangéliser, et pour que les perdus soient sauvés.</p>
+      <div class="liste">{PRIERES.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>
+      {!PRIERES.length && <p class="ligne__desc" style="margin:8px 4px">Les sujets arrivent bientôt.</p>}
       </>}
     </div>
   );
@@ -150,10 +150,10 @@ function CarteNuit() {
 
 // Quatre accès, en grille : ce qui était dans l'ancienne petite barre.
 function GrilleAcces() {
-  const l = [['#/priere/pour-quelqu-un', 'proche', 'Pour un proche'], ['#/priere/jeune', 'jeune', 'Jeûne'], ['#/priere/section/combat', 'combat', 'Combat spirituel'], ['#/priere/journal', 'journal', 'Mon journal']];
+  const l = [['#/priere/pour-quelqu-un', 'proche', 'Pour un proche'], ['#/priere/jeune', 'jeune', 'Jeûne'], ['#/priere/section/evangelisation', 'evangeliser', 'Évangélisation'], ['#/priere/journal', 'journal', 'Mon journal']];
   return (
     <div class="mq-acces">
-      {l.map(([lien, ic, t]) => <a href={lien}><img src={'/assets/maquette/ic-' + ic + '.webp'} alt="" /><b>{t}</b></a>)}
+      {l.map(([lien, ic, t]) => <a href={lien}>{ic === 'evangeliser' ? <span class="mq-acces__ico"><Icone nom="evangeliser" taille={28} /></span> : <img src={'/assets/maquette/ic-' + ic + '.webp'} alt="" />}<b>{t}</b></a>)}
     </div>
   );
 }
@@ -262,7 +262,7 @@ export function PassageCite({ reference }) {
 export function ThemePriere({ id, guide }) {
   const p0 = PRIERES.find((x) => x.id === id);
   // Bulletins adaptables : le nom de la ville ou de la localité remplace « {lieu} » dans les sujets.
-  const [lieu, setLieu] = useState(() => { try { return localStorage.getItem('yeshaya:lieu-' + id) || ''; } catch { return ''; } });
+  const [lieu, setLieu] = useState(() => { try { return localStorage.getItem('yeshaya:lieu-priere') || ''; } catch { return ''; } });
   const [priere, setPriere] = useState(null);            // { rythme, avecVoix } quand l'écran de prière est ouvert
   const [lecon, setLecon] = useState(null);
   useHauteurEntete();
@@ -277,6 +277,7 @@ export function ThemePriere({ id, guide }) {
   if (!p0) return <div class="page"><p class="ligne__desc">Thème introuvable.</p></div>;
   const nomLieu = lieu.trim() || 'notre ville';
   const p = p0.lieu_modifiable ? JSON.parse(JSON.stringify(p0).replaceAll('{lieu}', JSON.stringify(nomLieu).slice(1, -1))) : p0;
+  const leconL = lecon && p0.lieu_modifiable ? JSON.parse(JSON.stringify(lecon).replaceAll('{lieu}', JSON.stringify(nomLieu).slice(1, -1))) : lecon;
   const piste = AUDIOS[p.id];
   const sujets = p.phases ? p.phases.flatMap((ph, k) => ph.sujets.map((x) => ({ ...x, phase: `Temps ${k + 1} · ${ph.titre}` }))) : p.sujets || [];
   const aLecon = A_UNE_LECON.has(id);
@@ -285,7 +286,7 @@ export function ThemePriere({ id, guide }) {
   const nom = p.nom_court || p.titre;
   const etapes = [comprendre && ['t-comprendre', 'Enseignement'], ['t-prier', 'Prière']].filter(Boolean);
   const allerA = (ancre) => document.getElementById(ancre)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  const appel = lecon?.appel || (p.phases ? `Cette prière se fait en ${p.phases.length} temps, dans l'ordre du Notre Père (Matthieu 6:9-13). Un sujet s'affiche à la fois.` : 'Un sujet s\'affiche à la fois. Lis-le, prie avec tes propres mots, puis passe au suivant.');
+  const appel = leconL?.appel || (p.phases ? `Cette prière se fait en ${p.phases.length} temps, dans l'ordre du Notre Père (Matthieu 6:9-13). Un sujet s'affiche à la fois.` : 'Un sujet s\'affiche à la fois. Lis-le, prie avec tes propres mots, puis passe au suivant.');
   const pleinEcran = priere && <PrierPlein id={p.id} titre={nom} sujets={sujets} rythme={priere.rythme} avecVoix={priere.avecVoix} priereFinale={p.priere} appel={appel}
     fermer={() => setPriere(null)} retour={comprendre ? "Revenir à l'enseignement" : 'Revenir à la fiche'}
     suivant={suivant && { titre: suivant.nom_court || suivant.titre, lien: '#/priere/theme/' + suivant.id }}
@@ -297,11 +298,16 @@ export function ThemePriere({ id, guide }) {
         <img src={p.image} alt="" />
         <div class="theme-hero__texte"><span class="pastille pastille--or">{comprendre ? 'Enseignement et prière' : 'Prière'}{aLecon && lecon?.lecture_minutes ? ` · ${lecon.lecture_minutes} min` : ''}</span><h2>{p.titre}</h2></div>
       </div>
+      {p0.lieu_modifiable && <section class="carte bloc lieu-priere">
+          <label class="ligne__titre" for="lieu">Pour quelle ville ou localité pries-tu ?</label>
+          <input id="lieu" class="champ" value={lieu} maxLength={60} placeholder="Ex. : Bafoussam, Yaoundé, Garoua…" onInput={(e) => { const v = e.currentTarget.value; setLieu(v); try { localStorage.setItem('yeshaya:lieu-priere', v); } catch {} }} />
+          <p class="ligne__desc" style="margin:6px 0 0">Ce nom sera repris dans l'enseignement et dans chaque sujet de prière, et lu par la voix{lieu.trim() ? ` : « ${nomLieu} »` : ' (sans nom, on dira « notre ville »)'}. Il est gardé sur ton téléphone ; tu peux le changer quand tu veux.</p>
+        </section>}
       {!norme(p.titre).includes(norme(sansPrefixe(p.resume))) && <p class="theme-page__resume">{sansPrefixe(p.resume)}</p>}
       {etapes.length > 1 && <PlanTheme etapes={etapes} />}
       {p.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
 
-      {aLecon && <section id="t-comprendre" class="theme-etape">{lecon ? <LeconPriere id={id} l={lecon} titre={p.titre} lancer={() => setPriere({})} /> : <p class="verset__attente">Chargement de l'enseignement…</p>}
+      {aLecon && <section id="t-comprendre" class="theme-etape">{leconL ? <LeconPriere id={id} l={leconL} titre={p.titre} lancer={() => setPriere({})} /> : <p class="verset__attente">Chargement de l'enseignement…</p>}
         {p.enseignement_lie && <MessageLie id={p.enseignement_lie} />}</section>}
       {!aLecon && comprendre && (
         <section id="t-comprendre" class="theme-etape">
@@ -327,11 +333,6 @@ export function ThemePriere({ id, guide }) {
       )}
 
       <section id="t-prier" class="theme-etape">
-        {p0.lieu_modifiable && <section class="carte bloc lieu-priere">
-          <label class="ligne__titre" for="lieu">Pour quelle ville ou localité pries-tu ?</label>
-          <input id="lieu" class="champ" value={lieu} maxLength={60} placeholder="Ex. : Bafoussam, Douala, mon quartier…" onInput={(e) => { const v = e.currentTarget.value; setLieu(v); try { localStorage.setItem('yeshaya:lieu-' + id, v); } catch {} }} />
-          <p class="ligne__desc" style="margin:6px 0 0">Le nom sera repris dans chaque sujet de prière{lieu.trim() ? ` : « ${nomLieu} »` : ''}.</p>
-        </section>}
         <DemarrerPriere sujets={sujets} ouvrir={setPriere} appel={appel} />
       </section>
 

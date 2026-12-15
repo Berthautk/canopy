@@ -25,7 +25,7 @@ export const RUBRIQUES = {
     ['maintenant', 'Prière du jour', 'soleil', 'Prier comme Paul : une fiche par jour, et la nuit de prière', 'priere/jour/aujourdhui', ['priere', 'priere/jour', 'priere/jours', 'priere/veille', 'priere/maintenant', 'priere/nuit', 'priere/sommeil', 'priere/section/veilles', 'priere/besoin', 'priere/theme', 'priere/chercher']],
     ['proche', 'Pour un proche', 'groupe', 'Prier pour quelqu\'un, un jour à la fois', 'priere/pour-quelqu-un', ['priere/section/proche']],
     ['jeune', 'Jeûne', 'lune', 'Mon rythme de jeûne, les programmes, l\'enseignement', 'priere/jeune', []],
-    ['combat', 'Combat spirituel', 'bouclier', 'Des fiches à prier avec persévérance', 'priere/section/combat', ['priere/combat']],
+    ['evangelisation', 'Évangélisation', 'evangeliser', 'Des sujets de prière à prier avant d\'évangéliser', 'priere/section/evangelisation', ['priere/combat', 'priere/section/combat']],
     ['journal', 'Mon journal', 'note', 'Mes requêtes, les réponses de Dieu, demander la prière', 'priere/section/journal', ['priere/journal', 'priere/demander']],
   ] },
   bible: { libelle: 'Bible', icone: 'bible', route: 'bible', subs: [
