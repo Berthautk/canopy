@@ -93,9 +93,9 @@ const RACCOURCIS = [
   ['fidelite', 'flamme', 'Ma fidélité', 'fidelite'],
   ['islam', 'bible', 'Comprendre l\'islam', 'islam'],
 ];
-// Une couleur douce par tuile, pour s'y repérer d'un coup d'œil.
-const TEINTES = { accueil: '#d9a21b', priere: '#2f8f83', bible: '#3b6fd4', grandir: '#7a56c9', evangeliser: '#e0663a', jeux: '#e0803a', ecouter: '#3aa0c9', vaincre: '#d94f5c', outils: '#4f9a52', plan: '#3b6fd4', meditation: '#d9a21b', jeune: '#6a5acd', proche: '#d9638f', equilibre: '#2f8f83', fidelite: '#e0663a', islam: '#8a6d3b',
-  temoignages: '#3aa0c9', annonces: '#d9a21b', nouveautes: '#e0663a', disciples: '#7a56c9', journal: '#2f8f83', demander: '#d9638f', favoris: '#d9a21b', telephone: '#3b6fd4', espace: '#4f9a52', reglages: '#7a8794', partager: '#3b6fd4', ecrire: '#25a244', apropos: '#7a8794', confid: '#7a8794' };
+// Les images du panneau « Plus » (public/assets/plus/).
+const IMAGES = { evangeliser: 'accompagner', jeux: 'jeux', ecouter: 'ecouter', vaincre: 'vaincre90', outils: 'outils-disciple', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', fidelite: 'fidelite', islam: 'islam',
+  temoignages: 'temoignages', annonces: 'annonces', nouveautes: 'nouveautes', disciples: 'disciples', journal: 'journal', demander: 'demander-priere', favoris: 'favoris', telephone: 'installer', espace: 'mon-espace', reglages: 'reglages', partager: 'partager', ecrire: 'nous-ecrire', apropos: 'a-propos', confid: 'confidentialite' };
 const SIMPLE = Object.fromEntries([...SIMPLES.flatMap(([, l]) => l), ...RACCOURCIS].map((x) => [x[0], x]));
 const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
 const CLE = 'yeshaya:barre-du-bas';
@@ -145,7 +145,7 @@ function Plus({ ouvert, fermer }) {
     if (id === 'partager') { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; }
     ouvrirRoute(RUBRIQUES[id] ? RUBRIQUES[id].route : SIMPLE[id][3]);
   };
-  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} style={{ '--t-el': TEINTES[id] || '#7a8794' }} onClick={() => choisir(id)}><span class="plus-grille__ic"><Glyphe nom={ic} taille={24} /></span><span>{l}</span></button>; };
+  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} onClick={() => choisir(id)}><span class="plus-grille__ic">{IMAGES[id] ? <img src={'/assets/plus/' + IMAGES[id] + '.webp'} alt="" width="70" height="70" decoding="async" /> : <Glyphe nom={ic} taille={24} />}</span><span>{l}</span></button>; };
   const horsBarre = Object.keys(RUBRIQUES).filter((id) => !b.includes(id));
   return (
     <>
