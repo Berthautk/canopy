@@ -7,9 +7,10 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { useSignal } from '../../outils/signal.js';
 import { jeune, modifierJeune, prochainJeune, palierDe, semaineDeConges, noterJeune, commencerJeune, jourTexte } from '../../donnees/jeune.js';
-import { JEUNE_PRIERE as C } from '../../donnees/contenu.js';
+import { JEUNE_PRIERE as C, ENSEIGNEMENTS } from '../../donnees/contenu.js';
 
-// Le groupe « La prière et le jeûne » dans le niveau Maturité 1.
+// Le groupe « La prière et le jeûne » dans le niveau Maturité 1 : la série des six enseignements sur le jeûne, puis la prière, la nuit, la retraite.
+const SERIE_JEUNE = ['jeune-0-troisieme-force', 'jeune-1-repentance', 'jeune-2-consecration', 'jeune-3-puissance', 'jeune-4-riposte', 'jeune-5-intercession'];
 const GROUPE_JEUNE = 1;
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
@@ -25,12 +26,18 @@ export function Jeune() {
   return (
     <div class="page jeune">
       <Banniere image="/assets/photos/grandir-notes-lampe.webp" titre="Jeûne" sous="Se détacher du monde pour s'attacher à Dieu." retour="priere" />
-      <a class="carte ligne jeune__lecon" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>
-        <span class="ligne__icone"><Icone nom="ampoule" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">L'enseignement : la prière et le jeûne</span>
-          <span class="ligne__desc">Pourquoi jeûner, les cinq jeûnes de la Bible, intercéder, veiller.</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>
+      <section class="jeune__serie">
+        <h2 class="jeune__serie-titre">Les enseignements sur le jeûne</h2>
+        {SERIE_JEUNE.map((id) => ENSEIGNEMENTS.find((e) => e.id === id)).filter(Boolean).map((e, i) => (
+          <a key={e.id} class="carte ligne jeune__lecon" href={'#/grandir/enseignement/' + e.id}>
+            <span class="ligne__icone">{i + 1}</span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{e.titre}</span>
+              {e.lecture_minutes ? <span class="ligne__desc">{e.lecture_minutes} min de lecture</span> : null}</span>
+            <Icone nom="chevron" taille={20} />
+          </a>
+        ))}
+        <a class="jeune__serie-suite" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>Voir aussi : intercéder, veiller, la retraite ›</a>
+      </section>
       <CarteCitation reference={C.verset} />
 
       <section class="carte bloc jeune__rythme">
