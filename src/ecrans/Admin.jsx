@@ -3,6 +3,7 @@ import { Icone } from '../composants/Icone.jsx';
 import { partager, copier } from '../outils/partage.js';
 import { notifier } from '../composants/Notification.jsx';
 import { Publier } from './admin/Publier.jsx';
+import { testerComptage } from '../donnees/mesure.js';
 import { THEMES, dateLongue } from '../donnees/priereDuJour.js';
 import { ENSEIGNEMENTS, PRIERES, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES } from '../donnees/contenu.js';
 
@@ -39,12 +40,15 @@ const nombre = (n) => n.toLocaleString('fr-FR');
 
 function CetAppareil() {
   const lire = () => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } };
-  const [oui, setOui] = useState(lire());
+  const [oui, setOui] = useState(lire()), [test, setTest] = useState('');
   const changer = (v) => { try { v ? localStorage.setItem('yeshaya:ne-pas-compter', '1') : localStorage.removeItem('yeshaya:ne-pas-compter'); } catch {} setOui(v); };
   return (
     <section class="carte bloc"><h3>Cet appareil</h3>
       <p class="ligne__desc">Pour ne pas fausser les chiffres : coche si c'est ton téléphone ou un téléphone de test.</p>
       <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" checked={oui} onChange={(e) => changer(e.target.checked)} /> Ne pas compter cet appareil dans les statistiques</label>
+      <p class="ligne__desc" style="margin-top:8px"><b>{oui ? 'Cet appareil n\'est PAS compté.' : 'Cet appareil est compté.'}</b></p>
+      <button class="bouton bouton--contour bouton--petit" onClick={async () => { setTest('…'); const r = await testerComptage(); setTest(r.exclu ? 'Non compté : la case ci-dessus est cochée.' : r.coupe ? 'Non compté : « Compter ma visite » est sur Non dans Paramètres.' : !r.enLigne ? 'Pas de connexion internet.' : r.erreur ? 'Le serveur ne répond pas : ' + r.erreur : r.statut === 200 ? 'Envoi réussi (serveur : OK). Va dans Chiffres et appuie sur Actualiser : tu dois voir au moins 1 connecté. Code de ce téléphone : ' + r.id : 'Le serveur a refusé : code ' + r.statut + ' ' + (r.reponse || '')); }}>Tester le comptage de ce téléphone</button>
+      {test && <p class="ligne__desc" style="margin-top:8px">{test}</p>}
     </section>
   );
 }
@@ -136,7 +140,7 @@ export function Admin() {
       <div class="segments admin-onglets" role="group" aria-label="Rubriques de l'administration">
         {[['publier', 'Publier'], ['demandes', 'Demandes' + (nouvelles ? ' (' + nouvelles + ')' : '')], ['chiffres', 'Chiffres'], ['plus', 'Plus']].map(([k, t]) => <button aria-pressed={onglet === k} onClick={() => changerOnglet(k)}>{t}</button>)}
       </div>
-      <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(actifsParJour[aujourdhui] || 0)}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>
+      <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(Math.max(actifsParJour[aujourdhui] || 0, etat.presence?.uniquesParJour?.find((x) => x.jour === aujourdhui)?.n || 0, etat.presence?.uniques?.maintenant || 0))}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>
       {onglet === 'publier' && <Publier mdp={mdp} />}
       {onglet === 'demandes' && <Requetes liste={etat.requetes} mdp={mdp} recharger={() => charger()} />}
       {onglet === 'plus' && <>
@@ -150,6 +154,7 @@ export function Admin() {
         {[7, 30, 90, 365].map((j) => <button aria-pressed={jours === j} onClick={() => setJours(j)}>{j} j</button>)}
       </div>
       <p class="ligne__desc" style="margin:8px 4px">Depuis le {new Date(etat.depuis).toLocaleDateString('fr-FR')}. Tous les téléphones qui ouvrent Yeshaya sont comptés, sans nom ni identifiant. Chaque téléphone compte une fois par jour (une personne avec deux téléphones compte deux fois).</p>
+      {(() => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } })() && <p class="carte bloc" style="border-color:var(--or)"><b>Ce téléphone n'est pas compté</b> (case cochée dans Plus → Cet appareil). Tu ne te vois donc pas dans « connectés maintenant ».</p>}
       {etat.presence && <section class="carte bloc admin__moment">
         <h3>En ce moment</h3>
         <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
@@ -181,7 +186,7 @@ export function Admin() {
       </div>
       <div class="admin__chiffres">
         <div class="carte"><b>{nombre(total((c) => c === 'nouvel-appareil'))}</b><span>nouveaux téléphones sur la période</span></div>
-        <div class="carte"><b>{nombre(actifsParJour[aujourdhui] || 0)}</b><span>personnes actives aujourd'hui (depuis minuit UTC)</span></div>
+        <div class="carte"><b>{nombre(Math.max(actifsParJour[aujourdhui] || 0, etat.presence?.uniquesParJour?.find((x) => x.jour === aujourdhui)?.n || 0, etat.presence?.uniques?.maintenant || 0))}</b><span>personnes actives aujourd'hui (depuis minuit UTC)</span></div>
         <div class="carte"><b>{nombre(actifsParJour[hier] || 0)}</b><span>personnes actives hier</span></div>
         <div class="carte"><b>{nombre(total((c) => c === 'appareil-revenu'))}</b><span>retours : un téléphone qui revient un autre jour</span></div>
         <div class="carte"><b>{nombre(Math.max(0, ...valeursActifs))}</b><span>record de personnes actives en un jour</span></div>

@@ -88,6 +88,15 @@ function marquerPresence() {
   } catch { /* stockage indisponible */ }
 }
 
+// Test depuis l'espace administrateur : dit si CE téléphone est compté et si le serveur répond (envoie un vrai battement).
+export async function testerComptage() {
+  const r = { exclu: ecarte(), coupe: reglages.valeur.compterVisite === false, enLigne: navigator.onLine, id: idAppareil().slice(0, 6) };
+  if (r.exclu || r.coupe || !r.enLigne) return r;
+  try { const x = await fetch('/api/presence', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: idAppareil(), debut: true }), cache: 'no-store' }); r.statut = x.status; r.reponse = (await x.text()).slice(0, 120); }
+  catch (e) { r.erreur = String(e?.message || e).slice(0, 80); }
+  return r;
+}
+
 export function demarrerMesure() {
   marquerPresence();
   suivrePresence();
