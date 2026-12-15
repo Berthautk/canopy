@@ -4,6 +4,7 @@ import { partager, copier } from '../outils/partage.js';
 import { notifier } from '../composants/Notification.jsx';
 import { Publier } from './admin/Publier.jsx';
 import { testerComptage } from '../donnees/mesure.js';
+import { Historique } from './admin/Historique.jsx';
 import { THEMES, dateLongue } from '../donnees/priereDuJour.js';
 import { ENSEIGNEMENTS, PRIERES, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES } from '../donnees/contenu.js';
 
@@ -36,6 +37,14 @@ const NOMS_RUBRIQUES = { 'priere-jour': 'Prière du jour (Prier comme Paul)', 'p
   'bible-plan': 'Bible en un an', 'bible-sujets': 'Bible : versets par sujet', 'bible-meditation': 'Méditation', 'grandir-enseignement': 'Enseignements (lecture)', 'grandir-enseignements': 'Enseignements (liste)', 'grandir-niveau': 'Enseignements : niveaux',
   'grandir-nouveau-converti': 'Nouveau converti', 'grandir-decouvrir-jesus': 'Découvrir Jésus', 'evangeliser-outil': 'Évangéliser : outils', 'evangeliser-approche': 'Évangéliser : approches', 'evangeliser-article': 'Évangéliser : articles' };
 const nomRubrique = (k) => NOMS_RUBRIQUES[k] || k.replace(/-/g, ' › ');
+const nomCompteur = (cle) => {
+  const [t, d] = cle.split(':');
+  if (t === 'ouverture') return 'Ouvertures · ' + (SECTIONS[d] || d);
+  if (t === 'rubrique') return 'Rubrique · ' + nomRubrique(d);
+  const ty = TYPES.find((x) => x[0] === t);
+  if (ty && d) return ty[1] + ' · ' + nomDe(ty[2], d);
+  return d ? t.replace(/-/g, ' ') + ' · ' + d : t.replace(/-/g, ' ');
+};
 const nombre = (n) => n.toLocaleString('fr-FR');
 
 function CetAppareil() {
@@ -175,6 +184,7 @@ export function Admin() {
       </section>}
       {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Rubriques les plus ouvertes</h3>
         {parCle('rubrique').slice(0, 25).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
+      <Historique mdp={mdp} nomCompteur={nomCompteur} />
       <div class="admin__actions carte bloc">
         <h3>Envoyer ce rapport</h3>
         <p class="ligne__desc">Tout ce que tu vois ici, en un seul texte, pour me l'envoyer sans captures.</p>
