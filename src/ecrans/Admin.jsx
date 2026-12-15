@@ -3,7 +3,8 @@ import { Icone } from '../composants/Icone.jsx';
 import { partager, copier } from '../outils/partage.js';
 import { notifier } from '../composants/Notification.jsx';
 import { Publier } from './admin/Publier.jsx';
-import { ENSEIGNEMENTS, PRIERES, VEILLES, COMBAT, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES } from '../donnees/contenu.js';
+import { THEMES, dateLongue } from '../donnees/priereDuJour.js';
+import { ENSEIGNEMENTS, PRIERES, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES } from '../donnees/contenu.js';
 
 // Espace administrateur : lecture des statistiques anonymes (mot de passe défini dans Cloudflare).
 const SECTIONS = { accueil: 'Accueil', priere: 'Prière', grandir: 'Grandir', evangeliser: 'Évangéliser', bible: 'Bible', jouer: 'Jeux', ecouter: 'Écoute' };
@@ -15,18 +16,20 @@ const nomParcours = (k) => {
   const m = k.match(/^(decouvrir-jesus|nouveau-converti)(?:-(\d+))?$/); if (!m) return k;
   return (m[1] === 'decouvrir-jesus' ? 'Découvrir Jésus' : 'Nouveau converti') + (m[2] ? ' · jour ' + m[2] : ' · page d\'accueil');
 };
+const JOURS_PAUL = THEMES.map((t) => ({ id: 'paul-' + t.jour, titre: dateLongue(t.jour) + ' · ' + t.titre }));
+const STRICT = new Set(['priere-du-jour', 'theme-priere', 'j-ai-prie']);   // on n'affiche que ce qui existe encore
 const TYPES = [
-  ['enseignement', 'Enseignements', ENSEIGNEMENTS], ['veille', 'Veilles de prière', VEILLES.map((v) => ({ ...v, id: v.id.replace('veille-', '') }))],
-  ['theme-priere', 'Thèmes de prière', PRIERES], ['combat', 'Combat spirituel', COMBAT], ['outil', 'Présenter l\'Évangile', OUTILS],
+  ['enseignement', 'Enseignements', ENSEIGNEMENTS], ['priere-du-jour', 'Prier comme Paul : jours ouverts', JOURS_PAUL],
+  ['theme-priere', 'Évangélisation : prières ouvertes', PRIERES], ['outil', 'Présenter l\'Évangile', OUTILS],
   ['approche', 'Approches d\'évangélisation', APPROCHES], ['article', 'Articles (évangéliser)', EVANGELISATION], ['dialogue', 'Dialogues', DIALOGUES],
   ['version-bible', 'Versions de la Bible choisies', [{ id: 'lsg', titre: 'Louis Segond' }, { id: 'dby', titre: 'Darby' }, { id: 'mar', titre: 'David Martin' }, { id: 'pgr', titre: 'Perret-Gentil et Rilliet' }, { id: 'kjv', titre: 'King James' }]],
   ['plan', 'Bible en un an', [{ id: 'commence-classique', titre: 'Plans commencés : classique' }, { id: 'commence-parallele', titre: 'Plans commencés : Ancien et Nouveau Testament' }, { id: 'commence-thematique', titre: 'Plans commencés : thématique (Yeshaya)' }, { id: 'chapitre-lu', titre: 'Chapitres lus' }, { id: 'jour-termine', titre: 'Jours de lecture terminés' }]],
-    ['etape-veille', 'Veilles : jusqu\'où vont les gens', []], ['etape-priere', 'Prières sur mesure : jusqu\'où vont les gens', []], ['etape-nuit', 'Nuits de prière : jusqu\'où vont les gens', []], ['reprendre', 'Reprises appuyées (accueil)', []], ['parcours', 'Parcours (jours suivis)', []], ['j-ai-prie', '« J\'ai prié » (moments terminés)', [...PRIERES, ...VEILLES, ...COMBAT]], ['jeu', 'Jeux', NOMS_JEUX], ['questions-reussies', 'Enseignements compris (questions réussies)', ENSEIGNEMENTS],
+    ['etape-priere', 'Prières sur mesure : jusqu\'où vont les gens', []], ['etape-nuit', 'Nuits de prière : jusqu\'où vont les gens', []], ['reprendre', 'Reprises appuyées (accueil)', []], ['parcours', 'Parcours (jours suivis)', []], ['j-ai-prie', '« J\'ai prié » (moments terminés)', [...JOURS_PAUL, ...PRIERES]], ['jeu', 'Jeux', NOMS_JEUX], ['questions-reussies', 'Enseignements compris (questions réussies)', ENSEIGNEMENTS],
 ];
 const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
-const AUTRES_NOMS = { mesure: 'Prière sur mesure', priere: 'Prière sur mesure', veille: 'Veille', nuit: 'Nuit de prière', jeune: 'Jeûne', enseignement: 'Enseignement', plan: 'Bible en un an' };
+const AUTRES_NOMS = { mesure: 'Prière sur mesure', priere: 'Prière sur mesure', nuit: 'Nuit de prière', jeune: 'Jeûne', enseignement: 'Enseignement', plan: 'Bible en un an' };
 const nomDe = (liste, id) => (liste || []).find((x) => propre(x.id) === id)?.titre || AUTRES_NOMS[id] || (liste && liste.length > 5 && id.length > 12 ? '(contenu retiré) ' + id : id);
-const NOMS_ACTIVITE = { veille: 'Veilles', nuit: 'Nuits de prière', priere: 'Prières sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', plan: 'Bible en un an' };
+const NOMS_ACTIVITE = { nuit: 'Nuits de prière', priere: 'Prières sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', plan: 'Bible en un an' };
 const nombre = (n) => n.toLocaleString('fr-FR');
 
 function CetAppareil() {
@@ -82,6 +85,7 @@ export function Admin() {
   const L = etat.lignes;
   const nouvelles = (etat.requetes || []).filter((r) => !r.lu).length;
   const total = (f) => L.filter((l) => f(l.cle)).reduce((s, l) => s + l.n, 0);
+  const parType = (t, liste) => { const x = parCle(t); return STRICT.has(t) ? x.filter(([k]) => liste.some((e) => propre(e.id) === k)) : x; };
   const parCle = (prefixe) => {
     const m = {}; for (const l of L) if (l.cle.startsWith(prefixe + ':')) { const k = l.cle.slice(prefixe.length + 1); m[k] = (m[k] || 0) + l.n; }
     return Object.entries(m).sort((a, b) => b[1] - a[1]);
@@ -115,7 +119,7 @@ export function Admin() {
     const ct = parCle('commence');
     if (ct.length) { l.push('', 'COMMENCER ET FINIR'); for (const [k, n] of ct) { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; ligne(NOMS_ACTIVITE[k] || k, `${f} terminés sur ${n} commencés (${Math.round((f / n) * 100)} %)`); } }
     l.push('', 'OÙ VONT LES UTILISATEURS (ouvertures)'); for (const [k, n] of sections) ligne(SECTIONS[k], n);
-    for (const [t, libelle, liste] of TYPES) { const x = parCle(t); if (!x.length) continue; l.push('', libelle.toUpperCase()); for (const [k, n] of x.slice(0, 15)) ligne(t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % atteint' : nomDe(liste, k), n); }
+    for (const [t, libelle, liste] of TYPES) { const x = parType(t, liste); if (!x.length) continue; l.push('', libelle.toUpperCase()); for (const [k, n] of x.slice(0, 15)) ligne(t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % atteint' : nomDe(liste, k), n); }
     l.push('', 'DEMANDES DE PRIÈRE : ' + (etat.requetes || []).filter((r) => !r.lu).length + ' nouvelle(s) sur ' + (etat.requetes || []).length + ' (contenu non inclus dans ce rapport)');
     return l.join('\n');
   };
@@ -197,7 +201,7 @@ export function Admin() {
       </section>
       {jourListe.length > 1 && <section class="carte bloc"><h3>Jour par jour</h3><p class="ligne__desc">Barre : ouvertures de l'application · point doré : décisions</p>
         <div class="admin__jours">{jourListe.map(([j, o]) => <span title={`${j} : ${o.v} ouvertures, ${o.d} décisions`} style={{ height: Math.max(4, (o.v / maxJour) * 100) + '%' }}>{o.d > 0 && <em />}</span>)}</div></section>}
-      {TYPES.map(([t, libelle, liste]) => { const l = t.startsWith('etape-') ? parCle(t).sort((a, b) => +a[0].slice(2) - +b[0].slice(2)) : parCle(t); return l.length > 0 && (
+      {TYPES.map(([t, libelle, liste]) => { const l = t.startsWith('etape-') ? parCle(t).sort((a, b) => +a[0].slice(2) - +b[0].slice(2)) : parType(t, liste); return l.length > 0 && (
         <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % du parcours atteint' : nomDe(liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
       </>}
       {onglet !== 'publier' && <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => charger()}><Icone nom="rejouer" taille={18} /> Actualiser</button>}

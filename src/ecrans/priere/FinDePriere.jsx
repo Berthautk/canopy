@@ -20,7 +20,7 @@ export function FinDePriere({ titre, motsCles, message, exclure = [], retour = '
         {enseignements.map((e) => ligne('#/grandir/enseignement/' + e.id, 'grandir', e.titre, `Enseignement · ${e.lecture_minutes ? e.lecture_minutes + ' min de lecture' : e.theme || ''}`))}
         {prieres.map((p) => ligne(p.lien, 'priere', p.titre, 'Une autre prière, dans le même sens'))}
         {ligne('#/priere/jeune', 'soleil', 'Jeûne', 'Prier avec plus de force : mon rythme de jeûne.')}
-        {ligne(retour, 'priere', 'Revenir à la rubrique Prière', titre ? `Après : ${titre}` : 'Les veilles, la nuit, les thèmes.')}
+        {ligne(retour, 'priere', 'Revenir à la rubrique Prière', titre ? `Après : ${titre}` : 'La prière du jour, la nuit, l’évangélisation.')}
       </div>
     </div>
   );

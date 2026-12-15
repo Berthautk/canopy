@@ -166,7 +166,7 @@ export function Veille({ id, guide }) {
 
 // La série de jours de suite : la raison de revenir demain.
 export function SerieDeVeilles({ aiPrie: priees, id }) {
-  const s = serieEnCours(priees), total = Object.entries(priees).filter(([k]) => k.startsWith('veille-')).reduce((n, [, d]) => n + d.length, 0);
+  const s = serieEnCours(priees), total = Object.entries(priees).filter(([k]) => k.startsWith('paul-')).reduce((n, [, d]) => n + d.length, 0);
   const cetteVeille = id ? (priees[id] || []).length : 0, meilleure = meilleureSerie(priees);
   return (
     <section class={'serie-veilles' + (s.enDanger ? ' serie-veilles--danger' : '') + (s.serie >= 2 ? ' serie-veilles--vive' : '')} aria-label="Ma régularité">
@@ -174,7 +174,7 @@ export function SerieDeVeilles({ aiPrie: priees, id }) {
       <span class="serie-veilles__corps">
         <b>{s.serie > 0 ? `${s.serie} jour${s.serie > 1 ? 's' : ''} de suite` : 'Pas encore de série'}</b>
         <span>{phraseDeSerie(s, total)}</span>
-        {total > 0 && <small>{id ? `Cette veille : ${cetteVeille} fois · ` : ''}Toutes les veilles : {total} fois · Meilleure série : {meilleure} jour{meilleure > 1 ? 's' : ''}</small>}
+        {total > 0 && <small>{id ? `Cette prière : ${cetteVeille} fois · ` : ''}Toutes les prières : {total} fois · Meilleure série : {meilleure} jour{meilleure > 1 ? 's' : ''}</small>}
       </span>
     </section>
   );
