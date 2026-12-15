@@ -52,7 +52,6 @@ export function Priere({ section = null }) {
           <Icone nom="chevron" taille={20} />
         </a>)}
       {!section && <CartePriereDuJour />}
-      {!section && <ChampPrier compact />}
       {!section && <CarteNuit />}
       {!section && <GrilleAcces />}
       {section === 'veilles' && <>
@@ -96,10 +95,11 @@ export function Priere({ section = null }) {
       <p class="ligne__desc" style="margin:6px 4px 0">Ces chiffres restent sur ton téléphone, pour t'aider à rester fidèle.</p>
 
       </>}
-      {section === 'combat' && <>
-      <h2 class="titre-section" id="p-combat">Combat spirituel</h2>
-      <p class="ligne__desc" style="margin:-4px 4px 8px">Des fiches de prière à prier avec persévérance. Rédigées par l'évangéliste Sophonie Blaise, ministère AJ (Amoureux de Jésus), et publiées avec son autorisation.</p>
-      <div class="liste">{COMBAT.map((c) => <CarteCombat c={c} />)}</div>
+      {(section === 'evangelisation' || section === 'combat') && <>
+      <h2 class="titre-section" id="p-evangelisation">Évangélisation</h2>
+      <p class="ligne__desc" style="margin:-4px 4px 8px">Des sujets de prière à prier avant de partir évangéliser, et pour que les perdus soient sauvés.</p>
+      <div class="liste">{PRIERES.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>
+      {!PRIERES.length && <p class="ligne__desc" style="margin:8px 4px">Les sujets arrivent bientôt.</p>}
       </>}
     </div>
   );
@@ -150,10 +150,10 @@ function CarteNuit() {
 
 // Quatre accès, en grille : ce qui était dans l'ancienne petite barre.
 function GrilleAcces() {
-  const l = [['#/priere/pour-quelqu-un', 'proche', 'Pour un proche'], ['#/priere/jeune', 'jeune', 'Jeûne'], ['#/priere/section/combat', 'combat', 'Combat spirituel'], ['#/priere/journal', 'journal', 'Mon journal']];
+  const l = [['#/priere/pour-quelqu-un', 'proche', 'Pour un proche'], ['#/priere/jeune', 'jeune', 'Jeûne'], ['#/priere/section/evangelisation', 'evangeliser', 'Évangélisation'], ['#/priere/journal', 'journal', 'Mon journal']];
   return (
     <div class="mq-acces">
-      {l.map(([lien, ic, t]) => <a href={lien}><img src={'/assets/maquette/ic-' + ic + '.webp'} alt="" /><b>{t}</b></a>)}
+      {l.map(([lien, ic, t]) => <a href={lien}>{ic === 'evangeliser' ? <span class="mq-acces__ico"><Icone nom="evangeliser" taille={28} /></span> : <img src={'/assets/maquette/ic-' + ic + '.webp'} alt="" />}<b>{t}</b></a>)}
     </div>
   );
 }
