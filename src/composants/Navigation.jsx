@@ -139,7 +139,7 @@ function Plus({ ouvert, fermer }) {
     if (id === 'partager') { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; }
     ouvrirRoute(RUBRIQUES[id] ? RUBRIQUES[id].route : SIMPLE[id][3]);
   };
-  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} onClick={() => choisir(id)}><span class="plus-grille__ic">{IMAGES[id] ? <img src={'/assets/plus/' + IMAGES[id] + '.webp'} alt="" width="70" height="70" decoding="async" /> : <Glyphe nom={ic} taille={24} />}</span><span>{l}</span></button>; };
+  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} onClick={() => choisir(id)}><span class="plus-grille__ic">{IMAGES[id] ? <img src={'/assets/plus/' + IMAGES[id] + '-v3.webp'} alt="" width="70" height="70" decoding="async" /> : <Glyphe nom={ic} taille={24} />}</span><span>{l}</span></button>; };
   const horsBarre = Object.keys(RUBRIQUES).filter((id) => !b.includes(id));
   return (
     <>
