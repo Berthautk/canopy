@@ -37,5 +37,51 @@ export async function chargerJour(n) {
   return d.jours.find((j) => j.jour === n) || null;
 }
 
-// Les points d'une fiche, un par carte : [{ texte, phase }]. « Temps k · titre (x min) ».
-export const sujetsDe = (j) => j.temps.flatMap((t, k) => t.points.map((texte) => ({ texte, phase: `Temps ${k + 1} · ${t.titre} (${t.minutes} min)` })));
+// ----- Références des points -----
+// Dans les données, chaque point garde ses références à la fin (« (v. 4) », « (Gal 3.13-14) »…). À l'affichage on les retire du texte
+// et on les range à part : le verset montré en bas de l'écran est celui du point, lu dans la Bible de l'app.
+const LIVRES = { Rom: 'Romains', Éph: 'Éphésiens', Gal: 'Galates', '2 Cor': '2 Corinthiens', '1 Cor': '1 Corinthiens', Ps: 'Psaume', Col: 'Colossiens', Phil: 'Philippiens', És: 'Ésaïe', Gen: 'Genèse', Hab: 'Habacuc', 'Joël': 'Joël' };
+// « Psaume 32.1-7 ; Romains 4.6-8 (Habacuc 2.4) » -> [{ livre, c, de, a }]
+const passagesDe = (texte) => {
+  const out = []; let livre = null;
+  for (const x of texte.replace(/\(.*?\)/g, '').split(/;| et /).map((y) => y.trim()).filter(Boolean)) {
+    let m = x.match(/^(.+?)\s(\d+)(?:\.(\d+)(?:-(\d+))?)?$/);
+    if (!m) { const b = x.match(/^(\d+)(?:\.(\d+)(?:-(\d+))?)?$/); if (b && livre) m = [x, livre, b[1], b[2], b[3]]; }
+    if (!m) continue;
+    livre = m[1];
+    out.push({ livre: m[1], c: m[2], de: m[3] ? +m[3] : 1, a: m[4] ? +m[4] : m[3] ? +m[3] : 999 });
+  }
+  return out;
+};
+const verset = (livre, c, v) => `${livre} ${c}:${v}`;
+function lireRefs(groupe, passages) {
+  const refs = []; let dernier = null;
+  for (const tok0 of groupe.split(';')) {
+    const tok = tok0.trim(); let m;
+    if ((m = tok.match(/^vv?\.\s*(.+)$/))) {
+      const nums = m[1].split(',').map((x) => x.trim());
+      const n0 = parseInt(nums[0]);
+      const base = passages.find((p) => n0 >= p.de && n0 <= p.a) || passages[0];
+      if (!base) continue;
+      dernier = base;
+      for (const x of nums) refs.push(verset(base.livre, base.c, x));
+    } else if ((m = tok.match(/^((?:\d\s)?[A-Za-zÉéÈèëï]+)\s(\d+)\.(.+)$/))) {
+      const livre = LIVRES[m[1]] || m[1];
+      dernier = { livre, c: m[2] };
+      for (const x of m[3].split(',').map((y) => y.trim())) refs.push(verset(livre, m[2], x));
+    } else if ((m = tok.match(/^(\d+)\.(.+)$/))) {
+      const b = dernier || passages[0]; if (!b) continue;
+      for (const x of m[2].split(',').map((y) => y.trim())) refs.push(verset(b.livre, m[1], x));
+    }
+  }
+  return refs;
+}
+const FIN_REF = /\s*\(([^)]*\d[^)]*)\)(?=\s*[.!?]?\s*$)/;
+export function pointSansRefs(texte, passage) {
+  const passages = passagesDe(passage); let t = texte; const groupes = [];
+  for (let k = 0; k < 4; k++) { const m = t.match(FIN_REF); if (!m) break; groupes.unshift(m[1]); t = t.replace(FIN_REF, ''); }
+  return { texte: t.replace(/\s+([.!?])$/, '$1').trim(), refs: [...new Set(groupes.flatMap((g) => lireRefs(g, passages)))] };
+}
+
+// Les points d'une fiche, un par carte : [{ texte, refs, phase }]. « Temps k · titre (x min) ».
+export const sujetsDe = (j) => j.temps.flatMap((t, k) => t.points.map((p) => ({ ...pointSansRefs(p, j.passage), phase: `Temps ${k + 1} · ${t.titre} (${t.minutes} min)` })));

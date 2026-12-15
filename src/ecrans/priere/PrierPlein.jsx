@@ -165,7 +165,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   const enSon = !enPause;
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleNote(cleP), t); } catch { /* stockage indisponible */ } };
   const RE_REF = /\b(?:[123]\s?)?[A-ZÉ][a-zéèêûôîïçà]+(?:\s[A-Za-zéèêûôîïç]+)?\s\d{1,3}[:.]\d{1,3}(?:[-–]\d{1,3})?/g;
-  const refs = [...new Set(sujets.flatMap((x) => (`${x.titre || ''} ${x.texte}`.match(RE_REF) || [])))].filter((r) => lireReference(r)).slice(0, 12);
+  const refs = [...new Set(sujets.flatMap((x) => x.refs || (`${x.titre || ''} ${x.texte}`.match(RE_REF) || [])))].filter((r) => lireReference(r)).slice(0, versetBas ? 80 : 12);
   // Le verset affiché sous le sujet est celui du sujet en cours (sinon le premier de la prière).
   const refSujet = s ? ((`${s.titre || ''} ${s.texte}`.match(RE_REF) || []).find((r) => lireReference(r)) || refs[0]) : refs[0];
 
@@ -222,7 +222,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
               </div>
               <button class="ps-cadre__fleche" onClick={() => setOuvertTexte(!ouvertTexte)} aria-expanded={ouvertTexte} aria-label={ouvertTexte ? 'Réduire le texte' : 'Voir tout le texte'}><Icone nom="chevron" taille={22} /></button>
             </section>
-            {versetBas ? <VersetBas v={versetBas} /> : refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
+            {s.refs ? s.refs.filter((r) => lireReference(r)).map((r) => <CarteCitation reference={r} key={i + r} />) : refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
             <a class="ps-sujets-bandeau" href="#/priere/journal?nouveau=1" onClick={fermer}>
               <Icone nom="priere" taille={30} />
               <span><b>Mes sujets de prière</b><small>Ajoute tes sujets pour cette prière.</small></span>
@@ -233,8 +233,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
         )}
         {onglet === 'versets' && (
           <section class="ps-liste">
-            {versetBas && <VersetBas v={versetBas} />}
-            {refs.length ? refs.map((r) => <CarteCitation reference={r} />) : !versetBas && <p class="ps-vide">Aucun verset n'est cité dans cette prière.</p>}
+            {refs.length ? refs.map((r) => <CarteCitation reference={r} />) : <p class="ps-vide">Aucun verset n'est cité dans cette prière.</p>}
           </section>
         )}
         {onglet === 'notes' && (
