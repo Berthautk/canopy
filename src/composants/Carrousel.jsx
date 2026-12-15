@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 // la dernière ; quand le défilement s'arrête sur un double, on saute sans animation sur l'original.
 // Le défilement s'arrête quand la personne touche l'écran, quand l'application passe en arrière-plan,
 // quand les bannières ne sont plus visibles, et si le téléphone demande moins d'animations.
-export function Carrousel({ diapos, delai = 6000, etiquette = 'À la une aujourd\'hui' }) {
+export function Carrousel({ diapos, delai = 6000, decalage = 0, etiquette = 'À la une aujourd\'hui' }) {
   const piste = useRef(null), visible = useRef(true), repos = useRef(0), arret = useRef(null), reel = useRef(0);
   const [i, setI] = useState(0);
   const n = diapos.length, boucle = n > 1;
@@ -61,13 +61,15 @@ export function Carrousel({ diapos, delai = 6000, etiquette = 'À la une aujourd
   useEffect(() => {
     if (!boucle) return;
     try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch { /* sans matchMedia */ }
-    const t = setInterval(() => {
+    const avancer = () => {
       const el = piste.current;
       if (!el || document.hidden || !visible.current || Date.now() < repos.current) return;
       el.scrollTo({ left: (place() + 1) * pas(), behavior: 'smooth' });   // toujours vers la droite
-    }, delai);
-    return () => clearInterval(t);
-  }, [boucle, n, delai]);
+    };
+    // « decalage » : ce carrousel démarre un peu plus tard, pour ne pas tourner en même temps qu'un autre ; le décalage reste ensuite.
+    let t; const d = setTimeout(() => { t = setInterval(avancer, delai); }, decalage);
+    return () => { clearTimeout(d); clearInterval(t); };
+  }, [boucle, n, delai, decalage]);
 
   // Dès qu'on touche ou qu'on fait défiler à la main, on laisse 15 secondes de tranquillité.
   const attendre = () => { repos.current = Date.now() + 15000; };
