@@ -1,0 +1,185 @@
+{
+ "mois": 1,
+ "jours": [
+  {
+   "jour": 1,
+   "titre": "Bénis de toute bénédiction spirituelle en Christ",
+   "passage": "Éphésiens 1.3-14",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 2,
+   "titre": "Que les yeux de notre cœur soient éclairés",
+   "passage": "Éphésiens 1.15-23",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 3,
+   "titre": "Heureux celui dont la faute est pardonnée",
+   "passage": "Psaume 32.1-7 ; Romains 4.6-8",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 4,
+   "titre": "En paix avec Dieu, remplis de son amour",
+   "passage": "Romains 5.1-11",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 5,
+   "titre": "Réconciliés avec Dieu, devenus de nouvelles créatures",
+   "passage": "2 Corinthiens 5.14-21",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 6,
+   "titre": "Morts au péché, vivants pour Dieu",
+   "passage": "Romains 6.1-14",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 7,
+   "titre": "Remplis de la connaissance de sa volonté",
+   "passage": "Colossiens 1.9-14",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 8,
+   "titre": "Conduits par l'Esprit, enfants de Dieu",
+   "passage": "Romains 8.1-17",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 9,
+   "titre": "Marcher par l'Esprit et porter son fruit",
+   "passage": "Galates 5.16-26",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 10,
+   "titre": "Plus que vainqueurs par celui qui nous a aimés",
+   "passage": "Romains 8.26-39",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 11,
+   "titre": "Un sacrifice vivant, transformés au-dedans",
+   "passage": "Romains 12.1-12",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 12,
+   "titre": "Chercher les choses d'en haut",
+   "passage": "Colossiens 3.1-17",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 13,
+   "titre": "Que notre amour grandisse de plus en plus",
+   "passage": "Philippiens 1.3-11",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 14,
+   "titre": "Les sentiments de Christ : s'abaisser pour être élevé",
+   "passage": "Philippiens 2.1-11",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 15,
+   "titre": "Un esprit de force, d'amour et de sagesse",
+   "passage": "2 Timothée 1.6-14",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 16,
+   "titre": "Ne vous inquiétez de rien, priez pour tout",
+   "passage": "Philippiens 4.4-9",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 17,
+   "titre": "Un trésor dans des vases de terre",
+   "passage": "2 Corinthiens 4.7-18",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 18,
+   "titre": "Ma grâce te suffit : la force dans la faiblesse",
+   "passage": "2 Corinthiens 12.7-10",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 19,
+   "titre": "Le Dieu de toute consolation",
+   "passage": "2 Corinthiens 1.3-11",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 20,
+   "titre": "Prier et chanter dans la prison",
+   "passage": "Actes 16.16-34",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 21,
+   "titre": "Saul de Tarse : « Voici, il prie »",
+   "passage": "Actes 9.1-22",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 22,
+   "titre": "Priez sans cesse, rendez grâce en toute chose",
+   "passage": "1 Thessaloniciens 5.16-24",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 23,
+   "titre": "Espérer contre toute espérance, comme Abraham",
+   "passage": "Romains 4.16-25 (avec Genèse 15.5-6 et 17.5, que Paul cite)",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 24,
+   "titre": "Le juste vivra par la foi",
+   "passage": "Galates 2.16-21 et 3.11 (avec Habacuc 2.4, que Paul cite)",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 25,
+   "titre": "Des prières pour tous les hommes",
+   "passage": "1 Timothée 2.1-8",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 26,
+   "titre": "Revêtus de toutes les armes de Dieu",
+   "passage": "Éphésiens 6.10-20",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 27,
+   "titre": "L'amour ne périt jamais",
+   "passage": "1 Corinthiens 13",
+   "debut": "la repentance"
+  },
+  {
+   "jour": 28,
+   "titre": "Quiconque invoquera le nom du Seigneur sera sauvé",
+   "passage": "Romains 10.8-17 (avec Joël 2.32 et Ésaïe 52.7, que Paul cite)",
+   "debut": "le remerciement"
+  },
+  {
+   "jour": 29,
+   "titre": "Dans la tempête, Dieu garde les siens",
+   "passage": "Actes 27.13-44",
+   "debut": "l'adoration"
+  },
+  {
+   "jour": 30,
+   "titre": "Achever notre course avec joie",
+   "passage": "Actes 20.17-38",
+   "debut": "la repentance"
+  }
+ ]
+}

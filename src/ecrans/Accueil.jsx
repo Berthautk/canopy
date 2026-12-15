@@ -18,6 +18,7 @@ import { prochainParcours } from './grandir/NouveauConverti.jsx';
 import { CartePlanJour } from './bible/Plan.jsx';
 import { versetDuJour, veilleDuMoment, enseignementDuJour, meditationDuJour, ENSEIGNEMENTS, CYCLE_VEILLES, NIVEAUX, suiteDuNiveau, lienDe } from '../donnees/contenu.js';
 import { jourDuCycle } from '../donnees/veilles.js';
+import { themeDuJour, numeroDuJour, avantLeDebut, DERNIER_JOUR } from '../donnees/priereDuJour.js';
 import { themeDeLaSemaine } from '../donnees/nuit.js';
 import { pourLaSemaine } from '../donnees/suggestions.js';
 import { orizon, jourCourant } from '../donnees/orizon.js';
@@ -34,7 +35,7 @@ import { BESOINS, besoinDeLaSemaine, prieresDu } from '../donnees/besoins.js';
 
 // Quatre grandes portes, une par pilier de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
 const TUILES = [
-  ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const v = veilleDuMoment(); return v ? `${v.titre} · ${v.heures}` : 'Veilles, prières et combat spirituel'; }],
+  ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const t = themeDuJour(); return t ? `Jour ${numeroDuJour() || 1} · ${t.titre}` : 'Prière du jour, nuit de prière'; }],
   ['#/bible', 'bible-ouverte-table', 'Lire la Bible', 'Lire, écouter, méditer, même sans internet'],
   ['#/grandir', 'grandir-groupe-manguier', 'Les enseignements', 'Pour t\'affermir, niveau après niveau'],
   ['#/evangeliser', 'partager-conversation-boutique', 'Accompagner', 'Suivre un nouveau converti, parler de Jésus avec amour'],
@@ -140,10 +141,10 @@ const IMAGE_SEMAINE = { 1: '/assets/photos/prier-famille-repas.webp', 2: '/asset
 function Aujourdhui() {
   const etat = usePassage(versetDuJour());
   const pl = useSignal(plan);
-  const ens = enseignementDuJour(new Date()), med = meditationDuJour(new Date()), v = veilleDuMoment();
+  const ens = enseignementDuJour(new Date()), med = meditationDuJour(new Date()), v = themeDuJour();
   const j = v ? CYCLE_VEILLES.find((x) => x.numero === jourDuCycle()) : null;
   const hero = v
-    ? { lien: '#/priere/veille/' + v.id.replace('veille-', ''), image: v.image, titre: 'Prier maintenant', sous: v.titre + ' · ' + v.heures, bouton: 'Commencer' }
+    ? { lien: '#/priere/jour/aujourdhui', image: '/assets/priere/mains-levees.webp', titre: 'Prier maintenant', sous: 'Prier comme Paul', bouton: 'Commencer' }
     : etat.ref ? { lien: '#/' + cheminMontrer(etat.ref), image: '/assets/photos/banniere-accueil.webp', titre: 'Verset du jour', sous: etat.texte ? '« ' + court(etat.texte, 90) + ' »' : ecrireReference(etat.ref), bouton: 'Lire' } : null;
   const portes = [
     etat.ref && ['#/' + cheminMontrer(etat.ref), '/assets/photos/banniere-accueil.webp', 'Verset', 'Du jour · ' + ecrireReference(etat.ref)],
@@ -201,8 +202,10 @@ export function BanniereNiveaux() {
     const e = liste[(jour + k * 7) % liste.length];
     return <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} etiquette="Enseignement du jour" badge={n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min · ' + n.nom : n.nom} />;
   }).filter(Boolean);
+  const tp = themeDuJour();
+  if (tp) diapos.unshift(<Diapo lien="#/priere/jour/aujourdhui" image="/assets/priere/mains-levees.webp" etiquette="Prière du jour" badge={avantLeDebut() ? 'Dès le 15 décembre' : `Jour ${numeroDuJour()} sur ${DERNIER_JOUR}`} titre={tp.titre} texte={tp.passage + ' · Prier comme Paul'} />);
   if (diapos.length < 2) return null;
-  return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
+  return <Carrousel diapos={diapos} delai={6000} etiquette="Prière et enseignements du jour" />;
 }
 
 // Un moyen simple de joindre l'équipe : un message WhatsApp.

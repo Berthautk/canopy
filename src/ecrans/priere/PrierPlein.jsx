@@ -36,7 +36,7 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
 // sujets = [{ titre?, texte, phase?, phaseTexte?, aide? }]
 // rythme et avecVoix donnés d'avance (mode guidé) : on passe directement à la prière.
 export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement",
-  cle, appel, cartes = [], surFin, surProgres, finExtra }) {
+  cle, appel, cartes = [], surFin, surProgres, finExtra, versetBas }) {
   const cleP = 'priere:' + (cle || id);
   const total = sujets.length;
   const direct = rythme0 !== undefined;
@@ -79,7 +79,7 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
       ]} />
     );
   }
-  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra }} />;
+  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra, versetBas }} />;
 }
 
 const fmt = (n) => { const m = Math.floor(n / 60), x = Math.floor(n % 60); return String(m).padStart(2, '0') + ':' + String(x).padStart(2, '0'); };
@@ -89,7 +89,7 @@ const cleNote = (c) => 'yeshaya:note-priere:' + c;
 
 // La séance de prière, d'après la maquette : photo et titre, barre qu'on peut faire glisser (le texte suit),
 // commandes, puis le texte dans son cadre (flèche pour tout voir), les versets, les notes et la liste des sujets.
-function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra }) {
+function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra, versetBas }) {
   const [i, setI] = useState(depart);
   const [reste, setReste] = useState(() => (rythme ? (sujets[depart]?.duree ?? rythme) : rythme));
   const [enPause, setEnPause] = useState(false);
@@ -169,7 +169,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   // Le verset affiché sous le sujet est celui du sujet en cours (sinon le premier de la prière).
   const refSujet = s ? ((`${s.titre || ''} ${s.texte}`.match(RE_REF) || []).find((r) => lireReference(r)) || refs[0]) : refs[0];
 
-  if (fini) return <FinPriere {...{ refs, id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
+  if (fini) return <FinPriere {...{ versetBas, refs, id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
 
   return (
     <div class="prier-plein ps" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
@@ -222,7 +222,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
               </div>
               <button class="ps-cadre__fleche" onClick={() => setOuvertTexte(!ouvertTexte)} aria-expanded={ouvertTexte} aria-label={ouvertTexte ? 'Réduire le texte' : 'Voir tout le texte'}><Icone nom="chevron" taille={22} /></button>
             </section>
-            {refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
+            {versetBas ? <VersetBas v={versetBas} /> : refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
             <a class="ps-sujets-bandeau" href="#/priere/journal?nouveau=1" onClick={fermer}>
               <Icone nom="priere" taille={30} />
               <span><b>Mes sujets de prière</b><small>Ajoute tes sujets pour cette prière.</small></span>
@@ -233,7 +233,8 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
         )}
         {onglet === 'versets' && (
           <section class="ps-liste">
-            {refs.length ? refs.map((r) => <CarteCitation reference={r} />) : <p class="ps-vide">Aucun verset n'est cité dans cette prière.</p>}
+            {versetBas && <VersetBas v={versetBas} />}
+            {refs.length ? refs.map((r) => <CarteCitation reference={r} />) : !versetBas && <p class="ps-vide">Aucun verset n'est cité dans cette prière.</p>}
           </section>
         )}
         {onglet === 'notes' && (
@@ -256,8 +257,18 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   );
 }
 
+// Le verset du jour, tel qu'écrit dans la fiche (texte et référence donnés tels quels).
+function VersetBas({ v }) {
+  return (
+    <blockquote class="passage-cite">
+      <p>« {v.texte} »</p>
+      <span class="passage-cite__ref"><Icone nom="bible" taille={16} /> {v.reference}</span>
+    </blockquote>
+  );
+}
+
 // Fin de prière, d'après la maquette : merci, mes sujets, que faire ensuite.
-function FinPriere({ refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer }) {
+function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer }) {
   const [tousSujets, setTousSujets] = useState(false);
   return (
     <div class="prier-plein ps ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
@@ -286,7 +297,7 @@ function FinPriere({ refs = [], id, titre, sujets, fermer, suivant, partage, pri
           {(tousSujets ? sujets : sujets.slice(0, 3)).map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
         </ul>
         {sujets.length > 3 && <button class="ps-fin-tous" onClick={() => setTousSujets(!tousSujets)}>{tousSujets ? 'Voir moins' : `Voir les ${sujets.length} sujets priés`}</button>}
-        {refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
+        {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
         {finExtra}
         <div class="ps-fin-tuiles">
           <a href="#/priere/journal?nouveau=1" onClick={fermer}><img src="/assets/maquette/ic-journal.webp" alt="" /><b>Écrire mes notes spirituelles</b></a>

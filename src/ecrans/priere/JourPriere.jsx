@@ -1,0 +1,86 @@
+import { useState, useEffect } from 'preact/hooks';
+import { Icone } from '../../composants/Icone.jsx';
+import { TexteRefs } from '../../composants/TexteRefs.jsx';
+import { lireReference } from '../../bible/references.js';
+import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
+import { PlanTheme, PassageCite, useHauteurEntete } from './Priere.jsx';
+import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, theme, chargerJour, sujetsDe } from '../../donnees/priereDuJour.js';
+import { useSignal } from '../../outils/signal.js';
+import { aiPrie } from '../../donnees/priere.js';
+
+const IMAGE = '/assets/priere/mains-levees.webp';
+// « Passage : Galates 2.16-21 ; 3.11 (Habacuc 2.4) » : on ne montre sous forme de carte que les passages qui se lisent seuls.
+const passagesLisibles = (p) => p.split(';').map((x) => x.replace(/\(.*?\)/g, '').trim()).filter((x) => x && lireReference(x));
+
+// La fiche d'un jour de « Prier comme Paul » : côté Enseignement (thème, passage, introduction) et côté Prière (points, déclaration, verset).
+export function JourPriere({ n, guide }) {
+  const num = n === 'aujourdhui' || !n ? numeroDuJour() || 1 : Number(n);
+  const t = theme(num);
+  const [j, setJ] = useState(null);
+  const [priere, setPriere] = useState(null);
+  useHauteurEntete();
+  useEffect(() => { setJ(null); setPriere(null); let actif = true; chargerJour(num).then((x) => actif && setJ(x)).catch(() => {}); return () => { actif = false; }; }, [num]);
+  useEffect(() => { if (guide && j) setPriere({ rythme: 60, avecVoix: true }); }, [j]);
+  if (!t) return <div class="page"><p class="ligne__desc">Cette fiche n'existe pas.</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>;
+  if (num > Math.max(1, joursEcoules())) return (
+    <div class="page"><p class="ligne__desc">Cette fiche sera disponible le {dateDuJour(num)}, à minuit (heure de Douala).</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>);
+  if (!j) return <div class="page"><p class="verset__attente">Chargement de la prière du jour…</p></div>;
+  const sujets = sujetsDe(j), nbPoints = sujets.length, minutes = j.temps.reduce((a, x) => a + x.minutes, 0);
+  const lisibles = passagesLisibles(j.passage);
+  const suivantOk = num < DERNIER_JOUR && num + 1 <= joursEcoules();
+  const appel = `${j.temps.length} temps, ${nbPoints} points, environ ${minutes} minutes. Un point s'affiche à la fois : prie-le à voix haute si tu peux, avec tes propres mots.`;
+  const allerA = (a) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const fin = <section class="carte bloc jp-fin"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>;
+  return (
+    <div class="page theme-page">
+      <div class="theme-hero">
+        <img src={IMAGE} alt="" />
+        <div class="theme-hero__texte"><span class="pastille pastille--or">Prier comme Paul · Jour {j.jour} sur {DERNIER_JOUR}</span><h2>{j.titre}</h2></div>
+      </div>
+      <PlanTheme etapes={[['t-comprendre', 'Enseignement'], ['t-prier', 'Prière']]} />
+      <section id="t-comprendre" class="theme-etape">
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Enseignement</h2>
+        <div class="carte bloc theme-etape__corps">
+          <p class="theme-etape__intertitre">Passage du jour : <TexteRefs texte={j.passage} /></p>
+          <p>{j.introduction}</p>
+          {lisibles.map((r) => <PassageCite reference={r} />)}
+        </div>
+      </section>
+      <section id="t-prier" class="theme-etape">
+        <DemarrerPriere sujets={sujets} ouvrir={setPriere} appel={appel} />
+        <section class="carte bloc jp-fin" style="margin-top:12px"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>
+        <blockquote class="passage-cite" style="margin-top:12px"><p class="theme-etape__intertitre" style="margin-top:0">Verset à garder en tête</p><p>« {j.verset.texte} »</p><span class="passage-cite__ref"><Icone nom="bible" taille={16} /> {j.verset.reference}</span></blockquote>
+      </section>
+      {suivantOk && <a class="carte ligne theme-suivant" href={'#/priere/jour/' + (num + 1)}>
+        <span class="ligne__icone"><Icone nom="priere" /></span>
+        <span class="ligne__corps"><span class="pastille pastille--mini">Jour suivant</span><span class="ligne__titre" style="display:block">Jour {num + 1} · {theme(num + 1).titre}</span></span>
+        <Icone nom="chevron" taille={20} />
+      </a>}
+      <a class="lien theme-page__retour" href="#/priere/jours">Voir tous les jours</a>
+      {priere && <PrierPlein id={'paul-' + j.jour} cle={'paul-' + j.jour} titre={'Jour ' + j.jour + ' · ' + j.titre} sujets={sujets} rythme={priere.rythme} avecVoix={priere.avecVoix}
+        appel={appel} versetBas={j.verset} finExtra={fin} fermer={() => setPriere(null)} retour="Revenir à la fiche du jour"
+        partage={{ titre: j.titre, chemin: 'priere/jour/' + j.jour, texte: `Prier comme Paul, jour ${j.jour} : ${j.titre}\n${j.passage}` }} />}
+    </div>
+  );
+}
+
+// Les jours du parcours : ceux déjà ouverts se relisent, les autres s'ouvrent à leur date.
+export function JoursPriere() {
+  const ecoule = joursEcoules(), auj = numeroDuJour();
+  const faits = useSignal(aiPrie);
+  return (
+    <div class="page">
+      <h2 class="titre-section">Prier comme Paul · Mois 1</h2>
+      <p class="ligne__desc" style="margin:-4px 4px 10px">{avantLeDebut() ? `Le parcours commence le ${dateDuJour(1)}.` : 'Une fiche par jour. À minuit, la suivante remplace celle de la veille.'}</p>
+      <div class="liste">{THEMES.map((x) => {
+        const ouvert = x.jour <= Math.max(1, ecoule) && !(avantLeDebut() && x.jour > 1), fait = (faits['paul-' + x.jour] || []).length > 0;
+        return (
+          <a class={'carte ligne' + (x.jour === auj ? ' theme--maintenant' : '')} href={ouvert ? '#/priere/jour/' + x.jour : undefined} style={ouvert ? '' : 'opacity:.55'} aria-disabled={!ouvert}>
+            <span class="ligne__icone" style="font-weight:700">{x.jour}</span>
+            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}{x.jour === auj && <span class="pastille pastille--or pastille--mini">Aujourd'hui</span>}</span>
+              <span class="ligne__desc">{x.passage} · {ouvert ? (fait ? 'Déjà priée' : dateDuJour(x.jour)) : 'Dès le ' + dateDuJour(x.jour)}</span></span>
+            {ouvert && <Icone nom="chevron" taille={20} />}
+          </a>); })}</div>
+    </div>
+  );
+}

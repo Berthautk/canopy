@@ -25,9 +25,10 @@ import { MiniLecteur, MiniVoix } from './composants/Audio.jsx';
 import { Priere, ThemePriere, BesoinPriere } from './ecrans/priere/Priere.jsx';
 import { BESOINS } from './donnees/besoins.js';
 import { Journal } from './ecrans/priere/Journal.jsx';
-import { Veille } from './ecrans/priere/Veille.jsx';
 import { Jeune } from './ecrans/priere/Jeune.jsx';
 import { Nuit } from './ecrans/priere/Nuit.jsx';
+import { JourPriere, JoursPriere } from './ecrans/priere/JourPriere.jsx';
+import { theme as themePaul } from './donnees/priereDuJour.js';
 import { Fidelite } from './ecrans/Fidelite.jsx';
 import { PriereSurMesure } from './ecrans/priere/Mesure.jsx';
 import { SortieAvantFin } from './composants/SortieAvantFin.jsx';
@@ -114,6 +115,8 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return 'Nuit de prière';
   if (a === 'priere' && b === 'maintenant') return 'Prier maintenant';
   if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
+  if (a === 'priere' && b === 'jour') return c === 'aujourdhui' || !c ? 'Prière du jour' : (themePaul(Number(c)) ? 'Jour ' + c : 'Prière du jour');
+  if (a === 'priere' && b === 'jours') return 'Prier comme Paul';
   if (a === 'priere' && b === 'theme') return PRIERES.find((x) => x.id === c)?.nom_court ?? PRIERES.find((x) => x.id === c)?.titre ?? 'Prière';
   if (a === 'priere' && b === 'veille') return VEILLES.find((x) => x.id === 'veille-' + c)?.titre ?? 'Prier';
   if (a === 'priere' && b === 'combat') return 'Combat spirituel';
@@ -166,7 +169,7 @@ function Ecran({ r }) {
   if (a === 'jouer') return ({ 'quiz-du-jour': <QuizDuJour />, themes: <QuizThemes theme={c} niveau={d} />, complete: <CompleteVerset />,
     'qui-suis-je': <QuiSuisJe />, ordre: <Ordre id={c} />, duel: <Duel />, badges: <Badges />, chemin: c ? <NiveauChemin id={c} /> : <CheminFoi />, defi: <DefiDuJour />, memoriser: <Memoriser />,
     petits: c === 'alphabet' ? <Alphabet /> : c === 'compter' ? <Compter /> : c === 'trouver' ? <Trouver /> : c === 'mot' ? <CompleteMot /> : <PetitsAccueil />, course: <Course />, tribunal: <Tribunal />, pelerin: <Pelerin />, bloc: <BlocJeux id={c} /> })[b] ?? <Jouer />;
-  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : b === 'veille' ? <Veille id={c} guide={r.params.guide === '1'} /> : b === 'combat' ? <FicheCombat id={c} guide={r.params.guide === '1'} /> : b === 'besoin' ? <BesoinPriere id={c} /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <Veille id={(veilleDuMoment() || VEILLES[0]).id.replace('veille-', '')} /> : <Priere />;
+  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' ? <FicheCombat id={c} guide={r.params.guide === '1'} /> : b === 'besoin' ? <BesoinPriere id={c} /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements id={c} />;
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
   if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;

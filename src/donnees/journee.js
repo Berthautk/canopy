@@ -4,7 +4,7 @@ import { signal } from '../outils/signal.js';
 import { lectures } from './lectures.js';
 import { parcours } from './priere.js';
 import { versetDuJour, NIVEAUX, suiteDuNiveau, lienDe } from './contenu.js';
-import { besoinDeLaSemaine, prieresDu, BESOINS } from './besoins.js';
+import { themeDuJour, numeroDuJour } from './priereDuJour.js';
 import { lireReference, ecrireReference } from '../bible/references.js';
 import { cheminMontrer } from '../composants/Verset.jsx';
 
@@ -32,11 +32,11 @@ export function pasDuJour() {
   const N = NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
   const suite = suiteDuNiveau(N), lecon = suite.find((x) => !estFaitNiveau(x, lus, p));
   const fait = suite.filter((x) => estFaitNiveau(x, lus, p)).length;
-  const priere = prieresDu(besoinDeLaSemaine())[0] || prieresDu(BESOINS[new Date().getDay() % BESOINS.length])[0];
+  const tp = themeDuJour();
   const ref = lireReference(versetDuJour());
   const pas = [
     ref && ['verset', '#/' + cheminMontrer(ref), 'bible', 'Le verset du jour', ecrireReference(ref)],
-    priere && ['priere', '#/priere/theme/' + priere.id, 'priere', 'Ma prière', priere.nom_court || priere.titre],
+    tp && ['priere', '#/priere/jour/aujourdhui', 'priere', 'Ma prière', 'Jour ' + (numeroDuJour() || 1) + ' · ' + tp.titre],
     lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
   ].filter(Boolean);
   return { pas, niveau: N, fait, total: suite.length };
