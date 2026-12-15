@@ -216,7 +216,7 @@ export function Parametres() {
           <div class="param-bloc__titre"><span class="ligne__icone"><Icone nom="donnees" /></span> Données et confidentialité</div>
           <p class="ligne__desc">Ton profil, ton journal, tes notes et tes réponses restent sur ce téléphone et ne sont jamais envoyés.
             {persistant === true && ' Stockage protégé contre l\'effacement automatique.'}</p>
-          <p class="ligne__desc" style="margin-top:8px"><b>Compter ma visite</b> : Yeshaya compte, sans nom, sans contact et sans identifiant, combien de personnes l'utilisent, quelles rubriques sont ouvertes et combien de personnes sont connectées en ce moment. Cela aide à améliorer l'application et à prier pour ses utilisateurs.</p>
+          <p class="ligne__desc" style="margin-top:8px"><b>Compter ma visite</b> : Yeshaya compte, sans nom ni contact (avec seulement un nombre aléatoire propre à ton téléphone, sans lien avec toi), combien de personnes l'utilisent, quelles rubriques sont ouvertes et combien de personnes sont connectées en ce moment. Cela aide à améliorer l'application et à prier pour ses utilisateurs.</p>
           <Segments libelle="Compter ma visite" options={[['oui', 'Oui'], ['non', 'Non']]} valeur={r.compterVisite === false ? 'non' : 'oui'} surChoix={(v) => choisirComptage(v === 'oui')} />
           <a class="lien" href="#/confidentialite" style="display:inline-block;margin-top:8px">Lire la politique de confidentialité</a>
         </div>

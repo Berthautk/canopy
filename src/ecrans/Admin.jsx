@@ -30,6 +30,11 @@ const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/
 const AUTRES_NOMS = { mesure: 'Prière sur mesure', priere: 'Prière sur mesure', nuit: 'Nuit de prière', jeune: 'Jeûne', enseignement: 'Enseignement', plan: 'Bible en un an' };
 const nomDe = (liste, id) => (liste || []).find((x) => propre(x.id) === id)?.titre || AUTRES_NOMS[id] || (liste && liste.length > 5 && id.length > 12 ? '(contenu retiré) ' + id : id);
 const NOMS_ACTIVITE = { nuit: 'Nuits de prière', priere: 'Prières sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', plan: 'Bible en un an' };
+const NOMS_RUBRIQUES = { 'priere-jour': 'Prière du jour (Prier comme Paul)', 'priere-jours': 'Prier comme Paul : tous les jours', 'priere-evangelisation': 'Prière : Évangélisation', 'priere-nuit': 'Nuit de prière', 'priere-jeune': 'Jeûne',
+  'priere-journal': 'Mon journal de prière', 'priere-pour-quelqu-un': 'Prier pour un proche', 'priere-proche': 'Prier pour un proche', 'priere-theme': 'Prière : fiche d\'évangélisation', 'priere-demander': 'Demander la prière', 'bible-livres': 'Bible : livres', 'bible-lire': 'Bible : lecture',
+  'bible-plan': 'Bible en un an', 'bible-sujets': 'Bible : versets par sujet', 'bible-meditation': 'Méditation', 'grandir-enseignement': 'Enseignements (lecture)', 'grandir-enseignements': 'Enseignements (liste)', 'grandir-niveau': 'Enseignements : niveaux',
+  'grandir-nouveau-converti': 'Nouveau converti', 'grandir-decouvrir-jesus': 'Découvrir Jésus', 'evangeliser-outil': 'Évangéliser : outils', 'evangeliser-approche': 'Évangéliser : approches', 'evangeliser-article': 'Évangéliser : articles' };
+const nomRubrique = (k) => NOMS_RUBRIQUES[k] || k.replace(/-/g, ' › ');
 const nombre = (n) => n.toLocaleString('fr-FR');
 
 function CetAppareil() {
@@ -118,6 +123,8 @@ export function Admin() {
     if (su) { l.push('', 'SUIVI DES NOUVEAUX CONVERTIS'); ligne('Suivis créés', su.crees); ligne('Convertis reliés', su.rejoints); ligne('Nouveaux suivis (7 j)', su.nouveaux7); ligne('Suivis actifs (14 j)', su.actifs14); ligne('Suivis endormis (30 j)', su.endormis); ligne('Codes jamais utilisés (3 j+)', su.attenteCode); ligne('Rendez-vous à venir', su.rdvAVenir); ligne('Thèmes du carnet remplis', su.carnets); }
     const ct = parCle('commence');
     if (ct.length) { l.push('', 'COMMENCER ET FINIR'); for (const [k, n] of ct) { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; ligne(NOMS_ACTIVITE[k] || k, `${f} terminés sur ${n} commencés (${Math.round((f / n) * 100)} %)`); } }
+    if (pr?.uniques) { l.push('', 'PERSONNES DIFFÉRENTES (un téléphone = une personne)'); ligne('En ce moment', pr.uniques.maintenant); ligne('24 dernières heures', pr.uniques.h24); ligne('7 derniers jours', pr.uniques.j7); ligne('30 derniers jours', pr.uniques.j30); ligne('Depuis le début du comptage par téléphone', pr.uniques.tous); }
+    if (parCle('rubrique').length) { l.push('', 'RUBRIQUES LES PLUS OUVERTES'); for (const [k, n] of parCle('rubrique').slice(0, 25)) ligne(nomRubrique(k), n); }
     l.push('', 'OÙ VONT LES UTILISATEURS (ouvertures)'); for (const [k, n] of sections) ligne(SECTIONS[k], n);
     for (const [t, libelle, liste] of TYPES) { const x = parType(t, liste); if (!x.length) continue; l.push('', libelle.toUpperCase()); for (const [k, n] of x.slice(0, 15)) ligne(t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % atteint' : nomDe(liste, k), n); }
     l.push('', 'DEMANDES DE PRIÈRE : ' + (etat.requetes || []).filter((r) => !r.lu).length + ' nouvelle(s) sur ' + (etat.requetes || []).length + ' (contenu non inclus dans ce rapport)');
@@ -146,14 +153,23 @@ export function Admin() {
       {etat.presence && <section class="carte bloc admin__moment">
         <h3>En ce moment</h3>
         <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
+        {etat.presence.uniques && <div class="admin__uniques">
+          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
+          <p class="admin__ligne"><span>Téléphones comptés depuis le début de ce nouveau comptage</span><b>{nombre(etat.presence.uniques.tous)}</b></p>
+          <p class="ligne__desc">Un téléphone = une personne. Le comptage par téléphone commence à la mise en ligne de cette version : les chiffres montent à mesure que les téléphones se mettent à jour.</p>
+        </div>}
         <p class="ligne__desc">Aujourd'hui : pointe de <b>{nombre(etat.presence.pointeAujourdhui)}</b> connectés en même temps · <b>{nombre(etat.presence.minutesAujourdhui)}</b> minutes passées dans l'application.</p>
         {etat.presence.parHeure.length > 0 && <div class="admin__jours admin__heures" title="Pointe de connectés, heure par heure (UTC)">{etat.presence.parHeure.map((h) => <span title={`${(+h.h + 1) % 24} h (Cameroun) : pointe ${h.pointe}`} style={{ height: Math.max(6, (h.pointe / Math.max(1, ...etat.presence.parHeure.map((x) => x.pointe))) * 100) + '%' }} />)}</div>}
-        <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>
+        {etat.presence.parHeure.length > 0 && <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>}
       </section>}
       {etat.debut && <section class="carte bloc"><h3>Depuis le début</h3>
         <p class="admin__ligne"><span>Téléphones qui ont ouvert Yeshaya</span><b>{nombre(etat.debut.appareils)}</b></p>
         {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
       </section>}
+      {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Rubriques les plus ouvertes</h3>
+        {parCle('rubrique').slice(0, 25).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
       <div class="admin__actions carte bloc">
         <h3>Envoyer ce rapport</h3>
         <p class="ligne__desc">Tout ce que tu vois ici, en un seul texte, pour me l'envoyer sans captures.</p>
