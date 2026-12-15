@@ -85,5 +85,5 @@ export function pointSansRefs(texte, passage) {
   return { texte: t.replace(/\s+([.!?])$/, '$1').trim(), refs: [...new Set(groupes.flatMap((g) => lireRefs(g, passages)))] };
 }
 
-// Les points d'une fiche, un par carte : [{ texte, refs, phase }]. « Temps k · titre (x min) ».
-export const sujetsDe = (j) => j.temps.flatMap((t, k) => t.points.map((p) => ({ ...pointSansRefs(p, j.passage), phase: `Temps ${k + 1} · ${t.titre} (${t.minutes} min)` })));
+// Les points d'une fiche, un par carte : [{ texte, refs, phase }]. « Temps k · titre » (sans durée).
+export const sujetsDe = (j) => j.temps.flatMap((t, k) => t.points.map((p) => ({ ...pointSansRefs(p, j.passage), phase: `Temps ${k + 1} · ${t.titre}` })));
