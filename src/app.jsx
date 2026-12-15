@@ -28,7 +28,7 @@ import { Journal } from './ecrans/priere/Journal.jsx';
 import { Jeune } from './ecrans/priere/Jeune.jsx';
 import { Nuit } from './ecrans/priere/Nuit.jsx';
 import { JourPriere, JoursPriere } from './ecrans/priere/JourPriere.jsx';
-import { theme as themePaul } from './donnees/priereDuJour.js';
+import { theme as themePaul, dateLongue } from './donnees/priereDuJour.js';
 import { Fidelite } from './ecrans/Fidelite.jsx';
 import { PriereSurMesure } from './ecrans/priere/Mesure.jsx';
 import { SortieAvantFin } from './composants/SortieAvantFin.jsx';
@@ -115,7 +115,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return 'Nuit de prière';
   if (a === 'priere' && b === 'maintenant') return 'Prier maintenant';
   if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
-  if (a === 'priere' && b === 'jour') return c === 'aujourdhui' || !c ? 'Prière du jour' : (themePaul(Number(c)) ? 'Jour ' + c : 'Prière du jour');
+  if (a === 'priere' && b === 'jour') return c === 'aujourdhui' || !c ? 'Prière du jour' : (themePaul(Number(c)) ? dateLongue(Number(c)) : 'Prière du jour');
   if (a === 'priere' && b === 'jours') return 'Prier comme Paul';
   if (a === 'priere' && b === 'theme') return PRIERES.find((x) => x.id === c)?.nom_court ?? PRIERES.find((x) => x.id === c)?.titre ?? 'Prière';
   if (a === 'priere' && b === 'veille') return VEILLES.find((x) => x.id === 'veille-' + c)?.titre ?? 'Prier';

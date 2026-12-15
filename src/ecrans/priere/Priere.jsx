@@ -11,7 +11,7 @@ import { SujetsACocher, blocsSujets } from './Veille.jsx';
 import { SerieDeVeilles, SemaineDePriere, PrierEnsemble, MesDernieresNotes } from './Veille.jsx';
 import { lireEnCours } from '../../donnees/veilleEnCours.js';
 import { statistiques } from '../../donnees/priere.js';
-import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, DERNIER_JOUR } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue } from '../../donnees/priereDuJour.js';
 import { CYCLE_VEILLES } from '../../donnees/contenu.js';
 import { jourDuCycle } from '../../donnees/veilles.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
@@ -124,15 +124,15 @@ function CartePriereDuJour() {
       <div class="mq-pm mq-pm--photo">
         <img class="mq-pm__plein" src="/assets/priere/mains-levees.webp" alt="" />
         <div class="mq-pm__texte">
-          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> Prier comme Paul</span><span class="mq-pm__heure"><Icone nom="horloge" taille={16} /> Jour {avant ? 1 : n} sur {DERNIER_JOUR}</span></span>
-          <small>{avant ? 'Commence le ' + dateDuJour(1) + ' :' : 'Thème du jour :'}</small>
+          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> Prier comme Paul</span><span class="mq-pm__heure"><Icone nom="horloge" taille={16} /> {avant ? 'Dès le ' + dateDuJour(1) : dateLongue(n)}</span></span>
+          <small>Thème du jour :</small>
           <h2>{t.titre}</h2>
           <a class="mq-bouton mq-bouton--gauche" href={avant ? '#/priere/jours' : '#/priere/jour/aujourdhui'}><Icone nom="lecture" taille={20} /> {avant ? 'Voir le parcours' : 'Commencer'}</a>
         </div>
       </div>
       <nav class="mq-autres" aria-label="Autres moments de prière">
         <b>Aussi :</b>
-        <a href="#/priere/jours">Les 30 jours</a><a href="#/priere/nuit">Nuit de prière</a>
+        <a href="#/priere/jours">Tous les jours</a><a href="#/priere/nuit">Nuit de prière</a>
       </nav>
     </section>
   );

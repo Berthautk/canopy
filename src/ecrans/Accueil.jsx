@@ -18,7 +18,7 @@ import { prochainParcours } from './grandir/NouveauConverti.jsx';
 import { CartePlanJour } from './bible/Plan.jsx';
 import { versetDuJour, veilleDuMoment, enseignementDuJour, meditationDuJour, ENSEIGNEMENTS, CYCLE_VEILLES, NIVEAUX, suiteDuNiveau, lienDe } from '../donnees/contenu.js';
 import { jourDuCycle } from '../donnees/veilles.js';
-import { themeDuJour, numeroDuJour, avantLeDebut, DERNIER_JOUR } from '../donnees/priereDuJour.js';
+import { themeDuJour, numeroDuJour, dateLongue } from '../donnees/priereDuJour.js';
 import { themeDeLaSemaine } from '../donnees/nuit.js';
 import { pourLaSemaine } from '../donnees/suggestions.js';
 import { orizon, jourCourant } from '../donnees/orizon.js';
@@ -35,7 +35,7 @@ import { BESOINS, besoinDeLaSemaine, prieresDu } from '../donnees/besoins.js';
 
 // Quatre grandes portes, une par pilier de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
 const TUILES = [
-  ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const t = themeDuJour(); return t ? `Jour ${numeroDuJour() || 1} · ${t.titre}` : 'Prière du jour, nuit de prière'; }],
+  ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const t = themeDuJour(); return t ? `${dateLongue(numeroDuJour() || 1)} · ${t.titre}` : 'Prière du jour, nuit de prière'; }],
   ['#/bible', 'bible-ouverte-table', 'Lire la Bible', 'Lire, écouter, méditer, même sans internet'],
   ['#/grandir', 'grandir-groupe-manguier', 'Les enseignements', 'Pour t\'affermir, niveau après niveau'],
   ['#/evangeliser', 'partager-conversation-boutique', 'Accompagner', 'Suivre un nouveau converti, parler de Jésus avec amour'],
@@ -203,7 +203,7 @@ export function BanniereNiveaux() {
     return <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} etiquette="Enseignement du jour" badge={n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min · ' + n.nom : n.nom} />;
   }).filter(Boolean);
   const tp = themeDuJour();
-  if (tp) diapos.unshift(<Diapo lien="#/priere/jour/aujourdhui" image="/assets/priere/mains-levees.webp" etiquette="Prière du jour" badge={avantLeDebut() ? 'Dès le 15 décembre' : `Jour ${numeroDuJour()} sur ${DERNIER_JOUR}`} titre={tp.titre} texte={tp.passage + ' · Prier comme Paul'} />);
+  if (tp) diapos.unshift(<Diapo lien="#/priere/jour/aujourdhui" image="/assets/priere/mains-levees.webp" etiquette="Prière du jour" badge={dateLongue(numeroDuJour() || 1)} titre={tp.titre} texte={tp.passage + ' · Prier comme Paul'} />);
   if (diapos.length < 2) return null;
   return <Carrousel diapos={diapos} delai={6000} etiquette="Prière et enseignements du jour" />;
 }

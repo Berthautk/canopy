@@ -24,6 +24,8 @@ export const avantLeDebut = (t = Date.now()) => jourDouala(t) < debutJ;
 export const joursEcoules = (t = Date.now()) => jourDouala(t) - debutJ + 1;
 export const dateDuJour = (n) => new Date(Date.parse(DEBUT + 'T12:00:00Z') + (n - 1) * 864e5).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
 
+export const dateLongue = (n) => { const d = dateDuJour(n); return d.charAt(0).toUpperCase() + d.slice(1); };   // « Mardi 15 décembre »
+export const jourDuMois = (n) => new Date(Date.parse(DEBUT + 'T12:00:00Z') + (n - 1) * 864e5).getUTCDate();
 export const theme = (n) => THEMES.find((x) => x.jour === n) || null;
 export const themeDuJour = (t = Date.now()) => theme(numeroDuJour(t) || 1);
 
