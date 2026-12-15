@@ -79,7 +79,24 @@ const SIMPLES = [
     ['confid', 'cadenas', 'Confidentialité', 'confidentialite'],
   ]],
 ];
-const SIMPLE = Object.fromEntries(SIMPLES.flatMap(([, l]) => l).map((x) => [x[0], x]));
+// Rubriques importantes qui n'étaient pas visibles : elles ouvrent directement leur espace, à côté d'« Accompagner ».
+const RACCOURCIS = [
+  ['jeux', 'jeu', 'Jeux', 'jouer'],
+  ['ecouter', 'casque', 'Écouter', 'ecouter'],
+  ['vaincre', 'drapeau', 'Vaincre en 90 jours', 'orizon'],
+  ['outils', 'cible', 'Outils de disciple', 'disciple'],
+  ['plan', 'calendrier', 'Plan Bible 1 an', 'bible/plan'],
+  ['meditation', 'ampoule', 'Méditation', 'bible/meditation'],
+  ['jeune', 'lune', 'Jeûne', 'priere/jeune'],
+  ['proche', 'groupe', 'Prier pour un proche', 'priere/pour-quelqu-un'],
+  ['equilibre', 'balance', 'Mon équilibre', 'equilibre'],
+  ['fidelite', 'flamme', 'Ma fidélité', 'fidelite'],
+  ['islam', 'bible', 'Comprendre l\'islam', 'islam'],
+];
+// Une couleur douce par tuile, pour s'y repérer d'un coup d'œil.
+const TEINTES = { accueil: '#d9a21b', priere: '#2f8f83', bible: '#3b6fd4', grandir: '#7a56c9', evangeliser: '#e0663a', jeux: '#e0803a', ecouter: '#3aa0c9', vaincre: '#d94f5c', outils: '#4f9a52', plan: '#3b6fd4', meditation: '#d9a21b', jeune: '#6a5acd', proche: '#d9638f', equilibre: '#2f8f83', fidelite: '#e0663a', islam: '#8a6d3b',
+  temoignages: '#3aa0c9', annonces: '#d9a21b', nouveautes: '#e0663a', disciples: '#7a56c9', journal: '#2f8f83', demander: '#d9638f', favoris: '#d9a21b', telephone: '#3b6fd4', espace: '#4f9a52', reglages: '#7a8794', partager: '#3b6fd4', ecrire: '#25a244', apropos: '#7a8794', confid: '#7a8794' };
+const SIMPLE = Object.fromEntries([...SIMPLES.flatMap(([, l]) => l), ...RACCOURCIS].map((x) => [x[0], x]));
 const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
 const CLE = 'yeshaya:barre-du-bas';
 // Les quatre onglets sont les mêmes pour tout le monde (on peut s'entraider et s'expliquer plus facilement).
@@ -128,7 +145,7 @@ function Plus({ ouvert, fermer }) {
     if (id === 'partager') { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; }
     ouvrirRoute(RUBRIQUES[id] ? RUBRIQUES[id].route : SIMPLE[id][3]);
   };
-  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} onClick={() => choisir(id)}><span class="plus-grille__ic"><Glyphe nom={ic} taille={24} /></span><span>{l}</span></button>; };
+  const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} style={{ '--t-el': TEINTES[id] || '#7a8794' }} onClick={() => choisir(id)}><span class="plus-grille__ic"><Glyphe nom={ic} taille={24} /></span><span>{l}</span></button>; };
   const horsBarre = Object.keys(RUBRIQUES).filter((id) => !b.includes(id));
   return (
     <>
@@ -140,7 +157,7 @@ function Plus({ ouvert, fermer }) {
           <button class="plus-feuille__fermer" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
         </div>
         <div class="plus-grille">
-          {horsBarre.length > 0 && <><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3>{horsBarre.map((id) => <Case id={id} />)}</>}
+          {<><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3>{horsBarre.map((id) => <Case id={id} />)}{RACCOURCIS.map((x) => <Case id={x[0]} />)}</>}
           {SIMPLES.map(([g, l]) => { const v = l.filter((x) => (x[0] !== 'disciples' || lireDisciples().length > 0) && (!edit || (!b.includes(x[0]) && x[3] && !/^https?:/.test(x[3])))); return v.length ? <><h3>{g}</h3>{v.map((x) => <Case id={x[0]} />)}</> : null; })}
         </div>
       </div>
