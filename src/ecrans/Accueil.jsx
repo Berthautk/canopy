@@ -240,33 +240,40 @@ function Reprendre({ reprendre }) {
   return null;
 }
 
-// « De l'équipe » : la publication à la une, sinon la plus récente. Elle reste pour tout le monde, même après l'avoir ouverte,
-// jusqu'à sa date de fin (réglée dans l'espace administrateur), ou jusqu'à ce qu'elle soit retirée ou remplacée.
+// « De l'équipe » : toutes les publications actives (témoignages et annonces) défilent toutes seules, une après l'autre, en boucle.
+// La publication à la une passe en premier, puis les plus récentes. Elles restent jusqu'à leur date de fin (réglée dans l'espace
+// administrateur), ou jusqu'à ce qu'elles soient retirées.
+function CartePub({ p }) {
+  const g = GENRES[p.genre] || GENRES.annonce;
+  const vignette = p.video ? miniatureYouTube(p.video) : p.images?.[0] ? urlMedia(p.images[0]) : null;
+  const extrait = String(p.texte || '').replace(/\*\*/g, '').split('\n').find((l) => l.trim()) || '';
+  return (
+    <a class="mq-equipe__carte" href={'#/' + g.route + '/' + p.id}>
+      <span class="mq-equipe__image">
+        {vignette ? <img src={vignette} alt="" loading="lazy" /> : <img src="/assets/photos/partager-temoignage-arbre.webp" alt="" loading="lazy" />}
+        {(p.video || p.audio) && <span class="mq-equipe__lire"><Icone nom="lecture" taille={20} /></span>}
+      </span>
+      <span class="mq-equipe__txt">
+        <span class="mq-puce">{g.un}</span>
+        <b>{p.titre}</b>
+        {extrait && <small>{extrait}</small>}
+      </span>
+      <Icone nom="chevron" taille={20} />
+    </a>
+  );
+}
 function DeLEquipe() {
   const liste = useSignal(publications);
   useEffect(() => { chargerPublications(); }, []);
   const maintenant = new Date().toISOString(), jour = maintenant.slice(0, 10);
   const visibles = liste.filter((x) => (!x.date || x.date <= maintenant) && (!x.fin || x.fin >= maintenant || (x.fin.length === 10 && x.fin >= jour)));
-  const p = visibles.find((x) => x.epingle) || [...visibles].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))[0];
-  if (!p) return null;
-  const g = GENRES[p.genre] || GENRES.annonce;
-  const vignette = p.video ? miniatureYouTube(p.video) : p.images?.[0] ? urlMedia(p.images[0]) : null;
-  const extrait = String(p.texte || '').replace(/\*\*/g, '').split('\n').find((l) => l.trim()) || '';
+  const recentes = [...visibles].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  const ordre = [...recentes.filter((x) => x.epingle), ...recentes.filter((x) => !x.epingle)];
+  if (!ordre.length) return null;
   return (
     <section class="mq-equipe">
-      <h2 class="mq-titre">De l'équipe</h2>
-      <a class="mq-equipe__carte" href={'#/' + g.route + '/' + p.id}>
-        <span class="mq-equipe__image">
-          {vignette ? <img src={vignette} alt="" loading="lazy" /> : <img src="/assets/photos/partager-temoignage-arbre.webp" alt="" loading="lazy" />}
-          {(p.video || p.audio) && <span class="mq-equipe__lire"><Icone nom="lecture" taille={20} /></span>}
-        </span>
-        <span class="mq-equipe__txt">
-          <span class="mq-puce">{g.un}</span>
-          <b>{p.titre}</b>
-          {extrait && <small>{extrait}</small>}
-        </span>
-        <Icone nom="chevron" taille={20} />
-      </a>
+      <div class="mq-equipe__entete"><h2 class="mq-titre">De l'équipe</h2><a href="#/nouveautes">Tout voir ›</a></div>
+      <Carrousel diapos={ordre.map((p) => <CartePub p={p} />)} delai={6000} etiquette="Publications de l'équipe" />
     </section>
   );
 }
