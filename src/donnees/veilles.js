@@ -83,13 +83,13 @@ export function veilleDuJour(veille, cycle, d = new Date(), taille = 'complet', 
   return { ...veille, phases, proclamations, verset: jour?.versets?.[veille.id.replace('veille-', '')] || veille.verset, jourCycle: jour, taille };
 }
 
-// Nombre de sujets d'une veille, pour annoncer la durée avant de commencer.
+// Nombre de sujets d'une prière, pour annoncer la durée avant de commencer.
 export const nombreDeSujets = (v) => v.phases.reduce((s, p) => s + p.sujets.length, 0) + (v.proclamations || []).length;
 
-// Les 7 jours de la semaine en cours, avec ceux où la personne a prié (au moins une veille).
+// Les 7 jours de la semaine en cours, avec ceux où la personne a prié (au moins une prière).
 export function semaineEnCours(aiPrie, d = new Date()) {
   const lundi = new Date(d); lundi.setHours(0, 0, 0, 0); lundi.setDate(lundi.getDate() - (jourDuCycle(d) - 1));
-  const cles = new Set(Object.entries(aiPrie || {}).filter(([k]) => k.startsWith('veille-')).flatMap(([, dates]) => dates.map((x) => new Date(x).toDateString())));
+  const cles = new Set(Object.entries(aiPrie || {}).filter(([k]) => k.startsWith('paul-')).flatMap(([, dates]) => dates.map((x) => new Date(x).toDateString())));
   return Array.from({ length: 7 }, (_, i) => {
     const j = new Date(lundi); j.setDate(lundi.getDate() + i);
     return { numero: i + 1, date: j, prie: cles.has(j.toDateString()), aujourdhui: j.toDateString() === d.toDateString(), futur: j > d && j.toDateString() !== d.toDateString() };
@@ -99,9 +99,9 @@ export function semaineEnCours(aiPrie, d = new Date()) {
 // ----- Combien de fois, et combien de jours de suite -----
 const jourCle = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
-// Les jours (AAAA-MM-JJ) où la personne a prié au moins une veille, du plus récent au plus ancien.
+// Les jours (AAAA-MM-JJ) où la personne a prié au moins une prière, du plus récent au plus ancien.
 export function joursPries(aiPrie) {
-  const s = new Set(Object.entries(aiPrie || {}).filter(([k]) => k.startsWith('veille-')).flatMap(([, ds]) => ds.map((x) => jourCle(new Date(x)))));
+  const s = new Set(Object.entries(aiPrie || {}).filter(([k]) => k.startsWith('paul-')).flatMap(([, ds]) => ds.map((x) => jourCle(new Date(x)))));
   return [...s].sort().reverse();
 }
 
@@ -127,7 +127,7 @@ export function meilleureSerie(aiPrie) {
 
 // Une phrase d'encouragement qui dit la vérité, sans culpabiliser.
 export function phraseDeSerie({ serie, enDanger }, totalFois) {
-  if (!totalFois) return "Ta première veille t'attend. Un petit pas suffit pour commencer : choisis « Court ».";
+  if (!totalFois) return "Ta première prière t'attend. Un petit pas suffit pour commencer.";
   if (enDanger) return `Tu as prié ${serie} jour${serie > 1 ? 's' : ''} de suite. Prie aujourd'hui pour garder ta série.`;
   if (serie >= 30) return `${serie} jours de suite. Tu es devenu un veilleur fidèle.`;
   if (serie >= 7) return `${serie} jours de suite. Une semaine entière : continue.`;

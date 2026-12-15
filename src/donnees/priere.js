@@ -2,6 +2,7 @@
 import { get, set, del } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 import { compter } from './mesure.js';
+import { PRIERES } from './contenu.js';
 
 const CLE_JOURNAL = 'yeshaya:journal';       // [{ id, titre, detail, date, exaucee: null | { date, temoignage } }]
 const CLE_PRIE = 'yeshaya:j-ai-prie';         // { themeId: [dates ISO] }
@@ -25,8 +26,21 @@ async function remettreAZero() {
   } catch {}
 }
 
+// À chaque ouverture : on enlève les progrès gardés pour des prières qui n'existent plus.
+function nettoyerProgres() {
+  try {
+    localStorage.removeItem('yeshaya:veille-en-cours');
+    const bons = new Set(PRIERES.map((p) => p.id));
+    for (const k of Object.keys(localStorage)) {
+      const m = k.match(/^yeshaya:progres:priere:(.+)$/);
+      if (m && (/^(veille|combat|besoin)/.test(m[1]) || (/^priere-/.test(m[1]) && !bons.has(m[1])))) localStorage.removeItem(k);
+    }
+  } catch {}
+}
+
 export async function chargerPriere() {
   await remettreAZero();
+  nettoyerProgres();
   try {
     journal.valeur = (await get(CLE_JOURNAL)) || [];
     aiPrie.valeur = (await get(CLE_PRIE)) || {};

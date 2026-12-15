@@ -4,6 +4,7 @@
 // Ce qui ne part jamais : nom, profil, journal de prière, notes, adresse, pays, identifiant d'appareil.
 // En plus : un battement par minute tant que l'application est ouverte à l'écran (« personnes connectées en ce moment »).
 // Hors ligne, les compteurs attendent sur le téléphone et partent au retour d'internet.
+import { numeroDuJour } from './priereDuJour.js';
 import { get, set, del } from 'idb-keyval';
 import { reglages, modifierReglages } from './reglages.js';
 
@@ -87,8 +88,9 @@ export function compterPage(segments) {
   const [a, b, c] = segments;
   if (!a) return;
   compter('ouverture', a);
-  const contenus = { 'grandir/enseignement': 'enseignement', 'priere/veille': 'veille', 'priere/theme': 'theme-priere', 'priere/combat': 'combat',
+  const contenus = { 'grandir/enseignement': 'enseignement', 'priere/theme': 'theme-priere',
     'evangeliser/outil': 'outil', 'evangeliser/approche': 'approche', 'evangeliser/article': 'article', 'evangeliser/dialogue': 'dialogue' };
+  if (a === 'priere' && b === 'jour' && c) { const n = c === 'aujourdhui' ? numeroDuJour() : +c; if (n) compter('priere-du-jour', 'paul-' + n); return; }
   const t = contenus[a + '/' + b];
   if (t && c) compter(t, c);
   else if (a === 'grandir' && (b === 'nouveau-converti' || b === 'decouvrir-jesus')) compter('parcours', b + (c ? '-' + c : ''));

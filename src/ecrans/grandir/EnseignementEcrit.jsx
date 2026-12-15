@@ -16,7 +16,7 @@ import { marquerOuvert, marquerLu, retenirPartie, lectures } from '../../donnees
 import { avancer, terminer } from '../../donnees/activites.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 import { useSignal } from '../../outils/signal.js';
-import { PRIERES, COMBAT, VEILLES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
+import { PRIERES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
 import { listeObjectifs } from '../../outils/typographie.js';
 
 // Le niveau qui contient cet enseignement, son numéro (ENS3) et l'enseignement suivant dans la suite du niveau.
@@ -370,7 +370,7 @@ function PrieresLiees({ liens }) {
     if (type === 'jeune') return { titre: 'Mon rythme de jeûne', image: '/assets/photos/grandir-notes-lampe.webp', lien: '#/priere/jeune', desc: 'Choisir mon jour de jeûne, les programmes, comment jeûner sans danger' };
     if (type === 'pq') return { titre: 'Prier pour un proche', image: '/assets/priere/priere-pour-un-malade.webp', lien: '#/priere/pour-quelqu-un', desc: 'Programmes de prière et de jeûne pour un malade, un foyer, un enfant prodigue, un emploi, un examen' };
     if (type === 'enseignement') { const e = ENSEIGNEMENTS.find((x) => x.id === id); return e && { titre: e.titre, image: e.image, lien: '#/grandir/enseignement/' + id, desc: "L'enseignement suivant" }; }
-    const x = type === 'theme' ? PRIERES.find((p) => p.id === id) : type === 'combat' ? COMBAT.find((c) => c.id === id) : VEILLES.find((v) => v.id === 'veille-' + id);
+    const x = type === 'theme' ? PRIERES.find((p) => p.id === id) : null;
     return x && { titre: x.titre, image: x.image, lien: `#/priere/${type}/${id}?guide=1` };
   }).filter(Boolean);
   if (!items.length) return null;

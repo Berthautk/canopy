@@ -781,3 +781,9 @@
 .theme-hero:has(.jp-titre-fixe)::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 90px; z-index: 0; background: linear-gradient(to bottom, rgba(10, 19, 34, .65), transparent); }
 
 .mq-acces__ico { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(#FBE08A, #F2B722); color: #172B49; }
+
+/* Carte « Reprendre » : petite croix pour la fermer */
+.mq-reprendre-boite { position: relative; }
+.mq-reprendre-boite .mq-reprendre { padding-right: 34px; }
+.mq-reprendre__x { position: absolute; top: 6px; right: 6px; width: 28px; height: 28px; border-radius: 50%; border: 0; background: rgba(23, 43, 73, .08); color: var(--titre); display: grid; place-items: center; cursor: pointer; padding: 0; }
+.mq-reprendre__x:hover, .mq-reprendre__x:focus-visible { background: rgba(23, 43, 73, .18); }

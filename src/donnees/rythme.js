@@ -92,9 +92,9 @@ export function fichierCalendrier(r) {
 
 // Rappels prêts à ajouter (l'utilisateur choisit ensuite l'heure, les jours et la durée).
 export const MODELES_RAPPEL = [
-  { cle: 'aube', libelle: "Prière de l'aube", activite: 'priere', heure: '05:00', minutes: 30, lien: '#/priere/veille/aube' },
-  { cle: 'midi', libelle: 'Prière de midi', activite: 'priere', heure: '12:30', minutes: 15, lien: '#/priere/veille/midi' },
-  { cle: 'soir', libelle: 'Prière du soir', activite: 'priere', heure: '21:00', minutes: 20, lien: '#/priere/veille/soir' },
+  { cle: 'aube', libelle: "Prière de l'aube", activite: 'priere', heure: '05:00', minutes: 30, lien: '#/priere/jour/aujourdhui' },
+  { cle: 'midi', libelle: 'Prière de midi', activite: 'priere', heure: '12:30', minutes: 15, lien: '#/priere/jour/aujourdhui' },
+  { cle: 'soir', libelle: 'Prière du soir', activite: 'priere', heure: '21:00', minutes: 20, lien: '#/priere/jour/aujourdhui' },
   { cle: 'parole', libelle: 'Lecture de la Bible', activite: 'parole', heure: '06:00', minutes: 20, lien: '#/bible' },
   { cle: 'meditation', libelle: 'Méditation', activite: 'meditation', heure: '21:30', minutes: 10, lien: '#/bible/meditation' },
   { cle: 'enseignement', libelle: 'Écouter un enseignement', activite: 'enseignement', heure: '19:00', minutes: 30, lien: '#/grandir' },
