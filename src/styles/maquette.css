@@ -847,3 +847,27 @@
 .livre__nom { flex: 1; min-width: 0; font-weight: 700; }
 .grille-chapitres .pastille-chapitre { border-radius: 14px; font-weight: 700; }
 .nuit__semaine > .pastille { width: fit-content; max-width: 100%; justify-self: start; align-self: start; }
+
+/* Lecture de la Bible épurée (16 déc.) : une seule bande en haut, comme dans les Bibles sur téléphone.
+   Le logo s'efface pendant la lecture ; la bande devient le lecteur quand la voix lit. */
+.entete--lecture .entete__ligne { display: none; }
+.sous-titre--lecture { height: 54px; padding: 0 8px; }
+.sous-titre--lecteur { position: relative; gap: 4px; background: linear-gradient(#0B5A54, #084A45); }
+.rond--plat { background: transparent; }
+.lecteur-bible__jouer { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 0; display: grid; place-items: center;
+  background: linear-gradient(#FBE08A, #F2B722); color: #142340; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.lecteur-bible__ref { flex: 1; min-width: 0; height: 36px; padding: 0 6px; border: 0; background: transparent; color: #F7C948;
+  font: inherit; font-weight: 700; font-size: 1.05rem; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lecteur-bible__vitesse { flex: none; min-width: 46px; height: 32px; padding: 0 8px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.45);
+  background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.lecteur-bible__menu { position: absolute; top: calc(100% + 6px); left: 8px; right: 8px; z-index: 30; display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  padding: 12px; border-radius: 14px; background: var(--surface); color: var(--texte); border: 1px solid var(--bord); box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+/* Barre d'avancement : un simple fil sous la bande, sans texte. */
+.lecture__barre { height: 22px; padding: 0 12px; border-bottom: 0; }
+.lecture__barre input[type='range'] { height: 22px; }
+.lecture__barre input[type='range']::-webkit-slider-runnable-track { height: 3px; }
+.lecture__barre input[type='range']::-webkit-slider-thumb { width: 14px; height: 14px; margin-top: -5.5px; border-width: 2px; }
+.lecture__barre input[type='range']::-moz-range-track, .lecture__barre input[type='range']::-moz-range-progress { height: 3px; }
+.lecture__barre input[type='range']::-moz-range-thumb { width: 12px; height: 12px; border-width: 2px; }
+/* Verset lu : un fond doux, sans cadre épais. */
+.lecture .v[data-voix-actif='oui'] { outline: 0; background: rgba(247, 201, 72, .13); border-radius: 8px; box-shadow: -8px 0 0 rgba(247, 201, 72, .13), 8px 0 0 rgba(247, 201, 72, .13); }

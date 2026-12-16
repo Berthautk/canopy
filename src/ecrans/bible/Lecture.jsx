@@ -10,8 +10,8 @@ import { annotations, COULEURS, surligner, basculerFavori, ecrireNote, memoriser
 import { useSignal } from '../../outils/signal.js';
 import { partager, copier, partagerImageVerset } from '../../outils/partage.js';
 import { aller, remplacer, retourVers } from '../../outils/routeur.js';
-import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
-import { lireAVoixHaute, voix, pauseVoix } from '../../audio/voix.js';
+import { useVoixActive } from '../../composants/Ecouter.jsx';
+import { lireAVoixHaute, voix, pauseVoix, arreterVoix, decrireVoix, positionVoix, reprendreDepuisMemoire } from '../../audio/voix.js';
 import { plan, basculerLu, etapesPortee, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
 
@@ -131,12 +131,24 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       version, livre: livre?.nom || '', c, prec: !!p, suiv: !!s,
       ouvrirVersions: () => setVersions(true), ouvrirPassage: () => setChoix(true), chercher: () => aller('bible/recherche'),
       allerPrec: () => p && aller(`bible/lire/${p[0]}/${p[1]}`), allerSuiv: () => s && aller(`bible/lire/${s[0]}/${s[1]}`),
+      // Écoute : la bande du haut devient le lecteur (comme dans les Bibles sur téléphone), rien ne s'ajoute dans le texte.
+      ecoute: !!chap && langue === 'fr' && version === 'LSG', idVoix: `bible-${code}-${c}`,
+      ecouter: () => {
+        const id = `bible-${code}-${c}`, b = blocsLectureRef.current;
+        if (positionVoix(id)) reprendreDepuisMemoire(id, b);
+        else lireAVoixHaute(id, b, document.documentElement.scrollTop > 200 ? versetVisible() || 0 : 0);
+        decrireVoix(location.hash, ecrireReference({ code, c }));
+      },
+      refVoix: (i) => { const ab = livre ? livre.abr[0][0].toUpperCase() + livre.abr[0].slice(1) : ''; return i > 0 ? `${ab} ${c}:${i}` : ecrireReference({ code, c }); },
+      montrerVerset: (i) => document.querySelector(`.lecture [data-voix="${i}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }),
     };
-  }, [code, c, version]);
+  }, [code, c, version, !!chap]);
   useEffect(() => () => { barreLecture.valeur = null; }, []);
+  // On quitte ce chapitre sans avoir lancé l'écoute « de fond » : la voix se tait.
+  useEffect(() => () => { if (voix.valeur.id === `bible-${code}-${c}` && !voix.valeur.fond) arreterVoix(); }, [code, c]);
 
   // Ouvert depuis le plan de lecture avec « Écouter » : la lecture démarre seule.
-  useEffect(() => { if (chap && ecouter) setTimeout(() => lireAVoixHaute(`bible-${code}-${c}`, [{ texte: ecrireReference({ code, c }) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))]), 300); }, [chap]);
+  useEffect(() => { if (chap && ecouter) setTimeout(() => { lireAVoixHaute(`bible-${code}-${c}`, [{ texte: ecrireReference({ code, c }) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))]); decrireVoix(location.hash, ecrireReference({ code, c })); }, 300); }, [chap]);
   useEffect(() => {        // aller au verset demandé
     if (chap && vise) {
       const el = document.getElementById('v' + vise);
@@ -203,18 +215,11 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         <button class="revenir-passage" onClick={revenir}><Icone nom="precedent" taille={16} /> Revenir à {ecrireReference({ code: retourA.code, c: retourA.c, v: retourA.v || undefined })}</button>
       )}
       <div class="lecture__barre">
-        <span>{ecrireReference({ code, c })}</span>
         <input type="range" min="0" max="1000" value={Math.round(ratio * 1000)} style={{ '--pct': ratio * 100 + '%' }}
-          aria-label="Avancer ou reculer dans le chapitre" onInput={glisserBarre} onChange={lacherBarre} />
-        <span>{Math.round(ratio * 100)} %</span>
+          aria-label={'Avancer ou reculer dans le chapitre : ' + Math.round(ratio * 100) + ' %'} onInput={glisserBarre} onChange={lacherBarre} />
       </div>
       <article class="page lecture__texte" lang={langue}>
         {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> {portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture · jour ' + portee.slice(5) : 'Plan de lecture · jour ' + bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}
-        {chap && langue === 'fr' && version === 'LSG' && <BarreEcoute id={`bible-${code}-${c}`} titre={'Écouter ' + ecrireReference({ code, c })} blocs={blocsLecture} />}
-        {chap && <details class="lecture__options-det"><summary class="lien">Options d'écoute : chapitres enchaînés, en boucle</summary><div class="lecture__options">
-          <button class={'puce' + (rg.enchainerBible !== false ? ' puce--active' : '')} aria-pressed={rg.enchainerBible !== false} onClick={() => modifierReglages({ enchainerBible: rg.enchainerBible === false })}>⏭ Enchaîner les chapitres : {rg.enchainerBible !== false ? 'oui' : 'non'}</button>
-          <button class={'puce' + (rg.boucleBible ? ' puce--active' : '')} aria-pressed={!!rg.boucleBible} onClick={() => modifierReglages({ boucleBible: !rg.boucleBible })}>🔁 En boucle : {rg.boucleBible ? 'oui' : 'non'}</button>
-        </div></details>}
         <h2 class="lecture__titre">{ecrireReference({ code, c })}</h2>
         {erreur && <p class="verset__erreur">{erreur}</p>}
         {!chap && !erreur && <p class="verset__attente">Chargement…</p>}
@@ -268,7 +273,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
           <div class="actions-verset__boutons">
             {vx.id === `bible-${code}-${c}` && vx.lecture
               ? <button onClick={() => { pauseVoix(); setSels([]); }}><Icone nom="pause" /><span>Pause</span></button>
-              : <button onClick={() => { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, Math.min(...sels)); setSels([]); }}><Icone nom="lecture" /><span>Lire d'ici</span></button>}
+              : <button onClick={() => { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, Math.min(...sels)); decrireVoix(location.hash, ecrireReference({ code, c })); setSels([]); }}><Icone nom="lecture" /><span>Lire d'ici</span></button>}
             <button onClick={() => setPalette(!palette)}><Icone nom="surligner" /><span>Surligner</span></button>
             <button onClick={() => { basculerFavori(cles, !tousFavoris); notifier(tousFavoris ? 'Retiré des favoris' : sels.length > 1 ? sels.length + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); }} class={tousFavoris ? 'actif' : ''}>
               <Icone nom="coeur" /><span>Favori</span></button>
