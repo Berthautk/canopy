@@ -112,13 +112,15 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const [choix, setChoix] = useState(false);       // sélecteur de livre/chapitre ouvert
   const [pile, setPile] = useState(lirePile);
   const [palette, setPalette] = useState(false);
+  const [plusActions, setPlusActions] = useState(false);   // colonne des autres actions du verset
+  useEffect(() => { if (!sels.length) { setPlusActions(false); setPalette(false); } }, [sels.length]);
   const [note, setNote] = useState(null);          // texte de la note en cours d'édition
   const notes = useSignal(annotations);
   const appui = useRef(null);
   const va = useVoixActive(`bible-${code}-${c}`);
 
   useEffect(() => {
-    let actif = true; setChap(null); setErreur(null); setSels([]); setNote(null); setPile(lirePile());
+    let actif = true; setChap(null); setErreur(null); setSels([]); setNote(null); setPlusActions(false); setPile(lirePile());
     chargerLivre(code, version).then((l) => { if (!actif) return; setChap(l.chapitres[c - 1]); memoriserPosition(code, c, vise || null); })
       .catch(() => actif && setErreur('Ce livre n\'est pas encore sur ton téléphone. Connecte-toi une fois à Internet ou télécharge la Bible.'));
     return () => { actif = false; };
@@ -257,36 +259,37 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         </>}
       </article>
 
-      {sel && note === null && (
-        <div class="actions-verset" role="toolbar" aria-label={'Actions pour ' + refSel}>
-          <div class="actions-verset__ref">{refSel}{sels.length > 1 && <span class="pastille pastille--or" style="margin-left:6px">{sels.length} versets</span>}<button onClick={() => setSels([])} aria-label="Fermer"><Icone nom="fermer" taille={18} /></button></div>
-          {sels.length === 1 && <p class="ligne__desc" style="margin:0 0 6px">Touche d'autres versets pour les ajouter à la sélection.</p>}
-          {palette && (
-            <div class="palette">
-              {Object.entries(COULEURS).map(([nom, coul]) => (
-                <button style={{ background: coul }} aria-label={'Surligner en ' + nom} aria-pressed={cles.every((k) => notes[k]?.couleur === nom)}
-                  onClick={() => { surligner(cles, nom); setPalette(false); setSels([]); notifier(sels.length > 1 ? sels.length + ' versets surlignés' : 'Verset surligné'); }} />
-              ))}
-              {cles.some((k) => notes[k]?.couleur) && <button class="palette__effacer" onClick={() => { surligner(cles, null); setPalette(false); }}>Effacer</button>}
-            </div>
-          )}
-          <div class="actions-verset__boutons">
-            {vx.id === `bible-${code}-${c}` && vx.lecture
-              ? <button onClick={() => { pauseVoix(); setSels([]); }}><Icone nom="pause" /><span>Pause</span></button>
-              : <button onClick={() => { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, Math.min(...sels)); decrireVoix(location.hash, ecrireReference({ code, c })); setSels([]); }}><Icone nom="lecture" /><span>Lire d'ici</span></button>}
-            <button onClick={() => setPalette(!palette)}><Icone nom="surligner" /><span>Surligner</span></button>
-            <button onClick={() => { basculerFavori(cles, !tousFavoris); notifier(tousFavoris ? 'Retiré des favoris' : sels.length > 1 ? sels.length + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); }} class={tousFavoris ? 'actif' : ''}>
-              <Icone nom="coeur" /><span>Favori</span></button>
-            {sels.length === 1 && <button onClick={() => setNote(a.note || '')}><Icone nom="note" /><span>Note</span></button>}
-            <button onClick={async () => notifier((await copier(`« ${texteSel} » — ${refSel} (LSG)`)) ? 'Verset copié' : 'Copie impossible')}>
-              <Icone nom="copier" /><span>Copier</span></button>
-            <button onClick={() => partager({ titre: refSel, texte: `« ${texteSel} » — ${refSel} (LSG)`, chemin: `bible/lire/${code}/${c}/${sel}` })}>
-              <Icone nom="partager" /><span>Partager</span></button>
-            <button onClick={async () => { const r = await partagerImageVerset({ texte: texteSel, reference: refSel }); if (r === 'telecharge') notifier('Image enregistrée'); }}><Icone nom="appareil" /><span>Image</span></button>
-            <a href={`#/montrer/${code}/${c}/${plages[0][0]}${plages.length === 1 && plages[0][1] > plages[0][0] ? '-' + plages[0][1] : ''}`}><Icone nom="agrandir" /><span>Montrer</span></a>
-          </div>
+      {sel && note === null && <>
+        {/* Verset touché : la bande du haut devient la barre d'actions (comme dans les Bibles sur téléphone). La flèche déroule les autres actions. */}
+        <div class="bande-verset" role="toolbar" aria-label={'Actions pour ' + refSel}>
+          <button class="rond rond--haut rond--plat" onClick={() => { setSels([]); setPalette(false); setPlusActions(false); }} aria-label="Fermer"><Icone nom="verifie" taille={22} /></button>
+          <span class="bande-verset__ref">{refSel}{sels.length > 1 && <b class="bande-verset__nb">{sels.length}</b>}</span>
+          {vx.id === `bible-${code}-${c}` && vx.lecture
+            ? <button class="rond rond--haut rond--plat" onClick={() => { pauseVoix(); setSels([]); }} aria-label="Pause"><Icone nom="pause" taille={21} /></button>
+            : <button class="rond rond--haut rond--plat" onClick={() => { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, Math.min(...sels)); decrireVoix(location.hash, ecrireReference({ code, c })); setSels([]); }} aria-label="Lire d'ici à voix haute"><Icone nom="son" taille={21} /></button>}
+          <button class={'rond rond--haut rond--plat' + (tousFavoris ? ' bande-verset--actif' : '')} onClick={() => { basculerFavori(cles, !tousFavoris); notifier(tousFavoris ? 'Retiré des favoris' : sels.length > 1 ? sels.length + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); }} aria-label="Favori"><Icone nom="coeur" taille={21} /></button>
+          <button class="rond rond--haut rond--plat" onClick={async () => notifier((await copier(`« ${texteSel} » — ${refSel} (LSG)`)) ? 'Verset copié' : 'Copie impossible')} aria-label="Copier"><Icone nom="copier" taille={21} /></button>
+          <button class="rond rond--haut rond--plat" onClick={() => partager({ titre: refSel, texte: `« ${texteSel} » — ${refSel} (LSG)`, chemin: `bible/lire/${code}/${c}/${sel}` })} aria-label="Partager"><Icone nom="partager" taille={21} /></button>
+          <button class={'rond rond--haut rond--plat bande-verset__deroule' + (plusActions ? ' bande-verset__deroule--ouvert' : '')} onClick={() => { setPlusActions(!plusActions); setPalette(false); }} aria-label="Autres actions" aria-expanded={plusActions}><Icone nom="chevron" taille={22} /></button>
         </div>
-      )}
+        {plusActions && (
+          <div class="colonne-verset" role="menu" aria-label="Autres actions">
+            <button role="menuitem" class={palette ? 'actif' : ''} onClick={() => setPalette(!palette)}><Icone nom="surligner" /><span>Surligner</span></button>
+            {sels.length === 1 && <button role="menuitem" onClick={() => { setPlusActions(false); setNote(a.note || ''); }}><Icone nom="note" /><span>Note</span></button>}
+            <button role="menuitem" onClick={async () => { setPlusActions(false); const r = await partagerImageVerset({ texte: texteSel, reference: refSel }); if (r === 'telecharge') notifier('Image enregistrée'); }}><Icone nom="appareil" /><span>Image</span></button>
+            <a role="menuitem" href={`#/montrer/${code}/${c}/${plages[0][0]}${plages.length === 1 && plages[0][1] > plages[0][0] ? '-' + plages[0][1] : ''}`}><Icone nom="agrandir" /><span>Montrer</span></a>
+          </div>
+        )}
+        {palette && (
+          <div class="palette palette--haut">
+            {Object.entries(COULEURS).map(([nom, coul]) => (
+              <button style={{ background: coul }} aria-label={'Surligner en ' + nom} aria-pressed={cles.every((k) => notes[k]?.couleur === nom)}
+                onClick={() => { surligner(cles, nom); setPalette(false); setPlusActions(false); setSels([]); notifier(sels.length > 1 ? sels.length + ' versets surlignés' : 'Verset surligné'); }} />
+            ))}
+            {cles.some((k) => notes[k]?.couleur) && <button class="palette__effacer" onClick={() => { surligner(cles, null); setPalette(false); }}>Effacer</button>}
+          </div>
+        )}
+      </>}
 
       {sel && note !== null && (
         <div class="actions-verset note-edition">

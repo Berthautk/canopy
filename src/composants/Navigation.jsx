@@ -125,7 +125,7 @@ const Glyphe = ({ nom, taille = 22 }) => nom === 'whatsapp'
     ? <svg width={taille} height={taille} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5h.01M12 12h.01M12 19h.01" /></svg>
     : <Icone nom={nom} taille={taille} />;
 
-function ouvrirRoute(r, ancre) {
+export function ouvrirRoute(r, ancre) {
   viaOnglet();
   if (/^https?:/.test(r)) { open(r, '_blank', 'noopener'); return; }
   const h = '#/' + r;
@@ -169,7 +169,9 @@ export function BarreOnglets({ actif }) {
   const [plus, setPlus] = useState(false);
   const pile = useRef(null), ligne = useRef(null), feuille = useRef(null), glisse = useRef(0);
   const onglet = RUBRIQUES[actif] ? actif : null;
-  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && RUBRIQUES[onglet];
+  // Pendant la lecture de la Bible, la petite barre se range dans la bande du haut (menu ⋮) : le texte respire.
+  const lectureBible = r.segments[0] === 'bible' && r.segments[1] === 'lire';
+  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && !lectureBible && RUBRIQUES[onglet];
   const sub = t ? rubriqueDe(r.chemin, onglet) : null;
   // Rubrique allumée : celle de la page, sinon la première (page d'accueil de l'onglet).
   const allumee = sub ? sub[0] : t ? t.subs[0][0] : null;

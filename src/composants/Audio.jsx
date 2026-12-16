@@ -5,6 +5,7 @@ import { telecharges, enCours, telecharger, supprimer } from '../audio/telecharg
 import { voix, pauseVoix, reprendreVoix, arreterVoix, sauterVoix } from '../audio/voix.js';
 import { useSignal } from '../outils/signal.js';
 import { route } from '../outils/routeur.js';
+import { barreLecture } from './barreLecture.js';
 
 // Bouton « Télécharger » / progression / « Hors ligne » pour une piste.
 export function BoutonTelecharger({ piste, compact }) {
@@ -66,8 +67,9 @@ export function MiniLecteur() {
 
 // Mini-barre de la lecture à voix haute : reste visible quand on change de rubrique, ramène à l'enseignement.
 export function MiniVoix() {
-  const v = useSignal(voix), l = useSignal(lecteur);
+  const v = useSignal(voix), l = useSignal(lecteur), bl = useSignal(barreLecture);
   if (!v.id || !v.fond || l.piste) return null;
+  if (bl && bl.idVoix === v.id) return null;   // sur la page du chapitre lu, le lecteur est déjà dans la bande du haut
   return (
     <div class="mini-lecteur mini-lecteur--voix" role="region" aria-label="Lecture à voix haute">
       <a class="mini-lecteur__info" href={v.lien || '#/'}>
