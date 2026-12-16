@@ -21,7 +21,12 @@ export const provenance = signal(lireProvenance());
 const fixerProvenance = (v) => { provenance.valeur = v; try { v ? sessionStorage.setItem('yeshaya:provenance', JSON.stringify(v)) : sessionStorage.removeItem('yeshaya:provenance'); } catch {} };
 const titrePage = () => {
   const t = document.querySelector('.page h2, .sous-titre h1');
-  return (t?.textContent || '').trim().slice(0, 60);
+  if (!t) return '';
+  // Un retour à la ligne compte comme une espace (« Ma journée<br>avec Dieu ») ; la durée affichée à côté n'est pas le titre.
+  const c = t.cloneNode(true);
+  c.querySelectorAll('br').forEach((b) => b.replaceWith(' '));
+  c.querySelectorAll('.mq-duree').forEach((x) => x.remove());
+  return (c.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
 };
 // Remet la page à la position où on l'avait laissée (le contenu peut arriver un peu après).
 const restaurer = (y) => {

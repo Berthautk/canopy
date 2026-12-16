@@ -1,3 +1,4 @@
+import { Banniere } from '../../composants/Banniere.jsx';
 import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { lireReference, ecrireReference, simplifier } from '../../bible/references.js';
@@ -83,6 +84,7 @@ export function Recherche({ q: qInitial = '' }) {
 
   return (
     <div class="page">
+      <Banniere image="/assets/photos/bible-surligner.webp" titre="Rechercher dans la Bible" sous="Un mot, un thème ou une référence." retour="bible" />
       <form class="barre-recherche barre-recherche--active" onSubmit={valider} role="search">
         <Icone nom="recherche" taille={20} />
         <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} autoFocus={!qInitial}

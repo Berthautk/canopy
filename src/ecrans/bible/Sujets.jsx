@@ -1,3 +1,4 @@
+import { Banniere } from '../../composants/Banniere.jsx';
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
@@ -12,10 +13,7 @@ export function Sujets({ id }) {
   if (sujet) {
     return (
       <div class="page">
-        <div class="bandeau-titre">
-          <img src={sujet.image} alt="" />
-          <div><h2>{sujet.titre}</h2><p>{sujet.description}</p></div>
-        </div>
+        <Banniere image={sujet.image} titre={sujet.titre} sous={sujet.description} retour="bible/sujets" />
         <p class="sujet__compte"><Icone nom="bible" taille={18} /> {sujet.versets.length} versets</p>
         <div class="liste">{sujet.versets.map((r) => <CarteCitation reference={r} />)}</div>
       </div>
@@ -26,10 +24,7 @@ export function Sujets({ id }) {
   const visibles = SUJETS.filter((s) => !f || simplifier(s.titre + ' ' + s.description).includes(f));
   return (
     <div class="page">
-      <div class="bandeau-titre">
-        <img src="/assets/personnages/homme-en-priere.webp" alt="" />
-        <div><h2>Versets par sujet</h2><p>Des promesses de la Bible pour chaque situation de la vie.</p></div>
-      </div>
+      <Banniere image="/assets/photos/plus-lecture-banc.webp" titre="Versets par sujet" sous="Des promesses de la Bible pour chaque situation de la vie." retour="bible" />
       <div class="barre-recherche">
         <Icone nom="recherche" taille={20} />
         <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)}

@@ -826,3 +826,23 @@
 .mq-equipe .carrousel { margin: 0 -12px; }
 .mq-equipe .carrousel__case { padding: 2px 12px 4px; }
 .mq-equipe .mq-equipe__carte { min-height: 112px; }
+
+/* ---------- Barre du bas : icônes de la planche du 16 déc. ----------
+   Chaque icône est posée sur une petite tuile blanche ; l'onglet actif a une tuile dorée. */
+.onglets { grid-template-columns: repeat(5, minmax(0, 1fr)); padding-top: 7px; }
+.onglet { gap: 3px; }
+.onglet__ic { width: 40px; height: 36px; border-radius: 11px; background: #fff; color: var(--bleu-nuit); box-shadow: 0 1px 3px rgba(0, 0, 0, .25); }
+.onglet__ic img { width: 30px; height: 30px; object-fit: contain; display: block; }
+.onglet[aria-current='page'] .onglet__ic { background: linear-gradient(#FBE08A, #F2B722); color: var(--bleu-nuit); box-shadow: 0 2px 8px rgba(242, 183, 34, .45); }
+.onglet[aria-current='page'] { color: #F7C948; font-weight: 700; }
+.onglet--plus { color: #C9D1DD; }
+.onglet--plus[aria-expanded='true'] { color: #F7C948; }
+.onglet--plus[aria-expanded='true'] .onglet__ic { background: linear-gradient(#FBE08A, #F2B722); }
+
+/* ---------- Pages Bible au nouveau style ---------- */
+.page-intro { margin: 0 2px 14px; font-size: 1rem; line-height: 1.55; color: var(--texte); }
+.grille-livres { gap: 10px; }
+.livre { justify-content: flex-start; gap: 10px; min-height: 58px; padding: 10px 12px; border-radius: 16px; }
+.livre__num { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(#FBE08A, #F2B722); color: #172B49; font-family: var(--police-titre); font-weight: 800; font-size: .78rem; }
+.livre__nom { flex: 1; min-width: 0; font-weight: 700; }
+.grille-chapitres .pastille-chapitre { border-radius: 14px; font-weight: 700; }

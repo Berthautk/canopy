@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { PrierPlein } from './PrierPlein.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
+import { PileCartes } from '../../composants/PileCartes.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { Accordeon } from '../../composants/Accordeon.jsx';
@@ -24,31 +25,17 @@ const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
 export function Nuit() {
   const [enCours, setEnCours] = useState(() => { const e = lire(); return e && Date.now() - e.depuis < 20 * 3600e3 ? e : null; });
-  const [vue, setVue] = useState(() => (enCours ? 'nuit' : lireVu() ? 'plan' : 'intro'));
+  const [vue, setVue] = useState(() => (enCours ? 'nuit' : 'plan'));
+  // L'introduction s'ouvre en cartes, une à la fois, par-dessus la page (la première fois, puis sur demande).
+  const [intro, setIntro] = useState(() => !enCours && !lireVu());
+  const finIntro = () => { try { localStorage.setItem('yeshaya:nuit-intro-vue', '1'); } catch {} setIntro(false); };
   const sauve = (v) => { setEnCours(v); ecrire(v); };
-  if (vue === 'intro') return <Introduction fin={() => { try { localStorage.setItem('yeshaya:nuit-intro-vue', '1'); } catch {} setVue('plan'); }} />;
   if (vue === 'nuit' && enCours) return <NuitEnCours etat={enCours} sauve={sauve} fin={() => { sauve(null); setVue('plan'); }} />;
-  return <Plan revoir={() => setVue('intro')} commencer={(e) => { sauve(e); setVue('nuit'); }} />;
-}
-
-// ---------- 1. Comprendre, par étapes ----------
-function Introduction({ fin }) {
-  const [n, setN] = useState(0);
-  const e = N.intro[n], derniere = n === N.intro.length - 1;
-  return (
-    <div class="page nuit">
-      <div class="progression progression--fine" style="margin-top:12px"><span style={{ width: ((n + 1) / N.intro.length) * 100 + '%' }} /></div>
-      <p class="quiz__compteur">{n + 1} sur {N.intro.length}</p>
-      <div class="nuit__tete"><Icone nom="lune" taille={34} /><h2>{e.titre}</h2></div>
-      <section class="carte bloc">{e.texte.map((t) => <p class="nuit__texte"><TexteRefs texte={t} /></p>)}</section>
-      <nav class="nav-phase" aria-label="Étapes">
-        <button class="nav-phase__bouton" disabled={n === 0} onClick={() => setN(n - 1)} style={n === 0 ? 'visibility:hidden' : ''}>
-          <Icone nom="precedent" taille={26} /><span><small>Retour à</small><b>{N.intro[n - 1]?.titre || ''}</b></span></button>
-        <button class="nav-phase__bouton nav-phase__bouton--suivant" onClick={() => (derniere ? fin() : setN(n + 1))}>
-          <Icone nom="chevron" taille={26} /><span><small>{derniere ? 'Terminer' : 'Suivant'}</small><b>{derniere ? 'Préparer ma nuit' : N.intro[n + 1].titre}</b></span></button>
-      </nav>
-    </div>
-  );
+  return <>
+    <Plan revoir={() => setIntro(true)} commencer={(e) => { sauve(e); setVue('nuit'); }} />
+    {intro && <PileCartes etiquette="Comprendre la nuit de prière" fermer={finIntro} terminer={finIntro} libelleFin="Préparer ma nuit"
+      cartes={N.intro.map((e, i) => ({ cle: 'intro-' + i, icone: 'lune', titre: e.titre, texte: e.texte }))} />}
+  </>;
 }
 
 // ---------- 2. Préparer la nuit ----------
@@ -61,7 +48,7 @@ function Plan({ revoir, commencer }) {
   const v = prochaineNuit(new Date());
   return (
     <div class="page nuit">
-      <Banniere image="/assets/photos/banniere-priere.webp" titre="Nuit de prière" sous="Veiller avec Dieu pendant que le monde dort." />
+      <Banniere image="/assets/photos/banniere-priere.webp" titre="Nuit de prière" sous="Veiller avec Dieu pendant que le monde dort." retour="priere" />
       <section class="carte bloc nuit__semaine">
         <span class="pastille pastille--or pastille--mini">Cette semaine</span>
         <h2>{nuit.phases.find((p) => p.id === 'theme').titre}</h2>
