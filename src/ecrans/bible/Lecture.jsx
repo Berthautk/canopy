@@ -182,6 +182,18 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     addEventListener('scroll', f, { passive: true }); return () => { clearTimeout(t); removeEventListener('scroll', f); };
   }, [chap, code, c]);
 
+  // Pendant l'écoute, le verset lu monte en douceur en haut de l'écran ; le suivant prend sa place. En pause, on défile librement.
+  useEffect(() => {
+    if (vx.id !== `bible-${code}-${c}` || !vx.lecture) return;
+    const t = setTimeout(() => {
+      const el = document.querySelector(`.lecture [data-voix="${vx.index}"]`); if (!el) return;
+      const haut = (document.querySelector('.entete')?.getBoundingClientRect().bottom || 0) + (document.querySelector('.lecture__barre')?.offsetHeight || 0) + 10;
+      const d = el.getBoundingClientRect().top - haut;
+      if (Math.abs(d) > 4) scrollBy({ top: d, behavior: 'smooth' });
+    }, 60);
+    return () => clearTimeout(t);
+  }, [vx.id, vx.index, vx.lecture, code, c]);
+
   // Fin de l'écoute : le chapitre est noté comme lu ; on enchaîne (plan : lecture suivante du jour ; sinon chapitre suivant), ou on relit en boucle.
   useEffect(() => {
     if (!(vx.id === `bible-${code}-${c}` && vx.termine)) return;
