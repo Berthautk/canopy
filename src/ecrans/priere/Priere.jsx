@@ -80,19 +80,21 @@ export function Priere({ section = null }) {
 
       </>}
       {section === 'journal' && <>
-      <h2 class="titre-section" id="p-journal">Mon journal et mes demandes</h2>
-      <a class="carte ligne journal-lien" href="#/priere/journal">
-        <span class="ligne__icone"><Icone nom="note" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mon journal de prière</span>
-          <span class="ligne__desc">{j.length ? `${enPriere} en prière · ${exaucees} exaucée${exaucees > 1 ? 's' : ''}` : 'Écris tes requêtes et note les réponses de Dieu.'}</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>
-      <a class="carte ligne journal-lien" href="#/priere/demander" style="margin-top:8px">
-        <span class="ligne__icone"><Icone nom="priere" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Demander la prière</span>
-          <span class="ligne__desc">Confie ton sujet à l'équipe de Yeshaya, nous prierons pour toi.</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>
+      <Banniere image="/assets/photos/prier-femme-bible-matin.webp" titre="Journal et demandes" sous="Ce que tu confies à Dieu, et ses réponses." retour="priere" />
+      <div class="liste" id="p-journal">
+        <a class="carte theme" href="#/priere/journal">
+          <img src="/assets/photos/grandir-notes-lampe.webp" alt="" loading="lazy" />
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mon journal de prière</span>
+            <span class="ligne__desc">{j.length ? `${enPriere} en prière · ${exaucees} exaucée${exaucees > 1 ? 's' : ''}` : 'Écris tes requêtes et note les réponses de Dieu.'}</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>
+        <a class="carte theme" href="#/priere/demander">
+          <img src="/assets/photos/prier-pour-un-ami.webp" alt="" loading="lazy" />
+          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Demander la prière</span>
+            <span class="ligne__desc">Confie ton sujet à l'équipe de Yeshaya, nous prierons pour toi.</span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>
+      </div>
       <MesDernieresNotes />
       <h2 class="titre-section">Ma vie de prière</h2>
       <SerieDeVeilles aiPrie={priees} />

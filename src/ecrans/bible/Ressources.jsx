@@ -1,3 +1,4 @@
+import { Banniere } from '../../composants/Banniere.jsx';
 import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { annotations, COULEURS } from '../../donnees/annotations.js';
@@ -36,6 +37,7 @@ export function Ressources() {
 
   return (
     <div class="page">
+      <Banniere image="/assets/photos/plus-bible-cahier.webp" titre="Mes favoris et notes" sous="Les versets que tu gardes et ce que tu en retiens." retour="bible" />
       <div class="onglets-internes" role="tablist">
         {ONGLETS.map(([id, libelle, icone]) => (
           <button role="tab" aria-selected={onglet === id} onClick={() => setOnglet(id)}>{libelle}<span class="onglets-internes__nb">{compte(id)}</span></button>

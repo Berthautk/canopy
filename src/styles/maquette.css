@@ -826,3 +826,67 @@
 .mq-equipe .carrousel { margin: 0 -12px; }
 .mq-equipe .carrousel__case { padding: 2px 12px 4px; }
 .mq-equipe .mq-equipe__carte { min-height: 112px; }
+
+/* ---------- Barre du bas : icônes de la planche du 16 déc. ----------
+   Chaque icône est posée sur une petite tuile blanche ; l'onglet actif a une tuile dorée. */
+.onglets { grid-template-columns: repeat(5, minmax(0, 1fr)); padding-top: 7px; }
+.onglet { gap: 3px; }
+.onglet__ic { width: 40px; height: 36px; border-radius: 11px; background: #fff; color: var(--bleu-nuit); box-shadow: 0 1px 3px rgba(0, 0, 0, .25); }
+.onglet__ic img { width: 30px; height: 30px; object-fit: contain; display: block; }
+.onglet[aria-current='page'] .onglet__ic { background: linear-gradient(#FBE08A, #F2B722); color: var(--bleu-nuit); box-shadow: 0 2px 8px rgba(242, 183, 34, .45); }
+.onglet[aria-current='page'] { color: #F7C948; font-weight: 700; }
+.onglet--plus { color: #C9D1DD; }
+.onglet--plus[aria-expanded='true'] { color: #F7C948; }
+.onglet--plus[aria-expanded='true'] .onglet__ic { background: linear-gradient(#FBE08A, #F2B722); }
+
+/* ---------- Pages Bible au nouveau style ---------- */
+.page-intro { margin: 0 2px 14px; font-size: 1rem; line-height: 1.55; color: var(--texte); }
+.grille-livres { gap: 10px; }
+.livre { justify-content: flex-start; gap: 10px; min-height: 58px; padding: 10px 12px; border-radius: 16px; }
+.livre__num { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(#FBE08A, #F2B722); color: #172B49; font-family: var(--police-titre); font-weight: 800; font-size: .78rem; }
+.livre__nom { flex: 1; min-width: 0; font-weight: 700; }
+.grille-chapitres .pastille-chapitre { border-radius: 14px; font-weight: 700; }
+.nuit__semaine > .pastille { width: fit-content; max-width: 100%; justify-self: start; align-self: start; }
+
+/* Lecture de la Bible épurée (16 déc.) : une seule bande en haut, comme dans les Bibles sur téléphone.
+   Le logo s'efface pendant la lecture ; la bande devient le lecteur quand la voix lit. */
+.entete--lecture .entete__ligne { display: none; }
+.sous-titre--lecture { height: 54px; padding: 0 8px; }
+.sous-titre--lecteur { position: relative; gap: 4px; background: linear-gradient(#0B5A54, #084A45); }
+.rond--plat { background: transparent; }
+.lecteur-bible__jouer { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 0; display: grid; place-items: center;
+  background: linear-gradient(#FBE08A, #F2B722); color: #142340; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.lecteur-bible__ref { flex: 1; min-width: 0; height: 36px; padding: 0 6px; border: 0; background: transparent; color: #F7C948;
+  font: inherit; font-weight: 700; font-size: 1.05rem; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lecteur-bible__vitesse { flex: none; min-width: 46px; height: 32px; padding: 0 8px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.45);
+  background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.lecteur-bible__menu { position: absolute; top: calc(100% + 6px); left: 8px; right: 8px; z-index: 30; display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  padding: 12px; border-radius: 14px; background: var(--surface); color: var(--texte); border: 1px solid var(--bord); box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+/* Barre d'avancement : un simple fil sous la bande, sans texte. */
+.lecture__barre { height: 22px; padding: 0 12px; border-bottom: 0; }
+.lecture__barre input[type='range'] { height: 22px; }
+.lecture__barre input[type='range']::-webkit-slider-runnable-track { height: 3px; }
+.lecture__barre input[type='range']::-webkit-slider-thumb { width: 14px; height: 14px; margin-top: -5.5px; border-width: 2px; }
+.lecture__barre input[type='range']::-moz-range-track, .lecture__barre input[type='range']::-moz-range-progress { height: 3px; }
+.lecture__barre input[type='range']::-moz-range-thumb { width: 12px; height: 12px; border-width: 2px; }
+/* Verset lu : un fond doux, sans cadre épais. */
+.lecture .v[data-voix-actif='oui'] { outline: 0; background: rgba(247, 201, 72, .13); border-radius: 8px; box-shadow: -8px 0 0 rgba(247, 201, 72, .13), 8px 0 0 rgba(247, 201, 72, .13); }
+/* Verset touché : la bande du haut devient la barre d'actions ; la flèche déroule une colonne à droite. */
+.bande-verset { position: fixed; top: 0; left: 0; right: 0; z-index: 40; height: var(--haut-entete, 54px); display: flex; align-items: center; gap: 2px; padding: 0 6px;
+  background: linear-gradient(#0B5A54, #084A45); color: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.bande-verset__ref { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; padding: 0 4px; font-weight: 700; font-size: 1.05rem; color: #F7C948; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bande-verset__nb { flex: none; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: #F7C948; color: #142340; font-size: .8rem; display: grid; place-items: center; }
+.bande-verset--actif { color: #F7C948; }
+.bande-verset__deroule svg { transform: rotate(90deg); transition: transform .2s; }
+.bande-verset__deroule--ouvert svg { transform: rotate(-90deg); }
+.colonne-verset { position: fixed; top: var(--haut-entete, 54px); right: 0; z-index: 39; display: flex; flex-direction: column; padding: 4px 0; border-bottom-left-radius: 14px;
+  background: #0B5A54; box-shadow: -2px 4px 12px rgba(0, 0, 0, .3); animation: colonne-verset .18s ease-out; }
+@keyframes colonne-verset { from { transform: translateY(-12px); opacity: 0; } }
+.colonne-verset button, .colonne-verset a { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 72px; padding: 10px 4px; border: 0; background: transparent; color: #fff; font: inherit; font-size: .72rem; text-decoration: none; }
+.colonne-verset .actif { color: #F7C948; }
+.palette--haut { position: fixed; top: calc(var(--haut-entete, 54px) + 8px); left: 8px; right: 84px; z-index: 39; margin: 0; padding: 8px; border-radius: 14px; background: var(--surface); box-shadow: 0 6px 18px rgba(0, 0, 0, .3); }
+/* Menu ⋮ de la bande : la petite barre de la Bible (Rechercher, Versets par sujet…) rangée ici pendant la lecture. */
+.menu-bible { position: absolute; top: calc(100% + 6px); right: 8px; z-index: 30; min-width: 220px; display: flex; flex-direction: column; padding: 6px; border-radius: 14px;
+  background: var(--surface); border: 1px solid var(--bord); box-shadow: 0 8px 24px rgba(0, 0, 0, .3); }
+.menu-bible button { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent; color: var(--texte); font: inherit; font-weight: 600; text-align: left; }
+.menu-bible button:active { background: var(--surface-2); }

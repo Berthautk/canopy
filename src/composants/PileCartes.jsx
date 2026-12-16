@@ -44,7 +44,7 @@ export function PileCartes({ cartes, fermer, terminer, libelleFin = 'Commencer',
         <button class="pile__fermer" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={22} /></button>
         <span class="pile__illus" aria-hidden="true"><Icone nom={c.icone || 'priere'} taille={44} /></span>
         <h2 class="pile__titre">{c.titre}</h2>
-        {c.texte && <p class="pile__texte"><TexteRefs texte={c.texte} /></p>}
+        {c.texte && (Array.isArray(c.texte) ? c.texte : [c.texte]).map((t) => <p class="pile__texte"><TexteRefs texte={t} /></p>)}
         {c.choix && (
           <div class="pile__choix" role="radiogroup" aria-label={c.titre}>
             {c.choix.map((x) => (

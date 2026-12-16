@@ -1,3 +1,4 @@
+import { Banniere } from '../../composants/Banniere.jsx';
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
@@ -8,10 +9,7 @@ import { useSignal } from '../../outils/signal.js';
 function Choix() {
   return (
     <div class="page">
-      <div class="bandeau-titre">
-        <img src="/assets/objets-quotidien/calendrier.webp" alt="" />
-        <div><h2>Lire la Bible en un an</h2><p>Quelques chapitres par jour, à ton rythme.</p></div>
-      </div>
+      <Banniere image="/assets/photos/bible-vieil-homme.webp" titre="Lire la Bible en un an" sous="Quelques chapitres par jour, à ton rythme." retour="bible" />
       <h2 class="titre-section">Choisir un plan</h2>
       <div class="liste">
         {PLANS.map((p) => (
@@ -91,6 +89,7 @@ export function Plan({ jourVu = '' }) {
 
   return (
     <div class="page plan2">
+      <Banniere image="/assets/photos/bible-vieil-homme.webp" titre="Ma Bible en un an" sous={nomPlan} retour="bible" />
       <section class="carte plan2__tete">
         <div class="plan2__tete-haut"><span class="ligne__icone"><Icone nom="calendrier" /></span>
           <div><b>Ma Bible en un an</b><small>{nomPlan}</small></div></div>

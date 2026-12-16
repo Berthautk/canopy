@@ -1,3 +1,4 @@
+import { Banniere } from '../../composants/Banniere.jsx';
 import { useEffect, useState } from 'preact/hooks';
 import { get, set } from 'idb-keyval';
 import { Icone } from '../../composants/Icone.jsx';
@@ -56,10 +57,7 @@ export function Meditation() {
 
   return (
     <div class="page meditation">
-      <div class="bandeau-titre">
-        <img src="/assets/paysages/lever-soleil-collines.webp" alt="" />
-        <div><h2>{m.titre}</h2><p>Méditation du jour · {date}</p></div>
-      </div>
+      <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={m.titre} sous={'Méditation du jour · ' + date} retour="bible" />
       <ol class="meditation__etapes" aria-label="Étapes de la méditation">
         {ETAPES.map((t, i) => <li class={i === etape ? 'actif' : i < etape ? 'fait' : ''} aria-current={i === etape ? 'step' : undefined}><span>{i + 1}</span>{t}</li>)}
       </ol>

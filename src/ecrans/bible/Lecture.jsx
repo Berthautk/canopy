@@ -10,8 +10,8 @@ import { annotations, COULEURS, surligner, basculerFavori, ecrireNote, memoriser
 import { useSignal } from '../../outils/signal.js';
 import { partager, copier, partagerImageVerset } from '../../outils/partage.js';
 import { aller, remplacer, retourVers } from '../../outils/routeur.js';
-import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
-import { lireAVoixHaute, voix, pauseVoix } from '../../audio/voix.js';
+import { useVoixActive } from '../../composants/Ecouter.jsx';
+import { lireAVoixHaute, voix, pauseVoix, arreterVoix, decrireVoix, positionVoix, reprendreDepuisMemoire } from '../../audio/voix.js';
 import { plan, basculerLu, etapesPortee, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
 
@@ -112,13 +112,15 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const [choix, setChoix] = useState(false);       // sélecteur de livre/chapitre ouvert
   const [pile, setPile] = useState(lirePile);
   const [palette, setPalette] = useState(false);
+  const [plusActions, setPlusActions] = useState(false);   // colonne des autres actions du verset
+  useEffect(() => { if (!sels.length) { setPlusActions(false); setPalette(false); } }, [sels.length]);
   const [note, setNote] = useState(null);          // texte de la note en cours d'édition
   const notes = useSignal(annotations);
   const appui = useRef(null);
   const va = useVoixActive(`bible-${code}-${c}`);
 
   useEffect(() => {
-    let actif = true; setChap(null); setErreur(null); setSels([]); setNote(null); setPile(lirePile());
+    let actif = true; setChap(null); setErreur(null); setSels([]); setNote(null); setPlusActions(false); setPile(lirePile());
     chargerLivre(code, version).then((l) => { if (!actif) return; setChap(l.chapitres[c - 1]); memoriserPosition(code, c, vise || null); })
       .catch(() => actif && setErreur('Ce livre n\'est pas encore sur ton téléphone. Connecte-toi une fois à Internet ou télécharge la Bible.'));
     return () => { actif = false; };
@@ -131,12 +133,24 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       version, livre: livre?.nom || '', c, prec: !!p, suiv: !!s,
       ouvrirVersions: () => setVersions(true), ouvrirPassage: () => setChoix(true), chercher: () => aller('bible/recherche'),
       allerPrec: () => p && aller(`bible/lire/${p[0]}/${p[1]}`), allerSuiv: () => s && aller(`bible/lire/${s[0]}/${s[1]}`),
+      // Écoute : la bande du haut devient le lecteur (comme dans les Bibles sur téléphone), rien ne s'ajoute dans le texte.
+      ecoute: !!chap && langue === 'fr' && version === 'LSG', idVoix: `bible-${code}-${c}`,
+      ecouter: () => {
+        const id = `bible-${code}-${c}`, b = blocsLectureRef.current;
+        if (positionVoix(id)) reprendreDepuisMemoire(id, b);
+        else lireAVoixHaute(id, b, document.documentElement.scrollTop > 200 ? versetVisible() || 0 : 0);
+        decrireVoix(location.hash, ecrireReference({ code, c }));
+      },
+      refVoix: (i) => { const ab = livre ? livre.abr[0][0].toUpperCase() + livre.abr[0].slice(1) : ''; return i > 0 ? `${ab} ${c}:${i}` : ecrireReference({ code, c }); },
+      montrerVerset: (i) => document.querySelector(`.lecture [data-voix="${i}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }),
     };
-  }, [code, c, version]);
+  }, [code, c, version, !!chap]);
   useEffect(() => () => { barreLecture.valeur = null; }, []);
+  // On quitte ce chapitre sans avoir lancé l'écoute « de fond » : la voix se tait.
+  useEffect(() => () => { if (voix.valeur.id === `bible-${code}-${c}` && !voix.valeur.fond) arreterVoix(); }, [code, c]);
 
   // Ouvert depuis le plan de lecture avec « Écouter » : la lecture démarre seule.
-  useEffect(() => { if (chap && ecouter) setTimeout(() => lireAVoixHaute(`bible-${code}-${c}`, [{ texte: ecrireReference({ code, c }) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))]), 300); }, [chap]);
+  useEffect(() => { if (chap && ecouter) setTimeout(() => { lireAVoixHaute(`bible-${code}-${c}`, [{ texte: ecrireReference({ code, c }) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))]); decrireVoix(location.hash, ecrireReference({ code, c })); }, 300); }, [chap]);
   useEffect(() => {        // aller au verset demandé
     if (chap && vise) {
       const el = document.getElementById('v' + vise);
@@ -167,6 +181,18 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     const f = () => { clearTimeout(t); t = setTimeout(() => { const v = versetVisible(); if (v) memoriserPosition(code, c, v); }, 700); };
     addEventListener('scroll', f, { passive: true }); return () => { clearTimeout(t); removeEventListener('scroll', f); };
   }, [chap, code, c]);
+
+  // Pendant l'écoute, le verset lu monte en douceur en haut de l'écran ; le suivant prend sa place. En pause, on défile librement.
+  useEffect(() => {
+    if (vx.id !== `bible-${code}-${c}` || !vx.lecture) return;
+    const t = setTimeout(() => {
+      const el = document.querySelector(`.lecture [data-voix="${vx.index}"]`); if (!el) return;
+      const haut = (document.querySelector('.entete')?.getBoundingClientRect().bottom || 0) + (document.querySelector('.lecture__barre')?.offsetHeight || 0) + 10;
+      const d = el.getBoundingClientRect().top - haut;
+      if (Math.abs(d) > 4) scrollBy({ top: d, behavior: 'smooth' });
+    }, 60);
+    return () => clearTimeout(t);
+  }, [vx.id, vx.index, vx.lecture, code, c]);
 
   // Fin de l'écoute : le chapitre est noté comme lu ; on enchaîne (plan : lecture suivante du jour ; sinon chapitre suivant), ou on relit en boucle.
   useEffect(() => {
@@ -203,18 +229,11 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         <button class="revenir-passage" onClick={revenir}><Icone nom="precedent" taille={16} /> Revenir à {ecrireReference({ code: retourA.code, c: retourA.c, v: retourA.v || undefined })}</button>
       )}
       <div class="lecture__barre">
-        <span>{ecrireReference({ code, c })}</span>
         <input type="range" min="0" max="1000" value={Math.round(ratio * 1000)} style={{ '--pct': ratio * 100 + '%' }}
-          aria-label="Avancer ou reculer dans le chapitre" onInput={glisserBarre} onChange={lacherBarre} />
-        <span>{Math.round(ratio * 100)} %</span>
+          aria-label={'Avancer ou reculer dans le chapitre : ' + Math.round(ratio * 100) + ' %'} onInput={glisserBarre} onChange={lacherBarre} />
       </div>
       <article class="page lecture__texte" lang={langue}>
         {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> {portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture · jour ' + portee.slice(5) : 'Plan de lecture · jour ' + bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}
-        {chap && langue === 'fr' && version === 'LSG' && <BarreEcoute id={`bible-${code}-${c}`} titre={'Écouter ' + ecrireReference({ code, c })} blocs={blocsLecture} />}
-        {chap && <details class="lecture__options-det"><summary class="lien">Options d'écoute : chapitres enchaînés, en boucle</summary><div class="lecture__options">
-          <button class={'puce' + (rg.enchainerBible !== false ? ' puce--active' : '')} aria-pressed={rg.enchainerBible !== false} onClick={() => modifierReglages({ enchainerBible: rg.enchainerBible === false })}>⏭ Enchaîner les chapitres : {rg.enchainerBible !== false ? 'oui' : 'non'}</button>
-          <button class={'puce' + (rg.boucleBible ? ' puce--active' : '')} aria-pressed={!!rg.boucleBible} onClick={() => modifierReglages({ boucleBible: !rg.boucleBible })}>🔁 En boucle : {rg.boucleBible ? 'oui' : 'non'}</button>
-        </div></details>}
         <h2 class="lecture__titre">{ecrireReference({ code, c })}</h2>
         {erreur && <p class="verset__erreur">{erreur}</p>}
         {!chap && !erreur && <p class="verset__attente">Chargement…</p>}
@@ -252,36 +271,37 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         </>}
       </article>
 
-      {sel && note === null && (
-        <div class="actions-verset" role="toolbar" aria-label={'Actions pour ' + refSel}>
-          <div class="actions-verset__ref">{refSel}{sels.length > 1 && <span class="pastille pastille--or" style="margin-left:6px">{sels.length} versets</span>}<button onClick={() => setSels([])} aria-label="Fermer"><Icone nom="fermer" taille={18} /></button></div>
-          {sels.length === 1 && <p class="ligne__desc" style="margin:0 0 6px">Touche d'autres versets pour les ajouter à la sélection.</p>}
-          {palette && (
-            <div class="palette">
-              {Object.entries(COULEURS).map(([nom, coul]) => (
-                <button style={{ background: coul }} aria-label={'Surligner en ' + nom} aria-pressed={cles.every((k) => notes[k]?.couleur === nom)}
-                  onClick={() => { surligner(cles, nom); setPalette(false); setSels([]); notifier(sels.length > 1 ? sels.length + ' versets surlignés' : 'Verset surligné'); }} />
-              ))}
-              {cles.some((k) => notes[k]?.couleur) && <button class="palette__effacer" onClick={() => { surligner(cles, null); setPalette(false); }}>Effacer</button>}
-            </div>
-          )}
-          <div class="actions-verset__boutons">
-            {vx.id === `bible-${code}-${c}` && vx.lecture
-              ? <button onClick={() => { pauseVoix(); setSels([]); }}><Icone nom="pause" /><span>Pause</span></button>
-              : <button onClick={() => { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, Math.min(...sels)); setSels([]); }}><Icone nom="lecture" /><span>Lire d'ici</span></button>}
-            <button onClick={() => setPalette(!palette)}><Icone nom="surligner" /><span>Surligner</span></button>
-            <button onClick={() => { basculerFavori(cles, !tousFavoris); notifier(tousFavoris ? 'Retiré des favoris' : sels.length > 1 ? sels.length + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); }} class={tousFavoris ? 'actif' : ''}>
-              <Icone nom="coeur" /><span>Favori</span></button>
-            {sels.length === 1 && <button onClick={() => setNote(a.note || '')}><Icone nom="note" /><span>Note</span></button>}
-            <button onClick={async () => notifier((await copier(`« ${texteSel} » — ${refSel} (LSG)`)) ? 'Verset copié' : 'Copie impossible')}>
-              <Icone nom="copier" /><span>Copier</span></button>
-            <button onClick={() => partager({ titre: refSel, texte: `« ${texteSel} » — ${refSel} (LSG)`, chemin: `bible/lire/${code}/${c}/${sel}` })}>
-              <Icone nom="partager" /><span>Partager</span></button>
-            <button onClick={async () => { const r = await partagerImageVerset({ texte: texteSel, reference: refSel }); if (r === 'telecharge') notifier('Image enregistrée'); }}><Icone nom="appareil" /><span>Image</span></button>
-            <a href={`#/montrer/${code}/${c}/${plages[0][0]}${plages.length === 1 && plages[0][1] > plages[0][0] ? '-' + plages[0][1] : ''}`}><Icone nom="agrandir" /><span>Montrer</span></a>
-          </div>
+      {sel && note === null && <>
+        {/* Verset touché : la bande du haut devient la barre d'actions (comme dans les Bibles sur téléphone). La flèche déroule les autres actions. */}
+        <div class="bande-verset" role="toolbar" aria-label={'Actions pour ' + refSel}>
+          <button class="rond rond--haut rond--plat" onClick={() => { setSels([]); setPalette(false); setPlusActions(false); }} aria-label="Fermer"><Icone nom="verifie" taille={22} /></button>
+          <span class="bande-verset__ref">{refSel}{sels.length > 1 && <b class="bande-verset__nb">{sels.length}</b>}</span>
+          {vx.id === `bible-${code}-${c}` && vx.lecture
+            ? <button class="rond rond--haut rond--plat" onClick={() => { pauseVoix(); setSels([]); }} aria-label="Pause"><Icone nom="pause" taille={21} /></button>
+            : <button class="rond rond--haut rond--plat" onClick={() => { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, Math.min(...sels)); decrireVoix(location.hash, ecrireReference({ code, c })); setSels([]); }} aria-label="Lire d'ici à voix haute"><Icone nom="son" taille={21} /></button>}
+          <button class={'rond rond--haut rond--plat' + (tousFavoris ? ' bande-verset--actif' : '')} onClick={() => { basculerFavori(cles, !tousFavoris); notifier(tousFavoris ? 'Retiré des favoris' : sels.length > 1 ? sels.length + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); }} aria-label="Favori"><Icone nom="coeur" taille={21} /></button>
+          <button class="rond rond--haut rond--plat" onClick={async () => notifier((await copier(`« ${texteSel} » — ${refSel} (LSG)`)) ? 'Verset copié' : 'Copie impossible')} aria-label="Copier"><Icone nom="copier" taille={21} /></button>
+          <button class="rond rond--haut rond--plat" onClick={() => partager({ titre: refSel, texte: `« ${texteSel} » — ${refSel} (LSG)`, chemin: `bible/lire/${code}/${c}/${sel}` })} aria-label="Partager"><Icone nom="partager" taille={21} /></button>
+          <button class={'rond rond--haut rond--plat bande-verset__deroule' + (plusActions ? ' bande-verset__deroule--ouvert' : '')} onClick={() => { setPlusActions(!plusActions); setPalette(false); }} aria-label="Autres actions" aria-expanded={plusActions}><Icone nom="chevron" taille={22} /></button>
         </div>
-      )}
+        {plusActions && (
+          <div class="colonne-verset" role="menu" aria-label="Autres actions">
+            <button role="menuitem" class={palette ? 'actif' : ''} onClick={() => setPalette(!palette)}><Icone nom="surligner" /><span>Surligner</span></button>
+            {sels.length === 1 && <button role="menuitem" onClick={() => { setPlusActions(false); setNote(a.note || ''); }}><Icone nom="note" /><span>Note</span></button>}
+            <button role="menuitem" onClick={async () => { setPlusActions(false); const r = await partagerImageVerset({ texte: texteSel, reference: refSel }); if (r === 'telecharge') notifier('Image enregistrée'); }}><Icone nom="appareil" /><span>Image</span></button>
+            <a role="menuitem" href={`#/montrer/${code}/${c}/${plages[0][0]}${plages.length === 1 && plages[0][1] > plages[0][0] ? '-' + plages[0][1] : ''}`}><Icone nom="agrandir" /><span>Montrer</span></a>
+          </div>
+        )}
+        {palette && (
+          <div class="palette palette--haut">
+            {Object.entries(COULEURS).map(([nom, coul]) => (
+              <button style={{ background: coul }} aria-label={'Surligner en ' + nom} aria-pressed={cles.every((k) => notes[k]?.couleur === nom)}
+                onClick={() => { surligner(cles, nom); setPalette(false); setPlusActions(false); setSels([]); notifier(sels.length > 1 ? sels.length + ' versets surlignés' : 'Verset surligné'); }} />
+            ))}
+            {cles.some((k) => notes[k]?.couleur) && <button class="palette__effacer" onClick={() => { surligner(cles, null); setPalette(false); }}>Effacer</button>}
+          </div>
+        )}
+      </>}
 
       {sel && note !== null && (
         <div class="actions-verset note-edition">

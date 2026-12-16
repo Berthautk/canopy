@@ -11,6 +11,10 @@ import { numeroEns } from '../donnees/contenu.js';
 // choisir ses 4 boutons. Chaque rubrique est une vraie page de l'app : rien n'est perdu de l'ancienne organisation.
 
 // [id, libellé, icône, description, route, autres débuts de route qui allument cette rubrique, élément à montrer]
+// Icônes de la barre du bas, tirées de la planche validée (16 déc.) : une image par onglet.
+// Les autres onglets que l'on peut choisir gardent leur icône dessinée.
+const ICONES_BARRE = { accueil: 'accueil', priere: 'priere', bible: 'bible', grandir: 'enseignements' };
+
 export const RUBRIQUES = {
   accueil: { libelle: 'Accueil', icone: 'accueil', route: 'accueil', subs: [
     ['auj', 'Aujourd\'hui', 'soleil', 'Prier maintenant, la Parole du jour', 'accueil', ['ecouter']],
@@ -121,7 +125,7 @@ const Glyphe = ({ nom, taille = 22 }) => nom === 'whatsapp'
     ? <svg width={taille} height={taille} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5h.01M12 12h.01M12 19h.01" /></svg>
     : <Icone nom={nom} taille={taille} />;
 
-function ouvrirRoute(r, ancre) {
+export function ouvrirRoute(r, ancre) {
   viaOnglet();
   if (/^https?:/.test(r)) { open(r, '_blank', 'noopener'); return; }
   const h = '#/' + r;
@@ -165,7 +169,9 @@ export function BarreOnglets({ actif }) {
   const [plus, setPlus] = useState(false);
   const pile = useRef(null), ligne = useRef(null), feuille = useRef(null), glisse = useRef(0);
   const onglet = RUBRIQUES[actif] ? actif : null;
-  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && RUBRIQUES[onglet];
+  // Pendant la lecture de la Bible, la petite barre se range dans la bande du haut (menu ⋮) : le texte respire.
+  const lectureBible = r.segments[0] === 'bible' && r.segments[1] === 'lire';
+  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && !lectureBible && RUBRIQUES[onglet];
   const sub = t ? rubriqueDe(r.chemin, onglet) : null;
   // Rubrique allumée : celle de la page, sinon la première (page d'accueil de l'onglet).
   const allumee = sub ? sub[0] : t ? t.subs[0][0] : null;
@@ -256,13 +262,16 @@ export function BarreOnglets({ actif }) {
             const on = R ? actif === id : S && S[3] && debut(r.chemin, S[3]);
             return (
               <a class="onglet" href={'#/' + (R ? R.route : S[3] || 'accueil')} onClick={(e) => toucherOnglet(id, e)} aria-current={on ? 'page' : undefined}>
-                <span class="onglet__ic"><Glyphe nom={R ? R.icone : S[1]} taille={22} /></span>
+                <span class="onglet__ic">{ICONES_BARRE[id]
+                  ? <img src={'/assets/barre/' + (on && id === 'accueil' ? 'accueil-actif' : ICONES_BARRE[id]) + '.webp'} alt="" width="30" height="30" />
+                  : <Glyphe nom={R ? R.icone : S[1]} taille={22} />}</span>
                 <span class="onglet__lib">{R ? R.libelle : S[2]}</span>
               </a>
             );
           })}
           <button class="onglet onglet--plus" onClick={() => setPlus(true)} aria-label="Plus : autres rubriques et personnaliser la barre" aria-expanded={plus}>
-            <span class="onglet__ic"><Glyphe nom="points" taille={24} /></span>
+            <span class="onglet__ic"><img src="/assets/barre/plus.webp" alt="" width="30" height="30" /></span>
+            <span class="onglet__lib">Plus</span>
           </button>
         </nav>
       </div>

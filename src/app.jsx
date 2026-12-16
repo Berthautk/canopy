@@ -99,6 +99,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
   if (a === 'priere' && b === 'jeune') return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
+  if (a === 'priere' && b === 'section' && c === 'journal') return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'section') return { veilles: 'Prier maintenant', proche: 'Prier pour un proche', journal: 'Journal et demandes', combat: 'Évangélisation', evangelisation: 'Évangélisation' }[c] || 'Prière';
   if (a === 'jouer') return {
     'quiz-du-jour': 'Quiz du jour', themes: c ? (QUIZ.find((q) => q.id === 'quiz-' + c)?.theme ?? 'Quiz') : 'Quiz par thème', complete: 'Complète le verset',
@@ -110,7 +111,7 @@ function titre([a, b, c, d]) {
   if (a === 'telechargements') return 'Mon téléphone';
   if (a === 'ecouter') return 'Écouter';
   if (a === 'priere' && b === 'pour-quelqu-un') return c === 'jour' ? 'Prier pour un proche · Jour ' + arguments[0][3] : 'Prier pour un proche';
-  if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return 'Nuit de prière';
+  if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'maintenant') return 'Prier maintenant';
   if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
   if (a === 'priere' && b === 'jour') return c === 'aujourdhui' || !c ? 'Prière du jour' : (themePaul(Number(c)) ? dateLongue(Number(c)) : 'Prière du jour');
@@ -137,6 +138,8 @@ function titre([a, b, c, d]) {
   if (a === 'evangeliser' && b === 'outil') return OUTILS.find((x) => x.id === c)?.titre ?? 'Évangéliser';
   if (a === 'evangeliser' && b === 'approche') return APPROCHES.find((x) => x.id === c)?.nom_court ?? 'Évangéliser';
   if (a !== 'bible' || !b) return null;
+  // Pages Bible au nouveau style : le titre et le retour sont dans la grande photo.
+  if (['livres', 'recherche', 'plan', 'meditation', 'sujets', 'ressources'].includes(b) || (b === 'chemin' && !c)) return null;
   return {
     livres: c && PAR_CODE[c] ? PAR_CODE[c].nom : 'Livres de la Bible', lire: 'Lire la Bible', recherche: 'Rechercher dans la Bible',
     plan: 'Plan de lecture', meditation: 'Méditation du jour', sujets: c ? SUJETS.find((s) => s.id === c)?.titre ?? 'Versets par sujet' : 'Versets par sujet',

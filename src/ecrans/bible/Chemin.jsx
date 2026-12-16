@@ -1,3 +1,4 @@
+import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { usePassage, TextePassage, cheminMontrer, cheminLire } from '../../composants/Verset.jsx';
 import { CHEMIN_DU_SALUT as C } from '../../donnees/contenu.js';
@@ -12,10 +13,8 @@ export function Chemin({ etape }) {
   if (!n) {
     return (
       <div class="page">
-        <div class="bandeau-titre">
-          <img src="/assets/jesus/jesus-main-tendue.webp" alt="" />
-          <div><h2>{C.titre}</h2><p>{C.introduction}</p></div>
-        </div>
+        <Banniere image="/assets/jesus/jesus-main-tendue.webp" titre={C.titre} sous={C.etapes.length + ' étapes, une à la fois'} bas="top" retour="bible" />
+        <p class="page-intro">{C.introduction}</p>
         <BarreEcoute id="chemin-du-salut" titre="Écouter tout le chemin du salut" blocs={[{ texte: C.titre + '. ' + C.introduction }, ...C.etapes.flatMap((e, i) => [{ texte: `Étape ${i + 1} : ${e.titre}.` }, { reference: e.reference }, { texte: e.explication }])]} />
         <ol class="etapes">
           {C.etapes.map((e, i) => (
