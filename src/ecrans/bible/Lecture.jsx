@@ -14,6 +14,8 @@ import { useVoixActive } from '../../composants/Ecouter.jsx';
 import { lireAVoixHaute, voix, pauseVoix, arreterVoix, decrireVoix, positionVoix, reprendreDepuisMemoire } from '../../audio/voix.js';
 import { plan, basculerLu, etapesPortee, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
+import { arretFinChapitre } from '../../audio/sommeil.js';
+import { PresentationLivre } from './Presentation.jsx';
 
 // Pile des passages quittés (pour « Revenir à… ») : on peut aller voir une autre référence, puis revenir où l'on était.
 const CLE_PILE = 'yeshaya:pile-lecture';
@@ -173,7 +175,9 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   useEffect(() => {
     if (!chap || !clesPlan.length || dejaLu) return;
     const f = () => { const d = document.documentElement; if (d.scrollTop + innerHeight >= d.scrollHeight - 140) { noterLu(); removeEventListener('scroll', f); } };
-    addEventListener('scroll', f, { passive: true }); return () => removeEventListener('scroll', f);
+    // Chapitre court, qui tient dans l'écran : pas de défilement, il est noté comme lu après 20 secondes.
+    const t = setTimeout(f, 20000);
+    addEventListener('scroll', f, { passive: true }); return () => { clearTimeout(t); removeEventListener('scroll', f); };
   }, [chap, code, c, dejaLu]);
   // Garder le verset où l'on est arrivé : « Reprendre ma lecture » y ramène.
   useEffect(() => {
@@ -198,6 +202,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   useEffect(() => {
     if (!(vx.id === `bible-${code}-${c}` && vx.termine)) return;
     noterLu();
+    if (arretFinChapitre()) { notifier('Minuterie : la lecture s\'arrête ici. Bonne nuit !'); return; }
     if (reglages.valeur.boucleBible) { setTimeout(() => lireAVoixHaute(`bible-${code}-${c}`, blocsLecture), 1200); return; }
     if (depuisPlan && iEtape >= 0) { if (etapeSuivante) { notifier('Lecture suivante : ' + etapeSuivante.libelle); setTimeout(() => continuerPlan(true), 1500); } else finDuPlan(); return; }
     if (reglages.valeur.enchainerBible !== false && suiv) { notifier('Chapitre suivant : ' + PAR_CODE[suiv[0]].nom + ' ' + suiv[1]); setTimeout(() => aller(`bible/lire/${suiv[0]}/${suiv[1]}?ecouter=1`), 1500); }
@@ -234,6 +239,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       </div>
       <article class="page lecture__texte" lang={langue}>
         {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> {portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture · jour ' + portee.slice(5) : 'Plan de lecture · jour ' + bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}
+        {c === 1 && <PresentationLivre code={code} />}
         <h2 class="lecture__titre">{ecrireReference({ code, c })}</h2>
         {erreur && <p class="verset__erreur">{erreur}</p>}
         {!chap && !erreur && <p class="verset__attente">Chargement…</p>}

@@ -1,5 +1,6 @@
 import { Banniere } from '../../composants/Banniere.jsx';
 import { LIVRES, PAR_CODE } from '../../bible/references.js';
+import { PresentationLivre } from './Presentation.jsx';
 
 // Choix du livre (AT / NT), puis du chapitre.
 export function Livres({ code }) {
@@ -8,6 +9,7 @@ export function Livres({ code }) {
     return (
       <div class="page">
         <Banniere image="/assets/photos/bible-ouverte-table.webp" titre={l.nom} sous={l.chapitres.length + ' chapitres · choisis où lire'} retour="bible/livres" />
+        <PresentationLivre code={code} />
         <div class="grille-chapitres">
           {l.chapitres.map((_, i) => <a class="carte pastille-chapitre" href={`#/bible/lire/${code}/${i + 1}`}>{i + 1}</a>)}
         </div>

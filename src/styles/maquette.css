@@ -890,3 +890,32 @@
   background: var(--surface); border: 1px solid var(--bord); box-shadow: 0 8px 24px rgba(0, 0, 0, .3); }
 .menu-bible button { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent; color: var(--texte); font: inherit; font-weight: 600; text-align: left; }
 .menu-bible button:active { background: var(--surface-2); }
+
+/* ===== Rubrique Bible : compléments (déc. 2026) ===== */
+/* Lire la Bible sans internet (accueil Bible) */
+.bb-horsligne { margin-top: 12px; padding: 14px; display: grid; gap: 10px; }
+.bb-horsligne__haut { display: flex; align-items: center; gap: 12px; }
+.bb-horsligne__haut b { display: block; color: var(--titre); font-size: 1.02rem; }
+.bb-horsligne__haut small { display: block; color: var(--texte-doux, var(--texte)); line-height: 1.4; margin-top: 2px; }
+.bb-horsligne--ok { display: flex; align-items: center; gap: 8px; margin: 12px 4px 0; font-size: .9rem; color: var(--texte-doux, var(--texte)); }
+.bb-horsligne--ok svg { flex: none; color: #2e8b57; }
+/* Présentation d'un livre (page du livre et avant le chapitre 1) */
+.presentation-livre { margin: 0 0 14px; padding: 0; overflow: hidden; }
+.presentation-livre__tete { width: 100%; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border: 0; background: transparent; color: var(--titre); font: inherit; text-align: left; }
+.presentation-livre__tete b { flex: 1; font-size: 1.02rem; }
+.presentation-livre__tete > svg { color: #C9962E; flex: none; }
+.presentation-livre__fleche { display: grid; transform: rotate(90deg); transition: transform .2s; }
+.presentation-livre__fleche--ouverte { transform: rotate(-90deg); }
+.presentation-livre__corps { padding: 0 14px 12px; font-family: var(--police-texte, inherit); }
+.presentation-livre__corps p { margin: 0 0 8px; line-height: 1.55; font-size: .98rem; }
+.presentation-livre__corps b { color: var(--titre); }
+.presentation-livre__verset { margin-bottom: 0 !important; }
+.lecture__texte .presentation-livre { font-size: 1rem; }
+/* Prier comme Paul : « Lire le chapitre » */
+.jp-lire { display: grid; gap: 8px; margin-top: 12px; }
+.jp-lire__bouton { width: 100%; justify-content: center; }
+/* Minuterie de sommeil dans le lecteur de la Bible */
+.lecteur-bible__sous { margin: 4px 0 0; font-size: .9rem; font-weight: 600; color: var(--titre); }
+.lecteur-bible__puces { display: flex; flex-wrap: wrap; gap: 6px; }
+.lecteur-bible__reglages--sommeil { position: relative; }
+.lecteur-bible__reglages--sommeil::after { content: ''; position: absolute; top: 4px; right: 4px; width: 8px; height: 8px; border-radius: 50%; background: var(--or); }

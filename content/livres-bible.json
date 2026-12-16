@@ -1,0 +1,398 @@
+{
+ "GEN": {
+  "auteur": "Moïse, selon la tradition juive et chrétienne.",
+  "pour": "Le peuple d'Israël, et tous ceux qui veulent savoir d'où ils viennent.",
+  "message": "Dieu crée le monde et l'homme, qui lui désobéit. Mais Dieu ne l'abandonne pas : il choisit Abraham et promet de bénir par lui toutes les familles de la terre. Tu suis Abraham, Isaac, Jacob et Joseph, et tu vois que Dieu tient parole.",
+  "verset": "Genèse 12:2-3"
+ },
+ "EXO": {
+  "auteur": "Moïse, selon la tradition.",
+  "pour": "Le peuple d'Israël, sorti d'Égypte.",
+  "message": "Israël est esclave en Égypte. Dieu entend ses cris, appelle Moïse et libère son peuple par de grands miracles. Au mont Sinaï, il lui donne sa loi et vient habiter au milieu de lui. Tu découvres un Dieu qui délivre.",
+  "verset": "Exode 20:2-3"
+ },
+ "LEV": {
+  "auteur": "Moïse, selon la tradition.",
+  "pour": "Les prêtres et tout le peuple d'Israël.",
+  "message": "Dieu est saint, et il veut un peuple saint. Le livre explique les sacrifices, les fêtes et les règles de vie. Le sang versé pour le pardon annonce Jésus, qui a donné sa vie une fois pour toutes.",
+  "verset": "Lévitique 19:2"
+ },
+ "NUM": {
+  "auteur": "Moïse, selon la tradition.",
+  "pour": "Le peuple d'Israël en marche vers le pays promis.",
+  "message": "Israël passe 40 ans dans le désert, parce qu'il n'a pas fait confiance à Dieu. Malgré les plaintes et les révoltes, Dieu nourrit son peuple et le conduit. Tu y apprends que l'incrédulité coûte cher, mais que Dieu reste fidèle.",
+  "verset": "Nombres 6:24-26"
+ },
+ "DEU": {
+  "auteur": "Moïse, selon la tradition.",
+  "pour": "La nouvelle génération d'Israël, prête à entrer dans le pays promis.",
+  "message": "Avant de mourir, Moïse rappelle au peuple tout ce que Dieu a fait et lui redit la loi. Il l'appelle à aimer Dieu de tout son cœur et à lui obéir. Jésus a cité ce livre pour résister au diable.",
+  "verset": "Deutéronome 6:4-5"
+ },
+ "JOS": {
+  "auteur": "Josué en grande partie, selon la tradition.",
+  "pour": "Le peuple d'Israël.",
+  "message": "Après Moïse, Josué conduit Israël dans le pays que Dieu avait promis. Les murs de Jéricho tombent, et le pays est partagé entre les tribus. Tu y vois que Dieu donne la victoire à ceux qui lui obéissent avec courage.",
+  "verset": "Josué 1:9"
+ },
+ "JDG": {
+  "auteur": "Inconnu ; la tradition juive nomme Samuel.",
+  "pour": "Le peuple d'Israël.",
+  "message": "Israël oublie Dieu, tombe sous l'oppression, crie à Dieu, et Dieu envoie un libérateur : Gédéon, Débora, Samson… Puis tout recommence. Le livre montre ce qui arrive quand chacun fait ce qui lui semble bon.",
+  "verset": "Juges 21:25"
+ },
+ "RUT": {
+  "auteur": "Inconnu ; la tradition juive nomme Samuel.",
+  "pour": "Le peuple d'Israël.",
+  "message": "Ruth, une étrangère, reste fidèle à sa belle-mère Naomi et choisit le Dieu d'Israël. Dieu prend soin d'elle par Boaz, qui l'épouse. Ruth devient l'arrière-grand-mère du roi David, et donc une ancêtre de Jésus.",
+  "verset": "Ruth 1:16"
+ },
+ "1SA": {
+  "auteur": "Inconnu ; Samuel, Nathan et Gad ont laissé des écrits (1 Chroniques 29:29).",
+  "pour": "Le peuple d'Israël.",
+  "message": "Samuel est le dernier juge. Le peuple réclame un roi : Saül est choisi, mais il désobéit. Dieu choisit alors David, un jeune berger, car Dieu regarde au cœur. Tu y vois le combat de David contre Goliath.",
+  "verset": "1 Samuel 16:7"
+ },
+ "2SA": {
+  "auteur": "Inconnu ; même ensemble que 1 Samuel.",
+  "pour": "Le peuple d'Israël.",
+  "message": "David devient roi de tout Israël. Dieu lui promet que sa royauté durera pour toujours : une promesse accomplie en Jésus. David pèche gravement, se repent, mais en paie les conséquences dans sa famille.",
+  "verset": "2 Samuel 7:16"
+ },
+ "1KI": {
+  "auteur": "Inconnu ; la tradition juive nomme Jérémie.",
+  "pour": "Le peuple d'Israël, pendant ou après l'exil.",
+  "message": "Salomon devient roi, reçoit la sagesse et bâtit le temple. Puis le royaume se divise en deux. Le prophète Élie affronte les prophètes de Baal au mont Carmel. Tu vois que le peuple va bien quand ses rois suivent Dieu.",
+  "verset": "1 Rois 18:21"
+ },
+ "2KI": {
+  "auteur": "Inconnu ; même ensemble que 1 Rois.",
+  "pour": "Le peuple d'Israël, pendant ou après l'exil.",
+  "message": "Élisée succède à Élie. Les rois se succèdent, la plupart loin de Dieu. Israël puis Juda sont emmenés en exil. Le livre explique pourquoi : le peuple n'a pas écouté les prophètes que Dieu envoyait.",
+  "verset": "2 Rois 17:13"
+ },
+ "1CH": {
+  "auteur": "Inconnu ; la tradition juive nomme Esdras.",
+  "pour": "Les Juifs revenus de l'exil.",
+  "message": "Le livre reprend l'histoire depuis Adam jusqu'au règne de David. Il rappelle au peuple revenu d'exil qu'il fait toujours partie du plan de Dieu, et que l'adoration de Dieu est au centre de sa vie.",
+  "verset": "1 Chroniques 16:34"
+ },
+ "2CH": {
+  "auteur": "Inconnu ; même ensemble que 1 Chroniques.",
+  "pour": "Les Juifs revenus de l'exil.",
+  "message": "De Salomon jusqu'à l'exil, le livre suit les rois de Juda. Quand le peuple s'humilie et prie, Dieu pardonne et relève. Le livre se termine sur la permission de retourner à Jérusalem.",
+  "verset": "2 Chroniques 7:14"
+ },
+ "EZR": {
+  "auteur": "Esdras, selon la tradition.",
+  "pour": "Les Juifs revenus de l'exil.",
+  "message": "Les Juifs rentrent de Babylone et rebâtissent le temple, malgré l'opposition. Puis Esdras, qui connaît bien la loi, ramène le peuple à la Parole de Dieu. Tu vois que Dieu tient ses promesses de retour.",
+  "verset": "Esdras 7:10"
+ },
+ "NEH": {
+  "auteur": "Néhémie.",
+  "pour": "Les Juifs revenus à Jérusalem.",
+  "message": "Néhémie, serviteur d'un roi perse, apprend que les murs de Jérusalem sont en ruine. Il prie, puis part les rebâtir avec le peuple, malgré les moqueries et les menaces. Un modèle de prière et de travail ensemble.",
+  "verset": "Néhémie 8:10"
+ },
+ "EST": {
+  "auteur": "Inconnu.",
+  "pour": "Les Juifs dispersés dans l'Empire perse.",
+  "message": "Une jeune femme juive, Esther, devient reine. Quand un ennemi veut détruire son peuple, elle risque sa vie pour parler au roi. Le nom de Dieu n'y est pas écrit, mais tu vois sa main partout.",
+  "verset": "Esther 4:14"
+ },
+ "JOB": {
+  "auteur": "Inconnu.",
+  "pour": "Tous ceux qui souffrent sans comprendre pourquoi.",
+  "message": "Job est un homme juste qui perd tout : ses biens, ses enfants, sa santé. Ses amis disent qu'il a sûrement péché. Job crie à Dieu, et Dieu lui répond. Tu y apprends à faire confiance à Dieu même quand tu ne comprends pas.",
+  "verset": "Job 19:25"
+ },
+ "PSA": {
+  "auteur": "Surtout David ; aussi Asaph, les fils de Koré, Salomon, Moïse et d'autres.",
+  "pour": "Le peuple de Dieu, pour prier et chanter.",
+  "message": "Ce sont 150 prières et chants : louange, merci, peur, larmes, repentance, confiance. Tu y trouves des mots pour parler à Dieu dans toutes les situations de ta vie.",
+  "verset": "Psaume 23:1"
+ },
+ "PRO": {
+  "auteur": "Surtout Salomon ; aussi Agur et le roi Lemuel.",
+  "pour": "Les jeunes, et tous ceux qui veulent vivre avec sagesse.",
+  "message": "De courts conseils pour la vie de tous les jours : le travail, l'argent, les paroles, l'amitié, la famille. Tout commence par la crainte de l'Éternel, c'est-à-dire le respect de Dieu.",
+  "verset": "Proverbes 3:5-6"
+ },
+ "ECC": {
+  "auteur": "« L'Ecclésiaste », fils de David, roi à Jérusalem ; la tradition pense à Salomon.",
+  "pour": "Tous ceux qui cherchent le sens de la vie.",
+  "message": "L'auteur a tout essayé : la richesse, le plaisir, la sagesse, le travail. Sans Dieu, tout lui semble vide. Sa conclusion : crains Dieu, obéis-lui, et profite des bons dons qu'il te donne.",
+  "verset": "Ecclésiaste 12:13"
+ },
+ "SNG": {
+  "auteur": "Salomon, selon le titre du livre.",
+  "pour": "Les époux, et tout le peuple de Dieu.",
+  "message": "Un chant d'amour entre un homme et une femme. Il montre que l'amour dans le mariage est un beau cadeau de Dieu. Beaucoup y voient aussi une image de l'amour de Dieu pour son peuple.",
+  "verset": "Cantique des cantiques 8:6-7"
+ },
+ "ISA": {
+  "auteur": "Le prophète Ésaïe.",
+  "pour": "Le peuple de Juda, à Jérusalem.",
+  "message": "Ésaïe annonce le jugement de Dieu sur le péché, mais surtout le salut. Il parle d'un enfant qui naîtra, d'un serviteur qui souffrira pour nos fautes : Jésus, des siècles à l'avance. Le nom Yeshaya vient de ce prophète.",
+  "verset": "Ésaïe 53:5"
+ },
+ "JER": {
+  "auteur": "Le prophète Jérémie, aidé de son secrétaire Baruc.",
+  "pour": "Le peuple de Juda, avant et pendant l'exil.",
+  "message": "Jérémie appelle le peuple à revenir à Dieu, mais personne ne l'écoute. Il pleure, il est rejeté, mis en prison. Pourtant Dieu lui fait annoncer une nouvelle alliance, écrite dans les cœurs.",
+  "verset": "Jérémie 29:11"
+ },
+ "LAM": {
+  "auteur": "Jérémie, selon la tradition.",
+  "pour": "Le peuple de Juda, après la destruction de Jérusalem.",
+  "message": "Cinq chants de deuil sur Jérusalem détruite. Au milieu des larmes brille une grande espérance : les bontés de l'Éternel ne sont pas épuisées, elles se renouvellent chaque matin.",
+  "verset": "Lamentations 3:22-23"
+ },
+ "EZK": {
+  "auteur": "Le prophète Ézéchiel, prêtre exilé à Babylone.",
+  "pour": "Les Juifs en exil.",
+  "message": "Ézéchiel voit la gloire de Dieu, même loin de Jérusalem. Il annonce que Dieu donnera un cœur nouveau et son Esprit. Dans la vallée des ossements desséchés, Dieu rend la vie à un peuple mort.",
+  "verset": "Ézéchiel 36:26"
+ },
+ "DAN": {
+  "auteur": "Daniel, selon la tradition.",
+  "pour": "Les Juifs en exil, et les croyants sous la pression.",
+  "message": "Daniel et ses amis restent fidèles à Dieu dans une cour païenne : la fournaise, la fosse aux lions. Puis Daniel reçoit des visions sur les royaumes de la terre et sur le royaume de Dieu qui ne finira jamais.",
+  "verset": "Daniel 3:17-18"
+ },
+ "HOS": {
+  "auteur": "Le prophète Osée.",
+  "pour": "Le royaume d'Israël, au nord.",
+  "message": "Dieu demande à Osée d'épouser une femme infidèle et de la reprendre. C'est l'image d'Israël, qui court après d'autres dieux, et de Dieu, qui l'aime encore et l'appelle à revenir.",
+  "verset": "Osée 6:6"
+ },
+ "JOL": {
+  "auteur": "Le prophète Joël.",
+  "pour": "Le peuple de Juda.",
+  "message": "Une invasion de sauterelles ravage le pays. Joël appelle à revenir à Dieu de tout son cœur. Il annonce que Dieu répandra son Esprit sur tous : Pierre cite ce passage le jour de la Pentecôte.",
+  "verset": "Joël 2:28"
+ },
+ "AMO": {
+  "auteur": "Amos, un berger devenu prophète.",
+  "pour": "Le royaume d'Israël, au nord.",
+  "message": "Le pays est riche, mais les pauvres sont écrasés. Amos dit que Dieu n'accepte pas les cultes quand la justice manque. Il veut que la droiture coule comme une rivière.",
+  "verset": "Amos 5:24"
+ },
+ "OBA": {
+  "auteur": "Le prophète Abdias.",
+  "pour": "Le peuple d'Édom, et Juda.",
+  "message": "Le plus court livre de l'Ancien Testament. Édom s'est réjoui du malheur de Jérusalem. Dieu annonce qu'il jugera l'orgueil et que son royaume l'emportera.",
+  "verset": "Abdias 1:15"
+ },
+ "JON": {
+  "auteur": "Le livre raconte l'histoire du prophète Jonas.",
+  "pour": "Le peuple d'Israël.",
+  "message": "Dieu envoie Jonas à Ninive, une ville ennemie. Jonas fuit, est avalé par un grand poisson, puis obéit. Ninive se repent et Dieu pardonne. Tu y vois que Dieu aime aussi ceux que nous n'aimons pas.",
+  "verset": "Jonas 4:11"
+ },
+ "MIC": {
+  "auteur": "Le prophète Michée.",
+  "pour": "Juda et Israël.",
+  "message": "Michée dénonce les injustices et annonce le jugement. Il annonce aussi qu'un chef naîtra à Bethléhem : c'est Jésus. Il résume ce que Dieu attend : pratiquer la justice, aimer la bonté, marcher humblement avec Dieu.",
+  "verset": "Michée 6:8"
+ },
+ "NAM": {
+  "auteur": "Le prophète Nahum.",
+  "pour": "Le peuple de Juda.",
+  "message": "Ninive, capitale cruelle de l'Assyrie, va tomber. Nahum rassure le peuple : Dieu est patient, mais il ne laisse pas le mal impuni. Il est un refuge pour ceux qui se confient en lui.",
+  "verset": "Nahum 1:7"
+ },
+ "HAB": {
+  "auteur": "Le prophète Habacuc.",
+  "pour": "Le peuple de Juda.",
+  "message": "Habacuc pose ses questions à Dieu : pourquoi le mal ? pourquoi le silence ? Dieu répond, et Habacuc finit par se réjouir en Dieu, même quand tout manque. « Le juste vivra par sa foi. »",
+  "verset": "Habacuc 2:4"
+ },
+ "ZEP": {
+  "auteur": "Le prophète Sophonie.",
+  "pour": "Le peuple de Juda.",
+  "message": "Sophonie annonce le jour de l'Éternel, un jour de jugement. Mais il termine par une promesse : Dieu se réjouira de son peuple et chantera de joie à cause de lui.",
+  "verset": "Sophonie 3:17"
+ },
+ "HAG": {
+  "auteur": "Le prophète Aggée.",
+  "pour": "Les Juifs revenus de l'exil.",
+  "message": "Le peuple a construit ses maisons mais a laissé le temple en ruine. Aggée l'appelle à remettre Dieu à la première place. Le peuple obéit, et Dieu promet d'être avec lui.",
+  "verset": "Aggée 2:4"
+ },
+ "ZEC": {
+  "auteur": "Le prophète Zacharie.",
+  "pour": "Les Juifs revenus de l'exil.",
+  "message": "Zacharie encourage le peuple à rebâtir le temple, par l'Esprit de Dieu et non par la force. Il annonce un roi humble monté sur un âne, et un berger frappé : Jésus.",
+  "verset": "Zacharie 4:6"
+ },
+ "MAL": {
+  "auteur": "Le prophète Malachie.",
+  "pour": "Les Juifs revenus de l'exil.",
+  "message": "Le peuple sert Dieu sans cœur : offrandes de mauvaise qualité, mariages brisés. Malachie l'appelle à revenir à Dieu, et annonce un messager qui préparera le chemin du Seigneur : Jean-Baptiste.",
+  "verset": "Malachie 3:7"
+ },
+ "MAT": {
+  "auteur": "Matthieu, collecteur d'impôts devenu disciple de Jésus.",
+  "pour": "Surtout des Juifs devenus chrétiens.",
+  "message": "Matthieu montre que Jésus est le roi promis dans l'Ancien Testament. Tu y lis le Sermon sur la montagne, les paraboles, la mort et la résurrection de Jésus, et son ordre de faire des disciples.",
+  "verset": "Matthieu 28:19-20"
+ },
+ "MRK": {
+  "auteur": "Marc, compagnon de Pierre et de Paul, selon la tradition.",
+  "pour": "Surtout des chrétiens non juifs, probablement à Rome.",
+  "message": "Le plus court des quatre Évangiles, plein d'action. Jésus guérit, chasse les démons, enseigne, puis donne sa vie. Il est venu pour servir et pour donner sa vie comme rançon pour beaucoup.",
+  "verset": "Marc 10:45"
+ },
+ "LUK": {
+  "auteur": "Luc, médecin et compagnon de Paul.",
+  "pour": "Théophile, et tous ceux qui veulent savoir ce qui s'est vraiment passé.",
+  "message": "Luc a fait une enquête soignée. Il montre Jésus, Sauveur de tous, proche des pauvres, des femmes, des malades et des pécheurs. Tu y lis la naissance de Jésus et la parabole du fils prodigue.",
+  "verset": "Luc 19:10"
+ },
+ "JHN": {
+  "auteur": "Jean, disciple de Jésus.",
+  "pour": "Tous, pour qu'ils croient en Jésus.",
+  "message": "Jean montre que Jésus est le Fils de Dieu venu sur la terre. Il raconte ses miracles et ses paroles : « Je suis le pain de vie », « Je suis le chemin ». C'est un très bon livre pour commencer à lire la Bible.",
+  "verset": "Jean 3:16"
+ },
+ "ACT": {
+  "auteur": "Luc, le même auteur que l'Évangile de Luc.",
+  "pour": "Théophile, et toute l'Église.",
+  "message": "Après la résurrection, Jésus monte au ciel et le Saint-Esprit descend sur les disciples. L'Église naît à Jérusalem, puis l'Évangile se répand jusqu'à Rome, par Pierre, puis par Paul.",
+  "verset": "Actes 1:8"
+ },
+ "ROM": {
+  "auteur": "L'apôtre Paul.",
+  "pour": "Les chrétiens de Rome.",
+  "message": "Paul explique clairement l'Évangile : tous ont péché, mais Dieu nous déclare justes gratuitement, par la foi en Jésus. Puis il montre comment vivre avec l'Esprit et s'aimer les uns les autres.",
+  "verset": "Romains 3:23-24"
+ },
+ "1CO": {
+  "auteur": "L'apôtre Paul.",
+  "pour": "L'Église de Corinthe, une ville grande et pleine de péchés.",
+  "message": "L'Église a beaucoup de problèmes : divisions, immoralité, procès, désordre dans le culte. Paul corrige avec amour. Tu y trouves le grand chapitre sur l'amour (chapitre 13) et la résurrection (chapitre 15).",
+  "verset": "1 Corinthiens 13:13"
+ },
+ "2CO": {
+  "auteur": "L'apôtre Paul.",
+  "pour": "L'Église de Corinthe.",
+  "message": "Paul ouvre son cœur. Il parle de ses souffrances et de la force de Dieu dans sa faiblesse. Il montre que celui qui est en Christ est une nouvelle créature, et appelle à la générosité.",
+  "verset": "2 Corinthiens 12:9"
+ },
+ "GAL": {
+  "auteur": "L'apôtre Paul.",
+  "pour": "Les Églises de Galatie.",
+  "message": "Certains disaient qu'il fallait obéir à la loi de Moïse pour être sauvé. Paul répond avec force : on est sauvé par la foi en Jésus seul. Libres en Christ, nous marchons selon l'Esprit et portons son fruit.",
+  "verset": "Galates 2:20"
+ },
+ "EPH": {
+  "auteur": "L'apôtre Paul, écrivant de prison.",
+  "pour": "Les chrétiens d'Éphèse et des environs.",
+  "message": "Paul montre tout ce que Dieu nous a donné en Christ : choisis, pardonnés, sauvés par grâce. Puis il dit comment vivre ensemble, en famille et dans l'Église, et comment revêtir les armes de Dieu.",
+  "verset": "Éphésiens 2:8-9"
+ },
+ "PHP": {
+  "auteur": "L'apôtre Paul, écrivant de prison.",
+  "pour": "L'Église de Philippes.",
+  "message": "Une lettre pleine de joie, même en prison. Paul dit merci aux Philippiens pour leur aide. Il les appelle à l'humilité de Jésus, à se réjouir toujours et à ne s'inquiéter de rien.",
+  "verset": "Philippiens 4:6-7"
+ },
+ "COL": {
+  "auteur": "L'apôtre Paul, écrivant de prison.",
+  "pour": "L'Église de Colosses.",
+  "message": "De fausses idées troublaient l'Église. Paul montre que Jésus est au-dessus de tout : en lui habite toute la plénitude de Dieu. Nous n'avons besoin de rien d'autre que lui.",
+  "verset": "Colossiens 2:9-10"
+ },
+ "1TH": {
+  "auteur": "L'apôtre Paul, avec Silas et Timothée.",
+  "pour": "L'Église de Thessalonique, encore jeune.",
+  "message": "Paul encourage ces nouveaux croyants persécutés. Il les console au sujet de ceux qui sont morts : Jésus reviendra, et les morts en Christ ressusciteront. En attendant, vivez dans la sainteté et la joie.",
+  "verset": "1 Thessaloniciens 4:16-17"
+ },
+ "2TH": {
+  "auteur": "L'apôtre Paul, avec Silas et Timothée.",
+  "pour": "L'Église de Thessalonique.",
+  "message": "Certains pensaient que le jour du Seigneur était déjà venu, et ne travaillaient plus. Paul les rassure et les corrige : restez fermes, et travaillez en attendant le retour de Jésus.",
+  "verset": "2 Thessaloniciens 3:3"
+ },
+ "1TI": {
+  "auteur": "L'apôtre Paul.",
+  "pour": "Timothée, jeune responsable de l'Église d'Éphèse.",
+  "message": "Paul conseille Timothée : garder le bon enseignement, prier pour tous, choisir des responsables qui ont une vie droite, et faire attention à l'amour de l'argent.",
+  "verset": "1 Timothée 4:12"
+ },
+ "2TI": {
+  "auteur": "L'apôtre Paul, en prison peu avant sa mort.",
+  "pour": "Timothée, son fils dans la foi.",
+  "message": "La dernière lettre de Paul. Il encourage Timothée à ne pas avoir honte, à supporter les souffrances et à prêcher la Parole. Toute l'Écriture vient de Dieu et nous forme.",
+  "verset": "2 Timothée 3:16-17"
+ },
+ "TIT": {
+  "auteur": "L'apôtre Paul.",
+  "pour": "Tite, responsable des Églises de l'île de Crète.",
+  "message": "Paul explique comment organiser l'Église et choisir de bons responsables. La grâce de Dieu nous a sauvés et nous apprend à vivre avec sagesse et à faire le bien.",
+  "verset": "Tite 2:11-12"
+ },
+ "PHM": {
+  "auteur": "L'apôtre Paul, écrivant de prison.",
+  "pour": "Philémon, un chrétien qui avait un esclave nommé Onésime.",
+  "message": "Onésime s'était enfui, puis il a rencontré Jésus par Paul. Paul le renvoie à Philémon et lui demande de l'accueillir comme un frère. Une belle leçon de pardon et de réconciliation.",
+  "verset": "Philémon 1:16"
+ },
+ "HEB": {
+  "auteur": "Inconnu.",
+  "pour": "Des chrétiens juifs tentés de revenir en arrière.",
+  "message": "Jésus est plus grand que les anges, que Moïse et que les prêtres. Son sacrifice suffit pour toujours. Le livre appelle à tenir ferme dans la foi, en regardant à Jésus, comme les héros du chapitre 11.",
+  "verset": "Hébreux 12:2"
+ },
+ "JAS": {
+  "auteur": "Jacques, frère de Jésus et responsable de l'Église de Jérusalem.",
+  "pour": "Les chrétiens juifs dispersés.",
+  "message": "Une foi vraie se voit dans la vie. Jacques parle des épreuves, de la langue, des riches et des pauvres, de la prière. Il ne suffit pas d'écouter la Parole : il faut la mettre en pratique.",
+  "verset": "Jacques 1:22"
+ },
+ "1PE": {
+  "auteur": "L'apôtre Pierre.",
+  "pour": "Les chrétiens dispersés et persécutés.",
+  "message": "Pierre encourage ceux qui souffrent pour leur foi. Nous avons une espérance vivante grâce à la résurrection de Jésus. Soyez saints, soumis, et prêts à expliquer votre espérance.",
+  "verset": "1 Pierre 5:7"
+ },
+ "2PE": {
+  "auteur": "L'apôtre Pierre, peu avant sa mort.",
+  "pour": "Les chrétiens, menacés par de faux enseignants.",
+  "message": "Pierre appelle à grandir dans la foi et à se méfier des faux docteurs. Jésus reviendra : si Dieu attend, c'est par patience, parce qu'il veut que tous viennent à la repentance.",
+  "verset": "2 Pierre 3:9"
+ },
+ "1JN": {
+  "auteur": "L'apôtre Jean.",
+  "pour": "Des chrétiens troublés par de faux enseignements.",
+  "message": "Jean veut que tu saches que tu as la vie éternelle. Dieu est lumière et Dieu est amour. Celui qui connaît Dieu marche dans la lumière, confesse ses péchés et aime ses frères.",
+  "verset": "1 Jean 1:9"
+ },
+ "2JN": {
+  "auteur": "L'apôtre Jean, qui se nomme « l'ancien ».",
+  "pour": "« La dame élue et ses enfants » : sans doute une Église.",
+  "message": "Une courte lettre : marchez dans la vérité et dans l'amour, et n'accueillez pas ceux qui nient que Jésus est venu dans la chair.",
+  "verset": "2 Jean 1:6"
+ },
+ "3JN": {
+  "auteur": "L'apôtre Jean, « l'ancien ».",
+  "pour": "Gaïus, un chrétien qu'il aime.",
+  "message": "Jean félicite Gaïus pour son accueil des serviteurs de Dieu, et met en garde contre Diotrèphe, qui aime être le premier. Imite ce qui est bien.",
+  "verset": "3 Jean 1:11"
+ },
+ "JUD": {
+  "auteur": "Jude, frère de Jacques et de Jésus.",
+  "pour": "Des chrétiens menacés par de faux enseignants.",
+  "message": "Jude appelle à combattre pour la foi. Il décrit le danger des faux docteurs et termine par une belle louange à Dieu, qui peut nous garder de toute chute.",
+  "verset": "Jude 1:24-25"
+ },
+ "REV": {
+  "auteur": "L'apôtre Jean, exilé sur l'île de Patmos.",
+  "pour": "Sept Églises d'Asie, et toute l'Église.",
+  "message": "Jésus ressuscité se montre à Jean et lui révèle ce qui doit arriver. Malgré les persécutions, l'Agneau a vaincu. À la fin, Dieu fait toutes choses nouvelles et essuie toute larme.",
+  "verset": "Apocalypse 21:4"
+ }
+}

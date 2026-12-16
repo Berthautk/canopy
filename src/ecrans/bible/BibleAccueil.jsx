@@ -1,4 +1,6 @@
-import { useState } from 'preact/hooks';
+import { useState, useEffect } from 'preact/hooks';
+import { etatsVersions, verifierVersion, telechargerVersion } from '../../bible/bible.js';
+import { notifier } from '../../composants/Notification.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { positionLecture } from '../../donnees/annotations.js';
@@ -29,7 +31,7 @@ function LectureEnCours({ pos }) {
   const nom = code === 'PSA' ? 'Psaume' : livre.nom;
   return (
     <section class="bb-encours">
-      <h2 class="bb-encours__titre"><Icone nom="bible" taille={22} /> Ma lecture en cours</h2>
+      <h2 class="bb-encours__titre"><Icone nom="bible" taille={22} /> {pos ? 'Reprendre ma lecture' : 'Commencer ma lecture'}</h2>
       <div class="bb-encours__corps">
         <a class="bb-encours__img" href={lien}><img src="/assets/paysages/arbre-coucher-de-soleil.webp" alt="" loading="lazy" /><b>{livre.nom}</b></a>
         <div class="bb-encours__info">
@@ -38,7 +40,28 @@ function LectureEnCours({ pos }) {
           <small>{pos ? `Chapitre ${c} sur ${nb}` : 'Commence par l\'Évangile de Jean'}</small>
         </div>
       </div>
-      <a class="bb-encours__go" href={lien}><Icone nom="lecture" taille={20} /> {pos ? 'Continuer la lecture' : 'Commencer la lecture'}</a>
+      <a class="bb-encours__go" href={lien}><Icone nom="lecture" taille={20} /> {pos ? `Reprendre : ${nom} ${c}` : 'Commencer la lecture'}</a>
+    </section>
+  );
+}
+
+// « La Bible sur mon téléphone » : un toucher la télécharge en entier (version choisie), pour la lire sans réseau.
+function BibleHorsLigne() {
+  useSignal(reglages);
+  const version = versionActive(), e = useSignal(etatsVersions)[version] || {};
+  useEffect(() => { verifierVersion(version); }, [version]);
+  const nom = PAR_ID[version]?.nom || 'Louis Segond';
+  if (e.statut === 'complet') return <p class="bb-horsligne bb-horsligne--ok"><Icone nom="verifie" taille={18} /> La Bible {nom} est sur ton téléphone : tu peux la lire sans internet.</p>;
+  if (!e.statut || e.statut === 'indisponible') return null;
+  const enCours = e.statut === 'en-cours';
+  const lancer = async () => { await telechargerVersion(version); const f = etatsVersions.valeur[version]; notifier(f?.statut === 'complet' ? 'La Bible est maintenant sur ton téléphone' : 'Connexion interrompue : touche pour reprendre'); };
+  return (
+    <section class="carte bb-horsligne">
+      <div class="bb-horsligne__haut"><span class="ligne__icone"><Icone nom="telecharger" /></span>
+        <div><b>Lire la Bible sans internet</b>
+          <small>{enCours ? `Téléchargement… ${e.fait} / ${e.total} livres` : e.statut === 'erreur' ? `Connexion interrompue (${e.fait} / ${e.total} livres).` : `Télécharge-la une seule fois (environ 4,5 Mo), de préférence avec le wifi.${e.fait ? ` Déjà ${e.fait} livres sur 66.` : ''}`}</small></div></div>
+      {enCours && <div class="progression progression--fine"><span style={{ width: Math.max(2, (e.fait / e.total) * 100) + '%' }} /></div>}
+      {!enCours && <button class="bouton bouton--or" style="width:100%" onClick={lancer}><Icone nom="telecharger" taille={18} /> {e.statut === 'erreur' || e.fait ? 'Terminer le téléchargement' : 'Télécharger la Bible'}</button>}
     </section>
   );
 }
@@ -61,6 +84,10 @@ export function BibleAccueil() {
           <blockquote>« Le salut est auprès de l'Éternel : que ta bénédiction soit sur ton peuple ! » <b>Psaume 3:9</b></blockquote>
         </div>
       </section>
+      <LectureEnCours pos={pos} />
+      <CartePlanJour style="margin-top:12px" />
+      <BibleHorsLigne />
+
       <div class="bb-tuiles">
         {CARTES.map(([lien, titre, texte, icone, image]) => (
           <a class="bb-tuile" href={'#/' + lien}>
@@ -74,9 +101,6 @@ export function BibleAccueil() {
       <div class="bb-themes">
         {SUJETS.slice(0, 4).map((x) => <a href={'#/bible/sujets/' + x.id}><img src={x.image} alt="" loading="lazy" /><b>{x.titre}</b></a>)}
       </div>
-
-      <LectureEnCours pos={pos} />
-      <CartePlanJour style="margin-top:12px" />
 
       <div class="liste" style="margin-top:12px">
         <a class="carte ligne" href="#/bible/ressources">

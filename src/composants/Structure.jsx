@@ -12,15 +12,17 @@ import { barreLecture } from './barreLecture.js';
 import { RUBRIQUES, ouvrirRoute } from './Navigation.jsx';
 import { journeeDejaFinie, faitsJour } from '../donnees/journee.js';
 import { voix, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, VITESSES_VOIX } from '../audio/voix.js';
+import { sommeil, programmerSommeil, annulerSommeil, minutesRestantes } from '../audio/sommeil.js';
 
 // Lecteur de la Bible : quand la voix lit le chapitre, il prend la place de la bande du haut.
 function LecteurBible({ lecture }) {
-  const v = useSignal(voix), rg = useSignal(reglages);
+  const v = useSignal(voix), rg = useSignal(reglages), so = useSignal(sommeil);
   const [menu, setMenu] = useState(false);
+  const sommeilActif = !!(so.fin || so.finChapitre);
   const iv = VITESSES_VOIX.indexOf(v.vitesse);
   return (
     <div class="sous-titre sous-titre--lecture sous-titre--lecteur" role="group" aria-label="Lecture à voix haute">
-      <button class="rond rond--haut rond--plat" onClick={() => setMenu(!menu)} aria-label="Options d'écoute" aria-expanded={menu}><Icone nom="reglages" taille={18} /></button>
+      <button class={'rond rond--haut rond--plat' + (sommeilActif ? ' lecteur-bible__reglages--sommeil' : '')} onClick={() => setMenu(!menu)} aria-label={"Options d'écoute" + (sommeilActif ? ' (minuterie de sommeil active)' : '')} aria-expanded={menu}><Icone nom="reglages" taille={18} /></button>
       <button class="rond rond--haut rond--plat" onClick={() => sauterVoix(-1)} aria-label="Verset précédent"><Icone nom="precedent" taille={20} /></button>
       <button class="lecteur-bible__jouer" onClick={v.lecture ? pauseVoix : reprendreVoix} aria-label={v.lecture ? 'Pause' : 'Reprendre'}><Icone nom={v.lecture ? 'pause' : 'lecture'} taille={22} /></button>
       <button class="rond rond--haut rond--plat" onClick={() => sauterVoix(1)} aria-label="Verset suivant"><Icone nom="chevron" taille={20} /></button>
@@ -31,6 +33,12 @@ function LecteurBible({ lecture }) {
         <div class="lecteur-bible__menu" role="dialog" aria-label="Options d'écoute">
           <button class={'puce' + (rg.enchainerBible !== false ? ' puce--active' : '')} aria-pressed={rg.enchainerBible !== false} onClick={() => modifierReglages({ enchainerBible: rg.enchainerBible === false })}>Enchaîner les chapitres : {rg.enchainerBible !== false ? 'oui' : 'non'}</button>
           <button class={'puce' + (rg.boucleBible ? ' puce--active' : '')} aria-pressed={!!rg.boucleBible} onClick={() => modifierReglages({ boucleBible: !rg.boucleBible })}>Relire en boucle : {rg.boucleBible ? 'oui' : 'non'}</button>
+          <p class="lecteur-bible__sous">Minuterie de sommeil : {so.fin ? `arrêt dans ${minutesRestantes(so)} min` : so.finChapitre ? 'arrêt à la fin du chapitre' : 'non'}</p>
+          <div class="lecteur-bible__puces" role="group" aria-label="Minuterie de sommeil">
+            {[[15, '15 min'], [30, '30 min'], [60, '1 h'], ['chapitre', 'Fin du chapitre']].map(([m, lib]) => (
+              <button class="puce" onClick={() => { programmerSommeil(m); setMenu(false); }}>{lib}</button>))}
+            {sommeilActif && <button class="puce puce--active" onClick={annulerSommeil}>Annuler</button>}
+          </div>
           {v.muet && <p class="ligne__desc" style="margin:4px 0 0">Ce téléphone n'a pas de voix de lecture : le texte se colore à ton rythme.</p>}
           {v.aucuneVoixFr && !v.muet && <p class="ligne__desc" style="margin:4px 0 0">Aucune voix française : installe-la dans les réglages du téléphone (« Synthèse vocale »).</p>}
         </div>

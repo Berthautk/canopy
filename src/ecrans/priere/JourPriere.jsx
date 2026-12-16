@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
-import { lireReference } from '../../bible/references.js';
+import { lireReference, ecrireReference, PAR_CODE } from '../../bible/references.js';
 import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
 import { PlanTheme, PassageCite, useHauteurEntete } from './Priere.jsx';
 import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, sujetsDe } from '../../donnees/priereDuJour.js';
@@ -11,6 +11,22 @@ import { aiPrie } from '../../donnees/priere.js';
 const IMAGE = '/assets/priere/mains-levees.webp';
 // « Passage : Galates 2.16-21 ; 3.11 (Habacuc 2.4) » : on ne montre sous forme de carte que les passages qui se lisent seuls.
 const passagesLisibles = (p) => p.split(';').map((x) => x.replace(/\(.*?\)/g, '').trim()).filter((x) => x && lireReference(x));
+
+// « Lire le chapitre » : les chapitres du passage, chacun une seule fois.
+// « Galates 2.16-21 et 3.11 (Habacuc 2.4) » → Galates 2, Galates 3 ; « Actes 13.1-4 ; 14.21-23 » → Actes 13, Actes 14.
+// Les textes cités entre parenthèses ne sont pas repris.
+function chapitresDuPassage(p) {
+  const res = []; let livre = '';
+  for (const brut of p.replace(/\(.*?\)/g, '').split(/;| et /)) {
+    let x = brut.trim(); if (!x) continue;
+    if (/^\d{1,3}[.:]/.test(x)) x = livre + ' ' + x;                         // « 3.11 » : même livre que la partie d'avant
+    const r = lireReference(x) || lireReference(x.replace(/[-–]\s*\d{1,3}\s*$/, ''));   // « Philémon 4-21 »
+    if (!r) continue;
+    livre = PAR_CODE[r.code].nom;
+    if (!res.some((y) => y.code === r.code && y.c === r.c)) res.push(r);
+  }
+  return res;
+}
 
 // La fiche d'un jour de « Prier comme Paul » : côté Enseignement (thème, passage, introduction) et côté Prière (points, déclaration, verset).
 export function JourPriere({ n, guide }) {
@@ -27,6 +43,7 @@ export function JourPriere({ n, guide }) {
   if (!j) return <div class="page"><p class="verset__attente">Chargement de la prière du jour…</p></div>;
   const sujets = sujetsDe(j), nbPoints = sujets.length, minutes = j.temps.reduce((a, x) => a + x.minutes, 0);
   const lisibles = passagesLisibles(j.passage);
+  const chapitres = chapitresDuPassage(j.passage);
   const suivantOk = num < DERNIER_JOUR && num + 1 <= joursEcoules();
   const appel = `${j.temps.length} temps, ${nbPoints} points, environ ${minutes} minutes. Un point s'affiche à la fois : prie-le à voix haute si tu peux, avec tes propres mots.`;
   const allerA = (a) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -45,6 +62,10 @@ export function JourPriere({ n, guide }) {
           <p class="theme-etape__intertitre">Passage du jour : <TexteRefs texte={j.passage} /></p>
           <p>{j.introduction}</p>
           {lisibles.map((r) => <PassageCite reference={r} />)}
+          {chapitres.length > 0 && <div class="jp-lire">
+            {chapitres.map((r) => <a class="bouton bouton--contour jp-lire__bouton" href={`#/bible/lire/${r.code}/${r.c}${r.v ? '/' + r.v : ''}`}>
+              <Icone nom="bible" taille={18} /> Lire le chapitre : {ecrireReference({ code: r.code, c: r.c })}</a>)}
+          </div>}
         </div>
       </section>
       <section id="t-prier" class="theme-etape">

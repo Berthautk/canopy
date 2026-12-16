@@ -36,7 +36,6 @@ export function ChoixVersion({ fermer }) {
                   {e.statut === 'complet' ? <span class="versions__ok"><Icone nom="verifie" taille={14} /> Sur ton téléphone</span>
                     : e.statut === 'en-cours' ? <span>Téléchargement… {e.fait} / {e.total}</span>
                     : e.statut === 'erreur' ? <button class="lien" onClick={() => telechargerVersion(v.id)}>Échec : réessayer</button>
-                    : v.id === 'LSG' ? <span>Fournie avec l'application</span>
                     : <button class="lien" onClick={() => telechargerVersion(v.id)}>Télécharger pour lire sans internet</button>}
                 </div>
               </li>
