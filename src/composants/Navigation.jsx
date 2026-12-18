@@ -1,7 +1,7 @@
 import { lireDisciples } from '../donnees/carnet.js';
 import { useState, useEffect, useRef, useLayoutEffect } from 'preact/hooks';
 import { Icone } from './Icone.jsx';
-import { route, viaOnglet } from '../outils/routeur.js';
+import { route, viaOnglet, provenance } from '../outils/routeur.js';
 import { useSignal, signal } from '../outils/signal.js';
 import { partager } from '../outils/partage.js';
 import { numeroEns } from '../donnees/contenu.js';
@@ -125,8 +125,13 @@ const Glyphe = ({ nom, taille = 22 }) => nom === 'whatsapp'
     ? <svg width={taille} height={taille} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5h.01M12 12h.01M12 19h.01" /></svg>
     : <Icone nom={nom} taille={taille} />;
 
+// Pendant une fiche de suivi, aller à la Bible est un détour : la fiche reste ouverte et on y revient à la même place.
+const estFiche = (h) => /^#\/accompagner\/pas\//.test(h || '');
 export function ouvrirRoute(r, ancre) {
-  viaOnglet();
+  const versBible = /^bible(\/|$)/.test(r || '');
+  const depuisFiche = estFiche(route.valeur.hash) || (route.valeur.segments[0] === 'bible' && estFiche(provenance.valeur?.hash));
+  if (!(versBible && depuisFiche)) viaOnglet();
+  else if (r === 'bible' && estFiche(route.valeur.hash)) r = 'bible/lire';  // reprendre la lecture là où on l'avait laissée
   if (/^https?:/.test(r)) { open(r, '_blank', 'noopener'); return; }
   const h = '#/' + r;
   const montrer = () => { if (!ancre) return; let n = 0; const essai = () => { const el = document.querySelector(ancre); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); else if (n++ < 20) setTimeout(essai, 80); }; setTimeout(essai, 60); };

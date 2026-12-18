@@ -1,12 +1,12 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useState, useRef } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { ACCOMPAGNEMENT, ENSEIGNEMENTS, chargerFiche, numeroEns } from '../../donnees/contenu.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
-import { aller, remplacer, retourVers, revenirOuRemplacer } from '../../outils/routeur.js';
-import { useSignal } from '../../outils/signal.js';
+import { aller, remplacer, retourVers, revenirOuRemplacer, route } from '../../outils/routeur.js';
+import { useSignal, signal } from '../../outils/signal.js';
 import { compter } from '../../donnees/mesure.js';
 import { partager, copier } from '../../outils/partage.js';
 import { telechargerAgenda, dateDe, messageRdv, quand } from '../../donnees/rendezVous.js';
@@ -136,6 +136,60 @@ function ConseilsDeLaSemaine({ s, prenom, pourBerger, fait }) {
   return etat.f ? <CarteSemaine s={s} fiche={etat.f} prenom={prenom} pourBerger={pourBerger} fait={fait} /> : null;
 }
 
+// ---------- En quittant une fiche pendant la rencontre : « Avez-vous fini ce thème ? » ----------
+// Le berger qui quitte la fiche (sauf pour lire la Bible) dit si le thème est fini : oui, le thème suivant
+// est remis ; non, le disciple continue ce thème et reçoit les activités de la semaine.
+const rencontresNotees = new Set();
+const noterRencontre = (did, pid) => rencontresNotees.add(did + '|' + pid);
+const questionDepart = signal(null);
+function useQuestionEnPartant(info) {
+  const ref = useRef(info); ref.current = info;
+  useEffect(() => {
+    const h0 = route.valeur.hash;
+    return () => {
+      const i = ref.current;
+      if (!i || route.valeur.hash === h0 || rencontresNotees.has(i.d.id + '|' + i.id)) return;
+      const dest = route.valeur.segments[0];
+      if (dest === 'bible' || dest === 'montrer') return;   // un détour par la Bible : la fiche reste ouverte
+      questionDepart.valeur = { ...i, retour: h0 };
+    };
+  }, []);
+}
+
+export function QuestionFinTheme() {
+  const q = useSignal(questionDepart);
+  const [envoi, setEnvoi] = useState(false);
+  if (!q) return null;
+  const { d, id, titre, suivant } = q;
+  const repondre = async (fini) => {
+    setEnvoi(true);
+    try {
+      noterRencontre(d.id, id);
+      if (fini && suivant) await avancerDisciple(d, suivant.id);
+      if (fini && !suivant) notifier('Parcours terminé ! Gloire à Dieu.');
+      else {
+        await fixerSemaine(d, fini ? { pas: suivant.id, fini: true, partie: -1 } : { pas: id, fini: false, partie: -1 });
+        compter(fini ? 'suivi-pas-fini' : 'suivi-pas-en-cours', id);
+        notifier(fini ? `Thème ${suivant.numero} remis à ${d.prenom}` : `C'est noté : ${d.prenom} continue ce thème cette semaine.`);
+      }
+      questionDepart.valeur = null;
+    } catch (err) { notifier(err.message); }
+    setEnvoi(false);
+  };
+  return (
+    <div class="sortie" role="dialog" aria-modal="true" aria-labelledby="fin-theme-titre">
+      <div class="sortie__boite">
+        <span class="sortie__icone"><Icone nom="groupe" taille={30} /></span>
+        <h2 id="fin-theme-titre">Avez-vous fini ce thème ?</h2>
+        <p><b>{titre}</b>, avec {d.prenom}.</p>
+        <button class="bouton bouton--or" disabled={envoi} onClick={() => repondre(true)}>{suivant ? `Oui, fini : remettre le thème ${suivant.numero}` : 'Oui, le parcours est fini'}</button>
+        <button class="bouton bouton--contour" disabled={envoi} onClick={() => repondre(false)}>Non, pas encore : {d.prenom} continue cette semaine</button>
+        <button class="lien" disabled={envoi} style="margin-top:6px" onClick={() => { questionDepart.valeur = null; location.hash = q.retour; }}>Revenir à la fiche</button>
+      </div>
+    </div>
+  );
+}
+
 // Fin de rencontre : le berger dit où ils se sont arrêtés, puis voit ce que le disciple fera pendant la semaine.
 function FinRencontre({ f, d, suivant, id }) {
   const [choix, setChoix] = useState(null);           // index de la dernière partie faite, ou 'fini'
@@ -145,6 +199,7 @@ function FinRencontre({ f, d, suivant, id }) {
     setEnvoi(true);
     try {
       const fini = choix === 'fini';
+      noterRencontre(d.id, id);
       if (fini && suivant) await avancerDisciple(d, suivant.id);
       if (fini && !suivant) { notifier('Parcours terminé ! Gloire à Dieu.'); revenirOuRemplacer('accompagner/encadreur/' + d.id); return; }
       const s = await fixerSemaine(d, fini ? { pas: suivant.id, fini: true, partie: -1 } : { pas: id, fini: false, partie: choix });
@@ -587,6 +642,7 @@ export function Pas({ id, role, imprimer, disciple }) {
   useEffect(() => { setC(lireCarnet(id)); if (!acc && !vierge) marquerEnCours(id); }, [id]);
   useEffect(() => { if (!d?.code) return; charger(); const t = setInterval(charger, 30000); return () => clearInterval(t); }, [id, disciple]);
   useEffect(() => { if (vierge && f) { const t = setTimeout(() => print(), 900); return () => clearTimeout(t); } }, [vierge, !!f]);
+  useQuestionEnPartant(acc && d && !vierge && f ? { d, id, titre: f.titre, numero: f.numero, suivant } : null);
   if (!f) return <Attente etat={etat} />;
   const cv = vierge ? { r: {}, vf: {}, lect: [] } : acc ? (serveur?.carnets?.[id] || { r: {}, vf: {}, lect: [] }) : c;
   const maj = (k, v) => { if (vierge || acc) return; const n = { ...c, [k]: v }; setC(n); ecrireCarnet(id, n); };
@@ -594,6 +650,9 @@ export function Pas({ id, role, imprimer, disciple }) {
   const ens = ENSEIGNEMENTS.find((e) => e.id === f.enseignement);
   const suivant = pasSuivant(id);
   const questions = f.parties.flatMap((p) => p.elements.filter((e) => e.type === 'question'));
+  // Une seule numérotation, de la première à la dernière question du thème (questions et « Vrai ou faux »).
+  const numeros = new Map(); let nq = 0;
+  f.parties.forEach((p) => p.elements.forEach((e) => { if (e.type === 'question') numeros.set(e, ++nq); else if (e.type === 'vf') e.items.forEach((it) => numeros.set(it, ++nq)); }));
   const faites = questions.filter((q) => (cv.r[q.id] || '').trim()).length;
 
   return (
@@ -637,8 +696,8 @@ export function Pas({ id, role, imprimer, disciple }) {
         <section class="acc-partie">
           <h2 class="titre-section">{p.titre}</h2>
           {p.intro && <p class="ligne__desc" style="margin:-4px 4px 10px"><TexteRefs texte={p.intro} /></p>}
-          {p.elements.map((e) => e.type === 'question' ? <Question q={e} n={questions.indexOf(e) + 1} valeur={cv.r[e.id] || ''} repondre={repondre} acc={acc} vierge={vierge} qui={d?.prenom} relie={!!d?.code} />
-            : e.type === 'vf' ? <VraiFaux e={e} c={cv} maj={maj} acc={acc} />
+          {p.elements.map((e) => e.type === 'question' ? <Question q={e} n={numeros.get(e)} valeur={cv.r[e.id] || ''} repondre={repondre} acc={acc} vierge={vierge} qui={d?.prenom} relie={!!d?.code} />
+            : e.type === 'vf' ? <VraiFaux e={e} c={cv} maj={maj} acc={acc} numeros={numeros} />
             : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? cv.r[e.id] || '' : ''} repondre={repondre} acc={acc} vierge={vierge} qui={d?.prenom} />
             : e.type === 'bilan' ? <BlocBilan e={e} acc={acc} vierge={vierge} qui={d?.prenom} bilan={cv.bilan || {}} majBilan={(k, v) => maj('bilan', { ...(c.bilan || {}), [k]: v })} /> : null)}
         </section>
@@ -712,12 +771,12 @@ function Question({ q, n, valeur, repondre, acc, vierge, qui, relie }) {
   );
 }
 
-function VraiFaux({ e, c, maj, acc }) {
+function VraiFaux({ e, c, maj, acc, numeros }) {
   return (
     <div class="carte bloc">
       {e.items.map((it) => { const v = (c.vf || {})[it.id]; return (
         <div class="acc-vf">
-          <p>{it.texte}</p>
+          <p class="acc-question__texte acc-vf__texte">{numeros?.get(it) && <span class="enseignement__num">{numeros.get(it)}</span>} {it.texte}</p>
           <div class="segments" role="group">
             <button aria-pressed={v === true} disabled={acc} onClick={() => maj('vf', { ...c.vf, [it.id]: true })}>Vrai</button>
             <button aria-pressed={v === false} disabled={acc} onClick={() => maj('vf', { ...c.vf, [it.id]: false })}>Faux</button>

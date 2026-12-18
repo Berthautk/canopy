@@ -153,3 +153,20 @@ export function Bientot({ image, titre, texte }) {
     </div>
   );
 }
+
+// Fiche de suivi ⇄ Bible : un bouton flottant pour basculer entre les deux sans rien perdre.
+// Sur la fiche : « Bible » ouvre la lecture là où on l'avait laissée. Dans la Bible : « Revenir à la fiche » ramène au même endroit.
+export function BasculeFicheBible() {
+  const p = useSignal(provenance), r = useSignal(route);
+  const surFiche = r.segments[0] === 'accompagner' && r.segments[1] === 'pas' && r.params.imprimer !== 'vierge';
+  const dansBible = (r.segments[0] === 'bible' || r.segments[0] === 'montrer') && p && /^#\/accompagner\/pas\//.test(p.hash);
+  if (surFiche) return (
+    <button class="bascule-fiche" onClick={() => { location.hash = '#/bible/lire'; }} aria-label="Ouvrir la Bible (la fiche reste ouverte)">
+      <Icone nom="bible" taille={20} /><span>Bible</span>
+    </button>);
+  if (dansBible) return (
+    <button class="bascule-fiche bascule-fiche--retour" onClick={revenir} aria-label={'Revenir à la fiche ' + (p.titre || '')}>
+      <Icone nom="retour" taille={18} /><span>Revenir à la fiche{p.titre ? ' : ' + p.titre : ''}</span>
+    </button>);
+  return null;
+}

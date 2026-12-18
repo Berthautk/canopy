@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { Entete, Bientot } from './composants/Structure.jsx';
+import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
 import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
@@ -48,7 +48,7 @@ import { Admin } from './ecrans/Admin.jsx';
 import { Equilibre, Rappels } from './ecrans/Equilibre.jsx';
 import { Formation } from './ecrans/grandir/Formation.jsx';
 import { EcranDiscret, BoutonDiscret } from './composants/EcranDiscret.jsx';
-import { AccompagnerAccueil, RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, EspaceDisciple, EspaceEncadreur, NouveauDisciple, FicheDisciple, Orientations, Volumes } from './ecrans/accompagner/Accompagner.jsx';
+import { QuestionFinTheme, AccompagnerAccueil, RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, EspaceDisciple, EspaceEncadreur, NouveauDisciple, FicheDisciple, Orientations, Volumes } from './ecrans/accompagner/Accompagner.jsx';
 import { Disciple, DefiJour, VersetSemaine, Temoignages, ListeCinq } from './ecrans/grandir/Disciple.jsx';
 import { OrizonAccueil, OrizonDoc, OrizonJour } from './ecrans/orizon/Orizon.jsx';
 import { suivreRubrique } from './donnees/rythme.js';
@@ -232,6 +232,8 @@ export function App() {
       <BarreOnglets actif={ongletDe(r.segments)} />
       <Notification />
       <SortieAvantFin />
+      <QuestionFinTheme />
+      <BasculeFicheBible />
       <FenetreMiseAJour />
       <BoutonDiscret />
       <EcranDiscret />
