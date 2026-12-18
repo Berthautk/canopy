@@ -642,7 +642,7 @@ export function Pas({ id, role, imprimer, disciple }) {
   useEffect(() => { setC(lireCarnet(id)); if (!acc && !vierge) marquerEnCours(id); }, [id]);
   useEffect(() => { if (!d?.code) return; charger(); const t = setInterval(charger, 30000); return () => clearInterval(t); }, [id, disciple]);
   useEffect(() => { if (vierge && f) { const t = setTimeout(() => print(), 900); return () => clearTimeout(t); } }, [vierge, !!f]);
-  useQuestionEnPartant(acc && d && !vierge && f ? { d, id, titre: f.titre, numero: f.numero, suivant } : null);
+  useQuestionEnPartant(acc && d && !vierge && f ? { d, id, titre: f.titre, numero: f.numero, suivant: pasSuivant(id) } : null);
   if (!f) return <Attente etat={etat} />;
   const cv = vierge ? { r: {}, vf: {}, lect: [] } : acc ? (serveur?.carnets?.[id] || { r: {}, vf: {}, lect: [] }) : c;
   const maj = (k, v) => { if (vierge || acc) return; const n = { ...c, [k]: v }; setC(n); ecrireCarnet(id, n); };
