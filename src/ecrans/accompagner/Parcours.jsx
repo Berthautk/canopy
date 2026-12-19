@@ -631,6 +631,11 @@ export function Methodes() {
     <div class="page acn acn-evang">
       <Visuel n="illu-evangeliser" forme="acn-visuel--bandeau" />
       <h2 class="acn-titre acn-titre--deux">Des méthodes faciles<br /><span class="acn-or">pour parler de Jésus</span></h2>
+      <a class="acn-carte acn-ligne acn-ligne--or msga-entree" href="#/evangeliser/message/enfer-libre-choix">
+        <span class="acn-ic msga-entree__ic"><Icone nom="lecture" taille={26} /></span>
+        <span class="acn-ligne__corps"><b>Dieu ne veut pas que tu ailles en enfer</b><small>Un message de 2 minutes à écouter ou à faire écouter</small></span>
+        <span class="acn-fleche"><Icone nom="chevron" taille={18} /></span>
+      </a>
       <Ligne href="#/evangeliser/rubrique/presenter" image="/assets/coeur-de-l-homme/3-la-croix.webp" titre="Annoncer l'Évangile pas à pas" texte="Des outils à montrer ou à lire avec la personne, jusqu'à la prière" />
       <Ligne href="#/evangeliser/rubrique/approches" image="/assets/personnages/homme-lunettes-reflexion.webp" titre="Parler à quelqu'un selon sa religion" texte="Comment parler de Jésus à un musulman, un animiste…" />
       <Ligne href="#/islam" image="/assets/plus/islam-v3.webp" titre="Comprendre l'islam" texte="Le Coran et les hadiths en français, regroupés ici" />

@@ -1,0 +1,169 @@
+{
+ "id": "enfer-libre-choix",
+ "titre": "Dieu ne veut pas que tu ailles en enfer",
+ "sous_titre": "Un message de 2 minutes à écouter",
+ "audio": "/audio/evangeliser/enfer-libre-choix-v1.mp3",
+ "duree": 121.8,
+ "note": "Minutage : « de » et « a » en secondes. Pour corriger une phrase qui arrive trop tôt ou trop tard, change seulement ces deux nombres (la fin d'une phrase = le début de la suivante).",
+ "images": {
+  "1": "illu-evangeliser",
+  "2": "perso-annonce",
+  "3": "illu-envoye",
+  "4": "perso-priere",
+  "5": "perso-priere",
+  "6": "perso-joie",
+  "7": "perso-priere"
+ },
+ "priere": "Seigneur Jésus, je crois que tu es mort pour moi. Pardonne mes péchés. Je te reçois comme mon Sauveur et mon Seigneur.",
+ "phrases": [
+  {
+   "p": 1,
+   "t": "Dieu ne veut pas que tu ailles en enfer.",
+   "de": 0.0,
+   "a": 2.06
+  },
+  {
+   "p": 1,
+   "t": "L'enfer a été préparé pour le diable et ses anges, pas pour l'homme (Matthieu 25.41).",
+   "de": 2.06,
+   "a": 8.62
+  },
+  {
+   "p": 1,
+   "t": "Dieu « ne veut pas qu'aucun périsse, mais il veut que tous arrivent à la repentance » (2 Pierre 3.9).",
+   "verset": "2 Pierre 3:9",
+   "citation": "Il ne veut pas qu'aucun périsse, mais il veut que tous arrivent à la repentance.",
+   "de": 8.62,
+   "a": 15.84
+  },
+  {
+   "p": 1,
+   "t": "Il a tout fait pour t'en garder : il a même donné son Fils pour mourir sur la croix à ta place.",
+   "de": 15.84,
+   "a": 22.05
+  },
+  {
+   "p": 2,
+   "t": "Quand Dieu t'a créé, il t'a donné un cadeau : la liberté de choisir.",
+   "de": 22.05,
+   "a": 26.7
+  },
+  {
+   "p": 2,
+   "t": "Tu n'es pas un robot.",
+   "de": 26.7,
+   "a": 28.0
+  },
+  {
+   "p": 2,
+   "t": "Tu peux obéir à Dieu ou lui désobéir.",
+   "de": 28.0,
+   "a": 30.64
+  },
+  {
+   "p": 2,
+   "t": "Tu peux même lever le poing contre lui, et il ne te forcera pas à l'aimer.",
+   "de": 30.64,
+   "a": 34.64
+  },
+  {
+   "p": 2,
+   "t": "Mais sache-le : un jour, Dieu jugera chacun, et celui qui refuse son Fils se ferme lui-même la porte du salut (Jean 3.18).",
+   "de": 34.64,
+   "a": 43.94
+  },
+  {
+   "p": 3,
+   "t": "Et pourtant, malgré notre rébellion, la Bible dit que Dieu t'aime.",
+   "de": 43.94,
+   "a": 46.65
+  },
+  {
+   "p": 3,
+   "t": "« Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle » (Jean 3.16).",
+   "verset": "Jean 3:16",
+   "citation": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+   "de": 46.65,
+   "a": 58.79
+  },
+  {
+   "p": 4,
+   "t": "Sur la croix, Jésus a porté le jugement que toi et moi méritons.",
+   "de": 58.79,
+   "a": 62.89
+  },
+  {
+   "p": 4,
+   "t": "C'est pour cela qu'il a crié : « Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ? » (Matthieu 27.46).",
+   "verset": "Matthieu 27:46",
+   "citation": "Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?",
+   "de": 62.89,
+   "a": 70.44
+  },
+  {
+   "p": 4,
+   "t": "L'enfer, au fond, c'est être séparé de Dieu, et à ce moment-là, le Fils a connu cet abandon à notre place.",
+   "de": 70.44,
+   "a": 77.33
+  },
+  {
+   "p": 5,
+   "t": "Lui qui n'avait jamais péché a porté nos mensonges, nos jalousies, nos paroles méchantes, nos péchés les plus sales.",
+   "de": 77.33,
+   "a": 84.29
+  },
+  {
+   "p": 5,
+   "t": "« Celui qui n'a point connu le péché, il l'a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu » (2 Corinthiens 5.21).",
+   "verset": "2 Corinthiens 5:21",
+   "citation": "Celui qui n'a point connu le péché, il l'a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu.",
+   "de": 84.29,
+   "a": 93.47
+  },
+  {
+   "p": 5,
+   "t": "« Il a lui-même porté nos péchés en son corps sur le bois » (1 Pierre 2.24).",
+   "verset": "1 Pierre 2:24",
+   "citation": "Il a lui-même porté nos péchés en son corps sur le bois.",
+   "de": 93.47,
+   "a": 96.8
+  },
+  {
+   "p": 6,
+   "t": "Maintenant, Dieu te dit : reçois mon Fils.",
+   "de": 96.8,
+   "a": 100.12
+  },
+  {
+   "p": 6,
+   "t": "Crois en lui.",
+   "de": 100.12,
+   "a": 101.12
+  },
+  {
+   "p": 6,
+   "t": "Mets ta confiance en lui, et je pardonnerai tous tes péchés.",
+   "de": 101.12,
+   "a": 106.9
+  },
+  {
+   "p": 6,
+   "t": "Je te donnerai la vie éternelle, et tu seras avec moi pour toujours.",
+   "de": 106.9,
+   "a": 110.96
+  },
+  {
+   "p": 7,
+   "t": "Aujourd'hui, ne ferme pas ton cœur.",
+   "de": 110.96,
+   "a": 114.47
+  },
+  {
+   "p": 7,
+   "t": "Tu peux lui dire : « Seigneur Jésus, je crois que tu es mort pour moi. Pardonne mes péchés. Je te reçois comme mon Sauveur et mon Seigneur. »",
+   "priere": true,
+   "de": 114.47,
+   "a": 121.5
+  }
+ ]
+}

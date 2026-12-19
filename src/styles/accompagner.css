@@ -262,3 +262,42 @@ body:has(.acn-bas--fixe) .bascule-fiche:not(.bascule-fiche--retour) { bottom: ca
 .acn-f .acn-barres { margin-top: 0; }
 .acn-f .acn-q, .acn-f .acn-carte { box-shadow: none; }
 :root[data-theme='sombre'] .acn-f .acn-carte, :root[data-theme='sombre'] .acn-f .acn-q { background: var(--acn-carte); }
+
+/* ===== Message audio animé (Évangéliser, 19 déc.) ===== */
+.msga-entree__ic { color: var(--acn-or); }
+.msga { padding-bottom: calc(var(--barre-h) + 40px + env(safe-area-inset-bottom)); }
+.msga__scene { position: relative; overflow: hidden; margin: 10px 0 12px; min-height: 380px; border-radius: 24px; background: #05142A; color: #fff; display: grid; }
+.msga__fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center top; opacity: 0; transition: opacity 1.2s ease; }
+.msga__fond.on { opacity: .55; }
+.msga__voile { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5, 20, 42, .1) 0%, rgba(5, 20, 42, .55) 45%, rgba(5, 20, 42, .94) 100%); }
+.msga__texte { position: relative; z-index: 1; align-self: end; display: grid; gap: 10px; padding: 120px 20px 24px; text-align: center; }
+.msga__titre span { display: inline-block; padding: 5px 14px; border-radius: 999px; background: var(--acn-or); color: var(--acn-sur-or); font-weight: 700; font-size: .82rem; font-family: var(--police-titre); }
+.msga__titre h2 { margin: 10px 0 4px; font-size: 1.55rem; line-height: 1.25; color: #fff; }
+.msga__titre p { margin: 0; color: #C9D4E6; }
+.msga__avant { margin: 0; font-size: .92rem; line-height: 1.4; color: rgba(255, 255, 255, .5); animation: msga-monte .5s ease-out; }
+.msga__phrase { margin: 0; font-family: var(--police-titre); font-weight: 700; font-size: 1.45rem; line-height: 1.35; color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .5); animation: msga-entre .6s ease-out; }
+.msga__phrase--priere { color: #F4D27A; }
+.msga__verset { margin: 0; padding: 16px 16px 14px; border-radius: 18px; background: rgba(224, 177, 62, .14); border: 1.5px solid rgba(224, 177, 62, .7); animation: msga-entre .7s ease-out; }
+.msga__verset blockquote { margin: 0; font-family: var(--police-titre); font-weight: 700; font-size: 1.3rem; line-height: 1.4; color: #fff; }
+.msga__verset figcaption { margin-top: 10px; font-weight: 700; color: #E0B13E; letter-spacing: .02em; }
+@keyframes msga-entre { from { opacity: 0; transform: translateY(16px) scale(.98); filter: blur(3px); } }
+@keyframes msga-monte { from { opacity: 0; transform: translateY(10px); } }
+.msga__barre { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; font-size: .82rem; color: var(--acn-doux); font-variant-numeric: tabular-nums; }
+.msga__barre input { width: 100%; accent-color: var(--acn-or); }
+.msga__boutons { display: flex; justify-content: center; align-items: center; gap: 22px; margin: 10px 0 4px; }
+.msga__rond { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; align-content: center; gap: 0; border: 1px solid var(--acn-bord); background: var(--acn-carte); color: var(--acn-texte); cursor: pointer; }
+.msga__rond small { font-size: .62rem; font-weight: 700; }
+.msga__lecture { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; border: 0; background: var(--acn-or); color: var(--acn-sur-or); cursor: pointer; box-shadow: 0 8px 22px rgba(224, 177, 62, .35); }
+.msga__lecture:disabled { opacity: .7; }
+.msga__attente { width: 30px; height: 30px; border-radius: 50%; border: 3px solid rgba(26, 19, 0, .25); border-top-color: var(--acn-sur-or); animation: msga-tourne .8s linear infinite; }
+@keyframes msga-tourne { to { transform: rotate(360deg); } }
+.msga__info { margin: 4px 0 14px; text-align: center; font-size: .8rem; color: var(--acn-doux); }
+.msga__recevoir { margin: 0 0 12px; }
+.msga__recevoir--fort { animation: msga-pulse 1.8s ease-in-out infinite; }
+@keyframes msga-pulse { 50% { box-shadow: 0 0 0 10px rgba(224, 177, 62, .18); } }
+.msga__priere { margin: 6px 0; padding: 14px 16px; border-left: 4px solid var(--acn-or); border-radius: 12px; background: var(--acn-carte-2); font-family: var(--police-titre); font-weight: 600; font-size: 1.12rem; line-height: 1.5; }
+.msga__joie { display: block; width: 150px; height: 150px; margin: 0 auto 8px; border-radius: 50%; object-fit: cover; background: #05142A; }
+@media (prefers-reduced-motion: reduce) {
+  .msga__fond { transition: none; }
+  .msga__avant, .msga__phrase, .msga__verset, .msga__recevoir--fort, .acn-f, .acn-voile2 { animation: none; }
+}
