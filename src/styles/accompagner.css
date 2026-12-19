@@ -367,3 +367,5 @@ body:has(.acn-haut) .entete, body:has(.acn-haut) .pile-bas { display: none !impo
 .carnet-bloc { margin: 0 0 12px; }
 .carnet-bloc h3 { margin: 0 0 8px; }
 .acn-f .carte { background: var(--acn-carte-2); }
+/* Bouton Bible flottant : au-dessus du bouton fixé en bas des grands écrans */
+body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }

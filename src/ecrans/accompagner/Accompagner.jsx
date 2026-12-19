@@ -652,6 +652,7 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
     return { fait: qs.filter((q) => (c.r?.[q.id] || '').trim()).length + vf.filter((it) => c.vf?.[it.id] !== undefined).length, total: qs.length + vf.length };
   };
   const vus = c.vus || [];
+  const tot = f.parties.map(compte).reduce((a, n) => ({ fait: a.fait + n.fait, total: a.total + n.total }), { fait: 0, total: 0 });
   const fini = (k) => { const e = ecrans[k]; if (e.intro) return vus.includes(0); const n = compte(e.p); return n.total ? n.fait >= n.total : vus.includes(k); };
   const prochain = ecrans.findIndex((_, k) => !fini(k));
   const voir = (k) => { if (!vus.includes(k)) maj('vus', [...vus, k]); };
@@ -666,7 +667,7 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
         <p class="acn-sous">{f.sous_titre}</p>
         <p class={'carnet-tete__etat' + (lien?.mode === 'relie' ? ' carnet-tete__etat--ok' : '')}>
           <Icone nom={lien?.mode === 'relie' ? 'verifie' : 'note'} taille={16} />
-          {faites} réponse{faites > 1 ? 's' : ''} sur {questions.length}{lien?.mode === 'relie' ? (env.statut === 'attente' ? ' · envoi en attente de réseau' : ' · ton berger les voit') : ' · gardées sur ce téléphone'}
+          {tot.fait} réponse{tot.fait > 1 ? 's' : ''} sur {tot.total}{lien?.mode === 'relie' ? (env.statut === 'attente' ? ' · envoi en attente de réseau' : ' · ton berger les voit') : ' · gardées sur ce téléphone'}
         </p>
       </div>
       <ol class="frm-liste">

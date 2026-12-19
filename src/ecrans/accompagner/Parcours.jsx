@@ -366,7 +366,7 @@ export function MesDisciples({ ajout }) {
       <a class="acn-bouton acn-bouton--contour" href="#/accompagner/encadreur/nouveau"><Ic n="ajouter-personne" t={22} /> Ajouter une personne</a>
       <a class="acn-carte acn-ligne" href="#/accompagner/formation">
         <Ic n="berger" />
-        <span class="acn-ligne__corps"><b>Ma formation de berger</b><small>{leconsLues().filter((x) => LECONS.some((y) => y.id === x)).length} leçons lues sur {LECONS.length} · à relire quand tu veux</small></span>
+        <span class="acn-ligne__corps"><b>Ma formation de berger</b><small>{(() => { const n = leconsLues().filter((x) => LECONS.some((y) => y.id === x)).length; return n === LECONS.length ? 'Toutes les leçons lues · à relire quand tu veux' : `${n} leçon${n > 1 ? 's' : ''} lue${n > 1 ? 's' : ''} sur ${LECONS.length} · à continuer`; })()}</small></span>
         <Icone nom="chevron" taille={20} />
       </a>
       <Aide />
