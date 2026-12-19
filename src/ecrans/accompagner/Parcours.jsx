@@ -50,7 +50,10 @@ const plage = (parPartie, de, a = parPartie.length - 1) => {
   const l = parPartie.slice(de, a + 1).filter(Boolean);
   return l.length ? [l[0][0], l[l.length - 1][1]] : null;
 };
-const questionsDe = (r) => (r ? (r[0] === r[1] ? `la question ${r[0]}` : `les questions ${r[0]} à ${r[1]}`) : 'les questions');
+const questionsDe = (r) => (r ? (r[0] === r[1] ? `à la question ${r[0]}` : `aux questions ${r[0]} à ${r[1]}`) : 'aux questions');
+const maj = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+const nomPartie = (t) => maj(t.replace(/^Pour commencer : /, '').replace(/ \?$/, '').split(' : ')[0]);
+const enHaut = () => scrollTo({ top: 0 });
 // « Jean 1 à Jean 7, un chapitre par jour » ; des passages (avec « : ») restent « un texte par jour ».
 const lectureCourte = (jours) => (!jours?.length ? '' : jours.length === 1 ? jours[0] : `${jours[0]} à ${jours[jours.length - 1]}, ${jours.some((j) => j.includes(':')) ? 'un texte' : 'un chapitre'} par jour`);
 
@@ -111,6 +114,7 @@ export function EspaceConverti() {
 function EntreeConverti() {
   const [etape, setEtape] = useState('code'), [code, setCode] = useState(''), [prenom, setPrenom] = useState(''), [seul, setSeul] = useState(false);
   const [etat, setEtat] = useState({});
+  useEffect(enHaut, [etape]);
   const codeOk = code.replace('-', '').length === 7;
   const coller = async () => {
     try { const t = await navigator.clipboard.readText(); const c = formaterCode((t.match(/[A-Z0-9]{3}-?[A-Z0-9]{4}/i) || [t])[0]); setCode(c); if (c.replace('-', '').length === 7) notifier('Code collé'); }
@@ -310,7 +314,7 @@ export function MesDisciples() {
           <button type="button" role="radio" aria-checked={choix === x.id} class={'acn-choix' + (choix === x.id ? ' acn-choix--on' : '')} onClick={() => setChoix(x.id)}>
             <span class="acn-avatar" aria-hidden="true">{(x.prenom[0] || '?').toUpperCase()}</span>
             <span class="acn-choix__corps"><b>{x.prenom}{a && <em class={'acn-badge' + (a.actifs >= 4 ? ' acn-badge--vert' : '')}>{a.actifs} sur 7 jours</em>}</b>
-              <small>{!x.accueil ? "Rencontre d'accueil à faire" : p ? `Thème ${p.numero} · ${p.titre}` : ''}</small></span>
+              <small>{!x.accueil ? "Rencontre d'accueil à faire" : p ? `Thème ${p.numero} · ${p.titre}${x.semaine?.pas === x.pas && !x.semaine.fini ? ' · en cours' : ''}` : ''}</small></span>
           </button>); })}
       </div>
       <a class="acn-bouton acn-bouton--contour" href="#/accompagner/encadreur/nouveau"><Ic n="ajouter-personne" t={22} /> Ajouter une personne</a>
@@ -341,8 +345,8 @@ export function AvantRencontre({ id }) {
   if (!d) return <div class="page acn"><p class="acn-sous">Personne introuvable. <a class="acn-lien" href="#/accompagner/encadreur">Mes disciples</a></p></div>;
   if (!f) return <Attente etat={etat} />;
   const total = f.accompagnateur.deroulement.reduce((t, x) => t + x.minutes, 0);
-  const duree = total >= 90 ? `environ ${Math.round(total / 60)} heures` : `environ ${total} minutes`;
-  const parts = f.parties.map((x) => x.titre.replace(/^Pour commencer : /, '').replace(/ \?$/, '').replace(/^([IVX]+)\..*$/, '$1'));
+  const duree = total >= 60 ? `environ ${Math.floor(total / 60)} h${total % 60 ? ' ' + String(total % 60).padStart(2, '0') : ''}` : `environ ${total} minutes`;
+  const parts = f.parties.map((x) => nomPartie(x.titre).replace(/^([IVX]+)\..*$/, '$1'));
   return (
     <div class="page acn acn-pas-a-pas">
       <Barres n={3} total={3} texte="Étape 3 sur 3" />
@@ -471,14 +475,14 @@ function TerminerRencontre({ f, d, id, k, fermer }) {
           {f.parties.map((x, i) => (
             <label class={'acn-fin' + (coches[i] ? ' acn-fin--fait' : '')}>
               <input type="checkbox" checked={coches[i]} onChange={() => setCoches(coches.map((c, j) => (j === i ? !c : c)))} />
-              <span>{x.titre.replace(/^Pour commencer : /, '')}</span>
+              <span>{nomPartie(x.titre)}</span>
               <em>{coches[i] ? 'fait' : 'prochaine fois'}</em>
             </label>))}
         </div>
         <p class="acn-fenetre__texte">{fini
           ? (suivant ? `Le thème ${f.numero} est fini. ${d.prenom} recevra le thème ${suivant.numero} : ${suivant.titre}.` : `C'était le dernier thème. Gloire à Dieu !`)
           : `${d.prenom} continuera le thème ${f.numero} cette semaine. Tu peux corriger les coches si besoin.`}</p>
-        <button class="acn-bouton" disabled={envoi} onClick={envoyer}>{envoi ? 'Envoi…' : `Oui, terminer et envoyer à ${d.prenom}`}</button>
+        <button class="acn-bouton" disabled={envoi} onClick={envoyer}>{envoi ? 'Enregistrement…' : d.code ? `Oui, terminer et envoyer à ${d.prenom}` : 'Oui, terminer la rencontre'}</button>
         <button class="acn-bouton acn-bouton--contour" disabled={envoi} onClick={fermer}>Annuler, je continue</button>
       </div>
     </div>
@@ -529,9 +533,9 @@ export function Envoye({ id, fin }) {
   return (
     <div class="page acn acn-fin-page">
       <Visuel n="illu-envoye" forme="acn-visuel--large" />
-      <h2 class="acn-titre acn-titre--bandeau">C'est envoyé à {d.prenom}</h2>
-      <p class="acn-sous">Prochaine rencontre :<br /><b class="acn-or">thème {f.numero}, à partir de « {prochaine?.titre.replace(/^Pour commencer : /, '') || 'la suite'} »</b></p>
-      <Carte ic="lecture" titre="Préparer à la maison" texte={`Lire et répondre à ${questionsDe(reste)}`} />
+      <h2 class="acn-titre acn-titre--bandeau">{d.code ? `C'est envoyé à ${d.prenom}` : `La semaine de ${d.prenom} est prête`}</h2>
+      <p class="acn-sous">Prochaine rencontre :<br /><b class="acn-or">thème {f.numero}, à partir de « {prochaine ? nomPartie(prochaine.titre) : 'la suite'} »</b></p>
+      <Carte ic="lecture" titre="Préparer à la maison" texte={`Lire et répondre ${questionsDe(reste)}`} />
       <Carte ic="bible" titre="Lire la Bible" texte={lectureCourte(f.lecture.jours)} />
       <Carte ic="verset" titre="Apprendre le verset" texte={f.verset_memoire} />
       <Carte ic="message" titre="Messages d'encouragement" texte="Un par jour, tirés du parcours" />
@@ -572,9 +576,12 @@ export function useAllerAuRdv() {
 // ---------- Inscrire une personne : prénom → son code (créé tout de suite) → volume → thème ----------
 export function Inscrire() {
   const [ecran, setEcran] = useState(1), [prenom, setPrenom] = useState(''), [d, setD] = useState(null), [etat, setEtat] = useState({});
-  const [vol, setVol] = useState(null), [pas, setPas] = useState(null);
+  const [vol, setVol] = useState(1), [pas, setPas] = useState('pas-01-le-salut');
   const volume = ACCOMPAGNEMENT.volumes.find((v) => v.numero === vol);
   const nom = prenom.trim();
+  useEffect(enHaut, [ecran]);
+  // Sans code, l'étape « son code » n'existe pas : 3 étapes au lieu de 4.
+  const tot = d && !d.code ? 3 : 4, et = (n) => (d && !d.code && n > 2 ? n - 1 : n);
   const creer = async () => {
     setEtat({ envoi: true });
     try { const n = await creerDisciple(nom); compter('suivi-disciple-inscrit'); setD(n); setEtat({}); setEcran(2); }
@@ -624,7 +631,7 @@ export function Inscrire() {
   );
   if (ecran === 3) return (
     <div class="page acn acn-pas-a-pas">
-      <Barres n={3} total={4} texte="Étape 3 sur 4" />
+      <Barres n={et(3)} total={tot} texte={`Étape ${et(3)} sur ${tot}`} />
       <h2 class="acn-titre">Quel volume pour {d.prenom} ?</h2>
       <p class="acn-sous">En général, on commence par le volume 1. Le volume 0 sert à quelqu'un qui n'a pas encore reçu Jésus.</p>
       <div class="acn-pile" role="radiogroup" aria-label="Volume">
@@ -640,7 +647,7 @@ export function Inscrire() {
   );
   return (
     <div class="page acn acn-pas-a-pas">
-      <Barres n={4} total={4} texte="Étape 4 sur 4" />
+      <Barres n={et(4)} total={tot} texte={`Étape ${et(4)} sur ${tot}`} />
       <h2 class="acn-titre">Par quel thème commencer ?</h2>
       <p class="acn-sous">{volume?.titre}</p>
       <div class="acn-pile" role="radiogroup" aria-label="Thème">

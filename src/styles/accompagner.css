@@ -41,9 +41,8 @@
 .acn-visuel--large img { object-fit: contain; }
 .acn-visuel--bandeau { aspect-ratio: 16 / 9; margin: 10px 0 0; }
 .acn-visuel--cote { width: 132px; min-height: 132px; flex: none; border-radius: 0 16px 16px 0; }
-:root[data-theme='sombre'] .acn-visuel { background: transparent; border-radius: 0; }
-:root[data-theme='sombre'] .acn-visuel img { -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%); }
-:root[data-theme='sombre'] .acn-visuel--cote img { -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%); }
+/* Même cadre bleu nuit dans les deux thèmes : le fond de l'image et celui du cadre coïncident. */
+:root[data-theme='sombre'] .acn-visuel { box-shadow: 0 0 0 1px #25385C; }
 
 /* Icônes dorées dans une pastille bleue */
 .acn-ic { display: inline-grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 14px; background: var(--acn-ic); }
@@ -217,3 +216,12 @@ body:has(.acn-bas--fixe) .bascule-fiche:not(.bascule-fiche--retour) { bottom: ca
 .acn-deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .acn-deux .acn-bouton { margin: 0; font-size: .92rem; }
 .acn-bouton--whatsapp { margin: 12px 0 4px; background: #25D366; border-color: #25D366; color: #0B2A16; }
+
+/* Le bouton principal d'une étape reste en bas de l'écran, au-dessus de la barre de navigation. */
+.acn-pas-a-pas { padding-bottom: calc(var(--barre-h) + 110px + env(safe-area-inset-bottom)); }
+.acn-pas-a-pas > .acn-bas--seul { position: fixed; z-index: 55; left: 0; right: 0; bottom: calc(var(--barre-h) + env(safe-area-inset-bottom, 0px)); margin: 0 auto; max-width: 720px;
+  padding: 10px 14px; background: var(--fond); border-top: 1px solid var(--acn-bord); display: block; }
+.acn-pas-a-pas > .acn-bas--seul .acn-bouton { min-height: 52px; }
+/* Listes de choix plus serrées (volumes, thèmes, disciples) */
+.acn-pile .acn-avatar { width: 48px; height: 48px; font-size: 1.25rem; border-radius: 12px; }
+.acn-pile .acn-choix { padding: 10px 12px; }
