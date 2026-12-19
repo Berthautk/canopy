@@ -19,7 +19,7 @@ import {
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
-import { Rencontre, useAllerAuRdv } from './Parcours.jsx';
+import { Rencontre, useAllerAuRdv, Fenetre, Haut } from './Parcours.jsx';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
@@ -558,6 +558,8 @@ export function Pas({ id, role, imprimer, disciple, partie }) {
   f.parties.forEach((p) => p.elements.forEach((e) => { if (e.type === 'question') numeros.set(e, ++nq); else if (e.type === 'vf') e.items.forEach((it) => numeros.set(it, ++nq)); }));
   const faites = questions.filter((q) => (cv.r[q.id] || '').trim()).length;
 
+  // Le nouveau converti : son thème en grands écrans, une partie à la fois, sans réponses attendues.
+  if (!acc && !vierge) return <CarnetEcrans {...{ id, f, c, maj, repondre, numeros, questions, faites, lien, env, ens, suivant }} />;
   return (
     <div class={'page acc-pas' + (acc ? ' acc-pas--acc' : '') + (vierge ? ' acc-pas--vierge' : '')}>
       {vierge && <section class="carte bloc acc-sans-impression"><b>Fiche vierge à imprimer</b><p class="ligne__desc">Sans aucune réponse, avec des lignes pour écrire à la main. Choisis « Enregistrer en PDF » pour l'envoyer, ou imprime-la directement.</p>
@@ -635,6 +637,80 @@ export function Pas({ id, role, imprimer, disciple, partie }) {
         <button class="bouton bouton--contour" onClick={() => { compter('fiche-imprimee', id); print(); }}><Icone nom="telecharger" taille={18} /> {acc ? 'Imprimer ma fiche' : 'Imprimer mes réponses'}</button>
       </div>}
       <p class="source-mention">{ACCOMPAGNEMENT.source}</p>
+    </div>
+  );
+}
+
+// ---------- Carnet du nouveau converti en grands écrans (19 déc. 2026) ----------
+// Rien n'est bloqué : toutes les parties du thème sont ouvertes, dans l'ordre ; Suivant s'active quand la partie est lue.
+// Le converti ne voit ni les réponses attendues ni le thème suivant tant que son berger ne l'a pas remis.
+function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lien, env, ens, suivant }) {
+  const [ouvert, setOuvert] = useState(null);
+  const ecrans = [{ titre: 'Pour bien commencer', intro: true }, ...f.parties.map((p) => ({ titre: p.titre, p }))];
+  const compte = (p) => {
+    const qs = p.elements.filter((e) => e.type === 'question'), vf = p.elements.filter((e) => e.type === 'vf').flatMap((e) => e.items);
+    return { fait: qs.filter((q) => (c.r?.[q.id] || '').trim()).length + vf.filter((it) => c.vf?.[it.id] !== undefined).length, total: qs.length + vf.length };
+  };
+  const vus = c.vus || [];
+  const fini = (k) => { const e = ecrans[k]; if (e.intro) return vus.includes(0); const n = compte(e.p); return n.total ? n.fait >= n.total : vus.includes(k); };
+  const prochain = ecrans.findIndex((_, k) => !fini(k));
+  const voir = (k) => { if (!vus.includes(k)) maj('vus', [...vus, k]); };
+  const E = ouvert != null ? ecrans[ouvert] : null;
+  const nom = (t) => { const x = t.replace(/^Pour commencer : /, ''); return x.charAt(0).toUpperCase() + x.slice(1); };
+  return (
+    <div class="page acn acn-pas-a-pas carnet">
+      <Haut titre={`Thème ${f.numero}`} />
+      <div class="carnet-tete">
+        <span class="carnet-tete__pastille">Thème {f.numero}</span>
+        <h2 class="acn-titre">{f.titre}</h2>
+        <p class="acn-sous">{f.sous_titre}</p>
+        <p class={'carnet-tete__etat' + (lien?.mode === 'relie' ? ' carnet-tete__etat--ok' : '')}>
+          <Icone nom={lien?.mode === 'relie' ? 'verifie' : 'note'} taille={16} />
+          {faites} réponse{faites > 1 ? 's' : ''} sur {questions.length}{lien?.mode === 'relie' ? (env.statut === 'attente' ? ' · envoi en attente de réseau' : ' · ton berger les voit') : ' · gardées sur ce téléphone'}
+        </p>
+      </div>
+      <ol class="frm-liste">
+        {ecrans.map((e, k) => { const n = e.p ? compte(e.p) : null, ok = fini(k), actif = k === prochain; return (
+          <li><button class={'frm-lecon' + (ok ? ' frm-lecon--faite' : '') + (actif ? ' frm-lecon--active' : '')} onClick={() => setOuvert(k)}>
+            <span class="frm-lecon__n">{ok ? <Icone nom="verifie" taille={20} /> : k + 1}</span>
+            <span class="frm-lecon__corps"><b>{nom(e.titre)}</b><small>{e.intro ? 'À lire avant de commencer' : n.total ? `${n.fait} sur ${n.total} répondue${n.total > 1 ? 's' : ''}` : 'À lire et à remplir'}</small></span>
+            <span class="frm-lecon__action">{ok ? 'Revoir' : actif ? (k === 0 || !vus.includes(k) ? 'Commencer' : 'Continuer') : 'Ouvrir'}</span>
+          </button></li>); })}
+      </ol>
+      <section class="acn-carte acn-bloc carnet-bloc"><h3>Verset à mémoriser</h3><CarteCitation reference={f.verset_memoire} />
+        <a class="acn-lien" href="#/jouer/memoriser">S'entraîner avec le jeu « Mémoriser »</a></section>
+      {ens && <a class="acn-carte acn-ligne" href={'#/grandir/enseignement/' + ens.id}>
+        <span class="acn-ic"><Icone nom="grandir" taille={24} /></span>
+        <span class="acn-ligne__corps"><b>{ens.titre}</b><small>L'enseignement de ce thème · {ens.lecture_minutes} min, à lire ou écouter</small></span>
+        <Icone nom="chevron" taille={20} />
+      </a>}
+      <section class="acn-carte acn-bloc carnet-bloc"><h3>{f.lecture.titre}</h3>
+        <div class="acc-lectures">{f.lecture.jours.map((j, k) => { const fait = (c.lect || []).includes(k); const l = lienRef(j); return (
+          <div class={'acc-lecture' + (fait ? ' acc-lecture--faite' : '')}>
+            <button aria-pressed={fait} onClick={() => maj('lect', fait ? (c.lect || []).filter((x) => x !== k) : [...(c.lect || []), k])} aria-label={'Jour ' + (k + 1) + ' lu'}>{fait ? <Icone nom="verifie" taille={16} /> : k + 1}</button>
+            {l ? <a href={l}>{j}</a> : <span>{j}</span>}
+          </div>); })}</div></section>
+      {lien?.mode === 'relie' && <p class="acn-note">Ton berger te remettra le thème suivant à la fin de votre rencontre.</p>}
+      {lien?.mode !== 'relie' && suivant && <a class="acn-bouton acn-bouton--contour" href={'#/accompagner/pas/' + suivant.id}>Thème suivant : {suivant.titre}</a>}
+      <button class="acn-lien acn-lien--bloc" onClick={() => { compter('fiche-imprimee', id); print(); }}>Imprimer mes réponses</button>
+      <div class="acn-bas acn-bas--seul">
+        <button class="acn-bouton" onClick={() => setOuvert(prochain < 0 ? 0 : prochain)}>{prochain < 0 ? 'Tout est rempli : revoir mon thème' : prochain === 0 ? 'Commencer le thème' : `Continuer : ${nom(ecrans[prochain].titre)}`}</button>
+      </div>
+      {E && <Fenetre key={ouvert} grand pastille={ouvert === 0 ? `Thème ${f.numero}` : `Partie ${ouvert} sur ${f.parties.length}`} titre={nom(E.titre)} fermer={() => { voir(ouvert); setOuvert(null); }}
+        pied={(lu) => <div class={ouvert > 0 ? 'acn-f__deux' : ''}>
+          {ouvert > 0 && <button class="acn-bouton acn-bouton--contour" onClick={() => { voir(ouvert); setOuvert(ouvert - 1); }}>Précédent</button>}
+          {ouvert < ecrans.length - 1
+            ? <button class="acn-bouton" disabled={!lu} onClick={() => { voir(ouvert); setOuvert(ouvert + 1); }}>Suivant <Icone nom="chevron" taille={18} /></button>
+            : <button class="acn-bouton" disabled={!lu} onClick={() => { voir(ouvert); setOuvert(null); }}>Terminer</button>}
+        </div>}>
+        {E.intro ? f.introduction.map((t) => <p class="frm-p"><TexteRefs texte={t} /></p>) : <>
+          {E.p.intro && <p class="acn-intro"><TexteRefs texte={E.p.intro} /></p>}
+          {E.p.elements.map((e) => e.type === 'question' ? <Question q={e} n={numeros.get(e)} valeur={c.r?.[e.id] || ''} repondre={repondre} />
+            : e.type === 'vf' ? <VraiFaux e={e} c={c} maj={maj} numeros={numeros} />
+            : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? c.r?.[e.id] || '' : ''} repondre={repondre} />
+            : e.type === 'bilan' ? <BlocBilan e={e} bilan={c.bilan || {}} majBilan={(k, v) => maj('bilan', { ...(c.bilan || {}), [k]: v })} /> : null)}
+        </>}
+      </Fenetre>}
     </div>
   );
 }

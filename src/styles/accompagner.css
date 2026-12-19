@@ -358,3 +358,12 @@ body:has(.acn-haut) .entete, body:has(.acn-haut) .pile-bas { display: none !impo
 .acn-disciple__suite b { color: var(--acn-or-texte); }
 .acn-tableau .acn-pile { gap: 12px; margin-bottom: 12px; }
 @media (prefers-reduced-motion: reduce) { .frm-lecon--allumee { animation: none; } }
+/* Carnet du nouveau converti en grands écrans */
+.carnet-tete { text-align: center; margin-bottom: 12px; }
+.carnet-tete__pastille { display: inline-block; margin-top: 8px; padding: 5px 14px; border-radius: 999px; background: var(--acn-or); color: var(--acn-sur-or); font-weight: 700; font-size: .84rem; font-family: var(--police-titre); }
+.carnet-tete__etat { display: inline-flex; align-items: center; gap: 6px; margin: 6px 0 0; padding: 6px 12px; border-radius: 999px; background: var(--acn-carte-2); font-size: .84rem; color: var(--acn-doux); }
+.carnet-tete__etat--ok { color: var(--acn-vert); }
+.carnet .frm-liste { margin-bottom: 14px; }
+.carnet-bloc { margin: 0 0 12px; }
+.carnet-bloc h3 { margin: 0 0 8px; }
+.acn-f .carte { background: var(--acn-carte-2); }
