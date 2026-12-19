@@ -18,6 +18,7 @@ import { parcours } from '../../donnees/priere.js';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
+import { LECONS, leconsLues, formationFinie } from './Formation.jsx';
 import {
   tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode,
 } from './Accompagner.jsx';
@@ -57,6 +58,18 @@ const enHaut = () => scrollTo({ top: 0 });
 // « Jean 1 à Jean 7, un chapitre par jour » ; des passages (avec « : ») restent « un texte par jour ».
 const lectureCourte = (jours) => (!jours?.length ? '' : jours.length === 1 ? jours[0] : `${jours[0]} à ${jours[jours.length - 1]}, ${jours.some((j) => j.includes(':')) ? 'un texte' : 'un chapitre'} par jour`);
 
+// Barre du haut des grands écrans d'Accompagner : l'en-tête et la barre du bas de l'app sont cachés,
+// on ne voit que l'écran (retour à gauche, accueil de l'app à droite).
+export function Haut({ titre, retour }) {
+  return (
+    <div class="acn-haut">
+      <button class="acn-haut__btn" onClick={() => (retour ? remplacer(retour) : history.back())} aria-label="Retour"><Icone nom="retour" taille={22} /></button>
+      <span class="acn-haut__titre">{titre}</span>
+      <button class="acn-haut__btn" onClick={() => aller('accueil')} aria-label="Quitter Accompagner, revenir à l'accueil"><Icone nom="accueil" taille={20} /></button>
+    </div>
+  );
+}
+
 // ---------- Fenêtre superposée (modèle donné le 19 déc. : carte arrondie au centre, écran assombri) ----------
 // Une chose par fenêtre. Le bouton principal ne s'active qu'une fois le contenu lu jusqu'en bas.
 // pied(lu) rend les boutons du bas ; « lu » passe à vrai quand on a défilé jusqu'au bout (ou si tout tient à l'écran).
@@ -92,6 +105,7 @@ export function Fenetre({ pastille, titre, fermer, pied, grand, children }) {
 export function AccompagnerMenu() {
   return (
     <div class="page acn acn-menu">
+      <Haut titre="Accompagner" retour="accueil" />
       <a class="acn-grande" href="#/accompagner/suivi">
         <span class="acn-grande__texte">
           <Ic n="berger" t={30} />
@@ -121,6 +135,7 @@ export function QuiEsTu() {
     </button>);
   return (
     <div class="page acn acn-pas-a-pas">
+      <Haut titre="Suivi des nouveaux convertis" retour="accompagner" />
       <Barres n={1} total={3} texte="Étape 1" />
       <h2 class="acn-titre">Qui es-tu ?</h2>
       <p class="acn-sous">Choisis, puis touche Continuer</p>
@@ -129,7 +144,7 @@ export function QuiEsTu() {
         <Choix id="disciple" ic="converti" titre="Je suis nouveau converti" texte={l ? `Continuer : ${nomPas(pasDe(l.pas) || pasDe('pas-01-le-salut'))}` : "Mon berger m'a donné un code"} />
       </div>
       <div class="acn-bas acn-bas--seul">
-        <button class="acn-bouton" disabled={!role} onClick={() => aller(role === 'disciple' ? 'accompagner/disciple' : 'accompagner/encadreur')}>Continuer</button>
+        <button class="acn-bouton" disabled={!role} onClick={() => aller(role === 'disciple' ? 'accompagner/disciple' : formationFinie() || dsc.length ? 'accompagner/encadreur' : 'accompagner/formation')}>Continuer</button>
       </div>
     </div>
   );
@@ -162,6 +177,7 @@ function EntreeConverti() {
   };
   if (etape === 'refuse') return (
     <div class="page acn acn-pas-a-pas">
+      <Haut titre="Nouveau converti" />
       <Visuel n="illu-code" forme="acn-visuel--large" />
       <p class="acn-code acn-code--erreur" aria-label={'Code ' + code}>{code}</p>
       <p class="acn-erreur"><Icone nom="info" taille={20} /> <span>Ce code ne marche pas.<br />Vérifie-le avec ton berger.</span></p>
@@ -173,6 +189,7 @@ function EntreeConverti() {
   );
   if (etape === 'code') return (
     <div class="page acn acn-pas-a-pas">
+      <Haut titre="Nouveau converti" />
       <Barres n={2} total={3} texte="Étape 2 sur 3" />
       <Visuel n="illu-code" forme="acn-visuel--large" />
       <h2 class="acn-titre">Colle le code de ton berger</h2>
@@ -193,6 +210,7 @@ function EntreeConverti() {
   );
   return (
     <div class="page acn acn-pas-a-pas">
+      <Haut titre="Nouveau converti" />
       <Barres n={3} total={3} texte="Étape 3 sur 3" />
       <Visuel n="perso-lecture" forme="acn-visuel--large" />
       <h2 class="acn-titre">Écris ton prénom</h2>
@@ -240,6 +258,7 @@ function MaSemaine() {
   const cs = f ? conseilsSemaine(f, s) : null;
   return (
     <div class="page acn acn-semaine">
+      <Haut titre="Ma semaine" retour="accompagner" />
       <Visuel n="illu-semaine" forme="acn-visuel--bandeau" />
       <section class="acn-rdv">
         <Ic n="calendrier" t={34} />
@@ -324,10 +343,10 @@ function MaSemaine() {
 // E05 · Avec qui travailles-tu ? (E16 si personne)
 export function MesDisciples({ ajout }) {
   const [l] = useState(lireDisciples), [etats, setEtats] = useState({});
-  const [choix, setChoix] = useState(() => l[0]?.id || null);
   useEffect(() => { chargerEtats(l).then(setEtats).catch(() => {}); }, []);
   if (!l.length) return (
     <div class="page acn acn-pas-a-pas">
+      <Haut titre="Mes disciples" retour="accompagner/suivi" />
       <Visuel n="illu-vide" forme="acn-visuel--large" />
       <h2 class="acn-titre">Aucune personne pour l'instant</h2>
       <p class="acn-sous">Ajoute la personne que tu accompagnes, puis envoie-lui son code par WhatsApp</p>
@@ -336,26 +355,51 @@ export function MesDisciples({ ajout }) {
       {ajout && <Inscrire fermer={() => remplacer('accompagner/encadreur')} />}
     </div>
   );
-  const d = l.find((x) => x.id === choix);
   return (
-    <div class="page acn acn-pas-a-pas">
-      <Barres n={2} total={3} texte="Étape 2 sur 3" />
-      <h2 class="acn-titre">Avec qui travailles-tu ?</h2>
-      <div class="acn-pile" role="radiogroup" aria-label="Avec qui travailles-tu ?">
-        {l.map((x) => { const p = pasDe(x.pas), a = x.code && etats[x.id] ? assiduite(etats[x.id].carnets) : null; return (
-          <button type="button" role="radio" aria-checked={choix === x.id} class={'acn-choix' + (choix === x.id ? ' acn-choix--on' : '')} onClick={() => setChoix(x.id)}>
-            <span class="acn-avatar" aria-hidden="true">{(x.prenom[0] || '?').toUpperCase()}</span>
-            <span class="acn-choix__corps"><b>{x.prenom}{a && <em class={'acn-badge' + (a.actifs >= 4 ? ' acn-badge--vert' : '')}>{a.actifs} sur 7 jours</em>}</b>
-              <small>{!x.accueil ? "Rencontre d'accueil à faire" : p ? `Thème ${p.numero} · ${p.titre}${x.semaine?.pas === x.pas && !x.semaine.fini ? ' · en cours' : ''}` : ''}</small></span>
-          </button>); })}
+    <div class="page acn acn-pas-a-pas acn-tableau">
+      <Haut titre="Mes disciples" retour="accompagner/suivi" />
+      <h2 class="acn-titre">Mes disciples</h2>
+      <p class="acn-sous">{l.length === 1 ? 'Une personne' : `${l.length} personnes`} à accompagner. Touche une carte pour préparer la rencontre.</p>
+      <div class="acn-pile">
+        {l.map((x) => <CarteDisciple d={x} e={etats[x.id]} charge={!!x.code && !(x.id in etats)} />)}
       </div>
       <a class="acn-bouton acn-bouton--contour" href="#/accompagner/encadreur/nouveau"><Ic n="ajouter-personne" t={22} /> Ajouter une personne</a>
+      <a class="acn-carte acn-ligne" href="#/accompagner/formation">
+        <Ic n="berger" />
+        <span class="acn-ligne__corps"><b>Ma formation de berger</b><small>{leconsLues().filter((x) => LECONS.some((y) => y.id === x)).length} leçons lues sur {LECONS.length} · à relire quand tu veux</small></span>
+        <Icone nom="chevron" taille={20} />
+      </a>
       <Aide />
-      <div class="acn-bas acn-bas--seul">
-        <button class="acn-bouton" disabled={!d} onClick={() => aller('accompagner/encadreur/' + d.id + '/avant')}>Continuer avec {d?.prenom || '…'}</button>
-      </div>
       {ajout && <Inscrire fermer={() => remplacer('accompagner/encadreur')} />}
     </div>
+  );
+}
+
+// Une carte par disciple : où il en est, ce qu'il a fait cette semaine, ce qui reste, et où vous vous êtes arrêtés.
+function CarteDisciple({ d, e, charge }) {
+  const p = pasDe(d.pas) || pasDe('pas-01-le-salut');
+  const enCours = d.semaine?.pas === d.pas && !d.semaine.fini;
+  const c = e?.carnets?.[d.pas];
+  const ecrites = c ? Object.values(c.r || {}).filter((v) => (v || '').trim()).length + Object.keys(c.vf || {}).length : 0;
+  const a = d.code && e ? assiduite(e.carnets) : null;
+  const rdv = d.rdv && !isNaN(Date.parse(d.rdv)) ? new Date(d.rdv) : null;
+  const prochaine = !d.accueil ? "La rencontre d'accueil" : enCours ? `Reprendre le thème ${p.numero} à la partie ${(d.semaine.partie ?? -1) + 2}` : `Thème ${p.numero}, depuis le début`;
+  const travail = !d.code ? 'Travaille sur papier : tu lui demanderas ses réponses'
+    : charge ? 'Chargement de son travail…'
+    : !e ? 'Pas de réseau : son travail s\'affichera plus tard'
+    : !e.rejoint ? `N'a pas encore entré son code (${d.code})`
+    : ecrites ? `${ecrites} réponse${ecrites > 1 ? 's' : ''} écrite${ecrites > 1 ? 's' : ''} dans le thème ${p.numero}` : `Pas encore de réponse dans le thème ${p.numero}`;
+  return (
+    <a class="acn-carte acn-disciple" href={'#/accompagner/encadreur/' + d.id + '/avant'}>
+      <span class="acn-disciple__tete">
+        <span class="acn-avatar" aria-hidden="true">{(d.prenom[0] || '?').toUpperCase()}</span>
+        <span class="acn-disciple__nom"><b>{d.prenom}</b><small>{d.accueil ? `Thème ${p.numero} · ${p.titre}` : 'Nouveau dans le suivi'}</small></span>
+        {a && <em class={'acn-badge' + (a.actifs >= 4 ? ' acn-badge--vert' : '')}>{a.actifs} sur 7 jours</em>}
+      </span>
+      <span class="acn-disciple__ligne"><Icone nom="note" taille={16} /><span>{travail}</span></span>
+      {rdv && <span class="acn-disciple__ligne"><Icone nom="calendrier" taille={16} /><span>Rendez-vous : {rdv.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })} à {rdv.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }).replace(':', ' h ')}</span></span>}
+      <span class="acn-disciple__suite"><span><small>Prochaine étape</small><b>{prochaine}</b></span><Icone nom="chevron" taille={20} /></span>
+    </a>
   );
 }
 function Aide() {
@@ -414,7 +458,7 @@ export function AvantRencontre({ id }) {
   const c = consignes[vue];
   return (
     <div class="page acn acn-pas-a-pas">
-      <Barres n={3} total={3} texte="Étape 3 sur 3" />
+      <Haut titre={d.prenom} retour="accompagner/encadreur" />
       <Visuel n="perso-rencontre" forme="acn-visuel--large" />
       {!d.accueil ? <>
         <h2 class="acn-titre">D'abord, la rencontre d'accueil</h2>
@@ -460,6 +504,7 @@ export function Rencontre({ id, f, d, partie }) {
     : <>Réponses de {d.prenom} : <b>{faites} sur {questions.length}</b> · <button class="acn-lien" onClick={charger}>Actualiser</button></>;
   return (
     <div class="page acn acn-rencontre">
+      <Haut titre={`Rencontre avec ${d.prenom}`} />
       <h2 class="acn-titre">Rencontre avec {d.prenom}</h2>
       <p class="acn-sous acn-sous--or">Thème {f.numero} · {f.titre}</p>
       <Fenetre key={k} grand pastille={`Partie ${k + 1} sur ${N}`} titre={maj(x.titre.replace(/^Pour commencer : /, ''))}
@@ -574,6 +619,7 @@ export function Envoye({ id, fin }) {
   const retourListe = <button class="acn-lien" onClick={() => remplacer('accompagner/encadreur')}>Revenir à mes disciples</button>;
   if (fin === 'parcours') return (
     <div class="page acn acn-pas-a-pas">
+      <Haut titre="Parcours terminé" retour="accompagner/encadreur" />
       <Visuel n="illu-theme-termine" forme="acn-visuel--large" />
       <h2 class="acn-titre">Parcours terminé !</h2>
       <p class="acn-sous">{d.prenom} a fait tous les thèmes de ce volume. Gloire à Dieu !</p>
@@ -590,6 +636,7 @@ export function Envoye({ id, fin }) {
     const Tuile = ({ ic, titre, texte }) => <div class="acn-tuile"><Ic n={ic} t={34} /><b>{titre}</b><small>{texte}</small></div>;
     return (
       <div class="page acn acn-fin-page">
+        <Haut titre="Rencontre terminée" retour="accompagner/encadreur" />
         <Visuel n="illu-theme-termine" forme="acn-visuel--large" />
         <h2 class="acn-titre">Thème {prec?.numero ?? ''} terminé !</h2>
         <p class="acn-sous">{d.prenom} reçoit le thème {f.numero} : {f.titre}</p>
@@ -607,6 +654,7 @@ export function Envoye({ id, fin }) {
   const Carte = ({ ic, titre, texte }) => <div class="acn-carte acn-ligne"><Ic n={ic} t={32} /><span class="acn-ligne__corps"><b>{titre}</b><small>{texte}</small></span></div>;
   return (
     <div class="page acn acn-fin-page">
+      <Haut titre="Rencontre terminée" retour="accompagner/encadreur" />
       <Visuel n="illu-envoye" forme="acn-visuel--large" />
       <h2 class="acn-titre acn-titre--bandeau">{d.code ? `C'est envoyé à ${d.prenom}` : `La semaine de ${d.prenom} est prête`}</h2>
       <p class="acn-sous">Prochaine rencontre :<br /><b class="acn-or">thème {f.numero}, à partir de « {prochaine ? nomPartie(prochaine.titre) : 'la suite'} »</b></p>
