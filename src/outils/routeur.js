@@ -101,7 +101,7 @@ export const ONGLET_DE = {
   priere: 'priere', equilibre: 'accueil',
   bible: 'bible', montrer: 'bible', jouer: 'bible',
   grandir: 'grandir', orizon: 'grandir', disciple: 'grandir',
-  evangeliser: 'evangeliser', islam: 'evangeliser', accompagner: 'evangeliser',
+  evangeliser: 'evangeliser', islam: 'evangeliser', accompagner: 'plus',
 };
 
 export const ongletDe = (segments) => ONGLET_DE[segments[0]] ?? 'accueil';
