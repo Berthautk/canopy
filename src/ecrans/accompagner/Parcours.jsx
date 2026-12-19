@@ -7,11 +7,11 @@ import { ACCOMPAGNEMENT, NOUVEAU_CONVERTI } from '../../donnees/contenu.js';
 import { aller, remplacer, route } from '../../outils/routeur.js';
 import { useSignal } from '../../outils/signal.js';
 import { compter } from '../../donnees/mesure.js';
-import { partager } from '../../outils/partage.js';
-import { lireCarnet, ecrireCarnet, lireDisciples } from '../../donnees/carnet.js';
+import { partager, copier } from '../../outils/partage.js';
+import { lireCarnet, ecrireCarnet, lireDisciples, ecrireDisciples } from '../../donnees/carnet.js';
 import {
   lienDisciple, etatEnvoi, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, formaterCode,
-  etatDuDisciple, avancerDisciple, fixerSemaine, effacerMesDonnees,
+  etatDuDisciple, avancerDisciple, fixerSemaine, effacerMesDonnees, creerDisciple,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 import { parcours } from '../../donnees/priere.js';
@@ -19,7 +19,7 @@ import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
 import {
-  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, GuideAccompagnateur, Encadre, BlocBilan,
+  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, GuideAccompagnateur, Encadre, BlocBilan, messageCode,
 } from './Accompagner.jsx';
 
 // Nouvelle rubrique « Accompagner » (écrans E01 à E18, validés le 19 déc. 2026).
@@ -51,7 +51,8 @@ const plage = (parPartie, de, a = parPartie.length - 1) => {
   return l.length ? [l[0][0], l[l.length - 1][1]] : null;
 };
 const questionsDe = (r) => (r ? (r[0] === r[1] ? `la question ${r[0]}` : `les questions ${r[0]} à ${r[1]}`) : 'les questions');
-const lectureCourte = (jours) => (!jours?.length ? '' : jours.length === 1 ? jours[0] : `${jours[0]} à ${jours[jours.length - 1]}, un chapitre par jour`);
+// « Jean 1 à Jean 7, un chapitre par jour » ; des passages (avec « : ») restent « un texte par jour ».
+const lectureCourte = (jours) => (!jours?.length ? '' : jours.length === 1 ? jours[0] : `${jours[0]} à ${jours[jours.length - 1]}, ${jours.some((j) => j.includes(':')) ? 'un texte' : 'un chapitre'} par jour`);
 
 // ---------- E01 · Accompagner ----------
 export function AccompagnerMenu() {
@@ -566,4 +567,92 @@ export function useAllerAuRdv() {
     let n = 0; const essai = () => { const el = document.getElementById('fd-rdv'); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.focus?.({ preventScroll: true }); } else if (n++ < 20) setTimeout(essai, 80); };
     setTimeout(essai, 120);
   }, []);
+}
+
+// ---------- Inscrire une personne : prénom → son code (créé tout de suite) → volume → thème ----------
+export function Inscrire() {
+  const [ecran, setEcran] = useState(1), [prenom, setPrenom] = useState(''), [d, setD] = useState(null), [etat, setEtat] = useState({});
+  const [vol, setVol] = useState(null), [pas, setPas] = useState(null);
+  const volume = ACCOMPAGNEMENT.volumes.find((v) => v.numero === vol);
+  const nom = prenom.trim();
+  const creer = async () => {
+    setEtat({ envoi: true });
+    try { const n = await creerDisciple(nom); compter('suivi-disciple-inscrit'); setD(n); setEtat({}); setEcran(2); }
+    catch (err) { setEtat({ erreur: err.message }); }
+  };
+  const sansCode = () => {
+    const n = { id: 'd' + Date.now().toString(36), prenom: nom, pas: 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false };
+    ecrireDisciples([...lireDisciples(), n]); setD(n); setEtat({}); setEcran(3);
+  };
+  const terminer = async () => {
+    setEtat({ envoi: true });
+    try { if (pas && pas !== d.pas) await avancerDisciple(d, pas); remplacer('accompagner/encadreur/' + d.id + '/avant'); }
+    catch (err) { setEtat({ erreur: err.message }); }
+  };
+  const copie = async (quoi, texte) => notifier((await copier(texte)) ? quoi + ' copié' : 'Copie impossible sur ce téléphone');
+  const whatsapp = () => { const t = messageCode(d); if (navigator.share) navigator.share({ text: t }).catch(() => {}); else open('https://wa.me/?text=' + encodeURIComponent(t), '_blank'); };
+  if (ecran === 1) return (
+    <div class="page acn acn-pas-a-pas">
+      <Barres n={1} total={4} texte="Étape 1 sur 4" />
+      <Visuel n="perso-berger" forme="acn-visuel--large" />
+      <h2 class="acn-titre">Qui accompagnes-tu ?</h2>
+      <p class="acn-sous">Écris son prénom. Il devra l'écrire de la même façon avec son code.</p>
+      <label class="sr-only" for="acn-prenom-d">Prénom de la personne</label>
+      <div class="acn-champ"><Icone nom="groupe" taille={22} /><input id="acn-prenom-d" value={prenom} onInput={(e) => setPrenom(e.currentTarget.value)} placeholder="Son prénom" autocomplete="off" /></div>
+      {etat.erreur && <p class="acn-erreur acn-erreur--petit"><Icone nom="info" taille={18} /> <span>Le code n'a pas pu être créé : {etat.erreur}</span></p>}
+      <div class="acn-bas">
+        <button class="acn-bouton" disabled={nom.length < 2 || etat.envoi} onClick={creer}>{etat.envoi ? 'Création du code…' : 'Suivant : son code'}</button>
+        <button class="acn-lien" disabled={nom.length < 2 || etat.envoi} onClick={sansCode}>Il n'a pas de téléphone : continuer sans code</button>
+      </div>
+    </div>
+  );
+  if (ecran === 2) return (
+    <div class="page acn acn-pas-a-pas">
+      <Barres n={2} total={4} texte="Étape 2 sur 4" />
+      <h2 class="acn-titre">Le code de {d.prenom}</h2>
+      <p class="acn-sous">Envoie-le à {d.prenom}. Dans Yeshaya, il touche Accompagner, « Je suis nouveau converti », puis entre ce code et son prénom.</p>
+      <button class="acn-code acn-code--grand" onClick={() => copie('Code', d.code)} aria-label={'Copier le code ' + d.code}>{d.code}</button>
+      <div class="acn-deux">
+        <button class="acn-bouton acn-bouton--contour" onClick={() => copie('Code', d.code)}><Icone nom="copier" taille={18} /> Copier le code</button>
+        <button class="acn-bouton acn-bouton--contour" onClick={() => copie('Prénom', d.prenom)}><Icone nom="copier" taille={18} /> Copier le nom</button>
+      </div>
+      <button class="acn-bouton acn-bouton--whatsapp" onClick={whatsapp}><Icone nom="partager" taille={20} /> Envoyer par WhatsApp</button>
+      <button class="acn-lien acn-lien--bloc" onClick={() => copie('Message', messageCode(d))}>Copier tout le message (SMS, Telegram…)</button>
+      <p class="acn-note"><Icone nom="info" taille={16} /> Tu retrouves ce code à tout moment dans la fiche de {d.prenom}.</p>
+      <div class="acn-bas acn-bas--seul"><button class="acn-bouton" onClick={() => setEcran(3)}>Suivant</button></div>
+    </div>
+  );
+  if (ecran === 3) return (
+    <div class="page acn acn-pas-a-pas">
+      <Barres n={3} total={4} texte="Étape 3 sur 4" />
+      <h2 class="acn-titre">Quel volume pour {d.prenom} ?</h2>
+      <p class="acn-sous">En général, on commence par le volume 1. Le volume 0 sert à quelqu'un qui n'a pas encore reçu Jésus.</p>
+      <div class="acn-pile" role="radiogroup" aria-label="Volume">
+        {ACCOMPAGNEMENT.volumes.filter((v) => v.pas.some((x) => x.id)).map((v) => (
+          <button type="button" role="radio" aria-checked={vol === v.numero} class={'acn-choix' + (vol === v.numero ? ' acn-choix--on' : '')} onClick={() => { setVol(v.numero); setPas(v.pas.find((x) => x.id)?.id); }}>
+            <span class="acn-avatar" aria-hidden="true">{v.numero}</span>
+            <span class="acn-choix__corps"><b>{v.titre.replace(/^Volume \d+ · /, '')}</b><small>Volume {v.numero} · {v.pas.length} thèmes</small></span>
+            <Coche on={vol === v.numero} />
+          </button>))}
+      </div>
+      <div class="acn-bas acn-bas--seul"><button class="acn-bouton" disabled={vol === null} onClick={() => setEcran(4)}>Suivant</button></div>
+    </div>
+  );
+  return (
+    <div class="page acn acn-pas-a-pas">
+      <Barres n={4} total={4} texte="Étape 4 sur 4" />
+      <h2 class="acn-titre">Par quel thème commencer ?</h2>
+      <p class="acn-sous">{volume?.titre}</p>
+      <div class="acn-pile" role="radiogroup" aria-label="Thème">
+        {volume?.pas.map((x) => (
+          <button type="button" role="radio" aria-checked={pas === x.id} disabled={!x.id} class={'acn-choix' + (pas === x.id ? ' acn-choix--on' : '')} onClick={() => setPas(x.id)}>
+            <span class="acn-avatar" aria-hidden="true">{x.numero}</span>
+            <span class="acn-choix__corps"><b>{x.titre}</b>{!x.id && <small>En préparation</small>}</span>
+            <Coche on={pas === x.id} />
+          </button>))}
+      </div>
+      {etat.erreur && <p class="acn-erreur acn-erreur--petit"><Icone nom="info" taille={18} /> <span>{etat.erreur}</span></p>}
+      <div class="acn-bas acn-bas--seul"><button class="acn-bouton" disabled={!pas || etat.envoi} onClick={terminer}>{etat.envoi ? 'Enregistrement…' : `Commencer avec ${d.prenom}`}</button></div>
+    </div>
+  );
 }

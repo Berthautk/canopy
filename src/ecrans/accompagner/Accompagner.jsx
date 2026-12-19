@@ -34,7 +34,7 @@ export const pasSuivant = (id) => { const l = tousLesPas(), i = l.findIndex((p) 
 export const nomPas = (p) => (!p ? '' : (p.volume != null && p.volume !== 1 ? `Volume ${p.volume} · ` : '') + `Thème ${p.numero} · ${p.titre}`);
 // Le message à envoyer au nouveau converti. Le code et le prénom sont seuls sur leur ligne :
 // sur WhatsApp, un appui long sélectionne alors la ligne entière, sans le reste de la phrase.
-const messageCode = (d) => `Bonjour ${d.prenom} !
+export const messageCode = (d) => `Bonjour ${d.prenom} !
 
 Pour notre suivi, ouvre l'application Yeshaya :
 ${location.origin}

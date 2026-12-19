@@ -212,3 +212,8 @@ body:has(.acn-bas--fixe) .bascule-fiche:not(.bascule-fiche--retour) { bottom: ca
 
 @media (min-width: 720px) { .acn-visuel--large { max-width: 460px; } }
 @media print { .acn-bas--fixe, .acn-voile { display: none !important; } }
+/* Inscription : le code juste après le prénom */
+.acn-code--grand { cursor: pointer; font-size: 2rem; margin: 8px 0 12px; border-color: var(--acn-or); }
+.acn-deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.acn-deux .acn-bouton { margin: 0; font-size: .92rem; }
+.acn-bouton--whatsapp { margin: 12px 0 4px; background: #25D366; border-color: #25D366; color: #0B2A16; }
