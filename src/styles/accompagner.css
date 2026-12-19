@@ -47,7 +47,7 @@
 
 /* Icônes dorées dans une pastille bleue */
 .acn-ic { display: inline-grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 14px; background: var(--acn-ic); }
-.acn-ic img { width: 60%; height: 60%; }
+.acn-ic img { width: 68%; height: 68%; }
 
 /* Indicateur d'étapes ou de parties */
 .acn-barres { display: grid; justify-items: center; gap: 6px; margin: 14px 0 8px; }

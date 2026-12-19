@@ -263,7 +263,7 @@ function MaSemaine() {
           </a>); })}
       </section>}
 
-      <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Ic n="lecture" t={22} /> Ouvrir mon carnet : thème {p.numero}</a>
+      <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="lecture" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
 
       <details class="acn-plie">
         <summary>Mes gestes d'aujourd'hui et ma régularité</summary>
@@ -296,7 +296,7 @@ export function MesDisciples() {
       <Visuel n="illu-vide" forme="acn-visuel--large" />
       <h2 class="acn-titre">Aucune personne pour l'instant</h2>
       <p class="acn-sous">Ajoute la personne que tu accompagnes, puis envoie-lui son code par WhatsApp</p>
-      <a class="acn-bouton" href="#/accompagner/encadreur/nouveau"><Ic n="ajouter-personne" t={22} /> Ajouter une personne</a>
+      <a class="acn-bouton" href="#/accompagner/encadreur/nouveau"><Icone nom="ajouter" taille={20} /> Ajouter une personne</a>
       <Aide />
     </div>
   );
@@ -491,7 +491,7 @@ export function Envoye({ id, fin }) {
   const s = d?.semaine;
   const etat = useFiche(s?.pas || d?.pas || 'pas-01-le-salut'), f = etat.f;
   if (!d) return <div class="page acn"><a class="acn-lien" href="#/accompagner/encadreur">Mes disciples</a></div>;
-  const fixer = <button class="acn-bouton" onClick={() => aller('accompagner/encadreur/' + d.id + '?voir=rdv')}><Ic n="calendrier" t={22} /> Fixer la prochaine rencontre</button>;
+  const fixer = <button class="acn-bouton" onClick={() => aller('accompagner/encadreur/' + d.id + '?voir=rdv')}><Icone nom="calendrier" taille={20} /> Fixer la prochaine rencontre</button>;
   const retourListe = <button class="acn-lien" onClick={() => remplacer('accompagner/encadreur')}>Revenir à mes disciples</button>;
   if (fin === 'parcours') return (
     <div class="page acn acn-pas-a-pas">
