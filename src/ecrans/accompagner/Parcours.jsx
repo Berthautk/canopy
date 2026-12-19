@@ -374,8 +374,9 @@ function Aide() {
 const CLE_CONSIGNES = 'yeshaya:consignes-lues';
 const consignesLues = () => { try { return JSON.parse(localStorage.getItem(CLE_CONSIGNES) || '[]'); } catch { return []; } };
 const marquerConsignes = (cle) => { try { localStorage.setItem(CLE_CONSIGNES, JSON.stringify([...consignesLues().filter((x) => x !== cle), cle].slice(-60))); } catch {} };
-const pourQui = (t, prenom) => t.replace(/^Que la personne/, 'Que ' + prenom).replace(/^Qu'elle/, 'Que ' + prenom);
-const Liste = ({ l }) => <ul class="acn-f__liste">{l.map((t) => <li><TexteRefs texte={t} /></li>)}</ul>;
+const Liste = ({ l, t: tr = (x) => x }) => <ul class="acn-f__liste">{l.map((t) => <li><TexteRefs texte={tr(t)} /></li>)}</ul>;
+// Le guide du berger compte seulement les questions ; l'écran numérote aussi les « Vrai ou faux » placés avant.
+const decaler = (n) => (t) => (n ? t.replace(/\b([Qq]uestions?) (\d+)(?:( à | et )(\d+))?/g, (m, w, a, sep, b) => `${w} ${+a + n}${sep ? sep + (+b + n) : ''}`) : t);
 
 export function AvantRencontre({ id }) {
   const d = lireDisciples().find((x) => x.id === id);
@@ -388,18 +389,21 @@ export function AvantRencontre({ id }) {
   const a = f.accompagnateur, total = a.deroulement.reduce((t, x) => t + x.minutes, 0);
   const duree = total >= 60 ? `environ ${Math.floor(total / 60)} h${total % 60 ? ' ' + String(total % 60).padStart(2, '0') : ''}` : `environ ${total} minutes`;
   const { parPartie } = numerotation(f);
+  const premiereQ = f.parties.flatMap((x) => x.elements).findIndex((e) => e.type === 'question');
+  const tr = decaler(f.parties.flatMap((x) => x.elements).slice(0, premiereQ < 0 ? 0 : premiereQ).filter((e) => e.type === 'vf').reduce((n, e) => n + e.items.length, 0));
   const consignes = [
     { titre: 'Préparer et mener la rencontre', corps: <>
       <p class="acn-sous acn-sous--or">{f.titre} · {duree}</p>
-      <h3 class="acn-f__h">Avant la rencontre</h3><Liste l={a.preparation} />
+      <h3 class="acn-f__h">Avant la rencontre</h3><Liste l={a.preparation} t={tr} />
       <h3 class="acn-f__h">Le déroulé</h3>
-      <ol class="acn-f__deroule">{a.deroulement.map((x) => <li><b>{x.titre}</b> <small>{x.minutes} min</small><Liste l={x.conseils} /></li>)}</ol>
-      <h3 class="acn-f__h">Points de vigilance</h3><Liste l={a.vigilance} />
+      <ol class="acn-f__deroule">{a.deroulement.map((x) => <li><b>{x.titre}</b> <small>{x.minutes} min</small><Liste l={x.conseils} t={tr} /></li>)}</ol>
+      <h3 class="acn-f__h">Points de vigilance</h3><Liste l={a.vigilance} t={tr} />
       <p class="acn-note">Pour chaque question : « Qu'as-tu répondu ? Pourquoi ? », puis explique avec les notes de la réponse attendue.</p>
     </> },
     { titre: 'Le but pour toi, berger', corps: <>
       <Visuel n="perso-berger" forme="acn-visuel--fenetre" />
-      <Liste l={a.but.map((t) => pourQui(t, d.prenom))} />
+      <p class="acn-sous">Ce que tu cherches pendant la rencontre avec {d.prenom} :</p>
+      <Liste l={a.but} t={tr} />
     </> },
     { titre: 'À faire pendant la rencontre', corps: <>
       <p class="acn-sous">Une partie par écran. Touche Suivant pour passer à la partie suivante, et « Rencontre terminée » quand vous vous arrêtez.</p>
@@ -468,7 +472,7 @@ export function Rencontre({ id, f, d, partie }) {
           </div>}>
         <Barres n={k + 1} total={N} texte={`Thème ${f.numero} · ${f.titre}`} />
         <p class="acn-etat">{etatLigne}</p>
-        {x.intro && <p class="acn-intro"><TexteRefs texte={x.intro} /></p>}
+        {x.intro && <p class="acn-intro"><b>Consigne donnée à {d.prenom} :</b> <TexteRefs texte={x.intro} /></p>}
         {x.elements.map((e) => e.type === 'question' ? <QuestionBerger q={e} n={numeros.get(e)} valeur={cv.r[e.id] || ''} qui={d.prenom} relie={relie} />
           : e.type === 'vf' ? e.items.map((it) => <VraiFauxBerger it={it} n={numeros.get(it)} v={(cv.vf || {})[it.id]} qui={d.prenom} relie={relie} />)
           : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? cv.r[e.id] || '' : ''} acc qui={d.prenom} />
