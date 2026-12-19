@@ -201,9 +201,9 @@ function MaSemaine() {
     const { parPartie } = numerotation(f);
     const de = s.fini ? 0 : (s.partie ?? -1) + 1;
     preparer = f.parties.slice(de).map((x, i) => {
-      const k = de + i, qs = x.elements.filter((e) => e.type === 'question');
-      const rep = qs.filter((q) => (c.r?.[q.id] || '').trim()).length;
-      return { titre: x.titre, r: parPartie[k], rep, total: qs.length };
+      const k = de + i, qs = x.elements.filter((e) => e.type === 'question'), vf = x.elements.filter((e) => e.type === 'vf').flatMap((e) => e.items);
+      const rep = qs.filter((q) => (c.r?.[q.id] || '').trim()).length + vf.filter((it) => c.vf?.[it.id] !== undefined).length;
+      return { titre: x.titre, r: parPartie[k], rep, total: qs.length + vf.length };
     });
   }
   const cs = f ? conseilsSemaine(f, s) : null;
@@ -267,7 +267,7 @@ function MaSemaine() {
           </a>); })}
       </section>}
 
-      <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="lecture" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
+      <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
 
       <details class="acn-plie">
         <summary>Mes gestes d'aujourd'hui et ma régularité</summary>
