@@ -493,7 +493,7 @@ function QuestionBerger({ q, n, valeur, qui, relie }) {
         <Refs refs={q.refs} />
         {relie && <p class={'acn-q__rep' + (valeur ? '' : ' acn-q__rep--vide')}><b>{qui} :</b> {valeur || 'pas encore écrite'}</p>}
         {!relie && <i class="acn-pointilles" aria-hidden="true" />}
-        <details class="acn-q__aide">
+        <details class="acn-q__aide" open>
           <summary>Réponse attendue</summary>
           <p><TexteRefs texte={a.attendu || ''} /></p>
           {a.expliquer && <><b>À expliquer</b><ul>{a.expliquer.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></>}
@@ -514,7 +514,7 @@ function VraiFauxBerger({ it, n, v, qui, relie }) {
           <span class={v === true ? 'on' : ''}><i />Vrai</span><span class={v === false ? 'on' : ''}><i />Faux</span>
           {relie && v === undefined && <small>{qui} n'a pas encore répondu</small>}
         </div>
-        <details class="acn-q__aide">
+        <details class="acn-q__aide" open>
           <summary>La bonne réponse</summary>
           <p><b>{it.reponse ? 'Vrai' : 'Faux'}.</b> <TexteRefs texte={it.explication} /></p>
         </details>
