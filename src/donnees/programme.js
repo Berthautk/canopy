@@ -80,8 +80,8 @@ export function etatSemaine(l) {
 
 // Le programme du jour n'existe que si le berger a dit « on n'a pas fini ce thème » : il reste des parties à voir, il garde le fil
 // jusqu'à la rencontre. Quand le thème est fini, le suivant commence : il travaille sa fiche (son carnet), sans programme.
-// Sans berger (il avance seul), le programme du jour reste toujours là.
-export const programmeActif = (l) => !!l && (l.mode !== 'relie' || (!!l.semaine && l.semaine.pas === l.pas && l.semaine.fini === false));
+// Avant la première rencontre (pas encore de thème donné par le berger) et sans berger, le programme du jour est là.
+export const programmeActif = (l) => !!l && (l.mode !== 'relie' || !l.semaine || (l.semaine.pas === l.pas && l.semaine.fini === false));
 
 // Les tâches du jour. Chaque tâche a une clé stable, cochée dans le carnet du thème (le berger la voit).
 export function tachesDuJour(l, fiche, date = new Date(), devoir = []) {
