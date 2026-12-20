@@ -281,6 +281,21 @@ function MaSemaine() {
           </div>); })}
       </section>}
 
+      <section class="acn-groupe">
+        <h3 class="acn-groupe__titre">Prier chaque jour</h3>
+        <a class="acn-rang" href="#/priere/jour/aujourdhui">
+          <span class="acn-chip"><Icone nom="priere" taille={14} /></span>
+          <span class="acn-rang__texte"><b>La prière du jour</b><small>Prier comme Paul : une courte prière guidée, chaque jour</small></span>
+          <Icone nom="chevron" taille={18} />
+        </a>
+        <div class="acn-jours" role="group" aria-label="Jours où j'ai prié">
+          {Array.from({ length: 7 }, (_, k) => { const on = !!sem['P' + k]; return (
+            <button class={'acn-jour' + (on ? ' acn-jour--fait' : '')} aria-pressed={on} aria-label={(on ? 'Prière faite : ' : 'Marquer la prière faite : ') + jourCourt(s.quand || l.depuis, k)} onClick={() => basculer('P' + k)}>
+              <small>{jourCourt(s.quand || l.depuis, k)}</small>{on ? <Icone nom="verifie" taille={16} /> : <i />}
+            </button>); })}
+        </div>
+      </section>
+
       {f && <section class="acn-groupe">
         <h3 class="acn-groupe__titre">Pour préparer la rencontre</h3>
         {preparer.map((x) => (

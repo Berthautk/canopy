@@ -369,3 +369,12 @@ body:has(.acn-haut) .entete, body:has(.acn-haut) .pile-bas { display: none !impo
 .acn-f .carte { background: var(--acn-carte-2); }
 /* Bouton Bible flottant : au-dessus du bouton fixé en bas des grands écrans */
 body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
+
+/* Ma semaine : les sept jours de prière en une seule rangée */
+.acn-rdv__corps b { text-transform: none; }
+.acn-rdv__corps b:first-letter { text-transform: uppercase; }
+.acn-jours { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; padding: 8px 4px 4px; }
+.acn-jour { display: grid; justify-items: center; gap: 4px; padding: 8px 0; min-height: 56px; border-radius: 14px; border: 1.5px solid var(--bord); background: var(--surface); color: var(--titre); cursor: pointer; font: inherit; }
+.acn-jour small { font-weight: 700; font-size: .78rem; }
+.acn-jour i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--bord); }
+.acn-jour--fait { background: var(--sauge, #2E8B57); border-color: var(--sauge, #2E8B57); color: #fff; }

@@ -76,7 +76,7 @@ import { QUIZ } from './donnees/contenu.js';
 import { PRIERES, EVANGELISATION, DIALOGUES, ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS, OUTILS, APPROCHES, CONVERSATIONS } from './donnees/contenu.js';
 import { lecteur } from './audio/lecteur.js';
 import { voix } from './audio/voix.js';
-import { route, ongletDe } from './outils/routeur.js';
+import { route, ongletDe, remplacer } from './outils/routeur.js';
 import { useSignal } from './outils/signal.js';
 import { reglages, modifierReglages, demanderStockagePersistant } from './donnees/reglages.js';
 import { positionLecture } from './donnees/annotations.js';
@@ -158,6 +158,9 @@ function titre([a, b, c, d]) {
   }[b] ?? 'Bible';
 }
 
+// Ancienne page « Leçons d'affermissement » : ses leçons sont dans les niveaux, on y va directement.
+function VersNiveaux() { useEffect(() => { remplacer('grandir/enseignements'); }, []); return null; }
+
 function Ecran({ r }) {
   const [a, b, c, d, e] = r.segments;
   const pos = useSignal(positionLecture);
@@ -185,6 +188,7 @@ function Ecran({ r }) {
   if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
+  if (a === 'grandir' && b === 'formation') return <VersNiveaux />;   // les 38 leçons sont déjà rangées dans Fondations et Maturité
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
   if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
   if (a === 'evangeliser') return b === 'methodes' ? <Methodes /> : b === 'message' ? <MessageAudio id={c} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;

@@ -556,7 +556,43 @@
       }
      ]
     }
-   ]
+   ],
+   "outils": {
+    "titre": "Pour bien commencer : tes outils de disciple",
+    "texte": "Tu viens de commencer avec Jésus. Voici ce dont tu auras besoin pour tenir chaque jour. Tu peux y revenir à tout moment.",
+    "items": [
+     {
+      "titre": "Défis de 21 jours",
+      "texte": "De petites habitudes, chaque jour",
+      "lien": "#/disciple",
+      "icone": "cible"
+     },
+     {
+      "titre": "Le verset de la semaine",
+      "texte": "Un verset à apprendre par cœur",
+      "lien": "#/disciple/verset",
+      "icone": "bible"
+     },
+     {
+      "titre": "Ma liste des 5",
+      "texte": "Cinq personnes pour qui prier et à qui parler de Jésus",
+      "lien": "#/disciple/cinq",
+      "icone": "groupe"
+     },
+     {
+      "titre": "Mes témoignages",
+      "texte": "Les prières que Dieu a exaucées",
+      "lien": "#/disciple/temoignages",
+      "icone": "etoile"
+     },
+     {
+      "titre": "Mon équilibre avec Dieu",
+      "texte": "Mon rythme, mes rappels",
+      "lien": "#/equilibre",
+      "icone": "calendrier"
+     }
+    ]
+   }
   },
   {
    "id": "maturite-1",

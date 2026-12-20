@@ -307,6 +307,15 @@ export function NiveauEnseignements({ id }) {
         <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
         {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}><span class="bouton__duo"><b>{faits ? 'Continuer' : 'Commencer'}</b><small>{prochain.titre}</small></span> <Icone nom="chevron" taille={18} /></a>}
       </header>
+      {n.outils && (
+        <section class="mq-liste-bloc" style="margin-top:14px">
+          <h2 class="mq-liste-titre">{n.outils.titre}</h2>
+          <p class="ligne__desc" style="margin:0 4px">{n.outils.texte}</p>
+          <ul class="mq-liste">
+            {n.outils.items.map((o) => (
+              <li><a href={o.lien}><span class="mq-liste__ic"><Icone nom={o.icone} /></span><span class="mq-liste__txt"><b>{o.titre}</b><small>{o.texte}</small></span><Icone nom="chevron" taille={18} /></a></li>))}
+          </ul>
+        </section>)}
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;
         const lusIci = l.filter((x) => estFait(x, lus, p)).length, est = ouverte === ei;
