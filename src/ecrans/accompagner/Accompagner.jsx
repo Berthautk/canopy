@@ -39,7 +39,7 @@ export const messageCode = (d) => `Bonjour ${d.prenom} !
 Pour notre suivi, ouvre l'application Yeshaya :
 ${location.origin}
 
-Touche « Suivi des nouveaux convertis », puis « Je suis un nouveau converti ».
+Touche « Accompagner », puis « Suivi des nouveaux convertis », puis « Je suis un nouveau converti ».
 
 Ton code :
 ${d.code}
@@ -334,7 +334,7 @@ export function NouveauDisciple() {
     <div class="page">
       <Etapes n={4} total={4} />
       <h2 style="margin:6px 4px 4px">Le code de {d.prenom}</h2>
-      <CarteCode d={d} titre={`Donne ce code à ${d.prenom}. Dans Yeshaya, il touche « Suivi des nouveaux convertis », puis « Je suis un nouveau converti », et l'entre avec son prénom.`}
+      <CarteCode d={d} titre={`Donne ce code à ${d.prenom}. Dans Yeshaya, il touche « Accompagner », puis « Suivi des nouveaux convertis », puis « Je suis un nouveau converti », et l'entre avec son prénom.`}
         apres={<p class="ligne__desc" style="margin-bottom:0">Dès qu'il l'aura entré, ses réponses apparaîtront dans ta fiche. Tu retrouves ce code à tout moment dans sa page.</p>} />
       <button class="bouton bouton--or" style="width:100%;margin-top:12px" onClick={() => remplacer('accompagner/encadreur/' + d.id + '/accueil')}>Suivant : la rencontre d'accueil <Icone nom="chevron" taille={18} /></button>
     </div>

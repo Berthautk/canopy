@@ -41,7 +41,7 @@ const RUBRIQUES = [
 ];
 const nbElements = (r) => r.liste().length + (r.plus?.length || 0);
 
-// Onglet « Accompagner » : d'abord le suivi des nouveaux convertis, puis l'évangélisation.
+// Page « Évangéliser » : d'abord le suivi des nouveaux convertis, puis l'évangélisation.
 const SUIVI = [
   ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Suivi des nouveaux convertis', 'Je suis un nouveau converti, ou je suis un berger : un thème par semaine, puis une rencontre à deux. Carnet, bilan de vie, rendez-vous.'],
   ['#/grandir/nouveau-converti', '/assets/nouveau-converti/joie-de-la-rencontre.webp', 'Parcours « Nouveau converti » (30 jours)', 'À faire seul ou avec son berger, un jour à la fois.'],
@@ -51,8 +51,8 @@ const SUIVI = [
 export function Evangeliser() {
   return (
     <div class="page">
-      <Banniere image="/assets/photos/banniere-evangeliser.webp" titre="Accompagner" sous="Aider un nouveau converti à grandir, et parler de Jésus avec amour autour de soi." />
-      <h2 class="titre-section">Suivre un nouveau converti</h2>
+      <Banniere image="/assets/photos/banniere-evangeliser.webp" titre="Évangéliser" sous="Parler de Jésus avec amour autour de soi, et accompagner un nouveau converti." />
+      <h2 class="titre-section">Accompagner</h2>
       <div class="liste">
         {SUIVI.map(([lien, image, t, d]) => (
           <a class="carte niveau-carte" href={lien}>
@@ -112,7 +112,7 @@ export function Rubrique({ id }) {
           </a>
         ))}
       </div>
-      <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href="#/evangeliser">Toutes les rubriques d'Accompagner</a>
+      <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href="#/evangeliser">Toutes les rubriques d'Évangéliser</a>
     </div>
   );
 }

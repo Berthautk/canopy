@@ -10,7 +10,7 @@ export const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[
 // Grandes parties de l'application (première partie de l'adresse), avec leur nom affiché.
 export const SECTIONS = {
   accueil: 'Accueil', priere: 'Prière', bible: 'Bible', grandir: 'Enseignements', evangeliser: 'Évangéliser',
-  accompagner: 'Suivi des nouveaux convertis', jouer: 'Jouer et apprendre', ecouter: 'Écouter', islam: 'Comprendre l\'islam',
+  accompagner: 'Accompagner', jouer: 'Jouer et apprendre', ecouter: 'Écouter', islam: 'Comprendre l\'islam',
   disciple: 'Mes outils de disciple', equilibre: 'Mon équilibre', fidelite: 'Ma fidélité', orizon: 'Vaincre en 90 jours',
   temoignages: 'Témoignages', annonces: 'Annonces', nouveautes: 'Nouveautés', plus: 'Mon espace', parametres: 'Réglages',
   telechargements: 'Installer l\'application', confidentialite: 'Confidentialité', 'a-propos': 'À propos de Yeshaya',

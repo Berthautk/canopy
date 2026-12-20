@@ -59,7 +59,7 @@ const TUILES = [
   ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const t = themeDuJour(); return t ? `${dateLongue(numeroDuJour() || 1)} · ${t.titre}` : 'Prière du jour, nuit de prière'; }],
   ['#/bible', 'bible-ouverte-table', 'Lire la Bible', 'Lire, écouter, méditer, même sans internet'],
   ['#/grandir', 'grandir-groupe-manguier', 'Les enseignements', 'Pour t\'affermir, niveau après niveau'],
-  ['#/evangeliser', 'partager-conversation-boutique', 'Accompagner', 'Suivre un nouveau converti, parler de Jésus avec amour'],
+  ['#/evangeliser', 'partager-conversation-boutique', 'Évangéliser', 'Parler de Jésus avec amour autour de soi'],
 ];
 
 
@@ -282,7 +282,7 @@ function DeuxAcces() {
     <div class="mq-duo">
       <a class="mq-duo__accompagner" href="#/accompagner">
         <img src="/assets/maquette/acc-duo.webp" alt="" loading="lazy" />
-        <b>Accompagner<br />quelqu'un</b>
+        <b>Accompagner</b>
         <Icone nom="chevron" taille={22} />
       </a>
       <a class="mq-duo__wa" href={LIEN_WA} target="_blank" rel="noopener noreferrer">

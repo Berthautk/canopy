@@ -247,7 +247,7 @@ export function Admin() {
         <div class="carte"><b>{nombre(total((c) => c.startsWith('enseignement:')))}</b><span>enseignements ouverts (chaque ouverture compte)</span></div>
         <div class="carte"><b>{nombre(parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0)}</b><span>enseignements terminés</span></div>
       </div>
-      {etat.suivi && <section class="carte bloc"><h3>Suivi des nouveaux convertis</h3>
+      {etat.suivi && <section class="carte bloc"><h3>Accompagner : suivi des nouveaux convertis</h3>
         <p class="ligne__desc">Totaux exacts, comptés sur le serveur (pas besoin que la personne ait accepté les statistiques). Aucun prénom ni aucune réponse n'apparaît ici.</p>
         <div class="admin__chiffres">
           <div class="carte"><b>{nombre(etat.suivi.crees)}</b><span>suivis créés par des bergers</span></div>

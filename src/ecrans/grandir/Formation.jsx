@@ -16,7 +16,7 @@ export function Formation() {
       <a class="carte ligne" href="#/accompagner" style="margin:0 0 10px;border:2px solid var(--or)">
         <span class="ligne__icone"><Icone nom="groupe" /></span>
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">À faire avec un berger ?</span>
-          <span class="ligne__desc">Le « Suivi des nouveaux convertis » reprend ces leçons pas à pas : carnet, questions, rencontre chaque semaine.</span></span>
+          <span class="ligne__desc">« Accompagner » reprend ces leçons pas à pas : carnet, questions, rencontre chaque semaine.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>
       {ecrites < total && <p class="ligne__desc" style="margin:0 4px 8px">{ecrites} leçon{ecrites > 1 ? 's' : ''} disponible{ecrites > 1 ? 's' : ''} sur {total} · les suivantes arrivent au fil des mises à jour.</p>}
