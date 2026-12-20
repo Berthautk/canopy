@@ -73,7 +73,7 @@ import { Ordre } from './ecrans/jeux/Ordre.jsx';
 import { Duel } from './ecrans/jeux/Duel.jsx';
 import { Badges } from './ecrans/jeux/Badges.jsx';
 import { QUIZ } from './donnees/contenu.js';
-import { PRIERES, EVANGELISATION, DIALOGUES, ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS, OUTILS, APPROCHES, CONVERSATIONS } from './donnees/contenu.js';
+import { PRIERES, EVANGELISATION, DIALOGUES, ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, placeDans, DJ_FONDUS, OUTILS, APPROCHES, CONVERSATIONS } from './donnees/contenu.js';
 import { lecteur } from './audio/lecteur.js';
 import { voix } from './audio/voix.js';
 import { route, ongletDe, remplacer } from './outils/routeur.js';
@@ -137,7 +137,7 @@ function titre([a, b, c, d]) {
   if (a === 'grandir' && b === 'tous') return 'Tous les enseignements';
   if (a === 'grandir' && b === 'niveau') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Enseignements';
   if (a === 'grandir' && b === 'enseignement') return ENSEIGNEMENTS.find((x) => x.id === c)?.titre ?? 'Enseignement';
-  if (a === 'grandir' && b === 'nouveau-converti') return c ? `Nouveau converti : jour ${c}` : null;  // le parcours a son retour dans l'image (maquette 09)
+  if (a === 'grandir' && b === 'nouveau-converti') return c ? (placeDans('nc', +c)?.niveau.nom || 'Enseignement') : null;
   if (a === 'grandir' && b === 'decouvrir-jesus') return c ? ((DJ_FONDUS[c] ? ENSEIGNEMENTS.find((x) => x.id === DJ_FONDUS[c]) : DECOUVRIR_JESUS.find((x) => x.jour === +c))?.titre || 'Enseignement') : null;
   if (a === 'evangeliser' && b === 'methodes') return 'Évangéliser';
   if (a === 'evangeliser' && b === 'message') return 'Message à écouter';

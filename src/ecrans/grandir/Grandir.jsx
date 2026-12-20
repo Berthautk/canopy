@@ -311,10 +311,10 @@ export function NiveauEnseignements({ id }) {
         <section class="mq-liste-bloc" style="margin-top:14px">
           <h2 class="mq-liste-titre">{n.outils.titre}</h2>
           <p class="ligne__desc" style="margin:0 4px">{n.outils.texte}</p>
-          <ul class="mq-liste">
+          <div class="bb-outils" role="list">
             {n.outils.items.map((o) => (
-              <li><a href={o.lien}><span class="mq-liste__ic"><Icone nom={o.icone} /></span><span class="mq-liste__txt"><b>{o.titre}</b><small>{o.texte}</small></span><Icone nom="chevron" taille={18} /></a></li>))}
-          </ul>
+              <a role="listitem" href={o.lien}><span class="mq-liste__ic"><Icone nom={o.icone} /></span><b>{o.titre}</b><small>{o.texte}</small></a>))}
+          </div>
         </section>)}
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;

@@ -123,7 +123,7 @@ export function AvantLecture({ questions, devoir, pl, retour }) {
   return (
     <>
       {apres.length > 0 && <p class="avant-lecture">Après la lecture : {apres.join(', puis ')}.</p>}
-      {pl && <a class="lien avant-lecture__retour" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>}
+      {pl && <a class="avant-lecture__retour" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>}
       {retour}
     </>
   );
@@ -252,8 +252,8 @@ export function EnseignementEcrit({ id, ecouter }) {
         {e.ressources?.length > 0 && <Ressources items={e.ressources} />}
         {pl && (
           <section class="carte bloc suite-ens">
-            <p class="ligne__desc" style="margin-top:0">ENS{pl.num} sur {pl.total} · {pl.nom}{pl.etape ? ' · ' + pl.etape : ''}</p>
-            {pl.suivant && <a class="bouton bouton--or" style="width:100%" href={lienDe(pl.suivant)}>Suite : ENS{pl.suivant.num} · {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
+            <p class="ligne__desc" style="margin-top:0">Enseignement {pl.num} sur {pl.total} · {pl.nom}{pl.etape ? ' · ' + pl.etape : ''}</p>
+            {pl.suivant && <a class="bouton bouton--or" style="width:100%" href={lienDe(pl.suivant)}>Enseignement suivant : {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
             <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>
           </section>)}
         <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={partagerEns}>

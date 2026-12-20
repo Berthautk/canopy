@@ -61,7 +61,7 @@ export const suiteDuNiveau = (n) => {
   const existe = new Set(ENSEIGNEMENTS.map((e) => e.id)), titreDe = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e.titre]));
   let num = 0;
   // Un élément est un enseignement (par défaut), une leçon de « Découvrir Jésus » (dj), un jour de « Nouveau converti » (nc) ou le parcours des 90 jours (orizon).
-  return n.etapes.flatMap((et, ei) => et.items.filter((x) => x.type || existe.has(x.id)).map((x) => ({ num: ++num, id: x.id, type: x.type || 'ens', n: x.n, titre: x.titre || titreDe[x.id], etape: ei })));
+  return n.etapes.flatMap((et, ei) => et.items.filter((x) => x.type || existe.has(x.id)).map((x) => ({ num: ++num, id: x.id, type: x.type || 'ens', n: x.n, titre: (x.type === 'nc' ? NOUVEAU_CONVERTI.find((j) => j.jour === x.n)?.titre : x.type === 'dj' ? DECOUVRIR_JESUS.find((j) => j.jour === x.n)?.titre : null) || x.titre || titreDe[x.id], etape: ei })));
 };
 // Où se trouve un enseignement : son niveau et son numéro (ENS3).
 export const numeroEns = (id) => { for (const n of NIVEAUX) { const s = suiteDuNiveau(n).find((x) => x.id === id); if (s) return { niv: n.id, nom: n.nom, num: s.num }; } return null; };
