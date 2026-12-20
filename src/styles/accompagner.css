@@ -293,6 +293,9 @@ body:has(.acn-bas--fixe) .bascule-fiche:not(.bascule-fiche--retour) { bottom: ca
 @keyframes msga-tourne { to { transform: rotate(360deg); } }
 .msga__info { margin: 4px 0 14px; text-align: center; font-size: .8rem; color: var(--acn-doux); }
 .msga__recevoir { margin: 0 0 12px; }
+.msga__partage { display: grid; grid-template-columns: 1.4fr 1fr; gap: 8px; margin: 0 0 12px; }
+.msga__partage .acn-bouton { margin: 0; padding-inline: 8px; }
+.msga .acn-plie p { font-size: 1.02rem; line-height: 1.6; color: var(--acn-texte); }
 .msga__recevoir--fort { animation: msga-pulse 1.8s ease-in-out infinite; }
 @keyframes msga-pulse { 50% { box-shadow: 0 0 0 10px rgba(224, 177, 62, .18); } }
 .msga__priere { margin: 6px 0; padding: 14px 16px; border-left: 4px solid var(--acn-or); border-radius: 12px; background: var(--acn-carte-2); font-family: var(--police-titre); font-weight: 600; font-size: 1.12rem; line-height: 1.5; }

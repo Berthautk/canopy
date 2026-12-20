@@ -3,6 +3,8 @@ import { Icone } from '../../composants/Icone.jsx';
 import { aller } from '../../outils/routeur.js';
 import { useSignal } from '../../outils/signal.js';
 import { compter } from '../../donnees/mesure.js';
+import { partager, copier, lienApp } from '../../outils/partage.js';
+import { notifier } from '../../composants/Notification.jsx';
 import { telecharger, telecharges } from '../../audio/telechargements.js';
 import { pause as pauseLecteur } from '../../audio/lecteur.js';
 import { Fenetre } from '../accompagner/Parcours.jsx';
@@ -79,6 +81,13 @@ export function MessageAudio({ id }) {
         <button class="msga__rond" onClick={() => deplacer(10)} aria-label="Avancer de 10 secondes"><Icone nom="sautsuiv" taille={24} /><small>10 s</small></button>
       </div>
       <p class="msga__info">{charge ? 'Préparation du message…' : horsLigne ? 'Gardé sur ce téléphone : il marche sans internet.' : 'À la première écoute, il est gardé sur ce téléphone.'}</p>
+
+      <div class="msga__partage">
+        <button class="acn-bouton acn-bouton--contour" onClick={() => { compter('message-partage', m.id); partager({ titre: m.titre, texte: `Écoute ce message de 2 minutes : « ${m.titre} »`, chemin: 'evangeliser/message/' + m.id }); }}>
+          <Icone nom="partager" taille={18} /> Partager
+        </button>
+        <button class="acn-bouton acn-bouton--contour" onClick={async () => notifier(await copier(lienApp('evangeliser/message/' + m.id)) ? 'Lien copié' : 'Copie impossible')}>Copier le lien</button>
+      </div>
 
       <button class={'acn-bouton msga__recevoir' + (fini ? ' msga__recevoir--fort' : '')} onClick={() => { audio.current?.pause(); setPriere(true); compter('message-recevoir', m.id); }}>
         <Icone nom="coeur" taille={20} /> Je veux recevoir Jésus

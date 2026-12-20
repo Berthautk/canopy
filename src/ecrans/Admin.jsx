@@ -41,7 +41,7 @@ const ACTIONS = [
   ['fin-evangile-oui', 'Après une présentation de l\'Évangile : « Oui, j\'ai donné ma vie à Jésus » (déjà fait)'],
   ['fin-evangile-non', 'Après une présentation de l\'Évangile : « Pas encore »'],
   ['priere-salut-debut', 'Prière pour recevoir Jésus commencée'],
-  ['message-audio', 'Évangéliser › Message à écouter : écoute lancée'], ['message-recevoir', 'Message à écouter : « Je veux recevoir Jésus »'], ['message-vers-accompagner', 'Message à écouter : vers « Être accompagné pas à pas »'],
+  ['message-audio', 'Évangéliser › Message à écouter : écoute lancée'], ['message-partage', 'Message à écouter : partagé'], ['message-recevoir', 'Message à écouter : « Je veux recevoir Jésus »'], ['message-vers-accompagner', 'Message à écouter : vers « Être accompagné pas à pas »'],
   ['conversation-fin', 'Conversations guidées : menées jusqu\'au bout'], ['engagement', 'Enseignements : engagements pris'], ['enseignement-fini', 'Enseignements : questions de fin vérifiées'],
   ['meditation', 'Bible › Méditation du jour : réponses enregistrées', nomMeditation], ['verset-memorise', 'Mémoriser un verset : versets mémorisés'], ['niveau-reussi', 'Le Chemin de la foi : niveaux réussis'],
   ['pour-quelqu-un', 'Prière › Pour un proche : prières commencées'], ['pour-quelqu-un-jour', 'Prière › Pour un proche : jours priés'],
