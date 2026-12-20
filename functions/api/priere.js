@@ -1,4 +1,4 @@
-import { memeTexte, json, memeOrigine, cleAnonyme, tropDEssais, oublierEssais, corpsJson } from '../_stats.js';
+import { memeTexte, json, memeOrigine, cleAnonyme, tropDEssais, oublierEssais, corpsJson, dejaTrop, compterEchec } from '../_stats.js';
 
 // Demandes de prière envoyées volontairement depuis l'application (« Demander la prière »).
 const SCHEMA = 'CREATE TABLE IF NOT EXISTS requetes (id INTEGER PRIMARY KEY AUTOINCREMENT, recu TEXT NOT NULL, texte TEXT NOT NULL, prenom TEXT, contact TEXT, repondre INTEGER DEFAULT 0, lu INTEGER DEFAULT 0)';
@@ -8,11 +8,17 @@ const coupe = (s, n) => (typeof s === 'string' ? s.trim().slice(0, n) : '');
 // au bout de 10 essais ratés dans l'heure (sinon le mot de passe se devine en parallèle).
 export async function refusAdmin(request, env) {
   const frein = await cleAnonyme(request, 'admin');
-  if (await tropDEssais(env.DB, frein, 10)) return json({ ok: false, erreur: 'Trop d\'essais. Réessaie dans une heure.' }, 429);
+  // Deux plafonds, sur les ÉCHECS seulement (le va-et-vient normal de l'administrateur ne compte pas) :
+  //  - par adresse : 10 mauvais mots de passe par heure et par appareil ;
+  //  - global : 200 mauvais mots de passe par heure, toutes adresses confondues (barre la rotation d'adresses).
+  if (await dejaTrop(env.DB, frein, 10) || await dejaTrop(env.DB, 'admin:global', 200))
+    return json({ ok: false, erreur: 'Trop d\'essais. Réessaie dans une heure.' }, 429);
   const mdp = env.ADMIN_MOT_DE_PASSE;
   const donne = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
   if (!mdp || mdp.length < 8 || !memeTexte(donne, mdp)) {
-    await new Promise((r) => setTimeout(r, 800));
+    await compterEchec(env.DB, frein);
+    await compterEchec(env.DB, 'admin:global');
+    if (!env.SANS_DELAI) await new Promise((r) => setTimeout(r, 800));   // SANS_DELAI : seulement pour les tests, jamais en production
     return json({ ok: false, erreur: 'mot de passe incorrect' }, 401);
   }
   await oublierEssais(env.DB, frein);

@@ -56,7 +56,9 @@ export function memeOrigine(request) {
 // qui sert uniquement à compter les essais ratés et s'efface d'elle-même au bout d'un jour.
 export async function cleAnonyme(request, usage) {
   const ip = request.headers.get('CF-Connecting-IP') || '';
-  if (!ip) return '';
+  // Sans adresse (en-tête absent ou falsifié), tous ces envois partagent un seul seau : ils restent freinés
+  // au lieu d'échapper à tout frein. Un navigateur normal a toujours cette adresse ; seul un script sans en-tête tombe ici.
+  if (!ip) return usage + ':sans-adresse';
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(usage + '|' + ip));
   return usage + ':' + [...new Uint8Array(h)].slice(0, 10).map((x) => x.toString(16).padStart(2, '0')).join('');
 }
@@ -79,6 +81,28 @@ export async function tropDEssais(db, cle, max, fenetreMs = 36e5) {
   } catch { return false; }
 }
 export const oublierEssais = (db, cle) => (cle ? db.prepare('DELETE FROM essais WHERE cle = ?').bind(cle).run().catch(() => {}) : Promise.resolve());
+
+// Variante pour l'espace administrateur : on ne compte QUE les échecs, et séparément. Ainsi le va-et-vient
+// normal de l'administrateur (sa page se rafraîchit toute seule) n'use jamais le seau, et un seau GLOBAL
+// plafonne les tentatives venues de milliers d'adresses différentes (attaque répartie, rotation d'adresses).
+export async function dejaTrop(db, cle, max, fenetreMs = 36e5) {
+  if (!db || !cle) return false;
+  try {
+    await db.prepare(SCHEMA_ESSAIS).run();
+    const l = await db.prepare('SELECT n, depuis FROM essais WHERE cle = ?').bind(cle).first();
+    return !!(l && l.depuis >= new Date(Date.now() - fenetreMs).toISOString() && l.n >= max);
+  } catch { return false; }
+}
+export async function compterEchec(db, cle, fenetreMs = 36e5) {
+  if (!db || !cle) return;
+  try {
+    await db.prepare(SCHEMA_ESSAIS).run();
+    const t = Date.now(), debut = new Date(t - fenetreMs).toISOString();
+    const l = await db.prepare('SELECT depuis FROM essais WHERE cle = ?').bind(cle).first();
+    if (!l || l.depuis < debut) await db.prepare('INSERT INTO essais (cle, n, depuis) VALUES (?, 1, ?) ON CONFLICT (cle) DO UPDATE SET n = 1, depuis = excluded.depuis').bind(cle, new Date(t).toISOString()).run();
+    else await db.prepare('UPDATE essais SET n = n + 1 WHERE cle = ?').bind(cle).run();
+  } catch { /* le frein ne doit jamais casser la requête */ }
+}
 
 // Lit le corps d'une requête en vérifiant sa vraie taille (l'en-tête « content-length » peut être absent).
 export async function corpsJson(request, maxOctets) {

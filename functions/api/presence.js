@@ -1,4 +1,4 @@
-import { json, memeOrigine, corpsJson } from '../_stats.js';
+import { json, memeOrigine, corpsJson, cleAnonyme, tropDEssais, dejaTrop, compterEchec } from '../_stats.js';
 
 // POST /api/presence : « un téléphone a l'application ouverte en ce moment ».
 // Chaque téléphone envoie un battement par minute tant que l'application est ouverte à l'écran.
@@ -21,15 +21,25 @@ async function empreinte(id) {
 export async function onRequestPost({ request, env }) {
   if (!memeOrigine(request)) return json({ ok: false }, 403);
   if (!env.DB) return json({ ok: false, erreur: 'base non configurée' }, 503);
+  // Frein : au plus 1500 battements par heure et par adresse. Un téléphone en envoie 60 ; même derrière une connexion
+  // partagée (un même réseau pour plusieurs personnes), on reste loin de la limite. Cela empêche un script seul d'inonder la base.
+  if (await tropDEssais(env.DB, await cleAnonyme(request, 'presence'), 1500)) return json({ ok: false }, 429);
   const corps = request.headers.get('content-type')?.includes('json') ? await corpsJson(request, 500) : null;
   if (corps && typeof corps === 'object' && ID.test(String(corps.id || ''))) {
     const h = await empreinte(String(corps.id)), maintenant = new Date().toISOString();
     await env.DB.batch([env.DB.prepare(SCHEMA_APPAREILS), env.DB.prepare(SCHEMA_APPAREILS_JOURS), env.DB.prepare(SCHEMA_PRESENCE)]);
-    const ecr = [env.DB.prepare('INSERT INTO appareils (h, premiere, derniere) VALUES (?, ?, ?) ON CONFLICT (h) DO UPDATE SET derniere = excluded.derniere').bind(h, maintenant, maintenant)];
-    ecr.push(env.DB.prepare('INSERT INTO presence (minute, n) VALUES (?, 1) ON CONFLICT (minute) DO UPDATE SET n = MIN(n + 1, ?)').bind(maintenant.slice(0, 16), PLAFOND));   // courbe heure par heure
-    if (corps.debut) ecr.push(env.DB.prepare('INSERT OR IGNORE INTO appareils_jours (h, jour) VALUES (?, ?)').bind(h, maintenant.slice(0, 10)));
+    const ecr = [env.DB.prepare('INSERT INTO presence (minute, n) VALUES (?, 1) ON CONFLICT (minute) DO UPDATE SET n = MIN(n + 1, ?)').bind(maintenant.slice(0, 16), PLAFOND)];   // courbe heure par heure
+    // Un téléphone déjà connu est toujours mis à jour. Un identifiant jamais vu n'est enregistré que si le nombre de NOUVEAUX
+    // téléphones de l'heure reste sous un plafond très large (bien au-dessus du trafic réel) : une rotation d'identifiants
+    // ne peut donc pas gonfler la base sans fin. Les statistiques vraies ne sont pas touchées (quelques dizaines par mois).
+    const connu = await env.DB.prepare('SELECT 1 FROM appareils WHERE h = ?').bind(h).first();
+    const accepterNouveau = !connu && !(await dejaTrop(env.DB, 'presence:nouveaux', 5000));
+    if (connu) ecr.push(env.DB.prepare('UPDATE appareils SET derniere = ? WHERE h = ?').bind(maintenant, h));
+    else if (accepterNouveau) { await compterEchec(env.DB, 'presence:nouveaux'); ecr.push(env.DB.prepare('INSERT OR IGNORE INTO appareils (h, premiere, derniere) VALUES (?, ?, ?)').bind(h, maintenant, maintenant)); }
+    if (corps.debut && (connu || accepterNouveau)) ecr.push(env.DB.prepare('INSERT OR IGNORE INTO appareils_jours (h, jour) VALUES (?, ?)').bind(h, maintenant.slice(0, 10)));
     await env.DB.batch(ecr);
     if (Math.random() < 0.02) await env.DB.prepare('DELETE FROM appareils_jours WHERE jour < ?').bind(new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10)).run();
+    if (Math.random() < 0.01) await env.DB.prepare('DELETE FROM appareils WHERE derniere < ?').bind(new Date(Date.now() - 400 * 864e5).toISOString()).run();
     return json({ ok: true });
   }
   const minute = new Date().toISOString().slice(0, 16);                       // AAAA-MM-JJTHH:MM (UTC)
