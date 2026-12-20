@@ -930,3 +930,19 @@
 .diapo::after { background: linear-gradient(to top, rgba(10, 22, 52, .94) 2%, rgba(10, 22, 52, .74) 46%, rgba(10, 22, 52, .05) 80%); }
 .accueil .mq-duo { margin-bottom: 14px; }
 .page.accueil { padding-bottom: calc(var(--barre-h) + 36px + env(safe-area-inset-bottom)); }
+
+/* Prière : un seul bouton doré (Commencer), le reste est calme et en liste */
+.mq-pm--calme .mq-pm__quand { margin: 0; font-size: .92rem; font-weight: 600; color: #fff; opacity: .92; letter-spacing: .01em; }
+.mq-pm--calme small { margin-top: 10px; }
+.mq-pm--calme h2 { margin-bottom: 12px; }
+.mq-bouton--grand { min-height: 60px; font-size: 1.25rem; }
+.mq-liste-bloc { display: grid; gap: 8px; margin-top: 4px; }
+.mq-liste-titre { margin: 0; padding-left: 10px; border-left: 4px solid var(--or); font-family: var(--police-titre); font-size: 1.05rem; font-weight: 700; color: var(--titre); line-height: 1.1; }
+.mq-liste { list-style: none; margin: 0; padding: 0; border-radius: 18px; background: var(--surface); border: 1px solid var(--bord); overflow: hidden; }
+.mq-liste li + li { border-top: 1px solid var(--bord); }
+.mq-liste a { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 8px 14px; color: var(--titre); text-decoration: none; }
+.mq-liste__ic { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); color: var(--mq-vert, #0F766E); }
+.mq-liste b { flex: 1; min-width: 0; font-family: var(--police-titre); font-weight: 600; font-size: 1.02rem; }
+.mq-liste a > svg { flex: none; color: var(--texte-doux); }
+.mq-pm.mq-pm--photo.mq-pm--calme::before { background: linear-gradient(to top, rgba(8, 30, 56, .94) 0%, rgba(8, 30, 56, .86) 50%, rgba(8, 30, 56, .74) 100%); }
+:root[data-theme='sombre'] .mq-liste__ic { color: #5FD3C4; }

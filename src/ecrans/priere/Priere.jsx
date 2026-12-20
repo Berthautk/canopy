@@ -61,11 +61,10 @@ export function Priere({ section = null }) {
           <Icone nom="chevron" taille={20} />
         </a>)}
       {!section && <CartePriereDuJour />}
-      {!section && <CarteNuit />}
-      {!section && <GrilleAcces />}
+      {!section && <AutresFacons />}
       {section === 'veilles' && <>
         <h2 class="titre-section">Prier maintenant</h2>
-        <CartePriereDuJour />
+        <CartePriereDuJour avecAutres />
         <CarteNuit />
       </>}
       {section === 'proche' && <>
@@ -127,24 +126,24 @@ function EnteteHero() {
 }
 
 // « Prière du jour » : la fiche de « Prier comme Paul » d'aujourd'hui, un seul gros bouton.
-function CartePriereDuJour() {
+function CartePriereDuJour({ avecAutres = false }) {
   const n = numeroDuJour() || 1, t = themeDuJour(), avant = avantLeDebut();
   if (!t) return null;
   return (
     <section class="mq-pm-bloc">
-      <div class="mq-pm mq-pm--photo">
+      <div class="mq-pm mq-pm--photo mq-pm--calme">
         <img class="mq-pm__plein" src="/assets/priere/mains-levees.webp" alt="" />
         <div class="mq-pm__texte">
-          <span class="mq-pm__chips"><span class="mq-pm__chip"><Icone nom="soleil" taille={16} /> Prier comme Paul</span><span class="mq-pm__heure"><Icone nom="horloge" taille={16} /> {avant ? 'Dès le ' + dateDuJour(1) : dateLongue(n)}</span></span>
+          <p class="mq-pm__quand">Prier comme Paul · {avant ? 'Dès le ' + dateDuJour(1) : dateLongue(n)}</p>
           <small>Thème du jour :</small>
           <h2>{t.titre}</h2>
-          <a class="mq-bouton mq-bouton--gauche" href={avant ? '#/priere/jours' : '#/priere/jour/aujourdhui'}><Icone nom="lecture" taille={20} /> {avant ? 'Voir le parcours' : 'Commencer'}</a>
+          <a class="mq-bouton mq-bouton--gauche mq-bouton--grand" href={avant ? '#/priere/jours' : '#/priere/jour/aujourdhui'}><Icone nom="lecture" taille={24} /> {avant ? 'Voir le parcours' : 'Commencer'}</a>
         </div>
       </div>
-      <nav class="mq-autres" aria-label="Autres moments de prière">
+      {avecAutres && <nav class="mq-autres" aria-label="Autres moments de prière">
         <b>Aussi :</b>
         <a href="#/priere/jours">Tous les jours</a><a href="#/priere/nuit">Nuit de prière</a>
-      </nav>
+      </nav>}
     </section>
   );
 }
@@ -159,13 +158,18 @@ function CarteNuit() {
   );
 }
 
-// Quatre accès, en grille : ce qui était dans l'ancienne petite barre.
-function GrilleAcces() {
-  const l = [['#/priere/pour-quelqu-un', 'proche', 'Pour un proche'], ['#/priere/jeune', 'jeune', 'Jeûne'], ['#/priere/section/evangelisation', 'evangeliser', 'Évangélisation'], ['#/priere/journal', 'journal', 'Mon journal']];
+// Les autres façons de prier : une liste calme, toutes les lignes pareilles (le seul bouton doré de la page est « Commencer »).
+function AutresFacons() {
+  const l = [['#/priere/nuit', 'lune', 'Nuit de prière'], ['#/priere/jours', 'calendrier', 'Tous les jours'], ['#/priere/pour-quelqu-un', 'groupe', 'Pour un proche'], ['#/priere/jeune', 'flamme', 'Jeûne'], ['#/priere/section/evangelisation', 'evangeliser', 'Évangélisation'], ['#/priere/journal', 'note', 'Mon journal']];
   return (
-    <div class="mq-acces">
-      {l.map(([lien, ic, t]) => <a href={lien}>{ic === 'evangeliser' ? <span class="mq-acces__ico"><Icone nom="evangeliser" taille={28} /></span> : <img src={'/assets/maquette/ic-' + ic + '.webp'} alt="" />}<b>{t}</b></a>)}
-    </div>
+    <section class="mq-liste-bloc">
+      <h2 class="mq-liste-titre">Aussi</h2>
+      <ul class="mq-liste">
+        {l.map(([lien, ic, t]) => (
+          <li><a href={lien}><span class="mq-liste__ic"><Icone nom={ic} taille={22} /></span><b>{t}</b><Icone nom="chevron" taille={18} /></a></li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
