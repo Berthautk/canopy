@@ -818,7 +818,8 @@
     "missions-07-peuples-non-atteints",
     "missions-08-comment-commencer",
     "missions-09-une-seule-vie",
-    "missions-10-recompenses"
+    "missions-10-recompenses",
+    "enseignement-foyer-selon-le-coeur-de-dieu"
    ],
    "groupes": [
     {
@@ -836,6 +837,13 @@
       "disciple-v3-09-reprendre-avec-douceur",
       "disciple-v3-10-saluer-accueillir",
       "disciple-v3-11-hospitalite"
+     ]
+    },
+    {
+     "titre": "Le foyer",
+     "description": "Bâtir un foyer selon le cœur de Dieu.",
+     "enseignements": [
+      "enseignement-foyer-selon-le-coeur-de-dieu"
      ]
     },
     {
