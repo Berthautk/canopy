@@ -20,7 +20,7 @@ import { Assiduite } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
 import { LECONS, leconsLues, formationFinie } from './Formation.jsx';
 import {
-  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode, PAS_BILAN, BILAN_THEMES,
+  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode, PAS_BILAN,
 } from './Accompagner.jsx';
 
 // Nouvelle rubrique « Accompagner » (écrans E01 à E18, validés le 19 déc. 2026).
@@ -101,7 +101,7 @@ export function Fenetre({ pastille, titre, fermer, pied, grand, children }) {
   );
 }
 
-// L'ancienne page « Bilan de vie » à part : le bilan se remplit maintenant dans le carnet (thèmes 1 à 4).
+// L'ancienne page « Bilan de vie » à part : le bilan se remplit maintenant dans le carnet du thème 1 (« Ma vie avant Christ »).
 export function VersCarnetBilan() {
   useEffect(() => { remplacer('accompagner/pas/pas-01-le-salut'); }, []);
   return null;
@@ -300,11 +300,6 @@ function MaSemaine() {
             <a class="acn-rang__texte" href={x.lien}><b>{x.titre}</b><small>{x.principal ? 'L\'enseignement de ce thème' : 'Pour aller plus loin'}</small></a>
             <button class="acn-rang__coche" aria-pressed={!!sem['E' + i]} aria-label={'Fait : ' + x.titre} onClick={() => basculer('E' + i)}><Coche on={!!sem['E' + i]} /></button>
           </div>))}
-        {BILAN_THEMES[p.id] && <a class="acn-rang" href={'#/accompagner/pas/' + p.id}>
-          <span class="acn-chip"><Icone nom="coeur" taille={14} /></span>
-          <span class="acn-rang__texte"><b>Mon bilan de vie</b><small>Partie {Object.keys(BILAN_THEMES).indexOf(p.id) + 1} sur 4, dans ton carnet de ce thème</small></span>
-          <Icone nom="chevron" taille={18} />
-        </a>}
       </section>}
       {!f && <p class="acn-note">{etat.chargement ? 'Chargement…' : "Ce thème n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir."}</p>}
 

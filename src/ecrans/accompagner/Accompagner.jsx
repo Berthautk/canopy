@@ -77,28 +77,12 @@ export function Refs({ refs }) {
   if (!refs?.length) return null;
   return <span class="acc-refs">{refs.map((t) => { const l = lienRef(t); return l ? <a class="pastille pastille--ref" href={l}>{ecrireReference(lireReference(t))}</a> : <span class="pastille">{t}</span>; })}</span>;
 }
-// Le bilan de vie (20 déc. 2026) : réparti sur les quatre premiers thèmes au lieu d'être à part.
-// Les réponses restent au même endroit (carnet du thème 1), le berger voit donc tout le bilan au fil des semaines.
+// Le bilan de vie est entier dans le thème 1 (« Le salut »), partie « Ma vie avant Christ ».
+// Ses réponses sont dans le carnet de ce thème : ceux qui l'ont déjà rempli les retrouvent telles quelles.
 export const PAS_BILAN = 'pas-01-le-salut';
-export const BILAN_THEMES = {
-  'pas-01-le-salut': ['identite', 'lignee', 'occultisme'],
-  'pas-02-assurance-du-salut': ['reves', 'emotions'],
-  'pas-03-la-tentation': ['sexualite', 'dependances'],
-  'pas-04-jesus-seigneur': ['corps', 'vie-spirituelle', 'attentes'],
-};
-const ORDRE_BILAN = Object.keys(BILAN_THEMES);
-function avecBilan(id, f) {
-  const sec = BILAN_THEMES[id]; if (!sec || !f?.parties) return f;
-  const etape = ORDRE_BILAN.indexOf(id) + 1;
-  if (f.parties.some((p) => p.elements.some((e) => e.type === 'bilan')))
-    return { ...f, parties: f.parties.map((p) => ({ ...p, elements: p.elements.map((e) => (e.type === 'bilan' ? { ...e, sections: sec, etape } : e)) })) };
-  // Thèmes 2 à 4 : une dernière partie, après les autres, pour ne pas décaler les parties déjà commencées.
-  return { ...f, parties: [...f.parties, { titre: 'Mon bilan de vie (suite)', intro: 'Une partie de ton bilan de vie, à remplir tranquillement cette semaine. Ton berger la reprendra avec toi.',
-    elements: [{ type: 'bilan', titre: 'Mon bilan de vie', texte: [], sections: sec, etape }] }] };
-}
 export function useFiche(id) {
   const [etat, setEtat] = useState({ chargement: true });
-  useEffect(() => { let ok = true; setEtat({ chargement: true }); chargerFiche(id).then((f) => ok && setEtat({ f: avecBilan(id, f) })).catch(() => ok && setEtat({ erreur: true })); return () => { ok = false; }; }, [id]);
+  useEffect(() => { let ok = true; setEtat({ chargement: true }); chargerFiche(id).then((f) => ok && setEtat({ f })).catch(() => ok && setEtat({ erreur: true })); return () => { ok = false; }; }, [id]);
   return etat;
 }
 export const Attente = ({ etat }) => etat.chargement ? <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement…</p></div>
@@ -664,7 +648,7 @@ export function Pas({ id, role, imprimer, disciple, partie }) {
 // Rien n'est bloqué : toutes les parties du thème sont ouvertes, dans l'ordre ; Suivant s'active quand la partie est lue.
 // Le converti ne voit ni les réponses attendues ni le thème suivant tant que son berger ne l'a pas remis.
 function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lien, env, ens, suivant }) {
-  const [ouvert, setOuvert] = useState(null), [bil, setBil] = useState(() => (id === PAS_BILAN ? {} : lireBilan()));
+  const [ouvert, setOuvert] = useState(null), [bilAncien] = useState(() => (id === PAS_BILAN ? lireBilan() : {}));
   const ecrans = [{ titre: 'Pour bien commencer', intro: true }, ...f.parties.map((p) => ({ titre: p.titre, p }))];
   const compte = (p) => {
     const qs = p.elements.filter((e) => e.type === 'question'), vf = p.elements.filter((e) => e.type === 'vf').flatMap((e) => e.items);
@@ -728,7 +712,7 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
           {E.p.elements.map((e) => e.type === 'question' ? <Question q={e} n={numeros.get(e)} valeur={c.r?.[e.id] || ''} repondre={repondre} />
             : e.type === 'vf' ? <VraiFaux e={e} c={c} maj={maj} numeros={numeros} />
             : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? c.r?.[e.id] || '' : ''} repondre={repondre} />
-            : e.type === 'bilan' ? <BlocBilan e={e} bilan={id === PAS_BILAN ? c.bilan || {} : bil} majBilan={id === PAS_BILAN ? (k, v) => maj('bilan', { ...(c.bilan || {}), [k]: v }) : (k, v) => { const n = { ...lireBilan(), [k]: v }; ecrireBilan(n); setBil(n); }} /> : null)}
+            : e.type === 'bilan' ? <BlocBilan e={e} bilan={c.bilan || bilAncien} majBilan={(k, v) => maj('bilan', { ...(c.bilan || bilAncien), [k]: v })} /> : null)}
         </>}
       </Fenetre>}
     </div>
@@ -808,8 +792,8 @@ export function BlocBilan({ e, acc, vierge, qui, bilan, majBilan }) {
         ? <p>Ce bilan fait partie du carnet de {qui || 'ton disciple'} : ses réponses arrivent ici comme les autres. Parcourez-le ensemble, sans juger, et priez domaine par domaine.{nb ? ` ${nb} réponse${nb > 1 ? 's' : ''} écrite${nb > 1 ? 's' : ''}.` : ' Rien n\'est encore écrit.'}</p>
         : e.texte.map((t2) => <p>{t2}</p>)}
       {!f ? <p class="ligne__desc">Chargement du bilan…</p> : <>
-        <p class="ligne__desc acc-sans-impression">{e.sections ? `Partie ${e.etape} sur ${ORDRE_BILAN.length} du bilan · ${e.sections.length} domaines cette semaine` : `${f.sous_titre} · ${f.duree}`}</p>
-        {f.sections.filter((s) => !e.sections || e.sections.includes(s.id)).map((s, i) => (
+        <p class="ligne__desc acc-sans-impression">{`${f.sous_titre} · ${f.duree}`}</p>
+        {f.sections.map((s, i) => (
           <details class="acc-section" open={vierge || i === 0}>
             <summary><b>{s.titre}</b></summary>
             {s.intro && <p class="ligne__desc"><TexteRefs texte={s.intro} /></p>}
@@ -949,7 +933,7 @@ export function BilanSynthese() {
       <p class="ligne__desc" style="margin:0 4px 10px">Pour le berger, avec l'accord du disciple. Ce ne sont pas des prières à réciter : ce sont des orientations. Laisse le Saint-Esprit te conduire dans les mots.</p>
       {urgent && <section class="carte bloc acc-urgent"><b>À traiter en priorité</b><p>Le bilan signale {parAxe.suicide ? 'des pensées suicidaires' : ''}{parAxe.suicide && parAxe.abus ? ' et ' : ''}{parAxe.abus ? 'des abus subis' : ''}. Commence par là, avec douceur, et suis les orientations ci-dessous.</p></section>}
       <section class="carte bloc acc-guide"><h3 style="margin-top:0">Règles du berger</h3><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></section>
-      {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. Il se remplit dans le carnet, au fil des thèmes 1 à 4. <a class="lien" href="#/accompagner/pas/pas-01-le-salut">Ouvrir mon carnet</a></p>}
+      {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. Il se remplit dans le carnet du thème 1, partie « Ma vie avant Christ ». <a class="lien" href="#/accompagner/pas/pas-01-le-salut">Ouvrir mon carnet</a></p>}
       {libres.length > 0 && <section class="carte bloc"><h3 style="margin-top:0">Qui est la personne</h3><ul class="acc-liste">{libres.map((t) => <li>{t}</li>)}</ul></section>}
       {axes.map((a) => { const o = f.orientations[a]; return (
         <section class="carte bloc acc-axe">
