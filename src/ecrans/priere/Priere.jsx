@@ -106,7 +106,7 @@ export function Priere({ section = null }) {
 
       </>}
       {(section === 'evangelisation' || section === 'combat') && <>
-      <h2 class="titre-section" id="p-evangelisation">Évangélisation</h2>
+      <h2 class="titre-section" id="p-evangelisation">Prier pour l'évangélisation</h2>
       <p class="ligne__desc" style="margin:-4px 4px 8px">Des sujets de prière à prier avant de partir évangéliser, et pour que les perdus soient sauvés.</p>
       <div class="liste">{PRIERES.map((p) => <CarteTheme p={p} lien={'#/priere/theme/' + p.id} />)}</div>
       {!PRIERES.length && <p class="ligne__desc" style="margin:8px 4px">Les sujets arrivent bientôt.</p>}
@@ -160,7 +160,7 @@ function CarteNuit() {
 
 // Les autres façons de prier : une liste calme, toutes les lignes pareilles (le seul bouton doré de la page est « Commencer »).
 function AutresFacons() {
-  const l = [['#/priere/nuit', '/assets/objets-bibliques/lanterne.webp', 'Nuit de prière'], ['#/priere/jours', '/assets/plus/plan-bible-v3.webp', 'Tous les jours'], ['#/priere/pour-quelqu-un', '/assets/plus/prier-proche-v3.webp', 'Pour un proche'], ['#/priere/jeune', '/assets/plus/jeune-v3.webp', 'Jeûne'], ['#/priere/section/evangelisation', '/assets/plus/evangeliser-v3.webp', 'Évangélisation'], ['#/priere/journal', '/assets/plus/journal-v3.webp', 'Mon journal']];
+  const l = [['#/priere/nuit', '/assets/objets-bibliques/lanterne.webp', 'Nuit de prière'], ['#/priere/jours', '/assets/plus/plan-bible-v3.webp', 'Tous les jours'], ['#/priere/pour-quelqu-un', '/assets/plus/prier-proche-v3.webp', 'Prier pour un proche'], ['#/priere/jeune', '/assets/plus/jeune-v3.webp', 'Jeûne'], ['#/priere/section/evangelisation', '/assets/plus/evangeliser-v3.webp', 'Prier pour l\'évangélisation'], ['#/priere/journal', '/assets/plus/journal-v3.webp', 'Mon journal']];
   return (
     <section class="mq-liste-bloc">
       <h2 class="mq-liste-titre">Aussi</h2>
@@ -309,7 +309,7 @@ export function ThemePriere({ id, guide }) {
 
       {suivant && <a class="carte ligne theme-suivant" href={'#/priere/theme/' + suivant.id}>
         <img class="ligne__photo" src={suivant.image} alt="" loading="lazy" />
-        <span class="ligne__corps"><span class="pastille pastille--mini">Sujet suivant · Évangélisation</span>
+        <span class="ligne__corps"><span class="pastille pastille--mini">Sujet suivant · Prier pour l'évangélisation</span>
           <span class="ligne__titre" style="display:block">{suivant.nom_court || suivant.titre}</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
@@ -357,7 +357,7 @@ function FichePriere({ p, sujets, ouvrir, suivant, children }) {
       </section>
       {suivant && <a class="carte ligne theme-suivant" href={'#/priere/theme/' + suivant.id}>
         <img class="ligne__photo" src={suivant.image} alt="" loading="lazy" />
-        <span class="ligne__corps"><span class="pastille pastille--mini">Sujet suivant · Évangélisation</span>
+        <span class="ligne__corps"><span class="pastille pastille--mini">Sujet suivant · Prier pour l'évangélisation</span>
           <span class="ligne__titre" style="display:block">{suivant.nom_court || suivant.titre}</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
