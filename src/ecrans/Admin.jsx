@@ -286,16 +286,16 @@ function Requetes({ liste = [], mdp, recharger }) {
   const nonLues = liste.filter((r) => !r.lu).length;
   return (
     <>
-      <h2 class="titre-section">Demandes de prière ({nonLues} nouvelle{nonLues > 1 ? 's' : ''})</h2>
-      <p class="ligne__desc" style="margin:0 4px 8px">Envoyées depuis « Demander la prière ». Elles s'effacent toutes seules après 12 mois.</p>
+      <h2 class="titre-section">Demandes de prière et messages ({nonLues} nouvelle{nonLues > 1 ? 's' : ''})</h2>
+      <p class="ligne__desc" style="margin:0 4px 8px">Envoyées depuis « Demander la prière » ou « Nous écrire » (messages marqués). Elles s'effacent toutes seules après 12 mois.</p>
       {!liste.length && <p class="ligne__desc">Aucune demande pour le moment.</p>}
       {liste.map((r) => (
         <section class={'carte bloc requete' + (r.lu ? ' requete--lue' : '')}>
           <p class="ligne__desc">{new Date(r.recu).toLocaleString('fr-FR')}{r.prenom ? ' · ' + r.prenom : ''}</p>
-          <p>{r.texte}</p>
+          {r.texte.startsWith('[Message] ') ? <p><b>Message à l'équipe :</b> {r.texte.slice(10)}</p> : <p>{r.texte}</p>}
           {r.repondre ? <p><b>Souhaite être recontacté :</b> {r.contact}</p> : null}
           <div class="verset__actions">
-            <button class="bouton bouton--petit bouton--contour" onClick={() => action('PATCH', r.id, r.lu ? '&lu=0' : '&lu=1')}>{r.lu ? 'Remettre en prière' : "J'ai prié"}</button>
+            <button class="bouton bouton--petit bouton--contour" onClick={() => action('PATCH', r.id, r.lu ? '&lu=0' : '&lu=1')}>{r.texte.startsWith('[Message] ') ? (r.lu ? 'Remettre à traiter' : 'Traité') : r.lu ? 'Remettre en prière' : "J'ai prié"}</button>
             <button class="bouton bouton--petit bouton--contour" onClick={() => confirm('Supprimer cette demande ?') && action('DELETE', r.id)}>Supprimer</button>
           </div>
         </section>

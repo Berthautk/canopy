@@ -73,7 +73,7 @@ export function Plus() {
       <div class="me-aide">
         <span class="me-aide__ic"><Icone nom="ampoule" taille={26} /></span>
         <span class="ligne__corps"><b>Aide et contact</b><small>Une question, un souci ? Écris-nous.</small></span>
-        <a class="me-aide__wa" href="https://wa.me/237675026643?text=Bonjour%2C%20je%20t%27%C3%A9cris%20depuis%20l%27application%20Yeshaya." target="_blank" rel="noopener">Écris-nous sur WhatsApp</a>
+        <a class="me-aide__wa" href="#/ecrire">Écris-nous un message</a>
       </div>
       {GROUPES.map(([titre, lignes]) => (
         <section>

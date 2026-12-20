@@ -83,13 +83,12 @@ export function BanniereNiveaux() {
   return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
 }
 
-// Un moyen simple de joindre l'équipe : un message WhatsApp.
-const LIEN_WHATSAPP = 'https://wa.me/237675026643?text=Bonjour%2C%20je%20t%27%C3%A9cris%20depuis%20l%27application%20Yeshaya.';
+// Un moyen simple de joindre l'équipe : un message écrit dans l'application (aucun numéro n'est montré).
 export function EcrisNous() {
   return (
-    <a class="ecris-nous" href={LIEN_WHATSAPP} target="_blank" rel="noopener noreferrer">
+    <a class="ecris-nous" href="#/ecrire">
       <Icone nom="partager" taille={22} />
-      <span><b>Une question ? Un problème ?</b><small>Écris-nous sur WhatsApp</small></span>
+      <span><b>Une question ? Un problème ?</b><small>Écris-nous un message</small></span>
       <Icone nom="chevron" taille={20} />
     </a>
   );
@@ -280,7 +279,6 @@ function DeLEquipe() {
   );
 }
 
-const LIEN_WA = 'https://wa.me/237675026643?text=Bonjour%2C%20je%20t%27%C3%A9cris%20depuis%20l%27application%20Yeshaya.';
 function DeuxAcces() {
   return (
     <div class="mq-duo">
@@ -289,9 +287,9 @@ function DeuxAcces() {
         <b>Accompagner</b>
         <Icone nom="chevron" taille={22} />
       </a>
-      <a class="mq-duo__wa" href={LIEN_WA} target="_blank" rel="noopener noreferrer">
+      <a class="mq-duo__wa" href="#/ecrire">
         <span class="mq-duo__wa-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" /><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-1.8-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-1.8z" /></svg></span>
-        <b>Écris-nous<br />sur WhatsApp</b>
+        <b>Écris-nous<br />un message</b>
         <Icone nom="chevron" taille={22} />
       </a>
     </div>

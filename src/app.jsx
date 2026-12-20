@@ -60,6 +60,7 @@ import { suivreRubrique } from './donnees/rythme.js';
 import { CheminFoi, NiveauChemin, DefiDuJour } from './ecrans/jeux/Chemin.jsx';
 import { Confidentialite, VERSION_POLITIQUE } from './ecrans/Confidentialite.jsx';
 import { DemanderPriere } from './ecrans/priere/DemanderPriere.jsx';
+import { EcrireEquipe } from './ecrans/EcrireEquipe.jsx';
 import { compterPage } from './donnees/mesure.js';
 import { Jouer, QuizDuJour, QuizThemes, BlocJeux, BLOCS } from './ecrans/jeux/Jouer.jsx';
 import { PetitsAccueil, Alphabet, Compter, Trouver, CompleteMot } from './ecrans/jeux/Petits.jsx';
@@ -100,6 +101,7 @@ function titre([a, b, c, d]) {
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
   if (a === 'orizon') return b === 'jour' ? 'Vaincre en 90 jours · Jour ' + c : 'Vaincre en 90 jours';
   if (a === 'confidentialite') return 'Confidentialité';
+  if (a === 'ecrire') return 'Nous écrire';
   if (a === 'fidelite') return 'Ma fidélité';
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
   if (a === 'priere' && b === 'jeune') return null;  // titre et retour dans l'image
@@ -180,6 +182,7 @@ function Ecran({ r }) {
   if (a === 'disciple') return b === 'defi' ? <DefiJour id={c} /> : b === 'verset' ? <VersetSemaine /> : b === 'temoignages' ? <Temoignages /> : b === 'cinq' ? <ListeCinq /> : <VersFondations />;   // les outils du disciple sont au début de Fondations
   if (a === 'orizon') return b === 'jour' ? <OrizonJour j={c} /> : b === 'doc' ? <OrizonDoc id={c} /> : <OrizonAccueil />;
   if (a === 'confidentialite') return <Confidentialite />;
+  if (a === 'ecrire') return <EcrireEquipe />;
   if (a === 'a-propos') return <APropos />;
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
