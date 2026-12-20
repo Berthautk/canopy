@@ -77,10 +77,8 @@ export function BanniereNiveaux() {
     const e = liste[(jour + k * 7) % liste.length];
     return <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} etiquette="Enseignement du jour" badge={n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min · ' + n.nom : n.nom} />;
   }).filter(Boolean);
-  const tp = themeDuJour();
-  if (tp) diapos.unshift(<Diapo lien="#/priere/jour/aujourdhui" image="/assets/priere/mains-levees.webp" etiquette="Prière du jour" badge={dateLongue(numeroDuJour() || 1)} titre={tp.titre} texte={tp.passage + ' · Prier comme Paul'} />);
   if (diapos.length < 2) return null;
-  return <Carrousel diapos={diapos} delai={6000} etiquette="Prière et enseignements du jour" />;
+  return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
 }
 
 // Un moyen simple de joindre l'équipe : un message WhatsApp.
@@ -110,11 +108,11 @@ const PHOTOS = [
 ];
 // Cinq palettes : le fond est toujours uni à gauche (là où est le texte), clair avec texte sombre ou foncé avec texte blanc.
 const PALETTES = [
-  { fond: 'linear-gradient(120deg,#FFF3D6 0%,#FBD9A0 55%,#F3B86A 100%)', texte: '#172B49', corps: '#1B2535', trait: '#A9780B' },
+  { clair: true, fond: 'linear-gradient(120deg,#FFF3D6 0%,#FBD9A0 55%,#F3B86A 100%)', texte: '#172B49', corps: '#1B2535', trait: '#A9780B' },
   { fond: 'linear-gradient(120deg,#143B6B 0%,#1C4F86 55%,#2A6A9E 100%)', texte: '#FFFFFF', corps: '#EAF2FB', trait: '#F7C948' },
-  { fond: 'linear-gradient(120deg,#E7F5EF 0%,#BFE3D6 55%,#8CCDB8 100%)', texte: '#0B3B36', corps: '#12332F', trait: '#0F766E' },
+  { clair: true, fond: 'linear-gradient(120deg,#E7F5EF 0%,#BFE3D6 55%,#8CCDB8 100%)', texte: '#0B3B36', corps: '#12332F', trait: '#0F766E' },
   { fond: 'linear-gradient(120deg,#0E4D49 0%,#0F6B63 55%,#1A8378 100%)', texte: '#FFFFFF', corps: '#E6F6F3', trait: '#F7C948' },
-  { fond: 'linear-gradient(120deg,#FFE9E0 0%,#F9C8B5 55%,#F0A58C 100%)', texte: '#4A1D14', corps: '#3B1A14', trait: '#B4472B' },
+  { clair: true, fond: 'linear-gradient(120deg,#FFE9E0 0%,#F9C8B5 55%,#F0A58C 100%)', texte: '#4A1D14', corps: '#3B1A14', trait: '#B4472B' },
 ];
 const jourLocal = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
 function Salut() {
@@ -130,7 +128,7 @@ function Salut() {
   }, []);
   const [img, pos] = PHOTOS[jour % PHOTOS.length], f = PALETTES[jour % PALETTES.length], mot = MOTS[jour % MOTS.length];
   return (
-    <section class="mq-salut" style={{ '--salut-fond': f.fond, '--salut-texte': f.texte, '--salut-corps': f.corps, '--salut-trait': f.trait }}>
+    <section class={'mq-salut' + (f.clair ? ' mq-salut--clair' : '')} style={{ '--salut-fond': f.fond, '--salut-texte': f.texte, '--salut-corps': f.corps, '--salut-trait': f.trait }}>
       <img class="mq-salut__photo" src={`/assets/${img}.webp`} alt="" style={{ objectPosition: pos }} />
       <div class="mq-salut__texte">
         <h1>Bonjour{prenom ? ' ' + prenom : ''},</h1>

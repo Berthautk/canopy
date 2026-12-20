@@ -919,3 +919,14 @@
 .lecteur-bible__puces { display: flex; flex-wrap: wrap; gap: 6px; }
 .lecteur-bible__reglages--sommeil { position: relative; }
 .lecteur-bible__reglages--sommeil::after { content: ''; position: absolute; top: 4px; right: 4px; width: 8px; height: 8px; border-radius: 50%; background: var(--or); }
+
+/* Accueil : retouches (bandeau sombre la nuit, zones à toucher plus grandes, marges) */
+:root[data-theme='sombre'] .mq-salut--clair { --salut-fond: linear-gradient(120deg, #12294A 0%, #16365F 55%, #1C4A78 100%) !important; --salut-texte: #fff !important; --salut-corps: #EAF2FB !important; --salut-trait: #F7C948 !important; }
+.carrousel__points { gap: 10px; }
+.carrousel__points button { position: relative; }
+.carrousel__points button::after { content: ''; position: absolute; inset: -16px -4px; }
+.mq-equipe__entete a { padding: 10px 4px 10px 14px; margin: -10px -4px -10px 0; }
+.mq-pas__txt { padding-right: 10px; }
+.diapo::after { background: linear-gradient(to top, rgba(10, 22, 52, .94) 2%, rgba(10, 22, 52, .74) 46%, rgba(10, 22, 52, .05) 80%); }
+.accueil .mq-duo { margin-bottom: 14px; }
+.page.accueil { padding-bottom: calc(var(--barre-h) + 36px + env(safe-area-inset-bottom)); }
