@@ -53,7 +53,7 @@ export const LECONS = [
   { id: 'rencontre', ic: 'lecture', titre: 'Mener une rencontre de thème', sous: 'Chaque semaine, partie par partie', minutes: 2,
     corps: () => <>
       <h3 class="acn-f__h">Avant</h3>
-      <Liste l={["Lis toi-même la fiche du thème, ses passages et son enseignement.", 'Prie pour la personne durant la semaine.', 'Regarde ses réponses sur ton téléphone : tu sauras où elle bute.']} />
+      <Liste l={["Lis toi-même la fiche du thème, ses passages et son enseignement.", 'Prie pour la personne durant la semaine.', 'Regarde ses réponses sur ton téléphone : tu sauras où elle bute.', 'Les quatre premiers thèmes contiennent aussi une partie de son bilan de vie. Lis ses réponses avant la rencontre, avec les orientations par domaine.']} />
       <h3 class="acn-f__h">Pendant</h3>
       <Liste l={['Une partie par écran : le Vrai ou faux, puis les parties I, II, III, puis l\'Affermissement.', 'Pour chaque question : « Qu\'as-tu répondu ? Pourquoi ? », puis explique avec la réponse attendue.', 'Ne prêche pas : pose des questions et laisse la personne trouver dans la Bible.', 'Si la rencontre dépasse le temps, arrête-toi et reprends la suite la semaine suivante plutôt que de bâcler.']} />
       <h3 class="acn-f__h">À la fin</h3>

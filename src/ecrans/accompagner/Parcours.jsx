@@ -20,7 +20,7 @@ import { Assiduite } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
 import { LECONS, leconsLues, formationFinie } from './Formation.jsx';
 import {
-  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode,
+  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode, PAS_BILAN, BILAN_THEMES,
 } from './Accompagner.jsx';
 
 // Nouvelle rubrique « Accompagner » (écrans E01 à E18, validés le 19 déc. 2026).
@@ -114,11 +114,6 @@ export function AccompagnerMenu() {
           <small>Un thème par semaine, avec ton berger</small>
         </span>
         <Visuel n="perso-rencontre" forme="acn-visuel--cote" />
-      </a>
-      <a class="acn-carte acn-ligne" href="#/accompagner/bilan">
-        <Ic n="bilan" />
-        <span class="acn-ligne__corps"><b>Bilan de vie</b><i class="acn-trait" /><small>À remplir une fois, puis à reprendre avec ton berger</small></span>
-        <Icone nom="chevron" taille={20} />
       </a>
       <p class="source-mention">{ACCOMPAGNEMENT.source}</p>
     </div>
@@ -299,9 +294,9 @@ function MaSemaine() {
             <a class="acn-rang__texte" href={x.lien}><b>{x.titre}</b><small>{x.principal ? 'L\'enseignement de ce thème' : 'Pour aller plus loin'}</small></a>
             <button class="acn-rang__coche" aria-pressed={!!sem['E' + i]} aria-label={'Fait : ' + x.titre} onClick={() => basculer('E' + i)}><Coche on={!!sem['E' + i]} /></button>
           </div>))}
-        {p.id === 'pas-01-le-salut' && <a class="acn-rang" href="#/accompagner/bilan">
+        {BILAN_THEMES[p.id] && <a class="acn-rang" href={'#/accompagner/pas/' + p.id}>
           <span class="acn-chip"><Icone nom="coeur" taille={14} /></span>
-          <span class="acn-rang__texte"><b>Mon bilan de vie</b><small>À remplir cette semaine, puis à reprendre avec ton berger</small></span>
+          <span class="acn-rang__texte"><b>Mon bilan de vie</b><small>Partie {Object.keys(BILAN_THEMES).indexOf(p.id) + 1} sur 4, dans ton carnet de ce thème</small></span>
           <Icone nom="chevron" taille={18} />
         </a>}
       </section>}
@@ -521,7 +516,7 @@ export function Rencontre({ id, f, d, partie }) {
         {x.elements.map((e) => e.type === 'question' ? <QuestionBerger q={e} n={numeros.get(e)} valeur={cv.r[e.id] || ''} qui={d.prenom} relie={relie} />
           : e.type === 'vf' ? e.items.map((it) => <VraiFauxBerger it={it} n={numeros.get(it)} v={(cv.vf || {})[it.id]} qui={d.prenom} relie={relie} />)
           : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? cv.r[e.id] || '' : ''} acc qui={d.prenom} />
-          : e.type === 'bilan' ? <BlocBilan e={e} acc qui={d.prenom} bilan={cv.bilan || {}} /> : null)}
+          : e.type === 'bilan' ? <BlocBilan e={e} acc qui={d.prenom} bilan={serveur?.carnets?.[PAS_BILAN]?.bilan || cv.bilan || {}} /> : null)}
         {dernier && <>
           <section class="acn-carte acn-bloc"><h3>Verset à mémoriser</h3><CarteCitation reference={f.verset_memoire} /></section>
           <section class="acn-carte acn-bloc"><h3>{f.lecture.titre}</h3><p class="acn-intro">{lectureCourte(f.lecture.jours)}</p></section>
