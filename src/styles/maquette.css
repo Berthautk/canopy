@@ -948,3 +948,10 @@
 :root[data-theme='sombre'] .mq-liste__ic { color: #5FD3C4; }
 .mq-liste a { min-height: 76px; padding: 10px 14px; }
 .mq-liste__img { flex: none; width: 56px; height: 56px; border-radius: 14px; object-fit: cover; background: var(--surface-2); }
+
+/* Bible : en-tête compact, un seul bouton doré (la lecture) */
+.bb-hero--compact { min-height: 150px; }
+.bb-hero--compact .bb-hero__texte { align-content: center; gap: 6px; padding: 16px; }
+.bb-hero--compact h1 { font-size: 2.3rem; }
+.bb-hero--compact p { font-size: 1rem; }
+.bible-accueil .bb-horsligne { margin-top: 16px; }

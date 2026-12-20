@@ -11,13 +11,15 @@ import { CartePlanJour } from './Plan.jsx';
 import { PuceVersion, ChoixVersion } from './Versions.jsx';
 import { versionActive, PAR_ID } from '../../bible/versions.js';
 import { reglages } from '../../donnees/reglages.js';
-import { meditationDuJour, SUJETS } from '../../donnees/contenu.js';
 
-const CARTES = [
-  ['bible/livres', 'Lire la Bible', 'Choisis un livre et commence ta lecture', 'bible', '/assets/objets-bibliques/bible-ouverte.webp'],
-  ['bible/meditation', 'Méditation du jour', 'Un texte, des questions, un défi', 'soleil', '/assets/paysages/lever-soleil-collines.webp'],
-  ['bible/recherche', 'Rechercher', 'Trouve vite un passage dans la Bible', 'recherche', '/assets/etude-biblique/loupe-et-carte.webp'],
-  ['bible/plan', 'Plan en 1 an', 'Lis la Bible en 365 jours', 'calendrier', '/assets/objets-quotidien/calendrier.webp'],
+// Les autres façons d'entrer dans la Bible : une liste calme, toutes les lignes pareilles, chacune avec son illustration.
+const AUTRES = [
+  ['bible/livres', '/assets/objets-bibliques/bible-ouverte.webp', 'Lire un livre'],
+  ['bible/recherche', '/assets/etude-biblique/loupe-et-carte.webp', 'Rechercher'],
+  ['bible/meditation', '/assets/plus/meditation-v3.webp', 'Méditation du jour'],
+  ['bible/plan', '/assets/plus/plan-bible-v3.webp', 'Plan en 1 an'],
+  ['bible/ressources', '/assets/plus/favoris-v3.webp', 'Mes favoris et notes'],
+  ['bible/chemin', '/assets/objets-bibliques/croix-sur-colline.webp', 'Le chemin du salut'],
 ];
 
 // « Ma lecture en cours » (maquette 10) : le livre en cours, le chapitre, et où on en est dans le livre.
@@ -61,7 +63,7 @@ function BibleHorsLigne() {
         <div><b>Lire la Bible sans internet</b>
           <small>{enCours ? `Téléchargement… ${e.fait} / ${e.total} livres` : e.statut === 'erreur' ? `Connexion interrompue (${e.fait} / ${e.total} livres).` : `Télécharge-la une seule fois (environ 4,5 Mo), de préférence avec le wifi.${e.fait ? ` Déjà ${e.fait} livres sur 66.` : ''}`}</small></div></div>
       {enCours && <div class="progression progression--fine"><span style={{ width: Math.max(2, (e.fait / e.total) * 100) + '%' }} /></div>}
-      {!enCours && <button class="bouton bouton--or" style="width:100%" onClick={lancer}><Icone nom="telecharger" taille={18} /> {e.statut === 'erreur' || e.fait ? 'Terminer le téléchargement' : 'Télécharger la Bible'}</button>}
+      {!enCours && <button class="bouton bouton--contour" style="width:100%" onClick={lancer}><Icone nom="telecharger" taille={18} /> {e.statut === 'erreur' || e.fait ? 'Terminer le téléchargement' : 'Télécharger la Bible'}</button>}
     </section>
   );
 }
@@ -69,47 +71,28 @@ function BibleHorsLigne() {
 // Écran 15 : accueil de la Bible.
 export function BibleAccueil() {
   const pos = useSignal(positionLecture);
-  const [q, setQ] = useState('');
-  const [versions, setVersions] = useState(false);
   useSignal(reglages);
-  const chercher = (e) => { e.preventDefault(); if (q.trim()) aller('bible/recherche?q=' + encodeURIComponent(q.trim())); };
 
   return (
     <div class="page bible-accueil">
-      <section class="bb-hero">
+      <section class="bb-hero bb-hero--compact">
         <img src="/assets/photos/prier-femme-bible-matin.webp" alt="" />
         <div class="bb-hero__texte">
           <h1>Bible</h1>
           <p>Lis, médite, comprends et vis la Parole de Dieu.</p>
-          <blockquote>« Le salut est auprès de l'Éternel : que ta bénédiction soit sur ton peuple ! » <b>Psaume 3:9</b></blockquote>
         </div>
       </section>
       <LectureEnCours pos={pos} />
       <CartePlanJour style="margin-top:12px" />
+      <section class="mq-liste-bloc" style="margin-top:16px">
+        <h2 class="mq-liste-titre">Aussi</h2>
+        <ul class="mq-liste">
+          {AUTRES.map(([lien, img, t]) => (
+            <li><a href={'#/' + lien}><img class="mq-liste__img" src={img} alt="" width="56" height="56" loading="lazy" /><b>{t}</b><Icone nom="chevron" taille={18} /></a></li>
+          ))}
+        </ul>
+      </section>
       <BibleHorsLigne />
-
-      <div class="bb-tuiles">
-        {CARTES.map(([lien, titre, texte, icone, image]) => (
-          <a class="bb-tuile" href={'#/' + lien}>
-            <img src={image} alt="" loading="lazy" />
-            <span class="bb-tuile__ic"><Icone nom={icone} taille={24} /></span>
-            <b>{titre}</b><small>{texte}</small>
-            <span class="bb-tuile__go"><Icone nom="chevron" taille={16} /></span>
-          </a>))}
-      </div>
-      <div class="bb-entete"><h2 class="en-titre">Versets par thème</h2><a href="#/bible/sujets">Tout voir ›</a></div>
-      <div class="bb-themes">
-        {SUJETS.slice(0, 4).map((x) => <a href={'#/bible/sujets/' + x.id}><img src={x.image} alt="" loading="lazy" /><b>{x.titre}</b></a>)}
-      </div>
-
-      <div class="liste" style="margin-top:12px">
-        <a class="carte ligne" href="#/bible/ressources">
-          <img class="ligne__photo" src="/assets/etude-biblique/bible-surlignee.webp" alt="" loading="lazy" />
-          <span class="ligne__corps"><span class="ligne__titre">Mes favoris, surlignages et notes</span></span>
-          <Icone nom="chevron" taille={20} />
-        </a>
-      </div>
-
     </div>
   );
 }

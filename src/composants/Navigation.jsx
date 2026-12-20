@@ -35,7 +35,6 @@ export const RUBRIQUES = {
   bible: { libelle: 'Bible', icone: 'bible', route: 'bible', subs: [
     ['lire', 'Lire', 'bible', 'Tous les livres, chapitre par chapitre, avec la voix', 'bible', ['bible/lire', 'bible/livres', 'montrer']],
     ['cherche', 'Rechercher', 'recherche', 'Un mot, un verset, une phrase', 'bible/recherche', []],
-    ['sujets', 'Versets par sujet', 'etoile', 'Paix, peur, deuil, pardon, foi…', 'bible/sujets', []],
     ['salut', 'Chemin du salut', 'croix', 'L\'Évangile en quelques versets', 'bible/chemin', []],
     ['favoris', 'Mes favoris', 'surligner', 'Mes versets gardés, surlignés, annotés', 'bible/ressources', []],
   ] },

@@ -345,7 +345,7 @@ function PlusLoin({ titre, id, fermer }) {
       <p class="prier-plein__loin-titre">Pour aller plus loin</p>
       {e && <a href={'#/grandir/enseignement/' + e.id} onClick={fermer}><Icone nom="grandir" taille={20} /><span><b>{e.titre}</b><small>Un enseignement</small></span><Icone nom="chevron" taille={18} /></a>}
       {p && <a href={p.lien} onClick={fermer}><Icone nom="priere" taille={20} /><span><b>{p.titre}</b><small>Une autre prière</small></span><Icone nom="chevron" taille={18} /></a>}
-      <a href="#/bible/sujets" onClick={fermer}><Icone nom="bible" taille={20} /><span><b>Lire la Bible</b><small>Les versets par sujet</small></span><Icone nom="chevron" taille={18} /></a>
+      <a href="#/bible" onClick={fermer}><Icone nom="bible" taille={20} /><span><b>Lire la Bible</b><small>Ma lecture, la recherche</small></span><Icone nom="chevron" taille={18} /></a>
     </nav>
   );
 }
