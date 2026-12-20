@@ -3,7 +3,7 @@ import { Icone } from './Icone.jsx';
 import { lienDisciple, etatEnvoi } from '../donnees/suivi.js';
 import { chargerFiche, chargerEnseignement } from '../donnees/contenu.js';
 import { lireCarnet, ecrireCarnet } from '../donnees/carnet.js';
-import { etatSemaine, tachesDuJour, semaineCle } from '../donnees/programme.js';
+import { etatSemaine, tachesDuJour, semaineCle, programmeActif } from '../donnees/programme.js';
 import { useSignal } from '../outils/signal.js';
 
 // « Mon programme » : ce que le nouveau converti fait aujourd'hui. Visible seulement pour quelqu'un qui suit le parcours
@@ -15,6 +15,14 @@ export function ProgrammeNC({ compact = false, accueil = false }) {
   const [devoir, setDevoir] = useState([]);
   useEffect(() => { if (l?.pas) { setFiche(null); setDevoir([]); chargerFiche(l.pas).then((f) => { setFiche(f); chargerEnseignement(f.enseignement).then((e) => setDevoir(Array.isArray(e?.devoir) ? e.devoir : [])).catch(() => {}); }).catch(() => setFiche(null)); setSem(lireCarnet(l.pas).sem || {}); } }, [l?.pas]);
   if (!l) return null;
+  if (!programmeActif(l)) return accueil ? (
+    <section class="pgm" aria-label="Mon thème de la semaine">
+      <div class="pgm__tete">
+        <span class="pgm__ic"><Icone nom="cible" taille={22} /></span>
+        <div><h2>Mon thème de la semaine</h2><p>{fiche ? fiche.titre : 'Ouvre ton carnet'}</p></div>
+      </div>
+      <a class="bouton bouton--or pgm__bouton" href={'#/accompagner/pas/' + l.pas}>Ouvrir mon carnet <Icone nom="chevron" taille={18} /></a>
+    </section>) : null;
   const e = etatSemaine(l), taches = tachesDuJour(l, fiche, new Date(), devoir);
   const fait = (k) => !!sem[k];
   const basculer = (k) => { const n = { ...sem, [k]: !sem[k] }; setSem(n); ecrireCarnet(l.pas, { ...lireCarnet(l.pas), sem: n }); };

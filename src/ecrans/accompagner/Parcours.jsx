@@ -16,6 +16,7 @@ import {
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 import { parcours } from '../../donnees/priere.js';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
+import { programmeActif } from '../../donnees/programme.js';
 import { Assiduite } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
 import { LECONS, leconsLues, formationFinie } from './Formation.jsx';
@@ -260,10 +261,15 @@ function MaSemaine() {
   return (
     <div class="page acn acn-semaine">
       <Haut titre="Mon programme" retour="accompagner" />
+      {!programmeActif(l) && <section class="acn-groupe">
+        <h3 class="acn-groupe__titre">Mon thème de la semaine</h3>
+        <p class="acn-note">{nomPas(p)}. Travaille ta fiche cette semaine dans ton carnet : ton berger la verra et vous la verrez ensemble à votre prochaine rencontre.</p>
+        <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
+      </section>}
       <ProgrammeNC />
 
       <details class="acn-plie">
-        <summary>Mon carnet et mon berger</summary>
+        <summary>Ma rencontre et mon berger</summary>
         <section class="acn-rdv">
         <Ic n="calendrier" t={34} />
         <span class="acn-rdv__corps">
@@ -274,11 +280,8 @@ function MaSemaine() {
         </span>
       </section>
 
-        <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
+        {programmeActif(l) && <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>}
         <BilanSemaine />
-      </details>
-      <details class="acn-plie">
-        <summary>Mes thèmes et mon lien avec mon berger</summary>
         {faits.length > 0 && <><p class="acn-plie__titre">Thèmes déjà faits ({faits.length})</p>
           {faits.map((x) => <a class="acn-rang" href={'#/accompagner/pas/' + x.id}><Coche on /><span class="acn-rang__texte">{nomPas(x)}</span></a>)}</>}
         <p>{l.mode === 'relie' ? <>Mon code : <b>{l.code}</b>. Ton berger voit ce que tu écris dans ton carnet{env.statut === 'attente' ? ' (envoi en attente de réseau)' : ''}.</> : 'Tu n\'as pas encore de berger.'}</p>
