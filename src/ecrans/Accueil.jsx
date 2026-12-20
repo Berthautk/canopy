@@ -10,7 +10,7 @@ import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES }
  '../donnees/publications.js';
 import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
  '../donnees/journee.js';
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
  'preact/hooks';
 import MOTS from '../../content/series/mots-accueil.json';
 import { lireProgres } from '../composants/PileCartes.jsx';
@@ -140,6 +140,22 @@ function Salut() {
   );
 }
 
+// Pour le nouveau converti relié à un berger : la prochaine rencontre, en une carte.
+function MaRencontre() {
+  const lien = useSignal(lienDisciple);
+  const r = rendezVousAVenir(new Date(), lien).find((x) => x.role === 'disciple');
+  if (!r) return null;
+  return (
+    <section class="mq-disc" aria-label="Ma prochaine rencontre">
+      <h2 class="mq-titre">Ma prochaine rencontre</h2>
+      <a class="mq-disc__carte mq-disc__carte--seule" href="#/accompagner/disciple">
+        <span class="mq-disc__haut"><span class="acc-chemin__icone"><Icone nom="calendrier" taille={22} /></span><b>Avec ton berger</b><Icone nom="chevron" taille={18} /></span>
+        <span class="mq-disc__rdv"><span>{quand(r.rdv)}{r.lieu ? ' · ' + r.lieu : ''}</span></span>
+      </a>
+    </section>
+  );
+}
+
 // Pour le berger : ses disciples en bannière qui se fait glisser de droite à gauche, pour que l'accueil ne s'allonge pas, même avec beaucoup de monde.
 // Le plus proche rendez-vous passe en premier ; chaque carte dit quand, où, et comment va la semaine du disciple.
 function MesDisciples() {
@@ -152,11 +168,24 @@ function MesDisciples() {
     const va = ta > maintenant - 2 * 3600e3, vb = tb > maintenant - 2 * 3600e3;   // un rendez-vous passé depuis plus de 2 h passe après
     return (va ? ta : Infinity) - (vb ? tb : Infinity) || a.prenom.localeCompare(b.prenom, 'fr');
   });
+  // Défilement doux, une carte toutes les 5 secondes ; il s'arrête dès qu'on touche la bannière (12 s), et si le téléphone demande moins d'animations.
+  const rail = useRef(null), pause = useRef(0);
+  useEffect(() => {
+    if (liste.length < 2 || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    const t = setInterval(() => {
+      const r = rail.current, c = r?.firstElementChild;
+      if (!r || !c || document.hidden || Date.now() < pause.current) return;
+      const pas = c.offsetWidth + 10, suivant = Math.round(r.scrollLeft / pas) + 1;
+      r.scrollTo({ left: suivant >= liste.length ? 0 : suivant * pas, behavior: 'smooth' });
+    }, 5000);
+    return () => clearInterval(t);
+  }, [liste.length]);
+  const touche = () => { pause.current = Date.now() + 12000; };
   const defile = (e) => { const r = e.currentTarget, c = r.firstElementChild; if (c) setI(Math.min(liste.length - 1, Math.round(r.scrollLeft / (c.offsetWidth + 10)))); };
   return (
     <section class="mq-disc" aria-label="Mes disciples">
       <div class="mq-disc__tete"><h2 class="mq-titre">Mes disciples cette semaine</h2>{liste.length > 1 && <span class="mq-disc__n" aria-live="polite">{i + 1} / {liste.length}</span>}</div>
-      <div class="mq-disc__rail" onScroll={defile}>{liste.map((d) => {
+      <div class="mq-disc__rail" ref={rail} onScroll={defile} onTouchStart={touche} onPointerDown={touche} onWheel={touche}>{liste.map((d) => {
         const t = dateDe(d.rdv), proche = t && t.getTime() > maintenant - 2 * 3600e3;
         return (
           <a class="mq-disc__carte" href={'#/accompagner/encadreur/' + d.id}>
@@ -353,6 +382,7 @@ export function Accueil() {
     <div class="page accueil mq">
       <Salut />
       <AccueilNC />
+      <MaRencontre />
       <MesDisciples />
       <MaJournee />
       <BanniereNiveaux />
