@@ -160,13 +160,13 @@ function CarteNuit() {
 
 // Les autres façons de prier : une liste calme, toutes les lignes pareilles (le seul bouton doré de la page est « Commencer »).
 function AutresFacons() {
-  const l = [['#/priere/nuit', 'lune', 'Nuit de prière'], ['#/priere/jours', 'calendrier', 'Tous les jours'], ['#/priere/pour-quelqu-un', 'groupe', 'Pour un proche'], ['#/priere/jeune', 'flamme', 'Jeûne'], ['#/priere/section/evangelisation', 'evangeliser', 'Évangélisation'], ['#/priere/journal', 'note', 'Mon journal']];
+  const l = [['#/priere/nuit', '/assets/objets-bibliques/lanterne.webp', 'Nuit de prière'], ['#/priere/jours', '/assets/plus/plan-bible-v3.webp', 'Tous les jours'], ['#/priere/pour-quelqu-un', '/assets/plus/prier-proche-v3.webp', 'Pour un proche'], ['#/priere/jeune', '/assets/plus/jeune-v3.webp', 'Jeûne'], ['#/priere/section/evangelisation', '/assets/plus/evangeliser-v3.webp', 'Évangélisation'], ['#/priere/journal', '/assets/plus/journal-v3.webp', 'Mon journal']];
   return (
     <section class="mq-liste-bloc">
       <h2 class="mq-liste-titre">Aussi</h2>
       <ul class="mq-liste">
-        {l.map(([lien, ic, t]) => (
-          <li><a href={lien}><span class="mq-liste__ic"><Icone nom={ic} taille={22} /></span><b>{t}</b><Icone nom="chevron" taille={18} /></a></li>
+        {l.map(([lien, img, t]) => (
+          <li><a href={lien}><img class="mq-liste__img" src={img} alt="" width="56" height="56" loading="lazy" /><b>{t}</b><Icone nom="chevron" taille={18} /></a></li>
         ))}
       </ul>
     </section>

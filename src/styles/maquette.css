@@ -946,3 +946,5 @@
 .mq-liste a > svg { flex: none; color: var(--texte-doux); }
 .mq-pm.mq-pm--photo.mq-pm--calme::before { background: linear-gradient(to top, rgba(8, 30, 56, .94) 0%, rgba(8, 30, 56, .86) 50%, rgba(8, 30, 56, .74) 100%); }
 :root[data-theme='sombre'] .mq-liste__ic { color: #5FD3C4; }
+.mq-liste a { min-height: 76px; padding: 10px 14px; }
+.mq-liste__img { flex: none; width: 56px; height: 56px; border-radius: 14px; object-fit: cover; background: var(--surface-2); }
