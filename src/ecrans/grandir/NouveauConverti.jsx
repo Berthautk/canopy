@@ -13,7 +13,7 @@ import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
 import { Questions, AvantLecture } from './EnseignementEcrit.jsx';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
-import { aller, retourVers, retour } from '../../outils/routeur.js';
+import { aller, retourVers, retour, remplacer } from '../../outils/routeur.js';
 import { profil } from '../../donnees/profil.js';
 import { rythme, chargerRythme, rappelParcours, aRappelParcours } from '../../donnees/rythme.js';
 import { useEffect, useState } from 'preact/hooks';
@@ -87,98 +87,10 @@ export const PARCOURS = {
 
 export function Parcours({ id, jour }) {
   const cfg = PARCOURS[id], p = useSignal(parcours), faits = p[cfg.cle] || [];
-  if (jour) return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} />;
-  const total = cfg.total(), pct = Math.round((faits.length / total) * 100);
-  const prochain = Array.from({ length: total }, (_, i) => i + 1).find((n) => !faits.includes(n));
-  const jourProchain = prochain && cfg.liste().find((j) => j.jour === prochain);
-  const suivantes = prochain ? cfg.liste().filter((j) => j.jour > prochain && !faits.includes(j.jour)).slice(0, 3) : [];
-  return (
-    <div class="page nc">
-      <section class="nc-hero">
-        <img src={cfg.image} alt="" />
-        <button class="nc-hero__retour" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={24} /></button>
-        <div class="nc-hero__texte">
-          <span class="en-chip">{id === 'nouveau-converti' ? 'Nouveau converti' : 'Parcours'}</span>
-          <h1>{cfg.titre}</h1>
-          <p>{cfg.sousTitre}</p>
-        </div>
-      </section>
-      {id === 'nouveau-converti' && (
-        <nav class="nc-piliers" aria-label="Ce que tu vas vivre dans ce parcours">
-          {[['#/grandir', 'grandir', 'Grandir', 'dans la foi'], ['#/bible', 'bible', 'Connaître', 'la Bible'], ['#/priere', 'priere', 'Apprendre', 'à prier'], ['#/disciple', 'groupe', 'Vivre en', 'chrétien']].map(([h, ic, a, b]) => (
-            <a href={h}><Icone nom={ic} taille={30} /><b>{a}<br />{b}</b></a>))}
-        </nav>)}
-      <section class="nc-prog">
-        <span class="nc-prog__ic"><Icone nom="calendrier" taille={26} /></span>
-        <div class="ligne__corps">
-          <b>Mon parcours : {prochain ? `${cfg.unite} ${prochain} sur ${total}` : `terminé (${total} sur ${total})`}</b>
-          <div class="nc-prog__ligne"><div class="progression progression--fine"><span style={{ width: pct + '%' }} /></div><i>{pct} %</i></div>
-        </div>
-      </section>
-      {prochain && jourProchain && <>
-        <div class="nc-titre-ligne"><h2 class="en-titre">Aujourd'hui : {cfg.unite} {prochain}</h2>
-          <a class="nc-voir-tout" href="#tout-le-parcours" onClick={(ev) => { ev.preventDefault(); document.getElementById('tout-le-parcours')?.scrollIntoView({ behavior: 'smooth' }); }}>Voir tout le parcours <Icone nom="chevron" taille={16} /></a></div>
-        <a class="nc-jour" href={`#/grandir/${id}/${prochain}`}>
-          <img src={jourProchain.image || cfg.image} alt="" loading="lazy" />
-          <span class="nc-jour__corps">
-            <span class="pastille pastille--or pastille--mini">{cfg.unite} {prochain}</span>
-            <b>{jourProchain.titre}</b>
-            {jourProchain.objectifs?.[0] && <small>{jourProchain.objectifs[0]}</small>}
-            <span class="nc-jour__bas"><span class="nc-duree"><Icone nom="horloge" taille={18} /> 10 min</span>
-            <span class="nc-jour__go"><Icone nom="lecture" taille={18} /> {faits.length ? 'Reprendre' : 'Commencer'}</span></span>
-          </span>
-        </a>
-      </>}
-      {!prochain && cfg.suite && <a class="bouton bouton--or" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
-      {suivantes.length > 0 && <>
-        <h2 class="en-titre">Les prochaines étapes</h2>
-        <div class="nc-suivantes">
-          {suivantes.map((j) => (
-            <a href={`#/grandir/${id}/${j.jour}`}>
-              <img src={j.image || cfg.image} alt="" loading="lazy" />
-              <span class="pastille pastille--or pastille--mini">{cfg.unite} {j.jour}</span>
-              <b>{j.titre}</b>
-              <span class="nc-duree"><Icone nom="horloge" taille={16} /> 10 min</span>
-              <Icone nom="chevron" taille={18} />
-            </a>))}
-        </div>
-      </>}
-      {id === 'nouveau-converti' && <Recompense fini={!prochain} total={total} />}
-      {prochain && <RappelParcours id={id} />}
-      <details class="carte bloc conseil-parcours">
-        <summary><Icone nom="ampoule" taille={18} /> Comment profiter de ce parcours</summary>
-        <ol>
-          <li><b>Une leçon à la fois.</b> Prends ton temps : une leçon tous les deux ou trois jours vaut mieux que tout en un soir.</li>
-          <li><b>Écoute ou lis en entier</b>, la Bible ouverte. Touche les versets pour les lire dans leur contexte, puis reviens.</li>
-          <li><b>Retiens</b> les points clés et <b>apprends le verset</b> de la leçon par cœur.</li>
-          <li><b>Réponds aux questions</b> : ce n'est pas un examen, c'est pour vérifier que tu as compris. Si tu te trompes, relis le point indiqué.</li>
-          <li><b>Mets en pratique</b> l'action proposée pendant la semaine.</li>
-          <li><b>Parles-en</b> avec un chrétien mûr ou ton pasteur : pose-lui tes questions, raconte-lui ce que tu as appris.</li>
-          <li><b>Prie</b> avec la prière proposée, puis avec tes propres mots.</li>
-        </ol>
-        <p class="ligne__desc">Toutes les leçons sont ouvertes. L'ordre conseillé est le meilleur pour bâtir solidement, mais tu peux revenir sur une leçon quand tu veux.</p>
-      </details>
-      <h2 class="en-titre" id="tout-le-parcours">Tout le parcours</h2>
-      <ol class="jours">
-        {Array.from({ length: total }, (_, i) => i + 1).map((n) => {
-          const j = cfg.liste().find((x) => x.jour === n), fait = faits.includes(n);
-          const etat = fait ? 'fait' : !j ? 'ferme' : n === prochain ? 'ouvert' : 'libre';
-          const contenu = (
-            <>
-              <span class={'jour__statut jour__statut--' + etat}>{fait ? <Icone nom="verifie" taille={18} /> : etat === 'ferme' ? <Icone nom="cadenas" taille={16} /> : <Icone nom="lecture" taille={16} />}</span>
-              <span class="jour__num">{cfg.unite} {n}</span>
-              <span class="ligne__corps">
-                <span class="ligne__titre" style="display:block">{j ? j.titre : 'À venir'}{etat === 'ouvert' && <span class="pastille pastille--or pastille--mini">Conseillé maintenant</span>}</span>
-                <span class="ligne__desc">{j ? j.versets.slice(0, 3).map((r) => ecrireReference(lireReference(r))).join(' · ') : 'Contenu en préparation'}</span>
-              </span>
-            </>
-          );
-          return <li>{etat === 'ferme' ? <div class="carte jour jour--ferme" aria-disabled="true">{contenu}</div>
-            : <a class={'carte jour jour--' + etat} href={`#/grandir/${id}/${n}`}>{contenu}</a>}</li>;
-        })}
-      </ol>
-    </div>
-  );
+  // Plus de page de parcours à part : les jours et les leçons sont rangés dans le niveau « Fondations ».
+  useEffect(() => { if (!jour) remplacer('grandir/niveau/fondations'); }, [jour]);
+  if (!jour) return null;
+  return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} />;
 }
 
 function Etape({ cfg, id, n, faits, decision }) {
@@ -209,7 +121,7 @@ function Etape({ cfg, id, n, faits, decision }) {
   const iPlus = 1 + corps.length, iV = iPlus + plus.length, iQ = iV + j.versets.length, iP = iQ + 1;
   const terminer = () => { terminerJour(n, cfg.cle); notifier(place ? 'Bravo, enseignement terminé !' : `Bravo, ${cfg.unite.toLowerCase()} ${n} terminé${cfg.unite === 'Leçon' ? 'e' : ''} !`); };
   // Une leçon rangée dans un niveau (Fondations) : la suite est celle du niveau, pas celle de l'ancien parcours.
-  const place = cfg.cle === 'dj' ? placeDans('dj', n) : null, apres = place?.suite[place.i + 1];
+  const place = placeDans(cfg.cle === 'dj' ? 'dj' : 'nc', n), apres = place?.suite[place.i + 1];
   const suivante = place ? null : cfg.liste().find((x) => x.jour === n + 1);
   const nbPoints = items.filter((x) => x.point).length;
   const lecteur = (
@@ -241,14 +153,14 @@ function Etape({ cfg, id, n, faits, decision }) {
     <div class="page enseignement-ecrit">
       <div class="en-hero"><img src={j.image} alt="" />
         <div class="en-hero__texte">
-          <span class="en-chip">{place ? `${place.niveau.nom} · ENS${place.suite[place.i].num}` : `${cfg.unite} ${n} sur ${total}`}</span>
+          <span class="en-chip">{place ? `${place.niveau.nom} · enseignement ${place.suite[place.i].num} sur ${place.suite.length}` : `${cfg.unite} ${n} sur ${total}`}</span>
           <h1>{j.titre}</h1>
           {j.objectifs?.length > 0 && <p>{j.objectifs[0]}</p>}
         </div>
         <div class="en-lecteur">
           <button class="en-play" onClick={() => setPile(true)} aria-label={r ? 'Continuer la lecture' : fait ? 'Relire' : 'Lire'}><Icone nom={r ? 'rejouer' : 'lecture'} taille={26} /></button>
           <div class="en-barre"><span style={{ width: (fait ? 100 : r?.partie ? Math.min(100, (r.partie / Math.max(1, nbPoints)) * 100) : 0) + '%' }} /></div>
-          <span class="en-temps">{fait ? 'Terminé' : r?.partie >= 2 ? `${r.partie}/${nbPoints}` : 'À lire ou écouter'}</span>
+          <span class="en-temps">{fait ? 'Terminé' : r?.partie >= 2 ? `Reprendre (${r.partie}/${nbPoints})` : r ? 'Reprendre la lecture' : 'Lire ou écouter'}</span>
         </div>
       </div>
       {j.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}

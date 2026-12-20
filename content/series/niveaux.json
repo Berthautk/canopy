@@ -5,7 +5,7 @@
    "id": "fondations",
    "nom": "Fondations",
    "sous_titre": "Nouveau converti, affermissement et Bible",
-   "description": "Tu viens de donner ta vie à Jésus ? Commence par le premier enseignement et avance dans l'ordre. Tout y est : tes premiers pas, les bases de l'Évangile, la vie quotidienne, la Bible. Rien n'est verrouillé. Les 30 jours complets du nouveau converti sont dans Accompagner.",
+   "description": "Tu viens de donner ta vie à Jésus ? Commence par le premier enseignement et avance dans l'ordre. Tout y est : tes premiers pas, les bases de l'Évangile, la vie quotidienne, la Bible. Rien n'est verrouillé.",
    "parcours": [],
    "enseignements": [
     "enseignement-religieux-ou-chretien",
@@ -151,20 +151,20 @@
        "titre": "Une nouvelle naissance"
       },
       {
-       "id": "nc-8",
+       "id": "nc-6",
        "type": "nc",
-       "n": 8,
-       "titre": "Les faits avant les sentiments"
+       "n": 6,
+       "titre": "En Christ, une nouvelle identité"
       },
       {
        "id": "affermissement-2-assurance-du-salut",
        "titre": "Être sûr de ton salut : ne doute plus"
       },
       {
-       "id": "nc-6",
+       "id": "nc-8",
        "type": "nc",
-       "n": 6,
-       "titre": "En Christ, une nouvelle identité"
+       "n": 8,
+       "titre": "Les faits avant les sentiments"
       }
      ]
     },
@@ -249,20 +249,44 @@
        "titre": "Jésus, Seigneur de toute ta vie"
       },
       {
+       "id": "nc-3",
+       "type": "nc",
+       "n": 3,
+       "titre": "Prier, c'est parler avec ton Père"
+      },
+      {
+       "id": "nc-4",
+       "type": "nc",
+       "n": 4,
+       "titre": "La Bible, ta nourriture chaque jour"
+      },
+      {
+       "id": "affermissement-13-suivre-jesus",
+       "titre": "Suivre Jésus chaque jour"
+      },
+      {
+       "id": "nc-7",
+       "type": "nc",
+       "n": 7,
+       "titre": "Le Saint-Esprit vit en toi, tu n'es jamais seul"
+      },
+      {
        "id": "nc-18",
        "type": "nc",
        "n": 18,
        "titre": "La prière persévérante"
       },
       {
+       "id": "nc-19",
+       "type": "nc",
+       "n": 19,
+       "titre": "Le jeûne : une rencontre avec Dieu"
+      },
+      {
        "id": "nc-20",
        "type": "nc",
        "n": 20,
        "titre": "La louange et la reconnaissance"
-      },
-      {
-       "id": "affermissement-13-suivre-jesus",
-       "titre": "Suivre Jésus chaque jour"
       }
      ]
     },
@@ -299,6 +323,12 @@
        "titre": "Quand la tentation frappe : comprendre et vaincre"
       },
       {
+       "id": "nc-16",
+       "type": "nc",
+       "n": 16,
+       "titre": "Tenté, mais pas vaincu"
+      },
+      {
        "id": "nc-17",
        "type": "nc",
        "n": 17,
@@ -327,6 +357,28 @@
        "titre": "Parler de Jésus autour de toi"
       },
       {
+       "id": "nc-10",
+       "type": "nc",
+       "n": 10,
+       "titre": "Le baptême : montre que tu appartiens à Jésus"
+      },
+      {
+       "id": "nc-11",
+       "type": "nc",
+       "n": 11,
+       "titre": "Tu n'es plus seul : l'Église, ta famille"
+      },
+      {
+       "id": "affermissement-12-foyer-chretien",
+       "titre": "Bâtir un foyer chrétien"
+      },
+      {
+       "id": "nc-12",
+       "type": "nc",
+       "n": 12,
+       "titre": "Le repas du Seigneur : n'oublie jamais la croix"
+      },
+      {
        "id": "nc-25",
        "type": "nc",
        "n": 25,
@@ -337,10 +389,6 @@
        "type": "nc",
        "n": 28,
        "titre": "Aimer et honorer les autres"
-      },
-      {
-       "id": "affermissement-12-foyer-chretien",
-       "titre": "Bâtir un foyer chrétien"
       }
      ]
     },
@@ -367,6 +415,12 @@
        "titre": "La pureté"
       },
       {
+       "id": "nc-24",
+       "type": "nc",
+       "n": 24,
+       "titre": "Parler de Jésus sans peur"
+      },
+      {
        "id": "nc-26",
        "type": "nc",
        "n": 26,
@@ -385,14 +439,14 @@
        "titre": "Jésus va revenir"
       },
       {
+       "id": "enseignement-doctrines-elementaires",
+       "titre": "Les six fondements de la foi (Hébreux 6)"
+      },
+      {
        "id": "nc-30",
        "type": "nc",
        "n": 30,
        "titre": "Persévérer jusqu'au bout"
-      },
-      {
-       "id": "enseignement-doctrines-elementaires",
-       "titre": "Les six fondements de la foi (Hébreux 6)"
       }
      ]
     },
