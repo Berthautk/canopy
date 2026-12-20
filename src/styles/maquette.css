@@ -1000,3 +1000,9 @@
 .bb-outils small { font-size: .82rem; color: var(--texte-doux); line-height: 1.3; }
 /* Boutons « Revenir… » : de vrais boutons, plus des liens soulignés */
 .page .avant-lecture__retour { display: flex; align-items: center; justify-content: center; width: calc(100% - 8px); min-height: 48px; margin: 12px 4px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--bord); background: var(--surface); color: var(--titre); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+
+/* Leçon : les objectifs en pleine largeur, avec les mêmes titres que les autres enseignements */
+.en-objectifs { margin: 4px 0 12px; }
+.en-objectifs ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+.en-objectifs li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.4; }
+.en-objectifs li svg { flex: none; margin-top: 3px; color: var(--mq-vert, #0F766E); }

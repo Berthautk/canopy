@@ -57,7 +57,7 @@ function plan(e) {
 // Séries suivies (bouton « Suivi » de l'auteur) : l'accueil montre d'abord l'enseignement du jour de ces séries.
 const CLE_SUIVIES = 'yeshaya:series-suivies';
 export const seriesSuivies = () => { try { return JSON.parse(localStorage.getItem(CLE_SUIVIES) || '[]'); } catch { return []; } };
-function basculerSerie(niv) {
+export function basculerSerie(niv) {
   const l = seriesSuivies(), n = l.includes(niv) ? l.filter((x) => x !== niv) : [...l, niv];
   try { localStorage.setItem(CLE_SUIVIES, JSON.stringify(n)); } catch {}
   return n.includes(niv);
@@ -67,7 +67,7 @@ const CLE_ENGAGEMENTS = 'yeshaya:engagements';
 const engagements = () => { try { return JSON.parse(localStorage.getItem(CLE_ENGAGEMENTS) || '{}'); } catch { return {}; } };
 
 // En-tête vert des enseignements (maquette 07) : retour, logo, partager, menu ⋮.
-function EnteteEns({ partage, menu }) {
+export function EnteteEns({ partage, menu }) {
   const [ouvert, setOuvert] = useState(false);
   const ref = useRef(null);
   useEffect(() => {
