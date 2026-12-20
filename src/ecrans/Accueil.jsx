@@ -156,48 +156,61 @@ function MaRencontre() {
   );
 }
 
-// Pour le berger : ses disciples en bannière qui se fait glisser de droite à gauche, pour que l'accueil ne s'allonge pas, même avec beaucoup de monde.
+// Pour le berger : ses disciples en bannière qui tourne en boucle, de droite à gauche, sans jamais revenir en arrière : après le dernier,
+// le premier arrive de la droite (une copie du premier est posée à la suite, puis on revient au vrai premier sans qu'on le voie).
 // Le plus proche rendez-vous passe en premier ; chaque carte dit quand, où, et comment va la semaine du disciple.
 function MesDisciples() {
   const [l] = useState(lireDisciples), [etats, setEtats] = useState({}), [chargees, setChargees] = useState(false), [i, setI] = useState(0);
+  const rail = useRef(null), pause = useRef(0);
   useEffect(() => { if (l.length) chargerEtats(l).then((e) => { setEtats(e); setChargees(true); }); }, []);
-  if (!l.length) return null;
   const maintenant = Date.now();
   const liste = [...l].sort((a, b) => {
     const ta = dateDe(a.rdv)?.getTime() ?? Infinity, tb = dateDe(b.rdv)?.getTime() ?? Infinity;
     const va = ta > maintenant - 2 * 3600e3, vb = tb > maintenant - 2 * 3600e3;   // un rendez-vous passé depuis plus de 2 h passe après
     return (va ? ta : Infinity) - (vb ? tb : Infinity) || a.prenom.localeCompare(b.prenom, 'fr');
   });
+  const n = liste.length, boucle = n > 1;
+  const pasDe = () => { const c = rail.current?.firstElementChild; return c ? c.offsetWidth + 10 : 0; };
   // Défilement doux, une carte toutes les 5 secondes ; il s'arrête dès qu'on touche la bannière (12 s), et si le téléphone demande moins d'animations.
-  const rail = useRef(null), pause = useRef(0);
   useEffect(() => {
-    if (liste.length < 2 || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    if (!boucle || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
     const t = setInterval(() => {
-      const r = rail.current, c = r?.firstElementChild;
-      if (!r || !c || document.hidden || Date.now() < pause.current) return;
-      const pas = c.offsetWidth + 10, suivant = Math.round(r.scrollLeft / pas) + 1;
-      r.scrollTo({ left: suivant >= liste.length ? 0 : suivant * pas, behavior: 'smooth' });
+      const r = rail.current, pas = pasDe();
+      if (!r || !pas || document.hidden || Date.now() < pause.current) return;
+      r.scrollTo({ left: (Math.round(r.scrollLeft / pas) + 1) * pas, behavior: 'smooth' });
     }, 5000);
     return () => clearInterval(t);
-  }, [liste.length]);
+  }, [n]);
   const touche = () => { pause.current = Date.now() + 12000; };
-  const defile = (e) => { const r = e.currentTarget, c = r.firstElementChild; if (c) setI(Math.min(liste.length - 1, Math.round(r.scrollLeft / (c.offsetWidth + 10)))); };
+  const defile = () => {
+    const r = rail.current, pas = pasDe(); if (!r || !pas) return;
+    if (boucle && r.scrollLeft >= n * pas - 2) {   // arrivé sur la copie du premier : on retourne au vrai premier, sans transition
+      r.style.scrollSnapType = 'none'; r.scrollLeft -= n * pas;
+      requestAnimationFrame(() => { r.style.scrollSnapType = ''; });
+    }
+    setI(Math.round(r.scrollLeft / pas) % n);
+  };
+  if (!n) return null;
+  const Carte = ({ d, copie }) => {
+    const t = dateDe(d.rdv), proche = t && t.getTime() > maintenant - 2 * 3600e3;
+    return (
+      <a class="mq-disc__carte" href={'#/accompagner/encadreur/' + d.id} aria-hidden={copie ? 'true' : undefined} tabIndex={copie ? -1 : undefined}>
+        <span class="mq-disc__haut">
+          <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
+          <b>{d.prenom}</b>
+          <Icone nom="chevron" taille={18} />
+        </span>
+        <span class={'mq-disc__rdv' + (proche ? '' : ' mq-disc__rdv--vide')}><Icone nom="calendrier" taille={16} />{proche ? <span>{quand(d.rdv)}{d.lieu ? ' · ' + d.lieu : ''}</span> : <span>Rencontre pas encore fixée</span>}</span>
+        <span class="mq-disc__etat">{d.code ? (etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">{chargees ? 'Pas de réseau pour le moment' : 'Chargement…'}</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
+      </a>);
+  };
   return (
     <section class="mq-disc" aria-label="Mes disciples">
-      <div class="mq-disc__tete"><h2 class="mq-titre">Mes disciples cette semaine</h2>{liste.length > 1 && <span class="mq-disc__n" aria-live="polite">{i + 1} / {liste.length}</span>}</div>
-      <div class="mq-disc__rail" ref={rail} onScroll={defile} onTouchStart={touche} onPointerDown={touche} onWheel={touche}>{liste.map((d) => {
-        const t = dateDe(d.rdv), proche = t && t.getTime() > maintenant - 2 * 3600e3;
-        return (
-          <a class="mq-disc__carte" href={'#/accompagner/encadreur/' + d.id}>
-            <span class="mq-disc__haut">
-              <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
-              <b>{d.prenom}</b>
-              <Icone nom="chevron" taille={18} />
-            </span>
-            <span class={'mq-disc__rdv' + (proche ? '' : ' mq-disc__rdv--vide')}><Icone nom="calendrier" taille={16} />{proche ? <span>{quand(d.rdv)}{d.lieu ? ' · ' + d.lieu : ''}</span> : <span>Rencontre pas encore fixée</span>}</span>
-            <span class="mq-disc__etat">{d.code ? (etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">{chargees ? 'Pas de réseau pour le moment' : 'Chargement…'}</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
-          </a>);
-      })}</div>
+      <div class="mq-disc__tete"><h2 class="mq-titre">Mes disciples cette semaine</h2>{boucle && <span class="mq-disc__n" aria-live="polite">{i + 1} / {n}</span>}</div>
+      <div class="mq-disc__rail" ref={rail} onScroll={defile} onTouchStart={touche} onPointerDown={touche} onWheel={touche}>
+        {liste.map((d) => <Carte d={d} />)}
+        {boucle && <Carte d={liste[0]} copie />}
+      </div>
     </section>
   );
 }

@@ -1017,6 +1017,7 @@
 .mq-disc__n { font: 600 .85rem var(--police-titre, sans-serif); color: var(--texte-doux); }
 .mq-disc__rail { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px 6px; -webkit-overflow-scrolling: touch; }
 .mq-disc__rail { scroll-padding-left: 16px; }
+.mq-disc__rail::after { content: ''; flex: 0 0 24%; }
 .mq-disc__rail::-webkit-scrollbar { display: none; }
 .mq-disc__carte { flex: 0 0 82%; max-width: 340px; scroll-snap-align: start; display: grid; gap: 8px; padding: 12px 14px; border-radius: 18px; background: var(--mq-creme, #FFF8EA); border: 1.5px solid rgba(242,183,34,.6); color: inherit; text-decoration: none; }
 .mq-disc__carte--seule { max-width: none; }
