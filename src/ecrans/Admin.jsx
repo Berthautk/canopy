@@ -6,43 +6,62 @@ import { Publier } from './admin/Publier.jsx';
 import { testerComptage } from '../donnees/mesure.js';
 import { Historique } from './admin/Historique.jsx';
 import { THEMES, dateLongue } from '../donnees/priereDuJour.js';
-import { ENSEIGNEMENTS, PRIERES, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES } from '../donnees/contenu.js';
+import { SECTIONS, JEUX, nomRubrique, nomDe, nomParcours, propre, livreBible, nomMeditation, JOURS_PARCOURS_LISTE, ENSEIGNEMENTS, PRIERES, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES, CONVERSATIONS } from './admin/nomsRapport.js';
+import { LECONS } from './accompagner/Formation.jsx';
+import { tousLesPas, nomPas } from './accompagner/Accompagner.jsx';
 
 // Espace administrateur : lecture des statistiques anonymes (mot de passe défini dans Cloudflare).
-const SECTIONS = { accueil: 'Accueil', priere: 'Prière', grandir: 'Grandir', evangeliser: 'Évangéliser', bible: 'Bible', jouer: 'Jeux', ecouter: 'Écoute' };
-const NOMS_JEUX = [['petits', 'Petits enfants'], ['bloc', 'Blocs de jeux (choix par âge)'], ['themes', 'Quiz par thème'], ['course', 'La course de la vie'],
-  ['chemin', 'Le Chemin de la foi'], ['qui-suis-je', 'Qui suis-je ?'], ['ordre', 'Remets dans l\'ordre'], ['complete', 'Complète le verset'],
-  ['memoriser', 'Mémoriser un verset'], ['duel', 'Duel à deux'], ['pelerin', 'Le Pèlerin'], ['badges', 'Badges'], ['defi', 'Défi biblique du jour'],
-  ['tribunal', 'Le Tribunal de la Parole'], ['quiz-du-jour', 'Quiz du jour'], ['yeux', 'Ouvre les yeux']].map(([id, titre]) => ({ id, titre }));
-const nomParcours = (k) => {
-  const m = k.match(/^(decouvrir-jesus|nouveau-converti)(?:-(\d+))?$/); if (!m) return k;
-  return (m[1] === 'decouvrir-jesus' ? 'Découvrir Jésus' : 'Nouveau converti') + (m[2] ? ' · jour ' + m[2] : ' · page d\'accueil');
-};
+// Tous les noms viennent de admin/nomsRapport.js : ce sont ceux qui s'affichent aujourd'hui dans l'application.
+const NOMS_JEUX = Object.entries(JEUX).map(([id, titre]) => ({ id, titre }));
 const JOURS_PAUL = THEMES.map((t) => ({ id: 'paul-' + t.jour, titre: dateLongue(t.jour) + ' · ' + t.titre }));
-const STRICT = new Set(['priere-du-jour', 'theme-priere', 'j-ai-prie']);   // on n'affiche que ce qui existe encore
+const STRICT = new Set(['priere-du-jour', 'theme-priere']);   // on n'affiche que ce qui existe encore
+const AUTRES_PRIE = { mesure: 'Prière sur mesure' };
+const nomPrie = (k) => (k.startsWith('pq-') ? 'Pour un proche : un jour prié' : k.startsWith('veille-') ? '(retiré) Veille de prière' : nomDe([...JOURS_PAUL, ...PRIERES], k, AUTRES_PRIE));
 const TYPES = [
-  ['enseignement', 'Enseignements', ENSEIGNEMENTS], ['priere-du-jour', 'Prier comme Paul : jours ouverts', JOURS_PAUL],
-  ['theme-priere', 'Évangélisation : prières ouvertes', PRIERES], ['outil', 'Présenter l\'Évangile', OUTILS],
-  ['approche', 'Approches d\'évangélisation', APPROCHES], ['article', 'Articles (évangéliser)', EVANGELISATION], ['dialogue', 'Dialogues', DIALOGUES],
+  ['enseignement', 'Enseignements', [...ENSEIGNEMENTS, ...JOURS_PARCOURS_LISTE]], ['priere-du-jour', 'Prier comme Paul : jours ouverts', JOURS_PAUL],
+  ['theme-priere', 'Prière › Évangélisation : fiches de prière ouvertes', PRIERES], ['outil', 'Annoncer l\'Évangile : méthodes ouvertes', OUTILS],
+  ['approche', 'Selon sa religion : approches ouvertes', APPROCHES], ['article', 'Évangéliser : articles ouverts', EVANGELISATION], ['dialogue', 'Conversations : dialogues ouverts', DIALOGUES],
   ['version-bible', 'Versions de la Bible choisies', [{ id: 'lsg', titre: 'Louis Segond' }, { id: 'dby', titre: 'Darby' }, { id: 'mar', titre: 'David Martin' }, { id: 'pgr', titre: 'Perret-Gentil et Rilliet' }, { id: 'kjv', titre: 'King James' }]],
   ['plan', 'Bible en un an', [{ id: 'commence-classique', titre: 'Plans commencés : classique' }, { id: 'commence-parallele', titre: 'Plans commencés : Ancien et Nouveau Testament' }, { id: 'commence-thematique', titre: 'Plans commencés : thématique (Yeshaya)' }, { id: 'chapitre-lu', titre: 'Chapitres lus' }, { id: 'jour-termine', titre: 'Jours de lecture terminés' }]],
-    ['etape-priere', 'Prières sur mesure : jusqu\'où vont les gens', []], ['etape-nuit', 'Nuits de prière : jusqu\'où vont les gens', []], ['reprendre', 'Reprises appuyées (accueil)', []], ['parcours', 'Parcours (jours suivis)', []], ['j-ai-prie', '« J\'ai prié » (moments terminés)', [...JOURS_PAUL, ...PRIERES]], ['jeu', 'Jeux', NOMS_JEUX], ['questions-reussies', 'Enseignements compris (questions réussies)', ENSEIGNEMENTS],
+  ['bible-livre', 'Bible : livres les plus lus (chapitres ouverts)', []],
+  ['etape-priere', 'Prière sur mesure : jusqu\'où vont les gens', []], ['etape-nuit', 'Nuit de prière : jusqu\'où vont les gens', []], ['etape-veille', '(retiré) Veille de prière : jusqu\'où allaient les gens', []],
+  ['reprendre', 'Accueil : « Reprendre » appuyé', []], ['parcours', 'Parcours (jours suivis)', []], ['j-ai-prie', '« J\'ai prié » (prières terminées)', []],
+  ['jeu', 'Jouer et apprendre : jeux ouverts', NOMS_JEUX], ['questions-reussies', 'Enseignements compris (toutes les questions réussies)', [...ENSEIGNEMENTS, ...JOURS_PARCOURS_LISTE]],
 ];
-const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
-const AUTRES_NOMS = { mesure: 'Prière sur mesure', priere: 'Prière sur mesure', nuit: 'Nuit de prière', jeune: 'Jeûne', enseignement: 'Enseignement', plan: 'Bible en un an' };
-const nomDe = (liste, id) => (liste || []).find((x) => propre(x.id) === id)?.titre || AUTRES_NOMS[id] || (liste && liste.length > 5 && id.length > 12 ? '(contenu retiré) ' + id : id);
-const NOMS_ACTIVITE = { nuit: 'Nuits de prière', priere: 'Prières sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', plan: 'Bible en un an' };
-const NOMS_RUBRIQUES = { 'priere-jour': 'Prière du jour (Prier comme Paul)', 'priere-jours': 'Prier comme Paul : tous les jours', 'priere-evangelisation': 'Prière : Évangélisation', 'priere-nuit': 'Nuit de prière', 'priere-jeune': 'Jeûne',
-  'priere-journal': 'Mon journal de prière', 'priere-pour-quelqu-un': 'Prier pour un proche', 'priere-proche': 'Prier pour un proche', 'priere-theme': 'Prière : fiche d\'évangélisation', 'priere-demander': 'Demander la prière', 'bible-livres': 'Bible : livres', 'bible-lire': 'Bible : lecture',
-  'bible-plan': 'Bible en un an', 'bible-sujets': 'Bible : versets par sujet', 'bible-meditation': 'Méditation', 'grandir-enseignement': 'Enseignements (lecture)', 'grandir-enseignements': 'Enseignements (liste)', 'grandir-niveau': 'Enseignements : niveaux',
-  'grandir-nouveau-converti': 'Nouveau converti', 'grandir-decouvrir-jesus': 'Découvrir Jésus', 'evangeliser-outil': 'Évangéliser : outils', 'evangeliser-approche': 'Évangéliser : approches', 'evangeliser-article': 'Évangéliser : articles' };
-const nomRubrique = (k) => NOMS_RUBRIQUES[k] || k.replace(/-/g, ' › ');
+const NOMS_ACTIVITE = { nuit: 'Nuit de prière', priere: 'Prière sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', plan: 'Bible en un an (lecture du jour)', veille: '(retiré) Veille de prière, remplacée par la Prière du jour' };
+const nomReprise = (k) => NOMS_ACTIVITE[k] || k;
+// Nom d'une ligne d'un type de contenu.
+const nomLigne = (t, liste, k) => t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % atteint' : t === 'bible-livre' ? livreBible(k)
+  : t === 'j-ai-prie' ? nomPrie(k) : t === 'reprendre' ? nomReprise(k) : nomDe(liste, k);
+
+// Toutes les autres actions comptées dans l'application, avec leur nom.
+const PAS = tousLesPas();
+const nomTheme = (k) => { const p = PAS.find((x) => propre(x.id) === k); return p ? nomPas(p) : k; };
+const ACTIONS = [
+  ['fin-evangile-oui', 'Après une présentation de l\'Évangile : « Oui, j\'ai donné ma vie à Jésus » (déjà fait)'],
+  ['fin-evangile-non', 'Après une présentation de l\'Évangile : « Pas encore »'],
+  ['priere-salut-debut', 'Prière pour recevoir Jésus commencée'],
+  ['message-audio', 'Évangéliser › Message à écouter : écoute lancée'], ['message-recevoir', 'Message à écouter : « Je veux recevoir Jésus »'], ['message-vers-accompagner', 'Message à écouter : vers « Être accompagné pas à pas »'],
+  ['conversation-fin', 'Conversations guidées : menées jusqu\'au bout'], ['engagement', 'Enseignements : engagements pris'], ['enseignement-fini', 'Enseignements : questions de fin vérifiées'],
+  ['meditation', 'Bible › Méditation du jour : réponses enregistrées', nomMeditation], ['verset-memorise', 'Mémoriser un verset : versets mémorisés'], ['niveau-reussi', 'Le Chemin de la foi : niveaux réussis'],
+  ['pour-quelqu-un', 'Prière › Pour un proche : prières commencées'], ['pour-quelqu-un-jour', 'Prière › Pour un proche : jours priés'],
+  ['rappel-parcours', 'Mes 30 premiers jours avec Christ : rappel quotidien réglé'],
+  ['rythme-cree', 'Mon équilibre : rythme créé'], ['rythme-calendrier', 'Mon équilibre : ajouté au calendrier du téléphone'], ['rappel-enregistre', 'Mon équilibre : rappels enregistrés'],
+  ['defi-jour', 'Mes outils de disciple › Défi de 21 jours : jours vécus'], ['verset-appris', 'Le verset de la semaine : appris par cœur'],
+  ['liste5-prie', 'Ma liste des 5 : « J\'ai prié pour lui/elle »'], ['liste5-parle', 'Ma liste des 5 : « Je lui ai parlé de Jésus »'], ['orizon-jour', 'Vaincre en 90 jours : jours vécus'],
+  ['formation-berger', 'Suivi › Formation du berger : leçons terminées', (k) => LECONS.find((l) => l.id === k)?.titre || k],
+  ['suivi-disciple-inscrit', 'Suivi : personnes inscrites par un berger'], ['suivi-rejoint', 'Suivi : convertis reliés à leur berger (code entré)'], ['suivi-seul', 'Suivi : convertis qui avancent seuls, sans berger'],
+  ['suivi-pas-en-cours', 'Suivi : rencontres faites, thème à continuer', nomTheme], ['suivi-pas-fini', 'Suivi : thèmes validés terminés par le berger', nomTheme], ['fiche-imprimee', 'Suivi : fiches ou carnets imprimés', nomTheme],
+];
+const DEJA = new Set(['ouverture', 'rubrique', 'nouvel-appareil', 'appareil-actif', 'appareil-revenu', 'decision', 'retour', 'sujet-prie', 'demande-priere', 'commence', 'termine', ...TYPES.map((t) => t[0]), ...ACTIONS.map((a) => a[0])]);
 const nomCompteur = (cle) => {
   const [t, d] = cle.split(':');
   if (t === 'ouverture') return 'Ouvertures · ' + (SECTIONS[d] || d);
   if (t === 'rubrique') return 'Rubrique · ' + nomRubrique(d);
   const ty = TYPES.find((x) => x[0] === t);
-  if (ty && d) return ty[1] + ' · ' + nomDe(ty[2], d);
+  if (ty && d) return ty[1] + ' · ' + nomLigne(t, ty[2], d);
+  const ac = ACTIONS.find((x) => x[0] === t);
+  if (ac) return ac[1] + (d ? ' · ' + (ac[2] ? ac[2](d) : d) : '');
   return d ? t.replace(/-/g, ' ') + ' · ' + d : t.replace(/-/g, ' ');
 };
 const nombre = (n) => n.toLocaleString('fr-FR');
@@ -108,38 +127,56 @@ export function Admin() {
     const m = {}; for (const l of L) if (l.cle.startsWith(prefixe + ':')) { const k = l.cle.slice(prefixe.length + 1); m[k] = (m[k] || 0) + l.n; }
     return Object.entries(m).sort((a, b) => b[1] - a[1]);
   };
-  const decisions = total((c) => c === 'decision' || c.startsWith('decision:'));
+  const totalType = (t) => total((c) => c === t || c.startsWith(t + ':'));
+  const decisions = totalType('decision');
   const sections = parCle('ouverture').filter(([k]) => SECTIONS[k]);
   const maxSection = Math.max(1, ...sections.map(([, n]) => n));
   const parJour = {}; for (const l of L) if (l.cle.startsWith('decision') || l.cle === 'ouverture:accueil') { const o = parJour[l.jour] || (parJour[l.jour] = { d: 0, v: 0 }); if (l.cle.startsWith('decision')) o.d += l.n; else o.v += l.n; }
   const jourListe = Object.entries(parJour).sort();
+  // Personnes actives par jour : le plus juste des deux comptages. Depuis le 15 décembre, le serveur compte chaque téléphone
+  // une fois par jour (exact) ; avant, seul le compteur envoyé par le téléphone existait (des envois se perdaient).
   const actifsParJour = {}; for (const l of L) if (l.cle === 'appareil-actif') actifsParJour[l.jour] = (actifsParJour[l.jour] || 0) + l.n;
+  for (const x of etat.presence?.uniquesParJour || []) if (x.jour >= etat.depuis) actifsParJour[x.jour] = Math.max(actifsParJour[x.jour] || 0, x.n);
   const aujourdhui = new Date().toISOString().slice(0, 10), hier = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
-  const valeursActifs = Object.values(actifsParJour);
-  const moyenneActifs = valeursActifs.length ? Math.round(valeursActifs.reduce((a, b) => a + b, 0) / valeursActifs.length) : 0;
+  actifsParJour[aujourdhui] = Math.max(actifsParJour[aujourdhui] || 0, etat.presence?.uniques?.maintenant || 0);
+  const valeursActifs = Object.values(actifsParJour).filter((n) => n > 0);
+  // Moyenne sur tous les jours depuis le premier jour compté de la période (les jours sans personne comptent pour 0).
+  const premierJour = Object.keys(actifsParJour).filter((j) => actifsParJour[j] > 0).sort()[0];
+  const nbJours = premierJour ? Math.round((Date.parse(aujourdhui) - Date.parse(premierJour)) / 864e5) + 1 : 0;
+  const moyenneActifs = nbJours ? Math.round(valeursActifs.reduce((a, b) => a + b, 0) / nbJours) : 0;
   const maxJour = Math.max(1, ...jourListe.map(([, o]) => o.v));
+  const pu = etat.presence?.uniques, debutTel = etat.presence?.debutTelephones ? new Date(etat.presence.debutTelephones).toLocaleDateString('fr-FR') : null;
+  const telTotal = Math.max(etat.debut?.appareils || 0, pu?.tous || 0);
+  const autres = [...ACTIONS.map(([t, nom, f]) => [t, nom, f, totalType(t)]),
+    ...[...new Set(L.map((l) => l.cle.split(':')[0]))].filter((t) => !DEJA.has(t) && !t.startsWith('etape-')).map((t) => [t, t.replace(/-/g, ' '), null, totalType(t)])].filter((x) => x[3] > 0);
 
   // Le rapport en texte : tout ce que montre cette page, sans aucune donnée personnelle.
   const rapport = () => {
     const l = [];
     const pr = etat.presence, su = etat.suivi, ligne = (nom, v) => l.push(`- ${nom} : ${v}`);
     l.push(`RAPPORT YESHAYA · ${new Date().toLocaleString('fr-FR')} · période : ${jours} derniers jours (depuis le ${new Date(etat.depuis).toLocaleDateString('fr-FR')})`);
-    if (pr) { l.push('', 'EN CE MOMENT'); ligne('Personnes connectées maintenant', pr.enLigne); ligne('Pointe de connectés aujourd\'hui', pr.pointeAujourdhui); ligne('Minutes passées dans l\'application aujourd\'hui', pr.minutesAujourdhui);
+    if (pr) { l.push('', 'EN CE MOMENT'); ligne('Personnes connectées maintenant', pr.enLigne); ligne('Pointe de connectés aujourd\'hui (en même temps)', pr.pointeAujourdhui); ligne('Minutes passées dans l\'application aujourd\'hui (tous ensemble)', pr.minutesAujourdhui);
       if (pr.parHeure.length) ligne('Pointe par heure (heure du Cameroun)', pr.parHeure.map((h) => `${(+h.h + 1) % 24}h:${h.pointe}`).join(' ')); }
     l.push('', 'AUDIENCE');
-    if (etat.debut) ligne('Téléphones depuis le début', etat.debut.appareils);
-    ligne('Nouveaux téléphones sur la période', total((c) => c === 'nouvel-appareil'));
-    ligne('Actifs aujourd\'hui (jour UTC)', actifsParJour[aujourdhui] || 0); ligne('Actifs hier', actifsParJour[hier] || 0); ligne('Retours (téléphone qui revient un autre jour)', total((c) => c === 'appareil-revenu')); ligne('Reprises appuyées depuis l\'accueil', total((c) => c.startsWith('reprendre:'))); ligne('Record d\'actifs en un jour', Math.max(0, ...valeursActifs)); ligne('Actifs par jour (moyenne)', moyenneActifs);
-    ligne('Décisions pour Jésus', decisions); ligne('Retours à Jésus', total((c) => c.startsWith('retour:')));
-    ligne('Sujets de prière priés', total((c) => c === 'sujet-prie')); ligne('Demandes de prière envoyées', total((c) => c === 'demande-priere'));
-    ligne('Enseignements ouverts', total((c) => c.startsWith('enseignement:'))); ligne('Enseignements terminés', parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0);
-    if (su) { l.push('', 'SUIVI DES NOUVEAUX CONVERTIS'); ligne('Suivis créés', su.crees); ligne('Convertis reliés', su.rejoints); ligne('Nouveaux suivis (7 j)', su.nouveaux7); ligne('Suivis actifs (14 j)', su.actifs14); ligne('Suivis endormis (30 j)', su.endormis); ligne('Codes jamais utilisés (3 j+)', su.attenteCode); ligne('Rendez-vous à venir', su.rdvAVenir); ligne('Thèmes du carnet remplis', su.carnets); }
+    ligne('Téléphones différents depuis le début', telTotal + (debutTel ? ` (au moins : le comptage exact par téléphone a commencé le ${debutTel})` : ''));
+    ligne('Nouveaux téléphones sur la période', total((c) => c === 'nouvel-appareil') + (debutTel ? ` (chiffre trop bas avant le ${debutTel})` : ''));
+    ligne('Personnes actives aujourd\'hui (depuis 1 h du matin, heure du Cameroun)', actifsParJour[aujourdhui] || 0); ligne('Personnes actives hier (de 1 h à 1 h, heure du Cameroun)', actifsParJour[hier] || 0);
+    ligne('Record de personnes actives en un jour', Math.max(0, ...valeursActifs)); ligne(`Personnes actives par jour (moyenne sur ${nbJours} jour${nbJours > 1 ? 's' : ''})`, moyenneActifs);
+    ligne('Visites de retour (un téléphone revient un autre jour ; compté une fois par jour)', total((c) => c === 'appareil-revenu'));
+    if (pu?.revenus != null) ligne('Téléphones revenus au moins un autre jour' + (debutTel ? ` (depuis le ${debutTel})` : ''), pu.revenus);
+    ligne('Accueil : « Reprendre » appuyé', total((c) => c.startsWith('reprendre:')));
+    ligne('Décisions pour Jésus (« J\'ai prié pour recevoir Jésus »)', decisions); ligne('Retours à Jésus (« Reviens à ton premier amour »)', totalType('retour'));
+    ligne('Sujets de prière cochés « prié »', total((c) => c === 'sujet-prie')); ligne('Demandes de prière envoyées', total((c) => c === 'demande-priere'));
+    ligne('Enseignements ouverts (chaque ouverture compte)', total((c) => c.startsWith('enseignement:'))); ligne('Enseignements terminés', parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0);
+    if (decisions) { l.push('', 'D\'OÙ VIENNENT LES DÉCISIONS'); for (const [k, n] of parCle('decision')) ligne(k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k), n); }
+    if (su) { l.push('', 'SUIVI DES NOUVEAUX CONVERTIS (comptés sur le serveur, exacts)'); ligne('Suivis créés par des bergers', su.crees); ligne('Convertis reliés à leur berger', su.rejoints); ligne('Nouveaux suivis (7 j)', su.nouveaux7); ligne('Suivis actifs (14 j)', su.actifs14); ligne('Suivis endormis (rien depuis 30 j)', su.endormis); ligne('Codes jamais utilisés (plus de 3 j)', su.attenteCode); ligne('Rendez-vous à venir', su.rdvAVenir); ligne('Thèmes du carnet envoyés au berger (au moins une réponse)', su.carnets); }
     const ct = parCle('commence');
     if (ct.length) { l.push('', 'COMMENCER ET FINIR'); for (const [k, n] of ct) { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; ligne(NOMS_ACTIVITE[k] || k, `${f} terminés sur ${n} commencés (${Math.round((f / n) * 100)} %)`); } }
-    if (pr?.uniques) { l.push('', 'PERSONNES DIFFÉRENTES (un téléphone = une personne)'); ligne('En ce moment', pr.uniques.maintenant); ligne('24 dernières heures', pr.uniques.h24); ligne('7 derniers jours', pr.uniques.j7); ligne('30 derniers jours', pr.uniques.j30); ligne('Depuis le début du comptage par téléphone', pr.uniques.tous); }
-    if (parCle('rubrique').length) { l.push('', 'RUBRIQUES LES PLUS OUVERTES'); for (const [k, n] of parCle('rubrique').slice(0, 25)) ligne(nomRubrique(k), n); }
-    l.push('', 'OÙ VONT LES UTILISATEURS (ouvertures)'); for (const [k, n] of sections) ligne(SECTIONS[k], n);
-    for (const [t, libelle, liste] of TYPES) { const x = parType(t, liste); if (!x.length) continue; l.push('', libelle.toUpperCase()); for (const [k, n] of x.slice(0, 15)) ligne(t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % atteint' : nomDe(liste, k), n); }
+    if (pu) { l.push('', 'PERSONNES DIFFÉRENTES (un téléphone = une personne' + (debutTel ? `, comptées depuis le ${debutTel}` : '') + ')'); ligne('En ce moment', pu.maintenant); ligne('24 dernières heures', pu.h24); ligne('7 derniers jours', pu.j7); ligne('30 derniers jours', pu.j30); ligne('Depuis le début de ce comptage', pu.tous); }
+    if (parCle('rubrique').length) { l.push('', 'PAGES LES PLUS OUVERTES'); for (const [k, n] of parCle('rubrique').slice(0, 30)) ligne(nomRubrique(k), n); }
+    l.push('', 'OÙ VONT LES UTILISATEURS (ouvertures de chaque partie)'); for (const [k, n] of sections) ligne(SECTIONS[k], n);
+    for (const [t, libelle, liste] of TYPES) { const x = parType(t, liste); if (!x.length) continue; l.push('', libelle.toUpperCase()); for (const [k, n] of x.slice(0, 15)) ligne(nomLigne(t, liste, k), n); }
+    if (autres.length) { l.push('', 'AUTRES ACTIONS DANS L\'APPLICATION'); for (const [t, nom, f, n] of autres) { ligne(nom, n); if (f) for (const [k, m] of parCle(t).slice(0, 8)) l.push(`   · ${f(k)} : ${m}`); } }
     l.push('', 'DEMANDES DE PRIÈRE : ' + (etat.requetes || []).filter((r) => !r.lu).length + ' nouvelle(s) sur ' + (etat.requetes || []).length + ' (contenu non inclus dans ce rapport)');
     return l.join('\n');
   };
@@ -149,7 +186,7 @@ export function Admin() {
       <div class="segments admin-onglets" role="group" aria-label="Rubriques de l'administration">
         {[['publier', 'Publier'], ['demandes', 'Demandes' + (nouvelles ? ' (' + nouvelles + ')' : '')], ['chiffres', 'Chiffres'], ['plus', 'Plus']].map(([k, t]) => <button aria-pressed={onglet === k} onClick={() => changerOnglet(k)}>{t}</button>)}
       </div>
-      <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(Math.max(actifsParJour[aujourdhui] || 0, etat.presence?.uniquesParJour?.find((x) => x.jour === aujourdhui)?.n || 0, etat.presence?.uniques?.maintenant || 0))}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>
+      <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(actifsParJour[aujourdhui] || 0)}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>
       {onglet === 'publier' && <Publier mdp={mdp} />}
       {onglet === 'demandes' && <Requetes liste={etat.requetes} mdp={mdp} recharger={() => charger()} />}
       {onglet === 'plus' && <>
@@ -179,11 +216,12 @@ export function Admin() {
         {etat.presence.parHeure.length > 0 && <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>}
       </section>}
       {etat.debut && <section class="carte bloc"><h3>Depuis le début</h3>
-        <p class="admin__ligne"><span>Téléphones qui ont ouvert Yeshaya</span><b>{nombre(etat.debut.appareils)}</b></p>
+        <p class="admin__ligne"><span>Téléphones différents qui ont ouvert Yeshaya (au moins)</span><b>{nombre(telTotal)}</b></p>
+        {debutTel && <p class="ligne__desc">Comptage exact par téléphone depuis le {debutTel} : {nombre(pu?.tous || 0)}. L'ancien compteur, envoyé par les téléphones, n'en avait reçu que {nombre(etat.debut.appareils)} : une partie de ses envois se perdaient.</p>}
         {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
       </section>}
-      {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Rubriques les plus ouvertes</h3>
-        {parCle('rubrique').slice(0, 25).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
+      {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Pages les plus ouvertes</h3>
+        {parCle('rubrique').slice(0, 30).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
       <Historique mdp={mdp} nomCompteur={nomCompteur} />
       <div class="admin__actions carte bloc">
         <h3>Envoyer ce rapport</h3>
@@ -196,16 +234,17 @@ export function Admin() {
       </div>
       <div class="admin__chiffres">
         <div class="carte"><b>{nombre(total((c) => c === 'nouvel-appareil'))}</b><span>nouveaux téléphones sur la période</span></div>
-        <div class="carte"><b>{nombre(Math.max(actifsParJour[aujourdhui] || 0, etat.presence?.uniquesParJour?.find((x) => x.jour === aujourdhui)?.n || 0, etat.presence?.uniques?.maintenant || 0))}</b><span>personnes actives aujourd'hui (depuis minuit UTC)</span></div>
+        <div class="carte"><b>{nombre(actifsParJour[aujourdhui] || 0)}</b><span>personnes actives aujourd'hui (depuis 1 h du matin, heure du Cameroun)</span></div>
         <div class="carte"><b>{nombre(actifsParJour[hier] || 0)}</b><span>personnes actives hier</span></div>
-        <div class="carte"><b>{nombre(total((c) => c === 'appareil-revenu'))}</b><span>retours : un téléphone qui revient un autre jour</span></div>
+        <div class="carte"><b>{nombre(total((c) => c === 'appareil-revenu'))}</b><span>visites de retour (un téléphone revient un autre jour, compté une fois par jour)</span></div>
+        {pu?.revenus != null && <div class="carte"><b>{nombre(pu.revenus)}</b><span>téléphones revenus au moins un autre jour{debutTel ? ' (depuis le ' + debutTel + ')' : ''}</span></div>}
         <div class="carte"><b>{nombre(Math.max(0, ...valeursActifs))}</b><span>record de personnes actives en un jour</span></div>
-        <div class="carte"><b>{nombre(moyenneActifs)}</b><span>personnes actives par jour (moyenne)</span></div>
-        <div class="carte"><b>{nombre(decisions)}</b><span>ont dit avoir donné leur vie à Jésus</span></div>
-        <div class="carte"><b>{nombre(total((c) => c.startsWith('retour:')))}</b><span>ont prié pour revenir à Jésus</span></div>
-        <div class="carte"><b>{nombre(total((c) => c === 'sujet-prie'))}</b><span>sujets de prière priés</span></div>
+        <div class="carte"><b>{nombre(moyenneActifs)}</b><span>personnes actives par jour (moyenne sur {nbJours} jours)</span></div>
+        <div class="carte"><b>{nombre(decisions)}</b><span>décisions pour Jésus (« J'ai prié pour recevoir Jésus »)</span></div>
+        <div class="carte"><b>{nombre(total((c) => c.startsWith('retour:')))}</b><span>retours à Jésus (« Reviens à ton premier amour »)</span></div>
+        <div class="carte"><b>{nombre(total((c) => c === 'sujet-prie'))}</b><span>sujets de prière cochés « prié »</span></div>
         <div class="carte"><b>{nombre(total((c) => c === 'demande-priere'))}</b><span>demandes de prière envoyées</span></div>
-        <div class="carte"><b>{nombre(total((c) => c.startsWith('enseignement:')))}</b><span>enseignements ouverts</span></div>
+        <div class="carte"><b>{nombre(total((c) => c.startsWith('enseignement:')))}</b><span>enseignements ouverts (chaque ouverture compte)</span></div>
         <div class="carte"><b>{nombre(parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0)}</b><span>enseignements terminés</span></div>
       </div>
       {etat.suivi && <section class="carte bloc"><h3>Suivi des nouveaux convertis</h3>
@@ -218,14 +257,14 @@ export function Admin() {
           <div class="carte"><b>{nombre(etat.suivi.endormis)}</b><span>suivis endormis (rien depuis 30 jours)</span></div>
           <div class="carte"><b>{nombre(etat.suivi.attenteCode)}</b><span>codes jamais utilisés (plus de 3 jours)</span></div>
           <div class="carte"><b>{nombre(etat.suivi.rdvAVenir)}</b><span>rendez-vous à venir</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.carnets)}</b><span>pas du carnet remplis par les convertis</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.carnets)}</b><span>thèmes du carnet envoyés au berger (au moins une réponse)</span></div>
         </div></section>}
       {parCle('commence').length > 0 && <section class="carte bloc"><h3>Commencer et finir</h3>
         <p class="ligne__desc">Combien de personnes vont jusqu'au bout de ce qu'elles commencent. Un taux bas veut dire que la rubrique est trop longue, trop lourde, ou pas assez fluide.</p>
         {parCle('commence').map(([k, n]) => { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; return <p class="admin__ligne"><span>{NOMS_ACTIVITE[k] || k}</span><b>{nombre(f)} sur {nombre(n)} · {Math.round((f / n) * 100)} %</b></p>; })}
       </section>}
       {decisions > 0 && <section class="carte bloc"><h3>D'où viennent les décisions</h3>
-        {parCle('decision').map(([k, n]) => <p class="admin__ligne"><span>{k === 'parcours' ? 'Parcours Nouveau converti' : k === 'app' ? 'Autre' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES], k)}</span><b>{n}</b></p>)}</section>}
+        {parCle('decision').map(([k, n]) => <p class="admin__ligne"><span>{k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k)}</span><b>{n}</b></p>)}</section>}
       <section class="carte bloc"><h3>Où vont les utilisateurs</h3>
         {sections.map(([k, n]) => <div class="admin__barre"><span>{SECTIONS[k]}</span><i style={{ width: (n / maxSection) * 100 + '%' }} /><b>{nombre(n)}</b></div>)}
         {!sections.length && <p class="ligne__desc">Pas encore de données.</p>}
@@ -233,7 +272,9 @@ export function Admin() {
       {jourListe.length > 1 && <section class="carte bloc"><h3>Jour par jour</h3><p class="ligne__desc">Barre : ouvertures de l'application · point doré : décisions</p>
         <div class="admin__jours">{jourListe.map(([j, o]) => <span title={`${j} : ${o.v} ouvertures, ${o.d} décisions`} style={{ height: Math.max(4, (o.v / maxJour) * 100) + '%' }}>{o.d > 0 && <em />}</span>)}</div></section>}
       {TYPES.map(([t, libelle, liste]) => { const l = t.startsWith('etape-') ? parCle(t).sort((a, b) => +a[0].slice(2) - +b[0].slice(2)) : parType(t, liste); return l.length > 0 && (
-        <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % du parcours atteint' : nomDe(liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
+        <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{nomLigne(t, liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
+      {autres.length > 0 && <section class="carte bloc"><h3>Autres actions dans l'application</h3>
+        {autres.map(([t, nom, f, n]) => <><p class="admin__ligne"><span>{nom}</span><b>{nombre(n)}</b></p>{f && parCle(t).slice(0, 8).map(([x, m]) => <p class="admin__ligne" style="padding-left:14px;opacity:.8"><span>· {f(x)}</span><b>{nombre(m)}</b></p>)}</>)}</section>}
       </>}
       {onglet !== 'publier' && <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => charger()}><Icone nom="rejouer" taille={18} /> Actualiser</button>}
     </div>

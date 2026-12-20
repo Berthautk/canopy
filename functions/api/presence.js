@@ -58,6 +58,9 @@ export async function presenceDuMoment(db, maintenant = new Date()) {
   const nb = async (ms) => (await un('SELECT COUNT(*) AS n FROM appareils WHERE derniere >= ?', depuisIso(ms))).n || 0;
   const [ici, h24, j7, j30] = [await nb(3 * 6e4), await nb(864e5), await nb(7 * 864e5), await nb(30 * 864e5)];
   const { tous } = await un('SELECT COUNT(*) AS tous FROM appareils');
+  // Téléphones vus au moins deux jours différents (ils sont revenus), et date du premier téléphone compté.
+  const { revenus } = await un('SELECT COUNT(*) AS revenus FROM (SELECT h FROM appareils_jours GROUP BY h HAVING COUNT(*) > 1)');
+  const { debutTel } = await un('SELECT MIN(premiere) AS debutTel FROM appareils');
   const { results: parJour } = await db.prepare('SELECT jour, COUNT(*) AS n FROM appareils_jours WHERE jour >= ? GROUP BY jour ORDER BY jour').bind(depuisIso(30 * 864e5).slice(0, 10)).all();
-  return { enLigne: Math.max(m || 0, ici), uniques: { maintenant: ici, h24, j7, j30, tous: tous || 0 }, uniquesParJour: parJour || [], pointeAujourdhui: pointe || 0, minutesAujourdhui: total || 0, parHeure: results || [], depuis: depuis || null, maintenant: maintenant.toISOString() };
+  return { enLigne: Math.max(m || 0, ici), uniques: { maintenant: ici, h24, j7, j30, tous: tous || 0, revenus: revenus || 0 }, debutTelephones: debutTel || null, uniquesParJour: parJour || [], pointeAujourdhui: pointe || 0, minutesAujourdhui: total || 0, parHeure: results || [], depuis: depuis || null, maintenant: maintenant.toISOString() };
 }
