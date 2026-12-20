@@ -169,52 +169,48 @@ export function Enseignements() {
       </section>
 
       {trouves ? <>
+        <a class="cat-retour" href="#/grandir/enseignements"><Icone nom="retour" taille={18} /> Tous les enseignements</a>
         {theme && mot.length < 2 && <h2 class="titre-section en-titre">{theme[2]}</h2>}
         <p class="ligne__desc" style="margin:10px 4px">{trouves.length} enseignement{trouves.length > 1 ? 's' : ''} trouvé{trouves.length > 1 ? 's' : ''}</p>
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
       </> : <>
 
-      <div class="bb-entete"><h2 class="titre-section en-titre">Parcours de formation</h2><a href="#/grandir/tous">Voir tout ›</a></div>
-      <div class="niveaux" aria-label="Niveaux">
-        {NIVEAUX.map((n, i) => (
-          <a class={'niveau-onglet niveau-onglet--' + i} href={'#/grandir/niveau/' + n.id}>
-            <img src={PHOTOS_NIVEAUX[i]} alt="" loading="lazy" />
-            <b>{n.nom}</b>
-            <small class="niveau-onglet__nb">{suiteDuNiveau(n).length} enseignements</small>
-            <span>{n.sous_titre}</span>
-          </a>
-        ))}
-        <a class="niveau-onglet niveau-onglet--tout" href="#/grandir/tous">
-          <img src={PHOTOS_NIVEAUX[6]} alt="" loading="lazy" />
-          <b>Tout voir</b>
-          <small class="niveau-onglet__nb">{ENSEIGNEMENTS.length} enseignements</small>
-          <span>Par thème, par auteur, ou la liste complète</span>
-        </a>
-      </div>
-
-      <div class="bb-entete"><h2 class="titre-section en-titre">Explorer par thèmes</h2></div>
-      <div class="cat-themes">
-        {THEMES_ENS.map(([id, ic, nom, img]) => (
-          <a class="cat-theme" href={'#/grandir/enseignements?theme=' + id}>
-            <img src={img} alt="" loading="lazy" />
-            <span class="cat-theme__txt"><Icone nom={ic} taille={22} /><b>{nom}</b></span>
-          </a>))}
-      </div>
-
-      <h2 class="titre-section en-titre">Mon parcours en cours</h2>
       <ParcoursEnCours lus={lus} p={p} dernier={dernier} />
 
-      </>}
-      {!trouves && <>
-        <h2 class="titre-section en-titre">Pour aller plus loin</h2>
-        <div class="liste">
-          {SUIVI.map(([lien, photo, t, d]) => (
-            <a class="carte ligne ligne--plus" href={lien}>
-              <img class="ligne__photo" src={photo} alt="" loading="lazy" />
-              <span class="ligne__corps"><span class="ligne__titre" style="display:block">{t}</span><span class="ligne__desc">{d}</span></span>
-              <Icone nom="chevron" taille={20} />
-            </a>))}
-        </div>
+      <section class="mq-liste-bloc" style="margin-top:20px">
+        <h2 class="mq-liste-titre">Les niveaux, dans l'ordre</h2>
+        <p class="ligne__desc" style="margin:0 4px">Commence par le premier. Rien n'est verrouillé : tu peux ouvrir celui que tu veux.</p>
+        <ul class="mq-liste">
+          {NIVEAUX.map((n, i) => {
+            const suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;
+            return (
+              <li><a href={'#/grandir/niveau/' + n.id}>
+                <span class="mq-liste__rang" aria-hidden="true">{i + 1}</span>
+                <img class="mq-liste__img" src={PHOTOS_NIVEAUX[i]} alt="" width="56" height="56" loading="lazy" />
+                <span class="mq-liste__txt"><b>{n.nom}</b><small>{n.sous_titre}</small><small>{suite.length} enseignements{faits ? ` · ${faits} lu${faits > 1 ? 's' : ''}` : ''}</small></span>
+                <Icone nom="chevron" taille={18} />
+              </a></li>);
+          })}
+        </ul>
+      </section>
+
+      <section class="mq-liste-bloc" style="margin-top:20px">
+        <h2 class="mq-liste-titre">Ou choisis un sujet</h2>
+        <ul class="mq-liste">
+          {THEMES_ENS.map(([id, , nom, img, re]) => (
+            <li><a href={'#/grandir/enseignements?theme=' + id}>
+              <img class="mq-liste__img" src={img} alt="" width="56" height="56" loading="lazy" />
+              <span class="mq-liste__txt"><b>{nom}</b><small>{ENSEIGNEMENTS.filter((e) => dansTheme(e, re)).length} enseignements</small></span>
+              <Icone nom="chevron" taille={18} />
+            </a></li>))}
+          <li><a href="#/grandir/tous">
+            <img class="mq-liste__img" src={PHOTOS_NIVEAUX[6]} alt="" width="56" height="56" loading="lazy" />
+            <span class="mq-liste__txt"><b>Tous les enseignements</b><small>La liste complète ({ENSEIGNEMENTS.length}), par auteur ou par thème</small></span>
+            <Icone nom="chevron" taille={18} />
+          </a></li>
+        </ul>
+      </section>
+
       </>}
     </div>
   );
@@ -281,10 +277,11 @@ function LigneEns({ x, lu, suivant }) {
   const detail = x.type === 'ens' || !ORIGINE_ENS[x.type] ? `${piste ? 'À écouter' : 'À lire ou écouter'}${e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : ''}` : `${ORIGINE_ENS[x.type]}${x.n ? ' ' + x.n : ''}`;
   return (
     <a class={'carte ligne ens-ligne' + (lu ? ' ens-ligne--lu' : '') + (suivant ? ' ens-ligne--suivant' : '')} href={lienDe(x)}>
-      <span class="ens-ligne__num">{lu ? <Icone nom="verifie" taille={15} /> : null}<b>ENS{x.num}</b></span>
+      <span class="ens-ligne__num" aria-hidden="true">{lu ? <Icone nom="verifie" taille={16} /> : <b>{x.num}</b>}</span>
       <span class="ligne__corps">
         <span class="ligne__titre" style="display:block">{x.titre}</span>
-        <span class="ligne__desc">{detail}{suivant ? ' · à faire maintenant' : ''}</span>
+        <span class="ligne__desc">{detail}</span>
+        {suivant && <span class="pastille pastille--or pastille--mini" style="margin-top:4px;justify-self:start">À faire maintenant</span>}
       </span>
       <Icone nom="chevron" taille={20} />
     </a>
@@ -312,7 +309,7 @@ export function NiveauEnseignements({ id }) {
       </header>
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;
-        const lusIci = l.filter((x) => estFait(x, lus, p)).length, est = (ouverte ?? (prochain ? prochain.etape ?? 0 : -1)) === ei;
+        const lusIci = l.filter((x) => estFait(x, lus, p)).length, est = ouverte === ei;
         // Pas d'étapes nommées : la liste s'affiche telle quelle.
         if (!et.titre) return <div class="liste" style="margin-top:12px">{l.map((x) => <LigneEns x={x} lu={estFait(x, lus, p)} suivant={prochain?.id === x.id} />)}</div>;
         return (
@@ -339,9 +336,6 @@ export function NiveauEnseignements({ id }) {
 
 // Écran 6 : Grandir. On ne voit que les blocs (Fondations, Maturité 1, 2…) ; chaque enseignement se cache derrière son bloc.
 // En bas : le suivi des nouveaux convertis, les outils du disciple, le parcours de 90 jours.
-const SUIVI = [
-  ['#/accompagner', '/assets/photos/grandir-accompagnement.webp', 'Accompagner', "Suivi à deux : un thème par semaine, carnet, bilan de vie, rendez-vous."],
-];
 export function Grandir() {
   const { lus, dernier, dernierLe } = useSignal(lectures), p = useSignal(parcours);
   const [q, setQ] = useState('');
@@ -381,15 +375,6 @@ export function Grandir() {
       <p class="ligne__desc" style="margin:-6px 4px 10px">Touche un niveau pour voir ses enseignements, dans l'ordre. Les niveaux montent comme des marches ; rien n'est verrouillé.</p>
       <div class="liste">{NIVEAUX.map((n, i) => <CarteNiveau n={n} i={i} lus={lus} p={p} />)}</div>
 
-      <h2 class="titre-section">Pour aller plus loin</h2>
-      <div class="liste">
-        {SUIVI.map(([lien, photo, t, d]) => (
-          <a class="carte ligne ligne--plus" href={lien}>
-            <img class="ligne__photo" src={photo} alt="" loading="lazy" />
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{t}</span><span class="ligne__desc">{d}</span></span>
-            <Icone nom="chevron" taille={20} />
-          </a>))}
-      </div>
     </div>
   );
 }
