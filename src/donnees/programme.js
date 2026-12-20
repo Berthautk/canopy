@@ -82,14 +82,15 @@ export function etatSemaine(l) {
 export function tachesDuJour(l, fiche, date = new Date()) {
   const { jours } = etatSemaine(l);
   const v = volumeDuPas(l.pas);
-  const c = fiche ? conseilsSemaine(fiche, { fini: false, partie: -1 }) : null;
+  const s = l.semaine && l.semaine.pas === l.pas ? l.semaine : { fini: true, partie: -1 };
+  const c = fiche ? conseilsSemaine(fiche, s) : null;
   const t = [];
   const lect = c?.lecture?.jours || [];
   if (lect.length) { const r = lect[jours % lect.length]; t.push({ cat: 'parole', titre: 'Lire la Parole', texte: r, lien: '#/bible/lire/' + refLien(r) }); }
   else t.push({ cat: 'parole', titre: 'Lire la Parole', texte: 'Lis un chapitre de ta Bible, lentement.', lien: '#/bible' });
   if (c?.verset) t.push({ cat: 'verset', titre: 'Mon verset à apprendre', texte: c.verset, lien: null });
-  t.push({ cat: 'priere', titre: 'Prier', texte: fiche ? `Prends un moment pour prier. Demande à Dieu de t'aider à vivre le thème « ${fiche.titre} ».` : 'Prends un moment pour prier et parler à Dieu.', lien: '#/priere' });
-  const lecons = c?.lecons || [];
+  t.push({ cat: 'priere', titre: 'Prier', texte: 'La prière du jour : prier comme Paul, avec des mots simples.', lien: '#/priere/jour/aujourdhui' });
+  const lecons = [...(c?.lecons || []), ...(c?.autres || [])];
   if (lecons.length) { const x = lecons[jours % lecons.length]; t.push({ cat: 'enseignement', titre: 'Écouter ou lire un enseignement', texte: x.titre, lien: x.lien }); }
   const liste = PROCHAIN[v] || PROCHAIN[1];
   t.push({ cat: 'prochain', titre: 'Pour mon prochain', texte: liste[(jours + date.getDate()) % liste.length], lien: null });

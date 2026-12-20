@@ -37,7 +37,7 @@ const PAGES = {
   evangeliser: { methodes: 'Évangéliser : méthodes faciles', rubrique: 'Évangéliser : une rubrique (Annoncer l\'Évangile, Conversations, Questions difficiles…)',
     outil: 'Annoncer l\'Évangile : une méthode', article: 'Évangéliser : un article', approche: 'Selon sa religion : une approche', dialogue: 'Conversations : un dialogue',
     conversation: 'Conversations : une conversation guidée', temoignage: 'Mon témoignage en 3 minutes', message: 'Évangéliser : message à écouter' },
-  accompagner: { suivi: 'Suivi : « Qui es-tu ? »', pas: 'Suivi : un thème (carnet du converti ou fiche du berger)', disciple: 'Suivi : Ma semaine (nouveau converti)',
+  accompagner: { suivi: 'Suivi : « Qui es-tu ? »', pas: 'Suivi : un thème (carnet du converti ou fiche du berger)', disciple: 'Suivi : Mon programme (nouveau converti)',
     encadreur: 'Suivi : Mes disciples (berger)', disciples: 'Suivi : Mes disciples (berger)', formation: 'Suivi : formation du berger', bilan: 'Suivi : synthèse du bilan de vie',
     volumes: 'Suivi : les volumes', orientations: 'Suivi : orientations par domaine', accueil: 'Suivi : rencontre d\'accueil', essai: 'Suivi : fiche d\'essai' },
   disciple: { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' },

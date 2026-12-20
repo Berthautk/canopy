@@ -83,7 +83,6 @@ const RACCOURCIS = [
   ['jeux', 'jeu', 'Jeux', 'jouer'],
   ['ecouter', 'casque', 'Écouter', 'ecouter'],
   ['vaincre', 'drapeau', 'Vaincre en 90 jours', 'orizon'],
-  ['outils', 'cible', 'Outils de disciple', 'disciple'],
   ['plan', 'calendrier', 'Plan Bible 1 an', 'bible/plan'],
   ['meditation', 'ampoule', 'Méditation', 'bible/meditation'],
   ['jeune', 'lune', 'Jeûne', 'priere/jeune'],
@@ -101,7 +100,7 @@ const CLE = 'yeshaya:barre-du-bas';
 // Les quatre onglets sont les mêmes pour tout le monde (on peut s'entraider et s'expliquer plus facilement).
 const barre = signal(DEFAUT);
 // Accueil et Prière n'ont plus de petite barre : tout est sur la page.
-const SANS_PETITE_BARRE = ['accueil', 'priere'];
+const SANS_PETITE_BARRE = ['accueil', 'priere', 'grandir'];
 
 // Mode « concentré » : un écran de prière ou d'enseignement en plein écran cache toute la navigation.
 export const concentre = signal(0);

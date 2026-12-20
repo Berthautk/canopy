@@ -259,7 +259,7 @@ function MaSemaine() {
   const cs = f ? conseilsSemaine(f, s) : null;
   return (
     <div class="page acn acn-semaine">
-      <Haut titre="Ma semaine" retour="accompagner" />
+      <Haut titre="Mon programme" retour="accompagner" />
       <Visuel n="illu-semaine" forme="acn-visuel--bandeau" />
       <section class="acn-rdv">
         <Ic n="calendrier" t={34} />
@@ -271,32 +271,9 @@ function MaSemaine() {
         </span>
       </section>
 
-      {f && f.lecture?.jours?.length > 0 && <section class="acn-groupe">
-        <h3 class="acn-groupe__titre">Chaque jour</h3>
-        {f.lecture.jours.map((j, k) => { const on = !!sem['L' + k], lien = lienRef(j); return (
-          <div class="acn-rang">
-            <span class="acn-chip">{jourCourt(s.quand || l.depuis, k)}</span>
-            {lien ? <a class="acn-rang__texte" href={lien}>{j}{on ? ' · lu' : ''}</a> : <span class="acn-rang__texte">{j}</span>}
-            <button class="acn-rang__coche" aria-pressed={on} aria-label={(on ? 'Lu : ' : 'Marquer comme lu : ') + j} onClick={() => basculer('L' + k)}><Coche on={on} /></button>
-          </div>); })}
-      </section>}
+      <ProgrammeNC />
 
-      <section class="acn-groupe">
-        <h3 class="acn-groupe__titre">Prier chaque jour</h3>
-        <a class="acn-rang" href="#/priere/jour/aujourdhui">
-          <span class="acn-chip"><Icone nom="priere" taille={14} /></span>
-          <span class="acn-rang__texte"><b>La prière du jour</b><small>Prier comme Paul : une courte prière guidée, chaque jour</small></span>
-          <Icone nom="chevron" taille={18} />
-        </a>
-        <div class="acn-jours" role="group" aria-label="Jours où j'ai prié">
-          {Array.from({ length: 7 }, (_, k) => { const on = !!sem['P' + k]; return (
-            <button class={'acn-jour' + (on ? ' acn-jour--fait' : '')} aria-pressed={on} aria-label={(on ? 'Prière faite : ' : 'Marquer la prière faite : ') + jourCourt(s.quand || l.depuis, k)} onClick={() => basculer('P' + k)}>
-              <small>{jourCourt(s.quand || l.depuis, k)}</small>{on ? <Icone nom="verifie" taille={16} /> : <i />}
-            </button>); })}
-        </div>
-      </section>
-
-      {f && <section class="acn-groupe">
+      {f && preparer.length > 0 && <section class="acn-groupe">
         <h3 class="acn-groupe__titre">Pour préparer la rencontre</h3>
         {preparer.map((x) => (
           <a class="acn-rang" href={'#/accompagner/pas/' + p.id}>
@@ -304,17 +281,6 @@ function MaSemaine() {
             <span class="acn-rang__texte"><b>{x.r ? (x.r[0] === x.r[1] ? `Question ${x.r[0]}` : `Questions ${x.r[0]} à ${x.r[1]}`) : x.titre}</b><small>{x.titre}{x.total ? ` · ${x.rep} sur ${x.total} répondues` : ''}</small></span>
             <Coche on={x.total > 0 && x.rep >= x.total} />
           </a>))}
-        {cs?.verset && <div class="acn-rang">
-          <span class="acn-chip"><Icone nom="coeur" taille={14} /></span>
-          <span class="acn-rang__texte"><b>Mon verset à apprendre</b><small><TexteRefs texte={cs.verset} /></small></span>
-          <button class="acn-rang__coche" aria-pressed={!!sem.V} aria-label="Verset appris" onClick={() => basculer('V')}><Coche on={!!sem.V} /></button>
-        </div>}
-        {cs?.lecons.map((x, i) => (
-          <div class="acn-rang">
-            <span class="acn-chip"><Icone nom="grandir" taille={14} /></span>
-            <a class="acn-rang__texte" href={x.lien}><b>{x.titre}</b><small>{x.principal ? 'L\'enseignement de ce thème' : 'Pour aller plus loin'}</small></a>
-            <button class="acn-rang__coche" aria-pressed={!!sem['E' + i]} aria-label={'Fait : ' + x.titre} onClick={() => basculer('E' + i)}><Coche on={!!sem['E' + i]} /></button>
-          </div>))}
       </section>}
       {!f && <p class="acn-note">{etat.chargement ? 'Chargement…' : "Ce thème n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir."}</p>}
 
@@ -331,9 +297,7 @@ function MaSemaine() {
       <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
 
       <details class="acn-plie">
-        <summary>Mes gestes d'aujourd'hui et ma régularité</summary>
-        <ProgrammeNC compact />
-        <Assiduite moi prenom={l.prenom} carnets={carnetsLocaux()} />
+        <summary>Ce que Dieu m'a appris cette semaine</summary>
         <BilanSemaine />
       </details>
       <details class="acn-plie">

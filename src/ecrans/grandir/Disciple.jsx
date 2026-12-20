@@ -11,46 +11,6 @@ import { useSignal } from '../../outils/signal.js';
 import { ecrireReference } from '../../bible/references.js';
 
 // Outils du disciple : défis de 21 jours, verset de la semaine, mes témoignages, ma liste des 5.
-export function Disciple() {
-  const d = useSignal(disciple), j = useSignal(journal), p = useSignal(parcours);
-  const temoignages = j.filter((r) => r.exaucee);
-  return (
-    <div class="page">
-      <div class="chemin-hero"><h2>Mes outils de disciple</h2><p>De petites habitudes, chaque jour, pour grandir avec Jésus.</p></div>
-      {p.decision && p.faits.length < 30 && (
-        <a class="carte ligne" href="#/grandir/nouveau-converti" style="margin-bottom:10px">
-          <span class="ligne__icone"><Icone nom="grandir" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Ton parcours de nouveau converti</span>
-            <span class="ligne__desc">{p.faits.length} jour{p.faits.length > 1 ? 's' : ''} sur 30 · prochaines étapes : église, baptême, premier service</span></span>
-          <Icone nom="chevron" taille={20} />
-        </a>
-      )}
-      <h2 class="titre-section">Défis de 21 jours</h2>
-      <div class="liste">
-        {DEFIS.map((x) => {
-          const f = d.defis[x.id]?.faits.length || 0;
-          return <a class="carte theme" href={'#/disciple/defi/' + x.id}><img src={x.image} alt="" loading="lazy" />
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">{x.titre}</span>
-              <span class="ligne__desc">{f ? `${f} jour${f > 1 ? 's' : ''} sur 21` : x.resume}</span>
-              {f > 0 && <span class="progression progression--fine"><span style={{ width: (f / 21) * 100 + '%' }} /></span>}</span>
-            <Icone nom="chevron" taille={20} /></a>;
-        })}
-      </div>
-      <h2 class="titre-section">Les autres outils</h2>
-      <div class="liste">
-        <a class="carte ligne" href="#/disciple/verset"><span class="ligne__icone"><Icone nom="bible" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Le verset de la semaine</span><span class="ligne__desc">{((n) => n ? `${n} verset${n > 1 ? 's' : ''} appris par cœur` : 'Un verset par semaine, à garder dans ton cœur')(Object.keys(d.versets).length)}</span></span><Icone nom="chevron" taille={20} /></a>
-        <a class="carte ligne" href="#/disciple/temoignages"><span class="ligne__icone"><Icone nom="etoile" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mes témoignages</span><span class="ligne__desc">{temoignages.length ? `${temoignages.length} prière${temoignages.length > 1 ? 's' : ''} exaucée${temoignages.length > 1 ? 's' : ''} à relire les jours de doute` : 'Garde ici les prières exaucées, à relire les jours de doute'}</span></span><Icone nom="chevron" taille={20} /></a>
-        <a class="carte ligne" href="#/disciple/cinq"><span class="ligne__icone"><Icone nom="groupe" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Ma liste des 5</span><span class="ligne__desc">Cinq personnes pour qui prier et à qui parler de Jésus</span></span><Icone nom="chevron" taille={20} /></a>
-        <a class="carte ligne" href="#/equilibre"><span class="ligne__icone"><Icone nom="calendrier" /></span>
-          <span class="ligne__corps"><span class="ligne__titre" style="display:block">Mon équilibre avec Dieu</span><span class="ligne__desc">Mon rythme, mes rappels et mes courbes</span></span><Icone nom="chevron" taille={20} /></a>
-      </div>
-    </div>
-  );
-}
-
 export function DefiJour({ id }) {
   const x = DEFIS.find((y) => y.id === id), d = useSignal(disciple);
   const [vu, setVu] = useState(null);

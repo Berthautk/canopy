@@ -28,7 +28,22 @@ export function conseilsSemaine(fiche, s) {
     lie && { titre: lie.titre, lien: '#/grandir/enseignement/' + lie.id, minutes: lie.lecture_minutes, principal: true },
     ...(PLUS[fiche.id] || []).map(resoudre),
   ].filter(Boolean);
-  return { restantes, lecons, lecture: fiche.lecture, verset: fiche.verset_memoire };
+  // D'autres enseignements du même thème : pour changer chaque jour sans revenir sur ce qui est fait.
+  const memes = lie ? ENSEIGNEMENTS.filter((e) => e.theme === lie.theme && e.id !== lie.id && !lecons.some((x) => x.lien.endsWith(e.id))).sort((a, b) => a.id.localeCompare(b.id)) : [];
+  const autres = memes.map((e) => ({ titre: e.titre, lien: '#/grandir/enseignement/' + e.id, minutes: e.lecture_minutes }));
+  return { restantes, lecons, autres, lecture: lectureRestante(fiche, s), verset: fiche.verset_memoire };
+}
+
+// « Jacques 1:13-15 » → « Jacques 1 » : on lit un chapitre par jour.
+const chapitre = (r) => { const m = /^(.+?\s\d+)(?:\s*[:,\-].*|\s+à\s.*)?$/.exec(r.trim()); return m ? m[1] : r.trim(); };
+
+// La lecture de la semaine. Si le berger et le disciple ont déjà vu une partie de la fiche ensemble,
+// le disciple ne relit pas ce qu'il connaît : il lit les chapitres cités dans les parties qui restent.
+function lectureRestante(fiche, s) {
+  if (s.fini) return fiche.lecture;
+  const refs = fiche.parties.slice((s.partie ?? -1) + 1).flatMap((p) => p.elements.flatMap((e) => e.refs || []));
+  const jours = [...new Set(refs.map(chapitre))].slice(0, 7);
+  return jours.length ? { titre: 'Cette semaine, lis un chapitre par jour : la suite du thème', conseil: fiche.lecture?.conseil, jours } : fiche.lecture;
 }
 
 // Le message à envoyer au disciple (utile s'il travaille sur papier).
