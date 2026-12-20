@@ -1006,3 +1006,7 @@
 .en-objectifs ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
 .en-objectifs li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.4; }
 .en-objectifs li svg { flex: none; margin-top: 3px; color: var(--mq-vert, #0F766E); }
+/* Résumé de l'enseignement : la liste de ce qu'on va apprendre, identique partout */
+.en-objectifs__liste { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+.en-objectifs__liste li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.4; }
+.en-objectifs__liste li svg { flex: none; margin-top: 3px; color: var(--mq-vert, #0F766E); }

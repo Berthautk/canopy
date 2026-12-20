@@ -10,7 +10,7 @@ import { PileCartes } from '../../composants/PileCartes.jsx';
 import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
 import { NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans, lienDe } from '../../donnees/contenu.js';
 import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
-import { Questions, AvantLecture, EnteteEns, seriesSuivies, basculerSerie } from './EnseignementEcrit.jsx';
+import { Questions, AvantLecture, EnteteEns, Decision, seriesSuivies, basculerSerie } from './EnseignementEcrit.jsx';
 import { partager } from '../../outils/partage.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
@@ -195,13 +195,14 @@ function Etape({ cfg, id, n, faits, decision }) {
           <button role="tab" aria-selected={onglet === k} class={onglet === k ? 'on' : ''} onClick={() => setOnglet(k)}><Icone nom={ic} taille={20} /> {t}</button>))}
       </div>
       {onglet === 'contenu' && <div class="en-contenu">
-        {j.objectifs?.length > 0 && <section class="en-objectifs">
-          <h2 class="en-titre">{cfg.unite === 'Jour' && !place ? "Aujourd'hui, tu vas découvrir" : 'Dans cet enseignement'}</h2>
-          <ul>{j.objectifs.map((x) => <li><Icone nom="verifie" taille={18} /><span>{x}</span></li>)}</ul></section>}
+        {j.objectifs?.length > 0 && <div class="en-resume-bloc"><div>
+          <h2 class="en-titre">Résumé de l'enseignement</h2>
+          <ul class="en-objectifs__liste">{j.objectifs.map((x) => <li><Icone nom="verifie" taille={18} /><span>{x}</span></li>)}</ul></div></div>}
         {j.memoriser && <CarteCitation reference={j.memoriser} />}
         {points.length > 0 && <><h2 class="en-titre">Points clés</h2>
           <ol class="en-points">{points.map((x, i) => <li><button onClick={() => { setLecture({ partie: x.point || i + 1, voix: voixChoisie }); }}><span class="en-points__num">{i + 1}</span><span>{String(x.texte).replace(/^\d+\.\s*/, '')}</span><Icone nom="chevron" taille={18} /></button></li>)}</ol></>}
-        {!fait && <AvantLecture questions={j.quiz?.length} pl={pl} />}
+        {j.pratique && <Decision e={{ id: vid, decision: j.pratique }} />}
+        {!fait && <AvantLecture questions={j.quiz?.length} pl={pl} retour={!pl ? <button class="avant-lecture__retour" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button> : null} />}
       </div>}
       {onglet === 'notes' && <div class="en-contenu">
         <label class="ps-note__label" for="en-note">Mes notes pour cet enseignement</label>
@@ -217,16 +218,15 @@ function Etape({ cfg, id, n, faits, decision }) {
         {!piste && !pl && <p class="ps-vide">Pas de ressource pour cet enseignement.</p>}
       </div>}
       {j.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      {!fait && !pl && <AvantLecture questions={j.quiz?.length} retour={<button class="avant-lecture__retour" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button>} />}
       {fait && <div id="apres-lecture">
         {j.quiz?.length > 0 && <Questions e={{ id: j.id, questions: j.quiz }} />}
-        {j.pratique && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="cible" /></span> {cfg.unite === 'Jour' ? 'À vivre aujourd\'hui' : 'À vivre cette semaine'}</h3><p><TexteRefs texte={j.pratique} /></p></section>}
         {j.partage && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="coeur" /></span> Parles-en</h3><p>{j.partage}</p></section>}
         {j.decision && (decision
           ? <p class="hors-ligne-ok" style="justify-content:center;margin-top:12px"><Icone nom="verifie" taille={18} /> Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>
           : <button class="bouton bouton--plein" style="width:100%;margin-top:12px" onClick={() => { noterDecision('parcours'); notifier('Bienvenue dans la famille de Dieu !'); }}>
               <Icone nom="coeur" taille={18} /> J'ai donné ma vie à Jésus</button>)}
         <section class="carte bloc suite-ens">
+          {place && <p class="ligne__desc" style="margin-top:0">Enseignement {place.suite[place.i].num} sur {place.suite.length} · {place.niveau.nom}{place.niveau.etapes[place.suite[place.i].etape]?.titre ? ' · ' + place.niveau.etapes[place.suite[place.i].etape].titre : ''}</p>}
           {fait ? <p class="hors-ligne-ok" style="justify-content:center;margin:0 0 10px"><Icone nom="verifie" taille={18} /> {place || cfg.unite === 'Leçon' ? 'Enseignement terminé' : 'Jour terminé'}</p>
             : <button class="bouton bouton--or" style="width:100%;margin-bottom:8px" onClick={terminer}><Icone nom="verifie" taille={18} /> J'ai terminé {cfg.unite === 'Leçon' ? 'cet enseignement' : 'ce jour'}</button>}
           {suivante && (fait
@@ -237,10 +237,11 @@ function Etape({ cfg, id, n, faits, decision }) {
           {apres && <a class={fait ? 'mq-bouton' : 'bouton bouton--contour'} style="width:100%;height:auto;min-height:56px;padding:12px 18px;line-height:1.25;white-space:normal;text-align:center" href={lienDe(apres)} onClick={() => { if (!fait) terminerJour(n, cfg.cle); }}>Enseignement suivant : {apres.titre} <Icone nom="chevron" taille={18} /></a>}
           {!place && !suivante && cfg.suite && fait && <a class="bouton bouton--or" style="width:100%" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
           {place
-            ? <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => retourVers('grandir/niveau/' + place.niveau.id)}>Revenir à {place.niveau.nom}</button>
+            ? <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => retourVers('grandir/niveau/' + place.niveau.id)}>Voir tous les enseignements de {place.niveau.nom}</button>
             : <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button>}
         </section>
       </div>}
+      {fait && <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={partagerEns}><Icone nom="partager" taille={18} /> Partager cet enseignement</button>}
       {j.inspiration && <p class="source-mention">{j.inspiration}</p>}
       {pile && <PileCartes etiquette={'Avant de lire : ' + j.titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
         terminer={() => { setPile(false); setLecture({ partie: 0, voix: voixChoisie, depuisDebut: true }); }}

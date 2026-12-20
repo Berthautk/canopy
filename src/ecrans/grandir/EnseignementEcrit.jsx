@@ -93,7 +93,7 @@ export function EnteteEns({ partage, menu }) {
 }
 
 // Carte « Ma décision aujourd'hui » : une décision concrète, écrite pour chaque enseignement, et « Je m'engage ».
-function Decision({ e }) {
+export function Decision({ e }) {
   const [quand, setQuand] = useState(() => engagements()[e.id] || null);
   const engager = () => {
     const l = engagements(), d = new Date().toISOString().slice(0, 10);
@@ -120,6 +120,7 @@ function Decision({ e }) {
 // Avant la lecture, la page reste légère : les questions et le travail viennent après l'enseignement.
 export function AvantLecture({ questions, devoir, pl, retour }) {
   const apres = [questions ? `${questions} question${questions > 1 ? 's' : ''} pour vérifier que tu as compris` : null, devoir ? 'le travail de la semaine' : null].filter(Boolean);
+  if (!apres.length) apres.push('tu pourras noter ce que tu as retenu dans l\'onglet Notes');
   return (
     <>
       {apres.length > 0 && <p class="avant-lecture">Après la lecture : {apres.join(', puis ')}.</p>}
@@ -198,7 +199,7 @@ export function EnseignementEcrit({ id, ecouter }) {
         <div class="en-auteur">
           <span class="en-auteur__rond">{(e.auteur || 'Y').replace(/^Pasteur\s+/, '').charAt(0)}</span>
           <span class="ligne__corps"><b>{e.auteur || 'Yeshaya'}</b>
-            <small>{pl ? `Série : ${pl.nom} (${pl.num}/${pl.total})` : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
+            <small>{pl ? `Série : ${pl.nom} (${pl.num}/${pl.total})` : !e.autorisation ? 'Enseignement libre' : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
           {pl && <button class={'en-suivi' + (estSuivie ? ' en-suivi--on' : '')} onClick={() => setSuivi(basculerSerie(pl.niv))} aria-pressed={!!estSuivie}
             aria-label={estSuivie ? 'Ne plus suivre la série ' + pl.nom : 'Suivre la série ' + pl.nom}>{estSuivie ? <><Icone nom="verifie" taille={18} /> Suivi</> : '+ Suivre'}</button>}
         </div>
@@ -211,7 +212,8 @@ export function EnseignementEcrit({ id, ecouter }) {
       {onglet === 'contenu' && <div class="en-contenu">
         <div class="en-resume-bloc">
           <div><h2 class="en-titre">Résumé de l'enseignement</h2>
-            <p class="en-resume">{e.resume}</p></div>
+            <p class="en-resume">{e.resume}</p>
+            {e.objectifs?.length > 0 && <ul class="en-objectifs__liste">{e.objectifs.map((x) => <li><Icone nom="verifie" taille={18} /><span>{x}</span></li>)}</ul>}</div>
           {photoResume && <img class="en-resume__photo" src={photoResume} alt="" loading="lazy" />}
         </div>
         {e.verset_de_base && <CarteCitation reference={e.verset_de_base} />}
@@ -238,7 +240,7 @@ export function EnseignementEcrit({ id, ecouter }) {
         {e.video && <LienVideo url={e.video} duree={e.video_duree} auteur={e.auteur} />}
         {!e.prieres_liees?.length && !e.ressources?.length && !e.video && !pl && <p class="ps-vide">Pas de ressource pour cet enseignement.</p>}
       </div>}
-      {lu && <p class="hors-ligne-ok" style="justify-content:center;margin-top:8px"><Icone nom="verifie" taille={18} /> Enseignement lu</p>}
+      {lu && <p class="hors-ligne-ok" style="justify-content:center;margin-top:8px"><Icone nom="verifie" taille={18} /> Enseignement terminé</p>}
       {lu && <div id="apres-lecture">
         {e.questions?.length > 0 && <Questions e={e} />}
         {e.devoir?.length > 0 && (
@@ -253,7 +255,7 @@ export function EnseignementEcrit({ id, ecouter }) {
         {pl && (
           <section class="carte bloc suite-ens">
             <p class="ligne__desc" style="margin-top:0">Enseignement {pl.num} sur {pl.total} · {pl.nom}{pl.etape ? ' · ' + pl.etape : ''}</p>
-            {pl.suivant && <a class="bouton bouton--or" style="width:100%" href={lienDe(pl.suivant)}>Enseignement suivant : {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
+            {pl.suivant && <a class="mq-bouton" style="width:100%;height:auto;min-height:56px;padding:12px 18px;line-height:1.25;white-space:normal;text-align:center" href={lienDe(pl.suivant)}>Enseignement suivant : {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
             <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>
           </section>)}
         <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={partagerEns}>
