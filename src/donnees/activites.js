@@ -45,9 +45,10 @@ export function avancer({ cle, type, titre, lien, fraction = 0, libelle = '' }) 
   sauver({ ...v, [cle]: { cle, type, titre, lien, fraction: Math.max(a?.fraction || 0, fraction), libelle: libelle || a?.libelle || '', debut: a?.debut || t, maj: t, fini: false } });   // (une nouvelle activité réaffiche le rappel)
 }
 export function terminer(cle) {
-  const v = activites.valeur, a = v[cle]; if (!a || a.fini) return;
+  const v = activites.valeur, a = v[cle]; if (!a || a.fini) return false;
   compter('termine', a.type);
   sauver({ ...v, [cle]: { ...a, fraction: 1, fini: true, finiLe: new Date().toISOString() } });
+  return true;
 }
 // Cacher un rappel de l'accueil sans toucher à « Ma fidélité » : l'activité reste comptée.
 export function masquer(cle) { const a = activites.valeur[cle]; if (a) sauver({ ...activites.valeur, [cle]: { ...a, masque: true } }); }

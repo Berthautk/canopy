@@ -66,7 +66,6 @@ export function rattraper(p) {
 }
 
 export function basculerLu(p, chapitres, lu) {
-  const avant = bilan(p), finiAvant = avant.aujourdhui.length > 0 && avant.aujourdhui.every((k) => p.lus.includes(k));
   const s = new Set(p.lus); chapitres.forEach((k) => (lu ? s.add(k) : s.delete(k)));
   const suite = { ...p, lus: [...s] };
   if (lu) {
@@ -74,7 +73,7 @@ export function basculerLu(p, chapitres, lu) {
     // La lecture d'aujourd'hui : en cours (rappel sur l'accueil) puis terminée (comptée une fois).
     const b = bilan(suite), faits = b.aujourdhui.filter((k) => s.has(k)).length, cle = 'plan-' + iso(new Date());
     if (b.aujourdhui.length) {
-      if (faits >= b.aujourdhui.length) { if (!finiAvant) compter('plan', 'jour-termine'); avancer({ cle, type: 'plan', titre: 'Bible en un an · jour ' + b.jour, lien: '#/bible/plan', fraction: 1 }); terminer(cle); }
+      if (faits >= b.aujourdhui.length) { avancer({ cle, type: 'plan', titre: 'Bible en un an · jour ' + b.jour, lien: '#/bible/plan', fraction: 1 }); if (terminer(cle)) compter('plan', 'jour-termine'); }
       else avancer({ cle, type: 'plan', titre: 'Bible en un an · jour ' + b.jour, lien: '#/bible/plan', fraction: faits / b.aujourdhui.length, libelle: `${faits} lecture${faits > 1 ? 's' : ''} sur ${b.aujourdhui.length}` });
     }
   }

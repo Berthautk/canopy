@@ -5,7 +5,7 @@ import { CarteCitation } from '../../composants/Verset.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { ACCOMPAGNEMENT, ENSEIGNEMENTS, chargerFiche, numeroEns } from '../../donnees/contenu.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
-import { aller, remplacer, retourVers, revenirOuRemplacer } from '../../outils/routeur.js';
+import { aller, remplacer, retourVers, revenirOuRemplacer, route } from '../../outils/routeur.js';
 import { useSignal } from '../../outils/signal.js';
 import { compter } from '../../donnees/mesure.js';
 import { partager, copier } from '../../outils/partage.js';
@@ -19,6 +19,7 @@ import {
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
+import { Rencontre, useAllerAuRdv, Fenetre, Haut } from './Parcours.jsx';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
@@ -26,14 +27,14 @@ import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.
 // Suivi des nouveaux convertis (« Former le chrétien ») : méthode inspirée de La Nouvelle Vie en Christ.
 // Deux chemins séparés : le nouveau converti (son carnet) et le berger (ses disciples, ses fiches).
 
-const tousLesPas = () => ACCOMPAGNEMENT.volumes.flatMap((v) => v.pas.map((p) => ({ ...p, volume: v.numero })));
-const pasDe = (id) => tousLesPas().find((p) => p.id === id);
-const pasSuivant = (id) => { const l = tousLesPas(), i = l.findIndex((p) => p.id === id); const v0 = l[i]?.volume === 0; return l.slice(i + 1).find((p) => p.id && (v0 ? p.volume === 0 : p.volume !== 0)) || null; };
+export const tousLesPas = () => ACCOMPAGNEMENT.volumes.flatMap((v) => v.pas.map((p) => ({ ...p, volume: v.numero })));
+export const pasDe = (id) => tousLesPas().find((p) => p.id === id);
+export const pasSuivant = (id) => { const l = tousLesPas(), i = l.findIndex((p) => p.id === id); const v0 = l[i]?.volume === 0; return l.slice(i + 1).find((p) => p.id && (v0 ? p.volume === 0 : p.volume !== 0)) || null; };
 // Les numéros de pas recommencent à 1 dans chaque volume : on dit toujours le volume, sauf pour le volume 1.
-const nomPas = (p) => (!p ? '' : (p.volume != null && p.volume !== 1 ? `Volume ${p.volume} · ` : '') + `Thème ${p.numero} · ${p.titre}`);
+export const nomPas = (p) => (!p ? '' : (p.volume != null && p.volume !== 1 ? `Volume ${p.volume} · ` : '') + `Thème ${p.numero} · ${p.titre}`);
 // Le message à envoyer au nouveau converti. Le code et le prénom sont seuls sur leur ligne :
 // sur WhatsApp, un appui long sélectionne alors la ligne entière, sans le reste de la phrase.
-const messageCode = (d) => `Bonjour ${d.prenom} !
+export const messageCode = (d) => `Bonjour ${d.prenom} !
 
 Pour notre suivi, ouvre l'application Yeshaya :
 ${location.origin}
@@ -71,17 +72,20 @@ function CarteCode({ d, titre, apres }) {
   );
 }
 
-const lienRef = (t) => { const r = lireReference(t); return r ? `#/bible/lire/${r.code}/${r.c}${r.v ? '/' + r.v : ''}` : null; };
-function Refs({ refs }) {
+export const lienRef = (t) => { const r = lireReference(t); return r ? `#/bible/lire/${r.code}/${r.c}${r.v ? '/' + r.v : ''}` : null; };
+export function Refs({ refs }) {
   if (!refs?.length) return null;
   return <span class="acc-refs">{refs.map((t) => { const l = lienRef(t); return l ? <a class="pastille pastille--ref" href={l}>{ecrireReference(lireReference(t))}</a> : <span class="pastille">{t}</span>; })}</span>;
 }
-function useFiche(id) {
+// Le bilan de vie est entier dans le thème 1 (« Le salut »), partie « Ma vie avant Christ ».
+// Ses réponses sont dans le carnet de ce thème : ceux qui l'ont déjà rempli les retrouvent telles quelles.
+export const PAS_BILAN = 'pas-01-le-salut';
+export function useFiche(id) {
   const [etat, setEtat] = useState({ chargement: true });
   useEffect(() => { let ok = true; setEtat({ chargement: true }); chargerFiche(id).then((f) => ok && setEtat({ f })).catch(() => ok && setEtat({ erreur: true })); return () => { ok = false; }; }, [id]);
   return etat;
 }
-const Attente = ({ etat }) => etat.chargement ? <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement…</p></div>
+export const Attente = ({ etat }) => etat.chargement ? <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement…</p></div>
   : <div class="page"><p class="verset__erreur" style="margin-top:16px">Cette fiche n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir.</p></div>;
 const ilYA = (iso) => { if (!iso) return ''; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : `le ${new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}`; };
 const Etapes = ({ n, total }) => <p class="acc-etapes">{Array.from({ length: total }, (_, k) => <i class={k < n ? 'fait' : ''} />)}<span>Étape {n} sur {total}</span></p>;
@@ -89,7 +93,7 @@ const Etapes = ({ n, total }) => <p class="acc-etapes">{Array.from({ length: tot
 // ---------- Pour la semaine : ce que le disciple fait jusqu'à la prochaine rencontre ----------
 // Les tâches de la semaine se cochent jour après jour ; la coche est gardée dans le carnet du thème
 // (champ « sem »), donc elle part toute seule chez le berger, qui voit ce qui est fait.
-function CarteSemaine({ s, fiche, prenom, pourBerger, fait }) {
+export function CarteSemaine({ s, fiche, prenom, pourBerger, fait }) {
   const [sem, setSem] = useState(() => (pourBerger ? fait : lireCarnet(s.pas).sem) || {});
   useEffect(() => { if (pourBerger) setSem(fait || {}); }, [fait]);
   const c = conseilsSemaine(fiche, s);
@@ -134,51 +138,6 @@ function CarteSemaine({ s, fiche, prenom, pourBerger, fait }) {
 function ConseilsDeLaSemaine({ s, prenom, pourBerger, fait }) {
   const etat = useFiche(s.pas);
   return etat.f ? <CarteSemaine s={s} fiche={etat.f} prenom={prenom} pourBerger={pourBerger} fait={fait} /> : null;
-}
-
-// Fin de rencontre : le berger dit où ils se sont arrêtés, puis voit ce que le disciple fera pendant la semaine.
-function FinRencontre({ f, d, suivant, id }) {
-  const [choix, setChoix] = useState(null);           // index de la dernière partie faite, ou 'fini'
-  const [envoi, setEnvoi] = useState(false);
-  const [fait, setFait] = useState(null);             // la semaine enregistrée
-  const enregistrer = async () => {
-    setEnvoi(true);
-    try {
-      const fini = choix === 'fini';
-      if (fini && suivant) await avancerDisciple(d, suivant.id);
-      if (fini && !suivant) { notifier('Parcours terminé ! Gloire à Dieu.'); revenirOuRemplacer('accompagner/encadreur/' + d.id); return; }
-      const s = await fixerSemaine(d, fini ? { pas: suivant.id, fini: true, partie: -1 } : { pas: id, fini: false, partie: choix });
-      compter(fini ? 'suivi-pas-fini' : 'suivi-pas-en-cours', id);
-      notifier(fini ? (suivant ? `Thème ${suivant.numero} remis à ${d.prenom}` : 'Parcours terminé !') : `C'est noté : ${d.prenom} continue ce thème cette semaine.`);
-      setFait(s);
-    } catch (err) { notifier(err.message); }
-    setEnvoi(false);
-  };
-  if (fait) return (
-    <section class="acc-fin-rencontre">
-      <ConseilsDeLaSemaine s={fait} prenom={d.prenom} pourBerger />
-      <p class="ligne__desc">{d.code ? `${d.prenom} voit ces conseils dans son application.` : `${d.prenom} n'est pas relié : envoie-lui ces conseils par WhatsApp.`}</p>
-      <button class="bouton bouton--or" style="width:100%" onClick={() => revenirOuRemplacer('accompagner/encadreur/' + d.id)}>Revenir à la fiche de {d.prenom}</button>
-    </section>
-  );
-  return (
-    <section class="carte bloc acc-fin-rencontre">
-      <h3 style="margin-top:0">Fin de la rencontre : où vous êtes-vous arrêtés ?</h3>
-      <p class="ligne__desc">Selon ta réponse, {d.prenom} saura quoi faire pendant la semaine : finir le thème ou commencer le suivant, lire la Bible, et les enseignements conseillés.</p>
-      <div class="pile__choix" role="radiogroup" aria-label="Où vous êtes-vous arrêtés ?">
-        {f.parties.slice(0, -1).map((p, k) => (
-          <button role="radio" aria-checked={choix === k} class={'pile__option' + (choix === k ? ' pile__option--actif' : '')} onClick={() => setChoix(k)}>
-            <span><b>Après : {p.titre}</b><small>{f.parties.length - k - 1} partie{f.parties.length - k - 1 > 1 ? 's' : ''} à finir à la maison</small></span>
-            {choix === k && <Icone nom="verifie" taille={18} />}
-          </button>))}
-        <button role="radio" aria-checked={choix === 'fini'} class={'pile__option' + (choix === 'fini' ? ' pile__option--actif' : '')} onClick={() => setChoix('fini')}>
-          <span><b>Tout le thème est fini</b><small>{suivant ? `Le thème ${suivant.numero} « ${suivant.titre} » sera remis à ${d.prenom}` : 'C\'était le dernier thème'}</small></span>
-          {choix === 'fini' && <Icone nom="verifie" taille={18} />}
-        </button>
-      </div>
-      <button class="bouton bouton--or" style="width:100%" disabled={choix === null || envoi} onClick={enregistrer}>{envoi ? 'Enregistrement…' : 'Enregistrer et voir les conseils'}</button>
-    </section>
-  );
 }
 
 // ---------- Choisir son chemin ----------
@@ -456,6 +415,7 @@ export function Volumes() {
 
 // Page d'un disciple : tout son suivi au même endroit.
 export function FicheDisciple({ id }) {
+  useAllerAuRdv();
   const [l, setL] = useState(lireDisciples), [serveur, setServeur] = useState(null), [enregRdv, setEnregRdv] = useState(false);
   const d = l.find((x) => x.id === id);
   const maj = (k, v) => { const n = l.map((x) => (x.id === id ? { ...x, [k]: v } : x)); setL(n); ecrireDisciples(n); };
@@ -482,7 +442,7 @@ export function FicheDisciple({ id }) {
           <Icone nom="chevron" taille={22} />
         </a>
       ) : (
-        <a class="carte acc-chemin acc-chemin--fort" href={`#/accompagner/pas/${p.id}?role=encadreur&disciple=${d.id}`}>
+        <a class="carte acc-chemin acc-chemin--fort" href={'#/accompagner/encadreur/' + d.id + '/avant'}>
           <span class="acc-chemin__icone"><Icone nom="groupe" taille={28} /></span>
           <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Prochaine rencontre</span><b>{nomPas(p)}</b><span>Ses réponses, les réponses attendues, et le guide</span></span>
           <Icone nom="chevron" taille={22} />
@@ -555,7 +515,7 @@ export function RencontreAccueil({ disciple }) {
   const etat = useFiche('rencontre-accueil'), f = etat.f;
   const d = disciple ? lireDisciples().find((x) => x.id === disciple) : null;
   if (!f) return <Attente etat={etat} />;
-  const fini = () => { if (d) { ecrireDisciples(lireDisciples().map((x) => (x.id === d.id ? { ...x, accueil: true } : x))); revenirOuRemplacer('accompagner/encadreur/' + d.id); } else retourVers('accompagner/encadreur'); };
+  const fini = () => { if (d) { ecrireDisciples(lireDisciples().map((x) => (x.id === d.id ? { ...x, accueil: true } : x))); remplacer('accompagner/encadreur/' + d.id + '/avant'); } else retourVers('accompagner/encadreur'); };
   return (
     <div class="page">
       {d && !d.accueil && <Etapes n={3} total={3} />}
@@ -576,7 +536,7 @@ export function RencontreAccueil({ disciple }) {
 }
 
 // ---------- Un thème : carnet du nouveau converti, ou fiche du berger ----------
-export function Pas({ id, role, imprimer, disciple }) {
+export function Pas({ id, role, imprimer, disciple, partie }) {
   const etat = useFiche(id), f = etat.f;
   const [c, setC] = useState(() => lireCarnet(id));
   const vierge = imprimer === 'vierge', acc = (role === 'encadreur' || role === 'accompagnateur') && !vierge;
@@ -588,14 +548,21 @@ export function Pas({ id, role, imprimer, disciple }) {
   useEffect(() => { if (!d?.code) return; charger(); const t = setInterval(charger, 30000); return () => clearInterval(t); }, [id, disciple]);
   useEffect(() => { if (vierge && f) { const t = setTimeout(() => print(), 900); return () => clearTimeout(t); } }, [vierge, !!f]);
   if (!f) return <Attente etat={etat} />;
+  // Le berger mène la rencontre partie par partie (écrans E07 à E11).
+  if (acc && d) return <Rencontre id={id} f={f} d={d} partie={partie} />;
   const cv = vierge ? { r: {}, vf: {}, lect: [] } : acc ? (serveur?.carnets?.[id] || { r: {}, vf: {}, lect: [] }) : c;
   const maj = (k, v) => { if (vierge || acc) return; const n = { ...c, [k]: v }; setC(n); ecrireCarnet(id, n); };
   const repondre = (qid, v) => maj('r', { ...c.r, [qid]: v });
   const ens = ENSEIGNEMENTS.find((e) => e.id === f.enseignement);
   const suivant = pasSuivant(id);
   const questions = f.parties.flatMap((p) => p.elements.filter((e) => e.type === 'question'));
+  // Une seule numérotation, de la première à la dernière question du thème (questions et « Vrai ou faux »).
+  const numeros = new Map(); let nq = 0;
+  f.parties.forEach((p) => p.elements.forEach((e) => { if (e.type === 'question') numeros.set(e, ++nq); else if (e.type === 'vf') e.items.forEach((it) => numeros.set(it, ++nq)); }));
   const faites = questions.filter((q) => (cv.r[q.id] || '').trim()).length;
 
+  // Le nouveau converti : son thème en grands écrans, une partie à la fois, sans réponses attendues.
+  if (!acc && !vierge) return <CarnetEcrans {...{ id, f, c, maj, repondre, numeros, questions, faites, lien, env, ens, suivant }} />;
   return (
     <div class={'page acc-pas' + (acc ? ' acc-pas--acc' : '') + (vierge ? ' acc-pas--vierge' : '')}>
       {vierge && <section class="carte bloc acc-sans-impression"><b>Fiche vierge à imprimer</b><p class="ligne__desc">Sans aucune réponse, avec des lignes pour écrire à la main. Choisis « Enregistrer en PDF » pour l'envoyer, ou imprime-la directement.</p>
@@ -637,8 +604,8 @@ export function Pas({ id, role, imprimer, disciple }) {
         <section class="acc-partie">
           <h2 class="titre-section">{p.titre}</h2>
           {p.intro && <p class="ligne__desc" style="margin:-4px 4px 10px"><TexteRefs texte={p.intro} /></p>}
-          {p.elements.map((e) => e.type === 'question' ? <Question q={e} n={questions.indexOf(e) + 1} valeur={cv.r[e.id] || ''} repondre={repondre} acc={acc} vierge={vierge} qui={d?.prenom} relie={!!d?.code} />
-            : e.type === 'vf' ? <VraiFaux e={e} c={cv} maj={maj} acc={acc} />
+          {p.elements.map((e) => e.type === 'question' ? <Question q={e} n={numeros.get(e)} valeur={cv.r[e.id] || ''} repondre={repondre} acc={acc} vierge={vierge} qui={d?.prenom} relie={!!d?.code} />
+            : e.type === 'vf' ? <VraiFaux e={e} c={cv} maj={maj} acc={acc} numeros={numeros} />
             : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? cv.r[e.id] || '' : ''} repondre={repondre} acc={acc} vierge={vierge} qui={d?.prenom} />
             : e.type === 'bilan' ? <BlocBilan e={e} acc={acc} vierge={vierge} qui={d?.prenom} bilan={cv.bilan || {}} majBilan={(k, v) => maj('bilan', { ...(c.bilan || {}), [k]: v })} /> : null)}
         </section>
@@ -666,7 +633,6 @@ export function Pas({ id, role, imprimer, disciple }) {
         );
       })()}
 
-      {acc && d && !vierge && <FinRencontre f={f} d={d} suivant={suivant} id={id} />}
       {!vierge && <div class="acc-actions">
 
         {!acc && lien?.mode === 'relie' && <p class="ligne__desc" style="text-align:center;margin:0">Ton berger te remettra le thème suivant à la fin de votre rencontre.</p>}
@@ -678,7 +644,82 @@ export function Pas({ id, role, imprimer, disciple }) {
   );
 }
 
-function GuideAccompagnateur({ a }) {
+// ---------- Carnet du nouveau converti en grands écrans (19 déc. 2026) ----------
+// Rien n'est bloqué : toutes les parties du thème sont ouvertes, dans l'ordre ; Suivant s'active quand la partie est lue.
+// Le converti ne voit ni les réponses attendues ni le thème suivant tant que son berger ne l'a pas remis.
+function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lien, env, ens, suivant }) {
+  const [ouvert, setOuvert] = useState(null), [bilAncien] = useState(() => (id === PAS_BILAN ? lireBilan() : {}));
+  const ecrans = [{ titre: 'Pour bien commencer', intro: true }, ...f.parties.map((p) => ({ titre: p.titre, p }))];
+  const compte = (p) => {
+    const qs = p.elements.filter((e) => e.type === 'question'), vf = p.elements.filter((e) => e.type === 'vf').flatMap((e) => e.items);
+    return { fait: qs.filter((q) => (c.r?.[q.id] || '').trim()).length + vf.filter((it) => c.vf?.[it.id] !== undefined).length, total: qs.length + vf.length };
+  };
+  const vus = c.vus || [];
+  const tot = f.parties.map(compte).reduce((a, n) => ({ fait: a.fait + n.fait, total: a.total + n.total }), { fait: 0, total: 0 });
+  const fini = (k) => { const e = ecrans[k]; if (e.intro) return vus.includes(0); const n = compte(e.p); return n.total ? n.fait >= n.total : vus.includes(k); };
+  const prochain = ecrans.findIndex((_, k) => !fini(k));
+  const voir = (k) => { if (!vus.includes(k)) maj('vus', [...vus, k]); };
+  const E = ouvert != null ? ecrans[ouvert] : null;
+  const nom = (t) => { const x = t.replace(/^Pour commencer : /, ''); return x.charAt(0).toUpperCase() + x.slice(1); };
+  return (
+    <div class="page acn acn-pas-a-pas carnet">
+      <Haut titre={`Thème ${f.numero}`} />
+      <div class="carnet-tete">
+        <span class="carnet-tete__pastille">Thème {f.numero}</span>
+        <h2 class="acn-titre">{f.titre}</h2>
+        <p class="acn-sous">{f.sous_titre}</p>
+        <p class={'carnet-tete__etat' + (lien?.mode === 'relie' ? ' carnet-tete__etat--ok' : '')}>
+          <Icone nom={lien?.mode === 'relie' ? 'verifie' : 'note'} taille={16} />
+          {tot.fait} réponse{tot.fait > 1 ? 's' : ''} sur {tot.total}{lien?.mode === 'relie' ? (env.statut === 'attente' ? ' · envoi en attente de réseau' : ' · ton berger les voit') : ' · gardées sur ce téléphone'}
+        </p>
+      </div>
+      <ol class="frm-liste">
+        {ecrans.map((e, k) => { const n = e.p ? compte(e.p) : null, ok = fini(k), actif = k === prochain; return (
+          <li><button class={'frm-lecon' + (ok ? ' frm-lecon--faite' : '') + (actif ? ' frm-lecon--active' : '')} onClick={() => setOuvert(k)}>
+            <span class="frm-lecon__n">{ok ? <Icone nom="verifie" taille={20} /> : k + 1}</span>
+            <span class="frm-lecon__corps"><b>{nom(e.titre)}</b><small>{e.intro ? 'À lire avant de commencer' : n.total ? `${n.fait} sur ${n.total} répondue${n.total > 1 ? 's' : ''}` : 'À lire et à remplir'}</small></span>
+            <span class="frm-lecon__action">{ok ? 'Revoir' : actif ? (k === 0 || !vus.includes(k) ? 'Commencer' : 'Continuer') : 'Ouvrir'}</span>
+          </button></li>); })}
+      </ol>
+      <section class="acn-carte acn-bloc carnet-bloc"><h3>Verset à mémoriser</h3><CarteCitation reference={f.verset_memoire} />
+        <a class="acn-lien" href="#/jouer/memoriser">S'entraîner avec le jeu « Mémoriser »</a></section>
+      {ens && <a class="acn-carte acn-ligne" href={'#/grandir/enseignement/' + ens.id}>
+        <span class="acn-ic"><Icone nom="grandir" taille={24} /></span>
+        <span class="acn-ligne__corps"><b>{ens.titre}</b><small>L'enseignement de ce thème · {ens.lecture_minutes} min, à lire ou écouter</small></span>
+        <Icone nom="chevron" taille={20} />
+      </a>}
+      <section class="acn-carte acn-bloc carnet-bloc"><h3>{f.lecture.titre}</h3>
+        <div class="acc-lectures">{f.lecture.jours.map((j, k) => { const fait = (c.lect || []).includes(k); const l = lienRef(j); return (
+          <div class={'acc-lecture' + (fait ? ' acc-lecture--faite' : '')}>
+            <button aria-pressed={fait} onClick={() => maj('lect', fait ? (c.lect || []).filter((x) => x !== k) : [...(c.lect || []), k])} aria-label={'Jour ' + (k + 1) + ' lu'}>{fait ? <Icone nom="verifie" taille={16} /> : k + 1}</button>
+            {l ? <a href={l}>{j}</a> : <span>{j}</span>}
+          </div>); })}</div></section>
+      {lien?.mode === 'relie' && <p class="acn-note">Ton berger te remettra le thème suivant à la fin de votre rencontre.</p>}
+      {lien?.mode !== 'relie' && suivant && <a class="acn-bouton acn-bouton--contour" href={'#/accompagner/pas/' + suivant.id}>Thème suivant : {suivant.titre}</a>}
+      <button class="acn-lien acn-lien--bloc" onClick={() => { compter('fiche-imprimee', id); print(); }}>Imprimer mes réponses</button>
+      <div class="acn-bas acn-bas--seul">
+        <button class="acn-bouton" onClick={() => setOuvert(prochain < 0 ? 0 : prochain)}>{prochain < 0 ? 'Tout est rempli : revoir mon thème' : prochain === 0 ? 'Commencer le thème' : `Continuer : ${nom(ecrans[prochain].titre)}`}</button>
+      </div>
+      {E && <Fenetre key={ouvert} grand pastille={ouvert === 0 ? `Thème ${f.numero}` : `Partie ${ouvert} sur ${f.parties.length}`} titre={nom(E.titre)} fermer={() => { voir(ouvert); setOuvert(null); }}
+        pied={(lu) => <div class={ouvert > 0 ? 'acn-f__deux' : ''}>
+          {ouvert > 0 && <button class="acn-bouton acn-bouton--contour" onClick={() => { voir(ouvert); setOuvert(ouvert - 1); }}>Précédent</button>}
+          {ouvert < ecrans.length - 1
+            ? <button class="acn-bouton" disabled={!lu} onClick={() => { voir(ouvert); setOuvert(ouvert + 1); }}>Suivant <Icone nom="chevron" taille={18} /></button>
+            : <button class="acn-bouton" disabled={!lu} onClick={() => { voir(ouvert); setOuvert(null); }}>Terminer</button>}
+        </div>}>
+        {E.intro ? f.introduction.map((t) => <p class="frm-p"><TexteRefs texte={t} /></p>) : <>
+          {E.p.intro && <p class="acn-intro"><TexteRefs texte={E.p.intro} /></p>}
+          {E.p.elements.map((e) => e.type === 'question' ? <Question q={e} n={numeros.get(e)} valeur={c.r?.[e.id] || ''} repondre={repondre} />
+            : e.type === 'vf' ? <VraiFaux e={e} c={c} maj={maj} numeros={numeros} />
+            : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? c.r?.[e.id] || '' : ''} repondre={repondre} />
+            : e.type === 'bilan' ? <BlocBilan e={e} bilan={c.bilan || bilAncien} majBilan={(k, v) => maj('bilan', { ...(c.bilan || bilAncien), [k]: v })} /> : null)}
+        </>}
+      </Fenetre>}
+    </div>
+  );
+}
+
+export function GuideAccompagnateur({ a }) {
   const total = a.deroulement.reduce((t, x) => t + x.minutes, 0);
   return (
     <details class="carte bloc acc-guide acc-plus">
@@ -712,12 +753,12 @@ function Question({ q, n, valeur, repondre, acc, vierge, qui, relie }) {
   );
 }
 
-function VraiFaux({ e, c, maj, acc }) {
+function VraiFaux({ e, c, maj, acc, numeros }) {
   return (
     <div class="carte bloc">
       {e.items.map((it) => { const v = (c.vf || {})[it.id]; return (
         <div class="acc-vf">
-          <p>{it.texte}</p>
+          <p class="acc-question__texte acc-vf__texte">{numeros?.get(it) && <span class="enseignement__num">{numeros.get(it)}</span>} {it.texte}</p>
           <div class="segments" role="group">
             <button aria-pressed={v === true} disabled={acc} onClick={() => maj('vf', { ...c.vf, [it.id]: true })}>Vrai</button>
             <button aria-pressed={v === false} disabled={acc} onClick={() => maj('vf', { ...c.vf, [it.id]: false })}>Faux</button>
@@ -729,7 +770,7 @@ function VraiFaux({ e, c, maj, acc }) {
   );
 }
 
-function Encadre({ e, valeur, repondre, acc, vierge, qui }) {
+export function Encadre({ e, valeur, repondre, acc, vierge, qui }) {
   return (
     <div class={'carte bloc acc-encadre acc-encadre--' + e.style}>
       <h3 style="margin-top:0">{e.titre}</h3>
@@ -741,7 +782,7 @@ function Encadre({ e, valeur, repondre, acc, vierge, qui }) {
   );
 }
 
-function BlocBilan({ e, acc, vierge, qui, bilan, majBilan }) {
+export function BlocBilan({ e, acc, vierge, qui, bilan, majBilan }) {
   const etat = useFiche('bilan-de-vie'), f = etat.f;
   const nb = Object.values(bilan || {}).filter((v) => v && (Array.isArray(v) ? v.length : String(v).trim())).length;
   return (
@@ -751,9 +792,9 @@ function BlocBilan({ e, acc, vierge, qui, bilan, majBilan }) {
         ? <p>Ce bilan fait partie du carnet de {qui || 'ton disciple'} : ses réponses arrivent ici comme les autres. Parcourez-le ensemble, sans juger, et priez domaine par domaine.{nb ? ` ${nb} réponse${nb > 1 ? 's' : ''} écrite${nb > 1 ? 's' : ''}.` : ' Rien n\'est encore écrit.'}</p>
         : e.texte.map((t2) => <p>{t2}</p>)}
       {!f ? <p class="ligne__desc">Chargement du bilan…</p> : <>
-        <p class="ligne__desc acc-sans-impression">{f.sous_titre} · {f.duree}</p>
-        {f.sections.map((s) => (
-          <details class="acc-section" open={vierge || s.id === 'identite'}>
+        <p class="ligne__desc acc-sans-impression">{`${f.sous_titre} · ${f.duree}`}</p>
+        {f.sections.map((s, i) => (
+          <details class="acc-section" open={vierge || i === 0}>
             <summary><b>{s.titre}</b></summary>
             {s.intro && <p class="ligne__desc"><TexteRefs texte={s.intro} /></p>}
             {s.blocs.map((bl) => <BlocChamp bl={bl} b={bilan || {}} maj={majBilan} lecture={acc || vierge} />)}
@@ -892,7 +933,7 @@ export function BilanSynthese() {
       <p class="ligne__desc" style="margin:0 4px 10px">Pour le berger, avec l'accord du disciple. Ce ne sont pas des prières à réciter : ce sont des orientations. Laisse le Saint-Esprit te conduire dans les mots.</p>
       {urgent && <section class="carte bloc acc-urgent"><b>À traiter en priorité</b><p>Le bilan signale {parAxe.suicide ? 'des pensées suicidaires' : ''}{parAxe.suicide && parAxe.abus ? ' et ' : ''}{parAxe.abus ? 'des abus subis' : ''}. Commence par là, avec douceur, et suis les orientations ci-dessous.</p></section>}
       <section class="carte bloc acc-guide"><h3 style="margin-top:0">Règles du berger</h3><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></section>
-      {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. <a class="lien" href="#/accompagner/bilan">Le remplir</a></p>}
+      {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. Il se remplit dans le carnet du thème 1, partie « Ma vie avant Christ ». <a class="lien" href="#/accompagner/pas/pas-01-le-salut">Ouvrir mon carnet</a></p>}
       {libres.length > 0 && <section class="carte bloc"><h3 style="margin-top:0">Qui est la personne</h3><ul class="acc-liste">{libres.map((t) => <li>{t}</li>)}</ul></section>}
       {axes.map((a) => { const o = f.orientations[a]; return (
         <section class="carte bloc acc-axe">
@@ -902,7 +943,7 @@ export function BilanSynthese() {
           <ul class="acc-liste">{o.orientations.map((t) => <li><TexteRefs texte={t} /></li>)}</ul>
           <Refs refs={o.versets} />
         </section>); })}
-      <a class="bouton bouton--contour" style="width:100%;margin-top:10px" href="#/accompagner/bilan">Revenir au bilan</a>
+      <a class="bouton bouton--contour" style="width:100%;margin-top:10px" href="#/accompagner/pas/pas-01-le-salut">Revenir à mon carnet</a>
     </div>
   );
 }

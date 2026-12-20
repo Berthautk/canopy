@@ -1,7 +1,7 @@
 import { lireDisciples } from '../donnees/carnet.js';
 import { useState, useEffect, useRef, useLayoutEffect } from 'preact/hooks';
 import { Icone } from './Icone.jsx';
-import { route, viaOnglet } from '../outils/routeur.js';
+import { route, viaOnglet, provenance } from '../outils/routeur.js';
 import { useSignal, signal } from '../outils/signal.js';
 import { partager } from '../outils/partage.js';
 import { numeroEns } from '../donnees/contenu.js';
@@ -44,13 +44,14 @@ export const RUBRIQUES = {
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
   ] },
-  evangeliser: { libelle: 'Accompagner', icone: 'evangeliser', route: 'evangeliser', subs: [
+  evangeliser: { libelle: 'Évangéliser', icone: 'evangeliser', route: 'evangeliser/methodes', subs: [
+    ['methodes', 'Méthodes faciles', 'cible', 'Des méthodes faciles pour parler de Jésus', 'evangeliser/methodes', []],
     ['annoncer', 'Tout voir', 'evangeliser', 'Toutes les rubriques : annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
     ['conv', 'Conversations', 'groupe', 'Des exemples pour savoir quoi dire', 'evangeliser/rubrique/dialogues', ['evangeliser/dialogue', 'evangeliser/conversation']],
     ['questions', 'Questions difficiles', 'info', 'Répondre avec douceur et vérité', 'evangeliser/rubrique/objection', ['evangeliser/article/objection-']],
     ['religion', 'Selon sa religion', 'bible', 'Parler de Jésus avec respect', 'evangeliser/rubrique/approches', ['evangeliser/approche']],
     ['temoin', 'Mon témoignage', 'note', 'Mon témoignage en 3 minutes', 'evangeliser/temoignage', []],
-    ['suivi', 'Nouveaux convertis', 'coeur', 'Je suis berger, je suis nouveau converti', 'accompagner', []],
+    ['islam', 'Comprendre l\'islam', 'bible', 'Le Coran et les hadiths en français', 'islam', []],
   ] },
 };
 
@@ -79,6 +80,7 @@ const SIMPLES = [
 ];
 // Rubriques importantes qui n'étaient pas visibles : elles ouvrent directement leur espace, à côté d'« Accompagner ».
 const RACCOURCIS = [
+  ['accompagner', 'groupe', 'Accompagner', 'accompagner'],
   ['jeux', 'jeu', 'Jeux', 'jouer'],
   ['ecouter', 'casque', 'Écouter', 'ecouter'],
   ['vaincre', 'drapeau', 'Vaincre en 90 jours', 'orizon'],
@@ -92,7 +94,7 @@ const RACCOURCIS = [
   ['islam', 'bible', 'Comprendre l\'islam', 'islam'],
 ];
 // Les images du panneau « Plus » (public/assets/plus/).
-const IMAGES = { evangeliser: 'accompagner', jeux: 'jeux', ecouter: 'ecouter', vaincre: 'vaincre90', outils: 'outils-disciple', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', fidelite: 'fidelite', islam: 'islam',
+const IMAGES = { accompagner: 'accompagner', evangeliser: 'evangeliser', jeux: 'jeux', ecouter: 'ecouter', vaincre: 'vaincre90', outils: 'outils-disciple', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', fidelite: 'fidelite', islam: 'islam',
   temoignages: 'temoignages', annonces: 'annonces', nouveautes: 'nouveautes', disciples: 'disciples', journal: 'journal', demander: 'demander-priere', favoris: 'favoris', telephone: 'installer', espace: 'mon-espace', reglages: 'reglages', partager: 'partager', ecrire: 'nous-ecrire', apropos: 'a-propos', confid: 'confidentialite' };
 const SIMPLE = Object.fromEntries([...SIMPLES.flatMap(([, l]) => l), ...RACCOURCIS].map((x) => [x[0], x]));
 const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
@@ -125,8 +127,13 @@ const Glyphe = ({ nom, taille = 22 }) => nom === 'whatsapp'
     ? <svg width={taille} height={taille} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5h.01M12 12h.01M12 19h.01" /></svg>
     : <Icone nom={nom} taille={taille} />;
 
+// Pendant une fiche de suivi, aller à la Bible est un détour : la fiche reste ouverte et on y revient à la même place.
+const estFiche = (h) => /^#\/accompagner\/pas\//.test(h || '');
 export function ouvrirRoute(r, ancre) {
-  viaOnglet();
+  const versBible = /^bible(\/|$)/.test(r || '');
+  const depuisFiche = estFiche(route.valeur.hash) || (route.valeur.segments[0] === 'bible' && estFiche(provenance.valeur?.hash));
+  if (!(versBible && depuisFiche)) viaOnglet();
+  else if (r === 'bible' && estFiche(route.valeur.hash)) r = 'bible/lire';  // reprendre la lecture là où on l'avait laissée
   if (/^https?:/.test(r)) { open(r, '_blank', 'noopener'); return; }
   const h = '#/' + r;
   const montrer = () => { if (!ancre) return; let n = 0; const essai = () => { const el = document.querySelector(ancre); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); else if (n++ < 20) setTimeout(essai, 80); }; setTimeout(essai, 60); };
@@ -155,7 +162,7 @@ function Plus({ ouvert, fermer }) {
           <button class="plus-feuille__fermer" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
         </div>
         <div class="plus-grille">
-          {<><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3>{horsBarre.map((id) => <Case id={id} />)}{RACCOURCIS.map((x) => <Case id={x[0]} />)}</>}
+          {<><h3>{edit ? 'Boutons principaux' : 'Rubriques'}</h3><Case id="accompagner" />{horsBarre.map((id) => <Case id={id} />)}{RACCOURCIS.filter((x) => x[0] !== 'accompagner').map((x) => <Case id={x[0]} />)}</>}
           {SIMPLES.map(([g, l]) => { const v = l.filter((x) => (x[0] !== 'disciples' || lireDisciples().length > 0) && (!edit || (!b.includes(x[0]) && x[3] && !/^https?:/.test(x[3])))); return v.length ? <><h3>{g}</h3>{v.map((x) => <Case id={x[0]} />)}</> : null; })}
         </div>
       </div>

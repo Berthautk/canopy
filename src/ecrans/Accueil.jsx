@@ -282,7 +282,7 @@ const LIEN_WA = 'https://wa.me/message/MLZROIFZLESLK1';
 function DeuxAcces() {
   return (
     <div class="mq-duo">
-      <a class="mq-duo__accompagner" href="#/evangeliser">
+      <a class="mq-duo__accompagner" href="#/accompagner">
         <img src="/assets/maquette/acc-duo.webp" alt="" loading="lazy" />
         <b>Accompagner<br />quelqu'un</b>
         <Icone nom="chevron" taille={22} />
