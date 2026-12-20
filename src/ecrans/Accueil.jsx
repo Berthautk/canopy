@@ -84,7 +84,7 @@ export function BanniereNiveaux() {
 }
 
 // Un moyen simple de joindre l'équipe : un message WhatsApp.
-const LIEN_WHATSAPP = 'https://wa.me/message/MLZROIFZLESLK1';
+const LIEN_WHATSAPP = 'https://wa.me/237675026643?text=Bonjour%2C%20je%20t%27%C3%A9cris%20depuis%20l%27application%20Yeshaya.';
 export function EcrisNous() {
   return (
     <a class="ecris-nous" href={LIEN_WHATSAPP} target="_blank" rel="noopener noreferrer">
@@ -280,7 +280,7 @@ function DeLEquipe() {
   );
 }
 
-const LIEN_WA = 'https://wa.me/message/MLZROIFZLESLK1';
+const LIEN_WA = 'https://wa.me/237675026643?text=Bonjour%2C%20je%20t%27%C3%A9cris%20depuis%20l%27application%20Yeshaya.';
 function DeuxAcces() {
   return (
     <div class="mq-duo">

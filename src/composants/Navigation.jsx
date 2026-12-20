@@ -72,7 +72,7 @@ const SIMPLES = [
   ]],
   ['Yeshaya', [
     ['partager', 'partager', 'Partager l\'app', null],
-    ['ecrire', 'whatsapp', 'Nous écrire', 'https://wa.me/message/MLZROIFZLESLK1'],
+    ['ecrire', 'whatsapp', 'Nous écrire', 'https://wa.me/237675026643?text=Bonjour%2C%20je%20t%27%C3%A9cris%20depuis%20l%27application%20Yeshaya.'],
     ['apropos', 'info', 'À propos', 'a-propos'],
     ['confid', 'cadenas', 'Confidentialité', 'confidentialite'],
   ]],
