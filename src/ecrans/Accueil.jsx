@@ -32,6 +32,8 @@ import { BandeauTelephone } from '../composants/BandeauTelephone.jsx';
 import { prochainParcours } from './grandir/NouveauConverti.jsx';
  './grandir/NouveauConverti.jsx';
 import { CartePlanJour } from './bible/Plan.jsx';
+import { ReprendreLecture, lectureAReprendre } from './bible/ReprendreLecture.jsx';
+import { positionLecture, lectureFermee } from '../donnees/annotations.js';
  './bible/Plan.jsx';
 import { ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../donnees/contenu.js';
  '../donnees/contenu.js';
@@ -198,7 +200,7 @@ function priereCommencee() {
   return { id: 'paul-' + n + '-' + p.i, n, fraction: p.i / p.total, t: themeDuJour() };
 }
 function Reprendre({ reprendre }) {
-  const v = useSignal(activites); useSignal(faitsJour);
+  const v = useSignal(activites); useSignal(faitsJour); useSignal(positionLecture); useSignal(lectureFermee);
   const [ferme, setFerme] = useState(lireFerme());
   const fermer = (id) => { try { localStorage.setItem(CLE_FERME, id); } catch {} setFerme(id); };
   const croix = (id) => <button class="mq-reprendre__x" aria-label="Fermer ce rappel" onClick={(e) => { e.preventDefault(); e.stopPropagation(); fermer(id); }}><Icone nom="fermer" taille={16} /></button>;
@@ -216,6 +218,8 @@ function Reprendre({ reprendre }) {
   );
   const liens = pasDuJour().pas.map((x) => x[1]);
   const a = enCours(v).find((x) => !liens.includes(x.lien) && !lienRetire(x.lien) && x.type !== 'veille' && ferme !== x.cle + '@' + x.maj);
+  const lec = lectureAReprendre();
+  if (lec && (!a || (lec.maj || 0) > Date.parse(a.maj))) return <ReprendreLecture />;
   if (a) return (
     <div class="mq-reprendre-boite">
       <a class="mq-reprendre" href={a.lien}>

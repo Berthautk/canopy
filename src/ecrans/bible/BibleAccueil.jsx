@@ -8,44 +8,19 @@ import { PAR_CODE } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
 import { aller } from '../../outils/routeur.js';
 import { CartePlanJour } from './Plan.jsx';
+import { ReprendreLecture } from './ReprendreLecture.jsx';
 import { PuceVersion, ChoixVersion } from './Versions.jsx';
 import { versionActive, PAR_ID } from '../../bible/versions.js';
 import { reglages } from '../../donnees/reglages.js';
 
-// Les autres façons d'entrer dans la Bible : une liste calme, toutes les lignes pareilles, chacune avec son illustration.
-const AUTRES = [
-  ['bible/livres', '/assets/objets-bibliques/bible-ouverte.webp', 'Lire un livre'],
-  ['bible/recherche', '/assets/etude-biblique/loupe-et-carte.webp', 'Rechercher'],
-  ['bible/meditation', '/assets/plus/meditation-v3.webp', 'Méditation du jour'],
-  ['bible/plan', '/assets/plus/plan-bible-v3.webp', 'Plan en 1 an'],
-  ['bible/ressources', '/assets/plus/favoris-v3.webp', 'Mes favoris et notes'],
-  ['bible/chemin', '/assets/objets-bibliques/croix-sur-colline.webp', 'Le chemin du salut'],
+// Les entrées de la Bible, avec des mots que tout le monde comprend. « Lire la Bible » est en grand, tout en haut.
+const ENTREES = [
+  ['bible/meditation', '/assets/plus/meditation-v3.webp', 'Méditation du jour', 'Un verset, quelques mots pour le comprendre, une prière'],
+  ['bible/plan', '/assets/plus/plan-bible-v3.webp', 'Étudier la Bible en 1 an', 'Un petit passage chaque jour, de la Genèse à l\'Apocalypse'],
+  ['bible/recherche', '/assets/etude-biblique/loupe-et-carte.webp', 'Rechercher dans la Bible', 'Un mot, une phrase ou une référence (Jean 3:16)'],
+  ['bible/ressources', '/assets/plus/favoris-v3.webp', 'Mes favoris et mes notes', 'Les versets que tu as surlignés ou écrits'],
+  ['bible/chemin', '/assets/objets-bibliques/croix-sur-colline.webp', 'Le chemin du salut', 'Comprendre comment être sauvé, verset par verset'],
 ];
-
-// « Ma lecture en cours » (maquette 10) : le livre en cours, le chapitre, et où on en est dans le livre.
-function LectureEnCours({ pos }) {
-  const code = pos?.code || 'JHN';
-  const livre = PAR_CODE[code];
-  const c = pos?.c || 1;
-  const nb = livre.chapitres.length;
-  const pct = pos ? Math.round((c / nb) * 100) : 0;
-  const lien = `#/bible/lire/${code}/${c}${pos?.v ? '/' + pos.v : ''}`;
-  const nom = code === 'PSA' ? 'Psaume' : livre.nom;
-  return (
-    <section class="bb-encours">
-      <h2 class="bb-encours__titre"><Icone nom="bible" taille={22} /> {pos ? 'Reprendre ma lecture' : 'Commencer ma lecture'}</h2>
-      <div class="bb-encours__corps">
-        <a class="bb-encours__img" href={lien}><img src="/assets/paysages/arbre-coucher-de-soleil.webp" alt="" loading="lazy" /><b>{livre.nom}</b></a>
-        <div class="bb-encours__info">
-          <b>{nom} {c}{pos?.v ? ':' + pos.v : ''}</b>
-          <div class="bb-encours__ligne"><div class="progression progression--fine"><span style={{ width: Math.max(pct, 2) + '%' }} /></div><i>{pct} %</i></div>
-          <small>{pos ? `Chapitre ${c} sur ${nb}` : 'Commence par l\'Évangile de Jean'}</small>
-        </div>
-      </div>
-      <a class="bb-encours__go" href={lien}><Icone nom="lecture" taille={20} /> {pos ? `Reprendre : ${nom} ${c}` : 'Commencer la lecture'}</a>
-    </section>
-  );
-}
 
 // « La Bible sur mon téléphone » : un toucher la télécharge en entier (version choisie), pour la lire sans réseau.
 function BibleHorsLigne() {
@@ -70,28 +45,24 @@ function BibleHorsLigne() {
 
 // Écran 15 : accueil de la Bible.
 export function BibleAccueil() {
-  const pos = useSignal(positionLecture);
   useSignal(reglages);
-
   return (
     <div class="page bible-accueil">
-      <section class="bb-hero bb-hero--compact">
+      <ReprendreLecture />
+      <a class="bb-lire" href="#/bible/livres">
         <img src="/assets/photos/prier-femme-bible-matin.webp" alt="" />
-        <div class="bb-hero__texte">
-          <h1>Bible</h1>
-          <p>Lis, médite, comprends et vis la Parole de Dieu.</p>
-        </div>
-      </section>
-      <LectureEnCours pos={pos} />
+        <span class="bb-lire__texte">
+          <b>Lire la Bible</b>
+          <small>Choisis un livre, un chapitre, et lis la Parole de Dieu</small>
+          <span class="bb-lire__go">Ouvrir la Bible <Icone nom="chevron" taille={18} /></span>
+        </span>
+      </a>
       <CartePlanJour style="margin-top:12px" />
-      <section class="mq-liste-bloc" style="margin-top:16px">
-        <h2 class="mq-liste-titre">Aussi</h2>
-        <ul class="mq-liste">
-          {AUTRES.map(([lien, img, t]) => (
-            <li><a href={'#/' + lien}><img class="mq-liste__img" src={img} alt="" width="56" height="56" loading="lazy" /><b>{t}</b><Icone nom="chevron" taille={18} /></a></li>
-          ))}
-        </ul>
-      </section>
+      <ul class="bb-entrees">
+        {ENTREES.map(([lien, img, t, d]) => (
+          <li><a href={'#/' + lien}><img src={img} alt="" width="64" height="64" loading="lazy" /><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={18} /></a></li>
+        ))}
+      </ul>
       <BibleHorsLigne />
     </div>
   );

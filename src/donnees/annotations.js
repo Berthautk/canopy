@@ -33,3 +33,10 @@ const CLE_LECTURE = 'yeshaya:lecture';
 export const positionLecture = signal(null);
 export async function chargerPosition() { try { positionLecture.valeur = (await get(CLE_LECTURE)) || null; } catch {} }
 export async function memoriserPosition(code, c, v = null) { const p = positionLecture.valeur; if (p && p.code === code && p.c === c && p.v === v) return; const maj = Date.now(); positionLecture.valeur = { code, c, v, maj }; try { await set(CLE_LECTURE, { code, c, v, maj }); } catch {} }
+
+// « Reprendre ma lecture » peut être fermé (croix) : on retient la lecture fermée, sur l'accueil comme dans la Bible.
+// Dès qu'on lit de nouveau, la position change et le rappel revient.
+const CLE_FERMEE = 'yeshaya:lecture-fermee';
+const lireFermee = () => { try { return Number(localStorage.getItem(CLE_FERMEE)) || 0; } catch { return 0; } };
+export const lectureFermee = signal(lireFermee());
+export function fermerLecture() { const m = positionLecture.valeur?.maj || Date.now(); try { localStorage.setItem(CLE_FERMEE, String(m)); } catch {} lectureFermee.valeur = m; }
