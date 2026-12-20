@@ -6,7 +6,7 @@ import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
 import { installation, installer } from '../outils/telephone.js';
-import { aDuNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
+import { aDuNouveau, nombreNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
 import { publications, chargerPublications } from '../donnees/publications.js';
 import { barreLecture } from './barreLecture.js';
 import { RUBRIQUES, ouvrirRoute } from './Navigation.jsx';
@@ -95,7 +95,7 @@ export function Entete({ titre }) {
   return (
     <header class={'entete' + (titre && lecture ? ' entete--lecture' : '')} ref={ref}>
       <div class="entete__ligne">
-        <a class="entete__btn entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" />{aDuNouveau() && <i class="entete__pastille" aria-hidden="true" />}</a>
+        <a class="entete__btn entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" />{aDuNouveau() && <i class="entete__pastille" aria-hidden="true">{Math.min(nombreNouveau(), 9) || ''}{nombreNouveau() > 9 ? '+' : ''}</i>}</a>
         <a class="entete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Logo /></a>
         <a class="entete__btn entete__profil" href="#/plus" aria-label="Mon espace"><Avatar taille={34} /></a>
       </div>

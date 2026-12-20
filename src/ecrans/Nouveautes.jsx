@@ -18,6 +18,9 @@ const plusRecent = (genre) => publications.valeur.filter((x) => x.genre === genr
 export const nouveauPubs = (genre) => { const m = plusRecent(genre); return !!m && m > (pubsVues.valeur[genre] || ''); };
 const marquerPubs = (genre) => { const m = plusRecent(genre); if (!m) return; pubsVues.valeur = { ...pubsVues.valeur, [genre]: m }; try { localStorage.setItem(CLE_PUBS, JSON.stringify(pubsVues.valeur)); } catch { /* stockage indisponible */ } };
 export const aDuNouveau = () => ELEMENTS.some((x) => x.id > dernierVu.valeur) || nouveauPubs('annonce') || nouveauPubs('temoignage');
+// Combien de choses nouvelles : pour le chiffre rouge sur la cloche.
+const nbPubs = (genre) => publications.valeur.filter((x) => x.genre === genre && String(x.date || '') > (pubsVues.valeur[genre] || '')).length;
+export const nombreNouveau = () => ELEMENTS.filter((x) => x.id > dernierVu.valeur).length + nbPubs('annonce') + nbPubs('temoignage');
 export const toutVu = () => {
   const m = ELEMENTS.reduce((a, x) => (x.id > a ? x.id : a), '');
   dernierVu.valeur = m; try { localStorage.setItem(CLE, m); } catch { /* stockage indisponible */ }

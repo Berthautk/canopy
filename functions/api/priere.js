@@ -26,7 +26,7 @@ export async function refusAdmin(request, env) {
 }
 
 // POST : une personne envoie une demande de prière.
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!memeOrigine(request)) return json({ ok: false }, 403);
   if (!env.DB) return json({ ok: false, erreur: 'base non configurée' }, 503);
   const c = await corpsJson(request, 8000);
@@ -44,6 +44,11 @@ export async function onRequestPost({ request, env }) {
     .bind(new Date().toISOString(), texte, coupe(c.prenom, 40), coupe(c.contact, 80), c.repondre ? 1 : 0).run();
   // Suppression automatique après 12 mois (engagement de la politique de confidentialité).
   await env.DB.prepare('DELETE FROM requetes WHERE recu < ?').bind(new Date(Date.now() - 365 * 864e5).toISOString()).run();
+  // Alerte sur le téléphone de l'administrateur (application ntfy) : seulement « il y a du nouveau », jamais le texte du message.
+  if (env.NTFY_CANAL && /^[A-Za-z0-9_-]{8,64}$/.test(env.NTFY_CANAL)) {
+    const alerte = fetch('https://ntfy.sh/' + env.NTFY_CANAL, { method: 'POST', headers: { Title: 'Yeshaya', Tags: texte.startsWith('[Message] ') ? 'speech_balloon' : 'pray', Click: new URL(request.url).origin + '/#/admin' }, body: texte.startsWith('[Message] ') ? 'Nouveau message dans Yeshaya' : 'Nouvelle demande de prière dans Yeshaya' }).catch(() => {});
+    if (waitUntil) waitUntil(alerte);
+  }
   return json({ ok: true });
 }
 

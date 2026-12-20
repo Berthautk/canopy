@@ -201,7 +201,7 @@ a { color: inherit; text-decoration: none; }
 .maj-fenetre p { margin: 0 0 14px; color: var(--texte-doux); }
 
 .entete__cloche { position: relative; }
-.entete__pastille { position: absolute; top: 8px; right: 8px; width: 11px; height: 11px; border-radius: 50%; background: #e3241b; border: 2px solid var(--bleu-nuit); }
+.entete__pastille { position: absolute; top: 4px; right: 3px; min-width: 18px; height: 18px; padding: 0 4px; box-sizing: border-box; border-radius: 9px; background: #e3241b; color: #fff; border: 2px solid var(--bleu-nuit); font: 700 .68rem/14px var(--police-titre, sans-serif); text-align: center; font-style: normal; }
 
 /* Réactivité au toucher : pas de délai de double-toucher, et un retour visuel immédiat dès que le doigt touche. */
 html { touch-action: manipulation; }
