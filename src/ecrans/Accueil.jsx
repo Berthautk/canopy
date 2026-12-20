@@ -21,7 +21,7 @@ import { LigneReprise } from './Fidelite.jsx';
  './Fidelite.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
  '../donnees/suivi.js';
-import { rendezVousAVenir, quand, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
+import { rendezVousAVenir, quand, dateDe, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
  '../donnees/rendezVous.js';
 import { Icone } from '../composants/Icone.jsx';
  '../composants/Icone.jsx';
@@ -140,20 +140,35 @@ function Salut() {
   );
 }
 
-// Pour le berger : où en sont ses disciples cette semaine, d'un coup d'œil (visible seulement s'il en a).
+// Pour le berger : ses disciples en bannière qui se fait glisser de droite à gauche, pour que l'accueil ne s'allonge pas, même avec beaucoup de monde.
+// Le plus proche rendez-vous passe en premier ; chaque carte dit quand, où, et comment va la semaine du disciple.
 function MesDisciples() {
-  const [l] = useState(lireDisciples), [etats, setEtats] = useState({});
-  useEffect(() => { if (l.length) chargerEtats(l).then(setEtats); }, []);
+  const [l] = useState(lireDisciples), [etats, setEtats] = useState({}), [chargees, setChargees] = useState(false), [i, setI] = useState(0);
+  useEffect(() => { if (l.length) chargerEtats(l).then((e) => { setEtats(e); setChargees(true); }); }, []);
   if (!l.length) return null;
+  const maintenant = Date.now();
+  const liste = [...l].sort((a, b) => {
+    const ta = dateDe(a.rdv)?.getTime() ?? Infinity, tb = dateDe(b.rdv)?.getTime() ?? Infinity;
+    const va = ta > maintenant - 2 * 3600e3, vb = tb > maintenant - 2 * 3600e3;   // un rendez-vous passé depuis plus de 2 h passe après
+    return (va ? ta : Infinity) - (vb ? tb : Infinity) || a.prenom.localeCompare(b.prenom, 'fr');
+  });
+  const defile = (e) => { const r = e.currentTarget, c = r.firstElementChild; if (c) setI(Math.min(liste.length - 1, Math.round(r.scrollLeft / (c.offsetWidth + 10)))); };
   return (
-    <section class="mq-disc">
-      <h2 class="mq-titre">Mes disciples cette semaine</h2>
-      <div class="mq-disc__liste">{l.map((d) => (
-        <a class="mq-disc__ligne" href={'#/accompagner/encadreur/' + d.id}>
-          <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
-          <span class="ligne__corps"><b>{d.prenom}</b>{d.code ? (etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">Chargement…</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
-          <Icone nom="chevron" taille={20} />
-        </a>))}</div>
+    <section class="mq-disc" aria-label="Mes disciples">
+      <div class="mq-disc__tete"><h2 class="mq-titre">Mes disciples cette semaine</h2>{liste.length > 1 && <span class="mq-disc__n" aria-live="polite">{i + 1} / {liste.length}</span>}</div>
+      <div class="mq-disc__rail" onScroll={defile}>{liste.map((d) => {
+        const t = dateDe(d.rdv), proche = t && t.getTime() > maintenant - 2 * 3600e3;
+        return (
+          <a class="mq-disc__carte" href={'#/accompagner/encadreur/' + d.id}>
+            <span class="mq-disc__haut">
+              <span class="acc-chemin__icone acc-chemin__icone--lettre">{(d.prenom[0] || '?').toUpperCase()}</span>
+              <b>{d.prenom}</b>
+              <Icone nom="chevron" taille={18} />
+            </span>
+            <span class={'mq-disc__rdv' + (proche ? '' : ' mq-disc__rdv--vide')}><Icone nom="calendrier" taille={16} />{proche ? <span>{quand(d.rdv)}{d.lieu ? ' · ' + d.lieu : ''}</span> : <span>Rencontre pas encore fixée</span>}</span>
+            <span class="mq-disc__etat">{d.code ? (etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">{chargees ? 'Pas de réseau pour le moment' : 'Chargement…'}</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
+          </a>);
+      })}</div>
     </section>
   );
 }
