@@ -101,6 +101,12 @@ export function Fenetre({ pastille, titre, fermer, pied, grand, children }) {
   );
 }
 
+// L'ancienne page « Bilan de vie » à part : le bilan se remplit maintenant dans le carnet (thèmes 1 à 4).
+export function VersCarnetBilan() {
+  useEffect(() => { remplacer('accompagner/pas/pas-01-le-salut'); }, []);
+  return null;
+}
+
 // ---------- E01 · Accompagner ----------
 export function AccompagnerMenu() {
   return (

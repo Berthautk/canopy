@@ -949,7 +949,7 @@ export function BilanSynthese() {
       <p class="ligne__desc" style="margin:0 4px 10px">Pour le berger, avec l'accord du disciple. Ce ne sont pas des prières à réciter : ce sont des orientations. Laisse le Saint-Esprit te conduire dans les mots.</p>
       {urgent && <section class="carte bloc acc-urgent"><b>À traiter en priorité</b><p>Le bilan signale {parAxe.suicide ? 'des pensées suicidaires' : ''}{parAxe.suicide && parAxe.abus ? ' et ' : ''}{parAxe.abus ? 'des abus subis' : ''}. Commence par là, avec douceur, et suis les orientations ci-dessous.</p></section>}
       <section class="carte bloc acc-guide"><h3 style="margin-top:0">Règles du berger</h3><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></section>
-      {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. <a class="lien" href="#/accompagner/bilan">Le remplir</a></p>}
+      {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. Il se remplit dans le carnet, au fil des thèmes 1 à 4. <a class="lien" href="#/accompagner/pas/pas-01-le-salut">Ouvrir mon carnet</a></p>}
       {libres.length > 0 && <section class="carte bloc"><h3 style="margin-top:0">Qui est la personne</h3><ul class="acc-liste">{libres.map((t) => <li>{t}</li>)}</ul></section>}
       {axes.map((a) => { const o = f.orientations[a]; return (
         <section class="carte bloc acc-axe">
@@ -959,7 +959,7 @@ export function BilanSynthese() {
           <ul class="acc-liste">{o.orientations.map((t) => <li><TexteRefs texte={t} /></li>)}</ul>
           <Refs refs={o.versets} />
         </section>); })}
-      <a class="bouton bouton--contour" style="width:100%;margin-top:10px" href="#/accompagner/bilan">Revenir au bilan</a>
+      <a class="bouton bouton--contour" style="width:100%;margin-top:10px" href="#/accompagner/pas/pas-01-le-salut">Revenir à mon carnet</a>
     </div>
   );
 }
