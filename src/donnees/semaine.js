@@ -4,6 +4,7 @@
 // et de content/series/conseils-semaine.json (enseignements en plus, proposés thème par thème).
 import { NIVEAUX, ENSEIGNEMENTS, lienDe } from './contenu.js';
 
+const RESERVE = import.meta.glob('/content/series/lectures-semaine.json', { eager: true, import: 'default' })['/content/series/lectures-semaine.json']?.themes || {};
 const PLUS = import.meta.glob('/content/series/conseils-semaine.json', { eager: true, import: 'default' })['/content/series/conseils-semaine.json'] || {};
 
 // Titre et lien d'une référence : « nc5 », « dj4 » ou l'identifiant d'un enseignement.
@@ -31,7 +32,12 @@ export function conseilsSemaine(fiche, s) {
   // D'autres enseignements du même thème : pour changer chaque jour sans revenir sur ce qui est fait.
   const memes = lie ? ENSEIGNEMENTS.filter((e) => e.theme === lie.theme && e.id !== lie.id && !lecons.some((x) => x.lien.endsWith(e.id))).sort((a, b) => a.id.localeCompare(b.id)) : [];
   const autres = memes.map((e) => ({ titre: e.titre, lien: '#/grandir/enseignement/' + e.id, minutes: e.lecture_minutes }));
-  return { restantes, lecons, autres, lecture: lectureRestante(fiche, s), verset: fiche.verset_memoire };
+  const lecture = lectureRestante(fiche, s);
+  // Pour lire un chapitre par jour sans se répéter, même si la rencontre tarde ou si le thème revient : la réserve de chapitres du thème, à la suite.
+  const jours = [...(lecture?.jours || [])];
+  const deja = new Set(jours.map(chapitre));
+  for (const x of RESERVE[fiche.id]?.chapitres || []) if (!deja.has(chapitre(x))) { deja.add(chapitre(x)); jours.push(x); }
+  return { restantes, lecons, autres, lecture, lectureDuJour: jours, verset: fiche.verset_memoire };
 }
 
 // « Jacques 1:13-15 » → « Jacques 1 » : on lit un chapitre par jour.

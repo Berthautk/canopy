@@ -90,7 +90,7 @@ export function tachesDuJour(l, fiche, date = new Date(), devoir = []) {
   const s = l.semaine && l.semaine.pas === l.pas ? l.semaine : { fini: true, partie: -1 };
   const c = fiche ? conseilsSemaine(fiche, s) : null;
   const t = [];
-  const lect = c?.lecture?.jours || [];
+  const lect = c?.lectureDuJour || c?.lecture?.jours || [];
   if (lect.length) { const r = lect[jours % lect.length]; t.push({ cat: 'parole', titre: 'Lire la Parole', texte: r, lien: '#/bible/lire/' + refLien(r) }); }
   else t.push({ cat: 'parole', titre: 'Lire la Parole', texte: 'Lis un chapitre de ta Bible, lentement.', lien: '#/bible' });
   t.push({ cat: 'priere', titre: 'Prier', texte: 'La prière du jour : prier comme Paul, avec des mots simples.', lien: '#/priere/jour/aujourdhui' });
