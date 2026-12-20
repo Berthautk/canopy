@@ -79,7 +79,7 @@ export function etatSemaine(l) {
 }
 
 // Les tâches du jour. Chaque tâche a une clé stable, cochée dans le carnet du thème (le berger la voit).
-export function tachesDuJour(l, fiche, date = new Date()) {
+export function tachesDuJour(l, fiche, date = new Date(), devoir = []) {
   const { jours } = etatSemaine(l);
   const v = volumeDuPas(l.pas);
   const s = l.semaine && l.semaine.pas === l.pas ? l.semaine : { fini: true, partie: -1 };
@@ -88,12 +88,14 @@ export function tachesDuJour(l, fiche, date = new Date()) {
   const lect = c?.lecture?.jours || [];
   if (lect.length) { const r = lect[jours % lect.length]; t.push({ cat: 'parole', titre: 'Lire la Parole', texte: r, lien: '#/bible/lire/' + refLien(r) }); }
   else t.push({ cat: 'parole', titre: 'Lire la Parole', texte: 'Lis un chapitre de ta Bible, lentement.', lien: '#/bible' });
-  if (c?.verset) t.push({ cat: 'verset', titre: 'Mon verset à apprendre', texte: c.verset, lien: null });
   t.push({ cat: 'priere', titre: 'Prier', texte: 'La prière du jour : prier comme Paul, avec des mots simples.', lien: '#/priere/jour/aujourdhui' });
+  devoir = devoir.filter((d) => !/^Lis\b/.test(d));
   const lecons = [...(c?.lecons || []), ...(c?.autres || [])];
   if (lecons.length) { const x = lecons[jours % lecons.length]; t.push({ cat: 'enseignement', titre: 'Écouter ou lire un enseignement', texte: x.titre, lien: x.lien }); }
   const liste = PROCHAIN[v] || PROCHAIN[1];
-  t.push({ cat: 'prochain', titre: 'Pour mon prochain', texte: liste[(jours + date.getDate()) % liste.length], lien: null });
+  // L'activité du jour : le devoir de la semaine, un point par jour ; à défaut, un geste simple envers son prochain.
+  if (devoir.length) t.push({ cat: 'prochain', titre: 'Mon activité du jour', texte: devoir[jours % devoir.length], lien: null });
+  else t.push({ cat: 'prochain', titre: 'Mon activité du jour', texte: liste[(jours + date.getDate()) % liste.length], lien: null });
   return t.map((x) => ({ ...x, cle: 'j:' + cleJour(date) + ':' + x.cat }));
 }
 // « Jean 3:16-18 » → « JHN/3/16 » pour ouvrir la Bible (repli : Bible).

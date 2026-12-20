@@ -3,7 +3,7 @@
 import { etatDuDisciple } from './suivi.js';
 import { cleJour } from './programme.js';
 
-export const CATS = [['parole', 'Parole'], ['verset', 'Verset'], ['priere', 'Prière'], ['enseignement', 'Enseignement'], ['prochain', 'Prochain']];
+export const CATS = [['parole', 'Parole'], ['priere', 'Prière'], ['enseignement', 'Enseignement'], ['prochain', 'Prochain']];
 const NOMS_JOUR = ['D', 'L', 'M', 'M', 'J', 'V', 'S'];
 const JOUR = 864e5;
 

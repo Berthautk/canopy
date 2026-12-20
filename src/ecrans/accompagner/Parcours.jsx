@@ -260,8 +260,11 @@ function MaSemaine() {
   return (
     <div class="page acn acn-semaine">
       <Haut titre="Mon programme" retour="accompagner" />
-      <Visuel n="illu-semaine" forme="acn-visuel--bandeau" />
-      <section class="acn-rdv">
+      <ProgrammeNC />
+
+      <details class="acn-plie">
+        <summary>Mon carnet et mon berger</summary>
+        <section class="acn-rdv">
         <Ic n="calendrier" t={34} />
         <span class="acn-rdv__corps">
           {l.mode === 'relie'
@@ -271,33 +274,7 @@ function MaSemaine() {
         </span>
       </section>
 
-      <ProgrammeNC />
-
-      {f && preparer.length > 0 && <section class="acn-groupe">
-        <h3 class="acn-groupe__titre">Pour préparer la rencontre</h3>
-        {preparer.map((x) => (
-          <a class="acn-rang" href={'#/accompagner/pas/' + p.id}>
-            <span class="acn-chip">{x.total ? `${x.total} q.` : '·'}</span>
-            <span class="acn-rang__texte"><b>{x.r ? (x.r[0] === x.r[1] ? `Question ${x.r[0]}` : `Questions ${x.r[0]} à ${x.r[1]}`) : x.titre}</b><small>{x.titre}{x.total ? ` · ${x.rep} sur ${x.total} répondues` : ''}</small></span>
-            <Coche on={x.total > 0 && x.rep >= x.total} />
-          </a>))}
-      </section>}
-      {!f && <p class="acn-note">{etat.chargement ? 'Chargement…' : "Ce thème n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir."}</p>}
-
-      {messages.length > 0 && <section class="acn-groupe">
-        <h3 class="acn-groupe__titre">Message du jour</h3>
-        {messages.map((m) => { const lu = (pa.faits || []).includes(m.j); return (
-          <a class="acn-rang" href={'#/grandir/nouveau-converti/' + m.j}>
-            <span class="acn-chip">{m.j === jourMsg ? 'Auj.' : 'Hier'}</span>
-            <span class="acn-rang__texte"><b>{m.titre}</b><small>Jour {m.j} sur 30</small></span>
-            <Coche on={lu} />
-          </a>); })}
-      </section>}
-
-      <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
-
-      <details class="acn-plie">
-        <summary>Ce que Dieu m'a appris cette semaine</summary>
+        <a class="acn-bouton acn-bouton--plein" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet : thème {p.numero}</a>
         <BilanSemaine />
       </details>
       <details class="acn-plie">
