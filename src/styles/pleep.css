@@ -121,3 +121,57 @@
 /* Programme du nouveau converti (sur l'accueil) : même titre et mêmes coins */
 .pl .pgm { border-radius: 26px; }
 .pl .pgm h2 { font-family: var(--police-pl); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; }
+
+/* ===================================================================
+   Toutes les rubriques (Bible, Enseignements, Évangéliser, Accompagner,
+   pages du menu Plus) : même habillage par des styles communs.
+   Rien ne change dans les textes, les liens ni les données.
+   =================================================================== */
+
+/* grands titres */
+.titre-section { font-family: var(--police-pl); font-weight: 700; font-size: 1.3rem; letter-spacing: -.02em; margin: 24px 2px 12px; }
+.titre-section::before { display: none; }
+.mq-titre, .mq-liste-titre { font-family: var(--police-pl); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; border-left: 0; padding-left: 2px; }
+.bandeau-titre h2, .acn-titre, .chemin-hero h2, .acc-chemin b, .bb-entrees b, .bb-lire__texte b { font-family: var(--police-pl); font-weight: 700; letter-spacing: -.02em; }
+
+/* cartes très arrondies, boutons pilule */
+.carte { border-radius: 22px; }
+.carte-parcours img, .niveau-carte img { border-radius: 16px; }
+.bouton { border-radius: 999px; }
+.acn-bouton, .acn-carte { border-radius: 22px; }
+.champ { border-radius: 14px; }
+
+/* listes en lignes arrondies */
+.liste { gap: 10px; }
+.mq-liste { display: grid; gap: 10px; background: none; border: 0; border-radius: 0; overflow: visible; }
+.mq-liste li + li { border-top: 0; }
+.mq-liste a { border-radius: 22px; background: var(--surface); border: 1px solid var(--bord); }
+.mq-liste b { font-family: var(--police-pl); font-weight: 700; }
+.mq-liste__img { border-radius: 16px; }
+.bb-entrees a { border-radius: 22px; border-width: 1px; box-shadow: none; }
+
+/* photo du haut avec titre dessus (bannières des rubriques et des thèmes) */
+.banniere, .theme-hero { display: flex; flex-direction: column; justify-content: flex-end; min-height: 250px; border-radius: 0 0 32px 32px; box-shadow: none; background: var(--bleu-nuit); }
+.banniere::after, .theme-hero::after { background: linear-gradient(180deg, rgba(var(--pl-voile), .1) 0%, rgba(var(--pl-voile), .35) 45%, rgba(var(--pl-voile), .93) 100%); }
+.banniere__texte, .theme-hero__texte { max-width: 100%; padding: 0 20px 24px; gap: 10px; }
+.banniere__texte h2, .theme-hero__texte h2 { font-family: var(--police-pl); font-weight: 700; font-size: 2.2rem; line-height: 1.02; letter-spacing: -.035em; }
+.banniere__texte p { padding-left: 0; border-left: 0; color: #EEF1F6; font-size: 1rem; line-height: 1.4; }
+.banniere__texte::after { content: ''; display: block; width: 48px; height: 4px; border-radius: 4px; background: var(--or); }
+.theme-hero .pastille--or { background: var(--or); }
+.en-hero, .me-hero { border-radius: 0 0 32px 32px; }
+.en-hero h1, .me-hero h1 { font-family: var(--police-pl); font-weight: 700; letter-spacing: -.035em; }
+.en-hero p, .me-hero p { border-left-color: var(--or); }
+
+/* bandeau-titre (Accompagner…) : bleu nuit de Yeshaya au lieu du vert */
+.bandeau-titre { background: var(--bleu-nuit); border-radius: 0 0 32px 32px; padding: 18px 16px 20px; }
+:root[data-theme='sombre'] .bandeau-titre { background: #182740; }
+.bandeau-titre h2 { font-size: 1.7rem; line-height: 1.05; }
+
+/* carte photo « Lire la Bible » */
+.bb-lire { border-radius: 26px; box-shadow: none; }
+.bb-lire::after { background: linear-gradient(180deg, rgba(var(--pl-voile), .05) 20%, rgba(var(--pl-voile), .93) 100%); }
+.bb-lire__texte b { font-size: 2rem; }
+.bb-lire__go { background: var(--or); color: var(--pl-encre); box-shadow: none; font-weight: 700; }
+
+/* barre de recherche */
+.barre-recherche { border-radius: 999px; }
