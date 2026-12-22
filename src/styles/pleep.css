@@ -1,11 +1,12 @@
-/* ===== Habillage « style Pleep » (maquette du 22 déc. 2026) =====
+/* ===== Habillage « style Pleep » (maquette du 22 déc. 2026), aux couleurs de Yeshaya : bleu nuit et or =====
    Seulement l'habillage : Accueil et Prière (classe .pl) + barre du bas.
    Les fonds restent ceux de Yeshaya (clair le jour, bleu nuit la nuit). */
 :root {
-  --pl-citron: #C6F36B;
-  --pl-orange: #FFB84D;
-  --pl-encre: #172B49;              /* texte posé sur le citron ou l'orange */
-  --pl-accent: #3F6212;             /* vert lisible sur fond clair */
+  --pl-citron: var(--or);           /* couleur vive : l'or de Yeshaya (les noms restent ceux du 1er essai) */
+  --pl-orange: var(--or);
+  --pl-encre: #172B49;              /* texte posé sur l'or */
+  --pl-accent: var(--accent-texte); /* or lisible sur fond clair */
+  --pl-plein: var(--bleu-nuit);     /* cartes pleines (De l'équipe) */
   --pl-carte: var(--surface);
   --pl-ligne: #F3EEE2;              /* fond des lignes dans une carte */
   --pl-bord: var(--bord);
@@ -13,7 +14,8 @@
   --police-pl: 'Space Grotesk', var(--police-titre);
 }
 :root[data-theme='sombre'] {
-  --pl-accent: var(--pl-citron);
+  --pl-accent: var(--accent-texte);
+  --pl-plein: #22395E;
   --pl-ligne: #22365A;
   --pl-voile: 10, 19, 34;
 }
@@ -43,14 +45,12 @@
 .pl .mq-prog b { font-family: var(--police-pl); font-size: 1.15rem; }
 .pl .mq-prog i { width: 56px; height: 6px; background: var(--pl-ligne); }
 .pl .mq-prog em { background: var(--pl-citron); }
-:root:not([data-theme='sombre']) .pl .mq-prog em { background: #84CC16; }
+:root:not([data-theme='sombre']) .pl .mq-prog em { background: var(--or-fonce); }
 .pl .mq-pas { margin: 16px 0 14px; gap: 8px; }
 .pl .mq-pas a { min-height: 52px; padding: 10px 12px; border-radius: 16px; background: var(--pl-ligne); color: var(--texte); }
 .pl .mq-pas__txt { text-shadow: none; font-size: .95rem; line-height: 1.35; padding-right: 0; }
 .pl .mq-pas__txt b { color: var(--titre); }
 .pl .mq-coche { width: 30px; height: 30px; border: 2px solid var(--pl-accent); background: transparent; color: var(--pl-accent); font-weight: 700; font-size: .85rem; }
-.pl .mq-pas li:nth-child(2) .mq-coche { border-color: #C2700A; color: #C2700A; }
-:root[data-theme='sombre'] .pl .mq-pas li:nth-child(2) .mq-coche { border-color: var(--pl-orange); color: var(--pl-orange); }
 .pl .mq-pas--fait .mq-coche, :root[data-theme='sombre'] .pl .mq-pas--fait .mq-coche { background: var(--pl-citron); border-color: var(--pl-citron); color: var(--pl-encre); }
 .pl .mq-bouton, .pl .ps-maintenant__bouton { width: 100%; min-height: 56px; border-radius: 999px; background: var(--pl-citron); color: var(--pl-encre); font-family: var(--police-pl); font-weight: 700; font-size: 1.1rem; box-shadow: none; }
 .pl .mq-termine { color: var(--pl-accent); }
@@ -60,8 +60,8 @@
 .pl .diapo { aspect-ratio: auto; height: 230px; border-radius: 26px; box-shadow: none; }
 .pl .diapo::after { background: linear-gradient(180deg, rgba(var(--pl-voile), 0) 25%, rgba(var(--pl-voile), .93) 100%); }
 .pl .diapo__texte { left: 16px; right: 16px; top: 14px; bottom: 16px; }
-.pl .diapo__etiquette { background: var(--pl-orange); color: var(--pl-encre); font-weight: 700; font-size: .76rem; padding: 5px 11px; }
-.pl .diapo__badge { background: var(--pl-citron); color: var(--pl-encre); }
+.pl .diapo__etiquette { background: var(--or); color: var(--pl-encre); font-weight: 700; font-size: .76rem; padding: 5px 11px; }
+.pl .diapo__badge { background: #fff; color: var(--pl-encre); }
 .pl .diapo__texte b { font-family: var(--police-pl); font-size: 1.4rem; letter-spacing: -.02em; }
 .pl .carrousel__points button[aria-current='true'] { background: var(--pl-accent); }
 
@@ -71,16 +71,16 @@
 .pl .mq-reprendre__txt small { color: var(--texte-doux); }
 .pl .mq-barre { height: 5px; background: var(--pl-ligne); }
 .pl .mq-barre i { background: var(--pl-citron); }
-:root:not([data-theme='sombre']) .pl .mq-barre i { background: #84CC16; }
+:root:not([data-theme='sombre']) .pl .mq-barre i { background: var(--or-fonce); }
 
 /* De l'équipe : carte orange */
 .pl .mq-equipe__entete { margin-bottom: 10px; }
 .pl .mq-equipe__entete a, :root[data-theme='sombre'] .pl .mq-equipe__entete a { color: var(--pl-accent); font-weight: 700; }
-.pl .mq-equipe__carte { border-radius: 22px; padding: 10px 14px 10px 10px; background: var(--pl-orange); border: 0; box-shadow: none; color: var(--pl-encre); }
+.pl .mq-equipe__carte { border-radius: 22px; padding: 10px 14px 10px 10px; background: var(--pl-plein); border: 0; box-shadow: none; color: #fff; }
 .pl .mq-equipe__image { border-radius: 16px; }
 .pl .mq-equipe__txt b { font-family: var(--police-pl); font-size: 1.1rem; letter-spacing: -.01em; }
-.pl .mq-equipe__txt small { color: #2B2316; }
-.pl .mq-puce { background: rgba(23, 43, 73, .12); color: var(--pl-encre); text-transform: uppercase; letter-spacing: .06em; font-size: .7rem; }
+.pl .mq-equipe__txt small { color: #DCE3EE; }
+.pl .mq-puce { background: var(--or); color: var(--pl-encre); text-transform: uppercase; letter-spacing: .06em; font-size: .7rem; }
 
 /* Accompagner + Écris-nous : deux grandes tuiles */
 .pl .mq-duo { gap: 12px; }
