@@ -9,8 +9,7 @@ import { route } from '../../outils/routeur.js';
 import { ReglageYeux } from './Yeux.jsx';
 import { lireAVoixHaute } from '../../audio/voix.js';
 
-// affiches peintes : un nouveau nom de fichier, pour que les téléphones ne gardent pas l'ancienne image
-const PEINTES = { berger: 'berger-2', course: 'course-2', moisson: 'moisson-2', muraille: 'muraille-2', david: 'david-2', tempete: 'tempete-2', voyages: 'voyages-2', arche: 'arche-2', montee: 'montee-2', parole: 'parole-2', lanternes: 'lanternes-2', grave: 'grave-2', fil: 'fil-2', mystere: 'mystere-2', duel: 'duel-2', tribunal: 'tribunal-2' };
+// Affiches légères (public/jeux/affiches) : gardées d'avance dans le téléphone, elles s'affichent même sans réseau.
 
 // Tous les jeux sont des pages à part (public/jeux), en plein écran : [adresse, titre, description].
 const J = {
@@ -48,7 +47,7 @@ export function VersJeu({ jeu, id }) {
 const relaisCourse = () => { try { return JSON.parse(localStorage.getItem('course3d:relais')); } catch { return null; } };
 const Affiches = ({ jeux }) => (
   <div class="grands-jeux">{jeux.map((k) => { const relais = k === 'course' && relaisCourse(), [l, t, d] = J[k], fait = k === 'defi' && chemin.valeur.etoiles['defi-' + aujourdhui()];
-    return <a class="grand-jeu" href={'#/jouer/' + l}><img src={k === 'defi' ? '/assets/photos/jouer-trophee.webp' : `/assets/jeux/affiche-${PEINTES[k] || k}.webp`} alt="" loading="lazy" /><b>{t}</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : fait ? 'Relevé aujourd\'hui. Tu peux le refaire' : d}</span></a>; })}</div>
+    return <a class="grand-jeu" href={'#/jouer/' + l}><img src={`/jeux/affiches/${k}.webp`} alt="" /><b>{t}</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : fait ? 'Relevé aujourd\'hui. Tu peux le refaire' : d}</span></a>; })}</div>
 );
 
 // Rang, points et progression de « La Montée ».

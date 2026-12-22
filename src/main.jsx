@@ -26,6 +26,7 @@ import { chargerPourQuelquun } from './donnees/pourQuelquun.js';
 import { chargerDisciple } from './donnees/disciple.js';
 import { chargerStats } from './jeux/stats.js';
 import { chargerChemin } from './jeux/chemin.js';
+import { nettoyerImages, reessayerImages } from './outils/horsLigne.js';
 
 appliquer();                 // thème et taille du texte depuis la copie locale, avant le premier rendu
 chargerReglages();           // puis lecture d'IndexedDB
@@ -45,6 +46,8 @@ chargerPourQuelquun();
 chargerDisciple();
 chargerStats();
 chargerChemin();
+reessayerImages();
+nettoyerImages();
 render(<App />, document.getElementById('app'));
 typographieFrancaise(document.body);
 

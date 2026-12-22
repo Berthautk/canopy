@@ -44,7 +44,7 @@ export default defineConfig({
         clientsClaim: true,   // contrôle la page dès la 1re visite : ce qui est ouvert est gardé pour le hors ligne
         skipWaiting: true,
         // Coquille de l'app : précachée pour fonctionner hors ligne dès la 1re visite.
-        globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.png', 'jeux/portraits/*.webp', 'jeux/scenes/*.webp'],
+        globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.png', 'jeux/portraits/*.webp', 'jeux/scenes/*.webp', 'jeux/affiches/*.webp'],
         // Les illustrations ne sont pas précachées (poids) : mises en cache à la demande, ou toutes d'un coup (Mes téléchargements).
         globIgnores: ['assets/**', 'bible/**', 'islam/**'],   // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
         navigateFallback: '/index.html',
@@ -85,6 +85,8 @@ export default defineConfig({
             handler: 'CacheFirst',
             options: {
               cacheName: 'yeshaya-images',
+              // Un fichier absent renvoie la page d'accueil avec le code 200 : on ne garde jamais du HTML à la place d'une image.
+              plugins: [{ cacheWillUpdate: async ({ response }) => (response.status === 200 && !(response.headers.get('content-type') || '').includes('text/html') ? response : null) }],
               expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 365 },
             },
           },
