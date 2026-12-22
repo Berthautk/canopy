@@ -1,4 +1,5 @@
 import { AccueilNC } from '../composants/ProgrammeNC.jsx';
+import { RappelJour } from '../composants/RappelJour.jsx';
  '../composants/ProgrammeNC.jsx';
 import { Pastilles } from '../composants/Assiduite.jsx';
  '../composants/Assiduite.jsx';
@@ -397,6 +398,7 @@ export function Accueil() {
       <MaRencontre />
       <MesDisciples />
       <MaJournee />
+      <RappelJour />
       <BanniereNiveaux />
       <Reprendre reprendre={reprendre} />
       <DeLEquipe />

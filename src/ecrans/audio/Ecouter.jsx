@@ -7,13 +7,15 @@ import { useSignal } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
 
 // Écran 11 : lecteur audio plein écran.
+import { ListeEcoute } from './ListeEcoute.jsx';
+
 export function Ecouter({ id }) {
   const l = useSignal(lecteur);
   const piste = (id && AUDIOS[id]) || l.piste;
   const actif = piste && l.piste?.id === piste.id;
   useEffect(() => { if (piste && !l.piste) jouer(piste); }, [piste?.id]);   // ouvert depuis un lien partagé : prépare la lecture
 
-  if (!piste) return <div class="page"><p class="ligne__desc" style="margin-top:20px">Aucun audio en cours. Choisissez un enseignement à écouter.</p></div>;
+  if (!piste) return <ListeEcoute />;
   const pos = actif ? l.position : positionMemorisee(piste.id), duree = actif ? l.duree : 0;
 
   return (

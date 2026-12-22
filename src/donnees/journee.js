@@ -21,7 +21,8 @@ export const cocherPas = (id) => {
   try { localStorage.setItem(CLE, JSON.stringify({ date: aujourdhui(), faits: faitsJour.valeur })); } catch { /* stockage indisponible */ }
 };
 export const journeeDejaFinie = () => { try { return !!localStorage.getItem(CLE_FINIE); } catch { return false; } };
-export const noterJourneeFinie = () => { try { localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } };
+export const journeeFinie = signal(journeeDejaFinie());
+export const noterJourneeFinie = () => { try { localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } journeeFinie.valeur = true; };
 
 const estFaitNiveau = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
 

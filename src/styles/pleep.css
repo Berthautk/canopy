@@ -215,9 +215,42 @@
 .page > p:first-child { padding-top: 14px; }
 .apropos__nom h2 { font-family: var(--police-logo); }
 .segments:not(.segments--mini) button { letter-spacing: -.01em; }
-.segments:not(.segments--mini):has(> :nth-child(4)) { grid-auto-flow: row; grid-template-columns: 1fr 1fr; grid-auto-columns: auto; }
+.segments:not(.segments--mini):not(.admin-onglets):has(> :nth-child(4)) { grid-auto-flow: row; grid-template-columns: 1fr 1fr; grid-auto-columns: auto; }
 .duel__joueur:not(form *) { display: flex; align-items: center; gap: 12px; padding: 12px; }
 .tribunal-tete ~ .liste .duel__num { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--or); color: var(--pl-encre); font: 700 1rem var(--police-titre); }
 .mq-liste__ic, :root[data-theme='sombre'] .mq-liste__ic { color: var(--mq-vert); }
 :root[data-theme='sombre'] :is(.lien, .ref-inline, .chiffre b, .en-decision small, .en-suivi, .asd__plus) { color: var(--mq-vert); }
 :root[data-theme='sombre'] .en-suivi { border-color: var(--or); }
+/* Rappel de chaque jour, page Écouter, chiffres de l'administration */
+.rappel-jour { display: flex; flex-direction: column; gap: 12px; padding: 20px; margin-top: 12px; border-radius: 26px; }
+.rappel-jour h2 { display: flex; gap: 10px; align-items: flex-start; margin: 0; font-size: 1.25rem; line-height: 1.2; color: var(--titre); }
+.rappel-jour h2 svg { flex: none; color: var(--or); margin-top: 2px; }
+.rappel-jour p { margin: 0; }
+.rappel-jour .bouton { width: 100%; }
+.rappel-jour__fin { align-self: center; min-height: 40px; }
+.ecoute-liste__une { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 6px; min-height: 190px; padding: 18px 76px 18px 18px; border-radius: 26px; overflow: hidden; background: #172B49; color: #fff; isolation: isolate; }
+.ecoute-liste__une img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.ecoute-liste__une::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(23, 43, 73, .2), rgba(23, 43, 73, .92)); }
+.ecoute-liste__une b { font: 700 1.35rem/1.15 var(--police-titre); }
+.ecoute-liste__une .ecoute-liste__lire { position: absolute; right: 16px; bottom: 18px; width: 48px; height: 48px; }
+.ecoute-liste__ligne { display: flex; align-items: center; gap: 12px; padding: 10px; color: var(--texte); }
+.ecoute-liste__ligne img { flex: none; width: 64px; height: 64px; border-radius: 16px; object-fit: cover; }
+.ecoute-liste__ligne b { display: block; font: 600 1rem/1.25 var(--police-titre); color: var(--titre); }
+.ecoute-liste__ligne small { color: var(--texte-doux); }
+.ecoute-liste__lire { flex: none; width: 40px; height: 40px; }
+.ecoute-liste__themes { margin-bottom: 12px; }
+.admin-simple h4 { margin: 16px 0 4px; font-family: var(--police-titre); color: var(--titre); }
+.admin-chiffre { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; margin: 0; padding: 9px 0; border-top: 1px solid var(--bord); }
+.admin-chiffre b, .admin-part b { font: 700 1.4rem/1 var(--police-titre); color: var(--titre); text-align: right; overflow-wrap: normal; }
+.admin-part { margin: 12px 0; }
+.admin-part p { display: grid; grid-template-columns: 44px 1fr; gap: 12px; margin: 0 0 6px; align-items: center; }
+.admin-part strong { display: block; color: var(--titre); }
+.admin-part span { font-size: .9rem; }
+.admin-part i { display: block; height: 8px; border-radius: 9px; background: var(--surface-2); overflow: hidden; }
+.admin-part em { display: block; height: 100%; border-radius: 9px; background: var(--or); }
+.admin-part--ok em { background: var(--sauge); }
+.admin-part--gris em { background: var(--texte-doux); }
+.admin-simple .admin__direct b { color: var(--titre); }
+.admin-plus { margin-top: 12px; }
+.admin-plus > summary { cursor: pointer; padding: 16px; border-radius: 20px; border: 1px solid var(--bord); background: var(--surface); font: 600 1.02rem var(--police-titre); color: var(--titre); }
+.admin-onglets button { font-size: .84rem; padding-inline: 4px; }

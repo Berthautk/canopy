@@ -4,6 +4,7 @@ import { Icone } from '../composants/Icone.jsx';
 import { useSignal } from '../outils/signal.js';
 import { notifier } from '../composants/Notification.jsx';
 import { ACTIVITES, rythme, temps, sauverRythme, bilan, cocher, faitsDuJour, fichierCalendrier, MODELES_RAPPEL } from '../donnees/rythme.js';
+import { lienGoogleAgenda } from '../outils/agenda.js';
 import { compter } from '../donnees/mesure.js';
 
 const MOMENTS = [['05:30', 'Tôt le matin'], ['07:00', 'Le matin'], ['12:30', 'À midi'], ['19:00', 'Le soir'], ['21:30', 'Avant de dormir']];
@@ -238,6 +239,7 @@ export function Rappels() {
             <span class="ligne__corps"><span class="ligne__titre" style="display:block">{it.libelle || ACTIVITES[it.activite].nom}</span>
               <span class="ligne__desc">{it.heure.replace(':', ' h ')} · {it.minutes} min · {nomsJours(it.jours)}</span></span>
             <span class="rappel__actions">
+              <a class="rond" aria-label="Mettre dans Google Agenda" title="Mettre dans Google Agenda" href={lienGoogleAgenda(it)} target="_blank" rel="noopener noreferrer"><Icone nom="calendrier" taille={18} /></a>
               <button class="rond" aria-label="Modifier" onClick={() => setEdition({ libelle: ACTIVITES[it.activite].nom, ...it })}><Icone nom="note" taille={18} /></button>
               <button class="rond" aria-label="Supprimer" onClick={() => confirm('Supprimer ce rappel ?') && supprimer(it.id)}><Icone nom="corbeille" taille={18} /></button>
             </span>
@@ -250,7 +252,7 @@ export function Rappels() {
         <button onClick={() => nouveau({ libelle: '', activite: 'priere', heure: '07:00', minutes: 15, lien: '' })}>+ Autre</button></div>
       {items.length > 0 && <>
         <button class="bouton bouton--or" style="width:100%;margin-top:16px" onClick={telecharger}><Icone nom="calendrier" taille={20} /> Mettre mes rappels dans l'agenda du téléphone</button>
-        <p class="ligne__desc" style="margin:6px 4px">Le fichier s'ouvre avec l'application Agenda ou Calendrier : elle sonnera à chaque moment, même si Yeshaya est fermée. Après une modification, refais cette étape. Quand Yeshaya est ouverte, tu reçois aussi une notification.</p>
+        <p class="ligne__desc" style="margin:6px 4px">Avec Google Agenda, touche plutôt le petit calendrier à côté de chaque rappel. Le fichier, lui, s'ouvre avec l'application Agenda ou Calendrier : elle te préviendra à chaque moment, même si Yeshaya est fermée. Après une modification, refais cette étape. Quand Yeshaya est ouverte, tu reçois aussi une notification.</p>
       </>}
       <a class="bouton bouton--contour" href="#/equilibre" style="width:100%;margin-top:8px">Voir mon équilibre</a>
     </div>
