@@ -1932,3 +1932,39 @@ body.sans-defilement { overflow: hidden; }
 .bascule-fiche--retour { background: var(--or, #e7b53b); color: var(--bleu-nuit, #142340); left: 14px; right: 14px; justify-content: center; }
 @media print { .bascule-fiche { display: none; } }
 :root[data-theme='sombre'] .acc-question__texte { color: #8EC1F2; }
+
+/* ——— Jeux : accueil, plein écran pendant une partie, réponse qui monte du bas ——— */
+.app--jeux .sous-barre, .app--partie .pile-bas, .app--partie .entete__ligne, .app--partie .entete .bandeau-installer { display: none; }
+.app--partie .entete { padding-top: env(safe-area-inset-top, 0px); }
+body:has(.app--partie) { --barre-h: 0px !important; }
+.jeu-suite { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px; border-radius: 18px; background: var(--bleu-nuit); color: #fff; box-shadow: var(--ombre); }
+.jeu-suite img, .jeu-suite__ic { width: 62px; height: 62px; flex: none; border-radius: 14px; object-fit: cover; }
+.jeu-suite__ic { display: grid; place-items: center; background: var(--surface-2); color: var(--or-fonce); }
+.jeu-suite small { display: block; font: 600 .82rem var(--police-titre); color: #E3C47A; }
+.jeu-suite b { display: block; font: 700 1.05rem/1.25 var(--police-titre); }
+.jeu-suite .ligne__corps > span { font-size: .85rem; opacity: .9; }
+.jeu-suite em { flex: none; font: 700 .92rem var(--police-titre); background: var(--or); color: var(--bleu-nuit); border-radius: 22px; padding: 11px 15px; }
+.jeu-suite--claire { background: var(--surface); color: var(--titre); border: 1px solid var(--bord); }
+.jeu-suite--claire small { color: var(--or-fonce); }
+.grands-jeux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.grand-jeu { color: var(--titre); display: grid; align-content: start; gap: 3px; }
+.grand-jeu img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; display: block; margin-bottom: 6px; box-shadow: var(--ombre); }
+.grand-jeu b { font: 700 1rem/1.25 var(--police-titre); }
+.grand-jeu span { font-size: .85rem; line-height: 1.4; color: var(--texte-doux); }
+:root[data-taille='tres-grand'] .grands-jeux { grid-template-columns: 1fr; }
+.jeux-tete { position: relative; margin: 12px 0; border-radius: 18px; overflow: hidden; box-shadow: var(--ombre); }
+.jeux-tete img { display: block; width: 100%; height: 150px; object-fit: cover; }
+.jeux-tete p { position: absolute; inset: auto 0 0; margin: 0; padding: 34px 16px 12px; color: #fff; background: linear-gradient(transparent, rgba(15, 28, 50, .88)); }
+.jeux-tete b { display: block; font: 700 1.3rem var(--police-titre); } .jeux-tete small { font-size: .9rem; }
+.tribunal-tete > .jeu-suite__ic { margin: 0 auto 10px; }
+/* « sticky » et non « fixed » : la protection des yeux pose un filtre sur la page, qui décale les éléments fixes. */
+.jeu-feuille { position: sticky; z-index: 12; bottom: var(--barre-h); margin: auto -12px 0; max-height: 62dvh; overflow-y: auto; padding: 18px 18px calc(18px + env(safe-area-inset-bottom, 0px));
+  background: var(--surface); color: var(--texte); border-radius: 24px 24px 0 0; box-shadow: 0 -8px 30px rgba(15, 28, 50, .22); }
+.jeu-feuille h3 { margin: 0 0 6px; font: 700 1.2rem var(--police-titre); color: #2e8a54; } .jeu-feuille--faux h3, .jeu-feuille.reponse-chemin--faux h3 { color: #b8432f; }
+.jeu-feuille p { margin: 0 0 8px; line-height: 1.5; }
+.jeu-feuille__ref { display: flex; align-items: center; gap: 8px; min-height: 40px; font-weight: 700; color: var(--or-fonce); }
+.jeu-feuille .bouton { width: 100%; min-height: 54px; margin-top: 4px; }
+:root[data-theme='sombre'] .jeu-feuille h3 { color: #7fd0a0; } :root[data-theme='sombre'] .jeu-feuille--faux h3, :root[data-theme='sombre'] .jeu-feuille.reponse-chemin--faux h3 { color: #f0a08e; }
+.page:has(.jeu-feuille) { padding-bottom: 0; }
+.quiz:has(.jeu-feuille), .partie-chemin:has(.jeu-feuille) { display: flex; flex-direction: column; gap: 0; min-height: calc(100dvh - var(--haut-entete, 46px)); }
+.quiz:has(.jeu-feuille) .quiz__choix, .partie-chemin:has(.jeu-feuille) .quiz__choix { margin-bottom: 14px; }

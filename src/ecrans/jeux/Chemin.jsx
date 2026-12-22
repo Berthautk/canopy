@@ -197,10 +197,10 @@ function Partie({ n, k, rejouer }) {
         })}
       </div>
       {rep && (
-        <section class={'carte bloc reponse-chemin ' + (rep.juste ? 'reponse-chemin--juste' : 'reponse-chemin--faux')} role="status">
+        <section class={'jeu-feuille reponse-chemin ' + (rep.juste ? 'reponse-chemin--juste' : 'reponse-chemin--faux')} role="status">
           <h3>{rep.juste ? (combo >= 3 ? 'Excellent !' : 'Bonne réponse !') : vies > 0 ? 'Oups… une vie en moins' : 'Plus de vies !'}</h3>
           <p>{q.explication}</p>
-          <p class="ligne__desc">📖 {refLisible(q.reference)}</p>
+          <p class="jeu-feuille__ref"><Icone nom="bible" taille={18} /> {refLisible(q.reference)}</p>
           <button class="bouton bouton--or" style="width:100%" onClick={suivant}>{vies <= 0 || i === qs.length - 1 ? 'Voir le résultat' : 'Continuer'} <Icone nom="chevron" taille={18} /></button>
         </section>
       )}

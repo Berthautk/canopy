@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>David et Goliath · Yeshaya</title>
+<meta name="theme-color" content="#3a1f14">
+<link rel="icon" href="/favicon.ico">
+<link rel="manifest" href="/manifest.webmanifest">
+<style>
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(/jeux/poppins-500.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(/jeux/poppins-600.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(/jeux/poppins-700.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:800;font-display:swap;src:url(/jeux/poppins-800.woff2) format('woff2')}
+body{margin:0}[hidden]{display:none!important}
+:root{color-scheme:light;--n:#3a1f14;--o:#F4B63A;--c:#FFF6E3}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{background:#f6b26b;color:var(--c);font:500 16px/1.45 Poppins,system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+#jeu{position:fixed;inset:0;touch-action:none}#jeu canvas{display:block;width:100%;height:100%}
+button{font:700 16px Poppins,system-ui,sans-serif;border:0;cursor:pointer;color:inherit;min-height:44px}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#hud{position:fixed;inset:0 0 auto;max-width:620px;margin:auto;display:flex;gap:10px;align-items:center;pointer-events:none;padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left))}
+#bp{pointer-events:auto;width:46px;height:46px;border-radius:15px;background:rgba(58,31,20,.88);display:grid;place-items:center;flex:none}
+#in{flex:1;background:rgba(58,31,20,.88);border-radius:15px;padding:0 14px;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:600;font-size:14px}
+#pi{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}#pi i{width:13px;height:13px;border-radius:50%;background:#d8cfc2;box-shadow:inset -2px -3px 0 rgba(58,31,20,.35)}#pi i.x{opacity:.2}#pi i.c{background:#e8563a}
+#mot{position:fixed;left:0;right:0;top:15%;text-align:center;pointer-events:none;padding:0 18px;opacity:0;transition:opacity .2s;font:700 21px/1.3 Poppins}#mot.on{opacity:1}#mot span{display:inline-block;background:var(--n);border-radius:18px;padding:10px 18px}
+.v{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;overflow:auto;padding:20px max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}.v>*{width:100%;max-width:440px}
+#menu{background:linear-gradient(rgba(58,31,20,.4),transparent 32%,transparent 50%,rgba(58,31,20,.94) 78%)}
+h1{margin:max(10px,env(safe-area-inset-top)) 0 auto;font:800 clamp(40px,12vw,58px)/1 Poppins;text-wrap:balance;text-shadow:0 4px 0 rgba(58,31,20,.5)}
+.g{background:var(--o);color:var(--n);border-radius:20px;min-height:62px;font-size:20px;box-shadow:0 5px 0 #a8700e;margin-top:14px}.g:active{transform:translateY(4px);box-shadow:0 1px 0 #a8700e}
+.s{background:rgba(255,255,255,.15);border-radius:16px;margin-top:10px}
+#nv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#nv button{background:rgba(255,255,255,.15);border-radius:14px;font-size:14px;padding:0 4px}#nv [aria-pressed=true]{background:#fff;color:var(--n)}
+#menu p{font-size:14px;margin:12px 0 0}
+.f{justify-content:center;background:rgba(48,24,14,.86)}.f h2{font:800 32px/1.12 Poppins;margin:0 0 12px;text-wrap:balance}.f p{margin:0 0 14px;font-size:17px}.f cite{display:block;font-style:normal;font-weight:700;color:var(--o);margin-top:3px}
+#no{display:flex;justify-content:center;gap:12px;margin-bottom:14px}#no svg{width:62px;height:62px;flex:none}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+</style>
+</head>
+<body>
+<div id="jeu" aria-label="Vallée du jeu"></div>
+<div id="hud" hidden><button id="bp" aria-label="Pause"><svg width="18" height="18" fill="#FFF6E3"><rect x="2" y="1" width="5" height="16" rx="1.5"/><rect x="11" y="1" width="5" height="16" rx="1.5"/></svg></button><div id="in"><span id="ob"></span><span id="pi"></span></div></div>
+<div id="mot" role="status"></div>
+<section class="v" id="menu"><h1>David et Goliath</h1><div id="nv" role="group" aria-label="Tableau"></div><button class="g" id="go">Jouer</button><div class="deux"><button class="s" id="son"></button><button class="s" id="sortir">Quitter</button></div><p>D'après 1 Samuel 17. Le jeu imagine les détails des combats.</p></section>
+<section class="v f" id="fen" hidden></section>
+<script src="/jeux/three.min.js"></script>
+<script src="/jeux/david.js"></script>
+</body>
+</html>

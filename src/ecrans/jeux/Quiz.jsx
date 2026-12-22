@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { usePassage, TextePassage } from '../../composants/Verset.jsx';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 import { finQuiz, badge } from '../../jeux/stats.js';
 import { melanger } from '../../jeux/hasard.js';
@@ -9,24 +8,13 @@ import { VoixJeu } from '../../composants/VoixJeu.jsx';
 
 const LETTRES = ['A', 'B', 'C', 'D'];
 
-// Référence biblique d'une question : texte LSG lu dans la Bible (jamais retapé) + lien vers le passage.
-export function LienReference({ reference }) {
+// La référence seule, à toucher pour lire le passage.
+function LigneReference({ reference }) {
   const r = lireReference(reference);
-  const etat = usePassage(reference);
-  if (!r) return <span>{reference}</span>;
-  return (
-    <a class="carte ref-lien" href={`#/bible/lire/${r.code}/${r.c}/${r.v || 1}`}>
-      <span class="ref-lien__tete">
-        <span class="ligne__icone"><Icone nom="bible" /></span>
-        <span class="ligne__corps"><span class="ligne__desc" style="display:block">Référence biblique</span><span class="ligne__titre">{ecrireReference(r)}</span></span>
-        <Icone nom="chevron" taille={20} />
-      </span>
-      <TextePassage etat={etat} />
-    </a>
-  );
+  return r ? <a class="jeu-feuille__ref" href={`#/bible/lire/${r.code}/${r.c}/${r.v || 1}`}><Icone nom="bible" taille={18} /> Lire {ecrireReference(r)}</a> : null;
 }
 
-// Une question : 4 gros boutons, puis la réponse et l'explication (écrans 26 et 27).
+// Une question : 4 gros boutons ; la réponse et l'explication montent du bas, sans quitter la question.
 export function Question({ q, numero, total, surReponse, surSuivant, joueur }) {
   const ordre = useMemo(() => melanger([0, 1, 2, 3].slice(0, q.choix.length)), [q.id]);
   const [choix, setChoix] = useState(null);
@@ -39,29 +27,22 @@ export function Question({ q, numero, total, surReponse, surSuivant, joueur }) {
         : [{ texte: juste ? 'Bonne réponse !' : `Pas tout à fait. La bonne réponse est : ${q.choix[q.reponse]}.` }, { texte: q.explication }]} />
       <p class="quiz__compteur">Question {numero} / {total}</p>
       <div class="progression progression--fine"><span style={{ width: (numero / total) * 100 + '%' }} /></div>
-      {!repondu ? (
-        <>
-          <section class="carte quiz__question"><Icone nom="bible" taille={28} /><h2>{q.question}</h2></section>
-          <div class="quiz__choix">
-            {ordre.map((i, k) => (
-              <button class="carte choix" onClick={() => { setChoix(i); surReponse?.(i === q.reponse); }}>
-                <span class="choix__lettre">{LETTRES[k]}</span><span>{q.choix[i]}</span>
-              </button>
-            ))}
-          </div>
-        </>
-      ) : (
-        <>
-          <section class={'carte verdict ' + (juste ? 'verdict--juste' : 'verdict--faux')} role="status">
-            <span class="verdict__icone"><Icone nom={juste ? 'verifie' : 'fermer'} taille={30} /></span>
-            <div><h2>{juste ? 'Bonne réponse !' : 'Pas tout à fait…'}</h2>
-              <p>{juste ? q.choix[q.reponse] : <>La bonne réponse : <b>{q.choix[q.reponse]}</b></>}</p></div>
-          </section>
-          <section class="carte bloc"><h3><span class="ligne__icone"><Icone nom="ampoule" /></span> Explication</h3><p>{q.explication}</p></section>
-          <div style="margin-top:10px"><LienReference reference={q.reference} /></div>
-          <button class="bouton bouton--or quiz__suivant" onClick={() => { setChoix(null); surSuivant(); }}>
-            {numero < total ? 'Question suivante' : 'Voir mon résultat'} <Icone nom="chevron" taille={18} /></button>
-        </>
+      <section class="carte quiz__question"><Icone nom="bible" taille={28} /><h2>{q.question}</h2></section>
+      <div class="quiz__choix">
+        {ordre.map((i, k) => (
+          <button class={'carte choix' + (!repondu ? '' : i === q.reponse ? ' choix--bon' : i === choix ? ' choix--faux' : ' choix--eteint')} disabled={repondu} onClick={() => { setChoix(i); surReponse?.(i === q.reponse); }}>
+            <span class="choix__lettre">{LETTRES[k]}</span><span>{q.choix[i]}</span>
+          </button>
+        ))}
+      </div>
+      {repondu && (
+        <section class={'jeu-feuille ' + (juste ? 'jeu-feuille--juste' : 'jeu-feuille--faux')} role="status">
+          <h3>{juste ? 'Bonne réponse !' : 'Pas tout à fait…'}</h3>
+          {!juste && <p>La bonne réponse : <b>{q.choix[q.reponse]}</b></p>}
+          <p>{q.explication}</p>
+          <LigneReference reference={q.reference} />
+          <button class="bouton bouton--or" onClick={() => { setChoix(null); surSuivant(); }}>{numero < total ? 'Continuer' : 'Voir mon résultat'} <Icone nom="chevron" taille={18} /></button>
+        </section>
       )}
     </div>
   );

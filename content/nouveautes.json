@@ -1,6 +1,14 @@
 {
   "elements": [
     {
+      "id": "2026-12-22-grands-jeux",
+      "date": "2026-12-22",
+      "titre": "Deux grands jeux en 3D",
+      "texte": "La course de la vie est toute neuve : cours, saute, évite le péché, et Jésus vient te relever. Et prends la fronde de David face à Goliath.",
+      "lien": "#/jouer",
+      "image": "/assets/jeux/affiche-david.webp"
+    },
+    {
       "id": "2026-12-15-prier-comme-paul",
       "date": "2026-12-15",
       "titre": "Prier comme Paul : une fiche par jour",

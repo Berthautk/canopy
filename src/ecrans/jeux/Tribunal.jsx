@@ -32,15 +32,15 @@ export function Tribunal() {
 
   if (!partie) return (
     <div class="page">
-      <div class="tribunal-tete"><span aria-hidden="true">⚖️</span><h2>Le Tribunal de la Parole</h2>
-        <p>De 3 à 8 joueurs, sur un seul téléphone. Tous reçoivent en secret le même personnage de la Bible, sauf un : <b>l'imposteur</b>, qui ne connaît que le thème. Chacun donne un indice à voix haute, sans dire le nom. Puis on vote pour démasquer l'imposteur.</p></div>
+      <div class="tribunal-tete"><span class="jeu-suite__ic" aria-hidden="true"><Icone nom="balance" taille={34} /></span><h2>Le Tribunal de la Parole</h2>
+        <p>De 3 à 8 joueurs, un seul téléphone. Tous reçoivent le même personnage de la Bible, sauf <b>l'imposteur</b>. Chacun donne un indice, puis on vote.</p></div>
       <div class="liste">
-        {noms.map((n, i) => <div class="carte duel__joueur"><span class="duel__num">{i + 1}</span>
+        {noms.map((n, i) => <div class="carte duel-joueur"><span class="duel-joueur__num">{i + 1}</span>
           <input class="champ" value={n} placeholder={`Prénom du joueur ${i + 1}`} onInput={(e) => setNoms(noms.map((x, k) => (k === i ? e.target.value : x)))} />
           {noms.length > 3 && <button class="entete__btn" style="color:var(--texte-doux)" aria-label="Retirer" onClick={() => setNoms(noms.filter((_, k) => k !== i))}><Icone nom="fermer" taille={18} /></button>}</div>)}
       </div>
       {noms.length < 8 && <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => setNoms([...noms, ''])}>+ Ajouter un joueur</button>}
-      <button class="bouton bouton--or" style="width:100%;margin-top:12px" onClick={lancer}>⚖️ Commencer</button>
+      <button class="bouton bouton--or" style="width:100%;margin-top:12px" onClick={lancer}>Commencer</button>
     </div>
   );
 

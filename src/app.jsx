@@ -62,9 +62,8 @@ import { Confidentialite, VERSION_POLITIQUE } from './ecrans/Confidentialite.jsx
 import { DemanderPriere } from './ecrans/priere/DemanderPriere.jsx';
 import { EcrireEquipe } from './ecrans/EcrireEquipe.jsx';
 import { compterPage } from './donnees/mesure.js';
-import { Jouer, QuizDuJour, QuizThemes, BlocJeux, BLOCS } from './ecrans/jeux/Jouer.jsx';
+import { Jouer, QuizDuJour, QuizThemes, BlocJeux, BLOCS, VersJeu3D } from './ecrans/jeux/Jouer.jsx';
 import { PetitsAccueil, Alphabet, Compter, Trouver, CompleteMot } from './ecrans/jeux/Petits.jsx';
-import { Course } from './ecrans/jeux/Course.jsx';
 import { Tribunal } from './ecrans/jeux/Tribunal.jsx';
 import { Pelerin } from './ecrans/jeux/Pelerin.jsx';
 import { ProtectionYeux } from './ecrans/jeux/Yeux.jsx';
@@ -110,7 +109,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'section') return { veilles: 'Prier maintenant', proche: 'Prier pour un proche', journal: 'Journal et demandes', combat: "Prier pour l'évangélisation", evangelisation: "Prier pour l'évangélisation" }[c] || 'Prière';
   if (a === 'jouer') return {
     'quiz-du-jour': 'Quiz du jour', themes: c ? (QUIZ.find((q) => q.id === 'quiz-' + c)?.theme ?? 'Quiz') : 'Quiz par thème', complete: 'Complète le verset',
-    petits: 'Petits enfants', course: 'La course de la vie', tribunal: 'Le Tribunal de la Parole', pelerin: 'Le Pèlerin', bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux',
+    petits: 'Petits enfants', course: 'La course de la vie', david: 'David et Goliath', tribunal: 'Le Tribunal de la Parole', pelerin: 'Le Pèlerin', bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux',
     'qui-suis-je': 'Qui suis-je ?', chemin: 'Le Chemin de la foi', defi: 'Défi biblique du jour', memoriser: 'Mémoriser un verset', ordre: "Remets dans l'ordre", duel: 'Duel à deux', badges: 'Mes badges',
   }[b] ?? (b ? 'Jouer et apprendre' : null);
   if (a === 'islam') return b === 'coran' ? (c ? `Sourate ${c}` : 'Le Coran en français')
@@ -188,7 +187,7 @@ function Ecran({ r }) {
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
   if (a === 'jouer') return ({ 'quiz-du-jour': <QuizDuJour />, themes: <QuizThemes theme={c} niveau={d} />, complete: <CompleteVerset />,
     'qui-suis-je': <QuiSuisJe />, ordre: <Ordre id={c} />, duel: <Duel />, badges: <Badges />, chemin: c ? <NiveauChemin id={c} /> : <CheminFoi />, defi: <DefiDuJour />, memoriser: <Memoriser />,
-    petits: c === 'alphabet' ? <Alphabet /> : c === 'compter' ? <Compter /> : c === 'trouver' ? <Trouver /> : c === 'mot' ? <CompleteMot /> : <PetitsAccueil />, course: <Course />, tribunal: <Tribunal />, pelerin: <Pelerin />, bloc: <BlocJeux id={c} /> })[b] ?? <Jouer />;
+    petits: c === 'alphabet' ? <Alphabet /> : c === 'compter' ? <Compter /> : c === 'trouver' ? <Trouver /> : c === 'mot' ? <CompleteMot /> : <PetitsAccueil />, course: <VersJeu3D jeu="course" />, david: <VersJeu3D jeu="david" />, tribunal: <Tribunal />, pelerin: <Pelerin />, bloc: <BlocJeux id={c} /> })[b] ?? <Jouer />;
   if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
@@ -212,6 +211,9 @@ function Ecran({ r }) {
   if (v) return <div class="page" style="padding-top:12px"><Bientot titre={v[0]} image={v[1]} texte={v[2]} /></div>;
   return <div class="page" style="padding-top:12px"><Bientot titre="Page introuvable" texte="Cette page n'existe pas." /></div>;
 }
+
+// Une partie est en cours : les barres du haut et du bas se rangent, tout l'écran est pour le jeu.
+const enPartie = ([, b, c]) => !!b && !['bloc', 'badges', 'pelerin'].includes(b) && !(['petits', 'themes', 'chemin'].includes(b) && !c);
 
 export function App() {
   const r = useSignal(route);
@@ -241,7 +243,7 @@ export function App() {
   }
 
   return (
-    <div class={'app' + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
+    <div class={'app' + (r.segments[0] === 'jouer' ? (enPartie(r.segments) ? ' app--partie' : ' app--jeux') : '') + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
       {/* Les enseignements ont leur propre en-tête vert (maquette 07) : retour, logo, partager, menu. */}
       {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || ((r.segments[1] === 'decouvrir-jesus' || r.segments[1] === 'nouveau-converti') && r.segments[2]))) && <Entete titre={titre(r.segments)} />}
       <main id="contenu"><Ecran r={r} /></main>
