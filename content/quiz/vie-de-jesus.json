@@ -1,114 +1,249 @@
 {
- "id": "quiz-vie-de-jesus",
- "theme": "Vie de Jésus",
- "icone": "couronne",
- "questions": [
-  {
-   "id": "vie-de-jesus-01",
-   "niveau": "facile",
-   "question": "Dans quelle ville Jésus est-il né ?",
-   "choix": [
-    "Nazareth",
-    "Bethléhem",
-    "Jérusalem",
-    "Capernaüm"
-   ],
-   "reponse": 1,
-   "explication": "Jésus est né à Bethléhem, en Judée, au temps du roi Hérode.",
-   "reference": "Mt 2:1",
-   "verifie": false
-  },
-  {
-   "id": "vie-de-jesus-02",
-   "niveau": "facile",
-   "question": "Qui a baptisé Jésus dans le Jourdain ?",
-   "choix": [
-    "Pierre",
-    "Jean-Baptiste",
-    "Jacques",
-    "André"
-   ],
-   "reponse": 1,
-   "explication": "Jésus est venu de Galilée jusqu'au Jourdain pour être baptisé par Jean-Baptiste.",
-   "reference": "Mt 3:13",
-   "verifie": false
-  },
-  {
-   "id": "vie-de-jesus-03",
-   "niveau": "facile",
-   "question": "Combien d'apôtres Jésus a-t-il établis ?",
-   "choix": [
-    "Sept",
-    "Dix",
-    "Douze",
-    "Soixante-dix"
-   ],
-   "reponse": 2,
-   "explication": "Jésus a établi douze apôtres pour qu'ils soient avec lui et pour les envoyer prêcher.",
-   "reference": "Mc 3:14",
-   "verifie": false
-  },
-  {
-   "id": "vie-de-jesus-04",
-   "niveau": "moyen",
-   "question": "Combien de jours Jésus a-t-il jeûné dans le désert ?",
-   "choix": [
-    "Sept",
-    "Douze",
-    "Trente",
-    "Quarante"
-   ],
-   "reponse": 3,
-   "explication": "Jésus a jeûné quarante jours et quarante nuits dans le désert, avant d'être tenté.",
-   "reference": "Mt 4:2",
-   "verifie": false
-  },
-  {
-   "id": "vie-de-jesus-05",
-   "niveau": "moyen",
-   "question": "Dans quelle ville Jésus a-t-il grandi ?",
-   "choix": [
-    "Bethléhem",
-    "Nazareth",
-    "Jéricho",
-    "Béthanie"
-   ],
-   "reponse": 1,
-   "explication": "Joseph s'est établi à Nazareth avec Marie et l'enfant : c'est pourquoi Jésus fut appelé Nazaréen.",
-   "reference": "Mt 2:23",
-   "verifie": false
-  },
-  {
-   "id": "vie-de-jesus-06",
-   "niveau": "moyen",
-   "question": "Quel disciple a renié Jésus trois fois ?",
-   "choix": [
-    "Jean",
-    "Judas",
-    "Pierre",
-    "Thomas"
-   ],
-   "reponse": 2,
-   "explication": "Jésus avait annoncé que Pierre le renierait trois fois avant que le coq chante, et c'est ce qui arriva.",
-   "reference": "Lc 22:60-61",
-   "verifie": false
-  },
-  {
-   "id": "vie-de-jesus-07",
-   "niveau": "expert",
-   "question": "Chez quel souverain sacrificateur Jésus fut-il conduit après son arrestation, selon Matthieu ?",
-   "choix": [
-    "Caïphe",
-    "Gamaliel",
-    "Nicodème",
-    "Zacharie"
-   ],
-   "reponse": 0,
-   "explication": "Après son arrestation, Jésus fut emmené chez Caïphe, où étaient réunis les scribes et les anciens.",
-   "reference": "Mt 26:57",
-   "verifie": false
-  }
- ],
- "auteur": "Équipe Yeshaya",
- "date_ajout": "2026-11-14"
+  "id": "quiz-vie-de-jesus",
+  "theme": "Vie de Jésus",
+  "icone": "couronne",
+  "questions": [
+    {
+      "id": "vie-de-jesus-01",
+      "niveau": "facile",
+      "question": "Dans quelle ville Jésus est-il né ?",
+      "choix": [
+        "Nazareth",
+        "Bethléhem",
+        "Jérusalem",
+        "Capernaüm"
+      ],
+      "reponse": 1,
+      "explication": "Jésus est né à Bethléhem, en Judée, au temps du roi Hérode.",
+      "reference": "Mt 2:1",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-02",
+      "niveau": "facile",
+      "question": "Qui a baptisé Jésus dans le Jourdain ?",
+      "choix": [
+        "Pierre",
+        "Jean-Baptiste",
+        "Jacques",
+        "André"
+      ],
+      "reponse": 1,
+      "explication": "Jésus est venu de Galilée jusqu'au Jourdain pour être baptisé par Jean-Baptiste.",
+      "reference": "Mt 3:13",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-03",
+      "niveau": "facile",
+      "question": "Combien d'apôtres Jésus a-t-il établis ?",
+      "choix": [
+        "Sept",
+        "Dix",
+        "Douze",
+        "Soixante-dix"
+      ],
+      "reponse": 2,
+      "explication": "Jésus a établi douze apôtres pour qu'ils soient avec lui et pour les envoyer prêcher.",
+      "reference": "Mc 3:14",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-04",
+      "niveau": "moyen",
+      "question": "Combien de jours Jésus a-t-il jeûné dans le désert ?",
+      "choix": [
+        "Sept",
+        "Douze",
+        "Trente",
+        "Quarante"
+      ],
+      "reponse": 3,
+      "explication": "Jésus a jeûné quarante jours et quarante nuits dans le désert, avant d'être tenté.",
+      "reference": "Mt 4:2",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-05",
+      "niveau": "moyen",
+      "question": "Dans quelle ville Jésus a-t-il grandi ?",
+      "choix": [
+        "Bethléhem",
+        "Nazareth",
+        "Jéricho",
+        "Béthanie"
+      ],
+      "reponse": 1,
+      "explication": "Joseph s'est établi à Nazareth avec Marie et l'enfant : c'est pourquoi Jésus fut appelé Nazaréen.",
+      "reference": "Mt 2:23",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-06",
+      "niveau": "moyen",
+      "question": "Quel disciple a renié Jésus trois fois ?",
+      "choix": [
+        "Jean",
+        "Judas",
+        "Pierre",
+        "Thomas"
+      ],
+      "reponse": 2,
+      "explication": "Jésus avait annoncé que Pierre le renierait trois fois avant que le coq chante, et c'est ce qui arriva.",
+      "reference": "Lc 22:60-61",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-07",
+      "niveau": "expert",
+      "question": "Chez quel souverain sacrificateur Jésus fut-il conduit après son arrestation, selon Matthieu ?",
+      "choix": [
+        "Caïphe",
+        "Gamaliel",
+        "Nicodème",
+        "Zacharie"
+      ],
+      "reponse": 0,
+      "explication": "Après son arrestation, Jésus fut emmené chez Caïphe, où étaient réunis les scribes et les anciens.",
+      "reference": "Mt 26:57",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-08",
+      "niveau": "facile",
+      "question": "Dans quoi Marie coucha-t-elle Jésus à sa naissance ?",
+      "choix": [
+        "Un lit de roi",
+        "Une corbeille",
+        "Une crèche",
+        "Un berceau d'or"
+      ],
+      "reponse": 2,
+      "explication": "Il n'y avait pas de place dans l'hôtellerie. Marie coucha Jésus dans une crèche.",
+      "reference": "Lc 2:7",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-09",
+      "niveau": "facile",
+      "question": "Sur quel animal Jésus entra-t-il à Jérusalem ?",
+      "choix": [
+        "Un chameau",
+        "Un bœuf",
+        "Un ânon",
+        "Un cheval blanc"
+      ],
+      "reponse": 2,
+      "explication": "Jésus trouva un ânon et s'assit dessus, et la foule criait : Hosanna !",
+      "reference": "Jn 12:14",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-10",
+      "niveau": "facile",
+      "question": "Que dit Jésus au sujet des petits enfants ?",
+      "choix": [
+        "Envoyez-les chez eux",
+        "Laissez-les venir à moi",
+        "Faites-les taire",
+        "Qu'ils reviennent plus grands"
+      ],
+      "reponse": 1,
+      "explication": "Jésus dit : laissez venir à moi les petits enfants, car le royaume de Dieu est pour ceux qui leur ressemblent.",
+      "reference": "Mc 10:14",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-11",
+      "niveau": "moyen",
+      "question": "Que fit Jésus à ses disciples pendant le dernier souper ?",
+      "choix": [
+        "Il leur donna de l'argent",
+        "Il leur coupa les cheveux",
+        "Il leur donna des épées",
+        "Il leur lava les pieds"
+      ],
+      "reponse": 3,
+      "explication": "Jésus versa de l'eau dans un bassin et lava les pieds de ses disciples, pour leur donner un exemple.",
+      "reference": "Jn 13:5",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-12",
+      "niveau": "moyen",
+      "question": "Avec qui Jésus parla-t-il de l'eau vive au bord d'un puits ?",
+      "choix": [
+        "Marie de Magdala",
+        "Une femme de Samarie",
+        "Marthe",
+        "La mère de Pierre"
+      ],
+      "reponse": 1,
+      "explication": "Au puits de Jacob, Jésus dit à la Samaritaine qu'il pouvait lui donner de l'eau vive.",
+      "reference": "Jn 4:7-10",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-13",
+      "niveau": "moyen",
+      "question": "Où Jésus pria-t-il la nuit de son arrestation ?",
+      "choix": [
+        "À Cana",
+        "À Capernaüm",
+        "À Gethsémané",
+        "À Bethléhem"
+      ],
+      "reponse": 2,
+      "explication": "À Gethsémané, Jésus pria : non pas ce que je veux, mais ce que tu veux.",
+      "reference": "Mt 26:36",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-14",
+      "niveau": "moyen",
+      "question": "Qui porta la croix derrière Jésus ?",
+      "choix": [
+        "Joseph d'Arimathée",
+        "Simon de Cyrène",
+        "Pierre",
+        "Nicodème"
+      ],
+      "reponse": 1,
+      "explication": "Les soldats prirent Simon de Cyrène, qui revenait des champs, et le chargèrent de la croix.",
+      "reference": "Lc 23:26",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-15",
+      "niveau": "expert",
+      "question": "Quels deux hommes apparurent avec Jésus lors de la transfiguration ?",
+      "choix": [
+        "Abraham et David",
+        "Moïse et Élie",
+        "Ésaïe et Jérémie",
+        "Noé et Daniel"
+      ],
+      "reponse": 1,
+      "explication": "Pierre, Jacques et Jean virent Moïse et Élie s'entretenir avec Jésus.",
+      "reference": "Mt 17:3",
+      "verifie": false
+    },
+    {
+      "id": "vie-de-jesus-16",
+      "niveau": "expert",
+      "question": "Vers quel village marchaient les deux disciples qui rencontrèrent Jésus ressuscité ?",
+      "choix": [
+        "Emmaüs",
+        "Béthanie",
+        "Naïn",
+        "Bethphagé"
+      ],
+      "reponse": 0,
+      "explication": "Sur le chemin d'Emmaüs, ils ne le reconnurent pas tout de suite. Leurs yeux s'ouvrirent quand il rompit le pain.",
+      "reference": "Lc 24:13",
+      "verifie": false
+    }
+  ],
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-11-14"
 }

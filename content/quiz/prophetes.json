@@ -1,99 +1,234 @@
 {
- "id": "quiz-prophetes",
- "theme": "Prophètes",
- "icone": "parchemin",
- "questions": [
-  {
-   "id": "prophetes-01",
-   "niveau": "facile",
-   "question": "Quel prophète fut englouti par un grand poisson ?",
-   "choix": [
-    "Jonas",
-    "Élie",
-    "Amos",
-    "Osée"
-   ],
-   "reponse": 0,
-   "explication": "L'Éternel fit venir un grand poisson pour engloutir Jonas ; il y resta trois jours et trois nuits.",
-   "reference": "Jon 2:1",
-   "verifie": false
-  },
-  {
-   "id": "prophetes-02",
-   "niveau": "facile",
-   "question": "Quel prophète monta au ciel dans un tourbillon ?",
-   "choix": [
-    "Élisée",
-    "Élie",
-    "Ésaïe",
-    "Ézéchiel"
-   ],
-   "reponse": 1,
-   "explication": "Un char de feu sépara Élie et Élisée, et Élie monta au ciel dans un tourbillon.",
-   "reference": "2 R 2:11",
-   "verifie": false
-  },
-  {
-   "id": "prophetes-03",
-   "niveau": "moyen",
-   "question": "Quel prophète a annoncé qu'une jeune fille enfanterait un fils appelé Emmanuel ?",
-   "choix": [
-    "Jérémie",
-    "Ésaïe",
-    "Michée",
-    "Daniel"
-   ],
-   "reponse": 1,
-   "explication": "Ésaïe annonce un fils dont le nom, Emmanuel, signifie « Dieu avec nous ».",
-   "reference": "És 7:14",
-   "verifie": false
-  },
-  {
-   "id": "prophetes-04",
-   "niveau": "moyen",
-   "question": "Quel prophète a annoncé que le chef d'Israël sortirait de Bethléhem ?",
-   "choix": [
-    "Michée",
-    "Joël",
-    "Amos",
-    "Malachie"
-   ],
-   "reponse": 0,
-   "explication": "Michée annonce que celui qui dominera sur Israël sortira de Bethléhem, petite ville de Juda.",
-   "reference": "Mi 5:1",
-   "verifie": false
-  },
-  {
-   "id": "prophetes-05",
-   "niveau": "moyen",
-   "question": "Sur quel mont Élie a-t-il affronté les prophètes de Baal ?",
-   "choix": [
-    "Le Sinaï",
-    "Le Carmel",
-    "Le mont Sion",
-    "L'Hermon"
-   ],
-   "reponse": 1,
-   "explication": "Élie fit rassembler tout Israël et les prophètes de Baal sur le mont Carmel.",
-   "reference": "1 R 18:19",
-   "verifie": false
-  },
-  {
-   "id": "prophetes-06",
-   "niveau": "expert",
-   "question": "Quel prophète a vu en vision une vallée remplie d'ossements ?",
-   "choix": [
-    "Ézéchiel",
-    "Daniel",
-    "Zacharie",
-    "Jérémie"
-   ],
-   "reponse": 0,
-   "explication": "La main de l'Éternel transporta Ézéchiel dans une vallée remplie d'ossements, auxquels Dieu rendit la vie.",
-   "reference": "Ez 37:1",
-   "verifie": false
-  }
- ],
- "auteur": "Équipe Yeshaya",
- "date_ajout": "2026-11-14"
+  "id": "quiz-prophetes",
+  "theme": "Prophètes",
+  "icone": "parchemin",
+  "questions": [
+    {
+      "id": "prophetes-01",
+      "niveau": "facile",
+      "question": "Quel prophète fut englouti par un grand poisson ?",
+      "choix": [
+        "Jonas",
+        "Élie",
+        "Amos",
+        "Osée"
+      ],
+      "reponse": 0,
+      "explication": "L'Éternel fit venir un grand poisson pour engloutir Jonas ; il y resta trois jours et trois nuits.",
+      "reference": "Jon 2:1",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-02",
+      "niveau": "facile",
+      "question": "Quel prophète monta au ciel dans un tourbillon ?",
+      "choix": [
+        "Élisée",
+        "Élie",
+        "Ésaïe",
+        "Ézéchiel"
+      ],
+      "reponse": 1,
+      "explication": "Un char de feu sépara Élie et Élisée, et Élie monta au ciel dans un tourbillon.",
+      "reference": "2 R 2:11",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-03",
+      "niveau": "moyen",
+      "question": "Quel prophète a annoncé qu'une jeune fille enfanterait un fils appelé Emmanuel ?",
+      "choix": [
+        "Jérémie",
+        "Ésaïe",
+        "Michée",
+        "Daniel"
+      ],
+      "reponse": 1,
+      "explication": "Ésaïe annonce un fils dont le nom, Emmanuel, signifie « Dieu avec nous ».",
+      "reference": "És 7:14",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-04",
+      "niveau": "moyen",
+      "question": "Quel prophète a annoncé que le chef d'Israël sortirait de Bethléhem ?",
+      "choix": [
+        "Michée",
+        "Joël",
+        "Amos",
+        "Malachie"
+      ],
+      "reponse": 0,
+      "explication": "Michée annonce que celui qui dominera sur Israël sortira de Bethléhem, petite ville de Juda.",
+      "reference": "Mi 5:1",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-05",
+      "niveau": "moyen",
+      "question": "Sur quel mont Élie a-t-il affronté les prophètes de Baal ?",
+      "choix": [
+        "Le Sinaï",
+        "Le Carmel",
+        "Le mont Sion",
+        "L'Hermon"
+      ],
+      "reponse": 1,
+      "explication": "Élie fit rassembler tout Israël et les prophètes de Baal sur le mont Carmel.",
+      "reference": "1 R 18:19",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-06",
+      "niveau": "expert",
+      "question": "Quel prophète a vu en vision une vallée remplie d'ossements ?",
+      "choix": [
+        "Ézéchiel",
+        "Daniel",
+        "Zacharie",
+        "Jérémie"
+      ],
+      "reponse": 0,
+      "explication": "La main de l'Éternel transporta Ézéchiel dans une vallée remplie d'ossements, auxquels Dieu rendit la vie.",
+      "reference": "Ez 37:1",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-07",
+      "niveau": "facile",
+      "question": "Où Jonas voulut-il fuir au lieu d'aller à Ninive ?",
+      "choix": [
+        "Jérusalem",
+        "Damas",
+        "Babylone",
+        "Tarsis"
+      ],
+      "reponse": 3,
+      "explication": "Jonas descendit à Japho et prit un navire pour Tarsis, loin de la face de l'Éternel.",
+      "reference": "Jon 1:3",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-08",
+      "niveau": "facile",
+      "question": "Combien de temps Jonas resta-t-il dans le ventre du poisson ?",
+      "choix": [
+        "Un jour",
+        "Trois jours et trois nuits",
+        "Quarante jours",
+        "Sept jours"
+      ],
+      "reponse": 1,
+      "explication": "Jonas fut dans le ventre du poisson trois jours et trois nuits, et il pria l'Éternel.",
+      "reference": "Jon 2:1",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-09",
+      "niveau": "moyen",
+      "question": "Que dit Ésaïe quand le Seigneur demanda : Qui enverrai-je ?",
+      "choix": [
+        "Je suis trop jeune",
+        "Envoie mon frère",
+        "Laisse-moi dormir",
+        "Me voici, envoie-moi"
+      ],
+      "reponse": 3,
+      "explication": "Ésaïe entendit la voix du Seigneur et répondit : Me voici, envoie-moi.",
+      "reference": "És 6:8",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-10",
+      "niveau": "moyen",
+      "question": "Dans quoi Élie entendit-il l'Éternel à Horeb ?",
+      "choix": [
+        "Un feu",
+        "Un grand vent",
+        "Un murmure doux et léger",
+        "Un tremblement de terre"
+      ],
+      "reponse": 2,
+      "explication": "L'Éternel n'était ni dans le vent, ni dans le tremblement de terre, ni dans le feu. Après le feu vint un murmure doux et léger.",
+      "reference": "1 R 19:12",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-11",
+      "niveau": "moyen",
+      "question": "Que laissa tomber Élie, et que releva Élisée ?",
+      "choix": [
+        "Sa ceinture",
+        "Son manteau",
+        "Son livre",
+        "Son bâton"
+      ],
+      "reponse": 1,
+      "explication": "Élisée releva le manteau d'Élie, frappa les eaux, et elles se partagèrent.",
+      "reference": "2 R 2:13",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-12",
+      "niveau": "moyen",
+      "question": "Quel prophète fut jeté dans une citerne pleine de boue ?",
+      "choix": [
+        "Daniel",
+        "Amos",
+        "Jérémie",
+        "Ésaïe"
+      ],
+      "reponse": 2,
+      "explication": "On descendit Jérémie avec des cordes dans une citerne où il n'y avait pas d'eau, mais de la boue.",
+      "reference": "Jr 38:6",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-13",
+      "niveau": "expert",
+      "question": "Quel prophète était berger et cultivait des sycomores ?",
+      "choix": [
+        "Michée",
+        "Amos",
+        "Osée",
+        "Joël"
+      ],
+      "reponse": 1,
+      "explication": "Amos dit : je suis berger, et je cultive des sycomores. L'Éternel m'a pris derrière le troupeau.",
+      "reference": "Am 7:14",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-14",
+      "niveau": "expert",
+      "question": "Quel prophète a annoncé : je répandrai mon esprit sur toute chair ?",
+      "choix": [
+        "Joël",
+        "Abdias",
+        "Aggée",
+        "Nahum"
+      ],
+      "reponse": 0,
+      "explication": "Dieu l'a promis par Joël, et Pierre a cité cette parole le jour de la Pentecôte.",
+      "reference": "Joël 2:28",
+      "verifie": false
+    },
+    {
+      "id": "prophetes-15",
+      "niveau": "expert",
+      "question": "Que vit Jérémie chez le potier ?",
+      "choix": [
+        "Une maison détruite",
+        "Un four éteint",
+        "Un vase manqué, refait en un autre vase",
+        "Un vase rempli d'or"
+      ],
+      "reponse": 2,
+      "explication": "Le potier refit un autre vase avec l'argile. L'Éternel dit : vous êtes dans ma main comme l'argile.",
+      "reference": "Jr 18:4",
+      "verifie": false
+    }
+  ],
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-11-14"
 }

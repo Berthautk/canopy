@@ -44,7 +44,7 @@ export default defineConfig({
         clientsClaim: true,   // contrôle la page dès la 1re visite : ce qui est ouvert est gardé pour le hors ligne
         skipWaiting: true,
         // Coquille de l'app : précachée pour fonctionner hors ligne dès la 1re visite.
-        globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.png'],
+        globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.png', 'jeux/portraits/*.webp'],
         // Les illustrations ne sont pas précachées (poids) : mises en cache à la demande, ou toutes d'un coup (Mes téléchargements).
         globIgnores: ['assets/**', 'bible/**', 'islam/**'],   // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
         navigateFallback: '/index.html',

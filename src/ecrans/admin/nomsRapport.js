@@ -17,7 +17,7 @@ export const SECTIONS = {
 };
 
 export const JEUX = {
-  petits: 'Petits enfants', bloc: 'Jouer : choix par âge (Enfants, Jeunes et adultes, En groupe)', themes: 'Quiz par thème', course: 'La course de la vie',
+  petits: 'Petits enfants', bloc: 'Jouer : choix par âge (Enfants, Jeunes et adultes, En groupe)', themes: 'Quiz par thème', course: 'La course de la vie', berger: 'Le bon berger', muraille: 'La muraille', moisson: 'La terre promise',
   chemin: 'Le Chemin de la foi', 'qui-suis-je': 'Qui suis-je ?', ordre: 'Remets dans l\'ordre', complete: 'Complète le verset',
   memoriser: 'Mémoriser un verset', duel: 'Duel à deux', pelerin: 'Le Pèlerin', badges: 'Mes badges', defi: 'Défi biblique du jour',
   tribunal: 'Le Tribunal de la Parole', 'quiz-du-jour': 'Quiz du jour', yeux: '(retiré) Ouvre les yeux',

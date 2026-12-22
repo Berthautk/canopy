@@ -1,0 +1,24 @@
+// Décor commun des jeux en 3D : rendu, ciel, lumières, collines, ombres.
+window.DECOR = (o = {}) => {
+  const T = window.THREE, ren = new T.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' }); ren.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  const box = document.createElement('div'); box.id = 'ci'; box.append(ren.domElement); document.body.prepend(box);
+  const sc = new T.Scene(), cam = new T.PerspectiveCamera(o.fov || 46, 1, .1, 400), hemi = new T.HemisphereLight(0xdfeaff, 0x8a7050, 1.25), sol = new T.DirectionalLight(0xffe6bd, 2); sol.position.set(-9, 17, 20); sc.add(hemi, sol); sc.fog = new T.Fog(0xf0d9b0, o.pres || 40, o.loin || 130);
+  const U = { h: { value: new T.Color('#3c86c8') }, b: { value: new T.Color('#f0d9b0') }, e: { value: 0 }, s: { value: new T.Vector3(-.75, .35, -.6).normalize() }, k: { value: new T.Color('#fff3cf') } };
+  const ciel = new T.Mesh(new T.SphereGeometry(300, 24, 16), new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, fog: false, uniforms: U, vertexShader: 'varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: `varying vec3 p;uniform vec3 h,b,k,s;uniform float e;float a(vec2 q){return fract(sin(dot(q,vec2(12.9,78.2)))*43758.5);}
+void main(){vec3 n=normalize(p);vec3 c=mix(b,h,smoothstep(-.02,.55,n.y));float d=dot(n,s);c=mix(c,k,smoothstep(.9965,.9975,d));c+=k*pow(max(d,0.),40.)*.2;vec2 g=vec2(atan(n.z,n.x)*60.,n.y*70.);vec2 i=floor(g);float t=a(i);c+=e*step(.972,t)*smoothstep(.32,.0,length(fract(g)-.5))*smoothstep(.02,.3,n.y);gl_FragColor=vec4(c,1.);
+#include <colorspace_fragment>
+}` })); sc.add(ciel);
+  // heure : 0 matin, .5 plein jour, 1 nuit tombée
+  const HE = [[0, '#4a7fc6', '#ffdcb0', 1.15, 2.1, '#ffd6a0', 0], [.35, '#2f7fce', '#bfe0ee', 1.35, 2.5, '#fff0d2', 0], [.68, '#4a72b8', '#ffc88a', 1.15, 2.3, '#ffb367', 0], [.86, '#3a3d7c', '#ee8b6a', .95, 1.5, '#ff9a6a', .3], [1, '#0f1838', '#3a4a80', .95, 1.1, '#a9bdf0', 1]], c1 = new T.Color();
+  const heure = (t) => { let i = 0; while (i < HE.length - 2 && t > HE[i + 1][0]) i++; const a = HE[i], b = HE[i + 1], k = Math.max(0, Math.min(1, (t - a[0]) / (b[0] - a[0]))), m = (x) => a[x] + (b[x] - a[x]) * k; U.h.value.set(a[1]).lerp(c1.set(b[1]), k); U.b.value.set(a[2]).lerp(c1.set(b[2]), k); sc.fog.color.copy(U.b.value); hemi.intensity = m(3); sol.intensity = m(4); sol.color.set(a[5]).lerp(c1.set(b[5]), k); U.k.value.copy(sol.color).lerp(c1.set('#ffffff'), .5); U.e.value = m(6); U.s.value.set(-.75, .34 - t * .26 + (t > .92 ? .3 : 0), -.6).normalize(); };
+  heure(.35);
+  const om = new T.MeshBasicMaterial({ transparent: true, depthWrite: false, opacity: .34, color: 0x20140c, map: (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'), g = x.createRadialGradient(32, 32, 4, 32, 32, 32); g.addColorStop(0, '#fff'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new T.CanvasTexture(c); })() }), gp = new T.PlaneGeometry(2, 2);
+  const ombre = (p, r, y = .03) => { const m = new T.Mesh(gp, om); m.rotation.x = -Math.PI / 2; m.position.y = y; m.scale.setScalar(r); m.renderOrder = 1; p.add(m); return m; };
+  const taille = () => { ren.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; o.cadre?.(cam); cam.updateProjectionMatrix(); }; addEventListener('resize', taille);
+  // éclats de poussière et de lumière
+  const N = 90, pg = new T.BufferGeometry(), pp = new Float32Array(N * 3).fill(-99), pc = new Float32Array(N * 3), pv = Array.from({ length: N }, () => ({ t: 0, x: 0, y: 0, z: 0 })); pg.setAttribute('position', new T.BufferAttribute(pp, 3)); pg.setAttribute('color', new T.BufferAttribute(pc, 3)); const pt = new T.Points(pg, new T.PointsMaterial({ size: o.grain || .22, vertexColors: true, transparent: true, opacity: .95, depthWrite: false })); pt.frustumCulled = false; sc.add(pt); let ip = 0;
+  const jet = (x, y, z, n, c, v = 3, haut = 3) => { c1.set(c); for (let i = 0; i < n; i++) { const k = ip++ % N, a = Math.random() * 6.3, r = Math.random() * v; pv[k] = { t: .7 + Math.random() * .4, x: Math.cos(a) * r, y: Math.random() * haut + .6, z: Math.sin(a) * r }; pp.set([x, y, z], k * 3); c1.toArray(pc, k * 3); } pg.attributes.color.needsUpdate = true; };
+  const poudre = (dt) => { for (let i = 0; i < N; i++) { const p = pv[i]; if (p.t <= 0) continue; p.t -= dt; p.y -= 9 * dt; pp[i * 3] += p.x * dt; pp[i * 3 + 1] += p.y * dt; pp[i * 3 + 2] += p.z * dt; if (p.t <= 0) pp[i * 3 + 1] = -99; } pg.attributes.position.needsUpdate = true; };
+  const marche = (f) => { let der = 0; const b = (t) => { requestAnimationFrame(b); const dt = Math.min(.05, (t - der) / 1000 || 0); der = t; if (document.hidden) return; f(dt); poudre(dt); ren.render(sc, cam); }; taille(); requestAnimationFrame(b); };
+  return { ren, sc, cam, hemi, sol, ciel, heure, ombre, jet, poudre, marche, taille };
+};

@@ -14,7 +14,7 @@ function etape(num, g) {
   mel(vs, a).forEach((v, i) => {
     if (i % 3 === 0) { const c = mots(v.t); if (!c.length) return; const m = c[Math.floor(a() * c.length)], maj = m[0] === m[0].toUpperCase(); q.push({ q: `« ${v.t.replace(m, '……')} »`, c: [m, ...mel(res.filter((w) => w.toLowerCase() !== m.toLowerCase() && (w[0] === w[0].toUpperCase()) === maj), a).slice(0, 3)], j: 0, e: `Le mot qui manquait : « ${m} ».`, r: v.r }); } else if (i % 3 === 1) q.push({ q: `Dans quel livre lit-on : « ${v.t} » ?`, c: [v.l, ...mel(livres.filter((l) => l !== v.l), a).slice(0, 3)], j: 0, e: 'Ce verset se trouve dans ' + v.r + '.', r: v.r }); else { const ok = a() < .5; q.push({ q: `Ce verset vient du livre « ${ok ? v.l : mel(livres.filter((l) => l !== v.l), a)[0]} » : « ${v.t} »`, vf: ok, e: 'Il se trouve dans ' + v.r + '.', r: v.r }); }
   });
-  const ec = mel([...D.quiz.flatMap((t) => t.q), ...D.niveaux.flatMap((n) => n.q)], a).slice(0, 4);
+  const ec = [...mel([...D.quiz.flatMap((t) => t.q), ...D.niveaux.flatMap((n) => n.q)], a).slice(0, 2), INF.qui(a), num % 2 ? INF.livre(a) : INF.mot(a)];
   return { id: 'etape-' + num, n: th.n, s: 'Étape ' + num, q: mel([...q.filter((x) => !x.c || x.c.length === 4).slice(0, 6), ...ec], a).slice(0, 10) };
 }
 const defi = (j = jour()) => { const a = graine('defi-' + j), e = etape(11 + Math.floor(a() * D.themes.length), 'defi-' + j); return { ...e, id: 'defi-' + j, s: 'Défi du jour' }; };

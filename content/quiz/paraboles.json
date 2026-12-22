@@ -1,114 +1,234 @@
 {
- "id": "quiz-paraboles",
- "theme": "Paraboles",
- "icone": "graine",
- "questions": [
-  {
-   "id": "paraboles-01",
-   "niveau": "facile",
-   "question": "Dans la parabole du semeur, que représente la semence ?",
-   "choix": [
-    "L'argent",
-    "La parole de Dieu",
-    "Les anges",
-    "Le pain"
-   ],
-   "reponse": 1,
-   "explication": "Jésus explique lui-même la parabole : la semence représente la parole de Dieu.",
-   "reference": "Lc 8:11",
-   "verifie": false
-  },
-  {
-   "id": "paraboles-02",
-   "niveau": "facile",
-   "question": "Combien de brebis le berger laisse-t-il pour aller chercher celle qui est perdue ?",
-   "choix": [
-    "Neuf",
-    "Douze",
-    "Cinquante",
-    "Quatre-vingt-dix-neuf"
-   ],
-   "reponse": 3,
-   "explication": "Le berger laisse les quatre-vingt-dix-neuf autres brebis pour chercher celle qui est perdue, jusqu'à ce qu'il la retrouve.",
-   "reference": "Lc 15:4",
-   "verifie": false
-  },
-  {
-   "id": "paraboles-03",
-   "niveau": "moyen",
-   "question": "Qui s'est arrêté pour secourir l'homme blessé sur la route de Jéricho ?",
-   "choix": [
-    "Un sacrificateur",
-    "Un Lévite",
-    "Un Samaritain",
-    "Un soldat"
-   ],
-   "reponse": 2,
-   "explication": "Un Samaritain, en voyage, fut ému de compassion et prit soin de lui.",
-   "reference": "Lc 10:33",
-   "verifie": false
-  },
-  {
-   "id": "paraboles-04",
-   "niveau": "moyen",
-   "question": "Que fait le père quand il voit de loin son fils prodigue revenir ?",
-   "choix": [
-    "Il le renvoie",
-    "Il court se jeter à son cou",
-    "Il le punit",
-    "Il fait semblant de ne pas le voir"
-   ],
-   "reponse": 1,
-   "explication": "Ému de compassion, le père court se jeter au cou de son fils et l'embrasse : une image de l'accueil de Dieu.",
-   "reference": "Lc 15:20",
-   "verifie": false
-  },
-  {
-   "id": "paraboles-05",
-   "niveau": "moyen",
-   "question": "Sur quoi l'homme prudent a-t-il bâti sa maison ?",
-   "choix": [
-    "Sur le sable",
-    "Sur le roc",
-    "Sur la boue",
-    "Sur le bois"
-   ],
-   "reponse": 1,
-   "explication": "Celui qui écoute les paroles de Jésus et les met en pratique ressemble à l'homme prudent qui a bâti sur le roc.",
-   "reference": "Mt 7:24",
-   "verifie": false
-  },
-  {
-   "id": "paraboles-06",
-   "niveau": "expert",
-   "question": "Dans la parabole des dix vierges, combien étaient sages ?",
-   "choix": [
-    "Deux",
-    "Trois",
-    "Cinq",
-    "Sept"
-   ],
-   "reponse": 2,
-   "explication": "Cinq vierges étaient sages et cinq folles : les sages avaient pris de l'huile pour leurs lampes.",
-   "reference": "Mt 25:2",
-   "verifie": false
-  },
-  {
-   "id": "paraboles-07",
-   "niveau": "expert",
-   "question": "À quelle petite semence Jésus compare-t-il le royaume des cieux ?",
-   "choix": [
-    "Un grain de sénevé",
-    "Un grain de blé",
-    "Une graine de figuier",
-    "Un noyau d'olive"
-   ],
-   "reponse": 0,
-   "explication": "Le royaume des cieux est comme un grain de sénevé : la plus petite des semences devient un grand arbre.",
-   "reference": "Mt 13:31",
-   "verifie": false
-  }
- ],
- "auteur": "Équipe Yeshaya",
- "date_ajout": "2026-11-14"
+  "id": "quiz-paraboles",
+  "theme": "Paraboles",
+  "icone": "graine",
+  "questions": [
+    {
+      "id": "paraboles-01",
+      "niveau": "facile",
+      "question": "Dans la parabole du semeur, que représente la semence ?",
+      "choix": [
+        "L'argent",
+        "La parole de Dieu",
+        "Les anges",
+        "Le pain"
+      ],
+      "reponse": 1,
+      "explication": "Jésus explique lui-même la parabole : la semence représente la parole de Dieu.",
+      "reference": "Lc 8:11",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-02",
+      "niveau": "facile",
+      "question": "Combien de brebis le berger laisse-t-il pour aller chercher celle qui est perdue ?",
+      "choix": [
+        "Neuf",
+        "Douze",
+        "Cinquante",
+        "Quatre-vingt-dix-neuf"
+      ],
+      "reponse": 3,
+      "explication": "Le berger laisse les quatre-vingt-dix-neuf autres brebis pour chercher celle qui est perdue, jusqu'à ce qu'il la retrouve.",
+      "reference": "Lc 15:4",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-03",
+      "niveau": "moyen",
+      "question": "Qui s'est arrêté pour secourir l'homme blessé sur la route de Jéricho ?",
+      "choix": [
+        "Un sacrificateur",
+        "Un Lévite",
+        "Un Samaritain",
+        "Un soldat"
+      ],
+      "reponse": 2,
+      "explication": "Un Samaritain, en voyage, fut ému de compassion et prit soin de lui.",
+      "reference": "Lc 10:33",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-04",
+      "niveau": "moyen",
+      "question": "Que fait le père quand il voit de loin son fils prodigue revenir ?",
+      "choix": [
+        "Il le renvoie",
+        "Il court se jeter à son cou",
+        "Il le punit",
+        "Il fait semblant de ne pas le voir"
+      ],
+      "reponse": 1,
+      "explication": "Ému de compassion, le père court se jeter au cou de son fils et l'embrasse : une image de l'accueil de Dieu.",
+      "reference": "Lc 15:20",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-05",
+      "niveau": "moyen",
+      "question": "Sur quoi l'homme prudent a-t-il bâti sa maison ?",
+      "choix": [
+        "Sur le sable",
+        "Sur le roc",
+        "Sur la boue",
+        "Sur le bois"
+      ],
+      "reponse": 1,
+      "explication": "Celui qui écoute les paroles de Jésus et les met en pratique ressemble à l'homme prudent qui a bâti sur le roc.",
+      "reference": "Mt 7:24",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-06",
+      "niveau": "expert",
+      "question": "Dans la parabole des dix vierges, combien étaient sages ?",
+      "choix": [
+        "Deux",
+        "Trois",
+        "Cinq",
+        "Sept"
+      ],
+      "reponse": 2,
+      "explication": "Cinq vierges étaient sages et cinq folles : les sages avaient pris de l'huile pour leurs lampes.",
+      "reference": "Mt 25:2",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-07",
+      "niveau": "expert",
+      "question": "À quelle petite semence Jésus compare-t-il le royaume des cieux ?",
+      "choix": [
+        "Un grain de sénevé",
+        "Un grain de blé",
+        "Une graine de figuier",
+        "Un noyau d'olive"
+      ],
+      "reponse": 0,
+      "explication": "Le royaume des cieux est comme un grain de sénevé : la plus petite des semences devient un grand arbre.",
+      "reference": "Mt 13:31",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-08",
+      "niveau": "facile",
+      "question": "Que cherche la femme qui a dix drachmes et en perd une ?",
+      "choix": [
+        "Sa pièce perdue, avec une lampe et un balai",
+        "Un nouveau travail",
+        "Une voisine pour l'aider",
+        "Une autre maison"
+      ],
+      "reponse": 0,
+      "explication": "Elle allume une lampe, balaie la maison et cherche avec soin jusqu'à ce qu'elle retrouve sa drachme.",
+      "reference": "Lc 15:8",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-09",
+      "niveau": "facile",
+      "question": "Qu'arriva-t-il à la maison bâtie sur le sable ?",
+      "choix": [
+        "Elle résista au vent",
+        "Elle devint un temple",
+        "Elle tomba, et sa ruine fut grande",
+        "Elle fut vendue"
+      ],
+      "reponse": 2,
+      "explication": "La pluie tomba, les vents soufflèrent, et la maison tomba : sa ruine a été grande.",
+      "reference": "Mt 7:27",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-10",
+      "niveau": "moyen",
+      "question": "Que fit de son talent le serviteur qui en avait reçu un seul ?",
+      "choix": [
+        "Il le perdit au jeu",
+        "Il le donna aux pauvres",
+        "Il le doubla",
+        "Il le cacha dans la terre"
+      ],
+      "reponse": 3,
+      "explication": "Par peur de son maître, il cacha le talent dans la terre au lieu de le faire valoir.",
+      "reference": "Mt 25:25",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-11",
+      "niveau": "moyen",
+      "question": "Que fait l'homme qui trouve un trésor caché dans un champ ?",
+      "choix": [
+        "Il vend tout ce qu'il a et achète le champ",
+        "Il le partage avec le roi",
+        "Il le jette à la mer",
+        "Il le laisse à sa place"
+      ],
+      "reponse": 0,
+      "explication": "Le royaume des cieux vaut tout : dans sa joie, l'homme vend tout ce qu'il a pour acheter ce champ.",
+      "reference": "Mt 13:44",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-12",
+      "niveau": "moyen",
+      "question": "Que dit le publicain en priant dans le temple ?",
+      "choix": [
+        "Je jeûne deux fois la semaine",
+        "Ô Dieu, sois apaisé envers moi, qui suis un pécheur",
+        "Donne-moi la richesse",
+        "Je te rends grâces de ce que je ne suis pas comme les autres"
+      ],
+      "reponse": 1,
+      "explication": "Le publicain se frappait la poitrine. Il rentra chez lui justifié, plutôt que le pharisien.",
+      "reference": "Lc 18:13-14",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-13",
+      "niveau": "moyen",
+      "question": "Que sema l'ennemi pendant que les gens dormaient ?",
+      "choix": [
+        "De l'ivraie parmi le blé",
+        "Des épines dans la vigne",
+        "Du sel dans le champ",
+        "Des pierres sur le chemin"
+      ],
+      "reponse": 0,
+      "explication": "L'ennemi sema de l'ivraie parmi le blé. Le maître laissa croître les deux jusqu'à la moisson.",
+      "reference": "Mt 13:25",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-14",
+      "niveau": "expert",
+      "question": "Combien de talents devait le serviteur impitoyable à son roi ?",
+      "choix": [
+        "Cent",
+        "Cinq cents",
+        "Mille",
+        "Dix mille"
+      ],
+      "reponse": 3,
+      "explication": "Il devait dix mille talents, et son maître lui remit toute la dette. Mais il refusa de remettre cent deniers.",
+      "reference": "Mt 18:24",
+      "verifie": false
+    },
+    {
+      "id": "paraboles-15",
+      "niveau": "expert",
+      "question": "Que voulait bâtir l'homme riche avant que Dieu lui redemande son âme ?",
+      "choix": [
+        "Un palais",
+        "Une synagogue",
+        "De plus grands greniers",
+        "Une tour"
+      ],
+      "reponse": 2,
+      "explication": "Il voulait abattre ses greniers et en bâtir de plus grands. Il amassait pour lui-même, sans être riche pour Dieu.",
+      "reference": "Lc 12:18",
+      "verifie": false
+    }
+  ],
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-11-14"
 }

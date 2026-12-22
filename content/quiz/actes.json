@@ -1,114 +1,234 @@
 {
- "id": "quiz-actes",
- "theme": "Actes des apôtres",
- "icone": "feu",
- "questions": [
-  {
-   "id": "actes-01",
-   "niveau": "facile",
-   "question": "Quel jour le Saint-Esprit est-il descendu sur les disciples réunis ?",
-   "choix": [
-    "Le jour de la Pâque",
-    "Le jour de la Pentecôte",
-    "Le jour du sabbat",
-    "Le jour de Noël"
-   ],
-   "reponse": 1,
-   "explication": "Le jour de la Pentecôte, les disciples étaient réunis quand le Saint-Esprit est descendu sur eux.",
-   "reference": "Ac 2:1-4",
-   "verifie": false
-  },
-  {
-   "id": "actes-02",
-   "niveau": "facile",
-   "question": "Près de quelle ville Saul a-t-il rencontré Jésus ressuscité ?",
-   "choix": [
-    "Jérusalem",
-    "Antioche",
-    "Damas",
-    "Rome"
-   ],
-   "reponse": 2,
-   "explication": "Saul approchait de Damas quand une lumière venue du ciel l'entoura et que Jésus lui parla.",
-   "reference": "Ac 9:3-5",
-   "verifie": false
-  },
-  {
-   "id": "actes-03",
-   "niveau": "moyen",
-   "question": "Qui fut lapidé en priant pour ceux qui le tuaient ?",
-   "choix": [
-    "Étienne",
-    "Jacques",
-    "Philippe",
-    "Barnabas"
-   ],
-   "reponse": 0,
-   "explication": "Étienne mourut lapidé en confiant son esprit au Seigneur Jésus et en priant pour ceux qui le tuaient, comme Jésus sur la croix.",
-   "reference": "Ac 7:59-60",
-   "verifie": false
-  },
-  {
-   "id": "actes-04",
-   "niveau": "moyen",
-   "question": "Combien de personnes furent ajoutées aux disciples le jour de la Pentecôte ?",
-   "choix": [
-    "Environ cent vingt",
-    "Environ cinq cents",
-    "Environ trois mille",
-    "Environ cinq mille"
-   ],
-   "reponse": 2,
-   "explication": "Ceux qui acceptèrent le message de Pierre furent baptisés : environ trois mille personnes ce jour-là.",
-   "reference": "Ac 2:41",
-   "verifie": false
-  },
-  {
-   "id": "actes-05",
-   "niveau": "moyen",
-   "question": "D'où venait le haut fonctionnaire que Philippe a baptisé sur la route de Gaza ?",
-   "choix": [
-    "D'Égypte",
-    "D'Éthiopie",
-    "De Syrie",
-    "De Grèce"
-   ],
-   "reponse": 1,
-   "explication": "Philippe rencontra un Éthiopien, ministre de la reine Candace, lui annonça Jésus et le baptisa.",
-   "reference": "Ac 8:27",
-   "verifie": false
-  },
-  {
-   "id": "actes-06",
-   "niveau": "expert",
-   "question": "Dans quelle ville les disciples furent-ils appelés chrétiens pour la première fois ?",
-   "choix": [
-    "Jérusalem",
-    "Antioche",
-    "Éphèse",
-    "Corinthe"
-   ],
-   "reponse": 1,
-   "explication": "C'est à Antioche que, pour la première fois, les disciples furent appelés chrétiens.",
-   "reference": "Ac 11:26",
-   "verifie": false
-  },
-  {
-   "id": "actes-07",
-   "niveau": "expert",
-   "question": "Comment s'appelait la marchande de pourpre dont le Seigneur ouvrit le cœur à Philippes ?",
-   "choix": [
-    "Lydie",
-    "Priscille",
-    "Dorcas",
-    "Marthe"
-   ],
-   "reponse": 0,
-   "explication": "À Philippes, Lydie, marchande de pourpre, écoutait Paul ; le Seigneur ouvrit son cœur et elle crut.",
-   "reference": "Ac 16:14",
-   "verifie": false
-  }
- ],
- "auteur": "Équipe Yeshaya",
- "date_ajout": "2026-11-14"
+  "id": "quiz-actes",
+  "theme": "Actes des apôtres",
+  "icone": "feu",
+  "questions": [
+    {
+      "id": "actes-01",
+      "niveau": "facile",
+      "question": "Quel jour le Saint-Esprit est-il descendu sur les disciples réunis ?",
+      "choix": [
+        "Le jour de la Pâque",
+        "Le jour de la Pentecôte",
+        "Le jour du sabbat",
+        "Le jour de Noël"
+      ],
+      "reponse": 1,
+      "explication": "Le jour de la Pentecôte, les disciples étaient réunis quand le Saint-Esprit est descendu sur eux.",
+      "reference": "Ac 2:1-4",
+      "verifie": false
+    },
+    {
+      "id": "actes-02",
+      "niveau": "facile",
+      "question": "Près de quelle ville Saul a-t-il rencontré Jésus ressuscité ?",
+      "choix": [
+        "Jérusalem",
+        "Antioche",
+        "Damas",
+        "Rome"
+      ],
+      "reponse": 2,
+      "explication": "Saul approchait de Damas quand une lumière venue du ciel l'entoura et que Jésus lui parla.",
+      "reference": "Ac 9:3-5",
+      "verifie": false
+    },
+    {
+      "id": "actes-03",
+      "niveau": "moyen",
+      "question": "Qui fut lapidé en priant pour ceux qui le tuaient ?",
+      "choix": [
+        "Étienne",
+        "Jacques",
+        "Philippe",
+        "Barnabas"
+      ],
+      "reponse": 0,
+      "explication": "Étienne mourut lapidé en confiant son esprit au Seigneur Jésus et en priant pour ceux qui le tuaient, comme Jésus sur la croix.",
+      "reference": "Ac 7:59-60",
+      "verifie": false
+    },
+    {
+      "id": "actes-04",
+      "niveau": "moyen",
+      "question": "Combien de personnes furent ajoutées aux disciples le jour de la Pentecôte ?",
+      "choix": [
+        "Environ cent vingt",
+        "Environ cinq cents",
+        "Environ trois mille",
+        "Environ cinq mille"
+      ],
+      "reponse": 2,
+      "explication": "Ceux qui acceptèrent le message de Pierre furent baptisés : environ trois mille personnes ce jour-là.",
+      "reference": "Ac 2:41",
+      "verifie": false
+    },
+    {
+      "id": "actes-05",
+      "niveau": "moyen",
+      "question": "D'où venait le haut fonctionnaire que Philippe a baptisé sur la route de Gaza ?",
+      "choix": [
+        "D'Égypte",
+        "D'Éthiopie",
+        "De Syrie",
+        "De Grèce"
+      ],
+      "reponse": 1,
+      "explication": "Philippe rencontra un Éthiopien, ministre de la reine Candace, lui annonça Jésus et le baptisa.",
+      "reference": "Ac 8:27",
+      "verifie": false
+    },
+    {
+      "id": "actes-06",
+      "niveau": "expert",
+      "question": "Dans quelle ville les disciples furent-ils appelés chrétiens pour la première fois ?",
+      "choix": [
+        "Jérusalem",
+        "Antioche",
+        "Éphèse",
+        "Corinthe"
+      ],
+      "reponse": 1,
+      "explication": "C'est à Antioche que, pour la première fois, les disciples furent appelés chrétiens.",
+      "reference": "Ac 11:26",
+      "verifie": false
+    },
+    {
+      "id": "actes-07",
+      "niveau": "expert",
+      "question": "Comment s'appelait la marchande de pourpre dont le Seigneur ouvrit le cœur à Philippes ?",
+      "choix": [
+        "Lydie",
+        "Priscille",
+        "Dorcas",
+        "Marthe"
+      ],
+      "reponse": 0,
+      "explication": "À Philippes, Lydie, marchande de pourpre, écoutait Paul ; le Seigneur ouvrit son cœur et elle crut.",
+      "reference": "Ac 16:14",
+      "verifie": false
+    },
+    {
+      "id": "actes-08",
+      "niveau": "facile",
+      "question": "Que virent les disciples se poser sur chacun d'eux à la Pentecôte ?",
+      "choix": [
+        "Des langues semblables à des langues de feu",
+        "Des couronnes d'or",
+        "Des gouttes de pluie",
+        "Des colombes blanches"
+      ],
+      "reponse": 0,
+      "explication": "Des langues semblables à des langues de feu se posèrent sur chacun d'eux, et tous furent remplis du Saint-Esprit.",
+      "reference": "Ac 2:3",
+      "verifie": false
+    },
+    {
+      "id": "actes-09",
+      "niveau": "facile",
+      "question": "Que dit Pierre au boiteux assis à la porte du temple ?",
+      "choix": [
+        "Donne tout aux pauvres",
+        "Va te laver au Jourdain",
+        "Lève-toi et marche",
+        "Reviens demain"
+      ],
+      "reponse": 2,
+      "explication": "Pierre n'avait ni argent ni or. Il donna ce qu'il avait : au nom de Jésus-Christ, lève-toi et marche.",
+      "reference": "Ac 3:6",
+      "verifie": false
+    },
+    {
+      "id": "actes-10",
+      "niveau": "moyen",
+      "question": "Qui mentit au Saint-Esprit en gardant une partie du prix de son champ ?",
+      "choix": [
+        "Barnabas",
+        "Étienne",
+        "Corneille",
+        "Ananias"
+      ],
+      "reponse": 3,
+      "explication": "Ananias retint une partie du prix et fit croire qu'il donnait tout. Pierre lui dit qu'il avait menti à Dieu.",
+      "reference": "Ac 5:3",
+      "verifie": false
+    },
+    {
+      "id": "actes-11",
+      "niveau": "moyen",
+      "question": "Quelle femme fut rendue à la vie par Pierre à Joppé ?",
+      "choix": [
+        "Priscille",
+        "Tabitha",
+        "Damaris",
+        "Lydie"
+      ],
+      "reponse": 1,
+      "explication": "Pierre pria à genoux, puis dit : Tabitha, lève-toi ! Elle ouvrit les yeux.",
+      "reference": "Ac 9:40",
+      "verifie": false
+    },
+    {
+      "id": "actes-12",
+      "niveau": "moyen",
+      "question": "Quel centenier de Césarée fit venir Pierre dans sa maison ?",
+      "choix": [
+        "Corneille",
+        "Félix",
+        "Julius",
+        "Sergius Paulus"
+      ],
+      "reponse": 0,
+      "explication": "Corneille, centenier de la cohorte italienne, était pieux et craignait Dieu avec toute sa maison.",
+      "reference": "Ac 10:1",
+      "verifie": false
+    },
+    {
+      "id": "actes-13",
+      "niveau": "moyen",
+      "question": "Qui fit sortir Pierre de la prison pendant la nuit ?",
+      "choix": [
+        "Le roi Hérode",
+        "Un ange du Seigneur",
+        "Le geôlier",
+        "Jean"
+      ],
+      "reponse": 1,
+      "explication": "Un ange du Seigneur réveilla Pierre, et les chaînes tombèrent de ses mains.",
+      "reference": "Ac 12:7",
+      "verifie": false
+    },
+    {
+      "id": "actes-14",
+      "niveau": "expert",
+      "question": "Qui fut choisi par le sort pour remplacer Judas parmi les apôtres ?",
+      "choix": [
+        "Barnabas",
+        "Barsabbas",
+        "Matthias",
+        "Silas"
+      ],
+      "reponse": 2,
+      "explication": "Après avoir prié, ils tirèrent au sort, et le sort tomba sur Matthias.",
+      "reference": "Ac 1:26",
+      "verifie": false
+    },
+    {
+      "id": "actes-15",
+      "niveau": "expert",
+      "question": "Quel jeune homme tomba d'une fenêtre du troisième étage pendant que Paul parlait ?",
+      "choix": [
+        "Tite",
+        "Démas",
+        "Eutychus",
+        "Timothée"
+      ],
+      "reponse": 2,
+      "explication": "Eutychus s'endormit et tomba. Paul le prit dans ses bras, et il fut ramené vivant.",
+      "reference": "Ac 20:9",
+      "verifie": false
+    }
+  ],
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-11-14"
 }

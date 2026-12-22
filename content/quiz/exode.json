@@ -1,0 +1,144 @@
+{
+  "id": "quiz-exode",
+  "theme": "L'Exode et la terre promise",
+  "icone": "montagne",
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-12-22",
+  "questions": [
+    {
+      "id": "exode-01",
+      "niveau": "facile",
+      "question": "Qui trouva le petit Moïse dans une caisse au bord du fleuve ?",
+      "choix": [
+        "Une servante de Sara",
+        "La fille de Pharaon",
+        "La reine de Séba",
+        "Séphora"
+      ],
+      "reponse": 1,
+      "explication": "La fille de Pharaon vit la caisse au milieu des roseaux et eut pitié de l'enfant.",
+      "reference": "Ex 2:5-6",
+      "verifie": false
+    },
+    {
+      "id": "exode-02",
+      "niveau": "facile",
+      "question": "Que donna l'Éternel pour guider Israël pendant la nuit ?",
+      "choix": [
+        "Une étoile",
+        "Une lampe",
+        "Un oiseau",
+        "Une colonne de feu"
+      ],
+      "reponse": 3,
+      "explication": "Le jour, une colonne de nuée ; la nuit, une colonne de feu pour les éclairer.",
+      "reference": "Ex 13:21",
+      "verifie": false
+    },
+    {
+      "id": "exode-03",
+      "niveau": "facile",
+      "question": "Combien y eut-il de paroles écrites sur les tables de l'alliance ?",
+      "choix": [
+        "Sept",
+        "Douze",
+        "Dix",
+        "Trois"
+      ],
+      "reponse": 2,
+      "explication": "L'Éternel écrivit sur les tables les paroles de l'alliance, les dix paroles.",
+      "reference": "Ex 34:28",
+      "verifie": false
+    },
+    {
+      "id": "exode-04",
+      "niveau": "moyen",
+      "question": "Que fabriqua Aaron pendant que Moïse était sur la montagne ?",
+      "choix": [
+        "Un autel de bois",
+        "Un veau d'or",
+        "Un serpent d'airain",
+        "Une arche"
+      ],
+      "reponse": 1,
+      "explication": "Le peuple s'impatienta. Aaron fit un veau en fonte avec les anneaux d'or, et ce fut un grand péché.",
+      "reference": "Ex 32:4",
+      "verifie": false
+    },
+    {
+      "id": "exode-05",
+      "niveau": "moyen",
+      "question": "Avec quoi Moïse frappa-t-il le rocher d'Horeb pour en faire sortir de l'eau ?",
+      "choix": [
+        "Sa sandale",
+        "Une épée",
+        "Une pierre",
+        "Sa verge"
+      ],
+      "reponse": 3,
+      "explication": "L'Éternel dit : tu frapperas le rocher, et il en sortira de l'eau. Moïse prit la verge dont il avait frappé le fleuve.",
+      "reference": "Ex 17:5-6",
+      "verifie": false
+    },
+    {
+      "id": "exode-06",
+      "niveau": "moyen",
+      "question": "Que devaient regarder les Israélites mordus pour garder la vie ?",
+      "choix": [
+        "Le soleil",
+        "Le serpent d'airain",
+        "La montagne",
+        "Les tables de pierre"
+      ],
+      "reponse": 1,
+      "explication": "Moïse fit un serpent d'airain et le plaça sur une perche. Celui qui le regardait conservait la vie.",
+      "reference": "Nb 21:9",
+      "verifie": false
+    },
+    {
+      "id": "exode-07",
+      "niveau": "moyen",
+      "question": "Quels deux explorateurs encouragèrent le peuple à entrer dans le pays ?",
+      "choix": [
+        "Éléazar et Phinées",
+        "Josué et Caleb",
+        "Nadab et Abihu",
+        "Moïse et Aaron"
+      ],
+      "reponse": 1,
+      "explication": "Josué et Caleb dirent : si l'Éternel nous est favorable, il nous mènera dans ce pays.",
+      "reference": "Nb 14:6-8",
+      "verifie": false
+    },
+    {
+      "id": "exode-08",
+      "niveau": "expert",
+      "question": "Sur quel mont Moïse monta-t-il pour voir le pays promis avant de mourir ?",
+      "choix": [
+        "Le mont Nebo",
+        "Le mont Carmel",
+        "Le mont Thabor",
+        "Le mont Sion"
+      ],
+      "reponse": 0,
+      "explication": "Moïse monta sur le mont Nebo, et l'Éternel lui fit voir tout le pays.",
+      "reference": "Dt 34:1",
+      "verifie": false
+    },
+    {
+      "id": "exode-09",
+      "niveau": "expert",
+      "question": "Combien de pierres Josué fit-il prendre au milieu du Jourdain ?",
+      "choix": [
+        "Dix",
+        "Quarante",
+        "Douze",
+        "Sept"
+      ],
+      "reponse": 2,
+      "explication": "Douze pierres, selon le nombre des tribus, pour rappeler aux enfants que les eaux du Jourdain ont été coupées.",
+      "reference": "Jos 4:8",
+      "verifie": false
+    }
+  ]
+}

@@ -29,6 +29,7 @@ button,#sortir{font:700 16px Poppins,system-ui,sans-serif;border:0;cursor:pointe
 h1{margin:max(10px,env(safe-area-inset-top)) 0 auto;font:800 clamp(40px,12vw,58px)/1 Poppins;text-wrap:balance;text-shadow:0 4px 0 rgba(58,31,20,.5)}
 .g{background:var(--o);color:var(--n);border-radius:20px;min-height:62px;font-size:20px;box-shadow:0 5px 0 #a8700e;margin-top:14px}.g:active{transform:translateY(4px);box-shadow:0 1px 0 #a8700e}
 .s{background:rgba(255,255,255,.15);border-radius:16px;margin-top:10px}
+#va:not([hidden]){display:flex;justify-content:center;align-items:center;gap:16px;font:700 17px Poppins}#va button{min-width:48px;border-radius:24px;background:rgba(255,255,255,.15);font-size:22px;padding:0}#va button:disabled,#nv button:disabled{opacity:.35}
 #nv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#nv button{background:rgba(255,255,255,.15);border-radius:14px;font-size:14px;padding:0 4px}#nv [aria-pressed=true]{background:#fff;color:var(--n)}
 #menu p{font-size:14px;margin:12px 0 0}
 .f{justify-content:center;background:rgba(48,24,14,.86)}.f h2{font:800 32px/1.12 Poppins;margin:0 0 12px;text-wrap:balance}.f p{margin:0 0 14px;font-size:17px}.f cite{display:block;font-style:normal;font-weight:700;color:var(--o);margin-top:3px}
@@ -40,10 +41,12 @@ h1{margin:max(10px,env(safe-area-inset-top)) 0 auto;font:800 clamp(40px,12vw,58p
 <div id="jeu" aria-label="Vallée du jeu"></div>
 <div id="hud" hidden><button id="bp" aria-label="Pause"><svg width="18" height="18" fill="#FFF6E3"><rect x="2" y="1" width="5" height="16" rx="1.5"/><rect x="11" y="1" width="5" height="16" rx="1.5"/></svg></button><div id="in"><span id="ob"></span><span id="pi"></span></div></div>
 <div id="mot" role="status"></div>
-<section class="v" id="menu"><h1>David et Goliath</h1><div id="nv" role="group" aria-label="Tableau"></div><button class="g" id="go">Jouer</button><div class="deux"><button class="s" id="son"></button><a class="s" id="sortir" href="/#/jouer">Quitter</a></div><p>D'après 1 Samuel 17. Le jeu imagine les détails des combats.</p></section>
+<section class="v" id="menu"><h1>David et Goliath</h1><div id="va" hidden></div><div id="nv" role="group" aria-label="Tableau"></div><button class="g" id="go">Jouer</button><div class="deux"><button class="s" id="son"></button><a class="s" id="sortir" href="/#/jouer">Quitter</a></div><p>D'après 1 Samuel 17. Le jeu imagine les détails des combats.</p></section>
 <section class="v f" id="fen" hidden></section>
 <script src="/jeux/sortir.js"></script>
 <script src="/jeux/three.min.js"></script>
+<script src="/jeux/reserve.js"></script>
+<script src="/jeux/gens.js"></script>
 <script src="/jeux/david.js"></script>
 <script src="/jeux/yeux.js"></script>
 </body>

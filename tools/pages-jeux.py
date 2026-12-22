@@ -1,7 +1,8 @@
 # Fabrique les pages des jeux (public/jeux/*.html). À relancer seulement si on ajoute un jeu.
 import os
 D = os.path.join(os.path.dirname(__file__), '..', 'public', 'jeux')
-for f, t, extra in (('montee', 'La Montée', ['three.min.js']), ('duel', 'Face-à-face', []), ('voyages', 'Les voyages de Paul', ['carte.js']), ('mystere', 'Le témoin mystère', []), ('fil', "Le fil de l'histoire", []), ('lanternes', 'Les lanternes', []), ('grave', 'Gravé dans mon cœur', []), ('tribunal', 'Le Tribunal de la Parole', []), ('arche', "L'arche de Noé", [])):
+R = ['reserve.js', 'infini.js']  # versets et questions sans fin
+for f, t, extra in (('montee', 'La Montée', ['three.min.js', *R]), ('duel', 'Face-à-face', R), ('voyages', 'Les voyages de Paul', ['carte.js', *R]), ('mystere', 'Le témoin mystère', R), ('fil', "Le fil de l'histoire", R), ('lanternes', 'Les lanternes', R), ('grave', 'Gravé dans mon cœur', R), ('tribunal', 'Le Tribunal de la Parole', []), ('arche', "L'arche de Noé", []), ('moisson', 'La terre promise', R), ('muraille', 'La muraille', ['three.min.js', 'gens.js', 'decor.js', *R]), ('berger', 'Le bon berger', ['three.min.js', 'gens.js', 'decor.js', *R])):
     s = ''.join(f'<script src="{x}"></script>\n' for x in ['donnees.js', 'socle.js', *extra, f + '.js', 'yeux.js'])
     open(os.path.join(D, f + '.html'), 'w').write(f'''<!doctype html>
 <html lang="fr">

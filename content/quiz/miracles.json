@@ -1,99 +1,234 @@
 {
- "id": "quiz-miracles",
- "theme": "Miracles",
- "icone": "eau",
- "questions": [
-  {
-   "id": "miracles-01",
-   "niveau": "facile",
-   "question": "Quel fut le premier miracle de Jésus, aux noces de Cana ?",
-   "choix": [
-    "Guérir un aveugle",
-    "Changer l'eau en vin",
-    "Marcher sur l'eau",
-    "Multiplier les pains"
-   ],
-   "reponse": 1,
-   "explication": "Aux noces de Cana, Jésus changea l'eau en vin : ce fut le premier de ses miracles.",
-   "reference": "Jn 2:11",
-   "verifie": false
-  },
-  {
-   "id": "miracles-02",
-   "niveau": "facile",
-   "question": "Combien de pains Jésus a-t-il multipliés pour nourrir environ cinq mille hommes ?",
-   "choix": [
-    "Deux",
-    "Cinq",
-    "Sept",
-    "Douze"
-   ],
-   "reponse": 1,
-   "explication": "Les disciples n'avaient que cinq pains et deux poissons ; Jésus les multiplia et tous furent rassasiés.",
-   "reference": "Mt 14:17-21",
-   "verifie": false
-  },
-  {
-   "id": "miracles-03",
-   "niveau": "moyen",
-   "question": "Quel ami de Jésus sortit vivant du tombeau, après quatre jours ?",
-   "choix": [
-    "Lazare",
-    "Jaïrus",
-    "Bartimée",
-    "Zachée"
-   ],
-   "reponse": 0,
-   "explication": "Jésus appela Lazare d'une voix forte, et celui qui était mort depuis quatre jours sortit du tombeau.",
-   "reference": "Jn 11:43-44",
-   "verifie": false
-  },
-  {
-   "id": "miracles-04",
-   "niveau": "moyen",
-   "question": "Quel disciple a marché sur les eaux pour aller vers Jésus ?",
-   "choix": [
-    "Jean",
-    "Pierre",
-    "André",
-    "Thomas"
-   ],
-   "reponse": 1,
-   "explication": "À l'appel de Jésus, Pierre sortit de la barque et marcha sur les eaux pour aller vers lui.",
-   "reference": "Mt 14:29",
-   "verifie": false
-  },
-  {
-   "id": "miracles-05",
-   "niveau": "moyen",
-   "question": "Comment s'appelait l'aveugle guéri à la sortie de Jéricho ?",
-   "choix": [
-    "Bartimée",
-    "Zachée",
-    "Lazare",
-    "Malchus"
-   ],
-   "reponse": 0,
-   "explication": "Bartimée, mendiant aveugle, était assis au bord du chemin à la sortie de Jéricho ; Jésus lui rendit la vue.",
-   "reference": "Mc 10:46",
-   "verifie": false
-  },
-  {
-   "id": "miracles-06",
-   "niveau": "expert",
-   "question": "Combien de lépreux Jésus a-t-il guéris, dont un seul est revenu le remercier ?",
-   "choix": [
-    "Trois",
-    "Sept",
-    "Dix",
-    "Douze"
-   ],
-   "reponse": 2,
-   "explication": "Jésus guérit dix lépreux, mais un seul revint lui rendre gloire : un Samaritain.",
-   "reference": "Lc 17:15-17",
-   "verifie": false
-  }
- ],
- "auteur": "Équipe Yeshaya",
- "date_ajout": "2026-11-14"
+  "id": "quiz-miracles",
+  "theme": "Miracles",
+  "icone": "eau",
+  "questions": [
+    {
+      "id": "miracles-01",
+      "niveau": "facile",
+      "question": "Quel fut le premier miracle de Jésus, aux noces de Cana ?",
+      "choix": [
+        "Guérir un aveugle",
+        "Changer l'eau en vin",
+        "Marcher sur l'eau",
+        "Multiplier les pains"
+      ],
+      "reponse": 1,
+      "explication": "Aux noces de Cana, Jésus changea l'eau en vin : ce fut le premier de ses miracles.",
+      "reference": "Jn 2:11",
+      "verifie": false
+    },
+    {
+      "id": "miracles-02",
+      "niveau": "facile",
+      "question": "Combien de pains Jésus a-t-il multipliés pour nourrir environ cinq mille hommes ?",
+      "choix": [
+        "Deux",
+        "Cinq",
+        "Sept",
+        "Douze"
+      ],
+      "reponse": 1,
+      "explication": "Les disciples n'avaient que cinq pains et deux poissons ; Jésus les multiplia et tous furent rassasiés.",
+      "reference": "Mt 14:17-21",
+      "verifie": false
+    },
+    {
+      "id": "miracles-03",
+      "niveau": "moyen",
+      "question": "Quel ami de Jésus sortit vivant du tombeau, après quatre jours ?",
+      "choix": [
+        "Lazare",
+        "Jaïrus",
+        "Bartimée",
+        "Zachée"
+      ],
+      "reponse": 0,
+      "explication": "Jésus appela Lazare d'une voix forte, et celui qui était mort depuis quatre jours sortit du tombeau.",
+      "reference": "Jn 11:43-44",
+      "verifie": false
+    },
+    {
+      "id": "miracles-04",
+      "niveau": "moyen",
+      "question": "Quel disciple a marché sur les eaux pour aller vers Jésus ?",
+      "choix": [
+        "Jean",
+        "Pierre",
+        "André",
+        "Thomas"
+      ],
+      "reponse": 1,
+      "explication": "À l'appel de Jésus, Pierre sortit de la barque et marcha sur les eaux pour aller vers lui.",
+      "reference": "Mt 14:29",
+      "verifie": false
+    },
+    {
+      "id": "miracles-05",
+      "niveau": "moyen",
+      "question": "Comment s'appelait l'aveugle guéri à la sortie de Jéricho ?",
+      "choix": [
+        "Bartimée",
+        "Zachée",
+        "Lazare",
+        "Malchus"
+      ],
+      "reponse": 0,
+      "explication": "Bartimée, mendiant aveugle, était assis au bord du chemin à la sortie de Jéricho ; Jésus lui rendit la vue.",
+      "reference": "Mc 10:46",
+      "verifie": false
+    },
+    {
+      "id": "miracles-06",
+      "niveau": "expert",
+      "question": "Combien de lépreux Jésus a-t-il guéris, dont un seul est revenu le remercier ?",
+      "choix": [
+        "Trois",
+        "Sept",
+        "Dix",
+        "Douze"
+      ],
+      "reponse": 2,
+      "explication": "Jésus guérit dix lépreux, mais un seul revint lui rendre gloire : un Samaritain.",
+      "reference": "Lc 17:15-17",
+      "verifie": false
+    },
+    {
+      "id": "miracles-07",
+      "niveau": "facile",
+      "question": "Que fit Jésus quand la tempête menaçait la barque ?",
+      "choix": [
+        "Il parla au vent et à la mer, et tout se calma",
+        "Il quitta la barque",
+        "Il fit ramer les disciples plus fort",
+        "Il attendit le matin"
+      ],
+      "reponse": 0,
+      "explication": "Jésus menaça le vent et dit à la mer : Silence ! tais-toi ! Et il y eut un grand calme.",
+      "reference": "Mc 4:39",
+      "verifie": false
+    },
+    {
+      "id": "miracles-08",
+      "niveau": "facile",
+      "question": "Avec quoi Jésus nourrit-il cinq mille hommes, en plus des cinq pains ?",
+      "choix": [
+        "Une corbeille de figues",
+        "Un agneau",
+        "Des dattes",
+        "Deux poissons"
+      ],
+      "reponse": 3,
+      "explication": "Cinq pains et deux poissons suffirent, et il resta douze paniers pleins.",
+      "reference": "Mt 14:19-21",
+      "verifie": false
+    },
+    {
+      "id": "miracles-09",
+      "niveau": "facile",
+      "question": "Que se passa-t-il quand Moïse étendit sa main sur la mer ?",
+      "choix": [
+        "La mer gela",
+        "L'eau devint du sang",
+        "Un bateau arriva",
+        "Les eaux se fendirent"
+      ],
+      "reponse": 3,
+      "explication": "L'Éternel refoula la mer par un vent d'orient. Elle fut mise à sec, et les eaux se fendirent.",
+      "reference": "Ex 14:21",
+      "verifie": false
+    },
+    {
+      "id": "miracles-10",
+      "niveau": "moyen",
+      "question": "Par où descendit-on le paralytique jusqu'à Jésus, à Capernaüm ?",
+      "choix": [
+        "Par une fenêtre",
+        "Par un puits",
+        "Par le toit",
+        "Par la porte du temple"
+      ],
+      "reponse": 2,
+      "explication": "La foule bloquait l'entrée. Quatre hommes découvrirent le toit et descendirent le lit du paralytique.",
+      "reference": "Mc 2:4",
+      "verifie": false
+    },
+    {
+      "id": "miracles-11",
+      "niveau": "moyen",
+      "question": "Que toucha la femme malade depuis douze ans pour être guérie ?",
+      "choix": [
+        "La main de Pierre",
+        "L'eau du Jourdain",
+        "Le vêtement de Jésus",
+        "L'autel du temple"
+      ],
+      "reponse": 2,
+      "explication": "Elle toucha le vêtement de Jésus. Il lui dit : Ma fille, ta foi t'a sauvée.",
+      "reference": "Mc 5:27",
+      "verifie": false
+    },
+    {
+      "id": "miracles-12",
+      "niveau": "moyen",
+      "question": "Combien de fois Naaman se plongea-t-il dans le Jourdain ?",
+      "choix": [
+        "Trois fois",
+        "Sept fois",
+        "Dix fois",
+        "Une fois"
+      ],
+      "reponse": 1,
+      "explication": "Naaman se plongea sept fois, selon la parole d'Élisée, et sa chair redevint comme celle d'un jeune enfant.",
+      "reference": "2 R 5:14",
+      "verifie": false
+    },
+    {
+      "id": "miracles-13",
+      "niveau": "moyen",
+      "question": "Quel miracle Élisée fit-il pour la veuve qui avait des dettes ?",
+      "choix": [
+        "Il lui trouva un trésor",
+        "Il multiplia son huile",
+        "Il fit pleuvoir du pain",
+        "Il changea ses pierres en or"
+      ],
+      "reponse": 1,
+      "explication": "Tant qu'il y eut des vases, l'huile coula. Elle la vendit et paya sa dette.",
+      "reference": "2 R 4:6",
+      "verifie": false
+    },
+    {
+      "id": "miracles-14",
+      "niveau": "expert",
+      "question": "Que devait trouver Pierre dans la bouche du premier poisson pêché ?",
+      "choix": [
+        "Un anneau",
+        "Une clé",
+        "Une perle",
+        "Un statère"
+      ],
+      "reponse": 3,
+      "explication": "Jésus envoya Pierre pêcher. Le statère, une pièce, devait payer pour eux deux.",
+      "reference": "Mt 17:27",
+      "verifie": false
+    },
+    {
+      "id": "miracles-15",
+      "niveau": "expert",
+      "question": "Quel fut le signe donné au roi Ézéchias sur les degrés d'Achaz ?",
+      "choix": [
+        "L'ombre recula de dix degrés",
+        "L'eau monta les marches",
+        "Une lampe s'alluma",
+        "L'escalier se fendit"
+      ],
+      "reponse": 0,
+      "explication": "Ésaïe invoqua l'Éternel, qui fit reculer l'ombre de dix degrés.",
+      "reference": "2 R 20:11",
+      "verifie": false
+    }
+  ],
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-11-14"
 }

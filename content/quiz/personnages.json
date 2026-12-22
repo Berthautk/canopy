@@ -1,114 +1,264 @@
 {
- "id": "quiz-personnages",
- "theme": "Personnages bibliques",
- "icone": "personne",
- "questions": [
-  {
-   "id": "personnages-01",
-   "niveau": "facile",
-   "question": "Qui a construit l'arche sur l'ordre de Dieu ?",
-   "choix": [
-    "Moïse",
-    "Noé",
-    "Abraham",
-    "David"
-   ],
-   "reponse": 1,
-   "explication": "Dieu demanda à Noé de construire une arche pour sauver sa famille et les animaux du déluge.",
-   "reference": "Gn 6:14",
-   "verifie": false
-  },
-  {
-   "id": "personnages-02",
-   "niveau": "facile",
-   "question": "Quel jeune berger a vaincu le géant Goliath ?",
-   "choix": [
-    "Saül",
-    "Samuel",
-    "David",
-    "Jonathan"
-   ],
-   "reponse": 2,
-   "explication": "David vainquit le Philistin avec une fronde et une pierre.",
-   "reference": "1 S 17:50",
-   "verifie": false
-  },
-  {
-   "id": "personnages-03",
-   "niveau": "facile",
-   "question": "Qui fut jeté dans la fosse aux lions ?",
-   "choix": [
-    "Daniel",
-    "Joseph",
-    "Jérémie",
-    "Élie"
-   ],
-   "reponse": 0,
-   "explication": "Daniel continuait de prier son Dieu ; le roi le fit jeter dans la fosse aux lions, mais Dieu le garda.",
-   "reference": "Dn 6:16",
-   "verifie": false
-  },
-  {
-   "id": "personnages-04",
-   "niveau": "moyen",
-   "question": "Quelle Moabite a promis à sa belle-mère de faire de son peuple son peuple et de son Dieu son Dieu ?",
-   "choix": [
-    "Ruth",
-    "Orpa",
-    "Esther",
-    "Rahab"
-   ],
-   "reponse": 0,
-   "explication": "Ruth refusa de quitter Naomi et choisit de suivre le Dieu d'Israël.",
-   "reference": "Rt 1:16",
-   "verifie": false
-  },
-  {
-   "id": "personnages-05",
-   "niveau": "moyen",
-   "question": "Qui fut vendu par ses frères puis établi sur tout le pays d'Égypte ?",
-   "choix": [
-    "Joseph",
-    "Benjamin",
-    "Moïse",
-    "Jacob"
-   ],
-   "reponse": 0,
-   "explication": "Après avoir expliqué les songes de Pharaon, Joseph fut établi sur tout le pays d'Égypte.",
-   "reference": "Gn 41:41",
-   "verifie": false
-  },
-  {
-   "id": "personnages-06",
-   "niveau": "moyen",
-   "question": "Quelle reine a accepté de risquer sa vie en allant vers le roi pour sauver son peuple ?",
-   "choix": [
-    "Esther",
-    "Jézabel",
-    "La reine de Séba",
-    "Vasthi"
-   ],
-   "reponse": 0,
-   "explication": "Esther demanda à son peuple de jeûner pour elle, puis alla vers le roi, prête à mourir s'il le fallait.",
-   "reference": "Est 4:16",
-   "verifie": false
-  },
-  {
-   "id": "personnages-07",
-   "niveau": "expert",
-   "question": "Quel âge avait Abraham à la naissance d'Isaac ?",
-   "choix": [
-    "75 ans",
-    "90 ans",
-    "100 ans",
-    "120 ans"
-   ],
-   "reponse": 2,
-   "explication": "Abraham était âgé de cent ans à la naissance d'Isaac, son fils.",
-   "reference": "Gn 21:5",
-   "verifie": false
-  }
- ],
- "auteur": "Équipe Yeshaya",
- "date_ajout": "2026-11-14"
+  "id": "quiz-personnages",
+  "theme": "Personnages bibliques",
+  "icone": "personne",
+  "questions": [
+    {
+      "id": "personnages-01",
+      "niveau": "facile",
+      "question": "Qui a construit l'arche sur l'ordre de Dieu ?",
+      "choix": [
+        "Moïse",
+        "Noé",
+        "Abraham",
+        "David"
+      ],
+      "reponse": 1,
+      "explication": "Dieu demanda à Noé de construire une arche pour sauver sa famille et les animaux du déluge.",
+      "reference": "Gn 6:14",
+      "verifie": false
+    },
+    {
+      "id": "personnages-02",
+      "niveau": "facile",
+      "question": "Quel jeune berger a vaincu le géant Goliath ?",
+      "choix": [
+        "Saül",
+        "Samuel",
+        "David",
+        "Jonathan"
+      ],
+      "reponse": 2,
+      "explication": "David vainquit le Philistin avec une fronde et une pierre.",
+      "reference": "1 S 17:50",
+      "verifie": false
+    },
+    {
+      "id": "personnages-03",
+      "niveau": "facile",
+      "question": "Qui fut jeté dans la fosse aux lions ?",
+      "choix": [
+        "Daniel",
+        "Joseph",
+        "Jérémie",
+        "Élie"
+      ],
+      "reponse": 0,
+      "explication": "Daniel continuait de prier son Dieu ; le roi le fit jeter dans la fosse aux lions, mais Dieu le garda.",
+      "reference": "Dn 6:16",
+      "verifie": false
+    },
+    {
+      "id": "personnages-04",
+      "niveau": "moyen",
+      "question": "Quelle Moabite a promis à sa belle-mère de faire de son peuple son peuple et de son Dieu son Dieu ?",
+      "choix": [
+        "Ruth",
+        "Orpa",
+        "Esther",
+        "Rahab"
+      ],
+      "reponse": 0,
+      "explication": "Ruth refusa de quitter Naomi et choisit de suivre le Dieu d'Israël.",
+      "reference": "Rt 1:16",
+      "verifie": false
+    },
+    {
+      "id": "personnages-05",
+      "niveau": "moyen",
+      "question": "Qui fut vendu par ses frères puis établi sur tout le pays d'Égypte ?",
+      "choix": [
+        "Joseph",
+        "Benjamin",
+        "Moïse",
+        "Jacob"
+      ],
+      "reponse": 0,
+      "explication": "Après avoir expliqué les songes de Pharaon, Joseph fut établi sur tout le pays d'Égypte.",
+      "reference": "Gn 41:41",
+      "verifie": false
+    },
+    {
+      "id": "personnages-06",
+      "niveau": "moyen",
+      "question": "Quelle reine a accepté de risquer sa vie en allant vers le roi pour sauver son peuple ?",
+      "choix": [
+        "Esther",
+        "Jézabel",
+        "La reine de Séba",
+        "Vasthi"
+      ],
+      "reponse": 0,
+      "explication": "Esther demanda à son peuple de jeûner pour elle, puis alla vers le roi, prête à mourir s'il le fallait.",
+      "reference": "Est 4:16",
+      "verifie": false
+    },
+    {
+      "id": "personnages-07",
+      "niveau": "expert",
+      "question": "Quel âge avait Abraham à la naissance d'Isaac ?",
+      "choix": [
+        "75 ans",
+        "90 ans",
+        "100 ans",
+        "120 ans"
+      ],
+      "reponse": 2,
+      "explication": "Abraham était âgé de cent ans à la naissance d'Isaac, son fils.",
+      "reference": "Gn 21:5",
+      "verifie": false
+    },
+    {
+      "id": "personnages-08",
+      "niveau": "facile",
+      "question": "Quelle fut la première femme, appelée la mère de tous les vivants ?",
+      "choix": [
+        "Marie",
+        "Ève",
+        "Sara",
+        "Rebecca"
+      ],
+      "reponse": 1,
+      "explication": "Adam donna à sa femme le nom d'Ève, car elle a été la mère de tous les vivants.",
+      "reference": "Gn 3:20",
+      "verifie": false
+    },
+    {
+      "id": "personnages-09",
+      "niveau": "facile",
+      "question": "Qui monta sur un sycomore pour voir Jésus ?",
+      "choix": [
+        "Philippe",
+        "Bartimée",
+        "Zachée",
+        "Nicodème"
+      ],
+      "reponse": 2,
+      "explication": "Zachée était de petite taille. Jésus leva les yeux et lui dit de descendre, car il voulait demeurer dans sa maison.",
+      "reference": "Lc 19:2-5",
+      "verifie": false
+    },
+    {
+      "id": "personnages-10",
+      "niveau": "facile",
+      "question": "Quel était le métier de Pierre et d'André quand Jésus les appela ?",
+      "choix": [
+        "Pêcheurs",
+        "Marchands",
+        "Bergers",
+        "Charpentiers"
+      ],
+      "reponse": 0,
+      "explication": "Ils jetaient un filet dans la mer. Jésus leur dit : je vous ferai pêcheurs d'hommes.",
+      "reference": "Mt 4:18",
+      "verifie": false
+    },
+    {
+      "id": "personnages-11",
+      "niveau": "moyen",
+      "question": "Qui aida Moïse à parler devant le peuple, car il avait la bouche embarrassée ?",
+      "choix": [
+        "Caleb",
+        "Josué",
+        "Aaron",
+        "Hur"
+      ],
+      "reponse": 2,
+      "explication": "L'Éternel donna à Moïse son frère Aaron pour parler au peuple à sa place.",
+      "reference": "Ex 4:14-16",
+      "verifie": false
+    },
+    {
+      "id": "personnages-12",
+      "niveau": "moyen",
+      "question": "Quelle femme cacha les espions à Jéricho ?",
+      "choix": [
+        "Débora",
+        "Jaël",
+        "Abigaïl",
+        "Rahab"
+      ],
+      "reponse": 3,
+      "explication": "Rahab cacha les deux hommes envoyés par Josué, et elle fut sauvée avec sa famille.",
+      "reference": "Jos 2:1-4",
+      "verifie": false
+    },
+    {
+      "id": "personnages-13",
+      "niveau": "moyen",
+      "question": "Qui Isaac épousa-t-il ?",
+      "choix": [
+        "Léa",
+        "Séphora",
+        "Rebecca",
+        "Rachel"
+      ],
+      "reponse": 2,
+      "explication": "Isaac prit Rebecca, qui devint sa femme, et il l'aima.",
+      "reference": "Gn 24:67",
+      "verifie": false
+    },
+    {
+      "id": "personnages-14",
+      "niveau": "moyen",
+      "question": "Quel ami, fils du roi Saül, aima David comme son âme ?",
+      "choix": [
+        "Joab",
+        "Absalom",
+        "Abner",
+        "Jonathan"
+      ],
+      "reponse": 3,
+      "explication": "L'âme de Jonathan fut attachée à l'âme de David, et Jonathan l'aima comme son âme.",
+      "reference": "1 S 18:1",
+      "verifie": false
+    },
+    {
+      "id": "personnages-15",
+      "niveau": "moyen",
+      "question": "Qui était la sœur de Moïse, qui prit un tambourin après la traversée de la mer ?",
+      "choix": [
+        "Séphora",
+        "Débora",
+        "Marie",
+        "Anne"
+      ],
+      "reponse": 2,
+      "explication": "Marie, la prophétesse, sœur d'Aaron, prit un tambourin, et toutes les femmes la suivirent en dansant.",
+      "reference": "Ex 15:20",
+      "verifie": false
+    },
+    {
+      "id": "personnages-16",
+      "niveau": "expert",
+      "question": "Quel homme marcha avec Dieu, puis ne fut plus, parce que Dieu le prit ?",
+      "choix": [
+        "Seth",
+        "Lot",
+        "Hénoc",
+        "Métuschélah"
+      ],
+      "reponse": 2,
+      "explication": "Hénoc marcha avec Dieu. Puis il ne fut plus, parce que Dieu le prit.",
+      "reference": "Gn 5:24",
+      "verifie": false
+    },
+    {
+      "id": "personnages-17",
+      "niveau": "expert",
+      "question": "Comment s'appelait le mari d'Abigaïl, connu pour sa dureté ?",
+      "choix": [
+        "Nabal",
+        "Achab",
+        "Urie",
+        "Boaz"
+      ],
+      "reponse": 0,
+      "explication": "Nabal était dur et méchant dans ses actions. Abigaïl, elle, était une femme de bon sens.",
+      "reference": "1 S 25:3",
+      "verifie": false
+    }
+  ],
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-11-14"
 }

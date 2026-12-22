@@ -14,12 +14,13 @@ const J = {
   defi: ['defi', 'Défi du jour', '10 questions, les mêmes pour tous'], montee: ['chemin', 'La Montée', 'Allume les lampes jusqu\'au sommet'], course: ['course', 'La course de la vie', 'Évite le péché, Jésus te relève'], david: ['david', 'David et Goliath', 'Cinq pierres, une fronde et la foi'],
   tempete: ['tempete', 'Paul dans la tempête', 'Tiens la barre jusqu\'à l\'île'], voyages: ['pelerin', 'Les voyages de Paul', 'Retrouve les villes sur la vraie carte'], parole: ['parole', 'La Parole cachée', 'Relie les lettres, retrouve le verset'],
   lanternes: ['complete', 'Les lanternes', 'Rends au verset son mot perdu'], grave: ['memoriser', 'Gravé dans mon cœur', 'Apprends un verset par cœur'], fil: ['ordre', 'Le fil de l\'histoire', 'Remets les scènes dans l\'ordre'],
-  mystere: ['qui-suis-je', 'Le témoin mystère', '39 témoins à découvrir'], duel: ['duel', 'Face-à-face', 'Deux joueurs, un seul téléphone'], tribunal: ['tribunal', 'Le Tribunal de la Parole', 'De 3 à 8 joueurs, un imposteur'], arche: ['petits', 'L\'arche de Noé', 'Lettres, chiffres et animaux'],
+  berger: ['berger', 'Le bon berger', 'Ramène tes brebis avant la nuit'], muraille: ['muraille', 'La muraille', 'Rebâtis Jérusalem avec Néhémie'], moisson: ['moisson', 'La terre promise', 'Récolte les sept fruits du pays'],
+  mystere: ['qui-suis-je', 'Le témoin mystère', '39 témoins, enquêtes sans fin'], duel: ['duel', 'Face-à-face', 'Deux joueurs, un seul téléphone'], tribunal: ['tribunal', 'Le Tribunal de la Parole', 'De 3 à 8 joueurs, un imposteur'], arche: ['petits', 'L\'arche de Noé', 'Lettres, chiffres et animaux'],
 };
 export const BLOCS = [
   { id: 'petits', photo: 'jouer-enfants-chantent', titre: 'Petits enfants', age: '2 à 6 ans', lien: 'jouer/petits' },
-  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', jeux: ['course', 'david', 'tempete', 'voyages', 'mystere', 'fil', 'lanternes', 'grave'] },
-  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', jeux: ['montee', 'defi', 'parole', 'lanternes', 'grave', 'voyages', 'mystere', 'fil', 'tempete', 'course', 'david'] },
+  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', jeux: ['berger', 'moisson', 'muraille', 'course', 'david', 'tempete', 'voyages', 'mystere', 'fil', 'lanternes', 'grave'] },
+  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', jeux: ['montee', 'defi', 'moisson', 'muraille', 'berger', 'parole', 'lanternes', 'grave', 'voyages', 'mystere', 'fil', 'tempete', 'course', 'david'] },
   { id: 'groupe', photo: 'jouer-pere-fille', titre: 'En groupe', age: 'en famille, entre amis', jeux: ['tribunal', 'duel'] },
 ];
 export const TITRES_JEUX = Object.fromEntries(Object.values(J).map(([l, t]) => [l, t]));

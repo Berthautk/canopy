@@ -1,0 +1,144 @@
+{
+  "id": "quiz-rois",
+  "theme": "Rois et royaumes",
+  "icone": "couronne",
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-12-22",
+  "questions": [
+    {
+      "id": "rois-01",
+      "niveau": "facile",
+      "question": "Qui fut le premier roi d'Israël ?",
+      "choix": [
+        "Samuel",
+        "David",
+        "Saül",
+        "Salomon"
+      ],
+      "reponse": 2,
+      "explication": "Samuel oignit Saül, et le peuple cria : Vive le roi !",
+      "reference": "1 S 10:24",
+      "verifie": false
+    },
+    {
+      "id": "rois-02",
+      "niveau": "facile",
+      "question": "Qui bâtit le temple de Jérusalem ?",
+      "choix": [
+        "Ézéchias",
+        "Saül",
+        "Salomon",
+        "Moïse"
+      ],
+      "reponse": 2,
+      "explication": "Le roi Salomon bâtit la maison de l'Éternel, à Jérusalem.",
+      "reference": "1 R 6:2",
+      "verifie": false
+    },
+    {
+      "id": "rois-03",
+      "niveau": "facile",
+      "question": "Quelle reine vint de loin pour éprouver la sagesse de Salomon ?",
+      "choix": [
+        "La reine Jézabel",
+        "La reine Esther",
+        "La reine Vasthi",
+        "La reine de Séba"
+      ],
+      "reponse": 3,
+      "explication": "La reine de Séba vint l'éprouver par des énigmes, et Salomon répondit à toutes ses questions.",
+      "reference": "1 R 10:1",
+      "verifie": false
+    },
+    {
+      "id": "rois-04",
+      "niveau": "moyen",
+      "question": "Que regarde l'Éternel, alors que l'homme regarde à ce qui frappe les yeux ?",
+      "choix": [
+        "Le cœur",
+        "La taille",
+        "La famille",
+        "La richesse"
+      ],
+      "reponse": 0,
+      "explication": "Quand Samuel vint choisir un roi chez Isaï, l'Éternel lui dit qu'il regarde au cœur.",
+      "reference": "1 S 16:7",
+      "verifie": false
+    },
+    {
+      "id": "rois-05",
+      "niveau": "moyen",
+      "question": "Quel prophète reprit David avec l'histoire de la brebis du pauvre ?",
+      "choix": [
+        "Nathan",
+        "Gad",
+        "Ésaïe",
+        "Samuel"
+      ],
+      "reponse": 0,
+      "explication": "Nathan dit à David : tu es cet homme-là ! Et David reconnut son péché devant l'Éternel.",
+      "reference": "2 S 12:7",
+      "verifie": false
+    },
+    {
+      "id": "rois-06",
+      "niveau": "moyen",
+      "question": "Quel roi vit une main écrire sur la muraille de son palais ?",
+      "choix": [
+        "Nebucadnetsar",
+        "Belschatsar",
+        "Cyrus",
+        "Darius"
+      ],
+      "reponse": 1,
+      "explication": "Pendant un festin, Belschatsar vit une main écrire sur la chaux de la muraille. Daniel expliqua l'écriture.",
+      "reference": "Dn 5:5",
+      "verifie": false
+    },
+    {
+      "id": "rois-07",
+      "niveau": "moyen",
+      "question": "Quels trois hommes furent jetés dans la fournaise de Nebucadnetsar ?",
+      "choix": [
+        "Schadrac, Méschac et Abed-Nego",
+        "Sem, Cham et Japhet",
+        "Pierre, Jacques et Jean",
+        "Daniel, Aggée et Zacharie"
+      ],
+      "reponse": 0,
+      "explication": "Ils refusèrent d'adorer la statue d'or. Dieu les délivra du feu.",
+      "reference": "Dn 3:20",
+      "verifie": false
+    },
+    {
+      "id": "rois-08",
+      "niveau": "expert",
+      "question": "Quel âge avait Josias quand il devint roi ?",
+      "choix": [
+        "Huit ans",
+        "Douze ans",
+        "Vingt ans",
+        "Trente ans"
+      ],
+      "reponse": 0,
+      "explication": "Josias avait huit ans, et il fit ce qui est droit aux yeux de l'Éternel.",
+      "reference": "2 R 22:1-2",
+      "verifie": false
+    },
+    {
+      "id": "rois-09",
+      "niveau": "expert",
+      "question": "Quel roi de Perse permit aux Juifs de rentrer rebâtir la maison de l'Éternel ?",
+      "choix": [
+        "Cyrus",
+        "Assuérus",
+        "Belschatsar",
+        "Darius"
+      ],
+      "reponse": 0,
+      "explication": "L'Éternel réveilla l'esprit de Cyrus, qui fit publier que le peuple pouvait monter à Jérusalem.",
+      "reference": "Esd 1:1-3",
+      "verifie": false
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "quiz-lettres",
+  "theme": "Les lettres des apôtres",
+  "icone": "parchemin",
+  "auteur": "Équipe Yeshaya",
+  "date_ajout": "2026-12-22",
+  "questions": [
+    {
+      "id": "lettres-01",
+      "niveau": "facile",
+      "question": "Selon Paul, que devons-nous faire en toutes choses ?",
+      "choix": [
+        "Rendre grâces",
+        "Nous plaindre",
+        "Nous inquiéter",
+        "Nous cacher"
+      ],
+      "reponse": 0,
+      "explication": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ.",
+      "reference": "1 Th 5:18",
+      "verifie": false
+    },
+    {
+      "id": "lettres-02",
+      "niveau": "facile",
+      "question": "Selon Jean, qu'est-ce que Dieu est ?",
+      "choix": [
+        "Amour",
+        "Colère",
+        "Un secret",
+        "Silence"
+      ],
+      "reponse": 0,
+      "explication": "Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour.",
+      "reference": "1 Jn 4:8",
+      "verifie": false
+    },
+    {
+      "id": "lettres-03",
+      "niveau": "facile",
+      "question": "À quoi Jacques compare-t-il la langue ?",
+      "choix": [
+        "À un oiseau",
+        "À un petit feu qui embrase une grande forêt",
+        "À une rivière",
+        "À une pierre"
+      ],
+      "reponse": 1,
+      "explication": "La langue est un petit membre, mais un petit feu peut embraser une grande forêt.",
+      "reference": "Jc 3:5",
+      "verifie": false
+    },
+    {
+      "id": "lettres-04",
+      "niveau": "moyen",
+      "question": "Selon l'épître aux Romains, d'où vient la foi ?",
+      "choix": [
+        "De la richesse",
+        "Des études",
+        "De ce qu'on entend, par la parole de Christ",
+        "De la force"
+      ],
+      "reponse": 2,
+      "explication": "La foi vient de ce qu'on entend, et ce qu'on entend vient de la parole de Christ.",
+      "reference": "Rm 10:17",
+      "verifie": false
+    },
+    {
+      "id": "lettres-05",
+      "niveau": "moyen",
+      "question": "Que faire de nos soucis, selon Pierre ?",
+      "choix": [
+        "Les décharger sur Dieu",
+        "Les garder pour nous",
+        "Les oublier",
+        "Les raconter à tous"
+      ],
+      "reponse": 0,
+      "explication": "Déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.",
+      "reference": "1 P 5:7",
+      "verifie": false
+    },
+    {
+      "id": "lettres-06",
+      "niveau": "moyen",
+      "question": "Selon Paul, qu'est la foi sans la charité ?",
+      "choix": [
+        "Une richesse",
+        "Un bon début",
+        "Rien",
+        "Une victoire"
+      ],
+      "reponse": 2,
+      "explication": "Même avec une foi à transporter des montagnes, si je n'ai pas la charité, je ne suis rien.",
+      "reference": "1 Co 13:2",
+      "verifie": false
+    },
+    {
+      "id": "lettres-07",
+      "niveau": "moyen",
+      "question": "Qui étaient la grand-mère et la mère de Timothée ?",
+      "choix": [
+        "Loïs et Eunice",
+        "Lydie et Priscille",
+        "Marthe et Marie",
+        "Anne et Élisabeth"
+      ],
+      "reponse": 0,
+      "explication": "La foi sincère habita d'abord en Loïs, la grand-mère de Timothée, et en sa mère Eunice.",
+      "reference": "2 Tm 1:5",
+      "verifie": false
+    },
+    {
+      "id": "lettres-08",
+      "niveau": "expert",
+      "question": "Quel serviteur Paul demande-t-il à Philémon de recevoir comme un frère ?",
+      "choix": [
+        "Onésime",
+        "Tychique",
+        "Archippe",
+        "Épaphras"
+      ],
+      "reponse": 0,
+      "explication": "Paul demande à Philémon de recevoir Onésime non plus comme un esclave, mais comme un frère bien-aimé.",
+      "reference": "Phm 1:10",
+      "verifie": false
+    },
+    {
+      "id": "lettres-09",
+      "niveau": "expert",
+      "question": "Selon l'épître aux Hébreux, à quoi ressemble la parole de Dieu ?",
+      "choix": [
+        "À un bouclier de cuir",
+        "À une épée à deux tranchants",
+        "À une couronne",
+        "À une ancre d'or"
+      ],
+      "reponse": 1,
+      "explication": "La parole de Dieu est vivante et efficace, plus tranchante qu'une épée quelconque à deux tranchants.",
+      "reference": "Hé 4:12",
+      "verifie": false
+    }
+  ]
+}
