@@ -10,7 +10,7 @@ import { ReglageYeux } from './Yeux.jsx';
 import { lireAVoixHaute } from '../../audio/voix.js';
 
 // affiches peintes : un nouveau nom de fichier, pour que les téléphones ne gardent pas l'ancienne image
-const PEINTES = { berger: 'berger-2', course: 'course-2', moisson: 'moisson-2', muraille: 'muraille-2', david: 'david-2', tempete: 'tempete-2', voyages: 'voyages-2', arche: 'arche-2', montee: 'montee-2', parole: 'parole-2' };
+const PEINTES = { berger: 'berger-2', course: 'course-2', moisson: 'moisson-2', muraille: 'muraille-2', david: 'david-2', tempete: 'tempete-2', voyages: 'voyages-2', arche: 'arche-2', montee: 'montee-2', parole: 'parole-2', lanternes: 'lanternes-2', grave: 'grave-2', fil: 'fil-2', mystere: 'mystere-2', duel: 'duel-2', tribunal: 'tribunal-2' };
 
 // Tous les jeux sont des pages à part (public/jeux), en plein écran : [adresse, titre, description].
 const J = {

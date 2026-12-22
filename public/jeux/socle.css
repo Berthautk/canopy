@@ -41,3 +41,9 @@ blockquote{margin:0;font:500 clamp(18px,5vw,23px)/1.5 var(--t)}cite{font-style:n
 .noe{background:linear-gradient(rgba(12,17,33,.62),transparent 26vw),linear-gradient(transparent 66vw,rgba(20,48,58,.78) 98vw,#14303a 122vw),url(/jeux/scenes/arche.webp) 50% 0/100% auto no-repeat #14303a}
 .noe .ciel7{width:150px;margin:auto auto 0;padding-top:44vw;filter:drop-shadow(0 2px 8px rgba(12,17,33,.7));flex:none}
 @media(orientation:landscape) and (max-height:560px){.noe{background:linear-gradient(90deg,transparent 24vw,#14303a 43vw),url(/jeux/scenes/arche.webp) 0 30%/43vw auto no-repeat #14303a;padding-left:45vw}.noe .ciel7{padding-top:0;width:96px}}
+/* accueil peint : l'image d'abord, le titre dessous pour ne jamais cacher un visage */
+.acc>.tt{margin:auto 0 0;padding-top:52vw}
+@media(orientation:portrait) and (max-height:700px){.acc>.tt{padding-top:34vw}.acc .tt h1{font-size:28px}.acc .tt p{margin-top:3px;font-size:15px}.acc>p{font-size:15px!important;line-height:1.4}}
+@media(orientation:landscape) and (max-height:560px){.acc>:first-child{display:block;margin-top:auto}.acc>:nth-child(2){margin-top:0}.acc>.tt{padding-top:0}.acc h1{font-size:28px}}
+/* fin de partie sur une scène : tout se range en bas, et reste accessible si le texte est long */
+.scene{justify-content:flex-start}.scene>.pi{flex:none;margin:0}
