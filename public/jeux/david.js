@@ -44,6 +44,7 @@ const goliath=()=>{const p=gr(sc),c=gr(p),Z='#c08a3a',Z2='#8f6224',K=1.3,q=GENS.
 // Éclats, trajectoire, pierre
 const NP=80,pp=new Float32Array(NP*3).fill(-99),pv=[],pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pp,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:'#ffe9b0',size:.17}));pts.frustumCulled=false;sc.add(pts);let pi=0;
 const eclat=(v,n,f=5)=>{for(let i=0;i<n;i++){pi=(pi+1)%NP;pp.set([v.x,v.y,v.z],pi*3);pv[pi]=[(R()-.5)*f,R()*f,(R()-.5)*f,.8]}};
+const mir=new THREE.Mesh(new THREE.TorusGeometry(1,.1,8,32),new THREE.MeshBasicMaterial({color:'#fff',transparent:true,opacity:.95,depthTest:false}));mir.renderOrder=5;mir.visible=false;sc.add(mir);
 const dots=[...Array(13)].map((_,i)=>{const m=new THREE.Mesh(G.q,new THREE.MeshBasicMaterial({color:'#fff',transparent:true,opacity:1-i*.06}));m.scale.setScalar(.1);m.visible=false;sc.add(m);return m});
 let ac,muet=lire('muet',false);const note=(f,d=.12,v=.15,t='triangle',q=0,f2)=>{if(!ac||muet)return;const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime+q;o.type=t;o.frequency.setValueAtTime(f,n);if(f2)o.frequency.exponentialRampToValueAtTime(f2,n+d);g.gain.setValueAtTime(v,n);g.gain.exponentialRampToValueAtTime(.001,n+d);o.connect(g).connect(ac.destination);o.start(n);o.stop(n+d+.02)};
 const vib=n=>{try{navigator.vibrate?.(n)}catch{}},calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -53,7 +54,8 @@ const vers=(t,r)=>`<p>«\u00a0${t}\u00a0»<cite>${r}</cite></p>`,fen=(h,sc)=>{co
 const vider=()=>{for(const c of cib)sc.remove(c.g);for(const t of tirs)sc.remove(t.m);cib=[];tirs=[]};
 const O=new THREE.Vector3(-.35,2.5,.7),GR=13,vit=(y,p)=>{const v=15+19*p,a=.13+.1*p;return new THREE.Vector3(v*Math.sin(y)*Math.cos(a),v*Math.sin(a),-v*Math.cos(y)*Math.cos(a))};
 function poser(){vider();const n=n0();
- if(ty()===0)for(const[x,z,h,m]of[[-2.2,-9,1,0],[2.6,-12,1.5,0],[0,-15.5,1.1,2],[-3.4,-18,2,0],[2,-22,1.4,3],[-1.4,-13,1.7,1.5],[3.2,-17,1,2],[-2.6,-24,1.6,3],[.6,-20,2.2,2.5],[3.6,-25,1.3,1]].slice(0,n.nb||5)){const g=gr(sc,x,0,z);me(g,'b','#c2a67c',0,h/2,0,1,h,.9);me(g,'q','#b5502c',0,h+.42,0,.36,.42,.36,L0);me(g,'c','#8f3a1e',0,h+.86,0,.17,.2,.17,L0);me(g,'a','#f0d9a0',0,h+.5,0,.36,.36,1,L0).rotation.x=PI/2;ombre(g,.9);cib.push({t:'jarre',g,x,h:h+.45,r:.62,m})}
+ // chaque jarre a sa place à l'écran : k = écart vu depuis la caméra, assez large pour qu'aucune n'en cache une autre, ni David
+ if(ty()===0)for(const[k,z,h,m]of[[.02,-19,1.3,.7],[.115,-12,1,0],[-.09,-15,1.5,0],[.21,-17,1.2,0],[-.185,-20,1.8,.6],[-.14,-29,3.6,.8],[.165,-28,3.4,.8],[-.035,-30,3.8,.9]].slice(0,n.nb||5)){const x=.35+k*(6.9-z),g=gr(sc,x,0,z);me(g,'b','#c2a67c',0,h/2,0,1,h,.9);me(g,'q','#b5502c',0,h+.42,0,.36,.42,.36,L0);me(g,'c','#8f3a1e',0,h+.86,0,.17,.2,.17,L0);me(g,'a','#f0d9a0',0,h+.5,0,.36,.36,1,L0).rotation.x=PI/2;ombre(g,.9);cib.push({t:'jarre',g,x,h:h+.45,r:.62,m:nv?m:0,f:k*9})}
  else if(ty()<3)for(let d=0;d<(n.duo?2:1);d++){const g=fauve(ty()===2);g.position.set(R()<.5?-5:5,0,-34-d*9);cib.push({t:'fauve',g,pv:n.pv,r:1.05,h:1.5,w:R()*6+d*2})}
  else{const g=goliath();g.position.set(0,0,-27);cib.push({t:'gol',g,w:0,b:0})}}
 function intro(){const n=n0();poser();S={ph:'intro'};$('menu').hidden=true;fen(`<h2>${n.t}</h2>${n.v0?vers(...n.v0):''}<p>${n.p}</p><button class="g" data-a="jouer">J'y vais</button><button class="s" data-a="menu">Menu</button>`,ty()===3)}
@@ -73,10 +75,16 @@ const pause=()=>{if(S.ph==='jeu'){S.ph='pause';vise=null;fen('<h2>Pause</h2><but
 $('sortir').onclick=()=>location.replace('/#/jouer');$('go').onclick=intro;$('bp').onclick=pause;$('son').onclick=()=>{muet=!muet;ecr('muet',muet);menu()};document.addEventListener('visibilitychange',()=>{if(document.hidden){pause();ac?.suspend()}});
 // Viser : tirer vers l'arrière comme une vraie fronde
 const zn=$('jeu'),cal=e=>{const dx=e.clientX-vise.x,dy=e.clientY-vise.y,u=Math.min(innerHeight*.3,240);vise.p=cl(Math.hypot(dx*.5,Math.max(0,dy))/u,0,1);vise.y0=cl(-dx/Math.min(innerWidth,500)*.95,-.55,.55)};
-zn.addEventListener('pointerdown',e=>{if(S.ph!=='jeu')return;vise={x:e.clientX,y:e.clientY,p:0,y0:0};try{zn.setPointerCapture(e.pointerId)}catch{}});zn.addEventListener('pointermove',e=>vise&&cal(e));
-zn.addEventListener('pointerup',e=>{if(!vise)return;cal(e);const v=vise;vise=null;if(v.p>.12)tir(v.y0,v.p)});zn.addEventListener('pointercancel',()=>vise=null);
+zn.addEventListener('pointerdown',e=>{if(S.ph!=='jeu')return;vise={x:e.clientX,y:e.clientY,p:0,y0:0,y1:0,p1:0};try{zn.setPointerCapture(e.pointerId)}catch{}});zn.addEventListener('pointermove',e=>vise&&cal(e));
+zn.addEventListener('pointerup',e=>{if(!vise)return;cal(e);aide();const v=vise;vise=null;if(v.p>.12)tir(v.y1,v.p1)});zn.addEventListener('pointercancel',()=>vise=null);
 const tl=()=>{const w=innerWidth,h=innerHeight;gl.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?58:46;cam.updateProjectionMatrix()};addEventListener('resize',tl);tl();
 const V=new THREE.Vector3();
+// une jarre qui bouge : sa place à l'instant t (la visée s'en sert pour l'attendre au bon endroit)
+const XJ=(c,t)=>c.m?c.x+Math.sin(t*(.9+Math.min(.7,(n0().k||0)*.07))+c.f)*c.m:c.x;
+// aide à la visée : près d'une jarre, le tir se cale dessus ; l'aide diminue de vallée en vallée
+function aide(){const v=vise;if(!v)return;v.c=null;v.y1=v.y0;v.p1=v.p;if(ty()||v.p<=.12)return;const la=Math.max(.35,1-.09*(n0().k||0));let m=1;
+ for(const c of cib){if(c.ko)continue;const Z=c.g.position.z-O.z;let X=c.g.position.x,b=[9];for(let n=0;n<2;n++){const y=Math.atan2(X-O.x,-Z);b=[9];for(let p=.13;p<=1;p+=.015){const w=vit(y,p),t=Z/w.z,e=Math.abs(O.y+w.y*t-GR*t*t/2-c.h);if(e<b[0])b=[e,y,p,t]}X=XJ(c,T+b[3])}
+  if(b[0]>.4)continue;const d=Math.hypot((v.y0-b[1])/(.075*la),(v.p-b[2])/(.17*la));if(d<m){m=d;v.c=c;v.y1=b[1];v.p1=b[2];v.t=b[3]}}}
 function touche(t){const p=t.m.position;for(const c of cib){const g=c.g.position;
  if(c.t==='jarre'&&!c.ko&&p.distanceTo(V.set(g.x,c.h,g.z))<c.r){c.ko=1;c.g.children.slice(1,4).forEach(m=>m.visible=false);eclat(p,22,6);note(900,.2,.2,'square',0,200);vib(30);const r=cib.filter(q=>!q.ko).length;dire(r?`Touché ! Encore ${r}`:'Toutes les jarres !',900);if(!r)gagner();return 1}
  if(c.t==='fauve'&&!c.fuit&&Math.hypot(p.x-g.x,(p.y-c.h)*.9,(p.z-g.z)*.6)<c.r){c.pv--;c.rec=.55;eclat(p,14);note(180,.25,.3,'square',0,90);vib(40);pierres();if(c.pv<=0){c.fuit=1;dire('Il s\'enfuit !');if(cib.every(q=>q.fuit))gagner()}return 1}
@@ -87,7 +95,7 @@ function touche(t){const p=t.m.position;for(const c of cib){const g=c.g.position
  return 0}
 function avancer(dt){const s=S;if(s.ph==='pause'||s.ph==='intro')return;s.rech-=dt;s.lance-=dt;s.t+=dt;
  for(const c of cib){const p=c.g.position;
-  if(c.t==='jarre'&&c.m)p.x=c.x+Math.sin(T*(.9+Math.min(.7,(n0().k||0)*.07))+c.m)*c.m;
+  if(c.t==='jarre'&&c.m)p.x=XJ(c,T);
   if(c.t==='fauve'){const n=n0();c.w+=dt;if(c.fuit){p.z-=13*dt;c.g.rotation.y+=(PI-c.g.rotation.y)*dt*6}
    else if(s.ph==='jeu'){if((c.rec-=dt)>0)p.z=Math.max(-36,p.z-9*dt);else{const boost=ty()===2&&Math.sin(c.w*1.1)>.35?2:1;p.z+=n.vit*(1-fa()*.09)*boost*dt}const x=Math.sin(c.w*(ty()===2?1.35:1.05))*cl(-p.z*.2,1.6,4.2),vx=x-p.x;p.x+=vx*Math.min(1,dt*3);c.g.rotation.y=cl(vx*.35,-.7,.7);s.pres=Math.max(s.pres,p.z);if(p.z>-4.2)perdre(n.per)}}
   if(c.t==='gol'&&!c.fixe){if(c.ko)c.tk+=dt;else if(s.ph==='jeu'){c.w+=dt;{const q=Math.min(8,n0().k||0);p.z+=(.42+q*.05)*(1-fa()*.09)*dt;p.x=Math.sin(c.w*(.62+q*.05))*3.2;c.lv=c.w%(3.9-q*.1)>2.5-q*.16?1:0}const h=c.lv;c.b+=(h-c.b)*Math.min(1,dt*9);if(p.z>-6)perdre('Goliath est arrivé sur toi')}}}
@@ -97,7 +105,10 @@ function dessiner(dt){const s=S,j=s.ph==='jeu',v=vise&&j;
  const tour=v?14:s.ph==='menu'?6:0;dz.a=(dz.a||0)+tour*dt;dz.f.visible=s.rech<=0||s.ph==='menu'||s.rech===undefined;
  if(tour){dz.f.rotation.set(1.35,0,0);dz.f.rotation.order='YXZ';dz.f.rotation.y=dz.a}else dz.f.rotation.set(PI*.98,0,0);dz.f.position.y=tour?2.3:.98;dz.f.scale.setScalar(tour?.95:.75);
  const L=(o,k,x)=>o.rotation[k]+=(x-o.rotation[k])*Math.min(1,dt*18);if(s.ph==='fin'){s.tf=(s.tf||0)+dt;dz.f.visible=false;GENS.geste(dz.p0,s.tf<1.7?'applaudir':'prier',T,Math.min(1,dt*9))}else{GENS.geste(dz.p0,'repos',0,Math.min(1,dt*18));dz.bg.rotation.z=dz.bd.rotation.z=0;L(dz.t,'x',0);L(dz.bd,'x',s.lance>0?-1.4:tour?-3:0);L(dz.bg,'x',v?-1.35:0)}L(dz.c,'y',s.ph==='fin'?PI-.35:v?-vise.y0:0);L(dz.c,'x',s.lance>0?-.3:v?.1:0);
- dots.forEach((m,i)=>{m.visible=!!v&&vise.p>.12;if(!m.visible)return;const t=(i+1)*(ty()===3?.052:.066),q=vit(vise.y0,vise.p);m.position.set(O.x+q.x*t,O.y+q.y*t-GR*t*t/2,O.z+q.z*t)});
+ {const on=!!v&&vise.p>.12;if(on)aide();const q=on&&vit(vise.y1,vise.p1),tf=on&&(vise.c?vise.t:(q.y+Math.sqrt(q.y*q.y+2*GR*O.y))/GR),or=on&&vise.c;
+ dots.forEach((m,i)=>{const t=(i+1)*(ty()===3?.052:.066);m.visible=on&&t<tf;if(!m.visible)return;m.material.color.set(or?'#ffd24a':'#fff');m.scale.setScalar(or?.13:.1);m.position.set(O.x+q.x*t,O.y+q.y*t-GR*t*t/2,O.z+q.z*t)});
+ // le cercle : doré autour de la jarre visée, blanc à l'endroit où la pierre va tomber
+ mir.visible=on&&!(ty()===3&&!or);if(on){mir.material.color.set(or?'#ffd24a':'#fff');if(or){mir.position.set(XJ(vise.c,T),vise.c.h,vise.c.g.position.z+.45);mir.rotation.x=0;mir.scale.setScalar(.78+Math.sin(T*9)*.05)}else{mir.position.set(O.x+q.x*tf,.08,O.z+q.z*tf);mir.rotation.x=PI/2;mir.scale.setScalar(.6)}}}
  for(const c of cib){const z=c.g.z;if(c.t==='fauve'){const a=T*(c.fuit?16:ty()===2?9:11);z.p.forEach((q,i)=>q.rotation.x=Math.sin(a+(i%3?PI:0))*.7);z.c.position.y=Math.abs(Math.sin(a))*.12;z.c.rotation.x=c.rec>0?-.45:0;z.t.rotation.y=Math.sin(T*3)*.15}
   if(c.t==='gol'){const m=c.fixe||c.ko?0:Math.sin(T*4)*.45;z.jg.rotation.x=m;z.jd.rotation.x=-m;z.bd.rotation.x=-.3;const b=c.b;z.bg.rotation.set(-.5-b*1.55,0,-b*.42);z.b.rotation.x=.5+b*1.55;z.an.visible=!c.ko&&b<.3&&s.ph!=='menu';z.an.scale.setScalar(.22+Math.sin(T*7)*.04);z.t.rotation.y=Math.sin(T*1.3)*.12;if(c.ko){const k=cl((c.tk-.35)/1.1,0,1);c.g.rotation.x=k*k*PI*.5;c.g.position.y=k*.45;if(k===1&&!c.bruit){c.bruit=1;sec=calme?0:.6;note(70,.8,.5,'sine',0,30);eclat(V.set(c.g.position.x,.4,c.g.position.z+3),40,9);vib(250)}}}}
  breb.forEach((b,i)=>b.te.position.y=.98+Math.sin(T*1.5+i*2)*.08);
@@ -105,5 +116,5 @@ function dessiner(dt){const s=S,j=s.ph==='jeu',v=vise&&j;
  sec=Math.max(0,sec-dt);const m=s.ph==='menu',k=Math.min(1,dt*4),x=m?.9:.35+(v?vise.y0*-1.5:0);cam.position.x+=(x+(R()-.5)*sec-cam.position.x)*k;cam.position.y+=((m?2.5:3.5)+(R()-.5)*sec-cam.position.y)*k;cam.position.z+=((m?6:6.9)-cam.position.z)*k;cam.lookAt(m?.7:.1,m?2.1:2.05,-12);gl.render(sc,cam)}
 let der=0,lent=0;const tr=t=>{const br=(t-der)/1000||0,dt=Math.min(.05,br);der=t;if(S.ph!=='pause')T+=dt;lent=lent*.97+br*.03;if(lent>.028&&pr>1&&T>3){pr=Math.max(1,pr-.35);gl.setPixelRatio(pr);tl();lent=0}avancer(dt);dessiner(dt);requestAnimationFrame(tr)};
 nv=max;menu();requestAnimationFrame(tr);
-if(location.hash==='#essai')window.__jeu={ND,gagner,get S(){return S},get cib(){return cib},get tirs(){return tirs},tir,avancer,vit,O,GR,aller(n){nv=n;$('menu').hidden=true;jouer()},temps(d){T+=d}};
+if(location.hash==='#essai')window.__jeu={ND,gagner,get S(){return S},get cib(){return cib},get tirs(){return tirs},tir,avancer,vit,O,GR,aide,viser(v){vise=v},get vise(){return vise},aller(n){nv=n;$('menu').hidden=true;jouer()},temps(d){T+=d}};
 }}
