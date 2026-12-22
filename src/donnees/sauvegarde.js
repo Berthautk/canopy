@@ -7,7 +7,7 @@ const FORMAT = 'yeshaya-sauvegarde';
 const blobVersTexte = (b) => new Promise((ok, ko) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = ko; r.readAsDataURL(b); });
 // Une sauvegarde ne peut contenir qu'une image embarquée (data:), jamais une adresse à aller chercher.
 const texteVersBlob = async (u) => { if (typeof u !== 'string' || !u.startsWith('data:image/')) return null; return (await fetch(u)).blob(); };
-const LOCALES = (k) => k.startsWith(PREFIXE) && k !== 'yeshaya:admin';
+const LOCALES = (k) => (k.startsWith(PREFIXE) && k !== 'yeshaya:admin') || /^(course3d|david|tempete|parole):/.test(k);   // … et la progression des grands jeux
 
 // Ce que contient la sauvegarde, en clair (affiché avant de restaurer)
 const LIBELLES = { reglages: 'Réglages', 'profil-photo': 'Photo de profil', 'profil-prenom': 'Prénom', annotations: 'Favoris, surlignages et notes',

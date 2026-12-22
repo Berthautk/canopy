@@ -1,11 +1,11 @@
 {
- "version": 5,
+ "version": 6,
  "version_consentement": 3,
- "date": "13 décembre 2026",
+ "date": "22 décembre 2026",
  "contact": "yeshaya61@gmail.com",
  "resume": [
   "Yeshaya est gratuit, sans publicité et sans compte. Votre profil, votre journal, vos notes et votre progression restent sur votre téléphone.",
-  "L'application compte, de façon anonyme, combien de personnes l'utilisent, quelles rubriques sont ouvertes, combien de sujets de prière sont priés et combien de personnes sont connectées en ce moment. Ces comptages ne contiennent aucun nom, aucun contact, aucun identifiant d'appareil.",
+  "L'application compte, de façon anonyme, combien de personnes l'utilisent, quelles rubriques sont ouvertes, combien de sujets de prière sont priés et combien de personnes sont connectées en ce moment. Ces comptages ne contiennent aucun nom ni aucun contact : seulement un nombre tiré au hasard, propre à votre téléphone et sans lien avec vous.",
   "Vous pouvez arrêter ce comptage à tout moment dans Paramètres → Compter ma visite : l'application fonctionne exactement de la même façon."
  ],
  "sections": [
@@ -35,8 +35,8 @@
   [
    "Comptage d'utilisation (anonyme)",
    [
-    "L'application envoie des compteurs regroupés par jour, par exemple : « la rubrique Prière a été ouverte 3 fois », « 2 personnes ont terminé une veille », « 1 nouveau téléphone aujourd'hui ». Tant que l'application est ouverte à l'écran, elle envoie aussi un signal par minute, que le serveur transforme en un seul nombre : combien de téléphones sont connectés en ce moment.",
-    "Ces compteurs ne contiennent ni nom, ni numéro, ni adresse e-mail, ni position, ni identifiant d'appareil, ni texte que vous avez écrit. Le serveur n'enregistre pas votre adresse IP dans ces comptages. Il ne peut donc pas savoir qui vous êtes, ni suivre une personne d'un jour à l'autre.",
+    "L'application envoie des compteurs regroupés par jour, par exemple : « la rubrique Prière a été ouverte 3 fois », « 2 personnes ont terminé une veille », « 1 nouveau téléphone aujourd'hui ». Tant que l'application est ouverte à l'écran, elle envoie aussi un signal par minute, avec un identifiant aléatoire propre à votre téléphone : le serveur en déduit combien de téléphones sont connectés en ce moment, et combien de personnes différentes ont ouvert l'application en 24 heures, 7 jours ou 30 jours.",
+    "Ces compteurs ne contiennent ni nom, ni numéro, ni adresse e-mail, ni position, ni texte que vous avez écrit. L'identifiant du téléphone est un nombre tiré au hasard, sans lien avec vous ; le serveur n'en garde qu'une empreinte et n'enregistre pas votre adresse IP dans ces comptages. Il peut seulement reconnaître qu'un même téléphone revient, sans jamais savoir qui vous êtes.",
     "Base légale : l'intérêt légitime de mesurer l'audience de l'application pour l'améliorer, avec des données anonymes. Vous pouvez vous y opposer à tout moment dans Paramètres → Compter ma visite ; l'application n'envoie alors plus rien."
    ]
   ],

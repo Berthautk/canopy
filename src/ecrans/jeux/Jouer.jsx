@@ -16,21 +16,22 @@ import { ReglageYeux } from './Yeux.jsx';
 import { lireAVoixHaute } from '../../audio/voix.js';
 
 // Les jeux rangés par âge : une photo pour les reconnaître, même sans savoir lire. Un jeu : [route, icône, titre, description].
-const COURSE = ['jouer/course', 'flamme', 'La course de la vie', 'Esquive le péché, Jésus te relève'], DAVID = ['jouer/david', 'cible', 'David et Goliath', 'Vise juste avec la fronde'];
+const COURSE = ['jouer/course', 'flamme', 'La course de la vie', 'Esquive le péché, Jésus te relève'], DAVID = ['jouer/david', 'cible', 'David et Goliath', 'Vise juste avec la fronde'],
+  TEMPETE = ['jouer/tempete', 'drapeau', 'Paul dans la tempête', 'Tiens la barre du navire'], PAROLE = ['jouer/parole', 'texte', 'La Parole cachée', 'Relie les lettres, retrouve le verset'];
 export const BLOCS = [
   { id: 'petits', photo: 'jouer-enfants-chantent', titre: 'Petits enfants', age: '2 à 6 ans', lien: 'jouer/petits' },
-  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', jeux: [COURSE, DAVID,
+  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', jeux: [COURSE, DAVID, TEMPETE,
     ['jouer/qui-suis-je', 'recherche', 'Qui suis-je ?', 'Trouve le personnage'], ['jouer/ordre', 'liste', 'Remets dans l\'ordre', 'Les grandes histoires'],
     ['jouer/memoriser', 'coeur', 'Mémoriser un verset', 'Cache la Parole dans ton cœur']] },
   { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', jeux: [
-    ['jouer/chemin', 'croix', 'Le Chemin de la foi', 'De la Genèse à l\'Apocalypse'], ['jouer/defi', 'trophee', 'Défi biblique du jour', '10 questions chaque jour'], COURSE, DAVID,
+    ['jouer/chemin', 'croix', 'Le Chemin de la foi', 'De la Genèse à l\'Apocalypse'], ['jouer/defi', 'trophee', 'Défi biblique du jour', '10 questions chaque jour'], PAROLE, TEMPETE, COURSE, DAVID,
     ['jouer/pelerin', 'drapeau', 'Le Pèlerin', 'De Jérusalem à Rome avec Paul'], ['jouer/themes', 'bible', 'Quiz par thème', 'Choisis ton thème et ton niveau'],
     ['jouer/complete', 'texte', 'Complète le verset', 'Les mots manquants']] },
   { id: 'groupe', photo: 'jouer-pere-fille', titre: 'En groupe', age: 'en famille, entre amis', jeux: [
     ['jouer/tribunal', 'balance', 'Le Tribunal de la Parole', 'Démasquez l\'imposteur'], ['jouer/duel', 'groupe', 'Duel à deux', 'Quiz à tour de rôle']] },
 ];
 
-// Les jeux en 3D sont des pages à part (public/jeux), en plein écran. On remplace l'adresse : la touche Retour ramène aux jeux.
+// Les grands jeux sont des pages à part (public/jeux), en plein écran. On remplace l'adresse : la touche Retour ramène aux jeux.
 export function VersJeu3D({ jeu }) {
   useEffect(() => { location.replace(`/jeux/${jeu}.html`); }, [jeu]);
   return <div class="page"><p class="verset__attente" style="margin-top:16px">Ouverture du jeu…</p></div>;
@@ -59,6 +60,8 @@ export function Jouer() {
       <div class="grands-jeux">
         <a class="grand-jeu" href="#/jouer/course"><img src="/assets/jeux/affiche-course.webp" alt="" loading="lazy" /><b>La course de la vie</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : 'Cours, saute, évite le péché. Jésus te relève.'}</span></a>
         <a class="grand-jeu" href="#/jouer/david"><img src="/assets/jeux/affiche-david.webp" alt="" loading="lazy" /><b>David et Goliath</b><span>Cinq pierres, une fronde et la foi.</span></a>
+        <a class="grand-jeu" href="#/jouer/tempete"><img src="/assets/jeux/affiche-tempete.webp" alt="" loading="lazy" /><b>Paul dans la tempête</b><span>Tiens la barre jusqu'à l'île.</span></a>
+        <a class="grand-jeu" href="#/jouer/parole"><img src="/assets/jeux/affiche-parole.webp" alt="" loading="lazy" /><b>La Parole cachée</b><span>Relie les lettres, retrouve le verset.</span></a>
       </div>
       <h2 class="titre-section">Choisis ton âge</h2>
       <nav class="tuiles" aria-label="Choisis ton âge">
