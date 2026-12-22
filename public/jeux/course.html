@@ -42,6 +42,9 @@ button:focus-visible,#sortir:focus-visible{outline:3px solid #fff;outline-offset
 .c3{grid-template-columns:repeat(3,1fr);margin-top:8px}#et{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}#et button{padding:0}#et button:disabled{opacity:.35}
 #nom{margin:8px 0 0;font-weight:600;font-size:15px}
 .f{justify-content:center;background:rgba(18,28,48,.86)}.f.m{background:rgba(48,10,16,.86)}
+.f.sc{justify-content:flex-end;background:linear-gradient(transparent 62vw,rgba(18,28,48,.72) 92vw,#121c30 124vw),url(/jeux/scenes/course.webp) 50% 0/100% auto no-repeat #121c30}
+@media(orientation:portrait) and (max-height:700px){.f.sc{background:linear-gradient(transparent 12%,rgba(18,28,48,.8) 36%,rgba(18,28,48,.94) 52%,#121c30 68%),url(/jeux/scenes/course.webp) 50% 0/100% auto no-repeat #121c30}.f.sc p{font-size:15px;margin-bottom:9px}.f.sc h2{font-size:25px!important;margin-bottom:6px!important}.f.sc .g{min-height:52px;margin-top:4px}}
+@media(orientation:landscape) and (max-height:560px){.f.sc{justify-content:center;padding-left:45vw;background:linear-gradient(90deg,transparent 24vw,#121c30 43vw),url(/jeux/scenes/course.webp) 0 22%/43vw auto no-repeat #121c30}}
 .f h2{font:800 32px/1.12 Poppins;margin:0 0 12px}.f p{margin:0 0 14px;font-size:17px}.f cite{display:block;font-style:normal;font-weight:700;color:var(--or);margin-top:3px}
 #no{display:flex;justify-content:center;gap:12px;margin-bottom:14px}#no svg{width:62px;height:62px;flex:none}
 </style>
