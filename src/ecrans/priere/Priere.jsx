@@ -51,7 +51,7 @@ export function Priere({ section = null }) {
   const [ouvert, setOuvert] = useMemoire('categorie', null);       // catégorie dépliée
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (
-    <div class={'page' + (section ? '' : ' mq')}>
+    <div class={'page' + (section ? '' : ' mq pl')}>
       {!section && <EnteteHero />}
       {!section && enCours && (
         <a class="mq-reprendre" href="#/priere/jour/aujourdhui">

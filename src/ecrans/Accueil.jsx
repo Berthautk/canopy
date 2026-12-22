@@ -230,10 +230,10 @@ function MaJournee() {
         <span class="mq-prog" aria-label={nb + ' sur ' + pas.length}><b>{nb}/{pas.length}</b><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i></span>
       </div>
       <ol class="mq-pas">
-        {pas.map(([id, lien, , titre, desc]) => (
+        {pas.map(([id, lien, , titre, desc], k) => (
           <li class={faits.includes(id) ? 'mq-pas--fait' : ''}>
             <a href={lien} onClick={() => cocherPas(id)}>
-              <span class="mq-coche" aria-hidden="true">{faits.includes(id) && <Icone nom="verifie" taille={16} />}</span>
+              <span class="mq-coche" aria-hidden="true">{faits.includes(id) ? <Icone nom="verifie" taille={16} /> : <span class="mq-coche__n">{k + 1}</span>}</span>
               <span class="mq-pas__txt"><b>{titre}</b> : {desc}</span>
             </a>
           </li>))}
@@ -392,7 +392,7 @@ export function Accueil() {
   const piste = useSignal(lecteur).piste;
   const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;
   return (
-    <div class="page accueil mq">
+    <div class="page accueil mq pl">
       <Salut />
       <AccueilNC />
       <MaRencontre />

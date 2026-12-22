@@ -1,0 +1,119 @@
+/* ===== Habillage « style Pleep » (maquette du 22 déc. 2026) =====
+   Seulement l'habillage : Accueil et Prière (classe .pl) + barre du bas.
+   Les fonds restent ceux de Yeshaya (clair le jour, bleu nuit la nuit). */
+:root {
+  --pl-citron: #C6F36B;
+  --pl-orange: #FFB84D;
+  --pl-encre: #172B49;              /* texte posé sur le citron ou l'orange */
+  --pl-accent: #3F6212;             /* vert lisible sur fond clair */
+  --pl-carte: var(--surface);
+  --pl-ligne: #F3EEE2;              /* fond des lignes dans une carte */
+  --pl-bord: var(--bord);
+  --pl-voile: 23, 43, 73;           /* bleu nuit des dégradés sur photo */
+  --police-pl: 'Space Grotesk', var(--police-titre);
+}
+:root[data-theme='sombre'] {
+  --pl-accent: var(--pl-citron);
+  --pl-ligne: #22365A;
+  --pl-voile: 10, 19, 34;
+}
+
+.pl { gap: 20px; }
+.pl .mq-titre, .pl .mq-liste-titre { font-family: var(--police-pl); font-weight: 700; font-size: 1.45rem; letter-spacing: -.02em; border-left: 0; padding-left: 2px; margin: 0; color: var(--titre); }
+
+/* --- photo du haut avec dégradé et texte dessus --- */
+.pl .mq-salut, .pl .mq-prierehero { margin: 0 -12px; min-height: 300px; padding: 0 20px 26px; display: flex; align-items: flex-end; border-radius: 0 0 32px 32px; background: #172B49; isolation: isolate; }
+.pl .mq-prierehero { min-height: 250px; }
+.pl .mq-salut__photo, .pl .mq-prierehero img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; -webkit-mask-image: none; mask-image: none; z-index: -2; }
+.pl .mq-salut::before, .pl .mq-prierehero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(var(--pl-voile), .12) 0%, rgba(var(--pl-voile), .35) 45%, rgba(var(--pl-voile), .93) 100%); }
+.pl .mq-salut__texte, .pl .mq-prierehero div { max-width: 100%; display: grid; gap: 10px; }
+.pl .mq-salut h1, .pl .mq-prierehero h1 { font-family: var(--police-pl); font-weight: 700; font-size: 2.55rem; line-height: 1; letter-spacing: -.04em; color: #fff; text-shadow: 0 2px 14px rgba(0, 0, 0, .35); }
+.pl .mq-salut p, .pl .mq-prierehero p { margin: 0; font-size: 1.05rem; line-height: 1.4; color: #EEF1F6; font-weight: 500; text-shadow: 0 1px 8px rgba(0, 0, 0, .4); }
+.pl .mq-salut i, .pl .mq-prierehero i { width: 48px; height: 4px; border-radius: 4px; margin-top: 0; background: var(--pl-citron); }
+
+/* --- cartes très arrondies --- */
+.pl .mq-journee, .pl .mq-reprendre, .pl .mq-duo a, .pl .mq-disc__carte { border-radius: 26px; }
+
+/* Ma journée avec Dieu : carte unie, étapes numérotées en lignes arrondies */
+.pl .mq-journee { margin-top: -2px; padding: 20px; border: 1px solid var(--pl-bord); background: var(--pl-carte); color: var(--texte); box-shadow: var(--ombre); }
+.pl .mq-journee__fond, .pl .mq-journee::before, .pl .mq-pas::before { display: none; }
+.pl .mq-journee h2 { font-family: var(--police-pl); font-weight: 700; font-size: 1.65rem; line-height: 1.05; letter-spacing: -.02em; color: var(--titre); text-shadow: none; }
+.pl .mq-duree { font-family: var(--police-texte); font-style: normal; font-weight: 700; font-size: .78rem; padding: 4px 10px; background: var(--pl-citron); color: var(--pl-encre); }
+.pl .mq-prog, :root[data-theme='sombre'] .pl .mq-prog { flex-direction: column; align-items: flex-end; gap: 6px; padding: 0; background: none; box-shadow: none; border: 0; color: var(--pl-accent); }
+.pl .mq-prog b { font-family: var(--police-pl); font-size: 1.15rem; }
+.pl .mq-prog i { width: 56px; height: 6px; background: var(--pl-ligne); }
+.pl .mq-prog em { background: var(--pl-citron); }
+:root:not([data-theme='sombre']) .pl .mq-prog em { background: #84CC16; }
+.pl .mq-pas { margin: 16px 0 14px; gap: 8px; }
+.pl .mq-pas a { min-height: 52px; padding: 10px 12px; border-radius: 16px; background: var(--pl-ligne); color: var(--texte); }
+.pl .mq-pas__txt { text-shadow: none; font-size: .95rem; line-height: 1.35; padding-right: 0; }
+.pl .mq-pas__txt b { color: var(--titre); }
+.pl .mq-coche { width: 30px; height: 30px; border: 2px solid var(--pl-accent); background: transparent; color: var(--pl-accent); font-weight: 700; font-size: .85rem; }
+.pl .mq-pas li:nth-child(2) .mq-coche { border-color: #C2700A; color: #C2700A; }
+:root[data-theme='sombre'] .pl .mq-pas li:nth-child(2) .mq-coche { border-color: var(--pl-orange); color: var(--pl-orange); }
+.pl .mq-pas--fait .mq-coche, :root[data-theme='sombre'] .pl .mq-pas--fait .mq-coche { background: var(--pl-citron); border-color: var(--pl-citron); color: var(--pl-encre); }
+.pl .mq-bouton, .pl .ps-maintenant__bouton { width: 100%; min-height: 56px; border-radius: 999px; background: var(--pl-citron); color: var(--pl-encre); font-family: var(--police-pl); font-weight: 700; font-size: 1.1rem; box-shadow: none; }
+.pl .mq-termine { color: var(--pl-accent); }
+
+/* Enseignement du jour : carte photo plein cadre */
+.pl .carrousel { margin: 0 -12px; }
+.pl .diapo { aspect-ratio: auto; height: 230px; border-radius: 26px; box-shadow: none; }
+.pl .diapo::after { background: linear-gradient(180deg, rgba(var(--pl-voile), 0) 25%, rgba(var(--pl-voile), .93) 100%); }
+.pl .diapo__texte { left: 16px; right: 16px; top: 14px; bottom: 16px; }
+.pl .diapo__etiquette { background: var(--pl-orange); color: var(--pl-encre); font-weight: 700; font-size: .76rem; padding: 5px 11px; }
+.pl .diapo__badge { background: var(--pl-citron); color: var(--pl-encre); }
+.pl .diapo__texte b { font-family: var(--police-pl); font-size: 1.4rem; letter-spacing: -.02em; }
+.pl .carrousel__points button[aria-current='true'] { background: var(--pl-accent); }
+
+/* Reprendre */
+.pl .mq-reprendre { padding: 14px; gap: 12px; background: var(--pl-carte); border: 1px solid var(--pl-bord); box-shadow: none; }
+.pl .mq-play { background: var(--pl-citron); color: var(--pl-encre); box-shadow: none; }
+.pl .mq-reprendre__txt small { color: var(--texte-doux); }
+.pl .mq-barre { height: 5px; background: var(--pl-ligne); }
+.pl .mq-barre i { background: var(--pl-citron); }
+:root:not([data-theme='sombre']) .pl .mq-barre i { background: #84CC16; }
+
+/* De l'équipe : carte orange */
+.pl .mq-equipe__entete { margin-bottom: 10px; }
+.pl .mq-equipe__entete a, :root[data-theme='sombre'] .pl .mq-equipe__entete a { color: var(--pl-accent); font-weight: 700; }
+.pl .mq-equipe__carte { border-radius: 22px; padding: 10px 14px 10px 10px; background: var(--pl-orange); border: 0; box-shadow: none; color: var(--pl-encre); }
+.pl .mq-equipe__image { border-radius: 16px; }
+.pl .mq-equipe__txt b { font-family: var(--police-pl); font-size: 1.1rem; letter-spacing: -.01em; }
+.pl .mq-equipe__txt small { color: #2B2316; }
+.pl .mq-puce { background: rgba(23, 43, 73, .12); color: var(--pl-encre); text-transform: uppercase; letter-spacing: .06em; font-size: .7rem; }
+
+/* Accompagner + Écris-nous : deux grandes tuiles */
+.pl .mq-duo { gap: 12px; }
+.pl .mq-duo a { flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 12px; min-height: 140px; padding: 16px; border-radius: 22px; box-shadow: none; }
+.pl .mq-duo b { flex: none; font-size: 1.02rem; line-height: 1.2; }
+.pl .mq-duo__accompagner { background: var(--pl-carte); color: var(--titre); border: 1px solid var(--pl-bord); }
+.pl .mq-duo__accompagner img { width: 56px; height: 56px; border-radius: 14px; }
+.pl .mq-duo__wa { background: var(--pl-citron); color: var(--pl-encre); border: 0; }
+.pl .mq-duo__wa-ic { width: 56px; height: 56px; border-radius: 14px; background: var(--pl-encre); color: var(--pl-citron); }
+
+/* ---------- Prière ---------- */
+.pl .mq-pm { min-height: 300px; border-radius: 26px; border: 0; box-shadow: none; }
+.pl .mq-pm.mq-pm--photo.mq-pm--calme::before { background: linear-gradient(180deg, rgba(var(--pl-voile), .05) 15%, rgba(var(--pl-voile), .6) 50%, rgba(var(--pl-voile), .95) 100%); }
+.pl .mq-pm--photo .mq-pm__texte { position: absolute; left: 0; right: 0; bottom: 0; text-align: left; justify-items: start; padding: 18px; gap: 6px; }
+.pl .mq-pm--calme .mq-pm__quand { justify-self: start; padding: 5px 12px; border-radius: 999px; background: var(--pl-orange); color: var(--pl-encre); opacity: 1; font-size: .8rem; font-weight: 700; }
+.pl .mq-pm--calme small { margin-top: 6px; font-weight: 500; text-shadow: none; color: #E4E8EF; }
+.pl .mq-pm--photo h2 { font-family: var(--police-pl); font-weight: 700; font-size: 1.7rem; letter-spacing: -.02em; text-shadow: 0 2px 10px rgba(0, 0, 0, .4); margin: 0 0 10px; }
+.pl .mq-liste-bloc { gap: 12px; }
+.pl .mq-liste { display: grid; gap: 10px; background: none; border: 0; border-radius: 0; overflow: visible; }
+.pl .mq-liste li + li { border-top: 0; }
+.pl .mq-liste a { min-height: 76px; padding: 10px 16px 10px 10px; border-radius: 22px; background: var(--pl-carte); border: 1px solid var(--pl-bord); }
+.pl .mq-liste b { font-family: var(--police-pl); font-weight: 700; font-size: 1.05rem; }
+.pl .mq-liste__img { border-radius: 16px; }
+
+/* ---------- Barre du bas en pilule (toutes les pages) ---------- */
+.pile-bas { padding: 0 10px calc(10px + env(safe-area-inset-bottom)); }
+.onglets { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 7px; border-radius: 999px; background: var(--bleu-nuit); border: 1px solid rgba(255, 255, 255, .1); box-shadow: 0 8px 24px rgba(10, 19, 34, .3); }
+:root[data-theme='sombre'] .onglets { background: #182740; border-color: #2A3C5C; }
+.onglet { flex: none; flex-direction: row; gap: 7px; min-height: 48px; min-width: 48px; padding: 0; border-radius: 999px; justify-content: center; font-size: .9rem; letter-spacing: 0; }
+.onglet__ic { width: 40px; height: 40px; border-radius: 50%; }
+.onglet__ic img { width: 28px; height: 28px; }
+.onglet .onglet__lib { display: none; }
+.onglet[aria-current='page'], .onglet--plus[aria-expanded='true'] { flex: 0 1 auto; min-width: 0; padding: 4px 16px 4px 4px; background: var(--pl-citron); color: var(--pl-encre); font-weight: 700; }
+.onglet[aria-current='page'] .onglet__lib, .onglet--plus[aria-expanded='true'] .onglet__lib { display: block; font-size: .92rem; }
+.onglet[aria-current='page'] .onglet__ic, .onglet--plus[aria-expanded='true'] .onglet__ic { background: #fff; box-shadow: none; }
+.sous-barre { margin-bottom: 8px; border-radius: 20px; border-bottom: 1px solid var(--bord); }
