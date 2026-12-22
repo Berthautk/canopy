@@ -18,7 +18,6 @@ import { aller, retourVers, retour, remplacer } from '../../outils/routeur.js';
 import { profil } from '../../donnees/profil.js';
 import { rythme, chargerRythme, rappelParcours, aRappelParcours } from '../../donnees/rythme.js';
 import { useEffect, useState } from 'preact/hooks';
-import { lienGoogleAgenda } from '../../outils/agenda.js';
 import { compter } from '../../donnees/mesure.js';
 import { listeObjectifs } from '../../outils/typographie.js';
 
@@ -29,7 +28,7 @@ export function RappelParcours({ id }) {
   useEffect(() => { if (rythme.valeur === null) chargerRythme(); }, []);
   if (aRappelParcours(id)) {
     const it = rythme.valeur.items.find((x) => x.id === 'parcours-' + id);
-    return <p class="ligne__desc rappel-parcours rappel-parcours--ok"><Icone nom="verifie" taille={16} /> Rappel chaque jour à {it.heure.replace(':', ' h ')}. <a class="lien" href={lienGoogleAgenda(it)} target="_blank" rel="noopener noreferrer">Mettre dans Google Agenda</a> · <a class="lien" href="#/equilibre/rappels">Modifier</a></p>;
+    return <p class="ligne__desc rappel-parcours rappel-parcours--ok"><Icone nom="verifie" taille={16} /> Rappel chaque jour à {it.heure.replace(':', ' h ')}. <a class="lien" href="#/equilibre">Modifier</a></p>;
   }
   const activer = async () => {
     await rappelParcours(id, cfg.titre + ' : ma ' + cfg.unite.toLowerCase() + ' du jour', heure);

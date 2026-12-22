@@ -8,7 +8,6 @@ import './styles/ecrans.css';
 import './styles/bible.css';
 import './styles/maquette.css';
 import './styles/accompagner.css';
-import './styles/pleep.css';
 import { App } from './app.jsx';
 import './audio/surlignage.js';
 import { appliquer, chargerReglages } from './donnees/reglages.js';

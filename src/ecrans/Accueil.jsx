@@ -1,5 +1,4 @@
 import { AccueilNC } from '../composants/ProgrammeNC.jsx';
-import { RappelJour } from '../composants/RappelJour.jsx';
  '../composants/ProgrammeNC.jsx';
 import { Pastilles } from '../composants/Assiduite.jsx';
  '../composants/Assiduite.jsx';
@@ -99,13 +98,14 @@ export function EcrisNous() {
 // ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
 // Le mot d'accueil change chaque jour à minuit (heure du téléphone) : le message, la photo et les couleurs.
 // Les messages sont des bénédictions écrites ici, sans citation inventée.
-// Seulement des photos de 600 px ou plus : le haut de l'accueil est grand, les petites images y seraient floues.
 // Les photos viennent de la bibliothèque de l'application (position = ce qu'on garde du cadre, pour montrer le visage).
 const PHOTOS = [
+  ['maquette/h-accueil', '78% center'], ['maquette/h-veille-femme', '60% 30%'], ['maquette/h-priere-homme', '8% center'], ['maquette/h-seance', '65% 30%'], ['maquette/h-fin', '70% 25%'],
   ['photos/prier-colline-soleil', 'center 35%'], ['photos/prier-femme-bible-matin', 'center 25%'], ['photos/prier-mere-ainee', 'center 30%'], ['photos/plus-lecture-banc', 'center 30%'],
   ['photos/bible-ouverte-table', 'center 45%'], ['photos/bible-enfant-lit', 'center 35%'], ['photos/bible-vieil-homme', 'center 30%'], ['photos/fardeau-paix-retrouvee', 'center 30%'],
   ['photos/prier-famille-repas', 'center 35%'], ['photos/plus-bible-cahier', 'center 50%'], ['photos/grandir-notes-lampe', 'center 35%'], ['photos/grandir-groupe-manguier', 'center 40%'],
-  ['photos/grandir-pasteur-enseigne', 'center 40%'], ['photos/prier-pour-un-ami', 'center 35%'], ['photos/prier-eglise-genoux', 'center 35%'],
+  ['photos/grandir-pasteur-enseigne', 'center 40%'], ['priere/femme-en-priere', 'center 25%'], ['priere/mains-levees', 'center 30%'], ['priere/priere-en-famille', 'center 35%'],
+  ['priere/priere-en-groupe', 'center 35%'],
 ];
 // Cinq palettes : le fond est toujours uni à gauche (là où est le texte), clair avec texte sombre ou foncé avec texte blanc.
 const PALETTES = [
@@ -230,10 +230,10 @@ function MaJournee() {
         <span class="mq-prog" aria-label={nb + ' sur ' + pas.length}><b>{nb}/{pas.length}</b><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i></span>
       </div>
       <ol class="mq-pas">
-        {pas.map(([id, lien, , titre, desc], k) => (
+        {pas.map(([id, lien, , titre, desc]) => (
           <li class={faits.includes(id) ? 'mq-pas--fait' : ''}>
             <a href={lien} onClick={() => cocherPas(id)}>
-              <span class="mq-coche" aria-hidden="true">{faits.includes(id) ? <Icone nom="verifie" taille={16} /> : <span class="mq-coche__n">{k + 1}</span>}</span>
+              <span class="mq-coche" aria-hidden="true">{faits.includes(id) && <Icone nom="verifie" taille={16} />}</span>
               <span class="mq-pas__txt"><b>{titre}</b> : {desc}</span>
             </a>
           </li>))}
@@ -345,7 +345,7 @@ function DeuxAcces() {
         <Icone nom="chevron" taille={22} />
       </a>
       <a class="mq-duo__wa" href="#/ecrire">
-        <span class="mq-duo__wa-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5" /><path d="M3.5 7l8.5 6.5L20.5 7" /></svg></span>
+        <span class="mq-duo__wa-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" /><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-1.8-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-1.8z" /></svg></span>
         <b>Écris-nous<br />un message</b>
         <Icone nom="chevron" taille={22} />
       </a>
@@ -392,13 +392,12 @@ export function Accueil() {
   const piste = useSignal(lecteur).piste;
   const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;
   return (
-    <div class="page accueil mq pl">
+    <div class="page accueil mq">
       <Salut />
       <AccueilNC />
       <MaRencontre />
       <MesDisciples />
       <MaJournee />
-      <RappelJour />
       <BanniereNiveaux />
       <Reprendre reprendre={reprendre} />
       <DeLEquipe />

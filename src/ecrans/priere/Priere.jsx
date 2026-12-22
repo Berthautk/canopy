@@ -51,7 +51,7 @@ export function Priere({ section = null }) {
   const [ouvert, setOuvert] = useMemoire('categorie', null);       // catégorie dépliée
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (
-    <div class={'page' + (section ? '' : ' mq pl')}>
+    <div class={'page' + (section ? '' : ' mq')}>
       {!section && <EnteteHero />}
       {!section && enCours && (
         <a class="mq-reprendre" href="#/priere/jour/aujourdhui">
@@ -119,7 +119,7 @@ export function Priere({ section = null }) {
 function EnteteHero() {
   return (
     <section class="mq-prierehero">
-      <img src="/assets/photos/prier-eglise-genoux.webp" alt="" />
+      <img src="/assets/maquette/h-priere-homme.webp" alt="" />
       <div><h1>Prière</h1><p>Parle à Dieu, Il t'écoute.</p><i aria-hidden="true" /></div>
     </section>
   );
@@ -132,7 +132,7 @@ function CartePriereDuJour({ avecAutres = false }) {
   return (
     <section class="mq-pm-bloc">
       <div class="mq-pm mq-pm--photo mq-pm--calme">
-        <img class="mq-pm__plein" src="/assets/photos/prier-colline-soleil.webp" alt="" />
+        <img class="mq-pm__plein" src="/assets/priere/mains-levees.webp" alt="" />
         <div class="mq-pm__texte">
           <p class="mq-pm__quand">Prier comme Paul · {avant ? 'Dès le ' + dateDuJour(1) : dateLongue(n)}</p>
           <small>Thème du jour :</small>

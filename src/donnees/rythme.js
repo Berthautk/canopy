@@ -82,10 +82,10 @@ export function fichierCalendrier(r) {
     return ['BEGIN:VEVENT', `UID:yeshaya-${it.id}-${ymd}@yeshaya`, `DTSTAMP:${ymd}T000000`,
       `DTSTART:${ymd}T${h}${m}00`, `DTEND:${ymd}T${String(fin.getHours()).padStart(2, '0')}${String(fin.getMinutes()).padStart(2, '0')}00`,
       `RRULE:FREQ=WEEKLY;BYDAY=${it.jours.map((j) => JOURS_ICS[j]).join(',')}`,
-      `SUMMARY:${echappe(estDiscret() ? 'Rappel' : 'Yeshaya · ' + (it.libelle || a.nom))}`,
-      `DESCRIPTION:${estDiscret() ? 'Rappel' : echappe(`C'est l'heure : ${it.libelle || a.nom}. ${a.conseil}${it.lien ? ' Ouvrir : ' + origine() + '/' + it.lien : ''}`)}`,
-      ...(it.lien && !estDiscret() ? [`URL:${origine()}/${it.lien}`] : []),
-      'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${echappe(estDiscret() ? "C'est l'heure." : 'C\'est l\'heure : ' + (it.libelle || a.nom))}`, 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT'].join('\r\n');
+      `SUMMARY:${echappe('Yeshaya · ' + (it.libelle || a.nom))}`,
+      `DESCRIPTION:${echappe(`C'est l'heure : ${it.libelle || a.nom}. ${a.conseil}${it.lien ? ' Ouvrir : ' + origine() + '/' + it.lien : ''}`)}`,
+      ...(it.lien ? [`URL:${origine()}/${it.lien}`] : []),
+      'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${echappe('C\'est l\'heure : ' + (it.libelle || a.nom))}`, 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT'].join('\r\n');
   });
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Yeshaya//Rythme//FR', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR'].join('\r\n');
 }

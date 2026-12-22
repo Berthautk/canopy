@@ -45,7 +45,6 @@ const ACTIONS = [
   ['conversation-fin', 'Conversations guidées : menées jusqu\'au bout'], ['engagement', 'Enseignements : engagements pris'], ['enseignement-fini', 'Enseignements : questions de fin vérifiées'],
   ['meditation', 'Bible › Méditation du jour : réponses enregistrées', nomMeditation], ['verset-memorise', 'Mémoriser un verset : versets mémorisés'], ['niveau-reussi', 'Le Chemin de la foi : niveaux réussis'],
   ['pour-quelqu-un', 'Prière › Pour un proche : prières commencées'], ['pour-quelqu-un-jour', 'Prière › Pour un proche : jours priés'],
-  ['rappel-jour', 'Rappel de chaque jour (proposé à la fin de la journée)', (k) => ({ heure: 'Heure choisie', google: 'Mis dans Google Agenda', fichier: 'Fichier d\'agenda' }[k] || k)],
   ['rappel-parcours', 'Mes 30 premiers jours avec Christ : rappel quotidien réglé'],
   ['rythme-cree', 'Mon équilibre : rythme créé'], ['rythme-calendrier', 'Mon équilibre : ajouté au calendrier du téléphone'], ['rappel-enregistre', 'Mon équilibre : rappels enregistrés'],
   ['defi-jour', 'Mes outils de disciple › Défi de 21 jours : jours vécus'], ['verset-appris', 'Le verset de la semaine : appris par cœur'],
@@ -81,11 +80,6 @@ function CetAppareil() {
     </section>
   );
 }
-
-// Un chiffre et sa phrase, en mots simples.
-const Chiffre = ({ n, texte }) => <p class="admin-chiffre"><b>{nombre(n)}</b><span>{texte}</span></p>;
-const Part = ({ n, sur, nom, texte, classe }) => (
-  <div class={'admin-part admin-part--' + classe}><p><b>{nombre(n)}</b><span><strong>{nom}</strong>{texte}</span></p><i><em style={{ width: (sur ? (n / sur) * 100 : 0) + '%' }} /></i></div>);
 
 export function Admin() {
   const [mdp, setMdp] = useState(() => { try { return sessionStorage.getItem('yeshaya:admin') || ''; } catch { return ''; } });
@@ -153,14 +147,13 @@ export function Admin() {
   const maxJour = Math.max(1, ...jourListe.map(([, o]) => o.v));
   const pu = etat.presence?.uniques, debutTel = etat.presence?.debutTelephones ? new Date(etat.presence.debutTelephones).toLocaleDateString('fr-FR') : null;
   const telTotal = Math.max(etat.debut?.appareils || 0, pu?.tous || 0);
-  const su = etat.suivi;
   const autres = [...ACTIONS.map(([t, nom, f]) => [t, nom, f, totalType(t)]),
     ...[...new Set(L.map((l) => l.cle.split(':')[0]))].filter((t) => !DEJA.has(t) && !t.startsWith('etape-')).map((t) => [t, t.replace(/-/g, ' '), null, totalType(t)])].filter((x) => x[3] > 0);
 
   // Le rapport en texte : tout ce que montre cette page, sans aucune donnée personnelle.
   const rapport = () => {
     const l = [];
-    const pr = etat.presence, ligne = (nom, v) => l.push(`- ${nom} : ${v}`);
+    const pr = etat.presence, su = etat.suivi, ligne = (nom, v) => l.push(`- ${nom} : ${v}`);
     l.push(`RAPPORT YESHAYA · ${new Date().toLocaleString('fr-FR')} · période : ${jours} derniers jours (depuis le ${new Date(etat.depuis).toLocaleDateString('fr-FR')})`);
     if (pr) { l.push('', 'EN CE MOMENT'); ligne('Personnes connectées maintenant', pr.enLigne); ligne('Pointe de connectés aujourd\'hui (en même temps)', pr.pointeAujourdhui); ligne('Minutes passées dans l\'application aujourd\'hui (tous ensemble)', pr.minutesAujourdhui);
       if (pr.parHeure.length) ligne('Pointe par heure (heure du Cameroun)', pr.parHeure.map((h) => `${(+h.h + 1) % 24}h:${h.pointe}`).join(' ')); }
@@ -176,7 +169,7 @@ export function Admin() {
     ligne('Sujets de prière cochés « prié »', total((c) => c === 'sujet-prie')); ligne('Demandes de prière envoyées', total((c) => c === 'demande-priere'));
     ligne('Enseignements ouverts (chaque ouverture compte)', total((c) => c.startsWith('enseignement:'))); ligne('Enseignements terminés', parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0);
     if (decisions) { l.push('', 'D\'OÙ VIENNENT LES DÉCISIONS'); for (const [k, n] of parCle('decision')) ligne(k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k), n); }
-    if (su) { l.push('', 'NOUVEAUX CONVERTIS (une ligne = des personnes, compté exactement)'); ligne('Convertis reliés à leur berger', su.rejoints); ligne('· Actifs (parcours bougé ces 14 jours)', su.actifs14); ligne('· Silencieux (rien depuis 2 à 4 semaines)', Math.max(0, su.rejoints - su.actifs14 - su.endormis)); ligne('· Endormis (rien depuis 30 jours)', su.endormis); ligne('En plus : inscrits par un berger, pas encore reliés', Math.max(0, su.crees - su.rejoints)); ligne('· dont depuis plus de 3 jours', su.attenteCode); ligne('Inscrits par un berger ces 7 jours', su.nouveaux7); ligne('Rencontres prévues', su.rdvAVenir); ligne('Thèmes du carnet envoyés au berger (au moins une réponse)', su.carnets); }
+    if (su) { l.push('', 'SUIVI DES NOUVEAUX CONVERTIS (comptés sur le serveur, exacts)'); ligne('Suivis créés par des bergers', su.crees); ligne('Convertis reliés à leur berger', su.rejoints); ligne('Nouveaux suivis (7 j)', su.nouveaux7); ligne('Suivis actifs (14 j)', su.actifs14); ligne('Suivis endormis (rien depuis 30 j)', su.endormis); ligne('Codes jamais utilisés (plus de 3 j)', su.attenteCode); ligne('Rendez-vous à venir', su.rdvAVenir); ligne('Thèmes du carnet envoyés au berger (au moins une réponse)', su.carnets); }
     const ct = parCle('commence');
     if (ct.length) { l.push('', 'COMMENCER ET FINIR'); for (const [k, n] of ct) { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; ligne(NOMS_ACTIVITE[k] || k, `${f} terminés sur ${n} commencés (${Math.round((f / n) * 100)} %)`); } }
     if (pu) { l.push('', 'PERSONNES DIFFÉRENTES (un téléphone = une personne' + (debutTel ? `, comptées depuis le ${debutTel}` : '') + ')'); ligne('En ce moment', pu.maintenant); ligne('24 dernières heures', pu.h24); ligne('7 derniers jours', pu.j7); ligne('30 derniers jours', pu.j30); ligne('Depuis le début de ce comptage', pu.tous); }
@@ -203,91 +196,33 @@ export function Admin() {
           <button class="bouton bouton--contour" onClick={() => { try { sessionStorage.removeItem('yeshaya:admin'); } catch {} setMdp(''); setEtat({ charge: false }); }}>Se déconnecter</button></section>
       </>}
       {onglet === 'chiffres' && <>
-      {(() => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } })() && <p class="carte bloc" style="border-color:var(--or)"><b>Ce téléphone n'est pas compté</b> (case cochée dans Plus → Cet appareil). Tu ne te vois donc pas dans « connectés maintenant ».</p>}
-      {su && <section class="carte bloc admin-simple">
-        <h3>Les nouveaux convertis</h3>
-        <div class="admin__direct"><b>{nombre(su.rejoints)}</b><span>nouveaux convertis reliés à leur berger<br /><small>Un converti = une personne. Compté exactement, depuis le début.</small></span></div>
-        <Part n={su.actifs14} sur={su.rejoints} nom="Actifs" texte="Leur parcours a bougé ces 14 derniers jours" classe="ok" />
-        <Part n={Math.max(0, su.rejoints - su.actifs14 - su.endormis)} sur={su.rejoints} nom="Silencieux" texte="Rien depuis 2 à 4 semaines : leur berger devrait prendre des nouvelles" classe="or" />
-        <Part n={su.endormis} sur={su.rejoints} nom="Endormis" texte="Rien depuis plus de 30 jours : à appeler" classe="gris" />
-        <h4>En plus de ces {nombre(su.rejoints)} personnes</h4>
-        <Chiffre n={Math.max(0, su.crees - su.rejoints)} texte="inscrites par un berger, mais pas encore reliées : code pas encore entré, ou pas de téléphone" />
-        <p class="ligne__desc">Dont {nombre(su.attenteCode)} depuis plus de 3 jours : le berger peut leur redonner le code.</p>
-        <h4>Et aussi</h4>
-        <Chiffre n={su.nouveaux7} texte="inscrites par un berger ces 7 derniers jours" />
-        <Chiffre n={su.rdvAVenir} texte="rencontres prévues" />
-        <Chiffre n={su.carnets} texte="thèmes du carnet envoyés aux bergers (un converti peut en envoyer plusieurs)" />
-      </section>}
-      <section class="carte bloc admin-simple">
-        <h3>Les personnes qui ouvrent Yeshaya</h3>
-        {etat.presence && <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>en ce moment<br /><small>Mis à jour à {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</small></span></div>}
-        <Chiffre n={actifsParJour[aujourdhui] || 0} texte="aujourd'hui" />
-        <Chiffre n={actifsParJour[hier] || 0} texte="hier" />
-        {pu && <Chiffre n={pu.j7} texte="ces 7 derniers jours" />}
-        {pu && <Chiffre n={pu.j30} texte="ces 30 derniers jours" />}
-        <Chiffre n={telTotal} texte="depuis le début (au moins)" />
-        {pu?.revenus != null && <Chiffre n={pu.revenus} texte="sont revenues au moins un autre jour" />}
-        <p class="ligne__desc">On compte des téléphones, sans nom. Quelqu'un qui a deux téléphones compte deux fois. Les nouveaux convertis sont aussi dedans : n'additionne pas les deux tableaux.</p>
-      </section>
-
-      <h2 class="titre-section">Ce qu'ils font dans Yeshaya</h2>
-      <div class="segments" role="group" aria-label="Période">
-        {[[7, '7 jours'], [30, '30 jours'], [90, '3 mois'], [365, '1 an']].map(([j, t]) => <button aria-pressed={jours === j} onClick={() => setJours(j)}>{t}</button>)}
+      <div class="segments" role="group" aria-label="Période" style="margin-top:12px">
+        {[7, 30, 90, 365].map((j) => <button aria-pressed={jours === j} onClick={() => setJours(j)}>{j} j</button>)}
       </div>
-      <section class="carte bloc admin-simple">
-        <h3>Ce que Dieu fait</h3>
-        <Chiffre n={decisions} texte="fois « J'ai prié pour recevoir Jésus »" />
-        <Chiffre n={totalType('retour')} texte="retours à Jésus (« Reviens à ton premier amour »)" />
-        <Chiffre n={total((c) => c === 'demande-priere')} texte="demandes de prière reçues" />
-        <Chiffre n={total((c) => c === 'sujet-prie')} texte="sujets de prière cochés « prié »" />
-        <Chiffre n={parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0} texte="enseignements lus jusqu'au bout" />
-        <p class="ligne__desc">Depuis le {new Date(etat.depuis).toLocaleDateString('fr-FR')}. Ici on compte des gestes : une même personne peut en faire plusieurs.</p>
-      </section>
-      <details class="admin-plus"><summary>Les pages ouvertes</summary>
-      <p class="ligne__desc">Ce sont des <b>ouvertures</b>, pas des personnes : quelqu'un qui ouvre la Bible 5 fois compte 5.</p>
-      <section class="carte bloc"><h3>Les grandes parties de Yeshaya</h3>
-        {sections.map(([k, n]) => <div class="admin__barre"><span>{SECTIONS[k]}</span><i style={{ width: (n / maxSection) * 100 + '%' }} /><b>{nombre(n)}</b></div>)}
-        {!sections.length && <p class="ligne__desc">Pas encore de données.</p>}
-      </section>
-      {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Pages les plus ouvertes</h3>
-        {parCle('rubrique').slice(0, 30).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
-      {TYPES.map(([t, libelle, liste]) => { const l = t.startsWith('etape-') ? parCle(t).sort((a, b) => +a[0].slice(2) - +b[0].slice(2)) : parType(t, liste); return l.length > 0 && (
-        <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{nomLigne(t, liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
-      </details>
-      <details class="admin-plus"><summary>Ce qui est commencé et terminé</summary>
-      {parCle('commence').length > 0 && <section class="carte bloc"><h3>Commencer et finir</h3>
-        <p class="ligne__desc">Combien de personnes vont jusqu'au bout de ce qu'elles commencent. Un taux bas veut dire que la rubrique est trop longue, trop lourde, ou pas assez fluide.</p>
-        {parCle('commence').map(([k, n]) => { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; return <p class="admin__ligne"><span>{NOMS_ACTIVITE[k] || k}</span><b>{nombre(f)} sur {nombre(n)} · {Math.round((f / n) * 100)} %</b></p>; })}
-      </section>}
-      {decisions > 0 && <section class="carte bloc"><h3>D'où viennent les décisions</h3>
-        {parCle('decision').map(([k, n]) => <p class="admin__ligne"><span>{k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k)}</span><b>{n}</b></p>)}</section>}
-      {!parCle('commence').length && !decisions && <p class="ligne__desc">Pas encore de données sur cette période.</p>}
-      </details>
-      <details class="admin-plus"><summary>Tous les autres chiffres</summary>
-      <section class="carte bloc"><h3>Fréquentation</h3>
-        {etat.presence && <>
-        <Chiffre n={etat.presence.pointeAujourdhui} texte="connectés en même temps aujourd'hui, au maximum" />
-        <Chiffre n={etat.presence.minutesAujourdhui} texte="minutes passées dans Yeshaya aujourd'hui, tous ensemble" />
+      <p class="ligne__desc" style="margin:8px 4px">Depuis le {new Date(etat.depuis).toLocaleDateString('fr-FR')}. Tous les téléphones qui ouvrent Yeshaya sont comptés, sans nom ni identifiant. Chaque téléphone compte une fois par jour (une personne avec deux téléphones compte deux fois).</p>
+      {(() => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } })() && <p class="carte bloc" style="border-color:var(--or)"><b>Ce téléphone n'est pas compté</b> (case cochée dans Plus → Cet appareil). Tu ne te vois donc pas dans « connectés maintenant ».</p>}
+      {etat.presence && <section class="carte bloc admin__moment">
+        <h3>En ce moment</h3>
+        <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
+        {etat.presence.uniques && <div class="admin__uniques">
+          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
+          <p class="admin__ligne"><span>Téléphones comptés depuis le début de ce nouveau comptage</span><b>{nombre(etat.presence.uniques.tous)}</b></p>
+          <p class="ligne__desc">Un téléphone = une personne. Le comptage par téléphone commence à la mise en ligne de cette version : les chiffres montent à mesure que les téléphones se mettent à jour.</p>
+        </div>}
+        <p class="ligne__desc">Aujourd'hui : pointe de <b>{nombre(etat.presence.pointeAujourdhui)}</b> connectés en même temps · <b>{nombre(etat.presence.minutesAujourdhui)}</b> minutes passées dans l'application.</p>
         {etat.presence.parHeure.length > 0 && <div class="admin__jours admin__heures" title="Pointe de connectés, heure par heure (UTC)">{etat.presence.parHeure.map((h) => <span title={`${(+h.h + 1) % 24} h (Cameroun) : pointe ${h.pointe}`} style={{ height: Math.max(6, (h.pointe / Math.max(1, ...etat.presence.parHeure.map((x) => x.pointe))) * 100) + '%' }} />)}</div>}
         {etat.presence.parHeure.length > 0 && <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>}
-        </>}
-        {pu && <Chiffre n={pu.h24} texte="personnes ces 24 dernières heures" />}
-        <Chiffre n={Math.max(0, ...valeursActifs)} texte="personnes en un jour : le record de la période" />
-        <Chiffre n={moyenneActifs} texte={`personnes par jour en moyenne (sur ${nbJours} jours)`} />
-        <Chiffre n={total((c) => c === 'nouvel-appareil')} texte="nouveaux téléphones sur la période" />
-        <Chiffre n={total((c) => c === 'appareil-revenu')} texte="visites de retour (comptées une fois par jour)" />
-        <Chiffre n={total((c) => c.startsWith('enseignement:'))} texte="ouvertures d'enseignements" />
-        {etat.debut && <>
+      </section>}
+      {etat.debut && <section class="carte bloc"><h3>Depuis le début</h3>
+        <p class="admin__ligne"><span>Téléphones différents qui ont ouvert Yeshaya (au moins)</span><b>{nombre(telTotal)}</b></p>
         {debutTel && <p class="ligne__desc">Comptage exact par téléphone depuis le {debutTel} : {nombre(pu?.tous || 0)}. L'ancien compteur, envoyé par les téléphones, n'en avait reçu que {nombre(etat.debut.appareils)} : une partie de ses envois se perdaient.</p>}
         {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
-        </>}
-      </section>
-      {jourListe.length > 1 && <section class="carte bloc"><h3>Jour par jour</h3><p class="ligne__desc">Barre : ouvertures de l'application · point doré : décisions</p>
-        <div class="admin__jours">{jourListe.map(([j, o]) => <span title={`${j} : ${o.v} ouvertures, ${o.d} décisions`} style={{ height: Math.max(4, (o.v / maxJour) * 100) + '%' }}>{o.d > 0 && <em />}</span>)}</div></section>}
-      {autres.length > 0 && <section class="carte bloc"><h3>Autres actions dans l'application</h3>
-        {autres.map(([t, nom, f, n]) => <><p class="admin__ligne"><span>{nom}</span><b>{nombre(n)}</b></p>{f && parCle(t).slice(0, 8).map(([x, m]) => <p class="admin__ligne" style="padding-left:14px;opacity:.8"><span>· {f(x)}</span><b>{nombre(m)}</b></p>)}</>)}</section>}
+      </section>}
+      {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Pages les plus ouvertes</h3>
+        {parCle('rubrique').slice(0, 30).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
       <Historique mdp={mdp} nomCompteur={nomCompteur} />
-      </details>
       <div class="admin__actions carte bloc">
         <h3>Envoyer ce rapport</h3>
         <p class="ligne__desc">Tout ce que tu vois ici, en un seul texte, pour me l'envoyer sans captures.</p>
@@ -297,6 +232,49 @@ export function Admin() {
           <button class="bouton bouton--contour bouton--petit" onClick={() => window.print()}><Icone nom="telecharger" taille={18} /> Enregistrer en PDF</button>
         </div>
       </div>
+      <div class="admin__chiffres">
+        <div class="carte"><b>{nombre(total((c) => c === 'nouvel-appareil'))}</b><span>nouveaux téléphones sur la période</span></div>
+        <div class="carte"><b>{nombre(actifsParJour[aujourdhui] || 0)}</b><span>personnes actives aujourd'hui (depuis 1 h du matin, heure du Cameroun)</span></div>
+        <div class="carte"><b>{nombre(actifsParJour[hier] || 0)}</b><span>personnes actives hier</span></div>
+        <div class="carte"><b>{nombre(total((c) => c === 'appareil-revenu'))}</b><span>visites de retour (un téléphone revient un autre jour, compté une fois par jour)</span></div>
+        {pu?.revenus != null && <div class="carte"><b>{nombre(pu.revenus)}</b><span>téléphones revenus au moins un autre jour{debutTel ? ' (depuis le ' + debutTel + ')' : ''}</span></div>}
+        <div class="carte"><b>{nombre(Math.max(0, ...valeursActifs))}</b><span>record de personnes actives en un jour</span></div>
+        <div class="carte"><b>{nombre(moyenneActifs)}</b><span>personnes actives par jour (moyenne sur {nbJours} jours)</span></div>
+        <div class="carte"><b>{nombre(decisions)}</b><span>décisions pour Jésus (« J'ai prié pour recevoir Jésus »)</span></div>
+        <div class="carte"><b>{nombre(total((c) => c.startsWith('retour:')))}</b><span>retours à Jésus (« Reviens à ton premier amour »)</span></div>
+        <div class="carte"><b>{nombre(total((c) => c === 'sujet-prie'))}</b><span>sujets de prière cochés « prié »</span></div>
+        <div class="carte"><b>{nombre(total((c) => c === 'demande-priere'))}</b><span>demandes de prière envoyées</span></div>
+        <div class="carte"><b>{nombre(total((c) => c.startsWith('enseignement:')))}</b><span>enseignements ouverts (chaque ouverture compte)</span></div>
+        <div class="carte"><b>{nombre(parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0)}</b><span>enseignements terminés</span></div>
+      </div>
+      {etat.suivi && <section class="carte bloc"><h3>Accompagner : suivi des nouveaux convertis</h3>
+        <p class="ligne__desc">Totaux exacts, comptés sur le serveur (pas besoin que la personne ait accepté les statistiques). Aucun prénom ni aucune réponse n'apparaît ici.</p>
+        <div class="admin__chiffres">
+          <div class="carte"><b>{nombre(etat.suivi.crees)}</b><span>suivis créés par des bergers</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.rejoints)}</b><span>nouveaux convertis reliés à leur berger</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.nouveaux7)}</b><span>nouveaux suivis ces 7 jours</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.actifs14)}</b><span>suivis actifs ces 14 jours</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.endormis)}</b><span>suivis endormis (rien depuis 30 jours)</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.attenteCode)}</b><span>codes jamais utilisés (plus de 3 jours)</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.rdvAVenir)}</b><span>rendez-vous à venir</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.carnets)}</b><span>thèmes du carnet envoyés au berger (au moins une réponse)</span></div>
+        </div></section>}
+      {parCle('commence').length > 0 && <section class="carte bloc"><h3>Commencer et finir</h3>
+        <p class="ligne__desc">Combien de personnes vont jusqu'au bout de ce qu'elles commencent. Un taux bas veut dire que la rubrique est trop longue, trop lourde, ou pas assez fluide.</p>
+        {parCle('commence').map(([k, n]) => { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; return <p class="admin__ligne"><span>{NOMS_ACTIVITE[k] || k}</span><b>{nombre(f)} sur {nombre(n)} · {Math.round((f / n) * 100)} %</b></p>; })}
+      </section>}
+      {decisions > 0 && <section class="carte bloc"><h3>D'où viennent les décisions</h3>
+        {parCle('decision').map(([k, n]) => <p class="admin__ligne"><span>{k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k)}</span><b>{n}</b></p>)}</section>}
+      <section class="carte bloc"><h3>Où vont les utilisateurs</h3>
+        {sections.map(([k, n]) => <div class="admin__barre"><span>{SECTIONS[k]}</span><i style={{ width: (n / maxSection) * 100 + '%' }} /><b>{nombre(n)}</b></div>)}
+        {!sections.length && <p class="ligne__desc">Pas encore de données.</p>}
+      </section>
+      {jourListe.length > 1 && <section class="carte bloc"><h3>Jour par jour</h3><p class="ligne__desc">Barre : ouvertures de l'application · point doré : décisions</p>
+        <div class="admin__jours">{jourListe.map(([j, o]) => <span title={`${j} : ${o.v} ouvertures, ${o.d} décisions`} style={{ height: Math.max(4, (o.v / maxJour) * 100) + '%' }}>{o.d > 0 && <em />}</span>)}</div></section>}
+      {TYPES.map(([t, libelle, liste]) => { const l = t.startsWith('etape-') ? parCle(t).sort((a, b) => +a[0].slice(2) - +b[0].slice(2)) : parType(t, liste); return l.length > 0 && (
+        <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{nomLigne(t, liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
+      {autres.length > 0 && <section class="carte bloc"><h3>Autres actions dans l'application</h3>
+        {autres.map(([t, nom, f, n]) => <><p class="admin__ligne"><span>{nom}</span><b>{nombre(n)}</b></p>{f && parCle(t).slice(0, 8).map(([x, m]) => <p class="admin__ligne" style="padding-left:14px;opacity:.8"><span>· {f(x)}</span><b>{nombre(m)}</b></p>)}</>)}</section>}
       </>}
       {onglet !== 'publier' && <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => charger()}><Icone nom="rejouer" taille={18} /> Actualiser</button>}
     </div>

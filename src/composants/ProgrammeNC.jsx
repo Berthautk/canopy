@@ -4,8 +4,6 @@ import { lienDisciple, etatEnvoi } from '../donnees/suivi.js';
 import { chargerFiche, chargerEnseignement } from '../donnees/contenu.js';
 import { lireCarnet, ecrireCarnet } from '../donnees/carnet.js';
 import { etatSemaine, tachesDuJour, semaineCle, programmeActif } from '../donnees/programme.js';
-import { noterJourneeFinie } from '../donnees/journee.js';
-import { RappelJour } from './RappelJour.jsx';
 import { useSignal } from '../outils/signal.js';
 
 // « Mon programme » : ce que le nouveau converti fait aujourd'hui. Visible seulement pour quelqu'un qui suit le parcours
@@ -27,9 +25,9 @@ export function ProgrammeNC({ compact = false, accueil = false }) {
     </section>) : null;
   const e = etatSemaine(l), taches = tachesDuJour(l, fiche, new Date(), devoir);
   const fait = (k) => !!sem[k];
-  const basculer = (k) => { const n = { ...sem, [k]: !sem[k] }; setSem(n); ecrireCarnet(l.pas, { ...lireCarnet(l.pas), sem: n }); if (taches.every((t) => n[t.cle])) noterJourneeFinie(); };
+  const basculer = (k) => { const n = { ...sem, [k]: !sem[k] }; setSem(n); ecrireCarnet(l.pas, { ...lireCarnet(l.pas), sem: n }); };
   const nb = taches.filter((t) => fait(t.cle)).length;
-  return (<>
+  return (
     <section class={'pgm' + (compact ? ' pgm--compact' : '')} aria-label="Mon programme du jour">
       {!compact && !accueil && <p class="pgm__consigne"><Icone nom="info" taille={18} /> <span><b>Travaille ici, dans l'application.</b> Ton berger voit ce que tu fais et peut ainsi t'accompagner efficacement. Ces gestes changent chaque jour tout seuls, selon ton thème.</span></p>}
       <div class="pgm__tete">
@@ -51,8 +49,7 @@ export function ProgrammeNC({ compact = false, accueil = false }) {
       {l.mode === 'relie' && <p class={'pgm__sync' + (envoi.statut === 'attente' ? ' pgm__sync--attente' : '')}><Icone nom={envoi.statut === 'attente' ? 'info' : 'verifie'} taille={14} /> {envoi.statut === 'attente' ? 'En attente de réseau : tes gestes partiront chez ton berger dès que possible.' : envoi.statut === 'envoi' ? 'Envoi à ton berger…' : 'Envoyé à ton berger.'}</p>}
       {accueil && <a class="bouton bouton--or pgm__bouton" href="#/accompagner/disciple">Ouvrir mon espace de nouveau converti <Icone nom="chevron" taille={18} /></a>}
     </section>
-    {!accueil && !compact && <RappelJour />}
-  </>);
+  );
 }
 
 // Sur l'accueil : seulement les gestes d'aujourd'hui. Ils se renouvellent chaque jour : rien de la veille, pour ne pas décourager.

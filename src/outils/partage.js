@@ -1,9 +1,8 @@
 // Partage : Web Share API, sinon WhatsApp (wa.me), sinon copie.
 export function lienApp(chemin) { return `${location.origin}/#/${chemin}`; }
 
-// « page » : une vraie page du site (ex. /decouvrir/), qui montre une belle image dans WhatsApp.
-export async function partager({ titre, texte, chemin, page }) {
-  const url = page ? location.origin + page : chemin ? lienApp(chemin) : undefined;
+export async function partager({ titre, texte, chemin }) {
+  const url = chemin ? lienApp(chemin) : undefined;
   if (navigator.share) {
     try { await navigator.share({ title: titre, text: texte, url }); return 'partage'; }
     catch (e) { if (e?.name === 'AbortError') return 'annule'; }
