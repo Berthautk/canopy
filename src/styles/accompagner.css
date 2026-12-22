@@ -2,7 +2,7 @@
    Les écrans ont été dessinés en bleu nuit. L'application suit le thème automatique :
    blanche le jour, bleu nuit la nuit. Toutes les couleurs passent donc par les variables ci-dessous. */
 .acn {
-  --acn-or: #E0B13E;
+  --acn-or: var(--or);
   --acn-or-texte: #8A6A24;
   --acn-sur-or: #1A1300;
   --acn-carte: #FFFFFF;
@@ -19,7 +19,7 @@
   font-family: var(--police-texte);
 }
 :root[data-theme='sombre'] .acn {
-  --acn-or-texte: #E0B13E;
+  --acn-or-texte: #D9BC75;
   --acn-carte: #18294A;
   --acn-carte-2: #0F1D33;
   --acn-bord: #25385C;

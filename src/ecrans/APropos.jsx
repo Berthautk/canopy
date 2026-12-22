@@ -81,7 +81,7 @@ export function APropos() {
       <section class="carte apropos__texte credits">
         <p><strong>Bible :</strong> Louis Segond 1910, domaine public. Autres versions proposées dans la lecture (Darby, David Martin 1744, Perret-Gentil et Rilliet 1872, King James 1769) : textes du domaine public, d'après le projet libre « bible_databases » (scrollmapper).</p>
         <p><strong>Enseignements, prières et parcours :</strong> rédigés pour Yeshaya, à relire par un pasteur. Les programmes « Prier pour un proche » viennent de fiches de prière utilisées en famille. Les classiques (Spurgeon, Murray, Bounds) sont du domaine public, traduits pour Yeshaya.</p>
-        <p><strong>Polices :</strong> Poppins (SIL Open Font License) et Roboto (Apache 2.0), hébergées dans l'application.</p>
+        <p><strong>Polices :</strong> Space Grotesk et Poppins (SIL Open Font License) et Roboto (Apache 2.0), hébergées dans l'application.</p>
         <p><strong>Icônes :</strong> dessinées pour Yeshaya, dans le style de Lucide (licence ISC).</p>
         <p><strong>Illustrations :</strong> créées pour Yeshaya.</p>
         <p class="ligne__desc">Version {__VERSION__}</p>

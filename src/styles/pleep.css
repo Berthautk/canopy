@@ -105,16 +105,13 @@
 .pl .mq-liste b { font-family: var(--police-pl); font-weight: 700; font-size: 1.05rem; }
 .pl .mq-liste__img { border-radius: 16px; }
 
-/* ---------- Barre du bas en pilule (toutes les pages) ---------- */
+/* ---------- Barre du bas flottante (toutes les pages) : les cinq noms restent toujours lisibles ---------- */
 .pile-bas { padding: 0 10px calc(10px + env(safe-area-inset-bottom)); }
-.onglets { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 7px; border-radius: 999px; background: var(--bleu-nuit); border: 1px solid rgba(255, 255, 255, .1); box-shadow: 0 8px 24px rgba(10, 19, 34, .3); }
+.pile-bas::before { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 76px; z-index: -1; background: linear-gradient(to top, var(--fond) 55%, transparent); pointer-events: none; }
+.onglets { grid-template-columns: 1fr 1fr 1fr 1.42fr .9fr; gap: 2px; padding: 6px; border-radius: 26px; background: var(--bleu-nuit); border: 1px solid rgba(255, 255, 255, .1); box-shadow: 0 8px 24px rgba(10, 19, 34, .3); }
 :root[data-theme='sombre'] .onglets { background: #182740; border-color: #2A3C5C; }
-.onglet { flex: none; flex-direction: row; gap: 7px; min-height: 48px; min-width: 48px; padding: 0; border-radius: 999px; justify-content: center; font-size: .9rem; letter-spacing: 0; }
-.onglet__ic { width: 40px; height: 40px; border-radius: 50%; }
-.onglet__ic img { width: 28px; height: 28px; }
-.onglet .onglet__lib { display: none; }
-.onglet[aria-current='page'], .onglet--plus[aria-expanded='true'] { flex: 0 1 auto; min-width: 0; padding: 4px 16px 4px 4px; background: var(--pl-citron); color: var(--pl-encre); font-weight: 700; }
-.onglet[aria-current='page'] .onglet__lib, .onglet--plus[aria-expanded='true'] .onglet__lib { display: block; font-size: .92rem; }
+.onglet { min-height: 56px; border-radius: 20px; font-size: clamp(9px, 2.6vw, 11px); }
+.onglet[aria-current='page'], .onglet--plus[aria-expanded='true'] { background: var(--pl-citron); color: var(--pl-encre); font-weight: 700; }
 .onglet[aria-current='page'] .onglet__ic, .onglet--plus[aria-expanded='true'] .onglet__ic { background: #fff; box-shadow: none; }
 .sous-barre { margin-bottom: 8px; border-radius: 20px; border-bottom: 1px solid var(--bord); }
 
@@ -184,3 +181,26 @@
 .cat-hero h1 { font-size: 2.4rem; }
 .cat-hero p { border-bottom: 0; padding-bottom: 0; }
 .cat-hero p::after { content: ''; display: block; width: 48px; height: 4px; margin-top: 10px; border-radius: 4px; background: var(--or); }
+
+/* Accueil : la photo du haut touche l'en-tête */
+.accueil.pl .mq-salut { margin-top: 0; }
+/* paroles et versets longs : police de lecture, plus reposante que celle des titres */
+.adoration__paroles, .humeur__verset, .passage-cite p { font-family: var(--police-texte); }
+/* logo : garde son dessin d'origine */
+.en-tete__logo b, .ps-logo b { font-family: var(--police-logo); }
+/* Accompagner : mêmes grands titres et mêmes boutons que le reste */
+.acn-titre { font-size: 1.75rem; line-height: 1.12; letter-spacing: -.03em; }
+.acn-titre--deux { font-size: 1.45rem; }
+.acn-bouton { border-radius: 999px; }
+/* titres des bannières : toujours alignés à gauche */
+.banniere, .theme-hero, .cat-hero { align-items: stretch; }
+/* livres de la Bible : le nombre de chapitres passe sous le nom (« Deutéronome » ne se chevauche plus) */
+.livre { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 10px; border-radius: 20px; }
+.livre__num { grid-row: 1 / span 2; }
+.livre__nom { align-self: end; } .livre__ch { align-self: start; }
+.lecture__barre { max-width: calc(100% + 24px); box-sizing: border-box; }
+.bouton:has(.bouton__duo) { padding: 10px 20px; border-radius: 26px; }
+/* rien ne déborde sur le côté ; boutons à deux lignes à l'aise ; versets cités en bleu nuit le soir */
+.app { overflow-x: clip; }
+.pgm .bouton { height: auto; padding-block: 10px; }
+:root[data-theme='sombre'] .cite { background: #182740; border-color: #2A3C5C; }

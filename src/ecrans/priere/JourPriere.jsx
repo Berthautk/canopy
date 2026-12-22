@@ -8,7 +8,7 @@ import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJ
 import { useSignal } from '../../outils/signal.js';
 import { aiPrie } from '../../donnees/priere.js';
 
-const IMAGE = '/assets/priere/mains-levees.webp';
+const IMAGE = '/assets/photos/prier-colline-soleil.webp';
 // « Passage : Galates 2.16-21 ; 3.11 (Habacuc 2.4) » : on ne montre sous forme de carte que les passages qui se lisent seuls.
 const passagesLisibles = (p) => p.split(';').map((x) => x.replace(/\(.*?\)/g, '').trim()).filter((x) => x && lireReference(x));
 

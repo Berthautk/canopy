@@ -86,7 +86,7 @@ export function PourQuelquun({ jour }) {
   if (jour && c) return <JourPQ n={+jour} c={c} />;
   if (!c || modif) return (
     <div class="page">
-      <div class="theme-hero"><img src="/assets/priere/priere-en-famille.webp" alt="" />
+      <div class="theme-hero"><img src="/assets/photos/prier-famille-repas.webp" alt="" />
         <div class="theme-hero__texte"><span class="pastille pastille--or">Programmes de prière</span><h2>{I.titre}</h2></div></div>
       {!modif && <p class="niveau-description">Choisis la situation, écris le prénom : chaque jour, l'application te dit quoi lire, quoi proclamer et pour quoi prier.</p>}
       <Reglages c={modif ? c : null} fini={() => setModif(false)} />

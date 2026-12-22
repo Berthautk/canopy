@@ -145,7 +145,7 @@ function Plus({ ouvert, fermer }) {
   const lib = (id) => RUBRIQUES[id] ? [RUBRIQUES[id].icone, RUBRIQUES[id].libelle] : [SIMPLE[id][1], SIMPLE[id][2]];
   const choisir = (id) => {
     fermer();
-    if (id === 'partager') { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; }
+    if (id === 'partager') { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', page: '/decouvrir/' }); return; }
     ouvrirRoute(RUBRIQUES[id] ? RUBRIQUES[id].route : SIMPLE[id][3]);
   };
   const Case = ({ id }) => { const [ic, l] = lib(id); return <button class={'plus-grille__el' + (edit ? ' plus-grille__el--choix' : '')} onClick={() => choisir(id)}><span class="plus-grille__ic">{IMAGES[id] ? <img src={'/assets/plus/' + IMAGES[id] + '-v3.webp'} alt="" width="70" height="70" decoding="async" /> : <Glyphe nom={ic} taille={24} />}</span><span>{l}</span></button>; };
@@ -226,7 +226,7 @@ export function BarreOnglets({ actif }) {
   const allerSub = (s) => { if (Date.now() < glisse.current) return; setEtat('ligne'); ouvrirRoute(s[4], s[6]); };
   const toucherOnglet = (id, e) => {
     e.preventDefault();
-    if (SIMPLE[id]) { const x = SIMPLE[id]; if (!x[3]) { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; } ouvrirRoute(x[3]); return; }
+    if (SIMPLE[id]) { const x = SIMPLE[id]; if (!x[3]) { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', page: '/decouvrir/' }); return; } ouvrirRoute(x[3]); return; }
     // Toucher le bouton déjà actif : la petite barre s'ouvre, puis se referme.
     if (id === onglet && t && r.chemin === RUBRIQUES[id].route) { setEtat((s) => s === 'cache' ? 'ligne' : s === 'ligne' ? 'ouvert' : 'ligne'); return; }
     setEtat('ligne'); ouvrirRoute(RUBRIQUES[id].route);
