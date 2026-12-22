@@ -18,8 +18,8 @@ body{margin:0}[hidden]{display:none!important}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 body{background:#8fd3ff;color:var(--creme);font:500 16px/1.45 Poppins,system-ui,sans-serif;user-select:none;-webkit-user-select:none}
 #jeu{position:fixed;inset:0;touch-action:none}#jeu canvas{display:block;width:100%;height:100%}
-button{font:700 16px Poppins,system-ui,sans-serif;border:0;cursor:pointer;color:inherit;min-height:44px}
-button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button,#sortir{font:700 16px Poppins,system-ui,sans-serif;border:0;cursor:pointer;color:inherit;min-height:44px}#sortir{display:grid;place-items:center;text-decoration:none}
+button:focus-visible,#sortir:focus-visible{outline:3px solid #fff;outline-offset:3px}
 #hud{position:fixed;inset:0 0 auto;padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left));pointer-events:none;max-width:620px;margin:auto}
 .l{display:flex;align-items:center;gap:10px}
 #bp{pointer-events:auto;width:46px;height:46px;border-radius:15px;background:rgba(23,43,73,.88);display:grid;place-items:center;flex:none}
@@ -57,7 +57,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 <section class="v" id="menu"><h1>La course de la vie</h1>
  <div class="c" role="group" aria-label="Ton personnage"><button data-g="garcon">Garçon</button><button data-g="fille">Fille</button></div>
  <div id="et" role="group" aria-label="Étape"></div><p id="nom"></p><div class="c c3" role="group" aria-label="Difficulté"><button data-n="0">Doux</button><button data-n="1">Normal</button><button data-n="2">Expert</button></div>
- <button class="g" id="go">Courir</button><button class="s" id="deb" hidden>Repartir du début</button><div class="c"><button class="s" id="son"></button><button class="s" id="sortir">Quitter</button></div></section>
+ <button class="g" id="go">Courir</button><button class="s" id="deb" hidden>Repartir du début</button><div class="c"><button class="s" id="son"></button><a class="s" id="sortir" href="/#/jouer">Quitter</a></div></section>
 <section class="v f" id="fen" hidden></section>
 <script src="/jeux/sortir.js"></script>
 <script src="/jeux/three.min.js"></script>

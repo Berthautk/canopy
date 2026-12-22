@@ -19,7 +19,7 @@ body{margin:0}[hidden]{display:none!important}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 body{background:var(--n);color:var(--c);font:500 16px/1.5 Poppins,system-ui,sans-serif;user-select:none;-webkit-user-select:none}
 #ci{position:fixed;inset:0;width:100%;height:100%}
-button{font:600 16px Poppins,system-ui,sans-serif;border:0;background:none;color:inherit;cursor:pointer;min-height:46px;padding:0 14px}button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+button,#sortir{font:600 16px Poppins,system-ui,sans-serif;border:0;background:none;color:inherit;cursor:pointer;min-height:46px;padding:0 14px}#sortir{display:grid;place-items:center;text-decoration:none}button:focus-visible,#sortir:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .v{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;padding:max(14px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}.v>*{width:100%;max-width:520px}
 h1,h2{font:700 clamp(38px,11vw,54px)/1.06 'Playfair Display',Georgia,serif;margin:0;text-wrap:balance}h2{font-size:28px}
 .g{background:var(--o);color:var(--n);border-radius:31px;min-height:60px;font-size:18px;font-weight:700;flex:none}.g:active{transform:scale(.98)}
@@ -41,12 +41,12 @@ h1,h2{font:700 clamp(38px,11vw,54px)/1.06 'Playfair Display',Georgia,serif;margi
 #fin{justify-content:flex-end;text-align:center;gap:10px;background:linear-gradient(transparent 30%,rgba(20,28,51,.82) 88%);overflow:auto}#fin>:first-child{margin-top:auto}#fin blockquote{margin:0;font:500 clamp(20px,5.8vw,27px)/1.5 'Playfair Display',Georgia,serif;white-space:pre-line;text-shadow:0 1px 10px var(--n)}#fin cite{font-style:normal;font-weight:600;color:var(--o);font-size:17px;text-shadow:0 1px 6px var(--n)}#fin svg{width:34px;height:34px;margin:0 2px}
 #li{background:rgba(20,28,51,.93);overflow:auto;justify-content:flex-start;gap:12px}#li ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}#li li button{width:100%;text-align:left;padding:12px 4px;font:500 18px/1.5 'Playfair Display',Georgia,serif;white-space:pre-line;border-bottom:1px solid rgba(251,245,233,.2)}#li b{display:block;font:600 14px Poppins;color:var(--o);margin-top:4px}#li p{margin:0}
 @media(max-height:640px){#vo button{height:128px;flex-basis:112px}#menu h1{margin-top:6px}#ve p{font-size:18px}}
-#menu .d{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#menu .d button{padding:0 4px;font-size:15px}
+#menu .d{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#menu .d button,#menu .d #sortir{padding:0 4px;font-size:15px}
 </style>
 </head>
 <body>
 <canvas id="ci" aria-hidden="true"></canvas>
-<section class="v" id="menu"><h1>La Parole cachée</h1><p>Retrouve les mots. Le jour se lève.</p><div id="vo" role="group" aria-label="Voyages"></div><div id="nu" role="group" aria-label="Versets"></div><button class="g" id="go">Jouer</button><div class="d"><button class="s" id="son"></button><button class="s" id="mv"></button><button class="s" id="sortir">Quitter</button></div></section>
+<section class="v" id="menu"><h1>La Parole cachée</h1><p>Retrouve les mots. Le jour se lève.</p><div id="vo" role="group" aria-label="Voyages"></div><div id="nu" role="group" aria-label="Versets"></div><button class="g" id="go">Jouer</button><div class="d"><button class="s" id="son"></button><button class="s" id="mv"></button><a class="s" id="sortir" href="/#/jouer">Quitter</a></div></section>
 <section class="v" id="jeu" hidden><header><button class="r" id="re" aria-label="Retour au menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span id="ti"></span><i style="width:46px"></i></header><div id="ve"><p id="tx"></p></div><div id="mo" aria-live="polite"></div><div id="rz"><svg viewBox="0 0 100 100"><polyline id="tr" fill="none" stroke="#F2C879" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="d"><button class="s" id="ml">Mélanger</button><button class="s" id="ix">Un indice</button></div></section>
 <section class="v" id="fin" hidden></section>
 <section class="v" id="li" hidden></section>

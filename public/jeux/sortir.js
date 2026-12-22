@@ -1,2 +1,3 @@
-// Chargé avant le jeu : le bouton Quitter répond tout de suite, même si le jeu n'a pas fini de charger (connexion lente).
-document.getElementById('sortir').addEventListener('click', () => location.replace('/#/jouer'));
+// « Quitter » est un vrai lien : il marche même si aucun script n'est encore chargé.
+// Une fois chargé, on remplace l'adresse, pour que la touche Retour ne rouvre pas le jeu.
+document.getElementById('sortir').addEventListener('click', (e) => { e.preventDefault(); location.replace('/#/jouer'); });
