@@ -175,3 +175,12 @@
 
 /* barre de recherche */
 .barre-recherche { border-radius: 999px; }
+
+/* photo du haut des catalogues (Enseignements, sujets…) */
+.cat-hero { border-radius: 0 0 32px 32px; background: var(--bleu-nuit); justify-content: flex-end; }
+.cat-hero::before { background: linear-gradient(180deg, rgba(var(--pl-voile), .15) 0%, rgba(var(--pl-voile), .45) 45%, rgba(var(--pl-voile), .93) 100%); }
+.cat-hero__texte { max-width: 100%; }
+.cat-hero h1, .ps-hero h1, .orizon-hero h1, .qsj-hero h1 { font-family: var(--police-pl); font-weight: 700; letter-spacing: -.035em; }
+.cat-hero h1 { font-size: 2.4rem; }
+.cat-hero p { border-bottom: 0; padding-bottom: 0; }
+.cat-hero p::after { content: ''; display: block; width: 48px; height: 4px; margin-top: 10px; border-radius: 4px; background: var(--or); }
