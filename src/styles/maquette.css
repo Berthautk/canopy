@@ -1028,3 +1028,7 @@
 .mq-disc__rdv--vide { font-weight: 400; color: var(--texte-doux); }
 .mq-disc__etat { min-height: 22px; display: flex; align-items: center; }
 :root[data-theme='sombre'] .mq-disc__carte { background: #1D2E4B; border-color: rgba(255,255,255,.18); }
+
+/* Correctifs d'affichage (téléphone étroit) */
+.lecture > .lecture__barre { margin-left: 0; margin-right: 0; }   /* la barre de lecture ne dépasse plus de l'écran */
+.segments--texte button { white-space: normal; line-height: 1.15; font-size: .8rem; padding-left: 4px; padding-right: 4px; }   /* trois choix longs : le texte passe à la ligne */

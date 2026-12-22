@@ -65,7 +65,7 @@ export function Outil({ id }) {
     <div class="page">
       {k === 0 && <>
         <p class="guide-phase" style="margin-top:12px"><Icone nom="info" taille={18} /><span>{o.conseil}</span></p>
-        {o.ordres && <div class="segments" role="group" aria-label="Commencer par" style="margin-top:12px">
+        {o.ordres && <div class="segments segments--texte" role="group" aria-label="Commencer par" style="margin-top:12px">
           {Object.keys(o.ordres).map((x) => <button aria-pressed={ordre === x} onClick={() => changerOrdre(x)}>{x}</button>)}
         </div>}
       </>}
