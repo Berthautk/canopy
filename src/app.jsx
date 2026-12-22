@@ -38,7 +38,6 @@ import { Grandir, Enseignements, SerieEnseignements, NiveauEnseignements, TousEn
 import { Parcours, PARCOURS } from './ecrans/grandir/NouveauConverti.jsx';
 import { Evangeliser, Article, Rubrique } from './ecrans/evangeliser/Evangeliser.jsx';
 import { Dialogue } from './ecrans/evangeliser/Dialogue.jsx';
-import { Memoriser } from './ecrans/jeux/Memoriser.jsx';
 import { PourQuelquun } from './ecrans/priere/PourQuelquun.jsx';
 import { Conversation } from './ecrans/evangeliser/Conversation.jsx';
 import { MonTemoignage } from './ecrans/evangeliser/MonTemoignage.jsx';
@@ -57,22 +56,13 @@ import { RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, FicheDisciple, Orie
 import { DefiJour, VersetSemaine, Temoignages, ListeCinq } from './ecrans/grandir/Disciple.jsx';
 import { OrizonAccueil, OrizonDoc, OrizonJour } from './ecrans/orizon/Orizon.jsx';
 import { suivreRubrique } from './donnees/rythme.js';
-import { CheminFoi, NiveauChemin, DefiDuJour } from './ecrans/jeux/Chemin.jsx';
 import { Confidentialite, VERSION_POLITIQUE } from './ecrans/Confidentialite.jsx';
 import { DemanderPriere } from './ecrans/priere/DemanderPriere.jsx';
 import { EcrireEquipe } from './ecrans/EcrireEquipe.jsx';
 import { compterPage } from './donnees/mesure.js';
-import { Jouer, QuizDuJour, QuizThemes, BlocJeux, BLOCS, VersJeu3D } from './ecrans/jeux/Jouer.jsx';
-import { PetitsAccueil, Alphabet, Compter, Trouver, CompleteMot } from './ecrans/jeux/Petits.jsx';
-import { Tribunal } from './ecrans/jeux/Tribunal.jsx';
-import { Pelerin } from './ecrans/jeux/Pelerin.jsx';
+import { Jouer, BlocJeux, BLOCS, TITRES_JEUX, VersJeu, estUnJeu } from './ecrans/jeux/Jouer.jsx';
 import { ProtectionYeux } from './ecrans/jeux/Yeux.jsx';
-import { CompleteVerset } from './ecrans/jeux/CompleteVerset.jsx';
-import { QuiSuisJe } from './ecrans/jeux/QuiSuisJe.jsx';
-import { Ordre } from './ecrans/jeux/Ordre.jsx';
-import { Duel } from './ecrans/jeux/Duel.jsx';
 import { Badges } from './ecrans/jeux/Badges.jsx';
-import { QUIZ } from './donnees/contenu.js';
 import { PRIERES, EVANGELISATION, DIALOGUES, ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, placeDans, DJ_FONDUS, OUTILS, APPROCHES, CONVERSATIONS } from './donnees/contenu.js';
 import { lecteur } from './audio/lecteur.js';
 import { voix } from './audio/voix.js';
@@ -107,11 +97,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
   if (a === 'priere' && b === 'section' && c === 'journal') return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'section') return { veilles: 'Prier maintenant', proche: 'Prier pour un proche', journal: 'Journal et demandes', combat: "Prier pour l'évangélisation", evangelisation: "Prier pour l'évangélisation" }[c] || 'Prière';
-  if (a === 'jouer') return {
-    'quiz-du-jour': 'Quiz du jour', themes: c ? (QUIZ.find((q) => q.id === 'quiz-' + c)?.theme ?? 'Quiz') : 'Quiz par thème', complete: 'Complète le verset',
-    petits: 'Petits enfants', course: 'La course de la vie', david: 'David et Goliath', tempete: 'Paul dans la tempête', parole: 'La Parole cachée', tribunal: 'Le Tribunal de la Parole', pelerin: 'Le Pèlerin', bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux',
-    'qui-suis-je': 'Qui suis-je ?', chemin: 'Le Chemin de la foi', defi: 'Défi biblique du jour', memoriser: 'Mémoriser un verset', ordre: "Remets dans l'ordre", duel: 'Duel à deux', badges: 'Mes badges',
-  }[b] ?? (b ? 'Jouer et apprendre' : null);
+  if (a === 'jouer') return { ...TITRES_JEUX, bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux', badges: 'Mes badges', }[b] ?? (b ? 'Jouer et apprendre' : null);
   if (a === 'islam') return b === 'coran' ? (c ? `Sourate ${c}` : 'Le Coran en français')
     : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : null;  // titre et retour dans l'image
   if (a === 'telechargements') return 'Mon téléphone';
@@ -185,9 +171,7 @@ function Ecran({ r }) {
   if (a === 'a-propos') return <APropos />;
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
-  if (a === 'jouer') return ({ 'quiz-du-jour': <QuizDuJour />, themes: <QuizThemes theme={c} niveau={d} />, complete: <CompleteVerset />,
-    'qui-suis-je': <QuiSuisJe />, ordre: <Ordre id={c} />, duel: <Duel />, badges: <Badges />, chemin: c ? <NiveauChemin id={c} /> : <CheminFoi />, defi: <DefiDuJour />, memoriser: <Memoriser />,
-    petits: c === 'alphabet' ? <Alphabet /> : c === 'compter' ? <Compter /> : c === 'trouver' ? <Trouver /> : c === 'mot' ? <CompleteMot /> : <PetitsAccueil />, course: <VersJeu3D jeu="course" />, david: <VersJeu3D jeu="david" />, tempete: <VersJeu3D jeu="tempete" />, parole: <VersJeu3D jeu="parole" />, tribunal: <Tribunal />, pelerin: <Pelerin />, bloc: <BlocJeux id={c} /> })[b] ?? <Jouer />;
+  if (a === 'jouer') return estUnJeu(b) ? <VersJeu jeu={b} id={c} /> : b === 'badges' ? <Badges /> : b === 'bloc' ? <BlocJeux id={c} /> : <Jouer />;
   if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
@@ -212,8 +196,8 @@ function Ecran({ r }) {
   return <div class="page" style="padding-top:12px"><Bientot titre="Page introuvable" texte="Cette page n'existe pas." /></div>;
 }
 
-// Une partie est en cours : les barres du haut et du bas se rangent, tout l'écran est pour le jeu.
-const enPartie = ([, b, c]) => !!b && !['bloc', 'badges', 'pelerin'].includes(b) && !(['petits', 'themes', 'chemin'].includes(b) && !c);
+// Un jeu s'ouvre : les barres du haut et du bas se rangent.
+const enPartie = ([, b]) => estUnJeu(b);
 
 export function App() {
   const r = useSignal(route);

@@ -1,6 +1,14 @@
 {
   "elements": [
     {
+      "id": "2026-12-22-tous-les-jeux",
+      "date": "2026-12-22",
+      "titre": "Tous les jeux sont refaits",
+      "texte": "Monte la montagne en allumant des lampes, voyage avec Paul sur une vraie carte, découvre 39 témoins mystère, attrape les lanternes, grave un verset dans ton cœur. En famille : le face-à-face et le Tribunal. Pour les petits : l'arche de Noé.",
+      "lien": "#/jouer",
+      "image": "/assets/jeux/affiche-montee.webp"
+    },
+    {
       "id": "2026-12-22-grands-jeux",
       "date": "2026-12-22",
       "titre": "Quatre grands jeux",

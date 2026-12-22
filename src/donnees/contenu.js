@@ -4,7 +4,7 @@ import { urlAudio } from './config.js';
 // Ces fichiers ne contiennent que des RÉFÉRENCES bibliques : le texte est toujours lu dans la Bible LSG 1910.
 import INDEX_ENSEIGNEMENTS from 'virtual:enseignements-index';
 // Les enseignements ne sont pas chargés ici (voir INDEX_ENSEIGNEMENTS et chargerEnseignement) : seuls les autres contenus le sont.
-const fichiers = import.meta.glob(['/content/**/*.json', '!/content/_modeles/**', '!/content/enseignements/**', '!/content/orizon/**', '!/content/programmes/**', '!/content/accompagnement/**', '!/content/islam/**', '!/content/prieres-lecons/**', '!/content/priere-paul/**'], { eager: true, import: 'default' });
+const fichiers = import.meta.glob(['/content/**/*.json', '!/content/_modeles/**', '!/content/enseignements/**', '!/content/orizon/**', '!/content/programmes/**', '!/content/accompagnement/**', '!/content/islam/**', '!/content/prieres-lecons/**', '!/content/priere-paul/**', '!/content/quiz/**', '!/content/jeux/qui-suis-je.json', '!/content/jeux/remets-dans-l-ordre.json'], { eager: true, import: 'default' });
 const corpsEnseignements = import.meta.glob('/content/enseignements/**/*.json', { import: 'default' });   // un fichier séparé par enseignement
 const dossier = (d) => Object.entries(fichiers).filter(([k]) => k.startsWith(`/content/${d}/`)).map(([, v]) => v);
 
@@ -47,8 +47,6 @@ export function veilleDuMoment(d = new Date()) {
   const h = d.getHours(); const k = h >= 3 && h < 11 ? 'aube' : h >= 11 && h < 18 ? 'midi' : 'soir';
   return VEILLES.find((v) => v.id === 'veille-' + k) || VEILLES[0];
 }
-export const QUIZ = dossier('quiz').sort((a, b) => a.theme.localeCompare(b.theme, 'fr'));
-export const QUI_SUIS_JE = fichiers['/content/jeux/qui-suis-je.json']?.personnages ?? [];
 export const DEFIS = dossier('defis').sort(parOrdre);
 export const FORMATION = fichiers['/content/series/former-le-disciple.json'];
 export const NIVEAUX = fichiers['/content/series/niveaux.json']?.niveaux ?? [];
@@ -79,7 +77,6 @@ export const ACCOMPAGNEMENT = fichiers['/content/series/accompagnement.json'];
 const corpsAccompagnement = import.meta.glob('/content/accompagnement/*.json', { import: 'default' });   // fiches d'accompagnement, chargées à l'ouverture
 export const chargerFiche = (id) => corpsAccompagnement[`/content/accompagnement/${id}.json`]?.() ?? Promise.reject(new Error('introuvable'));
 export const NIVEAUX_CHEMIN = fichiers['/content/jeux/chemin-de-la-foi.json']?.niveaux ?? [];
-export const HISTOIRES = fichiers['/content/jeux/remets-dans-l-ordre.json']?.histoires ?? [];
 
 // Catalogue de tous les contenus qui ont un audio : id -> piste prête pour le lecteur.
 const TYPES = { enseignements: 'Enseignement', meditations: 'Méditation', prieres: 'Prière', dialogues: 'Dialogue', evangelisation: 'Évangélisation', 'nouveau-converti': 'Nouveau converti' };

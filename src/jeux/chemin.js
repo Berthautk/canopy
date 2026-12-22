@@ -1,5 +1,5 @@
 // « Le Chemin de la foi » : progression par niveaux (étoiles, points, rangs), gardée sur le téléphone.
-import { get, set } from 'idb-keyval';
+import { get } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 import { aujourdhui } from './hasard.js';
 
@@ -40,33 +40,4 @@ export function serie(jours = chemin.valeur.jours) {
   return n;
 }
 
-// Fin d'un niveau : garde le meilleur nombre d'étoiles, ajoute les points. Renvoie ce qui a changé.
-export async function terminerNiveau(id, etoiles, xpGagne, combo) {
-  const avant = chemin.valeur, rAvant = rang(avant.xp);
-  const meilleur = Math.max(avant.etoiles[id] || 0, etoiles);
-  const s = { ...avant, xp: avant.xp + xpGagne, meilleurCombo: Math.max(avant.meilleurCombo, combo),
-    etoiles: etoiles > 0 ? { ...avant.etoiles, [id]: meilleur } : avant.etoiles,
-    jours: avant.jours.includes(aujourdhui()) ? avant.jours : [...avant.jours.slice(-60), aujourdhui()] };
-  chemin.valeur = s; try { await set(CLE, s); } catch {}
-  const rApres = rang(s.xp);
-  return { nouveauRang: rApres.i > rAvant.i ? rApres : null, record: etoiles > (avant.etoiles[id] || 0) && (avant.etoiles[id] || 0) > 0 };
-}
 export const totalEtoiles = (e = chemin.valeur.etoiles) => Object.values(e).reduce((a, b) => a + b, 0);
-
-// Petits sons générés (aucun fichier), désactivables.
-let ctx = null;
-export const sonsActifs = () => { try { return localStorage.getItem('yeshaya:sons') !== 'non'; } catch { return true; } };
-export const basculerSons = () => { try { localStorage.setItem('yeshaya:sons', sonsActifs() ? 'non' : 'oui'); } catch {} };
-export function son(type) {
-  if (!sonsActifs()) return;
-  try {
-    ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
-    const notes = { juste: [660, 880], faux: [220, 160], niveau: [523, 659, 784, 1046], rang: [392, 523, 659, 784, 1046] }[type] || [440];
-    notes.forEach((f, i) => {
-      const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + i * 0.12;
-      o.type = type === 'faux' ? 'triangle' : 'sine'; o.frequency.value = f;
-      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.18, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.22);
-      o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.25);
-    });
-  } catch {}
-}

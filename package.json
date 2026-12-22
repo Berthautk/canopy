@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node tools/generer-politique.mjs && node tools/generer-liste-assets.mjs && vite build",
+    "build": "node tools/generer-politique.mjs && node tools/generer-liste-assets.mjs && node tools/generer-jeux.mjs && vite build",
     "preview": "vite preview",
     "securite": "node tools/securite/t-suivi.mjs && node tools/securite/t-divers.mjs && node tools/securite/t-presence.mjs && node tools/securite/t-admin.mjs",
     "veilles": "node tools/veilles/test.mjs && node tools/veilles/test-serie.mjs && node tools/veilles/test-ado.mjs && node tools/veilles/test-ensemble.mjs && node tools/veilles/test-jeune.mjs && node tools/veilles/test-nuit.mjs && node tools/veilles/test-variete.mjs"
