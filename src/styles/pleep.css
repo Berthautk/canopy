@@ -117,3 +117,7 @@
 .onglet[aria-current='page'] .onglet__lib, .onglet--plus[aria-expanded='true'] .onglet__lib { display: block; font-size: .92rem; }
 .onglet[aria-current='page'] .onglet__ic, .onglet--plus[aria-expanded='true'] .onglet__ic { background: #fff; box-shadow: none; }
 .sous-barre { margin-bottom: 8px; border-radius: 20px; border-bottom: 1px solid var(--bord); }
+
+/* Programme du nouveau converti (sur l'accueil) : même titre et mêmes coins */
+.pl .pgm { border-radius: 26px; }
+.pl .pgm h2 { font-family: var(--police-pl); font-weight: 700; font-size: 1.35rem; letter-spacing: -.02em; }
