@@ -117,7 +117,7 @@ const parler=t=>{try{if(muet)return;speechSynthesis.cancel();const u=new SpeechS
 function relever(){S.rel++;S.ph='releve';S.t=0;S.tx=0;$('fen').hidden=true;$('hud').hidden=true;parler("Jésus vient. Il te tend la main. Il te relève et te donne une vie nouvelle.");for(const o of objs)if(o.g.position.z>-48){sc.remove(o.g);o.f=1}objs=objs.filter(o=>!o.f);[0,4,7,12,16,19].forEach((n,i)=>note(hz(n-12),1.4,.1,'sine',i*.2))}
 const et5=p=>`<svg viewBox="0 0 24 24"><path d="M12 1.8l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.4l-6.4 3.7 1.6-7.1L1.8 9.2 9 8.4z" fill="${p?'#F2B93B':'rgba(255,255,255,.18)'}"/></svg>`;
 function gagner(){S.ph='fin';$('hud').hidden=true;const a=[true,S.rel===0,S.lum>=S.tot*.6];ecr('relais',null);if(et+1>max){max=et+1;ecr('max',max)}[0,4,7,12,7,12,16].forEach((n,i)=>note(hz(n),.35,.16,'triangle',i*.11));vib([60,60,60]);eclat(0,2,-2,60,9);
- const e=e0(),n=EP(et+1);setTimeout(()=>fen(`<div id="no">${a.map(et5).join('')}</div><h2>${e.n} : étape réussie</h2><p>${S.lum} lumières ramassées${a[1]?', sans tomber':''}</p>${vers(...e.v)}${et===6?"<p><b>Tu as couru de l'enfance jusqu'à la nuit. La course continue, et elle n'a plus de dernière étape.</b></p>":''}<button class="g" data-a="suite">Étape ${et+2} : ${n.n}</button><button class="s" data-a="re">Recommencer cette étape</button><button class="s" data-a="menu">Menu</button>`),900)}
+ const e=e0(),n=EP(et+1);setTimeout(()=>fen(`<div id="no">${a.map(et5).join('')}</div><h2>${e.n} : étape réussie</h2><p>${S.lum} lumières ramassées${a[1]?', sans tomber':''}</p>${vers(...e.v)}${et===6?"<p><b>Tu as couru de l'enfance jusqu'à la nuit. La course continue, et elle n'a plus de dernière étape.</b></p>":''}<button class="g" data-a="suite">Étape ${et+2} : ${n.n}</button><button class="s" data-a="re">Recommencer cette étape</button><button class="s" data-a="menu">Menu</button>`),2700)}
 function menu(){try{speechSynthesis.cancel()}catch{}S={ph:'menu'};vider();$('hud').hidden=$('fen').hidden=true;$('menu').hidden=false;$('et').innerHTML=Array.from({length:7},(_,k)=>k+Math.max(0,Math.min(et-3,max-5))).map(i=>[EP(i),i]).map(([e,i])=>`<button data-e="${i}" aria-label="Étape ${i+1} : ${e.n}" aria-pressed="${i===et}" ${i>max?'disabled':''}>${i+1}</button>`).join('');$('nom').textContent=`Étape ${et+1} : ${e0().n}, ${KM(et)} km`;{const g=garde();$('go').textContent=g?`Reprendre à ${g.d*ECH} km`:'Courir';$('deb').hidden=!g}document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===genre));document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===niv));$('son').textContent=muet?'Son : non':'Son : oui';monde()}
 const pause=()=>{if(S.ph!=='course'&&S.ph!=='compte')return;S.ph='pause';fen('<h2>Pause</h2><button class="g" data-a="cont">Continuer</button><button class="s" data-a="menu">Quitter la course</button>')};
 const reprise=()=>{$('fen').hidden=true;$('hud').hidden=false;S.ph='compte';S.c=3.2;S.n=0};
@@ -139,7 +139,7 @@ function avancer(dt){const s=S;let v=0;
   if(s.t>=5&&!s.ec){s.ec=1;eclat(s.x,1.3,0,40,8);[0,4,7,12].forEach(n=>note(hz(n),1.2,.1,'sine'));vib(60)}
   if(s.t>6.2){s.ec=0;s.force=100;s.inv=2.5;s.proch=Math.max(s.proch,s.d+16);if(s.rel%2===0){const i=lire('msg',0),q=MSG[i%MSG.length];ecr('msg',i+1);s.ph='lecon';fen(`<h2>${q[0]}</h2><p>${q[1]}</p>${vers(q[2],q[3])}<button class="g" data-a="cont">J'ai compris, je continue</button>`);parler(q[0]+'. '+q[1]+' '+q[2])}else reprise()}}
  if(s.ph==='chute'){s.t+=dt;if(s.t>1)mort()}
- if(s.ph==='fin')v=5;
+ if(s.ph==='fin'){s.tf=(s.tf||0)+dt;v=Math.max(0,5-s.tf*7)}
  if(s.ph==='course'){const b=BUT(et);v=s.vit=NV[niv][0]+Math.min(et,9)*.7+Math.min(2,Math.max(0,et-9)*.06)+Math.min(1,s.d/b)*NV[niv][1];s.d+=v*dt;rythme(dt);
   s.force-=dt*(NV[niv][5]+Math.min(et,9)*.25);s.inv-=dt;if((s.ct-=dt)<0)s.combo=0;for(const k in s.p)if((s.p[k]-=dt)<=0)delete s.p[k];
   s.gl-=dt;s.att-=dt;if(s.y>0||s.vy>0){s.vy-=28*dt;s.y+=s.vy*dt;if(s.y<=0){s.y=0;s.vy=0;if(s.att>0)sauter()}}
@@ -159,15 +159,17 @@ function avancer(dt){const s=S;let v=0;
 function scene(s,ph){const on=ph==='releve'&&s.t<5.25;JS.visible=on;if(!on)return;const t=s.t,x=s.x||0,f=(a,b)=>{const k=cl((t-a)/(b-a),0,1);return k*k*(3-2*k)};
  const d=f(0,2),p=f(2.1,2.9)-f(3.5,4.4),e=f(4.5,5.25);JS.position.set(x,9*(1-d),-2.75+e*2.9);jz.cp.visible=e<.12;jz.h.scale.setScalar(e<.12?1:1.25-e*.8);jz.cp.rotation.x=p*.55;jz.te.rotation.x=p*.1+.12;
  jz.bd.rotation.x=-.25-1.05*f(1.9,2.8)+.1*f(3.5,4.4);jz.bg.rotation.x=-.25-.95*f(1.9,2.8);jz.bg.rotation.z=-.35*(1-f(1.9,2.8));jz.bd.rotation.z=.35*(1-f(1.9,2.8));jz.h.material.opacity=.85+Math.sin(T*3)*.1}
-function dessiner(dt){const s=S,ph=s.ph,co=ph==='course'||ph==='fin',y=s.y||0,a=T*(ph==='course'?s.vit*.95:10);
+function dessiner(dt){const s=S,ph=s.ph,co=ph==='course'||(ph==='fin'&&(s.tf||0)<.7),y=s.y||0,a=T*(ph==='course'?s.vit*.95:10);
  J.position.set(s.x||0,y,0);omb.position.set(s.x||0,.05,0);omb.scale.setScalar(.62*(1-y*.2));
  const w=co&&y<=0?Math.sin(a):0,g=s.gl>0&&co,{tr,te,bg,bd,jg,jd}=mem,L=(o,k,v)=>o.rotation[k]+=(v-o.rotation[k])*Math.min(1,dt*22);
- L(jg,'x',g?1.35:y>0?.9:w*1.05);L(jd,'x',g?1.2:y>0?-.6:-w*1.05);L(bg,'x',g?-2.6:y>0?-2.2:-w*1.1);L(bd,'x',g?-2.6:y>0?-2.2:w*1.1);
+ const pg=ph==='menu'||(ph==='fin'&&!co)||(ph==='releve'&&s.t>.7&&(s.t<3.5||s.t>=5)),kq=Math.min(1,dt*9);/* pg : un geste tient tout le corps */
+ if(!pg){L(jg,'x',g?1.35:y>0?.9:w*1.05);L(jd,'x',g?1.2:y>0?-.6:-w*1.05);L(bg,'x',g?-2.6:y>0?-2.2:-w*1.1);L(bd,'x',g?-2.6:y>0?-2.2:w*1.1);
+ if(!co||y>0||g)GENS.geste(mem,'repos',0,kq);else GENS.foulee(mem,a,1,Math.min(1,dt*22))}
  let bx=g?1.1:co?-.12:0,by=g?-.1:co?Math.abs(Math.cos(a))*.1:0;
- if(ph==='chute'||ph==='mort'||(ph==='pause'&&s.mot&&s.t<1)){bx=-1.5;by=.3}if(ph==='releve'){const k=cl((s.t-3.3)/1.2,0,1),q=k*k*(3-2*k);bx=-1.5*(1-q);by=.3*(1-q);if(s.t>2.6&&s.t<5)bd.rotation.set(-2.9+q*1.2,0,0);if(s.t>=5)bd.rotation.x=bg.rotation.x=-2.8}
+ if(ph==='chute'||ph==='mort'||(ph==='pause'&&s.mot&&s.t<1)){bx=-1.5;by=.3}if(ph==='releve'){/* il se met à genoux et prie, lève la main vers Jésus, puis il est relevé */const t=s.t,h=cl((t-.5)/.7,0,1);bx=-1.5*(1-h);by=.3*(1-h);if(t>.7&&t<2.5)GENS.geste(mem,'prier',T,kq);else if(t>=2.5&&t<3.5){GENS.geste(mem,'prier',T,kq);GENS.main(mem,bd,.16,1.85,.5,Math.min(1,dt*16));te.rotation.x=.3}else if(t>=3.5&&t<5){GENS.main(mem,bd,.16,1.6,.55,.7);te.rotation.x*=1-kq}else if(t>=5)GENS.geste(mem,'applaudir',T,kq)}
  scene(s,ph);
  L(corps,'x',bx);corps.position.y+=(by-corps.position.y)*Math.min(1,dt*16);L(corps,'z',s.v!=null?cl(((s.x||0)-(s.v-1)*VO)*.16,-.35,.35):0);
- L(J,'y',ph==='menu'?Math.PI-.25:0);if(ph==='menu')bd.rotation.set(0,0,2.5+Math.sin(T*7)*.3);else bd.rotation.z=0;if(ph==='compte')te.rotation.y=Math.sin(T*2)*.25;else te.rotation.y=0;
+ if(ph!=='fin')L(J,'y',ph==='menu'?Math.PI-.25:0);if(ph==='menu')GENS.geste(mem,'saluer',T,kq);else if(ph==='fin'&&!co){GENS.geste(mem,'applaudir',T,kq);J.rotation.y+=(Math.PI-.25-J.rotation.y)*kq}else if(ph!=='releve'){bg.rotation.z=bd.rotation.z=0;te.rotation.x*=1-kq}if(ph==='compte')te.rotation.y=Math.sin(T*2)*.25;else te.rotation.y=0;
  bulle.visible=!!s.p?.priere||(s.inv>0&&ph==='course');bulle.material.opacity=.2+Math.sin(T*6)*.07;
  const lr=ph==='releve'?Math.min(1,s.t*1.6,(6-s.t)*1.5):0;rayon.visible=lr>0;rayon.material.opacity=lr*.07;rayon.scale.set(.62,1,.62);rayon.position.z=ph==='releve'?-1.7:0;rayon.position.x=s.x||0;if(lr>0&&R()<.5)eclat((s.x||0)+R()*2-1,R()*4,0,1,2);
  for(let i=0;i<NP;i++){const q=pvs[i];if(!q)continue;q[3]-=dt;if(q[3]<0){pp[i*3+1]=-99;pvs[i]=0;continue}q[1]-=9*dt;for(let k=0;k<3;k++)pp[i*3+k]+=q[k]*dt}pgG.attributes.position.needsUpdate=true;
