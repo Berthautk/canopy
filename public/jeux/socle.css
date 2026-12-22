@@ -36,3 +36,8 @@ blockquote{margin:0;font:500 clamp(18px,5vw,23px)/1.5 var(--t)}cite{font-style:n
 .scene{background:linear-gradient(transparent 62vw,rgba(12,17,33,.72) 92vw,#0c1121 124vw),var(--sc) 50% 0/100% auto no-repeat #0c1121}
 @media(orientation:portrait) and (max-height:700px){.scene{background:linear-gradient(transparent 12%,rgba(12,17,33,.8) 36%,rgba(12,17,33,.94) 52%,#0c1121 68%),var(--sc) 50% 0/100% auto no-repeat #0c1121;gap:8px}.scene blockquote{font-size:16px;line-height:1.35}.scene h2{font-size:24px}.scene .g{min-height:52px}}
 @media(orientation:landscape) and (max-height:560px){.scene{background:linear-gradient(90deg,transparent 22vw,#0c1121 43vw),var(--sc) 0 18%/43vw auto no-repeat #0c1121;padding-left:45vw;gap:7px;padding-top:10px;padding-bottom:10px}.scene blockquote{font-size:15px;line-height:1.35}.scene h2{font-size:22px}.scene>:first-child{display:none}.scene>:nth-child(2){margin-top:auto}}
+/* accueil de l'arche : Noé et les animaux en haut, l'arc-en-ciel à compléter, puis les jeux */
+.noe h1{text-shadow:0 2px 4px rgba(12,17,33,.95),0 0 18px rgba(12,17,33,.9)}
+.noe{background:linear-gradient(rgba(12,17,33,.62),transparent 26vw),linear-gradient(transparent 66vw,rgba(20,48,58,.78) 98vw,#14303a 122vw),url(/jeux/scenes/arche.webp) 50% 0/100% auto no-repeat #14303a}
+.noe .ciel7{width:150px;margin:auto auto 0;padding-top:44vw;filter:drop-shadow(0 2px 8px rgba(12,17,33,.7));flex:none}
+@media(orientation:landscape) and (max-height:560px){.noe{background:linear-gradient(90deg,transparent 24vw,#14303a 43vw),url(/jeux/scenes/arche.webp) 0 30%/43vw auto no-repeat #14303a;padding-left:45vw}.noe .ciel7{padding-top:0;width:96px}}

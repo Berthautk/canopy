@@ -82,9 +82,14 @@ const V=new THREE.Vector3();
 // une jarre qui bouge : sa place à l'instant t (la visée s'en sert pour l'attendre au bon endroit)
 const XJ=(c,t)=>c.m?c.x+Math.sin(t*(.9+Math.min(.7,(n0().k||0)*.07))+c.f)*c.m:c.x;
 // aide à la visée : près d'une jarre, le tir se cale dessus ; l'aide diminue de vallée en vallée
-function aide(){const v=vise;if(!v)return;v.c=null;v.y1=v.y0;v.p1=v.p;if(ty()||v.p<=.12)return;const la=Math.max(.35,1-.09*(n0().k||0));let m=1;
- for(const c of cib){if(c.ko)continue;const Z=c.g.position.z-O.z;let X=c.g.position.x,b=[9];for(let n=0;n<2;n++){const y=Math.atan2(X-O.x,-Z);b=[9];for(let p=.13;p<=1;p+=.015){const w=vit(y,p),t=Z/w.z,e=Math.abs(O.y+w.y*t-GR*t*t/2-c.h);if(e<b[0])b=[e,y,p,t]}X=XJ(c,T+b[3])}
-  if(b[0]>.4)continue;const d=Math.hypot((v.y0-b[1])/(.075*la),(v.p-b[2])/(.17*la));if(d<m){m=d;v.c=c;v.y1=b[1];v.p1=b[2];v.t=b[3]}}}
+const pasF=(o,dt)=>{const n=n0(),b=ty()===2;o.w+=dt;if((o.rec-=dt)>0)o.z=Math.max(-36,o.z-9*dt);else o.z+=n.vit*(1-fa()*.09)*(b&&Math.sin(o.w*1.1)>.35?2:1)*dt;const x=Math.sin(o.w*(b?1.35:1.05))*cl(-o.z*.2,1.6,4.2),vx=x-o.x;o.x+=vx*Math.min(1,dt*3);return vx};
+// où sera la cible dans t secondes : [x, hauteur à viser, z]
+const futur=(c,t)=>{const p=c.g.position;if(c.t==='jarre')return[XJ(c,T+t),c.h,p.z];
+ if(c.t==='gol'){const q=Math.min(8,n0().k||0);return[Math.sin((c.w+t)*(.62+q*.05))*3.2,4.72,p.z+(.42+q*.05)*(1-fa()*.09)*t+.4]}
+ const o={x:p.x,z:p.z,w:c.w,rec:c.rec||0};for(let i=Math.round(t*40);i--;)pasF(o,1/40);return[o.x,ty()===2?2.05:1.8,o.z+1.2]};
+function aide(){const v=vise;if(!v)return;v.c=null;v.y1=v.y0;v.p1=v.p;if(v.p<=.12)return;const la=ty()?Math.max(.5,1.25-.09*(n0().k||0)):Math.max(.35,1-.09*(n0().k||0));let m=1;
+ for(const c of cib){if(c.ko||c.fuit||c.fixe)continue;let b=[9,0,0,0],vu;for(let n=0;n<4;n++){const[X,Y,ZZ]=futur(c,b[3]),Z=ZZ-O.z,y=Math.atan2(X-O.x,-Z);b=[9];for(let p=.13;p<=1;p+=.0125){const w=vit(y,p),t=Z/w.z,e=Math.abs(O.y+w.y*t-GR*t*t/2-Y);if(e<b[0])b=[e,y,p,t]}vu??=b}
+  if(b[0]>.4)continue;const ec=q=>Math.hypot((v.y0-q[1])/(.075*la),(v.p-q[2])/(.17*la)),d=Math.min(ec(b),ec(vu));if(d<m){m=d;v.c=c;v.y1=b[1];v.p1=b[2];v.t=b[3]}}}
 function touche(t){const p=t.m.position;for(const c of cib){const g=c.g.position;
  if(c.t==='jarre'&&!c.ko&&p.distanceTo(V.set(g.x,c.h,g.z))<c.r){c.ko=1;c.g.children.slice(1,4).forEach(m=>m.visible=false);eclat(p,22,6);note(900,.2,.2,'square',0,200);vib(30);const r=cib.filter(q=>!q.ko).length;dire(r?`Touché ! Encore ${r}`:'Toutes les jarres !',900);if(!r)gagner();return 1}
  if(c.t==='fauve'&&!c.fuit&&Math.hypot(p.x-g.x,(p.y-c.h)*.9,(p.z-g.z)*.6)<c.r){c.pv--;c.rec=.55;eclat(p,14);note(180,.25,.3,'square',0,90);vib(40);pierres();if(c.pv<=0){c.fuit=1;dire('Il s\'enfuit !');if(cib.every(q=>q.fuit))gagner()}return 1}
@@ -96,8 +101,8 @@ function touche(t){const p=t.m.position;for(const c of cib){const g=c.g.position
 function avancer(dt){const s=S;if(s.ph==='pause'||s.ph==='intro')return;s.rech-=dt;s.lance-=dt;s.t+=dt;
  for(const c of cib){const p=c.g.position;
   if(c.t==='jarre'&&c.m)p.x=XJ(c,T);
-  if(c.t==='fauve'){const n=n0();c.w+=dt;if(c.fuit){p.z-=13*dt;c.g.rotation.y+=(PI-c.g.rotation.y)*dt*6}
-   else if(s.ph==='jeu'){if((c.rec-=dt)>0)p.z=Math.max(-36,p.z-9*dt);else{const boost=ty()===2&&Math.sin(c.w*1.1)>.35?2:1;p.z+=n.vit*(1-fa()*.09)*boost*dt}const x=Math.sin(c.w*(ty()===2?1.35:1.05))*cl(-p.z*.2,1.6,4.2),vx=x-p.x;p.x+=vx*Math.min(1,dt*3);c.g.rotation.y=cl(vx*.35,-.7,.7);s.pres=Math.max(s.pres,p.z);if(p.z>-4.2)perdre(n.per)}}
+  if(c.t==='fauve'){const n=n0();if(c.fuit){p.z-=13*dt;c.g.rotation.y+=(PI-c.g.rotation.y)*dt*6}
+   else if(s.ph==='jeu'){const o={x:p.x,z:p.z,w:c.w,rec:c.rec||0},vx=pasF(o,dt);p.x=o.x;p.z=o.z;c.w=o.w;c.rec=o.rec;c.g.rotation.y=cl(vx*.35,-.7,.7);s.pres=Math.max(s.pres,p.z);if(p.z>-4.2)perdre(n.per)}}
   if(c.t==='gol'&&!c.fixe){if(c.ko)c.tk+=dt;else if(s.ph==='jeu'){c.w+=dt;{const q=Math.min(8,n0().k||0);p.z+=(.42+q*.05)*(1-fa()*.09)*dt;p.x=Math.sin(c.w*(.62+q*.05))*3.2;c.lv=c.w%(3.9-q*.1)>2.5-q*.16?1:0}const h=c.lv;c.b+=(h-c.b)*Math.min(1,dt*9);if(p.z>-6)perdre('Goliath est arrivé sur toi')}}}
  for(const t of tirs){for(let i=0;i<4&&!t.f;i++){const h=dt/4;t.v.y-=GR*h;t.m.position.addScaledVector(t.v,h);if(s.ph==='jeu'&&touche(t))t.f=1;if(t.m.position.y<.1){eclat(t.m.position,5,3);t.f=1}}t.m.rotation.x+=dt*12;if((t.t+=dt)>4)t.f=1;if(t.f)sc.remove(t.m)}tirs=tirs.filter(t=>!t.f);
  if(s.ph==='jeu'&&s.pi<=0&&!tirs.length)perdre(ty()?n0().per:'Il reste des jarres')}
@@ -108,7 +113,8 @@ function dessiner(dt){const s=S,j=s.ph==='jeu',v=vise&&j;
  {const on=!!v&&vise.p>.12;if(on)aide();const q=on&&vit(vise.y1,vise.p1),tf=on&&(vise.c?vise.t:(q.y+Math.sqrt(q.y*q.y+2*GR*O.y))/GR),or=on&&vise.c;
  dots.forEach((m,i)=>{const t=(i+1)*(ty()===3?.052:.066);m.visible=on&&t<tf;if(!m.visible)return;m.material.color.set(or?'#ffd24a':'#fff');m.scale.setScalar(or?.13:.1);m.position.set(O.x+q.x*t,O.y+q.y*t-GR*t*t/2,O.z+q.z*t)});
  // le cercle : doré autour de la jarre visée, blanc à l'endroit où la pierre va tomber
- mir.visible=on&&!(ty()===3&&!or);if(on){mir.material.color.set(or?'#ffd24a':'#fff');if(or){mir.position.set(XJ(vise.c,T),vise.c.h,vise.c.g.position.z+.45);mir.rotation.x=0;mir.scale.setScalar(.78+Math.sin(T*9)*.05)}else{mir.position.set(O.x+q.x*tf,.08,O.z+q.z*tf);mir.rotation.x=PI/2;mir.scale.setScalar(.6)}}}
+ mir.visible=on&&!(ty()===3&&!or);if(on){mir.material.color.set(or?'#ffd24a':'#fff');if(or){const c=vise.c,p=c.g.position;if(c.t==='jarre')mir.position.set(p.x,c.h,p.z+.45);else if(c.t==='gol')mir.position.set(p.x,4.78,p.z+.6);else{c.g.z.t.getWorldPosition(mir.position);mir.position.z+=.5}
+  if(c.t==='gol'&&c.b>.3)mir.material.color.set('#ff6a4a');mir.rotation.x=0;mir.scale.setScalar((c.t==='jarre'?.78:c.t==='gol'?.62:1)+Math.sin(T*9)*.05)}else{mir.position.set(O.x+q.x*tf,.08,O.z+q.z*tf);mir.rotation.x=PI/2;mir.scale.setScalar(.6)}}}
  for(const c of cib){const z=c.g.z;if(c.t==='fauve'){const a=T*(c.fuit?16:ty()===2?9:11);z.p.forEach((q,i)=>q.rotation.x=Math.sin(a+(i%3?PI:0))*.7);z.c.position.y=Math.abs(Math.sin(a))*.12;z.c.rotation.x=c.rec>0?-.45:0;z.t.rotation.y=Math.sin(T*3)*.15}
   if(c.t==='gol'){const m=c.fixe||c.ko?0:Math.sin(T*4)*.45;z.jg.rotation.x=m;z.jd.rotation.x=-m;z.bd.rotation.x=-.3;const b=c.b;z.bg.rotation.set(-.5-b*1.55,0,-b*.42);z.b.rotation.x=.5+b*1.55;z.an.visible=!c.ko&&b<.3&&s.ph!=='menu';z.an.scale.setScalar(.22+Math.sin(T*7)*.04);z.t.rotation.y=Math.sin(T*1.3)*.12;if(c.ko){const k=cl((c.tk-.35)/1.1,0,1);c.g.rotation.x=k*k*PI*.5;c.g.position.y=k*.45;if(k===1&&!c.bruit){c.bruit=1;sec=calme?0:.6;note(70,.8,.5,'sine',0,30);eclat(V.set(c.g.position.x,.4,c.g.position.z+3),40,9);vib(250)}}}}
  breb.forEach((b,i)=>b.te.position.y=.98+Math.sin(T*1.5+i*2)*.08);
