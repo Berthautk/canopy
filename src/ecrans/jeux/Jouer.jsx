@@ -9,6 +9,9 @@ import { route } from '../../outils/routeur.js';
 import { ReglageYeux } from './Yeux.jsx';
 import { lireAVoixHaute } from '../../audio/voix.js';
 
+// affiches peintes : un nouveau nom de fichier, pour que les téléphones ne gardent pas l'ancienne image
+const PEINTES = { berger: 'berger-2' };
+
 // Tous les jeux sont des pages à part (public/jeux), en plein écran : [adresse, titre, description].
 const J = {
   defi: ['defi', 'Défi du jour', '10 questions, les mêmes pour tous'], montee: ['chemin', 'La Montée', 'Allume les lampes jusqu\'au sommet'], course: ['course', 'La course de la vie', 'Évite le péché, Jésus te relève'], david: ['david', 'David et Goliath', 'Cinq pierres, une fronde et la foi'],
@@ -43,7 +46,7 @@ export function VersJeu({ jeu, id }) {
 const relaisCourse = () => { try { return JSON.parse(localStorage.getItem('course3d:relais')); } catch { return null; } };
 const Affiches = ({ jeux }) => (
   <div class="grands-jeux">{jeux.map((k) => { const relais = k === 'course' && relaisCourse(), [l, t, d] = J[k], fait = k === 'defi' && chemin.valeur.etoiles['defi-' + aujourdhui()];
-    return <a class="grand-jeu" href={'#/jouer/' + l}><img src={k === 'defi' ? '/assets/photos/jouer-trophee.webp' : `/assets/jeux/affiche-${k}.webp`} alt="" loading="lazy" /><b>{t}</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : fait ? 'Relevé aujourd\'hui. Tu peux le refaire' : d}</span></a>; })}</div>
+    return <a class="grand-jeu" href={'#/jouer/' + l}><img src={k === 'defi' ? '/assets/photos/jouer-trophee.webp' : `/assets/jeux/affiche-${PEINTES[k] || k}.webp`} alt="" loading="lazy" /><b>{t}</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : fait ? 'Relevé aujourd\'hui. Tu peux le refaire' : d}</span></a>; })}</div>
 );
 
 // Rang, points et progression de « La Montée ».

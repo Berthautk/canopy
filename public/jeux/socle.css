@@ -32,3 +32,6 @@ blockquote{margin:0;font:500 clamp(18px,5vw,23px)/1.5 var(--t)}cite{font-style:n
 @media(prefers-reduced-motion:no-preference){.po{animation:po .45s cubic-bezier(.2,1.6,.4,1) both}@keyframes po{0%{transform:scale(.7);opacity:0}}.non{animation:non .32s}@keyframes non{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}#cb.on{animation:cb 1.1s}@keyframes cb{0%{transform:scale(.5);opacity:0}20%{transform:scale(1.15);opacity:1}70%{opacity:1}100%{opacity:0;transform:translateY(-24px)}}}
 @media(prefers-reduced-motion:reduce){#cb.on{opacity:1}}
 @media(max-height:640px){.ch button{min-height:46px}.pan{padding:13px 13px}h1{font-size:33px}}
+/* scène peinte en fond d'écran : le visage reste visible en haut, le texte se lit en bas */
+.scene{background:linear-gradient(transparent 34%,rgba(12,17,33,.72) 56%,rgba(12,17,33,.95) 78%),var(--sc) 50% 0/cover no-repeat #0c1121}
+@media(orientation:landscape) and (max-height:560px){.scene{background:linear-gradient(90deg,transparent 22%,rgba(12,17,33,.94) 46%),var(--sc) 0 18%/42vw auto no-repeat #0c1121;padding-left:44vw}}
