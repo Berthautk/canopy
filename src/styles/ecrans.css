@@ -1733,15 +1733,6 @@ body.sans-defilement { overflow: hidden; }
 .app--jeux .sous-barre, .app--partie .pile-bas, .app--partie .entete__ligne, .app--partie .entete .bandeau-installer { display: none; }
 .app--partie .entete { padding-top: env(safe-area-inset-top, 0px); }
 body:has(.app--partie) { --barre-h: 0px !important; }
-.jeu-suite { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px; border-radius: 18px; background: var(--bleu-nuit); color: #fff; box-shadow: var(--ombre); }
-.jeu-suite img, .jeu-suite__ic { width: 62px; height: 62px; flex: none; border-radius: 14px; object-fit: cover; }
-.jeu-suite__ic { display: grid; place-items: center; background: var(--surface-2); color: var(--or-fonce); }
-.jeu-suite small { display: block; font: 600 .82rem var(--police-titre); color: #E3C47A; }
-.jeu-suite b { display: block; font: 700 1.05rem/1.25 var(--police-titre); }
-.jeu-suite .ligne__corps > span { font-size: .85rem; opacity: .9; }
-.jeu-suite em { flex: none; font: 700 .92rem var(--police-titre); background: var(--or); color: var(--bleu-nuit); border-radius: 22px; padding: 11px 15px; }
-.jeu-suite--claire { background: var(--surface); color: var(--titre); border: 1px solid var(--bord); }
-.jeu-suite--claire small { color: var(--or-fonce); }
 .grands-jeux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .grand-jeu { color: var(--titre); display: grid; align-content: start; gap: 3px; }
 .grand-jeu img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; display: block; margin-bottom: 6px; box-shadow: var(--ombre); }

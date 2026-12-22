@@ -1,7 +1,6 @@
 import { useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
-import { NIVEAUX_CHEMIN } from '../../donnees/contenu.js';
 import { chemin, rang, serie, totalEtoiles } from '../../jeux/chemin.js';
 import { stats, BADGES } from '../../jeux/stats.js';
 import { aujourdhui } from '../../jeux/hasard.js';
@@ -12,16 +11,15 @@ import { lireAVoixHaute } from '../../audio/voix.js';
 
 // Tous les jeux sont des pages à part (public/jeux), en plein écran : [adresse, titre, description].
 const J = {
-  montee: ['chemin', 'La Montée', 'Allume les lampes jusqu\'au sommet'], course: ['course', 'La course de la vie', 'Évite le péché, Jésus te relève'], david: ['david', 'David et Goliath', 'Cinq pierres, une fronde et la foi'],
+  defi: ['defi', 'Défi du jour', '10 questions, les mêmes pour tous'], montee: ['chemin', 'La Montée', 'Allume les lampes jusqu\'au sommet'], course: ['course', 'La course de la vie', 'Évite le péché, Jésus te relève'], david: ['david', 'David et Goliath', 'Cinq pierres, une fronde et la foi'],
   tempete: ['tempete', 'Paul dans la tempête', 'Tiens la barre jusqu\'à l\'île'], voyages: ['pelerin', 'Les voyages de Paul', 'Retrouve les villes sur la vraie carte'], parole: ['parole', 'La Parole cachée', 'Relie les lettres, retrouve le verset'],
   lanternes: ['complete', 'Les lanternes', 'Rends au verset son mot perdu'], grave: ['memoriser', 'Gravé dans mon cœur', 'Apprends un verset par cœur'], fil: ['ordre', 'Le fil de l\'histoire', 'Remets les scènes dans l\'ordre'],
   mystere: ['qui-suis-je', 'Le témoin mystère', '39 témoins à découvrir'], duel: ['duel', 'Face-à-face', 'Deux joueurs, un seul téléphone'], tribunal: ['tribunal', 'Le Tribunal de la Parole', 'De 3 à 8 joueurs, un imposteur'], arche: ['petits', 'L\'arche de Noé', 'Lettres, chiffres et animaux'],
 };
-const RAYONS = [['Les aventures', ['course', 'david', 'tempete', 'voyages']], ['La Parole dans mon cœur', ['parole', 'lanternes', 'grave', 'fil']], ['En famille et entre amis', ['mystere', 'duel', 'tribunal', 'arche']]];
 export const BLOCS = [
   { id: 'petits', photo: 'jouer-enfants-chantent', titre: 'Petits enfants', age: '2 à 6 ans', lien: 'jouer/petits' },
-  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', jeux: ['course', 'david', 'tempete', 'mystere', 'fil', 'grave'] },
-  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', jeux: ['montee', 'voyages', 'parole', 'lanternes', 'grave', 'mystere', 'tempete', 'course', 'david'] },
+  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', jeux: ['course', 'david', 'tempete', 'voyages', 'mystere', 'fil', 'lanternes', 'grave'] },
+  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', jeux: ['montee', 'defi', 'parole', 'lanternes', 'grave', 'voyages', 'mystere', 'fil', 'tempete', 'course', 'david'] },
   { id: 'groupe', photo: 'jouer-pere-fille', titre: 'En groupe', age: 'en famille, entre amis', jeux: ['tribunal', 'duel'] },
 ];
 export const TITRES_JEUX = Object.fromEntries(Object.values(J).map(([l, t]) => [l, t]));
@@ -43,8 +41,8 @@ export function VersJeu({ jeu, id }) {
 
 const relaisCourse = () => { try { return JSON.parse(localStorage.getItem('course3d:relais')); } catch { return null; } };
 const Affiches = ({ jeux }) => (
-  <div class="grands-jeux">{jeux.map((k) => { const relais = k === 'course' && relaisCourse(), [l, t, d] = J[k];
-    return <a class="grand-jeu" href={'#/jouer/' + l}><img src={`/assets/jeux/affiche-${k}.webp`} alt="" loading="lazy" /><b>{t}</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : d}</span></a>; })}</div>
+  <div class="grands-jeux">{jeux.map((k) => { const relais = k === 'course' && relaisCourse(), [l, t, d] = J[k], fait = k === 'defi' && chemin.valeur.etoiles['defi-' + aujourdhui()];
+    return <a class="grand-jeu" href={'#/jouer/' + l}><img src={k === 'defi' ? '/assets/photos/jouer-trophee.webp' : `/assets/jeux/affiche-${k}.webp`} alt="" loading="lazy" /><b>{t}</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : fait ? 'Relevé aujourd\'hui. Tu peux le refaire' : d}</span></a>; })}</div>
 );
 
 // Rang, points et progression de « La Montée ».
@@ -60,24 +58,12 @@ function CarteRang() {
   );
 }
 
-// Accueil des jeux : reprendre La Montée, le défi du jour, puis tous les jeux et les âges.
+// Accueil des jeux : seulement les blocs par âge (tous les jeux sont dedans), puis les progrès et les réglages.
 export function Jouer() {
-  const s = useSignal(stats), c = useSignal(chemin);
-  const obtenus = Object.keys(s.badges).length;
-  const k = NIVEAUX_CHEMIN.findIndex((n) => !(c.etoiles[n.id] > 0)), niveau = NIVEAUX_CHEMIN[k];
-  const defiFait = !!c.etoiles['defi-' + aujourdhui()];
+  const s = useSignal(stats), obtenus = Object.keys(s.badges).length;
   return (
     <div class="page">
       <Banniere image="/assets/photos/banniere-jeux.webp" titre="Jouer et apprendre" sous="On s'amuse et on retient la Parole." />
-      <a class="jeu-suite" href="#/jouer/chemin">
-        <img src="/assets/jeux/affiche-montee.webp" alt="" />
-        <span class="ligne__corps"><small>{k === 0 ? 'Commencer' : 'Reprendre'}</small><b>La Montée</b><span>{niveau ? `Niveau ${k + 1} sur ${NIVEAUX_CHEMIN.length} · ${niveau.titre}` : 'Les étapes sans fin'}</span></span>
-        <em>Jouer</em></a>
-      <a class="jeu-suite jeu-suite--claire" href="#/jouer/defi">
-        <span class="jeu-suite__ic"><Icone nom="trophee" taille={30} /></span>
-        <span class="ligne__corps"><small>Aujourd'hui</small><b>Défi du jour</b><span>{defiFait ? 'Relevé ! Tu peux le refaire' : '10 questions nouvelles'}</span></span>
-        <em>Jouer</em></a>
-      {RAYONS.map(([t, l]) => <><h2 class="titre-section">{t}</h2><Affiches jeux={l} /></>)}
       <h2 class="titre-section">Choisis ton âge</h2>
       <nav class="tuiles" aria-label="Choisis ton âge">
         {BLOCS.map((b) => (

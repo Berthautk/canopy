@@ -76,7 +76,6 @@ export const chargerOrizon = (nom) => corpsOrizon[`/content/orizon/${nom}.json`]
 export const ACCOMPAGNEMENT = fichiers['/content/series/accompagnement.json'];
 const corpsAccompagnement = import.meta.glob('/content/accompagnement/*.json', { import: 'default' });   // fiches d'accompagnement, chargées à l'ouverture
 export const chargerFiche = (id) => corpsAccompagnement[`/content/accompagnement/${id}.json`]?.() ?? Promise.reject(new Error('introuvable'));
-export const NIVEAUX_CHEMIN = fichiers['/content/jeux/chemin-de-la-foi.json']?.niveaux ?? [];
 
 // Catalogue de tous les contenus qui ont un audio : id -> piste prête pour le lecteur.
 const TYPES = { enseignements: 'Enseignement', meditations: 'Méditation', prieres: 'Prière', dialogues: 'Dialogue', evangelisation: 'Évangélisation', 'nouveau-converti': 'Nouveau converti' };
