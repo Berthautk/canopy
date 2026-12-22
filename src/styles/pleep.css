@@ -204,3 +204,20 @@
 .app { overflow-x: clip; }
 .pgm .bouton { height: auto; padding-block: 10px; }
 :root[data-theme='sombre'] .cite { background: #182740; border-color: #2A3C5C; }
+/* liens et encadrés : bleu nuit et or ; le vert ne sert plus qu'à dire « fait » ou « juste » */
+.lien, .ref-inline, .plan2__lire, .plan2__ecoute, .plan2__retour, .plan-tete__pct, .indice__ref, .quiz__joueur, .guide-phase svg, .objectifs svg, .principes svg { color: var(--mq-vert); }
+.engagement:nth-child(even) .engagement__icone { background: var(--bleu-nuit-2); }
+.reprendre__icone, .jouer-carte, .lecture-jour__date span { background: var(--bleu-nuit); }
+.jouer-carte__fleche { color: var(--bleu-nuit); }
+.progression span { background: var(--or); }
+.ps-verset, .cite, .en-verset, .en-decision, .lecteur__objectifs { background: #F3EEE2; border-color: #E6DDCB; color: var(--titre); }
+:root[data-theme='sombre'] :is(.ps-verset, .cite, .en-verset, .en-decision, .lecteur__objectifs) { background: #182740; border-color: #2A3C5C; }
+.page > p:first-child { padding-top: 14px; }
+.apropos__nom h2 { font-family: var(--police-logo); }
+.segments:not(.segments--mini) button { letter-spacing: -.01em; }
+.segments:not(.segments--mini):has(> :nth-child(4)) { grid-auto-flow: row; grid-template-columns: 1fr 1fr; grid-auto-columns: auto; }
+.duel__joueur:not(form *) { display: flex; align-items: center; gap: 12px; padding: 12px; }
+.tribunal-tete ~ .liste .duel__num { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--or); color: var(--pl-encre); font: 700 1rem var(--police-titre); }
+.mq-liste__ic, :root[data-theme='sombre'] .mq-liste__ic { color: var(--mq-vert); }
+:root[data-theme='sombre'] :is(.lien, .ref-inline, .chiffre b, .en-decision small, .en-suivi, .asd__plus) { color: var(--mq-vert); }
+:root[data-theme='sombre'] .en-suivi { border-color: var(--or); }
