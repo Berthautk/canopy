@@ -104,6 +104,9 @@ const SANS_PETITE_BARRE = ['accueil', 'priere', 'grandir'];
 
 // Mode « concentré » : un écran de prière ou d'enseignement en plein écran cache toute la navigation.
 export const concentre = signal(0);
+// Ouvrir le panneau « Plus » depuis une page (« Tout voir » sur l'accueil).
+const demandePlus = signal(0);
+export const ouvrirPlus = () => { demandePlus.valeur = demandePlus.valeur + 1; };
 
 // Onglet et rubrique de la page ouverte.
 const debut = (chemin, r) => chemin === r || chemin.startsWith(r + '/') || chemin.startsWith(r + '?') || (r.endsWith('-') && chemin.startsWith(r));
@@ -172,6 +175,7 @@ export function BarreOnglets({ actif }) {
   const r = useSignal(route), b = useSignal(barre), c = useSignal(concentre);
   const [etat, setEtat] = useState('ligne');   // ligne | ouvert | cache
   const [plus, setPlus] = useState(false);
+  useEffect(() => demandePlus.abonner(() => setPlus(true)), []);
   const pile = useRef(null), ligne = useRef(null), feuille = useRef(null), glisse = useRef(0);
   const onglet = RUBRIQUES[actif] ? actif : null;
   // Pendant la lecture de la Bible, la petite barre se range dans la bande du haut (menu ⋮) : le texte respire.

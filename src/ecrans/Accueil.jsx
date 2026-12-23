@@ -1,70 +1,31 @@
 import { AccueilNC } from '../composants/ProgrammeNC.jsx';
- '../composants/ProgrammeNC.jsx';
 import { Pastilles } from '../composants/Assiduite.jsx';
- '../composants/Assiduite.jsx';
 import { chargerEtats } from '../donnees/assiduite.js';
- '../donnees/assiduite.js';
 import { lireDisciples } from '../donnees/carnet.js';
- '../donnees/carnet.js';
 import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
- '../donnees/publications.js';
 import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
- '../donnees/journee.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
- 'preact/hooks';
 import MOTS from '../../content/series/mots-accueil.json';
+import MOTS_SOIR from '../../content/series/mots-accueil-soir.json';
 import { lireProgres } from '../composants/PileCartes.jsx';
- '../composants/PileCartes.jsx';
 import { activites, enCours, lienRetire } from '../donnees/activites.js';
- '../donnees/activites.js';
-import { LigneReprise } from './Fidelite.jsx';
- './Fidelite.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
- '../donnees/suivi.js';
 import { rendezVousAVenir, quand, dateDe, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
- '../donnees/rendezVous.js';
 import { Icone } from '../composants/Icone.jsx';
- '../composants/Icone.jsx';
 import { Carrousel, Diapo } from '../composants/Carrousel.jsx';
- '../composants/Carrousel.jsx';
-import { BandeauTelephone } from '../composants/BandeauTelephone.jsx';
- '../composants/BandeauTelephone.jsx';
-import { prochainParcours } from './grandir/NouveauConverti.jsx';
- './grandir/NouveauConverti.jsx';
-import { CartePlanJour } from './bible/Plan.jsx';
 import { ReprendreLecture, lectureAReprendre } from './bible/ReprendreLecture.jsx';
 import { positionLecture, lectureFermee } from '../donnees/annotations.js';
- './bible/Plan.jsx';
-import { ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../donnees/contenu.js';
- '../donnees/contenu.js';
+import { ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS } from '../donnees/contenu.js';
 import { themeDuJour, numeroDuJour, dateLongue, ficheDuJour } from '../donnees/priereDuJour.js';
- '../donnees/priereDuJour.js';
-import { orizon, jourCourant } from '../donnees/orizon.js';
- '../donnees/orizon.js';
 import { parcours } from '../donnees/priere.js';
- '../donnees/priere.js';
 import { lectures } from '../donnees/lectures.js';
- '../donnees/lectures.js';
-import { plan } from '../bible/plans.js';
- '../bible/plans.js';
 import { profil } from '../donnees/profil.js';
- '../donnees/profil.js';
-import { rythme, temps, chargerRythme, bilan, ACTIVITES } from '../donnees/rythme.js';
- '../donnees/rythme.js';
+import { ouEnEsTu, repondre, REPONSES } from '../donnees/ouEnEsTu.js';
+import { usePassage } from '../composants/Verset.jsx';
+import { ouvrirPlus } from '../composants/Navigation.jsx';
+import { aller } from '../outils/routeur.js';
 import { derniereEcoute, jouer, formatTemps, lecteur } from '../audio/lecteur.js';
- '../audio/lecteur.js';
 import { useSignal } from '../outils/signal.js';
- '../outils/signal.js';
-
-// Quatre grandes portes, une par pilier de Yeshaya : prier, lire la Parole, être enseigné, évangéliser.
-const TUILES = [
-  ['#/priere', 'prier-femme-bible-matin', 'Prier', () => { const t = themeDuJour(); return t ? `${dateLongue(numeroDuJour() || 1)} · ${t.titre}` : 'Prière du jour, nuit de prière'; }],
-  ['#/bible', 'bible-ouverte-table', 'Lire la Bible', 'Lire, écouter, méditer, même sans internet'],
-  ['#/grandir', 'grandir-groupe-manguier', 'Les enseignements', 'Pour t\'affermir, niveau après niveau'],
-  ['#/evangeliser', 'partager-conversation-boutique', 'Évangéliser', 'Parler de Jésus avec amour autour de soi'],
-];
-
-
 
 // Un enseignement par niveau (Fondations, Maturité 1 à 5), qui change chaque jour et défile toutes les 6 secondes.
 export function BanniereNiveaux() {
@@ -83,16 +44,26 @@ export function BanniereNiveaux() {
   return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
 }
 
-// Un moyen simple de joindre l'équipe : un message écrit dans l'application (aucun numéro n'est montré).
-export function EcrisNous() {
+// Sur l'accueil : un seul enseignement par jour, pris dans une série suivie si la personne en suit une, sinon dans son niveau.
+function EnseignementDuJour() {
+  const jour = Math.floor(Date.now() / 864e5), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
+  let suivies = [], niv = 'fondations';
+  try { suivies = JSON.parse(localStorage.getItem('yeshaya:series-suivies') || '[]'); niv = localStorage.getItem('yeshaya:niveau-grandir') || niv; } catch { /* stockage indisponible */ }
+  const n = NIVEAUX.find((x) => suivies.includes(x.id)) || NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
+  const liste = (n?.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
+  if (!liste.length) return null;
+  const e = liste[(jour + NIVEAUX.indexOf(n) * 7) % liste.length];
   return (
-    <a class="ecris-nous" href="#/ecrire">
-      <Icone nom="partager" taille={22} />
-      <span><b>Une question ? Un problème ?</b><small>Écris-nous un message</small></span>
-      <Icone nom="chevron" taille={20} />
-    </a>
+    <section aria-label="Enseignement du jour">
+      <Entete titre="Enseignement du jour" lien="#/grandir" suite="Tous les niveaux" />
+      <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} badge={n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min' : null} />
+    </section>
   );
 }
+
+const Entete = ({ titre, lien, suite, surClic }) => (
+  <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien ? <a href={lien}>{suite} ›</a> : surClic ? <button type="button" onClick={surClic}>{suite} ›</button> : null}</div>
+);
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
 // ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
@@ -127,14 +98,17 @@ function Salut() {
     programmer(); document.addEventListener('visibilitychange', retour);
     return () => { clearTimeout(t); document.removeEventListener('visibilitychange', retour); };
   }, []);
-  const [img, pos] = PHOTOS[jour % PHOTOS.length], f = PALETTES[jour % PALETTES.length], mot = MOTS[jour % MOTS.length];
+  const h = new Date().getHours(), soir = h >= 18 || h < 4, premiere = useSignal(ouEnEsTu) === 'question';
+  // Après midi, on ne dit plus « Commence ta journée » ni « Bonne journée ».
+  const mots = soir ? MOTS_SOIR : h >= 12 ? MOTS.filter((m) => !/^(Commence|Bonne) /.test(m)) : MOTS;
+  const [img, pos] = PHOTOS[jour % PHOTOS.length], f = PALETTES[jour % PALETTES.length], mot = premiere ? 'Yeshaya t\'aide à marcher avec Jésus, un jour à la fois.' : mots[jour % mots.length];
+  const bonjour = premiere ? 'Bienvenue' : soir ? 'Bonsoir' : h >= 12 ? 'Bon après-midi' : 'Bonjour';
   return (
     <section class={'mq-salut' + (f.clair ? ' mq-salut--clair' : '')} style={{ '--salut-fond': f.fond, '--salut-texte': f.texte, '--salut-corps': f.corps, '--salut-trait': f.trait }}>
       <img class="mq-salut__photo" src={`/assets/${img}.webp`} alt="" style={{ objectPosition: pos }} />
       <div class="mq-salut__texte">
-        <h1>Bonjour{prenom ? ' ' + prenom : ''},</h1>
+        <h1>{bonjour}{prenom ? ' ' + prenom : ''},</h1>
         <p>{mot}</p>
-        <i aria-hidden="true" />
       </div>
     </section>
   );
@@ -215,12 +189,17 @@ function MesDisciples() {
   );
 }
 
-// « Ma journée avec Dieu » : trois pas (verset, prière, leçon), un seul bouton, et la progression.
+// On retient le lien avant de cocher : sinon le bouton passe au pas suivant pendant le toucher, et on saute une étape.
+const ouvrirPas = (id, lien) => (e) => { e.preventDefault(); cocherPas(id); aller(lien.replace(/^#\//, '')); };
+
+// « Ma journée avec Dieu » : le verset écrit en entier, trois pas, et un seul bouton qui annonce le pas suivant.
+const PAS = { verset: ['Lire', 'le verset', 'lire'], meditation: ['Méditer', 'la leçon', 'méditer'], priere: ['Prier', 'le passage', 'prier'], lecon: ['Apprendre', 'ma leçon', 'apprendre'] };
 function MaJournee() {
   const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours); useSignal(ficheDuJour);
   const { pas } = pasDuJour();
   const nb = pas.filter(([id]) => faits.includes(id)).length, fini = pas.length > 0 && nb === pas.length;
   const suivant = pas.find(([id]) => !faits.includes(id));
+  const verset = pas.find(([id]) => id === 'verset');
   useEffect(() => { if (fini) noterJourneeFinie(); }, [fini]);
   return (
     <section class="mq-journee" aria-label="Ma journée avec Dieu">
@@ -229,21 +208,92 @@ function MaJournee() {
         <h2>Ma journée<br />avec Dieu <span class="mq-duree">10 min</span></h2>
         <span class="mq-prog" aria-label={nb + ' sur ' + pas.length}><b>{nb}/{pas.length}</b><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i></span>
       </div>
-      <ol class="mq-pas">
-        {pas.map(([id, lien, , titre, desc]) => (
-          <li class={faits.includes(id) ? 'mq-pas--fait' : ''}>
-            <a href={lien} onClick={() => cocherPas(id)}>
-              <span class="mq-coche" aria-hidden="true">{faits.includes(id) && <Icone nom="verifie" taille={16} />}</span>
-              <span class="mq-pas__txt"><b>{titre}</b> : {desc}</span>
+      {verset && <VersetJournee pas={verset} />}
+      <ol class="mq-trois">
+        {pas.map(([id, lien, , titre, desc], k) => { const fait = faits.includes(id), [verbe, quoi] = PAS[id]; return (
+          <li class={fait ? 'mq-trois--fait' : suivant?.[0] === id ? 'mq-trois--suivant' : ''}>
+            <a href={lien} onClick={ouvrirPas(id, lien)} aria-label={`${titre} : ${desc}${fait ? ' (fait)' : ''}`}>
+              <i aria-hidden="true">{fait ? <Icone nom="verifie" taille={16} /> : k + 1}</i><b>{verbe}</b><small>{quoi}</small>
             </a>
-          </li>))}
+          </li>); })}
       </ol>
+      {suivant && suivant[0] !== 'verset' && <p class="mq-journee__suite">{suivant[4]}</p>}
       {suivant
-        ? <a class="mq-bouton" href={suivant[1]} onClick={() => cocherPas(suivant[0])}><Icone nom="lecture" taille={22} /> {nb === 0 ? 'Commencer' : 'Continuer'}</a>
+        ? <a class="mq-bouton" href={suivant[1]} onClick={ouvrirPas(suivant[0], suivant[1])}><Icone nom="lecture" taille={22} /> {nb === 0 ? 'Commencer' : 'Continuer : ' + PAS[suivant[0]][2]}</a>
         : <p class="mq-termine"><Icone nom="verifie" taille={22} /> Journée terminée</p>}
     </section>
   );
 }
+// Le texte vient de la Bible de l'application. Sans réseau et sans Bible téléchargée, on montre seulement la référence.
+function VersetJournee({ pas: [, lien, , , ref] }) {
+  const { ref: r, versets, erreur } = usePassage(ref);
+  // L'en-tête d'un psaume (« Cantique de David. ») est rangé dans le verset 1 : il ne fait pas partie du verset à méditer.
+  const texte = versets?.map((x) => (r.code === 'PSA' && x.v === 1 ? x.texte.replace(/^(De David|Cantique|Psaume|Au chef des chantres)[^\n]*\.\n/, '') : x.texte).replace(/\n/g, ' ')).join(' ');
+  return (
+    <a class={'mq-journee__verset' + ((texte || '').length > 150 ? ' mq-journee__verset--long' : '')} href={lien} onClick={ouvrirPas('verset', lien)}>
+      {!erreur && <span>{texte ? <>«&nbsp;{texte}&nbsp;»</> : '…'}</span>}
+      <small>{ref}</small>
+    </a>
+  );
+}
+
+// ---------- « Où en es-tu avec Jésus ? » ----------
+const Ligne = ({ image, titre, texte, ...x }) => {
+  const T = x.href ? 'a' : 'button';
+  return <T class="mq-ligne" {...(x.href ? {} : { type: 'button' })} {...x}><img src={'/assets/plus/' + image + '-v3.webp'} alt="" /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></T>;
+};
+// La prochaine leçon de « Découvrir Jésus » qui n'est pas encore faite.
+const leconJesus = (p, lus) => DECOUVRIR_JESUS.find((l) => !(DJ_FONDUS[l.jour] ? lus.includes(DJ_FONDUS[l.jour]) : (p.dj || []).includes(l.jour)));
+function Question() {
+  const { lus } = useSignal(lectures), l = leconJesus(useSignal(parcours), lus) || DECOUVRIR_JESUS[0];
+  const choisir = (id, chemin) => { repondre(id); if (chemin) aller(chemin); else scrollTo({ top: 0 }); };
+  return (
+    <section class="mq-carte" aria-label="Où en es-tu avec Jésus ?">
+      <h2>Où en es-tu avec Jésus ?</h2>
+      <p>Choisis, et Yeshaya te guide. Tu pourras changer.</p>
+      <Ligne image="evangeliser" titre={REPONSES.decouvre} texte="Qui est Jésus, et pourquoi il est venu" onClick={() => choisir('decouvre', 'grandir/decouvrir-jesus/' + l.jour)} />
+      <Ligne image="accompagner" titre={REPONSES.nouveau} texte="Mes premiers pas, avec un berger ou seul" onClick={() => choisir('nouveau', 'accompagner/disciple')} />
+      <Ligne image="meditation" titre={REPONSES.marche} texte="Prier, lire et grandir chaque jour" onClick={() => choisir('marche')} />
+    </section>
+  );
+}
+// Pour la personne qui découvre Jésus : sa prochaine leçon, une à la fois.
+function DecouvrirJesus() {
+  const { lus } = useSignal(lectures), p = useSignal(parcours);
+  const l = leconJesus(p, lus), total = DECOUVRIR_JESUS.length;
+  return (
+    <section class="mq-carte" aria-label="Découvrir Jésus">
+      <h2>Découvrir Jésus</h2>
+      <p>{l ? `Leçon ${l.jour} sur ${total}` : `Tu as terminé les ${total} leçons.`}</p>
+      {l && <a class="mq-ligne" href={'#/grandir/decouvrir-jesus/' + l.jour}><img src="/assets/jesus/jesus-main-tendue.webp" alt="" /><span><b>{l.titre}</b><small>{l.jour === 1 ? 'Commencer la première leçon' : 'Continuer'}</small></span><Icone nom="chevron" taille={20} /></a>}
+      <Ligne image="accompagner" titre="J'ai donné ma vie à Jésus" texte="Commencer mes premiers pas" onClick={() => { repondre('nouveau'); aller('accompagner/disciple'); }} />
+    </section>
+  );
+}
+// Pour le nouveau converti qui n'a pas encore commencé son suivi.
+const PremiersPas = () => (
+  <section class="mq-carte" aria-label="Mes premiers pas">
+    <h2>Mes premiers pas</h2>
+    <p>Un thème par semaine, avec un berger ou seul.</p>
+    <Ligne image="accompagner" titre="Commencer mon parcours" texte="Avec le code de ton berger, ou sans code" href="#/accompagner/disciple" />
+  </section>
+);
+
+// ---------- Les six portes ----------
+const PORTES = [
+  ['evangeliser/methodes', 'evangeliser', 'Évangéliser', 'Parler de Jésus'],
+  ['priere/demander', 'demander-priere', 'Demander la prière', 'Confie ton sujet'],
+  ['priere/pour-quelqu-un', 'prier-proche', 'Prier pour un proche', 'Un jour à la fois'],
+  ['accompagner', 'accompagner', 'Accompagner', 'Un nouveau converti'],
+  ['ecouter', 'ecouter', 'Écouter', 'Sans lire'],
+  ['jouer', 'jeux', 'Jeux bibliques', 'Seul ou en famille'],
+];
+const Portes = ({ titre }) => (
+  <section aria-label={titre}>
+    <Entete titre={titre} suite="Tout voir" surClic={ouvrirPlus} />
+    <div class="mq-portes">{PORTES.map(([r, img, t, d]) => <a href={'#/' + r}><img src={`/assets/plus/${img}-v3.webp`} alt="" /><b>{t}</b><small>{d}</small></a>)}</div>
+  </section>
+);
 
 // « Reprendre » : seulement s'il y a quelque chose d'inachevé qui n'est pas déjà dans la carte du jour.
 const CLE_FERME = 'yeshaya:reprendre-ferme';
@@ -330,38 +380,11 @@ function DeLEquipe() {
   if (!ordre.length) return null;
   return (
     <section class="mq-equipe">
-      <div class="mq-equipe__entete"><h2 class="mq-titre">De l'équipe</h2><a href="#/nouveautes">Tout voir ›</a></div>
+      <Entete titre="De l'équipe" lien="#/nouveautes" suite="Tout voir" />
       <Carrousel diapos={ordre.map((p) => <CartePub p={p} />)} delai={6000} decalage={3000} etiquette="Publications de l'équipe" />
     </section>
   );
 }
-
-function DeuxAcces() {
-  return (
-    <div class="mq-duo">
-      <a class="mq-duo__accompagner" href="#/accompagner">
-        <img src="/assets/maquette/acc-duo.webp" alt="" loading="lazy" />
-        <b>Accompagner</b>
-        <Icone nom="chevron" taille={22} />
-      </a>
-      <a class="mq-duo__wa" href="#/ecrire">
-        <span class="mq-duo__wa-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" /><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-1.8-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-1.8z" /></svg></span>
-        <b>Écris-nous<br />un message</b>
-        <Icone nom="chevron" taille={22} />
-      </a>
-    </div>
-  );
-}
-
-
-const duree = (m) => (m >= 60 ? `${Math.floor(m / 60)} h ${String(Math.round(m % 60)).padStart(2, '0')}` : `${Math.round(m)} min`);
-
-
-const salutation = (prenom) => {
-  const h = new Date().getHours(), mot = h < 12 ? 'Bonjour' : h < 18 ? 'Bon après-midi' : 'Bonsoir';
-  return prenom ? `${mot}, ${prenom}` : mot;
-};
-
 
 // Rendez-vous d'accompagnement : visible par le berger et par le disciple, avec rappel.
 export function RendezVous() {
@@ -385,23 +408,34 @@ export function RendezVous() {
   );
 }
 
-// L'accueil tient en quelques blocs : un mot, une question, une grande action, la suite de ce que j'ai commencé,
-// les quatre piliers, puis ce qui change chaque jour et chaque semaine. Les chiffres détaillés sont dans « Ma fidélité » (menu).
+// L'accueil, de haut en bas : un mot, ce qui concerne la personne, sa journée avec Dieu, ce qu'elle a commencé, puis les portes et les nouvelles.
+//  - première visite : la question « Où en es-tu avec Jésus ? » ;  - découvre Jésus : sa prochaine leçon ;
+//  - nouveau converti : ses premiers pas, puis son programme et sa rencontre dès qu'il est suivi ;
+//  - berger : ses disciples, après sa propre journée avec Dieu.
 export function Accueil() {
-  const derniere = useSignal(derniereEcoute);
-  const piste = useSignal(lecteur).piste;
+  const derniere = useSignal(derniereEcoute), piste = useSignal(lecteur).piste;
+  const lien = useSignal(lienDisciple), etape = useSignal(ouEnEsTu);
   const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;
+  const question = etape === 'question' && !lien;
   return (
     <div class="page accueil mq">
       <Salut />
+      {question && <Question />}
+      {!lien && etape === 'decouvre' && <DecouvrirJesus />}
+      {!lien && etape === 'nouveau' && <PremiersPas />}
       <AccueilNC />
       <MaRencontre />
-      <MesDisciples />
       <MaJournee />
-      <BanniereNiveaux />
       <Reprendre reprendre={reprendre} />
+      <MesDisciples />
+      <Portes titre={question ? 'Découvre aussi' : 'De quoi as-tu besoin ?'} />
+      <EnseignementDuJour />
       <DeLEquipe />
-      <DeuxAcces />
+      <Ligne image="nous-ecrire" titre="Une question ? Un problème ?" texte="Écris-nous un message" href="#/ecrire" />
+      {!question && !lien && (
+        <button type="button" class="mq-changer" onClick={() => { repondre('question'); scrollTo({ top: 0, behavior: 'smooth' }); }}>
+          <span>Où en es-tu avec Jésus ?{etape ? <b> {REPONSES[etape]}</b> : null}</span><u>{etape ? 'Changer' : 'Répondre'}</u>
+        </button>)}
     </div>
   );
 }

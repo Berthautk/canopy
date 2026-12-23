@@ -6,6 +6,15 @@ import { AUDIOS } from '../../donnees/contenu.js';
 import { useSignal } from '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
 
+// Quand aucun audio n'est en cours : ce que l'application sait lire à voix haute.
+const CHOIX = [
+  ['#/bible/meditation', '/assets/plus/meditation-v3.webp', 'La méditation du jour', 'Le passage et son explication'],
+  ['#/priere/jour/aujourdhui', '/assets/plus/demander-priere-v3.webp', 'La prière du jour', 'Prier comme Paul'],
+  ['#/bible/lire', '/assets/plus/plan-bible-v3.webp', 'La Bible', 'Le chapitre que tu lis en ce moment'],
+  ['#/grandir', '/assets/plus/ecouter-v3.webp', 'Un enseignement', 'Ouvre celui de ton choix'],
+  ['#/bible/chemin', '/assets/plus/evangeliser-v3.webp', 'Le chemin du salut', 'L\'Évangile en quelques versets'],
+];
+
 // Écran 11 : lecteur audio plein écran.
 export function Ecouter({ id }) {
   const l = useSignal(lecteur);
@@ -13,7 +22,12 @@ export function Ecouter({ id }) {
   const actif = piste && l.piste?.id === piste.id;
   useEffect(() => { if (piste && !l.piste) jouer(piste); }, [piste?.id]);   // ouvert depuis un lien partagé : prépare la lecture
 
-  if (!piste) return <div class="page"><p class="ligne__desc" style="margin-top:20px">Aucun audio en cours. Choisissez un enseignement à écouter.</p></div>;
+  if (!piste) return (
+    <div class="page mq ecouter-choix">
+      <p class="ecouter-choix__intro">Choisis ce que tu veux entendre, puis touche le bouton d'écoute de la page. C'est la voix de ton téléphone qui lit.</p>
+      {CHOIX.map(([lien, img, t, d]) => <a class="mq-ligne" href={lien}><img src={img} alt="" /><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={20} /></a>)}
+    </div>
+  );
   const pos = actif ? l.position : positionMemorisee(piste.id), duree = actif ? l.duree : 0;
 
   return (

@@ -1032,3 +1032,54 @@
 /* Correctifs d'affichage (téléphone étroit) */
 .lecture > .lecture__barre { margin-left: 0; margin-right: 0; }   /* la barre de lecture ne dépasse plus de l'écran */
 .segments--texte button { white-space: normal; line-height: 1.15; font-size: .8rem; padding-left: 4px; padding-right: 4px; }   /* trois choix longs : le texte passe à la ligne */
+
+/* ——— Accueil réorganisé (décembre 2026) ——— */
+.accueil .mq-salut { padding: 16px; min-height: 118px; display: grid; align-content: center; }
+.accueil .mq-salut__texte { max-width: 60%; }
+.accueil .mq-salut h1 { font-size: 1.6rem; text-wrap: balance; }
+.accueil .mq-salut p { font-size: .97rem; }
+.accueil .mq-salut__photo { width: 56%; }
+.page.accueil .mq-journee { margin-top: 0; }
+.mq-journee__verset { display: block; margin-top: 12px; color: #fff; text-decoration: none; text-shadow: 0 1px 5px rgba(0, 0, 0, .6); }
+.mq-journee__verset span { font-family: var(--police-serif); font-weight: 700; font-size: 1.12rem; line-height: 1.38; display: -webkit-box; -webkit-line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden; }
+.mq-journee__verset--long span { font-size: 1rem; }
+.mq-journee__verset small { display: block; margin-top: 5px; font-weight: 700; font-size: .92rem; color: #FBE08A; }
+.mq-trois { list-style: none; margin: 14px 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.mq-trois a { display: grid; justify-items: center; height: 100%; align-content: start; padding: 10px 4px; border-radius: 16px; border: 1.5px solid rgba(255, 255, 255, .4); background: rgba(6, 45, 40, .72); color: #fff; text-decoration: none; text-align: center; }
+.mq-trois i { display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 5px; border-radius: 50%; border: 2px solid currentColor; font-style: normal; font-weight: 700; font-size: .95rem; }
+.mq-trois b { font-family: var(--police-titre); font-size: .95rem; }
+.mq-trois small { font-size: .82rem; }
+.mq-trois--fait a { background: rgba(18, 112, 58, .82); }
+.mq-trois--fait i { background: #1B8F48; border-color: #fff; }
+.mq-trois--suivant a { background: #FBE08A; border-color: #fff; color: #172B49; }
+.mq-journee__suite { margin: 0 0 10px; text-align: center; font-weight: 600; font-size: .98rem; line-height: 1.3; text-shadow: 0 1px 5px rgba(0, 0, 0, .8); }
+.accueil .mq-journee .mq-bouton { width: 100%; }
+.mq-equipe__entete button { min-height: 44px; margin: -12px 0; padding: 0; background: none; border: 0; color: #0F766E; font-weight: 700; font-size: .92rem; }
+:root[data-theme='sombre'] .mq-equipe__entete button { color: var(--or); }
+.accueil .mq-equipe__txt b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mq-portes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.mq-portes a { display: grid; justify-items: center; align-content: start; padding: 12px 4px 11px; border-radius: 18px; background: var(--mq-creme); border: 1.5px solid #E7D7B0; box-shadow: 0 3px 10px rgba(23, 43, 73, .08); color: var(--titre); text-align: center; text-decoration: none; }
+.mq-portes img { width: 62px; height: 62px; border-radius: 16px; object-fit: cover; margin-bottom: 7px; }
+.mq-portes b { font-family: var(--police-titre); font-size: .88rem; line-height: 1.2; }
+.mq-portes small { margin-top: 2px; font-size: .8rem; line-height: 1.25; color: var(--texte); }
+.mq-carte { padding: 14px; border-radius: 22px; background: var(--mq-creme); border: 1.5px solid #E7D7B0; box-shadow: 0 3px 12px rgba(23, 43, 73, .1); display: grid; gap: 8px; }
+.mq-carte h2 { margin: 0; font-family: var(--police-serif); font-weight: 800; font-size: 1.4rem; line-height: 1.1; color: var(--titre); }
+.mq-carte p { margin: 0 0 4px; font-size: .95rem; color: var(--texte); }
+.mq-ligne { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 66px; padding: 7px 10px 7px 7px; border-radius: 16px; background: var(--surface, #fff); border: 1.5px solid #EFE3C5; color: var(--titre); text-align: left; text-decoration: none; }
+.mq-ligne img { flex: none; width: 54px; height: 54px; border-radius: 13px; object-fit: cover; }
+.mq-ligne span { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.mq-ligne b { font-family: var(--police-titre); font-size: 1rem; line-height: 1.2; }
+.mq-ligne small { font-size: .87rem; line-height: 1.3; color: var(--texte); }
+.mq-ligne svg { flex: none; color: var(--or-fonce); }
+.mq-changer { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 48px; padding: 6px 4px; background: none; border: 0; border-top: 1px solid var(--bord); color: var(--texte); font-size: .9rem; text-align: left; }
+.mq-changer b { display: block; color: var(--titre); }
+.mq-changer u { flex: none; color: #0F766E; font-weight: 700; }
+:root[data-theme='sombre'] .mq-changer u { color: var(--or); }
+:root[data-theme='sombre'] :is(.mq-portes a, .mq-carte, .mq-ligne) { border-color: rgba(255, 255, 255, .16); }
+.ecouter-choix { padding-top: 14px; }
+.ecouter-choix__intro { font-size: .97rem; line-height: 1.4; }
+.accueil .mq-equipe__entete a, .accueil .mq-equipe__entete button { flex: none; white-space: nowrap; }
+@media (max-width: 370px) {
+  .mq-portes { gap: 7px; } .mq-portes a { padding-inline: 2px; } .mq-portes b { font-size: .8rem; }
+  .accueil .mq-equipe__entete .mq-titre { font-size: 1.02rem; } .accueil .mq-equipe__entete a { font-size: .84rem; }
+}

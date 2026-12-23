@@ -8,6 +8,7 @@ import { CarteCitation } from '../../composants/Verset.jsx';
 import { lireReference } from '../../bible/references.js';
 import { voix, lireAVoixHaute, arreterVoix } from '../../audio/voix.js';
 import { useSignal } from '../../outils/signal.js';
+import { aller } from '../../outils/routeur.js';
 import { noterPriere, noterSujetPrie } from '../../donnees/priere.js';
 import { partager } from '../../outils/partage.js';
 import { PileCartes, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
@@ -331,7 +332,7 @@ function SuiteJournee({ fermer }) {
   useSignal(faitsJour); useSignal(ficheDuJour);
   const suite = pasDuJour().pas.find(([id]) => !faitsJour.valeur.includes(id));
   if (!suite) return null;
-  return <a class="carte ligne" href={suite[1]} onClick={() => { cocherPas(suite[0]); fermer(); }}>
+  return <a class="carte ligne" href={suite[1]} onClick={(e) => { e.preventDefault(); cocherPas(suite[0]); fermer(); aller(suite[1].replace(/^#\//, '')); }}>
     <span class="ligne__icone"><Icone nom={suite[2]} /></span>
     <span class="ligne__corps"><span class="ligne__desc" style="display:block">Suite de ma journée</span><span class="ligne__titre">{suite[3]} : {suite[4]}</span></span>
     <Icone nom="chevron" taille={20} />
