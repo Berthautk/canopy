@@ -1,3 +1,4 @@
+import { jourTexte } from '../../outils/jour.js';
 import { useEffect, useState } from 'preact/hooks';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
 import { useSignal } from '../../outils/signal.js';
@@ -7,7 +8,7 @@ import { lireAVoixHaute } from '../../audio/voix.js';
 // temps de jeu limité pour les enfants (réglé par le parent, protégé par un petit calcul).
 // L'application ne peut pas changer la luminosité du téléphone : elle adoucit seulement son propre affichage.
 const CLE = 'yeshaya:jeux-temps';
-const jour = () => new Date().toISOString().slice(0, 10);
+const jour = () => jourTexte();
 function lireTemps() { try { const t = JSON.parse(localStorage.getItem(CLE) || '{}'); return t.jour === jour() ? t : { jour: jour(), s: 0, pause: 0 }; } catch { return { jour: jour(), s: 0, pause: 0 }; } }
 
 export function ProtectionYeux({ actif }) {

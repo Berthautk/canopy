@@ -1,5 +1,6 @@
 // Journal des choses commencées et terminées (enseignement, prière, nuit…), gardé sur ce téléphone seulement.
 // Sert à : « Reprendre là où tu étais », au message quand on quitte avant la fin, et à « Ma fidélité ».
+import { jourTexte } from '../outils/jour.js';
 import { signal } from '../outils/signal.js';
 import { compter } from './mesure.js';
 import { PRIERES } from './contenu.js';
@@ -64,7 +65,7 @@ export const enCours = (v = activites.valeur, maintenant = Date.now(), jours = 7
 export function fidelite(v = activites.valeur, maintenant = Date.now()) {
   const recentes = Object.values(v).filter((a) => maintenant - new Date(a.debut) < 30 * JOURS);
   const finies = recentes.filter((a) => a.fini).length, commencees = recentes.length;
-  const jours = new Set(Object.values(v).flatMap((a) => [a.debut, a.finiLe].filter(Boolean).map((d) => d.slice(0, 10)))).size;
+  const jours = new Set(Object.values(v).flatMap((a) => [a.debut, a.finiLe].filter(Boolean).map((d) => jourTexte(new Date(d))))).size;
   return { commencees, finies, pasFinies: commencees - finies, taux: commencees ? finies / commencees : 0, jours };
 }
 

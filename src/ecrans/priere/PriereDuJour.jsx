@@ -1,3 +1,4 @@
+import { leJour } from '../../outils/jour.js';
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
@@ -38,6 +39,7 @@ export function SeancePaul({ j, mode, depart = 0, rythme = RYTHME, avecVoix, car
 
 // En tête de l'écran Prière : la prière d'aujourd'hui, à lancer d'un seul toucher.
 export function CartePriere() {
+  useSignal(leJour);
   useSignal(ficheDuJour);
   const n = numeroDuJour() || 1, t = theme(n), j = ficheAujourdhui();
   const priee = (useSignal(aiPrie)['paul-' + n] || []).length > 0;

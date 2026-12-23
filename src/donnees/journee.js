@@ -1,5 +1,6 @@
 // « Ma journée avec Dieu » : chaque jour, trois pas d'environ 10 minutes (un verset, une prière, une leçon).
 // Tout reste sur ce téléphone : le niveau choisi dans Enseignements et les pas faits aujourd'hui.
+import { jourDeDouala, leJour } from '../outils/jour.js';
 import { signal } from '../outils/signal.js';
 import { lectures } from './lectures.js';
 import { parcours } from './priere.js';
@@ -10,11 +11,16 @@ import { cheminMontrer } from '../composants/Verset.jsx';
 
 const CLE = 'yeshaya:chemin';          // même clé qu'avant : rien n'est perdu
 const CLE_FINIE = 'yeshaya:journee-finie';
-const aujourdhui = () => new Date().toISOString().slice(0, 10);
+const aujourdhui = () => jourDeDouala();   // la même horloge que la fiche et le verset du jour
 const lire = () => { try { const c = JSON.parse(localStorage.getItem(CLE) || '{}'); return c.date === aujourdhui() ? c.faits || [] : []; } catch { return []; } };
 export const faitsJour = signal(lire());
+let jourLu = aujourdhui();
+// Nouveau jour : les trois coches repartent à zéro.
+const actualiser = () => { if (jourLu !== aujourdhui()) { jourLu = aujourdhui(); faitsJour.valeur = lire(); } };
+leJour.abonner(actualiser);
 
 export const cocherPas = (id) => {
+  actualiser();
   const f = faitsJour.valeur;
   if (f.includes(id)) return;
   faitsJour.valeur = [...f, id];

@@ -1,3 +1,4 @@
+import { jourTexte, leJour } from '../../outils/jour.js';
 import { Fermable } from '../../composants/Fermable.jsx';
  '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
@@ -49,8 +50,8 @@ import { listeObjectifs } from '../../outils/typographie.js';
 // Écran 3 : prier maintenant, thèmes par catégorie, combat spirituel.
 export function Priere({ section = null }) {
   const j = useSignal(journal), priees = useSignal(aiPrie);
-  const st = useSignal(statistiques);
-  const sujetsSemaine = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return st.sujets?.[d.toISOString().slice(0, 10)] || 0; }).reduce((a, b) => a + b, 0);
+  const st = useSignal(statistiques); useSignal(leJour);
+  const sujetsSemaine = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return st.sujets?.[jourTexte(d)] || 0; }).reduce((a, b) => a + b, 0);
   const [ouvert, setOuvert] = useMemoire('categorie', null);       // catégorie dépliée
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (

@@ -1,3 +1,4 @@
+import { jourTexte } from '../../outils/jour.js';
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
@@ -100,7 +101,7 @@ export function Veille({ id, guide }) {
   const v = veilleDuJour(v0, CYCLE_VEILLES, new Date(), taille, ADORATION);
   const etapes = [...v.phases, { num: 'proc', titre: 'Proclamations', texte: 'Termine en déclarant à voix haute ces paroles de foi.', sujets: v.proclamations }];
   // La progression se range par veille, par taille et par jour : un nouveau jour repart du début.
-  const jour = new Date().toISOString().slice(0, 10);
+  const jour = jourTexte();
   const cleJour = `${v.id}-${taille}-${jour}`;
   const [ouvert, setOuvert] = useState(guide ? { rythme: TEMPS_SUJET, avecVoix: true } : null);
   const [enCours, setEnCours] = useState(-1);

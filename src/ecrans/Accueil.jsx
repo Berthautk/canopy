@@ -1,3 +1,4 @@
+import { jourTexte, jourNumero, leJour } from '../outils/jour.js';
 import { AccueilNC } from '../composants/ProgrammeNC.jsx';
 import { Pastilles } from '../composants/Assiduite.jsx';
 import { chargerEtats } from '../donnees/assiduite.js';
@@ -31,7 +32,7 @@ import { useSignal } from '../outils/signal.js';
 
 // Un enseignement par niveau (Fondations, Maturité 1 à 5), qui change chaque jour et défile toutes les 6 secondes.
 export function BanniereNiveaux() {
-  const jour = Math.floor(Date.now() / 864e5), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
+  const jour = jourNumero(), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
   // Les séries suivies (bouton « Suivi » dans un enseignement) passent en premier.
   let suivies = []; try { suivies = JSON.parse(localStorage.getItem('yeshaya:series-suivies') || '[]'); } catch {}
   const niveaux = [...NIVEAUX].sort((a, b) => (suivies.includes(b.id) ? 1 : 0) - (suivies.includes(a.id) ? 1 : 0));
@@ -48,7 +49,7 @@ export function BanniereNiveaux() {
 
 // Sur l'accueil : un seul enseignement par jour, pris dans une série suivie si la personne en suit une, sinon dans son niveau.
 function EnseignementDuJour() {
-  const jour = Math.floor(Date.now() / 864e5), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
+  const jour = jourNumero(), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
   let suivies = [], niv = 'fondations';
   try { suivies = JSON.parse(localStorage.getItem('yeshaya:series-suivies') || '[]'); niv = localStorage.getItem('yeshaya:niveau-grandir') || niv; } catch { /* stockage indisponible */ }
   const n = NIVEAUX.find((x) => suivies.includes(x.id)) || NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
@@ -375,7 +376,7 @@ function CartePub({ p }) {
 function DeLEquipe() {
   const liste = useSignal(publications);
   useEffect(() => { chargerPublications(); }, []);
-  const maintenant = new Date().toISOString(), jour = maintenant.slice(0, 10);
+  const maintenant = new Date().toISOString(), jour = jourTexte();
   const visibles = liste.filter((x) => (!x.date || x.date <= maintenant) && (!x.fin || x.fin >= maintenant || (x.fin.length === 10 && x.fin >= jour)));
   const recentes = [...visibles].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
   const ordre = [...recentes.filter((x) => x.epingle), ...recentes.filter((x) => !x.epingle)];
@@ -415,6 +416,7 @@ export function RendezVous() {
 //  - nouveau converti : ses premiers pas, puis son programme et sa rencontre dès qu'il est suivi ;
 //  - berger : ses disciples, après sa propre journée avec Dieu.
 export function Accueil() {
+  useSignal(leJour);
   const derniere = useSignal(derniereEcoute), piste = useSignal(lecteur).piste;
   const lien = useSignal(lienDisciple), etape = useSignal(ouEnEsTu);
   const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;

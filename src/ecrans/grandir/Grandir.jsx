@@ -1,3 +1,4 @@
+import { leJour } from '../../outils/jour.js';
 import { useState, useEffect } from 'preact/hooks';
 import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
@@ -374,6 +375,7 @@ export function NiveauEnseignements({ id }) {
 // Écran 6 : Grandir. On ne voit que les blocs (Fondations, Maturité 1, 2…) ; chaque enseignement se cache derrière son bloc.
 // En bas : le suivi des nouveaux convertis, les outils du disciple, le parcours de 90 jours.
 export function Grandir() {
+  useSignal(leJour);
   const { lus, dernier, dernierLe } = useSignal(lectures), p = useSignal(parcours);
   const [q, setQ] = useState('');
   const reprise = dernier && !lus.includes(dernier) ? ENSEIGNEMENTS.find((e) => e.id === dernier) : null;

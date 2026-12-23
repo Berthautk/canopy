@@ -1,3 +1,4 @@
+import { leJour } from '../../outils/jour.js';
 import { useState, useEffect } from 'preact/hooks';
 import { etatsVersions, verifierVersion, telechargerVersion } from '../../bible/bible.js';
 import { notifier } from '../../composants/Notification.jsx';
@@ -99,7 +100,7 @@ function BibleHorsLigne() {
 
 // Écran 15 : accueil de la Bible. Chercher, lire, ouvrir un livre, trouver un verset, retrouver ce qu'on a gardé.
 export function BibleAccueil() {
-  useSignal(reglages);
+  useSignal(reglages); useSignal(leJour);
   const notes = Object.values(useSignal(annotations)), gardes = notes.filter((a) => a.favori || a.couleur).length, ecrites = notes.filter((a) => a.note).length;
   const pluriel = (n, mot) => n > 0 && `${n} ${mot.split(' ').map((m) => m + (n > 1 ? 's' : '')).join(' ')}`;
   return (

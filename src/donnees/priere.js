@@ -1,4 +1,5 @@
 // Journal de prière, « J'ai prié » et parcours Nouveau converti : tout reste sur le téléphone.
+import { jourTexte } from '../outils/jour.js';
 import { get, set, del } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 import { compter } from './mesure.js';
@@ -68,7 +69,7 @@ export const cleSujet = (id) => 'sujet-' + id;
 export const noterSujetPerso = (id) => sauver(CLE_PRIE, aiPrie, { ...aiPrie.valeur, [cleSujet(id)]: [...(aiPrie.valeur[cleSujet(id)] || []), new Date().toISOString()] });
 
 // ----- Statistiques personnelles (restent sur le téléphone) -----
-const aujourdhui = () => new Date().toISOString().slice(0, 10);
+const aujourdhui = () => jourTexte();
 export function noterSujetPrie(n = 1) {
   compter('sujet-prie');
   const j = aujourdhui(), st = statistiques.valeur;

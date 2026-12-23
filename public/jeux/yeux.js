@@ -1,7 +1,7 @@
 // Protection des yeux et temps de jeu réglé par les parents, dans les jeux en plein écran.
 // Mêmes réglages et même compteur que l'application (src/ecrans/jeux/Yeux.jsx).
 (() => {
-  const lis = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } }, jour = () => new Date().toISOString().slice(0, 10), CLE = 'yeshaya:jeux-temps';
+  const lis = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } }, jour = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }, CLE = 'yeshaya:jeux-temps';
   const r = lis('yeshaya:reglages', {}), on = r.yeux !== false, limite = (r.limiteJeux || 0) * 60, temps = () => { const t = lis(CLE, {}); return t.jour === jour() ? t : { jour: jour(), s: 0, pause: 0 }; };
   let voile = null, libre = false;
   if (on) { const d = document.createElement('div'); d.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:90;background:rgba(120,84,30,.1);mix-blend-mode:multiply'; document.body.append(d); }

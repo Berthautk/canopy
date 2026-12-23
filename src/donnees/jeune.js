@@ -1,5 +1,6 @@
 // Jeûne et prière : le rythme grandit avec le temps (une fois par mois, puis deux, puis deux par semaine).
 // Pas de série, pas de score : l'application propose le prochain jour, la personne décide.
+import { jourTexte } from '../outils/jour.js';
 import { signal } from '../outils/signal.js';
 
 const CLE = 'yeshaya:jeune';
@@ -12,7 +13,7 @@ export function modifierJeune(patch) {
 }
 
 export const joursSuivants = (n, d = new Date()) => Array.from({ length: n }, (_, i) => jourTexte(new Date(d.getFullYear(), d.getMonth(), d.getDate() + i)));
-export const jourTexte = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export { jourTexte };
 const dateDe = (t) => { const [a, m, j] = t.split('-').map(Number); return new Date(a, m - 1, j); };
 const joursEntre = (a, b) => Math.round((dateDe(b) - dateDe(a)) / 864e5);
 const ajouter = (t, n) => { const d = dateDe(t); d.setDate(d.getDate() + n); return jourTexte(d); };

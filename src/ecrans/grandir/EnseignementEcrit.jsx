@@ -1,3 +1,4 @@
+import { jourTexte } from '../../outils/jour.js';
 import { illustrations } from '../../donnees/illustrations.js';
 import { Icone, Embleme } from '../../composants/Icone.jsx';
 import { retour } from '../../outils/routeur.js';
@@ -96,7 +97,7 @@ export function EnteteEns({ partage, menu }) {
 export function Decision({ e }) {
   const [quand, setQuand] = useState(() => engagements()[e.id] || null);
   const engager = () => {
-    const l = engagements(), d = new Date().toISOString().slice(0, 10);
+    const l = engagements(), d = jourTexte();
     if (quand) delete l[e.id]; else l[e.id] = d;
     try { localStorage.setItem(CLE_ENGAGEMENTS, JSON.stringify(l)); } catch {}
     setQuand(quand ? null : d);

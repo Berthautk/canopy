@@ -1,3 +1,4 @@
+import { jourTexte } from '../../outils/jour.js';
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { CarteCitation, usePassage } from '../../composants/Verset.jsx';
@@ -98,7 +99,7 @@ export function Temoignages() {
 export function ListeCinq() {
   const d = useSignal(disciple);
   const [prenom, setPrenom] = useState(''), [note, setNote] = useState('');
-  const auj = new Date().toISOString().slice(0, 10);
+  const auj = jourTexte();
   return (
     <div class="page">
       <p class="ligne__desc" style="margin:0 4px 10px">Note cinq personnes de ton entourage qui ne connaissent pas encore Jésus. Prie pour elles chaque jour, et cherche une occasion de leur parler de lui. Leurs prénoms restent sur ton téléphone.</p>

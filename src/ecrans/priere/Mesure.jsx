@@ -1,3 +1,4 @@
+import { jourTexte } from '../../outils/jour.js';
 import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
@@ -33,7 +34,7 @@ export function PriereSurMesure({ q = '' }) {
   const sujets = chercherSujets(q, 12);
   const [fini, setFini] = useState(false);
   const [priere, setPriere] = useState(null);
-  const cle = `mesure-${q.toLowerCase().trim()}-${new Date().toISOString().slice(0, 10)}`;
+  const cle = `mesure-${q.toLowerCase().trim()}-${jourTexte()}`;
   const lien = '#/priere/chercher?q=' + encodeURIComponent(q);
   useEffect(() => { if (sujets.length && !fini) avancer({ cle, type: 'priere', titre: 'Prière : ' + q, lien, fraction: 0.1, libelle: 'prière sur mesure' }); }, [q]);
   useGardeSortie(() => (sujets.length && priere && !fini ? { cle, type: 'priere', titre: 'Prière : ' + q, libelle: 'prière sur mesure', lien } : null));

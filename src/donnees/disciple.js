@@ -1,4 +1,5 @@
 // Outils du disciple : défis de 21 jours, verset de la semaine, liste des 5. Tout reste sur le téléphone.
+import { jourTexte } from '../outils/jour.js';
 import { get, set } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 
@@ -7,7 +8,7 @@ const VIDE = { defis: {}, versets: {}, cinq: [] };   // defis: { id: { debut, fa
 export const disciple = signal({ ...VIDE });
 export async function chargerDisciple() { try { disciple.valeur = { ...VIDE, ...((await get(CLE)) || {}) }; } catch {} }
 const sauver = (v) => { disciple.valeur = v; return set(CLE, v).catch(() => {}); };
-const auj = () => new Date().toISOString().slice(0, 10);
+const auj = () => jourTexte();
 
 export function cocherDefi(id, jour) {
   const d = disciple.valeur, x = d.defis[id] || { debut: auj(), faits: [] };
