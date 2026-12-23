@@ -773,10 +773,6 @@
 .cat .niveau-onglet--tout { grid-column: 1 / -1; min-height: 120px; }
 
 /* Tuile Jeûne : la série des six enseignements */
-.jeune__serie { display: flex; flex-direction: column; gap: 8px; margin: 4px 0 8px; }
-.jeune__serie-titre { font-size: 1.05rem; margin: 6px 2px 2px; }
-.jeune__serie .ligne__icone { font-weight: 700; color: var(--or, #b88a1b); }
-.jeune__serie-suite { font-size: .9rem; font-weight: 600; text-align: center; padding: 6px; text-decoration: none; }
 
 /* Panneau « Plus » : une illustration par rubrique */
 .plus-grille { gap: 20px 6px; }
@@ -1273,3 +1269,65 @@
 :root[data-theme='sombre'] .me .jx-ic { background: #2B4168; }
 .me-rappel div:last-child a { background: linear-gradient(#FBE08A, #F2B722); color: #172B49; }
 :root[data-taille='tres-grand'] .me-garde a:last-child { grid-column: 1 / -1; }
+
+/* Jeûne (validé le 24 déc. 2026) */
+.jn-hero h1 { font-size: 1.9rem; }
+.jn-hero img { object-position: 45% 25%; }
+.jn-carte { margin-top: 0; padding: 15px; border-radius: 20px; background: #172B49; color: #fff; }
+.jn-carte > small { font-size: .96rem; font-weight: 600; }
+.jn-carte h2 { margin: 3px 0 5px; font: 700 1.4rem/1.2 var(--police-serif); color: #fff; overflow-wrap: anywhere; }
+.jn-carte p { margin: 0; line-height: 1.4; }
+.jn-carte .jn-rythme { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; color: #FBE08A; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+:root[data-theme='sombre'] .jn-carte { background: #1D2E4B; }
+.jn-boutons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
+.jn-boutons > :is(a, button) { flex: 1 1 130px; min-height: 48px; display: grid; place-items: center; padding: 5px 9px; border-radius: 26px; border: 1.5px solid #C9A553; background: none; color: inherit; font: 700 .98rem/1.15 var(--police-titre); text-align: center; text-decoration: none; }
+.jn-boutons > .jn-or { background: linear-gradient(#FBE08A, #F2B722); color: #172B49; }
+.jn-jours { display: grid; grid-template-columns: repeat(auto-fill, minmax(74px, 1fr)); gap: 7px; margin-top: 12px; }
+.jn-jours button { min-height: 54px; padding: 4px; border-radius: 14px; border: 1.5px solid rgba(255, 255, 255, .4); background: none; color: #fff; font: 700 1.02rem/1.15 var(--police-titre); }
+.jn-jours button small { display: block; font-size: .82rem; font-weight: 600; }
+.jn-jours button[aria-pressed='true'] { background: #F2B722; border-color: #F2B722; color: #172B49; }
+.jn-sante { display: flex; align-items: center; gap: 12px; padding: 12px 13px; border-radius: 17px; border: 2px solid #D9622B; background: #FFF4EC; color: #172B49; text-decoration: none; }
+.jn-sante > svg { flex: none; color: #B8430F; }
+.jn-sante span { flex: 1; min-width: 0; }
+.jn-sante b { display: block; font: 700 1rem/1.25 var(--police-titre); }
+.jn-sante small { display: block; margin-top: 2px; font-size: .93rem; line-height: 1.38; }
+:root[data-theme='sombre'] .jn-sante { background: #3A2418; color: #fff; }
+:root[data-theme='sombre'] .jn-sante > svg { color: #FFA36F; }
+.jn-buts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+.jn-buts a { position: relative; height: 124px; border-radius: 16px; overflow: hidden; color: #fff; }
+.jn-buts img { width: 100%; height: 100%; object-fit: cover; }
+.jn-buts b { position: absolute; inset: auto 0 0 0; padding: 30px 7px 8px; background: linear-gradient(to top, rgba(8, 25, 45, .95) 50%, transparent); font: 700 .9rem/1.15 var(--police-titre); overflow-wrap: break-word; }
+.jn-suite { min-height: 44px; display: grid; place-items: center; color: #0F766E; font-weight: 700; text-align: center; }
+:root[data-theme='sombre'] .jn-suite { color: var(--or); }
+.jn-moment { display: flex; gap: 12px; padding: 13px; border-radius: 18px; background: var(--surface, #fff); border: 1.5px solid #EFE3C5; color: var(--titre); }
+:root[data-theme='sombre'] .jn-moment { border-color: rgba(255, 255, 255, .16); }
+.jn-moment > button { flex: none; width: 44px; height: 44px; margin: -4px 0 0 -4px; padding: 0; border: 0; background: none; display: grid; place-items: center; }
+.jn-moment > button i { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 2.5px solid #C9A553; color: #fff; }
+.jn-moment > button[aria-pressed='true'] i { background: #1f8a47; border-color: #1f8a47; }
+.jn-moment div { flex: 1; min-width: 0; }
+.jn-moment b { font: 700 1.05rem/1.3 var(--police-titre); }
+.jn-moment p { margin: 3px 0 0; line-height: 1.45; color: var(--texte); }
+.jn-moment a:not(p a) { display: inline-flex; align-items: center; min-height: 40px; margin-top: 2px; font-weight: 700; color: #0F766E; }
+:root[data-theme='sombre'] .jn-moment a:not(p a) { color: var(--or); }
+.jn-fiche p, .jn-fiche li { line-height: 1.55; }
+.jn-fiche h3 { margin: 0 0 4px; font: 700 1.08rem/1.25 var(--police-titre); color: var(--titre); }
+.jn-fiche h3 small { display: block; font-size: .9rem; font-weight: 600; color: var(--or-fonce); }
+.jn-fiche .carte { padding: 14px; }
+.jn-fiche .carte p { margin: 0; }
+.jn-fiche .carte + .carte { margin-top: 9px; }
+.jn-fiche ol, .jn-fiche ul { margin: 0; padding-left: 22px; display: grid; gap: 9px; }
+.jn-ici { outline: 3px solid #EDAA13; }
+.jn-champ { width: 100%; min-height: 50px; padding: 11px 14px; border-radius: 14px; border: 1.5px solid #C9A553; background: var(--surface, #fff); color: var(--texte); font: inherit; }
+.jn-choix { display: grid; gap: 8px; }
+.jn-choix button { padding: 12px 14px; border-radius: 16px; border: 1.5px solid #EFE3C5; background: var(--surface, #fff); color: var(--titre); text-align: left; font: inherit; }
+.jn-choix button[aria-pressed='true'] { border: 2.5px solid #EDAA13; background: #FFF6DD; color: #172B49; }
+.jn-choix b { display: block; font: 700 1rem/1.25 var(--police-titre); }
+.jn-choix small { font-size: .92rem; }
+.jn-dates { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.jn-dates label { flex: 1; min-width: 130px; display: grid; gap: 4px; font-weight: 600; }
+.jn-jours button { font-size: .96rem; }
+.jn-hero div { max-width: 56%; }
+@media (max-width: 360px) { .jn-buts b { padding: 30px 5px 7px; font-size: .8rem; } }
+:root[data-taille='tres-grand'] .jn-buts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+:root[data-taille='tres-grand'] .jn-buts b { font-size: .9rem; }
+.jn-fiche > p { margin: 0 2px 12px; }

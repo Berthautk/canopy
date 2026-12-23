@@ -9,6 +9,7 @@ import MOTS from '../../content/series/mots-accueil.json';
 import MOTS_SOIR from '../../content/series/mots-accueil-soir.json';
 import { lireProgres } from '../composants/PileCartes.jsx';
 import { activites, enCours, lienRetire } from '../donnees/activites.js';
+import { RappelJeune } from './priere/Jeune.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
 import { rendezVousAVenir, quand, dateDe, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
 import { Icone } from '../composants/Icone.jsx';
@@ -425,6 +426,7 @@ export function Accueil() {
       {!lien && etape === 'nouveau' && <PremiersPas />}
       <AccueilNC />
       <MaRencontre />
+      <RappelJeune />
       <MaJournee />
       <Reprendre reprendre={reprendre} />
       <MesDisciples />

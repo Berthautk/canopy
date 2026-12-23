@@ -29,7 +29,7 @@ function chapitresDuPassage(p) {
 }
 
 // La fiche d'un jour de « Prier comme Paul » : côté Enseignement (thème, passage, introduction) et côté Prière (points, déclaration, verset).
-export function JourPriere({ n, guide }) {
+export function JourPriere({ n, guide, courte }) {
   const num = n === 'aujourdhui' || !n ? numeroDuJour() || 1 : Number(n);
   const t = theme(num);
   const [j, setJ] = useState(null);
@@ -37,7 +37,7 @@ export function JourPriere({ n, guide }) {
   const [mode, setMode] = useState('courte');
   useHauteurEntete();
   useEffect(() => { setJ(null); setPriere(null); let actif = true; chargerJour(num).then((x) => actif && setJ(x)).catch(() => {}); return () => { actif = false; }; }, [num]);
-  useEffect(() => { if (guide && j) setPriere({ mode: 'complete', avecVoix: true }); }, [j]);
+  useEffect(() => { if (guide && j) setPriere({ mode: courte ? 'courte' : 'complete', avecVoix: true }); }, [j]);
   if (!t) return <div class="page"><p class="ligne__desc">Cette fiche n'existe pas.</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>;
   if (num > Math.max(1, joursEcoules())) return (
     <div class="page"><p class="ligne__desc">Cette fiche sera disponible le {dateDuJour(num)}, à minuit (heure de Douala).</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>);

@@ -5,7 +5,7 @@ import { get, set } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 
 export const ACTIVITES = {
-  priere: { nom: 'Prière', icone: 'priere', conseil: "Prends un moment fixe chaque jour pour prier, même 10 minutes. Les moments de prière guidés (Aube, Midi, Soir) peuvent t'aider." },
+  priere: { nom: 'Prière', icone: 'priere', conseil: "Prends un moment fixe chaque jour pour prier, même 10 minutes. La prière du jour, en 7 minutes ou complète, peut t'aider." },
   parole: { nom: 'Lecture de la Bible', icone: 'bible', conseil: "Lis un chapitre par jour, par exemple avec un plan de lecture. Tu peux aussi l'écouter : l'application lit la Bible à voix haute." },
   meditation: { nom: 'Méditation', icone: 'ampoule', conseil: "Choisis un verset, lis-le lentement plusieurs fois, et demande : que me dit Dieu aujourd'hui ? La méditation du jour est faite pour cela." },
   enseignement: { nom: 'Enseignements', icone: 'grandir', conseil: "Écoute un enseignement par semaine, puis réponds aux questions pour vérifier que tu as compris." },
