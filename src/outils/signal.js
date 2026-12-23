@@ -13,7 +13,8 @@ export function signal(initiale) {
 
 export function useSignal(s) {
   const [v, setV] = useState(s.valeur);
-  useEffect(() => s.abonner(setV), [s]);
+  // On relit la valeur en s'abonnant : un changement arrivé entre le premier affichage et l'abonnement n'est pas perdu.
+  useEffect(() => { setV(s.valeur); return s.abonner(setV); }, [s]);
   return v;
 }
 
