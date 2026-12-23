@@ -23,7 +23,10 @@ button,#sortir{font:700 16px Poppins,system-ui,sans-serif;border:0;cursor:pointe
 #bp{pointer-events:auto;width:46px;height:46px;border-radius:15px;background:rgba(58,31,20,.88);display:grid;place-items:center;flex:none}
 #in{flex:1;background:rgba(58,31,20,.88);border-radius:15px;padding:0 14px;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:600;font-size:14px}
 #pi{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}#pi i{width:13px;height:13px;border-radius:50%;background:#d8cfc2;box-shadow:inset -2px -3px 0 rgba(58,31,20,.35)}#pi i.x{opacity:.2}#pi i.c{background:#e8563a}
-#mot{position:fixed;left:0;right:0;top:15%;text-align:center;pointer-events:none;padding:0 18px;opacity:0;transition:opacity .2s;font:700 21px/1.3 Poppins}#mot.on{opacity:1}#mot span{display:inline-block;background:var(--n);border-radius:18px;padding:10px 18px}
+#pi svg{width:24px;height:24px;fill:#e8563a}#pi svg.x{fill:#fff;opacity:.2}
+#vg{position:fixed;top:calc(max(12px,env(safe-area-inset-top)) + 54px);left:14px;right:14px;max-width:592px;margin:auto;display:flex;align-items:center;gap:10px;background:rgba(58,31,20,.88);border-radius:12px;padding:5px 14px;font:700 14px Poppins;pointer-events:none}#hud[hidden]~#vg{display:none}#vi{flex:1;display:flex;gap:4px}#vi i{flex:1;height:12px;border-radius:5px;background:linear-gradient(#ff9a5c,#d8401f);transition:.3s}#vi i.x{background:rgba(255,255,255,.18)}
+#cou{position:fixed;inset:0;pointer-events:none;opacity:0;box-shadow:inset 0 0 90px 30px #c21d0e}#cou.on{animation:cou .7s}@keyframes cou{20%{opacity:1}}#tro{color:var(--o);font-weight:700}#tro.ok{text-decoration:underline}.mo{font-size:19px;min-height:52px}.mo:disabled{opacity:.35}.f p.pt{font-size:14px;opacity:.85}
+#mot{position:fixed;left:0;right:0;top:max(15%,112px);text-align:center;pointer-events:none;padding:0 18px;opacity:0;transition:opacity .2s;font:700 21px/1.3 Poppins}#mot.on{opacity:1}#mot span{display:inline-block;background:var(--n);border-radius:18px;padding:10px 18px}
 .v{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;overflow:auto;padding:20px max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}.v>*{width:100%;max-width:440px}
 #menu{background:linear-gradient(rgba(58,31,20,.4),transparent 32%,transparent 50%,rgba(58,31,20,.94) 78%)}
 h1{margin:max(10px,env(safe-area-inset-top)) 0 auto;font:800 clamp(40px,12vw,58px)/1 Poppins;text-wrap:balance;text-shadow:0 4px 0 rgba(58,31,20,.5)}
@@ -32,17 +35,20 @@ h1{margin:max(10px,env(safe-area-inset-top)) 0 auto;font:800 clamp(40px,12vw,58p
 #va:not([hidden]){display:flex;justify-content:center;align-items:center;gap:16px;font:700 17px Poppins}#va button{min-width:48px;border-radius:24px;background:rgba(255,255,255,.15);font-size:22px;padding:0}#va button:disabled,#nv button:disabled{opacity:.35}
 #nv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#nv button{background:rgba(255,255,255,.15);border-radius:14px;font-size:14px;padding:0 4px}#nv [aria-pressed=true]{background:#fff;color:var(--n)}
 #menu p{font-size:14px;margin:12px 0 0}
-.f{justify-content:center;background:rgba(48,24,14,.86)}.f h2{font:800 32px/1.12 Poppins;margin:0 0 12px;text-wrap:balance}.f p{margin:0 0 14px;font-size:17px}.f cite{display:block;font-style:normal;font-weight:700;color:var(--o);margin-top:3px}
+.f{justify-content:center;justify-content:safe center;background:rgba(48,24,14,.86)}.f h2{font:800 32px/1.12 Poppins;margin:0 0 12px;text-wrap:balance}.f p{margin:0 0 14px;font-size:17px}.f cite{display:block;font-style:normal;font-weight:700;color:var(--o);margin-top:3px}
 #no{display:flex;justify-content:center;gap:12px;margin-bottom:14px}#no svg{width:62px;height:62px;flex:none}
 .deux{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .f.sc{justify-content:flex-end;background:linear-gradient(transparent 62vw,rgba(42,21,12,.72) 92vw,#2a150c 124vw),url(/jeux/scenes/david.webp) 50% 0/100% auto no-repeat #2a150c}
 @media(orientation:portrait) and (max-height:700px){.f.sc{background:linear-gradient(transparent 12%,rgba(42,21,12,.8) 36%,rgba(42,21,12,.94) 52%,#2a150c 68%),url(/jeux/scenes/david.webp) 50% 0/100% auto no-repeat #2a150c}.f.sc p{font-size:15px;margin-bottom:8px}.f.sc h2{font-size:25px;margin-bottom:6px}}
 @media(orientation:landscape) and (max-height:560px){.f.sc{padding-left:45vw;padding-top:10px;padding-bottom:10px;background:linear-gradient(90deg,transparent 24vw,#2a150c 43vw),url(/jeux/scenes/david.webp) 0 18%/43vw auto no-repeat #2a150c}.f.sc p{font-size:15px;margin-bottom:6px;line-height:1.4}.f.sc h2{font-size:24px;margin-bottom:4px}.f.sc button{min-height:44px;margin-top:6px}}
+@media(max-height:620px){.f:not(.sc) #no svg{width:42px;height:42px}#no{margin-bottom:6px}.f:not(.sc) h2{font-size:26px;margin-bottom:6px}.f:not(.sc) p{font-size:15px;margin-bottom:8px}.f p.pt{font-size:13px}.f .g{min-height:54px;font-size:17px;margin-top:6px}}
+@media(orientation:landscape) and (max-height:560px){.v.f:not(.sc){padding-top:10px;padding-bottom:12px}.f:not(.sc)>*{max-width:620px}#mot{top:auto;bottom:16px;font-size:17px}}
 </style>
 </head>
 <body>
 <div id="jeu" aria-label="Vallée du jeu"></div>
 <div id="hud" hidden><button id="bp" aria-label="Pause"><svg width="18" height="18" fill="#FFF6E3"><rect x="2" y="1" width="5" height="16" rx="1.5"/><rect x="11" y="1" width="5" height="16" rx="1.5"/></svg></button><div id="in"><span id="ob"></span><span id="pi"></span></div></div>
+<div id="vg" hidden><span>Goliath</span><div id="vi"></div></div><div id="cou"></div>
 <div id="mot" role="status"></div>
 <section class="v" id="menu"><h1>David et Goliath</h1><div id="va" hidden></div><div id="nv" role="group" aria-label="Tableau"></div><button class="g" id="go">Jouer</button><div class="deux"><button class="s" id="son"></button><a class="s" id="sortir" href="/#/jouer">Quitter</a></div><p>D'après 1 Samuel 17. Le jeu imagine les détails des combats.</p></section>
 <section class="v f" id="fen" hidden></section>
