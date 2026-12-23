@@ -205,7 +205,7 @@ function MaJournee() {
     <section class="mq-journee" aria-label="Ma journée avec Dieu">
       <img class="mq-journee__fond" src="/assets/priere/priere-et-bible.webp" alt="" loading="eager" />
       <div class="mq-journee__haut">
-        <h2>Ma journée<br />avec Dieu <span class="mq-duree">10 min</span></h2>
+        <h2>Ma journée<br />avec Dieu <span class="mq-duree">15 min</span></h2>
         <span class="mq-prog" aria-label={nb + ' sur ' + pas.length}><b>{nb}/{pas.length}</b><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i></span>
       </div>
       {verset && <VersetJournee pas={verset} />}
