@@ -5,7 +5,7 @@ import { Icone } from '../../composants/Icone.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { PassageCite } from './Priere.jsx';
-import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passagesLisibles } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passagesLisibles, DERNIER_JOUR } from '../../donnees/priereDuJour.js';
 
 export function LeconPaul({ n }) {
   const num = n === 'aujourdhui' || !n ? numeroDuJour() || 1 : Number(n);
@@ -19,6 +19,7 @@ export function LeconPaul({ n }) {
     <div class="page"><p class="ligne__desc">La leçon de ce jour n'est pas encore écrite.</p>
       <a class="bouton bouton--contour" href="#/grandir">Voir les enseignements</a></div>);
   const passages = passagesLisibles(f.passage);
+  const aujourdhui = f.jour === (numeroDuJour() || 1);
   const blocs = [{ texte: f.lecon.titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour. ' + f.defi }] : [])];
   return (
     <div class="page meditation">
@@ -40,9 +41,38 @@ export function LeconPaul({ n }) {
         <CarteCitation reference={f.verset_du_jour} />
       </section>}
       <div class="verset__actions" style="justify-content:center;margin-top:14px;flex-wrap:wrap;gap:10px">
-        <a class="bouton bouton--or" href="#/priere/jour/aujourdhui"><Icone nom="priere" taille={18} /> Ma prière du jour</a>
-        <a class="bouton bouton--contour" href="#/bible/meditation"><Icone nom="ampoule" taille={18} /> Méditer ce passage</a>
+        {aujourdhui
+          ? <><a class="bouton bouton--or" href="#/priere/jour/aujourdhui"><Icone nom="priere" taille={18} /> Ma prière du jour</a>
+            <a class="bouton bouton--contour" href="#/bible/meditation"><Icone nom="ampoule" taille={18} /> Méditer ce passage</a></>
+          : <><a class="bouton bouton--or" href={'#/priere/jour/' + f.jour}><Icone nom="priere" taille={18} /> La prière de ce jour</a>
+            <a class="bouton bouton--contour" href="#/grandir/lecons-du-jour">Toutes les leçons du jour</a></>}
       </div>
+    </div>
+  );
+}
+
+// Onglet Enseignements : les leçons du jour déjà parues (jusqu'à aujourd'hui, jamais les jours à venir), la plus récente en haut.
+export function LeconsDuJour() {
+  const fin = Math.min(Math.max(1, joursEcoules()), DERNIER_JOUR);
+  const [jours, setJours] = useState(null);
+  useEffect(() => {
+    let actif = true;
+    Promise.all(Array.from({ length: fin }, (_, i) => chargerJour(i + 1).catch(() => null)))
+      .then((xs) => actif && setJours(xs.filter(aLecon).reverse()));
+    return () => { actif = false; };
+  }, [fin]);
+  return (
+    <div class="page">
+      <Banniere image="/assets/photos/prier-colline-soleil.webp" titre="Leçons du jour" sous="Les leçons de Prier comme Paul, à relire ou à réécouter." retour="grandir" />
+      {!jours ? <p class="verset__attente">Chargement des leçons…</p>
+        : !jours.length ? <p class="ligne__desc" style="margin:12px 4px">Aucune leçon du jour pour le moment.</p>
+        : <div class="liste" style="margin-top:12px">{jours.map((f) => (
+          <a class="carte ligne" href={'#/priere/lecon/' + f.jour}>
+            <span class="ligne__icone"><Icone nom="ampoule" /></span>
+            <span class="ligne__corps"><span class="pastille pastille--mini">{dateLongue(f.jour)} · {f.passage}</span>
+              <span class="ligne__titre" style="display:block">{f.lecon.titre}</span></span>
+            <Icone nom="chevron" taille={20} />
+          </a>))}</div>}
     </div>
   );
 }
