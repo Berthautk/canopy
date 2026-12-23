@@ -2,6 +2,8 @@
 // Jour 1 = mardi 15 décembre 2026. À minuit, heure de Douala (UTC+1), la fiche du lendemain remplace celle de la veille.
 // Après le dernier jour écrit, on reste sur ce dernier jour jusqu'à l'arrivée du mois suivant.
 // Ajouter un mois : déposer mois-2.json et index-2.json dans content/priere-paul/ (jours 31 à 60, et ainsi de suite jusqu'à 365).
+import { signal } from '../outils/signal.js';
+import { lireReference } from '../bible/references.js';
 const index = import.meta.glob('/content/priere-paul/index-*.json', { eager: true, import: 'default' });
 const mois = import.meta.glob('/content/priere-paul/mois-*.json', { import: 'default' });
 
@@ -38,6 +40,27 @@ export async function chargerJour(n) {
   const d = await cache[m];
   return d.jours.find((j) => j.jour === n) || null;
 }
+
+// ----- Le jour comme base unique : verset du jour, leçon et méditation -----
+// Champs facultatifs d'un jour dans mois-N.json (voir GUIDE_CONTENU.md, « Prier comme Paul : verset, leçon, défi ») :
+//   verset_du_jour : « Romains 8.37 » (un verset ou quelques versets, pris dans le passage du jour)
+//   lecon          : { titre, paragraphes: [ … ] }  (la narration du passage : c'est « Ma leçon » et l'explication de la méditation)
+//   defi           : « … »  (une phrase : ce que je fais aujourd'hui)
+// Quand un jour n'a pas ces champs, l'app garde son comportement d'avant (verset de la liste, parcours par niveau, méditation de la liste).
+export const ficheDuJour = signal(null);
+const enCharge = {};
+// La fiche d'aujourd'hui si elle est déjà chargée (sinon null, et on la charge : ficheDuJour prévient les écrans).
+export function ficheAujourdhui(t = Date.now()) {
+  const n = numeroDuJour(t) || 1;
+  const f = ficheDuJour.valeur;
+  if (f && f.jour === n) return f;
+  if (!enCharge[n]) enCharge[n] = chargerJour(n).then((x) => { if (x && (numeroDuJour() || 1) === n) ficheDuJour.valeur = x; }).catch(() => {});
+  return null;
+}
+// La leçon du jour (narration) et le verset du jour, s'ils sont écrits pour ce jour.
+// « Psaume 32.1-7 ; Romains 4.6-8 (Habacuc 2.4) » → les morceaux qui se lisent seuls dans la Bible de l'app.
+export const passagesLisibles = (p) => String(p || '').split(';').map((x) => x.replace(/\(.*?\)/g, '').trim()).filter((x) => x && lireReference(x));
+export const aLecon = (f) => !!(f && f.lecon && f.lecon.titre && Array.isArray(f.lecon.paragraphes) && f.lecon.paragraphes.length);
 
 // ----- Références des points -----
 // Dans les données, chaque point garde ses références à la fin (« (v. 4) », « (Gal 3.13-14) »…). À l'affichage on les retire du texte

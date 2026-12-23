@@ -1,6 +1,7 @@
 import { suggerer } from '../../donnees/suggestions.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { faitsJour, cocherPas, pasDuJour } from '../../donnees/journee.js';
+import { ficheDuJour } from '../../donnees/priereDuJour.js';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
@@ -327,7 +328,7 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, p
 // Fin de prière : ne pas laisser la personne devant un écran vide. Un enseignement, une autre prière, la Bible.
 // Après la prière : la suite de « Ma journée avec Dieu », s'il reste un pas à faire.
 function SuiteJournee({ fermer }) {
-  useSignal(faitsJour);
+  useSignal(faitsJour); useSignal(ficheDuJour);
   const suite = pasDuJour().pas.find(([id]) => !faitsJour.valeur.includes(id));
   if (!suite) return null;
   return <a class="carte ligne" href={suite[1]} onClick={() => { cocherPas(suite[0]); fermer(); }}>
