@@ -19,7 +19,7 @@ import {
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
-import { Rencontre, useAllerAuRdv, Fenetre, Haut } from './Parcours.jsx';
+import { Rencontre, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure } from './Parcours.jsx';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
@@ -39,7 +39,7 @@ export const messageCode = (d) => `Bonjour ${d.prenom} !
 Pour notre suivi, ouvre l'application Yeshaya :
 ${location.origin}
 
-Touche « Accompagner », puis « Suivi des nouveaux convertis », puis « Je suis un nouveau converti ».
+Touche « Plus », puis « Accompagner », puis « Je suis nouveau converti ».
 
 Ton code :
 ${d.code}
@@ -304,7 +304,7 @@ export function EspaceEncadreur() {
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">La rencontre d'accueil</span><span class="ligne__desc">Le déroulé de la toute première rencontre, minute par minute.</span></span>
           <Icone nom="chevron" taille={20} />
         </a>
-        <a class="carte ligne" href="#/grandir/enseignement/islam-25-suivi">
+        <a class="carte ligne" href="#/grandir/niveau/maturite-5">
           <span class="ligne__icone"><Icone nom="groupe" /></span>
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tu accompagnes un ancien musulman ?</span><span class="ligne__desc">Méthode, précautions, thèmes à aborder pas à pas.</span></span>
           <Icone nom="chevron" taille={20} />
@@ -417,15 +417,19 @@ export function Volumes() {
 export function FicheDisciple({ id }) {
   useAllerAuRdv();
   const [l, setL] = useState(lireDisciples), [serveur, setServeur] = useState(null), [enregRdv, setEnregRdv] = useState(false);
+  const [dater, setDater] = useState(() => route.valeur.params?.voir === 'rdv');
   const d = l.find((x) => x.id === id);
   const maj = (k, v) => { const n = l.map((x) => (x.id === id ? { ...x, [k]: v } : x)); setL(n); ecrireDisciples(n); };
   useEffect(() => { if (d?.code) etatDuDisciple(d).then((s) => { setServeur(s); if (s.pas && s.pas !== d.pas) maj('pas', s.pas); }).catch(() => setServeur({ horsLigne: true })); }, [id]);
   if (!d) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Disciple introuvable. <a class="lien" href="#/accompagner/encadreur">Mes disciples</a></p></div>;
   const p = pasDe(d.pas) || pasDe('pas-01-le-salut');
   const aRepondu = serveur?.carnets?.[p.id] ? Object.values(serveur.carnets[p.id].r || {}).filter((x) => String(x).trim()).length : 0;
+  const rdv = rdvAVenir(d.rdv), fiche = '#/accompagner/encadreur/' + d.id;
+  const a = serveur?.carnets ? assiduite(serveur.carnets) : null;
   return (
-    <div class="page">
-      <h2 style="margin:16px 4px 2px">{d.prenom}</h2>
+    <div class="page acn acn-fiche">
+      <Haut titre={d.prenom} retour="accompagner/encadreur" />
+      <Tete titre={d.prenom} texte={nomPas(p)} />
       {d.code
         ? <p class={'acc-statut' + (serveur?.rejoint ? ' acc-statut--ok' : '')}><Icone nom={serveur?.rejoint ? 'verifie' : 'info'} taille={16} />
             <span>{serveur?.horsLigne ? 'Pas de réseau : ses réponses s\'afficheront plus tard.'
@@ -435,46 +439,16 @@ export function FicheDisciple({ id }) {
         : <p class="acc-statut"><Icone nom="info" taille={16} /><span>Sans code : {d.prenom} travaille sur papier.</span></p>}
 
       {/* 1. Ce qu'il y a à faire maintenant */}
-      {!d.accueil ? (
-        <a class="carte acc-chemin acc-chemin--fort" href={'#/accompagner/encadreur/' + d.id + '/accueil'}>
-          <span class="acc-chemin__icone"><Icone nom="coeur" taille={28} /></span>
-          <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">À faire d'abord</span><b>La rencontre d'accueil</b><span>Accueillir, encourager, présenter le parcours</span></span>
-          <Icone nom="chevron" taille={22} />
-        </a>
-      ) : (
-        <a class="carte acc-chemin acc-chemin--fort" href={'#/accompagner/encadreur/' + d.id + '/avant'}>
-          <span class="acc-chemin__icone"><Icone nom="groupe" taille={28} /></span>
-          <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Prochaine rencontre</span><b>{nomPas(p)}</b><span>Ses réponses, les réponses attendues, et le guide</span></span>
-          <Icone nom="chevron" taille={22} />
-        </a>
-      )}
-
-      {d.code && <Assiduite prenom={d.prenom} carnets={serveur?.carnets} horsLigne={serveur?.horsLigne || !serveur} />}
-      {d.code && (() => { const b = Object.entries(Object.values(serveur?.carnets || {}).reduce((o, c) => ({ ...o, ...(c?.bilan_sem || {}) }), {})).filter(([, v]) => String(v).trim()).sort().slice(-2).reverse(); return b.length ? <section class="carte bloc"><h3 style="margin-top:0">Ce que {d.prenom} a écrit sur sa semaine</h3>{b.map(([k, v]) => <><p class="ligne__desc" style="margin:8px 0 2px">Semaine du {new Date(k).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</p><p style="margin:0;white-space:pre-wrap">{v}</p></>)}</section> : null; })()}
-      {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger fait={serveur?.carnets?.[d.pas]?.sem} />}
-
-      {/* 2. Son code : la chose qu'on cherche le plus souvent */}
-      {d.code && <CarteCode d={d} titre={`Le code de ${d.prenom}, à entrer dans son téléphone avec son prénom`}
-        apres={serveur?.rejoint && (serveur.ouvert
-          ? <p class="ligne__desc" style="margin-bottom:0"><Icone nom="info" taille={15} /> Le code est ouvert : {d.prenom} peut se relier depuis un nouveau téléphone. Il se refermera tout seul après.</p>
-          : <><p class="ligne__desc">{d.prenom} s'est relié. S'il change de téléphone ou réinstalle l'application, il peut se reconnecter lui-même avec le même code et son prénom{serveur.reconnexions > 0 ? ` (déjà ${serveur.reconnexions} fois ces 30 jours : si ce n'est pas lui, rouvre puis change le code en l'arrêtant)` : ''}.</p>
-            <button class="bouton bouton--contour" style="width:100%" onClick={async () => { try { await rouvrirCode(d); setServeur({ ...serveur, ouvert: true }); notifier('Code rouvert : ' + d.prenom + ' peut se relier une fois. Son ancien téléphone perdra l\'accès.'); } catch (err) { notifier(err.message); } }}>Rouvrir le code pour un nouveau téléphone</button></>)} />}
-
-      {/* 3. Où il en est */}
-      <h2 class="titre-section">Où en est {d.prenom}</h2>
-      <section class="carte bloc">
-        <label class="etiquette-champ" style="margin-top:0" for="fd-pas">Son thème en cours</label>
-        <select id="fd-pas" class="champ" value={d.pas} onChange={async (e) => { try { await avancerDisciple(d, e.currentTarget.value); setL(lireDisciples()); notifier('Pas changé'); } catch (err) { notifier(err.message); } }}>
-          {tousLesPas().filter((x) => x.id).map((x) => <option value={x.id}>{nomPas(x)}</option>)}
-        </select>
-        <p class="ligne__desc">En temps normal, tu n'y touches pas : le thème suivant se remet tout seul à la fin de votre rencontre.</p>
-        <button class="bouton bouton--contour" style="width:100%" onClick={() => aller(`accompagner/pas/${p.id}?imprimer=vierge`)}><Icone nom="telecharger" taille={18} /> Imprimer la fiche vierge de ce thème</button>
-        {d.accueil && <a class="lien" style="display:inline-block;margin-top:10px" href={'#/accompagner/encadreur/' + d.id + '/accueil'}>Revoir la rencontre d'accueil</a>}
+      <section class="ac2-carte" aria-label="Prochaine rencontre">
+        <small>{!d.accueil ? "À faire d'abord" : 'Votre prochaine rencontre'}</small>
+        <h2>{!d.accueil ? "La rencontre d'accueil" : rdv ? jourHeure(rdv) : 'Pas encore de rendez-vous'}</h2>
+        <p>{!d.accueil ? (rdv ? jourHeure(rdv) + (d.lieu ? ' · ' + d.lieu : '') : "Accueillir, encourager, présenter le parcours") : rdv ? d.lieu || '' : nomPas(p)}</p>
+        <div class="ac2-boutons">
+          <a class="ac2-bouton" href={fiche + (d.accueil ? '/avant' : '/accueil')}>{d.accueil ? 'Préparer' : 'Commencer'}</a>
+          <button class="ac2-bouton ac2-bouton--vide" aria-expanded={dater} onClick={() => setDater(!dater)}>{rdv ? 'Changer la date' : 'Fixer la date'}</button>
+        </div>
       </section>
-
-      {/* 4. Préparer la rencontre */}
-      <h2 class="titre-section">Préparer votre rencontre</h2>
-      <section class="carte bloc">
+      {dater && <section class="ac2-pli ac2-pli__corps ac2-dater">
         <label class="etiquette-champ" style="margin-top:0" for="fd-rdv">Date et heure du rendez-vous</label>
         <input id="fd-rdv" class="champ" type="datetime-local" value={d.rdv} onInput={(e) => maj('rdv', e.currentTarget.value)} />
         <label class="etiquette-champ" for="fd-lieu">Lieu (facultatif)</label>
@@ -486,17 +460,42 @@ export function FicheDisciple({ id }) {
             catch (err) { notifier(err.message); } setEnregRdv(false);
           }}>{enregRdv ? 'Envoi…' : 'Enregistrer ce rendez-vous'}</button>
           <p class="ligne__desc">{d.code ? `${d.prenom} verra ce rendez-vous sur l'accueil de son application. Toi aussi, avec un rappel la veille et le jour même.` : `Ce rendez-vous apparaît sur ton accueil. ${d.prenom} n'est pas relié par un code : préviens-le toi-même.`}</p>
-          <button class="lien" onClick={() => telechargerAgenda({ role: 'berger', avec: d.prenom, id: d.id, date: dateDe(d.rdv), lieu: d.lieu })}>Ajouter à mon agenda (avec rappel)</button>{' · '}
-          <button class="lien" onClick={() => partager({ titre: 'Rendez-vous', texte: messageRdv(d.prenom, d.rdv, d.lieu) })}>Prévenir {d.prenom} par WhatsApp</button>
+          <button class="acn-bouton acn-bouton--contour" onClick={() => telechargerAgenda({ role: 'berger', avec: d.prenom, id: d.id, date: dateDe(d.rdv), lieu: d.lieu })}>Ajouter à mon agenda</button>
+          <button class="acn-bouton acn-bouton--contour" onClick={() => partager({ titre: 'Rendez-vous', texte: messageRdv(d.prenom, d.rdv, d.lieu) })}>Prévenir {d.prenom} par WhatsApp</button>
         </>}
-        <label class="etiquette-champ" for="fd-notes">Mes notes : points à reprendre, sujets de prière</label>
+      </section>}
+
+      {/* 2. Ce qui sert moins souvent s'ouvre quand on le touche */}
+      <Titre>Le suivi de {d.prenom}</Titre>
+      {d.code && <Pli titre="Son travail et son assiduité" sous={!serveur ? 'Chargement…' : serveur.horsLigne ? 'Pas de réseau pour le moment' : a && !a.sansDonnee ? `Actif ${a.actifs} jour${a.actifs > 1 ? 's' : ''} sur 7` : 'Rien de coché pour le moment'}>
+      {d.code && <Assiduite prenom={d.prenom} carnets={serveur?.carnets} horsLigne={serveur?.horsLigne || !serveur} />}
+      {d.code && (() => { const b = Object.entries(Object.values(serveur?.carnets || {}).reduce((o, c) => ({ ...o, ...(c?.bilan_sem || {}) }), {})).filter(([, v]) => String(v).trim()).sort().slice(-2).reverse(); return b.length ? <section class="carte bloc"><h3 style="margin-top:0">Ce que {d.prenom} a écrit sur sa semaine</h3>{b.map(([k, v]) => <><p class="ligne__desc" style="margin:8px 0 2px">Semaine du {new Date(k).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</p><p style="margin:0;white-space:pre-wrap">{v}</p></>)}</section> : null; })()}
+      {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger fait={serveur?.carnets?.[d.pas]?.sem} />}
+
+      </Pli>}
+      <Pli titre="Mes notes" sous="Points à reprendre, sujets de prière">
+        <label class="etiquette-champ" style="margin-top:0" for="fd-notes">Mes notes : points à reprendre, sujets de prière</label>
         <textarea id="fd-notes" class="champ champ--zone" rows={4} value={d.notes} onInput={(e) => maj('notes', e.currentTarget.value)} />
         <p class="ligne__desc" style="margin-bottom:0">Ces notes restent sur ton téléphone. {d.prenom} ne les voit pas.</p>
-      </section>
+      </Pli>
+      {d.code && <Pli titre={'Son code : ' + d.code} sous="Le copier ou le renvoyer par WhatsApp" ouvert={!!serveur && !serveur.horsLigne && !serveur.rejoint}>
+      {d.code && <CarteCode d={d} titre={`Le code de ${d.prenom}, à entrer dans son téléphone avec son prénom`}
+        apres={serveur?.rejoint && (serveur.ouvert
+          ? <p class="ligne__desc" style="margin-bottom:0"><Icone nom="info" taille={15} /> Le code est ouvert : {d.prenom} peut se relier depuis un nouveau téléphone. Il se refermera tout seul après.</p>
+          : <><p class="ligne__desc">{d.prenom} s'est relié. S'il change de téléphone ou réinstalle l'application, il peut se reconnecter lui-même avec le même code et son prénom{serveur.reconnexions > 0 ? ` (déjà ${serveur.reconnexions} fois ces 30 jours : si ce n'est pas lui, rouvre puis change le code en l'arrêtant)` : ''}.</p>
+            <button class="bouton bouton--contour" style="width:100%" onClick={async () => { try { await rouvrirCode(d); setServeur({ ...serveur, ouvert: true }); notifier('Code rouvert : ' + d.prenom + ' peut se relier une fois. Son ancien téléphone perdra l\'accès.'); } catch (err) { notifier(err.message); } }}>Rouvrir le code pour un nouveau téléphone</button></>)} />}
 
-      {/* 5. Corriger ou arrêter */}
-      <h2 class="titre-section">Corriger ou arrêter</h2>
-      <section class="carte bloc">
+      </Pli>}
+      <Pli titre="Son thème en cours" sous="Changer de thème, imprimer la fiche">
+        <label class="etiquette-champ" style="margin-top:0" for="fd-pas">Son thème en cours</label>
+        <select id="fd-pas" class="champ" value={d.pas} onChange={async (e) => { try { await avancerDisciple(d, e.currentTarget.value); setL(lireDisciples()); notifier('Pas changé'); } catch (err) { notifier(err.message); } }}>
+          {tousLesPas().filter((x) => x.id).map((x) => <option value={x.id}>{nomPas(x)}</option>)}
+        </select>
+        <p class="ligne__desc">En temps normal, tu n'y touches pas : le thème suivant se remet tout seul à la fin de votre rencontre.</p>
+        <button class="bouton bouton--contour" style="width:100%" onClick={() => aller(`accompagner/pas/${p.id}?imprimer=vierge`)}><Icone nom="telecharger" taille={18} /> Imprimer la fiche vierge de ce thème</button>
+        {d.accueil && <a class="lien" style="display:inline-block;margin-top:10px" href={'#/accompagner/encadreur/' + d.id + '/accueil'}>Revoir la rencontre d'accueil</a>}
+      </Pli>
+      <Pli titre="Corriger ou arrêter" sous="Son prénom, arrêter le suivi">
         <label class="etiquette-champ" style="margin-top:0" for="fd-prenom">Corriger son prénom</label>
         <form style="display:flex;gap:8px" onSubmit={async (e) => { e.preventDefault(); const v = e.currentTarget.elements.nouveau.value; try { await renommerDisciple(d, v); setL(lireDisciples()); notifier('Prénom changé'); } catch (err) { notifier(err.message); } }}>
           <input id="fd-prenom" name="nouveau" class="champ" defaultValue={d.prenom} style="flex:1" />
@@ -505,7 +504,7 @@ export function FicheDisciple({ id }) {
         {d.code && <p class="ligne__desc">Son lien ne bouge pas : seul le prénom affiché change.</p>}
         <button class="bouton bouton--contour acc-danger" style="width:100%;margin-top:12px" onClick={async () => { if (confirm('Arrêter le suivi de ' + d.prenom + ' ? Il disparaîtra de ta liste et ses réponses seront effacées du serveur.')) { await retirerDisciple(d); revenirOuRemplacer('accompagner/encadreur'); } }}>
           <Icone nom="corbeille" taille={18} /> Arrêter le suivi de {d.prenom}</button>
-      </section>
+      </Pli>
     </div>
   );
 }

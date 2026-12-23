@@ -381,3 +381,59 @@ body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92
 .acn-jour small { font-weight: 700; font-size: .78rem; }
 .acn-jour i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--bord); }
 .acn-jour--fait { background: var(--sauge, #2E8B57); border-color: var(--sauge, #2E8B57); color: #fff; }
+
+/* ---------- Écran « Accompagner » réorganisé : en-tête photo, carte à faire, lignes et plis ---------- */
+.ac2-tete { position: relative; overflow: hidden; margin: 0 -12px; min-height: 150px; padding: 18px 16px; display: flex; align-items: center; background: #F8E9C8; }
+.ac2-tete img { position: absolute; right: 0; top: 0; width: 58%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.ac2-tete::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #F8E9C8 42%, rgba(248, 233, 200, .5) 48%, transparent 56%); }
+.ac2-tete div { position: relative; z-index: 1; width: 45%; }
+.ac2-tete h1 { margin: 0 0 6px; font-family: var(--police-serif); font-weight: 800; font-size: 1.5rem; line-height: 1.15; color: #172B49; overflow-wrap: anywhere; }
+.ac2-tete p { margin: 0; font-size: 1rem; line-height: 1.3; font-weight: 500; color: #1B2535; }
+.acn .ac2-titre { display: flex; align-items: center; gap: 9px; margin: 18px 0 9px; font: 700 1.12rem/1.3 var(--police-titre); color: var(--acn-texte); }
+.ac2-titre::before { content: ''; width: 4px; height: 19px; border-radius: 3px; background: #C9A553; }
+.ac2-choix { display: flex; min-height: 134px; margin-top: 11px; border-radius: 20px; overflow: hidden; background: var(--acn-carte); border: 1px solid var(--acn-bord); box-shadow: var(--acn-ombre); color: var(--acn-texte); text-decoration: none; }
+.ac2-choix img { width: 38%; flex: none; object-fit: cover; }
+.ac2-choix span { flex: 1; min-width: 0; padding: 12px; display: grid; align-content: center; gap: 4px; }
+.ac2-choix b { font-size: 1.12rem; line-height: 1.2; }
+.ac2-choix small { font-size: .94rem; line-height: 1.3; color: var(--acn-doux); }
+.ac2-choix em { font: 700 .95rem var(--police-titre); color: #0F766E; }
+.ac2-etapes { list-style: none; counter-reset: e; margin: 0 0 16px; padding: 0; display: grid; gap: 9px; }
+.ac2-etapes li { counter-increment: e; display: flex; gap: 11px; align-items: center; font-size: 1rem; line-height: 1.35; color: var(--acn-texte); }
+.ac2-etapes li::before { content: counter(e); flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: #FBE08A; color: #172B49; font: 700 1rem var(--police-titre); }
+.ac2-carte { margin-top: 12px; padding: 15px; border-radius: 20px; background: #172B49; color: #fff; }
+:root[data-theme='sombre'] .ac2-carte { background: #26406B; }
+.ac2-carte > small { font-size: .95rem; font-weight: 600; }
+.acn .ac2-carte h2 { margin: 4px 0; font: 700 1.4rem/1.2 var(--police-serif); color: #fff; }
+.ac2-carte h2::first-letter { text-transform: uppercase; }
+.ac2-carte p { margin: 0; color: #FBE08A; font-weight: 700; line-height: 1.35; }
+.ac2-carte p::first-letter { text-transform: uppercase; }
+.ac2-boutons { display: flex; gap: 9px; margin-top: 13px; }
+.ac2-bouton { flex: 1; min-width: 0; min-height: 50px; padding: 8px 10px; display: flex; align-items: center; justify-content: center; gap: 8px; text-align: center; border: 0; border-radius: 26px; background: linear-gradient(#FBE08A, #F2B722); color: #172B49; font: 700 1rem/1.15 var(--police-titre); text-decoration: none; cursor: pointer; }
+.ac2-bouton--vide { background: none; border: 1.5px solid rgba(255, 255, 255, .6); color: #fff; }
+.ac2-ligne, .ac2-pli { margin-bottom: 8px; border: 1px solid var(--acn-bord); border-radius: 18px; background: var(--acn-carte); color: var(--acn-texte); }
+.ac2-ligne, .ac2-pli > summary { display: flex; align-items: center; gap: 12px; padding: 11px 12px; text-decoration: none; }
+.ac2-pli > summary { list-style: none; cursor: pointer; }
+.ac2-pli > summary::-webkit-details-marker { display: none; }
+.ac2-pli > summary svg { transform: rotate(90deg); transition: transform .2s; }
+.ac2-pli[open] > summary svg { transform: rotate(-90deg); }
+:is(.ac2-ligne, .ac2-pli > summary) > svg, .ac2-geste svg { flex: none; color: #C9A553; }
+.ac2-ligne span, .ac2-pli > summary > span { flex: 1; min-width: 0; }
+.ac2-ligne b, .ac2-pli > summary b { display: block; font-size: 1.03rem; line-height: 1.25; }
+.ac2-ligne small, .ac2-pli > summary small { display: block; margin-top: 1px; font-size: .92rem; line-height: 1.3; color: var(--acn-doux); }
+.ac2-ligne em { flex: none; font: 700 .82rem var(--police-texte, inherit); background: #FBE08A; color: #172B49; border-radius: 12px; padding: 3px 9px; }
+.ac2-lettre { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--acn-ic); color: #FBE08A; font: 700 1.25rem var(--police-titre); }
+.ac2-pli__corps { padding: 2px 12px 14px; }
+.ac2-pli__corps > .acn-bouton { margin-top: 8px; }
+.ac2-pli__corps p { line-height: 1.45; }
+.ac2-pli__corps > :is(.carte, .asd, .pgm) { margin: 0 0 10px; padding: 0; border: 0; box-shadow: none; background: none; }
+.ac2-dater { margin-top: 10px; padding-top: 14px; }
+.acn-fiche .bouton { height: auto; min-height: 48px; padding: 10px 14px; line-height: 1.2; }
+.acn-fiche .acc-statut { margin: 12px 2px 0; }
+.ac2-geste { padding: 0 12px 0 0; }
+.ac2-geste > :is(a, button:not(.ac2-coche)) { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 11px 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.ac2-coche { flex: none; align-self: stretch; min-width: 52px; margin-right: -12px; padding: 0; display: grid; place-items: center; border: 0; background: none; cursor: pointer; }
+.ac2-coche i { width: 28px; height: 28px; border-radius: 8px; border: 2.5px solid #C9A553; display: grid; place-items: center; }
+.ac2-geste--fait .ac2-coche i { background: #1f8a47; border-color: #1f8a47; }
+.ac2-geste--fait .ac2-coche svg { color: #fff; }
+@media (max-width: 360px) { .ac2-tete h1 { font-size: 1.3rem; } .ac2-bouton { font-size: .92rem; padding: 8px 6px; } }
+@media (max-width: 374px) { .ac2-ligne:has(em) > svg { display: none; } .ac2-ligne:has(em) { gap: 9px; } .ac2-lettre { width: 40px; height: 40px; } }
