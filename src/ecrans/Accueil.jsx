@@ -37,7 +37,7 @@ import { positionLecture, lectureFermee } from '../donnees/annotations.js';
  './bible/Plan.jsx';
 import { ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../donnees/contenu.js';
  '../donnees/contenu.js';
-import { themeDuJour, numeroDuJour, dateLongue } from '../donnees/priereDuJour.js';
+import { themeDuJour, numeroDuJour, dateLongue, ficheDuJour } from '../donnees/priereDuJour.js';
  '../donnees/priereDuJour.js';
 import { orizon, jourCourant } from '../donnees/orizon.js';
  '../donnees/orizon.js';
@@ -217,7 +217,7 @@ function MesDisciples() {
 
 // « Ma journée avec Dieu » : trois pas (verset, prière, leçon), un seul bouton, et la progression.
 function MaJournee() {
-  const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours);
+  const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours); useSignal(ficheDuJour);
   const { pas } = pasDuJour();
   const nb = pas.filter(([id]) => faits.includes(id)).length, fini = pas.length > 0 && nb === pas.length;
   const suivant = pas.find(([id]) => !faits.includes(id));
@@ -256,7 +256,7 @@ function priereCommencee() {
   return { id: 'paul-' + n + '-' + p.i, n, fraction: p.i / p.total, t: themeDuJour() };
 }
 function Reprendre({ reprendre }) {
-  const v = useSignal(activites); useSignal(faitsJour); useSignal(positionLecture); useSignal(lectureFermee);
+  const v = useSignal(activites); useSignal(faitsJour); useSignal(ficheDuJour); useSignal(positionLecture); useSignal(lectureFermee);
   const [ferme, setFerme] = useState(lireFerme());
   const fermer = (id) => { try { localStorage.setItem(CLE_FERME, id); } catch {} setFerme(id); };
   const croix = (id) => <button class="mq-reprendre__x" aria-label="Fermer ce rappel" onClick={(e) => { e.preventDefault(); e.stopPropagation(); fermer(id); }}><Icone nom="fermer" taille={16} /></button>;

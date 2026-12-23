@@ -29,6 +29,7 @@ import { Journal } from './ecrans/priere/Journal.jsx';
 import { Jeune } from './ecrans/priere/Jeune.jsx';
 import { Nuit } from './ecrans/priere/Nuit.jsx';
 import { JourPriere, JoursPriere } from './ecrans/priere/JourPriere.jsx';
+import { LeconPaul, LeconsDuJour } from './ecrans/priere/LeconPaul.jsx';
 import { theme as themePaul, dateLongue } from './donnees/priereDuJour.js';
 import { Fidelite } from './ecrans/Fidelite.jsx';
 import { PriereSurMesure } from './ecrans/priere/Mesure.jsx';
@@ -108,6 +109,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
   if (a === 'priere' && b === 'jour') return c === 'aujourdhui' || !c ? 'Prière du jour' : (themePaul(Number(c)) ? dateLongue(Number(c)) : 'Prière du jour');
   if (a === 'priere' && b === 'jours') return 'Prier comme Paul';
+  if (a === 'priere' && b === 'lecon') return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'theme') return PRIERES.find((x) => x.id === c)?.nom_court ?? PRIERES.find((x) => x.id === c)?.titre ?? 'Prière';
   if (a === 'priere' && b === 'veille') return 'Prière du jour';
   if (a === 'priere' && b === 'combat') return 'Prière';
@@ -122,6 +124,7 @@ function titre([a, b, c, d]) {
   if (a === 'grandir' && b === 'formation') return 'Formation';
   if (a === 'grandir' && b === 'serie') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Série';
   if (a === 'grandir' && b === 'tous') return 'Tous les enseignements';
+  if (a === 'grandir' && b === 'lecons-du-jour') return null;  // titre et retour dans l'image
   if (a === 'grandir' && b === 'niveau') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Enseignements';
   if (a === 'grandir' && b === 'enseignement') return ENSEIGNEMENTS.find((x) => x.id === c)?.titre ?? 'Enseignement';
   if (a === 'grandir' && b === 'nouveau-converti') return c ? (placeDans('nc', +c)?.niveau.nom || 'Enseignement') : null;
@@ -172,9 +175,10 @@ function Ecran({ r }) {
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
   if (a === 'jouer') return estUnJeu(b) ? <VersJeu jeu={b} id={c} /> : b === 'badges' ? <Badges /> : b === 'bloc' ? <BlocJeux id={c} /> : <Jouer />;
-  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
+  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? <Jeune /> : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
+  if (a === 'grandir' && b === 'lecons-du-jour') return <LeconsDuJour />;
   if (a === 'grandir' && b === 'formation') return <VersNiveaux />;   // les 38 leçons sont déjà rangées dans Fondations et Maturité
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
   if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;

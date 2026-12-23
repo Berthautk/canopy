@@ -99,6 +99,29 @@ Dans **`content/quiz/`**, un fichier par thème (modèle : `content/_modeles/que
 
 ---
 
+## Prier comme Paul : verset du jour, leçon et défi d'un jour
+
+Le jour de « Prier comme Paul » (`content/priere-paul/mois-N.json`, jour 1 = 15 décembre 2026) est la base de la journée.
+Dans l'objet d'un jour, on peut ajouter trois champs, tous facultatifs, à côté de `passage`, `verset`, etc. :
+
+```json
+"verset_du_jour": "Romains 8.37",
+"lecon": {
+  "titre": "Plus que vainqueurs",
+  "paragraphes": [
+    "Premier paragraphe de la narration du passage…",
+    "Deuxième paragraphe…"
+  ]
+},
+"defi": "Une phrase : ce que je fais aujourd'hui."
+```
+
+- `verset_du_jour` : une référence (un verset ou quelques versets, « Galates 5.22-23 ») prise dans le `passage` du jour. Le texte vient de la Bible de l'app.
+- `lecon` : la narration du passage. C'est « Ma leçon » de « Ma journée avec Dieu » et l'explication de la Méditation du jour.
+- `defi` : montré dans la leçon et dans la méditation.
+
+Sans ces champs, l'app garde l'ancien comportement (verset de `versets-du-jour.json`, leçon du parcours par niveau, méditation de `content/meditations/`).
+
 ## Publier
 
 1. Sur GitHub, dans le bon dossier de `content/` : **Add file → Create new file** (ou *Upload files*), collez le contenu, puis **Commit changes**.
