@@ -29,7 +29,7 @@ const PAGES = {
   priere: { jour: 'Prière du jour (Prier comme Paul)', maintenant: 'Prière du jour (Prier comme Paul)', veille: 'Prière du jour (Prier comme Paul)', veilles: 'Prière du jour (Prier comme Paul)',
     jours: 'Prier comme Paul : tous les jours', chercher: 'Prière sur mesure', demander: 'Demander la prière', journal: 'Mon journal de prière',
     theme: 'Prier pour l\'évangélisation : une fiche de prière', evangelisation: 'Prier pour l\'évangélisation : sujets de prière', combat: 'Prier pour l\'évangélisation : sujets de prière', besoin: 'Prière',
-    'pour-quelqu-un': 'Prier pour un proche', proche: 'Prier pour un proche', jeune: 'Jeûne', nuit: 'Nuit de prière', sommeil: 'Nuit de prière' },
+    'pour-quelqu-un': 'Prier pour un proche', proche: 'Prier pour un proche', jeune: 'Jeûne', nuit: 'Nuit de prière', retraite: 'Retraite spirituelle', sommeil: 'Nuit de prière' },
   bible: { lire: 'Bible : lire un chapitre', livres: 'Bible : livres de la Bible', recherche: 'Bible : rechercher', sujets: 'Bible : versets par sujet',
     chemin: 'Bible : chemin du salut', ressources: 'Bible : mes favoris', plan: 'Bible en un an (plan de lecture)', meditation: 'Bible : méditation du jour' },
   grandir: { enseignements: 'Enseignements : par niveau', tous: 'Enseignements : tous les enseignements', niveau: 'Enseignements : un niveau (Fondations, Maturité…)',

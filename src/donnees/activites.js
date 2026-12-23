@@ -33,6 +33,7 @@ export const TYPES = {
   priere: { nom: 'Prière', icone: 'priere' },
   enseignement: { nom: 'Enseignement', icone: 'grandir' },
   jeune: { nom: 'Jeûne', icone: 'soleil' },
+  retraite: { nom: 'Retraite spirituelle', icone: 'soleil' },
   plan: { nom: 'Bible en un an', icone: 'bible' },
 };
 
@@ -92,6 +93,6 @@ export function detailFidelite(v = activites.valeur, maintenant = Date.now()) {
     if (maintenant - new Date(a.debut) >= 30 * JOURS) continue;
     const o = m[a.type] || (m[a.type] = [0, 0]); o[1]++; if (a.fini) o[0]++;
   }
-  const noms = { enseignement: 'enseignements', veille: 'veilles', nuit: 'nuits de prière', priere: 'prières', jeune: 'jeûne', plan: 'Bible en un an' };
+  const noms = { enseignement: 'enseignements', veille: 'veilles', nuit: 'nuits de prière', priere: 'prières', jeune: 'jeûne', retraite: 'retraites', plan: 'Bible en un an' };
   return Object.entries(m).sort((a, b) => b[1][1] - a[1][1]).map(([t, [f, n]]) => [noms[t] || t, f, n]);
 }

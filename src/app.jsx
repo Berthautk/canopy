@@ -26,6 +26,8 @@ import { Telechargements } from './ecrans/audio/Telechargements.jsx';
 import { MiniLecteur, MiniVoix } from './composants/Audio.jsx';
 import { Priere, ThemePriere } from './ecrans/priere/Priere.jsx';
 import { Journal } from './ecrans/priere/Journal.jsx';
+import { Retraite, RetraiteEnCours, FicheRetraite, TITRES_RETRAITE } from './ecrans/priere/Retraite.jsx';
+import { RETRAITE } from './donnees/contenu.js';
 import { Jeune, JourDeJeune, FicheJeune, FICHES_JEUNE, TITRES_JEUNE } from './ecrans/priere/Jeune.jsx';
 import { Nuit } from './ecrans/priere/Nuit.jsx';
 import { JourPriere, JoursPriere } from './ecrans/priere/JourPriere.jsx';
@@ -95,6 +97,7 @@ function titre([a, b, c, d]) {
   if (a === 'ecrire') return 'Nous écrire';
   if (a === 'fidelite') return 'Ma fidélité';
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
+  if (a === 'priere' && b === 'retraite') return TITRES_RETRAITE[c] || 'Retraite spirituelle';
   if (a === 'priere' && b === 'jeune') return TITRES_JEUNE[c] || 'Jeûne';
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
   if (a === 'priere' && b === 'section' && c === 'journal') return null;  // titre et retour dans l'image
@@ -177,7 +180,7 @@ function Ecran({ r }) {
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
   if (a === 'jouer') return estUnJeu(b) ? <VersJeu jeu={b} id={c} /> : b === 'badges' ? <Badges /> : b === 'bloc' ? <BlocJeux id={c} /> : <Jouer />;
-  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} courte={r.params.courte === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'jeune' ? (c === 'aujourdhui' ? <JourDeJeune /> : FICHES_JEUNE[c] ? <FicheJeune id={c} key={c} /> : <Jeune />) : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
+  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} courte={r.params.courte === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'retraite' ? (c === 'maintenant' ? <RetraiteEnCours /> : RETRAITE.fiches[c] ? <FicheRetraite id={c} key={c} /> : <Retraite />) : b === 'jeune' ? (c === 'aujourdhui' ? <JourDeJeune /> : FICHES_JEUNE[c] ? <FicheJeune id={c} key={c} /> : <Jeune />) : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
   if (a === 'grandir' && b === 'lecons-du-jour') return <LeconsDuJour />;

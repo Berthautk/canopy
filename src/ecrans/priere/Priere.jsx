@@ -231,6 +231,8 @@ function AllerPlusLoin() {
         <span><b>Nuit de prière</b><small>{nuitCommencee() ? 'Ta nuit est commencée : continue' : 'Nuit conseillée : ' + v.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</small></span><Icone nom="chevron" taille={20} /></a>
       <a class="mq-ligne" href="#/priere/jeune"><img src="/assets/plus/jeune-v3.webp" alt="" loading="lazy" />
         <span><b>Jeûne</b><small>Apprendre, choisir, commencer</small></span><Icone nom="chevron" taille={20} /></a>
+      <a class="mq-ligne" href="#/priere/retraite"><img src="/assets/paysages/chemin-oliviers.webp" alt="" loading="lazy" />
+        <span><b>Retraite spirituelle</b><small>Deux heures, une matinée ou une journée</small></span><Icone nom="chevron" taille={20} /></a>
     </section>
   );
 }

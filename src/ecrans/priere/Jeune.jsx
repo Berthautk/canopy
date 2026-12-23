@@ -15,8 +15,8 @@ const GROUPE_JEUNE = 1;
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const MOIS_COURTS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
-const long = (t) => { const [a, m, j] = t.split('-').map(Number); const d = new Date(a, m - 1, j); return `${JOURS[d.getDay()]} ${j === 1 ? '1er' : j} ${MOIS[m - 1]}`; };
-const maj = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+export const long = (t) => { const [a, m, j] = t.split('-').map(Number); const d = new Date(a, m - 1, j); return `${JOURS[d.getDay()]} ${j === 1 ? '1er' : j} ${MOIS[m - 1]}`; };
+export const maj = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const P = (n) => `/assets/photos/${n}.webp`;
 export const TITRES_JEUNE = { aujourdhui: 'Mon jour de jeûne', sante: 'Ta santé d\'abord', pourquoi: 'Pourquoi jeûner ?', choisir: 'Quel jeûne choisir ?', etapes: 'Un jour de jeûne, pas à pas', converti: 'Je viens de me convertir', rythme: 'Mon rythme de jeûne', conges: 'Pendant mes congés' };
 
@@ -24,6 +24,11 @@ const Ligne = ({ lien, image, titre, texte }) => <a class="mq-ligne" href={'#/' 
 const Sante = () => (
   <a class="jn-sante" href="#/priere/jeune/sante"><Icone nom="coeur" taille={28} />
     <span><b>Ta santé d'abord</b><small>Malade, sous traitement, enceinte ou tu allaites : ne jeûne pas de nourriture. D'autres jeûnes existent.</small></span><Icone nom="chevron" taille={20} /></a>);
+
+// Les jours qui viennent, à toucher (utilisé aussi par la retraite spirituelle).
+export const ChoixJour = ({ choisi, choisir, nombre = 14 }) => (
+  <div class="jn-jours" role="group" aria-label="Choisir mon jour">{joursSuivants(nombre + 1).slice(1).map((j) => { const [n, d, m] = long(j).split(' '); return (
+    <button type="button" aria-pressed={j === choisi} aria-label={long(j)} onClick={() => choisir(j)}><small>{n.slice(0, 3)}.</small>{d} {MOIS_COURTS[MOIS.indexOf(m)]}</button>); })}</div>);
 
 function MonProchain() {
   const etat = useSignal(jeune), [choix, setChoix] = useState(false), auj = jourTexte(new Date());
@@ -44,8 +49,7 @@ function MonProchain() {
         {!fait && <a class="jn-or" href="#/priere/jeune/aujourdhui">Je jeûne aujourd'hui</a>}
         <button type="button" aria-expanded={choix} onClick={() => setChoix(!choix)}>{choisi ? 'Changer de jour' : 'Choisir mon jour'}</button>
       </div>
-      {choix && <div class="jn-jours" role="group" aria-label="Choisir mon jour">{joursSuivants(15).slice(1).map((j) => { const [n, d, m] = long(j).split(' '); return (
-        <button type="button" aria-pressed={j === choisi} aria-label={long(j)} onClick={() => { choisirJour(j); setChoix(false); notifier('C\'est noté : ' + long(j)); }}><small>{n.slice(0, 3)}.</small>{d} {MOIS_COURTS[MOIS.indexOf(m)]}</button>); })}</div>}
+      {choix && <ChoixJour choisi={choisi} choisir={(j) => { choisirJour(j); setChoix(false); notifier('C\'est noté : ' + long(j)); }} />}
     </section>);
 }
 
@@ -60,7 +64,7 @@ export function Jeune() {
         <nav class="jn-buts" aria-label="Les enseignements sur le jeûne">
           {BUTS.map(([id, t]) => [ENSEIGNEMENTS.find((x) => x.id === id), t]).filter(([e]) => e).map(([e, t]) => <a href={'#/grandir/enseignement/' + e.id} aria-label={`${t}. ${e.titre}, ${e.lecture_minutes} minutes de lecture`}><img src={e.image} alt="" loading="lazy" /><b>{t}</b></a>)}
         </nav>
-        <a class="jn-suite" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>Voir aussi : intercéder, veiller, la retraite ›</a>
+        <a class="jn-suite" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>Voir aussi : intercéder, veiller ›</a>
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Bien jeûner</h2>
@@ -73,6 +77,7 @@ export function Jeune() {
         <h2 class="mq-titre">Programmes</h2>
         <Ligne lien="priere/pour-quelqu-un" image={P('prier-pour-un-ami')} titre="21 jours pour un proche" texte="Chaque jour, quoi lire et pour quoi prier" />
         <Ligne lien="priere/jeune/conges" image={P('plus-lecture-banc')} titre="Une semaine pendant mes congés" texte="Je dis quand, Yeshaya me le rappelle" />
+        <Ligne lien="priere/retraite" image="/assets/paysages/chemin-oliviers.webp" titre="Une retraite spirituelle" texte="Deux heures, une matinée ou une journée" />
       </section>
     </div>
   );

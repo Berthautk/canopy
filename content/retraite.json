@@ -1,0 +1,489 @@
+{
+ "version": 1,
+ "auteur": "Yeshaya",
+ "source": "Textes repris mot pour mot de l'enseignement « La retraite spirituelle : s'isoler avec Dieu » (enseignement-retraite-spirituelle).",
+ "enseignement": "enseignement-retraite-spirituelle",
+ "intro": "Ce n'est pas une règle : adapte-le à ton énergie, à ta situation et à ce que Dieu te met à cœur.",
+ "durees": [
+  {
+   "id": "courte",
+   "titre": "2 heures",
+   "detail": "pour débuter",
+   "etapes": [
+    [
+     "louange",
+     15,
+     "Louange"
+    ],
+    [
+     "confession",
+     15
+    ],
+    [
+     "parole",
+     40
+    ],
+    [
+     "silence",
+     30
+    ],
+    [
+     "ecrire",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "matinee",
+   "titre": "Une matinée",
+   "detail": "6 h à 12 h 15",
+   "etapes": [
+    [
+     "louange",
+     30
+    ],
+    [
+     "confession",
+     30
+    ],
+    [
+     "parole",
+     90
+    ],
+    [
+     "petitdej",
+     30
+    ],
+    [
+     "intercession",
+     90
+    ],
+    [
+     "silence",
+     60
+    ],
+    [
+     "ecrire",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "journee",
+   "titre": "Une journée",
+   "detail": "6 h à 17 h 30",
+   "etapes": [
+    [
+     "louange",
+     30
+    ],
+    [
+     "confession",
+     30
+    ],
+    [
+     "parole",
+     90
+    ],
+    [
+     "petitdej",
+     30
+    ],
+    [
+     "intercession",
+     90
+    ],
+    [
+     "silence",
+     60
+    ],
+    [
+     "ecrire",
+     45
+    ],
+    [
+     "dejeuner",
+     45
+    ],
+    [
+     "repos",
+     60
+    ],
+    [
+     "etude",
+     90
+    ],
+    [
+     "besoins",
+     60
+    ],
+    [
+     "combat",
+     30
+    ],
+    [
+     "cloture",
+     30
+    ]
+   ]
+  }
+ ],
+ "etapes": [
+  {
+   "id": "louange",
+   "titre": "Réveil et louange",
+   "minutes": 30,
+   "blocs": [
+    {
+     "texte": "Commence par la louange. Remercie Dieu pour la vie de cette journée. Lis un psaume de louange : le Psaume 103, le Psaume 145, ou le Psaume 148. N'ouvre pas encore de demande : adore d'abord."
+    },
+    {
+     "verset": "Ps 103"
+    }
+   ]
+  },
+  {
+   "id": "confession",
+   "titre": "Confession et nettoyage intérieur",
+   "minutes": 30,
+   "blocs": [
+    {
+     "texte": "Laisse le Saint-Esprit te montrer ce qui bloque la communion. Confesse sans retenue. Reçois le pardon par la foi. Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+    },
+    {
+     "verset": "1 Jn 1:9"
+    }
+   ]
+  },
+  {
+   "id": "parole",
+   "titre": "Lecture profonde de la Parole",
+   "minutes": 90,
+   "blocs": [
+    {
+     "texte": "Lis lentement un livre de la Bible, par exemple l'Évangile de Jean ou la lettre aux Philippiens. Arrête-toi quand un verset te touche. Note-le. Pose quatre questions : que dit ce texte ? Que me dit Dieu à travers lui ? Que dois-je changer ? Que dois-je croire ?"
+    }
+   ]
+  },
+  {
+   "id": "petitdej",
+   "titre": "Petit-déjeuner léger",
+   "minutes": 30,
+   "blocs": [
+    {
+     "texte": "Un repas simple : un fruit, du pain, de l'eau. En silence si possible. Mange avec reconnaissance."
+    }
+   ]
+  },
+  {
+   "id": "intercession",
+   "titre": "Intercession",
+   "minutes": 90,
+   "blocs": [
+    {
+     "texte": "Prie pour ta famille, ton église, tes collègues non convertis, ton pays. Sois précis. Nomme les personnes, et les situations."
+    }
+   ]
+  },
+  {
+   "id": "silence",
+   "titre": "Silence et écoute",
+   "minutes": 60,
+   "blocs": [
+    {
+     "texte": "C'est la partie la plus précieuse. Assieds-toi en silence. Ne dis rien. Écoute. Les pensées parasites vont venir : la liste des courses, le travail, les soucis. Note-les sur ton cahier et reviens au silence."
+    },
+    {
+     "verset": "1 R 19:11-12"
+    },
+    {
+     "texte": "Souviens-toi d'Élie : Dieu était dans le murmure doux et léger. Ne t'attends pas forcément à une voix audible. Dieu parle souvent par une pensée, un verset qui revient, une paix, une conviction. Teste toujours ce que tu crois avoir entendu avec la Parole : Dieu ne se contredit jamais."
+    }
+   ]
+  },
+  {
+   "id": "ecrire",
+   "titre": "Écrire dans ton cahier",
+   "minutes": 45,
+   "blocs": [
+    {
+     "texte": "Écris ce que Dieu t'a montré, les engagements que tu veux prendre, les changements à faire."
+    }
+   ]
+  },
+  {
+   "id": "dejeuner",
+   "titre": "Déjeuner",
+   "minutes": 45,
+   "blocs": [
+    {
+     "texte": "Un repas simple, en conscience. Remercie Dieu."
+    }
+   ]
+  },
+  {
+   "id": "repos",
+   "titre": "Repos ou marche méditative",
+   "minutes": 60,
+   "blocs": [
+    {
+     "texte": "Dieu parle aussi pendant le repos. Le psalmiste dit : c'est en vain que vous vous levez matin, que vous vous couchez tard, et que vous mangez le pain de douleur ; il en donne autant à ses bien-aimés pendant leur sommeil. Marche lentement, sans musique, en méditant un verset. Ou repose-toi. Une sieste n'est pas un échec."
+    },
+    {
+     "verset": "Ps 127:2"
+    }
+   ]
+  },
+  {
+   "id": "etude",
+   "titre": "Étude d'un thème",
+   "minutes": 90,
+   "blocs": [
+    {
+     "texte": "Approfondis un sujet que Dieu t'a mis sur le cœur : le pardon, la foi, la pureté, l'appel. Compare plusieurs textes. Prends des notes."
+    }
+   ]
+  },
+  {
+   "id": "besoins",
+   "titre": "Prière personnelle intense",
+   "minutes": 60,
+   "blocs": [
+    {
+     "texte": "Présente à Dieu tes besoins personnels : ta famille, ta santé, tes finances, ton avenir. Rappelle-lui ses promesses, et laisse la paix venir."
+    }
+   ]
+  },
+  {
+   "id": "combat",
+   "titre": "Combat spirituel",
+   "minutes": 30,
+   "blocs": [
+    {
+     "texte": "Un temps de prière plus ferme pour des situations bloquées, ou des liens à briser. Appuie-toi sur la Parole et le nom de Jésus, avec humilité."
+    }
+   ]
+  },
+  {
+   "id": "cloture",
+   "titre": "Bénédiction et clôture",
+   "minutes": 30,
+   "blocs": [
+    {
+     "texte": "Remercie Dieu. Lis la bénédiction du livre des Nombres : que l'Éternel te bénisse, et qu'il te garde ! Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce ! Que l'Éternel tourne sa face vers toi, et qu'il te donne la paix !"
+    },
+    {
+     "verset": "Nb 6:24-26"
+    },
+    {
+     "texte": "Et décide de trois choses concrètes que tu mettras en pratique dans les sept jours. Écris-les. Une retraite qui ne change rien à la vie ordinaire n'est qu'un beau souvenir."
+    }
+   ]
+  }
+ ],
+ "fiches": {
+  "preparer": [
+   {
+    "sous_titre": "Prévoir et planifier"
+   },
+   {
+    "texte": "La première condition d'une retraite, c'est de la prévoir. Si tu attends de « trouver du temps », tu n'en trouveras jamais. Inscris-la sur ton agenda, comme un rendez-vous important. Dis-le à ta famille. Organise ton travail. Si tu as des enfants, prévois quelqu'un pour les garder."
+   },
+   {
+    "texte": "L'ennemi fait tout pour empêcher une retraite. À l'approche du jour, des urgences surgissent, des visites inattendues, des malentendus. Prie à l'avance, et tiens ta décision."
+   },
+   {
+    "sous_titre": "Le lieu"
+   },
+   {
+    "texte": "Choisis un lieu où tu seras vraiment seul, loin des distractions. Cela peut être : une pièce fermée chez toi ou chez un ami, un coin de nature calme, une colline, un jardin, un centre de prière, une salle d'église vide. Tu n'as pas besoin d'un lieu lointain ni coûteux. Jésus priait sur une montagne, mais aussi dans un jardin, et même sur un bateau."
+   },
+   {
+    "sous_titre": "Ce qu'il faut emporter"
+   },
+   {
+    "texte": "Une Bible, un cahier et un stylo, de l'eau, de la nourriture simple (fruits, pain, arachides), peut-être un livre de méditation. Si tu es en plein air, une natte ou une couverture. C'est tout. Tu ne viens pas pour consommer, mais pour écouter."
+   },
+   {
+    "sous_titre": "Ce qu'il faut laisser"
+   },
+   {
+    "texte": "Le téléphone : mets-le en mode avion avant d'arriver, ou éteins-le. C'est la règle la plus difficile, et la plus importante. Laisse aussi les soucis du travail, la liste des tâches, les réseaux sociaux. Si c'est vraiment nécessaire, tu peux prévenir un proche que tu seras injoignable jusqu'à telle heure, et lui indiquer comment te joindre en cas d'urgence."
+   },
+   {
+    "sous_titre": "L'état d'esprit"
+   },
+   {
+    "texte": "Ne viens pas avec une liste de demandes. Viens avec un cœur ouvert. Marthe était occupée à beaucoup de choses, mais Marie s'était assise aux pieds de Jésus pour l'écouter. Et Jésus dit que Marie avait choisi la bonne part."
+   },
+   {
+    "verset": "Lc 10:38-42"
+   },
+   {
+    "texte": "Jésus a même dit à ses apôtres, après une période de service intense : venez à l'écart dans un lieu désert, et reposez-vous un peu. Car il y avait beaucoup de gens qui allaient et venaient, et ils n'avaient pas même le temps de manger."
+   },
+   {
+    "verset": "Mc 6:31"
+   },
+   {
+    "texte": "La retraite commence quand le bruit s'arrête. Ne remplis pas le silence avec de la musique ou des médias. Tu viens pour écouter Dieu, pas pour consommer du contenu, même chrétien."
+   }
+  ],
+  "situation": [
+   {
+    "sous_titre": "Si tu as peu de temps"
+   },
+   {
+    "texte": "Tu n'as pas toujours une journée entière. Une demi-journée, de cinq heures à treize heures par exemple, peut déjà être transformatrice. Ou une soirée de trois heures. Ou même une heure et demie le samedi matin. Ce qui compte, c'est la régularité et la qualité. Mieux vaut une petite retraite mensuelle bien vécue qu'une grande retraite jamais réalisée."
+   },
+   {
+    "sous_titre": "Si tu as de jeunes enfants"
+   },
+   {
+    "texte": "Une mère ou un père de jeunes enfants peut sentir que la retraite est impossible. Pourtant, c'est souvent dans ces périodes que le besoin est le plus fort. Organisez-vous à deux : un parent garde les enfants pendant que l'autre fait sa retraite, puis on échange. Ou demande à une famille de l'église de garder les enfants. Dans la famille de Dieu, aider quelqu'un à se retirer pour prier est un vrai service."
+   },
+   {
+    "sous_titre": "Si tu n'as pas beaucoup de moyens"
+   },
+   {
+    "texte": "Tu n'as pas besoin de payer un hôtel ou un centre de retraite. Un coin de colline, un jardin, une salle d'église vide, la maison d'un ami qui voyage, tout peut convenir. Jésus a prié sur une barque, sur une montagne, dans un jardin. La retraite est une affaire de cœur, pas de portefeuille."
+   },
+   {
+    "sous_titre": "Si tu es occupé"
+   },
+   {
+    "texte": "Les plus occupés sont souvent ceux qui en ont le plus besoin. Martin Luther disait, dit-on : « J'ai tant à faire aujourd'hui que je dois prier trois heures au lieu d'une. » Que cette phrase soit exacte ou non, l'idée est juste : plus la tâche est grande, plus la dépendance de Dieu doit l'être."
+   },
+   {
+    "sous_titre": "Si tu t'endors"
+   },
+   {
+    "texte": "Si le sommeil te prend pendant la retraite, laisse-toi dormir. Ton corps en a besoin. Dieu a parlé dans des songes à Jacob, à Joseph, à Salomon. Au réveil, note tes rêves, mais ne leur accorde pas plus de valeur qu'ils n'en ont. Tout rêve doit être examiné avec la Parole et avec la prudence."
+   },
+   {
+    "verset": "Nb 12:6"
+   },
+   {
+    "sous_titre": "Après la retraite"
+   },
+   {
+    "texte": "Partage les principales choses que Dieu t'a dites avec un proche de confiance, un conjoint, un pasteur, un ami mûr. Salomon dit : deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon."
+   },
+   {
+    "verset": "Ec 4:9-10"
+   },
+   {
+    "texte": "Mets en pratique dans les quarante-huit heures. La désobéissance à la lumière reçue ferme les lumières suivantes."
+   },
+   {
+    "texte": "On raconte l'histoire d'une infirmière d'un hôpital de brousse, épuisée par le travail et les nuits de garde. Elle était sur le point de tout abandonner, y compris sa foi. Sa responsable, une sœur plus âgée, lui a dit : « Prends deux jours, va au bord de la rivière avec ta Bible, et ne fais rien d'autre. » Elle a protesté qu'elle n'avait pas le temps. La responsable a insisté. Pendant ces deux jours, elle a pleuré, dormi, lu les psaumes, prié. Elle est revenue changée : elle n'avait plus de miracle ni de vision, mais une paix et une force retrouvées. Elle a travaillé vingt ans de plus dans cet hôpital. Un temps de retraite a sauvé sa vocation."
+   }
+  ],
+  "exemples": [
+   {
+    "sous_titre": "Jésus : avant les décisions, après les succès, dans la douleur"
+   },
+   {
+    "texte": "Jésus se retirait dans des moments clés. Avant les grandes décisions : il passa la nuit à prier avant de choisir ses douze apôtres. Après les grands succès : après avoir nourri cinq mille hommes, il renvoya la foule, et monta sur la montagne pour prier à l'écart. Dans la douleur : avant son arrestation, il alla à Gethsémané, avec ses disciples, puis s'éloigna d'eux pour prier seul, jusqu'à suer de grosses gouttes de sang."
+   },
+   {
+    "verset": "Mc 1:35-38"
+   },
+   {
+    "verset": "Lc 6:12-13"
+   },
+   {
+    "verset": "Mt 14:13-23"
+   },
+   {
+    "texte": "Remarque que Jésus se retirait dans le succès comme dans l'épreuve. Dans le succès, il y a un danger d'orgueil et de dispersion. Dans l'épreuve, il y a le besoin de force. À chaque fois, il revenait à son Père."
+   },
+   {
+    "sous_titre": "Moïse sur la montagne"
+   },
+   {
+    "texte": "Moïse est monté sur la montagne du Sinaï. La nuée couvrit la montagne. La gloire de l'Éternel reposa sur la montagne, et la nuée la couvrit pendant six jours. Le septième jour, l'Éternel appela Moïse du milieu de la nuée. Moïse entra dans la nuée, et il monta sur la montagne. Moïse demeura sur la montagne quarante jours et quarante nuits."
+   },
+   {
+    "verset": "Ex 24:15-18"
+   },
+   {
+    "texte": "C'est sur cette montagne que Dieu lui a donné la loi. C'est aussi là qu'il a été préparé au leadership. Les plus grandes missions sont précédées de longs moments avec Dieu."
+   },
+   {
+    "sous_titre": "Élie à l'Horeb"
+   },
+   {
+    "texte": "Élie venait de gagner une grande victoire sur le mont Carmel contre les prophètes de Baal. Mais la reine Jézabel l'a menacé de mort. Épuisé, découragé, Élie s'est enfui dans le désert, s'est assis sous un genêt et a demandé à mourir. Ce que Dieu a fait est remarquable : il ne l'a pas grondé. Un ange l'a touché et lui a dit : lève-toi, mange. Il y avait près de sa tête un gâteau cuit sur des pierres et une cruche d'eau. Il mangea et but, puis se recoucha. L'ange revint une deuxième fois : lève-toi, mange, car le chemin est trop long pour toi. Alors Élie marcha quarante jours jusqu'à l'Horeb, la montagne de Dieu."
+   },
+   {
+    "verset": "1 R 19:1-18"
+   },
+   {
+    "texte": "Là, Dieu lui a parlé : il y a eu un vent violent, mais l'Éternel n'était pas dans le vent. Puis un tremblement de terre, mais l'Éternel n'était pas dans le tremblement de terre. Puis un feu, mais l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger. Voilà où Dieu était. Beaucoup d'entre nous cherchons Dieu dans les grands événements. Il parle souvent dans le silence. Élie a eu besoin d'une retraite pour se restaurer physiquement et spirituellement, avant de recevoir une nouvelle mission."
+   },
+   {
+    "texte": "Parfois, ce dont tu as besoin quand tu es épuisé, ce n'est pas d'un autre effort, mais d'un sommeil, d'un repas, et d'un moment de silence avec Dieu."
+   },
+   {
+    "sous_titre": "Paul en Arabie"
+   },
+   {
+    "texte": "Après sa conversion, Paul n'a pas couru à Jérusalem pour consulter les apôtres. Il écrit : je ne consultai ni la chair ni le sang, et je ne montai pas à Jérusalem vers ceux qui étaient apôtres avant moi, mais je partis pour l'Arabie. Il y est resté un certain temps, puis il est retourné à Damas. Ce n'est que trois ans plus tard qu'il est monté à Jérusalem."
+   },
+   {
+    "verset": "Ga 1:15-18"
+   },
+   {
+    "texte": "Paul avait besoin de temps, seul avec Dieu, pour être formé. Il avait été un fanatique de la loi. Il avait tout à désapprendre et à réapprendre. Cette retraite prolongée a posé le fondement de tout son ministère."
+   },
+   {
+    "sous_titre": "Pourquoi ces hommes se retiraient-ils ?"
+   },
+   {
+    "texte": "Ces exemples nous montrent plusieurs raisons : se préparer à une mission, recevoir une direction, être restauré, être formé, être seul avec Dieu. Aucun n'a eu besoin de grands moyens. Ils avaient simplement besoin d'un lieu calme et d'un cœur disponible."
+   }
+  ],
+  "pieges": [
+   {
+    "sous_titre": "Les pièges"
+   },
+   {
+    "texte": "Quelques pièges à éviter. Le premier, c'est de faire de la retraite un exploit : « J'ai passé onze heures seul avec Dieu, regardez comme je suis spirituel. » Jésus dit : quand tu jeûnes, parfume ta tête et lave ton visage, afin de ne pas montrer aux hommes que tu jeûnes. Une retraite se vit dans le secret."
+   },
+   {
+    "verset": "Mt 6:16-18"
+   },
+   {
+    "texte": "Le deuxième piège, c'est de chercher des expériences plutôt que Dieu. Certains partent en retraite en espérant avoir une vision, une voix, un rêve. Quand rien n'arrive, ils sont déçus. Mais Dieu est présent même quand tu ne sens rien. Sans la foi, il est impossible de lui être agréable. La foi croit sans voir."
+   },
+   {
+    "verset": "Hé 11:6"
+   },
+   {
+    "texte": "Le troisième piège, c'est de retourner à la vie ordinaire sans rien changer. Jacques dit : mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements. Celui qui écoute la parole sans la mettre en pratique ressemble à un homme qui regarde dans un miroir son visage naturel, et qui, après s'être regardé, s'en va, et oublie aussitôt quel il était."
+   },
+   {
+    "verset": "Ja 1:22-25"
+   },
+   {
+    "sous_titre": "Les fruits"
+   },
+   {
+    "texte": "Après une vraie retraite, on remarque souvent des fruits : une paix plus profonde, une clarté sur certaines décisions, un cœur plus doux envers les autres, une faim nouvelle pour la Parole, une capacité de supporter les difficultés. La paix de Dieu, qui surpasse toute intelligence, garde les cœurs et les pensées en Jésus-Christ."
+   },
+   {
+    "verset": "Ph 4:6-7"
+   },
+   {
+    "texte": "Ce sont les fruits de l'Esprit qui se développent : l'amour, la joie, la paix, la patience, la bonté."
+   },
+   {
+    "verset": "Ga 5:22-23"
+   },
+   {
+    "texte": "Pour terminer, pense à Jésus qui, le matin, bien avant le jour, sortait pour aller dans un lieu désert. Si le Fils de Dieu ne pouvait pas se passer de ce temps avec son Père, nous en avons encore plus besoin. Si tu n'as jamais fait de retraite, commence petit : deux heures, un samedi matin, avec ta Bible, un cahier, ton téléphone éteint. Et laisse Dieu te surprendre. Ce que tu y trouveras, ce n'est pas seulement du repos. C'est une présence."
+   }
+  ]
+ }
+}

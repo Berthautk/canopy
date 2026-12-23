@@ -31,6 +31,7 @@ export const RUBRIQUES = {
     ['maintenant', 'Prière du jour', 'soleil', 'Prier comme Paul : une fiche par jour, et la nuit de prière', 'priere/jour/aujourdhui', ['priere', 'priere/jour', 'priere/jours', 'priere/veille', 'priere/maintenant', 'priere/nuit', 'priere/sommeil', 'priere/section/veilles', 'priere/besoin', 'priere/theme', 'priere/chercher']],
     ['proche', 'Prier pour un proche', 'groupe', 'Prier pour quelqu\'un, un jour à la fois', 'priere/pour-quelqu-un', ['priere/section/proche']],
     ['jeune', 'Jeûne', 'lune', 'Mon rythme de jeûne, les programmes, l\'enseignement', 'priere/jeune', []],
+    ['retraite', 'Retraite spirituelle', 'soleil', 'Deux heures, une matinée ou une journée seul avec Dieu', 'priere/retraite', []],
     ['evangelisation', 'Prier pour l\'évangélisation', 'evangeliser', 'Des sujets de prière à prier avant d\'évangéliser', 'priere/section/evangelisation', ['priere/combat', 'priere/section/combat']],
     ['journal', 'Mon journal', 'note', 'Mes requêtes, les réponses de Dieu, demander la prière', 'priere/section/journal', ['priere/journal', 'priere/demander']],
   ] },
@@ -70,6 +71,7 @@ const GROUPES = [
     ['plan', 'calendrier', 'Plan Bible 1\u00a0an', 'bible/plan', 'lecture lire annee'],
     ['meditation', 'ampoule', 'Méditation', 'bible/meditation', 'mediter parole jour'],
     ['jeune', 'lune', 'Jeûne', 'priere/jeune', 'jeuner priere'],
+    ['retraite', 'soleil', 'Retraite', 'priere/retraite', 'retraite spirituelle silence seul isoler desert priere'],
     ['ecouter', 'casque', 'Écouter', 'ecouter', 'audio son voix'],
     ['jeux', 'jeu', 'Jeux', 'jouer', 'jouer quiz enfants'],
     ['vaincre', 'drapeau', 'Vaincre en 90 jours', 'orizon', 'pornographie masturbation dependance addiction liberer purete'],
@@ -96,7 +98,7 @@ const APPLICATION = [
 // Les images du panneau « Plus » (public/assets/plus/).
 const IMAGES = { accompagner: 'accompagner', evangeliser: 'evangeliser', jeux: 'jeux', ecouter: 'ecouter', vaincre: 'vaincre90', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', islam: 'islam',
   temoignages: 'temoignages', annonces: 'annonces', nouveautes: 'nouveautes', disciples: 'disciples', journal: 'journal', demander: 'demander-priere', favoris: 'favoris', telephone: 'installer', espace: 'mon-espace', reglages: 'reglages', partager: 'partager', ecrire: 'nous-ecrire', apropos: 'a-propos', confid: 'confidentialite' };
-const imageDe = (id) => (id === 'fidelite' ? '/assets/photos/prier-colline-soleil.webp' : `/assets/plus/${IMAGES[id]}-v3.webp`);
+const imageDe = (id) => (id === 'fidelite' ? '/assets/photos/prier-colline-soleil.webp' : id === 'retraite' ? '/assets/paysages/chemin-oliviers.webp' : `/assets/plus/${IMAGES[id]}-v3.webp`);
 const CASES = [DEMANDER, ...GROUPES.flatMap(([, l]) => l), ...APPLICATION];
 const SIMPLE = Object.fromEntries(CASES.map((x) => [x[0], x]));
 const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];

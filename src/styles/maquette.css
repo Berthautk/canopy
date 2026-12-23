@@ -1331,3 +1331,45 @@
 :root[data-taille='tres-grand'] .jn-buts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 :root[data-taille='tres-grand'] .jn-buts b { font-size: .9rem; }
 .jn-fiche > p { margin: 0 2px 12px; }
+
+/* Retraite spirituelle (validé le 23 déc. 2026) */
+.rt-hero h1 { font-size: 1.55rem; }
+.rt-durees { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin-top: 10px; }
+.rt-durees button { min-height: 66px; padding: 7px 4px; border-radius: 15px; border: 1.5px solid rgba(255, 255, 255, .4); background: none; color: #fff; font: 700 .96rem/1.2 var(--police-titre); }
+.rt-durees small { display: block; margin-top: 2px; font-size: .84rem; font-weight: 600; }
+.rt-durees button[aria-pressed='true'] { background: #FBE08A; border-color: #FBE08A; color: #172B49; }
+.rt-programme { margin-top: 8px; }
+.rt-programme summary { min-height: 40px; display: flex; align-items: center; color: #FBE08A; font-weight: 700; cursor: pointer; }
+.rt-programme ol { margin: 0 0 8px; padding: 0; list-style: none; }
+.rt-programme li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid rgba(255, 255, 255, .16); }
+.rt-programme li b { font-weight: 600; } .rt-programme li small { flex: none; }
+.rt-programme p { font-size: .93rem; }
+.rt-deux { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 9px; }
+.rt-deux div, .rt-faite, .rt-liste { padding: 12px 13px; border-radius: 17px; background: var(--surface, #fff); border: 1.5px solid #EFE3C5; color: var(--titre); }
+.rt-deux b { font: 700 1rem/1.2 var(--police-titre); }
+.rt-deux p { margin: 4px 0 0; font-size: .96rem; line-height: 1.45; color: var(--texte); }
+:root[data-theme='sombre'] :is(.rt-deux div, .rt-faite, .rt-liste) { border-color: rgba(255, 255, 255, .16); }
+.rt-etape p + p { margin-top: 9px; }
+.rt-etape a { color: #FBE08A; }
+.rt-etape .jn-or { color: #172B49; }
+.rt-etape .rt-reste { margin-top: 11px; padding-left: 10px; border-left: 3px solid #F2B722; font-weight: 700; }
+.rt-sonner { border-color: #C9A553; background: var(--surface, #fff); color: var(--titre); cursor: pointer; }
+:root[data-theme='sombre'] .rt-sonner { background: var(--surface); }
+.rt-sonner > svg, :root[data-theme='sombre'] .rt-sonner > svg { color: var(--or-fonce); }
+.rt-sonner input { flex: none; width: 26px; height: 26px; accent-color: #1f8a47; }
+.rt-liste { margin: 0; padding: 4px 13px; list-style: none; }
+.rt-liste li { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 6px 0; border-bottom: 1px solid rgba(160, 140, 90, .25); }
+.rt-liste li:last-child { border: 0; }
+.rt-liste em { flex: none; width: 84px; font-style: normal; font-weight: 700; font-size: .93rem; color: var(--or-fonce); }
+.rt-liste b { flex: 1; min-width: 0; font: 700 .97rem/1.25 var(--police-titre); }
+.rt-liste small { flex: none; font-size: .88rem; }
+.rt-fait b { opacity: .6; } .rt-fait em { color: #1f8a47; }
+.rt-faite summary { display: flex; align-items: center; gap: 9px; min-height: 40px; list-style: none; cursor: pointer; }
+.rt-faite summary::-webkit-details-marker { display: none; }
+.rt-faite summary b { flex: 1; font: 700 1rem/1.25 var(--police-titre); }
+.rt-faite h3 { margin: 10px 0 3px; font: 700 .98rem/1.25 var(--police-titre); color: var(--titre); }
+.rt-faite p { margin: 0; white-space: pre-wrap; line-height: 1.5; color: var(--texte); overflow-wrap: anywhere; }
+.rt-faite ol { margin: 0; padding-left: 22px; line-height: 1.5; color: var(--texte); overflow-wrap: anywhere; }
+.rt-fiche h3 { margin: 20px 2px 6px; font-size: 1.15rem; } .rt-fiche h3:first-child { margin-top: 0; }
+.rt-fiche .cite { margin: 0 0 12px; }
+@media (max-width: 360px) { .rt-durees button { font-size: .86rem; } .rt-durees small { font-size: .78rem; } .rt-hero h1 { font-size: 1.4rem; } }
