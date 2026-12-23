@@ -45,9 +45,8 @@ export const RUBRIQUES = {
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
   ] },
-  evangeliser: { libelle: 'Évangéliser', icone: 'evangeliser', route: 'evangeliser/methodes', subs: [
-    ['methodes', 'Méthodes faciles', 'cible', 'Des méthodes faciles pour parler de Jésus', 'evangeliser/methodes', []],
-    ['annoncer', 'Tout voir', 'evangeliser', 'Toutes les rubriques : annoncer l\'Évangile, pourquoi partager, apprendre à témoigner', 'evangeliser', ['evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique/presenter', 'evangeliser/rubrique/motivation', 'evangeliser/rubrique/formation', 'evangeliser/rubrique/suite', 'evangeliser/rubrique/temoignages']],
+  evangeliser: { libelle: 'Évangéliser', icone: 'evangeliser', route: 'evangeliser', subs: [
+    ['accueil', 'Tout Évangéliser', 'evangeliser', 'Annoncer Jésus, selon la personne, se préparer, la suite', 'evangeliser', ['evangeliser/methodes', 'evangeliser/message', 'evangeliser/article', 'evangeliser/outil', 'evangeliser/rubrique']],
     ['conv', 'Conversations', 'groupe', 'Des exemples pour savoir quoi dire', 'evangeliser/rubrique/dialogues', ['evangeliser/dialogue', 'evangeliser/conversation']],
     ['questions', 'Questions difficiles', 'info', 'Répondre avec douceur et vérité', 'evangeliser/rubrique/objection', ['evangeliser/article/objection-']],
     ['religion', 'Selon sa religion', 'bible', 'Parler de Jésus avec respect', 'evangeliser/rubrique/approches', ['evangeliser/approche']],
@@ -62,7 +61,7 @@ const DEMANDER = ['demander', 'coeur', 'Demander la prière', 'priere/demander',
 const GROUPES = [
   ['Servir les autres', [
     ['accompagner', 'groupe', 'Accompagner', 'accompagner', 'nouveau converti berger suivi disciple affermissement'],
-    ['evangeliser', 'evangeliser', 'Évangéliser', 'evangeliser/methodes', 'evangile evangelisation temoigner methodes parler jesus'],
+    ['evangeliser', 'evangeliser', 'Évangéliser', 'evangeliser', 'evangile evangelisation temoigner methodes parler jesus'],
     ['proche', 'groupe', 'Prier pour un proche', 'priere/pour-quelqu-un', 'priere famille ami malade intercession'],
     ['temoignages', 'radio', 'Témoignages', 'temoignages', 'videos vies changees'],
     ['disciples', 'groupe', 'Mes disciples', 'accompagner/encadreur', 'berger suivi'],
@@ -104,8 +103,8 @@ const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
 const CLE = 'yeshaya:barre-du-bas';
 // Les quatre onglets sont les mêmes pour tout le monde (on peut s'entraider et s'expliquer plus facilement).
 const barre = signal(DEFAUT);
-// Accueil et Prière n'ont plus de petite barre : tout est sur la page.
-const SANS_PETITE_BARRE = ['accueil', 'priere', 'grandir'];
+// Accueil, Prière, Enseignements et Évangéliser n'ont plus de petite barre : tout est sur la page.
+const SANS_PETITE_BARRE = ['accueil', 'priere', 'grandir', 'evangeliser'];
 
 // Mode « concentré » : un écran de prière ou d'enseignement en plein écran cache toute la navigation.
 export const concentre = signal(0);

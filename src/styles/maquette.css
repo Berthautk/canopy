@@ -1213,3 +1213,18 @@
 .plus-resultats > p { margin: 16px 4px; line-height: 1.45; }
 :root[data-theme='sombre'] .plus-prier { background: #26406b; }
 @media (max-width: 374px) { .plus-feuille .plus-grille { gap: 12px 4px; } .plus-feuille .plus-grille__el { font-size: .74rem; letter-spacing: -.01em; } .plus-feuille .plus-grille__ic { width: 60px; height: 60px; } }
+
+/* Évangéliser (validé le 23 déc. 2026) : un seul écran, dans l'ordre de la rencontre. */
+.ev-tete { margin-top: 0; }
+.ev-tete img { object-position: 60% 30%; }
+.ev-tete h1 { font-size: 1.62rem; overflow-wrap: normal; }
+.ev-vignettes a { height: 112px; background: #fff; }
+.ev-vignettes b { padding: 8px; background: linear-gradient(to top, rgba(8, 25, 45, .95) 42%, transparent 82%); font-size: .9rem; }
+.ev-accueil .ac2-carte { margin-top: 0; }
+.ev-accueil .ac2-carte h2 { margin: 4px 0; font: 700 1.4rem/1.2 var(--police-serif); color: #fff; }
+.ev-vignettes a:first-child img { object-position: 50% 100%; }
+.ev-rubrique header { margin: 14px 4px 12px; }
+.ev-rubrique h1 { margin: 0 0 6px; font: 800 1.6rem/1.15 var(--police-serif); color: var(--titre); }
+.ev-rubrique header p { margin: 0; line-height: 1.45; color: var(--texte); }
+.ev-rubrique .mq-ligne small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 374px) { .ev-vignettes b { padding: 7px 6px; font-size: .82rem; } }

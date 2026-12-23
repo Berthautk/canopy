@@ -50,7 +50,7 @@ import { Admin } from './ecrans/Admin.jsx';
 import { Equilibre, Rappels } from './ecrans/Equilibre.jsx';
 import { Formation } from './ecrans/grandir/Formation.jsx';
 import { EcranDiscret, BoutonDiscret } from './composants/EcranDiscret.jsx';
-import { VersCarnetBilan, AccompagnerMenu, EspaceConverti, MesDisciples, AvantRencontre, Envoye, Methodes } from './ecrans/accompagner/Parcours.jsx';
+import { VersCarnetBilan, AccompagnerMenu, EspaceConverti, MesDisciples, AvantRencontre, Envoye } from './ecrans/accompagner/Parcours.jsx';
 import { pasDe } from './ecrans/accompagner/Accompagner.jsx';
 import { lienDisciple } from './donnees/suivi.js';
 import { RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, FicheDisciple, Orientations, Volumes } from './ecrans/accompagner/Accompagner.jsx';
@@ -129,9 +129,9 @@ function titre([a, b, c, d]) {
   if (a === 'grandir' && b === 'enseignement') return ENSEIGNEMENTS.find((x) => x.id === c)?.titre ?? 'Enseignement';
   if (a === 'grandir' && b === 'nouveau-converti') return c ? (placeDans('nc', +c)?.niveau.nom || 'Enseignement') : null;
   if (a === 'grandir' && b === 'decouvrir-jesus') return c ? ((DJ_FONDUS[c] ? ENSEIGNEMENTS.find((x) => x.id === DJ_FONDUS[c]) : DECOUVRIR_JESUS.find((x) => x.jour === +c))?.titre || 'Enseignement') : null;
-  if (a === 'evangeliser' && b === 'methodes') return 'Évangéliser';
+  if (a === 'evangeliser' && (!b || b === 'methodes')) return 'Évangéliser';
   if (a === 'evangeliser' && b === 'message') return 'Message à écouter';
-  if (a === 'evangeliser' && b === 'rubrique') return { presenter: 'Annoncer l\'Évangile', approches: 'Selon sa religion', temoignages: 'Témoignages', dialogues: 'Conversations', motivation: 'Pourquoi partager', formation: 'Apprendre à témoigner', objection: 'Questions difficiles', suite: 'Après la décision' }[c] ?? 'Évangéliser';
+  if (a === 'evangeliser' && b === 'rubrique') return { presenter: 'Annoncer l\'Évangile', approches: 'Selon sa religion', temoignages: 'Témoignages', apprendre: 'Apprendre à témoigner', dialogues: 'Conversations', motivation: 'Pourquoi partager', formation: 'Apprendre à témoigner', objection: 'Questions difficiles', suite: 'Après la décision' }[c] ?? 'Évangéliser';
   if (a === 'evangeliser' && b === 'article') return EVANGELISATION.find((x) => x.id === c)?.titre ?? 'Évangéliser';
   if (a === 'evangeliser' && b === 'dialogue') return 'Dialogue';
   if (a === 'evangeliser' && b === 'temoignage') return 'Mon témoignage en 3 minutes';
@@ -182,7 +182,7 @@ function Ecran({ r }) {
   if (a === 'grandir' && b === 'formation') return <VersNiveaux />;   // les 38 leçons sont déjà rangées dans Fondations et Maturité
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
   if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
-  if (a === 'evangeliser') return b === 'methodes' ? <Methodes /> : b === 'message' ? <MessageAudio id={c} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
+  if (a === 'evangeliser') return b === 'message' ? <MessageAudio id={c} ecouter={r.params.ecouter === '1'} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
   if (a === 'ecouter') return <Ecouter id={b} />;
   if (a === 'bible') {
     if (!b) return <BibleAccueil />;

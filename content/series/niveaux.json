@@ -1014,7 +1014,8 @@
     "islam-02-comment-islam-s-est-repandu",
     "islam-03-mahomet-sa-vie-racontee",
     "islam-04-le-coran-d-ou-vient-il",
-    "islam-05-les-hadiths"
+    "islam-05-les-hadiths",
+    "islam-15-accompagner-un-ancien-musulman"
    ],
    "groupes": [
     {
@@ -1098,11 +1099,13 @@
        "id": null
       },
       {
-       "titre": "Quand un musulman veut quitter l'islam : l'accueillir et l'accompagner",
-       "id": null
+       "titre": "Suivre et affermir un ancien musulman",
+       "id": "islam-15-accompagner-un-ancien-musulman"
       }
      ],
-     "enseignements": []
+     "enseignements": [
+      "islam-15-accompagner-un-ancien-musulman"
+     ]
     }
    ]
   }

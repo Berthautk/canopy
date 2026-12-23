@@ -337,7 +337,7 @@ function Aide() {
       <Lien href="#/accompagner/accueil" titre="La rencontre d'accueil" sous="Le déroulé de la toute première rencontre" />
       <Lien href="#/accompagner/volumes" titre="Les volumes et leurs thèmes" sous="Imprimer la fiche vierge de chaque thème" />
       <Lien href="#/accompagner/orientations" titre="Les orientations par domaine" sous="Selon ce que révèle le bilan de vie" />
-      <Lien href="#/grandir/niveau/maturite-5" titre="Tu accompagnes un ancien musulman ?" sous="Comprendre d'où il vient : L'islam de A à Z" />
+      <Lien href="#/grandir/enseignement/islam-15-accompagner-un-ancien-musulman" titre="Tu accompagnes un ancien musulman ?" sous="La méthode, les précautions, les thèmes" />
     </>
   );
 }
@@ -591,31 +591,6 @@ export function Envoye({ id, fin }) {
       <Carte ic="verset" titre="Apprendre le verset" texte={f.verset_memoire} />
       <Carte ic="message" titre="Messages d'encouragement" texte="Un par jour, tirés du parcours" />
       {vu}{papier}{fixer}{retourListe}
-    </div>
-  );
-}
-
-// ---------- E15 · Évangéliser ----------
-export function Methodes() {
-  const Ligne = ({ href, image, titre, texte }) => (
-    <a class="acn-carte acn-ligne acn-ligne--image" href={href}>
-      <img src={image} alt="" loading="lazy" decoding="async" />
-      <span class="acn-ligne__corps"><b>{titre}</b><small>{texte}</small></span>
-      <span class="acn-fleche"><Icone nom="chevron" taille={18} /></span>
-    </a>);
-  return (
-    <div class="page acn acn-evang">
-      <Visuel n="illu-evangeliser" forme="acn-visuel--bandeau" />
-      <h2 class="acn-titre acn-titre--deux">Des méthodes faciles<br /><span class="acn-or">pour parler de Jésus</span></h2>
-      <a class="acn-carte acn-ligne acn-ligne--or msga-entree" href="#/evangeliser/message/enfer-libre-choix">
-        <span class="acn-ic msga-entree__ic"><Icone nom="lecture" taille={26} /></span>
-        <span class="acn-ligne__corps"><b>Dieu ne veut pas que tu ailles en enfer</b><small>Un message de 2 minutes à écouter ou à faire écouter</small></span>
-        <span class="acn-fleche"><Icone nom="chevron" taille={18} /></span>
-      </a>
-      <Ligne href="#/evangeliser/rubrique/presenter" image="/assets/coeur-de-l-homme/3-la-croix.webp" titre="Annoncer l'Évangile pas à pas" texte="Des outils à montrer ou à lire avec la personne, jusqu'à la prière" />
-      <Ligne href="#/evangeliser/rubrique/approches" image="/assets/personnages/homme-lunettes-reflexion.webp" titre="Parler à quelqu'un selon sa religion" texte="Comment parler de Jésus à un musulman, un animiste…" />
-      <Ligne href="#/islam" image="/assets/plus/islam-v3.webp" titre="Comprendre l'islam" texte="Le Coran et les hadiths en français, regroupés ici" />
-      <a class="acn-lien acn-lien--bloc" href="#/evangeliser">Tout voir : témoignages, conversations, questions difficiles</a>
     </div>
   );
 }

@@ -281,7 +281,7 @@ const PremiersPas = () => (
 
 // ---------- Les six portes ----------
 const PORTES = [
-  ['evangeliser/methodes', 'evangeliser', 'Évangéliser', 'Parler de Jésus'],
+  ['evangeliser', 'evangeliser', 'Évangéliser', 'Parler de Jésus'],
   ['priere/demander', 'demander-priere', 'Demander la prière', 'Confie ton sujet'],
   ['priere/pour-quelqu-un', 'prier-proche', 'Prier pour un proche', 'Un jour à la fois'],
   ['accompagner', 'accompagner', 'Accompagner', 'Un nouveau converti'],

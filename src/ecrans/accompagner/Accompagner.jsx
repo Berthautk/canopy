@@ -304,7 +304,7 @@ export function EspaceEncadreur() {
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">La rencontre d'accueil</span><span class="ligne__desc">Le déroulé de la toute première rencontre, minute par minute.</span></span>
           <Icone nom="chevron" taille={20} />
         </a>
-        <a class="carte ligne" href="#/grandir/niveau/maturite-5">
+        <a class="carte ligne" href="#/grandir/enseignement/islam-15-accompagner-un-ancien-musulman">
           <span class="ligne__icone"><Icone nom="groupe" /></span>
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Tu accompagnes un ancien musulman ?</span><span class="ligne__desc">Méthode, précautions, thèmes à aborder pas à pas.</span></span>
           <Icone nom="chevron" taille={20} />

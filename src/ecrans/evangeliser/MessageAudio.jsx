@@ -17,7 +17,9 @@ export const MESSAGES_AUDIO = [ENFER];
 const IMG = (n) => `/assets/accompagner/${n}-v1.webp`;
 const heure = (s) => { s = Math.max(0, Math.floor(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
-export function MessageAudio({ id }) {
+export const partagerMessage = (m) => { compter('message-partage', m.id); partager({ titre: m.titre, texte: `Écoute ce message de 2 minutes : « ${m.titre} »`, chemin: 'evangeliser/message/' + m.id }); };
+
+export function MessageAudio({ id, ecouter }) {
   const m = MESSAGES_AUDIO.find((x) => x.id === id) || ENFER;
   const audio = useRef(null);
   const [t, setT] = useState(0), [joue, setJoue] = useState(false), [charge, setCharge] = useState(false);
@@ -41,6 +43,8 @@ export function MessageAudio({ id }) {
     if (fini) { a.currentTime = 0; setFini(false); }
     a.play().then(() => compter('message-audio', m.id)).catch(() => {});
   };
+  // « Écouter » touché sur l'accueil d'Évangéliser : la lecture part toute seule.
+  useEffect(() => { if (ecouter) lire(); }, []);
   const deplacer = (s) => { const a = audio.current; if (a?.src) a.currentTime = Math.max(0, Math.min((a.duration || m.duree) - 0.3, a.currentTime + s)); };
   const allerA = (v) => { const a = audio.current; if (!a) return; if (!a.dataset.pret) { a.src = m.audio; a.dataset.pret = '1'; } a.currentTime = v; setT(v); };
 
@@ -83,7 +87,7 @@ export function MessageAudio({ id }) {
       <p class="msga__info">{charge ? 'Préparation du message…' : horsLigne ? 'Gardé sur ce téléphone : il marche sans internet.' : 'À la première écoute, il est gardé sur ce téléphone.'}</p>
 
       <div class="msga__partage">
-        <button class="acn-bouton acn-bouton--contour" onClick={() => { compter('message-partage', m.id); partager({ titre: m.titre, texte: `Écoute ce message de 2 minutes : « ${m.titre} »`, chemin: 'evangeliser/message/' + m.id }); }}>
+        <button class="acn-bouton acn-bouton--contour" onClick={() => partagerMessage(m)}>
           <Icone nom="partager" taille={18} /> Partager
         </button>
         <button class="acn-bouton acn-bouton--contour" onClick={async () => notifier(await copier(lienApp('evangeliser/message/' + m.id)) ? 'Lien copié' : 'Copie impossible')}>Copier le lien</button>
