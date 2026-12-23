@@ -1373,3 +1373,16 @@
 .rt-fiche h3 { margin: 20px 2px 6px; font-size: 1.15rem; } .rt-fiche h3:first-child { margin-top: 0; }
 .rt-fiche .cite { margin: 0 0 12px; }
 @media (max-width: 360px) { .rt-durees button { font-size: .86rem; } .rt-durees small { font-size: .78rem; } .rt-hero h1 { font-size: 1.4rem; } }
+
+/* Bible : les deux Testaments (validé le 24 déc. 2026) */
+.ba-portes { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 9px; }
+.ba-portes b { flex-direction: column; justify-content: flex-end; align-items: flex-start; font-size: 1.06rem; background: linear-gradient(to top, rgba(8, 25, 45, .95) 35%, rgba(8, 25, 45, .1)); }
+.ba-portes small { margin-top: 3px; font: 600 .86rem/1.2 var(--police-texte, inherit); color: #fff; }
+.ba-onglets { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 14px 0; padding: 5px; border-radius: 18px; background: #EFE6CF; }
+.ba-onglets button { min-height: 58px; padding: 6px 4px; border: 0; border-radius: 14px; background: none; color: #172B49; font: 700 .95rem/1.2 var(--police-titre); cursor: pointer; }
+.ba-onglets small { display: block; margin-top: 2px; font-size: .84rem; font-weight: 500; }
+.ba-onglets button[aria-pressed='true'] { background: #172B49; color: #fff; }
+:root[data-theme='sombre'] .ba-onglets { background: rgba(255, 255, 255, .1); }
+:root[data-theme='sombre'] .ba-onglets button { color: #fff; }
+:root[data-theme='sombre'] .ba-onglets button[aria-pressed='true'] { background: #FBE08A; color: #172B49; }
+@media (max-width: 360px) { .ba-portes b { font-size: .95rem; } .ba-portes small { font-size: .76rem; } .ba-onglets button { font-size: .84rem; } }

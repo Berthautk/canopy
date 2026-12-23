@@ -97,7 +97,7 @@ function BibleHorsLigne() {
   );
 }
 
-// Écran 15 : accueil de la Bible. Chercher, lire, trouver un verset, ouvrir un livre, retrouver ce qu'on a gardé.
+// Écran 15 : accueil de la Bible. Chercher, lire, ouvrir un livre, trouver un verset, retrouver ce qu'on a gardé.
 export function BibleAccueil() {
   useSignal(reglages);
   const notes = Object.values(useSignal(annotations)), gardes = notes.filter((a) => a.favori || a.couleur).length, ecrites = notes.filter((a) => a.note).length;
@@ -110,6 +110,14 @@ export function BibleAccueil() {
       </section>
       <Chercher />
       <MaLecture />
+      <section class="pj-bloc">
+        <Titre titre="Ouvrir la Bible" lien="#/bible/livres" texte="Les 66 livres" />
+        <nav class="ba-sujets ba-portes" aria-label="Les deux Testaments">
+          <a href="#/bible/livres/AT"><img src="/assets/objets-bibliques/rouleau-parchemin.webp" alt="" /><b>Ancien Testament<small>39 livres · dès la Genèse</small></b></a>
+          <a href="#/bible/livres/NT"><img src="/assets/objets-bibliques/bible-ouverte.webp" alt="" /><b>Nouveau Testament<small>27 livres · dès Matthieu</small></b></a>
+        </nav>
+        <nav class="ba-livres" aria-label="Livres">{SIX_LIVRES.map((c) => <a href={'#/bible/livres/' + c}>{PAR_CODE[c].nom}</a>)}</nav>
+      </section>
       <MonPlan />
       <MaMeditation />
       <section class="pj-bloc">
@@ -117,10 +125,6 @@ export function BibleAccueil() {
         <nav class="ba-sujets" aria-label="Versets par sujet">
           {SIX_SUJETS.map((id) => SUJETS.find((s) => s.id === id)).filter(Boolean).map((s) => <a href={'#/bible/sujets/' + s.id}><img src={s.image} alt="" loading="lazy" /><b>{s.titre}</b></a>)}
         </nav>
-      </section>
-      <section class="pj-bloc">
-        <Titre titre="Ouvrir un livre" lien="#/bible/livres" texte="Les 66 livres" />
-        <nav class="ba-livres" aria-label="Livres">{SIX_LIVRES.map((c) => <a href={'#/bible/livres/' + c}>{PAR_CODE[c].nom}</a>)}</nav>
       </section>
       <section class="pj-bloc">
         <Titre titre="Garder et partager" />
