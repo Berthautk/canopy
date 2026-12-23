@@ -29,7 +29,6 @@ export function LeconPaul({ n }) {
         {passages.map((r) => <PassageCite reference={r} />)}
       </section>
       <section class="carte meditation__bloc meditation__texte">
-        <h3 {...va(0)}>{f.lecon.titre}</h3>
         {f.lecon.paragraphes.map((t, i) => <p {...va(i + 1)}>{t}</p>)}
       </section>
       {f.defi && <section class="carte meditation__bloc meditation__defi" {...va(f.lecon.paragraphes.length + 1)}>
