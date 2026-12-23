@@ -7,7 +7,7 @@ import { Accueil } from './ecrans/Accueil.jsx';
 import { Plus } from './ecrans/Plus.jsx';
 import { Publications } from './ecrans/Publications.jsx';
 import { Nouveautes } from './ecrans/Nouveautes.jsx';
-import { Parametres } from './ecrans/Parametres.jsx';
+import { Parametres, Sauvegarde } from './ecrans/Parametres.jsx';
 import { MessageAudio } from './ecrans/evangeliser/MessageAudio.jsx';
 import { FormationBerger } from './ecrans/accompagner/Formation.jsx';
 import { APropos } from './ecrans/APropos.jsx';
@@ -86,7 +86,8 @@ function titre([a, b, c, d]) {
   if (a === 'temoignages') return b ? 'Témoignage' : 'Témoignages';
   if (a === 'annonces') return b ? 'Annonce' : 'Annonces';
   if (a === 'admin') return 'Espace administrateur';
-  if (a === 'plus') return null;  // le titre est dans l'image (maquette 06)
+  if (a === 'plus') return 'Mon espace';
+  if (a === 'sauvegarde') return 'Sauvegarder mes progrès';
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
   if (a === 'orizon') return b === 'jour' ? 'Vaincre en 90 jours · Jour ' + c : 'Vaincre en 90 jours';
@@ -162,6 +163,7 @@ function Ecran({ r }) {
   if (a === 'annonces') return <Publications genre="annonce" id={b} key={'a' + (b || '')} />;
   if (a === 'fidelite') return <Fidelite />;
   if (a === 'parametres') return <Parametres />;
+  if (a === 'sauvegarde') return <Sauvegarde />;
   if (a === 'admin') return <Admin />;
   if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <Equilibre modifier={b === 'modifier'} />;
   if (a === 'accompagner') return b === 'pas' ? <Pas key={c} id={c} role={r.params.role} imprimer={r.params.imprimer} disciple={r.params.disciple} partie={r.params.partie} /> : b === 'bilan' ? (c === 'synthese' ? <BilanSynthese /> : <VersCarnetBilan />)

@@ -1,109 +1,99 @@
+import { useState } from 'preact/hooks';
 import { Icone } from '../composants/Icone.jsx';
 import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 import { RendezVous } from './Accueil.jsx';
+import { niveauEnCours } from './grandir/Grandir.jsx';
+import { nomPas, pasDe } from './accompagner/Accompagner.jsx';
 import { lienDisciple } from '../donnees/suivi.js';
 import { lectures } from '../donnees/lectures.js';
-import { parcours } from '../donnees/priere.js';
-import { ENSEIGNEMENTS, DECOUVRIR_JESUS } from '../donnees/contenu.js';
+import { parcours, aiPrie } from '../donnees/priere.js';
+import { activites } from '../donnees/activites.js';
+import { temps } from '../donnees/rythme.js';
+import { maSemaine } from '../donnees/semaineAvecDieu.js';
+import { plan, bilan } from '../bible/plans.js';
+import { stats, BADGES } from '../jeux/stats.js';
+import { derniereSauvegarde, sauvegardeARappeler, rappelerPlusTard } from '../donnees/sauvegarde.js';
 
-// Mon espace (on y arrive en touchant le logo) : mon profil, mes outils, et l'espace réservé aux responsables.
-// Les nouveaux convertis, le disciple et l'islam sont dans Accompagner, les jeux dans Bible.
-const GROUPES = [
-  ['Pour toi', [
-    ['#/priere/demander', 'coeur', 'Un fardeau ? Nous prions pour toi', "Écris ton sujet de prière en toute discrétion."],
-  ]],
-  ["Yeshaya", [
-    ['#/a-propos', 'info', 'À propos de Yeshaya', 'Qui sommes-nous ? Pour qui ? Pourquoi ?'],
-    ['#/confidentialite', 'bouclier', 'Confidentialité', 'Ce que nous ne collectons pas.'],
-  ]],
-];
+// Mon espace (validé le 24 déc. 2026) : ma semaine, où j'en suis, ce que je garde, mon téléphone.
+const P = (n) => `/assets/plus/${n}-v3.webp`;
+const s = (n) => (n > 1 ? 's' : '');
 
-const TUILES = [
-  ['#/priere/journal', 'note', 'Mon journal spirituel', 'Mes prières, réflexions et décisions', '/assets/photos/plus-bible-cahier.webp'],
-  ['#/bible/ressources', 'coeur', 'Mes favoris', 'Mes versets, enseignements et prières sauvegardés', '/assets/photos/bible-surligner.webp'],
-  ['#/telechargements', 'telecharger', 'Mes téléchargements', 'Enseignements, Bible et plans à lire sans internet', '/assets/photos/bible-etagere-eglise.webp'],
-  ['#/fidelite', 'rejouer', 'Mon historique', 'Ce que j\'ai lu, prié et terminé', '/assets/photos/prier-colline-soleil.webp'],
-  ['#/equilibre', 'cible', 'Mes objectifs', 'Mon rythme de prière et de lecture de la Bible', '/assets/photos/plus-lecture-banc.webp'],
-  ['#/parametres', 'reglages', 'Paramètres', 'Texte, voix, notifications, apparence', '/assets/photos/plus-telephone.webp'],
-];
+function Ligne({ lien, image, icone, titre, texte, part }) {
+  return (
+    <a class="mq-ligne" href={'#/' + lien}>
+      {image ? <img src={image} alt="" loading="lazy" /> : <i class="jx-ic"><Icone nom={icone} taille={24} /></i>}
+      <span><b>{titre}</b><small>{texte}</small>
+        {part > 0 && <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.max(1, Math.min(100, part * 100)) + '%' }} /></i>}</span>
+      <Icone nom="chevron" taille={20} />
+    </a>);
+}
 
-// Page « Mon espace », d'après la maquette : en-tête avec ma photo, mon parcours, six tuiles, aide.
+function Semaine({ jours }) {
+  const n = jours.filter((j) => j.fait).length;
+  return (
+    <section class="me-semaine" aria-label="Ma semaine avec Dieu">
+      <h2>Ma semaine avec Dieu</h2>
+      <p>{n ? `${n} jour${s(n)} sur 7` : 'Un premier pas aujourd\'hui ?'}</p>
+      <ol>{jours.map((j) => (
+        <li class={(j.fait ? 'fait' : '') + (j.aujourdhui ? ' auj' : '')} aria-label={`${j.nom}${j.aujourdhui ? ', aujourd\'hui' : ''}${j.fait ? ' : avec Dieu' : ''}`}>
+          <i aria-hidden="true">{j.fait && <Icone nom="verifie" taille={19} />}</i><span aria-hidden="true">{j.lettre}</span></li>))}</ol>
+    </section>);
+}
+
+// Une fois par mois au plus, et seulement s'il y a quelque chose à perdre.
+function Rappel({ utile }) {
+  const [vu, setVu] = useState(sauvegardeARappeler), d = derniereSauvegarde();
+  if (!vu || !utile) return null;
+  return (
+    <section class="me-rappel" aria-label="Rappel de sauvegarde">
+      <div><b>{d ? `Ta dernière sauvegarde date du ${d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}` : 'Garde tes progrès en sécurité'}</b>
+        <p>{d ? 'Refais-en une : si tu perds ton téléphone, tu retrouves tout.' : 'Si tu perds ton téléphone sans sauvegarde, tes notes et tes progrès sont perdus.'}</p></div>
+      <div><a href="#/sauvegarde">Sauvegarder</a><button type="button" onClick={() => { rappelerPlusTard(); setVu(false); }}>Plus tard</button></div>
+    </section>);
+}
+
 export function Plus() {
-  const p = useSignal(profil);
-  const lien = useSignal(lienDisciple);
-  // Progression globale : enseignements lus et jours des deux parcours (Fondations et Nouveau converti) terminés.
-  const lu = useSignal(lectures), pa = useSignal(parcours);
-  const fait = (lu.lus || []).length + (pa.faits || []).length + (pa.dj || []).length;
-  const total = ENSEIGNEMENTS.length + 30 + DECOUVRIR_JESUS.length;
-  const pct = Math.min(100, Math.round((fait / total) * 100));
+  const p = useSignal(profil), lien = useSignal(lienDisciple), { lus = [], dernier } = useSignal(lectures), pa = useSignal(parcours);
+  const jours = maSemaine({ aiPrie: useSignal(aiPrie), temps: useSignal(temps), activites: useSignal(activites) });
+  const pl = useSignal(plan), b = pl && bilan(pl), niveau = niveauEnCours(lus, pa, dernier), st = useSignal(stats);
+  const prie = jours.filter((j) => j.prie).length, badges = BADGES.filter(([id]) => st.badges[id]).length, sauve = derniereSauvegarde();
+  const vide = !p.prenom && !p.photo;
   return (
     <div class="page mq me">
-      <section class="me-hero">
-        <img src="/assets/photos/prier-colline-soleil.webp" alt="" />
-        <div class="me-hero__corps">
-          <a href="#/parametres" class="me-hero__avatar" aria-label="Modifier mon profil"><Avatar taille={92} /></a>
-          <div class="me-hero__texte">
-            <h1>Mon espace</h1>
-            {p.prenom && <b>{p.prenom}</b>}
-            <p>« Je puis tout par celui qui me fortifie. » <small>Philippiens 4:13</small></p>
-          </div>
-        </div>
-        <a class="me-hero__edit" href="#/parametres"><Icone nom="note" taille={16} /> Modifier mon profil</a>
-      </section>
-      <a class="me-parcours" href="#/fidelite">
-        <span class="me-parcours__icone"><Icone nom="trophee" taille={26} /></span>
-        <span class="ligne__corps"><b>Mon parcours spirituel</b><small>Ma progression globale</small>
-          <span class="me-parcours__barre"><span class="progression progression--fine"><span style={{ width: Math.max(pct, 2) + '%' }} /></span></span></span>
-        <b class="me-parcours__pct">{pct} %</b>
-        <Icone nom="chevron" taille={22} />
+      <a class="me-profil" href="#/parametres">
+        <span class="me-profil__photo"><Avatar taille={80} /></span>
+        <span><h1>{p.prenom || 'Mon espace'}</h1><small>{vide ? 'Ajouter mon prénom et ma photo' : 'Modifier mon profil'}</small></span>
       </a>
-      {lien && <a class="me-parcours" href="#/accompagner/disciple"><span class="me-parcours__icone"><Icone nom="cible" taille={26} /></span><span class="ligne__corps"><b>Mon programme de nouveau converti</b><small>Mes gestes du jour et mon thème de la semaine</small></span><Icone nom="chevron" taille={22} /></a>}
+      <Semaine jours={jours} />
+      <Rappel utile={!!(lus.length || niveau || pl || lien || badges || Object.keys(aiPrie.valeur).length)} />
       <RendezVous />
-      <div class="me-tuiles">
-        {TUILES.map(([lien, ic, t, d, img]) => (
-          <a class="me-tuile" href={lien}>
-            <img src={img} alt="" loading="lazy" />
-            <span class="me-tuile__ic"><Icone nom={ic} taille={26} /></span>
-            <b>{t}</b><small>{d}</small>
-            <span class="me-tuile__go"><Icone nom="chevron" taille={16} /></span>
-          </a>))}
-      </div>
-      <div class="me-aide">
-        <span class="me-aide__ic"><Icone nom="ampoule" taille={26} /></span>
-        <span class="ligne__corps"><b>Aide et contact</b><small>Une question, un souci ? Écris-nous.</small></span>
-        <a class="me-aide__wa" href="#/ecrire">Écris-nous un message</a>
-      </div>
-      {GROUPES.map(([titre, lignes]) => (
-        <section>
-          <h2 class="titre-section">{titre}</h2>
-          <div class="liste">
-            {lignes.map(([lien, icone, t, d]) => (
-              <a class="carte ligne" href={lien}>
-                <span class="ligne__icone"><Icone nom={icone} /></span>
-                <span class="ligne__corps"><span class="ligne__titre" style="display:block">{t}</span><span class="ligne__desc">{d}</span></span>
-                <Icone nom="chevron" taille={20} />
-              </a>
-            ))}
-          </div>
-        </section>
-      ))}
-      <section class="espace-reserve">
-        <h2 class="titre-section">Espace réservé</h2>
-        <div class="liste">
-          <a class="carte ligne espace-reserve__admin" href="#/admin">
-            <span class="ligne__icone"><Icone nom="cadenas" /></span>
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Espace administrateur</span><span class="ligne__desc">Pour les responsables de Yeshaya. Un mot de passe est demandé.</span></span>
-            <Icone nom="chevron" taille={20} />
-          </a>
-          <a class="carte ligne" href="#/accompagner/essai">
-            <span class="ligne__icone"><Icone nom="note" /></span>
-            <span class="ligne__corps"><span class="ligne__titre" style="display:block">Fiche d'essai des bergers</span><span class="ligne__desc">Pour les bergers qui testent l'application.</span></span>
-            <Icone nom="chevron" taille={20} />
-          </a>
-        </div>
+      <section class="pj-bloc">
+        <h2 class="mq-titre">Ma marche</h2>
+        <Ligne lien="priere" image={P('demander-priere')} titre="Prière" texte={prie ? `J'ai prié ${prie} jour${s(prie)} cette semaine` : 'La prière du jour t\'attend'} />
+        <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `Ma Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
+        <Ligne lien="grandir/enseignements" image={P('meditation')} titre="Enseignements" texte={niveau ? `${niveau.nom} · ${niveau.faits} leçon${s(niveau.faits)} lue${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
+        {lien && <Ligne lien="accompagner/disciple" image={P('accompagner')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
+        <Ligne lien="jouer/badges" image={P('jeux')} titre="Jeux" texte={`${badges} badge${s(badges)} sur ${BADGES.length}`} part={badges / BADGES.length} />
       </section>
+      <section class="pj-bloc">
+        <h2 class="mq-titre">Ce que je garde</h2>
+        <nav class="me-garde" aria-label="Ce que je garde">
+          {[['priere/journal', P('journal'), 'Mon journal'], ['bible/ressources', P('favoris'), 'Mes favoris'], ['fidelite', '/assets/photos/prier-colline-soleil.webp', 'Mon historique']].map(([l, img, t]) => <a href={'#/' + l}><img src={img} alt="" loading="lazy" /><b>{t}</b></a>)}
+        </nav>
+      </section>
+      <section class="pj-bloc">
+        <h2 class="mq-titre">Mon téléphone</h2>
+        <Ligne lien="equilibre" image={P('equilibre')} titre="Mon rythme et mes rappels" texte="Mes heures de prière et de lecture" />
+        <Ligne lien="telechargements" image={P('installer')} titre="Mes téléchargements" texte="À lire et à écouter sans internet" />
+        <Ligne lien="sauvegarde" icone="sauvegarder" titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
+        <Ligne lien="parametres" image={P('reglages')} titre="Réglages" texte="Texte, voix, thème, mode discret" />
+      </section>
+      <nav class="me-pied" aria-label="Yeshaya">
+        <a href="#/ecrire">Nous écrire</a><a href="#/a-propos">À propos</a><a href="#/confidentialite">Confidentialité</a>
+        <a href="#/admin">Espace des responsables</a><a href="#/accompagner/essai">Fiche d'essai des bergers</a>
+      </nav>
     </div>
   );
 }

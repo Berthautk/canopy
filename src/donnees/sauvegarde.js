@@ -27,6 +27,14 @@ export async function creerSauvegarde() {
   return { format: FORMAT, version: 1, application: 'Yeshaya', date: new Date().toISOString(), donnees, locales };
 }
 
+// Date de la dernière sauvegarde faite sur ce téléphone, et rappel discret dans « Mon espace » (une fois par mois au plus).
+const CLE_DATE = 'yeshaya:derniere-sauvegarde', CLE_PLUS_TARD = 'yeshaya:sauvegarde-plus-tard', MOIS = 30 * 864e5;
+const lireDate = (k) => { try { const t = Date.parse(localStorage.getItem(k)); return isNaN(t) ? null : new Date(t); } catch { return null; } };
+const noterDate = (k, d = new Date().toISOString()) => { try { localStorage.setItem(k, d); } catch { /* stockage indisponible */ } };
+export const derniereSauvegarde = () => lireDate(CLE_DATE);
+export const rappelerPlusTard = () => noterDate(CLE_PLUS_TARD);
+export const sauvegardeARappeler = (t = Date.now()) => [CLE_DATE, CLE_PLUS_TARD].every((k) => { const d = lireDate(k); return !d || t - d >= MOIS; });
+
 export function nomFichier() {
   const d = new Date(); return `yeshaya-sauvegarde-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}.json`;
 }
@@ -36,6 +44,7 @@ export async function telechargerSauvegarde() {
   const fichier = new File([JSON.stringify(s)], nomFichier(), { type: 'application/json' });
   const a = document.createElement('a'); a.href = URL.createObjectURL(fichier); a.download = fichier.name;
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  noterDate(CLE_DATE);
   return Object.keys(s.donnees);
 }
 
@@ -44,7 +53,7 @@ export async function partagerSauvegarde() {
   const s = await creerSauvegarde();
   const fichier = new File([JSON.stringify(s)], nomFichier(), { type: 'application/json' });
   if (navigator.canShare?.({ files: [fichier] })) {
-    try { await navigator.share({ files: [fichier], title: 'Ma sauvegarde Yeshaya', text: 'Sauvegarde de ma progression Yeshaya. Garde ce fichier précieusement.' }); return 'partage'; }
+    try { await navigator.share({ files: [fichier], title: 'Ma sauvegarde Yeshaya', text: 'Sauvegarde de ma progression Yeshaya. Garde ce fichier précieusement.' }); noterDate(CLE_DATE); return 'partage'; }
     catch (e) { if (e?.name === 'AbortError') return 'annule'; }
   }
   return 'impossible';
@@ -69,5 +78,6 @@ export async function restaurer(s) {
   }
   await setMany(paires);
   try { for (const [k, v] of Object.entries(s.locales || {})) if (LOCALES(k) && typeof v === 'string' && v.length < 200000) localStorage.setItem(k, v); } catch {}
+  if (!isNaN(Date.parse(s.date))) noterDate(CLE_DATE, s.date);   // ce fichier est la dernière sauvegarde connue
   try { if (s.donnees.reglages) localStorage.setItem('yeshaya:reglages', JSON.stringify(s.donnees.reglages)); } catch {}
 }

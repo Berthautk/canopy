@@ -142,6 +142,12 @@ function maLecon(lus, p, dernier, profil) {
   return { x, debut, ou: `${debut ? `${nomDe(y.n)} · étape ${x.etape + 1} sur ${y.n.etapes.length}` : et.titre || nomDe(y.n)} · leçon ${voisins.indexOf(x) + 1} sur ${voisins.length}` };
 }
 
+// Pour « Mon espace » : le niveau de la dernière leçon ouverte, sinon le premier commencé et pas fini.
+export function niveauEnCours(lus, p, dernier) {
+  const tous = NIVEAUX.map((n) => { const s = suiteDuNiveau(n).filter((x) => x.type !== 'orizon'); return { nom: nomDe(n), total: s.length, faits: s.filter((x) => estFait(x, lus, p)).length, ici: !!dernier && s.some((x) => x.id === dernier) }; });
+  return tous.find((n) => n.ici && n.faits) || tous.find((n) => n.faits && n.faits < n.total) || tous.filter((n) => n.faits).pop() || null;
+}
+
 function CarteLecon() {
   const p = useSignal(parcours), { lus, dernier } = useSignal(lectures), m = maLecon(lus, p, dernier, useSignal(ouEnEsTu));
   if (!m) return null;

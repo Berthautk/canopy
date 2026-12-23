@@ -273,31 +273,6 @@
 .en-points__num { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: #F2B722; color: #172B49; font-weight: 800; }
 
 /* ---------- Mon espace (maquette 06) ---------- */
-.me-hero { position: relative; margin: 0 -12px; padding: 16px 16px 14px; color: #fff; overflow: hidden; isolation: isolate; background: #3b2a14; }
-.me-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
-.me-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(95deg, rgba(30, 18, 6, .7), rgba(30, 18, 6, .25) 70%, transparent), linear-gradient(to top, rgba(30, 18, 6, .5), transparent 50%); }
-.me-hero__corps { display: flex; align-items: center; gap: 14px; }
-.me-hero__avatar { flex: none; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 3px 12px rgba(0, 0, 0, .35); line-height: 0; }
-.me-hero h1 { font-family: var(--police-serif); font-weight: 800; font-size: 1.9rem; line-height: 1; margin: 0; color: #fff; text-shadow: 0 2px 8px rgba(0, 0, 0, .5); }
-.me-hero b { display: block; font-size: 1.25rem; margin-top: 4px; text-shadow: 0 1px 6px rgba(0, 0, 0, .5); }
-.me-hero p { margin: 8px 0 0; padding-left: 9px; border-left: 3px solid #F2B722; font-style: italic; font-size: .92rem; line-height: 1.3; text-shadow: 0 1px 6px rgba(0, 0, 0, .6); }
-.me-hero small { display: block; font-style: normal; opacity: .9; }
-.me-hero__edit { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #fff; color: #fff; font-weight: 700; font-size: .9rem; background: rgba(0, 0, 0, .15); }
-.me-parcours { display: flex; align-items: center; gap: 12px; margin-top: -26px; position: relative; padding: 14px; border-radius: 20px; background: var(--mq-creme, #FFF8EA); box-shadow: 0 4px 16px rgba(23, 43, 73, .15); color: var(--titre); }
-.me-parcours b, .me-aide b { display: block; font-family: var(--police-titre); font-weight: 800; font-size: 1.15rem; color: var(--titre); }
-.me-parcours small, .me-aide small { display: block; color: var(--texte-doux); font-size: .85rem; }
-.me-parcours__icone, .me-aide__ic { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(#E0A93A, #B97A12); color: #fff; }
-.me-tuiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.me-tuile { position: relative; min-height: 138px; padding: 12px; border-radius: 20px; overflow: hidden; isolation: isolate; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; }
-.me-tuile > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
-.me-tuile::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(24, 14, 4, .85), rgba(24, 14, 4, .25) 75%); }
-.me-tuile__ic { position: absolute; top: 10px; left: 12px; }
-.me-tuile b { font-size: 1.05rem; line-height: 1.15; text-shadow: 0 1px 4px rgba(0, 0, 0, .5); }
-.me-tuile small { font-size: .78rem; line-height: 1.25; opacity: .95; padding-right: 26px; }
-.me-tuile__go { position: absolute; right: 10px; bottom: 10px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #F2B722; color: #172B49; }
-.me-aide { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding: 14px; border-radius: 20px; background: var(--surface); box-shadow: 0 2px 12px rgba(23, 43, 73, .1); }
-.me-aide .ligne__corps { flex: 1; min-width: 150px; }
-.me-aide__wa { width: 100%; min-height: 48px; display: grid; place-items: center; border-radius: 999px; background: linear-gradient(#22B05A, #139443); color: #fff; font-weight: 800; }
 
 /* ---------- Bible (maquette 10) ---------- */
 .bible-accueil { display: grid; gap: 12px; align-content: start; }
@@ -399,10 +374,9 @@
 :root[data-theme='sombre'] .en-onglets, :root[data-theme='sombre'] .ps-onglets { background: #1D2E4B; }
 :root[data-theme='sombre'] .en-onglets button, :root[data-theme='sombre'] .ps-onglets button { color: #fff; }
 :root[data-theme='sombre'] .en-onglets button.on, :root[data-theme='sombre'] .ps-onglets button.on, :root[data-theme='sombre'] .ps-onglets button[aria-selected='true'] { color: #172B49; }
-:root[data-theme='sombre'] .ps-cadre, :root[data-theme='sombre'] .jr-nouvelle, :root[data-theme='sombre'] .jr .requete, :root[data-theme='sombre'] .me-parcours { border-color: #3A4A68; }
-:root[data-theme='sombre'] .me-parcours b, :root[data-theme='sombre'] .nc-prog b { color: #fff; }
-:root[data-theme='sombre'] .nc-prog, :root[data-theme='sombre'] .nc-jour, :root[data-theme='sombre'] .nc-suivantes a, :root[data-theme='sombre'] .me-aide { background: #1D2E4B; color: #fff; }
-:root[data-theme='sombre'] .nc-jour b, :root[data-theme='sombre'] .nc-suivantes b, :root[data-theme='sombre'] .nc-prog__ligne i, :root[data-theme='sombre'] .en-titre, :root[data-theme='sombre'] .me-aide b { color: #fff; }
+:root[data-theme='sombre'] .ps-cadre, :root[data-theme='sombre'] .jr-nouvelle, :root[data-theme='sombre'] .jr .requete { border-color: #3A4A68; }
+:root[data-theme='sombre'] .nc-prog, :root[data-theme='sombre'] .nc-jour, :root[data-theme='sombre'] .nc-suivantes a { background: #1D2E4B; color: #fff; }
+:root[data-theme='sombre'] .nc-jour b, :root[data-theme='sombre'] .nc-suivantes b, :root[data-theme='sombre'] .nc-prog__ligne i, :root[data-theme='sombre'] .en-titre { color: #fff; }
 :root[data-theme='sombre'] .bb-hero blockquote { background: #1D2E4B; color: #fff; }
 :root[data-theme='sombre'] .ps-cadre__fleche { background: #2A3B5C; color: #fff; border-color: #4A5C80; }
 
@@ -633,12 +607,6 @@
 :root[data-theme='sombre'] .bb-encours__titre, :root[data-theme='sombre'] .bb-encours { color: #fff; }
 :root[data-theme='sombre'] .bb-encours__ligne .progression, :root[data-theme='sombre'] .nc-prog .progression { background: rgba(255,255,255,.18); }
 .mq-autres a + a::before { content: '|'; margin-right: 9px; color: var(--texte-doux); font-weight: 400; }
-.me-parcours .ligne__corps { flex: 1; min-width: 0; }
-.me-parcours__barre { display: block; margin-top: 6px; }
-.me-parcours__barre .progression { background: #E3E3E3; }
-.me-parcours__barre .progression span { background: #2E9E5B; }
-.me-parcours b.me-parcours__pct { font-size: 1.5rem; white-space: nowrap; }
-:root[data-theme='sombre'] .me-parcours__barre .progression { background: rgba(255,255,255,.18); }
 
 /* Catalogue des enseignements : thèmes et parcours en cours (maquette 14) */
 .cat-themes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
@@ -1268,3 +1236,40 @@
 .jx-jeux b { display: block; margin-top: 5px; font: 700 .92rem/1.2 var(--police-titre); overflow-wrap: break-word; }
 .jx-jeux small { display: block; margin-top: 2px; font-size: .9rem; line-height: 1.3; color: var(--texte); }
 :root[data-taille='tres-grand'] .jx-jeux { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* Mon espace (validé le 24 déc. 2026) */
+.me-profil { display: flex; align-items: center; gap: 14px; margin: 0 -12px; padding: 18px 16px; background: linear-gradient(120deg, #FFF3D6, #FBE3B4); color: #172B49; text-decoration: none; }
+.me-profil__photo { flex: none; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 2.5px #C9A553; line-height: 0; }
+.me-profil > span:last-child { flex: 1; min-width: 0; display: grid; gap: 5px; }
+.me-profil h1 { margin: 0; font: 800 1.7rem/1.1 var(--police-serif); color: #172B49; overflow-wrap: anywhere; }
+.me-profil small { font-size: 1rem; font-weight: 700; color: #0B5F58; text-decoration: underline; text-underline-offset: 3px; }
+.me-semaine { padding: 15px; border-radius: 20px; background: #172B49; color: #fff; }
+.me-semaine h2 { margin: 0; font: 600 .97rem/1.3 var(--police-texte, inherit); color: #fff; }
+.me-semaine p { margin: 3px 0 11px; font: 700 1.35rem/1.2 var(--police-serif); }
+.me-semaine ol { display: flex; justify-content: space-between; margin: 0; padding: 0; list-style: none; }
+.me-semaine li { display: grid; justify-items: center; gap: 4px; font-size: .9rem; font-weight: 600; }
+.me-semaine i { display: grid; place-items: center; width: clamp(30px, 9.5vw, 37px); aspect-ratio: 1; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .45); }
+.me-semaine .auj i { border: 2px dashed #FBE08A; }
+.me-semaine .fait i { background: #F2B722; border: 2px solid #F2B722; color: #172B49; }
+.me-semaine .auj { color: #FBE08A; }
+:root[data-theme='sombre'] .me-semaine { background: #1D2E4B; }
+.me-rappel { display: grid; gap: 10px; padding: 13px 14px; border-radius: 18px; border: 2px solid #EDAA13; background: var(--surface, #fff); color: var(--titre); }
+.me-rappel b { font: 700 1.05rem/1.25 var(--police-titre); }
+.me-rappel p { margin: 3px 0 0; font-size: .95rem; line-height: 1.4; color: var(--texte); }
+.me-rappel div:last-child { display: flex; gap: 8px; }
+.me-rappel :is(a, button) { flex: 1; min-height: 46px; display: grid; place-items: center; padding: 4px 8px; border-radius: 26px; border: 1.5px solid #C9A553; background: none; color: var(--titre); font: 700 .98rem/1.15 var(--police-titre); text-align: center; }
+.me-rappel a { background: linear-gradient(#FBE08A, #F2B722); color: #172B49; }
+.me .mq-ligne .pj-barre u { background: #EDAA13; border-radius: 6px; }
+.me-garde { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+.me-garde a { position: relative; height: 116px; border-radius: 16px; overflow: hidden; color: #fff; }
+.me-garde img { width: 100%; height: 100%; object-fit: cover; }
+.me-garde b { position: absolute; inset: auto 0 0 0; padding: 28px 8px 8px; background: linear-gradient(to top, rgba(8, 25, 45, .95) 50%, transparent); font: 700 .92rem/1.15 var(--police-titre); overflow-wrap: break-word; }
+.me-pied { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 18px; margin-top: 4px; }
+.me-pied a { display: inline-flex; align-items: center; min-height: 44px; font-size: .97rem; font-weight: 700; color: #0F766E; }
+:root[data-theme='sombre'] .me-pied a { color: var(--or); }
+.me-intro { margin: 12px 4px; line-height: 1.5; }
+:root[data-taille='tres-grand'] .me-garde { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.me .jx-ic { width: 54px; height: 54px; }
+:root[data-theme='sombre'] .me .jx-ic { background: #2B4168; }
+.me-rappel div:last-child a { background: linear-gradient(#FBE08A, #F2B722); color: #172B49; }
+:root[data-taille='tres-grand'] .me-garde a:last-child { grid-column: 1 / -1; }

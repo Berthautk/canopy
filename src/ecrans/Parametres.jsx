@@ -8,7 +8,7 @@ import { profil, changerPhoto, retirerPhoto, changerPrenom } from '../donnees/pr
 import { discret, reglerDiscret, codeValide, cacherMaintenant } from '../donnees/discret.js';
 import { Avatar } from '../composants/Avatar.jsx';
 import { notifier } from '../composants/Notification.jsx';
-import { telechargerSauvegarde, partagerSauvegarde, lireSauvegarde, restaurer, libelle } from '../donnees/sauvegarde.js';
+import { telechargerSauvegarde, partagerSauvegarde, lireSauvegarde, restaurer, libelle, derniereSauvegarde } from '../donnees/sauvegarde.js';
 
 // Voix de lecture : femme ou homme, ou une voix précise du téléphone. Le choix vaut pour toute l'application.
 function ChoixVoix({ r }) {
@@ -40,6 +40,7 @@ function MesDonnees() {
   const entree = useRef(null);
   const [aRestaurer, setARestaurer] = useState(null);
   const [erreur, setErreur] = useState('');
+  const [date, setDate] = useState(derniereSauvegarde);
   async function choisir(e) {
     const f = e.target.files?.[0]; e.target.value = ''; setErreur('');
     if (!f) return;
@@ -51,12 +52,12 @@ function MesDonnees() {
         <div class="ligne">
           <span class="ligne__icone"><Icone nom="sauvegarder" /></span>
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Sauvegarder ma progression</span>
-            <span class="ligne__desc">Favoris, notes, journal, plan, parcours, badges, réglages et photo, dans un fichier à garder.</span></span>
+            <span class="ligne__desc">Favoris, notes, journal, plan, parcours, badges, réglages et photo, dans un fichier à garder.{date && <><br /><b>Dernière sauvegarde : {date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</b></>}</span></span>
         </div>
         <div class="verset__actions" style="padding:0 12px 12px">
-          <button class="bouton bouton--plein bouton--petit" onClick={async () => { const k = await telechargerSauvegarde(); notifier(`Sauvegarde enregistrée (${k.length} éléments)`); }}>
+          <button class="bouton bouton--plein bouton--petit" onClick={async () => { const k = await telechargerSauvegarde(); setDate(derniereSauvegarde()); notifier(`Sauvegarde enregistrée (${k.length} éléments)`); }}>
             <Icone nom="telecharger" taille={18} /> Enregistrer le fichier</button>
-          <button class="bouton bouton--whatsapp bouton--petit" onClick={async () => { const r = await partagerSauvegarde(); if (r === 'impossible') notifier('Partage impossible ici : enregistrez le fichier, puis envoyez-le.'); }}>
+          <button class="bouton bouton--whatsapp bouton--petit" onClick={async () => { const r = await partagerSauvegarde(); setDate(derniereSauvegarde()); if (r === 'impossible') notifier('Partage impossible ici : enregistrez le fichier, puis envoyez-le.'); }}>
             <Icone nom="partager" taille={18} /> Envoyer (WhatsApp…)</button>
         </div>
       </div>
@@ -83,6 +84,17 @@ function MesDonnees() {
         </div>
       </div>
     </>
+  );
+}
+
+// Page à part, ouverte depuis « Mon espace » : sauvegarder, restaurer. (Aussi dans les Paramètres.)
+export function Sauvegarde() {
+  return (
+    <div class="page mq me">
+      <p class="me-intro">Yeshaya n'a pas de compte : tes notes, ton journal et tes progrès sont gardés seulement sur ce téléphone. Fais un fichier de sauvegarde et garde-le ailleurs, par exemple en te l'envoyant sur WhatsApp.</p>
+      <div class="liste"><MesDonnees /></div>
+      <p class="me-intro">Les enseignements et la Bible téléchargés ne sont pas dans le fichier : tu les télécharges de nouveau.</p>
+    </div>
   );
 }
 
