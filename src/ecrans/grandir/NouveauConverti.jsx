@@ -86,15 +86,15 @@ export const PARCOURS = {
     image: '/assets/nouveau-converti/joie-de-la-rencontre.webp' },
 };
 
-export function Parcours({ id, jour }) {
+export function Parcours({ id, jour, ecouter }) {
   const cfg = PARCOURS[id], p = useSignal(parcours), faits = p[cfg.cle] || [];
   // Plus de page de parcours à part : les jours et les leçons sont rangés dans le niveau « Fondations ».
   useEffect(() => { if (!jour) remplacer('grandir/niveau/fondations'); }, [jour]);
   if (!jour) return null;
-  return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} />;
+  return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} ecouter={ecouter} />;
 }
 
-function Etape({ cfg, id, n, faits, decision }) {
+function Etape({ cfg, id, n, faits, decision, ecouter }) {
   const j = cfg.liste().find((x) => x.jour === n);
   const vid = `${id}-${n}`, va = useVoixActive(vid);
   const [pile, setPile] = useState(false);
@@ -106,6 +106,8 @@ function Etape({ cfg, id, n, faits, decision }) {
   const [note, setNote] = useState(() => { try { return localStorage.getItem(cleN) || ''; } catch { return ''; } });
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleN, t); } catch { /* stockage indisponible */ } };
   useEffect(() => { setPile(false); setLecture(null); setPriereOuverte(false); setOnglet('contenu'); try { setNote(localStorage.getItem(cleN) || ''); } catch { /* stockage indisponible */ } }, [vid]);
+  // Lien « écouter » (depuis l'écran Enseignements) : la leçon s'ouvre directement avec la voix.
+  useEffect(() => { if (ecouter && j) setLecture({ partie: 0, voix: true, depuisDebut: true }); }, [vid]);
   if (!j) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Cette étape est en préparation.</p></div>;
   const piste = AUDIOS[j.id], fait = faits.includes(n), total = cfg.total();
   // Corps de la leçon : introduction, points numérotés (un ou plusieurs paragraphes), conclusion.

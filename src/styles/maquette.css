@@ -1168,3 +1168,22 @@
 .livre__ch { font-size: .8rem; }
 @media (max-width: 360px) { .livre__nom { font-size: .8rem; } .livre__num { width: 24px; height: 24px; font-size: .72rem; } }
 @media (max-width: 360px) { .ba-cherche > svg { display: none; } .ba-cherche button { padding: 0 12px; font-size: .88rem; } .ba-cherche input { font-size: .95rem; } }
+
+/* ---------- Écran Enseignements : ma leçon, les niveaux en photos ---------- */
+.eg-hero h1 { font-size: 1.7rem; }
+.eg-hero img { object-position: 62% 12%; }
+.pj .eg-aide { margin-top: 6px; font-size: .92rem; font-weight: 600; color: #fff; }
+.eg-niveaux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.eg-niveaux a { position: relative; height: 128px; border-radius: 18px; overflow: hidden; color: #fff; box-shadow: 0 3px 10px rgba(23, 43, 73, .18); text-decoration: none; }
+.eg-niveaux img { width: 100%; height: 100%; object-fit: cover; }
+.eg-niveaux i { position: absolute; top: 8px; left: 8px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: #FBE08A; color: #172B49; font: 700 1rem var(--police-titre); }
+.eg-niveaux i.eg-ok { background: #1f8a47; color: #fff; }
+.eg-niveaux span { position: absolute; inset: auto 0 0 0; display: grid; padding: 26px 10px 9px; background: linear-gradient(to top, rgba(8, 25, 45, .95) 55%, transparent); }
+.eg-niveaux b { font: 700 1rem/1.15 var(--police-titre); overflow-wrap: anywhere; }
+.eg-niveaux small { margin-top: 2px; font-size: .87rem; }
+.eg-niveaux em { display: block; height: 6px; margin-top: 5px; border-radius: 5px; background: rgba(255, 255, 255, .35); overflow: hidden; }
+.eg-niveaux u { display: block; height: 100%; background: #FBE08A; }
+@media (max-width: 360px) { .eg-hero h1 { font-size: 1.45rem; } .eg-niveaux b { font-size: .92rem; } }
+/* Le bouton à deux lignes d'un niveau respire en haut et en bas. */
+.niveau-page__tete .bouton--or { height: auto; padding: 11px 20px; border-radius: 26px; }
+.niveau-page__tete .bouton--or svg { flex: none; }

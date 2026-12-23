@@ -243,7 +243,7 @@ const Ligne = ({ image, titre, texte, ...x }) => {
   return <T class="mq-ligne" {...(x.href ? {} : { type: 'button' })} {...x}><img src={'/assets/plus/' + image + '-v3.webp'} alt="" /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></T>;
 };
 // La prochaine leçon de « Découvrir Jésus » qui n'est pas encore faite.
-const leconJesus = (p, lus) => DECOUVRIR_JESUS.find((l) => !(DJ_FONDUS[l.jour] ? lus.includes(DJ_FONDUS[l.jour]) : (p.dj || []).includes(l.jour)));
+export const leconJesus = (p, lus) => DECOUVRIR_JESUS.find((l) => !(DJ_FONDUS[l.jour] ? lus.includes(DJ_FONDUS[l.jour]) : (p.dj || []).includes(l.jour)));
 function Question() {
   const { lus } = useSignal(lectures), l = leconJesus(useSignal(parcours), lus) || DECOUVRIR_JESUS[0];
   const choisir = (id, chemin) => { repondre(id); if (chemin) aller(chemin); else scrollTo({ top: 0 }); };

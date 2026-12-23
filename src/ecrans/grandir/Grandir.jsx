@@ -3,9 +3,12 @@ import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
-import { BanniereNiveaux } from '../Accueil.jsx';
+import { BanniereNiveaux, leconJesus } from '../Accueil.jsx';
+import { ouEnEsTu } from '../../donnees/ouEnEsTu.js';
+import { repriseLecture } from '../../composants/Lecteur.jsx';
+import { ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
 import { enseignementDuJour } from '../../donnees/contenu.js';
-import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS } from '../../donnees/contenu.js';
+import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, DJ_FONDUS } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
@@ -108,38 +111,91 @@ const PHOTOS_NIVEAUX = ['/assets/photos/grandir-planter-arbre.webp', '/assets/ph
 
 // Explorer par thèmes (maquette 14) : six grands thèmes, trouvés par mots dans le titre, le résumé et le thème.
 const THEMES_ENS = [
-  ['priere', 'priere', 'Prière et intimité avec Dieu', '/assets/maquette/h-priere-homme.webp', /pri[eè]re|intimit|adoration|louange|je[uû]ne|prier/],
-  ['famille', 'accueil', 'Famille, foyer et relations', '/assets/temoignage/famille-restauree.webp', /\bfamilles?\b|\bfoyers?\b|mariage|\bcouples?\b|\benfants?\b|\bparents\b|copinage|celibat|fian[cç]|\bami(s|tie)\b|\bepou/],
-  ['travail', 'cible', 'Travail, argent et projets', '/assets/temoignage/reussite-au-travail.webp', /travail|argent|riche|prosperit|dime|finance|projet|metier|pauvre|dette|economi/],
-  ['delivrance', 'bouclier', 'Délivrance et combat spirituel', '/assets/temoignage/chaines-brisees.webp', /delivr|combat|demon|diable|sorcel|occult|satan|ennemi|armure|liberat/],
-  ['foi', 'etoile', 'Foi, espérance et caractère', '/assets/symboles/jeune-pousse.webp', /\bfoi\b|esper|caract|sanctif|saintet|purete|humil|patience|pardon|colere|fruit/],
-  ['eglise', 'groupe', 'Église, service et évangélisation', '/assets/photos/plus-famille-eglise.webp', /\beglises?\b|\bservi(r|ce|teur)|evangel|mission|temoign|annoncer/],
+  ['priere', 'priere', 'Prière et intimité avec Dieu', '/assets/maquette/h-priere-homme.webp', /pri[eè]re|intimit|adoration|louange|je[uû]ne|prier/, 'Prière'],
+  ['famille', 'accueil', 'Famille, foyer et relations', '/assets/temoignage/famille-restauree.webp', /\bfamilles?\b|\bfoyers?\b|mariage|\bcouples?\b|\benfants?\b|\bparents\b|copinage|celibat|fian[cç]|\bami(s|tie)\b|\bepou/, 'Famille'],
+  ['travail', 'cible', 'Travail, argent et projets', '/assets/temoignage/reussite-au-travail.webp', /travail|argent|riche|prosperit|dime|finance|projet|metier|pauvre|dette|economi/, 'Travail et argent'],
+  ['delivrance', 'bouclier', 'Délivrance et combat spirituel', '/assets/temoignage/chaines-brisees.webp', /delivr|combat|demon|diable|sorcel|occult|satan|ennemi|armure|liberat/, 'Délivrance'],
+  ['foi', 'etoile', 'Foi, espérance et caractère', '/assets/symboles/jeune-pousse.webp', /\bfoi\b|esper|caract|sanctif|saintet|purete|humil|patience|pardon|colere|fruit/, 'Foi et caractère'],
+  ['eglise', 'groupe', 'Église, service et évangélisation', '/assets/photos/plus-famille-eglise.webp', /\beglises?\b|\bservi(r|ce|teur)|evangel|mission|temoign|annoncer/, 'Église et service'],
 ];
 const dansTheme = (e, re) => re.test(simple(e.titre + ' ' + e.resume + ' ' + e.theme));
 
-// Mon parcours en cours (maquette 14) : la série où l'on en est, la leçon, la progression et « Continuer ».
-function ParcoursEnCours({ lus, p, dernier }) {
-  let n = null, suite = [], e = null;
-  const niv = dernier ? NIVEAUX.find((x) => suiteDuNiveau(x).some((y) => y.id === dernier)) : null;
-  for (const x of niv ? [niv, ...NIVEAUX] : NIVEAUX) {
-    const s = suiteDuNiveau(x), faits = s.filter((y) => estFait(y, lus, p)).length;
-    if (faits < s.length && (x === niv || faits > 0)) { n = x; suite = s; break; }
+// Le vrai nom de chaque niveau : il dit de quoi il parle. « Maturité 1 » reste écrit dans la page du niveau.
+const NOMS_NIVEAUX = { fondations: 'Les fondations', 'maturite-1': 'Marcher avec Dieu', 'maturite-2': 'Le caractère de Christ', 'maturite-3': 'La sainteté', 'maturite-4': "L'enseignement des apôtres", 'maturite-5': "Comprendre l'islam" };
+const nomDe = (n) => NOMS_NIVEAUX[n.id] || n.sous_titre;
+const fiche = (x) => (x.type === 'nc' ? NOUVEAU_CONVERTI : x.type === 'dj' ? DECOUVRIR_JESUS : ENSEIGNEMENTS).find((e) => (x.type === 'ens' ? e.id === x.id : e.jour === x.n));
+
+// La leçon à faire : celle qu'on a ouverte sans la finir, sinon la suivante du niveau en cours, sinon la toute première.
+function maLecon(lus, p, dernier, profil) {
+  // Pour la personne qui découvre Jésus : ses leçons d'abord.
+  const l = profil === 'decouvre' && leconJesus(p, lus);
+  if (l) {
+    const x = DJ_FONDUS[l.jour] ? { type: 'ens', id: DJ_FONDUS[l.jour] } : { type: 'dj', n: l.jour };
+    return { x: { ...x, titre: l.titre }, ou: `Découvrir Jésus · leçon ${l.jour} sur ${DECOUVRIR_JESUS.length}`, debut: l.jour === 1 };
   }
-  if (!n) { n = NIVEAUX[0]; suite = suiteDuNiveau(n); }
-  e = (dernier && suite.find((y) => y.id === dernier && !estFait(y, lus, p))) || suite.find((y) => !estFait(y, lus, p)) || suite[0];
-  if (!e) return null;
-  const faits = suite.filter((y) => estFait(y, lus, p)).length, pct = Math.round((faits / suite.length) * 100);
-  const rang = suite.indexOf(e) + 1;
+  const suites = NIVEAUX.map((n) => ({ n, suite: suiteDuNiveau(n) })).map((y) => ({ ...y, reste: y.suite.filter((x) => x.type !== 'orizon' && !estFait(x, lus, p)) }));
+  const ici = dernier && suites.find((y) => y.suite.some((x) => x.id === dernier));
+  const y = (ici?.reste.length && ici) || suites.find((z) => z.reste.length && z.reste.length < z.suite.filter((x) => x.type !== 'orizon').length) || suites.find((z) => z.reste.length);
+  if (!y) return null;
+  const x = y.reste.find((z) => z.id === dernier) || y.reste[0], et = y.n.etapes[x.etape], voisins = y.suite.filter((z) => z.etape === x.etape);
+  const debut = !dernier && !lus.length && !(p.faits || []).length && !(p.dj || []).length;
+  return { x, debut, ou: `${debut ? `${nomDe(y.n)} · étape ${x.etape + 1} sur ${y.n.etapes.length}` : et.titre || nomDe(y.n)} · leçon ${voisins.indexOf(x) + 1} sur ${voisins.length}` };
+}
+
+function CarteLecon() {
+  const p = useSignal(parcours), { lus, dernier } = useSignal(lectures), m = maLecon(lus, p, dernier, useSignal(ouEnEsTu));
+  if (!m) return null;
+  const { x, ou, debut } = m, f = fiche(x), lien = lienDe(x);
+  const { partie = 0, total } = repriseLecture(x.type === 'nc' ? 'nouveau-converti-' + x.n : x.type === 'dj' ? 'decouvrir-jesus-' + x.n : x.id) || {};
+  const parties = f?.sections?.length, duree = f?.lecture_minutes && `environ ${f.lecture_minutes} min en tout`;
+  const aide = partie >= 2 ? [`Tu es à la partie ${partie}${total ? ` sur ${total}` : ''}`, duree].filter(Boolean).join(' · ')
+    : duree ? `${duree.charAt(0).toUpperCase() + duree.slice(1)}, en plusieurs parties` : parties > 1 ? `${parties} petites parties : tu peux t'arrêter et reprendre` : '';
   return (
-    <section class="cat-encours">
-      <a class="cat-encours__img" href={lienDe(e)}><img src={e.image || PHOTOS_NIVEAUX[0]} alt="" loading="lazy" /></a>
-      <div class="cat-encours__info">
-        <span class="pastille pastille--or pastille--mini">Série : {n.nom}</span>
-        <b>{n.sous_titre}</b>
-        <small>Leçon {rang} sur {suite.length} : {e.titre}</small>
-        <div class="bb-encours__ligne"><div class="progression progression--fine"><span style={{ width: Math.max(pct, 2) + '%' }} /></div><i>{pct} %</i></div>
+    <section class="pj ba-lecture" aria-label="Ma leçon">
+      <img src={f?.image || PHOTOS_NIVEAUX[0]} alt="" />
+      <p class="pj__quand">{debut ? 'Par où commencer ?' : partie >= 2 ? 'Continue ta leçon' : 'Ta prochaine leçon'}</p>
+      <h2>{x.titre}</h2>
+      <p class="pj__passage">{ou}</p>
+      {aide && <p class="eg-aide">{aide}</p>}
+      <div class="ba-boutons">
+        <a class="mq-bouton" href={lien}>{partie >= 2 ? 'Continuer' : 'Commencer'}</a>
+        <a class="ba-ecouter" href={lien + '?ecouter=1'}><Icone nom="son" taille={20} /> Écouter</a>
       </div>
-      <a class="cat-encours__go" href={lienDe(e)}><Icone nom="lecture" taille={18} /> {faits ? 'Continuer' : 'Commencer'}</a>
+    </section>
+  );
+}
+
+function LesNiveaux() {
+  const p = useSignal(parcours), { lus } = useSignal(lectures);
+  return (
+    <section class="pj-bloc">
+      <div class="mq-equipe__entete"><h2 class="mq-titre">Les {NIVEAUX.length} niveaux, dans l'ordre</h2></div>
+      <nav class="eg-niveaux" aria-label="Les niveaux">
+        {NIVEAUX.map((n, i) => {
+          const suite = suiteDuNiveau(n), aLire = suite.filter((x) => x.type !== 'orizon'), faits = aLire.filter((x) => estFait(x, lus, p)).length, fini = aLire.length > 0 && faits === aLire.length;
+          return (
+            <a href={'#/grandir/niveau/' + n.id}>
+              <img src={PHOTOS_NIVEAUX[i]} alt="" loading="lazy" />
+              <i class={fini ? 'eg-ok' : ''} aria-hidden="true">{fini ? <Icone nom="verifie" taille={18} /> : i + 1}</i>
+              <span><b>{nomDe(n)}</b><small>{fini ? 'Terminé' : faits ? `${faits} lue${faits > 1 ? 's' : ''} sur ${aLire.length}` : suite.length + ' leçons'}</small>
+                {faits > 0 && !fini && <em aria-hidden="true"><u style={{ width: (faits / aLire.length) * 100 + '%' }} /></em>}</span>
+            </a>);
+        })}
+      </nav>
+    </section>
+  );
+}
+
+function AujourdhuiEns() {
+  useSignal(ficheDuJour);
+  const f = ficheAujourdhui(), l = aLecon(f);
+  return (
+    <section class="pj-bloc">
+      <div class="mq-equipe__entete"><h2 class="mq-titre">Aujourd'hui</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées ›</a>}</div>
+      <a class="mq-ligne" href={l ? '#/priere/lecon/' + f.jour : '#/grandir/lecons-du-jour'}><img src="/assets/photos/prier-colline-soleil.webp" alt="" loading="lazy" />
+        <span><b>{l ? 'Leçon du jour' : 'Leçons du jour'}</b><small>{l ? `${f.passage} · ${f.lecon.titre}` : 'Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter'}</small></span><Icone nom="chevron" taille={20} /></a>
+      <a class="mq-ligne" href="#/grandir/tous"><img src={PHOTOS_NIVEAUX[6]} alt="" loading="lazy" />
+        <span><b>Tous les enseignements</b><small>Les {ENSEIGNEMENTS.length}, par thème ou par auteur</small></span><Icone nom="chevron" taille={20} /></a>
     </section>
   );
 }
@@ -147,80 +203,36 @@ function ParcoursEnCours({ lus, p, dernier }) {
 export function Enseignements() {
   const [q, setQ] = useState(() => route.valeur.params.q || '');
   const theme = THEMES_ENS.find((t) => t[0] === route.valeur.params.theme);
-  const p = useSignal(parcours), { lus, dernier, dernierLe } = useSignal(lectures);
-  const parId = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
   const mot = simple(q.trim());
   const trouves = theme && mot.length < 2 ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
     .sort((a, b) => simple(b.titre).includes(mot) - simple(a.titre).includes(mot)) : null;
-  const reprise = dernier && !lus.includes(dernier) ? parId[dernier] : null;
   return (
-    <div class="page cat">
-      <section class="cat-hero">
+    <div class="page mq">
+      <section class="mq-prierehero ba-hero eg-hero">
         <img src="/assets/photos/grandir-pasteur-enseigne.webp" alt="" />
-        <div class="cat-hero__texte">
-          <h1>Enseignements</h1>
-          <p>Des leçons simples et profondes pour grandir avec Dieu.</p>
-        </div>
-        <form class="barre-recherche" onSubmit={(e) => e.preventDefault()} role="search">
-          <Icone nom="recherche" taille={18} />
-          <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder="Rechercher un enseignement…" aria-label="Chercher un enseignement" />
-        </form>
+        <div><h1>Enseignements</h1><p>Grandis avec Dieu,<br />une leçon à la fois.</p></div>
       </section>
+      <form class="ba-cherche" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur(); }} role="search">
+        <Icone nom="recherche" taille={20} />
+        <input type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder="Pardon, mariage, argent…" aria-label="Chercher un enseignement" enterkeyhint="search" />
+        <button type="submit">Chercher</button>
+      </form>
 
-      {trouves ? <>
-        <a class="cat-retour" href="#/grandir/enseignements"><Icone nom="retour" taille={18} /> Tous les enseignements</a>
+      {trouves ? <div>
+        <a class="cat-retour" style="margin-top:4px" href="#/grandir/enseignements" onClick={() => setQ('')}><Icone nom="retour" taille={18} /> Tous les enseignements</a>
         {theme && mot.length < 2 && <h2 class="titre-section en-titre">{theme[2]}</h2>}
         <p class="ligne__desc" style="margin:10px 4px">{trouves.length} enseignement{trouves.length > 1 ? 's' : ''} trouvé{trouves.length > 1 ? 's' : ''}</p>
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
-      </> : <>
-
-      <ParcoursEnCours lus={lus} p={p} dernier={dernier} />
-
-      <section class="mq-liste-bloc" style="margin-top:20px">
-        <h2 class="mq-liste-titre">Les niveaux, dans l'ordre</h2>
-        <p class="ligne__desc" style="margin:0 4px">Commence par le premier. Rien n'est verrouillé : tu peux ouvrir celui que tu veux.</p>
-        <ul class="mq-liste">
-          {NIVEAUX.map((n, i) => {
-            const suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;
-            return (
-              <li><a href={'#/grandir/niveau/' + n.id}>
-                <span class="mq-liste__rang" aria-hidden="true">{i + 1}</span>
-                <img class="mq-liste__img" src={PHOTOS_NIVEAUX[i]} alt="" width="56" height="56" loading="lazy" />
-                <span class="mq-liste__txt"><b>{n.nom}</b><small>{n.sous_titre}</small><small>{suite.length} enseignements{faits ? ` · ${faits} lu${faits > 1 ? 's' : ''}` : ''}</small></span>
-                <Icone nom="chevron" taille={18} />
-              </a></li>);
-          })}
-        </ul>
-      </section>
-
-      <section class="mq-liste-bloc" style="margin-top:20px">
-        <h2 class="mq-liste-titre">Leçons du jour</h2>
-        <ul class="mq-liste">
-          <li><a href="#/grandir/lecons-du-jour">
-            <img class="mq-liste__img" src="/assets/photos/prier-colline-soleil.webp" alt="" width="56" height="56" loading="lazy" />
-            <span class="mq-liste__txt"><b>Leçons du jour</b><small>Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter</small></span>
-            <Icone nom="chevron" taille={18} />
-          </a></li>
-        </ul>
-      </section>
-
-      <section class="mq-liste-bloc" style="margin-top:20px">
-        <h2 class="mq-liste-titre">Ou choisis un sujet</h2>
-        <ul class="mq-liste">
-          {THEMES_ENS.map(([id, , nom, img, re]) => (
-            <li><a href={'#/grandir/enseignements?theme=' + id}>
-              <img class="mq-liste__img" src={img} alt="" width="56" height="56" loading="lazy" />
-              <span class="mq-liste__txt"><b>{nom}</b><small>{ENSEIGNEMENTS.filter((e) => dansTheme(e, re)).length} enseignements</small></span>
-              <Icone nom="chevron" taille={18} />
-            </a></li>))}
-          <li><a href="#/grandir/tous">
-            <img class="mq-liste__img" src={PHOTOS_NIVEAUX[6]} alt="" width="56" height="56" loading="lazy" />
-            <span class="mq-liste__txt"><b>Tous les enseignements</b><small>La liste complète ({ENSEIGNEMENTS.length}), par auteur ou par thème</small></span>
-            <Icone nom="chevron" taille={18} />
-          </a></li>
-        </ul>
-      </section>
-
+      </div> : <>
+        <CarteLecon />
+        <LesNiveaux />
+        <section class="pj-bloc">
+          <div class="mq-equipe__entete"><h2 class="mq-titre">Un sujet qui te parle</h2><a href="#/grandir/tous">Voir tout ›</a></div>
+          <nav class="ba-sujets" aria-label="Enseignements par sujet">
+            {THEMES_ENS.map(([id, , nom, img, , court]) => <a href={'#/grandir/enseignements?theme=' + id} aria-label={nom}><img src={img} alt="" loading="lazy" /><b>{court}</b></a>)}
+          </nav>
+        </section>
+        <AujourdhuiEns />
       </>}
     </div>
   );
