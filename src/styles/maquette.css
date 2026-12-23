@@ -1228,3 +1228,43 @@
 .ev-rubrique header p { margin: 0; line-height: 1.45; color: var(--texte); }
 .ev-rubrique .mq-ligne small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 374px) { .ev-vignettes b { padding: 7px 6px; font-size: .82rem; } }
+
+/* Jeux (validé le 24 déc. 2026) : qui joue, puis le bloc rangé par envie. */
+.jx-tete { margin-top: 0; }
+.jx > .pj-bloc:first-child { margin-top: 14px; }
+.jx-tete img { object-position: 50% 20%; }
+.jx-tete h1 { font-size: 1.75rem; }
+.jx-blocs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+.jx-blocs a { position: relative; height: 150px; border-radius: 20px; overflow: hidden; color: #fff; text-decoration: none; box-shadow: 0 3px 10px rgba(23, 43, 73, .2); }
+.jx-blocs a.on { outline: 3.5px solid #EDAA13; }
+.jx-blocs img { width: 100%; height: 100%; object-fit: cover; }
+.jx-blocs span { position: absolute; inset: auto 0 0 0; padding: 34px 11px 10px; background: linear-gradient(to top, rgba(8, 25, 45, .95) 45%, transparent); }
+.jx-blocs b { display: block; font: 700 1.08rem/1.15 var(--police-titre); }
+.jx-blocs small { font-size: .9rem; }
+.jx-blocs em, .jx-image em { position: absolute; top: 7px; left: 7px; display: inline-flex; align-items: center; gap: 3px; padding: 2px 9px; border-radius: 99px; background: #FBE08A; color: #172B49; font: 700 .79rem/1.5 var(--police-titre); box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.jx-image em.jx-fait { background: #DDF1E4; color: #0B5B3B; }
+.jx-ic { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: #172B49; }
+.mq-ligne .jx-ic svg { color: #FBE08A; }
+.jx .mq-ligne .pj-barre i { display: block; height: 100%; background: #EDAA13; border-radius: 6px; }
+.jx .mq-ligne { padding-left: 11px; }
+.jx-pli > summary { list-style: none; cursor: pointer; }
+.jx-pli > summary::-webkit-details-marker { display: none; }
+.jx-pli > summary > svg { transform: rotate(90deg); }
+.jx-pli[open] > summary > svg { transform: rotate(-90deg); }
+.jx-pli > .carte { margin-top: 8px; }
+.jx-partie { display: flex; align-items: center; gap: 13px; margin-top: 12px; padding: 13px; border-radius: 20px; background: #172B49; color: #fff; text-decoration: none; }
+.jx-partie img { flex: none; width: 104px; height: 134px; border-radius: 14px; object-fit: cover; }
+.jx-partie span { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.jx-partie small { font-size: .93rem; font-weight: 600; }
+.jx-partie b { font: 700 1.32rem/1.15 var(--police-serif); }
+.jx-partie em { font-style: normal; font-weight: 700; line-height: 1.3; color: #FBE08A; }
+.jx-partie i { display: grid; place-items: center; min-height: 46px; margin-top: 6px; border-radius: 26px; background: linear-gradient(#FBE08A, #F2B722); color: #172B49; font: 700 1.04rem var(--police-titre); }
+.jx-jeux { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px 9px; }
+.jx-jeux--deux { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 11px; }
+.jx-jeux a { color: var(--titre); text-decoration: none; }
+.jx-image { position: relative; display: block; }
+.jx-image img { display: block; width: 100%; aspect-ratio: 1 / 1.12; object-fit: cover; object-position: 50% 15%; border-radius: 16px; box-shadow: 0 2px 8px rgba(23, 43, 73, .2); background: #e8dfc8; }
+.jx-jeux--deux .jx-image img { aspect-ratio: 1 / .8; }
+.jx-jeux b { display: block; margin-top: 5px; font: 700 .92rem/1.2 var(--police-titre); overflow-wrap: break-word; }
+.jx-jeux small { display: block; margin-top: 2px; font-size: .9rem; line-height: 1.3; color: var(--texte); }
+:root[data-taille='tres-grand'] .jx-jeux { grid-template-columns: repeat(2, minmax(0, 1fr)); }

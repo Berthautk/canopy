@@ -99,9 +99,9 @@ export const retour = (defaut = 'accueil') => {
 export const ONGLET_DE = {
   accueil: 'accueil', plus: 'plus', nouveautes: 'accueil', parametres: 'plus', 'a-propos': 'plus', telechargements: 'plus', confidentialite: 'plus', admin: 'plus', fidelite: 'accueil', ecouter: 'accueil',
   priere: 'priere', equilibre: 'accueil',
-  bible: 'bible', montrer: 'bible', jouer: 'bible',
+  bible: 'bible', montrer: 'bible',
   grandir: 'grandir', orizon: 'grandir', disciple: 'grandir',
-  evangeliser: 'evangeliser', islam: 'evangeliser', accompagner: 'plus',
+  evangeliser: 'evangeliser', islam: 'evangeliser', accompagner: 'plus', jouer: 'plus',
 };
 
 export const ongletDe = (segments) => ONGLET_DE[segments[0]] ?? 'accueil';

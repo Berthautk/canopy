@@ -98,7 +98,7 @@ function titre([a, b, c, d]) {
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
   if (a === 'priere' && b === 'section' && c === 'journal') return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'section') return { veilles: 'Prier maintenant', proche: 'Prier pour un proche', journal: 'Journal et demandes', combat: "Prier pour l'évangélisation", evangelisation: "Prier pour l'évangélisation" }[c] || 'Prière';
-  if (a === 'jouer') return { ...TITRES_JEUX, bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux', badges: 'Mes badges', }[b] ?? (b ? 'Jouer et apprendre' : null);
+  if (a === 'jouer') return { ...TITRES_JEUX, bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux', badges: 'Mes badges', }[b] ?? 'Jeux';
   if (a === 'islam') return b === 'coran' ? (c ? `Sourate ${c}` : 'Le Coran en français')
     : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : null;  // titre et retour dans l'image
   if (a === 'telechargements') return 'Mon téléphone';

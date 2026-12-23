@@ -1733,14 +1733,4 @@ body.sans-defilement { overflow: hidden; }
 .app--jeux .sous-barre, .app--partie .pile-bas, .app--partie .entete__ligne, .app--partie .entete .bandeau-installer { display: none; }
 .app--partie .entete { padding-top: env(safe-area-inset-top, 0px); }
 body:has(.app--partie) { --barre-h: 0px !important; }
-.grands-jeux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.grand-jeu { color: var(--titre); display: grid; align-content: start; gap: 3px; }
-.grand-jeu img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; display: block; margin-bottom: 6px; box-shadow: var(--ombre); background: linear-gradient(160deg, #2a3d66, #16203a); }
-.grand-jeu b { font: 700 1rem/1.25 var(--police-titre); }
-.grand-jeu span { font-size: .85rem; line-height: 1.4; color: var(--texte-doux); }
-:root[data-taille='tres-grand'] .grands-jeux { grid-template-columns: 1fr; }
-.jeux-tete { position: relative; margin: 12px 0; border-radius: 18px; overflow: hidden; box-shadow: var(--ombre); }
-.jeux-tete img { display: block; width: 100%; height: 150px; object-fit: cover; }
-.jeux-tete p { position: absolute; inset: auto 0 0; margin: 0; padding: 34px 16px 12px; color: #fff; background: linear-gradient(transparent, rgba(15, 28, 50, .88)); }
-.jeux-tete b { display: block; font: 700 1.3rem var(--police-titre); } .jeux-tete small { font-size: .9rem; }
 /* « sticky » et non « fixed » : la protection des yeux pose un filtre sur la page, qui décale les éléments fixes. */

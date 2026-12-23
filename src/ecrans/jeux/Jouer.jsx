@@ -1,8 +1,8 @@
-import { useEffect } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { Banniere } from '../../composants/Banniere.jsx';
-import { chemin, rang, serie, totalEtoiles } from '../../jeux/chemin.js';
-import { stats, BADGES } from '../../jeux/stats.js';
+import { chemin, chargerChemin, rang } from '../../jeux/chemin.js';
+import { stats, chargerStats, BADGES } from '../../jeux/stats.js';
+import { dernier, noter, niveauDe, faitAujourdhui } from '../../jeux/reprise.js';
 import { aujourdhui } from '../../jeux/hasard.js';
 import { useSignal } from '../../outils/signal.js';
 import { route } from '../../outils/routeur.js';
@@ -21,11 +21,17 @@ const J = {
   berger: ['berger', 'Le bon berger', 'Ramène tes brebis avant la nuit'], muraille: ['muraille', 'La muraille', 'Rebâtis Jérusalem avec Néhémie'], moisson: ['moisson', 'La terre promise', 'Récolte les sept fruits du pays'],
   mystere: ['qui-suis-je', 'Le témoin mystère', '39 témoins, enquêtes sans fin'], duel: ['duel', 'Face-à-face', 'Deux joueurs, un seul téléphone'], tribunal: ['tribunal', 'Le Tribunal de la Parole', 'De 3 à 8 joueurs, un imposteur'], arche: ['petits', 'L\'arche de Noé', 'Lettres, chiffres et animaux'],
 };
+// Dans chaque bloc, les jeux sont rangés par envie : [titre, jeux]. « debut » : le jeu proposé à quelqu'un qui n'a encore rien joué.
 export const BLOCS = [
   { id: 'petits', photo: 'jouer-enfants-chantent', titre: 'Petits enfants', age: '2 à 6 ans', lien: 'jouer/petits' },
-  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', jeux: ['berger', 'canaan', 'moisson', 'muraille', 'course', 'david', 'tempete', 'voyages', 'mystere', 'fil', 'lanternes', 'grave'] },
-  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', jeux: ['montee', 'defi', 'manne', 'canaan', 'moisson', 'muraille', 'berger', 'parole', 'lanternes', 'grave', 'voyages', 'mystere', 'fil', 'tempete', 'course', 'david'] },
-  { id: 'groupe', photo: 'jouer-pere-fille', titre: 'En groupe', age: 'en famille, entre amis', jeux: ['tribunal', 'duel'] },
+  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', debut: 'berger', rayons: [
+    ['Action', ['berger', 'course', 'david', 'tempete']], ['Réfléchir', ['moisson', 'canaan', 'muraille']],
+    ['Connaître la Bible', ['mystere', 'fil', 'voyages']], ['Apprendre des versets', ['lanternes', 'grave']]] },
+  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', debut: 'montee', rayons: [
+    ['Chaque jour', ['defi', 'manne', 'montee']], ['Réfléchir', ['moisson', 'canaan', 'muraille']],
+    ['Connaître la Bible', ['mystere', 'fil', 'voyages']], ['Apprendre des versets', ['parole', 'lanternes', 'grave']],
+    ['Action', ['berger', 'course', 'david', 'tempete']]] },
+  { id: 'groupe', photo: 'jouer-pere-fille', titre: 'En groupe', age: 'En famille, entre amis', rayons: [['Jouer ensemble', ['tribunal', 'duel']]] },
 ];
 export const TITRES_JEUX = Object.fromEntries(Object.values(J).map(([l, t]) => [l, t]));
 
@@ -44,59 +50,85 @@ export function VersJeu({ jeu, id }) {
   return <div class="page"><p class="verset__attente" style="margin-top:16px">Ouverture du jeu…</p></div>;
 }
 
-const relaisCourse = () => { try { return JSON.parse(localStorage.getItem('course3d:relais')); } catch { return null; } };
-const Affiches = ({ jeux }) => (
-  <div class="grands-jeux">{jeux.map((k) => { const relais = k === 'course' && relaisCourse(), [l, t, d] = J[k], fait = k === 'defi' && chemin.valeur.etoiles['defi-' + aujourdhui()];
-    return <a class="grand-jeu" href={'#/jouer/' + l}><img src={`/jeux/affiches/${k}.webp`} alt="" /><b>{t}</b><span>{relais ? `Reprends au relais de ${Math.round(relais.d * 0.005)} km` : fait ? 'Relevé aujourd\'hui. Tu peux le refaire' : d}</span></a>; })}</div>
-);
-
-// Rang, points et progression de « La Montée ».
-function CarteRang() {
-  const c = useSignal(chemin), r = rang(c.xp), s = serie(c.jours);
-  return (
-    <div class="carte rang-carte rang-carte--compacte">
-      <div class="rang-carte__tete"><span class="ligne__corps"><span class="ligne__titre" style="display:block">{r.nom}</span>
-        <span class="ligne__desc">{c.xp} points · {totalEtoiles(c.etoiles)} étoiles{s > 1 ? ` · ${s} jours de suite` : ''}</span></span></div>
-      <div class="progression"><span style={{ width: r.progression * 100 + '%' }} /></div>
-      <p class="ligne__desc" style="margin:4px 0 0">{r.prochain ? `Encore ${r.prochain - c.xp} points pour devenir « ${r.nomSuivant} »` : 'Rang le plus haut atteint. Bravo !'}</p>
-    </div>
-  );
+// Au retour d'un jeu par la touche Retour, le téléphone peut rendre la page telle qu'elle était : on relit les niveaux.
+function useRetourDeJeu() {
+  const [, revoir] = useState(0);
+  useEffect(() => {
+    const f = (e) => { if (e.persisted) { chargerChemin(); chargerStats(); revoir((n) => n + 1); } };
+    addEventListener('pageshow', f); return () => removeEventListener('pageshow', f);
+  }, []);
 }
 
-// Accueil des jeux : seulement les blocs par âge (tous les jeux sont dedans), puis les progrès et les réglages.
-export function Jouer() {
-  const s = useSignal(stats), obtenus = Object.keys(s.badges).length;
+function Affiche({ bloc, k, detail }) {
+  const [l, t, d] = J[k], quotidien = k === 'defi' || k === 'manne', fait = quotidien && faitAujourdhui(k), n = quotidien ? (fait ? 'Fait' : 'À faire') : niveauDe(k);
   return (
-    <div class="page">
-      <Banniere image="/assets/photos/banniere-jeux.webp" titre="Jouer et apprendre" sous="On s'amuse et on retient la Parole." />
-      <h2 class="titre-section">Choisis ton âge</h2>
-      <nav class="tuiles" aria-label="Choisis ton âge">
-        {BLOCS.map((b) => (
-          <a class="tuile" href={'#/' + (b.lien || 'jouer/bloc/' + b.id)} onPointerDown={() => lireAVoixHaute('bloc', [{ texte: b.titre }])}>
-            <img src={'/assets/photos/' + b.photo + '.webp'} alt="" loading="lazy" /><b>{b.titre}</b><span>{b.age}</span></a>
-        ))}
-      </nav>
-      <h2 class="titre-section">Mes progrès</h2>
-      <CarteRang />
-      <a class="carte ligne" href="#/jouer/badges" style="margin-top:12px">
-        <span class="ligne__icone"><Icone nom="etoile" /></span>
-        <span class="ligne__corps"><span class="ligne__titre" style="display:block">Badges obtenus : {obtenus} / {BADGES.length}</span>
-          <span class="progression progression--fine"><span style={{ width: (obtenus / BADGES.length) * 100 + '%' }} /></span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>
-      <h2 class="titre-section">Réglages pour les yeux et les enfants</h2>
-      <ReglageYeux />
+    <a href={'#/jouer/' + l} onClick={() => noter(bloc, k)} aria-label={`${t}. ${d}${n ? '. ' + n : ''}`}>
+      <span class="jx-image"><img src={`/jeux/affiches/${k}.webp`} alt="" />{n && <em class={fait ? 'jx-fait' : ''}>{fait && <Icone nom="verifie" taille={13} />}{n}</em>}</span>
+      <b>{t}</b>{detail && <small>{d}</small>}
+    </a>);
+}
+
+// En haut du bloc : le dernier jeu ouvert dans ce bloc, avec le niveau gardé sur le téléphone.
+function MaPartie({ b }) {
+  const tous = b.rayons.flatMap(([, l]) => l), vu = dernier().jeux?.[b.id];
+  const k = tous.includes(vu) ? vu : tous.find((x) => niveauDe(x)) || b.debut;
+  if (!k) return null;
+  const [l, t, d] = J[k], n = niveauDe(k, true), deja = k === vu || !!n;
+  return (
+    <a class="jx-partie" href={'#/jouer/' + l} onClick={() => noter(b.id, k)}>
+      <img src={`/jeux/affiches/${k}.webp`} alt="" />
+      <span><small>{deja ? 'Continue ta partie' : 'Pour commencer'}</small><b>{t}</b><em>{n || d}</em><i>{deja ? 'Continuer' : 'Jouer'}</i></span>
+    </a>);
+}
+
+// Accueil des jeux (validé le 24 déc. 2026) : « Qui joue ? », les progrès, les réglages des parents.
+// Les jeux ne sont que dans les blocs : rien ici ne mène directement à un jeu, sauf le bloc des petits (un seul jeu).
+export function Jouer() {
+  useRetourDeJeu();
+  const s = useSignal(stats), c = useSignal(chemin), r = rang(c.xp), obtenus = Object.keys(s.badges).length, dernierBloc = dernier().bloc;
+  return (
+    <div class="page mq jx">
+      <section class="ac2-tete jx-tete">
+        <img src="/assets/photos/banniere-jeux.webp" alt="" />
+        <div><h1>Jeux</h1><p>On s'amuse et on<br />retient la Parole.</p></div>
+      </section>
+      <section class="pj-bloc"><h2 class="mq-titre">Qui joue ?</h2>
+        <nav class="jx-blocs" aria-label="Qui joue ?">
+          {BLOCS.map((b) => (
+            <a class={b.id === dernierBloc ? 'on' : ''} href={'#/' + (b.lien || 'jouer/bloc/' + b.id)} onClick={() => noter(b.id)} onPointerDown={() => lireAVoixHaute('bloc', [{ texte: b.titre }])}>
+              <img src={'/assets/photos/' + b.photo + '.webp'} alt="" />{b.id === dernierBloc && <em>La dernière fois</em>}
+              <span><b>{b.titre}</b><small>{b.age}</small></span></a>))}
+        </nav>
+      </section>
+      <section class="pj-bloc"><h2 class="mq-titre">Mes progrès</h2>
+        <a class="mq-ligne" href="#/jouer/badges">
+          <i class="jx-ic"><Icone nom="etoile" taille={22} /></i>
+          <span><b>{r.nom} · {c.xp} points</b><small>{obtenus} badge{obtenus > 1 ? 's' : ''} sur {BADGES.length}</small><span class="pj-barre"><i style={{ width: r.progression * 100 + '%' }} /></span></span>
+          <Icone nom="chevron" taille={20} />
+        </a>
+      </section>
+      <section class="pj-bloc"><h2 class="mq-titre">Pour les parents</h2>
+        <details class="jx-pli">
+          <summary class="mq-ligne"><i class="jx-ic"><Icone nom="cadenas" taille={20} /></i>
+            <span><b>Yeux et temps de jeu</b><small>Couleurs douces, pause, temps limité</small></span><Icone nom="chevron" taille={20} /></summary>
+          <ReglageYeux />
+        </details>
+      </section>
     </div>
   );
 }
 
 export function BlocJeux({ id }) {
+  useRetourDeJeu(); useSignal(chemin);
   const b = BLOCS.find((x) => x.id === id);
-  if (!b?.jeux) return <Jouer />;
+  if (!b?.rayons) return <Jouer />;
   return (
-    <div class="page">
-      <div class="jeux-tete"><img src={'/assets/photos/' + b.photo + '.webp'} alt="" /><p><b>{b.titre}</b><small>{b.age}</small></p></div>
-      <Affiches jeux={b.jeux} />
+    <div class="page mq jx">
+      <MaPartie b={b} />
+      {b.rayons.map(([t, l]) => (
+        <section class="pj-bloc"><h2 class="mq-titre">{t}</h2>
+          <nav class={'jx-jeux' + (l.length % 3 ? ' jx-jeux--deux' : '')} aria-label={t}>{l.map((k) => <Affiche bloc={b.id} k={k} detail={b.id === 'groupe'} />)}</nav>
+        </section>))}
     </div>
   );
 }
