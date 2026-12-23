@@ -2,9 +2,9 @@ import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { lireReference, ecrireReference, PAR_CODE } from '../../bible/references.js';
-import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
+import { SeancePaul, ChoixDuree } from './PriereDuJour.jsx';
 import { PlanTheme, PassageCite, useHauteurEntete } from './Priere.jsx';
-import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, sujetsDe, aLecon } from '../../donnees/priereDuJour.js';
+import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, aLecon } from '../../donnees/priereDuJour.js';
 import { useSignal } from '../../outils/signal.js';
 import { aiPrie } from '../../donnees/priere.js';
 
@@ -34,22 +34,20 @@ export function JourPriere({ n, guide }) {
   const t = theme(num);
   const [j, setJ] = useState(null);
   const [priere, setPriere] = useState(null);
+  const [mode, setMode] = useState('courte');
   useHauteurEntete();
   useEffect(() => { setJ(null); setPriere(null); let actif = true; chargerJour(num).then((x) => actif && setJ(x)).catch(() => {}); return () => { actif = false; }; }, [num]);
-  useEffect(() => { if (guide && j) setPriere({ rythme: 60, avecVoix: true }); }, [j]);
+  useEffect(() => { if (guide && j) setPriere({ mode: 'complete', avecVoix: true }); }, [j]);
   if (!t) return <div class="page"><p class="ligne__desc">Cette fiche n'existe pas.</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>;
   if (num > Math.max(1, joursEcoules())) return (
     <div class="page"><p class="ligne__desc">Cette fiche sera disponible le {dateDuJour(num)}, à minuit (heure de Douala).</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>);
   if (!j) return <div class="page"><p class="verset__attente">Chargement de la prière du jour…</p></div>;
-  const sujets = sujetsDe(j), nbPoints = sujets.length, minutes = j.temps.reduce((a, x) => a + x.minutes, 0);
   const lisibles = passagesLisibles(j.passage);
   const avecLecon = aLecon(j);
   const decision = avecLecon ? j.lecon.paragraphes.find((x) => /^Ma décision\s*:/.test(x)) : null;
   const chapitres = chapitresDuPassage(j.passage);
   const suivantOk = num < DERNIER_JOUR && num + 1 <= joursEcoules();
-  const appel = `${j.temps.length} temps, ${nbPoints} points, environ ${minutes} minutes. Un point s'affiche à la fois : prie-le à voix haute si tu peux, avec tes propres mots.`;
   const allerA = (a) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  const fin = <section class="carte bloc jp-fin"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>;
   return (
     <div class="page theme-page">
       <div class="theme-hero">
@@ -57,6 +55,7 @@ export function JourPriere({ n, guide }) {
         <p class="jp-titre-fixe">Prier comme Paul</p>
         <div class="theme-hero__texte"><span class="pastille pastille--or">{dateLongue(j.jour)}</span><h2>{j.titre}</h2></div>
       </div>
+      <button class="bouton bouton--or pj-haut" onClick={() => allerA('t-prier')}><Icone nom="priere" taille={20} /> Prier maintenant</button>
       <PlanTheme etapes={[['t-comprendre', avecLecon ? 'Avant de prier' : 'Enseignement'], ['t-prier', 'Prière']]} />
       {avecLecon ? (
       // Le jour a sa leçon : on arrive ici après la méditation. On relit le passage et sa décision, puis on prie.
@@ -85,7 +84,12 @@ export function JourPriere({ n, guide }) {
       </section>
       )}
       <section id="t-prier" class="theme-etape">
-        <DemarrerPriere sujets={sujets} ouvrir={setPriere} appel={appel} />
+        <section class="carte demarrer-priere">
+          <h3><Icone nom="priere" taille={22} /> Combien de temps as-tu ?</h3>
+          <ChoixDuree j={j} mode={mode} choisir={setMode} />
+          <button class="bouton bouton--or demarrer-priere__go" onClick={() => setPriere({ mode })}><Icone nom="lecture" taille={20} /><span class="demarrer-priere__go-txt">Prier maintenant<small>Un point à la fois, à voix haute si tu peux</small></span></button>
+          <button class="lien pj-reglages" onClick={() => setPriere({ mode, cartes: true })}>Choisir le temps par point et la voix</button>
+        </section>
         <section class="carte bloc jp-fin" style="margin-top:12px"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>
         <blockquote class="passage-cite" style="margin-top:12px"><p class="theme-etape__intertitre" style="margin-top:0">Verset à garder en tête</p><p>« {j.verset.texte} »</p><span class="passage-cite__ref"><Icone nom="bible" taille={16} /> {j.verset.reference}</span></blockquote>
       </section>
@@ -95,9 +99,7 @@ export function JourPriere({ n, guide }) {
         <Icone nom="chevron" taille={20} />
       </a>}
       <a class="lien theme-page__retour" href="#/priere/jours">Voir tous les jours</a>
-      {priere && <PrierPlein id={'paul-' + j.jour} cle={'paul-' + j.jour} titre={j.titre} sujets={sujets} rythme={priere.rythme} avecVoix={priere.avecVoix}
-        appel={appel} versetBas={j.verset} finExtra={fin} fermer={() => setPriere(null)} retour="Revenir à la fiche du jour"
-        partage={{ titre: j.titre, chemin: 'priere/jour/' + j.jour, texte: `Prier comme Paul, ${dateLongue(j.jour)} : ${j.titre}\n${j.passage}` }} />}
+      {priere && <SeancePaul j={j} {...priere} fermer={() => setPriere(null)} retour="Revenir à la fiche du jour" />}
     </div>
   );
 }

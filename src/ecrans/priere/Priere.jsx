@@ -22,19 +22,22 @@ import { SerieDeVeilles, SemaineDePriere, MesDernieresNotes } from './Veille.jsx
  './Veille.jsx';
 import { statistiques } from '../../donnees/priere.js';
  '../../donnees/priere.js';
-import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue, ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue, jourDuMois, joursEcoules, DERNIER_JOUR } from '../../donnees/priereDuJour.js';
  '../../donnees/priereDuJour.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
  '../../composants/Ecouter.jsx';
-import { PRIERES, AUDIOS, A_UNE_LECON, chargerLeconPriere } from '../../donnees/contenu.js';
+import { PRIERES, AUDIOS, A_UNE_LECON, POUR_QUELQUUN, chargerLeconPriere } from '../../donnees/contenu.js';
  '../../donnees/contenu.js';
 import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
+import { CartePriere, voixChoisie } from './PriereDuJour.jsx';
+import { pq, faitsDe, jourCourantPQ, etatJourPQ, debutCycleBloque } from '../../donnees/pourQuelquun.js';
+import { prochaineNuit } from '../../donnees/nuit.js';
  './PrierPlein.jsx';
 import { PileCartes, effacerProgres, lireProgres } from '../../composants/PileCartes.jsx';
  '../../composants/PileCartes.jsx';
 import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
  '../../composants/Lecteur.jsx';
-import { aiPrie, noterPriere, journal } from '../../donnees/priere.js';
+import { aiPrie, noterPriere, journal, cleSujet, noterSujetPerso } from '../../donnees/priere.js';
  '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
  '../../outils/signal.js';
@@ -45,24 +48,22 @@ import { listeObjectifs } from '../../outils/typographie.js';
 
 // Écran 3 : prier maintenant, thèmes par catégorie, combat spirituel.
 export function Priere({ section = null }) {
-  const j = useSignal(journal), priees = useSignal(aiPrie), jourC = null;
-  const enCours = (() => { const n = numeroDuJour(), p = n ? lireProgres('priere:paul-' + n) : null; return p && p.i > 0 && p.total > 0 && p.i < p.total ? { ...p, n } : null; })(), st = useSignal(statistiques);
+  const j = useSignal(journal), priees = useSignal(aiPrie);
+  const st = useSignal(statistiques);
   const sujetsSemaine = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return st.sujets?.[d.toISOString().slice(0, 10)] || 0; }).reduce((a, b) => a + b, 0);
   const [ouvert, setOuvert] = useMemoire('categorie', null);       // catégorie dépliée
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (
     <div class={'page' + (section ? '' : ' mq')}>
       {!section && <EnteteHero />}
-      {!section && enCours && (
-        <a class="mq-reprendre" href="#/priere/jour/aujourdhui">
-          <span class="mq-play"><Icone nom="lecture" taille={22} /></span>
-          <span class="mq-reprendre__txt"><b>Reprendre : Prier comme Paul</b><small>{dateLongue(enCours.n)}</small></span>
-          <span class="mq-barre" aria-hidden="true"><i style={{ width: Math.round((enCours.i / enCours.total) * 100) + '%' }} /></span>
-          <Icone nom="chevron" taille={20} />
-        </a>)}
-      {!section && <CartePriereDuJour />}
-      {!section && <CarteMeditationDuJour />}
-      {!section && <AutresFacons />}
+      {!section && <>
+        <CartePriere />
+        <ProgrammeEnCours />
+        <MesSujets sujets={j.filter((r) => !r.exaucee)} />
+        <PrierPour />
+        <AllerPlusLoin />
+        <SemainePaul faits={priees} />
+      </>}
       {section === 'veilles' && <>
         <h2 class="titre-section">Prier maintenant</h2>
         <CartePriereDuJour avecAutres />
@@ -121,7 +122,7 @@ function EnteteHero() {
   return (
     <section class="mq-prierehero">
       <img src="/assets/maquette/h-priere-homme.webp" alt="" />
-      <div><h1>Prière</h1><p>Parle à Dieu, Il t'écoute.</p><i aria-hidden="true" /></div>
+      <div><h1>Prière</h1><p>Parle à Dieu,<br />Il t'écoute.</p><i aria-hidden="true" /></div>
     </section>
   );
 }
@@ -149,22 +150,6 @@ function CartePriereDuJour({ avecAutres = false }) {
   );
 }
 
-// À côté de la prière du jour : la méditation et la leçon sur le même passage (seulement les jours qui ont leur narration).
-function CarteMeditationDuJour() {
-  useSignal(ficheDuJour);
-  const f = ficheAujourdhui();
-  if (!aLecon(f)) return null;
-  return (
-    <a class="carte theme" href="#/bible/meditation" style="margin:10px 0">
-      <img src="/assets/photos/prier-femme-bible-matin.webp" alt="" loading="lazy" />
-      <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Même passage : {f.passage}</span>
-        <span class="ligne__titre" style="display:block">Méditation et leçon du jour</span>
-        <span class="ligne__desc">{f.lecon.titre}</span></span>
-      <Icone nom="chevron" taille={20} />
-    </a>
-  );
-}
-
 function CarteNuit() {
   return (
     <a class="carte theme" href="#/priere/nuit" style="margin:10px 0">
@@ -175,21 +160,97 @@ function CarteNuit() {
   );
 }
 
-// Les autres façons de prier : une liste calme, toutes les lignes pareilles (le seul bouton doré de la page est « Commencer »).
-function AutresFacons() {
-  const l = [['#/priere/nuit', '/assets/objets-bibliques/lanterne.webp', 'Nuit de prière'], ['#/priere/jours', '/assets/plus/plan-bible-v3.webp', 'Tous les jours'], ['#/priere/pour-quelqu-un', '/assets/plus/prier-proche-v3.webp', 'Prier pour un proche'], ['#/priere/jeune', '/assets/plus/jeune-v3.webp', 'Jeûne'], ['#/priere/section/evangelisation', '/assets/plus/evangeliser-v3.webp', 'Prier pour l\'évangélisation'], ['#/priere/journal', '/assets/plus/journal-v3.webp', 'Mon journal']];
+// « Prier pour Esther · jour 5 sur 21 » : seulement si un programme est commencé.
+function ProgrammeEnCours() {
+  const c = useSignal(pq), e = c && POUR_QUELQUUN.etapes.find((x) => x.id === c.etape);
+  if (!e) return null;
+  const faits = faitsDe(e.id, c), n = jourCourantPQ(e.id, e.duree, c);
+  const attend = debutCycleBloque(e.id, c) || etatJourPQ(e.id, n, c) === 'demain', fini = !e.perpetuel && faits.length >= e.duree;
   return (
-    <section class="mq-liste-bloc">
-      <h2 class="mq-liste-titre">Aussi</h2>
-      <ul class="mq-liste">
-        {l.map(([lien, img, t]) => (
-          <li><a href={lien}><img class="mq-liste__img" src={img} alt="" width="56" height="56" loading="lazy" /><b>{t}</b><Icone nom="chevron" taille={18} /></a></li>
-        ))}
-      </ul>
+    <a class="mq-ligne pj-programme" href={'#/priere/pour-quelqu-un' + (attend || fini ? '' : '/jour/' + n)}>
+      <img src="/assets/plus/prier-proche-v3.webp" alt="" />
+      <span><b>Prier pour {c.nom}</b>
+        <small>{fini ? `${e.duree} jours terminés` : attend ? `Prié aujourd'hui · jour ${n} demain` : `Jour ${n} sur ${e.duree}`}</small>
+        <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.min(100, (faits.length / e.duree) * 100) + '%' }} /></i></span>
+      <Icone nom="chevron" taille={20} />
+    </a>
+  );
+}
+
+const TitreLien = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte} ›</a>}</div>;
+const estAujourdhui = (x) => new Date(x).toDateString() === new Date().toDateString();
+
+// Les sujets écrits dans le journal, à prier ici même. Ils restent sur le téléphone.
+function MesSujets({ sujets }) {
+  const faits = useSignal(aiPrie), [prie, setPrie] = useState(null);
+  return (
+    <section class="pj-bloc">
+      <TitreLien titre="Mes sujets de prière" lien="#/priere/section/journal" texte="Mon journal" />
+      {sujets.length ? (
+        <div class="mq-carte pj-sujets">
+          {sujets.slice(0, 3).map((r) => { const ok = (faits[cleSujet(r.id)] || []).some(estAujourdhui); return (
+            <div class="pj-sujet" key={r.id}><span><b>{r.titre}</b><small>Depuis le {new Date(r.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</small></span>
+              <button type="button" class={ok ? 'pj-sujet--fait' : ''} onClick={() => setPrie(r)} aria-label={(ok ? 'Prié aujourd\'hui, prier encore : ' : 'Prier : ') + r.titre}>{ok ? <><Icone nom="verifie" taille={16} /> Prié</> : 'Prier'}</button></div>); })}
+          {sujets.length > 3 && <a class="pj-ajout" href="#/priere/journal">Voir mes {sujets.length} sujets</a>}
+          <a class="pj-ajout" href="#/priere/journal?nouveau=1"><Icone nom="ajouter" taille={18} /> Ajouter un sujet</a>
+        </div>
+      ) : (
+        <div class="mq-carte">
+          <h3 class="pj-vide">Pour quoi veux-tu prier ?</h3>
+          <p>Écris ton premier sujet. Tu pourras prier pour lui chaque jour, et noter la réponse de Dieu.</p>
+          <a class="pj-ecrire" href="#/priere/journal?nouveau=1">Écrire un sujet</a>
+        </div>
+      )}
+      {prie && <PrierPlein id={cleSujet(prie.id)} titre={prie.titre} rythme={0} avecVoix={voixChoisie()} fermer={() => setPrie(null)} retour="Revenir à l'écran Prière" surFin={() => noterSujetPerso(prie.id)}
+        sujets={[{ titre: prie.titre, texte: prie.detail || 'Parle à Dieu de ce sujet, avec tes propres mots.' }]} />}
     </section>
   );
 }
 
+const Tuile = ({ lien, image, titre, texte }) => <a href={lien}><img src={'/assets/plus/' + image + '-v3.webp'} alt="" loading="lazy" /><b>{titre}</b><small>{texte}</small></a>;
+function PrierPour() {
+  return (
+    <section class="pj-bloc">
+      <TitreLien titre="Prier pour…" />
+      <nav class="mq-portes" aria-label="Prier pour">
+        <Tuile lien="#/priere/pour-quelqu-un" image="prier-proche" titre="Un proche" texte="Maladie, foyer, emploi" />
+        <Tuile lien="#/priere/section/evangelisation" image="evangeliser" titre="Les perdus" texte="Avant d'évangéliser" />
+        <Tuile lien="#/priere/demander" image="demander-priere" titre="Demander la prière" texte="L'équipe prie pour toi" />
+      </nav>
+    </section>
+  );
+}
+
+const nuitCommencee = () => { try { const e = JSON.parse(localStorage.getItem('yeshaya:nuit-en-cours')); return !!e && Date.now() - e.depuis < 20 * 3600e3; } catch { return false; } };
+function AllerPlusLoin() {
+  const v = prochaineNuit(new Date());
+  return (
+    <section class="pj-bloc">
+      <TitreLien titre="Aller plus loin" />
+      <a class="mq-ligne" href="#/priere/nuit"><img src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
+        <span><b>Nuit de prière</b><small>{nuitCommencee() ? 'Ta nuit est commencée : continue' : 'Nuit conseillée : ' + v.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</small></span><Icone nom="chevron" taille={20} /></a>
+      <a class="mq-ligne" href="#/priere/jeune"><img src="/assets/plus/jeune-v3.webp" alt="" loading="lazy" />
+        <span><b>Jeûne</b><small>Apprendre, choisir, commencer</small></span><Icone nom="chevron" taille={20} /></a>
+    </section>
+  );
+}
+
+// La semaine de « Prier comme Paul », du lundi au dimanche. Le jour 1 était un mardi : le lundi de la semaine est donc « jours écoulés » moins son reste par 7.
+function SemainePaul({ faits }) {
+  const auj = joursEcoules(), lundi = auj - (((auj % 7) + 7) % 7);
+  return (
+    <section class="pj-bloc">
+      <TitreLien titre="Prier comme Paul" lien="#/priere/jours" texte="Toutes les prières" />
+      <div class="mq-carte pj-semaine">
+        {['L', 'M', 'M', 'J', 'V', 'S', 'D'].map((l, i) => {
+          const n = lundi + i, fait = (faits['paul-' + n] || []).length > 0, ouvert = n >= 1 && n <= auj && n <= DERNIER_JOUR;
+          const T = ouvert ? 'a' : 'span';
+          return <T {...(ouvert ? { href: '#/priere/jour/' + n } : { 'aria-disabled': 'true' })} aria-label={dateLongue(n) + (fait ? ', priée' : ouvert ? '' : ', pas encore ouverte')} class={(n === auj ? 'pj-auj' : '') + (fait ? ' pj-ok' : '')}><small>{l}</small><b>{fait ? <Icone nom="verifie" taille={18} /> : jourDuMois(n)}</b></T>;
+        })}
+      </div>
+    </section>
+  );
+}
 
 // Une carte de sujet de prière : toujours la même forme (nom, une phrase, ce qu'on y trouve).
 const sansPrefixe = (t) => (t || '').replace(/^Sujets de prière( pour)?\s*:\s*/i, '').replace(/,? en suivant le Notre Père\.?$/i, '').replace(/^./, (c) => c.toUpperCase());

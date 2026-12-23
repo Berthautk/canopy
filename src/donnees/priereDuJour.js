@@ -109,4 +109,6 @@ export function pointSansRefs(texte, passage) {
 }
 
 // Les points d'une fiche, un par carte : [{ texte, refs, phase }]. « Temps k · titre » (sans durée).
+// La prière courte garde le premier point de chaque temps : aucun texte nouveau.
+export const sujetsCourts = (j) => sujetsDe({ ...j, temps: j.temps.map((t) => ({ ...t, points: t.points.slice(0, 1) })) });
 export const sujetsDe = (j) => j.temps.flatMap((t, k) => t.points.map((p) => ({ ...pointSansRefs(p, j.passage), phase: `Temps ${k + 1} · ${t.titre}` })));

@@ -63,6 +63,10 @@ export const supprimerRequete = (id) => sauver(CLE_JOURNAL, journal, journal.val
 // ----- « J'ai prié » -----
 export const noterPriere = (themeId) => (compter('j-ai-prie', themeId), sauver(CLE_PRIE, aiPrie, { ...aiPrie.valeur, [themeId]: [...(aiPrie.valeur[themeId] || []), new Date().toISOString()] }));
 
+// Un sujet du journal : noté sur le téléphone seulement, rien n'est envoyé.
+export const cleSujet = (id) => 'sujet-' + id;
+export const noterSujetPerso = (id) => sauver(CLE_PRIE, aiPrie, { ...aiPrie.valeur, [cleSujet(id)]: [...(aiPrie.valeur[cleSujet(id)] || []), new Date().toISOString()] });
+
 // ----- Statistiques personnelles (restent sur le téléphone) -----
 const aujourdhui = () => new Date().toISOString().slice(0, 10);
 export function noterSujetPrie(n = 1) {

@@ -37,7 +37,7 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
 // 2. la prière seule, un sujet à la fois, avec un grand bouton Écouter.
 // sujets = [{ titre?, texte, phase?, phaseTexte?, aide? }]
 // rythme et avecVoix donnés d'avance (mode guidé) : on passe directement à la prière.
-export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement",
+export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0, depart: depart0 = 0, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement",
   cle, appel, cartes = [], surFin, surProgres, finExtra, versetBas }) {
   const cleP = 'priere:' + (cle || id);
   const total = sujets.length;
@@ -47,7 +47,7 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
   const [phase, setPhase] = useState(direct ? 'prier' : 'cartes');
   const [rythme, setRythme] = useState(() => { if (direct) return rythme0; const n = lire('yeshaya:pause-priere', 60); return RYTHMES.some((r) => r.s === n) ? n : 60; });
   const [avecVoix, setAvecVoix] = useState(() => (direct ? !!voix0 : !!lire('yeshaya:voix-priere', false)));
-  const [depart, setDepart] = useState(0);
+  const [depart, setDepart] = useState(direct ? depart0 : 0);
   // La durée et la voix déjà choisies sont gardées : on n'ose plus reposer la question, sauf si la personne veut changer.
   const [changer, setChanger] = useState(false);
   const dejaChoisi = (() => { try { return localStorage.getItem('yeshaya:pause-priere') !== null && !direct; } catch { return false; } })();
