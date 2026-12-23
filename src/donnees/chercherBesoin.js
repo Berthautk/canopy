@@ -1,5 +1,5 @@
-// « Autre » dans « Comment vas-tu ? » : on rapproche ce que la personne écrit des contenus qui existent déjà
-// (versets par sujet, prières, besoins, enseignements). Tout se fait sur le téléphone, sans connexion.
+// Recherche du panneau « Plus » : on rapproche ce que la personne écrit des contenus qui existent déjà
+// (versets par sujet, prières, enseignements). Tout se fait sur le téléphone, sans connexion.
 import { SUJETS, PRIERES, ENSEIGNEMENTS } from './contenu.js';
 import { simplifier } from '../bible/references.js';
 

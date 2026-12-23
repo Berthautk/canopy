@@ -1187,3 +1187,29 @@
 /* Le bouton à deux lignes d'un niveau respire en haut et en bas. */
 .niveau-page__tete .bouton--or { height: auto; padding: 11px 20px; border-radius: 26px; }
 .niveau-page__tete .bouton--or svg { flex: none; }
+
+/* ---------- Panneau « Plus » : recherche, demander la prière, quatre groupes ---------- */
+.plus-cherche { margin: 0; box-shadow: none; }
+.plus-prier { display: flex; align-items: center; gap: 12px; width: 100%; margin: 12px 0 0; padding: 11px 12px; border: 0; border-radius: 18px; background: #172B49; color: #fff; text-align: left; cursor: pointer; }
+.plus-prier img { flex: none; width: 54px; height: 54px; border-radius: 14px; }
+.plus-prier span { flex: 1; min-width: 0; }
+.plus-prier b { display: block; font: 700 1.05rem/1.25 var(--police-titre); }
+.plus-prier small { font-size: .9rem; }
+.plus-prier svg { flex: none; color: #FBE08A; }
+.plus-feuille .plus-grille { gap: 12px 6px; }
+.plus-feuille :is(.plus-grille, .plus-resultats) h3 { display: flex; align-items: center; gap: 9px; margin: 14px 0 0; font: 700 1.08rem/1.3 var(--police-titre); letter-spacing: 0; text-transform: none; color: var(--titre); }
+.plus-resultats h3::before { content: ''; width: 4px; height: 17px; border-radius: 3px; background: var(--or, #e8b422); }
+.plus-feuille .plus-grille__el { align-content: start; }
+.plus-feuille .plus-grille__ic { width: 66px; height: 66px; }
+.plus-grille__ic img { object-fit: cover; }
+.plus-app { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-top: 10px; }
+.plus-app button { display: flex; align-items: center; gap: 9px; min-height: 48px; padding: 4px 9px; border: 1px solid var(--bord); border-radius: 14px; background: none; color: var(--texte); font-size: .88rem; font-weight: 700; line-height: 1.15; text-align: left; cursor: pointer; }
+.plus-app img { flex: none; width: 32px; height: 32px; border-radius: 9px; }
+.plus-app span { min-width: 0; overflow-wrap: anywhere; }
+/* Pendant la recherche, le panneau garde sa hauteur : le champ ne glisse pas sous le clavier. */
+.plus-feuille--cherche { height: 88vh; }
+.plus-resultats section { display: grid; gap: 8px; }
+.plus-resultats .mq-ligne { width: 100%; text-align: left; cursor: pointer; font: inherit; }
+.plus-resultats > p { margin: 16px 4px; line-height: 1.45; }
+:root[data-theme='sombre'] .plus-prier { background: #26406b; }
+@media (max-width: 374px) { .plus-feuille .plus-grille { gap: 12px 4px; } .plus-feuille .plus-grille__el { font-size: .74rem; letter-spacing: -.01em; } .plus-feuille .plus-grille__ic { width: 60px; height: 60px; } }
