@@ -4,7 +4,7 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { lireReference, ecrireReference, PAR_CODE } from '../../bible/references.js';
 import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
 import { PlanTheme, PassageCite, useHauteurEntete } from './Priere.jsx';
-import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, sujetsDe } from '../../donnees/priereDuJour.js';
+import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, sujetsDe, aLecon } from '../../donnees/priereDuJour.js';
 import { useSignal } from '../../outils/signal.js';
 import { aiPrie } from '../../donnees/priere.js';
 
@@ -43,6 +43,8 @@ export function JourPriere({ n, guide }) {
   if (!j) return <div class="page"><p class="verset__attente">Chargement de la prière du jour…</p></div>;
   const sujets = sujetsDe(j), nbPoints = sujets.length, minutes = j.temps.reduce((a, x) => a + x.minutes, 0);
   const lisibles = passagesLisibles(j.passage);
+  const avecLecon = aLecon(j);
+  const decision = avecLecon ? j.lecon.paragraphes.find((x) => /^Ma décision\s*:/.test(x)) : null;
   const chapitres = chapitresDuPassage(j.passage);
   const suivantOk = num < DERNIER_JOUR && num + 1 <= joursEcoules();
   const appel = `${j.temps.length} temps, ${nbPoints} points, environ ${minutes} minutes. Un point s'affiche à la fois : prie-le à voix haute si tu peux, avec tes propres mots.`;
@@ -55,7 +57,20 @@ export function JourPriere({ n, guide }) {
         <p class="jp-titre-fixe">Prier comme Paul</p>
         <div class="theme-hero__texte"><span class="pastille pastille--or">{dateLongue(j.jour)}</span><h2>{j.titre}</h2></div>
       </div>
-      <PlanTheme etapes={[['t-comprendre', 'Enseignement'], ['t-prier', 'Prière']]} />
+      <PlanTheme etapes={[['t-comprendre', avecLecon ? 'Avant de prier' : 'Enseignement'], ['t-prier', 'Prière']]} />
+      {avecLecon ? (
+      // Le jour a sa leçon : on arrive ici après la méditation. On relit le passage et sa décision, puis on prie.
+      <section id="t-comprendre" class="theme-etape">
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Avant de prier</h2>
+        <div class="carte bloc theme-etape__corps">
+          <p class="theme-etape__intertitre">Passage du jour : <TexteRefs texte={j.passage} /></p>
+          {lisibles.map((r) => <PassageCite reference={r} />)}
+          {decision && <><p class="theme-etape__intertitre">Ma décision du jour</p><p>{decision.replace(/^Ma décision\s*:\s*/, '')}</p></>}
+          <a class="bouton bouton--contour jp-lire__bouton" href={num === (numeroDuJour() || 1) ? '#/bible/meditation' : '#/priere/lecon/' + num}>
+            <Icone nom="ampoule" taille={18} /> Revoir la méditation et la leçon</a>
+        </div>
+      </section>
+      ) : (
       <section id="t-comprendre" class="theme-etape">
         <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Enseignement</h2>
         <div class="carte bloc theme-etape__corps">
@@ -68,6 +83,7 @@ export function JourPriere({ n, guide }) {
           </div>}
         </div>
       </section>
+      )}
       <section id="t-prier" class="theme-etape">
         <DemarrerPriere sujets={sujets} ouvrir={setPriere} appel={appel} />
         <section class="carte bloc jp-fin" style="margin-top:12px"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>
