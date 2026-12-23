@@ -198,7 +198,7 @@ function MeditationPaul({ f }) {
       {etape === 2 && (
         <>
           <section class="carte meditation__bloc meditation__texte">
-            <p class="pastille pastille--or pastille--mini">La leçon du jour</p>
+            <p class="pastille pastille--or pastille--mini" style="display:inline-block">La leçon du jour</p>
             <h3 {...va(0)}>{titre}</h3>
             {f.lecon.paragraphes.map((t, i) => <p {...va(i + 1)}>{t}</p>)}
           </section>
