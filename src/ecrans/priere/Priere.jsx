@@ -22,7 +22,7 @@ import { SerieDeVeilles, SemaineDePriere, MesDernieresNotes } from './Veille.jsx
  './Veille.jsx';
 import { statistiques } from '../../donnees/priere.js';
  '../../donnees/priere.js';
-import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue, ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
  '../../donnees/priereDuJour.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
  '../../composants/Ecouter.jsx';
@@ -61,6 +61,7 @@ export function Priere({ section = null }) {
           <Icone nom="chevron" taille={20} />
         </a>)}
       {!section && <CartePriereDuJour />}
+      {!section && <CarteMeditationDuJour />}
       {!section && <AutresFacons />}
       {section === 'veilles' && <>
         <h2 class="titre-section">Prier maintenant</h2>
@@ -145,6 +146,22 @@ function CartePriereDuJour({ avecAutres = false }) {
         <a href="#/priere/jours">Tous les jours</a><a href="#/priere/nuit">Nuit de prière</a>
       </nav>}
     </section>
+  );
+}
+
+// À côté de la prière du jour : la méditation et la leçon sur le même passage (seulement les jours qui ont leur narration).
+function CarteMeditationDuJour() {
+  useSignal(ficheDuJour);
+  const f = ficheAujourdhui();
+  if (!aLecon(f)) return null;
+  return (
+    <a class="carte theme" href="#/bible/meditation" style="margin:10px 0">
+      <img src="/assets/photos/prier-femme-bible-matin.webp" alt="" loading="lazy" />
+      <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">Même passage : {f.passage}</span>
+        <span class="ligne__titre" style="display:block">Méditation et leçon du jour</span>
+        <span class="ligne__desc">{f.lecon.titre}</span></span>
+      <Icone nom="chevron" taille={20} />
+    </a>
   );
 }
 

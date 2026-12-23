@@ -185,6 +185,17 @@ export function Enseignements() {
       </section>
 
       <section class="mq-liste-bloc" style="margin-top:20px">
+        <h2 class="mq-liste-titre">Leçons du jour</h2>
+        <ul class="mq-liste">
+          <li><a href="#/grandir/lecons-du-jour">
+            <img class="mq-liste__img" src="/assets/photos/prier-colline-soleil.webp" alt="" width="56" height="56" loading="lazy" />
+            <span class="mq-liste__txt"><b>Leçons du jour</b><small>Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter</small></span>
+            <Icone nom="chevron" taille={18} />
+          </a></li>
+        </ul>
+      </section>
+
+      <section class="mq-liste-bloc" style="margin-top:20px">
         <h2 class="mq-liste-titre">Ou choisis un sujet</h2>
         <ul class="mq-liste">
           {THEMES_ENS.map(([id, , nom, img, re]) => (

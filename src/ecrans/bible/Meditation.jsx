@@ -27,6 +27,8 @@ const QUESTIONS = [
 // Écran 19 : méditation du jour, accordée au verset du jour.
 // Une seule étape à l'écran : le texte, puis les questions une par une, puis la méditation, puis le défi et la prière.
 const ETAPES = ['Lire le texte', 'Les questions', 'L\'explication', 'Pour aujourd\'hui'];
+// Avec la narration de « Prier comme Paul » : on médite d'abord, puis on lit ou écoute la leçon pour confirmer.
+const ETAPES_PAUL = ['Lire le texte', 'Les questions', 'La leçon', 'Pour aujourd\'hui'];
 const cleEtape = (id) => 'yeshaya:meditation-etape:' + id;
 
 // Quand le jour de « Prier comme Paul » a sa narration, la méditation se fait sur ce même passage (voir MeditationPaul).
@@ -157,16 +159,16 @@ function MeditationPaul({ f }) {
   const blocs = [
     [{ texte: 'Méditation du jour. ' + titre + '.' }, ...passages.map((r) => ({ reference: r }))],
     [{ texte: QUESTIONS[q] }],
-    f.lecon.paragraphes.map((t) => ({ texte: t })),
-    [...(f.defi ? [{ texte: 'Le défi du jour. ' + f.defi }] : []), { texte: 'Le verset à mémoriser.' }],
+    [{ texte: 'La leçon du jour. ' + titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour. ' + f.defi }] : [])],
+    [{ texte: 'Le verset à mémoriser.' }],
   ][etape];
   return (
     <div class="page meditation">
       <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={titre} sous={'Méditation du jour · ' + date} retour="bible" />
       <ol class="meditation__etapes" aria-label="Étapes de la méditation">
-        {ETAPES.map((t, i) => <li class={i === etape ? 'actif' : i < etape ? 'fait' : ''} aria-current={i === etape ? 'step' : undefined}><span>{i + 1}</span>{t}</li>)}
+        {ETAPES_PAUL.map((t, i) => <li class={i === etape ? 'actif' : i < etape ? 'fait' : ''} aria-current={i === etape ? 'step' : undefined}><span>{i + 1}</span>{t}</li>)}
       </ol>
-      <BarreEcoute id={idVoix} titre={etape === 1 ? 'Écouter la question' : 'Écouter cette étape'} blocs={blocs} />
+      <BarreEcoute id={idVoix} titre={etape === 1 ? 'Écouter la question' : etape === 2 ? 'Écouter la leçon' : 'Écouter cette étape'} blocs={blocs} />
 
       {etape === 0 && (
         <section class="carte meditation__verset">
@@ -187,26 +189,30 @@ function MeditationPaul({ f }) {
             <button class="bouton bouton--contour" onClick={() => (q ? setQ(q - 1) : setEtape(0))}>Précédent</button>
             {q < QUESTIONS.length - 1
               ? <button class="bouton bouton--or" onClick={() => setQ(q + 1)}>Suivant</button>
-              : <button class="bouton bouton--or" onClick={() => { enregistrer(); setEtape(2); }}>Continuer</button>}
+              : <button class="bouton bouton--or" onClick={() => { enregistrer(); setEtape(2); }}>Lire ou écouter la leçon</button>}
           </div>
-          <button class="lien" onClick={() => { enregistrer(); setEtape(2); }}>Passer les questions</button>
+          <button class="lien" onClick={() => { enregistrer(); setEtape(2); }}>Passer les questions et aller à la leçon</button>
         </section>
       )}
 
       {etape === 2 && (
-        <section class="carte meditation__bloc meditation__texte">
-          {f.lecon.paragraphes.map((t, i) => <p {...va(i)}>{t}</p>)}
+        <>
+          <section class="carte meditation__bloc meditation__texte">
+            <p class="pastille pastille--or pastille--mini">La leçon du jour</p>
+            <h3 {...va(0)}>{titre}</h3>
+            {f.lecon.paragraphes.map((t, i) => <p {...va(i + 1)}>{t}</p>)}
+          </section>
+          {f.defi && <section class="carte meditation__bloc meditation__defi" {...va(f.lecon.paragraphes.length + 1)}>
+            <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Le défi du jour</h3>
+            <p>{f.defi}</p>
+          </section>}
           <button class="bouton bouton--or meditation__suite" onClick={() => setEtape(3)}>Continuer<Icone nom="chevron" taille={18} /></button>
-        </section>
+        </>
       )}
 
       {etape === 3 && (
         <>
-          {f.defi && <section class="carte meditation__bloc meditation__defi" {...va(0)}>
-            <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Le défi du jour</h3>
-            <p>{f.defi}</p>
-          </section>}
-          {memoriser && <section class="meditation__bloc" {...va(f.defi ? 1 : 0)}>
+          {memoriser && <section class="meditation__bloc" {...va(0)}>
             <h3 style="margin:14px 4px 8px">Le verset à mémoriser</h3>
             <CarteCitation reference={memoriser} />
             <a class="lien" href="#/jouer/memoriser" style="display:inline-block;margin:6px 4px 0">M'exercer à le mémoriser</a>
