@@ -4,7 +4,7 @@ import { signal } from '../outils/signal.js';
 import { lectures } from './lectures.js';
 import { parcours } from './priere.js';
 import { versetDuJour, NIVEAUX, suiteDuNiveau, lienDe } from './contenu.js';
-import { themeDuJour, numeroDuJour, dateLongue } from './priereDuJour.js';
+import { themeDuJour, numeroDuJour, dateLongue, ficheAujourdhui, aLecon } from './priereDuJour.js';
 import { lireReference, ecrireReference } from '../bible/references.js';
 import { cheminMontrer } from '../composants/Verset.jsx';
 
@@ -34,11 +34,15 @@ export function pasDuJour() {
   const suite = suiteDuNiveau(N), lecon = suite.find((x) => !estFaitNiveau(x, lus, p));
   const fait = suite.filter((x) => estFaitNiveau(x, lus, p)).length;
   const tp = themeDuJour();
-  const ref = lireReference(versetDuJour());
+  // Le jour de « Prier comme Paul » est la base : son verset du jour et sa leçon passent avant le reste quand ils existent.
+  const f = ficheAujourdhui();
+  const ref = (f?.verset_du_jour && lireReference(f.verset_du_jour)) || lireReference(versetDuJour());
+  const leconJour = aLecon(f) ? { lien: '#/priere/lecon/aujourdhui', titre: f.lecon.titre } : null;
   const pas = [
     ref && ['verset', '#/' + cheminMontrer(ref), 'bible', 'Le verset du jour', ecrireReference(ref)],
     tp && ['priere', '#/priere/jour/aujourdhui', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
-    lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
+    leconJour ? ['lecon', leconJour.lien, 'ampoule', 'Ma leçon', leconJour.titre]
+      : lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
   ].filter(Boolean);
   return { pas, niveau: N, fait, total: suite.length };
 }

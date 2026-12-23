@@ -3,6 +3,7 @@
 // Ce qui n'existe plus est marqué « (retiré) » avec son ancien titre, retrouvé dans l'historique.
 import { ENSEIGNEMENTS, PRIERES, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES, CONVERSATIONS, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, DJ_FONDUS, MEDITATIONS } from '../../donnees/contenu.js';
 import { PAR_CODE } from '../../bible/references.js';
+import { theme as themePaul, dateLongue } from '../../donnees/priereDuJour.js';
 import RETIRES from './retires.json';
 
 export const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
@@ -81,5 +82,6 @@ export const nomParcours = (k) => {
 };
 
 export const livreBible = (code) => PAR_CODE[String(code).toUpperCase()]?.nom || code;
-export const nomMeditation = (id) => MEDITATIONS.find((m) => propre(m.id) === id)?.titre || id;
+// « paul-9 » : la méditation faite sur le passage d'un jour de « Prier comme Paul » (jour qui a sa narration).
+export const nomMeditation = (id) => { const p = String(id).match(/^paul-(\d+)$/); if (p) { const t = themePaul(+p[1]); return 'Prier comme Paul · ' + dateLongue(+p[1]) + (t ? ' · ' + t.titre : ''); } return MEDITATIONS.find((m) => propre(m.id) === id)?.titre || id; };
 export { ENSEIGNEMENTS, PRIERES, OUTILS, APPROCHES, EVANGELISATION, DIALOGUES, CONVERSATIONS };
