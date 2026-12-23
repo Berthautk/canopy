@@ -23,8 +23,8 @@ export function Livres({ code }) {
         {livres.map((l) => (
           <a class="carte livre" href={l.chapitres.length === 1 ? `#/bible/lire/${l.code}/1` : `#/bible/livres/${l.code}`}>
             <span class="livre__num" aria-hidden="true">{LIVRES.indexOf(l) + 1}</span>
-            <span class="livre__nom">{l.nom}</span>
-            <span class="livre__ch">{l.chapitres.length} ch.</span>
+            <span class="livre__txt"><span class="livre__nom">{l.nom}</span>
+              <span class="livre__ch">{l.chapitres.length} chapitre{l.chapitres.length > 1 ? 's' : ''}</span></span>
           </a>
         ))}
       </div>

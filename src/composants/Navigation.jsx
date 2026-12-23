@@ -180,7 +180,9 @@ export function BarreOnglets({ actif }) {
   const onglet = RUBRIQUES[actif] ? actif : null;
   // Pendant la lecture de la Bible, la petite barre se range dans la bande du haut (menu ⋮) : le texte respire.
   const lectureBible = r.segments[0] === 'bible' && r.segments[1] === 'lire';
-  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && !lectureBible && RUBRIQUES[onglet];
+  // L'écran d'accueil de la Bible montre déjà toutes ses rubriques : la petite barre n'y paraît pas (elle reste sur les pages intérieures).
+  const accueilBible = r.segments[0] === 'bible' && !r.segments[1];
+  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && !lectureBible && !accueilBible && RUBRIQUES[onglet];
   const sub = t ? rubriqueDe(r.chemin, onglet) : null;
   // Rubrique allumée : celle de la page, sinon la première (page d'accueil de l'onglet).
   const allumee = sub ? sub[0] : t ? t.subs[0][0] : null;

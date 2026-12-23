@@ -1135,3 +1135,36 @@
 .pj a.pj__lien { text-decoration: underline; }
 .pj-bloc .mq-equipe__entete a { flex: none; white-space: nowrap; }
 @media (max-width: 360px) { .pj-bloc .mq-equipe__entete .mq-titre { font-size: 1.02rem; } .pj-bloc .mq-equipe__entete a { font-size: .84rem; padding-left: 6px; } }
+
+/* ---------- Écran Bible : chercher, lire, versets par sujet, livres ---------- */
+.ba-hero { min-height: 136px; }
+.ba-hero img { object-position: 40% 20%; }
+.ba-cherche { position: relative; z-index: 2; display: flex; align-items: center; gap: 8px; min-height: 54px; margin: -44px 4px 0; padding: 0 6px 0 14px; border-radius: 99px; background: var(--surface); border: 1.5px solid #E7D7B0; box-shadow: 0 5px 16px rgba(23, 43, 73, .16); color: var(--texte); }
+.ba-cherche:focus-within { border-color: #0F766E; }
+.ba-cherche svg { flex: none; }
+.ba-cherche input { flex: 1; min-width: 0; min-height: 44px; border: 0; outline: 0; background: none; color: var(--texte); font: inherit; font-size: 1rem; }
+.ba-cherche button, .ba-horsligne button { flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 99px; background: #0F766E; color: #fff; font: 700 .95rem var(--police-titre); cursor: pointer; }
+.pj .ba-boutons { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 14px; }
+.pj .ba-boutons--un { grid-template-columns: 1fr; }
+.pj .ba-boutons .mq-bouton { margin: 0; padding-inline: 8px; }
+.ba-ecouter { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 54px; border-radius: 99px; border: 1.5px solid rgba(255, 255, 255, .65); background: rgba(8, 30, 56, .55); color: #fff; font: 700 1.08rem var(--police-titre); text-decoration: none; }
+.ba-sujets, .ba-livres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+.ba-sujets a { position: relative; height: 104px; border-radius: 18px; overflow: hidden; box-shadow: 0 3px 10px rgba(23, 43, 73, .18); }
+.ba-sujets img { width: 100%; height: 100%; object-fit: cover; }
+.ba-sujets b { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 9px; background: linear-gradient(to top, rgba(8, 25, 45, .92), rgba(8, 25, 45, .1) 75%); color: #fff; font: 700 .95rem/1.15 var(--police-titre); }
+.ba-livres a { display: grid; place-items: center; min-height: 50px; border-radius: 14px; background: var(--mq-creme); border: 1.5px solid #E7D7B0; color: var(--titre); font: 700 .98rem var(--police-titre); text-decoration: none; }
+.ba-horsligne { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.ba-horsligne > span { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.ba-horsligne b { font: 700 1rem/1.25 var(--police-titre); color: var(--titre); }
+.ba-horsligne small { font-size: .87rem; color: var(--texte); }
+.ba-horsligne .pj-barre { flex-basis: 100%; height: 8px; border-radius: 6px; background: rgba(120, 110, 80, .25); overflow: hidden; }
+:root[data-theme='sombre'] :is(.ba-cherche, .ba-livres a) { border-color: rgba(255, 255, 255, .2); }
+@media (max-width: 360px) { .ba-ecouter { font-size: .98rem; } .ba-livres a { font-size: .88rem; } .ba-sujets b { font-size: .86rem; } }
+/* Liste des livres : le nombre de chapitres passe sous le nom, il ne le recouvre plus. */
+.livre { gap: 8px; padding: 9px 8px 9px 10px; }
+.livre__num { width: 28px; height: 28px; }
+.livre__txt { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.livre__nom { font-size: .88rem; overflow-wrap: anywhere; hyphens: auto; }
+.livre__ch { font-size: .8rem; }
+@media (max-width: 360px) { .livre__nom { font-size: .8rem; } .livre__num { width: 24px; height: 24px; font-size: .72rem; } }
+@media (max-width: 360px) { .ba-cherche > svg { display: none; } .ba-cherche button { padding: 0 12px; font-size: .88rem; } .ba-cherche input { font-size: .95rem; } }
