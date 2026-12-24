@@ -12,6 +12,8 @@ const GARDER_JOURS = 10;
 // qu'une empreinte (SHA-256 coupée) : il peut dire « ce téléphone est revenu », jamais qui est la personne.
 export const SCHEMA_APPAREILS = 'CREATE TABLE IF NOT EXISTS appareils (h TEXT PRIMARY KEY, premiere TEXT NOT NULL, derniere TEXT NOT NULL)';
 export const SCHEMA_APPAREILS_JOURS = 'CREATE TABLE IF NOT EXISTS appareils_jours (h TEXT NOT NULL, jour TEXT NOT NULL, PRIMARY KEY (h, jour))';
+// La journée commence à minuit, heure du Cameroun (UTC+1).
+export const jourCameroun = (t = Date.now()) => new Date(t + 36e5).toISOString().slice(0, 10);
 const ID = /^[A-Za-z0-9-]{16,64}$/;
 async function empreinte(id) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('yeshaya-appareil|' + id));
@@ -36,7 +38,7 @@ export async function onRequestPost({ request, env }) {
     const accepterNouveau = !connu && !(await dejaTrop(env.DB, 'presence:nouveaux', 5000));
     if (connu) ecr.push(env.DB.prepare('UPDATE appareils SET derniere = ? WHERE h = ?').bind(maintenant, h));
     else if (accepterNouveau) { await compterEchec(env.DB, 'presence:nouveaux'); ecr.push(env.DB.prepare('INSERT OR IGNORE INTO appareils (h, premiere, derniere) VALUES (?, ?, ?)').bind(h, maintenant, maintenant)); }
-    if (corps.debut && (connu || accepterNouveau)) ecr.push(env.DB.prepare('INSERT OR IGNORE INTO appareils_jours (h, jour) VALUES (?, ?)').bind(h, maintenant.slice(0, 10)));
+    if (corps.debut && (connu || accepterNouveau)) ecr.push(env.DB.prepare('INSERT OR IGNORE INTO appareils_jours (h, jour) VALUES (?, ?)').bind(h, jourCameroun()));
     await env.DB.batch(ecr);
     if (Math.random() < 0.02) await env.DB.prepare('DELETE FROM appareils_jours WHERE jour < ?').bind(new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10)).run();
     if (Math.random() < 0.01) await env.DB.prepare('DELETE FROM appareils WHERE derniere < ?').bind(new Date(Date.now() - 400 * 864e5).toISOString()).run();
@@ -53,14 +55,14 @@ export async function onRequestPost({ request, env }) {
 // Chiffres du moment, pour l'espace administrateur.
 export async function presenceDuMoment(db, maintenant = new Date()) {
   await db.prepare(SCHEMA_PRESENCE).run();
-  const iso = (d) => d.toISOString().slice(0, 16), aujourdhui = maintenant.toISOString().slice(0, 10);
+  const iso = (d) => d.toISOString().slice(0, 16), aujourdhui = iso(new Date(Date.parse(jourCameroun(maintenant.getTime()) + 'T00:00:00Z') - 36e5));
   const il = (min) => iso(new Date(maintenant.getTime() - min * 6e4));
   const un = async (sql, ...a) => (await db.prepare(sql).bind(...a).first()) || {};
   // Connectés en ce moment : le plus fort des deux dernières minutes (un battement par minute et par téléphone).
   const { m } = await un('SELECT MAX(n) AS m FROM presence WHERE minute >= ?', il(2));
   const { pointe } = await un('SELECT MAX(n) AS pointe FROM presence WHERE minute >= ?', aujourdhui);
   const { total } = await un('SELECT SUM(n) AS total FROM presence WHERE minute >= ?', aujourdhui);
-  const { results } = await db.prepare('SELECT substr(minute, 12, 2) AS h, SUM(n) AS n, MAX(n) AS pointe FROM presence WHERE minute >= ? GROUP BY h ORDER BY h').bind(aujourdhui).all();
+  const { results } = await db.prepare('SELECT substr(minute, 12, 2) AS h, SUM(n) AS n, MAX(n) AS pointe FROM presence WHERE minute >= ? GROUP BY h ORDER BY MIN(minute)').bind(aujourdhui).all();
   const { depuis } = await un('SELECT MIN(minute) AS depuis FROM presence');
   // Personnes uniques (un téléphone = une personne), d'après l'identifiant aléatoire de chaque téléphone.
   await db.batch([db.prepare(SCHEMA_APPAREILS), db.prepare(SCHEMA_APPAREILS_JOURS)]);
@@ -68,9 +70,13 @@ export async function presenceDuMoment(db, maintenant = new Date()) {
   const nb = async (ms) => (await un('SELECT COUNT(*) AS n FROM appareils WHERE derniere >= ?', depuisIso(ms))).n || 0;
   const [ici, h24, j7, j30] = [await nb(3 * 6e4), await nb(864e5), await nb(7 * 864e5), await nb(30 * 864e5)];
   const { tous } = await un('SELECT COUNT(*) AS tous FROM appareils');
+  // Visites éclair : téléphones vus un seul moment, moins de 2 minutes en tout. Des curieux, des erreurs, et les tests automatiques d'avant le 24 déc. 2026.
+  const ECLAIR = '(julianday(derniere) - julianday(premiere)) * 1440 < 2';
+  const eclair = async (ms) => (await un(`SELECT COUNT(*) AS n FROM appareils WHERE derniere >= ? AND ${ECLAIR}`, depuisIso(ms))).n || 0;
+  const eclairs = { h24: await eclair(864e5), j7: await eclair(7 * 864e5), j30: await eclair(30 * 864e5), tous: await eclair(400 * 864e5) };
   // Téléphones vus au moins deux jours différents (ils sont revenus), et date du premier téléphone compté.
   const { revenus } = await un('SELECT COUNT(*) AS revenus FROM (SELECT h FROM appareils_jours GROUP BY h HAVING COUNT(*) > 1)');
   const { debutTel } = await un('SELECT MIN(premiere) AS debutTel FROM appareils');
-  const { results: parJour } = await db.prepare('SELECT jour, COUNT(*) AS n FROM appareils_jours WHERE jour >= ? GROUP BY jour ORDER BY jour').bind(depuisIso(30 * 864e5).slice(0, 10)).all();
-  return { enLigne: Math.max(m || 0, ici), uniques: { maintenant: ici, h24, j7, j30, tous: tous || 0, revenus: revenus || 0 }, debutTelephones: debutTel || null, uniquesParJour: parJour || [], pointeAujourdhui: pointe || 0, minutesAujourdhui: total || 0, parHeure: results || [], depuis: depuis || null, maintenant: maintenant.toISOString() };
+  const { results: parJour } = await db.prepare('SELECT jour, COUNT(*) AS n FROM appareils_jours WHERE jour >= ? GROUP BY jour ORDER BY jour').bind(depuisIso(400 * 864e5).slice(0, 10)).all();
+  return { enLigne: ici || m || 0, uniques: { maintenant: ici, h24, j7, j30, tous: tous || 0, revenus: revenus || 0, eclairs }, debutTelephones: debutTel || null, uniquesParJour: parJour || [], pointeAujourdhui: pointe || 0, minutesAujourdhui: total || 0, parHeure: results || [], depuis: depuis || null, maintenant: maintenant.toISOString() };
 }

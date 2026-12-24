@@ -30,6 +30,22 @@ export async function enregistrer(db, lignes) {
   else for (const l of lignes) await req.bind(...l).run();
 }
 
+// Un paquet de compteurs, une seule fois : son numéro est écrit dans la même opération que les chiffres.
+// S'il est déjà là, la base refuse le tout et rien n'est ajouté.
+const SCHEMA_PAQUETS = 'CREATE TABLE IF NOT EXISTS paquets (id TEXT PRIMARY KEY, recu TEXT NOT NULL)';
+export async function enregistrerPaquet(db, id, lignes) {
+  await db.batch([db.prepare(SCHEMA), db.prepare(SCHEMA_PAQUETS)]);
+  const req = db.prepare('INSERT INTO stats (jour, cle, n) VALUES (?, ?, ?) ON CONFLICT (jour, cle) DO UPDATE SET n = n + excluded.n');
+  try {
+    await db.batch([db.prepare('INSERT INTO paquets (id, recu) VALUES (?, ?)').bind(id, new Date().toISOString()), ...lignes.map((l) => req.bind(...l))]);
+  } catch (e) {
+    if (await db.prepare('SELECT 1 FROM paquets WHERE id = ?').bind(id).first()) return false;   // déjà reçu
+    throw e;
+  }
+  if (Math.random() < 0.01) await db.prepare('DELETE FROM paquets WHERE recu < ?').bind(new Date(Date.now() - 90 * 864e5).toISOString()).run();
+  return true;
+}
+
 export async function lire(db, depuis) {
   await db.prepare(SCHEMA).run();
   const { results } = await db.prepare('SELECT jour, cle, n FROM stats WHERE jour >= ? ORDER BY jour').bind(depuis).all();

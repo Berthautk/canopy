@@ -5,6 +5,7 @@
 // En plus : un battement par minute tant que l'application est ouverte à l'écran (« personnes connectées en ce moment »).
 // Hors ligne, les compteurs attendent sur le téléphone et partent au retour d'internet.
 import { numeroDuJour } from './priereDuJour.js';
+import { jourDeDouala } from '../outils/jour.js';
 import { get, set, del } from 'idb-keyval';
 import { reglages, modifierReglages } from './reglages.js';
 
@@ -12,9 +13,9 @@ const CLE_FILE = 'yeshaya:mesure-file';
 const URL_ENVOI = '/api/evenements';
 let file = null, minuteur = null;
 
-const ecarte = () => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } };   // appareil de l'administrateur ou de test
+const ecarte = () => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1' || navigator.webdriver === true; } catch { return false; } };   // un robot de test n'est pas une personne ; appareil de l'administrateur ou de test
 const actif = () => reglages.valeur.compterVisite !== false && !ecarte();   // actif, sauf si la personne l'a coupé dans les Paramètres
-const jour = () => new Date().toISOString().slice(0, 10);
+const jour = () => jourDeDouala();   // la journée commence à minuit, heure du Cameroun
 const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 
 // Une seule lecture, partagée : sinon deux compter() lancés en même temps lisent chacun leur copie et l'une écrase l'autre (compteurs perdus).
@@ -36,16 +37,28 @@ export async function compter(type, detail) {
   sauverPlusTard();
 }
 
+// Les compteurs partent par paquets numérotés. Un paquet reste sur le téléphone jusqu'à ce que le serveur confirme,
+// et le serveur ignore un numéro déjà reçu : rien n'est perdu et rien n'est compté deux fois, même sur un réseau lent.
+// (Avant le 24 déc. 2026, sortir de l'application pendant un envoi renvoyait les mêmes chiffres une deuxième fois.)
+let enEnvoi = false;
+const numero = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (x) => x.toString(16).padStart(2, '0')).join('');
 export async function envoyer({ balise = false } = {}) {
   if (!actif() || !navigator.onLine) return;
   const f = await charger();
-  if (!Object.keys(f.jours).length) return;
-  const corps = JSON.stringify(f);
+  f.paquets = f.paquets || [];
+  if (Object.keys(f.jours).length) { f.paquets.push({ id: numero(), jours: f.jours }); f.jours = {}; clearTimeout(minuteur); set(CLE_FILE, f).catch(() => {}); }
+  if (!f.paquets.length) return;
+  // En sortant de l'application : envoi sans attendre de réponse. Le paquet est gardé et sera confirmé à la prochaine ouverture.
+  if (balise && navigator.sendBeacon) { for (const p of f.paquets.slice(-3)) navigator.sendBeacon(URL_ENVOI, new Blob([JSON.stringify(p)], { type: 'application/json' })); return; }
+  if (enEnvoi) return;
+  enEnvoi = true;
   try {
-    if (balise && navigator.sendBeacon) { if (!navigator.sendBeacon(URL_ENVOI, new Blob([corps], { type: 'application/json' }))) return; }
-    else { const r = await fetch(URL_ENVOI, { method: 'POST', headers: { 'content-type': 'application/json' }, body: corps, keepalive: true }); if (!r.ok) return; }
-    file = { jours: {} }; await del(CLE_FILE);
-  } catch { /* pas de réseau : on réessaiera */ }
+    for (const p of [...f.paquets]) {
+      const r = await fetch(URL_ENVOI, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(p), keepalive: true });
+      if (!r.ok && r.status !== 400 && r.status !== 413) break;   // refusé pour toujours (400, 413) : on ne le renvoie pas sans fin
+      f.paquets = f.paquets.filter((x) => x.id !== p.id); set(CLE_FILE, f).catch(() => {});
+    }
+  } catch { /* pas de réseau : on réessaiera */ } finally { enEnvoi = false; }
 }
 
 export async function choisirComptage(oui) {
@@ -55,8 +68,8 @@ export async function choisirComptage(oui) {
 }
 
 // Un battement par minute tant que l'application est ouverte à l'écran : le serveur compte ces battements
-// pour dire combien de personnes sont connectées en ce moment. Il ne reçoit rien d'autre : aucun identifiant.
-let rythme = null, jourEnvoye = '', idMemoire = '';
+// pour dire combien de personnes sont connectées en ce moment. Il ne reçoit rien d'autre qu'un numéro aléatoire de téléphone.
+let dernierBattement = 0, rythme = null, jourEnvoye = '', idMemoire = '';
 // Un identifiant ALÉATOIRE par téléphone (sans lien avec la personne), pour compter les personnes uniques sans compter deux fois la même.
 function idAppareil() {
   try {
@@ -67,8 +80,10 @@ function idAppareil() {
 }
 function battre() {
   if (!actif() || !navigator.onLine || document.visibilityState !== 'visible') return;
+  if (Date.now() - dernierBattement < 50000 && jourEnvoye === jour()) return;   // jamais deux battements dans la même minute (sortir et revenir ne compte pas double)
+  dernierBattement = Date.now();
   const debut = jourEnvoye !== jour(), avant = jourEnvoye; jourEnvoye = jour();
-  try { fetch('/api/presence', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: idAppareil(), debut }), keepalive: true }).catch(() => { jourEnvoye = avant; }); } catch { /* hors ligne */ }
+  try { fetch('/api/presence', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: idAppareil(), debut }), keepalive: true }).then((r) => { if (!r.ok) jourEnvoye = avant; }).catch(() => { jourEnvoye = avant; }); } catch { /* hors ligne */ }
 }
 function suivrePresence() {
   clearInterval(rythme); rythme = null;

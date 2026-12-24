@@ -11,36 +11,37 @@ export const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[
 // Grandes parties de l'application (première partie de l'adresse), avec leur nom affiché.
 export const SECTIONS = {
   accueil: 'Accueil', priere: 'Prière', bible: 'Bible', grandir: 'Enseignements', evangeliser: 'Évangéliser',
-  accompagner: 'Accompagner', jouer: 'Jouer et apprendre', ecouter: 'Écouter', islam: 'Comprendre l\'islam',
+  accompagner: 'Accompagner', jouer: 'Jeux', ecouter: 'Écouter', islam: 'Comprendre l\'islam',
   disciple: 'Mes outils de disciple', equilibre: 'Mon équilibre', fidelite: 'Ma fidélité', orizon: 'Vaincre en 90 jours',
   temoignages: 'Témoignages', annonces: 'Annonces', nouveautes: 'Nouveautés', plus: 'Mon espace', parametres: 'Réglages',
   telechargements: 'Installer l\'application', confidentialite: 'Confidentialité', 'a-propos': 'À propos de Yeshaya',
+  sauvegarde: 'Ma sauvegarde', ecrire: 'Nous écrire', admin: 'Espace administrateur', montrer: 'Un verset en grand',
 };
 
 export const JEUX = {
-  petits: 'Petits enfants', bloc: 'Jouer : choix par âge (Enfants, Jeunes et adultes, En groupe)', themes: 'Quiz par thème', course: 'La course de la vie', berger: 'Le bon berger', muraille: 'La muraille', moisson: 'La terre promise', manne: 'La manne du matin', canaan: 'Le voyage vers Canaan',
-  chemin: 'Le Chemin de la foi', 'qui-suis-je': 'Qui suis-je ?', ordre: 'Remets dans l\'ordre', complete: 'Complète le verset',
-  memoriser: 'Mémoriser un verset', duel: 'Duel à deux', pelerin: 'Le Pèlerin', badges: 'Mes badges', defi: 'Défi biblique du jour',
-  tribunal: 'Le Tribunal de la Parole', 'quiz-du-jour': 'Quiz du jour', yeux: '(retiré) Ouvre les yeux',
+  petits: 'L\'arche de Noé (Petits enfants)', bloc: 'Jeux : « Qui joue ? » (Enfants, Jeunes et adultes, En groupe)', themes: 'Quiz par thème', course: 'La course de la vie', berger: 'Le bon berger', muraille: 'La muraille', moisson: 'La terre promise', manne: 'La manne du matin', canaan: 'Le voyage vers Canaan',
+  chemin: 'La Montée', 'qui-suis-je': 'Le témoin mystère', ordre: 'Le fil de l\'histoire', complete: 'Les lanternes',
+  memoriser: 'Gravé dans mon cœur', duel: 'Face-à-face', pelerin: 'Les voyages de Paul', badges: 'Mes badges', defi: 'Défi du jour',
+  tribunal: 'Le Tribunal de la Parole', 'quiz-du-jour': 'Défi du jour (ancien lien)', yeux: '(retiré) Ouvre les yeux',
 };
 
 // Pages de chaque partie (deuxième partie de l'adresse).
 const PAGES = {
   priere: { jour: 'Prière du jour (Prier comme Paul)', maintenant: 'Prière du jour (Prier comme Paul)', veille: 'Prière du jour (Prier comme Paul)', veilles: 'Prière du jour (Prier comme Paul)',
     jours: 'Prier comme Paul : tous les jours', chercher: 'Prière sur mesure', demander: 'Demander la prière', journal: 'Mon journal de prière',
-    theme: 'Prier pour l\'évangélisation : une fiche de prière', evangelisation: 'Prier pour l\'évangélisation : sujets de prière', combat: 'Prier pour l\'évangélisation : sujets de prière', besoin: 'Prière',
+    theme: 'Prier pour l\'évangélisation : une fiche de prière', evangelisation: 'Prier pour l\'évangélisation : sujets de prière', combat: 'Prier pour l\'évangélisation : sujets de prière', besoin: '(ancienne page) Prière par besoin', lecon: 'Prier comme Paul : la leçon du jour',
     'pour-quelqu-un': 'Prier pour un proche', proche: 'Prier pour un proche', jeune: 'Jeûne', nuit: 'Nuit de prière', retraite: 'Retraite spirituelle', sommeil: 'Nuit de prière' },
   bible: { lire: 'Bible : lire un chapitre', livres: 'Bible : livres de la Bible', recherche: 'Bible : rechercher', sujets: 'Bible : versets par sujet',
     chemin: 'Bible : chemin du salut', ressources: 'Bible : mes favoris', plan: 'Bible en un an (plan de lecture)', meditation: 'Bible : méditation du jour' },
   grandir: { enseignements: 'Enseignements : par niveau', tous: 'Enseignements : tous les enseignements', niveau: 'Enseignements : un niveau (Fondations, Maturité…)',
-    serie: 'Enseignements : une série', enseignement: 'Enseignements : lecture d\'un enseignement', formation: 'Enseignements : formation',
+    serie: 'Enseignements : une série', enseignement: 'Enseignements : lecture d\'un enseignement', formation: '(ancienne page) Enseignements : formation', 'lecons-du-jour': 'Enseignements : les leçons du jour',
     'nouveau-converti': 'Mes 30 premiers jours avec Christ', 'decouvrir-jesus': 'Découvrir Jésus' },
-  evangeliser: { methodes: 'Évangéliser : méthodes faciles', rubrique: 'Évangéliser : une rubrique (Annoncer l\'Évangile, Conversations, Questions difficiles…)',
+  evangeliser: { methodes: '(ancienne page) Évangéliser : méthodes faciles', rubrique: 'Évangéliser : une rubrique (Annoncer l\'Évangile, Conversations, Questions difficiles…)',
     outil: 'Annoncer l\'Évangile : une méthode', article: 'Évangéliser : un article', approche: 'Selon sa religion : une approche', dialogue: 'Conversations : un dialogue',
     conversation: 'Conversations : une conversation guidée', temoignage: 'Mon témoignage en 3 minutes', message: 'Évangéliser : message à écouter' },
-  accompagner: { suivi: 'Suivi : « Qui es-tu ? »', pas: 'Suivi : un thème (carnet du converti ou fiche du berger)', disciple: 'Suivi : Mon programme (nouveau converti)',
-    encadreur: 'Suivi : Mes disciples (berger)', disciples: 'Suivi : Mes disciples (berger)', formation: 'Suivi : formation du berger', bilan: 'Suivi : synthèse du bilan de vie',
-    volumes: 'Suivi : les volumes', orientations: 'Suivi : orientations par domaine', accueil: 'Suivi : rencontre d\'accueil', essai: 'Suivi : fiche d\'essai' },
+  accompagner: { suivi: '(ancienne page) Accompagner : « Qui es-tu ? »', pas: 'Accompagner : un thème (carnet du converti ou fiche du berger)', disciple: 'Accompagner : Mon programme (nouveau converti)',
+    encadreur: 'Accompagner : Mes disciples (berger)', disciples: 'Accompagner : Mes disciples (berger)', formation: 'Accompagner : formation du berger', bilan: 'Accompagner : synthèse du bilan de vie',
+    volumes: 'Accompagner : les volumes', orientations: 'Accompagner : orientations par domaine', accueil: 'Accompagner : rencontre d\'accueil', essai: 'Accompagner : fiche d\'essai' },
   disciple: { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' },
   equilibre: { rappels: 'Mon équilibre : mes rappels', modifier: 'Mon équilibre : modifier mon rythme' },
   orizon: { jour: 'Vaincre en 90 jours : un jour', doc: 'Vaincre en 90 jours : un document' },

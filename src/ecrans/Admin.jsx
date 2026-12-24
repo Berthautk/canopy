@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'preact/hooks';
+import { jourDeDouala } from '../outils/jour.js';
 import { Icone } from '../composants/Icone.jsx';
 import { partager, copier } from '../outils/partage.js';
 import { notifier } from '../composants/Notification.jsx';
@@ -26,9 +27,9 @@ const TYPES = [
   ['bible-livre', 'Bible : livres les plus lus (chapitres ouverts)', []],
   ['etape-priere', 'Prière sur mesure : jusqu\'où vont les gens', []], ['etape-nuit', 'Nuit de prière : jusqu\'où vont les gens', []], ['etape-veille', '(retiré) Veille de prière : jusqu\'où allaient les gens', []],
   ['reprendre', 'Accueil : « Reprendre » appuyé', []], ['parcours', 'Parcours (jours suivis)', []], ['j-ai-prie', '« J\'ai prié » (prières terminées)', []],
-  ['jeu', 'Jouer et apprendre : jeux ouverts', NOMS_JEUX], ['questions-reussies', 'Enseignements compris (toutes les questions réussies)', [...ENSEIGNEMENTS, ...JOURS_PARCOURS_LISTE]],
+  ['jeu', 'Jeux ouverts', NOMS_JEUX], ['questions-reussies', 'Enseignements compris (toutes les questions réussies)', [...ENSEIGNEMENTS, ...JOURS_PARCOURS_LISTE]],
 ];
-const NOMS_ACTIVITE = { nuit: 'Nuit de prière', priere: 'Prière sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', plan: 'Bible en un an (lecture du jour)', veille: '(retiré) Veille de prière, remplacée par la Prière du jour' };
+const NOMS_ACTIVITE = { nuit: 'Nuit de prière', priere: 'Prière sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', retraite: 'Retraite spirituelle', plan: 'Bible en un an (lecture du jour)', veille: '(retiré) Veille de prière, remplacée par la Prière du jour' };
 const nomReprise = (k) => NOMS_ACTIVITE[k] || k;
 // Nom d'une ligne d'un type de contenu.
 const nomLigne = (t, liste, k) => t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % atteint' : t === 'bible-livre' ? livreBible(k)
@@ -43,7 +44,7 @@ const ACTIONS = [
   ['priere-salut-debut', 'Prière pour recevoir Jésus commencée'],
   ['message-audio', 'Évangéliser › Message à écouter : écoute lancée'], ['message-partage', 'Message à écouter : partagé'], ['message-recevoir', 'Message à écouter : « Je veux recevoir Jésus »'], ['message-vers-accompagner', 'Message à écouter : vers « Être accompagné pas à pas »'],
   ['conversation-fin', 'Conversations guidées : menées jusqu\'au bout'], ['engagement', 'Enseignements : engagements pris'], ['enseignement-fini', 'Enseignements : questions de fin vérifiées'],
-  ['meditation', 'Bible › Méditation du jour : réponses enregistrées', nomMeditation], ['verset-memorise', 'Mémoriser un verset : versets mémorisés'], ['niveau-reussi', 'Le Chemin de la foi : niveaux réussis'],
+  ['meditation', 'Bible › Méditation du jour : réponses enregistrées', nomMeditation], ['verset-memorise', 'Gravé dans mon cœur : versets mémorisés'], ['niveau-reussi', 'La Montée : niveaux réussis'],
   ['pour-quelqu-un', 'Prière › Pour un proche : prières commencées'], ['pour-quelqu-un-jour', 'Prière › Pour un proche : jours priés'],
   ['rappel-parcours', 'Mes 30 premiers jours avec Christ : rappel quotidien réglé'],
   ['rythme-cree', 'Mon équilibre : rythme créé'], ['rythme-calendrier', 'Mon équilibre : ajouté au calendrier du téléphone'], ['rappel-enregistre', 'Mon équilibre : rappels enregistrés'],
@@ -133,12 +134,12 @@ export function Admin() {
   const maxSection = Math.max(1, ...sections.map(([, n]) => n));
   const parJour = {}; for (const l of L) if (l.cle.startsWith('decision') || l.cle === 'ouverture:accueil') { const o = parJour[l.jour] || (parJour[l.jour] = { d: 0, v: 0 }); if (l.cle.startsWith('decision')) o.d += l.n; else o.v += l.n; }
   const jourListe = Object.entries(parJour).sort();
-  // Personnes actives par jour : le plus juste des deux comptages. Depuis le 15 décembre, le serveur compte chaque téléphone
-  // une fois par jour (exact) ; avant, seul le compteur envoyé par le téléphone existait (des envois se perdaient).
-  const actifsParJour = {}; for (const l of L) if (l.cle === 'appareil-actif') actifsParJour[l.jour] = (actifsParJour[l.jour] || 0) + l.n;
-  for (const x of etat.presence?.uniquesParJour || []) if (x.jour >= etat.depuis) actifsParJour[x.jour] = Math.max(actifsParJour[x.jour] || 0, x.n);
-  const aujourdhui = new Date().toISOString().slice(0, 10), hier = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
-  actifsParJour[aujourdhui] = Math.max(actifsParJour[aujourdhui] || 0, etat.presence?.uniques?.maintenant || 0);
+  // Personnes actives par jour. Depuis le 15 décembre : le serveur compte chaque téléphone une seule fois (exact), et on ne lit QUE lui.
+  // Avant : seul le compteur envoyé par le téléphone existe (approximatif : certains envois se perdaient, d'autres partaient deux fois).
+  const EXACT = '2026-12-15', exacts = Object.fromEntries((etat.presence?.uniquesParJour || []).map((x) => [x.jour, x.n]));
+  const actifsParJour = {}; for (const l of L) if (l.cle === 'appareil-actif' && l.jour < EXACT) actifsParJour[l.jour] = (actifsParJour[l.jour] || 0) + l.n;
+  for (const [j, n] of Object.entries(exacts)) if (j >= etat.depuis) actifsParJour[j] = n;
+  const aujourdhui = jourDeDouala(), hier = jourDeDouala(Date.now() - 864e5);
   const valeursActifs = Object.values(actifsParJour).filter((n) => n > 0);
   // Moyenne sur tous les jours depuis le premier jour compté de la période (les jours sans personne comptent pour 0).
   const premierJour = Object.keys(actifsParJour).filter((j) => actifsParJour[j] > 0).sort()[0];
@@ -146,7 +147,7 @@ export function Admin() {
   const moyenneActifs = nbJours ? Math.round(valeursActifs.reduce((a, b) => a + b, 0) / nbJours) : 0;
   const maxJour = Math.max(1, ...jourListe.map(([, o]) => o.v));
   const pu = etat.presence?.uniques, debutTel = etat.presence?.debutTelephones ? new Date(etat.presence.debutTelephones).toLocaleDateString('fr-FR') : null;
-  const telTotal = Math.max(etat.debut?.appareils || 0, pu?.tous || 0);
+  const telTotal = pu?.tous || etat.debut?.appareils || 0;
   const autres = [...ACTIONS.map(([t, nom, f]) => [t, nom, f, totalType(t)]),
     ...[...new Set(L.map((l) => l.cle.split(':')[0]))].filter((t) => !DEJA.has(t) && !t.startsWith('etape-')).map((t) => [t, t.replace(/-/g, ' '), null, totalType(t)])].filter((x) => x[3] > 0);
 
@@ -158,11 +159,10 @@ export function Admin() {
     if (pr) { l.push('', 'EN CE MOMENT'); ligne('Personnes connectées maintenant', pr.enLigne); ligne('Pointe de connectés aujourd\'hui (en même temps)', pr.pointeAujourdhui); ligne('Minutes passées dans l\'application aujourd\'hui (tous ensemble)', pr.minutesAujourdhui);
       if (pr.parHeure.length) ligne('Pointe par heure (heure du Cameroun)', pr.parHeure.map((h) => `${(+h.h + 1) % 24}h:${h.pointe}`).join(' ')); }
     l.push('', 'AUDIENCE');
-    ligne('Téléphones différents depuis le début', telTotal + (debutTel ? ` (au moins : le comptage exact par téléphone a commencé le ${debutTel})` : ''));
-    ligne('Nouveaux téléphones sur la période', total((c) => c === 'nouvel-appareil') + (debutTel ? ` (chiffre trop bas avant le ${debutTel})` : ''));
-    ligne('Personnes actives aujourd\'hui (depuis 1 h du matin, heure du Cameroun)', actifsParJour[aujourdhui] || 0); ligne('Personnes actives hier (de 1 h à 1 h, heure du Cameroun)', actifsParJour[hier] || 0);
+    ligne('Téléphones différents depuis le début', telTotal + (debutTel ? ` (comptage exact, commencé le ${debutTel})` : ''));
+    ligne('Dont visites éclair (moins de 2 minutes en tout)', pu?.eclairs?.tous ?? 'inconnu');
+    ligne('Personnes actives aujourd\'hui (depuis minuit, heure du Cameroun)', actifsParJour[aujourdhui] || 0); ligne('Personnes actives hier', actifsParJour[hier] || 0);
     ligne('Record de personnes actives en un jour', Math.max(0, ...valeursActifs)); ligne(`Personnes actives par jour (moyenne sur ${nbJours} jour${nbJours > 1 ? 's' : ''})`, moyenneActifs);
-    ligne('Visites de retour (un téléphone revient un autre jour ; compté une fois par jour)', total((c) => c === 'appareil-revenu'));
     if (pu?.revenus != null) ligne('Téléphones revenus au moins un autre jour' + (debutTel ? ` (depuis le ${debutTel})` : ''), pu.revenus);
     ligne('Accueil : « Reprendre » appuyé', total((c) => c.startsWith('reprendre:')));
     ligne('Décisions pour Jésus (« J\'ai prié pour recevoir Jésus »)', decisions); ligne('Retours à Jésus (« Reviens à ton premier amour »)', totalType('retour'));
@@ -205,24 +205,25 @@ export function Admin() {
         <h3>En ce moment</h3>
         <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
         {etat.presence.uniques && <div class="admin__uniques">
-          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
-          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
-          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures{pu.eclairs && <small>dont {nombre(pu.eclairs.h24)} visite{pu.eclairs.h24 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours{pu.eclairs && <small>dont {nombre(pu.eclairs.j7)} visite{pu.eclairs.j7 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours{pu.eclairs && <small>dont {nombre(pu.eclairs.j30)} visite{pu.eclairs.j30 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
           <p class="admin__ligne"><span>Téléphones comptés depuis le début de ce nouveau comptage</span><b>{nombre(etat.presence.uniques.tous)}</b></p>
-          <p class="ligne__desc">Un téléphone = une personne. Le comptage par téléphone commence à la mise en ligne de cette version : les chiffres montent à mesure que les téléphones se mettent à jour.</p>
+          <p class="ligne__desc">Un téléphone = une personne. Visite éclair : un téléphone vu un seul moment, moins de 2 minutes en tout. Les tests automatiques faits sur le site avant le 24 décembre 2026 sont dans ce groupe.</p>
         </div>}
-        <p class="ligne__desc">Aujourd'hui : pointe de <b>{nombre(etat.presence.pointeAujourdhui)}</b> connectés en même temps · <b>{nombre(etat.presence.minutesAujourdhui)}</b> minutes passées dans l'application.</p>
+        <p class="ligne__desc">Aujourd'hui, depuis minuit : pointe de <b>{nombre(etat.presence.pointeAujourdhui)}</b> connectés en même temps · <b>{nombre(etat.presence.minutesAujourdhui)}</b> minutes passées dans l'application.</p>
         {etat.presence.parHeure.length > 0 && <div class="admin__jours admin__heures" title="Pointe de connectés, heure par heure (UTC)">{etat.presence.parHeure.map((h) => <span title={`${(+h.h + 1) % 24} h (Cameroun) : pointe ${h.pointe}`} style={{ height: Math.max(6, (h.pointe / Math.max(1, ...etat.presence.parHeure.map((x) => x.pointe))) * 100) + '%' }} />)}</div>}
         {etat.presence.parHeure.length > 0 && <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>}
       </section>}
       {etat.debut && <section class="carte bloc"><h3>Depuis le début</h3>
-        <p class="admin__ligne"><span>Téléphones différents qui ont ouvert Yeshaya (au moins)</span><b>{nombre(telTotal)}</b></p>
-        {debutTel && <p class="ligne__desc">Comptage exact par téléphone depuis le {debutTel} : {nombre(pu?.tous || 0)}. L'ancien compteur, envoyé par les téléphones, n'en avait reçu que {nombre(etat.debut.appareils)} : une partie de ses envois se perdaient.</p>}
+        <p class="admin__ligne"><span>Téléphones différents qui ont ouvert Yeshaya</span><b>{nombre(telTotal)}</b></p>
+        {debutTel && <p class="ligne__desc">Comptage exact par téléphone, commencé le {debutTel}.</p>}
         {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
       </section>}
+      <p class="carte bloc"><b>À savoir.</b> Jusqu'au 24 décembre 2026, sortir de l'application sur un réseau lent pouvait envoyer deux fois les mêmes chiffres. Les ouvertures, les décisions et les actions d'avant cette date sont donc trop hautes, sans qu'on sache de combien. Le nombre de téléphones, lui, n'est pas touché.</p>
       {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Pages les plus ouvertes</h3>
         {parCle('rubrique').slice(0, 30).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
-      <Historique mdp={mdp} nomCompteur={nomCompteur} />
+      <Historique exacts={exacts} mdp={mdp} nomCompteur={nomCompteur} />
       <div class="admin__actions carte bloc">
         <h3>Envoyer ce rapport</h3>
         <p class="ligne__desc">Tout ce que tu vois ici, en un seul texte, pour me l'envoyer sans captures.</p>
@@ -233,10 +234,8 @@ export function Admin() {
         </div>
       </div>
       <div class="admin__chiffres">
-        <div class="carte"><b>{nombre(total((c) => c === 'nouvel-appareil'))}</b><span>nouveaux téléphones sur la période</span></div>
-        <div class="carte"><b>{nombre(actifsParJour[aujourdhui] || 0)}</b><span>personnes actives aujourd'hui (depuis 1 h du matin, heure du Cameroun)</span></div>
+        <div class="carte"><b>{nombre(actifsParJour[aujourdhui] || 0)}</b><span>personnes actives aujourd'hui (depuis minuit, heure du Cameroun)</span></div>
         <div class="carte"><b>{nombre(actifsParJour[hier] || 0)}</b><span>personnes actives hier</span></div>
-        <div class="carte"><b>{nombre(total((c) => c === 'appareil-revenu'))}</b><span>visites de retour (un téléphone revient un autre jour, compté une fois par jour)</span></div>
         {pu?.revenus != null && <div class="carte"><b>{nombre(pu.revenus)}</b><span>téléphones revenus au moins un autre jour{debutTel ? ' (depuis le ' + debutTel + ')' : ''}</span></div>}
         <div class="carte"><b>{nombre(Math.max(0, ...valeursActifs))}</b><span>record de personnes actives en un jour</span></div>
         <div class="carte"><b>{nombre(moyenneActifs)}</b><span>personnes actives par jour (moyenne sur {nbJours} jours)</span></div>
@@ -260,7 +259,7 @@ export function Admin() {
           <div class="carte"><b>{nombre(etat.suivi.carnets)}</b><span>thèmes du carnet envoyés au berger (au moins une réponse)</span></div>
         </div></section>}
       {parCle('commence').length > 0 && <section class="carte bloc"><h3>Commencer et finir</h3>
-        <p class="ligne__desc">Combien de personnes vont jusqu'au bout de ce qu'elles commencent. Un taux bas veut dire que la rubrique est trop longue, trop lourde, ou pas assez fluide.</p>
+        <p class="ligne__desc">Combien de choses commencées sont allées jusqu'au bout (une personne peut en commencer plusieurs). Un taux bas veut dire que la rubrique est trop longue, trop lourde, ou pas assez fluide.</p>
         {parCle('commence').map(([k, n]) => { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; return <p class="admin__ligne"><span>{NOMS_ACTIVITE[k] || k}</span><b>{nombre(f)} sur {nombre(n)} · {Math.round((f / n) * 100)} %</b></p>; })}
       </section>}
       {decisions > 0 && <section class="carte bloc"><h3>D'où viennent les décisions</h3>
@@ -269,8 +268,8 @@ export function Admin() {
         {sections.map(([k, n]) => <div class="admin__barre"><span>{SECTIONS[k]}</span><i style={{ width: (n / maxSection) * 100 + '%' }} /><b>{nombre(n)}</b></div>)}
         {!sections.length && <p class="ligne__desc">Pas encore de données.</p>}
       </section>
-      {jourListe.length > 1 && <section class="carte bloc"><h3>Jour par jour</h3><p class="ligne__desc">Barre : ouvertures de l'application · point doré : décisions</p>
-        <div class="admin__jours">{jourListe.map(([j, o]) => <span title={`${j} : ${o.v} ouvertures, ${o.d} décisions`} style={{ height: Math.max(4, (o.v / maxJour) * 100) + '%' }}>{o.d > 0 && <em />}</span>)}</div></section>}
+      {jourListe.length > 1 && <section class="carte bloc"><h3>Jour par jour</h3><p class="ligne__desc">Barre : nombre de fois où l'accueil a été ouvert · point doré : décisions</p>
+        <div class="admin__jours">{jourListe.map(([j, o]) => <span title={`${j} : accueil ouvert ${o.v} fois, ${o.d} décisions`} style={{ height: Math.max(4, (o.v / maxJour) * 100) + '%' }}>{o.d > 0 && <em />}</span>)}</div></section>}
       {TYPES.map(([t, libelle, liste]) => { const l = t.startsWith('etape-') ? parCle(t).sort((a, b) => +a[0].slice(2) - +b[0].slice(2)) : parType(t, liste); return l.length > 0 && (
         <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{nomLigne(t, liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
       {autres.length > 0 && <section class="carte bloc"><h3>Autres actions dans l'application</h3>
