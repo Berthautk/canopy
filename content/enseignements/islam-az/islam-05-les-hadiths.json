@@ -4,245 +4,190 @@
  "serie": "L'islam de A à Z",
  "theme": "Islam",
  "auteur": "Yeshaya",
- "resume": "Le chef le plus puissant de son temps parle à une pierre, puis il l'embrasse. Les hadiths, ces petits récits qui guident chaque geste, et nos habitudes à nous.",
- "decision": "Je regarde une de mes habitudes religieuses, et je cherche où est mon cœur.",
- "image": "/assets/islam/livres-lanterne.webp",
- "verset_de_base": "2 Timothée 3:16",
- "lecture_minutes": 19,
+ "resume": "Un homme parle à une pierre, puis il l'embrasse. Des milliers de petits récits guident chaque geste du musulman. Qui les a écrits ? Quand ? Et que contiennent-ils vraiment ?",
+ "decision": "Je vérifie ce que je crois dans la Parole de Dieu, et je ne laisse aucune tradition prendre la place de Jésus.",
+ "image": "/assets/islam/hajj-kaaba.webp",
+ "verset_de_base": "Marc 7:8",
+ "lecture_minutes": 15,
  "objectifs": [
   "Savoir ce qu'est un hadith, et d'où il vient.",
-  "Comprendre la dispute entre « le Coran seul » et les hadiths.",
-  "Voir la différence avec les témoins des Évangiles.",
-  "Examiner mes propres traditions."
+  "Connaître la dispute entre « le Coran seul » et les hadiths.",
+  "Découvrir ce que des recueils respectés contiennent.",
+  "Comparer avec les témoins des Évangiles."
  ],
- "introduction": "La Mecque, au septième siècle. Omar est l'homme le plus puissant du monde musulman. Ses armées font trembler des empires. Il s'avance vers la Kaaba, et il se penche vers une pierre noire, fixée dans un coin du mur.\n\nIl lui parle : « Je sais que tu n'es qu'une pierre. Tu ne peux faire ni bien ni mal à personne. »\n\nPuis il l'embrasse.\n\nPourquoi embrasser une pierre qui ne peut rien faire ? Il le dit tout de suite : « Si je n'avais pas vu le Messager d'Allah t'embrasser, je ne t'aurais pas embrassée » (Bukhari, numéro 1597).\n\nTout est dans cette phrase. Je l'ai vu le faire, donc je le fais.\n\nDes centaines de millions de personnes vivent ainsi : la main avec laquelle on mange, le pied avec lequel on entre, la manière de se laver, de saluer, de dormir. Tout cela vient de petits récits, que l'on appelle les hadiths.\n\nEntrons dans cette grande bibliothèque. Elle va aussi nous poser une question sur nos propres habitudes.",
+ "introduction": "La Mecque, au septième siècle. Omar est l'un des hommes les plus puissants du monde. Il s'avance vers la Kaaba, et il se penche vers une pierre noire, fixée dans un coin du mur.\n\nIl lui parle : « Je sais que tu n'es qu'une pierre. Tu ne peux faire ni bien ni mal à personne. »\n\nPuis il l'embrasse.\n\nPourquoi embrasser une pierre qui ne peut rien faire ? Il le dit aussitôt : « Si je n'avais pas vu le Messager d'Allah t'embrasser, je ne t'aurais pas embrassée » (Bukhari, numéro 1597).\n\nMahomet avait passé sa vie à combattre les idoles de pierre. Il en avait frappé trois cent soixante avec un bâton. Une pierre est restée. Et aujourd'hui encore, des foules se poussent pour la toucher.\n\nTout est dans la phrase d'Omar : je l'ai vu le faire, donc je le fais. Des centaines de millions de personnes vivent ainsi. Quelle main pour manger, quel pied pour entrer, comment dormir, comment se laver aux toilettes. D'où vient tout cela ? Presque rien ne vient du Coran.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Un tel m'a raconté",
+   "titre": "Le livre sans lequel on ne sait pas prier",
    "references": [
-    "Matthieu 11:29"
+    "Marc 7:6-8"
    ],
    "blocs": [
     {
-     "texte": "Un hadith est un petit récit. Il dit ce que Mahomet a fait, ce qu'il a dit, ou ce qu'il a laissé faire. Il commence par une chaîne de noms : un tel m'a raconté, d'après un tel, qui l'avait entendu d'un tel."
+     "texte": "Un hadith, c'est un petit récit de ce que Mahomet a dit, fait ou approuvé. Il commence par une chaîne : un tel m'a raconté, qui l'avait entendu d'un tel, qui l'avait entendu du prophète."
     },
     {
-     "texte": "Pourquoi ces récits sont-ils si importants ? Parce que le Coran dit de prier, mais il n'explique pas en détail comment. Combien de fois se baisser ? Que dire à chaque geste ? Pour le savoir, le musulman ouvre les hadiths. C'est la même chose pour le jeûne, l'aumône, le pèlerinage."
+     "texte": "Prends la journée d'un musulman. Il prie cinq fois. Combien de fois se penche-t-il ? Que dit-il ? À quelle heure ? Le Coran ordonne la prière, mais il ne donne pas ce mode d'emploi. « Priez comme vous m'avez vu prier », dit un hadith (Bukhari, numéro 631). Il faut donc quelqu'un qui l'ait vu."
     },
     {
-     "texte": "Certaines punitions viennent aussi de là. Le Coran parle de cent coups de fouet pour ceux qui ont des relations hors du mariage (Coran, sourate 24, verset 2). La mort à coups de pierres pour l'adultère, elle, se trouve dans les hadiths."
+     "texte": "Même les peines viennent souvent de là. Pour l'adultère, le Coran dit : « fouettez-les chacun de cent coups de fouet » (Coran, sourate 24, verset 2). La lapidation, elle, vient des hadiths. Et la mort pour celui qui quitte l'islam aussi."
     },
     {
-     "texte": "Alors, si tu veux comprendre la journée de ton voisin, ne demande pas seulement ce que dit le Coran. Demande ce qu'il a appris de la vie de son prophète."
+     "texte": "Le Coran a un peu plus de six mille versets. Les six grands recueils comptent, avec les répétitions, environ trente mille récits. Si tu veux comprendre comment vit ton voisin, ne lui demande pas seulement ce que dit le Coran. L'islam de tous les jours est dans les hadiths."
     },
     {
-     "texte": "On peut trouver cela étouffant. Mais regarde aussi l'amour qu'il y a dedans. Quand on aime quelqu'un, on veut faire comme lui. La vraie question est : qui mérite que je lui ressemble jusque-là ?"
+     "texte": "Jésus a rencontré ce problème chez les chefs religieux de son temps :"
     },
     {
-     "verset": "Mt 11:29"
-    },
-    {
-     "texte": "Jésus aussi a dit : apprenez de moi. Mais il n'a pas laissé une liste de gestes. Il a parlé de son cœur."
+     "verset": "Mc 7:6-8"
     }
    ],
    "image": "/assets/islam/ablutions.webp"
   },
   {
    "numero": "2",
-   "titre": "Deux siècles et une chaîne",
+   "titre": "Deux siècles de bouche à oreille",
    "references": [
     "Luc 1:1-4"
    ],
    "blocs": [
     {
-     "texte": "Six grands recueils sont reconnus par les sunnites. Les deux premiers sont ceux de Bukhari, mort en 870, et de Muslim, mort en 875. Bukhari a trié un nombre énorme de récits, dit la tradition, et il n'en a gardé que quelques milliers."
+     "texte": "Qui a écrit ces livres ? Les deux plus respectés sont ceux de Bukhari, mort en 870, et de Muslim, mort en 875. Puis viennent Abou Dawoud, Tirmidhi, Ibn Majah et Nasai."
     },
     {
-     "texte": "Fais le calcul. Mahomet est mort en 632. Bukhari est né en 810. Il y a donc presque cent quatre-vingts ans entre les deux."
+     "texte": "Fais le calcul. Mahomet meurt en 632. Bukhari naît en 810. Il n'a connu ni Mahomet, ni ses compagnons, ni les enfants de ses compagnons. La tradition dit qu'il a trié six cent mille récits pour n'en garder que quelques milliers. Pense à ce chiffre. Cela veut dire que des récits faux ou douteux circulaient partout, par centaines de milliers, avec le nom du prophète dessus."
     },
     {
-     "texte": "Soyons justes. Il y a eu des écrits avant lui, et les savants musulmans ont fait un travail sérieux. Ils ont étudié chaque nom de la chaîne : cet homme était-il honnête ? Avait-il bonne mémoire ? Avait-il vraiment rencontré l'autre ? Mais entre la bouche et le recueil, le chemin reste long."
+     "texte": "Les savants musulmans ont fait un travail sérieux. Ils ont étudié chaque nom de la chaîne. Il y a eu aussi des écrits plus anciens. Mais il reste une page embarrassante. Dans le recueil de Muslim, Mahomet dit : « Ne notez rien de moi. Celui qui a écrit autre chose que le Coran, qu'il l'efface » (Muslim, numéro 3004). Un hadith qui interdit d'écrire les hadiths ! Les savants répondent que cet ordre a été changé plus tard. Il faut le croire sur parole."
     },
     {
-     "texte": "Et nos Évangiles ? Écoute l'histoire de William Ramsay. À la fin du dix-neuvième siècle, ce savant écossais part étudier la Turquie. On lui a appris que le livre des Actes avait été écrit très tard, par quelqu'un qui connaissait mal les lieux. Il marche, il fouille, il lit de vieilles inscriptions. Et peu à peu, il change d'avis. Luc connaît les villes, les frontières, les titres exacts des chefs. Ramsay finit par écrire que Luc est un historien de premier rang. Tous les savants ne le suivent pas sur tout. Mais ils se servent encore de ses travaux sur ces pays."
-    },
-    {
-     "texte": "Luc nous dit lui-même comment il a travaillé :"
+     "texte": "Et nos Évangiles ? Luc explique sa méthode dès les premières lignes :"
     },
     {
      "verset": "Lc 1:1-4"
     },
     {
-     "texte": "Remarque les mots : des « témoins oculaires », c'est-à-dire des gens qui ont vu de leurs yeux. Quand Paul parle de ceux qui ont vu Jésus ressuscité, environ vingt-cinq ans après, il ajoute que la plupart sont encore vivants. On pouvait aller leur poser des questions."
+     "texte": "Des témoins qui ont vu de leurs yeux, et non des arrière-petits-enfants de témoins. Quand Paul parle de ceux qui ont vu Jésus ressuscité, une vingtaine d'années après, il précise que la plupart sont encore vivants. On pouvait aller frapper à leur porte."
     }
    ],
    "image": "/assets/objets-quotidien/pile-de-livres.webp"
   },
   {
    "numero": "3",
-   "titre": "« Qu'il l'efface »",
-   "references": [
-    "Proverbes 30:5-6"
-   ],
+   "titre": "Une maison divisée",
+   "references": [],
    "blocs": [
     {
-     "texte": "Voici un récit surprenant. Mahomet aurait dit : « Ne notez rien de moi. Celui qui a écrit autre chose que le Coran, qu'il l'efface » (Muslim, numéro 3004). Un hadith qui interdit d'écrire les hadiths !"
+     "texte": "Aujourd'hui, une dispute secoue les musulmans, et elle se passe sur les téléphones. Un jeune prédicateur africain, connu sur TikTok sous le nom de Djef, ne porte ni la barbe ni l'habit traditionnel. Il répète : « Le hadith n'a pas sa place. » On les appelle ceux du Coran seul."
     },
     {
-     "texte": "Les savants musulmans ont une réponse. C'était au début, disent-ils, pour ne pas mélanger ses paroles avec le Coran. Plus tard, il a permis d'écrire, et un autre récit le raconte (Abu Dawud, numéro 3646)."
+     "texte": "Voici ses arguments. Le Coran se présente comme un « Livre bien exposé » (Coran, sourate 6, verset 114). Il dit : « Suivez ce qui vous a été descendu venant de votre Seigneur et ne suivez pas d'autres alliés que Lui » (Coran, sourate 7, verset 3). Alors pourquoi suivre des livres écrits deux siècles après ?"
     },
     {
-     "texte": "Il y a eu aussi des menteurs. Pour soutenir un chef ou une idée, des gens ont inventé des paroles de Mahomet. Ce sont les savants musulmans eux-mêmes qui le disent, et qui les ont combattus. C'est pour cela qu'ils classent les récits : sûr, bon, faible, inventé."
+     "texte": "Les autres, de très loin les plus nombreux, répondent aussi avec le Coran : « Obéissez à Allah, et obéissez au Messager » (Coran, sourate 4, verset 59). « Prenez ce que le Messager vous donne » (Coran, sourate 59, verset 7). Sans les hadiths, comment prieras-tu ?"
     },
     {
-     "texte": "Imagine maintenant le croyant ordinaire. Il entend un récit à la mosquée. Un autre lui dit : ce récit est faible. Un troisième lui répond : non, il est bon. Il n'est pas savant. Il voudrait seulement plaire à Dieu. Que doit-il faire ?"
+     "texte": "Regarde bien le piège. S'il garde le Coran seul, il ne sait plus comment prier, et il s'éloigne de son père et de son imam. S'il garde les hadiths, il doit porter tout ce qu'ils contiennent, et tu vas voir que c'est lourd."
     },
     {
-     "texte": "Et toi, que fais-tu quand tu reçois sur ton téléphone « une parole prophétique à envoyer à dix personnes » ? Un message sur la fin du monde ? Un faux verset ? Chez nous aussi, on invente des paroles de Dieu. Ne transmets jamais ce que tu n'as pas vérifié."
-    },
-    {
-     "verset": "Pr 30:5-6"
+     "texte": "Ne te réjouis pas de cette dispute. Derrière chaque vidéo, il y a des jeunes qui ne savent plus qui croire. Un jeune qui cherche est un jeune à qui l'on peut parler de Jésus."
     }
    ],
-   "image": "/assets/objets-quotidien/crayons-et-notes.webp"
+   "image": "/assets/islam/mosquee-medine.webp"
   },
   {
    "numero": "4",
-   "titre": "La dispute",
+   "titre": "Ce que l'on trouve dans les recueils",
    "references": [
-    "Jacques 1:19"
+    "Jacques 4:7"
    ],
    "blocs": [
     {
-     "texte": "Aujourd'hui, des musulmans disent : le Coran seul suffit. Sur les réseaux sociaux, des jeunes les écoutent. Ils citent un verset qui appelle le Coran « ce Livre bien exposé » (Coran, sourate 6, verset 114). Si tout est bien exposé, disent-ils, pourquoi aller chercher ailleurs ?"
+     "texte": "Ouvrons les plus respectés, ceux que l'on appelle « authentiques »."
     },
     {
-     "texte": "Les autres, qui sont de loin les plus nombreux, répondent avec le Coran aussi : « Obéissez à Allah, et obéissez au Messager » (Coran, sourate 4, verset 59). Et ils demandent : sans les hadiths, comment vas-tu prier ?"
+     "texte": "Le soleil se couche. Mahomet demande à un ami où il va, puis il répond : « Il va se prosterner sous le Trône, il demande la permission de se lever de nouveau » (Bukhari, numéro 3199). Un enfant de l'école primaire sait que le soleil ne va nulle part le soir. C'est la terre qui tourne."
     },
     {
-     "texte": "Tu vois le problème. Avec le Coran seul, on ne sait plus comment faire. Avec les hadiths, il faut faire confiance à une longue chaîne d'hommes."
+     "texte": "Une mouche tombe dans ton verre. Le hadith dit : « qu'il la plonge entièrement, puis qu'il la retire. Car l'une de ses ailes porte une maladie et l'autre porte le remède » (Bukhari, numéro 3320). Ne le fais pas. Une mouche transporte des microbes : on jette la boisson."
     },
     {
-     "texte": "Que faire de cette dispute ? D'abord, ne pas s'en réjouir. Des familles se déchirent, et des jeunes ne savent plus à qui faire confiance. Un cœur qui se pose des questions n'est pas une proie. C'est un cœur qui a mal."
+     "texte": "Des hommes malades arrivent à Médine. Il leur est ordonné de boire le lait des chamelles « et leur urine, comme remède » (Bukhari, numéro 233). Ne le fais pas non plus. Aujourd'hui, les médecins le déconseillent, car on peut attraper une maladie grave."
     },
     {
-     "texte": "Ensuite, demande à ton ami où il en est : « Toi, comment choisis-tu ce que tu suis ? » Et laisse-lui le temps de répondre."
+     "texte": "Pendant la prière, si un âne, une femme ou un chien noir passe devant toi, ta prière est coupée. Un compagnon demande : pourquoi le noir, et pas le rouge ? Réponse : « Le chien noir est un démon » (Muslim, numéro 510)."
     },
     {
-     "verset": "Jc 1:19"
+     "texte": "Au pèlerinage, on jette des cailloux sur des piliers de pierre. On dit aux gens qu'ils lapident Satan. Mais Satan est un esprit. Un mur ne l'arrête pas, et un caillou ne le blesse pas. La Bible donne une autre arme :"
     },
     {
-     "texte": "Enfin, regarde ta propre maison. Dans l'Église aussi, on se bat parfois pour des habitudes, avec plus d'ardeur que pour l'Évangile."
+     "verset": "Ja 4:7"
+    },
+    {
+     "texte": "Tout cela est écrit, numéroté, et enseigné. Beaucoup de musulmans l'ignorent. Et quand ils le lisent, ils sont souvent les premiers à dire : je ne savais pas."
     }
    ],
-   "image": "/assets/islam/mosquee-blanche.webp"
+   "image": "/assets/paysages/lever-soleil-collines.webp"
   },
   {
    "numero": "5",
-   "titre": "Des récits difficiles",
+   "titre": "Quand le recueil parle des Noirs",
    "references": [
-    "Genèse 1:27"
+    "Actes 8:36-39"
    ],
    "blocs": [
     {
-     "texte": "Certains récits étonnent, même s'ils sont classés parmi les plus sûrs. En voici trois."
+     "texte": "Des Africains par millions suivent Mahomet. Savent-ils comment ces livres parlent d'eux ?"
     },
     {
-     "texte": "Le soleil. Mahomet explique que, le soir, le soleil « va se prosterner sous le Trône », et qu'il demande la permission de se lever à nouveau (Bukhari, numéro 3199). Certains musulmans le comprennent comme une image : toute la création obéit à Dieu. D'autres le prennent au sens propre."
+     "texte": "Dans Bukhari, on lit : « Écoutez et obéissez à votre chef, même si c'est un Éthiopien dont la tête est comme un raisin sec » (Bukhari, numéro 693). On te dira que la phrase demande justement de respecter un chef noir. C'est vrai, c'est son but. Mais écoute comment elle le dit : « même si ». Et il a fallu ajouter la moquerie sur la tête."
     },
     {
-     "texte": "La mouche. Si elle tombe dans ta boisson, il faut la plonger entièrement, puis la retirer, « car l'une de ses ailes porte une maladie et l'autre porte le remède » (Bukhari, numéro 3320). Ne le fais pas. Une mouche se pose sur des saletés et peut transporter des microbes. Jette la boisson."
+     "texte": "Dans un autre récit, Mahomet voit en rêve « une femme noire aux cheveux ébouriffés » qui sort de Médine. Il explique ce que c'est : l'épidémie qui quitte la ville (Bukhari, numéro 7040). Une femme noire, pour représenter la maladie."
     },
     {
-     "texte": "L'urine de chamelle. Mahomet conseille à des malades de boire du lait et de l'urine de chamelle (Bukhari, numéro 233). Là encore, ne le fais pas. Les médecins le déconseillent, car on peut attraper une maladie grave. Si tu es malade, va te faire soigner."
+     "texte": "Il y a encore un récit dont on parle beaucoup dans les vidéos. Un Éthiopien demande s'il sera au paradis. Mahomet lui aurait répondu que oui, et que là-bas la blancheur du Noir se verra de très loin. Autrement dit, il entrerait, mais devenu blanc. Ce récit se trouve dans un recueil moins connu, celui de Tabarani, et des savants musulmans le jugent inauthentique. Tu dois donc le connaître, et le dire honnêtement si l'on t'en parle : il a circulé, il est faible, et je ne m'appuie pas dessus. Les deux premiers, eux, sont dans le recueil le plus sûr."
     },
     {
-     "texte": "Un autre récit blesse beaucoup d'Africains. Il faut obéir au chef, dit Mahomet, « même si c'est un Éthiopien dont la tête est comme un raisin sec » (Bukhari, numéro 693). Le but est bon : le respect ne dépend pas de l'origine. Et les musulmans rappellent Bilal, un ancien esclave africain, que Mahomet a beaucoup honoré. Mais l'image fait mal, et on a le droit de le dire."
+     "texte": "Et dans l'Évangile ? Un jour, un ange envoie Philippe sur une route déserte, pour un seul homme. Cet homme est un Éthiopien. Personne ne parle de sa tête, ni de ses cheveux. On parle de sa joie :"
     },
     {
-     "texte": "Nous aussi, nous avons à nous repentir. Des chrétiens ont utilisé la Bible pour garder des Noirs en esclavage. Pourtant elle dit que chaque être humain porte l'image de Dieu :"
+     "verset": "Ac 8:36-39"
     },
     {
-     "verset": "Gn 1:27"
-    },
-    {
-     "texte": "Pourquoi parler de ces récits ? Pas pour rire. Mais parce qu'un ami musulman, un jour, te dira peut-être tout bas : « J'ai lu une chose qui me trouble. » Ce jour-là, ne triomphe pas. Dis-lui : « Merci de me faire confiance. »"
+     "texte": "Il est rentré chez lui en Afrique, noir, baptisé et heureux. Et quand Jean voit le ciel, il reconnaît des gens de toute nation et de toute langue (Apocalypse 7:9). Personne n'a changé de peau pour entrer."
     }
    ],
-   "image": "/assets/islam/hajj-kaaba.webp"
+   "image": "/assets/personnages/homme-lunettes-reflexion.webp"
   },
   {
    "numero": "6",
-   "titre": "Nos pierres à nous",
+   "titre": "La main tendue",
    "references": [
-    "Marc 7:6-8",
-    "2 Timothée 3:16-17"
+    "Marc 1:40-42"
    ],
    "blocs": [
     {
-     "texte": "Omar savait que la pierre ne pouvait rien. Il l'a embrassée quand même, parce que c'était la coutume de son maître."
+     "texte": "Que retenir ? Sans les hadiths, le musulman ne sait pas prier. Ces récits ont été rassemblés environ deux siècles après Mahomet. Les musulmans eux-mêmes ne sont pas d'accord entre eux. Et dans les recueils les plus sûrs, il y a des pages qui se trompent ou qui blessent."
     },
     {
-     "texte": "Quelles sont nos pierres à nous ? Tel chant obligatoire. Tel vêtement. Telle formule sans laquelle la prière ne serait pas sérieuse. Telle huile, tel mouchoir, telle date. On ne sait plus pourquoi on le fait. On a vu un ancien le faire."
+     "texte": "Quand tu en parles, ne jette pas tout cela au visage de quelqu'un. Choisis un seul récit. Ouvre-le dans Yeshaya. Demande : l'avais-tu déjà lu ?"
     },
     {
-     "texte": "Jésus a rencontré des gens très religieux, qui se lavaient les mains selon toutes les règles. Il leur a cité le prophète Ésaïe :"
+     "texte": "Puis regarde-toi. Nous aussi, nous avons nos gestes. L'huile que l'on achète. La photo du pasteur dans le portefeuille. Le tissu béni sous l'oreiller. Qui t'a demandé cela ? Jésus, ou quelqu'un que tu as vu faire ?"
     },
     {
-     "verset": "Mc 7:6-8"
+     "texte": "Omar parlait à une pierre, et il savait qu'elle ne pouvait lui faire « ni bien ni mal ». Un jour, un lépreux est tombé à genoux devant Jésus. Lui ne pouvait plus embrasser personne. Voici ce qui s'est passé :"
     },
     {
-     "texte": "Il ne dit pas que toutes les habitudes sont mauvaises. Il demande où est le cœur. Une habitude peut m'aider à venir à Dieu. Elle peut aussi prendre sa place."
+     "verset": "Mc 1:40-42"
     },
     {
-     "texte": "Alors, fais le tri cette semaine. Prends une de tes habitudes religieuses. Est-elle dans la Bible ? Si oui, à quoi sert-elle ? Si non, est-ce que je juge ceux qui ne l'ont pas ?"
-    },
-    {
-     "texte": "La Bible ne nous laisse pas sans guide. Paul dit qu'elle suffit pour nous conduire :"
-    },
-    {
-     "verset": "2 Ti 3:16-17"
-    },
-    {
-     "texte": "Et elle nous conduit vers quelqu'un. Jean raconte : ce que « nos mains ont touché », voilà ce que nous vous annonçons (1 Jean 1:1). Il n'avait pas touché une pierre. Il avait touché Jésus."
+     "texte": "Une pierre ne tend pas la main. Voilà toute la différence. Ton voisin a fait peut-être des économies pendant vingt ans pour aller toucher un rocher. Dis-lui qu'il y a quelqu'un qui a envie de le toucher, lui."
     }
    ],
-   "image": "/assets/eglise/priere-assemblee.webp"
-  },
-  {
-   "numero": "7",
-   "titre": "La pierre et la personne",
-   "references": [
-    "Jean 4:23"
-   ],
-   "blocs": [
-    {
-     "texte": "Une femme de Samarie a demandé un jour à Jésus : où faut-il adorer ? Sur cette montagne, ou à Jérusalem ? C'était la grande dispute de son époque. Quel lieu ? Quelle direction ? Quels gestes ?"
-    },
-    {
-     "texte": "Jésus lui a répondu :"
-    },
-    {
-     "verset": "Jn 4:23"
-    },
-    {
-     "texte": "Le Père cherche. Relis ces mots. Un musulman passe sa vie à chercher comment s'approcher de Dieu sans se tromper d'un geste. Et pendant ce temps, le Père le cherche, lui."
-    },
-    {
-     "texte": "Tu peux le lui dire avec tes mots. « Je ne crois pas que Dieu compte tes gestes. Je crois qu'il connaît ton nom. »"
-    },
-    {
-     "texte": "Ne lui dis pas que ses livres ne valent rien. Demande-lui plutôt : « Parmi tous ces récits, lequel aimes-tu le plus ? » Écoute-le. Puis raconte-lui le tien. Le berger qui laisse les quatre-vingt-dix-neuf brebis. Le père qui court vers son fils. La femme que personne n'a condamnée."
-    },
-    {
-     "texte": "Une pierre ne peut faire ni bien ni mal. Omar avait raison. Mais Jésus n'est pas une pierre. Quand tu lui parles, il entend. Quand tu tombes, il te relève."
-    },
-    {
-     "texte": "Ce soir, laisse un moment tes formules. Parle-lui comme à quelqu'un qui est là. Car il est là."
-    }
-   ],
-   "image": "/assets/symboles/croix-coucher-de-soleil.webp"
+   "image": "/assets/scenes-bibliques/guerison-malade.webp"
   }
  ],
  "sujets": [
@@ -261,77 +206,66 @@
  ],
  "questions": [
   {
-   "question": "Pourquoi le musulman a-t-il besoin des hadiths pour prier ?",
+   "question": "Pourquoi le musulman a-t-il besoin des hadiths ?",
    "choix": [
-    "Le Coran n'explique pas en détail comment faire",
-    "Le Coran interdit la prière",
-    "Les hadiths sont plus courts"
+    "Le Coran dit de prier, mais n'explique pas en détail comment",
+    "Le Coran interdit de prier",
+    "Ils sont plus courts"
    ],
    "reponse": 0,
-   "explication": "Le Coran dit de prier. Les gestes et les mots viennent des hadiths.",
+   "explication": "Les gestes, les mots et les horaires viennent surtout des hadiths.",
    "section": "1"
   },
   {
-   "question": "Que découvre William Ramsay ?",
+   "question": "Combien de temps sépare la mort de Mahomet du travail de Bukhari ?",
    "choix": [
-    "Que Luc a tout inventé",
-    "Que Luc connaît bien les villes et les titres des chefs",
-    "Que la Turquie est petite"
+    "Dix ans",
+    "Environ deux cents ans",
+    "Une semaine"
    ],
    "reponse": 1,
-   "explication": "Luc a suivi ceux qui avaient vu de leurs yeux (Luc 1:1-4).",
+   "explication": "Mahomet meurt en 632, Bukhari naît en 810.",
    "section": "2"
   },
   {
-   "question": "Tu reçois « une parole prophétique à envoyer à dix personnes ». Que fais-tu ?",
+   "question": "Que disait Mahomet, selon Muslim, numéro 3004 ?",
    "choix": [
-    "Je l'envoie vite",
-    "J'ajoute un verset",
-    "Je ne transmets pas ce que je n'ai pas vérifié"
-   ],
-   "reponse": 2,
-   "explication": "« N'ajoute rien à ses paroles » (Proverbes 30:6).",
-   "section": "3"
-  },
-  {
-   "question": "Un ami musulman ne sait plus à qui faire confiance. Que fais-tu ?",
-   "choix": [
-    "Je l'écoute, sans me réjouir de sa peine",
-    "Je lui montre qu'il avait tort",
-    "Je change de sujet"
+    "« Ne notez rien de moi »",
+    "« Écrivez tout »",
+    "« Vendez mes paroles »"
    ],
    "reponse": 0,
-   "explication": "« Que tout homme soit prompt à écouter, lent à parler » (Jacques 1:19).",
-   "section": "4"
+   "explication": "Un hadith demande donc de ne pas écrire les hadiths.",
+   "section": "2"
   },
   {
-   "question": "Une mouche tombe dans ma boisson. Que dit la prudence ?",
+   "question": "Que dit le hadith du « Noir qui devient blanc au paradis » ?",
    "choix": [
-    "La plonger entièrement",
-    "Jeter la boisson",
-    "La boire vite"
+    "Il est dans Bukhari",
+    "Des savants musulmans le jugent inauthentique, et il faut le dire",
+    "Il est dans le Coran"
    ],
    "reponse": 1,
-   "explication": "Une mouche peut transporter des microbes.",
+   "explication": "On peut le connaître, sans l'utiliser comme une preuve. Bukhari 693 et 7040 suffisent.",
    "section": "5"
   },
   {
-   "question": "Quand une habitude religieuse devient-elle mauvaise ?",
+   "question": "Que fait Jésus avec le lépreux que personne ne touche ?",
    "choix": [
-    "Quand elle est ancienne",
-    "Quand elle est belle",
-    "Quand elle prend la place de Dieu dans mon cœur"
+    "Il lui jette une pierre",
+    "Il l'évite",
+    "Il étend la main et le touche"
    ],
    "reponse": 2,
-   "explication": "« Ce peuple m'honore des lèvres, Mais son cœur est éloigné de moi » (Marc 7:6).",
+   "explication": "Marc 1:41.",
    "section": "6"
   }
  ],
  "devoir": [
-  "Lis Bukhari 1597 dans la rubrique Islam, puis Marc 7:1-13.",
-  "Choisis une de tes habitudes religieuses, et cherche si elle est dans la Bible.",
-  "Demande à un ami musulman quel récit il aime le plus, et raconte-lui le tien.",
-  "Prie ce soir sans aucune formule apprise."
+  "Lis Bukhari 1597, puis Marc 7:1-13.",
+  "Dans la rubrique Islam, cherche « soleil », puis lis Bukhari 3199.",
+  "Demande à un musulman : tu suis le Coran seul, ou le Coran et les hadiths ? Écoute sa réponse jusqu'au bout.",
+  "Choisis une de tes habitudes religieuses et cherche si elle est dans la Bible."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya à partir des textes musulmans (Coran, hadiths, biographie de Mahomet), citations vérifiées, à relire par un pasteur.",

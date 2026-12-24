@@ -1009,35 +1009,44 @@
    "id": "maturite-5",
    "nom": "Maturité 5",
    "sous_titre": "L'islam de A à Z",
-   "description": "Comprendre l'islam à partir de ses propres livres, pour perdre la peur, être fier de sa foi et aider les musulmans à découvrir la vérité. Quinze leçons, écrites une à une ; elles s'ouvrent au fur et à mesure.",
+   "description": "Comprendre l'islam à partir de ses propres livres, pour perdre la peur, être fier de sa foi et aider les musulmans à découvrir la vérité. Quinze leçons, à suivre dans l'ordre, jusqu'à présenter Jésus à un musulman et marcher avec lui.",
    "parcours": [],
    "enseignements": [
     "islam-01-introduction",
-    "islam-02-comment-islam-s-est-repandu",
     "islam-03-mahomet-sa-vie-racontee",
+    "islam-06-le-test-du-prophete",
     "islam-04-le-coran-d-ou-vient-il",
     "islam-05-les-hadiths",
+    "islam-02-comment-islam-s-est-repandu",
+    "islam-07-guerre-loi-apostasie",
+    "islam-08-allah",
+    "islam-09-jesus-et-la-croix",
+    "islam-10-les-cinq-piliers",
+    "islam-11-les-femmes-et-la-famille",
+    "islam-12-marabouts-et-amulettes",
+    "islam-13-la-bible-falsifiee",
+    "islam-14-parler-a-un-musulman",
     "islam-15-accompagner-un-ancien-musulman"
    ],
    "groupes": [
     {
-     "titre": "Partie 1 · Connaître l'islam",
-     "description": "D'où vient l'islam, qui est Mahomet, quels sont ses deux livres.",
+     "titre": "Partie 1 · L'homme et les livres",
+     "description": "La grande question du salut, la vie de Mahomet, le test du prophète, le Coran et les hadiths.",
      "plan": [
       {
-       "titre": "Deux plateaux et une croix",
+       "titre": "La salle d'attente",
        "id": "islam-01-introduction"
-      },
-      {
-       "titre": "Remets ton épée à sa place",
-       "id": "islam-02-comment-islam-s-est-repandu"
       },
       {
        "titre": "Le marchand de La Mecque",
        "id": "islam-03-mahomet-sa-vie-racontee"
       },
       {
-       "titre": "Les parchemins sous le toit",
+       "titre": "Le mouton de Khaybar",
+       "id": "islam-06-le-test-du-prophete"
+      },
+      {
+       "titre": "Des os, des feuilles et du feu",
        "id": "islam-04-le-coran-d-ou-vient-il"
       },
       {
@@ -1047,58 +1056,66 @@
      ],
      "enseignements": [
       "islam-01-introduction",
-      "islam-02-comment-islam-s-est-repandu",
       "islam-03-mahomet-sa-vie-racontee",
+      "islam-06-le-test-du-prophete",
       "islam-04-le-coran-d-ou-vient-il",
       "islam-05-les-hadiths"
      ]
     },
     {
-     "titre": "Partie 2 · Ce que croient et font les musulmans",
-     "description": "Ce que disent leurs livres, et ce que cela produit dans la vie des gens.",
+     "titre": "Partie 2 · La conquête, la foi et la vie",
+     "description": "Comment l'islam avance, pourquoi il est si dur d'en sortir, et ce que croient et vivent les musulmans.",
      "plan": [
       {
-       "titre": "Allah : qui est-il, et pourquoi n'est-il pas Père ?",
-       "id": null
+       "titre": "L'épée, la dot et le berceau",
+       "id": "islam-02-comment-islam-s-est-repandu"
       },
       {
-       "titre": "Jésus dans le Coran : et la croix ?",
-       "id": null
+       "titre": "La porte sans poignée",
+       "id": "islam-07-guerre-loi-apostasie"
       },
       {
-       "titre": "Les cinq piliers : prière, jeûne, aumône, pèlerinage",
-       "id": null
+       "titre": "Quatre-vingt-dix-neuf noms, et pas celui-là",
+       "id": "islam-08-allah"
       },
       {
-       "titre": "Le jour du jugement : la balance et l'absence d'assurance",
-       "id": null
+       "titre": "Un autre à sa place",
+       "id": "islam-09-jesus-et-la-croix"
       },
       {
-       "titre": "Les femmes et la famille dans l'islam",
-       "id": null
+       "titre": "L'eau qui ne lave pas",
+       "id": "islam-10-les-cinq-piliers"
       },
       {
-       "titre": "La guerre sainte, l'apostasie et la loi",
-       "id": null
+       "titre": "La fillette sur la balançoire",
+       "id": "islam-11-les-femmes-et-la-famille"
       },
       {
-       "titre": "L'islam des marabouts, des amulettes et de la peur",
-       "id": null
+       "titre": "Le petit sac de cuir",
+       "id": "islam-12-marabouts-et-amulettes"
       }
      ],
-     "enseignements": []
+     "enseignements": [
+      "islam-02-comment-islam-s-est-repandu",
+      "islam-07-guerre-loi-apostasie",
+      "islam-08-allah",
+      "islam-09-jesus-et-la-croix",
+      "islam-10-les-cinq-piliers",
+      "islam-11-les-femmes-et-la-famille",
+      "islam-12-marabouts-et-amulettes"
+     ]
     },
     {
-     "titre": "Partie 3 · Répondre avec amour et vérité",
-     "description": "Les questions que les musulmans posent, et comment les accompagner.",
+     "titre": "Partie 3 · Conduire un musulman à Jésus",
+     "description": "Répondre à ses questions, lui présenter l'Évangile, et marcher avec lui quand il dit oui.",
      "plan": [
       {
-       "titre": "La Bible a-t-elle été falsifiée ?",
-       "id": null
+       "titre": "Qui a changé le livre ?",
+       "id": "islam-13-la-bible-falsifiee"
       },
       {
-       "titre": "Parler à un musulman : questions, pas disputes",
-       "id": null
+       "titre": "Venez voir un homme",
+       "id": "islam-14-parler-a-un-musulman"
       },
       {
        "titre": "Saul, mon frère",
@@ -1106,6 +1123,8 @@
       }
      ],
      "enseignements": [
+      "islam-13-la-bible-falsifiee",
+      "islam-14-parler-a-un-musulman",
       "islam-15-accompagner-un-ancien-musulman"
      ]
     }

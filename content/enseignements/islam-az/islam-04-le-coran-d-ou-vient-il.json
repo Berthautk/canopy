@@ -1,251 +1,197 @@
 {
  "id": "islam-04-le-coran-d-ou-vient-il",
- "titre": "Les parchemins sous le toit",
+ "titre": "Des os, des feuilles et du feu",
  "serie": "L'islam de A à Z",
  "theme": "Islam",
  "auteur": "Yeshaya",
- "resume": "Des ouvriers trouvent un trésor et le mettent dans des sacs de pommes de terre. D'où vient le Coran, qui l'a rassemblé, et que dit-il de la Bible ?",
- "decision": "J'ouvre ma Bible aujourd'hui, et je cherche avec qui la lire.",
+ "resume": "On cherche des versets sur des tiges de palmier. On en trouve chez un seul homme. Puis un calife fait tout brûler, sauf un livre. D'où vient le Coran, et est-il resté intact ?",
+ "decision": "J'ouvre ma Bible avec confiance, et je pose au Coran les questions que ses propres livres font naître.",
  "image": "/assets/islam/coran-lanterne.webp",
- "verset_de_base": "Jean 20:31",
- "lecture_minutes": 22,
+ "verset_de_base": "Ésaïe 40:8",
+ "lecture_minutes": 16,
  "objectifs": [
-  "Savoir comment le Coran a été rassemblé.",
-  "Montrer ce que le Coran dit de la Bible.",
-  "Éviter les arguments exagérés.",
-  "Aimer davantage la Parole de Dieu, qui est quelqu'un."
+  "Savoir comment le Coran a été rassemblé, d'après Bukhari.",
+  "Connaître les versets que les compagnons cherchaient encore.",
+  "Voir où le Coran se trompe sur les chrétiens.",
+  "Poser de bonnes questions à un musulman."
  ],
- "introduction": "Yémen, année 1972. Dans la ville de Sanaa, des ouvriers réparent une très vieille mosquée. Entre le plafond et le toit, ils tombent sur un amas de vieux papiers et de peaux abîmées par la pluie.\n\nIls ne savent pas ce que c'est. Ils mettent tout dans une vingtaine de sacs de pommes de terre, et ils les laissent dans un escalier.\n\nDans ces sacs, il y a des milliers de morceaux d'anciens Corans. Certains sont parmi les plus vieux du monde.\n\nQuelques années plus tard, des savants regardent une de ces pages de très près. Sous l'écriture, il y a une autre écriture, plus ancienne, que l'on avait effacée. C'est aussi du Coran. Mais par endroits, les mots ne sont pas tout à fait les mêmes.\n\nD'où vient donc ce livre que ton voisin garde sur l'étagère la plus haute de sa maison ? Qui l'a rassemblé ? Et que dit-il du tien ?\n\nNous allons répondre avec les textes musulmans, sans exagérer. Un chrétien n'a pas besoin d'exagérer.",
+ "introduction": "Médine, vers l'an 633. Mahomet est mort depuis peu. Zayd est un jeune homme. Hier encore, il écrivait sous la dictée du prophète. Aujourd'hui, on lui demande une chose qui lui fait peur.\n\nUne bataille vient d'avoir lieu. Beaucoup d'hommes qui savaient le Coran par cœur sont morts. Omar s'inquiète : si d'autres meurent, une partie du Coran sera perdue. Il faut le rassembler dans un seul livre.\n\nAlors Zayd cherche. Il va de maison en maison. Il trouve des versets écrits sur des tiges de palmier. Sur des pierres blanches. Dans la mémoire des gens. Et la fin d'une sourate, il ne la trouve que chez un seul homme (Bukhari, numéro 4986).\n\nCette histoire n'a pas été inventée par des ennemis de l'islam. Elle est dans Bukhari.\n\nPourtant, ton voisin a appris ceci : pas une lettre n'a bougé depuis le premier jour. Le Coran dit de lui-même : « c'est Nous qui avons fait descendre le Coran, et c'est Nous qui en sommes gardien » (Coran, sourate 15, verset 9).\n\nSuivons Zayd. Nous allons voir comment ce livre est arrivé jusqu'à nous.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Vingt-trois ans de paroles",
-   "references": [
-    "Matthieu 5:17"
-   ],
+   "titre": "Un livre en morceaux",
+   "references": [],
    "blocs": [
     {
-     "texte": "Le Coran n'est pas descendu d'un seul coup. Il a été donné peu à peu, pendant environ vingt-trois ans. Il le dit lui-même : « Nous l'avons fait descendre graduellement » (Coran, sourate 17, verset 106)."
+     "texte": "Pendant vingt-trois ans, Mahomet a récité des paroles, un peu à la fois. À sa mort, il n'y avait pas de livre complet. Abou Bakr, le premier calife, a même hésité à le faire : le prophète ne l'avait pas fait."
     },
     {
-     "texte": "Ne cherche pas dedans une histoire qui commence et qui finit, comme dans la Genèse ou dans un Évangile. Les chapitres sont rangés à peu près du plus long au plus court. Les paroles de La Mecque et celles de Médine sont mélangées. Un lecteur ne peut donc pas savoir, sans aide, quand un verset a été dit."
+     "texte": "Le Coran compte cent quatorze chapitres, les sourates. Elles ne sont pas rangées dans l'ordre du temps. En général, les plus longues viennent d'abord. Celui qui ouvre le livre au début tombe donc sur Médine, ses lois et ses combats, et trouve La Mecque vers la fin. C'est pourquoi tant de gens citent un verset sans savoir quand il est venu."
     },
     {
-     "texte": "C'est important, à cause d'un autre verset : « Si Nous abrogeons un verset quelconque ou que Nous le fassions oublier, Nous en apportons un meilleur, ou un semblable » (Coran, sourate 2, verset 106). Abroger, c'est annuler. Beaucoup de savants enseignent donc qu'un verset plus récent peut annuler un verset plus ancien. Mais ils ne sont pas d'accord sur la liste."
+     "texte": "Plus tard, sous un autre calife, Zayd copie de nouveau. Il lui manque encore un verset, de la sourate 33. Il se souvenait de l'avoir entendu. On cherche, et on le trouve chez un homme, Khouzayma (Bukhari, numéro 4988)."
     },
     {
-     "texte": "Ton voisin te dira : chez vous aussi ! Vous ne sacrifiez plus d'agneaux. C'est vrai, et c'est une bonne remarque. Mais regarde la différence. Dans la Bible, le changement avait été annoncé des siècles avant. Dieu avait dit par Jérémie : « Je ferai avec la maison d'Israël et la maison de Juda une alliance nouvelle » (Jérémie 31:31). L'agneau n'a pas été remplacé par une meilleure idée. Il montrait quelqu'un, et ce quelqu'un est venu."
-    },
-    {
-     "verset": "Mt 5:17"
-    },
-    {
-     "texte": "Quand l'avion est arrivé, on range le billet. On ne dit pas que le billet s'était trompé."
+     "texte": "Pose-toi la question calmement. Si Khouzayma était mort la veille, que serait devenu ce verset ?"
     }
    ],
-   "image": "/assets/islam/coran-pupitre.webp"
+   "image": "/assets/islam/livres-lanterne.webp"
   },
   {
    "numero": "2",
-   "titre": "Des tiges de palmier et du feu",
-   "references": [
-    "Proverbes 12:19"
-   ],
+   "titre": "Le feu d'Othman",
+   "references": [],
    "blocs": [
     {
-     "texte": "Mahomet meurt en 632. À ce moment, il n'y a pas encore un livre unique. Les paroles sont dans les mémoires, et sur des morceaux de toutes sortes."
+     "texte": "Une vingtaine d'années après la mort de Mahomet, l'empire est immense. Les soldats de Syrie et ceux d'Irak ne récitent pas le Coran de la même façon. Ils commencent à se disputer. Un général prend peur et va trouver le calife Othman : sauve cette communauté avant qu'elle ne se divise sur le Livre."
     },
     {
-     "texte": "Puis une bataille tue beaucoup de ceux qui savaient le Coran par cœur. Omar a peur que des paroles se perdent. Il demande que l'on rassemble tout. Celui qui commande, Abou Bakr, hésite : le Prophète ne l'a pas fait. Puis il accepte. Un homme, Zayd, cherche sur des tiges de palmier, sur des pierres blanches, et dans la mémoire des gens. Il trouve la fin d'une sourate chez un seul homme (Bukhari, numéro 4986)."
+     "texte": "Othman fait préparer un texte et envoie une copie dans chaque province. Et puis, dit le hadith, il ordonne de brûler toutes les autres feuilles et copies (Bukhari, numéro 4987)."
     },
     {
-     "texte": "Une vingtaine d'années après la mort de Mahomet, un autre problème arrive. Dans l'armée, des musulmans de pays différents ne récitent pas de la même façon. Le chef, Othman, fait faire des copies, les envoie partout, et ordonne de brûler toutes les autres (Bukhari, numéro 4987)."
+     "texte": "Si tous les textes étaient les mêmes, pourquoi les brûler ? Et s'ils étaient différents, que disaient-ils ? Nous ne le saurons jamais."
     },
     {
-     "texte": "D'autres récits parlent de paroles qui ne sont plus dans le livre. Aïcha dit qu'un verset sur l'allaitement était encore récité à la mort de Mahomet (Muslim, numéro 1452). On ne le trouve pas dans le Coran d'aujourd'hui."
+     "texte": "Du vivant de Mahomet déjà, il y avait des différences. Omar entend un jour un homme réciter la sourate 25 autrement que lui. Il le saisit par le vêtement et le traîne devant Mahomet. Celui-ci écoute les deux, et dit à chacun : « Elle a été révélée ainsi. » Puis il explique : « Ce Coran a été révélé selon sept façons » (Bukhari, numéro 4992)."
     },
     {
-     "texte": "Les musulmans connaissent ces récits. Ils répondent : Mahomet permettait plusieurs manières de réciter, Othman a voulu garder l'unité, et les paroles retirées l'ont été par Dieu."
-    },
-    {
-     "texte": "Et la page effacée de Sanaa ? Elle montre qu'il y avait, au début, des textes un peu différents, et aussi un autre ordre des chapitres. Mais ne va pas raconter que tout a été changé. La plupart du temps, c'est bien le même livre. Une université anglaise a aussi daté deux vieilles pages du Coran. La peau vient d'une bête qui a vécu entre 568 et 645 environ, et le texte est très proche de celui d'aujourd'hui."
-    },
-    {
-     "texte": "Dis donc une chose vraie, et rien de plus : le Coran est ancien, mais il a une histoire, avec des hommes, des hésitations et du feu. On ne peut pas dire qu'il n'y a jamais eu la moindre différence."
-    },
-    {
-     "verset": "Pr 12:19"
-    },
-    {
-     "texte": "Il existe une histoire célèbre, celle d'une brebis qui aurait mangé une feuille du Coran. Beaucoup de chrétiens la racontent en riant. Des savants discutent ce récit. Ne t'en sers pas. Une cause vraie n'a pas besoin d'un argument fragile."
+     "texte": "En 1972, à Sanaa, au Yémen, des ouvriers réparent le toit d'une vieille mosquée et trouvent un trésor de parchemins. Sur l'un d'eux, on avait effacé un premier texte du Coran pour en écrire un second. Grâce à une lumière spéciale, on a pu relire le premier. Il contient de petites différences, avec des mots changés ou déplacés. La plupart ne bouleversent pas le sens. Mais elles sont là. « Pas une lettre » : la phrase n'est pas exacte."
     }
    ],
-   "image": "/assets/etude-biblique/manuscrit.webp"
+   "image": "/assets/islam/lanterne-chapelet.webp"
   },
   {
    "numero": "3",
-   "titre": "Le livre qui renvoie au nôtre",
-   "references": [
-    "Ésaïe 40:8"
-   ],
+   "titre": "Les versets que l'on ne trouve plus",
+   "references": [],
    "blocs": [
     {
-     "texte": "Presque tous les musulmans te diront : la Bible a été changée. Demande gentiment : par qui ? Quand ? Et où est-ce écrit dans le Coran ?"
+     "texte": "Voici une page qui étonne beaucoup de musulmans. Aïcha, l'épouse de Mahomet, raconte qu'un verset parlait de dix tétées, c'est-à-dire du nombre de fois où une femme doit allaiter un enfant pour qu'il devienne comme son fils. Il a été remplacé par un verset sur cinq tétées. Et elle ajoute que Mahomet est mort alors que ces paroles étaient encore récitées comme faisant partie du Coran (Muslim, numéro 1452)."
     },
     {
-     "texte": "Car voici ce que l'on y lit. Dieu « fit descendre la Thora et l'Évangile » (Coran, sourate 3, verset 3). Dans l'Évangile, « il y a guide et lumière » (Coran, sourate 5, verset 46). Et à Mahomet lui-même, il est dit : « si tu es en doute sur ce que Nous avons fait descendre vers toi, interroge alors ceux qui lisent le Livre révélé avant toi » (Coran, sourate 10, verset 94)."
+     "texte": "Ouvre n'importe quel Coran. Ce verset n'y est pas."
     },
     {
-     "texte": "Réfléchis. Au septième siècle, les chrétiens avaient déjà la Bible. Nous possédons encore des copies de cette époque, et d'autres beaucoup plus vieilles. Certaines ont été écrites plus de deux cents ans avant la naissance de Mahomet. On peut les ouvrir, les lire, les comparer. C'est le même Évangile que le tien."
+     "texte": "Omar, lui, monte à la chaire. Il a peur que les gens disent un jour : « nous ne trouvons pas le verset de la lapidation dans le Livre d'Allah » (Bukhari, numéro 6829). Lapider, c'est tuer à coups de pierres. Il affirme que ce verset est bien descendu. Aujourd'hui, les gens disent exactement ce qu'il craignait. On ne le trouve pas."
     },
     {
-     "texte": "Si ce livre était bon à consulter du temps de Mahomet, il l'est encore aujourd'hui."
+     "texte": "Un autre compagnon, Abou Moussa, parle d'une sourate entière, longue et sévère. Il dit : « Je l'ai oubliée », sauf une phrase (Muslim, numéro 1050). Et Mahomet, entendant un homme réciter la nuit, reconnaît : « Il m'a rappelé tels et tels versets de telles et telles sourates que j'avais oubliés » (Bukhari, numéro 5038)."
     },
     {
-     "texte": "Des musulmans répondent que d'autres versets accusent des gens d'avoir déformé la parole de Dieu. C'est vrai, ces versets existent. Plusieurs anciens savants pensaient qu'il s'agissait du sens, tordu par de mauvais lecteurs, et non du texte. Nous y reviendrons dans une leçon entière."
+     "texte": "Il existe enfin un récit très connu. Aïcha dit que la feuille où étaient écrits deux de ces versets se trouvait sous son oreiller, et que, pendant que l'on s'occupait du mort, une brebis est entrée et l'a mangée. Il est dans le recueil d'Ibn Majah, au numéro 1944. Des savants le jugent bon, d'autres le jugent faible. Dis-le toujours quand tu le cites. Et si l'on t'arrête sur la brebis, reviens au récit de Muslim. Celui-là, les savants sunnites le tiennent pour authentique, et il suffit."
     },
     {
-     "texte": "Et nous, soyons aussi honnêtes que nous le demandons aux autres. Nos vieilles copies ont aussi de petites différences entre elles. Beaucoup de Bibles les signalent en bas de page. On ne les a pas brûlées. On les a gardées, pour que tout le monde puisse vérifier. Et aucune ne change ce que nous croyons sur Jésus."
-    },
-    {
-     "verset": "És 40:8"
-    },
-    {
-     "texte": "Mais voici ma question pour toi. Ce livre que personne n'a pu détruire, l'as-tu ouvert cette semaine ?"
+     "texte": "Que répondent les musulmans ? Allah a retiré lui-même ces versets. C'est possible à dire. Mais alors, comment étaient-ils encore récités après la mort du prophète, quand plus personne ne pouvait recevoir l'ordre de les retirer ?"
     }
    ],
-   "image": "/assets/etude-biblique/livres-des-testaments.webp"
+   "image": "/assets/islam/enfant-coran.webp"
   },
   {
    "numero": "4",
-   "titre": "Ce qu'il dit de nous",
+   "titre": "Quand un verset annule un autre",
    "references": [
-    "Jean 1:1",
-    "Jean 1:14"
+    "Malachie 3:6"
    ],
    "blocs": [
     {
-     "texte": "Le Coran parle des chrétiens. Parfois avec amitié : « les plus disposés à aimer les croyants sont ceux qui disent : \"Nous sommes chrétiens.\" » (Coran, sourate 5, verset 82). Tu peux citer ce verset à ton voisin, il lui fera plaisir."
+     "texte": "Le Coran dit : « Si Nous abrogeons un verset quelconque ou que Nous le fassions oublier, Nous en apportons un meilleur, ou un semblable » (Coran, sourate 2, verset 106). Abroger, c'est annuler."
     },
     {
-     "texte": "Mais quand il décrit notre foi, on ne se reconnaît pas toujours. Il fait poser à Jésus cette question : « Est-ce toi qui as dit aux gens : \"Prenez-moi, ainsi que ma mère, pour deux divinités en dehors d'Allah ?\" » (Coran, sourate 5, verset 116). Or aucune Église n'enseigne que Marie est Dieu. Des musulmans répondent : cela visait un petit groupe, ou des gens qui exagéraient. Peut-être. Alors dis clairement ce que toi, tu crois."
+     "texte": "Beaucoup de savants ont expliqué ainsi les contradictions du livre. Tu lis la paix à un endroit, et la guerre à un autre ? Le dernier verset arrivé l'emporte. Or la sourate 9, celle de l'épée, est parmi les toutes dernières (Bukhari, numéro 4364)."
     },
     {
-     "texte": "Le Coran appelle aussi Marie « Soeur de Aaron » (Coran, sourate 19, verset 28). Aaron a vécu plus de mille ans avant elle. Les chrétiens s'en étonnaient déjà du temps de Mahomet. Il a répondu que les gens donnaient à leurs enfants les noms des anciens prophètes (Muslim, numéro 2135). Cette explication est possible. N'en fais pas une bataille."
+     "texte": "Réfléchis. Dieu voit la fin dès le commencement. Hier, il a dit une chose. Aujourd'hui, il en trouve une « meilleure ». Ne la connaissait-il pas hier ?"
     },
     {
-     "texte": "Garde ta force pour le vrai désaccord. Beaucoup de musulmans pensent que, pour nous, Dieu a eu un enfant avec Marie, comme un homme avec une femme. Cette idée leur fait horreur. Dis-leur : à moi aussi ! Nous n'avons jamais cru cela."
+     "texte": "Certains versets arrivent aussi à un moment bien choisi. Une permission descend pour que Mahomet puisse accueillir l'épouse qu'il veut et faire attendre les autres. Ce n'est pas un ennemi qui le remarque. C'est Aïcha, sa jeune femme. Elle lui dit en face : « Je vois que ton Seigneur se hâte de satisfaire tes désirs » (Bukhari, numéro 4788)."
     },
     {
-     "texte": "Alors, que croyons-nous ? Que Dieu parle, et que sa Parole est de toute éternité avec lui. Et que cette Parole est venue vivre au milieu de nous."
+     "texte": "Dans la Bible, quand le roi David prend la femme d'un autre, aucun verset ne descend pour l'arranger. Dieu envoie un prophète, Nathan, qui lui dit : « Tu es cet homme-là! » (2 Samuel 12:7). David aurait pu faire disparaître cette page. Elle est toujours là."
     },
     {
-     "verset": "Jn 1:1"
-    },
-    {
-     "verset": "Jn 1:14"
-    },
-    {
-     "texte": "Saurais-tu l'expliquer en une minute, sans mots compliqués ? Essaie ce soir, à voix haute. C'est plus utile que dix vidéos contre le Coran."
+     "verset": "Ml 3:6"
     }
    ],
-   "image": "/assets/etude-biblique/loupe-et-carte.webp"
+   "image": "/assets/objets-quotidien/pile-de-livres.webp"
   },
   {
    "numero": "5",
-   "titre": "La remarque d'Aïcha",
+   "titre": "Ce qu'il dit de nous",
    "references": [
-    "2 Samuel 12:7"
+    "Luc 23:34"
    ],
    "blocs": [
     {
-     "texte": "Plusieurs paroles du Coran arrivent pendant une affaire personnelle de Mahomet. Une parole règle son mariage avec Zaynab (Coran, sourate 33, verset 37). Une autre lui parle de ses épouses : « Tu fais attendre qui tu veux d'entre elles, et tu héberges chez toi qui tu veux » (Coran, sourate 33, verset 51)."
+     "texte": "Un livre qui vient de Dieu devrait bien savoir ce que croient les chrétiens. Regardons."
     },
     {
-     "texte": "Quand Aïcha entend cette parole, elle dit à son mari : « Je vois que ton Seigneur se hâte de satisfaire tes désirs » (Bukhari, numéro 4788)."
+     "texte": "Dans la sourate 5, Allah demande à Jésus s'il a dit aux gens : « Prenez-moi, ainsi que ma mère, pour deux divinités en dehors d'Allah » (Coran, sourate 5, verset 116). Marie, une déesse à côté de Dieu et de Jésus ? Aucune Église n'enseigne cela. La Trinité, c'est le Père, le Fils et le Saint-Esprit."
     },
     {
-     "texte": "Les musulmans expliquent que c'est la jalousie d'une épouse, et que le Coran corrige aussi Mahomet. C'est vrai : un jour, il s'est détourné d'un aveugle, et une parole le lui reproche (Coran, sourate 80, versets 1 et 2). Il faut le dire aussi."
+     "texte": "Dans la sourate 19, on appelle Marie : « Soeur de Aaron » (Coran, sourate 19, verset 28). Aaron, le frère de Moïse, a vécu plus de mille ans avant elle. Des chrétiens ont posé la question du vivant de Mahomet, et il a répondu que les gens portaient souvent les prénoms d'anciens hommes pieux (Muslim, numéro 2135). Mais ailleurs, elle est aussi « la fille d'Imran » (Coran, sourate 66, verset 12), et Imran, Amram en français, c'est le père d'Aaron, de Moïse et de leur sœur, qui s'appelait Marie. La ressemblance est grande."
     },
     {
-     "texte": "Mais la remarque d'Aïcha reste dans leur recueil le plus sûr. Et elle pose une question qui vaut pour tous ceux qui disent parler au nom de Dieu : est-ce que Dieu te donne toujours raison ?"
+     "texte": "Il affirme aussi : « Les Juifs disent : \"˒Uzayr est fils d'Allah !\" » (Coran, sourate 9, verset 30). Les livres des juifs n'enseignent rien de tel. Et la même phrase se termine par ces mots, à propos des juifs et des chrétiens : « Qu'Allah les anéantisse ! »"
     },
     {
-     "texte": "Pose-la aussi chez nous. Un pasteur dit : « Dieu m'a montré que tu dois m'obéir. » Un prophète dit : « Dieu m'a montré que tu dois me donner de l'argent. » Un homme dit : « Dieu m'a montré que tu es ma femme. » Quand la révélation sert surtout celui qui parle, prends le temps d'examiner."
+     "texte": "Pose cette prière à côté de celle de Jésus, le jour où on l'a cloué :"
     },
     {
-     "texte": "Quand David a pris la femme d'un autre, Dieu ne lui a pas envoyé une parole pour l'arranger. Il lui a envoyé Nathan :"
-    },
-    {
-     "verset": "2 S 12:7"
-    },
-    {
-     "texte": "La Bible n'embellit pas ses héros. Moïse a tué. Pierre a renié. C'est écrit, et tout le monde peut le lire."
-    }
-   ],
-   "image": "/assets/islam/femme-voilee.webp"
-  },
-  {
-   "numero": "6",
-   "titre": "Faites aussi beau",
-   "references": [
-    "Hébreux 4:12"
-   ],
-   "blocs": [
-    {
-     "texte": "Le Coran lance un défi : « tâchez donc de produire une sourate semblable » (Coran, sourate 2, verset 23). Pour beaucoup de musulmans, sa beauté est la preuve qu'il vient de Dieu."
-    },
-    {
-     "texte": "As-tu déjà entendu quelqu'un réciter le Coran ? C'est souvent très beau. Tu peux le dire à ton voisin. Mais une chose belle est-elle toujours vraie ? Un chant peut te faire pleurer et raconter une chose fausse."
-    },
-    {
-     "texte": "Il y a aussi une tristesse cachée. La plupart des musulmans du monde ne parlent pas arabe. Beaucoup d'enfants apprennent par cœur des pages entières sans comprendre les mots. Ils aiment ce livre, et il reste loin d'eux."
-    },
-    {
-     "texte": "À la Pentecôte, il s'est passé le contraire. Des gens d'une quinzaine de pays se sont écriés : « Comment les entendons-nous parler dans nos langues des merveilles de Dieu » (Actes 2:11). Dieu n'a pas demandé à tous d'apprendre la langue des apôtres. Il est venu dans la leur."
-    },
-    {
-     "texte": "C'est peut-être le plus beau cadeau que tu puisses faire à un musulman : l'Évangile dans la langue de sa mère. Pas pour gagner un débat. Pour qu'il entende Dieu parler comme on parle à la maison."
-    },
-    {
-     "verset": "Hé 4:12"
-    },
-    {
-     "texte": "La Bible n'est pas d'abord un beau livre que l'on pose en hauteur. C'est un livre qui descend. Il entre dans la cuisine, dans la colère, dans la chambre d'hôpital. Il te cherche."
+     "verset": "Lc 23:34"
     }
    ],
    "image": "/assets/symboles/bible-dans-la-lumiere.webp"
   },
   {
+   "numero": "6",
+   "titre": "Un livre qui te renvoie au nôtre",
+   "references": [],
+   "blocs": [
+    {
+     "texte": "Et voici le plus étonnant. Ce livre, qui contredit l'Évangile, envoie les gens le lire. Il dit que Jésus a reçu l'Évangile, « où il y a guide et lumière » (Coran, sourate 5, verset 46). Il dit aux juifs et aux chrétiens : « Vous ne tenez sur rien, tant que vous ne vous conformez pas à la Thora et à l'Évangile » (Coran, sourate 5, verset 68)."
+    },
+    {
+     "texte": "Et il dit à Mahomet : « Et si tu es en doute sur ce que Nous avons fait descendre vers toi, interroge alors ceux qui lisent le Livre révélé avant toi » (Coran, sourate 10, verset 94)."
+    },
+    {
+     "texte": "Ceux qui lisent le Livre révélé avant lui, c'est nous. Cela veut dire que tu as le droit de t'asseoir à côté d'un musulman et de lui dire : ton livre dit d'interroger ceux qui lisent l'Évangile. Me voici. Que veux-tu savoir ?"
+    },
+    {
+     "texte": "Il te dira que la Bible a été changée. Une leçon entière répond à cela, plus loin."
+    },
+    {
+     "texte": "Beaucoup te parleront aussi de la beauté du Coran, que personne ne pourrait imiter. L'arabe en est beau, c'est vrai. Mais une belle phrase peut être fausse. Et la plupart des musulmans du monde ne parlent pas arabe : ils ne peuvent pas juger par eux-mêmes. Pour nous, la preuve n'est pas dans la musique des mots. Elle est dans un tombeau vide."
+    }
+   ],
+   "image": "/assets/photos/plus-bible-cahier.webp"
+  },
+  {
    "numero": "7",
-   "titre": "Une lettre, et quelqu'un",
+   "titre": "La Parole qui a marché",
    "references": [
-    "Jean 20:31"
+    "Jean 1:14"
    ],
    "blocs": [
     {
-     "texte": "Pour un musulman, la Parole de Dieu est devenue un livre. Pour un chrétien, la Parole de Dieu est devenue un homme, et il s'appelle Jésus. Voilà pourquoi il ne faut pas comparer trop vite les deux livres. Ce que le Coran est pour lui, c'est Jésus qui l'est pour nous."
+     "texte": "On compare souvent la Bible et le Coran. C'est une erreur. Pour un musulman, la parole éternelle de Dieu est devenue un livre. Pour nous, elle est devenue quelqu'un."
     },
     {
-     "texte": "La Bible, elle, ressemble plutôt aux lettres de témoins. Ils ont vu quelqu'un, et ils écrivent pour que nous le connaissions."
+     "verset": "Jn 1:14"
     },
     {
-     "verset": "Jn 20:31"
+     "texte": "Un livre, il faut le protéger. On le pose en haut de l'armoire. On a peur que le feu, l'eau ou une brebis le touchent. Jésus, on l'a touché. On l'a frappé. On l'a mis dans la terre. Et il est revenu."
     },
     {
-     "texte": "Alors, comment parler du Coran avec un musulman ? Ne le pose pas par terre. Ne le salis pas. Ne ris pas. Dis ce que tu sais, et avoue ce que tu ne sais pas. Puis propose un échange juste : « Je veux bien lire avec toi ce que ton livre dit de Jésus. Voudras-tu lire ensuite ce que ses amis ont raconté de lui ? »"
+     "texte": "Quand tu parleras à un musulman, ne dis pas : « ton livre est faux ». Il se fermera, et tu n'auras rien gagné. Ouvre Bukhari 4987 dans Yeshaya, tends-lui le téléphone, et demande : pourquoi fallait-il brûler les autres copies ? Puis écoute."
     },
     {
-     "texte": "Beaucoup n'ont jamais tenu un Évangile dans les mains. On leur a dit qu'il était faux, et ils n'ont pas osé regarder."
+     "texte": "Zayd a dit que déplacer une montagne aurait été moins lourd pour lui que ce travail. Il cherchait les paroles de Dieu, une par une, dans les maisons des hommes."
     },
     {
-     "texte": "À Sanaa, les ouvriers avaient un trésor dans leurs sacs, et ils ne le savaient pas. Le tien est peut-être dans un tiroir, ou au fond d'un sac, ou dans ton téléphone, entre deux applications."
-    },
-    {
-     "texte": "Sors-le. Lis une page ce soir. Et demande à Dieu avec qui tu liras la suivante."
+     "texte": "Nous n'avons pas eu à chercher. La Parole a quitté sa maison, et c'est elle qui est venue frapper chez nous."
     }
    ],
-   "image": "/assets/photos/bible-vieil-homme.webp"
+   "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
   }
  ],
  "sujets": [
@@ -264,77 +210,66 @@
  ],
  "questions": [
   {
-   "question": "Que veut dire « abroger » un verset ?",
+   "question": "Où Zayd cherche-t-il les morceaux du Coran ?",
    "choix": [
-    "Le chanter",
-    "L'annuler par un autre",
-    "Le traduire"
+    "Dans un livre déjà complet",
+    "Sur des tiges de palmier, des pierres, et chez des hommes qui le savent par cœur",
+    "Chez un roi étranger"
    ],
    "reponse": 1,
-   "explication": "« Nous en apportons un meilleur, ou un semblable » (Coran, sourate 2, verset 106).",
+   "explication": "Bukhari, numéro 4986.",
    "section": "1"
   },
   {
-   "question": "Où Zayd a-t-il cherché les paroles du Coran ?",
+   "question": "Que fait le calife Othman des autres copies ?",
    "choix": [
-    "Dans un seul livre fini",
-    "Chez un roi",
-    "Sur des tiges de palmier, des pierres, et dans les mémoires"
-   ],
-   "reponse": 2,
-   "explication": "C'est ce que raconte Bukhari, numéro 4986.",
-   "section": "2"
-  },
-  {
-   "question": "Que peut-on dire honnêtement de la page effacée de Sanaa ?",
-   "choix": [
-    "Elle montre de petites différences dans les débuts du texte",
-    "Tout le Coran a été changé",
-    "Elle ne montre rien"
+    "Il ordonne de les brûler",
+    "Il les range dans une bibliothèque",
+    "Il les offre aux chrétiens"
    ],
    "reponse": 0,
-   "explication": "Dis une chose vraie, et rien de plus.",
+   "explication": "Bukhari, numéro 4987.",
    "section": "2"
   },
   {
-   "question": "Que dit le Coran à Mahomet, s'il a un doute ?",
+   "question": "Que dit Aïcha du verset des cinq tétées ?",
    "choix": [
-    "De brûler la Bible",
-    "De ne plus poser de questions",
-    "D'interroger ceux qui lisent le Livre révélé avant lui"
+    "Il n'a jamais existé",
+    "Il est dans la sourate 2",
+    "On le récitait encore à la mort de Mahomet"
    ],
    "reponse": 2,
-   "explication": "Coran, sourate 10, verset 94. La Bible de cette époque, nous l'avons encore.",
+   "explication": "Muslim, numéro 1452. Il n'est dans aucun Coran aujourd'hui.",
    "section": "3"
   },
   {
-   "question": "Quelqu'un dit : « Dieu m'a montré que tu dois me donner de l'argent. » Que fais-tu ?",
+   "question": "Que veut dire « abroger » un verset ?",
    "choix": [
-    "Je donne vite",
-    "J'examine, surtout quand la révélation sert celui qui parle",
-    "Je répète le message"
+    "Le chanter",
+    "L'annuler et le remplacer par un autre",
+    "Le traduire"
    ],
    "reponse": 1,
-   "explication": "Dieu a envoyé Nathan pour reprendre David, pas pour l'arranger.",
-   "section": "5"
+   "explication": "Coran, sourate 2, verset 106.",
+   "section": "4"
   },
   {
-   "question": "Qui est la Parole de Dieu pour un chrétien ?",
+   "question": "Quelle est la Parole de Dieu faite chair ?",
    "choix": [
-    "Jésus",
-    "Un livre descendu du ciel",
-    "Une langue sacrée"
+    "Un livre",
+    "Une langue",
+    "Jésus"
    ],
-   "reponse": 0,
+   "reponse": 2,
    "explication": "« Et la parole a été faite chair » (Jean 1:14).",
    "section": "7"
   }
  ],
  "devoir": [
-  "Lis Jean 1:1-18 lentement.",
-  "Lis Coran 10:94 et 5:46 dans la rubrique Islam.",
-  "Explique en une minute, à voix haute, pourquoi tu appelles Jésus « la Parole ».",
-  "Trouve un Évangile dans la langue d'un voisin, en papier ou à écouter."
+  "Lis Bukhari 4986 et 4987 dans la rubrique Islam, dans l'ordre.",
+  "Lis Muslim 1452, puis Coran 15:9. Écris la question que tu poserais.",
+  "Lis Jean 1:1-18 lentement, à voix haute.",
+  "Explique à un ami, en une minute, ce que veut dire « abroger »."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya à partir des textes musulmans (Coran, hadiths, biographie de Mahomet), citations vérifiées, à relire par un pasteur.",
