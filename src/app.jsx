@@ -51,7 +51,7 @@ import { RECUEILS } from './ecrans/islam/donnees.js';
 import { Admin } from './ecrans/Admin.jsx';
 import { Equilibre, Rappels } from './ecrans/Equilibre.jsx';
 import { Formation } from './ecrans/grandir/Formation.jsx';
-import { EcranDiscret, BoutonDiscret } from './composants/EcranDiscret.jsx';
+import { EcranDiscret, BoutonDiscret, SuiteDiscret } from './composants/EcranDiscret.jsx';
 import { VersCarnetBilan, AccompagnerMenu, EspaceConverti, MesDisciples, AvantRencontre, Envoye } from './ecrans/accompagner/Parcours.jsx';
 import { pasDe } from './ecrans/accompagner/Accompagner.jsx';
 import { lienDisciple } from './donnees/suivi.js';
@@ -249,6 +249,7 @@ export function App() {
       <BasculeFicheBible />
       <FenetreMiseAJour />
       <BoutonDiscret />
+      <SuiteDiscret />
       <EcranDiscret />
     </div>
   );

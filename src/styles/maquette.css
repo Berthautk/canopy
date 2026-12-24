@@ -1461,3 +1461,16 @@ section.ac2-tete, .acn .ac2-tete, .me-profil { background: linear-gradient(120de
 .onglet[aria-current='page'] .ic-fine__fond { opacity: .5; }
 .me-garde a:has(.vig) { display: grid; justify-items: center; align-content: center; gap: 9px; padding: 8px 4px; background: var(--surface); border: 1px solid var(--bord); color: var(--titre); text-align: center; box-shadow: var(--ombre); }
 .me-garde a:has(.vig) b { position: static; padding: 0; background: none; }
+
+/* Mode discret : nouveau code et date de secours */
+.disc { position: fixed; inset: 0; z-index: 9000; display: grid; align-items: center; padding: 16px; overflow-y: auto; background: rgba(8, 14, 26, .72); }
+.disc__carte { width: 100%; max-width: 440px; margin: auto; padding: 20px 18px 10px; border-radius: 22px; background: var(--surface); border: 1px solid var(--bord); color: var(--texte); }
+.disc__carte h2 { margin: 0 0 8px; font-family: var(--police-titre); font-size: 1.25rem; color: var(--titre); }
+.disc__carte > p { margin: 0 0 12px; line-height: 1.45; }
+.disc-form { display: grid; gap: 8px; margin-top: 8px; }
+.disc-form .champ { font-size: 1.15rem; letter-spacing: .08em; }
+.disc__aide { margin: 0 0 4px; font-size: .92rem; line-height: 1.45; color: var(--texte); }
+.disc__erreur { margin: 4px 0; padding: 10px 12px; border-radius: 12px; background: rgba(200, 60, 40, .12); color: var(--titre); font-weight: 600; line-height: 1.4; }
+.disc__lien { display: block; justify-self: center; margin: 2px auto; min-height: 44px; padding: 0 14px; border: 0; background: none; color: var(--accent-texte); font: 600 .95rem var(--police-titre); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.disc__choix { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.disc__choix .bouton { padding-inline: 8px; }
