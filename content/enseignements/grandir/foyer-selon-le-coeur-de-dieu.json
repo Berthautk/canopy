@@ -1,25 +1,25 @@
 {
   "id": "enseignement-foyer-selon-le-coeur-de-dieu",
-  "titre": "Le foyer selon le cœur de Dieu : le rôle du mari et de la femme",
+  "titre": "Le jour où le vin a manqué",
   "serie": "Grandir",
   "theme": "Famille",
   "auteur": "Yeshaya",
-  "resume": "Le plan de Dieu pour le foyer, le rôle du mari et celui de la femme, ce qu'ils font ensemble, et comment vivre tout cela chez nous, en Afrique : belle-famille, dot, argent, violence, enfant qui tarde, fidélité.",
-  "decision": "Je décide de bâtir mon foyer sur la Parole de Dieu, et non sur la coutume ou l'orgueil.",
+  "resume": "À Cana, en pleine fête, les vases sont vides. Dans beaucoup de foyers aussi, un jour, la joie manque. Le plan de Dieu pour le mari et la femme, et douze situations de chez nous.",
+  "decision": "J'invite Jésus dans ma maison, et je commence par changer ce qui dépend de moi.",
   "image": "/assets/famille-quotidien/mariage.webp",
   "verset_de_base": "Ps 127:1",
-  "lecture_minutes": 45,
+  "lecture_minutes": 38,
   "objectifs": [
     "Comprendre le plan de Dieu pour le mariage depuis le commencement.",
-    "Connaître le rôle du mari selon le modèle de Jésus.",
-    "Connaître le rôle de la femme qui bâtit sa maison.",
-    "Vivre ce plan dans les réalités africaines d'aujourd'hui."
+    "Voir ce que veut dire être mari à la manière de Jésus.",
+    "Comprendre le respect et la soumission sans les confondre avec la peur.",
+    "Vivre ce plan dans nos réalités : famille, dot, argent, violence, enfant qui tarde."
   ],
-  "introduction": "Beaucoup de chrétiens aiment Dieu, vont à l'église, prient… et pourtant, à la maison, il y a des cris, des silences, des larmes. Pourquoi ?\n\nSouvent, c'est parce que nous construisons notre foyer avec le modèle que nous avons vu chez nos parents, au village, au quartier ou dans les films. Mais ce modèle n'est pas toujours celui de Dieu. Jésus l'a dit clairement quand on lui a posé une question sur le mariage : « au commencement, il n'en était pas ainsi » (Matthieu 19:8).\n\nJésus nous ramène donc au commencement. C'est ce que nous allons faire : retourner au plan de départ de Dieu, puis voir comment le vivre ici, avec nos familles, nos coutumes, nos difficultés d'argent et la pression des gens.",
+  "introduction": "À Cana, un village de Galilée, on fête un mariage. Marie est là. Jésus est invité, avec ses disciples.\n\nPuis le vin manque. Dans un village où tout le monde se connaît, c'est une honte pour la famille. Marie le dit à Jésus : « Ils n'ont plus de vin » (Jean 2:3). Ensuite, elle se tourne vers les serviteurs : « Faites ce qu'il vous dira » (Jean 2:5).\n\nIl y a là six grands vases de pierre. Jésus demande de les remplir d'eau. Les serviteurs obéissent, ils puisent, et l'eau est devenue du vin. Le chef du repas le goûte, et il s'étonne : le meilleur arrive à la fin.\n\nDans beaucoup de foyers aussi, un jour, le vin manque. C'est la joie qui s'en va, ou la tendresse, ou la patience, ou l'argent. On sourit devant les invités, et on pleure dans la cuisine.\n\nCette leçon ne te demande pas de faire semblant. Elle te demande ce que Marie a demandé aux serviteurs : inviter Jésus chez toi, puis faire ce qu'il dit.",
   "sections": [
     {
       "numero": "1",
-      "titre": "Au commencement : le plan de Dieu pour le foyer",
+      "titre": "Au commencement, une seule maison",
       "references": [
         "Genèse 1:27",
         "Genèse 2:18",
@@ -27,645 +27,501 @@
       ],
       "blocs": [
         {
-          "sous_titre": "a) C'est Dieu qui a inventé le mariage"
+          "texte": "Un jour, des pharisiens posent à Jésus une question sur le divorce. Il les ramène au premier couple : « au commencement, il n'en était pas ainsi » (Matthieu 19:8). Pour réparer un foyer, il faut revenir au plan de celui qui l'a inventé."
         },
         {
-          "texte": "Le premier mariage n'a pas été fait par un chef de village, ni par un maire, ni même par un pasteur. C'est Dieu lui-même qui a pris la femme et l'a amenée à l'homme (Genèse 2:22). Le mariage n'est pas d'abord une affaire de familles, de dot ou de fête. C'est l'idée de Dieu. Et celui qui a inventé une chose sait mieux que tout le monde comment elle marche."
+          "verset": "Gn 1:27"
         },
         {
-          "sous_titre": "Révélation"
+          "texte": "L'homme et la femme portent tous les deux l'image de Dieu. La femme n'est pas une moitié de personne, et on ne l'achète pas. Pierre dit aux maris que leur femme doit « hériter avec vous de la grâce de la vie » (1 Pierre 3:7)."
         },
         {
-          "texte": "Quand ton téléphone tombe en panne, tu ne l'amènes pas chez le menuisier. Tu cherches celui qui connaît la machine. Quand ton foyer est en panne, ne demande pas d'abord conseil au bar, à la voisine ou au marabout. Va vers Celui qui a fabriqué le mariage : Dieu, et sa Parole."
+          "sous_titre": "Une aide qui vient au secours"
         },
         {
-          "sous_titre": "b) L'homme et la femme ont la même valeur"
+          "texte": "Pour la première fois, dans un monde où tout était bon, Dieu dit que quelque chose n'est pas bon : l'homme est seul."
         },
         {
-          "verset": "Genèse 1:27"
+          "verset": "Gn 2:18"
         },
         {
-          "texte": "Les deux portent l'image de Dieu. La femme n'est pas une moitié de personne. Elle n'est pas un objet qu'on achète avec la dot. L'homme n'est pas un roi qu'on sert à genoux. Devant Dieu, ils ont la même valeur, le même salut, le même accès à la prière. Pierre dit que la femme doit « hériter avec vous de la grâce de la vie » (1 Pierre 3:7)."
+          "texte": "Le mot « aide » fait parfois penser à une servante. Mais en hébreu, c'est le mot « ézer ». La Bible l'emploie surtout pour Dieu, quand il vient sauver son peuple. Une aide apporte une force qui manquait."
         },
         {
-          "texte": "Mais même valeur ne veut pas dire même travail. Dans un corps, la main et le pied sont aussi importants l'un que l'autre, mais ils ne font pas la même chose. Dieu a donné au mari et à la femme des missions différentes, qui vont ensemble comme les deux mains qui se lavent."
+          "texte": "Dieu prend la femme du côté de l'homme. Il y a trois cents ans, le pasteur anglais Matthew Henry l'expliquait ainsi : elle n'a pas été prise de sa tête, pour le dominer, ni de ses pieds, pour être piétinée. Elle a été prise de son côté, pour être son égale, sous son bras, pour être protégée, et près de son cœur, pour être aimée."
         },
         {
-          "sous_titre": "c) « Une aide semblable à lui »"
+          "sous_titre": "Quitter, s'attacher, devenir un"
         },
         {
-          "verset": "Genèse 2:18"
+          "verset": "Gn 2:24"
         },
         {
-          "texte": "Tout ce que Dieu avait créé était « bon ». Pour la première fois, Dieu dit : « ce n'est pas bon ». L'homme avait un jardin, un travail, des animaux, et même la présence de Dieu… mais il était seul. Dieu a vu ce manque et il a créé la femme."
+          "texte": "Quitter : une nouvelle famille commence. S'attacher : on ne garde pas une porte de sortie. Devenir une seule chair : on partage tout, le corps, l'argent, les projets et les soucis."
         },
         {
-          "sous_titre": "Révélation"
-        },
-        {
-          "texte": "Le mot hébreu traduit par « aide » est ézer. Dans l'Ancien Testament, ce mot n'est pas utilisé pour une servante. Il est surtout utilisé pour Dieu lui-même quand il vient secourir son peuple : « Le secours me vient de l'Éternel, qui a fait les cieux et la terre » (Psaume 121:2). Être « aide », ce n'est donc pas être petite. C'est apporter la force qui manque. Et « semblable à lui » veut dire « qui est en face de lui », « qui lui correspond ». Ni au-dessus, ni en dessous : en face, comme deux personnes qui se regardent dans les yeux."
-        },
-        {
-          "sous_titre": "d) Prise du côté de l'homme"
-        },
-        {
-          "texte": "Dieu n'a pas pris la femme dans la terre comme l'homme. Il l'a prise du côté de l'homme (Genèse 2:21-22). Des prédicateurs d'autrefois l'ont dit ainsi : elle n'a pas été prise de sa tête pour être son chef, ni de ses pieds pour être piétinée, mais de son côté pour être son égale, sous son bras pour être protégée, et près de son cœur pour être aimée."
-        },
-        {
-          "texte": "Quand Adam l'a vue, il a crié de joie : « Voici cette fois celle qui est os de mes os et chair de ma chair! » (Genèse 2:23). Le premier mari de l'histoire a commencé par admirer sa femme. Mari, quand as-tu admiré ta femme pour la dernière fois ?"
-        },
-        {
-          "sous_titre": "e) Quitter, s'attacher, devenir une seule chair"
-        },
-        {
-          "verset": "Genèse 2:24"
-        },
-        {
-          "texte": "Dans ce verset, il y a trois étapes :"
-        },
-        {
-          "texte": "• Quitter : une nouvelle famille commence. Le mari et la femme ne sont plus d'abord « l'enfant de papa » ou « l'enfant de maman »."
-        },
-        {
-          "texte": "• S'attacher : comme de la colle. On ne garde pas une porte de sortie ouverte."
-        },
-        {
-          "texte": "• Une seule chair : on partage tout, le corps, l'argent, les projets, les problèmes."
-        },
-        {
-          "texte": "Et la Bible ajoute : « L'homme et sa femme étaient tous deux nus, et ils n'en avaient point honte » (Genèse 2:25). Au début, il n'y avait rien de caché entre eux. Pas de téléphone avec mot de passe secret, pas d'argent caché, pas de mensonge."
+          "texte": "La Bible ajoute qu'ils étaient nus et qu'ils « n'en avaient point honte » (Genèse 2:25). Entre eux, rien n'était caché."
         }
-      ]
+      ],
+      "image": "/assets/paysages/champ-de-fleurs.webp"
     },
     {
       "numero": "2",
-      "titre": "Ce qui a cassé le foyer, et comment Jésus le répare",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "Dans Genèse 3, le péché entre dans le monde, et la première chose qu'il attaque, c'est le couple."
-        },
-        {
-          "sous_titre": "Révélation"
-        },
-        {
-          "texte": "Regarde bien Genèse 3:6 : la femme « en donna aussi à son mari, qui était auprès d'elle, et il en mangea ». Adam était là, à côté ! Il a vu, il a entendu le serpent, et il n'a rien dit. Le premier problème du foyer n'a pas été seulement la désobéissance de la femme, mais aussi le silence de l'homme. Beaucoup de maris aujourd'hui sont présents dans la maison, mais absents dans la direction spirituelle."
-        },
-        {
-          "texte": "Ensuite, quand Dieu demande des comptes, Adam accuse : « La femme que tu as mise auprès de moi m'a donné de l'arbre, et j'en ai mangé » (Genèse 3:12). Le péché a apporté l'accusation : « c'est ta faute ». Depuis ce jour, combien de foyers vivent dans ce jeu : l'un accuse, l'autre se défend."
-        },
-        {
-          "texte": "Dieu annonce alors à la femme : « tes désirs se porteront vers ton mari, mais il dominera sur toi » (Genèse 3:16). Attention : ce n'est pas un ordre de Dieu, c'est la description de ce que le péché va produire. La domination, la brutalité, le mépris, la bagarre entre l'homme et la femme sont des fruits du péché, pas le plan de Dieu."
-        },
-        {
-          "texte": "La bonne nouvelle : Jésus est venu réparer ce que le péché a cassé. En Christ, le mari ne domine plus, il sert. La femme ne lutte plus pour la place, elle fait confiance. Le foyer chrétien, c'est un foyer qui revient au commencement, grâce à Jésus."
-        },
-        {
-          "sous_titre": "Une histoire de chez nous"
-        },
-        {
-          "texte": "À Cana, il y avait un mariage. En pleine fête, le vin a manqué. Quelle honte pour la famille ! Mais Jésus était invité. Marie a dit aux serviteurs : « Faites ce qu'il vous dira » (Jean 2:5). Ils ont obéi, et l'eau est devenue un vin meilleur que le premier."
-        },
-        {
-          "texte": "Dans beaucoup de foyers, « le vin » finit : la joie, la tendresse, l'argent, la patience. Le secret n'est pas de cacher le problème, mais d'inviter Jésus dans le foyer et de faire ce qu'il dit."
-        }
-      ]
-    },
-    {
-      "numero": "3",
-      "titre": "Le mariage : une image de Jésus et de l'Église",
+      "titre": "Il était là, et il n'a rien dit",
       "references": [
-        "Éphésiens 5:31-32"
+        "Genèse 3:12"
       ],
       "blocs": [
         {
-          "verset": "Éphésiens 5:31-32"
+          "texte": "Le premier endroit que le péché attaque, c'est le couple. Le serpent parle à Ève. Elle mange, puis « elle en donna aussi à son mari, qui était auprès d'elle » (Genèse 3:6)."
         },
         {
-          "texte": "Voici peut-être la plus grande révélation sur le mariage : Dieu l'a créé pour être un tableau vivant de l'Évangile. Le mari représente Jésus qui aime l'Église au point de mourir pour elle. La femme représente l'Église qui répond à cet amour avec confiance et joie."
+          "texte": "Relis ces derniers mots. Adam était à côté d'elle. La Bible ne rapporte pas une seule parole de lui à ce moment-là. Des maris ressemblent encore à Adam : ils sont dans la maison, et ils se taisent quand il faudrait parler, prier ou protéger."
         },
         {
-          "texte": "Cela veut dire que ton foyer prêche. Tes voisins ne lisent peut-être pas la Bible, mais ils lisent ta maison. Quand ils voient un mari qui respecte sa femme et une femme qui honore son mari, ils voient Jésus. Quand ils entendent des cris toutes les nuits, ils se disent : « Leur Jésus ne change rien. »"
+          "texte": "Quand Dieu demande des comptes, Adam trouve sa voix, et c'est pour accuser."
         },
         {
-          "texte": "Et avant de parler du mari et de la femme, Paul donne une règle pour les deux : « Soumettez-vous les uns aux autres dans la crainte de Christ » (Éphésiens 5:21). Dans un foyer chrétien, personne ne cherche à gagner. Chacun se baisse devant Jésus."
+          "verset": "Gn 3:12"
+        },
+        {
+          "texte": "« C'est ta faute. » Beaucoup de couples jouent encore cette scène chaque semaine."
+        },
+        {
+          "texte": "Dieu annonce ensuite à la femme : « il dominera sur toi » (Genèse 3:16). Ce n'est pas un ordre donné à l'homme. Dieu décrit ce que le péché va abîmer. La domination, le mépris et les coups font partie de la chute, pas du jardin."
+        },
+        {
+          "texte": "Jésus est venu réparer cela. Avec lui, un mari peut apprendre à servir, et une femme peut apprendre à faire confiance sans avoir peur. Un foyer chrétien, c'est un foyer sur le chemin du retour."
+        },
+        {
+          "texte": "Et si ton couple commence par une accusation, essaie ceci ce soir. Dis d'abord ta propre faute, sans ajouter « mais toi ». Une seule phrase suffit pour changer la suite de la conversation."
         }
-      ]
+      ],
+      "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
+    },
+    {
+      "numero": "3",
+      "titre": "Le tableau que les voisins regardent",
+      "references": [
+        "Éphésiens 5:32"
+      ],
+      "blocs": [
+        {
+          "texte": "Pourquoi Dieu a-t-il voulu le mariage ? Paul donne une réponse étonnante. Il cite la Genèse, puis il ajoute :"
+        },
+        {
+          "verset": "Ép 5:32"
+        },
+        {
+          "texte": "Le mariage est comme un tableau. Le mari y peint quelque chose de Jésus, qui a donné sa vie pour l'Église. La femme y peint quelque chose de l'Église, qui répond à cet amour par la confiance."
+        },
+        {
+          "texte": "Tes voisins ne lisent peut-être pas la Bible. Mais ils entendent ta maison à travers le mur. Quand un homme parle à sa femme avec respect, et quand une femme honore son mari, ils voient une page de l'Évangile."
+        },
+        {
+          "texte": "Avant de parler à chacun, Paul écrit pour les deux : « vous soumettant les uns aux autres dans la crainte de Christ » (Éphésiens 5:21). Dans ce foyer, on ne cherche pas qui a gagné. Tous les deux se baissent devant Jésus."
+        },
+        {
+          "texte": "Tu n'es pas marié ? Tu n'es pas en retard, et tu n'es pas incomplet. Jésus ne s'est pas marié, et Paul vivait seul. Cette leçon t'aidera à choisir avec sagesse, et à mieux prier pour les couples que tu aimes."
+        }
+      ],
+      "image": "/assets/eglise/facade-eglise.webp"
     },
     {
       "numero": "4",
-      "titre": "Le rôle du mari : être chef comme Jésus",
+      "titre": "Le chef qui prend la bassine",
       "references": [
         "Éphésiens 5:23",
         "Éphésiens 5:25",
         "Josué 24:15",
-        "Genèse 2:15",
         "1 Pierre 3:7"
       ],
       "blocs": [
         {
-          "verset": "Éphésiens 5:23"
+          "verset": "Ép 5:23"
         },
         {
-          "texte": "Beaucoup d'hommes aiment ce verset. Mais ils oublient les mots « comme Christ ». Comment Jésus a-t-il été chef ? Il dit : « le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs » (Marc 10:45). Le soir où il a montré qu'il était le Maître, il a pris un linge et une cuvette, et il a lavé les pieds de ses disciples (Jean 13:4-5)."
+          "texte": "Des hommes connaissent la première moitié de ce verset par cœur. Il faut lire la suite : « comme Christ ». Comment Jésus a-t-il été chef ? Le dernier soir, il a pris un linge et un bassin, et il a lavé des pieds sales (Jean 13:4-5)."
         },
         {
-          "sous_titre": "Révélation"
+          "texte": "Être chef comme lui, ce n'est pas être servi le premier. C'est être le premier à servir, le premier à prier, le premier à demander pardon. C'est aussi répondre de sa maison devant Dieu. Dans le jardin, « l'Éternel Dieu appela l'homme » (Genèse 3:9)."
         },
         {
-          "texte": "Dans la Bible, être chef ne veut pas dire « être servi le premier ». Cela veut dire être le premier à servir, le premier à se sacrifier, le premier à prier, le premier à demander pardon, et le premier responsable devant Dieu de ce qui se passe dans la maison. Dieu n'a pas demandé à Ève « Où es-tu ? », il a appelé Adam (Genèse 3:9)."
+          "sous_titre": "Aimer jusqu'à se donner"
         },
         {
-          "sous_titre": "Mission 1 : aimer comme Jésus aime"
+          "verset": "Ép 5:25"
         },
         {
-          "verset": "Éphésiens 5:25"
+          "texte": "Paul n'écrit pas : « Maris, commandez vos femmes. » Il parle de les aimer, et il le répète trois fois dans ce passage (Éphésiens 5:25, 28 et 33). Et la mesure est haute : Jésus s'est livré."
         },
         {
-          "texte": "Remarque bien : la Bible ne dit nulle part « maris, commandez vos femmes ». Elle dit trois fois dans Éphésiens 5 : « aimez ». L'amour de Jésus ne se contente pas de belles paroles. Il donne, il protège, il pardonne, il fait grandir. Paul ajoute : « Celui qui aime sa femme s'aime lui-même » (Éphésiens 5:28). Quand tu blesses ta femme, tu te blesses toi-même, car vous êtes une seule chair."
+          "texte": "Cet amour se voit dans de petites choses. Tu l'appelles pour savoir si elle est bien arrivée. Tu la remercies pour le repas. Tu poses le téléphone quand elle te parle."
         },
         {
-          "texte": "Aimer, c'est aussi des gestes simples : appeler pour demander si elle est bien rentrée, lui dire merci pour le repas, la complimenter devant les autres, se souvenir de son anniversaire, l'écouter sans regarder le téléphone."
+          "sous_titre": "Conduire la maison vers Dieu"
         },
         {
-          "sous_titre": "Mission 2 : être le prêtre de sa maison"
+          "verset": "Jos 24:15"
         },
         {
-          "verset": "Josué 24:15"
+          "texte": "Un mari peut réunir sa famille, lire quelques versets et prier simplement. Il n'a pas besoin de savoir prêcher. Dix minutes, chaque semaine d'abord, et chaque jour ensuite, valent mieux qu'un grand projet qui ne commence jamais."
         },
         {
-          "texte": "Le mari doit conduire sa famille vers Dieu : organiser le culte de famille, prier avec sa femme, enseigner la Parole aux enfants (Deutéronome 6:6-7). Dans beaucoup de nos églises, ce sont les femmes et les enfants qui remplissent les bancs pendant que les hommes restent à la maison ou au bar. Homme de Dieu, ta place n'est pas derrière ta femme dans les choses de Dieu. Ta place est devant, pour montrer le chemin."
+          "sous_titre": "Travailler et protéger"
         },
         {
-          "sous_titre": "Mission 3 : travailler et protéger"
+          "texte": "Avant de donner une femme à Adam, Dieu lui confie un jardin à cultiver et à garder (Genèse 2:15). La Bible est sévère pour l'homme qui peut nourrir les siens et qui refuse de le faire (1 Timothée 5:8). Elle n'accuse pas celui qui cherche du travail et n'en trouve pas. Garder, c'est aussi défendre sa femme contre les moqueries, même quand elles viennent de sa propre famille."
         },
         {
-          "verset": "Genèse 2:15"
+          "sous_titre": "Honorer, pour que la prière passe"
         },
         {
-          "texte": "Avant même de recevoir une femme, Adam a reçu un travail. Un homme qui veut se marier doit être prêt à travailler. La Bible est très dure avec le paresseux : « Si quelqu'un n'a pas soin des siens, et principalement de ceux de sa famille, il a renié la foi, et il est pire qu'un infidèle » (1 Timothée 5:8). Même si la femme travaille et gagne de l'argent, le mari garde la première responsabilité des besoins de la maison."
+          "verset": "1 P 3:7"
         },
         {
-          "texte": "« Garder » veut dire protéger : protéger sa femme contre les attaques, les moqueries, les mauvaises paroles, et même contre sa propre famille quand elle la maltraite."
-        },
-        {
-          "sous_titre": "Mission 4 : honorer sa femme pour que ses prières passent"
-        },
-        {
-          "verset": "1 Pierre 3:7"
-        },
-        {
-          "sous_titre": "Révélation"
-        },
-        {
-          "texte": "Ce verset est très sérieux. La manière dont un homme traite sa femme touche directement sa vie de prière. Un homme peut jeûner, prier longtemps, crier dans les veillées… mais s'il méprise, frappe ou abandonne sa femme, ses prières rencontrent un obstacle. Avant de dire « Dieu ne m'écoute pas », regarde comment tu traites la femme qui dort à côté de toi."
-        },
-        {
-          "texte": "Et encore : « Maris, aimez vos femmes, et ne vous aigrissez pas contre elles » (Colossiens 3:19). Pas de paroles dures, pas de colère qui dure des jours, pas de punition par le silence."
-        },
-        {
-          "sous_titre": "Une histoire de chez nous"
-        },
-        {
-          "texte": "Martin est diacre. À l'église, tout le monde l'admire : il prie fort, il donne bien. Mais à la maison, il parle à sa femme comme à une domestique. Il ne lui dit jamais merci. Quand elle est malade, il dit : « Tu fais exprès. » Un jour, au culte, il entend 1 Pierre 3:7. Il rentre, s'assied avec sa femme et lui demande pardon. Elle pleure. Ce soir-là, pour la première fois depuis des années, ils prient ensemble. Plus tard, Martin témoignera : « Je cherchais la percée dans les veillées. Elle était dans ma chambre. »"
-        },
-        {
-          "sous_titre": "À faire chez nous"
-        },
-        {
-          "texte": "• Mari, prie une fois par jour avec ta femme, même cinq minutes."
-        },
-        {
-          "texte": "• Dis-lui chaque jour une parole qui la valorise."
-        },
-        {
-          "texte": "• Fais au moins un geste de service par semaine à la maison (garder les enfants, faire une course, aider pour l'eau, ranger)."
-        },
-        {
-          "texte": "• Ne la critique jamais devant tes parents, tes amis ou vos enfants."
+          "texte": "Ce verset fait réfléchir. Un homme peut jeûner et chanter fort à l'église. S'il méprise sa femme à la maison, sa prière rencontre un obstacle. Avant de dire que Dieu n'écoute pas, demande à ta femme comment elle vit à côté de toi. Puis écoute sa réponse jusqu'au bout."
         }
-      ]
+      ],
+      "image": "/assets/famille-quotidien/couple-en-priere.webp"
     },
     {
       "numero": "5",
-      "titre": "Le rôle de la femme : bâtir la maison",
+      "titre": "Celle qui bâtit",
       "references": [
         "Proverbes 14:1",
         "Éphésiens 5:22",
         "Éphésiens 5:33",
-        "1 Pierre 3:3-4",
-        "Proverbes 31:10-11"
+        "Proverbes 31:26"
       ],
       "blocs": [
         {
-          "verset": "Proverbes 14:1"
+          "verset": "Pr 14:1"
         },
         {
-          "texte": "La femme a reçu un grand pouvoir : elle peut construire sa maison ou la détruire. Pas avec des briques, mais avec ses paroles, son attitude, sa prière, son travail. Une maison peut être belle dehors et détruite dedans."
+          "texte": "Une femme peut bâtir une maison sans poser une seule brique. Elle bâtit avec ses paroles, avec son travail, avec sa prière. Ce pouvoir est grand. Il peut aussi démolir."
         },
         {
-          "sous_titre": "Mission 1 : la soumission, une confiance donnée librement"
+          "sous_titre": "Le mot qui fait peur"
         },
         {
-          "verset": "Éphésiens 5:22"
+          "verset": "Ép 5:22"
         },
         {
-          "texte": "Ce mot fait peur à beaucoup de femmes, parce qu'il a été mal utilisé. Regardons ce que la Bible dit vraiment :"
+          "texte": "Ce verset a souvent servi d'excuse à des hommes durs. Regardons ce qu'il dit, et ce qu'il ne dit pas."
         },
         {
-          "texte": "• C'est la femme qui choisit de se soumettre, « comme au Seigneur ». La Bible ne dit jamais au mari : « Soumets ta femme. » La soumission n'est pas un droit que l'homme arrache par la force ou par le bâton."
+          "texte": "Paul parle à la femme, et non au mari. Il ne dit jamais à l'homme : « Soumets ta femme. » La soumission est une confiance donnée. Personne n'a le droit de l'arracher."
         },
         {
-          "texte": "• Ce n'est pas l'esclavage. La femme garde sa voix, son intelligence, ses idées. Elle peut et doit donner son avis."
+          "texte": "Se soumettre, ce n'est pas se taire. Une femme garde son avis, son intelligence et sa voix. Ce n'est pas obéir au péché : Saphira a suivi son mari dans le mensonge, et cela ne l'a pas sauvée (Actes 5:1-10). Et ce n'est pas accepter les coups. Jamais."
         },
         {
-          "texte": "• Ce n'est pas obéir au péché. Saphira a suivi son mari dans le mensonge, et elle est morte avec lui (Actes 5:1-10). Quand le mari demande ce que Dieu interdit, la femme obéit d'abord à Dieu."
+          "texte": "C'est encourager son mari quand il prend ses responsabilités, et marcher avec lui au lieu de lutter pour sa place."
         },
         {
-          "texte": "• Ce n'est pas accepter la violence. Se soumettre ne veut pas dire se laisser frapper."
+          "sous_titre": "Le respect"
         },
         {
-          "texte": "• C'est faire confiance à la direction de son mari, l'encourager à prendre ses responsabilités, ne pas lutter pour prendre sa place."
+          "verset": "Ép 5:33"
         },
         {
-          "sous_titre": "Une histoire de chez nous"
+          "texte": "Paul demande au mari d'aimer, et à la femme de respecter. Bien sûr, chacun a besoin des deux. Mais un homme que l'on humilie devant ses enfants se ferme. Une femme que l'on n'aime plus se dessèche."
         },
         {
-          "texte": "Abigaïl avait un mari dur et méchant, Nabal. Quand Nabal a insulté David et mis toute la maison en danger, Abigaïl n'a pas crié, ni insulté son mari devant les serviteurs. Elle a agi avec sagesse, elle est allée vers David avec humilité et elle a sauvé toute sa famille (1 Samuel 25). La Bible dit qu'elle était « une femme de bon sens ». Une femme peut être soumise et en même temps très sage et courageuse."
+          "texte": "Respecter, c'est refuser de raconter ses défauts à ses amies ou dans un groupe WhatsApp. C'est dire non sans mépriser. « Une réponse douce calme la fureur » (Proverbes 15:1)."
         },
         {
-          "sous_titre": "Mission 2 : respecter son mari"
+          "sous_titre": "Une femme debout"
         },
         {
-          "verset": "Éphésiens 5:33"
+          "texte": "Le livre des Proverbes se termine par le portrait d'une femme forte. Elle achète un champ, elle plante une vigne, elle fabrique et elle vend, elle aide les pauvres. Et quand elle parle, on apprend quelque chose."
         },
         {
-          "sous_titre": "Révélation"
+          "verset": "Pr 31:26"
         },
         {
-          "texte": "Regarde la sagesse de Dieu : au mari, il dit « aime » ; à la femme, il dit « respecte ». Pourquoi ? Parce que Dieu donne à chacun l'ordre de donner ce dont l'autre a le plus besoin. La femme a profondément besoin de se sentir aimée. L'homme a profondément besoin de se sentir respecté. Un homme qu'on humilie se ferme, se tait ou va chercher le respect ailleurs."
-        },
-        {
-          "texte": "Respecter, c'est ne pas parler mal de son mari devant les enfants, la belle-famille, les copines ou dans les groupes WhatsApp. C'est le remercier pour ses efforts, même petits. C'est parler calmement, même quand on a raison : « Une réponse douce calme la fureur, mais une parole dure excite la colère » (Proverbes 15:1). Et la Bible avertit : « Mieux vaut habiter à l'angle d'un toit, que de partager la demeure d'une femme querelleuse » (Proverbes 21:9)."
-        },
-        {
-          "sous_titre": "Mission 3 : la vraie beauté"
-        },
-        {
-          "verset": "1 Pierre 3:3-4"
-        },
-        {
-          "texte": "Pierre ne dit pas que la femme ne doit pas être belle. Il montre une beauté plus grande, qui ne passe pas avec l'âge : un cœur doux et calme. Les mèches et le pagne neuf font plaisir pour un jour. Un cœur paisible fait plaisir toute une vie."
-        },
-        {
-          "sous_titre": "Mission 4 : être une femme forte et travailleuse"
-        },
-        {
-          "verset": "Proverbes 31:10-11"
-        },
-        {
-          "texte": "La femme de Proverbes 31 n'est pas une femme faible, assise à attendre. Elle se lève tôt, elle nourrit sa famille, elle achète un champ, elle plante une vigne, elle fabrique et elle vend, elle aide les pauvres, et elle parle avec sagesse : « Elle ouvre la bouche avec sagesse, et des instructions aimables sont sur sa langue » (Proverbes 31:26). Elle ressemble à beaucoup de nos mamans du marché qui font vivre des familles entières."
-        },
-        {
-          "texte": "Et voici sa récompense : « Ses fils se lèvent, et la disent heureuse; son mari se lève, et lui donne des louanges » (Proverbes 31:28). Son secret : « la femme qui craint l'Éternel est celle qui sera louée » (Proverbes 31:30)."
-        },
-        {
-          "sous_titre": "À faire chez nous"
-        },
-        {
-          "texte": "• Femme, remercie ton mari pour un effort précis chaque semaine."
-        },
-        {
-          "texte": "• Prie pour lui chaque jour en citant son nom et son travail."
-        },
-        {
-          "texte": "• Quand tu n'es pas d'accord, parle-lui calmement, seule à seul, et non devant les autres."
-        },
-        {
-          "texte": "• Ne fais pas de ta mère, de ta sœur ou de tes copines les juges de ton couple."
+          "texte": "Elle n'est pas belle parce qu'elle est parfaite. Son secret tient en peu de mots : elle « craint l'Éternel » (Proverbes 31:30), c'est-à-dire qu'elle le respecte et l'aime plus que tout."
         }
-      ]
+      ],
+      "image": "/assets/famille-quotidien/mere-aide-aux-devoirs.webp"
     },
     {
       "numero": "6",
-      "titre": "Ce que le mari et la femme font ensemble",
+      "titre": "La corde à trois fils",
       "references": [
-        "Matthieu 19:6",
-        "Jacques 1:19",
-        "Colossiens 3:13",
-        "Hébreux 13:4",
-        "Éphésiens 6:4",
-        "Ecclésiaste 4:12"
+        "Ecclésiaste 4:12",
+        "Colossiens 3:13"
       ],
       "blocs": [
         {
-          "sous_titre": "a) Être un : « nous » plutôt que « moi »"
+          "verset": "Ec 4:12"
         },
         {
-          "verset": "Matthieu 19:6"
+          "texte": "Pour faire une corde, on tresse des fils. Dans un couple, il y a lui, il y a elle, et il y a Dieu. Voici ce que l'on tresse à deux."
         },
         {
-          "texte": "Dans un foyer chrétien, on arrête de dire « mon argent », « ta famille », « mes enfants de mon premier lit », « mes affaires ». On dit « notre argent », « nos familles », « nos enfants », « nos projets »."
+          "sous_titre": "Parler avant la nuit"
         },
         {
-          "sous_titre": "b) Parler et s'écouter"
+          "texte": "Des foyers meurent sans une seule grande dispute. Ils meurent de silence. Lui rentre tard et ne dit rien. Elle ferme son visage pendant trois jours. Paul donne une limite : « que le soleil ne se couche pas sur votre colère » (Éphésiens 4:26)."
         },
         {
-          "verset": "Jacques 1:19"
+          "texte": "Tout ne se règle pas en un soir. Mais on peut dire : « Je suis encore blessé, et je t'aime. On en reparle demain à sept heures. » Puis on en reparle vraiment."
         },
         {
-          "texte": "Beaucoup de foyers meurent non pas d'un grand drame, mais du silence : l'homme rentre tard et ne dit rien, la femme boude pendant trois jours. Prenez chaque semaine un moment pour parler : ce qui va, ce qui ne va pas, les projets, les peurs. Et quand il y a colère : « que le soleil ne se couche pas sur votre colère » (Éphésiens 4:26). Ne dormez pas fâchés."
+          "sous_titre": "Se pardonner"
         },
         {
-          "sous_titre": "c) Se pardonner"
+          "verset": "Col 3:13"
         },
         {
-          "verset": "Colossiens 3:13"
+          "texte": "Deux pécheurs pardonnés vivent sous le même toit. Il y aura des fautes. Un foyer solide n'est pas un foyer sans erreur. C'est un foyer où l'on sait dire « pardon », et où l'on change ensuite."
         },
         {
-          "texte": "Deux pécheurs pardonnés vivent sous le même toit : il y aura des fautes. Le foyer qui dure n'est pas celui où personne ne fait d'erreur, mais celui où l'on sait dire « pardon » et « je te pardonne »."
+          "sous_titre": "Le corps et la fidélité"
         },
         {
-          "sous_titre": "d) L'intimité et la fidélité"
+          "texte": "Dans le mariage, l'intimité est un cadeau de Dieu. Paul en parle à égalité : ce que le mari doit à sa femme, la femme le doit aussi à son mari (1 Corinthiens 7:3-4). On ne s'en sert donc pas pour punir. Et on ne l'impose jamais, ni par la force, ni par la peur, car l'amour « ne cherche point son intérêt » (1 Corinthiens 13:5)."
         },
         {
-          "verset": "Hébreux 13:4"
+          "texte": "La fidélité commence bien avant l'adultère. Elle commence dans les yeux, dans le téléphone, et dans les conversations que l'on efface."
         },
         {
-          "texte": "L'intimité dans le couple est un cadeau de Dieu, pas une chose sale. « Fais ta joie de la femme de ta jeunesse » (Proverbes 5:18). Paul dit que le mari et la femme se doivent l'un à l'autre (1 Corinthiens 7:3-5). Refuser l'autre pour le punir ou pour obtenir de l'argent ouvre la porte à la tentation. Et la fidélité commence dans les yeux, le téléphone et les conversations."
+          "sous_titre": "Élever les enfants, et servir ensemble"
         },
         {
-          "sous_titre": "e) Élever les enfants ensemble"
+          "texte": "Aux pères, Paul écrit : « n'irritez pas vos enfants » (Éphésiens 6:4). L'éducation n'est pas le travail de la mère seule. Un enfant apprend beaucoup en regardant comment son père traite sa mère."
         },
         {
-          "verset": "Éphésiens 6:4"
-        },
-        {
-          "texte": "Le verset parle d'abord aux pères. L'éducation des enfants n'est pas seulement le travail de la maman, de l'école ou de l'école du dimanche. « Instruis l'enfant selon la voie qu'il doit suivre; et quand il sera vieux, il ne s'en détournera pas » (Proverbes 22:6). Les enfants apprennent plus en voyant comment papa traite maman qu'en écoutant les sermons."
-        },
-        {
-          "sous_titre": "f) Servir Dieu ensemble"
-        },
-        {
-          "texte": "Priscille et Aquilas étaient un couple qui servait Dieu ensemble. Ils travaillaient ensemble (ils fabriquaient des tentes), ils recevaient l'église dans leur maison, et ils ont enseigné ensemble Apollos, un grand prédicateur (Actes 18:26). Paul les appelle « mes compagnons d'œuvre en Jésus-Christ » (Romains 16:3). Un couple uni dans le service de Dieu est très fort."
-        },
-        {
-          "verset": "Ecclésiaste 4:12"
+          "texte": "Priscille et Aquilas fabriquaient des tentes. Ils recevaient l'église dans leur maison, et ils ont instruit ensemble Apollos, un homme qui parlait très bien (Actes 18:26). Un couple peut devenir une équipe au service de Dieu."
         }
-      ]
+      ],
+      "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
     },
     {
       "numero": "7",
-      "titre": "Vivre cela en Afrique : 12 situations de chez nous",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "Notre culture africaine a de grandes richesses : le respect des anciens, la solidarité, l'accueil, le sens de la famille. L'Évangile garde ces richesses et les purifie. Mais certaines pratiques vont contre le plan de Dieu. La Parole de Dieu est au-dessus de toutes les coutumes, celles de l'Afrique comme celles de l'Europe."
-        },
-        {
-          "sous_titre": "1) La belle-famille"
-        },
-        {
-          "texte": "« L'homme quittera son père et sa mère » (Genèse 2:24). Quitter ne veut pas dire abandonner ou mépriser. Il faut toujours honorer ses parents (Exode 20:12) et aider la famille. Mais les décisions du foyer se prennent dans le foyer, pas chez la tante, la belle-mère ou le grand frère."
-        },
-        {
-          "sous_titre": "Une histoire de chez nous"
-        },
-        {
-          "texte": "Après son mariage, Joseph laisse sa mère décider de tout : ce qu'on mange, qui dort à la maison, comment on dépense le salaire. Sa femme, Rachel, se sent étrangère chez elle. Un jour, le pasteur leur lit Genèse 2:24. Joseph va voir sa mère, avec respect, et lui dit : « Maman, je t'aime et je continuerai à t'aider. Mais maintenant, c'est avec ma femme que je dois décider. » Sa mère est fâchée quelques semaines, puis elle voit que son fils l'aide toujours. La paix revient dans le foyer."
-        },
-        {
-          "texte": "Belle-mère et belle-fille peuvent s'aimer vraiment. Ruth a dit à sa belle-mère Naomi : « où tu iras j'irai, où tu demeureras je demeurerai; ton peuple sera mon peuple, et ton Dieu sera mon Dieu » (Ruth 1:16). Avec la grâce de Dieu, c'est possible."
-        },
-        {
-          "sous_titre": "2) La dot"
-        },
-        {
-          "texte": "La dot peut être une belle manière d'honorer la famille de la fille et d'unir deux familles. Un chrétien peut la faire. Mais la dot n'achète pas une personne. Le mari qui dit « je t'ai payée, tu m'appartiens » a oublié l'Évangile : c'est Jésus seul qui nous a rachetés, « à un grand prix » (1 Corinthiens 6:20)."
-        },
-        {
-          "texte": "Familles chrétiennes, ne faites pas de la dot un commerce. Quand elle devient trop chère, les jeunes s'endettent, ou bien ils restent des années ensemble sans être mariés, ce qui les pousse au péché. Mieux vaut une fête simple et un foyer en paix qu'une grande fête suivie de dettes."
-        },
-        {
-          "sous_titre": "3) Le mariage coutumier, civil et religieux"
-        },
-        {
-          "texte": "Chez nous, on parle souvent de trois mariages : la dot, la mairie, l'église. Le chrétien doit respecter les lois de son pays et honorer sa famille. Mais ne laissez pas un couple vivre des années en disant « on attend d'avoir l'argent pour la grande fête ». Parlez avec votre pasteur pour régulariser votre union de manière simple et honorable devant Dieu et devant les hommes."
-        },
-        {
-          "sous_titre": "4) L'autorité, jamais la violence"
-        },
-        {
-          "texte": "Aucun verset de la Bible ne permet à un homme de frapper sa femme. Celui qui frappe sa femme frappe son propre corps (Éphésiens 5:28-29) et ferme le ciel sur ses prières (1 Pierre 3:7). Les insultes, les menaces et l'humiliation sont aussi de la violence."
-        },
-        {
-          "texte": "Quand une femme est en danger, l'Église ne doit pas seulement lui dire « prie et supporte ». Il faut la protéger, l'accompagner, et aider le couple avec des responsables mûrs. Si sa vie est menacée, il faut la mettre en sécurité, et ne pas la renvoyer chez celui qui la frappe."
-        },
-        {
-          "sous_titre": "5) Aider à la maison, ce n'est pas une honte"
-        },
-        {
-          "texte": "Dans beaucoup de nos quartiers, on se moque de l'homme qui fait la cuisine, lave les enfants ou balaie la cour. On dit qu'il est « dominé ». Pourtant, le Roi des rois a lavé des pieds. Quand la femme rentre fatiguée du champ, du marché ou du bureau, le mari qui porte le bébé, surveille les devoirs ou fait le marché ressemble à Jésus."
-        },
-        {
-          "sous_titre": "6) L'argent du foyer"
-        },
-        {
-          "texte": "Beaucoup de foyers se cassent à cause de l'argent caché : le salaire que la femme ne connaît pas, la tontine secrète, l'argent envoyé en cachette au village, le terrain acheté sans en parler. Souvenez-vous : au début, ils étaient nus et n'avaient pas honte (Genèse 2:25). Rien de caché."
-        },
-        {
-          "sous_titre": "À faire chez nous"
-        },
-        {
-          "texte": "• Asseyez-vous ensemble une fois par mois et faites le point : ce qui entre, ce qui sort."
-        },
-        {
-          "texte": "• Décidez ensemble combien vous donnez à chaque famille, à l'œuvre de Dieu, et combien vous gardez pour l'épargne et les enfants."
-        },
-        {
-          "texte": "• Si la femme gagne plus que son mari, cela ne change pas le plan de Dieu. Elle reste son aide, il reste le premier responsable. Et personne n'humilie l'autre à cause de l'argent."
-        },
-        {
-          "sous_titre": "7) Un seul homme, une seule femme"
-        },
-        {
-          "texte": "Au commencement, Dieu a uni un homme et une femme (Matthieu 19:4-6). Le « deuxième bureau », les « petites amies », les « petits amis » ne sont pas des affaires de culture : c'est une alliance trahie. « L'Éternel a été témoin entre toi et la femme de ta jeunesse, à laquelle tu es infidèle, bien qu'elle soit ta compagne et la femme de ton alliance » (Malachie 2:14)."
-        },
-        {
-          "texte": "Pour ceux qui étaient déjà polygames avant de connaître Jésus, la situation demande beaucoup de sagesse et d'amour. On ne chasse pas des femmes et des enfants dans la misère. Il faut parler avec les responsables de l'Église. Mais pour le chrétien qui est déjà marié, le chemin de Dieu est clair : une seule femme."
-        },
-        {
-          "sous_titre": "8) Quand l'enfant tarde à venir"
-        },
-        {
-          "texte": "La pression est très forte : « Où est l'enfant ? Ta femme est-elle maudite ? » On pousse l'homme à prendre une autre femme, ou on accuse la femme de sorcellerie. Regarde Elkana face à Anne, qui n'avait pas d'enfant : « Anne, pourquoi pleures-tu…? Est-ce que je ne vaux pas pour toi mieux que dix fils? » (1 Samuel 1:8)."
-        },
-        {
-          "texte": "• Le mariage n'est pas annulé quand il n'y a pas d'enfant."
-        },
-        {
-          "texte": "• Le problème peut venir de l'homme comme de la femme : allez ensemble chez le médecin."
-        },
-        {
-          "texte": "• Priez ensemble, comme Isaac a prié pour Rebecca (Genèse 25:21)."
-        },
-        {
-          "texte": "• L'adoption et l'accueil d'enfants sont aussi un chemin de bénédiction."
-        },
-        {
-          "sous_titre": "9) Pas de gris-gris pour garder son foyer"
-        },
-        {
-          "texte": "Le « médicament pour attacher le mari », les potions, les marabouts et les voyants pour « réussir son mariage » sont une abomination devant Dieu (Deutéronome 18:10-12). Ce qui garde un foyer, c'est la prière, l'amour, la fidélité et la Parole, pas les fétiches. Si tu as fait cela dans le passé, confesse-le à Dieu et brise ce lien au nom de Jésus."
-        },
-        {
-          "sous_titre": "10) La veuve et ses biens"
-        },
-        {
-          "texte": "Dans certaines familles, quand le mari meurt, on chasse la veuve, on prend la maison et les biens, et on la force parfois à épouser un frère du défunt. Dieu déteste cela : « La religion pure et sans tache, devant Dieu notre Père, consiste à visiter les orphelins et les veuves dans leurs afflictions » (Jacques 1:27)."
-        },
-        {
-          "sous_titre": "À faire chez nous"
-        },
-        {
-          "texte": "• Mari, protège ta femme de ton vivant : faites les papiers (acte de mariage, papiers des terrains et de la maison) au nom de tous les deux."
-        },
-        {
-          "texte": "• Parle clairement à ta famille de ce qui reviendra à ta femme et à tes enfants."
-        },
-        {
-          "sous_titre": "11) Les enfants d'un autre lit, les parents et les « frères » à la maison"
-        },
-        {
-          "texte": "Chez nous, la maison est souvent pleine : le petit frère, la nièce, le cousin venu chercher du travail. C'est une belle solidarité. Mais le mari et la femme doivent décider ensemble qui vient habiter chez eux, et pour combien de temps. Et les enfants d'un premier lit doivent être aimés comme les autres."
-        },
-        {
-          "sous_titre": "12) La distance : le mari en ville, la femme au village"
-        },
-        {
-          "texte": "Beaucoup de couples vivent séparés à cause du travail ou des études. La Bible avertit : ne restez pas longtemps privés l'un de l'autre, « de peur que Satan ne vous tente » (1 Corinthiens 7:5). Si vous êtes séparés, appelez-vous souvent, priez ensemble au téléphone, et cherchez le plus vite possible à vivre de nouveau ensemble."
-        }
-      ]
-    },
-    {
-      "numero": "8",
-      "titre": "Quand ton conjoint ne marche pas avec Dieu",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "Avant le mariage : la Bible dit : « Ne vous mettez pas avec les infidèles sous un joug étranger » (2 Corinthiens 6:14). Jeunes, ne vous dites pas : « Je vais l'épouser et il va changer. » Choisissez quelqu'un qui aime déjà Jésus."
-        },
-        {
-          "texte": "Si tu es déjà marié(e) à quelqu'un qui ne connaît pas Jésus, ne le quitte pas pour cette raison (1 Corinthiens 7:13). Ta vie peut le gagner : « afin que, si quelques-uns n'obéissent point à la parole, ils soient gagnés sans parole par la conduite de leurs femmes » (1 Pierre 3:1). Les longs sermons à la maison font souvent fuir. Une vie changée, douce et fidèle, fait réfléchir."
-        },
-        {
-          "sous_titre": "Une histoire de chez nous"
-        },
-        {
-          "texte": "Pendant douze ans, Esther a prié pour son mari, Pierre, qui buvait et se moquait de l'église. Elle ne lui criait pas dessus, elle ne laissait pas de tracts sur son lit. Elle priait, elle le servait avec respect, et elle restait joyeuse. Un dimanche, Pierre l'a suivie au culte « juste pour voir ». Il a dit plus tard : « Ce n'est pas un prédicateur qui m'a converti. C'est la patience de ma femme. »"
-        }
-      ]
-    },
-    {
-      "numero": "9",
-      "titre": "Engagements pratiques",
-      "references": [],
-      "blocs": [
-        {
-          "sous_titre": "Pour le mari"
-        },
-        {
-          "texte": "• Je prie avec ma femme chaque jour."
-        },
-        {
-          "texte": "• Je lui dis chaque jour une parole d'amour ou de merci."
-        },
-        {
-          "texte": "• Je l'aide concrètement à la maison."
-        },
-        {
-          "texte": "• Je ne la frappe pas, je ne l'insulte pas, je ne l'humilie pas."
-        },
-        {
-          "texte": "• Je conduis le culte de famille au moins une fois par semaine."
-        },
-        {
-          "sous_titre": "Pour la femme"
-        },
-        {
-          "texte": "• Je prie pour mon mari chaque jour, par son nom."
-        },
-        {
-          "texte": "• Je le remercie pour ses efforts."
-        },
-        {
-          "texte": "• Je ne parle pas mal de lui devant les autres."
-        },
-        {
-          "texte": "• Je lui parle calmement quand je ne suis pas d'accord."
-        },
-        {
-          "texte": "• Je bâtis ma maison par ma sagesse, mon travail et ma prière."
-        },
-        {
-          "sous_titre": "Pour le couple"
-        },
-        {
-          "texte": "• Un moment de discussion chaque semaine."
-        },
-        {
-          "texte": "• Un point sur l'argent chaque mois."
-        },
-        {
-          "texte": "• Des décisions prises ensemble pour la famille élargie."
-        },
-        {
-          "texte": "• Le pardon avant d'aller dormir."
-        },
-        {
-          "texte": "• Un service pour Dieu fait ensemble."
-        }
-      ]
-    },
-    {
-      "numero": "10",
-      "titre": "Questions pour la réflexion ou le groupe",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "• Quelle habitude reçue de ma famille ou de ma culture est contraire à ce que la Bible enseigne sur le foyer ?"
-        },
-        {
-          "texte": "• Mari : est-ce que ma manière de diriger ressemble à celle de Jésus qui lave les pieds ?"
-        },
-        {
-          "texte": "• Femme : est-ce que mon mari se sent respecté par mes paroles et mon attitude ?"
-        },
-        {
-          "texte": "• Y a-t-il quelque chose de caché dans notre couple (argent, téléphone, relations) ?"
-        },
-        {
-          "texte": "• Si nos voisins regardent notre foyer, que voient-ils de Jésus ?"
-        },
-        {
-          "texte": "• Quel est le premier changement que nous allons faire ensemble cette semaine ?"
-        }
-      ]
-    },
-    {
-      "numero": "11",
-      "titre": "Prière",
+      "titre": "Douze portes de chez nous",
       "references": [
-        "Psaume 127:1"
+        "Malachie 2:14"
       ],
       "blocs": [
         {
-          "texte": "Père, nous te remercions au nom de Jésus-Christ de Nazareth, parce que c'est toi qui as créé le foyer et tu l'aimes. Pardonne-nous d'avoir construit nos maisons avec nos idées, nos coutumes et notre orgueil, plutôt qu'avec ta Parole. Seigneur, donne aux maris d'aimer comme Jésus a aimé l'Église, de servir, de protéger, de travailler et de conduire leur maison vers toi. Donne aux femmes la sagesse qui bâtit, l'esprit doux et paisible, et la force de la femme vertueuse. Guéris les foyers blessés. Brise toute violence, toute infidélité, tout lien avec les fétiches et toute mauvaise influence de famille. Fais de nos foyers une corde à trois fils qui ne se rompt pas, et de chaque maison chrétienne d'Afrique une lumière qui montre Jésus à nos voisins. Au nom de Jésus. Amen."
+          "texte": "Nos familles ont de grandes richesses : le respect des anciens, l'accueil, l'entraide. L'Évangile les garde. Il corrige aussi ce qui blesse. Aucune coutume, d'Afrique ou d'Europe, n'est au-dessus de la Parole de Dieu. Voici douze portes. Ouvre celles qui te concernent."
         },
         {
-          "verset": "Psaume 127:1"
+          "sous_titre": "1. La belle-famille"
+        },
+        {
+          "texte": "« L'homme quittera son père et sa mère » (Genèse 2:24). Quitter ne veut pas dire mépriser. On continue d'honorer ses parents et de les aider. Mais les décisions du foyer se prennent dans le foyer."
+        },
+        {
+          "texte": "Tu peux dire : « Maman, je t'aime, et je t'aiderai toujours. Cette décision, je la prends avec ma femme. » Et la belle-famille peut devenir un cadeau. Ruth a dit à sa belle-mère : « Où tu iras j'irai » (Ruth 1:16)."
+        },
+        {
+          "sous_titre": "2. La dot"
+        },
+        {
+          "texte": "La dot peut honorer une famille. Elle n'achète personne. Un mari qui dit « je t'ai payée » a oublié que nous avons tous été rachetés par Jésus « à un grand prix » (1 Corinthiens 6:20). Et quand une famille demande trop, elle pousse les jeunes à s'endetter, ou à vivre ensemble sans se marier."
+        },
+        {
+          "sous_titre": "3. La mairie, la famille, l'église"
+        },
+        {
+          "texte": "Beaucoup de couples attendent des années l'argent de la grande fête. Un mariage simple vaut mieux qu'une longue attente. Parlez à votre pasteur, et mettez aussi vos papiers en règle : ils protègent la femme et les enfants."
+        },
+        {
+          "sous_titre": "4. La violence"
+        },
+        {
+          "texte": "Aucun verset ne permet à un homme de frapper sa femme. Celui qui la frappe blesse son propre corps (Éphésiens 5:28-29). Les insultes, les menaces et l'humiliation sont aussi de la violence."
+        },
+        {
+          "texte": "Si tu es frappée, ou menacée, tu n'es pas coupable. Mets-toi à l'abri avec tes enfants, préviens une personne sûre, va te faire soigner, et adresse-toi aux autorités. Partir pour te protéger n'est pas trahir ton mariage. L'Église ne doit pas te dire seulement « prie et supporte ». Elle doit t'aider à être en sécurité, et ne pas te renvoyer vers les coups. Un homme aussi peut être victime, et il a le droit de demander de l'aide."
+        },
+        {
+          "sous_titre": "5. Le bébé et le balai"
+        },
+        {
+          "texte": "En 1522, l'Allemand Martin Luther parle d'un père qui lave les couches de son bébé. Les gens se moquent de lui. Luther répond que Dieu sourit, avec tous ses anges, parce que ce père le fait avec foi. Le mari qui porte l'enfant et fait le marché n'est pas « dominé ». Il ressemble à celui qui a lavé des pieds."
+        },
+        {
+          "sous_titre": "6. L'argent caché"
+        },
+        {
+          "texte": "Le salaire dont on ne parle pas, la tontine secrète, le terrain acheté en silence : tout cela creuse un mur dans la maison. Une fois par mois, asseyez-vous avec un cahier. Notez ce qui entre et ce qui sort. Décidez ensemble ce que vous donnez, ce que vous gardez, et ce que vous envoyez à chaque famille. Celui qui gagne le plus n'a pas une voix de plus."
+        },
+        {
+          "sous_titre": "7. Un seul homme, une seule femme"
+        },
+        {
+          "verset": "Ml 2:14"
+        },
+        {
+          "texte": "Le « deuxième bureau » n'est pas une affaire de culture. C'est une alliance trahie. Et l'homme qui avait déjà plusieurs femmes avant de connaître Jésus ? On ne jette pas des femmes et des enfants à la rue. Il a besoin de temps, de vérité, et de responsables sages à côté de lui."
+        },
+        {
+          "sous_titre": "8. L'enfant qui tarde"
+        },
+        {
+          "texte": "La pression est parfois terrible. On accuse la femme, on parle de malédiction. Regarde Elkana devant Anne, qui pleure : « Anne, pourquoi pleures-tu » (1 Samuel 1:8). Il l'aimait avant l'enfant. Un mariage sans enfant est un vrai mariage. La difficulté peut venir de l'homme autant que de la femme : allez voir le médecin tous les deux. Priez ensemble, comme Isaac a prié pour Rebecca (Genèse 25:21). Accueillir ou adopter un enfant est aussi un beau chemin."
+        },
+        {
+          "sous_titre": "9. Les gris-gris"
+        },
+        {
+          "texte": "On te propose un produit pour attacher ton mari, ou un voyant pour sauver ton couple. Dieu demande de laisser tout cela (Deutéronome 18:10-12). La peur ne garde pas un foyer. Si tu l'as fait, dis-le à Dieu, débarrasse-toi de l'objet, et parle à un responsable en qui tu as confiance."
+        },
+        {
+          "sous_titre": "10. La veuve"
+        },
+        {
+          "texte": "Un mari meurt, et parfois sa famille chasse la veuve et prend la maison. Dieu est du côté de cette femme : la religion pure, écrit Jacques, consiste à « visiter les orphelins et les veuves dans leurs afflictions » (Jacques 1:27). Mari, prépare les papiers de la maison et du terrain pendant que tu es vivant. Dis clairement à ta famille ce qui revient à ta femme et à tes enfants."
+        },
+        {
+          "sous_titre": "11. La maison pleine"
+        },
+        {
+          "texte": "Le petit frère, la nièce, le cousin qui cherche du travail : c'est une belle entraide. Mais le mari et la femme décident ensemble qui vient, et pour combien de temps. Les enfants d'une première union ont droit au même amour et à la même assiette que les autres. Et un enfant accueilli n'est pas un domestique."
+        },
+        {
+          "sous_titre": "12. La distance"
+        },
+        {
+          "texte": "Le travail envoie parfois l'un en ville, et l'autre reste au village. Paul conseille de ne pas rester longtemps séparés (1 Corinthiens 7:5). Appelez-vous souvent, priez au téléphone, dites la vérité sur vos journées. Et fixez une date pour vivre de nouveau ensemble."
         }
-      ]
+      ],
+      "image": "/assets/lieux-bibliques/village-sur-colline.webp"
+    },
+    {
+      "numero": "8",
+      "titre": "Quand un seul des deux croit",
+      "references": [
+        "1 Corinthiens 7:13"
+      ],
+      "blocs": [
+        {
+          "texte": "Avant le mariage, la Bible donne un conseil clair : « Ne vous mettez pas avec les infidèles sous un joug étranger » (2 Corinthiens 6:14). Le joug, c'est la pièce de bois qui attache deux bœufs. S'ils tirent dans deux directions, tous les deux souffrent. N'épouse pas quelqu'un en te disant qu'il changera plus tard."
+        },
+        {
+          "texte": "Tu es déjà marié à quelqu'un qui ne croit pas ? Paul ne te demande pas de partir pour cette raison."
+        },
+        {
+          "verset": "1 Co 7:13"
+        },
+        {
+          "texte": "Remarque les mots « et qu'il consente à habiter avec elle ». Paul parle d'un mari qui veut vivre en paix. Il ne demande pas à une femme de rester sous les coups."
+        },
+        {
+          "texte": "Pierre dit que des maris peuvent être gagnés « sans parole » (1 Pierre 3:1). Les longs sermons à table font souvent fuir. Une vie changée donne envie de comprendre. Prie pour ton conjoint, aime-le pour de vrai, et laisse-le poser ses questions."
+        },
+        {
+          "texte": "Et si rien ne bouge ? Tu n'as pas échoué. Personne ne peut croire à la place d'un autre. Trouve un frère mûr, si tu es un homme, ou une sœur mûre, si tu es une femme, avec qui prier. Ne porte pas cela tout seul."
+        }
+      ],
+      "image": "/assets/priere/femme-en-priere.webp"
+    },
+    {
+      "numero": "9",
+      "titre": "Ce que nous écrivons sur la porte",
+      "references": [
+        "Matthieu 19:6"
+      ],
+      "blocs": [
+        {
+          "texte": "Un foyer change par de petites décisions que l'on tient. Recopiez celles-ci. Mettez-les à un endroit que vous voyez chaque jour."
+        },
+        {
+          "sous_titre": "Moi, le mari"
+        },
+        {
+          "texte": "Je prie avec ma femme, même cinq minutes. Je lui dis chaque jour une parole vraie qui fait du bien. Je prends ma part du travail à la maison. Je ne la frappe pas, je ne l'insulte pas, et je ne me moque pas d'elle devant les autres."
+        },
+        {
+          "sous_titre": "Moi, la femme"
+        },
+        {
+          "texte": "Je prie pour mon mari en disant son prénom. Je le remercie pour un effort précis. Je lui dis mon désaccord en face, avec calme, et non à mes amies. Je bâtis avec mes paroles."
+        },
+        {
+          "sous_titre": "Nous deux"
+        },
+        {
+          "verset": "Mt 19:6"
+        },
+        {
+          "texte": "Nous parlons vraiment une fois par semaine. Nous regardons notre argent une fois par mois. Nous demandons pardon avant de dormir, autant que possible. Nous servons Dieu dans une chose, ensemble."
+        },
+        {
+          "texte": "Si vous tombez, recommencez le lendemain. Une promesse reprise vaut mieux qu'une promesse oubliée."
+        }
+      ],
+      "image": "/assets/etude-biblique/carnet-etude.webp"
+    },
+    {
+      "numero": "10",
+      "titre": "Six questions autour de la table",
+      "references": [
+        "Jacques 1:19"
+      ],
+      "blocs": [
+        {
+          "texte": "Posez-vous ces questions un soir tranquille, sans téléphone. Chacun parle, et l'autre ne coupe pas."
+        },
+        {
+          "texte": "Un : quelle habitude de ma famille ou de mon quartier blesse notre foyer ?"
+        },
+        {
+          "texte": "Deux, pour le mari : est-ce que ma façon de conduire ressemble à celle de Jésus avec le bassin ?"
+        },
+        {
+          "texte": "Trois, pour la femme : est-ce que mon mari se sent respecté quand je parle de lui ?"
+        },
+        {
+          "texte": "Quatre : est-ce qu'il y a quelque chose de caché entre nous, dans l'argent, le téléphone ou les relations ?"
+        },
+        {
+          "texte": "Cinq : si nos voisins regardaient notre maison pendant une semaine, que verraient-ils de Jésus ?"
+        },
+        {
+          "texte": "Six : quel est le premier petit changement que nous commençons demain ?"
+        },
+        {
+          "verset": "Jc 1:19"
+        },
+        {
+          "texte": "Une question peut réveiller une grande douleur. Alors, arrêtez-vous. Demandez l'aide d'un couple mûr ou de votre pasteur. Et si tu as peur de répondre devant ton conjoint, ne réponds pas : parle d'abord à une personne sûre."
+        }
+      ],
+      "image": "/assets/objets-quotidien/eau-et-the.webp"
+    },
+    {
+      "numero": "11",
+      "titre": "Remplissez ces vases",
+      "references": [
+        "Psaumes 127:1"
+      ],
+      "blocs": [
+        {
+          "verset": "Ps 127:1"
+        },
+        {
+          "texte": "Seigneur Jésus, tu étais invité au mariage de Cana. Nous t'invitons dans notre maison."
+        },
+        {
+          "texte": "Tu vois ce qui manque chez nous. Tu connais nos silences, nos mots trop durs, et ce que nous cachons aux autres. Pardonne-nous."
+        },
+        {
+          "texte": "Apprends aux maris à aimer comme toi, avec un linge autour des reins. Donne aux femmes de la force, de la joie et de la sagesse. Garde nos enfants. Souviens-toi des veuves, de ceux qui vivent seuls, et des couples qui attendent un enfant."
+        },
+        {
+          "texte": "Protège celles et ceux que l'on frappe. Ouvre-leur une porte, et donne-leur des amis courageux."
+        },
+        {
+          "texte": "Nous avons rempli nos vases avec ce que nous avions : un peu d'eau, et un peu de bonne volonté. Fais-en du vin. Et que le meilleur, chez nous, vienne à la fin. Amen."
+        }
+      ],
+      "image": "/assets/objets-bibliques/jarre-argile.webp"
     }
   ],
   "sujets": [
@@ -684,43 +540,77 @@
   ],
   "questions": [
     {
-      "question": "Que veut dire le mot hébreu traduit par « aide » en Genèse 2:18 ?",
+      "question": "Pour qui la Bible emploie-t-elle surtout le mot hébreu « ézer », traduit par « aide » ?",
       "choix": [
-        "Une servante",
-        "Une force qui apporte ce qui manque, comme Dieu qui secourt",
-        "Une personne inférieure"
+        "Pour une servante",
+        "Pour Dieu, quand il vient au secours",
+        "Pour un ouvrier"
       ],
       "reponse": 1,
-      "explication": "Le même mot est utilisé pour Dieu : « Le secours me vient de l'Éternel. » (Psaume 121:2)",
+      "explication": "Une aide apporte la force qui manque. Ce n'est pas quelqu'un de moins important.",
       "section": "1"
     },
     {
-      "question": "Comment le mari doit-il être chef ?",
+      "question": "« Il dominera sur toi » : que veut dire cette phrase de Genèse 3:16 ?",
       "choix": [
-        "En se faisant servir le premier",
-        "Comme Christ, en servant et en se donnant",
-        "En décidant seul de tout"
+        "Dieu décrit ce que le péché va abîmer",
+        "Dieu donne un ordre aux maris",
+        "Dieu parle des rois"
       ],
-      "reponse": 1,
-      "explication": "« Le Fils de l'homme est venu, non pour être servi, mais pour servir. » (Marc 10:45)",
+      "reponse": 0,
+      "explication": "La domination fait partie de la chute, et non du jardin.",
+      "section": "2"
+    },
+    {
+      "question": "Comment Jésus a-t-il montré ce qu'est un chef ?",
+      "choix": [
+        "Il s'est fait servir le premier",
+        "Il a parlé plus fort que les autres",
+        "Il a lavé les pieds de ses disciples"
+      ],
+      "reponse": 2,
+      "explication": "Le mari est chef « comme Christ » (Éphésiens 5:23).",
       "section": "4"
     },
     {
-      "question": "Selon 1 Pierre 3:7, que se passe-t-il si un mari n'honore pas sa femme ?",
+      "question": "Un homme frappe sa femme. Que doit-elle entendre ?",
       "choix": [
-        "Rien de spécial",
-        "Ses prières rencontrent un obstacle",
-        "Il devient plus fort"
+        "Prie et supporte",
+        "Mets-toi à l'abri, et demande de l'aide",
+        "C'est sûrement ta faute"
       ],
       "reponse": 1,
-      "explication": "« … afin que rien ne vienne faire obstacle à vos prières. » (1 Pierre 3:7)",
-      "section": "4"
+      "explication": "Aucun verset ne permet les coups. Se protéger n'est pas trahir son mariage.",
+      "section": "7"
+    },
+    {
+      "question": "L'enfant tarde à venir. Que fait le couple ?",
+      "choix": [
+        "Il va voir le médecin à deux, et il prie à deux",
+        "Il accuse la femme",
+        "Il cherche un voyant"
+      ],
+      "reponse": 0,
+      "explication": "La difficulté peut venir de l'homme autant que de la femme.",
+      "section": "7"
+    },
+    {
+      "question": "Que veut dire Pierre par « gagnés sans parole » ?",
+      "choix": [
+        "Il faut quitter celui qui ne croit pas",
+        "Il faut prêcher à chaque repas",
+        "Une vie changée peut toucher un conjoint qui ne croit pas"
+      ],
+      "reponse": 2,
+      "explication": "Une vie douce et vraie donne envie de comprendre (1 Pierre 3:1).",
+      "section": "8"
     }
   ],
   "devoir": [
-    "Mari : prie chaque jour avec ta femme pendant une semaine.",
-    "Femme : remercie ton mari pour un effort précis cette semaine.",
-    "Couple : asseyez-vous ensemble et faites le point sur l'argent du foyer."
+    "Lisez ensemble Jean 2:1-11. Dites chacun ce qui manque le plus chez vous en ce moment.",
+    "Priez à deux chaque jour pendant une semaine, même cinq minutes.",
+    "Prenez un cahier et faites le point sur l'argent du foyer, sans rien cacher.",
+    "Tu n'es pas marié ? Prie cette semaine pour un couple, et écris trois choses que tu veux trouver chez la personne que tu épouseras."
   ],
   "source": "Yeshaya",
   "date_ajout": "2026-12-20",
