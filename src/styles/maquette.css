@@ -1386,3 +1386,32 @@
 :root[data-theme='sombre'] .ba-onglets button { color: #fff; }
 :root[data-theme='sombre'] .ba-onglets button[aria-pressed='true'] { background: #FBE08A; color: #172B49; }
 @media (max-width: 360px) { .ba-portes b { font-size: .95rem; } .ba-portes small { font-size: .76rem; } .ba-onglets button { font-size: .84rem; } }
+
+/* Admin, page « Chiffres » (validé le 24 déc. 2026) */
+.mq.adc { gap: 0; }
+.admin-onglets button { padding-left: 3px; padding-right: 3px; }
+@media (max-width: 359px) { .admin-onglets button { font-size: .78rem; } }
+.adc-jour { margin-top: 10px; padding: 16px; border-radius: 20px; background: #172B49; color: #fff; border: 1.5px solid transparent; }
+.adc-jour small { color: #FBE08A; font-weight: 600; font-size: .96rem; }
+.adc-jour strong { display: block; font: 700 3rem/1.1 var(--police-titre); color: #fff; }
+.adc-jour p { margin: 2px 0 0; }
+.adc-jour .adc-jour__bas { margin-top: 11px; padding-top: 11px; border-top: 1px solid rgba(255, 255, 255, .2); }
+.adc-jour__bas i { display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; background: #35C46A; }
+.adc h2.mq-titre { margin: 20px 0 9px; }
+.adc-carte { padding: 13px; border-radius: 17px; background: var(--surface, #fff); border: 1.5px solid #EADFBF; color: var(--titre); }
+:root[data-theme='sombre'] :is(.adc-carte, .adc-jour) { border-color: rgba(255, 255, 255, .16); }
+.adc-deux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 9px; }
+.adc-deux b { display: block; font: 700 1.75rem/1.1 var(--police-titre); }
+.adc-deux span { display: block; margin-top: 3px; font-size: .96rem; line-height: 1.35; }
+.adc-deux small { display: block; margin-top: 2px; font-size: .86rem; color: var(--texte-doux); }
+.adc-semaine { display: flex; align-items: flex-end; gap: 6px; }
+.adc-semaine div { flex: 1; min-width: 0; text-align: center; font-size: .88rem; font-weight: 600; }
+.adc-semaine b { font-weight: 600; }
+.adc-semaine i { display: block; margin: 3px 0 5px; border-radius: 6px 6px 3px 3px; background: #1C8F5A; }
+.adc-semaine i.adc-auj { background: #F2B722; }
+.adc-note { margin: 8px 2px 0; font-size: .88rem; line-height: 1.4; color: var(--texte-doux); }
+.adc-barre { display: grid; grid-template-columns: minmax(0, 8.6em) 1fr auto; gap: 9px; align-items: center; margin: 0; padding: 6px 0; font-size: .97rem; line-height: 1.25; }
+.adc-barre i { display: block; } .adc-barre u { display: block; height: 12px; min-width: 4px; border-radius: 7px; background: #C9A553; }
+.adc-barre b { min-width: 34px; text-align: right; }
+.adc-ligne { margin-top: 9px; padding-left: 15px; }
+.adc-rapport { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: .92rem; line-height: 1.5; }

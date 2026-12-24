@@ -35,6 +35,7 @@ export function Historique({ mdp, nomCompteur, exacts = {} }) {
     const c = cles[l.cle] || (cles[l.cle] = { n: 0, premier: l.jour, dernier: l.jour });
     c.n += l.n; if (l.jour < c.premier) c.premier = l.jour; if (l.jour > c.dernier) c.dernier = l.jour;
   }
+  Object.entries(exacts).forEach(([j, n]) => { if (n && j >= '2026-12-15' && !jours[j]) jours[j] = {}; });   // un jour sans compteur mais avec des téléphones existe aussi
   const liste = Object.keys(jours).sort().reverse();
   const premier = liste[liste.length - 1], dernier = liste[0];
   const col = (o) => ({

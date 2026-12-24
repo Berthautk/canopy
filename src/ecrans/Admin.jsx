@@ -82,7 +82,10 @@ function CetAppareil() {
   );
 }
 
-export function Admin() {
+const VUES = ['detail', 'suivi', 'historique', 'rapport'];   // sous-pages de « Chiffres » (titres dans app.jsx)
+export function Admin({ page }) {
+  const vue = VUES.includes(page) ? page : '';
+  useEffect(() => { if (vue) { setOnglet('chiffres'); try { sessionStorage.setItem('yeshaya:admin-onglet', 'chiffres'); } catch {} } }, [vue]);
   const [mdp, setMdp] = useState(() => { try { return sessionStorage.getItem('yeshaya:admin') || ''; } catch { return ''; } });
   const [jours, setJours] = useState(30);
   const [etat, setEtat] = useState({ charge: false });
@@ -140,6 +143,9 @@ export function Admin() {
   const actifsParJour = {}; for (const l of L) if (l.cle === 'appareil-actif' && l.jour < EXACT) actifsParJour[l.jour] = (actifsParJour[l.jour] || 0) + l.n;
   for (const [j, n] of Object.entries(exacts)) if (j >= etat.depuis) actifsParJour[j] = n;
   const aujourdhui = jourDeDouala(), hier = jourDeDouala(Date.now() - 864e5);
+  // Accueil : les sept derniers jours, et les parties de contenu les plus ouvertes (sans l'accueil ni les réglages).
+  const sept = Array.from({ length: 7 }, (_, i) => { const j = jourDeDouala(Date.now() - (6 - i) * 864e5); return [j, exacts[j] || 0]; });
+  const parties = sections.filter(([k]) => !['accueil', 'plus', 'parametres', 'admin', 'telechargements', 'confidentialite', 'a-propos', 'sauvegarde'].includes(k)).slice(0, 6);
   const valeursActifs = Object.values(actifsParJour).filter((n) => n > 0);
   // Moyenne sur tous les jours depuis le premier jour compté de la période (les jours sans personne comptent pour 0).
   const premierJour = Object.keys(actifsParJour).filter((j) => actifsParJour[j] > 0).sort()[0];
@@ -183,10 +189,10 @@ export function Admin() {
 
   return (
     <div class="page admin">
-      <div class="segments admin-onglets" role="group" aria-label="Rubriques de l'administration">
+      {!vue && <div class="segments admin-onglets" role="group" aria-label="Rubriques de l'administration">
         {[['publier', 'Publier'], ['demandes', 'Demandes' + (nouvelles ? ' (' + nouvelles + ')' : '')], ['chiffres', 'Chiffres'], ['plus', 'Plus']].map(([k, t]) => <button aria-pressed={onglet === k} onClick={() => changerOnglet(k)}>{t}</button>)}
-      </div>
-      <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(actifsParJour[aujourdhui] || 0)}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>
+      </div>}
+      {!vue && onglet !== 'chiffres' && <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(actifsParJour[aujourdhui] || 0)}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>}
       {onglet === 'publier' && <Publier mdp={mdp} />}
       {onglet === 'demandes' && <Requetes liste={etat.requetes} mdp={mdp} recharger={() => charger()} />}
       {onglet === 'plus' && <>
@@ -195,44 +201,41 @@ export function Admin() {
           <p class="ligne__desc">Sur un téléphone partagé, sors toujours de l'espace administrateur.</p>
           <button class="bouton bouton--contour" onClick={() => { try { sessionStorage.removeItem('yeshaya:admin'); } catch {} setMdp(''); setEtat({ charge: false }); }}>Se déconnecter</button></section>
       </>}
-      {onglet === 'chiffres' && <>
+      {onglet === 'chiffres' && !vue && <div class="mq adc">
+      {(() => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } })() && <p class="carte bloc" style="border-color:var(--or)"><b>Ce téléphone n'est pas compté</b> (case cochée dans Plus → Cet appareil). Tu ne te vois donc pas dans « connectés maintenant ».</p>}
+        <section class="adc-jour">
+          <small>Aujourd'hui, depuis minuit</small><strong>{nombre(actifsParJour[aujourdhui] || 0)}</strong>
+          <p>personne{(actifsParJour[aujourdhui] || 0) > 1 ? 's ont' : ' a'} ouvert Yeshaya</p>
+          <p class="adc-jour__bas"><i aria-hidden="true" />{nombre(etat.presence?.enLigne || 0)} en ce moment · {nombre(actifsParJour[hier] || exacts[hier] || 0)} hier</p>
+        </section>
+        <h2 class="mq-titre">Les 7 derniers jours</h2>
+        <div class="adc-carte adc-semaine">{sept.map(([j, n]) => <div key={j}><b>{nombre(n)}</b><i class={j === aujourdhui ? 'adc-auj' : ''} style={{ height: Math.max(3, (n / Math.max(1, ...sept.map((x) => x[1]))) * 70) + 'px' }} /><span aria-label={new Date(j + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'long' })}>{'DLMMJVS'[new Date(j + 'T12:00:00Z').getUTCDay()]}</span></div>)}</div>
+        {pu && <div class="adc-deux">
+          <div class="adc-carte"><b>{nombre(pu.j7)}</b><span>personne{pu.j7 > 1 ? 's' : ''} en 7 jours{pu.eclairs?.j7 > 0 && <small>dont {nombre(pu.eclairs.j7)} visite{pu.eclairs.j7 > 1 ? 's' : ''} éclair*</small>}</span></div>
+          <div class="adc-carte"><b>{nombre(pu.revenus)}</b><span>revenue{pu.revenus > 1 ? 's' : ''} un autre jour{debutTel && <small>depuis le {debutTel}</small>}</span></div>
+        </div>}
+        {pu?.eclairs?.j7 > 0 && <p class="adc-note">* Vues un seul moment, moins de 2 minutes. La plupart des tests automatiques d'avant le 24 décembre sont dans ce groupe.</p>}
+        <h2 class="mq-titre">Les fruits, sur {jours} jours</h2>
+        <div class="adc-deux">
+          <div class="adc-carte"><b>{nombre(decisions)}</b><span>décision{decisions > 1 ? 's' : ''} pour Jésus</span></div>
+          <div class="adc-carte"><b>{nombre(total((c) => c === 'demande-priere'))}</b><span>demandes de prière</span></div>
+          <div class="adc-carte"><b>{nombre(parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0)}</b><span>enseignements terminés</span></div>
+          {etat.suivi && <div class="adc-carte"><b>{nombre(etat.suivi.rejoints)}</b><span>convertis reliés à leur berger<small>depuis le début</small></span></div>}
+        </div>
+        {etat.depuis <= '2026-12-24' && <p class="adc-note">Décisions, demandes, enseignements et ouvertures d'avant le 24 décembre : chiffres trop hauts, car certains envois partaient deux fois.</p>}
+        <h2 class="mq-titre">Où vont les gens, sur {jours} jours</h2>
+        <div class="adc-carte">{parties.length ? parties.map(([k, n]) => <p class="adc-barre"><span>{SECTIONS[k]}</span><i><u style={{ width: (n / parties[0][1]) * 100 + '%' }} /></i><b>{nombre(n)}</b></p>) : <p class="ligne__desc">Pas encore de données.</p>}
+          {parties.length > 0 && <p class="adc-note">Nombre d'ouvertures : une personne peut ouvrir plusieurs fois.</p>}</div>
+        <h2 class="mq-titre">Pour aller plus loin</h2>
+        {[['detail', 'Tout le détail', 'Pages, méthodes, jeux, prières ouvertes'], ['suivi', 'Suivi des convertis', 'Actifs, endormis, rendez-vous'], ['historique', 'Historique', 'Jour par jour, depuis le lancement'], ['rapport', 'Envoyer le rapport', 'Copier, partager ou garder en PDF']].map(([k, t, d]) =>
+          <a class="mq-ligne adc-ligne" href={'#/admin/' + k}><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={20} /></a>)}
+      </div>}
+      {onglet === 'chiffres' && vue === 'detail' && <>
       <div class="segments" role="group" aria-label="Période" style="margin-top:12px">
         {[7, 30, 90, 365].map((j) => <button aria-pressed={jours === j} onClick={() => setJours(j)}>{j} j</button>)}
       </div>
       <p class="ligne__desc" style="margin:8px 4px">Depuis le {new Date(etat.depuis).toLocaleDateString('fr-FR')}. Tous les téléphones qui ouvrent Yeshaya sont comptés, sans nom ni identifiant. Chaque téléphone compte une fois par jour (une personne avec deux téléphones compte deux fois).</p>
-      {(() => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1'; } catch { return false; } })() && <p class="carte bloc" style="border-color:var(--or)"><b>Ce téléphone n'est pas compté</b> (case cochée dans Plus → Cet appareil). Tu ne te vois donc pas dans « connectés maintenant ».</p>}
-      {etat.presence && <section class="carte bloc admin__moment">
-        <h3>En ce moment</h3>
-        <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
-        {etat.presence.uniques && <div class="admin__uniques">
-          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.h24)} visite{pu.eclairs.h24 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
-          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.j7)} visite{pu.eclairs.j7 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
-          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.j30)} visite{pu.eclairs.j30 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
-          <p class="admin__ligne"><span>Téléphones comptés depuis le début de ce nouveau comptage</span><b>{nombre(etat.presence.uniques.tous)}</b></p>
-          <p class="ligne__desc">Un téléphone = une personne. Visite éclair : un téléphone vu un seul moment, moins de 2 minutes en tout. Les tests automatiques faits sur le site avant le 24 décembre 2026 sont dans ce groupe.</p>
-        </div>}
-        <p class="ligne__desc">Aujourd'hui, depuis minuit : pointe de <b>{nombre(etat.presence.pointeAujourdhui)}</b> connectés en même temps · <b>{nombre(etat.presence.minutesAujourdhui)}</b> minutes passées dans l'application.</p>
-        {etat.presence.parHeure.length > 0 && <div class="admin__jours admin__heures" title="Pointe de connectés, heure par heure (UTC)">{etat.presence.parHeure.map((h) => <span title={`${(+h.h + 1) % 24} h (Cameroun) : pointe ${h.pointe}`} style={{ height: Math.max(6, (h.pointe / Math.max(1, ...etat.presence.parHeure.map((x) => x.pointe))) * 100) + '%' }} />)}</div>}
-        {etat.presence.parHeure.length > 0 && <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>}
-      </section>}
-      {etat.debut && <section class="carte bloc"><h3>Depuis le début</h3>
-        <p class="admin__ligne"><span>Téléphones différents qui ont ouvert Yeshaya</span><b>{nombre(telTotal)}</b></p>
-        {debutTel && <p class="ligne__desc">Comptage exact par téléphone, commencé le {debutTel}.</p>}
-        {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
-      </section>}
       <p class="carte bloc"><b>À savoir.</b> Jusqu'au 24 décembre 2026, sortir de l'application sur un réseau lent pouvait envoyer deux fois les mêmes chiffres. Les ouvertures, les décisions et les actions d'avant cette date sont donc trop hautes, sans qu'on sache de combien. Le nombre de téléphones, lui, n'est pas touché.</p>
-      {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Pages les plus ouvertes</h3>
-        {parCle('rubrique').slice(0, 30).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
-      <Historique exacts={exacts} mdp={mdp} nomCompteur={nomCompteur} />
-      <div class="admin__actions carte bloc">
-        <h3>Envoyer ce rapport</h3>
-        <p class="ligne__desc">Tout ce que tu vois ici, en un seul texte, pour me l'envoyer sans captures.</p>
-        <div class="verset__actions">
-          <button class="bouton bouton--or bouton--petit" onClick={async () => { await copier(rapport()); notifier('Rapport copié : colle-le dans ta conversation'); }}><Icone nom="copier" taille={18} /> Copier le rapport</button>
-          <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre: 'Rapport Yeshaya', texte: rapport() })}><Icone nom="partager" taille={18} /> Partager</button>
-          <button class="bouton bouton--contour bouton--petit" onClick={() => window.print()}><Icone nom="telecharger" taille={18} /> Enregistrer en PDF</button>
-        </div>
-      </div>
       <div class="admin__chiffres">
         <div class="carte"><b>{nombre(actifsParJour[aujourdhui] || 0)}</b><span>personnes actives aujourd'hui (depuis minuit, heure du Cameroun)</span></div>
         <div class="carte"><b>{nombre(actifsParJour[hier] || 0)}</b><span>personnes actives hier</span></div>
@@ -246,18 +249,27 @@ export function Admin() {
         <div class="carte"><b>{nombre(total((c) => c.startsWith('enseignement:')))}</b><span>enseignements ouverts (chaque ouverture compte)</span></div>
         <div class="carte"><b>{nombre(parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0)}</b><span>enseignements terminés</span></div>
       </div>
-      {etat.suivi && <section class="carte bloc"><h3>Accompagner : suivi des nouveaux convertis</h3>
-        <p class="ligne__desc">Totaux exacts, comptés sur le serveur (pas besoin que la personne ait accepté les statistiques). Aucun prénom ni aucune réponse n'apparaît ici.</p>
-        <div class="admin__chiffres">
-          <div class="carte"><b>{nombre(etat.suivi.crees)}</b><span>suivis créés par des bergers</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.rejoints)}</b><span>nouveaux convertis reliés à leur berger</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.nouveaux7)}</b><span>nouveaux suivis ces 7 jours</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.actifs14)}</b><span>suivis actifs ces 14 jours</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.endormis)}</b><span>suivis endormis (rien depuis 30 jours)</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.attenteCode)}</b><span>codes jamais utilisés (plus de 3 jours)</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.rdvAVenir)}</b><span>rendez-vous à venir</span></div>
-          <div class="carte"><b>{nombre(etat.suivi.carnets)}</b><span>thèmes du carnet envoyés au berger (au moins une réponse)</span></div>
-        </div></section>}
+      {etat.presence && <section class="carte bloc admin__moment">
+        <h3>En ce moment</h3>
+        <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
+        {etat.presence.uniques && <div class="admin__uniques">
+          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.h24)} visite{pu.eclairs.h24 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.j7)} visite{pu.eclairs.j7 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.j30)} visite{pu.eclairs.j30 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
+          <p class="admin__ligne"><span>Téléphones comptés depuis le début de ce nouveau comptage</span><b>{nombre(etat.presence.uniques.tous)}</b></p>
+          <p class="ligne__desc">Un téléphone = une personne. Visite éclair : un téléphone vu un seul moment, moins de 2 minutes en tout. La plupart des tests automatiques faits sur le site avant le 24 décembre 2026 sont dans ce groupe.</p>
+        </div>}
+        <p class="ligne__desc">Aujourd'hui, depuis minuit : pointe de <b>{nombre(etat.presence.pointeAujourdhui)}</b> connectés en même temps · <b>{nombre(etat.presence.minutesAujourdhui)}</b> minutes passées dans l'application.</p>
+        {etat.presence.parHeure.length > 0 && <div class="admin__jours admin__heures" title="Pointe de connectés, heure par heure (UTC)">{etat.presence.parHeure.map((h) => <span title={`${(+h.h + 1) % 24} h (Cameroun) : pointe ${h.pointe}`} style={{ height: Math.max(6, (h.pointe / Math.max(1, ...etat.presence.parHeure.map((x) => x.pointe))) * 100) + '%' }} />)}</div>}
+        {etat.presence.parHeure.length > 0 && <p class="ligne__desc">Barres : pointe de connectés heure par heure, de {(+etat.presence.parHeure[0].h + 1) % 24} h à {(+etat.presence.parHeure[etat.presence.parHeure.length - 1].h + 1) % 24} h, heure du Cameroun. Le comptage réel commence le {etat.presence.depuis ? new Date(etat.presence.depuis + ':00Z').toLocaleDateString('fr-FR') : 'jour de la mise à jour'}.</p>}
+      </section>}
+      {etat.debut && <section class="carte bloc"><h3>Depuis le début</h3>
+        <p class="admin__ligne"><span>Téléphones différents qui ont ouvert Yeshaya</span><b>{nombre(telTotal)}</b></p>
+        {debutTel && <p class="ligne__desc">Comptage exact par téléphone, commencé le {debutTel}.</p>}
+        {etat.debut.premierJour && <p class="ligne__desc">Premier comptage : {new Date(etat.debut.premierJour).toLocaleDateString('fr-FR')}. Un téléphone compte une fois ; une personne qui a deux téléphones, ou qui efface ses données, compte deux fois. Avant la mise à jour du 2 décembre, seuls ceux qui avaient accepté étaient comptés : les premiers chiffres sont donc trop bas.</p>}
+      </section>}
+      {parCle('rubrique').length > 0 && <section class="carte bloc"><h3>Pages les plus ouvertes</h3>
+        {parCle('rubrique').slice(0, 30).map(([k, n]) => <p class="admin__ligne"><span>{nomRubrique(k)}</span><b>{nombre(n)}</b></p>)}</section>}
       {parCle('commence').length > 0 && <section class="carte bloc"><h3>Commencer et finir</h3>
         <p class="ligne__desc">Combien de choses commencées sont allées jusqu'au bout (une personne peut en commencer plusieurs). Un taux bas veut dire que la rubrique est trop longue, trop lourde, ou pas assez fluide.</p>
         {parCle('commence').map(([k, n]) => { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; return <p class="admin__ligne"><span>{NOMS_ACTIVITE[k] || k}</span><b>{nombre(f)} sur {nombre(n)} · {Math.round((f / n) * 100)} %</b></p>; })}
@@ -274,6 +286,34 @@ export function Admin() {
         <section class="carte bloc"><h3>{libelle}</h3>{l.slice(0, 15).map(([k, n]) => <p class="admin__ligne"><span>{nomLigne(t, liste, k)}</span><b>{nombre(n)}</b></p>)}</section>); })}
       {autres.length > 0 && <section class="carte bloc"><h3>Autres actions dans l'application</h3>
         {autres.map(([t, nom, f, n]) => <><p class="admin__ligne"><span>{nom}</span><b>{nombre(n)}</b></p>{f && parCle(t).slice(0, 8).map(([x, m]) => <p class="admin__ligne" style="padding-left:14px;opacity:.8"><span>· {f(x)}</span><b>{nombre(m)}</b></p>)}</>)}</section>}
+      </>}
+      {onglet === 'chiffres' && vue === 'suivi' && (etat.suivi ? <section class="carte bloc"><h3>Accompagner : suivi des nouveaux convertis</h3>
+        <p class="ligne__desc">Totaux exacts, comptés sur le serveur (pas besoin que la personne ait accepté les statistiques). Aucun prénom ni aucune réponse n'apparaît ici.</p>
+        <div class="admin__chiffres">
+          <div class="carte"><b>{nombre(etat.suivi.crees)}</b><span>suivis créés par des bergers</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.rejoints)}</b><span>nouveaux convertis reliés à leur berger</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.nouveaux7)}</b><span>nouveaux suivis ces 7 jours</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.actifs14)}</b><span>suivis actifs ces 14 jours</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.endormis)}</b><span>suivis endormis (rien depuis 30 jours)</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.attenteCode)}</b><span>codes jamais utilisés (plus de 3 jours)</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.rdvAVenir)}</b><span>rendez-vous à venir</span></div>
+          <div class="carte"><b>{nombre(etat.suivi.carnets)}</b><span>thèmes du carnet envoyés au berger (au moins une réponse)</span></div>
+        </div></section> : <p class="ligne__desc">Le suivi n'a pas répondu. Touche « Actualiser ».</p>)}
+      {onglet === 'chiffres' && vue === 'historique' && <Historique exacts={exacts} mdp={mdp} nomCompteur={nomCompteur} />}
+      {onglet === 'chiffres' && vue === 'rapport' && <>
+      <div class="segments" role="group" aria-label="Période" style="margin-top:12px">
+        {[7, 30, 90, 365].map((j) => <button aria-pressed={jours === j} onClick={() => setJours(j)}>{j} j</button>)}
+      </div>
+      <div class="admin__actions carte bloc">
+        <h3>Envoyer ce rapport</h3>
+        <p class="ligne__desc">Tous les chiffres, en un seul texte, pour me l'envoyer sans captures.</p>
+        <div class="verset__actions">
+          <button class="bouton bouton--or bouton--petit" onClick={async () => { await copier(rapport()); notifier('Rapport copié : colle-le dans ta conversation'); }}><Icone nom="copier" taille={18} /> Copier le rapport</button>
+          <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre: 'Rapport Yeshaya', texte: rapport() })}><Icone nom="partager" taille={18} /> Partager</button>
+          <button class="bouton bouton--contour bouton--petit" onClick={() => window.print()}><Icone nom="telecharger" taille={18} /> Enregistrer en PDF</button>
+        </div>
+      </div>
+        <pre class="carte bloc adc-rapport">{rapport()}</pre>
       </>}
       {onglet !== 'publier' && <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => charger()}><Icone nom="rejouer" taille={18} /> Actualiser</button>}
     </div>

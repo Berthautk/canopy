@@ -87,7 +87,7 @@ function titre([a, b, c, d]) {
   if (a === 'nouveautes') return 'Nouveautés';
   if (a === 'temoignages') return b ? 'Témoignage' : 'Témoignages';
   if (a === 'annonces') return b ? 'Annonce' : 'Annonces';
-  if (a === 'admin') return 'Espace administrateur';
+  if (a === 'admin') return { detail: 'Tout le détail', suivi: 'Suivi des convertis', historique: 'Historique', rapport: 'Envoyer le rapport' }[b] || 'Espace administrateur';
   if (a === 'plus') return 'Mon espace';
   if (a === 'sauvegarde') return 'Sauvegarder mes progrès';
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
@@ -167,7 +167,7 @@ function Ecran({ r }) {
   if (a === 'fidelite') return <Fidelite />;
   if (a === 'parametres') return <Parametres />;
   if (a === 'sauvegarde') return <Sauvegarde />;
-  if (a === 'admin') return <Admin />;
+  if (a === 'admin') return <Admin page={b} />;
   if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <Equilibre modifier={b === 'modifier'} />;
   if (a === 'accompagner') return b === 'pas' ? <Pas key={c} id={c} role={r.params.role} imprimer={r.params.imprimer} disciple={r.params.disciple} partie={r.params.partie} /> : b === 'bilan' ? (c === 'synthese' ? <BilanSynthese /> : <VersCarnetBilan />)
     : b === 'formation' ? <FormationBerger /> : b === 'disciple' ? <EspaceConverti /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <MesDisciples ajout /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c && d === 'avant' ? <AvantRencontre id={c} /> : c && d === 'envoye' ? <Envoye id={c} fin={r.params.fin} /> : c ? <FicheDisciple key={c + (r.params.voir || '')} id={c} /> : <MesDisciples />)
