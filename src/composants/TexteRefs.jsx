@@ -5,7 +5,7 @@ import { lireReference } from '../bible/references.js';
 //  - les hadiths : « Bukhari, numéro 5133 », « Muslim n° 1422 » ;
 //  - les références bibliques : « (Proverbes 31:30) ».
 // Les liens vers le Coran et les hadiths sont bleus (ref-source) ; ceux de la Bible gardent leur couleur.
-const RE = /((?:[1-3]\s?)?[A-ZÉÈ][a-zéèëêïîôûüç]+\.?\s\d{1,3}:\d{1,3}(?:\s?[-–]\s?\d{1,3})?)/g;
+const RE = /((?:Cantique des cantiques|(?:[1-3]\s?)?[A-ZÉÈ][a-zéèëêïîôûüç]+\.?)\s\d{1,3}:\d{1,3}(?:\s?[-–]\s?\d{1,3})?)/g;
 const CORAN = '(?:Coran,?\\s+)?sourates?\\s+(\\d{1,3}),?\\s+versets?\\s+(\\d{1,3})(?:\\s*(?:à|et|-|–)\\s*(\\d{1,3}))?';
 const CORAN_COURT = 'Coran\\s+(\\d{1,3}):(\\d{1,3})(?:\\s?[-–]\\s?(\\d{1,3}))?';
 const HADITH = '(Bukhari|Muslim|Abu\\s+Dawud|Tirmidhi|Nasaï|Nasai|Ibn\\s+Majah),?\\s+(?:numéro|n°)\\s?(\\d{1,5})';
