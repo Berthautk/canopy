@@ -235,64 +235,64 @@
      "description": "Les habitudes qui te font tenir : la prière, la Bible, l'Esprit, Jésus pour Seigneur.",
      "items": [
       {
-       "id": "affermissement-7-je-parle-a-dieu",
-       "titre": "Parler à Dieu : la prière"
-      },
-      {
-       "id": "affermissement-6-dieu-me-parle",
-       "titre": "Écouter Dieu : lire la Bible"
-      },
-      {
-       "id": "affermissement-8-rendez-vous-quotidien",
-       "titre": "Ton rendez-vous quotidien avec Dieu"
-      },
-      {
-       "id": "affermissement-5-vivre-par-l-esprit",
-       "titre": "Vivre par le Saint-Esprit"
-      },
-      {
-       "id": "affermissement-4-jesus-seigneur",
-       "titre": "Jésus, Seigneur de toute ta vie"
-      },
-      {
        "id": "nc-3",
        "type": "nc",
        "n": 3,
-       "titre": "Prier, c'est parler avec ton Père"
+       "titre": "Quatre mots au feu rouge"
       },
       {
-       "id": "nc-4",
-       "type": "nc",
-       "n": 4,
-       "titre": "La Bible, ta nourriture chaque jour"
-      },
-      {
-       "id": "affermissement-13-suivre-jesus",
-       "titre": "Suivre Jésus chaque jour"
-      },
-      {
-       "id": "nc-7",
-       "type": "nc",
-       "n": 7,
-       "titre": "Le Saint-Esprit vit en toi, tu n'es jamais seul"
+       "id": "affermissement-7-je-parle-a-dieu",
+       "titre": "On frappe à minuit"
       },
       {
        "id": "nc-18",
        "type": "nc",
        "n": 18,
-       "titre": "La prière persévérante"
+       "titre": "La veuve que rien n'arrêtait"
+      },
+      {
+       "id": "nc-4",
+       "type": "nc",
+       "n": 4,
+       "titre": "Une lampe pour le prochain pas"
+      },
+      {
+       "id": "affermissement-6-dieu-me-parle",
+       "titre": "Le rouleau au goût de miel"
+      },
+      {
+       "id": "affermissement-8-rendez-vous-quotidien",
+       "titre": "Avant que le jour se lève"
       },
       {
        "id": "nc-19",
        "type": "nc",
        "n": 19,
-       "titre": "Le jeûne : une rencontre avec Dieu"
+       "titre": "Plus que mon pain"
       },
       {
        "id": "nc-20",
        "type": "nc",
        "n": 20,
-       "titre": "La louange et la reconnaissance"
+       "titre": "Chanter devant les cendres"
+      },
+      {
+       "id": "nc-7",
+       "type": "nc",
+       "n": 7,
+       "titre": "Quelqu'un en moi m'a dit non"
+      },
+      {
+       "id": "affermissement-5-vivre-par-l-esprit",
+       "titre": "Le fleuve où l'on perd pied"
+      },
+      {
+       "id": "affermissement-4-jesus-seigneur",
+       "titre": "Le roi qui mangea de l'herbe"
+      },
+      {
+       "id": "affermissement-13-suivre-jesus",
+       "titre": "Donne-moi cette montagne"
       }
      ]
     },

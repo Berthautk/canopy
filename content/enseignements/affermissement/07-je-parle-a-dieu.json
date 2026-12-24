@@ -1,10 +1,10 @@
 {
  "id": "affermissement-7-je-parle-a-dieu",
- "titre": "Parler à Dieu comme à un père : la prière",
+ "titre": "On frappe à minuit",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Septième leçon de « Former le disciple » : ce qu'est la prière, à qui et comment prier, les différentes formes de prière, ce qui empêche la prière d'être exaucée, et comment Dieu répond.",
+ "resume": "Ce qu'est la prière, à qui et comment prier, les différentes formes de prière, ce qui empêche la prière d'être exaucée, et comment Dieu répond.",
  "decision": "Je parle à Dieu chaque jour comme à un père, avec confiance et simplicité.",
  "image": "/assets/priere/priere-et-bible.webp",
  "verset_de_base": "Ph 4:6-7",
@@ -15,10 +15,10 @@
   "Découvrir les différentes formes de prière : adoration, confession, action de grâce, demande et intercession.",
   "Savoir comment Dieu répond, et ce qui peut empêcher nos prières."
  ],
- "introduction": "Un enfant n'a pas besoin de belles phrases pour parler à son père : il dit simplement ce qu'il a sur le cœur. Pourtant, beaucoup de chrétiens prient avec peur, comme s'ils parlaient à un juge. Dans cette leçon, nous regardons la prière telle que Dieu la voit : une conversation avec ton Père. Pour beaucoup, la prière est une suite de formules apprises par cœur, ou une demande d'urgence quand tout va mal. Pour d'autres, c'est un exercice difficile : ils ne savent pas quoi dire, ils s'endorment, ils se demandent si Dieu écoute vraiment. La Bible nous montre que la prière est bien plus simple et bien plus profonde que cela : c'est un enfant qui parle à son Père. Dans cette leçon, nous allons voir ce qu'est la prière, comment prier, quelles sont ses différentes formes, et comment Dieu répond. À la fin, tu pourras passer directement à un moment de prière guidé.",
+ "introduction": "Il est minuit. Tout le quartier dort. Un homme frappe à la porte de son voisin : ami, prête-moi trois pains ! De l'intérieur, une voix répond : ne m'importune pas, la porte est déjà fermée. Mais lui, il insiste. C'est Jésus qui raconte cette scène, et il la raconte pour nous apprendre à prier (Luc 11:5-8).\n\nBeaucoup de chrétiens prient avec peur, comme s'ils parlaient à un juge. D'autres s'endorment, ou se demandent si Dieu écoute vraiment. Tu connais déjà les quatre mots pour commencer. Allons plus loin. Nous verrons comment prier, ce qui bloque la prière, et comment Dieu répond. Nous verrons aussi ce que Jabès, Salomon et David ont osé demander.",
  "sections": [
   {
-   "titre": "Qu'est-ce que la prière ?",
+   "titre": "Répandre son cœur",
    "references": [
     "Matthieu 6:6-8",
     "Psaume 62:9",
@@ -29,22 +29,16 @@
      "sous_titre": "Parler avec son Père"
     },
     {
-     "texte": "La prière, c'est parler avec Dieu. Pas avec un Dieu lointain et inaccessible, mais avec un Père qui t'aime. Jésus a appris à ses disciples à commencer leurs prières par « Notre Père ». Par la foi en Jésus, tu es devenu enfant de Dieu : tu as le droit d'entrer chez ton Père et de lui parler, à tout moment."
+     "texte": "La prière, c'est parler avec Dieu. Pas avec un Dieu lointain et inaccessible, mais avec un Père qui t'aime. Jésus a appris à ses disciples à commencer leurs prières par « Notre Père ». Par la foi en Jésus, tu es devenu enfant de Dieu. Tu as le droit d'entrer chez ton Père et de lui parler à tout moment."
     },
     {
-     "texte": "Jésus a dit : quand tu pries, entre dans ta chambre, ferme ta porte, et prie ton Père qui est là dans le lieu secret. Il a ajouté : en priant, ne multipliez pas de vaines paroles, comme ceux qui s'imaginent qu'à force de paroles ils seront exaucés, car votre Père sait de quoi vous avez besoin avant que vous le lui demandiez."
-    },
-    {
-     "verset": "Mt 6:7-8"
-    },
-    {
-     "texte": "Cela veut dire que Dieu ne t'écoute pas à cause de la longueur de tes phrases, de la beauté de tes mots ou du volume de ta voix. Il t'écoute parce que tu es son enfant. Une prière simple et sincère vaut mieux qu'un long discours récité sans cœur."
+     "texte": "Dieu ne t'écoute pas parce que tes phrases sont longues, parce que tes mots sont beaux ou parce que tu cries (Matthieu 6:7-8). Il t'écoute parce que tu es son enfant. Une prière simple et sincère vaut mieux qu'un long discours récité sans cœur."
     },
     {
      "sous_titre": "Répandre son cœur"
     },
     {
-     "texte": "Le psalmiste dit : répandez vos cœurs en sa présence. Anne, la mère de Samuel, souffrait de ne pas avoir d'enfant. Au temple, elle priait en silence, si intensément que le sacrificateur crut qu'elle était ivre. Elle lui répondit : je répandais mon âme devant l'Éternel. La prière, c'est aussi cela : tout dire à Dieu, la joie comme la douleur, sans masque."
+     "texte": "Le psalmiste dit : répandez vos cœurs en sa présence. Anne, la mère de Samuel, souffrait de ne pas avoir d'enfant. Au temple, elle priait en silence, si intensément que le sacrificateur crut qu'elle était ivre. Elle lui répondit : je répandais mon âme devant l'Éternel (1 Samuel 1:15). La prière, c'est aussi cela : tout dire à Dieu, la joie comme la douleur, sans masque."
     },
     {
      "verset": "Ps 62:9"
@@ -56,7 +50,7 @@
    "numero": "1"
   },
   {
-   "titre": "Comment prier",
+   "titre": "Au Père, par le Fils, avec l'Esprit",
    "references": [
     "Jean 14:13",
     "Hébreux 4:16",
@@ -77,7 +71,7 @@
      "sous_titre": "Avec assurance"
     },
     {
-     "texte": "Grâce au sacrifice de Jésus, nous pouvons nous approcher avec assurance du trône de la grâce. Pas avec peur, comme un coupable devant un juge, mais avec confiance, comme un enfant pardonné devant son Père. Même quand tu as péché, tu peux venir : c'est justement là que tu trouveras miséricorde."
+     "texte": "Grâce au sacrifice de Jésus, nous pouvons nous approcher avec assurance du trône de la grâce. Nous ne venons pas avec peur, comme un coupable devant un juge. Nous venons avec confiance, comme un enfant pardonné devant son Père. Même quand tu as péché, tu peux venir : c'est justement là que tu trouveras miséricorde."
     },
     {
      "verset": "Hé 4:16"
@@ -86,7 +80,7 @@
      "sous_titre": "Selon sa volonté"
     },
     {
-     "texte": "Jean écrit : si nous demandons quelque chose selon sa volonté, il nous écoute. La meilleure façon de connaître la volonté de Dieu, c'est sa Parole. Plus tu connais la Bible, plus tes prières s'accordent avec le cœur de Dieu. Et pour ce que la Bible ne dit pas précisément, tu peux faire comme Jésus à Gethsémané : dire à Dieu ce que tu désires, puis ajouter : non pas ce que je veux, mais ce que tu veux."
+     "texte": "Jean écrit : si nous demandons quelque chose selon sa volonté, il nous écoute. La meilleure façon de connaître la volonté de Dieu, c'est sa Parole. Plus tu connais la Bible, plus tes prières s'accordent avec le cœur de Dieu. Pour ce qu'elle ne dit pas précisément, dis à Dieu ce que tu désires, et laisse-lui le dernier mot."
     },
     {
      "verset": "1 Jn 5:14-15"
@@ -95,7 +89,7 @@
      "sous_titre": "Avec foi"
     },
     {
-     "texte": "Jésus a dit : tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir. La foi n'est pas la certitude d'obtenir tout ce que je veux ; c'est la confiance que Dieu m'entend, qu'il est bon, et qu'il répondra de la meilleure manière."
+     "texte": "Jésus a dit : tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir. Avoir la foi, ce n'est pas être sûr d'obtenir tout ce que je veux. C'est croire que Dieu m'entend et qu'il est bon. C'est croire qu'il répondra de la meilleure manière."
     },
     {
      "verset": "Mc 11:24"
@@ -104,7 +98,7 @@
    "numero": "2"
   },
   {
-   "titre": "Les différentes formes de prière",
+   "titre": "ACADI : cinq façons de prier",
    "references": [
     "Philippiens 4:6",
     "Psaume 100:4",
@@ -134,7 +128,7 @@
      "sous_titre": "L'action de grâce"
     },
     {
-     "texte": "Remercier, c'est reconnaître ce que Dieu a fait : le salut, la vie, la santé, la famille, une prière exaucée, une protection. Paul dit de présenter nos demandes avec des actions de grâces. Un cœur reconnaissant prie autrement qu'un cœur qui se plaint."
+     "texte": "Remercier, c'est reconnaître ce que Dieu a fait : le salut, la vie, la santé, la famille, une prière exaucée, une protection. Paul dit de présenter nos demandes avec des actions de grâces. Une action de grâces, c'est un merci à Dieu. Un cœur reconnaissant prie autrement qu'un cœur qui se plaint."
     },
     {
      "verset": "Ps 100:4"
@@ -143,7 +137,7 @@
      "sous_titre": "La demande"
     },
     {
-     "texte": "Demander, c'est présenter à Dieu nos besoins personnels : nourriture, travail, santé, sagesse, force contre la tentation. Jésus nous encourage : demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira. Dieu n'est pas fatigué de nos demandes : il est un Père qui aime donner."
+     "texte": "Demander, c'est présenter à Dieu nos besoins personnels : nourriture, travail, santé, sagesse, force contre la tentation. Dieu n'est pas fatigué de nos demandes : il est un Père qui aime donner."
     },
     {
      "verset": "Mt 7:7"
@@ -164,7 +158,7 @@
    "numero": "3"
   },
   {
-   "titre": "Ce qui peut empêcher la prière",
+   "titre": "Ce qui ferme la porte",
    "references": [
     "Psaume 66:18",
     "Jacques 4:3",
@@ -178,7 +172,7 @@
      "sous_titre": "Le péché gardé dans le cœur"
     },
     {
-     "texte": "Le psalmiste dit : si j'avais conçu l'iniquité dans mon cœur, le Seigneur ne m'aurait pas exaucé. Il ne s'agit pas d'être parfait, mais de ne pas garder volontairement un péché caché. La solution est simple : le confesser et s'en détourner."
+     "texte": "Le psalmiste dit : si j'avais conçu l'iniquité dans mon cœur, le Seigneur ne m'aurait pas exaucé. Concevoir l'iniquité, c'est garder le mal dans son cœur. Il ne s'agit pas d'être parfait, mais de ne pas garder volontairement un péché caché. La solution est simple : le confesser et s'en détourner."
     },
     {
      "verset": "Ps 66:18"
@@ -205,13 +199,13 @@
      "sous_titre": "L'incrédulité et le découragement"
     },
     {
-     "texte": "Enfin, beaucoup de prières s'arrêtent trop tôt. Jésus a raconté la parabole d'une veuve qui insistait auprès d'un juge injuste, pour montrer qu'il faut toujours prier et ne point se relâcher. Persévère."
+     "texte": "Enfin, beaucoup de prières s'arrêtent trop tôt. Persévère. La leçon « La veuve que rien n'arrêtait » t'apprendra à tenir quand la réponse tarde."
     }
    ],
    "numero": "4"
   },
   {
-   "titre": "Comment Dieu répond",
+   "titre": "Oui, attends, ou j'ai mieux",
    "references": [
     "Jérémie 33:3",
     "2 Corinthiens 12:8-9",
@@ -263,28 +257,19 @@
      "sous_titre": "Un moment fixe"
     },
     {
-     "texte": "Daniel priait trois fois par jour, à heures fixes, même quand c'était dangereux. Choisis toi aussi un moment fixe, de préférence le matin. Commence par dix ou quinze minutes. La régularité compte plus que la durée."
-    },
-    {
-     "verset": "Dn 6:11"
-    },
-    {
-     "sous_titre": "Un lieu calme"
-    },
-    {
-     "texte": "Jésus parlait de la chambre dont on ferme la porte. Trouve un endroit où tu peux être seul avec Dieu, même si c'est un coin de la cour au lever du jour. Éloigne ton téléphone, ou mets-le en silencieux."
+     "texte": "Choisis un moment fixe, de préférence le matin. Commence par dix ou quinze minutes. La régularité compte plus que la durée. La leçon « Avant que le jour se lève » t'aidera à construire ce rendez-vous."
     },
     {
      "sous_titre": "Un plan simple"
     },
     {
-     "texte": "Tu peux suivre l'ordre ACADI : adorer, confesser, remercier, demander, intercéder. Ou suivre le Notre Père, phrase après phrase. La prière du jour de l'application (en 7 minutes ou complète) et les thèmes de prière t'aident à prier à voix haute, même si tu ne sais pas bien lire."
+     "texte": "Tu peux suivre l'ordre ACADI : adorer, confesser, remercier, demander, intercéder. Tu peux aussi suivre le Notre Père, phrase après phrase. Dans l'application, la prière du jour et les thèmes de prière t'aident à prier à voix haute. Ils t'aident même si tu ne sais pas bien lire."
     },
     {
      "sous_titre": "Prier sans cesse"
     },
     {
-     "texte": "En dehors de ce moment fixe, apprends à parler à Dieu tout au long de la journée : une phrase de remerciement en marchant, un appel au secours dans une difficulté, une bénédiction pour une personne que tu croises. L'Éternel est près de tous ceux qui l'invoquent avec sincérité."
+     "texte": "En dehors de ce moment fixe, apprends à parler à Dieu toute la journée. Dis-lui merci en marchant. Appelle-le au secours dans une difficulté. Demande-lui de bénir une personne que tu croises. L'Éternel est près de tous ceux qui l'invoquent avec sincérité."
     },
     {
      "verset": "Ps 145:18"
@@ -300,7 +285,7 @@
   },
   {
    "numero": "7",
-   "titre": "« Seigneur, enseigne-nous à prier »",
+   "titre": "L'ami de minuit",
    "references": [
     "Lc 11:1-4",
     "Lc 11:5-10"
@@ -313,7 +298,7 @@
      "texte": "Un jour, Jésus priait en un certain lieu. Lorsqu'il eut achevé, un de ses disciples lui dit : Seigneur, enseigne-nous à prier, comme Jean l'a enseigné à ses disciples."
     },
     {
-     "texte": "Remarque une chose : les disciples n'ont jamais demandé à Jésus de leur apprendre à faire des miracles, ni à prêcher. Ils lui ont demandé d'apprendre à prier. Ils avaient vu que la prière était le secret de sa vie."
+     "texte": "Remarque une chose. Dans les Évangiles, les disciples ne disent jamais à Jésus : « Apprends-nous à prêcher. » Ils ne disent jamais non plus : « Apprends-nous à faire des miracles. » Ils lui ont demandé de leur apprendre à prier. Ils avaient vu que la prière était le secret de sa vie."
     },
     {
      "sous_titre": "Le modèle"
@@ -325,7 +310,7 @@
      "verset": "Lc 11:1-4"
     },
     {
-     "texte": "Père ! Que ton nom soit sanctifié ; que ton règne vienne. Donne-nous chaque jour notre pain quotidien ; pardonne-nous nos péchés, car nous aussi nous pardonnons à quiconque nous offense ; et ne nous induis pas en tentation."
+     "texte": "Père ! Que ton nom soit sanctifié ; que ton règne vienne. Donne-nous chaque jour notre pain quotidien ; pardonne-nous nos péchés, car nous aussi nous pardonnons à quiconque nous offense ; et ne nous induis pas en tentation. Cette dernière demande veut dire : ne nous laisse pas tomber dans la tentation."
     },
     {
      "texte": "Cette prière n'est pas une formule magique à répéter sans réfléchir. C'est un modèle, un chemin. Elle commence par Dieu : son nom, son règne. Puis elle passe à nos besoins : le pain de chaque jour, le pardon, la protection. On peut prier chaque phrase avec ses propres mots. Par exemple : « Père, que ton nom soit honoré dans ma famille aujourd'hui. Que ton règne vienne dans mon quartier. Donne-moi ce qu'il faut pour nourrir mes enfants. Pardonne-moi ma colère d'hier, comme je pardonne à mon voisin. Garde-moi de la tentation au travail. »"
@@ -343,22 +328,22 @@
      "texte": "Le voisin répond de l'intérieur : ne m'importune pas, la porte est déjà fermée, mes enfants et moi sommes au lit, je ne puis me lever pour te donner des pains. Dans les maisons de l'époque, toute la famille dormait souvent dans la même pièce, sur des nattes. Se lever voulait dire réveiller tout le monde."
     },
     {
-     "texte": "Mais Jésus dit : je vous le dis, même s'il ne se levait pas pour les lui donner parce que c'est son ami, il se lèverait à cause de son importunité et lui donnerait tout ce dont il a besoin."
+     "texte": "Mais Jésus dit : je vous le dis, même s'il ne se levait pas pour les lui donner parce que c'est son ami, il se lèverait à cause de son importunité et lui donnerait tout ce dont il a besoin. L'importunité, c'est le fait d'insister sans se gêner."
     },
     {
      "sous_titre": "La leçon"
     },
     {
-     "texte": "Jésus ne veut pas dire que Dieu est comme ce voisin endormi et agacé. Il fait un contraste : si même un voisin fatigué finit par répondre à celui qui insiste, combien plus votre Père céleste, qui vous aime, répondra à ceux qui le prient ! Et il conclut : demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira."
+     "texte": "Jésus ne veut pas dire que Dieu est comme ce voisin endormi et agacé. Il montre une différence. Même un voisin fatigué finit par répondre à celui qui insiste. Alors votre Père du ciel, qui vous aime, répondra encore bien plus à ceux qui le prient ! Et il conclut : demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira."
     },
     {
-     "texte": "Remarque aussi que l'homme ne demandait pas pour lui-même, mais pour nourrir un ami. C'est une image de l'intercession : nous allons vers Dieu pour ceux qui ont faim autour de nous, et nous ne nous arrêtons pas de frapper."
+     "texte": "Remarque aussi que l'homme ne demandait pas pour lui-même, mais pour nourrir un ami. C'est une image de l'intercession. Nous allons vers Dieu pour ceux qui ont faim autour de nous. Et nous ne nous arrêtons pas de frapper."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "Jabès : une prière courte et audacieuse",
+   "titre": "Jabès, le fils de la douleur",
    "references": [
     "1 Ch 4:9-10",
     "Ps 81:11"
@@ -374,7 +359,7 @@
      "verset": "1 Ch 4:9-10"
     },
     {
-     "texte": "En hébreu, Jabès ressemble au mot « douleur ». Imagine grandir avec un nom qui veut dire « celui qui fait souffrir ». Chaque fois qu'on l'appelait, on lui rappelait la souffrance de sa naissance. Dans nos cultures, on sait combien un nom peut peser sur une vie. Certains enfants reçoivent des noms qui rappellent un deuil, une malédiction, une honte."
+     "texte": "Ta Bible écrit son nom « Jaebets ». En hébreu, il ressemble au mot « douleur ». Imagine grandir avec un nom qui veut dire « celui qui fait souffrir ». Chaque fois qu'on l'appelait, on lui rappelait la souffrance de sa naissance. Dans nos cultures, on sait combien un nom peut peser sur une vie. Certains enfants reçoivent des noms qui rappellent un deuil, une malédiction, une honte."
     },
     {
      "sous_titre": "Ce que Jabès a demandé"
@@ -383,7 +368,7 @@
      "texte": "Mais Jabès n'a pas accepté que son nom décide de son avenir. Il invoqua le Dieu d'Israël, en disant : si tu me bénis et que tu étendes mes limites, si ta main est avec moi, et si tu me préserves du malheur, en sorte que je ne sois pas dans la souffrance !"
     },
     {
-     "texte": "Quatre demandes simples : bénis-moi ; étends mes limites ; que ta main soit avec moi ; garde-moi du mal. Une prière de quelques secondes, mais pleine de foi."
+     "texte": "Quatre demandes simples : bénis-moi ; étends mes limites ; que ta main soit avec moi ; garde-moi du mal. Cette prière dure quelques secondes, mais elle est pleine de foi."
     },
     {
      "texte": "Et la Bible ajoute : et Dieu accorda ce qu'il avait demandé."
@@ -398,16 +383,16 @@
      "verset": "Ps 81:11"
     },
     {
-     "texte": "Demander la bénédiction de Dieu n'est pas égoïste si l'on demande aussi que sa main soit avec nous. Jabès ne voulait pas seulement plus de terres. Il voulait que la main de Dieu l'accompagne. Il ne voulait pas seulement éviter la douleur : il voulait ne pas causer de douleur, contrairement à ce que disait son nom."
+     "texte": "Demander la bénédiction de Dieu n'est pas égoïste si l'on demande aussi que sa main soit avec nous. Jabès ne voulait pas seulement plus de terres. Il voulait que la main de Dieu l'accompagne."
     },
     {
-     "texte": "Si tu portes un passé lourd, une étiquette, une histoire de souffrance, fais comme Jabès : présente-toi devant Dieu, et demande-lui avec foi de bénir ta vie et d'en changer le cours. La prière peut transformer une histoire qui avait mal commencé."
+     "texte": "Tu portes peut-être un passé lourd ou une histoire de souffrance. Fais comme Jabès. Viens devant Dieu, et demande-lui avec foi de bénir ta vie et de la changer. La prière peut transformer une histoire qui avait mal commencé."
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Salomon : demander ce qui plaît à Dieu",
+   "titre": "Salomon : demande ce que tu veux",
    "references": [
     "1 R 3:5-14"
    ],
@@ -449,16 +434,16 @@
      "texte": "Jacques nous encourage à faire la même prière : si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée."
     },
     {
-     "texte": "Parents qui ne savent plus comment élever un adolescent, responsables d'église face à un conflit, étudiants devant un choix d'orientation, commerçants devant une décision : demandez la sagesse. C'est une prière que Dieu aime exaucer."
+     "texte": "Des parents ne savent plus comment élever leur adolescent. Un responsable d'église fait face à un conflit. Un étudiant doit choisir ses études. Un commerçant doit prendre une décision. À tous, Dieu dit : demandez la sagesse. C'est une prière que Dieu aime exaucer."
     },
     {
-     "texte": "On raconte l'histoire d'une jeune femme élue présidente du groupe des femmes de son église, à vingt-six ans, alors que beaucoup de membres avaient l'âge de sa mère. Elle avait peur et se sentait incapable. Chaque matin, avant d'aller au travail, elle priait la prière de Salomon : « Je ne suis qu'une jeune femme, je n'ai point d'expérience. Donne-moi un cœur sage. » Plusieurs fois, au milieu de réunions tendues, une idée simple lui est venue au bon moment pour apaiser les esprits. Des années plus tard, une vieille maman lui a dit : « Quand tu as été élue, je pensais que tu ne tiendrais pas trois mois. Mais on voyait que tu ne parlais pas de toi-même. »"
+     "texte": "Imagine une jeune femme de vingt-six ans. On l'avait élue présidente du groupe des femmes de son église. Pourtant, beaucoup de ces femmes avaient l'âge de sa mère. Elle avait peur et se sentait incapable. Chaque matin, avant d'aller au travail, elle priait la prière de Salomon : « Je ne suis qu'une jeune femme, je n'ai point d'expérience. Donne-moi un cœur sage. » Plusieurs fois, au milieu de réunions tendues, une idée simple lui est venue au bon moment pour apaiser les esprits. Des années plus tard, une vieille maman lui a dit : « Quand tu as été élue, je pensais que tu ne tiendrais pas trois mois. Mais on voyait que tu ne parlais pas de toi-même. » Cette histoire est inventée pour t'aider à comprendre."
     }
    ]
   },
   {
    "numero": "10",
-   "titre": "David : « Jusqu'à quand, Éternel ? »",
+   "titre": "David : « Jusques à quand, Éternel ? »",
    "references": [
     "Ps 13:2-6"
    ],
@@ -473,16 +458,16 @@
      "verset": "Ps 13:2-6"
     },
     {
-     "texte": "Jusqu'à quand, Éternel ! m'oublieras-tu sans cesse ? Jusqu'à quand me cacheras-tu ta face ? Jusqu'à quand aurai-je des soucis dans mon âme, et chaque jour des chagrins dans mon cœur ? Jusqu'à quand mon ennemi s'élèvera-t-il contre moi ?"
+     "texte": "Jusques à quand, Éternel ! m'oublieras-tu sans cesse ? Jusques à quand me cacheras-tu ta face ? Jusques à quand aurai-je des soucis dans mon âme, et chaque jour des chagrins dans mon cœur ? Jusques à quand mon ennemi s'élèvera-t-il contre moi ?"
     },
     {
-     "texte": "Quatre fois « jusqu'à quand ». David ne cache pas sa fatigue, son impression que Dieu l'a oublié, sa tristesse quotidienne. Il dit la vérité à Dieu."
+     "texte": "David dit quatre fois « jusques à quand ». Aujourd'hui, nous disons : jusqu'à quand ? David ne cache pas sa fatigue, son impression que Dieu l'a oublié, sa tristesse quotidienne. Il dit la vérité à Dieu."
     },
     {
      "sous_titre": "Dire la vérité à Dieu"
     },
     {
-     "texte": "Dieu préfère une prière honnête à une prière hypocrite. Tu n'as pas besoin de faire semblant devant lui. Il connaît déjà ton cœur. Si tu es en colère, dis-le-lui. Si tu as l'impression qu'il t'a oublié, dis-le-lui. Si tu es fatigué d'attendre, dis-le-lui. La plainte adressée à Dieu est une forme de foi : on se plaint à lui, et non contre lui, parce qu'on croit encore qu'il peut agir."
+     "texte": "Dieu préfère une prière honnête à une prière hypocrite. Tu n'as pas besoin de faire semblant devant lui. Il connaît déjà ton cœur. Si tu es en colère, dis-le-lui. Si tu as l'impression qu'il t'a oublié, dis-le-lui. Si tu es fatigué d'attendre, dis-le-lui. Se plaindre à Dieu est une forme de foi. On lui parle parce qu'on croit encore qu'il peut agir."
     },
     {
      "sous_titre": "Le tournant"
@@ -491,21 +476,21 @@
      "texte": "Puis David continue : regarde, réponds-moi, Éternel, mon Dieu ! Donne à mes yeux la clarté, afin que je ne m'endorme pas du sommeil de la mort. Après la plainte, il demande."
     },
     {
-     "texte": "Et à la fin, quelque chose change : moi, j'ai confiance en ta bonté, j'ai de l'allégresse à cause de ton salut ; je chante à l'Éternel, car il m'a fait du bien."
+     "texte": "Et à la fin, quelque chose change : moi, j'ai confiance en ta bonté, j'ai de l'allégresse dans le cœur, à cause de ton salut ; je chante à l'Éternel, car il m'a fait du bien. L'allégresse, c'est une grande joie."
     },
     {
-     "texte": "La situation de David n'a peut-être pas encore changé. Mais son cœur a changé pendant qu'il priait. Il est passé de « jusqu'à quand ? » à « je chante ». C'est souvent cela, la puissance de la prière : avant de changer nos circonstances, elle change notre regard."
+     "texte": "La situation de David n'a peut-être pas encore changé. Mais son cœur a changé pendant qu'il priait. Il est passé de « jusques à quand ? » à « je chante ». C'est souvent cela, la puissance de la prière : avant de changer nos circonstances, elle change notre regard."
     },
     {
      "sous_titre": "Pour toi"
     },
     {
-     "texte": "Si tu es dans une saison de « jusqu'à quand » : une maladie qui dure, un enfant qui ne revient pas à Dieu, un travail qui ne vient pas, un mariage qui n'arrive pas, une souffrance qui n'en finit pas, prie comme David. Dis tout à Dieu. Demande-lui d'agir. Et termine en te rappelant sa bonté passée. La louange au milieu de l'attente est l'une des prières les plus précieuses aux yeux de Dieu."
+     "texte": "Toi aussi, tu dis peut-être « jusques à quand ». Une maladie dure. Un enfant ne revient pas à Dieu. Le travail ne vient pas. Le mariage n'arrive pas. Alors prie comme David. Dis tout à Dieu. Demande-lui d'agir. Et termine en te rappelant sa bonté passée. La louange au milieu de l'attente est l'une des prières les plus précieuses aux yeux de Dieu."
     }
    ]
   },
   {
-   "titre": "Questions que l'on se pose souvent",
+   "titre": "Les questions qu'on n'ose pas poser",
    "references": [
     "Romains 8:26",
     "Philippiens 4:7"
@@ -534,9 +519,6 @@
     },
     {
      "verset": "Ph 4:7"
-    },
-    {
-     "texte": "Dans la prochaine leçon, nous verrons comment organiser un rendez-vous quotidien avec Dieu, où la Parole et la prière se rencontrent."
     }
    ],
    "numero": "11"
@@ -638,7 +620,7 @@
    "question": "Qu'est-ce qui change à la fin du psaume 13 ?",
    "choix": [
     "Les ennemis de David meurent",
-    "Le cœur de David passe de « jusqu'à quand ? » à la confiance et au chant",
+    "Le cœur de David passe de « jusques à quand ? » à la confiance et au chant",
     "Rien ne change"
    ],
    "reponse": 1,
