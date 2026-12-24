@@ -132,39 +132,39 @@
        "id": "nc-1",
        "type": "nc",
        "n": 1,
-       "titre": "Tu as fait le bon choix"
+       "titre": "De la rue à la table du Roi"
       },
       {
        "id": "nc-2",
        "type": "nc",
        "n": 2,
-       "titre": "Dieu t'aime sans condition"
+       "titre": "Aimé au pire moment de ta vie"
       },
       {
        "id": "affermissement-1-le-salut",
-       "titre": "Tu es sauvé : ce que Dieu vient de faire pour toi"
+       "titre": "Le condamné qui repart libre"
       },
       {
        "id": "nc-5",
        "type": "nc",
        "n": 5,
-       "titre": "Une nouvelle naissance"
+       "titre": "Nicodème, l'homme qui vint la nuit"
       },
       {
        "id": "nc-6",
        "type": "nc",
        "n": 6,
-       "titre": "En Christ, une nouvelle identité"
-      },
-      {
-       "id": "affermissement-2-assurance-du-salut",
-       "titre": "Être sûr de ton salut : ne doute plus"
+       "titre": "Ton passé n'est plus ton nom"
       },
       {
        "id": "nc-8",
        "type": "nc",
        "n": 8,
-       "titre": "Les faits avant les sentiments"
+       "titre": "Le jour où tu ne sens plus rien"
+      },
+      {
+       "id": "affermissement-2-assurance-du-salut",
+       "titre": "Dans la main qui ne lâche pas"
       }
      ]
     },
