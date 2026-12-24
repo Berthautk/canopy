@@ -205,9 +205,9 @@ export function Admin() {
         <h3>En ce moment</h3>
         <div class="admin__direct"><b>{nombre(etat.presence.enLigne)}</b><span>personne{etat.presence.enLigne > 1 ? 's' : ''} connectée{etat.presence.enLigne > 1 ? 's' : ''} en ce moment<br /><small>application ouverte à l'écran · mis à jour {new Date(etat.majLe).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></span></div>
         {etat.presence.uniques && <div class="admin__uniques">
-          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures{pu.eclairs && <small>dont {nombre(pu.eclairs.h24)} visite{pu.eclairs.h24 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
-          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours{pu.eclairs && <small>dont {nombre(pu.eclairs.j7)} visite{pu.eclairs.j7 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
-          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours{pu.eclairs && <small>dont {nombre(pu.eclairs.j30)} visite{pu.eclairs.j30 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 24 dernières heures{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.h24)} visite{pu.eclairs.h24 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.h24)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 7 derniers jours{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.j7)} visite{pu.eclairs.j7 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j7)}</b></p>
+          <p class="admin__ligne"><span>Personnes différentes, ces 30 derniers jours{pu.eclairs && <small style="display:block">dont {nombre(pu.eclairs.j30)} visite{pu.eclairs.j30 > 1 ? 's' : ''} éclair</small>}</span><b>{nombre(etat.presence.uniques.j30)}</b></p>
           <p class="admin__ligne"><span>Téléphones comptés depuis le début de ce nouveau comptage</span><b>{nombre(etat.presence.uniques.tous)}</b></p>
           <p class="ligne__desc">Un téléphone = une personne. Visite éclair : un téléphone vu un seul moment, moins de 2 minutes en tout. Les tests automatiques faits sur le site avant le 24 décembre 2026 sont dans ce groupe.</p>
         </div>}
