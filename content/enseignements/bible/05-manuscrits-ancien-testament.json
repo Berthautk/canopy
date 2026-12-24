@@ -1,584 +1,598 @@
 {
  "id": "bible-05-manuscrits-ancien-testament",
- "titre": "Les manuscrits de l'Ancien Testament : des scribes à Qumrân",
+ "titre": "La grotte qui gardait Ésaïe",
  "serie": "Connaître la Bible",
  "theme": "Bible",
  "auteur": "Yeshaya",
- "resume": "Comment l'Ancien Testament a été écrit, copié et transmis pendant plus de deux mille ans : le travail minutieux des scribes et des Massorètes, la découverte des manuscrits de la mer Morte en 1947, les autres témoins anciens, et ce que tout cela prouve sur la fidélité du texte.",
- "decision": "Je lis l'Ancien Testament avec confiance, sachant avec quel soin il a été transmis.",
+ "resume": "Un berger lance une pierre dans une grotte. Un pot se casse, et un livre endormi depuis deux mille ans se réveille. La Bible a-t-elle été changée ?",
+ "decision": "Je sors ma Bible de sa jarre : je l'ouvre chaque jour.",
  "image": "/assets/etude-biblique/rouleau-ancien.webp",
  "verset_de_base": "És 40:8",
- "lecture_minutes": 30,
+ "lecture_minutes": 29,
  "objectifs": [
-  "Savoir sur quels supports et dans quelles langues l'Ancien Testament a été écrit.",
-  "Comprendre comment les scribes et les Massorètes copiaient les Écritures.",
-  "Connaître la découverte de Qumrân et ce qu'elle a montré.",
-  "Connaître les autres témoins anciens du texte.",
-  "Pouvoir expliquer pourquoi l'Ancien Testament n'a pas été changé."
+  "Connaître la découverte des grottes de Qumrân.",
+  "Savoir comment on copiait les Écritures à la main.",
+  "Expliquer honnêtement ce qui a changé, et ce qui n'a pas changé.",
+  "Voir la main de Dieu qui veille sur sa Parole."
  ],
- "introduction": "Imagine que quelqu'un te remette une lettre écrite par ton arrière-arrière-grand-père. Tu voudrais savoir si c'est bien lui qui l'a écrite, et si personne n'a modifié son contenu en chemin. Pour l'Ancien Testament, la question est encore plus grande : certains de ses livres ont été écrits il y a plus de trois mille ans. Comment pouvons-nous être sûrs que ce que nous lisons aujourd'hui correspond à ce qu'ont écrit Moïse, David ou Ésaïe ?\n\nBeaucoup de gens répondent sans avoir étudié la question : « Ça a forcément été changé, c'est trop vieux. » Dans cet enseignement, nous allons regarder les faits : comment l'Ancien Testament a été copié pendant des siècles, et ce que les découvertes du vingtième siècle ont révélé. Tu verras que l'histoire de ces manuscrits est l'une des plus belles preuves de la fidélité de Dieu envers sa Parole.",
+ "introduction": "Nous sommes près de la mer Morte, en 1947. De jeunes bergers bédouins gardent leurs bêtes au pied des falaises. D'après le récit le plus connu, l'un d'eux cherche une chèvre perdue. Il lance une pierre dans le trou d'un rocher, et il entend un bruit de poterie cassée.\n\nDans la grotte, il y a de grandes jarres. Dans une jarre, il y a des rouleaux enveloppés dans du tissu. Le berger ne le sait pas encore, mais il vient de trouver un livre d'Ésaïe copié plus de cent ans avant la naissance de Jésus.\n\nQuelqu'un t'a peut-être dit : « La Bible est trop vieille. On l'a forcément changée. » Entrons ensemble dans la grotte, et comparons.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Écrire dans l'Antiquité",
-   "references": [
-    "Ex 17:14",
-    "Jr 36:2",
-    "Ps 45:2"
-   ],
+   "titre": "Un bruit dans le noir",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Les langues de l'Ancien Testament"
+     "sous_titre": "Des cuirs vendus au marché"
     },
     {
-     "texte": "L'Ancien Testament a été écrit presque entièrement en hébreu, la langue du peuple d'Israël. Quelques passages, notamment dans les livres d'Esdras et de Daniel, sont écrits en araméen, la langue internationale de l'empire perse, que les Juifs ont parlée après l'exil. L'hébreu s'écrit de droite à gauche, et à l'origine on n'écrivait que les consonnes, sans les voyelles."
+     "texte": "Les bergers ne savent pas lire ces rouleaux. Ils les vendent à des marchands de Bethléhem. Les rouleaux passent de main en main, et des savants finissent par les voir. Ils comprennent que ces textes ont environ deux mille ans."
     },
     {
-     "sous_titre": "Écrire sur ordre de Dieu"
+     "texte": "Alors on fouille toute la région. Entre 1947 et 1956, on trouve des textes dans onze grottes, près d'un lieu appelé Qumrân. Il y a quelques grands rouleaux, et surtout des milliers de petits morceaux, parfois pas plus grands qu'un ongle. Ils viennent d'environ neuf cents rouleaux différents."
     },
     {
-     "verset": "Ex 17:14"
+     "sous_titre": "Qui les avait cachés ?"
     },
     {
-     "texte": "Dès l'époque de Moïse, Dieu ordonne de mettre ses paroles par écrit : écris cela dans le livre, pour que le souvenir s'en conserve. Plus tard, il dira à Jérémie : prends un livre, et tu y écriras toutes les paroles que je t'ai dites (Jérémie 36:2). Dieu a voulu une Parole écrite, et non seulement transmise de bouche à oreille."
+     "texte": "Beaucoup de savants pensent qu'un groupe de Juifs très religieux vivait à cet endroit. Vers l'an 68, l'armée romaine approchait. Ils auraient alors caché leurs livres pour les sauver."
     },
     {
-     "sous_titre": "Les supports"
-    },
-    {
-     "texte": "On écrivait sur différents supports : des tablettes de pierre ou d'argile, des tessons de poterie pour les notes courtes, et surtout des rouleaux. Les rouleaux étaient faits de papyrus, une plante d'Égypte dont on fabriquait des feuilles, ou de parchemin, c'est-à-dire de peau d'animal préparée. Les feuilles étaient cousues bout à bout, puis enroulées autour d'un bâton. Le psalmiste compare sa langue au roseau, c'est-à-dire à la plume, d'un habile écrivain (Psaume 45:2)."
-    },
-    {
-     "sous_titre": "Un matériau fragile"
-    },
-    {
-     "texte": "Le papyrus et le parchemin s'usent, se déchirent, pourrissent dans l'humidité. Un rouleau très utilisé ne durait pas indéfiniment. C'est pourquoi il fallait sans cesse recopier les Écritures à la main. Pendant plus de deux mille ans, jusqu'à l'invention de l'imprimerie au quinzième siècle, chaque Bible était une copie faite à la main."
-    },
-    {
-     "sous_titre": "Une langue qui a traversé les siècles"
-    },
-    {
-     "texte": "L'hébreu biblique a longtemps été une langue que l'on lisait à la synagogue sans plus la parler à la maison. Puis, au vingtième siècle, il est redevenu une langue vivante, parlée chaque jour par des millions de personnes. Un enfant qui parle l'hébreu moderne peut lire, avec un peu d'effort, des passages écrits il y a près de trois mille ans. Peu de langues au monde ont connu une telle continuité. C'est encore un signe que la Parole écrite n'a pas été perdue."
+     "texte": "Ces hommes ne sont jamais revenus les chercher. Ils ont peut-être cru que tout était perdu. Dieu, lui, savait où étaient les jarres."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/grotte.webp"
   },
   {
    "numero": "2",
-   "titre": "Les scribes : des copistes consacrés",
+   "titre": "Un contrat dans un vase",
    "references": [
-    "Esd 7:6",
-    "Esd 7:10"
+    "Jérémie 32:14-15"
    ],
    "blocs": [
     {
-     "sous_titre": "Un métier sacré"
+     "sous_titre": "Le champ de Jérémie"
     },
     {
-     "texte": "Dans l'Israël ancien, copier les Écritures était un métier respecté, confié à des scribes. Esdras était un scribe versé dans la loi de Moïse (Esdras 7:6). Il avait appliqué son cœur à étudier et à mettre en pratique la loi de l'Éternel, et à enseigner au milieu d'Israël les lois et les ordonnances (Esdras 7:10). Pour les scribes, copier la Parole de Dieu n'était pas un simple travail : c'était un service rendu à Dieu."
+     "texte": "Pourquoi mettre un livre dans une jarre ? La Bible elle-même nous montre cette habitude. Jérémie est en prison. L'armée de Babylone entoure la ville. Tout va être détruit. Et Dieu lui demande d'acheter un champ !"
     },
     {
-     "sous_titre": "Des règles très strictes"
+     "texte": "Jérémie paie, il signe le contrat, puis il dit à Baruc :"
     },
     {
-     "texte": "Les traditions juives ont gardé la mémoire des règles que les scribes suivaient, surtout pour les rouleaux utilisés dans les synagogues. Elles ont été écrites plus tard dans le Talmud et d'autres traités, mais elles reflètent des habitudes anciennes. Le scribe devait utiliser un parchemin préparé selon des règles précises, une encre spéciale, et copier lettre par lettre en regardant le modèle, sans écrire de mémoire. Il ne devait pas écrire le nom de Dieu sans une préparation particulière. Un rouleau contenant trop d'erreurs ne devait pas être utilisé."
+     "verset": "Jr 32:14-15"
     },
     {
-     "sous_titre": "Compter les lettres"
+     "texte": "Ce papier dans un vase de terre veut dire : « Nous reviendrons. Ce n'est pas la fin. »"
     },
     {
-     "texte": "Plus tard, les copistes ont même pris l'habitude de compter les lettres, les mots et les versets de chaque livre, et de noter quel était le mot ou la lettre du milieu. Quand ils avaient fini une copie, ils recomptaient pour vérifier qu'aucune lettre n'avait été oubliée ou ajoutée. Imagine le travail : compter les lettres d'un livre entier, à la main, à la lumière d'une lampe !"
+     "sous_titre": "Un livre qui attend"
     },
     {
-     "sous_titre": "Pourquoi tant de soin ?"
+     "texte": "Les jarres de Qumrân ont fait le même travail. L'air de cette région est très sec, et les rouleaux ont tenu près de deux mille ans dans le noir. Pendant ce temps, des empires sont nés et tombés. Des gens disaient : « Le texte a sûrement changé. » Et la réponse attendait dans une grotte."
     },
     {
-     "texte": "Les scribes savaient qu'ils copiaient la Parole de Dieu. Ils prenaient au sérieux l'avertissement : vous n'ajouterez rien à ce que je vous prescris, et vous n'en retrancherez rien (Deutéronome 4:2). Ce respect profond a été un des moyens que Dieu a utilisés pour garder son texte."
+     "texte": "Tu as peut-être déposé une prière devant Dieu il y a longtemps. Elle n'est pas perdue. Ce que Dieu garde est bien gardé."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/jarre-argile.webp"
   },
   {
    "numero": "3",
-   "titre": "Les Massorètes",
-   "references": [
-    "Ne 8:8",
-    "Ps 119:18"
-   ],
+   "titre": "Sept mètres de cuir",
+   "references": [],
    "blocs": [
-    {
-     "sous_titre": "Qui étaient-ils ?"
-    },
-    {
-     "texte": "Entre le sixième et le dixième siècle après Jésus-Christ, des familles de savants juifs, surtout à Tibériade, au bord du lac de Galilée, ont poursuivi ce travail. On les appelle les Massorètes, d'un mot qui veut dire « tradition ». La famille la plus célèbre est celle de Ben Asher."
-    },
-    {
-     "sous_titre": "Ajouter les voyelles sans toucher aux lettres"
-    },
-    {
-     "texte": "Comme l'hébreu ne s'écrivait qu'avec des consonnes, la prononciation se transmettait oralement. Pour qu'elle ne se perde pas, les Massorètes ont inventé un système de petits points et de traits, placés au-dessus et en dessous des lettres, pour indiquer les voyelles et la manière de chanter le texte. Mais remarque bien : ils n'ont pas changé une seule lettre du texte. Ils ont ajouté des signes autour des lettres, par respect pour le texte reçu."
-    },
-    {
-     "sous_titre": "Des notes dans les marges"
-    },
-    {
-     "texte": "Ils ont aussi écrit dans les marges des milliers de petites notes, appelées la Massora : combien de fois un mot apparaît dans la Bible, où se trouve le milieu d'un livre, quelles sont les orthographes rares. Quand ils pensaient qu'un mot devait se lire autrement, ils ne corrigeaient pas le texte : ils mettaient une note dans la marge. Le texte restait intact."
-    },
-    {
-     "sous_titre": "Le Codex d'Alep et le Codex de Leningrad"
-    },
-    {
-     "texte": "Deux manuscrits massorétiques sont particulièrement célèbres. Le Codex d'Alep, copié vers l'an 930, était considéré comme le modèle le plus parfait ; une partie a malheureusement été perdue au vingtième siècle, mais une grande partie est conservée à Jérusalem. Le Codex de Leningrad, achevé en 1008, conservé aujourd'hui à Saint-Pétersbourg, est le plus ancien manuscrit complet de toute la Bible hébraïque. C'est sur lui que reposent la plupart des éditions savantes de l'Ancien Testament hébreu aujourd'hui."
-    }
-   ]
-  },
-  {
-   "numero": "4",
-   "titre": "Le problème avant 1947",
-   "references": [
-    "És 40:8",
-    "Mt 5:18"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Mille ans d'écart"
-    },
-    {
-     "texte": "Avant le milieu du vingtième siècle, il y avait une question que les sceptiques posaient souvent. Les plus anciens manuscrits complets de l'Ancien Testament hébreu dataient du neuvième et du dixième siècle après Jésus-Christ. Or le prophète Ésaïe, par exemple, a écrit huit siècles avant Jésus-Christ. Entre l'original et les plus anciennes copies connues, il y avait donc plus de mille six cents ans. Que s'était-il passé pendant tout ce temps ? Les copistes avaient-ils changé le texte ?"
-    },
-    {
-     "sous_titre": "La réponse de la foi"
-    },
-    {
-     "texte": "Les croyants répondaient que Dieu avait gardé sa Parole. L'herbe sèche, la fleur tombe ; mais la parole de notre Dieu subsiste éternellement (Ésaïe 40:8). Jésus avait dit que pas un seul iota, pas un seul trait de lettre de la loi ne disparaîtrait (Matthieu 5:18). Mais pendant longtemps, on n'avait pas de manuscrit très ancien pour le montrer. Puis vint 1947."
-    }
-   ]
-  },
-  {
-   "numero": "5",
-   "titre": "La découverte de Qumrân",
-   "references": [
-    "Jr 32:14",
-    "Ps 102:19"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Un berger et une chèvre"
-    },
-    {
-     "texte": "Au début de l'année 1947, près de la mer Morte, dans le désert de Judée, de jeunes bergers bédouins cherchaient une chèvre égarée dans les falaises. L'un d'eux, selon le récit le plus connu, lança une pierre dans l'ouverture d'une grotte et entendit un bruit de poterie brisée. En entrant, ils trouvèrent de grandes jarres en terre cuite. Dans certaines d'entre elles, il y avait de vieux rouleaux enveloppés de lin."
-    },
-    {
-     "sous_titre": "Des jarres pour conserver"
-    },
-    {
-     "texte": "C'était exactement la manière dont on conservait les documents précieux dans l'Antiquité. Le prophète Jérémie lui-même, quand il acheta un champ, reçut cet ordre : prends ces écrits et mets-les dans un vase de terre, afin qu'ils se conservent longtemps (Jérémie 32:14). Le climat très sec de la région de la mer Morte a fait le reste : il a protégé ces rouleaux pendant près de deux mille ans."
-    },
-    {
-     "sous_titre": "Onze grottes"
-    },
-    {
-     "texte": "Les bergers vendirent les premiers rouleaux à des marchands, et ceux-ci finirent par attirer l'attention des savants. Entre 1947 et 1956, des archéologues et des bédouins explorèrent la région et découvrirent onze grottes contenant des manuscrits, près d'un site appelé Qumrân. Au total, des dizaines de milliers de fragments, appartenant à environ neuf cents manuscrits différents."
-    },
-    {
-     "sous_titre": "Une bibliothèque juive d'avant Jésus"
-    },
-    {
-     "texte": "Ces manuscrits ont été copiés entre le troisième siècle avant Jésus-Christ et le premier siècle après Jésus-Christ. Ils ont probablement été cachés dans les grottes vers l'an 68, au moment de la guerre entre les Juifs et les Romains, qui a conduit à la destruction de Jérusalem en l'an 70. Beaucoup de savants pensent qu'ils appartenaient à une communauté juive très stricte qui vivait à Qumrân."
-    }
-   ]
-  },
-  {
-   "numero": "6",
-   "titre": "Ce que contenaient les manuscrits",
-   "references": [
-    "És 53:11"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Tous les livres sauf un"
-    },
-    {
-     "texte": "Environ deux cents des manuscrits de Qumrân sont des copies de livres de l'Ancien Testament. On a trouvé des fragments de tous les livres de la Bible hébraïque, sauf celui d'Esther. Certains livres étaient très présents, comme les Psaumes, le Deutéronome et Ésaïe : cela montre quels livres étaient le plus lus et aimés à cette époque."
-    },
     {
      "sous_titre": "Le grand rouleau d'Ésaïe"
     },
     {
-     "texte": "Le trésor le plus célèbre est le grand rouleau d'Ésaïe, trouvé dans la première grotte. Il mesure plus de sept mètres de long et contient les soixante-six chapitres du livre d'Ésaïe, en cinquante-quatre colonnes. Il a été copié environ un siècle et demi avant Jésus-Christ. Il est donc environ mille ans plus ancien que les plus anciens manuscrits complets d'Ésaïe connus avant 1947. On peut le voir aujourd'hui à Jérusalem, dans un musée construit spécialement pour les manuscrits de la mer Morte."
+     "texte": "Parmi les premiers rouleaux, l'un est extraordinaire. Déroule-le, et il mesure plus de sept mètres, plus long qu'une grande voiture. Il contient tout le livre d'Ésaïe, du premier au dernier chapitre. On le date en général d'un peu plus de cent ans avant Jésus."
     },
     {
-     "sous_titre": "La comparaison"
+     "texte": "Jésus a lu Ésaïe dans la synagogue de Nazareth. Le rouleau qu'il a tenu ressemblait à celui-là."
     },
     {
-     "texte": "Les savants ont comparé ce rouleau avec le texte massorétique copié mille ans plus tard. Le résultat a étonné même les sceptiques : dans leur immense majorité, les différences sont des questions d'orthographe, de petites variantes de mots, des lettres oubliées ou ajoutées par un copiste, qui ne changent pas le sens. Le message du livre est le même. Mille ans de copies à la main n'avaient pas déformé le texte."
+     "sous_titre": "Pourquoi c'était si important"
     },
     {
-     "sous_titre": "Le chapitre 53 avant Jésus"
+     "texte": "Avant 1947, les copies complètes de la Bible en hébreu avaient environ mille ans. Elles étaient donc bien plus jeunes que Jésus. Entre Ésaïe et ces copies, il y avait un grand trou. Personne ne pouvait dire avec certitude ce qui s'était passé pendant tout ce temps."
     },
     {
-     "texte": "Le grand rouleau contient le chapitre 53 d'Ésaïe, qui décrit le Serviteur méprisé, blessé pour nos péchés, brisé pour nos iniquités. Ce texte a été copié plus d'un siècle avant la naissance de Jésus. Personne ne peut donc dire que les chrétiens l'ont écrit ou modifié après la crucifixion pour le faire correspondre à Jésus. La prophétie était déjà là, dans une jarre au bord de la mer Morte, avant que Jésus ne naisse à Bethléem."
+     "texte": "Puis on a trouvé une copie d'Ésaïe plus vieille de mille ans. On pouvait enfin poser les deux textes côte à côte."
     },
     {
-     "sous_titre": "Un petit mot en plus"
+     "sous_titre": "Presque tous les livres"
     },
     {
-     "texte": "Il y a même un détail émouvant. Au verset 11, le texte massorétique dit : à cause du travail de son âme, il rassasiera ses regards. Le rouleau de Qumrân, comme la vieille traduction grecque de la Septante, ajoute un mot : après les souffrances de son âme, il verra la lumière. Beaucoup y voient une allusion à la résurrection du Serviteur. Certaines traductions modernes françaises ont intégré ce mot."
+     "texte": "Les grottes contenaient aussi des morceaux de presque tous les livres de l'Ancien Testament. On n'a pas trouvé Esther. Les livres les plus nombreux sont les Psaumes, le Deutéronome et Ésaïe. Ce sont aussi trois livres que Jésus et les apôtres citent souvent."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/rouleau-parchemin.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Blessé pour nos péchés",
+   "references": [
+    "Ésaïe 53:4-6"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Un chapitre écrit avant la croix"
+    },
+    {
+     "texte": "Lis lentement ces versets, comme si tu ne les avais jamais entendus :"
+    },
+    {
+     "verset": "Es 53:4-6"
+    },
+    {
+     "texte": "De qui parle ce texte ? Beaucoup de lecteurs répondent aussitôt : « De Jésus. » Et certains ajoutent : « Alors, des chrétiens l'ont écrit après sa mort. »"
+    },
+    {
+     "texte": "Ce n'est pas possible. Ce chapitre se trouve dans le rouleau de la grotte. Il a été copié avant que Marie et Joseph soient nés."
+    },
+    {
+     "sous_titre": "Regarde les détails"
+    },
+    {
+     "texte": "Il souffre sans se défendre, « semblable à un agneau qu'on mène à la boucherie » (Ésaïe 53:7). Devant ses juges, Jésus s'est tu. On a mis « son tombeau avec le riche » (Ésaïe 53:9). Un homme riche, Joseph d'Arimathée, a donné son propre tombeau pour Jésus (Matthieu 27:57-60). Il est « mis au nombre des malfaiteurs » (Ésaïe 53:12). Jésus a été crucifié entre deux brigands."
+    },
+    {
+     "sous_titre": "Ton nom dans ce chapitre"
+    },
+    {
+     "texte": "Relis encore une fois, et remplace « nos » par « mes » : « Il était blessé pour mes péchés. » Des siècles avant ta naissance, Dieu avait déjà prévu de te sauver."
+    }
+   ],
+   "image": "/assets/objets-bibliques/croix-sur-colline.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Alors, qu'est-ce qui a changé ?",
+   "references": [],
+   "blocs": [
+    {
+     "sous_titre": "Une réponse honnête"
+    },
+    {
+     "texte": "Les savants ont comparé le rouleau de la grotte et les copies écrites mille ans plus tard. Il ne faut pas exagérer : les deux textes ne sont pas exactement pareils. On compte plus de deux mille petites différences."
+    },
+    {
+     "texte": "Le plus souvent, c'est une autre façon d'écrire le même mot. En français, certains écrivent « clé » et d'autres « clef ». Tu ouvres la même porte. Il y a aussi des lettres oubliées et des mots changés de place."
+    },
+    {
+     "texte": "Quelques différences sont plus intéressantes. Dans Ésaïe 53:11, le rouleau ajoute que le serviteur verra « la lumière » après sa souffrance. Certaines Bibles d'aujourd'hui ont mis ce mot dans leur traduction."
+    },
+    {
+     "sous_titre": "Ce qui n'a pas changé"
+    },
+    {
+     "texte": "Le livre est le même. C'est le même Dieu saint, les mêmes reproches, les mêmes promesses et le même serviteur qui souffre. Après mille ans de copies à la main, tu lis le même message."
+    },
+    {
+     "texte": "Ne dis donc pas à un ami : « Il n'y a aucune différence. » S'il vérifie, il ne te croira plus. Dis-lui la vérité : « Il y a de petites différences. Nous les connaissons, et le message est resté le même. »"
+    }
+   ],
+   "image": "/assets/etude-biblique/loupe-et-carte.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Une plume, une peau et beaucoup de patience",
+   "references": [],
+   "blocs": [
+    {
+     "sous_titre": "La langue"
+    },
+    {
+     "texte": "L'Ancien Testament a été écrit presque entièrement en hébreu. On écrit cette langue de droite à gauche. Quelques passages, dans Esdras et Daniel surtout, sont en araméen, une langue parlée dans les grands empires de l'époque."
+    },
+    {
+     "sous_titre": "Les feuilles"
+    },
+    {
+     "texte": "On écrivait surtout sur deux matières. Le papyrus venait d'une plante d'Égypte. Le parchemin était une peau d'animal nettoyée, tendue et séchée. On cousait les feuilles les unes aux autres, puis on les roulait."
+    },
+    {
+     "texte": "Pense au travail. Il fallait des peaux de plusieurs animaux pour un seul long livre. Il fallait préparer l'encre, tailler la plume et tracer chaque lettre."
+    },
+    {
+     "sous_titre": "Tout recommencer, toujours"
+    },
+    {
+     "texte": "Un rouleau s'use. Les doigts le touchent, l'humidité l'attaque, les insectes le mangent. Quand il devenait trop vieux, on le copiait. Puis on copiait la copie. Pendant plus de deux mille ans, chaque Bible du monde est passée par la main d'un homme penché sur une table."
+    },
+    {
+     "texte": "Aujourd'hui, tu fais défiler tout ce travail avec un seul doigt."
+    }
+   ],
+   "image": "/assets/objets-bibliques/lampe-a-huile.webp"
   },
   {
    "numero": "7",
-   "titre": "Les autres témoins anciens",
+   "titre": "L'homme qui avait appliqué son cœur",
    "references": [
-    "Ps 12:7",
-    "Ac 15:21"
+    "Esdras 7:10",
+    "Deutéronome 4:2"
    ],
    "blocs": [
     {
-     "sous_titre": "La Septante"
+     "sous_titre": "Esdras, le scribe"
     },
     {
-     "texte": "Nous avons vu dans l'enseignement sur le canon que l'Ancien Testament avait été traduit en grec à Alexandrie, à partir du troisième siècle avant Jésus-Christ. Cette traduction, la Septante, est un témoin précieux du texte hébreu qu'utilisaient les traducteurs, bien avant les Massorètes."
+     "texte": "Un scribe est un homme qui copie et enseigne les Écritures. Le plus connu dans la Bible s'appelle Esdras. Voici comment la Bible parle de lui :"
     },
     {
-     "sous_titre": "Le Pentateuque samaritain"
+     "verset": "Esd 7:10"
     },
     {
-     "texte": "Les Samaritains, ce peuple dont parlent les évangiles, ne recevaient comme Écriture que les cinq livres de Moïse. Ils les ont recopiés de leur côté, avec leur propre écriture, pendant des siècles, sans contact avec les scribes juifs, avec qui ils étaient brouillés. Leur texte présente des différences, notamment là où ils ont adapté certains passages en faveur de leur temple sur le mont Garizim. Mais pour l'essentiel, il confirme le même texte. Deux familles qui ne se parlaient pas ont gardé le même héritage."
+     "texte": "Regarde l'ordre : étudier, mettre en pratique, puis enseigner. Beaucoup veulent commencer par la fin. Ils veulent parler aux autres d'une Parole qu'ils ne vivent pas encore. Esdras a commencé par son propre cœur."
     },
     {
-     "sous_titre": "Les traductions anciennes"
+     "sous_titre": "Des règles sévères"
     },
     {
-     "texte": "Il y a encore les Targums, des paraphrases en araméen lues dans les synagogues ; la Peshitta, une traduction en syriaque faite par des chrétiens d'Orient dans les premiers siècles ; la Vulgate latine de Jérôme, traduite directement de l'hébreu vers l'an 400. Toutes ces traductions, faites à des époques et dans des lieux différents, permettent de vérifier le texte hébreu."
+     "texte": "Les traditions juives racontent avec quel soin on copiait les rouleaux de la synagogue. Le copiste devait regarder son modèle, et ne pas écrire de mémoire, même s'il connaissait le texte par cœur. Il écrivait le nom de Dieu avec un respect particulier. Et un rouleau avec trop de fautes ne pouvait plus être lu en public."
     },
     {
-     "sous_titre": "Les citations"
+     "texte": "Plus tard, des copistes ont même compté les mots et les lettres de certains livres. Si le compte n'était pas bon, il fallait chercher l'erreur."
     },
     {
-     "texte": "Enfin, l'Ancien Testament est cité des centaines de fois dans le Nouveau Testament, et des milliers de fois par les auteurs juifs et chrétiens des premiers siècles. Comme des témoins dispersés dans plusieurs villages qui racontent la même histoire, tous ces témoins indépendants confirment le texte."
+     "sous_titre": "Un avertissement pris au sérieux"
+    },
+    {
+     "verset": "Dt 4:2"
+    },
+    {
+     "texte": "Tu ne copies sans doute pas de rouleaux. Mais quand tu répètes un verset à quelqu'un, tu peux avoir le même soin. Vérifie-le avant de le citer. N'ajoute pas tes mots à ceux de Dieu."
     }
-   ]
+   ],
+   "image": "/assets/vie-chretienne/homme-etudie-la-bible.webp"
   },
   {
    "numero": "8",
-   "titre": "Les plus anciens fragments",
-   "references": [
-    "Nb 6:24-26"
-   ],
+   "titre": "Les petits points sous les lettres",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Deux petits rouleaux d'argent"
+     "sous_titre": "Une langue sans voyelles"
     },
     {
-     "texte": "En 1979, des archéologues fouillaient des tombes anciennes à Jérusalem, dans un lieu appelé Ketef Hinnom. Ils y trouvèrent deux minuscules rouleaux d'argent, pas plus grands qu'un doigt, qu'on portait sans doute comme des amulettes. Il fallut des années de travail délicat pour les dérouler sans les briser. On y découvrit, gravée dans l'argent, la bénédiction que Dieu avait donnée aux prêtres : que l'Éternel te bénisse, et qu'il te garde ! Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce ! (Nombres 6:24-26)."
+     "texte": "Essaie de lire ceci : « D ST BN ». Tu as peut-être deviné : « Dieu est bon. » L'hébreu ancien s'écrivait un peu comme cela, presque sans voyelles. Les gens connaissaient la langue, et ils savaient prononcer."
     },
     {
-     "sous_titre": "Le plus ancien texte biblique connu"
+     "texte": "Mais les siècles ont passé. Les Juifs vivaient dans beaucoup de pays, et ils parlaient d'autres langues. La bonne prononciation risquait de se perdre."
     },
     {
-     "texte": "Ces rouleaux datent d'environ six cents ans avant Jésus-Christ, c'est-à-dire de l'époque du prophète Jérémie, avant la destruction du premier temple. Ce sont les plus anciens fragments connus d'un texte de la Bible. Ils montrent que ce passage du livre des Nombres existait déjà, sous cette forme, à cette époque. Ironie de l'histoire : un objet que certains utilisaient sans doute comme une protection magique nous a conservé une bénédiction biblique, qui nous rappelle que c'est l'Éternel seul qui bénit et qui garde."
+     "sous_titre": "Les Massorètes"
     },
     {
-     "sous_titre": "Le papyrus Nash"
+     "texte": "Entre le septième et le dixième siècle environ, des savants juifs ont trouvé une solution. On les appelle les Massorètes. Beaucoup vivaient à Tibériade, au bord du lac de Galilée, là où Jésus avait marché."
     },
     {
-     "texte": "Avant Qumrân, on connaissait déjà un petit papyrus, acheté en Égypte au début du vingtième siècle par un collectionneur anglais nommé Nash. Il contient les dix commandements et la prière juive appelée le Shema : écoute, Israël ! l'Éternel, notre Dieu, est le seul Éternel (Deutéronome 6:4). Il date d'environ un ou deux siècles avant Jésus-Christ."
+     "texte": "Ils ont inventé de petits points et de petits traits pour noter les voyelles. Ils auraient pu écrire de nouvelles lettres au milieu du texte. Ils ne l'ont pas fait. Ils ont placé leurs signes autour des lettres, pour ne pas toucher au texte reçu."
+    },
+    {
+     "texte": "Quand un mot leur paraissait étrange, ils ne le corrigeaient pas en silence. Ils écrivaient une note dans la marge."
+    },
+    {
+     "sous_titre": "Une belle humilité"
+    },
+    {
+     "texte": "Voilà une leçon pour nous. Devant un verset qui nous gêne, nous voulons vite l'arranger. Ces hommes ont laissé le texte comme il était, et ils ont noté leur question à côté. Fais de même : garde le verset, et garde ta question."
+    },
+    {
+     "texte": "Leur plus ancienne Bible complète a été terminée vers l'an 1008. On l'appelle le Codex de Leningrad. Un codex est un livre avec des pages. Beaucoup de traductions d'aujourd'hui s'appuient sur lui."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/bible-annotee.webp"
   },
   {
    "numero": "9",
-   "titre": "Comment on retrouve le texte d'origine",
+   "titre": "Le roi qui déchirait les livres",
    "references": [
-    "Pr 25:2",
-    "Ac 17:11"
+    "Daniel 11:32"
    ],
    "blocs": [
     {
-     "sous_titre": "La critique textuelle"
+     "sous_titre": "Antiochos"
     },
     {
-     "texte": "Quand des manuscrits ne disent pas exactement la même chose, des spécialistes les comparent pour retrouver le texte le plus proche de l'original. On appelle ce travail la critique textuelle. Le mot « critique » ne veut pas dire ici qu'on critique la Bible : il veut dire qu'on examine soigneusement les témoins, comme un juge examine les témoignages."
+     "texte": "Environ cent soixante-dix ans avant Jésus, un roi grec de Syrie domine le pays des Juifs. Il s'appelle Antiochos. Il veut que tous vivent et prient comme les Grecs. Il installe un autre culte dans le temple de Jérusalem."
     },
     {
-     "sous_titre": "Les erreurs typiques des copistes"
+     "texte": "Un livre juif de cette époque, le premier livre des Maccabées, raconte la suite. On déchirait les livres de la loi, et on les brûlait. Celui chez qui l'on trouvait un rouleau risquait la mort."
     },
     {
-     "texte": "Les erreurs des copistes sont souvent faciles à reconnaître. Un copiste peut sauter une ligne quand deux lignes finissent par le même mot. Il peut écrire deux fois le même mot. Il peut confondre deux lettres hébraïques qui se ressemblent. Ces erreurs involontaires sont repérées en comparant les copies entre elles."
+     "sous_titre": "Des familles qui ont choisi"
     },
     {
-     "sous_titre": "Une Bible qui indique ses variantes"
+     "texte": "Pense à une mère de famille à cette époque. Un rouleau est caché chez elle. Les soldats avancent dans la rue. Beaucoup de Juifs ont dû choisir entre leur vie et la Parole. Le prophète Daniel avait écrit :"
     },
     {
-     "texte": "Les bonnes Bibles d'étude indiquent parfois en note : « certains manuscrits ont… » ou « hébreu incertain ». Ce n'est pas un aveu de faiblesse : c'est un signe d'honnêteté. Les savants ne cachent rien. Et aucune de ces variantes ne remet en cause une vérité importante de la foi."
+     "verset": "Dn 11:32"
     },
     {
-     "sous_titre": "C'est la gloire de Dieu de cacher les choses"
+     "texte": "« Agir avec fermeté » veut dire : rester debout quand tout pousse à plier."
     },
     {
-     "texte": "Les Proverbes disent : la gloire de Dieu, c'est de cacher les choses ; la gloire des rois, c'est de sonder les choses (Proverbes 25:2). Dieu a permis que les hommes travaillent dur pour retrouver et vérifier son texte. Ce travail patient a renforcé, au lieu d'affaiblir, notre confiance dans la Bible."
+     "sous_titre": "Ce qu'il en reste"
+    },
+    {
+     "texte": "Antiochos est mort peu d'années après. Les Juifs ont purifié le temple, et ils ont recommencé à lire la loi. Et c'est dans les dizaines d'années suivantes qu'une main patiente a copié le grand rouleau d'Ésaïe. On venait de brûler des livres. On en a écrit d'autres."
+    },
+    {
+     "texte": "Aujourd'hui, peu de gens connaissent le nom d'Antiochos. Et toi, tu lis Ésaïe."
     }
-   ]
+   ],
+   "image": "/assets/personnages/soldat-romain.webp"
   },
   {
    "numero": "10",
-   "titre": "Une Parole lue à haute voix devant tout le peuple",
+   "titre": "Le rouleau que personne ne pouvait ouvrir",
    "references": [
-    "Dt 31:10-13",
-    "Jos 8:34-35",
-    "Dt 17:18-19"
+    "Lévitique 1:1-2"
    ],
    "blocs": [
     {
-     "sous_titre": "Pas seulement pour les savants"
+     "sous_titre": "Un morceau de charbon"
     },
     {
-     "sous_titre": "Un peuple qui écoute"
+     "texte": "En 1970, des archéologues fouillent les ruines d'une synagogue à En-Guédi, au bord de la mer Morte. Un incendie l'a détruite il y a environ mille quatre cents ans. Ils y trouvent un rouleau complètement brûlé. Il ressemble à un morceau de charbon. Si on le touche, il tombe en poussière."
     },
     {
-     "texte": "Dans beaucoup de nos villages, l'histoire et la sagesse des ancêtres se transmettaient de la même manière : par la parole, le soir, autour du feu, et les anciens corrigeaient aussitôt celui qui racontait mal. Dieu a donné à Israël sa Parole écrite, mais il a aussi voulu qu'elle soit lue à voix haute et entendue par toute la communauté, pour qu'elle soit gardée dans les cœurs autant que sur les rouleaux."
+     "texte": "On le garde, mais personne ne peut le lire. Il reste ainsi pendant plus de quarante ans."
     },
     {
-     "texte": "Dans l'ancien Israël, peu de gens possédaient un rouleau des Écritures : c'était trop rare et trop cher. Mais Dieu avait prévu que sa Parole soit entendue par tous. Moïse ordonna qu'à la fête des tabernacles, tous les sept ans, on lise la loi devant tout Israël."
+     "sous_titre": "Lire sans ouvrir"
     },
     {
-     "verset": "Dt 31:10-13"
+     "texte": "Puis des savants ont une idée. Ils photographient l'intérieur du rouleau avec des rayons, comme à l'hôpital quand on regarde un os cassé. Un ordinateur sépare ensuite les couches et les déroule sur l'écran. En 2015, des lettres apparaissent. Ce sont les premiers versets du Lévitique."
     },
     {
-     "texte": "Tu assembleras le peuple, les hommes, les femmes, les enfants, et l'étranger qui sera dans tes portes, afin qu'ils entendent et qu'ils apprennent à craindre l'Éternel, votre Dieu. Les femmes, les enfants et les étrangers n'étaient pas exclus : la Parole de Dieu était pour tous."
+     "verset": "Lv 1:1-2"
     },
     {
-     "sous_titre": "Josué lit tout"
+     "texte": "Le texte est le même que celui des Massorètes, lettre pour lettre, pour les lignes que l'on peut lire. Pourtant, ce rouleau est plus ancien de plusieurs siècles que leurs copies."
     },
     {
-     "texte": "Quand Israël est entré dans le pays promis, Josué lut ensuite toutes les paroles de la loi, les bénédictions et les malédictions. Il n'y eut rien de tout ce que Moïse avait prescrit que Josué ne lût en présence de toute l'assemblée d'Israël, des femmes et des enfants, et des étrangers qui marchaient au milieu d'eux (Josué 8:34-35)."
+     "sous_titre": "Du charbon qui parle encore"
     },
     {
-     "sous_titre": "Le roi doit copier la loi"
-    },
-    {
-     "texte": "Même le roi devait avoir son propre exemplaire. Moïse avait ordonné : quand il sera assis sur le trône de son royaume, il écrira pour lui, dans un livre, une copie de cette loi. Il devra l'avoir avec lui et y lire tous les jours de sa vie (Deutéronome 17:18-19). Le chef le plus puissant du pays devait se soumettre à la Parole, et la lire chaque jour."
-    },
-    {
-     "sous_titre": "Une transmission vivante"
-    },
-    {
-     "texte": "Cette lecture publique régulière a aussi protégé le texte. Quand un passage est lu devant tout un peuple, de génération en génération, on ne peut pas le changer en secret : tout le monde le connaît. C'est comme un chant que tout un village connaît par cœur ; si un chanteur change les paroles, tous le remarquent."
+     "texte": "Le feu avait tout noirci, et la Parole était toujours dedans. Peut-être que ta vie te semble brûlée, après un échec, un divorce ou une faute. Les autres ne voient que du charbon. Dieu, lui, sait encore lire ce qu'il a écrit dans ton cœur."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/ruines-antiques.webp"
   },
   {
    "numero": "11",
-   "titre": "Quand on a voulu détruire les rouleaux",
+   "titre": "Une bénédiction gravée dans l'argent",
    "references": [
-    "Dn 11:31-32",
-    "Ps 74:3-8"
+    "Nombres 6:24-26"
    ],
    "blocs": [
     {
-     "sous_titre": "Antiochus Épiphane"
+     "sous_titre": "Deux tout petits rouleaux"
     },
     {
-     "texte": "Au deuxième siècle avant Jésus-Christ, la Judée était dominée par un roi grec de Syrie, Antiochus IV, qui se faisait appeler Épiphane, c'est-à-dire « le dieu manifesté ». Il voulut imposer la culture et la religion grecques aux Juifs. Il profana le temple de Jérusalem en y installant un autel païen, interdit la circoncision et le sabbat. Selon le premier livre des Maccabées, un livre historique juif de cette époque, il fit déchirer et brûler les rouleaux de la loi qu'on trouvait, et mettre à mort ceux chez qui on en découvrait."
+     "texte": "En 1979, on fouille d'anciens tombeaux à Jérusalem. On y trouve deux petits rouleaux d'argent, très fins. Quelqu'un les portait sans doute sur lui. Il a fallu beaucoup de temps et de soin pour les dérouler sans les casser."
     },
     {
-     "sous_titre": "Annoncé par Daniel"
+     "texte": "À l'intérieur, on a lu des mots gravés dans le métal. Ce sont les mots de cette bénédiction :"
     },
     {
-     "texte": "Le prophète Daniel avait décrit à l'avance un roi qui profanerait le sanctuaire, ferait cesser le sacrifice perpétuel et dresserait l'abomination du dévastateur. Mais il ajoutait : ceux du peuple qui connaîtront leur Dieu agiront avec fermeté (Daniel 11:31-32). Beaucoup de Juifs ont préféré mourir plutôt que de livrer leurs rouleaux ou de renier leur foi."
+     "verset": "Nb 6:24-26"
     },
     {
-     "sous_titre": "Les rouleaux ont survécu"
+     "sous_titre": "Plus vieux que tout le reste"
     },
     {
-     "texte": "Antiochus a disparu, et les rouleaux sont restés. Quelques années plus tard, les Juifs ont purifié le temple, et la lecture de la loi a repris. Les manuscrits de Qumrân, copiés justement autour de cette époque et dans les décennies suivantes, montrent que la Parole a continué d'être copiée avec fidélité malgré la persécution."
+     "texte": "Ces rouleaux ont environ deux mille six cents ans. Ce sont les plus anciens morceaux connus d'un texte de la Bible. Ils datent à peu près du temps de Jérémie et de Baruc."
     },
     {
-     "sous_titre": "Une histoire qui se répète"
+     "texte": "Réfléchis à cela. De tous les mots de la Bible, voici les plus vieux qui nous restent écrits : « Que l'Éternel te bénisse, et qu'il te garde ! »"
     },
     {
-     "texte": "À travers l'histoire, beaucoup ont voulu détruire les Écritures : des rois de Juda, des empereurs romains, des régimes modernes. Aucun n'a réussi. La Parole de Dieu n'est pas enchaînée (2 Timothée 2:9)."
+     "sous_titre": "Un signe, pas une magie"
+    },
+    {
+     "texte": "On ne sait pas exactement pourquoi cette personne portait ces mots. Certains portent un verset comme une protection magique. Mais ce n'est pas le métal qui garde. C'est l'Éternel qui garde. Reçois ces trois phrases comme une prière, et dis-les ce soir sur tes enfants ou sur un ami."
     }
-   ]
+   ],
+   "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
   },
   {
    "numero": "12",
-   "titre": "Ce que Qumrân nous apprend sur le temps de Jésus",
-   "references": [
-    "Lc 3:2-4",
-    "És 40:3"
-   ],
+   "titre": "Quand deux copies ne disent pas la même chose",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Une époque d'attente"
+     "sous_titre": "Une recette copiée par quatre sœurs"
     },
     {
-     "texte": "Les manuscrits de Qumrân ne contiennent pas seulement des livres bibliques. Ils contiennent aussi des écrits propres à la communauté qui les a copiés : des règles de vie, des hymnes, des commentaires des prophètes, des textes sur la fin des temps. Ces écrits montrent qu'à l'époque de Jésus, beaucoup de Juifs attendaient ardemment le Messie et la venue du royaume de Dieu."
+     "texte": "Une grand-mère écrit sa recette. Ses quatre petites-filles la copient. Puis l'original se perd. Trois copies disent « deux verres d'eau ». La quatrième dit « douze verres d'eau ». Tu n'as plus la feuille de la grand-mère, mais tu sais très bien ce qu'elle avait écrit."
     },
     {
-     "sous_titre": "Préparer le chemin dans le désert"
+     "texte": "Les savants travaillent de cette façon. Ils comparent toutes les copies, et ils cherchent d'où vient la différence."
     },
     {
-     "texte": "La communauté de Qumrân s'était retirée dans le désert, et elle se référait à la parole d'Ésaïe : une voix crie : préparez au désert le chemin de l'Éternel (Ésaïe 40:3). C'est exactement le verset que les évangiles appliquent à Jean-Baptiste, qui prêchait dans le désert de Judée, non loin de là (Luc 3:2-4). Il n'y a pas de preuve que Jean ait fait partie de cette communauté, mais les manuscrits montrent combien cette attente était vivante à son époque."
+     "sous_titre": "Les fautes les plus courantes"
     },
     {
-     "sous_titre": "Un arrière-plan qui éclaire les évangiles"
+     "texte": "Le copiste est fatigué. Deux lignes finissent par le même mot, et son œil saute de l'une à l'autre. Il écrit un mot deux fois. Il confond deux lettres qui se ressemblent. Toi aussi, tu fais ce genre de fautes en écrivant un message."
     },
     {
-     "texte": "Ces textes aident les savants à mieux comprendre le langage et les idées du temps de Jésus : les débats sur le sabbat, sur la pureté, sur le temple, sur le Messie. Loin d'affaiblir les évangiles, ils montrent que les évangiles décrivent fidèlement le monde juif du premier siècle."
+     "sous_titre": "D'autres témoins"
     },
     {
-     "sous_titre": "La différence essentielle"
+     "texte": "On possède encore d'autres témoins. Bien avant Jésus, des Juifs d'Égypte ont traduit l'Ancien Testament en grec. Les Samaritains avaient aussi leurs propres copies des livres de Moïse. Ils ne s'entendaient pas avec les Juifs, et ils ne copiaient pas les uns sur les autres. Pourtant, l'essentiel du texte est le même."
     },
     {
-     "texte": "Mais il y a aussi une grande différence. La communauté de Qumrân s'était séparée du monde, attendait un Messie qui viendrait détruire les impurs, et réservait la sainteté à un petit groupe d'élus très stricts. Jésus, lui, est allé vers les pécheurs, les malades, les impurs, les étrangers. Il n'est pas venu pour fuir le monde, mais pour le sauver."
+     "sous_titre": "Des Bibles honnêtes"
+    },
+    {
+     "texte": "Dans certaines Bibles, une petite note dit : « Des manuscrits portent… » N'aie pas peur de cette note. Elle montre que les traducteurs ne te cachent rien. Aucune de ces différences ne change ce que nous croyons de Dieu et de Jésus."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/carnet-etude.webp"
   },
   {
    "numero": "13",
-   "titre": "De la plume à l'imprimerie, puis à l'écran",
+   "titre": "Un chant que tout le village connaît",
    "references": [
-    "Ps 119:130",
-    "Hab 2:2"
+    "Deutéronome 31:12",
+    "Deutéronome 17:18-19"
    ],
    "blocs": [
     {
-     "sous_titre": "La fin des copies à la main"
+     "sous_titre": "Tous doivent entendre"
     },
     {
-     "texte": "Pendant des siècles, chaque copie de la Bible demandait des mois, parfois des années de travail. Une Bible complète coûtait très cher : seuls les monastères, les synagogues importantes, les églises riches ou les princes pouvaient en posséder. Vers 1455, en Allemagne, Johannes Gutenberg a mis au point une imprimerie avec des caractères mobiles en métal. Le premier grand livre qu'il a imprimé, c'est la Bible, en latin. On l'appelle aujourd'hui la Bible de Gutenberg."
+     "texte": "Peu de familles possédaient un rouleau. Alors Dieu avait prévu autre chose. Tous les sept ans, on lisait la loi devant tout le monde :"
     },
     {
-     "sous_titre": "Des milliers d'exemplaires identiques"
+     "verset": "Dt 31:12"
     },
     {
-     "texte": "L'imprimerie a changé deux choses. D'abord, on pouvait produire des centaines, puis des milliers d'exemplaires, beaucoup moins chers. Ensuite, tous les exemplaires d'une même édition étaient identiques : il n'y avait plus de risque qu'un copiste fatigué saute une ligne. Le prophète Habakuk avait reçu cet ordre : écris la prophétie, grave-la sur des tables, afin qu'on la lise couramment (Habakuk 2:2). Grâce à l'imprimerie, la Parole pouvait être lue couramment dans les maisons."
+     "texte": "Les femmes, les enfants et les étrangers étaient là. Dieu ne voulait pas d'une Parole réservée à quelques-uns."
     },
     {
-     "sous_titre": "Les éditions savantes"
+     "sous_titre": "Impossible de tricher"
     },
     {
-     "texte": "Aujourd'hui, les traducteurs de la Bible ne travaillent pas à partir d'une traduction, mais à partir d'éditions savantes du texte hébreu, qui reproduisent par exemple le Codex de Leningrad et indiquent en note les variantes des manuscrits de Qumrân, de la Septante et des autres témoins. Ainsi, une traduction moderne sérieuse s'appuie sur tout ce que nous savons des manuscrits anciens."
+     "texte": "Pense à un chant que tout ton village connaît. Un soir, le chanteur change les paroles. Aussitôt, les anciens lèvent la tête, et les enfants crient : « Ce n'est pas ça ! » Quand tout un peuple connaît un texte, personne ne peut le changer en secret."
     },
     {
-     "sous_titre": "La Bible sur ton téléphone"
+     "sous_titre": "Même le roi doit copier"
     },
     {
-     "texte": "Aujourd'hui, la Bible est disponible sur les téléphones, comme dans Yeshaya, qui utilise la version Louis Segond, révisée en 1910, aujourd'hui libre de droits. Un villageois d'Afrique peut avoir dans sa poche plus de textes bibliques que les plus grandes bibliothèques du Moyen Âge. C'est une immense grâce, mais aussi une grande responsabilité."
+     "texte": "Dieu avait aussi demandé une chose étonnante au roi :"
     },
     {
-     "sous_titre": "Une lumière pour les simples"
+     "verset": "Dt 17:18-19"
     },
     {
-     "texte": "La révélation de tes paroles éclaire, elle donne de l'intelligence aux simples (Psaume 119:130). Le travail des scribes, des Massorètes, des imprimeurs et des traducteurs n'avait qu'un but : que les simples, les gens ordinaires, puissent entendre Dieu leur parler. Ne laisse pas ce trésor dormir dans ta poche."
+     "texte": "Le roi avait des serviteurs pour tout. Mais cette copie devait être faite pour lui, et il devait la lire tous les jours de sa vie. Pourquoi ? « Afin que son cœur ne s'élève point au-dessus de ses frères » (Deutéronome 17:20). Celui qui commande les autres a besoin, plus que les autres, d'écouter Dieu."
+    },
+    {
+     "texte": "Essaie, toi aussi. Prends un cahier, et recopie à la main un psaume cette semaine. Tu verras des mots que tes yeux sautaient depuis des années."
     }
-   ]
+   ],
+   "image": "/assets/vie-chretienne/communaute-silhouettes.webp"
   },
   {
    "numero": "14",
-   "titre": "Ce que cela nous apprend",
+   "titre": "De la jarre à ta poche",
    "references": [
-    "És 40:8",
-    "1 P 1:24-25"
+    "Jérémie 1:12"
    ],
    "blocs": [
     {
-     "sous_titre": "Le texte n'a pas été changé"
+     "sous_titre": "La grande machine"
     },
     {
-     "texte": "Les faits sont clairs. Les manuscrits de Qumrân montrent que le texte de l'Ancien Testament a été transmis avec une fidélité remarquable pendant plus de mille ans. Ceux qui disent que la Bible a été changée au cours des siècles doivent expliquer pourquoi un rouleau copié avant Jésus dit, pour l'essentiel, la même chose que nos Bibles aujourd'hui."
+     "texte": "Vers 1455, en Allemagne, Johannes Gutenberg imprime une Bible en latin avec des lettres de métal. Jusque-là, il fallait des mois pour copier une Bible à la main, et elle coûtait une fortune. Bientôt, les imprimeurs en feront des milliers."
     },
     {
-     "sous_titre": "Dieu veille sur sa Parole"
+     "texte": "Et aujourd'hui, elle tient dans ton téléphone. La Bible que tu lis dans Yeshaya est la traduction de Louis Segond, un pasteur suisse, dans son édition de 1910."
     },
     {
-     "texte": "Derrière le travail des scribes, des Massorètes et des savants, il y a un Dieu qui veille sur sa Parole. Dieu a dit à Jérémie : je veille sur ma parole, pour l'exécuter (Jérémie 1:12). Le même Dieu a veillé à ce qu'elle nous parvienne."
+     "sous_titre": "Celui qui veille"
     },
     {
-     "sous_titre": "Lire ce trésor avec respect"
+     "texte": "Regarde tout ce que ce livre a traversé : un roi avec ses soldats, un incendie, des siècles d'usure, une longue nuit dans une grotte. Des hommes l'ont copié avec soin. Mais derrière eux, il y avait quelqu'un. Dieu l'avait dit à Jérémie :"
     },
     {
-     "texte": "Quand tu ouvres ta Bible à Ésaïe ou aux Psaumes, souviens-toi que ces mots ont traversé des siècles de copies à la main, d'exils, de guerres, de persécutions, de grottes et de jarres, pour arriver jusqu'à toi. Ce n'est pas un livre à laisser prendre la poussière. Des hommes ont donné leur vie pour le copier et le garder. Toi, donne-lui ton temps et ton cœur."
+     "verset": "Jr 1:12"
     },
     {
-     "texte": "On raconte qu'un professeur d'une école biblique, après avoir visité à Jérusalem le musée où est exposé le grand rouleau d'Ésaïe, rentra dans son pays et montra à ses étudiants une photo agrandie de la colonne où se trouve le chapitre 53. Il leur dit : « Ces lettres ont été tracées à la main plus d'un siècle avant la naissance de Jésus. Lisez maintenant le même chapitre dans votre Bible. » Un étudiant lut à haute voix : « Il était blessé pour nos péchés. » Puis il resta silencieux, et dit : « Alors, ce n'est pas une histoire que les chrétiens ont inventée après coup. Dieu l'avait écrit avant. »"
+     "texte": "« L'exécuter » veut dire ici : la faire arriver. Dieu veille sur ce qu'il a dit, jusqu'à ce que cela soit accompli."
+    },
+    {
+     "sous_titre": "Ouvre la jarre"
+    },
+    {
+     "texte": "Un rouleau dans une jarre est bien gardé, mais il ne nourrit personne. Des hommes l'ont protégé pour que tu puisses le lire. Ne remets pas ta Bible dans le noir."
+    },
+    {
+     "texte": "Ce soir, ouvre Ésaïe 53. Lis tout le chapitre, lentement. Pense à la main qui a copié ces lignes à la lumière d'une lampe, sans savoir encore le nom de Jésus. Toi, tu connais son nom. Dis-lui merci."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/famille-lecture.webp"
   }
  ],
  "questions": [
   {
-   "question": "Dans quelles langues l'Ancien Testament a-t-il été écrit ?",
+   "question": "Pourquoi Jérémie met-il son contrat dans un vase de terre ?",
    "choix": [
-    "En grec et en latin",
-    "Surtout en hébreu, avec quelques passages en araméen",
-    "En arabe"
+    "Pour qu'il se conserve longtemps",
+    "Pour le cacher à Dieu",
+    "Pour le vendre"
    ],
-   "reponse": 1,
-   "explication": "L'araméen se trouve notamment dans Esdras et Daniel.",
-   "section": "1"
+   "reponse": 0,
+   "explication": "C'était un signe d'espérance : le peuple reviendrait (Jérémie 32:14-15).",
+   "section": "2"
   },
   {
-   "question": "Qu'ont fait les Massorètes pour garder la prononciation du texte ?",
+   "question": "Pourquoi le rouleau d'Ésaïe trouvé dans la grotte est-il si important ?",
    "choix": [
-    "Ils ont réécrit le texte",
-    "Ils ont ajouté des signes de voyelles autour des lettres, sans changer une seule lettre",
-    "Ils ont traduit en grec"
+    "Il est en or",
+    "Il a été écrit par Jésus",
+    "Il est plus vieux d'environ mille ans que les copies complètes que l'on avait avant"
    ],
-   "reponse": 1,
-   "explication": "Le texte consonantique restait intact.",
+   "reponse": 2,
+   "explication": "On a enfin pu comparer deux textes séparés par mille ans.",
    "section": "3"
   },
   {
-   "question": "Quel était le problème posé avant 1947 ?",
+   "question": "Un ami dit : « Les chrétiens ont écrit Ésaïe 53 après la mort de Jésus. » Que réponds-tu ?",
    "choix": [
-    "On n'avait aucun manuscrit",
-    "Les plus anciens manuscrits complets en hébreu dataient d'environ mille ans après Jésus, loin des originaux",
-    "Les manuscrits étaient en anglais"
+    "C'est possible",
+    "Ce chapitre se trouve dans un rouleau copié avant la naissance de Jésus",
+    "Ce chapitre ne parle pas de souffrance"
    ],
    "reponse": 1,
-   "explication": "D'où l'importance de Qumrân.",
+   "explication": "Le rouleau de Qumrân contient ce chapitre.",
    "section": "4"
   },
   {
-   "question": "De quand date le grand rouleau d'Ésaïe trouvé à Qumrân ?",
+   "question": "Y a-t-il des différences entre les copies ?",
    "choix": [
-    "Du Moyen Âge",
-    "D'environ un siècle et demi avant Jésus-Christ",
-    "Du temps de Moïse"
+    "Non, aucune",
+    "Oui, et le message est complètement différent",
+    "Oui, de petites différences, mais le message est le même"
    ],
-   "reponse": 1,
-   "explication": "Il est environ mille ans plus ancien que les manuscrits connus avant.",
-   "section": "6"
+   "reponse": 2,
+   "explication": "Dis toujours la vérité, même sur ce point.",
+   "section": "5"
   },
   {
-   "question": "Qu'a montré la comparaison entre le rouleau d'Ésaïe et le texte massorétique ?",
+   "question": "Qu'ont fait les Massorètes ?",
    "choix": [
-    "Que le texte avait été complètement changé",
-    "Que les différences sont surtout d'orthographe et que le message est le même",
-    "Qu'il manquait le chapitre 53"
+    "Ils ont ajouté des signes de voyelles sans toucher aux lettres",
+    "Ils ont écrit un nouveau livre",
+    "Ils ont brûlé les vieux rouleaux"
    ],
-   "reponse": 1,
-   "explication": "Mille ans de copies n'avaient pas déformé le texte.",
-   "section": "6"
+   "reponse": 0,
+   "explication": "Quand un mot les étonnait, ils écrivaient une note dans la marge.",
+   "section": "8"
   },
   {
-   "question": "Que contiennent les petits rouleaux d'argent de Ketef Hinnom ?",
+   "question": "Que disent les plus anciens morceaux connus d'un texte de la Bible ?",
    "choix": [
     "Une liste de rois",
-    "La bénédiction des prêtres de Nombres 6:24-26, vers 600 avant Jésus-Christ",
-    "Un psaume de David"
+    "« Que l'Éternel te bénisse, et qu'il te garde ! »",
+    "Une malédiction"
    ],
    "reponse": 1,
-   "explication": "Ce sont les plus anciens fragments connus d'un texte biblique.",
-   "section": "8"
+   "explication": "Ces mots étaient gravés dans de petits rouleaux d'argent (Nombres 6:24-26).",
+   "section": "11"
   }
  ],
  "devoir": [
-  "Lis Ésaïe 53 en entier, en te rappelant qu'il a été retrouvé dans un rouleau copié avant Jésus. Note trois détails qui correspondent à la passion de Jésus.",
-  "Explique avec tes propres mots à quelqu'un la découverte de Qumrân et ce qu'elle montre.",
-  "Lis Jérémie 32:6-15 et note la manière dont on conservait les documents précieux."
+  "Lis Ésaïe 53 en entier. Note trois détails qui te font penser à Jésus.",
+  "Recopie à la main un psaume court, comme le psaume 23.",
+  "Raconte à quelqu'un l'histoire du berger et de la grotte.",
+  "Dis la bénédiction de Nombres 6:24-26 sur une personne que tu aimes."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",

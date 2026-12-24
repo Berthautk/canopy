@@ -1,583 +1,543 @@
 {
  "id": "enseignement-origine-de-la-bible",
- "titre": "La Bible : d'où vient-elle, et peut-on lui faire confiance ?",
+ "titre": "Le rouleau que le roi a brûlé",
  "serie": "Connaître la Bible",
  "theme": "Bible",
  "auteur": "Yeshaya",
- "resume": "Qui a écrit la Bible, comment ses livres ont été rassemblés, comment elle nous est parvenue, et pourquoi on peut affirmer qu'elle n'a pas été falsifiée. Puis ce que veut dire croire que la Bible est la Parole de Dieu, et ce que cela change.",
- "decision": "Je fais confiance à la Bible et je la lis comme la Parole fidèle de Dieu.",
+ "resume": "Un roi a jeté la Parole de Dieu au feu. Elle est quand même arrivée jusqu'à toi. Voici le voyage de ta Bible, et ceux qui l'ont aimée plus que leur vie.",
+ "decision": "Je reçois la Bible comme la Parole de Dieu, et je la laisse me corriger.",
  "image": "/assets/objets-bibliques/rouleau-parchemin.webp",
  "verset_de_base": "2 Tm 3:16",
- "lecture_minutes": 33,
+ "lecture_minutes": 29,
  "objectifs": [
-  "Connaître l'origine de la Bible : ses auteurs, ses langues, sa formation.",
-  "Comprendre ce que veut dire l'inspiration.",
-  "Savoir pourquoi le texte n'a pas été falsifié : manuscrits, prophéties, archéologie.",
-  "Recevoir la Bible comme la Parole de Dieu, avec autorité sur toute notre vie."
+  "Suivre le voyage de la Bible, de Moïse jusqu'à toi.",
+  "Savoir pourquoi Dieu a voulu une Parole écrite.",
+  "Connaître des hommes et des femmes qui ont souffert pour elle.",
+  "Répondre avec douceur à ceux qui disent qu'elle a été changée."
  ],
- "introduction": "On t'a peut-être déjà dit : « La Bible a été écrite par des hommes. » « Elle a été changée au cours des siècles. » « Ce sont les Blancs qui l'ont apportée pour nous coloniser. » « Il y a plein de Bibles différentes. » Si tu ne sais pas répondre, ta foi peut être ébranlée, et tu ne pourras pas aider ceux qui posent ces questions.\n\nLa foi chrétienne ne demande pas de fermer les yeux. Elle repose sur des faits. Dans cet enseignement, nous allons voir d'où vient la Bible, comment elle a été écrite et rassemblée, comment elle nous est parvenue, et pourquoi nous pouvons affirmer avec Paul que toute Écriture est inspirée de Dieu (2 Timothée 3:16). Puis nous verrons ce que cela change dans notre vie.",
+ "introduction": "C'est l'hiver à Jérusalem. Le roi Jojakim est assis dans sa maison, devant un feu. Un homme lui lit un livre qui vient de Dieu. Le roi prend un petit couteau. Il coupe le livre, et il le jette dans le feu (Jérémie 36:22-23).\n\nSi ce roi avait gagné, tu n'aurais jamais lu ces paroles. Mais elles sont dans ta Bible, au chapitre 36 de Jérémie. L'histoire du feu y est racontée aussi.\n\nOn t'a peut-être dit que la Bible a été changée, ou que des hommes l'ont inventée. Dans cette leçon, tu vas suivre le long voyage de ce livre : de la main de Moïse jusqu'à la tienne. Tu vas rencontrer ceux qui l'ont écrite, cachée, copiée et aimée. Et tu verras qui veillait sur elle.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Une bibliothèque écrite sur 1 500 ans",
+   "titre": "Un roi, un couteau et un feu",
    "references": [
-    "He 1:1-2",
-    "Lc 24:44"
+    "Jérémie 36:3",
+    "Jérémie 36:24"
    ],
    "blocs": [
     {
-     "sous_titre": "Soixante-six livres"
+     "sous_titre": "Un message pour sauver"
     },
     {
-     "texte": "La Bible n'est pas un seul livre, c'est une bibliothèque. Elle contient soixante-six livres : trente-neuf dans l'Ancien Testament, vingt-sept dans le Nouveau. On y trouve des récits historiques, des lois, des poèmes, des proverbes, des prophéties, des évangiles et des lettres."
+     "texte": "Dieu demande à Jérémie de mettre toutes ses paroles par écrit. Jérémie parle, et son secrétaire Baruc écrit avec de l'encre. Pourquoi Dieu fait-il cela ? Il le dit lui-même :"
     },
     {
-     "sous_titre": "Une quarantaine d'auteurs"
+     "verset": "Jr 36:3"
     },
     {
-     "texte": "Ces livres ont été écrits par une quarantaine d'auteurs, sur environ mille cinq cents ans, du temps de Moïse jusqu'à la fin du premier siècle après Jésus-Christ. Parmi eux, il y a un prince élevé en Égypte, Moïse ; un berger devenu roi, David ; un roi très sage, Salomon ; des prophètes ; un collecteur d'impôts, Matthieu ; un médecin, Luc ; des pêcheurs, Pierre et Jean ; un ancien persécuteur, Paul. Ils ont écrit en hébreu, en araméen et en grec, sur trois continents : l'Asie, l'Afrique et l'Europe."
+     "texte": "Dieu annonce un malheur, parce qu'il veut l'éviter à son peuple. Il cherche une raison de pardonner."
     },
     {
-     "sous_titre": "Un seul message"
+     "sous_titre": "Le livre arrive au palais"
     },
     {
-     "texte": "Et pourtant, du premier au dernier livre, la Bible raconte une seule histoire : Dieu crée l'homme, l'homme se révolte, Dieu promet un Sauveur, prépare un peuple, envoie son Fils, sauve par la croix et la résurrection, et un jour fera toutes choses nouvelles. Aucun groupe d'hommes ne pourrait se mettre d'accord ainsi sur quinze siècles. Il y a un seul auteur derrière tous ces auteurs. Après avoir autrefois parlé à nos pères par les prophètes, Dieu, dans ces derniers temps, nous a parlé par le Fils."
+     "texte": "Baruc lit le livre dans le temple, devant tout le monde. Des chefs l'entendent, et ils prennent peur. Ils disent à Baruc : « Va, cache-toi, ainsi que Jérémie » (Jérémie 36:19). Puis ils vont parler au roi."
     },
     {
-     "verset": "He 1:1-2"
+     "sous_titre": "La Parole dans les flammes"
     },
     {
-     "sous_titre": "La Bible n'est pas venue d'Europe"
+     "texte": "Un homme appelé Jehudi commence la lecture. Après trois ou quatre feuilles, le roi coupe le livre et le jette au feu. Trois hommes le supplient d'arrêter, mais il ne les écoute pas. Il continue jusqu'à ce que tout soit brûlé."
     },
     {
-     "texte": "La Bible est née au Moyen-Orient, au carrefour de l'Afrique et de l'Asie. L'Égypte, l'Éthiopie, Koush, la Libye y sont souvent mentionnées. Un Éthiopien a été baptisé dans les Actes des apôtres bien avant que l'Évangile n'arrive dans beaucoup de pays d'Europe (Actes 8:26-39). Il y avait de grandes églises en Afrique du Nord, en Égypte et en Éthiopie dès les premiers siècles. Que des missionnaires européens aient parfois mêlé l'Évangile à la colonisation est une réalité douloureuse, mais la Bible elle-même n'appartient à aucun peuple. Elle est la Parole de Dieu pour toutes les nations."
+     "verset": "Jr 36:24"
+    },
+    {
+     "texte": "Dans la Bible, un homme bouleversé déchire ses vêtements. Ici, personne ne déchire rien. Le plus triste dans cette scène, ce n'est pas le feu. C'est le cœur froid de ces hommes."
+    },
+    {
+     "texte": "On n'a pas besoin d'un feu pour faire comme Jojakim. On peut lire un verset qui nous dérange, et tourner vite la page. On peut garder les promesses et couper les ordres. Demande-toi : « Quelle page de la Bible est-ce que je n'aime pas lire ? »"
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/lanterne.webp"
   },
   {
    "numero": "2",
-   "titre": "Comment Dieu a inspiré les Écritures",
+   "titre": "Baruc reprend sa plume",
    "references": [
-    "2 Tm 3:16-17",
-    "2 P 1:20-21"
+    "Jérémie 36:28"
    ],
    "blocs": [
     {
-     "sous_titre": "Inspirée de Dieu"
+     "sous_titre": "Tout recommencer"
     },
     {
-     "texte": "Paul écrit : toute Écriture est inspirée de Dieu. Le mot grec veut dire littéralement « soufflée par Dieu ». Les Écritures sont sorties de la bouche de Dieu, comme le souffle sort de notre bouche quand nous parlons."
+     "texte": "Baruc a tout écrit à la main, et il n'en reste que de la cendre. Le roi veut l'arrêter, lui et Jérémie. « Mais l'Éternel les cacha » (Jérémie 36:26). Puis Dieu dit à Jérémie :"
     },
     {
-     "verset": "2 Tm 3:16-17"
+     "verset": "Jr 36:28"
     },
     {
-     "sous_titre": "Poussés par le Saint-Esprit"
+     "texte": "Baruc s'assoit donc une deuxième fois, et il écrit tout depuis le début. Le nouveau livre est même plus long que le premier, car « beaucoup d'autres paroles semblables y furent encore ajoutées » (Jérémie 36:32)."
     },
     {
-     "texte": "Pierre explique comment : ce n'est pas par une volonté d'homme qu'une prophétie a jamais été apportée, mais c'est poussés par le Saint-Esprit que des hommes ont parlé de la part de Dieu. Dieu n'a pas transformé les auteurs en machines. Luc écrit comme un médecin qui fait une enquête, Paul comme un docteur de la loi, Amos comme un berger. Dieu a utilisé leur personnalité, leur style et leur expérience, et il les a conduits de telle manière que ce qu'ils ont écrit est exactement ce qu'il voulait dire."
+     "sous_titre": "Un secrétaire fatigué"
     },
     {
-     "verset": "2 P 1:20-21"
+     "texte": "La Bible nous montre aussi le cœur de Baruc. Il disait : « je m'épuise en soupirant, et je ne trouve point de repos » (Jérémie 45:3). Dieu a entendu sa plainte. Il ne lui a pas promis une vie de gloire, mais il lui a promis de garder sa vie."
+    },
+    {
+     "texte": "Tu fais peut-être un travail que personne ne remarque. Tu prépares la salle avant le culte, tu enseignes cinq enfants, tu traduis pour ta grand-mère. Pense à Baruc. Jérémie parlait, mais c'est Baruc qui tenait la plume. Et nous lisons encore ce qu'il a écrit."
+    },
+    {
+     "sous_titre": "Le roi est mort, le livre est là"
+    },
+    {
+     "texte": "Jojakim avait un palais, des soldats et un feu. Son royaume a disparu. Le livre qu'il a brûlé se trouve aujourd'hui dans des millions de maisons."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/manuscrit.webp"
   },
   {
    "numero": "3",
-   "titre": "Comment les livres ont été rassemblés",
+   "titre": "Pourquoi Dieu a voulu un livre",
    "references": [
-    "Lc 24:44",
-    "2 P 3:15-16",
-    "Ga 1:8"
+    "Exode 24:4",
+    "Deutéronome 31:26"
    ],
    "blocs": [
     {
-     "sous_titre": "L'Ancien Testament"
+     "sous_titre": "Moïse écrit"
     },
     {
-     "texte": "Au temps de Jésus, les Juifs avaient déjà les Écritures, réparties en trois parties : la Loi de Moïse, les Prophètes et les Écrits, dont les Psaumes. Jésus a confirmé cette collection en disant qu'il fallait que s'accomplisse tout ce qui est écrit de lui dans la loi de Moïse, dans les prophètes et dans les psaumes. L'Ancien Testament de nos Bibles protestantes contient exactement ces livres."
+     "texte": "Revenons au début. Au pied du mont Sinaï, Moïse rapporte au peuple ce que Dieu a dit. Puis il fait une chose de plus :"
     },
     {
-     "verset": "Lc 24:44"
+     "verset": "Ex 24:4"
     },
     {
-     "sous_titre": "Le Nouveau Testament"
+     "texte": "Ensuite, il lit le livre devant tout le peuple. Et tous répondent : « Nous ferons tout ce que l'Éternel a dit, et nous obéirons » (Exode 24:7)."
     },
     {
-     "texte": "Les évangiles et les lettres ont été écrits au premier siècle par les apôtres ou leurs proches collaborateurs. Ils ont circulé tout de suite dans les églises. Pierre parle déjà des lettres de Paul comme faisant partie des Écritures. L'Église n'a pas fabriqué la liste des livres : elle a reconnu ceux qui venaient des apôtres, qui étaient fidèles à l'enseignement de Jésus, et que les églises utilisaient partout. Les vingt-sept livres du Nouveau Testament sont cités ensemble dans une lettre de l'évêque Athanase d'Alexandrie, en Égypte, en l'an 367."
+     "sous_titre": "La parole qui change en chemin"
     },
     {
-     "verset": "2 P 3:15-16"
+     "texte": "Tu connais peut-être ce jeu. Des amis s'assoient en ligne. Le premier dit une phrase à l'oreille du deuxième, qui la répète au troisième. À la fin, la phrase n'est plus la même, et tout le monde rit."
     },
     {
-     "sous_titre": "Et les évangiles « cachés » ?"
+     "texte": "Pour un jeu, c'est drôle. Pour la Parole de Dieu, ce serait grave. Nos familles gardent des histoires et des proverbes de bouche à oreille, et c'est une belle richesse. Mais Dieu voulait que tes enfants entendent exactement ce que leurs ancêtres avaient entendu. Alors il a fait écrire."
     },
     {
-     "texte": "On entend parfois parler d'évangiles cachés : l'évangile de Thomas, de Judas, de Barnabé. Ces textes ont été écrits plus tard, à partir du deuxième siècle et parfois bien après, par des groupes qui voulaient faire passer leurs propres idées sous le nom d'un apôtre. L'évangile dit « de Barnabé », que certains citent parfois, n'a même été écrit qu'à la fin du Moyen Âge, plus de mille ans après Jésus. Paul l'avait annoncé : quand un ange du ciel annoncerait un autre Évangile, qu'il soit anathème."
+     "sous_titre": "Un témoin qui ne change pas"
     },
     {
-     "verset": "Ga 1:8"
+     "texte": "À la fin de sa vie, Moïse a donné le livre à ceux qui portaient l'arche de l'alliance :"
+    },
+    {
+     "verset": "Dt 31:26"
+    },
+    {
+     "texte": "Un témoin dit ce qui s'est passé, même quand cela dérange. Quand quelqu'un te dit : « Dieu m'a parlé », tu peux comparer avec le témoin. Quand ton propre cœur te trompe, tu peux aussi comparer. Le livre, lui, ne change pas selon les jours."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
   },
   {
    "numero": "4",
-   "titre": "Le texte a-t-il été changé ?",
+   "titre": "Le livre oublié dans le temple",
    "references": [
-    "Es 40:8",
-    "Mt 24:35",
-    "Ps 119:89"
+    "2 Rois 22:11"
    ],
    "blocs": [
     {
-     "sous_titre": "Les manuscrits de la mer Morte"
+     "sous_titre": "Une découverte pendant des travaux"
     },
     {
-     "texte": "En 1947, des bergers ont découvert, dans des grottes près de la mer Morte, des rouleaux très anciens. Parmi eux, un rouleau complet du livre d'Ésaïe, copié environ un siècle et demi avant Jésus-Christ. Avant cette découverte, les plus anciens manuscrits hébreux complets d'Ésaïe dataient d'environ mille ans plus tard. Quand on a comparé les deux, le texte était pratiquement identique. Les différences concernaient surtout l'orthographe. Pendant mille ans de copies à la main, le message n'avait pas changé."
+     "texte": "Nous sommes à Jérusalem, quelques années avant Jojakim. Son père, Josias, est roi. Il fait réparer le temple. Pendant les travaux, le grand prêtre dit au secrétaire Schaphan : « J'ai trouvé le livre de la loi dans la maison de l'Éternel » (2 Rois 22:8)."
     },
     {
-     "sous_titre": "Des milliers de manuscrits du Nouveau Testament"
+     "texte": "Pense à cette phrase. On avait perdu la Parole de Dieu dans la maison de Dieu. On continuait à venir au temple, et le livre était là, oublié."
     },
     {
-     "texte": "Pour le Nouveau Testament, nous avons plus de cinq mille huit cents manuscrits grecs, complets ou partiels, plus des milliers en latin, en syriaque, en copte et en d'autres langues. Le plus ancien fragment connu, un morceau de l'évangile de Jean, date de la première moitié du deuxième siècle. Nous avons des Bibles complètes du quatrième siècle, comme le Codex Sinaïticus. Aucun autre livre de l'Antiquité n'est aussi bien attesté. Pour les écrits de grands auteurs grecs ou romains, on n'a parfois que quelques dizaines de copies, écrites des siècles après eux."
+     "texte": "Cela peut arriver chez toi. La Bible est sur l'étagère, ou dans ton téléphone, entre deux autres applications. Tu l'as, mais tu ne l'entends plus."
     },
     {
-     "sous_titre": "Que montrent les différences ?"
+     "sous_titre": "Un père et un fils devant le même Dieu"
     },
     {
-     "texte": "En comparant les manuscrits, les spécialistes trouvent des différences : une lettre oubliée, un mot inversé, une ligne recopiée deux fois. Comme ils ont des milliers de copies venues de régions différentes, ils peuvent retrouver le texte d'origine avec une très grande précision. Aucune de ces variantes ne change une seule doctrine chrétienne : la divinité de Jésus, sa mort pour nos péchés, sa résurrection, le salut par la foi sont présents partout."
+     "texte": "Schaphan lit le livre devant le roi Josias. Regarde sa réaction :"
     },
     {
-     "sous_titre": "Quand aurait-on falsifié la Bible ?"
+     "verset": "2 R 22:11"
     },
     {
-     "texte": "Si quelqu'un dit que la Bible a été falsifiée, demande-lui : quand ? Avant Jésus ? Mais Jésus a appelé ces textes Écriture et a dit qu'ils ne pouvaient être anéantis (Jean 10:35). Après Jésus ? Mais nous avons des manuscrits de toutes les époques, venus de pays différents, en langues différentes, et ils disent la même chose. Personne n'aurait pu rassembler toutes les copies du monde pour les modifier de la même manière. Et surtout : est-ce que Dieu est incapable de protéger sa Parole ? L'herbe sèche, la fleur tombe ; mais la parole de notre Dieu subsiste éternellement."
+     "texte": "Compare maintenant le père et le fils. Josias entend la Parole de Dieu, et il déchire ses vêtements. Jojakim entend la Parole de Dieu, et il déchire le livre. Le père se laisse corriger. Le fils veut faire taire Dieu."
     },
     {
-     "verset": "Es 40:8"
+     "texte": "Chaque fois que tu ouvres la Bible, tu es devant le même choix."
     },
     {
-     "sous_titre": "Les traductions"
+     "sous_titre": "Tout un pays se réveille"
     },
     {
-     "texte": "La Bible a été traduite dans des milliers de langues. La version Louis Segond, utilisée dans Yeshaya, a été traduite de l'hébreu et du grec par le pasteur suisse Louis Segond, et révisée en 1910. Une traduction n'est pas une nouvelle Bible : c'est le même texte rendu dans une autre langue. Il est bon de comparer plusieurs traductions sérieuses, mais il faut se méfier des « bibles » publiées par des groupes qui modifient les versets pour soutenir leur doctrine."
+     "texte": "Josias rassemble ensuite tout le peuple, « depuis le plus petit jusqu'au plus grand » (2 Rois 23:2). Il lit tout le livre à haute voix, et il promet à Dieu de le suivre de tout son cœur. Un livre retrouvé a réveillé un pays entier."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/temple.webp"
   },
   {
    "numero": "5",
-   "titre": "Des preuves qui confirment",
+   "titre": "Tout un peuple debout sur une place",
    "references": [
-    "Mi 5:1",
-    "Ps 22:17-19",
-    "Es 53:5",
-    "Lc 1:1-4"
+    "Néhémie 8:8",
+    "Néhémie 8:10"
    ],
    "blocs": [
     {
-     "sous_titre": "Des prophéties accomplies"
+     "sous_titre": "Une demande étonnante"
     },
     {
-     "texte": "Plus de sept cents ans avant Jésus, Michée annonce que le Messie naîtra à Bethléhem. Le psaume 22, écrit par David des siècles avant que la crucifixion soit inventée, décrit des mains et des pieds percés et des soldats qui tirent au sort la tunique. Ésaïe 53 décrit un serviteur blessé pour nos péchés, mis au rang des malfaiteurs et enseveli avec le riche. Aucun homme ne peut écrire l'histoire à l'avance."
+     "texte": "Les années passent. Le peuple a été emmené loin de son pays, puis une partie est revenue. Un matin, tous se rassemblent à Jérusalem, sur une grande place. Ils demandent à Esdras d'apporter le livre de la loi de Moïse (Néhémie 8:1)."
     },
     {
-     "verset": "Mi 5:1"
+     "texte": "Esdras lit depuis le matin jusqu'au milieu du jour. Il y a des hommes, des femmes et tous ceux qui peuvent comprendre. Et tout le peuple écoute avec attention."
     },
     {
-     "verset": "Ps 22:17-19"
+     "sous_titre": "Lire ne suffit pas"
     },
     {
-     "sous_titre": "L'archéologie"
+     "verset": "Né 8:8"
     },
     {
-     "texte": "Pendant longtemps, des critiques disaient que le roi David n'avait jamais existé. En 1993, on a découvert en Israël une inscription du neuvième siècle avant Jésus-Christ qui parle de la « maison de David ». On doutait que Ponce Pilate ait existé : en 1961, on a trouvé à Césarée une pierre portant son nom et son titre. La piscine de Siloé, où Jésus a guéri l'aveugle-né, a été mise au jour en 2004 à Jérusalem. L'archéologie ne prouve pas la foi, mais elle montre que la Bible parle de lieux, de personnes et d'événements réels."
+     "texte": "« Distinctement » veut dire clairement. Des hommes expliquent le texte, pour que chacun comprenne. Dieu ne veut pas que sa Parole reste un bruit saint que personne ne comprend. Voilà pourquoi nous traduisons la Bible, et voilà pourquoi nous l'expliquons avec des mots simples."
     },
     {
-     "sous_titre": "Des témoins"
+     "sous_titre": "Les larmes, puis la fête"
     },
     {
-     "texte": "Luc commence son évangile en disant qu'il a fait des recherches exactes depuis l'origine, à partir de ceux qui ont été des témoins oculaires. Les apôtres n'ont pas raconté des légendes : ils sont morts pour témoigner de ce qu'ils avaient vu. On ne meurt pas pour un mensonge qu'on a soi-même inventé."
+     "texte": "Quand ils comprennent, ils pleurent. Ils voient combien ils se sont éloignés de Dieu. Mais on leur dit de ne pas rester dans la tristesse :"
     },
     {
-     "verset": "Lc 1:1-4"
+     "verset": "Né 8:10"
+    },
+    {
+     "texte": "Voilà ce que fait la Parole quand on la comprend. Elle montre ton péché, et cela fait mal. Puis elle te montre la bonté de Dieu, et la joie revient. Ne ferme pas la Bible au moment des larmes. Lis encore un peu."
     }
-   ]
+   ],
+   "image": "/assets/evangelisation/reunion-en-plein-air.webp"
   },
   {
    "numero": "6",
-   "titre": "La Parole de Dieu dans ma vie",
+   "titre": "Luc mène une enquête",
    "references": [
-    "Mt 5:18",
-    "Mc 7:13",
-    "Jn 17:17",
-    "Ps 119:105"
+    "Luc 1:1-3"
    ],
    "blocs": [
     {
-     "sous_titre": "Jésus et l'Écriture"
+     "sous_titre": "Un homme qui vérifie"
     },
     {
-     "texte": "Jésus a dit : tant que le ciel et la terre ne passeront point, il ne disparaîtra pas de la loi un seul iota ou un seul trait de lettre. Le disciple de Jésus a la même confiance en l'Écriture que son Maître. On ne peut pas dire qu'on suit Jésus et rejeter la Bible qu'il a confirmée."
+     "texte": "Luc accompagnait Paul dans ses voyages. Il n'a pas connu Jésus comme les douze disciples l'ont connu. Alors, avant d'écrire son évangile, il a cherché. Il explique son travail dès les premières lignes :"
     },
     {
-     "verset": "Mt 5:18"
+     "verset": "Lc 1:1-3"
     },
     {
-     "sous_titre": "Au-dessus des traditions"
+     "texte": "Regarde ses mots. Il parle de « témoins oculaires », c'est-à-dire de gens qui ont vu de leurs yeux. Il a fait des « recherches exactes ». Il raconte « d'une manière suivie », c'est-à-dire dans l'ordre. Luc ne commence pas comme un conte. Il parle comme quelqu'un qui a vérifié."
     },
     {
-     "texte": "Jésus a reproché aux religieux d'annuler la parole de Dieu par leur tradition. La Bible est au-dessus de la tradition de nos ancêtres, de la coutume du village, des habitudes de notre dénomination, des révélations de nos prophètes et même de nos sentiments. Quand une coutume contredit la Bible, c'est la Bible qui gagne."
+     "sous_titre": "« De nos propres yeux »"
     },
     {
-     "verset": "Mc 7:13"
+     "texte": "Pierre, lui, était là. Il écrit qu'il n'a pas suivi « des fables habilement conçues » (2 Pierre 1:16). Une fable est une histoire inventée. Il dit qu'il a vu la majesté de Jésus de ses propres yeux."
     },
     {
-     "sous_titre": "La vérité qui sanctifie"
+     "texte": "Ces témoins n'ont pas gagné de l'argent avec leur message. Ils ont gagné la prison, les coups, et la mort pour plusieurs d'entre eux. Un homme peut mourir pour un mensonge qu'il croit vrai. Mais qui accepte de souffrir pour un mensonge qu'il a lui-même fabriqué ?"
     },
     {
-     "texte": "Jésus a prié pour ses disciples : sanctifie-les par ta vérité : ta parole est la vérité. La Bible n'a pas été donnée pour remplir notre tête, mais pour transformer notre vie."
+     "sous_titre": "Pourquoi Luc a écrit"
     },
     {
-     "verset": "Jn 17:17"
-    },
-    {
-     "sous_titre": "Une lampe à mes pieds"
-    },
-    {
-     "texte": "Le psalmiste dit : ta parole est une lampe à mes pieds, et une lumière sur mon sentier. Une lampe ne sert à rien si on la laisse éteinte dans un tiroir. Lis la Bible chaque jour, en entier, livre après livre. Pose des questions, compare les passages, demande au Saint-Esprit de t'éclairer, et obéis à ce que tu comprends."
-    },
-    {
-     "verset": "Ps 119:105"
+     "texte": "Il le dit à son lecteur : « afin que tu reconnaisses la certitude des enseignements que tu as reçus » (Luc 1:4). Dieu ne te demande pas de fermer les yeux. Il te donne des raisons de croire."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/carnet-etude.webp"
   },
   {
    "numero": "7",
-   "titre": "Moïse met les paroles par écrit",
+   "titre": "Un manteau et des parchemins",
    "references": [
-    "Ex 24:3-8",
-    "Dt 31:24-26"
+    "2 Timothée 4:13",
+    "2 Timothée 2:9"
    ],
    "blocs": [
     {
-     "sous_titre": "De la voix au livre"
+     "sous_titre": "La dernière demande de Paul"
     },
     {
-     "texte": "Au mont Sinaï, Dieu a parlé à Moïse et lui a donné ses lois. Moïse est descendu et a rapporté au peuple toutes les paroles de l'Éternel. Le peuple a répondu d'une seule voix : nous ferons tout ce que l'Éternel a dit."
+     "texte": "Paul est en prison. Il pense que sa mort est proche. Il écrit à Timothée, et il lui demande de venir. Que veut-il dans sa cellule ?"
     },
     {
-     "texte": "Mais Moïse ne s'est pas contenté de transmettre oralement. La Bible dit : Moïse écrivit toutes les paroles de l'Éternel."
+     "verset": "2 Tm 4:13"
     },
     {
-     "verset": "Ex 24:3-8"
+     "texte": "Paul demande un manteau pour son corps, et des livres pour son âme. Les « parchemins » sont des peaux d'animaux préparées pour écrire. Cet homme avait vu Jésus vivant. Il avait écrit des lettres que nous appelons aujourd'hui la Parole de Dieu. Et jusqu'à la fin, il voulait lire."
     },
     {
-     "texte": "Le lendemain, il a bâti un autel, offert des sacrifices, puis il a pris le livre de l'alliance et l'a lu en présence du peuple. Et le peuple a encore répondu : nous ferons tout ce que l'Éternel a dit, et nous obéirons."
+     "texte": "Si Paul avait encore besoin de lire, nous en avons besoin aussi."
     },
     {
-     "sous_titre": "Pourquoi écrire ?"
+     "sous_titre": "Des lettres qui passent de main en main"
     },
     {
-     "texte": "Dans nos cultures africaines, beaucoup de choses se transmettent oralement : les histoires des ancêtres, les proverbes, les généalogies, les coutumes. La tradition orale est précieuse. Mais elle a une faiblesse : avec le temps, les choses peuvent être oubliées, déformées, ou changées selon les intérêts de celui qui raconte."
+     "texte": "Paul demandait que ses lettres soient lues devant tous, puis envoyées à une autre église (Colossiens 4:16). Les chrétiens les ont donc copiées. Une copie partait vers une ville, puis une autre vers un pays voisin. C'est ainsi que la Parole a voyagé, bien avant les avions et les téléphones."
     },
     {
-     "texte": "Dieu a voulu que sa Parole soit écrite, pour qu'elle reste la même d'une génération à l'autre. À la fin de sa vie, Moïse a achevé d'écrire dans un livre les paroles de cette loi, et il a ordonné aux Lévites de placer ce livre à côté de l'arche de l'alliance, pour qu'il serve de témoin."
+     "sous_titre": "On peut enchaîner l'homme"
     },
     {
-     "verset": "Dt 31:24-26"
+     "texte": "Paul portait des chaînes quand il a écrit cette phrase :"
     },
     {
-     "sous_titre": "Une référence fixe"
+     "verset": "2 Tm 2:9"
     },
     {
-     "texte": "C'est pour cela que la Bible a une autorité que n'ont pas les traditions humaines. Quand quelqu'un dit : « Dieu m'a révélé ceci », ou « nos ancêtres faisaient cela », nous pouvons comparer avec ce qui est écrit. La Parole écrite est comme une règle fixe, qui permet de mesurer toutes les autres paroles."
-    },
-    {
-     "texte": "Jésus lui-même, face au diable, n'a pas répondu par ses propres sentiments. Il a dit trois fois : il est écrit. Ce qui est écrit ne change pas selon les humeurs, les modes ou les pressions."
+     "texte": "Les gardes tenaient Paul. Ils ne tenaient pas ses lettres."
     }
-   ]
+   ],
+   "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
   },
   {
    "numero": "8",
-   "titre": "Le rouleau brûlé : une Parole qu'on ne peut pas détruire",
-   "references": [
-    "Jr 36:20-28",
-    "Jr 36:32"
-   ],
+   "titre": "L'évêque qui n'a pas donné ses livres",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Un roi qui n'aimait pas ce qu'il entendait"
+     "sous_titre": "Un ordre de l'empereur"
     },
     {
-     "texte": "Dieu ordonna au prophète Jérémie d'écrire dans un rouleau toutes les paroles qu'il lui avait dites contre Israël et Juda. Jérémie dicta ces paroles à son secrétaire Baruc, qui les écrivit avec de l'encre. Puis Baruc alla les lire publiquement dans le temple."
+     "texte": "En l'an 303, l'empereur romain Dioclétien veut faire disparaître la foi chrétienne. Il ordonne de détruire les lieux de culte et de brûler les Écritures. Des soldats et des magistrats vont donc réclamer les livres, ville après ville."
     },
     {
-     "texte": "Les chefs du peuple, inquiets, firent apporter le rouleau au roi Jojakim. C'était l'hiver. Le roi était assis dans sa maison d'hiver, devant un brasier allumé."
+     "texte": "Certains responsables d'église ont eu peur, et ils ont donné leurs livres. D'autres ont refusé."
     },
     {
-     "verset": "Jr 36:20-28"
+     "sous_titre": "Félix, en Afrique du Nord"
     },
     {
-     "sous_titre": "Le canif et le feu"
+     "texte": "Félix était évêque, c'est-à-dire responsable d'église, dans une petite ville pas loin de Carthage, dans la Tunisie d'aujourd'hui. Le magistrat lui a demandé les livres pour les brûler. Félix a répondu qu'il valait mieux qu'on le brûle, lui, plutôt que les Écritures. On lui a demandé s'il avait ces livres. Il n'a pas menti : il a dit qu'il les avait, et qu'il ne les donnerait pas. Il a été mis à mort la même année."
     },
     {
-     "texte": "Un serviteur nommé Jehudi lut le rouleau devant le roi. Et chaque fois qu'il avait lu trois ou quatre colonnes, le roi coupait le rouleau avec un canif de secrétaire, et le jetait dans le feu du brasier, jusqu'à ce que tout le rouleau ait été consumé. Le roi et ses serviteurs ne furent point effrayés et ne déchirèrent point leurs vêtements."
+     "texte": "Il aurait pu sauver sa vie en donnant quelques rouleaux. Mais il savait ce qu'il tenait dans ses mains."
     },
     {
-     "texte": "Imagine la scène : un roi qui découpe la Parole de Dieu morceau par morceau, et la regarde brûler, tranquillement. Il pensait se débarrasser de ce message gênant."
+     "sous_titre": "Et aujourd'hui ?"
     },
     {
-     "sous_titre": "Dieu fait réécrire"
-    },
-    {
-     "texte": "Mais la parole de l'Éternel fut adressée à Jérémie : prends de nouveau un autre rouleau, et écris-y toutes les paroles qui étaient sur le premier rouleau qu'a brûlé Jojakim, roi de Juda."
-    },
-    {
-     "texte": "Jérémie prit un autre rouleau, et le donna à Baruc, qui y écrivit, sous sa dictée, toutes les paroles du livre qu'avait brûlé au feu Jojakim ; beaucoup d'autres paroles semblables y furent encore ajoutées."
-    },
-    {
-     "verset": "Jr 36:32"
-    },
-    {
-     "texte": "Le roi a brûlé un rouleau. Dieu en a fait écrire un nouveau, plus complet. Et ce rouleau, nous le lisons encore aujourd'hui dans le livre de Jérémie, plus de deux mille six cents ans plus tard. Jojakim est mort, son royaume a disparu, mais la Parole est restée."
-    },
-    {
-     "sous_titre": "Dans l'histoire"
-    },
-    {
-     "texte": "Tout au long de l'histoire, des rois, des empereurs et des gouvernements ont essayé de détruire la Bible. Au début du quatrième siècle, l'empereur romain Dioclétien ordonna de brûler les Écritures des chrétiens. Plus près de nous, certains régimes ont interdit la Bible et emprisonné ceux qui la possédaient. Et pourtant, la Bible est aujourd'hui le livre le plus traduit et le plus diffusé au monde. Jésus l'avait dit : le ciel et la terre passeront, mais mes paroles ne passeront point."
+     "texte": "Dix ans plus tard, la persécution s'arrêtait dans une grande partie de l'empire. L'empereur Dioclétien est mort, et la Bible a continué son voyage. Aujourd'hui encore, dans certains pays, des chrétiens la lisent en cachette. Prie pour eux. Et quand tu ouvres la tienne en paix, dis merci."
     }
-   ]
+   ],
+   "image": "/assets/symboles/priere-silhouette.webp"
   },
   {
    "numero": "9",
-   "titre": "Esdras lit la loi : une Parole qu'on explique",
+   "titre": "Une Bible pour celui qui pousse la charrue",
    "references": [
-    "Ne 8:1-3",
-    "Ne 8:5-8",
-    "Ne 8:9-12"
+    "Hébreux 11:36-38"
    ],
    "blocs": [
-    {
-     "sous_titre": "Un peuple rassemblé"
-    },
-    {
-     "texte": "Après le retour de l'exil, les murailles de Jérusalem avaient été rebâties. Tout le peuple s'assembla comme un seul homme sur la place qui est devant la porte des eaux. Ils dirent à Esdras, le scribe, d'apporter le livre de la loi de Moïse."
-    },
-    {
-     "verset": "Ne 8:1-3"
-    },
-    {
-     "texte": "Esdras lut le livre depuis le matin jusqu'à midi, en présence des hommes et des femmes, et de ceux qui étaient capables de l'entendre. Tout le peuple fut attentif à la lecture du livre de la loi."
-    },
-    {
-     "sous_titre": "Debout pour la Parole"
-    },
-    {
-     "texte": "Esdras ouvrit le livre à la vue de tout le peuple, car il était élevé au-dessus de tout le peuple ; et lorsqu'il l'ouvrit, tout le peuple se tint en place. Esdras bénit l'Éternel, le grand Dieu, et tout le peuple répondit, en levant les mains : amen ! amen ! Et ils s'inclinèrent et se prosternèrent devant l'Éternel, le visage contre terre."
-    },
-    {
-     "verset": "Ne 8:5-8"
-    },
-    {
-     "sous_titre": "Donner le sens"
-    },
-    {
-     "texte": "Et voici un détail très important : des Lévites expliquaient la loi au peuple, et chacun restait à sa place. Ils lisaient distinctement dans le livre de la loi de Dieu, et ils en donnaient le sens pour faire comprendre ce qu'ils avaient lu."
-    },
-    {
-     "texte": "Pourquoi fallait-il expliquer ? Pendant l'exil, beaucoup de Juifs avaient pris l'habitude de parler l'araméen, la langue de l'empire, et ne comprenaient plus bien l'hébreu. Les Lévites traduisaient et expliquaient. C'est l'un des premiers exemples de ce que nous faisons aujourd'hui quand nous traduisons la Bible dans les langues des peuples, et quand nous l'expliquons dans des mots simples."
-    },
-    {
-     "sous_titre": "Pleurer, puis se réjouir"
-    },
-    {
-     "texte": "Quand le peuple a compris ce qu'il entendait, tous pleuraient. Ils voyaient combien ils s'étaient éloignés de Dieu. Mais Néhémie et Esdras leur dirent : ce jour est consacré à l'Éternel, votre Dieu ; ne soyez pas dans la désolation et dans les larmes ! Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé. Ne vous affligez pas, car la joie de l'Éternel sera votre force."
-    },
-    {
-     "verset": "Ne 8:9-12"
-    },
-    {
-     "texte": "Et tout le peuple s'en alla pour manger et boire, et pour se livrer à de grandes réjouissances. Car ils avaient compris les paroles qu'on leur avait expliquées."
-    },
-    {
-     "texte": "Voilà ce que fait la Parole quand elle est comprise : elle convainc de péché, puis elle apporte la joie. C'est pourquoi il ne suffit pas de lire la Bible : il faut chercher à la comprendre, et aider les autres à la comprendre."
-    }
-   ]
-  },
-  {
-   "numero": "10",
-   "titre": "Ceux qui ont payé le prix pour que nous ayons la Bible",
-   "references": [
-    "Hé 11:36-38",
-    "Ps 68:12"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Une Bible dans notre langue, un trésor récent"
-    },
-    {
-     "texte": "Aujourd'hui, beaucoup d'entre nous peuvent lire la Bible en français, et souvent aussi dans leur langue maternelle. On l'a sur papier et sur téléphone. Mais ce privilège a coûté cher à beaucoup de personnes avant nous."
-    },
     {
      "sous_titre": "William Tyndale"
     },
     {
-     "texte": "Au seizième siècle, en Angleterre, il était interdit de traduire la Bible en anglais sans autorisation de l'Église officielle. Seuls les prêtres pouvaient la lire en latin, une langue que le peuple ne comprenait pas. Un savant nommé William Tyndale a dit un jour à un homme d'Église : « Si Dieu me prête vie, je ferai en sorte qu'un garçon qui pousse la charrue connaisse les Écritures mieux que vous. »"
+     "texte": "En Angleterre, vers 1520, la Bible se lit surtout en latin. Le peuple ne comprend pas cette langue. Traduire la Bible en anglais sans autorisation est interdit. Un savant, William Tyndale, veut pourtant que tous puissent la lire."
     },
     {
-     "texte": "Il a dû fuir son pays et vivre caché en Europe. Il a traduit le Nouveau Testament à partir du grec, et on l'a imprimé en secret, puis introduit en Angleterre caché dans des ballots de marchandises. Les autorités achetaient et brûlaient les exemplaires. Tyndale a finalement été trahi, arrêté, et exécuté en 1536 près de Bruxelles. On rapporte que ses dernières paroles furent une prière : « Seigneur, ouvre les yeux du roi d'Angleterre. » Quelques années plus tard, le roi autorisait la Bible en anglais, en grande partie fondée sur sa traduction."
+     "texte": "Un livre écrit après sa mort rapporte ce qu'il aurait dit à un homme d'église : un jour, le garçon qui pousse la charrue connaîtra mieux les Écritures que toi."
+    },
+    {
+     "texte": "Tyndale quitte son pays. En 1526, son Nouveau Testament en anglais est imprimé en Allemagne. On le fait entrer en Angleterre en cachette, au milieu des marchandises. Les autorités en brûlent des exemplaires. Tyndale est finalement trahi et arrêté. Il est mis à mort en 1536. Trois ans plus tard, une Bible en anglais était placée dans les églises d'Angleterre, avec l'accord du roi. Une grande partie de ce texte venait du travail de Tyndale."
     },
     {
      "sous_titre": "Samuel Ajayi Crowther"
     },
     {
-     "texte": "Plus près de nous, en Afrique de l'Ouest, il y a l'histoire de Samuel Ajayi Crowther. Enfant yoruba, il a été capturé et vendu comme esclave au début du dix-neuvième siècle. Le navire négrier a été intercepté, et il a été libéré en Sierra Leone, où il a entendu l'Évangile et donné sa vie à Jésus. Il est devenu pasteur, puis le premier évêque anglican africain. Il a consacré une grande partie de sa vie à traduire la Bible en yoruba, et à aider à des traductions dans d'autres langues du Nigeria. Un ancien esclave est devenu l'un de ceux qui ont mis la Parole de Dieu dans la langue de son peuple."
+     "texte": "Ajayi est un enfant yoruba, dans le Nigeria d'aujourd'hui. Il a environ douze ans quand des hommes attaquent son village et le capturent. Il est vendu comme esclave, puis mis sur un bateau. Mais des navires britanniques arrêtent ce bateau, et l'enfant est libéré en Sierra Leone. Là, il apprend à lire, et il découvre Jésus."
     },
     {
-     "sous_titre": "Ceux dont le monde n'était pas digne"
+     "texte": "Il devient pasteur. En 1864, il devient le premier évêque africain de l'Église anglicane. Et il aide à traduire la Bible en yoruba, la langue de son enfance."
     },
     {
-     "texte": "L'épître aux Hébreux parle de croyants qui ont souffert pour leur foi : d'autres subirent les moqueries et le fouet, les chaînes et la prison ; ils furent lapidés, sciés, ils moururent tués par l'épée, ils allèrent çà et là, vêtus de peaux de brebis et de peaux de chèvres, dénués de tout, persécutés, maltraités, eux dont le monde n'était pas digne."
+     "texte": "En 1846, il revient dans son pays comme missionnaire, dans la ville d'Abeokuta. Quelques semaines plus tard, il retrouve sa mère. Ils ne s'étaient pas vus depuis vingt-cinq ans. En 1848, c'est lui qui la baptise."
+    },
+    {
+     "texte": "Des hommes avaient arraché cet enfant à sa mère. Dieu l'a ramené vers elle, avec sa Parole dans sa langue."
+    },
+    {
+     "sous_titre": "Le prix de ta Bible"
+    },
+    {
+     "texte": "Ta Bible ne t'a peut-être presque rien coûté. D'autres ont payé avant toi."
     },
     {
      "verset": "Hé 11:36-38"
-    },
-    {
-     "texte": "Le psalmiste dit aussi : le Seigneur dit une parole, et les messagères de bonnes nouvelles sont une grande armée."
-    },
-    {
-     "verset": "Ps 68:12"
-    },
-    {
-     "sous_titre": "Ce que cela nous demande"
-    },
-    {
-     "texte": "Quand tu ouvres ta Bible, souviens-toi qu'elle t'est parvenue à travers des siècles de copistes, de traducteurs, de martyrs, de missionnaires. Ne la laisse pas fermée sur une étagère. Lis-la, étudie-la, obéis-lui. Et soutiens ceux qui travaillent encore aujourd'hui à traduire la Bible dans les nombreuses langues africaines qui n'ont pas encore la Bible complète."
     }
-   ]
+   ],
+   "image": "/assets/vie-chretienne/homme-etudie-la-bible.webp"
+  },
+  {
+   "numero": "10",
+   "titre": "Quatre phrases que tu entendras",
+   "references": [],
+   "blocs": [
+    {
+     "sous_titre": "« La Bible a été changée »"
+    },
+    {
+     "texte": "Demande avec douceur : « Quand ? Et par qui ? » Des milliers de copies anciennes existent, dans plusieurs langues et plusieurs pays. Pour changer la Bible, il aurait fallu les retrouver toutes et les modifier toutes de la même façon. Et des copies faites avant Jésus ont été retrouvées. Tu découvriras cela dans la leçon « La grotte qui gardait Ésaïe »."
+    },
+    {
+     "sous_titre": "« Ce sont des hommes qui l'ont écrite »"
+    },
+    {
+     "texte": "C'est vrai. Des hommes l'ont écrite. Mais ils n'étaient pas seuls. La leçon « Le souffle de Dieu » te montrera comment Dieu a parlé par eux."
+    },
+    {
+     "sous_titre": "« Des évêques ont choisi les livres qui leur plaisaient »"
+    },
+    {
+     "texte": "Les Églises lisaient ces livres bien avant les grandes réunions d'évêques. Tu verras cela dans la leçon « Une sacoche pleine de livres »."
+    },
+    {
+     "sous_titre": "« C'est le livre des Blancs »"
+    },
+    {
+     "texte": "La Bible est née entre l'Asie et l'Afrique. L'Égypte est présente dès la Genèse. Un Éthiopien lit Ésaïe et reçoit le baptême au chapitre 8 des Actes. L'Évangile n'est arrivé que plus tard dans une grande partie de l'Europe. Félix, dont tu viens de lire l'histoire, vivait en Afrique."
+    },
+    {
+     "texte": "Il est vrai que certains ont apporté la Bible d'une main et l'injustice de l'autre. Cela a fait beaucoup de mal, et il faut le dire. Mais ce livre condamne lui-même l'injustice. Il n'appartient à aucun peuple. Il parle à tous."
+    },
+    {
+     "sous_titre": "Réponds avec douceur"
+    },
+    {
+     "texte": "Ne cherche pas à gagner une dispute. Une personne qui pose une question est peut-être en train de chercher Dieu. Écoute-la jusqu'au bout. Si tu ne sais pas répondre, dis-le : « Je ne sais pas, mais je vais chercher. » Puis propose-lui de lire une page d'évangile avec toi."
+    }
+   ],
+   "image": "/assets/evangelisation/dialogue-avec-un-ancien.webp"
   },
   {
    "numero": "11",
-   "titre": "Conclusion",
+   "titre": "Le livre est arrivé jusqu'à toi",
    "references": [
-    "Mt 24:35"
+    "Ésaïe 40:8",
+    "Matthieu 24:35"
    ],
    "blocs": [
     {
-     "texte": "La Bible n'est pas un livre de Blancs, ni un livre d'hommes, ni un livre falsifié. C'est la Parole que Dieu a soufflée par des hommes qu'il a choisis, qu'il a préservée à travers les siècles, et qu'il te met aujourd'hui entre les mains. Jésus a dit : le ciel et la terre passeront, mais mes paroles ne passeront point. Bâtis ta vie sur ce qui ne passera jamais."
+     "sous_titre": "Une longue chaîne de mains"
+    },
+    {
+     "texte": "Regarde le chemin. Moïse écrit au pied de la montagne. Baruc recommence après le feu. Esdras lit sur la place. Luc interroge les témoins. Félix refuse de donner ses livres. Tyndale meurt pour une traduction. Crowther rend la Parole à son peuple. Et maintenant, le livre est dans ta main."
+    },
+    {
+     "verset": "Es 40:8"
+    },
+    {
+     "sous_titre": "Deux façons de le recevoir"
+    },
+    {
+     "texte": "Jojakim avait la Parole de Dieu devant lui, et il l'a coupée. Josias l'a entendue, et il a changé de vie. Tu as le même livre. La question n'est plus : « Est-ce que la Bible est arrivée jusqu'à moi ? » La question est : « Est-ce que je vais la laisser entrer ? »"
+    },
+    {
+     "sous_titre": "Ce que tu peux faire dès ce soir"
+    },
+    {
+     "texte": "Pose ton téléphone, ou coupe les notifications. Ouvre ta Bible à une page, et lis-la à voix haute. Demande à Dieu : « Que veux-tu me dire ? » Puis fais une chose que tu as comprise, même une petite chose."
+    },
+    {
+     "texte": "Jésus a promis :"
     },
     {
      "verset": "Mt 24:35"
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/bible-et-tasse.webp"
   }
  ],
  "questions": [
   {
-   "question": "Combien de livres contient la Bible protestante ?",
+   "question": "Que se passe-t-il après que le roi Jojakim a brûlé le livre ?",
    "choix": [
-    "27",
-    "66",
-    "73"
+    "Le message est perdu",
+    "Baruc l'écrit une deuxième fois, et le nouveau livre est plus long",
+    "Jérémie change son message"
    ],
    "reponse": 1,
-   "explication": "39 dans l'Ancien Testament et 27 dans le Nouveau.",
-   "section": "1"
-  },
-  {
-   "question": "Que veut dire « inspirée de Dieu » en 2 Timothée 3:16 ?",
-   "choix": [
-    "Que les auteurs étaient très intelligents",
-    "Que l'Écriture est soufflée par Dieu",
-    "Que la Bible inspire les gens"
-   ],
-   "reponse": 1,
-   "explication": "(2 Timothée 3:16)",
+   "explication": "Tu peux le lire dans Jérémie 36:32.",
    "section": "2"
   },
   {
-   "question": "Qu'a montré la découverte des manuscrits de la mer Morte ?",
+   "question": "Pourquoi Dieu a-t-il fait écrire sa Parole ?",
    "choix": [
-    "Que la Bible avait été beaucoup changée",
-    "Que le texte d'Ésaïe était pratiquement identique après mille ans de copies",
-    "Que les manuscrits étaient faux"
+    "Pour qu'elle reste la même pour les enfants et leurs enfants",
+    "Pour la réserver aux savants",
+    "Parce que personne ne savait parler"
    ],
-   "reponse": 1,
-   "explication": "Les différences concernaient surtout l'orthographe.",
+   "reponse": 0,
+   "explication": "Le livre est comme un témoin qui ne change pas (Deutéronome 31:26).",
+   "section": "3"
+  },
+  {
+   "question": "Quelle est la différence entre Josias et son fils Jojakim ?",
+   "choix": [
+    "L'un savait lire, et l'autre non",
+    "Il n'y en a pas",
+    "Josias a déchiré ses vêtements, et Jojakim a détruit le livre"
+   ],
+   "reponse": 2,
+   "explication": "Le père s'est laissé corriger. Le fils a voulu faire taire Dieu.",
    "section": "4"
   },
   {
-   "question": "Les variantes entre les manuscrits changent-elles une doctrine chrétienne ?",
+   "question": "Dans Néhémie 8, que font les hommes qui lisent la loi au peuple ?",
    "choix": [
-    "Oui, beaucoup",
-    "Non, aucune doctrine n'est touchée",
-    "On ne sait pas"
+    "Ils la chantent",
+    "Ils la gardent pour eux",
+    "Ils lisent clairement, et ils expliquent le sens"
    ],
-   "reponse": 1,
-   "explication": "Les milliers de manuscrits permettent de retrouver le texte avec une grande précision.",
-   "section": "4"
+   "reponse": 2,
+   "explication": "Dieu veut que l'on comprenne sa Parole (Néhémie 8:8).",
+   "section": "5"
   },
   {
-   "question": "Qu'est-ce qui a le dernier mot quand une coutume contredit la Bible ?",
+   "question": "Comment Luc a-t-il préparé son évangile ?",
    "choix": [
-    "La coutume des ancêtres",
-    "La Parole de Dieu",
-    "Le chef du village"
+    "Il a cherché avec soin, à partir de ce que des témoins ont transmis",
+    "Il a tout imaginé",
+    "Il a copié un conte"
    ],
-   "reponse": 1,
-   "explication": "(Marc 7:13)",
+   "reponse": 0,
+   "explication": "Il l'explique dans Luc 1:1-4.",
    "section": "6"
   },
   {
-   "question": "Pourquoi Dieu a-t-il voulu que sa Parole soit écrite ?",
+   "question": "Un ami te dit : « La Bible a été changée. » Que fais-tu ?",
    "choix": [
-    "Parce que les gens ne savaient pas parler",
-    "Pour qu'elle reste la même d'une génération à l'autre et serve de référence fixe",
-    "Pour la cacher"
+    "Je me fâche",
+    "Je lui demande avec douceur quand et par qui, et je lui parle des copies anciennes",
+    "J'évite cet ami"
    ],
    "reponse": 1,
-   "explication": "Exode 24:4 ; Deutéronome 31:24-26.",
-   "section": "7"
-  },
-  {
-   "question": "Qu'a fait Dieu après que le roi Jojakim a brûlé le rouleau ?",
-   "choix": [
-    "Il a abandonné son message",
-    "Il a fait écrire un nouveau rouleau, avec encore d'autres paroles",
-    "Il a puni Baruc"
-   ],
-   "reponse": 1,
-   "explication": "Jérémie 36:28-32.",
-   "section": "8"
-  },
-  {
-   "question": "Que faisaient les Lévites pendant la lecture d'Esdras ?",
-   "choix": [
-    "Ils chantaient",
-    "Ils expliquaient la loi et en donnaient le sens pour faire comprendre",
-    "Ils gardaient les portes"
-   ],
-   "reponse": 1,
-   "explication": "Néhémie 8:8.",
-   "section": "9"
-  },
-  {
-   "question": "Qu'est-ce qui a coûté la vie à William Tyndale ?",
-   "choix": [
-    "Une guerre",
-    "Sa traduction du Nouveau Testament en anglais pour le peuple",
-    "Un accident"
-   ],
-   "reponse": 1,
-   "explication": "Exécuté en 1536 pour avoir traduit la Bible.",
+   "explication": "Il faudrait avoir changé partout des milliers de copies. Et l'on a retrouvé des copies faites avant Jésus.",
    "section": "10"
   }
  ],
  "devoir": [
-  "Lis Luc 1:1-4 et 2 Pierre 1:16-21. Écris en tes mots pourquoi on peut faire confiance aux témoins de la Bible.",
-  "Prépare une réponse courte et respectueuse à la question : « La Bible a été falsifiée, non ? »",
-  "Commence un plan de lecture pour lire toute la Bible (onglet Bible, Plan de lecture)."
+  "Lis Jérémie 36 en entier. Note ce que fait chaque personne quand elle entend la Parole.",
+  "Demande-toi quelle page de la Bible te dérange. Lis-la cette semaine, et parles-en à Dieu.",
+  "Prie pour les chrétiens qui lisent la Bible en cachette.",
+  "Prépare une réponse courte et douce à la phrase : « La Bible a été changée. »"
  ],
  "prieres_liees": [
   "theme:priere-aimer-la-parole"
