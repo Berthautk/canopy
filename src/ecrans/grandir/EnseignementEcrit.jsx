@@ -4,6 +4,7 @@ import { Icone, Embleme, NomLogo } from '../../composants/Icone.jsx';
 import { retour } from '../../outils/routeur.js';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
+import { AppelFinal, blocsAppel } from '../../composants/DonnerSaVie.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
 import { PileCartes, effacerProgres } from '../../composants/PileCartes.jsx';
 import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
@@ -58,6 +59,8 @@ function plan(e) {
     ajout(`s${i}`, { texte: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${avecPoint(s.titre)}` });
     s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || avecPoint(b.sous_titre) }));
   });
+  // Chaque leçon finit par l'invitation à recevoir Jésus : l'Éternel est salut.
+  pos.appel = blocs.length; blocs.push(...blocsAppel(e));
   return { blocs, pos };
 }
 
@@ -314,6 +317,7 @@ export function EnseignementEcrit({ id, ecouter }) {
               })}
             </section>
           ))}
+          <AppelFinal e={e} premier={pos.appel} />
         </LecteurConcentre>
       )}
     </div>

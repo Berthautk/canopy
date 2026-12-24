@@ -174,7 +174,7 @@ export function Admin({ page }) {
     ligne('Décisions pour Jésus (« J\'ai prié pour recevoir Jésus »)', decisions); ligne('Retours à Jésus (« Reviens à ton premier amour »)', totalType('retour'));
     ligne('Sujets de prière cochés « prié »', total((c) => c === 'sujet-prie')); ligne('Demandes de prière envoyées', total((c) => c === 'demande-priere'));
     ligne('Enseignements ouverts (chaque ouverture compte)', total((c) => c.startsWith('enseignement:'))); ligne('Enseignements terminés', parCle('termine').find(([x]) => x === 'enseignement')?.[1] || 0);
-    if (decisions) { l.push('', 'D\'OÙ VIENNENT LES DÉCISIONS'); for (const [k, n] of parCle('decision')) ligne(k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k), n); }
+    if (decisions) { l.push('', 'D\'OÙ VIENNENT LES DÉCISIONS'); for (const [k, n] of parCle('decision')) ligne(k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : k === 'enseignement' ? 'Fin d\'une leçon' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k), n); }
     if (su) { l.push('', 'SUIVI DES NOUVEAUX CONVERTIS (comptés sur le serveur, exacts)'); ligne('Suivis créés par des bergers', su.crees); ligne('Convertis reliés à leur berger', su.rejoints); ligne('Nouveaux suivis (7 j)', su.nouveaux7); ligne('Suivis actifs (14 j)', su.actifs14); ligne('Suivis endormis (rien depuis 30 j)', su.endormis); ligne('Codes jamais utilisés (plus de 3 j)', su.attenteCode); ligne('Rendez-vous à venir', su.rdvAVenir); ligne('Thèmes du carnet envoyés au berger (au moins une réponse)', su.carnets); }
     const ct = parCle('commence');
     if (ct.length) { l.push('', 'COMMENCER ET FINIR'); for (const [k, n] of ct) { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; ligne(NOMS_ACTIVITE[k] || k, `${f} terminés sur ${n} commencés (${Math.round((f / n) * 100)} %)`); } }
@@ -275,7 +275,7 @@ export function Admin({ page }) {
         {parCle('commence').map(([k, n]) => { const f = parCle('termine').find(([x]) => x === k)?.[1] || 0; return <p class="admin__ligne"><span>{NOMS_ACTIVITE[k] || k}</span><b>{nombre(f)} sur {nombre(n)} · {Math.round((f / n) * 100)} %</b></p>; })}
       </section>}
       {decisions > 0 && <section class="carte bloc"><h3>D'où viennent les décisions</h3>
-        {parCle('decision').map(([k, n]) => <p class="admin__ligne"><span>{k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k)}</span><b>{n}</b></p>)}</section>}
+        {parCle('decision').map(([k, n]) => <p class="admin__ligne"><span>{k === 'parcours' ? 'Mes 30 premiers jours avec Christ' : k === 'app' ? 'Autre page' : k === 'enseignement' ? 'Fin d\'une leçon' : nomDe([...OUTILS, ...APPROCHES, ...DIALOGUES, ...CONVERSATIONS], k)}</span><b>{n}</b></p>)}</section>}
       <section class="carte bloc"><h3>Où vont les utilisateurs</h3>
         {sections.map(([k, n]) => <div class="admin__barre"><span>{SECTIONS[k]}</span><i style={{ width: (n / maxSection) * 100 + '%' }} /><b>{nombre(n)}</b></div>)}
         {!sections.length && <p class="ligne__desc">Pas encore de données.</p>}
