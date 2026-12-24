@@ -6,9 +6,9 @@
  "auteur": "Yeshaya",
  "resume": "À Rome, un homme enchaîné regarde le soldat qui le garde. Et c'est lui, le prisonnier, qui se sent bien armé. Découvre les armes que Dieu te donne, et apprends à les mettre chaque matin.",
  "decision": "Chaque matin, avant de regarder mon téléphone, je mets dans la prière l'armure de Dieu, pièce par pièce.",
- "image": "/assets/vie-chretienne/mains-en-priere-sur-bible.webp",
+ "image": "/assets/personnages/soldat-romain.webp",
  "verset_de_base": "Ep 6:13",
- "lecture_minutes": 32,
+ "lecture_minutes": 26,
  "objectifs": [
   "Connaître les six pièces de l'armure de Dieu.",
   "Trouver la pièce qui te manque.",
@@ -53,6 +53,9 @@
     },
     {
      "texte": "On peut prier beaucoup et mentir au travail. On peut connaître cent versets et ne parler de Jésus à personne. L'ennemi ne frappe pas là où tu es bien couvert. Pendant cette leçon, cherche la pièce qui te manque."
+    },
+    {
+     "texte": "Commençons donc à nous habiller. La première pièce ne brille pas, mais elle tient toutes les autres."
     }
    ],
    "image": "/assets/personnages/soldat-romain.webp"
@@ -94,6 +97,9 @@
     },
     {
      "texte": "« Vous connaîtrez la vérité, et la vérité vous affranchira » (Jean 8:32). Affranchir, c'est rendre libre un esclave. Celui qui ne ment pas n'a rien à retenir, et rien à cacher."
+    },
+    {
+     "texte": "Perpétue n'a pas voulu dire un seul mot faux. Un autre en a dit deux, pour un peu d'argent."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -140,6 +146,9 @@
     },
     {
      "texte": "As-tu dit une chose fausse cette semaine ? Va la corriger. Cela te coûtera cinq minutes de honte, et ta ceinture sera de nouveau serrée."
+    },
+    {
+     "texte": "La vérité dans la bouche, c'est la ceinture. La droiture dans la vie, c'est la pièce suivante."
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -186,6 +195,9 @@
     },
     {
      "texte": "Et si tu devais poser la question de Samuel dans ton quartier, qui lèverait la main ? Commence par cette personne-là."
+    },
+    {
+     "texte": "Te voilà debout, le cœur protégé. Mais un soldat n'est pas fait pour rester à la maison. Regarde tes pieds."
     }
    ],
    "image": "/assets/personnages/vieillard-biblique.webp"
@@ -226,6 +238,9 @@
     },
     {
      "texte": "Alors fais un pas. Envoie ce message. Rends cette visite. Un chrétien qui ne va jamais vers personne finit par passer son temps à se plaindre de l'ennemi."
+    },
+    {
+     "texte": "En marchant, tu vas recevoir des flèches. Une mère va t'apprendre à lever le bouclier."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -272,6 +287,9 @@
     },
     {
      "texte": "Cette semaine, choisis une promesse. Écris-la, et garde-la sur toi. Quand la pensée revient, lis ta promesse à voix haute. Tu viens de lever ton bouclier."
+    },
+    {
+     "texte": "La foi arrête la flèche d'aujourd'hui. Et pour demain ? Il te faut un casque."
     }
    ],
    "image": "/assets/personnages/femme-biblique.webp"
@@ -321,6 +339,9 @@
     },
     {
      "texte": "Et si la tristesse est si lourde que tu penses à mourir, ne reste pas seul avec cette pensée. Parle aujourd'hui à une personne sûre, et va voir un soignant. Porter le casque, c'est aussi demander de l'aide."
+    },
+    {
+     "texte": "Jusqu'ici, tout sert à te protéger. Voici la seule pièce qui sert aussi à attaquer."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -361,6 +382,9 @@
     },
     {
      "texte": "Voici un exercice simple. Écris ta tentation la plus fréquente. Cherche trois versets qui lui répondent. Apprends-en un par semaine, en marchant ou en faisant la vaisselle. Dans un mois, ton épée sera dans ta main, même sans lumière et sans téléphone."
+    },
+    {
+     "texte": "Tu as les six pièces. Mais fais attention à une erreur : vouloir porter l'armure d'un autre."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -404,6 +428,9 @@
     },
     {
      "texte": "Tu n'as pas besoin de prier comme un autre. Prie avec tes mots. Lis le passage du jour. Obéis à ce que tu as compris. Voilà tes cinq pierres."
+    },
+    {
+     "texte": "David avait parlé à Dieu dans les champs, bien avant Goliath. Daniel, lui, priait à sa fenêtre bien avant les lions."
     }
    ],
    "image": "/assets/objets-bibliques/baton-de-berger.webp"
@@ -441,6 +468,9 @@
     },
     {
      "texte": "Pense à une personne. Propose-lui de prier ensemble dix minutes par semaine, même au téléphone."
+    },
+    {
+     "texte": "Nous avons tout vu. Voici comment t'habiller demain, en une minute."
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -481,6 +511,9 @@
     },
     {
      "texte": "Regarde bien toutes les pièces. Jésus est la vérité. Il est notre justice et notre paix. Il est celui en qui nous croyons, et celui qui nous sauve. Au fond, l'armure de Dieu est une personne. T'habiller le matin, c'est rester près de Jésus toute la journée."
+    },
+    {
+     "texte": "Rester près de Jésus : c'est ce que faisait Paul, avec sa chaîne. Allons lui dire au revoir."
     }
    ],
    "image": "/assets/paysages/lever-soleil-collines.webp"
@@ -501,6 +534,12 @@
     },
     {
      "texte": "La dernière phrase du livre des Actes le montre encore. Il enseigne « en toute liberté et sans obstacle » (Actes 28:31)."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Cette armure est celle de Dieu, et il te la prête. Porte la vérité, une vie droite, la paix, la foi, l'espérance et la Parole. Mets-les les jours calmes, car le mauvais jour vient sans prévenir. Prie, et ne te bats pas seul."
     },
     {
      "sous_titre": "Ce soir"

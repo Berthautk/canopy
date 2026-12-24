@@ -6,26 +6,26 @@
  "auteur": "Yeshaya",
  "resume": "Une foule admire le visage du Christ sur un célèbre tableau. Le tableau est faux. Apprends à reconnaître le vrai du faux, sans avoir peur et sans accuser tout le monde.",
  "decision": "Avant de croire un message ou de prendre une décision, je m'arrête, je prie, et j'ouvre ma Bible.",
- "image": "/assets/vie-chretienne/homme-etudie-la-bible.webp",
+ "image": "/assets/temoignage/artiste-peintre.webp",
  "verset_de_base": "1 Jn 4:1",
- "lecture_minutes": 30,
+ "lecture_minutes": 25,
  "objectifs": [
   "Comprendre pourquoi un chrétien doit vérifier.",
   "Reconnaître les signaux de danger.",
   "Poser quatre questions avant de décider.",
   "Connaître si bien Jésus que le faux se voit."
  ],
- "introduction": "Rotterdam, à la fin des années 1930. Une foule silencieuse s'arrête devant un tableau. On y voit Jésus à table, avec les disciples d'Emmaüs. La lumière tombe doucement sur le pain.\n\nUn grand spécialiste a parlé. C'est un chef-d'œuvre de Vermeer, un peintre mort depuis plus de deux cent cinquante ans. On a payé une fortune pour l'avoir. Des gens sont émus devant ce visage du Christ.\n\nLe tableau est faux. Un homme l'a peint quelques mois plus tôt, dans sa maison.\n\nUne belle image de Jésus, une foule émue, un expert sûr de lui, beaucoup d'argent… et pourtant ce n'était pas vrai. Cela n'arrive pas seulement dans les musées. Un message peut porter le nom de Jésus, faire pleurer une salle entière, et venir d'ailleurs.\n\nLe discernement, c'est apprendre à reconnaître le vrai du faux. Ce n'est pas devenir méfiant envers tout le monde. C'est si bien connaître le visage de Jésus que l'on remarque quand ce n'est plus lui.",
+ "introduction": "Rotterdam, à la fin des années 1930. Une foule silencieuse s'arrête devant un tableau. On y voit Jésus à table, avec les disciples d'Emmaüs. La lumière tombe doucement sur le pain.\n\nUn grand spécialiste a parlé. C'est un chef-d'œuvre de Vermeer, un peintre mort depuis plus de deux cent cinquante ans. On a payé une fortune pour l'avoir. Des gens sont émus devant ce visage du Christ.\n\nLe tableau est faux. Un homme l'a peint peu de temps avant, dans sa maison.\n\nUne belle image de Jésus, une foule émue, un expert sûr de lui, beaucoup d'argent… et pourtant ce n'était pas vrai. Cela n'arrive pas seulement dans les musées. Un message peut porter le nom de Jésus, faire pleurer une salle entière, et venir d'ailleurs.\n\nLe discernement, c'est apprendre à reconnaître le vrai du faux. Ce n'est pas devenir méfiant envers tout le monde. C'est si bien connaître le visage de Jésus que l'on remarque quand ce n'est plus lui.\n\nNous apprendrons d'abord à regarder les fruits, et non les prodiges. Puis des hommes de la Bible nous montreront leurs erreurs, pour que nous ne les refassions pas. À la fin, tu auras quatre questions à poser avant chaque décision.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le faux chef-d'œuvre",
+   "titre": "L'homme qui a trompé les experts",
    "references": [
     "1 Jean 4:1"
    ],
    "blocs": [
     {
-     "sous_titre": "L'homme qui connaissait ses juges"
+     "sous_titre": "Il connaissait ses juges"
     },
     {
      "texte": "Le peintre s'appelait Han van Meegeren. Il était hollandais. Les critiques n'aimaient pas beaucoup ses propres tableaux, et il voulait leur prouver qu'ils se trompaient. Il a donc étudié ce que les spécialistes espéraient trouver un jour. Puis il l'a peint pour eux."
@@ -53,6 +53,9 @@
     },
     {
      "texte": "Éprouver, c'est tester, comme on teste un billet de banque. Jean n'écrit pas à des savants. Il écrit à des chrétiens ordinaires, qu'il appelle « bien-aimés ». C'est parce qu'il nous aime qu'il nous dit de vérifier."
+    },
+    {
+     "texte": "Dieu te demande donc de vérifier. Mais où faut-il regarder ? Jésus nous parle d'un loup et d'un arbre."
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -99,13 +102,16 @@
     },
     {
      "texte": "Il cherche ton corps, « par révélation », ou il te demande de garder un secret. Cela, c'est un crime. Pars, parle à une personne sûre, et demande de l'aide. La honte n'est pas pour toi. Elle est pour lui."
+    },
+    {
+     "texte": "Tu te dis peut-être : « Ai-je le droit de vérifier un serviteur de Dieu ? » Des gens l'ont fait avec le plus grand des apôtres."
     }
    ],
    "image": "/assets/paysages/moutons-au-paturage.webp"
   },
   {
    "numero": "3",
-   "titre": "Ceux qui vérifiaient l'apôtre",
+   "titre": "Même l'apôtre Paul",
    "references": [
     "Actes 17:11"
    ],
@@ -142,6 +148,9 @@
     },
     {
      "texte": "Un verset sorti de sa page peut dire n'importe quoi. Même le diable a cité un psaume à Jésus."
+    },
+    {
+     "texte": "Tu vérifies les paroles avec la Bible. Et les miracles, comment les vérifier ?"
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -185,6 +194,9 @@
     },
     {
      "texte": "Un miracle ne prouve donc pas tout. Quand quelqu'un connaît ton nom, ton village et ta maladie, ne dis pas aussitôt : « C'est Dieu. » Ces choses se trouvent aussi sur ton téléphone. Demande-toi vers qui cet homme te conduit. Est-ce vers Jésus, ou vers lui-même ?"
+    },
+    {
+     "texte": "Le signe ne suffit donc pas. Et le nombre ? Si tout le monde est d'accord, n'est-ce pas une preuve ?"
     }
    ],
    "image": "/assets/objets-bibliques/baton-de-berger.webp"
@@ -228,6 +240,9 @@
     },
     {
      "texte": "Mais attention à l'erreur contraire. Être seul ne prouve pas non plus que l'on a raison. Il y a des gens qui se croient Michée, et qui refusent simplement d'écouter. Michée n'avait pas raison parce qu'il était seul. Il avait raison parce que Dieu avait parlé."
+    },
+    {
+     "texte": "Quatre cents hommes disaient au roi ce qu'il voulait entendre. Un autre a fait plus fort : il l'a dit au nom de Dieu, dans le temple."
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -274,6 +289,9 @@
     },
     {
      "texte": "Demande-toi parfois : « Quand un message m'a-t-il dérangé pour la dernière fois ? » Si tu n'en trouves pas, tu n'écoutes peut-être que des Hanania."
+    },
+    {
+     "texte": "Un message trop beau peut nous tromper. Une histoire bien racontée aussi."
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -320,6 +338,9 @@
     },
     {
      "texte": "Ne prête rien, ne signe rien, et ne promets rien à une personne que personne d'autre autour de toi ne connaît."
+    },
+    {
+     "texte": "Josué n'a pas demandé à Dieu. Voici un homme à qui Dieu avait déjà répondu, et qui a changé d'avis."
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -366,6 +387,9 @@
     },
     {
      "texte": "Et si tu fais des rêves qui t'effraient, ne cours pas chez un interprète. Prie, dors avec la lumière si tu veux, et parles-en à une personne mûre."
+    },
+    {
+     "texte": "Cet homme a écouté une fausse voix. Un roi, lui, est allé en chercher une exprès, au milieu de la nuit."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -412,6 +436,9 @@
     },
     {
      "texte": "Et si tu y es déjà allé, tu n'es pas perdu. Avoue-le à Dieu, et parles-en à un responsable. Saül n'est jamais revenu. Toi, tu peux revenir ce soir."
+    },
+    {
+     "texte": "Assez d'erreurs. Comment bien choisir ? Gardons ce que ces histoires nous ont appris, et faisons-en un outil."
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -452,6 +479,9 @@
     },
     {
      "texte": "Parfois la Bible n'interdit ni l'un ni l'autre, et tout le monde est d'accord. Alors choisis, et marche en paix. Dieu n'est pas caché derrière une seule porte pour te punir si tu te trompes. Il est ton berger. Il sait retrouver une brebis."
+    },
+    {
+     "texte": "Ces quatre questions t'aideront. Mais le meilleur moyen de reconnaître un faux, c'est de bien connaître le vrai."
     }
    ],
    "image": "/assets/objets-quotidien/boussole-et-jumelles.webp"
@@ -489,6 +519,12 @@
     },
     {
      "texte": "Discerner n'est pas accuser. Ne passe pas tes journées à dénoncer les gens sur Internet. Ne traite pas de faux prophète un pasteur qui a fait une erreur, ou un frère qui prie autrement que toi. Reste doux, et reste éveillé."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu t'ordonne de vérifier, et un bon berger en est heureux. Un miracle, une foule ou un ton sûr ne prouvent rien : regarde les fruits. Quand on te presse, ralentis. Demande ce que dit la Bible, si c'est sage, ce qu'en pensent des personnes mûres, et quelle sagesse te pousse."
     },
     {
      "sous_titre": "Devant le tableau"

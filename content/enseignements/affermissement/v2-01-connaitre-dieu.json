@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Moïse avait tout vu, et il demande encore : « Fais-moi voir ta gloire ! » Dieu le cache dans le rocher, et il passe. Comment connaître Dieu lui-même, et pas seulement savoir des choses sur lui.",
  "decision": "Je ne me contente plus de savoir des choses sur Dieu. Je prends chaque jour un moment pour être avec lui.",
- "image": "/assets/symboles/bible-dans-la-lumiere.webp",
+ "image": "/assets/lieux-bibliques/grotte.webp",
  "verset_de_base": "Jn 17:3",
- "lecture_minutes": 32,
+ "lecture_minutes": 26,
  "objectifs": [
   "Comprendre la différence entre savoir et connaître.",
   "Découvrir le vrai visage de Dieu dans la Bible.",
   "Reconnaître Dieu dans les jours difficiles.",
   "Commencer un rendez-vous simple avec lui."
  ],
- "introduction": "Moïse est tout seul sur la montagne. Il a taillé deux tables de pierre, et il est monté de bon matin. En bas, personne ne l'accompagne. Dieu a même demandé qu'aucun troupeau ne vienne brouter près de là.\n\nCet homme a déjà tout vu. Il a vu le buisson qui brûlait sans se consumer. Il a vu la mer s'ouvrir. Il a mangé le pain tombé du ciel. Dieu lui parle « face à face, comme un homme parle à son ami » (Exode 33:11).\n\nEt pourtant, il a osé une demande étrange. Il n'a pas réclamé un miracle de plus. Il a dit : « Fais-moi voir ta gloire ! » (Exode 33:18)\n\nAlors Dieu l'a placé dans un creux du rocher. Une nuée descend. Une main le couvre. Quelqu'un va passer.\n\nQue va-t-il voir ? Et toi, qui dis que tu crois en Dieu, est-ce que tu le connais ? Viens. Il y a encore une place dans le creux du rocher.",
+ "introduction": "Moïse est tout seul sur la montagne. Il a taillé deux tables de pierre, et il est monté de bon matin. En bas, personne ne l'accompagne. Dieu a même demandé qu'aucun troupeau ne vienne brouter près de là.\n\nCet homme a déjà tout vu. Il a vu le buisson qui brûlait sans se consumer. Il a vu la mer s'ouvrir. Il a mangé le pain tombé du ciel. Dieu lui parle « face à face, comme un homme parle à son ami » (Exode 33:11).\n\nEt pourtant, il a osé une demande étrange. Il n'a pas réclamé un miracle de plus. Il a dit : « Fais-moi voir ta gloire ! » (Exode 33:18)\n\nAlors Dieu l'a placé dans un creux du rocher. Une nuée descend. Une main le couvre. Quelqu'un va passer.\n\nQue va-t-il voir ? Et toi, qui dis que tu crois en Dieu, est-ce que tu le connais ? Viens. Il y a encore une place dans le creux du rocher.\n\nNous verrons d'abord la différence entre savoir et connaître. Puis nous regarderons le vrai visage de Dieu. Nous le chercherons au désert, dans la nuit et dans la douleur. Enfin, je te montrerai trois pas à faire cette semaine.",
  "sections": [
   {
    "numero": "1",
@@ -69,6 +69,9 @@
     },
     {
      "texte": "Se glorifier, c'est être fier de quelque chose et le montrer. Un seul motif de fierté restera debout le dernier jour : « Je connais Dieu, et il me connaît. »"
+    },
+    {
+     "texte": "Tu veux donc le connaître. Mais lequel ? Car beaucoup de gens parlent à un dieu qui n'existe pas."
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -124,6 +127,9 @@
     },
     {
      "texte": "Où peut-on voir les deux en même temps ? À la croix. Le péché y est jugé, car Dieu est saint. Le pécheur y est pardonné, car Dieu est amour."
+    },
+    {
+     "texte": "Un homme marchait avec Jésus depuis longtemps, et il n'avait toujours pas compris cela. Il a osé le dire."
     }
    ],
    "image": "/assets/paysages/montagne.webp"
@@ -180,6 +186,9 @@
     },
     {
      "texte": "Jésus a promis un aide : « l'Esprit-Saint, que le Père enverra en mon nom, vous enseignera toutes choses » (Jean 14:26). Quand tu ouvres ta Bible, demande-lui : « Fais-moi connaître Jésus dans cette page. » Tu ne lis pas seul."
+    },
+    {
+     "texte": "Le Père ressemble donc à Jésus. Et déjà, bien avant Bethléhem, il avait dit lui-même qui il était. Remontons sur la montagne avec Moïse."
     }
    ],
    "image": "/assets/jesus/jesus-portrait-serein.webp"
@@ -229,7 +238,7 @@
      "sous_titre": "À genoux"
     },
     {
-     "texte": "Moïse ne prend pas de notes. Il ne pose pas de question. « Aussitôt Moïse s'inclina à terre et se prosterna » (Exode 34:8). Quand on rencontre vraiment Dieu, on finit par se taire et par adorer."
+     "texte": "Que fait Moïse ? « Aussitôt Moïse s'inclina à terre et se prosterna » (Exode 34:8). Quand on rencontre vraiment Dieu, on finit par se taire et par adorer."
     },
     {
      "texte": "Des siècles plus tard, le prophète Michée s'étonne encore :"
@@ -239,6 +248,9 @@
     },
     {
      "texte": "Ce que Dieu jette au fond de la mer, ne va pas le repêcher."
+    },
+    {
+     "texte": "Moïse était un grand chef. Mais Dieu se fait-il aussi connaître à ceux que personne ne remarque ? Suis-moi dans le désert."
     }
    ],
    "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
@@ -288,6 +300,9 @@
     },
     {
      "texte": "On ne te salue pas ? On t'oublie sur la liste ? On parle de toi comme si tu n'étais pas là ? Dis-lui ce soir ces quatre mots : « Toi, tu me vois. »"
+    },
+    {
+     "texte": "Agar a appris un nom de Dieu près d'une source. D'autres l'ont appris près d'une eau que l'on ne pouvait pas boire."
     }
    ],
    "image": "/assets/personnages/femme-biblique.webp"
@@ -328,13 +343,16 @@
     },
     {
      "texte": "On apprend beaucoup de choses sur Dieu dans les livres. On apprend à le connaître sur la route. Prends un cahier, et écris : « Il m'a vu quand… », « Il a adouci… », « Il était là quand… ». Un jour, tes enfants liront ce cahier."
+    },
+    {
+     "texte": "Jusqu'ici, Dieu a parlé. Mais que faire quand on l'appelle, et que rien ne répond ?"
     }
    ],
    "image": "/assets/paysages/riviere.webp"
   },
   {
    "numero": "7",
-   "titre": "La porte fermée",
+   "titre": "Le verrou tiré",
    "references": [
     "Job 42:5"
    ],
@@ -374,6 +392,9 @@
     },
     {
      "texte": "Si tu pleures, ne t'éloigne pas de Dieu pour pleurer. Crie devant lui. Dis-lui même que la porte te semble fermée. Et si un ami souffre, ne lui fais pas de discours. Assieds-toi près de lui."
+    },
+    {
+     "texte": "Job a vu Dieu au fond de sa douleur. Ésaïe, lui, l'a vu dans une année de deuil. Et cette rencontre lui a donné un travail."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -417,6 +438,9 @@
     },
     {
      "texte": "Voilà le chemin. Je vois Dieu. Je vois mon péché. Je suis pardonné. Je me lève pour servir."
+    },
+    {
+     "texte": "Ésaïe a vu, puis il s'est levé. À ton tour maintenant."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -461,6 +485,12 @@
     },
     {
      "texte": "Lis un petit passage. Demande-toi : « Qu'est-ce que cette page m'apprend sur Dieu ? » Écris une seule phrase. Remercie-le pour cette phrase. Au bout d'un mois, tu auras trente choses vraies sur lui, écrites de ta main."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Connaître Dieu, ce n'est pas savoir des choses sur lui : c'est vivre avec lui. Si tu veux voir son visage, regarde Jésus. Il est saint, et il est amour. Il te voit quand personne ne te voit. Et quand la porte te semble fermée, il est encore là. Approche-toi, obéis, continue."
     },
     {
      "sous_titre": "Dans le creux du rocher"

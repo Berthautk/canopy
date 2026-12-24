@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Vingt-deux hommes sur une île de glace. Chaque fois que la mer se dégage, l'un d'eux dit : « Roulez vos sacs. » Jésus aussi a promis de revenir. Regarde l'horizon, et sois prêt.",
  "decision": "Chaque matin, je dis : « Il vient peut-être aujourd'hui. » Et je vis cette journée avec lui.",
- "image": "/assets/symboles/couronne-de-gloire.webp",
+ "image": "/assets/paysages/coucher-soleil-lac.webp",
  "verset_de_base": "Jn 14:2-3",
- "lecture_minutes": 29,
+ "lecture_minutes": 24,
  "objectifs": [
   "Croire que Jésus reviendra lui-même, et que tous le verront.",
   "Comprendre la résurrection et le jugement.",
   "Vérifier que ta lampe brûle vraiment.",
   "Te réjouir de la maison que Dieu prépare."
  ],
- "introduction": "1916. Une île de glace et de rochers, tout au sud du monde. Vingt-deux hommes vivent sous deux barques retournées. Ils ont froid, et ils mangent du phoque et du manchot. Personne ne sait qu'ils sont là, sauf leur chef, Ernest Shackleton, et les cinq hommes partis avec lui.\n\nIls ont pris une petite barque, à travers l'une des pires mers du globe. Shackleton doit trouver du secours, et revenir les chercher.\n\nLes semaines passent, puis les mois. Aucun bateau ne vient. Mais chaque fois que la mer se dégage, un homme nommé Frank Wild roule son sac de couchage. Et il dit aux autres : « Roulez vos sacs, les gars. Le patron vient peut-être aujourd'hui. »\n\nLe 30 août, le brouillard se lève. Un bateau est là. Une heure plus tard, tous sont à bord, vivants. Shackleton s'étonne de les voir si vite prêts. On lui répond : c'est à cause de Wild.\n\nNous aussi, nous attendons quelqu'un. Il est parti, et il a promis de revenir. Cette leçon termine ce volume, et elle regarde vers l'horizon. Es-tu prêt à partir en une heure ?",
+ "introduction": "1916. Une île de glace et de rochers, tout au sud du monde. Vingt-deux hommes vivent sous deux barques retournées. Ils ont froid, et ils mangent du phoque et du manchot. Personne ne sait qu'ils sont là, sauf leur chef, Ernest Shackleton, et les cinq hommes partis avec lui.\n\nIls ont pris une petite barque, à travers l'une des pires mers du globe. Shackleton doit trouver du secours, et revenir les chercher.\n\nLes semaines passent, puis les mois. Aucun bateau ne vient. Mais chaque fois que la mer se dégage, un homme nommé Frank Wild roule son sac de couchage. Et il dit aux autres : « Roulez vos sacs, les gars. Le patron vient peut-être aujourd'hui. »\n\nLe 30 août, le brouillard se lève. Un bateau est là. Une heure plus tard, tous sont à bord, vivants. Shackleton s'étonne de les voir si vite prêts. On lui répond : c'est à cause de Wild.\n\nNous aussi, nous attendons quelqu'un. Il est parti, et il a promis de revenir. Cette leçon regarde vers l'horizon. Nous verrons comment il viendra, ce que devient notre corps, et ce que disent les livres ouverts. Nous parlerons aussi de l'enfer, sans crier et sans mentir. Puis nous vérifierons nos lampes, et nous regarderons la maison. Es-tu prêt à partir en une heure ?",
  "sections": [
   {
    "numero": "1",
@@ -53,6 +53,9 @@
     },
     {
      "texte": "Chaque matin de plus est une place de plus dans le bateau. Tu as peut-être été sauvé l'an dernier. Es-tu content que Jésus ne soit pas venu l'année d'avant ?"
+    },
+    {
+     "texte": "Il viendra donc. Mais comment le reconnaîtrons-nous ? Le jour de son départ, deux hommes ont répondu."
     }
    ],
    "image": "/assets/jesus/jesus-regard-vers-le-ciel.webp"
@@ -93,6 +96,9 @@
     },
     {
      "texte": "Si tu as envie de te cacher, viens lui parler maintenant de ce que tu as cassé. Il le sait déjà. Et il est encore sur le trône de la grâce, pas sur celui du jugement."
+    },
+    {
+     "texte": "Ses mains portent encore les marques des clous. C'est donc avec un vrai corps qu'il reviendra. Et le nôtre ?"
     }
    ],
    "image": "/assets/symboles/colombe-dans-le-ciel.webp"
@@ -136,6 +142,9 @@
     },
     {
      "texte": "Prends soin de ton corps, et respecte celui des autres. Dieu n'a pas prévu de le jeter."
+    },
+    {
+     "texte": "Les morts se lèveront. Et ensuite ? Jean a vu des livres."
     }
    ],
    "image": "/assets/symboles/semence-dans-la-main.webp"
@@ -179,6 +188,9 @@
     },
     {
      "texte": "Les heures passées à servir en secret, le verre d'eau et la visite à l'hôpital ne sont pas perdus. Qu'as-tu construit cette semaine, et en quoi ?"
+    },
+    {
+     "texte": "Il y a un livre de vie. Il faut donc aussi parler de ceux qui refusent d'y être écrits."
     }
    ],
    "image": "/assets/etude-biblique/livres-des-testaments.webp"
@@ -225,6 +237,9 @@
     },
     {
      "texte": "Et si cette page te réveille toi-même, ne reste pas seul avec ta peur. Dis à Jésus : « Je viens à toi. Pardonne-moi. Je te confie ma vie. » Il a dit qu'il ne mettrait pas dehors celui qui vient à lui (Jean 6:37)."
+    },
+    {
+     "texte": "Dieu ne veut pas qu'un seul périsse. Il a déjà attendu longtemps, une fois, avant de fermer une porte."
     }
    ],
    "image": "/assets/paysages/riviere.webp"
@@ -268,6 +283,9 @@
     },
     {
      "texte": "Aujourd'hui, la porte est ouverte, et cette porte est une personne. Ne te demande pas si tu es assez bon marin. Entre."
+    },
+    {
+     "texte": "Noé était prêt, car il avait travaillé avant la pluie. Jésus raconte la même chose avec des lampes."
     }
    ],
    "image": "/assets/objets-bibliques/barque-et-filets.webp"
@@ -311,6 +329,9 @@
     },
     {
      "texte": "Tu dis peut-être : « Plus tard, quand je serai marié, quand j'aurai moins de travail. » Regarde ta lampe. Brûle-t-elle, ou brille-t-elle seulement parce que tu es assis près des autres ?"
+    },
+    {
+     "texte": "Connaître Jésus, cela ne se fait pas en une nuit. Un homme a marché trois cents ans avec lui, et il n'a pas vu la mort."
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"
@@ -354,6 +375,9 @@
     },
     {
      "texte": "Fais un essai. Demain, sur le chemin du travail ou du marché, parle à Dieu comme à quelqu'un qui marche à côté de toi. Dis-lui ce que tu vois. Puis tais-toi pendant une rue entière."
+    },
+    {
+     "texte": "Hénoc marchait presque seul. À la fin, pourtant, il y aura beaucoup de monde sur cette route."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -397,6 +421,9 @@
     },
     {
      "texte": "« Ils n'auront plus faim, ils n'auront plus soif » (Apocalypse 7:16). Tu as peut-être sauté un repas aujourd'hui pour que tes enfants mangent. Le Roi du monde le sait, et il l'a fait écrire dans son livre."
+    },
+    {
+     "texte": "Ils sont devant le trône, et ils chantent. Que reste-t-il à Dieu à faire ? Un geste tout petit."
     }
    ],
    "image": "/assets/vie-chretienne/culte-louange.webp"
@@ -435,6 +462,12 @@
     },
     {
      "texte": "La Bible promet exactement cela : « ses serviteurs le serviront et verront sa face » (Apocalypse 22:3-4). On parle beaucoup des rues en or. Mais personne ne court vers une rue. On court vers quelqu'un."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jésus reviendra lui-même, et tout le monde le verra. Nous ressusciterons avec un vrai corps. Celui qui croit en lui ne vient pas en jugement, et personne ne peut croire à ta place. L'éternité commence déjà, quand tu marches avec lui. Et la dernière larme, c'est Dieu qui l'essuiera."
     },
     {
      "sous_titre": "Roule ton sac"

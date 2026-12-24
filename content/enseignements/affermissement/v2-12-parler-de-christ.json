@@ -1,40 +1,59 @@
 {
  "id": "disciple-v2-12-parler-de-christ",
- "titre": "La cruche oubliée au bord du puits",
+ "titre": "Il voulait monter dans la barque",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Elle était venue chercher de l'eau, et elle a oublié l'eau. Une petite esclave, des bergers, un conducteur de camion : découvre comment des gens ordinaires ont parlé de Jésus.",
+ "resume": "Un homme délivré veut partir avec Jésus. Jésus l'envoie dans sa maison. Découvre comment des gens ordinaires ont parlé de lui, et comment le faire à ton tour.",
  "decision": "J'écris cinq noms. Je prie pour eux chaque jour, et je dis à l'un d'eux : « Viens voir. »",
- "image": "/assets/vie-chretienne/evangelisation-dans-la-rue.webp",
+ "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp",
  "verset_de_base": "Ac 1:8",
- "lecture_minutes": 30,
+ "lecture_minutes": 27,
  "objectifs": [
   "Voir les personnes que Dieu a mises près de toi.",
   "Dépasser la peur avec la prière.",
   "Présenter l'Évangile en deux minutes.",
   "Marcher avec celui qui dit oui à Jésus."
  ],
- "introduction": "Il est environ midi, en Samarie. La chaleur écrase la route. Une femme arrive au puits, avec sa cruche. Un homme est assis là, fatigué. Il lui demande à boire.\n\nUn peu plus tard, la cruche est toujours au bord du puits, et la femme n'est plus là. Elle est partie vers la ville. Elle était venue chercher de l'eau, et elle a oublié l'eau.\n\nQue s'est-il passé ? Elle a rencontré quelqu'un. Et maintenant, elle ne peut pas se taire.\n\nTu penses peut-être que parler de Jésus demande une estrade, un micro et des années d'études. Elle n'avait rien de tout cela. Elle venait seulement de rencontrer Jésus.\n\nDans cette leçon, tu vas rencontrer une petite esclave, des bergers, un gardien de prison, et le conducteur d'un camion. Aucun d'eux n'était prédicateur. Et toi, qu'as-tu laissé au bord du puits ?",
+ "introduction": "Au bord du lac, une barque va partir. Jésus monte dedans. Les gens du pays lui ont demandé de s'en aller, et il s'en va.\n\nUn homme s'approche. Avant, personne ne pouvait le maîtriser. Il vivait au milieu des tombes. Il criait nuit et jour, et il se blessait avec des pierres. On avait essayé de l'attacher, et il avait brisé ses chaînes. Maintenant, il est assis, habillé, et dans son bon sens. Jésus l'a délivré.\n\nIl ne demande qu'une chose : monter dans la barque, et rester avec Jésus. Qui ne le comprendrait pas ?\n\nJésus lui dit non. Il ne le rejette pas. Il lui donne un travail : « Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t'a fait » (Marc 5:19).\n\nTu penses peut-être que parler de Jésus demande une estrade, un micro et des années d'études. Cet homme n'avait rien de tout cela. Il avait une histoire, et une maison où retourner.\n\nDans cette leçon, tu verras d'abord ce qu'il a fait. Puis tu rencontreras un conducteur de camion, une petite esclave, des bergers et un gardien de prison. Ils t'aideront à dépasser la peur, à dire l'essentiel en deux minutes, et à marcher avec celui qui dit oui. La barque s'éloigne. Où vas-tu aller, toi ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "La cruche oubliée",
+   "titre": "L'homme resté sur le rivage",
    "references": [
+    "Marc 5:18-20",
     "Jean 4:28-29"
    ],
    "blocs": [
     {
-     "sous_titre": "Il connaissait son histoire"
+     "sous_titre": "Le premier envoyé"
     },
     {
-     "texte": "Jésus lui a parlé d'une eau qui enlève la soif pour toujours. Puis il a parlé de sa vie. Cinq maris, et un homme qui n'était pas le sien. Il savait tout, et il n'est pas parti."
+     "texte": "Regarde qui Jésus choisit. Ce n'est pas un maître de la loi. C'est l'homme dont tout le monde avait peur. Il n'a suivi aucune formation. Il a passé très peu de temps avec Jésus. Mais personne ne connaît mieux que lui ce que Jésus sait faire."
     },
     {
-     "texte": "La Bible ne raconte pas comment ces cinq mariages ont fini. Ne la jugeons donc pas trop vite. Retenons ceci : quelqu'un a vu toute sa vie, et il a continué de lui parler avec respect."
+     "texte": "Et regarde où Jésus l'envoie. Il ne lui dit pas : « Va parler aux rois. » Il lui dit : « Va dans ta maison. » Il commence par les siens, ceux qui l'avaient vu au plus bas."
+    },
+    {
+     "verset": "Mc 5:20"
+    },
+    {
+     "texte": "La Décapole, c'était une région de dix villes. L'homme devait parler à sa famille. Il a fini par parler à tout un pays."
+    },
+    {
+     "sous_titre": "Il n'a pas tout expliqué"
+    },
+    {
+     "texte": "Remarque aussi ce que Jésus lui demande de dire : « tout ce que le Seigneur t'a fait, et comment il a eu pitié de toi ». Il ne doit pas répondre à toutes les questions. Il doit raconter."
+    },
+    {
+     "texte": "Tu peux donc commencer aujourd'hui, avec une seule phrase : « Voici ce que Jésus a fait pour moi. »"
     },
     {
      "sous_titre": "Une invitation de deux lignes"
+    },
+    {
+     "texte": "En Samarie, une femme a fait la même chose. Elle venait de parler avec Jésus près d'un puits. Il connaissait toute sa vie, et il lui avait parlé avec respect. Alors elle retourne dans sa ville, et elle dit aux gens :"
     },
     {
      "verset": "Jn 4:28-29"
@@ -56,9 +75,12 @@
     },
     {
      "texte": "Pendant ce temps, les disciples pensaient au repas. Jésus leur montre la foule qui arrive : « levez les yeux, et regardez les champs qui déjà blanchissent pour la moisson » (Jean 4:35). Lève les yeux, toi aussi. Qui est autour de toi en ce moment ?"
+    },
+    {
+     "texte": "Une ville est venue, parce qu'une femme a dit deux phrases. Il a parfois suffi de moins encore : une clé de camion."
     }
    ],
-   "image": "/assets/objets-bibliques/jarre-argile.webp"
+   "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
   },
   {
    "numero": "2",
@@ -101,10 +123,13 @@
      "texte": "Dans les évangiles, on voit souvent André amener quelqu'un. Ici, c'est son frère. Et ce frère deviendra l'apôtre Pierre. Plus tard, André parlera à Jésus d'un garçon qui a cinq pains et deux poissons."
     },
     {
-     "texte": "Jésus dit la même chose à un homme qu'il vient de délivrer : « Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t'a fait » (Marc 5:19)."
+     "texte": "L'homme délivré est allé vers sa maison. André est allé vers son frère. Commence, toi aussi, par ceux qui te connaissent."
     },
     {
      "texte": "Écris cinq noms ce soir. Un parent, un voisin, un collègue, un ami, et une personne que tu n'aimes pas trop. Ne leur parle pas encore. Commence par parler d'eux à Dieu."
+    },
+    {
+     "texte": "Tu as peut-être déjà pensé à un nom. Et en même temps, ton ventre s'est serré."
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -148,6 +173,9 @@
     },
     {
      "texte": "Dans certains pays et dans certaines familles, le danger est réel. Si c'est ton cas, sois prudent, et demande conseil à un chrétien expérimenté. Jésus nous veut courageux. Il ne nous demande pas d'être imprudents."
+    },
+    {
+     "texte": "Le courage se demande dans la prière. Mais avec quels mots commencer ? Écoute une enfant."
     }
    ],
    "image": "/assets/vie-chretienne/groupe-de-priere.webp"
@@ -191,6 +219,9 @@
     },
     {
      "texte": "Parents, ce que vous semez chez un enfant peut un jour parler dans une maison où vous n'entrerez jamais."
+    },
+    {
+     "texte": "Cette petite fille vivait dans la maison de ceux à qui elle a parlé. Et toi, que voient ceux qui vivent avec toi ?"
     }
    ],
    "image": "/assets/personnages/enfant-biblique.webp"
@@ -234,6 +265,9 @@
     },
     {
      "texte": "Une vie sans paroles ne suffit donc pas. Si tu ne parles jamais de Jésus, les gens diront seulement : « C'est quelqu'un de bien. » Dis-leur de qui cela vient."
+    },
+    {
+     "texte": "Dis-leur de qui cela vient. C'est exactement ce qu'ont fait des hommes qui rentraient de Bethléhem."
     }
    ],
    "image": "/assets/famille-quotidien/famille-lecture.webp"
@@ -280,6 +314,9 @@
     },
     {
      "texte": "Puis ils sont repartis, en louant Dieu. Ils sont retournés à leur travail. Retourne au tien. Ta boutique, ton atelier, ta classe et ta cuisine ont besoin d'un berger qui a vu quelque chose."
+    },
+    {
+     "texte": "Les bergers ont raconté ce qu'ils avaient vu. Et toi, si l'on te donne deux minutes, que diras-tu ?"
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -332,6 +369,9 @@
     },
     {
      "texte": "« Sois lavé par le sang de l'Agneau. » Toi, tu comprends. Ton voisin, lui, a peur. Dis plutôt : « Jésus est mort pour que Dieu te pardonne. » Parle comme on parle à la maison."
+    },
+    {
+     "texte": "Tu connais l'essentiel. Mais on ne commence pas de la même façon avec tout le monde. Paul l'a montré dans une ville étrange."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -384,6 +424,9 @@
     },
     {
      "texte": "Ne mesure pas ton travail aux applaudissements, ni aux insultes. La graine est dans la terre."
+    },
+    {
+     "texte": "La graine pousse parfois là où l'on n'attend rien. Même au fond d'une prison."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -427,6 +470,9 @@
     },
     {
      "texte": "Avant la fin de la nuit, le gardien lavait les plaies de ses prisonniers. Puis ils ont mangé ensemble."
+    },
+    {
+     "texte": "Paul et Silas ont prié, puis la porte s'est ouverte. Plus tard, Paul est encore en prison. Et il demande qu'on prie pour lui."
     }
    ],
    "image": "/assets/objets-bibliques/lanterne.webp"
@@ -467,13 +513,16 @@
     },
     {
      "texte": "Tu n'es pas responsable de sa réponse. Tu es responsable de ton amour."
+    },
+    {
+     "texte": "Un jour, Dieu ouvrira cette porte, et quelqu'un te dira oui. Que feras-tu alors ?"
     }
    ],
    "image": "/assets/priere/priere-en-groupe.webp"
   },
   {
    "numero": "11",
-   "titre": "L'eau n'était pas perdue",
+   "titre": "Après le premier oui",
    "references": [
     "Matthieu 28:19-20"
    ],
@@ -503,16 +552,25 @@
      "texte": "C'étaient des familles, avec des paquets et des enfants fatigués. On voulait éteindre le feu, et on a dispersé les braises. Ton déménagement, ton nouveau travail ou ton exil peuvent servir à cela."
     },
     {
-     "sous_titre": "Au bord du puits"
+     "sous_titre": "Ce que tu gardes"
     },
     {
-     "texte": "Quelqu'un, un jour, a laissé sa cruche pour venir te parler de Jésus. Te souviens-tu de son nom ? Remercie Dieu pour cette personne. Si tu le peux, écris-lui ce soir."
+     "texte": "Tu n'as pas besoin d'une estrade. Tu as besoin d'une histoire vraie et de quelques noms. Parle d'eux à Dieu avant de leur parler de Dieu. Dis l'essentiel : Jésus est mort pour nos péchés, et il est ressuscité. Fais-le avec douceur. Et quand quelqu'un dit oui, ne le laisse pas seul sur la route."
     },
     {
-     "texte": "Puis pense à tes cinq noms. L'un d'eux a soif, et il ne sait pas de quoi."
+     "sous_titre": "Sur le rivage"
     },
     {
-     "texte": "Tu connais le puits. Va lui dire : « Viens voir. »"
+     "texte": "Plus tard, Jésus est revenu dans cette région de la Décapole. On lui a amené un sourd, et une foule était là (Marc 7:31-33). La Bible ne dit pas pourquoi ces gens sont venus. Mais nous savons qu'un homme leur avait parlé de lui."
+    },
+    {
+     "texte": "Quelqu'un, un jour, est resté sur le rivage pour te parler de Jésus. Te souviens-tu de son nom ? Remercie Dieu pour cette personne. Si tu le peux, écris-lui ce soir."
+    },
+    {
+     "texte": "Puis pense à tes cinq noms. Un jour, tu seras avec Jésus pour toujours, et plus rien ne vous séparera. Mais ce soir, la barque part encore sans toi, et c'est lui qui t'envoie."
+    },
+    {
+     "texte": "Va dans ta maison. Dis-leur : « Venez voir. »"
     }
    ],
    "image": "/assets/paysages/riviere.webp"
@@ -624,7 +682,7 @@
    "texte": "Prie afin que Dieu sauve la personne que tu portes dans ton cœur. Dis son nom devant lui. Continue à prier. (Romains 10:1)"
   }
  ],
- "appel": "La femme du puits a oublié sa cruche, parce qu'elle avait trouvé mieux que l'eau. Elle n'a pas appris une méthode. Elle a rencontré quelqu'un. L'as-tu rencontré ?",
+ "appel": "L'homme délivré voulait monter dans la barque. Jésus l'a envoyé raconter ce qu'il avait reçu. Mais on ne raconte que ce que l'on a vécu. Et toi, as-tu rencontré Jésus ?",
  "fin": "court",
- "examen": "Quel nom attend sur ta liste depuis longtemps ? As-tu gardé pour toi ce qui pouvait sauver quelqu'un ? Demande pardon, et retourne au village."
+ "examen": "Quel nom attend sur ta liste depuis longtemps ? As-tu gardé pour toi ce qui pouvait sauver quelqu'un ? Demande pardon, et retourne vers les tiens."
 }

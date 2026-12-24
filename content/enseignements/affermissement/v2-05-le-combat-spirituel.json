@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Josué rencontre un homme armé, et il lui demande : « Es-tu des nôtres ? » La réponse est : « Non. » Comment tenir debout dans le combat spirituel, sans peur et sans spectacle.",
  "decision": "Je me mets sous les ordres de Jésus. Je résiste au diable avec sa Parole, sans avoir peur et sans accuser personne.",
- "image": "/assets/priere/combat-spirituel.webp",
+ "image": "/assets/objets-bibliques/shofar.webp",
  "verset_de_base": "Ep 6:12",
- "lecture_minutes": 30,
+ "lecture_minutes": 24,
  "objectifs": [
   "Savoir qui est ton ennemi, et qui ne l'est pas.",
   "Reconnaître les portes que tu laisses ouvertes.",
   "T'appuyer sur la victoire de Jésus.",
   "Combattre avec calme, vérité et amour."
  ],
- "introduction": "Israël vient de traverser le fleuve. Devant lui se dresse Jéricho, avec ses murailles et ses portes fermées. Personne n'entre, et personne ne sort.\n\nJosué est le nouveau chef. Il s'est approché de la ville. Il lève les yeux, et il s'arrête. Un homme est debout devant lui. Il a une épée nue dans la main.\n\nJosué est courageux. Il marche vers lui, et il pose la question de tous les soldats : « Es-tu des nôtres ou de nos ennemis ? » (Josué 5:13)\n\nL'homme répond par un mot auquel personne ne s'attend : « Non. »\n\nTu vis au milieu d'un combat que l'on ne voit pas. Certains en rient. D'autres ont peur de tout, et ils voient le diable dans chaque panne de moto. Avant d'apprendre à te battre, tu dois savoir devant qui tu te trouves. Enlève tes souliers. On commence.",
+ "introduction": "Israël vient de traverser le fleuve. Devant lui se dresse Jéricho, avec ses murailles et ses portes fermées. Personne n'entre, et personne ne sort.\n\nJosué est le nouveau chef. Il s'est approché de la ville. Il lève les yeux, et il s'arrête. Un homme est debout devant lui. Il a une épée nue dans la main.\n\nJosué est courageux. Il marche vers lui, et il pose la question de tous les soldats : « Es-tu des nôtres ou de nos ennemis ? » (Josué 5:13)\n\nL'homme répond par un mot auquel personne ne s'attend : « Non. »\n\nTu vis au milieu d'un combat que l'on ne voit pas. Certains en rient. D'autres ont peur de tout, et ils voient le diable dans chaque panne de moto. Avant d'apprendre à te battre, tu dois savoir devant qui tu te trouves. Nous verrons donc qui est l'ennemi, et par quelles portes il entre. Nous verrons jusqu'où il peut aller, et comment on lui résiste sans crier et sans accuser personne. Enlève tes souliers. On commence.",
  "sections": [
   {
    "numero": "1",
@@ -53,6 +53,9 @@
     },
     {
      "texte": "Avant ton prochain combat, pose-toi trois questions. Est-ce que je cherche ce que Dieu veut ? Est-ce que je lui cache quelque chose ? Est-ce que je veux gagner, ou est-ce que je veux avoir raison ?"
+    },
+    {
+     "texte": "Tu sais qui commande. Il faut maintenant savoir contre qui l'on se bat. Beaucoup de chrétiens se trompent ici."
     }
    ],
    "image": "/assets/objets-bibliques/shofar.webp"
@@ -97,6 +100,9 @@
     },
     {
      "texte": "« Le voleur ne vient que pour dérober, égorger et détruire » (Jean 10:10). Il ne t'offre rien. Quand le péché brille, regarde l'étiquette derrière. Jésus, lui, est venu pour que nous ayons la vie, et une vie abondante."
+    },
+    {
+     "texte": "Un voleur n'entre pas à travers le mur. Il cherche une porte mal fermée."
     }
    ],
    "image": "/assets/personnages/soldat-romain.webp"
@@ -140,6 +146,9 @@
     },
     {
      "texte": "Laquelle de ces quatre portes ferme mal chez toi ?"
+    },
+    {
+     "texte": "Il existe encore une porte, et des croyants la gardent parfois ouverte en cachette. À Éphèse, on l'a fermée devant tout le monde."
     }
    ],
    "image": "/assets/eglise/facade-eglise.webp"
@@ -183,6 +192,9 @@
     },
     {
      "texte": "N'aie pas peur de ce qui pourrait arriver ensuite. Celui à qui tu appartiens est plus fort."
+    },
+    {
+     "texte": "Plus fort, oui. Mais jusqu'où le diable peut-il aller ? Dieu nous laisse regarder derrière le rideau."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -226,6 +238,9 @@
     },
     {
      "texte": "Paul priait bien. Il avait la foi. L'épine est restée. Alors ne dis jamais à un malade : « Tu n'es pas guéri parce que tu ne crois pas assez. » Parfois Dieu enlève l'épine. Parfois il donne la force de marcher avec elle."
+    },
+    {
+     "texte": "Le diable ne peut pas dépasser la limite. Alors il change de méthode, et il va au tribunal."
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -269,6 +284,9 @@
     },
     {
      "texte": "Paul demande : « Qui les condamnera ? Christ est mort ; bien plus, il est ressuscité, il est à la droite de Dieu, et il intercède pour nous ! » (Romains 8:34) Intercéder, c'est parler en faveur de quelqu'un. Il y a donc un accusateur. Mais il y a aussi un avocat, et le juge est son Père."
+    },
+    {
+     "texte": "Parfois, l'accusateur dit vrai. Parfois aussi, un esprit mauvais dit vrai. C'est arrivé à Paul, dans la rue."
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -312,6 +330,9 @@
     },
     {
      "texte": "Personne ne doit être attaché, frappé ou privé de nourriture au nom de Jésus. Jésus n'a jamais fait cela."
+    },
+    {
+     "texte": "Protéger les faibles fait donc partie du combat. Mais que faire devant un homme qui vit de ces pouvoirs ?"
     }
    ],
    "image": "/assets/lieux-bibliques/marche-de-village.webp"
@@ -355,9 +376,12 @@
     },
     {
      "texte": "Tu n'as donc pas à provoquer les marabouts, ni à les insulter. Nos armes « ne sont pas charnelles » (2 Corinthiens 10:4). Cela veut dire que nous ne combattons pas avec la violence, la ruse ou la menace. Dis la vérité, prie, et aime. Un Élymas peut aussi devenir un frère."
+    },
+    {
+     "texte": "Paul a parlé une fois, avec autorité. Il n'a pas hurlé. Un archange non plus."
     }
    ],
-   "image": "/assets/lieux-bibliques/jerusalem-vue-generale.webp"
+   "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
   },
   {
    "numero": "9",
@@ -404,6 +428,9 @@
     },
     {
      "texte": "On ne libère pas un oiseau pris dans un filet en tirant très fort. On défait les nœuds un par un, avec patience."
+    },
+    {
+     "texte": "Blumhardt a cessé de regarder les ténèbres. Il a regardé le vainqueur. Faisons comme lui."
     }
    ],
    "image": "/assets/symboles/priere-silhouette.webp"
@@ -451,6 +478,9 @@
     },
     {
      "texte": "L'Apocalypse montre des croyants vainqueurs. Voici comment : « Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12:11). Ils n'avaient pas un secret. Ils avaient Jésus mort pour eux, et ils le disaient."
+    },
+    {
+     "texte": "Il ne nous reste qu'une chose à faire : revenir devant Jéricho, et regarder comment l'histoire a fini."
     }
    ],
    "image": "/assets/objets-bibliques/croix-sur-colline.webp"
@@ -474,6 +504,12 @@
     },
     {
      "texte": "Ta plus grande joie n'est pas d'être fort. C'est d'être connu de Dieu."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Ton ennemi n'est pas ta belle-mère, ni ton voisin. Le diable est réel, mais il a une limite, et Jésus l'a déjà vaincu. Ferme les portes que tu connais. Soumets-toi à Dieu, puis résiste. N'accuse personne sur un rêve, et ne paie personne pour être libre."
     },
     {
      "sous_titre": "Jéricho est tombée"
