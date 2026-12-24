@@ -19,6 +19,7 @@ import { profil } from '../../donnees/profil.js';
 import { rythme, chargerRythme, rappelParcours, aRappelParcours } from '../../donnees/rythme.js';
 import { useEffect, useState } from 'preact/hooks';
 import { compter } from '../../donnees/mesure.js';
+import { AppelFinal, blocsAppel } from '../../composants/DonnerSaVie.jsx';
 import { listeObjectifs } from '../../outils/typographie.js';
 
 // Bouton « Me rappeler chaque jour » : pour ne pas perdre le fil d'un parcours.
@@ -125,6 +126,8 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
   ];
   const blocs = [{ texte: `${cfg.unite} ${n}\n${j.titre}\n${nomAuteur(j.auteur)}` }, ...corps, ...plus, ...j.versets.map((r) => ({ reference: r })), { texte: 'Pour réfléchir\n' + j.question },
     ...(j.priere ? [{ texte: (j.decision ? 'Prière pour recevoir Jésus\n' : 'Prière\n') + j.priere }] : [])];
+  // La fin de chaque leçon : recevoir Jésus, s'examiner, ne pas marcher seul.
+  const iAppel = blocs.length; blocs.push(...blocsAppel(j));
   const iPlus = 1 + corps.length, iV = iPlus + plus.length, iQ = iV + j.versets.length, iP = iQ + 1;
   const terminer = () => { terminerJour(n, cfg.cle); notifier(place ? 'Bravo, enseignement terminé !' : `Bravo, ${cfg.unite.toLowerCase()} ${n} terminé${cfg.unite === 'Leçon' ? 'e' : ''} !`); };
   // Une leçon rangée dans un niveau (Fondations) : la suite est celle du niveau, pas celle de l'ancien parcours.
@@ -154,6 +157,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
           <p><em>{j.priere}</em></p>
         </section>
       )}
+      <AppelFinal e={{ ...j, id: vid }} premier={iAppel} />
     </LecteurConcentre>
   );
   const r = repriseLecture(vid);

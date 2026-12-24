@@ -121,5 +121,8 @@
   }
  ],
  "priere": "Père, merci pour ma nouvelle famille. Conduis-moi vers des frères et des sœurs fidèles. Aide-moi à trouver ma place et à y rester fidèle. Amen.",
- "relu": false
+ "relu": false,
+ "fin": "court",
+ "appel": "Dans la maison de Dieu, on entre par une seule porte : Jésus. On peut s'asseoir longtemps dans une église et rester un visiteur. Es-tu déjà un enfant de la maison ?",
+ "examen": "As-tu abandonné tes frères et tes sœurs à cause d'une blessure ou d'une critique ? Quel pas peux-tu faire vers eux cette semaine ?"
 }

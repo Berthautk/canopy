@@ -9,8 +9,9 @@ import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { ecrireReference } from '../../bible/references.js';
 import { partager } from '../../outils/partage.js';
 import { compter } from '../../donnees/mesure.js';
-import { numeroDuJour, chargerJour, aLecon, passagesLisibles } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, chargerJour, aLecon, passageMedite, texteLecon } from '../../donnees/priereDuJour.js';
 import { PassageCite } from '../priere/Priere.jsx';
+import { TexteLecon } from '../priere/LeconPaul.jsx';
 
 const CLE = 'yeshaya:reflexions';
 // Les questions de la méditation biblique : on les pose à chaque texte avant de lire le commentaire.
@@ -140,7 +141,7 @@ function MeditationListe() {
 function MeditationPaul({ f }) {
   const id = 'paul-' + f.jour;
   const titre = f.lecon.titre;
-  const passages = passagesLisibles(f.passage);
+  const passages = passageMedite(f);
   const memoriser = f.verset_du_jour || f.verset?.reference;
   const [etape, setEtapeBrute] = useState(() => { try { return +localStorage.getItem(cleEtape(id)) || 0; } catch { return 0; } });
   const [q, setQ] = useState(0);
@@ -159,7 +160,7 @@ function MeditationPaul({ f }) {
   const blocs = [
     [{ texte: 'Méditation du jour\n' + titre + '.' }, ...passages.map((r) => ({ reference: r }))],
     [{ texte: QUESTIONS[q] }],
-    [{ texte: 'La leçon du jour\n' + titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])],
+    [{ texte: 'La leçon du jour\n' + titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: texteLecon(t) })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])],
     [{ texte: 'Le verset à mémoriser.' }],
   ][etape];
   return (
@@ -172,8 +173,8 @@ function MeditationPaul({ f }) {
 
       {etape === 0 && (
         <section class="carte meditation__verset">
-          <h3>Passage du jour : {f.passage}</h3>
-          <p class="ligne__desc" style="margin:0">C'est le passage de ta prière du jour. Lis-le lentement, une ou deux fois.</p>
+          <h3>Le passage du jour</h3>
+          <p class="ligne__desc" style="margin:0">Il est court. Lis-le lentement, deux ou trois fois, et arrête-toi sur chaque mot.</p>
           {passages.map((r, k) => <div {...va(k + 1)}><PassageCite reference={r} /></div>)}
           <button class="bouton bouton--or meditation__suite" onClick={() => setEtape(1)}>J'ai lu le texte : méditer<Icone nom="chevron" taille={18} /></button>
         </section>
@@ -200,7 +201,8 @@ function MeditationPaul({ f }) {
           <section class="carte meditation__bloc meditation__texte">
             <p class="pastille pastille--or pastille--mini" style="display:inline-block">La leçon du jour</p>
             <h3 {...va(0)}>{titre}</h3>
-            {f.lecon.paragraphes.map((t, i) => <p {...va(i + 1)}>{t}</p>)}
+            {passages.map((r) => <PassageCite reference={r} />)}
+            <TexteLecon f={f} va={va} />
           </section>
           {f.defi && <section class="carte meditation__bloc meditation__defi" {...va(f.lecon.paragraphes.length + 1)}>
             <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Le défi du jour</h3>
@@ -220,7 +222,7 @@ function MeditationPaul({ f }) {
           <a class="bouton bouton--or meditation__suite" href="#/priere/jour/aujourdhui" style="margin-top:14px"><Icone nom="priere" taille={18} /> Prier ce passage : ma prière du jour</a>
           <div class="verset__actions" style="justify-content:center;margin-top:12px">
             <button class="bouton bouton--contour bouton--petit" onClick={() => { setQ(0); setEtape(0); }}><Icone nom="rejouer" taille={18} /> Recommencer</button>
-            <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre, texte: `${titre}\nPassage du jour : ${f.passage}${f.defi ? '\n\nDéfi du jour : ' + f.defi : ''}`, chemin: 'bible/meditation' })}>
+            <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre, texte: `${titre}\nPassage du jour : ${passages.join(' ; ')}${f.defi ? '\n\nDéfi du jour : ' + f.defi : ''}`, chemin: 'bible/meditation' })}>
               <Icone nom="partager" taille={18} /> Partager</button>
           </div>
         </>

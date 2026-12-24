@@ -2,10 +2,16 @@
 import { useEffect, useState } from 'preact/hooks';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
-import { CarteCitation } from '../../composants/Verset.jsx';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { PassageCite } from './Priere.jsx';
-import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passagesLisibles, DERNIER_JOUR } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passageMedite, estSousTitre, texteLecon, DERNIER_JOUR } from '../../donnees/priereDuJour.js';
+
+// Le texte de la leçon : sous-titres et paragraphes, suivis par la voix (le premier paragraphe porte le numéro `de`).
+export function TexteLecon({ f, va, de = 1 }) {
+  return f.lecon.paragraphes.map((t, i) => (estSousTitre(t)
+    ? <h4 class="meditation__sous" {...va(i + de)}>{texteLecon(t)}</h4>
+    : <p {...va(i + de)}>{t}</p>));
+}
 
 export function LeconPaul({ n }) {
   const num = n === 'aujourdhui' || !n ? numeroDuJour() || 1 : Number(n);
@@ -18,27 +24,23 @@ export function LeconPaul({ n }) {
   if (!aLecon(f)) return (
     <div class="page"><p class="ligne__desc">La leçon de ce jour n'est pas encore écrite.</p>
       <a class="bouton bouton--contour" href="#/grandir">Voir les enseignements</a></div>);
-  const passages = passagesLisibles(f.passage);
+  const passages = passageMedite(f);
   const aujourdhui = f.jour === (numeroDuJour() || 1);
-  const blocs = [{ texte: f.lecon.titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])];
+  const blocs = [{ texte: f.lecon.titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: texteLecon(t) })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])];
   return (
     <div class="page meditation">
       <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={f.lecon.titre} sous={'Ma leçon · ' + dateLongue(f.jour)} retour="accueil" />
       <BarreEcoute id={idVoix} titre="Écouter la leçon" blocs={blocs} />
       <section class="carte meditation__bloc">
-        <h3>Passage du jour : {f.passage}</h3>
+        <h3>Le passage du jour</h3>
         {passages.map((r) => <PassageCite reference={r} />)}
       </section>
       <section class="carte meditation__bloc meditation__texte">
-        {f.lecon.paragraphes.map((t, i) => <p {...va(i + 1)}>{t}</p>)}
+        <TexteLecon f={f} va={va} />
       </section>
       {f.defi && <section class="carte meditation__bloc meditation__defi" {...va(f.lecon.paragraphes.length + 1)}>
         <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Le défi du jour</h3>
         <p>{f.defi}</p>
-      </section>}
-      {f.verset_du_jour && <section class="meditation__bloc">
-        <h3 style="margin:14px 4px 8px">Le verset du jour</h3>
-        <CarteCitation reference={f.verset_du_jour} />
       </section>}
       <div class="verset__actions" style="justify-content:center;margin-top:14px;flex-wrap:wrap;gap:10px">
         {aujourdhui

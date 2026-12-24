@@ -119,5 +119,8 @@
   }
  ],
  "priere": "Viens, Seigneur Jésus ! Garde-moi fidèle jusqu'à ton retour. Aide-moi à parler de toi autour de moi. Amen.",
- "relu": false
+ "relu": false,
+ "fin": "complet",
+ "appel": "Le Roi est en chemin. Personne ne connaît le jour ni l'heure. S'il venait ce soir, viendrait-il pour toi comme un Sauveur, ou comme un Juge ?",
+ "examen": "S'il revenait aujourd'hui, que voudrais-tu avoir réglé ? Un pardon, une dette, un péché caché ? Commence maintenant."
 }

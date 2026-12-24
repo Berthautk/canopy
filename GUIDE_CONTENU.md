@@ -116,8 +116,8 @@ Dans l'objet d'un jour, on peut ajouter trois champs, tous facultatifs, à côt�
 "defi": "Une phrase : ce que je fais aujourd'hui."
 ```
 
-- `verset_du_jour` : une référence (un verset ou quelques versets, « Galates 5.22-23 ») prise dans le `passage` du jour. Le texte vient de la Bible de l'app.
-- `lecon` : la narration du passage. C'est « Ma leçon » de « Ma journée avec Dieu » et l'explication de la Méditation du jour.
+- `verset_du_jour` : le court passage que l'on médite, **3 versets au plus**, pris dans le `passage` du jour. Le texte vient de la Bible de l'app.
+- `lecon` : une leçon courte (5 à 7 minutes, environ 600 à 750 mots) qui répond aux questions de la méditation. Un paragraphe qui commence par `## ` est un sous-titre. Le dernier paragraphe commence par `Ma décision :`. C'est « Ma leçon » de « Ma journée avec Dieu » et l'explication de la Méditation du jour.
 - `defi` : montré dans la leçon et dans la méditation.
 
 Sans ces champs, l'app garde l'ancien comportement (verset de `versets-du-jour.json`, leçon du parcours par niveau, méditation de `content/meditations/`).

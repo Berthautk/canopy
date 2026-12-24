@@ -117,5 +117,8 @@
   }
  ],
  "priere": "Père, tu m'as pardonné à la croix. Je choisis de pardonner à [nom]. Je te remets sa dette. Guéris mon cœur, ôte mon amertume. Amen.",
- "relu": false
+ "relu": false,
+ "fin": "complet",
+ "appel": "Notre dette envers Dieu est comme celle de ce serviteur : nous ne pourrons jamais la payer. Jésus l'a payée à la croix. Mais une dette effacée, il faut l'accepter. L'as-tu acceptée ?",
+ "examen": "Qui tiens-tu encore à la gorge pour ce qu'il t'a fait ? Dis son nom à Dieu, et choisis de lui pardonner."
 }

@@ -60,6 +60,11 @@ export function ficheAujourdhui(t = Date.now()) {
 // La leçon du jour (narration) et le verset du jour, s'ils sont écrits pour ce jour.
 // « Psaume 32.1-7 ; Romains 4.6-8 (Habacuc 2.4) » → les morceaux qui se lisent seuls dans la Bible de l'app.
 export const passagesLisibles = (p) => String(p || '').split(';').map((x) => x.replace(/\(.*?\)/g, '').trim()).filter((x) => x && lireReference(x));
+// Dans une leçon, un paragraphe qui commence par « ## » est un sous-titre. Pour la voix, on enlève le signe.
+export const estSousTitre = (t) => t.startsWith('## ');
+export const texteLecon = (t) => (estSousTitre(t) ? t.slice(3) : t);
+// On médite un court passage (1 à 3 versets) : le verset du jour. La prière garde le passage entier.
+export const passageMedite = (f) => (f.verset_du_jour && lireReference(f.verset_du_jour) ? [f.verset_du_jour] : passagesLisibles(f.passage));
 export const aLecon = (f) => !!(f && f.lecon && f.lecon.titre && Array.isArray(f.lecon.paragraphes) && f.lecon.paragraphes.length);
 
 // ----- Références des points -----

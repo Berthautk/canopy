@@ -4,8 +4,9 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { lireReference, ecrireReference, PAR_CODE } from '../../bible/references.js';
 import { SeancePaul, ChoixDuree } from './PriereDuJour.jsx';
 import { PlanTheme, PassageCite, useHauteurEntete } from './Priere.jsx';
-import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, aLecon } from '../../donnees/priereDuJour.js';
+import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
 import { useSignal } from '../../outils/signal.js';
+import { TexteLecon } from './LeconPaul.jsx';
 import { aiPrie } from '../../donnees/priere.js';
 
 const IMAGE = '/assets/priere/mains-levees.webp';
@@ -56,22 +57,25 @@ export function JourPriere({ n, guide, courte }) {
         <div class="theme-hero__texte"><span class="pastille pastille--or">{dateLongue(j.jour)}</span><h2>{j.titre}</h2></div>
       </div>
       <button class="bouton bouton--or pj-haut" onClick={() => allerA('t-prier')}><Icone nom="priere" taille={20} /> Prier maintenant</button>
-      <PlanTheme etapes={[['t-comprendre', avecLecon ? 'Avant de prier' : 'Enseignement'], ['t-prier', 'Prière']]} />
+      <PlanTheme etapes={[['t-comprendre', 'La leçon'], ['t-prier', 'Prière']]} />
       {avecLecon ? (
       // Le jour a sa leçon : on arrive ici après la méditation. On relit le passage et sa décision, puis on prie.
       <section id="t-comprendre" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Avant de prier</h2>
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> La leçon du jour</h2>
         <div class="carte bloc theme-etape__corps">
-          <p class="theme-etape__intertitre">Passage du jour : <TexteRefs texte={j.passage} /></p>
-          {lisibles.map((r) => <PassageCite reference={r} />)}
+          <p class="theme-etape__intertitre">Le passage du jour</p>
+          {passageMedite(j).map((r) => <PassageCite reference={r} />)}
+          <details class="jp-lecon"><summary>Relire la leçon : {j.lecon.titre}</summary>
+            <div class="meditation__texte"><TexteLecon f={j} va={() => ({})} /></div></details>
           {decision && <><p class="theme-etape__intertitre">Ma décision du jour</p><p>{decision.replace(/^Ma décision\s*:\s*/, '')}</p></>}
+          <p class="ligne__desc">Pour aller plus loin, ta prière suit tout le passage : <TexteRefs texte={j.passage} />.</p>
           <a class="bouton bouton--contour jp-lire__bouton" href={num === (numeroDuJour() || 1) ? '#/bible/meditation' : '#/priere/lecon/' + num}>
-            <Icone nom="ampoule" taille={18} /> Revoir la méditation et la leçon</a>
+            <Icone nom="ampoule" taille={18} /> Revoir la méditation</a>
         </div>
       </section>
       ) : (
       <section id="t-comprendre" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> Enseignement</h2>
+        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> La leçon du jour</h2>
         <div class="carte bloc theme-etape__corps">
           <p class="theme-etape__intertitre">Passage du jour : <TexteRefs texte={j.passage} /></p>
           <p>{j.introduction}</p>
