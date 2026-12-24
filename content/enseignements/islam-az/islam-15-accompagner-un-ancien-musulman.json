@@ -7,15 +7,14 @@
  "resume": "Un musulman veut suivre Jésus. Ananias avait peur, et il a dit deux mots. Qui marche avec lui, où, quand, avec quelles précautions, et comment devenir sa famille ?",
  "image": "/assets/famille-quotidien/mentorat-jeune.webp",
  "verset_de_base": "1 Thessaloniciens 2:11-12",
- "lecture_minutes": 36,
+ "lecture_minutes": 28,
  "objectifs": [
   "Comprendre ce qu'un ancien musulman a laissé derrière lui.",
   "Organiser les rencontres en protégeant sa vie et ses secrets.",
   "Adapter les thèmes d'« Accompagner ».",
-  "L'entourer dans les jours difficiles.",
-  "L'aider sans le rendre dépendant."
+  "L'entourer dans les jours difficiles, sans le rendre dépendant."
  ],
- "introduction": "Damas. Ananias est chrétien. Une nuit, le Seigneur l'appelle par son nom et lui demande d'aller voir un homme. Il s'appelle Saul.\n\nAnanias a peur. Tout le monde connaît Saul. Il met les chrétiens en prison. Et s'il faisait semblant ?\n\nLe Seigneur répond : « Va, car cet homme est un instrument que j'ai choisi » (Actes 9:15).\n\nAlors Ananias y va. Il entre dans la maison. Saul est là, aveugle. Il n'a rien mangé depuis trois jours. Ananias pose ses mains sur lui. Et les premiers mots qui sortent de sa bouche sont : « Saul, mon frère » (Actes 9:17).\n\nMon frère. Avant le baptême, avant le premier cours, avant d'avoir la preuve de quoi que ce soit.\n\nUn jour, un musulman viendra peut-être te dire tout bas : je veux suivre Jésus. Il aura quitté une famille entière pour dire cette phrase. Que trouvera-t-il en face de lui ?\n\nCette leçon est très pratique. Lis-la une fois en entier. Puis garde-la près de toi, et reviens-y quand tu en as besoin.",
+ "introduction": "Damas. Ananias est chrétien. Dans une vision, le Seigneur l'appelle par son nom et lui demande d'aller voir un homme. Il s'appelle Saul.\n\nAnanias a peur. Tout le monde connaît Saul. Il met les chrétiens en prison. Et s'il faisait semblant ?\n\nLe Seigneur répond : « Va, car cet homme est un instrument que j'ai choisi » (Actes 9:15).\n\nAlors Ananias y va. Il entre dans la maison. Saul est là, aveugle. Il n'a rien mangé depuis trois jours. Ananias pose ses mains sur lui. Et les premiers mots qui sortent de sa bouche sont : « Saul, mon frère » (Actes 9:17).\n\nMon frère. Avant le baptême, avant le premier cours, avant d'avoir la preuve de quoi que ce soit.\n\nUn jour, un musulman viendra peut-être te dire tout bas : je veux suivre Jésus. Il aura quitté une famille entière pour dire cette phrase. Que trouvera-t-il en face de lui ?\n\nCette leçon est très pratique. Lis-la une fois en entier. Puis garde-la près de toi, et reviens-y quand tu en as besoin.\n\nNous verrons d'abord ce qu'il porte en arrivant, et qui peut marcher avec lui. Puis nous organiserons les rencontres, et nous suivrons les thèmes d'« Accompagner ». Nous parlerons de ses objets, de sa nouvelle famille, de la première année et des nuits de doute. Nous verrons aussi les fruits, l'argent et le baptême. Et nous reviendrons chez Ananias.",
  "sections": [
   {
    "numero": "1",
@@ -47,6 +46,9 @@
     },
     {
      "texte": "Avoir des racines, voilà le but. Une plante que l'on change de terre a besoin d'eau, d'ombre et de temps. Si tu tires dessus pour la faire grandir plus vite, tu l'arraches."
+    },
+    {
+     "texte": "Une jeune plante a besoin de quelqu'un près d'elle. Qui sera cette personne ?"
     }
    ],
    "image": "/assets/symboles/chemin-sur-la-colline.webp"
@@ -81,6 +83,9 @@
     },
     {
      "texte": "Une dernière chose. Tu n'es pas son sauveur. Tu n'es pas non plus son chef. S'il a besoin de toi pour chaque décision, quelque chose ne va pas. Apprends-lui à s'appuyer sur Jésus."
+    },
+    {
+     "texte": "Tu as trouvé la bonne personne. Où et comment vont-ils se voir ?"
     }
    ],
    "image": "/assets/photos/grandir-accompagnement.webp"
@@ -109,6 +114,9 @@
     },
     {
      "verset": "Mt 10:16"
+    },
+    {
+     "texte": "Le lieu est sûr, et la porte est fermée. Que fait-on, maintenant ?"
     }
    ],
    "image": "/assets/photos/plus-cuisine-ecoute.webp"
@@ -143,6 +151,9 @@
     },
     {
      "texte": "Enfin, vous priez l'un pour l'autre. Oui, l'un pour l'autre : dis-lui aussi un de tes fardeaux. Et avant qu'il parte, demande-lui : est-ce que tu rentres en sécurité ?"
+    },
+    {
+     "texte": "Voilà une rencontre ordinaire. Les toutes premières demandent un soin particulier."
     }
    ],
    "image": "/assets/objets-quotidien/eau-et-the.webp"
@@ -171,6 +182,9 @@
     },
     {
      "texte": "Le troisième parle de la tentation. La sienne sera peut-être de revenir en arrière pour que sa mère arrête de pleurer. Ce n'est pas de la méchanceté. Parlez-en avant que cela arrive."
+    },
+    {
+     "texte": "Il a fait ses premiers pas. Le chemin continue, un thème après l'autre."
     }
    ],
    "image": "/assets/priere/priere-et-bible.webp"
@@ -211,6 +225,9 @@
     },
     {
      "texte": "Tu trouveras tous ces thèmes dans « Accompagner ». S'il connaît encore mal Jésus, commence par le volume 0."
+    },
+    {
+     "texte": "Le premier volume pose les bases. Le suivant l'aide à tenir debout."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -251,6 +268,9 @@
     },
     {
      "texte": "N'essaie pas de tout faire en un an. Demande-lui : de quoi as-tu le plus besoin en ce moment ?"
+    },
+    {
+     "texte": "Il change au-dedans. Et autour de lui, dans sa chambre, que garder ?"
     }
    ],
    "image": "/assets/symboles/jeune-pousse.webp"
@@ -279,6 +299,9 @@
     },
     {
      "texte": "Ne le pousse pas à parler contre l'islam en public. Certains voudront le montrer partout, comme un trophée. Protège-le. Un bébé que l'on met sur une scène ne grandit pas."
+    },
+    {
+     "texte": "Protégé, il peut grandir. Mais personne ne grandit seul."
     }
    ],
    "image": "/assets/islam/lanterne-chapelet.webp"
@@ -307,6 +330,9 @@
     },
     {
      "texte": "Et quand le parcours est fini, continue de prendre des nouvelles. Paul disait : « Retournons visiter les frères » (Actes 15:36)."
+    },
+    {
+     "texte": "Une famille se reconnaît surtout les jours difficiles. En voici quelques-uns."
     }
    ],
    "image": "/assets/photos/prier-famille-repas.webp"
@@ -338,6 +364,9 @@
     },
     {
      "texte": "Ajoute les jours de deuil. Si son père meurt, on ne le laissera peut-être pas venir à l'enterrement. Ce jour-là, ne parle pas trop. Va t'asseoir à côté de lui."
+    },
+    {
+     "texte": "Ces jours-là, on les voit venir. D'autres arrivent sans prévenir."
     }
    ],
    "image": "/assets/islam/ramadan-famille.webp"
@@ -369,6 +398,9 @@
     },
     {
      "texte": "Et s'il retourne à l'islam ? Garde ta porte ouverte. Ne parle pas mal de lui. La solitude ramène plus de gens en arrière que les arguments. Pierre avait renié trois fois, et Jésus l'attendait au bord du lac."
+    },
+    {
+     "texte": "Il est encore là, et vous avez traversé la nuit. Regarde bien : quelque chose a poussé."
     }
    ],
    "image": "/assets/photos/fardeau-message-telephone.webp"
@@ -397,6 +429,9 @@
     },
     {
      "texte": "Un jour, tu verras le plus beau des signes. Quelqu'un frappera à la porte, avec le même regard perdu qu'il avait au début. Et c'est lui qui se lèvera pour ouvrir. Alors tu pourras t'asseoir et remercier Dieu. Paul rêvait de cela : des hommes fidèles, « capables de l'enseigner aussi à d'autres » (2 Timothée 2:2)."
+    },
+    {
+     "texte": "Il grandit. Il lui faut aussi manger, se loger et travailler."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -425,6 +460,9 @@
     },
     {
      "texte": "Et si l'aide s'arrête un jour, que l'amitié ne s'arrête pas."
+    },
+    {
+     "texte": "Il a une amitié sûre. Il lui reste une grande étape, et parfois ce sont les chrétiens qui ont peur."
     }
    ],
    "image": "/assets/famille-quotidien/couple-et-budget.webp"
@@ -459,6 +497,9 @@
     },
     {
      "texte": "Il a suffi d'un homme, Barnabas. Il l'a pris avec lui. Sans Barnabas, combien de temps Saul serait-il resté devant la porte ?"
+    },
+    {
+     "texte": "Il fallait quelqu'un pour ouvrir. À Damas aussi, il en avait fallu un."
     }
    ],
    "image": "/assets/eglise/bapteme-en-bassin.webp"
@@ -471,10 +512,16 @@
    ],
    "blocs": [
     {
-     "texte": "Que retenir ? L'Évangile est le même pour tous. Mais celui qui vient de l'islam a besoin de temps, de prudence, et d'une famille. Protège sa vie et ses secrets. Reviens souvent à la grâce. Prépare avec lui les jours difficiles. Aide-le à se tenir debout, et pas à s'appuyer sur toi."
+     "texte": "Tout ce dont tu as besoin est dans Yeshaya, juste en dessous de cette leçon : la rubrique « Accompagner », la rencontre d'accueil, le bilan de vie, et des enseignements pour ses questions."
     },
     {
-     "texte": "Tout ce dont tu as besoin est dans Yeshaya, juste en dessous de cette leçon : la rubrique « Accompagner », la rencontre d'accueil, le bilan de vie, et des enseignements pour ses questions."
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'Évangile est le même pour tous. Mais celui qui vient de l'islam a besoin de temps, de prudence et d'une famille. Protège sa vie et ses secrets. Reviens souvent à la grâce. Prépare avec lui les jours difficiles. Aide-le à se tenir debout, et pas à s'appuyer sur toi."
+    },
+    {
+     "sous_titre": "Mon frère"
     },
     {
      "texte": "Mais aucun outil ne remplacera les deux mots d'Ananias. Il aurait pu dire : prouve-moi que tu as changé. Il aurait pu dire : après ce que tu as fait à nos amis ! Il a dit : « mon frère »."

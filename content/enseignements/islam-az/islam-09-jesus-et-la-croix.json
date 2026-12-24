@@ -15,7 +15,7 @@
   "Donner des preuves simples de la mort et de la résurrection.",
   "Expliquer pourquoi la croix était nécessaire."
  ],
- "introduction": "Jérusalem, un matin de fête. Barabbas est en prison, et il attend la mort. L'Évangile dit que c'était un prisonnier bien connu, un émeutier, un meurtrier. Dehors, la foule doit choisir quel prisonnier sera relâché. Elle crie un nom : le sien.\n\nOn ne le mènera pas à la croix. Il est libre.\n\nMais il y a un autre homme. On vient de le battre. Il porte une couronne d'épines. Il n'a tué personne, et le gouverneur lui-même l'a dit. On pose une croix sur ses épaules, et il part, à la place de l'autre.\n\nSix cents ans plus tard, en Arabie, un livre va dire : non, on ne l'a pas crucifié. Et des savants expliqueront : quelqu'un d'autre est mort à sa place.\n\nLes deux histoires parlent d'un échange. Mais ce n'est pas le même. Et de cet échange dépend toute ta vie.",
+ "introduction": "Jérusalem, un matin de fête. Barabbas est en prison, et il attend la mort. L'Évangile dit que c'était un prisonnier bien connu, un émeutier, un meurtrier. Dehors, la foule doit choisir quel prisonnier sera relâché. Elle crie un nom : le sien.\n\nOn ne le mènera pas à la croix. Il est libre.\n\nMais il y a un autre homme. On vient de le battre. Il porte une couronne d'épines. Il n'a tué personne, et le gouverneur lui-même l'a dit. On pose une croix sur ses épaules, et il part, à la place de l'autre.\n\nSix cents ans plus tard, en Arabie, un livre va dire : non, on ne l'a pas crucifié. Et des savants expliqueront : quelqu'un d'autre est mort à sa place.\n\nLes deux histoires parlent d'un échange. Mais ce n'est pas le même. Et de cet échange dépend toute ta vie.\n\nNous verrons d'abord les belles choses que le Coran dit de Jésus. Puis nous lirons le verset qui refuse la croix. Nous écouterons ceux qui étaient là, et nous poserons une question que l'on ne pose pas. Nous irons ensuite jusqu'au troisième jour. Et nous retrouverons Barabbas.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +33,9 @@
     },
     {
      "texte": "Ne sois pas fier. Demande seulement, avec douceur : d'après ton livre, lequel des deux est le plus grand ?"
+    },
+    {
+     "texte": "Vous êtes assis côte à côte, et vous aimez tous les deux Jésus. Pose maintenant la question de la croix."
     }
    ],
    "image": "/assets/islam/coran-lanterne.webp"
@@ -56,6 +59,9 @@
     },
     {
      "texte": "Tu le vois : ce n'est pas un détail. Enlève la croix, et il ne reste que la balance."
+    },
+    {
+     "texte": "L'un dit oui, l'autre dit non. Il faut donc chercher les témoins."
     }
    ],
    "image": "/assets/islam/coran-pupitre.webp"
@@ -87,6 +93,9 @@
     },
     {
      "texte": "En face, il y a une phrase, écrite environ six cents ans après, à plus de mille kilomètres de là, par quelqu'un qui n'y était pas. Si on jugeait une affaire de voisinage de cette façon, qui croirais-tu ?"
+    },
+    {
+     "texte": "Les témoins sont d'accord. Mais supposons un instant qu'ils se soient tous trompés."
     }
    ],
    "image": "/assets/objets-bibliques/croix-sur-colline.webp"
@@ -118,6 +127,9 @@
     },
     {
      "texte": "Ces lignes ont été écrites des siècles avant Jésus. Le rouleau d'Ésaïe trouvé près de la mer Morte a été copié avant sa naissance. Personne n'a pu les ajouter après."
+    },
+    {
+     "texte": "Il est donc mort, et cela était annoncé. Est-il resté dans la mort ?"
     }
    ],
    "image": "/assets/photos/partager-conversation-boutique.webp"
@@ -143,6 +155,9 @@
     },
     {
      "texte": "Pour les faire taire, il suffisait de montrer le corps. Personne ne l'a montré."
+    },
+    {
+     "texte": "Le tombeau est vide. Et la prison de Barabbas l'est aussi."
     }
    ],
    "image": "/assets/scenes-bibliques/femmes-au-tombeau-vide.webp"
@@ -165,6 +180,15 @@
     },
     {
      "texte": "La Bible ne raconte pas ce que Barabbas a fait ensuite. Est-il rentré chez lui en courant ? A-t-il suivi la foule, de loin, jusqu'à la colline ? Nous ne le savons pas. On peut être libre à cause de Jésus et ne jamais se retourner."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Le Coran honore Jésus, mais un verset refuse la croix, six cents ans après les faits. Des témoins étaient là, et même des ennemis des chrétiens en parlent. L'islam dit qu'un autre est mort à la place de Jésus. L'Évangile dit que Jésus est mort à ta place. Et il est vivant."
+    },
+    {
+     "sous_titre": "La prison ouverte"
     },
     {
      "texte": "Raconte cette histoire à un musulman. Elle est courte, et elle se comprend dans toutes les langues. Dis-lui : je m'appelle Barabbas. J'étais le coupable. J'ai entendu les pas dans le couloir, et la porte s'est ouverte. Il est parti avec ma croix."

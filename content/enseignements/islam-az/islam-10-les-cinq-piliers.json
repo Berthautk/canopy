@@ -15,7 +15,7 @@
   "Comparer avec la prière, le jeûne et l'aumône selon Jésus.",
   "Repérer mes propres piliers."
  ],
- "introduction": "Jérusalem, le même matin que Barabbas. Ponce Pilate sait que l'homme devant lui est innocent. Il l'a dit. Sa femme l'a prévenu. Mais la foule crie, et il a peur pour sa place.\n\nAlors il demande de l'eau. On apporte un bassin. Et devant tout le monde, il se lave les mains : « Je suis innocent du sang de ce juste » (Matthieu 27:24).\n\nSes mains sont propres. Et vingt siècles plus tard, le monde entier répète encore son nom avec le mot « crucifié ».\n\nVa maintenant devant une mosquée, un peu avant la prière. Des hommes sont assis en ligne, les manches relevées. L'eau coule. La bouche, le nez, le visage, les bras, la tête, les pieds. Trois fois. Ils recommenceront tout à l'heure. Et demain. Et toute leur vie.\n\nRegarde-les avec respect. Ces hommes veulent se présenter propres devant Dieu. C'est un beau désir. Mais jusqu'où l'eau peut-elle aller ?",
+ "introduction": "Jérusalem, le même matin que Barabbas. Ponce Pilate sait que l'homme devant lui est innocent. Il l'a dit. Sa femme l'a prévenu. Mais la foule crie, et il a peur pour sa place.\n\nAlors il prend de l'eau. Et devant la foule, il se lave les mains : « Je suis innocent du sang de ce juste » (Matthieu 27:24).\n\nSes mains sont propres. Et vingt siècles plus tard, le monde entier répète encore son nom avec le mot « crucifié ».\n\nVa maintenant devant une mosquée, un peu avant la prière. Des hommes sont assis en ligne, les manches relevées. L'eau coule. La bouche, le nez, le visage, les bras, la tête, les pieds. Trois fois. Ils recommenceront tout à l'heure. Et demain. Et toute leur vie.\n\nRegarde-les avec respect. Ces hommes veulent se présenter propres devant Dieu. C'est un beau désir. Mais jusqu'où l'eau peut-elle aller ?\n\nNous ferons d'abord le tour des cinq piliers. Puis nous suivrons l'eau jusqu'où elle peut aller. Nous parlerons du nombre des prières, du jeûne et de l'aumône. Nous irons ensuite à La Mecque, et nous nous arrêterons devant un bélier. Enfin, nous verrons Jésus prendre une serviette.",
  "sections": [
   {
    "numero": "1",
@@ -36,6 +36,9 @@
     },
     {
      "texte": "Mais une maison peut avoir cinq belles colonnes et aucun toit. Le musulman a fait tout cela. Et maintenant, est-il pardonné ? Nous connaissons sa réponse : Inch'Allah."
+    },
+    {
+     "texte": "La maison est belle, mais il manque la paix. Regardons de près, en commençant par l'eau."
     }
    ],
    "image": "/assets/islam/mosquee-blanche.webp"
@@ -70,6 +73,9 @@
     },
     {
      "texte": "Et une femme qui saignait depuis douze ans, que tout le monde tenait à distance, est venue par-derrière toucher son vêtement. Il aurait pu dire : tu m'as rendu impur. Il lui a dit : « Ma fille » (Marc 5:34)."
+    },
+    {
+     "texte": "Jésus l'a appelée « Ma fille ». Elle a pu parler sans se cacher. Et pour prier, que faut-il faire ?"
     }
    ],
    "image": "/assets/islam/priere-rangs.webp"
@@ -98,6 +104,9 @@
     },
     {
      "texte": "Les heures fixes peuvent nous aider, et Daniel priait trois fois par jour. Mais on ne prie pas pour ouvrir la porte. On prie parce que Jésus l'a ouverte."
+    },
+    {
+     "texte": "On peut donc prier partout. Et le corps, et l'argent, que veulent-ils dire à Dieu ?"
     }
    ],
    "image": "/assets/personnages/homme-en-priere.webp"
@@ -126,6 +135,9 @@
     },
     {
      "texte": "C'est pareil pour l'argent. L'aumône du musulman a un taux. La veuve de l'Évangile a donné deux petites pièces, sans calcul. Quand on est aimé, on ne sort pas la machine à compter."
+    },
+    {
+     "texte": "Trois piliers se vivent à la maison. Pour le dernier, il faut partir loin."
     }
    ],
    "image": "/assets/islam/ramadan-famille.webp"
@@ -151,6 +163,9 @@
     },
     {
      "verset": "Jn 1:29"
+    },
+    {
+     "texte": "L'Agneau est venu. Il ne reste plus qu'à se laisser laver."
     }
    ],
    "image": "/assets/islam/kaaba-foule.webp"
@@ -175,13 +190,22 @@
      "verset": "Hé 9:13-14"
     },
     {
-     "texte": "Le soir avant sa mort, Jésus a demandé de l'eau, lui aussi. On a apporté un bassin. Mais il n'a pas lavé ses mains. Il s'est mis à genoux, et il a pris les pieds de ses disciples. Même ceux de Judas."
+     "sous_titre": "Ce que tu gardes"
     },
     {
-     "texte": "Deux bassins, à quelques heures l'un de l'autre. Pilate s'est lavé lui-même, devant la foule, et la tache est restée. Pierre a tendu ses pieds sales, et il a entendu Jésus dire : vous êtes purs."
+     "texte": "Les cinq piliers demandent beaucoup, et ils méritent ton respect. Mais ils ne disent jamais : tu es pardonné. L'eau lave la peau, et le mal est dans le cœur. Prie ton Père, jeûne et donne sans te montrer. Et ne remplace pas la croix par tes propres piliers. Laisse Jésus te laver."
     },
     {
-     "texte": "Demain, au bord de la route, un homme versera de l'eau sur ses pieds pour la cinquième fois de la journée. Il ne sait pas encore que quelqu'un s'est déjà mis à genoux pour lui, avec une serviette."
+     "sous_titre": "Une serviette"
+    },
+    {
+     "texte": "Le soir avant sa mort, Jésus a versé de l'eau dans un bassin. Mais il n'a pas lavé ses mains. Il a lavé les pieds de ses disciples, et il les a essuyés avec un linge. Même ceux de Judas."
+    },
+    {
+     "texte": "Deux hommes ont pris de l'eau, à quelques heures l'un de l'autre. Pilate s'est lavé lui-même, devant la foule, et la tache est restée. Pierre a tendu ses pieds sales, et il a entendu Jésus dire : vous êtes purs."
+    },
+    {
+     "texte": "Demain, au bord de la route, un homme versera de l'eau sur ses pieds pour la cinquième fois de la journée. Il ne sait pas encore que quelqu'un s'est déjà abaissé pour lui, avec une serviette."
     }
    ],
    "image": "/assets/jesus/jesus-main-tendue.webp"

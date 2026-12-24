@@ -8,14 +8,14 @@
  "decision": "Je suis chrétien parce que j'ai rencontré Jésus, et je vais vers les musulmans avec la parole, la prière et l'amour.",
  "image": "/assets/islam/mahomet-kaaba-foule.webp",
  "verset_de_base": "Zacharie 4:6",
- "lecture_minutes": 17,
+ "lecture_minutes": 16,
  "objectifs": [
   "Raconter les conquêtes, dates et textes à l'appui.",
   "Comprendre comment le mariage, l'argent et les postes attirent des gens.",
   "Savoir pourquoi on « naît » musulman.",
   "Répondre sur les croisades sans mentir."
  ],
- "introduction": "Hippone, sur la côte de l'Afrique du Nord, vers l'an 400. L'église est pleine. Un homme prêche. Il est né dans cette région, et c'est l'un des plus grands maîtres que l'Église ait connus. Il s'appelle Augustin. À cette époque, il y a des centaines d'évêques en Afrique du Nord. On chante Jésus de l'Égypte jusqu'à l'océan.\n\nVa aujourd'hui dans cette ville. Elle s'appelle Annaba, en Algérie. Presque tout le monde y est musulman. Des églises d'Augustin, il reste des ruines.\n\nQue s'est-il passé ?\n\nOn te répondra : les gens ont été convaincus par la beauté du message. Nous allons vérifier, avec les livres des musulmans et avec les dates.\n\nTu vas voir trois chemins. L'épée. Les avantages. La naissance. Puis tu regarderas comment Jésus a envoyé les siens, sans rien dans les mains.",
+ "introduction": "Hippone, sur la côte de l'Afrique du Nord, vers l'an 400. Un homme prêche. Il est né dans cette région, et c'est l'un des plus grands maîtres que l'Église ait connus. Il s'appelle Augustin. À cette époque, il y a des centaines d'évêques en Afrique du Nord. On chante Jésus de l'Égypte jusqu'à l'océan.\n\nVa aujourd'hui dans cette ville. Elle s'appelle Annaba, en Algérie. Presque tout le monde y est musulman. Des églises d'Augustin, il reste des ruines.\n\nQue s'est-il passé ?\n\nOn te répondra : les gens ont été convaincus par la beauté du message. Nous allons vérifier, avec les livres des musulmans et avec les dates.\n\nTu vas voir trois chemins. L'épée. Les avantages. La naissance. Puis tu regarderas comment Jésus a envoyé les siens, sans rien dans les mains.\n\nNous suivrons d'abord le premier chemin, celui de l'épée. Puis nous verrons l'impôt, le mariage, les postes et la boutique. Nous nous pencherons sur un berceau. Nous répondrons aussi, sans mentir, à la question des croisades. Et nous regarderons douze hommes partir les mains vides.",
  "sections": [
   {
    "numero": "1",
@@ -42,6 +42,9 @@
     },
     {
      "texte": "Plus près de nous, vers 1804, Ousmane dan Fodio lance une guerre sainte chez les Haoussas, et une grande région d'Afrique de l'Ouest passe sous sa loi."
+    },
+    {
+     "texte": "La terre est prise. Mais les cœurs ? Pour eux, il y avait un autre moyen."
     }
    ],
    "image": "/assets/islam/caravane-desert.webp"
@@ -67,6 +70,9 @@
     },
     {
      "verset": "Mt 16:26"
+    },
+    {
+     "texte": "L'impôt a disparu presque partout. L'échange, lui, existe encore."
     }
    ],
    "image": "/assets/famille-quotidien/couple-et-budget.webp"
@@ -95,6 +101,9 @@
     },
     {
      "verset": "Ac 3:6"
+    },
+    {
+     "texte": "Certains sont entrés pour un avantage. La plupart, eux, n'ont jamais eu à entrer."
     }
    ],
    "image": "/assets/photos/partager-marche-village.webp"
@@ -123,6 +132,9 @@
     },
     {
      "verset": "Mt 19:4-6"
+    },
+    {
+     "texte": "L'épée, les avantages, la naissance. Ton ami t'a écouté, et il a une question pour toi."
     }
    ],
    "image": "/assets/islam/enfant-poupee.webp"
@@ -157,6 +169,9 @@
     },
     {
      "texte": "Soyons justes jusqu'au bout. En Afrique et en Asie, des marchands et des maîtres musulmans ont aussi apporté leur religion sans combattre. Des rois l'ont adoptée en les voyant prier et tenir leurs comptes. L'épée n'explique pas tout. Mais là où elle est passée, peu de choses ont repoussé."
+    },
+    {
+     "texte": "Jésus a repris les siens quand ils voulaient le feu. Que leur a-t-il donc donné ?"
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -189,6 +204,15 @@
     },
     {
      "verset": "Jn 1:12-13"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'islam s'est répandu par la conquête, par les avantages et par la naissance. Des marchands et des maîtres l'ont aussi porté sans combattre : dis-le. Reconnais le mal des croisades : ceux qui l'ont fait désobéissaient à Jésus. L'Évangile avance par la vérité. Et personne ne naît chrétien : il faut recevoir Jésus."
+    },
+    {
+     "sous_titre": "Il m'a trouvé"
     },
     {
      "texte": "Un jour, un musulman te demandera pourquoi tu es chrétien. Puisses-tu lui répondre : personne ne m'a forcé, personne ne m'a payé, et ce n'est pas ma mère qui a cru à ma place. Il m'a trouvé, moi. Et il te cherche aussi."

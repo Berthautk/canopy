@@ -15,7 +15,7 @@
   "Voir où le Coran se trompe sur les chrétiens.",
   "Poser de bonnes questions à un musulman."
  ],
- "introduction": "Médine, vers l'an 633. Mahomet est mort depuis peu. Zayd est un jeune homme. Hier encore, il écrivait sous la dictée du prophète. Aujourd'hui, on lui demande une chose qui lui fait peur.\n\nUne bataille vient d'avoir lieu. Beaucoup d'hommes qui savaient le Coran par cœur sont morts. Omar s'inquiète : si d'autres meurent, une partie du Coran sera perdue. Il faut le rassembler dans un seul livre.\n\nAlors Zayd cherche. Il va de maison en maison. Il trouve des versets écrits sur des tiges de palmier. Sur des pierres blanches. Dans la mémoire des gens. Et la fin d'une sourate, il ne la trouve que chez un seul homme (Bukhari, numéro 4986).\n\nCette histoire n'a pas été inventée par des ennemis de l'islam. Elle est dans Bukhari.\n\nPourtant, ton voisin a appris ceci : pas une lettre n'a bougé depuis le premier jour. Le Coran dit de lui-même : « c'est Nous qui avons fait descendre le Coran, et c'est Nous qui en sommes gardien » (Coran, sourate 15, verset 9).\n\nSuivons Zayd. Nous allons voir comment ce livre est arrivé jusqu'à nous.",
+ "introduction": "Médine, vers l'an 633. Mahomet est mort depuis peu. Zayd est un jeune homme. Hier encore, il écrivait sous la dictée du prophète. Aujourd'hui, on lui demande une chose qui lui fait peur.\n\nUne bataille vient d'avoir lieu. Beaucoup d'hommes qui savaient le Coran par cœur sont morts. Omar s'inquiète : si d'autres meurent, une partie du Coran sera perdue. Il faut le rassembler dans un seul livre.\n\nAlors Zayd cherche. Il va de maison en maison. Il trouve des versets écrits sur des tiges de palmier. Sur des pierres blanches. Dans la mémoire des gens. Et la fin d'une sourate, il ne la trouve que chez un seul homme (Bukhari, numéro 4986).\n\nCette histoire n'a pas été inventée par des ennemis de l'islam. Elle est dans Bukhari.\n\nPourtant, ton voisin a appris ceci : pas une lettre n'a bougé depuis le premier jour. Le Coran dit de lui-même : « c'est Nous qui avons fait descendre le Coran, et c'est Nous qui en sommes gardien » (Coran, sourate 15, verset 9).\n\nSuivons Zayd. Nous allons voir comment ce livre est arrivé jusqu'à nous.\n\nNous suivrons d'abord Zayd dans sa recherche. Puis nous verrons un calife faire brûler des copies. Nous chercherons des versets que l'on ne trouve plus, et d'autres qui en annulent. Nous regarderons ce que le Coran dit de nous. Et nous finirons devant une Parole qui n'est pas un livre.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +33,9 @@
     },
     {
      "texte": "Pose-toi la question calmement. Si Khouzayma était mort la veille, que serait devenu ce verset ?"
+    },
+    {
+     "texte": "Le livre est enfin copié. Mais il existe déjà d'autres copies."
     }
    ],
    "image": "/assets/islam/livres-lanterne.webp"
@@ -56,6 +59,9 @@
     },
     {
      "texte": "En 1972, à Sanaa, au Yémen, des ouvriers réparent le toit d'une vieille mosquée et trouvent un trésor de parchemins. Sur l'un d'eux, on avait effacé un premier texte du Coran pour en écrire un second. Grâce à une lumière spéciale, on a pu relire le premier. Il contient de petites différences, avec des mots changés ou déplacés. La plupart ne bouleversent pas le sens. Mais elles sont là. « Pas une lettre » : la phrase n'est pas exacte."
+    },
+    {
+     "texte": "Voilà pour les mots changés. Il y a aussi des mots disparus."
     }
    ],
    "image": "/assets/islam/lanterne-chapelet.webp"
@@ -82,6 +88,9 @@
     },
     {
      "texte": "Que répondent les musulmans ? Allah a retiré lui-même ces versets. C'est possible à dire. Mais alors, comment étaient-ils encore récités après la mort du prophète, quand plus personne ne pouvait recevoir l'ordre de les retirer ?"
+    },
+    {
+     "texte": "Certains versets ne sont plus dans le livre. D'autres y sont encore, mais ils ne comptent plus."
     }
    ],
    "image": "/assets/islam/enfant-coran.webp"
@@ -110,6 +119,9 @@
     },
     {
      "verset": "Ml 3:6"
+    },
+    {
+     "texte": "Dieu ne change pas. Et il ne se trompe pas non plus sur ce que croient les gens."
     }
    ],
    "image": "/assets/objets-quotidien/pile-de-livres.webp"
@@ -138,6 +150,9 @@
     },
     {
      "verset": "Lc 23:34"
+    },
+    {
+     "texte": "Ce livre nous connaît mal. Pourtant, il parle bien du nôtre."
     }
    ],
    "image": "/assets/symboles/bible-dans-la-lumiere.webp"
@@ -161,6 +176,9 @@
     },
     {
      "texte": "Beaucoup te parleront aussi de la beauté du Coran, que personne ne pourrait imiter. L'arabe en est beau, c'est vrai. Mais une belle phrase peut être fausse. Et la plupart des musulmans du monde ne parlent pas arabe : ils ne peuvent pas juger par eux-mêmes. Pour nous, la preuve n'est pas dans la musique des mots. Elle est dans un tombeau vide."
+    },
+    {
+     "texte": "Un tombeau vide n'est pas une page. C'est la trace de quelqu'un."
     }
    ],
    "image": "/assets/photos/plus-bible-cahier.webp"
@@ -183,6 +201,15 @@
     },
     {
      "texte": "Quand tu parleras à un musulman, ne dis pas : « ton livre est faux ». Il se fermera, et tu n'auras rien gagné. Ouvre Bukhari 4987 dans Yeshaya, tends-lui le téléphone, et demande : pourquoi fallait-il brûler les autres copies ? Puis écoute."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Bukhari raconte que le Coran a été rassemblé après Mahomet, et que d'autres copies ont été brûlées. Des compagnons parlaient de versets que l'on ne trouve plus. Ce livre se trompe sur ce que nous croyons, et il renvoie pourtant à l'Évangile. Pose des questions, sans attaquer. Notre foi tient à une personne : Jésus."
+    },
+    {
+     "sous_titre": "La Parole a frappé"
     },
     {
      "texte": "Zayd a dit que déplacer une montagne aurait été moins lourd pour lui que ce travail. Il cherchait les paroles de Dieu, une par une, dans les maisons des hommes."
