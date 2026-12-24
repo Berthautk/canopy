@@ -29,7 +29,7 @@ export function appliquer(r = reglages.valeur) {
   const c = COULEURS_MOT[r.couleurMot] || COULEURS_MOT.or;
   html.style.setProperty('--mot-fond', c[0]); html.style.setProperty('--mot-texte', c[1]); html.style.setProperty('--mot-lu', sombre ? c[3] : c[2]);
   html.dataset.suivi = r.suivi;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', sombre ? '#0A1322' : '#172B49');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', sombre ? '#0B111D' : '#14213A');
 }
 
 export async function chargerReglages() {

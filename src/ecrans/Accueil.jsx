@@ -83,11 +83,11 @@ const PHOTOS = [
 ];
 // Cinq palettes : le fond est toujours uni à gauche (là où est le texte), clair avec texte sombre ou foncé avec texte blanc.
 const PALETTES = [
-  { clair: true, fond: 'linear-gradient(120deg,#FFF3D6 0%,#FBD9A0 55%,#F3B86A 100%)', texte: '#172B49', corps: '#1B2535', trait: '#A9780B' },
-  { fond: 'linear-gradient(120deg,#143B6B 0%,#1C4F86 55%,#2A6A9E 100%)', texte: '#FFFFFF', corps: '#EAF2FB', trait: '#F7C948' },
-  { clair: true, fond: 'linear-gradient(120deg,#E7F5EF 0%,#BFE3D6 55%,#8CCDB8 100%)', texte: '#0B3B36', corps: '#12332F', trait: '#0F766E' },
-  { fond: 'linear-gradient(120deg,#0E4D49 0%,#0F6B63 55%,#1A8378 100%)', texte: '#FFFFFF', corps: '#E6F6F3', trait: '#F7C948' },
-  { clair: true, fond: 'linear-gradient(120deg,#FFE9E0 0%,#F9C8B5 55%,#F0A58C 100%)', texte: '#4A1D14', corps: '#3B1A14', trait: '#B4472B' },
+  { clair: true, fond: 'linear-gradient(120deg,#FBF3E1 0%,#F3DDB0 60%,#E2B977 100%)', texte: '#14213A', corps: '#14213A', trait: '#96722A' },
+  { fond: 'linear-gradient(120deg,#1B2D50 0%,#22375F 55%,#2D4675 100%)', texte: '#FFFFFF', corps: '#ECE9E0', trait: '#D9B160' },
+  { clair: true, fond: 'linear-gradient(120deg,#F8F4EA 0%,#EADFC8 60%,#D5C19A 100%)', texte: '#14213A', corps: '#14213A', trait: '#96722A' },
+  { fond: 'linear-gradient(120deg,#14213A 0%,#1B2D50 60%,#3A3A4C 100%)', texte: '#FFFFFF', corps: '#ECE9E0', trait: '#D9B160' },
+  { clair: true, fond: 'linear-gradient(120deg,#FAF0E4 0%,#EFD5B8 60%,#DCAE84 100%)', texte: '#14213A', corps: '#14213A', trait: '#96722A' },
 ];
 const jourLocal = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
 function Salut() {
@@ -294,7 +294,7 @@ const PORTES = [
 const Portes = ({ titre }) => (
   <section aria-label={titre}>
     <Entete titre={titre} suite="Tout voir" surClic={ouvrirPlus} />
-    <div class="mq-portes">{PORTES.map(([r, img, t, d]) => <a href={'#/' + r}><img src={`/assets/plus/${img}-v3.webp`} alt="" /><b>{t}</b><small>{d}</small></a>)}</div>
+    <div class="mq-portes">{PORTES.map(([r, img, t, d]) => <a href={'#/' + r}><span class="mq-portes__ic"><Icone nom={'f-' + img} /></span><b>{t}</b><small>{d}</small></a>)}</div>
   </section>
 );
 

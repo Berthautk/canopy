@@ -208,7 +208,7 @@ function MesSujets({ sujets }) {
   );
 }
 
-const Tuile = ({ lien, image, titre, texte }) => <a href={lien}><img src={'/assets/plus/' + image + '-v3.webp'} alt="" loading="lazy" /><b>{titre}</b><small>{texte}</small></a>;
+const Tuile = ({ lien, image, titre, texte }) => <a href={lien}><span class="mq-portes__ic"><Icone nom={'f-' + image} /></span><b>{titre}</b><small>{texte}</small></a>;
 function PrierPour() {
   return (
     <section class="pj-bloc">

@@ -318,14 +318,14 @@ export function BarreOnglets({ actif }) {
             return (
               <a class="onglet" href={'#/' + (R ? R.route : S[3] || 'accueil')} onClick={(e) => toucherOnglet(id, e)} aria-current={on ? 'page' : undefined}>
                 <span class="onglet__ic">{ICONES_BARRE[id]
-                  ? <img src={'/assets/barre/' + (on && id === 'accueil' ? 'accueil-actif' : ICONES_BARRE[id]) + '.webp'} alt="" width="30" height="30" />
+                  ? <Icone nom={'f-' + ICONES_BARRE[id]} />
                   : <Glyphe nom={R ? R.icone : S[1]} taille={22} />}</span>
                 <span class="onglet__lib">{R ? R.libelle : S[2]}</span>
               </a>
             );
           })}
           <button class="onglet onglet--plus" onClick={() => setPlus(true)} aria-label="Plus : autres rubriques et personnaliser la barre" aria-expanded={plus}>
-            <span class="onglet__ic"><img src="/assets/barre/plus.webp" alt="" width="30" height="30" /></span>
+            <span class="onglet__ic"><Icone nom="points" /></span>
             <span class="onglet__lib">Plus</span>
           </button>
         </nav>
