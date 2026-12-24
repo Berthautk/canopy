@@ -5,6 +5,7 @@ import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
 import { Accueil } from './ecrans/Accueil.jsx';
 import { Plus } from './ecrans/Plus.jsx';
+import { PartagerApp } from './ecrans/PartagerApp.jsx';
 import { Publications } from './ecrans/Publications.jsx';
 import { Nouveautes } from './ecrans/Nouveautes.jsx';
 import { Parametres, Sauvegarde } from './ecrans/Parametres.jsx';
@@ -89,6 +90,7 @@ function titre([a, b, c, d]) {
   if (a === 'annonces') return b ? 'Annonce' : 'Annonces';
   if (a === 'admin') return { detail: 'Tout le détail', suivi: 'Suivi des convertis', historique: 'Historique', rapport: 'Envoyer le rapport' }[b] || 'Espace administrateur';
   if (a === 'plus') return 'Mon espace';
+  if (a === 'partager') return 'Partager Yeshaya';
   if (a === 'sauvegarde') return 'Sauvegarder mes progrès';
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
@@ -161,6 +163,7 @@ function Ecran({ r }) {
   const pos = useSignal(positionLecture);
   if (a === 'accueil') return <Accueil />;
   if (a === 'plus') return <Plus />;
+  if (a === 'partager') return <PartagerApp />;
   if (a === 'nouveautes') return <Nouveautes />;
   if (a === 'temoignages') return <Publications genre="temoignage" id={b} key={'t' + (b || '')} />;
   if (a === 'annonces') return <Publications genre="annonce" id={b} key={'a' + (b || '')} />;

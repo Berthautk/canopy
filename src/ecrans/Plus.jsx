@@ -90,6 +90,7 @@ export function Plus() {
         <Ligne lien="sauvegarde" image={P('sauvegarde')} titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
         <Ligne lien="parametres" image={P('reglages')} titre="Réglages" texte="Texte, voix, thème, mode discret" />
       </section>
+      <a class="bouton bouton--or pa-bouton" href="#/partager"><Icone nom="partager" taille={22} />Partager Yeshaya</a>
       <nav class="me-pied" aria-label="Yeshaya">
         <a href="#/ecrire">Nous écrire</a><a href="#/a-propos">À propos</a><a href="#/confidentialite">Confidentialité</a>
         <a href="#/admin">Espace des responsables</a><a href="#/accompagner/essai">Fiche d'essai des bergers</a>

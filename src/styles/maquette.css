@@ -1476,3 +1476,25 @@ section.ac2-tete, .acn .ac2-tete, .me-profil { background: linear-gradient(120de
 .disc__lien { display: block; justify-self: center; margin: 2px auto; min-height: 44px; padding: 0 14px; border: 0; background: none; color: var(--accent-texte); font: 600 .95rem var(--police-titre); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .disc__choix { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .disc__choix .bouton { padding-inline: 8px; }
+
+/* ===== Partager Yeshaya ===== */
+.pa { display: grid; gap: 14px; justify-items: center; text-align: center; }
+.pa > * { width: 100%; }
+.pa h1 { font-family: var(--police-serif); font-size: 1.7rem; margin: 14px 0 0; }
+.pa-intro { margin: -6px 0 0; color: var(--texte); }
+.pa-video { width: min(45vw, 200px); border: 1px solid rgba(217,177,96,.45); aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; background: #0B111D; box-shadow: 0 14px 34px rgba(20,33,58,.26); }
+.pa-video button { display: block; position: relative; width: 100%; height: 100%; padding: 0; border: 0; background: none; }
+.pa-video img, .pa-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pa-video i { position: absolute; left: 50%; top: 40%; width: 60px; height: 60px; margin: -30px; border-radius: 50%; display: grid; place-items: center; background: #D9B160; color: #14213A; }
+.pa-actions { display: grid; gap: 10px; max-width: 420px; }
+.pa-actions .bouton { width: 100%; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.pa-actions small { margin-top: -4px; font-size: .9rem; color: var(--texte-doux); }
+.pa-actions .lien-texte { min-height: 44px; }
+.pa-mot { margin: 0; color: var(--texte); font-weight: 600; }
+.pa-mot:empty { display: none; }
+.pa-apercu { padding: 16px; max-width: 460px; text-align: left; }
+.pa-apercu h2 { font-size: 1.05rem; margin: 0 0 10px; }
+.pa-apercu div { border-radius: 14px; overflow: hidden; border: 1px solid var(--bordure); }
+.pa-apercu img { display: block; width: 100%; height: auto; }
+.pa-apercu p { margin: 0; padding: 10px 12px; font-size: .95rem; }
+.pa-bouton { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; margin: 18px 0 4px; }

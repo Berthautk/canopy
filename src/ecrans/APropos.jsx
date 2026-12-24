@@ -50,6 +50,8 @@ export function APropos() {
         <p>Si tu veux développer ta relation avec Dieu et t'y engager, Yeshaya va t'aider.</p>
       </section>
 
+      <a class="bouton bouton--or pa-bouton" href="#/partager"><Icone nom="partager" taille={22} />Partager Yeshaya</a>
+
       <h2 class="titre-section titre-orne">Nos 5 engagements</h2>
       <ol class="engagements">
         {ENGAGEMENTS.map(([icone, titre, texte, image], i) => (

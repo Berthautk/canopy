@@ -26,6 +26,10 @@
 /assets/*
   Cache-Control: public, max-age=2592000
 
+# Vidéo et carte de partage
+/partage/*
+  Cache-Control: public, max-age=604800
+
 # Réponses du serveur (statistiques, demandes de prière) : jamais gardées en cache
 /api/*
   Cache-Control: no-store

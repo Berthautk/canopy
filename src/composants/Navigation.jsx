@@ -3,7 +3,6 @@ import { useState, useEffect, useRef, useLayoutEffect } from 'preact/hooks';
 import { Icone, Vignette } from './Icone.jsx';
 import { route, viaOnglet, provenance } from '../outils/routeur.js';
 import { useSignal, signal } from '../outils/signal.js';
-import { partager } from '../outils/partage.js';
 import { numeroEns } from '../donnees/contenu.js';
 import { chercherBesoin } from '../donnees/chercherBesoin.js';
 import { simplifier } from '../bible/references.js';
@@ -90,7 +89,7 @@ const APPLICATION = [
   ['telephone', 'telecharger', 'Installer l\'application', 'telechargements', 'telecharger telechargements hors ligne internet'],
   ['nouveautes', 'cloche', 'Nouveautés', 'nouveautes', ''],
   ['annonces', 'annonce', 'Annonces', 'annonces', 'nouvelles rendez vous'],
-  ['partager', 'partager', 'Partager l\'app', null, 'envoyer'],
+  ['partager', 'partager', 'Partager Yeshaya', 'partager', 'envoyer app application inviter video lien'],
   ['ecrire', 'info', 'Nous écrire', 'ecrire', 'contact message whatsapp aide'],
   ['apropos', 'info', 'À propos', 'a-propos', 'qui sommes nous'],
   ['confid', 'cadenas', 'Confidentialité', 'confidentialite', 'donnees'],
@@ -175,7 +174,6 @@ function Plus({ ouvert, fermer }) {
   useEffect(() => { if (ouvert) { setQ(''); feuille.current?.scrollTo(0, 0); } }, [ouvert]);
   const ouvrir = (r) => { document.activeElement?.blur(); fermer(); ouvrirRoute(r); };
   const choisir = (id) => {
-    if (id === 'partager') { fermer(); partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; }
     ouvrir(SIMPLE[id][3]);
   };
   const res = ouvert ? chercherPartout(q) : null;
@@ -276,7 +274,7 @@ export function BarreOnglets({ actif }) {
   const allerSub = (s) => { if (Date.now() < glisse.current) return; setEtat('ligne'); ouvrirRoute(s[4], s[6]); };
   const toucherOnglet = (id, e) => {
     e.preventDefault();
-    if (SIMPLE[id]) { const x = SIMPLE[id]; if (!x[3]) { partager({ titre: 'Yeshaya', texte: 'Je te recommande Yeshaya : prière, Bible et enseignements, gratuit et sans compte.', chemin: 'accueil' }); return; } ouvrirRoute(x[3]); return; }
+    if (SIMPLE[id]) { ouvrirRoute(SIMPLE[id][3]); return; }
     // Toucher le bouton déjà actif : la petite barre s'ouvre, puis se referme.
     if (id === onglet && t && r.chemin === RUBRIQUES[id].route) { setEtat((s) => s === 'cache' ? 'ligne' : s === 'ligne' ? 'ouvert' : 'ligne'); return; }
     setEtat('ligne'); ouvrirRoute(RUBRIQUES[id].route);
