@@ -8,14 +8,14 @@
  "decision": "Je dis une vérité sans « si » et sans « mais », et je répare ce que je peux.",
  "image": "/assets/vie-chretienne/priere-au-pied-de-la-croix.webp",
  "verset_de_base": "Ac 2:38",
- "lecture_minutes": 19,
+ "lecture_minutes": 16,
  "objectifs": [
   "Distinguer le regret et la repentance.",
   "Avouer une faute par son nom.",
   "Rendre et réparer avec sagesse.",
   "Revenir vite à Dieu, toute ma vie."
  ],
- "introduction": "Décembre 1904, au pays de Galles. Un journaliste, William Stead, raconte dans son journal une chose qui fait sourire.\n\nSous la terre, dans les mines de charbon, des chevaux et des petits poneys tirent les wagons dans le noir. Depuis toujours, les hommes les font avancer avec des insultes et des jurons.\n\nMais cette année-là, un réveil secoue le pays. Un réveil, c'est un temps où beaucoup de gens reviennent à Dieu en même temps. Des mineurs se convertissent. Et ils arrêtent de jurer.\n\nAlors, au fond de la mine, il faut tout réapprendre aux bêtes. Elles ne connaissaient que les gros mots. Quand on leur parle doucement, elles ne comprennent plus !\n\nVoilà une repentance que l'on pouvait vérifier. Même les chevaux s'en apercevaient.\n\nEt chez toi ? Si tu te repens vraiment, qui va s'en apercevoir le premier ?",
+ "introduction": "Décembre 1904, au pays de Galles. Un journaliste, William Stead, raconte dans son journal une chose qui fait sourire.\n\nSous la terre, dans les mines de charbon, des chevaux et des petits poneys tirent les wagons dans le noir. Depuis toujours, les hommes les font avancer avec des insultes et des jurons.\n\nMais cette année-là, un réveil secoue le pays. Un réveil, c'est un temps où beaucoup de gens reviennent à Dieu en même temps. Des mineurs se convertissent. Et ils arrêtent de jurer.\n\nAlors, au fond de la mine, il faut tout réapprendre aux bêtes. Elles ne connaissaient que les gros mots. Quand on leur parle doucement, elles ne comprennent plus !\n\nVoilà une repentance que l'on pouvait vérifier. Même les chevaux s'en apercevaient.\n\nEt chez toi ? Si tu te repens vraiment, qui va s'en apercevoir le premier ?\n\nNous écouterons d'abord la question de la Pentecôte. Puis nous comparerons les larmes de Judas et celles de Pierre. Nous apprendrons à nommer une faute, à rendre, et à réparer sans casser davantage. Nous répondrons à trois phrases qui nous arrêtent. Et nous redescendrons dans la mine.",
  "sections": [
   {
    "numero": "1",
@@ -44,6 +44,9 @@
     },
     {
      "texte": "Pose donc la question ce soir, comme eux : Seigneur, que dois-je faire ? Et ne te lève pas trop vite. Attends la réponse."
+    },
+    {
+     "texte": "La réponse peut nous rendre tristes. Mais il y a deux façons d'être triste."
     }
    ],
    "image": "/assets/symboles/chemin-sur-la-colline.webp"
@@ -75,6 +78,9 @@
     },
     {
      "texte": "Et je te le dis avec sérieux. Si tu penses que tu ne mérites plus de vivre, n'écoute pas cette pensée, et ne reste pas seul. Parle aujourd'hui à quelqu'un de sûr, et va voir un médecin ou un soignant. Ce n'est pas un manque de foi. Il n'y a pas de faute trop grande pour Jésus. Il attendait Pierre au bord du lac, avec du pain et du poisson."
+    },
+    {
+     "texte": "La bonne tristesse ouvre une porte. On la passe avec des mots vrais."
     }
    ],
    "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
@@ -110,6 +116,9 @@
     },
     {
      "texte": "Et si ta faute te fait honte depuis des années, une relation, un avortement, un vol, un abandon ? Dieu n'est pas en train de découvrir ton histoire. Il sait, et il t'appelle. « Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner » (1 Jean 1:9). Dis-la à Dieu. Et si le poids reste, dis-la aussi à une personne sage, qui sait se taire."
+    },
+    {
+     "texte": "La faute est dite. Et ce que j'ai pris, où est-il ?"
     }
    ],
    "image": "/assets/priere/priere-avec-larmes.webp"
@@ -144,6 +153,9 @@
     },
     {
      "texte": "Et si l'autre refuse ton argent, ou s'il reste en colère ? Tu auras fait ta part. Il a le droit de prendre du temps."
+    },
+    {
+     "texte": "Rendre de l'argent est assez simple. Réparer un cœur demande plus de soin."
     }
    ],
    "image": "/assets/objets-quotidien/sacoche.webp"
@@ -178,6 +190,9 @@
     },
     {
      "texte": "Pour tout le reste, Paul donne une mesure juste : « S'il est possible, autant que cela dépende de vous, soyez en paix avec tous les hommes » (Romains 12:18). Autant que cela dépende de toi. Le reste ne t'appartient pas."
+    },
+    {
+     "texte": "Tu sais quoi faire, et comment. Alors, qu'est-ce qui te retient encore ?"
     }
    ],
    "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
@@ -209,6 +224,9 @@
     },
     {
      "texte": "Laquelle des trois te parle le plus souvent ? Réponds-lui aujourd'hui avec un verset, et avec un geste."
+    },
+    {
+     "texte": "Ce geste n'est pas le dernier. On se repent toute sa vie, et cela finit par s'entendre."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -237,6 +255,15 @@
     },
     {
      "texte": "Retourne un instant dans la mine. Les hommes y descendaient chaque matin, comme avant. Le charbon était aussi noir, le travail aussi dur. Une seule chose avait changé : la voix. Et même les chevaux ont dû s'y habituer."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Se repentir, c'est changer de route, et non seulement pleurer. Dis ta faute sans « si » et sans « mais ». Rends ce que tu as pris, même en plusieurs fois. Répare avec sagesse, sans forcer personne. Et quand tu tombes, reviens vite : tu as un avocat auprès du Père."
+    },
+    {
+     "sous_titre": "Une voix nouvelle"
     },
     {
      "texte": "C'est peut-être cela qui t'attend. Tes enfants vont lever la tête, parce que tu n'as pas crié. Ton collègue va recompter la caisse, et trouver le compte juste. Ta mère va demander : « Qu'est-ce qui t'arrive ? »"

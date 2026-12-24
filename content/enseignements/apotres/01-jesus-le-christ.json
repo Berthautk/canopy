@@ -8,14 +8,14 @@
  "decision": "Jésus est le Christ, et cette semaine je le dis à quelqu'un que j'aime.",
  "image": "/assets/symboles/bible-dans-la-lumiere.webp",
  "verset_de_base": "Ac 2:36",
- "lecture_minutes": 20,
+ "lecture_minutes": 17,
  "objectifs": [
   "Savoir ce que veut dire « Christ ».",
   "Lire ce que les prophètes avaient annoncé.",
   "Connaître Jésus comme prophète, prêtre et roi.",
   "Répondre moi-même à la question de Jésus."
  ],
- "introduction": "André n'a pas attendu le lendemain.\n\nIl vient de passer la fin de la journée avec Jésus. Il l'a suivi, il a vu où il demeurait, il est resté auprès de lui. L'évangile de Jean ne dit pas de quoi ils ont parlé.\n\nMais il raconte ce qu'André fait ensuite. Il va trouver son frère Simon, et il lui dit une phrase très courte : « Nous avons trouvé le Messie » (Jean 1:41).\n\nPour comprendre cette phrase, il faut savoir une chose. Leur peuple attendait le Messie depuis des siècles. Des grands-pères l'avaient attendu, et ils étaient morts sans le voir. Et voilà qu'André dit : c'est fini d'attendre, il est là, viens.\n\nSimon est venu. C'est lui que nous appelons Pierre.\n\nDans cette leçon, nous allons ouvrir le mot qu'André a utilisé. « Messie », en hébreu. « Christ », en grec. Tu le dis souvent. Sais-tu ce qu'il veut dire ?",
+ "introduction": "André n'a pas gardé la nouvelle pour lui.\n\nIl vient de passer la fin de la journée avec Jésus. Il l'a suivi, il a vu où il demeurait, il est resté auprès de lui. L'évangile de Jean ne dit pas de quoi ils ont parlé.\n\nMais il raconte ce qu'André fait ensuite. Il va trouver son frère Simon, et il lui dit une phrase très courte : « Nous avons trouvé le Messie » (Jean 1:41).\n\nPour comprendre cette phrase, il faut savoir une chose. Leur peuple attendait le Messie depuis des siècles. Des grands-pères l'avaient attendu, et ils étaient morts sans le voir. Et voilà qu'André dit : c'est fini d'attendre, il est là, viens.\n\nSimon est venu. C'est lui que nous appelons Pierre.\n\nDans cette leçon, nous allons ouvrir le mot qu'André a utilisé. « Messie », en hébreu. « Christ », en grec. Tu le dis souvent. Sais-tu ce qu'il veut dire ?\n\nNous verrons d'abord d'où vient ce titre. Puis Jésus nous posera une question sur la route. Nous regarderons le portrait que les prophètes avaient fait de lui, et le roi étonnant qui est venu. Nous découvrirons ses trois missions. Et nous repartirons avec André, chercher quelqu'un.",
  "sections": [
   {
    "numero": "1",
@@ -48,6 +48,9 @@
     },
     {
      "texte": "La prochaine fois que tu prononces ce nom, ralentis un peu. Tu viens de prêcher."
+    },
+    {
+     "texte": "Tu connais le mot. Reste à savoir qui tu mets derrière."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -85,6 +88,9 @@
     },
     {
      "texte": "Alors, demande-lui de corriger l'image que tu as de lui."
+    },
+    {
+     "texte": "Pour corriger notre image, il existe un portrait très ancien."
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -120,6 +126,9 @@
     },
     {
      "texte": "Un conseil pour finir : parle avec respect de ceux qui lisent les mêmes textes sans y voir Jésus. Pierre, Paul, André et Marie étaient juifs. Jésus aussi."
+    },
+    {
+     "texte": "Paul montrait les textes. L'un d'eux surprend plus que tous les autres."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -154,6 +163,9 @@
     },
     {
      "texte": "Si quelqu'un te dit : « Un envoyé de Dieu ne peut pas souffrir ainsi », ne te fâche pas. Pierre avait dit la même chose avant de comprendre. Ouvre Ésaïe 53, et lis-le avec lui, lentement."
+    },
+    {
+     "texte": "Il a payé pour nous. Une nuit de concert, à Dublin, a aidé des gens à le comprendre."
     }
    ],
    "image": "/assets/symboles/agneau.webp"
@@ -188,6 +200,9 @@
     },
     {
      "texte": "Et regarde autour de toi. Celui qui croit au Messie s'occupe aussi des captifs : ceux que la dette étrangle, ceux qui sont malades, ceux que personne ne visite."
+    },
+    {
+     "texte": "Celui qui ouvre les prisons a reçu l'huile. Mais pour quelle mission ?"
     }
    ],
    "image": "/assets/personnages/femme-louange.webp"
@@ -219,6 +234,9 @@
     },
     {
      "texte": "Beaucoup de croyants acceptent un seul des trois. Ils veulent le prêtre qui pardonne, mais pas le roi qui commande. Ou bien ils écoutent le prophète, et ils ont peur du prêtre. Lequel des trois as-tu laissé dehors ?"
+    },
+    {
+     "texte": "Prophète, prêtre et roi : il est tout cela pour toi. Et pour ceux que tu aimes ?"
     }
    ],
    "image": "/assets/objets-bibliques/baton-de-berger.webp"
@@ -247,7 +265,16 @@
      "verset": "Ro 10:9"
     },
     {
-     "texte": "Et après ? Après, fais comme André. Il n'a pas prononcé un long discours. Il ne connaissait Jésus que depuis quelques heures. Il est allé trouver son frère, il a dit une phrase, et « il le conduisit vers Jésus » (Jean 1:42)."
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "« Christ » est un titre : celui que Dieu avait promis. Laisse Jésus corriger l'image que tu as de lui. Écoute le prophète, confie-toi au prêtre, obéis au roi. Tu n'as besoin d'aucune autre protection. Et réponds toi-même à sa question : « Et vous, qui dites-vous que je suis ? »"
+    },
+    {
+     "sous_titre": "Une phrase suffit"
+    },
+    {
+     "texte": "Et après ? Après, fais comme André. Il n'a pas prononcé un long discours. Il ne connaissait Jésus que depuis très peu de temps. Il est allé trouver son frère, il a dit une phrase, et « il le conduisit vers Jésus » (Jean 1:42)."
     },
     {
      "texte": "André n'a pas écrit de livre dans la Bible. Il n'est pas le plus connu des douze. Mais il a amené Pierre, et Pierre a prêché à des milliers de personnes."

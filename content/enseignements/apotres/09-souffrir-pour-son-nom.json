@@ -8,14 +8,14 @@
  "decision": "Je prie pour mon « Saul », et pour un croyant persécuté.",
  "image": "/assets/symboles/couronne-epines.webp",
  "verset_de_base": "Ac 14:22",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Savoir que Jésus avait prévenu.",
   "Distinguer les sortes de souffrance.",
   "Être courageux et prudent.",
   "Pardonner sans se laisser détruire."
  ],
- "introduction": "Des manteaux sont posés par terre, aux pieds d'un jeune homme. Il s'appelle Saul. Il garde les affaires de ceux qui lancent les pierres.\n\nL'homme que l'on tue s'appelle Étienne. Il était l'un des sept que l'on avait choisis pour servir les veuves. Il a parlé de Jésus, et on ne lui a pas pardonné.\n\nAvant la première pierre, Étienne a regardé vers le haut. « Voici, je vois les cieux ouverts, et le Fils de l'homme debout à la droite de Dieu » (Actes 7:56).\n\nTout le monde, ce jour-là, est au même endroit. Les uns voient un coupable. Saul voit des manteaux. Étienne voit le ciel ouvert.\n\nPuis il se met à genoux, et il demande à Dieu de ne pas compter cette faute à ceux qui le tuent. Et il s'endort.\n\nSouffrir pour Jésus. On préfère ne pas en parler aux nouveaux croyants. Jésus, lui, en a parlé dès le début. Alors, parlons-en.",
+ "introduction": "Des manteaux sont posés par terre, aux pieds d'un jeune homme. Il s'appelle Saul. Il garde les affaires de ceux qui lancent les pierres.\n\nL'homme que l'on tue s'appelle Étienne. Il était l'un des sept que l'on avait choisis pour servir les veuves. Il a parlé de Jésus, et on ne lui a pas pardonné.\n\nAvant la première pierre, Étienne a regardé vers le haut. « Voici, je vois les cieux ouverts, et le Fils de l'homme debout à la droite de Dieu » (Actes 7:56).\n\nTout le monde, ce jour-là, est au même endroit. Les uns voient un coupable. Saul voit des manteaux. Étienne voit le ciel ouvert.\n\nPuis il se met à genoux, et il demande à Dieu de ne pas compter cette faute à ceux qui le tuent. Et il s'endort.\n\nSouffrir pour Jésus. On préfère ne pas en parler aux nouveaux croyants. Jésus, lui, en a parlé dès le début. Alors, parlons-en.\n\nNous verrons d'abord que Jésus nous avait prévenus, et ce que cela a coûté aux apôtres. Puis nous apprendrons à distinguer les souffrances. Nous irons en Ouganda, auprès d'un homme qui n'a pas baissé la voix. Nous verrons aussi que l'on peut partir sans trahir. Et nous reverrons Saul, avec ses manteaux.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Attention pourtant. Jésus ne nous demande pas de chercher la souffrance. Lui-même a prié pour que la coupe s'éloigne. On ne court pas après les coups. On suit quelqu'un, et l'on ne le lâche pas quand la route devient dure."
+    },
+    {
+     "texte": "On suit Jésus sans chercher les coups. Les douze, eux, en ont reçu."
     }
    ],
    "image": "/assets/lieux-bibliques/oliveraie.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "On ne supporte pas tout cela pour une histoire que l'on a inventée. Et on ne prêche pas ainsi pour devenir riche. Quand un prédicateur te dit que la richesse est le signe des vrais apôtres, relis cette liste avec lui."
+    },
+    {
+     "texte": "Ils souffraient pour leur Maître. Est-ce toujours notre cas ?"
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -100,6 +106,9 @@
     },
     {
      "texte": "Et une chose n'est jamais « ta croix » : les coups dans ta maison. Porter sa croix ne veut pas dire laisser quelqu'un te détruire. Mets-toi à l'abri, avec tes enfants, et demande de l'aide."
+    },
+    {
+     "texte": "Souffrir pour la justice, cela arrive encore. Voici un homme de notre temps."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -134,6 +143,9 @@
     },
     {
      "texte": "On ne te demandera sans doute jamais cela. Mais il y a peut-être, à ton travail ou dans ta famille, une injustice que tout le monde voit et que personne ne nomme. Demande à Dieu la sagesse, et le bon moment. Et demande-toi honnêtement si ton silence est de la prudence, ou de la peur."
+    },
+    {
+     "texte": "Il est resté, et il est mort. Fallait-il qu'il reste ? Jésus a dit aussi autre chose."
     }
    ],
    "image": "/assets/objets-quotidien/carnet-et-stylo.webp"
@@ -162,6 +174,9 @@
     },
     {
      "texte": "La prudence n'est pas le reniement. Pierre a renié parce qu'il a dit « je ne le connais pas ». Celui qui part en silence, avec Jésus dans le cœur, ne l'a pas renié. Et si un jour tu as eu peur, et que tu as dit non, souviens-toi que Jésus est allé rechercher Pierre."
+    },
+    {
+     "texte": "On peut partir, on peut rester. Dans les deux cas, il faut savoir où regarder."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -196,6 +211,9 @@
     },
     {
      "texte": "Si tu es à bout, ne joue pas au courageux. Pleure, dors, mange, parle à quelqu'un, consulte. Le corps aussi a besoin d'être porté."
+    },
+    {
+     "texte": "Étienne regardait le ciel. Quelqu'un, ce jour-là, regardait Étienne."
     }
    ],
    "image": "/assets/jesus/jesus-main-tendue.webp"
@@ -211,7 +229,7 @@
      "texte": "Étienne a prononcé sa dernière phrase d'une voix forte : « Seigneur, ne leur impute pas ce péché ! » (Actes 7:60). Imputer un péché, c'est l'écrire sur le compte de quelqu'un."
     },
     {
-     "texte": "Le jeune homme aux manteaux était assez près pour l'entendre. Il n'a pas été touché ce jour-là, en tout cas cela ne s'est pas vu. Il a même commencé à arrêter les croyants, maison après maison."
+     "texte": "Le jeune homme aux manteaux était là. Il n'a pas été touché ce jour-là, en tout cas cela ne s'est pas vu. Il a même commencé à arrêter les croyants, maison après maison."
     },
     {
      "texte": "Puis Jésus l'a rencontré sur une route. Et bien des années plus tard, Paul en parle encore dans une prière."
@@ -227,6 +245,15 @@
     },
     {
      "texte": "Et n'oublie pas ceux qui paient plus cher que toi. « Souvenez-vous des prisonniers, comme si vous étiez aussi prisonniers » (Hébreux 13:3). Choisis un pays où des croyants sont arrêtés aujourd'hui. Prie pour lui un mois entier, un peu chaque jour. S'il y a autour de toi une famille qui a tout perdu à cause de sa foi, porte-lui un sac de riz."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jésus a montré le prix avant. Toute peine n'est pas « pour lui », et les coups à la maison ne sont jamais ta croix. On peut fuir sans renier. Pose les yeux sur Jésus, et ne reste pas seul. Protège-toi, demande justice, et prie pour ton Saul."
+    },
+    {
+     "sous_titre": "Le ciel ouvert"
     },
     {
      "texte": "Ce jour-là, les pierres étaient bien réelles. Le ciel ouvert aussi."

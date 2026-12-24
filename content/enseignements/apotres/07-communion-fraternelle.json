@@ -8,14 +8,14 @@
  "decision": "J'ajoute une chaise : je fais un geste pour un frère ou une sœur que l'on oublie.",
  "image": "/assets/vie-chretienne/communaute-silhouettes.webp",
  "verset_de_base": "Ac 2:42",
- "lecture_minutes": 19,
+ "lecture_minutes": 16,
  "objectifs": [
   "Comprendre le mot « communion ».",
   "Voir ceux que l'on oublie.",
   "Donner librement, sans masque.",
   "Savoir que faire quand l'église blesse."
  ],
- "introduction": "Vers l'an 362, l'homme le plus puissant du monde est agacé.\n\nIl s'appelle Julien, et il est empereur de Rome. Il a été élevé chez les chrétiens, puis il a quitté leur foi. Il veut maintenant que tout l'Empire revienne aux anciens dieux.\n\nMais quelque chose le gêne. Il l'écrit à l'un de ses prêtres, Arsace. Ces chrétiens, qu'il appelle « les Galiléens » pour se moquer, nourrissent leurs pauvres. Et ils nourrissent aussi les nôtres ! Il a honte que tout le monde voie ses propres pauvres sans aide.\n\nIl ne les aime pas. Il écrit même contre eux. Et voilà pourtant ce qu'il est obligé de reconnaître : chez eux, on mange.\n\nTrois cents ans plus tôt, à Jérusalem, Luc avait noté la même chose : « il n'y avait parmi eux aucun indigent » (Actes 4:34). Un indigent, c'est quelqu'un qui n'a pas de quoi vivre.\n\nSi un homme qui n'aime pas les chrétiens regardait ton église cette semaine, que pourrait-il dire ?",
+ "introduction": "Vers l'an 362, l'homme le plus puissant du monde est agacé.\n\nIl s'appelle Julien, et il est empereur de Rome. Il a été élevé chez les chrétiens, puis il a quitté leur foi. Il veut maintenant que tout l'Empire revienne aux anciens dieux.\n\nMais quelque chose le gêne. Il l'écrit à l'un de ses prêtres, Arsace. Ces chrétiens, qu'il appelle « les Galiléens » pour se moquer, nourrissent leurs pauvres. Et ils nourrissent aussi les nôtres ! Il a honte que tout le monde voie ses propres pauvres sans aide.\n\nIl ne les aime pas. Il écrit même contre eux. Et voilà pourtant ce qu'il est obligé de reconnaître : chez eux, on mange.\n\nTrois cents ans plus tôt, à Jérusalem, Luc avait noté la même chose : « il n'y avait parmi eux aucun indigent » (Actes 4:34). Un indigent, c'est quelqu'un qui n'a pas de quoi vivre.\n\nSi un homme qui n'aime pas les chrétiens regardait ton église cette semaine, que pourrait-il dire ?\n\nNous verrons d'abord ce que veut dire le mot « communion ». Puis nous irons vers les veuves oubliées, et devant le masque d'Ananias. Nous choisirons un ordre, avec un prénom. Nous regarderons qui l'on fait asseoir, et qui l'on laisse debout. Nous parlerons aussi des blessures. Et nous ajouterons une chaise.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Regarde donc deux choses chez toi. Qu'est-ce que j'ai en trop ? Et de quoi ai-je besoin, sans oser le dire ? La communion demande les deux. Celui qui donne toujours et ne reçoit jamais n'est pas encore un frère. Il est un bienfaiteur."
+    },
+    {
+     "texte": "Une seule famille, donc. Et pourtant, on y oubliait déjà quelqu'un."
     }
    ],
    "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
@@ -72,6 +75,9 @@
     },
     {
      "texte": "S'ils se plaignent, écoute avant de te défendre. Un murmure est souvent un besoin que personne n'a voulu entendre."
+    },
+    {
+     "texte": "Un besoin s'entend, si l'on écoute. Un masque, lui, se tait."
     }
    ],
    "image": "/assets/personnages/femme-foulard-en-priere.webp"
@@ -106,6 +112,9 @@
     },
     {
      "texte": "Essaie une fois, avec une personne sûre : « En vérité, cette semaine, ça ne va pas. » C'est souvent là que la communion commence."
+    },
+    {
+     "texte": "Le masque est tombé. Que faisons-nous, maintenant que nous nous voyons ?"
     }
    ],
    "image": "/assets/famille-quotidien/couple-et-budget.webp"
@@ -134,6 +143,9 @@
     },
     {
      "texte": "Choisis aujourd'hui un seul de ces mots, et une seule personne. Un ordre de Dieu, sans prénom, reste une belle idée."
+    },
+    {
+     "texte": "Un prénom suffit pour commencer. Mais lequel choisissons-nous d'habitude ?"
     }
    ],
    "image": "/assets/evangelisation/etreinte.webp"
@@ -149,7 +161,7 @@
      "texte": "Jacques décrit une scène de dimanche matin. On croirait qu'il était chez nous."
     },
     {
-     "verset": "Ja 2:2-3"
+     "verset": "Jc 2:2-3"
     },
     {
      "texte": "Deux hommes entrent. L'un porte un anneau d'or, on lui montre la place d'honneur. L'autre est mal habillé, on lui dit de rester debout. Personne n'a dit une méchanceté. On a seulement indiqué des places."
@@ -165,6 +177,9 @@
     },
     {
      "texte": "Dimanche, arrive dix minutes plus tôt. Mets-toi près de la porte. Choisis la personne que l'on ne regarde pas, et assieds-toi à côté d'elle. Demande-lui son prénom, et retiens-le jusqu'au dimanche suivant."
+    },
+    {
+     "texte": "Tu t'es assis près de quelqu'un. Et si, un jour, c'est l'Église qui t'a fait mal ?"
     }
    ],
    "image": "/assets/eglise/accueil-a-la-porte.webp"
@@ -196,6 +211,9 @@
     },
     {
      "texte": "Prends ton temps pour guérir. Mais ne laisse pas une mauvaise famille te faire croire qu'il n'en existe pas de bonne."
+    },
+    {
+     "texte": "Une bonne famille existe. Et elle commence peut-être à ta table."
     }
    ],
    "image": "/assets/famille-quotidien/consolation-deuil.webp"
@@ -221,6 +239,15 @@
     },
     {
      "texte": "Ce ne sera pas toujours beau. Il y aura des silences, un enfant qui renverse son verre, une histoire racontée pour la troisième fois. C'est cela, une famille."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La communion veut dire : ce qui t'arrive me regarde. Cherche ceux que l'on oublie. Donne librement, sans masque et sans peur. Choisis un ordre et un prénom. Si un frère t'a blessé, va le voir seul à seul. Mais devant un crime, mets-toi à l'abri, et parle."
+    },
+    {
+     "sous_titre": "Celui qui regarde de loin"
     },
     {
      "texte": "Jésus a dit à quoi l'on nous reconnaîtrait. Il n'a pas parlé de la taille du bâtiment, ni de la qualité du son. « À ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres » (Jean 13:35)."

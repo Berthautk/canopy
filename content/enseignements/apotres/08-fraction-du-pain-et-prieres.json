@@ -8,14 +8,14 @@
  "decision": "Dimanche, je prendrai le pain en pensant à Jésus, et à celui qui est à côté de moi.",
  "image": "/assets/vie-chretienne/sainte-cene.webp",
  "verset_de_base": "Ac 2:42",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Comprendre le sens de la Cène.",
   "Savoir s'examiner sans s'écraser.",
   "Prier ensemble comme les premiers chrétiens.",
   "Rester attaché, même loin de tous."
  ],
- "introduction": "Le 20 juillet 1969, deux hommes viennent de se poser sur la Lune. Jamais personne n'était allé aussi loin de la maison.\n\nDans quelques heures, ils ouvriront la porte et ils marcheront. En attendant, l'un d'eux, Buzz Aldrin, demande un moment de silence. Il propose à tous ceux qui l'écoutent de dire merci, chacun à sa manière.\n\nPuis il sort un petit paquet. Son église, près de Houston, lui a donné un morceau de pain, un peu de vin et une toute petite coupe en argent. Il verse le vin. Sur la Lune, tout est plus léger, et le vin remonte doucement sur le bord de la coupe.\n\nIl lit une phrase de Jésus : « Je suis le cep, vous êtes les sarments » (Jean 15:5). Le cep, c'est le pied de vigne. Les sarments, ce sont ses branches. Et il prend le pain et le vin. Son compagnon, Neil Armstrong, le regarde en silence.\n\nÀ près de quatre cent mille kilomètres de son église, un homme se souvenait d'un repas. Pourquoi celui-là ? Et pourquoi, chez nous, le prend-on parfois sans même y penser ?",
+ "introduction": "Le 20 juillet 1969, deux hommes viennent de se poser sur la Lune. Jamais personne n'était allé aussi loin de la maison.\n\nDans quelques heures, ils ouvriront la porte et ils marcheront. En attendant, l'un d'eux, Buzz Aldrin, demande un moment de silence. Il propose à tous ceux qui l'écoutent de dire merci, chacun à sa manière.\n\nPuis il sort un petit paquet. Son église, près de Houston, lui a donné un morceau de pain, un peu de vin et une toute petite coupe en argent. Il verse le vin. Sur la Lune, tout est plus léger, et le vin remonte doucement sur le bord de la coupe.\n\nIl lit une phrase de Jésus : « Je suis le cep, vous êtes les sarments » (Jean 15:5). Le cep, c'est le pied de vigne. Les sarments, ce sont ses branches. Et il prend le pain et le vin. Son compagnon, Neil Armstrong, le regarde en silence.\n\nÀ près de quatre cent mille kilomètres de son église, un homme se souvenait d'un repas. Pourquoi celui-là ? Et pourquoi, chez nous, le prend-on parfois sans même y penser ?\n\nNous reviendrons d'abord à la nuit où Jésus a pris le pain. Puis nous apprendrons à regarder derrière, devant et autour de nous. Nous verrons ce qui n'allait pas à Corinthe, et comment nous préparer. Nous écouterons aussi une Église prier d'une seule voix. Et nous penserons à ceux qui sont loin.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "La veille de la mort de quelqu'un que l'on aime, on retient chaque mot. Voilà les siens : « faites ceci en mémoire de moi ». Il ne demande pas qu'on l'admire. Il demande qu'on ne l'oublie pas."
+    },
+    {
+     "texte": "Il ne veut pas qu'on l'oublie. Alors, où poser les yeux quand le pain arrive ?"
     }
    ],
    "image": "/assets/scenes-bibliques/dernier-repas.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "Les chrétiens ne disent pas tous la même chose sur ce repas. Certains disent que Christ y est présent d'une façon particulière. D'autres y voient surtout un souvenir. Certains le prennent chaque dimanche, d'autres une fois par mois, avec du vin ou avec du jus. Suis ton église, et respecte les autres. Ne nous battons pas autour de la table de celui qui nous a réunis."
+    },
+    {
+     "texte": "Un seul pain, un seul corps. À Corinthe, on l'avait oublié."
     }
    ],
    "image": "/assets/symboles/coupe-et-pain.webp"
@@ -100,6 +106,9 @@
     },
     {
      "texte": "Qui n'est pas encore arrivé à la table, chez nous ? L'avons-nous attendu ?"
+    },
+    {
+     "texte": "Paul demande d'attendre les autres. Il demande aussi de se regarder soi-même."
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -137,6 +146,9 @@
     },
     {
      "texte": "Si ton église demande d'être baptisé avant de prendre la Cène, ou si tu ne sais pas encore si tu crois, tu peux laisser passer le plateau sans honte. Et parles-en au pasteur après le culte."
+    },
+    {
+     "texte": "Tu as pris le pain avec les tiens. Reste encore un peu : on va prier."
     }
    ],
    "image": "/assets/vie-chretienne/mains-en-priere-sur-bible.webp"
@@ -177,6 +189,9 @@
     },
     {
      "texte": "La prochaine fois qu'une mauvaise nouvelle tombe dans ton groupe, essayez : avant de discuter, priez dix minutes, dans cet ordre."
+    },
+    {
+     "texte": "Ils priaient ensemble, et ils étaient changés. Et nos réunions à nous ?"
     }
    ],
    "image": "/assets/priere/priere-en-groupe.webp"
@@ -220,6 +235,9 @@
     },
     {
      "texte": "La plus petite réunion de prière est peut-être déjà chez toi. Dix minutes, ce soir, téléphone posé, avec ceux qui sont là."
+    },
+    {
+     "texte": "Tu as peut-être soupiré : « Chez moi, il n'y a personne. » Pensons donc à celui qui est loin."
     }
    ],
    "image": "/assets/photos/grandir-groupe-manguier.webp"
@@ -248,6 +266,15 @@
     },
     {
      "texte": "Et si c'est toi qui es loin, commence là où tu es. Dis merci. Relis « la nuit où il fut livré ». Appelle quelqu'un pour prier. Puis cherche le chemin du retour vers une communauté. Une branche ne vit pas longtemps posée sur une table."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La Cène rappelle la croix, annonce le retour et nous unit. Examine-toi pour venir, et non pour t'en aller. Attends ton frère. Priez court, avec des prénoms. Dites d'abord à Dieu qui il est. Et reste attaché à Jésus, même loin de tous."
+    },
+    {
+     "sous_titre": "Du pain dans les mains"
     },
     {
      "texte": "Dimanche, quand le pain passera devant toi, ne le prends pas comme un geste de plus. Quelqu'un pensait à toi, cette nuit-là, avec du pain dans les mains."
