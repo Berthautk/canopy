@@ -42,17 +42,21 @@ function refsEns(e) {
 }
 
 // Liste ordonnée de tout ce qui se lit à voix haute ; l'index sert aussi au surlignage.
+// Un point à la fin de chaque titre et sous-titre : la voix du téléphone s'y arrête.
+const avecPoint = (t) => (/[.!?…](\s*»)?$/.test(t.trim()) ? t : t.trim() + '.');
+
 function plan(e) {
   const blocs = [], pos = {};
   const ajout = (cle, b) => { pos[cle] = blocs.length; blocs.push(b); };
   const par = estDeNous(e.auteur) ? '. Par Yeshaya' : e.auteur.startsWith('Pasteur') ? '. Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? '. D\'après ' + e.auteur + ', en français simple' : '. Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '');
-  ajout('titre', { texte: `${e.titre}\n${(e.resume || '').replace(/\.$/, '')}${par}` });
-  if (e.verset_de_base) ajout('base', { reference: e.verset_de_base });
-  if (e.objectifs?.length) ajout('objectifs', { texte: 'Objectifs\n' + e.objectifs.join('\n') });
+  ajout('titre', { texte: `${avecPoint(e.titre)}\n${par.replace(/^\. /, '')}.` });
+  // L'ordre d'une leçon : le titre, l'introduction, le verset de base, les objectifs, puis le déroulé.
   if (e.introduction) ajout('intro', { texte: e.introduction });
+  if (e.verset_de_base) ajout('base', { reference: e.verset_de_base });
+  if (e.objectifs?.length) ajout('objectifs', { texte: 'Les objectifs de cette leçon.\n' + e.objectifs.join('\n') });
   e.sections.forEach((s, i) => {
-    ajout(`s${i}`, { texte: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${s.titre}${/[.!?…]$/.test(s.titre) ? '' : '.'}` });
-    s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || b.sous_titre }));
+    ajout(`s${i}`, { texte: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${avecPoint(s.titre)}` });
+    s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || avecPoint(b.sous_titre) }));
   });
   return { blocs, pos };
 }
@@ -285,28 +289,27 @@ export function EnseignementEcrit({ id, ecouter }) {
           libelleFin={e.questions?.length ? 'J\'ai fini : répondre aux questions' : "J'ai fini de lire"}
           surPartie={(n, ratio) => { retenirPartie(id, n); avancer({ cle: 'ens-' + id, type: 'enseignement', titre: e.titre, lien: '#/grandir/enseignement/' + id, fraction: ratio, libelle: `partie ${n} sur ${nb}` }); }}>
           <div {...va(pos.titre)}>
-            <h1 class="lecteur__grand-titre">{e.titre}</h1>
-            {e.resume && <p class="lecteur__resume">{e.resume}</p>}
+            <h1 class="lecteur__grand-titre">{avecPoint(e.titre)}</h1>
             <p class="lecteur__resume lecteur__resume--auteur">{estDeNous(e.auteur) ? 'Par Yeshaya' : e.auteur.startsWith('Pasteur') ? 'Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? 'D\'après ' + e.auteur + ', en français simple' : 'Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '')}</p>
           </div>
+          {e.introduction && <div class="ens-intro" {...va(pos.intro)}>{e.introduction.split('\n\n').map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div>}
           {e.verset_de_base && <div {...va(pos.base)}><CarteCitation reference={e.verset_de_base} /></div>}
           {e.objectifs?.length > 0 && (
-            <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Dans cet enseignement</h3>
+            <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Les objectifs de cette leçon.</h3>
               <ul class="objectifs">{e.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
           )}
-          {e.introduction && <div class="ens-intro" {...va(pos.intro)}>{e.introduction.split('\n\n').map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div>}
           {e.sections.map((s, i) => (
             <section class="section-ens" id={'point-' + s.numero} data-partie={i + 1}>
               {imgs[i] && <img class="section-ens__image" src={imgs[i]} alt="" loading="lazy" />}
               <div {...va(pos[`s${i}`])}>
                 {s.transition && <p class="section-ens__transition"><TexteRefs texte={s.transition} /></p>}
-                <h2 class="phase__titre ens-point"><span class="phase__num">{s.numero}</span>{s.titre}</h2>
+                <h2 class="phase__titre ens-point"><span class="phase__num">{s.numero}</span>{avecPoint(s.titre)}</h2>
                 {s.references.length > 0 && <p class="section-ens__refs">{s.references.map((x) => <TexteRefs texte={x} />).reduce((a, b) => [a, ' · ', b])}</p>}
               </div>
               {s.blocs.map((b, j) => {
                 const attr = va(pos[`s${i}b${j}`]);
                 return b.verset ? <div {...attr}><CarteCitation reference={b.verset} /></div>
-                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
+                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{avecPoint(b.sous_titre)}</h3>
                   : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
               })}
             </section>
