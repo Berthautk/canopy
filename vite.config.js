@@ -102,6 +102,8 @@ export default defineConfig({
       // En les séparant, une mise à jour ne fait retélécharger au téléphone que le code qui a changé (environ 3 fois moins).
       manualChunks: (id) => {
         if (id.includes('node_modules')) return 'bibliotheques';
+        // Prier comme Paul : un fichier par mois, chargé au besoin (gardé hors ligne lui aussi). Un fichier de plus de 2 Mo bloque la mise en ligne.
+        if (/\/content\/priere-paul\/mois-/.test(id)) return;
         if (/\/content\/(?!enseignements|orizon|programmes|accompagnement|islam|_modeles)[^/]+.*\.json$/.test(id)) return 'textes';
       },
       chunkFileNames: (c) => (/\/content\/(enseignements|orizon|programmes|islam)\//.test(c.facadeModuleId || '') ? 'contenus/[name]-[hash].js' : 'app/[name]-[hash].js') } },
