@@ -1,42 +1,41 @@
 {
  "id": "jesus-03-bon-berger",
- "titre": "Le bon berger qui connaît ton nom",
+ "titre": "Quatre-vingt-dix-neuf et une",
  "serie": "Qui est Jésus-Christ ?",
  "theme": "Connaître Jésus",
  "auteur": "Yeshaya",
- "resume": "Pourquoi nous avons besoin d'un berger, comment Jésus nous guide, nous cherche quand nous sommes perdus, et nous garde pour toujours.",
+ "resume": "Jésus est le bon berger. Il connaît ton nom, il te conduit, et il vient te chercher quand tu es perdu.",
  "decision": "Je laisse Jésus me conduire, et j'écoute sa voix dans sa Parole chaque jour.",
  "image": "/assets/jesus/jesus-portrait-serein.webp",
  "verset_de_base": "Jn 10:11",
- "lecture_minutes": 12,
+ "lecture_minutes": 15,
  "objectifs": [
   "Comprendre pourquoi la Bible nous compare à des brebis.",
   "Voir ce qui distingue le bon berger des mauvais.",
   "Savoir que Jésus cherche celui qui s'est égaré.",
   "Apprendre à écouter sa voix et à prendre soin des autres."
  ],
- "introduction": "Tu es peut-être fatigué ce soir. Tu as peut-être l'impression de marcher sans savoir où tu vas, ou de porter seul tes problèmes. Jésus connaît cette fatigue. Quand il a vu les foules, il a eu pitié d'elles, car elles étaient comme des brebis sans berger. Il dit de lui : « Je suis le bon berger. » Dans cet enseignement, tu vas découvrir ce que cela veut dire pour toi : comment il te connaît, te guide, te cherche quand tu t'égares, te garde jusqu'à la fin, et comment tu peux à ton tour prendre soin des autres.",
+ "introduction": "Un berger compte ses brebis. Il devrait en avoir cent. Il en trouve quatre-vingt-dix-neuf. Il pourrait se dire que ce n'est pas grave. Mais il laisse les autres, et il part chercher celle qui manque (Luc 15:4).\n\nJésus a raconté cette histoire pour parler de Dieu, et de toi. Il dit : « Je suis le bon berger » (Jean 10:11). Tu vas voir comment il te connaît, comment il te conduit, et ce qu'il fait quand tu t'es perdu.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Nous étions des brebis sans berger",
+   "titre": "Des brebis sans berger",
    "references": [
     "Ésaïe 53:6",
-    "Matthieu 9:36",
-    "Ézéchiel 34:1-6"
+    "Matthieu 9:36"
    ],
    "blocs": [
     {
-     "sous_titre": "Une image que tout le monde comprend"
+     "sous_titre": "Seule, une brebis est en danger"
     },
     {
-     "texte": "Dans nos villages, tout le monde sait ce qu'est un troupeau. On sait aussi qu'une brebis seule est en grand danger : elle ne sait pas se défendre, elle se perd facilement, elle n'a pas le sens de l'orientation. C'est pourquoi la Bible compare si souvent les hommes à des brebis. Ce n'est pas pour nous insulter. C'est pour nous dire la vérité : nous avons besoin d'un berger."
+     "texte": "Une brebis se défend mal. Elle se perd facilement. Elle a besoin de quelqu'un pour la conduire et la garder. La Bible nous compare souvent à des brebis. Ce n'est pas une insulte. C'est la vérité sur nous."
     },
     {
      "verset": "És 53:6"
     },
     {
-     "texte": "Chacun suivait son propre chemin. Nous pensions savoir où aller. Et nous nous sommes perdus : loin de Dieu, loin du bonheur, loin de la paix."
+     "texte": "Chacun a pris son chemin. Et nous nous sommes retrouvés loin de Dieu."
     },
     {
      "sous_titre": "Jésus a vu la foule"
@@ -45,13 +44,7 @@
      "verset": "Mt 9:36"
     },
     {
-     "texte": "Quand Jésus regardait les foules, il ne voyait pas seulement des gens qui avaient besoin de pain ou de guérison. Il voyait des gens fatigués et abattus, comme des brebis sans berger. Et son cœur était ému de compassion. Il en est de même pour toi : il te voit, il connaît ta fatigue, et il a de la compassion."
-    },
-    {
-     "sous_titre": "Les mauvais bergers"
-    },
-    {
-     "texte": "Dans Ézéchiel 34, Dieu reproche aux dirigeants d'Israël d'être de mauvais bergers : ils se nourrissaient eux-mêmes, ils ne soignaient pas les faibles, ils ne cherchaient pas les égarées. Aujourd'hui encore, il y a de faux bergers : des gens qui profitent du troupeau pour s'enrichir, qui font peur aux gens, qui vendent des miracles. Jésus va nous montrer à quoi ressemble le vrai berger."
+     "texte": "« Languissante » veut dire épuisée. Jésus ne voyait pas une foule qui dérange. Il voyait des gens fatigués. Il te voit aussi, et ta fatigue le touche."
     }
    ]
   },
@@ -59,24 +52,25 @@
    "numero": "2",
    "titre": "Je suis le bon berger",
    "references": [
-    "Jean 10:1-5",
-    "Jean 10:11-15"
+    "Jean 10:3-4",
+    "Jean 10:11",
+    "Jean 10:14-15"
    ],
    "blocs": [
     {
-     "sous_titre": "Il connaît ses brebis par leur nom"
+     "sous_titre": "Il t'appelle par ton nom"
     },
     {
      "verset": "Jn 10:3-4"
     },
     {
-     "texte": "Dans le Moyen-Orient d'alors, le soir, plusieurs troupeaux étaient réunis dans le même enclos. Le matin, chaque berger appelait ses brebis, et seules les siennes le suivaient, parce qu'elles reconnaissaient sa voix. Jésus dit : « Je t'appelle par ton nom. » Tu n'es pas un numéro pour lui. Il connaît ton histoire, tes peurs, tes fautes, et il t'aime."
+     "texte": "Le berger connaît chacune de ses brebis. Tu n'es pas un numéro pour Jésus. Il connaît ton nom, ton histoire, tes peurs et tes fautes. Et il t'aime."
     },
     {
      "sous_titre": "Il marche devant"
     },
     {
-     "texte": "Le berger d'Orient ne poussait pas ses brebis par-derrière. Il marchait devant. Jésus n'a jamais demandé de faire quelque chose qu'il n'a pas fait lui-même. Il a souffert avant nous, il a pardonné avant nous, il est mort avant nous, et il est ressuscité avant nous. Quand le chemin est difficile, souviens-toi qu'il passe devant toi."
+     "texte": "Jésus ne reste pas loin derrière, à crier des ordres. Il marche devant. Il a souffert avant toi. Il a pardonné à ses ennemis. Il est mort et il est ressuscité. Quand ton chemin est dur, il l'a déjà pris avant toi."
     },
     {
      "sous_titre": "Il donne sa vie"
@@ -85,7 +79,7 @@
      "verset": "Jn 10:11"
     },
     {
-     "texte": "La différence est là. Un employé fuit quand le loup arrive, parce que les brebis ne sont pas à lui. Le bon berger reste, et même il meurt pour elles. Jésus ne dit pas seulement : « Je suis un bon berger. » Il dit : « Je donne ma vie pour mes brebis. » Pense à ceux qui t'ont abandonné. Jésus, lui, ne t'abandonnera jamais."
+     "texte": "D'autres ont peut-être fui quand tu avais besoin d'eux. Jésus est resté jusqu'à la croix. La leçon « Quand le loup arrive » t'en parlera davantage."
     },
     {
      "verset": "Jn 10:14-15"
@@ -94,69 +88,80 @@
   },
   {
    "numero": "3",
-   "titre": "Le Seigneur est mon berger",
+   "titre": "L'Éternel est mon berger",
    "references": [
-    "Psaume 23"
+    "Psaume 23:1-3",
+    "Psaume 23:4",
+    "Psaume 23:5-6"
    ],
    "blocs": [
     {
-     "sous_titre": "Le psaume que tout le monde connaît"
+     "sous_titre": "Un berger parle de son berger"
+    },
+    {
+     "texte": "David gardait les brebis de son père avant de devenir roi. Il avait lutté contre des lions et des ours pour elles. Il savait donc de quoi il parlait."
     },
     {
      "verset": "Ps 23:1-3"
     },
     {
-     "texte": "David a été berger avant d'être roi. Quand il écrit « L'Éternel est mon berger », il sait ce que cela veut dire. Il a nourri des brebis, il les a défendues contre le lion et l'ours, il a passé des nuits dehors pour elles. Quand il dit : « Je ne manquerai de rien », ce n'est pas qu'il aura tout ce qu'il veut. C'est qu'il aura tout ce dont il a besoin."
+     "texte": "« Je ne manquerai de rien » ne veut pas dire : « J'aurai tout ce que je veux. » David dit que Dieu prend soin de lui, et qu'il peut lui faire confiance."
     },
     {
-     "sous_titre": "Même dans la vallée"
+     "sous_titre": "Dans la vallée"
     },
     {
      "verset": "Ps 23:4"
     },
     {
-     "texte": "Remarque : David ne dit pas « si je passe » mais « quand je marche dans la vallée de l'ombre de la mort ». Les vallées sont dans la vie de chacun : deuil, maladie, échec, solitude, peur. Mais la vallée n'est pas ta destination, c'est un passage. Et tu n'y es pas seul : « tu es avec moi ». La baguette du berger sert à compter et à défendre. Le bâton sert à guider et à retirer la brebis du danger."
+     "texte": "Un jour, tu traverseras une vallée sombre : un deuil, une maladie, un échec. Peut-être y es-tu en ce moment. Remarque ce que dit David : « Quand je marche dans la vallée ». Il marche. Il ne reste pas là pour toujours. Et il n'est pas seul : « tu es avec moi »."
     },
     {
-     "sous_titre": "Une table, de l'huile, une coupe"
+     "texte": "La houlette est le grand bâton du berger. Il s'en sert pour conduire ses brebis et pour les protéger."
+    },
+    {
+     "sous_titre": "Une table devant l'ennemi"
     },
     {
      "verset": "Ps 23:5-6"
     },
     {
-     "texte": "Dieu prépare une table devant tes ennemis. Il ne les fait pas disparaître d'abord. Il te fait manger en paix pendant qu'ils regardent. La bonté et la grâce te suivront tous les jours de ta vie, et tu habiteras dans la maison de l'Éternel : voilà la fin de l'histoire de ses brebis."
+     "texte": "Dieu n'enlève pas toujours l'ennemi tout de suite. Mais il te donne sa paix au milieu du danger. Et au bout du chemin, il y a sa maison."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Il cherche celle qui est perdue",
+   "titre": "Quatre-vingt-dix-neuf et une",
    "references": [
-    "Luc 15:3-7",
-    "Ézéchiel 34:11-16",
-    "Ésaïe 40:11"
+    "Luc 15:4-7",
+    "Ésaïe 40:11",
+    "Ézéchiel 34:16"
    ],
    "blocs": [
     {
-     "sous_titre": "Quatre-vingt-dix-neuf et une"
+     "sous_titre": "Il part la chercher"
     },
     {
      "verset": "Lc 15:4-7"
     },
     {
-     "texte": "Quel berger sensé laisse quatre-vingt-dix-neuf brebis pour en chercher une ? Un berger qui aime. Jésus raconte cela pour répondre à ceux qui disaient : « Il fréquente des pécheurs. » Il dit : « Oui. C'est exactement pour cela que je suis venu. »"
+     "texte": "Des gens religieux critiquaient Jésus, parce qu'il mangeait avec des pécheurs. Il leur a répondu par cette histoire."
     },
     {
-     "texte": "Peut-être te sens-tu loin de Dieu. Peut-être as-tu abandonné la prière. Peut-être as-tu honte de ce que tu as fait. Écoute : le berger n'attend pas que la brebis revienne seule. Il va la chercher. Et quand il la trouve, il ne la bat pas : il la met sur ses épaules, avec joie."
+     "texte": "Regarde bien ce que fait le berger. Il ne dit pas : « Elle n'avait qu'à rester avec moi. » Il cherche jusqu'à ce qu'il la trouve. Il ne la frappe pas. Il la porte sur ses épaules, et il est plein de joie."
     },
     {
-     "sous_titre": "Il porte, il rassemble, il soigne"
+     "texte": "Tu as peut-être arrêté de prier. Tu as peut-être honte. Jésus te cherche. Laisse-le te ramener."
+    },
+    {
+     "sous_titre": "Il porte et il soigne"
     },
     {
      "verset": "És 40:11"
     },
     {
-     "texte": "Il rassemble les agneaux, il les porte, il conduit doucement les brebis qui allaitent. Il connaît la faiblesse de chacun. Si tu es fatigué, il te porte. Si tu es blessé, il te soigne. Si tu es fragile, il te conduit doucement."
+     "texte": "Il connaît la force de chacun. Quand tu ne peux plus marcher, il te porte."
     },
     {
      "verset": "Ez 34:16"
@@ -167,97 +172,81 @@
    "numero": "5",
    "titre": "Ses brebis écoutent sa voix",
    "references": [
-    "Jean 10:27-30",
-    "Hébreux 13:20",
-    "1 Pierre 2:25"
+    "Jean 10:27-28",
+    "Jean 10:29-30"
    ],
    "blocs": [
     {
-     "sous_titre": "Écouter, suivre, être gardé"
+     "sous_titre": "Écouter et suivre"
     },
     {
      "verset": "Jn 10:27-28"
     },
     {
-     "texte": "Jésus décrit trois choses. Mes brebis écoutent ma voix : la Parole de Dieu est la voix de Jésus. Si tu ne lis pas la Bible, comment reconnaîtras-tu sa voix, et comment distingueras-tu un faux berger ? Je les connais : il connaît chacune. Elles me suivent : l'obéissance n'est pas une condition pour être sauvé, c'est la preuve que nous sommes ses brebis."
+     "texte": "Jésus parle aujourd'hui par la Bible. Si tu la lis souvent, tu reconnaîtras sa voix. Tu reconnaîtras aussi les voix qui mentent."
     },
     {
-     "sous_titre": "Gardé dans la main du Père"
+     "texte": "Ses brebis le suivent. Tu n'obéis pas pour qu'il t'aime. Tu obéis parce qu'il t'aime déjà."
+    },
+    {
+     "sous_titre": "Dans deux mains"
     },
     {
      "verset": "Jn 10:29-30"
     },
     {
-     "texte": "Jésus et le Père te tiennent ensemble. Ta sécurité ne dépend pas de la force de ta prise sur Dieu, mais de la force de sa prise sur toi. Quand tu tombes, il te relève. Personne ne peut t'arracher."
-    },
-    {
-     "sous_titre": "Le grand berger"
-    },
-    {
-     "verset": "Hé 13:20"
-    },
-    {
-     "texte": "La lettre aux Hébreux l'appelle « le grand berger des brebis », celui qui est ressuscité. Pierre ajoute qu'il est le « berger et le gardien de nos âmes ». Il veille sur ton corps, mais d'abord sur ton âme."
-    },
-    {
-     "verset": "1 P 2:25"
+     "texte": "Jésus te tient. Le Père te tient aussi. Un petit enfant traverse la route avec son père. Ce qui le protège, ce n'est pas la force de sa petite main. C'est la main de son père."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "Devenir brebis, puis berger",
+   "titre": "Prends soin des autres brebis",
    "references": [
     "Jean 21:15-17",
-    "1 Pierre 5:2-4",
     "Jean 10:16"
    ],
    "blocs": [
     {
-     "sous_titre": "Prends soin de mes brebis"
+     "sous_titre": "« Pais mes brebis »"
     },
     {
-     "texte": "Après sa résurrection, Jésus a demandé trois fois à Pierre : « M'aimes-tu ? » Et à chaque réponse, il a dit : « Pais mes agneaux, pais mes brebis. »"
+     "texte": "Pierre avait dit trois fois qu'il ne connaissait pas Jésus. Après sa résurrection, Jésus lui a demandé trois fois : « M'aimes-tu ? »"
     },
     {
      "verset": "Jn 21:15-17"
     },
     {
-     "texte": "Celui qui aime Jésus prend soin de son troupeau. Tu n'es pas obligé d'être pasteur pour cela : visite quelqu'un qui est tombé malade, encourage un nouveau converti, prie pour un frère qui s'est éloigné, invite quelqu'un à l'église."
+     "texte": "« Paître » des brebis, c'est les nourrir et prendre soin d'elles. Si tu aimes Jésus, prends soin de ceux qu'il aime. Tu n'as pas besoin d'être pasteur pour cela. Rends visite à un malade. Encourage un nouveau chrétien. Appelle une personne qui ne vient plus à l'église."
     },
     {
-     "sous_titre": "Il y a d'autres brebis"
+     "sous_titre": "Il en manque encore"
     },
     {
      "verset": "Jn 10:16"
     },
     {
-     "texte": "Jésus parle d'autres brebis qui ne sont pas encore dans l'enclos : des peuples, des villages, des familles. Il veut les appeler, et il a choisi de le faire par nous. Quand tu parles de lui à quelqu'un, c'est sa voix que cette personne entend."
-    },
-    {
-     "sous_titre": "Le souverain pasteur"
-    },
-    {
-     "verset": "1 P 5:4"
+     "texte": "Jésus pense à ceux qui ne le connaissent pas encore. Il y en a peut-être dans ta maison, ou dans ta rue. Parle-leur de lui."
     }
    ]
   },
   {
    "numero": "7",
    "titre": "Des questions que tu te poses",
-   "references": [],
+   "references": [
+    "Jean 10:5",
+    "1 Jean 4:1",
+    "1 Pierre 5:2-3"
+   ],
    "blocs": [
     {
      "sous_titre": "Comment savoir si c'est la voix de Jésus ?"
     },
     {
-     "texte": "Toute pensée qui te vient n'est pas forcément la voix de Dieu. Jésus dit que les brebis ne suivent pas un étranger, mais fuient devant lui, parce qu'elles ne connaissent pas sa voix."
-    },
-    {
      "verset": "Jn 10:5"
     },
     {
-     "texte": "Teste toujours ce que tu entends. Premièrement, est-ce conforme à la Bible ? Dieu ne se contredit jamais. Deuxièmement, est-ce que cela mène vers Jésus, vers l'amour, la pureté, la vérité ? Troisièmement, est-ce confirmé par des frères mûrs ?"
+     "texte": "Pose-toi trois questions. Est-ce que cela s'accorde avec la Bible ? Est-ce que cela me conduit vers Jésus, vers l'amour et la vérité ? Est-ce que des chrétiens solides sont d'accord ? Si la réponse est non, n'écoute pas cette voix."
     },
     {
      "verset": "1 Jn 4:1"
@@ -266,54 +255,50 @@
      "sous_titre": "Mon pasteur est-il mon berger ?"
     },
     {
-     "texte": "Un pasteur est un berger sous l'autorité du grand Berger. Il doit paître le troupeau avec amour, sans chercher le gain, et en donnant l'exemple."
+     "texte": "Oui, mais il sert le grand Berger, Jésus. Voici ce que Pierre demande aux responsables :"
     },
     {
      "verset": "1 P 5:2-3"
     },
     {
-     "texte": "Respecte-le, prie pour lui, mais souviens-toi que ton vrai berger, c'est Jésus. Si un pasteur te demande de faire ce que la Bible interdit, c'est Jésus que tu suis."
+     "texte": "Respecte ton pasteur et prie pour lui. Mais si un homme te demande de faire le mal, n'obéis pas. Suis Jésus."
     },
     {
-     "sous_titre": "Dieu semble silencieux : que faire ?"
+     "sous_titre": "Dieu ne répond pas. Que faire ?"
     },
     {
-     "texte": "Dans la vallée, David n'entend pas toujours de réponse. Mais il dit : « Tu es avec moi. » Le silence de Dieu n'est pas l'absence de Dieu. Continue à lire la Bible, à prier, à rester avec les croyants, et attends : le berger sait quand te faire sortir de la vallée."
-    },
-    {
-     "verset": "Ps 23:4"
+     "texte": "Dans la vallée, David ne dit pas : « Tu m'expliques tout. » Il dit : « tu es avec moi ». Continue à prier et à lire la Bible, même quand tu ne sens rien. Et ne reste pas seul : parle à un frère ou à une sœur."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "À mettre en pratique cette semaine",
+   "titre": "Cette semaine",
    "references": [],
    "blocs": [
     {
-     "texte": "Une vérité qu'on n'applique pas ne change pas la vie. Voici des gestes simples pour cette semaine."
+     "texte": "Lis le Psaume 23 chaque matin, lentement."
     },
     {
-     "texte": "Lis le Psaume 23 chaque matin cette semaine, lentement, en remplaçant « je » par ton prénom."
+     "texte": "Écris trois moments où Dieu t'a conduit ou protégé."
     },
     {
-     "texte": "Note trois moments où le berger t'a guidé ou protégé dans le passé."
+     "texte": "Pense à une personne qui s'est éloignée. Prie pour elle, puis appelle-la."
     },
     {
-     "texte": "Choisis une brebis égarée de ton entourage et prie pour elle chaque jour."
-    },
-    {
-     "texte": "Dimanche, remercie ton pasteur et prie pour lui."
+     "texte": "Dimanche, dis merci à ton pasteur."
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Ce que nous retenons",
-   "references": [],
+   "titre": "Ce que tu gardes",
+   "references": [
+    "Jean 10:11"
+   ],
    "blocs": [
     {
-     "texte": "Nous étions des brebis perdues, mais Jésus est le bon berger. Il connaît chacun par son nom, il marche devant, il donne sa vie pour nous. Il cherche celui qui s'est égaré, il porte celui qui est fatigué, il garde celui qui lui appartient. Écoute sa voix dans la Bible, suis-le, et prends soin des autres brebis."
+     "texte": "Le berger avait quatre-vingt-dix-neuf brebis, et il est parti chercher la dernière. Voilà le cœur de Jésus. Il connaît ton nom. Il marche devant toi. Il a donné sa vie pour toi. Écoute sa voix, suis-le, et prends soin des autres."
     },
     {
      "verset": "Jn 10:11"
@@ -359,7 +344,7 @@
     "Par ce que dit la foule"
    ],
    "reponse": 0,
-   "explication": "Jean 10:27 : mes brebis écoutent ma voix. Sa voix se trouve dans la Parole.",
+   "explication": "Jean 10:27 : les brebis de Jésus entendent sa voix. Sa voix se trouve dans la Parole.",
    "section": "5"
   },
   {
@@ -377,7 +362,7 @@
    "question": "Que veut dire « Tu es avec moi » dans la vallée de l'ombre de la mort ?",
    "choix": [
     "Que la vallée disparaît",
-    "Que Dieu est présent dans les épreuves",
+    "Que Dieu est avec nous dans les moments difficiles",
     "Que nous ne souffrons jamais"
    ],
    "reponse": 1,

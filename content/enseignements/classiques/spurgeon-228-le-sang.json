@@ -1,20 +1,20 @@
 {
  "id": "classique-spurgeon-le-sang",
- "titre": "Le sang qui te sauve",
+ "titre": "Une marque sur la porte",
  "serie": "Charles H. Spurgeon",
  "theme": "Salut",
  "auteur": "Charles H. Spurgeon",
- "resume": "Dieu a dit : « Je verrai le sang, et je passerai par-dessus vous. » Découvre pourquoi le sang de Jésus suffit, à lui seul, pour te sauver.",
- "decision": "Je m'appuie sur le sang de Jésus seul pour mon salut, et non sur mes mérites.",
+ "resume": "Une nuit en Égypte, une marque de sang sur une porte. Sur quoi t'appuies-tu pour être sauvé ?",
+ "decision": "Je m'appuie sur Jésus seul pour être sauvé, et pas sur ce que je fais.",
  "image": "/assets/symboles/agneau.webp",
  "verset_de_base": "Ex 12:13",
- "lecture_minutes": 42,
+ "lecture_minutes": 13,
  "titre_original": "The Blood (sermon n° 228, 1858)",
- "introduction": "Imagine une nuit où Dieu lui-même passe dans les rues de ta ville. Une seule chose peut te protéger : le sang. Voilà ce que nous allons découvrir ensemble.\n\nLe peuple de Dieu est toujours en sécurité. La Bible dit : « Tous ses saints sont dans ta main. » La main de Dieu est un lieu sûr. Rien ne peut faire de mal à celui qui a pris Dieu pour refuge. David disait : « Tu as ordonné de me sauver. » Chaque enfant de Dieu peut dire la même chose. La maladie, la faim, la guerre, la tempête : Dieu leur a ordonné de sauver son peuple.\n\nMême si la terre tremblait, le chrétien pourrait rester debout. Même si le ciel s'enroulait comme un livre, il n'aurait pas peur. Si la terre n'est plus sûre, Dieu le prendra auprès de lui. Il sera « enlevé à la rencontre du Seigneur dans les airs ». Ainsi, il sera toujours avec le Seigneur.\n\nRegardons maintenant l'Égypte, au temps de l'Exode. Un terrible danger la menaçait. Dieu lui-même allait passer dans toutes les villes. Ce n'était pas seulement un ange. Dieu avait dit : « Cette nuit-là, je passerai dans le pays d'Égypte. Je frapperai tous les premiers-nés du pays. » Dieu s'était levé pour juger.\n\nTremble, toi qui portes le péché en toi. Quand Dieu passe dans les rues, l'épée à la main, il frappe. Mais écoute la bonne nouvelle. Les enfants de Dieu étaient à l'abri, même cette nuit-là. Pas un cheveu d'un Israélite n'a été touché. Dieu les gardait sous ses ailes. Il frappait ses ennemis comme un lion, et il protégeait chacun de ses enfants.\n\nLe peuple de Dieu est en sécurité, mais seulement par le sang. Dieu épargne les siens parce qu'il voit la marque du sang. Pourquoi « toutes choses concourent au bien de ceux qui aiment Dieu » ? Parce qu'ils sont rachetés par le sang précieux de Christ. Le mal passe à côté d'eux, parce que le sang est sur eux. C'est ce qui s'est passé en Égypte. Dieu était dehors avec son épée. Mais il a épargné les maisons où il a vu le sang sur les poteaux et sur le linteau.\n\nIl en sera de même pour nous. Un jour, Dieu se lèvera dans sa colère pour juger les méchants. Nous serons en sécurité, si le sang de Jésus est sur nous et si sa justice nous couvre.\n\nTu penses peut-être que c'est un vieux sujet. J'y ai pensé moi-même en préparant ce message. Puis j'ai lu l'histoire de Judson, un missionnaire en Birmanie. Il revient en Amérique après trente ans. Une grande foule vient l'écouter. Il parle quinze minutes de Jésus et de sa mort pour nous. Certains sont déçus. Ils attendaient des récits de voyage. Judson répond qu'il ne peut pas jouer avec sa mission. Il avait un seul sujet à annoncer : l'amour de Jésus mourant pour nous.\n\nSi Judson n'a rien trouvé de mieux, moi non plus. Je reviens donc à ce vieux sujet, toujours neuf et toujours frais. C'est le sang précieux de Christ, qui nous sauve.\n\nVoici les quatre parties. D'abord, le sang lui-même. Ensuite, sa puissance. Puis la seule condition : « Je verrai le sang. » Enfin, la leçon pour ta vie.",
+ "introduction": "C'est la nuit, en Égypte. Les portes sont fermées. Dieu va passer pour juger le pays. À l'intérieur d'une maison, une famille attend. Elle ne voit pas ce qui se passe dehors. Mais il y a une marque sur la porte : le sang d'un agneau.\n\nDieu a dit : « je verrai le sang, et je passerai par-dessus vous » (Exode 12:13). En 1858, le pasteur anglais Charles Spurgeon a prêché sur cette phrase. Voici son message, en français simple. La leçon « Où est l'agneau ? » raconte toute l'histoire de l'agneau. Spurgeon, lui, pose une seule question : sur quoi t'appuies-tu pour être sauvé ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le sang de l'Agneau de Dieu",
+   "titre": "Le sang de Jésus",
    "references": [
     "Jean 1:29",
     "Hébreux 4:15",
@@ -23,225 +23,111 @@
    ],
    "blocs": [
     {
-     "texte": "Premièrement, regardons le sang lui-même. Pour les Israélites, c'était le sang de l'agneau de la Pâque. Pour nous, c'est le sang de l'Agneau de Dieu, celui qui enlève le péché du monde."
+     "texte": "Pour Israël, c'était le sang d'un agneau. Pour nous, c'est le sang de Jésus. Quand la Bible parle de son sang, elle parle de sa vie, donnée pour nous à la croix."
     },
     {
      "verset": "Jn 1:29"
     },
     {
-     "sous_titre": "Une victime choisie par Dieu"
+     "sous_titre": "Dieu l'a choisi"
     },
     {
-     "texte": "Ce sang est d'abord celui d'une victime choisie par Dieu. Jésus n'est pas venu de lui-même. Son Père l'a envoyé. C'est un des appuis de l'espérance du chrétien. Dieu a choisi Jésus comme Sauveur avant la création du monde. Tu peux donc compter sur lui."
+     "texte": "Jésus n'est pas venu contre la volonté du Père. C'est le Père qui l'a envoyé. Tu peux donc être tranquille. Celui qui juge le péché est aussi celui qui a donné le Sauveur."
     },
     {
-     "texte": "Pécheur, quand je te parle du sang de Christ, je te parle de ce que Dieu approuve. Dieu lui-même a choisi Christ pour te racheter. C'est lui, le Père, qui a fait peser sur Jésus le mal que nous avons tous fait. Le sacrifice de Jésus n'est pas une chose cachée. Il était prévu de toute éternité. Jésus est l'Agneau immolé dès la création du monde."
+     "sous_titre": "Il était innocent"
     },
     {
-     "texte": "Jésus a dit : « Voici, je viens. Il est écrit de moi dans le livre : je veux faire ta volonté, ô Dieu. » Dieu voulait que le sang de Jésus soit versé. Voici donc un argument puissant pour toi, pécheur. Tu peux te confier en Christ. Il peut te sauver de la colère de Dieu, puisque Dieu lui-même l'a choisi pour sauver."
+     "texte": "L'agneau devait être sans défaut. Jésus n'avait jamais péché. Il n'est pas mort pour ses fautes, mais pour les nôtres. Pierre l'écrit : « lui juste pour des injustes » (1 Pierre 3:18)."
     },
     {
-     "sous_titre": "Une victime sans tache"
+     "verset": "Hé 4:15"
     },
     {
-     "texte": "Comme l'agneau, Jésus était aussi sans tache. S'il y avait eu un seul péché en lui, il n'aurait pas pu nous sauver. Mais il n'avait aucun défaut. Il n'avait aucun péché, même s'il a été « tenté comme nous en toutes choses »."
+     "sous_titre": "Il est Dieu"
     },
     {
-     "texte": "Voilà pourquoi son sang peut sauver. C'est le sang d'un innocent. Sa mort n'avait aucune cause en lui, mais seulement en nous. Imagine l'Israélite qui tue son agneau en Égypte. Il peut se dire : « Cet agneau meurt sans avoir rien fait de mal. Il me montre que je suis coupable. Je mérite de mourir comme lui. »"
+     "texte": "Pourquoi la mort d'un seul homme peut-elle sauver tant de gens ? Parce que cet homme est aussi Dieu. Voilà pourquoi son sacrifice a une valeur sans limite. Aucun péché n'est plus grand que lui."
     },
     {
-     "texte": "Regarde donc la croix. Vois Jésus qui saigne et qui meurt pour toi. Souviens-toi : il est mort pour des péchés qui n'étaient pas les siens. Le péché n'a jamais eu de prise sur lui. Satan est venu, il a regardé, et il a dû dire : « Je n'ai rien en Christ. Je n'ai pas un seul endroit où poser le pied. »"
+     "verset": "Hé 7:25"
     },
     {
-     "texte": "Pécheur, le sang de Jésus peut te sauver, parce qu'il était parfaitement innocent. Il est mort, « lui juste, pour des injustes, afin de nous amener à Dieu »."
+     "sous_titre": "Une seule fois"
     },
     {
-     "verset": "He 4:15"
+     "texte": "En Israël, on offrait des animaux encore et encore. Jésus s'est offert une seule fois. Il a dit : « Tout est accompli » (Jean 19:30). Il ne manque rien."
     },
     {
-     "sous_titre": "Le sang de celui qui est Dieu"
+     "verset": "Hé 10:14"
     },
     {
-     "texte": "Quelqu'un demandera peut-être : « Pourquoi ce sang a-t-il une telle puissance ? » Ce n'est pas seulement parce que Dieu l'a choisi, ni parce qu'il était pur. C'est aussi parce que Christ lui-même est Dieu. Si Jésus n'était qu'un homme, même parfait, son sang ne pourrait pas sauver. Je ne pourrais pas te dire de te confier en lui."
+     "sous_titre": "Le Père a dit oui"
     },
     {
-     "texte": "Mais Christ est « vrai Dieu né du vrai Dieu ». Le sang qu'il a versé était un sang divin. C'était le sang d'un homme, car il était homme comme nous. Mais sa divinité était si unie à son humanité que son sang en tirait toute sa puissance."
-    },
-    {
-     "texte": "Peux-tu imaginer la valeur du sang du Fils bien-aimé de Dieu ? Tu ne peux pas l'estimer, même à un millionième de son prix. Si tu as été lavé par ce sang, tu l'estimes beaucoup. Pourtant, tu ne l'estimes jamais assez. Les anges se sont étonnés que Dieu accepte de mourir. Et pour toujours, ce sera la merveille des merveilles : Dieu s'est fait homme pour mourir."
-    },
-    {
-     "texte": "Pense que Christ est le Créateur du monde. L'univers reposait sur ses épaules. Il n'est pas étonnant que sa mort ait le pouvoir de racheter, et que son sang nous purifie du péché."
-    },
-    {
-     "texte": "Approchez, saints et pécheurs. Rassemblez-vous autour de la croix. Voyez cet homme qui souffre, qui gémit, qui saigne et qui meurt. Cet homme est aussi « Dieu au-dessus de toutes choses, béni éternellement ». N'y a-t-il pas là une puissance pour sauver ?"
-    },
-    {
-     "texte": "Peux-tu imaginer un péché plus grand que la puissance de Dieu ? Y a-t-il un mal plus haut que les sommets du ciel ? Y a-t-il un péché plus profond que l'infini, ou plus large que Dieu ? Non. Jésus est Dieu. Il « peut sauver parfaitement ceux qui s'approchent de Dieu par lui ». Il est choisi par Dieu, sans tache et divin. Son sang te fait échapper à la colère de Dieu."
-    },
-    {
-     "verset": "He 7:25"
-    },
-    {
-     "sous_titre": "Un sang versé une fois pour toutes"
-    },
-    {
-     "texte": "Ce sang a été versé une seule fois, pour beaucoup de gens, afin de pardonner leurs péchés. L'agneau de la Pâque était tué chaque année. Mais Christ est venu pour faire disparaître le péché par son sacrifice. Une fois pour toutes, il a enlevé le péché en s'offrant lui-même."
-    },
-    {
-     "texte": "Le Juif devait offrir un agneau chaque matin et chaque soir. Le péché revenait sans cesse, et le sang de l'agneau ne pouvait pas l'enlever. L'agneau valait pour aujourd'hui. Mais que faire du péché de demain ? Il fallait une nouvelle victime."
-    },
-    {
-     "texte": "Notre plus grande joie, c'est que le sang de Jésus a été versé une seule fois. Il a dit : « Tout est accompli. » Il n'y a plus besoin du sang des taureaux et des boucs. Il n'y a plus besoin d'aucun autre sacrifice. Cet unique sacrifice « a rendu parfaits pour toujours ceux qui sont sanctifiés »."
-    },
-    {
-     "texte": "Pécheur qui trembles, reviens à la croix. Tes péchés sont lourds et nombreux. Mais Christ les a effacés par sa mort. Regarde à Jésus. Il n'a besoin de rien pour compléter son sang. Le chemin entre Dieu et l'homme est ouvert jusqu'au bout."
-    },
-    {
-     "texte": "Le vêtement qui couvre ta honte est complet. Il n'a besoin d'aucun de tes vieux chiffons. Le bain où tu seras lavé est plein jusqu'au bord. Il n'y manque rien. « Tout est accompli ! » Laisse ces mots résonner dans tes oreilles."
-    },
-    {
-     "texte": "Si Dieu t'a donné l'envie de croire en Jésus-Christ, rien ne peut t'empêcher d'être sauvé. C'est un Sauveur complet, plein de grâce pour un pécheur vide."
-    },
-    {
-     "verset": "He 10:14"
-    },
-    {
-     "sous_titre": "Un sang accepté par Dieu"
-    },
-    {
-     "texte": "J'ajoute une pensée avant de quitter ce premier point. Le sang de Jésus a été accepté par Dieu. Jésus est mort et il a été enterré. Mais ni le ciel ni la terre ne savaient si Dieu avait accepté ce prix. Il fallait le sceau de Dieu sur le grand document de notre salut."
-    },
-    {
-     "texte": "Ce sceau a été posé quand Dieu a envoyé un ange du ciel pour rouler la pierre. Jésus était dans la prison du tombeau, comme otage pour son peuple. Il devait y rester tant que Dieu n'avait pas signé la libération de tous les siens. Il n'a pas forcé sa prison. Il a plié le linge et l'a mis de côté. Il a posé les bandelettes à part. Il a attendu patiemment."
-    },
-    {
-     "texte": "Enfin, l'ange est descendu du ciel comme un éclair. Il a touché la pierre et l'a roulée. Jésus est sorti, ressuscité par la puissance de son Père. Alors le sceau a été posé sur notre rédemption. Le sang a été accepté, et le péché a été pardonné."
-    },
-    {
-     "texte": "Maintenant, mon âme, Dieu ne peut pas te rejeter si tu viens à lui en invoquant le sang de Christ. Je le dis avec respect : Dieu ne peut pas rejeter un pécheur qui invoque ce sang. Sinon, il se contredirait lui-même et il contredirait tout ce qu'il a fait. Il a accepté ce sang, et il l'acceptera toujours. Il ne reviendra jamais sur la résurrection."
-    },
-    {
-     "texte": "Tu vas à Dieu en invoquant seulement le sang de celui qui a été pendu au bois. Pour te rejeter, Dieu devrait cesser d'être Dieu. Il devrait aussi rejeter ce sang."
-    },
-    {
-     "texte": "Pourtant, je crains de ne pas t'avoir fait penser au sang de Christ. Alors, je t'en supplie, essaie un instant de voir Jésus sur la croix. Imagine la foule rassemblée autour de la petite colline du Calvaire. Lève les yeux. Vois les trois croix. Au milieu, regarde le front de Christ couronné d'épines."
-    },
-    {
-     "texte": "Vois-tu ses mains clouées au bois maudit ? Ces mains qui donnaient toujours des bénédictions. Vois-tu son cher visage, plus abîmé que celui de n'importe quel homme ? Le vois-tu quand sa tête tombe sur sa poitrine, dans les dernières douleurs de la mort ?"
-    },
-    {
-     "texte": "Souviens-toi, c'était un homme réel. C'était une vraie croix. Ne pense pas à une histoire inventée. Cet homme a vraiment existé, et il est mort comme je te le dis. Reste un instant et médite cette pensée. « Le sang de cet homme qui meurt dans la souffrance doit être ma rédemption. Si je veux être sauvé, je dois mettre toute ma confiance dans ce qu'il a souffert pour moi. Il a porté nos péchés dans son corps sur le bois. »"
-    },
-    {
-     "texte": "Si le Saint-Esprit t'aide, tu seras prêt pour la deuxième partie."
+     "texte": "Comment savoir si Dieu a accepté ce sacrifice ? Regarde le tombeau vide. En ressuscitant Jésus, le Père a montré que tout était payé."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Le sang seul sauve",
+   "titre": "Le sang seul",
    "references": [
-    "1 Corinthiens 3:11",
     "Actes 4:12",
+    "1 Corinthiens 3:11",
     "Ésaïe 64:5"
    ],
    "blocs": [
     {
-     "texte": "Deuxièmement, la puissance de ce sang. Dieu a dit : « Je verrai le sang, et je passerai par-dessus vous. »"
+     "sous_titre": "Rien d'autre sur la porte"
     },
     {
-     "sous_titre": "Rien d'autre ne peut sauver"
-    },
-    {
-     "texte": "Le sang de Christ a une puissance divine pour sauver. Rien d'autre ne peut sauver l'âme. Imagine un Israélite insensé. Il refuse l'ordre de Dieu. Il dit : « Je vais mettre autre chose sur les poteaux de ma porte. » Ou bien : « Je vais décorer le linteau avec de l'or et de l'argent. » Cet homme aurait péri. Rien ne pouvait sauver sa maison, sauf le sang."
-    },
-    {
-     "texte": "Souvenons-nous donc tous de ceci. « Personne ne peut poser un autre fondement que celui qui a été posé, Jésus-Christ. » Et aussi : « Il n'y a sous le ciel aucun autre nom donné aux hommes. Il n'y en a pas d'autre par lequel nous devions être sauvés. »"
-    },
-    {
-     "texte": "Mes œuvres ne peuvent pas me sauver. Mes prières non plus, ni mes larmes. Seul le sang a le pouvoir de racheter. Les cérémonies de l'Église, même bien suivies, ne me sauvent pas. Rien d'autre que ton sang, ô Jésus, ne peut m'enlever la culpabilité du péché."
-    },
-    {
-     "texte": "Même si je donnais des fleuves d'huile, ou dix mille bêtes bien grasses, ce serait inutile. Même si je donnais mon premier enfant pour mon péché, cela ne servirait à rien. Rien d'autre que le sang de Jésus n'a le moindre pouvoir pour sauver."
+     "texte": "Pense à cette nuit en Égypte. Une famille aurait pu mettre de l'or sur sa porte. L'or est beau, mais il n'aurait protégé personne. Dieu avait demandé le sang."
     },
     {
      "verset": "Ac 4:12"
     },
     {
-     "texte": "Certains d'entre vous se confient dans leur baptême d'enfant, leur confirmation ou leur communion. Vous vous appuyez sur un mensonge. Rien d'autre que le sang de Jésus ne peut sauver. Peu importe que la cérémonie soit juste ou biblique. Si vous vous y appuyez, tout cela ne vaut rien."
-    },
-    {
-     "texte": "Que Dieu me garde de dire un mot contre les cérémonies ou contre les choses saintes. Mais gardez-les à leur place. Si vous en faites le fondement de votre salut, elles sont plus légères qu'une ombre. Quand vous en aurez le plus besoin, elles n'auront aucune force."
-    },
-    {
-     "texte": "Je le répète : il n'y a pas le moindre atome de pouvoir de salut ailleurs. Il n'est que dans le sang de Jésus. Tout le reste est un refuge de mensonge. Jésus est le rocher. Son œuvre est parfaite. Tout autre appui n'est qu'un rêve éveillé. Il sera emporté le jour où Dieu viendra éprouver notre travail. LE SANG se dresse seul, comme l'unique rocher de notre salut."
+     "texte": "Tes bonnes actions ne peuvent pas te sauver. Tes larmes ne le peuvent pas non plus. Ton baptême et ta place à l'église ne le peuvent pas non plus. Ces choses ont leur importance. Mais elles ne sont pas ton Sauveur."
     },
     {
      "verset": "1 Co 3:11"
     },
     {
-     "sous_titre": "Le sang doit sauver seul"
+     "sous_titre": "Rien à ajouter"
     },
     {
-     "texte": "Ce sang est la seule chose qui sauve. Mais il doit aussi sauver seul. Si tu ajoutes quoi que ce soit au sang de Christ, tu es perdu. Si tu te confies en autre chose avec lui, tu péris."
-    },
-    {
-     "texte": "Quelqu'un dira : « C'est vrai, la cérémonie ne peut pas me sauver. Mais je me confierai en elle, et en Christ aussi. » Alors tu es perdu. Christ est jaloux de son honneur. Tout ce que tu ajoutes à lui, même bon, devient une chose maudite, juste parce que tu l'ajoutes."
-    },
-    {
-     "texte": "Que voudrais-tu ajouter à Christ ? Tes bonnes œuvres ? Veux-tu atteler un reptile avec un ange ? Veux-tu tirer le char du salut à côté de Christ ? Que valent tes bonnes œuvres ? Toute ta justice est « comme un vêtement souillé ». Un vêtement sale peut-il s'ajouter à la justice pure de Christ ? Non, il ne le faut pas, et cela ne sera pas."
-    },
-    {
-     "texte": "Appuie-toi sur Jésus seul, et tu ne peux pas périr. Si tu t'appuies sur autre chose avec lui, tu es aussi perdu que si tu t'appuyais sur tes péchés. Jésus seul, Jésus seul, Jésus seul : voilà le rocher de notre salut."
+     "texte": "On dit parfois : « Je compte sur Jésus, et aussi un peu sur moi. » Spurgeon répond avec force : c'est Jésus seul. Si tu ajoutes tes mérites à ce qu'il a fait, tu dis que son œuvre ne suffit pas."
     },
     {
      "verset": "Es 64:5"
     },
     {
-     "sous_titre": "Les pièges de la propre justice"
+     "sous_titre": "Quatre pièges"
     },
     {
-     "texte": "Arrêtons-nous ici pour combattre les formes que prend notre propre justice. Quelqu'un dit : « Je pourrais me confier en Christ si je sentais mieux mes péchés. » Mon ami, cette erreur te fait perdre. Ta repentance et ta tristesse pour le péché doivent-elles être un demi-sauveur ?"
+     "texte": "Spurgeon connaît bien notre cœur. Il montre quatre pièges."
     },
     {
-     "texte": "Pécheur, c'est le sang qui doit te sauver, pas tes larmes. C'est la mort de Christ, pas ta repentance. Tu es appelé à te confier en Christ. Ne te confie pas en tes sentiments, ni en ta peine pour le péché. Beaucoup ont vécu dans une grande détresse. Ils regardaient plus à leur repentance qu'à l'obéissance de Christ."
+     "texte": "Premier piège : « Je ne regrette pas assez mes péchés. » Oui, il faut se détourner du mal. Mais ce ne sont pas tes larmes qui te sauvent. C'est la mort de Jésus."
     },
     {
-     "texte": "Un chant dit : « Même si tes larmes coulaient toujours, même si ton zèle ne s'arrêtait jamais, rien ne pourrait effacer le péché. Christ doit sauver, et Christ seul. »"
+     "texte": "Deuxième piège : « Je n'aime pas assez Jésus. » Dieu n'a pas dit : « Je verrai la force de votre amour. » Il a dit : « je verrai le sang »."
     },
     {
-     "texte": "Un autre dit : « Je sens que je n'estime pas le sang de Christ comme je le devrais. Alors j'ai peur de croire. » Mon ami, c'est la même erreur, mais plus cachée. Dieu ne dit pas : « Quand je verrai combien vous estimez le sang. » Il dit : « Quand je verrai le sang. » Ce n'est pas ton estime pour ce sang qui te sauve. C'est le sang lui-même. Ce sang précieux doit rester seul."
+     "texte": "Troisième piège : « Ma foi est trop petite. » Ta foi n'est pas ton Sauveur. Elle est seulement la main qui s'accroche à lui. Même une main qui tremble peut tenir une corde solide."
     },
     {
-     "texte": "Un autre dit : « Si j'avais plus de foi, j'aurais de l'espérance. » C'est encore une erreur très dangereuse. Tu n'es pas sauvé par la force de ta foi. Tu es sauvé par la puissance du sang de Christ. Ce n'est pas ta foi qui te sauve, c'est la mort de Christ."
+     "texte": "Quatrième piège : « Je ne ressens rien. » Tes sentiments montent et descendent. Ce que Jésus a fait ne change pas."
     },
     {
-     "texte": "Je te demande de croire. Mais ne regarde pas à ta foi comme au fondement de ton salut. Personne n'ira au ciel en se confiant en sa propre foi. Autant se confier en ses bonnes œuvres. Ta foi doit regarder à Christ, pas à elle-même. La terre est suspendue sur le vide. Mais la foi ne peut pas être suspendue à elle-même. Elle doit être suspendue à Christ."
-    },
-    {
-     "texte": "Parfois, quand ma foi est forte, je tombe dans ce piège. La joie remplit mon cœur. Puis, tout à coup, elle s'en va. Je cherche pourquoi. Je découvre que la joie était venue parce que je pensais à Christ. Mais quand j'ai commencé à penser à ma joie, elle s'est enfuie."
-    },
-    {
-     "texte": "Ne pense pas à ta foi, pense à Christ. La foi grandit quand on médite sur Christ. Tourne donc les yeux, non vers ta foi, mais vers Jésus. Ce n'est pas ta prise sur Christ qui te sauve. C'est sa prise sur toi. Ce n'est pas la force de ta foi. C'est la puissance de son sang, que l'Esprit applique à ta vie."
-    },
-    {
-     "texte": "Je ne sais pas suivre Satan dans tous ses détours au fond du cœur humain. Mais je sais qu'il essaie toujours de cacher cette grande vérité : le sang seul a le pouvoir de sauver."
-    },
-    {
-     "texte": "Un autre dit : « Si j'avais fait telle ou telle expérience, alors je pourrais me confier. » Ami, ce n'est pas ton expérience qui sauve, c'est le sang. Dieu n'a pas dit : « Quand je verrai ton expérience. » Il a dit : « Quand je verrai le sang. »"
-    },
-    {
-     "texte": "Un autre dit : « Si j'avais telle ou telle qualité, je pourrais espérer. » Mais Dieu n'a pas dit : « Quand je verrai tes qualités. » Il a dit : « Quand je verrai le sang. » Cherche la grâce. Reçois autant de foi, d'amour et d'espérance que tu peux. Mais ne les mets jamais à la place du sang de Christ."
-    },
-    {
-     "texte": "Le seul pilier de ton espérance doit être la croix. Tout ce que tu mets pour soutenir la croix de Christ déplaît à Dieu. Cela perd toute valeur, parce que c'est un antichrist. Le sang de Christ sauve donc seul. Si tu y ajoutes quoi que ce soit, il ne sauve pas."
+     "texte": "Spurgeon raconte ce qui lui arrivait à lui-même. Il pensait à Jésus, et il était plein de joie. Puis il se mettait à penser à sa joie, et elle s'en allait. Alors, regarde Jésus, et ne te regarde pas toi-même."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Un sang qui suffit et qui sauve",
+   "titre": "Le sang suffit",
    "references": [
     "1 Jean 1:7",
     "Jean 10:28",
@@ -249,172 +135,91 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Il suffit pour tout péché"
-    },
-    {
-     "texte": "Le sang de Christ suffit pour tout. Il n'y a aucun cas où il ne puisse répondre. Il n'y a aucun péché qu'il ne puisse laver. Aucune foule de péchés n'est trop grande pour lui. Aucune culpabilité n'est trop lourde pour qu'il l'enlève."
-    },
-    {
-     "texte": "Tu es peut-être teint deux fois en rouge écarlate. Tu as peut-être trempé soixante-dix ans dans tes péchés. Le sang de Christ peut enlever la tache. Tu l'as peut-être insulté presque à chaque souffle. Tu l'as peut-être rejeté chaque fois que tu as entendu son nom. Tu n'as pas respecté son jour de repos. Tu as nié qu'il existe, ou douté qu'il soit Dieu. Tu as persécuté ses serviteurs. Tu as foulé aux pieds son sang. Le sang peut laver tout cela."
-    },
-    {
-     "texte": "Tu as peut-être commis des impuretés sans nombre. Le meurtre a peut-être sali tes mains. Mais cette source remplie de sang peut laver toutes les taches. Le sang de Jésus-Christ nous purifie de tout péché."
+     "sous_titre": "Pour tous les péchés"
     },
     {
      "verset": "1 Jn 1:7"
     },
     {
-     "texte": "Aucun homme n'est trop mauvais pour ce sang. Même celui qui ressemble à un démon, ce sang peut le laver. L'enfer a peut-être voulu faire un modèle du mal. Il a entassé péché sur péché, jusqu'à créer un monstre que les hommes détestent. Mais le sang de Christ peut changer ce monstre."
+     "texte": "La Bible dit « tout péché ». Tu as peut-être menti, volé, trompé ou fait couler le sang. Tu as peut-être insulté Dieu pendant des années. Le sang de Jésus peut te laver. Viens comme tu es, et il te changera."
     },
     {
-     "texte": "Ce sang peut chasser les sept démons de Marie de Magdala. Il peut calmer la folie d'un possédé. Il peut guérir la pire lèpre et la blessure de l'infirme. Il peut même rendre un membre perdu. Il n'y a aucune maladie de l'âme que le grand Médecin ne puisse guérir. C'est le remède pour tous les maux. Aucun cas ne dépasse sa force, aussi noir et honteux soit-il. Ce sang suffit pour tout !"
+     "sous_titre": "Avec certitude"
     },
     {
-     "sous_titre": "Il sauve avec certitude"
-    },
-    {
-     "texte": "Allons plus loin. Le sang de Christ sauve à coup sûr. Beaucoup disent : « J'espère être sauvé par le sang de Christ. » Peut-être que quelqu'un ici, qui croit en Christ, dit : « J'espère qu'il me sauvera. » Mon ami, c'est une offense à l'honneur de Dieu."
-    },
-    {
-     "texte": "Quand un homme te fait une promesse, tu dis parfois : « J'espère qu'il la tiendra. » Cela montre que tu as un petit doute sur sa fidélité. Moi, je n'espère pas que le sang de Christ lavera mon péché. Je sais que je suis lavé par son sang. La vraie foi ne dit pas : « J'espère. » Elle dit : « Je sais que ce sang purifie. Dès qu'il a touché ma conscience, il m'a purifié. Il me purifie encore. »"
-    },
-    {
-     "texte": "L'Israélite fidèle ne rentrait pas chez lui en disant : « J'espère que l'ange destructeur passera à côté de moi. » Il disait : « Je sais qu'il passera. Dieu ne peut pas me frapper. La marque du sang est là. Je suis en sécurité, sans aucun doute. Je ne risque pas de périr. Je suis sauvé, je dois être sauvé. »"
-    },
-    {
-     "texte": "Je t'annonce donc ce matin un Évangile certain. « Quiconque croit au Seigneur Jésus-Christ ne périra point, mais il aura la vie éternelle. » Jésus a dit : « Je donne la vie éternelle à mes brebis. Elles ne périront jamais, et personne ne les ravira de ma main. »"
-    },
-    {
-     "texte": "Pécheur, je n'ai aucun doute. Christ te sauvera si tu te confies en son sang. Je sais qu'il le fera. Je suis sûr que son sang peut sauver. Je te supplie, au nom de Christ, de le croire aussi. Ce sang purifie à coup sûr. Non seulement il peut purifier, mais il doit purifier. L'Écriture dit : « par lequel nous devons être sauvés »."
-    },
-    {
-     "texte": "Si ce sang est sur nous, nous devons être sauvés. Sinon, il faudrait croire en un Dieu infidèle et sans bonté. Ce serait un Dieu qui aurait perdu tout ce qui est divin."
+     "texte": "Le père de famille, en Égypte, ne devait pas se dire : « J'espère que Dieu tiendra parole. » Dieu avait promis. La marque était sur la porte."
     },
     {
      "verset": "Jn 10:28"
     },
     {
-     "sous_titre": "Il sauve complètement"
+     "texte": "Ne dis donc pas : « Jésus me sauvera peut-être. » S'il est ton Sauveur, crois sa promesse."
     },
     {
-     "texte": "Celui qui a ce sang sur lui est complètement sauvé. L'ange destructeur n'a pas touché un seul cheveu d'un Israélite. Ils étaient entièrement sauvés. De même, celui qui croit au sang est sauvé de tout."
-    },
-    {
-     "texte": "J'aime l'ancienne traduction de ce passage de Romains. Un martyr fut un jour appelé devant l'évêque Bonner. Il dit sa foi en Christ. Bonner lui répondit : « Tu es un hérétique, et tu seras damné. » Le martyr répondit avec l'ancienne version. « Il n'y a donc maintenant aucune damnation pour ceux qui croient en Jésus-Christ. »"
-    },
-    {
-     "texte": "Quelle douce pensée ! Il n'y a aucune damnation pour celui qui a sur lui le sang de Christ. Dieu ne peut en aucune façon le condamner. C'est impossible. Cela n'existe pas. Il n'y a aucune condamnation pour celui qui est en Jésus-Christ."
-    },
-    {
-     "texte": "Quand le sang est sur le linteau et sur les poteaux, il n'y a plus de destruction. Il y a un ange destructeur pour l'Égypte, mais pas pour Israël. Il y a un enfer pour les méchants, mais pas pour les justes. S'il n'y en a pas pour eux, ils ne peuvent pas y être mis. S'il n'y a pas de condamnation, ils ne peuvent pas la subir."
-    },
-    {
-     "texte": "Christ sauve complètement. Chaque péché est lavé. Chaque bénédiction est assurée. La perfection est préparée. Et la gloire éternelle en est le résultat certain."
+     "sous_titre": "Entièrement"
     },
     {
      "verset": "Rm 8:1"
     },
     {
-     "texte": "Je crois m'être assez arrêté sur la puissance de ce sang. Mais aucune langue d'ange ne pourra jamais dire sa valeur. Je dois rentrer chez moi et pleurer, parce que je suis incapable de raconter cette histoire. Pourtant, j'ai essayé de la raconter simplement, pour que tous comprennent. Je prie donc le Saint-Esprit de conduire certains d'entre vous à mettre leur confiance dans le sang de Jésus-Christ. Que ce soit simplement, entièrement, totalement."
+     "texte": "Paul écrit : « aucune condamnation ». Il n'en reste pas une petite partie à payer. Celui qui est en Jésus est entièrement pardonné."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Quand je verrai le sang",
+   "titre": "C'est Dieu qui regarde",
    "references": [
     "Hébreux 9:24"
    ],
    "blocs": [
     {
-     "texte": "Voici maintenant la troisième partie, que je dois faire très courte : la seule condition. Quelqu'un dira : « Quoi ! Tu prêches un salut avec condition ? » Oui, et voici la seule condition : « Je verrai le sang, et je passerai par-dessus vous. » Quelle condition bénie !"
+     "texte": "Voici le plus beau point du message. La famille était à l'intérieur de la maison. Le sang était dehors, sur la porte. Elle ne le voyait donc pas. Mais Dieu le voyait."
     },
     {
-     "texte": "Dieu ne dit pas : « Quand vous verrez le sang. » Il dit : « Quand je le verrai. » Les yeux de ta foi sont peut-être si faibles que tu ne vois pas le sang de Christ. Mais les yeux de Dieu ne sont pas faibles. Il peut le voir, et il doit le voir. Car Christ présente toujours son sang devant son Père, dans le ciel."
+     "texte": "Dieu n'a pas dit : « Quand vous verrez le sang. » Il a dit : « je verrai le sang »."
     },
     {
-     "texte": "L'Israélite ne pouvait pas voir le sang. Il était à l'intérieur de sa maison. Il ne voyait pas ce qu'il y avait sur le linteau et sur les poteaux. Mais Dieu le voyait. Voilà la seule condition du salut du pécheur : que Dieu voie le sang. Il ne faut pas que tu le voies toi-même."
+     "verset": "Hé 9:24"
     },
     {
-     "verset": "He 9:24"
+     "texte": "Certains jours, ta foi est faible. Tu ne sens rien, et tu ne vois rien. Mais Jésus est devant le Père, pour toi. Dieu voit toujours ce que son Fils a fait."
     },
     {
-     "texte": "Oh, comme il est en sécurité, celui qui se confie dans le Seigneur Jésus-Christ ! Ce n'est pas sa foi qui est la condition. Ce n'est pas non plus son assurance. C'est un simple fait : le Calvaire est toujours devant les yeux de Dieu. Il est présent dans un Sauveur ressuscité et monté au ciel. « Je verrai le sang, et je passerai par-dessus vous. »"
-    },
-    {
-     "texte": "Mets-toi à genoux, toi qui doutes. Fais cette prière : « Seigneur, aie pitié de moi à cause du sang. Je ne peux pas le voir comme je le voudrais. Mais toi, tu le vois. Tu as dit : Je verrai le sang, et je passerai par-dessus vous. Seigneur, tu le vois aujourd'hui. Passe par-dessus mon péché et pardonne-moi, seulement à cause de ce sang précieux. »"
+     "texte": "Si tu doutes ce soir, prie ainsi : « Seigneur, je ne vois pas clair. Mais toi, tu vois ce que Jésus a fait pour moi. Pardonne-moi à cause de lui. »"
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "Ce que tu dois retenir",
+   "titre": "Ce que tu gardes",
    "references": [
     "Actes 16:31"
    ],
    "blocs": [
     {
-     "sous_titre": "Pour le chrétien"
+     "sous_titre": "Si tu es déjà chrétien"
     },
     {
-     "texte": "Et maintenant, quelle est la leçon ? Voici d'abord la leçon pour le chrétien. Chrétien, souviens-toi toujours que rien d'autre que le sang de Christ ne peut te sauver. Je me prêche à moi-même ce que je te prêche."
+     "texte": "Regarde la croix chaque jour, et pas seulement le jour où tu as cru. Sers Dieu, prie, grandis. Mais ne mets jamais ces choses à la place de Jésus."
     },
     {
-     "texte": "Cela m'arrive souvent. Je prie pour que le Saint-Esprit chasse de mon cœur une mauvaise passion. Peu après, je suis plein de doutes et de craintes. Je cherche pourquoi. Je découvre que j'ai regardé à l'œuvre de l'Esprit. Je l'ai mise à la place de l'œuvre de Christ."
+     "texte": "Spurgeon prend une image. Un mari offre des bijoux à sa femme. Elle aime tellement les bijoux qu'elle oublie son mari. La joie et la paix sont des cadeaux de Jésus. N'oublie pas celui qui les donne."
     },
     {
-     "texte": "C'est un péché de mettre ses propres œuvres à la place de celles de Christ. C'est aussi un péché d'y mettre l'œuvre du Saint-Esprit. Tu ne dois jamais faire de l'Esprit de Dieu un antichrist. C'est pourtant ce que tu fais, quand tu prends l'œuvre de l'Esprit comme fondement de ta foi."
+     "sous_titre": "Si tu n'as pas encore cru"
     },
     {
-     "texte": "Tu entends souvent des chrétiens dire : « Je ne peux pas croire en Christ aujourd'hui comme hier. Hier, je ressentais de si douces joies. » Qu'est-ce que c'est, sinon mettre ses états d'âme et ses sentiments à la place de Christ ?"
-    },
-    {
-     "texte": "Souviens-toi que le sang de Christ ne te sauve pas davantage quand tu es de bonne humeur. Il ne te sauve pas moins quand tu es de mauvaise humeur. Le sang de Christ doit être ta confiance, que tu sois plein de joie ou plein de doute. Ton bonheur est en danger quand tu mets tes bons sentiments à la place du sang de Christ."
-    },
-    {
-     "texte": "Frères, si nous gardions toujours les yeux fixés sur la croix, nous serions toujours heureux. Mais quand nous recevons un peu de paix et de joie, nous les apprécions trop. Nous oublions la source d'où elles viennent."
-    },
-    {
-     "texte": "M. Brooks a dit ceci. Un mari qui aime sa femme lui offre souvent des bijoux et des bagues. Mais imagine qu'elle pense tellement à ses bijoux qu'elle oublie son mari. Alors un mari qui l'aime devrait les lui reprendre. Ainsi, elle fixerait toute son affection sur lui."
-    },
-    {
-     "texte": "Il en est de même pour nous. Jésus nous donne les bijoux de la foi et de l'amour. Nous commençons à nous y appuyer. Alors il nous les reprend, pour que nous revenions à lui comme des pécheurs sans ressource. Il veut que nous mettions notre confiance en Christ."
-    },
-    {
-     "texte": "Je répète souvent ces deux lignes d'un chant. « Je n'apporte rien dans mes mains ; je m'attache simplement à ta croix. » Je crois que l'esprit d'un chrétien devrait toujours être celui-là, de sa première heure à sa dernière. Voilà la leçon pour le croyant."
-    },
-    {
-     "sous_titre": "Pour le pécheur"
-    },
-    {
-     "texte": "Encore une minute. Il y a aussi une leçon pour le pécheur. Pauvre pécheur, tu trembles, tu te sens coupable et tu te condamnes toi-même. J'ai une parole du Seigneur pour toi. « Le sang de Jésus-Christ nous purifie de tout péché. » Ce « nous », c'est toi et moi."
-    },
-    {
-     "texte": "Ce « nous » t'inclut, si tu sens maintenant que tu as besoin d'un Sauveur. Ce sang peut te sauver. Tu es appelé seulement à te confier en lui, et tu seras sauvé. Mais je t'entends dire : « Vous dites : si je sens mon besoin. Moi, je sens que je ne sens rien. Je voudrais seulement sentir assez mon besoin. »"
-    },
-    {
-     "texte": "Alors n'apporte pas tes sentiments. Confie-toi seulement dans le sang. Si tu peux t'appuyer simplement sur le sang de Christ, tu seras sauvé, que tu sentes quelque chose ou non. Ce sang peut sauver."
-    },
-    {
-     "texte": "Tu demandes : « Comment serai-je sauvé ? Que dois-je faire ? » Il n'y a rien que tu puisses faire. Tu dois arrêter de vouloir faire quelque chose pour être sauvé. Tu dois renoncer à tout ce que tu fais. D'abord, tu reçois Christ. Ensuite, tu pourras faire autant que tu voudras. Mais ne te confie jamais en tes œuvres."
-    },
-    {
-     "texte": "Ta tâche maintenant, c'est de lever ton cœur dans cette prière : « Seigneur, tu m'as montré qui je suis. Montre-moi qui est mon Sauveur. » Vois le Sauveur cloué sur la croix. Tourne les yeux vers lui. Dis : « Seigneur, je me confie en toi. Je n'ai rien d'autre en quoi me confier. Je m'appuie sur toi. Que je coule ou que je nage, mon Sauveur, je me confie en toi. »"
-    },
-    {
-     "texte": "Pécheur, dès que tu mets ta confiance en Christ, tu es aussi en sécurité qu'un apôtre ou un prophète. Ni la mort ni l'enfer ne peuvent faire mourir celui dont la confiance est au pied de la croix."
-    },
-    {
-     "texte": "« Crois au Seigneur Jésus, et tu seras sauvé. » Jésus a dit : « Celui qui croira et sera baptisé sera sauvé. Celui qui ne croira pas sera condamné. » Celui qui croit sera sauvé, même si ses péchés sont très nombreux. Celui qui ne croit pas sera condamné. Peu importe que ses péchés soient peu nombreux, ou qu'il ait beaucoup de vertus."
-    },
-    {
-     "texte": "Confie-toi maintenant en Jésus ! Pécheur, confie-toi en Jésus seul."
+     "texte": "Ne cherche pas d'abord à devenir meilleur. Tu ne pourras jamais payer ta dette. Jésus l'a payée. Tourne-toi vers lui, et fais-lui confiance."
     },
     {
      "verset": "Ac 16:31"
     },
     {
-     "texte": "Voici pour finir un chant. « Tout le sang des bêtes tuées sur les autels juifs ne donnait pas la paix à une conscience coupable. Il ne pouvait pas laver la tache. Mais Christ, l'Agneau du ciel, enlève tous nos péchés. Son sacrifice est plus noble, et son sang plus précieux que les leurs. »"
+     "texte": "Dis-lui maintenant : « Seigneur Jésus, je n'ai rien à t'offrir. Je compte sur toi seul. Sauve-moi, et conduis ma vie. Amen. »"
+    },
+    {
+     "texte": "La marque est sur la porte. Dieu la voit. Tu peux te reposer."
     }
    ]
   }
@@ -438,9 +243,10 @@
  "autorisation": "domaine_public",
  "date_ajout": "2026-11-14",
  "relu": false,
- "traduction": "Traduction française intégrale réalisée pour Yeshaya (avec l'aide d'une IA), à relire. Les citations bibliques sont données dans la version Louis Segond 1910.",
+ "traduction": "Enseignement de Charles Spurgeon raconté en français simple et raccourci par Yeshaya, avec l'aide d'une IA, à relire. Ce ne sont pas ses mots exacts. Les versets viennent de la Bible Louis Segond 1910.",
  "prieres_liees": [
   "theme:priere-sang-de-jesus",
   "theme:priere-moment-de-repentance"
- ]
+ ],
+ "adapte": true
 }
