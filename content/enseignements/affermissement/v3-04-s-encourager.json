@@ -1,643 +1,365 @@
 {
  "id": "disciple-v3-04-s-encourager",
- "titre": "S'encourager les uns les autres",
+ "titre": "L'homme qui n'avait pas peur de Saul",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Quatrième leçon du volume 3 : une parole peut relever ou détruire. Barnabas, le fils d'encouragement, et comment devenir quelqu'un dont la présence fortifie les autres.",
- "decision": "J'encourage aujourd'hui une personne par une parole qui la relève.",
+ "resume": "À Jérusalem, tout le monde fuit l'ancien persécuteur. Un seul homme lui tend la main. Une parole, une visite, une seconde chance peuvent changer une vie.",
+ "decision": "Aujourd'hui, avant la nuit, je dis à une personne le bien précis que j'ai vu en elle.",
  "image": "/assets/famille-quotidien/mentorat-jeune.webp",
  "verset_de_base": "1 Th 5:11",
- "lecture_minutes": 34,
+ "lecture_minutes": 17,
  "objectifs": [
-  "Comprendre la puissance des paroles.",
-  "Apprendre de l'exemple de Barnabas.",
-  "Pratiquer l'encouragement chaque jour."
+  "Mesurer la force d'une parole.",
+  "Donner une seconde chance, comme Barnabas.",
+  "Consoler sans blesser.",
+  "Tenir debout quand personne ne vient."
  ],
- "introduction": "Beaucoup de chrétiens sont fatigués. Ils portent des épreuves que personne ne voit. Ils viennent à l'église avec le sourire et repartent avec la même lourdeur. Parfois, une seule phrase d'un frère au bon moment peut tout changer : « Je pense à toi. » « Je vois que Dieu travaille en toi. » « Ne lâche pas. »\n\nPaul écrit aux Thessaloniciens : c'est pourquoi exhortez-vous réciproquement, et édifiez-vous les uns les autres, comme en réalité vous le faites (1 Thessaloniciens 5:11). Le mot traduit par exhorter veut aussi dire encourager, consoler, se tenir à côté.",
+ "introduction": "À Jérusalem, les croyants se passent le mot : Saul est en ville. Il dit qu'il croit en Jésus.\n\nPersonne ne le croit. Il y a peu de temps, cet homme entrait dans les maisons. Il traînait des hommes et des femmes en prison. S'il jouait la comédie pour avoir des noms ?\n\nSaul essaie de se joindre à eux. « Tous le craignaient » (Actes 9:26). Il est seul, au milieu de ses anciens ennemis, devant une porte fermée.\n\nAlors un homme s'avance. Il s'appelle Barnabas. Il prend Saul avec lui, et il l'amène aux apôtres. Il raconte ce que Jésus a fait pour lui. La porte s'ouvre.\n\nCe Saul, nous l'appelons aujourd'hui Paul. Ses lettres remplissent une grande partie du Nouveau Testament. Barnabas, lui, n'a pas laissé une seule lettre signée de son nom. Mais sans doute que tu connais quelqu'un qui attend devant une porte. Et si c'était à toi d'avancer ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "La puissance des paroles",
+   "titre": "Un surnom comme une médaille",
    "references": [
-    "Pr 18:21",
-    "Pr 12:25",
-    "Ep 4:29"
+    "Actes 4:36-37"
    ],
    "blocs": [
     {
-     "sous_titre": "La mort et la vie"
-    },
-    {
-     "texte": "La mort et la vie sont au pouvoir de la langue. Tes paroles peuvent construire ou démolir. Combien d'enfants ont été détruits par un parent qui répétait : tu ne feras jamais rien de bon ? Combien de chrétiens ont abandonné l'église après une parole méchante ?"
-    },
-    {
-     "verset": "Pr 18:21"
-    },
-    {
-     "sous_titre": "Une bonne parole réjouit"
-    },
-    {
-     "texte": "L'inquiétude dans le cœur de l'homme l'abat, mais une bonne parole le réjouit. Ne sous-estime jamais une bonne parole."
-    },
-    {
-     "verset": "Pr 12:25"
-    },
-    {
-     "sous_titre": "Ce qui édifie"
-    },
-    {
-     "texte": "Qu'il ne sorte de votre bouche aucune parole mauvaise, mais, s'il y a lieu, quelque bonne parole, qui serve à l'édification et communique une grâce à ceux qui l'entendent. Avant de parler, demande-toi : est-ce que ce que je vais dire va construire cette personne ?"
-    },
-    {
-     "verset": "Ep 4:29"
-    }
-   ]
-  },
-  {
-   "numero": "2",
-   "titre": "Barnabas, le fils d'encouragement",
-   "references": [
-    "Ac 4:36-37",
-    "Ac 9:26-27",
-    "Ac 15:37-39",
-    "2 Tm 4:11"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Son surnom"
-    },
-    {
-     "texte": "Joseph, un lévite de Chypre, a été surnommé par les apôtres Barnabas, ce qui signifie fils d'exhortation, ou fils d'encouragement. Il a vendu un champ et en a apporté le prix aux apôtres. Son encouragement commençait par sa générosité."
+     "texte": "Barnabas n'était pas son vrai prénom. Il s'appelait Joseph. Ce sont les apôtres qui l'ont surnommé ainsi."
     },
     {
      "verset": "Ac 4:36-37"
     },
     {
-     "sous_titre": "Il a cru en Paul"
+     "texte": "« Fils d'exhortation » : celui qui donne du courage. Les gens ont remarqué quelque chose. Quand Joseph passait, on se tenait plus droit. Alors ils ont changé son nom."
     },
     {
-     "texte": "Quand Saul, l'ancien persécuteur, est arrivé à Jérusalem, tous avaient peur de lui. Barnabas l'a pris avec lui et l'a présenté aux apôtres. Sans Barnabas, peut-être que Paul serait resté seul et suspect."
+     "texte": "La première fois que la Bible parle de lui, il ne fait pas un discours. Il vend un champ, et il apporte l'argent. Encourager, c'est parfois payer une facture en silence."
     },
     {
-     "verset": "Ac 9:26-27"
-    },
-    {
-     "sous_titre": "Il a donné une seconde chance à Marc"
-    },
-    {
-     "texte": "Jean-Marc avait abandonné l'équipe missionnaire. Paul ne voulait plus de lui. Barnabas l'a pris et l'a formé. Des années plus tard, Paul écrit : prends Marc, car il m'est utile pour le ministère. L'encouragement de Barnabas a sauvé un serviteur de Dieu, celui qui a écrit l'Évangile selon Marc."
-    },
-    {
-     "verset": "2 Tm 4:11"
+     "texte": "Si tes amis devaient te donner un surnom d'après ce que tu leur fais, quel serait-il ?"
     }
-   ]
+   ],
+   "image": "/assets/personnages/homme-biblique-joyeux.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Une phrase peut durer trente ans",
+   "references": [
+    "Proverbes 18:21"
+   ],
+   "blocs": [
+    {
+     "texte": "Beaucoup d'adultes se souviennent encore d'une phrase entendue à huit ans. « Tu ne feras jamais rien de bon. » Celui qui l'a dite l'a oubliée le soir même."
+    },
+    {
+     "verset": "Pr 18:21"
+    },
+    {
+     "texte": "Une parole n'est pas un simple bruit. Elle entre, et elle travaille. L'inverse est vrai aussi. « Tu expliques bien. » « Je suis fier de toi. » On garde ces phrases longtemps, comme un billet plié au fond d'une poche."
+    },
+    {
+     "texte": "Paul demande que nos paroles servent « à l'édification » (Éphésiens 4:29). Édifier veut dire construire. Ce soir, repense à tes phrases de la journée. Combien ont construit ? Combien ont cassé ? Il n'est pas trop tard pour rappeler quelqu'un."
+    }
+   ],
+   "image": "/assets/famille-quotidien/mere-et-enfants.webp"
   },
   {
    "numero": "3",
-   "titre": "Comment encourager",
+   "titre": "Il est allé le chercher",
    "references": [
-    "He 3:13",
-    "Ph 1:3-6",
-    "Rm 1:11-12"
+    "Actes 11:25-26"
    ],
    "blocs": [
     {
-     "sous_titre": "Chaque jour"
+     "texte": "Après Jérusalem, Saul est parti à Tarse, sa ville. On n'entend plus parler de lui pendant des années."
     },
     {
-     "texte": "Exhortez-vous les uns les autres chaque jour, aussi longtemps qu'on peut dire : aujourd'hui, afin qu'aucun de vous ne s'endurcisse par la séduction du péché. L'encouragement protège contre l'endurcissement. Un message, un appel, une visite : chaque jour compte."
+     "texte": "Pendant ce temps, à Antioche, beaucoup de gens se tournent vers Jésus. Barnabas y travaille, et il y a trop à faire. Il pourrait garder la première place. Il pense à Saul."
     },
     {
-     "verset": "He 3:13"
+     "verset": "Ac 11:25-26"
     },
     {
-     "sous_titre": "Dire le bien qu'on voit"
+     "texte": "Il a fait un long voyage pour chercher un homme que l'on avait oublié. Pendant un an, ils ont enseigné ensemble. Plus tard, on parlera davantage de Paul que de Barnabas. Et Barnabas continuera."
     },
     {
-     "texte": "Paul commence presque toutes ses lettres en disant ce qu'il apprécie chez ses lecteurs : je rends grâces à mon Dieu de tout le souvenir que je garde de vous. Dis aux gens ce que Dieu fait en eux. Remercie le pasteur, le musicien, la sœur qui nettoie, le frère qui accueille."
-    },
-    {
-     "verset": "Ph 1:3-6"
-    },
-    {
-     "sous_titre": "Un encouragement mutuel"
-    },
-    {
-     "texte": "Paul voulait voir les Romains afin d'être encouragé avec eux par la foi qui leur est commune, à eux et à lui. Même l'apôtre avait besoin d'être encouragé."
-    },
-    {
-     "verset": "Rm 1:11-12"
+     "texte": "Encourager, c'est voir ce que quelqu'un peut devenir, et lui laisser de la place. Qui pourrais-tu inviter à servir avec toi, même s'il finit par faire mieux que toi ?"
     }
-   ]
+   ],
+   "image": "/assets/paysages/chemin-oliviers.webp"
   },
   {
    "numero": "4",
-   "titre": "Les paroles qui découragent",
+   "titre": "Celui qui avait abandonné",
    "references": [
-    "Nb 13:31-33",
-    "Jb 16:2",
-    "Jc 3:5-10"
+    "Actes 15:39"
    ],
    "blocs": [
     {
-     "sous_titre": "Les dix espions"
+     "texte": "Un jeune homme, Jean surnommé Marc, était parti en voyage avec Paul et Barnabas. En chemin, il les a quittés, et il est rentré."
     },
     {
-     "texte": "Moïse envoya douze hommes explorer le pays promis. Dix revinrent en disant : « Nous ne pouvons pas monter contre ce peuple, car il est plus fort que nous. Nous étions à nos yeux comme des sauterelles. » Leurs paroles découragèrent tout le peuple, qui passa la nuit à pleurer et voulut retourner en Égypte. Une génération entière a erré quarante ans dans le désert à cause de paroles de découragement. Ne sous-estime jamais le pouvoir d'une parole négative répétée dans un groupe."
+     "texte": "Quand on parle de repartir, Paul refuse de le reprendre. Barnabas insiste. Le désaccord devient si fort que les deux amis se séparent."
     },
     {
-     "verset": "Nb 13:31-33"
+     "verset": "Ac 15:39"
     },
     {
-     "sous_titre": "Les amis de Job"
+     "texte": "La Bible ne cache pas cette dispute. Elle ne dit pas non plus lequel avait raison. Mais elle nous montre la suite. Des années après, Paul est en prison, et il écrit : « Prends Marc, et amène-le avec toi, car il m'est utile pour le ministère » (2 Timothée 4:11)."
     },
     {
-     "texte": "Les amis de Job sont venus pour le consoler. Ils ont bien commencé : ils se sont assis avec lui sept jours en silence. Puis ils ont parlé, et tout s'est gâté. Ils lui ont expliqué que s'il souffrait, c'était sûrement à cause de son péché. Job leur a répondu : « Vous êtes tous des consolateurs fâcheux. » Certaines paroles qui se veulent spirituelles écrasent celui qui souffre. Avant d'expliquer, assieds-toi, écoute, pleure avec lui."
-    },
-    {
-     "verset": "Jb 16:2"
-    },
-    {
-     "sous_titre": "La langue, un petit feu"
-    },
-    {
-     "texte": "Jacques dit que la langue est un petit membre qui se vante de grandes choses : voyez comme un petit feu peut embraser une grande forêt ! Par elle nous bénissons le Seigneur, et par elle nous maudissons les hommes faits à l'image de Dieu. Il ne faut pas, mes frères, qu'il en soit ainsi. Le chrétien qui loue Dieu le dimanche et rabaisse ses enfants le lundi a une langue partagée."
-    },
-    {
-     "verset": "Jc 3:5-10"
+     "texte": "Les premiers chrétiens ont raconté que ce Marc a écrit l'un des quatre Évangiles. Quelqu'un avait refusé de le juger sur sa pire journée."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
   },
   {
    "numero": "5",
-   "titre": "Encourager dans les situations difficiles",
+   "titre": "Sept jours de silence",
    "references": [
-    "1 S 23:16",
-    "2 Co 7:6-7",
-    "Ac 27:22-25"
+    "Job 2:13"
    ],
    "blocs": [
     {
-     "sous_titre": "Jonathan auprès de David"
+     "texte": "Job a perdu ses enfants, ses biens et sa santé. Trois amis viennent le voir. Ils commencent très bien."
     },
     {
-     "texte": "Quand David fuyait Saül et se cachait dans le désert, Jonathan, le fils du roi, se leva et alla vers lui. La Bible dit qu'il « fortifia sa confiance en Dieu ». Il ne lui a pas seulement dit : courage. Il l'a tourné vers Dieu. Le meilleur encouragement ne dit pas : tu es fort ; il dit : Dieu est fidèle."
+     "verset": "Jb 2:13"
     },
     {
-     "verset": "1 S 23:16"
+     "texte": "Pendant une semaine, ils ne disent rien. Ils restent. Puis ils ouvrent la bouche, et tout se gâte. Ils lui expliquent que s'il souffre, c'est qu'il a péché. Job finit par leur dire : « Vous êtes tous des consolateurs fâcheux » (Job 16:2). Il veut dire : votre consolation me fait mal."
     },
     {
-     "sous_titre": "Tite auprès de Paul"
-    },
-    {
-     "texte": "Paul était abattu en Macédoine : combats au-dehors, craintes au-dedans. Il écrit : « Mais Dieu, qui console ceux qui sont abattus, nous a consolés par l'arrivée de Tite. » Dieu console souvent par la visite d'un frère. Tu peux être ce Tite pour quelqu'un cette semaine : un malade, une veuve, un frère qui a perdu son travail, un pasteur fatigué."
-    },
-    {
-     "verset": "2 Co 7:6-7"
-    },
-    {
-     "sous_titre": "Paul dans la tempête"
-    },
-    {
-     "texte": "Pendant la tempête qui allait faire naufrage, tout le monde avait perdu espoir. Paul, prisonnier, s'est levé et a dit : « Je vous exhorte à prendre courage, car aucun de vous ne périra. J'ai confiance en Dieu. » Un seul croyant qui encourage peut changer l'atmosphère de tout un bateau, d'un bureau, d'une famille, d'un hôpital."
-    },
-    {
-     "verset": "Ac 27:22-25"
-    },
-    {
-     "sous_titre": "Des phrases simples"
-    },
-    {
-     "texte": "« Je prie pour toi chaque matin. » « Je vois que tu as beaucoup grandi depuis l'année dernière. » « Ce que tu as fait pour cette veuve m'a touché. » « Tu n'es pas seul ; on va traverser ça ensemble. » « Dieu n'a pas fini avec toi. » Écris-les, envoie-les, dis-les. Elles coûtent peu et peuvent sauver une foi."
+     "texte": "À quelqu'un qui pleure, évite ces phrases : « C'est la volonté de Dieu. » « Tu n'as pas assez prié. » « Au moins, tu as d'autres enfants. » Dis plutôt : « Je suis désolé. Je reste avec toi. » Puis reste vraiment, et reviens le mois suivant, quand les autres auront oublié."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/consolation-deuil.webp"
   },
   {
    "numero": "6",
-   "titre": "Moïse encourage Josué",
+   "titre": "Un ami à la porte",
    "references": [
-    "Dt 31:7-8",
-    "Dt 3:28",
-    "Jos 1:5-9"
+    "2 Corinthiens 7:6"
    ],
    "blocs": [
     {
-     "sous_titre": "Passer le relais"
+     "texte": "On imagine Paul toujours fort. Pourtant, il écrit un jour qu'il était abattu. Il y avait des combats dehors, et des peurs dedans. Comment Dieu l'a-t-il consolé ?"
     },
     {
-     "texte": "Moïse allait mourir, et Josué devait prendre sa place pour conduire le peuple dans la terre promise. C'était une responsabilité immense. Josué avait vu Moïse affronter Pharaon, ouvrir la mer, recevoir la loi. Comment pourrait-il le remplacer ? Dieu avait dit à Moïse : donne des ordres à Josué, fortifie-le et affermis-le ; car c'est lui qui marchera devant ce peuple."
+     "verset": "2 Co 7:6"
     },
     {
-     "verset": "Dt 3:28"
+     "texte": "Il n'a pas envoyé un ange, cette fois. Il a envoyé Tite. Un ami a poussé la porte, avec des nouvelles."
     },
     {
-     "texte": "Fortifie-le et affermis-le. Dieu demandait à Moïse un ministère d'encouragement. Alors Moïse appela Josué, et lui dit en présence de tout Israël : fortifie-toi et prends courage, car tu entreras avec ce peuple dans le pays. L'Éternel marchera lui-même devant toi, il sera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point ; ne crains point, et ne t'effraie point."
-    },
-    {
-     "verset": "Dt 31:7-8"
-    },
-    {
-     "texte": "Remarque : en présence de tout Israël. Moïse a encouragé Josué publiquement. Il a montré au peuple qu'il avait confiance en son successeur. Un encouragement public d'un responsable aide le peuple à accepter et à soutenir le nouveau."
-    },
-    {
-     "sous_titre": "Dieu reprend les mêmes mots"
-    },
-    {
-     "texte": "Après la mort de Moïse, Dieu lui-même a parlé à Josué : comme j'ai été avec Moïse, je serai avec toi ; je ne te délaisserai point, je ne t'abandonnerai point. Fortifie-toi et prends courage. Ne t'ai-je pas donné cet ordre : fortifie-toi et prends courage ? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras."
-    },
-    {
-     "verset": "Jos 1:5-9"
-    },
-    {
-     "texte": "Trois fois dans ce passage : fortifie-toi et prends courage. Josué avait besoin de l'entendre souvent. Nous aussi. Un encouragement donné une fois ne suffit pas toujours. Ceux qui portent de lourdes responsabilités ont besoin d'être encouragés régulièrement."
-    },
-    {
-     "sous_titre": "Encourager ceux qui commencent"
-    },
-    {
-     "texte": "Dans nos églises, il y a des jeunes qui commencent un service : une première prédication, une première responsabilité de groupe, un premier chant devant l'assemblée. Ils tremblent. Un mot d'encouragement d'un ancien peut faire la différence entre un jeune qui persévère et un jeune qui abandonne. Ne critique pas seulement les erreurs ; souligne aussi les progrès."
-    },
-    {
-     "texte": "On raconte l'histoire d'un jeune homme qui avait prêché pour la première fois dans son église. Il avait été maladroit, il avait perdu le fil de sa pensée, et il était sorti de la chaire honteux. À la fin du culte, un vieux diacre est venu lui serrer la main et lui a dit : « Mon fils, j'ai entendu une chose vraie aujourd'hui, et je l'emporte chez moi. Continue. » Ce jeune homme est devenu, des années plus tard, un prédicateur apprécié. Il disait : « Si ce diacre ne m'avait pas parlé ce jour-là, je n'aurais jamais remonté en chaire. »"
+     "texte": "Tu demandes peut-être à Dieu de consoler une personne que tu aimes. Et si sa réponse avait tes chaussures ? Passe la voir. Tu n'as pas besoin d'un message préparé. Apporte du pain, ou rien du tout. Ta présence dit déjà : « Tu vaux le déplacement. »"
     }
-   ]
+   ],
+   "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
   },
   {
    "numero": "7",
-   "titre": "Jésus encourage ses disciples",
+   "titre": "Devant tout le monde",
    "references": [
-    "Mt 14:22-33",
-    "Jn 16:33",
-    "Ac 18:9-10",
-    "Ac 23:11"
+    "Deutéronome 31:7"
    ],
    "blocs": [
     {
-     "sous_titre": "« Rassurez-vous, c'est moi »"
+     "texte": "Moïse va mourir. Josué doit conduire tout un peuple à sa place. Il a certainement peur, car on lui répétera plusieurs fois de ne pas s'effrayer."
     },
     {
-     "texte": "Une nuit, les disciples traversaient le lac pendant que Jésus priait sur la montagne. Le vent était contraire, la barque était battue par les flots. Vers la quatrième veille de la nuit, Jésus alla vers eux en marchant sur la mer. Quand les disciples le virent, ils eurent peur et crièrent : c'est un fantôme ! Jésus leur dit aussitôt : rassurez-vous, c'est moi ; n'ayez pas peur !"
+     "texte": "Moïse l'appelle, et il ne lui parle pas en cachette."
     },
     {
-     "verset": "Mt 14:22-33"
+     "verset": "Dt 31:7"
     },
     {
-     "texte": "Pierre a voulu marcher sur l'eau vers lui. Il a fait quelques pas, puis, voyant le vent, il a eu peur et a commencé à couler. Il a crié : Seigneur, sauve-moi ! Aussitôt Jésus étendit la main, le saisit, et lui dit : homme de peu de foi, pourquoi as-tu douté ? Remarque que Jésus a d'abord saisi Pierre, avant de lui faire une remarque. L'encouragement vient avant la correction."
+     "texte": "« En présence de tout Israël. » Le peuple a vu l'ancien chef faire confiance au nouveau. Cela valait une armée."
     },
     {
-     "sous_titre": "« Prenez courage, j'ai vaincu le monde »"
-    },
-    {
-     "texte": "La veille de sa mort, Jésus a dit : je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde ; mais prenez courage, j'ai vaincu le monde."
-    },
-    {
-     "verset": "Jn 16:33"
-    },
-    {
-     "sous_titre": "Jésus encourage Paul"
-    },
-    {
-     "texte": "Même après son ascension, Jésus a continué à encourager ses serviteurs. À Corinthe, quand Paul faisait face à l'opposition, le Seigneur lui dit en vision pendant la nuit : ne crains point ; mais parle, et ne te tais point, car je suis avec toi, et personne ne mettra la main sur toi pour te faire du mal : parle, car j'ai un peuple nombreux dans cette ville."
-    },
-    {
-     "verset": "Ac 18:9-10"
-    },
-    {
-     "texte": "Plus tard, à Jérusalem, après une journée terrible où Paul avait failli être mis en pièces, la nuit suivante, le Seigneur apparut à Paul, et dit : prends courage ; car, de même que tu as rendu témoignage de moi dans Jérusalem, il faut aussi que tu rendes témoignage dans Rome."
-    },
-    {
-     "verset": "Ac 23:11"
-    },
-    {
-     "texte": "Jésus encourage au bon moment : dans la nuit, après la difficulté, quand tout semble perdu. Si le Seigneur lui-même encourage, nous aussi, nous devons apprendre à encourager."
+     "texte": "On corrige en privé, et on encourage en public. Beaucoup font l'inverse. Un jeune vient de prêcher pour la première fois. Il a perdu ses mots, il est rouge de honte. Va le voir devant les autres, et cite une phrase précise : « Quand tu as dit cela, j'en avais besoin. » Un encouragement précis se retient. « C'était bien » s'oublie avant la porte."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/tente.webp"
   },
   {
    "numero": "8",
-   "titre": "Quand personne ne t'encourage : David à Tsiklag",
+   "titre": "Deux amis à Olney",
    "references": [
-    "1 S 30:1-8",
-    "Ps 42:6",
-    "Ps 43:5",
-    "La 3:21-24"
+    "1 Thessaloniciens 5:14"
    ],
    "blocs": [
     {
-     "sous_titre": "Une catastrophe"
+     "texte": "En Angleterre, dans le village d'Olney, un pasteur appelé John Newton a un ami poète, William Cowper. Newton a été capitaine de navires qui transportaient des esclaves. Dieu a changé sa vie. C'est lui qui a écrit le chant « Amazing Grace »."
     },
     {
-     "texte": "David et ses hommes étaient partis pour une expédition. Quand ils sont revenus à Tsiklag, la ville où ils vivaient, ils l'ont trouvée brûlée. Les Amalécites avaient enlevé leurs femmes, leurs fils et leurs filles. David et le peuple qui était avec lui élevèrent la voix et pleurèrent jusqu'à ce qu'ils n'eussent plus la force de pleurer."
+     "texte": "Cowper souffre d'une profonde dépression. Certains jours, il croit que Dieu l'a rejeté. Il a déjà voulu mourir. Newton marche avec lui, l'associe à ses visites, et ils écrivent des cantiques ensemble. Leur recueil paraît en 1779."
     },
     {
-     "verset": "1 S 30:1-8"
+     "texte": "Cowper n'a pas été guéri comme dans un conte. La nuit est revenue plusieurs fois. Mais leur amitié a duré, et l'on chante encore ses mots."
     },
     {
-     "texte": "Et pire encore : David fut dans une grande angoisse, car le peuple parlait de le lapider, parce que tous avaient de l'amertume dans l'âme, chacun à cause de ses fils et de ses filles. Ses propres hommes, qui l'avaient suivi pendant des années, voulaient le tuer."
+     "verset": "1 Th 5:14"
     },
     {
-     "sous_titre": "David se fortifie en l'Éternel"
-    },
-    {
-     "texte": "Le texte continue : mais David reprit courage en s'appuyant sur l'Éternel, son Dieu. Il n'avait personne pour l'encourager. Alors il s'est tourné vers Dieu. Puis il a consulté l'Éternel, qui lui a dit de poursuivre l'ennemi. Il a tout récupéré."
-    },
-    {
-     "texte": "Il y a des jours où personne ne viendra t'encourager. Tes amis seront eux-mêmes découragés, ou loin, ou contre toi. Ce jour-là, fais comme David : encourage-toi toi-même dans le Seigneur."
-    },
-    {
-     "sous_titre": "Parler à son âme"
-    },
-    {
-     "texte": "Le psalmiste montre comment le faire : pourquoi t'abats-tu, mon âme, et gémis-tu au-dedans de moi ? Espère en Dieu, car je le louerai encore ; il est mon salut et mon Dieu."
-    },
-    {
-     "verset": "Ps 42:6"
-    },
-    {
-     "verset": "Ps 43:5"
-    },
-    {
-     "texte": "Remarque qu'il parle à son âme. Il ne se laisse pas seulement parler par son âme découragée ; il lui répond avec la vérité. Quand ton cœur te dit : « Tout est perdu », réponds-lui : « Espère en Dieu. »"
-    },
-    {
-     "sous_titre": "Se rappeler les bontés de Dieu"
-    },
-    {
-     "texte": "Jérémie, au milieu de la destruction de Jérusalem, écrit : voici ce que je veux repasser en mon cœur, ce qui me donnera de l'espérance. Les bontés de l'Éternel ne sont pas épuisées, ses compassions ne sont pas à leur terme ; elles se renouvellent chaque matin. Oh ! que ta fidélité est grande !"
-    },
-    {
-     "verset": "La 3:21-24"
-    },
-    {
-     "texte": "Quand tu es seul et découragé, écris la liste des fidélités passées de Dieu dans ta vie. Relis-la. Elle te rappellera que celui qui t'a aidé hier t'aidera encore aujourd'hui."
+     "texte": "Si ton ami parle de mourir, ne le laisse pas seul. Demande-lui franchement s'il pense au suicide. Appelle avec lui un médecin, un service d'urgence ou une personne formée. Et si c'est toi, parle à quelqu'un aujourd'hui. Prier et se faire soigner vont ensemble."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/bible-et-tasse.webp"
   },
   {
    "numero": "9",
-   "titre": "Le ministère de la consolation",
+   "titre": "Le jour où personne ne vient",
    "references": [
-    "2 Co 1:3-7",
-    "Es 40:1-2",
-    "1 Th 4:18",
-    "Pr 25:20"
+    "1 Samuel 30:6"
    ],
    "blocs": [
     {
-     "sous_titre": "Consolés pour consoler"
+     "texte": "David et ses hommes rentrent à Tsiklag, et la ville est brûlée. Leurs femmes et leurs enfants ont été emmenés. Ils pleurent jusqu'à n'avoir plus de force. Puis les hommes de David parlent de le tuer."
     },
     {
-     "texte": "Paul écrit : béni soit Dieu, le Père de notre Seigneur Jésus-Christ, le Père des miséricordes et le Dieu de toute consolation, qui nous console dans toutes nos afflictions, afin que, par la consolation dont nous sommes l'objet de la part de Dieu, nous puissions consoler ceux qui se trouvent dans quelque affliction !"
+     "texte": "Ce soir-là, il n'y a pas de Barnabas."
     },
     {
-     "verset": "2 Co 1:3-7"
+     "verset": "1 S 30:6"
     },
     {
-     "texte": "Ce que tu as traversé n'est pas perdu. La consolation que Dieu t'a donnée dans ta souffrance devient une ressource pour consoler les autres. Une femme qui a perdu un enfant peut consoler une autre mère en deuil mieux que quiconque. Un homme qui a été délivré de l'alcool peut encourager un autre qui lutte. Tes cicatrices peuvent devenir des outils."
+     "texte": "« En s'appuyant sur l'Éternel. » Que fait-on, concrètement ? Un psaume nous montre quelqu'un qui parle à son propre cœur : « Pourquoi t'abats-tu, mon âme ? » (Psaume 42:6) Il ne nie pas sa tristesse. Il lui répond."
     },
     {
-     "sous_titre": "Consolez mon peuple"
-    },
-    {
-     "texte": "Dieu dit par Ésaïe : consolez, consolez mon peuple, dit votre Dieu. Parlez au cœur de Jérusalem."
-    },
-    {
-     "verset": "Es 40:1-2"
-    },
-    {
-     "texte": "Parlez au cœur. L'encouragement ne s'adresse pas seulement à l'intelligence. Il touche le cœur. Il faut parfois peu de mots, mais des mots vrais et tendres."
-    },
-    {
-     "sous_titre": "Consolez-vous par ces paroles"
-    },
-    {
-     "texte": "Paul écrit aux Thessaloniciens, à propos de ceux qui sont morts dans la foi : consolez-vous donc les uns les autres par ces paroles."
-    },
-    {
-     "verset": "1 Th 4:18"
-    },
-    {
-     "sous_titre": "Ce qu'il ne faut pas dire"
-    },
-    {
-     "texte": "Le livre des Proverbes avertit : ôter son vêtement dans un jour froid, répandre du vinaigre sur du nitre, c'est dire des chansons à un cœur attristé."
-    },
-    {
-     "verset": "Pr 25:20"
-    },
-    {
-     "texte": "Certaines paroles, même bien intentionnées, blessent. À quelqu'un qui pleure, on dit parfois : « Arrête de pleurer, c'est la volonté de Dieu », ou « Tu n'as pas assez prié », ou « Au moins, tu as d'autres enfants ». Ces phrases font plus de mal que de bien. Parfois, la meilleure consolation est une présence silencieuse, une main sur l'épaule, une prière courte, un repas apporté. Les amis de Job ont bien commencé : ils se sont assis avec lui sept jours en silence. Ils ont mal fini quand ils ont commencé à parler."
+     "texte": "Prends une feuille, et écris trois jours où Dieu t'a aidé. Garde-la dans ta Bible. Un soir comme celui de Tsiklag, tu la reliras à voix haute."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/ruines-antiques.webp"
   },
   {
    "numero": "10",
-   "titre": "Encourager les enfants et les jeunes",
+   "titre": "Les petites oreilles",
    "references": [
-    "1 Tm 4:12",
-    "Ép 6:4",
-    "Col 3:21",
-    "Pr 22:6",
-    "1 S 3:1-10"
+    "Colossiens 3:21"
    ],
    "blocs": [
     {
-     "sous_titre": "Que personne ne méprise ta jeunesse"
-    },
-    {
-     "texte": "Paul écrit à Timothée, un jeune responsable : que personne ne méprise ta jeunesse ; mais sois un modèle pour les fidèles, en parole, en conduite, en charité, en foi, en pureté."
-    },
-    {
-     "verset": "1 Tm 4:12"
-    },
-    {
-     "texte": "Dans beaucoup de cultures africaines, les jeunes sont parfois peu écoutés : « Tu es trop jeune pour parler. » Pourtant, Dieu a souvent appelé des jeunes : Samuel, David, Jérémie, Daniel, Marie, Timothée. Une église qui encourage ses jeunes prépare son avenir."
-    },
-    {
-     "sous_titre": "Samuel, encouragé par Éli"
-    },
-    {
-     "texte": "Samuel était un enfant qui servait au temple sous la direction du prêtre Éli. Une nuit, il a entendu une voix l'appeler. Il a couru vers Éli trois fois, pensant que c'était lui. Éli a compris que c'était Dieu, et il a dit à Samuel : va, couche-toi ; et si l'on t'appelle, tu diras : parle, Éternel, car ton serviteur écoute."
-    },
-    {
-     "verset": "1 S 3:1-10"
-    },
-    {
-     "texte": "Éli, malgré ses propres faiblesses, a su encourager un enfant à écouter Dieu. Il ne s'est pas moqué de lui. Il ne lui a pas dit : « Tu rêves. » Il l'a orienté vers Dieu. Les adultes de l'église ont ce rôle : aider les enfants et les jeunes à reconnaître la voix de Dieu."
-    },
-    {
-     "sous_titre": "Ne pas décourager les enfants"
-    },
-    {
-     "texte": "Paul dit aux pères : n'irritez pas vos enfants, de peur qu'ils ne se découragent."
+     "texte": "« Regarde ton frère, lui au moins, il travaille. » On croit pousser l'enfant. On l'écrase."
     },
     {
      "verset": "Col 3:21"
     },
     {
-     "verset": "Ép 6:4"
+     "texte": "Paul parle aux pères, et cela vaut pour tous les adultes. « Irriter », c'est exaspérer un enfant par des reproches sans fin et des règles qui changent. Un enfant découragé cesse d'essayer."
     },
     {
-     "texte": "Beaucoup d'enfants grandissent en n'entendant que des reproches : « Tu es nul. Tu ne feras jamais rien de bien. Regarde ton frère. » Ces paroles s'impriment dans leur cœur pour toute leur vie. Prends l'habitude de dire à tes enfants : « Je suis fier de toi. Je t'aime. Tu as bien fait cela. Dieu a un plan pour toi. » Ces paroles sont comme de la pluie sur une terre sèche."
+     "texte": "Il faut parfois corriger. Mais on corrige un acte, on n'insulte pas une personne. « Ce que tu as fait n'est pas bien » n'est pas la même phrase que « tu es mauvais »."
     },
     {
-     "texte": "On raconte l'histoire d'un homme devenu médecin, qui avait grandi dans une famille très pauvre. Son père, illettré, lui répétait chaque soir avant qu'il aille dormir : « Mon fils, Dieu t'a donné une tête. Un jour, tu soigneras les gens. » Personne d'autre ne croyait en lui. Mais cette phrase répétée l'a porté dans les années difficiles. Le jour où il a reçu son diplôme, il est allé directement au village l'apporter à son père. Les paroles d'encouragement d'un parent peuvent porter un enfant pendant toute sa vie."
-    },
-    {
-     "sous_titre": "Instruire l'enfant"
-    },
-    {
-     "texte": "Le livre des Proverbes dit : instruis l'enfant selon la voie qu'il doit suivre ; et quand il sera vieux, il ne s'en détournera pas."
-    },
-    {
-     "verset": "Pr 22:6"
+     "texte": "Ce soir, avant qu'il dorme, dis à un enfant une chose bonne que tu as vue en lui aujourd'hui. Et si tu as été trop dur, demande-lui pardon. Il s'en souviendra dans trente ans."
     }
-   ]
+   ],
+   "image": "/assets/personnages/enfant-biblique.webp"
   },
   {
    "numero": "11",
-   "titre": "Conclusion",
+   "titre": "Avant que la nuit tombe",
    "references": [
-    "Es 50:4"
+    "Hébreux 3:13"
    ],
    "blocs": [
     {
-     "texte": "Ésaïe dit : le Seigneur, l'Éternel, m'a donné une langue exercée, pour que je sache soutenir par la parole celui qui est abattu. Demande à Dieu cette langue-là. Sois le Barnabas de quelqu'un cette semaine."
+     "texte": "À Jérusalem, Saul attendait devant une porte, et un homme a tendu la main. L'histoire de l'Église a changé, et presque personne ne l'a remarqué ce jour-là."
     },
     {
-     "verset": "Es 50:4"
+     "texte": "La lettre aux Hébreux donne le rythme."
+    },
+    {
+     "verset": "Hé 3:13"
+    },
+    {
+     "texte": "« Chaque jour. » Tu as encore quelques heures avant demain. C'est assez pour une phrase."
+    },
+    {
+     "texte": "Barnabas n'avait pas ce cœur tout seul. La Bible dit qu'il était « plein d'Esprit-Saint et de foi » (Actes 11:24). Demande à l'Esprit de te montrer un visage. Quelqu'un que l'on évite, un jeune qui a échoué, un responsable que personne ne remercie."
+    },
+    {
+     "texte": "Tu as un prénom en tête ? Écris-lui avant ce soir. Ne mets pas : « Bon courage. » Raconte ce que tu as vu de bien en lui."
     }
-   ]
+   ],
+   "image": "/assets/symboles/bible-dans-la-lumiere.webp"
   }
  ],
  "questions": [
   {
-   "question": "Que signifie le nom Barnabas ?",
+   "question": "Que fait Barnabas quand tous craignent Saul ?",
    "choix": [
-    "Fils du tonnerre",
-    "Fils d'exhortation, d'encouragement",
-    "Fils de la paix"
+    "Il prévient les autorités",
+    "Il le prend avec lui, et il l'amène aux apôtres",
+    "Il lui demande de partir"
    ],
    "reponse": 1,
-   "explication": "(Actes 4:36)",
+   "explication": "Il a raconté ce que Jésus avait fait (Actes 9:27).",
+   "section": "1"
+  },
+  {
+   "question": "Que veut dire « édifier » quelqu'un par ses paroles ?",
+   "choix": [
+    "Le construire",
+    "Le corriger",
+    "L'impressionner"
+   ],
+   "reponse": 0,
+   "explication": "Nos phrases construisent, ou elles cassent (Éphésiens 4:29).",
    "section": "2"
   },
   {
-   "question": "Qu'a fait Barnabas pour Jean-Marc ?",
+   "question": "Qu'écrit Paul, des années après, au sujet de Marc ?",
    "choix": [
-    "Il l'a renvoyé",
-    "Il lui a donné une seconde chance et l'a formé",
-    "Il l'a dénoncé"
+    "Qu'il ne veut plus le voir",
+    "Qu'il ne se souvient pas de lui",
+    "Qu'il lui est utile pour le ministère"
    ],
-   "reponse": 1,
-   "explication": "Paul a plus tard reconnu que Marc lui était utile (2 Timothée 4:11).",
-   "section": "2"
+   "reponse": 2,
+   "explication": "Quelqu'un lui avait laissé une seconde chance (2 Timothée 4:11).",
+   "section": "4"
   },
   {
-   "question": "À quelle fréquence Hébreux 3:13 demande-t-il de s'encourager ?",
+   "question": "Qu'ont fait de bien les amis de Job, au début ?",
    "choix": [
-    "Une fois par an",
-    "Chaque jour",
-    "Seulement le dimanche"
+    "Ils sont restés avec lui en silence",
+    "Ils ont expliqué sa souffrance",
+    "Ils lui ont apporté de l'argent"
    ],
-   "reponse": 1,
-   "explication": "(Hébreux 3:13)",
-   "section": "3"
-  },
-  {
-   "question": "Quel a été l'effet des paroles des dix espions ?",
-   "choix": [
-    "Le peuple a pris courage",
-    "Le peuple a pleuré et a voulu retourner en Égypte",
-    "Le peuple est entré dans le pays"
-   ],
-   "reponse": 1,
-   "explication": "(Nombres 13-14)",
+   "reponse": 0,
+   "explication": "Sept jours et sept nuits, sans une parole (Job 2:13).",
    "section": "5"
   },
   {
-   "question": "Qu'a fait Jonathan pour David dans le désert ?",
+   "question": "Ton ami dit qu'il veut mourir. Que fais-tu ?",
    "choix": [
-    "Il lui a donné une armée",
-    "Il a fortifié sa confiance en Dieu",
-    "Il l'a dénoncé à Saül"
+    "Je lui dis de prier davantage",
+    "Je change de sujet",
+    "Je reste avec lui, et j'appelle avec lui un médecin ou les urgences"
    ],
-   "reponse": 1,
-   "explication": "(1 Samuel 23:16)",
-   "section": "5"
-  },
-  {
-   "question": "Comment Dieu a-t-il consolé Paul abattu en Macédoine ?",
-   "choix": [
-    "Par un songe",
-    "Par l'arrivée de Tite",
-    "Par un ange"
-   ],
-   "reponse": 1,
-   "explication": "(2 Corinthiens 7:6)",
-   "section": "5"
-  },
-  {
-   "question": "Que demande Dieu à Moïse au sujet de Josué ?",
-   "choix": [
-    "De le surveiller",
-    "De le fortifier et de l'affermir",
-    "De le remplacer"
-   ],
-   "reponse": 1,
-   "explication": "Deutéronome 3:28 ; 31:7-8. Moïse l'a encouragé devant tout Israël.",
-   "section": "6"
-  },
-  {
-   "question": "Que fait Jésus avant de faire une remarque à Pierre qui coule ?",
-   "choix": [
-    "Il le gronde",
-    "Il étend la main et le saisit",
-    "Il attend"
-   ],
-   "reponse": 1,
-   "explication": "Matthieu 14:31. L'encouragement vient avant la correction.",
-   "section": "7"
-  },
-  {
-   "question": "Que fait David à Tsiklag quand personne ne l'encourage ?",
-   "choix": [
-    "Il abandonne",
-    "Il reprend courage en s'appuyant sur l'Éternel, puis il le consulte",
-    "Il se venge"
-   ],
-   "reponse": 1,
-   "explication": "1 Samuel 30:6.",
+   "reponse": 2,
+   "explication": "Prier et se faire soigner vont ensemble.",
    "section": "8"
   },
   {
-   "question": "Pourquoi Dieu nous console-t-il, selon 2 Corinthiens 1:4 ?",
+   "question": "À Tsiklag, personne ne soutient David. Que fait-il ?",
    "choix": [
-    "Pour que nous oubliions",
-    "Pour que nous puissions consoler ceux qui sont dans l'affliction",
-    "Pour nous rendre forts seuls"
+    "Il abandonne",
+    "Il reprend courage en s'appuyant sur l'Éternel",
+    "Il accuse ses hommes"
    ],
    "reponse": 1,
-   "explication": "Tes cicatrices peuvent devenir des outils.",
+   "explication": "Il y a des soirs où l'on doit parler à son propre cœur (1 Samuel 30:6).",
    "section": "9"
-  },
-  {
-   "question": "Comment Éli a-t-il encouragé le jeune Samuel ?",
-   "choix": [
-    "En se moquant de lui",
-    "En l'aidant à reconnaître la voix de Dieu : « Parle, Éternel, ton serviteur écoute »",
-    "En le renvoyant"
-   ],
-   "reponse": 1,
-   "explication": "1 Samuel 3:9.",
-   "section": "10"
   }
  ],
  "devoir": [
-  "Envoie chaque jour de cette semaine un message d'encouragement à une personne différente.",
-  "Écris une lettre de remerciement à quelqu'un qui t'a aidé dans ta foi.",
-  "Repère dans ton église un « Jean-Marc » qui a chuté ou qui est mis de côté, et prends du temps avec lui."
+  "Chaque jour de la semaine, envoie à une personne différente un encouragement précis.",
+  "Remercie par écrit quelqu'un qui t'a aidé dans ta foi.",
+  "Passe du temps avec une personne qui a échoué, ou que l'on évite.",
+  "Écris trois jours où Dieu t'a aidé. Garde la feuille dans ta Bible."
  ],
  "prieres_liees": [
   "theme:priere-caractere-de-christ"

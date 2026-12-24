@@ -1,682 +1,412 @@
 {
  "id": "disciple-v3-02-s-aimer",
- "titre": "S'aimer les uns les autres",
+ "titre": "Le manteau du prince",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Deuxième leçon du volume 3 : le commandement nouveau de Jésus. Ce que veut dire aimer comme lui a aimé, pourquoi c'est le signe qui prouve qu'on est ses disciples, et ce que l'amour n'est pas.",
- "decision": "J'aime mes frères et sœurs comme Jésus m'a aimé, en commençant par quelqu'un qui m'est difficile.",
+ "resume": "Jonathan devait devenir roi. Il enlève son manteau, et il le donne à David. Que veut dire aimer comme Jésus, même quand cela coûte, et même quand on ne ressent rien ?",
+ "decision": "J'aime comme Jésus m'a aimé. Je commence par la personne qui m'est la plus difficile.",
  "image": "/assets/eglise/accueil-poignee-de-main.webp",
  "verset_de_base": "Jn 13:34-35",
- "lecture_minutes": 46,
+ "lecture_minutes": 19,
  "objectifs": [
-  "Comprendre le commandement nouveau de Jésus.",
-  "Découvrir la mesure de cet amour : comme lui nous a aimés.",
-  "Reconnaître le vrai amour selon 1 Corinthiens 13."
+  "Comprendre la mesure de l'amour de Jésus.",
+  "Reconnaître le vrai amour dans 1 Corinthiens 13.",
+  "Mettre la jalousie à la lumière.",
+  "Aimer par des gestes, même quand le cœur est froid."
  ],
- "introduction": "Le monde parle beaucoup d'amour. Les chansons, les films, les séries parlent d'amour. Mais très souvent, ce qu'on appelle amour, c'est un sentiment qui vient et qui part, ou un intérêt : je t'aime tant que tu me rends heureux, tant que tu me donnes ce que je veux.\n\nJésus a donné à ses disciples un commandement nouveau : aimez-vous les uns les autres ; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. À ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres (Jean 13:34-35). Ce n'est pas une suggestion. C'est un commandement.",
+ "introduction": "Le combat est terminé. Goliath est mort. Un jeune berger se tient devant le roi Saül, et il finit de parler. Il s'appelle David.\n\nÀ côté du roi, un homme le regarde. C'est Jonathan, le fils de Saül. Un jour, le trône doit lui revenir. Et voilà que tout le peuple va aimer ce berger.\n\nJonathan aurait pu le détester. Il fait un geste que personne n'attend. Il enlève son manteau de prince, et il le donne à David. Puis il lui donne ses vêtements, son épée, son arc et sa ceinture.\n\nLa Bible explique ce geste en quelques mots : il « l'aima comme son âme » (1 Samuel 18:1).\n\nOn parle d'amour partout, dans les chansons et sur les écrans. Souvent, cela veut dire : je t'aime tant que tu me rends heureux. Jonathan, lui, a donné ce qui le mettait au-dessus de son ami. Est-ce qu'on peut apprendre à aimer comme cela ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "Un commandement nouveau",
+   "titre": "Un commandement plus haut",
    "references": [
-    "Jn 13:34-35",
-    "Lv 19:18"
+    "Jean 13:34"
    ],
    "blocs": [
     {
-     "sous_titre": "Qu'est-ce qui est nouveau ?"
+     "texte": "C'est le dernier soir. Jésus sait qu'il va mourir. Judas vient de sortir dans la nuit. Alors Jésus dit aux onze qui restent ce qui compte le plus."
     },
     {
-     "texte": "La loi de Moïse disait déjà : tu aimeras ton prochain comme toi-même. Qu'est-ce qui est nouveau ? La mesure. Jésus ne dit plus : comme toi-même. Il dit : comme je vous ai aimés. Et il l'a dit le soir même où il allait donner sa vie, après avoir lavé les pieds de ses disciples."
+     "verset": "Jn 13:34"
     },
     {
-     "verset": "Lv 19:18"
+     "texte": "La loi de Moïse disait déjà : « Tu aimeras ton prochain comme toi-même » (Lévitique 19:18). Qu'est-ce qui est nouveau ? La mesure. Jésus ne dit plus « comme toi-même ». Il dit « comme je vous ai aimés »."
     },
     {
-     "sous_titre": "Le signe des disciples"
+     "texte": "Avant de parler, il venait de leur laver les pieds. Le lendemain, il donnait sa vie. Voilà la mesure."
     },
     {
-     "texte": "Le monde ne nous reconnaîtra pas à nos grandes églises, à nos tenues, à nos versets sur les voitures. Il nous reconnaîtra à l'amour entre nous. Une église divisée, où les membres se critiquent et se jalousent, contredit l'Évangile qu'elle prêche."
-    },
-    {
-     "verset": "Jn 13:34-35"
+     "texte": "Tu te sens trop petit pour cela ? C'est normal. On ne commence pas par aimer comme Jésus. On commence par regarder comment il nous a aimés."
     }
-   ]
+   ],
+   "image": "/assets/scenes-bibliques/dernier-repas.webp"
   },
   {
    "numero": "2",
-   "titre": "Comme il nous a aimés",
+   "titre": "Aimé avant d'être aimable",
    "references": [
-    "1 Jn 3:16-18",
-    "Rm 5:8"
+    "Romains 5:8"
    ],
    "blocs": [
     {
-     "sous_titre": "Donner sa vie"
-    },
-    {
-     "texte": "Jean écrit : nous avons connu l'amour, en ce qu'il a donné sa vie pour nous ; nous aussi, nous devons donner notre vie pour les frères. Puis il devient très concret : si quelqu'un possède les biens du monde, et que, voyant son frère dans le besoin, il lui ferme ses entrailles, comment l'amour de Dieu demeure-t-il en lui ? Petits enfants, n'aimons pas en paroles et avec la langue, mais en actions et avec vérité."
-    },
-    {
-     "verset": "1 Jn 3:16-18"
-    },
-    {
-     "sous_titre": "Aimer celui qui ne le mérite pas"
-    },
-    {
-     "texte": "Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous. Il nous a aimés avant que nous soyons aimables. Aimer seulement ceux qui nous aiment, même les païens le font."
+     "texte": "Nous aimons facilement les gens agréables. Ils nous sourient, et nous leur sourions. C'est un échange, comme au marché."
     },
     {
      "verset": "Rm 5:8"
+    },
+    {
+     "texte": "« Lorsque nous étions encore des pécheurs. » Dieu n'a pas attendu que tu changes. Il t'a aimé quand tu mentais encore. Il t'a aimé quand tu ne pensais pas à lui."
+    },
+    {
+     "texte": "Pense à cela devant la personne qui te fatigue. Elle n'a peut-être rien d'aimable aujourd'hui. Toi non plus, tu ne l'étais pas, le jour où Jésus a dit oui à la croix. L'amour que tu donnes, tu l'as d'abord reçu."
     }
-   ]
+   ],
+   "image": "/assets/jesus/jesus-main-tendue.webp"
   },
   {
    "numero": "3",
-   "titre": "Ce qu'est l'amour",
+   "titre": "Un portrait à regarder lentement",
    "references": [
-    "1 Co 13:4-7",
-    "1 Co 13:1-3"
+    "1 Corinthiens 13:4-5"
    ],
    "blocs": [
     {
-     "sous_titre": "Le portrait de l'amour"
+     "texte": "Paul écrit à une église douée et très divisée. Il ne leur donne pas une définition de l'amour. Il fait son portrait. Dans la Bible Segond, le mot « charité » veut dire cet amour qui vient de Dieu."
     },
     {
-     "texte": "L'amour est patient, il est plein de bonté ; l'amour n'est point envieux ; l'amour ne se vante point, il ne s'enfle point d'orgueil, il ne fait rien de malhonnête, il ne cherche point son intérêt, il ne s'irrite point, il ne soupçonne point le mal. Lis ce passage en mettant ton nom à la place du mot amour. Tu verras vite où tu en es."
+     "verset": "1 Co 13:4-5"
     },
     {
-     "verset": "1 Co 13:4-7"
+     "texte": "Lis ces phrases avec ton prénom. « Samuel est patient. Samuel est plein de bonté. Samuel ne s'irrite point. » À quel moment as-tu envie de t'arrêter ? C'est probablement là que Dieu veut travailler."
     },
     {
-     "sous_titre": "Sans amour, rien"
-    },
-    {
-     "texte": "Paul dit que même s'il parlait les langues des anges, avait la foi qui transporte les montagnes, et donnait tous ses biens aux pauvres, sans l'amour il ne serait rien. Les dons spirituels sans amour sont du bruit."
-    },
-    {
-     "verset": "1 Co 13:1-3"
+     "texte": "Maintenant, relis-les avec le nom de Jésus. « Jésus est patient. Jésus est plein de bonté. » Cette fois, rien ne sonne faux. Celui dont tu lis le portrait vit en toi par son Esprit. Demande-lui de te prêter sa patience."
     }
-   ]
+   ],
+   "image": "/assets/temoignage/artiste-peintre.webp"
   },
   {
    "numero": "4",
-   "titre": "L'amour n'est pas la complaisance",
+   "titre": "Le bruit d'une cymbale",
    "references": [
-    "Rm 12:9",
-    "He 12:6"
+    "1 Corinthiens 13:1"
    ],
    "blocs": [
     {
-     "sous_titre": "Que l'amour soit sans hypocrisie"
+     "texte": "Imagine quelqu'un qui frappe deux grandes assiettes de métal, juste à côté de ton oreille. Tout le monde l'entend. Personne ne se repose."
     },
     {
-     "texte": "Paul écrit : que la charité soit sans hypocrisie. Ayez le mal en horreur ; attachez-vous fortement au bien. Aimer ne veut pas dire tout accepter. Le vrai amour dit la vérité, protège le faible, et refuse le mal. Celui qui voit son frère tomber dans le péché et se tait par peur de le fâcher ne l'aime pas vraiment."
+     "verset": "1 Co 13:1"
     },
     {
-     "verset": "Rm 12:9"
+     "texte": "Paul va plus loin. On peut prophétiser, avoir une foi immense, donner tous ses biens, et n'être « rien » sans l'amour. Il parle à des croyants très actifs."
+    },
+    {
+     "texte": "Un prédicateur peut remplir une salle, et faire peur à ses enfants. Un chantre peut toucher la foule, et refuser de saluer son voisin de chorale. Les dons font du bruit. L'amour, on le vérifie dans la cuisine."
     }
-   ]
+   ],
+   "image": "/assets/eglise/batteur.webp"
   },
   {
    "numero": "5",
-   "titre": "Les ennemis de l'amour fraternel",
+   "titre": "Le jour où cela lui a coûté cher",
    "references": [
-    "1 Co 3:3",
-    "Jc 4:1-2",
-    "Pr 6:16-19"
+    "1 Samuel 20:32"
    ],
    "blocs": [
     {
-     "sous_titre": "La jalousie et les disputes"
+     "texte": "Aimer David n'est pas resté facile. Le roi Saül est devenu jaloux, et il a voulu le tuer. Un jour, à table, Jonathan prend la défense de son ami."
     },
     {
-     "texte": "Paul écrit aux Corinthiens : puisqu'il y a parmi vous de la jalousie et des disputes, n'êtes-vous pas charnels ? Dans beaucoup d'églises, l'amour est étouffé par la jalousie : jalousie du chantre qui chante mieux, de la sœur qui a un mari, du frère qui a réussi, du serviteur que le pasteur écoute davantage. La jalousie se déguise en zèle spirituel, mais c'est la chair."
+     "verset": "1 S 20:32"
+    },
+    {
+     "texte": "Il pose deux questions, et elles sont justes. Pour réponse, son père dirige sa lance contre lui."
+    },
+    {
+     "texte": "Aimer un frère, c'est aussi parler pour lui quand il n'est pas là. Quelqu'un se moque de lui dans un groupe. Tout le monde rit. Toi, tu peux demander doucement : « Qu'a-t-il fait ? »"
+    },
+    {
+     "texte": "Tu n'as pas besoin de crier. Un seul qui ne rit pas change déjà la pièce."
+    }
+   ],
+   "image": "/assets/personnages/roi-biblique.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Quand le succès de l'autre fait mal",
+   "references": [
+    "1 Corinthiens 3:3"
+   ],
+   "blocs": [
+    {
+     "texte": "Saül et Jonathan ont vu le même David. Ils ont entendu les mêmes chants en son honneur. L'un a pris une lance, et l'autre a donné son manteau."
+    },
+    {
+     "texte": "La jalousie n'est pas une petite faiblesse. Elle abîme des églises entières."
     },
     {
      "verset": "1 Co 3:3"
     },
     {
-     "sous_titre": "D'où viennent les luttes ?"
+     "texte": "« Charnels » veut dire que l'on vit comme si Dieu n'était pas là."
     },
     {
-     "texte": "Jacques pose la question : d'où viennent les luttes et les querelles parmi vous ? N'est-ce pas de vos passions qui combattent dans vos membres ? Vous convoitez, et vous ne possédez pas. Derrière beaucoup de conflits entre chrétiens, il n'y a pas une question de doctrine, mais un désir frustré : une place, un titre, de l'argent, de l'attention."
-    },
-    {
-     "verset": "Jc 4:1-2"
-    },
-    {
-     "sous_titre": "Semer la discorde"
-    },
-    {
-     "texte": "Parmi les sept choses que l'Éternel a en horreur, la Bible cite « celui qui excite des querelles entre frères ». Le chrétien qui répand des rumeurs, qui rapporte à l'un ce que l'autre a dit, qui forme des groupes dans l'église, fait une œuvre que Dieu déteste."
-    },
-    {
-     "verset": "Pr 6:16-19"
+     "texte": "La jalousie grandit dans le noir. Alors mets-la à la lumière. Dis à Dieu : « Je suis jaloux de lui, parce qu'on l'a choisi. » Puis fais comme Jonathan, donne quelque chose. Un compliment sincère, une aide, une place. Il est difficile de rester jaloux de quelqu'un que l'on aide à réussir."
     }
-   ]
-  },
-  {
-   "numero": "6",
-   "titre": "Aimer concrètement, chaque semaine",
-   "references": [
-    "Rm 12:10",
-    "1 Th 4:9-10",
-    "1 P 1:22"
    ],
-   "blocs": [
-    {
-     "sous_titre": "Être les premiers à honorer"
-    },
-    {
-     "texte": "Paul dit : par amour fraternel, soyez pleins d'affection les uns pour les autres ; par honneur, usez de prévenances réciproques. Littéralement : devancez-vous les uns les autres dans l'honneur. Ne pas attendre que l'autre salue, que l'autre appelle, que l'autre demande pardon. Faire le premier pas."
-    },
-    {
-     "verset": "Rm 12:10"
-    },
-    {
-     "sous_titre": "Toujours plus"
-    },
-    {
-     "texte": "Paul écrit aux Thessaloniciens qu'ils n'ont pas besoin qu'on leur écrive au sujet de l'amour fraternel, car ils ont appris de Dieu à s'aimer. Mais il ajoute : nous vous exhortons à progresser de plus en plus. L'amour n'est jamais un examen réussi une fois pour toutes. On peut toujours aimer davantage."
-    },
-    {
-     "verset": "1 Th 4:9-10"
-    },
-    {
-     "sous_titre": "Ardemment, de tout cœur"
-    },
-    {
-     "texte": "Pierre demande de s'aimer « ardemment, de tout cœur ». Le mot évoque un muscle tendu, un effort. Aimer certains frères demande un effort. C'est normal. Ce n'est pas un échec de devoir faire un effort pour aimer ; c'est cela, l'amour chrétien."
-    },
-    {
-     "verset": "1 P 1:22"
-    },
-    {
-     "sous_titre": "Quelques gestes cette semaine"
-    },
-    {
-     "texte": "Appeler un frère que tu n'as pas vu depuis longtemps. Rendre visite à une famille en deuil. Aider un étudiant à payer ses frais. Partager un repas. Dire du bien d'un frère absent. Prier pour celui qui t'a blessé. Garder le secret de quelqu'un qui s'est confié. L'amour n'est pas d'abord un sentiment ; c'est une suite de choix concrets."
-    }
-   ]
+   "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
   },
   {
    "numero": "7",
-   "titre": "Jésus lave les pieds de ses disciples",
+   "titre": "La phrase que l'on rapporte",
    "references": [
-    "Jn 13:1-17",
-    "Lc 22:24-27",
-    "Ph 2:3-8"
+    "Proverbes 6:19"
    ],
    "blocs": [
     {
-     "sous_titre": "L'amour jusqu'au bout"
+     "texte": "« Je ne devrais pas te le dire, mais tu sais ce qu'il a raconté sur toi ? » Une phrase, et deux amis ne se parlent plus."
     },
     {
-     "texte": "Juste avant de donner le commandement nouveau, Jésus a fait un geste inoubliable. Jean raconte : avant la fête de Pâque, Jésus, sachant que son heure était venue de passer de ce monde au Père, et ayant aimé les siens qui étaient dans le monde, les aima jusqu'à la fin. Pendant le repas, il se leva de table, ôta ses vêtements, et prit un linge dont il se ceignit. Puis il versa de l'eau dans un bassin, et il se mit à laver les pieds des disciples."
+     "texte": "La Bible donne une liste de sept choses que Dieu a en horreur. On y trouve le mensonge et le sang innocent. La dernière surprend."
     },
     {
-     "verset": "Jn 13:1-17"
+     "verset": "Pr 6:19"
     },
     {
-     "texte": "Dans la maison juive de l'époque, quelqu'un devait laver les pieds des invités, couverts de poussière après avoir marché sur les routes. C'était le travail du serviteur le plus bas. Ce soir-là, il n'y avait pas de serviteur. Aucun des douze n'a pensé à le faire. Pire : Luc nous apprend que, pendant ce même repas, les disciples discutaient pour savoir lequel d'entre eux devait être estimé le plus grand."
+     "texte": "Celui qui sème la dispute entre frères est dans la même liste que celui qui tue."
     },
     {
-     "verset": "Lc 22:24-27"
+     "texte": "Avant d'envoyer un message sur quelqu'un, pose-toi trois questions. Est-ce vrai ? Est-ce que cela aide ? Est-ce que je l'écrirais s'il lisait par-dessus mon épaule ? Si une réponse est non, efface."
     },
     {
-     "texte": "Voilà la scène : douze hommes qui se disputent la première place, et leur Maître, le Fils de Dieu, qui prend le linge du serviteur et leur lave les pieds. Il a lavé les pieds de Pierre, qui allait le renier. Il a lavé les pieds de Judas, qui était déjà décidé à le trahir. Il a lavé les pieds de tous, y compris de ceux qui allaient s'enfuir quelques heures plus tard."
-    },
-    {
-     "sous_titre": "Comme je vous ai aimés"
-    },
-    {
-     "texte": "C'est après cela que Jésus leur a dit : si donc je vous ai lavé les pieds, moi, le Seigneur et le Maître, vous devez aussi vous laver les pieds les uns aux autres. Car je vous ai donné un exemple, afin que vous fassiez comme je vous ai fait. Puis il leur a donné le commandement nouveau. « Comme je vous ai aimés » : voilà la mesure. Pas comme toi tu t'aimes, ni comme les autres le méritent, mais comme il a lavé les pieds de Judas."
-    },
-    {
-     "sous_titre": "L'abaissement de Christ"
-    },
-    {
-     "texte": "Paul décrit le même esprit dans la lettre aux Philippiens : ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. Ayez en vous les sentiments qui étaient en Jésus-Christ : lui qui était en forme de Dieu, il s'est dépouillé lui-même, en prenant une forme de serviteur."
-    },
-    {
-     "verset": "Ph 2:3-8"
-    },
-    {
-     "sous_titre": "Que veut dire laver les pieds aujourd'hui ?"
-    },
-    {
-     "texte": "Il ne s'agit pas seulement d'un rite. Laver les pieds, c'est accepter de faire pour les autres les tâches que personne ne veut faire. Nettoyer la salle après la réunion. Garder les enfants d'une mère épuisée. Cuisiner pour une famille endeuillée. Accompagner à l'hôpital un frère que personne ne visite. Écouter patiemment quelqu'un qui répète toujours les mêmes plaintes."
-    },
-    {
-     "texte": "On raconte l'histoire d'un pasteur d'une grande église qui, chaque dimanche matin, arrivait une heure avant tout le monde pour balayer l'entrée et ranger les chaises. Un jour, un diacre lui a demandé : « Pasteur, pourquoi faites-vous cela ? Vous avez des jeunes pour ça. » Il a répondu : « Parce que mon Maître a lavé des pieds. Si je ne peux pas balayer une entrée, comment pourrais-je prétendre lui ressembler ? » Peu à peu, plusieurs membres ont pris l'habitude de venir plus tôt pour aider. L'église a changé d'atmosphère, parce que celui qui devait être le plus grand s'était fait le plus petit."
+     "texte": "Mais ne confonds pas. Dire la vérité pour protéger une victime n'est pas semer la dispute. C'est de l'amour."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/telephone.webp"
   },
   {
    "numero": "8",
-   "titre": "David et Jonathan : une amitié qui aime vraiment",
+   "titre": "Jésus pleura",
    "references": [
-    "1 S 18:1-4",
-    "1 S 19:1-7",
-    "1 S 20:30-42",
-    "2 S 9:1-7"
+    "Jean 11:35-36"
    ],
    "blocs": [
     {
-     "sous_titre": "Une âme liée"
+     "texte": "À Béthanie, Lazare est mort. Sa sœur Marie tombe aux pieds de Jésus, en larmes. Lui sait ce qu'il va faire. Dans quelques instants, Lazare sortira du tombeau."
     },
     {
-     "texte": "Voici un des plus beaux exemples d'amour fraternel dans la Bible. Jonathan était le fils du roi Saül, et normalement l'héritier du trône. David était un jeune berger devenu héros après avoir tué Goliath. Humainement, ces deux hommes auraient dû être rivaux. Mais la Bible dit : l'âme de Jonathan s'attacha à l'âme de David, et Jonathan l'aima comme son âme. Jonathan fit alliance avec David, parce qu'il l'aimait comme son âme. Il ôta le manteau qu'il portait, et le donna à David, avec ses vêtements, jusqu'à son épée, son arc et sa ceinture."
+     "texte": "Il aurait pu dire : « Arrête de pleurer, tu vas voir. »"
     },
     {
-     "verset": "1 S 18:1-4"
+     "verset": "Jn 11:35-36"
     },
     {
-     "texte": "Jonathan a donné à David son manteau royal, ses armes, ses vêtements : tous les signes de son statut de prince héritier. Il reconnaissait que Dieu avait choisi David, et il s'est effacé sans amertume."
+     "texte": "Il a pris le temps d'avoir mal avec elle. L'amour ne court pas tout de suite vers la solution."
     },
     {
-     "sous_titre": "Aimer, même en prenant des risques"
-    },
-    {
-     "texte": "Quand Saül a voulu faire mourir David, Jonathan a pris sa défense devant son père, au risque de provoquer sa colère. Il lui a dit : que le roi ne pèche point contre son serviteur David, car il n'a point péché contre toi, et ce qu'il a fait a été très utile pour toi. Il a risqué sa relation avec son père, son statut et même sa vie."
-    },
-    {
-     "verset": "1 S 19:1-7"
-    },
-    {
-     "texte": "Plus tard, Saül s'est mis en colère contre Jonathan et lui a lancé sa lance pour le frapper. Jonathan s'est levé de table dans une ardente colère, et il n'a pas mangé ce jour-là, car il était affligé au sujet de David. Quand ils se sont séparés, ils ont pleuré tous les deux, David plus encore."
-    },
-    {
-     "verset": "1 S 20:30-42"
-    },
-    {
-     "sous_titre": "Un amour qui dépasse la mort"
-    },
-    {
-     "texte": "Après la mort de Jonathan, David n'a pas oublié son ami. Des années plus tard, devenu roi, il a demandé : reste-t-il encore quelqu'un de la maison de Saül, pour que j'use envers lui de bonté à cause de Jonathan ? On lui a parlé de Mephiboscheth, un fils de Jonathan, boiteux des deux pieds. David l'a fait venir et lui a dit : ne crains point, car je veux user de bonté envers toi à cause de Jonathan, ton père. Je te rendrai toutes les terres de Saül, ton père, et tu mangeras toujours à ma table."
-    },
-    {
-     "verset": "2 S 9:1-7"
-    },
-    {
-     "texte": "Voilà ce que veut dire aimer comme Dieu aime : se souvenir, être fidèle, protéger la famille d'un ami même après sa mort. Mephiboscheth était boiteux, sans avenir ; David lui a donné une place à sa table de roi. Cela nous rappelle ce que Dieu a fait pour nous : nous étions boiteux, éloignés, dignes de rien, et il nous a assis à sa table."
-    },
-    {
-     "sous_titre": "Ce que nous apprenons de cette amitié"
-    },
-    {
-     "texte": "Jonathan et David nous montrent qu'un amour fraternel vrai accepte de se sacrifier pour l'autre, qu'il se réjouit du succès de l'autre au lieu de l'envier, qu'il protège dans l'absence, qu'il est fidèle dans les épreuves, qu'il se prolonge dans la bienveillance envers ceux qui restent. Beaucoup de chrétiens ont du mal à se réjouir quand un frère est béni, promu, ou reconnu. Jonathan nous apprend à dire : « Que Dieu te bénisse, tu le mérites. »"
+     "texte": "Quand un ami souffre, nous cherchons vite une belle phrase. Nous avons peur du silence. Assieds-toi plutôt. Tu peux dire : « Je n'ai pas les mots, mais je suis là. » Tu peux pleurer. Ce jour-là, les gens ont compris que Jésus aimait Lazare en regardant ses larmes."
     }
-   ]
+   ],
+   "image": "/assets/scenes-bibliques/resurrection-de-lazare.webp"
   },
   {
    "numero": "9",
-   "titre": "Jésus et ses amis de Béthanie",
+   "titre": "Chacun aime à sa manière",
    "references": [
-    "Jn 11:1-6",
-    "Jn 11:20-36",
-    "Jn 11:43-44",
-    "Jn 12:1-3"
+    "Jean 12:2"
    ],
    "blocs": [
     {
-     "sous_titre": "« Celui que tu aimes est malade »"
+     "texte": "Quelques jours plus tard, il y a un repas dans le même village. La Bible raconte que Marthe sert. Lazare est à table avec Jésus. Marie verse un parfum très cher."
     },
     {
-     "texte": "À Béthanie, un petit village près de Jérusalem, vivaient deux sœurs, Marthe et Marie, et leur frère Lazare. Jésus aimait aller chez eux. Un jour, Lazare tomba malade. Les sœurs envoyèrent dire à Jésus : Seigneur, voici, celui que tu aimes est malade. Et l'Évangile ajoute : or, Jésus aimait Marthe, et sa sœur, et Lazare."
+     "verset": "Jn 12:2"
     },
     {
-     "verset": "Jn 11:1-6"
+     "texte": "Ils sont trois dans la même maison, et ils ont trois manières d'aimer. L'une travaille, l'un reste assis tout près, l'autre donne ce qu'elle a de plus beau."
     },
     {
-     "texte": "Il est beau de voir que Jésus avait des amis. Il n'était pas seulement le Maître qui enseigne les foules ; il avait une maison où il se reposait, des gens qu'il connaissait par leur nom, avec qui il partageait des repas. L'amour fraternel n'est pas seulement un principe ; c'est aussi l'amitié simple et fidèle."
-    },
-    {
-     "sous_titre": "Jésus pleure avec ceux qui pleurent"
-    },
-    {
-     "texte": "Quand Jésus arriva, Lazare était mort depuis quatre jours. Marthe vint à sa rencontre, puis Marie, qui se jeta à ses pieds en pleurant : Seigneur, si tu eusses été ici, mon frère ne serait pas mort. Jésus, la voyant pleurer, elle et les Juifs qui étaient venus avec elle, frémit en son esprit, et fut tout ému. Il dit : où l'avez-vous mis ? Seigneur, lui répondirent-ils, viens et vois. Jésus pleura. Sur quoi les Juifs dirent : voyez comme il l'aimait."
-    },
-    {
-     "verset": "Jn 11:20-36"
-    },
-    {
-     "texte": "Jésus pleura. C'est le verset le plus court de la Bible, et l'un des plus profonds. Jésus savait qu'il allait ressusciter Lazare quelques minutes plus tard. Pourtant, il a pleuré. Il n'a pas dit à Marie : « Arrête de pleurer, j'ai la solution. » Il a d'abord pleuré avec elle. Aimer ses frères, c'est entrer dans leur douleur avant de vouloir la résoudre."
-    },
-    {
-     "sous_titre": "La puissance au service de l'amour"
-    },
-    {
-     "texte": "Puis Jésus cria d'une voix forte : Lazare, sors ! Et le mort sortit, les pieds et les mains liés de bandes, et le visage enveloppé d'un linge. Jésus leur dit : déliez-le, et laissez-le aller."
-    },
-    {
-     "verset": "Jn 11:43-44"
-    },
-    {
-     "texte": "Remarque que Jésus a demandé aux gens présents de délier Lazare. Il a fait le miracle, mais il a laissé aux autres le soin d'enlever les bandes. Dans l'Église, Dieu relève des personnes, mais il nous demande de les aider à se défaire de ce qui les lie encore : les habitudes, les blessures, la honte. L'amour fraternel participe à la libération."
-    },
-    {
-     "sous_titre": "Un repas d'amis"
-    },
-    {
-     "texte": "Six jours avant la Pâque, Jésus revint à Béthanie. On lui fit un souper ; Marthe servait, et Lazare était un de ceux qui se trouvaient à table avec lui. Marie prit une livre d'un parfum de nard pur de grand prix, oignit les pieds de Jésus, et elle lui essuya les pieds avec ses cheveux."
-    },
-    {
-     "verset": "Jn 12:1-3"
-    },
-    {
-     "texte": "Chacun aimait à sa manière : Marthe en servant, Lazare en étant présent, Marie en donnant ce qu'elle avait de plus précieux. Dans une famille d'église, les manières d'aimer sont différentes. Ne méprise pas celle des autres parce qu'elle n'est pas la tienne."
+     "texte": "Tu dis peut-être : « Il ne m'aime pas, il ne m'appelle jamais. » Mais il a réparé ton toit. Tu penses qu'elle est froide, et elle prie pour toi chaque soir. Demande à quelqu'un de ton entourage : « Qu'est-ce qui te montre que l'on t'aime ? » Sa réponse va t'étonner."
     }
-   ]
+   ],
+   "image": "/assets/eglise/table-sainte-cene.webp"
   },
   {
    "numero": "10",
-   "titre": "Aimer ceux qui sont difficiles à aimer",
+   "titre": "Aimer sans fermer les yeux",
    "references": [
-    "Mt 5:43-48",
-    "Lc 6:27-36",
-    "Ro 12:17-21",
-    "Col 3:13"
+    "Romains 12:9"
    ],
    "blocs": [
     {
-     "sous_titre": "Le défi de Jésus"
+     "texte": "Certains croient qu'aimer, c'est tout accepter. Paul met les deux choses dans la même phrase."
     },
     {
-     "texte": "Jésus a dit : vous avez appris qu'il a été dit : tu aimeras ton prochain, et tu haïras ton ennemi. Mais moi, je vous dis : aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous haïssent, et priez pour ceux qui vous maltraitent et qui vous persécutent, afin que vous soyez fils de votre Père qui est dans les cieux."
+     "verset": "Rm 12:9"
     },
     {
-     "verset": "Mt 5:43-48"
+     "texte": "« Sans hypocrisie » : sans jouer la comédie. L'amour vrai n'appelle pas le mal « bien » pour garder la paix."
     },
     {
-     "texte": "Si Jésus demande d'aimer nos ennemis, combien plus nos frères et sœurs en Christ, même quand ils nous agacent ou nous blessent. Il ajoute : si vous aimez ceux qui vous aiment, quelle récompense méritez-vous ? Les publicains aussi n'agissent-ils pas de même ? Aimer ceux qui nous aiment est facile. Ce qui est différent, ce qui ressemble à Dieu, c'est d'aimer ceux qui ne nous aiment pas."
-    },
-    {
-     "sous_titre": "Le mal par le bien"
-    },
-    {
-     "texte": "Paul écrit : ne rendez à personne le mal pour le mal. Si ton ennemi a faim, donne-lui à manger ; s'il a soif, donne-lui à boire. Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien."
-    },
-    {
-     "verset": "Ro 12:17-21"
-    },
-    {
-     "sous_titre": "Aimer ne veut pas dire sentir"
-    },
-    {
-     "texte": "Beaucoup de chrétiens pensent : « Je n'ai aucun sentiment d'amour pour cette personne, donc je ne peux pas l'aimer. » Mais l'amour biblique est d'abord une décision, un acte. On peut ne pas ressentir d'affection pour quelqu'un et décider de le servir, de prier pour lui, de dire du bien de lui, de lui pardonner. Les sentiments suivent souvent les actes. Quand tu pries chaque jour pour une personne difficile, tu découvres un jour que quelque chose a changé dans ton cœur."
-    },
-    {
-     "texte": "On raconte l'histoire de deux sœurs de la même église qui ne se parlaient plus à cause d'un malentendu sur un héritage. Un jour, la plus jeune est tombée malade. L'aînée, qui l'avait critiquée pendant des années, a pris ses enfants chez elle pendant plusieurs semaines. Elle disait : « Je n'avais pas de sentiment, mais je savais que c'était la chose à faire. » À la guérison de la plus jeune, elles ont pleuré ensemble dans les bras l'une de l'autre. Le geste avait précédé le sentiment, mais le sentiment était revenu."
-    },
-    {
-     "sous_titre": "Se supporter et se pardonner"
-    },
-    {
-     "texte": "Paul dit : supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi."
-    },
-    {
-     "verset": "Col 3:13"
+     "texte": "Une mère qui aime son fils ne finance pas sa drogue. Une amie sincère dit : « Cet homme te fait du mal. » Aimer quelqu'un qui te frappe ne t'oblige pas à rester à portée de ses coups. Mets-toi à l'abri, demande de l'aide, et parle aux autorités. Tu peux prier pour lui de loin."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
   },
   {
    "numero": "11",
-   "titre": "L'amour qui dit la vérité",
+   "titre": "Quand on ne ressent rien",
    "references": [
-    "Ép 4:15",
-    "Pr 27:5-6",
-    "Mt 18:15",
-    "Ga 6:1",
-    "1 Co 13:6"
+    "Matthieu 5:44"
    ],
    "blocs": [
     {
-     "sous_titre": "La vérité dans l'amour"
+     "texte": "« Je n'éprouve rien pour elle. Si je lui souris, je suis un hypocrite. » Beaucoup de chrétiens restent bloqués ici."
     },
     {
-     "texte": "Aimer ne veut pas dire tout laisser passer. Paul dit : en professant la vérité dans la charité, nous croîtrons à tous égards en celui qui est le chef, Christ."
+     "texte": "Jésus parle d'ennemis, et il donne des verbes."
     },
     {
-     "verset": "Ép 4:15"
+     "verset": "Mt 5:44"
     },
     {
-     "texte": "Il faut les deux : la vérité et l'amour. La vérité sans amour est cruelle, comme un chirurgien qui opère sans anesthésie. L'amour sans vérité est faible, comme un médecin qui ne dit jamais à son patient qu'il est malade. Le livre des Proverbes dit : les blessures d'un ami prouvent sa fidélité, mais les baisers d'un ennemi sont trompeurs."
+     "texte": "Bénir, faire du bien, prier. On peut faire ces trois choses avec un cœur encore froid. Ce n'est pas mentir. C'est obéir en attendant que le cœur suive."
     },
     {
-     "verset": "Pr 27:5-6"
-    },
-    {
-     "sous_titre": "Quand un frère tombe"
-    },
-    {
-     "texte": "Jésus dit : si ton frère a péché, va et reprends-le entre toi et lui seul. S'il t'écoute, tu as gagné ton frère. Paul demande : frères, si un homme vient à être surpris en quelque faute, vous qui êtes spirituels, redressez-le avec un esprit de douceur. Prends garde à toi-même, de peur que tu ne sois aussi tenté."
-    },
-    {
-     "verset": "Mt 18:15"
-    },
-    {
-     "verset": "Ga 6:1"
-    },
-    {
-     "texte": "L'amour n'est pas aveugle. Il voit le péché, mais il le dit avec douceur, en privé, avec le désir de restaurer. Celui qui reprend un frère devant tout le monde pour l'humilier n'agit pas par amour. L'amour, selon Paul, ne se réjouit point de l'injustice, mais il se réjouit de la vérité."
-    },
-    {
-     "verset": "1 Co 13:6"
+     "texte": "Choisis la personne avec qui c'est difficile. Pendant sept jours, demande à Dieu une bonne chose pour elle, comme tu le ferais pour toi. Rends-lui ensuite un petit service. Le sentiment viendra peut-être, ou peut-être pas. L'amour, lui, aura commencé."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/eau-et-the.webp"
   },
   {
    "numero": "12",
-   "titre": "Grandir dans l'amour",
+   "titre": "« Voyez comme ils s'aiment »",
    "references": [
-    "Ph 1:9-11",
-    "1 Th 3:12",
-    "1 Th 4:9-10",
-    "2 P 1:5-8",
-    "1 Jn 4:7-12"
+    "Jean 13:35"
    ],
    "blocs": [
     {
-     "sous_titre": "Une prière à faire chaque jour"
+     "texte": "Vers l'an 197, un chrétien d'Afrique du Nord appelé Tertullien prend la plume. On accuse les croyants de toutes sortes de crimes. Il explique qu'ils mettent de l'argent en commun. Cet argent sert à nourrir les pauvres, à les enterrer, et à aider les orphelins et les vieillards."
     },
     {
-     "texte": "Paul prie pour les Philippiens : ce que je demande dans mes prières, c'est que votre amour augmente de plus en plus en connaissance et en pleine intelligence pour le discernement des choses les meilleures."
+     "texte": "Il rapporte aussi ce que disent leurs voisins païens : « Voyez comme ils s'aiment. »"
     },
     {
-     "verset": "Ph 1:9-11"
+     "verset": "Jn 13:35"
     },
     {
-     "texte": "Il prie pareillement pour les Thessaloniciens : que le Seigneur augmente de plus en plus la charité que vous avez les uns pour les autres et pour tous."
+     "texte": "Jésus n'a pas dit que l'on nous reconnaîtrait à la taille de nos bâtiments. Il n'a pas parlé de l'autocollant sur la voiture."
     },
     {
-     "verset": "1 Th 3:12"
-    },
-    {
-     "texte": "L'amour n'est pas un don que l'on a ou que l'on n'a pas. Il se développe. Prie : « Seigneur, augmente mon amour pour mon église, pour mon conjoint, pour mes enfants, pour mes voisins, et même pour ceux qui m'ont blessé. »"
-    },
-    {
-     "sous_titre": "Ajouter l'amour à la foi"
-    },
-    {
-     "texte": "Pierre donne un chemin de croissance : faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la science, à la science la tempérance, à la tempérance la patience, à la patience la piété, à la piété l'amour fraternel, à l'amour fraternel la charité. Car, si ces choses sont en vous, et y croissent, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre Seigneur Jésus-Christ."
-    },
-    {
-     "verset": "2 P 1:5-8"
-    },
-    {
-     "texte": "L'amour fraternel est une étape, et la charité, l'amour de Dieu, en est le sommet. On y arrive par un chemin, avec de l'effort et la grâce."
-    },
-    {
-     "sous_titre": "Dieu est amour"
-    },
-    {
-     "texte": "Jean termine sa réflexion par ces mots : bien-aimés, aimons-nous les uns les autres ; car l'amour est de Dieu, et quiconque aime est né de Dieu et connaît Dieu. Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour. Personne n'a jamais vu Dieu ; si nous nous aimons les uns les autres, Dieu demeure en nous, et son amour est parfait en nous."
-    },
-    {
-     "verset": "1 Jn 4:7-12"
-    },
-    {
-     "texte": "Quand les gens voient un amour vrai entre les chrétiens, c'est comme s'ils voyaient quelque chose de Dieu, que personne n'a jamais vu. Voilà notre mission : rendre l'amour de Dieu visible."
+     "texte": "Que disent les voisins de ton église ? Que disent tes voisins de ta maison ? Ils ne liront peut-être jamais une Bible. Ils te lisent, toi."
     }
-   ]
+   ],
+   "image": "/assets/paysages/coucher-soleil-lac.webp"
   },
   {
    "numero": "13",
-   "titre": "Conclusion",
+   "titre": "Une chaise à la table du roi",
    "references": [
-    "1 Jn 4:19-21"
+    "2 Samuel 9:7"
    ],
    "blocs": [
     {
-     "texte": "Nous l'aimons, parce qu'il nous a aimés le premier. Si quelqu'un dit : j'aime Dieu, et qu'il haïsse son frère, c'est un menteur. Ton amour pour Dieu se mesure à ton amour pour le frère que tu as du mal à supporter."
+     "texte": "Les années ont passé. Jonathan est mort à la guerre. David est devenu roi, et il aurait pu tourner la page. Un jour, il demande s'il reste quelqu'un de la famille de Saül, à qui faire du bien."
     },
     {
-     "verset": "1 Jn 4:19-21"
+     "texte": "Il reste un fils de Jonathan, Mephiboscheth. Ses pieds sont infirmes. Il arrive devant le roi, et il tombe le visage contre terre. À cette époque, un nouveau roi pouvait faire tuer la famille de l'ancien."
+    },
+    {
+     "verset": "2 S 9:7"
+    },
+    {
+     "texte": "« À cause de Jonathan. » Un prince avait donné son manteau à un berger. Longtemps après, ce geste nourrit encore son fils."
+    },
+    {
+     "texte": "L'amour va plus loin que nous. Tu ne verras peut-être pas où finit ce que tu donnes cette semaine. Jean l'écrit très simplement : « Pour nous, nous l'aimons, parce qu'il nous a aimés le premier » (1 Jean 4:19)."
+    },
+    {
+     "texte": "Quel manteau peux-tu enlever, et sur quelles épaules ?"
     }
-   ]
+   ],
+   "image": "/assets/symboles/coupe-et-pain.webp"
   }
  ],
  "questions": [
   {
-   "question": "Qu'y a-t-il de nouveau dans le commandement de Jean 13:34 ?",
+   "question": "Qu'est-ce qui est nouveau dans le commandement de Jésus ?",
    "choix": [
     "Il faut aimer son prochain",
-    "La mesure : aimer comme Jésus nous a aimés",
-    "Il faut aimer seulement les chrétiens"
+    "La mesure : « comme je vous ai aimés »",
+    "Il faut aimer surtout ses amis"
    ],
    "reponse": 1,
-   "explication": "(Jean 13:34)",
+   "explication": "La loi disait « comme toi-même ». Jésus va plus loin (Jean 13:34).",
    "section": "1"
   },
   {
-   "question": "À quoi tous reconnaîtront-ils les disciples de Jésus ?",
+   "question": "Que donne Jonathan à David ?",
    "choix": [
-    "À leurs grandes églises",
-    "À leur amour les uns pour les autres",
-    "À leurs miracles"
+    "Une ville",
+    "Un troupeau",
+    "Son manteau, son épée, son arc et sa ceinture"
    ],
-   "reponse": 1,
-   "explication": "(Jean 13:35)",
-   "section": "1"
-  },
-  {
-   "question": "Selon 1 Jean 4:20, comment appelle-t-on celui qui dit aimer Dieu et hait son frère ?",
-   "choix": [
-    "Un faible",
-    "Un menteur",
-    "Un chrétien charnel"
-   ],
-   "reponse": 1,
-   "explication": "(1 Jean 4:20)",
-   "section": "5"
-  },
-  {
-   "question": "Selon 1 Corinthiens 3:3, que révèlent la jalousie et les disputes ?",
-   "choix": [
-    "Une grande spiritualité",
-    "Que nous sommes encore charnels",
-    "Un zèle pour Dieu"
-   ],
-   "reponse": 1,
-   "explication": "(1 Corinthiens 3:3)",
-   "section": "5"
-  },
-  {
-   "question": "D'où viennent les luttes entre chrétiens selon Jacques ?",
-   "choix": [
-    "Des différences de doctrine seulement",
-    "Des passions et des convoitises du cœur",
-    "Du diable seulement"
-   ],
-   "reponse": 1,
-   "explication": "(Jacques 4:1-2)",
-   "section": "5"
-  },
-  {
-   "question": "Que veut dire « usez de prévenances réciproques » ?",
-   "choix": [
-    "Attendre que l'autre fasse le premier pas",
-    "Devancer les autres dans l'honneur, faire le premier pas",
-    "Se méfier les uns des autres"
-   ],
-   "reponse": 1,
-   "explication": "(Romains 12:10)",
+   "reponse": 2,
+   "explication": "Il a donné les signes de son rang (1 Samuel 18:4).",
    "section": "6"
   },
   {
-   "question": "Que fait Jésus avant de donner le commandement nouveau ?",
+   "question": "Que fait Jésus devant Marie en larmes ?",
    "choix": [
-    "Il fait un discours",
-    "Il lave les pieds de ses disciples, même de Judas et de Pierre",
-    "Il prie en silence"
+    "Il pleure avec elle",
+    "Il lui demande d'arrêter",
+    "Il lui explique son plan"
    ],
-   "reponse": 1,
-   "explication": "Jean 13:1-17. L'amour est mesuré par ce geste.",
-   "section": "7"
-  },
-  {
-   "question": "Que montre l'amitié de David et Jonathan ?",
-   "choix": [
-    "Que l'amitié est rare",
-    "Un amour qui se réjouit du succès de l'autre, se sacrifie et protège même après la mort",
-    "Une rivalité secrète"
-   ],
-   "reponse": 1,
-   "explication": "1 Samuel 18-20 ; 2 Samuel 9.",
+   "reponse": 0,
+   "explication": "L'amour ne court pas tout de suite vers la solution (Jean 11:35).",
    "section": "8"
   },
   {
-   "question": "Que fait Jésus devant Marie qui pleure la mort de Lazare ?",
+   "question": "Comment commencer à aimer quelqu'un pour qui on ne ressent rien ?",
    "choix": [
-    "Il lui dit d'arrêter de pleurer",
-    "Il pleure avec elle, avant de ressusciter Lazare",
-    "Il s'en va"
+    "Attendre que le sentiment vienne",
+    "Le bénir, lui faire du bien, prier pour lui",
+    "L'éviter poliment"
    ],
    "reponse": 1,
-   "explication": "Jésus pleura (Jean 11:35). Aimer, c'est entrer dans la douleur de l'autre avant de vouloir la résoudre.",
-   "section": "9"
-  },
-  {
-   "question": "Comment aimer quelqu'un qu'on n'aime pas ?",
-   "choix": [
-    "Attendre de ressentir de l'affection",
-    "Par des actes : prier, servir, pardonner ; les sentiments suivent souvent",
-    "L'éviter"
-   ],
-   "reponse": 1,
-   "explication": "Luc 6:27-36 ; Romains 12:21.",
-   "section": "10"
-  },
-  {
-   "question": "Que veut dire « la vérité dans l'amour » ?",
-   "choix": [
-    "Tout laisser passer",
-    "Dire la vérité avec douceur et en privé, pour restaurer et non pour humilier",
-    "Corriger publiquement"
-   ],
-   "reponse": 1,
-   "explication": "Éphésiens 4:15 ; Galates 6:1.",
+   "explication": "Jésus nous donne des verbes (Matthieu 5:44).",
    "section": "11"
   },
   {
-   "question": "Qu'est-ce que l'amour de Dieu rend visible quand nous nous aimons ?",
+   "question": "Aimer quelqu'un qui me frappe, est-ce rester à portée de ses coups ?",
    "choix": [
-    "Rien",
-    "Dieu demeure en nous, et son amour est rendu parfait",
-    "Notre force"
+    "Oui, par amour",
+    "Oui, si je prie",
+    "Non. Je me mets à l'abri, et je demande de l'aide"
    ],
-   "reponse": 1,
-   "explication": "1 Jean 4:12.",
-   "section": "12"
+   "reponse": 2,
+   "explication": "On peut prier pour quelqu'un de loin.",
+   "section": "10"
+  },
+  {
+   "question": "Pourquoi David invite-t-il Mephiboscheth à sa table ?",
+   "choix": [
+    "À cause de Jonathan, son père",
+    "Parce qu'il est riche",
+    "Pour le surveiller"
+   ],
+   "reponse": 0,
+   "explication": "L'amour de Jonathan nourrissait encore son fils (2 Samuel 9:7).",
+   "section": "13"
   }
  ],
  "devoir": [
-  "Lis 1 Corinthiens 13 en mettant ton nom à la place du mot « amour ». Note les phrases où tu bloques.",
-  "Pense à un frère ou une sœur que tu as du mal à aimer. Fais pour lui un acte d'amour concret cette semaine.",
-  "Mémorise Jean 13:34-35."
+  "Lis 1 Corinthiens 13 avec ton prénom, puis avec le nom de Jésus.",
+  "Pendant sept jours, demande à Dieu une bonne chose pour une personne difficile.",
+  "Fais un compliment sincère à quelqu'un dont tu es jaloux.",
+  "Apprends par cœur Jean 13:34-35."
  ],
  "prieres_liees": [
   "theme:priere-aimer-et-pardonner"

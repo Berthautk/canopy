@@ -1,621 +1,384 @@
 {
  "id": "disciple-v3-03-amour-en-actes",
- "titre": "L'amour en actes",
+ "titre": "Deux deniers pour un inconnu",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Troisième leçon du volume 3 : l'amour chrétien se voit dans les mains, pas seulement dans les mots. Le bon Samaritain, la foi qui agit, porter les fardeaux les uns des autres, et l'aide concrète aux frères dans le besoin.",
- "decision": "Cette semaine, je montre mon amour par un geste concret envers quelqu'un dans le besoin.",
+ "resume": "Trois hommes voient le même blessé au bord de la route. Un seul s'arrête. Il ne parle pas d'amour : il a un bandage, une monture et deux pièces.",
+ "decision": "Cette semaine, je m'approche d'une personne dans le besoin, et je fais pour elle un geste précis.",
  "image": "/assets/scenes-bibliques/bon-samaritain.webp",
  "verset_de_base": "1 Jn 3:18",
- "lecture_minutes": 35,
+ "lecture_minutes": 18,
  "objectifs": [
-  "Comprendre que l'amour se prouve par des actes.",
-  "Apprendre de la parabole du bon Samaritain.",
-  "Porter concrètement les fardeaux des autres."
+  "Voir ceux que l'on ne voit plus.",
+  "Aider avec ce que tu as, même si c'est peu.",
+  "Aider avec sagesse, sans humilier et sans abîmer.",
+  "Prêter ta voix à celui que personne n'écoute."
  ],
- "introduction": "Un frère perd son travail. À l'église, tout le monde lui dit : « Courage, Dieu va pourvoir. On prie pour toi. » Puis chacun rentre chez soi. Le mois suivant, il n'a toujours rien pour payer le loyer. Personne n'a demandé ce dont il avait besoin.\n\nJean écrit : petits enfants, n'aimons pas en paroles et avec la langue, mais en actions et avec vérité (1 Jean 3:18). La leçon précédente parlait de ce qu'est l'amour. Celle-ci parle de ce que fait l'amour.",
+ "introduction": "La route descend de Jérusalem à Jéricho. Un homme y est couché. Des brigands l'ont dépouillé et frappé. Ils sont partis en le laissant à moitié mort.\n\nUn prêtre arrive. Il voit l'homme, et il passe. Un lévite, un autre serviteur du temple, arrive à son tour. Il voit l'homme, et il passe.\n\nPuis vient un Samaritain. Les Juifs et les Samaritains ne se fréquentaient pas. Lui aussi voit le blessé. Mais lui s'approche. Il soigne ses plaies avec de l'huile et du vin, et il le porte sur sa propre monture jusqu'à une auberge.\n\nLe lendemain, il sort deux deniers. C'est à peu près le salaire de deux journées de travail. Il les donne à l'aubergiste : « Aie soin de lui » (Luc 10:35).\n\nC'est une histoire que Jésus a racontée. Le Samaritain n'y prononce pas un seul discours sur l'amour. Il y a une monture, un bandage et deux pièces. De quoi est fait ton amour ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "La foi qui n'agit pas est morte",
+   "titre": "Ils ont vu tous les trois",
    "references": [
-    "Jc 2:15-17",
-    "Mt 7:21"
+    "Luc 10:33"
    ],
    "blocs": [
     {
-     "sous_titre": "Allez en paix, chauffez-vous"
+     "texte": "Relis l'histoire avec attention. Le prêtre a vu. Le lévite a vu. Le Samaritain a vu. Les yeux des trois hommes fonctionnaient très bien."
     },
     {
-     "texte": "Jacques donne un exemple : si un frère ou une sœur sont nus et manquent de la nourriture de chaque jour, et que l'un d'entre vous leur dise : allez en paix, chauffez-vous et vous rassasiez ! et que vous ne leur donniez pas ce qui est nécessaire au corps, à quoi cela sert-il ? Il en est ainsi de la foi : si elle n'a pas les œuvres, elle est morte en elle-même."
+     "verset": "Lc 10:33"
     },
     {
-     "verset": "Jc 2:15-17"
+     "texte": "La différence est dans le verbe qui suit. Deux hommes « passent outre », ils continuent leur chemin. Le troisième s'approche."
+    },
+    {
+     "texte": "Jésus ne dit pas pourquoi les deux premiers sont partis. Ils avaient sûrement une raison. Nous en avons toujours une : on est en retard, c'est peut-être un piège, quelqu'un d'autre va s'en occuper."
+    },
+    {
+     "texte": "Il est sage d'être prudent sur une route dangereuse. On peut appeler les secours sans s'exposer. Mais il faut faire quelque chose. L'amour commence quand on ralentit."
     }
-   ]
+   ],
+   "image": "/assets/photos/fardeau-homme-route.webp"
   },
   {
    "numero": "2",
-   "titre": "Le bon Samaritain",
+   "titre": "« Chauffez-vous ! »",
    "references": [
-    "Lc 10:30-37"
+    "Jacques 2:15-16"
    ],
    "blocs": [
     {
-     "sous_titre": "Ceux qui sont passés à côté"
+     "texte": "Un frère a perdu son travail. À la sortie du culte, on lui serre la main. « Courage, Dieu va pourvoir. On prie pour toi. » Chacun rentre manger. Lui rentre aussi, et le placard est vide."
     },
     {
-     "texte": "Un homme est attaqué par des brigands et laissé à moitié mort. Un prêtre passe, le voit, et passe de l'autre côté. Un Lévite fait de même. Deux hommes religieux, qui connaissaient la loi, qui avaient sans doute de bonnes raisons : ils étaient pressés, ils avaient peur, ils ne voulaient pas se rendre impurs."
+     "verset": "Jc 2:15-16"
     },
     {
-     "sous_titre": "Celui qui s'est arrêté"
+     "texte": "Jacques connaissait déjà cette phrase pieuse. Il demande : « À quoi cela sert-il ? »"
     },
     {
-     "texte": "Un Samaritain, un homme méprisé par les Juifs, le voit et est ému de compassion. Il s'approche, bande ses plaies, le met sur sa propre monture, le conduit à une hôtellerie, paie de sa poche et promet de revenir. Il a donné son temps, son argent, son confort, et il a pris un risque. Jésus a terminé par ces mots : va, et toi, fais de même."
-    },
-    {
-     "verset": "Lc 10:30-37"
+     "texte": "Prier pour quelqu'un est une grande chose. Mais parfois, Dieu a déjà mis la réponse dans ta cuisine. Avant de dire « je prie pour toi », demande-toi si tu peux aussi porter un sac de riz. Et quand tu promets de prier, fais-le tout de suite, avec la personne, en deux phrases."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
   },
   {
    "numero": "3",
-   "titre": "Porter les fardeaux les uns des autres",
+   "titre": "« De quoi as-tu besoin ? »",
    "references": [
-    "Ga 6:2",
-    "Rm 12:13",
-    "Rm 12:15"
+    "Galates 6:2"
    ],
    "blocs": [
     {
-     "sous_titre": "Accomplir la loi de Christ"
-    },
-    {
-     "texte": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ. Un fardeau peut être matériel : la nourriture, le loyer, les frais d'hôpital. Il peut être pratique : un déménagement, une garde d'enfants, une démarche administrative. Il peut être émotionnel : un deuil, une dépression, un divorce."
+     "texte": "Un fardeau est une charge trop lourde pour un seul dos. Paul ne demande pas de la regarder avec pitié."
     },
     {
      "verset": "Ga 6:2"
     },
     {
-     "sous_titre": "Pourvoir aux besoins des saints"
+     "texte": "Nous nous trompons souvent en aidant. On offre des vêtements à celui qui a besoin d'une ordonnance. On donne des conseils à celle qui voudrait seulement que l'on garde ses enfants deux heures."
     },
     {
-     "texte": "Pourvoyez aux besoins des saints. Exercez l'hospitalité. Réjouissez-vous avec ceux qui se réjouissent ; pleurez avec ceux qui pleurent. Être présent à l'enterrement, à l'hôpital, au tribunal, c'est déjà porter le fardeau."
-    },
-    {
-     "verset": "Rm 12:13"
+     "texte": "Il suffit de demander : « De quoi as-tu besoin, concrètement ? » Beaucoup répondront : « De rien, merci. » Ils ont honte. Alors propose une chose précise. « Je vais au marché jeudi, je te rapporte quoi ? » « Je t'accompagne à l'hôpital mardi. » Une proposition précise est plus facile à accepter."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/aide-colis.webp"
   },
   {
    "numero": "4",
-   "titre": "Avec sagesse et vérité",
+   "titre": "L'homme à la porte",
    "references": [
-    "2 Th 3:10-12",
-    "1 Tm 5:3-4",
-    "Mt 6:3-4"
+    "Luc 16:20-21"
    ],
    "blocs": [
     {
-     "sous_titre": "Aider sans entretenir la paresse"
+     "texte": "Jésus a raconté une autre histoire. Un homme riche fait la fête chaque jour. Devant sa porte est couché un pauvre qui s'appelle Lazare."
     },
     {
-     "texte": "Paul dit : si quelqu'un ne veut pas travailler, qu'il ne mange pas non plus. L'amour en actes n'est pas de financer la paresse de quelqu'un qui refuse de travailler. Aider vraiment, c'est parfois donner un poisson, et souvent aider à trouver une canne à pêche : un apprentissage, un petit commerce, un contact pour un emploi."
+     "verset": "Lc 16:20-21"
     },
     {
-     "verset": "2 Th 3:10-12"
+     "texte": "Le riche ne le frappe pas. Il ne le chasse pas. Il passe devant lui, c'est tout. À la longue, on ne voit plus quelqu'un que l'on voit tous les jours."
     },
     {
-     "sous_titre": "La famille d'abord"
+     "texte": "Remarque un détail. Dans l'histoire, le riche n'a pas de nom. Le pauvre, lui, en a un. Dieu le connaît."
     },
     {
-     "texte": "Paul demande que les veuves soient d'abord aidées par leurs enfants et petits-enfants. L'Église ne remplace pas la famille ; elle la soutient."
-    },
-    {
-     "verset": "1 Tm 5:3-4"
-    },
-    {
-     "sous_titre": "Dans le secret"
-    },
-    {
-     "texte": "Que ta main gauche ne sache pas ce que fait ta droite. Aide sans humilier. Ne raconte pas partout ce que tu as donné à tel frère."
-    },
-    {
-     "verset": "Mt 6:3-4"
+     "texte": "Qui est sur ton trajet ? Le gardien, la femme qui vend des beignets, le jeune qui dort près du dépôt. Commence par apprendre son nom. On aide mieux quelqu'un quand on sait comment il s'appelle."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
   },
   {
    "numero": "5",
-   "titre": "L'Église primitive en actes",
+   "titre": "Le repas d'un enfant",
    "references": [
-    "Ac 4:32-35",
-    "Ac 11:27-30",
-    "2 Co 8:1-5"
+    "Jean 6:9"
    ],
    "blocs": [
     {
-     "sous_titre": "Personne n'était dans le besoin"
+     "texte": "Le soir tombe, et la foule a faim. Il y a cinq mille hommes, sans compter les autres. Les disciples ont une idée raisonnable : que chacun rentre chez soi. Jésus leur répond : « Donnez-leur vous-mêmes à manger » (Marc 6:37)."
     },
     {
-     "texte": "Dans les premiers jours de l'Église, la multitude de ceux qui avaient cru n'était qu'un cœur et qu'une âme. Ceux qui possédaient des champs ou des maisons les vendaient et apportaient le prix aux apôtres, et l'on distribuait à chacun selon qu'il en avait besoin. Il n'y avait parmi eux aucun indigent. Ce n'était pas un système imposé : c'était l'amour de Christ qui débordait."
+     "texte": "Ils font le calcul. Il faudrait deux cents deniers, plus d'une demi-année de salaire. André a bien trouvé un garçon avec son repas."
     },
     {
-     "verset": "Ac 4:32-35"
+     "verset": "Jn 6:9"
     },
     {
-     "sous_titre": "La collecte pour la famine"
+     "texte": "C'est notre question à tous. « Qu'est-ce que cela pour tant de gens ? » Jésus n'a pas grondé l'enfant parce qu'il avait peu. Il a pris ce peu, et il a remercié."
     },
     {
-     "texte": "Quand le prophète Agabus annonça une famine, les disciples d'Antioche résolurent d'envoyer, chacun selon ses moyens, un secours aux frères de Judée. Une église jeune, composée surtout d'anciens païens, a aidé l'église mère de Jérusalem. La générosité ne dépend pas de l'ancienneté ni de la richesse."
-    },
-    {
-     "verset": "Ac 11:27-30"
-    },
-    {
-     "sous_titre": "Les Macédoniens pauvres et généreux"
-    },
-    {
-     "texte": "Paul raconte que les églises de Macédoine, au milieu de grandes épreuves et d'une pauvreté profonde, ont donné selon leurs moyens et même au-delà, de leur plein gré. Ils ont supplié Paul de leur accorder la grâce de participer. Nous disons souvent : quand j'aurai plus, je donnerai. Les Macédoniens ont donné de leur pauvreté."
-    },
-    {
-     "verset": "2 Co 8:1-5"
+     "texte": "Tu ne nourriras pas ta ville. Tu peux nourrir une famille ce soir. Donne à Jésus ce qui tient dans ton panier, et laisse-lui le calcul."
     }
-   ]
+   ],
+   "image": "/assets/scenes-bibliques/multiplication-des-pains.webp"
   },
   {
    "numero": "6",
-   "titre": "Les fardeaux de notre temps",
+   "titre": "Deux petites pièces",
    "references": [
-    "Pr 3:27-28",
-    "Es 58:6-7",
-    "Jc 1:27"
+    "Marc 12:43-44"
    ],
    "blocs": [
     {
-     "sous_titre": "Ne pas remettre à demain"
+     "texte": "« Quand j'aurai plus d'argent, je donnerai. » On peut dire cela pendant quarante ans."
     },
     {
-     "texte": "Le Proverbe dit : ne refuse pas un bienfait à celui qui y a droit, quand tu as le pouvoir de l'accorder. Ne dis pas à ton prochain : va et reviens, demain je donnerai, quand tu as de quoi donner. Combien de fois avons-nous dit « je vais voir » à quelqu'un qui avait besoin aujourd'hui ?"
+     "texte": "Au temple, des riches versaient de grosses sommes. Une veuve pauvre a mis deux petites pièces. Jésus a appelé ses disciples pour leur montrer cela."
     },
     {
-     "verset": "Pr 3:27-28"
+     "verset": "Mc 12:43-44"
     },
     {
-     "sous_titre": "Le jeûne que Dieu aime"
+     "texte": "Dieu ne compte pas comme une banque. Il voit ce qui reste dans la main après le don."
     },
     {
-     "texte": "Dieu dit par Ésaïe que le jeûne qui lui plaît, c'est de détacher les chaînes de la méchanceté, de partager son pain avec celui qui a faim, de faire entrer dans sa maison les malheureux sans asile, de couvrir celui qui est nu. On peut jeûner trois jours et fermer son cœur au voisin qui a faim. Dieu ne veut pas de ce jeûne-là."
-    },
-    {
-     "verset": "Es 58:6-7"
-    },
-    {
-     "sous_titre": "Des situations concrètes"
-    },
-    {
-     "texte": "Une famille ne peut pas payer l'hôpital. Un frère est en prison. Une veuve est chassée de sa maison par la belle-famille. Un jeune a eu son admission mais n'a pas de quoi payer l'inscription. Un orphelin dort dehors. Ce sont les fardeaux de nos églises aujourd'hui. Une église qui prie pour eux sans jamais se cotiser, sans jamais visiter, sans jamais accompagner aux démarches, n'a pas encore compris l'amour en actes. La religion pure, dit Jacques, c'est de visiter les orphelins et les veuves dans leurs afflictions."
-    },
-    {
-     "verset": "Jc 1:27"
+     "texte": "Mais écoute bien ceci. Jésus a admiré cette femme, il ne l'a pas fait payer. Personne n'a le droit de prendre ces versets pour arracher le dernier argent d'un pauvre. Un don se fait librement. Si tu n'as pas d'argent, tu as peut-être une heure, une oreille, un bol de plus sur la table."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/jarre-argile.webp"
   },
   {
    "numero": "7",
-   "titre": "« Donnez-leur vous-mêmes à manger »",
+   "titre": "Dans la ville malade",
    "references": [
-    "Mc 6:34-44",
-    "Jn 6:8-13",
-    "2 Co 9:6-8"
+    "1 Jean 3:16"
    ],
    "blocs": [
     {
-     "sous_titre": "La compassion de Jésus"
+     "texte": "Vers l'an 260, une terrible épidémie frappe Alexandrie, en Égypte. L'évêque de la ville s'appelle Denys. Il écrit une lettre, et l'historien Eusèbe nous l'a gardée."
     },
     {
-     "texte": "Une grande foule avait suivi Jésus dans un lieu désert. Quand il sortit de la barque, il vit une grande foule, et fut ému de compassion pour eux, parce qu'ils étaient comme des brebis qui n'ont point de berger ; et il se mit à leur enseigner beaucoup de choses. L'heure avançait. Les disciples se sont approchés : ce lieu est désert, et l'heure est déjà avancée ; renvoie-les, afin qu'ils aillent dans les campagnes et dans les villages des environs, pour s'acheter de quoi manger."
+     "texte": "Denys raconte que beaucoup de gens fuyaient leurs propres parents malades. On les laissait mourir dans la rue. Des chrétiens, eux, sont restés auprès des malades. Ils les ont lavés, nourris et veillés. Certains sont tombés malades à leur tour, et ils en sont morts."
     },
     {
-     "verset": "Mc 6:34-44"
+     "verset": "1 Jn 3:16"
     },
     {
-     "texte": "La réponse des disciples semble raisonnable. Ce n'était pas leur faute si la foule avait faim. Ils n'avaient pas les moyens de nourrir cinq mille hommes. Mais Jésus leur a répondu : donnez-leur vous-mêmes à manger."
-    },
-    {
-     "sous_titre": "« Que sont ces petites choses pour tant de gens ? »"
-    },
-    {
-     "texte": "Les disciples ont fait le calcul : il faudrait deux cents deniers de pain, environ huit mois de salaire. André a trouvé un jeune garçon qui avait cinq pains d'orge et deux poissons. Il a dit, avec un peu de découragement : mais qu'est-ce que cela pour tant de gens ?"
-    },
-    {
-     "verset": "Jn 6:8-13"
-    },
-    {
-     "texte": "Jésus a pris les pains, il a rendu grâces, il les a distribués. Tous ont mangé à satiété, et on a ramassé douze paniers de restes. Le miracle a commencé avec ce qu'un enfant avait accepté de donner."
-    },
-    {
-     "sous_titre": "La leçon pour nous"
-    },
-    {
-     "texte": "Face aux grands besoins, nous avons souvent la même réaction que les disciples : « Ce n'est pas notre responsabilité. Nous n'avons pas assez. Que les autorités s'en occupent. » Jésus nous dit encore : donnez-leur vous-mêmes. Il ne nous demande pas de tout faire, mais de donner ce que nous avons. Il fait le reste."
-    },
-    {
-     "texte": "Paul dit : celui qui sème peu moissonnera peu, et celui qui sème abondamment moissonnera abondamment. Que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. Et Dieu peut vous combler de toutes sortes de grâces, afin que, possédant toujours en toutes choses de quoi satisfaire à tous vos besoins, vous ayez encore en abondance pour toute bonne œuvre."
-    },
-    {
-     "verset": "2 Co 9:6-8"
-    },
-    {
-     "texte": "On raconte l'histoire d'un groupe de jeunes dans une ville de province, qui voyaient chaque soir des enfants de la rue dormir près de la gare. Ils se disaient : « Nous sommes étudiants, nous n'avons rien. » Un soir, l'un d'eux a lu Marc 6. Ils ont décidé de mettre chacun un peu d'argent pour préparer une marmite de riz le samedi soir. La première fois, ils ont nourri douze enfants. Des commerçants les ont vus et ont commencé à leur donner du riz et de l'huile. Deux ans plus tard, une église locale a ouvert un petit foyer d'accueil pour ces enfants. Tout avait commencé avec une marmite et l'obéissance de quelques étudiants."
+     "texte": "Aujourd'hui, si une maladie est contagieuse, écoute les soignants, protège-toi et ne prends pas de risque inutile. Tu peux rester présent autrement. Un appel chaque soir, un repas déposé devant la porte, des médicaments achetés. La pire douleur du malade est souvent de croire qu'on l'a oublié."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/medecin-et-patiente.webp"
   },
   {
    "numero": "8",
-   "titre": "Le pauvre à la porte",
+   "titre": "L'œil de l'aveugle",
    "references": [
-    "Lc 16:19-31",
-    "Pr 21:13",
-    "Pr 14:31",
-    "1 Jn 3:17"
+    "Job 29:15-16"
    ],
    "blocs": [
     {
-     "sous_titre": "Le riche et Lazare"
+     "texte": "Job a tout perdu. Assis dans sa douleur, il se souvient de sa vie d'avant. Il pourrait parler de ses troupeaux. Il parle d'autre chose."
     },
     {
-     "texte": "Jésus a raconté l'histoire d'un homme riche, vêtu de pourpre et de fin lin, qui chaque jour menait joyeuse et brillante vie. Un pauvre, nommé Lazare, était couché à sa porte, couvert d'ulcères, et désireux de se rassasier des miettes qui tombaient de la table du riche. Les chiens venaient encore lécher ses ulcères."
+     "verset": "Jb 29:15-16"
     },
     {
-     "verset": "Lc 16:19-31"
+     "texte": "Regarde comme c'est précis. Job n'aidait pas « les pauvres » en général. Pour l'aveugle, il devenait un œil. Au boiteux, il servait de pied. Il s'adaptait à chacun."
     },
     {
-     "texte": "Le riche n'a pas frappé Lazare. Il ne l'a pas chassé. Il ne l'a pas volé. Il ne l'a simplement pas vu. Il passait devant lui chaque jour, et il ne faisait rien. Après la mort, les situations se sont inversées. Le riche, dans le tourment, a demandé que Lazare vienne lui rafraîchir la langue avec un peu d'eau. Abraham lui a répondu : mon enfant, souviens-toi que tu as reçu tes biens pendant ta vie, et que Lazare a eu les maux pendant la sienne."
-    },
-    {
-     "texte": "Cette parabole ne dit pas que les riches vont tous en enfer et que les pauvres vont tous au ciel. Elle montre le danger de l'indifférence. Le péché du riche n'est pas d'avoir été riche, mais d'avoir vécu à côté de la souffrance sans la voir."
-    },
-    {
-     "sous_titre": "Fermer son oreille"
-    },
-    {
-     "texte": "Le livre des Proverbes dit : celui qui ferme son oreille au cri du pauvre criera lui-même et n'aura point de réponse."
-    },
-    {
-     "verset": "Pr 21:13"
-    },
-    {
-     "texte": "Et encore : opprimer le pauvre, c'est outrager celui qui l'a fait ; mais avoir pitié de l'indigent, c'est l'honorer."
-    },
-    {
-     "verset": "Pr 14:31"
-    },
-    {
-     "texte": "Chaque pauvre est créé à l'image de Dieu. Le mépriser, c'est mépriser son Créateur."
-    },
-    {
-     "sous_titre": "Qui est à ta porte ?"
-    },
-    {
-     "texte": "Jean dit : si quelqu'un possède les biens du monde, et que, voyant son frère dans le besoin, il lui ferme ses entrailles, comment l'amour de Dieu demeure-t-il en lui ?"
-    },
-    {
-     "verset": "1 Jn 3:17"
-    },
-    {
-     "texte": "Qui est à ta porte ? Un voisin qui n'a plus de travail. Une veuve qui ne peut pas payer l'école de ses enfants. Un vieil homme abandonné. Un jeune qui dort mal parce qu'il a faim. Demande à Dieu de t'ouvrir les yeux sur les Lazare qui sont près de toi."
+     "texte": "Pour celui qui ne sait pas lire, tu peux être l'œil qui lit la lettre de l'école. Pour la grand-mère du deuxième étage, sois le pied qui descend à la pharmacie. Qu'est-ce qui manque à cette personne, et que toi, tu as ?"
     }
-   ]
+   ],
+   "image": "/assets/scenes-bibliques/guerison-aveugle.webp"
   },
   {
    "numero": "9",
-   "titre": "Job, père des pauvres",
+   "titre": "Prêter sa voix",
    "references": [
-    "Jb 29:11-17",
-    "Jb 31:16-22",
-    "Pr 31:8-9",
-    "Mi 6:8"
+    "Proverbes 31:8-9"
    ],
    "blocs": [
     {
-     "sous_titre": "Le témoignage de Job"
-    },
-    {
-     "texte": "Dans ses souffrances, Job s'est souvenu de la manière dont il vivait autrefois. Ce qu'il raconte est un modèle d'amour en actes : l'oreille qui m'entendait me disait heureux, l'œil qui me voyait me rendait témoignage ; car je sauvais le pauvre qui implorait du secours, et l'orphelin qui manquait d'appui. La bénédiction du malheureux venait sur moi ; je remplissais de joie le cœur de la veuve. J'étais l'œil de l'aveugle et le pied du boiteux. J'étais le père des misérables, j'examinais la cause de l'inconnu. Je brisais la mâchoire de l'injuste, et j'arrachais de ses dents la proie."
-    },
-    {
-     "verset": "Jb 29:11-17"
-    },
-    {
-     "texte": "Remarque la variété : Job sauvait le pauvre, soutenait l'orphelin, réjouissait la veuve, guidait l'aveugle, aidait le boiteux, défendait l'inconnu au tribunal, et s'opposait à l'injuste. L'amour en actes n'est pas seulement donner de l'argent. C'est aussi prendre la défense, accompagner, guider, protéger."
-    },
-    {
-     "sous_titre": "Un examen de conscience"
-    },
-    {
-     "texte": "Au chapitre 31, Job fait une sorte d'examen de conscience devant Dieu : si j'ai refusé aux pauvres ce qu'ils demandaient, si j'ai fait languir les yeux de la veuve, si j'ai mangé seul mon pain, sans que l'orphelin en ait eu sa part, si j'ai vu le malheureux manquer de vêtements, l'indigent n'avoir point de couverture… que mon épaule se détache de sa jointure, que mon bras tombe et qu'il se brise !"
-    },
-    {
-     "verset": "Jb 31:16-22"
-    },
-    {
-     "texte": "Tu peux faire cet examen toi aussi. As-tu mangé seul ton pain, alors qu'un orphelin avait faim près de chez toi ?"
-    },
-    {
-     "sous_titre": "Ouvrir la bouche pour le muet"
-    },
-    {
-     "texte": "Le livre des Proverbes dit : ouvre ta bouche pour le muet, pour la cause de tous les délaissés. Ouvre ta bouche, juge avec justice, et défends le malheureux et l'indigent."
+     "texte": "Il y a des besoins qu'un repas ne règle pas. Une veuve est chassée de sa maison par la famille de son mari. Un enfant porte des marques de coups. Un employé n'est pas payé, et il a peur de parler."
     },
     {
      "verset": "Pr 31:8-9"
     },
     {
-     "texte": "Il y a des personnes qui ne peuvent pas se défendre : une veuve dont la belle-famille veut prendre les biens, un enfant maltraité, un employé exploité, une personne handicapée moquée. L'amour en actes peut consister à prendre leur défense, à les accompagner devant les autorités, à parler pour eux."
+     "texte": "« Le muet », ici, c'est celui que personne n'écoute. L'aimer, c'est l'accompagner au bureau, garder les papiers, trouver un avocat ou une association, et témoigner."
     },
     {
-     "sous_titre": "Ce que Dieu demande"
+     "texte": "Si un enfant te confie qu'on lui fait du mal, crois-le. Ne lui promets pas le secret. Parle aux personnes qui peuvent le protéger, même si l'agresseur est connu et respecté."
     },
     {
-     "texte": "Le prophète Michée résume : on t'a fait connaître, ô homme, ce qui est bien ; et ce que l'Éternel demande de toi, c'est que tu pratiques la justice, que tu aimes la miséricorde, et que tu marches humblement avec ton Dieu."
-    },
-    {
-     "verset": "Mi 6:8"
+     "texte": "Mets-toi à côté du plus faible, pas à sa place. Demande-lui ce qu'il veut, et avance avec lui."
     }
-   ]
+   ],
+   "image": "/assets/evangelisation/dialogue-entre-femmes.webp"
   },
   {
    "numero": "10",
-   "titre": "Donner de son nécessaire",
+   "titre": "Aider sans abîmer",
    "references": [
-    "Mc 12:41-44",
-    "Ac 10:1-4",
-    "Hé 13:16"
+    "2 Thessaloniciens 3:10"
    ],
    "blocs": [
     {
-     "sous_titre": "La pite de la veuve"
+     "texte": "À Thessalonique, certains croyants avaient cessé de travailler. Ils vivaient chez les autres, et ils s'occupaient des affaires de tout le monde."
     },
     {
-     "texte": "Jésus était assis vis-à-vis du tronc du temple et regardait comment la foule y mettait de l'argent. Plusieurs riches mettaient beaucoup. Il vint aussi une pauvre veuve, qui mit deux petites pièces, faisant un quart de sou. Alors Jésus, appelant ses disciples, leur dit : je vous le dis en vérité, cette pauvre veuve a donné plus qu'aucun de ceux qui ont mis dans le tronc ; car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu'elle possédait, tout ce qu'elle avait pour vivre."
+     "verset": "2 Th 3:10"
     },
     {
-     "verset": "Mc 12:41-44"
+     "texte": "Lis bien ce verset. Paul parle de celui qui « ne veut pas » travailler. Il ne parle pas de celui qui cherche et ne trouve pas, ni du malade, ni de la mère épuisée."
     },
     {
-     "texte": "Dieu ne regarde pas la somme, mais le cœur et le sacrifice. Les pauvres peuvent aussi pratiquer l'amour en actes. Personne n'est trop pauvre pour donner quelque chose : un repas partagé, un service, une visite, une prière."
+     "texte": "Le Samaritain a donné un bandage, une nuit d'auberge, et la promesse de revenir. Il a aidé le blessé à se remettre debout. C'est un bon modèle. On peut payer un outil, apprendre un métier, écrire un CV ensemble."
     },
     {
-     "sous_titre": "Corneille, dont les aumônes sont montées devant Dieu"
-    },
-    {
-     "texte": "Corneille était un officier romain, pieux et craignant Dieu. Il faisait beaucoup d'aumônes au peuple, et priait Dieu continuellement. Un ange lui est apparu et lui a dit : tes prières et tes aumônes sont montées devant Dieu, et il s'en est souvenu."
-    },
-    {
-     "verset": "Ac 10:1-4"
-    },
-    {
-     "texte": "Les gestes d'amour ne sont pas perdus. Ils montent devant Dieu, comme une offrande. Et dans l'histoire de Corneille, Dieu a répondu en lui envoyant Pierre, qui lui a annoncé l'Évangile."
-    },
-    {
-     "sous_titre": "Des sacrifices qui plaisent à Dieu"
-    },
-    {
-     "texte": "L'épître aux Hébreux dit : et n'oubliez pas la bienfaisance et la libéralité, car c'est à de tels sacrifices que Dieu prend plaisir."
-    },
-    {
-     "verset": "Hé 13:16"
+     "texte": "Et si tu n'as pas les moyens, dis-le avec douceur. Un non honnête respecte plus qu'une promesse oubliée."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/marche-de-village.webp"
   },
   {
    "numero": "11",
-   "titre": "Des gestes concrets, aujourd'hui",
+   "titre": "Sans appareil photo",
    "references": [
-    "Ga 6:9-10",
-    "Ja 1:27",
-    "Mt 5:16",
-    "Col 3:23-24"
+    "Matthieu 6:3-4"
    ],
    "blocs": [
     {
-     "sous_titre": "Faire du bien à tous"
+     "texte": "Un groupe apporte des sacs de nourriture dans un quartier. Chacun sourit, le téléphone est prêt. Au milieu de l'image, une femme baisse la tête. Demain, tout son quartier saura qu'elle n'avait rien à manger."
     },
     {
-     "texte": "Paul dit : ne nous lassons pas de faire le bien ; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas. Ainsi donc, pendant que nous en avons l'occasion, pratiquons le bien envers tous, et surtout envers les frères en la foi."
+     "verset": "Mt 6:3-4"
     },
     {
-     "verset": "Ga 6:9-10"
+     "texte": "Jésus ne défend pas de faire connaître une œuvre pour que d'autres participent. Il nous protège contre le besoin d'être admirés."
     },
     {
-     "texte": "Envers tous, et surtout envers les frères. L'Église doit d'abord prendre soin de ses propres membres, mais elle ne doit pas s'arrêter là. Le voisin musulman, l'enfant du quartier, le prisonnier, le malade d'un autre village sont aussi des personnes que Dieu nous appelle à aimer."
-    },
-    {
-     "sous_titre": "La religion pure"
-    },
-    {
-     "texte": "Jacques dit : la religion pure et sans tache, devant Dieu notre Père, consiste à visiter les orphelins et les veuves dans leurs afflictions, et à se préserver des souillures du monde."
-    },
-    {
-     "verset": "Ja 1:27"
-    },
-    {
-     "sous_titre": "Quelques idées"
-    },
-    {
-     "texte": "Voici quelques idées concrètes pour vivre l'amour en actes. Payer les frais de scolarité d'un enfant d'une famille pauvre. Rendre visite chaque semaine à une personne âgée seule. Accompagner un malade à l'hôpital, l'aider à acheter ses médicaments. Donner une partie de sa récolte ou de ses provisions à une famille dans le besoin. Aider un jeune à trouver du travail, en le recommandant, en l'aidant à écrire son CV. Organiser avec ta cellule une collecte de vêtements. Offrir tes compétences gratuitement : un médecin qui consulte, un avocat qui conseille, un menuisier qui répare. Visiter les prisonniers. Soutenir un orphelinat."
-    },
-    {
-     "sous_titre": "Faire de bon cœur"
-    },
-    {
-     "texte": "Paul dit : tout ce que vous faites, faites-le de bon cœur, comme pour le Seigneur et non pour des hommes, sachant que vous recevrez du Seigneur l'héritage pour récompense. Servez Christ, le Seigneur."
-    },
-    {
-     "verset": "Col 3:23-24"
-    },
-    {
-     "sous_titre": "Que votre lumière luise"
-    },
-    {
-     "texte": "Jésus a dit : que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
-    },
-    {
-     "verset": "Mt 5:16"
-    },
-    {
-     "texte": "L'amour en actes est une prédication silencieuse. Beaucoup de personnes qui n'écoutent pas nos sermons sont touchées par nos gestes. Mais attention : le but n'est pas notre gloire, c'est celle du Père. On aide parce que Dieu nous a aimés, pas pour qu'on parle de nous."
-    },
-    {
-     "texte": "On raconte l'histoire d'une infirmière chrétienne dans un hôpital public, qui passait chaque soir, après son service, à côté des lits des malades qui n'avaient pas de famille pour leur apporter à manger. Elle partageait son propre repas, tout simplement. Un jour, un homme qu'elle avait aidé, un ancien militaire, lui a demandé : « Pourquoi faites-vous cela ? » Elle a répondu : « Parce que Jésus a fait beaucoup plus pour moi. » Il a voulu en savoir plus. Avant de sortir de l'hôpital, il avait donné sa vie à Jésus."
+     "texte": "Avant de publier, demande-toi : « Est-ce que je voudrais être sur cette photo, si c'était moi qui recevais ? » Ne raconte pas dans l'église à qui tu as donné. Et si la personne ne te remercie pas, ce n'est pas grave. Ton Père était là, et il a vu."
     }
-   ]
+   ],
+   "image": "/assets/vie-chretienne/entraide-don.webp"
   },
   {
    "numero": "12",
-   "titre": "Conclusion",
+   "titre": "La note chez l'aubergiste",
    "references": [
-    "Mt 25:35-40"
+    "Matthieu 25:40"
    ],
    "blocs": [
     {
-     "texte": "J'ai eu faim, et vous m'avez donné à manger ; j'étais étranger, et vous m'avez recueilli ; j'étais malade, et vous m'avez visité. Toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+     "texte": "Pense au lendemain matin. Le blessé ouvre les yeux dans un lit. Ses plaies sont bandées. Il demande peut-être qui l'a amené. L'aubergiste montre deux pièces, et une promesse : « Ce que tu dépenseras de plus, je te le rendrai à mon retour. »"
     },
     {
-     "verset": "Mt 25:35-40"
+     "texte": "Jésus a fini son histoire par un ordre très court : « Va, et toi, fais de même » (Luc 10:37)."
+    },
+    {
+     "texte": "Un jour, il racontera l'autre côté. Des gens lui diront : « Seigneur, quand t'avons-nous vu avoir faim ? » Voici sa réponse."
+    },
+    {
+     "verset": "Mt 25:40"
+    },
+    {
+     "texte": "Nous ne sommes pas sauvés par nos bonnes actions. C'est Jésus qui nous a ramassés le premier sur le bord de la route. Il a tout payé. Ceux qu'il a relevés apprennent à s'arrêter."
+    },
+    {
+     "texte": "Il y a quelqu'un sur ta route cette semaine. Tu l'as déjà vu. Approche-toi."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
   }
  ],
  "questions": [
   {
-   "question": "Que dit Jacques de la foi sans les œuvres ?",
+   "question": "Quelle est la différence entre les trois voyageurs ?",
    "choix": [
-    "Elle suffit",
-    "Elle est morte en elle-même",
-    "Elle est cachée"
+    "Un seul a vu le blessé",
+    "Un seul était riche",
+    "Les trois ont vu, mais un seul s'est approché"
    ],
-   "reponse": 1,
-   "explication": "(Jacques 2:17)",
+   "reponse": 2,
+   "explication": "Les deux premiers sont passés sans s'arrêter (Luc 10:31-33).",
    "section": "1"
   },
   {
-   "question": "Qu'a dit Jésus à la fin de la parabole du bon Samaritain ?",
+   "question": "Que vaut-il mieux dire à quelqu'un qui est en difficulté ?",
    "choix": [
-    "Prie pour lui",
-    "Va, et toi, fais de même",
-    "Le prêtre avait raison"
+    "« De quoi as-tu besoin, concrètement ? »",
+    "« Courage, ça ira »",
+    "« Appelle-moi si tu veux »"
    ],
-   "reponse": 1,
-   "explication": "(Luc 10:37)",
-   "section": "2"
-  },
-  {
-   "question": "Que dit Galates 6:2 ?",
-   "choix": [
-    "Chacun porte son fardeau seul",
-    "Portez les fardeaux les uns des autres",
-    "Le fardeau est une punition"
-   ],
-   "reponse": 1,
-   "explication": "(Galates 6:2)",
+   "reponse": 0,
+   "explication": "Une proposition précise est plus facile à accepter.",
    "section": "3"
   },
   {
-   "question": "Que se passait-il dans l'Église de Jérusalem selon Actes 4:34 ?",
+   "question": "Quel est le mal que fait le riche à Lazare ?",
    "choix": [
-    "Les riches gardaient tout",
-    "Il n'y avait parmi eux aucun indigent",
-    "Chacun s'occupait de soi"
+    "Il le frappe",
+    "Il passe devant lui sans rien faire",
+    "Il lui vole son pain"
    ],
    "reponse": 1,
-   "explication": "(Actes 4:34)",
-   "section": "5"
+   "explication": "À la longue, il ne le voyait plus (Luc 16:20-21).",
+   "section": "4"
   },
   {
-   "question": "Comment ont donné les églises de Macédoine ?",
+   "question": "Que font des chrétiens d'Alexandrie pendant l'épidémie ?",
    "choix": [
-    "Seulement de leur superflu",
-    "Selon leurs moyens et au-delà, malgré une profonde pauvreté",
-    "Sous la contrainte"
+    "Ils quittent la ville",
+    "Ils ferment leurs portes",
+    "Ils restent, et ils soignent les malades"
    ],
-   "reponse": 1,
-   "explication": "(2 Corinthiens 8:2-3)",
-   "section": "5"
-  },
-  {
-   "question": "Quel est le jeûne que Dieu aime selon Ésaïe 58 ?",
-   "choix": [
-    "Un jeûne sans eau",
-    "Partager son pain, accueillir le malheureux, couvrir celui qui est nu",
-    "Un jeûne de quarante jours"
-   ],
-   "reponse": 1,
-   "explication": "(Ésaïe 58:6-7)",
-   "section": "6"
-  },
-  {
-   "question": "Qu'a répondu Jésus aux disciples qui voulaient renvoyer la foule ?",
-   "choix": [
-    "Renvoyez-les",
-    "Donnez-leur vous-mêmes à manger",
-    "Priez pour eux"
-   ],
-   "reponse": 1,
-   "explication": "Marc 6:37. Le miracle a commencé avec les cinq pains d'un enfant.",
+   "reponse": 2,
+   "explication": "L'évêque Denys le raconte dans une lettre.",
    "section": "7"
   },
   {
-   "question": "Quel était le péché du riche dans la parabole de Lazare ?",
+   "question": "De qui parle Paul quand il dit : « Qu'il ne mange pas non plus » ?",
    "choix": [
-    "Il avait frappé Lazare",
-    "Il était indifférent : il passait chaque jour devant la souffrance sans la voir",
-    "Il était riche"
+    "De celui qui ne veut pas travailler",
+    "De celui qui ne trouve pas de travail",
+    "De celui qui est malade"
    ],
-   "reponse": 1,
-   "explication": "Luc 16:19-31.",
-   "section": "8"
-  },
-  {
-   "question": "Que faisait Job pour les autres, selon Job 29 ?",
-   "choix": [
-    "Rien",
-    "Il secourait le pauvre, l'orphelin, la veuve, l'aveugle, et défendait l'inconnu",
-    "Il donnait seulement de l'argent"
-   ],
-   "reponse": 1,
-   "explication": "Job 29:11-17. L'amour en actes, c'est aussi défendre.",
-   "section": "9"
-  },
-  {
-   "question": "Pourquoi la pauvre veuve a-t-elle donné plus que les riches ?",
-   "choix": [
-    "Parce qu'elle a donné une grosse somme",
-    "Parce qu'elle a donné de son nécessaire, tout ce qu'elle avait",
-    "Parce qu'elle était connue"
-   ],
-   "reponse": 1,
-   "explication": "Marc 12:41-44.",
+   "reponse": 0,
+   "explication": "« Si quelqu'un ne veut pas travailler » (2 Thessaloniciens 3:10).",
    "section": "10"
   },
   {
-   "question": "Qu'est-ce que la religion pure selon Jacques 1:27 ?",
+   "question": "Un enfant te confie qu'on lui fait du mal. Que fais-tu ?",
    "choix": [
-    "Aller beaucoup à l'église",
-    "Visiter les orphelins et les veuves, et se préserver du monde",
-    "Jeûner souvent"
+    "Je lui promets de garder le secret",
+    "Je le crois, et je parle à ceux qui peuvent le protéger",
+    "J'attends d'être sûr"
    ],
    "reponse": 1,
-   "explication": "Jacques 1:27.",
-   "section": "11"
+   "explication": "Aimer, c'est aussi prêter sa voix (Proverbes 31:8-9).",
+   "section": "9"
   }
  ],
  "devoir": [
-  "Demande à un frère ou une sœur en difficulté : « De quoi as-tu besoin concrètement ? » Puis fais quelque chose.",
-  "Visite une personne malade, en deuil ou âgée cette semaine.",
-  "Lis Luc 10:25-37 et écris qui est ton « homme au bord du chemin » aujourd'hui."
+  "Demande à une personne en difficulté : « De quoi as-tu besoin, concrètement ? » Puis agis.",
+  "Apprends le nom de quelqu'un que tu croises chaque jour sans lui parler.",
+  "Rends visite à une personne malade, âgée ou en deuil, ou appelle-la.",
+  "Fais un don ou un service dont tu ne parleras à personne."
  ],
  "prieres_liees": [
   "theme:priere-aimer-et-pardonner",

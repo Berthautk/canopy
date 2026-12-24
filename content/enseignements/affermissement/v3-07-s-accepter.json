@@ -1,612 +1,387 @@
 {
  "id": "disciple-v3-07-s-accepter",
- "titre": "S'accepter les uns les autres",
+ "titre": "Le publicain et le zélote",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Septième leçon du volume 3 : tribalisme, classes sociales, favoritisme. Christ a détruit le mur de séparation, et l'Église doit accueillir chacun comme Christ l'a accueilli, sans acception de personnes.",
- "decision": "J'accueille chacun comme Christ m'a accueilli, sans favoriser personne selon sa tribu ou son rang.",
+ "resume": "L'un travaillait pour l'occupant, l'autre portait un nom de résistant. Jésus les a mis à la même table. Tribu, argent, passé : l'Église où chacun a une chaise.",
+ "decision": "J'accueille chacun comme Christ m'a accueilli, sans regarder sa tribu, sa peau ou son argent.",
  "image": "/assets/eglise/accueil-a-la-porte.webp",
  "verset_de_base": "Rm 15:7",
- "lecture_minutes": 34,
+ "lecture_minutes": 18,
  "objectifs": [
-  "Comprendre que Christ a uni des peuples ennemis en un seul corps.",
-  "Rejeter le tribalisme et le favoritisme dans l'église.",
-  "Accueillir concrètement celui qui est différent."
+  "Comprendre que la croix a renversé les murs.",
+  "Reconnaître tes préjugés, et cesser de les répéter.",
+  "Traiter le pauvre et le riche de la même manière.",
+  "Faire de la place à quelqu'un de différent."
  ],
- "introduction": "Dans beaucoup d'églises, les gens se regroupent par tribu, par langue, par région ou par niveau social. On choisit les responsables parce qu'ils sont du même village que le pasteur. On place les riches devant et les pauvres derrière. On regarde de haut celui qui vient d'un autre pays.\n\nPaul écrit : accueillez-vous donc les uns les autres, comme Christ vous a accueillis, pour la gloire de Dieu (Romains 15:7). Le mot accueillir veut dire recevoir quelqu'un comme un membre de sa famille. Christ t'a accueilli alors que tu étais ennemi de Dieu. Tu ne peux pas refuser d'accueillir ton frère.",
+ "introduction": "Jésus choisit douze hommes. Luc nous donne la liste. On la lit vite, comme un appel à l'école. Pourtant, il y a de la dynamite dans cette liste.\n\nD'un côté, Matthieu. Il était publicain. Il ramassait l'argent des impôts, au service du pouvoir. Pour beaucoup de Juifs, un publicain était un voleur et un traître.\n\nDe l'autre, « Simon, appelé le zélote » (Luc 6:15). Un zélote est un homme brûlant de zèle. On donnait ce nom à des Juifs prêts à se battre pour leur loi et pour leur peuple, contre les Romains.\n\nL'un travaillait avec l'occupant. L'autre portait un nom de résistant. Dans la rue, ils auraient pu changer de trottoir.\n\nJésus les a appelés tous les deux. Pendant trois ans, ils ont mangé le même pain. Quelle personne serais-tu surpris de trouver assise à côté de toi ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "Christ a détruit le mur",
+   "titre": "La table de Matthieu",
    "references": [
-    "Ep 2:14-16",
-    "Ga 3:28",
-    "Ap 7:9"
+    "Matthieu 9:12"
    ],
    "blocs": [
     {
-     "sous_titre": "Un seul homme nouveau"
+     "texte": "Le jour où Matthieu a suivi Jésus, il y a eu un repas chez lui. La maison s'est remplie de gens que les croyants sérieux évitaient. Des religieux ont demandé pourquoi Jésus mangeait avec eux."
     },
     {
-     "texte": "Juifs et païens se méprisaient profondément. Paul dit que Christ est notre paix, lui qui des deux n'en a fait qu'un, et qui a renversé le mur de séparation, l'inimitié. Si Christ a pu réunir Juifs et Grecs, il peut réunir toutes les tribus de ton pays dans une même église."
+     "verset": "Mt 9:12"
     },
     {
-     "verset": "Ep 2:14-16"
+     "texte": "Jésus n'a pas dit que leurs péchés n'étaient pas graves. Un médecin ne dit pas au malade qu'il va bien. Mais il entre dans la chambre."
     },
     {
-     "sous_titre": "Tous un en Christ"
-    },
-    {
-     "texte": "Il n'y a plus ni Juif ni Grec, il n'y a plus ni esclave ni libre, il n'y a plus ni homme ni femme ; car tous vous êtes un en Jésus-Christ. Cela ne veut pas dire que les différences disparaissent, mais qu'elles ne donnent plus de rang devant Dieu."
-    },
-    {
-     "verset": "Ga 3:28"
-    },
-    {
-     "sous_titre": "La foule du ciel"
-    },
-    {
-     "texte": "Jean a vu au ciel une grande foule, que personne ne pouvait compter, de toute nation, de toute tribu, de tout peuple et de toute langue. Le ciel sera multi-ethnique. Une église tribale ne ressemble pas au ciel."
-    },
-    {
-     "verset": "Ap 7:9"
+     "texte": "L'accueil ne veut pas dire que l'on approuve tout. Il veut dire que l'on fait de la place. Matthieu n'a pas changé de vie pour avoir le droit de manger avec Jésus. Jésus a mangé avec lui, et sa vie a changé."
     }
-   ]
+   ],
+   "image": "/assets/photos/prier-famille-repas.webp"
   },
   {
    "numero": "2",
-   "titre": "Pas d'acception de personnes",
+   "titre": "Le mur est tombé",
    "references": [
-    "Jc 2:1-4",
-    "Ac 10:34-35"
+    "Éphésiens 2:14"
    ],
    "blocs": [
     {
-     "sous_titre": "Le riche et le pauvre"
+     "texte": "Dans le temple de Jérusalem, une barrière de pierre arrêtait les étrangers. Des écriteaux les prévenaient. Celui qui la passait risquait la mort. Les archéologues ont retrouvé un de ces écriteaux."
     },
     {
-     "texte": "Jacques décrit une scène : un homme entre avec un anneau d'or et un habit magnifique, on lui dit : assieds-toi ici à cette place d'honneur. Un pauvre entre avec un habit sale, on lui dit : tiens-toi là debout. Jacques dit : ne faites-vous pas en vous-mêmes une distinction, et ne jugez-vous pas sous l'inspiration de pensées mauvaises ?"
+     "verset": "Ép 2:14"
     },
     {
-     "verset": "Jc 2:1-4"
+     "texte": "Paul choisit bien son image. « L'inimitié », c'est la haine entre deux peuples. Jésus n'a pas demandé aux uns de sauter par-dessus le mur. Il l'a fait tomber, par sa mort."
     },
     {
-     "sous_titre": "Dieu ne fait pas de favoritisme"
-    },
-    {
-     "texte": "Pierre, qui ne voulait pas entrer chez un païen, a compris : en vérité, je reconnais que Dieu ne fait point acception de personnes, mais qu'en toute nation celui qui le craint et qui pratique la justice lui est agréable."
-    },
-    {
-     "verset": "Ac 10:34-35"
+     "texte": "Quand nous mettons à part des gens à cause de leur village, de leur langue ou de leur peau, nous ramassons les pierres. Nous reconstruisons ce que la croix a démoli."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/temple.webp"
   },
   {
    "numero": "3",
-   "titre": "Pierre repris par Paul",
+   "titre": "Une place près du ventilateur",
    "references": [
-    "Ga 2:11-14"
+    "Jacques 2:9"
    ],
    "blocs": [
     {
-     "sous_titre": "Même un apôtre peut tomber"
+     "texte": "Deux hommes entrent dans l'église. Le premier descend d'une belle voiture. On court lui trouver un siège au premier rang. L'autre a une chemise déchirée. On lui montre le fond, d'un geste."
     },
     {
-     "texte": "À Antioche, Pierre mangeait avec les chrétiens d'origine païenne. Puis, quand des Juifs de Jérusalem sont arrivés, il s'est retiré par peur de ce qu'ils diraient. Paul l'a repris publiquement, parce qu'il ne marchait pas selon la vérité de l'Évangile. Le tribalisme et le favoritisme ne sont pas de petites questions de culture. Ils touchent à la vérité de l'Évangile."
+     "texte": "Jacques avait vu cette scène. Seuls les habits ont changé."
     },
     {
-     "verset": "Ga 2:11-14"
+     "verset": "Jc 2:9"
+    },
+    {
+     "texte": "« Faire acception de personnes » veut dire traiter les gens selon leur apparence ou leur argent. Jacques appelle cela un péché."
+    },
+    {
+     "texte": "Observe-toi dimanche. À qui souris-tu en premier ? Pour qui te lèves-tu ? Un jour, essaie l'inverse. Garde la meilleure place pour la femme qui est venue à pied avec deux enfants."
     }
-   ]
+   ],
+   "image": "/assets/eglise/assemblee-au-culte.webp"
   },
   {
    "numero": "4",
-   "titre": "Accueillir concrètement",
+   "titre": "Le jour où Pierre a changé de table",
    "references": [
-    "He 13:2",
-    "Lv 19:34"
+    "Galates 2:12"
    ],
    "blocs": [
     {
-     "sous_titre": "Celui qui est nouveau"
+     "texte": "À Antioche, Pierre mangeait avec des chrétiens qui n'étaient pas juifs. Tout allait bien. Puis des gens de Jérusalem sont arrivés. Pierre a quitté la table, et il s'est tenu à l'écart."
     },
     {
-     "texte": "Quand un étranger, un nouveau ou un pauvre entre dans ton église, va vers lui. Salue-le. Assieds-toi à côté de lui. Invite-le à manger. N'oubliez pas l'hospitalité ; car, en l'exerçant, quelques-uns ont logé des anges, sans le savoir."
+     "verset": "Ga 2:12"
     },
     {
-     "verset": "He 13:2"
+     "texte": "Les « circoncis », ce sont les croyants juifs venus de Jérusalem. Pierre savait la vérité. Dieu la lui avait montrée. Mais il a eu peur du regard des siens. Et les autres l'ont suivi."
     },
     {
-     "sous_titre": "Comme un indigène"
-    },
-    {
-     "texte": "Dieu disait déjà à Israël : vous traiterez l'étranger en séjour parmi vous comme un indigène du milieu de vous ; vous l'aimerez comme vous-mêmes, car vous avez été étrangers."
-    },
-    {
-     "verset": "Lv 19:34"
+     "texte": "Le mépris vient souvent de la peur. On rit d'une plaisanterie sur une autre ethnie, pour ne pas être le seul à ne pas rire. Paul a parlé à Pierre en face. Tu peux dire, sans crier : « Il est mon frère. Ne parle pas de lui comme cela devant moi. »"
     }
-   ]
+   ],
+   "image": "/assets/photos/grandir-groupe-manguier.webp"
   },
   {
    "numero": "5",
-   "titre": "L'Évangile franchit toutes les barrières",
+   "titre": "La femme de Moïse",
    "references": [
-    "Ac 8:26-39",
-    "Ac 10:28",
-    "Ac 13:1"
+    "Nombres 12:1"
    ],
    "blocs": [
     {
-     "sous_titre": "L'eunuque éthiopien"
+     "texte": "Moïse avait épousé une femme éthiopienne. Sa sœur Marie et son frère Aaron se sont mis à parler contre lui à cause d'elle."
     },
     {
-     "texte": "Philippe a été envoyé par l'ange sur une route déserte vers un homme d'Éthiopie, un haut fonctionnaire de la reine. Cet Africain lisait Ésaïe sans comprendre. Philippe lui a annoncé Jésus, et il a été baptisé sur la route. Dès le début, l'Évangile a franchi les barrières de race, de langue et de pays. Il n'y a pas de peuple trop loin pour Dieu."
+     "verset": "Nb 12:1"
     },
     {
-     "verset": "Ac 8:26-39"
+     "texte": "Puis ils ajoutent : « Est-ce seulement par Moïse que l'Éternel parle ? » On comprend que la jalousie se cachait derrière la critique. L'étrangère servait de prétexte."
     },
     {
-     "sous_titre": "Pierre chez Corneille"
+     "texte": "Dieu a défendu Moïse, et Marie a été frappée de la lèpre. Moïse n'a pas dit : « Bien fait. » Il a crié : « O Dieu, je te prie, guéris-la ! » (Nombres 12:13)"
     },
     {
-     "texte": "Pierre a dit à Corneille : « Vous savez qu'il est défendu à un Juif de se lier avec un étranger ou d'entrer chez lui ; mais Dieu m'a appris à ne regarder aucun homme comme souillé et impur. » Il a fallu une vision répétée trois fois pour que Pierre franchisse cette porte. Nos préjugés sont parfois si profonds qu'il faut que Dieu insiste."
-    },
-    {
-     "verset": "Ac 10:28"
-    },
-    {
-     "sous_titre": "L'équipe d'Antioche"
-    },
-    {
-     "texte": "L'église d'Antioche avait des prophètes et des docteurs : Barnabas, un Juif de Chypre ; Siméon appelé Niger, c'est-à-dire « le Noir » ; Lucius de Cyrène, en Afrique du Nord ; Manahen, élevé avec un prince ; et Saul de Tarse. Des origines, des couleurs et des classes différentes, servant ensemble. C'est cette église mélangée que le Saint-Esprit a choisie pour envoyer les premiers missionnaires."
-    },
-    {
-     "verset": "Ac 13:1"
+     "texte": "Une belle-fille venue d'une autre région connaît parfois ces repas où l'on parle d'elle comme si elle n'était pas là. Si elle est chez toi, apprends son plat préféré. Demande-lui de te parler de sa mère."
     }
-   ]
+   ],
+   "image": "/assets/personnages/femme-foulard-en-priere.webp"
   },
   {
    "numero": "6",
-   "titre": "Le tribalisme et le favoritisme aujourd'hui",
+   "titre": "Un char sur la route de Gaza",
    "references": [
-    "Jc 2:8-9",
-    "Ph 2:3",
-    "1 Tm 5:21"
+    "Actes 8:30-31"
    ],
    "blocs": [
     {
-     "sous_titre": "Dans le choix des responsables"
+     "texte": "Un haut fonctionnaire africain rentre chez lui. Il s'occupe des trésors de la reine d'Éthiopie. Assis sur son char, il lit le prophète Ésaïe, et il n'y comprend rien. Dieu envoie Philippe, qui court à côté du char."
     },
     {
-     "texte": "Quand on choisit des diacres ou des anciens parce qu'ils sont du village du pasteur, parce qu'ils sont riches, ou parce qu'ils parlent la langue du groupe dominant, on désobéit à la Parole. Paul adjure Timothée : « Observe ces choses sans prévention, et ne fais rien par faveur. » Les critères bibliques sont le caractère, la foi et le service, pas la tribu."
+     "verset": "Ac 8:30-31"
     },
     {
-     "verset": "1 Tm 5:21"
+     "texte": "L'homme l'invite à s'asseoir. Philippe lui parle de Jésus. Un peu plus loin, ils voient de l'eau, et le voyageur demande : « Qu'est-ce qui empêche que je sois baptisé ? » (Actes 8:36)"
     },
     {
-     "sous_titre": "Dans le mariage"
+     "texte": "Rien ne l'empêche. Ni sa peau, ni son pays, ni son corps blessé d'eunuque."
     },
     {
-     "texte": "Beaucoup de familles chrétiennes refusent qu'un enfant épouse un chrétien d'une autre ethnie, tout en acceptant un non-croyant de la même ethnie. C'est mettre la tribu au-dessus de Christ. La Bible demande d'épouser « dans le Seigneur » ; elle ne demande jamais d'épouser dans sa tribu."
-    },
-    {
-     "sous_titre": "Dans les paroles"
-    },
-    {
-     "texte": "Les plaisanteries sur les autres tribus, les surnoms méprisants, les généralisations (« les gens de telle région sont tous voleurs ») blessent et divisent. Jacques dit que si vous faites acception de personnes, vous commettez un péché, vous êtes condamnés par la loi comme des transgresseurs. Un chrétien ne rit pas de ces choses."
-    },
-    {
-     "verset": "Jc 2:8-9"
+     "texte": "L'Évangile n'est pas arrivé en Afrique avec les bateaux des Européens. Il est parti vers l'Afrique sur ce char, avec un homme joyeux."
     }
-   ]
+   ],
+   "image": "/assets/photos/bible-taxi.webp"
   },
   {
    "numero": "7",
-   "titre": "Un publicain et un zélote dans la même équipe",
+   "titre": "Le prophète en colère",
    "references": [
-    "Mt 10:2-4",
-    "Mt 9:9-13",
-    "Lc 6:15",
-    "Jn 17:20-21"
+    "Jonas 4:2"
    ],
    "blocs": [
     {
-     "sous_titre": "Deux hommes que tout opposait"
+     "texte": "Dieu envoie Jonas à Ninive, chez des ennemis cruels. Jonas s'enfuit. Il finit par y aller, et la ville se tourne vers Dieu. Tu crois qu'il est content ? Il est furieux."
     },
     {
-     "texte": "Quand Jésus a choisi ses douze apôtres, il a mis ensemble des hommes très différents. Parmi eux, il y avait Matthieu, le publicain, et Simon, le zélote."
+     "verset": "Jon 4:2"
     },
     {
-     "verset": "Mt 10:2-4"
+     "texte": "Il connaissait la bonté de Dieu, et c'est elle qui le dérangeait. Il la voulait pour son peuple, pas pour ceux-là."
     },
     {
-     "texte": "Un publicain était un Juif qui collectait les impôts pour les Romains, l'occupant étranger. Le peuple les considérait comme des traîtres et des voleurs. Un zélote, au contraire, faisait partie d'un mouvement nationaliste qui voulait chasser les Romains, parfois par la violence. Pour un zélote, un publicain était un collaborateur de l'ennemi, quelqu'un qu'on pouvait même tuer."
+     "texte": "Le livre se ferme sur une question de Dieu, et nous n'entendons pas la réponse de Jonas. À nous de répondre."
     },
     {
-     "verset": "Lc 6:15"
-    },
-    {
-     "texte": "Et pourtant, Jésus a appelé ces deux hommes à le suivre ensemble. Ils ont marché côte à côte pendant trois ans, mangé à la même table, dormi sous le même ciel, servi le même Maître."
-    },
-    {
-     "sous_titre": "Le repas chez Matthieu"
-    },
-    {
-     "texte": "Quand Jésus a appelé Matthieu, celui-ci a organisé un repas chez lui avec beaucoup de publicains et de gens de mauvaise vie. Les pharisiens ont critiqué : pourquoi votre maître mange-t-il avec les publicains et les gens de mauvaise vie ? Jésus a répondu : ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades. Je ne suis pas venu appeler des justes, mais des pécheurs."
-    },
-    {
-     "verset": "Mt 9:9-13"
-    },
-    {
-     "sous_titre": "Ce que cela nous apprend"
-    },
-    {
-     "texte": "L'Église n'est pas un club de gens qui se ressemblent. C'est une famille où Dieu met ensemble des personnes que le monde sépare : des anciens ennemis politiques, des gens de tribus rivales, des riches et des pauvres, des diplômés et des illettrés. Ce qui les unit n'est pas leur origine ni leur opinion, mais leur Maître."
-    },
-    {
-     "texte": "Dans nos pays, les élections divisent parfois les familles et les églises. Des chrétiens se détestent parce qu'ils ne soutiennent pas le même parti. Souviens-toi de Matthieu et de Simon : ils n'ont pas cessé d'avoir des opinions, mais ils ont mis Jésus au-dessus de leurs opinions."
-    },
-    {
-     "texte": "Jésus a prié pour que tous soient un, afin que le monde croie que le Père l'a envoyé. L'unité entre des personnes très différentes est un témoignage puissant."
-    },
-    {
-     "verset": "Jn 17:20-21"
+     "texte": "Si un autre groupe a fait du mal aux tiens, ta douleur est réelle. Dieu ne te demande pas de l'oublier, ni d'oublier la justice. Commence peut-être par une phrase : « Seigneur, je n'arrive pas à prier pour eux. Aide-moi. » C'est déjà une prière."
     }
-   ]
+   ],
+   "image": "/assets/paysages/rivage-du-lac.webp"
   },
   {
    "numero": "8",
-   "titre": "Miriam et la femme éthiopienne de Moïse",
+   "titre": "Le fil de la grand-mère",
    "references": [
-    "Nb 12:1-10",
-    "Ac 17:26",
-    "Ap 5:9"
+    "Josué 6:25"
    ],
    "blocs": [
     {
-     "sous_titre": "Une critique à cause de l'origine"
-    },
-    {
-     "texte": "Le livre des Nombres raconte : Marie et Aaron parlèrent contre Moïse au sujet de la femme éthiopienne qu'il avait prise, car il avait pris une femme éthiopienne. Ils dirent : est-ce seulement par Moïse que l'Éternel parle ? N'est-ce pas aussi par nous qu'il parle ?"
-    },
-    {
-     "verset": "Nb 12:1-10"
-    },
-    {
-     "texte": "Le prétexte de la critique était l'origine de la femme de Moïse : elle venait de Cusch, l'Éthiopie, au sud de l'Égypte, d'un autre peuple et d'une autre couleur de peau. Derrière ce prétexte, il y avait aussi de la jalousie : Miriam et Aaron voulaient plus d'importance."
-    },
-    {
-     "sous_titre": "La réponse de Dieu"
-    },
-    {
-     "texte": "Dieu a pris la défense de Moïse. Il a appelé Moïse, Aaron et Miriam, et il a dit qu'il parlait à Moïse face à face. Puis la colère de l'Éternel s'enflamma contre eux. Quand la nuée se retira de dessus la tente, Miriam était frappée d'une lèpre, blanche comme la neige."
-    },
-    {
-     "texte": "Il y a une ironie frappante dans ce récit. Miriam méprisait une femme à cause de la couleur de sa peau ; et Dieu a rendu la peau de Miriam blanche comme la neige, à cause de la lèpre. Moïse a prié pour sa sœur, et elle a été guérie après sept jours. Mais la leçon est claire : Dieu ne supporte pas le mépris fondé sur l'origine ou la couleur."
-    },
-    {
-     "sous_titre": "Une seule humanité"
-    },
-    {
-     "texte": "Paul a dit aux Athéniens : il a fait que tous les hommes, sortis d'un seul sang, habitent sur toute la surface de la terre."
-    },
-    {
-     "verset": "Ac 17:26"
-    },
-    {
-     "texte": "Un seul sang. Toutes les ethnies, toutes les tribus, toutes les couleurs viennent du même Créateur. Et dans le ciel, les rachetés chantent à l'Agneau : tu as été immolé, et tu as racheté pour Dieu par ton sang des hommes de toute tribu, de toute langue, de tout peuple, et de toute nation."
-    },
-    {
-     "verset": "Ap 5:9"
-    },
-    {
-     "texte": "Le racisme et le tribalisme ne sont pas seulement des fautes de politesse. Ce sont des péchés qui méprisent l'image de Dieu et l'œuvre de la croix."
-    }
-   ]
-  },
-  {
-   "numero": "9",
-   "titre": "Jonas, qui ne voulait pas de la miséricorde pour les autres",
-   "references": [
-    "Jon 1:1-3",
-    "Jon 4:1-11"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Un prophète qui fuit"
-    },
-    {
-     "texte": "Dieu a demandé au prophète Jonas d'aller prêcher à Ninive, la capitale de l'Assyrie, un empire cruel, ennemi d'Israël. Jonas s'est levé pour s'enfuir dans la direction opposée, vers Tarsis."
-    },
-    {
-     "verset": "Jon 1:1-3"
-    },
-    {
-     "texte": "Après l'épisode du grand poisson, Jonas a finalement obéi. Il a prêché à Ninive, et toute la ville s'est repentie, du roi jusqu'aux animaux. Dieu a renoncé à la détruire."
-    },
-    {
-     "sous_titre": "La colère de Jonas"
-    },
-    {
-     "texte": "On pourrait penser que Jonas s'est réjoui de ce succès extraordinaire. Au contraire : cela déplut fort à Jonas, et il fut irrité. Il dit à l'Éternel : ah ! Éternel, n'est-ce pas ce que je disais quand j'étais encore dans mon pays ? C'est ce que je voulais prévenir en fuyant à Tarsis. Car je savais que tu es un Dieu compatissant et miséricordieux, lent à la colère et riche en bonté, et qui te repens du mal."
-    },
-    {
-     "verset": "Jon 4:1-11"
-    },
-    {
-     "texte": "Jonas savait que Dieu était bon, et c'est justement cela qu'il ne voulait pas. Il voulait que Dieu soit bon pour Israël, mais pas pour les ennemis d'Israël. Il préférait voir Ninive détruite que pardonnée."
-    },
-    {
-     "sous_titre": "La plante et la ville"
-    },
-    {
-     "texte": "Dieu a fait pousser une plante pour donner de l'ombre à Jonas, puis l'a fait sécher. Jonas s'est fâché pour la plante. Dieu lui a dit : tu as pitié du ricin qui ne t'a coûté aucune peine. Et moi, je n'aurais pas pitié de Ninive, la grande ville, dans laquelle se trouvent plus de cent vingt mille hommes qui ne savent pas distinguer leur droite de leur gauche, et des animaux en grand nombre !"
-    },
-    {
-     "texte": "Le livre se termine sur cette question, sans réponse de Jonas. La question nous est posée à nous : avons-nous plus de compassion pour nos petits conforts que pour les personnes que Dieu aime ?"
-    },
-    {
-     "sous_titre": "Le Jonas en nous"
-    },
-    {
-     "texte": "Il y a parfois un Jonas en nous. Nous voulons bien que Dieu sauve les gens de notre tribu, de notre milieu, de notre église. Mais quand il bénit « les autres », ceux que nous n'aimons pas, ceux qui nous ont fait du mal, nous sommes irrités. C'est l'attitude du fils aîné de la parabole, qui refusait d'entrer à la fête pour son frère revenu."
-    },
-    {
-     "texte": "On raconte l'histoire d'un pasteur qui avait perdu des membres de sa famille dans des violences entre deux communautés. Pendant des années, il n'arrivait pas à prier pour l'autre communauté. Un jour, pendant une réunion de prière, un jeune homme de cette communauté s'est levé et a demandé pardon publiquement pour ce que les siens avaient fait. Le pasteur est resté longtemps silencieux. Puis il s'est levé, l'a pris dans ses bras, et ils ont pleuré ensemble. Il disait plus tard : « Ce jour-là, Dieu a fait sortir Jonas de mon cœur. »"
-    }
-   ]
-  },
-  {
-   "numero": "10",
-   "titre": "Rahab, une étrangère dans la généalogie de Jésus",
-   "references": [
-    "Jos 2:8-14",
-    "Jos 6:25",
-    "Mt 1:5",
-    "Hé 11:31"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Une femme au passé lourd"
-    },
-    {
-     "texte": "Rahab était une prostituée de Jéricho, une ville cananéenne destinée à la destruction. Quand deux espions d'Israël sont venus dans la ville, elle les a cachés. Elle leur a dit : je sais que l'Éternel vous a donné ce pays. Car l'Éternel, votre Dieu, est Dieu en haut dans les cieux et en bas sur la terre."
-    },
-    {
-     "verset": "Jos 2:8-14"
-    },
-    {
-     "sous_titre": "Intégrée au peuple de Dieu"
-    },
-    {
-     "texte": "Quand Jéricho est tombée, Rahab et sa famille ont été épargnées. Josué laissa la vie à Rahab la prostituée, à la maison de son père, et à tous ceux qui lui appartenaient ; elle a habité au milieu d'Israël jusqu'à ce jour."
+     "texte": "Rahab habitait Jéricho. Elle était étrangère, et elle vivait de la prostitution. Elle avait entendu parler du Dieu d'Israël, et elle avait cru. Quand la ville est tombée, on l'a épargnée avec toute sa famille."
     },
     {
      "verset": "Jos 6:25"
     },
     {
-     "texte": "Elle a habité au milieu d'Israël. Une étrangère, une ancienne prostituée, a été acceptée dans le peuple de Dieu. Elle a épousé Salmon, et elle est devenue la mère de Boaz. Son nom figure dans la généalogie de Jésus, au premier chapitre de Matthieu."
+     "texte": "« Elle a habité au milieu d'Israël. » On ne l'a pas laissée à la porte du camp."
     },
     {
-     "verset": "Mt 1:5"
+     "texte": "Ouvre maintenant l'Évangile de Matthieu à la première page. Dans la liste des ancêtres de Jésus, tu trouveras son nom. Le Sauveur du monde a eu cette femme parmi ses grands-mères lointaines."
     },
     {
-     "sous_titre": "Acceptée par la foi"
-    },
-    {
-     "texte": "L'épître aux Hébreux la cite parmi les héros de la foi : c'est par la foi que Rahab la prostituée ne périt pas avec les rebelles, parce qu'elle avait reçu les espions avec bienveillance."
-    },
-    {
-     "verset": "Hé 11:31"
-    },
-    {
-     "texte": "Dieu accepte les gens non pas sur la base de leur origine ou de leur passé, mais sur la base de leur foi. Si Dieu a accepté Rahab, comment pourrions-nous rejeter quelqu'un à cause de son origine, de son passé ou de son ancienne vie ?"
+     "texte": "Dans ton église, y a-t-il quelqu'un que l'on appelle encore par son passé ? Appelle-le par son prénom."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/village-sur-colline.webp"
   },
   {
-   "numero": "11",
-   "titre": "Guérir du tribalisme et du mépris, concrètement",
+   "numero": "9",
+   "titre": "La porte entrouverte",
    "references": [
-    "Ph 2:3-4",
-    "Pr 18:13",
-    "Col 3:11-14"
+    "Galates 3:28"
    ],
    "blocs": [
     {
-     "sous_titre": "Reconnaître ses préjugés"
+     "texte": "Au début du vingtième siècle, au Texas, un pasteur noir veut étudier la Bible. Il s'appelle William Seymour, et ses parents ont été esclaves. À cause des lois et des habitudes racistes, on ne le laisse pas s'asseoir avec les Blancs. Il écoute les cours dehors, près d'une porte entrouverte."
     },
     {
-     "texte": "Le premier pas est de reconnaître que nous avons tous des préjugés. Nous avons grandi avec des phrases toutes faites sur les autres : « Les gens de telle région sont paresseux », « Ceux de telle tribu sont voleurs », « Les gens du Nord sont… », « Les gens de la ville sont… ». Ces phrases sont entrées en nous sans que nous y pensions. Il faut les identifier, les confesser à Dieu, et les rejeter."
+     "texte": "En 1906, à Los Angeles, il conduit des réunions de prière dans un vieux bâtiment, rue Azusa. Des Noirs, des Blancs et des Latino-Américains y prient côte à côte, à une époque où presque tout les séparait. Un témoin, Frank Bartleman, a écrit que la barrière de couleur avait été lavée dans le sang de Jésus."
     },
     {
-     "texte": "Le livre des Proverbes dit : celui qui répond avant d'avoir écouté fait un acte de folie et s'attire la confusion."
+     "verset": "Ga 3:28"
+    },
+    {
+     "texte": "Cela n'a pas duré partout. Des divisions sont revenues, et parfois la couleur de la peau en était la cause. L'unité est un cadeau de Dieu, et il faut le garder chaque jour."
+    }
+   ],
+   "image": "/assets/photos/prier-eglise-genoux.webp"
+  },
+  {
+   "numero": "10",
+   "titre": "Le mariage et les responsables",
+   "references": [
+    "1 Corinthiens 7:39"
+   ],
+   "blocs": [
+    {
+     "texte": "Il y a deux moments où l'on voit ce qu'une église croit vraiment."
+    },
+    {
+     "texte": "Le premier, c'est quand on choisit des responsables. Regarde-t-on leur caractère, ou leur village ? Paul demande à Timothée « de ne rien faire par faveur » (1 Timothée 5:21)."
+    },
+    {
+     "texte": "Le second, c'est quand un enfant présente la personne qu'il aime. Certains parents acceptent un incroyant de la même ethnie, et refusent un croyant d'une autre. La Bible, elle, pose une condition."
+    },
+    {
+     "verset": "1 Co 7:39"
+    },
+    {
+     "texte": "« Dans le Seigneur. » Elle ne parle pas de la langue des beaux-parents. Les différences de culture existent, et il faut en parler avant le mariage. Mais elles ne sont pas un péché. Le mépris en est un."
+    }
+   ],
+   "image": "/assets/famille-quotidien/mariage.webp"
+  },
+  {
+   "numero": "11",
+   "titre": "Trois mots de sa langue",
+   "references": [
+    "Proverbes 18:13"
+   ],
+   "blocs": [
+    {
+     "texte": "Nous avons tous grandi avec des phrases toutes faites. « Ceux de là-bas sont paresseux. » « On ne peut pas leur faire confiance. » Nous ne les avons pas inventées. Mais nous pouvons cesser de les répéter."
     },
     {
      "verset": "Pr 18:13"
     },
     {
-     "texte": "Avant de juger une personne d'après son groupe, écoute son histoire. Apprends à la connaître."
+     "texte": "Juger quelqu'un par son groupe, c'est répondre avant d'avoir écouté."
     },
     {
-     "sous_titre": "Créer des liens"
+     "texte": "Voici trois petits pas. Apprends à dire bonjour, merci et bonne nuit dans la langue d'un frère. Demande-lui quel plat sa grand-mère préparait. Invite-le, puis accepte d'aller chez lui, et mange ce qu'il te sert."
     },
     {
-     "texte": "Invite chez toi un frère ou une sœur d'une autre origine. Apprends quelques mots de sa langue. Intéresse-toi à sa culture, à ses plats, à son histoire. Dans les groupes de l'église, mélange volontairement les personnes. Dans le choix des responsables, veille à ce que le critère soit la maturité spirituelle et non l'appartenance ethnique."
-    },
-    {
-     "sous_titre": "Ne rien faire par esprit de parti"
-    },
-    {
-     "texte": "Paul dit : ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres."
-    },
-    {
-     "verset": "Ph 2:3-4"
-    },
-    {
-     "sous_titre": "Se revêtir d'un cœur nouveau"
-    },
-    {
-     "texte": "Paul dit aux Colossiens : il n'y a ici ni Grec ni Juif, ni circoncis ni incirconcis, ni barbare ni Scythe, ni esclave ni libre ; mais Christ est tout et en tous. Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience."
-    },
-    {
-     "verset": "Col 3:11-14"
-    },
-    {
-     "texte": "Les Scythes étaient considérés à l'époque comme les plus sauvages des barbares. Paul les nomme exprès : même eux sont au même niveau que les autres en Christ."
-    },
-    {
-     "sous_titre": "Réparer les blessures"
-    },
-    {
-     "texte": "Si tu as blessé quelqu'un par des paroles méprisantes à cause de son origine, va lui demander pardon. Jésus a dit : si donc tu présentes ton offrande à l'autel, et que là tu te souviennes que ton frère a quelque chose contre toi, laisse là ton offrande devant l'autel, et va d'abord te réconcilier avec ton frère."
+     "texte": "Si tu as blessé quelqu'un par une parole de mépris, retourne le voir. « Je t'ai manqué de respect. Je te demande pardon. » N'ajoute pas « mais »."
     }
-   ]
+   ],
+   "image": "/assets/photos/partager-conversation-boutique.webp"
   },
   {
    "numero": "12",
-   "titre": "Conclusion",
+   "titre": "La dernière liste",
    "references": [
-    "Rm 15:7"
+    "Apocalypse 7:9"
    ],
    "blocs": [
     {
-     "texte": "Accueillez-vous les uns les autres, comme Christ vous a accueillis. Si tu as un préjugé contre une tribu, une nation, une classe sociale, confesse-le aujourd'hui. C'est un péché, et le sang de Jésus peut te purifier aussi de cela."
+     "texte": "Nous avons commencé avec une liste de douze noms. La Bible en montre une autre, à la fin, et celle-là est trop longue pour être écrite."
     },
     {
-     "verset": "Rm 15:7"
+     "verset": "Ap 7:9"
+    },
+    {
+     "texte": "Jean voit la foule du ciel. Il reconnaît encore les nations et les langues. Dieu n'a pas effacé les différences. Il a effacé la haine."
+    },
+    {
+     "texte": "Un jour, tu chanteras à côté de quelqu'un que ton peuple n'aimait pas. Autant faire connaissance tout de suite."
+    },
+    {
+     "texte": "On ne sait pas ce que Matthieu et Simon se sont dit, le premier soir, autour du feu. On sait que Jésus les a gardés tous les deux. Entre eux, il y avait Jésus."
+    },
+    {
+     "texte": "« Accueillez-vous donc les uns les autres, comme Christ vous a accueillis » (Romains 15:7). Dimanche, à côté de qui vas-tu t'asseoir ?"
     }
-   ]
+   ],
+   "image": "/assets/paysages/champ-de-fleurs.webp"
   }
  ],
  "questions": [
   {
-   "question": "Selon Éphésiens 2:14, qu'a fait Christ entre Juifs et païens ?",
+   "question": "Pourquoi est-il étonnant de voir Matthieu et Simon ensemble ?",
    "choix": [
-    "Il a gardé le mur",
-    "Il a renversé le mur de séparation et en a fait un seul peuple",
-    "Il a choisi les Juifs seulement"
+    "Ils ne parlaient pas la même langue",
+    "L'un ramassait les impôts, l'autre portait le nom de ceux qui résistaient à Rome",
+    "Ils étaient frères ennemis"
    ],
    "reponse": 1,
-   "explication": "(Éphésiens 2:14)",
+   "explication": "Jésus les a appelés tous les deux (Luc 6:15).",
    "section": "1"
   },
   {
-   "question": "Que reproche Jacques à ceux qui placent le riche devant et le pauvre debout ?",
+   "question": "Que fait Jésus du mur entre les peuples ?",
    "choix": [
-    "Rien",
-    "De faire acception de personnes",
-    "De ne pas assez honorer le riche"
+    "Il le renverse",
+    "Il met une porte",
+    "Il le peint"
    ],
-   "reponse": 1,
-   "explication": "(Jacques 2:1-4)",
+   "reponse": 0,
+   "explication": "« Il est notre paix » (Éphésiens 2:14).",
    "section": "2"
   },
   {
-   "question": "Pourquoi Paul a-t-il repris Pierre à Antioche ?",
+   "question": "Pourquoi Pierre quitte-t-il la table à Antioche ?",
    "choix": [
-    "Parce qu'il mangeait trop",
-    "Parce qu'il s'était retiré des chrétiens païens par peur",
-    "Parce qu'il prêchait mal"
+    "Il n'a plus faim",
+    "Il a oublié ce que Dieu lui a montré",
+    "Il a peur du regard des siens"
    ],
-   "reponse": 1,
-   "explication": "(Galates 2:11-14)",
-   "section": "3"
+   "reponse": 2,
+   "explication": "Le mépris vient souvent de la peur (Galates 2:12).",
+   "section": "4"
   },
   {
-   "question": "Qui était l'homme à qui Philippe a annoncé Jésus sur la route de Gaza ?",
+   "question": "Pourquoi Jonas est-il en colère ?",
    "choix": [
-    "Un Romain",
-    "Un haut fonctionnaire éthiopien",
-    "Un pharisien"
+    "Dieu a pardonné à ses ennemis",
+    "Il a perdu son bateau",
+    "Personne ne l'a écouté"
    ],
-   "reponse": 1,
-   "explication": "(Actes 8:27)",
-   "section": "5"
-  },
-  {
-   "question": "Que dit Paul à Timothée au sujet des responsables ?",
-   "choix": [
-    "Choisis ceux de ta famille",
-    "Ne fais rien par faveur, sans prévention",
-    "Choisis les plus riches"
-   ],
-   "reponse": 1,
-   "explication": "(1 Timothée 5:21)",
-   "section": "6"
-  },
-  {
-   "question": "Que demande la Bible au sujet du mariage ?",
-   "choix": [
-    "D'épouser dans sa tribu",
-    "D'épouser dans le Seigneur",
-    "D'obéir toujours à la famille"
-   ],
-   "reponse": 1,
-   "explication": "(1 Corinthiens 7:39)",
-   "section": "6"
-  },
-  {
-   "question": "Pourquoi la présence de Matthieu et de Simon le zélote parmi les douze est-elle étonnante ?",
-   "choix": [
-    "Ils étaient frères",
-    "L'un collaborait avec les Romains, l'autre voulait les chasser ; Jésus les a unis",
-    "Ils étaient prêtres"
-   ],
-   "reponse": 1,
-   "explication": "Matthieu 10:3-4. Ce qui unit l'Église, c'est le Maître.",
+   "reponse": 0,
+   "explication": "Il connaissait la bonté de Dieu, et elle le dérangeait (Jonas 4:2).",
    "section": "7"
   },
   {
-   "question": "Pourquoi Miriam a-t-elle été frappée de lèpre ?",
+   "question": "Que retrouve-t-on dans la liste des ancêtres de Jésus ?",
    "choix": [
-    "Elle avait volé",
-    "Elle avait parlé contre Moïse au sujet de sa femme éthiopienne, par mépris et jalousie",
-    "Elle avait désobéi à Aaron"
+    "Seulement des rois",
+    "Seulement des prêtres",
+    "Rahab, une étrangère au passé lourd"
    ],
-   "reponse": 1,
-   "explication": "Nombres 12:1-10.",
+   "reponse": 2,
+   "explication": "Dieu lui a fait une place dans la famille (Matthieu 1:5).",
    "section": "8"
   },
   {
-   "question": "Pourquoi Jonas était-il irrité après la repentance de Ninive ?",
+   "question": "Quelle condition la Bible pose-t-elle au mariage d'un croyant ?",
    "choix": [
-    "Parce que Ninive ne s'était pas repentie",
-    "Parce qu'il ne voulait pas que Dieu fasse miséricorde à ses ennemis",
-    "Parce qu'il était fatigué"
+    "La même ethnie",
+    "« Dans le Seigneur »",
+    "La même région"
    ],
    "reponse": 1,
-   "explication": "Jonas 4:1-2.",
-   "section": "9"
-  },
-  {
-   "question": "Sur quelle base Rahab a-t-elle été acceptée dans le peuple de Dieu ?",
-   "choix": [
-    "Son origine",
-    "Sa foi",
-    "Sa richesse"
-   ],
-   "reponse": 1,
-   "explication": "Hébreux 11:31 ; elle est dans la généalogie de Jésus (Matthieu 1:5).",
+   "explication": "Elle ne parle pas de la langue des beaux-parents (1 Corinthiens 7:39).",
    "section": "10"
-  },
-  {
-   "question": "Quel est le premier pas pour guérir du tribalisme ?",
-   "choix": [
-    "Ignorer le problème",
-    "Reconnaître ses propres préjugés, les confesser et les rejeter",
-    "Accuser les autres"
-   ],
-   "reponse": 1,
-   "explication": "Proverbes 18:13 ; Philippiens 2:3.",
-   "section": "11"
   }
  ],
  "devoir": [
-  "Examine ton cœur : as-tu un préjugé contre une tribu, une nation, une classe sociale ? Confesse-le à Dieu.",
-  "Ce dimanche, va saluer et accueillir quelqu'un que tu ne connais pas, et assieds-toi avec lui.",
-  "Invite à manger un frère ou une sœur d'une autre origine que toi."
+  "Écris une phrase toute faite que tu as entendue sur un autre peuple. Demande à Dieu de l'enlever de ta bouche.",
+  "Dimanche, assieds-toi à côté d'une personne que tu ne connais pas.",
+  "Apprends trois mots dans la langue d'un frère ou d'une sœur.",
+  "Invite chez toi une personne d'une autre origine, puis accepte d'aller chez elle."
  ],
  "prieres_liees": [
   "theme:priere-mon-eglise",
