@@ -8,7 +8,7 @@
  "decision": "Je reçois la Bible comme la Parole de Dieu, et je la laisse me corriger.",
  "image": "/assets/objets-bibliques/rouleau-parchemin.webp",
  "verset_de_base": "2 Tm 3:16",
- "lecture_minutes": 29,
+ "lecture_minutes": 24,
  "objectifs": [
   "Suivre le voyage de la Bible, de Moïse jusqu'à toi.",
   "Savoir pourquoi Dieu a voulu une Parole écrite.",
@@ -57,6 +57,9 @@
     },
     {
      "texte": "On n'a pas besoin d'un feu pour faire comme Jojakim. On peut lire un verset qui nous dérange, et tourner vite la page. On peut garder les promesses et couper les ordres. Demande-toi : « Quelle page de la Bible est-ce que je n'aime pas lire ? »"
+    },
+    {
+     "texte": "Ce soir-là, dans le palais, on pouvait croire l'affaire terminée. Le livre était en cendres. Mais Dieu n'avait pas fini de parler."
     }
    ],
    "image": "/assets/objets-bibliques/lanterne.webp"
@@ -94,6 +97,9 @@
     },
     {
      "texte": "Jojakim avait un palais, des soldats et un feu. Son royaume a disparu. Le livre qu'il a brûlé se trouve aujourd'hui dans des millions de maisons."
+    },
+    {
+     "texte": "Une question se pose alors. Dieu pouvait parler dans le cœur de chacun, ou envoyer un ange chaque matin. Pourquoi tient-il tellement à un livre ?"
     }
    ],
    "image": "/assets/etude-biblique/manuscrit.webp"
@@ -138,6 +144,9 @@
     },
     {
      "texte": "Un témoin dit ce qui s'est passé, même quand cela dérange. Quand quelqu'un te dit : « Dieu m'a parlé », tu peux comparer avec le témoin. Quand ton propre cœur te trompe, tu peux aussi comparer. Le livre, lui, ne change pas selon les jours."
+    },
+    {
+     "texte": "Encore faut-il écouter ce témoin. Car on peut perdre un livre sans le brûler. Il suffit de l'oublier."
     }
    ],
    "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
@@ -181,6 +190,9 @@
     },
     {
      "texte": "Josias rassemble ensuite tout le peuple, « depuis le plus petit jusqu'au plus grand » (2 Rois 23:2). Il lit tout le livre à haute voix, et il promet à Dieu de le suivre de tout son cœur. Un livre retrouvé a réveillé un pays entier."
+    },
+    {
+     "texte": "Ce réveil n'a pas duré. Tu connais déjà la suite : le fils de Josias a pris son couteau, et Jérusalem est tombée. Le peuple a perdu sa ville, son temple et son roi. Lui restait-il quelque chose ?"
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -222,6 +234,9 @@
     },
     {
      "texte": "Voilà ce que fait la Parole quand on la comprend. Elle montre ton péché, et cela fait mal. Puis elle te montre la bonté de Dieu, et la joie revient. Ne ferme pas la Bible au moment des larmes. Lis encore un peu."
+    },
+    {
+     "texte": "Des siècles passent encore. Celui que les prophètes attendaient est venu. Il a parlé, il est mort, il est ressuscité. Qui allait l'écrire, et comment ?"
     }
    ],
    "image": "/assets/evangelisation/reunion-en-plein-air.webp"
@@ -259,6 +274,9 @@
     },
     {
      "texte": "Il le dit à son lecteur : « afin que tu reconnaisses la certitude des enseignements que tu as reçus » (Luc 1:4). Dieu ne te demande pas de fermer les yeux. Il te donne des raisons de croire."
+    },
+    {
+     "texte": "Luc accompagnait un homme qui passait beaucoup de temps en prison. Entrons dans sa cellule."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -303,6 +321,9 @@
     },
     {
      "texte": "Les gardes tenaient Paul. Ils ne tenaient pas ses lettres."
+    },
+    {
+     "texte": "Mais des hommes puissants allaient essayer de s'en prendre aux livres eux-mêmes, comme Jojakim. Et cette fois, ce serait dans tout un empire."
     }
    ],
    "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
@@ -335,6 +356,9 @@
     },
     {
      "texte": "Dix ans plus tard, la persécution s'arrêtait dans une grande partie de l'empire. L'empereur Dioclétien est mort, et la Bible a continué son voyage. Aujourd'hui encore, dans certains pays, des chrétiens la lisent en cachette. Prie pour eux. Et quand tu ouvres la tienne en paix, dis merci."
+    },
+    {
+     "texte": "Quand on ne peut pas détruire un livre, il reste une autre façon de le faire taire. On le laisse dans une langue que personne ne comprend."
     }
    ],
    "image": "/assets/symboles/priere-silhouette.webp"
@@ -381,6 +405,9 @@
     },
     {
      "verset": "Hé 11:36-38"
+    },
+    {
+     "texte": "Voilà d'où vient le livre que tu tiens. Tu sauras maintenant quoi répondre quand on t'en parlera."
     }
    ],
    "image": "/assets/vie-chretienne/homme-etudie-la-bible.webp"
@@ -448,6 +475,15 @@
     },
     {
      "texte": "Jojakim avait la Parole de Dieu devant lui, et il l'a coupée. Josias l'a entendue, et il a changé de vie. Tu as le même livre. La question n'est plus : « Est-ce que la Bible est arrivée jusqu'à moi ? » La question est : « Est-ce que je vais la laisser entrer ? »"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu a voulu un livre, pour que sa Parole ne change pas en chemin. Des rois l'ont brûlé, des croyants l'ont perdu, des empereurs l'ont interdit. À chaque fois, Dieu a trouvé une main pour le reprendre : un secrétaire fatigué, un évêque courageux, un ancien esclave. Le feu a eu des cendres. Toi, tu as les paroles."
+    },
+    {
+     "texte": "La prochaine fois que tu ouvriras ta Bible, pense à Baruc qui reprend sa plume, et ne laisse pas ce livre fermé."
     },
     {
      "sous_titre": "Ce que tu peux faire dès ce soir"

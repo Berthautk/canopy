@@ -8,7 +8,7 @@
  "decision": "Je choisis un livre de la Bible, et je le lis du début à la fin.",
  "image": "/assets/etude-biblique/livres-des-testaments.webp",
  "verset_de_base": "Lc 24:27",
- "lecture_minutes": 34,
+ "lecture_minutes": 28,
  "objectifs": [
   "Savoir comment les soixante-six livres sont rangés.",
   "Trouver un verset, et le lire à sa place.",
@@ -53,6 +53,9 @@
     },
     {
      "texte": "Tu entendras dire : « Le Dieu de l'Ancien Testament est dur, et Jésus est doux. » Ce n'est pas vrai. Dans le jardin d'Éden, quand Adam se cache après sa faute, Dieu vient le chercher et l'appelle : « Où es-tu ? » (Genèse 3:9). Et dans les évangiles, Jésus parle souvent du jugement. Du début à la fin, c'est le même Dieu, saint et plein d'amour."
+    },
+    {
+     "texte": "Ouvrons maintenant la porte de cette bibliothèque, et regardons comment les livres sont rangés."
     }
    ],
    "image": "/assets/etude-biblique/la-sainte-bible.webp"
@@ -99,6 +102,9 @@
     },
     {
      "texte": "Dieu a pris un berger derrière ses bêtes, et nous lisons encore ses paroles aujourd'hui."
+    },
+    {
+     "texte": "Ces trente-neuf livres se ferment sur une attente. Le Sauveur est promis, mais il n'est pas encore venu. Tourne la page."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -140,6 +146,9 @@
     },
     {
      "texte": "Le dernier livre s'appelle l'Apocalypse. Beaucoup pensent que ce mot veut dire « catastrophe ». En réalité, il veut dire « révélation » : on enlève le voile, et on voit. Jean y voit Jésus vainqueur, et la fin du mal."
+    },
+    {
+     "texte": "Tu connais maintenant les rayons. Mais comment trouver une seule phrase, au milieu de plus de mille pages ?"
     }
    ],
    "image": "/assets/scenes-bibliques/appel-des-pecheurs.webp"
@@ -172,6 +181,9 @@
     },
     {
      "texte": "Tu connais les quartiers de ta ville parce que tu y marches souvent. Tu connaîtras ta Bible de la même façon. Commence par apprendre les cinq livres de Moïse et les quatre évangiles dans l'ordre. En attendant, n'aie pas honte de regarder la table des matières. Et dans Yeshaya, tu peux toucher une référence pour l'ouvrir."
+    },
+    {
+     "texte": "Tu sais trouver la maison. Reste à savoir comment on y entre, car toutes les portes ne s'ouvrent pas de la même façon."
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -218,6 +230,9 @@
     },
     {
      "texte": "Une lettre répond à une situation. Demande-toi toujours : « À qui Paul écrit-il ? Quel est leur problème ? » Ensuite seulement, demande : « Qu'est-ce que Dieu me dit par ce texte ? »"
+    },
+    {
+     "texte": "Nous avons les livres, les adresses et la bonne façon de lire. Il est temps de faire ce que Jésus a fait sur la route d'Emmaüs : raconter toute l'histoire, depuis le commencement."
     }
    ],
    "image": "/assets/etude-biblique/bible-annotee.webp"
@@ -258,6 +273,9 @@
     },
     {
      "texte": "La « postérité » veut dire la descendance. Un enfant naîtra d'une femme. Il sera blessé, mais il écrasera le mal. Toute la suite de la Bible répond à une seule question : qui sera cet enfant ?"
+    },
+    {
+     "texte": "Il faudra l'attendre très longtemps. Et Dieu commence par une famille où il n'y a même pas d'enfant."
     }
    ],
    "image": "/assets/paysages/champ-de-fleurs.webp"
@@ -301,6 +319,9 @@
     },
     {
      "texte": "Mais Dieu n'avait pas oublié. Si tu attends sa réponse depuis longtemps, souviens-toi de ces années. Le silence de Dieu n'est pas son absence."
+    },
+    {
+     "texte": "Et c'est au milieu de ce silence qu'un bébé va pleurer."
     }
    ],
    "image": "/assets/symboles/ancre-esperance.webp"
@@ -316,7 +337,7 @@
      "sous_titre": "L'enfant promis est là"
     },
     {
-     "texte": "Un vieil homme appelé Siméon attend dans Jérusalem. Dieu lui a promis qu'il verrait le Sauveur avant de mourir. Un jour, il prend dans ses bras l'enfant de Marie, et il dit : « Mes yeux ont vu ton salut » (Luc 2:30). L'attente est terminée."
+     "texte": "Un homme appelé Siméon attend dans Jérusalem. Dieu lui a promis qu'il verrait le Sauveur avant de mourir. Un jour, il prend dans ses bras l'enfant de Marie, et il dit : « Mes yeux ont vu ton salut » (Luc 2:30). L'attente est terminée."
     },
     {
      "texte": "Jésus est l'enfant promis après la faute du jardin. À la croix, le serpent le blesse. Mais le troisième jour, Jésus sort vivant du tombeau, et la mort a perdu."
@@ -338,6 +359,9 @@
     },
     {
      "texte": "La Bible commence dans un jardin où l'homme se cache de Dieu. Elle finit dans une ville où Dieu habite avec les hommes."
+    },
+    {
+     "texte": "Tu viens de traverser toute la Bible en quelques minutes. As-tu remarqué que quelqu'un était là tout le long du chemin ?"
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -378,6 +402,9 @@
     },
     {
      "texte": "Essaie avec l'histoire de David et Goliath. Beaucoup lisent seulement : « Sois courageux comme David. » Regarde mieux. Tout le peuple a peur et ne peut rien faire. Un seul se bat à la place de tous, et tous reçoivent la victoire. Voilà ce que Jésus a fait pour toi."
+    },
+    {
+     "texte": "Relis donc les vieilles pages avec ces yeux-là. Pour t'aider, voici cinq moments où Dieu s'est engagé."
     }
    ],
    "image": "/assets/jesus/jesus-portrait-serein.webp"
@@ -427,6 +454,9 @@
     },
     {
      "texte": "La dernière alliance est signée avec le sang de Jésus. Les autres signes étaient dans le ciel, sur une montagne ou dans un palais. Celui-ci est posé sur une table, devant toi, à chaque sainte cène."
+    },
+    {
+     "texte": "Des promesses, un arc-en-ciel, des étoiles : est-ce un beau conte ? Non. Cette histoire a un pays, et elle a des dates."
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -464,6 +494,9 @@
     },
     {
      "texte": "Deux mille ans séparent Abraham de Jésus. Pour nous, c'est très long. Mais Dieu n'était pas en retard. Il préparait un peuple, des paroles et un chemin. Quand tout a été prêt, il a envoyé son Fils."
+    },
+    {
+     "texte": "Tu as la carte et le calendrier. Pourtant, il t'arrivera de lire une page et de ne rien comprendre. Rassure-toi : tu ne seras pas le premier."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -498,6 +531,9 @@
     },
     {
      "texte": "Les gens de Bérée ont écouté Paul avec joie. Pourtant, « ils examinaient chaque jour les Écritures, pour voir si ce qu'on leur disait était exact » (Actes 17:11). Écoute donc ton pasteur avec respect, et ouvre aussi ta Bible. Un bon pasteur en sera heureux."
+    },
+    {
+     "texte": "Il ne te reste plus qu'à te mettre en route."
     }
    ],
    "image": "/assets/evangelisation/partage-bible-dans-la-rue.webp"
@@ -526,6 +562,12 @@
     },
     {
      "texte": "« Méditer » veut dire garder un verset dans son cœur et y repenser dans la journée. Un arbre ne court pas vers la rivière une fois par mois. Il reste près de l'eau, et ses racines boivent chaque jour. Un seul verset, gardé jusqu'au soir, te nourrira plus que dix chapitres oubliés."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La Bible est une bibliothèque de soixante-six livres, et elle raconte une seule histoire. Dieu crée, l'homme se perd, Dieu promet, Jésus vient, et un jour Dieu habitera avec nous. Quand tu es perdu dans une page, demande-toi seulement : à quel endroit de la route suis-je ? Avant la croix, ou après ? Et où ce passage me montre-t-il le Sauveur ?"
     },
     {
      "sous_titre": "Les deux disciples ont fait demi-tour"

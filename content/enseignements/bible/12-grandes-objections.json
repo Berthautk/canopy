@@ -8,7 +8,7 @@
  "decision": "Je n'arrache aucune page. Je reconnais les fautes des chrétiens, et je conduis mes amis à Jésus.",
  "image": "/assets/etude-biblique/bible-annotee.webp",
  "verset_de_base": "1 P 3:15",
- "lecture_minutes": 38,
+ "lecture_minutes": 30,
  "objectifs": [
   "Répondre à celui qui dit que la Bible est la religion des Blancs.",
   "Savoir ce que la Bible dit de l'esclavage, de la guerre et des femmes.",
@@ -53,6 +53,9 @@
     },
     {
      "texte": "Un facteur impoli t'apporte une lettre de ton père. Vas-tu jeter la lettre à cause du facteur ? Ne demande donc pas seulement qui a apporté ce message. Demande : « Est-ce que c'est vrai ? »"
+    },
+    {
+     "texte": "Oui, c'est vrai, et la lettre était déjà en Afrique. Mais le facteur a fait bien pire que d'être impoli. Il faut en parler."
     }
    ],
    "image": "/assets/lieux-bibliques/oliveraie.webp"
@@ -108,6 +111,9 @@
     },
     {
      "texte": "Equiano n'a pas jeté la Bible des marchands. Il l'a ouverte devant eux."
+    },
+    {
+     "texte": "Equiano savait lire toute la Bible. Si tu la lis toute, comme lui, tu trouveras aussi des pages de guerre. Ne les sautons pas."
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -154,6 +160,9 @@
     },
     {
      "texte": "Il reste des questions auxquelles je ne sais pas répondre complètement. Mais je sais ce que Dieu désire, car il l'a juré : « ce que je désire, ce n'est pas que le méchant meure, c'est qu'il change de conduite et qu'il vive » (Ézéchiel 33:11)."
+    },
+    {
+     "texte": "Voilà pour la guerre. Une autre question vient souvent des femmes, et beaucoup ont de bonnes raisons de la poser."
     }
    ],
    "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
@@ -201,6 +210,9 @@
     },
     {
      "texte": "Si l'on te frappe chez toi, ce n'est pas ta croix à porter en silence. Parle aujourd'hui à une personne sûre. Mets-toi à l'abri avec tes enfants, et demande de l'aide."
+    },
+    {
+     "texte": "Ces blessures viennent parfois de l'Église elle-même. Et l'Église, justement, est très divisée. Ton voisin l'a remarqué."
     }
    ],
    "image": "/assets/scenes-bibliques/femmes-au-tombeau-vide.webp"
@@ -225,7 +237,7 @@
      "sous_titre": "Ce n'est pas nouveau"
     },
     {
-     "texte": "Vingt ans après Pâques, les chrétiens de Corinthe formaient déjà des clans. L'un disait qu'il était de Paul, et un autre qu'il était de Pierre. Paul leur demande : « Christ est-il divisé ? Paul a-t-il été crucifié pour vous ? » (1 Corinthiens 1:13). Pose-toi la même question quand tu défends ton pasteur plus fort que Jésus."
+     "texte": "Un peu plus de vingt ans après Pâques, les chrétiens de Corinthe formaient déjà des clans. L'un disait qu'il était de Paul, et un autre qu'il était de Pierre. Paul leur demande : « Christ est-il divisé ? Paul a-t-il été crucifié pour vous ? » (1 Corinthiens 1:13). Pose-toi la même question quand tu défends ton pasteur plus fort que Jésus."
     },
     {
      "sous_titre": "Ce qui nous unit"
@@ -244,6 +256,9 @@
     },
     {
      "texte": "Un groupe n'est plus seulement différent quand il touche à cette base. Méfie-toi si l'on te dit que Jésus n'est pas Dieu, ou qu'un nouveau livre vaut la Bible. Méfie-toi si le salut n'existe que dans ce groupe. Méfie-toi enfin d'un chef que personne ne peut corriger, et qui te demande de quitter ta famille ou de vider ta poche."
+    },
+    {
+     "texte": "Il y a pourtant une chose qui choque encore plus que nos divisions : la distance entre ce que nous disons et ce que nous faisons."
     }
    ],
    "image": "/assets/symboles/coupe-et-pain.webp"
@@ -287,6 +302,9 @@
     },
     {
      "texte": "Avant de répondre à ton voisin, rentre un instant en toi-même. Jésus dit : « ôte premièrement la poutre de ton œil » (Matthieu 7:5). Dois-tu rembourser quelqu'un ? Dois-tu demander pardon à ta femme, ou à ton employé ? Va le faire. Ton voisin entendra cette réponse mieux que tous tes versets."
+    },
+    {
+     "texte": "Demander pardon, c'est aussi reconnaître ce que l'on a pris à des peuples entiers."
     }
    ],
    "image": "/assets/objets-quotidien/eau-et-the.webp"
@@ -327,6 +345,9 @@
     },
     {
      "texte": "Jean a vu ce jour. Il y avait devant le trône des gens « de toute nation, de toute tribu, de tout peuple, et de toute langue » (Apocalypse 7:9). On reconnaît donc encore les langues au ciel. La tienne aussi y sera chantée."
+    },
+    {
+     "texte": "Parmi les coutumes, il y en a une que l'on défend souvent avec la Bible elle-même."
     }
    ],
    "image": "/assets/eglise/batteur.webp"
@@ -373,6 +394,9 @@
     },
     {
      "texte": "Un peuple qui invente son histoire cache les fautes de ses rois. Celui-ci les a écrites, et il les lit encore à ses enfants. Paul nous dit pourquoi : « tout ce qui a été écrit d'avance l'a été pour notre instruction » (Romains 15:4)."
+    },
+    {
+     "texte": "La Bible raconte donc le mal sans le cacher. Mais que va faire Dieu de tout ce mal ?"
     }
    ],
    "image": "/assets/lieux-bibliques/tente.webp"
@@ -413,6 +437,9 @@
     },
     {
      "texte": "Personne n'est condamné parce que Dieu manque d'amour. Sa main est ouverte, et elle porte la marque des clous. On peut la prendre, ou la repousser. Que vas-tu en faire ?"
+    },
+    {
+     "texte": "« Et nos grands-parents, qui n'ont jamais entendu parler de Jésus ? » Je ne peux pas répondre à la place de Dieu. Mais je sais qu'il est juste, et qu'il n'était pas absent de chez nous."
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -456,6 +483,9 @@
     },
     {
      "texte": "Tu peux donc honorer tes anciens, raconter leur vie et entretenir leur mémoire. Mais ne leur demande plus de te protéger. Tu as un Père qui t'entend."
+    },
+    {
+     "texte": "Un Père qui entend. C'est justement ce que certains nous reprochent : cette foi nous consolerait trop bien."
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -499,6 +529,9 @@
     },
     {
      "texte": "Y a-t-il quelqu'un que tu n'as pas payé ? Une employée de maison, un maçon ou un porteur attend peut-être son argent. Paie-le cette semaine. Ne donne pas à l'église l'argent que tu lui dois."
+    },
+    {
+     "texte": "Tu as entendu dix objections. Il est temps de parler de ceux qui les posent."
     }
    ],
    "image": "/assets/priere/priere-pour-la-nation.webp"
@@ -524,6 +557,12 @@
     },
     {
      "texte": "Tu peux dire : « Oui, des chrétiens ont fait cela, et j'en ai honte. » Tu peux dire : « Mais regarde ce que Jésus a dit et fait. » Et tu peux dire : « Je ne sais pas répondre à cela aujourd'hui. Je vais chercher. » Tu ne trahis pas la Bible quand tu reconnais une faute. C'est elle qui t'a appris à le faire."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Des hommes ont volé, frappé et menti avec une Bible à la main. Reconnais-le. Puis montre ce qu'ils avaient arraché : l'esclave libéré, l'étranger accueilli, la femme envoyée, le riche averti. Le remède à une Bible mal utilisée, c'est la Bible entière."
     },
     {
      "sous_titre": "Philippe et son ami"

@@ -8,7 +8,7 @@
  "decision": "Je ne sors pas comme Pilate. J'ouvre l'évangile, et j'attends la réponse de Jésus.",
  "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp",
  "verset_de_base": "1 Jn 1:1-3",
- "lecture_minutes": 33,
+ "lecture_minutes": 28,
  "objectifs": [
   "Savoir qui a écrit et copié le Nouveau Testament.",
   "Connaître quelques très vieux manuscrits.",
@@ -44,6 +44,9 @@
     },
     {
      "texte": "Paul écrit que Jésus ressuscité est apparu « à plus de cinq cents frères à la fois, dont la plupart sont encore vivants » (1 Corinthiens 15:6). C'est comme s'il disait : « Va leur demander. »"
+    },
+    {
+     "texte": "Ces témoins ont parlé. Mais pour que leur parole arrive jusqu'à nous, il fallait que quelqu'un prenne une plume."
     }
    ],
    "image": "/assets/scenes-bibliques/jesus-ressuscite-et-disciples.webp"
@@ -78,6 +81,9 @@
     },
     {
      "texte": "Le Nouveau Testament a été écrit en grec. Ce n'était pas la langue difficile des grands poètes. C'était le grec du marché, du port et des lettres de famille. Un marchand, une servante et un soldat pouvaient le comprendre. Dieu n'a pas choisi des mots pour impressionner. Il a choisi des mots pour être compris."
+    },
+    {
+     "texte": "Une fois la lettre écrite et signée, que devenait-elle ?"
     }
    ],
    "image": "/assets/personnages/homme-biblique-joyeux.webp"
@@ -115,6 +121,9 @@
     },
     {
      "texte": "En l'an 303, l'empereur Dioclétien a ordonné de brûler les livres des chrétiens. Certains ont eu peur, et ils les ont donnés aux soldats. On les a appelés en latin des « traditores », ceux qui ont livré. Notre mot « traître » vient de là. D'autres ont préféré mourir. Les pages que tu lis ont coûté cher à quelqu'un."
+    },
+    {
+     "texte": "Beaucoup de livres ont donc brûlé. Mais l'Égypte est un pays sec, et le sable sait garder ce que les hommes jettent."
     }
    ],
    "image": "/assets/objets-quotidien/bible-cuir.webp"
@@ -147,6 +156,9 @@
     },
     {
      "texte": "Personne n'aurait payé cher ce déchet. Pourtant, il parle encore. Ne méprise pas la petite chose que tu as dans la main : un verset, une prière, un mot gentil. Dieu sait la garder."
+    },
+    {
+     "texte": "Un petit morceau, c'est émouvant. Mais on ne bâtit pas une certitude sur neuf centimètres de papyrus. Y en a-t-il d'autres ?"
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -180,7 +192,7 @@
      "sous_titre": "Une comparaison juste"
     },
     {
-     "texte": "À l'école, on étudie Jules César et l'historien Tacite. Personne ne dit : « Ces livres ont été inventés au Moyen Âge. » Pourtant, nos plus vieilles copies de leurs livres ont été faites bien des siècles après eux, souvent huit cents ans ou plus. Et elles sont peu nombreuses."
+     "texte": "À l'école, on étudie Jules César et l'historien Tacite. Personne ne dit : « Ces livres ont été inventés au Moyen Âge. » Pourtant, nos plus vieilles copies de leurs livres ont été faites bien des siècles après eux, souvent huit cents ans ou plus. Et elles sont bien moins nombreuses."
     },
     {
      "texte": "Pour le Nouveau Testament, il y a des milliers de copies. Les premiers morceaux viennent peu de temps après les auteurs. Les premiers livres entiers viennent environ trois cents ans après Jésus."
@@ -205,6 +217,9 @@
     },
     {
      "texte": "Il l'a dit à quelques hommes assis sur une colline. Aujourd'hui, tu le lis sur ton téléphone."
+    },
+    {
+     "texte": "Parmi tous ces témoins, deux méritent que l'on s'arrête. Ce ne sont plus des morceaux. Ce sont de vrais livres."
     }
    ],
    "image": "/assets/objets-quotidien/pile-de-livres.webp"
@@ -231,6 +246,9 @@
     },
     {
      "texte": "Retiens bien ce point, car on te posera la question. Ces deux livres ont été copiés environ deux cents ans avant la naissance de Mahomet. Ils racontent déjà que Jésus est mort sur la croix et qu'il est ressuscité. L'Évangile n'a donc pas été changé après l'arrivée de l'islam. Si un ami musulman t'en parle, dis-le-lui sans te moquer, et propose-lui de regarder les pages avec toi."
+    },
+    {
+     "texte": "Tu as maintenant une bonne réponse. Mais ton ami peut te poser une autre question, plus difficile : « Toutes ces copies sont-elles pareilles ? »"
     }
    ],
    "image": "/assets/paysages/montagne.webp"
@@ -257,6 +275,9 @@
     },
     {
      "texte": "Un petit nombre change un peu le sens d'une phrase. Aucune ne fait disparaître le cœur de la foi. Jésus est le Fils de Dieu, il est mort pour nos péchés, il est ressuscité, et nous sommes sauvés par grâce. Tout cela est écrit dans de nombreux passages que personne ne discute."
+    },
+    {
+     "texte": "Je ne veux pas te laisser avec une réponse générale. Regardons les trois endroits dont on te parlera le plus."
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"
@@ -292,6 +313,9 @@
     },
     {
      "texte": "Je préfère que tu l'apprennes ici, dans la paix, plutôt que dans une vidéo moqueuse. Personne ne te cache rien. Une foi qui a regardé les questions en face devient plus solide."
+    },
+    {
+     "texte": "Mais comment les savants savent-ils qu'une phrase a été ajoutée ? Ils travaillent un peu comme des enquêteurs."
     }
    ],
    "image": "/assets/etude-biblique/bible-surlignee.webp"
@@ -321,6 +345,9 @@
     },
     {
      "texte": "Des hommes et des femmes passent leur vie à ce travail. Ils abîment leurs yeux sur une lettre à moitié effacée. Grâce à eux, tu ouvres ta Bible sans y penser. Dis merci à Dieu pour les gens patients."
+    },
+    {
+     "texte": "Les manuscrits ne sont pas nos seuls témoins. Il y a aussi des hommes qui ont connu ceux qui avaient connu Jésus."
     }
    ],
    "image": "/assets/etude-biblique/boussole-et-carnet.webp"
@@ -353,6 +380,9 @@
     },
     {
      "texte": "Tu es peut-être le Polycarpe d'un enfant de ta maison. Raconte-lui ce que Jésus a fait pour toi. Il s'en souviendra peut-être encore quand il sera vieux."
+    },
+    {
+     "texte": "De Jean à Polycarpe, puis à Irénée : quelqu'un va te dire que cela ressemble à un jeu d'enfants."
     }
    ],
    "image": "/assets/personnages/vieillard-biblique.webp"
@@ -393,6 +423,9 @@
     },
     {
      "verset": "Jn 14:26"
+    },
+    {
+     "texte": "Des chemins nombreux, des écrits, des mémoires fidèles. L'un de ces chemins passe par les montagnes d'Afrique."
     }
    ],
    "image": "/assets/eglise/etude-biblique-en-groupe.webp"
@@ -419,6 +452,9 @@
     },
     {
      "texte": "Si l'on te dit que la Bible est arrivée en Afrique avec les Blancs, raconte cette histoire. Des Africains lisaient les évangiles bien avant que beaucoup de pays d'Europe les connaissent."
+    },
+    {
+     "texte": "Partout, les moines ont recopié quatre évangiles, et non un seul. Un homme avait pourtant proposé de simplifier."
     }
    ],
    "image": "/assets/objets-bibliques/livres-et-diplome.webp"
@@ -445,6 +481,9 @@
     },
     {
      "texte": "C'est un signe de vérité. Quand quatre personnes racontent un accident avec exactement les mêmes mots, le juge pense qu'elles se sont mises d'accord. Quand elles disent la même chose, chacune à sa manière, il les croit. La leçon « Le coq a chanté deux fois » regarde ces différences de près."
+    },
+    {
+     "texte": "Aujourd'hui encore, nos Bibles gardent cette honnêteté. Regarde tout en bas de la page."
     }
    ],
    "image": "/assets/etude-biblique/livres-des-testaments.webp"
@@ -471,6 +510,9 @@
     },
     {
      "texte": "« Un cœur intelligent acquiert la science, Et l'oreille des sages cherche la science » (Proverbes 18:15). Le chrétien n'a pas peur d'apprendre."
+    },
+    {
+     "texte": "Tu as posé beaucoup de questions dans cette leçon. Il est temps de revenir vers l'homme qui n'a pas attendu la réponse."
     }
    ],
    "image": "/assets/etude-biblique/bible-annotee.webp"
@@ -502,6 +544,12 @@
     },
     {
      "texte": "Ces pages ont traversé le feu, le sable et les siècles pour une raison. Dieu veut que tu croies, et que tu vives."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Des témoins ont vu, et ils ont écrit pendant que d'autres témoins vivaient encore. Leurs livres ont été copiés partout, et personne n'a pu les changer tous. Les copies ont des différences, on les connaît, et aucune ne te prend Jésus. Voilà ce que disent les manuscrits. Pour le reste, c'est à lui qu'il faut parler."
     },
     {
      "sous_titre": "Aujourd'hui"

@@ -8,7 +8,7 @@
  "decision": "Je crois que Dieu a agi dans la vraie histoire, et je lui parle aujourd'hui.",
  "image": "/assets/lieux-bibliques/ruines-antiques.webp",
  "verset_de_base": "Lc 1:3-4",
- "lecture_minutes": 34,
+ "lecture_minutes": 28,
  "objectifs": [
   "Savoir ce que l'archéologie peut dire, et ce qu'elle ne peut pas dire.",
   "Connaître de vraies découvertes sur les rois, les villes et les gens de la Bible.",
@@ -50,6 +50,9 @@
     },
     {
      "texte": "Garde donc les deux choses ensemble. Notre foi ne repose pas sur des fouilles. Mais la Bible parle de vrais lieux et de vraies personnes, et l'on peut aller voir."
+    },
+    {
+     "texte": "Commençons par un peuple que presque tout le monde avait oublié, sauf la Bible."
     }
    ],
    "image": "/assets/paysages/riviere.webp"
@@ -79,6 +82,9 @@
     },
     {
      "texte": "Les historiens discutent encore du lien exact entre ce grand empire et les voisins d'Abraham. On peut aimer la Bible et dire : « Cela, on ne le sait pas encore. »"
+    },
+    {
+     "texte": "Un peuple entier peut donc disparaître des mémoires. Et un roi ? On a longtemps cherché la trace du plus célèbre de tous."
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -119,6 +125,9 @@
     },
     {
      "texte": "Le roi de la pierre est oublié. Presque personne ne peut dire son nom. Mais un enfant de la maison de David est né à Bethléhem, et des millions de personnes l'appellent Seigneur."
+    },
+    {
+     "texte": "Après David, le royaume s'est coupé en deux. Et les ennemis d'Israël ont continué à écrire sur la pierre."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -150,7 +159,10 @@
      "sous_titre": "Jéhu, le front par terre"
     },
     {
-     "texte": "À Londres, un monument assyrien montre un homme à genoux, le visage contre le sol, devant le roi Salmanasar. Le texte le nomme : c'est Jéhu, roi d'Israël. C'est la plus ancienne image connue d'un roi de ce peuple. La Bible dit que Jéhu n'a pas suivi Dieu « de tout son cœur » (2 Rois 10:31). Quand on ne plie plus les genoux devant Dieu, on finit par les plier devant quelqu'un d'autre."
+     "texte": "À Londres, un monument assyrien montre un homme à genoux, le visage contre le sol, devant le roi Salmanasar. Le texte le nomme : c'est Jéhu, roi d'Israël, ou peut-être l'homme qu'il a envoyé à sa place. Si c'est bien lui, c'est la plus ancienne image connue d'un roi de ce peuple. La Bible dit que Jéhu n'a pas suivi Dieu « de tout son cœur » (2 Rois 10:31). Quand on ne plie plus les genoux devant Dieu, on finit par les plier devant quelqu'un d'autre."
+    },
+    {
+     "texte": "Laissons les rois du nord. À Jérusalem, un autre roi vient de recevoir une terrible nouvelle."
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -194,6 +206,9 @@
     },
     {
      "texte": "As-tu reçu un message qui te fait peur ? Pose le téléphone devant Dieu, et lis-le-lui."
+    },
+    {
+     "texte": "Cette nuit-là, la ville a été sauvée. Plus de cent ans plus tard, elle ne le sera pas."
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"
@@ -233,7 +248,10 @@
      "texte": "Mais la nuit n'a pas duré toujours. Environ cinquante ans plus tard, Cyrus, roi de Perse, prend Babylone. Le livre d'Esdras raconte qu'il a laissé les Juifs rentrer chez eux pour rebâtir le temple (Esdras 1:1-3)."
     },
     {
-     "texte": "En 1879, on a trouvé à Babylone un rouleau d'argile de Cyrus. Il ne parle pas des Juifs. Mais il dit que ce roi a renvoyé des peuples dans leur pays et réparé leurs temples. C'est tout à fait la même façon d'agir que dans la Bible."
+     "texte": "En 1879, on a trouvé à Babylone un rouleau d'argile de Cyrus. Il ne parle pas des Juifs. Mais il dit que ce roi a renvoyé des peuples dans leur pays et réparé leurs temples. On reconnaît la façon d'agir que décrit la Bible."
+    },
+    {
+     "texte": "Les siècles passent. Rome a remplacé la Perse. Et nous arrivons au temps de Jésus."
     }
    ],
    "image": "/assets/symboles/priere-silhouette.webp"
@@ -266,6 +284,9 @@
     },
     {
      "texte": "Caïphe voulait en finir avec Jésus. On a peut-être retrouvé ses os. Ceux de Jésus, personne ne les a trouvés. Son tombeau est vide."
+    },
+    {
+     "texte": "Les puissants ont laissé leur nom. Mais les pauvres et les malades que Jésus a rencontrés, ont-ils laissé une trace ?"
     }
    ],
    "image": "/assets/personnages/soldat-romain.webp"
@@ -306,6 +327,9 @@
     },
     {
      "texte": "Pense à cet aveugle. Il a de la boue sur le visage. On se moque peut-être de lui. Il descend, une marche après l'autre, sans rien voir. Il a seulement une parole de Jésus. C'est cela, la foi."
+    },
+    {
+     "texte": "Jean connaissait les piscines de Jérusalem. Luc, lui, a voyagé loin. Peut-on aussi vérifier ce qu'il dit ?"
     }
    ],
    "image": "/assets/scenes-bibliques/guerison-aveugle.webp"
@@ -338,6 +362,9 @@
     },
     {
      "texte": "Paul envoie aux Romains les salutations d'« Éraste, le trésorier de la ville » (Romains 16:23). À Corinthe, on a trouvé un sol de pierre avec ces mots : un certain Éraste l'a payé lui-même. C'est peut-être le même homme. On n'en est pas certain, et il faut le dire."
+    },
+    {
+     "texte": "Tout cela est passionnant, et l'on a envie de le raconter tout de suite. Attends un peu. Il y a aussi des pierres qui mentent, ou plutôt des gens qui mentent sur les pierres."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -375,6 +402,9 @@
     },
     {
      "texte": "Il reste des questions ouvertes. Quand la sortie d'Égypte a-t-elle eu lieu ? Que s'est-il passé exactement à Jéricho ? Les spécialistes discutent des dates et des ruines. On n'a pas fouillé tous les endroits, et la terre ne garde pas tout. Sois patient, et reste en paix."
+    },
+    {
+     "texte": "Il arrive aussi que ce soit la pierre elle-même qui se trompe. En voici une, gravée pour un pharaon."
     }
    ],
    "image": "/assets/objets-quotidien/telephone.webp"
@@ -407,6 +437,9 @@
     },
     {
      "texte": "La Bible raconte pourtant une chose triste. Après Josué, « il s'éleva après elle une autre génération, qui ne connaissait point l'Éternel » (Juges 2:10). Le pharaon n'a pas pu effacer Israël. Mais Israël a failli oublier Dieu tout seul. Raconte à tes enfants ce que Dieu a fait."
+    },
+    {
+     "texte": "Quittons les pharaons. La découverte suivante n'est pas en pierre, et elle appartenait à des gens comme toi et moi."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-montagnes.webp"
@@ -439,6 +472,9 @@
     },
     {
      "texte": "Jésus a habité Capernaüm (Matthieu 4:13). On y voit les ruines d'une belle synagogue blanche. Elle a été construite après lui. Mais dessous, il y a des murs plus anciens, en pierre noire. Beaucoup pensent que ce sont les restes de la synagogue où Jésus a enseigné."
+    },
+    {
+     "texte": "Jésus est monté dans une barque comme celle-là. Plus tard, on l'a cloué sur du bois. De cela aussi, la terre a gardé une trace."
     }
    ],
    "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
@@ -471,6 +507,9 @@
     },
     {
      "texte": "Nous ne savons pas pourquoi Yehohanan a été condamné. Pour Jésus, nous le savons. Il n'avait rien fait. Il a porté le mal des autres. Huit jours après le premier dimanche, il a montré ses mains à Thomas, et Thomas a répondu : « Mon Seigneur et mon Dieu ! » (Jean 20:28). Et toi, que réponds-tu ?"
+    },
+    {
+     "texte": "Avant de sortir de ce long tunnel, tournons la lampe vers le sud. On oublie souvent de regarder de ce côté."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-epines.webp"
@@ -503,6 +542,9 @@
     },
     {
      "texte": "Philippe monte dans le char, et il lui parle de Jésus. L'homme voit de l'eau, et il demande le baptême. Puis il continue sa route, « joyeux » (Actes 8:39). L'Évangile est descendu vers l'Afrique sur un char, dans le cœur d'un homme noir, bien avant d'arriver dans beaucoup de pays d'Europe."
+    },
+    {
+     "texte": "Nous avons écouté beaucoup de pierres. Qu'est-ce que tout cela change pour toi ?"
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -534,6 +576,12 @@
     },
     {
      "texte": "Aujourd'hui, les pierres de Pilate, de Caïphe et de Siloé parlent à leur façon. Mais Jésus préfère ta voix à celle des pierres."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Les pierres confirment des noms, des lieux et des titres. Elles ne prouvent pas tout, et certaines questions restent ouvertes. N'exagère donc jamais une découverte. Mais tu sais maintenant que la Bible ne se passe pas dans un pays imaginaire. Pilate, Caïphe, Ézéchias et la reine de Koush ont marché sur la même terre que toi."
     },
     {
      "sous_titre": "La question qui reste"

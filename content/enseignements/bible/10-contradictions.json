@@ -6,9 +6,9 @@
  "auteur": "Yeshaya",
  "resume": "Un feu dans la nuit, une servante, un homme qui ment, et un coq. Les évangiles ne racontent pas tous cette nuit de la même façon. La Bible se contredit-elle ?",
  "decision": "Quand un passage me gêne, je lis toute la page, je cherche, et je continue à marcher avec Jésus.",
- "image": "/assets/etude-biblique/loupe-et-carte.webp",
+ "image": "/assets/objets-bibliques/lanterne.webp",
  "verset_de_base": "Pr 18:17",
- "lecture_minutes": 33,
+ "lecture_minutes": 28,
  "objectifs": [
   "Avoir de bons réflexes devant un passage difficile.",
   "Étudier les contradictions que l'on cite le plus.",
@@ -53,6 +53,9 @@
     },
     {
      "texte": "Souvent, c'est la troisième réponse."
+    },
+    {
+     "texte": "Augustin savait se méfier de lui-même. C'est un bon début. Mais il nous faut aussi des outils."
     }
    ],
    "image": "/assets/evangelisation/dialogue-avec-un-ancien.webp"
@@ -99,6 +102,9 @@
     },
     {
      "texte": "Un verset coupé peut dire le contraire de la Bible."
+    },
+    {
+     "texte": "Tu as cinq clés dans la main. Essayons-les sur de vraies portes, à commencer par une histoire très triste."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -134,6 +140,9 @@
     },
     {
      "texte": "Si tu portes une faute trop lourde et que tu penses à mourir, ne reste pas seul. Parle aujourd'hui à quelqu'un : ton pasteur, un parent ou un soignant. Pierre aussi a trahi cette nuit-là, et Jésus l'a relevé. Il peut te relever aussi."
+    },
+    {
+     "texte": "Quittons la nuit de Judas. La question suivante se trouve à la toute première page du Nouveau Testament."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -172,6 +181,9 @@
     },
     {
      "texte": "Dans la liste de Matthieu, il y a Rahab, une prostituée, Ruth, une étrangère, et la femme d'Urie, que David a prise. Dieu n'a pas caché l'histoire de cette famille. Il est entré dedans."
+    },
+    {
+     "texte": "Tu vois que l'on peut être sûr de l'essentiel, et rester honnête sur le reste. Continuons avec une route poussiéreuse et des cris."
     }
    ],
    "image": "/assets/famille-quotidien/couple-en-priere.webp"
@@ -204,6 +216,9 @@
     },
     {
      "texte": "La foule disait à l'aveugle de se taire. Il a crié plus fort. Et Jésus s'est arrêté. Sur ce point, les trois récits sont tout à fait d'accord. Si tu cries vers lui aujourd'hui, il s'arrête encore."
+    },
+    {
+     "texte": "Jusqu'ici, les témoins disaient la vérité. Mais la Bible fait aussi parler des menteurs."
     }
    ],
    "image": "/assets/scenes-bibliques/guerison-aveugle.webp"
@@ -239,6 +254,9 @@
     },
     {
      "texte": "La Bible rapporte aussi des paroles fausses : celles du serpent, celles des amis de Job, celles des faux prophètes. Avant de citer une phrase, demande toujours : qui parle ? Et Dieu est-il d'accord ?"
+    },
+    {
+     "texte": "Devenu roi, David va faire à son tour une faute grave. Et deux livres ne semblent pas d'accord sur le coupable."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -279,6 +297,9 @@
     },
     {
      "texte": "Quand tu tombes, ne mets pas tout sur le diable, sur ta famille ou sur ton patron. Dis : « J'ai péché. » C'est là que le pardon commence."
+    },
+    {
+     "texte": "Certaines questions touchent au cœur de la foi. D'autres sont de simples affaires de chiffres. En voici une qui fait sourire."
     }
    ],
    "image": "/assets/etude-biblique/bible-surlignee.webp"
@@ -308,6 +329,9 @@
     },
     {
      "texte": "Le message n'a pas changé. Achazia a été un mauvais roi, il a écouté de mauvais conseils, et il en est mort. Voilà ce que Dieu veut nous apprendre."
+    },
+    {
+     "texte": "Une faute de copie s'explique facilement. Mais que dire quand c'est Jésus lui-même qui donne un nombre ?"
     }
    ],
    "image": "/assets/etude-biblique/manuscrit.webp"
@@ -340,6 +364,9 @@
     },
     {
      "texte": "Le vrai scandale n'était pas le nombre d'heures. C'était le tombeau vide."
+    },
+    {
+     "texte": "Avançons de quelques années. Jésus est ressuscité, et il arrête un homme sur une route."
     }
    ],
    "image": "/assets/objets-bibliques/tombeau-vide.webp"
@@ -372,6 +399,9 @@
     },
     {
      "texte": "Deux personnes écoutent la même prédication. L'une entend du bruit, et l'autre entend Jésus dire son nom. Avant de lire, demande à Dieu : « Fais-moi entendre ta voix, et pas seulement des mots. »"
+    },
+    {
+     "texte": "Voici maintenant trois petites questions que l'on pose souvent ensemble. Tu vas pouvoir utiliser tes clés tout seul."
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -401,6 +431,9 @@
     },
     {
      "texte": "Quand tu racontes ton mariage, tu ne suis pas toujours l'heure. Tu gardes parfois le plus beau pour la fin."
+    },
+    {
+     "texte": "Revenons un moment aux chiffres, car ils ont encore une chose à nous apprendre sur ceux qui ont copié la Bible."
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -436,6 +469,9 @@
     },
     {
      "texte": "Dieu avait demandé au roi de ne pas avoir trop de chevaux (Deutéronome 17:16). Qu'il en ait eu quatre mille ou quarante mille, c'était déjà trop. On peut discuter du chiffre, et oublier la leçon."
+    },
+    {
+     "texte": "Tu as assez marché pour revenir près du feu. Combien de fois le coq a-t-il chanté ?"
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -476,9 +512,12 @@
     },
     {
      "texte": "As-tu entendu un premier chant du coq ? C'est peut-être la remarque d'un proche, une peur, ou un mensonge presque découvert. N'attends pas le deuxième."
+    },
+    {
+     "texte": "Il nous reste une promesse à tenir. Dans la leçon « Trente pièces d'argent », nous avions laissé une question ouverte."
     }
    ],
-   "image": "/assets/objets-bibliques/lanterne.webp"
+   "image": "/assets/etude-biblique/loupe-et-carte.webp"
   },
   {
    "numero": "14",
@@ -505,6 +544,9 @@
     },
     {
      "texte": "Aujourd'hui, à l'école, on met des guillemets et le numéro de la page. À cette époque, on n'avait ni guillemets, ni chapitres, ni versets. Ne punis pas un auteur ancien parce qu'il n'a pas suivi les règles de ton professeur."
+    },
+    {
+     "texte": "Voilà un beau trajet, du champ du potier aux chevaux du roi. Que faut-il en garder ?"
     }
    ],
    "image": "/assets/symboles/bible-dans-la-lumiere.webp"
@@ -537,6 +579,12 @@
     },
     {
      "texte": "Il a appris à répondre, « avec douceur et respect ». Celui qui se moque de ta Bible n'est pas ton ennemi. Ne cherche pas à gagner contre lui. Propose-lui plutôt : « Choisis une question de ta liste. Nous l'étudions ensemble, puis nous lisons une page d'évangile. »"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Beaucoup de « contradictions » viennent de ce que nous lisons trop vite. Dire moins n'est pas mentir. Raconter autrement n'est pas mentir non plus. Demande qui parle, lis autour, et accepte de dire : « Je ne sais pas encore. » Une Bible qui garde ses questions au grand jour ne cherche pas à te tromper."
     },
     {
      "sous_titre": "La question derrière la question"

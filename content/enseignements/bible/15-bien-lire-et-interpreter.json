@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Moïse l'avait fabriqué, et Dieu l'avait demandé. Pourtant, un roi fidèle l'a mis en morceaux. Comment bien lire la Bible, sans en faire un objet magique.",
  "decision": "Je lis chaque verset à sa place. Je n'en fais pas une formule, et j'obéis à ce que Dieu dit.",
- "image": "/assets/etude-biblique/loupe-et-carte.webp",
+ "image": "/assets/personnages/roi-biblique.webp",
  "verset_de_base": "2 Tm 2:15",
- "lecture_minutes": 38,
+ "lecture_minutes": 31,
  "objectifs": [
   "Acquérir sept réflexes pour bien comprendre un passage.",
   "Reconnaître ceux qui utilisent la Bible pour tromper.",
   "Ne plus traiter la Bible comme un objet magique.",
   "Étudier un récit avec trois questions simples."
  ],
- "introduction": "Ézéchias devient roi à Jérusalem. Il brise les statues, et il abat les idoles. Mais il reste un objet que personne n'a encore osé toucher.\n\nC'est un serpent de bronze. Il est très vieux. Moïse lui-même l'avait fabriqué dans le désert, parce que Dieu le lui avait demandé. Des gens mordus l'avaient regardé, et ils avaient été guéris. C'est peut-être l'objet le plus précieux de tout le pays.\n\nÉzéchias le met en morceaux.\n\nPourquoi ? Parce que le peuple brûlait des parfums devant lui. On priait l'objet, et l'on oubliait Dieu.\n\nTu as maintenant une Bible, et tu sais d'où elle vient. C'est un cadeau de Dieu. Mais on peut mal utiliser un cadeau. On peut tordre la Bible, la réciter comme une formule, ou la poser sous un oreiller. Apprenons à bien la lire.",
+ "introduction": "Ézéchias devient roi à Jérusalem. Il brise les statues, et il abat les idoles. Mais il reste un objet que personne n'a encore osé toucher.\n\nC'est un serpent de bronze. Il est très vieux. Moïse lui-même l'avait fabriqué dans le désert, parce que Dieu le lui avait demandé. Des gens mordus l'avaient regardé, et ils avaient été guéris. C'est un souvenir de Moïse et du grand voyage. Qui oserait y toucher ?\n\nÉzéchias le met en morceaux.\n\nPourquoi ? Parce que le peuple brûlait des parfums devant lui. On priait l'objet, et l'on oubliait Dieu.\n\nTu as maintenant une Bible, et tu sais d'où elle vient. C'est un cadeau de Dieu. Mais on peut mal utiliser un cadeau. On peut tordre la Bible, la réciter comme une formule, ou la poser sous un oreiller. Apprenons à bien la lire.",
  "sections": [
   {
    "numero": "1",
@@ -53,6 +53,9 @@
     },
     {
      "texte": "Rassure-toi : tu n'as pas besoin de grandes études. Tu as besoin de sept réflexes. Les voici."
+    },
+    {
+     "texte": "Prenons-les un par un, avec des versets que tu connais sûrement."
     }
    ],
    "image": "/assets/etude-biblique/bible-annotee.webp"
@@ -102,6 +105,9 @@
     },
     {
      "texte": "Jésus dit cette phrase dans Matthieu 18:20. Juste avant, il parle d'un frère qui a péché, et de deux ou trois personnes qui vont l'aider à revenir. Oui, Jésus est avec toi quand tu pries à deux. Il est même avec toi quand tu pries seul. Mais ici, il promet surtout d'être là quand réconcilier des frères devient difficile."
+    },
+    {
+     "texte": "Lire autour, c'est bien. Mais il faut aussi reconnaître la voix que l'on entend."
     }
    ],
    "image": "/assets/objets-quotidien/crayons-et-notes.webp"
@@ -142,6 +148,9 @@
     },
     {
      "texte": "Le livre de l'Ecclésiaste dit que « tout est vanité et poursuite du vent » (Ecclésiaste 1:14). La vanité, c'est ce qui est vide. L'auteur regarde la vie « sous le soleil », comme un homme qui n'aurait que cette terre. Et il trouve cela bien triste. Il faut l'écouter jusqu'au bout : « Crains Dieu et observe ses commandements » (Ecclésiaste 12:13). Craindre Dieu, c'est le respecter et le prendre au sérieux. Celui qui s'arrête au premier chapitre n'a entendu que la question."
+    },
+    {
+     "texte": "Tu sais qui parle. Demande-toi maintenant de quelle manière il parle, car on ne chante pas comme on fait un compte."
     }
    ],
    "image": "/assets/scenes-bibliques/bon-samaritain.webp"
@@ -186,6 +195,9 @@
     },
     {
      "verset": "Mt 24:36"
+    },
+    {
+     "texte": "Un chant, un proverbe, une vision : le genre change. Et il y a autre chose qui change dans la Bible. C'est le moment de l'histoire."
     }
    ],
    "image": "/assets/objets-bibliques/colombe.webp"
@@ -229,6 +241,9 @@
     },
     {
      "texte": "Et les vieilles lois te parlent encore. Quand tu lis un sacrifice, demande : « Qu'est-ce que cela m'apprend sur mon péché, et sur Jésus ? » Tu ne liras plus jamais le Lévitique de la même façon."
+    },
+    {
+     "texte": "Ce réflexe éclaire beaucoup de pages. Il en reste pourtant quelques-unes où l'on ne voit presque rien."
     }
    ],
    "image": "/assets/symboles/agneau.webp"
@@ -263,6 +278,9 @@
     },
     {
      "texte": "À perpétuité veut dire pour toujours. Certaines choses sont à Dieu, et d'autres sont à nous. Tu ne comprends pas tout, et ce n'est pas grave. Commence par obéir à la page que tu as comprise hier."
+    },
+    {
+     "texte": "Une page obscure peut nous tromper. Une page très claire aussi, quand elle raconte ce qu'un homme a fait."
     }
    ],
    "image": "/assets/objets-quotidien/lampe-de-bureau.webp"
@@ -298,6 +316,9 @@
     },
     {
      "texte": "Pour te marier, ne compte pas les appels. Regarde comment cette personne traite sa mère. Vois si elle aime Jésus. Parles-en à ceux qui te connaissent, prie, et prends ton temps."
+    },
+    {
+     "texte": "Six réflexes, déjà. Le dernier ouvre toutes les pièces."
     }
    ],
    "image": "/assets/paysages/moutons-au-paturage.webp"
@@ -338,6 +359,9 @@
     },
     {
      "texte": "On te présente peut-être un Dieu qui rend malade pour se venger, ou qui ne t'aime que si tu paies. Compare avec Jésus. S'ils ne se ressemblent pas, celui qui t'a parlé s'est trompé."
+    },
+    {
+     "texte": "Tu as les sept réflexes. Et pourtant, avec eux seuls, tu pourrais encore passer à côté de tout."
     }
    ],
    "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
@@ -375,6 +399,9 @@
     },
     {
      "texte": "Si tu es le seul au monde à avoir compris un verset, il est très probable que tu ne l'as pas compris."
+    },
+    {
+     "texte": "Tu sais maintenant lire. Mais certains ont une Bible et ne la lisent pas. Ils s'en servent. Revenons vers Ézéchias et son marteau."
     }
    ],
    "image": "/assets/priere/femme-en-priere.webp"
@@ -418,6 +445,9 @@
     },
     {
      "texte": "Jésus a pris ce vieux serpent pour parler de lui : « il faut de même que le Fils de l'homme soit élevé » (Jean 3:14). Il parlait de sa croix. Ne regarde plus le bronze. Regarde Jésus."
+    },
+    {
+     "texte": "On peut aussi faire de la magie avec les mots eux-mêmes. Quelqu'un l'a essayé avec Jésus."
     }
    ],
    "image": "/assets/objets-bibliques/baton-de-berger.webp"
@@ -455,6 +485,9 @@
     },
     {
      "texte": "Choisis un livre court, comme Philippiens. Lis-le du début à la fin, un peu chaque jour, à la même heure. Tu entendras Dieu dans l'ordre, comme on écoute un ami finir ses phrases."
+    },
+    {
+     "texte": "Quand on joue avec les versets, on se trompe soi-même. Mais certains s'en servent pour tenir les autres."
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -498,6 +531,9 @@
     },
     {
      "texte": "On utilise aussi cette phrase pour faire taire (Matthieu 7:1). Jésus interdit de mépriser les autres. Il ne te demande pas de fermer les yeux, car il dit aussi : « jugez selon la justice » (Jean 7:24)."
+    },
+    {
+     "texte": "Un verset tordu fait du mal. Un rêve mal examiné aussi."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -541,6 +577,9 @@
     },
     {
      "texte": "Tu peux toujours répondre avec calme : « Merci. Je vais prier, et vérifier dans la Bible. » Un vrai serviteur de Dieu sera content. Un trompeur te dira que c'est urgent. Tu sauras alors à qui tu parles."
+    },
+    {
+     "texte": "Tu sais maintenant ce qu'il ne faut pas faire. Asseyons-nous, et lisons ensemble une vraie page."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -584,6 +623,9 @@
     },
     {
      "texte": "C'est ce que faisait Esdras. Il « avait appliqué son cœur à étudier et à mettre en pratique la loi de l'Éternel, et à enseigner » (Esdras 7:10). Garde cet ordre : étudie, vis, puis enseigne."
+    },
+    {
+     "texte": "Rien de tout cela n'est réservé aux savants. Laisse-moi te le dire avant de te quitter."
     }
    ],
    "image": "/assets/scenes-bibliques/tempete-apaisee.webp"
@@ -618,6 +660,12 @@
     },
     {
      "texte": "Comment savoir si tu lis bien ? Regarde ta maison. Si ta lecture te rend dur, fier et prêt à te disputer, tu as pris un mauvais chemin. Si elle te rend plus doux avec tes enfants, plus honnête au travail et plus proche de Jésus, continue."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Lis autour. Demande qui parle. Regarde le genre du texte. Cherche où tu es dans l'histoire. Éclaire l'obscur avec le clair. Ne copie pas tout ce qui est raconté. Et cherche Jésus. Écris ces sept réflexes sur la première page de ton cahier, et prie avant de les utiliser."
     },
     {
      "sous_titre": "Le marteau et la lampe"

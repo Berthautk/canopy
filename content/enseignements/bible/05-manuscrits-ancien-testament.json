@@ -6,9 +6,9 @@
  "auteur": "Yeshaya",
  "resume": "Un berger lance une pierre dans une grotte. Un pot se casse, et un livre endormi depuis deux mille ans se réveille. La Bible a-t-elle été changée ?",
  "decision": "Je sors ma Bible de sa jarre : je l'ouvre chaque jour.",
- "image": "/assets/etude-biblique/rouleau-ancien.webp",
+ "image": "/assets/lieux-bibliques/grotte.webp",
  "verset_de_base": "És 40:8",
- "lecture_minutes": 29,
+ "lecture_minutes": 25,
  "objectifs": [
   "Connaître la découverte des grottes de Qumrân.",
   "Savoir comment on copiait les Écritures à la main.",
@@ -38,10 +38,13 @@
      "texte": "Beaucoup de savants pensent qu'un groupe de Juifs très religieux vivait à cet endroit. Vers l'an 68, l'armée romaine approchait. Ils auraient alors caché leurs livres pour les sauver."
     },
     {
-     "texte": "Ces hommes ne sont jamais revenus les chercher. Ils ont peut-être cru que tout était perdu. Dieu, lui, savait où étaient les jarres."
+     "texte": "Personne n'est revenu les chercher. Ces hommes ont peut-être cru que tout était perdu. Dieu, lui, savait où étaient les jarres."
+    },
+    {
+     "texte": "Cacher un livre dans une jarre te paraît peut-être étrange. Un prophète l'avait pourtant fait bien avant eux."
     }
    ],
-   "image": "/assets/lieux-bibliques/grotte.webp"
+   "image": "/assets/etude-biblique/rouleau-ancien.webp"
   },
   {
    "numero": "2",
@@ -73,6 +76,9 @@
     },
     {
      "texte": "Tu as peut-être déposé une prière devant Dieu il y a longtemps. Elle n'est pas perdue. Ce que Dieu garde est bien gardé."
+    },
+    {
+     "texte": "Voyons maintenant ce qu'il y avait dans la plus célèbre de ces jarres."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -105,6 +111,9 @@
     },
     {
      "texte": "Les grottes contenaient aussi des morceaux de presque tous les livres de l'Ancien Testament. On n'a pas trouvé Esther. Les livres les plus nombreux sont les Psaumes, le Deutéronome et Ésaïe. Ce sont aussi trois livres que Jésus et les apôtres citent souvent."
+    },
+    {
+     "texte": "Parmi toutes ces pages d'Ésaïe, il y en a une que tu dois lire avant les autres."
     }
    ],
    "image": "/assets/objets-bibliques/rouleau-parchemin.webp"
@@ -142,6 +151,9 @@
     },
     {
      "texte": "Relis encore une fois, et remplace « nos » par « mes » : « Il était blessé pour mes péchés. » Des siècles avant ta naissance, Dieu avait déjà prévu de te sauver."
+    },
+    {
+     "texte": "Ce chapitre était donc là avant la croix. Mais est-il resté exactement le même ? C'est la question que l'on te posera, et tu as le droit de la poser aussi."
     }
    ],
    "image": "/assets/objets-bibliques/croix-sur-colline.webp"
@@ -171,6 +183,9 @@
     },
     {
      "texte": "Ne dis donc pas à un ami : « Il n'y a aucune différence. » S'il vérifie, il ne te croira plus. Dis-lui la vérité : « Il y a de petites différences. Nous les connaissons, et le message est resté le même. »"
+    },
+    {
+     "texte": "Comment un si long livre a-t-il pu traverser mille ans avec si peu de changements ? Pour le comprendre, assieds-toi à côté de l'homme qui copie."
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -203,6 +218,9 @@
     },
     {
      "texte": "Aujourd'hui, tu fais défiler tout ce travail avec un seul doigt."
+    },
+    {
+     "texte": "Et cet homme n'était pas seulement un bon ouvrier. Souvent, il aimait ce qu'il écrivait."
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"
@@ -244,6 +262,9 @@
     },
     {
      "texte": "Tu ne copies sans doute pas de rouleaux. Mais quand tu répètes un verset à quelqu'un, tu peux avoir le même soin. Vérifie-le avant de le citer. N'ajoute pas tes mots à ceux de Dieu."
+    },
+    {
+     "texte": "Mais ils ont rencontré un problème que le soin ne suffisait pas à résoudre."
     }
    ],
    "image": "/assets/vie-chretienne/homme-etudie-la-bible.webp"
@@ -282,6 +303,9 @@
     },
     {
      "texte": "Leur plus ancienne Bible complète a été terminée vers l'an 1008. On l'appelle le Codex de Leningrad. Un codex est un livre avec des pages. Beaucoup de traductions d'aujourd'hui s'appuient sur lui."
+    },
+    {
+     "texte": "Tout ce travail aurait pu finir dans les flammes. Un roi a bien failli réussir."
     }
    ],
    "image": "/assets/etude-biblique/bible-annotee.webp"
@@ -322,6 +346,9 @@
     },
     {
      "texte": "Aujourd'hui, peu de gens connaissent le nom d'Antiochos. Et toi, tu lis Ésaïe."
+    },
+    {
+     "texte": "Le feu n'a pas toujours gagné. Voici même un rouleau qu'il a brûlé, et qui parle encore."
     }
    ],
    "image": "/assets/personnages/soldat-romain.webp"
@@ -359,6 +386,9 @@
     },
     {
      "texte": "Le feu avait tout noirci, et la Parole était toujours dedans. Peut-être que ta vie te semble brûlée, après un échec, un divorce ou une faute. Les autres ne voient que du charbon. Dieu, lui, sait encore lire ce qu'il a écrit dans ton cœur."
+    },
+    {
+     "texte": "Peut-on remonter encore plus loin ? Oui, jusqu'au temps de Jérémie."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -377,7 +407,7 @@
      "texte": "En 1979, on fouille d'anciens tombeaux à Jérusalem. On y trouve deux petits rouleaux d'argent, très fins. Quelqu'un les portait sans doute sur lui. Il a fallu beaucoup de temps et de soin pour les dérouler sans les casser."
     },
     {
-     "texte": "À l'intérieur, on a lu des mots gravés dans le métal. Ce sont les mots de cette bénédiction :"
+     "texte": "À l'intérieur, on a lu des mots gravés dans le métal. Ce sont les mots de cette bénédiction, sous une forme un peu plus courte :"
     },
     {
      "verset": "Nb 6:24-26"
@@ -396,6 +426,9 @@
     },
     {
      "texte": "On ne sait pas exactement pourquoi cette personne portait ces mots. Certains portent un verset comme une protection magique. Mais ce n'est pas le métal qui garde. C'est l'Éternel qui garde. Reçois ces trois phrases comme une prière, et dis-les ce soir sur tes enfants ou sur un ami."
+    },
+    {
+     "texte": "Nous avons donc beaucoup de témoins, de siècles différents. Que fait-on quand ils ne sont pas d'accord sur un mot ?"
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -431,6 +464,9 @@
     },
     {
      "texte": "Dans certaines Bibles, une petite note dit : « Des manuscrits portent… » N'aie pas peur de cette note. Elle montre que les traducteurs ne te cachent rien. Aucune de ces différences ne change ce que nous croyons de Dieu et de Jésus."
+    },
+    {
+     "texte": "Il y avait enfin une autre protection, plus forte que les jarres et les notes. C'était la mémoire de tout un peuple."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -475,6 +511,9 @@
     },
     {
      "texte": "Essaie, toi aussi. Prends un cahier, et recopie à la main un psaume cette semaine. Tu verras des mots que tes yeux sautaient depuis des années."
+    },
+    {
+     "texte": "Tu as vu la grotte, la plume, le feu et l'argent. Il reste un dernier voyage : celui qui va de la jarre jusqu'à toi."
     }
    ],
    "image": "/assets/vie-chretienne/communaute-silhouettes.webp"
@@ -506,6 +545,12 @@
     },
     {
      "texte": "« L'exécuter » veut dire ici : la faire arriver. Dieu veille sur ce qu'il a dit, jusqu'à ce que cela soit accompli."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Des copies faites avant Jésus ont dormi deux mille ans dans le noir. Quand on les a posées à côté de nos Bibles, on a trouvé de petites différences et le même message. Le chapitre du serviteur qui souffre pour nos péchés était déjà là. Tu peux donc dire à ton ami, sans exagérer et sans rougir : « Viens, nous pouvons comparer. »"
     },
     {
      "sous_titre": "Ouvre la jarre"

@@ -8,7 +8,7 @@
  "decision": "Je fais confiance aux livres de la Bible, et je ne coupe pas les pages qui me dérangent.",
  "image": "/assets/etude-biblique/manuscrit.webp",
  "verset_de_base": "Lc 24:27",
- "lecture_minutes": 31,
+ "lecture_minutes": 27,
  "objectifs": [
   "Comprendre le mot « canon ».",
   "Savoir comment les livres de la Bible ont été reconnus.",
@@ -39,6 +39,9 @@
     },
     {
      "texte": "Et toi, si l'on ouvrait aujourd'hui ton sac ou ton téléphone, qu'est-ce que l'on apprendrait de ce que tu aimes ?"
+    },
+    {
+     "texte": "Ces chrétiens savaient quels livres emporter. Mais comment appelle-t-on la liste de ces livres, et à quoi sert-elle ?"
     }
    ],
    "image": "/assets/objets-quotidien/sacoche.webp"
@@ -54,7 +57,7 @@
      "sous_titre": "Le mot « canon »"
     },
     {
-     "texte": "Pour parler de la liste des livres de la Bible, on dit « le canon ». Ce mot n'a rien à voir avec la guerre. En grec, il désignait un roseau bien droit, qui servait à mesurer. Un maçon pose sa règle contre le mur. Si le mur penche, il le voit tout de suite."
+     "texte": "Pour parler de la liste des livres de la Bible, on dit « le canon ». Ce mot n'a rien à voir avec la guerre. Il vient d'un très vieux mot qui veut dire « roseau ». On prenait une tige bien droite, et l'on s'en servait pour mesurer. Un maçon pose sa règle contre le mur. Si le mur penche, il le voit tout de suite."
     },
     {
      "texte": "Paul emploie ce mot quand il écrit :"
@@ -70,6 +73,9 @@
     },
     {
      "texte": "Imagine un vendeur de tissu qui raccourcit son mètre chaque matin. Tu paierais trois mètres, et tu en recevrais deux. Une règle qui change ne sert plus à rien. C'est pour cela que la question de cette leçon est importante : quels livres sont la vraie règle, et comment le savons-nous ?"
+    },
+    {
+     "texte": "Et d'abord, qui a le droit de dire qu'un livre est la règle ?"
     }
    ],
    "image": "/assets/etude-biblique/boussole-et-carnet.webp"
@@ -101,6 +107,9 @@
     },
     {
      "texte": "Les premiers chrétiens connaissaient l'enseignement des apôtres. Quand un livre portait la voix de Jésus, ils la reconnaissaient. Quand un autre portait une voix étrangère, ils l'entendaient aussi. Cela a pris du temps, et ils ont travaillé avec sérieux."
+    },
+    {
+     "texte": "Remontons au début. Avant l'Église, avant les apôtres, quelqu'un lisait déjà les Écritures. Quelle était sa Bible à lui ?"
     }
    ],
    "image": "/assets/objets-bibliques/coupe-or.webp"
@@ -132,6 +141,9 @@
     },
     {
      "texte": "Les Juifs comptent aujourd'hui vingt-quatre livres, et nos Bibles protestantes en comptent trente-neuf. Pourtant, ce sont les mêmes textes. Par exemple, les Juifs comptent les douze petits prophètes comme un seul livre, et nous en comptons douze."
+    },
+    {
+     "texte": "Jésus lui-même a montré, dans une petite phrase, de quel livre à quel livre allait sa Bible."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -163,6 +175,9 @@
     },
     {
      "texte": "Paul dit que Dieu a confié ses paroles au peuple juif (Romains 3:2). Pendant des siècles, ce peuple a gardé l'Ancien Testament. Nous leur devons une grande reconnaissance. Un chrétien n'a aucune raison de mépriser les Juifs : Jésus, Marie, Pierre et Paul étaient juifs, et nous lisons leurs livres."
+    },
+    {
+     "texte": "Tout le monde n'a pourtant pas la même liste pour cette première partie. Tu l'as peut-être remarqué chez une amie."
     }
    ],
    "image": "/assets/scenes-bibliques/sermon-sur-la-montagne.webp"
@@ -195,6 +210,9 @@
     },
     {
      "texte": "Et surtout, ouvrez ensemble un évangile. Il est le même dans vos deux Bibles. C'est là que se trouve l'essentiel : Jésus, mort pour nos péchés et ressuscité."
+    },
+    {
+     "texte": "Passons au Nouveau Testament. Il n'est pas tombé du ciel en un seul volume. Une bonne partie est arrivée par lettres, une église après l'autre."
     }
    ],
    "image": "/assets/etude-biblique/livres-des-testaments.webp"
@@ -233,6 +251,9 @@
     },
     {
      "texte": "Fais pareil aujourd'hui. Quand tu reçois un message « de la part de Dieu » à transférer à vingt personnes, vérifie d'abord d'où il vient."
+    },
+    {
+     "texte": "Mais comment vérifiait-on ? Les Églises se sont posé quatre questions."
     }
    ],
    "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
@@ -282,6 +303,9 @@
     },
     {
      "texte": "Garde ces questions. Elles t'aideront aussi devant une vidéo, un livre ou un nouveau prophète. Qui parle ? D'où vient ce message ? Que dit-il de Jésus ? Qui peut le confirmer ?"
+    },
+    {
+     "texte": "Ces questions n'ont pas été inventées un jour de calme. Un homme a obligé les chrétiens à se les poser."
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -316,6 +340,9 @@
     },
     {
      "texte": "Nous avons tous une page que nous aimerions enlever. C'est peut-être sur cette page que Dieu veut te parler. Un ami qui te dit toujours oui ne t'aide pas à changer."
+    },
+    {
+     "texte": "Marcion ne voulait garder qu'un seul évangile. L'Église en a gardé quatre. Un vieil évêque nous explique pourquoi."
     }
    ],
    "image": "/assets/objets-bibliques/lanterne.webp"
@@ -342,6 +369,9 @@
     },
     {
      "texte": "Quand quatre témoins répètent exactement les mêmes mots, un juge se méfie : ils ont peut-être appris leur texte. Quand quatre témoins disent la même chose avec leurs propres mots, il les écoute."
+    },
+    {
+     "texte": "Pour les évangiles, il n'y a donc presque pas eu d'hésitation. Pour quelques autres livres, il a fallu plus de temps."
     }
    ],
    "image": "/assets/jesus/jesus-portrait-serein.webp"
@@ -368,6 +398,9 @@
     },
     {
      "texte": "D'autres écrits étaient très aimés, comme « Le Pasteur », un livre de visions écrit par un certain Hermas. On le lisait avec plaisir. Mais on ne l'a pas mis dans la Bible, car il ne venait pas des apôtres. Aimer un livre ne suffisait pas."
+    },
+    {
+     "texte": "Il ne manquait plus qu'une chose : que quelqu'un écrive la liste complète, noir sur blanc."
     }
    ],
    "image": "/assets/symboles/porte-ouverte.webp"
@@ -400,6 +433,9 @@
     },
     {
      "texte": "Si l'on te dit que la foi chrétienne est arrivée en Afrique avec les colons, raconte cette histoire. L'Égypte, la Tunisie et l'Algérie d'aujourd'hui ont aidé le monde entier à reconnaître sa Bible."
+    },
+    {
+     "texte": "C'est donc à des évêques d'Afrique que l'on doit ces listes. Et pourtant, on te racontera une tout autre histoire."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -422,6 +458,12 @@
      "texte": "L'empereur a bien réuni les évêques à Nicée en 325. Mais ils ont surtout parlé d'une question : qui est Jésus ? Un prêtre appelé Arius disait que le Fils avait été créé. Les évêques ont répondu que Jésus est vraiment Dieu. Ils ont aussi parlé de la date de Pâques et de l'organisation des Églises. Les décisions de cette réunion que nous possédons ne donnent aucune liste des livres de la Bible."
     },
     {
+     "sous_titre": "Ce que Constantin a vraiment fait"
+    },
+    {
+     "texte": "Quelques années après Nicée, Constantin a écrit à l'évêque Eusèbe pour lui commander cinquante Bibles, copiées sur de beaux parchemins, pour les églises de sa nouvelle capitale. C'est Eusèbe lui-même qui le raconte. L'empereur a donc payé des copies. Il n'a pas choisi les livres. Quand tu commandes cinquante Bibles à la librairie, tu n'en deviens pas l'auteur."
+    },
+    {
      "sous_titre": "Une preuve facile à retenir"
     },
     {
@@ -429,6 +471,9 @@
     },
     {
      "texte": "Tu peux répondre avec calme et avec le sourire. Une vérité n'a pas besoin de cris."
+    },
+    {
+     "texte": "L'un des évêques qui ont défendu Jésus à cette époque nous conduit maintenant vers le sud."
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -459,7 +504,10 @@
      "sous_titre": "Ce qui nous réunit"
     },
     {
-     "texte": "Mais les vingt-sept livres du Nouveau Testament sont les mêmes chez les protestants, les catholiques et les orthodoxes. Dans tous ces pays et dans toutes ces langues, on lit les mêmes quatre évangiles. Quand un chrétien d'Éthiopie et un chrétien du Brésil ouvrent Jean 3:16, ils lisent la même promesse."
+     "texte": "Mais les vingt-sept livres de notre Nouveau Testament sont reçus chez les protestants, chez les catholiques et chez les orthodoxes. L'Église d'Éthiopie les reçoit aussi, même si certaines de ses listes y joignent quelques anciens livres de règles pour l'Église. Et partout, on lit les mêmes quatre évangiles. Quand un chrétien d'Éthiopie et un chrétien du Brésil ouvrent Jean 3:16, ils lisent la même promesse."
+    },
+    {
+     "texte": "Il existe donc de vieux livres chrétiens qui sont respectés, et qui ne sont pas dans ta Bible. Quelle place faut-il leur donner ?"
     }
    ],
    "image": "/assets/personnages/vieillard-biblique-en-priere.webp"
@@ -494,6 +542,9 @@
     },
     {
      "verset": "1 Th 5:21"
+    },
+    {
+     "texte": "Une dernière question. Si l'on n'ajoute pas d'anciens livres, pourrait-on en ajouter un nouveau ?"
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -529,6 +580,12 @@
     },
     {
      "texte": "Il parle d'abord de son propre livre. Mais cette parole nous apprend à respecter toute l'Écriture. Moïse disait déjà la même chose (Deutéronome 4:2)."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'Église n'a pas fabriqué la Bible. Elle a reconnu une voix, comme on reconnaît sa mère au téléphone. Elle a demandé qui avait écrit, quand, ce que l'on disait de Jésus, et qui lisait ce livre. Ces livres étaient aimés, copiés et portés en prison bien avant qu'un empereur s'intéresse à eux."
     },
     {
      "sous_titre": "Ta sacoche"
