@@ -306,6 +306,6 @@ button.selecteur { font: inherit; cursor: pointer; }
 .meditation__sous { margin: 12px 0 0; font-size: 1.06rem; line-height: 1.35; padding-left: 10px; border-left: 4px solid var(--or); }
 .jp-lecon { margin: 12px 0; }
 .jp-lecon summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 700; color: var(--titre); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--or); }
-.meditation__texte > .pastille { align-self: flex-start; }
+.meditation__texte > .pastille { align-self: start; justify-self: start; width: fit-content; }
 .jp-lecon .meditation__texte { display: flex; flex-direction: column; padding-top: 6px; }
 .meditation__une-question .pastille { justify-self: start; margin: 0; }
