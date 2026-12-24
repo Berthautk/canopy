@@ -9,7 +9,7 @@ import { ouEnEsTu } from '../../donnees/ouEnEsTu.js';
 import { repriseLecture } from '../../composants/Lecteur.jsx';
 import { ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
 import { enseignementDuJour } from '../../donnees/contenu.js';
-import { ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, DJ_FONDUS } from '../../donnees/contenu.js';
+import { nomAuteur, ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, DJ_FONDUS } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
@@ -24,7 +24,7 @@ function Enseignement({ e, n }) {
       <a class="ligne__corps" href={lien}>
         <span class="ligne__titre" style="display:block">{n && <span class={'enseignement__num' + (lu ? ' enseignement__num--lu' : '')}>{lu ? <Icone nom="verifie" taille={13} /> : n}</span>}{e.titre} {e.exemple && <span class="etiquette-exemple">EXEMPLE</span>}</span>
         <span class="ligne__desc" style="display:block">{e.resume}</span>
-        <span class="enseignement__meta"><Icone nom={piste ? 'musique' : 'bible'} taille={13} /> {piste ? `${e.auteur}${e.duree ? ' · ' + e.duree : ''}` : `À lire ou écouter · ${e.lecture_minutes} min${e.video ? ' · vidéo' : ''}`}</span>
+        <span class="enseignement__meta"><Icone nom={piste ? 'musique' : 'bible'} taille={13} /> {piste ? `${nomAuteur(e.auteur)}${e.duree ? ' · ' + e.duree : ''}` : `À lire ou écouter · ${e.lecture_minutes} min${e.video ? ' · vidéo' : ''}`}</span>
       </a>
       {piste && <div class="enseignement__boutons"><BoutonLecture piste={piste} taille={40} /><BoutonTelecharger piste={piste} compact /></div>}
     </article>

@@ -8,7 +8,7 @@ import { PrierPlein } from '../priere/PrierPlein.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
 import { PileCartes } from '../../composants/PileCartes.jsx';
 import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
-import { NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans, lienDe } from '../../donnees/contenu.js';
+import { nomAuteur, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans, lienDe } from '../../donnees/contenu.js';
 import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
 import { Questions, AvantLecture, EnteteEns, Decision, seriesSuivies, basculerSerie } from './EnseignementEcrit.jsx';
 import { partager } from '../../outils/partage.js';
@@ -123,7 +123,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
     ...(j.memoriser ? [{ texte: 'Verset à apprendre par cœur.' }, { reference: j.memoriser }] : []),
     ...(j.pratique ? [{ texte: (cfg.unite === 'Jour' ? 'À vivre aujourd\'hui\n' : 'À vivre cette semaine\n') + j.pratique }] : []),
   ];
-  const blocs = [{ texte: `${cfg.unite} ${n}\n${j.titre}` }, ...corps, ...plus, ...j.versets.map((r) => ({ reference: r })), { texte: 'Pour réfléchir\n' + j.question },
+  const blocs = [{ texte: `${cfg.unite} ${n}\n${j.titre}\n${nomAuteur(j.auteur)}` }, ...corps, ...plus, ...j.versets.map((r) => ({ reference: r })), { texte: 'Pour réfléchir\n' + j.question },
     ...(j.priere ? [{ texte: (j.decision ? 'Prière pour recevoir Jésus\n' : 'Prière\n') + j.priere }] : [])];
   const iPlus = 1 + corps.length, iV = iPlus + plus.length, iQ = iV + j.versets.length, iP = iQ + 1;
   const terminer = () => { terminerJour(n, cfg.cle); notifier(place ? 'Bravo, enseignement terminé !' : `Bravo, ${cfg.unite.toLowerCase()} ${n} terminé${cfg.unite === 'Leçon' ? 'e' : ''} !`); };
@@ -137,6 +137,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
       finir={() => { if (!fait) terminer(); setLecture(null); setTimeout(() => document.getElementById('apres-lecture')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}
       libelleFin={fait ? 'Fermer la lecture' : `J'ai terminé ${cfg.unite === 'Jour' && !place ? 'ce jour' : 'cet enseignement'}`}>
       <h1 class="lecteur__grand-titre" {...va(0)}>{j.titre}</h1>
+      <p class="lecteur__resume lecteur__resume--auteur">{nomAuteur(j.auteur)}</p>
       {j.objectifs?.length > 0 && <section class="lecteur__objectifs"><h3>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir" : 'Dans cet enseignement'}</h3><ul class="objectifs">{j.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span>{o}</span></li>)}</ul></section>}
       {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} data-partie={x.point || undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
         : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{x.texte}</h4>
@@ -187,7 +188,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
       </div>
       <div class="en-auteur">
         <span class="en-auteur__rond"><Embleme class="en-auteur__logo" /></span>
-        <span class="ligne__corps"><b>{j.auteur || 'Yeshaya'}</b>
+        <span class="ligne__corps"><b>{nomAuteur(j.auteur)}</b>
           <small>{place ? `Série : ${place.niveau.nom} (${place.suite[place.i].num}/${place.suite.length})` : nomParcours}</small></span>
         {pl && <button class={'en-suivi' + (estSuivie ? ' en-suivi--on' : '')} onClick={() => setSuivi(basculerSerie(pl.niv))} aria-pressed={!!estSuivie}
           aria-label={estSuivie ? 'Ne plus suivre la série ' + pl.nom : 'Suivre la série ' + pl.nom}>{estSuivie ? <><Icone nom="verifie" taille={18} /> Suivi</> : '+ Suivre'}</button>}

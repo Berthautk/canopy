@@ -16,6 +16,9 @@ export const VERSETS_DU_JOUR = fichiers['/content/versets-du-jour.json']?.verset
 export const PLANS = fichiers['/content/plans/plans.json']?.plans ?? [];
 // Les exemples de démonstration (faux audios) ne sont plus affichés.
 export const ENSEIGNEMENTS = [...INDEX_ENSEIGNEMENTS].filter((e) => !e.exemple).sort((a, b) => (b.date_ajout || '').localeCompare(a.date_ajout || '') || a.titre.localeCompare(b.titre));
+// Nos propres enseignements sont signés « Par Yeshaya ».
+export const estDeNous = (a) => !a || /Yeshaya$/.test(a);
+export const nomAuteur = (a) => (estDeNous(a) ? 'Par Yeshaya' : a);
 export const AUTEURS = fichiers['/content/auteurs.json']?.auteurs ?? [];
 const parOrdre = (a, b) => (a.ordre ?? 99) - (b.ordre ?? 99) || a.titre.localeCompare(b.titre);
 export const PRIERES = dossier('prieres').sort(parOrdre);

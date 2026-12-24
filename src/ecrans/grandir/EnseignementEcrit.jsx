@@ -17,7 +17,7 @@ import { marquerOuvert, marquerLu, retenirPartie, lectures } from '../../donnees
 import { avancer, terminer } from '../../donnees/activites.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 import { useSignal } from '../../outils/signal.js';
-import { PRIERES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
+import { estDeNous, nomAuteur, PRIERES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
 import { listeObjectifs } from '../../outils/typographie.js';
 
 // Le niveau qui contient cet enseignement, son numéro (ENS3) et l'enseignement suivant dans la suite du niveau.
@@ -42,7 +42,7 @@ function refsEns(e) {
 function plan(e) {
   const blocs = [], pos = {};
   const ajout = (cle, b) => { pos[cle] = blocs.length; blocs.push(b); };
-  const par = !e.auteur || e.auteur === 'Yeshaya' ? '' : e.auteur.startsWith('Pasteur') ? '. Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? '. D\'après ' + e.auteur + ', en français simple' : '. Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '');
+  const par = estDeNous(e.auteur) ? '. Par Yeshaya' : e.auteur.startsWith('Pasteur') ? '. Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? '. D\'après ' + e.auteur + ', en français simple' : '. Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '');
   ajout('titre', { texte: `${e.titre}\n${(e.resume || '').replace(/\.$/, '')}${par}` });
   if (e.verset_de_base) ajout('base', { reference: e.verset_de_base });
   if (e.objectifs?.length) ajout('objectifs', { texte: 'Objectifs\n' + e.objectifs.join('\n') });
@@ -198,8 +198,8 @@ export function EnseignementEcrit({ id, ecouter }) {
       </div>
       {(e.auteur || pl) && (
         <div class="en-auteur">
-          <span class="en-auteur__rond">{!e.auteur || e.auteur === 'Yeshaya' ? <Embleme class="en-auteur__logo" /> : e.auteur.replace(/^Pasteur\s+/, '').charAt(0)}</span>
-          <span class="ligne__corps"><b>{e.auteur || 'Yeshaya'}</b>
+          <span class="en-auteur__rond">{estDeNous(e.auteur) ? <Embleme class="en-auteur__logo" /> : e.auteur.replace(/^Pasteur\s+/, '').charAt(0)}</span>
+          <span class="ligne__corps"><b>{nomAuteur(e.auteur)}</b>
             <small>{pl ? `Série : ${pl.nom} (${pl.num}/${pl.total})` : !e.autorisation ? 'Enseignement libre' : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
           {pl && <button class={'en-suivi' + (estSuivie ? ' en-suivi--on' : '')} onClick={() => setSuivi(basculerSerie(pl.niv))} aria-pressed={!!estSuivie}
             aria-label={estSuivie ? 'Ne plus suivre la série ' + pl.nom : 'Suivre la série ' + pl.nom}>{estSuivie ? <><Icone nom="verifie" taille={18} /> Suivi</> : '+ Suivre'}</button>}
@@ -280,7 +280,7 @@ export function EnseignementEcrit({ id, ecouter }) {
           <div {...va(pos.titre)}>
             <h1 class="lecteur__grand-titre">{e.titre}</h1>
             {e.resume && <p class="lecteur__resume">{e.resume}</p>}
-            {e.auteur && e.auteur !== 'Yeshaya' && <p class="lecteur__resume lecteur__resume--auteur">{e.auteur.startsWith('Pasteur') ? 'Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? 'D\'après ' + e.auteur + ', en français simple' : 'Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '')}</p>}
+            <p class="lecteur__resume lecteur__resume--auteur">{estDeNous(e.auteur) ? 'Par Yeshaya' : e.auteur.startsWith('Pasteur') ? 'Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? 'D\'après ' + e.auteur + ', en français simple' : 'Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '')}</p>
           </div>
           {e.verset_de_base && <div {...va(pos.base)}><CarteCitation reference={e.verset_de_base} /></div>}
           {e.objectifs?.length > 0 && (
