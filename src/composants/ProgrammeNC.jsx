@@ -30,7 +30,7 @@ export function ProgrammeNC({ accueil = false }) {
   // Dans « Mon parcours » : une ligne par geste. On touche la case pour cocher, le texte pour ouvrir.
   if (!accueil) return (
     <section aria-label="Mon programme du jour">
-      <h2 class="ac2-titre">Aujourd'hui · {nb} sur {taches.length}</h2>
+      <h2 class="ac2-titre">Mes devoirs du jour · {nb} sur {taches.length}</h2>
       {e.enAttente && l.mode === 'relie' && <p class="pgm__attente"><Icone nom="info" taille={16} /> Ta prochaine rencontre n'a pas encore eu lieu. En attendant, continue chaque jour : tu ne restes pas sans rien faire.</p>}
       {taches.map((t) => { const corps = <><span><b>{t.titre}</b><small>{t.texte}</small></span>{t.lien && <Icone nom="chevron" taille={20} />}</>; return (
         <div class={'ac2-ligne ac2-geste' + (fait(t.cle) ? ' ac2-geste--fait' : '')}>
@@ -44,7 +44,7 @@ export function ProgrammeNC({ accueil = false }) {
     <section class="pgm" aria-label="Mon programme du jour">
       <div class="pgm__tete">
         <span class="pgm__ic"><Icone nom="cible" taille={22} /></span>
-        <div><h2>Mon programme du jour</h2><p>{l.prenom ? l.prenom + ', v' : 'V'}oici ce que tu fais aujourd'hui. Pas plus : juste de quoi garder le fil.</p></div>
+        <div><h2>Mes devoirs du jour</h2><p>{l.prenom ? l.prenom + ', v' : 'V'}oici ce que tu fais aujourd'hui. Pas plus : juste de quoi garder le fil.</p></div>
         <b class="pgm__n">{nb}/{taches.length}</b>
       </div>
       {e.enAttente && <p class="pgm__attente"><Icone nom="info" taille={16} /> Ta prochaine rencontre n'a pas encore eu lieu{e.retard > 0 ? ` (${e.retard} jour${e.retard > 1 ? 's' : ''} de plus)` : ''}. En attendant, continue chaque jour : tu ne restes pas sans rien faire.</p>}

@@ -12,7 +12,7 @@
   ],
   "consignes": [
     "Réponds avec sincérité, sans peur : personne ne va te juger ici.",
-    "Coche ce qui te concerne ; laisse vide ce qui ne te concerne pas.",
+    "Touche ce qui te concerne ; laisse vide ce qui ne te concerne pas. Presque tout se coche.",
     "Rien n'est obligatoire : tu peux laisser une case et la dire de vive voix à ton berger.",
     "Ce que tu écris va dans ton carnet : ton berger le lit pour prier avec toi, et rien n'est envoyé à Yeshaya.",
     "Prends ton temps : ce moment est pour toi et pour ta liberté."
@@ -32,12 +32,39 @@
           "type": "texte",
           "id": "nom-sens",
           "label": "Que signifie ton nom ou ton prénom ? Qui te l'a donné, et pourquoi ?",
-          "axe": "lignee"
+          "axe": "lignee",
+          "propositions": [
+            "Nom d'un ancêtre ou d'un parent défunt",
+            "Nom biblique ou chrétien",
+            "Nom lié à ma naissance (jour, lieu, événement)",
+            "Nom de jumeaux",
+            "Nom qui a un beau sens",
+            "Nom qui a un sens triste ou négatif",
+            "Nom donné par un guérisseur ou un voyant",
+            "Nom d'un esprit ou d'une divinité",
+            "Je ne sais pas"
+          ],
+          "vers": {
+            "Nom d'un esprit ou d'une divinité": "lignee",
+            "Nom donné par un guérisseur ou un voyant": "lignee",
+            "Nom qui a un sens triste ou négatif": "paroles"
+          }
         },
         {
           "type": "texte",
           "id": "sobriquet",
-          "label": "As-tu un petit nom ou un surnom ? Que veut-il dire ?"
+          "label": "As-tu un petit nom ou un surnom ? Que veut-il dire ?",
+          "propositions": [
+            "Je n'en ai pas",
+            "Un petit nom affectueux",
+            "Un surnom entre amis",
+            "Un surnom moqueur ou blessant",
+            "Un surnom lié à un rite ou à un esprit"
+          ],
+          "vers": {
+            "Un surnom moqueur ou blessant": "paroles",
+            "Un surnom lié à un rite ou à un esprit": "lignee"
+          }
         },
         {
           "type": "texte",
@@ -47,7 +74,20 @@
         {
           "type": "texte",
           "id": "eglise",
-          "label": "Ton église aujourd'hui, et l'église (ou la religion) de ta famille"
+          "label": "Ton église aujourd'hui, et l'église (ou la religion) de ta famille",
+          "propositions": [
+            "Je vais dans une église évangélique ou pentecôtiste",
+            "Je vais dans une église protestante",
+            "Je vais dans une église catholique",
+            "Je n'ai pas encore d'église",
+            "Ma famille est chrétienne",
+            "Ma famille est musulmane",
+            "Ma famille suit la tradition des ancêtres",
+            "Ma famille n'a pas de religion"
+          ],
+          "vers": {
+            "Ma famille suit la tradition des ancêtres": "lignee"
+          }
         },
         {
           "type": "choix",
@@ -67,7 +107,17 @@
             {
               "id": "ne-de-nouveau",
               "texte": "As-tu déjà donné ta vie à Jésus ?",
-              "precision": "Depuis quand, et à quelle occasion ?"
+              "precision": "Depuis quand, et à quelle occasion ?",
+              "propositions": [
+                "Ces dernières semaines",
+                "Il y a moins d'un an",
+                "Il y a plusieurs années",
+                "À l'église",
+                "Grâce à une personne",
+                "Seul(e), dans la prière"
+              ],
+              "declenche": "non",
+              "axe": "salut"
             }
           ]
         }
@@ -89,7 +139,14 @@
             {
               "id": "polygamie",
               "texte": "Viens-tu d'une famille polygame ?",
-              "precision": "Quel rang occupe ta maman ? Combien d'enfants a ton père ?"
+              "precision": "Quel rang occupe ta maman ? Combien d'enfants a ton père ?",
+              "propositions": [
+                "Ma maman est la première épouse",
+                "Ma maman est la deuxième épouse",
+                "Ma maman est la troisième épouse ou plus",
+                "Il y a des rivalités entre les foyers",
+                "Mon père a plus de dix enfants"
+              ]
             }
           ],
           "axe": "famille"
@@ -97,13 +154,32 @@
         {
           "type": "texte",
           "id": "rang",
-          "label": "Quel rang occupes-tu parmi les enfants ?"
+          "label": "Quel rang occupes-tu parmi les enfants ?",
+          "propositions": [
+            "Enfant unique",
+            "Premier-né",
+            "Au milieu",
+            "Dernier-né"
+          ],
+          "vers": {},
+          "unique": true
         },
         {
           "type": "texte",
           "id": "histoire-naissance",
           "label": "Connais-tu une histoire liée à ta conception, ta naissance ou ton enfance (enfant non désiré, naissance difficile, enfant « donné » par un esprit, jumeaux, enfant né après des consultations…) ?",
-          "axe": "famille"
+          "axe": "famille",
+          "propositions": [
+            "Enfant non désiré",
+            "Naissance difficile",
+            "Enfant « donné » par un esprit",
+            "Jumeaux",
+            "Né(e) après des consultations",
+            "On a voulu avorter de moi",
+            "J'ai grandi loin de mes parents",
+            "Rien de particulier",
+            "Je ne sais pas"
+          ]
         },
         {
           "type": "cases",
@@ -130,7 +206,16 @@
           "type": "texte",
           "id": "dieu-village",
           "label": "Quel est le « dieu » ou l'esprit honoré dans ton village ou ton quartier ?",
-          "axe": "lignee"
+          "axe": "lignee",
+          "propositions": [
+            "Les ancêtres ou les crânes",
+            "Un esprit de l'eau",
+            "Un animal ou un totem",
+            "Un lieu sacré (montagne, forêt, rocher, rivière)",
+            "Une société secrète",
+            "Aucun",
+            "Je ne sais pas"
+          ]
         },
         {
           "type": "ouinon",
@@ -138,12 +223,26 @@
             {
               "id": "guerisseur-famille",
               "texte": "Y a-t-il un voyant, un guérisseur ou un féticheur dans ta famille ?",
-              "precision": null
+              "precision": null,
+              "propositions": [
+                "Père ou mère",
+                "Grand-père ou grand-mère",
+                "Oncle ou tante",
+                "Frère, sœur ou cousin(e)"
+              ]
             },
             {
               "id": "pacte-famille",
               "texte": "Connais-tu un pacte ou une alliance spirituelle dans ta famille ?",
-              "precision": "Lequel ?"
+              "precision": "Lequel ?",
+              "propositions": [
+                "Avec un esprit ou les ancêtres",
+                "Avec une société secrète",
+                "Pour la richesse",
+                "Pour la protection",
+                "Pour avoir des enfants",
+                "Je ne connais pas les détails"
+              ]
             }
           ],
           "axe": "lignee"
@@ -152,7 +251,19 @@
           "type": "texte",
           "id": "secrets-famille",
           "label": "Péchés enracinés ou secrets connus dans ta famille",
-          "axe": "lignee"
+          "axe": "lignee",
+          "propositions": [
+            "Adultère ou enfant caché",
+            "Inceste ou abus",
+            "Mort suspecte ou meurtre",
+            "Sorcellerie",
+            "Vol, terrain ou héritage pris injustement",
+            "Alcoolisme",
+            "Violences dans le foyer",
+            "Suicide",
+            "Haine entre parents",
+            "Aucun que je connaisse"
+          ]
         },
         {
           "type": "cases",
@@ -175,7 +286,16 @@
           "type": "texte",
           "id": "interdit",
           "label": "Si tu as un interdit alimentaire ou une consécration, lesquels ?",
-          "axe": "lignee"
+          "axe": "lignee",
+          "propositions": [
+            "Une viande ou un animal",
+            "Un poisson",
+            "Un légume ou un plat",
+            "Un jour où l'on ne travaille pas",
+            "Un objet à porter toujours",
+            "On m'a consacré(e) à un esprit",
+            "Aucun"
+          ]
         },
         {
           "type": "cases",
@@ -201,7 +321,20 @@
           "type": "texte",
           "id": "paroles-malediction",
           "label": "Quelqu'un de ta famille a-t-il prononcé des paroles de malédiction contre toi ? Qui, et quoi ?",
-          "axe": "paroles"
+          "axe": "paroles",
+          "propositions": [
+            "Mon père",
+            "Ma mère",
+            "Un grand-parent",
+            "Un oncle ou une tante",
+            "Un frère ou une sœur",
+            "« Tu ne réussiras pas »",
+            "« Tu ne te marieras pas »",
+            "« Tu n'auras pas d'enfant »",
+            "« Tu mourras jeune »",
+            "« Je te maudis »",
+            "Personne"
+          ]
         }
       ]
     },
@@ -216,12 +349,29 @@
             {
               "id": "consultation",
               "texte": "As-tu consulté un guérisseur traditionnel, un marabout ou un oracle ?",
-              "precision": "Pourquoi ? Qu'ont-ils dit ou fait ?"
+              "precision": "Pourquoi ? Qu'ont-ils dit ou fait ?",
+              "propositions": [
+                "Pour une maladie",
+                "Pour l'amour ou le mariage",
+                "Pour le travail ou l'argent",
+                "Pour un examen",
+                "Pour avoir un enfant",
+                "Pour être protégé(e)",
+                "Pour connaître l'avenir",
+                "Contre quelqu'un"
+              ]
             },
             {
               "id": "animal",
               "texte": "As-tu donné un animal à un guérisseur ?",
-              "precision": "Lequel, et qu'en a-t-il fait ?"
+              "precision": "Lequel, et qu'en a-t-il fait ?",
+              "propositions": [
+                "Poule ou coq",
+                "Chèvre ou mouton",
+                "Bœuf",
+                "Il l'a sacrifié",
+                "Il l'a gardé"
+              ]
             }
           ],
           "axe": "occultisme"
@@ -272,7 +422,14 @@
             {
               "id": "objets-garde",
               "texte": "Gardes-tu encore chez toi des objets de ce genre, des livres mystiques, des images pornographiques ou le fruit d'un vol ?",
-              "precision": "Lesquels ?"
+              "precision": "Lesquels ?",
+              "propositions": [
+                "Objets reçus d'un guérisseur",
+                "Livres mystiques",
+                "Images ou vidéos pornographiques",
+                "Objet volé",
+                "Bijou ou habit consacré"
+              ]
             }
           ],
           "axe": "objets"
@@ -314,12 +471,26 @@
             {
               "id": "initiation",
               "texte": "As-tu subi un rite d'initiation ?",
-              "precision": "Lequel ?"
+              "precision": "Lequel ?",
+              "propositions": [
+                "Rite de la famille ou du village",
+                "Société secrète",
+                "Rite de passage à l'âge adulte",
+                "Groupe à l'école ou entre amis"
+              ]
             },
             {
               "id": "pacte",
               "texte": "As-tu récité des prières mystiques, ou fait un pacte ou une alliance avec quelqu'un ou un esprit ?",
-              "precision": "Quels étaient les termes ?"
+              "precision": "Quels étaient les termes ?",
+              "propositions": [
+                "Avec un amoureux ou une amoureuse",
+                "Avec un ami ou un groupe",
+                "Avec un esprit",
+                "Pour réussir ou être riche",
+                "Avec du sang",
+                "Avec des paroles ou une prière"
+              ]
             },
             {
               "id": "offrandes",
@@ -329,7 +500,13 @@
             {
               "id": "sang",
               "texte": "As-tu déjà bu du sang humain ou fait un pacte de sang ?",
-              "precision": "À quelle occasion ?"
+              "precision": "À quelle occasion ?",
+              "propositions": [
+                "Avec un amoureux ou une amoureuse",
+                "Avec un ami",
+                "Dans un groupe",
+                "Dans un rite"
+              ]
             }
           ],
           "axe": "pactes"
@@ -347,7 +524,8 @@
             {
               "id": "r-souvenir",
               "texte": "Te souviens-tu généralement de tes rêves ?",
-              "precision": null
+              "precision": null,
+              "declenche": null
             },
             {
               "id": "r-manger",
@@ -453,13 +631,28 @@
             "Je prie ou j'invoque le nom de Jésus",
             "Je me réveille sans rien faire"
           ],
-          "axe": "reves"
+          "axe": "reves",
+          "vers": {
+            "Je me cache": "reves",
+            "Je fuis": "reves",
+            "Je me réveille sans rien faire": "reves"
+          }
         },
         {
           "type": "texte",
           "id": "r-autres",
           "label": "D'autres rêves étranges qui reviennent souvent",
-          "axe": "reves"
+          "axe": "reves",
+          "propositions": [
+            "Je rate toujours un examen",
+            "On me donne quelque chose à manger",
+            "Je perds mes chaussures ou mes habits",
+            "Mes dents tombent",
+            "Un accident",
+            "Un feu",
+            "Une personne morte m'appelle",
+            "Aucun"
+          ]
         }
       ]
     },
@@ -474,12 +667,21 @@
             {
               "id": "relation",
               "texte": "As-tu, ou as-tu eu, une relation amoureuse ?",
-              "precision": null
+              "precision": null,
+              "declenche": null
             },
             {
               "id": "rapports",
               "texte": "As-tu déjà eu des rapports sexuels ?",
-              "precision": "Avec combien de personnes en tout ? Y avait-il des personnes mariées ?"
+              "precision": "Avec combien de personnes en tout ? Y avait-il des personnes mariées ?",
+              "propositions": [
+                "Avec mon mari ou ma femme seulement",
+                "Avec une seule personne",
+                "Avec 2 à 5 personnes",
+                "Avec plus de 5 personnes",
+                "Avec des personnes mariées"
+              ],
+              "sauf": "Avec mon mari ou ma femme seulement"
             },
             {
               "id": "peur-sexe",
@@ -495,17 +697,33 @@
             {
               "id": "abus",
               "texte": "As-tu été victime de viol, d'inceste ou d'attouchements ?",
-              "precision": "À quel âge ? Par qui (si tu le souhaites) ?"
+              "precision": "À quel âge ? Par qui (si tu le souhaites) ?",
+              "propositions": [
+                "Quand j'étais enfant",
+                "À l'adolescence",
+                "À l'âge adulte",
+                "Par un membre de ma famille",
+                "Par une connaissance ou un voisin",
+                "Par un inconnu",
+                "Cela continue aujourd'hui",
+                "Je préfère en parler de vive voix"
+              ],
+              "aussi": {
+                "Cela continue aujourd'hui": "danger"
+              }
             },
             {
               "id": "abus-parle",
               "texte": "En as-tu déjà parlé à quelqu'un de confiance ?",
-              "precision": null
+              "precision": null,
+              "declenche": "non",
+              "avec": "abus"
             },
             {
               "id": "scene",
               "texte": "As-tu surpris tes parents ou d'autres pendant un rapport sexuel ?",
-              "precision": null
+              "precision": null,
+              "axe": "sexualite"
             }
           ],
           "axe": "abus"
@@ -536,7 +754,13 @@
             {
               "id": "avortement",
               "texte": "As-tu fait un avortement, ou en as-tu été complice ?",
-              "precision": null
+              "precision": null,
+              "propositions": [
+                "Une fois",
+                "Plusieurs fois",
+                "On m'y a poussé(e)",
+                "J'ai conseillé ou payé un avortement"
+              ]
             },
             {
               "id": "enfant-hors-mariage",
@@ -550,7 +774,15 @@
           "type": "texte",
           "id": "liens",
           "label": "Si tu as eu des relations sexuelles hors mariage : les personnes concernées (initiales seulement), pour couper ces liens dans la prière",
-          "axe": "liens"
+          "axe": "liens",
+          "propositions": [
+            "Une seule personne",
+            "Plusieurs personnes",
+            "Une relation dure encore aujourd'hui",
+            "Nous nous écrivons encore",
+            "Je garde des cadeaux ou des photos",
+            "Aucune"
+          ]
         },
         {
           "type": "ouinon",
@@ -568,7 +800,9 @@
             {
               "id": "depistage",
               "texte": "As-tu déjà fait un dépistage du VIH ?",
-              "precision": null
+              "precision": null,
+              "declenche": "non",
+              "avec": "rapports"
             }
           ],
           "axe": "sante"
@@ -614,7 +848,12 @@
             "Pitié de soi",
             "Ressentiment"
           ],
-          "axe": "blessures"
+          "axe": "blessures",
+          "aussi": {
+            "Envie de mourir": "suicide",
+            "Manque de pardon": "pardon",
+            "Rejet ou peur du rejet": "rejet"
+          }
         },
         {
           "type": "choix",
@@ -626,7 +865,11 @@
             "Je refoule",
             "Je nie"
           ],
-          "axe": "blessures"
+          "axe": "blessures",
+          "vers": {
+            "Je refoule": "blessures",
+            "Je nie": "blessures"
+          }
         },
         {
           "type": "ouinon",
@@ -634,7 +877,15 @@
             {
               "id": "rejet-parents",
               "texte": "T'es-tu senti(e) rejeté(e) ou mal-aimé(e) par ton père ou ta mère ?",
-              "precision": "Raconte, si tu le peux."
+              "precision": "Raconte, si tu le peux.",
+              "propositions": [
+                "Par mon père",
+                "Par ma mère",
+                "On m'a abandonné(e)",
+                "On me comparait aux autres",
+                "On ne m'encourageait jamais",
+                "On me frappait ou m'insultait"
+              ]
             }
           ],
           "axe": "rejet"
@@ -643,31 +894,98 @@
           "type": "texte",
           "id": "enfance",
           "label": "Quand tu repenses à ton enfance, qu'est-ce qui te fait peur ou te fait mal ?",
-          "axe": "blessures"
+          "axe": "blessures",
+          "propositions": [
+            "Violences dans le foyer",
+            "Disputes ou séparation des parents",
+            "Mort d'un proche",
+            "Absence d'un parent",
+            "Manque d'argent ou de nourriture",
+            "Moqueries",
+            "Abus",
+            "Solitude",
+            "Rien de particulier"
+          ],
+          "aussi": {
+            "Abus": "abus"
+          }
         },
         {
           "type": "texte",
           "id": "enfoui",
           "label": "Quels sentiments gardes-tu enfouis depuis des années ?",
-          "axe": "blessures"
+          "axe": "blessures",
+          "propositions": [
+            "Colère",
+            "Honte",
+            "Tristesse",
+            "Peur",
+            "Culpabilité",
+            "Jalousie",
+            "Haine",
+            "Sentiment d'abandon",
+            "Aucun"
+          ]
         },
         {
           "type": "texte",
           "id": "image-soi",
           "label": "Quelle image as-tu de toi-même et de ton corps ?",
-          "axe": "blessures"
+          "axe": "blessures",
+          "propositions": [
+            "Je m'accepte comme je suis",
+            "Je ne vaux rien",
+            "J'ai raté ma vie",
+            "Je n'aime pas mon corps",
+            "Je me compare aux autres",
+            "Je me sens sale",
+            "Je ne mérite pas d'être aimé(e)"
+          ],
+          "vers": {
+            "Je ne vaux rien": "blessures",
+            "J'ai raté ma vie": "blessures",
+            "Je n'aime pas mon corps": "blessures",
+            "Je me compare aux autres": "blessures",
+            "Je me sens sale": "blessures",
+            "Je ne mérite pas d'être aimé(e)": "blessures"
+          }
         },
         {
           "type": "texte",
           "id": "parole-blessante",
           "label": "Une parole blessante reste-t-elle gravée en toi ? Laquelle, et par qui ?",
-          "axe": "paroles"
+          "axe": "paroles",
+          "propositions": [
+            "Par mon père",
+            "Par ma mère",
+            "Par un frère ou une sœur",
+            "Par mon mari ou ma femme",
+            "Par un enseignant",
+            "Par un ami",
+            "« Tu ne réussiras jamais »",
+            "« Tu es nul(le) »",
+            "« Tu es laid(e) »",
+            "« Personne ne t'aimera »",
+            "Aucune"
+          ]
         },
         {
           "type": "texte",
           "id": "pardon",
           "label": "Y a-t-il des personnes que tu as du mal à pardonner (initiales) ? Pourquoi ?",
-          "axe": "pardon"
+          "axe": "pardon",
+          "propositions": [
+            "Mon père",
+            "Ma mère",
+            "Un frère ou une sœur",
+            "Mon mari ou ma femme",
+            "Un ancien amoureux ou une ancienne amoureuse",
+            "Un ami",
+            "Un responsable d'église",
+            "Moi-même",
+            "J'ai pardonné, mais cela revient",
+            "Personne"
+          ]
         },
         {
           "type": "ouinon",
@@ -675,7 +993,14 @@
             {
               "id": "suicide",
               "texte": "As-tu déjà pensé sérieusement au suicide, ou tenté de mettre fin à ta vie ?",
-              "precision": null
+              "precision": null,
+              "propositions": [
+                "Il y a longtemps",
+                "Cette année",
+                "Ces derniers jours",
+                "J'ai déjà essayé",
+                "J'y pense encore"
+              ]
             }
           ],
           "axe": "suicide"
@@ -716,12 +1041,31 @@
             {
               "id": "maladie-incurable",
               "texte": "As-tu une maladie que la médecine n'arrive pas à guérir ?",
-              "precision": "Laquelle ?"
+              "precision": "Laquelle ?",
+              "propositions": [
+                "Maux de tête",
+                "Maux de ventre",
+                "Peau",
+                "Crises ou épilepsie",
+                "Cœur ou tension",
+                "Diabète",
+                "Drépanocytose",
+                "Difficulté à avoir un enfant"
+              ],
+              "axe": "corps"
             },
             {
               "id": "blocages",
               "texte": "Constates-tu des blocages inexpliqués (examens toujours ratés, projets qui échouent au dernier moment…) ?",
-              "precision": "Lesquels ?"
+              "precision": "Lesquels ?",
+              "propositions": [
+                "Examens",
+                "Travail",
+                "Projets ou commerce",
+                "Mariage",
+                "Voyages",
+                "Argent"
+              ]
             },
             {
               "id": "pertes-argent",
@@ -793,7 +1137,20 @@
           "type": "texte",
           "id": "peches-resistent",
           "label": "Les péchés que tu n'arrives pas à abandonner",
-          "axe": "peches"
+          "axe": "peches",
+          "propositions": [
+            "Mensonge",
+            "Pornographie",
+            "Masturbation",
+            "Relations hors mariage",
+            "Colère",
+            "Alcool",
+            "Médisance",
+            "Jalousie",
+            "Vol",
+            "Paresse",
+            "Aucun"
+          ]
         },
         {
           "type": "ouinon",
@@ -801,10 +1158,40 @@
             {
               "id": "dettes",
               "texte": "Dois-tu de l'argent, ou as-tu pris quelque chose qu'il faudrait rendre ?",
-              "precision": "À qui, et quoi ?"
+              "precision": "À qui, et quoi ?",
+              "propositions": [
+                "De l'argent à une personne",
+                "De l'argent à une banque ou une tontine",
+                "Un objet pris ou volé",
+                "J'ai trompé quelqu'un",
+                "J'ai demandé pardon, la personne refuse",
+                "On me réclame autre chose que ce que je dois"
+              ],
+              "aussi": {
+                "On me réclame autre chose que ce que je dois": "danger"
+              }
             }
           ],
           "axe": "restitution"
+        },
+        {
+          "type": "ouinon",
+          "axe": "danger",
+          "items": [
+            {
+              "id": "pression",
+              "texte": "Quelqu'un te menace, te fait du chantage ou te réclame une chose que tu ne veux pas donner ?",
+              "precision": "Si tu veux, dis ce qui se passe.",
+              "propositions": [
+                "De l'argent",
+                "Des rapports sexuels",
+                "Des photos ou des vidéos intimes",
+                "De retourner à des pratiques occultes",
+                "D'abandonner ma foi",
+                "Il y a des violences"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -816,7 +1203,16 @@
         {
           "type": "texte",
           "id": "suivi",
-          "label": "Qui t'a suivi(e) dans la foi jusqu'ici ?"
+          "label": "Qui t'a suivi(e) dans la foi jusqu'ici ?",
+          "propositions": [
+            "Un pasteur",
+            "Un berger ou un ancien",
+            "Quelqu'un de ma famille",
+            "Un ami",
+            "Un groupe de prière",
+            "Personne"
+          ],
+          "vers": {}
         },
         {
           "type": "ouinon",
@@ -824,14 +1220,34 @@
             {
               "id": "retrograde",
               "texte": "As-tu déjà reculé dans la foi ?",
-              "precision": "Quand, et pourquoi ?"
+              "precision": "Quand, et pourquoi ?",
+              "propositions": [
+                "À cause d'une relation",
+                "À cause d'une déception dans l'église",
+                "Par découragement",
+                "À cause d'un péché",
+                "Personne ne me suivait",
+                "À cause des études ou du travail",
+                "À cause de l'opposition de ma famille"
+              ],
+              "axe": "salut"
             }
           ]
         },
         {
           "type": "texte",
           "id": "priere-temps",
-          "label": "Combien de temps pries-tu par jour ? Combien de chapitres lis-tu ?"
+          "label": "Combien de temps pries-tu par jour ? Combien de chapitres lis-tu ?",
+          "propositions": [
+            "Je ne prie pas encore chaque jour",
+            "Je prie moins de 10 minutes",
+            "Je prie 10 à 30 minutes",
+            "Je prie plus de 30 minutes",
+            "Je ne lis pas encore la Bible",
+            "Je lis 1 chapitre par jour",
+            "Je lis 2 chapitres ou plus"
+          ],
+          "vers": {}
         },
         {
           "type": "ouinon",
@@ -866,7 +1282,13 @@
             "Livrets de prières",
             "Romans, journaux, magazines"
           ],
-          "axe": "objets"
+          "axe": "objets",
+          "vers": {
+            "Livres occultes ou « spirituels »": "objets",
+            "Livres de magie": "objets",
+            "Psaumes « spéciaux » à réciter pour obtenir quelque chose": "objets",
+            "Romans érotiques": "objets"
+          }
         },
         {
           "type": "cases",
@@ -892,12 +1314,14 @@
             {
               "id": "certitude",
               "texte": "Si tu mourais cette nuit, es-tu sûr(e) d'aller auprès du Seigneur ?",
-              "precision": null
+              "precision": null,
+              "declenche": "non"
             },
             {
               "id": "obeir",
               "texte": "Es-tu prêt(e) à te repentir de tout et à obéir à Jésus sans condition ?",
-              "precision": null
+              "precision": null,
+              "declenche": "non"
             }
           ],
           "axe": "salut"
@@ -915,12 +1339,21 @@
             {
               "id": "cure-avant",
               "texte": "As-tu déjà été accompagné(e) ainsi ?",
-              "precision": "Par qui ? As-tu vu des changements ?"
+              "precision": "Par qui ? As-tu vu des changements ?",
+              "propositions": [
+                "Par un pasteur",
+                "Par un berger",
+                "Dans une autre église",
+                "J'ai vu des changements",
+                "Rien n'a changé"
+              ],
+              "declenche": null
             },
             {
               "id": "secrets",
               "texte": "Gardes-tu des secrets cachés depuis longtemps ?",
-              "precision": null
+              "precision": null,
+              "axe": "blessures"
             }
           ]
         },
@@ -932,12 +1365,80 @@
         {
           "type": "texte",
           "id": "attente",
-          "label": "Que veux-tu exactement que le Seigneur Jésus fasse dans ta vie ?"
+          "label": "Que veux-tu exactement que le Seigneur Jésus fasse dans ta vie ?",
+          "propositions": [
+            "Qu'il me pardonne et me sauve",
+            "Qu'il me délivre",
+            "Qu'il guérisse mon corps",
+            "Qu'il guérisse mon cœur",
+            "Qu'il restaure ma famille",
+            "Qu'il m'aide dans mes études ou mon travail",
+            "Qu'il me donne un foyer",
+            "Qu'il conduise ma vie",
+            "Mieux le connaître"
+          ],
+          "vers": {}
         }
       ]
     }
   ],
   "orientations": {
+    "danger": {
+      "titre": "Pression, menace ou chantage : à traiter tout de suite",
+      "orientations": [
+        "Dis-lui clairement que ce n'est pas normal : aucune dette et aucun pardon ne se paie par des rapports sexuels, des violences ou des images intimes.",
+        "La personne ne rencontre pas seule celui qui fait pression, et elle garde les messages reçus.",
+        "Un berger du même sexe, et une deuxième personne de confiance, pour ce sujet.",
+        "Avertis le pasteur et cherchez de l'aide : une famille sûre, la police, la justice, un centre de santé. Le secret ne couvre jamais un danger.",
+        "S'il existe une vraie dette, elle se règle avec un témoin, et seulement pour ce qui est dû."
+      ],
+      "versets": [
+        "Psaume 82:3-4",
+        "Psaume 9:10",
+        "Proverbes 22:3"
+      ],
+      "pour_toi": {
+        "texte": "Tu ne dois rien de cela à personne. N'y va pas seul(e), garde les messages, et parles-en aujourd'hui à ton berger ou à une personne de confiance.",
+        "verset": "Psaume 9:10"
+      }
+    },
+    "suicide": {
+      "titre": "Pensées suicidaires : priorité absolue",
+      "versets": [
+        "Deutéronome 30:19",
+        "Jérémie 29:11",
+        "Psaume 34:19"
+      ],
+      "orientations": [
+        "Prendre ce point au sérieux et en parler tout de suite, avec calme.",
+        "Ne jamais laisser la personne seule si le danger est présent ; alerter le pasteur et la famille de confiance, et chercher une aide médicale.",
+        "Prier contre l'esprit de mort et proclamer la vie.",
+        "Prévoir un suivi rapproché (appel ou visite dans les jours qui suivent)."
+      ],
+      "pour_toi": {
+        "texte": "Ta vie a du prix pour Dieu. N'attends pas la rencontre : parle aujourd'hui à ton berger ou à une personne de confiance, et ne reste pas seul(e).",
+        "verset": "Psaume 34:19"
+      }
+    },
+    "abus": {
+      "titre": "Abus subis",
+      "versets": [
+        "Psaume 34:19",
+        "Ésaïe 61:1-3",
+        "Psaume 147:3"
+      ],
+      "orientations": [
+        "Dire clairement à la personne qu'elle n'est pas coupable de ce qu'elle a subi.",
+        "Prier pour la guérison intérieure : la honte, la peur, le dégoût du corps, la colère.",
+        "Le pardon viendra en son temps ; ne pas l'exiger trop vite, ni le présenter comme une excuse pour l'agresseur.",
+        "Si la personne est mineure, si l'abus continue ou si elle est en danger : avertir le pasteur et orienter vers une aide (médicale, psychologique, juridique). Le secret ne couvre jamais un danger.",
+        "Un berger du même sexe, et si possible une deuxième personne de confiance, pour ce sujet."
+      ],
+      "pour_toi": {
+        "texte": "Tu n'es pas coupable de ce qu'on t'a fait. Tu n'es pas obligé(e) de tout écrire : ton berger t'écoutera, et Dieu guérit les cœurs brisés.",
+        "verset": "Psaume 147:3"
+      }
+    },
     "famille": {
       "titre": "Histoire familiale et naissance",
       "versets": [
@@ -949,8 +1450,18 @@
         "Écouter l'histoire sans hâte ; laisser la personne nommer ce qui lui a manqué.",
         "Prier pour la guérison des blessures liées à la naissance et à la place dans la famille (enfant non désiré, rivalités de la polygamie, comparaisons).",
         "Proclamer l'identité d'enfant de Dieu, désiré et adopté.",
-        "Si une naissance a été « obtenue » par des consultations ou dédiée à un esprit : conduire la personne à renoncer à cette dédicace et à se consacrer à Dieu."
-      ]
+        {
+          "texte": "Si une naissance a été « obtenue » par des consultations ou dédiée à un esprit : conduire la personne à renoncer à cette dédicace et à se consacrer à Dieu.",
+          "si": [
+            "histoire-naissance/Enfant « donné » par un esprit",
+            "histoire-naissance/Né(e) après des consultations"
+          ]
+        }
+      ],
+      "pour_toi": {
+        "texte": "Dieu t'a voulu(e). Ta naissance n'est pas une erreur : en Christ, tu es son enfant.",
+        "verset": "Éphésiens 1:5"
+      }
     },
     "lignee": {
       "titre": "Lignée, pratiques familiales et consécrations",
@@ -966,9 +1477,20 @@
         "Confession par identification des péchés de la lignée, comme Néhémie et Daniel : reconnaître sans accuser ni mépriser ses parents.",
         "Renoncer nommément aux alliances, dédicaces, sociétés et cultes cochés ; rejeter tout droit que ces pratiques prétendent avoir.",
         "Se consacrer ouvertement au Seigneur et proclamer son appartenance à Christ seul (Colossiens 1:13).",
-        "Si la personne porte un nom de dédicace à un esprit : en parler avec sagesse ; changer de nom n'est pas obligatoire, mais renoncer à la dédicace l'est.",
+        {
+          "texte": "Si la personne porte un nom de dédicace à un esprit : en parler avec sagesse ; changer de nom n'est pas obligatoire, mais renoncer à la dédicace l'est.",
+          "si": [
+            "nom-sens/Nom d'un esprit ou d'une divinité",
+            "nom-sens/Nom donné par un guérisseur ou un voyant",
+            "sobriquet/Un surnom lié à un rite ou à un esprit"
+          ]
+        },
         "Prévoir la suite : comment honorer ses parents sans participer aux rites (Exode 20:12 ; Actes 5:29)."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "En Christ, tu appartiens à une nouvelle famille. Ce que tes parents ont pratiqué, tu pourras y renoncer avec ton berger.",
+        "verset": "Galates 3:13"
+      }
     },
     "repetitions": {
       "titre": "Choses qui se répètent : échecs, blocages, maladies, morts",
@@ -981,10 +1503,27 @@
       "orientations": [
         "Faire l'inventaire précis : qu'est-ce qui se répète, depuis quand, chez qui ?",
         "Prier pour briser, au nom de Jésus, les cycles d'échec, de stérilité, de mort précoce ou de pauvreté identifiés, en s'appuyant sur la croix.",
-        "Pour les élèves qui échouent sans raison aux examens officiels : prier pour la rupture de ce cycle, et vérifier aussi le concret (méthode de travail, sommeil, peur de l'examen) ; Dieu agit souvent sur les deux.",
-        "Pour une maladie : prier pour la guérison ET encourager le suivi médical (Jacques 5:14 ; Luc 5:31).",
+        {
+          "texte": "Pour les élèves qui échouent sans raison aux examens officiels : prier pour la rupture de ce cycle, et vérifier aussi le concret (méthode de travail, sommeil, peur de l'examen) ; Dieu agit souvent sur les deux.",
+          "si": [
+            "repetitions/Échecs répétés (examens, projets)",
+            "blocages"
+          ]
+        },
+        {
+          "texte": "Pour une maladie : prier pour la guérison ET encourager le suivi médical (Jacques 5:14 ; Luc 5:31).",
+          "si": [
+            "repetitions/Maladies héréditaires, chroniques ou incurables",
+            "repetitions/Stérilité",
+            "repetitions/Folie"
+          ]
+        },
         "Proclamer les promesses de vie et de bénédiction, et revenir prier sur ce point lors des rencontres suivantes."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Ce qui se répète dans ta famille n'est pas plus fort que Jésus. Note depuis quand cela dure : vous prierez dessus ensemble.",
+        "verset": "Jean 10:10"
+      }
     },
     "paroles": {
       "titre": "Paroles de malédiction et paroles blessantes",
@@ -999,7 +1538,11 @@
         "Rejeter et annuler, au nom de Jésus, les paroles de mort ou d'échec prononcées.",
         "Remplacer chaque parole fausse par ce que Dieu dit (« Tu n'arriveras à rien » → Philippiens 4:13).",
         "Bénir plutôt que maudire en retour (Romains 12:14)."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Ces paroles n'ont pas le dernier mot sur ta vie : c'est Dieu qui l'a.",
+        "verset": "Nombres 23:8"
+      }
     },
     "occultisme": {
       "titre": "Consultations, sectes et pratiques occultes personnelles",
@@ -1012,10 +1555,20 @@
       "orientations": [
         "Conduire à une confession claire, point par point : ce qui a été fait, avec qui, pour quoi.",
         "Renoncer nommément à chaque pratique, ordre ou groupe, et aux esprits qui y sont liés.",
-        "Rompre au nom de Jésus les liens créés par ce qui a été donné (cheveux, ongles, sang, habits…).",
+        {
+          "texte": "Rompre au nom de Jésus les liens créés par ce qui a été donné (cheveux, ongles, sang, habits…).",
+          "si": [
+            "donnes",
+            "animal"
+          ]
+        },
         "Annoncer la délivrance avec autorité, dans le calme : c'est Christ qui délivre, pas le bruit.",
         "Vérifier dans les semaines suivantes que la personne ne retourne pas consulter quand viennent les difficultés."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Ce que tu apportes à la lumière, Dieu le pardonne. Ne retourne pas consulter : tu y renonceras avec ton berger.",
+        "verset": "1 Jean 1:9"
+      }
     },
     "pactes": {
       "titre": "Initiations, pactes et alliances",
@@ -1030,7 +1583,11 @@
         "Renoncer à chaque pacte et le déclarer annulé par le sang de Jésus, qui établit une alliance supérieure.",
         "Se placer volontairement sous la seule alliance de Christ.",
         "Si un pacte touche encore une société ou un groupe dont la personne est membre : l'aider à en sortir concrètement (lettre, retrait, objets rendus ou détruits)."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Jésus a vaincu tous les pactes à la croix. Tu y renonceras à voix haute, avec ton berger.",
+        "verset": "Colossiens 2:15"
+      }
     },
     "objets": {
       "titre": "Objets, livres et choses gardées",
@@ -1042,9 +1599,18 @@
       "orientations": [
         "Faire la liste des objets à détruire : fétiches, amulettes, bagues, livres occultes, images pornographiques.",
         "Organiser leur destruction (les brûler plutôt que les donner ou les vendre), si possible avec un responsable présent.",
-        "Pour le fruit d'un vol : prévoir la restitution.",
+        {
+          "texte": "Pour le fruit d'un vol : prévoir la restitution.",
+          "si": [
+            "objets-garde/Objet volé"
+          ]
+        },
         "Prier pour purifier la chambre ou la maison après la destruction."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Prépare ces objets ou ces livres, sans les donner ni les vendre : ton berger t'aidera à t'en séparer.",
+        "verset": "Actes 19:19"
+      }
     },
     "reves": {
       "titre": "Vie de rêves",
@@ -1056,11 +1622,28 @@
       ],
       "orientations": [
         "Ne pas semer la peur : tous les rêves n'ont pas un sens spirituel. Retenir ceux qui se répètent.",
-        "Prier pour la rupture des liens avec les « époux de nuit », les repas en rêve, les sorties hors du corps, selon ce qui est coché.",
+        {
+          "texte": "Prier pour la rupture des liens avec les « époux de nuit », les repas en rêve, les sorties hors du corps, selon ce qui est coché.",
+          "si": [
+            "r-sexe",
+            "r-mariage",
+            "r-manger",
+            "r-sortie"
+          ]
+        },
         "Enseigner la prière du soir, la Parole avant de dormir et l'invocation du nom de Jésus au réveil ou dans le rêve.",
-        "Si la personne se voit faire du mal aux autres en rêve : conduire à la repentance, au renoncement et à la délivrance avec beaucoup de douceur.",
+        {
+          "texte": "Si la personne se voit faire du mal aux autres en rêve : conduire à la repentance, au renoncement et à la délivrance avec beaucoup de douceur.",
+          "si": [
+            "r-mal"
+          ]
+        },
         "Si les troubles du sommeil sont lourds (insomnies, cauchemars traumatiques) : penser aussi à une aide médicale."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "N'aie pas peur. Ce soir, lis un psaume avant de dormir et confie ta nuit à Jésus.",
+        "verset": "Psaume 4:9"
+      }
     },
     "sexualite": {
       "titre": "Sexualité",
@@ -1075,8 +1658,17 @@
         "Conduire à la repentance pour chaque pratique cochée, puis à recevoir le pardon complet.",
         "Prier pour la purification de la pensée et du corps, consacré au Seigneur comme temple.",
         "Mettre en place un plan concret : éloigner les occasions, filtres sur le téléphone, un partenaire de redevabilité. Proposer le parcours de 90 jours de Yeshaya si la pornographie ou la masturbation sont en jeu.",
-        "Pour l'homosexualité : accompagner avec vérité et amour, sans mépris ; c'est un chemin de sainteté, pas une simple prière."
-      ]
+        {
+          "texte": "Pour l'homosexualité : accompagner avec vérité et amour, sans mépris ; c'est un chemin de sainteté, pas une simple prière.",
+          "si": [
+            "pratiques-sexe/Relations avec une personne du même sexe"
+          ]
+        }
+      ],
+      "pour_toi": {
+        "texte": "Dieu pardonne et purifie. Tu n'es pas seul(e) dans ce combat : ton berger t'aidera à faire un plan simple.",
+        "verset": "1 Jean 1:9"
+      }
     },
     "liens": {
       "titre": "Liens d'âme",
@@ -1089,22 +1681,11 @@
         "Pour chaque personne notée : se repentir de la relation, puis rompre le lien au nom de Jésus.",
         "Rendre ou détruire les cadeaux et souvenirs qui entretiennent l'attachement, si nécessaire.",
         "Couper aussi le contact quand la relation est encore active et pécheresse."
-      ]
-    },
-    "abus": {
-      "titre": "Abus subis",
-      "versets": [
-        "Psaume 34:19",
-        "Ésaïe 61:1-3",
-        "Psaume 147:3"
       ],
-      "orientations": [
-        "Dire clairement à la personne qu'elle n'est pas coupable de ce qu'elle a subi.",
-        "Prier pour la guérison intérieure : la honte, la peur, le dégoût du corps, la colère.",
-        "Le pardon viendra en son temps ; ne pas l'exiger trop vite, ni le présenter comme une excuse pour l'agresseur.",
-        "Si la personne est mineure, si l'abus continue ou si elle est en danger : avertir le pasteur et orienter vers une aide (médicale, psychologique, juridique). Le secret ne couvre jamais un danger.",
-        "Un berger du même sexe, et si possible une deuxième personne de confiance, pour ce sujet."
-      ]
+      "pour_toi": {
+        "texte": "Si cette relation dure encore, prends de la distance dès aujourd'hui. Vous prierez pour couper ce lien.",
+        "verset": "2 Corinthiens 5:17"
+      }
     },
     "avortement": {
       "titre": "Avortement et enfant hors mariage",
@@ -1115,9 +1696,23 @@
       ],
       "orientations": [
         "Conduire à la repentance devant Dieu, sans écraser : le sang de Jésus purifie aussi ce péché.",
-        "Laisser la place au deuil de l'enfant ; prier pour la guérison de la culpabilité et de la honte.",
-        "Pour un enfant hors mariage : se repentir de la faute, et aider la personne à assumer avec amour ses responsabilités envers l'enfant."
-      ]
+        {
+          "texte": "Laisser la place au deuil de l'enfant ; prier pour la guérison de la culpabilité et de la honte.",
+          "si": [
+            "avortement"
+          ]
+        },
+        {
+          "texte": "Pour un enfant hors mariage : se repentir de la faute, et aider la personne à assumer avec amour ses responsabilités envers l'enfant.",
+          "si": [
+            "enfant-hors-mariage"
+          ]
+        }
+      ],
+      "pour_toi": {
+        "texte": "Il n'y a pas de faute que le sang de Jésus ne puisse laver. Tu peux en parler sans honte.",
+        "verset": "Psaume 103:10-12"
+      }
     },
     "sante": {
       "titre": "Santé intime",
@@ -1128,7 +1723,11 @@
       "orientations": [
         "Prier pour la guérison.",
         "Encourager une consultation médicale et un dépistage ; c'est sage, pas un manque de foi."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Prie, et va aussi voir un médecin : c'est sage, ce n'est pas un manque de foi.",
+        "verset": "3 Jean 1:2"
+      }
     },
     "blessures": {
       "titre": "Blessures et émotions",
@@ -1141,10 +1740,39 @@
       "orientations": [
         "Faire raconter les blessures principales ; écouter longtemps, parler peu.",
         "Prier pour la guérison intérieure de chaque blessure nommée, en invitant Jésus dans ces souvenirs.",
-        "Pour la colère, l'amertume, la haine : conduire à les reconnaître comme péchés et à les déposer.",
-        "Pour la peur, l'angoisse, la dépression : prier, et ne pas hésiter à orienter vers un professionnel de santé si c'est lourd.",
+        {
+          "texte": "Pour la colère, l'amertume, la haine : conduire à les reconnaître comme péchés et à les déposer.",
+          "si": [
+            "sentiments/Colère",
+            "sentiments/Amertume",
+            "sentiments/Haine",
+            "sentiments/Rancune",
+            "sentiments/Désir de vengeance",
+            "sentiments/Ressentiment",
+            "sentiments/Méchanceté",
+            "enfoui/Colère",
+            "enfoui/Haine"
+          ]
+        },
+        {
+          "texte": "Pour la peur, l'angoisse, la dépression : prier, et ne pas hésiter à orienter vers un professionnel de santé si c'est lourd.",
+          "si": [
+            "sentiments/Peur",
+            "sentiments/Angoisse",
+            "sentiments/Dépression",
+            "sentiments/Dégoût de la vie",
+            "sentiments/Tristesse",
+            "sentiments/Soucis",
+            "enfoui/Peur",
+            "enfoui/Tristesse"
+          ]
+        },
         "Remplacer les mensonges sur soi par la vérité de la Parole (Psaume 139:13-16)."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Jésus connaît ta blessure et il la guérit. Dis-lui avec tes mots ce qui te fait mal.",
+        "verset": "Psaume 147:3"
+      }
     },
     "rejet": {
       "titre": "Rejet d'un parent",
@@ -1159,7 +1787,11 @@
         "Pardonner au parent qui a rejeté ; c'est souvent la clé de nombreux blocages.",
         "Prier pour briser l'esprit de rejet et recevoir l'amour du Père.",
         "Si c'est possible et sans danger, réfléchir à une démarche de réconciliation."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Même si ton père ou ta mère t'a rejeté(e), le Seigneur te recueille.",
+        "verset": "Psaume 27:10"
+      }
     },
     "pardon": {
       "titre": "Manque de pardon",
@@ -1174,21 +1806,11 @@
         "Pardonner nommément à chaque personne notée.",
         "Bénir ceux qui ont blessé.",
         "Revenir sur ce point aux rencontres suivantes : le pardon est parfois un chemin."
-      ]
-    },
-    "suicide": {
-      "titre": "Pensées suicidaires : priorité absolue",
-      "versets": [
-        "Deutéronome 30:19",
-        "Jérémie 29:11",
-        "Psaume 34:19"
       ],
-      "orientations": [
-        "Prendre ce point au sérieux et en parler tout de suite, avec calme.",
-        "Ne jamais laisser la personne seule si le danger est présent ; alerter le pasteur et la famille de confiance, et chercher une aide médicale.",
-        "Prier contre l'esprit de mort et proclamer la vie.",
-        "Prévoir un suivi rapproché (appel ou visite dans les jours qui suivent)."
-      ]
+      "pour_toi": {
+        "texte": "Pardonner, c'est remettre la dette à Dieu, pas dire que ce n'était rien. Commence par dire le nom de cette personne à Dieu.",
+        "verset": "Éphésiens 4:32"
+      }
     },
     "corps": {
       "titre": "Manifestations dans le corps",
@@ -1201,7 +1823,11 @@
         "Prier pour la guérison et la délivrance selon ce qui est coché.",
         "Toujours encourager aussi un examen médical ; certaines manifestations ont une cause physique.",
         "Observer pendant la prière ; ne pas provoquer de manifestations, rester calme et ferme au nom de Jésus."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Prie pour ta guérison, et fais-toi aussi examiner par un médecin.",
+        "verset": "Jacques 5:14-16"
+      }
     },
     "dependances": {
       "titre": "Dépendances",
@@ -1213,8 +1839,20 @@
       "orientations": [
         "Se repentir et renoncer à la dépendance ; prier pour la délivrance.",
         "Mettre en place un plan : éviter les lieux et les amis liés, un partenaire de redevabilité.",
-        "Pour l'alcool ou la drogue installés : une aide médicale est souvent nécessaire (le sevrage peut être dangereux)."
-      ]
+        {
+          "texte": "Pour l'alcool ou la drogue installés : une aide médicale est souvent nécessaire (le sevrage peut être dangereux).",
+          "si": [
+            "addictions/Alcool",
+            "addictions/Cannabis",
+            "addictions/Autres drogues",
+            "addictions/Médicaments"
+          ]
+        }
+      ],
+      "pour_toi": {
+        "texte": "Le Fils t'affranchit vraiment. Dès aujourd'hui, éloigne-toi d'un lieu ou d'une habitude qui te fait tomber.",
+        "verset": "Jean 8:36"
+      }
     },
     "peches": {
       "titre": "Péchés qui résistent",
@@ -1229,7 +1867,11 @@
         "Chercher la porte d'entrée : depuis quand, dans quelles circonstances ?",
         "Établir des disciplines : Parole, prière, redevabilité, fuite des occasions.",
         "Encourager : la victoire est souvent progressive ; on se relève à chaque chute."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Confesse ce péché à Dieu maintenant et reçois son pardon. Si tu tombes, relève-toi.",
+        "verset": "Proverbes 28:13"
+      }
     },
     "restitution": {
       "titre": "Restitution",
@@ -1242,7 +1884,11 @@
         "Faire la liste de ce qu'il faut rendre ou rembourser.",
         "Préparer la démarche avec sagesse : quand, comment, quoi dire.",
         "Si la restitution complète est impossible, chercher un arrangement honnête ; l'intention et les actes comptent."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Écris ce que tu dois et à qui. Ton berger t'aidera à préparer la démarche.",
+        "verset": "Romains 13:8"
+      }
     },
     "oppression": {
       "titre": "Oppression dans la vie spirituelle",
@@ -1255,7 +1901,11 @@
         "Prier contre le sommeil, la lourdeur et les distractions qui attaquent la prière et la Parole.",
         "Enseigner à résister : prier debout, à voix haute, lire en marchant, persévérer.",
         "Rechercher dans le reste de la fiche la porte qui a pu s'ouvrir (occultisme, pactes, objets)."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Quand la lourdeur vient, prie debout et à voix haute. Résiste au diable, et il fuira loin de toi.",
+        "verset": "Jacques 4:7"
+      }
     },
     "salut": {
       "titre": "Assurance du salut et image de Dieu",
@@ -1267,9 +1917,18 @@
       ],
       "orientations": [
         "Reprendre l'Évangile simplement ; s'assurer que la personne a vraiment donné sa vie à Jésus.",
-        "Corriger chaque pensée fausse sur Dieu par un passage précis.",
+        {
+          "texte": "Corriger chaque pensée fausse sur Dieu par un passage précis.",
+          "si": [
+            "pensees-dieu"
+          ]
+        },
         "Inviter à un engagement renouvelé si la personne le souhaite."
-      ]
+      ],
+      "pour_toi": {
+        "texte": "Tu peux être sûr(e) de ton salut : il repose sur Jésus, pas sur tes sentiments.",
+        "verset": "1 Jean 5:11-13"
+      }
     }
   },
   "regles_accompagnateur": [

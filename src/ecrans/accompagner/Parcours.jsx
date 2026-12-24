@@ -17,6 +17,8 @@ import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
+import { lireLeBilan } from '../../donnees/bilan.js';
+import { BilanDomaines } from './BilanDomaines.jsx';
 import { LECONS, leconsLues, formationFinie } from './Formation.jsx';
 import {
   tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode, PAS_BILAN, aEcrit, ilYA,
@@ -72,7 +74,7 @@ export function Haut({ titre, retour }) {
 // ---------- Fenêtre superposée (modèle donné le 19 déc. : carte arrondie au centre, écran assombri) ----------
 // Une chose par fenêtre. Le bouton principal ne s'active qu'une fois le contenu lu jusqu'en bas.
 // pied(lu) rend les boutons du bas ; « lu » passe à vrai quand on a défilé jusqu'au bout (ou si tout tient à l'écran).
-export function Fenetre({ pastille, titre, fermer, pied, grand, children }) {
+export function Fenetre({ pastille, titre, fermer, pied, grand, sansIndice, children }) {
   const corps = useRef(null), [lu, setLu] = useState(false);
   const verifier = () => { const el = corps.current; if (el && el.scrollTop + el.clientHeight >= el.scrollHeight - 16) setLu(true); };
   useEffect(() => {
@@ -93,7 +95,7 @@ export function Fenetre({ pastille, titre, fermer, pied, grand, children }) {
         <div class="acn-f__corps" ref={corps} onScroll={verifier}>{children}</div>
         {pied && <div class="acn-f__pied">
           {pied(lu)}
-          {!lu && <p class="acn-f__indice" aria-live="polite">Fais défiler jusqu'en bas pour continuer</p>}
+          {!lu && !sansIndice && <p class="acn-f__indice" aria-live="polite">Fais défiler jusqu'en bas pour continuer</p>}
         </div>}
       </div>
     </div>
@@ -359,7 +361,7 @@ export function AvantRencontre({ id }) {
   const p = d ? pasDe(d.pas) || pasDe('pas-01-le-salut') : null;
   const etat = useFiche(p?.id || 'pas-01-le-salut'), f = etat.f;
   const cle = (d?.id || '') + ':' + (p?.id || '');
-  const [vue, setVue] = useState(() => (d?.accueil && !consignesLues().includes(cle) ? 0 : -1));
+  const [vue, setVue] = useState(() => (d?.accueil && !consignesLues().includes(cle) ? 0 : -1)), [cloture, setCloture] = useState(false);
   if (!d) return <div class="page acn"><p class="acn-sous">Personne introuvable. <a class="acn-lien" href="#/accompagner/encadreur">Mes disciples</a></p></div>;
   if (!f) return <Attente etat={etat} />;
   const a = f.accompagnateur;
@@ -388,7 +390,7 @@ export function AvantRencontre({ id }) {
     { titre: 'À faire pendant la rencontre', corps: <>
       <p class="acn-sous">{ns ? `Ce thème se fait en ${f.seances.length} séances, une par semaine. ` : ''}Une partie par écran. Touche Suivant pour passer à la partie suivante, et « Rencontre terminée » quand vous vous arrêtez.</p>
       <ol class="acn-f__parties">{f.parties.map((x, k) => <li>{f.seances && <Seance f={f} k={k} />}<span class="acn-avatar" aria-hidden="true">{k + 1}</span><span><b>{nomPartie(x.titre)}</b>{parPartie[k] && <small>{parPartie[k][0] === parPartie[k][1] ? `Question ${parPartie[k][0]}` : `Questions ${parPartie[k][0]} à ${parPartie[k][1]}`}</small>}</span></li>)}</ol>
-      <p class="acn-note">À la fin, tu coches ce que vous avez vu. Si tout est fait, {d.prenom} reçoit le thème suivant ; sinon il continue ce thème la semaine prochaine.</p>
+      <p class="acn-note">Si le thème est terminé, {d.prenom} reçoit le thème suivant. Sinon, {d.prenom} reçoit des devoirs chaque jour jusqu'à votre prochaine rencontre.</p>
     </> },
   ];
   const c = consignes[vue];
@@ -407,7 +409,9 @@ export function AvantRencontre({ id }) {
           <Ic n="lecture" /><span class="acn-ligne__corps"><b>Thème {f.numero} · {f.titre}</b><small>{debut ? `À reprendre : ${nomPartie(f.parties[debut].titre)}` : `${f.parties.length} parties, une par écran, avec ${d.prenom}`}</small></span><Icone nom="chevron" taille={20} />
         </a>
         <button class="acn-bouton acn-bouton--contour" onClick={() => setVue(0)}><Icone nom="note" taille={18} /> Relire les consignes du berger</button>
+        <button class="acn-bouton acn-bouton--contour" onClick={() => setCloture(true)}><Icone nom="verifie" taille={18} /> Rencontre terminée</button>
         <a class="acn-lien acn-lien--bloc" href={'#/accompagner/encadreur/' + d.id}>Le suivi de {d.prenom} : code, rendez-vous, notes</a>
+        {cloture && <TerminerRencontre f={f} d={d} id={p.id} k={f.seances ? f.seances[ns - 1].derniere_partie : f.parties.length - 1} fermer={() => setCloture(false)} />}
         <div class="acn-bas acn-bas--seul"><a class="acn-bouton" href={`#/accompagner/pas/${p.id}?role=encadreur&disciple=${d.id}&partie=${debut}`}>{debut ? 'Reprendre la rencontre' : 'Commencer la rencontre'}</a></div>
       </>}
       {c && <Fenetre key={vue} pastille={`Consigne ${vue + 1} sur ${consignes.length}`} titre={c.titre} fermer={() => setVue(-1)}
@@ -448,15 +452,13 @@ export function Rencontre({ id, f, d, partie }) {
       <p class="acn-sous acn-sous--or">Thème {f.numero} · {f.titre}</p>
       <Fenetre key={k} grand pastille={`Partie ${k + 1} sur ${N}`} titre={maj(x.titre.replace(/^Pour commencer : /, ''))}
         fermer={() => remplacer('accompagner/encadreur/' + d.id + '/avant')}
-        pied={(lu) => dernier
-          ? <button class="acn-bouton" onClick={() => setFin(true)}>Rencontre terminée</button>
-          : finSeance ? <>
-            <button class="acn-bouton" disabled={!lu} onClick={() => setFin(true)}>Terminer la {finSeance.titre.toLowerCase()}</button>
-            <button class="acn-lien" disabled={!lu} onClick={() => vers(k + 1)}>Continuer avec la suite</button>
-          </> : <div class="acn-f__deux">
-            <button class="acn-bouton acn-bouton--contour" onClick={() => setFin(true)}>Rencontre terminée</button>
-            <button class="acn-bouton" disabled={!lu} onClick={() => vers(k + 1)}>Suivant <Icone nom="chevron" taille={18} /></button>
-          </div>}>
+        pied={(lu) => <>
+          {finSeance && <p class="acn-f__indice acn-f__seance">Fin de la {finSeance.titre.toLowerCase()} : touche « Rencontre terminée ».</p>}
+          <div class={dernier ? '' : 'acn-f__deux'}>
+            <button class={'acn-bouton' + (dernier || finSeance ? '' : ' acn-bouton--contour')} onClick={() => setFin(true)}>Rencontre terminée</button>
+            {!dernier && <button class={'acn-bouton' + (finSeance ? ' acn-bouton--contour' : '')} disabled={!lu} onClick={() => vers(k + 1)}>Suivant <Icone nom="chevron" taille={18} /></button>}
+          </div>
+        </>}>
         <Barres n={k + 1} total={N} texte={`Thème ${f.numero} · ${f.titre}`} />
         <p class="acn-etat">{etatLigne}</p>
         {x.intro && <p class="acn-intro"><b>Consigne donnée à {d.prenom} :</b> <TexteRefs texte={x.intro} /></p>}
@@ -514,22 +516,17 @@ function EncadreBerger({ e, valeur, qui, relie }) {
     </article>
   );
 }
-// Son bilan de vie : seulement ce qu'il a rempli, domaine par domaine.
-const texteDe = (v) => (Array.isArray(v) ? v.join(', ') : String(v));
+// Son bilan de vie : ce qu'il a coché, domaine par domaine, avec ce que le berger doit faire.
 const ecrit = (v) => (Array.isArray(v) ? v.length > 0 : v !== undefined && v !== null && String(v).trim() !== '');
 function BilanBerger({ b, qui }) {
-  const bil = useFiche('bilan-de-vie').f;
-  const Rep = ({ q, children }) => <div class="rep-ligne"><p class="rep-q">{q}</p><p class="acn-q__rep">{children}</p></div>;
-  const sections = (bil?.sections || []).map((s) => ({ titre: s.titre, l: s.blocs.flatMap((x) =>
-    x.type === 'ouinon' ? x.items.filter((it) => ecrit(b[it.id])).map((it) => <Rep q={it.texte}>{b[it.id] === 'oui' ? 'Oui' : 'Non'}{ecrit(b[it.id + ':precision']) ? ' : ' + b[it.id + ':precision'] : ''}</Rep>)
-    : ecrit(b[x.id]) ? [<Rep q={x.label || x.titre}>{texteDe(b[x.id])}</Rep>] : []) })).filter((s) => s.l.length);
+  const bil = useFiche('bilan-de-vie').f, lu = bil && lireLeBilan(bil, b);
   return (
     <article class="cb cb--bilan">
       <header class="cb-tete"><p class="cb-q">Son bilan de vie</p></header>
       <p class="cb-note">{qui} te l'a confié : lis-le sans juger, garde-le pour toi, et priez ensemble.</p>
-      {!bil ? <p class="cb-note">Chargement du bilan…</p> : sections.length ? sections.map((s) => <details class="rep-section" open><summary>{s.titre} <small>({s.l.length})</small></summary>{s.l}</details>)
+      {!bil ? <p class="cb-note">Chargement du bilan…</p> : lu.sections.length ? <BilanDomaines lu={lu} qui={qui} />
         : <div class="cb-bloc cb-lui cb-lui--vide"><p>Rien d'écrit pour le moment.</p></div>}
-      <a class="acn-bouton acn-bouton--contour" href="#/accompagner/orientations">Les orientations par domaine</a>
+      <a class="acn-lien acn-lien--bloc" href="#/accompagner/orientations">Les règles du berger et toutes les orientations</a>
     </article>
   );
 }
@@ -542,7 +539,8 @@ function PartieBerger({ x, cv, numeros, qui, relie, bilan }) {
 }
 
 function TerminerRencontre({ f, d, id, k, fermer }) {
-  const [coches, setCoches] = useState(() => f.parties.map((_, i) => i <= k));
+  const N = f.parties.length, vues = (n) => f.parties.map((_, i) => i <= n);
+  const [coches, setCoches] = useState(() => vues(k));
   const [envoi, setEnvoi] = useState(false);
   const suivant = pasSuivant(id, d.reste);
   const premier = coches.indexOf(false), fini = premier === -1;
@@ -556,24 +554,30 @@ function TerminerRencontre({ f, d, id, k, fermer }) {
       remplacer('accompagner/encadreur/' + d.id + '/envoye');
     } catch (err) { notifier(err.message); setEnvoi(false); }
   };
+  // Deux fins possibles : le thème continue (des devoirs chaque jour), ou il est fini (le thème suivant part).
+  const Choix = ({ on, titre, sous, choisir }) => (
+    <button type="button" class={'acn-choix' + (on ? ' acn-choix--on' : '')} aria-pressed={on} onClick={choisir}><i aria-hidden="true">{on && <Icone nom="verifie" taille={16} />}</i><span><b>{titre}</b><small>{sous}</small></span></button>);
   return (
-    <Fenetre pastille="Fin de la rencontre" titre={`Terminer la rencontre avec ${d.prenom} ?`} fermer={() => !envoi && fermer()}
+    <Fenetre sansIndice pastille="Fin de la rencontre" titre={`Où en êtes-vous, ${d.prenom} et toi ?`} fermer={() => !envoi && fermer()}
       pied={() => <>
-        <button class="acn-bouton" disabled={envoi} onClick={envoyer}>{envoi ? 'Enregistrement…' : d.code ? `Oui, terminer et envoyer à ${d.prenom}` : 'Oui, terminer la rencontre'}</button>
-        <button class="acn-bouton acn-bouton--contour" disabled={envoi} onClick={fermer}>Annuler, je continue</button>
+        <button class="acn-bouton" disabled={envoi} onClick={envoyer}>{envoi ? 'Enregistrement…' : d.code ? `Terminer et envoyer à ${d.prenom}` : 'Terminer la rencontre'}</button>
+        <button class="acn-lien" disabled={envoi} onClick={fermer}>Annuler, je continue</button>
       </>}>
-      <p class="acn-fenetre__sous">Coche ce que vous avez vu :</p>
-      <div class="acn-fenetre__liste">
-        {f.parties.map((x, i) => (
-          <label class={'acn-fin' + (coches[i] ? ' acn-fin--fait' : '')}>
-            <input type="checkbox" checked={coches[i]} onChange={() => setCoches(coches.map((c, j) => (j === i ? !c : c)))} />
-            <span>{nomPartie(x.titre)}</span>
-            <em>{coches[i] ? 'fait' : 'prochaine fois'}</em>
-          </label>))}
-      </div>
-      <p class="acn-fenetre__texte">{fini
-        ? (suivant ? `Le thème ${f.numero} est fini. ${d.prenom} recevra le thème ${suivant.numero} : ${suivant.titre}.` : `C'était le dernier thème. Gloire à Dieu !`)
-        : `${d.prenom} continuera le thème ${f.numero} cette semaine. Tu peux corriger les coches si besoin.`}</p>
+      <Choix on={!fini} titre="Nous continuerons ce thème" choisir={() => fini && setCoches(vues(Math.min(k, N - 2)))}
+        sous={`${d.prenom} reçoit des devoirs chaque jour, jusqu'à votre prochaine rencontre.`} />
+      <Choix on={fini} titre={`Le thème ${f.numero} est terminé`} choisir={() => setCoches(vues(N - 1))}
+        sous={suivant ? `Les devoirs s'arrêtent. ${d.prenom} reçoit le thème ${suivant.numero}, « ${suivant.titre} », à travailler pendant une semaine.` : "C'était le dernier thème. Gloire à Dieu !"} />
+      {!fini && <>
+        <p class="acn-fenetre__sous">Coche ce que vous avez vu :</p>
+        <div class="acn-fenetre__liste">
+          {f.parties.map((x, i) => (
+            <label class={'acn-fin' + (coches[i] ? ' acn-fin--fait' : '')}>
+              <input type="checkbox" checked={coches[i]} onChange={() => setCoches(coches.map((c, j) => (j === i ? !c : c)))} />
+              <span>{nomPartie(x.titre)}</span>
+              <em>{coches[i] ? 'fait' : 'prochaine fois'}</em>
+            </label>))}
+        </div>
+      </>}
     </Fenetre>
   );
 }
@@ -598,8 +602,8 @@ export function Envoye({ id, fin }) {
   if (!f || !s) return <Attente etat={etat} />;
   const { parPartie, total } = numerotation(f);
   const c = conseilsSemaine(f, s);
-  const papier = !d.code && <button class="acn-bouton acn-bouton--contour" onClick={() => partager({ titre: 'Pour cette semaine', texte: messageSemaine(d.prenom, f, s, c) })}><Icone nom="partager" taille={18} /> Envoyer ces activités par WhatsApp</button>;
-  const vu = <p class="acn-note">{d.code ? `${d.prenom} voit ces activités dans son application.` : `${d.prenom} n'a pas de code : envoie-lui ces activités.`}</p>;
+  const papier = !d.code && <button class="acn-bouton acn-bouton--contour" onClick={() => partager({ titre: 'Pour cette semaine', texte: messageSemaine(d.prenom, f, s, c) })}><Icone nom="partager" taille={18} /> Envoyer par WhatsApp</button>;
+  const vu = <p class="acn-note">{d.code ? s.fini ? `${d.prenom} reçoit ce thème en ouvrant Yeshaya, et le travaille pendant une semaine.` : `${d.prenom} reçoit ces devoirs en ouvrant Yeshaya, et chaque jour un geste nouveau à cocher.` : `${d.prenom} n'a pas de code : envoie-lui ce message.`}</p>;
   if (s.fini) {
     const l = tousLesPas(), prec = pasDe(d.dernier) || l[l.findIndex((x) => x.id === s.pas) - 1];
     const Tuile = ({ ic, titre, texte }) => <div class="acn-tuile"><Ic n={ic} t={34} /><b>{titre}</b><small>{texte}</small></div>;
@@ -627,6 +631,7 @@ export function Envoye({ id, fin }) {
       <Visuel n="plus-bible-cahier" forme="acn-visuel--large" />
       <h2 class="acn-titre acn-titre--bandeau">{d.code ? `C'est envoyé à ${d.prenom}` : `La semaine de ${d.prenom} est prête`}</h2>
       <p class="acn-sous">Prochaine rencontre :<br /><b class="acn-or">thème {f.numero}, à partir de « {prochaine ? nomPartie(prochaine.titre) : 'la suite'} »</b></p>
+      <h3 class="ac2-titre">Ses devoirs jusqu'à la prochaine rencontre</h3>
       <Carte ic="lecture" titre="Préparer à la maison" texte={`Lire et répondre ${questionsDe(reste)}`} />
       <Carte ic="bible" titre="Lire la Bible" texte={c.lecture === f.lecture ? lectureCourte(f.lecture.jours) : c.lecture.jours.join(', ')} />
       <Carte ic="verset" titre="Apprendre le verset" texte={f.verset_memoire} />

@@ -18,6 +18,8 @@ import {
   lienDisciple, avancerSeul, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, etatEnvoi, formaterCode,
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
+import { lireLeBilan, motsPourToi, sansEffet, texteOrientation } from '../../donnees/bilan.js';
+import { BilanDomaines } from './BilanDomaines.jsx';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 import { Rencontre, Seance, dureeDe, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure } from './Parcours.jsx';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
@@ -826,6 +828,7 @@ export function Encadre({ e, valeur, repondre, acc, vierge, qui }) {
   );
 }
 
+const compteSection = (s, b) => { const n = s.blocs.flatMap((x) => x.items || [x]).filter((x) => [b[x.id], b[x.id + ':choix']].some((v) => (Array.isArray(v) ? v.length : String(v || '').trim()))).length; return n ? `${n} réponse${n > 1 ? 's' : ''}` : ''; };
 export function BlocBilan({ e, acc, vierge, qui, bilan, majBilan }) {
   const etat = useFiche('bilan-de-vie'), f = etat.f;
   const nb = Object.values(bilan || {}).filter((v) => v && (Array.isArray(v) ? v.length : String(v).trim())).length;
@@ -839,9 +842,10 @@ export function BlocBilan({ e, acc, vierge, qui, bilan, majBilan }) {
         <p class="ligne__desc acc-sans-impression">{`${f.sous_titre} · ${f.duree}`}</p>
         {f.sections.map((s, i) => (
           <details class="acc-section" open={vierge || i === 0}>
-            <summary><b>{s.titre}</b></summary>
+            <summary><b>{s.titre}</b>{!acc && !vierge && <small class="acc-section__n">{compteSection(s, bilan || {})}</small>}</summary>
             {s.intro && <p class="ligne__desc"><TexteRefs texte={s.intro} /></p>}
             {s.blocs.map((bl) => <BlocChamp bl={bl} b={bilan || {}} maj={majBilan} lecture={acc || vierge} />)}
+            {!acc && !vierge && <PourToi mots={motsPourToi(f, s, bilan || {})} />}
           </details>
         ))}
         {acc && <a class="bouton bouton--contour acc-sans-impression" style="width:100%;margin-top:10px" href="#/accompagner/orientations">Les orientations par domaine (pour te préparer)</a>}
@@ -862,7 +866,7 @@ export function Orientations() {
       <section class="carte bloc acc-guide"><h3 style="margin-top:0">Règles du berger</h3><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></section>
       {Object.values(f.orientations).map((o) => (
         <details class="carte bloc acc-plus"><summary><b>{o.titre}</b></summary>
-          <ul class="acc-liste">{o.orientations.map((t) => <li><TexteRefs texte={t} /></li>)}</ul><Refs refs={o.versets} /></details>
+          <ul class="acc-liste">{o.orientations.map((t) => <li><TexteRefs texte={texteOrientation(t)} /></li>)}</ul><Refs refs={o.versets} /></details>
       ))}
     </div>
   );
@@ -929,6 +933,7 @@ export function Bilan() {
           <summary><b>{s.titre}</b></summary>
           {s.intro && <p class="ligne__desc"><TexteRefs texte={s.intro} /></p>}
           {s.blocs.map((bl) => <BlocChamp bl={bl} b={b} maj={maj} />)}
+          <PourToi mots={motsPourToi(f, s, b)} />
         </details>
       ))}
       <div class="acc-actions">
@@ -940,22 +945,43 @@ export function Bilan() {
   );
 }
 
+// Les cases à cocher. « Aucun », « Je ne sais pas »… remplacent les autres choix ; « unique » n'en garde qu'un.
+function Cases({ options, v, lecture, unique, garder }) {
+  const toucher = (o) => garder(v.includes(o) ? v.filter((x) => x !== o) : unique || sansEffet(o) ? [o] : [...v.filter((x) => !sansEffet(x)), o]);
+  return <div class="bc" role="group">{options.map((o) => { const on = v.includes(o); return <button type="button" aria-pressed={on} disabled={lecture} onClick={() => toucher(o)}><i aria-hidden="true">{on && <Icone nom="verifie" taille={14} />}</i>{o}</button>; })}</div>;
+}
+// Écrire reste possible, mais seulement si on le veut : le champ s'ouvre d'une touche.
+function Autre({ valeur, lecture, aide, garder }) {
+  const [ouvert, setOuvert] = useState(false);
+  if (lecture) return String(valeur || '').trim() ? <p class="acn-q__rep">{valeur}</p> : null;
+  return ouvert || valeur ? <textarea class="champ champ--zone" rows={2} placeholder={aide || 'Écris ici'} aria-label={aide || 'Écrire autre chose'} value={valeur || ''} onInput={(e) => garder(e.currentTarget.value)} />
+    : <button type="button" class="acc-autre acc-sans-impression" onClick={() => setOuvert(true)}><Icone nom="note" taille={16} /> Écrire autre chose</button>;
+}
+// Un mot de la Bible pour la personne, selon ce qu'elle vient de cocher.
+const PourToi = ({ mots }) => (mots.length ? (
+  <div class="acc-pourtoi acc-sans-impression" aria-live="polite"><h4><Icone nom="coeur" taille={17} /> Pour toi</h4>
+    {mots.map((m) => <div class={m.priorite ? 'acc-pourtoi__presse' : ''}><p>{m.texte}</p><Refs refs={[m.verset]} /></div>)}</div>) : null);
+
 function BlocChamp({ bl, b, maj, lecture }) {
+  const choix = (id) => b[id + ':choix'] || [];
+  if (bl.type === 'texte' && bl.propositions) return (
+    <div class="acc-cases"><p class="etiquette-champ">{bl.label}</p>
+      <Cases options={bl.propositions} v={choix(bl.id)} unique={bl.unique} lecture={lecture} garder={(v) => maj(bl.id + ':choix', v)} />
+      <Autre valeur={b[bl.id]} lecture={lecture} garder={(v) => maj(bl.id, v)} />
+    </div>);
   // Chez le berger, une réponse écrite s'affiche en entier (un champ fermé en cacherait la fin).
   if (lecture && bl.type === 'texte' && String(b[bl.id] || '').trim()) return <><p class="etiquette-champ">{bl.label}</p><p class="acn-q__rep">{b[bl.id]}</p></>;
   if (bl.type === 'texte') return <><label class="etiquette-champ">{bl.label}</label>{bl.label.length < 60
     ? <input class="champ" value={b[bl.id] || ''} disabled={lecture} onInput={(e) => maj(bl.id, e.currentTarget.value)} />
     : <textarea class="champ champ--zone" rows={2} value={b[bl.id] || ''} disabled={lecture} onInput={(e) => maj(bl.id, e.currentTarget.value)} />}</>;
   if (bl.type === 'choix') return <div class="acc-choix"><p class="etiquette-champ">{bl.label}</p><div class="puces">{bl.options.map((o) => <button aria-pressed={b[bl.id] === o} disabled={lecture} onClick={() => maj(bl.id, b[bl.id] === o ? '' : o)}>{o}</button>)}</div></div>;
-  if (bl.type === 'cases') { const v = b[bl.id] || []; return (
-    <div class="acc-cases"><p class="etiquette-champ">{bl.titre}</p>
-      <div class="acc-cases__grille">{bl.options.map((o) => <label class="choix-ens"><input type="checkbox" checked={v.includes(o)} disabled={lecture} onChange={() => maj(bl.id, v.includes(o) ? v.filter((x) => x !== o) : [...v, o])} /><span>{o}</span></label>)}</div>
-    </div>); }
+  if (bl.type === 'cases') return <div class="acc-cases"><p class="etiquette-champ">{bl.titre}</p><Cases options={bl.options} v={b[bl.id] || []} lecture={lecture} garder={(v) => maj(bl.id, v)} /></div>;
   if (bl.type === 'ouinon') return <div class="acc-ouinon">{bl.items.map((it) => (
     <div class="acc-ouinon__ligne">
       <p>{it.texte}</p>
       <div class="segments" role="group"><button aria-pressed={b[it.id] === 'oui'} disabled={lecture} onClick={() => maj(it.id, b[it.id] === 'oui' ? '' : 'oui')}>Oui</button><button aria-pressed={b[it.id] === 'non'} disabled={lecture} onClick={() => maj(it.id, b[it.id] === 'non' ? '' : 'non')}>Non</button></div>
-      {it.precision && b[it.id] === 'oui' && (lecture ? (b[it.id + ':precision'] ? <p class="acn-q__rep">{b[it.id + ':precision']}</p> : null) : <textarea class="champ champ--zone" rows={2} placeholder={it.precision} value={b[it.id + ':precision'] || ''} disabled={lecture} onInput={(e) => maj(it.id + ':precision', e.currentTarget.value)} />)}
+      {b[it.id] === 'oui' && it.propositions && <div class="acc-suite"><Cases options={it.propositions} v={choix(it.id)} lecture={lecture} garder={(v) => maj(it.id + ':choix', v)} /></div>}
+      {b[it.id] === 'oui' && (it.propositions || it.precision) && <Autre valeur={b[it.id + ':precision']} aide={it.precision} lecture={lecture} garder={(v) => maj(it.id + ':precision', v)} />}
     </div>))}</div>;
   return null;
 }
@@ -964,31 +990,14 @@ function BlocChamp({ bl, b, maj, lecture }) {
 export function BilanSynthese() {
   const etat = useFiche('bilan-de-vie'), f = etat.f;
   if (!f) return <Attente etat={etat} />;
-  const b = lireBilan(), parAxe = {}, ajouter = (axe, t) => { if (!axe) return; (parAxe[axe] = parAxe[axe] || []).push(t); };
-  const libres = [];
-  for (const s of f.sections) for (const bl of s.blocs) {
-    if (bl.type === 'cases' && b[bl.id]?.length) ajouter(bl.axe, bl.titre + ' : ' + b[bl.id].join(', '));
-    else if (bl.type === 'ouinon') bl.items.forEach((it) => { if (b[it.id] === 'oui') { const p = (b[it.id + ':precision'] || '').trim(); (bl.axe ? (t) => ajouter(bl.axe, t) : (t) => libres.push(t))(it.texte.replace(/ \?$/, '') + ' : oui' + (p ? ' (' + p + ')' : '')); } });
-    else if ((bl.type === 'texte' || bl.type === 'choix') && (b[bl.id] || '').trim()) (bl.axe ? ajouter(bl.axe, (bl.label || '') + ' : ' + b[bl.id]) : libres.push((bl.label || '') + ' : ' + b[bl.id]));
-  }
-  const axes = Object.keys(f.orientations).filter((a) => parAxe[a]);
-  const urgent = parAxe.suicide || parAxe.abus;
+  const b = lireBilan(), lu = lireLeBilan(f, b);
   return (
-    <div class="page acc-synthese">
+    <div class="page acn acc-synthese">
       <h2 style="margin:14px 4px 2px">Synthèse du bilan de vie</h2>
       <p class="ligne__desc" style="margin:0 4px 10px">Pour le berger, avec l'accord du disciple. Ce ne sont pas des prières à réciter : ce sont des orientations. Laisse le Saint-Esprit te conduire dans les mots.</p>
-      {urgent && <section class="carte bloc acc-urgent"><b>À traiter en priorité</b><p>Le bilan signale {parAxe.suicide ? 'des pensées suicidaires' : ''}{parAxe.suicide && parAxe.abus ? ' et ' : ''}{parAxe.abus ? 'des abus subis' : ''}. Commence par là, avec douceur, et suis les orientations ci-dessous.</p></section>}
-      <section class="carte bloc acc-guide"><h3 style="margin-top:0">Règles du berger</h3><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></section>
-      {!axes.length && !libres.length && <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. Il se remplit dans le carnet du thème 1, partie « Ma vie avant Christ ». <a class="lien" href="#/accompagner/pas/pas-01-le-salut">Ouvrir mon carnet</a></p>}
-      {libres.length > 0 && <section class="carte bloc"><h3 style="margin-top:0">Qui est la personne</h3><ul class="acc-liste">{libres.map((t) => <li>{t}</li>)}</ul></section>}
-      {axes.map((a) => { const o = f.orientations[a]; return (
-        <section class="carte bloc acc-axe">
-          <h3 style="margin-top:0">{o.titre}</h3>
-          <div class="acc-reponse-disciple"><b>Ce que la personne a indiqué</b><ul>{parAxe[a].map((t) => <li>{t}</li>)}</ul></div>
-          <h4>Orientations</h4>
-          <ul class="acc-liste">{o.orientations.map((t) => <li><TexteRefs texte={t} /></li>)}</ul>
-          <Refs refs={o.versets} />
-        </section>); })}
+      <details class="carte bloc acc-guide"><summary><b>Règles du berger</b></summary><ul class="acc-liste">{f.regles_accompagnateur.map((t) => <li>{t}</li>)}</ul></details>
+      {lu.sections.length ? <BilanDomaines lu={lu} qui={b.prenom || 'la personne'} />
+        : <p class="ligne__desc">Le bilan n'est pas encore rempli sur ce téléphone. Il se remplit dans le carnet du thème 1, partie « Ma vie avant Christ ». <a class="lien" href="#/accompagner/pas/pas-01-le-salut">Ouvrir mon carnet</a></p>}
       <a class="bouton bouton--contour" style="width:100%;margin-top:10px" href="#/accompagner/pas/pas-01-le-salut">Revenir à mon carnet</a>
     </div>
   );

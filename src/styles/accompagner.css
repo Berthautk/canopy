@@ -487,3 +487,42 @@ body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92
 :root[data-theme='sombre'] .cb-lui h4 { color: #F0D08A; }
 :root[data-theme='sombre'] .cb-attendue { background: #16352A; border-left-color: #4DB07C; }
 :root[data-theme='sombre'] .cb-attendue h4 { color: #8FE0B2; }
+
+/* Bilan de vie (24 déc. 2026) : un domaine par carte chez le berger ; cases, « Écrire autre chose » et « Pour toi » chez le converti. */
+.bd-nb { margin: 14px 0 10px; font-size: .94rem; line-height: 1.45; color: var(--acn-texte); }
+.bd { margin: 0 0 10px; padding: 0 12px; border: 1px solid var(--acn-bord); border-radius: 14px; background: var(--acn-carte); }
+.bd[open] { padding-bottom: 12px; }
+.bd > summary { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 6px 0; cursor: pointer; list-style: none; color: var(--acn-texte); }
+.bd > summary::-webkit-details-marker { display: none; }
+.bd > summary > span { flex: 1; display: grid; gap: 2px; justify-items: start; font: 600 .98rem/1.35 var(--police-titre); }
+.bd > summary > :last-child { flex: none; transform: rotate(90deg); }
+.bd[open] > summary > :last-child { transform: rotate(-90deg); }
+.bd .cb-bloc { margin-top: 4px; } .bd .cb-bloc + .cb-bloc { margin-top: 10px; }
+.bd-rep + .bd-rep { margin-top: 10px; }
+.bd-rep small { display: block; font-size: .84rem; line-height: 1.35; opacity: .8; }
+.bd .cb-attendue ul { margin: 0; padding-left: 18px; display: grid; gap: 7px; line-height: 1.45; color: var(--acn-texte); }
+.bd .acc-refs { display: block; margin-top: 10px; }
+.bd--presse { border: 2px solid #B3261E; }
+.bd--presse > summary em { padding: 2px 9px; border-radius: 99px; background: #B3261E; color: #fff; font: 700 .74rem var(--police-titre); }
+.acn-choix { width: 100%; display: flex; gap: 12px; align-items: flex-start; margin: 0 0 10px; padding: 13px; text-align: left; font: inherit; color: var(--acn-texte); background: var(--acn-carte); border: 2px solid var(--acn-bord); border-radius: 14px; cursor: pointer; }
+.acn-choix i { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border: 2px solid var(--acn-doux); border-radius: 50%; }
+.acn-choix b { display: block; font: 700 1rem/1.35 var(--police-titre); } .acn-choix small { display: block; margin-top: 3px; font-size: .88rem; line-height: 1.45; color: var(--acn-doux); }
+.acn-choix--on { border-color: #2E8B57; background: #E8F4EC; } .acn-choix--on i { border-color: #1F7A46; background: #1F7A46; color: #fff; }
+:root[data-theme='sombre'] .acn-choix--on { background: #16352A; border-color: #4DB07C; }
+.acn-f__seance { color: var(--acn-or-texte); font-weight: 600; }
+.acc-autre { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 4px; border: 0; background: none; color: inherit; opacity: .85; font: 600 .88rem var(--police-titre); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.acc-suite { margin-top: 10px; padding-left: 10px; border-left: 3px solid var(--or); }
+.acc-pourtoi { margin: 14px 0 6px; padding: 12px 14px; border-radius: 12px; border-left: 5px solid #2E8B57; background: #E8F4EC; color: #14213A; }
+.acc-pourtoi h4 { display: flex; align-items: center; gap: 7px; margin: 0 0 6px; color: #1C6339; font: 700 .95rem var(--police-titre); }
+.acc-pourtoi p { margin: 0 0 4px; line-height: 1.5; } .acc-pourtoi > div + div { margin-top: 12px; }
+.acc-pourtoi__presse { padding: 10px; border: 2px solid #B3261E; border-radius: 10px; }
+:root[data-theme='sombre'] .acc-pourtoi { background: #16352A; color: #F3EDE0; } :root[data-theme='sombre'] .acc-pourtoi h4 { color: #8FE0B2; }
+
+.bc { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+.bc button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; max-width: 100%; padding: 7px 14px 7px 9px; text-align: left; font: 500 .92rem/1.3 var(--police-texte, inherit); color: var(--texte); background: var(--surface); border: 1.5px solid var(--bord); border-radius: 21px; cursor: pointer; }
+.bc button i { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border: 1.5px solid var(--texte-doux); border-radius: 6px; }
+.bc button[aria-pressed='true'] { background: #F7E6BF; border-color: var(--or); color: #14213A; font-weight: 600; }
+.bc button[aria-pressed='true'] i { background: #14213A; border-color: #14213A; color: #fff; }
+.bc button:disabled { cursor: default; opacity: 1; }
+.acc-section__n { margin-left: 8px; font-size: .82rem; font-weight: 600; color: #1F7A46; } :root[data-theme='sombre'] .acc-section__n { color: #8FE0B2; }
+@media print { .bc button { min-height: 0; padding: 2px 8px 2px 4px; border-color: #999; color: #000; background: none; } }
