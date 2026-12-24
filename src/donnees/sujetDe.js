@@ -22,5 +22,15 @@ const MOTS = {
   'mensonges-21-suis-je-encore-sauve': 'salut assurance du salut perdre',
   'mensonges-22-questions-avant-de-recevoir-christ': 'conversion se convertir salut hésiter pas prêt',
   'mensonges-23-la-verite-ou-le-mensonge': 'mentir menteur fausses nouvelles',
+  'missions-01-le-defi-des-missions': 'mission missionnaire évangélisation nations',
+  'missions-02-pionniers-des-missions': 'missionnaire Paul Barnabas Antioche envoyer',
+  'missions-03-le-pere-des-missions-modernes': 'missionnaire William Carey Inde traduction persévérance',
+  'missions-04-comment-entendront-ils': 'évangélisation témoigner Philippe Éthiopien',
+  'missions-05-pourquoi-pas-plus-de-missionnaires': 'appel excuses Moïse Merrick',
+  'missions-06-possible-ou-impossible': 'courage peur persécution',
+  'missions-07-peuples-non-atteints': 'missionnaire Jonas Ninive nations Patrick',
+  'missions-08-comment-commencer': 'missionnaire servir soutenir donner',
+  'missions-09-une-seule-vie': 'consécration temps sacrifice Studd',
+  'missions-10-recompenses': 'récompense couronne ciel Livingstone découragement',
 };
 export const sujetDe = (id) => id.replace(/^(enseignement|disciple|classique)-/, '').replace(/^v\d-/, '').replace(/[-\d]+/g, ' ').trim() + (MOTS[id] ? ' ' + MOTS[id] : '');

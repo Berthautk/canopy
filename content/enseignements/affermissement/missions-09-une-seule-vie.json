@@ -1,366 +1,309 @@
 {
  "id": "missions-09-une-seule-vie",
- "titre": "Une seule vie : la donner pour ce qui demeure",
+ "titre": "L'eau de Bethléhem",
  "serie": "Les missions mondiales",
  "theme": "Missions",
  "auteur": "Yeshaya",
- "resume": "Que ferons-nous de la seule vie que nous avons ? Le visible passe, l'invisible demeure.",
- "decision": "Je donne ma vie pour ce qui demeure, et je choisis de vivre pour ce qui compte aux yeux de Dieu.",
- "image": "/assets/lieux-bibliques/marche-de-village.webp",
+ "resume": "Trois hommes risquent leur vie pour un peu d'eau. David refuse de la boire, et il la verse devant Dieu. À qui vas-tu verser ta seule vie ?",
+ "decision": "Ma vie est une seule coupe : je la verse pour Jésus.",
+ "image": "/assets/objets-bibliques/jarre-argile.webp",
  "verset_de_base": "2 Corinthiens 4:17-18",
- "lecture_minutes": 27,
+ "lecture_minutes": 18,
  "objectifs": [
-  "Comprendre que notre vie est courte et précieuse, et que seul ce qui est fait pour Christ dure.",
-  "Voir comment Paul a offert sa vie entière à Dieu, et ce que Jésus attend de ses disciples.",
-  "Offrir sa vie à Dieu dans son travail, sa famille et sa communauté, par une décision précise."
+  "Regarder en face la brièveté de la vie.",
+  "Distinguer ce qui passe et ce qui reste.",
+  "Apprendre de Charles Studd, sans tout copier.",
+  "Revoir l'emploi de ma semaine."
  ],
- "introduction": "« Une seule vie, bientôt passée ; seul ce qui est fait pour Christ restera. » Cette phrase d'un missionnaire résume bien la question de cet enseignement. Nous n'avons qu'une seule vie. Une seule. On ne peut pas la recommencer. Qu'en faisons-nous ?\n\nBeaucoup de gens passent leurs jours à courir : après l'argent, après un diplôme, après une maison, après un bon travail, après la reconnaissance des autres. Ces choses ne sont pas mauvaises en elles-mêmes. Mais un jour, tout s'arrête. Un jeune qui s'est dépensé toute sa vie pour des choses qui passent, et qui arrive devant Dieu les mains vides, aura de grands regrets.\n\nLa Bible nous invite à réfléchir maintenant, pendant qu'il est temps. Elle ne nous demande pas d'avoir peur de la mort. Elle nous demande de bien utiliser nos jours. Pour cela, elle nous montre ce qui dure, et ce qui ne dure pas. Elle nous montre aussi l'exemple de Paul, qui a donné toute sa vie pour l'Évangile, et qui, à la fin, était rempli de paix.\n\nDans cet enseignement, nous allons lire plusieurs passages, avec calme. Nous répondrons à des questions que beaucoup se posent : « Suis-je trop jeune pour décider ? », « Ma vie ordinaire compte-t-elle ? », « Dois-je tout quitter ? » À la fin, tu seras invité à offrir ta vie à Dieu, pas avec de grands mots, mais avec une décision simple. Prions : « Seigneur, apprends-moi à compter mes jours. Amen. »",
+ "introduction": "David se cache dans une grotte. Il fait chaud, c'est le temps de la moisson. Les Philistins tiennent sa ville natale, Bethléhem.\n\nAlors il soupire à voix haute : « Qui me fera boire de l'eau de la citerne qui est à la porte de Bethléhem ? »\n\nCe n'est pas un ordre. C'est un homme fatigué qui pense à l'eau de son enfance.\n\nTrois de ses hommes l'ont entendu. Ils ne disent rien. Ils traversent le camp ennemi, ils puisent l'eau, et ils traversent encore une fois. Ils tendent à David un peu d'eau, qui a failli leur coûter la vie.\n\nDavid la regarde. Il ne la boit pas. Il la verse par terre, devant l'Éternel.\n\nQuel gaspillage ! Ou bien, est-ce la seule chose que l'on pouvait faire d'une eau si précieuse ? Ta vie est dans une coupe, toi aussi. Pour qui la verses-tu ?",
  "sections": [
   {
    "numero": "1",
-   "titre": "Nos jours sont comptés",
+   "titre": "Trois hommes qui écoutaient",
    "references": [
-    "Psaume 90:10-12",
+    "2 Samuel 23:16-17"
+   ],
+   "blocs": [
+    {
+     "verset": "2 S 23:16-17"
+    },
+    {
+     "texte": "Il faut aimer beaucoup quelqu'un pour entendre un soupir et se mettre en route."
+    },
+    {
+     "texte": "David comprend tout de suite. Cette eau n'est plus de l'eau. C'est la vie de trois hommes. Aucun homme n'est assez grand pour boire cela. Seul Dieu l'est."
+    },
+    {
+     "texte": "Il y a là deux leçons. La première est pour ceux qui dirigent : la vie des gens qui te suivent ne t'appartient pas. Ne la bois pas. Un responsable qui use ses équipes pour sa propre gloire boit le sang de ses amis."
+    },
+    {
+     "texte": "La seconde est pour nous tous. Nous passons beaucoup de temps à chercher quelqu'un, ou quelque chose, à qui donner notre vie. Un travail, une équipe, un amour, une maison. Tout cela est bon. Rien de tout cela n'est assez grand."
+    }
+   ],
+   "image": "/assets/lieux-bibliques/grotte.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Une vapeur le matin",
+   "references": [
     "Jacques 4:14"
    ],
    "blocs": [
     {
-     "sous_titre": "Apprends-nous à bien compter nos jours"
+     "texte": "Combien de temps as-tu devant toi ? Tu ne le sais pas, et moi non plus."
     },
     {
-     "texte": "Le Psaume 90 est une prière de Moïse. Il y parle de la brièveté de la vie : « Les jours de nos années s'élèvent à soixante-dix ans, et, pour ceux qui ont de la vigueur, à quatre-vingts ans ; et l'orgueil qu'ils en retirent n'est que peine et misère, car il passe vite, et nous nous envolons. » Moïse ne cherche pas à nous faire pleurer. Il nous aide à ouvrir les yeux. Notre vie ressemble à un vol d'oiseau, rapide et court."
+     "verset": "Jc 4:14"
     },
     {
-     "texte": "Puis il fait une prière : « Enseigne-nous à bien compter nos jours, afin que nous appliquions notre cœur à la sagesse. » Compter ses jours, c'est comprendre qu'ils sont limités. Celui qui compte ses jours devient sage. Il arrête de gaspiller. Il se demande : « Qu'est-ce qui compte vraiment ? »"
+     "texte": "Une vapeur, le matin, au-dessus d'une marmite. Tu la vois, tu tends la main, et elle n'est plus là."
     },
     {
-     "verset": "Psaume 90:10-12"
+     "texte": "La Bible ne dit pas cela pour nous rendre tristes. Elle le dit pour nous réveiller. Un psaume en fait même une prière : « Enseigne-nous à bien compter nos jours, afin que nous appliquions notre cœur à la sagesse » (Psaume 90:12)."
     },
     {
-     "sous_titre": "Une vapeur"
-    },
-    {
-     "texte": "Jacques dit la même chose avec une image : « Vous qui ne savez pas ce qui arrivera demain ! car, qu'est-ce que votre vie ? Vous êtes une vapeur qui paraît pour un peu de temps, et qui ensuite disparaît. » On pense à la fumée d'un feu de cuisine, le matin, qui monte puis s'efface. Notre vie ressemble à cela."
-    },
-    {
-     "verset": "Jacques 4:14"
-    },
-    {
-     "texte": "Nous le voyons autour de nous. Des personnes jeunes sont mortes sans prévenir. Des familles ont perdu un enfant, un parent, un ami. Nous n'avons pas la promesse de demain. Cela ne veut pas dire qu'il faut vivre dans la peur. Cela veut dire qu'il faut vivre avec sagesse, en faisant aujourd'hui ce que Dieu nous demande."
-    },
-    {
-     "texte": "On peut travailler jour et nuit pour construire une maison, et oublier sa famille et son Dieu. Demande-toi aujourd'hui : « Qu'est-ce que je construis avec ma vie ? » Cette question n'est pas là pour te faire peur. Elle t'aide à réfléchir, tant qu'il est temps."
+     "texte": "Compte, pour voir. Si tu vis jusqu'à soixante-dix ans, tu as environ trois mille six cents semaines en tout. Combien sont déjà passées ? Tu ne peux en rappeler aucune. Mais celle-ci est encore dans ta main."
     }
-   ]
-  },
-  {
-   "numero": "2",
-   "titre": "Ce que nous n'emportons pas",
-   "references": [
-    "1 Timothée 6:7",
-    "Luc 12:16-21"
    ],
-   "blocs": [
-    {
-     "sous_titre": "Rien dans les mains"
-    },
-    {
-     "texte": "Paul écrit à Timothée : « Nous n'avons rien apporté dans le monde, et il est évident que nous n'en pouvons rien emporter. » C'est une vérité que tout le monde connaît. Quand quelqu'un meurt, on ne l'enterre pas avec sa maison, son argent, ses diplômes, ses vêtements. Il laisse tout."
-    },
-    {
-     "verset": "1 Timothée 6:7"
-    },
-    {
-     "sous_titre": "Le riche qui voulait tout garder"
-    },
-    {
-     "texte": "Jésus raconte l'histoire d'un homme riche. Ses terres avaient très bien produit. Il se dit : « Que ferai-je ? Je n'ai pas de place pour serrer ma récolte. Je vais démolir mes greniers, en bâtir de plus grands, et j'y mettrai toute ma récolte et tous mes biens. Et je dirai à mon âme : mon âme, tu as beaucoup de biens en réserve pour plusieurs années ; repose-toi, mange, bois, et réjouis-toi. »"
-    },
-    {
-     "texte": "Mais Dieu lui dit : « Insensé ! cette nuit même ton âme te sera redemandée ; et ce que tu as préparé, pour qui sera-ce ? » Et Jésus conclut : « Il en est ainsi de celui qui amasse des trésors pour lui-même, et qui n'est pas riche pour Dieu. »"
-    },
-    {
-     "verset": "Luc 12:16-21"
-    },
-    {
-     "texte": "Il faut bien comprendre. Jésus ne condamne pas le travail, ni la prévoyance. Il condamne l'homme qui oublie Dieu et qui vit seulement pour lui-même. Cet homme n'a pas pensé aux pauvres, ni à Dieu, ni à la mort. Il avait de bons projets, mais aucun pour l'éternité."
-    },
-    {
-     "texte": "Nous pouvons nous demander : « Où vont mon temps et mon argent ? » Si presque tout va vers des choses qui passent, il est temps de réfléchir. Cela ne veut pas dire tout donner et ne plus rien garder. Cela veut dire que Dieu doit avoir la première place. Quand on le met au centre, le reste prend sa juste place."
-    }
-   ]
+   "image": "/assets/paysages/lever-soleil-collines.webp"
   },
   {
    "numero": "3",
-   "titre": "Amasser des trésors dans le ciel",
+   "titre": "Ce que l'on voit, ce qui reste",
    "references": [
-    "Matthieu 6:19-21"
+    "2 Corinthiens 4:18"
    ],
    "blocs": [
     {
-     "sous_titre": "Deux sortes de trésors"
+     "texte": "Nous courons presque toujours après ce que l'on peut voir. La maison, la voiture, le mariage dont tout le quartier parle, le nombre de gens qui aiment notre photo."
     },
     {
-     "texte": "Jésus dit : « Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent ; mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent. Car là où est ton trésor, là aussi sera ton cœur. »"
+     "texte": "Paul, lui, regarde ailleurs."
     },
     {
-     "verset": "Matthieu 6:19-21"
+     "verset": "2 Co 4:18"
     },
     {
-     "texte": "Pense aux dangers que Jésus nomme. La teigne ronge les vêtements. La rouille abîme le fer. Les voleurs entrent et prennent. Les choses de la terre sont fragiles. Tout peut être perdu. Au contraire, ce qui est mis dans le ciel est en sécurité. Personne ne peut le prendre."
+     "texte": "Il ne méprise pas les choses visibles. Il sait seulement qu'elles passent. Une chaise en plastique dure plus longtemps que beaucoup de réputations."
     },
     {
-     "sous_titre": "Comment amasser dans le ciel ?"
+     "texte": "Qu'est-ce qui reste, alors ? Dieu reste. Sa Parole reste. Et les gens restent. Chaque personne que tu croises aujourd'hui, le chauffeur, le bébé, le voisin désagréable, vivra encore quand les étoiles seront éteintes."
     },
     {
-     "texte": "Qu'est-ce qu'un trésor dans le ciel ? C'est ce que nous faisons pour Dieu et pour les autres avec un cœur droit. Prier pour un missionnaire. Donner à un pauvre. Parler de Jésus à un voisin. Enseigner un enfant. Pardonner à quelqu'un. Visiter une veuve. Aider à construire une salle d'église. Rien de cela n'est perdu aux yeux de Dieu."
-    },
-    {
-     "texte": "Jésus ajoute : « Là où est ton trésor, là aussi sera ton cœur. » Cela veut dire que notre cœur suit ce que nous aimons. Si nous plaçons nos trésors dans la mission, notre cœur s'attachera à la mission. Si nous plaçons tout dans le confort, notre cœur restera dans le confort. Un petit don régulier pour la mission peut ainsi réchauffer un cœur froid."
-    },
-    {
-     "texte": "Tu peux mettre de côté une petite somme chaque mois pour un missionnaire. Prie aussi pour lui, et parle de lui à tes enfants. Peu à peu, ton cœur s'intéressera aux peuples dont il parle. C'est un petit trésor dans le ciel. Dieu le voit."
+     "texte": "Donc, tout ce que tu fais pour aider quelqu'un à connaître Dieu entre dans ce qui reste. Le reste du temps, nous écrivons sur la vapeur."
     }
-   ]
+   ],
+   "image": "/assets/photos/fardeau-factures.webp"
   },
   {
    "numero": "4",
-   "titre": "Le visible passe, l'invisible demeure",
-   "references": [
-    "2 Corinthiens 4:16-18"
-   ],
+   "titre": "Le meilleur joueur d'Angleterre",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Notre homme extérieur se détruit"
+     "texte": "Années 1880. En Angleterre, tout le monde connaît le nom de Charles Studd. Il joue au cricket, et il est l'un des meilleurs. Il a joué pour son pays. Il est jeune, riche, admiré."
     },
     {
-     "texte": "Paul écrit : « C'est pourquoi nous ne perdons pas courage. Et lors même que notre homme extérieur dépérit, notre homme intérieur se renouvelle de jour en jour. Car nos légères afflictions du moment présent produisent pour nous, au delà de toute mesure, un poids éternel de gloire, et nous regardons, non point aux choses visibles, mais à celles qui sont invisibles ; car les choses visibles sont passagères, et les invisibles sont éternelles. »"
+     "texte": "Puis il commence à se demander à quoi tout cela servira, le jour de sa mort. Il a donné son cœur à Jésus quelques années plus tôt, mais il n'en parle presque pas. Il décide alors de partir pour la Chine."
     },
     {
-     "verset": "2 Corinthiens 4:16-18"
+     "texte": "En 1885, il s'en va avec six autres jeunes gens de bonnes familles. Les journaux n'en reviennent pas. On les appelle les sept de Cambridge."
     },
     {
-     "texte": "Paul est fatigué. Il a été battu, il a eu faim, il a eu froid, il a été en prison. Son corps s'use. Mais son cœur est rempli de confiance. Pourquoi ? Parce qu'il ne regarde pas seulement ce qu'il voit. Il regarde ce qui ne se voit pas : la gloire à venir, la présence de Dieu, les âmes sauvées."
-    },
-    {
-     "sous_titre": "Le visible : l'argent, le confort, l'apparence"
-    },
-    {
-     "texte": "Le monde nous montre ce qui est visible : les belles voitures, les grandes maisons, les vêtements de marque, les titres. Il nous dit que c'est cela, réussir. Mais tout cela passe. Les voitures vieillissent. Les maisons s'abîment. La beauté du visage se fane. Les titres sont oubliés."
-    },
-    {
-     "sous_titre": "L'invisible : les âmes et la vie avec Dieu"
-    },
-    {
-     "texte": "Ce qui reste, c'est l'invisible. Les âmes. Une personne qui découvre Jésus a une vie qui dure toujours. Une famille qui prie ensemble construit quelque chose que le temps n'efface pas. Le caractère de Christ que Dieu forme en toi dure aussi. Quand un frère donne sa vie pour annoncer l'Évangile à un peuple, ce n'est jamais du temps perdu."
-    },
-    {
-     "texte": "Pense à un grand arbre. Quand on le regarde, on voit le feuillage. Mais ce qui le fait vivre, c'est ce qui est caché sous la terre. De même, ce qui compte dans une vie, c'est ce qui est caché : la foi, l'amour, l'obéissance. Dieu voit les racines."
+     "texte": "Son père est mort en lui laissant une fortune, environ vingt-neuf mille livres. C'était énorme. Il en donne presque tout : pour des orphelins, pour des pauvres, pour des œuvres qui annoncent l'Évangile. Il garde une petite part, et il l'offre à sa fiancée, Priscilla, avant leur mariage. Elle lui demande, en somme : que dit le Seigneur au jeune homme riche ? Alors commençons sans rien. Et ils donnent aussi le reste."
     }
-   ]
+   ],
+   "image": "/assets/paysages/collines-vertes.webp"
   },
   {
    "numero": "5",
-   "titre": "Tout regarder comme une perte pour Christ",
+   "titre": "« Une seule vie »",
    "references": [
-    "Philippiens 3:7-10"
+    "1 Corinthiens 13:3"
    ],
    "blocs": [
     {
-     "sous_titre": "La confession de Paul"
+     "texte": "On attribue à Studd un long poème. Deux lignes en ont fait le tour du monde. Les voici en français."
     },
     {
-     "texte": "Paul avait de grandes raisons de se vanter. Il était bien instruit, il appartenait à un peuple respecté, il avait une position dans la religion. Mais il écrit : « Mais ce qui était pour moi un gain, je l'ai regardé comme une perte, à cause du Christ. Et même je regarde toutes choses comme une perte, en comparaison de l'excellence de la connaissance de Jésus-Christ mon Seigneur, pour lequel j'ai renoncé à tout. »"
+     "texte": "Une seule vie, et bientôt passée. Seul restera ce que l'on a fait pour Christ."
     },
     {
-     "verset": "Philippiens 3:7-8"
+     "texte": "Il est mort au Congo, en 1931. Il avait soixante-dix ans."
     },
     {
-     "texte": "Il continue : « Je veux connaître Christ, et la puissance de sa résurrection, et la communion de ses souffrances, en devenant conforme à lui dans sa mort. » Paul ne dit pas seulement qu'il a abandonné des choses. Il dit qu'il a trouvé quelque chose de bien plus grand : connaître Christ."
+     "texte": "Dieu te demande-t-il de donner tout ton argent ? Il l'a demandé à certains, pas à tous. Zachée a donné la moitié, et Jésus s'est réjoui. Lydie a gardé sa maison, et une Église s'y est réunie. Celui qui a une famille doit la nourrir (1 Timothée 5:8). Ne vends rien sous le coup d'une émotion, et méfie-toi de celui qui te demande de tout lui donner, à lui."
     },
     {
-     "verset": "Philippiens 3:9-10"
+     "texte": "Et disons-le aussi : à la fin de sa vie, Studd a longtemps vécu loin de sa femme, et il était parfois très dur avec ses compagnons. On peut tout donner, et manquer d'amour."
     },
     {
-     "texte": "Il faut le dire clairement : on ne gagne pas le salut en abandonnant des choses. Le salut est un don de Dieu par la foi en Jésus. Mais celui qui a vraiment rencontré Jésus découvre que rien ne vaut sa connaissance. Alors, quand Dieu lui demande de laisser une chose, il le fait avec joie, car il sait qu'il gagne plus."
+     "verset": "1 Co 13:3"
     },
     {
-     "texte": "Dieu appelle certains à quitter un bon travail pour servir au loin. Il ne le demande pas à tous. Si tu sens cet appel, prie, parle à ton pasteur, et attends. Dieu sait où chacun doit servir."
+     "texte": "La question n'est donc pas : combien as-tu donné ? Elle est : à qui es-tu ?"
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/crayons-et-notes.webp"
   },
   {
    "numero": "6",
-   "titre": "Perdre sa vie pour la sauver",
+   "titre": "Des gains devenus des pertes",
    "references": [
-    "Luc 9:23-25"
+    "Philippiens 3:7-8"
    ],
    "blocs": [
     {
-     "sous_titre": "Que chacun renonce à lui-même"
+     "texte": "Paul aussi avait un beau dossier. Une bonne famille, de bonnes études, une réputation parfaite. Un jour, sur la route de Damas, il a rencontré quelqu'un. Et ses comptes se sont renversés."
     },
     {
-     "texte": "Jésus dit à tous : « Si quelqu'un veut venir après moi, qu'il renonce à lui-même, qu'il se charge chaque jour de sa croix, et qu'il me suive. Car celui qui voudra sauver sa vie la perdra, mais celui qui perdra sa vie à cause de moi la sauvera. »"
+     "verset": "Ph 3:7-8"
     },
     {
-     "verset": "Luc 9:23-24"
+     "texte": "Il ne dit pas : c'était mauvais. Il dit : c'est peu, à côté de lui."
     },
     {
-     "texte": "Ces paroles semblent dures. Mais elles sont vraies. Celui qui garde sa vie pour lui, qui cherche seulement son confort, passe à côté de l'essentiel. Celui qui donne sa vie à Jésus la retrouve, plus riche, plus pleine. C'est comme une graine : si on la garde dans un sac, elle ne donne rien. Si on la met en terre, elle meurt, mais elle donne de nombreuses graines."
+     "texte": "Un enfant tient un caillou brillant, et il ne veut pas ouvrir la main. Son père lui tend un fruit. Il ne lui arrache pas le caillou. Il attend. Quand l'enfant voit vraiment le fruit, la main s'ouvre toute seule."
     },
     {
-     "texte": "Jésus ajoute : « Et que sert-il à un homme de gagner tout le monde, s'il se perd ou se ruine lui-même ? » Imagine quelqu'un qui possède tout ce qu'il désire, mais qui meurt sans avoir connu Dieu. Qu'a-t-il gagné ? Rien de ce qui compte. La question de Jésus nous oblige à réfléchir."
-    },
-    {
-     "verset": "Luc 9:25"
-    },
-    {
-     "sous_titre": "Une croix chaque jour"
-    },
-    {
-     "texte": "Remarque les mots : « chaque jour ». Porter sa croix n'est pas un acte unique, fait une seule fois. C'est une manière de vivre, tous les jours. Dire non à son orgueil. Dire non à sa paresse. Dire oui à l'obéissance. Dire oui au service. Cela se fait dans les petites choses de la journée : une parole douce, un temps de prière, un geste de pardon."
-    },
-    {
-     "texte": "Donner sa vie, ce n'est donc pas la perdre. C'est la gagner. Celui qui la donne à Jésus ne la jette pas. Il la remet entre les mains de celui qui sait mieux que nous ce qu'il faut en faire."
+     "texte": "Si tu n'arrives pas à lâcher quelque chose, ne serre pas les dents. Regarde Jésus plus longtemps. C'est lui, le fruit."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/livres-et-diplome.webp"
   },
   {
    "numero": "7",
-   "titre": "L'exemple de Paul jusqu'au bout",
-   "references": [
-    "Actes 20:22-24"
-   ],
-   "blocs": [
-    {
-     "sous_titre": "Lié par l'Esprit"
-    },
-    {
-     "texte": "Paul parle aux anciens d'Éphèse, avant de partir pour Jérusalem : « Et maintenant, voici que, lié par l'Esprit, je vais à Jérusalem, ne sachant pas ce qui m'y arrivera. Seulement, de ville en ville, le Saint-Esprit m'avertit que des liens et des tribulations m'attendent. Mais je ne fais aucun cas de ma vie, comme si elle m'était précieuse, pourvu que j'accomplisse ma course avec joie, et le ministère que j'ai reçu du Seigneur Jésus, d'annoncer la bonne nouvelle de la grâce de Dieu. »"
-    },
-    {
-     "verset": "Actes 20:22-24"
-    },
-    {
-     "texte": "Paul ne dit pas que sa vie ne vaut rien. Il dit qu'il ne la tient pas pour précieuse au point de désobéir. Il y a quelque chose de plus important pour lui : achever sa course, faire ce que Dieu lui a confié. Il veut finir fidèlement, comme un coureur qui garde ses forces pour la fin de la course."
-    },
-    {
-     "texte": "Beaucoup de personnes commencent bien et finissent mal. Elles s'arrêtent à mi-chemin, elles se découragent. Paul veut finir. Cela nous encourage : ce qui compte n'est pas de commencer parfaitement, mais de continuer, jusqu'au bout, avec l'aide de Dieu."
-    },
-    {
-     "sous_titre": "À la fin de sa vie"
-    },
-    {
-     "texte": "Quelques années plus tard, Paul écrit à Timothée : « J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi. Désormais la couronne de justice m'est réservée ; le Seigneur, le juste juge, me la donnera dans ce jour-là, non seulement à moi, mais encore à tous ceux qui auront aimé son avènement. » Il regarde sa vie, et il est en paix. Il n'a pas été parfait, mais il est resté fidèle."
-    },
-    {
-     "verset": "2 Timothée 4:7-8"
-    },
-    {
-     "texte": "Voilà la fin que nous souhaitons : pouvoir dire, à la fin de nos jours, « j'ai gardé la foi ». Pour cela, il faut commencer à vivre ainsi dès maintenant."
-    }
-   ]
-  },
-  {
-   "numero": "8",
-   "titre": "Un sacrifice vivant, au travail et à la maison",
+   "titre": "Chaque jour, un peu d'eau",
    "references": [
     "Romains 12:1"
    ],
    "blocs": [
     {
-     "sous_titre": "S'offrir chaque jour"
+     "texte": "Verser sa vie, cela fait penser aux martyrs. Mais presque toujours, on la verse par petites gorgées."
     },
     {
-     "texte": "Paul demande : « Je vous exhorte donc, frères, par les compassions de Dieu, à offrir vos corps comme un sacrifice vivant, saint, agréable à Dieu, ce qui sera de votre part un culte raisonnable. » Dans l'Ancien Testament, un sacrifice mourait sur l'autel. Ici, le sacrifice est vivant. Nous nous offrons à Dieu, non pas pour mourir, mais pour vivre pour lui, chaque jour."
+     "texte": "Une mère se lève la nuit pour un enfant qui a de la fièvre. Un homme refuse un pot-de-vin, et il rentre à pied. Une grand-mère raconte Jésus à ses petits-enfants, pendant qu'elle trie le riz. Personne ne filme. Dieu, lui, regarde."
     },
     {
-     "verset": "Romains 12:1"
+     "verset": "Rm 12:1"
     },
     {
-     "texte": "Cela veut dire que tout peut devenir un culte rendu à Dieu : le travail, la famille, les loisirs, les études. Le cultivateur qui travaille honnêtement dans son champ sert Dieu. La mère qui élève ses enfants dans la crainte du Seigneur sert Dieu. L'étudiant qui étudie sérieusement et refuse de tricher sert Dieu. Le commerçant qui ne trompe pas ses clients sert Dieu. Tous ne sont pas missionnaires partis loin, mais tous peuvent être missionnaires là où ils sont."
+     "texte": "Un sacrifice vivant. On ne meurt pas une fois pour toutes. On se donne chaque matin, avec son corps, avec ses mains, avec son agenda."
     },
     {
-     "texte": "Tu conduis peut-être un taxi-moto. Sois honnête avec chaque client. Demande le juste prix. Prie le matin pour ceux que tu vas transporter. Si on te demande pourquoi tu es différent, réponds : « Jésus m'a changé. » Ainsi, ta vie est une mission, même dans ton quartier."
-    },
-    {
-     "texte": "Dans l'église, cela veut dire aussi servir : nettoyer la salle, accueillir les visiteurs, chanter, enseigner les enfants. Chaque service rendu avec amour est une offrande. Rien n'est petit quand on le fait pour Dieu."
+     "texte": "Attention, cependant. Se donner ne veut pas dire se détruire. Jésus dormait dans la barque, et il invitait ses amis à se reposer (Marc 6:31). Et si quelqu'un chez toi te frappe, rester sous les coups n'est pas ce sacrifice-là. Mets-toi à l'abri, et parles-en."
     }
-   ]
+   ],
+   "image": "/assets/vie-chretienne/entraide-don.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "Le parfum et le comptable",
+   "references": [
+    "Marc 14:8"
+   ],
+   "blocs": [
+    {
+     "texte": "Dans une maison de Béthanie, une femme verse un parfum très cher sur Jésus. Il valait presque une année de salaire. On murmure autour de la table. Quel gaspillage !"
+    },
+    {
+     "texte": "Le mot revient toujours. On l'a dit pour l'eau de Bethléhem. On l'a dit pour ce parfum. On l'a dit pour Studd. On le dira peut-être pour toi : avec tes diplômes, tu vas faire cela ?"
+    },
+    {
+     "texte": "Jésus répond."
+    },
+    {
+     "verset": "Mc 14:8"
+    },
+    {
+     "texte": "« Elle a fait ce qu'elle a pu. » Il ne lui demande pas ce qu'elle n'a pas. Il dit même que l'on parlera d'elle dans le monde entier. Tu es en train de l'accomplir, en lisant ces lignes."
+    },
+    {
+     "texte": "Rien de ce que l'on verse sur Jésus n'est perdu."
+    }
+   ],
+   "image": "/assets/vie-chretienne/femme-en-priere.webp"
   },
   {
    "numero": "9",
-   "titre": "Le serviteur fidèle",
+   "titre": "La dernière ligne droite",
    "references": [
-    "Matthieu 25:21",
-    "1 Corinthiens 15:58"
+    "Actes 20:24"
    ],
    "blocs": [
     {
-     "sous_titre": "Entre dans la joie de ton maître"
+     "texte": "Paul savait ce qui l'attendait à Jérusalem : la prison et la souffrance. Voici ce qu'il a dit à ses amis, sur une plage, avant de les quitter."
     },
     {
-     "texte": "Jésus raconte l'histoire de serviteurs à qui leur maître a confié de l'argent avant de partir en voyage. À son retour, il félicite celui qui a bien travaillé : « C'est bien, bon et fidèle serviteur ; tu as été fidèle en peu de chose, je te confierai beaucoup ; entre dans la joie de ton maître. »"
+     "verset": "Ac 20:24"
     },
     {
-     "verset": "Matthieu 25:21"
+     "texte": "Il ne dit pas : ma vie ne vaut rien. Il aime la vie. Il dit : il y a plus précieux que la garder, c'est l'accomplir. Terminer la course, et avec joie."
     },
     {
-     "texte": "Dieu ne demande pas que nous soyons célèbres. Il demande que nous soyons fidèles. Fidèle dans le peu : une petite prière, un petit service, un petit don, une petite parole. Ce que nous faisons dans le secret, quand personne ne nous regarde, est vu de lui."
+     "texte": "Quelques années plus tard, dans une cellule froide, il écrit sa dernière lettre. « J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi » (2 Timothée 4:7). Il n'a presque plus rien. Un manteau, resté chez un ami. Quelques livres. Et aucun regret."
     },
     {
-     "sous_titre": "Votre travail n'est pas vain"
-    },
-    {
-     "texte": "Paul termine le grand chapitre de la résurrection par ces mots : « Ainsi, mes frères bien-aimés, soyez fermes, inébranlables, travaillant de mieux en mieux à l'œuvre du Seigneur, sachant que votre travail ne sera pas vain dans le Seigneur. » Ce verset est une consolation. Ce qui est fait pour le Seigneur n'est jamais perdu. Peut-être que tu ne vois pas encore de fruit. Mais Dieu, lui, garde tout."
-    },
-    {
-     "verset": "1 Corinthiens 15:58"
+     "texte": "Tu as soixante ans, et tu te dis : c'est trop tard ? La course se gagne à l'arrivée. Moïse a commencé à quatre-vingts ans."
     }
-   ]
+   ],
+   "image": "/assets/paysages/sentier-de-montagne.webp"
   },
   {
    "numero": "10",
-   "titre": "Une décision, ici et maintenant",
+   "titre": "Ma semaine, ma coupe",
    "references": [
-    "Psaume 90:12"
+    "Éphésiens 5:15-16"
    ],
    "blocs": [
     {
-     "sous_titre": "Je suis trop jeune, je suis trop vieux"
+     "texte": "Soyons concrets. Prends ta semaine passée. Dessine sept carrés sur une feuille, et écris dans chacun où est parti ton temps : le travail, le sommeil, les enfants, le téléphone, le service, la prière."
     },
     {
-     "texte": "Certains disent : « Il est trop tôt pour réfléchir à ce que je ferai de ma vie. » D'autres disent : « Il est trop tard, j'ai déjà perdu mon temps. » Ni l'un ni l'autre n'est vrai. Si tu es jeune, tu as devant toi beaucoup d'années à offrir à Dieu : c'est une chance. Si tu es plus âgé, il te reste encore des jours, et Dieu peut les utiliser. Beaucoup de gens, à tout âge, ont donné leur vie à Dieu et l'ont vue porter du fruit."
+     "texte": "Ne te juge pas. Regarde seulement."
     },
     {
-     "texte": "Une autre objection : « Je n'ai pas d'argent, donc je ne peux rien faire. » Offrir sa vie ne demande pas d'argent. Cela demande un cœur. Une autre : « Je ne suis pas assez instruit. » Dieu a souvent choisi des gens simples. Une autre : « C'est trop dangereux. » Dieu ne promet pas la facilité, mais il promet sa présence."
+     "sous_titre": "Trois questions"
     },
     {
-     "sous_titre": "Une phrase personnelle, une décision"
+     "texte": "Qu'est-ce qui, dans cette semaine, restera encore dans mille ans ? Qu'est-ce que je pourrais enlever sans que personne n'en souffre ? Et avec ces deux heures retrouvées, qui pourrais-je servir ?"
     },
     {
-     "texte": "Voici ce que je te propose. Écris une phrase personnelle, avec tes mots, comme : « Seigneur, je te donne ma vie. Je veux la vivre pour toi dans mon travail, ma famille et mon église. » Puis écris une décision précise pour cette semaine : prier chaque jour dix minutes, pardonner à une personne, parler de Jésus à un voisin, donner un petit montant pour la mission, offrir une heure de service dans l'église. Une décision petite et vraie vaut mieux qu'un grand projet oublié."
+     "texte": "Écris une réponse courte, et fixe un jour. Deux heures par semaine, cela fait cent heures en un an. On peut apprendre à lire à quelqu'un, en cent heures. On peut l'accompagner dans tout un Évangile."
     },
     {
-     "texte": "Si tu peux, prie avec une personne de confiance : ton pasteur, ton accompagnateur, un frère mûr. Dis simplement à Dieu que tu lui remets ta vie. Demande-lui de t'apprendre à bien compter tes jours. Il t'entendra."
-    },
-    {
-     "verset": "Psaume 90:12"
+     "verset": "Ép 5:15-16"
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/reveil.webp"
   },
   {
    "numero": "11",
-   "titre": "Ce que nous retenons",
-   "references": [],
+   "titre": "L'eau sur la terre",
+   "references": [
+    "2 Corinthiens 5:15"
+   ],
    "blocs": [
     {
-     "texte": "Nous n'avons qu'une seule vie. Ce qui est visible passe : l'argent, le confort, l'apparence. Ce qui est invisible demeure : les âmes, la vie avec Dieu, ce qui est fait pour Christ. Offrons notre vie à Dieu. Ce que nous faisons pour lui dure éternellement. Cela donne un grand sens à nos journées, même les plus ordinaires."
+     "texte": "David penche la coupe. L'eau coule sur le sable, et le sable la boit. En un instant, il ne reste qu'une tache sombre. Les trois hommes regardent, encore essoufflés."
     },
     {
-     "verset": "2 Corinthiens 4:17-18"
+     "texte": "Je ne crois pas qu'ils aient été vexés. Leur chef venait de dire que leur geste était trop grand pour lui."
+    },
+    {
+     "texte": "Mille ans plus tard, un fils de David est né à Bethléhem, dans la même petite ville. Lui n'a pas gardé sa vie non plus. Il a traversé le camp ennemi pour venir nous chercher. Et sur une colline, il l'a versée jusqu'au bout."
+    },
+    {
+     "verset": "2 Co 5:15"
+    },
+    {
+     "texte": "Tu n'as pas à payer ta dette. Elle est payée. Tu as seulement une coupe entre les mains, et un matin devant toi."
+    },
+    {
+     "texte": "Une seule vie. Verse-la bien."
     }
-   ]
+   ],
+   "image": "/assets/jesus/jesus-assis-coucher-de-soleil.webp"
   }
  ],
  "sujets": [
@@ -371,121 +314,65 @@
  ],
  "questions": [
   {
-   "question": "Que demande Moïse à Dieu dans Psaume 90:12 ?",
+   "question": "Pourquoi David ne boit-il pas l'eau ?",
    "choix": [
-    "De vivre toujours",
-    "De nous enseigner à bien compter nos jours, afin d'avoir un cœur sage",
-    "D'avoir plus de richesses"
+    "Elle était sale",
+    "Elle valait la vie de trois hommes",
+    "Il n'avait plus soif"
    ],
    "reponse": 1,
-   "explication": "(Psaume 90:12)",
+   "explication": "« Boirais-je le sang de ces hommes ? » Il la verse devant l'Éternel (2 Samuel 23:16-17).",
    "section": "1"
   },
   {
-   "question": "Que pouvons-nous emporter à notre mort selon 1 Timothée 6:7 ?",
+   "question": "À quoi Jacques compare-t-il la vie ?",
    "choix": [
-    "Nos richesses",
-    "Rien",
-    "Nos maisons"
+    "À une vapeur",
+    "À un rocher",
+    "À un fleuve"
    ],
-   "reponse": 1,
-   "explication": "(1 Timothée 6:7)",
+   "reponse": 0,
+   "explication": "« Vous êtes une vapeur qui paraît pour un peu de temps » (Jacques 4:14).",
    "section": "2"
   },
   {
-   "question": "Pourquoi Dieu appelle-t-il « insensé » l'homme riche de la parabole de Luc 12 ?",
+   "question": "Dieu demande-t-il à tout le monde de donner tout son argent ?",
    "choix": [
-    "Parce qu'il travaillait",
-    "Parce qu'il amassait pour lui-même et n'était pas riche pour Dieu",
-    "Parce qu'il était pauvre"
+    "Oui, toujours",
+    "Non, l'argent ne le concerne pas",
+    "Non, mais il demande à qui j'appartiens"
    ],
-   "reponse": 1,
-   "explication": "(Luc 12:20-21)",
-   "section": "2"
-  },
-  {
-   "question": "Où Jésus nous dit-il d'amasser des trésors ?",
-   "choix": [
-    "Sur la terre",
-    "Dans le ciel",
-    "Dans une banque"
-   ],
-   "reponse": 1,
-   "explication": "(Matthieu 6:19-20)",
-   "section": "3"
-  },
-  {
-   "question": "Que dit 2 Corinthiens 4:18 sur les choses visibles et invisibles ?",
-   "choix": [
-    "Les visibles sont passagères, les invisibles sont éternelles",
-    "Les visibles sont éternelles",
-    "Aucune ne compte"
-   ],
-   "reponse": 0,
-   "explication": "(2 Corinthiens 4:18)",
-   "section": "4"
-  },
-  {
-   "question": "Comment Paul regarde-t-il tout ce qu'il avait en comparaison de connaître Christ ?",
-   "choix": [
-    "Comme une perte",
-    "Comme son plus grand trésor",
-    "Comme sans importance"
-   ],
-   "reponse": 0,
-   "explication": "(Philippiens 3:7-8)",
+   "reponse": 2,
+   "explication": "Zachée a donné la moitié, et Jésus s'est réjoui.",
    "section": "5"
   },
   {
-   "question": "Que dit Jésus de celui qui perd sa vie à cause de lui ?",
+   "question": "Qu'est-ce qu'un sacrifice vivant ?",
    "choix": [
-    "Il la perdra pour toujours",
-    "Il la sauvera",
-    "Il n'aura rien"
+    "Mourir une fois pour toutes",
+    "Me donner à Dieu chaque jour",
+    "Me laisser frapper sans rien dire"
    ],
    "reponse": 1,
-   "explication": "(Luc 9:24)",
-   "section": "6"
-  },
-  {
-   "question": "Que veut Paul avant tout, selon Actes 20:24 ?",
-   "choix": [
-    "Garder sa vie à tout prix",
-    "Achever sa course et le ministère reçu du Seigneur",
-    "Devenir riche"
-   ],
-   "reponse": 1,
-   "explication": "(Actes 20:24)",
+   "explication": "Avec mon corps, mes mains et mon agenda (Romains 12:1).",
    "section": "7"
   },
   {
-   "question": "Comment peut-on s'offrir à Dieu dans sa vie de tous les jours ?",
+   "question": "Que dit Jésus de la femme au parfum ?",
    "choix": [
-    "Seulement en partant à l'étranger",
-    "Dans son travail, sa famille, sa communauté, comme sacrifice vivant",
-    "On ne peut pas"
-   ],
-   "reponse": 1,
-   "explication": "(Romains 12:1)",
-   "section": "8"
-  },
-  {
-   "question": "Que dit Matthieu 25:21 au serviteur fidèle ?",
-   "choix": [
-    "Entre dans la joie de ton maître",
-    "Tu n'as rien fait",
-    "Va-t'en"
+    "« Elle a fait ce qu'elle a pu »",
+    "« Quel gaspillage »",
+    "« Elle aurait dû attendre »"
    ],
    "reponse": 0,
-   "explication": "(Matthieu 25:21)",
-   "section": "9"
+   "explication": "Il ne demande pas ce que l'on n'a pas (Marc 14:8).",
+   "section": "8"
   }
  ],
  "devoir": [
-  "Lis lentement Psaume 90, puis Matthieu 6:19-21, et note ce que Dieu te dit sur ta manière de vivre.",
-  "Écris deux listes : ce qui est visible et passe dans ma vie, ce qui est invisible et dure. Regarde où va ton temps.",
-  "Écris une phrase personnelle pour offrir ta vie à Dieu, et une décision précise pour cette semaine. Prie avec une personne de confiance.",
-  "Apprends par cœur 2 Corinthiens 4:17-18."
+  "Lis 2 Samuel 23:13-17 et 2 Corinthiens 4:16-18.",
+  "Dessine ta semaine en sept carrés, et réponds aux trois questions de la leçon.",
+  "Réserve deux heures cette semaine pour servir quelqu'un."
  ],
  "prieres_liees": [],
  "source": "Parcours inspiré de « La Nouvelle Vie en Christ » (Mark Robinson, Camino Global), manuel gratuit : les thèmes, le plan et les passages bibliques sont repris ; les questions, les explications, les enseignements et les guides de l'encadreur sont rédigés par Yeshaya.",
