@@ -13,7 +13,7 @@ import { plan, bilan, etapesDuJour, joursManques, grouper, lienLecture } from '.
 import { versionActive, PAR_ID } from '../../bible/versions.js';
 import { reglages } from '../../donnees/reglages.js';
 import { SUJETS } from '../../donnees/contenu.js';
-import { ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
+import { ficheDuJour, ficheAujourdhui, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
 
 const Titre = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte} ›</a>}</div>;
 const Ligne = ({ lien, image, titre, texte, children }) => (
@@ -72,7 +72,7 @@ function MonPlan() {
 function MaMeditation() {
   useSignal(ficheDuJour);
   const f = ficheAujourdhui();
-  return <Ligne lien="#/bible/meditation" image="f-meditation" titre="Méditation du jour" texte={aLecon(f) ? `${f.passage} · ${f.lecon.titre}` : 'Un verset, quelques mots pour le comprendre, une prière'} />;
+  return <Ligne lien="#/bible/meditation" image="f-meditation" titre="Méditation du jour" texte={aLecon(f) ? `${passageMedite(f).join(' ; ')} · ${f.lecon.titre}` : 'Un verset, quelques mots pour le comprendre, une prière'} />;
 }
 
 const SIX_SUJETS = ['paix', 'peur', 'pardon', 'maladie', 'famille', 'esperance'];

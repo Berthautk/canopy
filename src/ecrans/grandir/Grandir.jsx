@@ -7,7 +7,7 @@ import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
 import { BanniereNiveaux, leconJesus } from '../Accueil.jsx';
 import { ouEnEsTu } from '../../donnees/ouEnEsTu.js';
 import { repriseLecture } from '../../composants/Lecteur.jsx';
-import { ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
+import { ficheDuJour, ficheAujourdhui, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
 import { enseignementDuJour } from '../../donnees/contenu.js';
 import { nomAuteur, ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, NOMS_NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, DJ_FONDUS } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
@@ -200,7 +200,7 @@ function AujourdhuiEns() {
     <section class="pj-bloc">
       <div class="mq-equipe__entete"><h2 class="mq-titre">Aujourd'hui</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées ›</a>}</div>
       <a class="mq-ligne" href={l ? '#/priere/lecon/' + f.jour : '#/grandir/lecons-du-jour'}><Vignette image="f-lecon" />
-        <span><b>{l ? 'Leçon du jour' : 'Leçons du jour'}</b><small>{l ? `${f.passage} · ${f.lecon.titre}` : 'Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter'}</small></span><Icone nom="chevron" taille={20} /></a>
+        <span><b>{l ? 'Leçon du jour' : 'Leçons du jour'}</b><small>{l ? `${passageMedite(f).join(' ; ')} · ${f.lecon.titre}` : 'Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter'}</small></span><Icone nom="chevron" taille={20} /></a>
       <a class="mq-ligne" href="#/grandir/tous"><Vignette image="f-livres" />
         <span><b>Tous les enseignements</b><small>Les {ENSEIGNEMENTS.length}, par thème ou par auteur</small></span><Icone nom="chevron" taille={20} /></a>
     </section>

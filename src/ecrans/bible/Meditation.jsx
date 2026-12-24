@@ -158,9 +158,9 @@ function MeditationPaul({ f }) {
   const d = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const date = d.charAt(0).toUpperCase() + d.slice(1);
   const blocs = [
-    [{ texte: 'Méditation du jour\n' + titre + '.' }, ...passages.map((r) => ({ reference: r }))],
+    [{ texte: 'Méditation du jour\n' + titre }, ...passages.map((r) => ({ reference: r }))],
     [{ texte: QUESTIONS[q] }],
-    [{ texte: 'La leçon du jour\n' + titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: texteLecon(t) })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])],
+    [{ texte: 'La leçon du jour\n' + titre }, ...f.lecon.paragraphes.map((t) => ({ texte: texteLecon(t) })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])],
     [{ texte: 'Le verset à mémoriser.' }],
   ][etape];
   return (

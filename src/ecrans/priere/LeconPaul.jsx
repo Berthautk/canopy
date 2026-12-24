@@ -26,7 +26,7 @@ export function LeconPaul({ n }) {
       <a class="bouton bouton--contour" href="#/grandir">Voir les enseignements</a></div>);
   const passages = passageMedite(f);
   const aujourdhui = f.jour === (numeroDuJour() || 1);
-  const blocs = [{ texte: f.lecon.titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: texteLecon(t) })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])];
+  const blocs = [{ texte: f.lecon.titre }, ...f.lecon.paragraphes.map((t) => ({ texte: texteLecon(t) })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])];
   return (
     <div class="page meditation">
       <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={f.lecon.titre} sous={'Ma leçon · ' + dateLongue(f.jour)} retour="accueil" />
@@ -71,7 +71,7 @@ export function LeconsDuJour() {
         : <div class="liste" style="margin-top:12px">{jours.map((f) => (
           <a class="carte ligne" href={'#/priere/lecon/' + f.jour}>
             <span class="ligne__icone"><Icone nom="ampoule" /></span>
-            <span class="ligne__corps"><span class="pastille pastille--mini">{dateLongue(f.jour)} · {f.passage}</span>
+            <span class="ligne__corps"><span class="pastille pastille--mini">{dateLongue(f.jour)} · {passageMedite(f).join(' ; ')}</span>
               <span class="ligne__titre" style="display:block">{f.lecon.titre}</span></span>
             <Icone nom="chevron" taille={20} />
           </a>))}</div>}
