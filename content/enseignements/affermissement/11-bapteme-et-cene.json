@@ -8,18 +8,18 @@
  "decision": "Je parle à un responsable de mon église de mon baptême, ou je prends la sainte cène avec respect et reconnaissance.",
  "image": "/assets/eglise/bapteme-en-bassin.webp",
  "verset_de_base": "Mt 28:19",
- "lecture_minutes": 22,
+ "lecture_minutes": 28,
  "objectifs": [
   "Comprendre que Jésus a demandé à ses disciples d'être baptisés.",
   "Savoir ce que signifie le baptême et ce qu'il ne fait pas.",
   "Comprendre le sens de la sainte cène.",
   "Apprendre à s'examiner avant de prendre la cène."
  ],
- "introduction": "Devant Israël, il y a la mer. Derrière, il y a l'armée de Pharaon. Alors Dieu ouvre un chemin dans l'eau. Des siècles plus tard, un soir, dans un village appelé Emmaüs, deux hommes tristes sont assis à table. Un inconnu prend le pain et le rompt. Leurs yeux s'ouvrent : c'est Jésus !\n\nLa mer et la table nous parlent de deux gestes que Jésus a laissés à son Église : le baptême et la sainte cène. Le baptême se vit une fois, au début de la vie chrétienne. La cène se vit souvent, tout au long du chemin. Ces gestes ne nous sauvent pas. Ils nous montrent ce que Jésus a fait pour nous.",
+ "introduction": "Devant Israël, il y a la mer. Derrière, il y a l'armée de Pharaon, avec ses chars. Personne ne peut avancer, et personne ne peut reculer. Alors Dieu ouvre un chemin dans l'eau, et tout un peuple d'esclaves passe à pied sec.\n\nDes siècles plus tard, un soir, dans un village appelé Emmaüs, deux hommes tristes sont assis à table. Un voyageur est entré avec eux. Il prend le pain, il remercie Dieu, il le rompt. Et leurs yeux s'ouvrent : c'est Jésus !\n\nUne mer, une table. Jésus a laissé à son Église deux gestes qui leur ressemblent : le baptême et la sainte cène. Le baptême se vit une fois, au début du chemin. La cène se vit souvent, tout au long de la route. Aucun des deux ne nous sauve : c'est Jésus qui sauve. Mais ils nous permettent de voir, de toucher et même de goûter ce qu'il a fait.\n\nNous regarderons d'abord l'ordre de Jésus et le sens de ces deux gestes. Nous répondrons aux questions que l'on pose souvent. Puis nous retournerons au bord de la mer, nous entrerons chez un homme de Corinthe qui a tout risqué, et nous nous assiérons à la table d'Emmaüs. À la fin, nous apprendrons à venir à la table du Seigneur.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Un ordre de Jésus",
+   "titre": "Le dernier ordre avant le départ : pourquoi être baptisé",
    "references": [
     "Matthieu 28:19",
     "Matthieu 3:15",
@@ -28,37 +28,55 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Jésus l'a demandé"
+     "sous_titre": "Il l'a demandé"
     },
     {
-     "texte": "Avant de monter au ciel, Jésus a demandé à ses disciples de faire d'autres disciples, et de les baptiser. Le baptême n'est donc pas une idée des hommes. C'est un ordre du Seigneur."
+     "texte": "Quand un père part en voyage, on se souvient de ses dernières paroles. Jésus est ressuscité, il va remonter au ciel, et il réunit ses disciples sur une montagne :"
     },
     {
      "verset": "Mt 28:19"
     },
     {
-     "texte": "Jésus lui-même s'est fait baptiser par Jean. Il n'avait pourtant aucun péché. Il voulait obéir au Père en tout. Il nous montre ainsi le chemin."
+     "texte": "Le baptême n'est donc pas une coutume inventée par une église. C'est un ordre du Seigneur. On ne se demande pas : « Est-ce que j'en ai envie ? » On se demande : « Est-ce que je veux lui obéir ? »"
+    },
+    {
+     "sous_titre": "Il l'a vécu"
+    },
+    {
+     "texte": "Jésus n'a pas seulement donné l'ordre. Il est descendu lui-même dans l'eau du Jourdain. Jean, qui baptisait les gens pour leur repentance, ne voulait pas : que pouvait-on laver chez un homme sans péché ? Jésus lui a répondu :"
     },
     {
      "verset": "Mt 3:15"
     },
     {
-     "sous_titre": "On croit, puis on est baptisé"
+     "texte": "Il a pris place dans la file, au milieu des pécheurs, comme s'il était l'un d'eux. Il montrait déjà ce qu'il ferait sur la croix. Et du ciel, son Père a dit sa joie. Si Jésus est entré dans l'eau pour toi, tu peux bien y entrer pour lui."
     },
     {
-     "texte": "Le jour de la Pentecôte, les gens demandent à Pierre ce qu'ils doivent faire. Pierre leur dit de se repentir et d'être baptisés. Se repentir, c'est changer de direction et revenir à Dieu. Ceux qui croient son message sont baptisés. L'ordre est simple : on entend, on croit, puis on est baptisé."
+     "sous_titre": "D'abord croire, ensuite l'eau"
+    },
+    {
+     "texte": "Dans quel ordre ces choses arrivent-elles ? Regardons le jour de la Pentecôte. Pierre vient de parler de Jésus. Les gens ont le cœur touché, et ils demandent ce qu'ils doivent faire :"
     },
     {
      "verset": "Ac 2:38"
     },
     {
+     "texte": "Se repentir, c'est changer de direction et revenir à Dieu. Luc nous dit alors qui est entré dans l'eau :"
+    },
+    {
      "verset": "Ac 2:41"
+    },
+    {
+     "texte": "« Ceux qui acceptèrent sa parole. » Ils ont entendu, ils ont cru, puis ils ont été baptisés. Dans le Nouveau Testament, l'eau vient comme une réponse. Quelqu'un a dit oui dans son cœur, et il le dit maintenant avec tout son corps."
+    },
+    {
+     "texte": "Mais que dit-il exactement, celui qui descend dans l'eau ?"
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Descendre et remonter",
+   "titre": "Descendre et remonter : ce que dit le baptême",
    "references": [
     "Romains 6:3-4",
     "Galates 3:27",
@@ -66,40 +84,55 @@
    ],
    "blocs": [
     {
-     "sous_titre": "L'ancienne vie est enterrée"
+     "sous_titre": "Un enterrement et une naissance"
     },
     {
-     "texte": "Le mot « baptiser » veut dire plonger dans l'eau. Tu descends dans l'eau : c'est comme un enterrement. Ton ancienne vie est enterrée avec Jésus. Tu remontes : c'est comme une résurrection. Tu commences une vie nouvelle avec lui."
+     "texte": "Le mot « baptiser » veut dire plonger. Paul demande aux chrétiens de Rome s'ils ont bien compris ce qu'ils ont vécu ce jour-là :"
     },
     {
      "verset": "Rm 6:3-4"
     },
     {
-     "sous_titre": "Tout le monde le voit"
+     "texte": "Regarde une personne que l'on baptise. Elle descend, et l'eau se referme sur elle. Pendant un instant, on ne la voit plus. C'est un enterrement : l'ancienne vie est morte avec Jésus. Puis elle remonte, elle respire, l'eau coule de son visage. C'est une résurrection : une vie nouvelle commence avec lui."
     },
     {
-     "texte": "Pense à une alliance au doigt. Elle ne crée pas le mariage. Mais elle montre à tous qu'on est marié. Par le baptême, tu dis devant ta famille et devant l'Église : « J'appartiens à Jésus. »"
+     "texte": "On n'enterre pas quelqu'un pour le faire mourir. On l'enterre parce qu'il est mort. De même, le baptême ne tue pas l'ancienne vie. Il annonce à tout le monde qu'elle est finie."
+    },
+    {
+     "sous_titre": "Un vêtement et une alliance"
     },
     {
      "verset": "Ga 3:27"
     },
     {
+     "texte": "« Vous avez revêtu Christ. » On reconnaît un soldat, une infirmière ou un écolier à leur tenue. Par le baptême, tu portes devant tous les couleurs de Jésus."
+    },
+    {
+     "texte": "Pense aussi à l'anneau des mariés. L'anneau ne crée pas l'amour. Une personne peut le porter sans aimer. Mais que penserais-tu d'un homme qui dirait à sa femme : « Je t'aime, mais je préfère que personne ne sache que nous sommes mariés » ? Le jour de ton baptême, tu dis devant ta famille, tes amis et l'Église : « J'appartiens à Jésus. »"
+    },
+    {
      "sous_titre": "L'eau ne sauve pas"
     },
     {
-     "texte": "L'eau n'enlève pas les péchés. C'est Jésus qui sauve, et nous recevons ce salut par la foi. Le brigand sur la croix a été sauvé sans être baptisé. Mais lui ne pouvait plus l'être. Si tu crois, et si tu peux être baptisé, obéis à Jésus."
+     "texte": "Certains croient que l'eau enlève les péchés. Pierre prend soin de nous expliquer :"
     },
     {
      "verset": "1 P 3:21"
     },
     {
-     "texte": "La leçon « Dans l'eau et dans le feu » répond à d'autres questions sur le baptême."
+     "texte": "Ce n'est donc pas un bain qui nettoie la peau. C'est « l'engagement d'une bonne conscience envers Dieu », et sa force vient de Jésus ressuscité. Le brigand crucifié à côté de lui n'a jamais été baptisé. Jésus lui a pourtant promis le paradis le jour même (Luc 23:43)."
+    },
+    {
+     "texte": "Alors, peut-on s'en passer ? Le brigand avait les mains clouées. Et toi, qu'est-ce qui te retient ? Celui qui a été sauvé par Jésus a envie de lui obéir. Si d'autres questions te viennent, la leçon « Dans l'eau et dans le feu » y répond."
+    },
+    {
+     "texte": "Le premier geste est une porte : on la passe une fois. Le deuxième est une table, et l'on y revient toute sa vie."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Un repas pour ne pas oublier",
+   "titre": "Un repas pour ne pas oublier : ce que dit la cène",
    "references": [
     "1 Corinthiens 11:23-25",
     "1 Corinthiens 11:26",
@@ -107,37 +140,49 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Le dernier repas de Jésus"
+     "sous_titre": "La nuit où tout s'écroule"
     },
     {
-     "texte": "La nuit où il est arrêté, Jésus mange avec ses disciples. Il prend du pain, il remercie Dieu, et il le rompt. Puis il prend la coupe. Il leur demande de refaire ce geste pour se souvenir de lui."
+     "texte": "C'est la fête de la Pâque. Jésus est à table avec ses disciples. Il sait que l'un d'eux vient de le vendre, et que demain il sera mort. À sa place, nous aurions parlé de nous. Lui prend du pain :"
     },
     {
      "verset": "1 Co 11:23-25"
     },
     {
+     "texte": "Lis lentement deux petits mots : « pour vous ». Le pain se déchire, et il dit : voilà ce qui va m'arriver, et c'est pour vous. Il ne leur a pas laissé une statue ni un monument. Il a choisi ce que l'on trouve sur toutes les tables, pour que personne ne soit trop pauvre pour se souvenir de lui."
+    },
+    {
+     "texte": "Pourquoi demander que l'on se souvienne ? Parce qu'il nous connaît. Nous oublions vite. On garde la photo d'un être aimé, non parce qu'on ne l'aime plus, mais parce qu'on veut le revoir."
+    },
+    {
      "sous_titre": "Trois regards"
     },
     {
-     "texte": "Quand nous prenons la cène, nous regardons dans trois directions. Nous regardons en arrière, et nous nous souvenons de la croix. Nous regardons autour de nous, et nous voyons nos frères et nos sœurs. Nous regardons devant nous, car Jésus reviendra."
+     "texte": "Quand tu prends la cène, tu peux regarder dans trois directions. Regarde d'abord derrière toi, vers la croix : c'est là que ta dette a été payée. Regarde ensuite autour de toi, vers tes frères et tes sœurs. Regarde enfin devant toi, car ce repas a une date de fin :"
     },
     {
      "verset": "1 Co 11:26"
     },
     {
+     "texte": "« Jusqu'à ce qu'il vienne. » Chaque fois que nous mangeons ce pain, nous disons : il est mort, il est vivant, il revient."
+    },
+    {
      "sous_titre": "Un seul pain"
     },
     {
-     "texte": "Nous mangeons le même pain. Cela montre que nous sommes un seul corps. On ne peut donc pas prendre la cène, et garder de la haine contre un frère."
+     "verset": "1 Co 10:16-17"
     },
     {
-     "verset": "1 Co 10:16-17"
+     "texte": "Autour de cette table, il y a un directeur et un chauffeur, une vieille dame et un étudiant. Ils mangent du même pain. On ne peut donc pas tendre la main vers la coupe, et garder dans l'autre main une pierre pour son frère."
+    },
+    {
+     "texte": "Tout cela fait naître des questions très concrètes. En voici quatre."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Quatre questions qu'on pose souvent",
+   "titre": "Quatre questions qu'on pose souvent sur le baptême et la cène",
    "references": [
     "Actes 8:36-38",
     "Actes 2:41",
@@ -145,231 +190,297 @@
    ],
    "blocs": [
     {
-     "sous_titre": "J'ai été baptisé bébé. Dois-je être baptisé de nouveau ?"
+     "sous_titre": "J'ai été baptisé bébé. Dois-je l'être de nouveau ?"
     },
     {
-     "texte": "Dans le Nouveau Testament, les gens croient, puis ils sont baptisés. L'homme éthiopien a cru, puis il a demandé : « Qu'est-ce qui empêche que je sois baptisé ? » Beaucoup de chrétiens, baptisés bébés, demandent donc le baptême après leur conversion. Toutes les églises n'ont pas la même pratique. Parles-en avec ton pasteur, la Bible ouverte."
+     "texte": "Un homme d'Éthiopie voyage sur son char. Philippe lui annonce Jésus, et ils passent près d'un point d'eau. L'homme demande : « Qu'est-ce qui empêche que je sois baptisé ? » Écoute la réponse :"
     },
     {
-     "verset": "Ac 8:36-38"
+     "verset": "Ac 8:37-38"
+    },
+    {
+     "texte": "« Si tu crois de tout ton cœur. » C'est ce que nous voyons dans le Nouveau Testament : on croit, puis on est baptisé. C'est pourquoi beaucoup de chrétiens, baptisés quand ils étaient bébés, demandent le baptême après leur conversion. Toutes les églises n'ont pas la même pratique. Ne te moque pas de ce que tes parents ont fait avec amour. Mais parle avec ton pasteur, la Bible ouverte."
     },
     {
      "sous_titre": "Le baptême efface-t-il les péchés tout seul ?"
     },
     {
-     "texte": "Non. C'est Jésus qui pardonne. Si quelqu'un se fait baptiser sans croire et sans se repentir, il est seulement mouillé."
+     "texte": "Non. C'est Jésus qui pardonne. Celui qui entre dans l'eau sans croire et sans se repentir en ressort seulement mouillé."
     },
     {
      "sous_titre": "Puis-je prendre la cène avant d'être baptisé ?"
     },
     {
-     "texte": "Dans les Actes, ceux qui rompaient le pain avaient cru, et ils étaient baptisés. Beaucoup d'églises demandent donc d'être baptisé d'abord. Si tu as cru, n'attends pas trop pour demander le baptême."
-    },
-    {
-     "verset": "Ac 2:41"
+     "texte": "Dans les Actes, ceux qui rompaient le pain avaient cru, et ils étaient baptisés. Beaucoup d'églises demandent donc le baptême d'abord. Respecte la pratique de la tienne. Et si tu as cru, pose-toi plutôt cette question : pourquoi est-ce que j'attends encore ?"
     },
     {
      "sous_titre": "Pourquoi prendre la cène souvent ?"
     },
     {
-     "texte": "Nous oublions vite. La cène nous ramène à la croix. Elle nous pousse à examiner notre vie et à régler nos conflits. Elle nous rappelle aussi que Jésus reviendra."
+     "texte": "Paul écrit : « toutes les fois que vous mangez ce pain ». Il ne donne pas de chiffre, mais il pense à un geste que l'on répète. Une famille ne mange pas ensemble une fois pour toutes. La cène nous ramène à la croix quand notre cœur est parti ailleurs. Elle nous oblige à régler nos disputes. Et elle nous rappelle, les jours sombres, que Jésus revient."
     },
     {
-     "verset": "1 Co 11:26"
+     "texte": "Voilà pour le sens. Entrons maintenant dans les histoires. La première commence au bord de l'eau, et l'on entend déjà le bruit des chars."
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "La mer derrière moi",
+   "titre": "La mer derrière moi : Israël change de maître",
    "references": [
     "Exode 14:26-31",
     "1 Corinthiens 10:1-6"
    ],
    "blocs": [
     {
-     "sous_titre": "Entre la mer et l'armée"
+     "sous_titre": "Pris au piège"
     },
     {
-     "texte": "Israël vient de sortir d'Égypte. Pendant longtemps, il y a été esclave. Mais Pharaon change d'avis. Il poursuit le peuple avec ses chars et ses cavaliers. Devant eux, il y a la mer. Derrière eux, il y a l'armée. Le peuple crie de peur."
+     "texte": "Israël vient de sortir d'Égypte. Il y a été esclave pendant des générations. Le peuple campe devant la mer, avec les enfants et les troupeaux. Et Pharaon a changé d'avis : il veut reprendre ses esclaves. Les Israélites lèvent les yeux et voient l'armée derrière eux. Ils crient, et ils disent même à Moïse qu'ils auraient mieux fait de rester servir les Égyptiens. Moïse leur répond :"
     },
     {
-     "texte": "Dieu dit à Moïse d'étendre sa main sur la mer. Un vent fort souffle toute la nuit. La mer s'ouvre, et Israël passe à pied sec."
+     "verset": "Ex 14:13-14"
     },
     {
-     "sous_titre": "Les eaux se referment"
+     "texte": "« Vous ne les verrez plus jamais. » Quelle promesse, au moment où l'on voit déjà la poussière des chars !"
     },
     {
-     "texte": "L'armée entre à son tour dans la mer. Alors les eaux reviennent. Au matin, l'ancien maître a disparu sous les eaux. Israël est libre."
+     "sous_titre": "La nuit du passage"
     },
     {
-     "verset": "Ex 14:26-31"
+     "texte": "Un vent violent souffle toute la nuit, et la mer se fend. Ils marchent entre deux murs d'eau. L'armée entre derrière eux. Puis, vers le matin, les eaux reviennent :"
     },
     {
-     "sous_titre": "Une image du baptême"
+     "verset": "Ex 14:28-31"
     },
     {
-     "texte": "Paul compare ce passage à un baptême. Avant la mer, Pharaon pouvait encore reprendre Israël. Après la mer, c'était fini. Le baptême dit la même chose : j'ai changé de maître. Le péché n'est plus mon roi. Ce n'est pas l'eau qui a libéré Israël. C'est Dieu."
+     "texte": "Imagine cette première matinée. Des hommes qui avaient reçu des coups toute leur vie regardent la mer, et leur maître ne reviendra pas. Pour la première fois, personne ne leur dira ce qu'ils doivent faire aujourd'hui."
     },
     {
-     "verset": "1 Co 10:1-6"
+     "sous_titre": "« Baptisés dans la mer »"
+    },
+    {
+     "texte": "Paul relit cette histoire, et il emploie un mot étonnant :"
+    },
+    {
+     "verset": "1 Co 10:1-2"
+    },
+    {
+     "texte": "Avant la mer, Pharaon pouvait encore les reprendre. Après la mer, c'était fini. Voilà ce que proclame ton baptême : le péché n'est plus ton roi, et l'eau s'est refermée derrière toi. Le jour où l'ancien maître t'appelle, tu peux lui répondre : « La mer est entre nous. »"
+    },
+    {
+     "texte": "Mais regarde bien qui les a sauvés. Ce n'est pas l'eau, car la même eau a noyé l'armée. C'est Dieu. Ils avaient d'ailleurs déjà quitté l'Égypte, protégés par le sang de l'agneau. La mer a rendu visible, devant tous, leur nouvelle liberté."
     },
     {
      "sous_titre": "Ne retourne pas en Égypte"
     },
     {
-     "texte": "Paul donne aussi un avertissement. Tous avaient traversé la mer. Mais beaucoup ont ensuite adoré une idole et regretté l'Égypte. Le baptême n'est pas la fin du voyage. C'est le début d'une marche avec Dieu."
+     "texte": "Paul raconte cela à des chrétiens trop sûrs d'eux, et il ajoute un avertissement :"
+    },
+    {
+     "verset": "1 Co 10:5"
+    },
+    {
+     "texte": "Tous avaient traversé la mer. Beaucoup ont ensuite regretté les marmites de l'Égypte et dansé devant un veau d'or. Le baptême n'est pas la fin du voyage. C'est le premier matin d'une longue marche avec Dieu."
+    },
+    {
+     "texte": "Quitter un maître peut coûter cher. Un homme respecté l'a appris, à Corinthe, devant toute sa ville."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "Le chef de la synagogue change de maître",
+   "titre": "Le chef de la synagogue change de maître : Crispus",
    "references": [
     "Actes 18:4-8",
     "1 Corinthiens 1:14-17"
    ],
    "blocs": [
     {
-     "sous_titre": "Un homme respecté"
+     "sous_titre": "Une porte à côté"
     },
     {
-     "texte": "Paul est à Corinthe. Il parle de Jésus dans la synagogue, la maison de prière des Juifs. Certains l'insultent. Alors il va enseigner dans la maison d'à côté, chez un homme appelé Justus. Et le chef de la synagogue, Crispus, croit au Seigneur avec toute sa famille."
+     "texte": "Paul parle de Jésus dans la synagogue de Corinthe, la maison de prière des Juifs. Certains l'insultent. Alors il secoue ses vêtements et s'en va. Il ne va pas loin : il s'installe chez un nommé Justus, dont la maison touche le mur de la synagogue ! Puis Luc écrit cette phrase :"
     },
     {
-     "verset": "Ac 18:4-8"
+     "verset": "Ac 18:8"
     },
     {
-     "sous_titre": "Ce que cela lui a coûté"
+     "texte": "Le chef lui-même ! C'était lui qui dirigeait les réunions. Tout le monde le connaissait. Et voilà qu'il passe d'une porte à l'autre, sous les yeux de tous."
     },
     {
-     "texte": "Crispus était un homme important. En suivant Jésus, il a probablement perdu sa place et des amis. Un peu plus tard, la Bible parle d'un autre chef de la synagogue, Sosthène. Mais Crispus a choisi son nouveau maître devant toute la ville."
+     "sous_titre": "Le prix d'un mur traversé"
     },
     {
-     "sous_titre": "Toute sa maison"
+     "texte": "La Bible ne nous raconte pas ce que cela lui a coûté. Mais quelques versets plus loin, le chef de la synagogue s'appelle Sosthène. Crispus avait sans doute perdu sa place. Imagine aussi les amis qui ne saluent plus, et les repas de famille où l'on se tait."
     },
     {
-     "texte": "La foi de Crispus n'est pas restée cachée. Toute sa famille a cru. Quand un père ou une mère suit Jésus sincèrement, cela touche toute la maison."
+     "texte": "Il y a peut-être un mur comme celui-là dans ta vie. Tu crois en Jésus depuis des mois, mais tu te dis : « Si je me fais baptiser, mon père le saura. » Dieu connaît ton danger, et il n'est pas interdit d'agir avec prudence et de demander conseil. Mais demande-toi honnêtement si c'est la prudence qui te retient, ou la peur de ce que l'on dira."
     },
     {
-     "sous_titre": "Baptisé au nom de Jésus"
+     "sous_titre": "Toute une maison"
     },
     {
-     "texte": "Paul a baptisé Crispus. Mais il ne s'en vante pas. Il ne veut pas que les gens disent : « Nous avons été baptisés au nom de Paul. » On n'est pas baptisé au nom d'un pasteur ou d'une église. On est baptisé au nom du Seigneur. La main de celui qui baptise compte peu. Ce qui compte, c'est celui à qui tu appartiens."
+     "texte": "Crispus n'a pas cru tout seul. « Avec toute sa famille », écrit Luc. Des enfants avaient vu leur père diriger la prière. Ils l'ont vu ensuite se mettre à genoux devant Jésus. Un père ou une mère qui change vraiment prêche tous les jours, sans ouvrir la bouche."
     },
     {
-     "verset": "1 Co 1:14-17"
+     "sous_titre": "Baptisé par qui ?"
+    },
+    {
+     "texte": "C'est Paul qui a baptisé Crispus. Quel souvenir ! On aurait pu en faire un honneur : « Moi, c'est l'apôtre qui m'a baptisé. » Paul coupe court à cette fierté :"
+    },
+    {
+     "verset": "1 Co 1:14-15"
+    },
+    {
+     "texte": "Peu importe la main qui te plonge dans l'eau. On n'est pas baptisé au nom d'un pasteur, ni au nom d'une église. On est baptisé au nom du Seigneur. La question n'est pas : « Qui t'a baptisé ? » Elle est : « À qui appartiens-tu ? »"
+    },
+    {
+     "texte": "Crispus savait à qui il appartenait. Mais il y a des jours où même celui qui appartient à Jésus ne le voit plus. Suivons deux hommes sur une route."
     }
    ]
   },
   {
    "numero": "7",
-   "titre": "Emmaüs : leurs yeux s'ouvrent",
+   "titre": "Emmaüs : leurs yeux s'ouvrent devant le pain",
    "references": [
     "Luc 24:13-21",
     "Luc 24:28-35"
    ],
    "blocs": [
     {
-     "sous_titre": "Deux hommes tristes"
+     "sous_titre": "« Nous espérions »"
     },
     {
-     "texte": "Le jour de la résurrection, deux disciples marchent vers le village d'Emmaüs. Ils sont tristes, car Jésus est mort. Un homme les rejoint sur la route. C'est Jésus, mais ils ne le reconnaissent pas. Ils lui disent : « Nous espérions. » Leur espérance est derrière eux."
+     "texte": "C'est le dimanche de la résurrection, et ils ne le savent pas encore. Deux disciples quittent Jérusalem, le visage triste. Un homme les rejoint et leur demande de quoi ils parlent. C'est Jésus. Mais ils ne le reconnaissent pas, et ils lui racontent sa propre mort ! Au milieu de leur récit, il y a cette phrase :"
     },
     {
-     "verset": "Lc 24:13-21"
+     "verset": "Lc 24:21"
     },
     {
-     "sous_titre": "Le pain rompu"
+     "texte": "« Nous espérions. » Y a-t-il des mots plus tristes ? Ils aiment encore Jésus, mais ils en parlent au passé. Tu connais peut-être cela : « Autrefois, je priais avec joie. »"
     },
     {
-     "texte": "En chemin, Jésus leur explique les Écritures. Le soir arrive. Ils lui demandent de rester avec eux. À table, il prend le pain, il remercie Dieu, il le rompt, et il le leur donne. Alors leurs yeux s'ouvrent, et ils le reconnaissent. Puis il disparaît."
+     "sous_titre": "Un cœur qui se réchauffe"
     },
     {
-     "verset": "Lc 24:28-35"
+     "texte": "Il marche avec eux, et il leur explique toutes les Écritures. Le soir tombe. Arrivé au village, il fait mine d'aller plus loin. Il ne s'impose pas. Alors ils le pressent :"
     },
     {
-     "sous_titre": "Un cœur qui brûle"
+     "verset": "Lc 24:29-31"
     },
     {
-     "texte": "Les deux hommes se souviennent de ses paroles sur la route. Ils disent que leur cœur brûlait. Ils se lèvent aussitôt, et ils retournent à Jérusalem pour le raconter."
+     "texte": "Ce n'était pas la cène de l'Église, c'était un repas du soir. Mais les gestes sont les mêmes que la nuit où il fut livré : il prit le pain, il rendit grâces, il le rompit, il le leur donna. Et tout à coup, ils savent. Puis ils se disent l'un à l'autre :"
+    },
+    {
+     "verset": "Lc 24:32"
+    },
+    {
+     "texte": "Ils venaient de faire toute cette route à pied, il faisait nuit, et ils avaient dit à l'étranger qu'il était trop tard pour voyager. Ils se lèvent pourtant à l'heure même, et ils repartent vers Jérusalem. Quand on a vu Jésus vivant, on n'est plus fatigué."
     },
     {
      "sous_titre": "Quand nous rompons le pain"
     },
     {
-     "texte": "Dans la cène, nous nous souvenons de la mort de Jésus. Mais Jésus est vivant, et il est avec nous par son Esprit. Tu arrives peut-être triste au culte, comme ces deux hommes. Écoute la Parole. Prends le pain avec foi. Demande à Jésus d'ouvrir tes yeux."
+     "texte": "Remarque les deux choses que Jésus a faites : il a ouvert les Écritures, puis il a rompu le pain. Au culte, nous recevons les deux. Tu arriveras peut-être un dimanche avec ton « nous espérions » dans la poche. Écoute la Parole. Prends le pain avec foi. Il est vivant, et il est présent par son Esprit. Demande-lui : « Reste avec moi. Ouvre mes yeux. »"
+    },
+    {
+     "texte": "Pendant ce temps, à côté de toi, il y a peut-être un enfant qui te tire par la manche. Il a une question."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "« Papa, pourquoi ce pain ? »",
+   "titre": "« Papa, pourquoi ce pain ? » : expliquer aux enfants",
    "references": [
     "Exode 12:24-27",
     "Jean 6:48-51"
    ],
    "blocs": [
     {
-     "sous_titre": "La question des enfants"
+     "sous_titre": "Dieu avait prévu la question"
     },
     {
-     "texte": "En Égypte, Dieu a donné à Israël le repas de la Pâque. Il savait que les enfants poseraient des questions. Il a demandé aux parents de leur répondre. Ils devaient raconter comment Dieu les avait sauvés."
+     "texte": "La nuit où Israël quitte l'Égypte, Dieu lui donne un repas à refaire chaque année. Et il pense aux enfants :"
     },
     {
-     "verset": "Ex 12:24-27"
+     "verset": "Ex 12:26-27"
     },
     {
-     "sous_titre": "Parle à tes enfants"
+     "texte": "« Lorsque vos enfants vous diront. » Dieu ne dit pas : « Faites-les taire. » Il a mis sur la table quelque chose qui se voit, qui se touche et qui se mange, pour que les petits demandent pourquoi. Et il a demandé aux parents d'avoir une réponse. Une foi que l'on n'explique pas à ses enfants s'arrête avec nous."
     },
     {
-     "texte": "Jésus a donné la cène pendant un repas de Pâque. Quand nos enfants voient le pain et la coupe, ils se posent aussi des questions. Ne les fais pas taire. Explique-leur avec des mots simples."
+     "sous_titre": "Des mots simples"
     },
     {
-     "texte": "Tu peux leur dire : « Jésus a donné son corps pour nous, comme ce pain est rompu. Il a donné son sang pour nous, et cette coupe nous le rappelle. Grâce à lui, Dieu nous pardonne. Un jour, si tu crois en Jésus et si tu es baptisé, tu prendras aussi ce repas. »"
+     "texte": "C'est pendant un repas de Pâque que Jésus a donné la cène. Quand le pain et la coupe passent, ton enfant te regarde. Profites-en. Tu peux lui dire tout bas : « Jésus a donné son corps pour nous, comme ce pain que l'on rompt. Il a donné son sang pour nous, et cette coupe nous le rappelle. Grâce à lui, Dieu nous pardonne. Un jour, quand tu croiras en Jésus de tout ton cœur, et quand tu seras baptisé, tu en prendras aussi. »"
+    },
+    {
+     "texte": "Et si l'enfant demande : « Et toi, papa, pourquoi tu l'aimes ? », n'attends pas que le pasteur réponde à ta place."
     },
     {
      "sous_titre": "Le vrai pain"
     },
     {
-     "texte": "Jésus a dit : « Je suis le pain de vie. » Le pain de la cène n'est pas magique. Il nous montre Jésus. Nous avons besoin de lui chaque jour, comme nous avons besoin de manger."
+     "texte": "Un jour, Jésus avait nourri une grande foule. Le lendemain, elle est revenue pour avoir encore du pain. Il lui a dit :"
     },
     {
      "verset": "Jn 6:48-51"
+    },
+    {
+     "texte": "Le pain de la cène n'est pas magique. On ne le garde pas dans une poche pour se protéger, et on ne le donne pas à un malade comme un remède. Il nous montre quelqu'un. Tu as mangé hier, et tu as faim aujourd'hui. De la même façon, ton cœur a besoin de Jésus chaque jour."
+    },
+    {
+     "texte": "Alors, comment s'approcher de cette table ? Faut-il en être digne ?"
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Venir à la table",
+   "titre": "Venir à la table : s'examiner, puis manger",
    "references": [
     "1 Corinthiens 11:27-28",
     "1 Jean 1:9"
    ],
    "blocs": [
     {
-     "sous_titre": "Un avertissement sérieux"
+     "sous_titre": "Ce qui se passait à Corinthe"
     },
     {
-     "texte": "Paul dit de ne pas prendre la cène « indignement ». Cela ne veut pas dire qu'il faut être parfait. Personne ne l'est. Prendre la cène indignement, c'est la prendre sans respect. C'est aussi garder volontairement un péché, ou mépriser ses frères. Paul ne dit pas : « Ne venez plus. » Il dit de s'examiner, puis de manger et de boire."
+     "texte": "Dans cette église, on se réunissait pour un repas, et l'on prenait la cène. Mais les riches arrivaient avec leurs plats et mangeaient sans attendre. Les pauvres regardaient. « L'un a faim, tandis que l'autre est ivre », écrit Paul (1 Corinthiens 11:21). C'est à ces gens-là qu'il adresse une parole très sérieuse :"
     },
     {
      "verset": "1 Co 11:27-28"
     },
     {
-     "sous_titre": "Comment m'examiner ?"
+     "sous_titre": "Que veut dire « indignement » ?"
     },
     {
-     "texte": "Avant la cène, prends quelques minutes avec Dieu. Demande-lui : « Y a-t-il un péché que je cache ? Dois-je pardonner à quelqu'un ? Dois-je demander pardon ? » Avoue ton péché, et reçois le pardon. Puis prends le pain et la coupe avec foi, avec joie et avec reconnaissance."
+     "texte": "Beaucoup lisent ce mot et n'osent plus venir : « Je ne suis pas digne. » Mais personne ne l'est ! Si cette table était réservée aux gens dignes, elle serait vide. Paul ne parle pas de la valeur de la personne. Il parle de sa manière de venir. Venir indignement, c'est venir sans respect, comme on prend un biscuit. C'est venir en tenant fermement un péché que l'on ne veut pas lâcher. C'est mépriser le frère qui est assis à côté."
+    },
+    {
+     "texte": "Et relis la fin : « que chacun s'éprouve soi-même, et qu'ainsi il mange ». Paul n'a pas écrit : « et qu'il reste à sa place ». S'examiner n'est pas un mur devant la table. C'est le chemin qui y conduit."
+    },
+    {
+     "sous_titre": "Trois questions avant de tendre la main"
+    },
+    {
+     "texte": "Prends quelques minutes, la veille ou pendant le chant. Demande à Dieu : y a-t-il un péché que je cache ? Y a-t-il quelqu'un à qui je refuse de pardonner ? Y a-t-il quelqu'un à qui je dois demander pardon ? S'il te montre une chose, ne discute pas. Dis-la-lui :"
     },
     {
      "verset": "1 Jn 1:9"
     },
     {
-     "sous_titre": "Le repas de la famille"
+     "texte": "Si tu peux traverser la salle pour serrer la main d'un frère, fais-le avant la coupe. Puis prends le pain, non avec un visage d'enterrement, mais avec reconnaissance. C'est la table d'un Sauveur vivant."
     },
     {
-     "texte": "La cène est le repas des enfants de Dieu autour de leur Sauveur. Chaque fois, dis dans ton cœur : « Seigneur Jésus, tu as donné ta vie pour moi. Je t'appartiens. Je t'attends. »"
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Une mer qui se referme derrière des hommes libres. Un pain rompu, le soir, qui ouvre les yeux de deux hommes tristes. Toute ta vie chrétienne tient entre ces deux images : tu as changé de maître, et ce maître s'assied à table avec toi."
+    },
+    {
+     "texte": "Si tu as cru et que tu n'es pas encore baptisé, parles-en à ton pasteur cette semaine. Si tu l'es, prépare ton cœur pour la prochaine cène. Et quand le pain arrivera dans ta main, dis tout bas : « Seigneur Jésus, tu as donné ta vie pour moi. Je t'appartiens. Je t'attends. »"
     }
    ]
   }

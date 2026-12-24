@@ -8,48 +8,57 @@
  "decision": "Quand la tentation viendra, je fuirai, je prierai et je m'appuierai sur un verset de la Bible.",
  "image": "/assets/priere/combat-spirituel.webp",
  "verset_de_base": "1 Co 10:13",
- "lecture_minutes": 22,
+ "lecture_minutes": 37,
  "objectifs": [
   "Comprendre la différence entre être tenté et pécher.",
   "Savoir d'où vient la tentation et comment elle progresse.",
   "Apprendre de Jésus et de Joseph comment résister.",
   "Connaître les armes que Dieu donne et savoir se relever après une chute."
  ],
- "introduction": "Lot regarde la plaine. Elle est verte et pleine d'eau. Elle ressemble à un jardin. Au bout de la plaine, il y a Sodome, une ville très méchante. Lot n'entre pas dans la ville. Il plante seulement sa tente tout près. Au chapitre suivant de la Bible, il habite à Sodome.\n\nLa tentation avance souvent ainsi, petit à petit. Elle fait partie du chemin de tout chrétien. Tu penses peut-être : « Je croyais que tout serait facile, et je suis plus tenté qu'avant. » Dieu ne t'a pas abandonné. Tu es maintenant dans le combat. Tu n'es pas seul, et Dieu t'a donné ce qu'il faut pour vaincre.",
+ "introduction": "Lot regarde la plaine. Elle est verte, pleine d'eau, belle comme un jardin. Au bout de la plaine, il y a Sodome, une ville où l'on fait beaucoup de mal. Lot n'entre pas dans la ville. Il plante ses tentes tout près, c'est tout (Genèse 13:10-13). Un chapitre plus loin, il habite à Sodome.\n\nQue s'est-il passé entre les deux ? Rien de grave, sans doute. Un jour après l'autre, un pas après l'autre. La tentation fait rarement du bruit. Elle ne te demande pas de tomber. Elle te demande seulement de t'approcher.\n\nBeaucoup de nouveaux croyants sont surpris : « Je croyais que tout serait plus facile avec Jésus, et je suis plus tenté qu'avant ! » Dieu ne t'a pas abandonné. Avant, tu ne luttais pas, et maintenant, tu luttes. Dans cette leçon, nous verrons d'abord ce qu'est la tentation, d'où elle vient et comment elle avance. Puis nous regarderons trois hommes qui ont tenu bon : Jésus, Joseph et Daniel. Nous nommerons les pièges d'aujourd'hui, et nous bâtirons des barrières. Nous reviendrons enfin à la tente de Lot. Et si tu es déjà tombé, ne pars pas avant la dernière partie : elle est pour toi.",
  "sections": [
   {
-   "titre": "Des oiseaux au-dessus de la tête",
+   "titre": "Des oiseaux au-dessus de la tête : être tenté n'est pas pécher",
    "references": [
     "Hébreux 4:15",
     "Hébreux 2:18"
    ],
    "blocs": [
     {
-     "sous_titre": "Jésus lui-même a été tenté"
+     "sous_titre": "Jésus a été tenté"
     },
     {
-     "texte": "Commençons par une vérité qui libère. Être tenté, ce n'est pas encore pécher. Jésus a été tenté comme nous en toutes choses, et il n'a jamais péché. La tentation, c'est la proposition. Le péché, c'est quand on dit oui."
+     "texte": "Commençons par une vérité qui libère. Une image sale passe dans ta tête pendant la prière. Une colère monte. Aussitôt, une voix te dit : « Tu vois, tu n'es pas un vrai chrétien. » Est-ce vrai ? Écoute ce que la Bible dit de Jésus :"
     },
     {
      "verset": "Hé 4:15"
     },
     {
-     "texte": "On dit souvent : tu ne peux pas empêcher les oiseaux de voler au-dessus de ta tête, mais tu peux les empêcher de faire leur nid dans tes cheveux. Une mauvaise pensée peut traverser ton esprit. Ce n'est pas encore un péché. Le danger commence quand tu la gardes et quand tu la nourris."
+     "texte": "« Tenté comme nous en toutes choses », et pourtant « sans commettre de péché ». On peut donc être tenté et rester pur. La tentation, c'est quelqu'un qui frappe à la porte. Le péché, c'est quand je lui ouvre et que je lui donne une chaise."
     },
     {
-     "sous_titre": "Un Sauveur qui comprend"
+     "texte": "On raconte cela aussi avec des oiseaux. Tu ne peux pas les empêcher de voler au-dessus de ta tête. Mais tu peux les empêcher de faire leur nid dans tes cheveux. Une mauvaise pensée qui passe n'est pas encore un péché. Le danger commence quand je la garde, quand je la nourris, quand je la rappelle le soir."
     },
     {
-     "texte": "Jésus a été tenté. Il peut donc secourir ceux qui sont tentés. Quand tu luttes, tu ne pries pas un Dieu lointain. Tu pries un Sauveur qui te comprend, et qui a vaincu."
+     "sous_titre": "Un Sauveur qui sait ce que c'est"
+    },
+    {
+     "texte": "Pourquoi la Bible insiste-t-elle sur les tentations de Jésus ? Pour que tu saches à qui tu parles quand tu luttes :"
     },
     {
      "verset": "Hé 2:18"
+    },
+    {
+     "texte": "Celui qui n'a jamais eu faim comprend mal l'affamé. Jésus a eu faim, il a été fatigué, il a été seul. Quand tu l'appelles au milieu du combat, il ne te répond pas : « Comment peux-tu avoir de telles pensées ? » Il te dit : « Je connais ce combat, et je l'ai gagné. »"
+    },
+    {
+     "texte": "Mais ce visiteur qui frappe à la porte, d'où vient-il ?"
     }
    ],
    "numero": "1"
   },
   {
-   "titre": "D'où vient la voix ?",
+   "titre": "Qui frappe à la porte : les trois ennemis",
    "references": [
     "Jacques 1:13",
     "1 Pierre 5:8",
@@ -57,34 +66,49 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Dieu ne pousse jamais au mal"
+     "sous_titre": "Ce n'est pas Dieu"
     },
     {
-     "texte": "Certains disent : « C'est Dieu qui m'a mis dans cette situation. Il voulait que je tombe. » La Bible répond clairement que Dieu ne tente personne. Il peut permettre une épreuve pour rendre notre foi plus forte. Mais il ne nous pousse jamais au mal."
+     "texte": "Quand un homme tombe, il cherche vite un coupable. Adam a accusé sa femme, et sa femme a accusé le serpent. D'autres accusent Dieu : « C'est lui qui a mis cette personne sur ma route. » Jacques leur répond :"
     },
     {
      "verset": "Jc 1:13"
     },
     {
-     "sous_titre": "Trois ennemis"
+     "texte": "Dieu peut permettre une épreuve, comme un maître donne un examen. Le maître veut que l'élève réussisse. La tentation, elle, veut qu'il échoue. Jamais Dieu ne te pousse vers le mal."
     },
     {
-     "texte": "Tu connais maintenant les trois ennemis. Le monde nous attire par ses modes, ses images et ses valeurs. La chair, ce sont les mauvais désirs de notre cœur. Le diable attend le bon moment : la fatigue, la solitude, la colère ou la tristesse."
+     "sous_titre": "Le monde, la chair et le diable"
+    },
+    {
+     "texte": "La Bible nous montre trois ennemis. Le premier est autour de nous : c'est le monde, avec ses images et ses idées, qui répète que tout le monde le fait. Le deuxième est en nous : c'est la chair, nos mauvais désirs. Le troisième est caché, et Pierre le compare à un animal :"
     },
     {
      "verset": "1 Pi 5:8"
     },
     {
-     "texte": "Le monde peut attirer, et le diable peut proposer. Mais c'est dans ton cœur que tu décides. C'est pourquoi la Bible dit : « Garde ton cœur plus que toute autre chose. »"
+     "texte": "As-tu déjà pensé à la façon dont un lion chasse ? Il ne court pas au milieu du troupeau. Il attend, couché dans l'herbe, et il cherche la bête fatiguée, blessée ou isolée. Le diable aussi connaît nos heures : minuit après une dispute, un soir de solitude, le lendemain d'une grande victoire."
+    },
+    {
+     "sous_titre": "La porte n'a qu'une clé"
+    },
+    {
+     "texte": "Le monde peut attirer, et le diable peut proposer. Mais aucun des deux ne peut ouvrir à ta place. La clé est à l'intérieur :"
     },
     {
      "verset": "Pr 4:23"
+    },
+    {
+     "texte": "C'est pourquoi celui qui répète : « C'est la faute du diable » ne guérit jamais. Reconnaître que la clé était dans ma main fait mal. Mais c'est une bonne nouvelle, car je peux apprendre à ne plus ouvrir."
+    },
+    {
+     "texte": "Voyons donc, de près, comment cette porte s'ouvre."
     }
    ],
    "numero": "2"
   },
   {
-   "titre": "Du regard à la chute",
+   "titre": "Du regard à la chute : comment la tentation avance",
    "references": [
     "Jacques 1:14-15",
     "Genèse 3:6",
@@ -92,110 +116,164 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Les étapes du piège"
+     "sous_titre": "Un appât, un hameçon"
     },
     {
-     "texte": "Jacques décrit le chemin de la tentation. D'abord, un désir nous attire, comme un appât attire un poisson. Ensuite, nous disons oui à ce désir, et le péché naît. Enfin, le péché conduit à la mort."
+     "texte": "Jacques était un homme pratique. Il décrit la tentation comme une pêche :"
     },
     {
      "verset": "Jc 1:14-15"
     },
     {
-     "sous_titre": "Ève dans le jardin"
+     "texte": "« Amorcé », c'est le mot du pêcheur qui met un appât sur l'hameçon. Le poisson voit le ver. Il ne voit pas le fer. Puis Jacques change d'image et parle d'une naissance : le désir conçoit, le péché naît, il grandit, et il donne la mort. Cela commence tout petit. Cela ne reste jamais petit."
     },
     {
-     "texte": "Regarde ce qui est arrivé à Ève. Le serpent l'a d'abord fait douter de la parole de Dieu. Puis elle a regardé le fruit. Il était bon à manger et agréable à voir. Elle l'a pris, elle en a mangé, et elle en a donné à son mari. Elle a regardé avant de prendre."
+     "sous_titre": "Ève : la parole mise en doute"
+    },
+    {
+     "texte": "Dans le jardin d'Éden, le serpent n'a pas commencé par dire : « Désobéis. » Il a posé une question : « Dieu a-t-il réellement dit… ? » Une fois la parole de Dieu mise en doute, Ève a regardé autrement :"
     },
     {
      "verset": "Gn 3:6"
     },
     {
-     "sous_titre": "David sur le toit"
+     "texte": "Suis les verbes : elle vit, elle prit, elle mangea, elle donna. Avant ce jour, l'arbre était déjà là, et elle passait devant. Rien n'avait changé dans l'arbre. C'est le regard qui avait changé."
     },
     {
-     "texte": "Pense aussi à David. Son armée est à la guerre, mais lui est resté à Jérusalem. Un soir, il se promène sur le toit de son palais. Il voit une femme qui se baigne. Il demande qui elle est. Il la fait venir, et il couche avec elle. Ensuite, il fait mourir son mari. Tout a commencé par un regard."
+     "sous_titre": "David : le deuxième regard"
+    },
+    {
+     "texte": "Des siècles plus tard, un autre regard :"
     },
     {
      "verset": "2 S 11:2"
     },
     {
-     "texte": "Retiens cette leçon : plus tu dis non tôt, plus c'est facile. Il est plus simple de détourner les yeux que d'arrêter une passion qui a déjà grandi. Il est plus simple de ne pas ouvrir une page que de la fermer."
+     "texte": "C'était le temps où les rois partaient à la guerre. David avait envoyé son armée, et lui était resté. Il n'a pas cherché cette femme, il l'a aperçue. Le premier regard n'était pas un péché. Mais il a fait demander qui elle était. On lui a répondu qu'elle était mariée. C'était une porte de sortie, grande ouverte ! Il a envoyé la chercher. Elle est devenue enceinte, et pour cacher sa faute, il a fait mourir le mari."
+    },
+    {
+     "texte": "Un homme qui aimait Dieu, qui écrivait des psaumes, est allé en quelques semaines du toit de sa maison à un meurtre. Il n'avait rien prévu de tout cela en se levant de son lit."
+    },
+    {
+     "sous_titre": "Plus tôt, c'est plus facile"
+    },
+    {
+     "texte": "Un petit enfant peut arracher un jeune arbre. Reviens dix ans plus tard : dix hommes ne suffiront pas. Il est plus simple de détourner les yeux que d'arrêter une passion. Il est plus simple de ne pas répondre au premier message que de finir une relation de six mois. Le moment le plus facile pour dire non, c'est maintenant."
+    },
+    {
+     "texte": "David n'a pas su dire non, au bord d'un toit. Un autre l'a dit trois fois, au milieu du désert."
     }
    ],
    "numero": "3"
   },
   {
-   "titre": "Trois attaques dans le désert",
+   "titre": "Trois attaques dans le désert : la réponse de Jésus",
    "references": [
     "Matthieu 4:1-11"
    ],
    "blocs": [
     {
-     "texte": "Après son baptême, Jésus est conduit par l'Esprit dans le désert. Il jeûne quarante jours et quarante nuits. Ensuite, il a faim. C'est alors que le diable vient."
+     "texte": "Jésus vient d'être baptisé. Une voix du ciel a dit qu'il était le Fils bien-aimé. Et tout de suite après, il est conduit dans le désert. Il ne mange pas pendant quarante jours. Quand il est au plus faible, le tentateur s'approche. Remarque son moment : après une grande joie, et pendant une grande faim."
     },
     {
-     "verset": "Mt 4:1-11"
+     "sous_titre": "Première attaque : le besoin"
     },
     {
-     "sous_titre": "Trois tentations"
+     "verset": "Mt 4:3-4"
     },
     {
-     "texte": "La première tentation touche les besoins du corps : change ces pierres en pains. La deuxième lui demande de mettre Dieu à l'épreuve : jette-toi du haut du temple. La troisième touche le pouvoir et la richesse : tous les royaumes du monde, si tu m'adores. L'ennemi utilise encore ces portes aujourd'hui. Il passe par nos besoins, par notre orgueil et par notre désir de posséder."
+     "texte": "Avoir faim n'est pas un péché, et manger non plus. Le piège est plus fin : « Prends toi-même ce que ton Père ne te donne pas assez vite. » C'est la tentation de l'argent facile quand le loyer presse. C'est celle du mariage avec n'importe qui parce qu'on a peur de rester seul. Jésus répond qu'un homme vit de ce que Dieu dit, avant de vivre de pain."
     },
     {
-     "sous_titre": "« Il est écrit »"
+     "sous_titre": "Deuxième attaque : la fierté"
     },
     {
-     "texte": "À chaque fois, Jésus répond avec la même arme : il est écrit. Il ne discute pas longtemps. Il oppose la Parole de Dieu au mensonge."
+     "verset": "Mt 4:5-7"
     },
     {
-     "verset": "Mt 4:4"
+     "texte": "Cette fois, le diable cite un psaume ! Il connaît la Bible, mais il la tord. Saute, et tout le monde te verra, porté par les anges. Jésus répond par un autre passage : « Il est aussi écrit. » Voilà pourquoi il ne suffit pas de connaître un verset ou deux. Un verset tordu se redresse avec le reste de la Bible."
     },
     {
-     "texte": "Le diable aussi a cité un verset, mais il l'a mal utilisé. Il ne suffit donc pas de connaître quelques versets. Il faut lire toute la Bible, pour reconnaître quand quelqu'un la déforme. À la fin, le diable laisse Jésus, et des anges viennent le servir. La tentation a une fin."
+     "sous_titre": "Troisième attaque : le raccourci"
+    },
+    {
+     "verset": "Mt 4:8-10"
+    },
+    {
+     "texte": "Jésus était venu pour que toutes les nations soient à lui. Le diable lui dit en somme : tu peux avoir tout cela sans la croix. Une seule fois, à genoux, personne ne le saura. C'est toujours la même offre : le résultat, sans le chemin de Dieu. Et Jésus répond : « Retire-toi, Satan ! »"
+    },
+    {
+     "sous_titre": "Une seule arme"
+    },
+    {
+     "texte": "Trois fois, Jésus dit : « Il est écrit. » Il était le Fils de Dieu, et il aurait pu répondre avec du feu. Il a pris une arme que tu peux tenir dans ta main. Il n'a pas discuté longtemps non plus. Ève avait bavardé avec le serpent. Jésus lui a répondu, puis il l'a renvoyé."
+    },
+    {
+     "texte": "Et regarde la fin :"
+    },
+    {
+     "verset": "Mt 4:11"
+    },
+    {
+     "texte": "« Alors le diable le laissa. » Au milieu de la tentation, on croit qu'elle durera toujours. Elle a une fin. Tiens encore un peu."
+    },
+    {
+     "texte": "Mais parfois, répondre ne suffit pas. Il y a des cas où il faut courir."
     }
    ],
    "numero": "4"
   },
   {
-   "titre": "Le vêtement laissé derrière lui",
+   "titre": "Le vêtement laissé dans sa main : Joseph prend la fuite",
    "references": [
     "Genèse 39:7-12",
     "2 Timothée 2:22"
    ],
    "blocs": [
     {
-     "texte": "Joseph est jeune. Il est esclave en Égypte, dans la maison de Potiphar, loin de sa famille. La femme de son maître veut coucher avec lui. Elle lui en parle tous les jours. Joseph refuse."
+     "sous_titre": "Un jeune homme loin de chez lui"
+    },
+    {
+     "texte": "Joseph a été vendu par ses propres frères. Il est esclave en Égypte, dans la maison de Potiphar. Il est jeune, il est beau, et personne de sa famille ne peut le voir. La femme de son maître lui demande de coucher avec elle. Que d'excuses il aurait pu trouver ! Dieu l'avait oublié, pouvait-il se dire, et un esclave n'a pas le choix. Écoute sa réponse :"
     },
     {
      "verset": "Gn 39:9"
     },
     {
-     "sous_titre": "Il pensait à Dieu"
+     "texte": "Joseph pense à son maître, qui lui a fait confiance. Puis il pense plus haut : « pécherais-je contre Dieu ? » Il n'avait pourtant ni église, ni pasteur, ni Bible. Sa question n'était pas : « Est-ce que je serai pris ? » Elle était : « Est-ce que je vais blesser celui qui m'aime ? » C'est la meilleure protection du monde."
     },
     {
-     "texte": "Écoute sa réponse : « Comment ferais-je un aussi grand mal et pécherais-je contre Dieu ? » Joseph ne pense pas d'abord au risque d'être pris. Il pense à Dieu. Un cœur qui aime Dieu ne veut pas lui faire de peine. C'est la meilleure protection."
+     "sous_titre": "Tous les jours"
     },
     {
-     "sous_titre": "Il s'est enfui"
+     "texte": "La Bible précise qu'elle lui en parlait « tous les jours ». On peut dire non le lundi, et se fatiguer le jeudi. Joseph a fait deux choses : il a refusé de coucher avec elle, et il a refusé aussi « d'être avec elle ». Il ne disait pas : « Je suis assez fort pour lui tenir compagnie. »"
     },
     {
-     "texte": "Un jour, elle le saisit par son vêtement. Joseph ne discute pas. Il ne cherche pas à prouver qu'il est fort. Il lui laisse son vêtement dans la main, et il s'enfuit. Il a perdu son vêtement, mais il est resté fidèle à Dieu."
+     "sous_titre": "Le jour où il a couru"
     },
     {
-     "verset": "Gn 39:12"
+     "verset": "Gn 39:11-12"
     },
     {
-     "texte": "La Bible dit : « Fuis les passions de la jeunesse. » Face à la tentation sexuelle, ne reste pas pour montrer ta force. Pars vite. Arrête la conversation. Éteins l'écran. Sors de la pièce. Ce n'est pas de la faiblesse. C'est de la sagesse."
+     "texte": "La maison est vide, et elle le tient par son vêtement. Joseph ne fait pas de discours. Il laisse le vêtement, et il court. Il a perdu son habit, il a gardé son cœur. Cela lui a coûté cher, car elle a menti, et il est allé en prison. Mais on lit ensuite que l'Éternel était avec lui, même là."
+    },
+    {
+     "texte": "Avec le mensonge ou le découragement, il faut résister et répondre. Avec le désir sexuel, la Bible donne un autre ordre :"
     },
     {
      "verset": "2 Tm 2:22"
+    },
+    {
+     "texte": "Fuis. Ne reste pas pour prier avec cette personne à minuit dans sa chambre. Arrête la conversation, éteins l'écran, sors de la pièce. Le soldat qui quitte une maison en feu n'est pas un lâche."
+    },
+    {
+     "texte": "Et vois la fin du verset : on fuit « avec ceux qui invoquent le Seigneur ». On ne court pas seulement loin du mal. On court vers Dieu et vers les siens. Qu'y trouve-t-on ?"
     }
    ],
    "numero": "5"
   },
   {
-   "titre": "Ce que Dieu met dans ta main",
+   "titre": "Ce que Dieu met dans ta main : quatre secours",
    "references": [
     "1 Corinthiens 10:13",
     "Psaume 119:11",
@@ -205,89 +283,104 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Une promesse"
+     "sous_titre": "Premier secours : une promesse"
     },
     {
-     "texte": "Dieu est fidèle. Il ne te laissera pas être tenté au-delà de tes forces. Il prépare toujours un moyen de sortir. Tu dois chercher cette sortie, et la prendre. La leçon « Il reste toujours une porte » t'apprendra comment faire."
+     "texte": "Voici notre verset de base. Apprends-le par cœur, tu en auras besoin :"
     },
     {
      "verset": "1 Co 10:13"
     },
     {
-     "sous_titre": "La Parole dans le cœur"
+     "texte": "Paul dit trois choses. Ta tentation est « humaine » : tu n'es pas un monstre, d'autres la connaissent aussi. Dieu est fidèle : il en mesure le poids, et il sait ce que tu peux porter. Enfin, « avec la tentation », il prépare la sortie. Le jour où elle arrive, la porte est déjà là. Celui qui tombe dit souvent : « Je n'avais pas le choix. » Souviens-toi plutôt de l'instant où tu aurais pu partir. Dans la leçon « Il reste toujours une porte », nous apprendrons à la trouver."
     },
     {
-     "texte": "Apprends par cœur des versets qui répondent à tes tentations. Quand l'ennemi parle, réponds comme Jésus : il est écrit."
+     "sous_titre": "Deuxième secours : la Parole dans le cœur"
     },
     {
      "verset": "Ps 119:11"
     },
     {
-     "sous_titre": "Veiller et prier"
+     "texte": "« Serrer », comme on serre de l'argent dans un endroit sûr. Au moment de la tentation, tu n'auras pas le temps de chercher ta Bible. On tire de son cœur ce que l'on y a mis avant. Si tu luttes contre la peur, apprends un verset sur la peur. Si tu luttes contre la colère, apprends-en un sur la colère."
     },
     {
-     "texte": "Veiller, c'est connaître ses points faibles. C'est savoir à quel moment et à quel endroit on tombe, et s'y préparer. Prier, c'est demander chaque jour à Dieu de nous aider et de nous délivrer du mal."
+     "sous_titre": "Troisième secours : veiller et prier"
+    },
+    {
+     "texte": "Au jardin de Gethsémané, Jésus savait que ses disciples allaient tomber. Il leur a dit :"
     },
     {
      "verset": "Mt 26:41"
     },
     {
-     "sous_titre": "Marcher selon l'Esprit"
+     "texte": "Veiller, c'est connaître ses heures et ses lieux dangereux. Prier, c'est demander de l'aide avant d'en avoir besoin. Pierre avait promis de mourir pour Jésus. Il a dormi au lieu de prier, et quelques heures plus tard, une servante lui a fait peur."
     },
     {
-     "texte": "La victoire, ce n'est pas seulement dire non au mal. C'est aussi dire oui à Dieu. Remplis ta vie de prière, de louange et de service. Le péché aura alors moins de place."
+     "sous_titre": "Quatrième secours : l'Esprit"
     },
     {
      "verset": "Ga 5:16"
+    },
+    {
+     "texte": "Une maison vide attire les voleurs. Ne te contente donc pas de chasser le mal. Remplis ta vie de ce qui vient de Dieu : la louange, le service, l'amitié des frères. Un cœur content se laisse moins facilement acheter."
+    },
+    {
+     "texte": "Ces secours sont prêts. Mais à quel moment les prendre ? Un garçon exilé à Babylone nous répond."
     }
    ],
    "numero": "6"
   },
   {
-   "titre": "Daniel avait déjà choisi",
+   "titre": "Daniel avait déjà choisi : décider avant le combat",
    "references": [
     "Daniel 1:8-17",
     "Psaume 101:3"
    ],
    "blocs": [
     {
-     "texte": "Daniel est jeune. On l'a emmené de force à Babylone, loin de son pays. Il vit à la cour d'un roi très puissant. On lui donne un nouveau nom. On veut aussi lui donner la nourriture et le vin du roi. Pour Daniel, manger de cette table serait désobéir à Dieu."
+     "sous_titre": "Un prénom changé"
+    },
+    {
+     "texte": "Daniel est très jeune. On l'a emmené loin de Jérusalem, chez un roi puissant. On lui apprend une nouvelle langue. On lui donne un nouveau nom, le nom d'un autre dieu. Et on lui sert, chaque jour, les plats de la table du roi. Pour lui, manger de cette table serait se rendre impur devant Dieu. Les autres jeunes gens en mangent. Que va-t-il faire ?"
     },
     {
      "verset": "Dn 1:8"
     },
     {
-     "sous_titre": "Une décision prise dans le cœur"
+     "texte": "« Daniel résolut » : il a pris sa décision dans son cœur. Quand le plat est arrivé, le combat était déjà gagné. Beaucoup attendent d'être devant l'assiette pour réfléchir. À ce moment-là, l'odeur est très forte, et la conscience parle tout bas."
     },
     {
-     "texte": "Daniel a gagné ce combat dans son cœur, avant le repas. Il avait déjà décidé. Beaucoup de gens attendent d'être devant la tentation pour réfléchir. À ce moment-là, le désir parle très fort."
+     "sous_titre": "Ferme et poli"
     },
     {
-     "sous_titre": "Avec sagesse et respect"
-    },
-    {
-     "texte": "Daniel ne fait pas de scandale. Il parle avec respect. Il propose un essai de dix jours. Au bout de dix jours, il a meilleur visage que les autres. On peut donc rester fidèle à Dieu sans mépriser personne."
+     "texte": "Daniel ne renverse pas la table, et il n'insulte personne. Il « pria le chef » de ne pas l'obliger. Puis il propose un essai : dix jours de légumes et d'eau. Après cela, on comparera les visages."
     },
     {
      "verset": "Dn 1:15"
     },
     {
+     "texte": "On peut donc dire non avec respect. À un collègue qui t'invite à tricher, à un ami qui te verse à boire, tu peux répondre calmement : « Non, merci. » On gagne parfois le cœur des gens par la façon dont on refuse."
+    },
+    {
      "sous_titre": "Ton plan de bataille"
     },
     {
-     "texte": "Toi aussi, décide à l'avance. Prends un moment avec Dieu, et réponds honnêtement à ces questions. Quelles sont mes trois tentations les plus fréquentes ? À quel moment, à quel endroit et avec qui est-ce que je tombe le plus ? Quelle porte dois-je fermer aujourd'hui ? Quel verset vais-je apprendre ? À qui vais-je demander de prier avec moi ?"
+     "texte": "Fais comme lui. Assieds-toi ce soir avec une feuille, et réponds à cinq questions. Quelles tentations reviennent le plus souvent dans ma vie ? À quel moment, à quel endroit et avec qui est-ce que je tombe ? Quelle porte dois-je fermer aujourd'hui ? Quel verset vais-je apprendre ? À qui vais-je demander de prier avec moi ?"
     },
     {
-     "texte": "Le psalmiste dit : « Je ne mettrai rien de mauvais devant mes yeux. » C'est une décision. Écris ton plan dans ton journal de prière, et présente-le à Dieu."
+     "texte": "Puis signe ta feuille avec le psalmiste :"
     },
     {
      "verset": "Ps 101:3"
+    },
+    {
+     "texte": "Pour remplir cette feuille, il faut appeler les pièges par leur nom. En voici six."
     }
    ],
    "numero": "7"
   },
   {
-   "titre": "Les pièges d'aujourd'hui",
+   "titre": "Six pièges d'aujourd'hui : reconnaître les siens",
    "references": [
     "1 Timothée 6:9",
     "Job 31:1",
@@ -298,85 +391,118 @@
    ],
    "blocs": [
     {
-     "texte": "Voici des tentations que beaucoup de chrétiens rencontrent aujourd'hui. Repère celles qui te concernent, et prépare ta réponse."
+     "texte": "Arrête-toi devant celui qui te concerne. Ne lis pas cette partie en pensant à ton voisin."
     },
     {
-     "sous_titre": "L'argent facile"
+     "sous_titre": "Premier piège : l'argent facile"
     },
     {
-     "texte": "On te propose un faux papier, un jeu d'argent, une arnaque sur internet ou une richesse rapide. La Bible dit que ceux qui veulent s'enrichir tombent dans la tentation et dans le piège. Fais un travail honnête, même s'il est modeste. Décide à l'avance : « Je ne donnerai pas d'argent sale, et je n'en recevrai pas. »"
+     "texte": "Un faux papier, un jeu d'argent, une arnaque sur internet, une enveloppe sous la table. Paul prévient Timothée :"
     },
     {
      "verset": "1 Ti 6:9"
     },
     {
-     "sous_titre": "L'impureté et les écrans"
+     "texte": "Remarque que Paul parle de « ceux qui veulent s'enrichir », et non des seuls riches. On peut avoir les poches vides et être déjà dans le piège. Décide à l'avance : « Je n'en donnerai pas, et je n'en prendrai pas. » Du pain sec mangé en paix vaut mieux."
     },
     {
-     "texte": "Les images sexuelles sont faciles à trouver sur un téléphone. Elles promettent du plaisir. Elles laissent la honte, et elles abîment les couples. Job avait fait un pacte avec ses yeux. Un pacte, c'est un engagement. Fais comme lui. Décide ce que tu ne regarderas pas, et à quelle heure tu poseras ton téléphone le soir. Si tu es déjà pris dans ce piège, parles-en à une personne de confiance. Ne reste pas seul."
+     "sous_titre": "Deuxième piège : les images"
+    },
+    {
+     "texte": "Autrefois, il fallait sortir pour trouver ce péché. Aujourd'hui, il dort dans la poche. Il promet du plaisir. Il laisse la honte, il vole le sommeil, et il abîme les couples. Job avait pris une décision :"
     },
     {
      "verset": "Job 31:1"
     },
     {
-     "sous_titre": "La colère et la vengeance"
+     "texte": "Fais aussi un pacte avec tes yeux. Fixe l'heure où ton téléphone quitte ta chambre. Et si tu es déjà pris, ne reste pas seul avec cela : parles-en à une personne sûre."
     },
     {
-     "texte": "On te blesse, on te trahit, et la colère monte. La colère n'est pas toujours un péché. Mais ne la garde pas jusqu'au lendemain. Une colère qu'on garde donne une place au diable. Règle vite les conflits, et laisse la vengeance à Dieu."
+     "sous_titre": "Troisième piège : la colère gardée"
     },
     {
      "verset": "Ép 4:26-27"
     },
     {
-     "sous_titre": "Le mensonge"
+     "texte": "La colère peut arriver, dit Paul, mais elle ne doit pas dormir chez toi. Une colère qui passe la nuit laisse la porte ouverte, et quelqu'un entre. Règle ce que tu peux régler aujourd'hui, et laisse la vengeance à Dieu."
     },
     {
-     "texte": "On ment pour éviter un problème, pour paraître important ou pour cacher une faute. Dieu a horreur du mensonge, et il aime la vérité. Dis la vérité, même si tu y perds quelque chose."
+     "sous_titre": "Quatrième piège : le mensonge"
+    },
+    {
+     "texte": "On ment pour éviter un problème, pour paraître plus grand ou pour cacher une faute. Et il faut un deuxième mensonge pour porter le premier."
     },
     {
      "verset": "Pr 12:22"
     },
     {
-     "sous_titre": "Le retour aux anciennes pratiques"
+     "texte": "Dis la vérité, même si elle te coûte quelque chose. Celui qui dit vrai n'a pas besoin de se souvenir de ce qu'il a raconté."
     },
     {
-     "texte": "La maladie, le chômage ou un problème de famille durent. Quelqu'un te dit : « Va voir le féticheur ou le voyant, juste pour essayer. » C'est un grave danger. Dieu interdit ces pratiques. Jésus est plus fort. Continue de prier, et demande à des frères de prier avec toi."
+     "sous_titre": "Cinquième piège : retourner chez le féticheur"
+    },
+    {
+     "texte": "Un enfant est malade, et la prière semble rester sans réponse. Un parent te dit : « Va voir le voyant, juste pour essayer. » C'est l'un des pièges les plus dangereux, car il vient quand on souffre, et souvent de ceux qui nous aiment."
     },
     {
      "verset": "Dt 18:10-12"
     },
     {
-     "sous_titre": "Le découragement"
+     "texte": "Dieu ne nous interdit pas cela pour nous priver d'une aide. Il nous protège d'un maître qui demande toujours à être payé. Emmène ton enfant chez le médecin, appelle des frères pour prier, et tiens bon. Jésus est plus fort."
     },
     {
-     "texte": "Une voix te dit : « Prier ne sert à rien. Dieu m'a oublié. Abandonne. » Ne l'écoute pas. Dieu te dit : « Ne crains rien, car je suis avec toi. »"
+     "sous_titre": "Sixième piège : le découragement"
+    },
+    {
+     "texte": "C'est le plus discret. Une voix dit : « Prier ne sert à rien. Dieu t'a oublié. » Laisse Dieu répondre lui-même :"
     },
     {
      "verset": "És 41:10"
+    },
+    {
+     "texte": "Compte ce que Dieu promet : je suis avec toi, je te fortifie, je viens, je te soutiens. Lis ce verset à voix haute les jours où tu n'as plus de force."
+    },
+    {
+     "texte": "Six pièges, et peut-être un seul qui porte ton nom. On ne part pas à cette bataille en chemise."
     }
    ],
    "numero": "8"
   },
   {
-   "titre": "Habillé pour le combat",
+   "titre": "Habillé avant l'aube : l'armure de Dieu",
    "references": [
     "Éphésiens 6:13-18"
    ],
    "blocs": [
     {
-     "texte": "Paul compare le chrétien à un soldat. Dieu lui donne une armure complète : la ceinture, la cuirasse, les chaussures, le bouclier, le casque et l'épée."
+     "texte": "Paul est prisonnier quand il écrit aux Éphésiens. Il choisit l'image d'un soldat, et il nous en décrit l'équipement :"
     },
     {
-     "verset": "Ép 6:13-18"
+     "verset": "Ép 6:13-17"
     },
     {
-     "texte": "Tu verras chaque pièce dans la leçon « Le prisonnier qui parlait d'armure ». Pour l'instant, retiens une chose : un soldat s'habille avant le combat, pas pendant le combat. Prie donc le matin, avant que la tentation arrive."
+     "texte": "Six pièces : la vérité, la justice, le zèle, la foi, le salut, et l'épée, qui est la Parole de Dieu. Tu les verras une par une dans une autre leçon. Retiens aujourd'hui deux choses."
+    },
+    {
+     "sous_titre": "Toutes, et non quelques-unes"
+    },
+    {
+     "texte": "Paul écrit « toutes les armes ». Une cuirasse sans casque, c'est un soldat en danger. Tu peux beaucoup prier et mentir au travail. Tu peux connaître la Bible et garder une rancune. L'ennemi ne frappe pas là où tu es protégé. Il cherche l'endroit nu."
+    },
+    {
+     "sous_titre": "Avant, et non pendant"
+    },
+    {
+     "texte": "On ne met pas sa cuirasse au milieu des flèches. Habille-toi le matin. Avant de sortir, dis à Dieu : « Seigneur, voici ma journée, et voici l'heure où je suis faible. Garde-moi. » C'est ce que Jésus nous a appris à demander : « Délivre-nous du malin. »"
+    },
+    {
+     "texte": "Un soldat bien habillé ne dort pourtant pas au milieu du camp ennemi. Il faut aussi des murs."
     }
    ],
    "numero": "9"
   },
   {
-   "titre": "Des barrières simples",
+   "titre": "Des murs autour de la cour : quatre barrières simples",
    "references": [
     "Romains 13:14",
     "Proverbes 13:20",
@@ -384,44 +510,47 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Ne prépare pas ta chute"
-    },
-    {
-     "texte": "La Bible nous demande de ne pas nourrir les mauvais désirs. Tu sais peut-être qu'un lieu, une application ou une personne te fait tomber. Mets une barrière. Supprime l'application. Change de chemin. Change d'habitude."
+     "sous_titre": "Première barrière : ne prépare pas ta chute"
     },
     {
      "verset": "Rm 13:14"
     },
     {
-     "sous_titre": "Choisis bien tes amis"
+     "texte": "« N'ayez pas soin de la chair » : ne lui fais pas ses courses. Celui qui veut arrêter de boire et qui garde une bouteille « pour les invités » a déjà prévu sa chute. Supprime l'application, change de chemin, efface le numéro. Cela te paraît exagéré ? Demande à ceux qui sont tombés."
     },
     {
-     "texte": "Nos amis nous tirent vers le haut ou vers le bas. Aime tout le monde, même ceux qui ne croient pas. Mais choisis des amis sages pour partager tes secrets et tes décisions."
+     "sous_titre": "Deuxième barrière : choisis bien tes proches"
     },
     {
      "verset": "Pr 13:20"
     },
     {
-     "sous_titre": "Ne reste pas seul"
+     "texte": "Aime tout le monde, et mange avec tout le monde, comme Jésus. Mais ne donne pas à n'importe qui la clé de tes décisions. On finit toujours par marcher au pas de celui avec qui l'on marche."
     },
     {
-     "texte": "Trouve un frère, si tu es un homme, ou une sœur, si tu es une femme. Choisis une personne de confiance. Dis-lui tes luttes, et demande-lui de prier avec toi. Le péché perd beaucoup de sa force quand il n'est plus secret."
+     "sous_titre": "Troisième barrière : parle à quelqu'un"
     },
     {
      "verset": "Jc 5:16"
     },
     {
-     "sous_titre": "Prends soin de ton corps"
+     "texte": "Un péché secret ressemble à une moisissure : il pousse dans le noir. Le jour où tu en parles à un frère, si tu es un homme, ou à une sœur, si tu es une femme, il perd déjà une grande partie de sa force. Choisis une personne qui prie et qui sait se taire."
     },
     {
-     "texte": "On tombe plus facilement quand on est fatigué, affamé, seul ou en colère. Dors assez. Pose ton téléphone avant la nuit. Règle les conflits avant de dormir. Ces choses sont simples, mais elles te protègent beaucoup."
+     "sous_titre": "Quatrième barrière : prends soin de ton corps"
+    },
+    {
+     "texte": "Un jour, le prophète Élie voulait mourir. Dieu lui a d'abord donné du sommeil, du pain et de l'eau (1 Rois 19:4-8). On tombe plus vite quand on est épuisé, affamé, seul ou en colère. Dormir assez, manger, marcher un peu : ces petites choses protègent aussi une âme."
+    },
+    {
+     "texte": "Lot n'avait pas mis de barrière entre sa tente et la ville. Retournons dans la plaine, et suivons-le pas à pas."
     }
    ],
    "numero": "10"
   },
   {
    "numero": "11",
-   "titre": "La tente de Lot",
+   "titre": "La tente de Lot : jusqu'où peut-on s'approcher ?",
    "references": [
     "Gn 13:8-13",
     "Gn 14:12",
@@ -430,60 +559,63 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Un choix fait avec les yeux"
+     "sous_titre": "Premier pas : il a regardé"
     },
     {
-     "texte": "Abram et son neveu Lot avaient beaucoup de troupeaux. Le pays ne suffisait plus pour les deux. Leurs bergers se disputaient. Abram, qui était généreux, laissa Lot choisir le premier : « Si tu vas à gauche, j'irai à droite ; si tu vas à droite, j'irai à gauche. »"
+     "texte": "Abram et son neveu Lot ont trop de troupeaux pour la même terre. Leurs bergers se disputent. Abram, qui est le plus âgé, laisse généreusement le jeune choisir le premier. Et Lot choisit avec ses yeux :"
     },
     {
-     "verset": "Gn 13:8-13"
+     "verset": "Gn 13:10-11"
     },
     {
-     "texte": "Lot leva les yeux, et il vit la plaine du Jourdain. Elle était entièrement arrosée, comme un jardin. Il la choisit. La Bible ajoute qu'il « dressa ses tentes jusqu'à Sodome ». Or les gens de Sodome étaient très méchants."
+     "texte": "L'herbe, l'eau, les affaires : tout était bon. La Bible ne dit pas qu'il a demandé l'avis de Dieu, ni celui de son oncle. Avant un travail, un mariage ou un déménagement, posons-nous cette question : ai-je seulement regardé si la plaine est verte ?"
     },
     {
-     "sous_titre": "Pas après pas"
+     "sous_titre": "Deuxième pas : il s'est approché"
     },
     {
-     "texte": "D'abord, Lot a regardé. Il a choisi ce qui était beau. La Bible ne dit pas qu'il a demandé l'avis de Dieu."
+     "verset": "Gn 13:12-13"
     },
     {
-     "texte": "Ensuite, il a planté ses tentes jusqu'à Sodome. Il n'était pas encore dans la ville, mais il était tout près."
+     "texte": "« Jusqu'à Sodome. » Il savait quel genre de ville c'était. Mais on peut habiter à côté sans être dedans, n'est-ce pas ?"
     },
     {
-     "texte": "Puis, au chapitre suivant, il habite à Sodome. Des ennemis attaquent la ville. Ils prennent Lot et ses biens."
+     "sous_titre": "Troisième pas : il y habite"
     },
     {
-     "verset": "Gn 14:12"
+     "texte": "Au chapitre suivant, des rois attaquent la ville et enlèvent Lot avec ses biens. Le texte dit simplement qu'il « demeurait à Sodome » (Genèse 14:12). Personne ne nous raconte le jour du déménagement. Il n'y a pas eu de grande décision. Abram risque sa vie pour le délivrer, et Lot retourne pourtant vivre là-bas."
     },
     {
-     "texte": "Plus tard, des anges arrivent à Sodome. Ils trouvent Lot assis à la porte de la ville (Genèse 19:1). C'était l'endroit où les gens importants se réunissaient. Lot faisait maintenant partie de la ville."
+     "sous_titre": "Quatrième pas : il y a sa place"
     },
     {
-     "sous_titre": "Un juste tourmenté"
+     "texte": "Des années plus tard, deux anges arrivent. Lot est « assis à la porte de Sodome » (Genèse 19:1), là où se réunissaient les gens importants. Des hommes de la ville avaient pris ses filles pour femmes. Il avait des racines."
     },
     {
-     "texte": "Pourtant, Lot n'était pas devenu comme les gens de Sodome. Pierre l'appelle « le juste Lot ». Ce qu'il voyait et entendait chaque jour le faisait souffrir."
+     "texte": "Était-il devenu méchant ? Non. Et c'est peut-être le plus triste :"
     },
     {
      "verset": "2 P 2:7-8"
     },
     {
-     "texte": "Lot souffrait, mais il restait. Dieu l'a sauvé avant de détruire la ville. Mais Lot a perdu sa maison et sa femme."
+     "texte": "Chaque jour, son âme souffrait. Et chaque soir, il rentrait chez lui, au même endroit. On peut détester un lieu et ne pas réussir à en partir. Quand les anges lui ont dit de fuir, « il tardait ». Ils ont dû le prendre par la main (Genèse 19:16). Il a sauvé sa vie. Il a perdu sa maison et sa femme."
     },
     {
-     "sous_titre": "Ne plante pas ta tente près de Sodome"
+     "sous_titre": "Où est ta tente ?"
     },
     {
-     "texte": "Beaucoup de chutes ne commencent pas par un grand péché. Elles commencent par une tente plantée trop près. On se dit : « Je vais juste regarder ce site. Je vais juste accepter ce cadeau. Je vais juste parler avec cette personne mariée. »"
+     "texte": "Peu de chutes commencent par un grand péché. Elles commencent par une petite phrase : « Je vais juste regarder. » « Je vais juste répondre à ce message. » « Je vais juste emprunter dans la caisse, et je rendrai lundi. »"
     },
     {
-     "texte": "Ne demande donc pas : « Jusqu'où puis-je aller sans pécher ? » Demande plutôt : « Comment rester loin de ce qui peut me faire tomber ? » Regarde où ta tente est plantée. Si elle est trop près, déplace-la aujourd'hui."
+     "texte": "Nous demandons souvent : « Jusqu'où puis-je aller sans pécher ? » C'est la question de quelqu'un qui plante une tente. Demande plutôt : « Comment rester près de Dieu ? » Regarde de quel côté s'ouvre ta tente. Si elle s'ouvre vers Sodome, ne prie pas seulement pour être fort. Déplace-la aujourd'hui."
+    },
+    {
+     "texte": "« Mais pour moi, c'est trop tard, je suis déjà dans la ville. » Alors lis encore cette page."
     }
    ]
   },
   {
-   "titre": "Et si je tombe ?",
+   "titre": "Le juste qui se relève : que faire après une chute",
    "references": [
     "1 Jean 1:9",
     "Romains 6:14",
@@ -491,34 +623,49 @@
    ],
    "blocs": [
     {
-     "texte": "Tu tomberas peut-être. Ce n'est pas la fin. La Bible dit que le juste tombe sept fois, et qu'il se relève."
+     "sous_titre": "Sept fois"
     },
     {
      "verset": "Pr 24:16"
     },
     {
+     "texte": "La Bible n'appelle pas « juste » celui qui ne tombe jamais. Elle l'appelle juste, et elle le voit par terre. La différence avec l'autre, c'est qu'il se relève."
+    },
+    {
      "sous_titre": "Reviens tout de suite"
     },
     {
-     "texte": "Ne te cache pas loin de Dieu. Souviens-toi du roi David, dans la leçon « Le secret qui rongeait le roi ». Dis ton péché à Dieu, sans excuse. Il pardonne."
+     "texte": "Après une chute, l'ennemi change de voix. Avant, il disait : « Ce n'est rien, tout le monde le fait. » Après, il dit : « C'est trop grave, n'ose plus prier. » Les deux phrases sont des mensonges. Ne laisse pas passer trois semaines avant de revenir. Adam s'est caché derrière les arbres, et Dieu l'a cherché quand même. Dis ton péché sans excuse :"
     },
     {
      "verset": "1 Jn 1:9"
     },
     {
-     "sous_titre": "Répare et apprends"
+     "texte": "Et si tu entends encore l'accusateur, réponds-lui avec cette autre phrase de Jean : « Si quelqu'un a péché, nous avons un avocat auprès du Père, Jésus-Christ le juste » (1 Jean 2:1)."
     },
     {
-     "texte": "As-tu blessé quelqu'un ? Demande-lui pardon, et répare ce que tu peux. Puis demande-toi : « Quelle porte était ouverte ? À quel moment ? À quel endroit ? » Ta chute peut t'apprendre à gagner la prochaine fois."
+     "sous_titre": "Répare, et apprends"
     },
     {
-     "sous_titre": "Crois à la grâce"
+     "texte": "As-tu blessé quelqu'un ? Va lui demander pardon, et répare ce que tu peux. Puis cherche, avec calme : quelle porte était ouverte ? À quelle heure ? Quelle barrière manquait ? Un bon entraîneur regarde de nouveau le match perdu, non pour humilier ses joueurs, mais pour gagner le suivant."
     },
     {
-     "texte": "La grâce de Dieu ne te permet pas de pécher. Elle te relève, et elle te change. Le péché n'est plus ton maître. Que Dieu te fortifie, et qu'il te donne de marcher dans la victoire de Jésus."
+     "sous_titre": "Sous la grâce"
     },
     {
      "verset": "Rm 6:14"
+    },
+    {
+     "texte": "La grâce n'est pas une permission de pécher. Elle est la force de ne plus obéir à l'ancien maître. Le péché peut encore crier son ordre. Il n'a plus le droit de te commander."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Une tente, une plaine verte, une ville au bout. La tentation avance à petits pas, et on l'arrête aussi avec de petits pas : un regard que l'on détourne, une porte que l'on ferme, un verset que l'on dit, un frère que l'on appelle."
+    },
+    {
+     "texte": "Jésus a été tenté, et il a vaincu. Il connaît ton combat, il a préparé la sortie, et quand tu tardes, il te tend la main. Prends-la. Et ce soir, avant de dormir, déplace ta tente de quelques pas vers Dieu."
     }
    ],
    "numero": "12"

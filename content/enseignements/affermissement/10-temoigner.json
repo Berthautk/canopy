@@ -8,18 +8,18 @@
  "decision": "Je choisis une personne de mon entourage à qui je vais parler de Jésus cette semaine.",
  "image": "/assets/temoignage/temoignage-au-micro.webp",
  "verset_de_base": "Ac 1:8",
- "lecture_minutes": 24,
+ "lecture_minutes": 29,
  "objectifs": [
   "Comprendre que tout chrétien est appelé à être témoin.",
   "Savoir ce qu'est un témoignage et ce qu'il n'est pas.",
   "Préparer son propre témoignage en trois temps.",
   "Vaincre la honte et la peur par la puissance du Saint-Esprit."
  ],
- "introduction": "Le prophète Jérémie est fatigué. On se moque de lui tous les jours. Il veut se taire, et ne plus jamais parler de Dieu. Mais il n'y arrive pas. Il dit : « Il y a dans mon cœur comme un feu dévorant qui est renfermé dans mes os. »\n\nAvant de monter au ciel, Jésus a dit à ses disciples : « Vous serez mes témoins. » Il te le dit aussi. Dieu veut se servir de toi pour que d'autres le connaissent. Nous allons voir ce qu'est un témoin, comment préparer ton témoignage, et comment vaincre la peur.",
+ "introduction": "Le prophète Jérémie est fatigué. Un chef du temple l'a frappé et l'a fait mettre en prison. Dès qu'il ouvre la bouche, on se moque de lui. Alors il décide de se taire. Fini, il ne prononcera plus le nom de Dieu. Mais il n'y arrive pas. Il dit : « Il y a dans mon cœur comme un feu dévorant qui est renfermé dans mes os. » (Jérémie 20:9)\n\nAs-tu déjà senti cela ? Ou bien, au contraire, quand il faut parler de Jésus, sens-tu surtout ta gorge se serrer et tes mains devenir froides ? Beaucoup de croyants aiment vraiment Jésus, et personne autour d'eux ne le sait.\n\nAvant de monter au ciel, Jésus a dit à ses disciples : « Vous serez mes témoins. » Cette leçon va t'aider à le devenir, simplement, avec ta voix et ton histoire. Nous verrons d'abord qui est appelé, et ce que fait un témoin. Nous parlerons de ta vie, puis de tes mots, et nous préparerons ton témoignage. Ensuite, quatre lépreux, une femme cachée et un prisonnier nous encourageront. Enfin, nous reviendrons vers le feu de Jérémie, et nous regarderons la peur en face.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Tu es déjà témoin",
+   "titre": "« Vous serez mes témoins » : l'affaire de tous",
    "references": [
     "Actes 1:8",
     "Actes 8:4",
@@ -27,34 +27,52 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Ce n'est pas seulement le travail du pasteur"
+     "sous_titre": "Les dernières paroles de Jésus sur la terre"
     },
     {
-     "texte": "Beaucoup de chrétiens pensent que seul le pasteur doit parler de Jésus. Mais Jésus a dit à ses disciples : « Vous serez mes témoins. » Un disciple de Jésus est un témoin. C'est ce que tu es, avant d'être ce que tu fais."
+     "texte": "Les disciples posent une question sur la fin des temps. Ils voudraient une date. Jésus leur donne une mission :"
     },
     {
      "verset": "Ac 1:8"
     },
     {
-     "texte": "Un jour, à Jérusalem, on s'est mis à persécuter les chrétiens. Persécuter, c'est faire souffrir quelqu'un à cause de sa foi. Beaucoup ont fui. Les apôtres sont restés, et les simples croyants sont partis. Partout où ils passaient, ils parlaient de Jésus. L'Évangile a voyagé grâce à des gens ordinaires, comme toi."
+     "texte": "Regarde le chemin que dessine cette phrase. Jérusalem, c'est la ville où ils sont. La Judée, c'est la région autour. La Samarie, ce sont les gens avec qui l'on ne s'entend pas. Et puis le bout du monde. Pour toi aussi, cela commence par la rue où tu habites."
+    },
+    {
+     "texte": "Et remarque le verbe. Jésus n'a pas dit : « Certains feront du témoignage. » Il a dit : « Vous serez. » C'est ce que tu es, avant d'être ce que tu fais."
+    },
+    {
+     "sous_titre": "Des inconnus sur les routes"
+    },
+    {
+     "texte": "« Moi, je ne suis pas pasteur. » Les premiers chrétiens auraient pu le dire aussi. Mais un jour, une grande persécution éclate à Jérusalem : on fait souffrir les croyants à cause de leur foi. Tous s'enfuient, sauf les apôtres. Les prédicateurs restent donc dans la ville, et les simples croyants partent sur les routes, avec leurs enfants et quelques bagages. Que font-ils ?"
     },
     {
      "verset": "Ac 8:4"
     },
     {
-     "sous_titre": "Tu es un ambassadeur"
+     "texte": "Nous ne connaissons pas leurs noms. C'étaient des mères, des artisans, des jeunes. Ils avaient tout perdu, et ils avaient encore une bonne nouvelle à donner. L'Évangile a voyagé dans la bouche de gens comme toi."
     },
     {
-     "texte": "Un ambassadeur représente son pays dans un pays étranger. Paul dit que nous sommes les ambassadeurs de Christ. Au travail, au marché, à l'école et dans ton quartier, tu représentes Jésus."
+     "sous_titre": "Un ambassadeur au marché"
+    },
+    {
+     "texte": "Paul emploie une autre image :"
     },
     {
      "verset": "2 Co 5:20"
+    },
+    {
+     "texte": "Un ambassadeur ne parle pas de lui-même. Il représente celui qui l'envoie, même quand il achète des tomates. Au travail, à l'école, dans le taxi, tu représentes Jésus. C'est un grand honneur, et cela peut faire peur."
+    },
+    {
+     "texte": "Mais rassure-toi. On ne te demande pas de savoir tout expliquer. On te demande d'être un témoin. Que fait un témoin ?"
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "L'aveugle qui voyait",
+   "titre": "L'aveugle qui voyait : dire ce que l'on a vu",
    "references": [
     "Jean 9:25",
     "Marc 5:19-20",
@@ -62,40 +80,55 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Dire ce qu'on a vu"
+     "sous_titre": "Un homme devant ses juges"
     },
     {
-     "texte": "Au tribunal, un témoin ne fait pas un grand discours. Il raconte ce qu'il a vu. Jésus a guéri un homme aveugle. Des chefs religieux l'ont interrogé. Il ne savait pas répondre à toutes leurs questions. Mais il savait une chose : avant, il était aveugle, et maintenant, il voyait. Personne ne pouvait dire le contraire."
+     "texte": "Au tribunal, on ne demande pas au témoin de connaître toutes les lois. On lui demande : « Qu'avez-vous vu ? » Un jour, Jésus a rendu la vue à un homme aveugle de naissance. Des chefs religieux l'ont fait venir. Ils voulaient lui faire dire que Jésus était un pécheur. Eux avaient étudié pendant des années. Lui avait mendié. Écoute sa réponse :"
     },
     {
      "verset": "Jn 9:25"
     },
     {
-     "texte": "Ton témoignage, c'est ce que Jésus a fait dans ta vie. Tu n'as pas besoin de longues études pour le raconter."
+     "texte": "Il a commencé par avouer : « Je ne sais. » Il ne connaissait pas la réponse à leur question, et il l'a dit sans honte. Puis il a posé sur la table la seule chose qu'il savait. Que peut-on répondre à un homme qui voit ?"
+    },
+    {
+     "texte": "Voilà ton témoignage : ce que Jésus a fait dans ta vie. On peut discuter une idée. On discute mal une vie changée. Et le jour où l'on te pose une question trop difficile, tu as le droit de répondre : « Je ne sais pas, je vais chercher. Mais voici ce que je sais. »"
     },
     {
      "sous_titre": "Commence par ta maison"
     },
     {
-     "texte": "Jésus a libéré un homme que des démons tourmentaient. Cet homme voulait partir avec lui. Mais Jésus lui a demandé de rentrer chez lui, et de raconter à sa famille ce que Dieu avait fait. Tes proches t'ont connu avant. Ils verront mieux que les autres ce qui a changé."
+     "texte": "Un autre homme vivait dans les tombeaux, tourmenté par des démons. Jésus l'a libéré. Il voulait partir avec Jésus, monter dans la barque, voyager. On le comprend ! Mais Jésus lui a donné un autre voyage :"
     },
     {
      "verset": "Mc 5:19-20"
     },
     {
-     "sous_titre": "Quand le cœur est plein"
+     "texte": "« Vers les tiens. » C'est souvent le plus difficile, car ils connaissent nos défauts. Mais c'est aussi le plus fort. Ils t'ont connu avant. Les autres entendront ton histoire, et eux verront la différence."
     },
     {
-     "texte": "Les chefs ont interdit à Pierre et à Jean de parler de Jésus. Ils ont répondu qu'ils ne pouvaient pas se taire. Quand une chose merveilleuse nous arrive, nous en parlons. Le témoignage vient d'un cœur plein."
+     "texte": "Jésus lui a même donné le contenu de son message : ce que le Seigneur t'a fait, et comment il a eu pitié de toi. Il n'y a rien à ajouter."
+    },
+    {
+     "sous_titre": "Cela déborde"
+    },
+    {
+     "texte": "Quand une fille se marie, quand un fils réussit son examen, faut-il obliger la mère à en parler ? Elle le raconte à tout le quartier. Pierre et Jean vivaient cela. On leur interdisait de parler de Jésus, et ils ont répondu :"
     },
     {
      "verset": "Ac 4:20"
+    },
+    {
+     "texte": "« Nous ne pouvons pas ne pas parler. » Le vrai témoignage n'est pas d'abord un devoir. C'est un cœur trop plein."
+    },
+    {
+     "texte": "Mais avant que ta bouche s'ouvre, les gens ont déjà lu quelque chose."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Ta vie parle avant toi",
+   "titre": "Ta vie parle avant toi : la lampe et la parole",
    "references": [
     "Matthieu 5:14-16",
     "1 Pierre 3:15-16",
@@ -103,117 +136,150 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Une lumière qu'on voit"
-    },
-    {
-     "texte": "Jésus dit que nous sommes la lumière du monde. Avant d'écouter tes paroles, les gens regardent ta vie. Ils voient comment tu travailles. Ils voient comment tu traites ta famille, et comment tu réagis quand on te fait du mal."
+     "sous_titre": "Une ville sur la montagne"
     },
     {
      "verset": "Mt 5:14-16"
     },
     {
-     "texte": "Si tu parles de Jésus le dimanche, et si tu triches le lundi, ton collègue ne t'écoutera pas. Mais si ta vie change, quelqu'un te demandera un jour : « Pourquoi es-tu différent ? »"
+     "texte": "Le boisseau était une sorte de seau pour mesurer le grain. Qui allumerait une lampe pour la couvrir d'un seau ? Une ville bâtie sur une montagne, la nuit, se voit de loin, même si personne ne crie : « Nous sommes là ! »"
     },
     {
-     "sous_titre": "Sois prêt à répondre"
+     "texte": "Tes voisins ne lisent peut-être pas la Bible, mais ils te lisent, toi. Ils voient comment tu parles à ta femme, comment tu rends la monnaie, ce que tu fais quand on t'insulte. Si je chante le dimanche et que je triche le lundi, mon collègue a tout compris, et il a compris le contraire de l'Évangile."
     },
     {
-     "texte": "Pierre nous demande d'être toujours prêts à expliquer notre espérance, avec douceur et respect. Prépare donc ta réponse. Et parle sans agresser personne."
+     "texte": "Dois-je donc attendre d'être parfait pour parler ? Non, car je me tairais toujours. Quand tu as mal agi, va demander pardon. Un chrétien qui dit : « J'ai eu tort » fait parfois plus pour Jésus que dix sermons."
     },
     {
-     "verset": "1 P 3:15-16"
+     "sous_titre": "Prêt à répondre"
     },
     {
-     "sous_titre": "Sois sage"
+     "texte": "Un jour, quelqu'un te dira : « Comment fais-tu pour rester calme ? » Voilà la porte. Pierre nous demande de nous y préparer :"
     },
     {
-     "texte": "Choisis le bon moment. Écoute avant de parler. Ne force personne. On ne parle pas de la même façon à un voisin musulman, à un ami qui ne croit pas en Dieu, ou à un cousin qui va à l'église sans connaître Jésus. Dans Yeshaya, la rubrique « Approches » peut t'aider."
+     "verset": "1 P 3:15"
     },
     {
-     "verset": "Col 4:5"
+     "texte": "Lis bien les deux petits mots : « avec douceur et respect ». On peut avoir raison et fermer un cœur pour dix ans. Ton but n'est pas de gagner une discussion. C'est de gagner une personne."
+    },
+    {
+     "sous_titre": "Sage envers chacun"
+    },
+    {
+     "verset": "Col 4:5-6"
+    },
+    {
+     "texte": "Le sel donne du goût, mais personne ne mange une poignée de sel. Choisis le moment, écoute longtemps, ne force personne. « À chacun », dit Paul : on ne parle pas de la même façon à un voisin musulman, à un ami qui ne croit plus en rien, et à un cousin qui va à la messe ou au culte sans connaître Jésus. Dans Yeshaya, la rubrique « Approches » peut t'aider."
+    },
+    {
+     "texte": "La porte s'ouvre, et l'on te regarde. Que vas-tu dire ? Préparons-le maintenant."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Trois minutes pour raconter",
+   "titre": "Trois minutes pour raconter : préparer son témoignage",
    "references": [
     "Jean 1:41",
     "Jean 1:45-46"
    ],
    "blocs": [
     {
-     "sous_titre": "Trois parties simples"
+     "texte": "Le trajet est court, la pause aussi. Trois minutes suffisent. Prends une feuille, et partage-la en trois."
     },
     {
-     "texte": "Tu peux préparer ton témoignage en trois parties. Avant : comment vivais-tu ? La rencontre : comment as-tu connu Jésus ? Depuis : qu'est-ce qui a changé ? Trois minutes suffisent. Dans Yeshaya, l'atelier « Mon témoignage en 3 minutes » t'aide à l'écrire."
+     "sous_titre": "Avant, la rencontre, depuis"
     },
     {
-     "sous_titre": "Quelques erreurs à éviter"
+     "texte": "Avant : comment vivais-tu, et qu'est-ce qui te manquait ? Un exemple suffit. La rencontre : comment as-tu connu Jésus, et qu'as-tu compris ? C'est le centre, prends-y ton temps. Depuis : qu'est-ce qui a changé, pour de vrai ? Dis aussi ce qui n'est pas encore changé. Les gens croient plus facilement une personne honnête."
     },
     {
-     "texte": "N'exagère pas. La vérité suffit. Ne donne pas trop de détails sur tes péchés. N'utilise pas des mots que les gens ne comprennent pas. Parle surtout de Jésus. À la fin, pose une question simple, par exemple : « Et toi, qu'en penses-tu ? »"
+     "texte": "Tu as grandi dans une famille chrétienne, et tu n'as pas d'histoire extraordinaire ? Remercie Dieu ! Raconte le jour où la foi de tes parents est devenue la tienne. Un enfant sauvé de la noyade et un enfant gardé loin de l'eau ont tous les deux un père qui les aime. Dans Yeshaya, l'atelier « Mon témoignage en 3 minutes » t'aide à écrire le tien."
+    },
+    {
+     "sous_titre": "Trois pièges à éviter"
+    },
+    {
+     "texte": "Premier piège : exagérer. Dieu n'a pas besoin de nos mensonges pour être grand. Deuxième piège : raconter ses péchés avec tant de détails que l'on ne voit plus que cela. Troisième piège : parler comme à l'église. « Sanctifié », « délivrance », « onction » : ton voisin entend une langue étrangère. Dis les choses comme à un ami."
+    },
+    {
+     "texte": "Relis ta feuille et compte. Combien de fois as-tu écrit « je » ? Combien de fois as-tu écrit « Jésus » ? Il est le héros de l'histoire."
     },
     {
      "sous_titre": "« Viens, et vois »"
     },
     {
-     "texte": "André a rencontré Jésus, et il est allé chercher son frère. Philippe a parlé de Jésus à Nathanaël. Nathanaël ne le croyait pas. Philippe ne s'est pas disputé avec lui. Il lui a répondu : « Viens, et vois. » Toi aussi, invite quelqu'un à l'église, ou propose-lui de lire un passage de la Bible avec toi."
-    },
-    {
-     "verset": "Jn 1:41"
+     "texte": "Et si la personne se moque ? Philippe venait de rencontrer Jésus. Il court le dire à son ami Nathanaël :"
     },
     {
      "verset": "Jn 1:45-46"
+    },
+    {
+     "texte": "Philippe aurait pu se fâcher, ou défendre Nazareth pendant une heure. Il a dit trois mots : « Viens, et vois. » La veille, André avait fait la même chose avec son frère, « et il le conduisit vers Jésus » (Jean 1:42). Ce frère s'appelait Simon Pierre. André n'a peut-être jamais prêché devant une foule. Il a amené celui qui le ferait."
+    },
+    {
+     "texte": "Alors termine ton témoignage par une question simple : « Et toi, qu'en penses-tu ? » Ou par une invitation : un repas, un culte, un chapitre de Marc à lire ensemble."
+    },
+    {
+     "texte": "Tu as ta feuille, et tu te dis : « Qui suis-je pour aller annoncer cela ? » Approche-toi de la porte de Samarie. Quatre hommes y sont assis."
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "Quatre lépreux et une bonne nouvelle",
+   "titre": "Quatre lépreux et une bonne nouvelle : ne pas la garder pour soi",
    "references": [
     "2 Rois 7:3-9",
     "Proverbes 24:11-12"
    ],
    "blocs": [
     {
-     "sous_titre": "Une ville qui meurt de faim"
+     "sous_titre": "Entre la faim et l'ennemi"
     },
     {
-     "texte": "Une armée entoure la ville de Samarie. Plus personne ne peut entrer ni sortir. Les gens meurent de faim. À la porte de la ville, il y a quatre lépreux. La lèpre est une maladie grave de la peau. Les lépreux vivaient à l'écart. Ils savent qu'ils vont mourir s'ils restent là. Ils décident d'aller dans le camp des ennemis."
+     "texte": "L'armée syrienne entoure la ville de Samarie. Plus rien n'entre. La faim est si terrible que l'on achète très cher une tête d'âne. Dehors, près de la porte, il y a quatre lépreux. Leur maladie les oblige à vivre à l'écart. Personne ne pense à eux. Ils raisonnent ainsi :"
     },
     {
-     "verset": "2 R 7:3-9"
+     "verset": "2 R 7:3-4"
     },
     {
-     "sous_titre": "Le camp est vide"
+     "texte": "« Resterons-nous ici jusqu'à ce que nous mourions ? » Ils n'ont plus rien à perdre. Ils se lèvent, à la tombée du jour."
     },
     {
-     "texte": "Quand ils arrivent, il n'y a plus personne. Dieu a fait entendre aux ennemis un bruit de chars et de chevaux. Ils ont fui dans la nuit, et ils ont tout laissé. Les quatre hommes mangent et boivent. Ils prennent de l'or et de l'argent, et ils les cachent."
+     "sous_titre": "Une table servie"
+    },
+    {
+     "texte": "Au camp, pas une voix. Les tentes sont là, les chevaux sont attachés, et tout est resté sur place. Dieu avait fait entendre aux ennemis le bruit d'une grande armée, et ils s'étaient enfuis. Les quatre hommes entrent, ils mangent, ils boivent. Ils prennent de l'or et ils le cachent. Puis ils recommencent dans une autre tente. Nous aurions fait pareil."
     },
     {
      "sous_titre": "« Nous n'agissons pas bien »"
     },
     {
-     "texte": "Puis ils s'arrêtent. Ils se disent : « Nous n'agissons pas bien ! Cette journée est une journée de bonne nouvelle. » Ils ont trouvé de quoi vivre, et toute une ville meurt de faim. Ils ne peuvent pas se taire. Alors ils vont prévenir le roi."
+     "texte": "Et soudain, ils s'arrêtent :"
     },
     {
-     "sous_titre": "Et nous ?"
+     "verset": "2 R 7:9"
     },
     {
-     "texte": "Nous avons trouvé Jésus, le pain de vie. Autour de nous, des gens vivent dans la peur et sans espérance. Pouvons-nous garder cette nouvelle pour nous ?"
+     "texte": "À quelques pas de là, des enfants pleurent de faim derrière un mur, et la nourriture est à eux ! Ils ne savent pas que l'ennemi est parti. Il leur manque seulement quelqu'un pour le dire."
     },
     {
-     "texte": "Regarde aussi qui a porté la nouvelle. Ce n'étaient pas des hommes importants. C'étaient quatre malades que tout le monde évitait. Dieu peut donc se servir de toi."
+     "sous_titre": "Nous sommes ces hommes"
     },
     {
-     "verset": "Pr 24:11-12"
+     "texte": "Nous étions des mendiants. Nous avons trouvé une table servie, que nous n'avions pas préparée. Jésus a vaincu l'ennemi, et beaucoup ne le savent pas. Ils ont peur de la mort, ils paient des féticheurs, ils pensent que Dieu les déteste. Derrière quel mur, près de toi, quelqu'un a-t-il encore faim ?"
+    },
+    {
+     "texte": "Témoigner, ce n'est pas dire : « Je suis meilleur que toi. » C'est un mendiant qui montre à un autre mendiant où il a trouvé du pain. Et regarde qui Dieu a choisi pour sauver toute une ville : quatre malades que l'on tenait à l'écart."
+    },
+    {
+     "texte": "Le roi, d'abord, ne les a pas crus. Mais ils avaient parlé. D'autres gardent la nouvelle pour eux par honte plutôt que par oubli. Jésus a rencontré l'une d'elles."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "La femme qui voulait repartir en secret",
+   "titre": "La femme qui voulait repartir en secret : oser le dire",
    "references": [
     "Marc 5:25-34",
     "Psaume 107:2",
@@ -221,43 +287,49 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Une guérison cachée"
+     "sous_titre": "Douze ans"
     },
     {
-     "texte": "Une femme perdait du sang depuis douze ans. Elle avait vu beaucoup de médecins. Elle avait dépensé tout son argent, et elle allait plus mal. Selon la loi, sa maladie la rendait impure. Elle vivait donc à l'écart. Elle se glisse dans la foule, et elle touche le vêtement de Jésus. Aussitôt, elle est guérie."
+     "texte": "Elle perd du sang depuis douze ans. Elle a vu beaucoup de médecins, elle a dépensé tout son argent, et elle va plus mal. La loi la déclare impure : on évite de la toucher. Un jour, elle entend parler de Jésus. Elle se glisse dans la foule, par derrière. Elle a un plan : toucher, guérir, disparaître."
     },
     {
-     "verset": "Mc 5:25-34"
+     "verset": "Mc 5:28-29"
     },
     {
-     "sous_titre": "« Qui a touché mes vêtements ? »"
+     "texte": "C'est fait. Personne n'a rien vu. Elle peut rentrer chez elle."
     },
     {
-     "texte": "Jésus s'arrête, et il pose cette question. La femme tremble. Elle se jette à ses pieds, et elle lui dit toute la vérité."
+     "sous_titre": "Il s'arrête"
     },
     {
-     "texte": "Jésus ne veut pas lui faire honte. Il l'appelle « ma fille ». Il lui dit : « Ta foi t'a sauvée ; va en paix. » Elle était venue en se cachant. Elle repart la tête haute, et toute la foule sait ce que Dieu a fait."
+     "texte": "Mais Jésus se retourne et demande : « Qui a touché mes vêtements ? » Les disciples trouvent la question étrange, car toute la foule le presse. Lui continue de regarder autour de lui. Il ne cherche pas une coupable. Il cherche une fille."
     },
     {
-     "sous_titre": "Raconte ce qu'il a fait"
+     "verset": "Mc 5:33-34"
     },
     {
-     "texte": "Jésus t'a peut-être libéré, consolé ou guéri, et tu n'en as parlé à personne. Les psaumes nous invitent à raconter ce que Dieu a fait pour nous. Si tu racontes pour donner la gloire à Dieu, ce n'est pas de l'orgueil."
+     "texte": "Elle « lui dit toute la vérité ». Imagine le silence, et cette voix qui tremble. Alors Jésus prononce un mot qu'elle n'avait sans doute pas entendu depuis longtemps : « Ma fille. » Elle était venue chercher une guérison. Elle repart avec un nom, avec la paix, et avec un honneur rendu devant tous. Si elle s'était enfuie, elle aurait été guérie, et personne ne l'aurait su."
     },
     {
-     "verset": "Ps 107:2"
+     "sous_titre": "Que Dieu l'entende, et les autres aussi"
     },
     {
      "verset": "Ps 66:16"
     },
     {
-     "texte": "Tu n'es pas obligé de tout dire à tout le monde. Certaines blessures se racontent d'abord à une personne de confiance."
+     "texte": "Jésus t'a peut-être délivré d'une grande peur, d'une dépendance ou d'un désespoir, et tu n'en as parlé à personne. Tu penses : « On dira que je me vante. » Si la gloire est pour lui, ce n'est pas de l'orgueil, c'est un remerciement. Et quelqu'un, dans la foule, porte peut-être la même maladie que toi, et se croit seul."
+    },
+    {
+     "texte": "Une précision importante. Personne n'a le droit de t'obliger à raconter en public une blessure, surtout une violence que tu as subie. Certaines choses se disent d'abord à une personne sûre, et parfois seulement à elle."
+    },
+    {
+     "texte": "Cette femme a parlé en tremblant, devant une foule. Un autre a parlé debout, les chaînes aux mains, devant un roi."
     }
    ]
   },
   {
    "numero": "7",
-   "titre": "Un homme enchaîné devant un roi",
+   "titre": "Un homme enchaîné devant un roi : Paul raconte",
    "references": [
     "Actes 26:9-18",
     "Actes 26:24-29",
@@ -265,83 +337,125 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Dans la salle d'audience"
+     "sous_titre": "La salle d'audience"
     },
     {
-     "texte": "Paul est prisonnier. On l'amène devant le roi Agrippa, devant Bérénice et devant le gouverneur Festus. Les gens importants de la ville sont là. Paul pourrait seulement se défendre. Il choisit de raconter sa rencontre avec Jésus."
+     "texte": "Le roi Agrippa entre avec Bérénice, en grande pompe. Le gouverneur Festus est là, avec les officiers et les hommes importants de la ville. On fait venir le prisonnier. Il peut enfin se défendre, et peut-être sauver sa tête. Paul prend la parole, et il raconte son histoire."
     },
     {
-     "sous_titre": "Avant, la rencontre, après"
+     "sous_titre": "Avant"
     },
     {
-     "texte": "Paul raconte d'abord ce qu'il était. Il mettait les chrétiens en prison. Ensuite, il raconte sa rencontre avec Jésus. Sur la route de Damas, il a vu une lumière plus forte que le soleil. Et il a entendu : « Saul, Saul, pourquoi me persécutes-tu ? » Enfin, il raconte ce que Jésus lui a demandé : aller vers les peuples, pour qu'ils passent des ténèbres à la lumière."
+     "verset": "Ac 26:9-10"
     },
     {
-     "verset": "Ac 26:9-18"
+     "texte": "Il ne cache rien. Il ne se vante pas non plus. Il dit ce qui est vrai : je croyais bien faire, et je faisais du mal."
     },
     {
-     "texte": "Ton témoignage peut suivre le même chemin."
+     "sous_titre": "La rencontre"
+    },
+    {
+     "verset": "Ac 26:13-15"
+    },
+    {
+     "texte": "Au centre de son témoignage, il y a une question : « Qui es-tu, Seigneur ? » Et il y a une réponse : « Je suis Jésus. » C'est la rencontre qui change tout, et non les efforts de Paul."
+    },
+    {
+     "sous_titre": "Depuis"
+    },
+    {
+     "texte": "Jésus lui a confié une mission : ouvrir les yeux des peuples, « pour qu'ils passent des ténèbres à la lumière » (Actes 26:18). Et depuis ce jour, dit-il, il rend témoignage « devant les petits et les grands »."
+    },
+    {
+     "texte": "As-tu reconnu les trois parties ? Avant, la rencontre, depuis. C'est le même plan que ta feuille."
     },
     {
      "sous_titre": "« Tu es fou, Paul ! »"
     },
     {
-     "texte": "Festus se moque de lui et lui dit : « Tu es fou, Paul ! » Paul ne se fâche pas. Il répond avec calme et respect. Puis il parle au roi. Il souhaite que tous ceux qui l'écoutent deviennent comme lui, mais sans ses chaînes."
+     "texte": "Festus l'interrompt en criant. Tout le monde a dû se retourner. Regarde comment Paul répond :"
     },
     {
-     "verset": "Ac 26:24-29"
+     "verset": "Ac 26:25"
     },
     {
-     "sous_titre": "N'aie pas honte de ton passé"
+     "texte": "« Très excellent Festus. » On le traite de fou, et il reste poli. Puis il parle au cœur du roi. Agrippa essaie de s'échapper avec une petite phrase, et Paul finit par ces mots :"
     },
     {
-     "texte": "Paul n'a jamais caché son passé. Il disait : « Par la grâce de Dieu je suis ce que je suis. » Ne raconte pas tes péchés avec plaisir. Dis simplement : « Voilà où j'étais, et voilà ce que Dieu a fait. »"
+     "verset": "Ac 26:29"
+    },
+    {
+     "texte": "Des rois, des bijoux, des uniformes. Et le seul homme libre de la salle porte des chaînes. Il n'est jaloux de personne. Il voudrait seulement leur donner ce qu'il a."
+    },
+    {
+     "sous_titre": "Et mon passé ?"
+    },
+    {
+     "texte": "Tu te dis peut-être que ta vie d'avant te ferme la bouche. Paul écrit :"
     },
     {
      "verset": "1 Co 15:9-10"
+    },
+    {
+     "texte": "Ne raconte pas ton passé avec plaisir, et ne le cache pas comme si Dieu ne l'avait pas pardonné. Dis simplement : « Voilà où j'étais, et voilà ce que Dieu a fait. »"
+    },
+    {
+     "texte": "Paul avait ce feu devant un roi. Mais que faire quand on ne le sent plus du tout ? Retournons voir Jérémie."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "Un feu dans les os",
+   "titre": "Le feu dans les os : quand on voudrait se taire",
    "references": [
     "Jérémie 20:7-9",
     "Actes 4:18-20"
    ],
    "blocs": [
     {
-     "sous_titre": "Jérémie veut se taire"
+     "sous_titre": "Un prophète à bout"
     },
     {
-     "texte": "Jérémie a beaucoup souffert parce qu'il parlait de Dieu. On l'a frappé. On lui a attaché les pieds dans un bloc de bois. Il a voulu se taire. Mais la parole de Dieu brûlait en lui."
+     "texte": "Il vient de passer la nuit en prison, après avoir été frappé. Il parle depuis des années, et presque personne ne l'écoute. Alors il dit à Dieu ce qu'il a sur le cœur, sans politesse :"
     },
     {
-     "verset": "Jr 20:7-9"
+     "verset": "Jr 20:7-8"
     },
     {
-     "sous_titre": "Les apôtres refusent de se taire"
+     "texte": "Tu peux donc dire cela à Dieu. Tu peux lui dire : « J'ai parlé de toi, et j'ai perdu des amis. » La Bible a gardé ces plaintes pour les jours où ce seront les nôtres."
     },
     {
-     "texte": "Les chefs menacent Pierre et Jean. Ils leur interdisent de parler de Jésus. Les deux hommes répondent qu'ils doivent obéir à Dieu d'abord."
+     "sous_titre": "Il ferme la bouche, et le feu reste"
     },
     {
-     "verset": "Ac 4:18-20"
+     "verset": "Jr 20:9"
     },
     {
-     "sous_titre": "Si le feu s'est éteint"
+     "texte": "Il a vraiment essayé. Mais ce qu'il avait reçu de Dieu était plus grand que sa fatigue. On ne met pas du feu dans un sac. Des siècles plus tard, Pierre et Jean, menacés à leur tour, ont dit la même chose avec d'autres mots : ils ne pouvaient pas se taire."
     },
     {
-     "texte": "Tu n'as peut-être aucune envie de parler de Jésus. Ne te condamne pas. Demande-toi pourquoi. Tu as peut-être peur. Ta relation avec Jésus est peut-être devenue froide. Reviens à lui. Souviens-toi de ce qu'il a fait pour toi. Demande-lui de rallumer le feu."
+     "sous_titre": "Et si le feu s'est éteint chez moi ?"
     },
     {
-     "texte": "Commence avec une phrase simple, par exemple : « Avant, j'avais peur de la mort. Jésus m'a donné la paix. » Écris ta phrase aujourd'hui, avec tes mots. Elle doit être vraie."
+     "texte": "Tu lis cela, et tu es triste, parce que tu n'as aucune envie de parler de Jésus. Ne te condamne pas, et cherche la cause. Est-ce la peur ? Nous allons en parler. Est-ce un péché qui te fait dire : « Qui suis-je pour parler ? » Confesse-le, et reviens. Est-ce simplement que tu es loin de lui depuis longtemps ? On ne rallume pas un feu en se mettant en colère contre le bois. On le rapproche des flammes."
+    },
+    {
+     "texte": "Prends ta feuille, et écris trois choses que Jésus a faites pour toi. Relis-les lentement, et remercie-le pour chacune. Le feu de Jérémie était la parole de Dieu dans son cœur. Celui qui ne la lit plus s'étonne d'avoir froid."
+    },
+    {
+     "sous_titre": "Une seule phrase"
+    },
+    {
+     "texte": "Puis prépare une phrase. Une seule, vraie, avec tes mots. Par exemple : « J'avais très peur de la mort, et Jésus m'a donné la paix. » Ou bien : « Quand j'ai perdu mon travail, j'ai prié, et je n'ai pas été seul. » Tu ne feras peut-être pas un discours cette semaine. Mais tu peux dire une phrase."
+    },
+    {
+     "texte": "« Oui, mais j'ai peur. » Bien sûr. Regardons donc cette peur en face."
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Plus fort que la peur",
+   "titre": "Plus fort que la peur : la puissance de l'Esprit",
    "references": [
     "Romains 1:16",
     "2 Timothée 1:8",
@@ -351,40 +465,61 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Je n'ai pas honte"
+     "sous_titre": "De quoi avons-nous peur ?"
     },
     {
-     "texte": "On a peur d'être rejeté. On a peur des moqueries. On a peur de ne pas savoir répondre. Paul connaissait ces peurs. Pourtant, il écrit qu'il n'a pas honte de l'Évangile. Et il demande à Timothée, son jeune compagnon, de ne pas avoir honte non plus."
+     "texte": "D'un rire. D'un silence gêné. D'une question à laquelle on ne sait pas répondre. Dans certaines familles, on risque bien davantage. Paul avait connu tout cela : les moqueries, les pierres, la prison. Il écrit pourtant à Rome, la capitale du monde :"
     },
     {
      "verset": "Rm 1:16"
     },
     {
-     "verset": "2 Tm 1:8"
+     "texte": "S'il dit qu'il n'a pas honte, c'est que l'on pouvait avoir honte. Un Sauveur crucifié, à Rome, faisait rire. Mais Paul avait vu cet Évangile changer des vies. On ne rougit pas du remède qui nous a guéris."
     },
     {
-     "texte": "Jésus fait une promesse à ceux qui parlent de lui devant les hommes. Il parlera d'eux devant son Père. Un jour, Jésus dira ton nom dans le ciel."
+     "texte": "Son jeune ami Timothée était plutôt timide, et Paul lui rappelle :"
+    },
+    {
+     "verset": "2 Tm 1:7-8"
+    },
+    {
+     "texte": "La peur viendra peut-être. Mais ce n'est pas Dieu qui te l'envoie, et elle n'a pas le droit de décider."
+    },
+    {
+     "sous_titre": "Le jour où Jésus dira ton nom"
     },
     {
      "verset": "Mt 10:32"
     },
     {
-     "sous_titre": "La force vient de l'Esprit"
+     "texte": "Pense à ce jour-là. Tu as dit son nom, un midi, à voix basse, devant trois collègues, le visage tout rouge. Et lui dira ton nom devant son Père."
     },
     {
-     "texte": "Jésus a promis à ses disciples une puissance : celle du Saint-Esprit. Ce n'est pas ta belle façon de parler qui change les cœurs. Prie avant de parler. Demande à Dieu du courage, les bons mots et le bon moment."
+     "texte": "Si ta vie est en danger à cause de ta foi, Dieu ne te demande pas d'être imprudent. Jésus lui-même s'est parfois éloigné de ceux qui voulaient le tuer. Demande conseil à des chrétiens sûrs, et avance avec sagesse."
     },
     {
-     "verset": "Ac 1:8"
+     "sous_titre": "La puissance promise"
     },
     {
-     "sous_titre": "Tu sèmes, Dieu fait pousser"
+     "texte": "Revenons à notre verset de base. Jésus n'a pas dit : « Soyez mes témoins, et débrouillez-vous. » Il a dit : « Vous recevrez une puissance. » Pierre avait eu peur d'une servante. Rempli de l'Esprit, il a parlé devant des milliers de personnes. Avant de parler à quelqu'un de Dieu, parle donc à Dieu de ce quelqu'un. Demande-lui trois choses : le moment, les mots et le courage."
     },
     {
-     "texte": "Tu ne peux sauver personne. C'est le travail de Dieu. Paul a planté, Apollos a arrosé, et Dieu a fait pousser. Sème avec amour. Certains croiront vite. D'autres croiront plus tard. D'autres refuseront. Continue de semer."
+     "sous_titre": "Celui qui fait pousser"
     },
     {
      "verset": "1 Co 3:6"
+    },
+    {
+     "texte": "Quel soulagement ! Tu ne peux sauver personne, et on ne te le demande pas. Un paysan sème, puis il va dormir. Il ne tire pas sur les tiges pour les faire monter. Certains croiront vite, d'autres après des années, d'autres jamais. Tu verras peut-être au ciel le fruit d'une phrase que tu avais oubliée."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jérémie voulait se taire, et le feu a gagné. Des inconnus ont semé l'Évangile sur les routes. Un aveugle a dit une seule chose. Quatre lépreux ont nourri une ville. Une femme a parlé en tremblant, et un prisonnier a eu pitié d'un roi."
+    },
+    {
+     "texte": "Aucun d'eux n'était parfait. Tous avaient quelque chose à raconter. Toi aussi. Choisis ce soir le nom d'une personne, et prie pour elle chaque jour de cette semaine. Puis dis-lui ta phrase, et laisse Dieu souffler sur le feu."
     }
    ]
   }

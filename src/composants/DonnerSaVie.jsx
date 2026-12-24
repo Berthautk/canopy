@@ -72,7 +72,7 @@ export function FinEvangile({ source = 'evangelisation', depart = 'question' }) 
         <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Merci Seigneur, tu es dans la famille de Dieu !</h3>
         {p.decision && <p class="ligne__desc">Tu as noté le {new Date(p.decision).toLocaleDateString('fr-FR')} que tu as donné ta vie à Jésus.</p>}
         <p>Maintenant, tu as besoin de grandir. Un bébé a besoin de lait chaque jour : toi, tu as besoin de la Parole de Dieu et de la prière. Commence par les enseignements de base, ils sont faits pour toi.</p>
-        <a class="bouton bouton--plein" href="#/grandir/enseignement/affermissement-1-le-salut" style="width:100%">Fondations : « Le salut, ce que Dieu a fait pour toi »</a>
+        <a class="bouton bouton--plein" href="#/grandir/enseignement/affermissement-1-le-salut" style="width:100%">Fondations : « Le condamné qui repart libre »</a>
         <a class="bouton bouton--contour" href="#/grandir/niveau/fondations" style="width:100%;margin-top:8px">Tous les enseignements de fondation</a>
         <a class="bouton bouton--contour" href="#/grandir/nouveau-converti" style="width:100%;margin-top:8px">Parcours « Nouveau converti » (30 jours)</a>
         <Berger />
@@ -97,7 +97,7 @@ export function FinEvangile({ source = 'evangelisation', depart = 'question' }) 
         <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Tu es devenu enfant de Dieu !</h3>
         <p>Si tu as prié du fond du cœur, c'est fait : Dieu l'a promis, et il ne ment pas. « Quiconque invoquera le nom du Seigneur sera sauvé. »</p>
         <p>Maintenant, tu as besoin de grandir. Pour cela, commence à écouter les enseignements, lis la Bible chaque jour, et cherche quelqu'un qui va t'encadrer : un berger.</p>
-        <a class="bouton bouton--plein" href="#/grandir/enseignement/affermissement-1-le-salut" style="width:100%">Fondations : « Le salut, ce que Dieu a fait pour toi »</a>
+        <a class="bouton bouton--plein" href="#/grandir/enseignement/affermissement-1-le-salut" style="width:100%">Fondations : « Le condamné qui repart libre »</a>
         <a class="bouton bouton--contour" href="#/grandir/nouveau-converti" style="width:100%;margin-top:8px">Parcours « Nouveau converti » (30 jours)</a>
         <Berger />
       </>}

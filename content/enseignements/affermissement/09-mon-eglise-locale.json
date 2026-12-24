@@ -8,17 +8,17 @@
  "decision": "Je m'engage dans une église locale : j'y vais fidèlement et j'y apporte ma part.",
  "image": "/assets/vie-chretienne/culte-louange.webp",
  "verset_de_base": "Hé 10:24-25",
- "lecture_minutes": 25,
+ "lecture_minutes": 30,
  "objectifs": [
   "Comprendre ce qu'est l'Église selon la Bible.",
   "Voir pourquoi un chrétien ne peut pas grandir seul.",
   "Découvrir ce que vivait la première Église.",
   "Trouver sa place et son service dans une église locale."
  ],
- "introduction": "Un feu brûle dans la cour. Quelqu'un en retire un charbon, et le pose seul sur la terre. Le charbon est encore rouge. Quelques minutes plus tard, il est noir et froid. On le remet avec les autres, et il redevient rouge. Le chrétien ressemble à ce charbon.\n\nBeaucoup de gens disent : « J'ai ma foi. Je prie chez moi. Je n'ai pas besoin de l'église. » D'autres ont été blessés par des chrétiens, et ils sont partis. Pourtant, Jésus a voulu une Église. Il l'aime, et il a donné sa vie pour elle. Nous allons voir ce qu'est l'Église, pourquoi tu as besoin d'elle, et comment y trouver ta place.",
+ "introduction": "Pense à un feu qui brûle dans une cour. Prends un charbon avec une pince, et pose-le seul sur la terre. Il est encore rouge. Rien ne semble changé. Reviens un peu plus tard : il est noir et froid. Remets-le au milieu des autres, et il redevient rouge. On n'a pas changé le charbon. On a changé sa place.\n\nBeaucoup de croyants disent : « J'ai ma foi, je prie chez moi, je n'ai pas besoin de l'église. » D'autres y allaient avec joie, puis quelqu'un les a blessés, et ils sont sortis sans se retourner. Et certains y vont encore chaque dimanche, mais le cœur n'y est plus.\n\nPourtant, Jésus a voulu une Église. Il l'aime, et il a donné sa vie pour elle. Nous allons donc chercher ce qu'elle est, et pourquoi nous refroidissons loin d'elle. Nous entrerons dans la toute première Église, à Jérusalem. Nous parlerons des blessures, sans les cacher. Nous visiterons Corinthe avec ses disputes, Thessalonique avec sa belle réputation, et trois églises à qui Jésus a écrit. À la fin, il te restera une question : quelle est ma place près du feu ?",
  "sections": [
   {
-   "titre": "Des personnes, pas des murs",
+   "titre": "Des personnes, pas des murs : ce qu'est l'Église",
    "references": [
     "Matthieu 16:18",
     "Éphésiens 5:25",
@@ -26,65 +26,95 @@
    ],
    "blocs": [
     {
-     "sous_titre": "L'Église n'est pas un bâtiment"
+     "sous_titre": "« Je bâtirai mon Église »"
     },
     {
-     "texte": "Quand on dit « église », on pense souvent à un bâtiment. Dans la Bible, l'Église, ce sont des personnes. Ce sont tous ceux qui appartiennent à Jésus. Le bâtiment est seulement l'endroit où ils se réunissent. On peut casser un bâtiment. On ne peut pas détruire l'Église de Jésus."
+     "texte": "Si je te demande : « Où est ton église ? », tu me montres sans doute un bâtiment. Les premiers chrétiens n'auraient pas compris. Ils n'avaient pas de bâtiments, ils se réunissaient dans des maisons. Dans la Bible, le mot « église » veut dire une assemblée : des personnes que Dieu a appelées."
     },
     {
-     "texte": "Jésus a dit : « Je bâtirai mon Église. » Il a dit « mon » Église. Elle n'appartient pas au pasteur, ni à une famille. Elle appartient à Jésus."
+     "texte": "Un jour, Pierre dit à Jésus qu'il est le Christ, le Fils du Dieu vivant. Jésus lui répond, et il ajoute cette promesse :"
     },
     {
      "verset": "Mt 16:18"
     },
     {
-     "sous_titre": "Jésus l'aime"
+     "texte": "Arrête-toi sur trois mots. « Je bâtirai » : c'est lui qui bâtit. « Mon » Église : elle n'est ni au pasteur, ni au fondateur, ni à une famille. Et les portes de la mort ne gagneront pas contre elle. Des rois ont brûlé des églises de bois et de pierre. L'Église de Jésus chante toujours."
     },
     {
-     "texte": "Paul écrit que Christ a aimé l'Église, et qu'il a donné sa vie pour elle. Si nous aimons Jésus, nous aimons aussi ce qu'il aime."
+     "sous_titre": "Une fiancée"
+    },
+    {
+     "texte": "Quand Paul parle aux maris, il leur donne un modèle étonnant :"
     },
     {
      "verset": "Ép 5:25"
     },
     {
+     "texte": "Imagine que tu dises à un ami : « Toi, je t'aime beaucoup, mais ta femme, je ne veux pas la voir. » Combien de temps durera cette amitié ? Jésus aime l'Église avec ses rides. On ne peut pas dire longtemps que l'on aime Jésus et mépriser celle qu'il aime."
+    },
+    {
      "sous_titre": "Un corps"
     },
     {
-     "texte": "La Bible compare l'Église à un corps. Christ est la tête, et nous sommes les membres. Une main coupée ne peut pas vivre seule. Un chrétien loin de l'Église s'affaiblit aussi."
+     "texte": "Voici la troisième image :"
     },
     {
-     "verset": "1 Co 12:27"
+     "verset": "1 Co 12:21"
+    },
+    {
+     "texte": "Et Paul conclut : « Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part » (1 Corinthiens 12:27). L'œil voit le fruit, le pied s'en approche, la main le cueille, la bouche le mange, et tout le corps est nourri. Une main coupée reste une main. Mais elle ne fait plus rien, et bientôt elle meurt."
+    },
+    {
+     "texte": "Voilà ce qui arrive au charbon. Regardons cela de plus près."
     }
    ],
    "numero": "1"
   },
   {
-   "titre": "Seul, je refroidis",
+   "titre": "Seul, je refroidis : pourquoi nous avons besoin des autres",
    "references": [
     "Hébreux 10:24-25",
     "Éphésiens 2:19"
    ],
    "blocs": [
     {
-     "texte": "Au temps des premiers chrétiens, certains ne venaient déjà plus aux réunions. La Bible les avertit. Elle nous demande de ne pas abandonner notre assemblée, et de nous encourager les uns les autres."
+     "sous_titre": "Déjà en ce temps-là"
+    },
+    {
+     "texte": "Tu penses peut-être que c'est un problème moderne. Écoute cette lettre, écrite au premier siècle :"
     },
     {
      "verset": "Hé 10:24-25"
     },
     {
-     "texte": "Souviens-toi du charbon. Au milieu des frères et des sœurs, ta foi reste chaude. Quand tu restes seul longtemps, elle refroidit."
+     "texte": "« Comme c'est la coutume de quelques-uns » : déjà, des places restaient vides. Ces chrétiens étaient fatigués, on se moquait d'eux, et rester chez soi paraissait plus sûr. L'auteur leur dit le contraire. Plus les temps sont durs, plus il faut se voir."
     },
     {
-     "texte": "Tu n'es plus un étranger. Tu fais partie de la maison de Dieu. Dans une famille, on se voit, on mange ensemble, on s'aide, et on se corrige parfois. L'église locale, c'est cette famille près de chez toi. Les gens y ont des qualités et des défauts, comme toi."
+     "texte": "Et regarde pourquoi. Il ne dit pas : « Venez, car il faut remplir les bancs. » Il dit : « Veillons les uns sur les autres. » Si tu n'es pas là, qui veillera sur toi ? Et sur qui ne veilleras-tu pas ? Ton absence n'est pas seulement ta perte. Quelqu'un avait peut-être besoin de ta chaleur ce matin-là."
+    },
+    {
+     "sous_titre": "On ne s'en aperçoit pas"
+    },
+    {
+     "texte": "Le charbon posé à terre ne sent pas qu'il s'éteint. Celui qui quitte l'assemblée va d'abord très bien. Il se repose, il écoute des prédications sur son téléphone. Puis il en écoute moins. Puis il ne sait plus quand il a prié avec quelqu'un. Un enseignement sur un écran peut nourrir. Il ne peut pas te demander : « Tu as l'air triste, qu'est-ce qui se passe ? »"
+    },
+    {
+     "sous_titre": "Une famille"
     },
     {
      "verset": "Ép 2:19"
+    },
+    {
+     "texte": "« Gens de la maison de Dieu. » Tu as peut-être perdu des amis ou même des parents en suivant Jésus. Il ne t'a pas laissé orphelin. Dans une maison, on mange ensemble, on s'aide, on se supporte, on se dit parfois la vérité. L'église locale, c'est cette famille près de chez toi, avec des frères faciles à aimer et d'autres qui nous apprennent la patience."
+    },
+    {
+     "texte": "À quoi ressemblait cette famille, le jour où elle est née ?"
     }
    ],
    "numero": "2"
   },
   {
-   "titre": "Trois mille personnes et quatre habitudes",
+   "titre": "Trois mille personnes et quatre habitudes : la première Église",
    "references": [
     "Actes 2:42",
     "Matthieu 18:20",
@@ -92,49 +122,64 @@
    ],
    "blocs": [
     {
-     "texte": "Le jour de la Pentecôte, environ trois mille personnes ont cru en Jésus. Luc raconte comment elles vivaient ensuite. Elles avaient quatre habitudes."
+     "texte": "Le jour de la Pentecôte, Pierre se lève et parle de Jésus. Le soir, environ trois mille personnes ont cru. Pas de salle, pas de micro, pas de programme imprimé. Que vont-elles faire le lendemain ? Luc nous le raconte :"
     },
     {
      "verset": "Ac 2:42"
     },
     {
-     "sous_titre": "Elles apprenaient"
+     "texte": "« Ils persévéraient » : ils ne l'ont pas fait une fois. C'était devenu leur vie. Voici leurs quatre habitudes."
     },
     {
-     "texte": "Elles écoutaient l'enseignement des apôtres. Elles voulaient connaître la Parole de Dieu. À l'église, nous venons aussi pour apprendre."
+     "sous_titre": "Première habitude : apprendre"
     },
     {
-     "sous_titre": "Elles partageaient leur vie"
+     "texte": "Ils écoutaient les apôtres, qui avaient vécu avec Jésus. Trois mille nouveaux convertis avaient faim de comprendre. Aujourd'hui, l'enseignement des apôtres est dans notre Nouveau Testament. Quand tu viens au culte, viens avec ta Bible, et avec une question dans la poche."
     },
     {
-     "texte": "Elles mangeaient ensemble avec joie. Elles partageaient ce qu'elles avaient. L'église n'est pas un spectacle qu'on regarde. C'est une famille."
+     "sous_titre": "Deuxième habitude : partager la vie"
     },
     {
-     "sous_titre": "Elles rompaient le pain"
+     "verset": "Ac 2:44-46"
     },
     {
-     "texte": "Elles prenaient ensemble le repas du Seigneur, pour se souvenir de la mort de Jésus. La leçon « La nuit où il fut livré » t'expliquera ce repas."
+     "texte": "Personne ne les y obligeait par une loi. Mais comment chanter à côté d'une veuve qui n'a pas mangé, et rentrer chez soi tranquille ? On va au spectacle pour regarder, et l'on repart sans connaître son voisin. Eux connaissaient le nom de leurs voisins, et leurs besoins."
     },
     {
-     "sous_titre": "Elles priaient"
+     "sous_titre": "Troisième habitude : rompre le pain"
     },
     {
-     "texte": "Elles priaient ensemble. Jésus a promis d'être là quand deux ou trois personnes se réunissent en son nom."
+     "texte": "Ils prenaient ensemble le repas du Seigneur, pour se souvenir de sa mort. Autour de ce pain, le riche et le pauvre avaient reçu la même grâce. La leçon « La nuit où il fut livré » t'expliquera ce repas."
+    },
+    {
+     "sous_titre": "Quatrième habitude : prier ensemble"
+    },
+    {
+     "texte": "Jésus avait fait une promesse à ceux qui se réunissent, même s'ils ne sont que trois sous un arbre :"
     },
     {
      "verset": "Mt 18:20"
     },
     {
-     "texte": "Et que s'est-il passé ? Chaque jour, d'autres personnes étaient sauvées et rejoignaient l'Église. Une église vivante attire ceux qui sont perdus."
+     "texte": "On peut prier seul, et il le faut. Mais il y a des fardeaux que l'on ne porte bien qu'à plusieurs."
+    },
+    {
+     "sous_titre": "Et la ville les regardait"
     },
     {
      "verset": "Ac 2:47"
+    },
+    {
+     "texte": "On ne lit pas qu'ils aient fait de la publicité. Un vrai feu se voit de loin, la nuit, et ceux qui ont froid s'approchent. Quand une église apprend, partage, se souvient et prie, Dieu y ajoute des gens."
+    },
+    {
+     "texte": "Une question se pose alors : dans cette maison, suis-je un invité, ou un membre de la famille ?"
     }
    ],
    "numero": "3"
   },
   {
-   "titre": "Deux mains ouvertes",
+   "titre": "Deux mains ouvertes : recevoir et donner",
    "references": [
     "Éphésiens 4:11-12",
     "1 Pierre 4:10",
@@ -145,35 +190,47 @@
      "sous_titre": "Une main pour recevoir"
     },
     {
-     "texte": "Dieu a donné des serviteurs à l'Église : des apôtres, des prophètes, des évangélistes, des pasteurs et des docteurs. Un docteur, ici, c'est quelqu'un qui enseigne la Bible. À l'église, tu reçois un enseignement, des encouragements et des corrections. Tu reçois aussi la prière des autres quand ta vie est difficile."
+     "texte": "Avant de remonter au ciel, Jésus n'a pas laissé les siens sans aide. Paul écrit :"
     },
     {
      "verset": "Ép 4:11-12"
     },
     {
-     "sous_titre": "Une main pour donner"
+     "texte": "Le pasteur, le docteur, c'est-à-dire celui qui enseigne la Bible, l'évangéliste : ce sont des cadeaux. À l'église, tu reçois un enseignement, un encouragement, une correction quand tu te perds, et la prière des autres quand tu n'as plus de mots. Il faut de l'humilité pour recevoir. Certains donnent toujours, et ne disent jamais qu'ils ont mal."
     },
     {
-     "texte": "On ne vient pas seulement pour recevoir. Pierre dit que chacun doit mettre son don au service des autres. Tu peux accueillir, chanter, prier, nettoyer, enseigner les enfants ou visiter les malades. Quand quelques personnes font tout le travail, elles se fatiguent. Prends ta part."
+     "texte": "Mais relis la fin de la phrase. Ces serviteurs sont donnés pour préparer « les saints » à servir. Et les saints, c'est toi. Le pasteur n'est donc pas celui qui fait tout pendant que les autres regardent. Il est l'entraîneur, et toute l'équipe joue."
+    },
+    {
+     "sous_titre": "Une main pour donner"
     },
     {
      "verset": "1 Pi 4:10"
     },
     {
-     "sous_titre": "Respecte tes responsables"
+     "texte": "« Chacun de vous » : Pierre n'oublie personne. Tu ne sais pas prêcher ? Qui accueille l'étranger à la porte ? Qui visite la vieille maman malade ? Qui apprend un chant aux enfants, balaie la salle, prépare l'eau ? Un corps meurt si le cœur s'arrête, et pourtant personne ne voit le cœur."
     },
     {
-     "texte": "Tes responsables veillent sur ton âme. Prie pour ton pasteur, et encourage-le. Si tu n'es pas d'accord avec lui, parle-lui avec respect. Ne le critique pas derrière son dos."
+     "texte": "Quand cinq personnes portent toute une église, elles finissent par tomber. Prends un coin de la charge."
+    },
+    {
+     "sous_titre": "Une main tendue vers tes responsables"
     },
     {
      "verset": "Hé 13:17"
+    },
+    {
+     "texte": "Ils veillent sur ton âme, et ils en rendront compte à Dieu. As-tu déjà prié pour la femme de ton pasteur ? Pour ses enfants ? Lui as-tu déjà dit ce que Dieu avait fait en toi par une de ses prédications ? Si tu n'es pas d'accord avec lui, dis-le-lui en face, avec respect. Un pasteur se remet d'une question honnête. Il se remet mal de dix murmures derrière son dos."
+    },
+    {
+     "texte": "Cela paraît simple, écrit ainsi. Mais dans la vraie vie, on se marche parfois sur les pieds, et une porte claque."
     }
    ],
    "numero": "4"
   },
   {
    "numero": "5",
-   "titre": "Avant de claquer la porte",
+   "titre": "Avant de claquer la porte : partir ou rester",
    "references": [
     "1 Corinthiens 1:10-13",
     "Proverbes 18:1",
@@ -181,43 +238,55 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Je suis blessé"
+     "texte": "Trois phrases reviennent souvent dans la bouche de ceux qui s'en vont. Écoutons-les."
     },
     {
-     "texte": "On quitte souvent une église à cause d'une blessure. Le pasteur n'est pas venu nous voir. On ne nous a pas choisis pour un service. Un frère a dit une parole dure. Avant de partir, va parler à la personne. Si tu pars sans régler le problème, tu emportes ta blessure dans la prochaine église."
+     "sous_titre": "« On m'a blessé »"
     },
     {
-     "sous_titre": "Je suis un homme célèbre"
+     "texte": "Le pasteur n'est pas venu à l'hôpital. On a confié le chant à une autre. Un frère a dit une parole dure, et tout le monde a ri. La blessure est réelle, et personne n'a le droit de s'en moquer."
     },
     {
-     "texte": "À Corinthe, l'un disait : « Moi, je suis de Paul ! » Un autre disait : « Et moi, d'Apollos ! » Paul leur a demandé : « Christ est-il divisé ? » Aujourd'hui aussi, on change d'église pour suivre un prédicateur célèbre ou une chorale. Mais l'Église n'appartient pas à un homme. Elle est la famille de Dieu."
+     "texte": "Mais avant de partir, va parler à cette personne. Peut-être ne sait-elle même pas qu'elle t'a blessé. Celui qui s'en va sans rien régler emporte sa blessure dans son sac. Il s'assied dans une nouvelle église, et au premier faux pas, la plaie s'ouvre de nouveau."
     },
     {
-     "verset": "1 Co 1:10-13"
+     "sous_titre": "« Là-bas, il y a un grand homme de Dieu »"
     },
     {
-     "sous_titre": "Je veux rester seul"
+     "texte": "À Corinthe, on se partageait les prédicateurs comme des équipes de football :"
     },
     {
-     "texte": "Il y a de bonnes raisons de changer d'église. On déménage. On découvre un faux enseignement. Les responsables cachent un péché grave. Mais ne reste pas sans église. Cherche une autre famille chrétienne."
+     "verset": "1 Co 1:12-13"
+    },
+    {
+     "texte": "Paul aurait pu être flatté : une équipe portait son nom ! Il en est effrayé. Ce n'est pas Paul qui est mort sur la croix. Remercie Dieu pour un bon prédicateur, mais ne marche pas derrière lui comme derrière un sauveur. Le jour où il tombera, ou bien le jour où il partira, où sera ta foi ?"
+    },
+    {
+     "sous_titre": "« Je serai mieux tout seul »"
     },
     {
      "verset": "Pr 18:1"
     },
     {
-     "sous_titre": "Obéir, mais pas les yeux fermés"
+     "texte": "Seul, on a toujours raison. Personne ne nous contredit, et personne ne nous relève."
     },
     {
-     "texte": "La Bible nous demande d'obéir à nos responsables. Mais cette obéissance a une limite. Si un responsable te demande de désobéir à la Parole de Dieu, tu dois refuser. Pour le reste, respecte-le, et rends son travail plus facile."
+     "sous_titre": "Quand il faut vraiment partir"
     },
     {
-     "verset": "Hé 13:17"
+     "texte": "Il y a de bonnes raisons de changer d'église. On déménage. On découvre que l'on y enseigne un autre Évangile. Des responsables exploitent les gens, ou cachent un péché grave. La Bible nous demande d'obéir à nos conducteurs, mais jamais contre Dieu. Quand des chefs religieux ont voulu faire taire les apôtres, ils ont répondu : « Il faut obéir à Dieu plutôt qu'aux hommes » (Actes 5:29)."
+    },
+    {
+     "texte": "Si un responsable abuse de toi ou te demande de te taire sur un crime, tu ne dois pas le protéger. Mets-toi à l'abri, et parle à des personnes sûres. Puis, sans tarder, cherche une autre famille. Quitte une maison dangereuse, mais ne reste pas à la rue."
+    },
+    {
+     "texte": "Pour la plupart d'entre nous, heureusement, la question est plus ordinaire. Nous sommes restés, mais la joie est partie."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "La joie du dimanche matin",
+   "titre": "La joie du dimanche matin : retrouver le cœur",
    "references": [
     "Psaume 122:1-2",
     "Psaume 84:2-6",
@@ -225,43 +294,52 @@
    ],
    "blocs": [
     {
-     "sous_titre": "David était content d'y aller"
+     "sous_titre": "Un roi heureux d'y aller"
     },
     {
-     "texte": "David dit : « Je suis dans la joie quand on me dit : Allons à la maison de l'Éternel ! »"
+     "texte": "David était roi. Il avait des conseils, des guerres, des juges à nommer. Un jour, on vient lui proposer d'aller à la maison de Dieu, et voici ce qu'il écrit :"
     },
     {
-     "verset": "Ps 122:1-2"
+     "verset": "Ps 122:1"
     },
     {
-     "texte": "Pour certains chrétiens, le culte est devenu une corvée. Ils arrivent en retard. Ils regardent l'heure. Ils sortent vite. David, lui, était heureux avant même de partir. Il allait rencontrer Dieu avec son peuple."
+     "texte": "Il est heureux avant d'être arrivé, dès l'invitation. Et nous ? Parfois, nous nous levons en soupirant, nous arrivons au troisième chant, et nous regardons l'heure pendant la prédication. Qu'est-ce que David savait, que nous avons oublié ? Il ne disait pas : « Je dois y aller. » Il allait rencontrer quelqu'un."
     },
     {
-     "sous_titre": "Plus heureux que l'oiseau"
+     "sous_titre": "Jaloux d'un oiseau"
     },
     {
-     "texte": "Dans un autre psaume, un homme pense aux oiseaux qui font leur nid près de l'autel de Dieu. Il voudrait être là, comme eux. Il dit qu'un seul jour dans la maison de Dieu vaut mieux que mille jours ailleurs."
+     "texte": "Dans un autre psaume, un homme est loin de Jérusalem. Il pense au temple, et il se souvient des oiseaux qui font leur nid près de l'autel. Il les envie :"
     },
     {
-     "verset": "Ps 84:2-6"
+     "verset": "Ps 84:3-4"
+    },
+    {
+     "texte": "Un petit oiseau peut dormir là, et moi, je suis loin ! Tu as peut-être déjà vécu cela, à cause d'une maladie, d'un voyage ou d'un travail. C'est quand on a été privé d'eau que l'on sait ce qu'elle vaut. Il ajoute :"
     },
     {
      "verset": "Ps 84:11"
     },
     {
-     "sous_titre": "Retrouver la joie"
+     "texte": "Il ne demande pas une place d'honneur. Le seuil lui suffit, à côté de la porte."
     },
     {
-     "texte": "As-tu perdu cette joie ? Demande-toi pourquoi. Tu es peut-être blessé ou fatigué. Un péché t'éloigne peut-être de Dieu. Parles-en à Dieu, et demande-lui de te rendre la joie."
+     "sous_titre": "Si la joie est partie"
     },
     {
-     "texte": "Prépare ton cœur le samedi soir. Prie avant de partir. Arrive à l'heure. Viens pour rencontrer Dieu, et pour servir tes frères et tes sœurs."
+     "texte": "Cherche avec Dieu où tu l'as laissée. Es-tu épuisé ? Es-tu fâché avec quelqu'un que tu vois chaque dimanche ? Y a-t-il un péché qui te fait baisser les yeux pendant les chants ? Dis-le-lui, sans attendre."
+    },
+    {
+     "texte": "Puis aide ton cœur par des gestes simples. Couche-toi plus tôt le samedi soir. Prie en chemin pour celui qui va prêcher. Arrive avant l'heure, et cherche des yeux une personne seule. On vient parfois sans joie, et on la trouve en portant celle d'un autre."
+    },
+    {
+     "texte": "« Oui, mais tu ne connais pas mon église ! » Alors viens. Je voudrais t'en montrer une."
     }
    ]
   },
   {
    "numero": "7",
-   "titre": "Des saints qui se disputent",
+   "titre": "Des saints qui se disputent : l'église de Corinthe",
    "references": [
     "1 Corinthiens 3:1-3",
     "1 Corinthiens 1:2",
@@ -270,92 +348,110 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Une église pleine de problèmes"
+     "sous_titre": "La liste des problèmes"
     },
     {
-     "texte": "L'église de Corinthe avait beaucoup de problèmes. Les gens formaient des groupes et se disputaient. Des frères se faisaient des procès. Un homme vivait dans un péché sexuel grave, et l'église ne disait rien. Certains prenaient mal le repas du Seigneur. Beaucoup de gens, aujourd'hui, quitteraient une telle église."
+     "texte": "Ouvre la première lettre aux Corinthiens. Les gens se divisent en clans. Des frères se traînent l'un l'autre devant les juges. Un homme vit avec la femme de son père, et l'église en est presque fière. Au repas du Seigneur, les uns ont faim pendant que les autres sont ivres. Paul ne leur cache rien :"
     },
     {
      "verset": "1 Co 3:1-3"
     },
     {
-     "sous_titre": "Paul les appelle « saints »"
+     "texte": "Si cette église était dans ton quartier, y resterais-tu ? Y enverrais-tu un ami ?"
     },
     {
-     "texte": "Regarde pourtant comment Paul commence sa lettre. Il dit qu'ils sont l'Église de Dieu, et qu'ils sont appelés à être saints."
+     "sous_titre": "Et pourtant, le premier mot"
+    },
+    {
+     "texte": "Maintenant, reviens au début de la lettre. Paul sait déjà tout cela quand il prend la plume. Et voici comment il les appelle :"
     },
     {
      "verset": "1 Co 1:2"
     },
     {
-     "texte": "Puis il remercie Dieu pour eux. Il dit que Dieu est fidèle, et qu'il les gardera jusqu'à la fin."
+     "texte": "« Appelés à être saints. » Il n'écrit pas : « À cette bande de gens qui me font honte. » Il regarde d'abord ce que Dieu a fait en eux, et il dit merci :"
     },
     {
-     "verset": "1 Co 1:4-9"
+     "verset": "1 Co 1:4"
     },
     {
-     "texte": "Paul ne ferme pas les yeux. Dans la suite de la lettre, il parle de chaque problème avec fermeté. Mais il commence par remercier Dieu."
+     "texte": "Puis, avec la même plume, il traite chaque problème, un par un, avec fermeté. Il n'a pas fermé les yeux, et il n'a pas fermé son cœur."
     },
     {
-     "sous_titre": "Il a écrit en pleurant"
+     "sous_titre": "Des larmes sur la lettre"
     },
     {
-     "texte": "Plus tard, Paul leur dit qu'il a écrit une autre lettre avec beaucoup de larmes. Il ne voulait pas les rendre tristes. Il voulait leur montrer son amour."
+     "texte": "Plus tard, il leur parle d'une autre lettre, très dure à écrire :"
     },
     {
      "verset": "2 Co 2:4"
     },
     {
-     "sous_titre": "Et ton église ?"
+     "texte": "Voilà la différence entre critiquer et corriger. Celui qui critique parle de l'église avec un petit sourire, à table, le dimanche midi. Celui qui aime a d'abord pleuré à genoux."
     },
     {
-     "texte": "Aucune église n'est parfaite. D'ailleurs, toi non plus, tu n'es pas parfait. L'Église ressemble à un hôpital : on y trouve des gens que Jésus est en train de guérir. Aime ton église comme elle est. Prie pour elle. Aide-la à changer, au lieu de la critiquer de loin."
+     "sous_titre": "Ton église aussi"
+    },
+    {
+     "texte": "Ton église n'est pas parfaite. Et puis, regarde bien : depuis que tu y es entré, elle n'a plus aucune chance de l'être ! Une église ressemble à un hôpital. Personne ne s'étonne d'y trouver des malades. On s'étonnerait plutôt que le médecin n'y soit pas. Or Jésus y est."
+    },
+    {
+     "texte": "Pose-toi alors la question de Paul : qu'est-ce que Dieu a déjà fait de bon ici ? Écris trois choses. Remercie-le. Et ensuite seulement, prie pour ce qui doit changer."
+    },
+    {
+     "texte": "Pour nous encourager, montons vers le nord, dans une église bien plus jeune."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "L'église dont tout le monde parlait",
+   "titre": "L'église dont tout le monde parlait : Thessalonique",
    "references": [
     "1 Thessaloniciens 1:2-10",
     "1 Thessaloniciens 2:13"
    ],
    "blocs": [
     {
-     "sous_titre": "Une église toute jeune"
+     "sous_titre": "Une naissance difficile"
     },
     {
-     "texte": "Paul est resté peu de temps à Thessalonique. Des gens violents l'ont obligé à partir. Il a laissé une église toute jeune, et il était inquiet pour elle. Puis il a reçu de bonnes nouvelles. Ces nouveaux chrétiens tenaient ferme."
+     "texte": "Paul annonce Jésus à Thessalonique. Très vite, une foule en colère le cherche dans la ville, et les frères le font partir de nuit. Il laisse derrière lui des convertis de quelques semaines. Il est si inquiet qu'il leur envoie Timothée. Ont-ils tenu ? Ont-ils tout abandonné ?"
     },
     {
-     "verset": "1 Th 1:2-10"
+     "texte": "Timothée revient avec de bonnes nouvelles, et Paul respire : « Maintenant nous vivons, puisque vous demeurez fermes dans le Seigneur » (1 Thessaloniciens 3:8)."
     },
     {
-     "sous_titre": "Leur vie parlait"
+     "sous_titre": "Leur vie avait fait le voyage avant lui"
     },
     {
-     "texte": "Partout, on racontait ce qui s'était passé dans cette ville. Des gens avaient quitté leurs idoles pour servir le Dieu vivant. Une idole, c'est un faux dieu. Leur vie avait changé, et tout le monde le voyait."
+     "verset": "1 Th 1:8-9"
+    },
+    {
+     "texte": "Paul arrive dans une autre région, il veut raconter, et les gens savent déjà. Qu'est-ce que les gens racontaient ? Pas la beauté de la salle, ni la voix du chanteur. Ils racontaient que ces hommes et ces femmes avaient laissé leurs idoles, c'est-à-dire leurs faux dieux, pour servir le Dieu vivant. On voyait la différence dans la rue."
     },
     {
      "sous_titre": "Leur secret"
     },
     {
-     "texte": "Quand Paul leur annonçait la Parole, ils ne disaient pas : « Ce sont les paroles d'un homme. » Ils la recevaient comme la parole de Dieu. Et cette parole les changeait."
-    },
-    {
      "verset": "1 Th 2:13"
     },
     {
-     "sous_titre": "Que dit ton quartier ?"
+     "texte": "Ils n'écoutaient pas la prédication pour lui donner une note. Ils se demandaient : « Qu'est-ce que Dieu me dit ? » Et cette Parole, écrit Paul, « agit en vous ». Une graine posée sur la table reste une graine. Mise en terre, elle travaille, même la nuit."
     },
     {
-     "texte": "Que disent les voisins de ton église ? Disent-ils qu'elle fait du bruit, qu'elle demande de l'argent ou qu'elle est pleine de disputes ? Ou disent-ils : « Ces gens ont changé. Ils sont honnêtes. Ils aident les pauvres » ? Une petite église peut devenir un exemple pour toute une région."
+     "sous_titre": "Et ton quartier ?"
+    },
+    {
+     "texte": "Va dans la rue de ton église, et imagine que tu demandes aux voisins ce qu'ils en pensent. Diront-ils qu'elle fait du bruit jusqu'à minuit et que ses membres se disputent ? Ou diront-ils : « Ces gens ont changé. Ils paient leurs dettes. Ils ont enterré mon père quand je n'avais rien » ? Une petite église a parlé à toute une région. Rien n'empêche que ce soit la vôtre."
+    },
+    {
+     "texte": "Les voisins voient déjà beaucoup de choses. Mais quelqu'un voit encore plus loin qu'eux."
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Trois lettres de Jésus",
+   "titre": "Trois lettres de Jésus : ce qu'il regarde dans une église",
    "references": [
     "Apocalypse 3:1-3",
     "Apocalypse 3:7-11",
@@ -363,66 +459,99 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Sardes : elle semblait vivante"
+     "texte": "Dans les premières pages de l'Apocalypse, Jésus envoie des lettres à sept églises. Ouvrons-en trois. En lisant, mets le nom de ton église sur l'enveloppe. Mets-y aussi ton propre nom."
     },
     {
-     "texte": "Dans l'Apocalypse, Jésus envoie des lettres à sept églises. Il dit à celle de Sardes : « Je sais que tu passes pour être vivant, et tu es mort. » Tout le monde pensait que cette église allait bien. Mais Jésus voyait le cœur. Une église peut avoir beaucoup d'activités et de musique, et très peu de prière et d'amour."
+     "sous_titre": "Première lettre : Sardes, celle qui semblait vivante"
     },
     {
-     "verset": "Ap 3:1-3"
+     "verset": "Ap 3:1-2"
     },
     {
-     "sous_titre": "Philadelphie : petite et fidèle"
+     "texte": "Elle avait bonne réputation, et tous la croyaient vivante. Et Jésus lui dit qu'elle est morte. Un arbre coupé garde ses feuilles quelques jours. On peut avoir un programme rempli, une belle chorale et des chaises neuves, et n'avoir presque plus de prière ni d'amour. Mais Jésus ne ferme pas la lettre là-dessus. Il dit : « Affermis le reste. » Il voit encore une petite braise."
     },
     {
-     "texte": "L'église de Philadelphie avait peu de force. Mais elle gardait la parole de Jésus, et elle n'avait pas renié son nom. Renier, c'est dire : « Je ne le connais pas. » Jésus ne lui fait aucun reproche. Il ouvre devant elle une porte que personne ne peut fermer."
+     "sous_titre": "Deuxième lettre : Philadelphie, petite et fidèle"
     },
     {
-     "verset": "Ap 3:7-11"
+     "verset": "Ap 3:8"
     },
     {
-     "sous_titre": "Laodicée : ni froide ni chaude"
+     "texte": "Ils avaient peu de force. Jésus le sait, et il ne le leur reproche pas. Il ne leur fait même aucun reproche. Ils ont gardé sa parole, et ils n'ont pas dit : « Nous ne le connaissons pas », quand cela devenait dangereux. À ces petits, il ouvre une porte que personne ne peut fermer."
     },
     {
-     "texte": "Laodicée se croyait riche. Elle disait qu'elle n'avait besoin de rien. Mais Jésus lui dit qu'elle est tiède. Une église devient tiède quand elle ne sent plus le besoin de prier, et quand elle ne pleure plus pour les perdus."
+     "sous_titre": "Troisième lettre : Laodicée, ni froide ni chaude"
     },
     {
      "verset": "Ap 3:15-17"
     },
     {
-     "sous_titre": "Ce que Jésus regarde"
+     "texte": "Elle se croyait riche. Elle disait : « Je n'ai besoin de rien. » Voilà la maladie : quand on n'a plus besoin de rien, on ne prie plus, et on ne pleure plus pour ceux qui se perdent. L'eau froide désaltère, l'eau chaude soigne. L'eau tiède, on la recrache."
     },
     {
-     "texte": "Jésus ne regarde pas d'abord le nombre de chaises. Il ne regarde pas si le pasteur est célèbre. Il regarde la fidélité, l'amour et la vraie vie avec Dieu. Es-tu dans une petite église ? Ne la méprise pas. Es-tu dans une grande église ? Ne te vante pas. Demande-toi : « Que nous écrirait Jésus ? »"
+     "texte": "Et le plus étonnant vient après :"
+    },
+    {
+     "verset": "Ap 3:20"
+    },
+    {
+     "texte": "Où est Jésus ? Dehors, devant la porte d'une église. Il frappe, et il attend que « quelqu'un » lui ouvre. Un seul suffit pour commencer."
+    },
+    {
+     "sous_titre": "Sa balance n'est pas la nôtre"
+    },
+    {
+     "texte": "Nous comptons les chaises, les voitures et les vues sur internet. Jésus regarde la fidélité et l'amour. Ton église est petite ? Ne la méprise pas, il la connaît. Elle est grande ? Demande-toi, avec crainte : que nous écrirait-il ?"
+    },
+    {
+     "texte": "Il ne reste plus qu'une chose à faire : prendre place."
     }
    ]
   },
   {
-   "titre": "Trouver ma place",
+   "titre": "Une place près du feu : trouver son église et s'y engager",
    "references": [
     "1 Timothée 3:15"
    ],
    "blocs": [
     {
-     "sous_titre": "Reconnaître une bonne église"
+     "sous_titre": "Comment reconnaître une bonne église"
     },
     {
-     "texte": "Voici quelques signes d'une église fidèle. On y annonce Jésus comme le seul Sauveur. On y enseigne la Bible. On y appelle les gens à changer de vie. On y prie, et on s'y aime. On n'y exploite pas les gens pour leur argent. Les responsables vivent ce qu'ils enseignent."
+     "texte": "Paul l'appelle « l'Église du Dieu vivant, la colonne et l'appui de la vérité » (1 Timothée 3:15). Cherche donc d'abord la vérité, et non le confort. Annonce-t-on Jésus comme le seul Sauveur ? La Bible est-elle ouverte et expliquée ? Y appelle-t-on les gens à changer de vie ? Y prie-t-on ? Les responsables vivent-ils ce qu'ils enseignent, et rend-on des comptes sur l'argent ?"
     },
     {
-     "verset": "1 Ti 3:15"
+     "texte": "Et regarde enfin le signe que Jésus lui-même a donné :"
     },
     {
-     "sous_titre": "S'engager"
+     "verset": "Jn 13:35"
     },
     {
-     "texte": "Quand tu as trouvé une église fidèle, engage-toi. Viens chaque semaine, et pas seulement quand tu as un problème. Fais connaissance avec le pasteur et avec quelques frères et sœurs. Entre dans un petit groupe. Propose ton aide. Et reste, même quand tu es déçu."
+     "texte": "Méfie-toi d'un lieu où l'on vend la bénédiction, où un seul homme décide de ta vie, et où l'on te sépare de ta famille. Un berger ne mange pas ses brebis."
     },
     {
-     "sous_titre": "Quand on a été blessé"
+     "sous_titre": "Comment y prendre racine"
     },
     {
-     "texte": "Des chrétiens t'ont peut-être fait du mal. C'est une vraie douleur. Parles-en à une personne de confiance, et laisse Dieu te guérir. Pardonner ne veut pas dire que le mal n'était pas grave. Les disciples ont abandonné Jésus la nuit de son arrestation. Pourtant, il est revenu vers eux. Il veut aussi prendre soin de toi. Ne reste pas loin du feu."
+     "texte": "Un arbre que l'on déplace tous les mois ne porte pas de fruit. Quand tu as trouvé une église fidèle, reste. Viens chaque semaine, même les jours où tu n'as pas de problème. Va saluer le pasteur, et retiens le nom de trois personnes. Entre dans un petit groupe, car on ne peut pas ouvrir son cœur à deux cents visages. Puis demande : « Où y a-t-il du travail ? »"
+    },
+    {
+     "sous_titre": "Si l'on t'a fait du mal"
+    },
+    {
+     "texte": "Des chrétiens t'ont peut-être blessé profondément, et tu lis cette leçon avec une boule dans la gorge. Je ne te dirai pas que ce n'était rien. Dieu a vu. Parles-en à une personne de confiance, prends du temps, et si ce lieu est dangereux, n'y retourne pas."
+    },
+    {
+     "texte": "Mais écoute une histoire. La nuit où Jésus a été arrêté, tous ses amis se sont enfuis. L'un d'eux a juré ne pas le connaître. Jésus sait donc ce que c'est, d'être abandonné par les siens. Trois jours plus tard, il est venu au milieu d'eux, les portes étant fermées, et il a dit : « La paix soit avec vous ! » Il n'a pas renoncé à l'Église. Il peut t'aider à ne pas y renoncer non plus."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Un charbon, une pince, un peu de terre froide. Tu sais maintenant pourquoi il s'éteint, et tu sais où il se rallume. L'Église n'est pas un bâtiment, c'est un peuple que Jésus aime et qu'il bâtit, avec des saints qui ne sont pas encore guéris."
+    },
+    {
+     "texte": "Dimanche, ne va pas seulement à l'église. Rejoins ta famille. Reçois d'une main, donne de l'autre. Et si tu vois, un peu à l'écart, un charbon qui noircit, ne le juge pas. Va le chercher, et fais-lui une place près du feu."
     }
    ],
    "numero": "10"
