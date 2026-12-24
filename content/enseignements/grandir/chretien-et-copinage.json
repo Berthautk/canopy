@@ -8,14 +8,14 @@
  "decision": "J'aime en plein jour : ce que je vis avec l'autre peut être vu.",
  "image": "/assets/personnages/jeune-homme-joyeux.webp",
  "verset_de_base": "Ct 2:7",
- "lecture_minutes": 19,
+ "lecture_minutes": 16,
  "objectifs": [
   "Regarder l'amour comme la Bible le regarde.",
   "Reconnaître une relation qui construit.",
   "Connaître un chemin simple vers le mariage.",
   "Vivre le célibat sans honte, et se relever d'une chute."
  ],
- "introduction": "C'est la fin de la moisson. Il fait nuit. Dans un champ près de Bethléhem, un homme riche s'est couché au bout d'un tas de gerbes.\n\nAu milieu de la nuit, il sursaute. Quelqu'un est là. « Qui es-tu ? »\n\n« Je suis Ruth, ta servante. »\n\nRuth est veuve, étrangère et pauvre. Elle est venue lui demander, selon la coutume de son peuple, s'il veut bien l'épouser et la protéger. Il n'y a pas de témoin. Personne ne saurait jamais ce qui s'est passé.\n\nLa Bible raconte cette nuit pour une raison : Boaz ne la touche pas. Il lui parle avec respect, et au matin, il va régler l'affaire en plein jour, devant toute la ville.\n\nTu as peut-être quelqu'un dans ton cœur. Ou bien personne, et cela te pèse. Peut-être as-tu honte de ce qui s'est passé. Assieds-toi. On va parler de l'amour comme la Bible en parle : sans rougir, et sans mentir.",
+ "introduction": "C'est la fin de la moisson. Il fait nuit. Dans un champ près de Bethléhem, un homme riche s'est couché au bout d'un tas de gerbes.\n\nAu milieu de la nuit, il sursaute. Quelqu'un est là. « Qui es-tu ? »\n\n« Je suis Ruth, ta servante. »\n\nRuth est veuve, étrangère et pauvre. Elle est venue lui demander, selon la coutume d'Israël, s'il veut bien l'épouser et la protéger. Il n'y a pas de témoin. Personne ne saurait jamais ce qui s'est passé.\n\nLa Bible raconte cette nuit pour une raison : Boaz ne la touche pas. Il lui parle avec respect, et au matin, il va régler l'affaire en plein jour, devant toute la ville.\n\nTu as peut-être quelqu'un dans ton cœur. Ou bien personne, et cela te pèse. Peut-être as-tu honte de ce qui s'est passé. Assieds-toi. On va parler de l'amour comme la Bible en parle : sans rougir, et sans mentir.\n\nNous verrons d'abord que la Bible n'a pas peur de l'amour. Puis nous chercherons la différence entre un cadenas et une alliance. Nous parlerons aussi de ce qui blesse, et de ce que l'on a forcé. Nous suivrons Boaz et Ruth jusqu'au matin. Et nous parlerons du célibat, et du pardon.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Dieu ne te demande pas de ne rien ressentir. Il t'invite à construire le foyer d'abord."
+    },
+    {
+     "texte": "Construire un foyer demande du temps. Aujourd'hui, on va souvent plus vite."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -72,6 +75,9 @@
     },
     {
      "texte": "Sept ans ! Regarde bien ce que fait celui qui dit t'aimer. Est-ce qu'il construit, ou est-ce qu'il accroche un cadenas ?"
+    },
+    {
+     "texte": "Le cadenas est vite posé. Et quand il casse ?"
     }
    ],
    "image": "/assets/etude-biblique/boussole-et-carnet.webp"
@@ -100,6 +106,9 @@
     },
     {
      "texte": "Paul demande à Timothée de traiter les jeunes femmes « comme des sœurs, en toute pureté » (1 Timothée 5:2). Voilà une bonne règle pour un garçon. Avant d'écrire un message à une fille, imagine que son père le lira. Et que ton Père le lit."
+    },
+    {
+     "texte": "Ton Père lit aussi nos messages. Et il voit ce que certains ont subi."
     }
    ],
    "image": "/assets/photos/fardeau-message-telephone.webp"
@@ -131,6 +140,9 @@
     },
     {
      "texte": "Son père David s'est mis en colère, mais la Bible ne raconte rien de plus : aucun geste pour Tamar, aucune justice. L'Église ne doit pas recommencer cette faute."
+    },
+    {
+     "texte": "Il existe des hommes qui protègent. En voici un, au milieu de la nuit."
     }
    ],
    "image": "/assets/temoignage/jesus-accompagne.webp"
@@ -166,6 +178,9 @@
     },
     {
      "texte": "Voici donc un signe que tu peux retenir. Ce qui vient de Dieu supporte la lumière du jour. Leur arrière-petit-fils s'appellera David, et de cette famille, un jour, naîtra Jésus."
+    },
+    {
+     "texte": "Boaz a pris le chemin du jour. Où passe ce chemin, chez nous ?"
     }
    ],
    "image": "/assets/lieux-bibliques/tente.webp"
@@ -192,6 +207,9 @@
     },
     {
      "texte": "Et si l'on est prêts, on n'attend pas dix ans. Que les familles y pensent aussi : une dot ou une fête trop chère pousse des jeunes à vivre ensemble en cachette."
+    },
+    {
+     "texte": "Ce chemin est clair pour deux. Mais que dire à celui qui marche seul ?"
     }
    ],
    "image": "/assets/famille-quotidien/mariage.webp"
@@ -223,6 +241,9 @@
     },
     {
      "texte": "Quant à nous, les familles et les Églises, arrêtons les plaisanteries. Invitons nos célibataires à table, et pas seulement pour garder les enfants."
+    },
+    {
+     "texte": "Tu as ta place à table, avec ou sans alliance au doigt. Et si ton passé te dit le contraire ?"
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -255,6 +276,15 @@
     },
     {
      "texte": "Remarque la fin du verset : « avec ceux ». On ne tient pas seul. Trouve un ami, ou une amie, qui prie avec toi et qui te demande des nouvelles."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'amour est un feu : construis d'abord le foyer. Celui qui t'aime sait attendre, et il n'a pas besoin de te cacher. Une violence subie n'est jamais ta faute. Le célibat n'est pas une vie en attente. Et si tu es tombé, Dieu lave, et il ne garde pas l'eau sale."
+    },
+    {
+     "sous_titre": "Au matin"
     },
     {
      "texte": "Le jour s'est levé sur l'aire de Boaz, et personne n'a eu à baisser les yeux. Dieu peut te donner un matin comme celui-là."

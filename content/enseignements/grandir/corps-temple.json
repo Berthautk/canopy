@@ -8,14 +8,14 @@
  "decision": "Mon corps est la maison de Dieu : cette semaine, je nettoie une pièce.",
  "image": "/assets/vie-chretienne/homme-louange-soleil.webp",
  "verset_de_base": "1 Co 6:19-20",
- "lecture_minutes": 23,
+ "lecture_minutes": 19,
  "objectifs": [
   "Voir mon corps comme Dieu le voit.",
   "Reconnaître ce qui me tient prisonnier, et chercher de l'aide.",
   "Prendre soin de mon sommeil, de mon assiette et de mes yeux.",
   "Changer sans me haïr."
  ],
- "introduction": "Les portes du temple sont fermées. Les lampes sont éteintes. Il y a des saletés à l'intérieur, là où l'on priait Dieu.\n\nC'est le roi Achaz qui a tout fermé. Il a cassé les beaux objets, et il a mis des autels d'idoles à tous les coins de la ville.\n\nPuis Achaz meurt. Son fils a vingt-cinq ans, il s'appelle Ézéchias. Il pourrait commencer par l'armée ou par son palais.\n\nLe premier mois de la première année de son règne, il ouvre les portes de la maison de Dieu, et il les répare.\n\nAlors des hommes entrent. Ils sortent les ordures, brassée après brassée, et ils les portent jusqu'au torrent, en bas. Il leur faut seize jours.\n\nDieu dit que ton corps est son temple. Le tien, avec sa fatigue, ses kilos, sa cicatrice, son passé. Peut-être que certaines portes sont fermées depuis longtemps. Dans cette leçon, on ouvre. Et l'on nettoie, sans frapper celui qui habite là.",
+ "introduction": "Les portes du temple sont fermées. Les lampes sont éteintes. Il y a des saletés à l'intérieur, là où l'on priait Dieu.\n\nC'est le roi Achaz qui a tout fermé. Il a cassé les beaux objets, et il a mis des autels d'idoles à tous les coins de la ville.\n\nPuis Achaz meurt. Son fils a vingt-cinq ans, il s'appelle Ézéchias. Il pourrait commencer par l'armée ou par son palais.\n\nLe premier mois de la première année de son règne, il ouvre les portes de la maison de Dieu, et il les répare.\n\nAlors des hommes entrent. Ils sortent les ordures, brassée après brassée, et ils les portent jusqu'au torrent, en bas. Il leur faut seize jours.\n\nDieu dit que ton corps est son temple. Le tien, avec sa fatigue, ses kilos, sa cicatrice, son passé. Peut-être que certaines portes sont fermées depuis longtemps. Dans cette leçon, on ouvre. Et l'on nettoie, sans frapper celui qui habite là.\n\nNous verrons d'abord pourquoi Dieu habite un corps, et pourquoi il l'aime. Puis nous entrerons dans chaque pièce : les habitudes, le verre, l'assiette, l'écran, le sommeil. Nous apprendrons à demander de l'aide. Et nous nettoierons comme le roi, sans jamais frapper les murs.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Le but n'est pas de rendre la maison digne pour que Dieu veuille bien venir. Il est déjà entré. On nettoie parce qu'il est là."
+    },
+    {
+     "texte": "Il est entré. Et il n'a pas honte de l'endroit."
     }
    ],
    "image": "/assets/symboles/bible-dans-la-lumiere.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "Quand tu regardes quelqu'un que le monde trouve laid, regarde mieux. Quelqu'un habite peut-être là."
+    },
+    {
+     "texte": "Quelqu'un habite là. Mais parfois, quelque chose d'autre donne les ordres."
     }
    ],
    "image": "/assets/objets-bibliques/creche.webp"
@@ -97,6 +103,9 @@
     },
     {
      "texte": "Demande de l'aide : à Dieu, à un ami, et à un soignant. Pour certaines dépendances, surtout l'alcool et certains médicaments, arrêter d'un seul coup peut être dangereux. Il faut un médecin. Et si tu retombes, relève-toi. Une rechute n'est pas la fin du chemin."
+    },
+    {
+     "texte": "Il y a des chaînes de fumée. Il y a aussi des chaînes que l'on boit."
     }
    ],
    "image": "/assets/photos/fardeau-homme-route.webp"
@@ -125,6 +134,9 @@
     },
     {
      "texte": "Et toi qui caches la bouteille, tu crois être le seul de ton Église. Tu ne l'es pas. Dis-le à une personne, aujourd'hui."
+    },
+    {
+     "texte": "Dis-le, et tu commenceras à dire non. Une famille savait très bien le faire."
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -156,6 +168,9 @@
     },
     {
      "texte": "Quelle bonne règle aimerais-tu laisser à ta maison ?"
+    },
+    {
+     "texte": "Les Récabites tenaient à leur règle. Un autre homme, affamé, n'a tenu à rien."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -168,7 +183,7 @@
    ],
    "blocs": [
     {
-     "texte": "Ésaü rentre de la chasse, mort de fatigue. Son frère Jacob a fait cuire des lentilles. L'odeur remplit la tente."
+     "texte": "Ésaü rentre de la chasse, mort de fatigue. Son frère Jacob a fait cuire des lentilles."
     },
     {
      "verset": "Gn 25:32-34"
@@ -184,6 +199,9 @@
     },
     {
      "texte": "Paul disait : « je traite durement mon corps et je le tiens assujetti » (1 Corinthiens 9:27). Il parle comme un coureur qui s'entraîne. Il ne parle pas de se blesser ni de se priver de tout. Si manger est devenu pour toi un combat ou une honte, si tu te fais vomir ou si tu n'arrives plus à avaler, ce n'est pas un manque de foi. C'est une maladie qui se soigne. Parles-en à un médecin."
+    },
+    {
+     "texte": "Dix minutes gagnées peuvent sauver un avenir. C'est vrai aussi le soir, dans le noir."
     }
    ],
    "image": "/assets/photos/prier-famille-repas.webp"
@@ -215,6 +233,9 @@
     },
     {
      "texte": "Et pour tes enfants : parle-leur avant que l'écran ne le fasse. Dis-leur que leur corps est à eux, et que personne n'a le droit de leur demander un secret à ce sujet."
+    },
+    {
+     "texte": "Le téléphone dort dans l'autre pièce. Et toi, dors-tu ?"
     }
    ],
    "image": "/assets/photos/plus-telephone.webp"
@@ -246,6 +267,9 @@
     },
     {
      "texte": "Beaucoup de gens n'ont pas le choix de leurs horaires, ni de leur assiette. Si c'est ton cas, Dieu le sait, et il ne te compte pas les heures. Que l'Église se demande plutôt comment t'aider."
+    },
+    {
+     "texte": "Le temple a besoin de soins, et parfois d'un grand ménage. Voici comment on s'y prend."
     }
    ],
    "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
@@ -274,6 +298,9 @@
     },
     {
      "texte": "Et puis on rallume les lampes. On ne laisse pas la pièce vide. À la place de l'heure d'écran, mets une marche avec un ami, un chant, un vrai repas. Un temple nettoyé et vide se remplit très vite de poussière."
+    },
+    {
+     "texte": "Seize jours de travail. Et ensuite, on a chanté."
     }
    ],
    "image": "/assets/eglise/entretien-de-eglise.webp"
@@ -296,6 +323,15 @@
     },
     {
      "texte": "Choisis une seule pièce à nettoyer cette semaine. Une seule. Le verre, l'écran, le sommeil, l'assiette, la cigarette. Dis-la à Dieu. Dis-la à quelqu'un. Et note le premier jour sur un calendrier."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu habite dans ton corps, et il l'a acheté très cher. Aucune maladie et aucune violence subie ne le salissent. Ne te laisse asservir par rien, et demande de l'aide, à Dieu et au médecin. Dors, mange, marche. Nettoie une pièce à la fois, sans te haïr."
+    },
+    {
+     "sous_titre": "Quelqu'un est chez lui"
     },
     {
      "texte": "Un jour, ce corps se fatiguera pour de bon. Les cheveux tombent, la main tremble. Le chrétien n'en a pas peur. Jésus « transformera le corps de notre humiliation, en le rendant semblable au corps de sa gloire » (Philippiens 3:21). Le temple sera rebâti, et plus aucune porte n'y sera fermée."

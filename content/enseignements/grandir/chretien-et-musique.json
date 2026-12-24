@@ -8,14 +8,14 @@
  "decision": "Je choisis ce que je laisse chanter en moi.",
  "image": "/assets/eglise/louange-assemblee.webp",
  "verset_de_base": "Ép 5:19",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Comprendre la force d'un chant.",
   "Écouter les paroles, et pas seulement l'air.",
   "Discuter des musiques sans juger ni se laisser entraîner.",
   "Chanter à Dieu, même un jour triste."
  ],
- "introduction": "Ils sont assis au bord de l'eau, à Babylone, très loin de chez eux. Leur ville a brûlé. Ils ont marché des semaines comme prisonniers.\n\nIls ont emporté leurs harpes. Mais personne ne joue. Ils les ont accrochées aux branches des saules.\n\nDes gardiens s'approchent. Ils veulent s'amuser un peu. Ils disent : « Chantez-nous quelques-uns des cantiques de Sion ! »\n\nUn chant composé pour Dieu, demandé comme on demande une danse au restaurant. Les prisonniers ne répondent pas. L'un d'eux écrira plus tard : « Comment chanterions-nous les cantiques de l'Éternel sur une terre étrangère ? »\n\nCes hommes savaient qu'un chant n'est pas un bruit de fond. Un chant appartient à quelqu'un.\n\nEt toi, que chantes-tu sans y penser, en lavant la vaisselle ? Dans cette leçon, nous n'allons pas faire une liste de chansons permises et défendues. Nous allons apprendre à écouter.",
+ "introduction": "Ils sont assis au bord de l'eau, à Babylone, très loin de chez eux. Leur ville a brûlé. Ils ont marché des semaines comme prisonniers.\n\nIls ont emporté leurs harpes. Mais personne ne joue. Ils les ont accrochées aux branches des saules.\n\nDes gardiens s'approchent. Ils veulent s'amuser un peu. Ils disent : « Chantez-nous quelques-uns des cantiques de Sion ! »\n\nUn chant composé pour Dieu, demandé comme on demande une danse au restaurant. Les prisonniers ne répondent pas. L'un d'eux écrira plus tard : « Comment chanterions-nous les cantiques de l'Éternel sur une terre étrangère ? »\n\nCes hommes savaient qu'un chant n'est pas un bruit de fond. Un chant appartient à quelqu'un.\n\nEt toi, que chantes-tu sans y penser, en lavant la vaisselle ? Dans cette leçon, nous n'allons pas faire une liste de chansons permises et défendues. Nous allons apprendre à écouter.\n\nNous verrons d'abord ce qu'un chant peut faire dans un cœur. Puis nous chercherons d'où viennent les instruments. Nous écouterons des soldats, un peuple autour d'un veau, et une chorale que Dieu n'écoutait plus. Nous parlerons aussi des chansons d'amour. Et nous entendrons Jésus chanter.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Si tu es très triste depuis longtemps, écoute des chants, oui. Et parle aussi à un proche et à un soignant. Saül avait besoin d'autre chose encore que d'une harpe."
+    },
+    {
+     "texte": "D'où vient une force pareille ? Et à qui appartient-elle ?"
     }
    ],
    "image": "/assets/objets-quotidien/casque.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "Aucun instrument n'est donc sale par lui-même. Ni le tambour de ton village, ni la guitare, ni le balafon. La question est ailleurs : pour qui joue-t-on, et que fait-on dire à la musique ?"
+    },
+    {
+     "texte": "Dans de bonnes mains, la musique fait des choses étonnantes, même à la guerre."
     }
    ],
    "image": "/assets/eglise/batteur.webp"
@@ -100,6 +106,9 @@
     },
     {
      "texte": "« Beaucoup l'ont vu. » Un chant se voit. Il change le visage de celui qui chante, et le voisin le remarque."
+    },
+    {
+     "texte": "Un chant peut rapprocher des ennemis. Il peut aussi égarer tout un peuple."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-montagnes.webp"
@@ -132,6 +141,9 @@
     },
     {
      "texte": "Certaines chansons se moquent des femmes, célèbrent l'argent sale, l'ivresse, la vengeance, l'adultère. Tu ne les chanterais jamais avec tes propres mots. Alors ne les laisse pas les mettre dans ta bouche."
+    },
+    {
+     "texte": "Nous écoutons donc les paroles. Et si elles ne parlent pas de Dieu, sans être mauvaises ?"
     }
    ],
    "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
@@ -160,6 +172,9 @@
     },
     {
      "texte": "Pour les parents : ne criez pas à travers la porte. Asseyez-vous, demandez à votre enfant de vous faire écouter ce qu'il aime, et parlez des paroles ensemble. Vous apprendrez beaucoup, et lui aussi."
+    },
+    {
+     "texte": "Nous avons parlé des chansons du dehors. Dieu a aussi quelque chose à dire sur celles du dimanche."
     }
    ],
    "image": "/assets/photos/jouer-pere-fille.webp"
@@ -188,6 +203,9 @@
     },
     {
      "texte": "Saül a perdu la paix à cause d'une chanson. Les femmes chantaient pour lui « ses mille », et pour David « ses dix mille ». Le refrain était joyeux. Lui n'a entendu que le nombre. « Et Saül regarda David d'un mauvais œil, à partir de ce jour » (1 Samuel 18:9). Une chorale peut mourir de cela."
+    },
+    {
+     "texte": "Dieu n'écoute pas une chorale sans justice. Mais il y a un chant qu'il a écouté, une nuit."
     }
    ],
    "image": "/assets/eglise/chorale.webp"
@@ -219,6 +237,9 @@
     },
     {
      "texte": "Paul et Silas l'ont fait en prison. Des croyants le font à l'hôpital. Si ta voix se casse au deuxième mot, chante le premier."
+    },
+    {
+     "texte": "Un seul mot suffit pour commencer. Voyons comment continuer, jour après jour."
     }
    ],
    "image": "/assets/lieux-bibliques/oliveraie.webp"
@@ -244,6 +265,15 @@
     },
     {
      "texte": "Le premier jour, note tout ce que tu écoutes, sans rien changer. Le deuxième, lis les paroles de tes cinq chansons préférées. Le troisième, supprime celle que tu sais devoir supprimer. Le quatrième, choisis un chant pour ton réveil. Le cinquième, chante un psaume, sur l'air que tu veux, même si tu chantes mal. Le sixième, passe une heure sans aucun son. Tu verras ce qui remonte. Le septième, chante avec quelqu'un."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Un chant entre sans frapper : écoute donc ses paroles. Aucun instrument n'est sale par lui-même. Demande si cette musique est utile, et si elle te tient. Ta vie de la semaine donne sa vérité au chant du dimanche. Et chante, même si ta voix tremble."
+    },
+    {
+     "sous_titre": "La harpe dans l'arbre"
     },
     {
      "texte": "Tu n'as pas une belle voix ? Paul écrit : « chantant et célébrant de tout votre cœur les louanges du Seigneur » (Éphésiens 5:19). De tout votre cœur. Il ne dit rien de la gorge."

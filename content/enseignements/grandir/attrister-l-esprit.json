@@ -8,14 +8,14 @@
  "decision": "Quand l'Esprit me montre un pas à faire, je le fais le jour même.",
  "image": "/assets/symboles/colombe-dans-le-ciel.webp",
  "verset_de_base": "Ép 4:30",
- "lecture_minutes": 21,
+ "lecture_minutes": 18,
  "objectifs": [
   "Connaître le Saint-Esprit comme une personne.",
   "Reconnaître sa voix, et la vérifier.",
   "Voir ce qui lui fait de la peine.",
   "Revenir, sans peur, à la joie de sa présence."
  ],
- "introduction": "Le prophète Ézéchiel est loin de chez lui, prisonnier à Babylone. Un jour, Dieu lui montre en vision le temple de Jérusalem.\n\nIl voit une lumière. La Bible l'appelle « la gloire de l'Éternel ». C'est le signe que Dieu est là, au milieu de son peuple.\n\nEt cette lumière bouge. Elle quitte sa place. Elle avance vers la porte, et elle s'arrête sur le seuil.\n\nLe seuil, c'est la pierre à l'entrée de la maison. On s'y arrête quand on part sans en avoir envie. On se retourne. On regarde une dernière fois la pièce.\n\nPendant ce temps, dans la ville, des gens disent que Dieu est déjà parti. Ils ne savent pas qu'il est encore là, à quelques pas.\n\nCette leçon s'adresse au croyant qui a de l'expérience. Tu sais prier devant les autres. Tu connais les chants. Mais depuis quelque temps, il y a comme un silence. Et si quelqu'un, sur le seuil, attendait que tu te retournes ?",
+ "introduction": "Le prophète Ézéchiel est loin de chez lui, prisonnier à Babylone. Un jour, Dieu lui montre en vision le temple de Jérusalem.\n\nIl voit une lumière. La Bible l'appelle « la gloire de l'Éternel ». C'est le signe que Dieu est là, au milieu de son peuple.\n\nEt cette lumière bouge. Elle quitte sa place. Elle avance vers la porte, et elle s'arrête sur le seuil.\n\nLe seuil, c'est la pierre à l'entrée de la maison. On s'y arrête quand on part sans en avoir envie. On se retourne. On regarde une dernière fois la pièce.\n\nPendant ce temps, dans la ville, des gens disent que Dieu est déjà parti. Ils ne savent pas qu'il est encore là, à quelques pas.\n\nCette leçon s'adresse au croyant qui a de l'expérience. Tu sais prier devant les autres. Tu connais les chants. Mais depuis quelque temps, il y a comme un silence. Et si quelqu'un, sur le seuil, attendait que tu te retournes ?\n\nNous verrons d'abord qui est le Saint-Esprit, et comment il nous avertit. Puis nous apprendrons à reconnaître sa voix, et à la vérifier. Nous verrons ce qui l'attriste, et ce qui étouffe le feu. Et nous suivrons la lumière d'Ézéchiel, du seuil jusqu'au jour de son retour.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Lis cette leçon comme un enfant."
+    },
+    {
+     "texte": "Un enfant écoute celui qu'il aime. Mais on peut l'aimer, et être trop occupé pour l'entendre."
     }
    ],
    "image": "/assets/jesus/jesus-portrait-serein.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "Il y a peut-être un message sur ta table, reçu il y a des semaines. Tu l'as bien reçu. Tu ne l'as pas transmis à tes mains ni à tes pieds."
+    },
+    {
+     "texte": "Encore faut-il savoir qui a envoyé le message."
     }
    ],
    "image": "/assets/objets-quotidien/casque.webp"
@@ -97,6 +103,9 @@
     },
     {
      "texte": "Et l'on vérifie. « Éprouvez les esprits » (1 Jean 4:1). Une grande décision se prend avec la Bible ouverte, du temps, et l'avis de deux ou trois croyants mûrs. Si quelqu'un te presse, et t'interdit d'en parler, prends garde : cela ne ressemble pas à l'Esprit de Dieu."
+    },
+    {
+     "texte": "Tu reconnais mieux sa voix. Voyons maintenant ce qui la rend triste."
     }
    ],
    "image": "/assets/priere/priere-et-bible.webp"
@@ -128,6 +137,9 @@
     },
     {
      "texte": "Pense à ta dernière dispute. As-tu déjà demandé pardon ? C'est peut-être là, le message sur la table."
+    },
+    {
+     "texte": "Parfois, il n'y a pas eu de grande faute. Quelque chose a seulement baissé."
     }
    ],
    "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
@@ -156,6 +168,9 @@
     },
     {
      "texte": "Le feu qui baisse par fatigue a besoin de repos. Le feu qui baisse parce que je dis non a besoin d'un oui. Demande à Dieu lequel est le tien."
+    },
+    {
+     "texte": "Un oui peut tout changer. Retournons au temple, où tout un peuple avait dit non."
     }
    ],
    "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
@@ -184,6 +199,9 @@
     },
     {
      "texte": "Et voici ce qui serre le cœur. Ces anciens disaient déjà : « l'Éternel a abandonné le pays » (Ézéchiel 8:12). Or la lumière était encore dans la maison. Elle était là, tout près, et ils ne la voyaient plus."
+    },
+    {
+     "texte": "La lumière est partie par la porte de l'est. Mais un jour, un vieil homme l'a tenue dans ses bras."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -215,6 +233,9 @@
     },
     {
      "texte": "Peu de gens regrettent d'avoir rendu une visite. Beaucoup regrettent de l'avoir remise."
+    },
+    {
+     "texte": "Siméon a obéi, et ce fut une joie. Parfois, obéir coûte plus cher."
     }
    ],
    "image": "/assets/jesus/jesus-regard-vers-le-ciel.webp"
@@ -246,6 +267,9 @@
     },
     {
      "texte": "« Si nous vivons par l'Esprit, marchons aussi selon l'Esprit » (Galates 5:25). Marcher : un pas, puis un autre."
+    },
+    {
+     "texte": "Un pas, puis un autre. Et si tu dois d'abord revenir sur tes pas ?"
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -278,6 +302,15 @@
     },
     {
      "texte": "Fais-le maintenant, simplement. Assieds-toi en silence, trois minutes. Demande : Saint-Esprit, qu'est-ce que je t'ai refusé ? Attends. S'il te vient une chose précise, et qui s'accorde avec la Bible, écris-la, et fais-la avant ce soir. S'il ne vient rien, ne te torture pas. Remercie-le d'être là, et va dormir."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Le Saint-Esprit est quelqu'un, et tu es à lui. Il parle par la Bible, et l'on vérifie ce que l'on croit entendre. Nos paroles dures et nos refus l'attristent. La fatigue, elle, n'est pas un péché. Et la porte du retour est ouverte."
+    },
+    {
+     "sous_titre": "Retourne-toi"
     },
     {
      "texte": "Jésus a promis que le Père donnera « le Saint-Esprit à ceux qui le lui demandent » (Luc 11:13). Tu n'as pas à le supplier de revenir de loin. Il est sur le seuil. Retourne-toi."
