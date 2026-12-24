@@ -1,591 +1,583 @@
 {
  "id": "disciple-v2-05-le-combat-spirituel",
- "titre": "Le combat spirituel : connaître l'ennemi et rester debout",
+ "titre": "L'épée nue devant Jéricho",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Cinquième leçon du volume 2 : le chrétien est dans une guerre, qu'il le sache ou non. Qui est l'ennemi, quels sont ses terrains d'attaque, quelle est la victoire de Jésus, et comment résister sans peur ni superstition.",
- "decision": "Je reste debout dans le combat, en m'appuyant sur la victoire de Jésus et non sur mes forces.",
+ "resume": "Josué rencontre un homme armé, et il lui demande : « Es-tu des nôtres ? » La réponse est : « Non. » Comment tenir debout dans le combat spirituel, sans peur et sans spectacle.",
+ "decision": "Je me mets sous les ordres de Jésus. Je résiste au diable avec sa Parole, sans avoir peur et sans accuser personne.",
  "image": "/assets/priere/combat-spirituel.webp",
  "verset_de_base": "Ep 6:12",
  "lecture_minutes": 30,
  "objectifs": [
-  "Savoir que le combat spirituel est réel, sans le nier ni le grossir.",
-  "Connaître l'ennemi et ses stratégies.",
-  "Comprendre que Jésus a déjà vaincu.",
-  "Apprendre à résister par la soumission à Dieu."
+  "Savoir qui est ton ennemi, et qui ne l'est pas.",
+  "Reconnaître les portes que tu laisses ouvertes.",
+  "T'appuyer sur la victoire de Jésus.",
+  "Combattre avec calme, vérité et amour."
  ],
- "introduction": "Il y a deux erreurs sur le diable. La première, c'est de ne pas croire qu'il existe, ou de penser que c'est une histoire pour faire peur. La seconde, c'est de voir le diable partout : dans chaque maladie, chaque retard, chaque panne de moto, chaque mauvais rêve. Ces deux erreurs font le jeu de l'ennemi.\n\nLa Bible dit clairement que nous avons à lutter, non contre la chair et le sang, mais contre les dominations, contre les autorités, contre les princes de ce monde de ténèbres (Éphésiens 6:12). Dans cette leçon, nous verrons qui est l'ennemi, où il attaque, ce que Jésus a fait, et comment résister.",
+ "introduction": "Israël vient de traverser le fleuve. Devant lui se dresse Jéricho, avec ses murailles et ses portes fermées. Personne n'entre, et personne ne sort.\n\nJosué est le nouveau chef. Il s'est approché de la ville. Il lève les yeux, et il s'arrête. Un homme est debout devant lui. Il a une épée nue dans la main.\n\nJosué est courageux. Il marche vers lui, et il pose la question de tous les soldats : « Es-tu des nôtres ou de nos ennemis ? » (Josué 5:13)\n\nL'homme répond par un mot auquel personne ne s'attend : « Non. »\n\nTu vis au milieu d'un combat que l'on ne voit pas. Certains en rient. D'autres ont peur de tout, et ils voient le diable dans chaque panne de moto. Avant d'apprendre à te battre, tu dois savoir devant qui tu te trouves. Enlève tes souliers. On commence.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le combat est réel",
+   "titre": "« Non »",
    "references": [
-    "Ep 6:12",
-    "1 P 5:8",
-    "Jn 10:10"
+    "Josué 5:14-15"
    ],
    "blocs": [
     {
-     "sous_titre": "Un ennemi invisible"
+     "sous_titre": "La mauvaise question"
     },
     {
-     "texte": "Ton vrai ennemi n'est pas ton voisin, ta belle-mère, ton patron ou le pasteur de l'autre église. Ton vrai ennemi est spirituel. Quand tu te trompes d'ennemi, tu passes ta vie à te battre contre des gens, et le vrai ennemi reste tranquille."
+     "verset": "Jos 5:14-15"
+    },
+    {
+     "texte": "Josué voulait savoir si cet homme était dans son camp. Le chef de l'armée de l'Éternel lui fait comprendre autre chose. Il n'est pas venu se mettre aux ordres de Josué. Il est venu commander."
+    },
+    {
+     "texte": "Nous aussi, nous disons : « Seigneur, sois avec moi contre cette personne. » Il nous répond : « Et toi, es-tu avec moi ? »"
+    },
+    {
+     "sous_titre": "Pas d'épée pour commencer"
+    },
+    {
+     "texte": "Josué attend un ordre de bataille. Le premier ordre est : « Ote tes souliers de tes pieds ». Avant le combat, il y a l'adoration. Le plan pour Jéricho viendra ensuite."
+    },
+    {
+     "texte": "Beaucoup de chrétiens cherchent des techniques. Quelle prière faut-il dire ? À quelle heure ? Combien de jours de jeûne ? Commence par te mettre à genoux devant celui qui commande."
+    },
+    {
+     "sous_titre": "La victoire est déjà dans sa main"
+    },
+    {
+     "texte": "Puis Dieu lui dit : « Vois, je livre entre tes mains Jéricho et son roi » (Josué 6:2). Les murs sont encore debout. Dieu parle déjà de la victoire comme d'une chose faite."
+    },
+    {
+     "texte": "Avant ton prochain combat, pose-toi trois questions. Est-ce que je cherche ce que Dieu veut ? Est-ce que je lui cache quelque chose ? Est-ce que je veux gagner, ou est-ce que je veux avoir raison ?"
+    }
+   ],
+   "image": "/assets/objets-bibliques/shofar.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Tu te bats contre la mauvaise personne",
+   "references": [
+    "Éphésiens 6:12",
+    "1 Pierre 5:8"
+   ],
+   "blocs": [
+    {
+     "sous_titre": "Qui est l'ennemi ?"
     },
     {
      "verset": "Ep 6:12"
     },
     {
-     "sous_titre": "Un lion qui rôde"
+     "texte": "La chair et le sang, ce sont les êtres humains. Ton ennemi n'est donc pas ta belle-mère. Ce n'est pas ton patron, ni le pasteur de l'autre église."
     },
     {
-     "texte": "Pierre dit : soyez sobres, veillez. Votre adversaire, le diable, rôde comme un lion rugissant, cherchant qui il dévorera. Un lion cherche l'animal isolé, fatigué, distrait. Le chrétien qui ne prie plus, qui ne vient plus à l'église, qui vit dans un péché caché, devient une proie facile."
+     "texte": "Imagine deux frères qui se battent dans la maison, pendant qu'un voleur vide le grenier. Le voleur est content. Il a peut-être commencé la dispute."
+    },
+    {
+     "texte": "La prochaine fois que tu te disputes, arrête-toi une seconde, et pense : « Qui est en train de nous voler, tous les deux ? »"
+    },
+    {
+     "sous_titre": "Le lion"
     },
     {
      "verset": "1 P 5:8"
     },
     {
-     "sous_titre": "Voler, égorger, détruire"
+     "texte": "Un lion ne court pas après tout le troupeau. Il cherche la bête isolée, fatiguée, ou distraite. Regarde ta vie. As-tu cessé de venir au culte ? Est-ce que tu dors trop peu ? Caches-tu quelque chose ? Rapproche-toi du troupeau."
     },
     {
-     "texte": "Jésus a résumé le programme du diable : le voleur ne vient que pour dérober, égorger et détruire. Il veut voler ta joie, ta paix, ton mariage, ta pureté, ta foi. Jésus, lui, est venu pour que tu aies la vie en abondance."
+     "texte": "Pierre ne dit pas de fuir le lion. Il dit : « Résistez-lui avec une foi ferme » (1 Pierre 5:9)."
     },
     {
-     "verset": "Jn 10:10"
+     "sous_titre": "Deux programmes"
+    },
+    {
+     "texte": "« Le voleur ne vient que pour dérober, égorger et détruire » (Jean 10:10). Il ne t'offre rien. Quand le péché brille, regarde l'étiquette derrière. Jésus, lui, est venu pour que nous ayons la vie, et une vie abondante."
     }
-   ]
+   ],
+   "image": "/assets/personnages/soldat-romain.webp"
   },
   {
-   "numero": "2",
-   "titre": "Les terrains d'attaque de l'ennemi",
+   "numero": "3",
+   "titre": "Les quatre portes",
    "references": [
-    "2 Co 11:3",
-    "Ep 4:26-27",
-    "Ap 12:10",
-    "1 Jn 2:16"
+    "Éphésiens 4:26-27"
    ],
    "blocs": [
     {
-     "sous_titre": "Tes pensées"
+     "sous_titre": "La porte des pensées"
     },
     {
-     "texte": "Paul craignait que les pensées des Corinthiens se corrompent, comme le serpent séduisit Ève par sa ruse. Le diable n'a pas d'abord attaqué Ève avec la force, mais avec une question : Dieu a-t-il réellement dit ? Il attaque encore de la même manière : il met en doute la Parole de Dieu."
+     "texte": "Le diable n'a pas attaqué Ève avec une épée. Il est venu avec une question : « Dieu a-t-il réellement dit… ? » (Genèse 3:1) Il commence presque toujours ainsi. « Est-ce vraiment un péché ? » « Dieu veut-il vraiment ton bien ? » Celui qui connaît la Parole sait répondre. Celui qui ne la lit plus hésite."
     },
     {
-     "verset": "2 Co 11:3"
-    },
-    {
-     "sous_titre": "Les portes que tu ouvres"
-    },
-    {
-     "texte": "Paul dit : que le soleil ne se couche pas sur votre colère, et ne donnez pas accès au diable. La colère gardée, l'amertume, le péché sexuel, l'occultisme, les fétiches gardés à la maison, les pactes, les objets consacrés aux idoles : ce sont des portes. Le diable n'entre pas où il veut, il entre là où on lui ouvre."
+     "sous_titre": "La porte de la colère"
     },
     {
      "verset": "Ep 4:26-27"
     },
     {
-     "sous_titre": "L'accusation"
+     "texte": "Paul ne parle pas ici d'une chose spectaculaire. Il parle d'une dispute que l'on garde pour demain. La nuit, elle grandit. Au matin, elle est devenue de l'amertume. Règle cette affaire avant de dormir, au moins dans ton cœur. Si l'autre est dangereux, tu n'es pas obligé d'aller le voir."
     },
     {
-     "texte": "L'Apocalypse appelle le diable l'accusateur de nos frères, celui qui les accusait jour et nuit devant Dieu. Il te tente pour te faire tomber, puis il t'accuse pour te faire rester par terre. Reconnais sa voix : le Saint-Esprit convainc pour te ramener à Dieu, le diable accuse pour t'éloigner de Dieu."
+     "sous_titre": "La porte des yeux"
     },
     {
-     "verset": "Ap 12:10"
+     "texte": "Jean parle de « la convoitise de la chair, la convoitise des yeux, et l'orgueil de la vie » (1 Jean 2:16). La convoitise, c'est vouloir très fort ce qui ne nous est pas donné. Peu de chrétiens tombent d'un seul coup. Ils descendent un escalier, une marche après l'autre, et chaque marche paraît petite."
     },
     {
-     "sous_titre": "Le monde et ses convoitises"
+     "sous_titre": "La porte de la honte"
     },
     {
-     "texte": "Jean parle de la convoitise de la chair, de la convoitise des yeux, et de l'orgueil de la vie. L'ennemi utilise ce que le monde offre : l'argent facile, la sexualité sans limite, la recherche de gloire. Beaucoup de chrétiens tombent non par des attaques spectaculaires, mais par des compromis ordinaires."
+     "texte": "Le diable est appelé « l'accusateur de nos frères » (Apocalypse 12:10). Avant la faute, il dit : « Vas-y, ce n'est rien. » Après la faute, il dit : « C'est trop grave, ne prie plus jamais. »"
     },
     {
-     "verset": "1 Jn 2:16"
+     "texte": "Comment reconnaître les voix ? Le Saint-Esprit te montre un péché précis, et il te ramène à Dieu. L'accusateur te dit que tout est perdu, et il t'éloigne de Dieu."
+    },
+    {
+     "texte": "Laquelle de ces quatre portes ferme mal chez toi ?"
     }
-   ]
-  },
-  {
-   "numero": "3",
-   "titre": "Jésus a déjà vaincu",
-   "references": [
-    "Col 2:15",
-    "1 Jn 3:8",
-    "1 Jn 4:4"
    ],
-   "blocs": [
-    {
-     "sous_titre": "Le triomphe de la croix"
-    },
-    {
-     "texte": "Paul dit que Jésus a dépouillé les dominations et les autorités, les a livrées publiquement en spectacle, en triomphant d'elles par la croix. Nous ne combattons pas pour obtenir la victoire. Nous combattons à partir de la victoire de Jésus. Le diable est un ennemi vaincu."
-    },
-    {
-     "verset": "Col 2:15"
-    },
-    {
-     "sous_titre": "Il est venu détruire les œuvres du diable"
-    },
-    {
-     "texte": "Le Fils de Dieu a paru afin de détruire les œuvres du diable. Ta peur des sorciers, des malédictions et des mauvais sorts n'a pas sa place dans le cœur d'un enfant de Dieu."
-    },
-    {
-     "verset": "1 Jn 3:8"
-    },
-    {
-     "sous_titre": "Plus grand est celui qui est en toi"
-    },
-    {
-     "texte": "Jean le dit simplement : celui qui est en vous est plus grand que celui qui est dans le monde. Ce n'est pas le diable qui doit te faire peur. C'est toi, enfant de Dieu, qui fais peur au diable quand tu marches dans l'obéissance."
-    },
-    {
-     "verset": "1 Jn 4:4"
-    }
-   ]
+   "image": "/assets/eglise/facade-eglise.webp"
   },
   {
    "numero": "4",
-   "titre": "Comment résister",
+   "titre": "Le feu sur la place d'Éphèse",
    "references": [
-    "Jc 4:7",
-    "Mt 4:4",
-    "Ap 12:11",
-    "Ac 19:18-19"
+    "Actes 19:18-19"
    ],
    "blocs": [
     {
-     "sous_titre": "Se soumettre d'abord"
+     "sous_titre": "Cinquante mille pièces d'argent"
     },
     {
-     "texte": "Jacques dit : soumettez-vous donc à Dieu ; résistez au diable, et il fuira loin de vous. L'ordre compte. On ne peut pas résister au diable en vivant dans la désobéissance à Dieu. Beaucoup crient contre le diable à minuit, mais lui ouvrent la porte le jour."
-    },
-    {
-     "verset": "Jc 4:7"
-    },
-    {
-     "sous_titre": "Répondre avec la Parole"
-    },
-    {
-     "texte": "Quand Jésus a été tenté dans le désert, il n'a pas crié, il n'a pas fait de spectacle. Il a répondu trois fois : il est écrit. La Parole de Dieu est l'épée de l'Esprit."
-    },
-    {
-     "verset": "Mt 4:4"
-    },
-    {
-     "sous_titre": "Le sang et le témoignage"
-    },
-    {
-     "texte": "Les croyants ont vaincu l'accusateur à cause du sang de l'Agneau et à cause de la parole de leur témoignage, et ils n'ont pas aimé leur vie jusqu'à craindre la mort."
-    },
-    {
-     "verset": "Ap 12:11"
-    },
-    {
-     "sous_titre": "Fermer les portes"
-    },
-    {
-     "texte": "À Éphèse, ceux qui avaient pratiqué la magie ont apporté leurs livres et les ont brûlés devant tout le monde. Si tu as des fétiches, des amulettes, des objets reçus d'un marabout ou d'un féticheur, des bagues ou des pommades de protection, ne les garde pas. Détruis-les. On ne garde pas un pied dans le camp de l'ennemi."
+     "texte": "Éphèse était connue pour sa magie. Des gens y vendaient des formules pour guérir, pour se protéger, ou pour dominer quelqu'un. Puis la bonne nouvelle est arrivée. Regarde ce qui se passe :"
     },
     {
      "verset": "Ac 19:18-19"
+    },
+    {
+     "texte": "Une pièce d'argent, c'était à peu près le salaire d'une journée de travail. Cinquante mille journées ! Ils pouvaient vendre ces livres, et donner l'argent à l'église. Ils les ont brûlés. Ils ne voulaient pas que ce mal passe dans une autre maison."
+    },
+    {
+     "sous_titre": "Et chez toi ?"
+    },
+    {
+     "texte": "Une bague de protection. Une ceinture cachée sous les vêtements. Une poudre dans un coin du champ. Un papier plié, donné par un marabout. Tu ne sais pas toujours pourquoi tu les gardes. C'est peut-être « au cas où »."
+    },
+    {
+     "texte": "Dieu avait averti Israël. Il ne veut chez lui « personne qui exerce le métier de devin » (Deutéronome 18:10). Il refuse aussi que l'on interroge les morts. On ne garde pas un pied dans chaque pirogue."
+    },
+    {
+     "sous_titre": "Comment faire"
+    },
+    {
+     "texte": "Ne fais pas cela seul. Appelle un responsable. Dis à Dieu ce que tu as fait, et demande-lui pardon. Prie avec lui. Puis détruis l'objet, sans danger pour les autres. Il n'y a pas besoin de cris, ni de payer quelqu'un."
+    },
+    {
+     "texte": "Si l'objet appartient à une autre personne, tu n'as pas le droit de le détruire. Parle avec elle, et prie pour elle."
+    },
+    {
+     "texte": "N'aie pas peur de ce qui pourrait arriver ensuite. Celui à qui tu appartiens est plus fort."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/rouleau-ancien.webp"
   },
   {
    "numero": "5",
-   "titre": "Des combats dans la Bible",
+   "titre": "Jusqu'ici, et pas plus loin",
    "references": [
-    "Jb 1:9-12",
-    "Lc 22:31-32",
-    "2 Co 12:7-9"
+    "Luc 22:31-32"
    ],
    "blocs": [
     {
-     "sous_titre": "Job : l'ennemi a des limites"
+     "sous_titre": "La laisse"
     },
     {
-     "texte": "Satan a accusé Job devant Dieu : « Est-ce d'une manière désintéressée que Job craint Dieu ? » Dieu lui a permis d'éprouver Job, mais avec une limite : « Seulement, ne porte pas la main sur lui. » Le diable n'est pas tout-puissant. Il ne peut rien faire à un enfant de Dieu sans la permission de Dieu, et jamais au-delà de la limite que Dieu fixe."
+     "texte": "Satan se présente devant Dieu, et il parle de Job. Il est sûr que cet homme n'aime Dieu que pour ses cadeaux. Dieu permet l'épreuve, mais il fixe une limite : « seulement, ne porte pas la main sur lui » (Job 1:12)."
     },
     {
-     "verset": "Jb 1:9-12"
+     "texte": "Le diable n'est pas l'égal de Dieu. Il n'y a pas deux rois au ciel. C'est un ennemi réel, mais c'est une créature. Il ne va pas plus loin que la limite."
     },
     {
-     "sous_titre": "Pierre : Jésus prie pour nous"
+     "sous_titre": "Le tamis"
     },
     {
-     "texte": "Jésus a dit à Pierre : « Simon, Simon, Satan vous a réclamés, pour vous cribler comme le froment. Mais j'ai prié pour toi, afin que ta foi ne défaille point. » Pierre est tombé ; mais sa foi n'a pas défailli, et il s'est relevé. Dans ton combat, tu n'es pas seul : Jésus intercède pour toi."
+     "texte": "La veille de la croix, Jésus prévient Pierre :"
     },
     {
      "verset": "Lc 22:31-32"
     },
     {
-     "sous_titre": "Paul : l'écharde qui ne part pas"
+     "texte": "Cribler, c'est secouer le blé dans un tamis pour le nettoyer. Pierre va être secoué. Il va tomber, et il va pleurer. Mais Jésus avait prié avant la chute. Et il parle déjà de la suite : « affermis tes frères ». Il lui donne un travail pour le jour où il se relèvera."
     },
     {
-     "texte": "Paul avait une écharde dans la chair, un ange de Satan pour le souffleter. Il a prié trois fois pour qu'elle s'en aille. Dieu a répondu : « Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. » Toutes les attaques ne disparaissent pas après une prière de délivrance. Parfois Dieu ne retire pas l'épreuve, mais donne la grâce de la traverser."
+     "texte": "Jésus prie aussi pour toi. Peut-être que tu tiens encore debout pour cette seule raison."
     },
     {
-     "verset": "2 Co 12:7-9"
+     "sous_titre": "L'épine qui reste"
+    },
+    {
+     "texte": "Paul avait une « écharde dans la chair ». Une écharde, c'est un morceau de bois planté dans la peau. On ne sait pas exactement ce que c'était. Il a prié trois fois. Dieu a répondu : « Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse » (2 Corinthiens 12:9)."
+    },
+    {
+     "texte": "Paul priait bien. Il avait la foi. L'épine est restée. Alors ne dis jamais à un malade : « Tu n'es pas guéri parce que tu ne crois pas assez. » Parfois Dieu enlève l'épine. Parfois il donne la force de marcher avec elle."
     }
-   ]
+   ],
+   "image": "/assets/paysages/rivage-du-lac.webp"
   },
   {
    "numero": "6",
-   "titre": "Le combat spirituel dans notre contexte",
+   "titre": "L'accusateur avait raison",
    "references": [
-    "Dt 18:10-12",
-    "Ac 16:16-18",
-    "Ep 6:11"
+    "Zacharie 3:2-4"
    ],
    "blocs": [
     {
-     "sous_titre": "La peur des sorciers"
+     "sous_titre": "Des taches bien visibles"
     },
     {
-     "texte": "Dans beaucoup de familles, on attribue toute maladie, tout échec, tout accident à un sorcier, souvent un parent âgé ou une belle-mère. On consulte des « prophètes » qui désignent un coupable. Des familles se déchirent, des vieillards sont chassés ou maltraités. Le chrétien sait que la sorcellerie existe ; mais il sait aussi que celui qui est en lui est plus grand, et il ne vit pas dans la peur ni dans l'accusation. Il prie, il se soumet à Dieu, il soigne la maladie, et il refuse d'accuser sans preuve."
+     "texte": "Voici un autre Josué. Il est grand prêtre, et il vit des siècles plus tard. Le prophète Zacharie le voit en vision, debout devant l'ange de l'Éternel. À sa droite, Satan est là pour l'accuser. Et ses vêtements sont sales."
     },
     {
-     "sous_titre": "Les pratiques à abandonner"
+     "texte": "C'est le pire. L'accusateur n'a même pas besoin de mentir. Il lui suffit de montrer du doigt."
     },
     {
-     "texte": "Dieu a dit : qu'on ne trouve chez toi personne qui exerce le métier de devin, d'astrologue, d'augure, de magicien, d'enchanteur, personne qui consulte ceux qui évoquent les esprits ou disent la bonne aventure, personne qui interroge les morts. Les bains de protection, les scarifications, les pactes, les sacrifices aux ancêtres, les objets qu'un marabout a « préparés », n'ont pas leur place dans la vie d'un chrétien."
+     "sous_titre": "Quelqu'un répond à sa place"
     },
     {
-     "verset": "Dt 18:10-12"
+     "texte": "Josué ne dit rien. C'est Dieu qui parle :"
     },
     {
-     "sous_titre": "Paul et la servante devineresse"
+     "verset": "Za 3:2-4"
     },
     {
-     "texte": "À Philippes, une servante qui avait un esprit de divination suivait Paul en criant des choses vraies : « Ces hommes sont les serviteurs du Dieu Très-Haut. » Paul, fatigué, s'est retourné et a dit à l'esprit : « Je t'ordonne, au nom de Jésus-Christ, de sortir d'elle. » Il sortit à l'heure même. Le diable peut dire des choses vraies pour gagner la confiance ; le discernement est nécessaire. Et l'autorité est dans le nom de Jésus, pas dans les cris ni les gestes."
+     "texte": "Un tison, c'est un morceau de bois qui brûle déjà. Quelqu'un a mis la main dans le feu pour le sortir. Dieu ne dit pas que Josué est propre. Il dit : « Je l'ai sauvé. »"
     },
     {
-     "verset": "Ac 16:16-18"
+     "texte": "Puis on lui enlève ses habits sales, et on l'habille comme pour une fête. Josué n'a rien lavé lui-même."
+    },
+    {
+     "sous_titre": "Que répondre ce soir ?"
+    },
+    {
+     "texte": "Quand tu te couches, une voix récite peut-être la liste de tes fautes. Ne discute pas avec elle. Elle connaît bien le dossier. Dis plutôt : « C'est vrai. Et Jésus est mort pour cela. »"
+    },
+    {
+     "texte": "Paul demande : « Qui les condamnera ? Christ est mort ; bien plus, il est ressuscité, il est à la droite de Dieu, et il intercède pour nous ! » (Romains 8:34) Intercéder, c'est parler en faveur de quelqu'un. Il y a donc un accusateur. Mais il y a aussi un avocat, et le juge est son Père."
     }
-   ]
+   ],
+   "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
   },
   {
    "numero": "7",
-   "titre": "Josué devant le chef de l'armée de l'Éternel",
+   "titre": "Elle disait pourtant la vérité",
    "references": [
-    "Jos 5:13-15"
+    "Actes 16:18"
    ],
    "blocs": [
     {
-     "sous_titre": "La nuit avant la bataille"
+     "sous_titre": "La servante de Philippes"
     },
     {
-     "texte": "Israël venait de traverser le Jourdain. Devant eux se dressait Jéricho, une ville fortifiée, aux murailles épaisses. Josué, le nouveau chef du peuple, s'était approché de la ville, sans doute pour l'observer et préparer son plan de bataille."
+     "texte": "Une jeune servante suit Paul pendant plusieurs jours. Elle crie : « Ces hommes sont les serviteurs du Dieu Très-Haut » (Actes 16:17). C'est vrai ! Beaucoup auraient été flattés. Mais un esprit parlait par elle, et ses maîtres gagnaient de l'argent avec cela."
     },
     {
-     "texte": "Il leva les yeux, et regarda. Voici, un homme se tenait debout devant lui, son épée nue dans la main. Josué alla vers lui, et lui dit : es-tu des nôtres ou de nos ennemis ?"
+     "verset": "Ac 16:18"
     },
     {
-     "verset": "Jos 5:13-15"
+     "texte": "Une seule phrase, au nom de Jésus. Paul ne l'a pas secouée. Il ne l'a pas humiliée. Et ses maîtres se sont fâchés, car ils venaient de perdre leur commerce."
     },
     {
-     "sous_titre": "« Non »"
+     "texte": "Un devin peut te dire une chose vraie sur ton passé. Ce n'est pas la preuve qu'il vient de Dieu. Demande où il te conduit, et combien il te fait payer."
     },
     {
-     "texte": "La réponse est étonnante. Il répondit : non, mais je suis le chef de l'armée de l'Éternel, j'arrive maintenant. Josué voulait savoir de quel côté était cet homme. Et le chef de l'armée céleste lui fait comprendre : la question n'est pas de savoir si je suis de ton côté. La question est de savoir si toi, tu es du côté de Dieu."
+     "sous_titre": "« C'est ta tante qui t'a mangé »"
     },
     {
-     "texte": "Josué tomba le visage contre terre, se prosterna, et lui dit : qu'est-ce que mon seigneur dit à son serviteur ? Et le chef de l'armée de l'Éternel dit à Josué : ôte tes souliers de tes pieds, car le lieu sur lequel tu te tiens est saint. Et Josué fit ainsi."
+     "texte": "Dans nos familles, quand un enfant meurt ou qu'une affaire échoue, on cherche un coupable. Un homme qui se dit prophète donne un nom. C'est souvent une vieille femme, une veuve ou un enfant. Des familles se déchirent. Des vieillards sont chassés, et parfois tués."
     },
     {
-     "sous_titre": "Avant la stratégie, l'adoration"
+     "texte": "La Bible interdit la sorcellerie. Mais elle interdit aussi le faux témoignage. Tu ne peux pas accuser quelqu'un sur un rêve ou sur la parole d'un devin. Ne prête jamais ta bouche à cela. Et si l'on accuse une personne devant toi, protège-la."
     },
     {
-     "texte": "Dans le combat spirituel, beaucoup de chrétiens veulent d'abord des techniques : quelles prières dire, quelles paroles prononcer, combien de jours jeûner. Josué a appris que la première chose n'est pas la stratégie, mais la soumission. Avant de recevoir le plan de bataille, il a dû ôter ses souliers et adorer."
+     "sous_titre": "Quand quelqu'un est malade"
     },
     {
-     "texte": "Ensuite seulement, l'Éternel lui a dit : vois, je livre entre tes mains Jéricho et son roi, ses vaillants soldats."
+     "texte": "Emmène-le à l'hôpital, et prie pour lui. Les deux vont ensemble. Toutes les maladies ne viennent pas d'un esprit. Quelqu'un qui entend des voix, ou qui fait des crises, a besoin d'un soignant."
     },
     {
-     "sous_titre": "Le combat appartient à Dieu"
-    },
-    {
-     "texte": "Le chef de l'armée n'est pas venu se mettre sous les ordres de Josué. C'est Josué qui s'est mis sous ses ordres. Nous ne combattons pas le diable avec nos forces, en demandant à Dieu de venir nous aider. Nous suivons le Seigneur, qui a déjà vaincu, et nous marchons derrière lui."
-    },
-    {
-     "texte": "Avant chaque combat, demande-toi : suis-je vraiment du côté de Dieu dans cette affaire ? Est-ce que je cherche sa volonté, ou est-ce que je veux seulement qu'il bénisse mes plans ? Quand tu es soumis à lui, tu n'as rien à craindre des murailles de Jéricho."
-    },
-    {
-     "texte": "On raconte l'histoire d'un groupe de prière qui, pendant des mois, s'était réuni chaque semaine pour « attaquer » les puissances d'un quartier connu pour la violence et la drogue. Ils criaient, ils marchaient autour des maisons, ils proclamaient la victoire. Mais rien ne changeait, et le groupe se divisait par des disputes et des jalousies. Un soir, le responsable a proposé autre chose : « Avant de combattre l'ennemi, ôtons nos souliers. » Pendant un mois, ils ont simplement adoré, confessé leurs péchés les uns aux autres et réglé leurs conflits. Puis ils ont commencé à visiter les familles du quartier, à aider les jeunes à faire leurs devoirs, à prier pour les malades. Un an plus tard, plusieurs jeunes de ce quartier étaient dans l'église. Le responsable disait : « Nous voulions que Dieu soit de notre côté. Nous avons appris à nous mettre du sien. »"
+     "texte": "Personne ne doit être attaché, frappé ou privé de nourriture au nom de Jésus. Jésus n'a jamais fait cela."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/marche-de-village.webp"
   },
   {
    "numero": "8",
-   "titre": "Josué le grand prêtre : l'accusateur réduit au silence",
+   "titre": "Le conseiller du gouverneur",
    "references": [
-    "Za 3:1-5"
+    "Actes 13:12"
    ],
    "blocs": [
     {
-     "sous_titre": "Une scène de tribunal"
+     "sous_titre": "Un homme au palais"
     },
     {
-     "texte": "Le prophète Zacharie a reçu une vision. Il vit Josué, le souverain sacrificateur de son temps, debout devant l'ange de l'Éternel, et Satan qui se tenait à sa droite pour l'accuser."
+     "texte": "Sur l'île de Chypre, le gouverneur romain s'appelle Sergius Paulus. Il est intelligent, et il veut entendre la parole de Dieu. Mais un homme reste près de lui. C'est un magicien, et un faux prophète. On l'appelle Élymas."
     },
     {
-     "verset": "Za 3:1-5"
+     "texte": "Il fait tout pour empêcher le gouverneur de croire. Si son maître croit en Jésus, à quoi servira encore un magicien ?"
     },
     {
-     "texte": "Imagine la scène. Le représentant du peuple devant Dieu, et à côté de lui l'accusateur, prêt à énumérer toutes ses fautes. Et le pire, c'est que Josué était couvert de vêtements sales. L'accusateur n'avait même pas besoin de mentir : les taches étaient visibles."
+     "texte": "Aujourd'hui, beaucoup de chefs, de commerçants et de sportifs ont aussi leur « conseiller spirituel »."
     },
     {
-     "sous_titre": "« Que l'Éternel te réprime »"
+     "sous_titre": "Le soleil éteint"
     },
     {
-     "texte": "Mais l'Éternel dit à Satan : que l'Éternel te réprime, Satan ! que l'Éternel te réprime, lui qui a choisi Jérusalem ! N'est-ce pas là un tison arraché du feu ?"
+     "texte": "Paul, « rempli du Saint-Esprit », le regarde dans les yeux, et il lui annonce qu'il sera aveugle « pour un temps ». L'obscurité tombe sur cet homme. Il cherche une main pour le guider."
     },
     {
-     "texte": "Dieu ne nie pas que Josué est sale. Mais il dit : c'est un tison arraché du feu. C'est quelqu'un que j'ai sauvé, que j'ai choisi. Tu n'as pas de droit sur lui."
+     "texte": "Pour un temps seulement ! Paul savait ce que c'est. Il avait passé trois jours aveugle à Damas, et c'est là que sa vie avait changé."
     },
     {
-     "sous_titre": "Des vêtements changés"
+     "sous_titre": "Ce qui a touché le gouverneur"
     },
     {
-     "texte": "Puis l'ange prit la parole et dit à ceux qui étaient devant lui : ôtez-lui les vêtements sales ! Puis il dit à Josué : vois, je t'enlève ton iniquité, et je te revêts d'habits de fête. On mit sur sa tête un turban pur, et on lui mit des vêtements."
+     "verset": "Ac 13:12"
     },
     {
-     "texte": "Josué n'a rien fait. Il ne s'est pas défendu. Il n'a pas lavé ses vêtements lui-même. C'est Dieu qui a ordonné qu'on les lui enlève, et qui l'a habillé de neuf."
+     "texte": "Il a vu le miracle. Mais la Bible dit qu'il est frappé par « la doctrine », c'est-à-dire par l'enseignement sur le Seigneur. Le but n'était pas de montrer qui était le plus fort. Le but était qu'un homme soit sauvé."
     },
     {
-     "sous_titre": "Ta réponse à l'accusateur"
-    },
-    {
-     "texte": "L'une des armes favorites du diable, c'est l'accusation. Il te rappelle tes péchés, il te dit que tu es trop sale pour prier, pour servir, pour t'approcher de Dieu. Et souvent, ce qu'il dit sur ton passé est vrai. Mais il oublie une chose : Dieu t'a arraché du feu, et il t'a revêtu de la justice de Christ."
-    },
-    {
-     "texte": "Paul écrit : qui accusera les élus de Dieu ? C'est Dieu qui justifie ! Qui les condamnera ? Christ est mort ; bien plus, il est ressuscité, il est à la droite de Dieu, et il intercède pour nous !"
-    },
-    {
-     "texte": "Quand l'accusateur parle, ne discute pas avec lui sur tes fautes. Regarde à Jésus, et dis : mes vêtements sales m'ont été ôtés. Que le Seigneur te réprime."
+     "texte": "Tu n'as donc pas à provoquer les marabouts, ni à les insulter. Nos armes « ne sont pas charnelles » (2 Corinthiens 10:4). Cela veut dire que nous ne combattons pas avec la violence, la ruse ou la menace. Dis la vérité, prie, et aime. Un Élymas peut aussi devenir un frère."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/jerusalem-vue-generale.webp"
   },
   {
    "numero": "9",
-   "titre": "Paul face au magicien Élymas",
+   "titre": "L'archange n'a pas crié",
    "references": [
-    "Ac 13:6-12"
+    "Jude 1:9"
    ],
    "blocs": [
     {
-     "sous_titre": "Un gouverneur qui veut entendre"
+     "sous_titre": "Une phrase courte"
     },
     {
-     "texte": "Pendant leur premier voyage missionnaire, Paul et Barnabas traversèrent l'île de Chypre jusqu'à Paphos. Là, le proconsul romain, Sergius Paulus, un homme intelligent, les fit appeler, car il désirait entendre la parole de Dieu."
+     "texte": "Michel est un archange, un chef parmi les anges. Un jour, il se trouve face au diable :"
     },
     {
-     "verset": "Ac 13:6-12"
+     "verset": "Jude 1:9"
     },
     {
-     "texte": "Mais auprès du gouverneur se trouvait un magicien, un faux prophète juif nommé Bar-Jésus, ou Élymas. Il faisait partie de l'entourage du gouverneur, comme un conseiller spirituel. Et il s'opposait à Paul et Barnabas, cherchant à détourner de la foi le proconsul."
+     "texte": "Lui, si puissant, il n'insulte pas. Il remet l'affaire à Dieu. Et nous, qui sommes si petits, nous passerions la nuit à injurier Satan ?"
     },
     {
-     "sous_titre": "Le marabout du palais"
+     "texte": "Le bruit ne fait pas peur au diable. On peut crier contre lui à minuit, et lui ouvrir la porte à midi."
     },
     {
-     "texte": "Cette situation ressemble beaucoup à ce que nous voyons en Afrique. Combien de dirigeants, de chefs d'entreprise, de personnalités ont auprès d'eux un marabout, un voyant, un « conseiller spirituel » qui leur dit quoi faire, et qui les éloigne de Jésus. Quand l'Évangile s'approche de ces personnes, ce genre d'homme fait tout pour l'en empêcher, car il risque de perdre son influence et son argent."
+     "sous_titre": "Deux ans dans un village allemand"
     },
     {
-     "sous_titre": "Paul rempli du Saint-Esprit"
+     "texte": "En Allemagne, au dix-neuvième siècle, Johann Blumhardt est pasteur du petit village de Möttlingen. Une jeune femme, Gottliebin Dittus, souffre de choses étranges et effrayantes. Il l'accompagne pendant environ deux ans. Au début, il est aussi perdu que les autres."
     },
     {
-     "texte": "Alors Saul, appelé aussi Paul, rempli du Saint-Esprit, fixa les regards sur lui, et dit : homme plein de toute espèce de ruse et de fraude, fils du diable, ennemi de toute justice, ne cesseras-tu point de pervertir les voies droites du Seigneur ? Maintenant voici, la main du Seigneur est sur toi, tu seras aveugle, et pour un temps tu ne verras pas le soleil."
+     "texte": "Un jour, il en a assez. Il lui dit : « Nous avons vu assez longtemps ce que le diable peut faire. Maintenant, nous voulons voir ce que peut faire le Seigneur Jésus. »"
     },
     {
-     "texte": "Aussitôt l'obscurité et les ténèbres tombèrent sur lui, et il cherchait, en tâtonnant, des personnes pour le guider. Alors le proconsul, voyant ce qui était arrivé, crut, étant frappé de la doctrine du Seigneur."
+     "texte": "Ce n'est pas une formule. C'est un changement de regard. Il ne va plus fixer les ténèbres. Il va regarder Jésus, et continuer à prier."
     },
     {
-     "sous_titre": "Ce que cela nous enseigne"
+     "texte": "À la fin de décembre 1843, on entend un cri dans la maison : « Jésus est vainqueur ! » Gottliebin est guérie. Plus tard, elle s'occupera des petits enfants du village. Beaucoup d'habitants viennent avouer leurs fautes et changer de vie."
     },
     {
-     "texte": "Remarque plusieurs choses. D'abord, Paul a agi rempli du Saint-Esprit, et non par colère personnelle. Il n'a pas organisé un concours de pouvoirs pour montrer qu'il était plus fort. Ensuite, le jugement d'Élymas était temporaire : « pour un temps », ce qui laissait une porte à la repentance. Enfin, et surtout, le but était le salut du gouverneur : il crut, frappé non par le miracle seulement, mais par la doctrine du Seigneur."
+     "sous_titre": "La douceur est une arme"
     },
     {
-     "texte": "Paul écrit : les armes avec lesquelles nous combattons ne sont pas charnelles ; mais elles sont puissantes, par la vertu de Dieu, pour renverser des forteresses."
+     "texte": "Paul écrit à Timothée qu'un serviteur du Seigneur doit « redresser avec douceur les adversaires ». Ainsi, « ils se dégageront des pièges du diable » (2 Timothée 2:25-26)."
     },
     {
-     "texte": "Ne crains pas les marabouts et les puissances occultes qui s'opposent à l'Évangile. Celui qui est en toi est plus grand. Mais ne combats pas avec leurs armes. Combats avec la Parole, la prière, la vérité et l'amour, et laisse Dieu agir."
+     "texte": "On ne libère pas un oiseau pris dans un filet en tirant très fort. On défait les nœuds un par un, avec patience."
     }
-   ]
+   ],
+   "image": "/assets/symboles/priere-silhouette.webp"
   },
   {
    "numero": "10",
-   "titre": "Michel l'archange : combattre sans insulter",
+   "titre": "La guerre est gagnée",
    "references": [
-    "Jud 8-10"
+    "Colossiens 2:15",
+    "Jacques 4:7"
    ],
    "blocs": [
     {
-     "sous_titre": "Une petite phrase dans une petite lettre"
+     "sous_titre": "Le défilé"
     },
     {
-     "texte": "Dans la courte lettre de Jude, il y a un verset surprenant. Jude parle de faux docteurs qui méprisent l'autorité et injurient les gloires. Et il donne un contre-exemple : or, l'archange Michel, lorsqu'il contestait avec le diable et lui disputait le corps de Moïse, n'osa pas porter contre lui un jugement injurieux, mais il dit : que le Seigneur te réprime !"
+     "texte": "Quand un général romain gagnait une grande guerre, il traversait la ville. Derrière lui marchaient les ennemis vaincus, sans armes. Tout le monde pouvait les voir. Paul utilise cette image :"
     },
     {
-     "verset": "Jud 8-10"
+     "verset": "Col 2:15"
     },
     {
-     "texte": "Michel est l'un des plus puissants anges de Dieu, le chef de l'armée céleste. Et pourtant, face au diable lui-même, il n'a pas lancé d'insultes. Il n'a pas crié des menaces. Il a remis l'affaire à Dieu : que le Seigneur te réprime."
+     "texte": "Vu de la terre, la croix était une défaite. Vu du ciel, c'était un défilé de victoire. Nous ne nous battons pas pour gagner. Nous tenons debout, parce que Jésus a gagné."
     },
     {
-     "sous_titre": "Les excès dans le combat spirituel"
+     "texte": "Jean le dit très simplement : « celui qui est en vous est plus grand que celui qui est dans le monde » (1 Jean 4:4)."
     },
     {
-     "texte": "Dans certaines églises, le combat spirituel est devenu un spectacle. On crie très fort, on insulte le diable, on le provoque, on prétend avoir lié tous les démons de la ville, on passe plus de temps à parler du diable qu'à parler de Jésus. Certains se croient très puissants, et quelques semaines plus tard, ils tombent dans de graves péchés."
+     "sous_titre": "Dans le bon ordre"
     },
     {
-     "texte": "Ce que Jude nous apprend, c'est que la puissance du croyant ne vient pas de sa voix, ni de ses insultes, ni de ses formules. Elle vient du Seigneur. Le diable n'est pas impressionné par nos cris. Il est vaincu par le nom de Jésus et par le sang de la croix."
+     "verset": "Jc 4:7"
     },
     {
-     "sous_titre": "La douceur, une arme"
+     "texte": "Il y a deux ordres dans cette phrase. Le premier est : « Soumettez-vous donc à Dieu ». Le deuxième est : « résistez au diable ». Si tu prends seulement le deuxième, tu te bats tout seul."
     },
     {
-     "texte": "Paul écrit à Timothée : il ne faut pas qu'un serviteur du Seigneur ait des querelles ; il doit, au contraire, être affable pour tous, propre à enseigner, doué de patience ; il doit redresser avec douceur les adversaires, dans l'espérance que Dieu leur donnera la repentance pour arriver à la connaissance de la vérité, et que, revenus à leur bon sens, ils se dégageront des pièges du diable."
+     "texte": "Voici comment faire, le jour de la tentation. Dis à Dieu : « Je t'appartiens. » Dis non, à voix haute. Réponds avec un verset, comme Jésus au désert : « Il est écrit » (Matthieu 4:4). Puis change de pièce, ferme le téléphone, ou appelle un frère."
     },
     {
-     "texte": "Remarque : ceux qui sont pris dans les pièges du diable ne sont pas libérés par la violence, mais par la vérité dite avec douceur et patience. Le combat spirituel le plus efficace se passe souvent dans le calme : une prière fervente dans sa chambre, une vérité biblique enseignée avec amour, une vie sainte qui ne donne aucune prise à l'ennemi."
+     "texte": "Prépare ton verset à l'avance. Un soldat n'achète pas son bouclier au milieu de la bataille."
     },
     {
-     "texte": "On raconte l'histoire d'une jeune femme tourmentée depuis des années, qu'on avait emmenée dans plusieurs églises où l'on criait sur elle pendant des heures, la secouait, et l'accusait d'être une sorcière. Elle en sortait chaque fois plus brisée. Un jour, une vieille sœur l'a accueillie chez elle. Elle n'a pas crié. Elle lui a lu les Évangiles chaque soir, lui a expliqué ce que Jésus avait fait à la croix, et a prié avec elle calmement. Au bout de quelques semaines, la jeune femme a renoncé à des objets et à des pactes qu'elle avait cachés, elle a confessé ses péchés, et elle a reçu Jésus. Elle disait : « On criait sur moi, et je tremblais. Cette maman m'a montré Jésus, et j'ai été libre. »"
+     "sous_titre": "À cause du sang de l'Agneau"
+    },
+    {
+     "texte": "L'Apocalypse montre des croyants vainqueurs. Voici comment : « Ils l'ont vaincu à cause du sang de l'agneau et à cause de la parole de leur témoignage » (Apocalypse 12:11). Ils n'avaient pas un secret. Ils avaient Jésus mort pour eux, et ils le disaient."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/croix-sur-colline.webp"
   },
   {
    "numero": "11",
-   "titre": "Conclusion",
+   "titre": "Les souliers au bord de la route",
    "references": [
-    "Rm 8:37"
+    "Luc 10:20",
+    "Romains 8:37"
    ],
    "blocs": [
     {
-     "texte": "Le combat spirituel n'est pas une affaire de cris, de huile répandue partout ou de peur des sorciers. C'est une vie soumise à Dieu, nourrie de sa Parole, protégée par le sang de Jésus. Dans toutes ces choses, nous sommes plus que vainqueurs par celui qui nous a aimés."
+     "sous_titre": "Ce qui compte plus que les démons"
+    },
+    {
+     "texte": "Un jour, soixante-dix disciples reviennent tout joyeux. Les démons leur obéissent ! Jésus leur répond :"
+    },
+    {
+     "verset": "Lc 10:20"
+    },
+    {
+     "texte": "Ta plus grande joie n'est pas d'être fort. C'est d'être connu de Dieu."
+    },
+    {
+     "sous_titre": "Jéricho est tombée"
+    },
+    {
+     "texte": "Tu te rappelles cet homme à l'épée nue. Josué ne l'a pas recruté. Il est tombé le visage contre terre, et il a enlevé ses souliers. Ensuite, il a suivi ses ordres, même quand ils semblaient étranges. Il a fait marcher le peuple autour des murs pendant sept jours. Et les murs sont tombés."
+    },
+    {
+     "texte": "Tu as peut-être devant toi une muraille : une peur, un vice, une famille divisée. Tu as cherché des armes partout."
+    },
+    {
+     "texte": "Ce soir, trouve un endroit calme. Enlève vraiment tes chaussures, si tu veux. Demande-lui : « Qu'est-ce que mon seigneur dit à son serviteur ? » (Josué 5:14) Puis écoute, et fais ce qu'il te montre."
     },
     {
      "verset": "Rm 8:37"
     }
-   ]
+   ],
+   "image": "/assets/paysages/lever-soleil-collines.webp"
   }
  ],
  "questions": [
   {
-   "question": "Contre qui avons-nous à lutter selon Éphésiens 6:12 ?",
-   "choix": [
-    "Contre nos ennemis humains",
-    "Contre les puissances spirituelles des ténèbres",
-    "Contre nous-mêmes seulement"
-   ],
-   "reponse": 1,
-   "explication": "(Éphésiens 6:12)",
-   "section": "1"
-  },
-  {
-   "question": "Qu'est-ce qui donne accès au diable selon Éphésiens 4:27 ?",
-   "choix": [
-    "Prier trop",
-    "La colère gardée et les portes ouvertes au péché",
-    "Lire l'Ancien Testament"
-   ],
-   "reponse": 1,
-   "explication": "(Éphésiens 4:26-27)",
-   "section": "2"
-  },
-  {
-   "question": "Quel est l'ordre donné par Jacques 4:7 ?",
-   "choix": [
-    "Résister au diable puis se soumettre",
-    "Se soumettre à Dieu, puis résister au diable",
-    "Fuir le diable"
-   ],
-   "reponse": 1,
-   "explication": "(Jacques 4:7)",
-   "section": "4"
-  },
-  {
-   "question": "Que montre l'histoire de Job sur le pouvoir de Satan ?",
-   "choix": [
-    "Il peut tout faire",
-    "Il ne peut agir que dans la limite que Dieu permet",
-    "Il est égal à Dieu"
-   ],
-   "reponse": 1,
-   "explication": "(Job 1:12)",
-   "section": "5"
-  },
-  {
-   "question": "Qu'a répondu Dieu à Paul au sujet de son écharde ?",
-   "choix": [
-    "Je vais l'ôter",
-    "Ma grâce te suffit",
-    "Prie davantage"
-   ],
-   "reponse": 1,
-   "explication": "(2 Corinthiens 12:9)",
-   "section": "5"
-  },
-  {
-   "question": "Au nom de qui Paul a-t-il chassé l'esprit de divination ?",
-   "choix": [
-    "En son propre nom",
-    "Au nom de Jésus-Christ",
-    "Au nom de l'église"
-   ],
-   "reponse": 1,
-   "explication": "(Actes 16:18)",
-   "section": "6"
-  },
-  {
-   "question": "Qu'a répondu le chef de l'armée de l'Éternel quand Josué lui a demandé « es-tu des nôtres ? »",
+   "question": "Que répond le chef de l'armée de l'Éternel à Josué ?",
    "choix": [
     "« Oui, je suis avec toi »",
-    "« Non, mais je suis le chef de l'armée de l'Éternel »",
+    "« Non »",
     "« Je suis ton ennemi »"
    ],
    "reponse": 1,
-   "explication": "Josué 5:14. La question est de savoir si nous sommes du côté de Dieu.",
+   "explication": "La vraie question est : et moi, suis-je avec Dieu ? (Josué 5:14)",
+   "section": "1"
+  },
+  {
+   "question": "Contre qui luttons-nous ?",
+   "choix": [
+    "Contre des esprits méchants, et non contre des personnes",
+    "Contre notre belle-famille",
+    "Contre les autres églises"
+   ],
+   "reponse": 0,
+   "explication": "« Nous n'avons pas à lutter contre la chair et le sang » (Éphésiens 6:12).",
+   "section": "2"
+  },
+  {
+   "question": "Comment reconnaître la voix de l'accusateur ?",
+   "choix": [
+    "Elle me montre un péché précis, et elle me ramène à Dieu",
+    "Elle parle très fort",
+    "Elle me dit que tout est perdu, et elle m'éloigne de Dieu"
+   ],
+   "reponse": 2,
+   "explication": "Le Saint-Esprit, lui, me ramène toujours au Père.",
+   "section": "3"
+  },
+  {
+   "question": "Que font les croyants d'Éphèse avec leurs livres de magie ?",
+   "choix": [
+    "Ils les brûlent devant tout le monde",
+    "Ils les vendent",
+    "Ils les cachent"
+   ],
+   "reponse": 0,
+   "explication": "Ils ne voulaient pas que ce mal passe dans une autre maison (Actes 19:19).",
+   "section": "4"
+  },
+  {
+   "question": "On accuse une vieille femme de sorcellerie. Que fais-tu ?",
+   "choix": [
+    "Je crois le devin",
+    "Je la protège, et je refuse d'accuser sur un rêve",
+    "Je la chasse du quartier"
+   ],
+   "reponse": 1,
+   "explication": "Dieu interdit le faux témoignage. Et un malade a besoin d'un soignant.",
    "section": "7"
   },
   {
-   "question": "Qu'a fait Dieu des vêtements sales du grand prêtre Josué ?",
+   "question": "Que dit l'archange Michel au diable ?",
    "choix": [
-    "Il les a laissés",
-    "Il les a fait ôter et l'a revêtu d'habits de fête",
-    "Il les a donnés à Satan"
+    "Une longue liste d'insultes",
+    "Rien du tout",
+    "« Que le Seigneur te réprime ! »"
    ],
-   "reponse": 1,
-   "explication": "Zacharie 3:4.",
-   "section": "8"
-  },
-  {
-   "question": "Qu'a fait le proconsul après qu'Élymas fut frappé d'aveuglement ?",
-   "choix": [
-    "Il a chassé Paul",
-    "Il a cru, frappé de la doctrine du Seigneur",
-    "Il a consulté un autre magicien"
-   ],
-   "reponse": 1,
-   "explication": "Actes 13:12.",
+   "reponse": 2,
+   "explication": "Il remet l'affaire à Dieu (Jude 1:9).",
    "section": "9"
   },
   {
-   "question": "Qu'a dit l'archange Michel en contestant avec le diable ?",
+   "question": "Quel est le bon ordre dans Jacques 4:7 ?",
    "choix": [
-    "Il l'a insulté",
-    "« Que le Seigneur te réprime ! »",
-    "Il s'est tu"
+    "Me soumettre à Dieu, puis résister au diable",
+    "Crier contre le diable, puis prier",
+    "Fuir, puis me cacher"
    ],
-   "reponse": 1,
-   "explication": "Jude 9.",
+   "reponse": 0,
+   "explication": "« Et il fuira loin de vous » (Jacques 4:7).",
    "section": "10"
   }
  ],
  "devoir": [
-  "Fais le tour de ta maison et de tes affaires : y a-t-il des objets liés à l'occultisme ? Débarrasse-t'en avec l'aide d'un responsable si besoin.",
-  "Écris un domaine où l'ennemi t'attaque souvent et trouve trois versets pour lui répondre.",
-  "Mémorise Jacques 4:7."
+  "Choisis la porte qui ferme mal chez toi. Trouve trois versets pour répondre.",
+  "Si tu gardes un objet de magie, parles-en à un responsable, prie avec lui, et détruis-le.",
+  "Règle une dispute avant de dormir.",
+  "Apprends Jacques 4:7 par cœur."
  ],
  "prieres_liees": [
   "theme:priere-occultisme",
