@@ -89,7 +89,7 @@ export const nombreDeSujets = (v) => v.phases.reduce((s, p) => s + p.sujets.leng
 // Les 7 jours de la semaine en cours, avec ceux où la personne a prié (au moins une prière).
 export function semaineEnCours(aiPrie, d = new Date()) {
   const lundi = new Date(d); lundi.setHours(0, 0, 0, 0); lundi.setDate(lundi.getDate() - (jourDuCycle(d) - 1));
-  const cles = new Set(Object.entries(aiPrie || {}).filter(([k]) => k.startsWith('paul-')).flatMap(([, dates]) => dates.map((x) => new Date(x).toDateString())));
+  const cles = new Set(Object.values(aiPrie || {}).flat().map((x) => new Date(x).toDateString()));
   return Array.from({ length: 7 }, (_, i) => {
     const j = new Date(lundi); j.setDate(lundi.getDate() + i);
     return { numero: i + 1, date: j, prie: cles.has(j.toDateString()), aujourdhui: j.toDateString() === d.toDateString(), futur: j > d && j.toDateString() !== d.toDateString() };
@@ -100,8 +100,9 @@ export function semaineEnCours(aiPrie, d = new Date()) {
 const jourCle = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 // Les jours (AAAA-MM-JJ) où la personne a prié au moins une prière, du plus récent au plus ancien.
+// Toutes les prières comptent (du jour, pour un proche, par thème, un sujet du journal, la nuit) : comme dans « Ma semaine avec Dieu ».
 export function joursPries(aiPrie) {
-  const s = new Set(Object.entries(aiPrie || {}).filter(([k]) => k.startsWith('paul-')).flatMap(([, ds]) => ds.map((x) => jourCle(new Date(x)))));
+  const s = new Set(Object.values(aiPrie || {}).flat().map((x) => jourCle(new Date(x))));
   return [...s].sort().reverse();
 }
 
@@ -115,6 +116,18 @@ export function serieEnCours(aiPrie, d = new Date()) {
   if (pasEncorePrieAujourdhui) j.setDate(j.getDate() - 1);
   while (jours.has(jourCle(j))) { serie++; j.setDate(j.getDate() - 1); }
   return { serie, pasEncorePrieAujourdhui, enDanger: pasEncorePrieAujourdhui && serie > 0 };
+}
+
+// La série du carnet d'un nouveau converti : jours de suite avec au moins un geste (si aujourd'hui est encore vide, on part d'hier).
+// Le dimanche est un jour de repos : un dimanche vide ne coupe pas la série. On remonte dans tout le carnet,
+// pas seulement dans les 14 jours affichés : sinon la série restait bloquée à 14.
+export function serieDuCarnet(joursFaits, d = new Date()) {
+  const jours = new Set(joursFaits), j = new Date(d); j.setHours(12, 0, 0, 0);
+  const fait = () => jours.has(jourCle(j));
+  let serie = 0;
+  if (!fait()) j.setDate(j.getDate() - 1);
+  for (; fait() || j.getDay() === 0; j.setDate(j.getDate() - 1)) if (fait()) serie++;
+  return serie;
 }
 
 // Le meilleur enchaînement de toute la vie de la personne (pour qu'elle voie ce qu'elle a déjà tenu).

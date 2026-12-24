@@ -2,6 +2,7 @@
 // Le berger les reçoit avec le carnet : rien de plus n'est envoyé.
 import { etatDuDisciple } from './suivi.js';
 import { cleJour } from './programme.js';
+import { serieDuCarnet } from './veilles.js';
 
 export const CATS = [['parole', 'Parole'], ['priere', 'Prière'], ['enseignement', 'Enseignement'], ['prochain', 'Prochain']];
 const NOMS_JOUR = ['D', 'L', 'M', 'M', 'J', 'V', 'S'];
@@ -20,11 +21,7 @@ export function assiduite(carnets, n = 14) {
   });
   const sem = jours.slice(-7), prec = jours.slice(-14, -7);
   const actifs = sem.filter((j) => j.nb > 0).length, actifsPrec = prec.filter((j) => j.nb > 0).length;
-  // Série : jours de suite avec au moins un geste (si aujourd'hui est encore vide, on part d'hier).
-  // Le dimanche est un jour de repos : un dimanche vide ne coupe pas la série.
-  const estDimanche = (j) => j.lettre === 'D';
-  let serie = 0, i = jours.length - 1; if (jours[i].nb === 0) i--;
-  while (i >= 0 && (jours[i].nb > 0 || estDimanche(jours[i]))) { if (jours[i].nb > 0) serie++; i--; }
+  const serie = serieDuCarnet(Object.keys(faits), auj);
   const parCat = Object.fromEntries(CATS.map(([c]) => [c, sem.filter((j) => j.cats.has(c)).length]));
   const total = sem.reduce((a, j) => a + j.nb, 0);
   const derniere = [...jours].reverse().find((j) => j.nb > 0) || null;

@@ -167,7 +167,7 @@ export function Veille({ id, guide }) {
 
 // La série de jours de suite : la raison de revenir demain.
 export function SerieDeVeilles({ aiPrie: priees, id }) {
-  const s = serieEnCours(priees), total = Object.entries(priees).filter(([k]) => k.startsWith('paul-')).reduce((n, [, d]) => n + d.length, 0);
+  const s = serieEnCours(priees), total = Object.values(priees).flat().length;
   const cetteVeille = id ? (priees[id] || []).length : 0, meilleure = meilleureSerie(priees);
   return (
     <section class={'serie-veilles' + (s.enDanger ? ' serie-veilles--danger' : '') + (s.serie >= 2 ? ' serie-veilles--vive' : '')} aria-label="Ma régularité">
