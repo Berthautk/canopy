@@ -8,14 +8,14 @@
  "decision": "Je reçois le salut comme un cadeau de Dieu, et je remercie Jésus chaque jour de ce qu'il a fait pour moi à la croix.",
  "image": "/assets/symboles/croix-coucher-de-soleil.webp",
  "verset_de_base": "Ép 2:8-9",
- "lecture_minutes": 31,
+ "lecture_minutes": 58,
  "objectifs": [
   "Comprendre pourquoi tout homme a besoin d'être sauvé.",
   "Savoir expliquer ce que Jésus a fait à la croix et par sa résurrection.",
   "Savoir comment on reçoit le salut : par la grâce, par le moyen de la foi, avec la repentance.",
   "Découvrir tout ce que Dieu te donne quand tu es sauvé."
  ],
- "introduction": "Un homme est debout devant le juge. Il est coupable, et il le sait. La peine est écrite. Alors quelqu'un se lève au fond de la salle, s'avance et dit : « Je paie à sa place. » Le condamné repart libre. Cette scène, c'est le salut. C'est l'un des mots les plus importants de toute la Bible. Le nom même de Jésus veut dire « L'Éternel sauve », et le nom Yeshaya veut dire « L'Éternel est salut ». Mais de quoi sommes-nous sauvés ? Comment sommes-nous sauvés ? Et qu'est-ce que cela change demain matin ? Prends ton temps, et garde ta Bible ouverte. Si tu écoutes, arrête-toi quand tu en as besoin, relis les versets, et parle à Dieu de ce que tu découvres. À la fin, quelques questions t'aideront à vérifier que tu as bien compris.",
+ "introduction": "Imagine un homme debout devant un juge. Il est coupable, et il le sait. Les preuves sont là, la peine est déjà écrite. Il baisse la tête et il attend. Alors quelqu'un se lève au fond de la salle, s'avance et dit : « Je paie à sa place. » Le juge accepte le paiement, et le condamné repart libre.\n\nCette image nous aide à comprendre un mot que tu entendras toute ta vie de chrétien : le salut. Être sauvé, c'est être tiré d'un danger dont on ne pouvait pas sortir tout seul. C'est un mot si important que Jésus le porte dans son nom : Jésus veut dire « L'Éternel sauve ».\n\nMais ce mot fait naître des questions. De quoi avons-nous besoin d'être sauvés ? Pourquoi ne pouvons-nous pas nous sauver nous-mêmes ? Qu'est-ce que Jésus a fait exactement ? Et moi, comment est-ce que je reçois ce salut ? Nous allons répondre à ces questions une par une, dans l'ordre, car chaque réponse prépare la suivante. Garde ta Bible ouverte, et prends ton temps.",
  "sections": [
   {
    "numero": "1",
@@ -28,64 +28,100 @@
    ],
    "blocs": [
     {
+     "texte": "Avant de parler du remède, il faut connaître la maladie. Un malade qui ne sait pas qu'il est malade ne va pas à l'hôpital. De la même manière, celui qui ne sait pas qu'il est perdu ne cherche pas à être sauvé. Commençons donc par le commencement : qu'est-ce qui n'allait pas ?"
+    },
+    {
      "sous_titre": "Dieu a créé l'homme pour vivre avec lui"
     },
     {
-     "texte": "Au commencement, Dieu a créé l'homme à son image. L'homme n'est pas un animal de plus. Il est une personne. Il peut connaître Dieu, l'aimer, lui parler et lui obéir. Adam et Ève vivaient dans le jardin d'Éden en communion avec Dieu. Il n'y avait ni honte, ni peur, ni mort. Tout ce que Dieu avait fait était très bon."
+     "texte": "Au début, justement, tout allait bien. Ouvrons la première page de la Bible. Dieu a déjà fait la lumière, la mer, les plantes et les animaux. Il lui reste une créature à faire, et pour celle-là, il fait quelque chose qu'il n'a fait pour aucune autre. Voici ce que dit le texte :"
     },
     {
      "verset": "Gn 1:27"
     },
     {
-     "texte": "Retiens bien ceci : tu n'es pas un accident. Tu as été voulu par Dieu, créé pour une relation avec lui. C'est pour cela qu'il y a une soif dans le cœur de chaque homme. Rien d'autre que Dieu ne peut la calmer. L'argent, le plaisir et la réussite n'y arrivent pas. La religion n'y arrive pas non plus."
+     "texte": "En d'autres termes, l'homme et la femme ne sont pas des animaux un peu plus intelligents. Ils ressemblent à celui qui les a faits. Ils peuvent le connaître, l'aimer, lui parler et lui obéir. Une chèvre mange, dort et ne se demande jamais pourquoi elle existe. Toi, tu te le demandes. C'est la marque de ton Créateur en toi."
+    },
+    {
+     "texte": "Retiens bien ceci : tu n'es pas un accident. Même si on t'a dit que ta naissance n'était pas prévue, Dieu, lui, t'a voulu. Et il t'a voulu pour une relation avec lui. Voilà pourquoi il y a dans le cœur de chaque personne une soif que rien d'autre ne calme. On cherche dans l'argent, dans les plaisirs, dans la réussite. On est content quelques jours, puis la soif revient."
+    },
+    {
+     "texte": "Mais alors, si Dieu nous a créés pour vivre avec lui, pourquoi tant de personnes vivent-elles loin de lui ? Que s'est-il passé ?"
     },
     {
      "sous_titre": "Le péché est entré dans le monde"
     },
     {
-     "texte": "Mais Dieu avait donné à l'homme un commandement : ne pas manger du fruit de l'arbre de la connaissance du bien et du mal. Le serpent, c'est-à-dire Satan, a menti à Ève : il lui a fait douter de la bonté de Dieu et de la vérité de sa parole. Adam et Ève ont désobéi. Ils ont choisi de décider eux-mêmes ce qui est bien et mal, sans Dieu. C'est cela, le cœur du péché : vouloir vivre sans Dieu, à sa propre manière."
+     "texte": "Pour répondre, il faut tourner deux pages. Adam et Ève vivent dans le jardin d'Éden. Dieu leur a tout donné, avec une seule limite : ne pas manger du fruit d'un arbre, celui de la connaissance du bien et du mal. Le serpent, c'est-à-dire Satan, s'approche d'Ève et lui fait croire deux choses : que Dieu ne dit pas la vérité, et que Dieu lui cache quelque chose de bon. Ève mange, Adam mange aussi."
     },
     {
-     "texte": "Aussitôt, tout a changé. Ils ont eu honte, ils se sont cachés parmi les arbres du jardin, ils ont eu peur de Dieu (Genèse 3:8-10). La relation était brisée. Et la mort est entrée dans le monde, comme Dieu l'avait annoncé. Depuis ce jour, tout homme naît avec une nature tournée vers le péché. Personne n'a besoin d'apprendre à un enfant à mentir ou à être égoïste : c'est déjà dans son cœur."
+     "texte": "On pourrait se dire : « Tout cela pour un fruit ? » Mais le problème n'était pas le fruit. C'était le choix derrière le fruit. En le mangeant, ils disaient à Dieu : « Nous déciderons nous-mêmes de ce qui est bien et de ce qui est mal. Nous n'avons pas besoin de toi. » C'est cela, le cœur du péché : vouloir vivre sans Dieu, à sa propre manière. Un enfant qui jette la clé de la maison de son père ne jette pas seulement un morceau de fer. Il dit à son père qu'il ne veut plus vivre sous son toit."
+    },
+    {
+     "texte": "Et tout change aussitôt. Ils ont honte, eux qui n'avaient jamais eu honte. Puis Dieu vient, et ils se cachent parmi les arbres. Quand Dieu appelle Adam, il répond : « J'ai entendu ta voix dans le jardin, et j'ai eu peur, parce que je suis nu, et je me suis caché. » (Genèse 3:10) Regarde ce qui est arrivé : la voix qui faisait leur joie leur fait maintenant peur. Autrement dit, la relation est brisée."
+    },
+    {
+     "texte": "Est-ce que cela concerne seulement Adam et Ève ? Non. L'apôtre Paul écrit aux chrétiens de Rome, et il leur explique d'où vient la mort que nous voyons partout autour de nous :"
     },
     {
      "verset": "Rm 5:12"
     },
     {
+     "texte": "Paul nous dit ici deux choses. La première : le péché est entré par une porte, la désobéissance d'Adam. La deuxième : une fois entré, il n'est pas ressorti, il s'est étendu à tous. C'est comme une source salie en haut de la montagne : tous les villages plus bas reçoivent une eau sale. Observe un petit enfant. Personne ne lui a donné de cours pour mentir ou pour garder tout le gâteau. Pourtant, il sait déjà le faire."
+    },
+    {
      "sous_titre": "Tous ont péché"
     },
     {
-     "texte": "La Bible ne dit pas que certains hommes sont pécheurs et d'autres non. Elle dit que tous ont péché et sont privés de la gloire de Dieu. Le péché, ce n'est pas seulement tuer ou voler. C'est aussi le mensonge, l'orgueil, la jalousie, la colère, l'impureté dans les pensées, l'amour de l'argent, l'indifférence envers Dieu. C'est faire le mal, mais c'est aussi ne pas faire le bien que l'on sait devoir faire."
+     "texte": "Mais quelqu'un peut penser : « D'accord, il y a des gens mauvais. Moi, je n'ai tué personne. » Cette pensée est très courante, et Paul y répond dans la même lettre. Il vient de parler des païens, qui n'avaient pas la loi de Dieu. Il vient aussi de parler des Juifs, qui l'avaient et qui en étaient fiers. Et il met tout le monde dans la même phrase :"
     },
     {
      "verset": "Rm 3:23"
     },
     {
-     "texte": "Quelqu'un dira : « Mais je ne suis pas pire que les autres. » C'est peut-être vrai. Mais Dieu ne nous compare pas aux autres ; il nous compare à sa sainteté parfaite. Si tu tires une flèche et que tu manques la cible d'un mètre ou de dix mètres, dans les deux cas tu as manqué la cible. Le mot « pécher » dans la Bible veut justement dire « manquer la cible »."
+     "texte": "Tous. Les religieux et ceux qui ne prient jamais, les riches et les pauvres, toi et moi. Car le péché, ce n'est pas seulement tuer ou voler. C'est aussi mentir, mépriser, garder de la rancune, regarder avec envie la femme ou le mari d'un autre. C'est même ne pas faire le bien que l'on savait devoir faire : passer à côté de quelqu'un que l'on pouvait aider, et tourner la tête."
     },
     {
-     "sous_titre": "Les conséquences du péché"
+     "texte": "« Mais je ne suis pas pire que les autres ! » C'est peut-être vrai. Seulement, Dieu ne nous compare pas aux autres. Il nous compare à sa gloire, à sa sainteté. Prenons une image. Deux hommes veulent sauter par-dessus un grand fleuve. Le premier saute un mètre, le deuxième saute cinq mètres. Le deuxième a fait mieux, c'est sûr. Mais les deux sont dans l'eau. Dans la langue du Nouveau Testament, le mot « pécher » a justement ce sens : manquer le but."
     },
     {
-     "texte": "Le péché a des conséquences terribles. La première, c'est la séparation d'avec Dieu. Le prophète Ésaïe dit que ce sont nos crimes qui mettent une séparation entre nous et notre Dieu. Dieu est saint ; il ne peut pas faire comme si le péché n'existait pas."
+     "texte": "Nous savons donc maintenant que tous sont touchés. Il reste à voir jusqu'où va le mal, car certains disent : « Dieu est bon, il fermera les yeux. »"
+    },
+    {
+     "sous_titre": "Ce que le péché fait à l'homme"
+    },
+    {
+     "texte": "Dieu est bon, c'est vrai. Mais le péché n'est pas une petite tache que l'on peut oublier. La Bible montre trois choses qu'il produit."
+    },
+    {
+     "texte": "Il nous sépare de Dieu. Au temps du prophète Ésaïe, le peuple jeûnait et priait, et il se plaignait : pourquoi Dieu ne nous répond-il pas ? Est-il devenu sourd ? Est-il trop faible pour nous aider ? Ésaïe leur répond que le problème n'est pas du côté de Dieu :"
     },
     {
      "verset": "És 59:2"
     },
     {
-     "texte": "La deuxième conséquence, c'est la mort. La Bible dit que le salaire du péché, c'est la mort. C'est la mort du corps, mais c'est aussi la mort spirituelle. L'homme est vivant dans son corps, mais il est mort dans sa relation avec Dieu. Et si rien ne change, cette séparation devient éternelle après la mort. La Bible l'appelle la seconde mort, l'enfer, le lieu loin de la présence de Dieu."
+     "texte": "En d'autres termes : Dieu n'est pas devenu faible, c'est vous qui avez construit un mur. Chaque péché est une brique. Et derrière un mur assez haut, on finit par croire qu'il n'y a plus personne de l'autre côté."
+    },
+    {
+     "texte": "Ensuite, cette séparation nous tue. Quand on coupe une branche, elle garde ses feuilles vertes un jour ou deux. Elle a l'air vivante, mais elle ne l'est plus, car elle n'est plus reliée à l'arbre. C'est ainsi que Paul parle du péché. Il le compare à un patron qui paie toujours ses ouvriers, et il dit avec quelle monnaie il les paie :"
     },
     {
      "verset": "Rm 6:23"
     },
     {
-     "texte": "La troisième conséquence, c'est l'esclavage. Jésus a dit que quiconque se livre au péché est esclave du péché. Beaucoup de gens veulent arrêter de boire, de mentir, de vivre dans l'impureté, et ils n'y arrivent pas. Ils ont besoin d'être libérés par quelqu'un de plus fort qu'eux."
+     "texte": "Un salaire, c'est ce que l'on a gagné par son travail. Paul veut donc dire : si tu travailles pour le péché, voici ta paie, la mort. Il s'agit de la mort du corps, bien sûr. Il s'agit aussi d'être mort au-dedans, sans vie avec Dieu. Et si rien ne change, cette séparation dure pour toujours. La Bible l'appelle la seconde mort. Mais remarque que la phrase de Paul ne s'arrête pas là. En face du salaire, il y a un don gratuit. Garde ce mot en tête, nous allons y revenir."
+    },
+    {
+     "texte": "Enfin, le péché nous tient attachés. Un jour, Jésus parle à des Juifs qui lui disent avec fierté qu'ils n'ont jamais été esclaves de personne. Il leur répond qu'il existe un autre esclavage, que l'on ne voit pas avec les yeux :"
     },
     {
      "verset": "Jn 8:34"
     },
     {
-     "texte": "Voilà pourquoi l'homme a besoin d'être sauvé. Il ne s'agit pas seulement d'aller un peu mieux ou de devenir une meilleure personne. Il s'agit d'être réconcilié avec Dieu, délivré de la mort et libéré de l'esclavage du péché. Et cela, personne ne peut le faire pour lui-même."
+     "texte": "Tu connais sûrement quelqu'un qui a juré d'arrêter de boire, et qui a recommencé. Ou quelqu'un qui pleure après chaque mensonge, et qui ment encore. Cette personne n'est pas sans volonté. Elle est attachée. Et un homme attaché n'a pas besoin de conseils : il a besoin que quelqu'un de plus fort vienne couper la corde."
+    },
+    {
+     "texte": "Récapitulons. Nous avons été créés pour vivre avec Dieu. Nous avons voulu vivre sans lui. Depuis, nous sommes séparés de lui, nous allons vers la mort et nous sommes attachés. Voilà de quoi nous avons besoin d'être sauvés. Alors, naturellement, l'homme cherche une sortie. Et la première idée qui lui vient, c'est de se sauver tout seul."
     }
    ]
   },
@@ -99,37 +135,58 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Les bonnes œuvres ne suffisent pas"
+     "texte": "Quand un homme tombe dans un puits, il commence par essayer de grimper. C'est normal. Et c'est ce que les hommes font avec Dieu depuis toujours : ils essaient de remonter par leurs propres forces. Regardons les deux échelles les plus utilisées, et voyons pourquoi elles sont trop courtes."
     },
     {
-     "texte": "Dans toutes les religions du monde, l'homme essaie de monter vers Dieu par ses efforts : prières répétées, jeûnes, offrandes, pèlerinages, bonnes actions, sacrifices. Beaucoup pensent qu'au dernier jour, Dieu prendra une balance. Il mettra leurs bonnes actions d'un côté et leurs mauvaises actions de l'autre. Ils espèrent que la balance penchera du bon côté."
+     "sous_titre": "La première échelle : les bonnes œuvres"
     },
     {
-     "texte": "Mais la Bible dit autre chose. Elle parle de notre justice, c'est-à-dire de tout ce que nous faisons de bien par nos propres forces. Devant le Dieu saint, notre justice est comme un vêtement sale. Imagine un homme qui a commis un crime grave. Devant le juge, il dit : « Mais j'ai aussi aidé des gens, j'ai donné de l'argent aux pauvres. » Le juge lui répondra : « C'est bien, mais tu restes coupable du crime que tu as commis. » Nos bonnes œuvres ne peuvent pas effacer nos péchés."
+     "texte": "Beaucoup imaginent le dernier jour comme une grande balance. D'un côté, Dieu mettrait leurs bonnes actions. De l'autre, leurs mauvaises actions. Et ils espèrent que la balance penchera du bon côté. Alors ils prient, ils jeûnent, ils donnent aux pauvres, pour ajouter du poids."
+    },
+    {
+     "texte": "Faire le bien est une bonne chose, et Dieu nous le demande. Mais est-ce que le bien efface le mal ? Le prophète Ésaïe prie un jour au nom de tout son peuple. Il ne parle pas des voleurs et des assassins. Il parle de lui-même et des siens, et de ce qu'ils ont fait de meilleur. Écoute ce qu'il dit de cette justice-là :"
     },
     {
      "verset": "És 64:5"
     },
     {
-     "sous_titre": "La religion ne suffit pas"
+     "texte": "Ésaïe ne dit pas que leurs péchés sont comme un vêtement sale. Il dit que leur justice l'est, c'est-à-dire leurs plus belles actions. Pourquoi ? Parce que, même quand nous faisons le bien, il s'y mêle souvent de l'orgueil, le désir d'être vu, ou l'espoir de recevoir quelque chose en retour."
     },
     {
-     "texte": "On peut aller à l'église toute sa vie, être baptisé, chanter dans la chorale, connaître beaucoup de versets, et ne pas être sauvé. Nicodème était un chef religieux respecté, un enseignant de la loi ; pourtant Jésus lui a dit : il faut que tu naisses de nouveau. La religion peut changer l'extérieur ; seul Dieu peut changer le cœur."
+     "texte": "Prenons un exemple. Un homme a tué quelqu'un. Au tribunal, il dit : « Monsieur le juge, j'ai aussi aidé des orphelins et creusé un puits au village. » Le juge lui répondra : « C'est bien. Mais nous sommes ici pour le meurtre. » Le puits est une bonne chose, mais il ne ramène pas le mort et il n'efface pas la faute. De même, le bien que tu fais aujourd'hui, tu le devais déjà à Dieu. Il ne paie pas la dette d'hier."
+    },
+    {
+     "texte": "Si les bonnes œuvres ne suffisent pas, on se tourne alors vers une échelle qui paraît plus haute : la religion."
+    },
+    {
+     "sous_titre": "La deuxième échelle : la religion"
+    },
+    {
+     "texte": "On peut aller à l'église toute sa vie, être baptisé, chanter dans la chorale, connaître beaucoup de versets, et ne pas être sauvé. Cette phrase peut choquer. Pourtant, c'est à un homme très religieux que Jésus a dit la chose la plus surprenante. Cet homme s'appelait Nicodème. C'était un chef des Juifs, un maître qui enseignait les autres. S'il y avait quelqu'un sur la bonne échelle, c'était bien lui. Une nuit, il vient trouver Jésus, et Jésus lui dit :"
     },
     {
      "verset": "Jn 3:3"
     },
     {
-     "sous_titre": "Le salut est une œuvre de Dieu"
+     "texte": "Jésus ne dit pas à Nicodème : « Il te manque encore un peu de prière. » Il lui dit : « Il te faut naître une deuxième fois. » Autrement dit, tu n'as pas besoin d'une petite réparation, tu as besoin d'une vie nouvelle. On peut laver un cadavre, le parfumer et lui mettre son plus beau vêtement. Il sera propre, mais il ne se lèvera pas. La religion lave l'extérieur. Seul Dieu donne la vie."
     },
     {
-     "texte": "C'est pourquoi l'apôtre Paul écrit que Dieu nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde. Le salut ne vient pas de l'homme qui monte vers Dieu ; il vient de Dieu qui descend vers l'homme. C'est la grande différence entre l'Évangile et toutes les religions."
+     "sous_titre": "Ce n'est pas l'homme qui monte, c'est Dieu qui descend"
+    },
+    {
+     "texte": "Les deux échelles sont donc trop courtes. Faut-il désespérer ? Non, car si l'homme ne peut pas monter, il reste une autre possibilité : que Dieu descende. C'est exactement ce que Paul écrit à Tite, un jeune responsable qu'il a laissé sur l'île de Crète. Paul lui rappelle d'abord ce qu'ils étaient tous autrefois : insensés, désobéissants, égarés. Puis il lui dit comment ils en sont sortis :"
     },
     {
      "verset": "Tt 3:5"
     },
     {
-     "texte": "Cela peut blesser notre orgueil. Nous aimerions pouvoir dire : « Je l'ai mérité. » Mais c'est en même temps une très bonne nouvelle : si le salut dépendait de nos efforts, personne ne pourrait jamais être sûr d'en avoir fait assez. Parce qu'il dépend de Dieu, il est sûr."
+     "texte": "Lis bien l'ordre des mots. Ce n'est pas : nous avons fait des œuvres, et Dieu nous a sauvés. C'est : il nous a sauvés, à cause de sa miséricorde. La miséricorde, c'est la bonté de celui qui voit un malheureux et qui ne passe pas son chemin. Voilà la grande différence entre l'Évangile et toutes les religions. Les religions disent à l'homme au fond du puits : « Grimpe ! » L'Évangile lui annonce que quelqu'un est descendu."
+    },
+    {
+     "texte": "Cela peut blesser notre orgueil, car nous aimerions pouvoir dire : « Je l'ai mérité. » Mais réfléchis un instant : si ton salut dépendait de tes efforts, qui te dirait un jour que tu en as fait assez ? Personne. Tu vivrais dans la peur jusqu'à ton dernier souffle. Parce qu'il dépend de Dieu, il est solide."
+    },
+    {
+     "texte": "Une question reste cependant ouverte, et c'est la plus importante de toutes. Dieu est descendu, mais pour faire quoi ? Comment un Dieu juste peut-il laisser repartir un coupable ?"
     }
    ]
   },
@@ -144,55 +201,88 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Dieu nous a aimés le premier"
+     "texte": "Nous voici au centre de toute la Bible. Tout ce que nous avons vu jusqu'ici conduisait à cette colline où l'on a planté une croix. Et avant de regarder ce qui s'y est passé, il faut comprendre ce qui a poussé Dieu à aller jusque-là."
     },
     {
-     "texte": "Au cœur du salut, il y a l'amour de Dieu. Dieu n'a pas attendu que nous devenions meilleurs. Il nous a aimés alors que nous étions encore ses ennemis. Il a tant aimé le monde qu'il a donné son Fils unique."
+     "sous_titre": "Au départ, il y a l'amour"
+    },
+    {
+     "texte": "Revenons à la nuit où Nicodème parle avec Jésus. Jésus vient de lui dire qu'il faut naître de nouveau, et Nicodème ne comprend pas comment cela est possible. Alors Jésus lui ouvre le cœur de Dieu, avec une phrase que les chrétiens du monde entier connaissent par cœur :"
     },
     {
      "verset": "Jn 3:16"
     },
     {
+     "texte": "Prends cette phrase mot après mot. Qui aime ? Dieu. Qui est aimé ? Le monde, c'est-à-dire des gens qui ne l'aimaient pas. Que fait cet amour ? Il donne. Et que donne-t-il ? Pas une chose, mais son Fils unique. Beaucoup de personnes disent « je t'aime », et cela ne leur coûte rien. L'amour de Dieu se voit à ce qu'il a donné."
+    },
+    {
+     "texte": "Peut-être penses-tu : « Dieu aime les bonnes personnes. Il m'aimera quand j'aurai changé. » Paul a pensé à toi. Dans sa lettre aux Romains, il fait remarquer que l'on trouve difficilement quelqu'un qui accepte de mourir pour un homme juste. Alors, pour un homme mauvais ? C'est là qu'il écrit :"
+    },
+    {
      "verset": "Rm 5:8"
     },
     {
-     "sous_titre": "Jésus, Dieu fait homme"
+     "texte": "Le mot à souligner, c'est « encore ». Lorsque nous étions encore des pécheurs. Pas après nos excuses, pas après nos progrès : pendant que nous lui tournions le dos. Donc, tu n'as pas à devenir aimable pour que Dieu commence à t'aimer. Il a déjà commencé."
     },
     {
-     "texte": "Qui est Jésus ? Il n'est pas seulement un prophète ou un grand homme. Il est la Parole éternelle de Dieu, qui était avec Dieu et qui était Dieu, et qui a été faite chair. Il est né de la vierge Marie, et il a vécu parmi nous. Il a été tenté comme nous en toutes choses, mais il n'a jamais péché. C'est important : seul quelqu'un sans péché pouvait payer pour les péchés des autres. Un homme endetté ne peut pas payer la dette d'un autre."
+     "texte": "Dieu nous a tant aimés qu'il a donné son Fils. Mais qui est ce Fils ? Est-ce un prophète, un homme de bien que Dieu aurait choisi ? La réponse change tout."
+    },
+    {
+     "sous_titre": "Celui qui est venu : Dieu fait homme"
+    },
+    {
+     "texte": "L'apôtre Jean a marché avec Jésus. Il a mangé avec lui, il l'a vu fatigué, il l'a vu pleurer. Quand il écrit son Évangile, il commence pourtant bien avant la naissance de Jésus. Il parle d'une Parole qui était avec Dieu, et qui était Dieu, avant que le monde existe. Puis il écrit cette phrase étonnante :"
     },
     {
      "verset": "Jn 1:14"
     },
     {
+     "texte": "Autrement dit, celui qui a tout créé est entré dans sa création. Il a eu faim, il a eu sommeil, il a eu mal. Jésus est vraiment Dieu, et il est vraiment devenu homme. Il a aussi été tenté comme nous, mais il n'a jamais péché."
+    },
+    {
+     "texte": "Pourquoi est-ce si important ? Parce que seul celui qui n'a pas de dette peut payer la dette d'un autre. Imagine deux prisonniers enfermés pour dettes dans la même cellule. L'un dit à l'autre : « Ne t'inquiète pas, je vais payer pour toi. » C'est gentil, mais avec quoi ? Il est enfermé lui aussi. Il fallait quelqu'un de l'extérieur, quelqu'un qui ne devait rien. Jésus est cet homme-là. Voyons maintenant comment il a payé."
+    },
+    {
      "sous_titre": "La croix : il a pris notre place"
     },
     {
-     "texte": "Sur la croix, Jésus n'est pas mort comme une victime malchanceuse. Il a donné sa vie volontairement. Le prophète Ésaïe l'avait annoncé sept cents ans à l'avance : il était blessé pour nos péchés, brisé pour nos iniquités ; le châtiment qui nous donne la paix est tombé sur lui. Les iniquités sont nos fautes."
+     "texte": "Vu de loin, la mort de Jésus ressemble à une défaite. Un homme bon a été trahi, mal jugé, puis cloué par des soldats. Mais environ sept cents ans avant ce jour, le prophète Ésaïe avait déjà expliqué ce qui se passerait. Il parle d'un serviteur de Dieu qui souffre, et que tout le monde croit puni par Dieu pour ses propres fautes. Puis il ouvre les yeux de ses lecteurs :"
     },
     {
      "verset": "És 53:5-6"
     },
     {
-     "texte": "Le mot important ici est « à notre place ». C'est ce qu'on appelle la substitution. Imagine que tu es condamné à une amende que tu ne pourras jamais payer. Au moment où on va t'emmener en prison, quelqu'un se lève et paie toute la dette pour toi. Le juge reste juste, car la dette est payée, et toi tu repars libre. Voilà ce que Jésus a fait. La justice de Dieu et l'amour de Dieu se rencontrent à la croix."
+     "texte": "Compte dans ces deux versets combien de fois il est question de nous : nos péchés, nos iniquités, la paix qu'il nous donne, notre guérison, l'iniquité de nous tous. Les iniquités, ce sont nos fautes. Les fautes sont à nous, et les coups sont pour lui. Voilà ce que veut dire « à notre place ». Nous retrouvons ici le tribunal du début. Le juge n'a pas fermé les yeux sur le mal, car la peine a été portée. Et pourtant, le coupable sort libre. Ainsi, à la croix, Dieu reste juste et Dieu pardonne."
+    },
+    {
+     "texte": "Pierre, lui, était présent la nuit où Jésus a été arrêté. Des années plus tard, il écrit à des chrétiens qui souffrent, dont certains sont des serviteurs maltraités par leurs maîtres. Il leur rappelle ce que Jésus a porté pour eux :"
     },
     {
      "verset": "1 Pi 2:24"
     },
     {
-     "texte": "Juste avant de mourir, Jésus a dit : « Tout est accompli » (Jean 19:30). L'œuvre est finie, complètement. Il n'y a rien à ajouter au sacrifice de Jésus. Un rideau, dans le temple, séparait le peuple de la présence de Dieu. Il s'est déchiré du haut en bas. Le chemin vers Dieu était ouvert."
+     "texte": "Pierre ajoute donc une chose à ce que disait Ésaïe : le but. Jésus n'est pas mort seulement pour que nous évitions la punition. Il est mort pour que nous vivions autrement. La croix ferme une vie et elle en ouvre une autre."
     },
     {
-     "sous_titre": "La résurrection : la victoire"
+     "texte": "Juste avant de mourir, Jésus prononce une dernière parole : « Tout est accompli. » (Jean 19:30) Il ne dit pas « tout est fini », comme un homme découragé. Il dit que le travail est terminé, comme un ouvrier qui pose ses outils parce qu'il ne manque plus rien. Au même moment, dans le temple, le grand voile qui séparait le peuple du lieu très saint se déchire, depuis le haut jusqu'en bas. Le mur dont parlait Ésaïe vient de tomber. Et si tout est accompli, tu n'as rien à ajouter."
     },
     {
-     "texte": "Mais l'histoire ne s'arrête pas au tombeau. Le troisième jour, Dieu a ressuscité Jésus. Il est apparu à ses disciples, à plus de cinq cents personnes à la fois, il a mangé avec eux, ils l'ont touché. La résurrection est le cœur de l'Évangile. Elle prouve que Jésus est bien celui qu'il disait être, que son sacrifice a été accepté par le Père, et que la mort est vaincue."
+     "sous_titre": "La résurrection : le paiement a été accepté"
+    },
+    {
+     "texte": "Une question se pose alors : comment savoir que ce sacrifice a vraiment suffi ? Quand tu règles une dette, on te donne un reçu. Où est le reçu de la croix ? Il est dans un tombeau vide. Paul écrit aux chrétiens de Corinthe, une ville de Grèce où certains disaient que les morts ne ressuscitent pas. Il leur rappelle le message qu'il a lui-même reçu et qu'il leur a transmis :"
     },
     {
      "verset": "1 Co 15:3-4"
     },
     {
-     "texte": "La Bible dit que si Christ n'était pas ressuscité, notre foi serait vaine et nous serions encore dans nos péchés. Mais il est vivant ! Et parce qu'il est vivant, il peut aujourd'hui sauver, libérer et transformer ceux qui viennent à lui. Nous ne servons pas un fondateur mort, mais un Sauveur vivant."
+     "texte": "Mort, enseveli, ressuscité. Paul cite ensuite des témoins : Pierre, les douze, et même plus de cinq cents frères à la fois, dont la plupart vivaient encore au moment où il écrivait. C'était une manière de dire : « Allez leur demander. »"
+    },
+    {
+     "texte": "Que nous apprend la résurrection ? Que Jésus est bien celui qu'il disait être. Que le Père a accepté son sacrifice. Et que la mort, cette ennemie qui gagnait toujours, est vaincue. Paul va même jusqu'à dire que, si Christ n'est pas ressuscité, notre foi est vaine et nous sommes encore dans nos péchés. Mais il est vivant. Et parce qu'il est vivant, il peut encore sauver aujourd'hui."
+    },
+    {
+     "texte": "Le paiement est fait, et il a été accepté. Est-ce que cela veut dire que tout le monde est sauvé automatiquement ? Non. Un cadeau peut être acheté, emballé, posé devant toi, et rester sur la table. Il faut encore le recevoir."
     }
    ]
   },
@@ -207,55 +297,88 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Par la grâce"
+     "texte": "Nous passons donc de ce que Jésus a fait à ce que toi, tu dois faire. Imagine que tu arrives au bord d'un grand fleuve. Tu ne sais pas nager, et l'autre rive est loin. Une pirogue est là, solide, avec un bon piroguier. Le passage est déjà payé. Comment vas-tu traverser ?"
     },
     {
-     "texte": "La grâce, c'est la faveur de Dieu que nous ne méritons pas. Le salut est un cadeau. Un cadeau ne se paie pas et ne se mérite pas : il se reçoit. Si tu dois payer, ce n'est plus un cadeau."
+     "sous_titre": "Par la grâce : le passage est déjà payé"
+    },
+    {
+     "texte": "Commençons par ce mot que tu entendras souvent : la grâce. Paul écrit aux chrétiens d'Éphèse, une grande ville où l'on adorait la déesse Diane et où beaucoup pratiquaient la magie. Il leur a rappelé qu'ils étaient morts par leurs offenses. Puis il leur explique ce qui les a sauvés :"
     },
     {
      "verset": "Ép 2:8-9"
     },
     {
-     "sous_titre": "Par le moyen de la foi"
+     "texte": "La grâce, c'est la faveur de Dieu envers quelqu'un qui ne la mérite pas. En d'autres termes, c'est un cadeau. Or, un cadeau ne se paie pas. Si ton ami t'offre un vêtement et que tu sors ton argent pour le payer, tu le blesses, et ce n'est plus un cadeau. Et Paul précise pourquoi Dieu a voulu faire ainsi : afin que personne ne se glorifie. Au ciel, personne ne dira : « Je suis ici parce que j'étais meilleur que mon voisin. »"
     },
     {
-     "texte": "Comment reçoit-on ce cadeau ? On le reçoit par la foi. Croire, ce n'est pas seulement savoir que Jésus a existé ou accepter des idées sur lui. Même les démons croient qu'il y a un seul Dieu. Croire, c'est se confier : s'appuyer de tout son poids sur Jésus et sur ce qu'il a fait. C'est comme monter dans une pirogue pour traverser le fleuve. Tu peux admirer la pirogue depuis la rive. Mais si tu n'y montes pas, elle ne te fait pas traverser."
+     "texte": "Le passage est donc payé. Mais un passage payé ne sert à rien à celui qui reste sur la rive. Paul dit que nous sommes sauvés par la grâce, « par le moyen de la foi ». Qu'est-ce que la foi ?"
     },
     {
-     "sous_titre": "Avec la repentance"
+     "sous_titre": "Par la foi : monter dans la pirogue"
     },
     {
-     "texte": "La foi et la repentance vont toujours ensemble. Jésus a commencé sa prédication en disant : repentez-vous, et croyez à la bonne nouvelle. Se repentir, c'est changer de direction. C'est reconnaître son péché devant Dieu, en avoir une vraie tristesse, le confesser, et s'en détourner pour se tourner vers Dieu. Ce n'est pas seulement regretter les conséquences du péché ; c'est regretter d'avoir offensé Dieu."
+     "texte": "Beaucoup pensent que croire, c'est accepter une idée : « Oui, Jésus a existé. Oui, Dieu existe. » Mais l'apôtre Jacques fait remarquer que les démons croient aussi qu'il y a un seul Dieu, et ils tremblent. Savoir ne suffit donc pas."
+    },
+    {
+     "texte": "Reviens au bord du fleuve. Tu peux regarder la pirogue et dire : « C'est une belle pirogue. Je crois qu'elle peut porter un homme. » Tu as raison, mais tu es encore sur la rive. Croire, c'est monter dedans. C'est poser tes deux pieds et confier ton poids au bois et au piroguier. De même, avoir la foi, c'est cesser de compter sur toi-même et t'appuyer entièrement sur Jésus et sur ce qu'il a fait. Mais on ne peut pas monter dans la pirogue en gardant un pied sur la rive. C'est ce que la Bible appelle la repentance."
+    },
+    {
+     "sous_titre": "Avec la repentance : quitter la rive"
+    },
+    {
+     "texte": "Quand Jésus commence à prêcher en Galilée, il ne vient pas d'abord avec de longs discours. L'évangéliste Marc résume son premier message en une phrase :"
     },
     {
      "verset": "Mc 1:15"
     },
     {
-     "texte": "La repentance ne veut pas dire que tu dois d'abord devenir parfait avant de venir à Jésus. Tu viens tel que tu es, mais tu viens en disant : « Seigneur, je ne veux plus vivre dans ce péché ; aide-moi. » Celui qui cache ses transgressions ne prospère point, mais celui qui les avoue et les délaisse obtient miséricorde. Les transgressions sont les désobéissances à Dieu."
+     "texte": "Se repentir et croire. Jésus met les deux ensemble, parce que ce sont les deux côtés d'un même mouvement. Si tu te tournes vers le nord, tu tournes en même temps le dos au sud. Se repentir, c'est tourner le dos au péché. Croire, c'est se tourner vers Jésus."
     },
     {
-     "sous_titre": "Recevoir Jésus dans son cœur"
+     "texte": "Il ne faut pas confondre la repentance avec le simple regret. Le voleur que l'on attrape regrette : il regrette d'avoir été pris. Celui qui se repent regrette d'avoir offensé Dieu, il le reconnaît, et il veut changer de chemin. Le livre des Proverbes explique la différence avec des mots très simples : « Celui qui cache ses transgressions ne prospère point, Mais celui qui les avoue et les délaisse obtient miséricorde. » (Proverbes 28:13) Les transgressions, ce sont nos désobéissances. Il y a donc deux gestes : avouer, puis délaisser, c'est-à-dire abandonner."
     },
     {
-     "texte": "La Bible dit qu'à tous ceux qui l'ont reçu, Jésus a donné le pouvoir de devenir enfants de Dieu. Le salut n'est pas seulement une idée à croire, c'est une personne à recevoir. Jésus se tient à la porte du cœur et il frappe ; il entre chez celui qui lui ouvre."
+     "texte": "Certains reculent ici, et ils se disent : « Je viendrai à Jésus quand j'aurai arrêté tel péché. » C'est comme dire : « J'irai à l'hôpital quand je serai guéri. » Viens tel que tu es, mais viens en disant : « Seigneur, je ne veux plus rester dans ce péché. Aide-moi. » C'est lui qui te changera."
+    },
+    {
+     "sous_titre": "Recevoir une personne"
+    },
+    {
+     "texte": "Jusqu'ici, nous avons parlé de grâce, de foi, de repentance. On pourrait croire que le salut est une affaire de mots justes. Mais au bout du compte, il s'agit d'une personne. Jean raconte que Jésus est venu chez les siens, et que les siens ne l'ont pas reçu. Quelle tristesse ! Mais il ajoute aussitôt :"
     },
     {
      "verset": "Jn 1:12"
     },
     {
+     "texte": "Recevoir Jésus, croire en lui : Jean emploie les deux comme une seule et même chose. Et vois ce qui est donné à celui qui le reçoit : il devient enfant de Dieu. Il ne l'était donc pas auparavant. Dieu est le Créateur de tous, mais on devient son enfant en recevant son Fils."
+    },
+    {
+     "texte": "Jésus lui-même emploie l'image d'une porte. Il parle à l'église de Laodicée. Ces chrétiens se croyaient riches et n'avaient besoin de rien, et ils avaient laissé leur Seigneur dehors :"
+    },
+    {
      "verset": "Ap 3:20"
     },
     {
-     "sous_titre": "Confesser de sa bouche"
+     "texte": "Il frappe, il appelle, mais il n'enfonce pas la porte. Et que fera-t-il si on lui ouvre ? Il soupera, il mangera avec nous. Chez nous aussi, on ne partage pas son repas avec un ennemi. Manger ensemble, c'est dire : « Nous sommes de la même maison. »"
     },
     {
-     "texte": "Enfin, la Bible dit : si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé. Ce que le cœur a reçu, la bouche le déclare. Dire « Jésus est mon Seigneur », c'est le reconnaître comme le maître de ta vie, devant Dieu et devant les hommes."
+     "sous_titre": "Le dire de sa bouche"
+    },
+    {
+     "texte": "Celui qui a reçu Jésus dans son cœur peut-il le garder secret ? Paul répond dans sa lettre aux Romains. Il montre que le salut n'est pas loin, qu'il ne faut pas monter au ciel ni descendre dans l'abîme pour le trouver. Il est tout près, dans la bouche et dans le cœur :"
     },
     {
      "verset": "Rm 10:9-10"
     },
     {
-     "texte": "Si tu as fait cela sincèrement, la Bible dit que tu es sauvé. Pas parce que tu as prononcé des mots magiques, mais parce que Dieu tient sa promesse envers celui qui se repent et qui croit."
+     "texte": "Le cœur croit, la bouche parle. Ce que l'un a reçu, l'autre le déclare. Et que déclare-t-elle ? Que Jésus est Seigneur, c'est-à-dire le maître. Ce ne sont pas des mots magiques. Un perroquet peut répéter « Jésus est Seigneur », et cela ne le sauve pas. C'est le cœur qui croit, et la bouche dit ce que le cœur a cru."
+    },
+    {
+     "texte": "Si tu ne l'as encore jamais fait, tu peux t'arrêter maintenant et lui parler avec tes mots : lui dire que tu as péché, que tu crois qu'il est mort et ressuscité pour toi, et que tu veux qu'il soit le Seigneur de ta vie. Et si tu l'as fait sincèrement, sache que Dieu tient sa promesse."
+    },
+    {
+     "texte": "Pour que tout cela ne reste pas une explication, Jésus nous a laissé une histoire. Elle réunit tout ce que nous venons de voir."
     }
    ]
   },
@@ -267,7 +390,7 @@
    ],
    "blocs": [
     {
-     "texte": "Jésus a raconté une histoire qui résume tout ce que nous venons de voir. Écoute-la attentivement : c'est peut-être ton histoire."
+     "texte": "Un jour, des gens de mauvaise réputation s'approchent de Jésus pour l'écouter. Les pharisiens et les scribes, qui étaient très religieux, murmurent : cet homme accueille des pécheurs et mange avec eux ! Jésus ne se défend pas. Il raconte l'histoire d'un père et de ses deux fils. Écoute-la lentement : c'est peut-être la tienne."
     },
     {
      "verset": "Lc 15:11-24"
@@ -276,25 +399,37 @@
      "sous_titre": "Le fils qui s'éloigne"
     },
     {
-     "texte": "Le plus jeune fils veut sa part d'héritage tout de suite, comme si son père était déjà mort. C'est une image du péché : vouloir les biens de Dieu sans Dieu, vivre loin de lui. Au début, la vie loin du père semble agréable. Mais l'argent finit, la famine arrive, et le fils se retrouve à garder des pourceaux, à désirer leur nourriture. Les pourceaux sont des porcs. Le péché promet la liberté, mais il conduit à la misère et à l'esclavage."
+     "texte": "Pour bien comprendre, il faut mesurer ce que le plus jeune demande. D'ordinaire, on partage l'héritage quand le père est mort. Demander sa part alors que le père est vivant, c'est presque lui dire : « Je voudrais que tu sois déjà parti. Je veux tes biens, mais je ne te veux pas, toi. » N'est-ce pas exactement ce que nous avons vu dans le jardin d'Éden ? Prendre ce que Dieu donne, et vivre sans Dieu."
     },
     {
-     "sous_titre": "Le fils qui revient à lui-même"
+     "texte": "Au début, tout va bien. Il a de l'argent, il est loin, personne ne lui dit rien. Puis l'argent finit, et la famine arrive. Le voilà qui garde des pourceaux, c'est-à-dire des porcs. Pour un Juif, le porc était un animal impur : on ne pouvait pas tomber plus bas. Et il a tellement faim qu'il envie leur nourriture. Le péché lui avait promis la liberté, et il se retrouve plus pauvre que les ouvriers de son père."
     },
     {
-     "texte": "Puis la Bible dit : étant rentré en lui-même. C'est le début de la repentance. Il reconnaît sa situation, il ne cherche plus d'excuses, il prépare ce qu'il va dire : « Mon père, j'ai péché contre le ciel et contre toi. » Et surtout, il se lève et il retourne vers son père. La repentance, ce n'est pas seulement des larmes : c'est se lever et revenir."
+     "sous_titre": "Le fils qui se lève"
+    },
+    {
+     "texte": "C'est là, au milieu des porcs, que quelque chose change. Jésus dit qu'il rentra « en lui-même » (Luc 15:17). Autrement dit, il cesse de se raconter des histoires. Il ne dit pas que c'est la faute de la famine, ni celle de ses amis. Il prépare une phrase : « Mon père, j'ai péché contre le ciel et contre toi. » (Luc 15:18) Voilà la repentance."
+    },
+    {
+     "texte": "Mais remarque bien la suite : il se lève et il part. S'il avait pleuré toute sa vie au milieu des porcs, il serait mort au milieu des porcs. Les larmes sont bonnes, mais c'est la route qui l'a ramené à la maison. Il marche donc, et il doit se demander comment son père va le recevoir."
     },
     {
      "sous_titre": "Le père qui court"
     },
     {
-     "texte": "Le plus beau de l'histoire, c'est le père. Il voit son fils de loin, ce qui veut dire qu'il guettait son retour. Il est ému de compassion, il court, il se jette à son cou et l'embrasse, avant même que le fils ait fini de parler. Il ne lui fait pas de reproches. Il le revêt de la plus belle robe, lui met un anneau au doigt et des souliers aux pieds, et il organise une fête."
+     "texte": "Il pensait demander une place d'ouvrier. Il n'a même pas le temps de finir sa phrase. Son père le voit de loin, il est ému de compassion, il court, il se jette à son cou et il l'embrasse. Chez nous, un homme âgé et respecté ne se met pas à courir devant tout le monde. C'est plutôt au fils de venir se mettre à genoux. Mais ce père oublie sa dignité, parce que son fils est là."
     },
     {
-     "texte": "Voilà Dieu. Il ne t'accueille pas comme un serviteur qui doit gagner sa place, mais comme un fils ou une fille. La robe, c'est la justice de Christ qui couvre ta honte. L'anneau, c'est l'autorité et l'appartenance à la famille. Les souliers, c'est la dignité retrouvée. Et la fête, c'est la joie du ciel : Jésus a dit qu'il y a de la joie devant les anges de Dieu pour un seul pécheur qui se repent."
+     "texte": "Puis il donne des ordres. La plus belle robe : la honte du fils est couverte, et on ne voit plus ses haillons. Un anneau au doigt : il appartient à la famille. Des souliers aux pieds : les esclaves allaient souvent pieds nus, mais lui est un fils. Et on fait la fête."
+    },
+    {
+     "texte": "Voilà le Dieu vers qui tu reviens. Il ne te garde pas à la porte pour te faire payer. Il ne te prend pas à l'essai. Et si tu te demandes ce qui se passe au ciel quand une personne se tourne vers lui, Jésus l'a dit juste avant cette histoire, en parlant d'une femme qui a retrouvé la pièce d'argent qu'elle avait perdue :"
     },
     {
      "verset": "Lc 15:10"
+    },
+    {
+     "texte": "Le jour où tu es revenu à Dieu, tes amis se sont peut-être moqués de toi. Peut-être même que personne ne l'a remarqué. Mais au ciel, on s'est réjoui. Le fils est maintenant dans la maison. Et dans la maison de son père, il va découvrir tout ce qui lui appartient."
     }
    ]
   },
@@ -309,61 +444,85 @@
    ],
    "blocs": [
     {
-     "texte": "Le salut n'est pas seulement un billet pour le ciel. C'est un trésor immense que Dieu te donne dès aujourd'hui. Voici quelques-unes de ces richesses."
+     "texte": "Certains chrétiens voient le salut comme un billet de voyage : on le range dans un tiroir, et on le sortira le jour de sa mort. Mais le père de la parabole n'a pas dit à son fils : « Tu auras ta robe plus tard. » Il a dit de l'apporter vite. De même, Dieu te donne beaucoup de choses dès aujourd'hui. Ouvrons les cadeaux un par un."
     },
     {
-     "sous_titre": "Le pardon de tous tes péchés"
+     "sous_titre": "Tes péchés sont pardonnés"
     },
     {
-     "texte": "Tous tes péchés sont pardonnés : ceux du passé, ceux que tu as oubliés, même ceux dont tu as le plus honte. Dieu les a jetés derrière son dos ; il les a éloignés de toi autant que l'orient est éloigné de l'occident. Tu n'as plus à vivre sous le poids de la culpabilité."
+     "texte": "Le premier cadeau, c'est celui dont tu avais le plus besoin. Paul écrit aux chrétiens de Colosses, qu'il n'a jamais rencontrés. Il remercie Dieu pour ce qu'il a fait en eux, et il emploie l'image de prisonniers que l'on fait passer d'un pays à un autre :"
     },
     {
      "verset": "Col 1:13-14"
     },
     {
-     "sous_titre": "La paix avec Dieu"
+     "texte": "La rédemption, c'est le rachat : on paie le prix pour qu'un esclave soit libre. En d'autres termes, tu as changé de pays et de roi, et ton ancien maître n'a plus de droit sur toi. Tous tes péchés sont pardonnés : ceux du passé, ceux que tu as oubliés, et même celui auquel tu penses en ce moment et dont tu n'as jamais parlé à personne."
     },
     {
-     "texte": "Étant justifiés par la foi, nous avons la paix avec Dieu. Être justifié, c'est être déclaré juste par Dieu, comme si tu n'avais jamais péché, parce que la justice de Jésus t'est donnée. Tu n'es plus l'ennemi de Dieu : tu peux t'approcher de lui avec confiance."
+     "texte": "Quelqu'un dira : « Dieu me pardonne, mais il doit garder cela quelque part. » Écoute ce que chante David : « Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions. » (Psaume 103:12) Marche vers l'orient toute ta vie, tu n'atteindras jamais l'occident. C'est aussi loin que cela. Et quand la faute est enlevée, la guerre peut s'arrêter."
+    },
+    {
+     "sous_titre": "Tu es en paix avec Dieu"
+    },
+    {
+     "texte": "C'est le deuxième cadeau. Paul vient d'expliquer pendant plusieurs chapitres que l'homme est rendu juste par la foi, et non par les œuvres de la loi. Il en tire maintenant la conséquence :"
     },
     {
      "verset": "Rm 5:1"
     },
     {
-     "sous_titre": "Une vie nouvelle"
+     "texte": "Être justifié, c'est un mot de tribunal : le juge te déclare juste. Il ne le fait pas parce que tu n'as jamais rien fait de mal, mais parce que Jésus a porté ta peine et que sa justice t'est donnée. Tu n'es donc plus un accusé qui tremble devant le juge. Avant, quand tu pensais à Dieu, tu avais peut-être envie de te cacher, comme Adam. Maintenant, tu peux t'approcher de lui."
     },
     {
-     "texte": "Tu es né de nouveau. Si quelqu'un est en Christ, il est une nouvelle créature. Dieu a mis en toi un cœur nouveau et un esprit nouveau. Tu ne seras pas parfait du jour au lendemain, mais quelque chose de nouveau a commencé, et Dieu va continuer son œuvre en toi."
+     "sous_titre": "Tu as une vie nouvelle"
+    },
+    {
+     "texte": "Mais Dieu ne s'est pas contenté de changer ton dossier. Il t'a changé, toi. Paul le dit aux Corinthiens, parmi lesquels il y avait d'anciens voleurs, d'anciens ivrognes, d'anciens idolâtres :"
     },
     {
      "verset": "2 Co 5:17"
     },
     {
+     "texte": "Une nouvelle créature, c'est plus qu'une personne améliorée. Dieu a commencé en toi quelque chose qui n'existait pas. Est-ce que cela veut dire que tu seras parfait demain matin ? Non. Quand on plante un manguier, on n'a pas de mangues le lendemain. Mais la vie est là, sous la terre, et elle pousse. Tu le verras à de petites choses : ce qui te faisait rire te gêne, et ce qui t'ennuyait t'attire."
+    },
+    {
      "sous_titre": "Tu es enfant de Dieu"
     },
     {
-     "texte": "Tu n'es plus un étranger : tu fais partie de la famille de Dieu. Tu peux appeler Dieu « Père ». Le Saint-Esprit lui-même rend témoignage à ton esprit que tu es enfant de Dieu. Et tu as maintenant des frères et des sœurs dans la foi partout dans le monde."
+     "texte": "Une vie nouvelle, cela veut dire aussi une famille nouvelle. Paul compare deux manières de vivre avec Dieu : celle de l'esclave, qui a peur de son maître, et celle du fils. Voici ce qu'il écrit aux Romains :"
     },
     {
      "verset": "Rm 8:15-16"
     },
     {
+     "texte": "« Abba » est un mot araméen, la langue que Jésus parlait à la maison. C'est ainsi que l'on s'adressait à son père dans la famille. Quel honneur de pouvoir parler ainsi à celui qui a fait les étoiles ! Et si tu as un Père, tu as aussi des frères et des sœurs, dans ton quartier et dans le monde entier. Peut-être que ta famille t'a tourné le dos à cause de Jésus. Tu n'es pas orphelin."
+    },
+    {
      "sous_titre": "Le Saint-Esprit habite en toi"
     },
     {
-     "texte": "Dieu ne t'a pas laissé seul. Son Esprit habite en toi. Il te console, il t'enseigne et il te conduit. Il te donne la force de dire non au péché et de vivre pour Dieu. Ton corps est le temple du Saint-Esprit."
+     "texte": "Ce Père n'habite pas loin de ses enfants. Paul écrit encore aux Corinthiens, qui vivaient dans une ville remplie de temples et d'impureté. Certains pensaient qu'ils pouvaient faire ce qu'ils voulaient de leur corps. Il leur répond :"
     },
     {
      "verset": "1 Co 6:19"
     },
     {
-     "sous_titre": "La vie éternelle"
+     "texte": "Un temple, c'est la maison d'un dieu. Paul leur dit donc : ne cherchez plus la maison de Dieu dans la ville, elle est en vous. Où que tu ailles, au marché, au champ, dans un lit d'hôpital, le Saint-Esprit est là. Il te console, il te fait comprendre la Bible, il te donne la force de dire non au péché. Voilà pourquoi tu peux tenir : tu n'es pas seul à l'intérieur."
     },
     {
-     "texte": "Enfin, tu as la vie éternelle. Elle ne commence pas seulement après la mort ; elle commence maintenant, dans la relation avec Dieu. Et quand viendra la mort, tu n'as plus à avoir peur : tu iras auprès du Seigneur, et un jour ton corps ressuscitera. Celui qui écoute la parole de Jésus et qui croit a la vie éternelle, et il est passé de la mort à la vie."
+     "sous_titre": "Tu as la vie éternelle"
+    },
+    {
+     "texte": "Il reste le dernier cadeau, et il touche à la peur la plus ancienne des hommes. Jésus parle un jour à des chefs juifs qui veulent le faire mourir, et il leur dit d'une manière solennelle :"
     },
     {
      "verset": "Jn 5:24"
+    },
+    {
+     "texte": "Regarde bien les verbes. Jésus ne dit pas que celui qui croit « aura » la vie éternelle, s'il a de la chance. Il dit qu'il « a » la vie éternelle. Il ne dit pas qu'il « passera » de la mort à la vie, mais qu'il « est passé ». C'est déjà fait. La vie éternelle ne commence pas au cimetière, elle commence le jour où l'on croit. Et le jour où ton corps s'arrêtera, tu iras auprès du Seigneur, en attendant la résurrection."
+    },
+    {
+     "texte": "Le pardon, la paix, une vie nouvelle, un Père, l'Esprit, la vie éternelle : voilà ton héritage. Pourtant, même avec tout cela, il y a des soirs où des questions reviennent. C'est normal. Prenons-les ensemble."
     }
    ]
   },
@@ -377,46 +536,76 @@
    ],
    "blocs": [
     {
-     "sous_titre": "« J'ai déjà prié, mais je ne ressens rien »"
+     "texte": "Tu es couché, la maison est calme, et une question tourne dans ta tête. Beaucoup de chrétiens connaissent ces soirs-là. Voici cinq questions que presque tout le monde se pose au début. Ne les cache pas : une question que l'on cache devient un doute, et une question que l'on pose peut recevoir une réponse."
     },
     {
-     "texte": "Le salut ne dépend pas de ce que tu ressens. Certains pleurent de joie le jour où ils reçoivent Jésus, d'autres ne ressentent rien de particulier. Les sentiments vont et viennent ; la parole de Dieu reste. Jésus a dit : je ne mettrai pas dehors celui qui vient à moi. Appuie-toi sur sa promesse, pas sur tes émotions."
+     "sous_titre": "« J'ai prié, mais je n'ai rien senti »"
+    },
+    {
+     "texte": "Certains pleurent de joie le jour où ils reçoivent Jésus. D'autres ne sentent rien de spécial, et ils se demandent si Dieu les a entendus. Que répond Jésus ? Il vient de nourrir une grande foule, et il voit que beaucoup ne croient pas en lui. C'est là qu'il fait cette promesse à ceux qui viennent :"
     },
     {
      "verset": "Jn 6:37"
     },
     {
+     "texte": "Jésus n'a pas dit : « Je recevrai celui qui a pleuré. » Il a dit : celui qui vient à moi. Es-tu venu ? Alors il ne t'a pas mis dehors. Un passager peut trembler dans la pirogue pendant qu'un autre chante. Les deux traversent, parce que c'est la pirogue qui les porte, et non leurs sentiments."
+    },
+    {
      "sous_titre": "« Et si je pèche encore ? »"
     },
     {
-     "texte": "Tu vas encore tomber parfois, car tu es en train de grandir. Mais le chrétien ne vit plus dans le péché comme avant, et quand il tombe, il ne reste pas par terre. Si nous confessons nos péchés, Dieu est fidèle et juste pour nous les pardonner. Confesse rapidement, reçois le pardon, relève-toi et continue. Un enfant qui apprend à marcher tombe souvent ; son père ne le renie pas, il l'aide à se relever."
+     "texte": "Une fois rassuré sur ce premier point, on rencontre souvent le deuxième. On a cru que tout serait fini, et voilà que l'on retombe dans la colère ou dans le mensonge. Jean, qui était alors un homme âgé, écrit à des chrétiens qu'il appelle ses petits enfants. Il ne leur cache pas que cela arrive, et il leur dit quoi faire :"
     },
     {
      "verset": "1 Jn 1:9"
     },
     {
+     "texte": "Confesser, c'est dire la même chose que Dieu sur ton péché. C'est l'appeler par son nom, sans l'habiller. Et remarque les deux mots qui parlent de Dieu : fidèle et juste. Fidèle, parce qu'il l'a promis. Juste, parce que Jésus a déjà payé."
+    },
+    {
+     "texte": "Un enfant qui apprend à marcher tombe souvent. Son père ne lui dit pas : « Tu n'es plus mon fils. » Il lui tend la main. Mais attention, un enfant qui tombe veut se relever, il ne s'installe pas par terre. C'est là qu'est la différence : le chrétien peut tomber dans le péché, mais il ne peut plus y habiter tranquillement."
+    },
+    {
      "sous_titre": "« Mes péchés sont trop grands »"
     },
     {
-     "texte": "Il n'y a pas de péché trop grand pour le sang de Jésus. L'apôtre Paul avait persécuté et fait tuer des chrétiens, et Dieu l'a sauvé. Le brigand sur la croix avait passé sa vie dans le crime, et Jésus lui a dit : aujourd'hui tu seras avec moi dans le paradis. Ce qui compte, ce n'est pas la grandeur de ton péché, mais la grandeur de ton Sauveur."
+     "texte": "D'autres n'ont pas peur de l'avenir, ils ont peur de leur passé. Ils disent : « Si vous saviez ce que j'ai fait. » Alors, regardons qui Dieu a déjà sauvé. Paul avait jeté des chrétiens en prison et approuvé leur mort. Dieu en a fait un apôtre. Près de Jésus, sur la croix, il y avait un malfaiteur qui reconnaissait mériter sa peine. Il n'avait plus le temps de réparer quoi que ce soit. Il a seulement demandé à Jésus de se souvenir de lui. Et Jésus lui a répondu :"
+    },
+    {
+     "verset": "Lc 23:43"
+    },
+    {
+     "texte": "Aujourd'hui. Pas après mille ans de peine, pas après une longue période d'essai. La question n'est donc pas de savoir si ton péché est grand. Il l'est, et le mien aussi. La question est de savoir si Jésus est plus grand que lui."
     },
     {
      "sous_titre": "« Est-ce que je peux perdre mon salut ? »"
     },
     {
-     "texte": "Jésus dit de ses brebis qu'il leur donne la vie éternelle, qu'elles ne périront jamais, et que personne ne les ravira de sa main. Ravir veut dire arracher. Ta sécurité est dans la main de Dieu. En même temps, la Bible appelle à persévérer, à demeurer en Christ et à ne pas jouer avec le péché. L'enseignement « Dans la main qui ne lâche pas » répond à cette question en détail."
+     "texte": "Si Dieu m'a pris avec un tel passé, est-ce qu'il va me garder ? Jésus répond en parlant de ses brebis. Un berger, dans son pays, devait les défendre contre les loups et les voleurs :"
     },
     {
      "verset": "Jn 10:28"
     },
     {
-     "sous_titre": "« Que deviennent mes traditions et mes anciennes pratiques ? »"
+     "texte": "Ravir, c'est arracher de force. Jésus dit donc qu'aucun voleur n'est assez fort pour lui prendre une brebis dans la main. Quand un père traverse une route avec son petit enfant, ce n'est pas la petite main de l'enfant qui fait la sécurité, c'est celle du père."
     },
     {
-     "texte": "Celui qui vient à Jésus lui appartient désormais entièrement. Il faut abandonner les fétiches, la magie et les objets consacrés à d'autres esprits. Il faut aussi les détruire. Les nouveaux croyants d'Éphèse ont fait cela : ils ont brûlé leurs livres de magie. Parles-en à ton pasteur et prie avec lui : Jésus est plus fort que toute puissance, et il t'a délivré."
+     "texte": "Mais Jésus dit aussi, au verset précédent, que ses brebis entendent sa voix et qu'elles le suivent. Cette promesse n'est donc pas une permission de jouer avec le péché. Elle est un repos pour celui qui veut suivre son berger. Cette question est si importante qu'une leçon entière lui est consacrée : « Dans la main qui ne lâche pas »."
+    },
+    {
+     "sous_titre": "« Que faire de mes anciennes pratiques ? »"
+    },
+    {
+     "texte": "Il y a enfin une question que l'on n'ose pas toujours poser : l'amulette que ma grand-mère m'a donnée, le remède du guérisseur caché sous le lit, l'eau que l'on m'a fait garder contre les ennemis. Est-ce que je peux garder tout cela, au cas où ? À Éphèse, les nouveaux chrétiens se sont posé la même question. Luc raconte ce qu'ils ont fait :"
     },
     {
      "verset": "Ac 19:18-19"
+    },
+    {
+     "texte": "Ces livres valaient très cher. Ils auraient pu les vendre, ou les cacher. Ils les ont brûlés devant tout le monde. Pourquoi ? Parce que garder l'ancien protecteur « au cas où », c'est dire à Jésus qu'il ne suffit pas. Si tu as de tels objets, parles-en à ton pasteur, prie avec lui et débarrasse-t'en. N'aie pas peur : celui qui est en toi est plus fort."
+    },
+    {
+     "texte": "Tu as maintenant des réponses pour le soir. Mais après le soir vient le matin. Que fait-on, concrètement, le premier jour d'une vie nouvelle ?"
     }
    ]
   },
@@ -430,40 +619,49 @@
    ],
    "blocs": [
     {
-     "texte": "Le salut est un don reçu en un instant, mais c'est aussi le début d'un chemin. Un bébé qui vient de naître est pleinement vivant, mais il doit grandir. Il en est de même dans la vie avec Dieu."
+     "texte": "Quand un bébé vient de naître, il est pleinement vivant. Il ne sera pas plus vivant à vingt ans. Mais personne ne le pose par terre en lui disant : « Débrouille-toi. » On le nourrit, on lui parle, on le garde dans la famille. Pour ta vie avec Dieu, c'est pareil. Tu es sauvé, et maintenant tu vas grandir. Quatre habitudes vont t'aider."
     },
     {
-     "sous_titre": "Nourris-toi de la Parole"
+     "sous_titre": "Nourris-toi"
     },
     {
-     "texte": "Comme des enfants nouveau-nés, désire le lait spirituel et pur de la Parole de Dieu. Lis la Bible chaque jour, même un petit passage. Commence par l'Évangile de Jean. L'application peut te la lire à voix haute si tu as du mal à lire."
+     "texte": "Pierre écrit à des chrétiens dispersés dans plusieurs régions, et beaucoup sont encore jeunes dans la foi. Il pense justement à un nouveau-né qui réclame son lait :"
     },
     {
      "verset": "1 Pi 2:2"
     },
     {
-     "sous_titre": "Parle à Dieu chaque jour"
+     "texte": "Un bébé ne boit pas une fois par semaine, le dimanche. Il a faim chaque jour, et il le fait savoir ! Ce lait dont parle Pierre, c'est la Parole de Dieu. Lis donc un petit passage tous les jours. Tu peux commencer par l'Évangile de Jean. Et si lire t'est difficile, l'application peut te lire la Bible à voix haute."
     },
     {
-     "texte": "La prière, c'est parler avec ton Père. Tu n'as pas besoin de belles phrases. Remercie-le, dis-lui ce que tu vis, confesse-lui tes fautes, demande-lui son aide. Les moments de prière guidés de l'application peuvent t'aider."
+     "sous_titre": "Parle à ton Père"
     },
     {
-     "sous_titre": "Rejoins une église"
+     "texte": "Dans la Bible, Dieu te parle. Dans la prière, tu lui réponds. Beaucoup de débutants ont honte parce qu'ils ne savent pas prier comme les anciens de l'église. Mais quel père se moque de son enfant qui apprend à parler ? Dis-lui merci, dis-lui ce qui te fait peur, avoue-lui tes fautes, demande-lui de l'aide. Des mots simples suffisent."
     },
     {
-     "texte": "Un charbon ardent retiré du feu s'éteint vite. Cherche une église où l'on enseigne la Bible et où l'on aime Jésus, et ne t'en éloigne pas. Tu as besoin des autres chrétiens, et ils ont besoin de toi."
+     "sous_titre": "Reste avec la famille"
+    },
+    {
+     "texte": "On peut lire et prier seul, mais on ne grandit pas longtemps seul. Prends un charbon rouge dans le feu et pose-le à côté. Au bout d'un moment, il devient noir et froid. Il n'a pourtant rien fait de mal, il s'est seulement éloigné des autres. Déjà au temps des apôtres, certains chrétiens avaient cessé de venir. L'auteur de la lettre aux Hébreux leur écrit :"
     },
     {
      "verset": "Hé 10:25"
     },
     {
-     "sous_titre": "Dis-le autour de toi"
+     "texte": "S'exhorter, c'est s'encourager les uns les autres à tenir bon. Cherche donc une église où l'on enseigne la Bible et où l'on aime Jésus. Tu as besoin des autres, et les autres ont besoin de toi."
     },
     {
-     "texte": "Raconte simplement à quelqu'un ce que Jésus a fait pour toi. Tu n'as pas besoin d'être un grand prédicateur : tu peux dire ce que tu as vécu. Et demande au pasteur de ton église de t'expliquer le baptême, que Jésus a demandé à ceux qui croient."
+     "sous_titre": "Dis-le à quelqu'un"
     },
     {
-     "texte": "La dette est payée. La porte est ouverte. Tu peux sortir de la salle du jugement et marcher. Que Dieu te bénisse et t'affermisse dans la foi."
+     "texte": "Enfin, quand on a reçu une bonne nouvelle, on ne la garde pas. Tu n'as pas besoin d'être prédicateur. Un homme aveugle, que Jésus avait guéri, a répondu simplement à ceux qui l'interrogeaient : « je sais une chose, c'est que j'étais aveugle et que maintenant je vois. » (Jean 9:25) Toi aussi, tu peux dire ce que tu étais et ce que Jésus a fait. Et parle à ton pasteur du baptême, que Jésus a demandé pour ceux qui croient."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Retournons une dernière fois au tribunal. Tu étais coupable, et tu ne pouvais pas payer. Jésus s'est levé et il a payé à ta place. Il est ressuscité, et le paiement est accepté. Tu as cru, tu t'es tourné vers lui, et la porte s'est ouverte. Alors ne reste pas assis sur le banc des accusés. Lève-toi, sors, et marche avec celui qui t'a sauvé."
     }
    ]
   }

@@ -9,7 +9,7 @@ import { ouEnEsTu } from '../../donnees/ouEnEsTu.js';
 import { repriseLecture } from '../../composants/Lecteur.jsx';
 import { ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
 import { enseignementDuJour } from '../../donnees/contenu.js';
-import { nomAuteur, ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, DJ_FONDUS } from '../../donnees/contenu.js';
+import { nomAuteur, ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, NOMS_NIVEAUX, suiteDuNiveau, lienDe, ORIGINE_ENS, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, DJ_FONDUS } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
@@ -123,7 +123,6 @@ const THEMES_ENS = [
 const dansTheme = (e, re) => re.test(simple(e.titre + ' ' + sujetDe(e.id) + ' ' + e.resume + ' ' + e.theme));
 
 // Le vrai nom de chaque niveau : il dit de quoi il parle. « Maturité 1 » reste écrit dans la page du niveau.
-const NOMS_NIVEAUX = { fondations: 'Les fondations', 'maturite-1': 'Marcher avec Dieu', 'maturite-2': 'Le caractère de Christ', 'maturite-3': 'La sainteté', 'maturite-4': "L'enseignement des apôtres", 'maturite-5': "Comprendre l'islam" };
 const nomDe = (n) => NOMS_NIVEAUX[n.id] || n.sous_titre;
 const fiche = (x) => (x.type === 'nc' ? NOUVEAU_CONVERTI : x.type === 'dj' ? DECOUVRIR_JESUS : ENSEIGNEMENTS).find((e) => (x.type === 'ens' ? e.id === x.id : e.jour === x.n));
 
@@ -320,18 +319,19 @@ function LigneEns({ x, lu, suivant }) {
 
 // La page d'un niveau : son nom en grand, puis tous ses enseignements, numérotés dans l'ordre, du premier au dernier.
 export function NiveauEnseignements({ id }) {
-  const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures), p = useSignal(parcours);
-  const [ouverte, setOuverte] = useState(null);
+  const n = NIVEAUX.find((x) => x.id === id), { lus, dernier } = useSignal(lectures), p = useSignal(parcours);
+  // En arrivant (ou en revenant d'une leçon), l'étape où l'on se trouve est déjà ouverte : on voit tout de suite la suite.
+  const [ouverte, setOuverte] = useState(() => { if (!n) return null; const s = suiteDuNiveau(n), x = s.find((y) => y.id === dernier && !estFait(y, lus, p)) || s.find((y) => y.type !== 'orizon' && !estFait(y, lus, p)); return x ? x.etape : null; });
   useEffect(() => { if (n) try { localStorage.setItem('yeshaya:niveau-grandir', n.id); } catch { /* stockage indisponible */ } }, [id]);   // la leçon du jour suit le dernier niveau ouvert
   if (!n) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Niveau introuvable.</p></div>;
   const i = NIVEAUX.indexOf(n), suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;
-  const prochain = suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
+  const prochain = suite.find((x) => x.id === dernier && !estFait(x, lus, p)) || suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
   return (
     <div class="page niveau-page">
       <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(14, 20, 40, .66), rgba(14, 20, 40, .9)), url(${PHOTOS_NIVEAUX[i]})` }}>
         <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
-        <h1>{n.nom}</h1>
-        <p class="niveau-page__sous">{n.sous_titre}</p>
+        <p class="niveau-page__sous">Niveau {i + 1} sur {NIVEAUX.length} · {n.nom}</p>
+        <h1>{nomDe(n)}</h1>
         <p>{n.description}</p>
         <p class="ligne__desc"><b>{suite.length} enseignements</b> · {faits} lu{faits > 1 ? 's' : ''}</p>
         <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
@@ -366,7 +366,7 @@ export function NiveauEnseignements({ id }) {
         );
       })}
       {suivantNiveau
-        ? <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href={'#/grandir/niveau/' + suivantNiveau.id}>Niveau suivant : {suivantNiveau.nom} <Icone nom="chevron" taille={18} /></a>
+        ? <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href={'#/grandir/niveau/' + suivantNiveau.id}>Niveau suivant : {nomDe(suivantNiveau)} <Icone nom="chevron" taille={18} /></a>
         : null}
       <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href="#/grandir">Tous les niveaux</a>
     </div>

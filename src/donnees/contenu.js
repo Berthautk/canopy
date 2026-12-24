@@ -54,6 +54,8 @@ export function veilleDuMoment(d = new Date()) {
 export const DEFIS = dossier('defis').sort(parOrdre);
 export const FORMATION = fichiers['/content/series/former-le-disciple.json'];
 export const NIVEAUX = fichiers['/content/series/niveaux.json']?.niveaux ?? [];
+// Le vrai nom de chaque niveau : il dit de quoi il parle.
+export const NOMS_NIVEAUX = { fondations: 'Les fondations', 'maturite-1': 'Marcher avec Dieu', 'maturite-2': 'Le caractère de Christ', 'maturite-3': 'La sainteté', 'maturite-4': "L'enseignement des apôtres", 'maturite-5': "Comprendre l'islam" };
 // Chaque niveau est une suite d'enseignements numérotés ENS1, ENS2… rangés en étapes. Sans « etapes » écrites à la main,
 // les séries du niveau deviennent ses étapes, dans l'ordre.
 for (const n of NIVEAUX) n.etapes ||= (n.groupes?.length ? n.groupes : [{ titre: null, enseignements: n.enseignements }])

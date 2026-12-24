@@ -611,19 +611,12 @@
    "enseignements": [
     "disciple-v2-01-connaitre-dieu",
     "disciple-v2-02-jesus-mon-modele",
-    "disciple-v2-03-appele-a-servir",
     "disciple-v2-04-qui-je-suis-en-christ",
-    "disciple-v2-05-le-combat-spirituel",
-    "disciple-v2-06-les-armes-de-dieu",
     "disciple-v2-07-le-pardon",
     "disciple-v2-09-chretien-et-argent",
     "disciple-v2-11-le-discernement",
-    "disciple-v2-12-parler-de-christ",
-    "disciple-v2-13-l-avenir",
-    "disciple-v2-14-retour-et-eternite",
-    "enseignement-personne-n-intercede",
-    "enseignement-nuit-de-priere",
-    "enseignement-retraite-spirituelle",
+    "disciple-v2-05-le-combat-spirituel",
+    "disciple-v2-06-les-armes-de-dieu",
     "classique-murray-enseigne-nous-a-prier",
     "classique-murray-2-en-esprit-et-en-verite",
     "classique-murray-3-seul-avec-dieu",
@@ -657,6 +650,15 @@
     "classique-murray-31-priez-sans-cesse",
     "classique-murray-32-george-muller-1",
     "classique-murray-33-george-muller-2",
+    "jeune-0-troisieme-force",
+    "jeune-1-repentance",
+    "jeune-2-consecration",
+    "jeune-3-puissance",
+    "jeune-4-riposte",
+    "jeune-5-intercession",
+    "enseignement-personne-n-intercede",
+    "enseignement-nuit-de-priere",
+    "enseignement-retraite-spirituelle",
     "classique-bounds-dieu-cherche-des-hommes",
     "classique-bounds-2-la-lettre-tue",
     "classique-bounds-3-parler-a-dieu-pour-les-hommes",
@@ -665,50 +667,41 @@
     "classique-bounds-6-de-bon-matin",
     "classique-bounds-7-l-onction",
     "classique-bounds-8-mettre-l-eglise-a-genoux",
-    "jeune-0-troisieme-force",
-    "jeune-1-repentance",
-    "jeune-2-consecration",
-    "jeune-3-puissance",
-    "jeune-4-riposte",
-    "jeune-5-intercession"
+    "disciple-v2-03-appele-a-servir",
+    "disciple-v2-12-parler-de-christ",
+    "disciple-v2-13-l-avenir",
+    "disciple-v2-14-retour-et-eternite"
    ],
    "groupes": [
     {
-     "titre": "Affermissement, deuxième étape",
-     "description": "Connaître Dieu, son identité en Christ, le combat, le pardon, l'argent, l'avenir.",
+     "titre": "Tu connais Dieu, et tu sais qui tu es",
+     "description": "Avant de faire quelque chose pour Dieu, apprends à le connaître. Et découvre qui tu es devenu pour lui.",
      "enseignements": [
       "disciple-v2-01-connaitre-dieu",
       "disciple-v2-02-jesus-mon-modele",
-      "disciple-v2-03-appele-a-servir",
-      "disciple-v2-04-qui-je-suis-en-christ",
-      "disciple-v2-05-le-combat-spirituel",
-      "disciple-v2-06-les-armes-de-dieu",
+      "disciple-v2-04-qui-je-suis-en-christ"
+     ]
+    },
+    {
+     "titre": "Tu mets ta vie en ordre",
+     "description": "Pardonner, bien gérer ton argent, reconnaître le vrai du faux.",
+     "enseignements": [
       "disciple-v2-07-le-pardon",
       "disciple-v2-09-chretien-et-argent",
-      "disciple-v2-11-le-discernement",
-      "disciple-v2-12-parler-de-christ",
-      "disciple-v2-13-l-avenir",
-      "disciple-v2-14-retour-et-eternite"
+      "disciple-v2-11-le-discernement"
      ]
     },
     {
-     "titre": "La prière et le jeûne",
-     "description": "Un seul parcours : le jeûne et ses cinq formes bibliques, puis intercéder, veiller une nuit, faire une retraite. À la fin de chaque enseignement, la prière et les programmes de jeûne.",
+     "titre": "Tu tiens dans le combat",
+     "description": "Le chrétien a un ennemi. Il a aussi des armes, et Dieu combat avec lui.",
      "enseignements": [
-      "jeune-0-troisieme-force",
-      "jeune-1-repentance",
-      "jeune-2-consecration",
-      "jeune-3-puissance",
-      "jeune-4-riposte",
-      "jeune-5-intercession",
-      "enseignement-personne-n-intercede",
-      "enseignement-nuit-de-priere",
-      "enseignement-retraite-spirituelle"
+      "disciple-v2-05-le-combat-spirituel",
+      "disciple-v2-06-les-armes-de-dieu"
      ]
     },
     {
-     "titre": "Andrew Murray : l'école de la prière",
-     "description": "Les 31 leçons de « With Christ in the School of Prayer » (1885), racontées en français simple, et l'annexe sur George Müller. Une leçon par jour pendant un mois.",
+     "titre": "Tu apprends à prier",
+     "description": "Avec Andrew Murray, première partie : le secret, le Notre Père, demander, chercher, frapper.",
      "enseignements": [
       "classique-murray-enseigne-nous-a-prier",
       "classique-murray-2-en-esprit-et-en-verite",
@@ -719,7 +712,13 @@
       "classique-murray-7-le-saint-esprit",
       "classique-murray-8-l-ami-a-minuit",
       "classique-murray-9-maitre-de-la-moisson",
-      "classique-murray-10-que-veux-tu",
+      "classique-murray-10-que-veux-tu"
+     ]
+    },
+    {
+     "titre": "Tu pries avec foi",
+     "description": "Avec Andrew Murray, deuxième partie : croire, pardonner, s'accorder, et ne pas se décourager quand la réponse tarde.",
+     "enseignements": [
       "classique-murray-11-croyez-que-vous-avez-recu",
       "classique-murray-12-ayez-foi-en-dieu",
       "classique-murray-13-priere-et-jeune",
@@ -729,7 +728,13 @@
       "classique-murray-17-tu-m-exauces-toujours",
       "classique-murray-18-de-qui-est-cette-effigie",
       "classique-murray-19-je-m-en-vais-au-pere",
-      "classique-murray-20-la-gloire-du-pere",
+      "classique-murray-20-la-gloire-du-pere"
+     ]
+    },
+    {
+     "titre": "Tu demeures en Jésus",
+     "description": "Avec Andrew Murray, troisième partie : la vigne, le nom de Jésus, sa volonté. Et l'histoire vraie de George Müller.",
+     "enseignements": [
       "classique-murray-21-si-vous-demeurez-en-moi",
       "classique-murray-22-mes-paroles-en-vous",
       "classique-murray-23-portez-du-fruit",
@@ -746,8 +751,23 @@
      ]
     },
     {
-     "titre": "E. M. Bounds : la puissance par la prière",
-     "description": "« Power Through Prayer » (vers 1907), raconté en français simple : la prière dans la vie de ceux qui servent Dieu.",
+     "titre": "Tu jeûnes et tu veilles",
+     "description": "Quand la prière prend plus de place : le jeûne, la nuit de prière, la retraite, prier pour les autres.",
+     "enseignements": [
+      "jeune-0-troisieme-force",
+      "jeune-1-repentance",
+      "jeune-2-consecration",
+      "jeune-3-puissance",
+      "jeune-4-riposte",
+      "jeune-5-intercession",
+      "enseignement-personne-n-intercede",
+      "enseignement-nuit-de-priere",
+      "enseignement-retraite-spirituelle"
+     ]
+    },
+    {
+     "titre": "Tu pries avant de servir",
+     "description": "Avec E. M. Bounds : Dieu cherche des hommes et des femmes de prière avant de chercher des méthodes.",
      "enseignements": [
       "classique-bounds-dieu-cherche-des-hommes",
       "classique-bounds-2-la-lettre-tue",
@@ -757,6 +777,16 @@
       "classique-bounds-6-de-bon-matin",
       "classique-bounds-7-l-onction",
       "classique-bounds-8-mettre-l-eglise-a-genoux"
+     ]
+    },
+    {
+     "titre": "Tu sers, et tu attends Jésus",
+     "description": "Ce que tu as reçu, tu le donnes. Et tu vis les yeux levés, car il revient.",
+     "enseignements": [
+      "disciple-v2-03-appele-a-servir",
+      "disciple-v2-12-parler-de-christ",
+      "disciple-v2-13-l-avenir",
+      "disciple-v2-14-retour-et-eternite"
      ]
     }
    ]
@@ -768,6 +798,8 @@
    "description": "La sanctification commence : ce n'est pas la religion ni les œuvres, c'est Christ formé en nous. L'intégrité, la douceur, le combat spirituel et le service.",
    "parcours": [],
    "enseignements": [
+    "enseignement-sanctification",
+    "classique-spurgeon-doux-et-humble",
     "disciple-v3-01-membres",
     "disciple-v3-02-s-aimer",
     "disciple-v3-03-amour-en-actes",
@@ -779,38 +811,37 @@
     "disciple-v3-09-reprendre-avec-douceur",
     "disciple-v3-10-saluer-accueillir",
     "disciple-v3-11-hospitalite",
-    "enseignement-sanctification",
-    "classique-spurgeon-doux-et-humble",
-    "enseignement-combat-spirituel-2",
-    "enseignement-ruses-malin",
-    "enseignement-ko-ennemi",
-    "enseignement-origine-demons",
-    "enseignement-differents-cieux",
-    "enseignement-evangelisation",
-    "classique-spurgeon-contrains-les-d-entrer",
-    "mensonges-01-mensonges-qui-nous-lient",
-    "mensonges-02-la-verite-qui-libere",
-    "mensonges-03-je-suis-seul",
-    "mensonges-04-c-est-impossible",
-    "mensonges-05-je-peux",
-    "mensonges-06-j-ai-peur",
-    "mensonges-07-tout-le-monde-le-fait",
-    "mensonges-08-pas-de-justice",
-    "mensonges-09-dieu-ne-pardonnera-pas",
-    "mensonges-10-je-ne-peux-pas-supporter",
-    "mensonges-11-si-seulement-plus-d-argent",
-    "mensonges-12-toutes-les-religions",
-    "mensonges-13-ne-juge-pas-sois-tolerant",
-    "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
-    "mensonges-15-hypocrisie-dans-l-eglise",
+    "enseignement-foyer-selon-le-coeur-de-dieu",
     "mensonges-16-le-machisme",
     "mensonges-17-hommes-de-verite",
     "mensonges-18-la-femme-moderne",
+    "mensonges-01-mensonges-qui-nous-lient",
+    "mensonges-02-la-verite-qui-libere",
+    "mensonges-23-la-verite-ou-le-mensonge",
+    "mensonges-03-je-suis-seul",
+    "mensonges-06-j-ai-peur",
+    "mensonges-04-c-est-impossible",
+    "mensonges-05-je-peux",
+    "mensonges-08-pas-de-justice",
+    "mensonges-10-je-ne-peux-pas-supporter",
+    "mensonges-09-dieu-ne-pardonnera-pas",
+    "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
+    "mensonges-21-suis-je-encore-sauve",
+    "mensonges-07-tout-le-monde-le-fait",
+    "mensonges-11-si-seulement-plus-d-argent",
     "mensonges-19-l-evangile-et-la-prosperite",
     "mensonges-20-la-prosperite-2",
-    "mensonges-21-suis-je-encore-sauve",
+    "mensonges-13-ne-juge-pas-sois-tolerant",
+    "mensonges-15-hypocrisie-dans-l-eglise",
+    "mensonges-12-toutes-les-religions",
+    "enseignement-origine-demons",
+    "enseignement-differents-cieux",
+    "enseignement-ruses-malin",
+    "enseignement-combat-spirituel-2",
+    "enseignement-ko-ennemi",
+    "enseignement-evangelisation",
     "mensonges-22-questions-avant-de-recevoir-christ",
-    "mensonges-23-la-verite-ou-le-mensonge",
+    "classique-spurgeon-contrains-les-d-entrer",
     "missions-01-le-defi-des-missions",
     "missions-02-pionniers-des-missions",
     "missions-03-le-pere-des-missions-modernes",
@@ -820,13 +851,20 @@
     "missions-07-peuples-non-atteints",
     "missions-08-comment-commencer",
     "missions-09-une-seule-vie",
-    "missions-10-recompenses",
-    "enseignement-foyer-selon-le-coeur-de-dieu"
+    "missions-10-recompenses"
    ],
    "groupes": [
     {
-     "titre": "Les uns les autres",
-     "description": "Vivre l'Église au quotidien : s'aimer, s'encourager, se servir, se supporter, s'accueillir.",
+     "titre": "Tu ressembles à Christ",
+     "description": "Dieu travaille d'abord en toi : la sainteté, la douceur, l'humilité.",
+     "enseignements": [
+      "enseignement-sanctification",
+      "classique-spurgeon-doux-et-humble"
+     ]
+    },
+    {
+     "titre": "Tu aimes tes frères et sœurs",
+     "description": "Les « uns les autres » du Nouveau Testament, un par un.",
      "enseignements": [
       "disciple-v3-01-membres",
       "disciple-v3-02-s-aimer",
@@ -842,77 +880,75 @@
      ]
     },
     {
-     "titre": "Le foyer",
-     "description": "Bâtir un foyer selon le cœur de Dieu.",
+     "titre": "Tu bâtis ton foyer",
+     "description": "L'homme, la femme, le couple : ce que Dieu avait prévu.",
      "enseignements": [
-      "enseignement-foyer-selon-le-coeur-de-dieu"
+      "enseignement-foyer-selon-le-coeur-de-dieu",
+      "mensonges-16-le-machisme",
+      "mensonges-17-hommes-de-verite",
+      "mensonges-18-la-femme-moderne"
      ]
     },
     {
-     "titre": "Le caractère de Christ",
-     "description": "La sanctification : Christ formé en nous, doux et humble de cœur.",
-     "enseignements": [
-      "enseignement-sanctification",
-      "classique-spurgeon-doux-et-humble"
-     ]
-    },
-    {
-     "titre": "Le combat spirituel",
-     "description": "Se tenir à la brèche, détecter les ruses de l'ennemi, comprendre le monde invisible.",
-     "enseignements": [
-      "enseignement-combat-spirituel-2",
-      "enseignement-ruses-malin",
-      "enseignement-ko-ennemi",
-      "enseignement-origine-demons",
-      "enseignement-differents-cieux"
-     ]
-    },
-    {
-     "titre": "Évangéliser",
-     "description": "Trouver des mots simples pour parler de Jésus, et le faire dès aujourd'hui.",
-     "enseignements": [
-      "enseignement-evangelisation",
-      "classique-spurgeon-contrains-les-d-entrer"
-     ]
-    },
-    {
-     "titre": "Réponses bibliques aux mensonges",
-     "description": "Douze enseignements pour reconnaître les mensonges les plus courants (je suis seul, c'est impossible, j'ai peur, tout le monde le fait, Dieu ne me pardonnera pas…) et y répondre par la Parole de Dieu.",
+     "titre": "Tu démasques le mensonge",
+     "description": "D'où viennent les mensonges qui nous tiennent, et comment la vérité libère.",
      "enseignements": [
       "mensonges-01-mensonges-qui-nous-lient",
       "mensonges-02-la-verite-qui-libere",
-      "mensonges-03-je-suis-seul",
-      "mensonges-04-c-est-impossible",
-      "mensonges-05-je-peux",
-      "mensonges-06-j-ai-peur",
-      "mensonges-07-tout-le-monde-le-fait",
-      "mensonges-08-pas-de-justice",
-      "mensonges-09-dieu-ne-pardonnera-pas",
-      "mensonges-10-je-ne-peux-pas-supporter",
-      "mensonges-11-si-seulement-plus-d-argent",
-      "mensonges-12-toutes-les-religions"
-     ]
-    },
-    {
-     "titre": "Plus de réponses aux mensonges : couple, église, prospérité",
-     "description": "Ne juge pas, l'hypocrisie dans l'église, le machisme, la femme, l'Évangile de la prospérité, la vraie foi, l'assurance du salut.",
-     "enseignements": [
-      "mensonges-13-ne-juge-pas-sois-tolerant",
-      "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
-      "mensonges-15-hypocrisie-dans-l-eglise",
-      "mensonges-16-le-machisme",
-      "mensonges-17-hommes-de-verite",
-      "mensonges-18-la-femme-moderne",
-      "mensonges-19-l-evangile-et-la-prosperite",
-      "mensonges-20-la-prosperite-2",
-      "mensonges-21-suis-je-encore-sauve",
-      "mensonges-22-questions-avant-de-recevoir-christ",
       "mensonges-23-la-verite-ou-le-mensonge"
      ]
     },
     {
-     "titre": "Les missions mondiales",
-     "description": "Dix enseignements sur l'ordre de Jésus d'aller vers toutes les nations : Paul, William Carey, la chaîne du salut, les peuples non atteints, une seule vie.",
+     "titre": "Quand ton cœur te ment",
+     "description": "« Je suis seul », « j'ai peur », « Dieu ne me pardonnera pas » : les réponses de Dieu.",
+     "enseignements": [
+      "mensonges-03-je-suis-seul",
+      "mensonges-06-j-ai-peur",
+      "mensonges-04-c-est-impossible",
+      "mensonges-05-je-peux",
+      "mensonges-08-pas-de-justice",
+      "mensonges-10-je-ne-peux-pas-supporter",
+      "mensonges-09-dieu-ne-pardonnera-pas",
+      "mensonges-14-je-ne-me-sens-pas-nouvelle-creature",
+      "mensonges-21-suis-je-encore-sauve"
+     ]
+    },
+    {
+     "titre": "Quand le monde te ment",
+     "description": "L'argent, la prospérité, « tout le monde le fait », « toutes les religions se valent ».",
+     "enseignements": [
+      "mensonges-07-tout-le-monde-le-fait",
+      "mensonges-11-si-seulement-plus-d-argent",
+      "mensonges-19-l-evangile-et-la-prosperite",
+      "mensonges-20-la-prosperite-2",
+      "mensonges-13-ne-juge-pas-sois-tolerant",
+      "mensonges-15-hypocrisie-dans-l-eglise",
+      "mensonges-12-toutes-les-religions"
+     ]
+    },
+    {
+     "titre": "Tu combats, debout en Christ",
+     "description": "Qui est l'ennemi, comment il trompe, et comment tu résistes.",
+     "enseignements": [
+      "enseignement-origine-demons",
+      "enseignement-differents-cieux",
+      "enseignement-ruses-malin",
+      "enseignement-combat-spirituel-2",
+      "enseignement-ko-ennemi"
+     ]
+    },
+    {
+     "titre": "Tu annonces Jésus autour de toi",
+     "description": "Parler de lui, répondre aux questions, inviter.",
+     "enseignements": [
+      "enseignement-evangelisation",
+      "mensonges-22-questions-avant-de-recevoir-christ",
+      "classique-spurgeon-contrains-les-d-entrer"
+     ]
+    },
+    {
+     "titre": "Tu regardes jusqu'au bout du monde",
+     "description": "Les missions : ceux qui sont partis, ceux qui n'ont pas encore entendu, et ta part.",
      "enseignements": [
       "missions-01-le-defi-des-missions",
       "missions-02-pionniers-des-missions",
@@ -936,38 +972,50 @@
    "parcours": [],
    "enseignements": [
     "enseignement-peches-subtils",
-    "enseignement-chretien-et-musique",
-    "enseignement-chretien-et-mode",
-    "enseignement-chretien-et-copinage",
-    "enseignement-chretien-et-polygamie",
     "enseignement-attrister-l-esprit",
-    "enseignement-corps-temple"
+    "enseignement-corps-temple",
+    "enseignement-chretien-et-mode",
+    "enseignement-chretien-et-musique",
+    "enseignement-chretien-et-copinage",
+    "enseignement-chretien-et-polygamie"
    ],
    "etapes": [
     {
-     "titre": "Sainteté et consécration",
-     "description": "Pour le chrétien qui pense être exemplaire : les péchés que la conscience ne reproche plus, la désobéissance au Saint-Esprit, le corps temple de Dieu. Des enseignements qui sondent le cœur. Des questions concrètes : musique, mode, copinage, polygamie.",
+     "titre": "Dieu sonde ton cœur",
+     "description": "Les péchés que la conscience ne reproche plus, et ce qui attriste le Saint-Esprit.",
      "items": [
       {
        "id": "enseignement-peches-subtils"
       },
       {
-       "id": "enseignement-chretien-et-musique"
+       "id": "enseignement-attrister-l-esprit"
+      }
+     ]
+    },
+    {
+     "titre": "Ton corps est à lui",
+     "description": "Le temple de Dieu, l'habillement, la musique.",
+     "items": [
+      {
+       "id": "enseignement-corps-temple"
       },
       {
        "id": "enseignement-chretien-et-mode"
       },
       {
+       "id": "enseignement-chretien-et-musique"
+      }
+     ]
+    },
+    {
+     "titre": "Tes relations sont à lui",
+     "description": "Avant le mariage et dans le mariage.",
+     "items": [
+      {
        "id": "enseignement-chretien-et-copinage"
       },
       {
        "id": "enseignement-chretien-et-polygamie"
-      },
-      {
-       "id": "enseignement-attrister-l-esprit"
-      },
-      {
-       "id": "enseignement-corps-temple"
       }
      ]
     },
@@ -982,6 +1030,33 @@
       }
      ]
     }
+   ],
+   "groupes": [
+    {
+     "titre": "Dieu sonde ton cœur",
+     "description": "Les péchés que la conscience ne reproche plus, et ce qui attriste le Saint-Esprit.",
+     "enseignements": [
+      "enseignement-peches-subtils",
+      "enseignement-attrister-l-esprit"
+     ]
+    },
+    {
+     "titre": "Ton corps est à lui",
+     "description": "Le temple de Dieu, l'habillement, la musique.",
+     "enseignements": [
+      "enseignement-corps-temple",
+      "enseignement-chretien-et-mode",
+      "enseignement-chretien-et-musique"
+     ]
+    },
+    {
+     "titre": "Tes relations sont à lui",
+     "description": "Avant le mariage et dans le mariage.",
+     "enseignements": [
+      "enseignement-chretien-et-copinage",
+      "enseignement-chretien-et-polygamie"
+     ]
+    }
    ]
   },
   {
@@ -993,16 +1068,48 @@
    "enseignements": [
     "apotres-01-jesus-le-christ",
     "apotres-02-croix-resurrection",
+    "apotres-05-sauves-par-grace",
     "apotres-03-repentance-restitution",
     "apotres-04-promesse-saint-esprit",
-    "apotres-05-sauves-par-grace",
-    "apotres-06-fuir-impudicite",
     "apotres-07-communion-fraternelle",
     "apotres-08-fraction-du-pain-et-prieres",
+    "apotres-06-fuir-impudicite",
     "apotres-09-souffrir-pour-son-nom",
+    "apotres-12-ordre-dans-l-eglise",
     "apotres-10-saine-doctrine",
-    "apotres-11-retour-du-seigneur",
-    "apotres-12-ordre-dans-l-eglise"
+    "apotres-11-retour-du-seigneur"
+   ],
+   "groupes": [
+    {
+     "titre": "Ce que les apôtres annonçaient",
+     "description": "Jésus, la croix, la résurrection, la grâce, la repentance, le Saint-Esprit.",
+     "enseignements": [
+      "apotres-01-jesus-le-christ",
+      "apotres-02-croix-resurrection",
+      "apotres-05-sauves-par-grace",
+      "apotres-03-repentance-restitution",
+      "apotres-04-promesse-saint-esprit"
+     ]
+    },
+    {
+     "titre": "Comment vivaient les premiers chrétiens",
+     "description": "Le partage, le pain et la prière, une vie pure, le courage dans la souffrance.",
+     "enseignements": [
+      "apotres-07-communion-fraternelle",
+      "apotres-08-fraction-du-pain-et-prieres",
+      "apotres-06-fuir-impudicite",
+      "apotres-09-souffrir-pour-son-nom"
+     ]
+    },
+    {
+     "titre": "Ce qu'ils nous ont demandé de garder",
+     "description": "L'ordre dans l'Église, la saine doctrine, et l'attente du Seigneur.",
+     "enseignements": [
+      "apotres-12-ordre-dans-l-eglise",
+      "apotres-10-saine-doctrine",
+      "apotres-11-retour-du-seigneur"
+     ]
+    }
    ]
   },
   {

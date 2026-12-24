@@ -17,14 +17,17 @@ import { marquerOuvert, marquerLu, retenirPartie, lectures } from '../../donnees
 import { avancer, terminer } from '../../donnees/activites.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 import { useSignal } from '../../outils/signal.js';
-import { estDeNous, nomAuteur, PRIERES, ENSEIGNEMENTS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
+import { estDeNous, nomAuteur, PRIERES, ENSEIGNEMENTS, NIVEAUX, NOMS_NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
 import { listeObjectifs } from '../../outils/typographie.js';
 
 // Le niveau qui contient cet enseignement, son numéro (ENS3) et l'enseignement suivant dans la suite du niveau.
 function placeDans(id) {
   for (const n of NIVEAUX) {
     const suite = suiteDuNiveau(n), i = suite.findIndex((x) => x.id === id);
-    if (i >= 0) return { niv: n.id, nom: n.nom, num: suite[i].num, total: suite.length, etape: n.etapes[suite[i].etape]?.titre, suivant: suite[i + 1] || null };
+    if (i >= 0) {
+      const voisins = suite.filter((x) => x.etape === suite[i].etape);
+      return { niv: n.id, nom: NOMS_NIVEAUX[n.id] || n.nom, num: suite[i].num, total: suite.length, etape: n.etapes[suite[i].etape]?.titre, rang: voisins.indexOf(suite[i]) + 1, dansEtape: voisins.length, avant: suite[i - 1] || null, suivant: suite[i + 1] || null };
+    }
   }
   return null;
 }
@@ -125,7 +128,11 @@ export function AvantLecture({ questions, devoir, pl, retour }) {
   return (
     <>
       {apres.length > 0 && <p class="avant-lecture">Après la lecture : {apres.join(', puis ')}.</p>}
-      {pl && <a class="avant-lecture__retour" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>}
+      {pl && (pl.avant || pl.suivant) && <nav class="en-voisins" aria-label="Leçons voisines">
+        {pl.avant && <a href={lienDe(pl.avant)}><Icone nom="precedent" taille={18} /><span><small>Leçon d'avant</small><b>{pl.avant.titre}</b></span></a>}
+        {pl.suivant && <a class="en-voisins__apres" href={lienDe(pl.suivant)}><span><small>Leçon d'après</small><b>{pl.suivant.titre}</b></span><Icone nom="chevron" taille={18} /></a>}
+      </nav>}
+      {pl && <a class="avant-lecture__retour" href={'#/grandir/niveau/' + pl.niv}>Voir toutes les leçons : {pl.nom}</a>}
       {retour}
     </>
   );
@@ -200,7 +207,7 @@ export function EnseignementEcrit({ id, ecouter }) {
         <div class="en-auteur">
           <span class="en-auteur__rond">{estDeNous(e.auteur) ? <Embleme class="en-auteur__logo" /> : e.auteur.replace(/^Pasteur\s+/, '').charAt(0)}</span>
           <span class="ligne__corps"><b>{nomAuteur(e.auteur)}</b>
-            <small>{pl ? `Série : ${pl.nom} (${pl.num}/${pl.total})` : !e.autorisation ? 'Enseignement libre' : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
+            <small>{pl ? pl.etape ? `${pl.etape} · leçon ${pl.rang} sur ${pl.dansEtape}` : `${pl.nom} · leçon ${pl.num} sur ${pl.total}` : !e.autorisation ? 'Enseignement libre' : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
           {pl && <button class={'en-suivi' + (estSuivie ? ' en-suivi--on' : '')} onClick={() => setSuivi(basculerSerie(pl.niv))} aria-pressed={!!estSuivie}
             aria-label={estSuivie ? 'Ne plus suivre la série ' + pl.nom : 'Suivre la série ' + pl.nom}>{estSuivie ? <><Icone nom="verifie" taille={18} /> Suivi</> : '+ Suivre'}</button>}
         </div>
