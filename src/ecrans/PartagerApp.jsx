@@ -24,11 +24,11 @@ export function PartagerApp() {
   return (
     <div class="page pa">
       <h1>Fais connaître Yeshaya</h1>
-      <p class="pa-intro">Une vidéo de 30 secondes pour inviter un ami, ta famille ou ton groupe.</p>
+      <p class="pa-intro">Une vidéo de 30 secondes pour inviter un ami, un nouveau converti, ta famille ou ton groupe.</p>
       <div class="pa-video">
-        {src ? <video src={src} controls autoplay playsinline poster="/partage/apercu.jpg" />
+        {src ? <video src={src} controls autoplay playsinline poster="/partage/apercu.jpg?v=2" />
           : <button type="button" onClick={voir} disabled={etat === 'charge'} aria-label={'Voir la vidéo, ' + POIDS}>
-            <img src="/partage/apercu.jpg" alt="" width="720" height="1280" /><i aria-hidden="true"><Icone nom="lecture" taille={34} /></i></button>}
+            <img src="/partage/apercu.jpg?v=2" alt="" width="720" height="1280" /><i aria-hidden="true"><Icone nom="lecture" taille={34} /></i></button>}
       </div>
       <div class="pa-actions">
         <button type="button" class="bouton bouton--or" onClick={envoyer} disabled={etat === 'charge'}><Icone nom="partager" taille={22} />{etat === 'charge' ? 'Je prépare la vidéo…' : 'Envoyer la vidéo'}</button>
@@ -39,7 +39,7 @@ export function PartagerApp() {
       </div>
       <section class="carte pa-apercu" aria-label="Ce que la personne reçoit">
         <h2>Ce que la personne reçoit avec le lien</h2>
-        <div><img src="/partage/carte.jpg" alt="Yeshaya : fais un pas avec Jésus aujourd'hui" width="1200" height="630" loading="lazy" /><p>{MESSAGE}</p></div>
+        <div><img src="/partage/carte.jpg?v=2" alt="Yeshaya : fais un pas avec Jésus aujourd'hui" width="1200" height="630" loading="lazy" /><p>{MESSAGE}</p></div>
       </section>
     </div>
   );

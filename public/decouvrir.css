@@ -9,3 +9,4 @@ html, body { margin: 0; background: #0B111D; }
 .dc-bas { width: 100%; max-width: 420px; text-align: center; }
 .dc-ouvrir { display: block; min-height: 56px; line-height: 56px; border-radius: 28px; background: #D9B160; color: #14213A; font-size: 20px; font-weight: 700; text-decoration: none; }
 .dc-bas p { margin: 10px 0 0; font-size: 15px; color: #F6F2EA; }
+.dc-bas .dc-pour { font-weight: 600; margin-bottom: -4px; }

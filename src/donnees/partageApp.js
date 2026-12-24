@@ -1,7 +1,8 @@
 // Partager Yeshaya : la vidéo de 30 secondes, le lien et le message qui les accompagne.
 export const LIEN = 'https://yeshaya.pages.dev/decouvrir';   // la page qui joue la vidéo, puis ouvre l'application
-export const MESSAGE = 'Je te partage Yeshaya, une application pour prier, lire la Bible et grandir avec Jésus. C\'est gratuit, sans publicité et sans compte.';
-export const VIDEO = '/partage/yeshaya.mp4', POIDS = '1,7 Mo';
+export const MESSAGE = 'Je te partage Yeshaya, une application pour prier, lire la Bible et grandir avec Jésus. Elle est aussi adaptée à l\'affermissement des nouveaux convertis. C\'est gratuit, sans publicité et sans compte.';
+// ?v= : à augmenter quand la vidéo ou la carte change, sinon les téléphones gardent l'ancienne une semaine.
+export const VIDEO = '/partage/yeshaya.mp4?v=2', POIDS = '1,9 Mo';
 let video = null;
 // La vidéo est chargée en entier, seulement à la demande : l'hébergement ne sait pas l'envoyer par morceaux, et l'iPhone l'exige.
 export async function chargerVideo() {
