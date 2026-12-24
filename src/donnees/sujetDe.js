@@ -2,8 +2,13 @@
 // Quand l'identifiant ne contient pas le mot que les gens écrivent, on l'ajoute ici. Ces mots ne s'affichent jamais.
 const MOTS = {
   'enseignement-foyer-selon-le-coeur-de-dieu': 'mariage couple mari femme époux famille dot divorce',
-  'enseignement-chretien-et-copinage': 'fiançailles petit ami petite amie amoureux',
-  'enseignement-chretien-et-polygamie': 'mariage deuxième femme',
+  'enseignement-chretien-et-copinage': 'fiançailles petit ami petite amie amoureux célibat célibataire couple sexualité',
+  'enseignement-chretien-et-polygamie': 'mariage couple deuxième femme deuxième bureau maîtresse infidélité stérilité veuve',
+  'enseignement-peches-subtils': 'conscience péché caché mensonge médisance jalousie orgueil sainteté',
+  'enseignement-chretien-et-musique': 'chanson chant louange adoration danse instruments',
+  'enseignement-chretien-et-mode': 'vêtements habits habillement maquillage mèches bijoux pudeur beauté',
+  'enseignement-attrister-l-esprit': 'Saint-Esprit désobéissance obéissance voix de Dieu',
+  'enseignement-corps-temple': 'alcool tabac cigarette drogue dépendance pornographie santé sommeil',
   'mensonges-06-j-ai-peur': 'angoisse inquiétude',
   'mensonges-03-je-suis-seul': 'solitude abandonné',
   'mensonges-08-pas-de-justice': 'injustice vengeance viol victime plainte',

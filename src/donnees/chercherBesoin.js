@@ -68,6 +68,8 @@ function note(e, q) {
   for (const groupe of q) {
     if (groupe.some((m) => e.titre.some((t) => rejoint(m, t)))) s += 3 + (groupe.some((m) => e.reste.some((t) => rejoint(m, t))) ? 0.5 : 0);
     else if (groupe.some((m) => e.reste.some((t) => rejoint(m, t)))) s += 1;
+    // Le mot même que la personne a écrit passe devant ses mots proches (« célibat » avant « mariage »).
+    if (e.type === 'enseignement' && e.titre.some((t) => rejoint(groupe[0], t))) s += 0.75;
   }
   return s;
 }
