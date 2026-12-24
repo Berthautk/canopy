@@ -38,7 +38,7 @@
 .acn-visuel { position: relative; overflow: hidden; border-radius: 18px; background: var(--acn-image); }
 .acn-visuel img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .acn-visuel--large { aspect-ratio: 16 / 10; max-height: 230px; margin: 4px auto 10px; width: 100%; }
-.acn-visuel--large img { object-fit: contain; }
+.acn-visuel--large img { object-fit: cover; object-position: 50% 30%; }
 .acn-visuel--bandeau { aspect-ratio: 16 / 9; margin: 10px 0 0; }
 .acn-visuel--cote { width: 132px; min-height: 132px; flex: none; border-radius: 0 16px 16px 0; }
 /* Même cadre bleu nuit dans les deux thèmes : le fond de l'image et celui du cadre coïncident. */
@@ -258,7 +258,7 @@ body:has(.acn-bas--fixe) .bascule-fiche:not(.bascule-fiche--retour) { bottom: ca
 .acn-f__parties span:last-child { display: grid; gap: 2px; }
 .acn-f__parties small { color: var(--acn-doux); }
 .acn-visuel--fenetre { aspect-ratio: 16 / 10; max-height: 170px; width: 100%; margin: 0 auto 10px; }
-.acn-visuel--fenetre img { object-fit: contain; }
+.acn-visuel--fenetre img { object-fit: cover; object-position: 50% 35%; }
 .acn-f .acn-barres { margin-top: 0; }
 .acn-f .acn-q, .acn-f .acn-carte { box-shadow: none; }
 :root[data-theme='sombre'] .acn-f .acn-carte, :root[data-theme='sombre'] .acn-f .acn-q { background: var(--acn-carte); }
@@ -447,3 +447,7 @@ body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92
 .rep-section { border-top: 1px solid var(--acn-bord); margin-top: 12px; padding: 10px 0 2px; }
 .rep-section summary { font-weight: 700; cursor: pointer; }
 .acn-vf__qui { margin: 8px 0 0; font-size: .92rem; font-weight: 700; color: var(--acn-texte); }
+.acn-seance { margin: 14px 2px 8px; font-weight: 700; color: var(--acn-or-texte); }
+.acn-f__parties li .acn-seance { flex-basis: 100%; margin: 6px 0 2px; }
+.acn-f__parties li:has(.acn-seance) { flex-wrap: wrap; }
+.acn-f__parties li:has(.acn-seance) > span:last-child { flex: 1; }

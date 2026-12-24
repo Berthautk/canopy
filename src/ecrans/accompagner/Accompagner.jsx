@@ -19,7 +19,7 @@ import {
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
-import { Rencontre, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure } from './Parcours.jsx';
+import { Rencontre, Seance, dureeDe, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure } from './Parcours.jsx';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
@@ -718,7 +718,7 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
       </div>
       <ol class="frm-liste">
         {ecrans.map((e, k) => { const n = e.p ? compte(e.p) : null, ok = fini(k), actif = k === prochain; return (
-          <li><button class={'frm-lecon' + (ok ? ' frm-lecon--faite' : '') + (actif ? ' frm-lecon--active' : '')} onClick={() => setOuvert(k)}>
+          <li>{f.seances && e.p && <Seance f={f} k={k - 1} semaine />}<button class={'frm-lecon' + (ok ? ' frm-lecon--faite' : '') + (actif ? ' frm-lecon--active' : '')} onClick={() => setOuvert(k)}>
             <span class="frm-lecon__n">{ok ? <Icone nom="verifie" taille={20} /> : k + 1}</span>
             <span class="frm-lecon__corps"><b>{nom(e.titre)}</b><small>{e.intro ? 'À lire avant de commencer' : n.total ? `${n.fait} sur ${n.total} répondue${n.total > 1 ? 's' : ''}` : 'À lire et à remplir'}</small></span>
             <span class="frm-lecon__action">{ok ? 'Revoir' : actif ? (k === 0 || !vus.includes(k) ? 'Commencer' : 'Continuer') : 'Ouvrir'}</span>
@@ -764,14 +764,14 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
 }
 
 export function GuideAccompagnateur({ a }) {
-  const total = a.deroulement.reduce((t, x) => t + x.minutes, 0);
+  const n = Math.max(0, ...a.deroulement.map((x) => x.seance || 0));
   return (
     <details class="carte bloc acc-guide acc-plus">
-      <summary><b><Icone nom="groupe" taille={18} /> Préparer et mener la rencontre (environ {Math.floor(total / 60)} h{total % 60 ? ' ' + String(total % 60).padStart(2, '0') : ''})</b></summary>
+      <summary><b><Icone nom="groupe" taille={18} /> Préparer et mener la rencontre ({n ? `${n} séances de 2 h 30 au plus` : dureeDe(a.deroulement)})</b></summary>
       <h4>Le but de la rencontre</h4><ul class="acc-liste">{a.but.map((t) => <li><TexteRefs texte={t} /></li>)}</ul>
       <h4>Avant la rencontre</h4><ul class="acc-liste">{a.preparation.map((t) => <li><TexteRefs texte={t} /></li>)}</ul>
       <h4>Déroulé</h4>
-      <ol class="acc-deroule">{a.deroulement.map((d) => <li><b>{d.titre}</b> <small class="acc-minutes">{d.minutes} min</small><ul>{d.conseils.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></li>)}</ol>
+      <ol class="acc-deroule">{a.deroulement.map((d) => <li><b>{d.seance ? `Séance ${d.seance} · ` : ''}{d.titre}</b> <small class="acc-minutes">{d.minutes} min</small><ul>{d.conseils.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></li>)}</ol>
       <h4>Points de vigilance</h4><ul class="acc-liste">{a.vigilance.map((t) => <li><TexteRefs texte={t} /></li>)}</ul>
       <p class="ligne__desc">Pour chaque question : « Qu'as-tu répondu ? Pourquoi ? », puis explique avec les notes ci-dessous.</p>
     </details>

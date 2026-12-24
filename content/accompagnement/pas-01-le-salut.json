@@ -4,7 +4,7 @@
   "numero": 1,
   "titre": "Le salut",
   "sous_titre": "Ma vie avant Christ, ce que Dieu a fait pour moi, ma vie après Christ",
-  "duree": "Une semaine de travail personnel, puis une rencontre d'environ 2 heures",
+  "duree": "Deux semaines de travail personnel, avec deux rencontres de 2 h 30 au plus",
   "enseignement": "affermissement-1-le-salut",
   "verset_memoire": "Éphésiens 2:8-9",
   "lecture": {
@@ -22,13 +22,13 @@
   },
   "introduction": [
     "Bienvenue dans la famille de Dieu ! Tu as commencé une nouvelle vie. Comme un bébé a besoin de lait chaque jour pour grandir, ton âme a besoin de la Parole de Dieu (1 Pierre 2:2).",
-    "Cette fiche va t'accompagner toute la semaine. Prends ta Bible, cherche chaque passage, et réponds avec tes propres mots : ne recopie pas le verset, dis ce que tu as compris. Il n'y a pas de honte à ne pas savoir : ton berger reprendra chaque réponse avec toi.",
+    "Cette fiche va t'accompagner pendant deux semaines. La première semaine : « Vrai ou faux », « Ma vie avant Christ » et ton bilan de vie. La deuxième semaine : tout le reste. Tu rencontres ton berger à la fin de chaque semaine. Prends ta Bible, cherche chaque passage, et réponds avec tes propres mots : ne recopie pas le verset, dis ce que tu as compris. Il n'y a pas de honte à ne pas savoir : ton berger reprendra chaque réponse avec toi.",
     "Le salut est la base de tout. Nous allons regarder trois moments : ta vie avant Christ, ce que Dieu a fait pour toi, et ta vie après Christ. Prends ton temps, surtout pour la première partie : elle touche ta propre histoire."
   ],
   "parties": [
     {
       "titre": "Pour commencer : vrai ou faux ?",
-      "intro": "Réponds d'abord avec ce que tu penses aujourd'hui. Tu verras à la fin de la semaine si ton avis a changé.",
+      "intro": "Réponds d'abord avec ce que tu penses aujourd'hui. Tu verras à la fin du thème si ton avis a changé.",
       "elements": [
         {
           "type": "vf",
@@ -562,7 +562,7 @@
           "titre": "Comme un sportif qui s'entraîne",
           "texte": [
             "Le corps se fortifie par l'exercice ; l'âme se fortifie par des disciplines : la lecture de la Bible, la prière, la mémorisation de versets, la communion avec d'autres chrétiens.",
-            "Cette semaine : un chapitre de Jean par jour (coche-le ci-dessous), un moment de prière chaque jour, et le verset Éphésiens 2:8-9 à savoir par cœur pour la rencontre."
+            "Chaque jour de ces deux semaines : un chapitre de la Bible (Jean 1 à 7 la première semaine, coche-les dans ton carnet), un moment de prière chaque jour, et le verset Éphésiens 2:8-9 à savoir par cœur pour la rencontre."
           ]
         },
         {
@@ -582,7 +582,7 @@
         {
           "type": "question",
           "id": "q27",
-          "texte": "Dans ta lecture de Jean cette semaine, quel passage t'a le plus touché, et pourquoi ?",
+          "texte": "Dans ta lecture de Jean, quel passage t'a le plus touché, et pourquoi ?",
           "refs": [],
           "accompagnateur": {
             "attendu": "Réponse libre.",
@@ -606,11 +606,12 @@
     "preparation": [
       "Lis toi-même tous les passages de la fiche et l'enseignement « Le salut » de Yeshaya.",
       "Prie pour la personne durant la semaine, et pour toi : discernement, douceur, autorité.",
-      "Prévois un lieu calme et au moins 2 heures. Pour les sujets intimes, un berger du même sexe.",
+      "Prévois un lieu calme et 2 h 30 au plus pour chacune des deux séances. Pour les sujets intimes, un berger du même sexe.",
       "Prévois de l'huile si tu as l'habitude d'oindre, une Bible, de quoi noter."
     ],
     "deroulement": [
       {
+        "seance": 1,
         "titre": "Accueil et prière",
         "minutes": 10,
         "conseils": [
@@ -619,62 +620,104 @@
         ]
       },
       {
+        "seance": 1,
         "titre": "Bilan de la semaine",
         "minutes": 10,
         "conseils": [
           "Combien de chapitres de Jean lus ? Ne pas gronder s'il en manque ; encourager.",
-          "Demander la phrase qui l'a touché (question 27)."
+          "Demander quel passage de Jean l'a touché."
         ]
       },
       {
+        "seance": 1,
         "titre": "Vrai ou faux",
         "minutes": 10,
         "conseils": [
-          "Reprendre chaque affirmation ; lire l'explication ; laisser la personne dire si son avis a changé."
+          "Si la réponse est juste, féliciter et passer. S'arrêter seulement sur les réponses à revoir et lire l'explication."
         ]
       },
       {
+        "seance": 1,
         "titre": "I. Ma vie avant Christ",
-        "minutes": 25,
+        "minutes": 35,
         "conseils": [
-          "Questions 1 à 7 une par une : « Qu'as-tu répondu ? Pourquoi ? » Puis expliquer avec les notes.",
+          "Questions 1 à 7 : « Qu'as-tu répondu ? Pourquoi ? » Expliquer avec les notes surtout ce qui n'est pas compris, environ 4 minutes par question.",
           "Lire ensemble son texte « Ma vie avant Christ », s'il le souhaite."
         ]
       },
       {
+        "seance": 1,
         "titre": "Le bilan de vie",
-        "minutes": 35,
+        "minutes": 60,
         "conseils": [
-          "Ouvrir la synthèse du bilan sur son téléphone (avec son accord).",
-          "Parcourir les points cochés, écouter, poser des questions douces. Ne pas tout traiter si c'est trop lourd : choisir les urgences (pensées suicidaires, abus, objets occultes, pactes) et prévoir la suite.",
+          "Lire ses réponses avant la rencontre, pour savoir où prendre du temps.",
+          "Parcourir ensemble les points remplis, écouter, poser des questions douces. Commencer par les urgences : pensées suicidaires, abus, objets occultes, pactes.",
           "Utiliser les orientations de chaque domaine pour savoir quoi faire. Prier avec la personne : confession, renoncement, rupture, pardon, guérison, selon ce qui a été coché."
         ]
       },
       {
-        "titre": "II. Ce que Dieu a fait pour moi",
-        "minutes": 20,
+        "seance": 1,
+        "titre": "Avant de se quitter : la croix",
+        "minutes": 15,
         "conseils": [
-          "Questions 8 à 16. Insister sur Colossiens 2:13-15 et Galates 3:13 : c'est le fondement de la prière que vous venez de faire.",
+          "Ne pas laisser la personne repartir seule avec son passé : lire ensemble Colossiens 2:13-15 et rendre grâces pour la victoire de Jésus.",
+          "Si elle n'a jamais reçu Christ, ne pas attendre la deuxième séance : la conduire à lui dès aujourd'hui, avec ses mots."
+        ]
+      },
+      {
+        "seance": 1,
+        "titre": "Travail de la deuxième semaine",
+        "minutes": 10,
+        "conseils": [
+          "Lui montrer les parties II, III et « Affermissement » à remplir. Fixer la deuxième séance.",
+          "Toucher « Terminer la première séance » : son téléphone lui indique où reprendre."
+        ]
+      },
+      {
+        "seance": 2,
+        "titre": "Accueil, prière, retour sur la semaine",
+        "minutes": 15,
+        "conseils": [
+          "Prendre des nouvelles : comment s'est passée la semaine depuis la prière sur le bilan de vie ?",
+          "Demander ce qui l'a touché dans sa lecture (question 27)."
+        ]
+      },
+      {
+        "seance": 2,
+        "titre": "II. Ce que Dieu a fait pour moi",
+        "minutes": 40,
+        "conseils": [
+          "Questions 8 à 16. Insister sur Colossiens 2:13-15 et Galates 3:13 : c'est le fondement de la prière faite à la première séance.",
           "Temps de décision : s'assurer qu'elle a personnellement reçu Christ ; sinon, la conduire à le faire avec ses mots."
         ]
       },
       {
+        "seance": 2,
         "titre": "III. Ma vie après Christ",
-        "minutes": 20,
+        "minutes": 40,
         "conseils": [
-          "Questions 17 à 25. S'arrêter sur Actes 19 et Luc 19 : fixer concrètement ce qui doit être détruit ou réparé, avec une date.",
-          "Lire ensemble « Ce qui doit être réglé » et prier sur chaque point."
+          "Questions 17 à 25. S'arrêter sur Actes 19 et Luc 19 : fixer concrètement ce qui doit être détruit ou réparé, avec une date."
         ]
       },
       {
-        "titre": "Verset et prière",
-        "minutes": 10,
+        "seance": 2,
+        "titre": "Ce qui doit être réglé",
+        "minutes": 25,
+        "conseils": [
+          "Lire ensemble « Ce qui doit être réglé » et prier sur chaque point, y compris ceux du bilan de vie restés ouverts."
+        ]
+      },
+      {
+        "seance": 2,
+        "titre": "Affermissement, verset et prière",
+        "minutes": 15,
         "conseils": [
           "Faire réciter Éphésiens 2:8-9.",
           "Prier pour la personne : bénédiction, protection, croissance."
         ]
       },
       {
+        "seance": 2,
         "titre": "Remise du thème 2",
         "minutes": 5,
         "conseils": [
@@ -687,8 +730,18 @@
       "Ne pas prêcher : poser des questions et laisser la personne trouver dans la Bible.",
       "Ne pas forcer les révélations du bilan de vie ; garder le secret absolu (sauf danger).",
       "Ne pas créer la peur : tout se fait à partir de la victoire de la croix.",
-      "Si la rencontre dépasse le temps, s'arrêter et reprendre la suite la semaine suivante plutôt que de bâcler.",
+      "Garder le rythme : deux séances pour ce thème. Si un point du bilan de vie demande plus de temps, fixer un moment à part pour lui, sans retarder la suite du parcours.",
       "Noter dans « Mes disciples » les points à reprendre lors des prochaines rencontres."
     ]
-  }
+  },
+  "seances": [
+    {
+      "titre": "Première séance",
+      "derniere_partie": 1
+    },
+    {
+      "titre": "Deuxième séance",
+      "derniere_partie": 4
+    }
+  ]
 }
