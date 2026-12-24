@@ -1,330 +1,254 @@
 {
  "id": "classique-murray-25-en-ce-jour-la",
- "titre": "L'Esprit prie en toi",
- "resume": "Depuis la Pentecôte, le Saint-Esprit nous unit aux prières de Jésus. Par lui, tu peux prier au nom de Jésus.",
+ "titre": "Le matin où le vent est entré",
+ "resume": "Des hommes et des femmes attendent dans une maison. Soudain, un bruit de vent. Depuis ce matin-là, personne ne prie plus tout seul.",
  "decision": "Je demande au Saint-Esprit de prier en moi et de m'unir à la prière de Jésus.",
  "image": "/assets/scenes-bibliques/pentecote.webp",
  "verset_de_base": "Jn 16:23-24",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "titre_original": "With Christ in the School of Prayer, vingt-cinquième leçon : « At that day », or, the Holy Spirit and Prayer",
- "introduction": "Sais-tu qui prie en toi quand tu ne trouves pas les mots ? Jésus a promis : « En ce jour, vous demanderez en mon nom » (Jean 16:26). Voici la vingt-cinquième leçon du livre d'Andrew Murray « Avec Christ à l'école de la prière ». Elle parle du Saint-Esprit et de la prière. Nous verrons d'abord les trois étapes de la vie de prière. Ensuite, ce que la Pentecôte a changé. Enfin, comment vivre dans l'Esprit pour prier dans l'Esprit.",
+ "introduction": "Pierre, Jean, Thomas, Marie la mère de Jésus, et d'autres femmes. Ils sont environ cent vingt, à Jérusalem. Jésus est monté au ciel, et il leur a dit d'attendre. Alors ils attendent, et ils prient. Un jour passe, puis un autre.\n\nLe matin de la fête, un bruit remplit la maison, comme un vent violent. Pourtant, rien ne s'envole. Quelque chose qui ressemble à du feu se pose sur chacun d'eux (Actes 2:1-4).\n\nJésus avait parlé de ce jour, le dernier soir : « En ce jour, vous demanderez en mon nom » (Jean 16:26). Les disciples n'avaient pas compris.\n\nConnais-tu ce moment où l'on est à genoux, et où aucun mot ne vient ? La gorge est serrée. On ne sait même pas quoi demander.\n\nAndrew Murray a une nouvelle à t'annoncer. À ce moment-là, tu n'es pas seul dans la chambre. Quelqu'un prie en toi.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Trois étapes dans la vie de prière",
+   "titre": "L'enfant, le jeune homme, le père",
    "references": [
-    "1 Jn 2:12-14",
-    "Jn 15:15"
+    "1 Jean 2:14"
    ],
    "blocs": [
     {
-     "texte": "Jean parle aux petits enfants, aux jeunes gens et aux pères. Cela fait penser qu'il y a souvent trois grandes étapes dans la vie chrétienne."
+     "texte": "Dans une de ses lettres, Jean parle à trois groupes : les petits enfants, les jeunes gens et les pères. Murray y voit trois âges de la vie avec Dieu."
     },
     {
-     "texte": "La première est celle de l'enfant nouveau-né. Il a l'assurance et la joie du pardon."
+     "verset": "1 Jn 2:14"
     },
     {
-     "texte": "La deuxième est une étape de transition. C'est le temps de la lutte et de la croissance, dans la connaissance et dans la force. Les jeunes gens deviennent forts. La Parole de Dieu fait son œuvre en eux et leur donne la victoire sur le malin."
+     "texte": "Le petit enfant sait une chose : son père est là. Au début, Jésus enseigne cela sur la montagne. Votre Père vous voit. Demandez-lui le pain."
     },
     {
-     "texte": "Enfin vient l'étape de la maturité. Les pères sont entrés profondément dans la connaissance de l'Éternel et dans la communion avec lui."
+     "texte": "Le jeune homme se bat. Il tombe, il se relève. À cet âge, Jésus parle de démons qui résistent, et d'une veuve qui revient frapper chaque jour."
     },
     {
-     "texte": "Dans l'enseignement de Christ sur la prière, on voit aussi trois étapes semblables."
+     "texte": "Le père connaît quelqu'un depuis longtemps. Avec lui, on parle moins, et l'on se comprend mieux. Le dernier soir, Jésus dit à ses disciples : je vous appelle mes amis."
     },
     {
-     "texte": "Dans le sermon sur la montagne, nous avons la première étape. Tout son enseignement tient en un mot : Père. Priez votre Père. Votre Père voit, entend et sait, et il récompensera. Il fera bien plus que n'importe quel père sur la terre ! Soyez seulement comme des enfants, pleins de confiance."
-    },
-    {
-     "texte": "Plus tard vient une étape de transition, de combat et de victoire. Jésus dit : « Cette sorte de démon ne sort que par la prière et par le jeûne. » Il dit aussi : « Dieu ne fera-t-il pas justice à ses élus, qui crient à lui jour et nuit ? »"
-    },
-    {
-     "texte": "Puis, dans ses dernières paroles, nous trouvons une étape plus élevée. Les enfants sont devenus des hommes. Ils sont maintenant les amis du Maître."
-    },
-    {
-     "texte": "Jésus n'a plus de secret pour eux. Il leur dit : « Je vous ai fait connaître tout ce que j'ai appris de mon Père. » Et il répète : « tout ce que vous voudrez ». Par ces mots, il leur remet les clés du royaume."
-    },
-    {
-     "texte": "Le moment est venu de montrer la puissance de la prière faite en son nom."
+     "texte": "Où en es-tu ? Ne triche pas sur ton âge. On ne tire pas un enfant par les cheveux pour qu'il grandisse. Et même un grand-père a besoin, certains soirs, de dire simplement : « Papa »."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/famille-lecture.webp"
   },
   {
    "numero": "2",
-   "titre": "Le jour de l'effusion de l'Esprit",
+   "titre": "Jusqu'à présent",
    "references": [
-    "Jn 16:24",
-    "Ac 2:1-4"
+    "Actes 2:33"
    ],
    "blocs": [
     {
-     "texte": "Notre Sauveur marque très clairement la différence entre cette étape finale et les étapes qui préparent. Il le fait dans les paroles que nous méditons : « Jusqu'à présent vous n'avez rien demandé en mon nom. » Puis : « En ce jour, vous demanderez en mon nom. »"
+     "texte": "Prends les mots de Jésus, et pose-les côte à côte. « Jusqu'à présent, vous n'avez rien demandé en mon nom » (Jean 16:24). Et puis : « En ce jour, vous demanderez en mon nom » (Jean 16:26)."
     },
     {
-     "texte": "Nous savons ce que veut dire « ce jour-là ». C'est le jour où le Saint-Esprit a été répandu."
+     "texte": "Entre les deux, il y a trois choses. Il y a une croix. Il y a un tombeau ouvert. Il y a un matin de vent et de feu."
     },
     {
-     "texte": "Christ devait accomplir une grande œuvre sur la croix. Il devait montrer une grande puissance et une victoire complète par sa résurrection et son ascension."
+     "texte": "Pense à une maison neuve. Les murs sont montés, et les lampes sont accrochées au plafond. Tout est prêt, tout est payé. Mais il fait noir. Un matin, on relie la maison au courant, et l'on voit enfin les couleurs."
     },
     {
-     "texte": "Tout cela devait aboutir à un événement. La gloire de Dieu descendrait du ciel comme jamais auparavant, pour habiter dans les hommes."
+     "texte": "Jésus avait tout payé. À la Pentecôte, la maison s'est allumée."
     },
     {
-     "texte": "L'Esprit de Jésus glorifié devait venir. Il devait être la vie de ses disciples."
+     "verset": "Ac 2:33"
     },
     {
-     "texte": "Un signe de cette merveilleuse ère de l'Esprit devait être une puissance dans la prière encore inconnue. C'est la prière au nom de Jésus, qui demande et obtient tout ce qu'elle veut."
-    },
-    {
-     "texte": "Elle montre que l'Esprit est vraiment présent en nous."
+     "texte": "Pour Murray, l'un des signes de ce jour est une nouvelle manière de prier. Les disciples ne récitent plus de loin. Ils parlent comme des gens de la maison. Quelques jours plus tard, Pierre et Jean passent devant un infirme, et ils osent."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/calendrier.webp"
   },
   {
    "numero": "3",
-   "titre": "L'Esprit dans la vie de Dieu",
+   "titre": "Celui qui fait le lien",
    "references": [
-    "Jn 4:24",
-    "Hé 7:25"
+    "Jean 14:26"
    ],
    "blocs": [
     {
-     "texte": "Comment la venue du Saint-Esprit a-t-elle ouvert une ère nouvelle pour la prière ? Pour le comprendre, souviens-toi de trois choses. Qui est l'Esprit ? Quelle est son œuvre ? Que veut dire le fait qu'il n'a pas été donné avant que Jésus soit glorifié ?"
+     "texte": "Qui est le Saint-Esprit ? Il n'est pas un courant électrique, malgré mon exemple. Il est quelqu'un. On peut l'attrister. Il enseigne, il console, il conduit."
     },
     {
-     "texte": "C'est dans l'Esprit que Dieu existe, car Dieu est Esprit. C'est dans l'Esprit que le Fils a été engendré du Père. C'est dans la communion de l'Esprit que le Père et le Fils sont un."
+     "verset": "Jn 14:26"
     },
     {
-     "texte": "Le Père a le droit de donner au Fils, sans cesse et pour toujours. Le Fils a le droit et la joie de demander et de recevoir, sans cesse et pour toujours. C'est par l'Esprit que cette communion de vie et d'amour se maintient."
+     "texte": "Le Père aime le Fils depuis toujours. Le Fils demande, le Père donne, et l'Esprit est celui par qui cet amour circule. Murray a du mal à trouver des mots, et nous aussi. Mais retiens cette image : l'Esprit fait le lien."
     },
     {
-     "texte": "Il en a été ainsi de toute éternité. Il en est ainsi tout particulièrement maintenant. Le Fils est Médiateur, et il est toujours vivant pour intercéder."
+     "texte": "Jésus prie au ciel. Toi, tu es dans ta chambre, et ton toit fait du bruit sous la pluie. La distance paraît immense. L'Esprit est là-bas, et il est ici. Il prend ce qu'il y a dans le cœur de Jésus, et il le met dans le tien."
     },
     {
-     "texte": "Jésus a commencé une grande œuvre sur la terre. Il voulait réconcilier Dieu et l'homme dans son propre corps. Il la continue dans le ciel."
-    },
-    {
-     "texte": "Pour l'accomplir, il a pris sur lui le conflit entre la justice de Dieu et notre péché. Sur la croix, il a mis fin à cette lutte une fois pour toutes, dans son propre corps."
-    },
-    {
-     "texte": "Puis il est monté au ciel. De là-haut, il veut donner la délivrance à chaque membre de son corps. Il veut aussi montrer la victoire qu'il a obtenue."
-    },
-    {
-     "texte": "C'est pour cela qu'il est toujours vivant pour intercéder. Dans son intercession sans fin, il entre en communion vivante avec la prière sans fin de ses rachetés."
-    },
-    {
-     "texte": "Ou plutôt, son intercession sans fin paraît dans leurs prières. Elle leur donne une puissance qu'ils n'avaient jamais eue auparavant."
+     "texte": "Voilà pourquoi, certains jours, tu te lèves avec l'envie de prier pour quelqu'un à qui tu ne pensais plus. Suis cette envie. Et téléphone-lui."
     }
-   ]
+   ],
+   "image": "/assets/symboles/colombe-dans-le-ciel.webp"
   },
   {
    "numero": "4",
-   "titre": "L'Esprit de Jésus glorifié",
+   "titre": "Il connaît la poussière de nos chemins",
    "references": [
-    "Jn 7:39",
-    "Ac 2:33"
+    "Jean 7:39"
    ],
    "blocs": [
     {
-     "texte": "Et Jésus le fait par le Saint-Esprit. L'Esprit de Jésus glorifié n'était pas encore là. Il ne pouvait pas l'être avant que Jésus soit glorifié."
+     "texte": "Avant Jésus, l'Esprit de Dieu agissait déjà. Il donnait du courage à Gédéon, et des paroles aux prophètes. Mais Jean écrit une phrase étonnante :"
     },
     {
-     "texte": "Ce don du Père était quelque chose de vraiment nouveau. Il était très différent de ce que les saints de l'Ancien Testament avaient connu."
+     "verset": "Jn 7:39"
     },
     {
-     "texte": "Quand Christ est entré au-delà du voile, le sang a accompli une œuvre dans le ciel. Cette œuvre était vraie et nouvelle."
+     "texte": "Qu'est-ce qui a changé ? Murray répond : Jésus est rentré à la maison avec un corps d'homme."
     },
     {
-     "texte": "Notre nature humaine était rachetée. Elle avait part à la puissance de sa résurrection et à la gloire de son élévation. C'était très réel."
+     "texte": "Le Fils de Dieu a connu la fatigue de midi. Il a eu un ami qui l'a trahi. Il est mort. Et c'est cet homme-là, avec ses mains percées, que le Père a fait asseoir près de lui."
     },
     {
-     "texte": "Notre humanité, en Christ, était accueillie dans la vie du Dieu trois fois un. Cet événement a une portée qu'on ne peut pas imaginer."
-    },
-    {
-     "texte": "Le Saint-Esprit devait venir de l'humanité glorifiée de Christ. Il devait témoigner dans nos cœurs de ce que Christ avait accompli. Il n'était donc plus seulement ce qu'il avait été dans l'Ancien Testament."
-    },
-    {
-     "texte": "Il est vrai, à la lettre, que « l'Esprit n'était pas encore, parce que Jésus n'avait pas encore été glorifié ». Alors, pour la première fois, il vint comme l'Esprit de Jésus glorifié."
-    },
-    {
-     "texte": "Le Fils était Dieu de toute éternité. Il est entré dans une existence nouvelle comme homme. Puis il est retourné au ciel avec ce qu'il n'avait pas auparavant."
-    },
-    {
-     "texte": "De la même façon, le Fils a reçu du Père l'Esprit béni, à son ascension, dans son humanité glorifiée. L'Esprit est venu à nous avec une vie nouvelle, qu'il n'avait pas auparavant à nous donner."
-    },
-    {
-     "texte": "Sous l'Ancien Testament, on l'invoquait comme l'Esprit de Dieu. À la Pentecôte, il est descendu comme l'Esprit de Jésus glorifié. Il nous a apporté et donné le fruit complet et la puissance de la rédemption accomplie."
+     "texte": "L'Esprit vient maintenant de la part de Jésus. Il nous apporte tout ce que Jésus a gagné pour nous : le pardon, la vie nouvelle, la victoire sur la mort. Quand il prie en toi pour un enfant malade, il ne parle pas de loin. Jésus a tenu la main d'une petite fille de douze ans."
     }
-   ]
+   ],
+   "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
   },
   {
    "numero": "5",
-   "titre": "Entraînés dans le grand courant de ses prières",
+   "titre": "Des soupirs",
    "references": [
-    "Rm 8:26-27",
-    "Rm 8:34"
+    "Romains 8:26"
    ],
    "blocs": [
     {
-     "texte": "L'intercession de Christ maintient l'efficacité de sa rédemption. Elle l'applique sans cesse à nous."
+     "texte": "Il y a dans la Bible un verset pour les jours sans mots."
     },
     {
-     "texte": "Et l'Esprit descend de Christ jusqu'à nous. C'est par lui que nous sommes entraînés dans le grand courant de ses prières, qui montent toujours."
+     "verset": "Rm 8:26"
     },
     {
-     "texte": "L'Esprit prie pour nous sans paroles. Parfois, au fond du cœur, même nos pensées n'ont pas de forme. Là, l'Esprit nous emporte dans le merveilleux courant de la vie du Dieu trois fois un."
+     "texte": "Une maman tient son bébé qui pleure. Il ne sait pas dire où il a mal. Il n'a que des petits cris. Elle comprend. Elle vérifie la couche, le front, le ventre."
     },
     {
-     "texte": "Par l'Esprit, les prières de Christ deviennent les nôtres, et les nôtres deviennent les siennes. Nous demandons ce que nous voulons, et cela nous est donné."
+     "texte": "Devant Dieu, nous sommes souvent ce bébé. Nous avons seulement un soupir. Mais l'Esprit prend ce soupir, il le traduit, et le Père comprend."
     },
     {
-     "texte": "Alors nous comprenons par expérience : « Jusqu'à présent vous n'avez rien demandé en mon nom. En ce jour, vous demanderez en mon nom. »"
+     "texte": "Murray parle d'un grand fleuve. La prière de Jésus monte vers le Père sans s'arrêter. Notre petite prière est une goutte au bord du chemin. L'Esprit la porte jusqu'au fleuve."
+    },
+    {
+     "texte": "Alors, un soir de deuil, ne te force pas. Assieds-toi. Dis « Père », et tais-toi si tu veux. Tu as prié."
     }
-   ]
+   ],
+   "image": "/assets/personnages/femme-voilee-regard-ciel.webp"
   },
   {
    "numero": "6",
-   "titre": "Ce dont nous avons besoin : être remplis de cet Esprit",
+   "titre": "La maison entière",
    "references": [
-    "Jn 14:16-23",
-    "Ép 6:18"
+    "Galates 5:22-23"
    ],
    "blocs": [
     {
-     "texte": "Frère, sœur, écoute bien. Pour prier au nom de Christ, nous avons besoin d'une chose. Nous voulons demander pour recevoir, afin que notre joie soit parfaite. Il nous faut le baptême de ce Saint-Esprit, c'est-à-dire être remplis de lui."
+     "texte": "De quoi avons-nous besoin ? D'être remplis de l'Esprit, répond Murray. Paul l'avait écrit aux chrétiens d'Éphèse : « soyez, au contraire, remplis de l'Esprit » (Éphésiens 5:18)."
     },
     {
-     "texte": "C'est plus que l'Esprit de Dieu sous l'Ancien Testament. C'est plus que l'Esprit de conversion et de nouvelle naissance, que les disciples avaient avant la Pentecôte. C'est plus que l'Esprit avec une certaine mesure d'influence et d'action."
+     "texte": "Tous ceux qui sont à Jésus ont déjà l'Esprit (Romains 8:9). Personne ne doit te dire le contraire. Mais je peux recevoir un ami chez moi, et lui laisser seulement le couloir. Il est vraiment entré. Il n'est pas encore à l'aise."
     },
     {
-     "texte": "C'est le Saint-Esprit, l'Esprit de Jésus glorifié, dans la puissance de son élévation. Il vient sur nous comme l'Esprit de Jésus qui habite en nous. Il nous révèle au-dedans le Fils et le Père."
+     "texte": "Être rempli, c'est lui ouvrir la chambre, le bureau, et le placard que je ferme à clé. C'est moins une question de bruit qu'une question de portes."
     },
     {
-     "texte": "Cet Esprit ne doit pas être seulement l'Esprit de nos heures de prière. Il doit être l'Esprit de toute notre vie et de toute notre marche."
+     "verset": "Ga 5:22-23"
     },
     {
-     "texte": "Il glorifie Jésus en nous. Il nous montre la perfection de son œuvre. Il nous rend entièrement un avec lui et semblables à lui."
-    },
-    {
-     "texte": "Alors nous pouvons prier en son nom, parce que nous sommes vraiment un avec lui. Nous avons alors cet accès direct auprès du Père. Jésus en parle ainsi : « Je ne vous dis pas que je prierai le Père pour vous. »"
-    },
-    {
-     "texte": "Oh ! nous devons comprendre et croire une chose. Être remplis de cet Esprit, l'Esprit du Glorifié, est l'unique besoin du peuple croyant de Dieu."
-    },
-    {
-     "texte": "Alors nous saurons ce que veut dire « faire en tout temps par l'Esprit toutes sortes de prières et de supplications ». Nous saurons aussi ce que veut dire « prier par le Saint-Esprit et se maintenir dans l'amour de Dieu »."
-    },
-    {
-     "texte": "« En ce jour, vous demanderez en mon nom. »"
+     "texte": "Voilà à quoi l'on reconnaît qu'il est chez lui. On peut trembler, pleurer ou chanter très fort. Le lendemain, à table, ta famille verra s'il y a plus de patience."
     }
-   ]
+   ],
+   "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
   },
   {
    "numero": "7",
-   "titre": "Vivre dans l'Esprit pour prier dans l'Esprit",
+   "titre": "La vie, puis la prière",
    "references": [
-    "Ga 5:25",
-    "Jn 15:7"
+    "Galates 5:25"
    ],
    "blocs": [
     {
-     "texte": "Une fois de plus, la leçon revient. La valeur de notre prière dépend de ce que nous sommes et de ce qu'est notre vie."
+     "texte": "« Nos vies, nos vies ! » s'écrie Murray. Il ne se contente pas de parler de nos heures de prière."
     },
     {
-     "texte": "Vivre au nom de Christ est le secret de la prière au nom de Christ. Vivre dans l'Esprit nous rend capables de prier dans l'Esprit."
+     "verset": "Ga 5:25"
     },
     {
-     "texte": "Demeurer en Christ nous donne le droit et la puissance de demander ce que nous voulons. La mesure de cette communion est la mesure exacte de la puissance dans la prière."
+     "texte": "On ne peut pas insulter son frère à dix-huit heures, et se sentir léger à genoux à dix-huit heures cinq. Ce n'est pas que Dieu boude. C'est moi qui ai fermé une porte."
     },
     {
-     "texte": "C'est l'Esprit qui habite en nous qui prie. Il ne prie pas toujours avec des mots et des pensées. Il prie par un souffle et par une vie plus profonds que la parole."
+     "texte": "Prends l'exemple d'un musicien. Le soir du concert, il joue bien. Ce n'est pas grâce au beau costume. C'est grâce aux mardis après-midi où personne n'écoutait. La prière du soir vient, elle aussi, des mardis après-midi."
     },
     {
-     "texte": "Autant il y a de l'Esprit de Christ en nous, autant il y a de vraie prière."
-    },
-    {
-     "texte": "Nos vies, nos vies ! Oh ! que nos vies soient pleines de Christ et pleines de son Esprit. Alors les promesses merveilleuses, sans limites, faites à notre prière ne nous paraîtront plus étranges."
-    },
-    {
-     "texte": "Jésus dit : « Jusqu'à présent vous n'avez rien demandé en mon nom. Demandez, et vous recevrez, afin que votre joie soit parfaite. En ce jour, vous demanderez en mon nom. En vérité, en vérité, je vous le dis, ce que vous demanderez au Père en mon nom, il vous le donnera. »"
+     "texte": "Cette semaine, avant de répondre à quelqu'un qui t'énerve, respire, et dis tout bas : « Esprit de Dieu, aide-moi. » Ce n'est pas long. C'est déjà vivre avec lui."
     }
-   ]
+   ],
+   "image": "/assets/paysages/riviere.webp"
   },
   {
    "numero": "8",
    "titre": "Prière",
-   "references": [
-    "Jud 1:20-21"
-   ],
+   "references": [],
    "blocs": [
     {
-     "texte": "« Seigneur, enseigne-nous à prier. »"
+     "texte": "Seigneur, apprends-nous à prier."
     },
     {
-     "texte": "Ô mon Dieu ! Avec une sainte crainte, je m'incline devant toi, le Trois en Un. J'ai vu de nouveau que le mystère de la prière est le mystère de la sainte Trinité."
+     "texte": "Père, tu écoutes toujours. Jésus, tu parles pour moi. Saint-Esprit, tu pries en moi. Je n'étais donc jamais seul, même la nuit où je n'ai rien pu dire."
     },
     {
-     "texte": "J'adore le Père, qui écoute toujours. J'adore le Fils, qui est toujours vivant pour intercéder. J'adore le Saint-Esprit, qui vient du Père et du Fils. Il nous élève dans la communion de cette demande et de cette réception, bénies pour toujours et sans fin."
+     "texte": "Je t'ouvre la maison. Voici aussi la clé du placard."
     },
     {
-     "texte": "Mon Dieu, je m'incline dans l'adoration. Ta bonté infinie descend jusqu'à nous. Par le Saint-Esprit, elle nous prend, nous et nos prières, dans la vie divine et dans sa communion d'amour."
+     "texte": "Quand j'ai des mots, conduis mes mots. Quand je n'en ai plus, prends mes soupirs."
     },
     {
-     "texte": "Ô mon Seigneur Jésus béni, apprends-moi à comprendre ta leçon. L'Esprit qui habite en nous coule de toi et nous unit à toi. C'est lui, l'Esprit de prière."
+     "texte": "Apprends-moi à rester un moment en silence, sans regarder l'heure."
     },
     {
-     "texte": "Apprends-moi à me donner à lui, comme un vase vide et entièrement consacré, pour qu'il soit ma vie. Apprends-moi à l'honorer et à me confier en lui comme en une personne vivante, pour qu'il conduise ma vie et ma prière."
-    },
-    {
-     "texte": "Apprends-moi surtout, dans la prière, à attendre dans un saint silence. Que je lui laisse la place de souffler en moi son intercession, qu'aucune parole ne peut dire."
-    },
-    {
-     "texte": "Apprends-moi aussi qu'il est possible de prier sans cesse et sans me lasser, par lui. Il me fait participer à ton intercession sans fin et sans défaillance. Par elle, toi le Fils, tu te présentes devant le Père."
-    },
-    {
-     "texte": "Oui, Seigneur, accomplis en moi ta promesse : « En ce jour, vous demanderez en mon nom. En vérité, en vérité, je vous le dis, ce que vous demanderez au Père en mon nom, il vous le donnera. » Amen."
+     "texte": "Et mets dans mon cœur les gens que tu portes dans le tien. Amen."
     }
-   ]
+   ],
+   "image": "/assets/priere/femme-en-priere.webp"
   },
   {
    "numero": "9",
-   "titre": "Note : la prière, respiration de l'âme",
+   "titre": "Respire",
    "references": [
-    "Gn 2:7",
-    "Jn 20:22"
+    "Genèse 2:7"
    ],
    "blocs": [
     {
-     "texte": "On compare souvent la prière à la respiration. Si tu vas jusqu'au bout de cette comparaison, tu vois quelle place merveilleuse le Saint-Esprit y occupe."
+     "texte": "Au commencement, Dieu forme l'homme avec de la terre. Le corps est là, parfait et immobile. Puis Dieu souffle, et l'homme ouvre les yeux."
     },
     {
-     "texte": "À chaque respiration, nous rejetons l'air usé, qui nous ferait bientôt mourir. Puis nous aspirons de nouveau l'air frais, à qui nous devons la vie."
+     "verset": "Gn 2:7"
     },
     {
-     "texte": "Dans la prière, c'est pareil. Nous rejetons hors de nous nos péchés, par la confession. Nous rejetons aussi les besoins et les désirs de notre cœur, par la prière."
+     "texte": "Le soir de Pâques, dans une pièce fermée à clé, Jésus souffle sur ses amis qui ont peur, et il leur dit : « Recevez le Saint-Esprit » (Jean 20:22)."
     },
     {
-     "texte": "Puis, en reprenant notre souffle, nous aspirons l'air frais des promesses, de l'amour et de la vie de Dieu en Christ. Nous le faisons par le Saint-Esprit, qui est le souffle de notre vie."
+     "texte": "Murray termine avec cette image. Prier, c'est comme respirer. On souffle l'air usé : je confie à Dieu ma faute, ma peur, ma fatigue. Puis on prend l'air neuf : je reçois son pardon, sa promesse, son amour."
     },
     {
-     "texte": "Il l'est parce qu'il est le souffle de Dieu. Le Père le souffle en nous, pour s'unir à notre vie."
+     "texte": "Personne ne respire une fois le dimanche pour toute la semaine. On ne se félicite pas non plus d'avoir respiré. On le fait, parce que l'on est vivant."
     },
     {
-     "texte": "Puis, après chaque expiration vient l'inspiration. Ainsi Dieu reprend son souffle. L'Esprit retourne à lui, chargé des désirs et des besoins de nos cœurs."
+     "texte": "Essaie maintenant, là où tu es. Souffle doucement : « Père, je te donne ceci. » Prends l'air : « Merci, tu es là. » Encore une fois."
     },
     {
-     "texte": "Ainsi, le Saint-Esprit est le souffle de la vie de Dieu. Il est aussi le souffle de la vie nouvelle en nous."
-    },
-    {
-     "texte": "Quand Dieu le souffle, nous le recevons en réponse à la prière. Quand nous le soufflons en retour, il monte vers Dieu, chargé de nos supplications."
-    },
-    {
-     "texte": "L'Esprit est l'Esprit de Dieu. En lui, le Père et le Fils sont un. Par lui, l'intercession du Fils parvient au Père. Pour nous, il est donc l'Esprit de prière."
-    },
-    {
-     "texte": "La vraie prière est l'expérience vivante de la vérité de la sainte Trinité. Le souffle de l'Esprit, l'intercession du Fils et la volonté du Père deviennent un seul en nous."
+     "texte": "Le vent de ce matin-là n'est pas retombé."
     }
-   ]
+   ],
+   "image": "/assets/paysages/lever-soleil-collines.webp"
   }
  ],
  "sujets": [
@@ -349,5 +273,6 @@
  "date_ajout": "2026-11-17",
  "relu": false,
  "source": "Andrew Murray, « With Christ in the School of Prayer » (1885), vingt-cinquième leçon. Texte anglais du domaine public (Christian Classics Ethereal Library).",
- "traduction": "Traduction française intégrale réalisée pour Yeshaya (avec l'aide d'une IA), à relire. Les citations bibliques sont données dans la version Louis Segond 1910."
+ "traduction": "Enseignement d'Andrew Murray raconté en français simple et raccourci par Yeshaya, avec l'aide d'une IA, à relire. Ce ne sont pas ses mots exacts. Les versets viennent de la Bible Louis Segond 1910.",
+ "adapte": true
 }

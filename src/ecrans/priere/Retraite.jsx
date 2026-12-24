@@ -65,7 +65,7 @@ export function Retraite() {
         <Ligne lien={'grandir/enseignement/' + R.enseignement} image="f-enseignements" titre="Un murmure après le feu" texte="L'enseignement complet · 26 min · avec quiz" />
         <Ligne lien="priere/retraite/exemples" image="f-exemples" titre="Ils se sont retirés" texte="Jésus, Moïse, Élie, Paul" />
         <Ligne lien="priere/retraite/pieges" image="f-pieges" titre="Les pièges et les fruits" texte="Ce qui abîme une retraite, ce qu'elle produit" />
-        <Ligne lien="grandir/enseignement/classique-murray-3-seul-avec-dieu" image="f-lecon" titre="Rencontre ton Père dans le secret" texte="Une leçon d'Andrew Murray · 15 min" />
+        <Ligne lien="grandir/enseignement/classique-murray-3-seul-avec-dieu" image="f-lecon" titre="Ferme la porte, quelqu'un t'attend" texte="Une leçon d'Andrew Murray · 15 min" />
         <Ligne lien="grandir/enseignement/jeune-2-consecration" image="f-jeune" titre="Retraite et jeûne" texte="Le jeûne de consécration" />
       </section>
     </div>);

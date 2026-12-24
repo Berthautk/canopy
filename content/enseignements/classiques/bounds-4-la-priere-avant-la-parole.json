@@ -1,114 +1,97 @@
 {
  "id": "classique-bounds-4-la-priere-avant-la-parole",
- "titre": "Prie d'abord, parle ensuite",
- "resume": "Ceux qui sont puissants devant Dieu en secret sont puissants devant les hommes en public.",
+ "titre": "Le train qui ne partait pas",
+ "resume": "Tout est prêt dans la gare, et rien ne bouge. On a oublié d'allumer le feu. Pourquoi prier avant de parler.",
  "decision": "Je prie d'abord, et je parle ensuite.",
  "image": "/assets/eglise/pasteur-predication.webp",
  "verset_de_base": "Mc 1:35",
- "lecture_minutes": 5,
+ "lecture_minutes": 7,
  "titre_original": "Power Through Prayer, chapitre V",
- "introduction": "Veux-tu que ta parole ait de la force ? Elle doit d'abord naître dans la prière. E. M. Bounds, pasteur et homme de prière, a écrit « Power Through Prayer ». Voici son cinquième chapitre. Nous verrons d'abord comment la prière doit remplir toute ta vie. Ensuite, ce qu'est la vraie prière. Enfin, le mal de la prière trop courte.",
+ "introduction": "La gare est pleine. La locomotive est superbe, noire et brillante. Les roues sont graissées. Le chef de gare a sifflé. Les voyageurs sont assis, avec leurs paniers sur les genoux.\n\nRien ne bouge.\n\nOn a tout préparé. On a seulement oublié d'allumer le feu.\n\nEdward Bounds vivait au temps des trains à vapeur, et il a pris cette image. Pour lui, voilà un beau discours sur Dieu quand personne n'a prié. Tout y est, sauf la vapeur.\n\nJésus, lui, n'a jamais mis les choses dans cet ordre-là. « Vers le matin, pendant qu'il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria » (Marc 1:35). La veille, il avait guéri toute une ville. Et la journée suivante allait être longue.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Une force qui remplit tout",
+   "titre": "Allumer le feu",
    "references": [
-    "Luc 6:12",
-    "Marc 1:35"
+    "Luc 6:12-13"
    ],
    "blocs": [
     {
-     "texte": "Dans la vie du serviteur de Dieu, la prière doit être une force visible. Elle donne sa couleur à tout. Elle n'est pas un simple vernis."
+     "texte": "Regarde ce qui se passe après cette prière. Pierre le cherche et le trouve : tout le monde t'attend ! Dans cette ville, le succès était garanti. Jésus répond : « Allons ailleurs, dans les bourgades voisines » (Marc 1:38). Il a reçu sa route dans le noir, avant l'aube."
     },
     {
-     "texte": "Jésus a passé la nuit entière à prier. Au matin, bien avant le jour, il s'est levé. Il est allé dans un lieu désert, et là il a prié."
+     "verset": "Lc 6:12-13"
     },
     {
-     "verset": "Mc 1:35"
+     "texte": "Une nuit de prière, puis il choisit les douze. La prière n'est pas la cerise sur sa journée. Elle est le feu dessous."
     },
     {
-     "texte": "Ton lieu d'étude doit devenir un lieu de prière. Qu'il soit comme Béthel, un autel et une échelle. Alors chaque pensée monte au ciel avant de descendre vers les hommes. Chaque partie du message porte le parfum du ciel."
+     "texte": "Bounds le dit autrement. Avant de tourner les gens vers Dieu, demande à Dieu de se tourner vers les gens. Un chemin ouvert vers le ciel ouvre souvent un chemin vers les cœurs."
     },
     {
-     "texte": "Une locomotive ne bouge pas tant que le feu n'est pas allumé. De même, un sermon reste sans effet tant que la prière n'a pas fait monter la vapeur. Ses belles idées ne valent rien sans la force de la prière."
-    },
-    {
-     "texte": "Par la prière, tu mets Dieu dans ton message. Tu dois d'abord tourner Dieu vers le peuple. Ensuite, tu pourras tourner le peuple vers Dieu."
-    },
-    {
-     "texte": "Tu dois avoir libre accès auprès de Dieu avant d'avoir accès aux gens. Un chemin ouvert vers Dieu est la meilleure garantie d'un chemin ouvert vers les cœurs."
+     "texte": "Fais-en l'expérience avec la chose la plus banale de ta semaine. Avant ta réunion de travail, avant la visite chez le médecin, avant d'aider aux devoirs, arrête-toi dans le couloir. Allume. Puis entre."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/lanterne.webp"
   },
   {
    "numero": "2",
-   "titre": "La vraie prière",
-   "references": [],
+   "titre": "Une prière qui aime",
+   "references": [
+    "Romains 10:1"
+   ],
    "blocs": [
     {
-     "texte": "Il faut le redire : une prière faite par habitude est morte. Une prière de métier n'a rien à voir avec ce que Bounds défend."
+     "texte": "Toutes les flammes ne chauffent pas. On peint très bien le feu sur une affiche."
     },
     {
-     "texte": "La vraie prière vient d'une union vivante avec Christ et de la plénitude du Saint-Esprit. Elle naît d'une tendre compassion pour les âmes. Elle naît d'un zèle ardent pour la gloire de Dieu."
+     "texte": "La vraie prière, dit Bounds, vient de trois choses. Je suis attaché à Jésus. J'aime les gens dont je parle. Et je sais que je n'y arriverai pas tout seul."
     },
     {
-     "texte": "Elle vient aussi de la conviction que ton service est difficile. Tu sais que tu as besoin du secours puissant de Dieu. Voilà la seule vraie prière."
+     "verset": "Rm 10:1"
     },
     {
-     "texte": "La prédication portée par cette prière sème la vie éternelle dans les cœurs. Elle prépare les gens pour le ciel."
+     "texte": "Paul ne dit pas : « Je dois prier pour eux. » Il parle du vœu de son cœur. Ils sont dans sa gorge."
     },
     {
-     "texte": "Il existe des prédications agréables et savantes, avec peu de prière. Elles font un peu de bien. Mais la parole qui atteint le but de Dieu naît de la prière."
+     "texte": "Une prière de ce genre accompagne une parole avant, pendant et après. Tu pries avant de parler à ton fils. Tu pries pendant, tout bas, quand il lève les yeux au ciel. Et tu pries après, le soir, quand tu penses que tu as tout raté. La graine est encore là. Arrose-la."
     },
     {
-     "texte": "Elle naît dans la prière dès le choix du texte. Elle est dite avec l'énergie de la prière. Puis les prières du prédicateur la gardent vivante dans le cœur des auditeurs, longtemps après."
-    },
-    {
-     "texte": "Nous trouvons bien des excuses à la pauvreté de nos messages. Mais le vrai secret est le manque de prière ardente. Nous n'obtenons pas la présence de Dieu dans la puissance de l'Esprit."
-    },
-    {
-     "texte": "Beaucoup savent faire de beaux sermons. Mais leurs effets ne durent pas. Ils ne comptent pas dans le combat entre Dieu et Satan. La prière ne les a pas rendus victorieux."
-    },
-    {
-     "texte": "Ceux qui obtiennent de grands résultats ont d'abord vaincu auprès de Dieu. Ceux qui sont les plus puissants avec Dieu dans le secret sont les plus puissants avec les hommes en public."
+     "texte": "Bounds est dur avec les beaux discours qui ne changent rien. Mais je pense aussi à cette vieille femme qui ne parle pas en public. Personne ne sait que, certains dimanches, si tout le monde a été touché, c'est parce qu'elle avait allumé le feu."
     }
-   ]
+   ],
+   "image": "/assets/priere/priere-pour-un-malade.webp"
   },
   {
    "numero": "3",
-   "titre": "Peu de prière",
+   "titre": "Le feu de deux minutes",
    "references": [
     "1 Corinthiens 13:1"
    ],
    "blocs": [
     {
-     "texte": "Les serviteurs de Dieu sont des hommes comme les autres. Prier est un travail spirituel. Notre nature n'aime pas ce travail difficile."
+     "texte": "Pourquoi priait-on si peu, au temps de Bounds ? Pour les mêmes raisons qu'aujourd'hui. Prier est un travail, et notre corps cherche le vent favorable. Prier nous montre aussi que nous sommes pauvres. Ce n'est jamais très agréable."
     },
     {
-     "texte": "Elle voudrait aller au ciel avec un vent favorable, sur une mer calme. Or la prière humilie. Elle abaisse l'orgueil et l'intelligence. Elle nous montre notre faillite spirituelle. C'est dur à supporter. Il est plus facile de ne pas prier."
-    },
-    {
-     "texte": "Nous arrivons à un grand mal de notre temps : peu de prière. Peut-être est-ce pire que pas de prière du tout. Peu de prière rassure la conscience. Mais c'est une comédie et une illusion."
-    },
-    {
-     "texte": "On voit le peu de valeur que nous donnons à la prière par le temps que nous lui consacrons. Souvent, le serviteur de Dieu prie seulement au bord de son lit, avant de dormir. Il ajoute quelques mots pressés le matin."
-    },
-    {
-     "texte": "Comparons cela aux saints de la Bible. Ils ont donné à la prière beaucoup de temps et d'énergie. Notre prière paraît bien petite à côté de la leur."
-    },
-    {
-     "texte": "Dieu confie les clés de son royaume à ceux qui font de la prière leur travail principal. Par eux, il fait ses merveilles. Une grande prière est le signe des grands serviteurs de Dieu."
-    },
-    {
-     "texte": "Dieu t'a donné la mission de prier autant que de parler. Si tu ne fais pas bien les deux, ta mission reste incomplète."
-    },
-    {
-     "texte": "Tu peux parler avec toute l'éloquence des hommes et des anges. Mais sans prière faite avec foi, ta parole n'est qu'un bruit. C'est un airain qui résonne, ou une cymbale qui retentit."
+     "texte": "Alors, on trouve un arrangement. Quelques mots au bord du lit, les yeux déjà fermés. Quelques mots en courant, le matin. Bounds ose dire que peu de prière est parfois pire que pas du tout. La conscience est rassurée, et l'on ne sent plus le froid."
     },
     {
      "verset": "1 Co 13:1"
+    },
+    {
+     "texte": "Je ne suis pas sûr de le suivre jusqu'au bout. Une petite prière vraie vaut beaucoup. Pierre, qui coulait dans le lac, a prié en trois mots : « Seigneur, sauve-moi ! » (Matthieu 14:30) Et Jésus l'a pris par la main. Si tu n'as que deux minutes, donne-les. Personne ne te les reprochera."
+    },
+    {
+     "texte": "Mais Bounds pose une bonne question. Est-ce que deux minutes sont tout ce que j'ai ? Ou tout ce que je donne ? Regarde le temps d'écran sur ton téléphone. Prends-en le dixième."
+    },
+    {
+     "texte": "Un feu demande du temps. On souffle doucement sur les braises. On ajoute un petit bois, puis un plus gros. Au bout d'un moment, l'eau frémit."
+    },
+    {
+     "texte": "Et sur le quai, sans que personne n'ait poussé, le train commence à avancer."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/meditation-face-a-la-croix.webp"
   }
  ],
  "sujets": [
@@ -133,9 +116,10 @@
  "date_ajout": "2026-11-14",
  "relu": false,
  "source": "E. M. Bounds, « Power Through Prayer » (vers 1907). Texte anglais du domaine public (Project Gutenberg n° 65115).",
- "traduction": "Traduction française intégrale réalisée pour Yeshaya (avec l'aide d'une IA), à relire. Les citations bibliques sont données dans la version Louis Segond.",
+ "traduction": "Enseignement d'E. M. Bounds raconté en français simple et raccourci par Yeshaya, avec l'aide d'une IA, à relire. Ce ne sont pas ses mots exacts. Les versets viennent de la Bible Louis Segond 1910.",
  "prieres_liees": [
   "theme:priere-prier-sans-cesse",
   "veille:aube"
- ]
+ ],
+ "adapte": true
 }
