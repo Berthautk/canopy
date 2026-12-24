@@ -1128,7 +1128,7 @@
    "id": "maturite-5",
    "nom": "Maturité 5",
    "sous_titre": "L'islam de A à Z",
-   "description": "Comprendre l'islam à partir de ses propres livres, pour perdre la peur, être fier de sa foi et aider les musulmans à découvrir la vérité. Quinze leçons, à suivre dans l'ordre, jusqu'à présenter Jésus à un musulman et marcher avec lui.",
+   "description": "Comprendre l'islam à partir de ses propres livres, pour perdre la peur, être fier de sa foi et aider les musulmans à découvrir la vérité. Vingt leçons, à suivre dans l'ordre, jusqu'à présenter Jésus à un musulman et marcher avec lui.",
    "parcours": [],
    "enseignements": [
     "islam-01-introduction",
@@ -1140,6 +1140,11 @@
     "islam-07-guerre-loi-apostasie",
     "islam-08-allah",
     "islam-09-jesus-et-la-croix",
+    "islam-16-abraham-et-jesus-musulmans",
+    "islam-17-jesus-est-il-dieu",
+    "islam-18-un-seul-dieu-trinite",
+    "islam-19-dieu-a-t-il-un-fils",
+    "islam-20-objections-frequentes",
     "islam-10-les-cinq-piliers",
     "islam-11-les-femmes-et-la-famille",
     "islam-12-marabouts-et-amulettes",
@@ -1182,8 +1187,8 @@
      ]
     },
     {
-     "titre": "Partie 2 · La conquête, la foi et la vie",
-     "description": "Comment l'islam avance, pourquoi il est si dur d'en sortir, et ce que croient et vivent les musulmans.",
+     "titre": "Partie 2 · La conquête et la foi",
+     "description": "Comment l'islam avance, pourquoi il est si dur d'en sortir, et ce que les musulmans croient d'Allah et de la croix.",
      "plan": [
       {
        "titre": "L'épée, la dot et le berceau",
@@ -1200,7 +1205,52 @@
       {
        "titre": "Un autre à sa place",
        "id": "islam-09-jesus-et-la-croix"
+      }
+     ],
+     "enseignements": [
+      "islam-02-comment-islam-s-est-repandu",
+      "islam-07-guerre-loi-apostasie",
+      "islam-08-allah",
+      "islam-09-jesus-et-la-croix"
+     ]
+    },
+    {
+     "titre": "Partie 3 · Qui est Jésus ?",
+     "description": "Abraham, la divinité de Jésus, la Trinité, le Fils de Dieu, et les objections que l'on entend le plus souvent.",
+     "plan": [
+      {
+       "titre": "Compte les étoiles",
+       "id": "islam-16-abraham-et-jesus-musulmans"
       },
+      {
+       "titre": "Pour laquelle me lapidez-vous ?",
+       "id": "islam-17-jesus-est-il-dieu"
+      },
+      {
+       "titre": "Un seul nom sur la montagne",
+       "id": "islam-18-un-seul-dieu-trinite"
+      },
+      {
+       "titre": "La question de Marie",
+       "id": "islam-19-dieu-a-t-il-un-fils"
+      },
+      {
+       "titre": "Que veut dire ce discoureur ?",
+       "id": "islam-20-objections-frequentes"
+      }
+     ],
+     "enseignements": [
+      "islam-16-abraham-et-jesus-musulmans",
+      "islam-17-jesus-est-il-dieu",
+      "islam-18-un-seul-dieu-trinite",
+      "islam-19-dieu-a-t-il-un-fils",
+      "islam-20-objections-frequentes"
+     ]
+    },
+    {
+     "titre": "Partie 4 · La vie d'un musulman",
+     "description": "Les cinq piliers, les femmes et la famille, les marabouts et les amulettes.",
+     "plan": [
       {
        "titre": "L'eau qui ne lave pas",
        "id": "islam-10-les-cinq-piliers"
@@ -1215,17 +1265,13 @@
       }
      ],
      "enseignements": [
-      "islam-02-comment-islam-s-est-repandu",
-      "islam-07-guerre-loi-apostasie",
-      "islam-08-allah",
-      "islam-09-jesus-et-la-croix",
       "islam-10-les-cinq-piliers",
       "islam-11-les-femmes-et-la-famille",
       "islam-12-marabouts-et-amulettes"
      ]
     },
     {
-     "titre": "Partie 3 · Conduire un musulman à Jésus",
+     "titre": "Partie 5 · Conduire un musulman à Jésus",
      "description": "Répondre à ses questions, lui présenter l'Évangile, et marcher avec lui quand il dit oui.",
      "plan": [
       {
