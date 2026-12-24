@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Le roi de Ninive se lève de son trône, ôte son manteau, met un sac et s'assied dans la cendre. Quatre gestes pour revenir à Dieu, et se relever.",
  "decision": "Je nomme ma faute devant Dieu. Je reçois son pardon, et je fais cette semaine un premier pas pour réparer.",
- "image": "/assets/vie-chretienne/priere-au-pied-de-la-croix.webp",
+ "image": "/assets/personnages/roi-biblique.webp",
  "verset_de_base": "Jl 2:12-13",
- "lecture_minutes": 26,
+ "lecture_minutes": 22,
  "objectifs": [
   "Comprendre la différence entre regretter et revenir.",
   "Suivre les quatre gestes du roi de Ninive.",
   "Prier pour ta famille et ton pays en disant « nous ».",
   "Te relever, sans continuer à te punir."
  ],
- "introduction": "Un étranger marche dans Ninive. Il crie une seule phrase : « Encore quarante jours, et Ninive est détruite ! » (Jonas 3:4)\n\nLa nouvelle monte jusqu'au palais. Le roi pourrait appeler ses soldats. Il pourrait faire jeter cet homme dehors. Que fait-il ?\n\n« Il se leva de son trône, ôta son manteau, se couvrit d'un sac, et s'assit sur la cendre » (Jonas 3:6).\n\nQuatre gestes. Il se lève de son trône. Il enlève son manteau de roi. Il met un sac, un tissu rude que portent les gens en deuil. Et il s'assied dans la cendre.\n\nL'homme le plus puissant de la ville est assis par terre. Et c'est là, dans la cendre, que l'histoire de Ninive recommence.\n\nIl y a des choses que l'on ne règle ni avec un cri, ni avec de l'argent, ni en accusant un sorcier. Il faut descendre. Ce jeûne est le jeûne du retour. Il ne sert pas à payer nos fautes, car Jésus l'a déjà fait. Il nous aide à cesser de les cacher.",
+ "introduction": "Un étranger marche dans Ninive. Il crie une seule phrase : « Encore quarante jours, et Ninive est détruite ! » (Jonas 3:4)\n\nLa nouvelle monte jusqu'au palais. Le roi pourrait appeler ses soldats. Il pourrait faire jeter cet homme dehors. Que fait-il ?\n\n« Il se leva de son trône, ôta son manteau, se couvrit d'un sac, et s'assit sur la cendre » (Jonas 3:6).\n\nQuatre gestes. Il se lève de son trône. Il enlève son manteau de roi. Il met un sac, un tissu rude que portent les gens en deuil. Et il s'assied dans la cendre.\n\nL'homme le plus puissant de la ville est assis par terre. Et c'est là, dans la cendre, que l'histoire de Ninive recommence.\n\nIl y a des choses que l'on ne règle ni avec un cri, ni avec de l'argent, ni en accusant un sorcier. Il faut descendre. Ce jeûne est le jeûne du retour. Il ne sert pas à payer nos fautes, car Jésus l'a déjà fait. Il nous aide à cesser de les cacher.\n\nNous verrons d'abord ce que revenir veut dire. Puis nous suivrons des hommes qui sont descendus : un roi étranger, David, Manassé, Josias, Esdras. Enfin, Dieu lui-même nous donnera des mots pour rentrer.",
  "sections": [
   {
    "numero": "1",
@@ -65,6 +65,9 @@
     },
     {
      "texte": "N'écris pas « je suis un pécheur » en haut de ta feuille. C'est trop facile. Écris le nom de la chose. J'ai menti à Paul. J'ai pris de l'argent dans la caisse. Je regarde des images que je cache. Ce que l'on n'ose pas nommer garde la clé de la maison."
+    },
+    {
+     "texte": "Tu as écrit le nom de la chose. Et maintenant ? Retournons au palais de Ninive, et suivons le roi."
     }
    ],
    "image": "/assets/priere/priere-avec-larmes.webp"
@@ -103,6 +106,9 @@
     },
     {
      "texte": "Même Achab l'a fait. C'était l'un des pires rois d'Israël. Il a jeûné, vêtu d'un sac, et Dieu a dit à Élie : « As-tu vu comment Achab s'est humilié devant moi ? » (1 Rois 21:29) Dieu avait remarqué. Il remarque toujours celui qui descend."
+    },
+    {
+     "texte": "Descendre du trône, c'est difficile pour un roi. David l'a appris au milieu d'un malheur."
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -155,6 +161,9 @@
     },
     {
      "texte": "Ce jeûne n'est pas une enquête pour expliquer chaque malheur. Mais si Dieu te montre une faute précise, n'attends pas demain."
+    },
+    {
+     "texte": "David a dit « c'est moi », et Dieu a eu pitié. Mais y a-t-il un homme trop mauvais pour revenir ?"
     }
    ],
    "image": "/assets/paysages/coucher-soleil-montagnes.webp"
@@ -195,6 +204,9 @@
     },
     {
      "texte": "Que dois-tu démolir ? Un numéro à effacer, un objet de protection à brûler, un faux papier, une seconde relation ? Fais-le avec un frère sûr, si tu as peur. Et ne dis plus : « Pour moi, c'est trop tard. » Cinquante ans de nuit n'ont pas découragé Dieu."
+    },
+    {
+     "texte": "Manassé est revenu au bout de ses chaînes. Son petit-fils, lui, est revenu en écoutant lire un livre."
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -250,6 +262,9 @@
     },
     {
      "texte": "Pendant ce jeûne, lis plus que tu ne parles. Lis lentement le Psaume 51, ou Osée 14. Quand une phrase te fait mal, arrête-toi. C'est peut-être là que le médecin a posé le doigt."
+    },
+    {
+     "texte": "Josias a pleuré pour des fautes qui n'étaient pas d'abord les siennes. Un autre homme a fait de même, et il a dit un tout petit mot."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -306,6 +321,9 @@
     },
     {
      "texte": "Mais tu peux dire : « Seigneur, dans ma famille, on a menti, on a frappé, on a consulté. Je ne veux pas continuer. Que cela s'arrête avec moi. » Voilà une prière de roi."
+    },
+    {
+     "texte": "Reconnaître est une chose. Mais avec quels mots rentrer à la maison ?"
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -358,6 +376,9 @@
     },
     {
      "texte": "As-tu remarqué ? Cette histoire commence avec un homme qui a faim, et elle finit à table. Ton jeûne de retour aussi. N'y reste pas pour te punir. Quand le Père a pardonné, continuer à te frapper serait lui dire que la croix ne suffit pas."
+    },
+    {
+     "texte": "Tu as les mots, et la porte est ouverte. Choisis maintenant le jour."
     }
    ],
    "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
@@ -395,6 +416,12 @@
     },
     {
      "texte": "Rends l'argent, même en plusieurs fois. Appelle celui que tu as blessé. S'il s'agit d'un crime ou d'un enfant en danger, dis la vérité aussi à la justice. Un pardon demandé à Dieu ne remplace pas la protection des victimes."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Revenir, ce n'est pas seulement regretter : c'est changer de route vers quelqu'un. Nomme ta faute, sans « mais ». Rends ce que tu peux rendre. Dieu écoute même le pire des rois. Et quand il a pardonné, ne reste pas dans la cendre pour te punir."
     },
     {
      "sous_titre": "Se relever"

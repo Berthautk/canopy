@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Il est midi, et l'assiette est vide exprès. Qu'est-ce que jeûner, à quoi cela sert, et comment le faire sans se mettre en danger. La porte d'entrée d'une série de six.",
  "decision": "Je choisis un repas cette semaine. Je le laisse pour chercher Dieu, et je bois de l'eau.",
- "image": "/assets/priere/priere-avec-larmes.webp",
+ "image": "/assets/personnages/homme-en-priere.webp",
  "verset_de_base": "Mt 6:16-18",
- "lecture_minutes": 27,
+ "lecture_minutes": 22,
  "objectifs": [
   "Comprendre ce qu'est le jeûne, et ce qu'il n'est pas.",
   "Connaître les cinq raisons de jeûner dans cette série.",
   "Prendre soin de ton corps pendant le jeûne.",
   "Préparer un premier jeûne simple."
  ],
- "introduction": "Il est midi. L'assiette est propre, la table est vide, et ton ventre réclame. Le réfrigérateur n'est pas en panne. Tu as de quoi manger. Tu as seulement décidé de dire non, pour aujourd'hui.\n\nPourquoi faire une chose pareille ?\n\nBeaucoup de gens jeûnent par habitude, parce que l'église l'a annoncé. D'autres jeûnent comme on paie une taxe, pour obliger Dieu à répondre. D'autres n'ont jamais essayé, et ils pensent que c'est réservé aux pasteurs.\n\nJésus, lui, n'a pas dit « si vous jeûnez ». Il a dit : « Lorsque vous jeûnez » (Matthieu 6:16). Pour lui, cela faisait partie de la vie.\n\nCet enseignement ouvre une série de six. Il répond à des questions simples. Qu'est-ce que jeûner ? À quoi cela sert-il ? Comment le faire sans se mettre en danger ? Et surtout : pour qui la table est-elle vide ?",
+ "introduction": "Il est midi. L'assiette est propre, la table est vide, et ton ventre réclame. Le réfrigérateur n'est pas en panne. Tu as de quoi manger. Tu as seulement décidé de dire non, pour aujourd'hui.\n\nPourquoi faire une chose pareille ?\n\nBeaucoup de gens jeûnent par habitude, parce que l'église l'a annoncé. D'autres jeûnent comme on paie une taxe, pour obliger Dieu à répondre. D'autres n'ont jamais essayé, et ils pensent que c'est réservé aux pasteurs.\n\nJésus, lui, n'a pas dit « si vous jeûnez ». Il a dit : « Lorsque vous jeûnez » (Matthieu 6:16). Pour lui, cela faisait partie de la vie.\n\nCet enseignement ouvre une série de six. Il répond à des questions simples. Qu'est-ce que jeûner ? À quoi cela sert-il ? Comment le faire sans se mettre en danger ? Et surtout : pour qui la table est-elle vide ? Nous finirons par ton premier jour, pas à pas.",
  "sections": [
   {
    "numero": "1",
@@ -68,6 +68,9 @@
     },
     {
      "texte": "Alors à quoi cela sert-il ? À faire de la place. On baisse le bruit du corps pour mieux entendre une autre voix."
+    },
+    {
+     "texte": "Le jeûne fait de la place. Mais on prie déjà sans jeûner. Alors, à quel moment pose-t-on son assiette ?"
     }
    ],
    "image": "/assets/objets-quotidien/eau-et-the.webp"
@@ -111,6 +114,9 @@
     },
     {
      "texte": "« Dans sa frayeur. » Il a peur, et il cherche Dieu quand même. Tu peux commencer un jeûne avec les mains qui tremblent."
+    },
+    {
+     "texte": "Josaphat avait une raison précise de jeûner. Quelle est la tienne ? La Bible en montre plusieurs."
     }
    ],
    "image": "/assets/priere/mains-levees.webp"
@@ -163,6 +169,9 @@
     },
     {
      "texte": "Ne choisis pas la porte la plus impressionnante. Choisis celle devant laquelle tu te trouves. As-tu une faute à régler, un choix à faire, une peur, ou un ami malade ? Un jeûne sans raison précise finit souvent devant la marmite."
+    },
+    {
+     "texte": "Derrière ces cinq portes, il y a une raison plus profonde encore. Jésus en a parlé un jour, à propos d'un mariage."
     }
    ],
    "image": "/assets/symboles/porte-ouverte.webp"
@@ -206,6 +215,9 @@
     },
     {
      "texte": "Au désert, Jésus avait très faim quand il a dit : « L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu » (Matthieu 4:4)."
+    },
+    {
+     "texte": "Voilà un jeûne qui cherche quelqu'un. Mais on peut aussi jeûner longtemps, et ne chercher que soi. Dieu l'a dit à son peuple."
     }
    ],
    "image": "/assets/famille-quotidien/mariage.webp"
@@ -262,6 +274,9 @@
     },
     {
      "texte": "Avant ton prochain jeûne, pose deux questions. Est-ce pour toi, Seigneur ? Et qui, autour de moi, mangera mieux parce que je jeûne ?"
+    },
+    {
+     "texte": "Un jeûne vrai fait donc du bien aux autres. Des croyants l'ont vécu bien avant nous."
     }
    ],
    "image": "/assets/etude-biblique/manuscrit.webp"
@@ -300,6 +315,9 @@
     },
     {
      "texte": "Le second piège est la magie. On compte les jours, on ajoute une bougie, et l'on attend que Dieu obéisse. Dieu n'est pas une serrure. Il est ton Père."
+    },
+    {
+     "texte": "Garder le jeûne propre, c'est aussi le garder sûr. Parlons de ton corps."
     }
    ],
    "image": "/assets/eglise/priere-assemblee.webp"
@@ -346,6 +364,9 @@
     },
     {
      "texte": "Arrête tout de suite si tu as un malaise, une douleur dans la poitrine, le cœur qui s'emballe ou l'esprit confus. Bois, et va voir un soignant. S'arrêter n'est pas trahir Dieu."
+    },
+    {
+     "texte": "Tu sais maintenant protéger ta santé. Mais jeûne-t-on toujours seul ? Joël fait sonner une trompette."
     }
    ],
    "image": "/assets/famille-quotidien/medecin-et-patiente.webp"
@@ -389,6 +410,9 @@
     },
     {
      "texte": "Mais n'oblige personne. Un mari n'impose pas le jeûne à sa femme, et une église ne surveille pas les assiettes. Un jeûne forcé est seulement une faim."
+    },
+    {
+     "texte": "Seul ou à plusieurs, il faut bien commencer un jour. Voici comment."
     }
    ],
    "image": "/assets/eglise/assemblee-au-culte.webp"
@@ -427,6 +451,12 @@
     },
     {
      "texte": "Réponds : « Seigneur, je voulais te chercher, et je te cherche encore. » Puis reprends ta prière où tu l'avais laissée. Dieu ne tient pas un carnet de beignets. La prochaine fois, choisis un temps plus court."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jeûner, c'est laisser une chose bonne pour chercher Dieu. Cela ne l'achète pas, et cela ne le force pas. Choisis une raison, garde ton secret, bois de l'eau, et ne mets pas ta santé en danger. Et que quelqu'un, autour de toi, vive mieux parce que tu jeûnes."
     },
     {
      "sous_titre": "Après"

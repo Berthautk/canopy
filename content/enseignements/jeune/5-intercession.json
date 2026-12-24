@@ -8,14 +8,14 @@
  "decision": "Je choisis un nom. Je prie pour cette personne chaque jour, et je l'aide aussi avec mes mains.",
  "image": "/assets/priere/priere-pour-un-malade.webp",
  "verset_de_base": "Ps 35:13",
- "lecture_minutes": 26,
+ "lecture_minutes": 22,
  "objectifs": [
   "Comprendre pourquoi jeûner pour quelqu'un.",
   "Prier avec précision, en t'appuyant sur le cœur de Dieu.",
   "Tenir quand la réponse tarde.",
   "Aider vraiment la personne pour qui tu pries."
  ],
- "introduction": "La maison est pleine. Jésus parle, et les gens sont serrés jusque dans la rue. Quatre hommes arrivent. Ils portent un ami qui ne peut pas marcher.\n\nImpossible d'entrer. On pourrait s'excuser, et revenir demain. On pourrait aussi se dire : « Au moins, on a essayé. »\n\nIls montent sur le toit. Ils l'ouvrent. On imagine la poussière, et les têtes qui se lèvent. Et un homme descend lentement, au bout de leurs bras, jusqu'aux pieds de Jésus (Marc 2:4).\n\nLe malade ne dit pas un mot. La Bible raconte que Jésus a vu « leur foi ». Leur foi, à tous.\n\nIl y a près de toi quelqu'un qui ne peut plus marcher vers Dieu. Il est trop malade, trop en colère, ou trop loin. Il ne sait peut-être même pas qu'il a besoin d'aide. Ce jeûne est pour lui. Il s'agit de prendre un coin de la natte.",
+ "introduction": "La maison est pleine. Jésus parle, et les gens sont serrés jusque dans la rue. Quatre hommes arrivent. Ils portent un ami qui ne peut pas marcher.\n\nImpossible d'entrer. On pourrait s'excuser, et revenir demain. On pourrait aussi se dire : « Au moins, on a essayé. »\n\nIls montent sur le toit. Ils l'ouvrent. On imagine la poussière, et les têtes qui se lèvent. Et un homme descend lentement, au bout de leurs bras, jusqu'aux pieds de Jésus (Marc 2:4).\n\nLe malade ne dit pas un mot. La Bible raconte que Jésus a vu « leur foi ». Leur foi, à tous.\n\nIl y a près de toi quelqu'un qui ne peut plus marcher vers Dieu. Il est trop malade, trop en colère, ou trop loin. Il ne sait peut-être même pas qu'il a besoin d'aide. Ce jeûne est pour lui. Il s'agit de prendre un coin de la natte.\n\nNous verrons d'abord pourquoi l'on se prive pour un autre. Puis nous apprendrons à demander, à tenir quand rien ne vient, et à aider avec nos mains. Et nous découvrirons quelqu'un qui prie déjà.",
  "sections": [
   {
    "numero": "1",
@@ -57,6 +57,9 @@
     },
     {
      "texte": "Ton jeûne ne paie pas sa guérison. Jésus seul a payé pour nous. Mais il te garde éveillé près d'elle."
+    },
+    {
+     "texte": "Tu veux prendre un coin de la natte. Mais comment sent-on que Dieu nous confie quelqu'un ? Souvent, cela commence par une nouvelle."
     }
    ],
    "image": "/assets/scenes-bibliques/guerison-malade.webp"
@@ -106,6 +109,9 @@
     },
     {
      "texte": "Tout a commencé, pour Néhémie, par « comment vont-ils ? ». Pose cette question à quelqu'un cette semaine. Puis attends la vraie réponse, celle qui vient après « ça va »."
+    },
+    {
+     "texte": "Tu as posé la question, et tu connais le besoin. Que vas-tu dire à Dieu ?"
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -158,6 +164,9 @@
     },
     {
      "texte": "Quatre hommes, quatre coins. Un seul homme n'aurait pas pu monter ce lit sur un toit. Trouve deux ou trois personnes. L'un prend le lundi, l'autre le mercredi. Celui qui est fatigué peut poser son coin un moment, et le lit ne tombe pas."
+    },
+    {
+     "texte": "Voilà comment demander. Mais faut-il avoir une foi parfaite pour être entendu ? Une servante va nous faire sourire."
     }
    ],
    "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
@@ -179,7 +188,7 @@
      "verset": "Ac 12:5"
     },
     {
-     "texte": "Pierre, lui, dort. La nuit d'avant sa mort, il dort si bien que l'ange doit le frapper au côté pour le réveiller. D'autres veillent à sa place."
+     "texte": "Pierre, lui, dort. Cette nuit-là devait être la dernière, et il dort si bien que l'ange doit le frapper au côté pour le réveiller. D'autres veillent à sa place."
     },
     {
      "sous_titre": "« Tu es folle »"
@@ -201,6 +210,9 @@
     },
     {
      "texte": "Y a-t-il quelqu'un que tu n'arrives pas à bénir ? Commence par une phrase sèche. « Seigneur, fais-lui du bien. » Dieu travaille aussi avec les phrases sèches."
+    },
+    {
+     "texte": "Dieu entend même ceux qui sont surpris de sa réponse. Il entend aussi une mère, seule dans une chambre."
     }
    ],
    "image": "/assets/objets-bibliques/lanterne.webp"
@@ -228,7 +240,7 @@
      "sous_titre": "« Je sais, mon garçon »"
     },
     {
-     "texte": "Pendant ce temps, dans sa brochure, le garçon tombe sur trois mots : l'œuvre achevée de Christ. Il se demande : si tout est achevé, que me reste-t-il à faire ? Il tombe à genoux, et il croit."
+     "texte": "Pendant ce temps, dans sa brochure, le garçon s'arrête sur quelques mots : l'œuvre achevée de Christ. Il se demande : si tout est achevé, que me reste-t-il à faire ? Il tombe à genoux, et il croit."
     },
     {
      "texte": "Deux semaines plus tard, sa mère rentre. Il court lui annoncer la nouvelle. Elle le serre contre elle : « Je sais, mon garçon. » Elle remerciait Dieu depuis quinze jours."
@@ -256,6 +268,9 @@
     },
     {
      "texte": "Toutes les mères n'ont pas reçu la réponse le même jour. Mais aucune prière d'amour n'est tombée par terre."
+    },
+    {
+     "texte": "Cette mère a su le jour même. D'autres ont attendu des années."
     }
    ],
    "image": "/assets/paysages/cascade.webp"
@@ -308,6 +323,9 @@
     },
     {
      "texte": "Ton jeûne n'a pas échoué parce que la personne est morte. Tu n'as pas manqué de foi. Tu as porté un coin de la natte jusqu'au bout. Pleure, et ne reste pas seul."
+    },
+    {
+     "texte": "Attendre ne veut pas dire rester assis. Pendant que tu pries, tes mains peuvent travailler."
     }
    ],
    "image": "/assets/symboles/ancre-esperance.webp"
@@ -354,6 +372,9 @@
     },
     {
      "texte": "Fais cela le soir. « Seigneur, il est à tes pieds. Je vais dormir. » Et si l'aide dépasse tes forces, une dépendance, une violence, une envie de mourir, appelle un soignant ou une personne formée. Prier et appeler, c'est le même amour."
+    },
+    {
+     "texte": "Tu as déposé ton ami aux pieds de Jésus. Et si tu découvrais que Jésus priait déjà pour lui ?"
     }
    ],
    "image": "/assets/evangelisation/etreinte.webp"
@@ -394,6 +415,9 @@
     },
     {
      "texte": "Il y a des soirs où l'on ne sait plus quoi demander. Faut-il prier pour qu'il guérisse, ou pour qu'il parte en paix ? Alors l'Esprit prie en nous « par des soupirs inexprimables » (Romains 8:26). Reste là. Soupire. C'est une prière, et elle est comprise."
+    },
+    {
+     "texte": "Tu n'es pas seul à porter. Il est temps de choisir ton toit."
     }
    ],
    "image": "/assets/jesus/jesus-en-priere.webp"
@@ -425,6 +449,12 @@
     },
     {
      "texte": "Note la date de chaque demande. Laisse une ligne vide en face, pour la réponse. Un jour, tu tourneras ces pages, et tu verras des lignes remplies que tu avais oubliées."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jeûner pour quelqu'un, c'est dire à Dieu : cette personne compte. Prie avec son nom, en t'appuyant sur le cœur de Dieu, et garde ses secrets. Tiens bon, à plusieurs. Aide avec tes mains. Et le soir, laisse la personne aux pieds de Jésus, car il prie déjà pour elle."
     },
     {
      "sous_titre": "L'homme qui marche"

@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Un roi reçoit une menace écrite. Il monte au temple, et il la déplie devant Dieu. Comment répondre à une attaque sans vengeance et sans peur.",
  "decision": "Je déplie ma lettre devant Dieu. Je refuse la vengeance, et je fais la démarche juste.",
- "image": "/assets/priere/combat-spirituel.webp",
+ "image": "/assets/objets-bibliques/rouleau-parchemin.webp",
  "verset_de_base": "2 Ch 20:12",
- "lecture_minutes": 29,
+ "lecture_minutes": 24,
  "objectifs": [
   "Porter une attaque devant Dieu, au lieu de te venger.",
   "Distinguer la prière, la justice et l'aide d'urgence.",
   "Vivre sans peur des sorts, et sans accuser personne.",
   "Remercier Dieu après la délivrance."
  ],
- "introduction": "La lettre est arrivée ce matin. Le roi Ézéchias la tient dans ses mains, et il la lit.\n\nL'homme qui l'a écrite commande l'armée la plus forte du monde. Il a déjà pris presque toutes les villes du pays. Il écrit, en résumé : ton Dieu te trompe, je vais prendre Jérusalem, et personne n'a jamais pu m'arrêter.\n\nQue faire d'une lettre pareille ? La cacher ? Répondre par une insulte ? Payer ?\n\nÉzéchias monte au temple. Il n'appelle pas ses généraux. Il ouvre la lettre, et il la déplie par terre devant Dieu, comme on montre un papier à son père (2 Rois 19:14).\n\nUn jour, une lettre arrive aussi chez nous. Une menace, une convocation, un mensonge qui court dans le quartier, une phrase comme : « Tu ne finiras pas l'année. » Ce jeûne est pour ce jour-là. On ne riposte pas avec les armes de l'autre. On déplie la lettre devant Dieu.",
+ "introduction": "Des messagers ont apporté une lettre. Le roi Ézéchias la tient dans ses mains, et il la lit.\n\nL'homme qui l'a écrite commande l'armée la plus forte du monde. Il a déjà pris presque toutes les villes du pays. Il écrit, en résumé : ton Dieu te trompe, je vais prendre Jérusalem, et personne n'a jamais pu m'arrêter.\n\nQue faire d'une lettre pareille ? La cacher ? Répondre par une insulte ? Payer ?\n\nÉzéchias monte au temple. Il ouvre la lettre, et il la déplie par terre devant Dieu, comme on montre un papier à son père (2 Rois 19:14).\n\nUn jour, une lettre arrive aussi chez nous. Une menace, une convocation, un mensonge qui court dans le quartier, une phrase comme : « Tu ne finiras pas l'année. » Ce jeûne est pour ce jour-là. On ne riposte pas avec les armes de l'autre. On déplie la lettre devant Dieu. Nous verrons ce que l'on demande, et ce que l'on ne demande jamais. Nous verrons quand prier, et quand courir se mettre à l'abri. Et nous apprendrons à dormir, même avec des ennemis dehors.",
  "sections": [
   {
    "numero": "1",
@@ -59,6 +59,9 @@
     },
     {
      "texte": "« Nous n'avons pas à lutter contre la chair et le sang » (Éphésiens 6:12). Ton patron injuste a un cœur, une mère, et peut-être peur, lui aussi. Il est responsable de ce qu'il fait. Mais il n'est pas ton vrai adversaire. On peut combattre un mal, et prier pour celui qui le commet."
+    },
+    {
+     "texte": "Tu sais à quel tribunal aller. Mais que dire au juge, quand on a peur ? Un roi a trouvé une phrase."
     }
    ],
    "image": "/assets/objets-bibliques/rouleau-parchemin.webp"
@@ -108,6 +111,9 @@
     },
     {
      "texte": "Chante avant la victoire. Même faux. Même avec une voix qui tremble."
+    },
+    {
+     "texte": "Josaphat était roi, et tout son peuple l'entourait. Esther, elle, devait franchir une porte toute seule."
     }
    ],
    "image": "/assets/eglise/chorale.webp"
@@ -160,6 +166,9 @@
     },
     {
      "texte": "Esther n'a pas creusé de fosse. Elle a préparé un repas, choisi le bon moment, et dit la vérité."
+    },
+    {
+     "texte": "Le jeûne d'Esther a sauvé un peuple. Mais ce n'est pas la réponse à tous les malheurs. Quand faut-il jeûner ainsi ?"
     }
    ],
    "image": "/assets/personnages/femme-voilee-regard-ciel.webp"
@@ -197,6 +206,9 @@
     },
     {
      "texte": "Parfois, la lettre dit vrai. On me reproche une dette, et je la dois. On me reproche une parole, et je l'ai dite. Alors ce n'est pas une attaque. C'est une facture. Je la paie, et je demande pardon."
+    },
+    {
+     "texte": "Ta lettre est bien une attaque ? Alors retournons au temple. Ézéchias est encore à genoux."
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -249,6 +261,9 @@
     },
     {
      "texte": "Ensuite, plie la feuille, et mets-la dans ta Bible. Elle n'a plus le droit de dormir sous ton oreiller."
+    },
+    {
+     "texte": "La lettre est chez Dieu. Mais un jour, l'occasion de te venger viendra peut-être toute seule."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -292,6 +307,9 @@
     },
     {
      "texte": "Je ne te demande pas de rentrer dans une maison dangereuse, ni de retirer une plainte juste. Mais as-tu déjà souri en secret du malheur de quelqu'un ? Pose aussi cela devant Dieu. « Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien » (Romains 12:21)."
+    },
+    {
+     "texte": "David a laissé Dieu juger. Et le soir, avec des ennemis partout, il a fait une chose incroyable."
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -332,6 +350,9 @@
     },
     {
      "texte": "Tu peux dire à Dieu ta colère, toute crue. Puis regarde la croix. Jésus y prie : « Père, pardonne-leur » (Luc 23:34). Il ne nous interdit pas de crier. Il nous apprend comment finir la prière."
+    },
+    {
+     "texte": "Tu peux donc dormir. Pourtant, une peur réveille beaucoup de gens chez nous : celle d'être maudit."
     }
    ],
    "image": "/assets/personnages/femme-foulard-en-priere.webp"
@@ -381,6 +402,9 @@
     },
     {
      "texte": "Si quelqu'un est accusé dans ta famille, tiens-toi à côté de lui. Ce jour-là, la riposte de Dieu, ce sera toi."
+    },
+    {
+     "texte": "Tu es gardé, même de ce que tu ignores. Et le jour où tu vois la délivrance de tes yeux, que feras-tu ?"
     }
    ],
    "image": "/assets/lieux-bibliques/tente.webp"
@@ -421,6 +445,9 @@
     },
     {
      "texte": "« Non pas à nous, Éternel, non pas à nous, mais à ton nom donne gloire » (Psaume 115:1). Ne dis pas : « Mon jeûne l'a fait tomber. » Et si ton ennemi est vraiment tombé, ne danse pas sur lui. Va voir s'il a besoin d'un verre d'eau."
+    },
+    {
+     "texte": "Tu as vu tout le chemin, de la menace jusqu'au chant. Voici comment le prendre, simplement."
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -449,6 +476,12 @@
     },
     {
      "texte": "Le matin, dis la vérité sur Dieu. À midi, déplie la lettre. Le soir, prie pour celui qui t'attaque, même si tu le fais les dents serrées. Et chante."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu est le juge, et tu n'as pas à prendre sa place. Dis-lui les faits, demande sa protection, et prie pour celui qui t'attaque. Si tu es en danger, mets-toi d'abord à l'abri. Ne cherche aucun coupable dans un rêve. Et quand Dieu t'a délivré, remercie-le."
     },
     {
      "sous_titre": "Regarde ton cœur"

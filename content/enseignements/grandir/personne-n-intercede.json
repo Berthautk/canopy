@@ -8,14 +8,14 @@
  "decision": "Je prends ma place. Je choisis une personne, un lieu et une cause, et je prie pour eux chaque semaine.",
  "image": "/assets/vie-chretienne/groupe-de-priere.webp",
  "verset_de_base": "És 59:16",
- "lecture_minutes": 29,
+ "lecture_minutes": 24,
  "objectifs": [
   "Comprendre ce que veut dire intercéder.",
   "Apprendre d'Aaron, d'Abraham, de Samuel et de Paul.",
   "Regarder ton quartier avec les yeux de Jésus.",
   "Commencer une habitude simple de prière pour les autres."
  ],
- "introduction": "La maladie court d'une tente à l'autre. Dans le camp, des gens tombent. La veille encore, ils accusaient Moïse et Aaron de tous leurs malheurs.\n\nMoïse dit à son frère : prends l'encensoir, mets-y du feu, et va vite.\n\nAaron est un vieil homme. Il court quand même. Il court vers des gens qui le détestent. Derrière lui, il y a l'autel. Devant lui, il y a ceux qui sont déjà tombés, et ceux qui tremblent encore.\n\n« Il se plaça entre les morts et les vivants, et la plaie fut arrêtée » (Nombres 16:48).\n\nVoilà ce que veut dire intercéder. C'est aller se placer entre. Entre le danger et une personne. Entre un pays blessé et le Dieu qui guérit.\n\nUn jour, Dieu a cherché quelqu'un pour faire cela. La Bible dit qu'il a regardé, et qu'il s'est étonné. La place était vide.",
+ "introduction": "La maladie court d'une tente à l'autre. Dans le camp, des gens tombent. La veille encore, ils accusaient Moïse et Aaron de tous leurs malheurs.\n\nMoïse dit à son frère : prends l'encensoir, mets-y du feu, et va vite.\n\nAaron est un vieil homme. Il court quand même. Il court vers des gens qui le détestent. Derrière lui, il y a l'autel. Devant lui, il y a ceux qui sont déjà tombés, et ceux qui tremblent encore.\n\n« Il se plaça entre les morts et les vivants, et la plaie fut arrêtée » (Nombres 16:48).\n\nVoilà ce que veut dire intercéder. C'est aller se placer entre. Entre le danger et une personne. Entre un pays blessé et le Dieu qui guérit.\n\nUn jour, Dieu a cherché quelqu'un pour faire cela. La Bible dit qu'il a regardé, et qu'il s'est étonné. La place était vide.\n\nNous verrons d'abord ce qu'est cette place. Puis des hommes et des femmes nous apprendront à la prendre : Aaron, Abraham, Samuel, Jésus devant Jérusalem, Paul en prison. À la fin, tu choisiras une personne, un lieu et une cause.",
  "sections": [
   {
    "numero": "1",
@@ -65,6 +65,9 @@
     },
     {
      "texte": "Je dis autre chose. Il y a une place libre près de quelqu'un que tu connais. Et peut-être que tu passes devant tous les jours."
+    },
+    {
+     "texte": "Tu passes peut-être devant cette place depuis longtemps. Un vieil homme, lui, s'est mis à courir."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -108,6 +111,9 @@
     },
     {
      "texte": "C'est pour cela que nous pouvons entrer. Nous n'arrêtons aucune plaie par notre force. Nous venons au nom de celui qui l'a prise sur lui."
+    },
+    {
+     "texte": "Nous venons donc au nom de Jésus. Mais que peut-on oser lui demander ? Écoute Abraham."
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"
@@ -154,6 +160,9 @@
     },
     {
      "texte": "Beaucoup de nos prières tiennent dans notre salon. Ma santé, mes enfants, mon loyer. Dieu les écoute avec tendresse. Mais ouvre aussi la fenêtre. Prie pour la rue. Prie pour la prison, pour le lycée, pour la ville où l'on se bat ce soir, et dont tu ne sais pas bien dire le nom."
+    },
+    {
+     "texte": "Abraham a prié pour une ville pendant une conversation. Samuel, lui, a prié pour un peuple toute sa vie."
     }
    ],
    "image": "/assets/personnages/vieillard-biblique.webp"
@@ -206,6 +215,9 @@
     },
     {
      "texte": "Si tu conduis une église, une classe ou une famille, demande-toi : depuis quand ai-je prié pour eux, un par un, avec leur prénom ?"
+    },
+    {
+     "texte": "Une garde veille parce que la ville compte à ses yeux. Regarde maintenant comment Jésus regardait la sienne."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-lac.webp"
@@ -255,6 +267,9 @@
     },
     {
      "texte": "C'est une prière dangereuse. Dieu y répond souvent."
+    },
+    {
+     "texte": "Jésus a pleuré sur sa ville. Paul a pleuré sur son peuple, et il a écrit une phrase que l'on ose à peine lire."
     }
    ],
    "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
@@ -304,6 +319,9 @@
     },
     {
      "texte": "Qui sont « mes frères, mes parents selon la chair » ? Fais la liste. Le cousin qui se moque. La tante qui consulte encore. Le père qui a cessé de croire après un enterrement. Écris les noms. Ne prépare pas un discours. Commence par aimer."
+    },
+    {
+     "texte": "Pour les siens, on trouve parfois que les mots manquent. Une ville en ruine va nous donner les siens."
     }
    ],
    "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
@@ -348,6 +366,9 @@
     },
     {
      "texte": "Tu n'as pas à passer toutes tes nuits à pleurer. Une mère épuisée est encore une mère aimée de Dieu. Mets l'enfant dans ses mains, et dors un peu. S'il y a faim, danger ou maladie chez toi, appelle à l'aide. L'église est là aussi pour cela."
+    },
+    {
+     "texte": "On prie facilement pour son enfant. Peut-on prier ainsi pour des gens que l'on n'a jamais vus ?"
     }
    ],
    "image": "/assets/vie-chretienne/femme-en-priere.webp"
@@ -404,6 +425,9 @@
     },
     {
      "texte": "Quand tu manques de mots, prends ceux de la Bible, et mets un nom dedans. « Père, fortifie Samuel par ton Esprit. Que Christ habite dans son cœur. Enracine-le dans ton amour. » Lis-la lentement. Elle fonctionne pour un bébé comme pour un président."
+    },
+    {
+     "texte": "Tu as rencontré Aaron, Samuel, Épaphras. Ils sont passés. La place, elle, est toujours là."
     }
    ],
    "image": "/assets/priere/priere-pour-le-monde.webp"
@@ -438,6 +462,12 @@
     },
     {
      "texte": "Tu ne sauras pas toujours que dire. « L'Esprit nous aide dans notre faiblesse » (Romains 8:26). Il ne te demande pas d'être éloquent. Il te demande d'être là."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Intercéder, c'est se placer entre un danger et une personne, au nom de Jésus. Prie pour ceux qui t'ont blessé, pour ta rue, pour des inconnus. Dis la vérité à Dieu, avec respect, et ne te lasse pas. Puis lève-toi, et va vers ceux pour qui tu pries."
     },
     {
      "sous_titre": "Entre les morts et les vivants"

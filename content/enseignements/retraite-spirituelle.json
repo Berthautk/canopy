@@ -8,14 +8,14 @@
  "decision": "J'écris une date dans mon agenda. Ce jour-là, j'éteins mon téléphone, et je m'arrête avec Dieu.",
  "image": "/assets/paysages/chemin-oliviers.webp",
  "verset_de_base": "Mc 1:35",
- "lecture_minutes": 26,
+ "lecture_minutes": 21,
  "objectifs": [
   "Comprendre pourquoi Jésus se retirait.",
   "Préparer une retraite simple et sûre.",
   "Suivre un programme d'une journée, ou de quelques heures.",
   "Revenir avec trois décisions à vivre."
  ],
- "introduction": "Un homme est couché sous un arbuste, en plein désert. Hier, il était un héros. Il avait prié, et le feu était tombé du ciel. Aujourd'hui, il dit à Dieu : « C'est assez ! » (1 Rois 19:4) Il voudrait mourir.\n\nC'est Élie. Une reine a juré de le tuer. Il a couru. Il n'en peut plus.\n\nQue va faire Dieu ? Lui rappeler sa foi d'hier ? Lui faire un sermon ?\n\nUn ange le touche. Il lui dit : « Lève-toi, mange » (1 Rois 19:5). Il y a du pain chaud, et une cruche d'eau. Élie mange, et il se rendort. L'ange revient, et il y a encore du pain.\n\nPas un reproche. Du pain, de l'eau et du sommeil. Ensuite, Dieu l'emmène loin, dans une montagne, pour lui parler tout bas.\n\nEs-tu fatigué, toi aussi ? Non pas la fatigue d'une journée, mais celle que le dimanche n'enlève plus. On continue à servir, à sourire, à répondre aux messages. Et à l'intérieur, c'est sec.\n\nUne retraite avec Dieu commence peut-être sous un arbuste.",
+ "introduction": "Un homme est couché sous un arbuste, en plein désert. Hier, il était un héros. Il avait prié, et le feu était tombé du ciel. Aujourd'hui, il dit à Dieu : « C'est assez ! » (1 Rois 19:4) Il voudrait mourir.\n\nC'est Élie. Une reine a juré de le tuer. Il a couru. Il n'en peut plus.\n\nQue va faire Dieu ? Lui rappeler sa foi d'hier ? Lui faire un sermon ?\n\nUn ange le touche. Il lui dit : « Lève-toi, mange » (1 Rois 19:5). Il y a du pain chaud, et une cruche d'eau. Élie mange, et il se rendort. L'ange revient, et il y a encore du pain.\n\nPas un reproche. Du pain, de l'eau et du sommeil. Ensuite, Dieu l'emmène loin, dans une montagne, pour lui parler tout bas.\n\nEs-tu fatigué, toi aussi ? Non pas la fatigue d'une journée, mais celle que le dimanche n'enlève plus. On continue à servir, à sourire, à répondre aux messages. Et à l'intérieur, c'est sec.\n\nUne retraite avec Dieu commence peut-être sous un arbuste.\n\nNous verrons d'abord pourquoi Jésus lui-même se retirait. Puis nous préparerons le sac, et nous vivrons une journée, heure par heure. Je parlerai aussi à celui qui ne peut pas partir.",
  "sections": [
   {
    "numero": "1",
@@ -69,6 +69,9 @@
     },
     {
      "texte": "On imagine le désert comme un lieu vide. Pour Dieu, c'est un lieu pour les confidences."
+    },
+    {
+     "texte": "Dieu attend au désert pour parler au cœur. Mais comment parle-t-il ? Jésus et Élie l'ont découvert loin de la foule."
     }
    ],
    "image": "/assets/paysages/champ-de-fleurs.webp"
@@ -134,6 +137,9 @@
     },
     {
      "texte": "Notre époque aime les débuts rapides. Dieu, lui, n'a pas peur de cacher quelqu'un un moment."
+    },
+    {
+     "texte": "Jésus, Élie, Paul : tous se sont mis à l'écart un moment. À toi maintenant. Qu'est-ce que l'on emporte ?"
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -195,6 +201,9 @@
     },
     {
      "texte": "Alors ne remplis pas ton sac de livres, de podcasts et de projets. Tu peux être Marthe même en retraite."
+    },
+    {
+     "texte": "Le sac est prêt, et le téléphone est dehors. Voici à quoi ta journée peut ressembler."
     }
    ],
    "image": "/assets/objets-quotidien/sac-a-dos.webp"
@@ -281,6 +290,9 @@
     },
     {
      "texte": "Puis écris trois petites décisions pour les sept jours qui viennent. Pas dix. Trois, avec un jour et une heure."
+    },
+    {
+     "texte": "Tu te dis peut-être : « C'est beau, mais ce n'est pas pour moi. » Je t'ai entendu."
     }
    ],
    "image": "/assets/objets-quotidien/gourde-et-tapis.webp"
@@ -342,6 +354,9 @@
     },
     {
      "texte": "Raconte l'essentiel à quelqu'un de sûr : ton conjoint, un ami, ton pasteur. « Deux valent mieux qu'un » (Ecclésiaste 4:9). Si tu crois que Dieu t'a demandé une grande chose, comme quitter un travail ou partir loin, ne décide pas seul en descendant de la montagne. Laisse passer quelques jours, et prends conseil."
+    },
+    {
+     "texte": "Te voilà de retour, avec trois décisions dans un cahier. Il reste à ne pas les perdre."
     }
    ],
    "image": "/assets/famille-quotidien/mere-et-enfants.webp"
@@ -385,6 +400,12 @@
     },
     {
      "texte": "Une grande retraite une ou deux fois par an, et une petite porte ouverte chaque jour. Celui qui connaît le chemin de la source y retourne plus vite quand il a soif."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jésus se retirait, même quand on l'attendait. Une retraite, c'est s'arrêter pour écouter, avec du pain, de l'eau et du sommeil. Deux heures valent mieux que rien. Dis toujours où tu es. Ne cherche pas le frisson. Et reviens avec trois petites décisions, vers les gens que Dieu te confie."
     },
     {
      "sous_titre": "« Retourne »"

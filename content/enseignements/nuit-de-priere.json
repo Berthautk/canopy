@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Demain, il choisira douze hommes. Cette nuit, il parle d'eux à son Père. Comment veiller avec Dieu, seul, à deux ou à plusieurs, avec un programme heure par heure.",
  "decision": "Je choisis une soirée, un lieu sûr et trois noms. Je passe trois heures avec Dieu, et je dors le lendemain.",
- "image": "/assets/priere/priere-avec-larmes.webp",
+ "image": "/assets/symboles/priere-silhouette.webp",
  "verset_de_base": "Lc 6:12",
- "lecture_minutes": 27,
+ "lecture_minutes": 22,
  "objectifs": [
   "Découvrir les nuits de prière de la Bible.",
   "Choisir une forme : seul, à deux ou à plusieurs.",
   "Suivre un programme simple, heure par heure.",
   "Éviter la fierté et l'épuisement."
  ],
- "introduction": "Demain, Jésus doit choisir douze hommes. Ils marcheront avec lui. Ils porteront son nom au monde. L'un d'eux le vendra.\n\nLe soir tombe. Les gens rentrent. Jésus prend le sentier qui monte.\n\n« Jésus se rendit sur la montagne pour prier, et il passa toute la nuit à prier Dieu » (Luc 6:12).\n\nToute la nuit. En bas, les lampes s'éteignent une à une. Les disciples dorment. Là-haut, un homme parle avec son Père. Nous ne savons pas ce qu'il a dit. Aucun disciple ne l'a noté. Nous savons seulement que, le matin, il est descendu, et qu'il a appelé douze noms.\n\nAs-tu déjà passé une partie de la nuit avec Dieu, sans que l'insomnie t'y oblige ?\n\nUne nuit de prière n'est pas un exploit. Dieu ne t'aime pas davantage quand tu as des cernes. C'est du temps donné, à l'heure où personne ne t'appelle. Voyons comment la vivre, seul, en couple ou à plusieurs, et comment ne pas s'y faire du mal.",
+ "introduction": "Demain, Jésus doit choisir douze hommes. Ils marcheront avec lui. Ils porteront son nom au monde. L'un d'eux le vendra.\n\nLe soir tombe. Les gens rentrent. Jésus prend le sentier qui monte.\n\n« Jésus se rendit sur la montagne pour prier, et il passa toute la nuit à prier Dieu » (Luc 6:12).\n\nToute la nuit. En bas, les lampes s'éteignent une à une. Les disciples dorment. Là-haut, un homme parle avec son Père. Nous ne savons pas ce qu'il a dit. Aucun disciple ne l'a noté. Nous savons seulement que, le matin, il est descendu, et qu'il a appelé douze noms.\n\nAs-tu déjà passé une partie de la nuit avec Dieu, sans que l'insomnie t'y oblige ?\n\nUne nuit de prière n'est pas un exploit. Dieu ne t'aime pas davantage quand tu as des cernes. C'est du temps donné, à l'heure où personne ne t'appelle. Nous irons d'abord voir quelques nuits de la Bible. Puis nous verrons comment en vivre une, seul, en couple ou à plusieurs, heure par heure. Et nous apprendrons à ne pas nous y faire du mal.",
  "sections": [
   {
    "numero": "1",
@@ -66,13 +66,16 @@
     },
     {
      "texte": "C'est la première chose à savoir. Le monde ne tient pas parce que tu restes éveillé. Quand tu veilles, tu rejoins quelqu'un qui veillait déjà. Et quand tu vas te coucher, il continue."
+    },
+    {
+     "texte": "Dieu veille, et il t'invite. D'autres ont répondu avant toi. Entrons dans leurs nuits."
     }
    ],
    "image": "/assets/objets-quotidien/lampe-de-bureau.webp"
   },
   {
    "numero": "2",
-   "titre": "Quatre nuits de la Bible",
+   "titre": "Cinq nuits de la Bible",
    "references": [
     "Actes 16:25",
     "Matthieu 26:38"
@@ -128,6 +131,9 @@
     },
     {
      "texte": "Il ne leur dit pas : vous n'êtes plus mes disciples. Il dit : « l'esprit est bien disposé, mais la chair est faible » (Matthieu 26:41). Si tu t'endors sur ta Bible, souviens-toi de cette phrase. Il connaît notre corps. Et cette nuit-là, c'est lui qui a veillé pour nous."
+    },
+    {
+     "texte": "Cinq nuits, et pas une ne ressemble à l'autre. La tienne non plus n'aura pas à copier celle du voisin. Quelle forme choisir ?"
     }
    ],
    "image": "/assets/paysages/coucher-soleil-lac.webp"
@@ -180,6 +186,9 @@
     },
     {
      "texte": "On peut laisser le repas du soir, et reprendre doucement le matin. Mais une nuit blanche et un ventre vide, ensemble, c'est beaucoup. Bois de l'eau. N'ajoute pas de jeûne si tu es malade, enceinte, si tu allaites ou si tu prends un traitement. Si tu souffres d'épilepsie, ou d'une maladie que le manque de sommeil aggrave, ne passe pas de nuit blanche. Prie le soir ou le matin. Les enfants, eux, vont au lit."
+    },
+    {
+     "texte": "Tu as choisi avec qui, et combien de temps. Reste une question toute simple : que fait-on pendant ces heures ?"
     }
    ],
    "image": "/assets/famille-quotidien/couple-en-priere.webp"
@@ -269,6 +278,9 @@
     },
     {
      "texte": "Ouvre la fenêtre. Lis le Psaume 121. Écris trois lignes : ce que j'ai déposé, ce que j'ai compris, ce que je ferai aujourd'hui. Remercie. Puis dors avant de prendre la route. Ne conduis jamais après une nuit blanche."
+    },
+    {
+     "texte": "Voilà une nuit vécue seul ou à deux. Mais des croyants se sont passé la lampe pendant plus de cent ans."
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -333,6 +345,9 @@
     },
     {
      "texte": "Prévoyez quelqu'un à l'entrée, une lumière dehors, un numéro d'urgence. Organisez le retour, et qu'aucune femme ne rentre seule dans la nuit. Les mineurs viennent avec leurs parents. Personne ne reçoit une prière à l'écart, porte fermée. Et baissez le son : le voisin musulman, catholique ou fatigué est aussi une personne que Dieu aime."
+    },
+    {
+     "texte": "La nuit est finie, et le jour se lève. C'est maintenant que l'on voit ce qu'elle a changé."
     }
    ],
    "image": "/assets/priere/priere-en-groupe.webp"
@@ -386,6 +401,12 @@
     },
     {
      "texte": "Ce n'est pas ta voix cassée que l'on doit remarquer. C'est ta douceur."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Une nuit de prière n'est pas un exploit : c'est du temps donné à Dieu. Choisis une forme que tu peux tenir, et une seule heure entière vaut mieux qu'une nuit forcée. Dors ensuite, et ne conduis pas. N'en parle pas pour être admiré. Et au matin, que l'on voie ta douceur."
     },
     {
      "sous_titre": "Douze noms"
