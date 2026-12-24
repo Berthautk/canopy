@@ -90,7 +90,7 @@ const APPLICATION = [
   ['nouveautes', 'cloche', 'Nouveautés', 'nouveautes', ''],
   ['annonces', 'annonce', 'Annonces', 'annonces', 'nouvelles rendez vous'],
   ['partager', 'partager', 'Partager Yeshaya', 'partager', 'envoyer app application inviter video lien'],
-  ['ecrire', 'info', 'Nous écrire', 'ecrire', 'contact message whatsapp aide'],
+  ['ecrire', 'info', 'Nous écrire', 'ecrire', 'contact message whatsapp aide berger accompagnement conseil bible livre manuel témoignage'],
   ['apropos', 'info', 'À propos', 'a-propos', 'qui sommes nous'],
   ['confid', 'cadenas', 'Confidentialité', 'confidentialite', 'donnees'],
 ];

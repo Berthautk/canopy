@@ -1,303 +1,306 @@
 {
-  "id": "apotres-05-sauves-par-grace",
-  "titre": "Le frère qui refusa la fête",
-  "serie": "L'enseignement des apôtres",
-  "theme": "Maturité 4",
-  "auteur": "Yeshaya",
-  "resume": "Il n'est jamais parti, et pourtant c'est lui qui est dehors. Peut-on obéir pendant des années, et rester à la porte de la grâce ?",
-  "decision": "Je pose mes comptes, et j'entre dans la joie de mon Père.",
-  "image": "/assets/symboles/mains-ouvertes-lumiere.webp",
-  "verset_de_base": "Ép 2:8-9",
-  "lecture_minutes": 17,
-  "objectifs": [
-    "Comprendre le mot « grâce ».",
-    "Repérer le « Jésus plus quelque chose ».",
-    "Savoir à quoi sert la loi.",
-    "Laisser la grâce changer ma semaine."
-  ],
-  "introduction": "De la musique sort de la maison. On danse à l'intérieur.\n\nDehors, un homme rentre des champs. Il a travaillé. Il entend, il s'arrête, et il appelle un serviteur : que se passe-t-il ?\n\nTon frère est revenu, répond le serviteur. Ton père a tué le veau gras.\n\nLa Bible dit alors : « Il se mit en colère, et ne voulut pas entrer » (Luc 15:28).\n\nNous connaissons tous le premier fils, celui qui est parti, qui a tout dépensé et qui est revenu. On en parle souvent. On parle moins de l'autre. Il n'a jamais quitté la ferme. Il dit même qu'il n'a jamais désobéi. Et à la fin de l'histoire, c'est lui qui est dehors.\n\nJésus l'a raconté devant des gens très religieux, qui se plaignaient de le voir manger avec des pécheurs.\n\nAlors voici la question de cette leçon. Peut-on obéir pendant des années, et rester à la porte de la grâce ?",
-  "sections": [
+ "id": "apotres-05-sauves-par-grace",
+ "titre": "Le frère qui refusa la fête",
+ "serie": "L'enseignement des apôtres",
+ "theme": "Maturité 4",
+ "auteur": "Yeshaya",
+ "resume": "Il n'est jamais parti, et pourtant c'est lui qui est dehors. Peut-on obéir pendant des années, et rester à la porte de la grâce ?",
+ "decision": "Je pose mes comptes, et j'entre dans la joie de mon Père.",
+ "image": "/assets/symboles/mains-ouvertes-lumiere.webp",
+ "verset_de_base": "Ép 2:8-9",
+ "lecture_minutes": 17,
+ "objectifs": [
+  "Comprendre le mot « grâce ».",
+  "Repérer le « Jésus plus quelque chose ».",
+  "Savoir à quoi sert la loi.",
+  "Laisser la grâce changer ma semaine."
+ ],
+ "introduction": "De la musique sort de la maison. On danse à l'intérieur.\n\nDehors, un homme rentre des champs. Il a travaillé. Il entend, il s'arrête, et il appelle un serviteur : que se passe-t-il ?\n\nTon frère est revenu, répond le serviteur. Ton père a tué le veau gras.\n\nLa Bible dit alors : « Il se mit en colère, et ne voulut pas entrer » (Luc 15:28).\n\nNous connaissons tous le premier fils, celui qui est parti, qui a tout dépensé et qui est revenu. On en parle souvent. On parle moins de l'autre. Il n'a jamais quitté la ferme. Il dit même qu'il n'a jamais désobéi. Et à la fin de l'histoire, c'est lui qui est dehors.\n\nJésus l'a raconté devant des gens très religieux, qui se plaignaient de le voir manger avec des pécheurs.\n\nAlors voici la question de cette leçon. Peut-on obéir pendant des années, et rester à la porte de la grâce ?",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "« Il y a tant d'années que je te sers »",
+   "references": [
+    "Luc 15:29"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "« Il y a tant d'années que je te sers »",
-      "references": [
-        "Luc 15:29"
-      ],
-      "blocs": [
-        {
-          "verset": "Lc 15:29"
-        },
-        {
-          "texte": "Écoute comment ce fils parle à son père. Il compte les années. Il compte les ordres suivis. Il compte le chevreau qu'il n'a pas reçu. Et il ne dit pas « mon frère ». Il dit « ton fils »."
-        },
-        {
-          "texte": "Il habitait chez son père comme un employé qui attend sa paie. Il a travaillé dur, et il n'a jamais été heureux."
-        },
-        {
-          "texte": "La grâce, c'est un cadeau que l'on n'a pas mérité. Et ce mot dérange surtout ceux qui ont fait des efforts. Le voleur qui se convertit dit merci. Le croyant sérieux, lui, se demande parfois : « Et moi, alors ? »"
-        },
-        {
-          "texte": "Voici quelques signes. Tu pries, et tu penses que Dieu te doit une réponse. Un nouveau converti chante avec joie, et cela t'agace. Quand tu fais une faute, tu n'oses plus prier pendant trois jours, comme si, d'habitude, c'étaient tes bonnes actions qui ouvraient la porte. Tu connais bien les péchés des autres."
-        },
-        {
-          "texte": "Si tu te reconnais, ne te mets pas à te gronder. Ce serait encore un effort de plus ! Regarde plutôt ce que fait le père. Il « sortit, et le pria d'entrer ». Il quitte sa propre fête pour aller chercher aussi celui-là."
-        }
-      ],
-      "image": "/assets/paysages/champ-de-ble.webp"
+     "verset": "Lc 15:29"
     },
     {
-      "numero": "2",
-      "titre": "Un joug sur le cou",
-      "references": [
-        "Actes 15:10-11"
-      ],
-      "blocs": [
-        {
-          "texte": "Quelques années après la Pentecôte, la même question éclate dans l'Église. Des gens viennent dire aux nouveaux croyants : croire en Jésus, c'est bien, mais cela ne suffit pas. Il faut aussi la circoncision, sinon « vous ne pouvez être sauvés » (Actes 15:1)."
-        },
-        {
-          "texte": "Jésus, plus quelque chose. On se réunit à Jérusalem. On discute longtemps. Puis Pierre se lève."
-        },
-        {
-          "verset": "Ac 15:10-11"
-        },
-        {
-          "texte": "Un joug, c'est la pièce de bois que l'on pose sur le cou des bœufs pour les faire tirer. Pierre dit : nous-mêmes, nous n'avons pas réussi à porter cela. Pourquoi le mettre sur eux ?"
-        },
-        {
-          "texte": "Et regarde sa dernière phrase. On attendrait : « Ils seront sauvés comme nous. » Il dit l'inverse : nous sommes sauvés de la même manière qu'eux. Lui, l'apôtre, passe par la même porte que le dernier arrivé."
-        },
-        {
-          "texte": "Cette décision t'a rejoint. C'est grâce à elle que tu peux devenir chrétien sans changer de peuple."
-        },
-        {
-          "texte": "Quel est le « plus quelque chose » autour de toi ? Jésus, plus telle robe. Jésus, plus telle somme. Jésus, plus telle nourriture interdite. Jésus, plus l'accord du prophète. Certaines de ces habitudes peuvent être bonnes. Mais dès que l'on dit « sans cela, tu n'es pas sauvé », on remet le bois sur le cou."
-        },
-        {
-          "texte": "« C'est pour la liberté que Christ nous a affranchis » (Galates 5:1). Affranchir, c'est rendre libre un esclave. Ne retourne pas à l'attache."
-        }
-      ],
-      "image": "/assets/paysages/collines-vertes.webp"
+     "texte": "Écoute comment ce fils parle à son père. Il compte les années. Il compte les ordres suivis. Il compte le chevreau qu'il n'a pas reçu. Et il ne dit pas « mon frère ». Il dit « ton fils »."
     },
     {
-      "numero": "3",
-      "titre": "Telle que je suis",
-      "references": [
-        "Éphésiens 2:8-9"
-      ],
-      "blocs": [
-        {
-          "texte": "En 1834, à Brighton, en Angleterre, une femme de quarante-cinq ans est malade depuis longtemps. Elle s'appelle Charlotte Elliott. Son frère est pasteur. Il prépare avec d'autres une grande œuvre pour aider une école. Tout le monde est occupé. Elle, elle n'a pas la force."
-        },
-        {
-          "texte": "Elle se sent inutile. Que peut-on offrir à Dieu, quand on n'a plus rien dans les mains ?"
-        },
-        {
-          "texte": "Alors elle se souvient d'un conseil. Des années plus tôt, un pasteur de Genève, César Malan, lui avait dit de venir à Jésus telle qu'elle était. Elle prend une feuille, et elle écrit pour elle-même. L'idée de son poème tient en peu de mots : je viens telle que je suis, sans rien pour me défendre, sinon que ton sang a coulé pour moi, et que tu m'appelles."
-        },
-        {
-          "texte": "Ce texte est devenu l'un des chants les plus connus du monde. Selon un récit, il a rapporté à l'œuvre de son frère plus que tout le reste réuni. On le chante encore, souvent, au moment où quelqu'un vient à Jésus pour la première fois."
-        },
-        {
-          "texte": "Celle qui ne pouvait rien faire avait seulement dit oui à la grâce."
-        },
-        {
-          "verset": "Ép 2:8-9"
-        },
-        {
-          "texte": "« Cela ne vient pas de vous. » Paul le dit pour que personne ne puisse se vanter, et aussi pour que personne ne désespère. Si le salut dépendait de tes forces, que deviendrais-tu le jour où tu n'en as plus ?"
-        },
-        {
-          "texte": "Peut-être que tu attends d'être meilleur pour revenir à Dieu. D'avoir arrêté ceci. D'avoir réglé cela. Viens tel que tu es. Il s'occupera du reste avec toi."
-        }
-      ],
-      "image": "/assets/personnages/femme-biblique.webp"
+     "texte": "Il habitait chez son père comme un employé qui attend sa paie. Il a travaillé dur, et il n'a jamais été heureux."
     },
     {
-      "numero": "4",
-      "titre": "Le miroir et le savon",
-      "references": [
-        "Romains 3:20"
-      ],
-      "blocs": [
-        {
-          "texte": "Alors, à quoi servent les commandements ? Faut-il les jeter ? Non. Ils sont bons. Mais il faut savoir ce qu'ils peuvent faire, et ce qu'ils ne peuvent pas."
-        },
-        {
-          "verset": "Ro 3:20"
-        },
-        {
-          "texte": "La loi est comme un miroir. Le matin, le miroir te montre la tache sur ta joue. Il dit la vérité, et tu en as besoin. Mais personne ne se frotte le visage avec un miroir. Il montre la saleté, il ne l'enlève pas. Pour cela, il faut de l'eau."
-        },
-        {
-          "texte": "Paul prend une autre image. Il dit que la loi a été « comme un pédagogue pour nous conduire à Christ » (Galates 3:24). À son époque, le pédagogue n'était pas le professeur. C'était un serviteur qui accompagnait l'enfant jusque chez le maître, et qui le surveillait en route. Il t'amène à la porte. Ce n'est pas lui qui t'instruit."
-        },
-        {
-          "texte": "La loi nous prend donc par la main, elle nous montre que nous n'y arrivons pas, et elle nous conduit devant Jésus. Lui, il a obéi jusqu'au bout. Et il nous offre sa justice."
-        },
-        {
-          "texte": "« À celui qui ne fait point d'œuvre, mais qui croit en celui qui justifie l'impie, sa foi lui est imputée à justice » (Romains 4:5). Un impie, c'est quelqu'un qui vivait sans Dieu. Justifier, c'est déclarer juste. Imputer, c'est écrire sur le compte de quelqu'un. Dieu ouvre mon compte vide, et il y écrit la justice de Jésus."
-        },
-        {
-          "texte": "Voilà pourquoi tu peux dormir ce soir."
-        }
-      ],
-      "image": "/assets/personnages/homme-lunettes-reflexion.webp"
+     "texte": "La grâce, c'est un cadeau que l'on n'a pas mérité. Et ce mot dérange surtout ceux qui ont fait des efforts. Le voleur qui se convertit dit merci. Le croyant sérieux, lui, se demande parfois : « Et moi, alors ? »"
     },
     {
-      "numero": "5",
-      "titre": "La grâce n'est pas une excuse",
-      "references": [
-        "Romains 6:1-2"
-      ],
-      "blocs": [
-        {
-          "texte": "« Si tout est pardonné, je peux donc faire ce que je veux ? » Paul avait déjà entendu cette phrase."
-        },
-        {
-          "verset": "Ro 6:1-2"
-        },
-        {
-          "texte": "Pense au fils qui est rentré. Son père lui a mis la plus belle robe, un anneau, des sandales. Imagines-tu qu'il dise, le lendemain matin : « Parfait, je repars chez les cochons » ? S'il parle ainsi, c'est qu'il n'a rien compris à ce qui vient de lui arriver."
-        },
-        {
-          "texte": "La grâce ne se contente pas de pardonner. Elle enseigne. Elle « nous enseigne à renoncer à l'impiété et aux convoitises mondaines » (Tite 2:12). Les convoitises, ce sont les envies qui nous commandent. La loi crie de l'extérieur : arrête ! La grâce change ce que l'on aime."
-        },
-        {
-          "texte": "C'est pourquoi la foi véritable finit par se voir. Jacques est direct : « si elle n'a pas les œuvres, elle est morte en elle-même » (Jacques 2:17). Paul et Jacques ne se battent pas. Paul parle à celui qui veut acheter son salut avec ses œuvres. Jacques parle à celui qui dit « je crois » et qui laisse son frère avoir faim."
-        },
-        {
-          "texte": "Un manguier ne porte pas des mangues pour devenir un manguier. Il en porte parce que c'en est un. Mais si, après des années, il n'y a jamais un seul fruit, on a raison de regarder la racine."
-        },
-        {
-          "texte": "Regarde ta semaine. Y a-t-il un geste que la grâce a changé ? Un seul suffit pour dire merci. Aucun ? Alors ne fais pas semblant. Reviens au père, et parle-lui."
-        }
-      ],
-      "image": "/assets/symboles/jeune-pousse.webp"
+     "texte": "Voici quelques signes. Tu pries, et tu penses que Dieu te doit une réponse. Un nouveau converti chante avec joie, et cela t'agace. Quand tu fais une faute, tu n'oses plus prier pendant trois jours, comme si, d'habitude, c'étaient tes bonnes actions qui ouvraient la porte. Tu connais bien les péchés des autres."
     },
     {
-      "numero": "6",
-      "titre": "Le père est sorti deux fois",
-      "references": [
-        "Luc 15:31-32"
-      ],
-      "blocs": [
-        {
-          "texte": "Compte les pas du père dans cette histoire."
-        },
-        {
-          "texte": "Pour le plus jeune, il court. Il ne le laisse pas finir le discours qu'il avait préparé."
-        },
-        {
-          "texte": "Pour l'aîné, il sort aussi. Il ne lui envoie pas un serviteur. Il ne crie pas depuis la porte. Il va le trouver lui-même, et il le prie d'entrer."
-        },
-        {
-          "verset": "Lc 15:31-32"
-        },
-        {
-          "texte": "« Mon enfant. » L'aîné avait parlé comme un employé. Le père lui répond comme à un fils. « Tout ce que j'ai est à toi. » Il n'avait donc jamais eu besoin de gagner un chevreau. Il suffisait de demander."
-        },
-        {
-          "texte": "Puis Jésus s'arrête. Il ne dit pas si l'aîné est entré. La porte est ouverte, on entend la musique, et l'homme est debout dehors. Je crois que Jésus a laissé la fin aux gens qui l'écoutaient. C'était à eux de l'écrire."
-        },
-        {
-          "texte": "C'est à toi, maintenant."
-        },
-        {
-          "texte": "Tu es peut-être le plus jeune, avec l'odeur des cochons sur toi. Rentre. On ne te demandera pas de travailler d'abord comme serviteur."
-        },
-        {
-          "texte": "Tu es peut-être l'aîné. Fatigué, exact, déçu. Personne ne t'a dit merci depuis longtemps. Ton Père est à côté de toi, là, dehors, et il te parle doucement."
-        },
-        {
-          "texte": "Pose tes comptes par terre. Va embrasser celui que tu juges. Et entre. On t'a gardé une place."
-        }
-      ],
-      "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
+     "texte": "Si tu te reconnais, ne te mets pas à te gronder. Ce serait encore un effort de plus ! Regarde plutôt ce que fait le père. Il « sortit, et le pria d'entrer ». Il quitte sa propre fête pour aller chercher aussi celui-là."
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/paysages/champ-de-ble.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Un joug sur le cou",
+   "references": [
+    "Actes 15:10-11"
+   ],
+   "blocs": [
     {
-      "titre": "Merci pour la grâce",
-      "texte": "Seigneur, merci de m'avoir sauvé gratuitement. Je ne peux rien ajouter à ce que Jésus a fait. Je reçois ton salut comme un cadeau."
+     "texte": "Quelques années après la Pentecôte, la même question éclate dans l'Église. Des gens viennent dire aux nouveaux croyants : croire en Jésus, c'est bien, mais cela ne suffit pas. Il faut aussi la circoncision, sinon « vous ne pouvez être sauvés » (Actes 15:1)."
     },
     {
-      "titre": "Libéré du joug",
-      "texte": "Délivre-moi de la peur et du légalisme. Montre-moi les règles humaines que j'ai mises à la place de Jésus."
+     "texte": "Jésus, plus quelque chose. On se réunit à Jérusalem. On discute longtemps. Puis Pierre se lève."
     },
     {
-      "titre": "Enseigné par la grâce",
-      "texte": "Que ta grâce m'enseigne à renoncer au péché et à vivre selon la sagesse, la justice et la piété."
+     "verset": "Ac 15:10-11"
     },
     {
-      "titre": "Une foi agissante",
-      "texte": "Que ma foi se voie dans l'amour concret pour les autres : ma famille, mes voisins, les pauvres."
+     "texte": "Un joug, c'est la pièce de bois que l'on pose sur le cou des bœufs pour les faire tirer. Pierre dit : nous-mêmes, nous n'avons pas réussi à porter cela. Pourquoi le mettre sur eux ?"
+    },
+    {
+     "texte": "Et regarde sa dernière phrase. On attendrait : « Ils seront sauvés comme nous. » Il dit l'inverse : nous sommes sauvés de la même manière qu'eux. Lui, l'apôtre, passe par la même porte que le dernier arrivé."
+    },
+    {
+     "texte": "Cette décision t'a rejoint. C'est grâce à elle que tu peux devenir chrétien sans changer de peuple."
+    },
+    {
+     "texte": "Quel est le « plus quelque chose » autour de toi ? Jésus, plus telle robe. Jésus, plus telle somme. Jésus, plus telle nourriture interdite. Jésus, plus l'accord du prophète. Certaines de ces habitudes peuvent être bonnes. Mais dès que l'on dit « sans cela, tu n'es pas sauvé », on remet le bois sur le cou."
+    },
+    {
+     "texte": "« C'est pour la liberté que Christ nous a affranchis » (Galates 5:1). Affranchir, c'est rendre libre un esclave. Ne retourne pas à l'attache."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/paysages/collines-vertes.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Telle que je suis",
+   "references": [
+    "Éphésiens 2:8-9"
+   ],
+   "blocs": [
     {
-      "question": "Comment le fils aîné parle-t-il à son père ?",
-      "choix": [
-        "Comme un ami",
-        "Comme un employé qui compte ses années",
-        "Il ne lui parle pas"
-      ],
-      "reponse": 1,
-      "explication": "« Il y a tant d'années que je te sers » (Luc 15:29).",
-      "section": "1"
+     "texte": "En 1834, à Brighton, en Angleterre, une femme de quarante-cinq ans est malade depuis longtemps. Elle s'appelle Charlotte Elliott. Son frère est pasteur. Il prépare avec d'autres une grande œuvre pour aider une école. Tout le monde est occupé. Elle, elle n'a pas la force."
     },
     {
-      "question": "Qu'a décidé Pierre devant l'assemblée de Jérusalem ?",
-      "choix": [
-        "Il faut ajouter des règles à la foi",
-        "Chacun fait comme il veut",
-        "Tous sont sauvés par la grâce, de la même manière"
-      ],
-      "reponse": 2,
-      "explication": "« C'est par la grâce du Seigneur Jésus que nous croyons être sauvés » (Actes 15:11).",
-      "section": "2"
+     "texte": "Elle se sent inutile. Que peut-on offrir à Dieu, quand on n'a plus rien dans les mains ?"
     },
     {
-      "question": "À quoi ressemble la loi de Dieu ?",
-      "choix": [
-        "À un miroir : elle montre la tache, elle ne la lave pas",
-        "À un savon",
-        "À une échelle pour monter au ciel"
-      ],
-      "reponse": 0,
-      "explication": "« C'est par la loi que vient la connaissance du péché » (Romains 3:20).",
-      "section": "4"
+     "texte": "Alors elle se souvient d'un conseil. Des années plus tôt, un pasteur de Genève, César Malan, lui avait dit de venir à Jésus telle qu'elle était. Elle prend une feuille, et elle écrit pour elle-même. L'idée de son poème tient en peu de mots : je viens telle que je suis, sans rien pour me défendre, sinon que ton sang a coulé pour moi, et que tu m'appelles."
     },
     {
-      "question": "La grâce permet-elle de continuer à pécher ?",
-      "choix": [
-        "Oui, puisque tout est pardonné",
-        "Non : elle nous enseigne une vie nouvelle",
-        "Seulement un peu"
-      ],
-      "reponse": 1,
-      "explication": "« Loin de là ! » répond Paul (Romains 6:2).",
-      "section": "5"
+     "texte": "Ce texte est devenu l'un des chants les plus connus du monde. Selon un récit, il a rapporté à l'œuvre de son frère plus que tout le reste réuni. On le chante encore, souvent, au moment où quelqu'un vient à Jésus pour la première fois."
     },
     {
-      "question": "Comment l'histoire des deux fils finit-elle ?",
-      "choix": [
-        "L'aîné entre",
-        "L'aîné s'en va",
-        "On ne sait pas : c'est à nous d'écrire la fin"
-      ],
-      "reponse": 2,
-      "explication": "Jésus s'arrête sur l'invitation du père (Luc 15:32).",
-      "section": "6"
+     "texte": "Celle qui ne pouvait rien faire avait seulement dit oui à la grâce."
+    },
+    {
+     "verset": "Ép 2:8-9"
+    },
+    {
+     "texte": "« Cela ne vient pas de vous. » Paul le dit pour que personne ne puisse se vanter, et aussi pour que personne ne désespère. Si le salut dépendait de tes forces, que deviendrais-tu le jour où tu n'en as plus ?"
+    },
+    {
+     "texte": "Peut-être que tu attends d'être meilleur pour revenir à Dieu. D'avoir arrêté ceci. D'avoir réglé cela. Viens tel que tu es. Il s'occupera du reste avec toi."
     }
-  ],
-  "devoir": [
-    "Lis Luc 15:11-32 en te mettant à la place de l'aîné.",
-    "Apprends Éphésiens 2:8-9.",
-    "Fais un geste de fête pour quelqu'un que tu juges."
-  ],
-  "prieres_liees": [],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/personnages/femme-biblique.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Le miroir et le savon",
+   "references": [
+    "Romains 3:20"
+   ],
+   "blocs": [
+    {
+     "texte": "Alors, à quoi servent les commandements ? Faut-il les jeter ? Non. Ils sont bons. Mais il faut savoir ce qu'ils peuvent faire, et ce qu'ils ne peuvent pas."
+    },
+    {
+     "verset": "Ro 3:20"
+    },
+    {
+     "texte": "La loi est comme un miroir. Le matin, le miroir te montre la tache sur ta joue. Il dit la vérité, et tu en as besoin. Mais personne ne se frotte le visage avec un miroir. Il montre la saleté, il ne l'enlève pas. Pour cela, il faut de l'eau."
+    },
+    {
+     "texte": "Paul prend une autre image. Il dit que la loi a été « comme un pédagogue pour nous conduire à Christ » (Galates 3:24). À son époque, le pédagogue n'était pas le professeur. C'était un serviteur qui accompagnait l'enfant jusque chez le maître, et qui le surveillait en route. Il t'amène à la porte. Ce n'est pas lui qui t'instruit."
+    },
+    {
+     "texte": "La loi nous prend donc par la main, elle nous montre que nous n'y arrivons pas, et elle nous conduit devant Jésus. Lui, il a obéi jusqu'au bout. Et il nous offre sa justice."
+    },
+    {
+     "texte": "« À celui qui ne fait point d'œuvre, mais qui croit en celui qui justifie l'impie, sa foi lui est imputée à justice » (Romains 4:5). Un impie, c'est quelqu'un qui vivait sans Dieu. Justifier, c'est déclarer juste. Imputer, c'est écrire sur le compte de quelqu'un. Dieu ouvre mon compte vide, et il y écrit la justice de Jésus."
+    },
+    {
+     "texte": "Voilà pourquoi tu peux dormir ce soir."
+    }
+   ],
+   "image": "/assets/personnages/homme-lunettes-reflexion.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "La grâce n'est pas une excuse",
+   "references": [
+    "Romains 6:1-2"
+   ],
+   "blocs": [
+    {
+     "texte": "« Si tout est pardonné, je peux donc faire ce que je veux ? » Paul avait déjà entendu cette phrase."
+    },
+    {
+     "verset": "Ro 6:1-2"
+    },
+    {
+     "texte": "Pense au fils qui est rentré. Son père lui a mis la plus belle robe, un anneau, des sandales. Imagines-tu qu'il dise, le lendemain matin : « Parfait, je repars chez les cochons » ? S'il parle ainsi, c'est qu'il n'a rien compris à ce qui vient de lui arriver."
+    },
+    {
+     "texte": "La grâce ne se contente pas de pardonner. Elle enseigne. Elle « nous enseigne à renoncer à l'impiété et aux convoitises mondaines » (Tite 2:12). Les convoitises, ce sont les envies qui nous commandent. La loi crie de l'extérieur : arrête ! La grâce change ce que l'on aime."
+    },
+    {
+     "texte": "C'est pourquoi la foi véritable finit par se voir. Jacques est direct : « si elle n'a pas les œuvres, elle est morte en elle-même » (Jacques 2:17). Paul et Jacques ne se battent pas. Paul parle à celui qui veut acheter son salut avec ses œuvres. Jacques parle à celui qui dit « je crois » et qui laisse son frère avoir faim."
+    },
+    {
+     "texte": "Un manguier ne porte pas des mangues pour devenir un manguier. Il en porte parce que c'en est un. Mais si, après des années, il n'y a jamais un seul fruit, on a raison de regarder la racine."
+    },
+    {
+     "texte": "Regarde ta semaine. Y a-t-il un geste que la grâce a changé ? Un seul suffit pour dire merci. Aucun ? Alors ne fais pas semblant. Reviens au père, et parle-lui."
+    }
+   ],
+   "image": "/assets/symboles/jeune-pousse.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Le père est sorti deux fois",
+   "references": [
+    "Luc 15:31-32"
+   ],
+   "blocs": [
+    {
+     "texte": "Compte les pas du père dans cette histoire."
+    },
+    {
+     "texte": "Pour le plus jeune, il court. Il ne le laisse pas finir le discours qu'il avait préparé."
+    },
+    {
+     "texte": "Pour l'aîné, il sort aussi. Il ne lui envoie pas un serviteur. Il ne crie pas depuis la porte. Il va le trouver lui-même, et il le prie d'entrer."
+    },
+    {
+     "verset": "Lc 15:31-32"
+    },
+    {
+     "texte": "« Mon enfant. » L'aîné avait parlé comme un employé. Le père lui répond comme à un fils. « Tout ce que j'ai est à toi. » Il n'avait donc jamais eu besoin de gagner un chevreau. Il suffisait de demander."
+    },
+    {
+     "texte": "Puis Jésus s'arrête. Il ne dit pas si l'aîné est entré. La porte est ouverte, on entend la musique, et l'homme est debout dehors. Je crois que Jésus a laissé la fin aux gens qui l'écoutaient. C'était à eux de l'écrire."
+    },
+    {
+     "texte": "C'est à toi, maintenant."
+    },
+    {
+     "texte": "Tu es peut-être le plus jeune, avec l'odeur des cochons sur toi. Rentre. On ne te demandera pas de travailler d'abord comme serviteur."
+    },
+    {
+     "texte": "Tu es peut-être l'aîné. Fatigué, exact, déçu. Personne ne t'a dit merci depuis longtemps. Ton Père est à côté de toi, là, dehors, et il te parle doucement."
+    },
+    {
+     "texte": "Pose tes comptes par terre. Va embrasser celui que tu juges. Et entre. On t'a gardé une place."
+    }
+   ],
+   "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Merci pour la grâce",
+   "texte": "Seigneur, merci de m'avoir sauvé gratuitement. Je ne peux rien ajouter à ce que Jésus a fait. Je reçois ton salut comme un cadeau."
+  },
+  {
+   "titre": "Libéré du joug",
+   "texte": "Délivre-moi de la peur et du légalisme. Montre-moi les règles humaines que j'ai mises à la place de Jésus."
+  },
+  {
+   "titre": "Enseigné par la grâce",
+   "texte": "Que ta grâce m'enseigne à renoncer au péché et à vivre selon la sagesse, la justice et la piété."
+  },
+  {
+   "titre": "Une foi agissante",
+   "texte": "Que ma foi se voie dans l'amour concret pour les autres : ma famille, mes voisins, les pauvres."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Comment le fils aîné parle-t-il à son père ?",
+   "choix": [
+    "Comme un ami",
+    "Comme un employé qui compte ses années",
+    "Il ne lui parle pas"
+   ],
+   "reponse": 1,
+   "explication": "« Il y a tant d'années que je te sers » (Luc 15:29).",
+   "section": "1"
+  },
+  {
+   "question": "Qu'a décidé Pierre devant l'assemblée de Jérusalem ?",
+   "choix": [
+    "Il faut ajouter des règles à la foi",
+    "Chacun fait comme il veut",
+    "Tous sont sauvés par la grâce, de la même manière"
+   ],
+   "reponse": 2,
+   "explication": "« C'est par la grâce du Seigneur Jésus que nous croyons être sauvés » (Actes 15:11).",
+   "section": "2"
+  },
+  {
+   "question": "À quoi ressemble la loi de Dieu ?",
+   "choix": [
+    "À un miroir : elle montre la tache, elle ne la lave pas",
+    "À un savon",
+    "À une échelle pour monter au ciel"
+   ],
+   "reponse": 0,
+   "explication": "« C'est par la loi que vient la connaissance du péché » (Romains 3:20).",
+   "section": "4"
+  },
+  {
+   "question": "La grâce permet-elle de continuer à pécher ?",
+   "choix": [
+    "Oui, puisque tout est pardonné",
+    "Non : elle nous enseigne une vie nouvelle",
+    "Seulement un peu"
+   ],
+   "reponse": 1,
+   "explication": "« Loin de là ! » répond Paul (Romains 6:2).",
+   "section": "5"
+  },
+  {
+   "question": "Comment l'histoire des deux fils finit-elle ?",
+   "choix": [
+    "L'aîné entre",
+    "L'aîné s'en va",
+    "On ne sait pas : c'est à nous d'écrire la fin"
+   ],
+   "reponse": 2,
+   "explication": "Jésus s'arrête sur l'invitation du père (Luc 15:32).",
+   "section": "6"
+  }
+ ],
+ "devoir": [
+  "Lis Luc 15:11-32 en te mettant à la place de l'aîné.",
+  "Apprends Éphésiens 2:8-9.",
+  "Fais un geste de fête pour quelqu'un que tu juges."
+ ],
+ "prieres_liees": [],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Deux fils étaient perdus : l'un loin de la maison, l'autre dans la cour. Le père est sorti pour les deux. Quel que soit l'endroit où tu te trouves, il est en train de venir vers toi. Entreras-tu ?",
+ "fin": "complet",
+ "examen": "Fais-tu des comptes avec Dieu, comme le frère aîné ? Qui n'arrives-tu pas à fêter, parce qu'il ne le mérite pas ? Pose tes comptes, et entre."
 }

@@ -4,6 +4,8 @@ const MOTS = {
   'enseignement-foyer-selon-le-coeur-de-dieu': 'mariage couple mari femme époux famille dot divorce',
   'enseignement-chretien-et-copinage': 'fiançailles petit ami petite amie amoureux célibat célibataire couple sexualité',
   'enseignement-chretien-et-polygamie': 'mariage couple deuxième femme deuxième bureau maîtresse infidélité stérilité veuve',
+  'enseignement-nouvelle-naissance': 'nouvelle naissance naître de nouveau né de nouveau Nicodème régénération',
+  'enseignement-examine-toi': 'examen de conscience s’examiner dix vierges lampes huile',
   'enseignement-peches-subtils': 'conscience péché caché mensonge médisance jalousie orgueil sainteté',
   'enseignement-chretien-et-musique': 'chanson chant louange adoration danse instruments',
   'enseignement-chretien-et-mode': 'vêtements habits habillement maquillage mèches bijoux pudeur beauté',

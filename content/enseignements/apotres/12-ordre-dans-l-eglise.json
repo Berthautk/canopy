@@ -1,288 +1,291 @@
 {
-  "id": "apotres-12-ordre-dans-l-eglise",
-  "titre": "Le conseil du beau-père",
-  "serie": "L'enseignement des apôtres",
-  "theme": "Maturité 4",
-  "auteur": "Yeshaya",
-  "resume": "Du matin au soir, Moïse fait tout, tout seul. Son beau-père regarde, puis il dit la vérité. Anciens, diacres, membres : comment Dieu veut-il que son Église soit conduite ?",
-  "decision": "Je cherche qui porte tout seul, et je propose de porter avec lui.",
-  "image": "/assets/vie-chretienne/eglise-batiment.webp",
-  "verset_de_base": "Tt 1:5",
-  "lecture_minutes": 17,
-  "objectifs": [
-    "Comprendre à quoi servent les anciens et les diacres.",
-    "Savoir ce que Dieu demande à un responsable.",
-    "Respecter sans avoir peur.",
-    "Trouver ma place dans le corps."
-  ],
-  "introduction": "Le soleil se lève, et Moïse s'assoit. Le peuple est debout devant lui. Le soleil se couche, et le peuple est encore là.\n\nChacun apporte son problème. Une dispute, une dette, une question sur Dieu. Et Moïse répond à tous, un par un, tout seul.\n\nCe jour-là, il a un visiteur : Jéthro, son beau-père. Jéthro regarde toute la journée. Puis il pose une question toute simple : « Pourquoi sièges-tu seul » (Exode 18:14), alors que tout ce peuple attend ?\n\nMoïse avait vu un buisson en feu. Il avait vu la mer s'ouvrir. Et il avait besoin qu'un vieil homme lui dise : « Ce que tu fais n'est pas bien » (Exode 18:17).\n\nUne Église peut s'épuiser de la même façon. Un seul fait tout, et les autres attendent. Comment Dieu veut-il que sa famille soit conduite ? Et toi, où est ta place dans la file ?",
-  "sections": [
+ "id": "apotres-12-ordre-dans-l-eglise",
+ "titre": "Le conseil du beau-père",
+ "serie": "L'enseignement des apôtres",
+ "theme": "Maturité 4",
+ "auteur": "Yeshaya",
+ "resume": "Du matin au soir, Moïse fait tout, tout seul. Son beau-père regarde, puis il dit la vérité. Anciens, diacres, membres : comment Dieu veut-il que son Église soit conduite ?",
+ "decision": "Je cherche qui porte tout seul, et je propose de porter avec lui.",
+ "image": "/assets/vie-chretienne/eglise-batiment.webp",
+ "verset_de_base": "Tt 1:5",
+ "lecture_minutes": 17,
+ "objectifs": [
+  "Comprendre à quoi servent les anciens et les diacres.",
+  "Savoir ce que Dieu demande à un responsable.",
+  "Respecter sans avoir peur.",
+  "Trouver ma place dans le corps."
+ ],
+ "introduction": "Le soleil se lève, et Moïse s'assoit. Le peuple est debout devant lui. Le soleil se couche, et le peuple est encore là.\n\nChacun apporte son problème. Une dispute, une dette, une question sur Dieu. Et Moïse répond à tous, un par un, tout seul.\n\nCe jour-là, il a un visiteur : Jéthro, son beau-père. Jéthro regarde toute la journée. Puis il pose une question toute simple : « Pourquoi sièges-tu seul » (Exode 18:14), alors que tout ce peuple attend ?\n\nMoïse avait vu un buisson en feu. Il avait vu la mer s'ouvrir. Et il avait besoin qu'un vieil homme lui dise : « Ce que tu fais n'est pas bien » (Exode 18:17).\n\nUne Église peut s'épuiser de la même façon. Un seul fait tout, et les autres attendent. Comment Dieu veut-il que sa famille soit conduite ? Et toi, où est ta place dans la file ?",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "« Tu t'épuiseras toi-même »",
+   "references": [
+    "Exode 18:18"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "« Tu t'épuiseras toi-même »",
-      "references": [
-        "Exode 18:18"
-      ],
-      "blocs": [
-        {
-          "verset": "Ex 18:18"
-        },
-        {
-          "texte": "Jéthro voit deux victimes. Moïse, qui va tomber. Et le peuple, qui attend du matin au soir. Quand un seul homme porte tout, on croit que lui seul souffre. En réalité, les autres souffrent aussi. Ils n'apprennent rien, et ils ne servent à rien."
-        },
-        {
-          "texte": "Le conseil est simple. Garde ce que toi seul peux faire : prier pour eux, enseigner. Et pour le reste, choisis des gens de confiance. Pas les plus riches. Pas tes cousins. Des hommes « craignant Dieu », « intègres », c'est-à-dire honnêtes, et « ennemis de la cupidité » (Exode 18:21), que l'argent n'achète pas."
-        },
-        {
-          "texte": "Et Moïse a écouté. Le grand Moïse a changé d'organisation, parce qu'un homme plus âgé lui avait dit la vérité avec affection."
-        },
-        {
-          "texte": "Paul parle comme Jéthro. Il laisse Tite en Crète « afin que tu mettes en ordre ce qui reste à régler » (Tite 1:5). L'ordre n'est pas l'ennemi de l'Esprit. Les rives n'empêchent pas le fleuve de couler. Sans elles, il n'y a qu'un marécage."
-        },
-        {
-          "texte": "Si tu portes trop, à l'église ou à la maison, écoute aujourd'hui la question de Jéthro : pourquoi seul ? Est-ce que personne ne veut t'aider ? Ou est-ce que tu n'as jamais laissé quelqu'un essayer, parce qu'il ferait moins bien que toi ?"
-        }
-      ],
-      "image": "/assets/photos/grandir-pasteur-enseigne.webp"
+     "verset": "Ex 18:18"
     },
     {
-      "numero": "2",
-      "titre": "Des bergers, pas des chefs",
-      "references": [
-        "1 Pierre 5:2-3"
-      ],
-      "blocs": [
-        {
-          "verset": "1 P 5:2-3"
-        },
-        {
-          "texte": "Paître un troupeau, c'est le conduire là où il peut manger. Dans le Nouveau Testament, ceux qui font cela portent plusieurs noms : anciens, évêques, pasteurs. « Ancien » parle de la maturité. « Évêque » veut dire : celui qui veille sur les autres. « Pasteur » veut dire berger. Dans les textes, ces mots désignent souvent les mêmes personnes."
-        },
-        {
-          "texte": "Selon les Églises, on s'organise ensuite autrement. Certaines ont des évêques, d'autres un conseil d'anciens, d'autres laissent l'assemblée décider. Ce n'est pas ce qui rend une Église vraie ou fausse. Mais deux choses ne changent pas."
-        },
-        {
-          "texte": "La première : ils sont plusieurs. Paul et Barnabas « firent nommer des anciens dans chaque Église » (Actes 14:23). Même un apôtre n'aimait pas laisser un homme tout seul au-dessus des autres."
-        },
-        {
-          "texte": "La deuxième : le troupeau n'est pas à eux. Il appartient au Seigneur, qui « s'est acquise » son Église « par son propre sang » (Actes 20:28). Un pasteur ne devrait donc jamais dire « mes brebis » comme on dit « ma voiture »."
-        },
-        {
-          "texte": "Jésus avait tracé la limite. Les chefs des nations commandent durement, dit-il. « Il n'en sera pas de même au milieu de vous. Mais quiconque veut être grand parmi vous, qu'il soit votre serviteur » (Matthieu 20:26)."
-        }
-      ],
-      "image": "/assets/paysages/moutons-au-paturage.webp"
+     "texte": "Jéthro voit deux victimes. Moïse, qui va tomber. Et le peuple, qui attend du matin au soir. Quand un seul homme porte tout, on croit que lui seul souffre. En réalité, les autres souffrent aussi. Ils n'apprennent rien, et ils ne servent à rien."
     },
     {
-      "numero": "3",
-      "titre": "L'homme qui frappait aux portes",
-      "references": [
-        "Actes 20:28"
-      ],
-      "blocs": [
-        {
-          "texte": "Angleterre, au dix-septième siècle. Un pasteur à la santé fragile, Richard Baxter, arrive à Kidderminster, une ville de tisserands. À son arrivée, raconte-t-il, il y avait à peu près une famille par rue où l'on priait Dieu."
-        },
-        {
-          "texte": "Il prêche. Mais il découvre que des gens l'écoutent depuis des années, et n'ont pas compris les choses les plus simples. Alors il change de méthode. Deux jours par semaine, lui et un collègue rencontrent les familles, une à une, chacune environ une heure. Ils posent des questions, ils écoutent, ils expliquent, ils prient. En un an, ils voient toute la paroisse : près de huit cents familles."
-        },
-        {
-          "texte": "Et la ville change. Baxter écrit que, plus tard, dans certaines rues, on ne trouvait plus une seule famille qui ne priait pas."
-        },
-        {
-          "texte": "Il n'a pas trouvé un secret nouveau. Il a frappé aux portes, et il est revenu."
-        },
-        {
-          "verset": "Ac 20:28"
-        },
-        {
-          "texte": "« À vous-mêmes, et à tout le troupeau. » À tout le troupeau : pas seulement aux grands donateurs, ni à ceux qui habitent près de la route."
-        },
-        {
-          "texte": "Si tu es responsable, compte tes dernières visites. Combien chez ceux qui ne peuvent rien t'apporter ? Et n'oublie pas le « vous-mêmes ». Un berger qui ne mange pas finit par tomber dans le champ."
-        },
-        {
-          "texte": "Si tu n'es pas responsable, tu peux faire comme le collègue de Baxter. Propose : « Pasteur, donnez-moi trois familles à visiter. »"
-        }
-      ],
-      "image": "/assets/evangelisation/dialogue-avec-un-ancien.webp"
+     "texte": "Le conseil est simple. Garde ce que toi seul peux faire : prier pour eux, enseigner. Et pour le reste, choisis des gens de confiance. Pas les plus riches. Pas tes cousins. Des hommes « craignant Dieu », « intègres », c'est-à-dire honnêtes, et « ennemis de la cupidité » (Exode 18:21), que l'argent n'achète pas."
     },
     {
-      "numero": "4",
-      "titre": "Ce que Paul regarde d'abord",
-      "references": [
-        "1 Timothée 3:2"
-      ],
-      "blocs": [
-        {
-          "verset": "1 Ti 3:2"
-        },
-        {
-          "texte": "Lis toute la liste, dans 1 Timothée 3 et dans Tite 1. Elle surprend. Paul ne demande presque aucun talent. Une seule compétence : savoir enseigner. Tout le reste parle du caractère."
-        },
-        {
-          "texte": "Est-il maître de lui ? Boit-il ? Est-il violent ? Aime-t-il l'argent ? Ouvre-t-il sa porte ? Comment traite-t-il sa femme et ses enfants ? Que disent de lui les voisins qui ne vont pas à l'église, le boutiquier, le propriétaire ?"
-        },
-        {
-          "texte": "Autrement dit, si tu veux connaître un homme, ne regarde pas l'estrade. Demande à son épouse, et à celui à qui il doit de l'argent."
-        },
-        {
-          "texte": "Paul ajoute : pas « un nouveau converti, de peur qu'enflé d'orgueil » il ne tombe (1 Timothée 3:6). On abîme beaucoup de gens en leur donnant un micro trop tôt. Un homme connu se convertit, et trois mois après, on le fait prêcher partout. Aime-le davantage : laisse-le grandir."
-        },
-        {
-          "texte": "« Irréprochable » ne veut pas dire parfait. Sinon, personne ne servirait. Cela veut dire : on ne trouve pas chez lui une faute grave et cachée. Et une maison où l'on souffre n'est pas toujours la faute du père ou de la mère. Des parents fidèles peuvent avoir un enfant qui part."
-        },
-        {
-          "texte": "Ces qualités ne sont pas réservées aux responsables. Elles décrivent un adulte en Christ. Laquelle te manque le plus ? Demande à quelqu'un qui vit avec toi. Et accepte la réponse."
-        }
-      ],
-      "image": "/assets/famille-quotidien/famille-lecture.webp"
+     "texte": "Et Moïse a écouté. Le grand Moïse a changé d'organisation, parce qu'un homme plus âgé lui avait dit la vérité avec affection."
     },
     {
-      "numero": "5",
-      "titre": "Ceux qui portent les plats",
-      "references": [
-        "Actes 6:3-4"
-      ],
-      "blocs": [
-        {
-          "texte": "À Jérusalem, les apôtres font exactement ce que Jéthro avait conseillé. Des veuves sont oubliées dans les distributions. Ils ne prennent pas les plats eux-mêmes, et ils ne disent pas que ce n'est pas important. Ils font choisir sept hommes."
-        },
-        {
-          "verset": "Ac 6:3-4"
-        },
-        {
-          "texte": "« Diacre » veut dire serviteur, celui qui sert à table. Pour distribuer de la nourriture, on demande des hommes pleins de l'Esprit et de sagesse ! Il n'y a donc pas de petit service chez Dieu. Celui qui tient la caisse, celle qui lave les gobelets, celui qui répare le toit, celle qui accompagne à l'hôpital font une œuvre spirituelle."
-        },
-        {
-          "texte": "Paul donne une règle prudente : « Qu'on les éprouve d'abord » (1 Timothée 3:10). Éprouver, c'est mettre à l'essai. Confie une petite caisse avant la grande. Et que l'on soit toujours deux pour compter l'argent. Ce n'est pas de la méfiance. C'est une protection pour celui qui compte."
-        },
-        {
-          "texte": "Et Paul nomme une femme : Phœbé, « diaconesse de l'Église de Cenchrées ». Il dit qu'elle « a donné aide à plusieurs et à moi-même » (Romains 16:1-2). Beaucoup pensent que c'est elle qui a porté la lettre aux Romains. Priscille enseignait avec son mari. Lydie ouvrait sa maison."
-        },
-        {
-          "texte": "Les Églises ne sont pas d'accord sur toutes les places que les femmes peuvent occuper, en particulier celle d'ancien ou de pasteur. Des croyants sérieux lisent les textes autrement. Suis ton église, avec respect. Mais personne ne peut dire que Dieu n'emploie pas les femmes. Et si une sœur travaille autant qu'un homme, qu'elle soit remerciée comme lui, à haute voix."
-        }
-      ],
-      "image": "/assets/vie-chretienne/entraide-don.webp"
+     "texte": "Paul parle comme Jéthro. Il laisse Tite en Crète « afin que tu mettes en ordre ce qui reste à régler » (Tite 1:5). L'ordre n'est pas l'ennemi de l'Esprit. Les rives n'empêchent pas le fleuve de couler. Sans elles, il n'y a qu'un marécage."
     },
     {
-      "numero": "6",
-      "titre": "Obéir, reprendre, trouver sa place",
-      "references": [
-        "Hébreux 13:17"
-      ],
-      "blocs": [
-        {
-          "verset": "Hé 13:17"
-        },
-        {
-          "texte": "Ce verset est beau, et on l'a parfois transformé en bâton. Lis la raison : ils veillent sur vos âmes, et ils en rendront compte. On suit un berger parce qu'il veille. Et on le suit vers Dieu, pas à la place de Dieu. S'il te demande un péché, ton argent en secret ou ton corps, tu ne lui dois plus aucune obéissance."
-        },
-        {
-          "texte": "Un responsable peut-il être repris ? Oui. Paul met deux garde-fous. Pas d'accusation sans « deux ou trois témoins », parce qu'une rumeur peut tuer un innocent. Mais ceux qui pèchent, « reprends-les devant tous » (1 Timothée 5:19-20). Et pour un crime, on n'attend pas de réunir des témoins : on protège la victime, et on prévient la justice."
-        },
-        {
-          "texte": "Paul l'a fait avec Pierre lui-même, à Antioche. Pierre s'était mis à éviter la table des croyants d'une autre origine, par peur de ce que l'on dirait. « Je lui résistai en face » (Galates 2:11), écrit Paul. Plus tard, Pierre parlera de lui comme d'un frère bien-aimé (2 Pierre 3:15). On peut reprendre un homme, et rester son frère."
-        },
-        {
-          "texte": "Faut-il changer d'église ? Pas pour une chaise, un chant ou un titre que tu n'as pas reçu. Oui, si l'Évangile n'y est plus, ou si l'on t'y fait du mal. Pars alors sans salir, et ne reste pas seul."
-        },
-        {
-          "texte": "Enfin, ta place. « Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part » (1 Corinthiens 12:27). Le pied n'est pas une main ratée. Qu'est-ce que tu fais avec joie, et qui aide les autres ? Commence par là."
-        },
-        {
-          "texte": "La Bible dit de Jéthro qu'il est ensuite reparti dans son pays. Il n'a pas pris la direction du peuple. Il a seulement vu un homme fatigué, et il a dit une parole vraie."
-        },
-        {
-          "texte": "Regarde autour de toi, dimanche. Qui est assis là, seul, depuis le matin ? Va lui poser la question : « Et si nous portions cela à deux ? »"
-        }
-      ],
-      "image": "/assets/vie-chretienne/groupe-etude-biblique.webp"
+     "texte": "Si tu portes trop, à l'église ou à la maison, écoute aujourd'hui la question de Jéthro : pourquoi seul ? Est-ce que personne ne veut t'aider ? Ou est-ce que tu n'as jamais laissé quelqu'un essayer, parce qu'il ferait moins bien que toi ?"
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/photos/grandir-pasteur-enseigne.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Des bergers, pas des chefs",
+   "references": [
+    "1 Pierre 5:2-3"
+   ],
+   "blocs": [
     {
-      "titre": "Les bergers de mon église",
-      "texte": "Seigneur, je prie pour mon pasteur et les anciens de mon église. Garde-les dans l'humilité, la pureté et la vérité. Fortifie-les quand ils sont fatigués."
+     "verset": "1 P 5:2-3"
     },
     {
-      "titre": "Les serviteurs",
-      "texte": "Bénis les diacres et tous ceux qui servent dans l'ombre. Donne-leur la joie dans leur service."
+     "texte": "Paître un troupeau, c'est le conduire là où il peut manger. Dans le Nouveau Testament, ceux qui font cela portent plusieurs noms : anciens, évêques, pasteurs. « Ancien » parle de la maturité. « Évêque » veut dire : celui qui veille sur les autres. « Pasteur » veut dire berger. Dans les textes, ces mots désignent souvent les mêmes personnes."
     },
     {
-      "titre": "Un cœur soumis et libre",
-      "texte": "Donne-moi un cœur qui accepte d'être conduit et corrigé, sans idolâtrer aucun homme, en restant attaché à ta Parole."
+     "texte": "Selon les Églises, on s'organise ensuite autrement. Certaines ont des évêques, d'autres un conseil d'anciens, d'autres laissent l'assemblée décider. Ce n'est pas ce qui rend une Église vraie ou fausse. Mais deux choses ne changent pas."
     },
     {
-      "titre": "Ma place dans le corps",
-      "texte": "Montre-moi le don que tu m'as confié, et la place où je dois servir dans mon église."
+     "texte": "La première : ils sont plusieurs. Paul et Barnabas « firent nommer des anciens dans chaque Église » (Actes 14:23). Même un apôtre n'aimait pas laisser un homme tout seul au-dessus des autres."
+    },
+    {
+     "texte": "La deuxième : le troupeau n'est pas à eux. Il appartient au Seigneur, qui « s'est acquise » son Église « par son propre sang » (Actes 20:28). Un pasteur ne devrait donc jamais dire « mes brebis » comme on dit « ma voiture »."
+    },
+    {
+     "texte": "Jésus avait tracé la limite. Les chefs des nations commandent durement, dit-il. « Il n'en sera pas de même au milieu de vous. Mais quiconque veut être grand parmi vous, qu'il soit votre serviteur » (Matthieu 20:26)."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/paysages/moutons-au-paturage.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "L'homme qui frappait aux portes",
+   "references": [
+    "Actes 20:28"
+   ],
+   "blocs": [
     {
-      "question": "Que voit Jéthro en regardant Moïse travailler seul ?",
-      "choix": [
-        "Que Moïse et le peuple vont s'épuiser",
-        "Que Moïse est paresseux",
-        "Que tout va bien"
-      ],
-      "reponse": 0,
-      "explication": "« Tu t'épuiseras toi-même, et tu épuiseras ce peuple » (Exode 18:18).",
-      "section": "1"
+     "texte": "Angleterre, au dix-septième siècle. Un pasteur à la santé fragile, Richard Baxter, arrive à Kidderminster, une ville de tisserands. À son arrivée, raconte-t-il, il y avait à peu près une famille par rue où l'on priait Dieu."
     },
     {
-      "question": "À qui appartient le troupeau ?",
-      "choix": [
-        "Au pasteur",
-        "À celui qui donne le plus",
-        "Au Seigneur"
-      ],
-      "reponse": 2,
-      "explication": "« Non comme dominant », dit Pierre (1 Pierre 5:3).",
-      "section": "2"
+     "texte": "Il prêche. Mais il découvre que des gens l'écoutent depuis des années, et n'ont pas compris les choses les plus simples. Alors il change de méthode. Deux jours par semaine, lui et un collègue rencontrent les familles, une à une, chacune environ une heure. Ils posent des questions, ils écoutent, ils expliquent, ils prient. En un an, ils voient toute la paroisse : près de huit cents familles."
     },
     {
-      "question": "Comment Richard Baxter a-t-il aidé sa ville ?",
-      "choix": [
-        "Avec un grand bâtiment",
-        "En visitant les familles, une à une",
-        "En parlant plus fort"
-      ],
-      "reponse": 1,
-      "explication": "Près de huit cents familles en un an. Paul demande de veiller sur « tout le troupeau » (Actes 20:28).",
-      "section": "3"
+     "texte": "Et la ville change. Baxter écrit que, plus tard, dans certaines rues, on ne trouvait plus une seule famille qui ne priait pas."
     },
     {
-      "question": "Que regarde surtout Paul chez un futur ancien ?",
-      "choix": [
-        "Son caractère et sa maison",
-        "Sa richesse",
-        "Sa voix"
-      ],
-      "reponse": 0,
-      "explication": "« Irréprochable, mari d'une seule femme, sobre, modéré » (1 Timothée 3:2).",
-      "section": "4"
+     "texte": "Il n'a pas trouvé un secret nouveau. Il a frappé aux portes, et il est revenu."
     },
     {
-      "question": "Un responsable me demande un péché, ou un secret honteux. Que faire ?",
-      "choix": [
-        "Obéir quand même",
-        "Attendre qu'il change",
-        "Refuser, me protéger et en parler"
-      ],
-      "reponse": 2,
-      "explication": "On suit un berger vers Dieu, pas à la place de Dieu.",
-      "section": "6"
+     "verset": "Ac 20:28"
+    },
+    {
+     "texte": "« À vous-mêmes, et à tout le troupeau. » À tout le troupeau : pas seulement aux grands donateurs, ni à ceux qui habitent près de la route."
+    },
+    {
+     "texte": "Si tu es responsable, compte tes dernières visites. Combien chez ceux qui ne peuvent rien t'apporter ? Et n'oublie pas le « vous-mêmes ». Un berger qui ne mange pas finit par tomber dans le champ."
+    },
+    {
+     "texte": "Si tu n'es pas responsable, tu peux faire comme le collègue de Baxter. Propose : « Pasteur, donnez-moi trois familles à visiter. »"
     }
-  ],
-  "devoir": [
-    "Lis Exode 18:13-27 et 1 Timothée 3:1-13.",
-    "Prie chaque jour pour un responsable, par son nom.",
-    "Propose un service précis dimanche : trois familles à visiter, une salle à ranger, un enfant à garder."
-  ],
-  "prieres_liees": [],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/evangelisation/dialogue-avec-un-ancien.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Ce que Paul regarde d'abord",
+   "references": [
+    "1 Timothée 3:2"
+   ],
+   "blocs": [
+    {
+     "verset": "1 Ti 3:2"
+    },
+    {
+     "texte": "Lis toute la liste, dans 1 Timothée 3 et dans Tite 1. Elle surprend. Paul ne demande presque aucun talent. Une seule compétence : savoir enseigner. Tout le reste parle du caractère."
+    },
+    {
+     "texte": "Est-il maître de lui ? Boit-il ? Est-il violent ? Aime-t-il l'argent ? Ouvre-t-il sa porte ? Comment traite-t-il sa femme et ses enfants ? Que disent de lui les voisins qui ne vont pas à l'église, le boutiquier, le propriétaire ?"
+    },
+    {
+     "texte": "Autrement dit, si tu veux connaître un homme, ne regarde pas l'estrade. Demande à son épouse, et à celui à qui il doit de l'argent."
+    },
+    {
+     "texte": "Paul ajoute : pas « un nouveau converti, de peur qu'enflé d'orgueil » il ne tombe (1 Timothée 3:6). On abîme beaucoup de gens en leur donnant un micro trop tôt. Un homme connu se convertit, et trois mois après, on le fait prêcher partout. Aime-le davantage : laisse-le grandir."
+    },
+    {
+     "texte": "« Irréprochable » ne veut pas dire parfait. Sinon, personne ne servirait. Cela veut dire : on ne trouve pas chez lui une faute grave et cachée. Et une maison où l'on souffre n'est pas toujours la faute du père ou de la mère. Des parents fidèles peuvent avoir un enfant qui part."
+    },
+    {
+     "texte": "Ces qualités ne sont pas réservées aux responsables. Elles décrivent un adulte en Christ. Laquelle te manque le plus ? Demande à quelqu'un qui vit avec toi. Et accepte la réponse."
+    }
+   ],
+   "image": "/assets/famille-quotidien/famille-lecture.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Ceux qui portent les plats",
+   "references": [
+    "Actes 6:3-4"
+   ],
+   "blocs": [
+    {
+     "texte": "À Jérusalem, les apôtres font exactement ce que Jéthro avait conseillé. Des veuves sont oubliées dans les distributions. Ils ne prennent pas les plats eux-mêmes, et ils ne disent pas que ce n'est pas important. Ils font choisir sept hommes."
+    },
+    {
+     "verset": "Ac 6:3-4"
+    },
+    {
+     "texte": "« Diacre » veut dire serviteur, celui qui sert à table. Pour distribuer de la nourriture, on demande des hommes pleins de l'Esprit et de sagesse ! Il n'y a donc pas de petit service chez Dieu. Celui qui tient la caisse, celle qui lave les gobelets, celui qui répare le toit, celle qui accompagne à l'hôpital font une œuvre spirituelle."
+    },
+    {
+     "texte": "Paul donne une règle prudente : « Qu'on les éprouve d'abord » (1 Timothée 3:10). Éprouver, c'est mettre à l'essai. Confie une petite caisse avant la grande. Et que l'on soit toujours deux pour compter l'argent. Ce n'est pas de la méfiance. C'est une protection pour celui qui compte."
+    },
+    {
+     "texte": "Et Paul nomme une femme : Phœbé, « diaconesse de l'Église de Cenchrées ». Il dit qu'elle « a donné aide à plusieurs et à moi-même » (Romains 16:1-2). Beaucoup pensent que c'est elle qui a porté la lettre aux Romains. Priscille enseignait avec son mari. Lydie ouvrait sa maison."
+    },
+    {
+     "texte": "Les Églises ne sont pas d'accord sur toutes les places que les femmes peuvent occuper, en particulier celle d'ancien ou de pasteur. Des croyants sérieux lisent les textes autrement. Suis ton église, avec respect. Mais personne ne peut dire que Dieu n'emploie pas les femmes. Et si une sœur travaille autant qu'un homme, qu'elle soit remerciée comme lui, à haute voix."
+    }
+   ],
+   "image": "/assets/vie-chretienne/entraide-don.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Obéir, reprendre, trouver sa place",
+   "references": [
+    "Hébreux 13:17"
+   ],
+   "blocs": [
+    {
+     "verset": "Hé 13:17"
+    },
+    {
+     "texte": "Ce verset est beau, et on l'a parfois transformé en bâton. Lis la raison : ils veillent sur vos âmes, et ils en rendront compte. On suit un berger parce qu'il veille. Et on le suit vers Dieu, pas à la place de Dieu. S'il te demande un péché, ton argent en secret ou ton corps, tu ne lui dois plus aucune obéissance."
+    },
+    {
+     "texte": "Un responsable peut-il être repris ? Oui. Paul met deux garde-fous. Pas d'accusation sans « deux ou trois témoins », parce qu'une rumeur peut tuer un innocent. Mais ceux qui pèchent, « reprends-les devant tous » (1 Timothée 5:19-20). Et pour un crime, on n'attend pas de réunir des témoins : on protège la victime, et on prévient la justice."
+    },
+    {
+     "texte": "Paul l'a fait avec Pierre lui-même, à Antioche. Pierre s'était mis à éviter la table des croyants d'une autre origine, par peur de ce que l'on dirait. « Je lui résistai en face » (Galates 2:11), écrit Paul. Plus tard, Pierre parlera de lui comme d'un frère bien-aimé (2 Pierre 3:15). On peut reprendre un homme, et rester son frère."
+    },
+    {
+     "texte": "Faut-il changer d'église ? Pas pour une chaise, un chant ou un titre que tu n'as pas reçu. Oui, si l'Évangile n'y est plus, ou si l'on t'y fait du mal. Pars alors sans salir, et ne reste pas seul."
+    },
+    {
+     "texte": "Enfin, ta place. « Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part » (1 Corinthiens 12:27). Le pied n'est pas une main ratée. Qu'est-ce que tu fais avec joie, et qui aide les autres ? Commence par là."
+    },
+    {
+     "texte": "La Bible dit de Jéthro qu'il est ensuite reparti dans son pays. Il n'a pas pris la direction du peuple. Il a seulement vu un homme fatigué, et il a dit une parole vraie."
+    },
+    {
+     "texte": "Regarde autour de toi, dimanche. Qui est assis là, seul, depuis le matin ? Va lui poser la question : « Et si nous portions cela à deux ? »"
+    }
+   ],
+   "image": "/assets/vie-chretienne/groupe-etude-biblique.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Les bergers de mon église",
+   "texte": "Seigneur, je prie pour mon pasteur et les anciens de mon église. Garde-les dans l'humilité, la pureté et la vérité. Fortifie-les quand ils sont fatigués."
+  },
+  {
+   "titre": "Les serviteurs",
+   "texte": "Bénis les diacres et tous ceux qui servent dans l'ombre. Donne-leur la joie dans leur service."
+  },
+  {
+   "titre": "Un cœur soumis et libre",
+   "texte": "Donne-moi un cœur qui accepte d'être conduit et corrigé, sans idolâtrer aucun homme, en restant attaché à ta Parole."
+  },
+  {
+   "titre": "Ma place dans le corps",
+   "texte": "Montre-moi le don que tu m'as confié, et la place où je dois servir dans mon église."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Que voit Jéthro en regardant Moïse travailler seul ?",
+   "choix": [
+    "Que Moïse et le peuple vont s'épuiser",
+    "Que Moïse est paresseux",
+    "Que tout va bien"
+   ],
+   "reponse": 0,
+   "explication": "« Tu t'épuiseras toi-même, et tu épuiseras ce peuple » (Exode 18:18).",
+   "section": "1"
+  },
+  {
+   "question": "À qui appartient le troupeau ?",
+   "choix": [
+    "Au pasteur",
+    "À celui qui donne le plus",
+    "Au Seigneur"
+   ],
+   "reponse": 2,
+   "explication": "« Non comme dominant », dit Pierre (1 Pierre 5:3).",
+   "section": "2"
+  },
+  {
+   "question": "Comment Richard Baxter a-t-il aidé sa ville ?",
+   "choix": [
+    "Avec un grand bâtiment",
+    "En visitant les familles, une à une",
+    "En parlant plus fort"
+   ],
+   "reponse": 1,
+   "explication": "Près de huit cents familles en un an. Paul demande de veiller sur « tout le troupeau » (Actes 20:28).",
+   "section": "3"
+  },
+  {
+   "question": "Que regarde surtout Paul chez un futur ancien ?",
+   "choix": [
+    "Son caractère et sa maison",
+    "Sa richesse",
+    "Sa voix"
+   ],
+   "reponse": 0,
+   "explication": "« Irréprochable, mari d'une seule femme, sobre, modéré » (1 Timothée 3:2).",
+   "section": "4"
+  },
+  {
+   "question": "Un responsable me demande un péché, ou un secret honteux. Que faire ?",
+   "choix": [
+    "Obéir quand même",
+    "Attendre qu'il change",
+    "Refuser, me protéger et en parler"
+   ],
+   "reponse": 2,
+   "explication": "On suit un berger vers Dieu, pas à la place de Dieu.",
+   "section": "6"
+  }
+ ],
+ "devoir": [
+  "Lis Exode 18:13-27 et 1 Timothée 3:1-13.",
+  "Prie chaque jour pour un responsable, par son nom.",
+  "Propose un service précis dimanche : trois familles à visiter, une salle à ranger, un enfant à garder."
+ ],
+ "prieres_liees": [],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Jéthro a vu Moïse porter seul tout un peuple, et il lui a dit que ce n'était pas bien. Il y a un poids que personne ne peut porter seul : son propre péché. Jésus propose de le prendre. Le lui as-tu donné ?",
+ "fin": "court",
+ "examen": "Veux-tu tout contrôler, parce que tu ne fais confiance à personne ? Ou bien laisses-tu un autre s'épuiser pendant que tu regardes ?"
 }

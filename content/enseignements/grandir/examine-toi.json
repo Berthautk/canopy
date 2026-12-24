@@ -1,0 +1,633 @@
+{
+ "serie": "Grandir",
+ "theme": "Salut",
+ "auteur": "Yeshaya",
+ "id": "enseignement-examine-toi",
+ "titre": "Minuit, et la lampe s'éteint",
+ "resume": "Dix jeunes filles attendent le même époux, et leurs lampes se ressemblent. À minuit, cinq s'éteignent. Que verrais-tu si l'on approchait la lumière de tes relations, de ton argent, de tes paroles, de tes secrets et de ton amour pour Jésus ?",
+ "decision": "Je laisse Dieu regarder ma lampe aujourd'hui, et je règle avec lui, cette semaine, la chose qu'il m'a montrée.",
+ "image": "/assets/nouveau-converti/priere-a-la-bougie.webp",
+ "verset_de_base": "2 Co 13:5",
+ "fin": "complet",
+ "examen": "Laquelle des cinq lampes a baissé : les relations, l'argent, les paroles, les secrets, ou l'amour pour Jésus ? Ne les prends pas toutes ce soir. Prends celle que Dieu t'a montrée, et choisis ton premier pas.",
+ "objectifs": [
+  "Comprendre l'histoire des dix jeunes filles, et pourquoi Jésus la raconte.",
+  "Apprendre à s'examiner devant Dieu, sans se mentir et sans s'écraser.",
+  "Regarder cinq endroits de sa vie : les relations, l'argent, les paroles, les secrets et l'amour pour Jésus.",
+  "Savoir où l'on en est avec Jésus, et faire la paix avec Dieu aujourd'hui."
+ ],
+ "sujets": [
+  {
+   "titre": "Sonde-moi, ô Dieu",
+   "texte": "Demandons à Dieu de regarder notre cœur, et de nous montrer une chose précise à changer. (Psaume 139:23-24)"
+  },
+  {
+   "titre": "Des relations réparées",
+   "texte": "Présentons à Dieu ceux avec qui nous sommes fâchés, et demandons-lui la force de faire le premier pas. (Matthieu 5:23-24)"
+  },
+  {
+   "titre": "Un seul maître",
+   "texte": "Prions afin que l'argent ne commande plus nos choix, et que nous soyons honnêtes et généreux. (Matthieu 6:24)"
+  },
+  {
+   "titre": "La lumière dans le secret",
+   "texte": "Prions pour ceux qui portent un péché caché, afin qu'ils trouvent le courage d'en parler et de le quitter. (Proverbes 28:13)"
+  },
+  {
+   "titre": "Le premier amour",
+   "texte": "Demandons à Jésus de rallumer notre amour pour lui. (Apocalypse 2:4-5)"
+  },
+  {
+   "titre": "Prêts pour sa venue",
+   "texte": "Prions pour ceux qui ne savent pas où ils iront, afin qu'ils viennent à Jésus pendant que la porte est ouverte. (Matthieu 25:13)"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Qu'est-ce qui séparait les cinq sages des cinq folles ?",
+   "choix": [
+    "Les sages n'avaient pas dormi",
+    "Les sages avaient pris de l'huile dans des vases",
+    "Les sages étaient arrivées les premières"
+   ],
+   "reponse": 1,
+   "explication": "« Les sages prirent, avec leurs lampes, de l'huile dans des vases. » (Matthieu 25:4)",
+   "section": "1"
+  },
+  {
+   "question": "Pourquoi les sages ne pouvaient-elles pas donner leur huile ?",
+   "choix": [
+    "Parce que chacun répond de lui-même devant Dieu",
+    "Parce qu'elles étaient méchantes",
+    "Parce que l'huile était interdite"
+   ],
+   "reponse": 0,
+   "explication": "« Chacun de nous rendra compte à Dieu pour lui-même. » (Romains 14:12)",
+   "section": "4"
+  },
+  {
+   "question": "Que dit l'époux à travers la porte ?",
+   "choix": [
+    "« Vous êtes en retard »",
+    "« Je ne vous connais pas »",
+    "« Revenez demain »"
+   ],
+   "reponse": 1,
+   "explication": "Matthieu 25:12.",
+   "section": "5"
+  },
+  {
+   "question": "Que demande David à Dieu dans le Psaume 139 ?",
+   "choix": [
+    "De sonder son cœur",
+    "De punir ses voisins",
+    "De lui donner une grande maison"
+   ],
+   "reponse": 0,
+   "explication": "« Sonde-moi, ô Dieu, et connais mon cœur ! » (Psaume 139:23)",
+   "section": "6"
+  },
+  {
+   "question": "Quelle personne obtient miséricorde, selon les Proverbes ?",
+   "choix": [
+    "Celle qui cache bien ses fautes",
+    "Celle qui les avoue et les délaisse",
+    "Celle qui n'a jamais rien fait"
+   ],
+   "reponse": 1,
+   "explication": "Proverbes 28:13.",
+   "section": "10"
+  },
+  {
+   "question": "Quels sont les trois pas pour revenir au premier amour ?",
+   "choix": [
+    "Payer, jeûner, voyager",
+    "Se souvenir, se repentir, refaire ses premières œuvres",
+    "Attendre, pleurer, oublier"
+   ],
+   "reponse": 1,
+   "explication": "Apocalypse 2:5.",
+   "section": "11"
+  }
+ ],
+ "devoir": [
+  "Prends cinq minutes de silence, sans téléphone. Redis lentement la prière du Psaume 139:23-24, puis écris ce qui te vient.",
+  "Écris les cinq lampes sur une feuille. Mets une croix devant celle qui a baissé.",
+  "Choisis un seul pas pour cette semaine, et note le jour : un appel, une excuse, un remboursement, un aveu.",
+  "Dis ce pas à une personne mûre et sûre, qui priera pour toi et te demandera des nouvelles."
+ ],
+ "prieres_liees": [
+  "theme:priere-moment-de-repentance",
+  "theme:priere-connaitre-jesus"
+ ],
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "Dix lampes sur la route",
+   "references": [
+    "Mt 25:1-4"
+   ],
+   "blocs": [
+    {
+     "texte": "Commençons par écouter l'histoire. Les disciples ont demandé à Jésus quand il reviendrait. Il leur répond que personne ne connaît le jour. Et puisqu'on ne connaît pas le jour, il leur explique comment attendre."
+    },
+    {
+     "sous_titre": "Une nuit de noces"
+    },
+    {
+     "verset": "Mt 25:1-4"
+    },
+    {
+     "texte": "En ce temps-là, un mariage était une affaire de tout le village. L'époux venait dans la nuit, et l'on allait à sa rencontre avec des lumières. Ces dix jeunes filles ont été choisies pour cela. C'est un honneur, et elles l'ont accepté."
+    },
+    {
+     "texte": "Jésus dit tout de suite que cinq sont sages et que cinq sont folles. Il nous donne le secret dès le début, à nous qui écoutons. Mais dans l'histoire, personne ne le sait. Elles non plus, d'ailleurs. Aucune des cinq ne se dit en partant : « Je suis folle. »"
+    },
+    {
+     "sous_titre": "Une seule petite différence"
+    },
+    {
+     "texte": "Qu'ont-elles fait de si terrible ? Elles n'ont rien volé, elles n'ont insulté personne. Elles ont oublié quelque chose, et elles l'ont peut-être su. Peut-être se sont-elles dit : « Il ne va pas tarder. Cela suffira. »"
+    },
+    {
+     "texte": "Les sages, elles, ont pris un vase d'huile en plus de la lampe. C'est lourd, ce n'est pas joli dans une fête, et cela ne se voit pas dans le noir. La seule différence entre les dix était donc une chose que personne ne remarquait. Et c'est sur cette chose que tout s'est joué."
+    },
+    {
+     "texte": "Jésus ne nous dit pas ce que représente l'huile, et l'on a proposé bien des réponses. Restons près de ce qu'il montre : au-dehors, tout était pareil. Au-dedans, il manquait l'essentiel. Mais avant de parler de ce qui les sépare, regardons ce qu'elles ont en commun, car c'est là que l'histoire devient inquiétante."
+    }
+   ]
+  },
+  {
+   "numero": "2",
+   "titre": "Elles se ressemblaient toutes",
+   "references": [
+    "Mt 25:5"
+   ],
+   "blocs": [
+    {
+     "texte": "Si l'on avait pris une photo de ces dix jeunes filles, tu n'aurais pas pu dire lesquelles entreraient. Faisons la liste."
+    },
+    {
+     "sous_titre": "Toutes attendaient"
+    },
+    {
+     "texte": "Les dix croyaient que l'époux viendrait. Aucune n'est restée à la maison en disant que c'était une légende. Elles étaient au bon endroit, avec les bonnes personnes, pour la bonne raison. Aujourd'hui, elles seraient toutes à l'église, elles chanteraient les mêmes chants, et elles diraient toutes : « Jésus revient bientôt. »"
+    },
+    {
+     "sous_titre": "Toutes avaient une lampe"
+    },
+    {
+     "texte": "La lampe, c'est ce que l'on voit. C'est le nom de chrétien, la Bible sous le bras, le « Dieu te bénisse » au téléphone. Les cinq folles avaient tout cela, et leur lampe brûlait même au départ. On peut briller un certain temps avec ce qui reste d'hier, ou avec la foi de ses parents."
+    },
+    {
+     "sous_titre": "Toutes se sont endormies"
+    },
+    {
+     "verset": "Mt 25:5"
+    },
+    {
+     "texte": "Ce détail étonne. Jésus ne dit pas que les folles ont dormi et que les sages ont veillé. Elles ont toutes dormi. Il ne nous présente donc pas cinq femmes parfaites et cinq femmes perdues. Les sages aussi étaient fatiguées, et elles ont fermé les yeux comme les autres."
+    },
+    {
+     "texte": "C'est une bonne nouvelle pour toi, si tu te sens faible. Ce n'est pas la fatigue qui a laissé les cinq autres dehors. On peut être sage et avoir sommeil. Mais on ne peut pas remplacer l'huile par de la bonne volonté. Et cela, elles vont le découvrir au plus mauvais moment."
+    }
+   ]
+  },
+  {
+   "numero": "3",
+   "titre": "Minuit",
+   "references": [
+    "Mt 25:6-8"
+   ],
+   "blocs": [
+    {
+     "texte": "Il y a des choses que l'on ne sait qu'au moment où l'on en a besoin. On découvre que la corde du puits est usée quand elle casse. On découvre qu'un ami est vrai quand on est à l'hôpital."
+    },
+    {
+     "sous_titre": "Le cri"
+    },
+    {
+     "verset": "Mt 25:6-8"
+    },
+    {
+     "texte": "Le cri n'a pas créé le problème. Il l'a montré. À huit heures du soir, leurs lampes étaient déjà presque vides, mais qui s'en souciait ? Tout le monde riait, et la nuit semblait longue."
+    },
+    {
+     "texte": "Dans une vie, il y a plusieurs minuits. Une maladie, un licenciement, un deuil, une grande tentation : la lampe vacille, et l'on voit ce qu'il y avait dedans. Et puis il y a le dernier minuit, celui où Jésus reviendra, ou celui où nous irons vers lui. Personne ne sait quand. Jésus termine l'histoire sur ce point : « Veillez donc, puisque vous ne savez ni le jour, ni l'heure » (Matthieu 25:13)."
+    },
+    {
+     "sous_titre": "Le grand service qu'un petit minuit peut te rendre"
+    },
+    {
+     "texte": "On se plaint quand la vie nous secoue. Mais il vaut mieux voir baisser sa lampe un soir ordinaire, quand le marchand est encore ouvert. Peut-être qu'en ce moment, quelque chose te secoue. Et si c'était un cri d'avertissement, et non une punition ?"
+    },
+    {
+     "texte": "Les cinq folles ont maintenant compris. Il reste une solution, et elle paraît simple. Leurs amies ont de l'huile. Il suffit de demander."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "L'huile ne se prête pas",
+   "references": [
+    "Mt 25:9",
+    "Rm 14:12"
+   ],
+   "blocs": [
+    {
+     "texte": "C'est l'endroit de l'histoire qui nous gêne. Les sages refusent. Sont-elles donc égoïstes ?"
+    },
+    {
+     "sous_titre": "Une réponse qui paraît dure"
+    },
+    {
+     "verset": "Mt 25:9"
+    },
+    {
+     "texte": "Entre voisins, on se prête du sel, un marteau, de l'argent. Les sages auraient sûrement partagé leur pain. Mais il y a des choses qui ne se partagent pas, même avec la meilleure volonté du monde. Un ami peut t'accompagner jusqu'à la salle d'opération. Il ne peut pas guérir à ta place."
+    },
+    {
+     "sous_titre": "La foi de ta mère"
+    },
+    {
+     "texte": "Combien de gens comptent sur l'huile des autres ! « Ma mère est une grande femme de prière. » « Mon mari est diacre. » « Notre pasteur prie pour nous. » Remercie Dieu pour ces personnes, car elles sont une grande bénédiction. Mais le jour où l'époux arrive, chacun tient sa propre lampe."
+    },
+    {
+     "texte": "Paul le dit aux Romains en une phrase que l'on oublie facilement :"
+    },
+    {
+     "verset": "Rm 14:12"
+    },
+    {
+     "texte": "« Chacun de nous », et « pour lui-même ». Pas pour son voisin de banc, pas pour son mari, pas pour ces chrétiens hypocrites dont on aime tant parler. Devant Dieu, je ne pourrai pas dire : « Regarde celui-là. » Il ne me posera pas de question sur celui-là."
+    },
+    {
+     "texte": "Pendant que les cinq courent dans la nuit chercher un marchand, l'époux arrive."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "De l'autre côté de la porte",
+   "references": [
+    "Mt 25:10-12"
+   ],
+   "blocs": [
+    {
+     "texte": "Il y a de la musique, de la lumière, des rires. Puis il y a un bruit de porte. Jésus le raconte avec très peu de mots."
+    },
+    {
+     "sous_titre": "« Seigneur, Seigneur »"
+    },
+    {
+     "verset": "Mt 25:10-12"
+    },
+    {
+     "texte": "« Je ne vous connais pas. » Il ne dit pas : « Vous êtes en retard. » Il ne dit pas : « Vos lampes sont vilaines. » Le vrai problème n'était pas l'heure. C'était la relation. Elles connaissaient son nom, elles connaissaient le chemin, et lui ne les connaissait pas."
+    },
+    {
+     "texte": "Ce n'est pas la seule fois où Jésus parle ainsi. Dans le sermon sur la montagne, il annonce que certains lui rappelleront ce qu'ils ont fait en son nom : des prophéties, des miracles. Et il leur dira : « Je ne vous ai jamais connus » (Matthieu 7:23). Il n'a pas dit : « Je ne vous connais plus. » Il a dit « jamais »."
+    },
+    {
+     "sous_titre": "Être connu de lui"
+    },
+    {
+     "texte": "Pense à un homme célèbre. Tu connais sa voix, sa maison, le nom de ses enfants. Tu peux raconter sa vie à tout le monde. Mais si tu frappes chez lui ce soir, le gardien te demandera : « Est-ce qu'il vous connaît ? » Voilà la question."
+    },
+    {
+     "texte": "On ne se fait pas connaître de Jésus en faisant beaucoup de choses pour lui. On se laisse connaître de lui. On lui ouvre la maison, même la chambre en désordre. On lui parle de ce que l'on n'a dit à personne. Et c'est exactement ce que beaucoup de gens actifs dans l'église évitent de faire."
+    },
+    {
+     "texte": "Alors, faisons-le maintenant. Mais comment s'examiner sans tomber dans la peur ?"
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Regarder sa lampe sans la casser",
+   "references": [
+    "2 Co 13:5",
+    "Ps 139:23-24"
+   ],
+   "blocs": [
+    {
+     "texte": "Il y a deux mauvaises façons de s'examiner. La première, c'est de regarder très vite et de dire : « Tout va bien. » La seconde, c'est de se fouiller jour et nuit, et de se condamner pour tout. Dieu nous en montre une troisième."
+    },
+    {
+     "sous_titre": "Un ordre, et il est pour les chrétiens"
+    },
+    {
+     "texte": "Les Corinthiens aimaient examiner Paul. Ils se demandaient s'il était un vrai apôtre. Il leur répond en retournant la lampe vers eux :"
+    },
+    {
+     "verset": "2 Co 13:5"
+    },
+    {
+     "texte": "Il ne leur dit pas : « Examinez votre voisin. » Il leur donne aussi la bonne question : est-ce que Jésus-Christ est en vous ? S'examiner, ce n'est donc pas compter ses péchés et ses bonnes actions pour faire le total. C'est chercher si quelqu'un habite la maison."
+    },
+    {
+     "sous_titre": "Demander à Dieu de tenir la lampe"
+    },
+    {
+     "texte": "Nous sommes de mauvais juges de nous-mêmes. Les uns s'excusent de tout, les autres s'accusent de tout. David avait trouvé une meilleure manière :"
+    },
+    {
+     "verset": "Ps 139:23-24"
+    },
+    {
+     "texte": "Il ne dit pas : « Je vais me sonder. » Il dit : « Sonde-moi. » Quand tu vas chez un bon médecin, tu lui montres où tu as mal. Tu n'as pas peur qu'il trouve la maladie, car il la cherche pour la soigner. Dieu te connaît déjà. Il n'attend pas de découvrir quelque chose. Il attend que tu le laisses entrer."
+    },
+    {
+     "sous_titre": "Reconnaître la voix"
+    },
+    {
+     "texte": "Comment savoir si c'est Dieu qui te parle, ou l'accusateur ? L'accusateur dit : « Tu es nul, tout est perdu, cache-toi. » C'est vague, et cela te pousse loin de Dieu. L'Esprit de Dieu, lui, est précis. Il te montre une chose, il l'appelle par son nom, et il te dit : « Viens, on va s'en occuper. »"
+    },
+    {
+     "texte": "Garde cela en tête. Nous allons maintenant approcher cinq lampes, l'une après l'autre. Pour chacune, il y aura une question. Ne cours pas. Si l'une d'elles te touche, arrête-toi, et parle à Dieu avant de continuer."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "La première lampe : avec qui es-tu fâché ?",
+   "references": [
+    "1 Jn 4:20",
+    "Mt 5:23-24"
+   ],
+   "blocs": [
+    {
+     "texte": "Commençons par la maison, le quartier, la famille. Car c'est là, bien avant l'église, que l'on voit si une lampe brûle."
+    },
+    {
+     "sous_titre": "Le frère que l'on voit"
+    },
+    {
+     "texte": "Jean a passé des années près de Jésus. Devenu vieux, il écrit aux chrétiens, et il est d'une grande douceur. Mais sur ce point, il est très direct :"
+    },
+    {
+     "verset": "1 Jn 4:20"
+    },
+    {
+     "texte": "Il est facile d'aimer Dieu dans un chant. Dieu ne nous emprunte pas d'argent, et il ne ronfle pas la nuit. Mais le frère que l'on voit, lui, nous a blessés. La belle-sœur a dit quelque chose au mariage. Le voisin a déplacé la borne du champ. Et l'on change de trottoir depuis trois ans."
+    },
+    {
+     "texte": "Remarque que Jean ne dit pas : « S'il hait son frère, il aime Dieu un peu moins. » Il dit que c'est un menteur. Pour lui, les deux amours tiennent ensemble, comme les deux côtés d'une même feuille."
+    },
+    {
+     "sous_titre": "Laisse là ton offrande"
+    },
+    {
+     "texte": "Jésus va encore plus loin. Il imagine un homme qui est déjà devant l'autel, son offrande dans les mains, et qui se souvient :"
+    },
+    {
+     "verset": "Mt 5:23-24"
+    },
+    {
+     "texte": "Remarque qui a quelque chose contre qui. Jésus ne dit pas : « Si tu as quelque chose contre ton frère. » Il dit : si ton frère a quelque chose contre toi. Ta part, c'est de faire le premier pas. Tu ne peux pas obliger l'autre à ouvrir sa porte. Mais tu peux aller frapper."
+    },
+    {
+     "texte": "Faire la paix ne veut pas dire se remettre en danger. Si une personne t'a frappé ou abusé de toi, tu peux remettre ta colère à Dieu sans retourner chez elle, et demander de l'aide à des gens sûrs."
+    },
+    {
+     "sous_titre": "Question devant la première lampe"
+    },
+    {
+     "texte": "Quel visage as-tu vu en lisant ces lignes ? Dis son nom à Dieu, et demande-lui quel est ton premier pas."
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "La deuxième lampe : qui est ton maître ?",
+   "references": [
+    "Mt 6:24",
+    "Lc 12:15"
+   ],
+   "blocs": [
+    {
+     "texte": "La lampe suivante se trouve dans la poche. On peut parler longtemps de sa foi. Mais regarde ce qu'un homme fait de son argent, et tu verras souvent ce qu'il croit."
+    },
+    {
+     "sous_titre": "Deux maîtres"
+    },
+    {
+     "verset": "Mt 6:24"
+    },
+    {
+     "texte": "Mamon, c'est la richesse. Jésus en parle comme d'une personne, comme d'un maître qui donne des ordres. Et c'est bien ainsi que cela se passe. L'argent dit : « Mens un peu, c'est pour ta famille. » Il dit : « Travaille aussi dimanche, tu prieras plus tard. » Il dit : « N'aide pas celui-là, tu vas manquer. » Et l'on obéit."
+    },
+    {
+     "texte": "Tu penses peut-être : « Je suis pauvre, cette question n'est pas pour moi. » Mais on peut servir Mamon sans avoir un sou. Il suffit de penser à l'argent en s'endormant et en se réveillant, d'envier ceux qui en ont, et d'être prêt à presque tout pour en avoir."
+    },
+    {
+     "sous_titre": "Une vie plus grande que des biens"
+    },
+    {
+     "texte": "Un jour, un homme interrompt Jésus pour une histoire d'héritage avec son frère. On connaît cela dans toutes nos familles. Jésus refuse de faire le partage, et il dit à la foule :"
+    },
+    {
+     "verset": "Lc 12:15"
+    },
+    {
+     "texte": "Travailler est bon, et vouloir nourrir ses enfants est juste. Le danger commence quand la vie devient seulement cela. Demande-toi comment l'argent entre chez toi, et comment il en sort. Entre-t-il proprement ? En sort-il parfois avec joie, pour quelqu'un qui en a besoin ?"
+    },
+    {
+     "sous_titre": "Question devant la deuxième lampe"
+    },
+    {
+     "texte": "S'il fallait choisir ce mois-ci entre une somme d'argent et une chose que Dieu demande, laquelle gagnerait ? Et y a-t-il un argent qui n'est pas à toi, et que tu dois rendre ?"
+    }
+   ]
+  },
+  {
+   "numero": "9",
+   "titre": "La troisième lampe : que dit ta bouche ?",
+   "references": [
+    "Jc 1:26",
+    "Lc 6:45"
+   ],
+   "blocs": [
+    {
+     "texte": "Nous approchons maintenant la lumière d'un tout petit endroit. Il ne pèse presque rien, et il peut brûler une famille entière."
+    },
+    {
+     "sous_titre": "Une religion qui ne vaut rien"
+    },
+    {
+     "texte": "Jacques est un homme pratique. Il écrit à des croyants qui aiment écouter de belles prédications. Et il leur donne un test très court :"
+    },
+    {
+     "verset": "Jc 1:26"
+    },
+    {
+     "texte": "« Vaine » veut dire vide. Une lampe sans huile, justement. Un homme peut jeûner, prêcher, chanter en langues, et rentrer chez lui insulter sa femme. Une femme peut passer la nuit en prière, et passer la matinée à détruire une autre femme au téléphone. Jacques dit que cet homme « trompe son cœur ». Il se croit religieux. Il est le seul à le croire, avec quelques amis."
+    },
+    {
+     "sous_titre": "Un robinet et une citerne"
+    },
+    {
+     "texte": "Pourquoi la bouche est-elle si importante ? Jésus l'explique :"
+    },
+    {
+     "verset": "Lc 6:45"
+    },
+    {
+     "texte": "Quand l'eau du robinet est sale, on ne lave pas le robinet. On va voir la citerne. Nos paroles font la même chose. Elles nous montrent ce qui remplit la réserve. Quand on est poussé par surprise, ce n'est pas un accident qui sort de notre bouche. C'est ce qu'il y avait dedans."
+    },
+    {
+     "texte": "Pense à hier. Pas à toute ta vie, seulement à hier. Qu'as-tu dit à la maison ? Qu'as-tu écrit dans un groupe ? As-tu répété une histoire sans savoir si elle était vraie ? As-tu promis une chose que tu savais ne pas pouvoir faire ? As-tu dit « tout va bien, gloire à Dieu », alors que tu mentais à un frère qui voulait t'aider ?"
+    },
+    {
+     "sous_titre": "Question devant la troisième lampe"
+    },
+    {
+     "texte": "Si l'on écoutait l'enregistrement de ta journée d'hier, qu'est-ce que l'on entendrait dans ta réserve ? Y a-t-il une personne à qui tu dois dire : « J'ai mal parlé, pardonne-moi » ?"
+    }
+   ]
+  },
+  {
+   "numero": "10",
+   "titre": "La quatrième lampe : quand personne ne te voit",
+   "references": [
+    "Hé 4:13",
+    "Pr 28:13"
+   ],
+   "blocs": [
+    {
+     "texte": "Les trois premières lampes, quelqu'un d'autre pouvait les voir. Celle-ci, non. Elle brûle, ou elle s'éteint, dans une chambre fermée."
+    },
+    {
+     "sous_titre": "La vie que personne ne connaît"
+    },
+    {
+     "texte": "Nous avons presque tous deux vies. Il y a celle que l'on montre. Et il y a celle de minuit, avec l'écran allumé, l'historique effacé, le deuxième téléphone, la bouteille derrière les livres. On se dit : « Personne ne le sait. » La lettre aux Hébreux nous rappelle doucement qu'il y a quelqu'un :"
+    },
+    {
+     "verset": "Hé 4:13"
+    },
+    {
+     "texte": "« Tout est à nu et à découvert. » Cela peut faire peur. Mais cela peut aussi être un grand soulagement. Celui qui sait tout de toi n'a pas quitté la pièce. Il a vu ce que tu as fait cette nuit-là, et il t'a quand même appelé ce matin. Tu n'as pas besoin de lui jouer une scène."
+    },
+    {
+     "sous_titre": "Cacher, ou lâcher"
+    },
+    {
+     "texte": "Il y a deux façons de traiter un péché secret, et Salomon les compare en une phrase :"
+    },
+    {
+     "verset": "Pr 28:13"
+    },
+    {
+     "texte": "Cacher demande beaucoup d'efforts. Il faut se souvenir de ses mensonges, surveiller la porte, sourire quand on a envie de pleurer. Avouer coûte cher un moment. Cacher coûte cher tous les jours."
+    },
+    {
+     "texte": "Regarde bien les deux verbes : celui qui les avoue « et les délaisse ». Avouer sans quitter, c'est vider l'eau de la barque sans boucher le trou. Pour quitter, tu auras sans doute besoin d'aide. Parles-en à une personne mûre et sûre, de ton sexe, qui saura se taire. Un péché que l'on a dit à voix haute à un frère perd déjà la moitié de sa force."
+    },
+    {
+     "sous_titre": "Question devant la quatrième lampe"
+    },
+    {
+     "texte": "Qu'est-ce que tu effacerais, si tu savais que quelqu'un allait ouvrir ton téléphone ou ta chambre maintenant ? C'est de cela que Jésus veut te parler."
+    }
+   ]
+  },
+  {
+   "numero": "11",
+   "titre": "La cinquième lampe : est-ce que tu l'aimes encore ?",
+   "references": [
+    "Ap 2:4-5"
+   ],
+   "blocs": [
+    {
+     "texte": "Voici la dernière, et la plus délicate. Car on peut répondre correctement aux quatre premières questions, et avoir froid en dedans."
+    },
+    {
+     "sous_titre": "Une bonne église, et un reproche"
+    },
+    {
+     "texte": "Dans l'Apocalypse, Jésus écrit à l'église d'Éphèse. Il la félicite longuement : elle travaille, elle est patiente, elle reconnaît les faux apôtres, elle n'a pas abandonné dans la souffrance. Combien d'églises aimeraient recevoir une telle lettre ! Puis vient cette phrase :"
+    },
+    {
+     "verset": "Ap 2:4-5"
+    },
+    {
+     "texte": "Il ne dit pas qu'elle a perdu son premier amour, comme on perd une clé. Il dit qu'elle l'a abandonné. On fait encore le repas, on lave encore les vêtements, on paie encore l'école. Mais on ne se regarde plus. Beaucoup de couples connaissent cela. Beaucoup de chrétiens aussi, avec Jésus."
+    },
+    {
+     "sous_titre": "Souviens-toi"
+    },
+    {
+     "texte": "Te rappelles-tu tes débuts ? Tu priais en marchant. Tu parlais de lui à tout le monde, parfois même maladroitement. Une chanson te faisait pleurer. Aujourd'hui, tu sais beaucoup plus de choses, et tu en ressens peut-être beaucoup moins."
+    },
+    {
+     "texte": "Les sentiments vont et viennent, et ce n'est pas d'abord d'eux que Jésus parle. Il donne trois pas très simples. Souviens-toi : où l'as-tu laissé ? Repens-toi : dis-lui que cela compte. Et pratique tes premières œuvres : refais ce que tu faisais au début. On ne rallume pas l'amour en attendant de le sentir. On le rallume en revenant vers la personne."
+    },
+    {
+     "texte": "Et si, en cherchant, tu ne trouves aucun début ? Si tu te rends compte que tu n'as jamais aimé Jésus, que tu as seulement suivi les autres ? Ne te mets pas à inventer un souvenir. Ce que tu viens de découvrir est très précieux. Tu n'as pas à retrouver un premier amour. Tu peux le commencer."
+    },
+    {
+     "sous_titre": "Question devant la cinquième lampe"
+    },
+    {
+     "texte": "Quand as-tu parlé à Jésus pour la dernière fois, seulement parce que tu l'aimes, et sans rien lui demander ?"
+    }
+   ]
+  },
+  {
+   "numero": "12",
+   "titre": "Il fait encore jour chez le marchand",
+   "references": [
+    "És 55:1",
+    "1 Jn 1:9"
+   ],
+   "blocs": [
+    {
+     "texte": "Tu as peut-être le cœur lourd maintenant. Tu as vu une lampe baisser, ou deux, ou les cinq. C'est le moment de te rappeler pourquoi Jésus raconte cette histoire. Il ne veut pas t'enfermer dehors. Il veut te réveiller avant."
+    },
+    {
+     "sous_titre": "De l'huile sans argent"
+    },
+    {
+     "texte": "Les cinq jeunes filles ont dû courir la nuit chercher un marchand. Mais Dieu, lui, tient une boutique bien étrange. Écoute son annonce dans le livre d'Ésaïe :"
+    },
+    {
+     "verset": "És 55:1"
+    },
+    {
+     "texte": "« Achetez, sans argent. » Un vendeur qui crie cela sur un marché aurait vite la foule autour de lui ! Et pourtant, quand c'est Dieu qui le crie, on passe en baissant les yeux. On se dit : « Il doit y avoir un piège. » Il n'y en a pas. Le prix a été payé par un autre. L'époux de l'histoire est aussi celui qui a donné son sang pour que la porte s'ouvre."
+    },
+    {
+     "sous_titre": "Que faire de ce que tu as vu ?"
+    },
+    {
+     "texte": "Si tu appartiens déjà à Jésus, ne recommence pas toute ton histoire à zéro. Un enfant qui s'est sali les mains n'a pas besoin de naître une deuxième fois. Il a besoin de se laver, et la promesse est claire :"
+    },
+    {
+     "verset": "1 Jn 1:9"
+    },
+    {
+     "texte": "Prends donc la lampe qui a baissé, et parles-en à Jésus avec les vrais mots. Puis choisis un seul pas pour cette semaine : un appel, un remboursement, une excuse, un aveu, une heure avec lui. Un seul pas réel vaut mieux que cinq grandes promesses."
+    },
+    {
+     "texte": "Si tu ne sais pas si tu es à lui, ne vis pas une nuit de plus avec cette question. Jean a écrit toute sa lettre « afin que vous sachiez que vous avez la vie éternelle » (1 Jean 5:13). Dieu ne veut pas que tu devines. Il veut que tu saches. Viens à Jésus comme si c'était la première fois. Si tu étais déjà à lui, tu n'as rien perdu. Et si tu ne l'étais pas, tu as tout gagné."
+    },
+    {
+     "texte": "Et si tu sais que tu n'es pas à lui, alors personne ne t'a jamais dit une chose plus importante que celle-ci : il t'attend. Tu n'as pas à remplir ta lampe avant de venir. C'est lui qui la remplit."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dix jeunes filles ont attendu, dix ont dormi, et cinq seulement sont entrées. De loin, elles se ressemblaient toutes. Toi, tu as eu la grâce de regarder ta lampe avant minuit. Ne la repose pas au même endroit comme si tu n'avais rien vu. Il y a de l'huile, elle est gratuite, et la porte est ouverte. Un jour, on entendra le cri. Et ce jour-là, il n'y aura rien de plus beau que d'entendre quelqu'un dire, de l'autre côté de la porte : « Celui-là, je le connais. »"
+    }
+   ]
+  }
+ ],
+ "introduction": "Il est minuit. Dix jeunes filles se sont endormies au bord de la route, leur lampe à côté d'elles. Elles attendent un mariage. Soudain, un cri les réveille : il arrive ! Elles se lèvent toutes, elles prennent leurs lampes. Et cinq d'entre elles voient leur flamme baisser, trembler, et s'éteindre.\n\nQuelques minutes plus tôt, personne n'aurait pu faire la différence. Elles avaient le même vêtement de fête, le même chemin, la même attente. Il a fallu minuit pour que l'on voie. Jésus raconte cette histoire peu de jours avant sa mort. Il ne parle pas des gens qui se moquent de Dieu. Il parle de dix personnes qui l'attendaient, toutes les dix.\n\nCette leçon s'adresse donc à tout le monde. Si tu marches avec Jésus depuis longtemps, elle est pour toi. Si tu ne sais pas où tu en es, elle est pour toi. Et si tu n'as jamais donné ta vie à Jésus, elle est aussi pour toi. Nous allons approcher la lumière de cinq endroits de notre vie, sans tricher et sans nous écraser. Mieux vaut voir sa lampe baisser aujourd'hui, pendant qu'il est encore temps.",
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-12-24",
+ "relu": false,
+ "appel": "Dix lampes sur la route, un cri à minuit, une porte qui se ferme. Mais regarde l'heure : pour toi, la porte est encore ouverte. Jésus n'a pas raconté cette histoire à celles qui étaient dehors. Il l'a racontée avant, à ceux qui pouvaient encore se lever. Il te la raconte ce soir.",
+ "lecture_minutes": 31
+}

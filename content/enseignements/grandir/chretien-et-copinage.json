@@ -1,357 +1,360 @@
 {
-  "id": "enseignement-chretien-et-copinage",
-  "titre": "Une nuit sur l'aire de Boaz",
-  "serie": "Grandir",
-  "theme": "Sanctification",
-  "auteur": "Yeshaya",
-  "resume": "Au milieu de la nuit, une femme sans défense, et un homme que personne ne voit. Ce qu'il fait alors nous apprend à aimer.",
-  "decision": "J'aime en plein jour : ce que je vis avec l'autre peut être vu.",
-  "image": "/assets/personnages/jeune-homme-joyeux.webp",
-  "verset_de_base": "Ct 2:7",
-  "lecture_minutes": 19,
-  "objectifs": [
-    "Regarder l'amour comme la Bible le regarde.",
-    "Reconnaître une relation qui construit.",
-    "Connaître un chemin simple vers le mariage.",
-    "Vivre le célibat sans honte, et se relever d'une chute."
-  ],
-  "introduction": "C'est la fin de la moisson. Il fait nuit. Dans un champ près de Bethléhem, un homme riche s'est couché au bout d'un tas de gerbes.\n\nAu milieu de la nuit, il sursaute. Quelqu'un est là. « Qui es-tu ? »\n\n« Je suis Ruth, ta servante. »\n\nRuth est veuve, étrangère et pauvre. Elle est venue lui demander, selon la coutume de son peuple, s'il veut bien l'épouser et la protéger. Il n'y a pas de témoin. Personne ne saurait jamais ce qui s'est passé.\n\nLa Bible raconte cette nuit pour une raison : Boaz ne la touche pas. Il lui parle avec respect, et au matin, il va régler l'affaire en plein jour, devant toute la ville.\n\nTu as peut-être quelqu'un dans ton cœur. Ou bien personne, et cela te pèse. Peut-être as-tu honte de ce qui s'est passé. Assieds-toi. On va parler de l'amour comme la Bible en parle : sans rougir, et sans mentir.",
-  "sections": [
+ "id": "enseignement-chretien-et-copinage",
+ "titre": "Une nuit sur l'aire de Boaz",
+ "serie": "Grandir",
+ "theme": "Sanctification",
+ "auteur": "Yeshaya",
+ "resume": "Au milieu de la nuit, une femme sans défense, et un homme que personne ne voit. Ce qu'il fait alors nous apprend à aimer.",
+ "decision": "J'aime en plein jour : ce que je vis avec l'autre peut être vu.",
+ "image": "/assets/personnages/jeune-homme-joyeux.webp",
+ "verset_de_base": "Ct 2:7",
+ "lecture_minutes": 19,
+ "objectifs": [
+  "Regarder l'amour comme la Bible le regarde.",
+  "Reconnaître une relation qui construit.",
+  "Connaître un chemin simple vers le mariage.",
+  "Vivre le célibat sans honte, et se relever d'une chute."
+ ],
+ "introduction": "C'est la fin de la moisson. Il fait nuit. Dans un champ près de Bethléhem, un homme riche s'est couché au bout d'un tas de gerbes.\n\nAu milieu de la nuit, il sursaute. Quelqu'un est là. « Qui es-tu ? »\n\n« Je suis Ruth, ta servante. »\n\nRuth est veuve, étrangère et pauvre. Elle est venue lui demander, selon la coutume de son peuple, s'il veut bien l'épouser et la protéger. Il n'y a pas de témoin. Personne ne saurait jamais ce qui s'est passé.\n\nLa Bible raconte cette nuit pour une raison : Boaz ne la touche pas. Il lui parle avec respect, et au matin, il va régler l'affaire en plein jour, devant toute la ville.\n\nTu as peut-être quelqu'un dans ton cœur. Ou bien personne, et cela te pèse. Peut-être as-tu honte de ce qui s'est passé. Assieds-toi. On va parler de l'amour comme la Bible en parle : sans rougir, et sans mentir.",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "L'amour n'est pas un ennemi",
+   "references": [
+    "Cantique des cantiques 2:7"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "L'amour n'est pas un ennemi",
-      "references": [
-        "Cantique des cantiques 2:7"
-      ],
-      "blocs": [
-        {
-          "texte": "La Bible n'a pas peur de l'amour. Elle contient un livre entier où un jeune homme et une jeune fille se disent leur désir. Et dans ce livre, une phrase revient trois fois."
-        },
-        {
-          "verset": "Ct 2:7"
-        },
-        {
-          "texte": "« Ne réveillez pas l'amour, avant qu'elle le veuille. » On ne réveille pas quelqu'un que l'on méprise. On le laisse dormir parce que son sommeil est précieux."
-        },
-        {
-          "texte": "L'amour est un feu. Dans le foyer, il chauffe la maison et cuit le repas. Au milieu de la natte, il brûle tout. C'est le même feu."
-        },
-        {
-          "texte": "Dans cette leçon, le mot « copinage » veut dire ceci : vivre comme un couple, avec les caresses, la jalousie, les nuits, et sans aucun engagement. On prend le feu, et l'on ne construit pas le foyer."
-        },
-        {
-          "texte": "Dieu ne te demande pas de ne rien ressentir. Il t'invite à construire le foyer d'abord."
-        }
-      ],
-      "image": "/assets/paysages/champ-de-ble.webp"
+     "texte": "La Bible n'a pas peur de l'amour. Elle contient un livre entier où un jeune homme et une jeune fille se disent leur désir. Et dans ce livre, une phrase revient trois fois."
     },
     {
-      "numero": "2",
-      "titre": "Le pont aux cadenas",
-      "references": [
-        "Genèse 29:20"
-      ],
-      "blocs": [
-        {
-          "texte": "À Paris, il y a un pont où l'on marche sans voiture, le pont des Arts. Des amoureux ont pris l'habitude d'y accrocher un cadenas avec leurs deux prénoms, puis de jeter la clé dans le fleuve. Pour toujours !"
-        },
-        {
-          "texte": "Il en est venu des milliers, puis des centaines de milliers. En juin 2014, un morceau du garde-corps s'est écroulé sous le poids. L'année suivante, la ville a tout coupé à la pince. Les journaux ont parlé de quarante-cinq tonnes."
-        },
-        {
-          "texte": "Combien de ces couples sont encore ensemble ? Personne ne le sait. Accrocher un cadenas prend une minute."
-        },
-        {
-          "texte": "« Je t'aime pour la vie » : cette phrase est facile à dire le soir, au téléphone. La Bible, elle, demande autre chose que des mots. Elle demande une alliance : une parole donnée devant Dieu et devant les hommes, et que l'on garde."
-        },
-        {
-          "texte": "Jacob aimait Rachel. Il a travaillé pour elle."
-        },
-        {
-          "verset": "Gn 29:20"
-        },
-        {
-          "texte": "Sept ans ! Regarde bien ce que fait celui qui dit t'aimer. Est-ce qu'il construit, ou est-ce qu'il accroche un cadenas ?"
-        }
-      ],
-      "image": "/assets/etude-biblique/boussole-et-carnet.webp"
+     "verset": "Ct 2:7"
     },
     {
-      "numero": "3",
-      "titre": "Pourquoi cela fait si mal",
-      "references": [
-        "1 Thessaloniciens 4:3-5"
-      ],
-      "blocs": [
-        {
-          "verset": "1 Th 4:3-5"
-        },
-        {
-          "texte": "Dieu ne met pas cette limite pour nous priver. Il sait ce qui arrive après."
-        },
-        {
-          "texte": "Quand deux corps se donnent, deux personnes s'attachent. Si l'on part ensuite, on ne part pas entier. Beaucoup le savent, et ils ne l'ont dit à personne. Il y a la peur d'être enceinte. Il y a la maladie. Il y a le message qui ne reçoit plus de réponse. Il y a l'enfant qui grandit sans connaître le nom de son père."
-        },
-        {
-          "texte": "Il y a aussi une illusion : « On s'essaie, et si cela marche, on se marie. » Mais on n'essaie pas une personne. On essaie une chemise."
-        },
-        {
-          "texte": "Et il y a le chantage : « Si tu m'aimais, tu dirais oui. » Celui qui t'aime sait attendre. L'amour ne pousse pas quelqu'un contre le mur."
-        },
-        {
-          "texte": "Paul demande à Timothée de traiter les jeunes femmes « comme des sœurs, en toute pureté » (1 Timothée 5:2). Voilà une bonne règle pour un garçon. Avant d'écrire un message à une fille, imagine que son père le lira. Et que ton Père le lit."
-        }
-      ],
-      "image": "/assets/photos/fardeau-message-telephone.webp"
+     "texte": "« Ne réveillez pas l'amour, avant qu'elle le veuille. » On ne réveille pas quelqu'un que l'on méprise. On le laisse dormir parce que son sommeil est précieux."
     },
     {
-      "numero": "4",
-      "titre": "Deux jeunes filles que l'on n'a pas protégées",
-      "references": [
-        "2 Samuel 13:15"
-      ],
-      "blocs": [
-        {
-          "texte": "Cette partie est difficile. Si tu as subi une violence, tu peux la sauter, ou la lire avec quelqu'un de confiance."
-        },
-        {
-          "texte": "Dina est la fille de Jacob. Un jour, elle sort voir les filles du pays. Un homme puissant l'aperçoit. « Il l'enleva, coucha avec elle, et la déshonora » (Genèse 34:2). On a souvent dit : elle n'aurait pas dû sortir. La Bible ne dit pas cela. Elle nomme le crime, et elle nomme celui qui l'a commis."
-        },
-        {
-          "texte": "Plus tard, une autre jeune fille, Tamar, est piégée par son demi-frère Amnon. Elle dit non. Elle le dit avec des mots très clairs. « Mais il ne voulut pas l'écouter » (2 Samuel 13:14). Et juste après :"
-        },
-        {
-          "verset": "2 S 13:15"
-        },
-        {
-          "texte": "Regarde ce mot, « amour », et ce qu'il est devenu en une heure. Ce n'était pas de l'amour."
-        },
-        {
-          "texte": "Une relation forcée n'est pas une faute de celle ou de celui qui la subit. Jamais. Tu n'as pas à en demander pardon. Tu n'as pas à épouser celui qui t'a fait cela. Parle à une personne sûre, va voir un médecin très vite, porte plainte si tu le peux. Et si la première personne ne te croit pas, parle à une deuxième."
-        },
-        {
-          "texte": "Son père David s'est mis en colère, mais la Bible ne raconte rien de plus : aucun geste pour Tamar, aucune justice. L'Église ne doit pas recommencer cette faute."
-        }
-      ],
-      "image": "/assets/temoignage/jesus-accompagne.webp"
+     "texte": "L'amour est un feu. Dans le foyer, il chauffe la maison et cuit le repas. Au milieu de la natte, il brûle tout. C'est le même feu."
     },
     {
-      "numero": "5",
-      "titre": "La nuit sur l'aire",
-      "references": [
-        "Ruth 3:10-11",
-        "Ruth 4:9-10"
-      ],
-      "blocs": [
-        {
-          "texte": "Revenons au champ de Boaz."
-        },
-        {
-          "verset": "Rt 3:10-11"
-        },
-        {
-          "texte": "Il aurait pu profiter d'elle. Elle est seule, elle est pauvre, elle a besoin de lui. Il l'appelle « ma fille ». Il lui dit de ne pas avoir peur. Et il lui parle de sa réputation : tout le monde sait que tu es une femme de bien."
-        },
-        {
-          "texte": "Puis il dit une chose qui a dû lui coûter. Un autre homme a le droit de l'épouser avant lui, selon la loi. Boaz ne le cache pas. Il ira le voir demain."
-        },
-        {
-          "texte": "Et le lendemain, il s'assied à la porte de la ville, là où l'on règle les affaires. Il parle devant dix anciens."
-        },
-        {
-          "verset": "Rt 4:9-10"
-        },
-        {
-          "texte": "« Vous en êtes témoins aujourd'hui. » Un homme qui aime une femme n'a pas besoin de la cacher. Il ne dit pas : n'en parle à personne. Il ne dit pas : effaçons les messages."
-        },
-        {
-          "texte": "Voici donc un signe que tu peux retenir. Ce qui vient de Dieu supporte la lumière du jour. Leur arrière-petit-fils s'appellera David, et de cette famille, un jour, naîtra Jésus."
-        }
-      ],
-      "image": "/assets/lieux-bibliques/tente.webp"
+     "texte": "Dans cette leçon, le mot « copinage » veut dire ceci : vivre comme un couple, avec les caresses, la jalousie, les nuits, et sans aucun engagement. On prend le feu, et l'on ne construit pas le foyer."
     },
     {
-      "numero": "6",
-      "titre": "Du premier regard au mariage",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "« D'accord, mais comment fait-on ? » Voici un chemin simple."
-        },
-        {
-          "texte": "D'abord, on se connaît au milieu des autres. À l'Église, au travail, en servant. On voit comment cette personne parle à sa mère, comment elle réagit quand elle perd, ce qu'elle fait de son argent."
-        },
-        {
-          "texte": "Ensuite, on pose les vraies questions. Suit-elle Jésus, ou vient-elle à l'Église pour me plaire ? Paul écrit : « Ne vous mettez pas avec les infidèles sous un joug étranger » (2 Corinthiens 6:14). Un joug, c'est la barre de bois qui tient deux bœufs côte à côte. S'ils tirent chacun de leur côté, ils se blessent."
-        },
-        {
-          "texte": "On parle aux parents, et à des personnes mûres. Écoute-les vraiment. Mais personne ne peut te marier de force. Quand la famille de Rebecca reçoit la demande, elle l'appelle et lui pose la question : « Veux-tu aller avec cet homme ? Elle répondit : J'irai » (Genèse 24:58)."
-        },
-        {
-          "texte": "Puis viennent les fiançailles, avec un projet clair et une date. On fait le test du sida ensemble. On parle d'argent, d'enfants, de belle-famille, et de ce que l'on a vécu avant. Si tu découvres des coups, des mensonges ou une autre relation, tu peux tout arrêter. Une bague rendue fait moins mal qu'une vie cassée."
-        },
-        {
-          "texte": "Et si l'on est prêts, on n'attend pas dix ans. Que les familles y pensent aussi : une dot ou une fête trop chère pousse des jeunes à vivre ensemble en cachette."
-        }
-      ],
-      "image": "/assets/famille-quotidien/mariage.webp"
-    },
-    {
-      "numero": "7",
-      "titre": "Quand personne ne vient",
-      "references": [
-        "1 Corinthiens 7:7-8"
-      ],
-      "blocs": [
-        {
-          "texte": "À chaque mariage, la même tante demande : et toi, c'est pour quand ? Tu souris. Tu rentres chez toi, et tu pleures."
-        },
-        {
-          "verset": "1 Co 7:7-8"
-        },
-        {
-          "texte": "Paul n'était pas marié. Jésus non plus. Philippe avait quatre filles célibataires, et la Bible dit seulement qu'elles « prophétisaient » (Actes 21:9). Elle ne les plaint pas. Elle parle de leur don."
-        },
-        {
-          "texte": "Le célibat n'est pas une malédiction, et le mariage n'est pas une récompense. Tu n'es pas une moitié de personne qui attend son autre moitié."
-        },
-        {
-          "texte": "Je ne te dirai pas que c'est facile. Tu peux dire à Dieu ta solitude avec tes mots à toi. Tu peux aussi continuer d'espérer le mariage, et le lui demander."
-        },
-        {
-          "texte": "Mais ne mets pas ta vie en attente. Étudie. Sers. Voyage si tu peux. Construis de vraies amitiés. Et n'accepte pas n'importe qui, seulement pour faire taire la tante."
-        },
-        {
-          "texte": "Quant à nous, les familles et les Églises, arrêtons les plaisanteries. Invitons nos célibataires à table, et pas seulement pour garder les enfants."
-        }
-      ],
-      "image": "/assets/personnages/homme-lunettes-reflexion.webp"
-    },
-    {
-      "numero": "8",
-      "titre": "Et si c'est déjà arrivé ?",
-      "references": [
-        "1 Corinthiens 6:11",
-        "2 Timothée 2:22"
-      ],
-      "blocs": [
-        {
-          "texte": "Certains lisent cette leçon avec un poids dans la poitrine. Il est trop tard pour moi, pensent-ils."
-        },
-        {
-          "texte": "À Corinthe, Paul fait une longue liste de péchés. Puis il se tourne vers ceux qui l'écoutent."
-        },
-        {
-          "verset": "1 Co 6:11"
-        },
-        {
-          "texte": "« C'est là ce que vous étiez. » Étiez. Dieu te lave, et il ne garde pas l'eau sale dans une bouteille. On n'est pas chrétien de seconde classe parce que l'on a un passé, ou un enfant. Cet enfant est aimé de Dieu, et il n'est pas une faute."
-        },
-        {
-          "texte": "Que faire maintenant ? Dis la vérité à Dieu. Si tu vis une relation cachée, arrête, clairement, et sans dernier rendez-vous. Efface ce qui te ramène là-bas. Si vous vivez déjà ensemble, si vous vous aimez, et si rien ne l'empêche, allez voir votre pasteur, et préparez votre mariage. Si un enfant est né, prends ta part : un nom, une présence, un soutien."
-        },
-        {
-          "verset": "2 Tm 2:22"
-        },
-        {
-          "texte": "Remarque la fin du verset : « avec ceux ». On ne tient pas seul. Trouve un ami, ou une amie, qui prie avec toi et qui te demande des nouvelles."
-        },
-        {
-          "texte": "Le jour s'est levé sur l'aire de Boaz, et personne n'a eu à baisser les yeux. Dieu peut te donner un matin comme celui-là."
-        }
-      ],
-      "image": "/assets/symboles/porte-ouverte.webp"
+     "texte": "Dieu ne te demande pas de ne rien ressentir. Il t'invite à construire le foyer d'abord."
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/paysages/champ-de-ble.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Le pont aux cadenas",
+   "references": [
+    "Genèse 29:20"
+   ],
+   "blocs": [
     {
-      "titre": "Pardon et pureté",
-      "texte": "Confessons à Dieu nos relations impures et demandons-lui de purifier notre corps, notre âme et notre esprit. (1 Jean 1:9)"
+     "texte": "À Paris, il y a un pont où l'on marche sans voiture, le pont des Arts. Des amoureux ont pris l'habitude d'y accrocher un cadenas avec leurs deux prénoms, puis de jeter la clé dans le fleuve. Pour toujours !"
     },
     {
-      "titre": "Un cœur libre",
-      "texte": "Demandons à Dieu de guérir et de libérer notre cœur des relations passées, et de faire en nous toutes choses nouvelles. (2 Corinthiens 5:17)"
+     "texte": "Il en est venu des milliers, puis des centaines de milliers. En juin 2014, un morceau du garde-corps s'est écroulé sous le poids. L'année suivante, la ville a tout coupé à la pince. Les journaux ont parlé de quarante-cinq tonnes."
     },
     {
-      "titre": "Le célibat avec Dieu",
-      "texte": "Prions pour les célibataires, afin qu'ils vivent ce temps dans la paix, l'amitié et le service du Seigneur. (1 Corinthiens 7:34)"
+     "texte": "Combien de ces couples sont encore ensemble ? Personne ne le sait. Accrocher un cadenas prend une minute."
     },
     {
-      "titre": "Le conjoint de Dieu",
-      "texte": "Prions afin que Dieu nous conduise vers le conjoint qu'il a préparé, au bon moment et de la bonne manière. (Proverbes 18:22)"
+     "texte": "« Je t'aime pour la vie » : cette phrase est facile à dire le soir, au téléphone. La Bible, elle, demande autre chose que des mots. Elle demande une alliance : une parole donnée devant Dieu et devant les hommes, et que l'on garde."
     },
     {
-      "titre": "Les jeunes de l'église",
-      "texte": "Intercédons pour les jeunes de nos églises, afin qu'ils fuient les passions de la jeunesse. (2 Timothée 2:22)"
+     "texte": "Jacob aimait Rachel. Il a travaillé pour elle."
+    },
+    {
+     "verset": "Gn 29:20"
+    },
+    {
+     "texte": "Sept ans ! Regarde bien ce que fait celui qui dit t'aimer. Est-ce qu'il construit, ou est-ce qu'il accroche un cadenas ?"
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/etude-biblique/boussole-et-carnet.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Pourquoi cela fait si mal",
+   "references": [
+    "1 Thessaloniciens 4:3-5"
+   ],
+   "blocs": [
     {
-      "question": "Que veut dire « ne réveillez pas l'amour » ?",
-      "choix": [
-        "L'amour est précieux, on ne le brusque pas",
-        "L'amour est mauvais",
-        "Il ne faut jamais se marier"
-      ],
-      "reponse": 0,
-      "explication": "Cette phrase revient trois fois dans le Cantique des cantiques (2:7).",
-      "section": "1"
+     "verset": "1 Th 4:3-5"
     },
     {
-      "question": "Comment reconnaître quelqu'un qui aime vraiment ?",
-      "choix": [
-        "Il écrit beaucoup de messages",
-        "Il construit, et il sait attendre",
-        "Il demande une preuve tout de suite"
-      ],
-      "reponse": 1,
-      "explication": "Jacob a travaillé sept ans pour Rachel (Genèse 29:20).",
-      "section": "2"
+     "texte": "Dieu ne met pas cette limite pour nous priver. Il sait ce qui arrive après."
     },
     {
-      "question": "Qui est coupable quand une personne est forcée ?",
-      "choix": [
-        "Celle qui est sortie",
-        "Les deux",
-        "Celui qui l'a forcée, et lui seul"
-      ],
-      "reponse": 2,
-      "explication": "La Bible nomme le crime, et celui qui l'a commis (Genèse 34:2).",
-      "section": "4"
+     "texte": "Quand deux corps se donnent, deux personnes s'attachent. Si l'on part ensuite, on ne part pas entier. Beaucoup le savent, et ils ne l'ont dit à personne. Il y a la peur d'être enceinte. Il y a la maladie. Il y a le message qui ne reçoit plus de réponse. Il y a l'enfant qui grandit sans connaître le nom de son père."
     },
     {
-      "question": "Que fait Boaz le lendemain matin ?",
-      "choix": [
-        "Il règle l'affaire devant les anciens de la ville",
-        "Il demande à Ruth de garder le secret",
-        "Il s'en va"
-      ],
-      "reponse": 0,
-      "explication": "« Vous en êtes témoins aujourd'hui » (Ruth 4:10).",
-      "section": "5"
+     "texte": "Il y a aussi une illusion : « On s'essaie, et si cela marche, on se marie. » Mais on n'essaie pas une personne. On essaie une chemise."
     },
     {
-      "question": "Que dire à celui qui porte un passé ?",
-      "choix": [
-        "Il est trop tard",
-        "Dieu lave, et la vie peut recommencer",
-        "Il doit se cacher"
-      ],
-      "reponse": 1,
-      "explication": "« C'est là ce que vous étiez » (1 Corinthiens 6:11).",
-      "section": "8"
+     "texte": "Et il y a le chantage : « Si tu m'aimais, tu dirais oui. » Celui qui t'aime sait attendre. L'amour ne pousse pas quelqu'un contre le mur."
+    },
+    {
+     "texte": "Paul demande à Timothée de traiter les jeunes femmes « comme des sœurs, en toute pureté » (1 Timothée 5:2). Voilà une bonne règle pour un garçon. Avant d'écrire un message à une fille, imagine que son père le lira. Et que ton Père le lit."
     }
-  ],
-  "devoir": [
-    "Lis le livre de Ruth, il n'a que quatre chapitres.",
-    "Demande à un couple mûr comment il s'est préparé au mariage.",
-    "Si une relation cachée te tient, parles-en cette semaine à une personne sûre."
-  ],
-  "prieres_liees": [
-    "theme:priere-saintete",
-    "theme:priere-garder-son-coeur"
-  ],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/photos/fardeau-message-telephone.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Deux jeunes filles que l'on n'a pas protégées",
+   "references": [
+    "2 Samuel 13:15"
+   ],
+   "blocs": [
+    {
+     "texte": "Cette partie est difficile. Si tu as subi une violence, tu peux la sauter, ou la lire avec quelqu'un de confiance."
+    },
+    {
+     "texte": "Dina est la fille de Jacob. Un jour, elle sort voir les filles du pays. Un homme puissant l'aperçoit. « Il l'enleva, coucha avec elle, et la déshonora » (Genèse 34:2). On a souvent dit : elle n'aurait pas dû sortir. La Bible ne dit pas cela. Elle nomme le crime, et elle nomme celui qui l'a commis."
+    },
+    {
+     "texte": "Plus tard, une autre jeune fille, Tamar, est piégée par son demi-frère Amnon. Elle dit non. Elle le dit avec des mots très clairs. « Mais il ne voulut pas l'écouter » (2 Samuel 13:14). Et juste après :"
+    },
+    {
+     "verset": "2 S 13:15"
+    },
+    {
+     "texte": "Regarde ce mot, « amour », et ce qu'il est devenu en une heure. Ce n'était pas de l'amour."
+    },
+    {
+     "texte": "Une relation forcée n'est pas une faute de celle ou de celui qui la subit. Jamais. Tu n'as pas à en demander pardon. Tu n'as pas à épouser celui qui t'a fait cela. Parle à une personne sûre, va voir un médecin très vite, porte plainte si tu le peux. Et si la première personne ne te croit pas, parle à une deuxième."
+    },
+    {
+     "texte": "Son père David s'est mis en colère, mais la Bible ne raconte rien de plus : aucun geste pour Tamar, aucune justice. L'Église ne doit pas recommencer cette faute."
+    }
+   ],
+   "image": "/assets/temoignage/jesus-accompagne.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "La nuit sur l'aire",
+   "references": [
+    "Ruth 3:10-11",
+    "Ruth 4:9-10"
+   ],
+   "blocs": [
+    {
+     "texte": "Revenons au champ de Boaz."
+    },
+    {
+     "verset": "Rt 3:10-11"
+    },
+    {
+     "texte": "Il aurait pu profiter d'elle. Elle est seule, elle est pauvre, elle a besoin de lui. Il l'appelle « ma fille ». Il lui dit de ne pas avoir peur. Et il lui parle de sa réputation : tout le monde sait que tu es une femme de bien."
+    },
+    {
+     "texte": "Puis il dit une chose qui a dû lui coûter. Un autre homme a le droit de l'épouser avant lui, selon la loi. Boaz ne le cache pas. Il ira le voir demain."
+    },
+    {
+     "texte": "Et le lendemain, il s'assied à la porte de la ville, là où l'on règle les affaires. Il parle devant dix anciens."
+    },
+    {
+     "verset": "Rt 4:9-10"
+    },
+    {
+     "texte": "« Vous en êtes témoins aujourd'hui. » Un homme qui aime une femme n'a pas besoin de la cacher. Il ne dit pas : n'en parle à personne. Il ne dit pas : effaçons les messages."
+    },
+    {
+     "texte": "Voici donc un signe que tu peux retenir. Ce qui vient de Dieu supporte la lumière du jour. Leur arrière-petit-fils s'appellera David, et de cette famille, un jour, naîtra Jésus."
+    }
+   ],
+   "image": "/assets/lieux-bibliques/tente.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Du premier regard au mariage",
+   "references": [],
+   "blocs": [
+    {
+     "texte": "« D'accord, mais comment fait-on ? » Voici un chemin simple."
+    },
+    {
+     "texte": "D'abord, on se connaît au milieu des autres. À l'Église, au travail, en servant. On voit comment cette personne parle à sa mère, comment elle réagit quand elle perd, ce qu'elle fait de son argent."
+    },
+    {
+     "texte": "Ensuite, on pose les vraies questions. Suit-elle Jésus, ou vient-elle à l'Église pour me plaire ? Paul écrit : « Ne vous mettez pas avec les infidèles sous un joug étranger » (2 Corinthiens 6:14). Un joug, c'est la barre de bois qui tient deux bœufs côte à côte. S'ils tirent chacun de leur côté, ils se blessent."
+    },
+    {
+     "texte": "On parle aux parents, et à des personnes mûres. Écoute-les vraiment. Mais personne ne peut te marier de force. Quand la famille de Rebecca reçoit la demande, elle l'appelle et lui pose la question : « Veux-tu aller avec cet homme ? Elle répondit : J'irai » (Genèse 24:58)."
+    },
+    {
+     "texte": "Puis viennent les fiançailles, avec un projet clair et une date. On fait le test du sida ensemble. On parle d'argent, d'enfants, de belle-famille, et de ce que l'on a vécu avant. Si tu découvres des coups, des mensonges ou une autre relation, tu peux tout arrêter. Une bague rendue fait moins mal qu'une vie cassée."
+    },
+    {
+     "texte": "Et si l'on est prêts, on n'attend pas dix ans. Que les familles y pensent aussi : une dot ou une fête trop chère pousse des jeunes à vivre ensemble en cachette."
+    }
+   ],
+   "image": "/assets/famille-quotidien/mariage.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Quand personne ne vient",
+   "references": [
+    "1 Corinthiens 7:7-8"
+   ],
+   "blocs": [
+    {
+     "texte": "À chaque mariage, la même tante demande : et toi, c'est pour quand ? Tu souris. Tu rentres chez toi, et tu pleures."
+    },
+    {
+     "verset": "1 Co 7:7-8"
+    },
+    {
+     "texte": "Paul n'était pas marié. Jésus non plus. Philippe avait quatre filles célibataires, et la Bible dit seulement qu'elles « prophétisaient » (Actes 21:9). Elle ne les plaint pas. Elle parle de leur don."
+    },
+    {
+     "texte": "Le célibat n'est pas une malédiction, et le mariage n'est pas une récompense. Tu n'es pas une moitié de personne qui attend son autre moitié."
+    },
+    {
+     "texte": "Je ne te dirai pas que c'est facile. Tu peux dire à Dieu ta solitude avec tes mots à toi. Tu peux aussi continuer d'espérer le mariage, et le lui demander."
+    },
+    {
+     "texte": "Mais ne mets pas ta vie en attente. Étudie. Sers. Voyage si tu peux. Construis de vraies amitiés. Et n'accepte pas n'importe qui, seulement pour faire taire la tante."
+    },
+    {
+     "texte": "Quant à nous, les familles et les Églises, arrêtons les plaisanteries. Invitons nos célibataires à table, et pas seulement pour garder les enfants."
+    }
+   ],
+   "image": "/assets/personnages/homme-lunettes-reflexion.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "Et si c'est déjà arrivé ?",
+   "references": [
+    "1 Corinthiens 6:11",
+    "2 Timothée 2:22"
+   ],
+   "blocs": [
+    {
+     "texte": "Certains lisent cette leçon avec un poids dans la poitrine. Il est trop tard pour moi, pensent-ils."
+    },
+    {
+     "texte": "À Corinthe, Paul fait une longue liste de péchés. Puis il se tourne vers ceux qui l'écoutent."
+    },
+    {
+     "verset": "1 Co 6:11"
+    },
+    {
+     "texte": "« C'est là ce que vous étiez. » Étiez. Dieu te lave, et il ne garde pas l'eau sale dans une bouteille. On n'est pas chrétien de seconde classe parce que l'on a un passé, ou un enfant. Cet enfant est aimé de Dieu, et il n'est pas une faute."
+    },
+    {
+     "texte": "Que faire maintenant ? Dis la vérité à Dieu. Si tu vis une relation cachée, arrête, clairement, et sans dernier rendez-vous. Efface ce qui te ramène là-bas. Si vous vivez déjà ensemble, si vous vous aimez, et si rien ne l'empêche, allez voir votre pasteur, et préparez votre mariage. Si un enfant est né, prends ta part : un nom, une présence, un soutien."
+    },
+    {
+     "verset": "2 Tm 2:22"
+    },
+    {
+     "texte": "Remarque la fin du verset : « avec ceux ». On ne tient pas seul. Trouve un ami, ou une amie, qui prie avec toi et qui te demande des nouvelles."
+    },
+    {
+     "texte": "Le jour s'est levé sur l'aire de Boaz, et personne n'a eu à baisser les yeux. Dieu peut te donner un matin comme celui-là."
+    }
+   ],
+   "image": "/assets/symboles/porte-ouverte.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Pardon et pureté",
+   "texte": "Confessons à Dieu nos relations impures et demandons-lui de purifier notre corps, notre âme et notre esprit. (1 Jean 1:9)"
+  },
+  {
+   "titre": "Un cœur libre",
+   "texte": "Demandons à Dieu de guérir et de libérer notre cœur des relations passées, et de faire en nous toutes choses nouvelles. (2 Corinthiens 5:17)"
+  },
+  {
+   "titre": "Le célibat avec Dieu",
+   "texte": "Prions pour les célibataires, afin qu'ils vivent ce temps dans la paix, l'amitié et le service du Seigneur. (1 Corinthiens 7:34)"
+  },
+  {
+   "titre": "Le conjoint de Dieu",
+   "texte": "Prions afin que Dieu nous conduise vers le conjoint qu'il a préparé, au bon moment et de la bonne manière. (Proverbes 18:22)"
+  },
+  {
+   "titre": "Les jeunes de l'église",
+   "texte": "Intercédons pour les jeunes de nos églises, afin qu'ils fuient les passions de la jeunesse. (2 Timothée 2:22)"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Que veut dire « ne réveillez pas l'amour » ?",
+   "choix": [
+    "L'amour est précieux, on ne le brusque pas",
+    "L'amour est mauvais",
+    "Il ne faut jamais se marier"
+   ],
+   "reponse": 0,
+   "explication": "Cette phrase revient trois fois dans le Cantique des cantiques (2:7).",
+   "section": "1"
+  },
+  {
+   "question": "Comment reconnaître quelqu'un qui aime vraiment ?",
+   "choix": [
+    "Il écrit beaucoup de messages",
+    "Il construit, et il sait attendre",
+    "Il demande une preuve tout de suite"
+   ],
+   "reponse": 1,
+   "explication": "Jacob a travaillé sept ans pour Rachel (Genèse 29:20).",
+   "section": "2"
+  },
+  {
+   "question": "Qui est coupable quand une personne est forcée ?",
+   "choix": [
+    "Celle qui est sortie",
+    "Les deux",
+    "Celui qui l'a forcée, et lui seul"
+   ],
+   "reponse": 2,
+   "explication": "La Bible nomme le crime, et celui qui l'a commis (Genèse 34:2).",
+   "section": "4"
+  },
+  {
+   "question": "Que fait Boaz le lendemain matin ?",
+   "choix": [
+    "Il règle l'affaire devant les anciens de la ville",
+    "Il demande à Ruth de garder le secret",
+    "Il s'en va"
+   ],
+   "reponse": 0,
+   "explication": "« Vous en êtes témoins aujourd'hui » (Ruth 4:10).",
+   "section": "5"
+  },
+  {
+   "question": "Que dire à celui qui porte un passé ?",
+   "choix": [
+    "Il est trop tard",
+    "Dieu lave, et la vie peut recommencer",
+    "Il doit se cacher"
+   ],
+   "reponse": 1,
+   "explication": "« C'est là ce que vous étiez » (1 Corinthiens 6:11).",
+   "section": "8"
+  }
+ ],
+ "devoir": [
+  "Lis le livre de Ruth, il n'a que quatre chapitres.",
+  "Demande à un couple mûr comment il s'est préparé au mariage.",
+  "Si une relation cachée te tient, parles-en cette semaine à une personne sûre."
+ ],
+ "prieres_liees": [
+  "theme:priere-saintete",
+  "theme:priere-garder-son-coeur"
+ ],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Ruth s'est présentée la nuit à un homme juste, et il l'a respectée. Boaz a payé pour la racheter, elle, l'étrangère. Jésus a payé bien plus cher pour toi. Il ne se servira jamais de toi. Il te veut dans sa famille.",
+ "fin": "court",
+ "examen": "Y a-t-il une relation que tu caches ? As-tu pris à quelqu'un ce qui n'était pas à toi ? Ramène cela en plein jour devant Dieu, et change ce qui doit changer."
 }

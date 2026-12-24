@@ -112,8 +112,8 @@ export function FinEvangile({ source = 'evangelisation', depart = 'question' }) 
 function Berger() {
   return (
     <div style="margin-top:14px">
-      <p class="ligne__desc">Tu n'as pas encore de berger ? Écris-nous : nous te mettrons en contact avec une personne qui va te suivre et prier avec toi.</p>
-      <a class="bouton bouton--contour" href="#/priere/demander?berger=1" style="width:100%"><Icone nom="groupe" taille={20} /> Je veux un berger</a>
+      <p class="ligne__desc">Tu n'es pas seul. Raconte-nous ce que Jésus a fait pour toi. Et si tu veux être accompagné, ou si tu as besoin d'une Bible pour grandir, écris-nous.</p>
+      <NousEcrire />
     </div>
   );
 }
@@ -126,38 +126,88 @@ function PriereSalut({ id, fermer, fin }) {
     fermer={fermer} retour="Revenir" surFin={fin} />;
 }
 
-// La fin de chaque leçon : tout conduit au salut (Yeshaya, « L'Éternel est salut »).
-// Celui qui n'a pas encore reçu Jésus est invité à se repentir et à prier ; celui qui l'a reçu, à s'examiner.
-const TITRE_APPEL = 'Et toi, est-ce que Jésus habite en toi ?';
-const APPEL = [
-  { texte: "Yeshaya veut dire « L'Éternel est salut ». Avant de fermer cette leçon, regarde-toi un instant comme Dieu te voit, à la lumière de sa Parole. La Bible dit que tous ont péché. Toi aussi, comme nous tous. Et si quelqu'un répond : « Moi, je n'ai pas péché », voici ce que l'apôtre Jean lui dit :" },
-  { reference: '1 Jean 1:10' },
-  { texte: "En d'autres termes, dire que l'on n'a pas péché, c'est dire que Dieu ment. Mais si tu es d'accord avec Dieu, si tu reconnais que tu as péché, alors écoute ce qu'il te demande : que tu te repentes, c'est-à-dire que tu te détournes de ton péché, et que tu reçoives Jésus. Et voici ce que Dieu donne à ceux qui le reçoivent :" },
-  { reference: 'Jean 1:12' },
-  { texte: "Recevoir Jésus, c'est le laisser venir habiter en toi. Plus tard, il dira à ses disciples : « Si vous demeurez en moi, et que mes paroles demeurent en vous » (Jean 15:7). Un chrétien, c'est donc une personne en qui Jésus habite. Mais comment le recevoir ? Paul l'explique aux Romains :" },
-  { reference: 'Romains 10:9' },
-  { texte: "Tu le crois dans ton cœur, et tu le dis de ta bouche. Si tu es d'accord, ne remets pas cela à demain. Prie maintenant : dis à Dieu que tu te repens, et demande à Jésus de venir habiter en toi." },
-];
-const DEJA = "Et si tu as déjà reçu Jésus ? Alors examine-toi. Paul écrivait à des chrétiens : « Examinez-vous vous-mêmes, pour savoir si vous êtes dans la foi » (2 Corinthiens 13:5). Cette leçon t'a peut-être montré un péché à quitter, un pardon à donner, un premier amour à retrouver. Dis-le à Dieu maintenant, et reviens vers lui.";
+// ---------- La fin de chaque leçon ----------
+// Tout conduit au salut (Yeshaya, « L'Éternel est salut »). Chacun y trouve sa porte :
+//  1. celui qui n'a pas reçu Jésus : la prière ici même (fin « complet »), ou la page « Recevoir Jésus » (fins « court » et « doux ») ;
+//  2. celui qui n'est pas sûr de son salut : faire la paix avec Dieu ;
+//  3. celui qui est à Jésus : s'examiner, avec les questions propres à la leçon (champ « examen ») ;
+//  4. tous : témoigner, être accompagné, recevoir une Bible ou un livre.
+// La transition (champ « appel ») vient de l'histoire de la leçon. « doux » : leçons sur la détresse, on n'y parle pas de mourir cette nuit.
+const RECEVOIR = { reference: 'Jean 1:12-13' };
+const APPEL = {
+  complet: { titre: 'Et toi, est-ce que Jésus habite en toi ?', blocs: [
+    { texte: "La Bible dit que tous ont péché. Toi aussi, comme nous tous. Et si quelqu'un répond : « Moi, je n'ai pas péché », voici ce que l'apôtre Jean lui dit :" },
+    { reference: '1 Jean 1:10' },
+    { texte: "Dire que l'on n'a pas péché, c'est donc dire que Dieu ment. Mais si tu es d'accord avec Dieu, il te demande deux choses : te repentir, c'est-à-dire te détourner de ton péché, et recevoir Jésus. Voici ce qu'il donne à ceux qui le reçoivent :" },
+    RECEVOIR,
+    { texte: "Recevoir Jésus, c'est le laisser venir habiter en toi. Un chrétien, c'est une personne en qui Jésus habite. Comment le recevoir ? Paul l'explique aux Romains :" },
+    { reference: 'Romains 10:9' },
+    { texte: "Tu le crois dans ton cœur, et tu le dis de ta bouche. Peut-être as-tu déjà prié un jour, et tu te demandes encore : « Si je mourais cette nuit, est-ce que j'irais au ciel ? » Ne garde pas ce doute. Fais la paix avec Dieu maintenant : dis-lui que tu te repens, et demande à Jésus de venir habiter en toi." },
+  ] },
+  court: { titre: 'Et toi, où en es-tu avec Dieu ?', blocs: [
+    { texte: "As-tu donné ta vie à Jésus ? Si tu mourais cette nuit, sais-tu où tu irais ? Si tu ne le sais pas, ne garde pas cette question jusqu'à demain. Repens-toi, c'est-à-dire détourne-toi de ton péché, et reçois Jésus. Voici ce que Dieu promet :" },
+    RECEVOIR,
+    { texte: "Tu ne sais pas comment faire ? Nous te l'expliquons simplement, puis nous prions avec toi, une phrase à la fois." },
+  ] },
+  doux: { titre: 'Et toi, où en es-tu avec Dieu ?', blocs: [
+    { texte: "As-tu déjà ouvert ton cœur à Jésus ? Il ne te demande pas d'être fort, ni d'avoir tout compris. Il te demande de venir à lui, de lui dire la vérité, et de le recevoir. Voici ce que Dieu promet à ceux qui le font :" },
+    RECEVOIR,
+    { texte: "Si tu ne sais pas comment faire, nous te l'expliquons simplement, puis nous prions avec toi, une phrase à la fois." },
+  ] },
+};
+const TITRE_EXAMEN = 'Et si tu es déjà à Jésus ?';
+const EXAMEN = "Tu n'as pas besoin de recevoir Jésus une deuxième fois. Mais Paul écrivait à des chrétiens : « Examinez-vous vous-mêmes, pour savoir si vous êtes dans la foi » (2 Corinthiens 13:5).";
+const PARDON = "Parle à Dieu maintenant, avec tes mots. Voici sa promesse pour ses enfants :";
+const TITRE_SEUL = 'Ne marche pas seul.';
+const SEUL = "Si tu as prié, ou si Dieu a fait quelque chose pour toi, raconte-le-nous : ton histoire peut relever quelqu'un d'autre. Et si tu veux grandir, nous sommes là pour toi : pour t'accompagner, te conseiller, prier avec toi, et t'aider à trouver une Bible, un manuel ou un enseignement.";
 
-export const blocsAppel = (e) => [{ texte: TITRE_APPEL }, ...(e.appel ? [{ texte: e.appel }] : []), ...APPEL, { texte: DEJA }];
+const finDe = (e) => APPEL[e.fin] || APPEL.court;
+export const blocsAppel = (e) => [
+  { texte: finDe(e).titre }, ...(e.appel ? [{ texte: e.appel }] : []), ...finDe(e).blocs,
+  { texte: TITRE_EXAMEN }, { texte: EXAMEN }, ...(e.examen ? [{ texte: e.examen }] : []), { texte: PARDON }, { reference: '1 Jean 1:9' },
+  { texte: TITRE_SEUL }, { texte: SEUL },
+];
+
+// Les trois raisons de nous écrire, d'abord pour grandir dans la foi.
+export function NousEcrire() {
+  return (
+    <div class="nous-ecrire">
+      <a href="#/ecrire?sujet=temoignage"><Icone nom="etoile" taille={22} /><span><b>Raconter ce que Jésus a fait</b><small>Écrire et envoyer mon témoignage</small></span><Icone nom="chevron" taille={18} /></a>
+      <a href="#/ecrire?sujet=accompagnement"><Icone nom="groupe" taille={22} /><span><b>Être accompagné</b><small>Un berger pour prier, conseiller et marcher avec moi</small></span><Icone nom="chevron" taille={18} /></a>
+      <a href="#/ecrire?sujet=ressources"><Icone nom="bible" taille={22} /><span><b>Demander une Bible ou un livre</b><small>Ce qu'il me faut pour grandir</small></span><Icone nom="chevron" taille={18} /></a>
+    </div>
+  );
+}
 
 export function AppelFinal({ e, premier }) {
   const p = useSignal(parcours);
   const [prie, setPrie] = useState(false), [fait, setFait] = useState(false);
-  const va = useVoixActive(e.id), l = blocsAppel(e);
+  const va = useVoixActive(e.id), l = blocsAppel(e), complet = e.fin === 'complet';
+  const iExamen = l.findIndex((b) => b.texte === TITRE_EXAMEN), iSeul = l.findIndex((b) => b.texte === TITRE_SEUL);
+  const rendre = (b, i) => (b.reference ? <div {...va(premier + i)}><CarteCitation reference={b.reference} /></div> : <p class="section-ens__texte" {...va(premier + i)}><TexteRefs texte={b.texte} /></p>);
+  const morceau = (de, a) => l.slice(de, a).map((b, k) => rendre(b, de + k));
   return (
     <section class="section-ens appel-final">
-      <h2 class="phase__titre" {...va(premier)}>{TITRE_APPEL}</h2>
-      {l.slice(1, -1).map((b, i) => (b.reference ? <div {...va(premier + 1 + i)}><CarteCitation reference={b.reference} /></div> : <p class="section-ens__texte" {...va(premier + 1 + i)}><TexteRefs texte={b.texte} /></p>))}
+      <h2 class="phase__titre" {...va(premier)}>{l[0].texte}</h2>
+      {morceau(1, iExamen)}
       {fait
         ? <div class="appel-final__fait" role="status"><p><b>Si tu as prié du fond du cœur, Jésus habite maintenant en toi.</b> Dieu l'a promis, et il ne ment pas. Ne reste pas seul : fais tes premiers pas avec lui.</p>
-            <a class="bouton bouton--plein" style="width:100%" href="#/grandir/nouveau-converti">Mes 30 premiers jours avec Jésus</a>
-            <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href="#/priere/demander?berger=1">Je veux un berger</a></div>
-        : <button class="bouton bouton--or lecteur__large" onClick={() => { arreterVoix(); compter('priere-salut-debut', 'enseignement'); setPrie(true); }}><Icone nom="priere" taille={20} /> Je veux prier et recevoir Jésus</button>}
-      <p class="section-ens__texte" style="margin-top:18px" {...va(premier + l.length - 1)}><TexteRefs texte={DEJA} /></p>
+            <a class="bouton bouton--plein" style="width:100%" href="#/grandir/nouveau-converti">Mes 30 premiers jours avec Jésus</a></div>
+        : complet
+          ? <button class="bouton bouton--or lecteur__large" onClick={() => { arreterVoix(); compter('priere-salut-debut', 'enseignement'); setPrie(true); }}><Icone nom="priere" taille={20} /> Je veux faire la paix avec Dieu</button>
+          : <a class="bouton bouton--or lecteur__large" href="#/recevoir-jesus" onClick={arreterVoix}><Icone nom="priere" taille={20} /> Comment recevoir Jésus ?</a>}
+      <h3 class="section-ens__sous" {...va(premier + iExamen)}>{TITRE_EXAMEN}</h3>
+      {morceau(iExamen + 1, iSeul)}
+      <h3 class="section-ens__sous" {...va(premier + iSeul)}>{TITRE_SEUL}</h3>
+      {morceau(iSeul + 1, l.length)}
+      <NousEcrire />
       {prie && <PriereSalut id={e.id + '-salut'} fermer={() => { arreterVoix(); setPrie(false); }}
         fin={() => { arreterVoix(); if (!p.decision) noterDecision('enseignement'); notifier('Bienvenue dans la famille de Dieu !'); setPrie(false); setFait(true); }} />}
     </section>
   );
+}
+
+// La page « Recevoir Jésus » : pourquoi, comment, puis la prière à répéter.
+export function RecevoirJesus() {
+  return <div class="page"><FinEvangile source="enseignement" depart="non" /></div>;
 }

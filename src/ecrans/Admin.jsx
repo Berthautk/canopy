@@ -331,7 +331,7 @@ function Requetes({ liste = [], mdp, recharger }) {
       {liste.map((r) => (
         <section class={'carte bloc requete' + (r.lu ? ' requete--lue' : '')}>
           <p class="ligne__desc">{new Date(r.recu).toLocaleString('fr-FR')}{r.prenom ? ' · ' + r.prenom : ''}</p>
-          {r.texte.startsWith('[Message] ') ? <p><b>Message à l'équipe :</b> {r.texte.slice(10)}</p> : <p>{r.texte}</p>}
+          {r.texte.startsWith('[Message] ') ? <p style="white-space:pre-line"><b>{r.texte.match(/^\[Message\] \[([^\]]+)\]/)?.[1] || "Message à l'équipe"} :</b> {r.texte.replace(/^\[Message\] (\[[^\]]+\] ?)?/, '')}</p> : <p>{r.texte}</p>}
           {r.repondre ? <p><b>Souhaite être recontacté :</b> {r.contact}</p> : null}
           <div class="verset__actions">
             <button class="bouton bouton--petit bouton--contour" onClick={() => action('PATCH', r.id, r.lu ? '&lu=0' : '&lu=1')}>{r.texte.startsWith('[Message] ') ? (r.lu ? 'Remettre à traiter' : 'Traité') : r.lu ? 'Remettre en prière' : "J'ai prié"}</button>

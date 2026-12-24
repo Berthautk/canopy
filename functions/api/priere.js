@@ -32,7 +32,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const c = await corpsJson(request, 8000);
   if (c === 'trop-long') return json({ ok: false }, 413);
   if (!c) return json({ ok: false }, 400);
-  const texte = coupe(c.texte, 1500);
+  const texte = coupe(c.texte, 3500);
   if (texte.length < 3) return json({ ok: false, erreur: 'message vide' }, 400);
   await env.DB.prepare(SCHEMA).run();
   // Frein principal : au plus 5 demandes par heure et par appareil, pour qu'une seule personne

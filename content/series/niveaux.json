@@ -9,10 +9,12 @@
    "parcours": [],
    "enseignements": [
     "enseignement-religieux-ou-chretien",
+    "enseignement-nouvelle-naissance",
     "enseignement-sens-de-la-croix",
     "enseignement-doctrines-elementaires",
     "enseignement-renoncer-oeuvres-mortes",
     "enseignement-doctrine-baptemes",
+    "enseignement-examine-toi",
     "classique-spurgeon-regardez-a-moi",
     "classique-spurgeon-repentance-qui-mene-a-la-vie",
     "classique-spurgeon-le-sang",
@@ -56,13 +58,15 @@
    "groupes": [
     {
      "titre": "Les bases du salut",
-     "description": "Être chrétien, pas seulement religieux : la croix, les fondements de la foi, le renoncement aux œuvres mortes et le baptême.",
+     "description": "Être chrétien, pas seulement religieux : la nouvelle naissance, la croix, les fondements de la foi, le renoncement aux œuvres mortes, le baptême, et s'examiner devant Dieu.",
      "enseignements": [
       "enseignement-religieux-ou-chretien",
+      "enseignement-nouvelle-naissance",
       "enseignement-sens-de-la-croix",
       "enseignement-doctrines-elementaires",
       "enseignement-renoncer-oeuvres-mortes",
       "enseignement-doctrine-baptemes",
+      "enseignement-examine-toi",
       "classique-spurgeon-regardez-a-moi",
       "classique-spurgeon-repentance-qui-mene-a-la-vie",
       "classique-spurgeon-le-sang"
@@ -199,6 +203,10 @@
       {
        "id": "enseignement-religieux-ou-chretien",
        "titre": "L'église où Jésus était resté dehors"
+      },
+      {
+       "id": "enseignement-nouvelle-naissance",
+       "titre": "Personne n'a vu passer le vent"
       },
       {
        "id": "enseignement-sens-de-la-croix",
@@ -447,6 +455,10 @@
       {
        "id": "enseignement-doctrines-elementaires",
        "titre": "Six pierres sous la maison"
+      },
+      {
+       "id": "enseignement-examine-toi",
+       "titre": "Minuit, et la lampe s'éteint"
       },
       {
        "id": "nc-30",

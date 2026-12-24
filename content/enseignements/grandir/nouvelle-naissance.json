@@ -1,0 +1,635 @@
+{
+ "serie": "Grandir",
+ "theme": "Salut",
+ "auteur": "Yeshaya",
+ "id": "enseignement-nouvelle-naissance",
+ "titre": "Personne n'a vu passer le vent",
+ "resume": "Un homme religieux, instruit et respecté frappe à la porte de Jésus en pleine nuit. Jésus lui répond : il faut que tu naisses de nouveau. Qu'est-ce que cela veut dire, et est-ce que cela t'est arrivé ?",
+ "decision": "Je me détourne de mon péché, je mets ma confiance en Jésus, et je reçois de Dieu une vie nouvelle.",
+ "image": "/assets/temoignage/nouveau-depart.webp",
+ "verset_de_base": "Jn 3:3",
+ "fin": "complet",
+ "examen": "Es-tu né de nouveau, mais resté un tout petit enfant ? As-tu cessé de te nourrir, de prier, d'aimer tes frères ? Ou bien comptes-tu encore sur ta famille, ton baptême ou ta bonne conduite, plus que sur Jésus ?",
+ "objectifs": [
+  "Comprendre ce que Jésus appelle « naître de nouveau ».",
+  "Reconnaître ce qui n'est pas la nouvelle naissance : la famille, le baptême, la bonne conduite, l'émotion.",
+  "Savoir comment Dieu donne cette vie, et comment on la reçoit.",
+  "Voir dans sa propre vie les signes d'un enfant de Dieu, et répondre à Jésus."
+ ],
+ "sujets": [
+  {
+   "titre": "Une vraie nouvelle naissance",
+   "texte": "Demandons à Dieu de nous montrer avec amour si nous sommes nés de nouveau, ou si nous comptons sur autre chose que Jésus. (Jean 3:3)"
+  },
+  {
+   "titre": "Un cœur de chair",
+   "texte": "Prions afin que Dieu ôte de nous le cœur de pierre, et qu'il mette en nous son Esprit. (Ézéchiel 36:26-27)"
+  },
+  {
+   "titre": "Les Nicodèmes de nos églises",
+   "texte": "Prions pour ceux qui servent, qui enseignent ou qui dirigent sans avoir encore rencontré Jésus. (Jean 3:10)"
+  },
+  {
+   "titre": "Nos familles",
+   "texte": "Présentons à Dieu, par leur nom, ceux de notre maison qui ont besoin de naître de nouveau. (Jean 1:12-13)"
+  },
+  {
+   "titre": "Les nouveau-nés",
+   "texte": "Prions afin que les nouveaux chrétiens aient faim de la Parole, et qu'ils soient bien entourés. (1 Pierre 2:2)"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Qui était Nicodème ?",
+   "choix": [
+    "Un voleur que l'on cherchait",
+    "Un pharisien, un chef des Juifs, qui enseignait la Bible",
+    "Un soldat romain"
+   ],
+   "reponse": 1,
+   "explication": "« Il y eut un homme d'entre les pharisiens, nommé Nicodème, un chef des Juifs. » (Jean 3:1)",
+   "section": "1"
+  },
+  {
+   "question": "Pourquoi des conseils ne suffisent-ils pas à l'homme ?",
+   "choix": [
+    "Parce qu'il est mort dans ses péchés, et qu'il a besoin de vie",
+    "Parce qu'il n'aime pas lire",
+    "Parce que les conseils sont trop chers"
+   ],
+   "reponse": 0,
+   "explication": "« Vous étiez morts par vos offenses et par vos péchés. » (Éphésiens 2:1)",
+   "section": "3"
+  },
+  {
+   "question": "Laquelle de ces choses fait de nous des enfants de Dieu ?",
+   "choix": [
+    "Naître dans une famille chrétienne",
+    "Avoir été baptisé",
+    "Recevoir Jésus et croire en son nom"
+   ],
+   "reponse": 2,
+   "explication": "Jean 1:12-13.",
+   "section": "4"
+  },
+  {
+   "question": "Pourquoi Jésus parle-t-il du vent ?",
+   "choix": [
+    "Parce qu'il allait pleuvoir",
+    "Parce qu'on ne le voit pas, mais on voit ce qu'il fait",
+    "Parce que Nicodème était marin"
+   ],
+   "reponse": 1,
+   "explication": "« Le vent souffle où il veut, et tu en entends le bruit. » (Jean 3:8)",
+   "section": "6"
+  },
+  {
+   "question": "Que demande Jésus à celui qui veut entrer dans le royaume ?",
+   "choix": [
+    "De se repentir et de croire",
+    "De payer une offrande",
+    "De réciter une formule sans se tromper"
+   ],
+   "reponse": 0,
+   "explication": "« Repentez-vous, et croyez à la bonne nouvelle. » (Marc 1:15)",
+   "section": "8"
+  },
+  {
+   "question": "Que fait Nicodème le jour de la croix ?",
+   "choix": [
+    "Il se cache",
+    "Il vient en plein jour avec du parfum pour ensevelir Jésus",
+    "Il quitte Jérusalem"
+   ],
+   "reponse": 1,
+   "explication": "Jean 19:39-40.",
+   "section": "12"
+  }
+ ],
+ "devoir": [
+  "Lis Jean 3:1-21 d'une traite, à voix haute si tu peux. Souligne chaque parole de Jésus qui te concerne.",
+  "Écris en une phrase sur quoi tu comptes pour aller au ciel. Compare ta réponse avec Tite 3:5.",
+  "Relis les quatre signes de la partie 9. Lequel vois-tu déjà chez toi ? Lequel demandes-tu à Dieu ?",
+  "Si tu as reçu Jésus aujourd'hui, note la date, et dis-le à un chrétien de confiance."
+ ],
+ "prieres_liees": [
+  "theme:priere-moment-de-repentance",
+  "theme:priere-connaitre-jesus"
+ ],
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "Un homme bien frappe à la porte",
+   "references": [
+    "Jn 3:1-2"
+   ],
+   "blocs": [
+    {
+     "texte": "Avant d'écouter la réponse de Jésus, regardons celui qui la reçoit. Car si nous comprenons qui il est, la réponse va nous surprendre."
+    },
+    {
+     "sous_titre": "Trois raisons d'être tranquille"
+    },
+    {
+     "verset": "Jn 3:1-2"
+    },
+    {
+     "texte": "Jean nous donne d'abord sa carte de visite. Il est pharisien : il prie, il jeûne, il connaît les commandements et il les prend au sérieux. Il est un chef des Juifs : on lui demande de juger les affaires difficiles. Et plus loin, Jésus l'appelle « le docteur d'Israël » : c'est un homme que l'on vient écouter."
+    },
+    {
+     "texte": "Imagine-le aujourd'hui. Il est au premier rang à l'église, il ne boit pas, il n'a pas de dettes, et sa famille est un exemple. Quand quelqu'un se marie, on l'invite à parler. Si tu demandais dans le quartier qui ira au ciel, beaucoup donneraient son nom."
+    },
+    {
+     "sous_titre": "Une belle phrase"
+    },
+    {
+     "texte": "Il commence avec politesse. Il appelle Jésus « Rabbi », c'est-à-dire maître. Il reconnaît que Jésus vient de Dieu, et il en donne même la preuve : personne ne pourrait faire de tels miracles sans Dieu. Tout ce qu'il dit est vrai."
+    },
+    {
+     "texte": "Mais remarque une chose. Il dit : « nous savons ». Il parle des autres, il parle de Jésus, il parle des miracles. Il ne dit rien de lui. On peut ainsi parler de Dieu pendant des années, avec des phrases justes, et ne jamais lui dire : « Seigneur, et moi ? »"
+    },
+    {
+     "texte": "Jésus, lui, a tout de suite vu l'homme derrière la phrase."
+    }
+   ]
+  },
+  {
+   "numero": "2",
+   "titre": "Une réponse à une question qu'il n'a pas posée",
+   "references": [
+    "Jn 3:3",
+    "Jn 3:4"
+   ],
+   "blocs": [
+    {
+     "texte": "Nicodème a dit quelque chose d'aimable. On s'attend à ce que Jésus le remercie. Peut-être vont-ils maintenant discuter entre savants, jusque tard dans la nuit. Mais Jésus va droit au but."
+    },
+    {
+     "sous_titre": "La phrase qui change tout"
+    },
+    {
+     "verset": "Jn 3:3"
+    },
+    {
+     "texte": "Jésus ne parle pas des miracles. Il parle de voir le royaume de Dieu. Et il commence par « en vérité, en vérité », comme on pose la main sur l'épaule de quelqu'un pour lui dire : « Écoute bien, c'est sérieux. »"
+    },
+    {
+     "texte": "Il ne dit pas : « Si un homme ne prie pas davantage. » Il ne dit pas : « Si un homme ne connaît pas mieux la Bible. » Nicodème aurait su quoi faire. Il aurait ajouté une heure de prière et un livre de plus. Jésus lui demande une chose que personne ne peut faire par soi-même : naître."
+    },
+    {
+     "texte": "Le mot que Jean emploie ici peut se comprendre de deux façons. Il veut dire « de nouveau », et il veut dire aussi « d'en haut ». Les deux sont vrais. C'est une seconde naissance, et elle vient de Dieu."
+    },
+    {
+     "sous_titre": "Le vieil homme et le ventre de sa mère"
+    },
+    {
+     "verset": "Jn 3:4"
+    },
+    {
+     "texte": "On sourit en lisant cette question. Mais peut-être y a-t-il derrière elle un peu de tristesse. Nicodème a derrière lui des années d'efforts, d'habitudes, de regrets sans doute. Qui n'a jamais dit : « Si seulement je pouvais recommencer ma vie » ? Et il demande : « Comment est-ce possible, quand on est vieux ? »"
+    },
+    {
+     "texte": "Jésus n'est pas en train de lui parler d'un retour en arrière. Il ne lui propose pas de recommencer la même vie avec un peu plus de sérieux. Il lui parle d'une vie qu'il n'a encore jamais eue. Mais pourquoi un homme aussi bien en aurait-il besoin ?"
+    }
+   ]
+  },
+  {
+   "numero": "3",
+   "titre": "Ce que l'on ne peut pas soigner",
+   "references": [
+    "Ép 2:1",
+    "Ép 2:4-5"
+   ],
+   "blocs": [
+    {
+     "texte": "Pour le comprendre, il faut savoir de quoi nous souffrons. Quand on se trompe sur la maladie, on se trompe aussi sur le remède."
+    },
+    {
+     "sous_titre": "Malades, ou morts ?"
+    },
+    {
+     "texte": "Beaucoup pensent que l'homme est un peu malade. Il lui faudrait alors un peu de religion, comme on prend un comprimé. D'autres pensent qu'il est seulement mal éduqué, et qu'il lui faut des conseils. Mais écoute ce que Paul écrit aux Éphésiens, à des gens qui étaient maintenant chrétiens. Il leur rappelle dans quel état Dieu les a trouvés :"
+    },
+    {
+     "verset": "Ép 2:1"
+    },
+    {
+     "texte": "Morts. Le mot est dur. Et pourtant, ces gens marchaient, travaillaient, riaient, se mariaient. Comment peut-on être mort et aller au marché ? Paul parle de la vie avec Dieu. Quand on coupe une branche de manguier, ses feuilles restent vertes pendant quelques jours. Elle paraît vivante. Mais elle ne reçoit plus rien de l'arbre."
+    },
+    {
+     "texte": "Le péché nous a coupés de Dieu de cette façon. Certaines branches ont déjà séché, et cela se voit : la violence, l'alcool, le mensonge. D'autres sont encore vertes et belles, comme celle de Nicodème. Mais une belle branche coupée reste une branche coupée."
+    },
+    {
+     "sous_titre": "On ne donne pas de conseils à un mort"
+    },
+    {
+     "texte": "Imagine que l'on apporte un mort dans une salle. On lui met un beau costume. On lui lit de bons conseils. On l'assoit au premier rang. Est-ce qu'il ira mieux ? Il sera mieux habillé, voilà tout. Ce n'est pas d'un costume qu'il a besoin. C'est de la vie."
+    },
+    {
+     "texte": "C'est pour cela que Jésus n'a pas donné un conseil à Nicodème. La religion peut habiller un homme. Elle peut lui apprendre à se tenir. Mais elle ne peut pas le rendre vivant. Et maintenant, écoute la suite du texte de Paul, car elle contient l'un des plus beaux « mais » de la Bible :"
+    },
+    {
+     "verset": "Ép 2:4-5"
+    },
+    {
+     "texte": "« Mais Dieu. » Nous étions morts, mais Dieu. Il ne s'est pas contenté de nous plaindre. Il nous a rendus à la vie avec Christ. Voilà ce qu'est la nouvelle naissance : Dieu donne sa vie à quelqu'un qui n'en avait pas."
+    },
+    {
+     "texte": "Beaucoup de gens croient pourtant avoir déjà reçu cette vie, alors qu'ils ont reçu autre chose. Il faut donc faire un tri."
+    }
+   ]
+  },
+  {
+   "numero": "4",
+   "titre": "Quatre fausses cartes d'identité",
+   "references": [
+    "Jn 1:12-13",
+    "Tt 3:5"
+   ],
+   "blocs": [
+    {
+     "texte": "Si on te demande un jour : « Es-tu né de nouveau ? », que répondras-tu ? Voici quatre réponses que l'on entend souvent. Chacune contient une bonne chose, mais aucune n'est la nouvelle naissance."
+    },
+    {
+     "sous_titre": "« Je suis né dans une famille chrétienne »"
+    },
+    {
+     "texte": "C'est une grande grâce d'avoir eu une mère qui prie. Mais naître dans un garage n'a jamais fait de personne une voiture. Au début de son évangile, Jean parle de ceux qui sont devenus enfants de Dieu, et il dit comment ils ne le sont pas devenus :"
+    },
+    {
+     "verset": "Jn 1:12-13"
+    },
+    {
+     "texte": "« Non du sang », c'est-à-dire pas par la famille. « Ni de la volonté de l'homme », c'est-à-dire que personne n'a pu décider cela à ta place, ni ton père, ni ton pasteur. Dieu a des enfants. Il n'a pas de petits-enfants."
+    },
+    {
+     "sous_titre": "« J'ai été baptisé »"
+    },
+    {
+     "texte": "Le baptême est un ordre de Jésus, et il est beau. Mais il montre quelque chose, il ne le fabrique pas. À Samarie, un magicien du nom de Simon avait cru, à ce que l'on pensait, et il avait été baptisé. Peu de temps après, Pierre lui dit que son cœur n'est pas droit devant Dieu. Il était sorti de l'eau mouillé, mais pas nouveau."
+    },
+    {
+     "texte": "On met une bague au doigt de celui qui se marie. Mais si tu ramasses une bague sur la route et que tu la mets à ton doigt, tu n'es pas marié pour autant."
+    },
+    {
+     "sous_titre": "« Je suis quelqu'un de bien »"
+    },
+    {
+     "texte": "Nicodème l'était. Et c'est justement à lui que Jésus a dit : il faut. Paul explique à Tite sur quoi Dieu s'est appuyé pour nous sauver :"
+    },
+    {
+     "verset": "Tt 3:5"
+    },
+    {
+     "texte": "La « régénération », c'est la nouvelle naissance. Et Dieu ne l'a pas donnée « à cause des œuvres de justice que nous aurions faites ». Il l'a donnée « selon sa miséricorde ». Personne ne naît parce qu'il l'a mérité. As-tu déjà vu un bébé que l'on félicite d'être né ? On félicite ses parents."
+    },
+    {
+     "sous_titre": "« J'ai pleuré, un soir, à l'église »"
+    },
+    {
+     "texte": "Les larmes peuvent accompagner la nouvelle naissance. Beaucoup ont pleuré ce jour-là. Mais on peut pleurer à cause d'un chant, d'un deuil, d'une fatigue, et rentrer chez soi tel que l'on est venu. Jésus n'a pas dit : « Si un homme n'est pas ému. » Il a dit : « si un homme ne naît »."
+    },
+    {
+     "texte": "Alors, si ce n'est ni le sang, ni l'eau du baptême, ni la bonne conduite, ni l'émotion, qu'est-ce donc ? Nicodème pose la même question, et Jésus précise."
+    }
+   ]
+  },
+  {
+   "numero": "5",
+   "titre": "L'eau pure et le cœur de pierre",
+   "references": [
+    "Jn 3:5-6",
+    "Ez 36:25-27"
+   ],
+   "blocs": [
+    {
+     "texte": "Jésus reprend sa phrase, et il y ajoute deux mots : l'eau et l'Esprit. Pour nous, c'est mystérieux. Mais Nicodème connaissait les prophètes, et ces deux mots allaient bien ensemble."
+    },
+    {
+     "sous_titre": "Deux mots pour un seul travail"
+    },
+    {
+     "verset": "Jn 3:5-6"
+    },
+    {
+     "texte": "Six cents ans plus tôt environ, Dieu avait fait une promesse par la bouche d'Ézéchiel. Son peuple était en exil, loin de chez lui, et il ne s'agissait pas d'un petit malheur : il avait sali le nom de Dieu parmi les peuples. Dieu aurait pu l'abandonner. Il lui dit au contraire :"
+    },
+    {
+     "verset": "Ez 36:25-27"
+    },
+    {
+     "texte": "Voilà l'eau, et voilà l'Esprit. L'eau, c'est pour laver ce qui est sale. L'Esprit, c'est pour faire vivre ce qui est mort. Les chrétiens discutent encore du sens précis du mot « eau » dans la phrase de Jésus. Mais tous voient ce double travail : Dieu nous purifie, et il vient habiter en nous."
+    },
+    {
+     "sous_titre": "Une greffe de cœur"
+    },
+    {
+     "texte": "Arrête-toi sur l'image du cœur. Un cœur de pierre ne saigne pas, mais il ne sent rien non plus. On lui parle du mal qu'il a fait, et il trouve une excuse. On lui parle de Jésus, et il regarde l'heure. Dieu ne propose pas de le polir pour qu'il brille mieux. Il dit : « j'ôterai » et « je vous donnerai »."
+    },
+    {
+     "texte": "Compte dans ce texte combien de fois Dieu dit qu'il va faire quelque chose. Il répandra, il purifiera, il donnera, il mettra, il ôtera. Dans une salle d'opération, le malade n'aide pas le chirurgien. Il lui fait confiance, et il se laisse endormir."
+    },
+    {
+     "texte": "Tu te demandes peut-être : « Mais comment saurai-je que cela s'est passé, si cela se passe au-dedans ? » Jésus a pensé à cette question. À ce moment-là, peut-être, une brise a soufflé dans la ruelle."
+    }
+   ]
+  },
+  {
+   "numero": "6",
+   "titre": "Tu en entends le bruit",
+   "references": [
+    "Jn 3:7-8"
+   ],
+   "blocs": [
+    {
+     "texte": "Jésus aimait expliquer les choses du ciel avec celles de la terre. Une graine, une lampe, une pièce perdue. Cette nuit-là, il a pris le vent."
+    },
+    {
+     "sous_titre": "Le vent souffle où il veut"
+    },
+    {
+     "verset": "Jn 3:7-8"
+    },
+    {
+     "texte": "Dans la langue du Nouveau Testament, le même mot veut dire « vent » et « esprit ». Jésus joue donc avec ce mot, et l'image est très juste. Tu n'as jamais vu le vent. Personne ne l'a vu. Mais tu as vu la poussière se lever, le linge danser sur la corde, et l'arbre se pencher. Tu n'as pas besoin de voir le vent pour savoir qu'il est passé."
+    },
+    {
+     "texte": "Il en est ainsi de l'Esprit de Dieu. On ne peut pas filmer une nouvelle naissance. Mais on voit un homme qui frappait sa femme, et qui demande pardon. On voit une commerçante qui remet la bonne mesure dans le sac. On voit un jeune qui rouvre une Bible fermée depuis des années, et qui ne sait pas expliquer pourquoi il a envie de lire. Quelque chose a soufflé."
+    },
+    {
+     "sous_titre": "Personne ne le commande"
+    },
+    {
+     "texte": "Remarque aussi que le vent souffle « où il veut ». On ne l'achète pas, et on ne le met pas dans une bouteille. Aucun homme de Dieu ne peut dire : « C'est moi qui fais naître. » On peut planter la graine, on peut prier, on peut raconter Jésus. Mais c'est Dieu qui donne la vie."
+    },
+    {
+     "texte": "Est-ce décourageant ? Au contraire. Si cela dépendait de ton intelligence ou de ta force, certains n'y arriveraient jamais. Mais le vent entre aussi dans les cases les plus pauvres, dans les cellules de prison et dans les chambres d'hôpital. Il suffit d'une fenêtre ouverte."
+    },
+    {
+     "texte": "Nicodème écoute, et il est perdu. Il pose alors la question que tu te poses peut-être."
+    }
+   ]
+  },
+  {
+   "numero": "7",
+   "titre": "« Comment cela peut-il se faire ? »",
+   "references": [
+    "Jn 3:9-10",
+    "Jn 3:16"
+   ],
+   "blocs": [
+    {
+     "texte": "C'est la dernière parole de Nicodème dans cette conversation. Après cela, il se tait, et il écoute. Et c'est peut-être ce qu'il a fait de mieux cette nuit-là."
+    },
+    {
+     "sous_titre": "Il fallait que quelqu'un soit élevé"
+    },
+    {
+     "verset": "Jn 3:9-10"
+    },
+    {
+     "texte": "Le maître ne savait pas. Jésus ne se moque pas de lui. Il va lui répondre avec une histoire que Nicodème avait sûrement enseignée à d'autres : celle du serpent que Moïse avait élevé dans le désert. Les gens mordus regardaient, et ils vivaient. Et il ajoute que le Fils de l'homme aussi doit être élevé. Il parlait de sa croix."
+    },
+    {
+     "texte": "Pourquoi parler de la croix à un homme qui demande comment naître ? Parce que toute naissance coûte quelque chose à quelqu'un. Aucun enfant ne vient au monde sans que sa mère ait souffert, et qu'elle ait donné de son sang. L'enfant, lui, ne paie rien. Notre naissance à nous a coûté la vie à Jésus. Nous recevons la vie, parce qu'il a pris notre mort."
+    },
+    {
+     "sous_titre": "La phrase la plus connue de la Bible"
+    },
+    {
+     "texte": "Et c'est là, au milieu de la nuit, pour un seul homme qui ne comprenait pas, que se trouve la phrase que l'on a ensuite répétée dans le monde entier :"
+    },
+    {
+     "verset": "Jn 3:16"
+    },
+    {
+     "texte": "Relis-la lentement, comme si tu ne l'avais jamais entendue. Il y a un amour : Dieu a tant aimé. Il y a un cadeau : il a donné son Fils unique. Il y a un danger : périr. Et il y a un petit mot qui ouvre la porte à tout le monde : « quiconque »."
+    },
+    {
+     "texte": "Quiconque, c'est le docteur d'Israël. C'est aussi la femme du puits, que Jean nous présente juste au chapitre suivant, avec ses cinq maris. L'un était trop respecté pour croire qu'il en avait besoin. L'autre était trop méprisée pour croire qu'elle y avait droit. La même porte s'est ouverte pour les deux. Comment donc y passe-t-on ?"
+    }
+   ]
+  },
+  {
+   "numero": "8",
+   "titre": "Ouvrir la fenêtre",
+   "references": [
+    "Mc 1:15"
+   ],
+   "blocs": [
+    {
+     "texte": "C'est Dieu qui fait naître, nous l'avons vu. Alors, n'as-tu rien à faire ? Le vent ne vient pas de toi, mais la fenêtre est à toi. Jésus nous a dit comment l'ouvrir, et il l'a fait en une phrase, au tout début de sa prédication."
+    },
+    {
+     "sous_titre": "Deux verbes"
+    },
+    {
+     "verset": "Mc 1:15"
+    },
+    {
+     "texte": "« Repentez-vous, et croyez. » Se repentir, c'est changer d'avis au point de changer de route. Tu disais : « Je ne suis pas si mauvais. » Tu dis maintenant : « Dieu a raison, j'ai péché contre lui, et je ne veux plus vivre ainsi. » Tu ne promets pas d'être parfait. Tu cesses de te défendre."
+    },
+    {
+     "texte": "Croire, ce n'est pas seulement penser que Jésus a existé. Imagine un pont de bois au-dessus d'une rivière. Tu peux dire depuis la rive : « Je crois que ce pont est solide. » Mais on saura que tu le crois quand tu poseras le pied dessus. Croire en Jésus, c'est mettre tout ton poids sur lui, et ne plus compter sur rien d'autre pour aller à Dieu."
+    },
+    {
+     "sous_titre": "Avec quels mots ?"
+    },
+    {
+     "texte": "Il n'y a pas de formule magique. Le publicain, au temple, n'a dit qu'une phrase. Le brigand, sur sa croix, n'en a pas dit beaucoup plus. Un enfant peut le faire, et un mourant aussi. Dieu n'écoute pas la beauté des mots. Il regarde le cœur qui les dit."
+    },
+    {
+     "texte": "Mais il est bon de parler, et de parler à voix haute. Quand on aime quelqu'un, on ne se contente pas de le penser. On le lui dit. À la fin de cette leçon, une prière t'attend, phrase par phrase, si tu veux de l'aide."
+    },
+    {
+     "texte": "Peut-être l'as-tu déjà faite, cette prière, et même plusieurs fois. Et une petite voix te demande : « Est-ce que cela a marché ? » Voyons à quoi l'on reconnaît un enfant qui vient de naître."
+    }
+   ]
+  },
+  {
+   "numero": "9",
+   "titre": "Le premier cri",
+   "references": [
+    "Rm 8:16",
+    "1 Pi 2:2",
+    "1 Jn 3:14"
+   ],
+   "blocs": [
+    {
+     "texte": "Dans une maternité, quand un bébé arrive, tout le monde attend une chose : son cri. Il n'a encore rien fait de grand. Il ne sait ni marcher, ni parler. Mais il crie, et l'on sait qu'il vit. L'apôtre Jean a écrit une lettre entière pour nous aider à reconnaître les signes de la vie. En voici quatre."
+    },
+    {
+     "sous_titre": "Il appelle son Père"
+    },
+    {
+     "texte": "Le premier signe, c'est que l'on ne parle plus à Dieu comme à un étranger. Paul l'explique aux Romains :"
+    },
+    {
+     "verset": "Rm 8:16"
+    },
+    {
+     "texte": "Cela ne fait pas toujours beaucoup de bruit. C'est une confiance toute simple qui grandit au fond du cœur. Tu tombes, et au lieu de fuir Dieu, tu as envie de revenir vers lui. Un voleur se cache quand il entend le propriétaire. Un enfant qui a cassé un verre pleure, mais il pleure à la maison."
+    },
+    {
+     "sous_titre": "Il a faim"
+    },
+    {
+     "texte": "Un bébé vivant a faim, et il le fait savoir. Pierre utilise cette image pour les nouveaux chrétiens :"
+    },
+    {
+     "verset": "1 Pi 2:2"
+    },
+    {
+     "texte": "Tu ne comprends peut-être pas tout dans la Bible. Mais tu as envie d'y revenir. Avant, c'était un livre lourd. Maintenant, il t'arrive de lire une phrase et de penser : « C'est pour moi. »"
+    },
+    {
+     "sous_titre": "Il aime sa famille"
+    },
+    {
+     "verset": "1 Jn 3:14"
+    },
+    {
+     "texte": "Jean ne dit pas que tous les chrétiens sont faciles à aimer. Il dit qu'une chose a changé. Tu te découvres des frères parmi des gens que tu n'aurais jamais regardés : d'une autre tribu, d'un autre âge, d'une autre langue. Et si tu te disputes avec eux, tu n'es plus en paix avant d'avoir fait la paix."
+    },
+    {
+     "sous_titre": "Il ne supporte plus la saleté"
+    },
+    {
+     "texte": "Un porc tombe dans la boue, et il s'y couche. Une brebis tombe dans la boue, et elle crie pour en sortir. Les deux sont sales, mais ils n'ont pas la même nature. De même, celui qui est né de Dieu peut pécher encore, mais il n'y est plus chez lui. Ce qui l'amusait hier lui fait mal aujourd'hui."
+    },
+    {
+     "texte": "Tu vois peut-être un de ces signes, faible encore, comme une petite flamme. Et tu vois aussi beaucoup de choses qui n'ont pas changé. Est-ce la preuve que tu n'es pas né de nouveau ?"
+    }
+   ]
+  },
+  {
+   "numero": "10",
+   "titre": "Un nouveau-né ne court pas",
+   "references": [
+    "2 Co 5:17",
+    "1 Jn 1:9"
+   ],
+   "blocs": [
+    {
+     "texte": "Beaucoup de nouveaux chrétiens se découragent à cet endroit. Ils avaient cru que tout serait facile. Puis la colère est revenue, ou la vieille habitude, et ils se sont dit : « Rien ne s'est passé. »"
+    },
+    {
+     "sous_titre": "Tout est nouveau, et tout est petit"
+    },
+    {
+     "verset": "2 Co 5:17"
+    },
+    {
+     "texte": "Quand un enfant naît, il a déjà tout : deux yeux, deux mains, un cœur qui bat. Il ne lui manque rien pour être une personne. Mais tout est petit. Il va devoir grandir, et cela prendra des années. Personne ne se moque de lui parce qu'il ne court pas."
+    },
+    {
+     "texte": "De même, le jour où tu nais de nouveau, tu es entièrement enfant de Dieu. Tu ne le seras pas davantage dans vingt ans. Mais il te faudra apprendre à marcher, et tu tomberas. L'enfant qui tombe en apprenant à marcher ne cesse pas d'être l'enfant de son père."
+    },
+    {
+     "sous_titre": "Et si je pèche encore ?"
+    },
+    {
+     "texte": "Jean écrit une phrase qui a troublé beaucoup de gens : « Quiconque est né de Dieu ne pratique pas le péché » (1 Jean 3:9). Remarque le mot « pratique ». Il ne parle pas de celui qui tombe et qui se relève en pleurant. Il parle de celui qui s'installe dans le péché, qui en fait son métier, et qui dort bien. La preuve, c'est que le même Jean, dans la même lettre, écrit à des chrétiens :"
+    },
+    {
+     "verset": "1 Jn 1:9"
+    },
+    {
+     "texte": "Il y a donc un chemin de retour, et il est pour les enfants de la maison. Alors ne te demande pas : « Est-ce que je tombe encore ? » Demande-toi plutôt : « Quand je tombe, vers qui est-ce que je me tourne ? Est-ce que je suis en route, ou est-ce que je suis assis ? »"
+    },
+    {
+     "texte": "Il reste quelques questions que l'on ose rarement poser. Posons-les."
+    }
+   ]
+  },
+  {
+   "numero": "11",
+   "titre": "Des questions que tu te poses",
+   "references": [],
+   "blocs": [
+    {
+     "texte": "Voici quatre questions que beaucoup gardent pour eux."
+    },
+    {
+     "sous_titre": "« Je ne connais pas la date »"
+    },
+    {
+     "texte": "Certains peuvent donner le jour et l'heure. D'autres ont grandi près de Jésus, et ils ne savent plus à quel moment ils sont passés de l'autre côté. Est-ce grave ? Si tu voyages la nuit, tu peux dormir au moment où l'on passe la frontière. Le matin, tu regardes par la fenêtre, et tu vois que tu es dans l'autre pays. La question n'est pas d'abord : « Quand ? » Elle est : « Où suis-je maintenant ? À qui est-ce que je fais confiance aujourd'hui ? »"
+    },
+    {
+     "sous_titre": "« J'ai prié cette prière dix fois »"
+    },
+    {
+     "texte": "Peut-être as-tu répété la prière à chaque appel, par peur que les premières n'aient pas compté. Mais la Bible ne te demande pas de faire confiance à une prière. Elle te demande de faire confiance à Jésus. Si tu es venu à lui avec sincérité, repose-toi sur sa promesse : « je ne mettrai pas dehors celui qui vient à moi » (Jean 6:37). On ne naît pas dix fois."
+    },
+    {
+     "texte": "Et si, au fond, tu répétais la prière sans vouloir quitter ton péché, alors ne la répète pas une onzième fois de la même manière. Viens pour de bon, cette fois."
+    },
+    {
+     "sous_titre": "« Et si je suis trop loin, ou trop vieux ? »"
+    },
+    {
+     "texte": "Paul écrit aux Corinthiens une liste de péchés qui fait rougir. Puis il leur dit : « Et c'est là ce que vous étiez, quelques-uns de vous. Mais vous avez été lavés » (1 Corinthiens 6:11). Ce que vous étiez, à l'imparfait. Quant à l'âge, c'est un homme avancé en vie qui a posé la question à Jésus. Jésus ne lui a pas répondu qu'il était trop tard."
+    },
+    {
+     "sous_titre": "« Que diront les miens ? »"
+    },
+    {
+     "texte": "Certains perdront des amis, d'autres auront des problèmes dans leur famille. Il ne faut pas le cacher. Une naissance change toujours une maison. Parle à un chrétien mûr, pour ne pas porter cela seul. Et souviens-toi que Nicodème aussi avait beaucoup à perdre. D'ailleurs, qu'est-il devenu, cet homme de la nuit ?"
+    }
+   ]
+  },
+  {
+   "numero": "12",
+   "titre": "Nicodème en plein jour",
+   "references": [
+    "Jn 7:50-51",
+    "Jn 19:39-40"
+   ],
+   "blocs": [
+    {
+     "texte": "Jean ne nous dit pas ce que Nicodème a répondu cette nuit-là. Il le laisse repartir dans l'ombre. Mais il parle encore de lui deux fois, et il prend soin de nous rappeler à chaque fois que c'est l'homme qui était venu de nuit."
+    },
+    {
+     "sous_titre": "Une voix parmi les chefs"
+    },
+    {
+     "texte": "La première fois, les chefs veulent faire arrêter Jésus. Ils sont en colère, et ils maudissent la foule qui le suit. Une voix s'élève alors parmi eux :"
+    },
+    {
+     "verset": "Jn 7:50-51"
+    },
+    {
+     "texte": "Ce n'est pas encore une grande confession. C'est une petite phrase prudente, sur la loi. On se moque aussitôt de lui. Mais il a parlé. Le vent a commencé à faire bouger la branche."
+    },
+    {
+     "sous_titre": "Le jour où tous se cachaient"
+    },
+    {
+     "texte": "La seconde fois, c'est le jour de la croix. Jésus vient de mourir. Pierre l'a renié, et presque tous se sont enfuis. Être vu près de ce corps, c'est risquer sa place, son nom, et peut-être sa vie. Et voici qui s'avance, avec Joseph d'Arimathée :"
+    },
+    {
+     "verset": "Jn 19:39-40"
+    },
+    {
+     "texte": "Environ cent livres de parfum, c'est une charge énorme, digne d'un roi. L'homme qui venait la nuit marche maintenant en plein jour, devant tout le monde, les bras chargés, vers celui qui a été élevé. Jésus lui avait dit : il faut que le Fils de l'homme soit élevé. Il l'a vu, de ses yeux."
+    },
+    {
+     "texte": "La Bible ne nous donne pas la date de sa nouvelle naissance. Elle nous montre seulement un homme qui a changé. On ne voit pas le vent. Mais on voit l'arbre pencher."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Un homme bien est venu dans la nuit avec une belle phrase, et il a appris qu'il lui fallait naître. Ni la famille, ni le baptême, ni la bonne conduite ne peuvent te donner cette vie. Dieu la donne, à cause de la croix, à celui qui se tourne vers Jésus et qui met en lui sa confiance. Peut-être lis-tu ces lignes la nuit, toi aussi, sans que personne le sache. Ce n'est pas grave d'être venu de nuit. L'important est de ne pas repartir sans avoir répondu."
+    }
+   ]
+  }
+ ],
+ "introduction": "Il fait nuit à Jérusalem. Un homme marche dans les rues, et il ne va pas chez n'importe qui. Il est respecté, il enseigne la Bible, il siège parmi les chefs de son peuple. Quand il parle, on se tait. Et pourtant, ce soir, c'est lui qui va poser des questions. Il s'appelle Nicodème, et il vient voir Jésus.\n\nPourquoi de nuit ? Jean ne nous le dit pas. Peut-être avait-il peur d'être vu. Peut-être voulait-il parler tranquillement. Mais nous savons ce qu'il a entendu. Jésus a dit à cet homme religieux, instruit et respecté une phrase qu'il n'avait sans doute jamais entendue : il faut que tu naisses de nouveau.\n\nS'il y avait eu une seule personne à qui l'on aurait pu dire : « Toi, tu n'en as pas besoin », c'était bien lui. Alors, si Nicodème devait naître de nouveau, qu'en est-il de toi et de moi ? Voilà la question la plus importante de cette application, et peut-être de ta vie. Prenons le temps d'y répondre.",
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-12-24",
+ "relu": false,
+ "appel": "Nicodème était venu avec une belle phrase sur Jésus, et il est reparti avec une question sur lui-même. Tu arrives, toi aussi, au bout de cette nuit. Tu sais maintenant ce que veut dire naître de nouveau. Il ne reste plus qu'à savoir si cela t'est arrivé.",
+ "lecture_minutes": 34
+}

@@ -21,6 +21,7 @@ export function useGardeSortie(decrire) {
     if (!a || (a.cle && activites.valeur[a.cle]?.fini)) return;
     const dest = route.valeur.segments[0];
     if (dest === 'bible' || dest === 'montrer') return;      // un verset ouvert depuis la page : on reviendra
+    if (dest === 'recevoir-jesus' || dest === 'ecrire') return;   // la fin d'une leçon l'y a invité : on ne le retient pas
     sortie.valeur = a;
     };
   }, []);

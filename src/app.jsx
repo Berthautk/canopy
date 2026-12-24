@@ -63,6 +63,7 @@ import { suivreRubrique } from './donnees/rythme.js';
 import { Confidentialite, VERSION_POLITIQUE } from './ecrans/Confidentialite.jsx';
 import { DemanderPriere } from './ecrans/priere/DemanderPriere.jsx';
 import { EcrireEquipe } from './ecrans/EcrireEquipe.jsx';
+import { RecevoirJesus } from './composants/DonnerSaVie.jsx';
 import { compterPage } from './donnees/mesure.js';
 import { Jouer, BlocJeux, BLOCS, TITRES_JEUX, VersJeu, estUnJeu } from './ecrans/jeux/Jouer.jsx';
 import { ProtectionYeux } from './ecrans/jeux/Yeux.jsx';
@@ -97,6 +98,7 @@ function titre([a, b, c, d]) {
   if (a === 'orizon') return b === 'jour' ? 'Vaincre en 90 jours · Jour ' + c : 'Vaincre en 90 jours';
   if (a === 'confidentialite') return 'Confidentialité';
   if (a === 'ecrire') return 'Nous écrire';
+  if (a === 'recevoir-jesus') return 'Recevoir Jésus';
   if (a === 'fidelite') return 'Ma fidélité';
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
   if (a === 'priere' && b === 'retraite') return TITRES_RETRAITE[c] || 'Retraite spirituelle';
@@ -179,6 +181,7 @@ function Ecran({ r }) {
   if (a === 'orizon') return b === 'jour' ? <OrizonJour j={c} /> : b === 'doc' ? <OrizonDoc id={c} /> : <OrizonAccueil />;
   if (a === 'confidentialite') return <Confidentialite />;
   if (a === 'ecrire') return <EcrireEquipe />;
+  if (a === 'recevoir-jesus') return <RecevoirJesus />;
   if (a === 'a-propos') return <APropos />;
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;

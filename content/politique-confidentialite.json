@@ -41,10 +41,11 @@
    ]
   ],
   [
-   "Demandes de prière (uniquement si vous les envoyez)",
+   "Demandes de prière et messages (uniquement si vous les envoyez)",
    [
     "Si vous utilisez « Demander la prière », votre message nous est transmis avec, si vous le souhaitez, votre prénom et un moyen de vous recontacter. Un sujet de prière peut révéler vos convictions religieuses ou votre santé : nous ne le recevons qu'avec votre accord explicite, donné en cochant la case prévue avant l'envoi.",
-    "Il sert uniquement à prier pour vous et, si vous le demandez, à vous répondre. Il n'est lu que par le responsable de Yeshaya. Il est supprimé au plus tard 12 mois après réception, ou plus tôt sur simple demande.",
+    "Il en est de même avec « Nous écrire » : votre témoignage, une demande d'accompagnement, une demande de Bible ou de livre, ou une question. Votre témoignage n'est partagé que si vous cochez la case prévue, et toujours sans votre nom ni votre contact.",
+    "Votre message sert uniquement à prier pour vous, à vous accompagner et, si vous le demandez, à vous répondre. Il n'est lu que par le responsable de Yeshaya. Il est supprimé au plus tard 12 mois après réception, ou plus tôt sur simple demande.",
     "Base légale : votre consentement explicite, que vous pouvez retirer en nous demandant de supprimer votre message."
    ]
   ],
@@ -66,7 +67,7 @@
   [
    "Durées de conservation",
    [
-    "Comptages d'utilisation : conservés sous forme de totaux par jour, tant qu'ils sont utiles à l'amélioration de l'application. Le nombre de personnes connectées est conservé par minute pendant 10 jours seulement. Demandes de prière : 12 mois au plus. Données sur votre téléphone : tant que vous ne les effacez pas."
+    "Comptages d'utilisation : conservés sous forme de totaux par jour, tant qu'ils sont utiles à l'amélioration de l'application. Le nombre de personnes connectées est conservé par minute pendant 10 jours seulement. Demandes de prière et messages : 12 mois au plus. Données sur votre téléphone : tant que vous ne les effacez pas."
    ]
   ],
   [

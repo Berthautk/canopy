@@ -1,418 +1,421 @@
 {
-  "id": "enseignement-peches-subtils",
-  "titre": "Les idoles sous la selle",
-  "serie": "Grandir",
-  "theme": "Sanctification",
-  "auteur": "Yeshaya",
-  "resume": "Rachel est assise sur un secret, et elle parle poliment à son père. Et toi, qui marches avec Dieu depuis longtemps, sur quoi es-tu assis ?",
-  "decision": "Je dépose devant Dieu ce que je cachais, et je répare ce que je peux.",
-  "image": "/assets/vie-chretienne/priere-au-pied-de-la-croix.webp",
-  "verset_de_base": "Ps 139:23-24",
-  "lecture_minutes": 23,
-  "objectifs": [
-    "Réveiller une conscience qui ne dit plus rien.",
-    "Voir les petits vols, les petits mensonges et la jalousie.",
-    "Reconnaître l'orgueil des années de service.",
-    "Savoir comment revenir, sans se torturer."
-  ],
-  "introduction": "Laban fouille le campement. Il est en colère : on lui a volé ses dieux, des petites statues que la Bible appelle des théraphim.\n\nIl entre dans la tente de Jacob. Rien. Il entre dans la tente de Léa. Rien. Il passe chez les deux servantes. Toujours rien. Il reste une tente, celle de sa fille Rachel.\n\nRachel est assise sur la selle de son chameau. Elle parle poliment à son père. Elle s'excuse de ne pas se lever : elle est indisposée, dit-elle. Laban cherche partout, et il s'en va les mains vides.\n\nLes idoles sont sous la selle. Rachel est assise dessus.\n\nPersonne ne le sait. Jacob, son mari, est si sûr de sa famille qu'il a crié devant tous : que meure celui qui a pris tes dieux ! Il est sincère. Rachel, elle, sait.\n\nCette leçon s'adresse à toi qui marches avec Dieu depuis longtemps. Tu ne voles plus, tu ne te saoules plus, tu sers dans ton Église. On te cite en exemple. Alors je te pose une seule question : sur quoi es-tu assis ?",
-  "sections": [
+ "id": "enseignement-peches-subtils",
+ "titre": "Les idoles sous la selle",
+ "serie": "Grandir",
+ "theme": "Sanctification",
+ "auteur": "Yeshaya",
+ "resume": "Rachel est assise sur un secret, et elle parle poliment à son père. Et toi, qui marches avec Dieu depuis longtemps, sur quoi es-tu assis ?",
+ "decision": "Je dépose devant Dieu ce que je cachais, et je répare ce que je peux.",
+ "image": "/assets/vie-chretienne/priere-au-pied-de-la-croix.webp",
+ "verset_de_base": "Ps 139:23-24",
+ "lecture_minutes": 23,
+ "objectifs": [
+  "Réveiller une conscience qui ne dit plus rien.",
+  "Voir les petits vols, les petits mensonges et la jalousie.",
+  "Reconnaître l'orgueil des années de service.",
+  "Savoir comment revenir, sans se torturer."
+ ],
+ "introduction": "Laban fouille le campement. Il est en colère : on lui a volé ses dieux, des petites statues que la Bible appelle des théraphim.\n\nIl entre dans la tente de Jacob. Rien. Il entre dans la tente de Léa. Rien. Il passe chez les deux servantes. Toujours rien. Il reste une tente, celle de sa fille Rachel.\n\nRachel est assise sur la selle de son chameau. Elle parle poliment à son père. Elle s'excuse de ne pas se lever : elle est indisposée, dit-elle. Laban cherche partout, et il s'en va les mains vides.\n\nLes idoles sont sous la selle. Rachel est assise dessus.\n\nPersonne ne le sait. Jacob, son mari, est si sûr de sa famille qu'il a crié devant tous : que meure celui qui a pris tes dieux ! Il est sincère. Rachel, elle, sait.\n\nCette leçon s'adresse à toi qui marches avec Dieu depuis longtemps. Tu ne voles plus, tu ne te saoules plus, tu sers dans ton Église. On te cite en exemple. Alors je te pose une seule question : sur quoi es-tu assis ?",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "L'alarme qui ne sonne plus",
+   "references": [
+    "Hébreux 3:13",
+    "Psaumes 139:23-24"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "L'alarme qui ne sonne plus",
-      "references": [
-        "Hébreux 3:13",
-        "Psaumes 139:23-24"
-      ],
-      "blocs": [
-        {
-          "verset": "Hé 3:13"
-        },
-        {
-          "texte": "« Séduction » veut dire : tromperie. Le péché ne se présente pas en criant. Il parle doucement. Il dit : ce n'est rien, tout le monde le fait, Dieu comprend."
-        },
-        {
-          "texte": "Tu connais cela avec un réveil. Le premier matin, il te fait sursauter. Si tu l'éteins chaque jour sans te lever, un matin tu ne l'entends même plus. Le réveil sonne toujours. C'est toi qui as changé."
-        },
-        {
-          "texte": "La conscience, c'est cette petite voix en nous qui dit : attention. Paul parle de gens qui l'ont fait taire si longtemps qu'elle ne sent plus rien. Il dit qu'ils portent « la marque de la flétrissure dans leur propre conscience » (1 Timothée 4:2). C'est l'image d'une peau brûlée au fer : on la touche, et elle ne réagit plus."
-        },
-        {
-          "texte": "Voilà le danger du vieux croyant. Il croit que tout va bien, parce que rien ne sonne. Mais le silence n'est pas toujours la paix."
-        },
-        {
-          "texte": "Paul faisait autrement. Il disait : « je m'efforce d'avoir constamment une conscience sans reproche devant Dieu et devant les hommes » (Actes 24:16). Il y travaillait encore, après des années de service."
-        },
-        {
-          "texte": "Avant de continuer, fais cette prière, lentement."
-        },
-        {
-          "verset": "Ps 139:23-24"
-        }
-      ],
-      "image": "/assets/objets-quotidien/reveil.webp"
+     "verset": "Hé 3:13"
     },
     {
-      "numero": "2",
-      "titre": "Neuf centimes",
-      "references": [
-        "Luc 16:10",
-        "Éphésiens 4:28"
-      ],
-      "blocs": [
-        {
-          "texte": "En 1811, le gouvernement des États-Unis reçoit cinq dollars. L'envoyeur ne donne pas son nom. Il avoue seulement qu'il a trompé l'État, et il rend l'argent."
-        },
-        {
-          "texte": "D'autres suivent. Il en vient tellement que l'on ouvre un compte spécial. On l'appelle le « Fonds de la conscience ». En cent soixante-quinze ans, il reçoit plus de cinq millions de dollars."
-        },
-        {
-          "texte": "Un jour, une personne du Massachusetts envoie neuf centimes. Elle avait utilisé deux fois le même timbre, un timbre de trois centimes. Trois centimes ! Personne ne l'aurait jamais su. Mais elle, elle le savait."
-        },
-        {
-          "verset": "Lc 16:10"
-        },
-        {
-          "texte": "Jésus parle des « moindres choses ». Le petit n'est pas petit, parce qu'il montre qui nous sommes quand personne ne regarde."
-        },
-        {
-          "texte": "Alors regarde ton travail. Le paquet de feuilles du bureau qui est à la maison. L'heure passée au téléphone, et payée par le patron. La fausse facture. Le certificat de maladie, un jour où tu n'étais pas malade. La marchandise abîmée, que l'on cache au fond du sac. Le poids sur la balance."
-        },
-        {
-          "texte": "Si ton patron te paie mal, c'est une injustice, et tu as le droit de te défendre, au grand jour. Mais le vol caché ne répare pas l'injustice. Il en ajoute une autre."
-        },
-        {
-          "verset": "Ép 4:28"
-        }
-      ],
-      "image": "/assets/objets-quotidien/sacoche.webp"
+     "texte": "« Séduction » veut dire : tromperie. Le péché ne se présente pas en criant. Il parle doucement. Il dit : ce n'est rien, tout le monde le fait, Dieu comprend."
     },
     {
-      "numero": "3",
-      "titre": "Le mensonge qui rend service",
-      "references": [
-        "Éphésiens 4:25",
-        "Proverbes 26:20"
-      ],
-      "blocs": [
-        {
-          "texte": "Le téléphone sonne. Tu es encore dans ton lit, et tu réponds : je suis en route. Ton enfant est à côté de toi, il t'écoute. Tu viens de lui donner une leçon."
-        },
-        {
-          "verset": "Ép 4:25"
-        },
-        {
-          "texte": "Nous avons des noms doux pour nos mensonges. Nous disons : c'est pour ne pas blesser. C'est de la diplomatie. C'est une façon de parler."
-        },
-        {
-          "texte": "Il y a aussi le mensonge pieux. Je dis « je prierai pour toi », et j'oublie en tournant le dos. Je raconte un témoignage, et j'ajoute un peu, pour que ce soit plus beau. Il y avait vingt personnes, et j'en annonce cent. Dieu n'a pas besoin que l'on gonfle ses œuvres."
-        },
-        {
-          "texte": "Et il y a la médisance, celle qui met un habit de prière : « Je te le dis seulement pour que tu pries pour lui. » Dix minutes plus tard, trois personnes connaissent la honte d'un frère, et personne n'a prié."
-        },
-        {
-          "verset": "Pr 26:20"
-        },
-        {
-          "texte": "Essaie ceci pendant une semaine : avant de parler d'un absent, demande-toi si tu le dirais de la même façon devant lui. Si la réponse est non, laisse le feu s'éteindre."
-        },
-        {
-          "texte": "Une précision. Si quelqu'un fait du mal à un enfant, ou frappe, ou vole les gens, en parler à une personne qui peut agir n'est pas de la médisance. Se taire serait la faute."
-        }
-      ],
-      "image": "/assets/objets-quotidien/telephone.webp"
+     "texte": "Tu connais cela avec un réveil. Le premier matin, il te fait sursauter. Si tu l'éteins chaque jour sans te lever, un matin tu ne l'entends même plus. Le réveil sonne toujours. C'est toi qui as changé."
     },
     {
-      "numero": "4",
-      "titre": "La photo et la vraie vie",
-      "references": [
-        "1 Samuel 16:7"
-      ],
-      "blocs": [
-        {
-          "verset": "1 S 16:7"
-        },
-        {
-          "texte": "Rachel savait tenir une image. Le visage calme, la voix douce, et l'idole en dessous."
-        },
-        {
-          "texte": "Aujourd'hui, nous avons un outil pour cela dans notre poche. On photographie la Bible ouverte à côté de la tasse, et on ne la lit pas. On publie « Dieu est bon » après avoir crié sur sa femme. On montre une maison qui n'est pas la nôtre."
-        },
-        {
-          "texte": "Je ne te dis pas de raconter tes problèmes à tout le monde. Je te demande si la personne que l'on voit et la personne qui vit chez toi portent le même nom."
-        },
-        {
-          "texte": "Le plus dangereux est de jouer un rôle devant Dieu lui-même. On prie avec de belles phrases, comme si quelqu'un d'autre écoutait. Lui, il regarde sous la selle depuis le début."
-        },
-        {
-          "texte": "David avait compris cela, après sa grande faute. Il écrit : « Mais tu veux que la vérité soit au fond du cœur » (Psaume 51:8). Au fond. Là où l'on ne met pas de photo."
-        },
-        {
-          "texte": "Une bonne question à poser à ceux qui vivent avec toi : « Est-ce que je suis le même à la maison et à l'Église ? » Et ne te défends pas pendant qu'ils répondent."
-        }
-      ],
-      "image": "/assets/photos/plus-telephone.webp"
+     "texte": "La conscience, c'est cette petite voix en nous qui dit : attention. Paul parle de gens qui l'ont fait taire si longtemps qu'elle ne sent plus rien. Il dit qu'ils portent « la marque de la flétrissure dans leur propre conscience » (1 Timothée 4:2). C'est l'image d'une peau brûlée au fer : on la touche, et elle ne réagit plus."
     },
     {
-      "numero": "5",
-      "titre": "La dette et la racine",
-      "references": [
-        "Romains 13:7",
-        "Hébreux 12:15"
-      ],
-      "blocs": [
-        {
-          "texte": "Deux choses peuvent dormir sous la selle pendant des années : une dette et une rancune."
-        },
-        {
-          "texte": "La dette, d'abord. Je dois de l'argent à un ami. Il n'ose plus en parler, alors je fais comme si j'avais oublié. Et je passe devant lui le dimanche, avec ma Bible."
-        },
-        {
-          "verset": "Rm 13:7"
-        },
-        {
-          "texte": "Si tu ne peux pas payer, dis-le. Va voir la personne. Propose une petite somme chaque mois. Être pauvre n'est pas un péché. Se cacher de celui à qui l'on doit, cela abîme les deux."
-        },
-        {
-          "texte": "La rancune, ensuite. On ne la voit pas. On dit bonjour. On dit même : j'ai pardonné. Mais quand le malheur touche cette personne, quelque chose en nous est content."
-        },
-        {
-          "verset": "Hé 12:15"
-        },
-        {
-          "texte": "La Bible parle d'une racine. Une racine travaille dans le noir. Un jour, elle soulève le ciment."
-        },
-        {
-          "texte": "Pardonner ne veut pas dire que ce n'était pas grave. Cela ne veut pas dire non plus retourner sous les coups. Cela veut dire : je remets cette affaire à Dieu, et je ne garde plus la facture dans ma poche."
-        }
-      ],
-      "image": "/assets/famille-quotidien/couple-et-budget.webp"
+     "texte": "Voilà le danger du vieux croyant. Il croit que tout va bien, parce que rien ne sonne. Mais le silence n'est pas toujours la paix."
     },
     {
-      "numero": "6",
-      "titre": "Deux frères et une fumée",
-      "references": [
-        "Genèse 4:6-7"
-      ],
-      "blocs": [
-        {
-          "texte": "Il y a une jalousie qui naît au milieu des prières."
-        },
-        {
-          "texte": "Caïn et Abel font tous les deux une offrande. Ils sont venus adorer. Dieu regarde l'offrande d'Abel avec faveur, et pas celle de Caïn. Aussitôt, Caïn baisse la tête."
-        },
-        {
-          "verset": "Gn 4:6-7"
-        },
-        {
-          "texte": "« Le péché se couche à la porte », comme une bête qui attend. Dieu prévient Caïn pendant qu'il est encore temps. Caïn n'a encore rien fait. Il a seulement le visage sombre. Et Dieu s'arrête sur ce visage sombre."
-        },
-        {
-          "texte": "C'est cela, un péché discret. Personne ne te reprochera d'avoir mal applaudi quand on a remercié un autre. Personne ne saura que tu as été soulagé quand sa chorale a chanté faux."
-        },
-        {
-          "texte": "Dans une Église, on peut envier une voix, un micro, un mariage, un enfant, une place au premier rang. Et l'on appelle cela du discernement : « Je ne sens pas ce frère. »"
-        },
-        {
-          "texte": "Il existe un remède simple, et il coûte. Remercie Dieu, à voix haute, pour ce qu'il a donné à cette personne. Puis va lui dire une parole vraie et bonne. La bête derrière la porte n'aime pas cela du tout."
-        }
-      ],
-      "image": "/assets/paysages/champ-de-ble.webp"
+     "texte": "Paul faisait autrement. Il disait : « je m'efforce d'avoir constamment une conscience sans reproche devant Dieu et devant les hommes » (Actes 24:16). Il y travaillait encore, après des années de service."
     },
     {
-      "numero": "7",
-      "titre": "Le roi qui montrait tout",
-      "references": [
-        "2 Rois 20:13"
-      ],
-      "blocs": [
-        {
-          "texte": "Ézéchias était un bon roi. Il avait prié pendant une nuit de guerre, et Dieu l'avait délivré. Il avait prié sur son lit de mort, et Dieu lui avait donné quinze ans de plus."
-        },
-        {
-          "texte": "Puis des visiteurs arrivent de loin, de Babylone. Ils apportent un cadeau. Ils viennent le féliciter. Et le roi ouvre les portes."
-        },
-        {
-          "verset": "2 R 20:13"
-        },
-        {
-          "texte": "L'argent, l'or, les parfums, les armes. « Il n'y eut rien qu'Ézéchias ne leur fît voir. » Relis la liste. Il manque un nom. Il ne leur a pas parlé de Dieu, qui l'avait guéri."
-        },
-        {
-          "texte": "Ézéchias ne ment pas. Il ne vole pas. Il est seulement content de lui. Et le second livre des Chroniques dit que « son cœur s'éleva » (2 Chroniques 32:25)."
-        },
-        {
-          "texte": "L'orgueil du vieux croyant ressemble à cela. On raconte ses années de service. On cite ceux que l'on a aidés. On aime que les gens sachent combien de temps on prie. Tout est exact, et Dieu a disparu de la phrase."
-        },
-        {
-          "texte": "La suite est belle. Le même livre raconte : « Alors Ézéchias, du sein de son orgueil, s'humilia » (2 Chroniques 32:26). Un homme de Dieu peut redescendre. Il lui suffit de dire : tout cela, je l'ai reçu."
-        }
-      ],
-      "image": "/assets/objets-bibliques/coupe-or.webp"
+     "texte": "Avant de continuer, fais cette prière, lentement."
     },
     {
-      "numero": "8",
-      "titre": "Sous le térébinthe",
-      "references": [
-        "Genèse 35:2"
-      ],
-      "blocs": [
-        {
-          "texte": "Que sont devenues les idoles de Rachel ?"
-        },
-        {
-          "texte": "Des années passent. Un jour, Dieu dit à Jacob de monter à Béthel, l'endroit où il l'avait rencontré autrefois. Jacob comprend que l'on ne peut pas y aller avec tout cela dans les bagages."
-        },
-        {
-          "verset": "Gn 35:2"
-        },
-        {
-          "texte": "La Bible raconte que tous donnent leurs dieux étrangers. Jacob les prend, et il les enterre au pied d'un arbre, un térébinthe, près de Sichem."
-        },
-        {
-          "texte": "La Bible ne dit pas si les petites statues de Laban étaient dans le trou. Mais tous ont donné ce qu'ils avaient « entre leurs mains ». On creuse, on dépose, on recouvre, et l'on s'en va plus léger."
-        },
-        {
-          "texte": "Remarque comment cela se passe. Personne n'est frappé. Personne n'est chassé. Jacob dit simplement : nous montons vers Dieu, laissez cela ici."
-        },
-        {
-          "texte": "Dieu ne te montre pas ce qui est caché pour te faire honte devant la famille. Il te le montre parce qu'il a rendez-vous avec toi plus haut, et que c'est lourd à porter."
-        }
-      ],
-      "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
-    },
-    {
-      "numero": "9",
-      "titre": "Descendre du chameau",
-      "references": [
-        "1 Jean 1:9",
-        "Proverbes 28:13"
-      ],
-      "blocs": [
-        {
-          "texte": "Que faire maintenant ? Quatre gestes. Prends un moment seul, avec une feuille."
-        },
-        {
-          "texte": "D'abord, nomme la chose. Ne dis pas « Seigneur, pardonne-moi mes fautes » si tu sais laquelle c'est. Dis : j'ai menti à ma sœur mardi. J'ai pris cet argent. Je suis jaloux de lui."
-        },
-        {
-          "verset": "1 Jn 1:9"
-        },
-        {
-          "texte": "Ensuite, crois ce qui est écrit. « Fidèle et juste pour nous les pardonner. » Jésus a payé. Tu n'as pas besoin de te punir pendant trois semaines avant d'oser prier de nouveau."
-        },
-        {
-          "texte": "Puis, répare quand c'est possible. Zachée n'a pas seulement pleuré : il a rendu (Luc 19:8). Rends le livre. Rembourse. Corrige ce que tu as dit. Si c'est grave, ou dangereux, demande d'abord conseil à une personne mûre."
-        },
-        {
-          "texte": "Enfin, marche avec quelqu'un. Une personne de confiance, à qui tu donnes le droit de te demander : et cela, où en es-tu ?"
-        },
-        {
-          "verset": "Pr 28:13"
-        },
-        {
-          "texte": "Et si tu es quelqu'un qui s'accuse de tout, tout le temps, écoute bien : cette leçon ne te demande pas de chercher des fautes toute la nuit. Le Saint-Esprit montre une chose précise, et il ouvre une porte. La voix qui accuse sans fin, et qui ne montre aucune sortie, ne vient pas de lui."
-        },
-        {
-          "texte": "Lève-toi. Prends ce qui est sous la selle. Il y a un arbre, au bord du chemin, et la route de Béthel continue."
-        }
-      ],
-      "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
+     "verset": "Ps 139:23-24"
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/objets-quotidien/reveil.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Neuf centimes",
+   "references": [
+    "Luc 16:10",
+    "Éphésiens 4:28"
+   ],
+   "blocs": [
     {
-      "titre": "Une conscience sensible",
-      "texte": "Demandons à Dieu de rendre à notre conscience sa sensibilité, pour qu'elle nous reprenne de nouveau là où nous nous sommes habitués au péché. (Hébreux 3:13)"
+     "texte": "En 1811, le gouvernement des États-Unis reçoit cinq dollars. L'envoyeur ne donne pas son nom. Il avoue seulement qu'il a trompé l'État, et il rend l'argent."
     },
     {
-      "titre": "Fidèles au travail",
-      "texte": "Prions afin d'être fidèles dans les moindres choses au travail : le matériel, le temps et l'argent qui ne nous appartiennent pas. (Luc 16:10)"
+     "texte": "D'autres suivent. Il en vient tellement que l'on ouvre un compte spécial. On l'appelle le « Fonds de la conscience ». En cent soixante-quinze ans, il reçoit plus de cinq millions de dollars."
     },
     {
-      "titre": "Une parole vraie",
-      "texte": "Implorons la grâce de Dieu afin de renoncer à tout mensonge, même « utile » ou « pieux », et de dire toujours la vérité. (Éphésiens 4:25)"
+     "texte": "Un jour, une personne du Massachusetts envoie neuf centimes. Elle avait utilisé deux fois le même timbre, un timbre de trois centimes. Trois centimes ! Personne ne l'aurait jamais su. Mais elle, elle le savait."
     },
     {
-      "titre": "La vérité dans l'apparence",
-      "texte": "Demandons au Saint-Esprit de nous montrer si nous vivons pour paraître, et de nous revêtir de la parure intérieure qui a du prix devant Dieu. (1 Pierre 3:3-4)"
+     "verset": "Lc 16:10"
     },
     {
-      "titre": "Réparer et restituer",
-      "texte": "Prions afin d'avoir le courage de rendre ce que nous avons pris et de nous réconcilier avec ceux que nous avons blessés. (Luc 19:8)"
+     "texte": "Jésus parle des « moindres choses ». Le petit n'est pas petit, parce qu'il montre qui nous sommes quand personne ne regarde."
     },
     {
-      "titre": "Marcher dans la lumière",
-      "texte": "Rendons grâce pour le sang de Jésus qui purifie de tout péché, et prions afin de marcher chaque jour dans la lumière. (1 Jean 1:7)"
+     "texte": "Alors regarde ton travail. Le paquet de feuilles du bureau qui est à la maison. L'heure passée au téléphone, et payée par le patron. La fausse facture. Le certificat de maladie, un jour où tu n'étais pas malade. La marchandise abîmée, que l'on cache au fond du sac. Le poids sur la balance."
+    },
+    {
+     "texte": "Si ton patron te paie mal, c'est une injustice, et tu as le droit de te défendre, au grand jour. Mais le vol caché ne répare pas l'injustice. Il en ajoute une autre."
+    },
+    {
+     "verset": "Ép 4:28"
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/objets-quotidien/sacoche.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Le mensonge qui rend service",
+   "references": [
+    "Éphésiens 4:25",
+    "Proverbes 26:20"
+   ],
+   "blocs": [
     {
-      "question": "Pourquoi le silence de la conscience peut-il tromper ?",
-      "choix": [
-        "Parce qu'on peut l'avoir fait taire à force de ne pas l'écouter",
-        "Parce que Dieu ne parle plus",
-        "Parce que les vieux croyants ne pèchent plus"
-      ],
-      "reponse": 0,
-      "explication": "Le réveil sonne encore, mais on ne l'entend plus (Hébreux 3:13).",
-      "section": "1"
+     "texte": "Le téléphone sonne. Tu es encore dans ton lit, et tu réponds : je suis en route. Ton enfant est à côté de toi, il t'écoute. Tu viens de lui donner une leçon."
     },
     {
-      "question": "Que nous apprend la personne qui a rendu neuf centimes ?",
-      "choix": [
-        "Que l'argent sauve",
-        "Que les petites choses comptent aussi",
-        "Qu'il faut rendre seulement les grosses sommes"
-      ],
-      "reponse": 1,
-      "explication": "« Celui qui est fidèle dans les moindres choses l'est aussi dans les grandes » (Luc 16:10).",
-      "section": "2"
+     "verset": "Ép 4:25"
     },
     {
-      "question": "Quel remède essayer contre la jalousie ?",
-      "choix": [
-        "Éviter la personne",
-        "Faire mieux qu'elle",
-        "Remercier Dieu pour ce qu'il lui a donné"
-      ],
-      "reponse": 2,
-      "explication": "Le péché « se couche à la porte », et l'on peut le dominer (Genèse 4:7).",
-      "section": "6"
+     "texte": "Nous avons des noms doux pour nos mensonges. Nous disons : c'est pour ne pas blesser. C'est de la diplomatie. C'est une façon de parler."
     },
     {
-      "question": "Qu'a oublié Ézéchias devant ses visiteurs ?",
-      "choix": [
-        "De parler de Dieu, qui l'avait guéri",
-        "De montrer son or",
-        "De fermer la porte"
-      ],
-      "reponse": 0,
-      "explication": "Il a tout montré, sauf celui de qui venait tout cela (2 Rois 20:13).",
-      "section": "7"
+     "texte": "Il y a aussi le mensonge pieux. Je dis « je prierai pour toi », et j'oublie en tournant le dos. Je raconte un témoignage, et j'ajoute un peu, pour que ce soit plus beau. Il y avait vingt personnes, et j'en annonce cent. Dieu n'a pas besoin que l'on gonfle ses œuvres."
     },
     {
-      "question": "Que fait-on des choses cachées ?",
-      "choix": [
-        "On les garde en mémoire",
-        "On les dépose devant Dieu, et l'on répare quand c'est possible",
-        "On se punit longtemps"
-      ],
-      "reponse": 1,
-      "explication": "« Celui qui les avoue et les délaisse obtient miséricorde » (Proverbes 28:13).",
-      "section": "9"
+     "texte": "Et il y a la médisance, celle qui met un habit de prière : « Je te le dis seulement pour que tu pries pour lui. » Dix minutes plus tard, trois personnes connaissent la honte d'un frère, et personne n'a prié."
+    },
+    {
+     "verset": "Pr 26:20"
+    },
+    {
+     "texte": "Essaie ceci pendant une semaine : avant de parler d'un absent, demande-toi si tu le dirais de la même façon devant lui. Si la réponse est non, laisse le feu s'éteindre."
+    },
+    {
+     "texte": "Une précision. Si quelqu'un fait du mal à un enfant, ou frappe, ou vole les gens, en parler à une personne qui peut agir n'est pas de la médisance. Se taire serait la faute."
     }
-  ],
-  "devoir": [
-    "Lis Genèse 31:17-35, puis Genèse 35:1-7.",
-    "Prie le Psaume 139:23-24, et écris une seule chose que Dieu te montre.",
-    "Rends, rembourse ou corrige cette chose cette semaine, si c'est possible."
-  ],
-  "prieres_liees": [
-    "theme:priere-moment-de-repentance",
-    "theme:priere-saintete"
-  ],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/objets-quotidien/telephone.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "La photo et la vraie vie",
+   "references": [
+    "1 Samuel 16:7"
+   ],
+   "blocs": [
+    {
+     "verset": "1 S 16:7"
+    },
+    {
+     "texte": "Rachel savait tenir une image. Le visage calme, la voix douce, et l'idole en dessous."
+    },
+    {
+     "texte": "Aujourd'hui, nous avons un outil pour cela dans notre poche. On photographie la Bible ouverte à côté de la tasse, et on ne la lit pas. On publie « Dieu est bon » après avoir crié sur sa femme. On montre une maison qui n'est pas la nôtre."
+    },
+    {
+     "texte": "Je ne te dis pas de raconter tes problèmes à tout le monde. Je te demande si la personne que l'on voit et la personne qui vit chez toi portent le même nom."
+    },
+    {
+     "texte": "Le plus dangereux est de jouer un rôle devant Dieu lui-même. On prie avec de belles phrases, comme si quelqu'un d'autre écoutait. Lui, il regarde sous la selle depuis le début."
+    },
+    {
+     "texte": "David avait compris cela, après sa grande faute. Il écrit : « Mais tu veux que la vérité soit au fond du cœur » (Psaume 51:8). Au fond. Là où l'on ne met pas de photo."
+    },
+    {
+     "texte": "Une bonne question à poser à ceux qui vivent avec toi : « Est-ce que je suis le même à la maison et à l'Église ? » Et ne te défends pas pendant qu'ils répondent."
+    }
+   ],
+   "image": "/assets/photos/plus-telephone.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "La dette et la racine",
+   "references": [
+    "Romains 13:7",
+    "Hébreux 12:15"
+   ],
+   "blocs": [
+    {
+     "texte": "Deux choses peuvent dormir sous la selle pendant des années : une dette et une rancune."
+    },
+    {
+     "texte": "La dette, d'abord. Je dois de l'argent à un ami. Il n'ose plus en parler, alors je fais comme si j'avais oublié. Et je passe devant lui le dimanche, avec ma Bible."
+    },
+    {
+     "verset": "Rm 13:7"
+    },
+    {
+     "texte": "Si tu ne peux pas payer, dis-le. Va voir la personne. Propose une petite somme chaque mois. Être pauvre n'est pas un péché. Se cacher de celui à qui l'on doit, cela abîme les deux."
+    },
+    {
+     "texte": "La rancune, ensuite. On ne la voit pas. On dit bonjour. On dit même : j'ai pardonné. Mais quand le malheur touche cette personne, quelque chose en nous est content."
+    },
+    {
+     "verset": "Hé 12:15"
+    },
+    {
+     "texte": "La Bible parle d'une racine. Une racine travaille dans le noir. Un jour, elle soulève le ciment."
+    },
+    {
+     "texte": "Pardonner ne veut pas dire que ce n'était pas grave. Cela ne veut pas dire non plus retourner sous les coups. Cela veut dire : je remets cette affaire à Dieu, et je ne garde plus la facture dans ma poche."
+    }
+   ],
+   "image": "/assets/famille-quotidien/couple-et-budget.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Deux frères et une fumée",
+   "references": [
+    "Genèse 4:6-7"
+   ],
+   "blocs": [
+    {
+     "texte": "Il y a une jalousie qui naît au milieu des prières."
+    },
+    {
+     "texte": "Caïn et Abel font tous les deux une offrande. Ils sont venus adorer. Dieu regarde l'offrande d'Abel avec faveur, et pas celle de Caïn. Aussitôt, Caïn baisse la tête."
+    },
+    {
+     "verset": "Gn 4:6-7"
+    },
+    {
+     "texte": "« Le péché se couche à la porte », comme une bête qui attend. Dieu prévient Caïn pendant qu'il est encore temps. Caïn n'a encore rien fait. Il a seulement le visage sombre. Et Dieu s'arrête sur ce visage sombre."
+    },
+    {
+     "texte": "C'est cela, un péché discret. Personne ne te reprochera d'avoir mal applaudi quand on a remercié un autre. Personne ne saura que tu as été soulagé quand sa chorale a chanté faux."
+    },
+    {
+     "texte": "Dans une Église, on peut envier une voix, un micro, un mariage, un enfant, une place au premier rang. Et l'on appelle cela du discernement : « Je ne sens pas ce frère. »"
+    },
+    {
+     "texte": "Il existe un remède simple, et il coûte. Remercie Dieu, à voix haute, pour ce qu'il a donné à cette personne. Puis va lui dire une parole vraie et bonne. La bête derrière la porte n'aime pas cela du tout."
+    }
+   ],
+   "image": "/assets/paysages/champ-de-ble.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Le roi qui montrait tout",
+   "references": [
+    "2 Rois 20:13"
+   ],
+   "blocs": [
+    {
+     "texte": "Ézéchias était un bon roi. Il avait prié pendant une nuit de guerre, et Dieu l'avait délivré. Il avait prié sur son lit de mort, et Dieu lui avait donné quinze ans de plus."
+    },
+    {
+     "texte": "Puis des visiteurs arrivent de loin, de Babylone. Ils apportent un cadeau. Ils viennent le féliciter. Et le roi ouvre les portes."
+    },
+    {
+     "verset": "2 R 20:13"
+    },
+    {
+     "texte": "L'argent, l'or, les parfums, les armes. « Il n'y eut rien qu'Ézéchias ne leur fît voir. » Relis la liste. Il manque un nom. Il ne leur a pas parlé de Dieu, qui l'avait guéri."
+    },
+    {
+     "texte": "Ézéchias ne ment pas. Il ne vole pas. Il est seulement content de lui. Et le second livre des Chroniques dit que « son cœur s'éleva » (2 Chroniques 32:25)."
+    },
+    {
+     "texte": "L'orgueil du vieux croyant ressemble à cela. On raconte ses années de service. On cite ceux que l'on a aidés. On aime que les gens sachent combien de temps on prie. Tout est exact, et Dieu a disparu de la phrase."
+    },
+    {
+     "texte": "La suite est belle. Le même livre raconte : « Alors Ézéchias, du sein de son orgueil, s'humilia » (2 Chroniques 32:26). Un homme de Dieu peut redescendre. Il lui suffit de dire : tout cela, je l'ai reçu."
+    }
+   ],
+   "image": "/assets/objets-bibliques/coupe-or.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "Sous le térébinthe",
+   "references": [
+    "Genèse 35:2"
+   ],
+   "blocs": [
+    {
+     "texte": "Que sont devenues les idoles de Rachel ?"
+    },
+    {
+     "texte": "Des années passent. Un jour, Dieu dit à Jacob de monter à Béthel, l'endroit où il l'avait rencontré autrefois. Jacob comprend que l'on ne peut pas y aller avec tout cela dans les bagages."
+    },
+    {
+     "verset": "Gn 35:2"
+    },
+    {
+     "texte": "La Bible raconte que tous donnent leurs dieux étrangers. Jacob les prend, et il les enterre au pied d'un arbre, un térébinthe, près de Sichem."
+    },
+    {
+     "texte": "La Bible ne dit pas si les petites statues de Laban étaient dans le trou. Mais tous ont donné ce qu'ils avaient « entre leurs mains ». On creuse, on dépose, on recouvre, et l'on s'en va plus léger."
+    },
+    {
+     "texte": "Remarque comment cela se passe. Personne n'est frappé. Personne n'est chassé. Jacob dit simplement : nous montons vers Dieu, laissez cela ici."
+    },
+    {
+     "texte": "Dieu ne te montre pas ce qui est caché pour te faire honte devant la famille. Il te le montre parce qu'il a rendez-vous avec toi plus haut, et que c'est lourd à porter."
+    }
+   ],
+   "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
+  },
+  {
+   "numero": "9",
+   "titre": "Descendre du chameau",
+   "references": [
+    "1 Jean 1:9",
+    "Proverbes 28:13"
+   ],
+   "blocs": [
+    {
+     "texte": "Que faire maintenant ? Quatre gestes. Prends un moment seul, avec une feuille."
+    },
+    {
+     "texte": "D'abord, nomme la chose. Ne dis pas « Seigneur, pardonne-moi mes fautes » si tu sais laquelle c'est. Dis : j'ai menti à ma sœur mardi. J'ai pris cet argent. Je suis jaloux de lui."
+    },
+    {
+     "verset": "1 Jn 1:9"
+    },
+    {
+     "texte": "Ensuite, crois ce qui est écrit. « Fidèle et juste pour nous les pardonner. » Jésus a payé. Tu n'as pas besoin de te punir pendant trois semaines avant d'oser prier de nouveau."
+    },
+    {
+     "texte": "Puis, répare quand c'est possible. Zachée n'a pas seulement pleuré : il a rendu (Luc 19:8). Rends le livre. Rembourse. Corrige ce que tu as dit. Si c'est grave, ou dangereux, demande d'abord conseil à une personne mûre."
+    },
+    {
+     "texte": "Enfin, marche avec quelqu'un. Une personne de confiance, à qui tu donnes le droit de te demander : et cela, où en es-tu ?"
+    },
+    {
+     "verset": "Pr 28:13"
+    },
+    {
+     "texte": "Et si tu es quelqu'un qui s'accuse de tout, tout le temps, écoute bien : cette leçon ne te demande pas de chercher des fautes toute la nuit. Le Saint-Esprit montre une chose précise, et il ouvre une porte. La voix qui accuse sans fin, et qui ne montre aucune sortie, ne vient pas de lui."
+    },
+    {
+     "texte": "Lève-toi. Prends ce qui est sous la selle. Il y a un arbre, au bord du chemin, et la route de Béthel continue."
+    }
+   ],
+   "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Une conscience sensible",
+   "texte": "Demandons à Dieu de rendre à notre conscience sa sensibilité, pour qu'elle nous reprenne de nouveau là où nous nous sommes habitués au péché. (Hébreux 3:13)"
+  },
+  {
+   "titre": "Fidèles au travail",
+   "texte": "Prions afin d'être fidèles dans les moindres choses au travail : le matériel, le temps et l'argent qui ne nous appartiennent pas. (Luc 16:10)"
+  },
+  {
+   "titre": "Une parole vraie",
+   "texte": "Implorons la grâce de Dieu afin de renoncer à tout mensonge, même « utile » ou « pieux », et de dire toujours la vérité. (Éphésiens 4:25)"
+  },
+  {
+   "titre": "La vérité dans l'apparence",
+   "texte": "Demandons au Saint-Esprit de nous montrer si nous vivons pour paraître, et de nous revêtir de la parure intérieure qui a du prix devant Dieu. (1 Pierre 3:3-4)"
+  },
+  {
+   "titre": "Réparer et restituer",
+   "texte": "Prions afin d'avoir le courage de rendre ce que nous avons pris et de nous réconcilier avec ceux que nous avons blessés. (Luc 19:8)"
+  },
+  {
+   "titre": "Marcher dans la lumière",
+   "texte": "Rendons grâce pour le sang de Jésus qui purifie de tout péché, et prions afin de marcher chaque jour dans la lumière. (1 Jean 1:7)"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Pourquoi le silence de la conscience peut-il tromper ?",
+   "choix": [
+    "Parce qu'on peut l'avoir fait taire à force de ne pas l'écouter",
+    "Parce que Dieu ne parle plus",
+    "Parce que les vieux croyants ne pèchent plus"
+   ],
+   "reponse": 0,
+   "explication": "Le réveil sonne encore, mais on ne l'entend plus (Hébreux 3:13).",
+   "section": "1"
+  },
+  {
+   "question": "Que nous apprend la personne qui a rendu neuf centimes ?",
+   "choix": [
+    "Que l'argent sauve",
+    "Que les petites choses comptent aussi",
+    "Qu'il faut rendre seulement les grosses sommes"
+   ],
+   "reponse": 1,
+   "explication": "« Celui qui est fidèle dans les moindres choses l'est aussi dans les grandes » (Luc 16:10).",
+   "section": "2"
+  },
+  {
+   "question": "Quel remède essayer contre la jalousie ?",
+   "choix": [
+    "Éviter la personne",
+    "Faire mieux qu'elle",
+    "Remercier Dieu pour ce qu'il lui a donné"
+   ],
+   "reponse": 2,
+   "explication": "Le péché « se couche à la porte », et l'on peut le dominer (Genèse 4:7).",
+   "section": "6"
+  },
+  {
+   "question": "Qu'a oublié Ézéchias devant ses visiteurs ?",
+   "choix": [
+    "De parler de Dieu, qui l'avait guéri",
+    "De montrer son or",
+    "De fermer la porte"
+   ],
+   "reponse": 0,
+   "explication": "Il a tout montré, sauf celui de qui venait tout cela (2 Rois 20:13).",
+   "section": "7"
+  },
+  {
+   "question": "Que fait-on des choses cachées ?",
+   "choix": [
+    "On les garde en mémoire",
+    "On les dépose devant Dieu, et l'on répare quand c'est possible",
+    "On se punit longtemps"
+   ],
+   "reponse": 1,
+   "explication": "« Celui qui les avoue et les délaisse obtient miséricorde » (Proverbes 28:13).",
+   "section": "9"
+  }
+ ],
+ "devoir": [
+  "Lis Genèse 31:17-35, puis Genèse 35:1-7.",
+  "Prie le Psaume 139:23-24, et écris une seule chose que Dieu te montre.",
+  "Rends, rembourse ou corrige cette chose cette semaine, si c'est possible."
+ ],
+ "prieres_liees": [
+  "theme:priere-moment-de-repentance",
+  "theme:priere-saintete"
+ ],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Rachel était assise sur les idoles, et elle a dit qu'elle ne pouvait pas se lever. On reste parfois longtemps assis sur un secret. Dieu ne te le montre pas pour te faire honte. Il veut te rendre libre de marcher.",
+ "fin": "court",
+ "examen": "Sur quoi es-tu assis en ce moment ? Un orgueil, une envie, un petit vol, une image ? Lève-toi, et montre-le à Dieu."
 }

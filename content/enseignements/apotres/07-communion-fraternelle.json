@@ -1,319 +1,322 @@
 {
-  "id": "apotres-07-communion-fraternelle",
-  "titre": "Aucun pauvre parmi eux",
-  "serie": "L'enseignement des apôtres",
-  "theme": "Maturité 4",
-  "auteur": "Yeshaya",
-  "resume": "Un empereur qui n'aimait pas les chrétiens les a regardés vivre. Ce qu'il a vu l'a agacé. Et chez nous, que verrait-il ?",
-  "decision": "J'ajoute une chaise : je fais un geste pour un frère ou une sœur que l'on oublie.",
-  "image": "/assets/vie-chretienne/communaute-silhouettes.webp",
-  "verset_de_base": "Ac 2:42",
-  "lecture_minutes": 19,
-  "objectifs": [
-    "Comprendre le mot « communion ».",
-    "Voir ceux que l'on oublie.",
-    "Donner librement, sans masque.",
-    "Savoir que faire quand l'église blesse."
-  ],
-  "introduction": "Vers l'an 362, l'homme le plus puissant du monde est agacé.\n\nIl s'appelle Julien, et il est empereur de Rome. Il a été élevé chez les chrétiens, puis il a quitté leur foi. Il veut maintenant que tout l'Empire revienne aux anciens dieux.\n\nMais quelque chose le gêne. Il l'écrit à l'un de ses prêtres, Arsace. Ces chrétiens, qu'il appelle « les Galiléens » pour se moquer, nourrissent leurs pauvres. Et ils nourrissent aussi les nôtres ! Il a honte que tout le monde voie ses propres pauvres sans aide.\n\nIl ne les aime pas. Il écrit même contre eux. Et voilà pourtant ce qu'il est obligé de reconnaître : chez eux, on mange.\n\nTrois cents ans plus tôt, à Jérusalem, Luc avait noté la même chose : « il n'y avait parmi eux aucun indigent » (Actes 4:34). Un indigent, c'est quelqu'un qui n'a pas de quoi vivre.\n\nSi un homme qui n'aime pas les chrétiens regardait ton église cette semaine, que pourrait-il dire ?",
-  "sections": [
+ "id": "apotres-07-communion-fraternelle",
+ "titre": "Aucun pauvre parmi eux",
+ "serie": "L'enseignement des apôtres",
+ "theme": "Maturité 4",
+ "auteur": "Yeshaya",
+ "resume": "Un empereur qui n'aimait pas les chrétiens les a regardés vivre. Ce qu'il a vu l'a agacé. Et chez nous, que verrait-il ?",
+ "decision": "J'ajoute une chaise : je fais un geste pour un frère ou une sœur que l'on oublie.",
+ "image": "/assets/vie-chretienne/communaute-silhouettes.webp",
+ "verset_de_base": "Ac 2:42",
+ "lecture_minutes": 19,
+ "objectifs": [
+  "Comprendre le mot « communion ».",
+  "Voir ceux que l'on oublie.",
+  "Donner librement, sans masque.",
+  "Savoir que faire quand l'église blesse."
+ ],
+ "introduction": "Vers l'an 362, l'homme le plus puissant du monde est agacé.\n\nIl s'appelle Julien, et il est empereur de Rome. Il a été élevé chez les chrétiens, puis il a quitté leur foi. Il veut maintenant que tout l'Empire revienne aux anciens dieux.\n\nMais quelque chose le gêne. Il l'écrit à l'un de ses prêtres, Arsace. Ces chrétiens, qu'il appelle « les Galiléens » pour se moquer, nourrissent leurs pauvres. Et ils nourrissent aussi les nôtres ! Il a honte que tout le monde voie ses propres pauvres sans aide.\n\nIl ne les aime pas. Il écrit même contre eux. Et voilà pourtant ce qu'il est obligé de reconnaître : chez eux, on mange.\n\nTrois cents ans plus tôt, à Jérusalem, Luc avait noté la même chose : « il n'y avait parmi eux aucun indigent » (Actes 4:34). Un indigent, c'est quelqu'un qui n'a pas de quoi vivre.\n\nSi un homme qui n'aime pas les chrétiens regardait ton église cette semaine, que pourrait-il dire ?",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "Un cœur, une âme, une table",
+   "references": [
+    "Actes 4:32"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "Un cœur, une âme, une table",
-      "references": [
-        "Actes 4:32"
-      ],
-      "blocs": [
-        {
-          "verset": "Ac 4:32"
-        },
-        {
-          "texte": "Des milliers de personnes ont cru en peu de temps. Elles viennent de pays différents. Elles n'ont pas les mêmes habitudes, ni le même argent. Et Luc dit : un cœur, une âme."
-        },
-        {
-          "texte": "Le mot « communion » veut dire : avoir part à la même chose. Ce n'est pas seulement se serrer la main à la sortie. C'est dire : ce qui t'arrive me regarde."
-        },
-        {
-          "texte": "Fallait-il tout vendre ? Non. Personne n'était obligé. Pierre dira à Ananias que son champ était à lui, et qu'il pouvait le garder. Mais les gens ne disaient plus « c'est à moi » de la même façon. Quand un besoin apparaissait, quelqu'un se levait."
-        },
-        {
-          "texte": "Paul en donne la règle, et elle est pleine de bon sens. Il ne s'agit pas de te rendre pauvre pour soulager les autres. Il s'agit d'égalité : aujourd'hui ton surplus aide mon manque, et demain ce sera peut-être l'inverse (2 Corinthiens 8:13-14)."
-        },
-        {
-          "texte": "Regarde donc deux choses chez toi. Qu'est-ce que j'ai en trop ? Et de quoi ai-je besoin, sans oser le dire ? La communion demande les deux. Celui qui donne toujours et ne reçoit jamais n'est pas encore un frère. Il est un bienfaiteur."
-        }
-      ],
-      "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
+     "verset": "Ac 4:32"
     },
     {
-      "numero": "2",
-      "titre": "Les veuves que l'on oubliait",
-      "references": [
-        "Actes 6:1"
-      ],
-      "blocs": [
-        {
-          "texte": "On rêve parfois de la première Église, comme si tout y était parfait. Luc est honnête. Au chapitre 6, il y a des murmures."
-        },
-        {
-          "verset": "Ac 6:1"
-        },
-        {
-          "texte": "Chaque jour, on distribue à manger aux veuves. Mais certaines sont oubliées, toujours les mêmes : celles qui parlent grec, celles qui ne sont pas du pays. Personne ne l'a peut-être fait exprès. On sert d'abord ceux que l'on connaît."
-        },
-        {
-          "texte": "Observe bien comment les apôtres réagissent. Ils ne disent pas : « Arrêtez de vous plaindre, priez davantage. » Ils ne disent pas non plus : « Nous allons tout faire nous-mêmes. » Ils réunissent tout le monde, et ils confient ce travail à sept hommes « pleins d'Esprit-Saint et de sagesse ». Pour servir des repas !"
-        },
-        {
-          "texte": "Et voici un détail à ne pas manquer. Les sept portent tous des noms grecs. Étienne, Philippe, Prochore, Nicanor, Timon, Parménas, Nicolas. On a probablement confié la caisse à ceux qui comprenaient le mieux les personnes oubliées."
-        },
-        {
-          "texte": "Qui sont les oubliés de ton église ? Ceux qui parlent une autre langue. Les veuves. Les malades que l'on visitait au début. Les parents d'un enfant handicapé. Celui qui sort de prison. Celle qui vient toujours seule."
-        },
-        {
-          "texte": "S'ils se plaignent, écoute avant de te défendre. Un murmure est souvent un besoin que personne n'a voulu entendre."
-        }
-      ],
-      "image": "/assets/personnages/femme-foulard-en-priere.webp"
+     "texte": "Des milliers de personnes ont cru en peu de temps. Elles viennent de pays différents. Elles n'ont pas les mêmes habitudes, ni le même argent. Et Luc dit : un cœur, une âme."
     },
     {
-      "numero": "3",
-      "titre": "Le prix du champ",
-      "references": [
-        "Actes 5:4"
-      ],
-      "blocs": [
-        {
-          "texte": "Un homme nommé Barnabas vend un champ et apporte l'argent. Juste après, Luc parle d'Ananias et de Saphira. On dirait qu'ils veulent la même admiration, pour un prix plus bas."
-        },
-        {
-          "texte": "Ils vendent, ils gardent une partie, et ils font croire qu'ils ont tout donné."
-        },
-        {
-          "verset": "Ac 5:4"
-        },
-        {
-          "texte": "Leur faute n'est pas d'avoir gardé de l'argent. Pierre le dit clairement : il était à toi. Leur faute, c'est le masque. Ils ont voulu paraître plus généreux qu'ils ne l'étaient, et ils ont menti à Dieu."
-        },
-        {
-          "texte": "Les deux sont morts ce jour-là. Ce récit est grave, et il n'arrive pas souvent. Il nous dit que l'hypocrisie n'est pas une petite chose dans une famille. Elle empoisonne l'eau que tous boivent."
-        },
-        {
-          "texte": "Personne n'a donc le droit de se servir de cette histoire pour te faire donner. C'est même le contraire. Pierre défend la liberté du don. Ne donne pas pour être vu. Ne donne pas parce que tu as peur. Et ne prends pas l'argent de la nourriture de tes enfants."
-        },
-        {
-          "texte": "Le masque, nous en portons d'autres. « Ça va, frère ? » « Ça va, gloire à Dieu ! » Et l'on rentre pleurer. On peut être assis côte à côte pendant dix ans, sans jamais s'être rencontrés."
-        },
-        {
-          "texte": "Essaie une fois, avec une personne sûre : « En vérité, cette semaine, ça ne va pas. » C'est souvent là que la communion commence."
-        }
-      ],
-      "image": "/assets/famille-quotidien/couple-et-budget.webp"
+     "texte": "Le mot « communion » veut dire : avoir part à la même chose. Ce n'est pas seulement se serrer la main à la sortie. C'est dire : ce qui t'arrive me regarde."
     },
     {
-      "numero": "4",
-      "titre": "Les uns les autres",
-      "references": [
-        "Galates 6:2"
-      ],
-      "blocs": [
-        {
-          "verset": "Ga 6:2"
-        },
-        {
-          "texte": "« Les uns les autres. » Ces mots reviennent sans cesse dans les lettres des apôtres. Aimez-vous, accueillez-vous, supportez-vous, pardonnez-vous, encouragez-vous, priez les uns pour les autres. Aucun de ces ordres ne peut s'obéir seul, devant un écran."
-        },
-        {
-          "texte": "Prends « supportez-vous » (Colossiens 3:13). C'est un mot qui fait sourire, parce qu'il est vrai. Il y aura dans ton église quelqu'un de fatigant. Il parle trop. Elle arrive en retard. Il chante faux, et fort. Dieu ne te demande pas de faire semblant de ne rien voir. Il te demande de le porter. Et sois sûr que, de son côté, quelqu'un te porte aussi."
-        },
-        {
-          "texte": "Prends « portez les fardeaux ». Un fardeau, c'est une charge trop lourde pour une seule personne. Dire « je prie pour toi » est bien, si on le fait. Mais parfois l'Esprit te met une casserole dans la main, ou un ticket de bus, ou une heure pour garder les enfants."
-        },
-        {
-          "texte": "Prends « par honneur, usez de prévenances réciproques » (Romains 12:10). La prévenance, c'est faire le premier pas. Ne pas attendre qu'on te salue. Saluer."
-        },
-        {
-          "texte": "Choisis aujourd'hui un seul de ces mots, et une seule personne. Un ordre de Dieu, sans prénom, reste une belle idée."
-        }
-      ],
-      "image": "/assets/evangelisation/etreinte.webp"
+     "texte": "Fallait-il tout vendre ? Non. Personne n'était obligé. Pierre dira à Ananias que son champ était à lui, et qu'il pouvait le garder. Mais les gens ne disaient plus « c'est à moi » de la même façon. Quand un besoin apparaissait, quelqu'un se levait."
     },
     {
-      "numero": "5",
-      "titre": "L'anneau d'or et la place debout",
-      "references": [
-        "Jacques 2:2-3"
-      ],
-      "blocs": [
-        {
-          "texte": "Jacques décrit une scène de dimanche matin. On croirait qu'il était chez nous."
-        },
-        {
-          "verset": "Ja 2:2-3"
-        },
-        {
-          "texte": "Deux hommes entrent. L'un porte un anneau d'or, on lui montre la place d'honneur. L'autre est mal habillé, on lui dit de rester debout. Personne n'a dit une méchanceté. On a seulement indiqué des places."
-        },
-        {
-          "texte": "Jacques appelle cela juger avec « des pensées mauvaises ». Car cette assemblée croit en un Seigneur qui est né dans une mangeoire. Si Jésus revenait dans les habits de sa jeunesse, avec ses mains de charpentier, où l'aurait-on fait asseoir ?"
-        },
-        {
-          "texte": "Regarde ta communauté avec ces yeux. Qui a un micro, et qui n'en a jamais ? À qui rend-on visite quand il est malade ? Quand un riche et un pauvre ont un conflit, qui a raison d'avance ? Est-ce que l'on se marie entre soi, est-ce que l'on se moque d'un accent, d'une ethnie, d'un quartier ?"
-        },
-        {
-          "texte": "Autour de la table du Seigneur, le ministre et le vendeur de beignets reçoivent le même morceau de pain."
-        },
-        {
-          "texte": "Dimanche, arrive dix minutes plus tôt. Mets-toi près de la porte. Choisis la personne que l'on ne regarde pas, et assieds-toi à côté d'elle. Demande-lui son prénom, et retiens-le jusqu'au dimanche suivant."
-        }
-      ],
-      "image": "/assets/eglise/accueil-a-la-porte.webp"
+     "texte": "Paul en donne la règle, et elle est pleine de bon sens. Il ne s'agit pas de te rendre pauvre pour soulager les autres. Il s'agit d'égalité : aujourd'hui ton surplus aide mon manque, et demain ce sera peut-être l'inverse (2 Corinthiens 8:13-14)."
     },
     {
-      "numero": "6",
-      "titre": "Quand la blessure vient de la maison",
-      "references": [
-        "Psaume 55:13-14"
-      ],
-      "blocs": [
-        {
-          "verset": "Ps 55:13-14"
-        },
-        {
-          "texte": "David a eu beaucoup d'ennemis. Mais la douleur dont il parle ici vient d'un ami, quelqu'un avec qui il allait à la maison de Dieu. Il ne fait pas semblant d'aller bien. Il prie sa colère et sa peine. Tu en as le droit aussi."
-        },
-        {
-          "texte": "Certains ont quitté l'Église à cause d'une phrase, d'une accusation fausse, d'un secret répété. Si c'est toi, je ne vais pas te dire que ce n'était rien."
-        },
-        {
-          "texte": "Jésus a laissé un chemin pour les fautes entre frères. D'abord, tu vas voir la personne, seul à seul. Pas le groupe de messages. Pas ta meilleure amie. Elle. Peut-être qu'elle ne sait même pas qu'elle t'a blessé. Si elle n'écoute pas, tu y retournes avec une ou deux personnes sages. Puis, s'il le faut, avec l'Église (Matthieu 18:15-17). Le but n'est pas de gagner un procès. C'est de gagner un frère."
-        },
-        {
-          "texte": "Mais ce chemin a été donné pour des fautes entre frères. S'il s'agit de coups, d'abus, d'un crime, ou d'un enfant en danger, tu ne vas pas seul voir celui qui fait peur. Tu te mets à l'abri et tu alertes. Et aucun responsable n'a le droit de te demander de te taire « pour protéger l'Église »."
-        },
-        {
-          "texte": "Paul aussi a été laissé seul, le jour de son procès. Il écrit : « tous m'ont abandonné. Que cela ne leur soit point imputé ! C'est le Seigneur qui m'a assisté » (2 Timothée 4:16-17). Il nomme le mal. Il ne se venge pas. Et il dit qui est resté."
-        },
-        {
-          "texte": "Prends ton temps pour guérir. Mais ne laisse pas une mauvaise famille te faire croire qu'il n'en existe pas de bonne."
-        }
-      ],
-      "image": "/assets/famille-quotidien/consolation-deuil.webp"
-    },
-    {
-      "numero": "7",
-      "titre": "Une chaise de plus",
-      "references": [
-        "Hébreux 10:24-25"
-      ],
-      "blocs": [
-        {
-          "verset": "Hé 10:24-25"
-        },
-        {
-          "texte": "La communion ne tombe pas du ciel un dimanche. Elle se construit, et souvent avec une chaise."
-        },
-        {
-          "texte": "L'empereur Julien l'avait vu. Il a essayé de copier. Il a demandé à ses prêtres d'ouvrir des maisons d'accueil et de distribuer du blé. Il est mort l'année suivante, et son projet s'est éteint avec lui. On peut copier une distribution. On ne copie pas facilement une famille."
-        },
-        {
-          "texte": "Voici sept gestes, un par jour. Lundi, appelle quelqu'un que l'on n'a pas vu depuis un mois, sans lui faire de reproche. Mardi, rends un petit service sans le dire. Mercredi, prie au téléphone avec une personne, une minute. Jeudi, demande de l'aide à quelqu'un, pour une fois. Vendredi, règle une dette ou une rancune. Samedi, prépare une part de plus. Dimanche, invite quelqu'un qui mange seul."
-        },
-        {
-          "texte": "Ce ne sera pas toujours beau. Il y aura des silences, un enfant qui renverse son verre, une histoire racontée pour la troisième fois. C'est cela, une famille."
-        },
-        {
-          "texte": "Jésus a dit à quoi l'on nous reconnaîtrait. Il n'a pas parlé de la taille du bâtiment, ni de la qualité du son. « À ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres » (Jean 13:35)."
-        },
-        {
-          "texte": "Quelque part dans ton quartier, un homme qui n'aime pas les chrétiens regarde. Donne-lui une raison d'être agacé."
-        }
-      ],
-      "image": "/assets/photos/prier-famille-repas.webp"
+     "texte": "Regarde donc deux choses chez toi. Qu'est-ce que j'ai en trop ? Et de quoi ai-je besoin, sans oser le dire ? La communion demande les deux. Celui qui donne toujours et ne reçoit jamais n'est pas encore un frère. Il est un bienfaiteur."
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Les veuves que l'on oubliait",
+   "references": [
+    "Actes 6:1"
+   ],
+   "blocs": [
     {
-      "titre": "Un seul cœur",
-      "texte": "Seigneur, donne à mon église d'être un seul cœur et une seule âme. Détruis les murmures, les divisions et les petits groupes."
+     "texte": "On rêve parfois de la première Église, comme si tout y était parfait. Luc est honnête. Au chapitre 6, il y a des murmures."
     },
     {
-      "titre": "Aimer en actions",
-      "texte": "Montre-moi un frère ou une sœur dans le besoin, et donne-moi d'aimer non en paroles mais en actions."
+     "verset": "Ac 6:1"
     },
     {
-      "titre": "Le pardon fraternel",
-      "texte": "Je te présente la personne de l'église avec qui je suis en froid. Donne-moi la grâce de faire le premier pas."
+     "texte": "Chaque jour, on distribue à manger aux veuves. Mais certaines sont oubliées, toujours les mêmes : celles qui parlent grec, celles qui ne sont pas du pays. Personne ne l'a peut-être fait exprès. On sert d'abord ceux que l'on connaît."
     },
     {
-      "titre": "Les isolés",
-      "texte": "Je prie pour ceux qui ont quitté l'église, blessés ou découragés. Ramène-les, et utilise-moi pour aller vers eux."
+     "texte": "Observe bien comment les apôtres réagissent. Ils ne disent pas : « Arrêtez de vous plaindre, priez davantage. » Ils ne disent pas non plus : « Nous allons tout faire nous-mêmes. » Ils réunissent tout le monde, et ils confient ce travail à sept hommes « pleins d'Esprit-Saint et de sagesse ». Pour servir des repas !"
+    },
+    {
+     "texte": "Et voici un détail à ne pas manquer. Les sept portent tous des noms grecs. Étienne, Philippe, Prochore, Nicanor, Timon, Parménas, Nicolas. On a probablement confié la caisse à ceux qui comprenaient le mieux les personnes oubliées."
+    },
+    {
+     "texte": "Qui sont les oubliés de ton église ? Ceux qui parlent une autre langue. Les veuves. Les malades que l'on visitait au début. Les parents d'un enfant handicapé. Celui qui sort de prison. Celle qui vient toujours seule."
+    },
+    {
+     "texte": "S'ils se plaignent, écoute avant de te défendre. Un murmure est souvent un besoin que personne n'a voulu entendre."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/personnages/femme-foulard-en-priere.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Le prix du champ",
+   "references": [
+    "Actes 5:4"
+   ],
+   "blocs": [
     {
-      "question": "Qu'est-ce qui agaçait l'empereur Julien ?",
-      "choix": [
-        "Les chrétiens nourrissaient leurs pauvres, et aussi les siens",
-        "Leurs chants",
-        "Leurs vêtements"
-      ],
-      "reponse": 0,
-      "explication": "« Il n'y avait parmi eux aucun indigent » (Actes 4:34).",
-      "section": "1"
+     "texte": "Un homme nommé Barnabas vend un champ et apporte l'argent. Juste après, Luc parle d'Ananias et de Saphira. On dirait qu'ils veulent la même admiration, pour un prix plus bas."
     },
     {
-      "question": "Que font les apôtres quand des veuves sont oubliées ?",
-      "choix": [
-        "Ils leur demandent de se taire",
-        "Ils écoutent, et confient le travail à des hommes sages",
-        "Ils arrêtent la distribution"
-      ],
-      "reponse": 1,
-      "explication": "« Choisissez parmi vous sept hommes » (Actes 6:3).",
-      "section": "2"
+     "texte": "Ils vendent, ils gardent une partie, et ils font croire qu'ils ont tout donné."
     },
     {
-      "question": "Quelle est la faute d'Ananias ?",
-      "choix": [
-        "Il a gardé de l'argent",
-        "Il a vendu trop tard",
-        "Il a menti pour paraître généreux"
-      ],
-      "reponse": 2,
-      "explication": "Pierre lui dit que l'argent était à lui (Actes 5:4).",
-      "section": "3"
+     "verset": "Ac 5:4"
     },
     {
-      "question": "Un frère m'a blessé. Par quoi commencer ?",
-      "choix": [
-        "En parler à tout le groupe",
-        "Aller le voir, seul à seul",
-        "Quitter l'église"
-      ],
-      "reponse": 1,
-      "explication": "« Va et reprends-le entre toi et lui seul » (Matthieu 18:15). Mais pas en cas d'abus ou de danger.",
-      "section": "6"
+     "texte": "Leur faute n'est pas d'avoir gardé de l'argent. Pierre le dit clairement : il était à toi. Leur faute, c'est le masque. Ils ont voulu paraître plus généreux qu'ils ne l'étaient, et ils ont menti à Dieu."
     },
     {
-      "question": "À quoi Jésus dit-il qu'on nous reconnaîtra ?",
-      "choix": [
-        "À notre amour les uns pour les autres",
-        "À nos bâtiments",
-        "À nos miracles"
-      ],
-      "reponse": 0,
-      "explication": "« Si vous avez de l'amour les uns pour les autres » (Jean 13:35).",
-      "section": "7"
+     "texte": "Les deux sont morts ce jour-là. Ce récit est grave, et il n'arrive pas souvent. Il nous dit que l'hypocrisie n'est pas une petite chose dans une famille. Elle empoisonne l'eau que tous boivent."
+    },
+    {
+     "texte": "Personne n'a donc le droit de se servir de cette histoire pour te faire donner. C'est même le contraire. Pierre défend la liberté du don. Ne donne pas pour être vu. Ne donne pas parce que tu as peur. Et ne prends pas l'argent de la nourriture de tes enfants."
+    },
+    {
+     "texte": "Le masque, nous en portons d'autres. « Ça va, frère ? » « Ça va, gloire à Dieu ! » Et l'on rentre pleurer. On peut être assis côte à côte pendant dix ans, sans jamais s'être rencontrés."
+    },
+    {
+     "texte": "Essaie une fois, avec une personne sûre : « En vérité, cette semaine, ça ne va pas. » C'est souvent là que la communion commence."
     }
-  ],
-  "devoir": [
-    "Lis Actes 4:32 à 6:7.",
-    "Fais les sept gestes de la dernière partie, un par jour.",
-    "Dimanche, assieds-toi près d'une personne seule, et retiens son prénom."
-  ],
-  "prieres_liees": [],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/famille-quotidien/couple-et-budget.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Les uns les autres",
+   "references": [
+    "Galates 6:2"
+   ],
+   "blocs": [
+    {
+     "verset": "Ga 6:2"
+    },
+    {
+     "texte": "« Les uns les autres. » Ces mots reviennent sans cesse dans les lettres des apôtres. Aimez-vous, accueillez-vous, supportez-vous, pardonnez-vous, encouragez-vous, priez les uns pour les autres. Aucun de ces ordres ne peut s'obéir seul, devant un écran."
+    },
+    {
+     "texte": "Prends « supportez-vous » (Colossiens 3:13). C'est un mot qui fait sourire, parce qu'il est vrai. Il y aura dans ton église quelqu'un de fatigant. Il parle trop. Elle arrive en retard. Il chante faux, et fort. Dieu ne te demande pas de faire semblant de ne rien voir. Il te demande de le porter. Et sois sûr que, de son côté, quelqu'un te porte aussi."
+    },
+    {
+     "texte": "Prends « portez les fardeaux ». Un fardeau, c'est une charge trop lourde pour une seule personne. Dire « je prie pour toi » est bien, si on le fait. Mais parfois l'Esprit te met une casserole dans la main, ou un ticket de bus, ou une heure pour garder les enfants."
+    },
+    {
+     "texte": "Prends « par honneur, usez de prévenances réciproques » (Romains 12:10). La prévenance, c'est faire le premier pas. Ne pas attendre qu'on te salue. Saluer."
+    },
+    {
+     "texte": "Choisis aujourd'hui un seul de ces mots, et une seule personne. Un ordre de Dieu, sans prénom, reste une belle idée."
+    }
+   ],
+   "image": "/assets/evangelisation/etreinte.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "L'anneau d'or et la place debout",
+   "references": [
+    "Jacques 2:2-3"
+   ],
+   "blocs": [
+    {
+     "texte": "Jacques décrit une scène de dimanche matin. On croirait qu'il était chez nous."
+    },
+    {
+     "verset": "Ja 2:2-3"
+    },
+    {
+     "texte": "Deux hommes entrent. L'un porte un anneau d'or, on lui montre la place d'honneur. L'autre est mal habillé, on lui dit de rester debout. Personne n'a dit une méchanceté. On a seulement indiqué des places."
+    },
+    {
+     "texte": "Jacques appelle cela juger avec « des pensées mauvaises ». Car cette assemblée croit en un Seigneur qui est né dans une mangeoire. Si Jésus revenait dans les habits de sa jeunesse, avec ses mains de charpentier, où l'aurait-on fait asseoir ?"
+    },
+    {
+     "texte": "Regarde ta communauté avec ces yeux. Qui a un micro, et qui n'en a jamais ? À qui rend-on visite quand il est malade ? Quand un riche et un pauvre ont un conflit, qui a raison d'avance ? Est-ce que l'on se marie entre soi, est-ce que l'on se moque d'un accent, d'une ethnie, d'un quartier ?"
+    },
+    {
+     "texte": "Autour de la table du Seigneur, le ministre et le vendeur de beignets reçoivent le même morceau de pain."
+    },
+    {
+     "texte": "Dimanche, arrive dix minutes plus tôt. Mets-toi près de la porte. Choisis la personne que l'on ne regarde pas, et assieds-toi à côté d'elle. Demande-lui son prénom, et retiens-le jusqu'au dimanche suivant."
+    }
+   ],
+   "image": "/assets/eglise/accueil-a-la-porte.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Quand la blessure vient de la maison",
+   "references": [
+    "Psaume 55:13-14"
+   ],
+   "blocs": [
+    {
+     "verset": "Ps 55:13-14"
+    },
+    {
+     "texte": "David a eu beaucoup d'ennemis. Mais la douleur dont il parle ici vient d'un ami, quelqu'un avec qui il allait à la maison de Dieu. Il ne fait pas semblant d'aller bien. Il prie sa colère et sa peine. Tu en as le droit aussi."
+    },
+    {
+     "texte": "Certains ont quitté l'Église à cause d'une phrase, d'une accusation fausse, d'un secret répété. Si c'est toi, je ne vais pas te dire que ce n'était rien."
+    },
+    {
+     "texte": "Jésus a laissé un chemin pour les fautes entre frères. D'abord, tu vas voir la personne, seul à seul. Pas le groupe de messages. Pas ta meilleure amie. Elle. Peut-être qu'elle ne sait même pas qu'elle t'a blessé. Si elle n'écoute pas, tu y retournes avec une ou deux personnes sages. Puis, s'il le faut, avec l'Église (Matthieu 18:15-17). Le but n'est pas de gagner un procès. C'est de gagner un frère."
+    },
+    {
+     "texte": "Mais ce chemin a été donné pour des fautes entre frères. S'il s'agit de coups, d'abus, d'un crime, ou d'un enfant en danger, tu ne vas pas seul voir celui qui fait peur. Tu te mets à l'abri et tu alertes. Et aucun responsable n'a le droit de te demander de te taire « pour protéger l'Église »."
+    },
+    {
+     "texte": "Paul aussi a été laissé seul, le jour de son procès. Il écrit : « tous m'ont abandonné. Que cela ne leur soit point imputé ! C'est le Seigneur qui m'a assisté » (2 Timothée 4:16-17). Il nomme le mal. Il ne se venge pas. Et il dit qui est resté."
+    },
+    {
+     "texte": "Prends ton temps pour guérir. Mais ne laisse pas une mauvaise famille te faire croire qu'il n'en existe pas de bonne."
+    }
+   ],
+   "image": "/assets/famille-quotidien/consolation-deuil.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Une chaise de plus",
+   "references": [
+    "Hébreux 10:24-25"
+   ],
+   "blocs": [
+    {
+     "verset": "Hé 10:24-25"
+    },
+    {
+     "texte": "La communion ne tombe pas du ciel un dimanche. Elle se construit, et souvent avec une chaise."
+    },
+    {
+     "texte": "L'empereur Julien l'avait vu. Il a essayé de copier. Il a demandé à ses prêtres d'ouvrir des maisons d'accueil et de distribuer du blé. Il est mort l'année suivante, et son projet s'est éteint avec lui. On peut copier une distribution. On ne copie pas facilement une famille."
+    },
+    {
+     "texte": "Voici sept gestes, un par jour. Lundi, appelle quelqu'un que l'on n'a pas vu depuis un mois, sans lui faire de reproche. Mardi, rends un petit service sans le dire. Mercredi, prie au téléphone avec une personne, une minute. Jeudi, demande de l'aide à quelqu'un, pour une fois. Vendredi, règle une dette ou une rancune. Samedi, prépare une part de plus. Dimanche, invite quelqu'un qui mange seul."
+    },
+    {
+     "texte": "Ce ne sera pas toujours beau. Il y aura des silences, un enfant qui renverse son verre, une histoire racontée pour la troisième fois. C'est cela, une famille."
+    },
+    {
+     "texte": "Jésus a dit à quoi l'on nous reconnaîtrait. Il n'a pas parlé de la taille du bâtiment, ni de la qualité du son. « À ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres » (Jean 13:35)."
+    },
+    {
+     "texte": "Quelque part dans ton quartier, un homme qui n'aime pas les chrétiens regarde. Donne-lui une raison d'être agacé."
+    }
+   ],
+   "image": "/assets/photos/prier-famille-repas.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Un seul cœur",
+   "texte": "Seigneur, donne à mon église d'être un seul cœur et une seule âme. Détruis les murmures, les divisions et les petits groupes."
+  },
+  {
+   "titre": "Aimer en actions",
+   "texte": "Montre-moi un frère ou une sœur dans le besoin, et donne-moi d'aimer non en paroles mais en actions."
+  },
+  {
+   "titre": "Le pardon fraternel",
+   "texte": "Je te présente la personne de l'église avec qui je suis en froid. Donne-moi la grâce de faire le premier pas."
+  },
+  {
+   "titre": "Les isolés",
+   "texte": "Je prie pour ceux qui ont quitté l'église, blessés ou découragés. Ramène-les, et utilise-moi pour aller vers eux."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Qu'est-ce qui agaçait l'empereur Julien ?",
+   "choix": [
+    "Les chrétiens nourrissaient leurs pauvres, et aussi les siens",
+    "Leurs chants",
+    "Leurs vêtements"
+   ],
+   "reponse": 0,
+   "explication": "« Il n'y avait parmi eux aucun indigent » (Actes 4:34).",
+   "section": "1"
+  },
+  {
+   "question": "Que font les apôtres quand des veuves sont oubliées ?",
+   "choix": [
+    "Ils leur demandent de se taire",
+    "Ils écoutent, et confient le travail à des hommes sages",
+    "Ils arrêtent la distribution"
+   ],
+   "reponse": 1,
+   "explication": "« Choisissez parmi vous sept hommes » (Actes 6:3).",
+   "section": "2"
+  },
+  {
+   "question": "Quelle est la faute d'Ananias ?",
+   "choix": [
+    "Il a gardé de l'argent",
+    "Il a vendu trop tard",
+    "Il a menti pour paraître généreux"
+   ],
+   "reponse": 2,
+   "explication": "Pierre lui dit que l'argent était à lui (Actes 5:4).",
+   "section": "3"
+  },
+  {
+   "question": "Un frère m'a blessé. Par quoi commencer ?",
+   "choix": [
+    "En parler à tout le groupe",
+    "Aller le voir, seul à seul",
+    "Quitter l'église"
+   ],
+   "reponse": 1,
+   "explication": "« Va et reprends-le entre toi et lui seul » (Matthieu 18:15). Mais pas en cas d'abus ou de danger.",
+   "section": "6"
+  },
+  {
+   "question": "À quoi Jésus dit-il qu'on nous reconnaîtra ?",
+   "choix": [
+    "À notre amour les uns pour les autres",
+    "À nos bâtiments",
+    "À nos miracles"
+   ],
+   "reponse": 0,
+   "explication": "« Si vous avez de l'amour les uns pour les autres » (Jean 13:35).",
+   "section": "7"
+  }
+ ],
+ "devoir": [
+  "Lis Actes 4:32 à 6:7.",
+  "Fais les sept gestes de la dernière partie, un par jour.",
+  "Dimanche, assieds-toi près d'une personne seule, et retiens son prénom."
+ ],
+ "prieres_liees": [],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Dans cette première famille de chrétiens, personne n'était laissé de côté. Dieu veut t'ajouter à cette famille. On n'y entre pas en s'inscrivant sur une liste. On y entre par Jésus.",
+ "fin": "court",
+ "examen": "Qui a manqué de quelque chose près de toi, sans que tu le remarques ? As-tu promis une aide qui n'est jamais venue ? Ajoute une chaise."
 }

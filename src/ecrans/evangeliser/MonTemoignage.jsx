@@ -31,7 +31,7 @@ export function MonTemoignage() {
         { texte: "Écris ton témoignage en trois parties, pour qu'il dure environ trois minutes. Évite les mots d'église que les gens ne comprennent pas. Parle de Jésus, pas seulement de toi. Et termine par une question qui invite la personne à réfléchir." },
         ...PARTIES.map((p) => ({ texte: `${p.titre}\n${p.aide}` })),
       ]} />
-      <p class="guide-phase" style="margin-top:12px"><Icone nom="info" taille={18} /><span>Ce que tu écris reste sur ton téléphone. Vise environ 400 mots : trois minutes, le temps d'un trajet ou d'un café.</span></p>
+      <p class="guide-phase" style="margin-top:12px"><Icone nom="info" taille={18} /><span>Ce que tu écris reste sur ton téléphone, sauf si tu choisis de nous l'envoyer. Vise environ 400 mots : trois minutes, le temps d'un trajet ou d'un café.</span></p>
       {PARTIES.map((p) => (
         <section class="carte bloc">
           <h3 style="margin-top:0">{p.titre}</h3>
@@ -47,6 +47,7 @@ export function MonTemoignage() {
       </section>
       {texte && <BarreEcoute id="mon-temoignage" titre="Écouter mon témoignage" blocs={PARTIES.map((p) => ({ texte: t[p.cle] || ' ' }))} />}
       {texte && <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => partager({ titre: 'Mon témoignage', texte, chemin: 'evangeliser' })}><Icone nom="partager" taille={18} /> Partager mon témoignage</button>}
+      {texte && <a class="bouton bouton--or" style="width:100%;margin-top:8px" href="#/ecrire?sujet=temoignage"><Icone nom="etoile" taille={18} /> L'envoyer à l'équipe de Yeshaya</a>}
       <h2 class="titre-section">Pour t'inspirer</h2>
       <div class="liste">{['Jn 9:25', 'Mc 5:19', '1 P 3:15', 'Ap 12:11'].map((r) => <CarteVerset reference={r} />)}</div>
     </div>

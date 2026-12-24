@@ -1,388 +1,391 @@
 {
-  "id": "mensonges-01-mensonges-qui-nous-lient",
-  "titre": "Une question dans le jardin",
-  "serie": "Réponses bibliques aux mensonges",
-  "theme": "Vérité et mensonge",
-  "auteur": "Yeshaya",
-  "resume": "Une voix ne menace pas, elle pose une question. Comment le premier mensonge a été fabriqué, par où entrent les nôtres, et cinq pas pour les rendre.",
-  "decision": "J'écris un mensonge que j'ai cru, je le rends à Dieu, et j'écris la réponse de la Bible en face.",
-  "image": "/assets/personnages/homme-lunettes-reflexion.webp",
-  "verset_de_base": "Jn 8:44",
-  "lecture_minutes": 18,
-  "objectifs": [
-    "Voir comment le premier mensonge a été fabriqué.",
-    "Faire la différence entre la voix qui accuse et la voix de l'Esprit.",
-    "Savoir par où un mensonge entre dans une vie.",
-    "Suivre cinq pas pour rendre un mensonge."
-  ],
-  "introduction": "Il fait bon dans le jardin. Il y a des arbres partout, et presque tout est permis. Un seul arbre est interdit.\n\nUne voix se fait entendre. Elle ne menace pas. Elle ne crie pas. Elle pose une question : « Dieu a-t-il réellement dit ? » (Genèse 3:1).\n\nC'est la première question de la Bible. Personne n'a encore menti. Personne n'a encore mangé. Mais quelque chose a déjà commencé à bouger dans un cœur.\n\nTu connais cette voix. Elle te parle quand tu es fatigué. « Es-tu sûr que Dieu t'aime ? » « Tu ne changeras jamais. » « Tout le monde le fait. » Elle a l'air de venir de toi, et c'est ce qui la rend forte.\n\nNous commençons ici une série sur les mensonges qui nous attachent. Nous allons d'abord retourner dans le jardin, pour voir comment le premier a été fabriqué. Quand on a compris un tour, il marche beaucoup moins bien.",
-  "sections": [
+ "id": "mensonges-01-mensonges-qui-nous-lient",
+ "titre": "Une question dans le jardin",
+ "serie": "Réponses bibliques aux mensonges",
+ "theme": "Vérité et mensonge",
+ "auteur": "Yeshaya",
+ "resume": "Une voix ne menace pas, elle pose une question. Comment le premier mensonge a été fabriqué, par où entrent les nôtres, et cinq pas pour les rendre.",
+ "decision": "J'écris un mensonge que j'ai cru, je le rends à Dieu, et j'écris la réponse de la Bible en face.",
+ "image": "/assets/personnages/homme-lunettes-reflexion.webp",
+ "verset_de_base": "Jn 8:44",
+ "lecture_minutes": 18,
+ "objectifs": [
+  "Voir comment le premier mensonge a été fabriqué.",
+  "Faire la différence entre la voix qui accuse et la voix de l'Esprit.",
+  "Savoir par où un mensonge entre dans une vie.",
+  "Suivre cinq pas pour rendre un mensonge."
+ ],
+ "introduction": "Il fait bon dans le jardin. Il y a des arbres partout, et presque tout est permis. Un seul arbre est interdit.\n\nUne voix se fait entendre. Elle ne menace pas. Elle ne crie pas. Elle pose une question : « Dieu a-t-il réellement dit ? » (Genèse 3:1).\n\nC'est la première question de la Bible. Personne n'a encore menti. Personne n'a encore mangé. Mais quelque chose a déjà commencé à bouger dans un cœur.\n\nTu connais cette voix. Elle te parle quand tu es fatigué. « Es-tu sûr que Dieu t'aime ? » « Tu ne changeras jamais. » « Tout le monde le fait. » Elle a l'air de venir de toi, et c'est ce qui la rend forte.\n\nNous commençons ici une série sur les mensonges qui nous attachent. Nous allons d'abord retourner dans le jardin, pour voir comment le premier a été fabriqué. Quand on a compris un tour, il marche beaucoup moins bien.",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "On vit comme on croit",
+   "references": [
+    "Proverbes 14:12"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "On vit comme on croit",
-      "references": [
-        "Proverbes 14:12"
-      ],
-      "blocs": [
-        {
-          "texte": "Si tu crois que le pont est cassé, tu fais un détour. Le pont est peut-être solide. Peu importe : tu marcheras deux heures de plus. Ce que nous croyons décide de notre chemin, même quand c'est faux."
-        },
-        {
-          "texte": "Il en est ainsi dans la vie avec Dieu. Celui qui pense « Dieu est fatigué de moi » arrête de prier. Celui qui pense « je suis un raté » n'essaie plus. Il ne manque pas toujours de volonté. Parfois, on lui a donné une mauvaise adresse, et il marche de toutes ses forces dans la mauvaise direction."
-        },
-        {
-          "verset": "Pr 14:12"
-        },
-        {
-          "texte": "Paul lui-même a connu la lutte. Il écrit : « je ne fais point ce que je veux, et je fais ce que je hais » (Romains 7:15). Tu n'es donc pas un cas étrange."
-        },
-        {
-          "texte": "Pense à un faux billet. Tu le gardes des semaines dans ta poche, et tu te crois riche. Tu ne découvres la vérité qu'au moment de payer. Un mensonge fait la même chose. Il ne fait pas mal quand il entre. Il fait mal quand on compte sur lui."
-        }
-      ],
-      "image": "/assets/paysages/sentier-de-montagne.webp"
+     "texte": "Si tu crois que le pont est cassé, tu fais un détour. Le pont est peut-être solide. Peu importe : tu marcheras deux heures de plus. Ce que nous croyons décide de notre chemin, même quand c'est faux."
     },
     {
-      "numero": "2",
-      "titre": "Trois phrases ont suffi",
-      "references": [
-        "Genèse 3:5"
-      ],
-      "blocs": [
-        {
-          "texte": "Écoute bien ce que dit le serpent. Il parle très peu."
-        },
-        {
-          "sous_titre": "« Dieu a-t-il réellement dit ? »"
-        },
-        {
-          "texte": "Dieu avait donné tous les arbres, sauf un. Le serpent demande s'il a interdit tous les arbres. Tu vois le tour ? Il ne dit pas que Dieu n'existe pas. Il le fait paraître avare."
-        },
-        {
-          "texte": "La femme corrige. Mais elle ajoute une petite règle : elle dit qu'il ne faut même pas toucher l'arbre. Dieu n'avait pas dit cela à Adam. Quand on connaît mal une parole, on la rend vite plus dure ou plus molle qu'elle n'est."
-        },
-        {
-          "sous_titre": "« Vous ne mourrez point »"
-        },
-        {
-          "texte": "La deuxième phrase promet qu'il n'y aura pas de facture. Nous l'entendons encore. « Ce n'est pas si grave. » « Personne ne le saura. » « Une seule fois. »"
-        },
-        {
-          "sous_titre": "« Vous serez comme des dieux »"
-        },
-        {
-          "verset": "Gn 3:5"
-        },
-        {
-          "texte": "La troisième phrase est la plus cruelle. Elle dit en secret : Dieu te cache quelque chose de bon. Ton Père n'est pas vraiment ton ami."
-        },
-        {
-          "texte": "Derrière beaucoup de nos péchés, il y a cette idée. Nous ne voulons pas forcément faire le mal. Nous avons peur que Dieu nous empêche d'être heureux."
-        }
-      ],
-      "image": "/assets/symboles/jeune-pousse.webp"
+     "texte": "Il en est ainsi dans la vie avec Dieu. Celui qui pense « Dieu est fatigué de moi » arrête de prier. Celui qui pense « je suis un raté » n'essaie plus. Il ne manque pas toujours de volonté. Parfois, on lui a donné une mauvaise adresse, et il marche de toutes ses forces dans la mauvaise direction."
     },
     {
-      "numero": "3",
-      "titre": "Deux ceintures de feuilles",
-      "references": [
-        "Genèse 3:7",
-        "Genèse 3:9"
-      ],
-      "blocs": [
-        {
-          "texte": "Ils mangent. Leurs yeux s'ouvrent, c'est vrai. Mais ils ne voient pas des dieux. Ils voient qu'ils sont nus."
-        },
-        {
-          "verset": "Gn 3:7"
-        },
-        {
-          "texte": "Regarde ces deux ceintures de feuilles. Une feuille cousue le matin est sèche le soir. Voilà ce que nous fabriquons quand nous avons honte : une excuse, un sourire, une belle photo, un mensonge de plus. Il faut recommencer chaque jour."
-        },
-        {
-          "texte": "Puis ils se cachent. Adam accuse sa femme, et il accuse un peu Dieu aussi : « La femme que tu as mise auprès de moi » (Genèse 3:12). La femme accuse le serpent. Personne ne dit : « J'ai péché. »"
-        },
-        {
-          "texte": "Le mensonge avait promis la grandeur. Il a donné la peur, la honte et la dispute. Il fait toujours ainsi. Il montre le meilleur, et il paie avec le pire."
-        },
-        {
-          "sous_titre": "« Où es-tu ? »"
-        },
-        {
-          "texte": "Maintenant, écoute une autre question. Elle vient de Dieu."
-        },
-        {
-          "verset": "Gn 3:9"
-        },
-        {
-          "texte": "Dieu sait où est Adam. Il ne cherche pas une information. Il cherche son enfant. Le serpent a posé une question pour éloigner l'homme de Dieu. Dieu pose une question pour le faire revenir."
-        },
-        {
-          "texte": "Et avant la fin du chapitre, Dieu fait deux choses. Il promet que quelqu'un, un jour, écrasera la tête du serpent. Puis il fabrique lui-même des habits de peau pour les deux coupables (Genèse 3:21). Les feuilles ne suffisaient pas. Dieu a cousu ce que l'homme ne pouvait pas coudre."
-        }
-      ],
-      "image": "/assets/lieux-bibliques/oliveraie.webp"
+     "verset": "Pr 14:12"
     },
     {
-      "numero": "4",
-      "titre": "Le père du mensonge",
-      "references": [
-        "Jean 8:44"
-      ],
-      "blocs": [
-        {
-          "verset": "Jn 8:44"
-        },
-        {
-          "texte": "Jésus donne un nom à celui qui parlait dans le jardin. Il l'appelle « menteur ». Mentir n'est pas une de ses erreurs. C'est sa langue maternelle."
-        },
-        {
-          "texte": "Il ne vient pas avec des cornes. Paul dit qu'il « se déguise en ange de lumière » (2 Corinthiens 11:14). Le mensonge a souvent un beau visage. C'est un conseil d'ami, une vidéo bien faite, une phrase que l'on répète dans la famille depuis toujours."
-        },
-        {
-          "texte": "La Bible l'appelle aussi « l'accusateur » (Apocalypse 12:10). Avant la faute, il dit : « Ce n'est rien. » Après la faute, il dit : « C'est fini pour toi. » Ce sont deux mensonges opposés, et c'est la même bouche."
-        },
-        {
-          "sous_titre": "Deux voix après une chute"
-        },
-        {
-          "texte": "L'Esprit de Dieu aussi nous montre notre péché. Comment reconnaître sa voix ?"
-        },
-        {
-          "texte": "L'accusateur reste dans le flou : « Tu es nul. » L'Esprit est précis : « Tu as menti à ton frère hier. » L'accusateur ferme la porte. L'Esprit l'ouvre, et il montre Jésus. Quand une pensée t'écrase sans te laisser aucune sortie, elle ne vient pas de ton Père."
-        }
-      ],
-      "image": "/assets/etude-biblique/loupe-et-carte.webp"
+     "texte": "Paul lui-même a connu la lutte. Il écrit : « je ne fais point ce que je veux, et je fais ce que je hais » (Romains 7:15). Tu n'es donc pas un cas étrange."
     },
     {
-      "numero": "5",
-      "titre": "Par où cela entre",
-      "references": [],
-      "blocs": [
-        {
-          "sous_titre": "Par les blessures"
-        },
-        {
-          "texte": "Un enfant entend chaque jour : « Tu ne feras rien de bon. » Vingt ans après, personne ne le dit plus. Il se le dit tout seul. Une phrase blessante peut devenir une maison où l'on habite."
-        },
-        {
-          "texte": "Si l'on t'a fait du mal quand tu étais petit, tu n'es pas coupable d'avoir cru ces phrases. Et tu as le droit de les rendre."
-        },
-        {
-          "sous_titre": "Par ce que tout le monde répète"
-        },
-        {
-          "texte": "« Il faut bien se débrouiller. » « Chacun sa vérité. » « Les hommes sont comme ça. » On change le nom des choses, et l'on croit que les choses ont changé. Écris « sirop » sur une bouteille de poison : elle reste dangereuse."
-        },
-        {
-          "sous_titre": "Par nos envies"
-        },
-        {
-          "texte": "Quand nous voulons très fort une chose, nous devenons de très bons avocats. Nous trouvons toujours une raison. Jérémie dit que « le cœur est tortueux par-dessus tout » (Jérémie 17:9). Méfie-toi surtout des mensonges qui t'arrangent."
-        },
-        {
-          "sous_titre": "Par des gens qui parlent au nom de Dieu"
-        },
-        {
-          "texte": "Il existe des enseignements qui flattent, et d'autres qui terrorisent. Les deux rapportent de l'argent. Compare toujours avec la Bible, et avec le visage de Jésus."
-        }
-      ],
-      "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
-    },
-    {
-      "numero": "6",
-      "titre": "La vérité a un visage",
-      "references": [
-        "Matthieu 4:4",
-        "Jean 8:36"
-      ],
-      "blocs": [
-        {
-          "texte": "Dans un désert, le même menteur s'est approché de Jésus. Il a repris les mêmes outils : un doute, un raccourci, et même un verset tordu. Il a parlé à un homme qui avait faim. Cette fois, il n'a rien obtenu."
-        },
-        {
-          "verset": "Mt 4:4"
-        },
-        {
-          "texte": "Adam était dans un jardin plein de fruits, et il a cru le mensonge. Jésus était dans un désert sans pain, et il a cru son Père. Il a gagné là où nous avions perdu."
-        },
-        {
-          "texte": "Voilà pourquoi la vérité n'est pas seulement une liste de bonnes idées. Jésus dit : « Je suis le chemin, la vérité, et la vie » (Jean 14:6). On ne sort pas d'un mensonge en pensant seulement plus fort. On en sort en s'approchant de quelqu'un."
-        },
-        {
-          "verset": "Jn 8:36"
-        },
-        {
-          "texte": "Un prisonnier peut connaître le plan de sa prison et rester derrière la porte. Il a besoin de celui qui a la clé."
-        }
-      ],
-      "image": "/assets/jesus/jesus-main-tendue.webp"
-    },
-    {
-      "numero": "7",
-      "titre": "Rendre un mensonge",
-      "references": [
-        "Jacques 5:16"
-      ],
-      "blocs": [
-        {
-          "texte": "Prends une feuille. Voici un chemin en cinq pas."
-        },
-        {
-          "sous_titre": "Un : écris la phrase"
-        },
-        {
-          "texte": "Quelle phrase te dis-tu quand tu échoues ? Écris-la comme elle vient, même si elle est laide. Un voleur que l'on éclaire avec une lampe perd beaucoup de sa force."
-        },
-        {
-          "sous_titre": "Deux : cherche qui l'a dite le premier"
-        },
-        {
-          "texte": "Était-ce un parent, un maître d'école, un ancien ami, un échec ? Écris-le à côté. Tu verras que ce n'était pas Dieu."
-        },
-        {
-          "sous_titre": "Trois : apporte-la à Dieu"
-        },
-        {
-          "texte": "Dis-lui : « Seigneur, j'ai cru cela longtemps. Tu ne l'as jamais dit. Je n'en veux plus. » Si ce mensonge t'a mené au péché, avoue-le aussi. « Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner » (1 Jean 1:9)."
-        },
-        {
-          "sous_titre": "Quatre : écris la réponse en face"
-        },
-        {
-          "texte": "« Je ne changerai jamais. » En face : « celui qui a commencé en vous cette bonne œuvre la rendra parfaite » (Philippiens 1:6). « Dieu ne veut plus de moi. » En face : « je ne mettrai pas dehors celui qui vient à moi » (Jean 6:37). Cherche un verset pour chaque phrase, et demande de l'aide si tu ne trouves pas."
-        },
-        {
-          "sous_titre": "Cinq : dis-le à quelqu'un"
-        },
-        {
-          "verset": "Jc 5:16"
-        },
-        {
-          "texte": "Un mensonge aime le secret. Lis ta feuille à une personne sûre. Souvent, elle sourit doucement, et elle dit : « Mais ce n'est pas vrai ! » On a parfois besoin de l'entendre avec une vraie voix."
-        },
-        {
-          "texte": "Et si une pensée te pousse à te faire du mal, n'attends pas la fin de la leçon. Parle aujourd'hui à quelqu'un, et va voir un médecin. Dieu tient à ta vie."
-        }
-      ],
-      "image": "/assets/objets-quotidien/carnet-et-stylo.webp"
-    },
-    {
-      "numero": "8",
-      "titre": "La question qui reste",
-      "references": [
-        "Romains 12:2"
-      ],
-      "blocs": [
-        {
-          "texte": "Le mensonge reviendra. Une phrase que l'on a crue vingt ans ne part pas en un matin. Quand elle frappe à la porte, ne te dis pas : « J'ai échoué. » Dis : « Je te connais, et je sais qui t'envoie. » Puis relis ta feuille."
-        },
-        {
-          "verset": "Rm 12:2"
-        },
-        {
-          "texte": "« Renouvellement » veut dire que cela se fait peu à peu, comme on refait un mur, pierre après pierre."
-        },
-        {
-          "texte": "Il y avait deux questions dans le jardin. L'une disait : « Dieu a-t-il réellement dit ? » Elle te fait douter de ton Père. L'autre disait : « Où es-tu ? » Elle vient de lui."
-        },
-        {
-          "texte": "Ce soir, tu peux répondre à la seconde. Tu n'as pas besoin de belles paroles, ni de feuilles cousues. Dis seulement : « Seigneur, je suis là. Je me cachais. J'arrive. »"
-        }
-      ],
-      "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
+     "texte": "Pense à un faux billet. Tu le gardes des semaines dans ta poche, et tu te crois riche. Tu ne découvres la vérité qu'au moment de payer. Un mensonge fait la même chose. Il ne fait pas mal quand il entre. Il fait mal quand on compte sur lui."
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/paysages/sentier-de-montagne.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Trois phrases ont suffi",
+   "references": [
+    "Genèse 3:5"
+   ],
+   "blocs": [
     {
-      "titre": "Pour que Dieu nous montre nos mensonges",
-      "texte": "Prions afin que le Saint-Esprit nous montre les mensonges que nous avons crus et nous donne le courage de les renier (Jean 16:13)."
+     "texte": "Écoute bien ce que dit le serpent. Il parle très peu."
     },
     {
-      "titre": "Pour une pensée renouvelée",
-      "texte": "Prions afin que nos pensées soient transformées par la Parole de Dieu, chaque jour (Romains 12:2)."
+     "sous_titre": "« Dieu a-t-il réellement dit ? »"
     },
     {
-      "titre": "Pour ceux qui sont enchaînés",
-      "texte": "Prions pour ceux qui sont prisonniers de mensonges et de péchés, afin qu'ils connaissent la vérité qui affranchit (Jean 8:32)."
+     "texte": "Dieu avait donné tous les arbres, sauf un. Le serpent demande s'il a interdit tous les arbres. Tu vois le tour ? Il ne dit pas que Dieu n'existe pas. Il le fait paraître avare."
+    },
+    {
+     "texte": "La femme corrige. Mais elle ajoute une petite règle : elle dit qu'il ne faut même pas toucher l'arbre. Dieu n'avait pas dit cela à Adam. Quand on connaît mal une parole, on la rend vite plus dure ou plus molle qu'elle n'est."
+    },
+    {
+     "sous_titre": "« Vous ne mourrez point »"
+    },
+    {
+     "texte": "La deuxième phrase promet qu'il n'y aura pas de facture. Nous l'entendons encore. « Ce n'est pas si grave. » « Personne ne le saura. » « Une seule fois. »"
+    },
+    {
+     "sous_titre": "« Vous serez comme des dieux »"
+    },
+    {
+     "verset": "Gn 3:5"
+    },
+    {
+     "texte": "La troisième phrase est la plus cruelle. Elle dit en secret : Dieu te cache quelque chose de bon. Ton Père n'est pas vraiment ton ami."
+    },
+    {
+     "texte": "Derrière beaucoup de nos péchés, il y a cette idée. Nous ne voulons pas forcément faire le mal. Nous avons peur que Dieu nous empêche d'être heureux."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/symboles/jeune-pousse.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Deux ceintures de feuilles",
+   "references": [
+    "Genèse 3:7",
+    "Genèse 3:9"
+   ],
+   "blocs": [
     {
-      "question": "Comment le serpent commence-t-il ?",
-      "choix": [
-        "Il menace",
-        "Il pose une question qui fait paraître Dieu avare",
-        "Il dit que Dieu n'existe pas"
-      ],
-      "reponse": 1,
-      "explication": "Dieu avait donné tous les arbres, sauf un (Genèse 3:1).",
-      "section": "2"
+     "texte": "Ils mangent. Leurs yeux s'ouvrent, c'est vrai. Mais ils ne voient pas des dieux. Ils voient qu'ils sont nus."
     },
     {
-      "question": "Que fait Dieu pour les deux coupables avant la fin du chapitre ?",
-      "choix": [
-        "Il leur fait des habits de peau",
-        "Il les oublie",
-        "Il leur donne des feuilles"
-      ],
-      "reponse": 0,
-      "explication": "Dieu a cousu ce que l'homme ne pouvait pas coudre (Genèse 3:21).",
-      "section": "3"
+     "verset": "Gn 3:7"
     },
     {
-      "question": "Comment reconnaître la voix de l'accusateur ?",
-      "choix": [
-        "Elle est précise, et elle montre Jésus",
-        "Elle parle toujours fort",
-        "Elle est floue, elle écrase, et elle ne laisse aucune sortie"
-      ],
-      "reponse": 2,
-      "explication": "L'Esprit de Dieu nomme la faute, et il ouvre la porte.",
-      "section": "4"
+     "texte": "Regarde ces deux ceintures de feuilles. Une feuille cousue le matin est sèche le soir. Voilà ce que nous fabriquons quand nous avons honte : une excuse, un sourire, une belle photo, un mensonge de plus. Il faut recommencer chaque jour."
     },
     {
-      "question": "On m'a répété, enfant, que je ne valais rien. Suis-je coupable de l'avoir cru ?",
-      "choix": [
-        "Non, et j'ai le droit de rendre cette phrase",
-        "Oui",
-        "Oui, si j'y crois encore"
-      ],
-      "reponse": 0,
-      "explication": "Une phrase blessante peut devenir une maison. On peut en sortir.",
-      "section": "5"
+     "texte": "Puis ils se cachent. Adam accuse sa femme, et il accuse un peu Dieu aussi : « La femme que tu as mise auprès de moi » (Genèse 3:12). La femme accuse le serpent. Personne ne dit : « J'ai péché. »"
     },
     {
-      "question": "Pourquoi la vérité n'est-elle pas seulement une liste d'idées ?",
-      "choix": [
-        "Parce qu'elle change chaque année",
-        "Parce que Jésus dit : « Je suis la vérité »",
-        "Parce que chacun a la sienne"
-      ],
-      "reponse": 1,
-      "explication": "On sort d'un mensonge en s'approchant de quelqu'un (Jean 14:6).",
-      "section": "6"
+     "texte": "Le mensonge avait promis la grandeur. Il a donné la peur, la honte et la dispute. Il fait toujours ainsi. Il montre le meilleur, et il paie avec le pire."
     },
     {
-      "question": "Le mensonge revient. Que dois-je me dire ?",
-      "choix": [
-        "J'ai tout perdu",
-        "Il avait raison",
-        "Je te connais, et je relis ma feuille"
-      ],
-      "reponse": 2,
-      "explication": "Le renouvellement se fait peu à peu (Romains 12:2).",
-      "section": "8"
+     "sous_titre": "« Où es-tu ? »"
+    },
+    {
+     "texte": "Maintenant, écoute une autre question. Elle vient de Dieu."
+    },
+    {
+     "verset": "Gn 3:9"
+    },
+    {
+     "texte": "Dieu sait où est Adam. Il ne cherche pas une information. Il cherche son enfant. Le serpent a posé une question pour éloigner l'homme de Dieu. Dieu pose une question pour le faire revenir."
+    },
+    {
+     "texte": "Et avant la fin du chapitre, Dieu fait deux choses. Il promet que quelqu'un, un jour, écrasera la tête du serpent. Puis il fabrique lui-même des habits de peau pour les deux coupables (Genèse 3:21). Les feuilles ne suffisaient pas. Dieu a cousu ce que l'homme ne pouvait pas coudre."
     }
-  ],
-  "devoir": [
-    "Lis Genèse 3 lentement. Souligne les questions.",
-    "Écris trois phrases que tu te dis quand tu échoues, puis un verset en face de chacune.",
-    "Lis ta feuille à une personne sûre.",
-    "Apprends Jean 8:36 par cœur."
-  ],
-  "prieres_liees": [],
-  "source": "Thème et plan inspirés de « La Nouvelle Vie en Christ », volume 4 (Mark Robinson, Camino Global), manuel gratuit. Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-24",
-  "relu": false
+   ],
+   "image": "/assets/lieux-bibliques/oliveraie.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Le père du mensonge",
+   "references": [
+    "Jean 8:44"
+   ],
+   "blocs": [
+    {
+     "verset": "Jn 8:44"
+    },
+    {
+     "texte": "Jésus donne un nom à celui qui parlait dans le jardin. Il l'appelle « menteur ». Mentir n'est pas une de ses erreurs. C'est sa langue maternelle."
+    },
+    {
+     "texte": "Il ne vient pas avec des cornes. Paul dit qu'il « se déguise en ange de lumière » (2 Corinthiens 11:14). Le mensonge a souvent un beau visage. C'est un conseil d'ami, une vidéo bien faite, une phrase que l'on répète dans la famille depuis toujours."
+    },
+    {
+     "texte": "La Bible l'appelle aussi « l'accusateur » (Apocalypse 12:10). Avant la faute, il dit : « Ce n'est rien. » Après la faute, il dit : « C'est fini pour toi. » Ce sont deux mensonges opposés, et c'est la même bouche."
+    },
+    {
+     "sous_titre": "Deux voix après une chute"
+    },
+    {
+     "texte": "L'Esprit de Dieu aussi nous montre notre péché. Comment reconnaître sa voix ?"
+    },
+    {
+     "texte": "L'accusateur reste dans le flou : « Tu es nul. » L'Esprit est précis : « Tu as menti à ton frère hier. » L'accusateur ferme la porte. L'Esprit l'ouvre, et il montre Jésus. Quand une pensée t'écrase sans te laisser aucune sortie, elle ne vient pas de ton Père."
+    }
+   ],
+   "image": "/assets/etude-biblique/loupe-et-carte.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Par où cela entre",
+   "references": [],
+   "blocs": [
+    {
+     "sous_titre": "Par les blessures"
+    },
+    {
+     "texte": "Un enfant entend chaque jour : « Tu ne feras rien de bon. » Vingt ans après, personne ne le dit plus. Il se le dit tout seul. Une phrase blessante peut devenir une maison où l'on habite."
+    },
+    {
+     "texte": "Si l'on t'a fait du mal quand tu étais petit, tu n'es pas coupable d'avoir cru ces phrases. Et tu as le droit de les rendre."
+    },
+    {
+     "sous_titre": "Par ce que tout le monde répète"
+    },
+    {
+     "texte": "« Il faut bien se débrouiller. » « Chacun sa vérité. » « Les hommes sont comme ça. » On change le nom des choses, et l'on croit que les choses ont changé. Écris « sirop » sur une bouteille de poison : elle reste dangereuse."
+    },
+    {
+     "sous_titre": "Par nos envies"
+    },
+    {
+     "texte": "Quand nous voulons très fort une chose, nous devenons de très bons avocats. Nous trouvons toujours une raison. Jérémie dit que « le cœur est tortueux par-dessus tout » (Jérémie 17:9). Méfie-toi surtout des mensonges qui t'arrangent."
+    },
+    {
+     "sous_titre": "Par des gens qui parlent au nom de Dieu"
+    },
+    {
+     "texte": "Il existe des enseignements qui flattent, et d'autres qui terrorisent. Les deux rapportent de l'argent. Compare toujours avec la Bible, et avec le visage de Jésus."
+    }
+   ],
+   "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "La vérité a un visage",
+   "references": [
+    "Matthieu 4:4",
+    "Jean 8:36"
+   ],
+   "blocs": [
+    {
+     "texte": "Dans un désert, le même menteur s'est approché de Jésus. Il a repris les mêmes outils : un doute, un raccourci, et même un verset tordu. Il a parlé à un homme qui avait faim. Cette fois, il n'a rien obtenu."
+    },
+    {
+     "verset": "Mt 4:4"
+    },
+    {
+     "texte": "Adam était dans un jardin plein de fruits, et il a cru le mensonge. Jésus était dans un désert sans pain, et il a cru son Père. Il a gagné là où nous avions perdu."
+    },
+    {
+     "texte": "Voilà pourquoi la vérité n'est pas seulement une liste de bonnes idées. Jésus dit : « Je suis le chemin, la vérité, et la vie » (Jean 14:6). On ne sort pas d'un mensonge en pensant seulement plus fort. On en sort en s'approchant de quelqu'un."
+    },
+    {
+     "verset": "Jn 8:36"
+    },
+    {
+     "texte": "Un prisonnier peut connaître le plan de sa prison et rester derrière la porte. Il a besoin de celui qui a la clé."
+    }
+   ],
+   "image": "/assets/jesus/jesus-main-tendue.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Rendre un mensonge",
+   "references": [
+    "Jacques 5:16"
+   ],
+   "blocs": [
+    {
+     "texte": "Prends une feuille. Voici un chemin en cinq pas."
+    },
+    {
+     "sous_titre": "Un : écris la phrase"
+    },
+    {
+     "texte": "Quelle phrase te dis-tu quand tu échoues ? Écris-la comme elle vient, même si elle est laide. Un voleur que l'on éclaire avec une lampe perd beaucoup de sa force."
+    },
+    {
+     "sous_titre": "Deux : cherche qui l'a dite le premier"
+    },
+    {
+     "texte": "Était-ce un parent, un maître d'école, un ancien ami, un échec ? Écris-le à côté. Tu verras que ce n'était pas Dieu."
+    },
+    {
+     "sous_titre": "Trois : apporte-la à Dieu"
+    },
+    {
+     "texte": "Dis-lui : « Seigneur, j'ai cru cela longtemps. Tu ne l'as jamais dit. Je n'en veux plus. » Si ce mensonge t'a mené au péché, avoue-le aussi. « Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner » (1 Jean 1:9)."
+    },
+    {
+     "sous_titre": "Quatre : écris la réponse en face"
+    },
+    {
+     "texte": "« Je ne changerai jamais. » En face : « celui qui a commencé en vous cette bonne œuvre la rendra parfaite » (Philippiens 1:6). « Dieu ne veut plus de moi. » En face : « je ne mettrai pas dehors celui qui vient à moi » (Jean 6:37). Cherche un verset pour chaque phrase, et demande de l'aide si tu ne trouves pas."
+    },
+    {
+     "sous_titre": "Cinq : dis-le à quelqu'un"
+    },
+    {
+     "verset": "Jc 5:16"
+    },
+    {
+     "texte": "Un mensonge aime le secret. Lis ta feuille à une personne sûre. Souvent, elle sourit doucement, et elle dit : « Mais ce n'est pas vrai ! » On a parfois besoin de l'entendre avec une vraie voix."
+    },
+    {
+     "texte": "Et si une pensée te pousse à te faire du mal, n'attends pas la fin de la leçon. Parle aujourd'hui à quelqu'un, et va voir un médecin. Dieu tient à ta vie."
+    }
+   ],
+   "image": "/assets/objets-quotidien/carnet-et-stylo.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "La question qui reste",
+   "references": [
+    "Romains 12:2"
+   ],
+   "blocs": [
+    {
+     "texte": "Le mensonge reviendra. Une phrase que l'on a crue vingt ans ne part pas en un matin. Quand elle frappe à la porte, ne te dis pas : « J'ai échoué. » Dis : « Je te connais, et je sais qui t'envoie. » Puis relis ta feuille."
+    },
+    {
+     "verset": "Rm 12:2"
+    },
+    {
+     "texte": "« Renouvellement » veut dire que cela se fait peu à peu, comme on refait un mur, pierre après pierre."
+    },
+    {
+     "texte": "Il y avait deux questions dans le jardin. L'une disait : « Dieu a-t-il réellement dit ? » Elle te fait douter de ton Père. L'autre disait : « Où es-tu ? » Elle vient de lui."
+    },
+    {
+     "texte": "Ce soir, tu peux répondre à la seconde. Tu n'as pas besoin de belles paroles, ni de feuilles cousues. Dis seulement : « Seigneur, je suis là. Je me cachais. J'arrive. »"
+    }
+   ],
+   "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Pour que Dieu nous montre nos mensonges",
+   "texte": "Prions afin que le Saint-Esprit nous montre les mensonges que nous avons crus et nous donne le courage de les renier (Jean 16:13)."
+  },
+  {
+   "titre": "Pour une pensée renouvelée",
+   "texte": "Prions afin que nos pensées soient transformées par la Parole de Dieu, chaque jour (Romains 12:2)."
+  },
+  {
+   "titre": "Pour ceux qui sont enchaînés",
+   "texte": "Prions pour ceux qui sont prisonniers de mensonges et de péchés, afin qu'ils connaissent la vérité qui affranchit (Jean 8:32)."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Comment le serpent commence-t-il ?",
+   "choix": [
+    "Il menace",
+    "Il pose une question qui fait paraître Dieu avare",
+    "Il dit que Dieu n'existe pas"
+   ],
+   "reponse": 1,
+   "explication": "Dieu avait donné tous les arbres, sauf un (Genèse 3:1).",
+   "section": "2"
+  },
+  {
+   "question": "Que fait Dieu pour les deux coupables avant la fin du chapitre ?",
+   "choix": [
+    "Il leur fait des habits de peau",
+    "Il les oublie",
+    "Il leur donne des feuilles"
+   ],
+   "reponse": 0,
+   "explication": "Dieu a cousu ce que l'homme ne pouvait pas coudre (Genèse 3:21).",
+   "section": "3"
+  },
+  {
+   "question": "Comment reconnaître la voix de l'accusateur ?",
+   "choix": [
+    "Elle est précise, et elle montre Jésus",
+    "Elle parle toujours fort",
+    "Elle est floue, elle écrase, et elle ne laisse aucune sortie"
+   ],
+   "reponse": 2,
+   "explication": "L'Esprit de Dieu nomme la faute, et il ouvre la porte.",
+   "section": "4"
+  },
+  {
+   "question": "On m'a répété, enfant, que je ne valais rien. Suis-je coupable de l'avoir cru ?",
+   "choix": [
+    "Non, et j'ai le droit de rendre cette phrase",
+    "Oui",
+    "Oui, si j'y crois encore"
+   ],
+   "reponse": 0,
+   "explication": "Une phrase blessante peut devenir une maison. On peut en sortir.",
+   "section": "5"
+  },
+  {
+   "question": "Pourquoi la vérité n'est-elle pas seulement une liste d'idées ?",
+   "choix": [
+    "Parce qu'elle change chaque année",
+    "Parce que Jésus dit : « Je suis la vérité »",
+    "Parce que chacun a la sienne"
+   ],
+   "reponse": 1,
+   "explication": "On sort d'un mensonge en s'approchant de quelqu'un (Jean 14:6).",
+   "section": "6"
+  },
+  {
+   "question": "Le mensonge revient. Que dois-je me dire ?",
+   "choix": [
+    "J'ai tout perdu",
+    "Il avait raison",
+    "Je te connais, et je relis ma feuille"
+   ],
+   "reponse": 2,
+   "explication": "Le renouvellement se fait peu à peu (Romains 12:2).",
+   "section": "8"
+  }
+ ],
+ "devoir": [
+  "Lis Genèse 3 lentement. Souligne les questions.",
+  "Écris trois phrases que tu te dis quand tu échoues, puis un verset en face de chacune.",
+  "Lis ta feuille à une personne sûre.",
+  "Apprends Jean 8:36 par cœur."
+ ],
+ "prieres_liees": [],
+ "source": "Thème et plan inspirés de « La Nouvelle Vie en Christ », volume 4 (Mark Robinson, Camino Global), manuel gratuit. Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-24",
+ "relu": false,
+ "appel": "Dans le jardin, Dieu a posé la première question de la Bible à un homme caché : « Où es-tu ? » Il savait où était Adam. Il voulait qu'Adam sorte des arbres. Il te pose la même question.",
+ "fin": "court",
+ "examen": "Quel mensonge as-tu cru si longtemps qu'il te paraît vrai ? Derrière quelles feuilles te caches-tu ? Sors, et dis à Dieu la vérité."
 }

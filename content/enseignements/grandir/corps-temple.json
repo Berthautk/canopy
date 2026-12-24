@@ -1,412 +1,415 @@
 {
-  "id": "enseignement-corps-temple",
-  "titre": "Le roi qui rouvrit les portes",
-  "serie": "Grandir",
-  "theme": "Sanctification",
-  "auteur": "Yeshaya",
-  "resume": "Un temple fermé, des lampes éteintes, des ordures à l'intérieur. Un roi de vingt-cinq ans ouvre les portes. Ton corps est aussi la maison de Dieu : on commence par quelle pièce ?",
-  "decision": "Mon corps est la maison de Dieu : cette semaine, je nettoie une pièce.",
-  "image": "/assets/vie-chretienne/homme-louange-soleil.webp",
-  "verset_de_base": "1 Co 6:19-20",
-  "lecture_minutes": 23,
-  "objectifs": [
-    "Voir mon corps comme Dieu le voit.",
-    "Reconnaître ce qui me tient prisonnier, et chercher de l'aide.",
-    "Prendre soin de mon sommeil, de mon assiette et de mes yeux.",
-    "Changer sans me haïr."
-  ],
-  "introduction": "Les portes du temple sont fermées. Les lampes sont éteintes. Il y a des saletés à l'intérieur, là où l'on priait Dieu.\n\nC'est le roi Achaz qui a tout fermé. Il a cassé les beaux objets, et il a mis des autels d'idoles à tous les coins de la ville.\n\nPuis Achaz meurt. Son fils a vingt-cinq ans, il s'appelle Ézéchias. Il pourrait commencer par l'armée ou par son palais.\n\nLe premier mois de la première année de son règne, il ouvre les portes de la maison de Dieu, et il les répare.\n\nAlors des hommes entrent. Ils sortent les ordures, brassée après brassée, et ils les portent jusqu'au torrent, en bas. Il leur faut seize jours.\n\nDieu dit que ton corps est son temple. Le tien, avec sa fatigue, ses kilos, sa cicatrice, son passé. Peut-être que certaines portes sont fermées depuis longtemps. Dans cette leçon, on ouvre. Et l'on nettoie, sans frapper celui qui habite là.",
-  "sections": [
+ "id": "enseignement-corps-temple",
+ "titre": "Le roi qui rouvrit les portes",
+ "serie": "Grandir",
+ "theme": "Sanctification",
+ "auteur": "Yeshaya",
+ "resume": "Un temple fermé, des lampes éteintes, des ordures à l'intérieur. Un roi de vingt-cinq ans ouvre les portes. Ton corps est aussi la maison de Dieu : on commence par quelle pièce ?",
+ "decision": "Mon corps est la maison de Dieu : cette semaine, je nettoie une pièce.",
+ "image": "/assets/vie-chretienne/homme-louange-soleil.webp",
+ "verset_de_base": "1 Co 6:19-20",
+ "lecture_minutes": 23,
+ "objectifs": [
+  "Voir mon corps comme Dieu le voit.",
+  "Reconnaître ce qui me tient prisonnier, et chercher de l'aide.",
+  "Prendre soin de mon sommeil, de mon assiette et de mes yeux.",
+  "Changer sans me haïr."
+ ],
+ "introduction": "Les portes du temple sont fermées. Les lampes sont éteintes. Il y a des saletés à l'intérieur, là où l'on priait Dieu.\n\nC'est le roi Achaz qui a tout fermé. Il a cassé les beaux objets, et il a mis des autels d'idoles à tous les coins de la ville.\n\nPuis Achaz meurt. Son fils a vingt-cinq ans, il s'appelle Ézéchias. Il pourrait commencer par l'armée ou par son palais.\n\nLe premier mois de la première année de son règne, il ouvre les portes de la maison de Dieu, et il les répare.\n\nAlors des hommes entrent. Ils sortent les ordures, brassée après brassée, et ils les portent jusqu'au torrent, en bas. Il leur faut seize jours.\n\nDieu dit que ton corps est son temple. Le tien, avec sa fatigue, ses kilos, sa cicatrice, son passé. Peut-être que certaines portes sont fermées depuis longtemps. Dans cette leçon, on ouvre. Et l'on nettoie, sans frapper celui qui habite là.",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "L'adresse de Dieu",
+   "references": [
+    "1 Corinthiens 6:19-20"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "L'adresse de Dieu",
-      "references": [
-        "1 Corinthiens 6:19-20"
-      ],
-      "blocs": [
-        {
-          "verset": "1 Co 6:19-20"
-        },
-        {
-          "texte": "Corinthe était une ville de temples. On y voyait des colonnes, des statues, de l'or. Paul écrit à des gens ordinaires, dont certains étaient esclaves, et il leur dit : le temple, c'est vous."
-        },
-        {
-          "texte": "Le jour où Salomon a inauguré le sien, il était étonné. « Voici, les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que je t'ai bâtie ! » (1 Rois 8:27). Et ce Dieu-là s'installe dans une personne qui a mal au genou."
-        },
-        {
-          "texte": "« Vous avez été rachetés à un grand prix. » À cette époque, on rachetait un esclave au marché. On t'a racheté. Le prix, c'est la vie de Jésus. On ne paie pas cher une chose que l'on méprise."
-        },
-        {
-          "texte": "Alors, avant de parler de ce qu'il faut changer, regarde tes mains. Dis lentement : Dieu habite ici."
-        },
-        {
-          "texte": "Le but n'est pas de rendre la maison digne pour que Dieu veuille bien venir. Il est déjà entré. On nettoie parce qu'il est là."
-        }
-      ],
-      "image": "/assets/symboles/bible-dans-la-lumiere.webp"
+     "verset": "1 Co 6:19-20"
     },
     {
-      "numero": "2",
-      "titre": "Dieu a voulu un corps",
-      "references": [
-        "Psaumes 139:13-14"
-      ],
-      "blocs": [
-        {
-          "texte": "Certains croyants pensent que l'âme est bonne et que le corps est un sac encombrant. Ce n'est pas dans la Bible."
-        },
-        {
-          "verset": "Ps 139:13-14"
-        },
-        {
-          "texte": "Dieu a tissé ton corps. Et quand il est venu nous sauver, il n'a pas envoyé une idée. « Et la parole a été faite chair » (Jean 1:14). Jésus a eu faim, il a eu sommeil, il a transpiré, il a pleuré. Un jour, il a parlé d'un temple que l'on détruirait et qui serait relevé en trois jours. Les gens ont cru qu'il parlait des pierres. « Mais il parlait du temple de son corps » (Jean 2:21)."
-        },
-        {
-          "texte": "Et il est ressuscité avec un corps, que l'on pouvait toucher."
-        },
-        {
-          "texte": "Cela veut dire que ta maladie n'est pas une saleté. Un corps handicapé est un temple entier. Un corps vieux aussi. Un corps qui a subi une violence n'est pas un temple sali : le coupable a profané un lieu saint, et la faute reste sur lui."
-        },
-        {
-          "texte": "Quand tu regardes quelqu'un que le monde trouve laid, regarde mieux. Quelqu'un habite peut-être là."
-        }
-      ],
-      "image": "/assets/objets-bibliques/creche.webp"
+     "texte": "Corinthe était une ville de temples. On y voyait des colonnes, des statues, de l'or. Paul écrit à des gens ordinaires, dont certains étaient esclaves, et il leur dit : le temple, c'est vous."
     },
     {
-      "numero": "3",
-      "titre": "La vieille habitude",
-      "references": [
-        "1 Corinthiens 6:12"
-      ],
-      "blocs": [
-        {
-          "texte": "Après la guerre, à Londres, un médecin cherche pourquoi tant de gens meurent d'un cancer des poumons. Il s'appelle Richard Doll. Avec un collègue, il interroge des malades dans vingt hôpitaux. Il fume, lui aussi, comme presque tout le monde."
-        },
-        {
-          "texte": "Les réponses s'accumulent, et elles montrent toutes la même chose : le tabac. Doll n'attend pas que le monde le croie. En 1949, avant même de publier son étude, il arrête de fumer. Il vivra jusqu'à quatre-vingt-douze ans."
-        },
-        {
-          "texte": "Il a ensuite suivi des milliers de médecins britanniques pendant cinquante ans. Le résultat est encourageant. Celui qui arrête à trente ans gagne environ dix ans de vie. À quarante ans, neuf. À cinquante ans, six. À soixante ans, trois. Il n'est jamais trop tard pour ouvrir la fenêtre."
-        },
-        {
-          "verset": "1 Co 6:12"
-        },
-        {
-          "texte": "« Je ne me laisserai asservir par quoi que ce soit. » Asservir veut dire : rendre esclave. La Bible ne parle pas du tabac. Elle parle d'un maître que l'on n'a pas choisi. Cela peut être la cigarette, le chanvre, les comprimés pris sans médecin, les jeux d'argent, l'écran."
-        },
-        {
-          "texte": "Demande de l'aide : à Dieu, à un ami, et à un soignant. Pour certaines dépendances, surtout l'alcool et certains médicaments, arrêter d'un seul coup peut être dangereux. Il faut un médecin. Et si tu retombes, relève-toi. Une rechute n'est pas la fin du chemin."
-        }
-      ],
-      "image": "/assets/photos/fardeau-homme-route.webp"
+     "texte": "Le jour où Salomon a inauguré le sien, il était étonné. « Voici, les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que je t'ai bâtie ! » (1 Rois 8:27). Et ce Dieu-là s'installe dans une personne qui a mal au genou."
     },
     {
-      "numero": "4",
-      "titre": "Le verre",
-      "references": [
-        "Proverbes 23:31-32"
-      ],
-      "blocs": [
-        {
-          "texte": "Noé a traversé la fin d'un monde. Il a construit l'arche, il a cru Dieu tout seul contre tous. Et on le retrouve un soir, ivre, nu, au milieu de sa tente (Genèse 9:21). Un homme peut résister au déluge, et tomber dans un verre."
-        },
-        {
-          "verset": "Pr 23:31-32"
-        },
-        {
-          "texte": "La Bible parle du vin avec nuance. À Cana, Jésus en a donné. Paul en conseille « un peu » à Timothée, malade de l'estomac (1 Timothée 5:23). Mais sur l'ivresse, elle ne laisse aucun doute : « Ne vous enivrez pas de vin » (Éphésiens 5:18)."
-        },
-        {
-          "texte": "Beaucoup de chrétiens ont choisi de ne pas boire du tout. Certaines Églises le demandent. C'est un choix sage, surtout là où l'alcool détruit les maisons. Si tu as déjà été dépendant, si tu es enceinte, si tu prends la route, si tu prends des médicaments, la réponse est simple : pas une goutte."
-        },
-        {
-          "texte": "Si tu vis avec quelqu'un qui boit et qui frappe, ce n'est pas à toi de le guérir en te taisant. Mets-toi à l'abri avec les enfants, et parle."
-        },
-        {
-          "texte": "Et toi qui caches la bouteille, tu crois être le seul de ton Église. Tu ne l'es pas. Dis-le à une personne, aujourd'hui."
-        }
-      ],
-      "image": "/assets/objets-bibliques/pain-et-raisin.webp"
+     "texte": "« Vous avez été rachetés à un grand prix. » À cette époque, on rachetait un esclave au marché. On t'a racheté. Le prix, c'est la vie de Jésus. On ne paie pas cher une chose que l'on méprise."
     },
     {
-      "numero": "5",
-      "titre": "Ceux qui ont dit non au prophète",
-      "references": [
-        "Jérémie 35:6"
-      ],
-      "blocs": [
-        {
-          "texte": "Voici une scène étrange. Dieu demande à Jérémie d'inviter une famille au temple, les Récabites. Il pose devant eux des coupes pleines, et il dit : « Buvez du vin ! »"
-        },
-        {
-          "texte": "C'est un prophète qui parle. C'est dans la maison de Dieu. Ils sont invités. Que faire ?"
-        },
-        {
-          "verset": "Jr 35:6"
-        },
-        {
-          "texte": "Ils répondent poliment, et ils ne boivent pas. Un ancêtre leur avait donné cette règle très longtemps auparavant, et ils la gardent."
-        },
-        {
-          "texte": "Dieu ne voulait pas les faire tomber. Il voulait montrer leur fidélité à tout le pays : ces gens obéissent à un ancêtre, et vous ne m'écoutez pas, moi !"
-        },
-        {
-          "texte": "Il ne dit pas que toutes les familles doivent faire comme eux. Mais retiens deux choses. On peut dire non à quelqu'un de respecté, sans être impoli. « Non merci, je prendrai de l'eau. » On n'a pas besoin de s'expliquer pendant une heure. Et un père ou une mère peut poser une règle qui protégera des enfants pas encore nés."
-        },
-        {
-          "texte": "Quelle bonne règle aimerais-tu laisser à ta maison ?"
-        }
-      ],
-      "image": "/assets/objets-bibliques/jarre-argile.webp"
+     "texte": "Alors, avant de parler de ce qu'il faut changer, regarde tes mains. Dis lentement : Dieu habite ici."
     },
     {
-      "numero": "6",
-      "titre": "Pour un plat de lentilles",
-      "references": [
-        "Genèse 25:32-34"
-      ],
-      "blocs": [
-        {
-          "texte": "Ésaü rentre de la chasse, mort de fatigue. Son frère Jacob a fait cuire des lentilles. L'odeur remplit la tente."
-        },
-        {
-          "verset": "Gn 25:32-34"
-        },
-        {
-          "texte": "« Je m'en vais mourir. » Il n'allait pas mourir. Il avait faim. Mais quand le corps crie, il exagère toujours un peu."
-        },
-        {
-          "texte": "Ésaü a échangé l'avenir de sa famille contre un repas de dix minutes. C'est l'histoire de beaucoup de chutes. Sur le moment, le plat est énorme, et la promesse est loin."
-        },
-        {
-          "texte": "Voici ce qui aide : gagner dix minutes. Quand l'envie est très forte, ne décide rien. Bois un verre d'eau. Sors marcher. Appelle quelqu'un. Prie à voix haute. L'envie est une vague : elle monte, elle se dresse, et elle retombe, même si l'on ne fait rien."
-        },
-        {
-          "texte": "Paul disait : « je traite durement mon corps et je le tiens assujetti » (1 Corinthiens 9:27). Il parle comme un coureur qui s'entraîne. Il ne parle pas de se blesser ni de se priver de tout. Si manger est devenu pour toi un combat ou une honte, si tu te fais vomir ou si tu n'arrives plus à avaler, ce n'est pas un manque de foi. C'est une maladie qui se soigne. Parles-en à un médecin."
-        }
-      ],
-      "image": "/assets/photos/prier-famille-repas.webp"
-    },
-    {
-      "numero": "7",
-      "titre": "La fenêtre et l'écran",
-      "references": [
-        "1 Corinthiens 6:18"
-      ],
-      "blocs": [
-        {
-          "texte": "Un temple a des fenêtres. Jésus dit : « L'œil est la lampe du corps » (Matthieu 6:22). Ce que je regarde finit par éclairer ma maison, ou par l'assombrir."
-        },
-        {
-          "texte": "Il est tard. Tout le monde dort. Le téléphone est là, sous la couverture. Beaucoup d'hommes et de femmes chrétiens regardent des images sexuelles, et ils en pleurent après. Ils n'en parlent jamais, car ils ont trop honte. Alors le secret garde la prise."
-        },
-        {
-          "verset": "1 Co 6:18"
-        },
-        {
-          "texte": "Face au découragement, la Bible dit de tenir. Face à ceci, elle dit : fuyez. Ne discute pas avec l'écran, tu perdrais."
-        },
-        {
-          "texte": "Fuir, c'est très concret. Le téléphone dort dans une autre pièce. On installe un filtre, et quelqu'un d'autre garde le mot de passe. On quitte le compte qui nous tire vers le bas. On le dit à une personne sûre, du même sexe que soi, et elle nous demande des nouvelles chaque semaine."
-        },
-        {
-          "texte": "Pense aussi à la personne de l'autre côté de l'image. Elle a un prénom, une mère. Parfois, on l'a forcée. Elle aussi, Dieu voulait l'habiter."
-        },
-        {
-          "texte": "Et pour tes enfants : parle-leur avant que l'écran ne le fasse. Dis-leur que leur corps est à eux, et que personne n'a le droit de leur demander un secret à ce sujet."
-        }
-      ],
-      "image": "/assets/photos/plus-telephone.webp"
-    },
-    {
-      "numero": "8",
-      "titre": "Le sommeil est une prière",
-      "references": [
-        "Psaumes 127:2"
-      ],
-      "blocs": [
-        {
-          "verset": "Ps 127:2"
-        },
-        {
-          "texte": "Dieu donne « pendant leur sommeil ». Relis cela, toi qui réponds aux messages à une heure du matin."
-        },
-        {
-          "texte": "Dormir est une confession de foi. Chaque soir, tu lâches le monde pendant sept heures, et il ne s'écroule pas. Quelqu'un d'autre le tenait."
-        },
-        {
-          "texte": "Jésus dormait dans une barque, en pleine tempête, la tête sur un coussin. Et quand ses disciples étaient si pressés qu'ils n'avaient plus le temps de manger, il leur a dit : « reposez-vous un peu » (Marc 6:31). On oublie souvent d'obéir à ce commandement-là."
-        },
-        {
-          "texte": "Prendre soin du temple, ce sont des gestes simples. Boire de l'eau. Manger des légumes quand on le peut. Marcher une demi-heure. Se coucher à la même heure. Faire contrôler sa tension. Aller au dispensaire avant que ce soit grave. Finir la boîte de comprimés."
-        },
-        {
-          "texte": "Certains disent qu'un homme de foi n'a pas besoin de médecin. Paul avait un ami qu'il appelle « Luc, le médecin bien-aimé » (Colossiens 4:14). Quand Ézéchias était malade, le prophète a prié, et il a aussi demandé un emplâtre de figues (Ésaïe 38:21). On peut prier, et avaler le comprimé."
-        },
-        {
-          "texte": "Beaucoup de gens n'ont pas le choix de leurs horaires, ni de leur assiette. Si c'est ton cas, Dieu le sait, et il ne te compte pas les heures. Que l'Église se demande plutôt comment t'aider."
-        }
-      ],
-      "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
-    },
-    {
-      "numero": "9",
-      "titre": "Le ménage du roi",
-      "references": [
-        "2 Chroniques 29:16"
-      ],
-      "blocs": [
-        {
-          "texte": "Retournons à Jérusalem, avec les hommes qui portent les ordures."
-        },
-        {
-          "verset": "2 Ch 29:16"
-        },
-        {
-          "texte": "Regarde comment ils font. Le roi ouvre d'abord les portes. Puis on entre jusqu'au fond. On sort ce qui n'a rien à faire là. On le porte jusqu'au torrent, et on ne le garde pas dans un coin de la cour, au cas où. Cela prend seize jours. Personne ne se plaint que ce soit long."
-        },
-        {
-          "texte": "Remarque ce que le roi ne fait pas. Il ne démolit pas le temple parce qu'il est sale. On ne frappe pas les murs. On les lave."
-        },
-        {
-          "texte": "Il y a des gens qui se haïssent, et qui appellent cela de la sainteté. Ils se punissent, ils s'insultent dans le miroir. Dieu ne te demande pas cela. S'il t'arrive de te faire du mal, parle à quelqu'un dès aujourd'hui. Tu es la maison. Tu n'es pas la saleté."
-        },
-        {
-          "texte": "Et puis on rallume les lampes. On ne laisse pas la pièce vide. À la place de l'heure d'écran, mets une marche avec un ami, un chant, un vrai repas. Un temple nettoyé et vide se remplit très vite de poussière."
-        }
-      ],
-      "image": "/assets/eglise/entretien-de-eglise.webp"
-    },
-    {
-      "numero": "10",
-      "titre": "Cela s'est fait très vite",
-      "references": [
-        "Romains 12:1"
-      ],
-      "blocs": [
-        {
-          "texte": "Quand tout fut propre, le roi et le peuple ont chanté. Et la Bible raconte leur joie : « Ézéchias et tout le peuple se réjouirent de ce que Dieu avait bien disposé le peuple, car la chose se fit subitement » (2 Chroniques 29:36). Les portes étaient restées fermées des années. Il a suffi d'un matin où quelqu'un a dit : on ouvre."
-        },
-        {
-          "verset": "Rm 12:1"
-        },
-        {
-          "texte": "« Un sacrifice vivant. » Offrir son corps, ce n'est pas mourir. C'est se lever le matin et dire : voici mes pieds, où veux-tu aller ?"
-        },
-        {
-          "texte": "Choisis une seule pièce à nettoyer cette semaine. Une seule. Le verre, l'écran, le sommeil, l'assiette, la cigarette. Dis-la à Dieu. Dis-la à quelqu'un. Et note le premier jour sur un calendrier."
-        },
-        {
-          "texte": "Un jour, ce corps se fatiguera pour de bon. Les cheveux tombent, la main tremble. Le chrétien n'en a pas peur. Jésus « transformera le corps de notre humiliation, en le rendant semblable au corps de sa gloire » (Philippiens 3:21). Le temple sera rebâti, et plus aucune porte n'y sera fermée."
-        },
-        {
-          "texte": "En attendant, il y a de la lumière à la fenêtre. Quelqu'un est chez lui."
-        }
-      ],
-      "image": "/assets/temoignage/victoire-bras-leves.webp"
+     "texte": "Le but n'est pas de rendre la maison digne pour que Dieu veuille bien venir. Il est déjà entré. On nettoie parce qu'il est là."
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/symboles/bible-dans-la-lumiere.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Dieu a voulu un corps",
+   "references": [
+    "Psaumes 139:13-14"
+   ],
+   "blocs": [
     {
-      "titre": "Mon corps t'appartient",
-      "texte": "Offrons à Dieu notre corps comme un sacrifice vivant, saint et agréable, et renouvelons cette consécration chaque matin. (Romains 12:1)"
+     "texte": "Certains croyants pensent que l'âme est bonne et que le corps est un sac encombrant. Ce n'est pas dans la Bible."
     },
     {
-      "titre": "Délivrance des dépendances",
-      "texte": "Prions afin que Dieu délivre ceux de nos familles et de nos églises qui sont asservis au tabac, à l'alcool, aux drogues ou aux jeux d'argent. (1 Corinthiens 6:12)"
+     "verset": "Ps 139:13-14"
     },
     {
-      "titre": "Rempli de l'Esprit, non du vin",
-      "texte": "Demandons à Dieu d'être remplis de son Esprit plutôt que de chercher le secours d'une substance. (Éphésiens 5:18)"
+     "texte": "Dieu a tissé ton corps. Et quand il est venu nous sauver, il n'a pas envoyé une idée. « Et la parole a été faite chair » (Jean 1:14). Jésus a eu faim, il a eu sommeil, il a transpiré, il a pleuré. Un jour, il a parlé d'un temple que l'on détruirait et qui serait relevé en trois jours. Les gens ont cru qu'il parlait des pierres. « Mais il parlait du temple de son corps » (Jean 2:21)."
     },
     {
-      "titre": "Fuir l'impudicité",
-      "texte": "Implorons la grâce de Dieu afin de fuir l'impudicité et de posséder notre corps dans la sainteté et l'honnêteté. (1 Thessaloniciens 4:3-4)"
+     "texte": "Et il est ressuscité avec un corps, que l'on pouvait toucher."
     },
     {
-      "titre": "Les malades et les fatigués",
-      "texte": "Prions pour les malades et les épuisés, afin qu'ils soient soignés, entourés et consolés par Dieu. (Psaume 127:2)"
+     "texte": "Cela veut dire que ta maladie n'est pas une saleté. Un corps handicapé est un temple entier. Un corps vieux aussi. Un corps qui a subi une violence n'est pas un temple sali : le coupable a profané un lieu saint, et la faute reste sur lui."
+    },
+    {
+     "texte": "Quand tu regardes quelqu'un que le monde trouve laid, regarde mieux. Quelqu'un habite peut-être là."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/objets-bibliques/creche.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "La vieille habitude",
+   "references": [
+    "1 Corinthiens 6:12"
+   ],
+   "blocs": [
     {
-      "question": "Pourquoi prendre soin de son corps ?",
-      "choix": [
-        "Pour que Dieu accepte de venir",
-        "Parce que Dieu y habite déjà",
-        "Pour être admiré"
-      ],
-      "reponse": 1,
-      "explication": "« Votre corps est le temple du Saint-Esprit qui est en vous » (1 Corinthiens 6:19).",
-      "section": "1"
+     "texte": "Après la guerre, à Londres, un médecin cherche pourquoi tant de gens meurent d'un cancer des poumons. Il s'appelle Richard Doll. Avec un collègue, il interroge des malades dans vingt hôpitaux. Il fume, lui aussi, comme presque tout le monde."
     },
     {
-      "question": "Que gagne celui qui arrête de fumer à cinquante ans ?",
-      "choix": [
-        "Rien, il est trop tard",
-        "Un mois",
-        "Environ six ans de vie"
-      ],
-      "reponse": 2,
-      "explication": "C'est le résultat d'une étude faite pendant cinquante ans. Il n'est jamais trop tard.",
-      "section": "3"
+     "texte": "Les réponses s'accumulent, et elles montrent toutes la même chose : le tabac. Doll n'attend pas que le monde le croie. En 1949, avant même de publier son étude, il arrête de fumer. Il vivra jusqu'à quatre-vingt-douze ans."
     },
     {
-      "question": "Qu'apprend-on des Récabites ?",
-      "choix": [
-        "On peut dire non poliment, même à quelqu'un de respecté",
-        "Il faut toujours faire plaisir",
-        "Boire est obligatoire aux fêtes"
-      ],
-      "reponse": 0,
-      "explication": "« Nous ne buvons pas de vin » (Jérémie 35:6).",
-      "section": "5"
+     "texte": "Il a ensuite suivi des milliers de médecins britanniques pendant cinquante ans. Le résultat est encourageant. Celui qui arrête à trente ans gagne environ dix ans de vie. À quarante ans, neuf. À cinquante ans, six. À soixante ans, trois. Il n'est jamais trop tard pour ouvrir la fenêtre."
     },
     {
-      "question": "Face à une forte envie, quelle est la première aide ?",
-      "choix": [
-        "Décider tout de suite",
-        "Gagner dix minutes et appeler quelqu'un",
-        "Se punir"
-      ],
-      "reponse": 1,
-      "explication": "L'envie est une vague : elle monte, puis elle retombe.",
-      "section": "6"
+     "verset": "1 Co 6:12"
     },
     {
-      "question": "Que dit la leçon des médecins et des comprimés ?",
-      "choix": [
-        "Un croyant n'en a pas besoin",
-        "Il faut choisir entre les deux",
-        "On peut prier, et se soigner"
-      ],
-      "reponse": 2,
-      "explication": "Ézéchias a été prié et soigné (Ésaïe 38:21).",
-      "section": "8"
+     "texte": "« Je ne me laisserai asservir par quoi que ce soit. » Asservir veut dire : rendre esclave. La Bible ne parle pas du tabac. Elle parle d'un maître que l'on n'a pas choisi. Cela peut être la cigarette, le chanvre, les comprimés pris sans médecin, les jeux d'argent, l'écran."
     },
     {
-      "question": "Que fait le roi du temple sale ?",
-      "choix": [
-        "Il le nettoie, sans le démolir",
-        "Il le démolit",
-        "Il le ferme encore"
-      ],
-      "reponse": 0,
-      "explication": "On lave les murs, on ne les frappe pas (2 Chroniques 29:16).",
-      "section": "9"
+     "texte": "Demande de l'aide : à Dieu, à un ami, et à un soignant. Pour certaines dépendances, surtout l'alcool et certains médicaments, arrêter d'un seul coup peut être dangereux. Il faut un médecin. Et si tu retombes, relève-toi. Une rechute n'est pas la fin du chemin."
     }
-  ],
-  "devoir": [
-    "Lis 2 Chroniques 29:1-17 et 1 Corinthiens 6:12-20.",
-    "Choisis une seule pièce à nettoyer, et note le premier jour sur un calendrier.",
-    "Dis-le à une personne sûre, et fais contrôler ta santé si tu l'as remis à plus tard."
-  ],
-  "prieres_liees": [
-    "theme:priere-saintete",
-    "theme:priere-garder-son-coeur"
-  ],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/photos/fardeau-homme-route.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Le verre",
+   "references": [
+    "Proverbes 23:31-32"
+   ],
+   "blocs": [
+    {
+     "texte": "Noé a traversé la fin d'un monde. Il a construit l'arche, il a cru Dieu tout seul contre tous. Et on le retrouve un soir, ivre, nu, au milieu de sa tente (Genèse 9:21). Un homme peut résister au déluge, et tomber dans un verre."
+    },
+    {
+     "verset": "Pr 23:31-32"
+    },
+    {
+     "texte": "La Bible parle du vin avec nuance. À Cana, Jésus en a donné. Paul en conseille « un peu » à Timothée, malade de l'estomac (1 Timothée 5:23). Mais sur l'ivresse, elle ne laisse aucun doute : « Ne vous enivrez pas de vin » (Éphésiens 5:18)."
+    },
+    {
+     "texte": "Beaucoup de chrétiens ont choisi de ne pas boire du tout. Certaines Églises le demandent. C'est un choix sage, surtout là où l'alcool détruit les maisons. Si tu as déjà été dépendant, si tu es enceinte, si tu prends la route, si tu prends des médicaments, la réponse est simple : pas une goutte."
+    },
+    {
+     "texte": "Si tu vis avec quelqu'un qui boit et qui frappe, ce n'est pas à toi de le guérir en te taisant. Mets-toi à l'abri avec les enfants, et parle."
+    },
+    {
+     "texte": "Et toi qui caches la bouteille, tu crois être le seul de ton Église. Tu ne l'es pas. Dis-le à une personne, aujourd'hui."
+    }
+   ],
+   "image": "/assets/objets-bibliques/pain-et-raisin.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Ceux qui ont dit non au prophète",
+   "references": [
+    "Jérémie 35:6"
+   ],
+   "blocs": [
+    {
+     "texte": "Voici une scène étrange. Dieu demande à Jérémie d'inviter une famille au temple, les Récabites. Il pose devant eux des coupes pleines, et il dit : « Buvez du vin ! »"
+    },
+    {
+     "texte": "C'est un prophète qui parle. C'est dans la maison de Dieu. Ils sont invités. Que faire ?"
+    },
+    {
+     "verset": "Jr 35:6"
+    },
+    {
+     "texte": "Ils répondent poliment, et ils ne boivent pas. Un ancêtre leur avait donné cette règle très longtemps auparavant, et ils la gardent."
+    },
+    {
+     "texte": "Dieu ne voulait pas les faire tomber. Il voulait montrer leur fidélité à tout le pays : ces gens obéissent à un ancêtre, et vous ne m'écoutez pas, moi !"
+    },
+    {
+     "texte": "Il ne dit pas que toutes les familles doivent faire comme eux. Mais retiens deux choses. On peut dire non à quelqu'un de respecté, sans être impoli. « Non merci, je prendrai de l'eau. » On n'a pas besoin de s'expliquer pendant une heure. Et un père ou une mère peut poser une règle qui protégera des enfants pas encore nés."
+    },
+    {
+     "texte": "Quelle bonne règle aimerais-tu laisser à ta maison ?"
+    }
+   ],
+   "image": "/assets/objets-bibliques/jarre-argile.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Pour un plat de lentilles",
+   "references": [
+    "Genèse 25:32-34"
+   ],
+   "blocs": [
+    {
+     "texte": "Ésaü rentre de la chasse, mort de fatigue. Son frère Jacob a fait cuire des lentilles. L'odeur remplit la tente."
+    },
+    {
+     "verset": "Gn 25:32-34"
+    },
+    {
+     "texte": "« Je m'en vais mourir. » Il n'allait pas mourir. Il avait faim. Mais quand le corps crie, il exagère toujours un peu."
+    },
+    {
+     "texte": "Ésaü a échangé l'avenir de sa famille contre un repas de dix minutes. C'est l'histoire de beaucoup de chutes. Sur le moment, le plat est énorme, et la promesse est loin."
+    },
+    {
+     "texte": "Voici ce qui aide : gagner dix minutes. Quand l'envie est très forte, ne décide rien. Bois un verre d'eau. Sors marcher. Appelle quelqu'un. Prie à voix haute. L'envie est une vague : elle monte, elle se dresse, et elle retombe, même si l'on ne fait rien."
+    },
+    {
+     "texte": "Paul disait : « je traite durement mon corps et je le tiens assujetti » (1 Corinthiens 9:27). Il parle comme un coureur qui s'entraîne. Il ne parle pas de se blesser ni de se priver de tout. Si manger est devenu pour toi un combat ou une honte, si tu te fais vomir ou si tu n'arrives plus à avaler, ce n'est pas un manque de foi. C'est une maladie qui se soigne. Parles-en à un médecin."
+    }
+   ],
+   "image": "/assets/photos/prier-famille-repas.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "La fenêtre et l'écran",
+   "references": [
+    "1 Corinthiens 6:18"
+   ],
+   "blocs": [
+    {
+     "texte": "Un temple a des fenêtres. Jésus dit : « L'œil est la lampe du corps » (Matthieu 6:22). Ce que je regarde finit par éclairer ma maison, ou par l'assombrir."
+    },
+    {
+     "texte": "Il est tard. Tout le monde dort. Le téléphone est là, sous la couverture. Beaucoup d'hommes et de femmes chrétiens regardent des images sexuelles, et ils en pleurent après. Ils n'en parlent jamais, car ils ont trop honte. Alors le secret garde la prise."
+    },
+    {
+     "verset": "1 Co 6:18"
+    },
+    {
+     "texte": "Face au découragement, la Bible dit de tenir. Face à ceci, elle dit : fuyez. Ne discute pas avec l'écran, tu perdrais."
+    },
+    {
+     "texte": "Fuir, c'est très concret. Le téléphone dort dans une autre pièce. On installe un filtre, et quelqu'un d'autre garde le mot de passe. On quitte le compte qui nous tire vers le bas. On le dit à une personne sûre, du même sexe que soi, et elle nous demande des nouvelles chaque semaine."
+    },
+    {
+     "texte": "Pense aussi à la personne de l'autre côté de l'image. Elle a un prénom, une mère. Parfois, on l'a forcée. Elle aussi, Dieu voulait l'habiter."
+    },
+    {
+     "texte": "Et pour tes enfants : parle-leur avant que l'écran ne le fasse. Dis-leur que leur corps est à eux, et que personne n'a le droit de leur demander un secret à ce sujet."
+    }
+   ],
+   "image": "/assets/photos/plus-telephone.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "Le sommeil est une prière",
+   "references": [
+    "Psaumes 127:2"
+   ],
+   "blocs": [
+    {
+     "verset": "Ps 127:2"
+    },
+    {
+     "texte": "Dieu donne « pendant leur sommeil ». Relis cela, toi qui réponds aux messages à une heure du matin."
+    },
+    {
+     "texte": "Dormir est une confession de foi. Chaque soir, tu lâches le monde pendant sept heures, et il ne s'écroule pas. Quelqu'un d'autre le tenait."
+    },
+    {
+     "texte": "Jésus dormait dans une barque, en pleine tempête, la tête sur un coussin. Et quand ses disciples étaient si pressés qu'ils n'avaient plus le temps de manger, il leur a dit : « reposez-vous un peu » (Marc 6:31). On oublie souvent d'obéir à ce commandement-là."
+    },
+    {
+     "texte": "Prendre soin du temple, ce sont des gestes simples. Boire de l'eau. Manger des légumes quand on le peut. Marcher une demi-heure. Se coucher à la même heure. Faire contrôler sa tension. Aller au dispensaire avant que ce soit grave. Finir la boîte de comprimés."
+    },
+    {
+     "texte": "Certains disent qu'un homme de foi n'a pas besoin de médecin. Paul avait un ami qu'il appelle « Luc, le médecin bien-aimé » (Colossiens 4:14). Quand Ézéchias était malade, le prophète a prié, et il a aussi demandé un emplâtre de figues (Ésaïe 38:21). On peut prier, et avaler le comprimé."
+    },
+    {
+     "texte": "Beaucoup de gens n'ont pas le choix de leurs horaires, ni de leur assiette. Si c'est ton cas, Dieu le sait, et il ne te compte pas les heures. Que l'Église se demande plutôt comment t'aider."
+    }
+   ],
+   "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
+  },
+  {
+   "numero": "9",
+   "titre": "Le ménage du roi",
+   "references": [
+    "2 Chroniques 29:16"
+   ],
+   "blocs": [
+    {
+     "texte": "Retournons à Jérusalem, avec les hommes qui portent les ordures."
+    },
+    {
+     "verset": "2 Ch 29:16"
+    },
+    {
+     "texte": "Regarde comment ils font. Le roi ouvre d'abord les portes. Puis on entre jusqu'au fond. On sort ce qui n'a rien à faire là. On le porte jusqu'au torrent, et on ne le garde pas dans un coin de la cour, au cas où. Cela prend seize jours. Personne ne se plaint que ce soit long."
+    },
+    {
+     "texte": "Remarque ce que le roi ne fait pas. Il ne démolit pas le temple parce qu'il est sale. On ne frappe pas les murs. On les lave."
+    },
+    {
+     "texte": "Il y a des gens qui se haïssent, et qui appellent cela de la sainteté. Ils se punissent, ils s'insultent dans le miroir. Dieu ne te demande pas cela. S'il t'arrive de te faire du mal, parle à quelqu'un dès aujourd'hui. Tu es la maison. Tu n'es pas la saleté."
+    },
+    {
+     "texte": "Et puis on rallume les lampes. On ne laisse pas la pièce vide. À la place de l'heure d'écran, mets une marche avec un ami, un chant, un vrai repas. Un temple nettoyé et vide se remplit très vite de poussière."
+    }
+   ],
+   "image": "/assets/eglise/entretien-de-eglise.webp"
+  },
+  {
+   "numero": "10",
+   "titre": "Cela s'est fait très vite",
+   "references": [
+    "Romains 12:1"
+   ],
+   "blocs": [
+    {
+     "texte": "Quand tout fut propre, le roi et le peuple ont chanté. Et la Bible raconte leur joie : « Ézéchias et tout le peuple se réjouirent de ce que Dieu avait bien disposé le peuple, car la chose se fit subitement » (2 Chroniques 29:36). Les portes étaient restées fermées des années. Il a suffi d'un matin où quelqu'un a dit : on ouvre."
+    },
+    {
+     "verset": "Rm 12:1"
+    },
+    {
+     "texte": "« Un sacrifice vivant. » Offrir son corps, ce n'est pas mourir. C'est se lever le matin et dire : voici mes pieds, où veux-tu aller ?"
+    },
+    {
+     "texte": "Choisis une seule pièce à nettoyer cette semaine. Une seule. Le verre, l'écran, le sommeil, l'assiette, la cigarette. Dis-la à Dieu. Dis-la à quelqu'un. Et note le premier jour sur un calendrier."
+    },
+    {
+     "texte": "Un jour, ce corps se fatiguera pour de bon. Les cheveux tombent, la main tremble. Le chrétien n'en a pas peur. Jésus « transformera le corps de notre humiliation, en le rendant semblable au corps de sa gloire » (Philippiens 3:21). Le temple sera rebâti, et plus aucune porte n'y sera fermée."
+    },
+    {
+     "texte": "En attendant, il y a de la lumière à la fenêtre. Quelqu'un est chez lui."
+    }
+   ],
+   "image": "/assets/temoignage/victoire-bras-leves.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Mon corps t'appartient",
+   "texte": "Offrons à Dieu notre corps comme un sacrifice vivant, saint et agréable, et renouvelons cette consécration chaque matin. (Romains 12:1)"
+  },
+  {
+   "titre": "Délivrance des dépendances",
+   "texte": "Prions afin que Dieu délivre ceux de nos familles et de nos églises qui sont asservis au tabac, à l'alcool, aux drogues ou aux jeux d'argent. (1 Corinthiens 6:12)"
+  },
+  {
+   "titre": "Rempli de l'Esprit, non du vin",
+   "texte": "Demandons à Dieu d'être remplis de son Esprit plutôt que de chercher le secours d'une substance. (Éphésiens 5:18)"
+  },
+  {
+   "titre": "Fuir l'impudicité",
+   "texte": "Implorons la grâce de Dieu afin de fuir l'impudicité et de posséder notre corps dans la sainteté et l'honnêteté. (1 Thessaloniciens 4:3-4)"
+  },
+  {
+   "titre": "Les malades et les fatigués",
+   "texte": "Prions pour les malades et les épuisés, afin qu'ils soient soignés, entourés et consolés par Dieu. (Psaume 127:2)"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Pourquoi prendre soin de son corps ?",
+   "choix": [
+    "Pour que Dieu accepte de venir",
+    "Parce que Dieu y habite déjà",
+    "Pour être admiré"
+   ],
+   "reponse": 1,
+   "explication": "« Votre corps est le temple du Saint-Esprit qui est en vous » (1 Corinthiens 6:19).",
+   "section": "1"
+  },
+  {
+   "question": "Que gagne celui qui arrête de fumer à cinquante ans ?",
+   "choix": [
+    "Rien, il est trop tard",
+    "Un mois",
+    "Environ six ans de vie"
+   ],
+   "reponse": 2,
+   "explication": "C'est le résultat d'une étude faite pendant cinquante ans. Il n'est jamais trop tard.",
+   "section": "3"
+  },
+  {
+   "question": "Qu'apprend-on des Récabites ?",
+   "choix": [
+    "On peut dire non poliment, même à quelqu'un de respecté",
+    "Il faut toujours faire plaisir",
+    "Boire est obligatoire aux fêtes"
+   ],
+   "reponse": 0,
+   "explication": "« Nous ne buvons pas de vin » (Jérémie 35:6).",
+   "section": "5"
+  },
+  {
+   "question": "Face à une forte envie, quelle est la première aide ?",
+   "choix": [
+    "Décider tout de suite",
+    "Gagner dix minutes et appeler quelqu'un",
+    "Se punir"
+   ],
+   "reponse": 1,
+   "explication": "L'envie est une vague : elle monte, puis elle retombe.",
+   "section": "6"
+  },
+  {
+   "question": "Que dit la leçon des médecins et des comprimés ?",
+   "choix": [
+    "Un croyant n'en a pas besoin",
+    "Il faut choisir entre les deux",
+    "On peut prier, et se soigner"
+   ],
+   "reponse": 2,
+   "explication": "Ézéchias a été prié et soigné (Ésaïe 38:21).",
+   "section": "8"
+  },
+  {
+   "question": "Que fait le roi du temple sale ?",
+   "choix": [
+    "Il le nettoie, sans le démolir",
+    "Il le démolit",
+    "Il le ferme encore"
+   ],
+   "reponse": 0,
+   "explication": "On lave les murs, on ne les frappe pas (2 Chroniques 29:16).",
+   "section": "9"
+  }
+ ],
+ "devoir": [
+  "Lis 2 Chroniques 29:1-17 et 1 Corinthiens 6:12-20.",
+  "Choisis une seule pièce à nettoyer, et note le premier jour sur un calendrier.",
+  "Dis-le à une personne sûre, et fais contrôler ta santé si tu l'as remis à plus tard."
+ ],
+ "prieres_liees": [
+  "theme:priere-saintete",
+  "theme:priere-garder-son-coeur"
+ ],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "On avait fermé les portes du temple et éteint les lampes. Le jeune roi Ézéchias les a rouvertes dès le premier mois. Ta maison intérieure aussi a une porte. Quelqu'un y habite-t-il, ou la lumière est-elle éteinte ?",
+ "fin": "court",
+ "examen": "Quelle pièce de ton corps ou de tes habitudes n'as-tu pas ouverte à Dieu ? Sans honte et sans te cacher, commence à la nettoyer avec lui."
 }

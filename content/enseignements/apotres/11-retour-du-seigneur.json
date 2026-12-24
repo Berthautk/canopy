@@ -1,294 +1,297 @@
 {
-  "id": "apotres-11-retour-du-seigneur",
-  "titre": "Qu'on apporte des chandelles",
-  "serie": "L'enseignement des apôtres",
-  "theme": "Maturité 4",
-  "auteur": "Yeshaya",
-  "resume": "1780. En plein matin, le ciel devient noir, et l'on croit à la fin du monde. Un homme demande des bougies, et il reste à sa place. Comment attends-tu Jésus ?",
-  "decision": "Je veux que Jésus me trouve à mon poste, ma lampe allumée.",
-  "image": "/assets/symboles/couronne-de-gloire.webp",
-  "verset_de_base": "Ac 1:11",
-  "lecture_minutes": 16,
-  "objectifs": [
-    "Savoir ce que Jésus a promis.",
-    "Refuser les dates et les rumeurs.",
-    "Consoler ceux qui sont en deuil.",
-    "Attendre en travaillant."
-  ],
-  "introduction": "Le 19 mai 1780, en plein matin, la nuit tombe sur le nord-est de l'Amérique.\n\nLe ciel devient jaune, puis noir. Dans les maisons, on allume des bougies pour déjeuner. Les oiseaux se taisent. Les poules retournent dormir.\n\nPersonne ne comprend. Aujourd'hui, on pense qu'il s'agissait de la fumée de grands feux de forêt, mêlée à un brouillard épais. Mais ce jour-là, beaucoup pensent que le jour du jugement est arrivé.\n\nÀ Hartford, des hommes sont réunis pour voter les lois de leur région. Certains veulent tout arrêter et rentrer chez eux. L'un d'eux, Abraham Davenport, se lève. On a gardé à peu près sa réponse. Ou bien le jour du jugement approche, dit-il, ou bien il n'approche pas. S'il n'approche pas, nous n'avons aucune raison d'arrêter. S'il approche, je veux que l'on me trouve en train de faire mon devoir. Qu'on apporte des chandelles !\n\nEt ils ont continué à travailler, à la lumière des bougies.\n\nLe Seigneur revient. Les apôtres l'ont enseigné partout. Comment veux-tu qu'il te trouve ?",
-  "sections": [
+ "id": "apotres-11-retour-du-seigneur",
+ "titre": "Qu'on apporte des chandelles",
+ "serie": "L'enseignement des apôtres",
+ "theme": "Maturité 4",
+ "auteur": "Yeshaya",
+ "resume": "1780. En plein matin, le ciel devient noir, et l'on croit à la fin du monde. Un homme demande des bougies, et il reste à sa place. Comment attends-tu Jésus ?",
+ "decision": "Je veux que Jésus me trouve à mon poste, ma lampe allumée.",
+ "image": "/assets/symboles/couronne-de-gloire.webp",
+ "verset_de_base": "Ac 1:11",
+ "lecture_minutes": 16,
+ "objectifs": [
+  "Savoir ce que Jésus a promis.",
+  "Refuser les dates et les rumeurs.",
+  "Consoler ceux qui sont en deuil.",
+  "Attendre en travaillant."
+ ],
+ "introduction": "Le 19 mai 1780, en plein matin, la nuit tombe sur le nord-est de l'Amérique.\n\nLe ciel devient jaune, puis noir. Dans les maisons, on allume des bougies pour déjeuner. Les oiseaux se taisent. Les poules retournent dormir.\n\nPersonne ne comprend. Aujourd'hui, on pense qu'il s'agissait de la fumée de grands feux de forêt, mêlée à un brouillard épais. Mais ce jour-là, beaucoup pensent que le jour du jugement est arrivé.\n\nÀ Hartford, des hommes sont réunis pour voter les lois de leur région. Certains veulent tout arrêter et rentrer chez eux. L'un d'eux, Abraham Davenport, se lève. On a gardé à peu près sa réponse. Ou bien le jour du jugement approche, dit-il, ou bien il n'approche pas. S'il n'approche pas, nous n'avons aucune raison d'arrêter. S'il approche, je veux que l'on me trouve en train de faire mon devoir. Qu'on apporte des chandelles !\n\nEt ils ont continué à travailler, à la lumière des bougies.\n\nLe Seigneur revient. Les apôtres l'ont enseigné partout. Comment veux-tu qu'il te trouve ?",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "« Je reviendrai »",
+   "references": [
+    "Actes 1:11"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "« Je reviendrai »",
-      "references": [
-        "Actes 1:11"
-      ],
-      "blocs": [
-        {
-          "verset": "Ac 1:11"
-        },
-        {
-          "texte": "Les disciples ont encore la tête levée. Celui qu'ils aiment vient de disparaître dans un nuage. Deux hommes vêtus de blanc leur donnent alors deux nouvelles. Il reviendra. Et ce n'est pas le moment de rester plantés là."
-        },
-        {
-          "texte": "Jésus l'avait dit lui-même, la veille de sa mort, à des amis inquiets : « Je vais vous préparer une place » (Jean 14:2), et : « je reviendrai ». On ne prépare pas une chambre pour quelqu'un que l'on ne compte pas revoir."
-        },
-        {
-          "texte": "Qui reviendra ? « Ce Jésus. » Pas un autre. Pas une idée, pas une énergie, pas un homme d'aujourd'hui qui dit : « C'est moi. » Celui qui a mangé avec eux, et qui a des marques dans les mains."
-        },
-        {
-          "texte": "Comment ? À la vue de tous. « Tout œil le verra » (Apocalypse 1:7). Jésus compare cela à un éclair qui traverse le ciel. Donc, si l'on t'annonce qu'il est déjà revenu en secret, dans tel village, dans tel pays, chez tel prophète, tu n'as même pas besoin d'aller voir. « Ne le croyez pas », dit Jésus (Matthieu 24:26)."
-        },
-        {
-          "texte": "Il est venu une première fois dans une mangeoire, et presque personne ne l'a su. La deuxième fois, personne ne pourra dire : « Je n'étais pas au courant. »"
-        }
-      ],
-      "image": "/assets/photos/prier-colline-soleil.webp"
+     "verset": "Ac 1:11"
     },
     {
-      "numero": "2",
-      "titre": "Le calendrier que personne ne possède",
-      "references": [
-        "Matthieu 24:36"
-      ],
-      "blocs": [
-        {
-          "verset": "Mt 24:36"
-        },
-        {
-          "texte": "C'est l'une des phrases les plus claires de toute la Bible. Et c'est l'une des moins écoutées. Depuis des siècles, des gens calculent, annoncent une date, et la date passe. Pendant ce temps, des familles ont vendu leur maison, quitté leur travail, retiré leurs enfants de l'école. Et ceux qui se moquaient de Dieu se sont moqués davantage."
-        },
-        {
-          "texte": "Si l'on t'envoie une vidéo avec une date, tu peux répondre d'un seul verset. Puis ne la partage pas."
-        },
-        {
-          "texte": "Les croyants ne sont pas tous d'accord sur l'ordre des événements de la fin. Le règne de mille ans, l'enlèvement, la grande tribulation : des gens sérieux lisent ces passages autrement. Tu peux avoir ton avis. Mais n'en fais pas un mur. Sur le centre, tous disent ensemble : il revient, les morts se relèvent, Dieu juge, et il fait toutes choses nouvelles."
-        },
-        {
-          "texte": "Alors, pourquoi Jésus nous cache-t-il le jour ? Imagine que tu connaisses la date. Tu serais fidèle la dernière semaine. Il nous veut fidèles un mardi ordinaire."
-        },
-        {
-          "texte": "Paul écrit : « vous n'êtes pas dans les ténèbres, pour que ce jour vous surprenne comme un voleur » (1 Thessaloniciens 5:4). Le jour sera soudain pour tous. Mais on peut être surpris par l'heure, sans être surpris par la personne."
-        }
-      ],
-      "image": "/assets/objets-quotidien/calendrier.webp"
+     "texte": "Les disciples ont encore la tête levée. Celui qu'ils aiment vient de disparaître dans un nuage. Deux hommes vêtus de blanc leur donnent alors deux nouvelles. Il reviendra. Et ce n'est pas le moment de rester plantés là."
     },
     {
-      "numero": "3",
-      "titre": "Ceux qui se sont endormis",
-      "references": [
-        "1 Thessaloniciens 4:13-14"
-      ],
-      "blocs": [
-        {
-          "texte": "À Thessalonique, de jeunes croyants enterrent les leurs. Et une peur les prend : Jésus va revenir, et nos morts vont tout manquer."
-        },
-        {
-          "texte": "Paul leur écrit une lettre pour cela."
-        },
-        {
-          "verset": "1 Th 4:13-14"
-        },
-        {
-          "texte": "Il ne leur interdit pas de pleurer. Il dit : pas comme ceux qui n'ont pas d'espérance. Il y a des larmes qui tombent dans un trou. Et il y a des larmes qui tombent dans une terre où l'on a semé."
-        },
-        {
-          "texte": "Il appelle les morts « ceux qui dorment ». Quand un enfant dort, on baisse la voix, et l'on sait qu'il y aura un matin. Puis Paul rassure : les vivants ne passeront pas devant. « Les morts en Christ ressusciteront premièrement » (1 Thessaloniciens 4:16)."
-        },
-        {
-          "texte": "Avec quel corps ? Un corps transformé. « La trompette sonnera, et les morts ressusciteront incorruptibles » (1 Corinthiens 15:52). Incorruptible veut dire : qui ne s'abîme plus. Plus de tension, plus de drépanocytose, plus de jambe qui ne répond pas, plus de mémoire qui s'en va."
-        },
-        {
-          "texte": "Et ceux dont on n'a jamais retrouvé le corps ? Et l'enfant que tu n'as pas pu porter jusqu'au bout ? Dieu n'a perdu personne. Tu peux lui confier leur nom."
-        },
-        {
-          "texte": "Paul termine par une consigne très simple : « Consolez-vous donc les uns les autres par ces paroles » (1 Thessaloniciens 4:18). Ces paroles ne sont pas faites pour gagner un débat. Elles sont faites pour être dites, doucement, à quelqu'un qui pleure. À qui vas-tu les dire ?"
-        }
-      ],
-      "image": "/assets/famille-quotidien/souvenir-deuil.webp"
+     "texte": "Jésus l'avait dit lui-même, la veille de sa mort, à des amis inquiets : « Je vais vous préparer une place » (Jean 14:2), et : « je reviendrai ». On ne prépare pas une chambre pour quelqu'un que l'on ne compte pas revoir."
     },
     {
-      "numero": "4",
-      "titre": "Le jour où l'on ouvre les livres",
-      "references": [
-        "Apocalypse 20:12"
-      ],
-      "blocs": [
-        {
-          "verset": "Ap 20:12"
-        },
-        {
-          "texte": "Les grands et les petits. Le président et la femme qui balaie son bureau. Le pasteur et celui qui dormait dehors, devant l'église. Personne n'aura d'avocat payé, ni d'ami bien placé."
-        },
-        {
-          "texte": "Le mot « jugement » nous fait peur. Mais parles-en avec quelqu'un dont on a volé la terre, ou tué le fils, et qui n'a jamais obtenu justice. Pour lui, c'est une bonne nouvelle : un jour, quelqu'un ouvrira le dossier."
-        },
-        {
-          "texte": "Et le mien ? Voilà ce qui rend la chose sérieuse. « Il est réservé aux hommes de mourir une seule fois, après quoi vient le jugement » (Hébreux 9:27). Pas de deuxième vie pour se rattraper. Jésus, le plus doux des hommes, a parlé plus que personne d'une séparation sans retour. Je ne peux pas l'effacer pour être agréable. Un médecin qui voit la maladie et qui sourit ne t'aime pas."
-        },
-        {
-          "texte": "Mais il y a un autre livre, le livre de vie. On n'y entre pas avec une vie parfaite. On y est écrit quand on appartient à Jésus. « Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ » (Romains 8:1)."
-        },
-        {
-          "texte": "Les croyants aussi rendront compte de ce qu'ils ont fait de leur vie (2 Corinthiens 5:10). Pas pour savoir s'ils sont enfants. Pour montrer ce qui restera de leur travail."
-        },
-        {
-          "texte": "Si tu ne sais pas dans quel livre tu es, ne laisse pas passer la journée. Parle à Jésus maintenant. Il n'est pas encore sur le trône du juge. Il a encore les mains tendues."
-        }
-      ],
-      "image": "/assets/symboles/porte-ouverte.webp"
+     "texte": "Qui reviendra ? « Ce Jésus. » Pas un autre. Pas une idée, pas une énergie, pas un homme d'aujourd'hui qui dit : « C'est moi. » Celui qui a mangé avec eux, et qui a des marques dans les mains."
     },
     {
-      "numero": "5",
-      "titre": "Trouvé à mon poste",
-      "references": [
-        "2 Thessaloniciens 3:11-12"
-      ],
-      "blocs": [
-        {
-          "texte": "À Thessalonique, certains avaient tiré une drôle de conclusion. Puisque Jésus revient, pourquoi travailler ? Ils ne faisaient plus rien, et ils mangeaient chez les autres."
-        },
-        {
-          "texte": "Paul est net."
-        },
-        {
-          "verset": "2 Th 3:11-12"
-        },
-        {
-          "texte": "Attendre Jésus ne veut pas dire regarder par la fenêtre. Dans une histoire de Jésus, le maître part en voyage et confie de l'argent à ses serviteurs : « Faites-les valoir jusqu'à ce que je revienne » (Luc 19:13). C'est cela, attendre. Prendre soin de ce qu'il a laissé."
-        },
-        {
-          "texte": "Voilà pourquoi j'aime la réponse de Davenport. Il n'a pas dit : « Ce n'est rien. » Il n'a pas dit : « C'est la fin, courez ! » Il a demandé de la lumière pour continuer son travail."
-        },
-        {
-          "texte": "Quel est ton poste ? Un étal au marché. Une classe de cinquante élèves. Un enfant malade que tu laves trois fois par jour. Des examens. Un malade qui n'a que toi. Ce n'est pas en dessous de la grande espérance. C'est là que l'on t'attend."
-        },
-        {
-          "texte": "Et si l'obscurité tombe, celle des nouvelles, de la guerre, des factures ou de la peur, ne ferme pas la maison. Apporte une chandelle. Un psaume lu à voix haute. Un repas préparé quand même. Une promesse tenue."
-        },
-        {
-          "texte": "« Heureux ce serviteur, que son maître, à son arrivée, trouvera faisant ainsi ! » (Matthieu 24:46). Ainsi : en train de faire ce que l'on attendait de lui."
-        }
-      ],
-      "image": "/assets/famille-quotidien/travail-ordinateur.webp"
+     "texte": "Comment ? À la vue de tous. « Tout œil le verra » (Apocalypse 1:7). Jésus compare cela à un éclair qui traverse le ciel. Donc, si l'on t'annonce qu'il est déjà revenu en secret, dans tel village, dans tel pays, chez tel prophète, tu n'as même pas besoin d'aller voir. « Ne le croyez pas », dit Jésus (Matthieu 24:26)."
     },
     {
-      "numero": "6",
-      "titre": "Le premier matin",
-      "references": [
-        "Apocalypse 21:3-4"
-      ],
-      "blocs": [
-        {
-          "texte": "La dernière page de la Bible n'est pas une explosion. C'est une maison où Dieu vient habiter."
-        },
-        {
-          "verset": "Ap 21:3-4"
-        },
-        {
-          "texte": "Lis lentement. « Il essuiera toute larme. » Pour essuyer une larme, il faut être tout près. Il faut toucher un visage. Dieu ne fera pas une annonce générale. Il s'approchera du tien."
-        },
-        {
-          "texte": "Plus de deuil. Plus de cri. Pense à ce que tu entends la nuit, à l'hôpital, ou dans la cour d'à côté, et imagine que cela s'arrête. Pour toujours."
-        },
-        {
-          "texte": "C'est pour cela que l'espérance rend propre. « Quiconque a cette espérance en lui se purifie, comme lui-même est pur » (1 Jean 3:3). Quand on attend quelqu'un que l'on aime, on balaie. Personne n'a besoin de nous menacer."
-        },
-        {
-          "texte": "Qu'est-ce que tu voudrais avoir réglé, s'il venait ce soir ? Un pardon à demander. Une personne à qui tu n'as jamais parlé de lui. Une chose cachée au fond d'un tiroir. Ne réponds pas par la peur. Réponds par un geste, avant de dormir."
-        },
-        {
-          "texte": "Les premiers chrétiens avaient une petite prière pour cela, et c'est presque le dernier mot de la Bible : « Viens, Seigneur Jésus ! » (Apocalypse 22:20)."
-        },
-        {
-          "texte": "Dis-la, toi aussi. Puis, demain matin, allume ta lampe, et va faire ton travail."
-        }
-      ],
-      "image": "/assets/paysages/lever-soleil-collines.webp"
+     "texte": "Il est venu une première fois dans une mangeoire, et presque personne ne l'a su. La deuxième fois, personne ne pourra dire : « Je n'étais pas au courant. »"
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/photos/prier-colline-soleil.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Le calendrier que personne ne possède",
+   "references": [
+    "Matthieu 24:36"
+   ],
+   "blocs": [
     {
-      "titre": "Un cœur prêt",
-      "texte": "Seigneur Jésus, je veux être prêt pour ton retour. Montre-moi ce qui n'est pas en ordre dans ma vie, et purifie-moi."
+     "verset": "Mt 24:36"
     },
     {
-      "titre": "L'espérance dans le deuil",
-      "texte": "Console ceux qui pleurent un proche mort dans la foi, par l'espérance de la résurrection."
+     "texte": "C'est l'une des phrases les plus claires de toute la Bible. Et c'est l'une des moins écoutées. Depuis des siècles, des gens calculent, annoncent une date, et la date passe. Pendant ce temps, des familles ont vendu leur maison, quitté leur travail, retiré leurs enfants de l'école. Et ceux qui se moquaient de Dieu se sont moqués davantage."
     },
     {
-      "titre": "Ceux qui ne sont pas prêts",
-      "texte": "Je te présente les membres de ma famille et mes amis qui ne te connaissent pas encore. Que leur nom soit écrit dans le livre de vie."
+     "texte": "Si l'on t'envoie une vidéo avec une date, tu peux répondre d'un seul verset. Puis ne la partage pas."
     },
     {
-      "titre": "La fidélité dans l'attente",
-      "texte": "Garde-moi des peurs et des spéculations. Donne-moi d'être un serviteur fidèle, occupé à ton œuvre jusqu'à ton retour."
+     "texte": "Les croyants ne sont pas tous d'accord sur l'ordre des événements de la fin. Le règne de mille ans, l'enlèvement, la grande tribulation : des gens sérieux lisent ces passages autrement. Tu peux avoir ton avis. Mais n'en fais pas un mur. Sur le centre, tous disent ensemble : il revient, les morts se relèvent, Dieu juge, et il fait toutes choses nouvelles."
+    },
+    {
+     "texte": "Alors, pourquoi Jésus nous cache-t-il le jour ? Imagine que tu connaisses la date. Tu serais fidèle la dernière semaine. Il nous veut fidèles un mardi ordinaire."
+    },
+    {
+     "texte": "Paul écrit : « vous n'êtes pas dans les ténèbres, pour que ce jour vous surprenne comme un voleur » (1 Thessaloniciens 5:4). Le jour sera soudain pour tous. Mais on peut être surpris par l'heure, sans être surpris par la personne."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/objets-quotidien/calendrier.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Ceux qui se sont endormis",
+   "references": [
+    "1 Thessaloniciens 4:13-14"
+   ],
+   "blocs": [
     {
-      "question": "Comment Jésus reviendra-t-il ?",
-      "choix": [
-        "En secret, dans un village",
-        "À la vue de tous",
-        "Dans un homme d'aujourd'hui"
-      ],
-      "reponse": 1,
-      "explication": "« Tout œil le verra » (Apocalypse 1:7).",
-      "section": "1"
+     "texte": "À Thessalonique, de jeunes croyants enterrent les leurs. Et une peur les prend : Jésus va revenir, et nos morts vont tout manquer."
     },
     {
-      "question": "Qui connaît le jour ?",
-      "choix": [
-        "Le Père seul",
-        "Certains prophètes",
-        "Ceux qui savent calculer"
-      ],
-      "reponse": 0,
-      "explication": "« Pour ce qui est du jour et de l'heure, personne ne le sait » (Matthieu 24:36).",
-      "section": "2"
+     "texte": "Paul leur écrit une lettre pour cela."
     },
     {
-      "question": "Que dit Paul à ceux qui ont perdu un croyant ?",
-      "choix": [
-        "De ne pas pleurer",
-        "De tout oublier",
-        "De pleurer avec espérance : les morts en Christ se relèveront"
-      ],
-      "reponse": 2,
-      "explication": "« Consolez-vous donc les uns les autres par ces paroles » (1 Thessaloniciens 4:18).",
-      "section": "3"
+     "verset": "1 Th 4:13-14"
     },
     {
-      "question": "Que fait un croyant qui attend Jésus ?",
-      "choix": [
-        "Il arrête de travailler",
-        "Il est fidèle à son poste",
-        "Il cherche une date"
-      ],
-      "reponse": 1,
-      "explication": "« Heureux ce serviteur, que son maître, à son arrivée, trouvera faisant ainsi ! » (Matthieu 24:46).",
-      "section": "5"
+     "texte": "Il ne leur interdit pas de pleurer. Il dit : pas comme ceux qui n'ont pas d'espérance. Il y a des larmes qui tombent dans un trou. Et il y a des larmes qui tombent dans une terre où l'on a semé."
     },
     {
-      "question": "Comment la Bible décrit-elle le premier matin ?",
-      "choix": [
-        "Dieu essuie toute larme",
-        "Tout est noir",
-        "Chacun est seul"
-      ],
-      "reponse": 0,
-      "explication": "« Il essuiera toute larme de leurs yeux » (Apocalypse 21:4).",
-      "section": "6"
+     "texte": "Il appelle les morts « ceux qui dorment ». Quand un enfant dort, on baisse la voix, et l'on sait qu'il y aura un matin. Puis Paul rassure : les vivants ne passeront pas devant. « Les morts en Christ ressusciteront premièrement » (1 Thessaloniciens 4:16)."
+    },
+    {
+     "texte": "Avec quel corps ? Un corps transformé. « La trompette sonnera, et les morts ressusciteront incorruptibles » (1 Corinthiens 15:52). Incorruptible veut dire : qui ne s'abîme plus. Plus de tension, plus de drépanocytose, plus de jambe qui ne répond pas, plus de mémoire qui s'en va."
+    },
+    {
+     "texte": "Et ceux dont on n'a jamais retrouvé le corps ? Et l'enfant que tu n'as pas pu porter jusqu'au bout ? Dieu n'a perdu personne. Tu peux lui confier leur nom."
+    },
+    {
+     "texte": "Paul termine par une consigne très simple : « Consolez-vous donc les uns les autres par ces paroles » (1 Thessaloniciens 4:18). Ces paroles ne sont pas faites pour gagner un débat. Elles sont faites pour être dites, doucement, à quelqu'un qui pleure. À qui vas-tu les dire ?"
     }
-  ],
-  "devoir": [
-    "Lis 1 Thessaloniciens 4:13 à 5:11.",
-    "Règle une chose que tu voudrais avoir réglée s'il venait ce soir.",
-    "Dis 1 Thessaloniciens 4:16-18 à une personne en deuil, doucement."
-  ],
-  "prieres_liees": [],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/famille-quotidien/souvenir-deuil.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Le jour où l'on ouvre les livres",
+   "references": [
+    "Apocalypse 20:12"
+   ],
+   "blocs": [
+    {
+     "verset": "Ap 20:12"
+    },
+    {
+     "texte": "Les grands et les petits. Le président et la femme qui balaie son bureau. Le pasteur et celui qui dormait dehors, devant l'église. Personne n'aura d'avocat payé, ni d'ami bien placé."
+    },
+    {
+     "texte": "Le mot « jugement » nous fait peur. Mais parles-en avec quelqu'un dont on a volé la terre, ou tué le fils, et qui n'a jamais obtenu justice. Pour lui, c'est une bonne nouvelle : un jour, quelqu'un ouvrira le dossier."
+    },
+    {
+     "texte": "Et le mien ? Voilà ce qui rend la chose sérieuse. « Il est réservé aux hommes de mourir une seule fois, après quoi vient le jugement » (Hébreux 9:27). Pas de deuxième vie pour se rattraper. Jésus, le plus doux des hommes, a parlé plus que personne d'une séparation sans retour. Je ne peux pas l'effacer pour être agréable. Un médecin qui voit la maladie et qui sourit ne t'aime pas."
+    },
+    {
+     "texte": "Mais il y a un autre livre, le livre de vie. On n'y entre pas avec une vie parfaite. On y est écrit quand on appartient à Jésus. « Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ » (Romains 8:1)."
+    },
+    {
+     "texte": "Les croyants aussi rendront compte de ce qu'ils ont fait de leur vie (2 Corinthiens 5:10). Pas pour savoir s'ils sont enfants. Pour montrer ce qui restera de leur travail."
+    },
+    {
+     "texte": "Si tu ne sais pas dans quel livre tu es, ne laisse pas passer la journée. Parle à Jésus maintenant. Il n'est pas encore sur le trône du juge. Il a encore les mains tendues."
+    }
+   ],
+   "image": "/assets/symboles/porte-ouverte.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Trouvé à mon poste",
+   "references": [
+    "2 Thessaloniciens 3:11-12"
+   ],
+   "blocs": [
+    {
+     "texte": "À Thessalonique, certains avaient tiré une drôle de conclusion. Puisque Jésus revient, pourquoi travailler ? Ils ne faisaient plus rien, et ils mangeaient chez les autres."
+    },
+    {
+     "texte": "Paul est net."
+    },
+    {
+     "verset": "2 Th 3:11-12"
+    },
+    {
+     "texte": "Attendre Jésus ne veut pas dire regarder par la fenêtre. Dans une histoire de Jésus, le maître part en voyage et confie de l'argent à ses serviteurs : « Faites-les valoir jusqu'à ce que je revienne » (Luc 19:13). C'est cela, attendre. Prendre soin de ce qu'il a laissé."
+    },
+    {
+     "texte": "Voilà pourquoi j'aime la réponse de Davenport. Il n'a pas dit : « Ce n'est rien. » Il n'a pas dit : « C'est la fin, courez ! » Il a demandé de la lumière pour continuer son travail."
+    },
+    {
+     "texte": "Quel est ton poste ? Un étal au marché. Une classe de cinquante élèves. Un enfant malade que tu laves trois fois par jour. Des examens. Un malade qui n'a que toi. Ce n'est pas en dessous de la grande espérance. C'est là que l'on t'attend."
+    },
+    {
+     "texte": "Et si l'obscurité tombe, celle des nouvelles, de la guerre, des factures ou de la peur, ne ferme pas la maison. Apporte une chandelle. Un psaume lu à voix haute. Un repas préparé quand même. Une promesse tenue."
+    },
+    {
+     "texte": "« Heureux ce serviteur, que son maître, à son arrivée, trouvera faisant ainsi ! » (Matthieu 24:46). Ainsi : en train de faire ce que l'on attendait de lui."
+    }
+   ],
+   "image": "/assets/famille-quotidien/travail-ordinateur.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Le premier matin",
+   "references": [
+    "Apocalypse 21:3-4"
+   ],
+   "blocs": [
+    {
+     "texte": "La dernière page de la Bible n'est pas une explosion. C'est une maison où Dieu vient habiter."
+    },
+    {
+     "verset": "Ap 21:3-4"
+    },
+    {
+     "texte": "Lis lentement. « Il essuiera toute larme. » Pour essuyer une larme, il faut être tout près. Il faut toucher un visage. Dieu ne fera pas une annonce générale. Il s'approchera du tien."
+    },
+    {
+     "texte": "Plus de deuil. Plus de cri. Pense à ce que tu entends la nuit, à l'hôpital, ou dans la cour d'à côté, et imagine que cela s'arrête. Pour toujours."
+    },
+    {
+     "texte": "C'est pour cela que l'espérance rend propre. « Quiconque a cette espérance en lui se purifie, comme lui-même est pur » (1 Jean 3:3). Quand on attend quelqu'un que l'on aime, on balaie. Personne n'a besoin de nous menacer."
+    },
+    {
+     "texte": "Qu'est-ce que tu voudrais avoir réglé, s'il venait ce soir ? Un pardon à demander. Une personne à qui tu n'as jamais parlé de lui. Une chose cachée au fond d'un tiroir. Ne réponds pas par la peur. Réponds par un geste, avant de dormir."
+    },
+    {
+     "texte": "Les premiers chrétiens avaient une petite prière pour cela, et c'est presque le dernier mot de la Bible : « Viens, Seigneur Jésus ! » (Apocalypse 22:20)."
+    },
+    {
+     "texte": "Dis-la, toi aussi. Puis, demain matin, allume ta lampe, et va faire ton travail."
+    }
+   ],
+   "image": "/assets/paysages/lever-soleil-collines.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Un cœur prêt",
+   "texte": "Seigneur Jésus, je veux être prêt pour ton retour. Montre-moi ce qui n'est pas en ordre dans ma vie, et purifie-moi."
+  },
+  {
+   "titre": "L'espérance dans le deuil",
+   "texte": "Console ceux qui pleurent un proche mort dans la foi, par l'espérance de la résurrection."
+  },
+  {
+   "titre": "Ceux qui ne sont pas prêts",
+   "texte": "Je te présente les membres de ma famille et mes amis qui ne te connaissent pas encore. Que leur nom soit écrit dans le livre de vie."
+  },
+  {
+   "titre": "La fidélité dans l'attente",
+   "texte": "Garde-moi des peurs et des spéculations. Donne-moi d'être un serviteur fidèle, occupé à ton œuvre jusqu'à ton retour."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Comment Jésus reviendra-t-il ?",
+   "choix": [
+    "En secret, dans un village",
+    "À la vue de tous",
+    "Dans un homme d'aujourd'hui"
+   ],
+   "reponse": 1,
+   "explication": "« Tout œil le verra » (Apocalypse 1:7).",
+   "section": "1"
+  },
+  {
+   "question": "Qui connaît le jour ?",
+   "choix": [
+    "Le Père seul",
+    "Certains prophètes",
+    "Ceux qui savent calculer"
+   ],
+   "reponse": 0,
+   "explication": "« Pour ce qui est du jour et de l'heure, personne ne le sait » (Matthieu 24:36).",
+   "section": "2"
+  },
+  {
+   "question": "Que dit Paul à ceux qui ont perdu un croyant ?",
+   "choix": [
+    "De ne pas pleurer",
+    "De tout oublier",
+    "De pleurer avec espérance : les morts en Christ se relèveront"
+   ],
+   "reponse": 2,
+   "explication": "« Consolez-vous donc les uns les autres par ces paroles » (1 Thessaloniciens 4:18).",
+   "section": "3"
+  },
+  {
+   "question": "Que fait un croyant qui attend Jésus ?",
+   "choix": [
+    "Il arrête de travailler",
+    "Il est fidèle à son poste",
+    "Il cherche une date"
+   ],
+   "reponse": 1,
+   "explication": "« Heureux ce serviteur, que son maître, à son arrivée, trouvera faisant ainsi ! » (Matthieu 24:46).",
+   "section": "5"
+  },
+  {
+   "question": "Comment la Bible décrit-elle le premier matin ?",
+   "choix": [
+    "Dieu essuie toute larme",
+    "Tout est noir",
+    "Chacun est seul"
+   ],
+   "reponse": 0,
+   "explication": "« Il essuiera toute larme de leurs yeux » (Apocalypse 21:4).",
+   "section": "6"
+  }
+ ],
+ "devoir": [
+  "Lis 1 Thessaloniciens 4:13 à 5:11.",
+  "Règle une chose que tu voudrais avoir réglée s'il venait ce soir.",
+  "Dis 1 Thessaloniciens 4:16-18 à une personne en deuil, doucement."
+ ],
+ "prieres_liees": [],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Le ciel était devenu noir en plein jour, et un homme a demandé des bougies pour continuer son travail. Il voulait que Dieu le trouve à sa place. Si Jésus revenait maintenant, où te trouverait-il ?",
+ "fin": "complet",
+ "examen": "Ta lampe est-elle allumée ? Joues-tu à deviner la date, au lieu d'être prêt chaque jour ? Demande à Dieu de rallumer ce qui s'est éteint."
 }

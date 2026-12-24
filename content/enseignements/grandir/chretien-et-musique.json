@@ -1,346 +1,349 @@
 {
-  "id": "enseignement-chretien-et-musique",
-  "titre": "Les harpes suspendues",
-  "serie": "Grandir",
-  "theme": "Sanctification",
-  "auteur": "Yeshaya",
-  "resume": "À Babylone, des prisonniers accrochent leurs harpes aux arbres et refusent de chanter. Que vaut un chant ? Et que chantes-tu sans y penser ?",
-  "decision": "Je choisis ce que je laisse chanter en moi.",
-  "image": "/assets/eglise/louange-assemblee.webp",
-  "verset_de_base": "Ép 5:19",
-  "lecture_minutes": 18,
-  "objectifs": [
-    "Comprendre la force d'un chant.",
-    "Écouter les paroles, et pas seulement l'air.",
-    "Discuter des musiques sans juger ni se laisser entraîner.",
-    "Chanter à Dieu, même un jour triste."
-  ],
-  "introduction": "Ils sont assis au bord de l'eau, à Babylone, très loin de chez eux. Leur ville a brûlé. Ils ont marché des semaines comme prisonniers.\n\nIls ont emporté leurs harpes. Mais personne ne joue. Ils les ont accrochées aux branches des saules.\n\nDes gardiens s'approchent. Ils veulent s'amuser un peu. Ils disent : « Chantez-nous quelques-uns des cantiques de Sion ! »\n\nUn chant composé pour Dieu, demandé comme on demande une danse au restaurant. Les prisonniers ne répondent pas. L'un d'eux écrira plus tard : « Comment chanterions-nous les cantiques de l'Éternel sur une terre étrangère ? »\n\nCes hommes savaient qu'un chant n'est pas un bruit de fond. Un chant appartient à quelqu'un.\n\nEt toi, que chantes-tu sans y penser, en lavant la vaisselle ? Dans cette leçon, nous n'allons pas faire une liste de chansons permises et défendues. Nous allons apprendre à écouter.",
-  "sections": [
+ "id": "enseignement-chretien-et-musique",
+ "titre": "Les harpes suspendues",
+ "serie": "Grandir",
+ "theme": "Sanctification",
+ "auteur": "Yeshaya",
+ "resume": "À Babylone, des prisonniers accrochent leurs harpes aux arbres et refusent de chanter. Que vaut un chant ? Et que chantes-tu sans y penser ?",
+ "decision": "Je choisis ce que je laisse chanter en moi.",
+ "image": "/assets/eglise/louange-assemblee.webp",
+ "verset_de_base": "Ép 5:19",
+ "lecture_minutes": 18,
+ "objectifs": [
+  "Comprendre la force d'un chant.",
+  "Écouter les paroles, et pas seulement l'air.",
+  "Discuter des musiques sans juger ni se laisser entraîner.",
+  "Chanter à Dieu, même un jour triste."
+ ],
+ "introduction": "Ils sont assis au bord de l'eau, à Babylone, très loin de chez eux. Leur ville a brûlé. Ils ont marché des semaines comme prisonniers.\n\nIls ont emporté leurs harpes. Mais personne ne joue. Ils les ont accrochées aux branches des saules.\n\nDes gardiens s'approchent. Ils veulent s'amuser un peu. Ils disent : « Chantez-nous quelques-uns des cantiques de Sion ! »\n\nUn chant composé pour Dieu, demandé comme on demande une danse au restaurant. Les prisonniers ne répondent pas. L'un d'eux écrira plus tard : « Comment chanterions-nous les cantiques de l'Éternel sur une terre étrangère ? »\n\nCes hommes savaient qu'un chant n'est pas un bruit de fond. Un chant appartient à quelqu'un.\n\nEt toi, que chantes-tu sans y penser, en lavant la vaisselle ? Dans cette leçon, nous n'allons pas faire une liste de chansons permises et défendues. Nous allons apprendre à écouter.",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "Une harpe dans la chambre du roi",
+   "references": [
+    "1 Samuel 16:23"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "Une harpe dans la chambre du roi",
-      "references": [
-        "1 Samuel 16:23"
-      ],
-      "blocs": [
-        {
-          "texte": "Le roi Saül va mal. Il a peur, il étouffe. Ses serviteurs font venir un jeune berger qui joue bien."
-        },
-        {
-          "verset": "1 S 16:23"
-        },
-        {
-          "texte": "« Saül respirait alors plus à l'aise. » Quelques cordes, une main qui sait jouer, et la poitrine d'un roi se desserre."
-        },
-        {
-          "texte": "Tu connais cela. Une berceuse endort un enfant qui pleure. Un chant à un enterrement ouvre enfin les larmes. Trois notes suffisent, et te voilà revenu à l'école, avec tes amis d'autrefois."
-        },
-        {
-          "texte": "La musique entre sans frapper. Une phrase que tu lis, tu peux la discuter. Une phrase que tu chantes, tu la répètes vingt fois, et tu la connais par cœur sans l'avoir décidé. C'est une très grande force. On peut s'en servir pour consoler, pour vendre, pour faire marcher une armée."
-        },
-        {
-          "texte": "Si tu es très triste depuis longtemps, écoute des chants, oui. Et parle aussi à un proche et à un soignant. Saül avait besoin d'autre chose encore que d'une harpe."
-        }
-      ],
-      "image": "/assets/objets-quotidien/casque.webp"
+     "texte": "Le roi Saül va mal. Il a peur, il étouffe. Ses serviteurs font venir un jeune berger qui joue bien."
     },
     {
-      "numero": "2",
-      "titre": "Le premier qui joua",
-      "references": [
-        "Genèse 4:21"
-      ],
-      "blocs": [
-        {
-          "texte": "Qui a inventé les instruments ?"
-        },
-        {
-          "verset": "Gn 4:21"
-        },
-        {
-          "texte": "Jubal est un descendant de Caïn. La Bible ne dit pas que sa harpe est mauvaise. Elle le nomme, simplement, comme on nomme un artisan. Plus tard, David organisera deux cent quatre-vingt-huit musiciens pour le service de Dieu (1 Chroniques 25:7). Les mêmes cordes, dans d'autres mains."
-        },
-        {
-          "texte": "Tu as peut-être entendu dire que Satan était le chef de musique du ciel. Beaucoup de prédicateurs le disent, à partir d'Ézéchiel 28. Mais ce texte parle du roi de Tyr, et les chrétiens ne sont pas d'accord sur son sens. La Bible ne raconte clairement nulle part que Satan dirigeait la louange. Alors nous ne bâtirons pas là-dessus."
-        },
-        {
-          "texte": "Voici ce qui est sûr. Dieu aime la joie. Le prophète Sophonie écrit même, au sujet de Dieu et de son peuple : « Il aura pour toi des transports d'allégresse » (Sophonie 3:17). La joie qui déborde vient de lui."
-        },
-        {
-          "texte": "Aucun instrument n'est donc sale par lui-même. Ni le tambour de ton village, ni la guitare, ni le balafon. La question est ailleurs : pour qui joue-t-on, et que fait-on dire à la musique ?"
-        }
-      ],
-      "image": "/assets/eglise/batteur.webp"
+     "verset": "1 S 16:23"
     },
     {
-      "numero": "3",
-      "titre": "La nuit où l'on chanta des deux côtés",
-      "references": [
-        "Psaumes 40:4"
-      ],
-      "blocs": [
-        {
-          "texte": "Nuit de Noël 1914, en Belgique et dans le nord de la France. Les soldats allemands et britanniques se tirent dessus depuis des mois. Ils vivent dans des tranchées, de longs fossés pleins de boue. Entre les deux, une bande de terre où l'on meurt."
-        },
-        {
-          "texte": "Ce soir-là, en plusieurs endroits, les Allemands se mettent à chanter « Douce nuit ». En face, on écoute. Puis on répond, dans l'autre langue, avec le même air."
-        },
-        {
-          "texte": "Des hommes sortent des tranchées, les mains vides. Ils se serrent la main. Ils enterrent leurs morts ensemble. Un soldat, Albert Moren, en parlera encore bien des années plus tard, comme d'un des plus beaux moments de sa vie."
-        },
-        {
-          "texte": "Je ne veux pas embellir l'histoire. La trêve n'a pas eu lieu partout, et la guerre a repris. Elle a duré encore quatre ans. Un chant n'a pas arrêté la guerre."
-        },
-        {
-          "texte": "Mais pendant une nuit, un chant sur la naissance de Jésus a fait ce qu'aucun général n'avait fait."
-        },
-        {
-          "verset": "Ps 40:4"
-        },
-        {
-          "texte": "« Beaucoup l'ont vu. » Un chant se voit. Il change le visage de celui qui chante, et le voisin le remarque."
-        }
-      ],
-      "image": "/assets/paysages/coucher-soleil-montagnes.webp"
+     "texte": "« Saül respirait alors plus à l'aise. » Quelques cordes, une main qui sait jouer, et la poitrine d'un roi se desserre."
     },
     {
-      "numero": "4",
-      "titre": "Le bruit au pied de la montagne",
-      "references": [
-        "Exode 32:18",
-        "Philippiens 4:8"
-      ],
-      "blocs": [
-        {
-          "texte": "Moïse redescend du Sinaï. Il porte les deux tables. Josué, qui l'accompagne, entend un grand bruit, et il croit que l'on se bat."
-        },
-        {
-          "verset": "Ex 32:18"
-        },
-        {
-          "texte": "« La voix de gens qui chantent. » Le peuple danse autour d'un veau d'or. Et sais-tu le plus troublant ? Aaron avait annoncé : « Demain, il y aura fête en l'honneur de l'Éternel ! » (Exode 32:5). Ils avaient gardé le nom de Dieu sur l'affiche."
-        },
-        {
-          "texte": "Une musique peut donc être belle, forte, entraînante, porter le nom de Dieu, et conduire vers un veau."
-        },
-        {
-          "texte": "Voilà pourquoi il faut écouter les paroles. Pose-toi quatre questions sur la chanson que tu aimes en ce moment. Que dit-elle vraiment ? Traduis-la, si elle est dans une autre langue. Que me donne-t-elle envie de faire ? Est-ce que je la chanterais devant mon enfant ? Et après trois écoutes, suis-je plus près de Dieu, ou plus loin ?"
-        },
-        {
-          "verset": "Ph 4:8"
-        },
-        {
-          "texte": "Certaines chansons se moquent des femmes, célèbrent l'argent sale, l'ivresse, la vengeance, l'adultère. Tu ne les chanterais jamais avec tes propres mots. Alors ne les laisse pas les mettre dans ta bouche."
-        }
-      ],
-      "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
+     "texte": "Tu connais cela. Une berceuse endort un enfant qui pleure. Un chant à un enterrement ouvre enfin les larmes. Trois notes suffisent, et te voilà revenu à l'école, avec tes amis d'autrefois."
     },
     {
-      "numero": "5",
-      "titre": "Et une chanson d'amour ?",
-      "references": [
-        "1 Corinthiens 6:12"
-      ],
-      "blocs": [
-        {
-          "texte": "Un chrétien peut-il écouter une musique qui ne parle pas de Dieu ? Sur ce point, les Églises ne disent pas toutes la même chose. Certaines demandent d'arrêter complètement. D'autres laissent chacun juger devant Dieu."
-        },
-        {
-          "texte": "Regarde ce que la Bible contient. Le Cantique des cantiques est un livre entier de chants d'amour entre un homme et une femme. Israël chantait en creusant un puits (Nombres 21:17). On chantait aux noces, et à la moisson. Une chanson peut dire la beauté d'une épouse, la peine d'un exilé, l'humour d'un village."
-        },
-        {
-          "verset": "1 Co 6:12"
-        },
-        {
-          "texte": "Paul donne ici deux tests. Est-ce utile ? Et surtout : est-ce que cela me tient ? Si je ne peux pas passer une journée sans cette musique, si elle me ramène chaque fois à un ancien péché ou à une ancienne relation, je connais la réponse."
-        },
-        {
-          "texte": "Il y a des chansons innocentes pour ton ami, et dangereuses pour toi, à cause d'un souvenir. Ne lui impose pas ta règle. Et ne te laisse pas entraîner par sa liberté."
-        },
-        {
-          "texte": "Pour les parents : ne criez pas à travers la porte. Asseyez-vous, demandez à votre enfant de vous faire écouter ce qu'il aime, et parlez des paroles ensemble. Vous apprendrez beaucoup, et lui aussi."
-        }
-      ],
-      "image": "/assets/photos/jouer-pere-fille.webp"
+     "texte": "La musique entre sans frapper. Une phrase que tu lis, tu peux la discuter. Une phrase que tu chantes, tu la répètes vingt fois, et tu la connais par cœur sans l'avoir décidé. C'est une très grande force. On peut s'en servir pour consoler, pour vendre, pour faire marcher une armée."
     },
     {
-      "numero": "6",
-      "titre": "Éloigne de moi ce bruit",
-      "references": [
-        "Amos 5:23-24"
-      ],
-      "blocs": [
-        {
-          "texte": "Voici peut-être la parole la plus dure de la Bible sur la musique. Et elle ne vise pas les bars. Elle vise la chorale."
-        },
-        {
-          "verset": "Am 5:23-24"
-        },
-        {
-          "texte": "« Je n'écoute pas. » Au temps d'Amos, les chants étaient beaux et les fêtes bien pleines. Mais au tribunal, on vendait le pauvre pour une paire de souliers (Amos 2:6). Et Dieu se bouchait les oreilles."
-        },
-        {
-          "texte": "Le chant du dimanche se prépare le mardi, au marché, au bureau, à la cuisine."
-        },
-        {
-          "texte": "Musicien, chantre, voici trois questions pour toi. Est-ce que je paie celui que j'emploie ? Est-ce que je chante encore quand il n'y a pas de micro ? Est-ce que je supporte que l'on donne le solo à une autre ?"
-        },
-        {
-          "texte": "Saül a perdu la paix à cause d'une chanson. Les femmes chantaient pour lui « ses mille », et pour David « ses dix mille ». Le refrain était joyeux. Lui n'a entendu que le nombre. « Et Saül regarda David d'un mauvais œil, à partir de ce jour » (1 Samuel 18:9). Une chorale peut mourir de cela."
-        }
-      ],
-      "image": "/assets/eglise/chorale.webp"
-    },
-    {
-      "numero": "7",
-      "titre": "Le chant avant la croix",
-      "references": [
-        "Matthieu 26:30"
-      ],
-      "blocs": [
-        {
-          "texte": "Jésus chantait."
-        },
-        {
-          "texte": "On y pense rarement. C'est pourtant écrit, en une seule petite ligne, entre le dernier repas et le jardin de Gethsémané."
-        },
-        {
-          "verset": "Mt 26:30"
-        },
-        {
-          "texte": "Il sait que Judas est déjà parti. Il sait ce qui l'attend cette nuit. Et il chante avec ses amis. À la Pâque, les Juifs avaient l'habitude de chanter les psaumes 113 à 118. On pense donc qu'il a chanté ceux-là. Dans le dernier, il y a cette phrase : « C'est ici la journée que l'Éternel a faite : qu'elle soit pour nous un sujet d'allégresse et de joie ! » (Psaume 118:24)."
-        },
-        {
-          "texte": "À Babylone, ils n'arrivaient plus à chanter. Je les comprends. Il y a des jours où la harpe reste dans l'arbre, et Dieu a même gardé leur silence dans sa Bible. Il n'est pas fâché contre celui qui pleure."
-        },
-        {
-          "texte": "Mais Jésus est venu sur la terre étrangère. Il y a chanté notre chant, la nuit la plus noire. Depuis, on peut décrocher la harpe. On ne chante pas parce que tout va bien. On chante parce qu'il est venu jusque-là."
-        },
-        {
-          "texte": "Paul et Silas l'ont fait en prison. Des croyants le font à l'hôpital. Si ta voix se casse au deuxième mot, chante le premier."
-        }
-      ],
-      "image": "/assets/lieux-bibliques/oliveraie.webp"
-    },
-    {
-      "numero": "8",
-      "titre": "Décroche ta harpe",
-      "references": [
-        "Colossiens 3:16"
-      ],
-      "blocs": [
-        {
-          "verset": "Col 3:16"
-        },
-        {
-          "texte": "D'abord la parole de Christ, et ensuite les chants. Un bon cantique est une parole de Dieu qui a trouvé un air."
-        },
-        {
-          "texte": "Louer, c'est dire à Dieu merci pour ce qu'il a fait. Adorer, c'est lui dire qui il est, même quand on ne demande rien. Au ciel, on ne s'arrête pas : « Saint, saint, saint est le Seigneur Dieu, le Tout-Puissant » (Apocalypse 4:8)."
-        },
-        {
-          "texte": "Voici un exercice de sept jours. Il est simple, et il change beaucoup de choses."
-        },
-        {
-          "texte": "Le premier jour, note tout ce que tu écoutes, sans rien changer. Le deuxième, lis les paroles de tes cinq chansons préférées. Le troisième, supprime celle que tu sais devoir supprimer. Le quatrième, choisis un chant pour ton réveil. Le cinquième, chante un psaume, sur l'air que tu veux, même si tu chantes mal. Le sixième, passe une heure sans aucun son. Tu verras ce qui remonte. Le septième, chante avec quelqu'un."
-        },
-        {
-          "texte": "Tu n'as pas une belle voix ? Paul écrit : « chantant et célébrant de tout votre cœur les louanges du Seigneur » (Éphésiens 5:19). De tout votre cœur. Il ne dit rien de la gorge."
-        }
-      ],
-      "image": "/assets/eglise/louange-guitare.webp"
+     "texte": "Si tu es très triste depuis longtemps, écoute des chants, oui. Et parle aussi à un proche et à un soignant. Saül avait besoin d'autre chose encore que d'une harpe."
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/objets-quotidien/casque.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Le premier qui joua",
+   "references": [
+    "Genèse 4:21"
+   ],
+   "blocs": [
     {
-      "titre": "Ce que je laisse entrer",
-      "texte": "Demandons à Dieu de nous montrer les chants qui nous éloignent de lui, et le courage de les laisser. (Philippiens 4:8)"
+     "texte": "Qui a inventé les instruments ?"
     },
     {
-      "titre": "Un cœur d'adorateur",
-      "texte": "Prions afin que Dieu fasse de nous des adorateurs en esprit et en vérité. (Jean 4:24)"
+     "verset": "Gn 4:21"
     },
     {
-      "titre": "Les jeunes",
-      "texte": "Intercédons pour les jeunes de nos familles, afin qu'ils apprennent à écouter les paroles et à choisir ce qui est bon. (Philippiens 4:8)"
+     "texte": "Jubal est un descendant de Caïn. La Bible ne dit pas que sa harpe est mauvaise. Elle le nomme, simplement, comme on nomme un artisan. Plus tard, David organisera deux cent quatre-vingt-huit musiciens pour le service de Dieu (1 Chroniques 25:7). Les mêmes cordes, dans d'autres mains."
     },
     {
-      "titre": "Les chantres",
-      "texte": "Prions pour les musiciens et les chantres de nos églises, afin que leur musique soit inspirée par le Saint-Esprit et non par l'argent ou la gloire. (1 Chroniques 25:1)"
+     "texte": "Tu as peut-être entendu dire que Satan était le chef de musique du ciel. Beaucoup de prédicateurs le disent, à partir d'Ézéchiel 28. Mais ce texte parle du roi de Tyr, et les chrétiens ne sont pas d'accord sur son sens. La Bible ne raconte clairement nulle part que Satan dirigeait la louange. Alors nous ne bâtirons pas là-dessus."
     },
     {
-      "titre": "Un cantique nouveau",
-      "texte": "Demandons à Dieu de mettre dans notre bouche un cantique nouveau, une louange à notre Dieu. (Psaume 40:4)"
+     "texte": "Voici ce qui est sûr. Dieu aime la joie. Le prophète Sophonie écrit même, au sujet de Dieu et de son peuple : « Il aura pour toi des transports d'allégresse » (Sophonie 3:17). La joie qui déborde vient de lui."
+    },
+    {
+     "texte": "Aucun instrument n'est donc sale par lui-même. Ni le tambour de ton village, ni la guitare, ni le balafon. La question est ailleurs : pour qui joue-t-on, et que fait-on dire à la musique ?"
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/eglise/batteur.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "La nuit où l'on chanta des deux côtés",
+   "references": [
+    "Psaumes 40:4"
+   ],
+   "blocs": [
     {
-      "question": "Que peut faire la musique, d'après l'histoire de Saül ?",
-      "choix": [
-        "Remplacer la prière",
-        "Soulager un cœur qui souffre",
-        "Rien du tout"
-      ],
-      "reponse": 1,
-      "explication": "« Saül respirait alors plus à l'aise » (1 Samuel 16:23).",
-      "section": "1"
+     "texte": "Nuit de Noël 1914, en Belgique et dans le nord de la France. Les soldats allemands et britanniques se tirent dessus depuis des mois. Ils vivent dans des tranchées, de longs fossés pleins de boue. Entre les deux, une bande de terre où l'on meurt."
     },
     {
-      "question": "La Bible dit-elle clairement que Satan dirigeait la musique du ciel ?",
-      "choix": [
-        "Non, et l'on ne bâtit pas là-dessus",
-        "Oui, dans l'évangile de Jean",
-        "Oui, dans les Actes"
-      ],
-      "reponse": 0,
-      "explication": "Le texte d'Ézéchiel 28 parle du roi de Tyr, et les chrétiens en discutent.",
-      "section": "2"
+     "texte": "Ce soir-là, en plusieurs endroits, les Allemands se mettent à chanter « Douce nuit ». En face, on écoute. Puis on répond, dans l'autre langue, avec le même air."
     },
     {
-      "question": "Que montre la fête autour du veau d'or ?",
-      "choix": [
-        "Que danser est toujours mal",
-        "Que Moïse n'aimait pas la musique",
-        "Qu'un chant peut porter le nom de Dieu et conduire loin de lui"
-      ],
-      "reponse": 2,
-      "explication": "Aaron avait annoncé une fête « en l'honneur de l'Éternel » (Exode 32:5).",
-      "section": "4"
+     "texte": "Des hommes sortent des tranchées, les mains vides. Ils se serrent la main. Ils enterrent leurs morts ensemble. Un soldat, Albert Moren, en parlera encore bien des années plus tard, comme d'un des plus beaux moments de sa vie."
     },
     {
-      "question": "Pourquoi Dieu refuse-t-il les chants au temps d'Amos ?",
-      "choix": [
-        "Parce qu'ils chantaient faux",
-        "Parce qu'ils écrasaient les pauvres",
-        "Parce qu'ils avaient des instruments"
-      ],
-      "reponse": 1,
-      "explication": "« Que la droiture soit comme un courant d'eau » (Amos 5:24).",
-      "section": "6"
+     "texte": "Je ne veux pas embellir l'histoire. La trêve n'a pas eu lieu partout, et la guerre a repris. Elle a duré encore quatre ans. Un chant n'a pas arrêté la guerre."
     },
     {
-      "question": "Quand Jésus a-t-il chanté avec ses disciples ?",
-      "choix": [
-        "Après la résurrection",
-        "Le jour de son baptême",
-        "Juste avant d'aller au jardin de Gethsémané"
-      ],
-      "reponse": 2,
-      "explication": "« Après avoir chanté les cantiques » (Matthieu 26:30).",
-      "section": "7"
+     "texte": "Mais pendant une nuit, un chant sur la naissance de Jésus a fait ce qu'aucun général n'avait fait."
+    },
+    {
+     "verset": "Ps 40:4"
+    },
+    {
+     "texte": "« Beaucoup l'ont vu. » Un chant se voit. Il change le visage de celui qui chante, et le voisin le remarque."
     }
-  ],
-  "devoir": [
-    "Lis le Psaume 137, puis Amos 5:21-24.",
-    "Fais les sept jours de la dernière partie, un geste par jour.",
-    "Apprends un chant à quelqu'un de ta maison."
-  ],
-  "prieres_liees": [
-    "theme:priere-saintete",
-    "theme:priere-garder-son-coeur"
-  ],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/paysages/coucher-soleil-montagnes.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Le bruit au pied de la montagne",
+   "references": [
+    "Exode 32:18",
+    "Philippiens 4:8"
+   ],
+   "blocs": [
+    {
+     "texte": "Moïse redescend du Sinaï. Il porte les deux tables. Josué, qui l'accompagne, entend un grand bruit, et il croit que l'on se bat."
+    },
+    {
+     "verset": "Ex 32:18"
+    },
+    {
+     "texte": "« La voix de gens qui chantent. » Le peuple danse autour d'un veau d'or. Et sais-tu le plus troublant ? Aaron avait annoncé : « Demain, il y aura fête en l'honneur de l'Éternel ! » (Exode 32:5). Ils avaient gardé le nom de Dieu sur l'affiche."
+    },
+    {
+     "texte": "Une musique peut donc être belle, forte, entraînante, porter le nom de Dieu, et conduire vers un veau."
+    },
+    {
+     "texte": "Voilà pourquoi il faut écouter les paroles. Pose-toi quatre questions sur la chanson que tu aimes en ce moment. Que dit-elle vraiment ? Traduis-la, si elle est dans une autre langue. Que me donne-t-elle envie de faire ? Est-ce que je la chanterais devant mon enfant ? Et après trois écoutes, suis-je plus près de Dieu, ou plus loin ?"
+    },
+    {
+     "verset": "Ph 4:8"
+    },
+    {
+     "texte": "Certaines chansons se moquent des femmes, célèbrent l'argent sale, l'ivresse, la vengeance, l'adultère. Tu ne les chanterais jamais avec tes propres mots. Alors ne les laisse pas les mettre dans ta bouche."
+    }
+   ],
+   "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Et une chanson d'amour ?",
+   "references": [
+    "1 Corinthiens 6:12"
+   ],
+   "blocs": [
+    {
+     "texte": "Un chrétien peut-il écouter une musique qui ne parle pas de Dieu ? Sur ce point, les Églises ne disent pas toutes la même chose. Certaines demandent d'arrêter complètement. D'autres laissent chacun juger devant Dieu."
+    },
+    {
+     "texte": "Regarde ce que la Bible contient. Le Cantique des cantiques est un livre entier de chants d'amour entre un homme et une femme. Israël chantait en creusant un puits (Nombres 21:17). On chantait aux noces, et à la moisson. Une chanson peut dire la beauté d'une épouse, la peine d'un exilé, l'humour d'un village."
+    },
+    {
+     "verset": "1 Co 6:12"
+    },
+    {
+     "texte": "Paul donne ici deux tests. Est-ce utile ? Et surtout : est-ce que cela me tient ? Si je ne peux pas passer une journée sans cette musique, si elle me ramène chaque fois à un ancien péché ou à une ancienne relation, je connais la réponse."
+    },
+    {
+     "texte": "Il y a des chansons innocentes pour ton ami, et dangereuses pour toi, à cause d'un souvenir. Ne lui impose pas ta règle. Et ne te laisse pas entraîner par sa liberté."
+    },
+    {
+     "texte": "Pour les parents : ne criez pas à travers la porte. Asseyez-vous, demandez à votre enfant de vous faire écouter ce qu'il aime, et parlez des paroles ensemble. Vous apprendrez beaucoup, et lui aussi."
+    }
+   ],
+   "image": "/assets/photos/jouer-pere-fille.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Éloigne de moi ce bruit",
+   "references": [
+    "Amos 5:23-24"
+   ],
+   "blocs": [
+    {
+     "texte": "Voici peut-être la parole la plus dure de la Bible sur la musique. Et elle ne vise pas les bars. Elle vise la chorale."
+    },
+    {
+     "verset": "Am 5:23-24"
+    },
+    {
+     "texte": "« Je n'écoute pas. » Au temps d'Amos, les chants étaient beaux et les fêtes bien pleines. Mais au tribunal, on vendait le pauvre pour une paire de souliers (Amos 2:6). Et Dieu se bouchait les oreilles."
+    },
+    {
+     "texte": "Le chant du dimanche se prépare le mardi, au marché, au bureau, à la cuisine."
+    },
+    {
+     "texte": "Musicien, chantre, voici trois questions pour toi. Est-ce que je paie celui que j'emploie ? Est-ce que je chante encore quand il n'y a pas de micro ? Est-ce que je supporte que l'on donne le solo à une autre ?"
+    },
+    {
+     "texte": "Saül a perdu la paix à cause d'une chanson. Les femmes chantaient pour lui « ses mille », et pour David « ses dix mille ». Le refrain était joyeux. Lui n'a entendu que le nombre. « Et Saül regarda David d'un mauvais œil, à partir de ce jour » (1 Samuel 18:9). Une chorale peut mourir de cela."
+    }
+   ],
+   "image": "/assets/eglise/chorale.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Le chant avant la croix",
+   "references": [
+    "Matthieu 26:30"
+   ],
+   "blocs": [
+    {
+     "texte": "Jésus chantait."
+    },
+    {
+     "texte": "On y pense rarement. C'est pourtant écrit, en une seule petite ligne, entre le dernier repas et le jardin de Gethsémané."
+    },
+    {
+     "verset": "Mt 26:30"
+    },
+    {
+     "texte": "Il sait que Judas est déjà parti. Il sait ce qui l'attend cette nuit. Et il chante avec ses amis. À la Pâque, les Juifs avaient l'habitude de chanter les psaumes 113 à 118. On pense donc qu'il a chanté ceux-là. Dans le dernier, il y a cette phrase : « C'est ici la journée que l'Éternel a faite : qu'elle soit pour nous un sujet d'allégresse et de joie ! » (Psaume 118:24)."
+    },
+    {
+     "texte": "À Babylone, ils n'arrivaient plus à chanter. Je les comprends. Il y a des jours où la harpe reste dans l'arbre, et Dieu a même gardé leur silence dans sa Bible. Il n'est pas fâché contre celui qui pleure."
+    },
+    {
+     "texte": "Mais Jésus est venu sur la terre étrangère. Il y a chanté notre chant, la nuit la plus noire. Depuis, on peut décrocher la harpe. On ne chante pas parce que tout va bien. On chante parce qu'il est venu jusque-là."
+    },
+    {
+     "texte": "Paul et Silas l'ont fait en prison. Des croyants le font à l'hôpital. Si ta voix se casse au deuxième mot, chante le premier."
+    }
+   ],
+   "image": "/assets/lieux-bibliques/oliveraie.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "Décroche ta harpe",
+   "references": [
+    "Colossiens 3:16"
+   ],
+   "blocs": [
+    {
+     "verset": "Col 3:16"
+    },
+    {
+     "texte": "D'abord la parole de Christ, et ensuite les chants. Un bon cantique est une parole de Dieu qui a trouvé un air."
+    },
+    {
+     "texte": "Louer, c'est dire à Dieu merci pour ce qu'il a fait. Adorer, c'est lui dire qui il est, même quand on ne demande rien. Au ciel, on ne s'arrête pas : « Saint, saint, saint est le Seigneur Dieu, le Tout-Puissant » (Apocalypse 4:8)."
+    },
+    {
+     "texte": "Voici un exercice de sept jours. Il est simple, et il change beaucoup de choses."
+    },
+    {
+     "texte": "Le premier jour, note tout ce que tu écoutes, sans rien changer. Le deuxième, lis les paroles de tes cinq chansons préférées. Le troisième, supprime celle que tu sais devoir supprimer. Le quatrième, choisis un chant pour ton réveil. Le cinquième, chante un psaume, sur l'air que tu veux, même si tu chantes mal. Le sixième, passe une heure sans aucun son. Tu verras ce qui remonte. Le septième, chante avec quelqu'un."
+    },
+    {
+     "texte": "Tu n'as pas une belle voix ? Paul écrit : « chantant et célébrant de tout votre cœur les louanges du Seigneur » (Éphésiens 5:19). De tout votre cœur. Il ne dit rien de la gorge."
+    }
+   ],
+   "image": "/assets/eglise/louange-guitare.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Ce que je laisse entrer",
+   "texte": "Demandons à Dieu de nous montrer les chants qui nous éloignent de lui, et le courage de les laisser. (Philippiens 4:8)"
+  },
+  {
+   "titre": "Un cœur d'adorateur",
+   "texte": "Prions afin que Dieu fasse de nous des adorateurs en esprit et en vérité. (Jean 4:24)"
+  },
+  {
+   "titre": "Les jeunes",
+   "texte": "Intercédons pour les jeunes de nos familles, afin qu'ils apprennent à écouter les paroles et à choisir ce qui est bon. (Philippiens 4:8)"
+  },
+  {
+   "titre": "Les chantres",
+   "texte": "Prions pour les musiciens et les chantres de nos églises, afin que leur musique soit inspirée par le Saint-Esprit et non par l'argent ou la gloire. (1 Chroniques 25:1)"
+  },
+  {
+   "titre": "Un cantique nouveau",
+   "texte": "Demandons à Dieu de mettre dans notre bouche un cantique nouveau, une louange à notre Dieu. (Psaume 40:4)"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Que peut faire la musique, d'après l'histoire de Saül ?",
+   "choix": [
+    "Remplacer la prière",
+    "Soulager un cœur qui souffre",
+    "Rien du tout"
+   ],
+   "reponse": 1,
+   "explication": "« Saül respirait alors plus à l'aise » (1 Samuel 16:23).",
+   "section": "1"
+  },
+  {
+   "question": "La Bible dit-elle clairement que Satan dirigeait la musique du ciel ?",
+   "choix": [
+    "Non, et l'on ne bâtit pas là-dessus",
+    "Oui, dans l'évangile de Jean",
+    "Oui, dans les Actes"
+   ],
+   "reponse": 0,
+   "explication": "Le texte d'Ézéchiel 28 parle du roi de Tyr, et les chrétiens en discutent.",
+   "section": "2"
+  },
+  {
+   "question": "Que montre la fête autour du veau d'or ?",
+   "choix": [
+    "Que danser est toujours mal",
+    "Que Moïse n'aimait pas la musique",
+    "Qu'un chant peut porter le nom de Dieu et conduire loin de lui"
+   ],
+   "reponse": 2,
+   "explication": "Aaron avait annoncé une fête « en l'honneur de l'Éternel » (Exode 32:5).",
+   "section": "4"
+  },
+  {
+   "question": "Pourquoi Dieu refuse-t-il les chants au temps d'Amos ?",
+   "choix": [
+    "Parce qu'ils chantaient faux",
+    "Parce qu'ils écrasaient les pauvres",
+    "Parce qu'ils avaient des instruments"
+   ],
+   "reponse": 1,
+   "explication": "« Que la droiture soit comme un courant d'eau » (Amos 5:24).",
+   "section": "6"
+  },
+  {
+   "question": "Quand Jésus a-t-il chanté avec ses disciples ?",
+   "choix": [
+    "Après la résurrection",
+    "Le jour de son baptême",
+    "Juste avant d'aller au jardin de Gethsémané"
+   ],
+   "reponse": 2,
+   "explication": "« Après avoir chanté les cantiques » (Matthieu 26:30).",
+   "section": "7"
+  }
+ ],
+ "devoir": [
+  "Lis le Psaume 137, puis Amos 5:21-24.",
+  "Fais les sept jours de la dernière partie, un geste par jour.",
+  "Apprends un chant à quelqu'un de ta maison."
+ ],
+ "prieres_liees": [
+  "theme:priere-saintete",
+  "theme:priere-garder-son-coeur"
+ ],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Loin de chez eux, les exilés avaient suspendu leurs harpes aux arbres. On ne peut pas chanter de tout son cœur quand on est loin de la maison. Es-tu rentré à la maison, chez le Père ?",
+ "fin": "court",
+ "examen": "Qu'est-ce que tu laisses chanter dans ta tête toute la journée ? Où cela conduit-il ton cœur ? Choisis avec Dieu ce que tu vas éteindre."
 }

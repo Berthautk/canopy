@@ -15,7 +15,7 @@ export const SECTIONS = {
   disciple: 'Mes outils de disciple', equilibre: 'Mon équilibre', fidelite: 'Ma fidélité', orizon: 'Vaincre en 90 jours',
   temoignages: 'Témoignages', annonces: 'Annonces', nouveautes: 'Nouveautés', plus: 'Mon espace', parametres: 'Réglages',
   telechargements: 'Installer l\'application', confidentialite: 'Confidentialité', 'a-propos': 'À propos de Yeshaya',
-  sauvegarde: 'Ma sauvegarde', ecrire: 'Nous écrire', admin: 'Espace administrateur', montrer: 'Un verset en grand',
+  sauvegarde: 'Ma sauvegarde', ecrire: 'Nous écrire', 'recevoir-jesus': 'Recevoir Jésus', admin: 'Espace administrateur', montrer: 'Un verset en grand',
 };
 
 export const JEUX = {

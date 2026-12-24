@@ -1,380 +1,383 @@
 {
-  "id": "enseignement-attrister-l-esprit",
-  "titre": "La gloire sur le seuil",
-  "serie": "Grandir",
-  "theme": "Sanctification",
-  "auteur": "Yeshaya",
-  "resume": "Dans une vision, un prophète voit la lumière de Dieu quitter le temple, lentement, en s'arrêtant à chaque porte. Et si quelqu'un attendait que tu te retournes ?",
-  "decision": "Quand l'Esprit me montre un pas à faire, je le fais le jour même.",
-  "image": "/assets/symboles/colombe-dans-le-ciel.webp",
-  "verset_de_base": "Ép 4:30",
-  "lecture_minutes": 21,
-  "objectifs": [
-    "Connaître le Saint-Esprit comme une personne.",
-    "Reconnaître sa voix, et la vérifier.",
-    "Voir ce qui lui fait de la peine.",
-    "Revenir, sans peur, à la joie de sa présence."
-  ],
-  "introduction": "Le prophète Ézéchiel est loin de chez lui, prisonnier à Babylone. Un jour, Dieu lui montre en vision le temple de Jérusalem.\n\nIl voit une lumière. La Bible l'appelle « la gloire de l'Éternel ». C'est le signe que Dieu est là, au milieu de son peuple.\n\nEt cette lumière bouge. Elle quitte sa place. Elle avance vers la porte, et elle s'arrête sur le seuil.\n\nLe seuil, c'est la pierre à l'entrée de la maison. On s'y arrête quand on part sans en avoir envie. On se retourne. On regarde une dernière fois la pièce.\n\nPendant ce temps, dans la ville, des gens disent que Dieu est déjà parti. Ils ne savent pas qu'il est encore là, à quelques pas.\n\nCette leçon s'adresse au croyant qui a de l'expérience. Tu sais prier devant les autres. Tu connais les chants. Mais depuis quelque temps, il y a comme un silence. Et si quelqu'un, sur le seuil, attendait que tu te retournes ?",
-  "sections": [
+ "id": "enseignement-attrister-l-esprit",
+ "titre": "La gloire sur le seuil",
+ "serie": "Grandir",
+ "theme": "Sanctification",
+ "auteur": "Yeshaya",
+ "resume": "Dans une vision, un prophète voit la lumière de Dieu quitter le temple, lentement, en s'arrêtant à chaque porte. Et si quelqu'un attendait que tu te retournes ?",
+ "decision": "Quand l'Esprit me montre un pas à faire, je le fais le jour même.",
+ "image": "/assets/symboles/colombe-dans-le-ciel.webp",
+ "verset_de_base": "Ép 4:30",
+ "lecture_minutes": 21,
+ "objectifs": [
+  "Connaître le Saint-Esprit comme une personne.",
+  "Reconnaître sa voix, et la vérifier.",
+  "Voir ce qui lui fait de la peine.",
+  "Revenir, sans peur, à la joie de sa présence."
+ ],
+ "introduction": "Le prophète Ézéchiel est loin de chez lui, prisonnier à Babylone. Un jour, Dieu lui montre en vision le temple de Jérusalem.\n\nIl voit une lumière. La Bible l'appelle « la gloire de l'Éternel ». C'est le signe que Dieu est là, au milieu de son peuple.\n\nEt cette lumière bouge. Elle quitte sa place. Elle avance vers la porte, et elle s'arrête sur le seuil.\n\nLe seuil, c'est la pierre à l'entrée de la maison. On s'y arrête quand on part sans en avoir envie. On se retourne. On regarde une dernière fois la pièce.\n\nPendant ce temps, dans la ville, des gens disent que Dieu est déjà parti. Ils ne savent pas qu'il est encore là, à quelques pas.\n\nCette leçon s'adresse au croyant qui a de l'expérience. Tu sais prier devant les autres. Tu connais les chants. Mais depuis quelque temps, il y a comme un silence. Et si quelqu'un, sur le seuil, attendait que tu te retournes ?",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "On n'attriste pas une chose",
+   "references": [
+    "Éphésiens 4:30"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "On n'attriste pas une chose",
-      "references": [
-        "Éphésiens 4:30"
-      ],
-      "blocs": [
-        {
-          "verset": "Ép 4:30"
-        },
-        {
-          "texte": "Tu peux casser une chaise. Tu ne peux pas la rendre triste. On n'attriste que quelqu'un qui nous aime."
-        },
-        {
-          "texte": "Le Saint-Esprit n'est pas une force, comme le courant dans un fil. Il parle, il enseigne, il console, il conduit. Jésus dit de lui : « il demeure avec vous, et il sera en vous » (Jean 14:17). C'est une personne, et c'est Dieu."
-        },
-        {
-          "texte": "Regarde aussi la deuxième moitié du verset, que l'on oublie. « Par lequel vous avez été scellés pour le jour de la rédemption. » Un sceau marque une chose qui a un propriétaire. Paul ne dit pas : attention, il va te rejeter ! Il dit : tu es à lui, alors ne lui fais pas de peine."
-        },
-        {
-          "texte": "C'est toute la différence entre un employé qui a peur d'être renvoyé et un enfant qui a blessé sa mère. L'employé cache la faute. L'enfant revient se jeter dans ses bras."
-        },
-        {
-          "texte": "Lis cette leçon comme un enfant."
-        }
-      ],
-      "image": "/assets/jesus/jesus-portrait-serein.webp"
+     "verset": "Ép 4:30"
     },
     {
-      "numero": "2",
-      "titre": "Des messages sur une table",
-      "references": [
-        "Hébreux 3:7-8"
-      ],
-      "blocs": [
-        {
-          "texte": "Le 14 avril 1912, un grand bateau neuf traverse l'océan de nuit. C'est le Titanic."
-        },
-        {
-          "texte": "Dans une petite cabine, un jeune opérateur radio, Jack Phillips, envoie sans arrêt les messages des passagers. Il a pris du retard. Vers neuf heures et demie du soir, un autre navire, le Mesaba, l'avertit : il y a devant vous beaucoup de glace, et de grands icebergs. Phillips répond qu'il a bien reçu. Et il se remet au travail. D'après les récits, ce message n'est jamais arrivé aux officiers qui conduisaient le bateau."
-        },
-        {
-          "texte": "Plus tard, un navire tout proche, le Californian, essaie encore. Phillips lui répond : tais-toi, je suis occupé ! L'opérateur de l'autre bateau éteint son poste, et il va dormir. Peu après, le Titanic heurte la glace."
-        },
-        {
-          "texte": "Phillips n'était pas un méchant homme. Il est resté à son poste jusqu'au bout, à appeler au secours, et il est mort cette nuit-là. Il était seulement trop occupé pour faire passer un avertissement."
-        },
-        {
-          "verset": "Hé 3:7-8"
-        },
-        {
-          "texte": "Il y a peut-être un message sur ta table, reçu il y a des semaines. Tu l'as bien reçu. Tu ne l'as pas transmis à tes mains ni à tes pieds."
-        }
-      ],
-      "image": "/assets/objets-quotidien/casque.webp"
+     "texte": "Tu peux casser une chaise. Tu ne peux pas la rendre triste. On n'attriste que quelqu'un qui nous aime."
     },
     {
-      "numero": "3",
-      "titre": "Comment il parle",
-      "references": [
-        "Psaumes 32:8-9"
-      ],
-      "blocs": [
-        {
-          "texte": "« Mais comment savoir que c'est lui ? » C'est une question honnête, et il faut y répondre avec prudence. Beaucoup de gens ont dit « Dieu m'a parlé » pour obtenir de l'argent, une femme ou une obéissance aveugle."
-        },
-        {
-          "texte": "Il parle d'abord par la Bible, qu'il a lui-même inspirée. Il ne te demandera jamais le contraire de ce qui est écrit. Il montre Jésus : « Il me glorifiera », dit le Seigneur (Jean 16:14). Une voix qui me rend grand et qui rend Jésus petit n'est pas la sienne."
-        },
-        {
-          "verset": "Ps 32:8-9"
-        },
-        {
-          "texte": "Dieu voudrait nous conduire du regard, comme une mère regarde son enfant dans une réunion, et l'enfant comprend. Le mulet, lui, ne comprend que la corde."
-        },
-        {
-          "texte": "Parfois, il ferme un chemin. Paul voulait annoncer l'Évangile en Asie, puis en Bithynie, et deux fois la porte ne s'est pas ouverte (Actes 16:6-7)."
-        },
-        {
-          "texte": "Et l'on vérifie. « Éprouvez les esprits » (1 Jean 4:1). Une grande décision se prend avec la Bible ouverte, du temps, et l'avis de deux ou trois croyants mûrs. Si quelqu'un te presse, et t'interdit d'en parler, prends garde : cela ne ressemble pas à l'Esprit de Dieu."
-        }
-      ],
-      "image": "/assets/priere/priere-et-bible.webp"
+     "texte": "Le Saint-Esprit n'est pas une force, comme le courant dans un fil. Il parle, il enseigne, il console, il conduit. Jésus dit de lui : « il demeure avec vous, et il sera en vous » (Jean 14:17). C'est une personne, et c'est Dieu."
     },
     {
-      "numero": "4",
-      "titre": "Ce qui lui fait de la peine",
-      "references": [
-        "Éphésiens 4:31-32"
-      ],
-      "blocs": [
-        {
-          "texte": "Qu'est-ce qui attriste l'Esprit ? On pense tout de suite à de grandes fautes. Ouvre la lettre de Paul, et lis ce qui entoure le verset."
-        },
-        {
-          "verset": "Ép 4:31-32"
-        },
-        {
-          "texte": "Il parle de la bouche. De la colère qui dort avec nous. Des cris dans la maison. De la calomnie, c'est-à-dire des choses fausses que l'on raconte sur quelqu'un. Il parle de pardon."
-        },
-        {
-          "texte": "Autrement dit, je peux avoir chanté deux heures le dimanche, et avoir attristé l'Esprit dans la voiture, au retour."
-        },
-        {
-          "texte": "Il y a aussi le mensonge qui se donne un air saint. Ananias vend un champ, il garde une partie de l'argent, et il fait croire qu'il a tout donné. Pierre lui demande pourquoi il a menti « au Saint-Esprit » (Actes 5:3). Personne ne l'obligeait à tout donner. Il voulait seulement que l'on admire."
-        },
-        {
-          "texte": "Et il y a l'obéissance à moitié. Jésus demande : « Pourquoi m'appelez-vous Seigneur, Seigneur ! Et ne faites-vous pas ce que je dis ? » (Luc 6:46)."
-        },
-        {
-          "texte": "Pense à ta dernière dispute. As-tu déjà demandé pardon ? C'est peut-être là, le message sur la table."
-        }
-      ],
-      "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
+     "texte": "Regarde aussi la deuxième moitié du verset, que l'on oublie. « Par lequel vous avez été scellés pour le jour de la rédemption. » Un sceau marque une chose qui a un propriétaire. Paul ne dit pas : attention, il va te rejeter ! Il dit : tu es à lui, alors ne lui fais pas de peine."
     },
     {
-      "numero": "5",
-      "titre": "Un feu que l'on étouffe",
-      "references": [
-        "1 Thessaloniciens 5:19"
-      ],
-      "blocs": [
-        {
-          "verset": "1 Th 5:19"
-        },
-        {
-          "texte": "L'Esprit est comparé à un feu. Un feu ne meurt pas d'un coup. Il baisse."
-        },
-        {
-          "texte": "Un soir, tu n'as pas prié, tu étais fatigué. Ce n'est rien, bien sûr. Puis une semaine. Quelqu'un avait besoin de toi, et tu as senti qu'il fallait y aller. Tu n'y es pas allé. Tu as lu un verset qui te visait, et tu as pensé à ton voisin. Tu as eu une larme pendant un chant, et tu l'as essuyée vite."
-        },
-        {
-          "texte": "Personne n'a versé de seau d'eau. On a seulement cessé d'apporter du bois."
-        },
-        {
-          "texte": "Je veux te dire autre chose, et c'est important. Ne rien sentir ne prouve pas que Dieu est parti. Un corps malade, un deuil, une dépression, un bébé qui ne dort pas : tout cela éteint nos émotions, et ce n'est pas un péché. Élie, épuisé, voulait mourir. À ce moment-là, Dieu ne lui a fait aucun reproche. Il l'a laissé dormir, et il lui a donné à manger. Si la tristesse dure, va voir un soignant."
-        },
-        {
-          "texte": "Le feu qui baisse par fatigue a besoin de repos. Le feu qui baisse parce que je dis non a besoin d'un oui. Demande à Dieu lequel est le tien."
-        }
-      ],
-      "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
+     "texte": "C'est toute la différence entre un employé qui a peur d'être renvoyé et un enfant qui a blessé sa mère. L'employé cache la faute. L'enfant revient se jeter dans ses bras."
     },
     {
-      "numero": "6",
-      "titre": "La gloire sur le seuil",
-      "references": [
-        "Ézéchiel 10:4"
-      ],
-      "blocs": [
-        {
-          "texte": "Revenons à la vision d'Ézéchiel. Dieu lui fait visiter le temple, pièce par pièce. À l'entrée, une idole. Dans une chambre cachée, des anciens du peuple adorent des images dans le noir. Ils disent : « L'Éternel ne nous voit pas » (Ézéchiel 8:12)."
-        },
-        {
-          "texte": "Alors la lumière se met en route. Et le plus frappant, c'est qu'elle va lentement."
-        },
-        {
-          "verset": "Éz 10:4"
-        },
-        {
-          "texte": "Elle s'arrête sur le seuil. Puis elle va jusqu'à la porte de l'est, et elle s'arrête encore. Puis elle sort de la ville, et elle se pose « sur la montagne qui est à l'orient » (Ézéchiel 11:23). À chaque étape, une halte. Le texte n'explique pas pourquoi. Mais on dirait quelqu'un qui n'a pas envie de partir."
-        },
-        {
-          "texte": "Un chrétien peut-il perdre l'Esprit de cette façon ? Les Églises en discutent. Nous n'avons plus un temple de pierre, et Jésus a promis que l'Esprit demeurerait « éternellement » avec les siens (Jean 14:16). Je ne veux donc pas te faire peur. Mais je peux perdre la joie de sa présence, comme deux époux qui ne se parlent plus dans la même maison."
-        },
-        {
-          "texte": "Et voici ce qui serre le cœur. Ces anciens disaient déjà : « l'Éternel a abandonné le pays » (Ézéchiel 8:12). Or la lumière était encore dans la maison. Elle était là, tout près, et ils ne la voyaient plus."
-        }
-      ],
-      "image": "/assets/lieux-bibliques/temple.webp"
-    },
-    {
-      "numero": "7",
-      "titre": "Le vieil homme arrivé à l'heure",
-      "references": [
-        "Luc 2:27-28"
-      ],
-      "blocs": [
-        {
-          "texte": "Il y a une autre scène dans le temple, des siècles plus tard. Un couple pauvre entre avec un bébé. Rien ne dit aux passants qui est cet enfant."
-        },
-        {
-          "texte": "Un homme s'approche. Il s'appelle Siméon, et il attend ce jour depuis longtemps."
-        },
-        {
-          "verset": "Lc 2:27-28"
-        },
-        {
-          "texte": "« Poussé par l'Esprit. » Trois versets de suite parlent de l'Esprit à son sujet. Ce jour-là, il aurait pu dire : il fait chaud, j'irai demain. Il y est allé. Et il a tenu dans ses bras celui que tout Israël attendait."
-        },
-        {
-          "texte": "La gloire avait quitté le temple par la porte. Elle y revient dans les bras d'une jeune mère. Siméon la reconnaît, et une veuve très âgée, Anne, la reconnaît aussi."
-        },
-        {
-          "texte": "C'est la beauté de l'obéissance simple. Tu ne sais pas ce qu'il y a au bout. Tu sens qu'il faut appeler cette tante, passer chez ce voisin, demander pardon ce soir. Cela paraît petit. Vas-y. Au pire, tu auras été gentil. Au mieux, tu auras tenu un moment que Dieu préparait depuis longtemps."
-        },
-        {
-          "texte": "Peu de gens regrettent d'avoir rendu une visite. Beaucoup regrettent de l'avoir remise."
-        }
-      ],
-      "image": "/assets/jesus/jesus-regard-vers-le-ciel.webp"
-    },
-    {
-      "numero": "8",
-      "titre": "Quand obéir coûte",
-      "references": [
-        "Actes 20:22-23"
-      ],
-      "blocs": [
-        {
-          "texte": "Obéir à l'Esprit ne rend pas toujours la vie facile."
-        },
-        {
-          "verset": "Ac 20:22-23"
-        },
-        {
-          "texte": "Paul sait que des chaînes l'attendent. Ses amis aussi. À Césarée, ils pleurent et ils le supplient de ne pas partir. Remarque une chose délicate : ces amis aiment Dieu, eux aussi. Et ils finissent par dire : « Que la volonté du Seigneur se fasse ! » (Actes 21:14)."
-        },
-        {
-          "texte": "Parfois, ceux qui nous aiment le plus sont ceux qui nous retiennent. Écoute-les, car Dieu parle aussi par eux. Et puis réponds devant lui."
-        },
-        {
-          "texte": "Pour toi, cela ne sera sans doute pas la prison. Ce sera peut-être refuser une signature malhonnête et perdre un marché. Rompre avec quelqu'un de marié. Dire à ton Église que tu as un problème. Rester auprès d'un parent malade, quand une belle place s'offre ailleurs."
-        },
-        {
-          "texte": "Un mot de prudence. L'Esprit ne demande pas de te détruire. Il ne demande pas de supporter les coups en silence, ni d'arrêter un traitement, ni de vider le compte de la famille pour un homme qui crie dans un micro. Il conduit, et il ne casse pas."
-        },
-        {
-          "texte": "« Si nous vivons par l'Esprit, marchons aussi selon l'Esprit » (Galates 5:25). Marcher : un pas, puis un autre."
-        }
-      ],
-      "image": "/assets/paysages/rivage-du-lac.webp"
-    },
-    {
-      "numero": "9",
-      "titre": "La porte de l'est",
-      "references": [
-        "Ézéchiel 43:4-5",
-        "Psaumes 51:12-14"
-      ],
-      "blocs": [
-        {
-          "texte": "L'histoire d'Ézéchiel ne finit pas sur la montagne. Vingt-cinq ans après le début de son exil, Dieu lui montre un autre temple."
-        },
-        {
-          "verset": "Éz 43:4-5"
-        },
-        {
-          "texte": "Elle revient ! Et par la même porte, celle de l'est, par où elle était sortie. Dieu connaît le chemin du retour."
-        },
-        {
-          "texte": "Que fait celui qui veut revenir, lui aussi ? David a prié, un jour, après la pire année de sa vie."
-        },
-        {
-          "verset": "Ps 51:12-14"
-        },
-        {
-          "texte": "« Rends-moi la joie. » Il ne demande pas de nouvelles émotions. Il demande un cœur pur, et le reste vient après."
-        },
-        {
-          "texte": "Fais-le maintenant, simplement. Assieds-toi en silence, trois minutes. Demande : Saint-Esprit, qu'est-ce que je t'ai refusé ? Attends. S'il te vient une chose précise, et qui s'accorde avec la Bible, écris-la, et fais-la avant ce soir. S'il ne vient rien, ne te torture pas. Remercie-le d'être là, et va dormir."
-        },
-        {
-          "texte": "Jésus a promis que le Père donnera « le Saint-Esprit à ceux qui le lui demandent » (Luc 11:13). Tu n'as pas à le supplier de revenir de loin. Il est sur le seuil. Retourne-toi."
-        }
-      ],
-      "image": "/assets/symboles/porte-ouverte.webp"
+     "texte": "Lis cette leçon comme un enfant."
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/jesus/jesus-portrait-serein.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Des messages sur une table",
+   "references": [
+    "Hébreux 3:7-8"
+   ],
+   "blocs": [
     {
-      "titre": "Pardon pour l'Esprit attristé",
-      "texte": "Demandons pardon au Saint-Esprit pour nos paroles dures, notre amertume et nos désobéissances qui l'ont attristé. (Éphésiens 4:30-31)"
+     "texte": "Le 14 avril 1912, un grand bateau neuf traverse l'océan de nuit. C'est le Titanic."
     },
     {
-      "titre": "Rallumer le feu",
-      "texte": "Prions afin que le feu de l'Esprit soit ravivé en nous, et que nous ne l'éteignions plus par le péché ou la négligence. (1 Thessaloniciens 5:19)"
+     "texte": "Dans une petite cabine, un jeune opérateur radio, Jack Phillips, envoie sans arrêt les messages des passagers. Il a pris du retard. Vers neuf heures et demie du soir, un autre navire, le Mesaba, l'avertit : il y a devant vous beaucoup de glace, et de grands icebergs. Phillips répond qu'il a bien reçu. Et il se remet au travail. D'après les récits, ce message n'est jamais arrivé aux officiers qui conduisaient le bateau."
     },
     {
-      "titre": "Un cœur tendre",
-      "texte": "Implorons la grâce de Dieu afin que notre cœur ne s'endurcisse pas, mais qu'il reste sensible à sa voix aujourd'hui. (Hébreux 4:7)"
+     "texte": "Plus tard, un navire tout proche, le Californian, essaie encore. Phillips lui répond : tais-toi, je suis occupé ! L'opérateur de l'autre bateau éteint son poste, et il va dormir. Peu après, le Titanic heurte la glace."
     },
     {
-      "titre": "L'obéissance prompte",
-      "texte": "Demandons à Dieu la grâce d'obéir tout de suite, complètement et joyeusement à ce que l'Esprit nous demande. (1 Samuel 15:22)"
+     "texte": "Phillips n'était pas un méchant homme. Il est resté à son poste jusqu'au bout, à appeler au secours, et il est mort cette nuit-là. Il était seulement trop occupé pour faire passer un avertissement."
     },
     {
-      "titre": "Conduits par l'Esprit",
-      "texte": "Prions afin d'être conduits par l'Esprit dans nos décisions, nos paroles et nos déplacements, et d'accepter ses « non » autant que ses « va ». (Romains 8:14)"
+     "verset": "Hé 3:7-8"
+    },
+    {
+     "texte": "Il y a peut-être un message sur ta table, reçu il y a des semaines. Tu l'as bien reçu. Tu ne l'as pas transmis à tes mains ni à tes pieds."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/objets-quotidien/casque.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Comment il parle",
+   "references": [
+    "Psaumes 32:8-9"
+   ],
+   "blocs": [
     {
-      "question": "Pourquoi peut-on attrister le Saint-Esprit ?",
-      "choix": [
-        "Parce qu'il est une force",
-        "Parce qu'il est une personne, et qu'il nous aime",
-        "Parce qu'il est faible"
-      ],
-      "reponse": 1,
-      "explication": "On n'attriste que quelqu'un qui nous aime (Éphésiens 4:30).",
-      "section": "1"
+     "texte": "« Mais comment savoir que c'est lui ? » C'est une question honnête, et il faut y répondre avec prudence. Beaucoup de gens ont dit « Dieu m'a parlé » pour obtenir de l'argent, une femme ou une obéissance aveugle."
     },
     {
-      "question": "Que nous apprend le message resté dans la cabine du Titanic ?",
-      "choix": [
-        "Entendre ne suffit pas, il faut agir",
-        "Il ne faut pas voyager",
-        "Les radios ne servent à rien"
-      ],
-      "reponse": 0,
-      "explication": "« Aujourd'hui, si vous entendez sa voix » (Hébreux 3:7).",
-      "section": "2"
+     "texte": "Il parle d'abord par la Bible, qu'il a lui-même inspirée. Il ne te demandera jamais le contraire de ce qui est écrit. Il montre Jésus : « Il me glorifiera », dit le Seigneur (Jean 16:14). Une voix qui me rend grand et qui rend Jésus petit n'est pas la sienne."
     },
     {
-      "question": "Quelle voix ne vient sûrement pas de l'Esprit ?",
-      "choix": [
-        "Celle qui montre Jésus",
-        "Celle qui s'accorde avec la Bible",
-        "Celle qui demande le contraire de ce que dit la Bible"
-      ],
-      "reponse": 2,
-      "explication": "« Éprouvez les esprits » (1 Jean 4:1).",
-      "section": "3"
+     "verset": "Ps 32:8-9"
     },
     {
-      "question": "Je ne ressens plus rien. Est-ce la preuve que Dieu est parti ?",
-      "choix": [
-        "Oui",
-        "Non : la fatigue, le deuil ou la maladie peuvent aussi éteindre nos émotions",
-        "Oui, si cela dure une semaine"
-      ],
-      "reponse": 1,
-      "explication": "À Élie épuisé, Dieu a donné du sommeil et du pain (1 Rois 19).",
-      "section": "5"
+     "texte": "Dieu voudrait nous conduire du regard, comme une mère regarde son enfant dans une réunion, et l'enfant comprend. Le mulet, lui, ne comprend que la corde."
     },
     {
-      "question": "Que fait Dieu à la fin du livre d'Ézéchiel ?",
-      "choix": [
-        "Il revient, par la porte de l'est",
-        "Il reste sur la montagne",
-        "Il choisit un autre pays"
-      ],
-      "reponse": 0,
-      "explication": "« La gloire de l'Éternel entra dans la maison » (Ézéchiel 43:4).",
-      "section": "9"
+     "texte": "Parfois, il ferme un chemin. Paul voulait annoncer l'Évangile en Asie, puis en Bithynie, et deux fois la porte ne s'est pas ouverte (Actes 16:6-7)."
+    },
+    {
+     "texte": "Et l'on vérifie. « Éprouvez les esprits » (1 Jean 4:1). Une grande décision se prend avec la Bible ouverte, du temps, et l'avis de deux ou trois croyants mûrs. Si quelqu'un te presse, et t'interdit d'en parler, prends garde : cela ne ressemble pas à l'Esprit de Dieu."
     }
-  ],
-  "devoir": [
-    "Lis Éphésiens 4:25-32, un verset à la fois.",
-    "Reste trois minutes en silence, et pose la question de la dernière partie.",
-    "Fais avant ce soir la chose précise que Dieu te montre."
-  ],
-  "prieres_liees": [
-    "theme:priere-rempli-du-saint-esprit",
-    "theme:priere-saintete"
-  ],
-  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-14",
-  "relu": false
+   ],
+   "image": "/assets/priere/priere-et-bible.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Ce qui lui fait de la peine",
+   "references": [
+    "Éphésiens 4:31-32"
+   ],
+   "blocs": [
+    {
+     "texte": "Qu'est-ce qui attriste l'Esprit ? On pense tout de suite à de grandes fautes. Ouvre la lettre de Paul, et lis ce qui entoure le verset."
+    },
+    {
+     "verset": "Ép 4:31-32"
+    },
+    {
+     "texte": "Il parle de la bouche. De la colère qui dort avec nous. Des cris dans la maison. De la calomnie, c'est-à-dire des choses fausses que l'on raconte sur quelqu'un. Il parle de pardon."
+    },
+    {
+     "texte": "Autrement dit, je peux avoir chanté deux heures le dimanche, et avoir attristé l'Esprit dans la voiture, au retour."
+    },
+    {
+     "texte": "Il y a aussi le mensonge qui se donne un air saint. Ananias vend un champ, il garde une partie de l'argent, et il fait croire qu'il a tout donné. Pierre lui demande pourquoi il a menti « au Saint-Esprit » (Actes 5:3). Personne ne l'obligeait à tout donner. Il voulait seulement que l'on admire."
+    },
+    {
+     "texte": "Et il y a l'obéissance à moitié. Jésus demande : « Pourquoi m'appelez-vous Seigneur, Seigneur ! Et ne faites-vous pas ce que je dis ? » (Luc 6:46)."
+    },
+    {
+     "texte": "Pense à ta dernière dispute. As-tu déjà demandé pardon ? C'est peut-être là, le message sur la table."
+    }
+   ],
+   "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Un feu que l'on étouffe",
+   "references": [
+    "1 Thessaloniciens 5:19"
+   ],
+   "blocs": [
+    {
+     "verset": "1 Th 5:19"
+    },
+    {
+     "texte": "L'Esprit est comparé à un feu. Un feu ne meurt pas d'un coup. Il baisse."
+    },
+    {
+     "texte": "Un soir, tu n'as pas prié, tu étais fatigué. Ce n'est rien, bien sûr. Puis une semaine. Quelqu'un avait besoin de toi, et tu as senti qu'il fallait y aller. Tu n'y es pas allé. Tu as lu un verset qui te visait, et tu as pensé à ton voisin. Tu as eu une larme pendant un chant, et tu l'as essuyée vite."
+    },
+    {
+     "texte": "Personne n'a versé de seau d'eau. On a seulement cessé d'apporter du bois."
+    },
+    {
+     "texte": "Je veux te dire autre chose, et c'est important. Ne rien sentir ne prouve pas que Dieu est parti. Un corps malade, un deuil, une dépression, un bébé qui ne dort pas : tout cela éteint nos émotions, et ce n'est pas un péché. Élie, épuisé, voulait mourir. À ce moment-là, Dieu ne lui a fait aucun reproche. Il l'a laissé dormir, et il lui a donné à manger. Si la tristesse dure, va voir un soignant."
+    },
+    {
+     "texte": "Le feu qui baisse par fatigue a besoin de repos. Le feu qui baisse parce que je dis non a besoin d'un oui. Demande à Dieu lequel est le tien."
+    }
+   ],
+   "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "La gloire sur le seuil",
+   "references": [
+    "Ézéchiel 10:4"
+   ],
+   "blocs": [
+    {
+     "texte": "Revenons à la vision d'Ézéchiel. Dieu lui fait visiter le temple, pièce par pièce. À l'entrée, une idole. Dans une chambre cachée, des anciens du peuple adorent des images dans le noir. Ils disent : « L'Éternel ne nous voit pas » (Ézéchiel 8:12)."
+    },
+    {
+     "texte": "Alors la lumière se met en route. Et le plus frappant, c'est qu'elle va lentement."
+    },
+    {
+     "verset": "Éz 10:4"
+    },
+    {
+     "texte": "Elle s'arrête sur le seuil. Puis elle va jusqu'à la porte de l'est, et elle s'arrête encore. Puis elle sort de la ville, et elle se pose « sur la montagne qui est à l'orient » (Ézéchiel 11:23). À chaque étape, une halte. Le texte n'explique pas pourquoi. Mais on dirait quelqu'un qui n'a pas envie de partir."
+    },
+    {
+     "texte": "Un chrétien peut-il perdre l'Esprit de cette façon ? Les Églises en discutent. Nous n'avons plus un temple de pierre, et Jésus a promis que l'Esprit demeurerait « éternellement » avec les siens (Jean 14:16). Je ne veux donc pas te faire peur. Mais je peux perdre la joie de sa présence, comme deux époux qui ne se parlent plus dans la même maison."
+    },
+    {
+     "texte": "Et voici ce qui serre le cœur. Ces anciens disaient déjà : « l'Éternel a abandonné le pays » (Ézéchiel 8:12). Or la lumière était encore dans la maison. Elle était là, tout près, et ils ne la voyaient plus."
+    }
+   ],
+   "image": "/assets/lieux-bibliques/temple.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Le vieil homme arrivé à l'heure",
+   "references": [
+    "Luc 2:27-28"
+   ],
+   "blocs": [
+    {
+     "texte": "Il y a une autre scène dans le temple, des siècles plus tard. Un couple pauvre entre avec un bébé. Rien ne dit aux passants qui est cet enfant."
+    },
+    {
+     "texte": "Un homme s'approche. Il s'appelle Siméon, et il attend ce jour depuis longtemps."
+    },
+    {
+     "verset": "Lc 2:27-28"
+    },
+    {
+     "texte": "« Poussé par l'Esprit. » Trois versets de suite parlent de l'Esprit à son sujet. Ce jour-là, il aurait pu dire : il fait chaud, j'irai demain. Il y est allé. Et il a tenu dans ses bras celui que tout Israël attendait."
+    },
+    {
+     "texte": "La gloire avait quitté le temple par la porte. Elle y revient dans les bras d'une jeune mère. Siméon la reconnaît, et une veuve très âgée, Anne, la reconnaît aussi."
+    },
+    {
+     "texte": "C'est la beauté de l'obéissance simple. Tu ne sais pas ce qu'il y a au bout. Tu sens qu'il faut appeler cette tante, passer chez ce voisin, demander pardon ce soir. Cela paraît petit. Vas-y. Au pire, tu auras été gentil. Au mieux, tu auras tenu un moment que Dieu préparait depuis longtemps."
+    },
+    {
+     "texte": "Peu de gens regrettent d'avoir rendu une visite. Beaucoup regrettent de l'avoir remise."
+    }
+   ],
+   "image": "/assets/jesus/jesus-regard-vers-le-ciel.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "Quand obéir coûte",
+   "references": [
+    "Actes 20:22-23"
+   ],
+   "blocs": [
+    {
+     "texte": "Obéir à l'Esprit ne rend pas toujours la vie facile."
+    },
+    {
+     "verset": "Ac 20:22-23"
+    },
+    {
+     "texte": "Paul sait que des chaînes l'attendent. Ses amis aussi. À Césarée, ils pleurent et ils le supplient de ne pas partir. Remarque une chose délicate : ces amis aiment Dieu, eux aussi. Et ils finissent par dire : « Que la volonté du Seigneur se fasse ! » (Actes 21:14)."
+    },
+    {
+     "texte": "Parfois, ceux qui nous aiment le plus sont ceux qui nous retiennent. Écoute-les, car Dieu parle aussi par eux. Et puis réponds devant lui."
+    },
+    {
+     "texte": "Pour toi, cela ne sera sans doute pas la prison. Ce sera peut-être refuser une signature malhonnête et perdre un marché. Rompre avec quelqu'un de marié. Dire à ton Église que tu as un problème. Rester auprès d'un parent malade, quand une belle place s'offre ailleurs."
+    },
+    {
+     "texte": "Un mot de prudence. L'Esprit ne demande pas de te détruire. Il ne demande pas de supporter les coups en silence, ni d'arrêter un traitement, ni de vider le compte de la famille pour un homme qui crie dans un micro. Il conduit, et il ne casse pas."
+    },
+    {
+     "texte": "« Si nous vivons par l'Esprit, marchons aussi selon l'Esprit » (Galates 5:25). Marcher : un pas, puis un autre."
+    }
+   ],
+   "image": "/assets/paysages/rivage-du-lac.webp"
+  },
+  {
+   "numero": "9",
+   "titre": "La porte de l'est",
+   "references": [
+    "Ézéchiel 43:4-5",
+    "Psaumes 51:12-14"
+   ],
+   "blocs": [
+    {
+     "texte": "L'histoire d'Ézéchiel ne finit pas sur la montagne. Vingt-cinq ans après le début de son exil, Dieu lui montre un autre temple."
+    },
+    {
+     "verset": "Éz 43:4-5"
+    },
+    {
+     "texte": "Elle revient ! Et par la même porte, celle de l'est, par où elle était sortie. Dieu connaît le chemin du retour."
+    },
+    {
+     "texte": "Que fait celui qui veut revenir, lui aussi ? David a prié, un jour, après la pire année de sa vie."
+    },
+    {
+     "verset": "Ps 51:12-14"
+    },
+    {
+     "texte": "« Rends-moi la joie. » Il ne demande pas de nouvelles émotions. Il demande un cœur pur, et le reste vient après."
+    },
+    {
+     "texte": "Fais-le maintenant, simplement. Assieds-toi en silence, trois minutes. Demande : Saint-Esprit, qu'est-ce que je t'ai refusé ? Attends. S'il te vient une chose précise, et qui s'accorde avec la Bible, écris-la, et fais-la avant ce soir. S'il ne vient rien, ne te torture pas. Remercie-le d'être là, et va dormir."
+    },
+    {
+     "texte": "Jésus a promis que le Père donnera « le Saint-Esprit à ceux qui le lui demandent » (Luc 11:13). Tu n'as pas à le supplier de revenir de loin. Il est sur le seuil. Retourne-toi."
+    }
+   ],
+   "image": "/assets/symboles/porte-ouverte.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Pardon pour l'Esprit attristé",
+   "texte": "Demandons pardon au Saint-Esprit pour nos paroles dures, notre amertume et nos désobéissances qui l'ont attristé. (Éphésiens 4:30-31)"
+  },
+  {
+   "titre": "Rallumer le feu",
+   "texte": "Prions afin que le feu de l'Esprit soit ravivé en nous, et que nous ne l'éteignions plus par le péché ou la négligence. (1 Thessaloniciens 5:19)"
+  },
+  {
+   "titre": "Un cœur tendre",
+   "texte": "Implorons la grâce de Dieu afin que notre cœur ne s'endurcisse pas, mais qu'il reste sensible à sa voix aujourd'hui. (Hébreux 4:7)"
+  },
+  {
+   "titre": "L'obéissance prompte",
+   "texte": "Demandons à Dieu la grâce d'obéir tout de suite, complètement et joyeusement à ce que l'Esprit nous demande. (1 Samuel 15:22)"
+  },
+  {
+   "titre": "Conduits par l'Esprit",
+   "texte": "Prions afin d'être conduits par l'Esprit dans nos décisions, nos paroles et nos déplacements, et d'accepter ses « non » autant que ses « va ». (Romains 8:14)"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Pourquoi peut-on attrister le Saint-Esprit ?",
+   "choix": [
+    "Parce qu'il est une force",
+    "Parce qu'il est une personne, et qu'il nous aime",
+    "Parce qu'il est faible"
+   ],
+   "reponse": 1,
+   "explication": "On n'attriste que quelqu'un qui nous aime (Éphésiens 4:30).",
+   "section": "1"
+  },
+  {
+   "question": "Que nous apprend le message resté dans la cabine du Titanic ?",
+   "choix": [
+    "Entendre ne suffit pas, il faut agir",
+    "Il ne faut pas voyager",
+    "Les radios ne servent à rien"
+   ],
+   "reponse": 0,
+   "explication": "« Aujourd'hui, si vous entendez sa voix » (Hébreux 3:7).",
+   "section": "2"
+  },
+  {
+   "question": "Quelle voix ne vient sûrement pas de l'Esprit ?",
+   "choix": [
+    "Celle qui montre Jésus",
+    "Celle qui s'accorde avec la Bible",
+    "Celle qui demande le contraire de ce que dit la Bible"
+   ],
+   "reponse": 2,
+   "explication": "« Éprouvez les esprits » (1 Jean 4:1).",
+   "section": "3"
+  },
+  {
+   "question": "Je ne ressens plus rien. Est-ce la preuve que Dieu est parti ?",
+   "choix": [
+    "Oui",
+    "Non : la fatigue, le deuil ou la maladie peuvent aussi éteindre nos émotions",
+    "Oui, si cela dure une semaine"
+   ],
+   "reponse": 1,
+   "explication": "À Élie épuisé, Dieu a donné du sommeil et du pain (1 Rois 19).",
+   "section": "5"
+  },
+  {
+   "question": "Que fait Dieu à la fin du livre d'Ézéchiel ?",
+   "choix": [
+    "Il revient, par la porte de l'est",
+    "Il reste sur la montagne",
+    "Il choisit un autre pays"
+   ],
+   "reponse": 0,
+   "explication": "« La gloire de l'Éternel entra dans la maison » (Ézéchiel 43:4).",
+   "section": "9"
+  }
+ ],
+ "devoir": [
+  "Lis Éphésiens 4:25-32, un verset à la fois.",
+  "Reste trois minutes en silence, et pose la question de la dernière partie.",
+  "Fais avant ce soir la chose précise que Dieu te montre."
+ ],
+ "prieres_liees": [
+  "theme:priere-rempli-du-saint-esprit",
+  "theme:priere-saintete"
+ ],
+ "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-14",
+ "relu": false,
+ "appel": "Dans la vision d'Ézéchiel, la gloire s'en allait lentement : le seuil, puis la porte, puis la montagne. Comme quelqu'un qui part à regret. Dieu n'aime pas s'éloigner. Et il répond à celui qui se retourne.",
+ "fin": "court",
+ "examen": "Quel pas l'Esprit t'a-t-il montré récemment, et que tu as remis à demain ? Quelle parole l'a attristé ? Fais ce pas aujourd'hui."
 }

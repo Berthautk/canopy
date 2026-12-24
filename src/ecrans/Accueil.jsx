@@ -47,19 +47,26 @@ export function BanniereNiveaux() {
   return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
 }
 
-// Sur l'accueil : un seul enseignement par jour, pris dans une série suivie si la personne en suit une, sinon dans son niveau.
-function EnseignementDuJour() {
+// Les deux vitrines de Yeshaya, toujours sur l'accueil (demande du responsable : ne pas les retirer) : naître de nouveau, et s'examiner.
+const VITRINES = [
+  ['enseignement-nouvelle-naissance', 'Es-tu né de nouveau ?', 'Même Nicodème ne le savait pas'],
+  ['enseignement-examine-toi', 'Et si c\'était cette nuit ?', 'Cinq lampes à vérifier avant minuit'],
+];
+
+// Sur l'accueil, une bannière qui défile : les deux vitrines, puis l'enseignement du jour. Celui-ci est pris dans une série suivie si la personne en suit une, sinon dans son niveau.
+function Vitrines() {
   const jour = jourNumero(), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
   let suivies = [], niv = 'fondations';
   try { suivies = JSON.parse(localStorage.getItem('yeshaya:series-suivies') || '[]'); niv = localStorage.getItem('yeshaya:niveau-grandir') || niv; } catch { /* stockage indisponible */ }
   const n = NIVEAUX.find((x) => suivies.includes(x.id)) || NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
   const liste = (n?.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
-  if (!liste.length) return null;
-  const e = liste[(jour + NIVEAUX.indexOf(n) * 7) % liste.length];
+  const e = liste.length ? liste[(jour + NIVEAUX.indexOf(n) * 7) % liste.length] : null;
+  const diapos = VITRINES.map(([id, badge, texte]) => par[id] && <Diapo lien={'#/grandir/enseignement/' + id} image={par[id].image} badge={badge} titre={par[id].titre} texte={texte} />);
+  if (e && !VITRINES.some(([id]) => id === e.id)) diapos.push(<Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} badge={'Enseignement du jour · ' + n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min' : null} />);
   return (
-    <section aria-label="Enseignement du jour">
-      <Entete titre="Enseignement du jour" lien="#/grandir" suite="Tous les niveaux" />
-      <Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} badge={n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min' : null} />
+    <section class="mq-vitrines" aria-label="À écouter aujourd'hui">
+      <Entete titre="À écouter aujourd'hui" lien="#/grandir" suite="Tous les niveaux" />
+      <Carrousel diapos={diapos.filter(Boolean)} delai={6000} etiquette="À écouter aujourd'hui" />
     </section>
   );
 }
@@ -434,10 +441,10 @@ export function Accueil() {
       <MaJournee />
       <Reprendre reprendre={reprendre} />
       <MesDisciples />
+      <Vitrines />
       <Portes titre={question ? 'Découvre aussi' : 'De quoi as-tu besoin ?'} />
-      <EnseignementDuJour />
       <DeLEquipe />
-      <Ligne image="nous-ecrire" titre="Une question ? Un problème ?" texte="Écris-nous un message" href="#/ecrire" />
+      <Ligne image="nous-ecrire" titre="Besoin d'aide pour grandir ?" texte="Un berger, une Bible, un témoignage : écris-nous" href="#/ecrire?sujet=accompagnement" />
       {!question && !lien && (
         <button type="button" class="mq-changer" onClick={() => { repondre('question'); scrollTo({ top: 0, behavior: 'smooth' }); }}>
           <span>Où en es-tu avec Jésus ?{etape ? <b> {REPONSES[etape]}</b> : null}</span><u>{etape ? 'Changer' : 'Répondre'}</u>

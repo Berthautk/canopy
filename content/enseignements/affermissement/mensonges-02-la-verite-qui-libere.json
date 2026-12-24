@@ -1,395 +1,398 @@
 {
-  "id": "mensonges-02-la-verite-qui-libere",
-  "titre": "La guerre était finie",
-  "serie": "Réponses bibliques aux mensonges",
-  "theme": "La Parole de Dieu",
-  "auteur": "Yeshaya",
-  "resume": "Un soldat se cache dans la forêt pendant vingt-neuf ans, parce qu'il ne croit pas la bonne nouvelle. Comment habiter la Parole de Jésus, et sortir de nos guerres terminées.",
-  "decision": "Je choisis une heure et un livre de la Bible, et j'y habite quinze minutes par jour.",
-  "image": "/assets/objets-quotidien/bible-ouverte-sur-table.webp",
-  "verset_de_base": "Jn 8:31-32",
-  "lecture_minutes": 18,
-  "objectifs": [
-    "Comprendre le mot « demeurer ».",
-    "Voir ce que la Parole fait dans un cœur.",
-    "Vérifier un enseignement avec quatre questions.",
-    "Lire, méditer, garder et faire, en quinze minutes."
-  ],
-  "introduction": "La guerre est finie depuis vingt-neuf ans. Un soldat ne le sait pas.\n\nIl s'appelle Hiroo Onoda. Il est japonais. On l'a envoyé sur l'île de Lubang, aux Philippines, avec l'ordre de ne jamais se rendre. En 1945, le Japon dépose les armes. Des avions lancent des papiers sur la forêt : la guerre est terminée, sortez.\n\nOnoda et ses compagnons lisent les papiers. Ils les étudient. Et ils décident que c'est un piège.\n\nAlors ils continuent. Ils se cachent, ils tirent, ils brûlent des récoltes, et les habitants de l'île en souffrent. L'un se rend. Les autres meurent. En 1974, Onoda est seul. Il faut que son ancien chef fasse le voyage, se tienne devant lui, et lui lise l'ordre d'arrêter. Ce jour-là seulement, il pose son fusil.\n\nIl était courageux et discipliné. Il lui manquait une seule chose : croire la bonne nouvelle. Il a donné presque trente ans de sa vie à une guerre qui n'existait plus.\n\nJésus a dit : « la vérité vous affranchira » (Jean 8:32). Affranchir veut dire rendre libre. Comment sortir de la forêt ?",
-  "sections": [
+ "id": "mensonges-02-la-verite-qui-libere",
+ "titre": "La guerre était finie",
+ "serie": "Réponses bibliques aux mensonges",
+ "theme": "La Parole de Dieu",
+ "auteur": "Yeshaya",
+ "resume": "Un soldat se cache dans la forêt pendant vingt-neuf ans, parce qu'il ne croit pas la bonne nouvelle. Comment habiter la Parole de Jésus, et sortir de nos guerres terminées.",
+ "decision": "Je choisis une heure et un livre de la Bible, et j'y habite quinze minutes par jour.",
+ "image": "/assets/objets-quotidien/bible-ouverte-sur-table.webp",
+ "verset_de_base": "Jn 8:31-32",
+ "lecture_minutes": 18,
+ "objectifs": [
+  "Comprendre le mot « demeurer ».",
+  "Voir ce que la Parole fait dans un cœur.",
+  "Vérifier un enseignement avec quatre questions.",
+  "Lire, méditer, garder et faire, en quinze minutes."
+ ],
+ "introduction": "La guerre est finie depuis vingt-neuf ans. Un soldat ne le sait pas.\n\nIl s'appelle Hiroo Onoda. Il est japonais. On l'a envoyé sur l'île de Lubang, aux Philippines, avec l'ordre de ne jamais se rendre. En 1945, le Japon dépose les armes. Des avions lancent des papiers sur la forêt : la guerre est terminée, sortez.\n\nOnoda et ses compagnons lisent les papiers. Ils les étudient. Et ils décident que c'est un piège.\n\nAlors ils continuent. Ils se cachent, ils tirent, ils brûlent des récoltes, et les habitants de l'île en souffrent. L'un se rend. Les autres meurent. En 1974, Onoda est seul. Il faut que son ancien chef fasse le voyage, se tienne devant lui, et lui lise l'ordre d'arrêter. Ce jour-là seulement, il pose son fusil.\n\nIl était courageux et discipliné. Il lui manquait une seule chose : croire la bonne nouvelle. Il a donné presque trente ans de sa vie à une guerre qui n'existait plus.\n\nJésus a dit : « la vérité vous affranchira » (Jean 8:32). Affranchir veut dire rendre libre. Comment sortir de la forêt ?",
+ "sections": [
+  {
+   "numero": "1",
+   "titre": "Libres, et ils ne le savaient pas",
+   "references": [
+    "Jean 8:31-32"
+   ],
+   "blocs": [
     {
-      "numero": "1",
-      "titre": "Libres, et ils ne le savaient pas",
-      "references": [
-        "Jean 8:31-32"
-      ],
-      "blocs": [
-        {
-          "verset": "Jn 8:31-32"
-        },
-        {
-          "texte": "Jésus parle ici à des gens qui viennent de croire en lui. Ils sont presque vexés : « nous ne fûmes jamais esclaves de personne » (Jean 8:33). Leur pays est occupé par les Romains à ce moment-là ! On peut avoir des chaînes et ne plus les entendre."
-        },
-        {
-          "texte": "Jésus ne parle pas des Romains. Il parle d'un esclavage à l'intérieur. « Quiconque se livre au péché est esclave du péché » (Jean 8:34). Tu peux avoir un bon travail et ne pas pouvoir passer une soirée sans boire. Tu peux chanter à l'église et être prisonnier de ce que les autres pensent de toi."
-        },
-        {
-          "sous_titre": "Demeurer"
-        },
-        {
-          "texte": "Regarde l'ordre de la phrase. D'abord, on demeure dans la parole de Jésus. Ensuite, on connaît la vérité. Enfin, on devient libre. La liberté est au bout du chemin, et beaucoup s'arrêtent au premier pas."
-        },
-        {
-          "texte": "Demeurer veut dire habiter. Un visiteur entre, s'assied, regarde sa montre et repart. Un habitant sait où se trouve l'eau, et il connaît la marche qui craque. Es-tu un visiteur de la Bible, ou bien y habites-tu ?"
-        }
-      ],
-      "image": "/assets/lieux-bibliques/oliveraie.webp"
+     "verset": "Jn 8:31-32"
     },
     {
-      "numero": "2",
-      "titre": "Une lettre, et quelqu'un derrière",
-      "references": [
-        "Jean 5:39-40"
-      ],
-      "blocs": [
-        {
-          "texte": "On peut bien connaître la Bible et passer à côté. Jésus le dit à des hommes très savants."
-        },
-        {
-          "verset": "Jn 5:39-40"
-        },
-        {
-          "texte": "Ils avaient la lettre, et ils ne voulaient pas de celui qui l'avait envoyée. Quand quelqu'un que tu aimes t'écrit, tu ne comptes pas les virgules. Tu cherches sa voix."
-        },
-        {
-          "texte": "Alors, avant d'ouvrir ta Bible, dis une phrase : « Seigneur Jésus, je voudrais te voir. » Lis ensuite avec cette question : qu'est-ce que cette page me montre de lui ?"
-        },
-        {
-          "texte": "Onoda n'a pas cru les papiers tombés du ciel. Il a cru son chef, quand son chef est venu lui-même. Dieu a fait cela pour nous. Il a envoyé des paroles pendant des siècles. Puis il est venu, en personne, nous dire que la guerre était finie. « Je suis le chemin, la vérité, et la vie » (Jean 14:6)."
-        }
-      ],
-      "image": "/assets/etude-biblique/bible-et-tasse.webp"
+     "texte": "Jésus parle ici à des gens qui viennent de croire en lui. Ils sont presque vexés : « nous ne fûmes jamais esclaves de personne » (Jean 8:33). Leur pays est occupé par les Romains à ce moment-là ! On peut avoir des chaînes et ne plus les entendre."
     },
     {
-      "numero": "3",
-      "titre": "Ce que la Parole fait dans un cœur",
-      "references": [
-        "Psaumes 119:11",
-        "Hébreux 4:12"
-      ],
-      "blocs": [
-        {
-          "texte": "Le Psaume 119 a cent soixante-seize versets. Presque tous parlent de la Parole de Dieu. L'auteur ne fait pas un cours. Il raconte ce qu'elle a changé chez lui."
-        },
-        {
-          "sous_titre": "Elle garde"
-        },
-        {
-          "verset": "Ps 119:11"
-        },
-        {
-          "texte": "« Serrer » une parole, c'est la mettre en lieu sûr, comme on serre de l'argent dans un coffre. La tentation arrive sans prévenir. Tu n'auras pas le temps de chercher. Il faut que ce soit déjà là."
-        },
-        {
-          "sous_titre": "Elle éclaire"
-        },
-        {
-          "texte": "« Ta parole est une lampe à mes pieds » (Psaume 119:105). Une lampe à la main n'éclaire pas toute la route. Elle montre où poser le pied. Dieu donne souvent assez de lumière pour un pas. Fais ce pas, et la lumière avance avec toi."
-        },
-        {
-          "sous_titre": "Elle change ce que l'on aime"
-        },
-        {
-          "texte": "« Aussi je hais toute voie de mensonge » (Psaume 119:104). Au début, on se retient de mentir. Un jour, on n'en a plus envie. Tu as peut-être remarqué cela avec la nourriture : quand on a goûté du bon pain, on laisse le pain moisi sans faire d'effort."
-        },
-        {
-          "sous_titre": "Elle voit clair"
-        },
-        {
-          "verset": "Hé 4:12"
-        },
-        {
-          "texte": "Il arrive qu'une page nous mette mal à l'aise. Ne ferme pas le livre. Un médecin appuie là où cela fait mal, et c'est pour soigner."
-        }
-      ],
-      "image": "/assets/etude-biblique/bible-surlignee.webp"
+     "texte": "Jésus ne parle pas des Romains. Il parle d'un esclavage à l'intérieur. « Quiconque se livre au péché est esclave du péché » (Jean 8:34). Tu peux avoir un bon travail et ne pas pouvoir passer une soirée sans boire. Tu peux chanter à l'église et être prisonnier de ce que les autres pensent de toi."
     },
     {
-      "numero": "4",
-      "titre": "Ceux qui vérifiaient l'apôtre",
-      "references": [
-        "Actes 17:11"
-      ],
-      "blocs": [
-        {
-          "texte": "Paul arrive à Bérée. Les gens l'écoutent avec joie. Puis ils font une chose étonnante. Ils rentrent, ils ouvrent les Écritures, et ils vérifient."
-        },
-        {
-          "verset": "Ac 17:11"
-        },
-        {
-          "texte": "La Bible ne dit pas qu'ils étaient méfiants. Elle dit qu'ils étaient « nobles ». Si l'on pouvait vérifier l'apôtre Paul, on peut vérifier un pasteur, un prophète, une vidéo et cette leçon."
-        },
-        {
-          "sous_titre": "Quatre questions"
-        },
-        {
-          "texte": "Est-ce en accord avec toute la Bible, ou seulement avec un morceau de verset ? Est-ce que Jésus est au centre, ou bien celui qui parle ? Quels fruits voit-on dans sa vie, avec l'argent, avec sa famille, avec les petits ? Et est-ce qu'on me demande de garder un secret, ou de désobéir à Dieu ?"
-        },
-        {
-          "texte": "Si la dernière réponse est oui, pars."
-        },
-        {
-          "sous_titre": "Le verset coupé en deux"
-        },
-        {
-          "texte": "Au désert, le diable a cité un psaume à Jésus. Le texte était exact, et l'usage était faux. Jésus a répondu : « Il est aussi écrit » (Matthieu 4:7). Garde ces quatre mots. Un verset seul peut servir à presque tout. Demande ce qui est « aussi écrit »."
-        },
-        {
-          "texte": "Fais de même avec les messages que l'on reçoit au téléphone. « Envoie ceci à dix personnes, ou un malheur t'arrivera. » Dieu ne parle pas ainsi. Efface, et dors bien."
-        }
-      ],
-      "image": "/assets/eglise/etude-biblique-en-groupe.webp"
+     "sous_titre": "Demeurer"
     },
     {
-      "numero": "5",
-      "titre": "Il avait une habitude",
-      "references": [
-        "Ésaïe 55:10-11"
-      ],
-      "blocs": [
-        {
-          "texte": "Luc raconte que Jésus revient à Nazareth, et qu'il entre dans la synagogue « selon sa coutume » (Luc 4:16). Ces trois mots sont très beaux. Le Fils de Dieu avait une habitude."
-        },
-        {
-          "texte": "Enfant, il a grandi avec les Écritures. Au désert, elles étaient là. Sur la croix aussi, il a prié avec les mots d'un psaume."
-        },
-        {
-          "texte": "Si Jésus a eu besoin de cela, nous aussi."
-        },
-        {
-          "sous_titre": "La pluie et la graine"
-        },
-        {
-          "verset": "És 55:10-11"
-        },
-        {
-          "texte": "Tu liras parfois un chapitre, et tu ne sentiras rien. C'est normal. Celui qui sème ne voit rien non plus pendant des jours. La pluie travaille sous la terre. Personne ne se souvient de ce qu'il a mangé il y a trois mardis, et pourtant ce repas l'a tenu debout."
-        }
-      ],
-      "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
+     "texte": "Regarde l'ordre de la phrase. D'abord, on demeure dans la parole de Jésus. Ensuite, on connaît la vérité. Enfin, on devient libre. La liberté est au bout du chemin, et beaucoup s'arrêtent au premier pas."
     },
     {
-      "numero": "6",
-      "titre": "Pourquoi nous ne lisons pas",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "Soyons francs, et sans nous accuser."
-        },
-        {
-          "sous_titre": "« Je n'ai pas le temps »"
-        },
-        {
-          "texte": "Parfois, c'est vrai. Une mère avec trois petits enfants n'a pas une heure de silence. Alors cinq minutes suffisent, ou un psaume écouté pendant la cuisine. Dieu connaît ta journée. Mais regarde aussi le temps passé hier sur ton téléphone. Le chiffre est écrit quelque part dans les réglages."
-        },
-        {
-          "sous_titre": "« Je ne comprends pas »"
-        },
-        {
-          "texte": "Commence par Marc. Il est court, et il raconte. Quand une phrase est difficile, mets un petit signe dans la marge, et continue. On ne s'arrête pas de manger un poisson parce qu'il a des arêtes."
-        },
-        {
-          "sous_titre": "« Je ne sais pas bien lire »"
-        },
-        {
-          "texte": "Tu n'es pas loin derrière les autres. Pendant des siècles, la plupart des croyants ont écouté la Bible sans la lire. « La foi vient de ce qu'on entend » (Romains 10:17). Écoute-la sur un téléphone. Demande à un enfant de te la lire. Il en sera fier."
-        },
-        {
-          "sous_titre": "« Je n'ai pas envie »"
-        },
-        {
-          "texte": "Dis-le à Dieu, tel quel. Puis lis un petit passage quand même. L'appétit vient souvent en mangeant."
-        }
-      ],
-      "image": "/assets/objets-quotidien/telephone.webp"
-    },
-    {
-      "numero": "7",
-      "titre": "Quinze minutes, quatre gestes",
-      "references": [
-        "Josué 1:8"
-      ],
-      "blocs": [
-        {
-          "verset": "Jos 1:8"
-        },
-        {
-          "sous_titre": "Lire"
-        },
-        {
-          "texte": "Cinq minutes. Choisis un livre et suis-le, jour après jour. Lis lentement, à voix basse. Ne cherche pas à finir. Cherche à rencontrer."
-        },
-        {
-          "sous_titre": "Méditer"
-        },
-        {
-          "texte": "Cinq minutes. Méditer, ce n'est pas vider sa tête. C'est garder une phrase en bouche, comme un bonbon que l'on ne croque pas. Pose trois questions. Que dit ce texte de Dieu ? Que dit-il de moi ? Qu'est-ce que je fais aujourd'hui ?"
-        },
-        {
-          "sous_titre": "Garder"
-        },
-        {
-          "texte": "Trois minutes. Écris un verset sur un petit papier. Colle-le près du miroir. En une semaine, tu le sauras. En un an, tu en auras cinquante, et personne ne pourra te les prendre."
-        },
-        {
-          "sous_titre": "Faire"
-        },
-        {
-          "texte": "Deux minutes. Choisis un geste précis. « J'appelle mon frère avant midi. » Une parole que l'on n'applique jamais finit par faire du bruit pour rien."
-        },
-        {
-          "texte": "Tu as manqué trois jours ? Ne rattrape pas ton retard. Reprends aujourd'hui. Ce n'est pas une dette. C'est une table, et ta place est encore là."
-        }
-      ],
-      "image": "/assets/vie-chretienne/femme-lit-la-bible.webp"
-    },
-    {
-      "numero": "8",
-      "titre": "Pas seul dans la forêt",
-      "references": [],
-      "blocs": [
-        {
-          "texte": "Les quatre soldats se parlaient entre eux. Ils se confirmaient leur erreur. On peut donc se tromper à plusieurs. Il ne suffit pas d'avoir un groupe. Il faut un groupe qui ouvre le livre."
-        },
-        {
-          "texte": "Trouve une personne pour lire avec toi. Une fois par semaine, dites-vous deux choses : le verset qui vous a parlé, et ce que vous en avez fait."
-        },
-        {
-          "texte": "En famille, un quart d'heure suffit. Un enfant lit quelques lignes. Chacun dit un mot. On prie, et on s'arrête avant que les petits ne s'ennuient. Une courte joie vaut mieux qu'une longue corvée."
-        },
-        {
-          "texte": "Et accepte que quelqu'un te corrige. Celui qui n'écoute que les gens de son avis reste dans sa forêt."
-        }
-      ],
-      "image": "/assets/priere/priere-en-famille.webp"
-    },
-    {
-      "numero": "9",
-      "titre": "L'ordre d'arrêter",
-      "references": [
-        "Jean 8:36"
-      ],
-      "blocs": [
-        {
-          "texte": "Dans quelle guerre finie te bats-tu encore ?"
-        },
-        {
-          "texte": "Tu essaies peut-être de payer une faute que Jésus a déjà portée. « Tout est accompli » (Jean 19:30), a-t-il dit sur la croix. Tu te caches peut-être d'un Père qui t'attend. Tu vis peut-être selon l'ordre d'une personne qui n'est plus là, et dont la voix parle encore dans ta tête."
-        },
-        {
-          "verset": "Jn 8:36"
-        },
-        {
-          "texte": "Le vieux chef a fait un long voyage pour lire quelques lignes à un seul homme. Dieu a fait un voyage plus long que celui-là. Il est venu jusqu'à toi. Il tient l'ordre dans sa main : la guerre est finie, tu peux sortir."
-        },
-        {
-          "texte": "Onoda a posé son fusil. À toi maintenant. Ouvre la Bible à la première page de Marc. Il y a de la lumière au bord de la forêt."
-        }
-      ],
-      "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
+     "texte": "Demeurer veut dire habiter. Un visiteur entre, s'assied, regarde sa montre et repart. Un habitant sait où se trouve l'eau, et il connaît la marche qui craque. Es-tu un visiteur de la Bible, ou bien y habites-tu ?"
     }
-  ],
-  "sujets": [
+   ],
+   "image": "/assets/lieux-bibliques/oliveraie.webp"
+  },
+  {
+   "numero": "2",
+   "titre": "Une lettre, et quelqu'un derrière",
+   "references": [
+    "Jean 5:39-40"
+   ],
+   "blocs": [
     {
-      "titre": "Pour la faim de la Parole",
-      "texte": "Prions pour que le Seigneur nous donne un vrai désir de lire et de méditer sa Parole chaque jour (Psaume 119:18)."
+     "texte": "On peut bien connaître la Bible et passer à côté. Jésus le dit à des hommes très savants."
     },
     {
-      "titre": "Pour le discernement",
-      "texte": "Prions pour que nous sachions, comme les Béréens, vérifier tout enseignement par la Bible (Actes 17:11)."
+     "verset": "Jn 5:39-40"
     },
     {
-      "titre": "Pour ceux qui ne savent pas lire",
-      "texte": "Prions pour les croyants qui ne savent pas lire, afin que Dieu leur ouvre des moyens d'entendre et d'apprendre sa Parole (Romains 10:17)."
+     "texte": "Ils avaient la lettre, et ils ne voulaient pas de celui qui l'avait envoyée. Quand quelqu'un que tu aimes t'écrit, tu ne comptes pas les virgules. Tu cherches sa voix."
+    },
+    {
+     "texte": "Alors, avant d'ouvrir ta Bible, dis une phrase : « Seigneur Jésus, je voudrais te voir. » Lis ensuite avec cette question : qu'est-ce que cette page me montre de lui ?"
+    },
+    {
+     "texte": "Onoda n'a pas cru les papiers tombés du ciel. Il a cru son chef, quand son chef est venu lui-même. Dieu a fait cela pour nous. Il a envoyé des paroles pendant des siècles. Puis il est venu, en personne, nous dire que la guerre était finie. « Je suis le chemin, la vérité, et la vie » (Jean 14:6)."
     }
-  ],
-  "questions": [
+   ],
+   "image": "/assets/etude-biblique/bible-et-tasse.webp"
+  },
+  {
+   "numero": "3",
+   "titre": "Ce que la Parole fait dans un cœur",
+   "references": [
+    "Psaumes 119:11",
+    "Hébreux 4:12"
+   ],
+   "blocs": [
     {
-      "question": "Que manquait-il à Hiroo Onoda ?",
-      "choix": [
-        "Du courage",
-        "Croire que la guerre était finie",
-        "Des armes"
-      ],
-      "reponse": 1,
-      "explication": "Il croyait que les papiers étaient un piège.",
-      "section": "1"
+     "texte": "Le Psaume 119 a cent soixante-seize versets. Presque tous parlent de la Parole de Dieu. L'auteur ne fait pas un cours. Il raconte ce qu'elle a changé chez lui."
     },
     {
-      "question": "Que veut dire « demeurer » dans la parole de Jésus ?",
-      "choix": [
-        "Y habiter",
-        "La visiter le dimanche",
-        "La réciter vite"
-      ],
-      "reponse": 0,
-      "explication": "La liberté est au bout du chemin (Jean 8:31-32).",
-      "section": "1"
+     "sous_titre": "Elle garde"
     },
     {
-      "question": "Pourquoi les Juifs de Bérée sont-ils appelés nobles ?",
-      "choix": [
-        "Ils étaient riches",
-        "Ils croyaient tout sans vérifier",
-        "Ils écoutaient avec joie, et ils vérifiaient"
-      ],
-      "reponse": 2,
-      "explication": "On peut vérifier un apôtre, un pasteur, et cette leçon (Actes 17:11).",
-      "section": "4"
+     "verset": "Ps 119:11"
     },
     {
-      "question": "Un message dit : « Envoie ceci à dix personnes, ou un malheur t'arrivera. » Que faire ?",
-      "choix": [
-        "L'effacer",
-        "L'envoyer vite",
-        "L'envoyer à cinq personnes"
-      ],
-      "reponse": 0,
-      "explication": "Dieu ne parle pas ainsi.",
-      "section": "4"
+     "texte": "« Serrer » une parole, c'est la mettre en lieu sûr, comme on serre de l'argent dans un coffre. La tentation arrive sans prévenir. Tu n'auras pas le temps de chercher. Il faut que ce soit déjà là."
     },
     {
-      "question": "Je lis mal. Que puis-je faire ?",
-      "choix": [
-        "Rien",
-        "Attendre le ciel",
-        "Écouter la Bible, ou demander qu'on me la lise"
-      ],
-      "reponse": 2,
-      "explication": "« La foi vient de ce qu'on entend » (Romains 10:17).",
-      "section": "6"
+     "sous_titre": "Elle éclaire"
     },
     {
-      "question": "J'ai manqué trois jours de lecture. Que faire ?",
-      "choix": [
-        "Tout rattraper ce soir",
-        "Reprendre aujourd'hui",
-        "Arrêter"
-      ],
-      "reponse": 1,
-      "explication": "Ce n'est pas une dette. C'est une table.",
-      "section": "7"
+     "texte": "« Ta parole est une lampe à mes pieds » (Psaume 119:105). Une lampe à la main n'éclaire pas toute la route. Elle montre où poser le pied. Dieu donne souvent assez de lumière pour un pas. Fais ce pas, et la lumière avance avec toi."
+    },
+    {
+     "sous_titre": "Elle change ce que l'on aime"
+    },
+    {
+     "texte": "« Aussi je hais toute voie de mensonge » (Psaume 119:104). Au début, on se retient de mentir. Un jour, on n'en a plus envie. Tu as peut-être remarqué cela avec la nourriture : quand on a goûté du bon pain, on laisse le pain moisi sans faire d'effort."
+    },
+    {
+     "sous_titre": "Elle voit clair"
+    },
+    {
+     "verset": "Hé 4:12"
+    },
+    {
+     "texte": "Il arrive qu'une page nous mette mal à l'aise. Ne ferme pas le livre. Un médecin appuie là où cela fait mal, et c'est pour soigner."
     }
-  ],
-  "devoir": [
-    "Lis l'Évangile de Marc, un petit passage chaque jour, à la même heure.",
-    "Apprends Jean 8:31-32 par cœur.",
-    "Vérifie dans la Bible une chose que tu as entendue cette semaine.",
-    "Demande à quelqu'un de lire avec toi une fois par semaine."
-  ],
-  "prieres_liees": [],
-  "source": "Thème et plan inspirés de « La Nouvelle Vie en Christ », volume 4 (Mark Robinson, Camino Global), manuel gratuit. Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
-  "date_ajout": "2026-11-24",
-  "relu": false
+   ],
+   "image": "/assets/etude-biblique/bible-surlignee.webp"
+  },
+  {
+   "numero": "4",
+   "titre": "Ceux qui vérifiaient l'apôtre",
+   "references": [
+    "Actes 17:11"
+   ],
+   "blocs": [
+    {
+     "texte": "Paul arrive à Bérée. Les gens l'écoutent avec joie. Puis ils font une chose étonnante. Ils rentrent, ils ouvrent les Écritures, et ils vérifient."
+    },
+    {
+     "verset": "Ac 17:11"
+    },
+    {
+     "texte": "La Bible ne dit pas qu'ils étaient méfiants. Elle dit qu'ils étaient « nobles ». Si l'on pouvait vérifier l'apôtre Paul, on peut vérifier un pasteur, un prophète, une vidéo et cette leçon."
+    },
+    {
+     "sous_titre": "Quatre questions"
+    },
+    {
+     "texte": "Est-ce en accord avec toute la Bible, ou seulement avec un morceau de verset ? Est-ce que Jésus est au centre, ou bien celui qui parle ? Quels fruits voit-on dans sa vie, avec l'argent, avec sa famille, avec les petits ? Et est-ce qu'on me demande de garder un secret, ou de désobéir à Dieu ?"
+    },
+    {
+     "texte": "Si la dernière réponse est oui, pars."
+    },
+    {
+     "sous_titre": "Le verset coupé en deux"
+    },
+    {
+     "texte": "Au désert, le diable a cité un psaume à Jésus. Le texte était exact, et l'usage était faux. Jésus a répondu : « Il est aussi écrit » (Matthieu 4:7). Garde ces quatre mots. Un verset seul peut servir à presque tout. Demande ce qui est « aussi écrit »."
+    },
+    {
+     "texte": "Fais de même avec les messages que l'on reçoit au téléphone. « Envoie ceci à dix personnes, ou un malheur t'arrivera. » Dieu ne parle pas ainsi. Efface, et dors bien."
+    }
+   ],
+   "image": "/assets/eglise/etude-biblique-en-groupe.webp"
+  },
+  {
+   "numero": "5",
+   "titre": "Il avait une habitude",
+   "references": [
+    "Ésaïe 55:10-11"
+   ],
+   "blocs": [
+    {
+     "texte": "Luc raconte que Jésus revient à Nazareth, et qu'il entre dans la synagogue « selon sa coutume » (Luc 4:16). Ces trois mots sont très beaux. Le Fils de Dieu avait une habitude."
+    },
+    {
+     "texte": "Enfant, il a grandi avec les Écritures. Au désert, elles étaient là. Sur la croix aussi, il a prié avec les mots d'un psaume."
+    },
+    {
+     "texte": "Si Jésus a eu besoin de cela, nous aussi."
+    },
+    {
+     "sous_titre": "La pluie et la graine"
+    },
+    {
+     "verset": "És 55:10-11"
+    },
+    {
+     "texte": "Tu liras parfois un chapitre, et tu ne sentiras rien. C'est normal. Celui qui sème ne voit rien non plus pendant des jours. La pluie travaille sous la terre. Personne ne se souvient de ce qu'il a mangé il y a trois mardis, et pourtant ce repas l'a tenu debout."
+    }
+   ],
+   "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
+  },
+  {
+   "numero": "6",
+   "titre": "Pourquoi nous ne lisons pas",
+   "references": [],
+   "blocs": [
+    {
+     "texte": "Soyons francs, et sans nous accuser."
+    },
+    {
+     "sous_titre": "« Je n'ai pas le temps »"
+    },
+    {
+     "texte": "Parfois, c'est vrai. Une mère avec trois petits enfants n'a pas une heure de silence. Alors cinq minutes suffisent, ou un psaume écouté pendant la cuisine. Dieu connaît ta journée. Mais regarde aussi le temps passé hier sur ton téléphone. Le chiffre est écrit quelque part dans les réglages."
+    },
+    {
+     "sous_titre": "« Je ne comprends pas »"
+    },
+    {
+     "texte": "Commence par Marc. Il est court, et il raconte. Quand une phrase est difficile, mets un petit signe dans la marge, et continue. On ne s'arrête pas de manger un poisson parce qu'il a des arêtes."
+    },
+    {
+     "sous_titre": "« Je ne sais pas bien lire »"
+    },
+    {
+     "texte": "Tu n'es pas loin derrière les autres. Pendant des siècles, la plupart des croyants ont écouté la Bible sans la lire. « La foi vient de ce qu'on entend » (Romains 10:17). Écoute-la sur un téléphone. Demande à un enfant de te la lire. Il en sera fier."
+    },
+    {
+     "sous_titre": "« Je n'ai pas envie »"
+    },
+    {
+     "texte": "Dis-le à Dieu, tel quel. Puis lis un petit passage quand même. L'appétit vient souvent en mangeant."
+    }
+   ],
+   "image": "/assets/objets-quotidien/telephone.webp"
+  },
+  {
+   "numero": "7",
+   "titre": "Quinze minutes, quatre gestes",
+   "references": [
+    "Josué 1:8"
+   ],
+   "blocs": [
+    {
+     "verset": "Jos 1:8"
+    },
+    {
+     "sous_titre": "Lire"
+    },
+    {
+     "texte": "Cinq minutes. Choisis un livre et suis-le, jour après jour. Lis lentement, à voix basse. Ne cherche pas à finir. Cherche à rencontrer."
+    },
+    {
+     "sous_titre": "Méditer"
+    },
+    {
+     "texte": "Cinq minutes. Méditer, ce n'est pas vider sa tête. C'est garder une phrase en bouche, comme un bonbon que l'on ne croque pas. Pose trois questions. Que dit ce texte de Dieu ? Que dit-il de moi ? Qu'est-ce que je fais aujourd'hui ?"
+    },
+    {
+     "sous_titre": "Garder"
+    },
+    {
+     "texte": "Trois minutes. Écris un verset sur un petit papier. Colle-le près du miroir. En une semaine, tu le sauras. En un an, tu en auras cinquante, et personne ne pourra te les prendre."
+    },
+    {
+     "sous_titre": "Faire"
+    },
+    {
+     "texte": "Deux minutes. Choisis un geste précis. « J'appelle mon frère avant midi. » Une parole que l'on n'applique jamais finit par faire du bruit pour rien."
+    },
+    {
+     "texte": "Tu as manqué trois jours ? Ne rattrape pas ton retard. Reprends aujourd'hui. Ce n'est pas une dette. C'est une table, et ta place est encore là."
+    }
+   ],
+   "image": "/assets/vie-chretienne/femme-lit-la-bible.webp"
+  },
+  {
+   "numero": "8",
+   "titre": "Pas seul dans la forêt",
+   "references": [],
+   "blocs": [
+    {
+     "texte": "Les quatre soldats se parlaient entre eux. Ils se confirmaient leur erreur. On peut donc se tromper à plusieurs. Il ne suffit pas d'avoir un groupe. Il faut un groupe qui ouvre le livre."
+    },
+    {
+     "texte": "Trouve une personne pour lire avec toi. Une fois par semaine, dites-vous deux choses : le verset qui vous a parlé, et ce que vous en avez fait."
+    },
+    {
+     "texte": "En famille, un quart d'heure suffit. Un enfant lit quelques lignes. Chacun dit un mot. On prie, et on s'arrête avant que les petits ne s'ennuient. Une courte joie vaut mieux qu'une longue corvée."
+    },
+    {
+     "texte": "Et accepte que quelqu'un te corrige. Celui qui n'écoute que les gens de son avis reste dans sa forêt."
+    }
+   ],
+   "image": "/assets/priere/priere-en-famille.webp"
+  },
+  {
+   "numero": "9",
+   "titre": "L'ordre d'arrêter",
+   "references": [
+    "Jean 8:36"
+   ],
+   "blocs": [
+    {
+     "texte": "Dans quelle guerre finie te bats-tu encore ?"
+    },
+    {
+     "texte": "Tu essaies peut-être de payer une faute que Jésus a déjà portée. « Tout est accompli » (Jean 19:30), a-t-il dit sur la croix. Tu te caches peut-être d'un Père qui t'attend. Tu vis peut-être selon l'ordre d'une personne qui n'est plus là, et dont la voix parle encore dans ta tête."
+    },
+    {
+     "verset": "Jn 8:36"
+    },
+    {
+     "texte": "Le vieux chef a fait un long voyage pour lire quelques lignes à un seul homme. Dieu a fait un voyage plus long que celui-là. Il est venu jusqu'à toi. Il tient l'ordre dans sa main : la guerre est finie, tu peux sortir."
+    },
+    {
+     "texte": "Onoda a posé son fusil. À toi maintenant. Ouvre la Bible à la première page de Marc. Il y a de la lumière au bord de la forêt."
+    }
+   ],
+   "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
+  }
+ ],
+ "sujets": [
+  {
+   "titre": "Pour la faim de la Parole",
+   "texte": "Prions pour que le Seigneur nous donne un vrai désir de lire et de méditer sa Parole chaque jour (Psaume 119:18)."
+  },
+  {
+   "titre": "Pour le discernement",
+   "texte": "Prions pour que nous sachions, comme les Béréens, vérifier tout enseignement par la Bible (Actes 17:11)."
+  },
+  {
+   "titre": "Pour ceux qui ne savent pas lire",
+   "texte": "Prions pour les croyants qui ne savent pas lire, afin que Dieu leur ouvre des moyens d'entendre et d'apprendre sa Parole (Romains 10:17)."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Que manquait-il à Hiroo Onoda ?",
+   "choix": [
+    "Du courage",
+    "Croire que la guerre était finie",
+    "Des armes"
+   ],
+   "reponse": 1,
+   "explication": "Il croyait que les papiers étaient un piège.",
+   "section": "1"
+  },
+  {
+   "question": "Que veut dire « demeurer » dans la parole de Jésus ?",
+   "choix": [
+    "Y habiter",
+    "La visiter le dimanche",
+    "La réciter vite"
+   ],
+   "reponse": 0,
+   "explication": "La liberté est au bout du chemin (Jean 8:31-32).",
+   "section": "1"
+  },
+  {
+   "question": "Pourquoi les Juifs de Bérée sont-ils appelés nobles ?",
+   "choix": [
+    "Ils étaient riches",
+    "Ils croyaient tout sans vérifier",
+    "Ils écoutaient avec joie, et ils vérifiaient"
+   ],
+   "reponse": 2,
+   "explication": "On peut vérifier un apôtre, un pasteur, et cette leçon (Actes 17:11).",
+   "section": "4"
+  },
+  {
+   "question": "Un message dit : « Envoie ceci à dix personnes, ou un malheur t'arrivera. » Que faire ?",
+   "choix": [
+    "L'effacer",
+    "L'envoyer vite",
+    "L'envoyer à cinq personnes"
+   ],
+   "reponse": 0,
+   "explication": "Dieu ne parle pas ainsi.",
+   "section": "4"
+  },
+  {
+   "question": "Je lis mal. Que puis-je faire ?",
+   "choix": [
+    "Rien",
+    "Attendre le ciel",
+    "Écouter la Bible, ou demander qu'on me la lise"
+   ],
+   "reponse": 2,
+   "explication": "« La foi vient de ce qu'on entend » (Romains 10:17).",
+   "section": "6"
+  },
+  {
+   "question": "J'ai manqué trois jours de lecture. Que faire ?",
+   "choix": [
+    "Tout rattraper ce soir",
+    "Reprendre aujourd'hui",
+    "Arrêter"
+   ],
+   "reponse": 1,
+   "explication": "Ce n'est pas une dette. C'est une table.",
+   "section": "7"
+  }
+ ],
+ "devoir": [
+  "Lis l'Évangile de Marc, un petit passage chaque jour, à la même heure.",
+  "Apprends Jean 8:31-32 par cœur.",
+  "Vérifie dans la Bible une chose que tu as entendue cette semaine.",
+  "Demande à quelqu'un de lire avec toi une fois par semaine."
+ ],
+ "prieres_liees": [],
+ "source": "Thème et plan inspirés de « La Nouvelle Vie en Christ », volume 4 (Mark Robinson, Camino Global), manuel gratuit. Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
+ "date_ajout": "2026-11-24",
+ "relu": false,
+ "appel": "La guerre était finie, mais un homme continuait à se battre dans la forêt, parce qu'il ne croyait pas la nouvelle. Voici la nouvelle : Jésus a déjà gagné. Tu peux sortir de la forêt, si tu le crois.",
+ "fin": "court",
+ "examen": "Contre qui te bats-tu encore, alors que Dieu a offert la paix ? Dans quel mensonge continues-tu à vivre, par habitude ? Pose ton arme."
 }
