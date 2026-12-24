@@ -6,91 +6,127 @@
  "auteur": "Yeshaya",
  "resume": "D'Isaac à la croix : pourquoi Jésus est appelé l'Agneau de Dieu, et ce que son sang a fait pour toi.",
  "decision": "Je donne mes fautes à Jésus, et je crois qu'il a payé pour moi.",
- "image": "/assets/jesus/jesus-portrait-serein.webp",
+ "image": "/assets/symboles/couronne-epines.webp",
  "verset_de_base": "Jn 1:29",
- "lecture_minutes": 16,
+ "lecture_minutes": 26,
  "objectifs": [
   "Connaître l'histoire de l'agneau, d'Abraham jusqu'à la croix.",
   "Voir pourquoi les sacrifices d'animaux ne suffisaient pas.",
   "Savoir ce que Jésus a fait pour toi à la croix.",
   "Ne plus vivre dans la honte des fautes pardonnées."
  ],
- "introduction": "Un père et son fils montent vers une montagne. Le fils porte le bois. Le père porte le feu et le couteau. Le garçon regarde autour de lui, et il demande : « Voici le feu et le bois ; mais où est l'agneau pour l'holocauste ? » (Genèse 22:7).\n\nCe fils s'appelle Isaac. Sa question traverse toute la Bible : où est l'agneau ? Des siècles plus tard, un homme montre Jésus du doigt, et il donne la réponse.",
+ "introduction": "Un père et son fils montent vers une montagne. Le fils porte le bois. Le père porte le feu et le couteau. Ils marchent ensemble. Puis le garçon regarde ce qu'ils ont dans les mains, et il voit qu'il manque quelque chose : « Voici le feu et le bois ; mais où est l'agneau pour l'holocauste ? »\n\nCe fils s'appelle Isaac. Il ne sait pas que sa question va traverser toute la Bible. On l'entendra en Égypte, une nuit de peur. On l'entendra devant l'autel d'Israël, pendant des siècles. Et un jour, au bord d'un fleuve, un homme tendra le doigt vers quelqu'un, et il donnera la réponse.\n\nDans cette leçon, nous allons suivre cette question, de la montagne d'Abraham jusqu'à la croix, et jusqu'au trône de Dieu. En chemin, nous comprendrons pourquoi il fallait du sang, pourquoi celui des animaux ne suffisait pas, et ce que Jésus a fait pour toi. À la fin, nous parlerons de cette honte qui revient parfois, même quand on a été pardonné.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Un agneau à la place d'un fils",
+   "titre": "La question d'Isaac : un agneau à la place d'un fils",
    "references": [
     "Genèse 22:8",
     "Exode 12:13"
    ],
    "blocs": [
     {
-     "sous_titre": "La réponse d'Abraham"
+     "sous_titre": "Trois jours de marche"
     },
     {
-     "texte": "Un holocauste est un sacrifice entièrement brûlé pour Dieu. Abraham répond à son fils :"
+     "texte": "Dieu a demandé à Abraham ce qu'il a de plus cher. Pendant trois jours, le père marche à côté de son fils. Nous ne savons pas ce qu'il lui dit en chemin. Mais nous connaissons la question du fils, et la réponse du père :"
     },
     {
-     "verset": "Gn 22:8"
+     "verset": "Gn 22:7-8"
     },
     {
-     "texte": "« Se pourvoira » veut dire que Dieu va lui-même trouver et donner l'agneau. Dieu a arrêté la main d'Abraham, et Isaac n'est pas mort. Un bélier a été offert à sa place. Bien plus tard, Dieu a donné son propre Fils pour nous."
+     "texte": "Un holocauste est un sacrifice entièrement brûlé pour Dieu. « Se pourvoira » veut dire que Dieu va lui-même trouver et donner l'agneau. Abraham ne voit rien encore. Il n'y a pas d'agneau sur le chemin. Il sait seulement à qui il fait confiance."
     },
     {
-     "sous_titre": "La nuit de la Pâque"
+     "texte": "Sur la montagne, au dernier moment, Dieu arrête sa main :"
     },
     {
-     "texte": "Le peuple d'Israël était esclave en Égypte. Dieu allait juger le pays. Dans chaque maison, le premier fils allait mourir. Mais Dieu a donné un moyen d'être protégé."
+     "verset": "Gn 22:12-13"
+    },
+    {
+     "texte": "« À la place de son fils. » Souligne ces mots dans ta tête. C'est la première fois que la Bible les dit aussi clairement : quelqu'un d'autre prend ma place, et moi, je redescends vivant de la montagne."
+    },
+    {
+     "texte": "Abraham avait dit à ses serviteurs : « nous reviendrons auprès de vous ». Il l'avait dit avant de monter, au pluriel, sans savoir comment Dieu ferait. La lettre aux Hébreux explique ce qu'il pensait : Dieu est capable de ressusciter les morts (Hébreux 11:19). Voilà une foi qui marche dans le noir en tenant la main de Dieu."
+    },
+    {
+     "texte": "Dieu a épargné le fils d'Abraham. Bien plus tard, il n'a pas épargné le sien."
+    },
+    {
+     "sous_titre": "Une nuit en Égypte"
+    },
+    {
+     "texte": "Plusieurs siècles passent. La famille d'Isaac est devenue un peuple, et ce peuple est esclave en Égypte. Pharaon refuse de le laisser partir. Une dernière nuit de jugement approche : dans chaque maison, le premier fils va mourir. Mais Dieu donne un moyen d'être protégé :"
+    },
+    {
+     "verset": "Ex 12:5-7"
     },
     {
      "verset": "Ex 12:13"
     },
     {
-     "texte": "Chaque famille prenait un agneau sans défaut. Elle mettait son sang autour de la porte. Quand Dieu voyait le sang, il passait par-dessus la maison."
+     "texte": "Chaque famille prend un agneau sans défaut. Elle met son sang autour de la porte. Cette nuit-là, dans toutes les maisons d'Égypte, il y a un mort. Chez les uns, c'est le fils. Chez les autres, c'est l'agneau."
     },
     {
-     "texte": "Dieu n'a pas dit : « Je verrai si votre famille est bonne. » Il a dit : « Je verrai le sang. »"
+     "texte": "Dieu n'a pas dit : « Je verrai si votre famille est bonne. » Il a dit : « je verrai le sang ». Derrière ces portes, il y avait sûrement des gens courageux et des gens qui tremblaient. La même marque les protégeait tous."
     },
     {
-     "texte": "Il a aussi donné un détail étonnant : il ne fallait briser aucun os de l'agneau (Exode 12:46). Garde-le en mémoire."
+     "sous_titre": "Un détail à garder"
+    },
+    {
+     "texte": "Dieu ajoute une consigne étonnante au sujet de l'agneau : « vous ne briserez aucun os » (Exode 12:46). Pourquoi ? Il ne l'explique pas. Mets ce détail dans ta poche. Nous en aurons besoin à la croix."
+    },
+    {
+     "texte": "Un agneau pour un fils. Un agneau pour une maison. Bientôt, il faudra un sacrifice pour tout un peuple."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Le sang qui ne suffisait pas",
+   "titre": "Encore et encore : le sang qui ne suffisait pas",
    "references": [
     "Hébreux 9:22",
     "Hébreux 10:4"
    ],
    "blocs": [
     {
-     "sous_titre": "Encore et encore"
+     "sous_titre": "Pourquoi tout ce sang ?"
     },
     {
-     "texte": "Après la sortie d'Égypte, le peuple offrait des animaux à Dieu, jour après jour. Pourquoi tout ce sang ?"
+     "texte": "Après la sortie d'Égypte, le peuple offre des animaux à Dieu, matin et soir, année après année. Cela nous choque. Nous aimerions une religion plus propre. Mais écoute ce que dit la lettre aux Hébreux :"
     },
     {
      "verset": "Hé 9:22"
     },
     {
-     "texte": "Le péché est grave. Il conduit à la mort. Dieu est juste, et il ne fait pas comme si le mal n'existait pas. Mais il est aussi plein d'amour. Il acceptait donc qu'une autre vie soit donnée à la place du coupable."
+     "texte": "Le péché n'est pas une petite tache que l'on frotte. Il détruit, et il conduit à la mort. Pense à un mensonge qui a cassé une famille, ou à un coup qu'un enfant n'a jamais oublié. Qui oserait dire : « Ce n'est rien » ? Dieu est juste. Il ne fait pas comme si le mal n'existait pas."
     },
     {
-     "sous_titre": "Une image, pas encore la réalité"
+     "texte": "Mais il est aussi plein d'amour. Il a donc accepté qu'une autre vie soit donnée à la place du coupable. Imagine cet homme qui amène son agneau. La bête n'a rien fait. Lui, il sait ce qu'il a fait. Il repart vivant, et il a compris ce que coûte le pardon."
+    },
+    {
+     "sous_titre": "L'ombre et le corps"
+    },
+    {
+     "verset": "Hé 10:1"
     },
     {
      "verset": "Hé 10:4"
     },
     {
-     "texte": "Le sang d'un animal ne peut pas enlever le péché d'un homme. Ces sacrifices étaient une image. Ils annonçaient quelqu'un de plus grand. Pendant des siècles, le peuple a attendu."
+     "texte": "Quand quelqu'un s'approche et que le soleil est derrière lui, tu vois d'abord son ombre sur le sol. L'ombre a sa forme. Elle annonce qu'il arrive. Mais tu ne peux pas embrasser une ombre. Tous ces sacrifices étaient l'ombre de quelqu'un."
+    },
+    {
+     "texte": "La preuve, c'est qu'il fallait recommencer. On ne paie pas deux fois une dette effacée. Si l'on revient chaque année, c'est que la dette est toujours là."
+    },
+    {
+     "texte": "Alors le peuple attendait. Et la question d'Isaac restait ouverte : où est l'agneau, le vrai ?"
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Voici l'Agneau",
+   "titre": "Un doigt tendu vers Jésus : voici l'Agneau",
    "references": [
     "Jean 1:29",
     "Ésaïe 53:4-7",
@@ -98,25 +134,37 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Le doigt de Jean-Baptiste"
+     "sous_titre": "Au bord du Jourdain"
     },
     {
-     "texte": "Jean-Baptiste baptisait dans le Jourdain. Il a vu Jésus venir vers lui."
+     "texte": "Jean-Baptiste baptise dans le fleuve. Il est fils de prêtre. Les agneaux, il sait à quoi ils servent. Un jour, il voit un homme venir vers lui, et il dit devant tous :"
     },
     {
      "verset": "Jn 1:29"
     },
     {
-     "texte": "Voilà la réponse à la question d'Isaac. « Ôter » veut dire enlever. Un agneau protégeait une maison. Jésus, lui, est donné pour le monde entier."
+     "texte": "Voilà la réponse, après tant de siècles. Isaac demandait : « Où est l'agneau ? » Jean répond : « Voici l'Agneau. » Et ce n'est pas un agneau de plus. C'est l'Agneau de Dieu, celui que Dieu donne lui-même, comme Abraham l'avait dit."
     },
     {
-     "sous_titre": "Annoncé sept cents ans avant"
+     "texte": "« Ôter » veut dire enlever. Les autres sacrifices couvraient la faute pour un temps. Lui l'emporte. Et regarde comme la porte s'élargit : un agneau pour un fils, puis pour une maison, puis pour un peuple. Maintenant, un Agneau pour le monde."
+    },
+    {
+     "texte": "Le lendemain, Jean l'a redit devant deux de ses disciples. Ils ont quitté Jean, et ils ont suivi Jésus. Voilà ce que l'on fait quand on a vraiment entendu cette phrase."
+    },
+    {
+     "sous_titre": "Écrit sept cents ans avant"
     },
     {
      "verset": "És 53:4-7"
     },
     {
-     "texte": "Ésaïe a écrit ces mots environ sept cents ans avant Jésus. Relis-les, et pense à la croix. Jésus n'a pas été pris par surprise. Il s'est donné lui-même."
+     "texte": "Lis ce texte lentement, et pense à la croix. Ésaïe l'a écrit environ sept cents ans avant Jésus. Compte les échanges : nos souffrances, et il les porte. Nos péchés, et il est blessé. Notre paix, et son châtiment. Partout, il y a « nous » d'un côté, et « lui » à notre place."
+    },
+    {
+     "texte": "« Nous étions tous errants comme des brebis. » Chacun a son chemin à lui. L'un se perd dans la colère, l'autre dans le mensonge, un autre dans l'orgueil d'être meilleur que ses voisins. Les chemins sont différents, mais le mot « tous » ne laisse personne dehors. Et un seul porte ce que tous ont fait."
+    },
+    {
+     "texte": "« Il n'a point ouvert la bouche. » Devant ses juges, Jésus aurait pu se défendre. Il s'est tu. On ne lui a pas pris sa vie par surprise. Il l'a donnée."
     },
     {
      "sous_titre": "Un prix plus grand que l'or"
@@ -125,13 +173,16 @@
      "verset": "1 P 1:18-19"
     },
     {
-     "texte": "« Racheter » veut dire payer un prix pour libérer quelqu'un. Le prix de ta liberté, ce n'est pas l'argent. C'est la vie de Jésus. Lui n'avait jamais péché. Il pouvait donc prendre la place des coupables."
+     "texte": "« Racheter » veut dire payer un prix pour libérer quelqu'un. L'or perd sa valeur, l'argent se vole. Pour toi, Dieu n'a pas sorti de l'or. On connaît la valeur d'une chose au prix que quelqu'un accepte de payer. Si tu crois que tu ne vaux rien, regarde ce que Dieu a payé."
+    },
+    {
+     "texte": "L'agneau devait être sans défaut. Jésus n'avait jamais péché. Il n'avait aucune faute à payer pour lui-même. Il pouvait donc payer pour nous."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Ce qui s'est passé à la croix",
+   "titre": "Aucun os brisé : ce qui s'est passé à la croix",
    "references": [
     "1 Corinthiens 5:7",
     "Jean 19:36",
@@ -140,22 +191,37 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Au moment de la Pâque"
+     "sous_titre": "Le jour de l'agneau"
     },
     {
-     "texte": "Jésus est mort au moment de la grande fête de la Pâque (Jean 19:14). Israël se souvenait alors des agneaux d'Égypte."
+     "texte": "Jean note le moment où Pilate livre Jésus : « C'était la préparation de la Pâque » (Jean 19:14). La ville est pleine de monde. Tout Israël se souvient de l'Égypte et des agneaux. Et l'Agneau de Dieu sort de la ville en portant sa croix. Isaac avait porté le bois. Jésus aussi le porte. Mais cette fois, aucune voix n'arrêtera la main."
     },
     {
      "verset": "1 Co 5:7"
     },
     {
-     "texte": "Les soldats sont venus casser les jambes des hommes crucifiés, pour qu'ils meurent plus vite. Mais Jésus était déjà mort. Ils ne lui ont pas brisé les os."
+     "sous_titre": "Le détail dans ta poche"
+    },
+    {
+     "texte": "Avant d'arriver à ce détail, reste un instant au pied de la croix. Autour de Jésus, tout le monde parle. Les chefs se moquent. Les soldats jouent ses vêtements. À côté de lui, un homme l'insulte. Mais un autre, condamné lui aussi, regarde, et il comprend :"
+    },
+    {
+     "verset": "Lc 23:41-43"
+    },
+    {
+     "texte": "« Nous recevons ce qu'ont mérité nos crimes ; mais celui-ci n'a rien fait de mal. » Voilà le coupable à côté de l'Agneau sans défaut. Il n'a rien à offrir. Il n'a même plus les mains libres. Il demande seulement que l'on se souvienne de lui. Et il est le premier à passer la porte, le jour même."
+    },
+    {
+     "texte": "Le soir approche. Pour que les crucifiés meurent plus vite, des soldats viennent leur briser les jambes. Ils le font au premier. Ils le font au deuxième. Ils arrivent à Jésus :"
+    },
+    {
+     "verset": "Jn 19:33"
     },
     {
      "verset": "Jn 19:36"
     },
     {
-     "texte": "Souviens-toi du détail donné en Égypte. Dieu l'avait dit plus de mille ans avant."
+     "texte": "Sors maintenant ce détail de ta poche. « Vous ne briserez aucun os. » Dieu l'avait dit en Égypte, plus de mille ans avant. Ces soldats romains ne connaissaient pas la consigne. Ils l'ont suivie sans le savoir. L'Agneau de la Pâque, c'était lui."
     },
     {
      "sous_titre": "Il a pris ta place"
@@ -164,25 +230,31 @@
      "verset": "2 Co 5:21"
     },
     {
-     "texte": "Jésus n'avait jamais fait de mal. Pourtant, il a porté notre péché. En échange, Dieu nous déclare justes, quand nous croyons en lui."
+     "texte": "Pense à Barabbas. Il était en prison pour meurtre, et il attendait sa peine. Ce matin-là, on a ouvert sa porte. Un autre allait mourir, et lui était libre (Luc 23:25). Il est peut-être le premier homme qui ait pu dire, à la lettre : « Jésus est mort à ma place. » Mais nous pouvons tous le dire après lui."
+    },
+    {
+     "texte": "Voici l'échange le plus étonnant du monde. Imagine deux cahiers. Dans le tien, il y a tout ce que tu as fait, dit et pensé, même ce que personne ne sait. Dans celui de Jésus, il n'y a pas une rature. À la croix, Jésus a pris ton cahier, et il a été traité comme si c'était le sien. À celui qui croit, Dieu donne le cahier de Jésus. Et il le regarde comme s'il l'avait écrit lui-même."
     },
     {
      "sous_titre": "Dieu reste juste"
     },
     {
-     "texte": "Un bon juge ne peut pas dire : « Ce crime n'est rien. » Alors, comment Dieu peut-il pardonner et rester juste ?"
+     "texte": "Une question sérieuse se pose. Si un juge libère un criminel en disant : « Ce n'est rien », il n'est pas bon. Il est injuste, et la victime pleure. Comment Dieu peut-il pardonner, et rester juste ?"
     },
     {
      "verset": "Rm 3:25-26"
     },
     {
-     "texte": "À la croix, le péché est jugé, et le pécheur qui croit est pardonné. Dieu n'a pas caché la dette. Il l'a payée lui-même."
+     "texte": "À la croix, le péché n'est pas caché sous un tapis. Il est jugé. Et le pécheur qui croit est pardonné. Dieu n'a pas fait semblant d'oublier la dette. Il l'a payée lui-même. Voilà pourquoi ton pardon est solide : il ne repose pas sur la bonne humeur de Dieu, mais sur sa justice."
+    },
+    {
+     "texte": "Alors, reste-t-il encore quelque chose à payer ?"
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "Une fois pour toutes",
+   "titre": "La chaise vide du temple : une fois pour toutes",
    "references": [
     "Hébreux 10:12",
     "Hébreux 9:14",
@@ -193,13 +265,16 @@
      "sous_titre": "Il s'est assis"
     },
     {
-     "texte": "Les prêtres d'Israël recommençaient chaque jour. Leur travail n'était jamais fini."
+     "texte": "Quand Dieu décrit les meubles du sanctuaire, il parle d'une table, d'un chandelier, d'autels. Il ne parle pas de chaise pour les prêtres. Ils se tenaient debout, et leur travail n'était jamais fini. Et Jésus ?"
     },
     {
-     "verset": "Hé 10:12"
+     "verset": "Hé 10:11-12"
     },
     {
-     "texte": "Jésus s'est assis, parce que son sacrifice est complet. Avant de mourir, il a dit : « Tout est accompli » (Jean 19:30). Tu n'as rien à ajouter."
+     "texte": "On s'assied quand le travail est terminé. Avant de mourir, Jésus a dit : « Tout est accompli » (Jean 19:30). Il n'a pas dit : « J'ai commencé, à toi de finir. » Tu n'as rien à ajouter."
+    },
+    {
+     "texte": "Au moment où il est mort, le grand voile du temple s'est déchiré « depuis le haut jusqu'en bas » (Marc 15:38). Ce rideau fermait l'endroit le plus saint. Un seul homme y entrait, une fois par an, avec du sang. Personne n'aurait pu le déchirer en partant d'en haut. C'est Dieu qui a ouvert. Depuis ce jour, tu n'as plus besoin de rester derrière le rideau."
     },
     {
      "sous_titre": "Une conscience propre"
@@ -208,19 +283,28 @@
      "verset": "Hé 9:14"
     },
     {
-     "texte": "La conscience, c'est cette voix en toi qui te dit que tu as mal agi. Beaucoup de chrétiens n'osent plus prier, parce qu'ils ont honte. Mais tu ne viens pas à Dieu parce que tu es assez bon. Tu viens parce que Jésus a donné son sang pour toi."
+     "texte": "La conscience, c'est cette voix en toi qui te dit que tu as mal agi. Elle est utile. Mais beaucoup de chrétiens n'osent plus prier, parce qu'elle répète toujours la même faute, même après le pardon. Ils se disent : « Quand je serai meilleur, je reviendrai. »"
+    },
+    {
+     "texte": "Ils ne reviendront jamais, s'ils attendent cela. On ne vient pas à Dieu parce qu'on est assez bon. On vient parce que Jésus a donné son sang."
+    },
+    {
+     "sous_titre": "La feuille clouée"
     },
     {
      "verset": "Col 2:13-14"
     },
     {
-     "texte": "Pense à une feuille où toutes tes dettes sont écrites. Dieu l'a clouée à la croix. La dette est effacée."
+     "texte": "Pense à une feuille où toutes tes dettes sont écrites, l'une sous l'autre, avec ton nom en haut. Dieu l'a clouée à la croix. Celui qui voudrait te la réclamer doit d'abord aller la chercher là, et passer devant Jésus."
+    },
+    {
+     "texte": "Mais que fait-il aujourd'hui, celui qui s'est assis ?"
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "L'Agneau est vivant",
+   "titre": "Au milieu du trône : l'Agneau est vivant",
    "references": [
     "Apocalypse 5:12",
     "Apocalypse 12:11",
@@ -228,25 +312,34 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Au centre du ciel"
+     "sous_titre": "Jean pleurait"
     },
     {
-     "texte": "Dans l'Apocalypse, Jean voit le ciel. Près du trône, il y a un Agneau. Il porte encore les marques de sa mort, mais il est debout. Il est vivant."
+     "texte": "L'apôtre Jean a reçu une vision du ciel. Il voit un livre fermé par sept sceaux, et personne n'est digne de l'ouvrir. Alors il pleure beaucoup. Un ancien lui dit de ne plus pleurer, car le lion de la tribu de Juda a vaincu. Jean lève les yeux pour voir un lion. Et que voit-il ?"
+    },
+    {
+     "verset": "Ap 5:6"
+    },
+    {
+     "texte": "Un agneau « comme immolé », et pourtant vivant. Il porte les marques de sa mort au centre même du trône. Le ciel n'a pas caché la croix. Il la chante :"
     },
     {
      "verset": "Ap 5:12"
     },
     {
-     "texte": "Au ciel, on chantera toujours ce que Jésus a fait à la croix."
+     "texte": "Voilà comment Dieu gagne : le lion a vaincu en se laissant immoler comme un agneau."
     },
     {
      "sous_titre": "Plus fort que l'accusateur"
     },
     {
-     "verset": "Ap 12:11"
+     "verset": "Ap 12:10-11"
     },
     {
-     "texte": "Satan rappelle tes fautes. Ne réponds pas : « Je suis quelqu'un de bien. » Réponds : « Jésus a donné son sang pour moi, et je lui appartiens. »"
+     "texte": "Satan est appelé « l'accusateur ». Il connaît tes fautes, et il choisit bien son heure : la nuit, avant la prière, le jour où tu veux servir Dieu. Que lui répondre ? Ne lui dis pas : « Je suis quelqu'un de bien. » Il a la liste. Réponds : « Tout cela est vrai, et Jésus l'a payé. Je lui appartiens. »"
+    },
+    {
+     "texte": "C'est ainsi qu'ils l'ont vaincu, « à cause du sang de l'agneau ». Pas à cause de leurs cris."
     },
     {
      "sous_titre": "Vraiment libre"
@@ -255,13 +348,13 @@
      "verset": "Jn 8:34-36"
     },
     {
-     "texte": "Jésus te libère de la faute et du pouvoir du péché. Tu n'es plus un esclave. Vis donc comme une personne libre."
+     "texte": "Jésus te libère de la faute. Il te libère aussi du maître qui te poussait à la commettre. La nuit de la Pâque, les familles d'Israël ne sont pas restées en Égypte. Elles ont mangé l'agneau, les souliers aux pieds et le bâton à la main, prêtes à partir. Celui qui est sauvé par le sang sort du pays de l'esclavage. Quel est le pays que tu dois quitter ?"
     }
    ]
   },
   {
    "numero": "7",
-   "titre": "Des questions que tu te poses",
+   "titre": "Deux questions qui reviennent la nuit",
    "references": [
     "Hébreux 10:18",
     "Romains 8:1",
@@ -272,59 +365,80 @@
      "sous_titre": "Dois-je encore offrir des sacrifices pour mes péchés ?"
     },
     {
-     "texte": "Non. Certaines personnes offrent un animal ou de l'argent pour payer leurs fautes, ou pour calmer des esprits. La Bible répond :"
+     "texte": "Certaines personnes offrent un animal ou de l'argent pour payer leurs fautes, ou pour calmer des esprits. D'autres se punissent elles-mêmes : elles se privent, elles se rabaissent, elles travaillent sans repos à l'église pour se faire pardonner. La Bible répond :"
     },
     {
      "verset": "Hé 10:18"
     },
     {
-     "texte": "Tu peux dire merci à Dieu. Tu n'as plus rien à payer."
+     "texte": "Si l'on retourne vers l'ombre quand la personne est arrivée, on lui tourne le dos. Tu peux donner à Dieu par amour. Tu peux lui dire merci. Mais tu n'as plus rien à payer."
     },
     {
      "sous_titre": "Pourquoi est-ce que je me sens encore coupable ?"
     },
     {
-     "texte": "Peut-être as-tu une faute à avouer à Dieu, ou un tort à réparer. Fais-le. Mais si tu l'as déjà fait, crois ce que Dieu dit."
+     "texte": "Commence par une question honnête. Y a-t-il une faute que tu n'as pas avouée à Dieu ? Un tort que tu peux réparer ? Un objet à rendre, une personne à qui demander pardon ? Alors ta conscience fait son travail. Écoute-la, et fais ce pas."
+    },
+    {
+     "texte": "Mais si tu l'as déjà fait, et que la honte revient quand même, ce n'est plus la voix de Dieu. Crois ce qu'il dit, plutôt que ce que tu ressens :"
     },
     {
      "verset": "Rm 8:1"
     },
     {
-     "texte": "Tes sentiments changent. La parole de Dieu ne change pas."
+     "verset": "1 Jn 3:20"
     },
     {
-     "verset": "1 Jn 3:20"
+     "texte": "Tes sentiments montent et descendent. La parole de Dieu ne bouge pas. Et Dieu est plus grand que ton cœur. Il savait tout de toi quand il a donné l'Agneau. Il ne découvrira rien demain qui le fasse changer d'avis."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "Cette semaine",
+   "titre": "Cette semaine, une feuille et un mot",
    "references": [],
    "blocs": [
     {
-     "texte": "Écris sur une feuille les fautes qui te font encore honte. Demande pardon à Dieu. Puis écris dessus : « Jésus a payé. » Ensuite, déchire la feuille."
+     "sous_titre": "Trois petits pas"
     },
     {
-     "texte": "Lis le récit de la croix dans Jean 19, lentement."
+     "texte": "Prends une feuille. Écris les fautes qui te font encore honte. Demande pardon à Dieu, une par une. Puis écris par-dessus, en grand : « Jésus a payé. » Ensuite, déchire la feuille, et ne la recolle pas dans ta tête."
     },
     {
-     "texte": "Dis merci à Jésus à voix haute, avec tes propres mots."
+     "texte": "Lis le récit de la croix dans Jean 19, lentement. Arrête-toi quand tu rencontres un mot de cette leçon : la Pâque, les os, « Tout est accompli »."
+    },
+    {
+     "texte": "Dis merci à Jésus à voix haute, avec tes propres mots. Et s'il y a quelqu'un à qui tu refuses ton pardon, parle de lui à l'Agneau qui t'a pardonné."
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Ce que tu gardes",
+   "titre": "Dieu a pourvu : ce que tu gardes",
    "references": [
     "Jean 1:29"
    ],
    "blocs": [
     {
-     "texte": "Isaac demandait où était l'agneau. Jean-Baptiste a répondu en montrant Jésus. Les animaux offerts ne pouvaient pas enlever le péché. Jésus l'a fait, une fois pour toutes. Reçois son pardon, et vis libre."
+     "sous_titre": "La question a trouvé sa réponse"
+    },
+    {
+     "texte": "Un garçon montait une montagne, le bois sur le dos, et il demandait : « Où est l'agneau ? » Son père a répondu que Dieu s'en occuperait lui-même. Abraham a donné un nom à ce lieu : Jehova-Jiré, l'Éternel pourvoira."
+    },
+    {
+     "texte": "Dieu a pourvu. Un bélier pour Isaac. Un agneau pour chaque maison d'Israël. Et pour le monde, son propre Fils."
     },
     {
      "verset": "Jn 1:29"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Le péché est grave, et le sang des animaux ne pouvait pas l'enlever. Jésus, sans défaut, a pris ta place. Il l'a fait une fois pour toutes, et il s'est assis. Il est vivant au milieu du trône. Tu n'as rien à payer, et l'accusateur n'a plus rien à réclamer."
+    },
+    {
+     "texte": "Isaac est redescendu vivant de la montagne, parce qu'un autre était resté sur l'autel. Toi aussi, tu peux redescendre. Laisse là-haut ta faute et ta honte. Quelqu'un les a prises."
     }
    ]
   }

@@ -8,13 +8,19 @@
  "decision": "Je m'appuie sur Jésus seul pour être sauvé, et pas sur ce que je fais.",
  "image": "/assets/symboles/agneau.webp",
  "verset_de_base": "Ex 12:13",
- "lecture_minutes": 13,
+ "lecture_minutes": 22,
  "titre_original": "The Blood (sermon n° 228, 1858)",
- "introduction": "C'est la nuit, en Égypte. Les portes sont fermées. Dieu va passer pour juger le pays. À l'intérieur d'une maison, une famille attend. Elle ne voit pas ce qui se passe dehors. Mais il y a une marque sur la porte : le sang d'un agneau.\n\nDieu a dit : « je verrai le sang, et je passerai par-dessus vous » (Exode 12:13). En 1858, le pasteur anglais Charles Spurgeon a prêché sur cette phrase. Voici son message, en français simple. La leçon « Où est l'agneau ? » raconte toute l'histoire de l'agneau. Spurgeon, lui, pose une seule question : sur quoi t'appuies-tu pour être sauvé ?",
+ "objectifs": [
+  "Comprendre pourquoi le sang de Jésus peut sauver.",
+  "Reconnaître ce que tu ajoutes, en secret, à ce que Jésus a fait.",
+  "Savoir qu'aucun péché n'est trop grand pour lui.",
+  "Trouver le repos : c'est Dieu qui voit le sang."
+ ],
+ "introduction": "C'est la nuit, en Égypte. Les portes sont fermées. Dieu va passer pour juger le pays. À l'intérieur d'une maison, une famille mange à la hâte, les souliers aux pieds. Elle ne voit pas ce qui se passe dehors. Mais il y a une marque sur sa porte : le sang d'un agneau. Et Dieu a dit : « je verrai le sang, et je passerai par-dessus vous ».\n\nLe 12 décembre 1858, à Londres, Charles Spurgeon a prêché sur cette phrase dans la grande salle de Surrey Gardens. Dans cette leçon, c'est lui qui te parle, en français simple et en plus court.\n\nIl ne raconte pas toute l'histoire de l'agneau : la leçon « Où est l'agneau ? » s'en charge. Il pose une seule question : sur quoi t'appuies-tu pour être sauvé ? Il avance en quatre pas. D'abord, le sang lui-même. Ensuite, ce que ce sang peut faire. Puis la seule condition que Dieu a mise. Enfin, la leçon à garder.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le sang de Jésus",
+   "titre": "Une vieille histoire toujours neuve : le sang de Jésus",
    "references": [
     "Jean 1:29",
     "Hébreux 4:15",
@@ -23,31 +29,64 @@
    ],
    "blocs": [
     {
-     "texte": "Pour Israël, c'était le sang d'un agneau. Pour nous, c'est le sang de Jésus. Quand la Bible parle de son sang, elle parle de sa vie, donnée pour nous à la croix."
+     "sous_titre": "Rien de mieux à raconter"
+    },
+    {
+     "texte": "En préparant ce message, je me suis dit : tu vas encore raconter une vieille histoire. J'ai alors ouvert un livre, et j'y ai lu ceci."
+    },
+    {
+     "texte": "Judson était missionnaire en Birmanie. Il avait beaucoup souffert pour son Maître. Après trente ans d'absence, il rentre en Amérique, et une grande foule vient de loin pour l'écouter. Il se lève. Pendant un quart d'heure, il parle du Sauveur, de ce qu'il a fait pour nous et de ce que nous lui devons. Puis il s'assied, très ému."
+    },
+    {
+     "texte": "Sur le chemin du retour, un ami lui dit : « Les gens sont déçus. Ils voulaient autre chose, une histoire. » Il répond : « Je leur en ai donné une, la plus saisissante que l'on puisse imaginer. » L'ami insiste : « Ils l'avaient déjà entendue. Ils voulaient du nouveau, de la part d'un homme qui revient de l'autre bout du monde. » Et Judson dit : « Alors je suis heureux qu'ils puissent dire ceci : un homme est revenu de l'autre bout du monde, et il n'avait rien de meilleur à raconter que l'amour de Jésus qui meurt pour nous. »"
+    },
+    {
+     "texte": "Si Judson n'a rien trouvé de mieux après trente ans, je reviens moi aussi à ce vieux sujet, qui est toujours neuf."
+    },
+    {
+     "verset": "Ex 12:13"
+    },
+    {
+     "texte": "Pour Israël, c'était le sang d'un agneau. Pour nous, c'est le sang de l'Agneau de Dieu. Quand la Bible parle de son sang, elle parle de sa vie, donnée pour nous à la croix."
     },
     {
      "verset": "Jn 1:29"
     },
     {
+     "texte": "Regardons-le de près. Je veux te montrer cinq choses."
+    },
+    {
      "sous_titre": "Dieu l'a choisi"
     },
     {
-     "texte": "Jésus n'est pas venu contre la volonté du Père. C'est le Père qui l'a envoyé. Tu peux donc être tranquille. Celui qui juge le péché est aussi celui qui a donné le Sauveur."
+     "texte": "Jésus n'est pas venu en cachette, ni contre la volonté du Père. C'est le Père qui l'a envoyé. Avant même que le monde existe, il l'avait choisi pour être notre Sauveur."
+    },
+    {
+     "texte": "Tu peux donc être tranquille. Quand tu te réfugies en Jésus, tu ne présentes pas à Dieu une chose qui pourrait lui déplaire. Celui qui juge le péché est aussi celui qui a donné le Sauveur."
     },
     {
      "sous_titre": "Il était innocent"
     },
     {
-     "texte": "L'agneau devait être sans défaut. Jésus n'avait jamais péché. Il n'est pas mort pour ses fautes, mais pour les nôtres. Pierre l'écrit : « lui juste pour des injustes » (1 Pierre 3:18)."
+     "texte": "L'agneau devait être sans défaut. J'imagine le père de famille, en Égypte, au moment de tuer l'agneau. Il se dit : « Cette pauvre bête ne meurt pas parce qu'elle a mal agi. Elle me montre que je suis coupable, et que je méritais de mourir ainsi. »"
+    },
+    {
+     "texte": "Tourne maintenant les yeux vers la croix. Jésus n'avait jamais péché. Il a été tenté comme nous, et le mal n'a trouvé chez lui aucun endroit où poser le pied :"
     },
     {
      "verset": "Hé 4:15"
     },
     {
+     "texte": "Il n'est pas mort pour ses fautes. Il est mort pour les nôtres, « lui juste pour des injustes » (1 Pierre 3:18)."
+    },
+    {
      "sous_titre": "Il est Dieu"
     },
     {
-     "texte": "Pourquoi la mort d'un seul homme peut-elle sauver tant de gens ? Parce que cet homme est aussi Dieu. Voilà pourquoi son sacrifice a une valeur sans limite. Aucun péché n'est plus grand que lui."
+     "texte": "Quelqu'un demande : « D'où vient que ce sang a une telle puissance ? » C'est que cet homme est aussi Dieu. S'il n'était qu'un homme, même le meilleur de tous, je n'oserais pas te dire de te confier en lui."
+    },
+    {
+     "texte": "Approche-toi de la croix. Regarde cet homme épuisé, qui gémit, qui saigne et qui meurt. C'est lui qui a créé le monde. C'est lui qui porte l'univers. Peux-tu imaginer un péché plus haut que Dieu ? Une faute plus profonde que lui ? Alors, il n'y a pas de péché trop grand pour ce Sauveur."
     },
     {
      "verset": "Hé 7:25"
@@ -56,22 +95,40 @@
      "sous_titre": "Une seule fois"
     },
     {
-     "texte": "En Israël, on offrait des animaux encore et encore. Jésus s'est offert une seule fois. Il a dit : « Tout est accompli » (Jean 19:30). Il ne manque rien."
+     "texte": "En Israël, on offrait un agneau le matin et un agneau le soir. Celui d'aujourd'hui servait pour aujourd'hui. Mais demain ? Demain, il fallait recommencer. Jésus, lui, s'est offert une seule fois. Et il a dit : « Tout est accompli » (Jean 19:30)."
     },
     {
      "verset": "Hé 10:14"
     },
     {
+     "texte": "Le chemin entre Dieu et l'homme est terminé. Le vêtement qui doit te couvrir est complet : n'y couds pas un morceau de tes vieux habits. Que cette parole sonne à tes oreilles : tout est accompli."
+    },
+    {
      "sous_titre": "Le Père a dit oui"
     },
     {
-     "texte": "Comment savoir si Dieu a accepté ce sacrifice ? Regarde le tombeau vide. En ressuscitant Jésus, le Père a montré que tout était payé."
+     "texte": "Jésus est mort, et on l'a mis au tombeau. Mais comment savoir si Dieu a accepté ce sacrifice ? Il manquait encore une signature. Dieu l'a mise le troisième jour. Un ange est descendu du ciel, et il a roulé la pierre. Quand Jésus est sorti vivant, le Père a dit devant tous : la dette est payée."
+    },
+    {
+     "texte": "Si tu viens aujourd'hui vers Dieu en lui parlant du sang de son Fils, il ne te renverra pas. Il faudrait pour cela qu'il se contredise lui-même."
+    },
+    {
+     "sous_titre": "Reste un moment devant la croix"
+    },
+    {
+     "texte": "Et pourtant, j'ai peur de ne pas avoir réussi à te le faire voir. Arrête-toi une minute. Au milieu, il y a un homme couronné d'épines. Ses mains n'avaient fait que du bien, et elles sont clouées au bois. Sa tête retombe sur sa poitrine. Ce n'est pas un conte. C'était un vrai homme, et c'était une vraie croix."
+    },
+    {
+     "texte": "Dis-toi simplement ceci : « La mort de cet homme est tout mon espoir. Si je veux être sauvé, je dois m'appuyer sur ce qu'il a souffert pour moi. »"
+    },
+    {
+     "texte": "Maintenant que tu l'as vu, demandons-nous ce que ce sang peut faire."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "Le sang seul",
+   "titre": "De l'or sur la porte ? Le sang seul",
    "references": [
     "Actes 4:12",
     "1 Corinthiens 3:11",
@@ -82,13 +139,13 @@
      "sous_titre": "Rien d'autre sur la porte"
     },
     {
-     "texte": "Pense à cette nuit en Égypte. Une famille aurait pu mettre de l'or sur sa porte. L'or est beau, mais il n'aurait protégé personne. Dieu avait demandé le sang."
+     "texte": "Imagine, cette nuit-là, un Israélite qui n'écoute pas. Il se dit : « Du sang, ce n'est pas beau. Je vais plutôt décorer ma porte avec des bijoux d'or et d'argent. » Sa porte aurait été la plus belle de la rue. Et sa famille aurait été perdue. Dieu avait demandé le sang."
     },
     {
      "verset": "Ac 4:12"
     },
     {
-     "texte": "Tes bonnes actions ne peuvent pas te sauver. Tes larmes ne le peuvent pas non plus. Ton baptême et ta place à l'église ne le peuvent pas non plus. Ces choses ont leur importance. Mais elles ne sont pas ton Sauveur."
+     "texte": "Tes bonnes actions ne peuvent pas te sauver. Tes larmes et tes prières non plus. Ton baptême, le repas du Seigneur et ta place à l'église ne le peuvent pas davantage. Je ne dis pas de mal de ces choses. Elles sont bonnes. Mais garde-les à leur place. Si tu bâtis ton salut sur elles, elles te lâcheront le jour où tu en auras le plus besoin."
     },
     {
      "verset": "1 Co 3:11"
@@ -97,37 +154,52 @@
      "sous_titre": "Rien à ajouter"
     },
     {
-     "texte": "On dit parfois : « Je compte sur Jésus, et aussi un peu sur moi. » Spurgeon répond avec force : c'est Jésus seul. Si tu ajoutes tes mérites à ce qu'il a fait, tu dis que son œuvre ne suffit pas."
+     "texte": "« Très bien, dit quelqu'un. Mes œuvres ne me sauvent pas. Je vais donc compter sur Jésus, et aussi un peu sur elles. » Non. Le sang de Jésus ne veut pas d'associé. Voici ce que valent nos plus belles œuvres quand nous les posons à côté des siennes :"
     },
     {
      "verset": "Es 64:5"
     },
     {
-     "sous_titre": "Quatre pièges"
+     "texte": "Vas-tu coudre un vêtement sale sur le vêtement sans tache que Jésus te donne ? Si tu ajoutes tes mérites à ce qu'il a fait, tu dis que son œuvre ne suffit pas. Jésus seul. Jésus seul. Jésus seul. Voilà le rocher."
     },
     {
-     "texte": "Spurgeon connaît bien notre cœur. Il montre quatre pièges."
+     "texte": "Notre cœur accepte cela avec la bouche, puis il cherche une petite porte de derrière. Je connais ces portes. En voici quatre."
     },
     {
-     "texte": "Premier piège : « Je ne regrette pas assez mes péchés. » Oui, il faut se détourner du mal. Mais ce ne sont pas tes larmes qui te sauvent. C'est la mort de Jésus."
+     "sous_titre": "« Je ne regrette pas assez mes péchés »"
     },
     {
-     "texte": "Deuxième piège : « Je n'aime pas assez Jésus. » Dieu n'a pas dit : « Je verrai la force de votre amour. » Il a dit : « je verrai le sang »."
+     "texte": "« Je pourrais croire en Jésus si je sentais mieux mon péché. » Tu fais alors de ta tristesse une moitié de sauveur. C'est le sang qui sauve, et non tes larmes. C'est la mort de Christ, et non ta repentance. Oui, il faut se détourner du mal. Mais beaucoup de gens sont restés dans l'angoisse parce qu'ils regardaient leur repentance plus que Jésus."
     },
     {
-     "texte": "Troisième piège : « Ma foi est trop petite. » Ta foi n'est pas ton Sauveur. Elle est seulement la main qui s'accroche à lui. Même une main qui tremble peut tenir une corde solide."
+     "sous_titre": "« Je n'aime pas assez Jésus »"
     },
     {
-     "texte": "Quatrième piège : « Je ne ressens rien. » Tes sentiments montent et descendent. Ce que Jésus a fait ne change pas."
+     "texte": "« Je ne mesure pas la valeur de son sang comme je le devrais, alors je n'ose pas croire. » C'est la même erreur, avec un autre habit. Dieu n'a pas dit : « Je verrai combien vous appréciez ce sang. » Il a dit : « je verrai le sang »."
     },
     {
-     "texte": "Spurgeon raconte ce qui lui arrivait à lui-même. Il pensait à Jésus, et il était plein de joie. Puis il se mettait à penser à sa joie, et elle s'en allait. Alors, regarde Jésus, et ne te regarde pas toi-même."
+     "sous_titre": "« Ma foi est trop petite »"
+    },
+    {
+     "texte": "« Avec plus de foi, j'aurais de l'espoir. » Je te demande de croire, mais je te demande de ne pas regarder ta foi. Elle n'est pas ton sauveur. Elle ne peut pas se suspendre à elle-même : elle doit s'accrocher à Christ. Ce n'est pas la force de ta main sur lui qui te sauve. C'est la force de sa main sur toi."
+    },
+    {
+     "texte": "Voici ce qui m'arrive parfois, à moi qui te parle. La joie remplit mon cœur. Puis, après un moment, elle s'en va. J'en cherche la raison, et je la trouve. La joie était venue parce que je pensais à Christ. Et quand j'ai commencé à penser à ma joie, ma joie s'est enfuie."
+    },
+    {
+     "sous_titre": "« Je n'ai pas vécu ce que d'autres ont vécu »"
+    },
+    {
+     "texte": "« Si j'avais eu telle expérience, ou telle qualité, je pourrais croire. » Mon ami, Dieu n'a pas dit : « Je verrai ton expérience. » Il a dit : « je verrai le sang ». Cherche à grandir dans la foi, l'amour et l'espérance, autant que tu le peux. Mais ne mets jamais ces belles choses là où doit être le sang de Christ."
+    },
+    {
+     "texte": "Le sang sauve seul. Mais peut-il sauver quelqu'un comme toi ?"
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Le sang suffit",
+   "titre": "Aucun cas trop difficile : le sang suffit",
    "references": [
     "1 Jean 1:7",
     "Jean 10:28",
@@ -141,58 +213,88 @@
      "verset": "1 Jn 1:7"
     },
     {
-     "texte": "La Bible dit « tout péché ». Tu as peut-être menti, volé, trompé ou fait couler le sang. Tu as peut-être insulté Dieu pendant des années. Le sang de Jésus peut te laver. Viens comme tu es, et il te changera."
+     "texte": "La Bible dit « tout péché ». Tu vis peut-être dans le mal depuis soixante-dix ans. Tu as peut-être insulté Dieu presque autant de fois que tu as respiré. Tu l'as nié, tu as fait souffrir ses serviteurs. Tu as trompé ta femme ou ton mari. Tes mains ont peut-être fait couler le sang. Je te le dis : cela aussi, le sang de Jésus peut le laver."
+    },
+    {
+     "texte": "Il n'existe pas de maladie de l'âme que ce médecin ne sache pas guérir. Il n'y a pas un homme sur la terre que ce sang ne puisse laver. Viens donc comme tu es, et il te changera."
     },
     {
      "sous_titre": "Avec certitude"
     },
     {
-     "texte": "Le père de famille, en Égypte, ne devait pas se dire : « J'espère que Dieu tiendra parole. » Dieu avait promis. La marque était sur la porte."
+     "texte": "Beaucoup de gens disent : « J'espère que Jésus me sauvera. » Ils croient être humbles. Mais si un ami te fait une promesse, et que tu lui réponds : « J'espère que tu la tiendras », que penses-tu de lui ? Tu doutes de sa parole."
+    },
+    {
+     "texte": "L'Israélite qui croyait Dieu ne se disait pas, derrière sa porte : « Espérons que cela marche. » Il disait : « La marque est là. Dieu a promis. Je suis en sécurité. »"
     },
     {
      "verset": "Jn 10:28"
     },
     {
-     "texte": "Ne dis donc pas : « Jésus me sauvera peut-être. » S'il est ton Sauveur, crois sa promesse."
+     "texte": "Je n'ai pas l'ombre d'un doute : si tu te confies en lui, il te sauvera. Il n'a jamais trahi sa parole, et il ne commencera pas par toi."
     },
     {
      "sous_titre": "Entièrement"
     },
     {
+     "texte": "Autrefois, en Angleterre, un croyant a été conduit devant l'évêque Bonner. Il a dit sa foi en Christ. Bonner lui a répondu : « Tu es un hérétique, et tu seras damné. » L'homme lui a cité la Bible, dans une vieille traduction : il n'y a maintenant aucune damnation pour ceux qui croient en Jésus-Christ. Dans ta Bible, tu lis :"
+    },
+    {
      "verset": "Rm 8:1"
     },
     {
-     "texte": "Paul écrit : « aucune condamnation ». Il n'en reste pas une petite partie à payer. Celui qui est en Jésus est entièrement pardonné."
+     "texte": "« Aucune condamnation. » Il n'en reste pas une petite partie à payer. Cette nuit-là, en Égypte, personne n'a été touché dans les maisons marquées. Celui qui est en Jésus-Christ est sauvé tout entier."
+    },
+    {
+     "texte": "Tu me dis : « C'est trop beau. Il doit y avoir une condition. » Oui. Il y en a une. Et c'est le plus beau point de ce message."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "C'est Dieu qui regarde",
+   "titre": "Dehors, sur la porte : c'est Dieu qui regarde",
    "references": [
     "Hébreux 9:24"
    ],
    "blocs": [
     {
-     "texte": "Voici le plus beau point du message. La famille était à l'intérieur de la maison. Le sang était dehors, sur la porte. Elle ne le voyait donc pas. Mais Dieu le voyait."
+     "sous_titre": "Une condition étonnante"
     },
     {
-     "texte": "Dieu n'a pas dit : « Quand vous verrez le sang. » Il a dit : « je verrai le sang »."
+     "texte": "Relis lentement la promesse : « je verrai le sang, et je passerai par-dessus vous ». Qui doit voir le sang ? Dieu n'a pas dit : « Quand vous verrez le sang. » Il a dit : « je verrai »."
+    },
+    {
+     "texte": "La famille était à l'intérieur. Le sang était dehors, sur les poteaux et sur le linteau, au-dessus de la porte. Même en se penchant, un enfant assis à table ne le voyait pas. Mais il était en sécurité, parce que Dieu, lui, le voyait."
+    },
+    {
+     "sous_titre": "Il regarde toujours"
+    },
+    {
+     "texte": "Et nous ?"
     },
     {
      "verset": "Hé 9:24"
     },
     {
-     "texte": "Certains jours, ta foi est faible. Tu ne sens rien, et tu ne vois rien. Mais Jésus est devant le Père, pour toi. Dieu voit toujours ce que son Fils a fait."
+     "texte": "Jésus est devant le Père, pour nous. Dieu a toujours sous les yeux ce que son Fils a fait au Calvaire. Certains jours, l'œil de ta foi est trouble. Tu ne sens rien, tu ne vois rien. Mais l'œil de Dieu n'est jamais trouble. Ton salut ne dépend pas de la clarté de ton regard. Il dépend du sien."
     },
     {
-     "texte": "Si tu doutes ce soir, prie ainsi : « Seigneur, je ne vois pas clair. Mais toi, tu vois ce que Jésus a fait pour moi. Pardonne-moi à cause de lui. »"
+     "texte": "Quelle sécurité pour celui qui s'appuie sur Jésus !"
+    },
+    {
+     "sous_titre": "Une prière pour les jours de doute"
+    },
+    {
+     "texte": "Si tu doutes ce soir, mets-toi à genoux et dis : « Seigneur, aie pitié de moi à cause de ce sang. Je ne le vois pas comme je le voudrais. Mais toi, tu le vois, et tu as promis de passer par-dessus ceux qu'il protège. Pardonne-moi à cause de lui seul. »"
+    },
+    {
+     "texte": "Il me reste à te dire ce qu'il faut emporter chez toi."
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "Ce que tu gardes",
+   "titre": "Rien dans mes mains : ce que tu gardes",
    "references": [
     "Actes 16:31"
    ],
@@ -201,25 +303,40 @@
      "sous_titre": "Si tu es déjà chrétien"
     },
     {
-     "texte": "Regarde la croix chaque jour, et pas seulement le jour où tu as cru. Sers Dieu, prie, grandis. Mais ne mets jamais ces choses à la place de Jésus."
+     "texte": "Je me prêche à moi-même avant de te prêcher. Il m'arrive de demander au Saint-Esprit de nettoyer mon cœur d'un mauvais désir. C'est une bonne prière. Puis je me retrouve plein de doutes. Pourquoi ? Parce que j'ai tellement regardé le travail de l'Esprit en moi que je l'ai mis à la place du travail de Christ pour moi. Même les plus belles œuvres de Dieu dans ma vie ne sont pas mon Sauveur."
     },
     {
-     "texte": "Spurgeon prend une image. Un mari offre des bijoux à sa femme. Elle aime tellement les bijoux qu'elle oublie son mari. La joie et la paix sont des cadeaux de Jésus. N'oublie pas celui qui les donne."
+     "texte": "Tu dis parfois : « Aujourd'hui, je ne peux pas croire comme hier. Hier, je sentais une telle douceur ! » Mais le sang de Jésus ne te sauve pas mieux dans tes bons jours que dans tes mauvais jours. Appuie-toi sur lui quand tu chantes. Appuie-toi sur lui quand tu pleures."
+    },
+    {
+     "texte": "Un auteur, monsieur Brooks, prend cette image. Un mari aime sa femme, et il lui offre des bijoux. Mais elle se met à regarder ses bagues, et elle finit par oublier son mari. Que fera-t-il ? Par amour, il les lui retirera peut-être, pour retrouver son cœur. La joie et la paix sont des bijoux de Jésus. N'oublie pas celui qui les donne."
+    },
+    {
+     "texte": "Du premier jour au dernier, le chrétien peut chanter ces deux lignes : « Je n'apporte rien dans mes mains, je m'accroche seulement à ta croix. »"
     },
     {
      "sous_titre": "Si tu n'as pas encore cru"
     },
     {
-     "texte": "Ne cherche pas d'abord à devenir meilleur. Tu ne pourras jamais payer ta dette. Jésus l'a payée. Tourne-toi vers lui, et fais-lui confiance."
+     "texte": "J'ai un mot pour toi aussi, qui te sens coupable et qui trembles. Ce sang purifie de tout péché, et il peut purifier les tiens. Tu me réponds : « Mais je ne sens même pas que j'ai besoin de lui. » Alors n'apporte pas tes sentiments. Viens sans eux."
+    },
+    {
+     "texte": "Tu demandes : « Que dois-je faire ? » Tu dois cesser de vouloir te sauver par ce que tu fais. Reçois d'abord Christ. Ensuite, tu pourras le servir autant que tu voudras."
     },
     {
      "verset": "Ac 16:31"
     },
     {
-     "texte": "Dis-lui maintenant : « Seigneur Jésus, je n'ai rien à t'offrir. Je compte sur toi seul. Sauve-moi, et conduis ma vie. Amen. »"
+     "texte": "Dis-lui maintenant : « Seigneur, tu m'as montré quelque chose de moi-même. Montre-moi quelque chose de mon Sauveur. Je n'ai rien d'autre sur quoi m'appuyer. Je me confie en toi. »"
     },
     {
-     "texte": "La marque est sur la porte. Dieu la voit. Tu peux te reposer."
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Reviens dans la maison d'Égypte. Dehors, il fait nuit. L'enfant regarde son père. Il ne voit pas la marque. Son père non plus, maintenant que la porte est fermée. Mais ils savent qu'elle est là, et Dieu la voit."
+    },
+    {
+     "texte": "Garde ces quatre choses. Ce sang est celui de l'Agneau que Dieu a choisi. Il sauve seul, sans rien que tu y ajoutes. Il suffit, pour le pire des pécheurs. Et c'est Dieu qui le regarde. La marque est sur la porte. Tu peux te reposer."
     }
    ]
   }

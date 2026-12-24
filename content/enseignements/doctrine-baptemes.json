@@ -8,18 +8,18 @@
  "decision": "Je cherche à vivre tout ce que Dieu donne : le baptême d'eau et la puissance du Saint-Esprit.",
  "image": "/assets/eglise/bapteme-en-bassin.webp",
  "verset_de_base": "Mt 3:11",
- "lecture_minutes": 24,
+ "lecture_minutes": 27,
  "objectifs": [
   "Comprendre le sens du mot « baptême » et pourquoi la Bible parle de plusieurs baptêmes.",
   "Connaître le sens et les conditions du baptême d'eau chrétien.",
   "Comprendre ce qu'est le baptême du Saint-Esprit, son but et comment le demander.",
   "Comprendre le baptême de feu et savoir ce qu'il faut faire concrètement."
  ],
- "introduction": "Au bord du Jourdain, un homme vêtu de poils de chameau crie dans le désert. Des foules viennent, et il les plonge dans l'eau. Puis il annonce quelqu'un de plus grand que lui : « Lui, il vous baptisera du Saint-Esprit et de feu. »\n\nLa Bible parle donc de plusieurs baptêmes. Beaucoup de chrétiens se posent des questions. Faut-il être plongé dans l'eau ? Le baptême sauve-t-il ? Qu'est-ce que le baptême du Saint-Esprit ? Nous allons lire les textes ensemble. Je te dirai ce que Yeshaya enseigne. Je te dirai aussi, honnêtement, où d'autres chrétiens sincères pensent autrement. Nous ne voulons pas gagner une dispute. Nous voulons comprendre la Parole, et lui obéir.",
+ "introduction": "Au bord du Jourdain, un homme crie. Il porte un vêtement de poils de chameau et une ceinture de cuir. Des foules descendent vers lui, avouent leurs péchés, et il les plonge dans l'eau. On pourrait croire qu'il est le personnage principal. Mais il parle de quelqu'un d'autre, « plus puissant » que lui : « Lui, il vous baptisera du Saint-Esprit et de feu. »\n\nDe l'eau, l'Esprit, du feu. La Bible parle donc de plusieurs baptêmes, et beaucoup de chrétiens se posent des questions. Faut-il être plongé dans l'eau ? Le baptême sauve-t-il ? Qu'est-ce que le baptême du Saint-Esprit ? Ce feu doit-il me faire peur ?\n\nNous allons lire les textes ensemble, dans l'ordre : d'abord le sens du mot, puis le baptême de Jean, le baptême d'eau, le baptême du Saint-Esprit et le baptême de feu. Je te dirai ce que Yeshaya enseigne. Je te dirai aussi, honnêtement, où d'autres chrétiens sincères pensent autrement. Nous ne cherchons pas à gagner une dispute. Nous voulons comprendre la Parole, et lui obéir.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Un tissu plongé dans la couleur",
+   "titre": "Un tissu plongé dans la couleur : ce que veut dire « baptême »",
    "references": [
     "Hébreux 6:1-2",
     "Marc 10:38-39"
@@ -29,34 +29,40 @@
      "sous_titre": "Le sens du mot"
     },
     {
-     "texte": "Le mot « baptême » vient d'un mot grec qui veut dire plonger. Plonge un tissu blanc dans une teinture rouge. Il ressort rouge. Il a pris la couleur de la teinture. Être baptisé, c'est donc être plongé, et en ressortir marqué."
+     "texte": "Prends un tissu blanc. Plonge-le dans une cuve de teinture rouge. Quand tu le ressors, il est toujours le même tissu, et pourtant il n'est plus le même. Il a pris la couleur de ce qui l'entourait."
     },
     {
-     "sous_titre": "Un enseignement de base"
+     "texte": "Le mot « baptême » vient d'un mot grec qui veut dire plonger. Être baptisé, c'est être plongé dans quelque chose, et en ressortir marqué. Garde cette image. À chaque baptême dont parle la Bible, tu pourras demander : dans quoi est-on plongé, et quelle couleur en garde-t-on ?"
     },
     {
-     "texte": "La lettre aux Hébreux place « la doctrine des baptêmes » parmi les bases de la foi. Une doctrine, c'est un enseignement. Un nouveau croyant a donc besoin de comprendre ce sujet."
+     "sous_titre": "Une des premières pierres"
     },
     {
      "verset": "Hé 6:1-2"
     },
     {
-     "sous_titre": "Plusieurs baptêmes"
+     "texte": "Une doctrine, c'est un enseignement. La lettre aux Hébreux place « la doctrine des baptêmes » parmi les bases de la foi, tout de suite après la repentance et la foi en Dieu. Ce sujet n'est donc pas réservé aux spécialistes. Un nouveau croyant a le droit de le comprendre."
     },
     {
-     "texte": "Dans la Bible, le baptême ne parle pas toujours d'eau. Un jour, Jésus a utilisé ce mot pour parler de ses souffrances et de sa mort."
+     "sous_titre": "Un baptême sans eau"
+    },
+    {
+     "texte": "Attention, dans la Bible, le baptême ne parle pas toujours d'eau. Un jour, Jacques et Jean demandent à Jésus les meilleures places dans sa gloire. Il leur répond par une question :"
     },
     {
      "verset": "Mc 10:38-39"
     },
     {
-     "texte": "Nous allons voir quatre baptêmes : celui de Jean, le baptême d'eau, le baptême du Saint-Esprit et le baptême de feu."
+     "texte": "Jésus a déjà été baptisé dans le Jourdain. De quel baptême parle-t-il donc ? De ses souffrances. Il va être plongé dans la douleur et dans la mort, tout entier, pour nous. Avant de nous demander d'entrer dans l'eau, il est descendu plus bas que nous."
+    },
+    {
+     "texte": "Nous allons voir quatre baptêmes. Le premier nous ramène au bord du fleuve."
     }
    ]
   },
   {
    "numero": "2",
-   "titre": "L'homme du désert",
+   "titre": "L'homme du désert : le baptême de Jean",
    "references": [
     "Matthieu 3:1-12",
     "Marc 1:4-8",
@@ -65,49 +71,61 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Le messager"
+     "sous_titre": "Une voix qui crie"
     },
     {
-     "texte": "Jean-Baptiste vivait dans le désert. Il mangeait des sauterelles et du miel sauvage. Il disait aux gens de se repentir, car le royaume de Dieu était proche. Les gens avouaient leurs péchés, et Jean les baptisait dans le Jourdain."
+     "verset": "Mt 3:1-6"
     },
     {
-     "verset": "Mt 3:1-12"
+     "texte": "Jean n'a pas de belle maison ni de beaux habits. Il mange des sauterelles et du miel sauvage. Pourtant, Jérusalem se vide pour venir l'écouter. Pourquoi ? Parce qu'il dit la vérité que personne n'ose dire : vous avez besoin de changer, et le Roi arrive."
     },
     {
      "sous_titre": "Un baptême pour se préparer"
     },
     {
-     "texte": "Par ce baptême, les gens disaient : « Je me détourne de mon péché. J'attends celui qui vient. » Jean préparait la venue de Jésus. Il savait que Jésus était plus grand que lui."
+     "texte": "Que disait une personne qui entrait dans l'eau avec Jean ? Elle disait : « Je me détourne de mon péché, et j'attends celui qui vient. » C'était un baptême d'attente, comme on nettoie la maison avant l'arrivée d'un grand invité."
     },
     {
-     "verset": "Mc 1:4-8"
+     "verset": "Mc 1:7-8"
     },
     {
-     "sous_titre": "Les disciples d'Éphèse"
+     "texte": "Jean connaît sa place. Il ne retient personne pour lui-même. Il montre quelqu'un de plus grand."
     },
     {
-     "texte": "Plus tard, à Éphèse, Paul rencontre environ douze hommes. Ils connaissent seulement le baptême de Jean. Ils n'ont même pas entendu parler du Saint-Esprit. Paul leur explique que Jean annonçait Jésus. Alors ils sont baptisés au nom du Seigneur Jésus. Paul pose les mains sur eux, et le Saint-Esprit vient sur eux."
+     "sous_titre": "Douze hommes à Éphèse"
     },
     {
-     "verset": "Ac 19:1-6"
+     "texte": "Des années plus tard, Paul rencontre à Éphèse quelques disciples. Quelque chose l'étonne chez eux, et il leur pose une question :"
     },
     {
-     "texte": "Le baptême de Jean était bon. Mais il préparait autre chose. Un baptême reçu sans connaître Jésus ne remplace pas le baptême chrétien."
+     "verset": "Ac 19:2-3"
     },
     {
-     "sous_titre": "Jésus descend dans l'eau"
+     "texte": "Ces hommes ont nettoyé la maison, et ils ne savent pas que l'invité est arrivé. Paul leur explique que Jean annonçait Jésus. Alors tout avance :"
     },
     {
-     "texte": "Jésus vient aussi vers Jean pour être baptisé. Il n'a aucun péché. Mais il se met à côté des pécheurs qu'il vient sauver. Quand il sort de l'eau, l'Esprit descend sur lui comme une colombe. Et le Père dit : « Celui-ci est mon Fils bien-aimé. »"
+     "verset": "Ac 19:5-6"
+    },
+    {
+     "texte": "Le baptême de Jean était bon. Mais il préparait autre chose. Un geste religieux reçu sans connaître Jésus ne remplace pas la foi en Jésus, ni le baptême qu'il demande."
+    },
+    {
+     "sous_titre": "Jésus dans la file"
+    },
+    {
+     "texte": "Il y a pourtant un baptême de Jean qui ne ressemble à aucun autre. Un jour, Jésus vient au fleuve. Il n'a rien à avouer. Il descend quand même dans l'eau, à la place où descendent les pécheurs :"
     },
     {
      "verset": "Mt 3:16-17"
+    },
+    {
+     "texte": "Le Fils est dans l'eau, l'Esprit descend sur lui, et la voix du Père vient du ciel. Plus tard, Jésus demandera de baptiser « au nom du Père, du Fils et du Saint-Esprit ». C'est ce baptême que nous allons regarder maintenant."
     }
    ]
   },
   {
    "numero": "3",
-   "titre": "Le baptême d'eau",
+   "titre": "Descendre et remonter : le baptême d'eau",
    "references": [
     "Matthieu 28:19-20",
     "Romains 6:3-4",
@@ -125,13 +143,10 @@
      "verset": "Mt 28:19-20"
     },
     {
-     "texte": "Le baptême est un ordre du Seigneur. Un soldat ne dit pas : « Je suis dans l'armée, mais je refuse l'uniforme. »"
+     "texte": "Ce sont parmi les dernières paroles de Jésus sur la terre. Le baptême n'est donc pas une option pour chrétiens très motivés. Un soldat ne dit pas : « Je suis dans l'armée, mais je refuse l'uniforme. »"
     },
     {
      "sous_titre": "Ce qu'il montre"
-    },
-    {
-     "texte": "Tu descends dans l'eau : ton ancienne vie est enterrée avec Jésus. Tu remontes : tu commences une vie nouvelle avec lui. Le baptême montre au-dehors ce que Dieu a fait au-dedans."
     },
     {
      "verset": "Rm 6:3-4"
@@ -140,22 +155,46 @@
      "verset": "Col 2:12"
     },
     {
+     "texte": "Tu descends : l'ancienne vie est enterrée avec Jésus. Tu remontes : une vie nouvelle commence avec lui. Le baptême montre au-dehors ce que Dieu a fait au-dedans. Reprends l'image du tissu. Dans quoi es-tu plongé ? Dans la mort et la résurrection de Jésus. Quelle couleur gardes-tu ? La sienne."
+    },
+    {
      "sous_titre": "Ce qu'il ne fait pas"
     },
     {
-     "texte": "Le baptême d'eau ne sauve pas. Nous sommes sauvés par la grâce, par le moyen de la foi. C'est le don de Dieu. Le brigand sur la croix n'a pas été baptisé, et Jésus lui a promis le paradis."
+     "texte": "Le baptême d'eau ne sauve pas. Nous sommes sauvés par la grâce, par le moyen de la foi :"
     },
     {
      "verset": "Ép 2:8-9"
     },
     {
-     "texte": "Alors pourquoi se faire baptiser ? D'abord, parce que Jésus l'a demandé. Ensuite, parce que tu montres ta foi devant tout le monde. On n'est pas baptisé pour être sauvé. On est baptisé parce qu'on est sauvé."
+     "texte": "Souviens-toi du brigand crucifié à côté de Jésus. Il n'avait plus le temps d'être baptisé, ni de réparer sa vie. Il a seulement fait confiance. Et Jésus lui a promis : « tu seras avec moi dans le paradis » (Luc 23:43)."
     },
     {
-     "texte": "Dans les Actes, Pierre parle du baptême « pour le pardon de vos péchés ». Certains chrétiens pensent que le baptême est nécessaire pour être sauvé. D'autres pensent qu'il montre la foi et le changement de vie qui reçoivent le pardon. Yeshaya enseigne cette deuxième position."
+     "texte": "Alors pourquoi se faire baptiser ? Parce que Jésus le demande. Et parce que tu dis ainsi ta foi devant tout le monde. On n'est pas baptisé pour être sauvé. On est baptisé parce qu'on est sauvé."
+    },
+    {
+     "sous_titre": "Un homme heureux sur la route"
+    },
+    {
+     "texte": "Pour voir un baptême de près, montons sur un char. Un haut fonctionnaire de la reine d'Éthiopie rentre chez lui. Il a fait un long voyage pour adorer Dieu à Jérusalem, et il lit le prophète Ésaïe sans le comprendre. Philippe court vers lui et lui demande s'il comprend ce qu'il lit. L'homme répond : « Comment le pourrais-je, si quelqu'un ne me guide ? » (Actes 8:31)."
+    },
+    {
+     "texte": "Il est instruit, il est puissant, et il accepte d'être enseigné. Philippe part du texte qu'il a sous les yeux, et il lui annonce Jésus. Un peu plus loin, ils voient de l'eau. C'est l'Éthiopien qui la montre le premier. Personne ne l'a poussé. Celui qui a compris qui est Jésus cherche l'eau des yeux."
+    },
+    {
+     "texte": "Et comment repart-il ? La Bible dit qu'il poursuit sa route « joyeux » (Actes 8:39). Philippe n'est plus là. Il n'y a autour de lui ni église ni chorale. Mais il a trouvé celui qu'il cherchait."
+    },
+    {
+     "sous_titre": "Le verset qui fait réfléchir"
+    },
+    {
+     "texte": "Quelqu'un te dira peut-être : « Et la parole de Pierre, le jour de la Pentecôte ? » La question est bonne. Lisons :"
     },
     {
      "verset": "Ac 2:38"
+    },
+    {
+     "texte": "« Pour le pardon de vos péchés. » Certains chrétiens comprennent que le baptême est nécessaire pour être sauvé. D'autres pensent qu'il montre la foi et le changement de vie par lesquels on reçoit le pardon. Yeshaya enseigne cette deuxième position. Regarde l'ordre de la phrase : Pierre commence par « Repentez-vous ». Et chez Corneille, nous le verrons, l'Esprit est donné avant l'eau."
     },
     {
      "sous_titre": "Être plongé, ou recevoir un peu d'eau ?"
@@ -164,37 +203,46 @@
      "texte": "Ici, les chrétiens ne font pas tous la même chose. Certaines églises versent un peu d'eau sur la tête, souvent sur celle d'un bébé. D'autres plongent dans l'eau une personne qui croit déjà."
     },
     {
-     "texte": "Yeshaya enseigne la deuxième pratique, pour trois raisons. Le mot « baptiser » veut dire plonger. Philippe et l'Éthiopien sont descendus tous les deux dans l'eau. Et dans le Nouveau Testament, les gens entendent l'Évangile et croient avant d'être baptisés."
+     "texte": "Yeshaya enseigne la deuxième pratique, pour trois raisons. La première, c'est le sens du mot : baptiser veut dire plonger. La deuxième, c'est ce que font Philippe et l'Éthiopien. Ils ne prennent pas un peu d'eau dans une coupe, ils y descendent tous les deux :"
     },
     {
-     "verset": "Ac 8:36-39"
+     "verset": "Ac 8:36-38"
     },
     {
-     "texte": "Certains parlent des « maisons » baptisées, comme celle du gardien de prison de Philippes. Ils pensent qu'il y avait peut-être des bébés. Mais le texte dit que Paul a annoncé la parole à tous ceux de cette maison."
+     "texte": "La troisième raison est dans ce même récit. L'homme demande ce qui l'empêche d'être baptisé, et Philippe répond : « Si tu crois de tout ton cœur, cela est possible. » Dans le Nouveau Testament, on entend l'Évangile, on croit, puis on est baptisé."
     },
     {
-     "verset": "Ac 16:25-34"
+     "texte": "D'autres rappellent que des familles entières ont été baptisées, comme celle du gardien de prison de Philippes, et qu'il y avait peut-être des bébés. Le texte ne le dit pas. Il dit ceci :"
     },
     {
-     "texte": "Restons respectueux. Beaucoup de chrétiens sincères baptisent les bébés, et ils s'appuient sur d'autres textes. Nous ne jugeons pas leur foi. Lis toi-même la Bible, et demande à Dieu de te guider."
+     "verset": "Ac 16:32-34"
+    },
+    {
+     "texte": "La parole a d'abord été annoncée « à tous ceux qui étaient dans sa maison », et la joie est venue avec la foi. Restons pourtant respectueux. Beaucoup de chrétiens sincères baptisent les bébés, et ils s'appuient sur d'autres textes. Nous ne jugeons pas leur foi. Lis la Bible toi-même, et demande à Dieu de te conduire."
     },
     {
      "sous_titre": "Quand se faire baptiser ?"
     },
     {
-     "texte": "L'Éthiopien a été baptisé tout de suite. Le gardien de prison a été baptisé la même nuit. Dans la Bible, on n'attend pas des années. On demande deux choses : croire, et se détourner du péché."
+     "texte": "L'Éthiopien a été baptisé dès qu'il a cru, au bord de la route. Le gardien de prison a été baptisé la même nuit, alors que les plaies de Paul venaient d'être lavées. Dans la Bible, on n'attend pas des années. On demande deux choses : croire, et se détourner du péché."
     },
     {
-     "texte": "Une église sage prépare la personne en quelques rencontres. Elle vérifie qu'elle comprend ce qu'elle fait. C'est une bonne chose. Mais ne fais pas attendre quelqu'un sans raison."
+     "texte": "Une église sage prépare la personne en quelques rencontres, et vérifie qu'elle comprend ce qu'elle fait. C'est une bonne chose. Mais ne faisons pas attendre quelqu'un sans raison."
     },
     {
-     "texte": "Dans certaines familles, le baptême coûte cher. On peut être chassé de chez soi. Si c'est ton cas, ne porte pas ce poids seul. Parle à ton pasteur, et prépare ce pas avec lui. Et si un frère est chassé, ouvre-lui ta maison."
+     "sous_titre": "Quand le baptême coûte cher"
+    },
+    {
+     "texte": "Dans certaines familles, descendre dans l'eau peut coûter une maison, un héritage, parfois davantage. Si c'est ton cas, ne porte pas ce poids seul. Parle à ton pasteur, et prépare ce pas avec lui. Et nous qui n'avons rien risqué, écoutons bien : si un frère est chassé de chez lui, notre porte doit être la première à s'ouvrir."
+    },
+    {
+     "texte": "L'eau dit à qui j'appartiens. Mais où trouver la force de vivre ce que j'ai dit ? Jean l'avait annoncé : quelqu'un vient, et il a mieux que de l'eau."
     }
    ]
   },
   {
    "numero": "4",
-   "titre": "Le baptême du Saint-Esprit",
+   "titre": "Attendez à Jérusalem : le baptême du Saint-Esprit",
    "references": [
     "Actes 1:4-8",
     "Actes 2:1-4",
@@ -208,73 +256,97 @@
      "sous_titre": "La promesse du Père"
     },
     {
-     "texte": "Avant de monter au ciel, Jésus demande à ses disciples de rester à Jérusalem, et d'attendre. Il leur promet qu'ils seront baptisés du Saint-Esprit. Il leur dit aussi pourquoi : ils recevront une puissance, et ils seront ses témoins."
+     "texte": "Jésus est ressuscité. Ses disciples l'ont vu, ils savent tout, ils pourraient courir l'annoncer. Et il leur demande d'attendre :"
     },
     {
-     "verset": "Ac 1:4-8"
+     "verset": "Ac 1:4-5"
+    },
+    {
+     "texte": "Attendre quoi ? La force. Car connaître la vérité ne suffit pas pour la porter jusqu'au bout du monde :"
+    },
+    {
+     "verset": "Ac 1:8"
+    },
+    {
+     "texte": "Retiens le but : « vous serez mes témoins ». Cette puissance n'est pas donnée pour se montrer, ni pour impressionner les autres. Elle est donnée pour parler de Jésus. Suivons maintenant la promesse, de ville en ville."
     },
     {
      "sous_titre": "À Jérusalem"
     },
     {
-     "texte": "Le jour de la Pentecôte, les disciples sont tous remplis du Saint-Esprit. Ils se mettent à parler dans d'autres langues, comme l'Esprit le leur donne."
+     "verset": "Ac 2:1-4"
     },
     {
-     "verset": "Ac 2:1-4"
+     "texte": "Un bruit comme celui d'un grand vent, des langues comme du feu, et des hommes simples qui parlent des merveilles de Dieu dans les langues de gens venus de partout. Dehors, certains se moquent : ils ont trop bu ! Pierre se lève et explique que Dieu tient une vieille promesse, celle du prophète Joël. Ce jour-là, environ trois mille personnes se tournent vers Jésus. Voilà à quoi sert la puissance."
+    },
+    {
+     "texte": "Pierre avait eu peur d'une servante. Quelques semaines plus tard, il parle de Jésus devant toute une foule. L'homme est le même. Mais le tissu a été plongé dans la couleur."
     },
     {
      "sous_titre": "En Samarie"
     },
     {
-     "texte": "Des gens ont cru, et ils ont été baptisés d'eau. Pierre et Jean viennent prier pour eux. Ils posent les mains sur eux, et ces croyants reçoivent le Saint-Esprit."
+     "verset": "Ac 8:14-17"
     },
     {
-     "verset": "Ac 8:14-17"
+     "texte": "Ces gens ont cru, et ils ont été baptisés d'eau. Pierre et Jean prient encore pour eux, et ils reçoivent le Saint-Esprit."
     },
     {
      "sous_titre": "Chez Corneille"
     },
     {
-     "texte": "Pierre parle encore, et le Saint-Esprit descend sur tous ceux qui l'écoutent. Ils ne sont même pas encore baptisés d'eau. On les entend parler en langues et louer Dieu."
+     "texte": "Corneille est un officier romain. Pierre est en train de parler dans sa maison, et il n'a pas le temps de finir :"
     },
     {
      "verset": "Ac 10:44-48"
     },
     {
+     "texte": "Pour comprendre la surprise de ce jour, il faut savoir qu'un Juif n'entrait pas chez un étranger. Pierre lui-même a eu besoin d'une vision, répétée trois fois, pour accepter d'y aller. Et voici que Dieu donne à ces étrangers le même Esprit qu'aux apôtres, sans leur demander d'abord de devenir comme eux. Pierre a compris : si Dieu les a reçus, qui suis-je pour leur refuser l'eau ?"
+    },
+    {
+     "texte": "Cette fois, l'Esprit vient avant l'eau. Dieu ne se laisse pas enfermer dans une méthode."
+    },
+    {
      "sous_titre": "À Éphèse"
     },
     {
-     "texte": "Paul pose les mains sur les disciples d'Éphèse. Le Saint-Esprit vient sur eux. Ils parlent en langues, et ils prophétisent. Prophétiser, c'est dire un message que Dieu donne."
+     "texte": "Nous connaissons déjà ces douze hommes. Quand Paul pose les mains sur eux, ils parlent en langues et prophétisent (Actes 19:6). Prophétiser, c'est dire un message que Dieu donne."
     },
     {
-     "verset": "Ac 19:6"
+     "texte": "Quatre villes, et l'ordre n'est pas toujours le même. Mais partout, on voit et on entend que quelque chose s'est passé."
     },
     {
      "sous_titre": "Ce que Yeshaya enseigne"
     },
     {
-     "texte": "Quand tu crois en Jésus, le Saint-Esprit vient habiter en toi. C'est la nouvelle naissance. Le baptême du Saint-Esprit est une autre expérience. Dieu te remplit de puissance, pour que tu parles de Jésus. Le parler en langues peut accompagner cette expérience. Elle est pour tous les croyants, aujourd'hui encore."
+     "texte": "Quand tu crois en Jésus, le Saint-Esprit vient habiter en toi. C'est la nouvelle naissance. Le baptême du Saint-Esprit est une autre expérience : Dieu te remplit de puissance, pour que tu parles de Jésus. Le parler en langues peut accompagner cette expérience. Elle est pour tous les croyants, aujourd'hui encore. Pierre l'a dit à la foule : « la promesse est pour vous, pour vos enfants, et pour tous ceux qui sont au loin » (Actes 2:39)."
     },
     {
-     "texte": "Tous les chrétiens ne comprennent pas ce sujet de la même façon. Certains pensent qu'on reçoit ce baptême au moment où l'on croit, et que les langues ne sont pas un signe nécessaire. Mais nous sommes d'accord sur une chose : chaque chrétien a besoin de la puissance du Saint-Esprit."
+     "texte": "Tous les chrétiens ne comprennent pas ce sujet de la même façon. Certains pensent que l'on reçoit ce baptême au moment où l'on croit, et que les langues ne sont pas un signe nécessaire. Ne nous méprisons pas les uns les autres. Nous sommes d'accord sur l'essentiel : chaque chrétien a besoin de la puissance du Saint-Esprit, et doit la demander."
     },
     {
      "sous_titre": "Comment le demander ?"
     },
     {
-     "texte": "Jésus dit que le Père donne le Saint-Esprit à ceux qui le lui demandent."
+     "verset": "Lc 11:11-13"
     },
     {
-     "verset": "Lc 11:13"
+     "texte": "Relis la question de Jésus. Un enfant demande du poisson. Quel père lui donnerait un serpent ? Certains ont peur de demander l'Esprit, comme s'ils risquaient de recevoir autre chose. Jésus répond à cette peur : tu demandes à ton Père."
     },
     {
-     "texte": "Demande simplement, avec foi. Tu peux prier seul, ou avec des frères et des sœurs. Ne te force pas. N'imite pas les sons des autres. Laisse l'Esprit agir. Ensuite, continue de marcher chaque jour avec Dieu. Ce baptême n'est pas un diplôme. C'est un début."
+     "texte": "Regarde aussi ce que faisaient les disciples pendant les dix jours où ils ont attendu. Ils étaient ensemble, et ils priaient « d'un commun accord » (Actes 1:14). Ils n'ont pas fabriqué le vent. Ils ont ouvert les voiles."
+    },
+    {
+     "texte": "Demande donc simplement, avec foi, seul ou avec des frères et des sœurs. Ne te force pas. N'imite pas les sons des autres. Ne crois pas que Dieu t'aime moins si rien d'extraordinaire ne se passe ce soir. Continue de demander, et continue de lui obéir. Ce baptême n'est pas un diplôme que l'on accroche au mur. C'est un départ."
+    },
+    {
+     "texte": "Jean avait dit : « du Saint-Esprit ». Mais sa phrase ne s'arrêtait pas là."
     }
    ]
   },
   {
    "numero": "5",
-   "titre": "Le baptême de feu",
+   "titre": "L'or dans le creuset : le baptême de feu",
    "references": [
     "Matthieu 3:11-12",
     "Malachie 3:2-3",
@@ -290,52 +362,61 @@
      "verset": "Mt 3:11-12"
     },
     {
-     "texte": "Jean parle du blé et de la paille. Le paysan garde le blé, et il brûle la paille. Les chrétiens comprennent ce feu de deux façons. Pour certains, il parle seulement du jugement de ceux qui refusent Jésus. Pour d'autres, il parle aussi du travail du Saint-Esprit, qui nous purifie. Purifier, c'est rendre propre. La Bible parle de ces deux feux."
+     "texte": "Jean pense au paysan qui a battu son blé. Le grain et la paille sont mélangés. Il garde le grain, et il brûle la paille. Les chrétiens comprennent ce feu de deux façons. Pour certains, il parle seulement du jugement de ceux qui refusent Jésus, à cause de la paille. Pour d'autres, il parle aussi du travail du Saint-Esprit, qui nous purifie. La Bible connaît ces deux feux. Regardons-les l'un après l'autre."
     },
     {
-     "sous_titre": "Le feu qui purifie"
-    },
-    {
-     "texte": "Le prophète Malachie compare Dieu à un homme qui purifie l'or et l'argent. Cet homme met le métal dans le feu. Il ne veut pas le détruire. Il veut enlever ce qui est sale."
+     "sous_titre": "Assis près du feu"
     },
     {
      "verset": "Ml 3:2-3"
     },
     {
-     "texte": "Le Saint-Esprit fait ce travail en nous. Il s'attaque à l'orgueil, à la rancune et au péché caché. Cela peut faire mal. Mais Dieu le fait pour notre bien."
+     "texte": "Purifier, c'est rendre propre. Le fondeur met l'argent dans le feu. S'il le jetait et s'en allait, tout serait perdu. Mais relis bien : « Il s'assiéra. » Il reste là. Il surveille son métal. Il ne veut pas le détruire. Il veut enlever ce qui est sale."
+    },
+    {
+     "texte": "Le Saint-Esprit fait ce travail en nous. Il s'approche de l'orgueil, de la rancune, du péché caché. Cela peut faire mal. Comment cela se passe-t-il ? Tu lis un verset, et il met le doigt sur ce que tu voulais cacher. Un frère te reprend, et tu découvres ta colère. On ne te remercie pas, et tu découvres que tu servais pour être vu. Ce n'est pas agréable. Mais ce qui remonte à la surface, le fondeur peut enfin l'enlever."
+    },
+    {
+     "texte": "Si tu traverses en ce moment un feu de ce genre, souviens-toi de celui qui est assis à côté."
     },
     {
      "sous_titre": "Chaque jour un peu plus"
     },
     {
-     "texte": "Ce travail ne se fait pas en un jour. L'Esprit nous change petit à petit, pour que nous ressemblions à Jésus."
-    },
-    {
      "verset": "2 Co 3:18"
     },
     {
-     "sous_titre": "Notre travail aussi sera éprouvé"
+     "texte": "Nous aimerions être changés en une nuit. L'Esprit travaille « de gloire en gloire », une étape après l'autre. Et il a un modèle : l'image du Seigneur. Voilà la couleur que Dieu veut nous donner."
     },
     {
-     "texte": "Un jour, le feu montrera ce que vaut le travail de chaque croyant. Ce que nous avons fait pour Christ restera. Servons donc Dieu avec respect."
+     "sous_titre": "Ce qui restera"
+    },
+    {
+     "texte": "Un autre jour, le feu passera sur notre travail :"
     },
     {
      "verset": "1 Co 3:12-15"
     },
     {
-     "verset": "Hé 12:29"
+     "texte": "De l'or ou de la paille, cela se ressemble peu. Mais tant que le feu n'est pas passé, on peut se tromper. Ce que nous avons fait pour être vus brûlera. Ce que nous avons fait pour Christ restera, même le verre d'eau dont personne n'a parlé."
     },
     {
-     "sous_titre": "Le feu du jugement"
+     "verset": "Hé 12:28-29"
     },
     {
-     "texte": "Pour ceux qui refusent Jésus, la Bible parle d'un feu qui ne s'éteint pas. C'est une vérité grave. Elle nous pousse à parler de Jésus avec amour, et sans attendre."
+     "sous_titre": "Le feu qui ne s'éteint pas"
+    },
+    {
+     "texte": "Reste l'autre feu, celui dont Jean dit qu'il « ne s'éteint point ». Pour ceux qui refusent Jésus jusqu'au bout, le jugement est réel. Nous n'en parlons pas pour écraser les gens. Nous en parlons parce qu'une maison brûle, et que l'on ne chuchote pas devant une maison qui brûle. Cette vérité doit nous pousser à parler de Jésus, avec amour, et sans attendre."
+    },
+    {
+     "texte": "De l'eau, l'Esprit, du feu : nous avons fait le tour. Il reste une question, la plus importante."
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "Et maintenant, moi ?",
+   "titre": "Et maintenant, moi ? Ce que tu gardes",
    "references": [
     "Actes 22:16",
     "Galates 3:27",
@@ -347,10 +428,13 @@
      "sous_titre": "Je crois, mais je ne suis pas baptisé"
     },
     {
-     "texte": "N'attends pas plus longtemps. Après sa rencontre avec Jésus, Paul a entendu cette question : « Que tardes-tu ? » Parle à ton pasteur cette semaine. Prépare-toi. Invite ta famille et tes amis à ton baptême."
+     "texte": "Saul de Tarse est aveugle depuis trois jours. Un homme nommé Ananias vient le trouver, lui rend la vue au nom du Seigneur, puis lui pose une question :"
     },
     {
      "verset": "Ac 22:16"
+    },
+    {
+     "texte": "« Que tardes-tu ? » Prends cette question pour toi. Parle à ton pasteur cette semaine. Prépare-toi. Invite ta famille et tes amis."
     },
     {
      "sous_titre": "J'ai été baptisé bébé"
@@ -365,19 +449,28 @@
      "sous_titre": "Je veux être rempli du Saint-Esprit"
     },
     {
-     "texte": "Demande-le à Dieu avec foi. Lis le livre des Actes. Prie avec des chrétiens mûrs. Et demande-lui de te remplir encore, chaque jour."
+     "verset": "Ép 5:18"
     },
     {
-     "verset": "Ép 5:18"
+     "texte": "Demande-le à Dieu avec foi. Lis le livre des Actes. Prie avec des chrétiens mûrs. Et ne demande pas une seule fois dans ta vie : l'ordre de Paul est pour chaque jour."
     },
     {
      "sous_titre": "Je donne ma vie"
     },
     {
-     "texte": "L'eau, l'Esprit et le feu ont le même but. Dieu veut faire de toi une personne qui vit pour Jésus, avec puissance, avec un cœur propre et avec amour. Offre-lui ta vie aujourd'hui."
+     "verset": "Rm 12:1-2"
     },
     {
-     "verset": "Rm 12:1-2"
+     "texte": "L'eau, l'Esprit et le feu ont le même but. Dieu veut faire de toi une personne qui vit pour Jésus, avec puissance, avec un cœur propre et avec amour."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Reviens au bord du Jourdain. L'homme au vêtement de poils de chameau montre quelqu'un du doigt. Il ne dit pas : « Regardez l'eau. » Il dit : « Lui, il vous baptisera. »"
+    },
+    {
+     "texte": "Garde donc ceci. Le baptême d'eau dit devant tous que tu appartiens à Jésus. Le baptême du Saint-Esprit te donne la force de parler de lui. Le feu enlève en toi ce qui ne lui ressemble pas. Un tissu ne choisit pas sa couleur : il se laisse plonger. Offre-toi à Jésus, tout entier, et tu en ressortiras marqué par lui."
     }
    ]
   }
