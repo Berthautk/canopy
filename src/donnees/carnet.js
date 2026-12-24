@@ -7,7 +7,21 @@ const ecrire = (cle, v) => { try { localStorage.setItem(cle, JSON.stringify(v));
 export const lireCarnet = (id) => lire('yeshaya:carnet:' + id, { r: {}, vf: {}, lect: [] });
 let surChangement = null;   // branché par le module de suivi (envoi automatique au berger)
 export const quandCarnetChange = (f) => { surChangement = f; };
-export const ecrireCarnet = (id, c) => { ecrire('yeshaya:carnet:' + id, c); surChangement?.(id); };
+// Un jour où la personne a répondu, coché un chapitre ou rempli son bilan est un jour de travail : il est noté
+// dans « sem » (clé « j:AAAA-MM-JJ:carnet »), à côté des gestes du programme, et compte dans son assiduité.
+const travailDe = (c) => JSON.stringify([c.r, c.vf, c.lect, c.bilan, c.bilan_sem]);
+const cleDuJour = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export const ecrireCarnet = (id, c) => {
+  const avant = lireCarnet(id), jours = Object.fromEntries(Object.entries(avant.sem || {}).filter(([k]) => /^j:.*:carnet$/.test(k)));
+  if (travailDe(avant) !== travailDe(c)) jours[`j:${cleDuJour()}:carnet`] = true;
+  ecrire('yeshaya:carnet:' + id, Object.keys(jours).length ? { ...c, sem: { ...c.sem, ...jours } } : c);
+  surChangement?.(id);
+};
+// Un seul compte pour le converti et pour son berger : les questions et les « Vrai ou faux » de la fiche.
+export function compteReponses(fiche, c) {
+  const e = fiche.parties.flatMap((p) => p.elements), vf = e.filter((x) => x.type === 'vf').flatMap((x) => x.items), q = e.filter((x) => x.type === 'question');
+  return { fait: q.filter((x) => (c?.r?.[x.id] || '').trim()).length + vf.filter((it) => c?.vf?.[it.id] !== undefined).length, total: q.length + vf.length };
+}
 export const pasEnCours = () => lire('yeshaya:carnet:en-cours', null);
 export const marquerEnCours = (id) => ecrire('yeshaya:carnet:en-cours', id);
 

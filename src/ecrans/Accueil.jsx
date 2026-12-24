@@ -137,9 +137,9 @@ function MaRencontre() {
 // le premier arrive de la droite (une copie du premier est posée à la suite, puis on revient au vrai premier sans qu'on le voie).
 // Le plus proche rendez-vous passe en premier ; chaque carte dit quand, où, et comment va la semaine du disciple.
 function MesDisciples() {
-  const [l] = useState(lireDisciples), [etats, setEtats] = useState({}), [chargees, setChargees] = useState(false), [i, setI] = useState(0);
+  const [l, setL] = useState(lireDisciples), [etats, setEtats] = useState({}), [chargees, setChargees] = useState(false), [i, setI] = useState(0);
   const rail = useRef(null), pause = useRef(0);
-  useEffect(() => { if (l.length) chargerEtats(l).then((e) => { setEtats(e); setChargees(true); }); }, []);
+  useEffect(() => { if (l.length) chargerEtats(l).then((e) => { setEtats(e); setL(lireDisciples()); setChargees(true); }); }, []);
   const maintenant = Date.now();
   const liste = [...l].sort((a, b) => {
     const ta = dateDe(a.rdv)?.getTime() ?? Infinity, tb = dateDe(b.rdv)?.getTime() ?? Infinity;
@@ -178,7 +178,7 @@ function MesDisciples() {
           <Icone nom="chevron" taille={18} />
         </span>
         <span class={'mq-disc__rdv' + (proche ? '' : ' mq-disc__rdv--vide')}><Icone nom="calendrier" taille={16} />{proche ? <span>{quand(d.rdv)}{d.lieu ? ' · ' + d.lieu : ''}</span> : <span>Rencontre pas encore fixée</span>}</span>
-        <span class="mq-disc__etat">{d.code ? (etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">{chargees ? 'Pas de réseau pour le moment' : 'Chargement…'}</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
+        <span class="mq-disc__etat">{d.code ? (etats[d.id]?.arrete ? <span class="ligne__desc">A arrêté le lien : prends de ses nouvelles</span> : etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">{chargees ? 'Pas de réseau pour le moment' : 'Chargement…'}</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
       </a>);
   };
   return (

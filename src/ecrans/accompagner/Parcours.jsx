@@ -8,9 +8,9 @@ import { aller, remplacer, route } from '../../outils/routeur.js';
 import { useSignal } from '../../outils/signal.js';
 import { compter } from '../../donnees/mesure.js';
 import { partager, copier } from '../../outils/partage.js';
-import { lireCarnet, ecrireCarnet, lireDisciples, ecrireDisciples } from '../../donnees/carnet.js';
+import { lireCarnet, ecrireCarnet, lireDisciples, ecrireDisciples, compteReponses } from '../../donnees/carnet.js';
 import {
-  lienDisciple, etatEnvoi, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, formaterCode,
+  lienDisciple, etatEnvoi, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, formaterCode, extraireCode,
   etatDuDisciple, avancerDisciple, fixerSemaine, effacerMesDonnees, creerDisciple,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
@@ -19,7 +19,7 @@ import { Assiduite } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
 import { LECONS, leconsLues, formationFinie } from './Formation.jsx';
 import {
-  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode, PAS_BILAN,
+  tousLesPas, pasDe, pasSuivant, nomPas, lienRef, Refs, useFiche, Attente, Encadre, BlocBilan, messageCode, PAS_BILAN, aEcrit, ilYA,
 } from './Accompagner.jsx';
 
 // Nouvelle rubrique « Accompagner » (écrans E01 à E18, validés le 19 déc. 2026).
@@ -157,7 +157,7 @@ function EntreeConverti() {
   useEffect(enHaut, [etape]);
   const codeOk = code.replace('-', '').length === 7;
   const coller = async () => {
-    try { const t = await navigator.clipboard.readText(); const c = formaterCode((t.match(/[A-Z0-9]{3}-?[A-Z0-9]{4}/i) || [t])[0]); setCode(c); if (c.replace('-', '').length === 7) notifier('Code collé'); }
+    try { const t = await navigator.clipboard.readText(); const c = extraireCode(t); if (c) { setCode(c); notifier('Code collé'); } else notifier('Aucun code trouvé. Copie le message de ton berger, puis touche de nouveau « Coller le code ».'); }
     catch { notifier('Ce téléphone ne permet pas de coller ici : écris le code à la main.'); }
   };
   const valider = async () => {
@@ -189,7 +189,7 @@ function EntreeConverti() {
       <h2 class="acn-titre">Colle le code de ton berger</h2>
       <p class="acn-sous">Il te l'a envoyé par WhatsApp</p>
       <label class="sr-only" for="acn-code">Le code de ton berger</label>
-      <input id="acn-code" class="acn-code acn-code--champ" value={code} onInput={(e) => setCode(formaterCode(e.currentTarget.value))} placeholder="ABC-1234" autocapitalize="characters" autocomplete="off" spellcheck={false} />
+      <input id="acn-code" class="acn-code acn-code--champ" value={code} onInput={(e) => { const v = e.currentTarget.value; setCode((v.length > 9 && extraireCode(v)) || formaterCode(v)); }} placeholder="ABC-1234" autocapitalize="characters" autocomplete="off" spellcheck={false} />
       <button class="acn-bouton acn-bouton--contour" onClick={coller}><Ic n="coller" t={22} /> Coller le code</button>
       <details class="acn-plie">
         <summary>Pas encore de berger ? Nouveau téléphone ?</summary>
@@ -234,6 +234,7 @@ function MaSemaine() {
   return (
     <div class="page acn acn-semaine">
       <Haut titre="Mon parcours" retour={berger ? 'accompagner' : 'accueil'} />
+      {l.arret && <p class="ac2-attention">{l.arret === 'berger' ? 'Ton berger a arrêté ce suivi. Tes réponses restent sur ce téléphone : tu peux continuer seul. Si tu reçois un nouveau code, entre-le plus bas.' : 'Ton carnet est maintenant relié sur un autre téléphone. Ici, ton berger ne voit plus ce que tu écris. Pour revenir sur ce téléphone, entre de nouveau ton code plus bas.'}</p>}
       <Tete titre={l.prenom ? <>Bonjour<br />{l.prenom}</> : 'Bonjour'} texte={<>Un pas de plus<br />avec Jésus.</>} />
       <section class="ac2-carte" aria-label="Mon thème de la semaine">
         <small>Mon thème de la semaine</small>
@@ -262,8 +263,8 @@ function MaSemaine() {
 // ---------- Berger ----------
 // E05 · Mes disciples (E16 si personne)
 export function MesDisciples({ ajout }) {
-  const [l] = useState(lireDisciples), [etats, setEtats] = useState({}), moi = useSignal(lienDisciple);
-  useEffect(() => { chargerEtats(l).then(setEtats).catch(() => {}); }, []);
+  const [l, setL] = useState(lireDisciples), [etats, setEtats] = useState({}), moi = useSignal(lienDisciple);
+  useEffect(() => { chargerEtats(l).then((e) => { setEtats(e); setL(lireDisciples()); }).catch(() => {}); }, []);
   if (!l.length) return (
     <div class="page acn acn-pas-a-pas">
       <Haut titre="Mes disciples" retour="accompagner" />
@@ -312,13 +313,14 @@ function AFaire({ l }) {
 function LigneDisciple({ d, e, charge }) {
   const p = pasDe(d.pas) || pasDe('pas-01-le-salut'), c = e?.carnets?.[d.pas], rdv = rdvAVenir(d.rdv);
   const enCours = d.semaine?.pas === d.pas && !d.semaine.fini;
-  const ecrites = c ? Object.values(c.r || {}).filter((v) => (v || '').trim()).length + Object.keys(c.vf || {}).length : 0;
+  const f = useFiche(p.id).f, rep = f ? compteReponses(f, c) : null;
   const a = d.code && e?.rejoint ? assiduite(e.carnets) : null;
   const travail = !d.code ? 'Travaille sur papier'
     : charge ? 'Chargement de son travail…'
     : !e ? "Pas de réseau : son travail s'affichera plus tard"
     : !e.rejoint ? `N'a pas encore entré son code (${d.code})`
-    : (ecrites ? `${ecrites} réponse${ecrites > 1 ? 's' : ''} écrite${ecrites > 1 ? 's' : ''}` : 'Pas encore de réponse') + (a && !a.sansDonnee ? ` · actif ${a.actifs} jour${a.actifs > 1 ? 's' : ''} sur 7` : '');
+    : e.arrete ? 'A arrêté le lien : prends de ses nouvelles'
+    : (rep?.fait ? `${rep.fait} réponse${rep.fait > 1 ? 's' : ''} sur ${rep.total}` : 'Pas encore de réponse') + (a && !a.sansDonnee ? ` · actif ${a.actifs} jour${a.actifs > 1 ? 's' : ''} sur 7` : '');
   const proche = rdv && rdv - Date.now() < 6 * 864e5;
   return (
     <a class="ac2-ligne" href={'#/accompagner/encadreur/' + d.id}>
@@ -421,15 +423,15 @@ export function Rencontre({ id, f, d, partie }) {
   useEffect(() => { if (!d.code) return; charger(); const t = setInterval(charger, 30000); return () => clearInterval(t); }, [id, d.id]);
   const cv = serveur?.carnets?.[id] || { r: {}, vf: {}, lect: [] };
   const { numeros } = numerotation(f);
-  const questions = f.parties.flatMap((y) => y.elements.filter((e) => e.type === 'question'));
-  const faites = questions.filter((q) => (cv.r[q.id] || '').trim()).length;
-  const relie = !!d.code && serveur?.rejoint;
+  const rep = compteReponses(f, cv);
+  const relie = !!d.code && serveur?.rejoint && !serveur.arrete;
   const vers = (n) => { location.hash = `#/accompagner/pas/${id}?role=encadreur&disciple=${d.id}&partie=${n}`; };
   const etatLigne = !d.code ? `${d.prenom} travaille sur papier : demande-lui ses réponses de vive voix.`
     : serveur?.horsLigne ? `Pas de réseau : les réponses de ${d.prenom} s'afficheront plus tard.`
     : !serveur ? `Chargement des réponses de ${d.prenom}…`
     : !serveur.rejoint ? `${d.prenom} n'a pas encore entré son code (${d.code}).`
-    : <>Réponses de {d.prenom} : <b>{faites} sur {questions.length}</b> · <button class="acn-lien" onClick={charger}>Actualiser</button></>;
+    : serveur.arrete ? `${d.prenom} a arrêté le lien : ses réponses ne t'arrivent plus.`
+    : <>Réponses de {d.prenom} : <b>{rep.fait} sur {rep.total}</b> · <button class="acn-lien" onClick={charger}>Actualiser</button></>;
   return (
     <div class="page acn acn-rencontre">
       <Haut titre={`Rencontre avec ${d.prenom}`} />
@@ -571,7 +573,7 @@ export function Envoye({ id, fin }) {
         <div class="acn-tuiles">
           <Tuile ic="bible" titre="Lire la Bible" texte={lectureCourte(f.lecture.jours)} />
           <Tuile ic="question" titre="Répondre aux questions" texte={total ? `Questions 1 à ${total}` : 'Les questions du thème'} />
-          <Tuile ic="message" titre="Message du jour" texte="Un par jour, tiré du parcours" />
+          <Tuile ic="verset" titre="Apprendre le verset" texte={f.verset_memoire} />
           <Tuile ic="pas-a-pas" titre="Franchir l'étape" texte={c.lecons[0]?.titre || 'L\'enseignement du thème'} />
         </div>
         {vu}{papier}{fixer}{retourListe}
@@ -587,10 +589,51 @@ export function Envoye({ id, fin }) {
       <h2 class="acn-titre acn-titre--bandeau">{d.code ? `C'est envoyé à ${d.prenom}` : `La semaine de ${d.prenom} est prête`}</h2>
       <p class="acn-sous">Prochaine rencontre :<br /><b class="acn-or">thème {f.numero}, à partir de « {prochaine ? nomPartie(prochaine.titre) : 'la suite'} »</b></p>
       <Carte ic="lecture" titre="Préparer à la maison" texte={`Lire et répondre ${questionsDe(reste)}`} />
-      <Carte ic="bible" titre="Lire la Bible" texte={lectureCourte(f.lecture.jours)} />
+      <Carte ic="bible" titre="Lire la Bible" texte={c.lecture === f.lecture ? lectureCourte(f.lecture.jours) : c.lecture.jours.join(', ')} />
       <Carte ic="verset" titre="Apprendre le verset" texte={f.verset_memoire} />
-      <Carte ic="message" titre="Messages d'encouragement" texte="Un par jour, tirés du parcours" />
       {vu}{papier}{fixer}{retourListe}
+    </div>
+  );
+}
+
+// ---------- Tout ce que le disciple a écrit dans un thème, d'un seul tenant (lecture seule) ----------
+const texteDe = (v) => (Array.isArray(v) ? v.join(', ') : String(v));
+export function ReponsesDisciple({ id, pas }) {
+  const d = lireDisciples().find((x) => x.id === id), p = pasDe(pas) || pasDe('pas-01-le-salut');
+  const etat = useFiche(p.id), bil = useFiche('bilan-de-vie'), f = etat.f;
+  const [serveur, setServeur] = useState(null);
+  const charger = () => { if (d?.code) etatDuDisciple(d).then(setServeur).catch(() => setServeur({ horsLigne: true })); };
+  useEffect(charger, [id]);
+  if (!d) return <div class="page acn"><p class="acn-sous">Personne introuvable. <a class="acn-lien" href="#/accompagner/encadreur">Mes disciples</a></p></div>;
+  if (!f) return <Attente etat={etat} />;
+  const c = serveur?.carnets?.[p.id], { numeros } = numerotation(f), rep = compteReponses(f, c), b = c?.bilan || {};
+  const ecrit = (v) => (Array.isArray(v) ? v.length > 0 : v !== undefined && v !== null && String(v).trim() !== '');
+  const Rep = ({ n, q, children }) => <div class="rep-ligne"><p class="rep-q">{n ? <b>{n}. </b> : null}{q}</p><p class="acn-q__rep">{children}</p></div>;
+  const parties = f.parties.map((x) => ({ titre: nomPartie(x.titre), l: x.elements.flatMap((e) =>
+    e.type === 'question' ? (ecrit(c?.r?.[e.id]) ? [<Rep n={numeros.get(e)} q={e.texte}>{c.r[e.id]}</Rep>] : [])
+    : e.type === 'vf' ? e.items.filter((it) => c?.vf?.[it.id] !== undefined).map((it) => <Rep n={numeros.get(it)} q={it.texte}>{c.vf[it.id] ? 'Vrai' : 'Faux'}{c.vf[it.id] === it.reponse ? '' : <small class="rep-revoir"> · à revoir ensemble</small>}</Rep>)
+    : e.type === 'encadre' && e.id && ecrit(c?.r?.[e.id]) ? [<Rep q={e.titre}>{c.r[e.id]}</Rep>] : []) }));
+  const sections = (bil.f?.sections || []).map((s) => ({ titre: s.titre, l: s.blocs.flatMap((x) =>
+    x.type === 'ouinon' ? x.items.filter((it) => ecrit(b[it.id])).map((it) => <Rep q={it.texte}>{b[it.id] === 'oui' ? 'Oui' : 'Non'}{ecrit(b[it.id + ':precision']) ? ' : ' + b[it.id + ':precision'] : ''}</Rep>)
+    : ecrit(b[x.id]) ? [<Rep q={x.label || x.titre}>{texteDe(b[x.id])}</Rep>] : []) })).filter((s) => s.l.length);
+  const semaines = Object.entries(c?.bilan_sem || {}).filter(([, v]) => ecrit(v)).sort().reverse();
+  return (
+    <div class="page acn acn-reponses">
+      <Haut titre={d.prenom} retour={'accompagner/encadreur/' + d.id} />
+      <h2 class="acn-titre">Ce que {d.prenom} a écrit</h2>
+      <p class="acn-sous acn-sous--or">{nomPas(p)}</p>
+      {!d.code ? <p class="acn-note">{d.prenom} travaille sur papier : ses réponses sont sur sa fiche.</p>
+        : !serveur ? <p class="acn-note">Chargement de ses réponses…</p>
+        : serveur.horsLigne ? <p class="acn-note">Pas de réseau : ses réponses s'afficheront quand tu seras connecté. <button class="acn-lien" onClick={charger}>Réessayer</button></p>
+        : !aEcrit(c) ? <p class="acn-note">Rien d'écrit dans ce thème pour le moment.</p>
+        : <>
+          <p class="acn-sous">{rep.fait} réponse{rep.fait > 1 ? 's' : ''} sur {rep.total} · écrit {ilYA(c.maj)}</p>
+          {semaines.length > 0 && <section class="acn-carte acn-bloc"><h3>Ce que Dieu lui a appris</h3>{semaines.map(([k, v]) => <Rep q={'Semaine du ' + new Date(k + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}>{v}</Rep>)}</section>}
+          {parties.map((x) => <section class="acn-carte acn-bloc"><h3>{x.titre}</h3>{x.l.length ? x.l : <p class="acn-q__rep--vide">Pas encore de réponse ici.</p>}</section>)}
+          {sections.length > 0 && <section class="acn-carte acn-bloc"><h3>Son bilan de vie</h3><p class="acn-note">Il te l'a confié : lis-le sans juger, garde-le pour toi, et priez ensemble.</p>
+            {sections.map((s) => <details class="rep-section" open><summary>{s.titre}</summary>{s.l}</details>)}
+            <a class="acn-bouton acn-bouton--contour" href="#/accompagner/orientations">Les orientations par domaine</a></section>}
+        </>}
     </div>
   );
 }

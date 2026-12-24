@@ -1,5 +1,5 @@
 // Lien berger ↔ disciple (serveur : /api/suivi). Les réponses du carnet sont envoyées automatiquement
-// au berger quand le disciple est relié. Le bilan de vie n'est jamais envoyé.
+// au berger quand le disciple est relié, bilan de vie compris (il fait partie du carnet du thème 1).
 import { signal } from '../outils/signal.js';
 import { lireCarnet, lireDisciples, ecrireDisciples, quandCarnetChange, effacerBilan } from './carnet.js';
 
@@ -11,8 +11,17 @@ export async function api(action, corps = {}) {
   try { r = await fetch('/api/suivi', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action, ...corps }), signal: AbortSignal.timeout?.(15000) }); }
   catch { throw new Error('Pas de connexion internet. Réessaie quand tu as du réseau.'); }
   const d = await r.json().catch(() => ({}));
-  if (!r.ok || !d.ok) throw new Error(d.erreur || 'Le serveur ne répond pas correctement (' + r.status + ').');
+  if (!r.ok || !d.ok) throw Object.assign(new Error(d.erreur || 'Le serveur ne répond pas correctement (' + r.status + ').'), { fin: r.status === 404 && /n'existe pas/.test(d.erreur || '') ? 'berger' : r.status === 403 && d.erreur === 'accès refusé' ? 'telephone' : null });
   return d;
+}
+// Retrouve le code dans tout le message collé depuis WhatsApp (« Bonjour Ruth ! … Ton code : ABC-1234 … »).
+// On cherche d'abord après le mot « code », puis partout. Rien trouvé : null.
+export function extraireCode(texte) {
+  const t = String(texte || ''), apres = t.split(/code\s*:/i).slice(1).join(' '), forme = /(?:^|[^A-Za-z0-9])([A-HJ-NP-Z2-9]{3}-[A-HJ-NP-Z2-9]{4})/;
+  const m = forme.exec(apres) || forme.exec(t);
+  if (m) return m[1];
+  const seul = t.replace(/[^A-Za-z0-9]/g, '');
+  return seul.length === 7 ? formaterCode(seul) : null;
 }
 export const formaterCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 7).replace(/^(.{3})(.+)$/, '$1-$2');
 
@@ -20,16 +29,22 @@ export const formaterCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0
 // { mode: 'relie' | 'seul', code, cle, prenom, pas }
 export const lienDisciple = signal(lire('yeshaya:suivi-disciple', null));
 const garderLien = (l) => { lienDisciple.valeur = l; ecrire('yeshaya:suivi-disciple', l); };
+// Le lien n'existe plus côté serveur : le berger a arrêté le suivi (« berger »), ou le carnet est relié sur un autre
+// téléphone (« telephone »). La personne garde ses réponses et continue seule ; on garde le code pour réessayer.
+const couper = (fin) => { const l = lienDisciple.valeur; if (l?.mode === 'relie') garderLien({ ...l, mode: 'seul', arret: fin, rdv: '', lieu: '' }); };
 export async function rejoindre(code, prenom) {
   const d = await api('rejoindre', { code: formaterCode(code), prenom });
   garderLien({ mode: 'relie', code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null, depuis: new Date().toISOString() });
   // Reconnexion après un changement de téléphone : les réponses déjà envoyées reviennent sur ce téléphone.
   for (const [pas, data] of Object.entries(d.carnets || {})) { try { if (!localStorage.getItem('yeshaya:carnet:' + pas)) localStorage.setItem('yeshaya:carnet:' + pas, JSON.stringify(data)); } catch {} }
   // ce qui a déjà été écrit est envoyé tout de suite
-  Object.keys(localStorage).filter((k) => /^yeshaya:carnet:(v\d-)?pas-/.test(k)).forEach((k) => aEnvoyer.add(k.slice('yeshaya:carnet:'.length)));
+  toutRenvoyer();
   envoyerTout();
   return d;
 }
+const toutRenvoyer = () => Object.keys(localStorage).filter((k) => /^yeshaya:carnet:(v\d-)?pas-/.test(k)).forEach((k) => aEnvoyer.add(k.slice('yeshaya:carnet:'.length)));
+// Sans berger, c'est la personne qui passe au thème suivant : « Mon parcours » la suit (jamais en arrière).
+export const avancerSeul = (pas, ordre) => { const l = lienDisciple.valeur; if (l?.mode === 'seul' && ordre.indexOf(pas) > ordre.indexOf(l.pas)) garderLien({ ...l, pas, semaine: null, depuis: new Date().toISOString() }); };
 export const travaillerSeul = (prenom) => garderLien({ mode: 'seul', prenom: (prenom || '').trim(), pas: 'pas-01-le-salut', depuis: new Date().toISOString() });
 export async function quitterLien(effacerServeur) {
   const l = lienDisciple.valeur;
@@ -37,8 +52,8 @@ export async function quitterLien(effacerServeur) {
   garderLien(null);
 }
 export async function actualiserDisciple() {
-  const l = lienDisciple.valeur; if (l?.mode !== 'relie') return;
-  try { const d = await api('etat', { code: l.code, cle: l.cle }); if (d.pas !== l.pas || (d.rdv || '') !== (l.rdv || '') || (d.lieu || '') !== (l.lieu || '') || JSON.stringify(d.semaine || null) !== JSON.stringify(l.semaine || null)) garderLien({ ...l, depuis: d.pas !== l.pas ? new Date().toISOString() : l.depuis, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null }); } catch {}
+  const l = lienDisciple.valeur; if (l?.mode !== 'relie' && !l?.arret) return;
+  try { const d = await api('etat', { code: l.code, cle: l.cle }); if (l.arret) { const { arret, ...reste } = l; garderLien({ ...reste, mode: 'relie', pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null }); toutRenvoyer(); envoyerTout(); } else if (d.pas !== l.pas || (d.rdv || '') !== (l.rdv || '') || (d.lieu || '') !== (l.lieu || '') || JSON.stringify(d.semaine || null) !== JSON.stringify(l.semaine || null)) garderLien({ ...l, depuis: d.pas !== l.pas ? new Date().toISOString() : l.depuis, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null }); } catch (err) { if (err.fin) couper(err.fin); }
 }
 export const etatEnvoi = signal({ statut: 'ok', quand: null });   // 'ok' | 'envoi' | 'attente'
 const aEnvoyer = new Set(lire('yeshaya:suivi-a-envoyer', []));
@@ -53,7 +68,7 @@ export async function envoyerTout() {
   const l = lienDisciple.valeur; if (l?.mode !== 'relie' || !aEnvoyer.size) return;
   for (const pas of [...aEnvoyer]) {
     try { await api('envoyer', { code: l.code, cle: l.cle, pas, data: lireCarnet(pas) }); aEnvoyer.delete(pas); }
-    catch { etatEnvoi.valeur = { statut: 'attente', quand: etatEnvoi.valeur.quand }; ecrire('yeshaya:suivi-a-envoyer', [...aEnvoyer]); return; }
+    catch (err) { if (err.fin) couper(err.fin); etatEnvoi.valeur = { statut: 'attente', quand: etatEnvoi.valeur.quand }; ecrire('yeshaya:suivi-a-envoyer', [...aEnvoyer]); return; }
   }
   ecrire('yeshaya:suivi-a-envoyer', [...aEnvoyer]);
   etatEnvoi.valeur = { statut: 'ok', quand: new Date().toISOString() };
@@ -84,7 +99,16 @@ export async function effacerMesDonnees() {
   aEnvoyer.clear();
   effacerBilan();
 }
-export async function etatDuDisciple(dsc) { return api('etat', { code: dsc.code, cle: dsc.cle }); }
+// Le rendez-vous affiché au berger est celui que son disciple voit. Une date écrite autrefois sans être enregistrée
+// devient un brouillon : la fiche la propose, au lieu de la montrer comme fixée.
+export async function etatDuDisciple(dsc) {
+  const s = await api('etat', { code: dsc.code, cle: dsc.cle }), x = lireDisciples().find((y) => y.id === dsc.id);
+  if (x && x.rdv === dsc.rdv && ((x.rdv || '') !== (s.rdv || '') || (x.lieu || '') !== (s.lieu || ''))) {
+    const brouillon = Date.parse(x.rdv) > Date.now() ? { rdv: x.rdv, lieu: x.lieu || '' } : undefined;
+    ecrireDisciples(lireDisciples().map((y) => (y.id === dsc.id ? { ...y, rdv: s.rdv || '', lieu: s.lieu || '', brouillon } : y)));
+  }
+  return s;
+}
 // Le code d'invitation ne sert qu'une fois. Si le disciple change de téléphone, le berger le rouvre :
 // la nouvelle liaison remplace l'ancienne, donc l'ancien téléphone perd l'accès au carnet.
 export async function rouvrirCode(dsc) { return api('rouvrir', { code: dsc.code, cle: dsc.cle }); }
@@ -108,5 +132,5 @@ export async function fixerSemaine(dsc, semaine) {
 // Le berger fixe le rendez-vous : le disciple le verra à l'ouverture de l'application (accueil + rappel).
 export async function fixerRdv(dsc, rdv, lieu) {
   if (dsc.code) await api('rdv', { code: dsc.code, cle: dsc.cle, rdv: rdv || '', lieu: lieu || '' });
-  ecrireDisciples(lireDisciples().map((x) => (x.id === dsc.id ? { ...x, rdv: rdv || '', lieu: lieu || '' } : x)));
+  ecrireDisciples(lireDisciples().map((x) => (x.id === dsc.id ? { ...x, rdv: rdv || '', lieu: lieu || '', brouillon: undefined } : x)));
 }

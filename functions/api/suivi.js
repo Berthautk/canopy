@@ -117,7 +117,7 @@ export async function onRequestPost({ request, env }) {
     const connu = await db.prepare('SELECT 1 FROM carnets WHERE code = ? AND pas = ?').bind(code, c.pas).first();
     if (!connu) {
       const { n } = await db.prepare('SELECT COUNT(*) AS n FROM carnets WHERE code = ?').bind(code).first();
-      if (n >= MAX_CARNETS) return json({ ok: false, erreur: 'trop de pas enregistrés pour ce suivi' }, 409);
+      if (n >= MAX_CARNETS) return json({ ok: false, erreur: 'trop de thèmes enregistrés pour ce suivi' }, 409);
     }
     const t = maintenant();
     await db.prepare('INSERT INTO carnets (code, pas, data, maj) VALUES (?, ?, ?, ?) ON CONFLICT (code, pas) DO UPDATE SET data = excluded.data, maj = excluded.maj').bind(code, c.pas, data, t).run();
@@ -129,6 +129,7 @@ export async function onRequestPost({ request, env }) {
   if (c.action === 'etat') {
     const r = { ok: true, prenom: s.prenom, pas: s.pas, rejoint: s.rejoint || null, rdv: s.rdv || null, lieu: s.rdv_lieu || null, semaine: semaineDe(s) };
     if (berger) {
+      r.arrete = !!s.rejoint && !s.cle_disciple;   // il s'était relié, puis il a arrêté le lien
       r.ouvert = !s.cle_disciple || !!s.ouvert;
       r.reconnexions = s.reco_dernier && Date.now() - new Date(s.reco_dernier) <= 30 * 864e5 ? s.reco_n || 0 : 0;
       const { results } = await db.prepare('SELECT pas, data, maj FROM carnets WHERE code = ?').bind(code).all();

@@ -35,7 +35,7 @@ export const LECONS = [
         <Etape n={5} titre="La rencontre">Vous reprenez le thème partie par partie. À la fin, tu coches ce que vous avez vu.</Etape>
         <Etape n={6} titre="Le thème suivant">Thème fini : le suivant arrive tout seul chez lui. Pas fini : il continue le même thème la semaine suivante.</Etape>
       </ol>
-      <p class="frm-p">Entre deux rencontres, son écran « Mon programme » lui montre chaque jour une lecture, son verset, la prière du jour, un enseignement et un message d'encouragement.</p>
+      <p class="frm-p">Entre deux rencontres, son écran « Mon parcours » lui montre son thème et son carnet : les questions, la lecture de la Bible, le verset et l'enseignement. Tant que le thème n'est pas fini, il y trouve aussi ses gestes du jour. Tout ce qu'il écrit dans son carnet, tu peux le lire en entier dans sa fiche.</p>
     </> },
   { id: 'attitude', ic: 'berger', titre: 'Ton attitude de berger', sous: 'Les règles à garder', minutes: 2, fiche: 'bilan-de-vie',
     corps: (b) => <>

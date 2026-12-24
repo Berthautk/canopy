@@ -436,3 +436,13 @@ body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92
 .ac2-geste--fait .ac2-coche svg { color: #fff; }
 @media (max-width: 360px) { .ac2-tete h1 { font-size: 1.3rem; } .ac2-bouton { font-size: .92rem; padding: 8px 6px; } }
 @media (max-width: 374px) { .ac2-ligne:has(em) > svg { display: none; } .ac2-ligne:has(em) { gap: 9px; } .ac2-lettre { width: 40px; height: 40px; } }
+
+/* Ce que le disciple a écrit (lecture seule, chez le berger) et messages importants du suivi */
+.ac2-attention { margin: 10px 0; padding: 11px 14px; border-radius: 12px; border: 1.5px solid var(--or); background: var(--acn-carte-2); color: var(--acn-texte); font-size: .96rem; line-height: 1.45; }
+.acn-reponses .acn-bloc { margin-top: 12px; }
+.rep-ligne { margin-top: 12px; }
+.rep-q { margin: 0; font-size: .92rem; line-height: 1.4; color: var(--acn-doux); }
+.rep-ligne .acn-q__rep { margin: 5px 0 0; font-size: 1rem; line-height: 1.5; overflow-wrap: anywhere; }
+.rep-revoir { color: var(--acn-doux); }
+.rep-section { border-top: 1px solid var(--acn-bord); margin-top: 12px; padding: 10px 0 2px; }
+.rep-section summary { font-weight: 700; cursor: pointer; }

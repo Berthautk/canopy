@@ -703,7 +703,7 @@
 .asd__col { display: flex; flex-direction: column; gap: 6px; align-items: center; flex: 1; }
 .asd__col small { font-size: .62rem; opacity: .7; }
 .asd__col--auj small { font-weight: 800; opacity: 1; }
-.asd__pt { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid rgba(23,43,73,.28); box-sizing: border-box; margin-top: 1.5px; }
+.asd__pt { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid rgba(23,43,73,.28); box-sizing: border-box; margin: 1.5px 0; }
 .asd__pt--fait { background: var(--or); border-color: var(--or); }
 .asd__legende { margin: 8px 0 0; font-size: .75rem; opacity: .7; }
 .asd__notes { margin-top: 12px; padding: 10px 12px; border-radius: 14px; background: rgba(15,118,110,.10); }

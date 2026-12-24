@@ -749,12 +749,12 @@ html.yeux-proteges[data-theme='clair'] body { background: #F3E9D2; }
 .acc-liste { margin: 6px 0; padding-left: 20px; display: grid; gap: 6px; }
 .acc-minutes { font-family: var(--police-texte, inherit); font-size: .72rem; font-weight: 700; background: var(--or); color: #14213A; border-radius: 999px; padding: 2px 8px; vertical-align: middle; }
 .acc-refs { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
-.acc-lectures { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; margin-top: 8px; }
+.acc-lectures { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; margin-top: 8px; }
 .acc-lecture { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border: 1.5px solid var(--bord); border-radius: 12px; }
 .acc-lecture button { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--or); background: var(--surface); color: var(--titre); font-weight: 700; display: grid; place-items: center; flex: none; }
 .acc-lecture--faite { border-color: #2e7d5b; }
 .acc-lecture--faite button { background: #2e7d5b; border-color: #2e7d5b; color: #fff; }
-.acc-lecture a { font-weight: 600; color: var(--titre); }
+.acc-lecture a { font-weight: 600; color: var(--titre); min-width: 0; overflow-wrap: anywhere; }
 .acc-question { margin-bottom: 10px; }
 .acc-question__texte { font-weight: 700; font-size: 1.12rem; line-height: 1.4; color: #1d5fa8; margin: 0 0 6px; }
 .acc-question .champ--zone, .acc-encadre .champ--zone { margin-top: 6px; }

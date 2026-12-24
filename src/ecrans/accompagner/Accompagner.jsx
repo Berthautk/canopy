@@ -12,10 +12,10 @@ import { partager, copier } from '../../outils/partage.js';
 import { telechargerAgenda, dateDe, messageRdv, quand } from '../../donnees/rendezVous.js';
 import {
   lireCarnet, ecrireCarnet, marquerEnCours, lireBilan, ecrireBilan, effacerBilan,
-  lireDisciples, ecrireDisciples,
+  lireDisciples, ecrireDisciples, compteReponses,
 } from '../../donnees/carnet.js';
 import {
-  lienDisciple, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, etatEnvoi, formaterCode,
+  lienDisciple, avancerSeul, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, etatEnvoi, formaterCode,
   creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
@@ -87,7 +87,7 @@ export function useFiche(id) {
 }
 export const Attente = ({ etat }) => etat.chargement ? <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement…</p></div>
   : <div class="page"><p class="verset__erreur" style="margin-top:16px">Cette fiche n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir.</p></div>;
-const ilYA = (iso) => { if (!iso) return ''; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : `le ${new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}`; };
+export const ilYA = (iso) => { if (!iso) return ''; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : `le ${new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}`; };
 const Etapes = ({ n, total }) => <p class="acc-etapes">{Array.from({ length: total }, (_, k) => <i class={k < n ? 'fait' : ''} />)}<span>Étape {n} sur {total}</span></p>;
 
 // ---------- Pour la semaine : ce que le disciple fait jusqu'à la prochaine rencontre ----------
@@ -135,8 +135,32 @@ export function CarteSemaine({ s, fiche, prenom, pourBerger, fait }) {
     </section>
   );
 }
-function ConseilsDeLaSemaine({ s, prenom, pourBerger, fait }) {
+// Chez le berger : ce que son disciple a vraiment fait cette semaine (réponses et chapitres cochés dans son carnet).
+function SemaineBerger({ s, fiche, prenom, carnet }) {
+  const c = conseilsSemaine(fiche, s), rep = compteReponses(fiche, carnet), lus = carnet?.lect || [];
+  const lu = (j) => { const k = fiche.lecture.jours.indexOf(j); return k >= 0 && lus.includes(k); };
+  const Rang = ({ ok, children }) => <div class={'acc-case' + (ok ? ' acc-case--faite' : '')}><i aria-hidden="true">{ok ? '✓' : ''}</i><span>{children}</span></div>;
+  return (
+    <section class="carte bloc acc-semaine">
+      <h3 style="margin-top:0"><span class="ligne__icone"><Icone nom="calendrier" /></span> Cette semaine, pour {prenom}</h3>
+      <p class="ligne__desc" style="margin-top:0">{s.fini ? `Nouveau thème : ${fiche.titre}.` : 'Vous vous êtes arrêtés en cours de thème. La suite se prépare à la maison.'}</p>
+      <div class="acc-cases">
+        <Rang ok={rep.fait >= rep.total}><b>{rep.fait} réponse{rep.fait > 1 ? 's' : ''} sur {rep.total}</b></Rang>
+        <Rang ok={lus.length >= fiche.lecture.jours.length}><b>{lus.length} chapitre{lus.length > 1 ? 's' : ''} coché{lus.length > 1 ? 's' : ''} sur {fiche.lecture.jours.length}</b></Rang>
+      </div>
+      {c.restantes.length > 0 && <><p class="acc-semaine__titre">Les parties à finir</p><p class="ligne__desc" style="margin:0">{c.restantes.join(' ; ')}.</p></>}
+      <p class="acc-semaine__titre">Sa lecture de la Bible</p>
+      <p class="ligne__desc" style="margin:0">{c.lecture.jours.map((j) => j + (lu(j) ? ' ✓' : '')).join(' · ')}</p>
+      <p class="acc-semaine__titre">Son verset</p>
+      <p class="ligne__desc" style="margin:0"><TexteRefs texte={c.verset} /></p>
+      <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => partager({ titre: 'Pour cette semaine', texte: messageSemaine(prenom, fiche, s, c) })}>
+        <Icone nom="partager" taille={18} /> Envoyer ces conseils à {prenom}</button>
+    </section>
+  );
+}
+function ConseilsDeLaSemaine({ s, prenom, pourBerger, fait, carnet }) {
   const etat = useFiche(s.pas);
+  if (etat.f && pourBerger) return <SemaineBerger s={s} fiche={etat.f} prenom={prenom} carnet={carnet} />;
   return etat.f ? <CarteSemaine s={s} fiche={etat.f} prenom={prenom} pourBerger={pourBerger} fait={fait} /> : null;
 }
 
@@ -414,16 +438,30 @@ export function Volumes() {
 }
 
 // Page d'un disciple : tout son suivi au même endroit.
+const plein = (v) => (Array.isArray(v) ? v.length > 0 : v !== undefined && v !== null && String(v).trim() !== '');
+export const aEcrit = (c) => !!c && (Object.values(c.r || {}).some(plein) || Object.keys(c.vf || {}).length > 0 || Object.values(c.bilan || {}).some(plein) || Object.values(c.bilan_sem || {}).some(plein));
 export function FicheDisciple({ id }) {
   useAllerAuRdv();
   const [l, setL] = useState(lireDisciples), [serveur, setServeur] = useState(null), [enregRdv, setEnregRdv] = useState(false);
   const [dater, setDater] = useState(() => route.valeur.params?.voir === 'rdv');
   const d = l.find((x) => x.id === id);
-  const maj = (k, v) => { const n = l.map((x) => (x.id === id ? { ...x, [k]: v } : x)); setL(n); ecrireDisciples(n); };
-  useEffect(() => { if (d?.code) etatDuDisciple(d).then((s) => { setServeur(s); if (s.pas && s.pas !== d.pas) maj('pas', s.pas); }).catch(() => setServeur({ horsLigne: true })); }, [id]);
+  const maj = (k, v) => { const n = lireDisciples().map((x) => (x.id === id ? { ...x, [k]: v } : x)); setL(n); ecrireDisciples(n); };
+  // Le rendez-vous en cours d'écriture : il ne compte qu'une fois enregistré (sinon le disciple ne le voit pas).
+  const [saisie, setSaisie] = useState(() => d?.brouillon || { rdv: d?.rdv || '', lieu: d?.lieu || '' });
+  const change = !!d && (saisie.rdv !== (d.rdv || '') || saisie.lieu !== (d.lieu || ''));
+  const enregistrerRdv = async (rdv, lieu) => {
+    setEnregRdv(true);
+    try { await fixerRdv(d, rdv, lieu); setL(lireDisciples()); setSaisie({ rdv, lieu }); notifier(!rdv ? 'Rendez-vous annulé.' : d.code ? `Rendez-vous enregistré. ${d.prenom} le verra à l'ouverture de l'application.` : 'Rendez-vous enregistré.'); }
+    catch (err) { notifier(err.message); } setEnregRdv(false);
+  };
+  const fiches = useFiche(d ? d.pas : 'pas-01-le-salut');
+  useEffect(() => { if (d?.code) etatDuDisciple(d).then((s) => { setServeur(s); const n = lireDisciples(), x = n.find((y) => y.id === id); setL(n); if (x) { setSaisie(x.brouillon || { rdv: x.rdv || '', lieu: x.lieu || '' }); if (x.brouillon) setDater(true); } if (s.pas && s.pas !== d.pas) maj('pas', s.pas); }).catch(() => setServeur({ horsLigne: true })); }, [id]);
   if (!d) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Disciple introuvable. <a class="lien" href="#/accompagner/encadreur">Mes disciples</a></p></div>;
   const p = pasDe(d.pas) || pasDe('pas-01-le-salut');
-  const aRepondu = serveur?.carnets?.[p.id] ? Object.values(serveur.carnets[p.id].r || {}).filter((x) => String(x).trim()).length : 0;
+  const rep = serveur?.carnets && fiches.f ? compteReponses(fiches.f, serveur.carnets[p.id]) : null;
+  const relie = serveur?.rejoint && !serveur.arrete;
+  // Tous les thèmes où il a écrit quelque chose, du plus récent au plus ancien : le berger peut tout relire.
+  const ecrits = tousLesPas().filter((x) => x.id && aEcrit(serveur?.carnets?.[x.id])).reverse();
   const rdv = rdvAVenir(d.rdv), fiche = '#/accompagner/encadreur/' + d.id;
   const a = serveur?.carnets ? assiduite(serveur.carnets) : null;
   return (
@@ -431,10 +469,11 @@ export function FicheDisciple({ id }) {
       <Haut titre={d.prenom} retour="accompagner/encadreur" />
       <Tete titre={d.prenom} texte={nomPas(p)} />
       {d.code
-        ? <p class={'acc-statut' + (serveur?.rejoint ? ' acc-statut--ok' : '')}><Icone nom={serveur?.rejoint ? 'verifie' : 'info'} taille={16} />
+        ? <p class={'acc-statut' + (relie ? ' acc-statut--ok' : '')}><Icone nom={relie ? 'verifie' : 'info'} taille={16} />
             <span>{serveur?.horsLigne ? 'Pas de réseau : ses réponses s\'afficheront plus tard.'
               : !serveur ? 'Chargement de ses réponses…'
-              : serveur.rejoint ? `${d.prenom} est relié · ${aRepondu} réponse${aRepondu > 1 ? 's' : ''} écrite${aRepondu > 1 ? 's' : ''} sur ce thème`
+              : serveur.arrete ? `${d.prenom} a arrêté le lien : ses réponses ne t'arrivent plus. Prends de ses nouvelles ; pour reprendre, il entre de nouveau son code.`
+              : serveur.rejoint ? `${d.prenom} est relié${rep ? ` · ${rep.fait} réponse${rep.fait > 1 ? 's' : ''} sur ${rep.total} dans ce thème` : ''}`
               : `${d.prenom} n'a pas encore entré son code.`}</span></p>
         : <p class="acc-statut"><Icone nom="info" taille={16} /><span>Sans code : {d.prenom} travaille sur papier.</span></p>}
 
@@ -450,27 +489,32 @@ export function FicheDisciple({ id }) {
       </section>
       {dater && <section class="ac2-pli ac2-pli__corps ac2-dater">
         <label class="etiquette-champ" style="margin-top:0" for="fd-rdv">Date et heure du rendez-vous</label>
-        <input id="fd-rdv" class="champ" type="datetime-local" value={d.rdv} onInput={(e) => maj('rdv', e.currentTarget.value)} />
+        <input id="fd-rdv" class="champ" type="datetime-local" value={saisie.rdv} onInput={(e) => setSaisie({ ...saisie, rdv: e.currentTarget.value })} />
         <label class="etiquette-champ" for="fd-lieu">Lieu (facultatif)</label>
-        <input id="fd-lieu" class="champ" type="text" maxLength={80} placeholder="Chez moi, à l'église, par téléphone…" value={d.lieu || ''} onInput={(e) => maj('lieu', e.currentTarget.value)} />
-        {d.rdv && <>
-          <button class="bouton bouton--plein" style="width:100%;margin-top:10px" disabled={enregRdv} onClick={async () => {
-            setEnregRdv(true);
-            try { await fixerRdv(d, d.rdv, d.lieu || ''); setL(lireDisciples()); notifier(d.code ? `Rendez-vous enregistré. ${d.prenom} le verra à l'ouverture de l'application.` : 'Rendez-vous enregistré.'); }
-            catch (err) { notifier(err.message); } setEnregRdv(false);
-          }}>{enregRdv ? 'Envoi…' : 'Enregistrer ce rendez-vous'}</button>
-          <p class="ligne__desc">{d.code ? `${d.prenom} verra ce rendez-vous sur l'accueil de son application. Toi aussi, avec un rappel la veille et le jour même.` : `Ce rendez-vous apparaît sur ton accueil. ${d.prenom} n'est pas relié par un code : préviens-le toi-même.`}</p>
+        <input id="fd-lieu" class="champ" type="text" maxLength={80} placeholder="Chez moi, à l'église, par téléphone…" value={saisie.lieu} onInput={(e) => setSaisie({ ...saisie, lieu: e.currentTarget.value })} />
+        {saisie.rdv && change && <>
+          <p class="ac2-attention">Pas encore enregistré{d.code ? ` : ${d.prenom} ne voit pas cette date` : ''}.</p>
+          <button class="bouton bouton--plein" style="width:100%" disabled={enregRdv} onClick={() => enregistrerRdv(saisie.rdv, saisie.lieu)}>{enregRdv ? 'Envoi…' : 'Enregistrer ce rendez-vous'}</button>
+        </>}
+        {d.rdv && !saisie.rdv && <button class="bouton bouton--plein" style="width:100%;margin-top:10px" disabled={enregRdv} onClick={() => enregistrerRdv('', '')}>{enregRdv ? 'Envoi…' : 'Enregistrer : plus de rendez-vous'}</button>}
+        {d.rdv && !change && <>
+          <p class="ligne__desc">{d.code ? `C'est enregistré. ${d.prenom} voit ce rendez-vous sur l'accueil de son application. Toi aussi, avec un rappel la veille et le jour même.` : `Ce rendez-vous apparaît sur ton accueil. ${d.prenom} n'est pas relié par un code : préviens-le toi-même.`}</p>
           <button class="acn-bouton acn-bouton--contour" onClick={() => telechargerAgenda({ role: 'berger', avec: d.prenom, id: d.id, date: dateDe(d.rdv), lieu: d.lieu })}>Ajouter à mon agenda</button>
           <button class="acn-bouton acn-bouton--contour" onClick={() => partager({ titre: 'Rendez-vous', texte: messageRdv(d.prenom, d.rdv, d.lieu) })}>Prévenir {d.prenom} par WhatsApp</button>
+          <button class="acn-lien acn-lien--bloc" disabled={enregRdv} onClick={() => { if (confirm('Annuler ce rendez-vous ?' + (d.code ? ` ${d.prenom} ne le verra plus.` : ''))) enregistrerRdv('', ''); }}>Annuler ce rendez-vous</button>
         </>}
       </section>}
 
       {/* 2. Ce qui sert moins souvent s'ouvre quand on le touche */}
       <Titre>Le suivi de {d.prenom}</Titre>
-      {d.code && <Pli titre="Son travail et son assiduité" sous={!serveur ? 'Chargement…' : serveur.horsLigne ? 'Pas de réseau pour le moment' : a && !a.sansDonnee ? `Actif ${a.actifs} jour${a.actifs > 1 ? 's' : ''} sur 7` : 'Rien de coché pour le moment'}>
+      {d.code && <Pli titre={`Ce que ${d.prenom} a écrit`} sous={!serveur ? 'Chargement…' : serveur.horsLigne ? 'Pas de réseau pour le moment' : ecrits.length ? 'Ses réponses, son bilan de vie, thème par thème' : 'Rien d\'écrit pour le moment'} ouvert={ecrits.length > 0}>
+        {ecrits.length ? ecrits.map((x) => <a class="acn-rang" href={`#/accompagner/encadreur/${d.id}/reponses?pas=${x.id}`}><span class="acn-rang__texte"><b>{nomPas(x)}</b><small>{'Écrit ' + ilYA(serveur.carnets[x.id].maj)}</small></span><Icone nom="chevron" taille={20} /></a>)
+          : <p>{serveur?.horsLigne ? 'Ses réponses s\'afficheront quand tu auras du réseau.' : `Dès que ${d.prenom} écrira dans son carnet, tu pourras tout lire ici.`}</p>}
+      </Pli>}
+      {d.code && <Pli titre="Son travail et son assiduité" sous={!serveur ? 'Chargement…' : serveur.horsLigne ? 'Pas de réseau pour le moment' : a && !a.sansDonnee ? `Actif ${a.actifs} jour${a.actifs > 1 ? 's' : ''} sur 7` : 'Rien fait pour le moment'}>
       {d.code && <Assiduite prenom={d.prenom} carnets={serveur?.carnets} horsLigne={serveur?.horsLigne || !serveur} />}
       {d.code && (() => { const b = Object.entries(Object.values(serveur?.carnets || {}).reduce((o, c) => ({ ...o, ...(c?.bilan_sem || {}) }), {})).filter(([, v]) => String(v).trim()).sort().slice(-2).reverse(); return b.length ? <section class="carte bloc"><h3 style="margin-top:0">Ce que {d.prenom} a écrit sur sa semaine</h3>{b.map(([k, v]) => <><p class="ligne__desc" style="margin:8px 0 2px">Semaine du {new Date(k).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</p><p style="margin:0;white-space:pre-wrap">{v}</p></>)}</section> : null; })()}
-      {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger fait={serveur?.carnets?.[d.pas]?.sem} />}
+      {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger carnet={serveur?.carnets?.[d.pas]} />}
 
       </Pli>}
       <Pli titre="Mes notes" sous="Points à reprendre, sujets de prière">
@@ -478,9 +522,9 @@ export function FicheDisciple({ id }) {
         <textarea id="fd-notes" class="champ champ--zone" rows={4} value={d.notes} onInput={(e) => maj('notes', e.currentTarget.value)} />
         <p class="ligne__desc" style="margin-bottom:0">Ces notes restent sur ton téléphone. {d.prenom} ne les voit pas.</p>
       </Pli>
-      {d.code && <Pli titre={'Son code : ' + d.code} sous="Le copier ou le renvoyer par WhatsApp" ouvert={!!serveur && !serveur.horsLigne && !serveur.rejoint}>
+      {d.code && <Pli titre={'Son code : ' + d.code} sous="Le copier ou le renvoyer par WhatsApp" ouvert={!!serveur && !serveur.horsLigne && !relie}>
       {d.code && <CarteCode d={d} titre={`Le code de ${d.prenom}, à entrer dans son téléphone avec son prénom`}
-        apres={serveur?.rejoint && (serveur.ouvert
+        apres={relie && (serveur.ouvert
           ? <p class="ligne__desc" style="margin-bottom:0"><Icone nom="info" taille={15} /> Le code est ouvert : {d.prenom} peut se relier depuis un nouveau téléphone. Il se refermera tout seul après.</p>
           : <><p class="ligne__desc">{d.prenom} s'est relié. S'il change de téléphone ou réinstalle l'application, il peut se reconnecter lui-même avec le même code et son prénom{serveur.reconnexions > 0 ? ` (déjà ${serveur.reconnexions} fois ces 30 jours : si ce n'est pas lui, rouvre puis change le code en l'arrêtant)` : ''}.</p>
             <button class="bouton bouton--contour" style="width:100%" onClick={async () => { try { await rouvrirCode(d); setServeur({ ...serveur, ouvert: true }); notifier('Code rouvert : ' + d.prenom + ' peut se relier une fois. Son ancien téléphone perdra l\'accès.'); } catch (err) { notifier(err.message); } }}>Rouvrir le code pour un nouveau téléphone</button></>)} />}
@@ -488,7 +532,7 @@ export function FicheDisciple({ id }) {
       </Pli>}
       <Pli titre="Son thème en cours" sous="Changer de thème, imprimer la fiche">
         <label class="etiquette-champ" style="margin-top:0" for="fd-pas">Son thème en cours</label>
-        <select id="fd-pas" class="champ" value={d.pas} onChange={async (e) => { try { await avancerDisciple(d, e.currentTarget.value); setL(lireDisciples()); notifier('Pas changé'); } catch (err) { notifier(err.message); } }}>
+        <select id="fd-pas" class="champ" value={d.pas} onChange={async (e) => { try { await avancerDisciple(d, e.currentTarget.value); setL(lireDisciples()); notifier('Thème changé'); } catch (err) { notifier(err.message); } }}>
           {tousLesPas().filter((x) => x.id).map((x) => <option value={x.id}>{nomPas(x)}</option>)}
         </select>
         <p class="ligne__desc">En temps normal, tu n'y touches pas : le thème suivant se remet tout seul à la fin de votre rencontre.</p>
@@ -692,9 +736,10 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
           <div class={'acc-lecture' + (fait ? ' acc-lecture--faite' : '')}>
             <button aria-pressed={fait} onClick={() => maj('lect', fait ? (c.lect || []).filter((x) => x !== k) : [...(c.lect || []), k])} aria-label={'Jour ' + (k + 1) + ' lu'}>{fait ? <Icone nom="verifie" taille={16} /> : k + 1}</button>
             {l ? <a href={l}>{j}</a> : <span>{j}</span>}
-          </div>); })}</div></section>
+          </div>); })}</div>
+        {(() => { const s = lien?.mode === 'relie' && lien.semaine?.pas === id && lien.semaine.fini === false ? conseilsSemaine(f, lien.semaine)?.lecture : null; return s && s !== f.lecture ? <p class="acn-note">Depuis votre dernière rencontre, tes lectures du jour sont : {s.jours.join(', ')}.</p> : null; })()}</section>
       {lien?.mode === 'relie' && <p class="acn-note">Ton berger te remettra le thème suivant à la fin de votre rencontre.</p>}
-      {lien?.mode !== 'relie' && suivant && <a class="acn-bouton acn-bouton--contour" href={'#/accompagner/pas/' + suivant.id}>Thème suivant : {suivant.titre}</a>}
+      {lien?.mode !== 'relie' && suivant && <a class="acn-bouton acn-bouton--contour" href={'#/accompagner/pas/' + suivant.id} onClick={() => avancerSeul(suivant.id, tousLesPas().map((x) => x.id))}>Thème suivant : {suivant.titre}</a>}
       <button class="acn-lien acn-lien--bloc" onClick={() => { compter('fiche-imprimee', id); print(); }}>Imprimer mes réponses</button>
       <div class="acn-bas acn-bas--seul">
         <button class="acn-bouton" onClick={() => setOuvert(prochain < 0 ? 0 : prochain)}>{prochain < 0 ? 'Tout est rempli : revoir mon thème' : prochain === 0 ? 'Commencer le thème' : `Continuer : ${nom(ecrans[prochain].titre)}`}</button>
@@ -896,6 +941,8 @@ export function Bilan() {
 }
 
 function BlocChamp({ bl, b, maj, lecture }) {
+  // Chez le berger, une réponse écrite s'affiche en entier (un champ fermé en cacherait la fin).
+  if (lecture && bl.type === 'texte' && String(b[bl.id] || '').trim()) return <><p class="etiquette-champ">{bl.label}</p><p class="acn-q__rep">{b[bl.id]}</p></>;
   if (bl.type === 'texte') return <><label class="etiquette-champ">{bl.label}</label>{bl.label.length < 60
     ? <input class="champ" value={b[bl.id] || ''} disabled={lecture} onInput={(e) => maj(bl.id, e.currentTarget.value)} />
     : <textarea class="champ champ--zone" rows={2} value={b[bl.id] || ''} disabled={lecture} onInput={(e) => maj(bl.id, e.currentTarget.value)} />}</>;
@@ -908,7 +955,7 @@ function BlocChamp({ bl, b, maj, lecture }) {
     <div class="acc-ouinon__ligne">
       <p>{it.texte}</p>
       <div class="segments" role="group"><button aria-pressed={b[it.id] === 'oui'} disabled={lecture} onClick={() => maj(it.id, b[it.id] === 'oui' ? '' : 'oui')}>Oui</button><button aria-pressed={b[it.id] === 'non'} disabled={lecture} onClick={() => maj(it.id, b[it.id] === 'non' ? '' : 'non')}>Non</button></div>
-      {it.precision && b[it.id] === 'oui' && <textarea class="champ champ--zone" rows={2} placeholder={it.precision} value={b[it.id + ':precision'] || ''} disabled={lecture} onInput={(e) => maj(it.id + ':precision', e.currentTarget.value)} />}
+      {it.precision && b[it.id] === 'oui' && (lecture ? (b[it.id + ':precision'] ? <p class="acn-q__rep">{b[it.id + ':precision']}</p> : null) : <textarea class="champ champ--zone" rows={2} placeholder={it.precision} value={b[it.id + ':precision'] || ''} disabled={lecture} onInput={(e) => maj(it.id + ':precision', e.currentTarget.value)} />)}
     </div>))}</div>;
   return null;
 }
