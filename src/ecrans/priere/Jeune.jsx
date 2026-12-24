@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
@@ -20,7 +20,7 @@ export const maj = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const P = (n) => `/assets/photos/${n}.webp`;
 export const TITRES_JEUNE = { aujourdhui: 'Mon jour de jeûne', sante: 'Ta santé d\'abord', pourquoi: 'Pourquoi jeûner ?', choisir: 'Quel jeûne choisir ?', etapes: 'Un jour de jeûne, pas à pas', converti: 'Je viens de me convertir', rythme: 'Mon rythme de jeûne', conges: 'Pendant mes congés' };
 
-const Ligne = ({ lien, image, titre, texte }) => <a class="mq-ligne" href={'#/' + lien}><img src={image} alt="" loading="lazy" /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></a>;
+const Ligne = ({ lien, image, titre, texte }) => <a class="mq-ligne" href={'#/' + lien}><Vignette image={image} /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></a>;
 const Sante = () => (
   <a class="jn-sante" href="#/priere/jeune/sante"><Icone nom="coeur" taille={28} />
     <span><b>Ta santé d'abord</b><small>Malade, sous traitement, enceinte ou tu allaites : ne jeûne pas de nourriture. D'autres jeûnes existent.</small></span><Icone nom="chevron" taille={20} /></a>);
@@ -68,16 +68,16 @@ export function Jeune() {
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Bien jeûner</h2>
-        <Ligne lien="priere/jeune/pourquoi" image={P('prier-colline-soleil')} titre="Pourquoi jeûner ?" texte="Le jeûne ne force pas Dieu : il me change" />
-        <Ligne lien="priere/jeune/choisir" image={P('prier-famille-repas')} titre="Quel jeûne choisir ?" texte={`${C.types.length} façons de jeûner, selon ma santé`} />
-        <Ligne lien="priere/jeune/etapes" image={P('prier-femme-bible-matin')} titre="Un jour de jeûne, pas à pas" texte="La veille, le matin, à midi, le soir" />
-        <Ligne lien="priere/jeune/converti" image={P('grandir-accompagnement')} titre="Je viens de me convertir" texte="Commencer doucement" />
+        <Ligne lien="priere/jeune/pourquoi" image="f-pourquoi" titre="Pourquoi jeûner ?" texte="Le jeûne ne force pas Dieu : il me change" />
+        <Ligne lien="priere/jeune/choisir" image="f-choisir" titre="Quel jeûne choisir ?" texte={`${C.types.length} façons de jeûner, selon ma santé`} />
+        <Ligne lien="priere/jeune/etapes" image="f-etapes" titre="Un jour de jeûne, pas à pas" texte="La veille, le matin, à midi, le soir" />
+        <Ligne lien="priere/jeune/converti" image="f-debut" titre="Je viens de me convertir" texte="Commencer doucement" />
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Programmes</h2>
-        <Ligne lien="priere/pour-quelqu-un" image={P('prier-pour-un-ami')} titre="21 jours pour un proche" texte="Chaque jour, quoi lire et pour quoi prier" />
-        <Ligne lien="priere/jeune/conges" image={P('plus-lecture-banc')} titre="Une semaine pendant mes congés" texte="Je dis quand, Yeshaya me le rappelle" />
-        <Ligne lien="priere/retraite" image="/assets/paysages/chemin-oliviers.webp" titre="Une retraite spirituelle" texte="Deux heures, une matinée ou une journée" />
+        <Ligne lien="priere/pour-quelqu-un" image="f-prier-proche" titre="21 jours pour un proche" texte="Chaque jour, quoi lire et pour quoi prier" />
+        <Ligne lien="priere/jeune/conges" image="f-conges" titre="Une semaine pendant mes congés" texte="Je dis quand, Yeshaya me le rappelle" />
+        <Ligne lien="priere/retraite" image="f-retraite" titre="Une retraite spirituelle" texte="Deux heures, une matinée ou une journée" />
       </section>
     </div>
   );
@@ -113,8 +113,8 @@ export function JourDeJeune() {
         <h2>{e.fini === 'termine' ? 'Rends grâce à Dieu' : 'Ce n\'est pas un échec'}</h2><p>{e.pour ? 'Tu as jeûné pour : ' + e.pour : 'Remercie Dieu pour ce qu\'Il t\'a montré.'}</p></section>
       {e.type !== 3 && <section class="jn-sante"><Icone nom="coeur" taille={28} /><span><b>Mange doucement</b><small>{C.precautions[5]}</small></span></section>}
       <section class="pj-bloc"><h2 class="mq-titre">Et maintenant</h2>
-        <Ligne lien="priere/journal" image="/assets/plus/journal-v3.webp" titre="Écrire dans mon journal" texte="Ce que j'ai laissé, ce que j'ai reçu" />
-        <Ligne lien="priere/jour/aujourdhui" image="/assets/plus/demander-priere-v3.webp" titre="Prier encore" texte="La prière du jour" /></section>
+        <Ligne lien="priere/journal" image="f-journal" titre="Écrire dans mon journal" texte="Ce que j'ai laissé, ce que j'ai reçu" />
+        <Ligne lien="priere/jour/aujourdhui" image="f-priere" titre="Prier encore" texte="La prière du jour" /></section>
       <div class="jn-boutons"><a class="jn-or" href="#/priere/jeune">Retour au jeûne</a></div>
     </div>);
   return (
@@ -167,5 +167,5 @@ export function RappelJeune() {
   if (!r) return null;
   const [t, d, l] = { enCours: ['Mon jour de jeûne', r.e?.pour || 'Continuer ma journée avec Dieu', '/aujourdhui'], aujourdhui: ['Aujourd\'hui, tu as choisi de jeûner', 'Commencer mon jour de jeûne', '/aujourdhui'],
     demain: ['Demain, tu as choisi de jeûner', 'Se préparer la veille au soir', '/etapes'], conges: ['Ta semaine de jeûne et de prière', r.s ? `Du ${long(r.s.du)} au ${long(r.s.au)}` : '', ''] }[r.quoi];
-  return <Ligne lien={'priere/jeune' + l} image="/assets/plus/jeune-v3.webp" titre={t} texte={d} />;
+  return <Ligne lien={'priere/jeune' + l} image="f-jeune" titre={t} texte={d} />;
 }

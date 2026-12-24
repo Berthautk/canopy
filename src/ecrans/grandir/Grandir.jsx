@@ -2,7 +2,7 @@ import { leJour } from '../../outils/jour.js';
 import { useState, useEffect } from 'preact/hooks';
 import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
 import { BanniereNiveaux, leconJesus } from '../Accueil.jsx';
 import { ouEnEsTu } from '../../donnees/ouEnEsTu.js';
@@ -199,9 +199,9 @@ function AujourdhuiEns() {
   return (
     <section class="pj-bloc">
       <div class="mq-equipe__entete"><h2 class="mq-titre">Aujourd'hui</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées ›</a>}</div>
-      <a class="mq-ligne" href={l ? '#/priere/lecon/' + f.jour : '#/grandir/lecons-du-jour'}><img src="/assets/photos/prier-colline-soleil.webp" alt="" loading="lazy" />
+      <a class="mq-ligne" href={l ? '#/priere/lecon/' + f.jour : '#/grandir/lecons-du-jour'}><Vignette image="f-lecon" />
         <span><b>{l ? 'Leçon du jour' : 'Leçons du jour'}</b><small>{l ? `${f.passage} · ${f.lecon.titre}` : 'Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter'}</small></span><Icone nom="chevron" taille={20} /></a>
-      <a class="mq-ligne" href="#/grandir/tous"><img src={PHOTOS_NIVEAUX[6]} alt="" loading="lazy" />
+      <a class="mq-ligne" href="#/grandir/tous"><Vignette image="f-livres" />
         <span><b>Tous les enseignements</b><small>Les {ENSEIGNEMENTS.length}, par thème ou par auteur</small></span><Icone nom="chevron" taille={20} /></a>
     </section>
   );

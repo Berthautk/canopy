@@ -1,5 +1,5 @@
 import { useEffect } from 'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { BoutonTelecharger } from '../../composants/Audio.jsx';
 import { lecteur, jouer, basculer, deplacer, allerA, changerVitesse, VITESSES, formatTemps, positionMemorisee } from '../../audio/lecteur.js';
 import { AUDIOS } from '../../donnees/contenu.js';
@@ -8,11 +8,11 @@ import { partager } from '../../outils/partage.js';
 
 // Quand aucun audio n'est en cours : ce que l'application sait lire à voix haute.
 const CHOIX = [
-  ['#/bible/meditation', '/assets/plus/meditation-v3.webp', 'La méditation du jour', 'Le passage et son explication'],
-  ['#/priere/jour/aujourdhui', '/assets/plus/demander-priere-v3.webp', 'La prière du jour', 'Prier comme Paul'],
-  ['#/bible/lire', '/assets/plus/plan-bible-v3.webp', 'La Bible', 'Le chapitre que tu lis en ce moment'],
-  ['#/grandir', '/assets/plus/ecouter-v3.webp', 'Un enseignement', 'Ouvre celui de ton choix'],
-  ['#/bible/chemin', '/assets/plus/evangeliser-v3.webp', 'Le chemin du salut', 'L\'Évangile en quelques versets'],
+  ['#/bible/meditation', 'f-meditation', 'La méditation du jour', 'Le passage et son explication'],
+  ['#/priere/jour/aujourdhui', 'f-priere', 'La prière du jour', 'Prier comme Paul'],
+  ['#/bible/lire', 'f-bible', 'La Bible', 'Le chapitre que tu lis en ce moment'],
+  ['#/grandir', 'f-enseignements', 'Un enseignement', 'Ouvre celui de ton choix'],
+  ['#/bible/chemin', 'f-salut', 'Le chemin du salut', 'L\'Évangile en quelques versets'],
 ];
 
 // Écran 11 : lecteur audio plein écran.
@@ -25,7 +25,7 @@ export function Ecouter({ id }) {
   if (!piste) return (
     <div class="page mq ecouter-choix">
       <p class="ecouter-choix__intro">Choisis ce que tu veux entendre, puis touche le bouton d'écoute de la page. C'est la voix de ton téléphone qui lit.</p>
-      {CHOIX.map(([lien, img, t, d]) => <a class="mq-ligne" href={lien}><img src={img} alt="" /><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={20} /></a>)}
+      {CHOIX.map(([lien, img, t, d]) => <a class="mq-ligne" href={lien}><Vignette image={img} /><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={20} /></a>)}
     </div>
   );
   const pos = actif ? l.position : positionMemorisee(piste.id), duree = actif ? l.duree : 0;

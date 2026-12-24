@@ -5,7 +5,7 @@ import { Banniere } from '../../composants/Banniere.jsx';
  '../../composants/Banniere.jsx';
 import { useState, useEffect, useRef } from 'preact/hooks';
  'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
  '../../composants/Icone.jsx';
 import { CarteCitation, usePassage, cheminLire } from '../../composants/Verset.jsx';
  '../../composants/Verset.jsx';
@@ -154,7 +154,7 @@ function CartePriereDuJour({ avecAutres = false }) {
 function CarteNuit() {
   return (
     <a class="carte theme" href="#/priere/nuit" style="margin:10px 0">
-      <img src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
+      <Vignette image="f-nuit" />
       <span class="ligne__corps"><span class="ligne__titre" style="display:block">Nuit de prière</span><span class="ligne__desc">Veiller avec Dieu, étape par étape.</span></span>
       <Icone nom="chevron" taille={20} />
     </a>
@@ -169,7 +169,7 @@ function ProgrammeEnCours() {
   const attend = debutCycleBloque(e.id, c) || etatJourPQ(e.id, n, c) === 'demain', fini = !e.perpetuel && faits.length >= e.duree;
   return (
     <a class="mq-ligne pj-programme" href={'#/priere/pour-quelqu-un' + (attend || fini ? '' : '/jour/' + n)}>
-      <img src="/assets/plus/prier-proche-v3.webp" alt="" />
+      <Vignette image="f-prier-proche" />
       <span><b>Prier pour {c.nom}</b>
         <small>{fini ? `${e.duree} jours terminés` : attend ? `Prié aujourd'hui · jour ${n} demain` : `Jour ${n} sur ${e.duree}`}</small>
         <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.min(100, (faits.length / e.duree) * 100) + '%' }} /></i></span>
@@ -228,11 +228,11 @@ function AllerPlusLoin() {
   return (
     <section class="pj-bloc">
       <TitreLien titre="Aller plus loin" />
-      <a class="mq-ligne" href="#/priere/nuit"><img src="/assets/objets-bibliques/lanterne.webp" alt="" loading="lazy" />
+      <a class="mq-ligne" href="#/priere/nuit"><Vignette image="f-nuit" />
         <span><b>Nuit de prière</b><small>{nuitCommencee() ? 'Ta nuit est commencée : continue' : 'Nuit conseillée : ' + v.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</small></span><Icone nom="chevron" taille={20} /></a>
-      <a class="mq-ligne" href="#/priere/jeune"><img src="/assets/plus/jeune-v3.webp" alt="" loading="lazy" />
+      <a class="mq-ligne" href="#/priere/jeune"><Vignette image="f-jeune" />
         <span><b>Jeûne</b><small>Apprendre, choisir, commencer</small></span><Icone nom="chevron" taille={20} /></a>
-      <a class="mq-ligne" href="#/priere/retraite"><img src="/assets/paysages/chemin-oliviers.webp" alt="" loading="lazy" />
+      <a class="mq-ligne" href="#/priere/retraite"><Vignette image="f-retraite" />
         <span><b>Retraite spirituelle</b><small>Deux heures, une matinée ou une journée</small></span><Icone nom="chevron" taille={20} /></a>
     </section>
   );

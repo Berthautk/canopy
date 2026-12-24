@@ -102,14 +102,14 @@ export function Jouer() {
       </section>
       <section class="pj-bloc"><h2 class="mq-titre">Mes progrès</h2>
         <a class="mq-ligne" href="#/jouer/badges">
-          <i class="jx-ic"><Icone nom="etoile" taille={22} /></i>
+          <i class="vig"><Icone nom="f-badges" taille={27} /></i>
           <span><b>{r.nom} · {c.xp} points</b><small>{obtenus} badge{obtenus > 1 ? 's' : ''} sur {BADGES.length}</small><span class="pj-barre"><i style={{ width: r.progression * 100 + '%' }} /></span></span>
           <Icone nom="chevron" taille={20} />
         </a>
       </section>
       <section class="pj-bloc"><h2 class="mq-titre">Pour les parents</h2>
         <details class="jx-pli">
-          <summary class="mq-ligne"><i class="jx-ic"><Icone nom="cadenas" taille={20} /></i>
+          <summary class="mq-ligne"><i class="vig"><Icone nom="f-parents" taille={27} /></i>
             <span><b>Yeux et temps de jeu</b><small>Couleurs douces, pause, temps limité</small></span><Icone nom="chevron" taille={20} /></summary>
           <ReglageYeux />
         </details>

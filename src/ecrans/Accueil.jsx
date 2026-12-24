@@ -14,7 +14,7 @@ import { RappelRetraite } from './priere/Retraite.jsx';
 import { RappelJeune } from './priere/Jeune.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
 import { rendezVousAVenir, quand, dateDe, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
-import { Icone } from '../composants/Icone.jsx';
+import { Icone, Vignette } from '../composants/Icone.jsx';
 import { Carrousel, Diapo } from '../composants/Carrousel.jsx';
 import { ReprendreLecture, lectureAReprendre } from './bible/ReprendreLecture.jsx';
 import { positionLecture, lectureFermee } from '../donnees/annotations.js';
@@ -243,7 +243,7 @@ function VersetJournee({ pas: [, lien, , , ref] }) {
 // ---------- « Où en es-tu avec Jésus ? » ----------
 const Ligne = ({ image, titre, texte, ...x }) => {
   const T = x.href ? 'a' : 'button';
-  return <T class="mq-ligne" {...(x.href ? {} : { type: 'button' })} {...x}><img src={'/assets/plus/' + image + '-v3.webp'} alt="" /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></T>;
+  return <T class="mq-ligne" {...(x.href ? {} : { type: 'button' })} {...x}><Vignette image={'f-' + image} /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></T>;
 };
 // La prochaine leçon de « Découvrir Jésus » qui n'est pas encore faite.
 export const leconJesus = (p, lus) => DECOUVRIR_JESUS.find((l) => !(DJ_FONDUS[l.jour] ? lus.includes(DJ_FONDUS[l.jour]) : (p.dj || []).includes(l.jour)));
@@ -254,9 +254,9 @@ function Question() {
     <section class="mq-carte" aria-label="Où en es-tu avec Jésus ?">
       <h2>Où en es-tu avec Jésus ?</h2>
       <p>Choisis, et Yeshaya te guide. Tu pourras changer.</p>
-      <Ligne image="evangeliser" titre={REPONSES.decouvre} texte="Qui est Jésus, et pourquoi il est venu" onClick={() => choisir('decouvre', 'grandir/decouvrir-jesus/' + l.jour)} />
-      <Ligne image="accompagner" titre={REPONSES.nouveau} texte="Mes premiers pas, avec un berger ou seul" onClick={() => choisir('nouveau', 'accompagner/disciple')} />
-      <Ligne image="meditation" titre={REPONSES.marche} texte="Prier, lire et grandir chaque jour" onClick={() => choisir('marche')} />
+      <Ligne image="decouvrir" titre={REPONSES.decouvre} texte="Qui est Jésus, et pourquoi il est venu" onClick={() => choisir('decouvre', 'grandir/decouvrir-jesus/' + l.jour)} />
+      <Ligne image="debut" titre={REPONSES.nouveau} texte="Mes premiers pas, avec un berger ou seul" onClick={() => choisir('nouveau', 'accompagner/disciple')} />
+      <Ligne image="marche" titre={REPONSES.marche} texte="Prier, lire et grandir chaque jour" onClick={() => choisir('marche')} />
     </section>
   );
 }
@@ -269,7 +269,7 @@ function DecouvrirJesus() {
       <h2>Découvrir Jésus</h2>
       <p>{l ? `Leçon ${l.jour} sur ${total}` : `Tu as terminé les ${total} leçons.`}</p>
       {l && <a class="mq-ligne" href={'#/grandir/decouvrir-jesus/' + l.jour}><img src="/assets/jesus/jesus-main-tendue.webp" alt="" /><span><b>{l.titre}</b><small>{l.jour === 1 ? 'Commencer la première leçon' : 'Continuer'}</small></span><Icone nom="chevron" taille={20} /></a>}
-      <Ligne image="accompagner" titre="J'ai donné ma vie à Jésus" texte="Commencer mes premiers pas" onClick={() => { repondre('nouveau'); aller('accompagner/disciple'); }} />
+      <Ligne image="debut" titre="J'ai donné ma vie à Jésus" texte="Commencer mes premiers pas" onClick={() => { repondre('nouveau'); aller('accompagner/disciple'); }} />
     </section>
   );
 }
@@ -278,7 +278,7 @@ const PremiersPas = () => (
   <section class="mq-carte" aria-label="Mes premiers pas">
     <h2>Mes premiers pas</h2>
     <p>Un thème par semaine, avec un berger ou seul.</p>
-    <Ligne image="accompagner" titre="Commencer mon parcours" texte="Avec le code de ton berger, ou sans code" href="#/accompagner/disciple" />
+    <Ligne image="debut" titre="Commencer mon parcours" texte="Avec le code de ton berger, ou sans code" href="#/accompagner/disciple" />
   </section>
 );
 

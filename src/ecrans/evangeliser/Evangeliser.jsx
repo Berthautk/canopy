@@ -1,4 +1,4 @@
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { CarteVerset } from '../../composants/Verset.jsx';
 import { EVANGELISATION, DIALOGUES, OUTILS, APPROCHES, CONVERSATIONS } from '../../donnees/contenu.js';
 import { partager } from '../../outils/partage.js';
@@ -66,7 +66,7 @@ const Vignettes = ({ liste, nom }) => (
   </nav>);
 const Ligne = ({ href, image, titre, texte }) => (
   <a class="mq-ligne" href={href}>
-    <img src={image} alt="" loading="lazy" decoding="async" />
+    <Vignette image={image} />
     <span><b>{titre}</b>{texte && <small>{texte}</small>}</span>
     <Icone nom="chevron" taille={20} />
   </a>);
@@ -97,17 +97,17 @@ export function Evangeliser() {
         {EVANGELISATION.filter((x) => x.type === 'objection').map((x) => <Ligne href={liensArticle(x)} image={x.image} titre={x.titre} />)}
       </Bloc>
       <Bloc titre="Me préparer">
-        <Ligne href="#/priere/section/evangelisation" image="/assets/plus/demander-priere-v3.webp" titre="Prier avant d'y aller" texte="Des prières pour l'évangélisation" />
-        <Ligne href="#/evangeliser/temoignage" image="/assets/evangelisation/temoignage-au-micro.webp" titre="Mon témoignage en 3 minutes" texte="L'écrire, l'écouter, le partager" />
-        <Ligne href="#/evangeliser/approche/approche-rue" image="/assets/vie-chretienne/evangelisation-dans-la-rue.webp" titre="Dans la rue, pas à pas" texte="Aborder un inconnu" />
-        <Ligne href="#/evangeliser/rubrique/apprendre" image="/assets/evangelisation/enseignement-au-tableau.webp" titre="Apprendre à témoigner" texte="Des leçons courtes et des exemples de conversations" />
-        <Ligne href="#/evangeliser/rubrique/temoignages" image="/assets/plus/temoignages-v3.webp" titre="Témoignages à écouter" texte="Des vies changées par Jésus" />
-        <Ligne href="#/islam" image="/assets/plus/islam-v3.webp" titre="Comprendre l'islam" texte="Le Coran et les hadiths en français" />
+        <Ligne href="#/priere/section/evangelisation" image="f-priere" titre="Prier avant d'y aller" texte="Des prières pour l'évangélisation" />
+        <Ligne href="#/evangeliser/temoignage" image="f-temoigner" titre="Mon témoignage en 3 minutes" texte="L'écrire, l'écouter, le partager" />
+        <Ligne href="#/evangeliser/approche/approche-rue" image="f-rue" titre="Dans la rue, pas à pas" texte="Aborder un inconnu" />
+        <Ligne href="#/evangeliser/rubrique/apprendre" image="f-apprendre" titre="Apprendre à témoigner" texte="Des leçons courtes et des exemples de conversations" />
+        <Ligne href="#/evangeliser/rubrique/temoignages" image="f-ecouter" titre="Témoignages à écouter" texte="Des vies changées par Jésus" />
+        <Ligne href="#/islam" image="f-islam" titre="Comprendre l'islam" texte="Le Coran et les hadiths en français" />
       </Bloc>
       <Bloc titre="Il veut suivre Jésus">
-        <Ligne href="#/bible/chemin" image="/assets/evangelisation/don-de-livre.webp" titre="Le chemin du salut" texte="8 versets à montrer, un par un" />
-        <Ligne href="#/accompagner" image="/assets/photos/grandir-accompagnement.webp" titre="L'accompagner" texte="Un thème par semaine, à deux" />
-        <Ligne href="#/grandir/enseignement/islam-15-accompagner-un-ancien-musulman" image="/assets/famille-quotidien/mentorat-jeune.webp" titre="Il était musulman ?" texte="La méthode, les précautions, les thèmes" />
+        <Ligne href="#/bible/chemin" image="f-salut" titre="Le chemin du salut" texte="8 versets à montrer, un par un" />
+        <Ligne href="#/accompagner" image="f-accompagner" titre="L'accompagner" texte="Un thème par semaine, à deux" />
+        <Ligne href="#/grandir/enseignement/islam-15-accompagner-un-ancien-musulman" image="f-musulman" titre="Il était musulman ?" texte="La méthode, les précautions, les thèmes" />
       </Bloc>
     </div>
   );

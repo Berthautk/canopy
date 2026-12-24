@@ -2,7 +2,7 @@ import { leJour } from '../../outils/jour.js';
 import { useState, useEffect } from 'preact/hooks';
 import { etatsVersions, verifierVersion, telechargerVersion } from '../../bible/bible.js';
 import { notifier } from '../../composants/Notification.jsx';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { cheminLire } from '../../composants/Verset.jsx';
 import { positionLecture, lectureFermee, annotations } from '../../donnees/annotations.js';
 import { PAR_CODE, lireReference } from '../../bible/references.js';
@@ -17,7 +17,7 @@ import { ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour
 
 const Titre = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte} ›</a>}</div>;
 const Ligne = ({ lien, image, titre, texte, children }) => (
-  <a class="mq-ligne" href={lien}><img src={image} alt="" loading="lazy" /><span><b>{titre}</b><small>{texte}</small>{children}</span><Icone nom="chevron" taille={20} /></a>);
+  <a class="mq-ligne" href={lien}><Vignette image={image} /><span><b>{titre}</b><small>{texte}</small>{children}</span><Icone nom="chevron" taille={20} /></a>);
 
 // Un seul champ : une référence ouvre le passage, un mot ouvre la recherche.
 function Chercher() {
@@ -58,7 +58,7 @@ function MaLecture() {
 }
 
 function MonPlan() {
-  const p = useSignal(plan), image = '/assets/plus/plan-bible-v3.webp';
+  const p = useSignal(plan), image = 'f-plan-bible';
   if (!p) return <Ligne lien="#/bible/plan" image={image} titre="Lire la Bible en un an" texte="Quelques chapitres par jour, à ton rythme" />;
   const b = bilan(p), suite = etapesDuJour(p).find((x) => !x.lu), jour = grouper(b.aujourdhui).map((g) => g.libelle).join(', '), retard = joursManques(p).length;
   return (
@@ -72,7 +72,7 @@ function MonPlan() {
 function MaMeditation() {
   useSignal(ficheDuJour);
   const f = ficheAujourdhui();
-  return <Ligne lien="#/bible/meditation" image="/assets/plus/meditation-v3.webp" titre="Méditation du jour" texte={aLecon(f) ? `${f.passage} · ${f.lecon.titre}` : 'Un verset, quelques mots pour le comprendre, une prière'} />;
+  return <Ligne lien="#/bible/meditation" image="f-meditation" titre="Méditation du jour" texte={aLecon(f) ? `${f.passage} · ${f.lecon.titre}` : 'Un verset, quelques mots pour le comprendre, une prière'} />;
 }
 
 const SIX_SUJETS = ['paix', 'peur', 'pardon', 'maladie', 'famille', 'esperance'];
@@ -129,8 +129,8 @@ export function BibleAccueil() {
       </section>
       <section class="pj-bloc">
         <Titre titre="Garder et partager" />
-        <Ligne lien="#/bible/ressources" image="/assets/plus/favoris-v3.webp" titre="Mes favoris et mes notes" texte={[pluriel(gardes, 'verset gardé'), pluriel(ecrites, 'note')].filter(Boolean).join(' · ') || 'Touche un verset en lisant pour le garder'} />
-        <Ligne lien="#/bible/chemin" image="/assets/objets-bibliques/croix-sur-colline.webp" titre="Le chemin du salut" texte="Comprendre comment être sauvé, en 8 étapes" />
+        <Ligne lien="#/bible/ressources" image="f-favoris" titre="Mes favoris et mes notes" texte={[pluriel(gardes, 'verset gardé'), pluriel(ecrites, 'note')].filter(Boolean).join(' · ') || 'Touche un verset en lisant pour le garder'} />
+        <Ligne lien="#/bible/chemin" image="f-salut" titre="Le chemin du salut" texte="Comprendre comment être sauvé, en 8 étapes" />
         <BibleHorsLigne />
       </section>
     </div>

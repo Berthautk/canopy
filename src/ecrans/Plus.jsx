@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { Icone } from '../composants/Icone.jsx';
+import { Icone, Vignette } from '../composants/Icone.jsx';
 import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
@@ -17,13 +17,13 @@ import { stats, BADGES } from '../jeux/stats.js';
 import { derniereSauvegarde, sauvegardeARappeler, rappelerPlusTard } from '../donnees/sauvegarde.js';
 
 // Mon espace (validé le 24 déc. 2026) : ma semaine, où j'en suis, ce que je garde, mon téléphone.
-const P = (n) => `/assets/plus/${n}-v3.webp`;
+const P = (n) => 'f-' + n;
 const s = (n) => (n > 1 ? 's' : '');
 
-function Ligne({ lien, image, icone, titre, texte, part }) {
+function Ligne({ lien, image, titre, texte, part }) {
   return (
     <a class="mq-ligne" href={'#/' + lien}>
-      {image ? <img src={image} alt="" loading="lazy" /> : <i class="jx-ic"><Icone nom={icone} taille={24} /></i>}
+      <Vignette image={image} />
       <span><b>{titre}</b><small>{texte}</small>
         {part > 0 && <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.max(1, Math.min(100, part * 100)) + '%' }} /></i>}</span>
       <Icone nom="chevron" taille={20} />
@@ -71,23 +71,23 @@ export function Plus() {
       <RendezVous />
       <section class="pj-bloc">
         <h2 class="mq-titre">Ma marche</h2>
-        <Ligne lien="priere" image={P('demander-priere')} titre="Prière" texte={prie ? `J'ai prié ${prie} jour${s(prie)} cette semaine` : 'La prière du jour t\'attend'} />
+        <Ligne lien="priere" image={P('priere')} titre="Prière" texte={prie ? `J'ai prié ${prie} jour${s(prie)} cette semaine` : 'La prière du jour t\'attend'} />
         <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `Ma Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
-        <Ligne lien="grandir/enseignements" image={P('meditation')} titre="Enseignements" texte={niveau ? `${niveau.nom} · ${niveau.faits} leçon${s(niveau.faits)} lue${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
-        {lien && <Ligne lien="accompagner/disciple" image={P('accompagner')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
+        <Ligne lien="grandir/enseignements" image={P('enseignements')} titre="Enseignements" texte={niveau ? `${niveau.nom} · ${niveau.faits} leçon${s(niveau.faits)} lue${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
+        {lien && <Ligne lien="accompagner/disciple" image={P('debut')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
         <Ligne lien="jouer/badges" image={P('jeux')} titre="Jeux" texte={`${badges} badge${s(badges)} sur ${BADGES.length}`} part={badges / BADGES.length} />
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Ce que je garde</h2>
         <nav class="me-garde" aria-label="Ce que je garde">
-          {[['priere/journal', P('journal'), 'Mon journal'], ['bible/ressources', P('favoris'), 'Mes favoris'], ['fidelite', '/assets/photos/prier-colline-soleil.webp', 'Mon historique']].map(([l, img, t]) => <a href={'#/' + l}><img src={img} alt="" loading="lazy" /><b>{t}</b></a>)}
+          {[['priere/journal', P('journal'), 'Mon journal'], ['bible/ressources', P('favoris'), 'Mes favoris'], ['fidelite', P('fidelite'), 'Mon historique']].map(([l, img, t]) => <a href={'#/' + l}><Vignette image={img} /><b>{t}</b></a>)}
         </nav>
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Mon téléphone</h2>
         <Ligne lien="equilibre" image={P('equilibre')} titre="Mon rythme et mes rappels" texte="Mes heures de prière et de lecture" />
         <Ligne lien="telechargements" image={P('installer')} titre="Mes téléchargements" texte="À lire et à écouter sans internet" />
-        <Ligne lien="sauvegarde" icone="sauvegarder" titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
+        <Ligne lien="sauvegarde" image={P('sauvegarde')} titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
         <Ligne lien="parametres" image={P('reglages')} titre="Réglages" texte="Texte, voix, thème, mode discret" />
       </section>
       <nav class="me-pied" aria-label="Yeshaya">

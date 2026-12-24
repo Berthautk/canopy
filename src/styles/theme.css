@@ -11,6 +11,9 @@
   --gris: #4E5666;
 
   /* Rôles (mode clair) */
+  --tuile-ic: linear-gradient(150deg, #FBF6EA, #F1E6CE);
+  --tuile-trait: #14213A;
+  --tuile-bord: rgba(150, 114, 42, .18);
   --principal: #1B2A49;            /* deuxième bouton */
   --barre: #FFFFFF; --barre-texte: #4E5666; --barre-actif: #14213A; --barre-pastille: #F0DFB8;
   --verre: rgba(255, 255, 255, .1); --verre-bord: rgba(255, 255, 255, .24);
@@ -62,6 +65,9 @@
   --tuile-grandir: #1E283B;
   --tuile-evang: #1E283B;
   --tuile-bible: #1E283B;
+  --tuile-ic: linear-gradient(150deg, #26324A, #1A2437);
+  --tuile-trait: #EBD29B;
+  --tuile-bord: rgba(217, 177, 96, .2);
   --principal: #2D3F66; --bleu-nuit-2: #151D2D;
   --barre: #111827; --barre-texte: #A9B1C0; --barre-actif: #E6C988; --barre-pastille: rgba(221, 185, 110, .16);
   color-scheme: dark;

@@ -1448,3 +1448,16 @@ section.ac2-tete, .acn .ac2-tete, .me-profil { background: linear-gradient(120de
 :root[data-theme='sombre'] :is(.ac2-tete, .acn .ac2-tete) p { color: #ECE9E0; }
 .ac2-titre, .ac2 h2 { padding-left: 0; border-left: 0; }
 :is(.ac2-titre, .en-titre, .niveau-titre, .plus-grille h3, .plus-resultats h3)::before { display: none; }
+
+/* Icônes fines (Phosphor duotone) : un trait net, une forme dorée très légère */
+.ic-fine__fond { fill: var(--or); opacity: .34; }
+.vig, .plus-grille__ic, .mq-portes__ic { flex: none; display: grid; place-items: center; background: var(--tuile-ic); color: var(--tuile-trait); border: 1px solid var(--tuile-bord); }
+.vig { width: 50px; height: 50px; border-radius: 15px; }
+.mq-ligne .vig svg, .plus-prier .vig svg { color: inherit; }
+.plus-feuille .plus-grille__ic { width: 60px; height: 60px; border-radius: 19px; border: 1px solid var(--tuile-bord); background: var(--tuile-ic); }
+.plus-app svg { flex: none; color: var(--accent-texte); }
+.plus-prier .vig { background: rgba(217, 177, 96, .16); border-color: rgba(217, 177, 96, .35); color: #EBD29B; }
+.onglet .ic-fine__fond { opacity: 0; }
+.onglet[aria-current='page'] .ic-fine__fond { opacity: .5; }
+.me-garde a:has(.vig) { display: grid; justify-items: center; align-content: center; gap: 9px; padding: 8px 4px; background: var(--surface); border: 1px solid var(--bord); color: var(--titre); text-align: center; box-shadow: var(--ombre); }
+.me-garde a:has(.vig) b { position: static; padding: 0; background: none; }

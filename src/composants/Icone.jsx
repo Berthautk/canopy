@@ -1,17 +1,7 @@
 // Icônes SVG au trait (24×24), dessinées pour Yeshaya et inspirées du style de Lucide (licence ISC).
 // Elles prennent la couleur du texte (currentColor) : elles s'adaptent donc au mode sombre.
+import { FINES } from './iconesFines.js';
 const P = {
-  // Icônes fines de la barre du bas et des raccourcis (habillage « Nuit et or »)
-  'f-accueil': <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" />,
-  'f-priere': <path d="M12 3c-1 3-4 6.5-5.500 11L4 17l4 4 4-3 4 3 4-4-2.500-3C16 9.500 13 6 12 3zM12 3v15" />,
-  'f-bible': <path d="M12 6.500C10 5 7 4.500 4 5v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500v13" />,
-  'f-enseignements': <path d="M2.500 9 12 5l9.500 4L12 13zM6.500 11v5c3 2.500 8 2.500 11 0v-5M21.500 9v5" />,
-  'f-evangeliser': <path d="M4 10v4h3l8 4V6l-8 4zM18 9a4 4 0 0 1 0 6M8 14l1 5h2.500l-1-4" />,
-  'f-demander-priere': <path d="M12 20S4 15 4 9.500A4 4 0 0 1 12 8a4 4 0 0 1 8 1.500C20 15 12 20 12 20z" />,
-  'f-prier-proche': <><circle cx="9" cy="8.500" r="3" /><path d="M3.500 19c0-3.500 2.500-5.500 5.500-5.500s5.500 2 5.500 5.500M15.500 6a3 3 0 0 1 0 5.500M17 14c2.200.5 3.500 2.300 3.500 5" /></>,
-  'f-accompagner': <><path d="M5 20c6 0 1-8 7-8s2-8 7-8" /><circle cx="19" cy="4" r="1.500" /><circle cx="5" cy="20" r="1.500" /></>,
-  'f-ecouter': <><path d="M4 15v-2a8 8 0 0 1 16 0v2" /><rect x="3" y="14" width="4" height="6" rx="1.500" /><rect x="17" y="14" width="4" height="6" rx="1.500" /></>,
-  'f-jeux': <><rect x="4" y="4" width="16" height="16" rx="4" /><circle cx="8.700" cy="8.700" r=".9" /><circle cx="15.300" cy="15.300" r=".9" /><circle cx="12" cy="12" r=".9" /></>,
   points: <><circle cx="12" cy="5" r="1.7" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none" /><circle cx="12" cy="19" r="1.7" fill="currentColor" stroke="none" /></>,
   couches: <><path d="M12 3 2 8l10 5 10-5z" /><path d="m2 12.5 10 5 10-5" /><path d="m2 17 10 5 10-5" /></>,
   horloge: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
@@ -83,13 +73,22 @@ const P = {
 };
 
 export function Icone({ nom, taille = 24, ...rest }) {
+  const fine = nom?.startsWith('f-') && FINES[nom.slice(2)];
+  if (fine) return (
+    <svg class="ic-fine" viewBox="0 0 256 256" width={taille} height={taille} fill="currentColor" aria-hidden="true" focusable="false" {...rest}>
+      <path class="ic-fine__fond" d={fine[0]} /><path d={fine[1]} /></svg>);
   return (
-    <svg viewBox="0 0 24 24" width={taille} height={taille} fill="none" stroke="currentColor" stroke-width={nom?.startsWith('f-') ? 1.7 : 2}
+    <svg viewBox="0 0 24 24" width={taille} height={taille} fill="none" stroke="currentColor" stroke-width="2"
       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" {...rest}>
       {P[nom]}
     </svg>
   );
 }
+
+// Le début d'une ligne de menu : une icône fine (« f-… ») ou la photo du contenu.
+export const Vignette = ({ image }) => image?.startsWith('f-')
+  ? <i class="vig" aria-hidden="true"><Icone nom={image} taille={27} /></i>
+  : <img src={image} alt="" loading="lazy" />;
 
 // Emblème du logo (croix, soleil levant, chemin, Bible ouverte), redessiné en SVG pour rester net à toute taille.
 export function Embleme(props) {

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { CarteCitation, cheminLire } from '../../composants/Verset.jsx';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
@@ -12,7 +12,7 @@ import { retraite, modifierRetraite, dureeDe, etapesDe, minutesDe, jourDeRetrait
 // Retraite spirituelle (validé le 23 déc. 2026) : ma prochaine retraite, bien me préparer, comprendre ; puis une étape à la fois.
 // Tous les textes viennent de l'enseignement « La retraite spirituelle : s'isoler avec Dieu » (content/retraite.json).
 export const TITRES_RETRAITE = { maintenant: 'Ma retraite', preparer: 'Bien me préparer', situation: 'Dans ma situation', exemples: 'Ils se sont retirés', pieges: 'Les pièges et les fruits' };
-const Ligne = ({ lien, image, titre, texte }) => <a class="mq-ligne" href={'#/' + lien}><img src={image} alt="" loading="lazy" /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></a>;
+const Ligne = ({ lien, image, titre, texte }) => <a class="mq-ligne" href={'#/' + lien}><Vignette image={image} /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></a>;
 const A = (n) => `/assets/${n}.webp`;
 const enTemps = (m) => (m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''}` : `${m} min`);
 const heure = (t) => { const d = new Date(t); return `${d.getHours()} h${d.getMinutes() ? ' ' + String(d.getMinutes()).padStart(2, '0') : ''}`; };
@@ -57,16 +57,16 @@ export function Retraite() {
       <section class="pj-bloc">
         <h2 class="mq-titre">Bien me préparer</h2>
         <div class="rt-deux"><div><b>J'emporte</b><p>Bible, cahier, stylo, eau, nourriture simple</p></div><div><b>Je laisse</b><p>Téléphone en mode avion, travail, soucis</p></div></div>
-        <Ligne lien="priere/retraite/preparer" image={A('paysages/collines-vertes')} titre="Où aller, comment me préparer" texte="Une pièce, une colline, une église vide" />
-        <Ligne lien="priere/retraite/situation" image={A('photos/prier-famille-repas')} titre="Dans ma situation" texte="Enfants, peu de temps, peu de moyens, fatigue" />
+        <Ligne lien="priere/retraite/preparer" image="f-preparer" titre="Où aller, comment me préparer" texte="Une pièce, une colline, une église vide" />
+        <Ligne lien="priere/retraite/situation" image="f-situation" titre="Dans ma situation" texte="Enfants, peu de temps, peu de moyens, fatigue" />
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Comprendre</h2>
-        <Ligne lien={'grandir/enseignement/' + R.enseignement} image={A('paysages/oliveraie-ensoleillee')} titre="S'isoler avec Dieu" texte="L'enseignement complet · 36 min · avec quiz" />
-        <Ligne lien="priere/retraite/exemples" image={A('jesus/jesus-en-priere')} titre="Ils se sont retirés" texte="Jésus, Moïse, Élie, Paul" />
-        <Ligne lien="priere/retraite/pieges" image={A('paysages/champ-de-ble')} titre="Les pièges et les fruits" texte="Ce qui abîme une retraite, ce qu'elle produit" />
-        <Ligne lien="grandir/enseignement/classique-murray-3-seul-avec-dieu" image={A('priere/priere-et-bible')} titre="Rencontre ton Père dans le secret" texte="Une leçon d'Andrew Murray · 15 min" />
-        <Ligne lien="grandir/enseignement/jeune-2-consecration" image={A('paysages/sentier-de-montagne')} titre="Retraite et jeûne" texte="Le jeûne de consécration" />
+        <Ligne lien={'grandir/enseignement/' + R.enseignement} image="f-enseignements" titre="S'isoler avec Dieu" texte="L'enseignement complet · 36 min · avec quiz" />
+        <Ligne lien="priere/retraite/exemples" image="f-exemples" titre="Ils se sont retirés" texte="Jésus, Moïse, Élie, Paul" />
+        <Ligne lien="priere/retraite/pieges" image="f-pieges" titre="Les pièges et les fruits" texte="Ce qui abîme une retraite, ce qu'elle produit" />
+        <Ligne lien="grandir/enseignement/classique-murray-3-seul-avec-dieu" image="f-lecon" titre="Rencontre ton Père dans le secret" texte="Une leçon d'Andrew Murray · 15 min" />
+        <Ligne lien="grandir/enseignement/jeune-2-consecration" image="f-jeune" titre="Retraite et jeûne" texte="Le jeûne de consécration" />
       </section>
     </div>);
 }
@@ -111,7 +111,7 @@ export function RetraiteEnCours() {
         <div class="jn-boutons"><button type="button" class="jn-or" onClick={() => { allerEtape(e.n + 1); }}>{derniere ? 'Terminer' : 'Étape suivante'}</button><button type="button" aria-expanded={note} onClick={() => setNote(!note)}>{e.notes?.[x.id] ? 'Ma note' : 'Écrire une note'}</button></div>
         {note && <textarea class="jn-champ" rows="5" maxLength={3000} style="margin-top:10px" value={e.notes?.[x.id] || ''} onInput={(v) => modifierEnCours({ notes: { ...e.notes, [x.id]: v.currentTarget.value } })} placeholder="Ce que Dieu me montre…" aria-label="Ma note" />}
       </section>
-      {x.blocs.filter((b) => b.verset && !b.verset.includes(':')).map((b) => { const f = lireReference(b.verset); return <a class="mq-ligne" href={'#/' + cheminLire(f)}><img src={A('priere/priere-et-bible')} alt="" /><span><b>Lire le {ecrireReference(f)}</b><small>Ouvrir dans la Bible</small></span><Icone nom="chevron" taille={20} /></a>; })}
+      {x.blocs.filter((b) => b.verset && !b.verset.includes(':')).map((b) => { const f = lireReference(b.verset); return <a class="mq-ligne" href={'#/' + cheminLire(f)}><Vignette image="f-bible" /><span><b>Lire le {ecrireReference(f)}</b><small>Ouvrir dans la Bible</small></span><Icone nom="chevron" taille={20} /></a>; })}
       {x.blocs.filter((b) => b.verset?.includes(':')).map((b) => <CarteCitation reference={b.verset} />)}
       <label class="jn-sante rt-sonner"><Icone nom="cloche" taille={26} /><span><b>Sonner à la fin de l'étape</b><small>L'écran reste alors allumé. {prets === false ? 'Connecte-toi un instant pour garder les textes de la Bible.' : prets ? 'Les textes sont gardés : tu peux mettre le mode avion.' : 'Je garde les textes de la Bible…'}</small></span>
         <input type="checkbox" checked={!!e.sonner} onChange={(v) => { modifierEnCours({ sonner: v.currentTarget.checked }); if (v.currentTarget.checked) cloche(); }} /></label>
@@ -141,5 +141,5 @@ export function RappelRetraite() {
   const r = useSignal(retraite), q = rappelRetraite(r);
   if (!q) return null;
   const [t, d, l] = { enCours: ['Ma retraite', 'Continuer là où j\'en suis', '/maintenant'], aujourdhui: ['Aujourd\'hui, ta retraite avec Dieu', dureeDe(r.duree).titre, ''], demain: ['Demain, ta retraite avec Dieu', 'Préparer mes affaires et prévenir mes proches', '/preparer'] }[q];
-  return <Ligne lien={'priere/retraite' + l} image={A('paysages/chemin-oliviers')} titre={t} texte={d} />;
+  return <Ligne lien={'priere/retraite' + l} image="f-retraite" titre={t} texte={d} />;
 }
