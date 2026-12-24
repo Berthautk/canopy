@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Pilate demande : « Qu'est-ce que la vérité ? » Puis il sort sans attendre la réponse. La dernière leçon de la série, pour ne pas sortir comme lui.",
  "decision": "Je pose à Jésus ma vraie question, et je reste pour entendre sa réponse.",
- "image": "/assets/personnages/homme-lunettes-reflexion.webp",
+ "image": "/assets/symboles/porte-ouverte.webp",
  "verset_de_base": "Jean 8:32",
- "lecture_minutes": 19,
+ "lecture_minutes": 17,
  "objectifs": [
-  "Relire toute la série d'un seul regard.",
+  "Reconnaître ce que tous les mensonges ont en commun.",
   "Reconnaître la façon de faire du mensonge.",
   "Vérifier ce que l'on me dit, avec trois questions.",
   "Prendre une habitude de vérité pendant sept matins."
  ],
- "introduction": "C'est le matin, à Jérusalem. Le gouverneur Pilate a devant lui un prisonnier aux mains liées.\n\n« Es-tu le roi des Juifs ? » L'homme répond qu'il est venu dans le monde « pour rendre témoignage à la vérité ». Et il ajoute : « Quiconque est de la vérité écoute ma voix » (Jean 18:37).\n\nAlors Pilate dit une phrase célèbre : « Qu'est-ce que la vérité ? » (Jean 18:38). C'est peut-être la plus grande question du monde. Et que fait-il ensuite ? Il sort. Il n'attend pas la réponse.\n\nLa veille au soir, Jésus avait dit à ses amis : « Je suis le chemin, la vérité, et la vie » (Jean 14:6). Pilate a donc demandé où était la vérité, et elle se tenait devant lui, à deux pas, avec des cordes aux poignets.\n\nNous avons marché ensemble pendant vingt-deux leçons, de mensonge en mensonge. Voici la dernière leçon. Elle pose une seule question : quand la vérité se tient devant toi, est-ce que tu restes dans la pièce ?",
+ "introduction": "C'est le matin, à Jérusalem. Le gouverneur Pilate a devant lui un prisonnier aux mains liées.\n\n« Es-tu le roi des Juifs ? » L'homme répond qu'il est venu dans le monde « pour rendre témoignage à la vérité ». Et il ajoute : « Quiconque est de la vérité écoute ma voix » (Jean 18:37).\n\nAlors Pilate dit une phrase célèbre : « Qu'est-ce que la vérité ? » (Jean 18:38). C'est peut-être la plus grande question du monde. Et que fait-il ensuite ? Il sort. Il n'attend pas la réponse.\n\nLa veille au soir, Jésus avait dit à ses amis : « Je suis le chemin, la vérité, et la vie » (Jean 14:6). Pilate a donc demandé où était la vérité, et elle se tenait devant lui, à deux pas, avec des cordes aux poignets.\n\nDans les leçons sur le mensonge, nous écoutons beaucoup de fausses voix. Celle-ci nous fait lever les yeux. Elle pose une seule question : quand la vérité se tient devant toi, est-ce que tu restes dans la pièce ?\n\nNous regarderons d'abord cet homme qui savait, et qui est sorti. Puis nous verrons ce que tous les mensonges ont en commun, et comment les reconnaître. Nous apprendrons trois questions, et une habitude pour sept matins. Et nous reviendrons dans la pièce.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Il y a une chose que tu sais déjà, et que tu évites ? Commence par celle-là."
+    },
+    {
+     "texte": "Un mensonge nous aide à l'éviter. Il en existe beaucoup. Mais que veulent-ils ?"
     }
    ],
    "image": "/assets/personnages/soldat-romain.webp"
@@ -53,7 +56,7 @@
    ],
    "blocs": [
     {
-     "texte": "Regardons en arrière. Voici quelques mensonges que nous avons croisés, et la parole qui leur a répondu."
+     "texte": "Voici quelques mensonges très répandus, et la parole de Dieu qui répond à chacun. D'autres leçons de Yeshaya les reprennent un par un."
     },
     {
      "texte": "« Je suis seul. » Dieu a dit : « Je ne te délaisserai point, et je ne t'abandonnerai point » (Hébreux 13:5)."
@@ -81,6 +84,9 @@
     },
     {
      "texte": "On ne chasse pas l'obscurité en la frappant avec un bâton. On allume une lampe. Plus tu connaîtras Dieu, moins ces phrases auront de prise sur toi."
+    },
+    {
+     "texte": "Un seul but, donc. Et presque toujours la même façon de faire."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -112,6 +118,9 @@
     },
     {
      "texte": "Quand une pensée te flatte, te presse et te demande le secret, ne lui ouvre pas. Allume la lumière, et appelle quelqu'un."
+    },
+    {
+     "texte": "Il arrive aussi que personne ne cherche à nous tromper. C'est nous qui ne voulons pas voir."
     }
    ],
    "image": "/assets/objets-quotidien/crayons-et-notes.webp"
@@ -146,6 +155,9 @@
     },
     {
      "verset": "Pr 14:12"
+    },
+    {
+     "texte": "Comment savoir, alors ? Un médecin a cherché, et il a vérifié. Nous pouvons le faire aussi."
     }
    ],
    "image": "/assets/famille-quotidien/medecin-et-patiente.webp"
@@ -171,6 +183,9 @@
     },
     {
      "texte": "Et avant de transférer un message, attends une minute. Si tu ne sais pas si c'est vrai, laisse-le s'arrêter chez toi."
+    },
+    {
+     "texte": "Vérifier ce que disent les autres, c'est facile. Et ce que je dis, moi ?"
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -199,6 +214,9 @@
     },
     {
      "texte": "Essaie ce soir. Écris une seule phrase vraie que tu n'as jamais osé dire à Dieu. Il la connaît déjà. C'est toi qui as besoin de l'entendre. Et si cette phrase concerne un mal que l'on t'a fait, dis-la aussi à une personne sûre. Tu n'as rien à te reprocher."
+    },
+    {
+     "texte": "Une phrase vraie, et déjà on respire. Comment garder cette porte ouverte ?"
     }
    ],
    "image": "/assets/photos/plus-lecture-banc.webp"
@@ -224,6 +242,9 @@
     },
     {
      "texte": "Et regarde bien : quelques versets plus loin, Jésus dit : « Si donc le Fils vous affranchit, vous serez réellement libres » (Jean 8:36). La vérité n'est pas seulement une idée juste. C'est lui. On ne reste pas libre grâce à une liste. On reste libre près de quelqu'un."
+    },
+    {
+     "texte": "Près de quelqu'un, chaque matin. Voyons cela sur un papier."
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -242,7 +263,7 @@
      "texte": "Écris en haut le mensonge qui revient le plus souvent chez toi. Un seul. Écris-le comme tu l'entends : « Je ne vaux rien », ou « Je suis trop loin pour revenir »."
     },
     {
-     "texte": "Barre-le. En dessous, écris un verset qui lui répond. Si tu n'en trouves pas, reprends la leçon qui en parlait, ou demande à un ami chrétien."
+     "texte": "Barre-le. En dessous, écris un verset qui lui répond. Si tu n'en trouves pas, cherche la leçon de Yeshaya qui en parle, ou demande à un ami chrétien."
     },
     {
      "texte": "Puis écris une phrase courte, à toi, tirée de ce verset. Par exemple : « Dieu est avec moi dans cette chambre. »"
@@ -254,13 +275,16 @@
      "verset": "Jc 1:22"
     },
     {
-     "texte": "Jacques compare celui qui écoute sans rien faire à un homme qui se regarde dans un miroir, puis s'en va et oublie son visage. Vingt-trois leçons sont un grand miroir. Ne t'en va pas trop vite."
+     "texte": "Jacques compare celui qui écoute sans rien faire à un homme qui se regarde dans un miroir, puis s'en va et oublie son visage. Cette leçon aussi est un miroir. Ne t'en va pas trop vite."
     },
     {
      "sous_titre": "Et pour les autres"
     },
     {
-     "texte": "Tu connais quelqu'un qui croit un de ces mensonges. Ne lui envoie pas vingt-trois leçons. Envoie-lui celle qui le concerne, avec un mot gentil. La Bible dit de répondre « avec douceur et respect » (1 Pierre 3:15). La vérité criée fait fermer les fenêtres."
+     "texte": "Tu connais quelqu'un qui croit un de ces mensonges. Ne lui envoie pas dix leçons. Envoie-lui celle qui le concerne, avec un mot gentil. La Bible dit de répondre « avec douceur et respect » (1 Pierre 3:15). La vérité criée fait fermer les fenêtres."
+    },
+    {
+     "texte": "Tu as ton papier. Il manque encore une chose, et Pilate ne l'a pas faite."
     }
    ],
    "image": "/assets/objets-quotidien/carnet-et-stylo.webp"
@@ -276,7 +300,7 @@
      "texte": "Revenons une dernière fois chez Pilate."
     },
     {
-     "texte": "La question est encore dans l'air : « Qu'est-ce que la vérité ? » Le prisonnier est debout. Il n'a pas baissé les yeux, je crois. Il aurait suffi d'attendre un peu. Une minute. Mais on entend des pas : le gouverneur sort vers la foule."
+     "texte": "La question est encore dans l'air : « Qu'est-ce que la vérité ? » Le prisonnier est debout. Il aurait suffi d'attendre un peu. Une minute. Mais on entend des pas : le gouverneur sort vers la foule."
     },
     {
      "texte": "Il a regagné son siège. Il a gardé son poste, quelque temps. Et il est passé à côté de Dieu."
@@ -289,6 +313,15 @@
     },
     {
      "texte": "Les mensonges reviendront. Demain, peut-être. Ils auront une autre voix, un autre visage. Tu n'auras pas à les battre tous. Tu auras à revenir près de lui."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Tous les mensonges abîment le visage de Dieu. Méfie-toi de ce qui flatte, de ce qui presse et de ce qui demande le secret. Vérifie, même quand la vérité te coûte. Et demeure près de Jésus : la vérité, c'est lui."
+    },
+    {
+     "sous_titre": "Ne sors pas"
     },
     {
      "texte": "Alors ne fais pas comme Pilate. Pose ta question, la vraie, celle qui te brûle. Puis ne sors pas."

@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "À Jérusalem, tout le monde fuit l'ancien persécuteur. Un seul homme lui tend la main. Une parole, une visite, une seconde chance peuvent changer une vie.",
  "decision": "Aujourd'hui, avant la nuit, je dis à une personne le bien précis que j'ai vu en elle.",
- "image": "/assets/famille-quotidien/mentorat-jeune.webp",
+ "image": "/assets/evangelisation/etreinte.webp",
  "verset_de_base": "1 Th 5:11",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Mesurer la force d'une parole.",
   "Donner une seconde chance, comme Barnabas.",
   "Consoler sans blesser.",
   "Tenir debout quand personne ne vient."
  ],
- "introduction": "À Jérusalem, les croyants se passent le mot : Saul est en ville. Il dit qu'il croit en Jésus.\n\nPersonne ne le croit. Il y a peu de temps, cet homme entrait dans les maisons. Il traînait des hommes et des femmes en prison. S'il jouait la comédie pour avoir des noms ?\n\nSaul essaie de se joindre à eux. « Tous le craignaient » (Actes 9:26). Le voilà seul, au milieu de ceux qu'il voulait arrêter.\n\nAlors un homme s'avance. Il s'appelle Barnabas. Il prend Saul avec lui, et il l'amène aux apôtres. Il raconte ce que Jésus a fait pour lui. La porte s'ouvre.\n\nCe Saul, nous l'appelons aujourd'hui Paul. Ses lettres remplissent une grande partie du Nouveau Testament. Barnabas, lui, n'a pas laissé une seule lettre signée de son nom. Mais sans doute que tu connais quelqu'un qui attend devant une porte. Et si c'était à toi d'avancer ?",
+ "introduction": "À Jérusalem, les croyants se passent le mot : Saul est en ville. Il dit qu'il croit en Jésus.\n\nPersonne ne le croit. Il y a peu de temps, cet homme entrait dans les maisons. Il traînait des hommes et des femmes en prison. S'il jouait la comédie pour avoir des noms ?\n\nSaul essaie de se joindre à eux. « Tous le craignaient » (Actes 9:26). Le voilà seul, au milieu de ceux qu'il voulait arrêter.\n\nAlors un homme s'avance. Il s'appelle Barnabas. Il prend Saul avec lui, et il l'amène aux apôtres. Il raconte ce que Jésus a fait pour lui. La porte s'ouvre.\n\nCe Saul, nous l'appelons aujourd'hui Paul. Ses lettres remplissent une grande partie du Nouveau Testament. Barnabas, lui, n'a pas laissé une seule lettre signée de son nom. Mais sans doute que tu connais quelqu'un qui attend devant une porte. Et si c'était à toi d'avancer ?\n\nNous suivrons d'abord Barnabas, l'homme qui ouvrait les portes. Puis nous apprendrons à consoler sans blesser, et à encourager devant les autres. Nous verrons aussi que faire le jour où personne ne vient pour nous. Et nous finirons avec un prénom, avant la nuit.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Si tes amis devaient te donner un surnom d'après ce que tu leur fais, quel serait-il ?"
+    },
+    {
+     "texte": "Barnabas donnait du courage avec son argent. Il en donnait aussi avec sa bouche."
     }
    ],
    "image": "/assets/personnages/homme-biblique-joyeux.webp"
@@ -60,6 +63,9 @@
     },
     {
      "texte": "Paul demande que nos paroles servent « à l'édification » (Éphésiens 4:29). Édifier veut dire construire. Ce soir, repense à tes phrases de la journée. Combien ont construit ? Combien ont cassé ? Il n'est pas trop tard pour rappeler quelqu'un."
+    },
+    {
+     "texte": "Une bonne parole relève. Mais il faut parfois faire un long chemin pour aller la dire."
     }
    ],
    "image": "/assets/famille-quotidien/mere-et-enfants.webp"
@@ -85,6 +91,9 @@
     },
     {
      "texte": "Encourager, c'est voir ce que quelqu'un peut devenir, et lui laisser de la place. Qui pourrais-tu inviter à servir avec toi, même s'il finit par faire mieux que toi ?"
+    },
+    {
+     "texte": "Inviter quelqu'un de doué, c'est déjà beau. Et inviter quelqu'un qui a échoué ?"
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -110,6 +119,9 @@
     },
     {
      "texte": "Les premiers chrétiens ont raconté que ce Marc a écrit l'un des quatre Évangiles. Quelqu'un avait refusé de le juger sur sa pire journée."
+    },
+    {
+     "texte": "Marc avait besoin d'une seconde chance. D'autres ont seulement besoin que l'on s'assoie près d'eux."
     }
    ],
    "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
@@ -132,6 +144,9 @@
     },
     {
      "texte": "À quelqu'un qui pleure, évite ces phrases : « C'est la volonté de Dieu. » « Tu n'as pas assez prié. » « Au moins, tu as d'autres enfants. » Dis plutôt : « Je suis désolé. Je reste avec toi. » Puis reste vraiment, et reviens le mois suivant, quand les autres auront oublié."
+    },
+    {
+     "texte": "Rester, revenir. Même un apôtre en a eu besoin."
     }
    ],
    "image": "/assets/famille-quotidien/consolation-deuil.webp"
@@ -154,6 +169,9 @@
     },
     {
      "texte": "Tu demandes peut-être à Dieu de consoler une personne que tu aimes. Et si sa réponse avait tes chaussures ? Passe la voir. Tu n'as pas besoin d'un message préparé. Apporte du pain, ou rien du tout. Ta présence dit déjà : « Tu vaux le déplacement. »"
+    },
+    {
+     "texte": "On encourage dans une chambre, porte fermée. On encourage aussi devant tout un peuple."
     }
    ],
    "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
@@ -179,6 +197,9 @@
     },
     {
      "texte": "On corrige en privé, et on encourage en public. Beaucoup font l'inverse. Un jeune vient de prêcher pour la première fois. Il a perdu ses mots, il est rouge de honte. Va le voir devant les autres, et cite une phrase précise : « Quand tu as dit cela, j'en avais besoin. » Un encouragement précis se retient. « C'était bien » s'oublie avant la porte."
+    },
+    {
+     "texte": "Une phrase aide pour un jour. Certaines nuits durent bien plus longtemps."
     }
    ],
    "image": "/assets/lieux-bibliques/tente.webp"
@@ -204,6 +225,9 @@
     },
     {
      "texte": "Si ton ami parle de mourir, ne le laisse pas seul. Demande-lui franchement s'il pense au suicide. Appelle avec lui un médecin, un service d'urgence ou une personne formée. Et si c'est toi, parle à quelqu'un aujourd'hui. Prier et se faire soigner vont ensemble."
+    },
+    {
+     "texte": "Cowper avait Newton. Mais si, un soir, tu n'as personne ?"
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -229,6 +253,9 @@
     },
     {
      "texte": "Prends une feuille, et écris trois jours où Dieu t'a aidé. Garde-la dans ta Bible. Un soir comme celui de Tsiklag, tu la reliras à voix haute."
+    },
+    {
+     "texte": "Il y a des gens encore trop petits pour se relire une feuille à voix haute. Ils nous écoutent."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -254,6 +281,9 @@
     },
     {
      "texte": "Ce soir, avant qu'il dorme, dis à un enfant une chose bonne que tu as vue en lui aujourd'hui. Et si tu as été trop dur, demande-lui pardon. Il s'en souviendra dans trente ans."
+    },
+    {
+     "texte": "Trente ans pour s'en souvenir, et quelques secondes pour le dire."
     }
    ],
    "image": "/assets/personnages/enfant-biblique.webp"
@@ -279,6 +309,15 @@
     },
     {
      "texte": "Barnabas n'avait pas ce cœur tout seul. La Bible dit qu'il était « plein d'Esprit-Saint et de foi » (Actes 11:24). Demande à l'Esprit de te montrer un visage. Quelqu'un que l'on évite, un jeune qui a échoué, un responsable que personne ne remercie."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Une parole peut construire ou casser. Va vers celui que l'on évite, et ne juge personne sur sa pire journée. Devant celui qui pleure, reste, et parle peu. Et le jour où personne ne vient, appuie-toi sur ton Dieu."
+    },
+    {
+     "sous_titre": "Un prénom"
     },
     {
      "texte": "Tu as un prénom en tête ? Écris-lui avant ce soir. Ne mets pas : « Bon courage. » Raconte ce que tu as vu de bien en lui."

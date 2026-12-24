@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Au milieu des statues d'Athènes, Paul trouve un autel sans nom. Autour de toi aussi, des gens gardent une place vide. Comment leur dire, avec des mots simples, qui ils cherchent.",
  "decision": "Je prie chaque jour pour trois personnes, et je dis à l'une d'elles, avec douceur, qui est Jésus pour moi.",
- "image": "/assets/evangelisation/partage-bible-dans-la-rue.webp",
+ "image": "/assets/lieux-bibliques/ruines-antiques.webp",
  "verset_de_base": "Mt 28:19",
- "lecture_minutes": 19,
+ "lecture_minutes": 16,
  "objectifs": [
   "Comprendre que l'Évangile est une nouvelle, et non un conseil.",
   "Garder un cœur humble devant ceux qui ne croient pas.",
   "Raconter l'Évangile en cinq étapes simples.",
   "Continuer sans peur quand on se moque de moi."
  ],
- "introduction": "Paul est seul à Athènes. Il attend ses amis. Il marche dans la plus célèbre ville de Grèce, et il regarde.\n\nIl y a des statues de dieux partout. Quelque chose se serre en lui. La Bible dit qu'il sentait « son esprit s'irriter, à la vue de cette ville pleine d'idoles » (Actes 17:16).\n\nUn homme en colère aurait pu casser une statue, ou insulter les passants. Paul continue de marcher. Il lit ce qui est écrit sur les autels. Et sur l'un d'eux, il trouve ces mots : « À un dieu inconnu ! » (Actes 17:23).\n\nAu milieu de tous ces dieux, quelqu'un avait gardé une place vide. Quelqu'un avait senti qu'il en manquait un.\n\nPaul a trouvé sa porte. Dans ton quartier aussi, il y a des places vides. Cette leçon t'apprend à les voir, et à dire avec des mots simples qui est celui que l'on cherche.",
+ "introduction": "Paul est seul à Athènes. Il attend ses amis. Il marche dans la plus célèbre ville de Grèce, et il regarde.\n\nIl y a des statues de dieux partout. Quelque chose se serre en lui. La Bible dit qu'il sentait « son esprit s'irriter, à la vue de cette ville pleine d'idoles » (Actes 17:16).\n\nUn homme en colère aurait pu casser une statue, ou insulter les passants. Paul continue de marcher. Il lit ce qui est écrit sur les autels. Et sur l'un d'eux, il trouve ces mots : « À un dieu inconnu ! » (Actes 17:23).\n\nAu milieu de tous ces dieux, quelqu'un avait gardé une place vide. Quelqu'un avait senti qu'il en manquait un.\n\nPaul a trouvé sa porte. Dans ton quartier aussi, il y a des places vides. Cette leçon t'apprend à les voir, et à dire avec des mots simples qui est celui que l'on cherche.\n\nNous verrons d'abord que l'Évangile est une nouvelle, et non un conseil. Puis nous préparerons notre cœur, avant notre bouche. Nous traverserons la rivière sur cinq pierres. Nous verrons aussi comment écouter, comment attendre, et que faire quand on rit de nous. Enfin, nous descendrons sur la place publique.",
  "sections": [
   {
    "numero": "1",
@@ -47,6 +47,9 @@
     },
     {
      "texte": "Pour tous. Avant de partir, Jésus parle de Jérusalem, puis de la Samarie, puis des « extrémités de la terre » (Actes 1:8). Jérusalem, c'est ta rue. La Samarie, ce sont les gens que ton peuple n'aime pas. Commence par la rue, et n'oublie pas la Samarie."
+    },
+    {
+     "texte": "La nouvelle est pour tous. Mais avec quel cœur va-t-on la porter ?"
     }
    ],
    "image": "/assets/evangelisation/joie-de-la-conversion.webp"
@@ -84,6 +87,9 @@
     },
     {
      "texte": "Tu verras peut-être quelqu'un changer avant même que tu parles. Souvent, c'est toi."
+    },
+    {
+     "texte": "Dieu a préparé ton cœur. Maintenant, que vas-tu dire ?"
     }
    ],
    "image": "/assets/personnages/homme-en-priere.webp"
@@ -134,6 +140,9 @@
     },
     {
      "texte": "Celui qui dit oui est comme un nouveau-né. On ne laisse pas un bébé dans la cour en lui disant : « Bienvenue, et bonne chance ! » Prends des nouvelles. Lis un évangile avec lui. Présente-le à une église où l'on prendra soin de lui, et parle-lui du baptême."
+    },
+    {
+     "texte": "Tu connais les cinq pierres. Reste à savoir comment on s'approche de quelqu'un."
     }
    ],
    "image": "/assets/lieux-bibliques/riviere.webp"
@@ -177,6 +186,9 @@
     },
     {
      "texte": "Tu plantes. Un autre arrose. Dieu fait pousser. Un paysan ne creuse pas la terre chaque matin pour vérifier sa graine. Sème, prie, reste un ami, et ne mesure pas l'amour de Dieu à tes résultats."
+    },
+    {
+     "texte": "Tu sèmes, et tu attends. Parfois, la première réponse est un éclat de rire."
     }
    ],
    "image": "/assets/evangelisation/etreinte.webp"
@@ -224,6 +236,9 @@
     },
     {
      "texte": "On peut avoir raison et perdre la personne. Si le ton monte, arrête-toi. Dis : « Je tiens plus à toi qu'à cette discussion. » Ne te moque jamais de la religion de l'autre, ni de ce que ses parents lui ont appris. Paul n'a pas insulté les autels. Il en a pris un pour parler de Jésus."
+    },
+    {
+     "texte": "Tu peux donc continuer sans peur. Et cela commence demain, dans un endroit très ordinaire."
     }
    ],
    "image": "/assets/evangelisation/reunion-en-plein-air.webp"
@@ -264,6 +279,15 @@
     },
     {
      "texte": "Repense à cet autel d'Athènes. Quelqu'un l'avait construit pour un dieu dont il ne savait pas le nom. Combien de gens autour de toi font la même chose ? Ils ont la musique, le travail, la fête, et une place vide au milieu."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'Évangile est une nouvelle : Dieu est venu, Jésus est mort, et il est vivant. Prie pour trois personnes, par leur prénom. Écoute avant de parler. Dis les cinq pierres avec tes mots. Ne force personne, et laisse Dieu faire pousser la graine."
+    },
+    {
+     "sous_titre": "Le nom sur l'autel"
     },
     {
      "texte": "Tu connais le nom qui manque. Tu n'as pas à remplir la place toi-même. Dis seulement, avec douceur : « Celui que tu cherches, je l'ai rencontré. Il s'appelle Jésus. »"

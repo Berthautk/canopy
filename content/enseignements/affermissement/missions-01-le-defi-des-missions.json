@@ -8,14 +8,14 @@
  "decision": "Chaque matin, je regarde plus loin que ma porte, et je prie pour une maison.",
  "image": "/assets/photos/partager-temoignage-arbre.webp",
  "verset_de_base": "Matthieu 28:19-20",
- "lecture_minutes": 15,
+ "lecture_minutes": 13,
  "objectifs": [
   "Voir que la mission commence dans le cœur de Dieu.",
   "Comprendre les quatre cercles d'Actes 1:8.",
   "Annoncer Jésus sans imposer une culture.",
   "Prendre l'habitude de prier pour ceux qui n'ont pas entendu."
  ],
- "introduction": "Londres, vers 1840. Un jeune médecin écossais écoute un homme qui rentre d'Afrique. Le missionnaire s'appelle Robert Moffat. Le jeune homme s'appelle David Livingstone. Il pensait partir en Chine.\n\nOn raconte qu'il a demandé : « Et moi, pourrais-je être utile en Afrique ? » Moffat a répondu : oui, si vous ne vous installez pas là où d'autres sont déjà. Puis il a dit une phrase qui allait changer une vie. Le matin, dans la plaine du nord, il avait vu monter la fumée de mille villages où aucun missionnaire n'était jamais allé.\n\nArrête-toi sur cette image. Une fumée, c'est un feu. Un feu, c'est une femme qui prépare à manger, des enfants qui se réveillent, un vieil homme qui tousse. Mille villages, et dans aucun d'eux quelqu'un n'avait prononcé le nom de Jésus.\n\nLa fumée monte encore quelque part ce matin. Cette série de dix leçons te demande une chose : la vois-tu ?",
+ "introduction": "Londres, vers 1840. Un jeune médecin écossais écoute un homme qui rentre d'Afrique. Le missionnaire s'appelle Robert Moffat. Le jeune homme s'appelle David Livingstone. Il pensait partir en Chine.\n\nOn raconte qu'il a demandé : « Et moi, pourrais-je être utile en Afrique ? » Moffat a répondu : oui, si vous ne vous installez pas là où d'autres sont déjà. Puis il a dit une phrase qui allait changer une vie. Le matin, dans la plaine du nord, il avait vu monter la fumée de mille villages où aucun missionnaire n'était jamais allé.\n\nArrête-toi sur cette image. Une fumée, c'est un feu. Un feu, c'est une femme qui prépare à manger, des enfants qui se réveillent, un vieil homme qui tousse. Mille villages, et dans aucun d'eux quelqu'un n'avait prononcé le nom de Jésus.\n\nLa fumée monte encore quelque part ce matin. Cette série de dix leçons te demande une chose : la vois-tu ?\n\nCommençons sur une colline, avec les amis de Jésus qui regardent le ciel. Puis nous dessinerons quatre cercles, et nous remonterons quatre mille ans en arrière. Nous parlerons aussi des fautes de l'histoire, et de l'urgence d'aujourd'hui. Et nous finirons devant la fumée de demain matin.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Remarque aussi ce que Jésus promet en premier. Pas une carte, pas un budget : « vous recevrez une puissance ». Ces hommes venaient de se cacher derrière des portes fermées. Il ne leur demande pas de fabriquer du courage. Il leur dit de l'attendre, et ils l'ont attendu en priant. Celui qui part sans prier emporte seulement ses propres forces, et elles finissent vite."
+    },
+    {
+     "texte": "Ils ont la promesse. Voici maintenant la carte."
     }
    ],
    "image": "/assets/lieux-bibliques/oliveraie.webp"
@@ -67,6 +70,9 @@
     },
     {
      "texte": "Une Église qui ne pense qu'à son quartier finit par ne plus parler que d'elle-même. Une Église qui ne rêve que de pays lointains, et qui ne connaît pas le nom du gardien, se ment un peu. Prends une feuille, trace quatre cercles, et mets un nom dans chacun. Celui qui reste vide te dira où regarder."
+    },
+    {
+     "texte": "Quatre cercles, jusqu'au bout de la terre. Est-ce une idée nouvelle ?"
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -98,6 +104,9 @@
     },
     {
      "texte": "Et n'oublie pas : quand l'Évangile a touché l'Europe du Nord, il y avait déjà des chrétiens en Afrique, en Égypte et en Éthiopie. Il n'appartient à aucun continent."
+    },
+    {
+     "texte": "L'Évangile n'appartient à personne. Pourtant, certains l'ont enveloppé dans un drapeau."
     }
    ],
    "image": "/assets/lieux-bibliques/tente.webp"
@@ -123,6 +132,9 @@
     },
     {
      "texte": "Un homme peut suivre Jésus et garder son tambour, sa langue et ses beignets du matin. Ce qu'il quitte, c'est le péché et la peur. Le reste, Dieu saura le trier avec lui."
+    },
+    {
+     "texte": "Nous portons un Sauveur, et rien d'autre. Mais ces gens en ont-ils vraiment besoin ?"
     }
    ],
    "image": "/assets/objets-bibliques/croix-sur-colline.webp"
@@ -151,6 +163,9 @@
     },
     {
      "texte": "« L'amour de Christ nous presse. » Pas la peur. Pas la honte. L'amour. On ne garde pas pour soi une nouvelle qui peut sauver un enfant."
+    },
+    {
+     "texte": "L'amour nous presse. Et la tâche est immense pour des gens comme nous."
     }
    ],
    "image": "/assets/photos/partager-marche-village.webp"
@@ -182,6 +197,9 @@
     },
     {
      "texte": "On fait un disciple comme on apprend un métier à quelqu'un. On travaille devant lui. Puis on travaille avec lui. Puis on le regarde faire, et l'on se réjouit quand il fait mieux que nous. Cela prend des mois, souvent des repas, parfois des larmes. Aucun haut-parleur ne remplace cela."
+    },
+    {
+     "texte": "Une personne, avec un prénom. Où la trouver ? Tout près de chez toi."
     }
    ],
    "image": "/assets/jesus/jesus-main-tendue.webp"
@@ -201,6 +219,15 @@
     },
     {
      "texte": "Puis prie : « Seigneur, bénis cette maison. Envoie quelqu'un. Et si c'est moi, montre-moi comment. »"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La mission est née dans le cœur de Dieu, bien avant nous. Elle va de ta rue jusqu'au bout du monde, dans les quatre cercles à la fois. Porte Jésus, et non une culture. Il marche avec toi. Et commence demain par une prière devant un toit."
+    },
+    {
+     "sous_titre": "La fumée de ce matin"
     },
     {
      "texte": "Fais-le chaque matin de cette semaine. Il ne faut pas de billet d'avion."

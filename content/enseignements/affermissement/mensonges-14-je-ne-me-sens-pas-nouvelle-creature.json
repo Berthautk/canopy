@@ -8,14 +8,14 @@
  "decision": "Je crois ce que Dieu dit de moi, même les jours où je ne le sens pas.",
  "image": "/assets/jesus/jesus-sourire.webp",
  "verset_de_base": "Romains 6:11",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Savoir que ma nouvelle vie repose sur ce que Dieu a fait.",
   "Comprendre pourquoi je lutte encore.",
   "Répondre aux vieux souvenirs et aux vieilles voix.",
   "Savoir quoi faire quand je tombe et quand je ne sens rien."
  ],
- "introduction": "Ils sont libres depuis quelques jours.\n\nPendant des siècles, leurs familles ont servi en Égypte. Une nuit, Dieu les a fait sortir. Ils sont partis « la main levée » (Exode 14:8), la tête haute.\n\nEt voilà qu'au bord de la mer, ils entendent les chars. Pharaon a changé d'avis, et il arrive. En un instant, leurs yeux redeviennent des yeux d'esclaves. Ils crient à Moïse : « nous aimons mieux servir les Égyptiens que de mourir au désert » (Exode 14:12).\n\nÉtaient-ils libres ? Oui. Se sentaient-ils libres ? Pas du tout.\n\n« J'ai été baptisé, et je suis encore tenté. » « Au début, je pleurais de joie. Maintenant, je ne sens plus rien. » Si tu as déjà dit cela, viens au bord de cette mer.",
+ "introduction": "Ils sont libres depuis quelques jours.\n\nPendant des siècles, leurs familles ont servi en Égypte. Une nuit, Dieu les a fait sortir. Ils sont partis « la main levée » (Exode 14:8), la tête haute.\n\nEt voilà qu'au bord de la mer, ils entendent les chars. Pharaon a changé d'avis, et il arrive. En un instant, leurs yeux redeviennent des yeux d'esclaves. Ils crient à Moïse : « nous aimons mieux servir les Égyptiens que de mourir au désert » (Exode 14:12).\n\nÉtaient-ils libres ? Oui. Se sentaient-ils libres ? Pas du tout.\n\n« J'ai été baptisé, et je suis encore tenté. » « Au début, je pleurais de joie. Maintenant, je ne sens plus rien. » Si tu as déjà dit cela, viens au bord de cette mer.\n\nNous regarderons d'abord la mer se refermer, et nous verrons quelle est notre mer à nous. Puis nous apprendrons à croire autre chose que nos émotions. Nous parlerons des vieux souvenirs, des chutes, et des jours gris. Et nous chercherons les petits signes de la vie.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Leur liberté ne dépendait pas de ce qu'ils sentaient. Elle dépendait de ce que Dieu venait de faire."
+    },
+    {
+     "texte": "Et nous ? Avons-nous aussi une mer derrière nous ?"
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -63,6 +66,9 @@
     },
     {
      "texte": "Paul ne dit pas : « Celui qui est en Christ se sent nouveau. » Il dit : « Si quelqu'un est en Christ, il est une nouvelle créature » (2 Corinthiens 5:17). Il est. Le verbe est petit, et il porte tout."
+    },
+    {
+     "texte": "Il est nouveau, même s'il ne le sent pas. Peut-on vraiment se tromper à ce point ?"
     }
    ],
    "image": "/assets/vie-chretienne/bapteme.webp"
@@ -94,6 +100,9 @@
     },
     {
      "texte": "« Aucune condamnation » (Romains 8:1), dit le cadran. Et mon ventre crie que je suis perdu. Lequel des deux tient l'avion ?"
+    },
+    {
+     "texte": "Tu regardes le cadran. Et soudain, une odeur te revient."
     }
    ],
    "image": "/assets/symboles/colombe-dans-le-ciel.webp"
@@ -122,6 +131,9 @@
     },
     {
      "texte": "On peut sortir d'Égypte en une nuit. Il faut plus longtemps pour que l'Égypte sorte de nous. Dieu le sait. Il a repris son peuple, parfois sévèrement. Mais il ne l'a pas renvoyé en Égypte, et chaque matin il l'a nourri."
+    },
+    {
+     "texte": "L'Égypte s'éloigne peu à peu. Mais certains jours, on fait encore ce que l'on ne veut plus faire."
     }
    ],
    "image": "/assets/famille-quotidien/commercante-au-marche.webp"
@@ -147,6 +159,9 @@
     },
     {
      "texte": "Attention pourtant. Lutter n'est pas s'installer. Si tu as fait la paix avec ton péché, et que tu ne veux plus en sortir, ne te rassure pas trop vite. Paul demande : « Examinez-vous vous-mêmes, pour savoir si vous êtes dans la foi » (2 Corinthiens 13:5). Ce n'est pas pour te faire peur. C'est pour que tu viennes vraiment à Jésus, aujourd'hui, si tu ne l'as jamais fait."
+    },
+    {
+     "texte": "Tu es à lui, et tu te bats. Alors, que répondre quand l'ancien maître appelle ?"
     }
    ],
    "image": "/assets/priere/combat-spirituel.webp"
@@ -172,6 +187,9 @@
     },
     {
      "texte": "La tentation parle encore comme un maître. « Tu vas céder. Tu cèdes toujours. » Tu peux répondre à voix haute : « Je ne t'appartiens plus. J'appartiens à Jésus. »"
+    },
+    {
+     "texte": "Tu appartiens à Jésus. Tes mains aussi."
     }
    ],
    "image": "/assets/objets-quotidien/calendrier.webp"
@@ -200,6 +218,9 @@
     },
     {
      "texte": "Ne reste pas couché trois semaines pour montrer à Dieu que tu regrettes. Dis la faute avec son vrai nom. Reçois le pardon, et lève-toi. Et si la même faute revient sans cesse, ne la porte plus seul. Parles-en à un frère ou à une sœur de confiance. Pour l'alcool, la drogue ou les jeux d'argent, demande aussi l'aide d'un soignant."
+    },
+    {
+     "texte": "Tu as offert ta journée. Et le ciel est resté gris."
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -225,6 +246,9 @@
     },
     {
      "texte": "Et souviens-toi : « si notre cœur nous condamne, Dieu est plus grand que notre cœur, et il connaît toutes choses » (1 Jean 3:20). Il connaît tout, et il t'aime."
+    },
+    {
+     "texte": "Il connaît tout. Et toi, tu voudrais bien voir au moins une feuille."
     }
    ],
    "image": "/assets/personnages/femme-voilee-regard-ciel.webp"
@@ -250,6 +274,9 @@
     },
     {
      "texte": "Et si les feuilles sont encore petites, écoute ceci : « celui qui a commencé en vous cette bonne œuvre la rendra parfaite » (Philippiens 1:6). Il n'a pas commencé pour laisser un chantier vide."
+    },
+    {
+     "texte": "Dieu finit ce qu'il commence. Avec Israël, il a mis quarante ans."
     }
    ],
    "image": "/assets/symboles/jeune-pousse.webp"
@@ -272,6 +299,15 @@
     },
     {
      "texte": "Ils étaient libres depuis le premier matin. Mais Dieu a pris le temps de le leur faire comprendre. Il prend le temps avec toi aussi."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Ta vie nouvelle repose sur ce que Dieu a fait, et non sur ce que tu sens. Lutter est un signe de vie. Réponds à l'ancien maître que tu n'es plus à lui. Quand tu tombes, relève-toi vite. Et les jours gris, regarde l'eau derrière toi."
+    },
+    {
+     "sous_titre": "Regarde l'eau"
     },
     {
      "texte": "Alors, ce soir, si tu entends encore les chars, ne cours pas vers l'Égypte. Retourne-toi. Regarde l'eau."

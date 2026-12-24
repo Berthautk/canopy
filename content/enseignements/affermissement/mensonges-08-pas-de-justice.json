@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Un roi veut la vigne de Naboth, et il l'obtient par un faux procès. Mais quelqu'un a tout vu. Comment attendre la justice de Dieu, et la chercher, sans se venger.",
  "decision": "Je dis à Dieu l'injustice que j'ai subie, je lui laisse la vengeance, et je cherche la justice avec des mains propres.",
- "image": "/assets/paysages/cascade.webp",
+ "image": "/assets/lieux-bibliques/oliveraie.webp",
  "verset_de_base": "Psaume 37:9",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Savoir que la Bible crie, elle aussi, contre l'injustice.",
   "Croire que Dieu voit et qu'il jugera.",
   "Faire la différence entre la vengeance et la justice.",
   "Savoir quoi faire de sa colère."
  ],
- "introduction": "Un homme possède une vigne. C'est l'héritage de sa famille. Elle vient de son père, et du père de son père. Il s'appelle Naboth.\n\nSon voisin est le roi. Et le roi Achab veut cette vigne pour y faire un potager.\n\nNaboth dit non. Alors la reine Jézabel écrit des lettres. Elle fait venir deux menteurs. Ils accusent Naboth devant toute la ville. Les anciens savent, et ils obéissent. On sort Naboth de la ville, et on le tue à coups de pierres.\n\n« Lève-toi, prends possession de la vigne » (1 Rois 21:15), dit la reine à son mari. Et le roi descend dans la vigne.\n\nTu connais ce genre d'histoire. Un terrain perdu à cause d'un papier acheté. Un salaire jamais payé. Un coupable qui rit au tribunal. On finit par dire : « Il n'y a pas de justice. »\n\nRestons un moment dans cette vigne. Quelqu'un d'autre est en train d'y entrer.",
+ "introduction": "Un homme possède une vigne. C'est l'héritage de sa famille. Elle vient de son père, et du père de son père. Il s'appelle Naboth.\n\nSon voisin est le roi. Et le roi Achab veut cette vigne pour y faire un potager.\n\nNaboth dit non. Alors la reine Jézabel écrit des lettres. Elle fait venir deux menteurs. Ils accusent Naboth devant toute la ville. Les anciens savent, et ils obéissent. On sort Naboth de la ville, et on le tue à coups de pierres.\n\n« Lève-toi, prends possession de la vigne » (1 Rois 21:15), dit la reine à son mari. Et le roi descend dans la vigne.\n\nTu connais ce genre d'histoire. Un terrain perdu à cause d'un papier acheté. Un salaire jamais payé. Un coupable qui rit au tribunal. On finit par dire : « Il n'y a pas de justice. »\n\nRestons un moment dans cette vigne. Quelqu'un d'autre est en train d'y entrer.\n\nNous verrons d'abord que la Bible crie avec nous. Puis nous verrons ce que Dieu a vu, et le jour où il jugera. Nous chercherons ensuite la différence entre la justice et la vengeance. Et nous apprendrons quoi faire, avec des papiers, avec les autorités et avec notre colère.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Le mensonge part donc d'une chose vraie. Oui, des juges se vendent. Oui, des innocents paient. Mais il ajoute une petite phrase : « Dieu ne voit rien, et rien ne changera jamais. » C'est cette phrase-là que nous allons lui rendre."
+    },
+    {
+     "texte": "Dieu ne voit rien ? Retournons dans la vigne, juste derrière le roi."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -66,6 +69,9 @@
     },
     {
      "texte": "Celui qui t'a volé pense peut-être que l'affaire est finie. Il y a un témoin."
+    },
+    {
+     "texte": "Dieu a vu. Mais en attendant, le voleur mange bien, et il dort bien."
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -94,6 +100,9 @@
     },
     {
      "texte": "Le tricheur a peut-être ta place. Il n'a pas ta paix. Ne la lui donne pas en plus."
+    },
+    {
+     "texte": "Asaph a vu la fin de leur route. Regardons-la avec lui."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -122,6 +131,9 @@
     },
     {
      "texte": "Cela peut nous mettre en colère. Alors regarde de plus près. Dans la longue file de ceux que Dieu attend avec patience, il y a peut-être aussi ton nom."
+    },
+    {
+     "texte": "Mon nom dans cette file ? C'est une nouvelle qui dérange, et qui console."
     }
    ],
    "image": "/assets/etude-biblique/livres-des-testaments.webp"
@@ -147,6 +159,9 @@
     },
     {
      "texte": "Et voilà pourquoi une victime peut lui parler. Il connaît les faux procès de l'intérieur."
+    },
+    {
+     "texte": "Jésus a remis sa cause au juste juge. Un homme de notre temps l'a fait aussi."
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -175,6 +190,9 @@
     },
     {
      "verset": "Rm 12:19"
+    },
+    {
+     "texte": "À Dieu la vengeance. Mais à nous, que reste-t-il à faire ?"
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -209,6 +227,9 @@
     },
     {
      "texte": "Tu paies des ouvriers ? Paie-les à temps. La Bible dit que le salaire non payé « crie », et que Dieu l'entend (Jacques 5:4). Sois pour quelqu'un la justice que tu attendais."
+    },
+    {
+     "texte": "Le dossier est déposé. Le cœur, lui, brûle encore."
     }
    ],
    "image": "/assets/famille-quotidien/couple-et-budget.webp"
@@ -234,6 +255,9 @@
     },
     {
      "texte": "Jésus a raconté l'histoire d'une veuve qui revenait chaque jour devant un mauvais juge. Il a fini par céder. Puis Jésus demande : « Et Dieu ne fera-t-il pas justice à ses élus, qui crient à lui jour et nuit ? » (Luc 18:7). Continue de crier. Tu cries à la bonne porte."
+    },
+    {
+     "texte": "Naboth, lui, ne pouvait plus crier. Dieu l'a-t-il oublié pour autant ?"
     }
    ],
    "image": "/assets/priere/priere-avec-larmes.webp"
@@ -255,13 +279,22 @@
      "verset": "Ps 37:9"
     },
     {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'injustice existe, et Dieu la voit. Il jugera, et rien ne sera perdu. Ne te venge pas, mais cherche la justice, avec la vérité et les mains propres. Mets-toi à l'abri si l'on t'a fait du mal. Et remets ta colère, chaque soir, au juste juge."
+    },
+    {
+     "sous_titre": "Ton nom aussi"
+    },
+    {
      "texte": "Le tien n'est pas perdu non plus. La plainte que personne n'a reçue, la larme que tu as essuyée avant d'entrer au travail, tout est gardé par quelqu'un."
     },
     {
      "texte": "En attendant, plante quelque chose. Fais le bien, là où tu es, avec ce qui te reste. Un jour, le juste juge descendra dans la vigne. Et il t'appellera par ton nom."
     }
    ],
-   "image": "/assets/lieux-bibliques/oliveraie.webp"
+   "image": "/assets/paysages/oliveraie-ensoleillee.webp"
   }
  ],
  "sujets": [

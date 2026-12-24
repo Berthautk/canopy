@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Deux hommes portent un mort jusqu'à la mer, et personne ne pense à les inviter. Dieu, lui, a tout noté. La dernière leçon de la série.",
  "decision": "Je sers sans tenir de liste : mon Père a tout noté.",
- "image": "/assets/temoignage/victoire-bras-leves.webp",
+ "image": "/assets/symboles/couronne-de-gloire.webp",
  "verset_de_base": "Habacuc 2:14",
- "lecture_minutes": 19,
+ "lecture_minutes": 16,
  "objectifs": [
   "Découvrir Susi, Chuma et Sechele.",
   "Comprendre la récompense sans oublier la grâce.",
   "Continuer à semer quand je ne vois rien.",
   "Connaître la fin, et y puiser du courage."
  ],
- "introduction": "Un village d'Afrique centrale, le 1er mai 1873, avant l'aube. Il a plu longtemps. Dans une hutte, une bougie brûle sur une caisse.\n\nDes hommes entrent sans bruit. Le vieux voyageur est à genoux à côté de son lit, la tête dans les mains, sur l'oreiller. Ils attendent. Il ne bouge pas. L'un d'eux touche sa joue. Elle est froide.\n\nDavid Livingstone est mort en priant.\n\nC'est l'homme qui avait entendu parler de la fumée de mille villages. Trente ans plus tard, beaucoup auraient dit qu'il avait échoué. Il n'avait presque pas vu de conversions. Il avait enterré sa femme en Afrique. Il n'avait pas trouvé ce qu'il cherchait.\n\nAutour du lit, il y a des Africains, parmi lesquels deux hommes, Susi et Chuma. Ce qu'ils vont faire maintenant est l'une des plus belles marches de l'histoire. Et presque personne ne connaît leur nom. Est-ce que quelqu'un a tout noté ?",
+ "introduction": "Un village d'Afrique centrale, le 1er mai 1873, avant l'aube. Il a plu longtemps. Dans une hutte, une bougie brûle sur une caisse.\n\nDes hommes entrent sans bruit. Le vieux voyageur est à genoux à côté de son lit, la tête dans les mains, sur l'oreiller. Ils attendent. Il ne bouge pas. L'un d'eux touche sa joue. Elle est froide.\n\nDavid Livingstone est mort en priant.\n\nC'est l'homme qui avait entendu parler de la fumée de mille villages. Trente ans plus tard, beaucoup auraient dit qu'il avait échoué. Il n'avait presque pas vu de conversions. Il avait enterré sa femme en Afrique. Il n'avait pas trouvé ce qu'il cherchait.\n\nAutour du lit, il y a des Africains, parmi lesquels deux hommes, Susi et Chuma. Ce qu'ils vont faire maintenant est l'une des plus belles marches de l'histoire. Et presque personne ne connaît leur nom. Est-ce que quelqu'un a tout noté ?\n\nNous marcherons d'abord avec ces deux hommes, jusqu'à la mer. Puis nous découvrirons un baptisé que l'on croyait perdu. Nous parlerons de la récompense, du verre d'eau, et des couronnes qui ont des prénoms. Et nous irons jusqu'à la fin, là où la fumée monte encore.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Les hommes ont oublié d'inviter ceux qui avaient porté le poids. « Dieu n'est pas injuste, pour oublier. » Voilà toute cette leçon en une phrase."
+    },
+    {
+     "texte": "Dieu n'a pas oublié les porteurs. Il n'a pas oublié non plus un certain chef."
     }
    ],
    "image": "/assets/lieux-bibliques/sentier-coucher-de-soleil.webp"
@@ -66,6 +69,9 @@
     },
     {
      "texte": "Ne compte pas trop vite tes échecs. Cet élève turbulent du catéchisme, cet ami qui t'a tourné le dos, ce fils qui ne prie plus : tu n'as vu que la page du milieu."
+    },
+    {
+     "texte": "Tu n'as vu que la page du milieu. Mais comment continuer, quand on ne voit pas la suite ?"
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -91,6 +97,9 @@
     },
     {
      "texte": "Il y aura donc une fête où celui qui a semé rencontrera celui qui a récolté. Ils auront beaucoup de choses à se dire."
+    },
+    {
+     "texte": "Une fête, une moisson, une récompense. A-t-on le droit d'y penser ?"
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -119,6 +128,9 @@
     },
     {
      "texte": "« Bon et fidèle. » Il ne dit pas : célèbre et efficace."
+    },
+    {
+     "texte": "Un Père regarde ce que fait son enfant. Jusqu'où va son regard ?"
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -144,6 +156,9 @@
     },
     {
      "texte": "Pense à trois personnes qui ne pourront jamais te rendre ce que tu leur donnes. Sers-en une cette semaine. Et n'en parle à personne. C'est le meilleur placement du monde."
+    },
+    {
+     "texte": "N'en parle à personne. Oublie-le même, si tu peux."
     }
    ],
    "image": "/assets/objets-quotidien/eau-et-the.webp"
@@ -169,6 +184,9 @@
     },
     {
      "texte": "Et si toi, tu te souviens surtout de ce que l'on ne t'a pas dit, du merci qui n'est jamais venu, dis-le à Dieu franchement. Cela fait mal, d'être oublié. Tu peux même en parler avec la personne, calmement. Puis remets la liste au Roi. Il l'a déjà, et la sienne est plus complète que la tienne."
+    },
+    {
+     "texte": "Le Roi tient la liste. Paul, lui, savait déjà à quoi ressemblerait sa couronne."
     }
    ],
    "image": "/assets/famille-quotidien/visite-a-hopital.webp"
@@ -194,6 +212,9 @@
     },
     {
      "texte": "Et grâce à qui seras-tu là ? Pense à cette personne. Si elle est encore en vie, appelle-la aujourd'hui. Dis-lui : si je suis à Jésus, c'est aussi à cause de toi. Pourquoi attendre le ciel pour lui donner sa couronne ?"
+    },
+    {
+     "texte": "Appelle cette personne. Mais que dire à celui qui n'a vu aucun visage venir ?"
     }
    ],
    "image": "/assets/eglise/ecole-du-dimanche.webp"
@@ -219,6 +240,9 @@
     },
     {
      "texte": "« Leurs œuvres les suivent. » Rien n'est resté dans la tombe. Tes prières pour cet enfant continuent leur chemin, même quand ta voix s'est tue."
+    },
+    {
+     "texte": "Leurs œuvres continuent la route. Vers où ?"
     }
    ],
    "image": "/assets/photos/plus-lecture-banc.webp"
@@ -244,6 +268,9 @@
     },
     {
      "texte": "Nous ne travaillons donc pas pour une cause qui risque de perdre. Nous ne savons pas quand. Mais nous connaissons la fin, et elle est sûre. Celui qui creuse un puits en sachant que l'eau est là ne creuse pas comme un désespéré."
+    },
+    {
+     "texte": "La fin est sûre. Jean l'a même vue de ses yeux."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-lac.webp"
@@ -272,9 +299,12 @@
     },
     {
      "texte": "Personne, là-haut, ne comparera les tailles."
+    },
+    {
+     "texte": "C'est lui qui l'a fait. Il ne reste qu'une chose à attendre : sa voix."
     }
    ],
-   "image": "/assets/symboles/couronne-de-gloire.webp"
+   "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
   },
   {
    "numero": "11",
@@ -297,6 +327,15 @@
     },
     {
      "texte": "Ses serviteurs « verront sa face ». Voilà la récompense. Les autres sont dedans."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Le ciel est un cadeau, et la récompense est la joie du Père. Dieu note le verre d'eau et le détour. Sème, même en pleurant. Ne compte pas tes échecs trop vite. Dis merci à celui par qui tu as connu Jésus. Et la fin est sûre : la terre sera remplie."
+    },
+    {
+     "sous_titre": "Il fait encore jour"
     },
     {
      "texte": "En attendant, il fait encore jour. Il y a de la fumée là-bas, au-dessus des toits. Quelqu'un prépare à manger, un enfant se réveille."

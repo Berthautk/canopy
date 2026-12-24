@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Dans un mariage, ce sont souvent de petites choses qui rongent l'amour : une remarque, un silence, un message effacé. Une lampe à la main, un mari fait le tour de sa vigne.",
  "decision": "Je choisis un petit renard, je le nomme devant ma femme, et je lui demande de m'aider à le chasser.",
- "image": "/assets/personnages/famille-lit-la-bible.webp",
+ "image": "/assets/temoignage/couple-marie.webp",
  "verset_de_base": "1 Pierre 3:7",
- "lecture_minutes": 16,
+ "lecture_minutes": 14,
  "objectifs": [
   "Voir les petites choses qui usent un mariage.",
   "Apprendre à écouter et à demander pardon.",
   "Comprendre le lien entre ma femme et ma prière.",
   "Fermer la porte à l'infidélité."
  ],
- "introduction": "La vigne est en fleur. Deux amoureux la regardent. Tout est beau, tout sent bon.\n\nEt une voix dit cette phrase étonnante : « Prenez-nous les renards, les petits renards qui ravagent les vignes » (Cantique des cantiques 2:15).\n\nCe ne sont pas des lions. Ce sont de petites bêtes. Elles entrent par un trou de la clôture, la nuit. Elles creusent, elles mordent, et le matin il manque des fleurs. Une vigne sans fleurs n'aura pas de raisin.\n\nPeu de mariages meurent sous un lion. Beaucoup meurent sous de petits renards : une remarque, un silence, un oubli, un message que l'on cache.\n\nMari, cette leçon est d'abord pour toi. Prends une lampe, et faisons le tour de la clôture.",
+ "introduction": "La vigne est en fleur. Deux amoureux la regardent. Tout est beau, tout sent bon.\n\nEt une voix dit cette phrase étonnante : « Prenez-nous les renards, les petits renards qui ravagent les vignes » (Cantique des cantiques 2:15).\n\nCe ne sont pas des lions. Ce sont de petites bêtes. Elles entrent par un trou de la clôture, la nuit. Elles creusent, elles mordent, et le matin il manque des fleurs. Une vigne sans fleurs n'aura pas de raisin.\n\nPeu de mariages meurent sous un lion. Beaucoup meurent sous de petits renards : une remarque, un silence, un oubli, un message que l'on cache.\n\nMari, cette leçon est d'abord pour toi. Prends une lampe, et faisons le tour de la clôture.\n\nNous chercherons un renard après l'autre : celui qui coupe la parole, celui du silence, celui du téléphone. Nous verrons aussi ce que Dieu entend quand un homme prie. Puis nous regarderons deux couples qui ont tenu. Et nous reviendrons à la vigne, au matin.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "On t'a peut-être dit qu'un homme qui écoute sa femme n'est plus un homme. Dans la Bible, un homme appelé Manoach a rencontré l'ange de l'Éternel. Il a paniqué : nous allons mourir ! Sa femme a réfléchi. Si Dieu voulait nous tuer, il n'aurait pas reçu notre offrande (Juges 13:22-23). Elle avait raison. Heureusement qu'elle a parlé."
+    },
+    {
+     "texte": "Manoach a écouté. Mais il y a un autre renard, et celui-là ne fait aucun bruit."
     }
    ],
    "image": "/assets/objets-quotidien/eau-et-the.webp"
@@ -63,6 +66,9 @@
     },
     {
      "texte": "Dis plutôt : « Je suis blessé. Je ne sais pas encore le dire. Donne-moi jusqu'à demain. » Et demain, parle vraiment. Et si tu as tort, dis les deux mots les plus courts et les plus lourds : « Pardonne-moi. » Sans « mais »."
+    },
+    {
+     "texte": "« Après tout, c'est entre elle et moi. » Pas seulement. Quelqu'un d'autre écoute."
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -88,6 +94,9 @@
     },
     {
      "texte": "Au temps du prophète Malachie, des hommes pleuraient à l'autel. Ils ne comprenaient pas pourquoi Dieu ne recevait pas leurs offrandes. Il leur a répondu : « l'Éternel a été témoin entre toi et la femme de ta jeunesse » (Malachie 2:14). Il était là, le jour de tes promesses. Il s'en souvient mieux que toi."
+    },
+    {
+     "texte": "Dieu était témoin le jour du mariage. Il est aussi témoin de ce qui brille, la nuit, dans ta main."
     }
    ],
    "image": "/assets/priere/mains-levees.webp"
@@ -116,6 +125,9 @@
     },
     {
      "texte": "On dit aussi qu'un homme important a droit à plusieurs femmes. Jésus revient au commencement : « les deux deviendront une seule chair » (Matthieu 19:5). Les deux. Une autre leçon de Yeshaya parle de la polygamie en détail, et de l'homme marié à plusieurs femmes qui rencontre Jésus."
+    },
+    {
+     "texte": "Les deux, et jusqu'au bout. Un homme nous montre ce que cela veut dire."
     }
    ],
    "image": "/assets/objets-quotidien/telephone.webp"
@@ -147,6 +159,9 @@
     },
     {
      "verset": "1 Co 13:7"
+    },
+    {
+     "texte": "L'amour supporte tout. Il sait aussi faire de la place."
     }
    ],
    "image": "/assets/objets-quotidien/pile-de-livres.webp"
@@ -175,6 +190,9 @@
     },
     {
      "texte": "Connais-tu le rêve de ta femme ? Pas celui des enfants, pas le tien. Le sien. Demande-le-lui cette semaine."
+    },
+    {
+     "texte": "Tu connais son rêve. Lui as-tu dit merci pour ce qu'elle fait déjà ?"
     }
    ],
    "image": "/assets/objets-quotidien/sacoche.webp"
@@ -209,6 +227,9 @@
     },
     {
      "texte": "La façon dont tu parles à ta mère et à ta sœur est déjà ta façon d'être mari."
+    },
+    {
+     "texte": "Merci, pardon, je t'écoute. Ce sont de petits mots, contre de petits renards."
     }
    ],
    "image": "/assets/famille-quotidien/couple-en-priere.webp"
@@ -234,6 +255,15 @@
     },
     {
      "texte": "L'amour de Jésus a tenu pour nous sous des eaux bien plus profondes. Demande-lui cet amour-là, car le nôtre s'épuise."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Un mariage s'use par de petites choses, et il se répare aussi par de petites choses. Écoute avant de réparer. Demande pardon sans « mais ». Honore ta femme, car Dieu regarde comment tu la traites. Et coupe dès aujourd'hui ce que tu ne pourrais pas lui montrer."
+    },
+    {
+     "sous_titre": "Rentre, on t'attend"
     },
     {
      "texte": "La vigne est encore en fleur. Rebouche le trou, et rentre : quelqu'un t'attend."

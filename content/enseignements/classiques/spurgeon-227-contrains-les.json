@@ -8,9 +8,15 @@
  "decision": "Je réponds à l'invitation de Dieu aujourd'hui, et je vais dire à quelqu'un qu'il y a encore de la place.",
  "image": "/assets/evangelisation/partage-bible-dans-la-rue.webp",
  "verset_de_base": "Lc 14:23",
- "lecture_minutes": 21,
+ "lecture_minutes": 18,
  "titre_original": "Compel Them to Come In (sermon n° 227, 5 décembre 1858)",
- "introduction": "La table est mise. Le repas est chaud. Les lampes brûlent. Et les chaises sont vides.\n\nJésus raconte cette histoire. Un homme a préparé un grand souper. Au moment de se mettre à table, tous les invités s'excusent. L'un a acheté un champ, l'autre des bœufs, et le troisième vient de se marier.\n\nLe maître pourrait fermer sa porte. Il envoie son serviteur dans les rues chercher ceux que personne n'invite jamais. Le serviteur revient : « il y a encore de la place » (Luc 14:22). Alors le maître l'envoie plus loin, sur les chemins : « contrains-les d'entrer, afin que ma maison soit remplie » (Luc 14:23).\n\nLe 5 décembre 1858, à Londres, Charles Spurgeon lit ce verset devant une grande foule. Il est si pressé d'obéir qu'il ne fait pas d'introduction. Il se met tout de suite à chercher des gens.\n\nUn mot peut nous gêner : « contrains-les ». On ne force personne à aimer Dieu, ni par les coups, ni par la peur, ni avec de l'argent. Les seules armes de Spurgeon ce matin-là sont des paroles, des larmes et des prières. Écoute-le insister, comme on insiste auprès de quelqu'un que l'on aime.",
+ "objectifs": [
+  "Comprendre à qui s'adresse l'invitation de Jésus.",
+  "Voir comment on insiste avec amour, sans forcer personne.",
+  "Répondre aux excuses qui retardent un oui.",
+  "Repérer autour de moi la chaise qui est encore vide."
+ ],
+ "introduction": "La table est mise. Le repas est chaud. Les lampes brûlent. Et les chaises sont vides.\n\nJésus raconte cette histoire. Un homme a préparé un grand souper. Au moment de se mettre à table, tous les invités s'excusent. L'un a acheté un champ, l'autre des bœufs, et le troisième vient de se marier.\n\nLe maître pourrait fermer sa porte. Il envoie son serviteur dans les rues chercher ceux que personne n'invite jamais. Le serviteur revient : « il y a encore de la place » (Luc 14:22). Alors le maître l'envoie plus loin, sur les chemins : « contrains-les d'entrer, afin que ma maison soit remplie » (Luc 14:23).\n\nLe 5 décembre 1858, à Londres, Charles Spurgeon lit ce verset devant une grande foule. Il est si pressé d'obéir qu'il ne fait pas d'introduction. Il se met tout de suite à chercher des gens.\n\nUn mot peut nous gêner : « contrains-les ». On ne force personne à aimer Dieu, ni par les coups, ni par la peur, ni avec de l'argent. Les seules armes de Spurgeon ce matin-là sont des paroles, des larmes et des prières. Écoute-le insister, comme on insiste auprès de quelqu'un que l'on aime.\n\nNous lirons d'abord l'invitation avec lui. Puis nous verrons à qui il l'apporte. Ensuite, il va inviter, ordonner, raconter, supplier et avertir. Il répondra aussi à nos excuses. Et à la fin, il ne lui restera que ses larmes, et celui qui a la clé.",
  "sections": [
   {
    "numero": "1",
@@ -39,6 +45,9 @@
     },
     {
      "texte": "Spurgeon se tourne alors vers les croyants. Ce matin, il ne parlera presque pas pour eux. Il va chercher ceux qui sont dehors."
+    },
+    {
+     "texte": "Suivons-le dans la foule. Il a déjà vu quelqu'un."
     }
    ],
    "image": "/assets/objets-bibliques/pains-et-poissons.webp"
@@ -88,6 +97,9 @@
     },
     {
      "texte": "Spurgeon regarde alors le travail qui l'attend, et il se sent très petit. Il est comme un enfant qui voudrait tirer Samson, l'homme le plus fort de la Bible. Mais si Dieu le demande, dit-il, un fil suffira."
+    },
+    {
+     "texte": "Un fil suffira. Voici donc comment il commence à tirer."
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -125,6 +137,9 @@
     },
     {
      "texte": "Attention, l'autorité d'un prédicateur s'arrête à ce message. Un homme qui utilise le nom de Dieu pour commander ton argent, ton corps ou ton mariage n'est plus un ambassadeur."
+    },
+    {
+     "texte": "Tu n'as pas bougé ? Spurgeon ne s'en va pas. Il se met à parler de lui."
     }
    ],
    "image": "/assets/personnages/predicateur-bible-en-main.webp"
@@ -172,6 +187,9 @@
     },
     {
      "verset": "2 Co 5:20"
+    },
+    {
+     "texte": "Il a supplié. Et parce qu'il aime, il va dire aussi ce que l'on n'aime pas entendre."
     }
    ],
    "image": "/assets/vie-chretienne/predicateur-en-chaire.webp"
@@ -209,6 +227,9 @@
     },
     {
      "texte": "Si cette page t'angoisse, regarde qui t'appelle. C'est celui qui a dit : « je ne mettrai pas dehors celui qui vient à moi » (Jean 6:37). Ne reste pas seul avec ta peur. Viens, et parle aussi à quelqu'un."
+    },
+    {
+     "texte": "Tu as peut-être envie de venir. Et une petite voix répond : « Oui, mais… »"
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -255,6 +276,9 @@
     },
     {
      "texte": "Quand viendra le bon moment ? Sur un lit d'hôpital, quand tu n'auras plus la force de penser ? Le maître ne m'a pas donné d'invitation pour mardi prochain, dit Spurgeon. Celle que j'ai dans la main porte un seul mot : aujourd'hui."
+    },
+    {
+     "texte": "Aujourd'hui, donc. Il a tout dit. Que peut faire un homme, quand il a tout dit ?"
     }
    ],
    "image": "/assets/evangelisation/dialogue-avec-un-ancien.webp"
@@ -301,6 +325,15 @@
     },
     {
      "texte": "Si tu es encore dehors, la porte est ouverte. Tu peux dire simplement : « Seigneur Jésus, j'arrive. »"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Le repas est prêt, et il est gratuit. Il y a une place pour le pauvre, le faible, le coupable et celui qui boite. Ne regarde pas ta foi : regarde Jésus. N'attends pas mardi prochain. Et quand tu invites quelqu'un, insiste avec amour, jamais par la force."
+    },
+    {
+     "sous_titre": "La chaise vide"
     },
     {
      "texte": "Si tu es déjà à table, regarde les chaises autour de toi. L'une d'elles est vide. À qui est-elle ? Lève-toi, et va lui dire qu'il y a encore de la place."

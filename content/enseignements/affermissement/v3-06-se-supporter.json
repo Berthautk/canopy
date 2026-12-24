@@ -8,14 +8,14 @@
  "decision": "Je choisis la patience avec une personne qui m'agace, et je fais un pas vers elle.",
  "image": "/assets/eglise/assemblee-au-culte.webp",
  "verset_de_base": "Ep 4:2",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Accepter que l'Église soit faite de gens en chemin.",
   "Voir ta propre poutre avant la paille des autres.",
   "Éteindre les querelles au lieu de les nourrir.",
   "Distinguer un caractère difficile d'une violence."
  ],
- "introduction": "À Philippes, l'église est réunie. Une lettre de Paul vient d'arriver, et quelqu'un la lit à voix haute. Elle est pleine de joie. Les gens sourient.\n\nPuis le lecteur arrive vers la fin, et il prononce deux prénoms. « J'exhorte Évodie et j'exhorte Syntyche à être d'un même sentiment dans le Seigneur » (Philippiens 4:2).\n\nTu imagines le silence ? Les deux femmes sont peut-être dans la salle.\n\nNous ne savons pas pourquoi elles étaient fâchées. Paul ne le dit pas. Mais il ajoute une chose. Ces deux femmes ont combattu pour l'Évangile avec lui. Leurs noms sont écrits dans le livre de vie.\n\nCe ne sont donc pas deux ennemies de Dieu. Ce sont deux sœurs, sincères et courageuses, qui n'arrivent plus à se parler. Connais-tu cela ? Peut-être que tu as pensé à un prénom.",
+ "introduction": "À Philippes, l'église est réunie. Une lettre de Paul vient d'arriver, et quelqu'un la lit à voix haute. Elle est pleine de joie. Les gens sourient.\n\nPuis le lecteur arrive vers la fin, et il prononce deux prénoms. « J'exhorte Évodie et j'exhorte Syntyche à être d'un même sentiment dans le Seigneur » (Philippiens 4:2).\n\nTu imagines le silence ? Les deux femmes sont peut-être dans la salle.\n\nNous ne savons pas pourquoi elles étaient fâchées. Paul ne le dit pas. Mais il ajoute une chose. Ces deux femmes ont combattu pour l'Évangile avec lui. Leurs noms sont écrits dans le livre de vie.\n\nCe ne sont donc pas deux ennemies de Dieu. Ce sont deux sœurs, sincères et courageuses, qui n'arrivent plus à se parler. Connais-tu cela ? Peut-être que tu as pensé à un prénom.\n\nNous verrons d'abord ce que veut dire « supporter ». Puis nous apprendrons à regarder notre poutre, à laisser passer une petite chose, et à éteindre un feu. Nous dirons aussi, très clairement, ce qu'il ne faut pas supporter. Et nous reviendrons à Philippes.",
  "sections": [
   {
    "numero": "1",
@@ -35,6 +35,9 @@
     },
     {
      "texte": "C'est de cela que Paul parle. Je te porte un peu, avec ton caractère. Et toi, tu me portes, avec le mien. Dieu nous porte tous les deux depuis longtemps."
+    },
+    {
+     "texte": "Je te porte, et tu me portes. Mais je vois tellement mieux ton défaut que le mien !"
     }
    ],
    "image": "/assets/eglise/chorale.webp"
@@ -60,6 +63,9 @@
     },
     {
      "texte": "Fais une chose courageuse. Demande à une personne qui t'aime : « Qu'est-ce qui est difficile avec moi ? » Écoute jusqu'au bout. Ne te défends pas. Dis merci."
+    },
+    {
+     "texte": "On voit plus clair, une fois la poutre enlevée. Il reste à s'habiller."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -82,6 +88,9 @@
     },
     {
      "texte": "Demain matin, en t'habillant, pense à la personne difficile que tu vas croiser. Enfile ta chemise, et prie : « Seigneur, habille-moi de douceur pour neuf heures. » C'est court, et c'est concret. À neuf heures, tu t'en souviendras."
+    },
+    {
+     "texte": "Neuf heures cinq. Il vient de faire une remarque sur ton repas."
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -104,6 +113,9 @@
     },
     {
      "texte": "Comment savoir si l'on peut passer dessus ? Pose-toi deux questions. Est-ce que j'y penserai encore dans une semaine ? Est-ce que cela blesse quelqu'un, moi compris ? Si c'est deux fois non, laisse. Si c'est oui, parles-en calmement. Se taire en gardant la colère n'est pas passer par-dessus. C'est stocker."
+    },
+    {
+     "texte": "Certaines petites choses prennent pourtant une très grande place. Même dans l'assiette."
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -126,6 +138,9 @@
     },
     {
      "texte": "Chez nous, ce sera la longueur d'une jupe, le style de musique, le moment où l'on lève les mains. Avant de te battre, demande-toi : « Est-ce que la Bible le dit clairement, ou est-ce mon habitude ? » Un frère n'a pas besoin de te ressembler. Il a besoin de ressembler à Jésus."
+    },
+    {
+     "texte": "Jusqu'ici, on se parlait en face. Et quand on parle dans ton dos ?"
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -144,10 +159,13 @@
      "verset": "Ec 7:21-22"
     },
     {
-     "texte": "Ces lignes ont presque trois mille ans, et elles semblent écrites pour nos téléphones. L'Ecclésiaste ne dit pas que les paroles ne font pas mal. Il nous rappelle doucement que nous avons fait pareil. Tu as déjà parlé de quelqu'un que tu aimes, un soir de fatigue. Tu ne le pensais pas vraiment."
+     "texte": "Ces lignes ont plus de deux mille ans, et elles semblent écrites pour nos téléphones. L'Ecclésiaste ne dit pas que les paroles ne font pas mal. Il nous rappelle doucement que nous avons fait pareil. Tu as déjà parlé de quelqu'un que tu aimes, un soir de fatigue. Tu ne le pensais pas vraiment."
     },
     {
      "texte": "Ne va pas chercher ce qui se dit de toi dans ton dos. Et si tu l'apprends, ne réponds pas dans la même minute. Demain, tu verras mieux si c'est une épine ou une vraie blessure."
+    },
+    {
+     "texte": "Tu n'as pas répondu. Le feu peut encore s'éteindre, si personne n'apporte de bûche."
     }
    ],
    "image": "/assets/photos/fardeau-message-telephone.webp"
@@ -173,6 +191,9 @@
     },
     {
      "texte": "Attention à un seul cas. Si l'on te parle de violence ou d'abus, écoute et protège. Ce n'est pas du bavardage."
+    },
+    {
+     "texte": "« Mais cela fait des années qu'il m'agace ! » Jésus aussi a vécu avec des gens très lents."
     }
    ],
    "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
@@ -198,6 +219,9 @@
     },
     {
      "texte": "Avec toi aussi, Jésus a expliqué plusieurs fois. Il ne t'a pas renvoyé. Quand tu soupires : « Je lui ai déjà dit dix fois », pense à Philippe. Pense aussi à toi."
+    },
+    {
+     "texte": "Il n'a pas renvoyé Philippe. Peut-on garder un ami quand on n'est pas d'accord sur Dieu lui-même ?"
     }
    ],
    "image": "/assets/scenes-bibliques/tempete-apaisee.webp"
@@ -220,6 +244,9 @@
     },
     {
      "texte": "On peut rester en désaccord et rester frères. Avec qui as-tu cessé de parler à cause d'une idée ? Tu n'es pas obligé de changer d'avis pour lui téléphoner."
+    },
+    {
+     "texte": "Il est parfois plus facile de téléphoner à un ami lointain que de sourire à celui qui dort à côté."
     }
    ],
    "image": "/assets/photos/partager-predication-soir.webp"
@@ -245,6 +272,9 @@
     },
     {
      "texte": "Ce soir, choisis une manie qui t'agace depuis des années. Décide de ne rien dire. Remplace la remarque par un merci, pour autre chose. Fais-le sept jours, et regarde ce qui change. Cela commencera peut-être par toi."
+    },
+    {
+     "texte": "Porter une manie, oui. Mais il y a une ligne, et il faut la montrer."
     }
    ],
    "image": "/assets/famille-quotidien/couple-et-budget.webp"
@@ -267,6 +297,9 @@
     },
     {
      "texte": "Tu peux pardonner à quelqu'un et ne plus vivre à côté de lui. Le pardon se donne dans le cœur. La confiance, elle, se reconstruit avec le temps et des preuves. Parfois, elle ne revient pas, et ce n'est pas ta faute."
+    },
+    {
+     "texte": "Cela étant dit, la plupart de nos querelles ressemblent à celle de Philippes. Elles attendent un ami."
     }
    ],
    "image": "/assets/symboles/porte-ouverte.webp"
@@ -289,6 +322,15 @@
     },
     {
      "texte": "Nous ne connaissons pas la fin de l'histoire. La Bible ne dit pas si Évodie et Syntyche se sont embrassées ce jour-là. Elle nous laisse avec une lettre ouverte et deux prénoms."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Supporter, c'est porter. Regarde ta poutre avant la paille, laisse passer les petites choses, et n'apporte pas de bois au feu. On peut être en désaccord et rester frères. Mais ne supporte jamais la violence : mets-toi à l'abri, et parle."
+    },
+    {
+     "sous_titre": "Le prénom"
     },
     {
      "texte": "Tu as pensé à un prénom, au début de cette leçon. Le tien est à côté. Que veux-tu que l'on écrive après ?"

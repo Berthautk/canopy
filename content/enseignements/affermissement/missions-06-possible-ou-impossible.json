@@ -8,14 +8,14 @@
  "decision": "Je creuse encore un peu, et je compte sur Dieu pour l'eau.",
  "image": "/assets/lieux-bibliques/village-sur-colline.webp",
  "verset_de_base": "Actes 5:29",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Voir comment les apôtres ont répondu à l'interdiction.",
   "Demander du courage, et pas seulement la protection.",
   "Regarder les vrais obstacles, et les chemins de Dieu.",
   "Apprendre d'un missionnaire courageux, et de sa faute."
  ],
- "introduction": "Une petite île du Pacifique, vers 1867. L'île s'appelle Aniwa. Il n'y a ni source, ni ruisseau, ni lac. On boit l'eau de coco, et l'on attend la pluie.\n\nUn missionnaire écossais, John Paton, dit au vieux chef : je vais creuser la terre, pour voir si Dieu nous envoie de l'eau douce d'en bas.\n\nLe chef le regarde avec pitié. La pluie ne vient que d'en haut, répond-il. Ta tête va mal. Ne laisse pas les gens t'entendre parler ainsi, ils ne te croiront plus jamais.\n\nPaton creuse seul, jour après jour. Personne ne veut descendre dans ce trou. Un matin, il est à une dizaine de mètres sous terre.\n\nLa mission dans le monde ressemble souvent à ce trou. On creuse, et les gens raisonnables secouent la tête. Est-ce que c'est possible ? Avant de remonter voir l'eau, écoutons des hommes à qui l'on a dit : c'est interdit.",
+ "introduction": "Une petite île du Pacifique, vers 1867. L'île s'appelle Aniwa. Il n'y a ni source, ni ruisseau, ni lac. On boit l'eau de coco, et l'on attend la pluie.\n\nUn missionnaire écossais, John Paton, dit au vieux chef : je vais creuser la terre, pour voir si Dieu nous envoie de l'eau douce d'en bas.\n\nLe chef le regarde avec pitié. La pluie ne vient que d'en haut, répond-il. Ta tête va mal. Ne laisse pas les gens t'entendre parler ainsi, ils ne te croiront plus jamais.\n\nPaton creuse seul, jour après jour. Personne ne veut descendre dans ce trou. Un matin, il est à une dizaine de mètres sous terre.\n\nLa mission dans le monde ressemble souvent à ce trou. On creuse, et les gens raisonnables secouent la tête. Est-ce que c'est possible ? Avant de remonter voir l'eau, écoutons des hommes à qui l'on a dit : c'est interdit.\n\nNous irons d'abord au tribunal, avec Pierre et Jean. Puis nous prierons avec eux, jusqu'à ce que les murs tremblent. Nous regarderons ensuite les vrais obstacles, et la peur. Nous reviendrons enfin vers John Paton, avec son courage, sa faute et son puits.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Attention à cette phrase. Elle ne sert pas à refuser l'impôt, ni à mépriser les lois, ni à désobéir par mauvais caractère. Le même Pierre écrira qu'il faut honorer les autorités (1 Pierre 2:17). Elle sert le jour où l'on m'ordonne ce que Dieu défend, ou bien où l'on me défend ce que Dieu ordonne."
+    },
+    {
+     "texte": "Obéir à Dieu, c'est décidé. Mais ils repartent avec des menaces. Que vont-ils en faire ?"
     }
    ],
    "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "Tu as le droit de demander la protection. Paul l'a fait plusieurs fois. Mais ajoute la seconde prière, celle qui fait bouger les murs : donne-moi de parler quand même."
+    },
+    {
+     "texte": "Ils ont reçu le courage. Ils vont en avoir besoin très vite."
     }
    ],
    "image": "/assets/priere/priere-en-groupe.webp"
@@ -94,6 +100,9 @@
     },
     {
      "texte": "Mais si un jour on se moque de toi à cause de Jésus, au bureau ou à la maison, ne te crois pas abandonné. Tu es en très bonne compagnie."
+    },
+    {
+     "texte": "Tu es en bonne compagnie. Et pourtant, une voix te dit de te taire."
     }
    ],
    "image": "/assets/paysages/lever-soleil-collines.webp"
@@ -119,6 +128,9 @@
     },
     {
      "texte": "Le courage, ce n'est pas ne plus trembler. C'est trembler, et poser la question quand même : je peux prier pour toi ?"
+    },
+    {
+     "texte": "La peur est parfois seulement dans notre tête. Il y a aussi des murs bien réels."
     }
    ],
    "image": "/assets/objets-quotidien/lampe-de-bureau.webp"
@@ -144,6 +156,9 @@
     },
     {
      "texte": "Agis toujours avec honnêteté. On ne trompe pas un pays pour lui parler de la vérité. Et l'on ne met jamais en danger les chrétiens qui y vivent, en publiant leur visage ou leur nom."
+    },
+    {
+     "texte": "La Parole passe partout. Elle a même passé la mer avec un homme que l'on croyait fou."
     }
    ],
    "image": "/assets/objets-quotidien/boussole-et-jumelles.webp"
@@ -167,6 +182,9 @@
     },
     {
      "texte": "Il est resté plus de trois ans. On a souvent essayé de le tuer. Une nuit, il s'est caché dans un arbre, pendant que l'on criait et que l'on tirait autour de lui. Il a raconté que Jésus ne lui avait jamais semblé si proche. Puis il a dû fuir, avec presque rien."
+    },
+    {
+     "texte": "Voilà un homme courageux. Il faut dire aussi l'autre moitié."
     }
    ],
    "image": "/assets/objets-quotidien/sac-a-dos.webp"
@@ -192,6 +210,9 @@
     },
     {
      "texte": "Jésus a refusé l'épée de Pierre. Si une porte ne s'ouvre qu'à coups de pied, ce n'est pas la porte de Jésus."
+    },
+    {
+     "texte": "Dieu ne passe pas par les canons. Il est passé, cette fois, par un trou dans la terre."
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -220,6 +241,9 @@
     },
     {
      "verset": "Ép 3:20-21"
+    },
+    {
+     "texte": "Le puits est ouvert. Et le tien ?"
     }
    ],
    "image": "/assets/paysages/cascade.webp"
@@ -245,6 +269,15 @@
     },
     {
      "texte": "Ne te force pas à tout porter seul. Dors, mange, parle à un ami. Puis reprends la pelle."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Quand on m'interdit ce que Dieu ordonne, j'obéis à Dieu. Demande la protection, et demande aussi le courage. Les obstacles sont vrais, mais la Parole n'est pas liée. N'avance jamais par la force. Et ne juge pas le trou la veille du jour où l'eau arrive."
+    },
+    {
+     "sous_titre": "Reprends la pelle"
     },
     {
      "texte": "Ce soir, dis comme les premiers chrétiens : « Seigneur, vois ce qui me fait peur. Donne-moi du courage pour demain. »"

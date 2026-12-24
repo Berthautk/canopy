@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "La mer passe par-dessus le bateau, la voile se déchire, et un petit groupe continue de chanter. Une réponse à nos peurs, de la nuit d'insomnie à la peur des sorts.",
  "decision": "Je nomme ma plus grande peur devant Dieu, et j'apprends un psaume avant le prochain orage.",
- "image": "/assets/priere/mains-levees.webp",
+ "image": "/assets/scenes-bibliques/tempete-apaisee.webp",
  "verset_de_base": "Psaume 34:7",
- "lecture_minutes": 19,
+ "lecture_minutes": 17,
  "objectifs": [
   "Comprendre à quoi sert la peur, et quand elle prend trop de place.",
   "Donner à Dieu un nom qui répond à ma peur.",
   "Savoir quoi faire à deux heures du matin.",
   "Vivre sans craindre les sorts, et sans accuser personne."
  ],
- "introduction": "Le 25 janvier 1736, un bateau traverse l'Atlantique. C'est la troisième tempête du voyage, et la pire.\n\nÀ bord, un pasteur anglais de trente-deux ans a très peur. Il s'appelle John Wesley. Il part évangéliser l'Amérique, et il découvre qu'il ne veut pas mourir.\n\nPrès de lui, un groupe de chrétiens allemands commence son culte. Ils chantent un psaume. Au milieu du chant, la mer passe par-dessus le bateau. Elle déchire la grande voile, et l'eau tombe entre les ponts. Des passagers se mettent à hurler.\n\nLes Allemands continuent de chanter.\n\nPlus tard, Wesley demande à l'un d'eux : n'avez-vous pas eu peur ? L'homme répond : non, grâce à Dieu. Et vos femmes, et vos enfants ? Il répond doucement que leurs femmes et leurs enfants n'ont pas peur de mourir.\n\nWesley n'a jamais oublié cette réponse. Il avait la religion. Eux avaient la paix. Si toi aussi tu as peur, tu es donc en bonne compagnie. Montons dans la barque.",
+ "introduction": "Le 25 janvier 1736, un bateau traverse l'Atlantique. C'est la troisième tempête du voyage, et la pire.\n\nÀ bord, un pasteur anglais de trente-deux ans a très peur. Il s'appelle John Wesley. Il part évangéliser l'Amérique, et il découvre qu'il ne veut pas mourir.\n\nPrès de lui, un groupe de chrétiens allemands commence son culte. Ils chantent un psaume. Au milieu du chant, la mer passe par-dessus le bateau. Elle déchire la grande voile, et l'eau tombe entre les ponts. Des passagers se mettent à hurler.\n\nLes Allemands continuent de chanter.\n\nPlus tard, Wesley demande à l'un d'eux : n'avez-vous pas eu peur ? L'homme répond : non, grâce à Dieu. Et vos femmes, et vos enfants ? Il répond doucement que leurs femmes et leurs enfants n'ont pas peur de mourir.\n\nWesley n'a jamais oublié cette réponse. Il avait la religion. Eux avaient la paix. Si toi aussi tu as peur, tu es donc en bonne compagnie. Montons dans la barque.\n\nNous verrons d'abord à quoi sert la peur. Puis nous regarderons Jésus dormir, et David trembler. Nous apprendrons quoi faire à deux heures du matin. Nous parlerons aussi des sorts et de la mort. Et nous choisirons un chant, avant l'orage.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Ne te demande donc pas : « Pourquoi ai-je peur ? » pour te gronder. Demande : « Qu'est-ce que ma peur me dit ? Est-ce qu'elle me protège, ou est-ce qu'elle me tient ? »"
+    },
+    {
+     "texte": "Voici des hommes dont l'alarme sonnait très fort, et ils avaient raison."
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -66,9 +69,12 @@
     },
     {
      "texte": "Jésus n'arrête pas toujours la tempête aussi vite. Parfois, il calme son enfant, et le vent continue. Les Allemands de Wesley chantaient avant la fin de l'orage."
+    },
+    {
+     "texte": "On peut donc trembler dans la barque de Jésus. On peut aussi trembler quand on a battu un géant."
     }
    ],
-   "image": "/assets/scenes-bibliques/tempete-apaisee.webp"
+   "image": "/assets/objets-bibliques/barque-et-filets.webp"
   },
   {
    "numero": "3",
@@ -94,6 +100,9 @@
     },
     {
      "texte": "Et dans un autre psaume, lié au même jour, il raconte : « J'ai cherché l'Éternel, et il m'a répondu ; il m'a délivré de toutes mes frayeurs » (Psaume 34:5)."
+    },
+    {
+     "texte": "David savait à qui parler. Il savait aussi comment l'appeler."
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -119,6 +128,9 @@
     },
     {
      "texte": "Ce n'est pas une formule magique. C'est une façon de tourner la tête. Quand on regarde sa peur, elle grandit. Quand on regarde Dieu, elle retrouve sa taille."
+    },
+    {
+     "texte": "Dieu est grand. Voit-il quelque chose d'aussi petit que moi ?"
     }
    ],
    "image": "/assets/objets-bibliques/baton-de-berger.webp"
@@ -144,6 +156,9 @@
     },
     {
      "texte": "Paul écrit que « toutes choses concourent au bien de ceux qui aiment Dieu » (Romains 8:28). Attention à cette phrase. Elle ne dit pas que tout est bon. Un cancer n'est pas bon. Un viol n'est pas bon, et Dieu ne l'a pas voulu pour te donner une leçon. Elle dit que le mal n'aura pas le dernier mot."
+    },
+    {
+     "texte": "Tu vaux plus que ces oiseaux. Mais il est deux heures du matin, et tu ne dors pas."
     }
    ],
    "image": "/assets/personnages/enfant-biblique.webp"
@@ -190,6 +205,9 @@
     },
     {
      "texte": "Le matin, parles-en à quelqu'un. Si la peur revient presque chaque jour, si ton cœur s'emballe sans raison, ou si tu n'oses plus sortir, va voir un médecin. L'anxiété est une maladie connue, et elle se soigne. Prendre un traitement n'est pas un manque de foi."
+    },
+    {
+     "texte": "Le jour se lève. Certaines peurs attendent justement le jour, dans un bureau ou dans une maison."
     }
    ],
    "image": "/assets/objets-bibliques/lanterne.webp"
@@ -215,6 +233,9 @@
     },
     {
      "texte": "Si une personne chez toi te frappe, te menace ou te force, ta peur dit la vérité. Écoute-la. Dieu ne te demande pas de rester pour prouver ta foi. David s'est enfui devant Saül, et Jésus aussi s'est éloigné quand on voulait le tuer. Mets-toi à l'abri, avec tes enfants, et préviens les autorités."
+    },
+    {
+     "texte": "Il y a la peur des hommes. Et il y a la peur de ce que l'on ne voit pas."
     }
    ],
    "image": "/assets/eglise/accueil-poignee-de-main.webp"
@@ -240,6 +261,9 @@
     },
     {
      "texte": "Quand cette peur te prend, n'écoute pas des histoires de sorciers jusqu'à minuit. Chante, comme ceux du bateau. Prie avec un ami. Puis éteins la lumière."
+    },
+    {
+     "texte": "La lumière est éteinte. Il reste parfois une dernière peur, tout au fond."
     }
    ],
    "image": "/assets/symboles/bible-dans-la-lumiere.webp"
@@ -272,6 +296,9 @@
     },
     {
      "texte": "On ne chasse pas la peur en criant dessus. L'amour la pousse dehors, peu à peu, comme le jour pousse la nuit."
+    },
+    {
+     "texte": "Comment laisser entrer cet amour avant le mauvais temps ?"
     }
    ],
    "image": "/assets/symboles/ancre-esperance.webp"
@@ -294,6 +321,15 @@
     },
     {
      "texte": "« Quand un malheureux crie, l'Éternel entend. » Il ne dit pas « quand un héros crie »."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Avoir peur n'est pas un péché. Donne un nom à ta peur, et donne-la à Dieu, qui est plus grand. Écoute-la quand elle te dit de te mettre à l'abri. Et si elle ne te quitte plus, fais-toi soigner. Jésus est dans la barque."
+    },
+    {
+     "sous_titre": "Celui qui est dans la barque"
     },
     {
      "texte": "Tu seras peut-être, un jour, celui que l'on regarde pendant la tempête. Quelqu'un te demandera comment tu fais. Tu n'auras pas besoin d'une longue réponse. Tu diras seulement qui est avec toi dans la barque."

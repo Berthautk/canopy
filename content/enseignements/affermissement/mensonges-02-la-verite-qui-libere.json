@@ -8,14 +8,14 @@
  "decision": "Je choisis une heure et un livre de la Bible, et j'y habite quinze minutes par jour.",
  "image": "/assets/objets-quotidien/bible-ouverte-sur-table.webp",
  "verset_de_base": "Jn 8:31-32",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Comprendre le mot « demeurer ».",
   "Voir ce que la Parole fait dans un cœur.",
   "Vérifier un enseignement avec quatre questions.",
   "Lire, méditer, garder et faire, en quinze minutes."
  ],
- "introduction": "La guerre est finie depuis vingt-neuf ans. Un soldat ne le sait pas.\n\nIl s'appelle Hiroo Onoda. Il est japonais. On l'a envoyé sur l'île de Lubang, aux Philippines, avec l'ordre de ne jamais se rendre. En 1945, le Japon dépose les armes. Des avions lancent des papiers sur la forêt : la guerre est terminée, sortez.\n\nOnoda et ses compagnons lisent les papiers. Ils les étudient. Et ils décident que c'est un piège.\n\nAlors ils continuent. Ils se cachent, ils tirent, ils brûlent des récoltes, et les habitants de l'île en souffrent. L'un se rend. Les autres meurent. En 1974, Onoda est seul. Il faut que son ancien chef fasse le voyage, se tienne devant lui, et lui lise l'ordre d'arrêter. Ce jour-là seulement, il pose son fusil.\n\nIl était courageux et discipliné. Il lui manquait une seule chose : croire la bonne nouvelle. Il a donné presque trente ans de sa vie à une guerre qui n'existait plus.\n\nJésus a dit : « la vérité vous affranchira » (Jean 8:32). Affranchir veut dire rendre libre. Comment sortir de la forêt ?",
+ "introduction": "La guerre est finie depuis vingt-neuf ans. Un soldat ne le sait pas.\n\nIl s'appelle Hiroo Onoda. Il est japonais. On l'a envoyé sur l'île de Lubang, aux Philippines, avec l'ordre de ne jamais se rendre. En 1945, le Japon dépose les armes. Des avions lancent des papiers sur la forêt : la guerre est terminée, sortez.\n\nOnoda et ses compagnons lisent les papiers. Ils les étudient. Et ils décident que c'est un piège.\n\nAlors ils continuent. Ils se cachent, ils tirent, ils brûlent des récoltes, et les habitants de l'île en souffrent. L'un se rend. Les autres meurent. En 1974, Onoda est seul. Il faut que son ancien chef fasse le voyage, se tienne devant lui, et lui lise l'ordre d'arrêter. Ce jour-là seulement, il pose son fusil.\n\nIl était courageux et discipliné. Il lui manquait une seule chose : croire la bonne nouvelle. Il a donné presque trente ans de sa vie à une guerre qui n'existait plus.\n\nJésus a dit : « la vérité vous affranchira » (Jean 8:32). Affranchir veut dire rendre libre. Comment sortir de la forêt ?\n\nNous verrons d'abord ce que veut dire « demeurer ». Puis nous verrons ce que la Parole fait dans un cœur, et comment vérifier ce que l'on nous dit. Nous parlerons franchement de nos excuses. Et tu repartiras avec quinze minutes et quatre gestes.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Demeurer veut dire habiter. Un visiteur entre, s'assied, regarde sa montre et repart. Un habitant sait où se trouve l'eau, et il connaît la marche qui craque. Es-tu un visiteur de la Bible, ou bien y habites-tu ?"
+    },
+    {
+     "texte": "Habiter la Bible, c'est très bien. Mais on peut habiter une maison sans jamais parler à celui qui l'a bâtie."
     }
    ],
    "image": "/assets/lieux-bibliques/oliveraie.webp"
@@ -66,6 +69,9 @@
     },
     {
      "texte": "Onoda n'a pas cru les papiers tombés du ciel. Il a cru son chef, quand son chef est venu lui-même. Dieu a fait cela pour nous. Il a envoyé des paroles pendant des siècles. Puis il est venu, en personne, nous dire que la guerre était finie. « Je suis le chemin, la vérité, et la vie » (Jean 14:6)."
+    },
+    {
+     "texte": "Il est venu, et il parle encore par sa Parole. Que se passe-t-il quand on la laisse entrer ?"
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -110,6 +116,9 @@
     },
     {
      "texte": "Il arrive qu'une page nous mette mal à l'aise. Ne ferme pas le livre. Un médecin appuie là où cela fait mal, et c'est pour soigner."
+    },
+    {
+     "texte": "Elle soigne, si elle est bien comprise. Tout le monde n'en fait pas bon usage."
     }
    ],
    "image": "/assets/etude-biblique/bible-surlignee.webp"
@@ -147,6 +156,9 @@
     },
     {
      "texte": "Fais de même avec les messages que l'on reçoit au téléphone. « Envoie ceci à dix personnes, ou un malheur t'arrivera. » Dieu ne parle pas ainsi. Efface, et dors bien."
+    },
+    {
+     "texte": "« Il est aussi écrit. » Pour répondre cela dans un désert, il faut avoir lu avant."
     }
    ],
    "image": "/assets/eglise/etude-biblique-en-groupe.webp"
@@ -175,6 +187,9 @@
     },
     {
      "texte": "Tu liras parfois un chapitre, et tu ne sentiras rien. C'est normal. Celui qui sème ne voit rien non plus pendant des jours. La pluie travaille sous la terre. Personne ne se souvient de ce qu'il a mangé il y a trois mardis, et pourtant ce repas l'a tenu debout."
+    },
+    {
+     "texte": "Nous savons tous que cela fait du bien. Et pourtant, le livre reste souvent fermé."
     }
    ],
    "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
@@ -210,6 +225,9 @@
     },
     {
      "texte": "Dis-le à Dieu, tel quel. Puis lis un petit passage quand même. L'appétit vient souvent en mangeant."
+    },
+    {
+     "texte": "Un petit passage quand même. Voici une façon simple de s'y prendre."
     }
    ],
    "image": "/assets/objets-quotidien/telephone.webp"
@@ -250,6 +268,9 @@
     },
     {
      "texte": "Tu as manqué trois jours ? Ne rattrape pas ton retard. Reprends aujourd'hui. Ce n'est pas une dette. C'est une table, et ta place est encore là."
+    },
+    {
+     "texte": "Ta place est là. Celle de ton voisin de table aussi."
     }
    ],
    "image": "/assets/vie-chretienne/femme-lit-la-bible.webp"
@@ -270,6 +291,9 @@
     },
     {
      "texte": "Et accepte que quelqu'un te corrige. Celui qui n'écoute que les gens de son avis reste dans sa forêt."
+    },
+    {
+     "texte": "Quelqu'un doit venir te chercher sous les arbres. C'est déjà fait."
     }
    ],
    "image": "/assets/priere/priere-en-famille.webp"
@@ -292,6 +316,15 @@
     },
     {
      "texte": "Le vieux chef a fait un long voyage pour lire quelques lignes à un seul homme. Dieu a fait un voyage plus long que celui-là. Il est venu jusqu'à toi. Il tient l'ordre dans sa main : la guerre est finie, tu peux sortir."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La vérité rend libre celui qui y habite. Cherche Jésus dans chaque page. Vérifie tout, même un apôtre. Prends quinze minutes, avec quatre gestes : lire, méditer, garder, faire. Et si tu as manqué trois jours, reprends aujourd'hui."
+    },
+    {
+     "sous_titre": "Pose ton fusil"
     },
     {
      "texte": "Onoda a posé son fusil. À toi maintenant. Ouvre la Bible à la première page de Marc. Il y a de la lumière au bord de la forêt."

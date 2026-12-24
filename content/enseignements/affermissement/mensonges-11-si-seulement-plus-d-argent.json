@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Un homme riche prévoit tout pour plusieurs années, et il lui reste une nuit. Une réponse au mensonge « si seulement j'avais plus d'argent », avec une feuille et un crayon.",
  "decision": "Je note mes dépenses pendant trente jours, je dis merci chaque soir, et je donne quelque chose avec joie.",
- "image": "/assets/objets-quotidien/bible-ouverte-sur-table.webp",
+ "image": "/assets/famille-quotidien/couple-et-budget.webp",
  "verset_de_base": "Marc 8:36",
- "lecture_minutes": 16,
+ "lecture_minutes": 15,
  "objectifs": [
   "Voir ce que l'argent peut faire, et ce qu'il ne peut pas donner.",
   "Reconnaître les pièges : faux miracles, jeux, dettes.",
   "Apprendre à dire « assez ».",
   "Faire un petit plan pour le mois."
  ],
- "introduction": "L'année a été formidable. La récolte déborde. L'homme est déjà riche, et il ne sait plus où mettre son blé.\n\nIl réfléchit, tout seul, et il trouve : « j'abattrai mes greniers, j'en bâtirai de plus grands » (Luc 12:18). Puis il se fait un petit discours : « Mon âme, tu as beaucoup de biens en réserve pour plusieurs années ; repose-toi, mange, bois, et réjouis-toi » (Luc 12:19).\n\nIl se croit tranquille pour longtemps.\n\nMais Dieu lui dit : « Cette nuit même ton âme te sera redemandée ; et ce que tu as préparé, pour qui cela sera-t-il ? » (Luc 12:20).\n\nJésus raconte cette histoire à un homme qui se dispute avec son frère pour un héritage. Et peut-être aussi à nous. « Si seulement j'avais un peu plus d'argent. » Qui ne l'a jamais dit ?\n\nSoyons francs : l'argent compte. On ne soigne pas un enfant avec un cantique. Mais cette phrase cache un mensonge, et il est très bien habillé.",
+ "introduction": "L'année a été formidable. La récolte déborde. L'homme est déjà riche, et il ne sait plus où mettre son blé.\n\nIl réfléchit, tout seul, et il trouve : « j'abattrai mes greniers, j'en bâtirai de plus grands » (Luc 12:18). Puis il se fait un petit discours : « Mon âme, tu as beaucoup de biens en réserve pour plusieurs années ; repose-toi, mange, bois, et réjouis-toi » (Luc 12:19).\n\nIl se croit tranquille pour longtemps.\n\nMais Dieu lui dit : « Cette nuit même ton âme te sera redemandée ; et ce que tu as préparé, pour qui cela sera-t-il ? » (Luc 12:20).\n\nJésus raconte cette histoire à un homme qui se dispute avec son frère pour un héritage. Et peut-être aussi à nous. « Si seulement j'avais un peu plus d'argent. » Qui ne l'a jamais dit ?\n\nSoyons francs : l'argent compte. On ne soigne pas un enfant avec un cantique. Mais cette phrase cache un mensonge, et il est très bien habillé.\n\nNous écouterons d'abord ce que le riche se dit à lui-même. Puis nous verrons ce que l'argent sait faire, et ce qu'il ne sait pas faire. Nous apprendrons à reconnaître les pièges, et à dire « assez ». Nous ferons aussi un petit plan pour le mois.",
  "sections": [
   {
    "numero": "1",
@@ -35,6 +35,9 @@
     },
     {
      "texte": "Sa folie est ailleurs. Il a cru que du blé pouvait dire à une âme : repose-toi. Il avait tout prévu pour plusieurs années, et il lui restait une nuit."
+    },
+    {
+     "texte": "Une seule nuit. Un homme de Pompéi n'a même pas eu une nuit entière."
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -63,6 +66,9 @@
     },
     {
      "texte": "Dieu n'est pas contre les pièces. Il demande seulement ce que nous serrons contre nous, quand tout s'écroule."
+    },
+    {
+     "texte": "Nous serrons nos pièces, et nous en voulons toujours un peu plus. Pourquoi ?"
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -88,6 +94,9 @@
     },
     {
      "texte": "Cela ne veut pas dire que la pauvreté est belle. Quand on ne peut pas payer l'hôpital, un peu plus d'argent change vraiment la vie. Si c'est ta situation, Dieu ne te traite pas d'avare. Il a dit : « Votre Père sait que vous en avez besoin » (Luc 12:30)."
+    },
+    {
+     "texte": "Dieu sait ce qui te manque. Il sait aussi ce qui peut prendre sa place."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -113,6 +122,9 @@
     },
     {
      "texte": "Si tu te reconnais, ne t'enfuis pas. Un maître perd son pouvoir le jour où l'on ose dire son nom."
+    },
+    {
+     "texte": "Ce maître a des serviteurs très habiles. Voici comment ils parlent."
     }
    ],
    "image": "/assets/objets-quotidien/calendrier.webp"
@@ -147,6 +159,9 @@
     },
     {
      "texte": "Avant d'emprunter, attends sept jours, et montre le papier à quelqu'un qui sait compter. Beaucoup d'envies meurent avant le septième jour."
+    },
+    {
+     "texte": "Beaucoup d'envies meurent en sept jours. Et si l'on apprenait à en avoir moins ?"
     }
    ],
    "image": "/assets/eglise/facade-eglise.webp"
@@ -175,6 +190,9 @@
     },
     {
      "texte": "Le plus grand voleur de joie habite souvent dans notre téléphone. On y voit la maison des autres, leurs voyages, leurs habits. On ne voit pas leurs dettes, ni leurs disputes. Essaie une semaine sans regarder. Chaque soir, écris trois choses que tu as déjà."
+    },
+    {
+     "texte": "Un cœur content, c'est le début. Il faut aussi savoir compter."
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -204,9 +222,12 @@
     },
     {
      "texte": "Si tu n'as vraiment pas de quoi manger, ne te cache pas. Parle à ton Église. Demander du pain n'est pas une honte. C'est écrit dans la prière que Jésus nous a apprise."
+    },
+    {
+     "texte": "Ta feuille est prête. Il y manque une colonne : ce que l'on donne."
     }
    ],
-   "image": "/assets/famille-quotidien/couple-et-budget.webp"
+   "image": "/assets/objets-quotidien/carnet-et-stylo.webp"
   },
   {
    "numero": "8",
@@ -232,6 +253,9 @@
     },
     {
      "texte": "Voilà ce que le riche aux greniers n'avait pas vu. Il cherchait de la place pour son blé. Il y en avait beaucoup, dans les assiettes vides de ses voisins."
+    },
+    {
+     "texte": "Alors, de quoi est faite la vraie richesse ? Jésus l'a dit à la fin de son histoire."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -254,6 +278,15 @@
     },
     {
      "texte": "Le Père ne vend pas son royaume. Il le donne, et cela lui fait plaisir. Et le Fils a tout laissé pour venir nous le porter."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'argent est un bon serviteur, et un mauvais maître. Fuis celui qui te vend un miracle ou un gain sans risque. Note ce qui sort, et dis merci pour ce qui est là. Donne un peu, près de toi. Et si tu manques de pain, demande sans honte."
+    },
+    {
+     "sous_titre": "Quand tu éteindras la lampe"
     },
     {
      "texte": "Alors, ce soir, change la phrase. Au lieu de « si seulement j'avais plus », dis à Dieu : « Merci pour ce que j'ai. Voici ce qui me manque. Et je t'ai, toi. »"

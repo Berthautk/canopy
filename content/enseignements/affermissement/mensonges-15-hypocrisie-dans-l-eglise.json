@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "« À l'église, ce sont tous des hypocrites. » Jésus a parlé plus durement encore. Que faire quand des chrétiens nous ont trompés, et quand le masque est le mien ?",
  "decision": "J'enlève un masque cette semaine : je dis la vérité à Dieu, puis à une personne sûre.",
- "image": "/assets/lieux-bibliques/marche-de-village.webp",
+ "image": "/assets/lieux-bibliques/temple.webp",
  "verset_de_base": "Matthieu 6:1",
- "lecture_minutes": 16,
+ "lecture_minutes": 14,
  "objectifs": [
   "Savoir ce que Jésus pense de l'hypocrisie.",
   "Faire la différence entre un croyant faible et un comédien.",
   "Reconnaître un berger qui mange les brebis.",
   "Voir mon propre masque, et l'enlever."
  ],
- "introduction": "Jésus est à Jérusalem. Il parle à la foule, et des hommes très respectés l'écoutent. Ils connaissent la Bible par cœur. Ils jeûnent, et tout le monde le sait.\n\nIl se tourne vers eux, et il leur dit qu'ils ressemblent à des tombeaux. On les a repeints en blanc. Ils « paraissent beaux au-dehors » (Matthieu 23:27). Dedans, il y a des os.\n\nPersonne n'a jamais parlé plus durement de l'hypocrisie religieuse que Jésus.\n\nGarde cela en tête. Quand quelqu'un te dit : « À l'église, ce sont tous des hypocrites », il croit parler contre Jésus. Mais Jésus l'a dit avant lui, et plus fort que lui.\n\nPeut-être que cette personne, c'est toi. Un pasteur a pris ton argent. Un diacre bat sa femme. Je ne vais pas te dire que tu as rêvé.",
+ "introduction": "Jésus est à Jérusalem. Il parle à la foule, et des hommes très respectés l'écoutent. Ils connaissent la Bible par cœur. Ils jeûnent, et tout le monde le sait.\n\nIl se tourne vers eux, et il leur dit qu'ils ressemblent à des tombeaux. On les a repeints en blanc. Ils « paraissent beaux au-dehors » (Matthieu 23:27). Dedans, il y a des os.\n\nPersonne n'a jamais parlé plus durement de l'hypocrisie religieuse que Jésus.\n\nGarde cela en tête. Quand quelqu'un te dit : « À l'église, ce sont tous des hypocrites », il croit parler contre Jésus. Mais Jésus l'a dit avant lui, et plus fort que lui.\n\nPeut-être que cette personne, c'est toi. Un pasteur a pris ton argent. Un diacre bat sa femme. Je ne vais pas te dire que tu as rêvé.\n\nNous verrons d'abord ce que veut dire ce mot, et pourquoi Dieu laisse pousser la mauvaise herbe. Puis nous regarderons en face les bergers qui mangent les brebis. Nous suivrons un homme sur la glace. Enfin, nous parlerons de notre propre masque, et de la façon de l'enlever.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Voilà pourquoi la phrase « tous des hypocrites » n'est pas juste. L'église est pleine de gens faibles. Quelques-uns jouent la comédie. Il ne faut pas les confondre."
+    },
+    {
+     "texte": "Mais pourquoi Dieu laisse-t-il ces comédiens entrer ?"
     }
    ],
    "image": "/assets/objets-bibliques/rouleau-parchemin.webp"
@@ -72,6 +75,9 @@
     },
     {
      "texte": "Laisser le tri à Dieu ne veut pas dire cacher un crime. Un responsable qui vole, qui frappe ou qui abuse doit être arrêté dans ce qu'il fait, et la justice du pays doit être prévenue. Dieu juge les cœurs. Nous devons protéger les petits."
+    },
+    {
+     "texte": "Protéger les petits, oui. Car certains loups portent un costume de berger."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -103,6 +109,9 @@
     },
     {
      "texte": "Si personne ne peut lui poser ces questions, fais attention. Un vrai berger n'a pas peur de la lumière. Et beaucoup de pasteurs sont de vrais bergers. Ils visitent les malades, ils ne sont pas riches, et personne ne parle d'eux."
+    },
+    {
+     "texte": "Dans la même Église, il y a donc des loups et de vrais serviteurs. Une histoire vraie les montre côte à côte."
     }
    ],
    "image": "/assets/paysages/moutons-au-paturage.webp"
@@ -137,6 +146,9 @@
     },
     {
      "verset": "Jn 13:35"
+    },
+    {
+     "texte": "On aimerait être l'homme de la glace. On ressemble parfois à quelqu'un d'autre."
     }
    ],
    "image": "/assets/paysages/riviere.webp"
@@ -168,6 +180,9 @@
     },
     {
      "texte": "Le contraire est arrivé à Ananias et Saphira. Ils ont vendu un champ, et ils ont gardé une partie de l'argent. Ils en avaient le droit. Mais ils ont fait croire qu'ils donnaient tout (Actes 5:1-4). Personne ne leur demandait d'être si généreux. Ils voulaient en avoir l'air."
+    },
+    {
+     "texte": "Le masque tient avec le regard des autres. Et quand personne ne regarde ?"
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -203,6 +218,9 @@
     },
     {
      "texte": "Dans la lumière, on voit nos taches. C'est aussi là qu'elles partent."
+    },
+    {
+     "texte": "Un cœur dans la lumière, c'est bien. Mais que faire des masques des autres ?"
     }
    ],
    "image": "/assets/objets-quotidien/lampe-de-bureau.webp"
@@ -225,6 +243,9 @@
     },
     {
      "texte": "Si l'on t'a blessé, tu as le droit de quitter un endroit dangereux. Prends le temps de guérir. Mais ne quitte pas Jésus à cause de Judas. Et ne reste pas seul pour toujours. Cherche une église où l'on ouvre la Bible, où l'on rend des comptes, et où l'on aime les petits. Il en existe. Elles font moins de bruit."
+    },
+    {
+     "texte": "Suis Jésus. Tu peux avoir confiance en lui, car personne ne l'a jamais trompé."
     }
    ],
    "image": "/assets/scenes-bibliques/appel-des-pecheurs.webp"
@@ -244,6 +265,15 @@
     },
     {
      "texte": "Ce verset fait peur à celui qui joue. Il repose celui qui est fatigué de jouer."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Un croyant qui tombe et qui se relève n'est pas un hypocrite. L'hypocrite cache. Un vrai berger accepte les questions, et un crime ne se couvre jamais. Prie dans ta chambre, donne en secret, et choisis une personne devant qui tu es vrai. Et toi, suis Jésus."
+    },
+    {
+     "sous_titre": "Il a vu les os"
     },
     {
      "texte": "Dieu a déjà vu derrière la peinture. Il a vu les os. Et il est venu quand même. Il n'est pas venu pour repeindre le tombeau. Il est venu pour appeler les morts dehors."

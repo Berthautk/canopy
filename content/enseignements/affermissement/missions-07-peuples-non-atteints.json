@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Une ville entière se tourne vers Dieu, et le prophète est furieux. Quels sont les peuples que nous ne voulons pas voir sauvés ?",
  "decision": "J'adopte un peuple par son nom, et je prie pour lui chaque semaine.",
- "image": "/assets/lieux-bibliques/tente.webp",
+ "image": "/assets/paysages/arbre-coucher-de-soleil.webp",
  "verset_de_base": "Psaume 96:3",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Voir le cœur de Dieu dans l'histoire de Jonas.",
   "Comprendre ce que veut dire « non atteint ».",
   "Reconnaître les gens que j'ai du mal à aimer.",
   "Prier pour un peuple précis."
  ],
- "introduction": "Un prophète est assis sur une colline, à l'est d'une grande ville. Il regarde, et il attend. Il espère voir le feu tomber.\n\nLe prophète s'appelle Jonas. La ville s'appelle Ninive. C'est la capitale cruelle qui fait trembler son peuple.\n\nIl vient de prêcher, et tout le monde s'est repenti, du plus grand au plus petit. C'est peut-être la prédication la plus réussie de l'Ancien Testament. Et le prédicateur est furieux.\n\nIl fait chaud. Une plante a poussé au-dessus de lui pendant la nuit, un ricin aux larges feuilles. Jonas est content de son ombre. C'est la seule joie que ce livre lui donne.\n\nLe lendemain, un ver pique la plante, et elle sèche. Alors Dieu pose à Jonas une question. Le livre se termine sur elle, et personne n'a jamais lu la réponse.",
+ "introduction": "Un prophète est assis sur une colline, à l'est d'une grande ville. Il regarde, et il attend. Il espère voir le feu tomber.\n\nLe prophète s'appelle Jonas. La ville s'appelle Ninive. C'est la capitale cruelle qui fait trembler son peuple.\n\nIl vient de prêcher, et tout le monde s'est repenti, du plus grand au plus petit. C'est peut-être la prédication la plus réussie de l'Ancien Testament. Et le prédicateur est furieux.\n\nIl fait chaud. Une plante a poussé au-dessus de lui pendant la nuit, un ricin aux larges feuilles. Jonas est content de son ombre. C'est la seule joie que ce livre lui donne.\n\nLe lendemain, un ver pique la plante, et elle sèche. Alors Dieu pose à Jonas une question. Le livre se termine sur elle, et personne n'a jamais lu la réponse.\n\nNous verrons d'abord pourquoi Jonas a fui, et qui est notre Ninive. Puis nous comprendrons ce que veut dire « non atteint ». Nous suivrons un garçon enlevé par des pirates, et son étrange retour. Nous apprendrons à dire bonjour, et à prier pour un nom. Et nous retrouverons Jonas, avec sa question.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Il aimait la grâce de Dieu pour lui. Dans le ventre du poisson, il en avait bien profité. Pour eux, non."
+    },
+    {
+     "texte": "Il avait un peuple qu'il ne voulait pas voir pardonné. En avons-nous un aussi ?"
     }
    ],
    "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "On commence par prier. C'est difficile de haïr longtemps quelqu'un que l'on nomme chaque soir devant Dieu."
+    },
+    {
+     "texte": "Certains sont loin de notre cœur. D'autres sont loin de toute Église."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -91,6 +97,9 @@
     },
     {
      "verset": "Rm 15:20-21"
+    },
+    {
+     "texte": "Que pouvons-nous faire pour eux ? Commençons par regarder nos propres prières."
     }
    ],
    "image": "/assets/objets-quotidien/globe.webp"
@@ -119,6 +128,9 @@
     },
     {
      "texte": "Essaie, ce soir. Prends la demande que tu fais le plus souvent, et ajoute « afin que ». Bénis mon travail, afin que… Donne-moi un enfant, afin que… Si tu ne trouves pas la suite, demande-la à Dieu."
+    },
+    {
+     "texte": "La bénédiction doit couler plus loin. Parfois, elle va jusque chez ceux qui nous ont fait du mal."
     }
    ],
    "image": "/assets/paysages/riviere.webp"
@@ -142,6 +154,9 @@
     },
     {
      "texte": "Il s'appelle Patrick."
+    },
+    {
+     "texte": "Il est rentré, il est à l'abri. Mais quelqu'un l'appelle."
     }
    ],
    "image": "/assets/photos/prier-colline-soleil.webp"
@@ -173,6 +188,9 @@
     },
     {
      "texte": "L'esclave est revenu avec la clé qui ouvre les chaînes."
+    },
+    {
+     "texte": "Patrick connaissait déjà leur langue et leurs collines. Et nous, qui ne connaissons rien d'eux ?"
     }
    ],
    "image": "/assets/etude-biblique/manuscrit.webp"
@@ -193,6 +211,9 @@
     },
     {
      "texte": "Et si ces personnes sont musulmanes, ne commence pas par attaquer leur prophète ou leur livre. Commence par être un bon voisin. Un jour, elles te demanderont pourquoi tu vis ainsi. N'offre jamais d'argent, de travail ou de soins pour obtenir une conversion. Un oui acheté n'est pas un oui."
+    },
+    {
+     "texte": "Vingt mots, c'est un bon début. Dieu, lui, parle la langue de chacun."
     }
    ],
    "image": "/assets/photos/partager-conversation-boutique.webp"
@@ -221,6 +242,9 @@
     },
     {
      "texte": "Si elle n'existe pas encore, demande-toi pourquoi. Quelqu'un devra bien commencer."
+    },
+    {
+     "texte": "Quelqu'un doit commencer. Et nous savons comment cela finira."
     }
    ],
    "image": "/assets/etude-biblique/livres-des-testaments.webp"
@@ -243,6 +267,9 @@
     },
     {
      "texte": "Et Jean a vu l'arrivée : « de toute nation, de toute tribu, de tout peuple, et de toute langue » (Apocalypse 7:9). Aucun ne manque. Si un peuple te semble impossible à atteindre, regarde encore cette foule. Quelqu'un de ce peuple est déjà sur la photo."
+    },
+    {
+     "texte": "Une foule immense, donc. Comment l'aimer sans se perdre dans les chiffres ?"
     }
    ],
    "image": "/assets/symboles/bible-dans-la-lumiere.webp"
@@ -269,6 +296,9 @@
     },
     {
      "texte": "Dans un an, tu auras prié cinquante fois. Tu ne pourras plus entendre ce nom à la radio sans lever la tête. C'est ainsi que Dieu fabrique des missionnaires."
+    },
+    {
+     "texte": "Un nom, chaque semaine. Il est temps de retourner sur la colline."
     }
    ],
    "image": "/assets/priere/priere-pour-le-monde.webp"
@@ -294,6 +324,15 @@
     },
     {
      "texte": "Le livre s'arrête là. On ne sait pas si Jonas s'est levé, s'il est redescendu dans la ville, s'il a partagé un repas avec ces gens. La dernière ligne est blanche."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu aime ceux que nous avons du mal à aimer. Non atteint ne veut pas dire méchant : personne ne leur a encore dit. Ajoute « afin que » à tes prières. Apprends à dire bonjour, et n'achète jamais une conversion. Puis choisis un seul peuple, et prie chaque semaine."
+    },
+    {
+     "sous_titre": "La ligne blanche"
     },
     {
      "texte": "C'est peut-être voulu. Cette ligne-là, c'est à toi de l'écrire."

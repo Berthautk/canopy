@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Jonathan devait devenir roi. Il enlève son manteau, et il le donne à David. Que veut dire aimer comme Jésus, même quand cela coûte, et même quand on ne ressent rien ?",
  "decision": "J'aime comme Jésus m'a aimé. Je commence par la personne qui m'est la plus difficile.",
- "image": "/assets/eglise/accueil-poignee-de-main.webp",
+ "image": "/assets/personnages/roi-biblique.webp",
  "verset_de_base": "Jn 13:34-35",
- "lecture_minutes": 19,
+ "lecture_minutes": 17,
  "objectifs": [
   "Comprendre la mesure de l'amour de Jésus.",
   "Reconnaître le vrai amour dans 1 Corinthiens 13.",
   "Mettre la jalousie à la lumière.",
   "Aimer par des gestes, même quand le cœur est froid."
  ],
- "introduction": "Le combat est terminé. Goliath est mort. Un jeune berger se tient devant le roi Saül, et il finit de parler. Il s'appelle David.\n\nÀ côté du roi, un homme le regarde. C'est Jonathan, le fils de Saül. Un jour, le trône doit lui revenir. Et voilà que tout le peuple va aimer ce berger.\n\nJonathan aurait pu le détester. Il fait un geste que personne n'attend. Il enlève son manteau de prince, et il le donne à David. Puis il lui donne ses vêtements, son épée, son arc et sa ceinture.\n\nLa Bible explique ce geste en quelques mots : il « l'aima comme son âme » (1 Samuel 18:1).\n\nOn parle d'amour partout, dans les chansons et sur les écrans. Souvent, cela veut dire : je t'aime tant que tu me rends heureux. Jonathan, lui, a donné ce qui le mettait au-dessus de son ami. Est-ce qu'on peut apprendre à aimer comme cela ?",
+ "introduction": "Le combat est terminé. Goliath est mort. Un jeune berger se tient devant le roi Saül, et il finit de parler. Il s'appelle David.\n\nÀ côté du roi, un homme le regarde. C'est Jonathan, le fils de Saül. Un jour, le trône doit lui revenir. Et voilà que tout le peuple va aimer ce berger.\n\nJonathan aurait pu le détester. Il fait un geste que personne n'attend. Il enlève son manteau de prince, et il le donne à David. Puis il lui donne ses vêtements, son épée, son arc et sa ceinture.\n\nLa Bible explique ce geste en quelques mots : il « l'aima comme son âme » (1 Samuel 18:1).\n\nOn parle d'amour partout, dans les chansons et sur les écrans. Souvent, cela veut dire : je t'aime tant que tu me rends heureux. Jonathan, lui, a donné ce qui le mettait au-dessus de son ami. Est-ce qu'on peut apprendre à aimer comme cela ?\n\nNous verrons d'abord comment Jésus nous a aimés. Puis nous regarderons le portrait de l'amour, et ce qui l'abîme : le bruit, la jalousie, les paroles. Nous apprendrons enfin à aimer avec des gestes. Et nous suivrons le manteau de Jonathan jusqu'au bout.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Tu te sens trop petit pour cela ? C'est normal. On ne commence pas par aimer comme Jésus. On commence par regarder comment il nous a aimés."
+    },
+    {
+     "texte": "Regardons-le donc, au moment où nous étions le moins beaux à voir."
     }
    ],
    "image": "/assets/scenes-bibliques/dernier-repas.webp"
@@ -60,6 +63,9 @@
     },
     {
      "texte": "Pense à cela devant la personne qui te fatigue. Elle n'a peut-être rien d'aimable aujourd'hui. Toi non plus, tu ne l'étais pas, le jour où Jésus a dit oui à la croix. L'amour que tu donnes, tu l'as d'abord reçu."
+    },
+    {
+     "texte": "Un amour reçu, qui passe ensuite aux autres. À quoi ressemble-t-il, de près ?"
     }
    ],
    "image": "/assets/jesus/jesus-main-tendue.webp"
@@ -82,6 +88,9 @@
     },
     {
      "texte": "Maintenant, relis-les avec le nom de Jésus. « Jésus est patient. Jésus est plein de bonté. » Cette fois, rien ne sonne faux. Celui dont tu lis le portrait vit en toi par son Esprit. Demande-lui de te prêter sa patience."
+    },
+    {
+     "texte": "Paul avait une raison de peindre ce portrait. Cette église faisait beaucoup de bruit."
     }
    ],
    "image": "/assets/temoignage/artiste-peintre.webp"
@@ -104,6 +113,9 @@
     },
     {
      "texte": "Un prédicateur peut remplir une salle, et faire peur à ses enfants. Un chantre peut toucher la foule, et refuser de saluer son voisin de chorale. Les dons font du bruit. L'amour, on le vérifie dans la cuisine."
+    },
+    {
+     "texte": "Dans la cuisine, ou à la table d'un roi en colère."
     }
    ],
    "image": "/assets/eglise/batteur.webp"
@@ -129,9 +141,12 @@
     },
     {
      "texte": "Tu n'as pas besoin de crier. Un seul qui ne rit pas change déjà la pièce."
+    },
+    {
+     "texte": "Pourquoi le roi était-il si furieux ? Une petite bête lui rongeait le cœur."
     }
    ],
-   "image": "/assets/personnages/roi-biblique.webp"
+   "image": "/assets/objets-bibliques/couronne-or.webp"
   },
   {
    "numero": "6",
@@ -154,6 +169,9 @@
     },
     {
      "texte": "La jalousie grandit dans le noir. Alors mets-la à la lumière. Dis à Dieu : « Je suis jaloux de lui, parce qu'on l'a choisi. » Puis fais comme Jonathan, donne quelque chose. Un compliment sincère, une aide, une place. Il est difficile de rester jaloux de quelqu'un que l'on aide à réussir."
+    },
+    {
+     "texte": "La jalousie ne reste pas longtemps muette. Elle finit par trouver des mots."
     }
    ],
    "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
@@ -182,6 +200,9 @@
     },
     {
      "texte": "Mais ne confonds pas. Dire la vérité pour protéger une victime n'est pas semer la dispute. C'est de l'amour."
+    },
+    {
+     "texte": "Il y a des moments où même les paroles justes sont de trop."
     }
    ],
    "image": "/assets/objets-quotidien/telephone.webp"
@@ -207,6 +228,9 @@
     },
     {
      "texte": "Quand un ami souffre, nous cherchons vite une belle phrase. Nous avons peur du silence. Assieds-toi plutôt. Tu peux dire : « Je n'ai pas les mots, mais je suis là. » Tu peux pleurer. Ce jour-là, les gens ont compris que Jésus aimait Lazare en regardant ses larmes."
+    },
+    {
+     "texte": "Tout le monde n'aime pas avec des larmes. Retournons dans cette maison."
     }
    ],
    "image": "/assets/scenes-bibliques/resurrection-de-lazare.webp"
@@ -219,7 +243,7 @@
    ],
    "blocs": [
     {
-     "texte": "Quelques jours plus tard, il y a un repas dans le même village. La Bible raconte que Marthe sert. Lazare est à table avec Jésus. Marie verse un parfum très cher."
+     "texte": "Plus tard, peu avant la Pâque, il y a un repas dans le même village. La Bible raconte que Marthe sert. Lazare est à table avec Jésus. Marie verse un parfum très cher."
     },
     {
      "verset": "Jn 12:2"
@@ -229,6 +253,9 @@
     },
     {
      "texte": "Tu dis peut-être : « Il ne m'aime pas, il ne m'appelle jamais. » Mais il a réparé ton toit. Tu penses qu'elle est froide, et elle prie pour toi chaque soir. Demande à quelqu'un de ton entourage : « Qu'est-ce qui te montre que l'on t'aime ? » Sa réponse va t'étonner."
+    },
+    {
+     "texte": "Des manières différentes, oui. Mais l'amour a une limite qu'il ne franchit pas : il ne ment pas."
     }
    ],
    "image": "/assets/eglise/table-sainte-cene.webp"
@@ -251,6 +278,9 @@
     },
     {
      "texte": "Une mère qui aime son fils ne finance pas sa drogue. Une amie sincère dit : « Cet homme te fait du mal. » Aimer quelqu'un qui te frappe ne t'oblige pas à rester à portée de ses coups. Mets-toi à l'abri, demande de l'aide, et parle aux autorités. Tu peux prier pour lui de loin."
+    },
+    {
+     "texte": "« Prier pour lui ? Je ne ressens que de la colère. » Jésus y a pensé."
     }
    ],
    "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
@@ -276,6 +306,9 @@
     },
     {
      "texte": "Choisis la personne avec qui c'est difficile. Pendant sept jours, demande à Dieu une bonne chose pour elle, comme tu le ferais pour toi. Rends-lui ensuite un petit service. Le sentiment viendra peut-être, ou peut-être pas. L'amour, lui, aura commencé."
+    },
+    {
+     "texte": "Un geste, puis un autre. Quand toute une église s'y met, les voisins le remarquent."
     }
    ],
    "image": "/assets/objets-quotidien/eau-et-the.webp"
@@ -301,6 +334,9 @@
     },
     {
      "texte": "Que disent les voisins de ton église ? Que disent tes voisins de ta maison ? Ils ne liront peut-être jamais une Bible. Ils te lisent, toi."
+    },
+    {
+     "texte": "Un témoignage que l'on voit dure parfois plus longtemps que ceux qui l'ont donné."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-lac.webp"
@@ -326,6 +362,15 @@
     },
     {
      "texte": "L'amour va plus loin que nous. Tu ne verras peut-être pas où finit ce que tu donnes cette semaine. Jean l'écrit très simplement : « Pour nous, nous l'aimons, parce qu'il nous a aimés le premier » (1 Jean 4:19)."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La mesure de l'amour, c'est Jésus : il nous a aimés le premier. Mets ta jalousie à la lumière, et arrête la phrase qui blesse. N'attends pas de sentir quelque chose pour faire du bien. Et aimer ne t'oblige jamais à rester sous les coups."
+    },
+    {
+     "sous_titre": "Le manteau"
     },
     {
      "texte": "Quel manteau peux-tu enlever, et sur quelles épaules ?"

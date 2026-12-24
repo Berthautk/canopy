@@ -8,14 +8,14 @@
  "decision": "Je prends le linge. Ce mois-ci, je fais un service que personne ne veut faire, sans le raconter.",
  "image": "/assets/eglise/entretien-de-eglise.webp",
  "verset_de_base": "Ga 5:13",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Servir par amour, et non pour être vu.",
   "Accepter aussi d'être servi.",
   "Guérir du besoin d'être le premier.",
   "Servir longtemps, avec du repos et des limites."
  ],
- "introduction": "La table est prête. L'eau est là, le bassin aussi, et le linge. Treize hommes ont marché dans la poussière. Quelqu'un doit laver les pieds. D'habitude, c'est le travail d'un serviteur.\n\nPersonne ne bouge. D'après l'Évangile de Luc, les disciples ont même discuté ce soir-là pour savoir lequel d'entre eux était le plus grand.\n\nAlors Jésus se lève de table. Il ôte son vêtement. Il attache le linge autour de lui, il verse l'eau dans le bassin, et il se met à genoux.\n\nIl lave les pieds de Jean, son ami. Il lave ceux de Pierre, qui dira bientôt : « Je ne le connais pas. » Judas est encore là, lui aussi. Jésus sait déjà ce qu'il va faire.\n\nPuis il s'assoit et demande : « Comprenez-vous ce que je vous ai fait ? » (Jean 13:12)\n\nC'est une bonne question. Est-ce que nous avons compris ?",
+ "introduction": "La table est prête. L'eau est là, le bassin aussi, et le linge. Treize hommes ont marché dans la poussière. Quelqu'un doit laver les pieds. D'habitude, c'est le travail d'un serviteur.\n\nPersonne ne bouge. D'après l'Évangile de Luc, les disciples ont même discuté ce soir-là pour savoir lequel d'entre eux était le plus grand.\n\nAlors Jésus se lève de table. Il ôte son vêtement. Il attache le linge autour de lui, il verse l'eau dans le bassin, et il se met à genoux.\n\nIl lave les pieds de Jean, son ami. Il lave ceux de Pierre, qui dira bientôt : « Je ne le connais pas. » Judas est encore là, lui aussi. Jésus sait déjà ce qu'il va faire.\n\nPuis il s'assoit et demande : « Comprenez-vous ce que je vous ai fait ? » (Jean 13:12)\n\nC'est une bonne question. Est-ce que nous avons compris ?\n\nNous verrons d'abord pourquoi Jésus a pu se mettre à genoux, et pourquoi Pierre a refusé. Puis nous regarderons notre envie d'être les premiers. Nous rencontrerons des serviteurs que l'on oublie. Et nous apprendrons à servir longtemps, sans nous détruire.",
  "sections": [
   {
    "numero": "1",
@@ -35,6 +35,9 @@
     },
     {
      "texte": "La phrase de Jean est étonnante. Jésus « savait que le Père avait remis toutes choses entre ses mains », et c'est à ce moment qu'il a pris le linge. Il n'avait rien à prouver. Quand tu sais que tu es aimé de Dieu, une serpillière ne te rend pas plus petit."
+    },
+    {
+     "texte": "Servir, c'est une chose. Se laisser servir en est une autre."
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -57,6 +60,9 @@
     },
     {
      "texte": "Certains d'entre nous donnent toute la journée, et refusent toute aide. « Ça va, je me débrouille. » On croit être humble. Parfois, on est fier. La prochaine fois qu'un frère te propose de porter ton sac, dis simplement : « Merci. » Tu lui laisses la joie de servir, à lui aussi."
+    },
+    {
+     "texte": "Pierre a tendu ses pieds. Mais dans sa tête, une vieille question restait : qui de nous est le premier ?"
     }
    ],
    "image": "/assets/jesus/jesus-portrait-serein.webp"
@@ -79,6 +85,9 @@
     },
     {
      "texte": "Fais un petit test. À quoi penses-tu quand on oublie de citer ton nom dans les remerciements ? La réponse montre ce que tu étais venu chercher. Dis-le à Jésus. Il a l'habitude, il a eu douze élèves comme nous."
+    },
+    {
+     "texte": "Douze élèves, et la leçon n'était pas encore apprise."
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -101,6 +110,9 @@
     },
     {
      "texte": "Un titre dans l'église n'est pas une récompense. C'est une charge. Celui qui est pasteur, diacre ou chef de chorale doit se demander : « Est-ce que les gens que je conduis respirent mieux, ou est-ce qu'ils ont peur de moi ? » Jésus dit que les grands de ce monde écrasent les autres. Puis il ajoute : « Il n'en est pas de même au milieu de vous » (Marc 10:43)."
+    },
+    {
+     "texte": "« Pas au milieu de vous. » Cela est pourtant arrivé, et la Bible donne un nom."
     }
    ],
    "image": "/assets/objets-bibliques/coupe-or.webp"
@@ -126,6 +138,9 @@
     },
     {
      "texte": "Le remède est simple, et il pique. Cette semaine, apprends ta tâche à quelqu'un. Laisse-le essayer sans toi."
+    },
+    {
+     "texte": "À côté de celui qui veut la première place, il y a celui qui tient une cruche."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -151,6 +166,9 @@
     },
     {
      "texte": "Avec qui peux-tu apprendre de cette façon ? Choisis quelqu'un qui te respecte. Un vrai maître te forme. Il ne t'exploite pas."
+    },
+    {
+     "texte": "Élisée avait choisi de servir. Cette enfant, non."
     }
    ],
    "image": "/assets/lieux-bibliques/riviere.webp"
@@ -176,6 +194,9 @@
     },
     {
      "texte": "Ce qu'on lui avait fait était mal. Sa bonté ne rend pas l'esclavage acceptable. Si l'on te retient, si l'on te bat ou si l'on te force à travailler sans salaire, cherche de l'aide. Mais regarde aussi cette enfant : ceux qui l'avaient enlevée n'ont pas réussi à lui prendre son cœur."
+    },
+    {
+     "texte": "Un cœur que l'on n'a pas pu enfermer. En voici un autre, derrière de vrais barreaux."
     }
    ],
    "image": "/assets/famille-quotidien/mere-aide-aux-devoirs.webp"
@@ -198,6 +219,9 @@
     },
     {
      "texte": "Tu attends peut-être un meilleur poste, une autre ville, une situation plus juste. En attendant, il y a des visages autour de toi. Lève les yeux de ton propre souci une fois aujourd'hui, et demande à un collègue : « Tu as l'air fatigué. Ça va ? »"
+    },
+    {
+     "texte": "Une question en prison. Et maintenant, des bottes dans une cave."
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -223,6 +247,9 @@
     },
     {
      "texte": "Quelle est la tâche que personne ne prend dans ton église ? Les toilettes, la vaisselle, le retour des enfants. Prends-la un mois."
+    },
+    {
+     "texte": "« Un mois ? Mais je fais déjà tout ! » Alors la suite est pour toi."
     }
    ],
    "image": "/assets/objets-quotidien/lampe-de-bureau.webp"
@@ -248,6 +275,9 @@
     },
     {
      "texte": "Et si un responsable profite de toi, t'insulte ou te menace, ce n'est plus du service. Parles-en, et éloigne-toi."
+    },
+    {
+     "texte": "Se reposer, puis reprendre. Quelqu'un tient le compte de ce que personne ne voit."
     }
    ],
    "image": "/assets/paysages/riviere.webp"
@@ -270,6 +300,15 @@
     },
     {
      "texte": "Jésus a fini de laver les pieds, et il a laissé une phrase à ses amis : « Si vous savez ces choses, vous êtes heureux, pourvu que vous les pratiquiez » (Jean 13:17)."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Tu es aimé, donc tu es libre de servir. Laisse d'abord Jésus te laver, et laisse les autres t'aider. Un titre est une charge, et non une récompense. Sers dans ce que personne ne voit, et repose-toi : Dieu n'oublie rien."
+    },
+    {
+     "sous_titre": "Le linge est humide"
     },
     {
      "texte": "Le bassin est posé près de la porte. Le linge est encore humide. À qui le tour ?"

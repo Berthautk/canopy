@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "On pousse une femme devant Jésus, et l'on attend sa réponse. Il ne la condamne pas, et il ne ment pas non plus. Ce que veut vraiment dire « ne juge pas ».",
  "decision": "Je regarde d'abord ma poutre, puis je dis la vérité à une personne que j'aime, seul à seul et avec douceur.",
- "image": "/assets/personnages/homme-lunettes-reflexion.webp",
+ "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp",
  "verset_de_base": "2 Timothée 4:2",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Comprendre ce que Jésus interdit quand il dit « ne jugez point ».",
   "Faire la différence entre condamner et ouvrir les yeux.",
   "Savoir comment parler à quelqu'un qui se met en danger.",
   "Reconnaître les cas où se taire est une faute."
  ],
- "introduction": "Il est très tôt. Jésus est assis dans le temple, et il enseigne. Des hommes arrivent. Ils poussent devant eux une femme, et ils la placent au milieu de tout le monde.\n\n« Maître, cette femme a été surprise en flagrant délit d'adultère » (Jean 8:4). La loi parle de la tuer à coups de pierres. Et toi, que dis-tu ?\n\nC'est un piège. La femme ne les intéresse pas. Ils veulent un mot pour accuser Jésus.\n\nJésus se baisse, et il écrit avec le doigt sur la terre.\n\nOn cite souvent cette histoire pour dire : « Tu vois, il ne faut pas juger. » C'est vrai. Mais on oublie presque toujours la dernière phrase. Restons jusqu'au bout.",
+ "introduction": "Il est très tôt. Jésus est assis dans le temple, et il enseigne. Des hommes arrivent. Ils poussent devant eux une femme, et ils la placent au milieu de tout le monde.\n\n« Maître, cette femme a été surprise en flagrant délit d'adultère » (Jean 8:4). La loi parle de la tuer à coups de pierres. Et toi, que dis-tu ?\n\nC'est un piège. La femme ne les intéresse pas. Ils veulent un mot pour accuser Jésus.\n\nJésus se baisse, et il écrit avec le doigt sur la terre.\n\nOn cite souvent cette histoire pour dire : « Tu vois, il ne faut pas juger. » C'est vrai. Mais on oublie presque toujours la dernière phrase. Restons jusqu'au bout.\n\nNous resterons d'abord avec cette femme, jusqu'à la dernière phrase. Puis nous verrons quel jugement Jésus interdit, et lequel il demande. Nous apprendrons ensuite à parler à quelqu'un qui se met en danger. Et nous verrons quand se taire devient une faute.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Il ne reste que deux personnes. Une femme coupable, et le seul homme de Jérusalem qui avait le droit de jeter la pierre. Il ne la jette pas."
+    },
+    {
+     "texte": "Ils sont seuls. Que va-t-il lui dire ?"
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -66,6 +69,9 @@
     },
     {
      "texte": "Jésus n'a pas appelé son péché « un choix de vie ». Et il n'a pas appelé cette femme « une pécheresse finie ». Il a tenu les deux ensemble : la vérité et l'amour. Voilà toute cette leçon."
+    },
+    {
+     "texte": "La vérité et l'amour ensemble. C'est justement ce qui manque à celui qui juge de haut."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -100,6 +106,9 @@
     },
     {
      "texte": "Tu veux savoir si tu juges ainsi ? Demande-toi une seule chose. Quand j'apprends la chute de quelqu'un, est-ce que j'ai mal, ou est-ce que j'ai envie de le raconter ?"
+    },
+    {
+     "texte": "Ne pas condamner, donc. Faut-il alors fermer les yeux sur tout ?"
     }
    ],
    "image": "/assets/objets-bibliques/croix-sur-colline.webp"
@@ -125,6 +134,9 @@
     },
     {
      "texte": "Une mère qui goûte l'eau avant de la donner à son enfant ne juge pas le puits. Elle aime son enfant."
+    },
+    {
+     "texte": "Prévenir est une façon d'aimer. Un ingénieur l'a fait un soir, et l'on n'a pas voulu l'entendre."
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -156,6 +168,9 @@
     },
     {
      "verset": "Pr 27:5-6"
+    },
+    {
+     "texte": "Il faut parler. Mais on peut casser quelqu'un en voulant l'aider."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-montagnes.webp"
@@ -193,6 +208,9 @@
     },
     {
      "texte": "« Va et reprends-le entre toi et lui seul » (Matthieu 18:15). Lui seul : pas sa sœur, pas le groupe de prière, pas le groupe WhatsApp. Souvent, tout le monde connaît la faute d'un homme, sauf que personne ne lui en a parlé."
+    },
+    {
+     "texte": "Seul à seul, c'est décidé. Et la première phrase, quelle est-elle ?"
     }
    ],
    "image": "/assets/personnages/amis-lisent-la-bible.webp"
@@ -224,6 +242,9 @@
     },
     {
      "texte": "La charité, ici, c'est l'amour. La vérité sans amour est un couteau. L'amour sans vérité est une boîte de médicaments vide."
+    },
+    {
+     "texte": "Tu sais comment parler. Il faut aussi savoir de quoi ne pas parler."
     }
    ],
    "image": "/assets/famille-quotidien/mentorat-jeune.webp"
@@ -246,6 +267,9 @@
     },
     {
      "texte": "Et ceux qui ne connaissent pas Jésus ? Paul est très clair : « Qu'ai-je, en effet, à juger ceux du dehors ? » (1 Corinthiens 5:12). N'attends pas d'eux qu'ils vivent comme des chrétiens. Aime-les, respecte-les, et parle-leur de Jésus."
+    },
+    {
+     "texte": "Beaucoup de choses ne me regardent pas. Certaines, au contraire, nous regardent tous."
     }
    ],
    "image": "/assets/objets-bibliques/pains-et-poissons.webp"
@@ -274,6 +298,9 @@
     },
     {
      "texte": "Des chrétiens t'ont peut-être humilié devant tous. Ce n'était pas la manière de Jésus, et je suis triste pour toi. Ne ferme pas la porte pour autant. Cherche une personne douce, et laisse-la te parler vrai."
+    },
+    {
+     "texte": "Vérité et douceur, jusqu'au bout. Une femme les a reçues un matin."
     }
    ],
    "image": "/assets/eglise/entretien-de-eglise.webp"
@@ -290,6 +317,15 @@
     },
     {
      "texte": "Qui l'a le plus aimée ce matin-là ? Pas ceux qui voulaient la tuer. Pas non plus un passant qui aurait dit : « Fais ce que tu veux, cela te regarde. » C'est celui qui l'a défendue, et qui lui a dit la vérité."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jésus interdit de mépriser, et non d'ouvrir les yeux. Regarde d'abord ta poutre. Puis parle seul à seul, avec une phrase d'amour, une phrase de vérité et une phrase d'espoir. Laisse le reste à Dieu. Mais si un petit est en danger, ne te tais jamais."
+    },
+    {
+     "sous_titre": "Regarde ta main"
     },
     {
      "texte": "Un jour, quelqu'un devra faire cela pour toi. Et un jour, tu devras le faire pour quelqu'un. Ce jour-là, vérifie ta main. S'il y a une pierre dedans, pose-la, et attends. Si ta main est vide, tends-la."

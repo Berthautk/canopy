@@ -8,14 +8,14 @@
  "decision": "J'ouvre ma main devant Dieu : ce que j'ai de plus cher est à lui.",
  "image": "/assets/eglise/priere-assemblee.webp",
  "verset_de_base": "Actes 13:2",
- "lecture_minutes": 13,
+ "lecture_minutes": 12,
  "objectifs": [
   "Voir comment une Église envoie des missionnaires.",
   "Suivre Paul de Lystre jusqu'à la Macédoine.",
   "Découvrir les premiers envoyés de Herrnhut.",
   "Savoir ce qu'une petite Église peut faire."
  ],
- "introduction": "L'Église d'Antioche va bien. Elle a cinq responsables, et quelle équipe !\n\nIl y a Barnabas, l'homme qui encourage tout le monde. Siméon, que l'on appelle Niger, ce qui veut dire « le Noir ». Lucius, qui vient de Cyrène, en Afrique du Nord. Manahen, qui a grandi avec Hérode. Et Saul, l'ancien persécuteur.\n\nUn jour, ils prient et ils jeûnent. Le Saint-Esprit parle : « Mettez-moi à part Barnabas et Saul » (Actes 13:2).\n\nLequel d'entre nous aurait dit oui ? L'Église est jeune. Et Dieu ne demande pas les deux moins utiles. Il demande les deux meilleurs.\n\nIls étaient cinq. Ils posent les mains sur deux d'entre eux, et ils les laissent partir. Le dimanche suivant, il en reste trois. C'est ainsi qu'a commencé la mission dans le monde.",
+ "introduction": "L'Église d'Antioche va bien. Elle a cinq responsables, et quelle équipe !\n\nIl y a Barnabas, l'homme qui encourage tout le monde. Siméon, que l'on appelle Niger, ce qui veut dire « le Noir ». Lucius, qui vient de Cyrène, en Afrique du Nord. Manahen, qui a grandi avec Hérode. Et Saul, l'ancien persécuteur.\n\nUn jour, ils prient et ils jeûnent. Le Saint-Esprit parle : « Mettez-moi à part Barnabas et Saul » (Actes 13:2).\n\nLequel d'entre nous aurait dit oui ? L'Église est jeune. Et Dieu ne demande pas les deux moins utiles. Il demande les deux meilleurs.\n\nIls étaient cinq. Ils posent les mains sur deux d'entre eux, et ils les laissent partir. Le dimanche suivant, il en reste trois. C'est ainsi qu'a commencé la mission dans le monde.\n\nNous verrons d'abord comment une Église ouvre les mains. Puis nous suivrons Paul sous les pierres, et devant des portes fermées. Nous irons ensuite dans un village de réfugiés, en Allemagne, où des hommes ne dorment plus. Et nous serons sur le quai, le jour du retour.",
  "sections": [
   {
    "numero": "1",
@@ -44,6 +44,9 @@
     },
     {
      "texte": "Si tu es responsable, pose-toi la question cette semaine : qui, dans mon Église, serait prêt, et qu'est-ce que je retiens par peur ?"
+    },
+    {
+     "texte": "Les deux sont partis. La route ne sera pas douce."
     }
    ],
    "image": "/assets/priere/priere-en-groupe.webp"
@@ -75,6 +78,9 @@
     },
     {
      "texte": "Une réunion d'évangélisation laisse des chaises vides. Un disciple formé laisse une Église."
+    },
+    {
+     "texte": "Paul savait souffrir. Il a dû apprendre aussi à ne pas savoir où aller."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -106,6 +112,9 @@
     },
     {
      "texte": "Même une dispute n'a pas arrêté la mission. Paul et Barnabas se sont séparés à cause du jeune Marc, qui les avait abandonnés un jour. C'est triste, et la Bible ne le cache pas. Barnabas a cru en Marc malgré tout. Des années après, Paul écrit : « Prends Marc, et amène-le avec toi, car il m'est utile » (2 Timothée 4:11). Ne raye personne trop vite."
+    },
+    {
+     "texte": "L'Évangile a traversé la mer. Dix-sept siècles plus tard, il attend encore des volontaires."
     }
    ],
    "image": "/assets/lieux-bibliques/barque-sur-le-rivage.webp"
@@ -138,6 +147,9 @@
     },
     {
      "texte": "Une petite Église peut envoyer. Voici comment. Elle choisit un peuple ou un quartier, et elle prie pour lui chaque semaine. Elle regarde qui sert déjà fidèlement. Elle l'éprouve et le forme. Elle ouvre une caisse claire, avec deux personnes pour tenir les comptes. Puis, le jour venu, elle impose les mains, et elle continue d'appeler, d'écrire et d'envoyer. Oublier un envoyé, c'est couper la corde."
+    },
+    {
+     "texte": "On garde la corde, et l'on attend des nouvelles. À Antioche aussi, on attendait."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -150,10 +162,10 @@
    ],
    "blocs": [
     {
-     "texte": "Un jour, un bateau rentre au port. Deux hommes maigres en descendent, le visage brûlé par le soleil. L'un d'eux a des cicatrices."
+     "texte": "Un jour, un bateau rentre au port. Deux hommes en descendent. L'un d'eux a été laissé pour mort sur la route."
     },
     {
-     "texte": "On court prévenir les autres. Toute l'Église se rassemble. Les trois qui étaient restés sont là, je suppose, au premier rang."
+     "texte": "Toute l'Église se rassemble pour les écouter."
     },
     {
      "verset": "Ac 14:27"
@@ -163,6 +175,15 @@
     },
     {
      "texte": "Antioche croyait avoir perdu deux hommes. Elle avait gagné des villes entières."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "C'est l'Esprit qui appelle, et l'Église qui envoie. Ne pars pas seul, et ne retiens pas les autres par peur. Quand une porte se ferme, continue de marcher. Une petite Église peut envoyer, si elle prie, si elle donne et si elle n'oublie personne."
+    },
+    {
+     "sous_titre": "Ouvre la main"
     },
     {
      "texte": "Que tiens-tu dans ta main fermée ? Ton temps, ton enfant, ton meilleur ami, ton projet ? Dieu ne te le demandera peut-être pas. Mais ouvre la main devant lui ce soir, et dis-lui : « C'est à toi. »"

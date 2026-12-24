@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Corneille prie, il donne, il est sincère, et un ange lui dit d'envoyer chercher quelqu'un. Pourquoi Jésus est le seul chemin, et comment le dire avec respect.",
  "decision": "Je crois que Jésus est le seul chemin, et je le dirai à une personne, avec douceur et respect.",
- "image": "/assets/jesus/jesus-portrait-serein.webp",
+ "image": "/assets/personnages/soldat-romain.webp",
  "verset_de_base": "Actes 4:12",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Reconnaître ce qui est beau chez ceux qui croient autrement.",
   "Comprendre pourquoi être sincère ne suffit pas.",
   "Savoir ce que Jésus a dit de lui-même.",
   "Parler de Jésus sans mépris et sans forcer."
  ],
- "introduction": "Corneille est un homme bien. Tout le monde le dit.\n\nIl est officier romain. Il commande à des soldats. Il prie beaucoup, il donne aux pauvres, et toute sa maison respecte Dieu. S'il habitait dans ta rue, tu lui confierais tes clés.\n\nUn après-midi, vers trois heures, il voit un ange. L'ange l'appelle par son nom. Dieu a entendu ses prières. Dieu a vu ce qu'il donne aux pauvres.\n\nOn s'attend à la suite : « Continue ainsi, tout est en ordre. » Mais l'ange dit autre chose : « Envoie maintenant des hommes à Joppé, et fais venir Simon, surnommé Pierre » (Actes 10:5).\n\nPourquoi ? Que peut-il manquer à un homme aussi bon ?\n\nOn entend souvent : « Toutes les religions mènent à Dieu. L'important, c'est d'être sincère. » C'est une phrase gentille. Elle cherche la paix. Corneille était très sincère. Allons donc le voir chez lui.",
+ "introduction": "Corneille est un homme bien. Tout le monde le dit.\n\nIl est officier romain. Il commande à des soldats. Il prie beaucoup, il donne aux pauvres, et toute sa maison respecte Dieu. S'il habitait dans ta rue, tu lui confierais tes clés.\n\nUn après-midi, vers trois heures, il voit un ange. L'ange l'appelle par son nom. Dieu a entendu ses prières. Dieu a vu ce qu'il donne aux pauvres.\n\nOn s'attend à la suite : « Continue ainsi, tout est en ordre. » Mais l'ange dit autre chose : « Envoie maintenant des hommes à Joppé, et fais venir Simon, surnommé Pierre » (Actes 10:5).\n\nPourquoi ? Que peut-il manquer à un homme aussi bon ?\n\nOn entend souvent : « Toutes les religions mènent à Dieu. L'important, c'est d'être sincère. » C'est une phrase gentille. Elle cherche la paix. Corneille était très sincère. Allons donc le voir chez lui.\n\nNous verrons d'abord ce que Dieu a aimé chez Corneille, et ce qui lui manquait encore. Puis nous entrerons dans une grotte, avec douze garçons. Nous écouterons ce que Jésus dit de lui-même. Et nous apprendrons à parler de lui avec douceur, à la table de celui qui croit autrement.",
  "sections": [
   {
    "numero": "1",
@@ -38,9 +38,12 @@
     },
     {
      "texte": "Il y a dans chaque être humain une soif de Dieu. Mais la soif n'est pas encore l'eau."
+    },
+    {
+     "texte": "Corneille avait soif. Où l'ange l'envoie-t-il boire ?"
     }
    ],
-   "image": "/assets/personnages/soldat-romain.webp"
+   "image": "/assets/priere/mains-levees.webp"
   },
   {
    "numero": "2",
@@ -63,6 +66,9 @@
     },
     {
      "texte": "Être sincère est nécessaire, et cela ne suffit pas. Un malade peut avaler le mauvais médicament avec une grande confiance. Un voyageur peut courir très vite dans la mauvaise direction. La confiance ne change pas la route. C'est la route qui compte."
+    },
+    {
+     "texte": "On peut être courageux, sincère, et enfermé quand même."
     }
    ],
    "image": "/assets/symboles/colombe-dans-le-ciel.webp"
@@ -89,6 +95,9 @@
     },
     {
      "texte": "Voilà, en une image, ce que les chrétiens croient de Jésus."
+    },
+    {
+     "texte": "C'est ce que croient les chrétiens. Est-ce ce que Jésus a dit ?"
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -121,6 +130,9 @@
     },
     {
      "texte": "On peut refuser cette phrase. Beaucoup la refusent, et nous continuons de les aimer. Mais on ne peut pas dire que Jésus n'a rien affirmé."
+    },
+    {
+     "texte": "Jésus l'a affirmé. On répond souvent par une belle image, celle de la montagne."
     }
    ],
    "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
@@ -149,6 +161,9 @@
     },
     {
      "texte": "Un maître peut te montrer comment nager. Quand tu te noies, il te faut un sauveteur."
+    },
+    {
+     "texte": "C'est lui qui descend. Alors personne ne peut se croire plus haut que les autres, pas même un apôtre."
     }
    ],
    "image": "/assets/etude-biblique/boussole-et-carnet.webp"
@@ -180,6 +195,9 @@
     },
     {
      "texte": "Et n'oublie pas ce qui suit. Pierre entre, il parle, et il reste quelques jours. Il a mangé à la table de l'étranger. As-tu un ami qui croit autrement que toi ? Êtes-vous déjà allés l'un chez l'autre ?"
+    },
+    {
+     "texte": "Te voilà assis à sa table. Que vas-tu dire ?"
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -220,6 +238,9 @@
     },
     {
      "texte": "Ne force pas, ne menace pas, n'achète personne avec un cadeau. Si l'autre dit non, reste son ami. S'il vit dans une famille où croire en Jésus est dangereux, sois prudent avec son secret."
+    },
+    {
+     "texte": "Un jour, ton ami te posera à son tour des questions. Certaines font mal."
     }
    ],
    "image": "/assets/evangelisation/dialogue-avec-un-ancien.webp"
@@ -252,6 +273,9 @@
     },
     {
      "texte": "Cela ne suffit pas non plus. On ne naît pas sauvé, comme on naît grand ou petit. Corneille était presque un modèle, et il a dû croire. La question est la même pour toi : as-tu reçu Jésus ?"
+    },
+    {
+     "texte": "As-tu reçu Jésus ? Dans la maison de Corneille, tout le monde attend."
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -277,6 +301,15 @@
     },
     {
      "texte": "Dieu n'a pas ouvert un seul chemin pour laisser les autres dehors. Il en a ouvert un pour que quiconque puisse entrer."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu voit ce qui est beau chez chacun, et la sincérité ne remplace pas le chemin. Jésus dit qu'il est ce chemin. Nous n'avons pas mieux creusé que les autres : quelqu'un est entré. Raconte-le avec respect, sans forcer, et reste l'ami de celui qui dit non."
+    },
+    {
+     "sous_titre": "On frappe en bas"
     },
     {
      "texte": "Et toi, tu es peut-être Corneille ce soir. Tu pries depuis longtemps, et quelqu'un te manque. Dis-lui simplement : « Jésus, si tu es le chemin, viens me chercher. » Ou bien tu es Pierre, sur le toit. Écoute. On frappe en bas."

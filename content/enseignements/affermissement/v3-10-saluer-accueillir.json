@@ -8,14 +8,14 @@
  "decision": "Dimanche, je vais vers une personne seule. Je lui demande son prénom, et je le retiens.",
  "image": "/assets/eglise/accueil-poignee-de-main.webp",
  "verset_de_base": "Rm 16:16",
- "lecture_minutes": 19,
+ "lecture_minutes": 16,
  "objectifs": [
   "Voir ceux qui restent au fond ou au loin.",
   "Appeler les gens par leur prénom.",
   "Accueillir l'enfant, le nouveau et celui qui revient.",
   "Dépasser ta timidité avec une seule phrase."
  ],
- "introduction": "À Jéricho, la rue est pleine. Jésus passe. Un homme de petite taille cherche à le voir. Il y a trop de monde, et il n'y arrive pas. C'est Zachée, le chef des collecteurs d'impôts, et il est très riche.\n\nAlors il court en avant, et il grimpe sur un sycomore, un arbre aux branches basses. Un homme important, assis dans les feuilles comme un enfant.\n\nJésus arrive au pied de l'arbre. Il s'arrête, il lève les yeux, et il dit un prénom : « Zachée, hâte-toi de descendre ; car il faut que je demeure aujourd'hui dans ta maison » (Luc 19:5).\n\nLa foule murmure. Zachée, lui, descend tout joyeux. Et il promet de donner la moitié de ses biens aux pauvres.\n\nTout a commencé par un regard et par un prénom. Dimanche, quelqu'un viendra peut-être se cacher au fond de ton église. Est-ce que tu lèveras les yeux ?",
+ "introduction": "À Jéricho, la rue est pleine. Jésus passe. Un homme de petite taille cherche à le voir. Il y a trop de monde, et il n'y arrive pas. C'est Zachée, le chef des collecteurs d'impôts, et il est très riche.\n\nAlors il court en avant, et il grimpe sur un sycomore, un arbre aux branches basses. Un homme important, assis dans les feuilles comme un enfant.\n\nJésus arrive au pied de l'arbre. Il s'arrête, il lève les yeux, et il dit un prénom : « Zachée, hâte-toi de descendre ; car il faut que je demeure aujourd'hui dans ta maison » (Luc 19:5).\n\nLa foule murmure. Zachée, lui, descend tout joyeux. Et il promet de donner la moitié de ses biens aux pauvres.\n\nTout a commencé par un regard et par un prénom. Dimanche, quelqu'un viendra peut-être se cacher au fond de ton église. Est-ce que tu lèveras les yeux ?\n\nNous apprendrons d'abord à lever les yeux et à retenir des prénoms. Puis nous irons vers ceux que l'on oublie : le nouveau, l'enfant, celui qui revient, celui qui ne peut pas venir. Nous parlerons aussi aux timides. Et nous verrons pourquoi tout se joue à la sortie.",
  "sections": [
   {
    "numero": "1",
@@ -35,6 +35,9 @@
     },
     {
      "texte": "Zachée a changé ensuite. L'accueil est venu avant. Beaucoup de gens attendent dans leur arbre. Ils viennent voir de loin. Ils ne savent pas s'ils ont le droit d'approcher. Ton regard peut leur donner la réponse."
+    },
+    {
+     "texte": "Un regard, puis un prénom. Paul en connaissait beaucoup."
     }
    ],
    "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
@@ -57,6 +60,9 @@
     },
     {
      "texte": "Combien de prénoms connais-tu dans ton église ? Tu oublies vite ? Ce n'est pas grave. Note-les dans ton téléphone, avec un détail : « Lydie, robe bleue, deux garçons, cherche un travail. » Dimanche suivant, demande-lui si elle a trouvé."
+    },
+    {
+     "texte": "Tu connais maintenant des prénoms. Lesquels ? Regarde bien, ce sont peut-être toujours les mêmes."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -79,6 +85,9 @@
     },
     {
      "texte": "Voici une règle pour toi et tes amis : pendant les cinq premières minutes, on ne se parle pas entre nous. On va vers celui qui est seul. Vos amis seront encore là à la sixième minute. Le visiteur, lui, sera peut-être déjà parti."
+    },
+    {
+     "texte": "À la sixième minute, ils riront encore. Et elle, où sera-t-elle ?"
     }
    ],
    "image": "/assets/eglise/accueil-a-la-porte.webp"
@@ -101,6 +110,9 @@
     },
     {
      "texte": "Assieds-toi à côté d'elle, pas trop près. Dis ton prénom et demande le sien. Ouvre ta Bible entre vous deux. Ne lui pose pas dix questions sur sa vie. Ne lui demande pas de se lever devant tous si elle n'en a pas envie. À la fin, dis-lui simplement que tu as été content de la voir. Et si elle accepte de te laisser son numéro, écris-lui le mardi."
+    },
+    {
+     "texte": "Elle n'est pas la seule que l'on ne voit pas. Certains sont trop petits."
     }
    ],
    "image": "/assets/photos/prier-mere-ainee.webp"
@@ -126,6 +138,9 @@
     },
     {
      "texte": "Accueillir un enfant, c'est aussi le protéger. Ne l'oblige pas à embrasser quelqu'un s'il ne veut pas. Dans l'église, deux adultes au moins restent avec les enfants, et les portes restent ouvertes. Ceux qui les gardent doivent être connus et vérifiés."
+    },
+    {
+     "texte": "Protéger les petits, et protéger aussi celle qui en attend un."
     }
    ],
    "image": "/assets/jesus/jesus-etreinte-enfant.webp"
@@ -148,6 +163,9 @@
     },
     {
      "texte": "L'histoire de Marie est unique. Mais des jeunes filles enceintes entrent dans nos églises, et elles comptent les regards. Elles ont besoin d'une Élisabeth. Bénir quelqu'un ne veut pas dire que l'on approuve toutes ses décisions. Cela veut dire : « Tu es en sécurité ici. Assieds-toi. »"
+    },
+    {
+     "texte": "Élisabeth a ouvert sa maison. Peut-on aussi ouvrir son lieu de travail ?"
     }
    ],
    "image": "/assets/personnages/femme-souriante.webp"
@@ -173,6 +191,9 @@
     },
     {
      "texte": "Salue le gardien de l'immeuble, la dame qui nettoie ton bureau, le livreur. Regarde-les quand tu parles. Pour certains, ce sera la seule fois de la journée."
+    },
+    {
+     "texte": "Boaz a salué une étrangère. Il est parfois plus difficile de saluer quelqu'un que l'on connaît trop bien."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -195,6 +216,9 @@
     },
     {
      "texte": "Quelqu'un revient dans ton église après un scandale ou une longue absence. Tout le monde sait. Le premier bonjour va compter plus que le premier sermon. Va vers lui avant les autres, et dis : « Je suis content que tu sois là. » Pour le reste, vous aurez le temps."
+    },
+    {
+     "texte": "Onésime est rentré. D'autres voudraient venir, et ne le peuvent pas."
     }
    ],
    "image": "/assets/photos/partager-marche-village.webp"
@@ -217,6 +241,9 @@
     },
     {
      "texte": "On ne va pas seul dans une prison sans se renseigner. Des chrétiens formés visitent déjà les prisonniers : demande à les accompagner. Pour l'hôpital ou la maison d'une personne âgée, un appel et une visite courte suffisent. Un salut peut voyager loin."
+    },
+    {
+     "texte": "Une lettre, un appel, une visite. « Mais moi, je n'ose pas. »"
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -242,6 +269,9 @@
     },
     {
      "texte": "Les timides ont un trésor. Ils savent ce que cela fait d'être seul dans une pièce pleine. Alors ils reconnaissent les autres. Donne-toi un but modeste : une seule personne dimanche. Prépare ta phrase dans la voiture ou sur la route."
+    },
+    {
+     "texte": "Ta phrase est prête. Reste à savoir quand la dire."
     }
    ],
    "image": "/assets/personnages/femme-biblique.webp"
@@ -264,6 +294,9 @@
     },
     {
      "texte": "Tu peux en parler à ton responsable. Trois ou quatre personnes se partagent les dimanches. Elles repèrent les visages nouveaux, elles présentent chacun à une autre personne, et elles rappellent dans la semaine. Cela ne coûte rien. Celui qui connaît deux prénoms revient plus facilement."
+    },
+    {
+     "texte": "Le repas peut attendre dix minutes. Jésus aussi s'est arrêté, un soir, pour dire bonjour."
     }
    ],
    "image": "/assets/eglise/ecole-du-dimanche.webp"
@@ -286,6 +319,9 @@
     },
     {
      "texte": "Quand tu dis « paix à toi » à quelqu'un, ce n'est pas une formule vide. Tu lui offres ce que Jésus a payé. Dans beaucoup de nos familles, on prend le temps de saluer : la maison, les enfants, la santé. Garde cette richesse. Et quand tu demandes « comment ça va ? », attends la réponse."
+    },
+    {
+     "texte": "Il les a salués tous ensemble. Il les connaissait aussi un par un."
     }
    ],
    "image": "/assets/scenes-bibliques/jesus-ressuscite-et-disciples.webp"
@@ -308,6 +344,15 @@
     },
     {
      "texte": "Jésus a dit que le bon berger « appelle par leur nom les brebis qui lui appartiennent » (Jean 10:3). Un jour, il t'a appelé, toi aussi. Tu étais peut-être bien caché dans tes feuilles, persuadé que personne ne te voyait. Il s'est arrêté, et il a levé les yeux."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Christ est venu vers toi le premier. Lève les yeux, demande un prénom, et retiens-le. Va vers celui qui est seul, surtout à la sortie. Protège les enfants. Et si tu es timide, une seule phrase et une seule personne suffisent."
+    },
+    {
+     "sous_titre": "L'arbre de dimanche"
     },
     {
      "texte": "Dimanche, il y aura quelqu'un dans l'arbre. Tu n'as pas besoin de grimper. Arrête-toi, et demande-lui son prénom."

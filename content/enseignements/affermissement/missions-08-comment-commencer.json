@@ -8,14 +8,14 @@
  "decision": "Je choisis une seule façon de servir la mission, et je m'y tiens trente jours.",
  "image": "/assets/lieux-bibliques/sentier-coucher-de-soleil.webp",
  "verset_de_base": "Luc 24:47",
- "lecture_minutes": 16,
+ "lecture_minutes": 15,
  "objectifs": [
   "Comprendre que celui qui part et celui qui reste ont la même part.",
   "Connaître sept façons simples de commencer.",
   "Savoir comment reconnaître un appel à partir.",
   "Choisir un premier pas, avec un nom et une date."
  ],
- "introduction": "Six cents hommes courent dans le désert. Des pillards ont brûlé leur ville, et ils ont emmené leurs femmes et leurs enfants. David est devant.\n\nIls arrivent à un torrent, le Besor. Deux cents hommes s'arrêtent. Ils n'en peuvent plus. Leurs jambes ne les portent plus.\n\nDavid ne les insulte pas. Il leur laisse les bagages, et il repart avec les quatre cents autres. Imagine ces deux cents hommes assis au bord de l'eau, à côté des sacs. Ils entendent les pas s'éloigner. Ils se croient inutiles.\n\nQuelques jours après, les autres reviennent, avec les femmes, les enfants et le butin. Et une dispute éclate. Certains disent : ceux-là n'ont pas combattu, ils n'auront rien.\n\nCe que David répond va changer ta façon de voir la mission.",
+ "introduction": "Six cents hommes courent dans le désert. Des pillards ont brûlé leur ville, et ils ont emmené leurs femmes et leurs enfants. David est devant.\n\nIls arrivent à un torrent, le Besor. Deux cents hommes s'arrêtent. Ils n'en peuvent plus. Leurs jambes ne les portent plus.\n\nDavid ne les insulte pas. Il leur laisse les bagages, et il repart avec les quatre cents autres. Imagine ces deux cents hommes assis au bord de l'eau, à côté des sacs. Ils entendent les pas s'éloigner. Ils se croient inutiles.\n\nQuelques jours après, les autres reviennent, avec les femmes, les enfants et le butin. Et une dispute éclate. Certains disent : ceux-là n'ont pas combattu, ils n'auront rien.\n\nCe que David répond va changer ta façon de voir la mission.\n\nNous écouterons d'abord la réponse de David. Puis nous verrons sept façons de commencer, l'une après l'autre : chez soi, à genoux, avec sa bourse, sa table, son métier, sa fidélité, et ses pieds. Tu en choisiras une seule. Et nous serons au bord de l'eau quand le Roi reviendra.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Tu es peut-être assis au bord du Besor. Alors écoute : celui qui part et celui qui garde les bagages font le même travail. Cette leçon te propose sept façons de commencer. Choisis-en une. Une seule, mais pour de vrai."
+    },
+    {
+     "texte": "Alors, par où commence-t-on ? Par l'endroit que l'on connaît le mieux."
     }
    ],
    "image": "/assets/objets-quotidien/sac-a-dos.webp"
@@ -63,6 +66,9 @@
     },
     {
      "texte": "Alors, première façon : le premier cercle. Une personne de ta maison. Une personne de ta rue. Une personne de ton travail. Écris les trois prénoms. Prie pour elles chaque jour pendant un mois, et rends à chacune un service, sans rien attendre."
+    },
+    {
+     "texte": "Trois prénoms sur une feuille. Tu viens déjà de commencer la deuxième façon."
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -88,6 +94,9 @@
     },
     {
      "texte": "Écris à quelqu'un qui est parti. Demande-lui : pour quoi puis-je prier, exactement ? Puis, un mois plus tard, demande-lui des nouvelles. Beaucoup d'entre eux n'ont pas reçu un tel message depuis longtemps."
+    },
+    {
+     "texte": "Tu lui écris, tu pries. Et s'il lui manque de quoi manger ?"
     }
    ],
    "image": "/assets/priere/priere-et-bible.webp"
@@ -113,6 +122,9 @@
     },
     {
      "texte": "Donne un peu, mais donne régulièrement. Une petite somme chaque mois vaut mieux qu'un grand geste, puis plus rien. Demande des comptes clairs, et ne donne jamais sous la menace ni en t'endettant. Dieu ne veut pas que tes enfants dorment sans manger. Les Philippiens étaient pauvres, et Paul leur écrit : « ce n'est pas que je recherche les dons ; mais je recherche le fruit qui abonde pour votre compte » (Philippiens 4:17)."
+    },
+    {
+     "texte": "Tout le monde n'a pas d'argent à donner. Presque tout le monde a une assiette."
     }
    ],
    "image": "/assets/objets-quotidien/sacoche.webp"
@@ -141,6 +153,9 @@
     },
     {
      "texte": "Garde ta sagesse. N'héberge pas un inconnu sans en parler aux tiens et à ton Église, surtout s'il y a des enfants. Mais un repas, tu peux l'offrir."
+    },
+    {
+     "texte": "Ta table peut servir. Tes mains aussi."
     }
    ],
    "image": "/assets/photos/prier-famille-repas.webp"
@@ -164,6 +179,9 @@
     },
     {
      "texte": "Mais fais-le bien, et honnêtement. Un mauvais mécanicien qui parle de Jésus rend un mauvais service aux deux."
+    },
+    {
+     "texte": "Il y a encore une façon, plus cachée que les autres."
     }
    ],
    "image": "/assets/photos/bible-taxi.webp"
@@ -192,6 +210,9 @@
     },
     {
      "texte": "As-tu un ami au bout d'une corde ? Depuis combien de temps ne l'as-tu pas appelé ?"
+    },
+    {
+     "texte": "Certains tiennent la corde. Il faut bien aussi que quelqu'un descende."
     }
    ],
    "image": "/assets/lieux-bibliques/riviere.webp"
@@ -217,6 +238,9 @@
     },
     {
      "texte": "Méfie-toi de deux voix. Celle qui dit : pars demain, sans rien dire à personne. Et celle qui dit depuis dix ans : un jour, peut-être."
+    },
+    {
+     "texte": "Ni demain sans prévenir, ni « un jour, peut-être ». Alors, quand ?"
     }
    ],
    "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
@@ -248,6 +272,9 @@
     },
     {
      "texte": "Une petite chose faite trente fois devient une habitude. Une grande chose rêvée trente fois reste un rêve."
+    },
+    {
+     "texte": "Ton papier est prêt. Voyons maintenant pour qui tu l'as écrit."
     }
    ],
    "image": "/assets/objets-quotidien/calendrier.webp"
@@ -262,6 +289,15 @@
     },
     {
      "texte": "La Bible donne un détail que l'on ne remarque pas toujours. Avant toute dispute, David s'approche d'eux, et « leur demanda comment ils se trouvaient » (1 Samuel 30:21). Le chef victorieux s'inquiète d'abord des hommes assis."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Celui qui part et celui qui reste ont la même part. Tu peux témoigner, prier, donner, accueillir, prêter ton métier, tenir la corde ou aller. N'en choisis qu'une. Mets un nom et une date, et montre-les à un ami. Une petite chose fidèle vaut mieux qu'un grand rêve."
+    },
+    {
+     "sous_titre": "Au bord du torrent"
     },
     {
      "texte": "Un jour, notre Roi reviendra aussi, avec beaucoup de monde derrière lui. Il y aura des gens sauvés dans des villages dont tu ne sais pas prononcer le nom. Et il s'approchera de ceux qui ont gardé les bagages."

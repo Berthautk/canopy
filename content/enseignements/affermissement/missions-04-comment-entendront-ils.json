@@ -8,14 +8,14 @@
  "decision": "Quand le char passera, je m'approcherai et je poserai une question.",
  "image": "/assets/paysages/sentier-de-montagne.webp",
  "verset_de_base": "Romains 10:14-15",
- "lecture_minutes": 14,
+ "lecture_minutes": 13,
  "objectifs": [
   "Écouter avant de parler, comme Philippe.",
   "Comprendre la chaîne de Romains 10.",
   "Partir de ce que vit la personne pour lui parler de Jésus.",
   "Trouver mon anneau : aller, envoyer, donner ou prier."
  ],
- "introduction": "La route descend de Jérusalem vers Gaza. Elle est déserte. Un char avance dans la poussière.\n\nL'homme assis dedans est un personnage important. Il vient d'Éthiopie, en Afrique. Il garde le trésor de la reine. Il a fait un très long voyage pour adorer Dieu, et il rentre chez lui.\n\nSur ses genoux, il a un rouleau, le livre d'Ésaïe. Il lit à haute voix. Il lit bien. Mais il ne comprend pas.\n\nIl a l'argent. Il a l'instruction. Il a même la Bible dans les mains. Il lui manque une seule chose : quelqu'un.\n\nÀ ce moment-là, un homme à pied se met à courir derrière le char.",
+ "introduction": "La route descend de Jérusalem vers Gaza. Elle est déserte. Un char avance dans la poussière.\n\nL'homme assis dedans est un personnage important. Il vient d'Éthiopie, en Afrique. Il garde le trésor de la reine. Il a fait un très long voyage pour adorer Dieu, et il rentre chez lui.\n\nSur ses genoux, il a un rouleau, le livre d'Ésaïe. Il lit à haute voix. Il lit bien. Mais il ne comprend pas.\n\nIl a l'argent. Il a l'instruction. Il a même la Bible dans les mains. Il lui manque une seule chose : quelqu'un.\n\nÀ ce moment-là, un homme à pied se met à courir derrière le char.\n\nNous courrons d'abord avec cet homme, et nous l'écouterons poser sa question. Puis nous verrons comment il parle de Jésus. Paul nous montrera ensuite une chaîne dont chaque anneau compte. Nous entendrons un homme demander : « Pourquoi si tard ? » Et tu chercheras quel anneau tu es.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Il y a de la grandeur dans cette réponse. Cet homme commande à des serviteurs. Il pourrait faire semblant de comprendre. Il préfère avouer. Autour de toi, beaucoup lisent un verset sur leur téléphone, un message copié, une image pieuse, et ils n'osent pas dire qu'ils sont perdus. Ta question gentille leur donnera peut-être la permission."
+    },
+    {
+     "texte": "Il a la permission de monter. Que va-t-il dire en premier ?"
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -72,6 +75,9 @@
     },
     {
      "texte": "Tout cela pour un seul homme. Dieu avait dérangé un prédicateur connu, pour un voyageur dont nous ne savons pas le nom."
+    },
+    {
+     "texte": "Un seul homme, et un seul témoin. Paul a fait de cette scène une règle."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -103,6 +109,9 @@
     },
     {
      "texte": "« Et ceux qui n'ont jamais entendu ? » C'est une question grave, et la Bible ne répond pas à tout. Elle dit que Dieu est juste, et qu'il n'est pas loin de chacun (Actes 17:27). Elle ne nous donne pas une théorie pour nous rassurer. Elle nous donne des pieds pour y aller."
+    },
+    {
+     "texte": "Des pieds pour y aller. Et s'ils arrivent trop tard ?"
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -137,6 +146,9 @@
     },
     {
      "texte": "Je ne te dis pas cela pour t'écraser. Tu ne portes pas le monde sur ton dos. Mais il y a peut-être une personne, une seule, qui pourrait te poser cette question un jour. Un collègue, une cousine, le gardien. Tu m'as connu dix ans. Tu savais. Pourquoi ne m'as-tu rien dit ?"
+    },
+    {
+     "texte": "Cette question fait mal, et elle peut nous mettre en route. Mais chacun à sa place."
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -168,6 +180,9 @@
     },
     {
      "texte": "Tu ne sais pas comment commencer ? Pose une question vraie, et écoute la réponse. « Comment vas-tu, vraiment ? » « Est-ce que tu pries, parfois ? » « Je peux prier pour toi ? » « As-tu déjà lu l'histoire de Jésus ? » Si la personne ne veut pas, n'insiste pas. Reste son ami. Philippe n'est monté dans le char que parce qu'on l'y a invité."
+    },
+    {
+     "texte": "Tu as ta question, et tu as ton anneau. Il manque seulement une rencontre."
     }
    ],
    "image": "/assets/eglise/accueil-poignee-de-main.webp"
@@ -180,7 +195,7 @@
    ],
    "blocs": [
     {
-     "texte": "La poussière retombe. La route est de nouveau vide. Un homme rentre chez lui en chantant peut-être."
+     "texte": "La poussière retombe. La route est de nouveau vide. Un homme rentre chez lui, tout joyeux."
     },
     {
      "texte": "Il y a un an, il ne connaissait pas Jésus. Ce matin non plus. Ce soir, si."
@@ -193,6 +208,15 @@
     },
     {
      "verset": "Rm 10:17"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "On ne devine pas l'Évangile : quelqu'un doit le dire. Écoute d'abord, puis pars de ce que la personne a sur les genoux. Tu peux aller, envoyer, donner ou prier, et chaque anneau tient les autres. Et ne monte dans le char que si l'on t'y invite."
+    },
+    {
+     "sous_titre": "Des jambes"
     },
     {
      "texte": "Ce soir, demande seulement ceci : « Seigneur, quand le char passera, donne-moi des jambes. »"

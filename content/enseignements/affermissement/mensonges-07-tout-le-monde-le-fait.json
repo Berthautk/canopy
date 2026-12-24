@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Quatre cents prophètes disent la même chose, et un seul dit la vérité. Une réponse au mensonge « tout le monde le fait », au marché, au bureau et à la fête.",
  "decision": "Je choisis une chose où je suivais la foule, et cette semaine je fais autrement, avec douceur.",
- "image": "/assets/lieux-bibliques/marche-de-village.webp",
+ "image": "/assets/symboles/chemin-sur-la-colline.webp",
  "verset_de_base": "Romains 12:2",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Comprendre que le nombre ne fabrique pas la vérité.",
   "Voir où mènent les deux chemins.",
   "Préparer une réponse simple pour le travail, le marché et la fête.",
   "Dire non sans devenir dur ni fier."
  ],
- "introduction": "Quatre cents hommes crient la même chose : « Monte, et le Seigneur la livrera entre les mains du roi » (1 Rois 22:6).\n\nLe roi Achab veut partir en guerre. Ses quatre cents prophètes sont tous d'accord. L'un d'eux s'est même fabriqué des cornes de fer, pour montrer comment le roi va gagner.\n\nMais il manque un homme. Il s'appelle Michée. Le roi le connaît bien. Il dit : « je le hais, car il ne me prophétise rien de bon » (1 Rois 22:8).\n\nOn va quand même le chercher. En chemin, le messager lui donne un conseil d'ami. Les autres sont tous d'accord. Dis comme eux !\n\nVoilà une très vieille phrase. On te l'a dite à l'école, au bureau, dans ta famille. « Tout le monde le fait. » Elle n'explique pas pourquoi c'est bien. Elle te demande seulement de ne pas être le seul.\n\nMichée marche vers le roi. Que va-t-il dire ?",
+ "introduction": "Quatre cents hommes crient la même chose : « Monte, et le Seigneur la livrera entre les mains du roi » (1 Rois 22:6).\n\nLe roi Achab veut partir en guerre. Ses quatre cents prophètes sont tous d'accord. L'un d'eux s'est même fabriqué des cornes de fer, pour montrer comment le roi va gagner.\n\nMais il manque un homme. Il s'appelle Michée. Le roi le connaît bien. Il dit : « je le hais, car il ne me prophétise rien de bon » (1 Rois 22:8).\n\nOn va quand même le chercher. En chemin, le messager lui donne un conseil d'ami. Les autres sont tous d'accord. Dis comme eux !\n\nVoilà une très vieille phrase. On te l'a dite à l'école, au bureau, dans ta famille. « Tout le monde le fait. » Elle n'explique pas pourquoi c'est bien. Elle te demande seulement de ne pas être le seul.\n\nMichée marche vers le roi. Que va-t-il dire ?\n\nNous écouterons d'abord la réponse de Michée. Puis nous verrons pourquoi il est si dur d'être seul, et où mène la route large. Nous préparerons ensuite des réponses pour le marché, le bureau et la fête. Et nous apprendrons à dire non sans devenir durs.",
  "sections": [
   {
    "numero": "1",
@@ -41,6 +41,9 @@
     },
     {
      "texte": "Si cent personnes disent que deux et deux font cinq, tu ne leur donnes pas cinq mangues. Le nombre peut faire du bruit. Il ne fabrique pas la vérité."
+    },
+    {
+     "texte": "Pourtant, le bruit nous impressionne. Une expérience l'a montré avec trois simples traits."
     }
    ],
    "image": "/assets/objets-bibliques/shofar.webp"
@@ -69,6 +72,9 @@
     },
     {
      "verset": "Ex 23:2"
+    },
+    {
+     "texte": "Quelqu'un doit dire non le premier. Mais pourquoi dire non, si la route est si agréable ?"
     }
    ],
    "image": "/assets/objets-quotidien/crayons-et-notes.webp"
@@ -94,6 +100,9 @@
     },
     {
      "texte": "Le chemin étroit n'est pas un chemin triste. On y laisse des bagages, et l'on marche plus léger. Et l'on n'y est pas seul : celui qui a dit « entrez » marche devant."
+    },
+    {
+     "texte": "Il marche devant, même dans un pays où personne ne te connaît."
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -123,6 +132,9 @@
     },
     {
      "texte": "Décide aujourd'hui, au calme, ce que tu répondras samedi soir."
+    },
+    {
+     "texte": "Décider avant, oui. Mais qu'est-ce qui forme nos décisions, sans que nous le voyions ?"
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -148,6 +160,9 @@
     },
     {
      "texte": "Et choisis bien ceux que tu écoutes. « Celui qui fréquente les sages devient sage » (Proverbes 13:20). On finit par rire de ce qui fait rire ses amis."
+    },
+    {
+     "texte": "Une tête nouvelle, donc. Voyons-la au travail, un jour ordinaire."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -189,6 +204,9 @@
     },
     {
      "texte": "On s'endette pour un mariage ou un enterrement, par peur de ce que diront les gens. Honorer un père ne demande pas de priver ses petits-enfants d'école. Une famille courageuse peut décider ensemble de faire simple, et d'autres familles diront merci."
+    },
+    {
+     "texte": "Tu sauras dire non. Reste à savoir sur quel ton."
     }
    ],
    "image": "/assets/famille-quotidien/commercante-au-marche.webp"
@@ -214,6 +232,9 @@
     },
     {
      "texte": "Et quand tu te trompes, dis-le. « Hier, j'ai menti. Je te demande pardon. » Cette phrase étonne parfois plus que toute une vie sans faute."
+    },
+    {
+     "texte": "Tu veux essayer, et des questions arrivent. Elles sont sérieuses."
     }
    ],
    "image": "/assets/symboles/priere-silhouette.webp"
@@ -246,6 +267,9 @@
     },
     {
      "texte": "Tu n'es pas le premier. Pierre l'a fait, une nuit, près d'un feu, et Jésus ne l'a pas jeté. On peut faire demi-tour au milieu de la route large."
+    },
+    {
+     "texte": "Retournons maintenant vers Michée, que nous avons laissé en prison."
     }
    ],
    "image": "/assets/evangelisation/dialogue-avec-un-ancien.webp"
@@ -265,6 +289,15 @@
     },
     {
      "verset": "1 Jn 2:17"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Le nombre ne fabrique pas la vérité. Avant de suivre une route, demande où elle mène. Décide au calme, avant la fête. Dis non à l'acte, et garde la personne. Et souviens-toi : une seule voix suffit parfois à réveiller les autres."
+    },
+    {
+     "sous_titre": "Il y est passé avant toi"
     },
     {
      "texte": "Tu n'as donc pas à être courageux tout seul. Celui qui t'appelle sur le petit chemin y est passé avant toi."

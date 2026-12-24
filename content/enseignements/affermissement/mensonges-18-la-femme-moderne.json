@@ -8,14 +8,14 @@
  "decision": "Je parle avec respect d'une chose que je tais depuis longtemps, ou j'écoute vraiment une femme qui me parle.",
  "image": "/assets/personnages/femme-biblique.webp",
  "verset_de_base": "Proverbes 31:30",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Refuser deux mensonges : la femme muette et la femme en guerre.",
   "Voir comment Jésus a traité les femmes.",
   "Comprendre le mot « soumission » sans l'utiliser comme une arme.",
   "Apprendre à parler comme les cinq sœurs."
  ],
- "introduction": "Elles sont cinq, et elles sont sœurs. Machla, Noa, Hogla, Milca et Thirtsa.\n\nLeur père est mort dans le désert. Elles n'ont pas de frère. On va bientôt partager le pays promis, et la terre passe de père en fils. Il n'y aura donc rien pour elles, et le nom de leur père s'éteindra.\n\nElles pourraient se taire. Tout le monde leur dirait que c'est la coutume.\n\nUn jour, elles traversent le camp, toutes les cinq. Elles s'arrêtent devant la grande tente, devant Moïse, le grand prêtre, les princes et toute l'assemblée. Et elles parlent.\n\nOn dit aujourd'hui à la femme : « Tais-toi et supporte. » Ou bien : « Bats-toi, et n'aie besoin de personne. » Regarde bien ces cinq sœurs. Elles ont trouvé une autre route.",
+ "introduction": "Elles sont cinq, et elles sont sœurs. Machla, Noa, Hogla, Milca et Thirtsa.\n\nLeur père est mort dans le désert. Elles n'ont pas de frère. On va bientôt partager le pays promis, et la terre passe de père en fils. Il n'y aura donc rien pour elles, et le nom de leur père s'éteindra.\n\nElles pourraient se taire. Tout le monde leur dirait que c'est la coutume.\n\nUn jour, elles traversent le camp, toutes les cinq. Elles s'arrêtent devant la grande tente, devant Moïse, le grand prêtre, les princes et toute l'assemblée. Et elles parlent.\n\nOn dit aujourd'hui à la femme : « Tais-toi et supporte. » Ou bien : « Bats-toi, et n'aie besoin de personne. » Regarde bien ces cinq sœurs. Elles ont trouvé une autre route.\n\nNous écouterons d'abord la réponse de Dieu aux cinq sœurs. Puis nous regarderons deux mensonges : la femme muette, et la femme en guerre. Nous verrons comment Jésus a traité les femmes, et ce que veut dire un mot difficile. Et nous apprendrons à parler comme elles.",
  "sections": [
   {
    "numero": "1",
@@ -42,6 +42,9 @@
     },
     {
      "texte": "La Bible aurait pu écrire « les filles d'un certain homme ». Elle écrit leurs cinq prénoms, et elle les répète encore dans le livre de Josué, quand elles reçoivent leur terre. Dieu connaît le nom des femmes que l'on ne compte pas."
+    },
+    {
+     "texte": "Dieu leur a donné raison, parce qu'elles avaient parlé. On a pourtant dit le contraire à beaucoup de femmes."
     }
    ],
    "image": "/assets/lieux-bibliques/tente.webp"
@@ -62,6 +65,9 @@
     },
     {
      "texte": "Le silence n'est pas toujours de la douceur. Il est souvent de la peur. Et quand une mère se tait devant un mari qui boit l'argent de l'école, les enfants paient son silence."
+    },
+    {
+     "texte": "Se taire abîme. Alors, faut-il se battre contre tout le monde ?"
     }
    ],
    "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
@@ -87,6 +93,9 @@
     },
     {
      "texte": "La beauté passe, et l'argent aussi. Celle qui craint l'Éternel, c'est-à-dire celle qui le respecte et l'aime, a reçu une valeur que personne ne peut lui retirer. Elle n'a rien à prouver. Elle peut donc être forte sans être dure."
+    },
+    {
+     "texte": "Forte sans être dure. Qui a déjà regardé une femme ainsi ?"
     }
    ],
    "image": "/assets/paysages/cascade.webp"
@@ -115,6 +124,9 @@
     },
     {
      "texte": "Et le matin de Pâques, c'est à une femme que Jésus s'est montré d'abord. Il lui a dit : « va trouver mes frères, et dis-leur » (Jean 20:17). La plus grande nouvelle du monde a d'abord eu une voix de femme."
+    },
+    {
+     "texte": "Une place d'élève, une voix qui annonce. Voici ce que peut devenir une petite fille que l'on envoie à l'école."
     }
    ],
    "image": "/assets/jesus/jesus-main-tendue.webp"
@@ -141,6 +153,9 @@
     },
     {
      "texte": "Combien de Katherine lavent des assiettes, ce soir, parce qu'on a dit que l'école était pour leurs frères ?"
+    },
+    {
+     "texte": "Elle avait un esprit libre et un travail bien fait. Et dans le mariage ?"
     }
    ],
    "image": "/assets/objets-quotidien/globe.webp"
@@ -181,6 +196,9 @@
     },
     {
      "texte": "Les églises ne sont pas toutes d'accord sur la place des femmes dans la prédication et la direction. Des chrétiens sincères lisent les mêmes versets et concluent autrement. Écoute ton église, et parle avec respect. Mais aucun de ces versets ne dit qu'une femme vaut moins."
+    },
+    {
+     "texte": "Nous venons de parler des épouses. Mais elles ne sont pas seules dans l'église."
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -209,6 +227,9 @@
     },
     {
      "texte": "La Bible ne parle pas de la foi de son père. Dieu a quand même fait de cet enfant un serviteur."
+    },
+    {
+     "texte": "Mariée ou non, veuve ou mère, tu auras un jour quelque chose à dire. Comment t'y prendre ?"
     }
    ],
    "image": "/assets/evangelisation/dialogue-entre-femmes.webp"
@@ -243,6 +264,9 @@
     },
     {
      "texte": "Prends Moïse pour maître. Une femme vient te parler. Ne soupire pas. Ne réponds pas tout de suite. Va demander à Dieu : « Et si elle avait raison ? »"
+    },
+    {
+     "texte": "Moïse avait demandé, et Dieu avait promis. A-t-il tenu parole ?"
     }
    ],
    "image": "/assets/objets-quotidien/surligneurs.webp"
@@ -265,6 +289,15 @@
     },
     {
      "texte": "En Jésus, l'héritage est plus grand encore, et il n'y a plus de premier et de second rang : « il n'y a plus ni homme ni femme ; car tous vous êtes un en Jésus-Christ » (Galates 3:28)."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Ta valeur vient de Dieu. Elle ne dépend ni d'un mari, ni d'un salaire, ni d'un miroir. Tu n'as pas à te taire, et tu n'as pas à faire la guerre. La soumission est une confiance donnée, jamais une peur. Parle avec respect, avec des faits, et avec d'autres."
+    },
+    {
+     "sous_titre": "Cinq prénoms"
     },
     {
      "texte": "Ma sœur, tu n'as pas à te faire petite, ni à te faire dure. Tiens-toi droite, et parle."

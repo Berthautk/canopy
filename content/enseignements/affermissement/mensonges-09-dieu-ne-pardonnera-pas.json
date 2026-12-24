@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Il a rempli la ville de sang, et il a prié avec des chaînes. Si Dieu a pardonné à Manassé, que répond-il à celui qui dit : « pas à quelqu'un comme moi » ?",
  "decision": "Ce soir, je dis à Dieu ma faute avec le vrai mot, et je le remercie pour son pardon.",
- "image": "/assets/jesus/jesus-main-tendue.webp",
+ "image": "/assets/personnages/vieillard-biblique-en-priere.webp",
  "verset_de_base": "Romains 5:1",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Reconnaître la voix qui ferme la porte.",
   "Comprendre comment Dieu peut pardonner et rester juste.",
   "Revenir à Dieu avec des mots simples.",
   "Réparer ce qui peut l'être, sans forcer personne."
  ],
- "introduction": "Il a fait pire que tous les autres.\n\nIl a rempli le temple de Dieu d'idoles. Il s'est donné à la magie. Il a versé tellement de sang innocent que la Bible dit qu'il en a rempli Jérusalem « d'un bout à l'autre » (2 Rois 21:16). Il a même fait passer ses propres fils par le feu.\n\nIl s'appelle Manassé, et il est roi pendant cinquante-cinq ans. Son père aimait Dieu. Il savait donc très bien ce qu'il faisait.\n\nS'il existe une personne que Dieu ne peut pas pardonner, c'est sûrement lui.\n\nTu te dis peut-être la même chose, le soir, quand tout le monde dort. « Dieu pardonne aux autres. Mais pas à quelqu'un comme moi. S'il savait… » Il sait. Et il a fait écrire dans son livre l'histoire de Manassé, jusqu'au bout. Allons voir la fin.",
+ "introduction": "Il a fait pire que tous les autres.\n\nIl a rempli le temple de Dieu d'idoles. Il s'est donné à la magie. Il a versé tellement de sang innocent que la Bible dit qu'il en a rempli Jérusalem « d'un bout à l'autre » (2 Rois 21:16). Il a même fait passer ses propres fils par le feu.\n\nIl s'appelle Manassé, et il est roi pendant cinquante-cinq ans. Son père aimait Dieu. Il savait donc très bien ce qu'il faisait.\n\nS'il existe une personne que Dieu ne peut pas pardonner, c'est sûrement lui.\n\nTu te dis peut-être la même chose, le soir, quand tout le monde dort. « Dieu pardonne aux autres. Mais pas à quelqu'un comme moi. S'il savait… » Il sait. Et il a fait écrire dans son livre l'histoire de Manassé, jusqu'au bout. Allons voir la fin.\n\nNous écouterons d'abord la prière du roi enchaîné, et la voix qui voulait la faire taire. Puis nous verrons comment un juge juste peut pardonner. Nous apprendrons à revenir ce soir, et à réparer. Et nous répondrons aux questions qui font peur.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "La Bible ajoute : « Et Manassé reconnut que l'Éternel est Dieu. » Il avait entendu parler de lui toute son enfance. Il l'a connu le jour où il a été pardonné."
+    },
+    {
+     "texte": "Si Dieu a écouté Manassé, qui donc te dit qu'il ne t'écoutera pas ?"
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -63,6 +66,9 @@
     },
     {
      "texte": "Pose-toi une seule question sur la voix que tu entends : vers où me pousse-t-elle ?"
+    },
+    {
+     "texte": "Elle me pousse vers Dieu ? Alors j'irai. Mais quand je serai un peu plus propre."
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -88,6 +94,9 @@
     },
     {
      "texte": "Dieu n'attend pas la personne que tu seras dans dix ans. Il t'aime, toi, ce soir."
+    },
+    {
+     "texte": "Un père qui court, c'est très beau. Et la justice ?"
     }
    ],
    "image": "/assets/jesus/jesus-portrait-serein.webp"
@@ -117,6 +126,9 @@
     },
     {
      "verset": "Rm 5:1"
+    },
+    {
+     "texte": "Tout a été réglé. Même une guerre entre deux hommes ?"
     }
    ],
    "image": "/assets/symboles/couronne-epines.webp"
@@ -140,6 +152,9 @@
     },
     {
      "texte": "Des familles pleuraient encore leurs morts. Le pardon n'a pas rendu la guerre plus belle. Mais si Dieu a pu asseoir ces deux hommes à la même table, il y a une chaise pour toi."
+    },
+    {
+     "texte": "Il y a une chaise. Et tu restes debout, à côté."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-lac.webp"
@@ -168,6 +183,9 @@
     },
     {
      "texte": "Si la honte te réveille chaque nuit, ne la garde pas pour toi. Parle à un ami sûr, à un pasteur, à un soignant. Et si elle te dit que les autres vivraient mieux sans toi, elle ment. Appelle quelqu'un tout de suite."
+    },
+    {
+     "texte": "La porte est ouverte. Voici comment on entre."
     }
    ],
    "image": "/assets/priere/priere-avec-larmes.webp"
@@ -202,6 +220,9 @@
     },
     {
      "texte": "Tout ne sera pas réparé. Le fils de Manassé a suivi le mauvais exemple de son père, et non le bon. Le pays a porté longtemps les suites de ses crimes (2 Rois 24:3-4). Certaines traces restent. Mais Dieu marche avec nous au milieu d'elles."
+    },
+    {
+     "texte": "Tu es rentré. Il reste peut-être une peur derrière toi."
     }
    ],
    "image": "/assets/priere/priere-et-bible.webp"
@@ -234,6 +255,9 @@
     },
     {
      "texte": "Dieu peut leur pardonner, et cela te bouleverse peut-être. Le pardon de Dieu ne t'oblige pas à retourner dans leur maison. Tu as le droit d'être protégé."
+    },
+    {
+     "texte": "Et Manassé ? Qu'est-ce que Dieu a fait écrire de lui ?"
     }
    ],
    "image": "/assets/evangelisation/dialogue-entre-femmes.webp"
@@ -256,6 +280,15 @@
     },
     {
      "texte": "Il ne dit pas : « celui qui vient propre ». Il ne dit pas : « celui qui vient tôt »."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Aucun péché n'est plus grand que la croix. L'accusateur ferme la porte, et l'Esprit la montre. Viens comme tu es, et dis ta faute avec son vrai nom. Puis répare ce que tu peux, sans rien exiger. En Jésus, il n'y a plus aucune condamnation."
+    },
+    {
+     "sous_titre": "La page suivante"
     },
     {
      "texte": "Le livre des Chroniques aurait pu s'arrêter au verset 11, avec un roi enchaîné. Il continue. Ta page n'est pas finie non plus. Prends la plume là où tu en es, et commence par le nom de Jésus."

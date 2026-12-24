@@ -8,14 +8,14 @@
  "decision": "Je m'appuie sur ce que Jésus a fait, et non sur ce que je ressens.",
  "image": "/assets/jesus/jesus-etreinte-enfant.webp",
  "verset_de_base": "Jean 5:24",
- "lecture_minutes": 19,
+ "lecture_minutes": 16,
  "objectifs": [
   "Savoir sur quoi repose le salut.",
   "Distinguer la voix de Dieu et celle de l'accusateur.",
   "Se méfier d'une fausse tranquillité.",
   "Savoir revenir à Dieu après une chute."
  ],
- "introduction": "Deux hommes coupent du bois dans la forêt. L'un lève sa hache. Le fer se détache du manche, il vole, et il frappe l'autre. L'homme est mort.\n\nC'est un accident. Mais il y a un mort, et une famille qui pleure. Dans ce temps-là, un proche du mort pouvait se lancer à la poursuite de celui qui l'avait tué. La Bible l'appelle le vengeur du sang.\n\nAlors l'homme court. Il ne prend rien avec lui. Il connaît un seul endroit où l'on ne pourra pas le toucher : une ville de refuge. Dieu en a fait choisir six dans tout le pays, avec des routes pour y aller (Deutéronome 19:3-5).\n\nIl court, et une question lui brûle la poitrine : est-ce que j'y serai vraiment en sécurité ? Et si l'on me livre quand même ?\n\nBeaucoup de chrétiens courent encore, avec la même question. « J'ai cru en Jésus. Mais je suis tombé. Et si j'avais perdu mon salut ? » Entrons dans la ville.",
+ "introduction": "Deux hommes coupent du bois dans la forêt. L'un lève sa hache. Le fer se détache du manche, il vole, et il frappe l'autre. L'homme est mort.\n\nC'est un accident. Mais il y a un mort, et une famille qui pleure. Dans ce temps-là, un proche du mort pouvait se lancer à la poursuite de celui qui l'avait tué. La Bible l'appelle le vengeur du sang.\n\nAlors l'homme court. Il ne prend rien avec lui. Il connaît un seul endroit où l'on ne pourra pas le toucher : une ville de refuge. Dieu en a fait choisir six dans tout le pays, avec des routes pour y aller (Deutéronome 19:3-5).\n\nIl court, et une question lui brûle la poitrine : est-ce que j'y serai vraiment en sécurité ? Et si l'on me livre quand même ?\n\nBeaucoup de chrétiens courent encore, avec la même question. « J'ai cru en Jésus. Mais je suis tombé. Et si j'avais perdu mon salut ? » Entrons dans la ville.\n\nNous verrons d'abord sur quoi repose la sécurité de cet homme, et la nôtre. Puis nous apprendrons à reconnaître la voix qui crie derrière nous. Nous parlerons aussi de celui qui se croit à l'abri, et qui n'est jamais entré. Et nous verrons quoi faire quand on tombe.",
  "sections": [
   {
    "numero": "1",
@@ -45,6 +45,9 @@
     },
     {
      "texte": "Celui qui croit a la vie éternelle. Jésus parle au présent. Il ne dit pas : l'aura peut-être, s'il se conduit bien. « Il est passé de la mort à la vie. » C'est déjà fait. Ton assurance ne repose pas sur le calme de ton cœur. Elle repose sur la porte que tu as franchie."
+    },
+    {
+     "texte": "Il est entré. Mais devra-t-il vivre caché toute sa vie ?"
     }
    ],
    "image": "/assets/eglise/accueil-a-la-porte.webp"
@@ -74,6 +77,9 @@
     },
     {
      "texte": "Il « peut sauver parfaitement ». Il est toujours vivant pour parler en ta faveur. Ce matin, avant que tu te réveilles, il le faisait déjà. Ton salut ne tient pas parce que tu pries bien pour toi. Il tient parce que lui prie pour toi."
+    },
+    {
+     "texte": "Jésus parle pour toi. Quelqu'un d'autre parle contre toi."
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -102,6 +108,9 @@
     },
     {
      "texte": "Le seul qui aurait le droit de te condamner est celui qui est mort pour toi. Réponds donc à la voix : « Oui, je suis tombé. Et oui, je suis à lui. »"
+    },
+    {
+     "texte": "Je suis à lui, même tombé. N'est-ce pas dangereux de dire cela ?"
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -133,6 +142,9 @@
     },
     {
      "texte": "Paul avait déjà entendu l'objection : alors, péchons tranquillement ? Il répond : « Loin de là ! » (Romains 6:2). Quand on t'a sauvé la vie, tu n'as pas envie de la gâcher. Tu as envie d'avancer."
+    },
+    {
+     "texte": "Le filet est là pour ceux qui travaillent sur le pont. Certains le regardent de loin."
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -161,6 +173,9 @@
     },
     {
      "texte": "Si tout cela est absent, et si cela ne te dérange pas, ne te rassure pas trop vite. Entre. La porte est à deux pas : « Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé » (Romains 10:9)."
+    },
+    {
+     "texte": "« Je suis entré. Mais j'ai lu un verset qui m'empêche de dormir. »"
     }
    ],
    "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"
@@ -189,6 +204,9 @@
     },
     {
      "texte": "Jésus n'ajoute pas : sauf si c'est la dixième fois. Prends donc les avertissements au sérieux : ils sont comme un panneau au bord d'un ravin. Et prends les promesses au sérieux : elles sont le sol sous tes pieds."
+    },
+    {
+     "texte": "Le sol tient. Voyons maintenant comment on s'y relève."
     }
    ],
    "image": "/assets/etude-biblique/bible-annotee.webp"
@@ -223,6 +241,9 @@
     },
     {
      "texte": "S'il se sent condamné jour et nuit, s'il ne dort plus, s'il parle de mourir, ne le laisse pas seul. Aide-le aussi à voir un soignant."
+    },
+    {
+     "texte": "La porte est ouverte, et tu l'as franchie. Il reste une chose à apprendre : le repos."
     }
    ],
    "image": "/assets/photos/prier-eglise-genoux.webp"
@@ -238,13 +259,22 @@
      "texte": "Le soir tombe sur la ville de refuge. L'homme est assis contre un mur. Il écoute. Son cœur bat encore trop vite."
     },
     {
-     "texte": "Un ancien lui apporte de l'eau, je l'imagine, et lui dit : « Assieds-toi. Tu es arrivé. »"
+     "texte": "Pourtant, les anciens lui ont donné une place, et il demeure avec eux. Il est arrivé."
     },
     {
      "verset": "1 Jn 5:13"
     },
     {
      "texte": "« Afin que vous sachiez. » Jean n'écrit pas : afin que vous espériez, afin que vous deviniez. Dieu ne joue pas avec tes nerfs. Il veut que tu saches."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Ton salut repose sur Jésus, et non sur ton calme. Il est mort une fois, et il prie pour toi. Fuis l'accusateur, et reviens vite quand tu tombes. Mais si tu n'es jamais entré, entre aujourd'hui. Dieu veut que tu saches que tu es à lui."
+    },
+    {
+     "sous_titre": "Regarde où tu es"
     },
     {
      "texte": "Ce soir, ne regarde pas tes jambes, elles tremblent. Ne regarde pas ta course, elle était mauvaise. Regarde où tu es."

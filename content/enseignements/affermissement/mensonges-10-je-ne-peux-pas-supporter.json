@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Naomi rentre au village sans mari et sans fils, et elle ne veut plus de son prénom. Une leçon pour ceux qui disent « je ne peux plus », et pour ceux qui les aiment.",
  "decision": "Je dis ma douleur à Dieu sans la cacher, et je laisse quelqu'un marcher avec moi.",
- "image": "/assets/personnages/vieillard-biblique-en-priere.webp",
+ "image": "/assets/personnages/femme-voilee-regard-ciel.webp",
  "verset_de_base": "Jean 16:33",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "objectifs": [
   "Oser dire sa douleur à Dieu.",
   "Laisser tomber les fausses explications de la souffrance.",
   "Trouver de petits gestes pour tenir jusqu'au soir.",
   "Savoir accompagner une personne qui souffre."
  ],
- "introduction": "Une femme revient dans son village après dix ans. Les voisines la regardent. « Est-ce là Naomi ? » (Ruth 1:19).\n\nElles ne sont pas sûres. Elle a tellement changé.\n\nElle était partie avec un mari et deux fils, pour fuir la famine. Elle a enterré le mari. Puis elle a enterré les deux fils, là-bas, en pays étranger. Elle rentre avec une belle-fille, et rien d'autre.\n\nNaomi veut dire « agréable ». Elle ne supporte plus ce prénom. « Ne m'appelez pas Naomi ; appelez-moi Mara » (Ruth 1:20). Mara veut dire « amère ».\n\nIl y a des douleurs qui changent jusqu'à notre nom. On devient « la veuve », « le malade », « celle qui a perdu son enfant ». Et l'on se dit : « Je ne peux pas supporter cela. »\n\nJe ne vais pas te dire que tu exagères. Assieds-toi près de Naomi un moment.",
+ "introduction": "Une femme revient dans son village après dix ans. Les voisines la regardent. « Est-ce là Naomi ? » (Ruth 1:19).\n\nElles ne sont pas sûres. Elle a tellement changé.\n\nElle était partie avec un mari et deux fils, pour fuir la famine. Elle a enterré le mari. Puis elle a enterré les deux fils, là-bas, en pays étranger. Elle rentre avec une belle-fille, et rien d'autre.\n\nNaomi veut dire « agréable ». Elle ne supporte plus ce prénom. « Ne m'appelez pas Naomi ; appelez-moi Mara » (Ruth 1:20). Mara veut dire « amère ».\n\nIl y a des douleurs qui changent jusqu'à notre nom. On devient « la veuve », « le malade », « celle qui a perdu son enfant ». Et l'on se dit : « Je ne peux pas supporter cela. »\n\nJe ne vais pas te dire que tu exagères. Assieds-toi près de Naomi un moment.\n\nNous écouterons d'abord la prière de Naomi. Puis nous laisserons tomber les mauvaises explications, et nous regarderons Jésus pleurer. Nous chercherons ensuite de petites choses pour tenir jusqu'au soir. Et nous verrons ce qu'a fait Ruth, qui n'est pas partie.",
  "sections": [
   {
    "numero": "1",
@@ -35,9 +35,12 @@
     },
     {
      "texte": "Tu peux donc dire à Dieu ce que tu as sur le cœur. Il préfère ta colère à ton silence. On ne crie que vers quelqu'un que l'on croit encore là."
+    },
+    {
+     "texte": "Dieu a supporté les mots de Naomi. Les voisins, eux, ont souvent des choses à expliquer."
     }
    ],
-   "image": "/assets/personnages/femme-voilee-regard-ciel.webp"
+   "image": "/assets/paysages/champ-de-ble.webp"
   },
   {
    "numero": "2",
@@ -66,6 +69,9 @@
     },
     {
      "texte": "Il arrive, bien sûr, que nos actes nous fassent souffrir. Celui qui boit abîme son foie. Alors on se repent, et on se soigne. Mais ne cherche pas une faute derrière chaque larme."
+    },
+    {
+     "texte": "Jésus n'a pas cherché de coupable. Qu'a-t-il fait, alors, devant un tombeau ?"
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -91,6 +97,9 @@
     },
     {
      "texte": "Quand tu pries la nuit, tu ne parles pas à quelqu'un qui a lu un livre sur la souffrance. Tu parles à quelqu'un qui a des cicatrices."
+    },
+    {
+     "texte": "Il pleure avec nous. Et pourtant, la question reste."
     }
    ],
    "image": "/assets/scenes-bibliques/resurrection-de-lazare.webp"
@@ -125,6 +134,9 @@
     },
     {
      "texte": "Et ne laisse jamais personne t'appeler « correction de Dieu » les coups qu'il te donne. Un homme qui frappe sa femme n'est pas la main de Dieu. Mets-toi à l'abri."
+    },
+    {
+     "texte": "Personne n'a de réponse complète. Certains ont changé de question."
     }
    ],
    "image": "/assets/etude-biblique/manuscrit.webp"
@@ -151,6 +163,9 @@
     },
     {
      "texte": "Tu n'as pas à savoir comment tu tiendras jusqu'à l'année prochaine. Demande seulement comment vivre jusqu'à ce soir."
+    },
+    {
+     "texte": "Jusqu'à ce soir, donc. Par quoi commence-t-on ?"
     }
    ],
    "image": "/assets/objets-quotidien/crayons-et-notes.webp"
@@ -179,6 +194,9 @@
     },
     {
      "texte": "Et si, comme Élie, tu voudrais mourir, dis-le aujourd'hui à quelqu'un, et va voir un médecin. Ne reste pas seul cette nuit. Élie croyait que tout était fini, et Dieu avait encore une route pour lui."
+    },
+    {
+     "texte": "Un ange a apporté du pain à Élie. À Naomi, Dieu a envoyé une belle-fille."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -210,6 +228,9 @@
     },
     {
      "texte": "« Portez les fardeaux les uns des autres » (Galates 6:2). Un fardeau à deux pèse encore. Mais on peut marcher."
+    },
+    {
+     "texte": "On peut marcher, oui, et même parler. Voici comment en parlait un homme très éprouvé."
     }
    ],
    "image": "/assets/evangelisation/etreinte.webp"
@@ -235,6 +256,9 @@
     },
     {
      "texte": "Car il y a un matin devant nous. Dieu « essuiera toute larme de leurs yeux, et la mort ne sera plus » (Apocalypse 21:4). Il ne dit pas seulement que les larmes s'arrêteront. Il les essuiera lui-même. On n'essuie pas une larme de loin."
+    },
+    {
+     "texte": "Ce matin n'est pas encore venu. Mais parfois, dès maintenant, une fenêtre s'ouvre."
     }
    ],
    "image": "/assets/paysages/lever-soleil-collines.webp"
@@ -257,6 +281,15 @@
     },
     {
      "texte": "Elle ne savait pas tout. Ce petit garçon deviendrait le grand-père du roi David. Et bien plus tard, dans cette même ville de Bethléhem, un autre enfant naîtrait, de la même famille. On l'appellerait Jésus."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Tu peux tout dire à Dieu, même ta colère. N'accuse pas celui qui souffre, et ne t'accuse pas à chaque larme. Ne porte pas toute ta vie d'un coup : demande la force jusqu'à ce soir. Accepte une Ruth, et sois-en une."
+    },
+    {
+     "sous_titre": "Ton vrai nom"
     },
     {
      "texte": "Le jour où elle rentrait les mains vides, Dieu écrivait déjà cette page."

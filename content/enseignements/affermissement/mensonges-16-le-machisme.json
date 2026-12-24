@@ -8,14 +8,14 @@
  "decision": "Cette semaine, je mets ma force au service de quelqu'un de ma maison, et je n'en parle pas.",
  "image": "/assets/personnages/homme-biblique-joyeux.webp",
  "verset_de_base": "Éphésiens 5:25",
- "lecture_minutes": 16,
+ "lecture_minutes": 15,
  "objectifs": [
   "Découvrir l'homme que Dieu a choisi pour élever Jésus.",
   "Comprendre d'où vient la domination des hommes.",
   "Nommer la violence, et savoir quoi faire.",
   "Changer ce que les garçons apprennent de nous."
  ],
- "introduction": "La Bible ne rapporte pas une seule phrase de lui.\n\nElle dit son métier, le bois. Elle dit qu'il était « un homme de bien » (Matthieu 1:19). Elle raconte ce qu'il a fait. Mais pas un mot de sa bouche.\n\nIl s'appelle Joseph. Et quand Dieu a cherché un homme pour élever son Fils, il a choisi celui-là.\n\nOn nous répète : « Un homme, c'est celui qui commande. » « Un homme ne pleure pas. » « Un homme ne s'excuse jamais. » Beaucoup de garçons ont grandi avec ces phrases, et beaucoup de femmes en portent les marques.\n\nAllons donc voir, dans un petit village de Galilée, comment était l'homme que Dieu a choisi.",
+ "introduction": "La Bible ne rapporte pas une seule phrase de lui.\n\nElle dit son métier, le bois. Elle dit qu'il était « un homme de bien » (Matthieu 1:19). Elle raconte ce qu'il a fait. Mais pas un mot de sa bouche.\n\nIl s'appelle Joseph. Et quand Dieu a cherché un homme pour élever son Fils, il a choisi celui-là.\n\nOn nous répète : « Un homme, c'est celui qui commande. » « Un homme ne pleure pas. » « Un homme ne s'excuse jamais. » Beaucoup de garçons ont grandi avec ces phrases, et beaucoup de femmes en portent les marques.\n\nAllons donc voir, dans un petit village de Galilée, comment était l'homme que Dieu a choisi.\n\nNous regarderons d'abord Joseph, le jour où il a mal, puis la nuit où il se lève. Nous chercherons ensuite d'où vient le mépris. Nous parlerons de la violence, sans détour. Et nous verrons ce que nos garçons apprennent en nous regardant.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Voilà le premier signe d'un homme : ce qu'il fait de sa force le jour où il a mal."
+    },
+    {
+     "texte": "La force d'un homme se voit quand il a mal. Elle se voit aussi quand il y a du danger."
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -66,6 +69,9 @@
     },
     {
      "texte": "La question n'est donc pas : « Qui commande chez toi ? » Demande plutôt : quand ta clé tourne dans la porte, le soir, est-ce que la maison respire, ou est-ce qu'elle se tait ?"
+    },
+    {
+     "texte": "Si la maison se tait, il y a une raison. Elle est très ancienne."
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -94,6 +100,9 @@
     },
     {
      "texte": "Nos traditions ont de belles choses : le respect des anciens, l'accueil, le partage. Garde-les. Mais si une coutume prive une fille d'école, ou prend tout à une veuve, elle doit se plier devant la Parole de Dieu."
+    },
+    {
+     "texte": "Une épine, cela s'arrache. Mais que fait-on alors de sa force ?"
     }
    ],
    "image": "/assets/symboles/couronne-epines.webp"
@@ -125,6 +134,9 @@
     },
     {
      "texte": "« Soyez des hommes », dit Paul. Et tout de suite après, il parle d'amour. Il n'a jamais séparé les deux."
+    },
+    {
+     "texte": "Paul met l'amour et la force dans la même phrase. Un homme les a mis dans la même vie."
     }
    ],
    "image": "/assets/objets-bibliques/barque-et-filets.webp"
@@ -153,6 +165,9 @@
     },
     {
      "texte": "Beaucoup d'hommes n'ont que deux portes pour leur douleur : la colère ou la bouteille. On ne leur en a pas montré d'autre. Tu as perdu un enfant, un frère, un travail ? Tu peux pleurer. Tu peux dire à un ami : « Je ne vais pas bien. » Et si tu penses à mourir, dis-le aujourd'hui à quelqu'un, et va voir un médecin. Demander de l'aide ne t'enlève rien."
+    },
+    {
+     "texte": "Pleurer ne fait de mal à personne. La colère, elle, lève parfois la main."
     }
    ],
    "image": "/assets/jesus/jesus-regard-vers-le-ciel.webp"
@@ -184,6 +199,9 @@
     },
     {
      "texte": "Ce n'est pas ta faute, et Dieu ne te demande pas de rester sous les coups. Va chez une personne sûre. Préviens les autorités. Montre tes blessures à un soignant. Un homme peut aussi être frappé par sa femme. Le conseil est le même."
+    },
+    {
+     "texte": "Un homme peut changer. Et quelqu'un de tout petit regarde s'il le fait."
     }
    ],
    "image": "/assets/famille-quotidien/medecin-et-patiente.webp"
@@ -212,6 +230,9 @@
     },
     {
      "texte": "Tu n'es pas condamné à lui ressembler. Dieu lui-même te prend pour fils. « Comme un père a compassion de ses enfants, l'Éternel a compassion de ceux qui le craignent » (Psaume 103:13). Tu peux être, dans ta famille, le premier homme doux."
+    },
+    {
+     "texte": "Le père montre. La mère aussi."
     }
    ],
    "image": "/assets/personnages/enfant-biblique.webp"
@@ -234,6 +255,9 @@
     },
     {
      "texte": "L'Évangile ne remplace pas la domination des hommes par celle des femmes. Il met tout le monde au pied de la même croix."
+    },
+    {
+     "texte": "Au pied de cette croix, il y avait Marie. Joseph, lui, n'était plus là."
     }
    ],
    "image": "/assets/personnages/femme-souriante.webp"
@@ -246,7 +270,7 @@
    ],
    "blocs": [
     {
-     "texte": "Après les douze ans de Jésus, Joseph disparaît du récit. Il est sûrement mort avant la croix, car Jésus a confié sa mère à un ami. Personne n'a noté son dernier jour."
+     "texte": "Après les douze ans de Jésus, Joseph disparaît du récit. Il était sans doute mort avant la croix, car Jésus a confié sa mère à un ami. Personne n'a noté son dernier jour."
     },
     {
      "texte": "Il n'a pas eu le dernier mot. La Bible ne nous en donne même pas un premier."
@@ -259,6 +283,15 @@
     },
     {
      "texte": "« S'est livré lui-même. » C'est cela, un homme."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Un homme fort protège, il ne fait pas peur. La domination vient du péché, et non du plan de Dieu. La violence est un péché et un crime : on ne la cache pas. Sois l'homme que ton fils pourra copier, et regarde comment Jésus s'est donné."
+    },
+    {
+     "sous_titre": "Trois secondes devant la porte"
     },
     {
      "texte": "Ce soir, avant d'ouvrir ta porte, arrête-toi trois secondes. Laisse dehors ta colère de la journée. Puis entre comme Joseph : quelqu'un dort mieux parce que tu es là."

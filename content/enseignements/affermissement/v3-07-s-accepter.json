@@ -8,14 +8,14 @@
  "decision": "J'accueille chacun comme Christ m'a accueilli, sans regarder sa tribu, sa peau ou son argent.",
  "image": "/assets/eglise/accueil-a-la-porte.webp",
  "verset_de_base": "Rm 15:7",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Comprendre que la croix a renversé les murs.",
   "Reconnaître tes préjugés, et cesser de les répéter.",
   "Traiter le pauvre et le riche de la même manière.",
   "Faire de la place à quelqu'un de différent."
  ],
- "introduction": "Jésus choisit douze hommes. Luc nous donne la liste. On la lit vite, comme un appel à l'école. Pourtant, il y a de la dynamite dans cette liste.\n\nD'un côté, Matthieu. Il était publicain. Il ramassait l'argent des impôts, au service du pouvoir. Pour beaucoup de Juifs, un publicain était un voleur et un traître.\n\nDe l'autre, « Simon, appelé le zélote » (Luc 6:15). Un zélote est un homme brûlant de zèle. On donnait ce nom à des Juifs prêts à se battre pour leur loi et pour leur peuple, contre les Romains.\n\nL'un travaillait avec l'occupant. L'autre portait un nom de résistant. Dans la rue, ils auraient pu changer de trottoir.\n\nJésus les a appelés tous les deux. Pendant trois ans, ils ont mangé le même pain. Quelle personne serais-tu surpris de trouver assise à côté de toi ?",
+ "introduction": "Jésus choisit douze hommes. Luc nous donne la liste. On la lit vite, comme un appel à l'école. Pourtant, il y a de la dynamite dans cette liste.\n\nD'un côté, Matthieu. Il était publicain. Il ramassait l'argent des impôts, au service du pouvoir. Pour beaucoup de Juifs, un publicain était un voleur et un traître.\n\nDe l'autre, « Simon, appelé le zélote » (Luc 6:15). Un zélote est un homme brûlant de zèle. On donnait ce nom à des Juifs prêts à se battre pour leur loi et pour leur peuple, contre les Romains.\n\nL'un travaillait avec l'occupant. L'autre portait un nom de résistant. Dans la rue, ils auraient pu changer de trottoir.\n\nJésus les a appelés tous les deux. Pendant trois ans, ils ont mangé le même pain. Quelle personne serais-tu surpris de trouver assise à côté de toi ?\n\nNous entrerons d'abord chez Matthieu, puis nous verrons un mur tomber. Nous regarderons nos préjugés en face : l'argent, la peur, la famille, la rancune entre les peuples. Puis nous apprendrons quelques petits pas. Et nous lirons une dernière liste.",
  "sections": [
   {
    "numero": "1",
@@ -35,6 +35,9 @@
     },
     {
      "texte": "L'accueil ne veut pas dire que l'on approuve tout. Il veut dire que l'on fait de la place. Matthieu n'a pas changé de vie pour avoir le droit de manger avec Jésus. Jésus a mangé avec lui, et sa vie a changé."
+    },
+    {
+     "texte": "Matthieu avait une place à table. Mais au Temple, il y avait un mur."
     }
    ],
    "image": "/assets/photos/prier-famille-repas.webp"
@@ -57,6 +60,9 @@
     },
     {
      "texte": "Quand nous mettons à part des gens à cause de leur village, de leur langue ou de leur peau, nous ramassons les pierres. Nous reconstruisons ce que la croix a démoli."
+    },
+    {
+     "texte": "Le mur est par terre. Et pourtant, certains dimanches, on en construit un petit autre, avec des chaises."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -82,6 +88,9 @@
     },
     {
      "texte": "Observe-toi dimanche. À qui souris-tu en premier ? Pour qui te lèves-tu ? Un jour, essaie l'inverse. Garde la meilleure place pour la femme qui est venue à pied avec deux enfants."
+    },
+    {
+     "texte": "L'argent sépare. La peur aussi, et même chez un apôtre."
     }
    ],
    "image": "/assets/eglise/assemblee-au-culte.webp"
@@ -104,6 +113,9 @@
     },
     {
      "texte": "Le mépris vient souvent de la peur. On rit d'une plaisanterie sur une autre ethnie, pour ne pas être le seul à ne pas rire. Paul a parlé à Pierre en face. Tu peux dire, sans crier : « Il est mon frère. Ne parle pas de lui comme cela devant moi. »"
+    },
+    {
+     "texte": "Une table à Antioche, une table en famille. C'est souvent là que les phrases les plus dures sont dites."
     }
    ],
    "image": "/assets/photos/grandir-groupe-manguier.webp"
@@ -129,6 +141,9 @@
     },
     {
      "texte": "Une belle-fille venue d'une autre région connaît parfois ces repas où l'on parle d'elle comme si elle n'était pas là. Si elle est chez toi, apprends son plat préféré. Demande-lui de te parler de sa mère."
+    },
+    {
+     "texte": "Cette femme venait d'Afrique. Un autre Africain va nous montrer comment Dieu ouvre la porte."
     }
    ],
    "image": "/assets/personnages/femme-foulard-en-priere.webp"
@@ -154,6 +169,9 @@
     },
     {
      "texte": "L'Évangile n'est pas arrivé en Afrique avec les bateaux des Européens. Il est parti vers l'Afrique sur ce char, avec un homme joyeux."
+    },
+    {
+     "texte": "Philippe a couru vers l'étranger. Un prophète, lui, a couru dans l'autre sens."
     }
    ],
    "image": "/assets/photos/bible-taxi.webp"
@@ -179,6 +197,9 @@
     },
     {
      "texte": "Si un autre groupe a fait du mal aux tiens, ta douleur est réelle. Dieu ne te demande pas de l'oublier, ni d'oublier la justice. Commence peut-être par une phrase : « Seigneur, je n'arrive pas à prier pour eux. Aide-moi. » C'est déjà une prière."
+    },
+    {
+     "texte": "À Ninive, des ennemis ont été pardonnés. Dans une autre ville, une femme est même entrée dans la famille."
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -204,6 +225,9 @@
     },
     {
      "texte": "Dans ton église, y a-t-il quelqu'un que l'on appelle encore par son passé ? Appelle-le par son prénom."
+    },
+    {
+     "texte": "Rahab n'est pas restée à la porte. Un homme de Dieu, bien plus tard, a dû rester derrière une autre porte."
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -226,6 +250,9 @@
     },
     {
      "texte": "Cela n'a pas duré partout. Des divisions sont revenues, et parfois la couleur de la peau en était la cause. L'unité est un cadeau de Dieu, et il faut le garder chaque jour."
+    },
+    {
+     "texte": "Il faut garder l'unité. Et on la garde, ou on la perd, à deux moments très précis."
     }
    ],
    "image": "/assets/photos/prier-eglise-genoux.webp"
@@ -251,6 +278,9 @@
     },
     {
      "texte": "« Dans le Seigneur. » Elle ne parle pas de la langue des beaux-parents. Les différences de culture existent, et il faut en parler avant le mariage. Mais elles ne sont pas un péché. Le mépris en est un."
+    },
+    {
+     "texte": "Le mépris commence bien avant le mariage. Il commence avec de petites phrases."
     }
    ],
    "image": "/assets/famille-quotidien/mariage.webp"
@@ -276,6 +306,9 @@
     },
     {
      "texte": "Si tu as blessé quelqu'un par une parole de mépris, retourne le voir. « Je t'ai manqué de respect. Je te demande pardon. » N'ajoute pas « mais »."
+    },
+    {
+     "texte": "Un bonjour dans sa langue. C'est déjà un peu de la musique du ciel."
     }
    ],
    "image": "/assets/photos/partager-conversation-boutique.webp"
@@ -298,6 +331,15 @@
     },
     {
      "texte": "Un jour, tu chanteras à côté de quelqu'un que ton peuple n'aimait pas. Autant faire connaissance tout de suite."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Christ t'a accueilli, alors accueille. La croix a fait tomber le mur : ne ramasse pas les pierres. Donne la même place au pauvre et au riche, et arrête la phrase qui méprise. Faire de la place n'est pas tout approuver : c'est faire comme Jésus."
+    },
+    {
+     "sous_titre": "Le premier soir, autour du feu"
     },
     {
      "texte": "On ne sait pas ce que Matthieu et Simon se sont dit, le premier soir, autour du feu. On sait que Jésus les a gardés tous les deux. Entre eux, il y avait Jésus."

@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Il fait très chaud, et un vieil homme voit trois inconnus. Il court vers eux. Ouvrir sa maison, même avec peu, avec joie et avec sagesse.",
  "decision": "Ce mois-ci, j'ouvre ma table à une personne qui n'est pas de mon cercle.",
- "image": "/assets/famille-quotidien/famille-lecture.webp",
+ "image": "/assets/lieux-bibliques/tente.webp",
  "verset_de_base": "1 P 4:9",
- "lecture_minutes": 15,
+ "lecture_minutes": 14,
  "objectifs": [
   "Comprendre ce que veut dire « hospitalité ».",
   "Recevoir avec peu, et avec joie.",
   "Partager le travail à la maison.",
   "Ouvrir ta porte avec sagesse."
  ],
- "introduction": "Il fait très chaud. C'est l'heure où l'on ne bouge plus. Abraham est assis à l'entrée de sa tente, près des chênes. Il a quatre-vingt-dix-neuf ans.\n\nIl lève les yeux. Trois hommes sont debout, là, devant lui. Il ne les connaît pas.\n\nUn vieil homme aurait pu faire un signe de la main et refermer sa toile. Abraham court. Il se prosterne devant eux, et il leur propose un peu d'eau et « un morceau de pain » (Genèse 18:5).\n\nPuis la maison entière se met en mouvement. On pétrit la meilleure farine. On prépare un veau tendre, de la crème et du lait. Le « morceau de pain » est devenu un festin.\n\nAbraham ne savait pas encore qui il recevait. Avant de repartir, l'un des visiteurs annoncera la nouvelle qu'il attendait depuis plus de vingt ans : Sara, sa femme, aura un fils.\n\nEt chez toi, qu'arrive-t-il quand quelqu'un s'arrête devant la porte ?",
+ "introduction": "Il fait très chaud. C'est l'heure où l'on ne bouge plus. Abraham est assis à l'entrée de sa tente, près des chênes. Il a quatre-vingt-dix-neuf ans.\n\nIl lève les yeux. Trois hommes sont debout, là, devant lui. Il ne les connaît pas.\n\nUn vieil homme aurait pu faire un signe de la main et refermer sa toile. Abraham court. Il se prosterne devant eux, et il leur propose un peu d'eau et « un morceau de pain » (Genèse 18:5).\n\nPuis la maison entière se met en mouvement. On pétrit la meilleure farine. On prépare un veau tendre, de la crème et du lait. Le « morceau de pain » est devenu un festin.\n\nAbraham ne savait pas encore qui il recevait. Avant de repartir, l'un des visiteurs annoncera la nouvelle qu'il attendait depuis plus de vingt ans : Sara, sa femme, aura un fils.\n\nEt chez toi, qu'arrive-t-il quand quelqu'un s'arrête devant la porte ?\n\nNous verrons d'abord ce qu'est l'hospitalité, et pourquoi elle demande si peu. Puis nous apprendrons à penser à l'autre, et à partager le travail à la maison. Nous parlerons aussi de prudence. Et nous découvrirons que nous sommes les premiers invités.",
  "sections": [
   {
    "numero": "1",
@@ -35,9 +35,12 @@
     },
     {
      "texte": "Il existe une manière de recevoir qui met mal à l'aise. On soupire, on regarde l'heure, on dit : « Oh, il ne fallait pas venir si tard. » Et il existe un visage qui s'éclaire. Tu n'as peut-être pas de veau tendre. Ton visage, tu l'as toujours sur toi."
+    },
+    {
+     "texte": "Ton visage s'éclaire. Mais pour qui ?"
     }
    ],
-   "image": "/assets/lieux-bibliques/tente.webp"
+   "image": "/assets/lieux-bibliques/oliveraie.webp"
   },
   {
    "numero": "2",
@@ -57,6 +60,9 @@
     },
     {
      "texte": "Près de chez toi, il y a un étudiant loin de sa mère. Une famille a fui la guerre, et elle ne connaît personne. Un ouvrier mange seul tous les soirs devant son téléphone. Invite-en un. Demande-lui de te raconter son pays."
+    },
+    {
+     "texte": "« J'aimerais bien. Mais tu n'as pas vu ma maison. »"
     }
    ],
    "image": "/assets/objets-quotidien/globe.webp"
@@ -82,6 +88,9 @@
     },
     {
      "texte": "Du thé, des arachides, un plat de riz partagé suffisent. Les gens oublient le menu. Ils se rappellent qu'on les a fait asseoir."
+    },
+    {
+     "texte": "Une table simple, donc. Et un petit plus, que personne n'avait demandé."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -104,6 +113,9 @@
     },
     {
      "texte": "L'hospitalité, c'est souvent ce petit plus. Tu donnes un verre d'eau, et tu ajoutes une chaise. Tu gardes un enfant une heure, et tu proposes que sa mère dorme un peu. Rebecca ne savait pas qu'elle rencontrait ce jour-là le reste de sa vie. Elle pensait aux chameaux."
+    },
+    {
+     "texte": "Rebecca a pensé aux bêtes. Une autre femme a pensé à la lumière."
     }
    ],
    "image": "/assets/personnages/femme-biblique.webp"
@@ -129,6 +141,9 @@
     },
     {
      "texte": "Et dans la maison, que le travail soit partagé. Chez Abraham, tout le monde s'est levé. Il n'est pas juste que l'un invite, et que l'autre fasse la cuisine, serve, lave et se taise. Demande à ta femme, ou à ton mari, avant d'inviter. Puis prends l'éponge."
+    },
+    {
+     "texte": "La vaisselle est faite à deux. Qui inviter, la prochaine fois ?"
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -151,6 +166,9 @@
     },
     {
      "texte": "Invite un collègue qui ne croit pas. Ne prépare pas un piège avec un sermon au dessert. Prie simplement avant de manger, comme d'habitude. Parle de ta vie, et de Dieu quand il fait partie de l'histoire. Laisse-le poser ses questions. Il verra comment vous vous parlez, et comment vous vous demandez pardon quand le plat est brûlé."
+    },
+    {
+     "texte": "Un repas peut changer une vie. Une porte ouverte peut aussi la sauver."
     }
    ],
    "image": "/assets/photos/prier-famille-repas.webp"
@@ -173,6 +191,9 @@
     },
     {
      "texte": "Ils n'étaient pas des héros de cinéma. Ils ont fait de la soupe et trouvé des lits. En 1990, l'État d'Israël a rendu hommage à tout le village."
+    },
+    {
+     "texte": "Ces familles ont pris un grand risque, et elles le savaient. L'amour n'empêche pas de réfléchir."
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -195,6 +216,9 @@
     },
     {
      "texte": "Tu peux aussi dire non, parce que tu es malade ou épuisé. Et si quelqu'un abuse de ta bonté, fixe une date de départ, gentiment, et tiens-la."
+    },
+    {
+     "texte": "Ouvrir, fermer. Une personne, un matin, a ouvert à ceux qui l'avaient abandonnée."
     }
    ],
    "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
@@ -217,6 +241,9 @@
     },
     {
      "texte": "Nous croyons que nous invitons les autres. En vérité, nous sommes les premiers invités. « Venez, mangez. » Il a payé, il a allumé le feu, et il nous sert. Celui qui a mangé sur cette plage sait comment recevoir un ami qui a échoué."
+    },
+    {
+     "texte": "Tu as mangé. Regarde maintenant un vieil homme qui, lui, reste debout."
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -239,6 +266,15 @@
     },
     {
      "texte": "Quelqu'un t'a transmis la foi. À qui la transmettras-tu ? Ce n'est pas compliqué. Une personne, un repas, une page de la Bible, chaque semaine."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'hospitalité, c'est aimer l'étranger. Un visage content vaut mieux qu'un grand repas. Reçois avec ce que tu as, partage le travail, et garde la prudence. Tu as d'abord été invité par Jésus : fais une place à ton tour."
+    },
+    {
+     "sous_titre": "À l'heure la plus chaude"
     },
     {
      "texte": "Lève les yeux. Quelqu'un est peut-être debout, là, à l'heure la plus chaude de sa vie. Cours."

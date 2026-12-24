@@ -8,14 +8,14 @@
  "decision": "Je fais confiance à Dieu lui-même, même s'il ne me donne pas ce que je demande.",
  "image": "/assets/jesus/jesus-regard-vers-le-ciel.webp",
  "verset_de_base": "Romains 4:20-21",
- "lecture_minutes": 19,
+ "lecture_minutes": 17,
  "objectifs": [
   "Comprendre que la foi est une confiance, et non un bouton.",
   "Prier avec audace en laissant Dieu être Dieu.",
   "Consoler un malade sans l'accuser.",
   "Tenir quand la réponse tarde."
  ],
- "introduction": "Un homme est en prison. Il s'appelle Jean-Baptiste.\n\nIl n'a rien volé. Il a dit au roi Hérode que son mariage était un péché, et Hérode l'a fait enfermer.\n\nAvant, il vivait au désert. Des foules venaient l'écouter. C'est lui qui a baptisé Jésus. C'est lui qui a crié : voici l'Agneau de Dieu ! Maintenant, il a quatre murs autour de lui. On lui raconte que dehors, Jésus guérit des malades. Des vies changent. Lui reste enfermé.\n\nAlors il envoie ses disciples poser une question : « Es-tu celui qui doit venir, ou devons-nous en attendre un autre ? » (Matthieu 11:3).\n\nLe plus grand des prophètes a posé cette question. Aujourd'hui, certains lui diraient : « Tu doutes, voilà pourquoi ta porte reste fermée. La foi peut tout obtenir. » Regardons ce que Jésus, lui, a répondu.",
+ "introduction": "Un homme est en prison. Il s'appelle Jean-Baptiste.\n\nIl n'a rien volé. Il a dit au roi Hérode que son mariage était un péché, et Hérode l'a fait enfermer.\n\nAvant, il vivait au désert. Des foules venaient l'écouter. C'est lui qui a baptisé Jésus. C'est lui qui a crié : voici l'Agneau de Dieu ! Maintenant, il a quatre murs autour de lui. On lui raconte que dehors, Jésus guérit des malades. Des vies changent. Lui reste enfermé.\n\nAlors il envoie ses disciples poser une question : « Es-tu celui qui doit venir, ou devons-nous en attendre un autre ? » (Matthieu 11:3).\n\nLe plus grand des prophètes a posé cette question. Aujourd'hui, certains lui diraient : « Tu doutes, voilà pourquoi ta porte reste fermée. La foi peut tout obtenir. » Regardons ce que Jésus, lui, a répondu.\n\nNous verrons d'abord ce qu'est vraiment la foi, et combien il en faut. Puis nous écouterons Jésus dire « toutefois ». Nous suivrons Pierre et Jacques, Paul et son ami malade, et un coureur célèbre. Nous apprendrons aussi à consoler sans blesser. Et la réponse arrivera au cachot.",
  "sections": [
   {
    "numero": "1",
@@ -44,6 +44,9 @@
     },
     {
      "texte": "Demande donc de grandes choses, avec audace. Dieu aime cela. Mais demande comme un enfant demande à son père. On ne donne pas d'ordres à son père."
+    },
+    {
+     "texte": "Un enfant qui demande. Mais si sa confiance est toute petite ?"
     }
    ],
    "image": "/assets/objets-quotidien/telephone.webp"
@@ -69,6 +72,9 @@
     },
     {
      "texte": "Tu n'as donc pas besoin de cacher tes doutes à Dieu. Apporte-lui ce que tu as : ton petit grain, et même ta question."
+    },
+    {
+     "texte": "Une petite foi suffit. Et la plus grande foi du monde, que dit-elle ?"
     }
    ],
    "image": "/assets/symboles/semence-dans-la-main.webp"
@@ -98,6 +104,9 @@
     },
     {
      "verset": "1 Jn 5:14"
+    },
+    {
+     "texte": "Dieu peut dire oui, et il peut dire non. Parfois la même année, dans la même Église."
     }
    ],
    "image": "/assets/lieux-bibliques/oliveraie.webp"
@@ -129,6 +138,9 @@
     },
     {
      "texte": "« Tous ceux-là. » Dieu a mis la même médaille sur les deux. Si ta porte ne s'est pas ouverte, tu n'es pas moins aimé que celui dont la porte s'est ouverte."
+    },
+    {
+     "texte": "Les deux ont reçu la même médaille. Et quand la prison, c'est notre propre corps ?"
     }
    ],
    "image": "/assets/temoignage/chaines-brisees.webp"
@@ -157,6 +169,9 @@
     },
     {
      "texte": "Ne jette jamais tes médicaments pour prouver ta foi. N'arrête aucun traitement parce que quelqu'un t'a dit : « Tu es guéri. » Si Dieu t'a guéri, le médecin le verra aussi. Et pour un enfant malade, n'attends pas : va au centre de santé, et prie sur le chemin."
+    },
+    {
+     "texte": "Nous prions, et nous soignons. Il reste à savoir quoi dire à celui qui souffre."
     }
    ],
    "image": "/assets/famille-quotidien/medecin-et-patiente.webp"
@@ -191,6 +206,9 @@
     },
     {
      "texte": "Méfie-toi de celui qui garde pour lui les guérisons réussies, et qui t'accuse quand rien ne se passe. Il gagne à tous les coups, et c'est toi qui perds. Jésus, lui, n'a jamais fait payer un malade."
+    },
+    {
+     "texte": "Les amis de Job voulaient une explication. Nous aussi, nous aimons les histoires qui finissent bien."
     }
    ],
    "image": "/assets/famille-quotidien/consolation-deuil.webp"
@@ -219,6 +237,9 @@
     },
     {
      "texte": "Si tu ne gardes que la moitié des histoires, tu croiras que Dieu abandonne ceux qui perdent. Garde l'histoire entière."
+    },
+    {
+     "texte": "L'histoire entière contient de longues attentes. Que fait-on, quand on est au milieu ?"
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -247,6 +268,9 @@
     },
     {
      "texte": "Enfin, ne reste pas seul. Demande à deux personnes de prier avec toi. Et si la tristesse t'empêche de dormir ou de manger pendant des semaines, ou si tu penses à mourir, parles-en aujourd'hui à un proche et à un soignant. Ce n'est pas un manque de foi non plus."
+    },
+    {
+     "texte": "Jean aussi avait posé sa question, et il attendait. Voici ses amis qui reviennent."
     }
    ],
    "image": "/assets/priere/priere-avec-larmes.webp"
@@ -275,6 +299,15 @@
     },
     {
      "texte": "« Heureux celui pour qui je ne serai pas une occasion de chute ! » Cela veut dire : heureux celui qui ne me lâche pas, même quand je n'agis pas comme il l'attendait."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La foi est une confiance, et non un bouton. Un petit grain suffit, car c'est Dieu qui porte. Demande avec audace, et dis aussi « toutefois ». Prends tes médicaments et prie. Ne dis jamais à un malade qu'il manque de foi : assieds-toi près de lui."
+    },
+    {
+     "sous_titre": "Sa main dans le noir"
     },
     {
      "texte": "La foi ne peut pas tout obtenir. Mais elle peut tenir la main de Jésus dans le noir. Envoie-lui ta question ce soir. Il ne se fâchera pas. Et ce qu'il pense de toi est peut-être bien plus beau que ce que tu crois."

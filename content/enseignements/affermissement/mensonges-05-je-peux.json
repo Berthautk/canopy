@@ -6,16 +6,16 @@
  "auteur": "Yeshaya",
  "resume": "Un général arrive avec de l'argent, de l'or et des habits pour acheter sa guérison. On lui dit simplement : lave-toi. Une réponse au mensonge « je peux tout seul ».",
  "decision": "J'arrête de vouloir payer Dieu. Je reçois son cadeau, et je demande de l'aide pour ce que je porte seul.",
- "image": "/assets/objets-quotidien/bible-ouverte-sur-table.webp",
+ "image": "/assets/lieux-bibliques/riviere.webp",
  "verset_de_base": "Jean 15:5",
- "lecture_minutes": 19,
+ "lecture_minutes": 17,
  "objectifs": [
   "Reconnaître le mensonge « je peux tout seul ».",
   "Comprendre la grâce avec des images simples.",
   "Éviter les deux ravins : mériter, ou faire n'importe quoi.",
   "Savoir demander de l'aide."
  ],
- "introduction": "Une caravane s'arrête devant une maison d'Israël. Il y a des chevaux, un char, et une fortune : dix talents d'argent, six mille sicles d'or, dix vêtements de rechange.\n\nNaaman est un grand général. Il est aussi lépreux. On lui a dit qu'un prophète pouvait le guérir. Il est prêt à payer très cher.\n\nLe prophète Élisée ne sort même pas. Il envoie quelqu'un lui dire : « Va, et lave-toi sept fois dans le Jourdain » (2 Rois 5:10).\n\nLe général est furieux. C'est trop simple. Ses serviteurs s'approchent, et ils disent une phrase pleine de sagesse : « si le prophète t'eût demandé quelque chose de difficile, ne l'aurais-tu pas fait ? » (2 Rois 5:13).\n\nVoilà notre problème. Donnez-nous un exploit, une dette à rembourser, un long pèlerinage, et nous sommes prêts. Mais un cadeau ? Un cadeau nous gêne.\n\n« Je peux me débrouiller seul. » Ce mensonge a l'air courageux. Il a rendu beaucoup de chrétiens très fatigués.",
+ "introduction": "Une caravane s'arrête devant une maison d'Israël. Il y a des chevaux, un char, et une fortune : dix talents d'argent, six mille sicles d'or, dix vêtements de rechange.\n\nNaaman est un grand général. Il est aussi lépreux. On lui a dit qu'un prophète pouvait le guérir. Il est prêt à payer très cher.\n\nLe prophète Élisée ne sort même pas. Il envoie quelqu'un lui dire : « Va, et lave-toi sept fois dans le Jourdain » (2 Rois 5:10).\n\nLe général est furieux. C'est trop simple. Ses serviteurs s'approchent, et ils disent une phrase pleine de sagesse : « si le prophète t'eût demandé quelque chose de difficile, ne l'aurais-tu pas fait ? » (2 Rois 5:13).\n\nVoilà notre problème. Donnez-nous un exploit, une dette à rembourser, un long pèlerinage, et nous sommes prêts. Mais un cadeau ? Un cadeau nous gêne.\n\n« Je peux me débrouiller seul. » Ce mensonge a l'air courageux. Il a rendu beaucoup de chrétiens très fatigués.\n\nNous verrons d'abord où sont nos racines, et nous écouterons deux prières. Puis nous comparerons un salaire et un cadeau. Nous regarderons les deux ravins de la route : mériter, ou faire n'importe quoi. Et nous descendrons dans la rivière avec Naaman.",
  "sections": [
   {
    "numero": "1",
@@ -35,6 +35,9 @@
     },
     {
      "texte": "Où sont tes racines ? Tu le verras à deux signes. Quand tu réussis, deviens-tu dur avec ceux qui échouent ? Et quand tu échoues, as-tu l'impression de ne plus rien valoir ? Alors, tu bois peut-être à ta propre bouteille, et elle est presque vide."
+    },
+    {
+     "texte": "Un homme plein de lui-même, un autre qui a soif. Jésus les a mis dans la même histoire."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -66,6 +69,9 @@
     },
     {
      "texte": "Et nous ? Nous lisons cette histoire, et nous pensons : « Merci, Seigneur, je ne suis pas comme ce pharisien. » Tu vois comme il est difficile de s'en sortir !"
+    },
+    {
+     "texte": "Pourquoi des mains vides ? Parce que Dieu ne vend rien."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -91,6 +97,9 @@
     },
     {
      "texte": "Élisée a refusé tout l'or de Naaman : « Je n'accepterai pas » (2 Rois 5:16). Le général devait rentrer chez lui en sachant qu'il n'avait rien payé. C'était une partie de la guérison."
+    },
+    {
+     "texte": "Naaman n'a rien payé. Alors, qu'a-t-il fait ? Il a reçu."
     }
    ],
    "image": "/assets/objets-quotidien/calendrier.webp"
@@ -116,6 +125,9 @@
     },
     {
      "texte": "Le mot « ouvrage » est beau. Tu n'es pas ton propre projet. Tu es le travail de Dieu, et il n'a pas fini."
+    },
+    {
+     "texte": "Recevoir a l'air facile. C'est parfois ce qu'il y a de plus dur, surtout quand on est en hauteur."
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -147,6 +159,9 @@
     },
     {
      "texte": "Blondin pouvait tomber. Jésus, lui, a déjà traversé."
+    },
+    {
+     "texte": "Des croyants étaient bien accrochés. Puis quelqu'un leur a dit de garder l'équilibre eux-mêmes."
     }
    ],
    "image": "/assets/paysages/cascade.webp"
@@ -179,6 +194,9 @@
     },
     {
      "texte": "Certains responsables te garderont fatigué, parce qu'un homme fatigué obéit. Jésus, lui, donne du repos."
+    },
+    {
+     "texte": "Dieu nous repose. Certains en ont conclu qu'il n'y a plus rien à faire."
     }
    ],
    "image": "/assets/eglise/entretien-de-eglise.webp"
@@ -204,6 +222,9 @@
     },
     {
      "texte": "On dirait que Paul se contredit. Travaillez, dit-il, car c'est Dieu qui travaille. Pense à un petit garçon qui pousse une charrette avec son père. Il pousse vraiment, de toutes ses forces. Et c'est bien la force du père qui la fait avancer. Le soir, il dit : « On a travaillé tous les deux. » Le père sourit, et il ne le corrige pas."
+    },
+    {
+     "texte": "Un enfant qui pousse avec son père n'a pas honte d'être aidé. Et nous ?"
     }
    ],
    "image": "/assets/lieux-bibliques/sentier-coucher-de-soleil.webp"
@@ -229,6 +250,9 @@
     },
     {
      "texte": "Tu fais peut-être ainsi un cadeau à l'autre. Il croyait être le seul à avoir besoin de quelqu'un."
+    },
+    {
+     "texte": "On peut accepter l'aide des autres, et refuser encore celle de Dieu."
     }
    ],
    "image": "/assets/famille-quotidien/mentorat-jeune.webp"
@@ -261,6 +285,9 @@
     },
     {
      "texte": "Ne méprise pas ceux qui te l'ont appris. Ils étaient souvent sincères. Raconte-leur simplement le cadeau que tu as reçu."
+    },
+    {
+     "texte": "Tu n'as plus de raison de rester au bord."
     }
    ],
    "image": "/assets/symboles/porte-ouverte.webp"
@@ -285,10 +312,19 @@
      "texte": "Élisée n'a rien voulu prendre. Naaman était venu pour payer, et il repartait pour dire merci."
     },
     {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Tu ne peux pas acheter ce que Dieu donne. La foi est une main vide, et la grâce la remplit. Les bonnes œuvres viennent après, comme des fruits. Ne reste pas seul avec ce que tu portes. Et accroche-toi à Jésus : il a déjà traversé."
+    },
+    {
+     "sous_titre": "Père, tu m'aimes déjà"
+    },
+    {
      "texte": "Demain matin, avant de te lever, essaie cette phrase : « Père, tu m'aimes déjà. Je n'ai encore rien fait. » Reste un instant dessous, comme sous une eau fraîche. Ensuite, lève-toi, et va travailler de bon cœur. Tu n'as plus rien à prouver."
     }
    ],
-   "image": "/assets/lieux-bibliques/riviere.webp"
+   "image": "/assets/paysages/riviere.webp"
   }
  ],
  "sujets": [

@@ -8,14 +8,14 @@
  "decision": "Cette semaine, je m'approche d'une personne dans le besoin, et je fais pour elle un geste précis.",
  "image": "/assets/scenes-bibliques/bon-samaritain.webp",
  "verset_de_base": "1 Jn 3:18",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "objectifs": [
   "Voir ceux que l'on ne voit plus.",
   "Aider avec ce que tu as, même si c'est peu.",
   "Aider avec sagesse, sans humilier et sans abîmer.",
   "Prêter ta voix à celui que personne n'écoute."
  ],
- "introduction": "La route descend de Jérusalem à Jéricho. Un homme y est couché. Des brigands l'ont dépouillé et frappé. Ils sont partis en le laissant à moitié mort.\n\nUn prêtre arrive. Il voit l'homme, et il passe. Un lévite, un autre serviteur du temple, arrive à son tour. Il voit l'homme, et il passe.\n\nPuis vient un Samaritain. Les Juifs et les Samaritains ne se fréquentaient pas. Lui aussi voit le blessé. Mais lui s'approche. Il soigne ses plaies avec de l'huile et du vin, et il le porte sur sa propre monture jusqu'à une auberge.\n\nLe lendemain, il sort deux deniers. C'est à peu près le salaire de deux journées de travail. Il les donne à l'aubergiste : « Aie soin de lui » (Luc 10:35).\n\nC'est une histoire que Jésus a racontée. Le Samaritain n'y prononce pas un seul discours sur l'amour. Il y a une monture, un bandage et deux pièces. De quoi est fait ton amour ?",
+ "introduction": "La route descend de Jérusalem à Jéricho. Un homme y est couché. Des brigands l'ont dépouillé et frappé. Ils sont partis en le laissant à moitié mort.\n\nUn prêtre arrive. Il voit l'homme, et il passe. Un lévite, un autre serviteur du temple, arrive à son tour. Il voit l'homme, et il passe.\n\nPuis vient un Samaritain. Les Juifs et les Samaritains ne se fréquentaient pas. Lui aussi voit le blessé. Mais lui s'approche. Il soigne ses plaies avec de l'huile et du vin, et il le porte sur sa propre monture jusqu'à une auberge.\n\nLe lendemain, il sort deux deniers. C'est à peu près le salaire de deux journées de travail. Il les donne à l'aubergiste : « Aie soin de lui » (Luc 10:35).\n\nC'est une histoire que Jésus a racontée. Le Samaritain n'y prononce pas un seul discours sur l'amour. Il y a une monture, un bandage et deux pièces. De quoi est fait ton amour ?\n\nNous apprendrons d'abord à voir, et à demander : « De quoi as-tu besoin ? » Puis nous verrons ce que Dieu fait avec peu. Nous apprendrons aussi à aider avec sagesse, sans humilier personne. Et nous retournerons à l'auberge, le lendemain matin.",
  "sections": [
   {
    "numero": "1",
@@ -38,6 +38,9 @@
     },
     {
      "texte": "Il est sage d'être prudent sur une route dangereuse. On peut appeler les secours sans s'exposer. Mais il faut faire quelque chose. L'amour commence quand on ralentit."
+    },
+    {
+     "texte": "On ralentit, on s'approche. Et parfois, on s'arrête aux paroles."
     }
    ],
    "image": "/assets/photos/fardeau-homme-route.webp"
@@ -60,6 +63,9 @@
     },
     {
      "texte": "Prier pour quelqu'un est une grande chose. Mais parfois, Dieu a déjà mis la réponse dans ta cuisine. Avant de dire « je prie pour toi », demande-toi si tu peux aussi porter un sac de riz. Et quand tu promets de prier, fais-le tout de suite, avec la personne, en deux phrases."
+    },
+    {
+     "texte": "Du riz, d'accord. Mais si ce n'est pas de riz qu'il a besoin ?"
     }
    ],
    "image": "/assets/famille-quotidien/groupe-mains-jointes.webp"
@@ -82,6 +88,9 @@
     },
     {
      "texte": "Il suffit de demander : « De quoi as-tu besoin, concrètement ? » Beaucoup répondront : « De rien, merci. » Ils ont honte. Alors propose une chose précise. « Je vais au marché jeudi, je te rapporte quoi ? » « Je t'accompagne à l'hôpital mardi. » Une proposition précise est plus facile à accepter."
+    },
+    {
+     "texte": "On peut poser cette question à celui que l'on voit. Et celui que l'on ne voit plus ?"
     }
    ],
    "image": "/assets/famille-quotidien/aide-colis.webp"
@@ -107,6 +116,9 @@
     },
     {
      "texte": "Qui est sur ton trajet ? Le gardien, la femme qui vend des beignets, le jeune qui dort près du dépôt. Commence par apprendre son nom. On aide mieux quelqu'un quand on sait comment il s'appelle."
+    },
+    {
+     "texte": "Tu connais maintenant son nom. Et tu te dis : « Je n'ai presque rien à lui donner. »"
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -132,6 +144,9 @@
     },
     {
      "texte": "Tu ne nourriras pas ta ville. Tu peux nourrir une famille ce soir. Donne à Jésus ce qui tient dans ton panier, et laisse-lui le calcul."
+    },
+    {
+     "texte": "Peu de pain, dans les mains de Jésus. Peu d'argent, sous son regard."
     }
    ],
    "image": "/assets/scenes-bibliques/multiplication-des-pains.webp"
@@ -157,6 +172,9 @@
     },
     {
      "texte": "Mais écoute bien ceci. Jésus a admiré cette femme, il ne l'a pas fait payer. Personne n'a le droit de prendre ces versets pour arracher le dernier argent d'un pauvre. Un don se fait librement. Si tu n'as pas d'argent, tu as peut-être une heure, une oreille, un bol de plus sur la table."
+    },
+    {
+     "texte": "Donner deux pièces coûte. D'autres ont donné bien davantage."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -179,6 +197,9 @@
     },
     {
      "texte": "Aujourd'hui, si une maladie est contagieuse, écoute les soignants, protège-toi et ne prends pas de risque inutile. Tu peux rester présent autrement. Un appel chaque soir, un repas déposé devant la porte, des médicaments achetés. La pire douleur du malade est souvent de croire qu'on l'a oublié."
+    },
+    {
+     "texte": "Rester présent, chacun autrement. Un homme de la Bible savait très bien le faire."
     }
    ],
    "image": "/assets/famille-quotidien/medecin-et-patiente.webp"
@@ -201,6 +222,9 @@
     },
     {
      "texte": "Pour celui qui ne sait pas lire, tu peux être l'œil qui lit la lettre de l'école. Pour la grand-mère du deuxième étage, sois le pied qui descend à la pharmacie. Qu'est-ce qui manque à cette personne, et que toi, tu as ?"
+    },
+    {
+     "texte": "Il manque parfois à quelqu'un plus qu'un œil ou un pied. Il lui manque une voix."
     }
    ],
    "image": "/assets/scenes-bibliques/guerison-aveugle.webp"
@@ -226,6 +250,9 @@
     },
     {
      "texte": "Mets-toi à côté du plus faible, pas à sa place. Demande-lui ce qu'il veut, et avance avec lui."
+    },
+    {
+     "texte": "Avancer avec lui, et non à sa place. Cela demande de réfléchir un peu."
     }
    ],
    "image": "/assets/evangelisation/dialogue-entre-femmes.webp"
@@ -251,6 +278,9 @@
     },
     {
      "texte": "Et si tu n'as pas les moyens, dis-le avec douceur. Un non honnête respecte plus qu'une promesse oubliée."
+    },
+    {
+     "texte": "Dire non avec respect, donner avec respect. Et que fait-on du téléphone, à ce moment-là ?"
     }
    ],
    "image": "/assets/lieux-bibliques/marche-de-village.webp"
@@ -273,6 +303,9 @@
     },
     {
      "texte": "Avant de publier, demande-toi : « Est-ce que je voudrais être sur cette photo, si c'était moi qui recevais ? » Ne raconte pas dans l'église à qui tu as donné. Et si la personne ne te remercie pas, ce n'est pas grave. Ton Père était là, et il a vu."
+    },
+    {
+     "texte": "Il a vu, et il s'en souvient. L'histoire de l'auberge nous le dit aussi."
     }
    ],
    "image": "/assets/vie-chretienne/entraide-don.webp"
@@ -298,6 +331,15 @@
     },
     {
      "texte": "Nous ne sommes pas sauvés par nos bonnes actions. C'est Jésus qui nous a ramassés le premier sur le bord de la route. Il a tout payé. Ceux qu'il a relevés apprennent à s'arrêter."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'amour commence quand on ralentit. Demande de quoi l'autre a besoin, et donne ce que tu as, même si c'est peu. Aide à se remettre debout, et garde le secret. Et prête ta voix à celui que l'on n'écoute pas."
+    },
+    {
+     "sous_titre": "Sur ta route"
     },
     {
      "texte": "Il y a quelqu'un sur ta route cette semaine. Tu l'as déjà vu. Approche-toi."
