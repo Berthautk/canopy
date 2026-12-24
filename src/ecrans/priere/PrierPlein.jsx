@@ -2,7 +2,7 @@ import { suggerer } from '../../donnees/suggestions.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { faitsJour, cocherPas, pasDuJour } from '../../donnees/journee.js';
 import { ficheDuJour } from '../../donnees/priereDuJour.js';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, NomLogo } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { lireReference } from '../../bible/references.js';
@@ -182,7 +182,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
     <div class="prier-plein ps" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
       <header class="ps-tete">
         <button class="ps-btn" onClick={fermer} aria-label="Fermer"><Icone nom="retour" taille={24} /></button>
-        <span class="ps-logo"><b>YESHAYA</b><small>L'ÉTERNEL EST SALUT</small></span>
+        <span class="ps-logo"><b><NomLogo /></b><small>L'ÉTERNEL EST SALUT</small></span>
         <button class={'ps-btn' + (voixOn ? ' ps-btn--on' : '')} onClick={basculerVoix} aria-pressed={voixOn} aria-label={voixOn ? 'Couper la voix' : 'Écouter la voix'}><Icone nom="son" taille={22} /></button>
         {partage ? <button class="ps-btn" onClick={() => partager(partage)} aria-label="Partager"><Icone nom="partager" taille={22} /></button> : <span class="ps-btn" />}
       </header>
@@ -281,7 +281,7 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, p
     <div class="prier-plein ps ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
       <header class="ps-tete">
         <button class="ps-btn" onClick={fermer} aria-label="Fermer"><Icone nom="retour" taille={24} /></button>
-        <span class="ps-logo"><b>YESHAYA</b><small>L'ÉTERNEL EST SALUT</small></span>
+        <span class="ps-logo"><b><NomLogo /></b><small>L'ÉTERNEL EST SALUT</small></span>
         {partage ? <button class="ps-btn" onClick={() => partager(partage)} aria-label="Partager"><Icone nom="partager" taille={22} /></button> : <span class="ps-btn" />}
       </header>
       <div class="ps-defile">

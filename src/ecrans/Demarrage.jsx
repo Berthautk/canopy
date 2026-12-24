@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { Embleme } from '../composants/Icone.jsx';
+import { Embleme, NomLogo } from '../composants/Icone.jsx';
 import { TextePolitique } from './Confidentialite.jsx';
 
 const PROMESSES = [
@@ -20,7 +20,7 @@ export function Demarrage({ premierLancement, surCommencer, miseAJour }) {
       <div class="demarrage__voile" />
       <div class="demarrage__logo">
         <Embleme class="demarrage__embleme" />
-        <h1 class="demarrage__nom">YESHAYA</h1>
+        <h1 class="demarrage__nom"><NomLogo /></h1>
         <p class="demarrage__slogan">« L'Éternel est salut »</p>
       </div>
       {premierLancement && etape === 'vision' ? (

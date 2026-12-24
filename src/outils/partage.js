@@ -1,3 +1,4 @@
+import { Y_LOGO } from '../donnees/logo.js';
 // Partage : Web Share API, sinon WhatsApp (wa.me), sinon copie.
 export function lienApp(chemin) { return `${location.origin}/#/${chemin}`; }
 
@@ -34,6 +35,7 @@ export async function imageVerset({ texte, reference, fond = '/assets/paysages/l
   const h = taille * 1.35, y0 = T / 2 - (lignes.length * h) / 2 + taille / 2 - 40;
   lignes.forEach((t, i) => x.fillText(t, T / 2, y0 + i * h));
   x.font = `bold 44px sans-serif`; x.fillStyle = '#E0B324'; x.fillText(reference + ' (LSG)', T / 2, y0 + lignes.length * h + 40);
+  if (y0 - taille > 150) { x.save(); x.translate(T / 2, 92); x.scale(.13, .13); x.fillStyle = '#D9B160'; x.fill(new Path2D(Y_LOGO)); x.restore(); }   // le logo, en haut, sauf si le verset est trop long
   x.font = '30px sans-serif'; x.fillStyle = 'rgba(255,255,255,.8)'; x.fillText('Yeshaya · L\'Éternel est salut', T / 2, T - 60);
   return new Promise((ok) => c.toBlob(ok, 'image/png'));
 }

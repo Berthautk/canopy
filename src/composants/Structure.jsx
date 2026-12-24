@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
-import { Icone, Embleme } from './Icone.jsx';
+import { Icone, Embleme, NomLogo } from './Icone.jsx';
 import { aller, retour, revenir, provenance, route } from '../outils/routeur.js';
 import { Avatar } from './Avatar.jsx';
 import { profil } from '../donnees/profil.js';
@@ -69,7 +69,7 @@ export function Logo() {
     <div class="logo">
       <Embleme class="logo__embleme" />
       <div>
-        <div class="logo__nom">YESHAYA</div>
+        <div class="logo__nom"><NomLogo /></div>
         <div class="logo__slogan">L'ÉTERNEL EST SALUT</div>
       </div>
     </div>

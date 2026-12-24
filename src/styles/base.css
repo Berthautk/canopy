@@ -22,9 +22,12 @@ a { color: inherit; text-decoration: none; }
 .entete__btn { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: #fff; }
 .entete__btn:active { background: rgba(255,255,255,.12); }
 .logo { display: flex; align-items: center; justify-content: center; gap: 8px; }
-.logo__embleme { width: 34px; height: 34px; flex: none; }
-.logo__nom { font-family: var(--police-titre); font-weight: 700; font-size: 22px; letter-spacing: .08em; line-height: 1; }
-.logo__slogan { font-size: 9.5px; letter-spacing: .14em; color: var(--or); font-weight: 500; margin-top: 3px; white-space: nowrap; }
+.logo__embleme { width: 40px; height: 40px; flex: none; color: #D9B160; }
+.nom-logo { display: block; height: .74em; width: auto; max-width: 100%; }
+.logo-clair { color: #B0822F; }
+[data-theme='sombre'] .logo-clair { color: #D9B160; }
+.logo__nom { font-size: 22px; line-height: 1; }
+.logo__slogan { font-size: 9.5px; letter-spacing: .14em; color: var(--or); font-weight: 500; margin-top: 5px; white-space: nowrap; }
 .sous-titre { display: flex; align-items: center; gap: 6px; height: 46px; padding: 0 8px; background: var(--bleu-nuit-2);
   border-top: 1px solid rgba(255,255,255,.08); }
 .sous-titre h1 { color: #fff; font-size: 17px; font-weight: 600; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

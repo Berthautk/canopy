@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, NomLogo } from '../../composants/Icone.jsx';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
@@ -24,7 +24,7 @@ export function OrizonAccueil() {
   return (
     <div class="page">
       <div class="orizon-hero">
-        <p class="orizon-hero__marque">YESHAYA</p>
+        <p class="orizon-hero__marque"><NomLogo /></p>
         <h2>90 jours pour se libérer de la masturbation et de la pornographie</h2>
         <p class="orizon-hero__verset">« C'est pour la liberté que Christ nous a affranchis. » (Galates 5:1)</p>
       </div>

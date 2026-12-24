@@ -1,6 +1,6 @@
 import { jourTexte } from '../../outils/jour.js';
 import { illustrations } from '../../donnees/illustrations.js';
-import { Icone, Embleme } from '../../composants/Icone.jsx';
+import { Icone, Embleme, NomLogo } from '../../composants/Icone.jsx';
 import { retour } from '../../outils/routeur.js';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
@@ -80,7 +80,7 @@ export function EnteteEns({ partage, menu }) {
   return (
     <header class="en-tete" ref={ref}>
       <button class="ps-btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={26} /></button>
-      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme class="en-tete__embleme" /><span><b>YESHAYA</b><small>L'ÉTERNEL EST SALUT</small></span></a>
+      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme class="en-tete__embleme" /><span><b><NomLogo /></b><small>L'ÉTERNEL EST SALUT</small></span></a>
       {partage ? <button class="ps-btn" onClick={partage} aria-label="Partager cet enseignement"><Icone nom="partager" taille={24} /></button> : <span class="ps-btn" />}
       {menu?.length ? <button class="ps-btn" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert} aria-label="Plus d'options"><Icone nom="points" taille={24} /></button> : <span class="ps-btn" />}
       {ouvert && <>
@@ -198,7 +198,7 @@ export function EnseignementEcrit({ id, ecouter }) {
       </div>
       {(e.auteur || pl) && (
         <div class="en-auteur">
-          <span class="en-auteur__rond">{(e.auteur || 'Y').replace(/^Pasteur\s+/, '').charAt(0)}</span>
+          <span class="en-auteur__rond">{!e.auteur || e.auteur === 'Yeshaya' ? <Embleme class="en-auteur__logo" /> : e.auteur.replace(/^Pasteur\s+/, '').charAt(0)}</span>
           <span class="ligne__corps"><b>{e.auteur || 'Yeshaya'}</b>
             <small>{pl ? `Série : ${pl.nom} (${pl.num}/${pl.total})` : !e.autorisation ? 'Enseignement libre' : e.autorisation === 'domaine_public' ? "Domaine public · traduit de l'anglais" : ''}{e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : ''}</small></span>
           {pl && <button class={'en-suivi' + (estSuivie ? ' en-suivi--on' : '')} onClick={() => setSuivi(basculerSerie(pl.niv))} aria-pressed={!!estSuivie}

@@ -1,4 +1,4 @@
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Embleme } from '../../composants/Icone.jsx';
 import { ChampHeure } from '../../composants/ChampHeure.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
@@ -186,7 +186,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
         </div>
       </div>
       <div class="en-auteur">
-        <span class="en-auteur__rond">Y</span>
+        <span class="en-auteur__rond"><Embleme class="en-auteur__logo" /></span>
         <span class="ligne__corps"><b>{j.auteur || 'Yeshaya'}</b>
           <small>{place ? `Série : ${place.niveau.nom} (${place.suite[place.i].num}/${place.suite.length})` : nomParcours}</small></span>
         {pl && <button class={'en-suivi' + (estSuivie ? ' en-suivi--on' : '')} onClick={() => setSuivi(basculerSerie(pl.niv))} aria-pressed={!!estSuivie}
@@ -272,6 +272,7 @@ function Recompense({ fini, total }) {
       </section>
       {fini && voir && (
         <section class="certificat" id="certificat">
+          <Embleme class="certificat__embleme" />
           <p class="certificat__haut">Yeshaya · L'Éternel est salut</p>
           <h2>Certificat de croissance spirituelle</h2>
           <p>Ce certificat est remis à</p>

@@ -1,5 +1,6 @@
 // Icônes SVG au trait (24×24), dessinées pour Yeshaya et inspirées du style de Lucide (licence ISC).
 // Elles prennent la couleur du texte (currentColor) : elles s'adaptent donc au mode sombre.
+import { Y_LOGO, NOM_LOGO, NOM_LARGEUR } from '../donnees/logo.js';
 import { FINES } from './iconesFines.js';
 const P = {
   points: <><circle cx="12" cy="5" r="1.7" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none" /><circle cx="12" cy="19" r="1.7" fill="currentColor" stroke="none" /></>,
@@ -90,19 +91,11 @@ export const Vignette = ({ image }) => image?.startsWith('f-')
   ? <i class="vig" aria-hidden="true"><Icone nom={image} taille={27} /></i>
   : <img src={image} alt="" loading="lazy" />;
 
-// Emblème du logo (croix, soleil levant, chemin, Bible ouverte), redessiné en SVG pour rester net à toute taille.
+// Emblème du logo : le Y doré et sa croix. Doré clair sur fond sombre ; ajouter la classe « logo-clair » sur fond clair.
 export function Embleme(props) {
-  return (
-    <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
-      <g stroke="#C9A85B" stroke-width="1.6" stroke-linecap="round">
-        <path d="M10 22 6 19M38 22l4-3M14 16l-3-4M34 16l3-4M19 13l-1-4M29 13l1-4" />
-      </g>
-      <path d="M13 26a11 11 0 0 1 22 0z" fill="#C9A85B" opacity=".9" />
-      <rect x="22.2" y="4" width="3.6" height="22" rx=".8" fill="#E7C979" />
-      <rect x="17" y="9.5" width="14" height="3.4" rx=".8" fill="#E7C979" />
-      <path d="M6 31c6-2 13-1.5 18 2 5-3.5 12-4 18-2v7c-6-2-13-1.5-18 2-5-3.5-12-4-18-2z" fill="#fff" />
-      <path d="M24 33v7" stroke="#C9A85B" stroke-width="1.2" />
-      <path d="M8.5 33.8c5-1.2 10-.6 13.5 1.4M26 35.2c3.5-2 8.5-2.6 13.5-1.4" stroke="#C9A85B" stroke-width=".9" fill="none" />
-    </svg>
-  );
+  return <svg viewBox="-400 -400 800 800" aria-hidden="true" {...props}><path d={Y_LOGO} fill="currentColor" /></svg>;
+}
+// Le nom YESHAYA du logo. Sa hauteur suit la taille du texte autour.
+export function NomLogo(props) {
+  return <svg viewBox={`-2 -1 ${NOM_LARGEUR + 4} 104`} role="img" aria-label="Yeshaya" {...props} class={'nom-logo ' + (props.class || '')}><path d={NOM_LOGO} fill="currentColor" /></svg>;
 }
