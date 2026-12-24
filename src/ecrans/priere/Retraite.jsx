@@ -62,7 +62,7 @@ export function Retraite() {
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Comprendre</h2>
-        <Ligne lien={'grandir/enseignement/' + R.enseignement} image="f-enseignements" titre="S'isoler avec Dieu" texte="L'enseignement complet · 36 min · avec quiz" />
+        <Ligne lien={'grandir/enseignement/' + R.enseignement} image="f-enseignements" titre="Un murmure après le feu" texte="L'enseignement complet · 26 min · avec quiz" />
         <Ligne lien="priere/retraite/exemples" image="f-exemples" titre="Ils se sont retirés" texte="Jésus, Moïse, Élie, Paul" />
         <Ligne lien="priere/retraite/pieges" image="f-pieges" titre="Les pièges et les fruits" texte="Ce qui abîme une retraite, ce qu'elle produit" />
         <Ligne lien="grandir/enseignement/classique-murray-3-seul-avec-dieu" image="f-lecon" titre="Rencontre ton Père dans le secret" texte="Une leçon d'Andrew Murray · 15 min" />

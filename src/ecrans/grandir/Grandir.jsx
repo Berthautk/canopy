@@ -14,6 +14,7 @@ import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
 import { aller, route } from '../../outils/routeur.js';
+import { sujetDe } from '../../donnees/sujetDe.js';
 
 function Enseignement({ e, n }) {
   const piste = AUDIOS[e.id], lu = useSignal(lectures).lus.includes(e.id);
@@ -119,7 +120,7 @@ const THEMES_ENS = [
   ['foi', 'etoile', 'Foi, espérance et caractère', '/assets/symboles/jeune-pousse.webp', /\bfoi\b|esper|caract|sanctif|saintet|purete|humil|patience|pardon|colere|fruit/, 'Foi et caractère'],
   ['eglise', 'groupe', 'Église, service et évangélisation', '/assets/photos/plus-famille-eglise.webp', /\beglises?\b|\bservi(r|ce|teur)|evangel|mission|temoign|annoncer/, 'Église et service'],
 ];
-const dansTheme = (e, re) => re.test(simple(e.titre + ' ' + e.resume + ' ' + e.theme));
+const dansTheme = (e, re) => re.test(simple(e.titre + ' ' + sujetDe(e.id) + ' ' + e.resume + ' ' + e.theme));
 
 // Le vrai nom de chaque niveau : il dit de quoi il parle. « Maturité 1 » reste écrit dans la page du niveau.
 const NOMS_NIVEAUX = { fondations: 'Les fondations', 'maturite-1': 'Marcher avec Dieu', 'maturite-2': 'Le caractère de Christ', 'maturite-3': 'La sainteté', 'maturite-4': "L'enseignement des apôtres", 'maturite-5': "Comprendre l'islam" };
@@ -211,8 +212,8 @@ export function Enseignements() {
   const [q, setQ] = useState(() => route.valeur.params.q || '');
   const theme = THEMES_ENS.find((t) => t[0] === route.valeur.params.theme);
   const mot = simple(q.trim());
-  const trouves = theme && mot.length < 2 ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
-    .sort((a, b) => simple(b.titre).includes(mot) - simple(a.titre).includes(mot)) : null;
+  const trouves = theme && mot.length < 2 ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + sujetDe(e.id) + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
+    .sort((a, b) => simple(b.titre + ' ' + sujetDe(b.id)).includes(mot) - simple(a.titre + ' ' + sujetDe(a.id)).includes(mot)) : null;
   return (
     <div class="page mq">
       <section class="mq-prierehero ba-hero eg-hero">

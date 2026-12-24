@@ -1,426 +1,406 @@
 {
  "id": "enseignement-nuit-de-priere",
- "titre": "La nuit de prière : veiller avec Dieu",
+ "titre": "La nuit où Jésus ne dormit pas",
  "serie": "Veiller et combattre",
  "theme": "Vie de prière",
  "auteur": "Yeshaya",
- "resume": "Pourquoi et comment passer une nuit en prière. Le modèle de Jésus, de Jacob, de Paul et Silas, les différentes formes de veilles (personnelle, conjugale, en groupe, avec jeûne), un programme concret de 22 h à 5 h, et des conseils pratiques pour tenir sans orgueil ni épuisement.",
- "decision": "Je prévois une nuit de prière, seul ou avec d'autres, pour veiller avec Dieu.",
+ "resume": "Demain, il choisira douze hommes. Cette nuit, il parle d'eux à son Père. Comment veiller avec Dieu, seul, à deux ou à plusieurs, avec un programme heure par heure.",
+ "decision": "Je choisis une soirée, un lieu sûr et trois noms. Je passe trois heures avec Dieu, et je dors le lendemain.",
  "image": "/assets/priere/priere-avec-larmes.webp",
  "verset_de_base": "Lc 6:12",
- "lecture_minutes": 30,
+ "lecture_minutes": 27,
  "objectifs": [
-  "Comprendre ce qu'est une veille de prière et en quoi elle diffère d'un exploit d'endurance.",
-  "Découvrir les exemples bibliques de prière nocturne.",
-  "Connaître les différentes formes de nuit de prière.",
-  "Disposer d'un programme pratique et de conseils pour vivre une nuit de prière avec fruit."
+  "Découvrir les nuits de prière de la Bible.",
+  "Choisir une forme : seul, à deux ou à plusieurs.",
+  "Suivre un programme simple, heure par heure.",
+  "Éviter la fierté et l'épuisement."
  ],
- "introduction": "Il y a une chose que l'on dit rarement de Jésus : il a passé des nuits entières à prier. Les Évangiles le disent simplement. Avant de choisir ses douze apôtres, Jésus s'en alla sur la montagne pour prier, et il passa toute la nuit à prier Dieu. Ce n'est pas une exception rare : c'est un modèle. Le Fils de Dieu, qui avait pourtant une relation parfaite avec le Père, a ressenti le besoin de longues heures de prière dans le silence de la nuit.\n\nLa nuit a quelque chose de particulier. Le bruit des villes s'éteint. Les appels, les occupations, les visiteurs, tout se calme. Pour beaucoup de personnes, la nuit est le seul moment où l'on peut être vraiment seul avec Dieu. Dans la Bible, plusieurs grands moments de rencontre avec Dieu ont eu lieu la nuit : Jacob qui lutte avec l'ange, Samuel qui entend la voix de Dieu, Paul et Silas qui chantent dans la prison.\n\nDans cet enseignement, nous allons regarder ce que la Bible dit de la prière de nuit. Nous verrons comment la vivre, seul ou à plusieurs, avec un programme concret. Mais avant d'aller plus loin, une précision importante : une nuit de prière n'est pas une performance. Dieu ne nous aime pas davantage parce que nous ne dormons pas. Ce qui compte, c'est la rencontre avec lui. Si une nuit de prière devient un moyen de se sentir plus spirituel que les autres, elle perd son sens.",
+ "introduction": "Demain, Jésus doit choisir douze hommes. Ils marcheront avec lui. Ils porteront son nom au monde. L'un d'eux le vendra.\n\nLe soir tombe. Les gens rentrent. Jésus prend le sentier qui monte.\n\n« Jésus se rendit sur la montagne pour prier, et il passa toute la nuit à prier Dieu » (Luc 6:12).\n\nToute la nuit. En bas, les lampes s'éteignent une à une. Les disciples dorment. Là-haut, un homme parle avec son Père. Nous ne savons pas ce qu'il a dit. Aucun disciple ne l'a noté. Nous savons seulement que, le matin, il est descendu, et qu'il a appelé douze noms.\n\nAs-tu déjà passé une partie de la nuit avec Dieu, sans que l'insomnie t'y oblige ?\n\nUne nuit de prière n'est pas un exploit. Dieu ne t'aime pas davantage quand tu as des cernes. C'est du temps donné, à l'heure où personne ne t'appelle. Voyons comment la vivre, seul, en couple ou à plusieurs, et comment ne pas s'y faire du mal.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Qu'est-ce qu'une nuit de prière ?",
+   "titre": "Quand la ville s'éteint",
    "references": [
-    "Lc 6:12",
-    "Ps 119:147-148",
-    "1 Th 5:17",
-    "Ps 134:1"
+    "Psaumes 119:147-148",
+    "Psaumes 121:3-4"
    ],
    "blocs": [
     {
-     "sous_titre": "Une rencontre prolongée"
+     "sous_titre": "Un rendez-vous, et non une garde à vue"
     },
     {
-     "texte": "Une nuit de prière, ou veille, est un temps prolongé consacré à la prière pendant les heures de la nuit, quand le monde dort et que le silence aide à écouter Dieu. Ce n'est pas d'abord un effort d'endurance. C'est une rencontre prolongée avec Dieu, comme une longue conversation avec un ami que l'on aime, où le temps passe sans qu'on le voie."
+     "texte": "Pense à deux amis qui ne se sont pas vus depuis longtemps. On dit : « Je reste cinq minutes. » Et l'on se retrouve à deux heures du matin, devant un thé froid. Personne n'a compté. Une nuit de prière est faite de ce temps-là."
     },
     {
-     "sous_titre": "Veiller, un vieux mot"
-    },
-    {
-     "texte": "Le psalmiste écrit : je devance l'aurore et je crie ; j'espère en tes paroles. Mes yeux devancent les veilles de la nuit, pour méditer ta parole."
+     "texte": "On l'appelle aussi une veille. Autrefois, la nuit était partagée en plusieurs gardes, que l'on appelait des veilles. Pendant que la ville dormait, quelqu'un restait debout sur le mur."
     },
     {
      "verset": "Ps 119:147-148"
     },
     {
-     "texte": "Dans l'antiquité, la nuit était divisée en « veilles », des périodes de garde. Veiller, c'était rester éveillé pour garder. Les gardiens des remparts veillaient la nuit pour protéger la ville. Spirituellement, veiller, c'est se tenir devant Dieu comme un garde, pour sa vie, sa famille, son église."
+     "texte": "Celui qui écrit cela se lève avant le soleil. Il n'est pas forcé. Il a hâte."
     },
     {
-     "sous_titre": "Les serviteurs de la nuit"
+     "sous_titre": "Un petit chant pour les gens de nuit"
     },
     {
-     "texte": "Le Psaume 134 est un petit chant adressé à ceux qui se tiennent la nuit dans la maison de l'Éternel : voici, bénissez l'Éternel, vous tous, serviteurs de l'Éternel, qui vous tenez dans la maison de l'Éternel pendant les nuits !"
+     "texte": "Il existe dans la Bible un psaume de trois versets seulement. Il est pour ceux qui travaillent pendant que les autres dorment. « Vous tous, serviteurs de l'Éternel, qui vous tenez dans la maison de l'Éternel pendant les nuits ! » (Psaume 134:1)"
     },
     {
-     "verset": "Ps 134:1"
+     "texte": "Si tu es gardien, infirmier, boulanger ou jeune parent, tu veilles déjà. Tu n'as pas besoin d'une nuit de plus. Offre à Dieu celle que tu vis, avec le biberon dans une main."
     },
     {
-     "texte": "Dans le temple, des lévites se relayaient pour veiller et louer pendant la nuit. La veille nocturne était donc une réalité dans la vie du peuple de Dieu."
+     "sous_titre": "Pourquoi la nuit ?"
     },
     {
-     "sous_titre": "Prier sans cesse"
+     "texte": "Le jour, nous sommes quelqu'un : un patron, une mère, un élève, un voisin. On nous regarde, et nous jouons un peu notre rôle. La nuit, le rôle est accroché derrière la porte avec la veste."
     },
     {
-     "texte": "Paul demande : priez sans cesse. Cela ne veut pas dire que nous devons prier toutes les heures de la journée sans rien faire d'autre. Cela veut dire que la prière doit être comme une respiration continue, avec des moments plus longs et plus intenses. La nuit de prière est l'un de ces moments forts, comme un grand repas dans la semaine, qui n'empêche pas les petits repas quotidiens."
+     "texte": "Nicodème, un homme important, est venu voir Jésus « de nuit » (Jean 3:2). Il avait peut-être peur. Jésus ne lui a pas dit de revenir à une heure plus courageuse. Il lui a donné l'une des plus belles paroles de la Bible. Viens la nuit, si tu n'oses pas le jour."
     },
     {
-     "verset": "1 Th 5:17"
+     "sous_titre": "Celui qui ne dort jamais"
+    },
+    {
+     "verset": "Ps 121:3-4"
+    },
+    {
+     "texte": "C'est la première chose à savoir. Le monde ne tient pas parce que tu restes éveillé. Quand tu veilles, tu rejoins quelqu'un qui veillait déjà. Et quand tu vas te coucher, il continue."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/lampe-de-bureau.webp"
   },
   {
    "numero": "2",
-   "titre": "Le modèle biblique des veilles",
+   "titre": "Quatre nuits de la Bible",
    "references": [
-    "Lc 6:12-13",
-    "Gn 32:24-30",
-    "Ac 16:25-26",
-    "És 62:6-7",
-    "Mt 14:23-25",
-    "Mc 1:35"
+    "Actes 16:25",
+    "Matthieu 26:38"
    ],
    "blocs": [
     {
-     "sous_titre": "Jésus, avant les grands choix"
+     "sous_titre": "Une nuit sur l'eau"
     },
     {
-     "texte": "Avant de choisir ses douze apôtres, Jésus a prié toute la nuit. Le matin, il a appelé ses disciples et il a choisi douze. Il savait que ce choix était capital : ces hommes allaient porter l'Évangile au monde. Il n'a pas décidé à la hâte. Il a passé la nuit avec son Père."
+     "texte": "Jésus a nourri plus de cinq mille personnes. On veut le faire roi. Il renvoie tout le monde, et il monte prier, seul (Matthieu 14:23)."
     },
     {
-     "verset": "Lc 6:12-13"
+     "texte": "En bas, ses amis rament contre le vent. Vers la fin de la nuit, il vient à eux, en marchant sur la mer. Il arrivait de sa prière. Celui qui a passé du temps avec le Père peut marcher vers les autres au milieu de leur tempête."
     },
     {
-     "texte": "Les grandes décisions de la vie méritent du temps avec Dieu : le mariage, le choix d'un travail, un déménagement, un engagement important. Une nuit de prière peut être une manière de se mettre devant Dieu avant de décider."
+     "sous_titre": "Une nuit en prison"
     },
     {
-     "texte": "Après avoir nourri cinq mille hommes, Jésus a renvoyé la foule, puis il est monté sur la montagne pour prier à l'écart. Le soir venu, il était là seul. Et à la quatrième veille de la nuit, il est allé vers ses disciples en marchant sur la mer. Au moment où ses disciples avaient le plus besoin de lui, au cœur de la tempête, il venait d'une nuit de prière."
+     "texte": "Paul et Silas ont le dos ouvert par les coups. Leurs pieds sont pris dans du bois."
     },
     {
-     "verset": "Mt 14:23-25"
+     "verset": "Ac 16:25"
     },
     {
-     "texte": "Même après des journées très chargées, il se levait de bon matin, quand il faisait encore très sombre, et il sortait pour aller dans un lieu désert, où il priait."
+     "texte": "« Les prisonniers les entendaient. » Ce soir-là, ils n'avaient pas choisi leur veille. Ils en ont fait un culte. Certains disent que minuit est une heure magique, où le ciel serait plus ouvert. La Bible ne dit pas cela. Il est ouvert à minuit, à dix heures, et à la pause de midi."
     },
     {
-     "verset": "Mc 1:35"
+     "sous_titre": "Une nuit qui boite"
     },
     {
-     "sous_titre": "Jacob qui lutte jusqu'à l'aube"
+     "texte": "Au bord d'un torrent, un inconnu lutte avec Jacob jusqu'à l'aube. Jacob s'accroche : « Je ne te laisserai point aller, que tu ne m'aies béni » (Genèse 32:26). Il repart avec un nom nouveau, et une hanche abîmée. Une vraie rencontre avec Dieu ne nous rend pas toujours plus fiers. Parfois, elle nous fait marcher plus lentement."
     },
     {
-     "texte": "Jacob revenait vers son frère Ésaü, qu'il avait trompé vingt ans plus tôt. Il avait peur : Ésaü venait avec quatre cents hommes. Resté seul, la nuit, au bord d'un torrent, un homme lutta avec lui jusqu'au lever de l'aurore. Quand l'homme vit qu'il ne pouvait pas le vaincre, il toucha l'emboîture de sa hanche. Et il dit : laisse-moi aller, car l'aurore se lève. Jacob répondit : je ne te laisserai point aller, que tu ne m'aies béni."
+     "sous_titre": "La nuit où une voix appela un enfant"
     },
     {
-     "verset": "Gn 32:24-30"
+     "texte": "Le petit Samuel dort dans la maison de Dieu. Quelqu'un l'appelle par son nom. Il court vers le vieil Éli : « Me voici ! » Ce n'est pas moi, dit Éli, retourne te coucher. Trois fois. Puis le vieil homme comprend, et il lui apprend la réponse : « Parle, Éternel, car ton serviteur écoute » (1 Samuel 3:9)."
     },
     {
-     "texte": "Cette nuit a changé sa vie. Il a reçu un nouveau nom : Israël, qui veut dire « il lutte avec Dieu ». Il a aussi gardé une boiterie. Une vraie rencontre avec Dieu laisse des traces. Elle nous brise parfois, mais elle nous bénit."
+     "texte": "L'enfant n'avait rien organisé. Il dormait. Dieu sait aussi réveiller quelqu'un. Et il a fallu un ancien pour aider le petit à reconnaître cette voix. Garde cela en tête : même après la plus belle des nuits, parle à quelqu'un de plus mûr que toi."
     },
     {
-     "texte": "La nuit de prière est souvent une lutte, non contre Dieu, mais avec Dieu : avec nos peurs, nos questions, nos résistances, nos désirs. Elle ne nous épargne pas la difficulté, mais elle nous conduit à la bénédiction."
+     "sous_titre": "La nuit où ils dormirent"
     },
     {
-     "sous_titre": "Paul et Silas à minuit"
+     "texte": "Dans un jardin, Jésus est triste à mourir. Il demande une seule chose à ses trois amis :"
     },
     {
-     "texte": "À Philippes, Paul et Silas avaient été battus et jetés dans la prison intérieure, les pieds dans des ceps. Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu, et les prisonniers les entendaient. Tout à coup, il se fit un grand tremblement de terre, en sorte que les fondements de la prison furent ébranlés ; au même instant, toutes les portes s'ouvrirent, et les liens de tous furent rompus."
+     "verset": "Mt 26:38"
     },
     {
-     "verset": "Ac 16:25-26"
+     "texte": "Il s'éloigne, il tombe à terre, il prie. Il revient : ils dorment. Une deuxième fois. Une troisième."
     },
     {
-     "texte": "Ils n'ont pas attendu d'être libérés pour louer Dieu. Ils ont chanté dans les chaînes. Et le geôlier s'est converti avec toute sa famille cette nuit-là."
-    },
-    {
-     "texte": "Certains disent que minuit est une « heure spéciale » où le ciel est plus ouvert. La Bible ne dit pas cela. Ce qu'elle montre, c'est que Dieu agit quand son peuple prie et loue, même à minuit. L'important n'est pas l'heure précise, mais la persévérance."
-    },
-    {
-     "sous_titre": "Des gardes sur les murs"
-    },
-    {
-     "texte": "Dieu dit par Ésaïe : sur tes murs, Jérusalem, j'ai placé des gardes ; ils ne se tairont ni jour ni nuit. Vous qui rappelez l'Éternel à son souvenir, ne vous donnez aucun repos."
-    },
-    {
-     "verset": "És 62:6-7"
-    },
-    {
-     "texte": "Les veilleurs de la ville ne dorment pas pendant que d'autres dorment. Ils tiennent le poste. Une veille spirituelle est une garde posée sur sa famille, son église, son quartier. Le rôle du veilleur n'est pas de dominer les autres, mais de servir et de protéger."
-    },
-    {
-     "texte": "On raconte l'histoire d'un petit village où, pendant plusieurs années, des jeunes sont partis à la ville et se sont perdus dans la drogue. Quatre mères chrétiennes ont décidé de se retrouver chaque vendredi soir, de 22 h à 2 h du matin, pour prier pour tous les jeunes du village, un par un, en disant leur nom. Elles n'avaient ni micro ni grande église, seulement une petite pièce, des bancs de bois, et une lampe à pétrole. Pendant cinq ans, elles ont tenu. Aujourd'hui, plusieurs de ces jeunes sont revenus, certains ont donné leur vie à Jésus. Dans le village, les gens disent : « Les mamans du vendredi ont changé quelque chose. »"
+     "texte": "Il ne leur dit pas : vous n'êtes plus mes disciples. Il dit : « l'esprit est bien disposé, mais la chair est faible » (Matthieu 26:41). Si tu t'endors sur ta Bible, souviens-toi de cette phrase. Il connaît notre corps. Et cette nuit-là, c'est lui qui a veillé pour nous."
     }
-   ]
+   ],
+   "image": "/assets/paysages/coucher-soleil-lac.webp"
   },
   {
    "numero": "3",
-   "titre": "Les différentes formes de nuit de prière",
+   "titre": "Seul, à deux, à plusieurs",
    "references": [
-    "Mt 18:19-20",
-    "Mt 17:21",
-    "1 Co 7:5",
-    "Ac 12:5"
+    "Matthieu 18:20"
    ],
    "blocs": [
     {
-     "sous_titre": "La nuit personnelle"
+     "sous_titre": "Seul"
     },
     {
-     "texte": "C'est la forme la plus simple : toi seul avec Dieu, de trois à huit heures. Elle convient pour les périodes de crise profonde, les grandes décisions, le besoin de renouvellement, ou un combat prolongé. Dans la solitude, tu peux pleurer, crier, écouter, sans être gêné par personne."
+     "texte": "C'est la forme la plus simple. Tu peux pleurer, te taire ou chanter faux, et personne n'est gêné. Elle convient avant un grand choix, ou quand un poids t'empêche de dormir. Pour une première fois, trois heures suffisent : de vingt-deux heures à une heure du matin."
     },
     {
-     "sous_titre": "La nuit conjugale"
+     "sous_titre": "À deux"
     },
     {
-     "texte": "Une nuit de prière entre mari et femme, une fois ou deux par mois, peut renforcer l'unité du foyer. Paul parle de se priver l'un de l'autre d'un commun accord pour un temps, afin de vaquer à la prière."
+     "texte": "Beaucoup de couples savent parler des factures, et n'ont jamais prié ensemble plus de deux minutes. Essayez une soirée. Commencez par une question : « Est-ce que je t'ai blessé ces derniers temps ? » Écoute, sans te défendre. Demandez pardon. Puis priez pour les enfants, l'argent, la santé, votre tendresse."
     },
     {
-     "verset": "1 Co 7:5"
+     "texte": "Paul parle d'un temps à part, « d'un commun accord » (1 Corinthiens 7:5). Un commun accord, cela veut dire que l'un ne traîne pas l'autre."
     },
     {
-     "texte": "Jésus a promis : si deux d'entre vous s'accordent sur la terre pour demander une chose quelconque, elle leur sera accordée par mon Père."
+     "sous_titre": "À plusieurs"
     },
     {
-     "verset": "Mt 18:19-20"
+     "verset": "Mt 18:20"
     },
     {
-     "texte": "Beaucoup de couples prient peu ensemble. Une nuit de prière conjugale peut être un moment de réconciliation, de pardon, de consécration du foyer à Dieu. Prêtez l'oreille l'un à l'autre. Priez pour vos enfants, vos finances, votre santé, votre vie sexuelle, votre service. Demandez pardon pour les blessures. Remettez à Dieu les décisions à prendre."
+     "texte": "Deux ou trois. Jésus a mis la barre très bas ! Cinq personnes qui se font confiance prient souvent mieux que cent qui se regardent."
     },
     {
-     "sous_titre": "La nuit en groupe"
+     "texte": "Quand Pierre était en prison, l'église priait pour lui dans une maison, en pleine nuit (Actes 12:12). C'est là qu'il est venu frapper."
     },
     {
-     "texte": "Une veille collective de cinq à vingt personnes, de 22 h à 4 ou 5 h du matin, est efficace pour prier pour des âmes perdues, une situation difficile dans un quartier ou un pays, ou la délivrance d'une région. Dans les Actes, quand Pierre était en prison, l'Église ne cessait d'adresser pour lui des prières à Dieu. Une nuit de prière commune a précédé sa libération."
+     "sous_titre": "Une demi-nuit compte"
     },
     {
-     "verset": "Ac 12:5"
+     "texte": "On peut couper la nuit autrement. Se coucher tôt, et se lever à quatre heures pour prier jusqu'au jour. Ou bien se retrouver de vingt heures à minuit, puis rentrer dormir. Un malade qui se réveille à trois heures peut transformer dix minutes de douleur en dix minutes de compagnie."
     },
     {
-     "sous_titre": "La nuit avec jeûne"
+     "texte": "Jésus a demandé « une heure » à ses amis (Matthieu 26:40). Il n'en a pas demandé huit. Commence par l'heure que tu peux donner entière."
     },
     {
-     "texte": "La combinaison la plus intense est celle de la prière et du jeûne. Jésus a dit au sujet d'une catégorie de démons difficile à chasser : cette sorte de démons ne sort que par la prière et par le jeûne."
+     "sous_titre": "Avec ou sans jeûne"
     },
     {
-     "verset": "Mt 17:21"
-    },
-    {
-     "texte": "Le jeûne consiste à s'abstenir de nourriture, ou de certains aliments, pour se concentrer sur Dieu. Pour une nuit de prière avec jeûne, on peut s'abstenir de repas le soir avant la veille et jusqu'à midi le lendemain. Mais le jeûne n'est pas pour tout le monde : les personnes malades, les femmes enceintes ou allaitantes, les diabétiques et les enfants ne doivent pas jeûner sans avis médical. Dieu regarde le cœur, pas la souffrance du corps."
+     "texte": "On peut laisser le repas du soir, et reprendre doucement le matin. Mais une nuit blanche et un ventre vide, ensemble, c'est beaucoup. Bois de l'eau. N'ajoute pas de jeûne si tu es malade, enceinte, si tu allaites ou si tu prends un traitement. Si tu souffres d'épilepsie, ou d'une maladie que le manque de sommeil aggrave, ne passe pas de nuit blanche. Prie le soir ou le matin. Les enfants, eux, vont au lit."
     }
-   ]
+   ],
+   "image": "/assets/famille-quotidien/couple-en-priere.webp"
   },
   {
    "numero": "4",
-   "titre": "Programme d'une nuit de prière personnelle",
+   "titre": "De vingt-deux heures à l'aube",
    "references": [
-    "Ps 63:7",
-    "Ps 91:1",
-    "Ac 16:25-26",
-    "Hab 2:1",
-    "1 R 19:5",
-    "Ps 46",
-    "Ps 121"
+    "Psaumes 63:7-8",
+    "Habacuc 2:1"
    ],
    "blocs": [
     {
-     "texte": "Voici un exemple de programme de 22 h à 5 h. Ce n'est pas une règle, mais une aide. Adapte-le à tes forces et à ce que Dieu te met à cœur."
+     "sous_titre": "Avant"
     },
     {
-     "sous_titre": "22 h : préparation et louange (45 minutes)"
+     "texte": "Voici un exemple, et non une loi. Coupe-le en deux si tu débutes. Dors un peu dans l'après-midi. Choisis une nuit où tu ne travailles pas le lendemain. Prépare une Bible, un cahier, de l'eau, une couverture. Mets le téléphone en mode avion. Préviens la maison, et ne réveille pas les voisins."
     },
     {
-     "texte": "Commence par la louange. Chante doucement, ou lis des psaumes de louange. Lis le Psaume 91 à voix haute comme une déclaration de protection : celui qui demeure sous l'abri du Très-Haut repose à l'ombre du Tout-Puissant. Prends conscience que tu n'es pas seul : Dieu est là."
+     "sous_titre": "22 h : lever les yeux"
     },
     {
-     "verset": "Ps 91:1"
+     "texte": "Pendant quarante-cinq minutes, ne demande rien. Chante doucement. Lis à voix haute le Psaume 91, puis le Psaume 63 :"
     },
     {
-     "texte": "Le roi David écrit : quand je pense à toi sur mon lit, je médite sur toi pendant les veilles de la nuit."
+     "verset": "Ps 63:7-8"
     },
     {
-     "verset": "Ps 63:7"
+     "sous_titre": "22 h 45 : vider le sac"
     },
     {
-     "sous_titre": "22 h 45 : confession et purification (30 minutes)"
+     "texte": "Pendant une demi-heure, laisse Dieu te montrer ce qui ne va pas. Dis-le simplement. Pardonne à celui dont le nom te revient toujours. Reçois le pardon, et ne reviens pas dessus toute la nuit."
     },
     {
-     "texte": "Demande à l'Esprit de te montrer ce qui doit être confessé. Confesse les péchés qu'il te rappelle, pardonne à ceux qui t'ont blessé, reçois le pardon de Dieu. Tu prépares un vase propre. Beaucoup de prières n'avancent pas parce que le cœur est encombré de rancunes et de péchés non confessés."
+     "sous_titre": "23 h 15 : prier la Bible"
     },
     {
-     "sous_titre": "23 h 15 : la prière de la Parole (45 minutes)"
+     "texte": "Choisis cinq promesses. Lis-en une, et réponds à Dieu. Il dit : « Invoque-moi, et je te répondrai » (Jérémie 33:3). Tu réponds : « Seigneur, je t'appelle pour Marthe, qui n'a plus de travail. » On ne parle plus dans le vide. On continue une conversation que Dieu a commencée. Cela prend environ quarante-cinq minutes."
     },
     {
-     "texte": "Choisis dix à vingt versets de promesses, et transforme chacun en prière. Par exemple : « Seigneur, tu as dit en Jérémie 33:3 : Appelle-moi, et je te répondrai, et je t'annoncerai de grandes choses, des choses cachées que tu ne connais pas. Je viens à toi aujourd'hui. » Prier la Parole nourrit la foi, car on ne prie pas dans le vide, mais sur ce que Dieu a promis."
+     "sous_titre": "Minuit : tenir ferme"
     },
     {
-     "sous_titre": "Minuit : la prière de combat (1 heure)"
+     "texte": "Pendant une heure, prie pour ce qui est bloqué. Une dépendance. Une peur. Une famille qui se déchire. Appuie-toi sur le nom de Jésus. Lève-toi, marche dans la pièce. Tu peux parler avec force, sans crier. Dieu entend aussi les murmures, et le bébé d'à côté dort."
     },
     {
-     "texte": "C'est le moment de la prière plus ferme : renverser des forteresses, briser des liens, intercéder pour des situations bloquées. Prie à voix haute, avec autorité, en t'appuyant sur le nom de Jésus et sur la Parole. Rappelle-toi l'exemple de Paul et Silas à minuit. Mais souviens-toi aussi que ta force ne vient pas du volume de ta voix, mais de ta relation avec Dieu."
+     "sous_titre": "1 h : les autres"
     },
     {
-     "sous_titre": "1 h : intercession profonde (1 heure)"
+     "texte": "Pendant une heure, prends ta liste de noms. Un par un. Ta famille, tes collègues, un malade, ton pasteur, les dirigeants du pays. Demande une chose précise pour chacun."
     },
     {
-     "texte": "Prie pour ta famille, tes amis, tes collègues non convertis, les dirigeants de ton pays, les serviteurs de Dieu. Nomme chaque personne. Sois précis. Ne dis pas simplement « bénis-les », mais « Seigneur, touche le cœur de ma sœur Esther, rends-lui la paix dans son mariage »."
+     "sous_titre": "2 h : se taire"
     },
     {
-     "sous_titre": "2 h : écoute et méditation (1 heure)"
+     "verset": "Ha 2:1"
     },
     {
-     "texte": "Tais-toi devant Dieu. Cesse de parler. Le prophète Habacuc dit : je me tiendrai à mon poste, je me placerai sur la tour, et je regarderai pour voir ce que Dieu me dira."
+     "texte": "Habacuc monte à son poste, et il attend. Fais comme lui. Assieds-toi. Ne parle plus. Des pensées vont passer : la lessive, une chanson, un souci. Note-les, et laisse-les."
     },
     {
-     "verset": "Hab 2:1"
+     "texte": "Si un verset ou un nom revient, écris-le aussi. Mais à deux heures du matin, on est fatigué, et l'on peut prendre son imagination pour une voix. Relis tout au soleil, avec la Bible et un ami mûr."
     },
     {
-     "texte": "Garde un cahier à côté de toi. Note les pensées qui montent, les versets qui reviennent, les noms qui se présentent. N'attribue pas tout à Dieu : tout ce que tu notes doit être testé plus tard avec la Parole, avec des frères et sœurs mûrs, avec le temps. Dieu parle d'abord par sa Parole écrite."
+     "sous_titre": "3 h : ta vie"
     },
     {
-     "sous_titre": "3 h : ta vie et ta destinée (1 heure)"
+     "texte": "Pendant une heure, ouvre à Dieu tes rêves, tes peurs, le choix que tu repousses. Dis comme Jésus au jardin : « non pas ce que je veux, mais ce que tu veux » (Matthieu 26:39)."
     },
     {
-     "texte": "Présente à Dieu ta vie entière : tes rêves, tes peurs, ta vocation, tes décisions à prendre. C'est souvent l'heure des larmes et des engagements sincères. Remets-lui tout."
+     "sous_titre": "4 h : se reposer"
     },
     {
-     "sous_titre": "4 h : repos spirituel (1 heure)"
+     "texte": "Si le sommeil vient, laisse-le entrer. Dieu « en donne autant à ses bien-aimés pendant leur sommeil » (Psaume 127:2). S'endormir en priant, c'est s'endormir dans les bras de quelqu'un."
     },
     {
-     "texte": "Si le sommeil vient, ce n'est pas un échec. Élie, épuisé, s'est endormi sous un genêt, et Dieu lui a envoyé un ange pour le réconforter : lève-toi, mange."
+     "sous_titre": "Si rien ne se passe"
     },
     {
-     "verset": "1 R 19:5"
+     "texte": "Il est une heure trente. Tu as froid aux pieds. Tu n'as rien senti, et tu as pensé trois fois à ton travail. Est-ce que cela sert à quelque chose ?"
     },
     {
-     "texte": "Si tu ne dors pas, chante doucement, ou médite en silence."
+     "texte": "Une infirmière reste près d'un malade qui dort. Elle ne lui parle pas. Il ne la voit pas. Demain, il ne saura peut-être rien. Mais elle était là. Une partie de ta nuit ressemblera à cela. Aimer Dieu, c'est aussi rester quand il n'y a rien à raconter."
     },
     {
-     "sous_titre": "5 h : clôture de la nuit (30 minutes)"
+     "sous_titre": "5 h : l'aurore"
     },
     {
-     "texte": "Lève-toi pour l'aurore. Lis le Psaume 46 et le Psaume 121. Remercie Dieu. Déclare : « Cette nuit, j'ai veillé. J'ai présenté mes besoins à Dieu. Mon Père a entendu. Je marche dans la paix. »"
-    },
-    {
-     "sous_titre": "Des conseils pratiques"
-    },
-    {
-     "texte": "Pour une veille avec fruit, quelques conseils simples. Bois de l'eau pendant la nuit. Évite le café et les boissons excitantes tard dans la nuit, car elles te donneront un coup de fatigue plus fort ensuite. Dors bien la veille et prévois du repos le lendemain, surtout si tu travailles. Choisis un lieu calme et sûr, sans distraction : le téléphone en mode avion. Si tu t'endors à 3 h, ne sois pas condamné : reprends à 5 h. Dieu voit l'intention de ton cœur, pas seulement les heures que tu as comptées."
+     "texte": "Ouvre la fenêtre. Lis le Psaume 121. Écris trois lignes : ce que j'ai déposé, ce que j'ai compris, ce que je ferai aujourd'hui. Remercie. Puis dors avant de prendre la route. Ne conduis jamais après une nuit blanche."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/reveil.webp"
   },
   {
    "numero": "5",
-   "titre": "Conduire une veille en groupe",
+   "titre": "La lampe que l'on se passe",
    "references": [
-    "Ac 4:24-31",
-    "Ne 4:9",
-    "1 Co 14:26",
-    "1 Co 14:40"
+    "1 Corinthiens 14:40"
    ],
    "blocs": [
     {
-     "sous_titre": "Le rôle du responsable"
+     "sous_titre": "Vingt-quatre hommes, vingt-quatre femmes"
     },
     {
-     "texte": "Dans une veille collective, il est utile d'avoir un responsable qui guide le programme, annonce les sujets, veille à ce que chacun participe, et conclut. Un programme clair évite le désordre et la fatigue inutile. Paul dit : que tout se fasse avec bienséance et avec ordre."
+     "texte": "En 1727, dans un village d'Allemagne nommé Herrnhut, vivent des réfugiés. Ils ont tout quitté pour leur foi. Et ils passent beaucoup de temps à se disputer."
+    },
+    {
+     "texte": "Cet été-là, ils se demandent pardon. Le 27 août, vingt-quatre hommes et vingt-quatre femmes prennent un engagement. Chacun priera une heure par jour, à son tour. Quand l'un finit, un autre commence. La lampe passe de main en main."
+    },
+    {
+     "texte": "Cette prière a duré plus de cent ans. De ce village sont partis des centaines de missionnaires, jusque dans des îles et des pays où presque personne n'allait."
+    },
+    {
+     "texte": "Aucun n'a prié cent ans. Chacun a donné une heure. Voilà le secret d'une longue veille."
+    },
+    {
+     "sous_titre": "Un déroulement simple"
+    },
+    {
+     "texte": "Nommez un responsable, qui garde l'heure et qui annonce les sujets."
+    },
+    {
+     "texte": "Chantez pendant une demi-heure. Lisez un texte, avec quinze minutes d'explication. Prenez une demi-heure pour se mettre en ordre devant Dieu. Priez ensuite pour les autres pendant deux heures, en changeant de sujet toutes les vingt minutes : les familles, l'église, le quartier, le pays. Gardez vingt minutes de silence. Terminez en priant les uns pour les autres, et en remerciant."
+    },
+    {
+     "texte": "Faites de petites pauses. Un verre d'eau, une fenêtre ouverte."
+    },
+    {
+     "sous_titre": "Que chacun ait une place"
     },
     {
      "verset": "1 Co 14:40"
     },
     {
-     "sous_titre": "Un programme simple"
+     "texte": "« Avec ordre », cela veut dire que la voix la plus forte ne prend pas toute la nuit. Changez de forme : tous à voix basse, puis une personne à la fois, puis un chant. Laissez une place à celui qui n'a jamais prié devant les autres. Une phrase suffit."
     },
     {
-     "texte": "Voici un exemple de programme collectif : ouverture et louange (30 minutes), enseignement court sur la Parole (15 minutes), prière de repentance et de purification (30 minutes), intercession par sujets : famille, église, quartier, pays (deux heures, en changeant de sujet toutes les vingt à trente minutes), temps de silence et d'écoute (20 minutes), prière de bénédiction mutuelle, action de grâce et clôture. Entre les moments de prière, on peut prévoir de petites pauses de cinq à dix minutes, pour que les personnes ne s'épuisent pas."
+     "sous_titre": "Un sujet, trois manières de prier"
     },
     {
-     "sous_titre": "Prier ensemble"
+     "texte": "Pour ne pas tourner en rond, prenez chaque sujet en trois temps. D'abord, remerciez. « Merci pour nos adolescents. » Ensuite, dites la vérité. « Deux d'entre eux ne viennent plus, et l'un a commencé à fumer. » Enfin, demandez. « Donne-leur un ami. Donne-nous des oreilles. »"
     },
     {
-     "texte": "L'Église en Actes 4 a prié d'une seule voix, avec un seul cœur. Dans une veille de groupe, évitez de laisser une personne prier seule pendant très longtemps. Alternez : prière silencieuse, prière à voix haute à plusieurs, prière d'une personne à la fois, chants. Chacun doit pouvoir participer."
+     "texte": "Puis cherchez qui fera quelque chose lundi. Une veille qui se termine avec un nom et un rendez-vous a déjà commencé à être exaucée."
     },
     {
-     "verset": "Ac 4:24-31"
+     "sous_titre": "Garder la porte"
     },
     {
-     "sous_titre": "Prier et garder"
+     "texte": "Néhémie avait des ennemis autour de lui. Il écrit : « Nous priâmes notre Dieu, et nous établîmes une garde jour et nuit » (Néhémie 4:9). La prière et la garde vont ensemble."
     },
     {
-     "texte": "Néhémie et ses hommes, face à la menace, prièrent leur Dieu et mirent une garde jour et nuit. Prier et veiller : dans une veille de groupe, prévoyez aussi des personnes chargées de la sécurité du lieu, surtout si la veille a lieu dans un quartier à risque."
-    },
-    {
-     "verset": "Ne 4:9"
+     "texte": "Prévoyez quelqu'un à l'entrée, une lumière dehors, un numéro d'urgence. Organisez le retour, et qu'aucune femme ne rentre seule dans la nuit. Les mineurs viennent avec leurs parents. Personne ne reçoit une prière à l'écart, porte fermée. Et baissez le son : le voisin musulman, catholique ou fatigué est aussi une personne que Dieu aime."
     }
-   ]
+   ],
+   "image": "/assets/priere/priere-en-groupe.webp"
   },
   {
    "numero": "6",
-   "titre": "Les dangers à éviter",
+   "titre": "Redescendre le matin",
    "references": [
-    "Mt 6:5-8",
-    "Lc 18:9-14",
-    "Ec 5:1-2",
-    "Mt 11:28-30",
-    "Pr 19:2"
+    "Luc 18:13",
+    "Matthieu 11:28"
    ],
    "blocs": [
     {
-     "sous_titre": "La prière pour être vu"
+     "sous_titre": "La fierté du veilleur"
     },
     {
-     "texte": "Jésus avertit : quand tu pries, ne sois pas comme les hypocrites, qui aiment à prier debout dans les synagogues et aux coins des rues, pour être vus des hommes. Mais toi, quand tu pries, entre dans ta chambre, ferme ta porte, et prie ton Père qui est là dans le lieu secret."
+     "texte": "Attention à la petite voix de cinq heures du matin. Elle dit : « Les autres dorment. Moi, j'ai prié. » Jésus a raconté l'histoire d'un homme qui priait comme cela, debout, bien droit. Derrière lui, un autre n'osait pas lever les yeux :"
     },
     {
-     "verset": "Mt 6:5-8"
+     "verset": "Lc 18:13"
     },
     {
-     "texte": "Une veille de prière ne doit pas devenir un moyen de montrer sa spiritualité. Si tu te surprends à penser « moi je suis un vrai intercesseur, alors que les autres dorment », arrête-toi et demande à Dieu de te purifier de l'orgueil."
+     "texte": "C'est le second qui est rentré chez lui en paix avec Dieu. Sa prière avait duré quelques secondes."
     },
     {
-     "sous_titre": "Le pharisien et le publicain"
+     "texte": "Ne publie donc pas l'heure de ta veille. Ferme la porte, comme Jésus l'a dit. Ton Père voit dans le secret (Matthieu 6:6)."
     },
     {
-     "texte": "Jésus a raconté l'histoire de deux hommes qui montaient au temple pour prier. Le pharisien, debout, priait ainsi en lui-même : ô Dieu, je te rends grâces de ce que je ne suis pas comme le reste des hommes. Je jeûne deux fois la semaine. Le publicain, se tenant à distance, n'osait même pas lever les yeux au ciel, mais il se frappait la poitrine, en disant : ô Dieu, sois apaisé envers moi, qui suis un pécheur ! Jésus a dit que c'est ce dernier qui est descendu justifié dans sa maison."
+     "sous_titre": "Trop de mots"
     },
     {
-     "verset": "Lc 18:9-14"
+     "texte": "« Que tes paroles soient donc peu nombreuses », dit l'Ecclésiaste (Ecclésiaste 5:1). Une nuit entière de cris et de phrases répétées peut être un long bruit. Lis. Respire. Laisse Dieu placer un mot."
     },
     {
-     "texte": "Une nuit entière de prière ne vaut rien si elle est faite dans l'orgueil. Une phrase sincère du cœur vaut plus que mille paroles pour impressionner."
+     "sous_titre": "Trop de nuits"
     },
     {
-     "sous_titre": "Les paroles vaines"
+     "texte": "Le sommeil est un don de Dieu. Celui qui veille trop souvent devient dur avec ses enfants, il s'endort au travail, et il finit par voir des signes partout. Une nuit par mois est déjà beaucoup. Le reste du temps, prie un peu chaque jour, et couche-toi."
     },
     {
-     "texte": "L'Ecclésiaste dit : ne te hâte point de parler, et que ton cœur ne se presse point d'exprimer une parole devant Dieu. Car Dieu est au ciel, et toi sur la terre : que tes paroles soient donc peu nombreuses."
+     "texte": "Peut-être que tu ne dors plus depuis plusieurs nuits, sans l'avoir voulu. Peut-être que tes pensées courent trop vite, ou que tu entends des voix. Ne cherche pas seul une explication spirituelle. Va voir un soignant."
     },
     {
-     "verset": "Ec 5:1-2"
+     "verset": "Mt 11:28"
     },
     {
-     "texte": "La longueur de la prière n'est pas une mesure de sa valeur. Jésus a averti contre les vaines redites. Certaines veilles sont remplies de cris, de répétitions, de slogans, sans véritable rencontre. Veille plutôt à écouter, à lire la Bible, à te taire parfois."
+     "sous_titre": "Ta maison, le lendemain"
     },
     {
-     "sous_titre": "L'épuisement et le zèle sans connaissance"
+     "texte": "La meilleure preuve d'une belle nuit de prière se trouve au petit déjeuner. Si tu cries sur les enfants parce que tu as sommeil, ta famille n'aimera pas tes veilles. Préviens ton conjoint, reprends ta part du travail, et fais une sieste."
     },
     {
-     "texte": "Salomon dit : le zèle sans connaissance n'est pas bon, et celui qui précipite ses pas s'égare."
+     "texte": "Ce n'est pas ta voix cassée que l'on doit remarquer. C'est ta douceur."
     },
     {
-     "verset": "Pr 19:2"
+     "sous_titre": "Douze noms"
     },
     {
-     "texte": "Ne fais pas de nuit de prière toutes les nuits pendant une semaine, si ta santé ne le permet pas. Jésus invite : venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Un chrétien qui prie toute la nuit mais qui s'endort au travail, ou qui néglige sa famille, ne glorifie pas Dieu. Garde l'équilibre. La prière de la nuit doit s'harmoniser avec tes responsabilités du jour."
+     "texte": "Au lever du jour, Jésus descend. Des hommes frottent leurs yeux. Il prononce des noms : Pierre, André, Jacques, Jean."
     },
     {
-     "verset": "Mt 11:28-30"
+     "texte": "Ils n'ont pas su, ce matin-là, qu'il avait passé la nuit à parler d'eux."
     },
     {
-     "texte": "On raconte l'histoire d'un jeune frère qui, enthousiasmé par une veillée, a décidé de veiller toutes les nuits du week-end. Au bout d'un mois, il était épuisé, irritable, absent à son travail, et sa femme commençait à lui reprocher de ne plus s'occuper de la maison. Son pasteur l'a invité à réduire ses veilles à une nuit par mois, et à prier chaque jour un temps régulier. Il a découvert que sa vie spirituelle s'était consolidée, et que sa femme, qui se sentait délaissée, l'accompagnait désormais dans les prières du soir. L'équilibre vaut mieux que l'exploit."
-    },
-    {
-     "texte": "Pour terminer, souviens-toi de Jésus qui se retirait dans les lieux déserts pour prier. Il ne priait pas pour être vu, mais pour être avec son Père. Si tu n'as jamais passé une nuit en prière, essaie une première fois avec trois heures, par exemple de 22 h à 1 h. Prépare ton lieu, ton cahier, ta Bible. Demande à l'Esprit de te conduire. Et laisse-toi surprendre : la nuit est parfois le moment où Dieu parle le plus clairement."
+     "texte": "Il y a sûrement des noms que tu pourrais emporter, toi aussi, sur la montagne. Choisis une soirée. Éteins la lampe des autres choses. Et monte."
     }
-   ]
+   ],
+   "image": "/assets/paysages/lever-soleil-collines.webp"
   }
  ],
  "sujets": [
@@ -443,88 +423,88 @@
  ],
  "questions": [
   {
-   "question": "Que fit Jésus avant de choisir ses douze apôtres ?",
+   "question": "Que fait Jésus avant de choisir ses douze apôtres ?",
    "choix": [
-    "Il en parla à ses amis",
-    "Il passa toute la nuit à prier Dieu",
-    "Il jeûna quarante jours"
+    "Il consulte les chefs",
+    "Il les fait passer un examen",
+    "Il passe toute la nuit à prier"
    ],
-   "reponse": 1,
-   "explication": "Luc 6:12-13. Les grandes décisions méritent du temps avec Dieu.",
-   "section": "2"
-  },
-  {
-   "question": "Que montre l'histoire de Jacob à Péniel ?",
-   "choix": [
-    "Que Dieu ne répond pas",
-    "Que la nuit de prière peut être une lutte avec Dieu qui mène à la bénédiction",
-    "Qu'il faut éviter les combats"
-   ],
-   "reponse": 1,
-   "explication": "Genèse 32:24-30.",
-   "section": "2"
-  },
-  {
-   "question": "Que faisaient Paul et Silas à minuit en prison ?",
-   "choix": [
-    "Ils dormaient",
-    "Ils priaient et chantaient les louanges de Dieu",
-    "Ils se plaignaient"
-   ],
-   "reponse": 1,
-   "explication": "Actes 16:25. La Bible ne fait pas de minuit une heure magique ; elle montre leur persévérance.",
-   "section": "2"
-  },
-  {
-   "question": "Quelle est une forme de nuit de prière entre époux ?",
-   "choix": [
-    "Une dispute",
-    "Une veille où les époux s'accordent pour prier, une ou deux fois par mois",
-    "Un voyage"
-   ],
-   "reponse": 1,
-   "explication": "1 Corinthiens 7:5 ; Matthieu 18:19.",
-   "section": "3"
-  },
-  {
-   "question": "Pourquoi préférer l'écoute à la parole lors d'une veille ?",
-   "choix": [
-    "Pour dormir",
-    "Parce que Dieu parle aussi, d'abord par sa Parole, et qu'il faut écouter",
-    "Parce que Dieu n'entend pas les longues prières"
-   ],
-   "reponse": 1,
-   "explication": "Habacuc 2:1.",
-   "section": "4"
-  },
-  {
-   "question": "Quel danger Jésus dénonce-t-il en Matthieu 6:5 ?",
-   "choix": [
-    "Prier trop",
-    "Prier pour être vu des hommes",
-    "Prier la nuit"
-   ],
-   "reponse": 1,
-   "explication": "Une veille ne doit jamais devenir un moyen de montrer sa spiritualité.",
+   "reponse": 2,
+   "explication": "Le matin, il appelle douze noms (Luc 6:12-13).",
    "section": "6"
   },
   {
-   "question": "Quel conseil la Bible donne-t-elle pour les veilleurs fatigués ?",
+   "question": "Minuit est-elle une heure spéciale, où le ciel est plus ouvert ?",
    "choix": [
-    "S'épuiser",
-    "Se reposer : même Élie a dormi, et Jésus invite les fatigués à venir à lui",
-    "Ne jamais dormir"
+    "Non. Dieu entend à toute heure",
+    "Oui, c'est écrit dans la Bible",
+    "Oui, mais seulement le vendredi"
+   ],
+   "reponse": 0,
+   "explication": "Paul et Silas priaient à minuit parce qu'ils étaient là, en prison (Actes 16:25).",
+   "section": "2"
+  },
+  {
+   "question": "Que dit Jésus à ses amis endormis ?",
+   "choix": [
+    "« Vous n'êtes plus mes disciples »",
+    "« L'esprit est bien disposé, mais la chair est faible »",
+    "« Vous avez raison de dormir »"
    ],
    "reponse": 1,
-   "explication": "1 Rois 19:5 ; Matthieu 11:28.",
+   "explication": "Il connaît notre corps (Matthieu 26:41).",
+   "section": "2"
+  },
+  {
+   "question": "Tu t'endors à trois heures du matin. Que faire ?",
+   "choix": [
+    "Te reposer sans honte, et reprendre plus tard",
+    "Te punir",
+    "Tout recommencer demain"
+   ],
+   "reponse": 0,
+   "explication": "Dieu « en donne autant à ses bien-aimés pendant leur sommeil » (Psaume 127:2).",
+   "section": "4"
+  },
+  {
+   "question": "Quel était le secret de la longue prière de Herrnhut ?",
+   "choix": [
+    "Des gens qui ne dormaient jamais",
+    "Un seul grand homme de Dieu",
+    "Chacun donnait une heure, puis un autre continuait"
+   ],
+   "reponse": 2,
+   "explication": "Elle a duré plus de cent ans.",
+   "section": "5"
+  },
+  {
+   "question": "Que faut-il prévoir pour une veille en groupe ?",
+   "choix": [
+    "Des haut-parleurs",
+    "Un responsable, une garde à l'entrée et un retour sûr",
+    "Une liste des absents"
+   ],
+   "reponse": 1,
+   "explication": "« Nous priâmes notre Dieu, et nous établîmes une garde » (Néhémie 4:9).",
+   "section": "5"
+  },
+  {
+   "question": "Tu ne dors plus depuis plusieurs nuits, sans l'avoir voulu. Que fais-tu ?",
+   "choix": [
+    "Je vais voir un soignant",
+    "Je veille encore plus",
+    "Je n'en parle à personne"
+   ],
+   "reponse": 0,
+   "explication": "Le sommeil est un don de Dieu. Prends soin de lui.",
    "section": "6"
   }
  ],
  "devoir": [
-  "Lis Luc 6:12-16 et Genèse 32:22-32.",
-  "Prévois une première nuit de prière de trois heures (par exemple de 22 h à 1 h), seul ou avec ton conjoint. Prépare un cahier, ta Bible, de l'eau.",
-  "Écris les cinq sujets pour lesquels tu veux veiller. Après la veille, note ce que Dieu t'a dit.",
-  "Si tu as une famille, parles-en d'abord avec ton conjoint avant de te lancer."
+  "Lis Luc 6:12-16. Imagine Jésus qui prie pour chacun de ces noms.",
+  "Prévois une première veille de trois heures, de 22 h à 1 h. Prépare ta Bible, un cahier et de l'eau.",
+  "Écris les noms que tu veux emporter sur la montagne.",
+  "Si tu vis en famille, parles-en d'abord avec ton conjoint."
  ],
  "prieres_liees": [
   "theme:priere-prier-sans-cesse",

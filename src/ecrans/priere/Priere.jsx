@@ -407,7 +407,7 @@ function MessageLie({ id }) {
     <a class="carte ligne" href={'#/grandir/enseignement/' + id} style="margin-top:10px">
       <span class="ligne__icone"><Icone nom="ampoule" /></span>
       <span class="ligne__corps"><span class="ligne__titre" style="display:block">Écouter aussi le message</span>
-        <span class="ligne__desc">« Dieu s'étonne que personne n'intercède » · 16 min</span></span>
+        <span class="ligne__desc">« Entre les morts et les vivants » · 29 min</span></span>
       <Icone nom="chevron" taille={20} />
     </a>
   );

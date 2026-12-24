@@ -2,6 +2,7 @@
 // (versets par sujet, prières, enseignements). Tout se fait sur le téléphone, sans connexion.
 import { SUJETS, PRIERES, ENSEIGNEMENTS } from './contenu.js';
 import { simplifier } from '../bible/references.js';
+import { sujetDe } from './sujetDe.js';
 
 const VIDES = new Set('je j me m ma mon mes tu te ta ton tes il elle on nous vous ils elles le la les l un une des du de d et ou a au aux en dans pour par sur avec sans ce cet cette ces ca cela qui que qu quoi est suis es sont ai as avons avez ont etre avoir fait faire tres trop plus moins pas ne n plus rien tout tous toute toutes aussi encore deja bien mal peu beaucoup vraiment quand comme si mais donc car alors y'.split(' '));
 
@@ -57,7 +58,7 @@ function index() {
   INDEX = [
     ...SUJETS.map((s) => entree('versets', s, '#/bible/sujets/' + s.id, s.titre + ' ' + s.id, s.description)),
     ...PRIERES.map((p) => entree('priere', p, '#/priere/theme/' + p.id, (p.nom_court || '') + ' ' + p.titre + ' ' + p.id.replace('priere-', '').replace(/-/g, ' '), (p.resume || '') + ' ' + (p.categorie || ''))),
-    ...ENSEIGNEMENTS.map((e) => entree('enseignement', e, '#/grandir/enseignement/' + e.id, e.titre, (e.resume || '') + ' ' + (e.theme || ''))),
+    ...ENSEIGNEMENTS.map((e) => entree('enseignement', e, '#/grandir/enseignement/' + e.id, e.titre + ' ' + sujetDe(e.id), (e.resume || '') + ' ' + (e.theme || ''))),
   ];
   return INDEX;
 }
@@ -65,7 +66,7 @@ function index() {
 function note(e, q) {
   let s = 0;
   for (const groupe of q) {
-    if (groupe.some((m) => e.titre.some((t) => rejoint(m, t)))) s += 3;
+    if (groupe.some((m) => e.titre.some((t) => rejoint(m, t)))) s += 3 + (groupe.some((m) => e.reste.some((t) => rejoint(m, t))) ? 0.5 : 0);
     else if (groupe.some((m) => e.reste.some((t) => rejoint(m, t)))) s += 1;
   }
   return s;
