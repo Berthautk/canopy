@@ -1,36 +1,36 @@
 {
  "id": "affermissement-12-foyer-chretien",
- "titre": "Le foyer chrétien : vivre l'Évangile à la maison",
+ "titre": "Moi et ma maison",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Douzième leçon de « Former le disciple » : Jésus au centre de la maison. Le mariage selon Dieu, le rôle du mari et de la femme, l'éducation des enfants, le culte de famille, et comment vivre sa foi quand on est le seul chrétien de la maison.",
+ "resume": "Le mariage, les parents, les enfants, et la foi quand on est seul à croire : Jésus au centre de la maison.",
  "decision": "Je donne à Jésus la première place dans ma maison, avec un moment de prière en famille.",
  "image": "/assets/vie-chretienne/famille-et-bible.webp",
  "verset_de_base": "Jos 24:15",
- "lecture_minutes": 31,
+ "lecture_minutes": 26,
  "objectifs": [
   "Comprendre que Dieu veut être le fondement de la maison.",
   "Découvrir le plan de Dieu pour le mariage, le mari et la femme.",
   "Apprendre à transmettre la foi aux enfants.",
   "Savoir vivre sa foi à la maison, même seul chrétien."
  ],
- "introduction": "Un homme peut être un lion à l'église et un tyran à la maison. Une femme peut prier avec puissance dans le groupe de prière et être amère, méprisante et dure avec son mari. Des enfants peuvent grandir dans une maison où l'on va au culte chaque dimanche, sans jamais avoir vu leurs parents prier ensemble. Le vrai test de notre foi, ce n'est pas l'église : c'est la maison.\n\nJosué, à la fin de sa vie, a lancé un défi au peuple d'Israël : choisissez aujourd'hui qui vous voulez servir. Et il a ajouté une phrase que beaucoup de familles chrétiennes ont accrochée dans leur salon : moi et ma maison, nous servirons l'Éternel. Dans cette leçon, nous verrons comment Jésus peut devenir le fondement de la maison, ce que la Bible dit du mariage, des parents et des enfants, et comment vivre sa foi quand on est seul chrétien de la famille.",
+ "introduction": "Josué est vieux. Il a rassemblé tout le peuple d'Israël. Autour d'eux, il y a beaucoup de faux dieux. Josué leur demande de choisir. Puis il parle pour lui et pour les siens : « Moi et ma maison, nous servirons l'Éternel. »\n\nOn peut chanter très fort à l'église, et crier sur sa famille à la maison. On peut aller au culte chaque dimanche, et ne jamais prier avec ses enfants. C'est à la maison qu'on voit si notre foi est vraie. Nous allons voir ce que la Bible dit du mariage, des parents et des enfants. Nous verrons aussi comment vivre sa foi quand on est le seul chrétien de la famille.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Dieu, le bâtisseur de la maison",
+   "titre": "Qui bâtit la maison ?",
    "references": [
-    "Ps 127:1",
-    "Pr 24:3",
-    "Jos 24:15"
+    "Psaume 127:1",
+    "Josué 24:15",
+    "Proverbes 24:3"
    ],
    "blocs": [
     {
-     "sous_titre": "Si l'Éternel ne bâtit la maison"
+     "sous_titre": "Bâtir pour rien"
     },
     {
-     "texte": "Si l'Éternel ne bâtit la maison, ceux qui la bâtissent travaillent en vain. On peut avoir une belle maison, un bon salaire, des enfants bien habillés, et pourtant vivre dans un foyer vide, plein de disputes et de silences. Le foyer chrétien n'est pas un foyer parfait ; c'est un foyer où l'on a invité Jésus à être le chef."
+     "texte": "La Bible dit : « Si l'Éternel ne bâtit la maison, ceux qui la bâtissent travaillent en vain. » « En vain » veut dire pour rien. On peut avoir une belle maison et un bon salaire, et vivre au milieu des disputes. Un foyer chrétien n'est pas parfait. Mais on y a invité Jésus, et c'est lui le chef."
     },
     {
      "verset": "Ps 127:1"
@@ -39,16 +39,16 @@
      "sous_titre": "Une décision"
     },
     {
-     "texte": "« Moi et ma maison, nous servirons l'Éternel. » C'est une décision. Josué ne dit pas : « Nous servirons l'Éternel si tout va bien. » Il décide. Chaque famille chrétienne doit prendre cette décision : Dieu passera avant la télévision, avant le travail, avant les traditions qui le contredisent, avant les avis de la belle-famille."
+     "texte": "Josué ne dit pas : « Nous servirons l'Éternel si tout va bien. » Il décide. Ta famille aussi peut décider que Dieu passe en premier. Il passe avant la télévision, avant l'argent, et avant les traditions qui sont contraires à sa Parole."
     },
     {
      "verset": "Jos 24:15"
     },
     {
-     "sous_titre": "La sagesse qui affermit"
+     "sous_titre": "Une brique après l'autre"
     },
     {
-     "texte": "C'est par la sagesse qu'une maison s'élève, et par l'intelligence qu'elle s'affermit. Une maison chrétienne se construit jour après jour, avec des briques simples : une parole douce, un pardon, une prière ensemble, un repas partagé, un temps donné aux enfants."
+     "texte": "Une famille se construit chaque jour, avec des choses simples. On dit une parole douce. On demande pardon. On prie ensemble. On mange ensemble. On donne du temps aux enfants."
     },
     {
      "verset": "Pr 24:3"
@@ -57,33 +57,36 @@
   },
   {
    "numero": "2",
-   "titre": "Le mariage selon Dieu",
+   "titre": "Quitter, s'attacher, devenir un",
    "references": [
-    "Gn 2:24",
-    "Hé 13:4",
-    "2 Co 6:14"
+    "Genèse 2:24",
+    "Hébreux 13:4",
+    "2 Corinthiens 6:14"
    ],
    "blocs": [
     {
-     "sous_titre": "Une seule chair"
+     "sous_titre": "L'idée vient de Dieu"
     },
     {
-     "texte": "Le mariage n'est pas une invention humaine ni un simple contrat. C'est Dieu qui l'a institué au commencement : c'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair. Trois verbes : quitter, s'attacher, devenir un. Quitter : le couple forme une nouvelle famille, qui n'est plus sous l'autorité des parents. S'attacher : un engagement fidèle, pour la vie. Devenir un : une union de corps, d'âme et de projets."
+     "texte": "Dieu a créé le mariage. La Bible en parle avec trois actions. L'homme quitte ses parents : le couple forme une nouvelle famille. Il s'attache à sa femme : c'est un engagement pour la vie. Les deux deviennent une seule chair : ils partagent leur corps, leur cœur et leurs projets."
     },
     {
      "verset": "Gn 2:24"
     },
     {
-     "sous_titre": "Honoré de tous"
+     "sous_titre": "Respecter le mariage"
     },
     {
-     "texte": "Que le mariage soit honoré de tous, et le lit conjugal exempt de souillure. La sexualité appartient au mariage. Le chrétien ne vit pas en concubinage, même si c'est « en attendant d'avoir les moyens pour la dot ». Si c'est ta situation, parles-en avec ton pasteur pour régulariser devant Dieu et devant les hommes."
+     "texte": "Dieu a donné la sexualité pour le mariage. Un couple chrétien ne vit donc pas ensemble sans se marier, même « en attendant l'argent de la dot ». Est-ce ta situation ? N'aie pas honte d'en parler à ton pasteur. Il t'aidera à avancer."
     },
     {
-     "sous_titre": "Pour les célibataires : se marier dans le Seigneur"
+     "verset": "Hé 13:4"
     },
     {
-     "texte": "Si tu n'es pas marié, retiens ce principe : ne vous mettez pas avec les infidèles sous un joug étranger. Le chrétien épouse un chrétien, né de nouveau, et pas seulement quelqu'un qui va à l'église. Beaucoup de souffrances viennent de mariages où l'on a pensé : « Je vais le convertir après. »"
+     "sous_titre": "Si tu n'es pas marié"
+    },
+    {
+     "texte": "La Bible demande au chrétien d'épouser une personne qui croit aussi en Jésus. Il ne suffit pas qu'elle aille à l'église. Ne te dis pas : « Je vais la changer après le mariage. » Beaucoup de gens ont souffert à cause de cela."
     },
     {
      "verset": "2 Co 6:14"
@@ -92,48 +95,57 @@
   },
   {
    "numero": "3",
-   "titre": "Le mari et la femme",
+   "titre": "Servir le premier",
    "references": [
-    "Ép 5:21-25",
-    "Col 3:19",
-    "1 P 3:7"
+    "Éphésiens 5:21",
+    "Éphésiens 5:25",
+    "1 Pierre 3:7",
+    "Éphésiens 5:22",
+    "Proverbes 15:1",
+    "Éphésiens 4:26"
    ],
    "blocs": [
     {
-     "sous_titre": "La soumission mutuelle"
+     "sous_titre": "L'un pour l'autre"
     },
     {
-     "texte": "Avant de parler aux maris et aux femmes, Paul dit à tous : vous soumettant les uns aux autres dans la crainte de Christ. Le foyer chrétien n'est pas un champ de bataille pour savoir qui commande. C'est un lieu où chacun cherche à servir l'autre."
+     "texte": "Avant de parler aux maris et aux femmes, Paul parle à tous. Il leur demande de se soumettre les uns aux autres. Le foyer chrétien n'est pas un combat pour savoir qui commande. Chacun cherche à servir l'autre."
     },
     {
      "verset": "Ép 5:21"
     },
     {
-     "sous_titre": "Le mari : aimer comme Christ"
+     "sous_titre": "Le mari aime comme Christ"
     },
     {
-     "texte": "Maris, aimez vos femmes, comme Christ a aimé l'Église, et s'est livré lui-même pour elle. Le modèle du mari n'est pas le chef de village qui donne des ordres, mais Jésus qui lave les pieds et donne sa vie. Être le chef du foyer, c'est être le premier à servir, le premier à prier, le premier à demander pardon, le premier à porter les responsabilités. Paul ajoute : ne vous aigrissez pas contre elles. Et Pierre : honorez-les, afin que rien ne vienne faire obstacle à vos prières. Un homme qui maltraite sa femme ne peut pas prier efficacement."
+     "texte": "Le modèle du mari, c'est Jésus. Jésus a lavé les pieds de ses disciples. Il a donné sa vie pour l'Église. Être le chef du foyer, c'est donc être le premier à servir, à prier et à demander pardon."
     },
     {
      "verset": "Ép 5:25"
     },
     {
+     "texte": "Pierre demande aux maris d'honorer leur femme. Sinon, leurs prières sont arrêtées. Un homme qui frappe ou qui humilie sa femme désobéit à Dieu."
+    },
+    {
      "verset": "1 P 3:7"
     },
     {
-     "sous_titre": "La femme : respecter et soutenir"
+     "sous_titre": "La femme respecte et soutient"
     },
     {
-     "texte": "Femmes, soyez soumises à vos maris, comme au Seigneur. La soumission biblique n'est pas l'infériorité ni l'esclavage : Jésus était soumis au Père, et il est égal au Père. C'est le choix libre de soutenir, d'encourager et de respecter le mari dans sa responsabilité. Paul conclut : que la femme respecte son mari. Beaucoup d'hommes se transforment quand ils se sentent respectés à la maison."
+     "texte": "Paul demande à la femme de se soumettre à son mari. Cela ne veut pas dire qu'elle vaut moins que lui. Elle n'est pas son esclave. Elle choisit de le soutenir et de le respecter dans sa responsabilité."
     },
     {
      "verset": "Ép 5:22"
     },
     {
-     "sous_titre": "Les conflits"
+     "texte": "La soumission n'oblige jamais une femme à accepter les coups, ni à commettre un péché. Si on te frappe, mets-toi à l'abri avec tes enfants. Parles-en à une personne de confiance, et demande de l'aide."
     },
     {
-     "texte": "Tous les couples connaissent des désaccords. La Bible donne des clés : une réponse douce calme la fureur. Si vous vous mettez en colère, ne péchez point ; que le soleil ne se couche pas sur votre colère. Ne dormez pas fâchés. Parlez, demandez pardon, pardonnez, priez ensemble."
+     "sous_titre": "Quand on se dispute"
+    },
+    {
+     "texte": "Tous les couples ont des désaccords. Réponds doucement. Une parole douce calme la colère. Ne laisse pas la colère durer jusqu'au lendemain. Parlez ensemble. Demandez pardon. Priez ensemble."
     },
     {
      "verset": "Pr 15:1"
@@ -145,18 +157,20 @@
   },
   {
    "numero": "4",
-   "titre": "Parents et enfants",
+   "titre": "Des parents à genoux",
    "references": [
-    "Dt 6:6-7",
-    "Pr 22:6",
-    "Ép 6:1-4"
+    "Deutéronome 6:6-7",
+    "Proverbes 22:6",
+    "Éphésiens 6:4",
+    "Éphésiens 6:1-2",
+    "1 Timothée 5:8"
    ],
    "blocs": [
     {
-     "sous_titre": "Transmettre la foi"
+     "sous_titre": "Parler de Dieu chaque jour"
     },
     {
-     "texte": "Dieu a confié aux parents, et pas d'abord à l'école du dimanche, la responsabilité d'enseigner la foi aux enfants : ces commandements seront dans ton cœur. Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras. La foi se transmet d'abord par l'exemple, puis par la parole, dans les moments ordinaires de la vie."
+     "texte": "Dieu demande d'abord aux parents d'enseigner la foi à leurs enfants. Ils peuvent parler de lui à la maison, sur la route, le soir et le matin. Les enfants regardent ce que tu fais. Puis ils écoutent ce que tu dis."
     },
     {
      "verset": "Dt 6:6-7"
@@ -165,13 +179,13 @@
      "sous_titre": "Le culte de famille"
     },
     {
-     "texte": "Un moyen simple : le culte de famille. Pas besoin d'un long programme. Dix à quinze minutes, le soir ou le matin : un chant, un passage de la Bible lu à haute voix, une question pour les enfants, et une prière où chacun peut parler. L'application peut lire la Bible à voix haute pour ceux qui ne lisent pas encore. Les enfants oublieront beaucoup de sermons, mais ils n'oublieront pas leurs parents à genoux."
+     "texte": "Prenez dix à quinze minutes, le matin ou le soir. Chantez un chant. Lisez un passage de la Bible. Posez une question aux enfants. Puis priez, et laissez chacun parler. Si quelqu'un ne sait pas lire, Yeshaya peut lire la Bible à voix haute. Tes enfants n'oublieront pas leurs parents à genoux."
     },
     {
-     "sous_titre": "Éduquer et corriger avec amour"
+     "sous_titre": "Corriger avec amour"
     },
     {
-     "texte": "Instruis l'enfant selon la voie qu'il doit suivre ; et quand il sera vieux, il ne s'en détournera pas. Paul dit aux pères : n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur. La correction est nécessaire, mais elle doit être juste, mesurée, jamais dans la colère ni l'humiliation. Un enfant doit savoir qu'il est aimé même quand il est corrigé."
+     "texte": "Un enfant a besoin d'être corrigé. Mais il ne faut pas le faire avec colère, ni l'humilier. Paul demande aux pères de ne pas irriter leurs enfants. Un enfant doit savoir qu'on l'aime, même quand on le corrige."
     },
     {
      "verset": "Pr 22:6"
@@ -180,10 +194,10 @@
      "verset": "Ép 6:4"
     },
     {
-     "sous_titre": "Enfants : honorer ses parents"
+     "sous_titre": "Honorer ses parents"
     },
     {
-     "texte": "Enfants, obéissez à vos parents, selon le Seigneur, car cela est juste. Honore ton père et ta mère : c'est le premier commandement avec une promesse. Cela vaut aussi pour les adultes : honorer ses parents âgés, prendre soin d'eux, leur parler avec respect, même s'ils ne sont pas chrétiens. Si quelqu'un n'a pas soin des siens, et principalement de ceux de sa famille, il a renié la foi."
+     "texte": "Les enfants doivent obéir à leurs parents. Quand nous devenons adultes, nous continuons à les honorer. Nous leur parlons avec respect. Nous prenons soin d'eux quand ils sont âgés, même s'ils ne sont pas chrétiens."
     },
     {
      "verset": "Ép 6:1-2"
@@ -195,244 +209,214 @@
   },
   {
    "numero": "5",
-   "titre": "« Ce que Dieu a joint » : la fidélité jusqu'au bout",
+   "titre": "La promesse d'un jour, pour toute la vie",
    "references": [
-    "Mt 19:3-8",
-    "Ml 2:14-16"
+    "Matthieu 19:3-8",
+    "Malachie 2:14-16",
+    "Proverbes 5:18"
    ],
    "blocs": [
     {
-     "sous_titre": "La question piège"
+     "sous_titre": "Une question piège"
     },
     {
-     "texte": "Des pharisiens sont venus vers Jésus pour l'éprouver. Ils lui ont demandé : est-il permis à un homme de répudier sa femme pour un motif quelconque ? À cette époque, certains maîtres enseignaient qu'un homme pouvait renvoyer sa femme pour presque rien : un plat mal préparé, ou parce qu'il avait trouvé une autre femme plus belle."
-    },
-    {
-     "texte": "Jésus n'est pas entré dans leurs débats. Il est retourné au commencement : n'avez-vous pas lu que le Créateur, au commencement, fit l'homme et la femme ? Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint."
+     "texte": "Des chefs religieux demandent à Jésus si un homme peut renvoyer sa femme pour n'importe quelle raison. Jésus ne discute pas longtemps. Il leur parle du commencement. Dieu a fait l'homme et la femme, et il les a unis. Il leur dit : « Que l'homme donc ne sépare pas ce que Dieu a joint. » Joindre, c'est unir."
     },
     {
      "verset": "Mt 19:3-8"
     },
     {
-     "texte": "Ils ont insisté : pourquoi donc Moïse a-t-il prescrit de donner à la femme une lettre de divorce ? Jésus a répondu : c'est à cause de la dureté de votre cœur que Moïse vous a permis de répudier vos femmes ; au commencement, il n'en était pas ainsi."
+     "sous_titre": "Plus qu'un contrat"
     },
     {
-     "sous_titre": "Le mariage n'est pas un contrat qu'on jette"
+     "texte": "Beaucoup de gens disent : « Si cela ne marche pas, chacun reprend sa route. » D'autres disent : « Si elle ne te donne pas d'enfant, prends-en une autre. » Dieu ne pense pas ainsi. C'est lui qui unit l'homme et la femme."
     },
     {
-     "texte": "Le mariage n'est pas un simple accord entre deux familles, qu'on peut annuler quand on n'est plus content. C'est Dieu lui-même qui joint l'homme et la femme. Dans beaucoup de nos sociétés, on entend : « Si ça ne marche pas, chacun reprend sa route. » Ou : « Si elle ne te donne pas d'enfant, prends-en une autre. » Ce n'est pas la pensée de Dieu."
+     "sous_titre": "Dieu a tout vu"
     },
     {
-     "sous_titre": "Le témoin de ton alliance"
-    },
-    {
-     "texte": "Au temps du prophète Malachie, des hommes d'Israël venaient pleurer à l'autel, et ils ne comprenaient pas pourquoi Dieu ne recevait plus leurs offrandes. Dieu leur a répondu par le prophète : parce que l'Éternel a été témoin entre toi et la femme de ta jeunesse, à laquelle tu es infidèle, bien qu'elle soit ta compagne et la femme de ton alliance. Prenez donc garde en votre esprit, et qu'aucun ne soit infidèle à la femme de sa jeunesse. Car je hais la répudiation, dit l'Éternel."
+     "texte": "Au temps du prophète Malachie, des hommes pleurent devant l'autel. Dieu ne reçoit plus leurs offrandes, et ils ne comprennent pas pourquoi. Dieu leur répond qu'ils sont infidèles à leur femme. Il était témoin le jour où ils se sont engagés."
     },
     {
      "verset": "Ml 2:14-16"
     },
     {
-     "texte": "Remarque que Dieu lie la vie de prière de l'homme à la façon dont il traite sa femme. Pierre dira la même chose : afin que rien ne vienne faire obstacle à vos prières."
+     "sous_titre": "Continuer à aimer"
     },
     {
-     "sous_titre": "Se réjouir de la femme de sa jeunesse"
+     "texte": "Être fidèle, ce n'est pas seulement ne pas tromper. C'est continuer à aimer, quand les années passent, quand le corps change et quand la maladie arrive. L'amour ne dépend pas de ce que l'autre me donne. Il s'appuie sur la promesse que j'ai faite devant Dieu."
     },
     {
-     "texte": "La fidélité n'est pas seulement de ne pas aller ailleurs. C'est de continuer à aimer, à se réjouir l'un de l'autre, même quand les années passent, quand le corps change, quand les difficultés s'accumulent. Les Proverbes disent : que ta source soit bénie, et fais ta joie de la femme de ta jeunesse."
-    },
-    {
-     "texte": "On raconte l'histoire d'un vieil homme qui allait chaque matin à l'hôpital prendre le petit-déjeuner avec sa femme. Elle avait perdu la mémoire, et elle ne le reconnaissait plus. Une infirmière lui a demandé : « Pourquoi venez-vous chaque jour, puisqu'elle ne sait même plus qui vous êtes ? » Il a souri et répondu : « Elle ne sait plus qui je suis. Mais moi, je sais encore qui elle est. » C'est cela, l'amour d'alliance : il ne dépend pas de ce que l'autre me donne, mais de la promesse que j'ai faite devant Dieu."
+     "verset": "Pr 5:18"
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "Manoah et sa femme : « enseigne-nous ce que nous ferons à l'enfant »",
+   "titre": "Le père qui ne savait pas comment faire",
    "references": [
-    "Jg 13:2-14",
-    "Jg 14:1-3",
-    "Ps 127:3"
+    "Juges 13:2-14",
+    "Psaume 127:3",
+    "Juges 14:1-3"
    ],
    "blocs": [
     {
      "sous_titre": "Un couple sans enfant"
     },
     {
-     "texte": "Au temps des juges, un homme de la tribu de Dan, nommé Manoah, avait une femme stérile. Dans notre culture, une femme sans enfant porte souvent une grande honte, et on accuse souvent la femme seule. Mais un jour, l'ange de l'Éternel apparut à la femme et lui dit : voici, tu es stérile, tu n'as point d'enfants ; tu deviendras enceinte, et tu enfanteras un fils. Ce fils devait être consacré à Dieu dès le sein de sa mère."
+     "texte": "Manoah et sa femme n'ont pas d'enfant. Un jour, l'ange de l'Éternel apparaît à la femme. Il lui annonce qu'elle aura un fils, et que cet enfant sera consacré à Dieu. Consacré veut dire mis à part pour Dieu."
     },
     {
      "verset": "Jg 13:2-14"
     },
     {
-     "sous_titre": "Une femme qui partage avec son mari"
+     "sous_titre": "Ils en parlent ensemble"
     },
     {
-     "texte": "La femme ne garde pas cela pour elle. Elle court raconter tout à son mari. Ils ne sont pas deux personnes qui vivent chacune leur vie spirituelle de leur côté ; ils partagent ce que Dieu dit."
+     "texte": "La femme va tout raconter à son mari. Elle ne garde pas cela pour elle. Dans un couple, on partage ce que Dieu nous dit."
     },
     {
-     "sous_titre": "Un mari qui prie pour savoir éduquer"
+     "sous_titre": "Un père qui prie"
     },
     {
-     "texte": "Et voici la réaction magnifique de Manoah. Il ne fait pas la fête, il ne commence pas à se vanter. Il prie : ah ! Seigneur, que l'homme de Dieu que tu as envoyé vienne encore vers nous, et qu'il nous enseigne ce que nous devons faire pour l'enfant qui naîtra !"
-    },
-    {
-     "texte": "Puis, quand l'ange revient, Manoah lui demande : quelle sera la règle de vie de l'enfant, et que faudra-t-il faire ?"
-    },
-    {
-     "texte": "Combien de parents prient pour avoir un enfant, et ne prient plus jamais pour savoir comment l'élever ! Manoah savait qu'un enfant est un don de Dieu, et qu'on ne peut pas l'élever pour Dieu sans la sagesse de Dieu. Le psalmiste dit : voici, des fils sont un héritage de l'Éternel, le fruit des entrailles est une récompense."
+     "texte": "Manoah ne se vante pas. Il prie. Il demande à Dieu de leur apprendre ce qu'ils doivent faire pour l'enfant. Beaucoup de parents prient pour avoir un enfant. Mais prions-nous aussi pour savoir comment l'élever ? Un enfant est un cadeau de Dieu. Nous avons besoin de la sagesse de Dieu pour l'élever."
     },
     {
      "verset": "Ps 127:3"
     },
     {
-     "sous_titre": "Quand le cadeau n'est pas suivi jusqu'au bout"
+     "sous_titre": "L'enfant grandit"
     },
     {
-     "texte": "Cet enfant, c'est Samson. Il a grandi, et l'Éternel l'a béni. Mais plus tard, Samson a suivi ses yeux au lieu de suivre Dieu. Quand il a voulu épouser une Philistine, ses parents lui ont dit : n'y a-t-il point de femme parmi les filles de tes frères ? Mais il a insisté, et ils ont cédé."
+     "texte": "Cet enfant, c'est Samson. Dieu l'a béni. Mais, devenu grand, Samson a voulu épouser une femme qui ne servait pas l'Éternel. Ses parents n'étaient pas d'accord. Il a insisté."
     },
     {
      "verset": "Jg 14:1-3"
     },
     {
-     "texte": "Cette histoire nous enseigne deux choses. Premièrement, les parents doivent prier et chercher la sagesse de Dieu pour éduquer. Deuxièmement, même des parents pieux ne peuvent pas décider à la place de leurs enfants devenus grands. Chaque enfant devra un jour choisir lui-même de suivre Dieu. C'est pourquoi on prie pour ses enfants toute sa vie, même quand ils ont quitté la maison."
+     "texte": "Même de bons parents ne peuvent pas choisir à la place de leurs enfants devenus adultes. Alors ne te condamne pas si ton enfant s'éloigne de Dieu. Continue de l'aimer. Continue de prier pour lui."
     }
    ]
   },
   {
    "numero": "7",
-   "titre": "Le poison du favoritisme",
+   "titre": "La tunique qui a divisé des frères",
    "references": [
-    "Gn 25:27-28",
-    "Gn 37:3-4",
-    "Ac 10:34"
+    "Genèse 25:27-28",
+    "Genèse 37:3-4",
+    "Deutéronome 10:17"
    ],
    "blocs": [
     {
-     "sous_titre": "Isaac et Rébecca : chacun son préféré"
+     "sous_titre": "Chacun son préféré"
     },
     {
-     "texte": "Isaac et Rébecca ont eu des jumeaux, Ésaü et Jacob. Les enfants grandirent. Ésaü devint un habile chasseur, un homme des champs ; mais Jacob fut un homme tranquille, qui restait sous les tentes. Isaac aimait Ésaü, parce qu'il mangeait du gibier ; et Rébecca aimait Jacob."
+     "texte": "Isaac et Rébecca ont deux fils, Ésaü et Jacob. Isaac préfère Ésaü. Rébecca préfère Jacob. La famille se divise. Plus tard, Rébecca aide Jacob à tromper son père. Ésaü veut tuer son frère, et Jacob doit fuir."
     },
     {
      "verset": "Gn 25:27-28"
     },
     {
-     "texte": "Une seule phrase, et toute la tragédie est annoncée. Le père a son préféré, la mère a le sien. La famille se divise en deux camps. Plus tard, Rébecca aidera Jacob à tromper son père aveugle pour voler la bénédiction de son frère. Ésaü voudra tuer Jacob. Jacob devra fuir, et Rébecca ne reverra jamais son fils bien-aimé."
+     "sous_titre": "Jacob fait la même faute"
     },
     {
-     "sous_titre": "Jacob répète l'erreur"
-    },
-    {
-     "texte": "Le plus triste, c'est que Jacob, devenu père, a répété exactement la même faute. Israël aimait Joseph plus que tous ses autres fils, parce qu'il l'avait eu dans sa vieillesse ; et il lui fit une tunique de plusieurs couleurs. Ses frères virent que leur père l'aimait plus qu'eux tous, et ils le prirent en haine. Ils ne pouvaient lui parler avec amitié."
+     "texte": "Jacob devient père à son tour. Il aime Joseph plus que ses autres fils. Il lui donne un beau vêtement, une tunique de plusieurs couleurs. Ses frères le haïssent. Ils finissent par vendre Joseph comme esclave, et ils mentent à leur père. Nous répétons parfois les fautes de nos parents. Dieu peut nous en libérer."
     },
     {
      "verset": "Gn 37:3-4"
     },
     {
-     "texte": "La suite, tu la connais : les frères ont vendu Joseph comme esclave, et ils ont menti à leur père pendant plus de vingt ans. Ce que l'on subit enfant, on risque de le reproduire adulte, si Dieu ne nous en délivre pas."
+     "sous_titre": "Et chez nous ?"
     },
     {
-     "sous_titre": "Dans nos familles"
+     "texte": "On envoie le garçon à l'école, et la fille reste à la maison. On félicite l'enfant qui apprend vite, et on insulte celui qui apprend lentement. On traite mal l'enfant d'un premier mariage. Ces blessures peuvent durer toute une vie."
     },
     {
-     "texte": "Le favoritisme prend beaucoup de formes chez nous. Le garçon qu'on envoie à l'école pendant que la fille reste à la maison. L'enfant brillant qu'on félicite, et l'enfant lent qu'on traite d'imbécile. L'enfant de la première femme et celui de la deuxième. L'enfant qu'on a eu avec le mari actuel, et celui qu'on a eu avant. Ces blessures durent toute une vie."
-    },
-    {
-     "texte": "Dieu, lui, ne fait point acception de personnes. Moïse dit que l'Éternel est le Dieu grand, fort et terrible, qui ne fait point acception des personnes."
+     "texte": "Dieu ne préfère pas une personne à une autre. Aime chaque enfant pour ce qu'il est. Ne le compare pas aux autres. Dis souvent à chacun : « Je t'aime. »"
     },
     {
      "verset": "Dt 10:17"
     },
     {
-     "texte": "Parents, aimez chaque enfant pour lui-même. Vous pouvez reconnaître leurs différences, mais ne les comparez pas, et ne les opposez pas les uns aux autres. Et si toi, tu as été l'enfant non préféré, sache que ton Père céleste ne t'aime pas moins qu'un autre. Demande-lui de guérir cette blessure, pour ne pas la transmettre à tes propres enfants."
-    },
-    {
-     "texte": "On raconte l'histoire d'un homme qui, à cinquante ans, pleurait encore en parlant de son père. Il disait : « Mon père ne m'a jamais dit qu'il était fier de moi. Il le disait à mon grand frère, devant moi, chaque fois qu'il ramenait de bonnes notes. Moi, il m'appelait « l'âne de la famille ». » Cet homme avait réussi dans la vie, il avait une maison, une famille, un bon travail. Mais une phrase de son père, répétée pendant son enfance, le blessait encore. Le jour où il a compris que Dieu l'avait choisi et aimé personnellement, il a pu pardonner à son père, et il a décidé de dire chaque semaine à chacun de ses enfants : « Je t'aime, et je suis fier de toi. »"
+     "texte": "As-tu été l'enfant qu'on aimait moins ? Ton Père du ciel t'aime. Demande-lui de guérir cette blessure, pour que tu ne la donnes pas à tes propres enfants."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "Loïs et Eunice : la foi d'une grand-mère et d'une mère",
+   "titre": "Une grand-mère, une mère et un petit garçon",
    "references": [
-    "2 Tm 1:5",
-    "2 Tm 3:14-15",
-    "Ac 16:1-3"
+    "Actes 16:1-3",
+    "2 Timothée 1:5",
+    "2 Timothée 3:14-15"
    ],
    "blocs": [
     {
-     "sous_titre": "Un foyer divisé"
+     "sous_titre": "Une famille partagée"
     },
     {
-     "texte": "Timothée, le fidèle compagnon de Paul, a grandi dans un foyer partagé. Le livre des Actes nous dit qu'il était fils d'une femme juive croyante et d'un père grec."
+     "texte": "Timothée est devenu le compagnon de Paul. Sa mère était juive et croyait en Jésus. Son père était grec. La Bible ne dit pas que son père croyait."
     },
     {
      "verset": "Ac 16:1-3"
     },
     {
-     "texte": "Son père ne partageait pas la foi de sa mère. Nous ne savons pas tout de leur vie, mais nous savons que Timothée n'avait même pas été circoncis, ce qui montre que la mère n'avait pas pu tout faire selon sa religion."
+     "sous_titre": "Ce que deux femmes ont semé"
     },
     {
-     "sous_titre": "Ce que la mère et la grand-mère ont semé"
-    },
-    {
-     "texte": "Pourtant, Paul écrit à Timothée : je garde le souvenir de la foi sincère qui est en toi, qui habita d'abord dans ton aïeule Loïs et dans ta mère Eunice, et qui, j'en suis persuadé, habite aussi en toi."
+     "texte": "Paul écrit à Timothée qu'il se souvient de sa foi sincère. Cette foi était déjà dans sa grand-mère Loïs et dans sa mère Eunice."
     },
     {
      "verset": "2 Tm 1:5"
     },
     {
-     "texte": "Et encore : toi, demeure dans les choses que tu as apprises, sachant de qui tu les as apprises ; dès ton enfance, tu connais les saintes lettres, qui peuvent te rendre sage à salut par la foi en Jésus-Christ."
+     "texte": "Depuis son enfance, Timothée connaissait les Écritures. Deux lettres de la Bible portent aujourd'hui son nom."
     },
     {
      "verset": "2 Tm 3:14-15"
     },
     {
-     "texte": "Une grand-mère et une mère, dans une maison où le père ne croyait pas, ont fidèlement enseigné les Écritures à un petit garçon. Elles n'ont sans doute jamais imaginé que cet enfant deviendrait le compagnon de l'apôtre Paul, ni que deux lettres de la Bible porteraient son nom."
+     "sous_titre": "Pour toi, grand-mère ou grand-père"
     },
     {
-     "sous_titre": "Une espérance pour les grands-parents"
+     "texte": "Beaucoup d'enfants grandissent chez leurs grands-parents. Ne pense pas que ton rôle est fini. Raconte-leur les histoires de la Bible. Prie avec eux. Ce que tu sèmes peut porter du fruit longtemps."
     },
     {
-     "texte": "Dans nos familles africaines, beaucoup d'enfants sont élevés en grande partie par leurs grands-parents. Grand-mère, grand-père, ne pense pas que ton rôle est fini. Les histoires bibliques que tu racontes le soir, la prière que tu fais avec tes petits-enfants, ton exemple de foi, tout cela peut porter du fruit pendant des générations."
+     "sous_titre": "Pour toi, qui es seule à croire"
     },
     {
-     "sous_titre": "Une espérance pour la mère seule dans la foi"
-    },
-    {
-     "texte": "Et toi, la femme dont le mari n'est pas croyant, ou qui élève seule ses enfants : regarde Eunice. Tu ne peux peut-être pas organiser toute la maison comme tu le voudrais. Mais tu peux mettre la Parole dans le cœur de tes enfants. La foi sincère n'a pas besoin de conditions parfaites pour être transmise."
+     "texte": "Ton mari ne croit peut-être pas. Tu élèves peut-être tes enfants seule. Regarde Eunice. Tu ne peux pas tout changer dans la maison. Mais tu peux mettre la Parole de Dieu dans le cœur de tes enfants."
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Seul chrétien à la maison",
+   "titre": "Seul à croire sous ce toit",
    "references": [
-    "1 P 3:1-2",
-    "Ac 16:31",
-    "Col 3:13"
+    "1 Pierre 3:1-2",
+    "Actes 16:31"
    ],
    "blocs": [
     {
-     "sous_titre": "Gagner par la conduite"
+     "sous_titre": "Que ta vie parle"
     },
     {
-     "texte": "Beaucoup de nouveaux convertis sont seuls chrétiens dans leur famille : un mari incroyant, des parents hostiles, des frères qui se moquent. Pierre écrit aux femmes dont le mari n'obéit pas à la Parole : qu'ils soient gagnés sans parole par la conduite de leurs femmes, en voyant votre manière de vivre chaste et réservée. Ne prêche pas tout le temps. Vis. Sers. Aime. Ta transformation sera ton meilleur sermon."
+     "texte": "Tu es peut-être le seul chrétien de ta famille. On se moque de toi, ou on te rejette. Pierre parle aux femmes dont le mari ne croit pas. Il leur dit que leur conduite peut gagner leur mari, même sans paroles. Ne prêche donc pas tout le temps. Aide. Sers. Aime."
     },
     {
      "verset": "1 P 3:1-2"
     },
     {
-     "sous_titre": "Respecter sans renier"
+     "sous_titre": "Respecte ta famille, reste fidèle à Jésus"
     },
     {
-     "texte": "Respecte ta famille, aide aux tâches, honore tes parents. Mais ne renie pas ta foi : tu peux refuser avec respect de participer à des pratiques qui contredisent la Parole, comme des sacrifices aux ancêtres ou la consultation de devins. Fais-le avec douceur, explique simplement, et reste aimable."
+     "texte": "Honore tes parents. Fais ta part du travail. Mais tu peux refuser ce qui est contraire à la Parole de Dieu, comme un sacrifice aux ancêtres ou une visite chez un devin. Refuse avec douceur, et explique simplement pourquoi."
     },
     {
-     "sous_titre": "Prier avec foi pour sa maison"
+     "sous_titre": "Prie pour chaque personne"
     },
     {
-     "texte": "Le geôlier de Philippes a entendu cette promesse : crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille. Ce n'est pas une garantie automatique, mais c'est une promesse sur laquelle tu peux t'appuyer dans la prière. Prie chaque jour pour chaque membre de ta famille, par son nom. Dieu a commencé par toi ; il veut continuer."
+     "texte": "Le gardien de prison de Philippes a demandé comment être sauvé. Paul et Silas lui ont répondu : « Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille. » Chaque personne devra croire elle-même. Mais cette parole nous encourage à prier. Prie chaque jour pour chaque membre de ta famille, par son nom. Dieu a commencé par toi."
     },
     {
      "verset": "Ac 16:31"
@@ -475,7 +459,7 @@
     "Fiancer, doter, célébrer"
    ],
    "reponse": 1,
-   "explication": "« L'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair. » (Genèse 2:24)",
+   "explication": "C'est écrit dans Genèse 2:24.",
    "section": "2"
   },
   {
@@ -486,7 +470,7 @@
     "Son propre père"
    ],
    "reponse": 1,
-   "explication": "« Maris, aimez vos femmes, comme Christ a aimé l'Église. » (Éphésiens 5:25)",
+   "explication": "Le mari aime sa femme comme Christ a aimé l'Église (Éphésiens 5:25).",
    "section": "3"
   },
   {
@@ -497,11 +481,11 @@
     "Le pasteur seul"
    ],
    "reponse": 1,
-   "explication": "« Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison. » (Deutéronome 6:7)",
+   "explication": "Deutéronome 6:6-7.",
    "section": "4"
   },
   {
-   "question": "Que répond Jésus quand on lui demande si on peut répudier sa femme pour un motif quelconque ?",
+   "question": "Que répond Jésus quand on lui demande si on peut renvoyer sa femme pour n'importe quelle raison ?",
    "choix": [
     "Que c'est permis si on donne une lettre",
     "Que l'homme ne doit pas séparer ce que Dieu a joint",
@@ -525,8 +509,8 @@
   {
    "question": "Quelle faute Jacob a-t-il répétée après ses parents ?",
    "choix": [
-    "L'avarice",
-    "Le favoritisme : il aimait Joseph plus que ses autres fils",
+    "L'amour de l'argent",
+    "Il aimait Joseph plus que ses autres fils",
     "Le mensonge à son père"
    ],
    "reponse": 1,

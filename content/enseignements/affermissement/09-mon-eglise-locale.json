@@ -1,24 +1,24 @@
 {
  "id": "affermissement-9-mon-eglise-locale",
- "titre": "Ton église locale : ta nouvelle famille",
+ "titre": "Un charbon loin du feu",
  "serie": "Affermissement",
  "theme": "Affermissement",
  "auteur": "Yeshaya",
- "resume": "Neuvième leçon de « Former le disciple » : ce qu'est l'Église, pourquoi tout chrétien a besoin d'une église locale, ce que l'on y reçoit et ce que l'on y apporte, et comment y trouver sa place.",
+ "resume": "Ce qu'est l'Église, pourquoi tu as besoin d'elle, et comment y trouver ta place.",
  "decision": "Je m'engage dans une église locale : j'y vais fidèlement et j'y apporte ma part.",
  "image": "/assets/vie-chretienne/culte-louange.webp",
  "verset_de_base": "Hé 10:24-25",
- "lecture_minutes": 30,
+ "lecture_minutes": 25,
  "objectifs": [
   "Comprendre ce qu'est l'Église selon la Bible.",
   "Voir pourquoi un chrétien ne peut pas grandir seul.",
   "Découvrir ce que vivait la première Église.",
   "Trouver sa place et son service dans une église locale."
  ],
- "introduction": "Quand tu as donné ta vie à Jésus, tu n'es pas seulement devenu enfant de Dieu : tu es entré dans une famille. Beaucoup de gens disent : « Moi, j'ai ma foi personnelle, je prie chez moi, je n'ai pas besoin de l'église. » D'autres ont été blessés par des chrétiens et ont pris leurs distances. D'autres encore vont d'une église à l'autre sans jamais s'engager. La Bible nous montre pourtant que Jésus a voulu une Église, qu'il l'aime au point d'avoir donné sa vie pour elle, et que chaque croyant a besoin d'y être planté pour grandir. Dans cette leçon, nous allons voir ce qu'est l'Église, pourquoi elle est indispensable, et comment y trouver ta place.",
+ "introduction": "Un feu brûle dans la cour. Quelqu'un en retire un charbon, et le pose seul sur la terre. Le charbon est encore rouge. Quelques minutes plus tard, il est noir et froid. On le remet avec les autres, et il redevient rouge. Le chrétien ressemble à ce charbon.\n\nBeaucoup de gens disent : « J'ai ma foi. Je prie chez moi. Je n'ai pas besoin de l'église. » D'autres ont été blessés par des chrétiens, et ils sont partis. Pourtant, Jésus a voulu une Église. Il l'aime, et il a donné sa vie pour elle. Nous allons voir ce qu'est l'Église, pourquoi tu as besoin d'elle, et comment y trouver ta place.",
  "sections": [
   {
-   "titre": "Qu'est-ce que l'Église ?",
+   "titre": "Des personnes, pas des murs",
    "references": [
     "Matthieu 16:18",
     "Éphésiens 5:25",
@@ -26,22 +26,22 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Pas d'abord un bâtiment"
+     "sous_titre": "L'Église n'est pas un bâtiment"
     },
     {
-     "texte": "Le mot « église » fait souvent penser à un bâtiment. Mais dans la Bible, l'Église, ce sont des personnes : tous ceux qui ont été appelés hors du péché pour appartenir à Jésus-Christ. Le bâtiment n'est que le lieu où l'Église se rassemble. On peut détruire un temple ; on ne peut pas détruire l'Église de Jésus."
+     "texte": "Quand on dit « église », on pense souvent à un bâtiment. Dans la Bible, l'Église, ce sont des personnes. Ce sont tous ceux qui appartiennent à Jésus. Le bâtiment est seulement l'endroit où ils se réunissent. On peut casser un bâtiment. On ne peut pas détruire l'Église de Jésus."
     },
     {
-     "texte": "Jésus a dit : je bâtirai mon Église, et les portes du séjour des morts ne prévaudront point contre elle. Remarque : « mon » Église. Elle n'appartient ni au pasteur, ni à une famille, ni à une dénomination : elle appartient à Jésus."
+     "texte": "Jésus a dit : « Je bâtirai mon Église. » Il a dit « mon » Église. Elle n'appartient pas au pasteur, ni à une famille. Elle appartient à Jésus."
     },
     {
      "verset": "Mt 16:18"
     },
     {
-     "sous_titre": "Aimée de Christ"
+     "sous_titre": "Jésus l'aime"
     },
     {
-     "texte": "Paul écrit que Christ a aimé l'Église et s'est livré lui-même pour elle. On ne peut pas dire qu'on aime Jésus tout en méprisant ce qu'il aime au point d'y avoir donné sa vie."
+     "texte": "Paul écrit que Christ a aimé l'Église, et qu'il a donné sa vie pour elle. Si nous aimons Jésus, nous aimons aussi ce qu'il aime."
     },
     {
      "verset": "Ép 5:25"
@@ -50,7 +50,7 @@
      "sous_titre": "Un corps"
     },
     {
-     "texte": "La Bible compare l'Église à un corps, dont Christ est la tête, et dont nous sommes les membres, chacun pour sa part. Une main arrachée du corps ne peut pas vivre seule. Un chrétien coupé de l'Église s'affaiblit et se dessèche."
+     "texte": "La Bible compare l'Église à un corps. Christ est la tête, et nous sommes les membres. Une main coupée ne peut pas vivre seule. Un chrétien loin de l'Église s'affaiblit aussi."
     },
     {
      "verset": "1 Co 12:27"
@@ -59,24 +59,23 @@
    "numero": "1"
   },
   {
-   "titre": "Pourquoi je ne peux pas grandir seul",
+   "titre": "Seul, je refroidis",
    "references": [
     "Hébreux 10:24-25",
-    "Romains 12:5",
     "Éphésiens 2:19"
    ],
    "blocs": [
     {
-     "texte": "La Bible dit : n'abandonnons pas notre assemblée, comme c'est la coutume de quelques-uns ; mais exhortons-nous réciproquement. Déjà au premier siècle, certains prenaient l'habitude de ne plus venir. L'auteur de l'épître aux Hébreux les avertit, parce qu'il sait ce que l'on perd."
+     "texte": "Au temps des premiers chrétiens, certains ne venaient déjà plus aux réunions. La Bible les avertit. Elle nous demande de ne pas abandonner notre assemblée, et de nous encourager les uns les autres."
     },
     {
      "verset": "Hé 10:24-25"
     },
     {
-     "texte": "Pense à un charbon ardent dans un feu. Retire-le et pose-le à part : en quelques minutes, il s'éteint. Remets-le au milieu des autres, et il se rallume. Ainsi en est-il du chrétien : au milieu des frères, sa foi reste ardente ; seul, elle refroidit."
+     "texte": "Souviens-toi du charbon. Au milieu des frères et des sœurs, ta foi reste chaude. Quand tu restes seul longtemps, elle refroidit."
     },
     {
-     "texte": "Tu n'es plus un étranger : tu es de la maison de Dieu. Dans une famille, on se voit, on mange ensemble, on se soutient, on se reprend parfois. L'église locale est le lieu concret où cette famille se vit, avec de vraies personnes, avec leurs qualités et leurs défauts."
+     "texte": "Tu n'es plus un étranger. Tu fais partie de la maison de Dieu. Dans une famille, on se voit, on mange ensemble, on s'aide, et on se corrige parfois. L'église locale, c'est cette famille près de chez toi. Les gens y ont des qualités et des défauts, comme toi."
     },
     {
      "verset": "Ép 2:19"
@@ -85,46 +84,48 @@
    "numero": "2"
   },
   {
-   "titre": "Ce que vivait la première Église",
+   "titre": "Trois mille personnes et quatre habitudes",
    "references": [
-    "Actes 2:42-47"
+    "Actes 2:42",
+    "Matthieu 18:20",
+    "Actes 2:47"
    ],
    "blocs": [
     {
-     "texte": "Juste après la Pentecôte, trois mille personnes se convertirent. Luc décrit comment vivaient ces nouveaux croyants. C'est un modèle pour toutes les églises."
+     "texte": "Le jour de la Pentecôte, environ trois mille personnes ont cru en Jésus. Luc raconte comment elles vivaient ensuite. Elles avaient quatre habitudes."
     },
     {
      "verset": "Ac 2:42"
     },
     {
-     "sous_titre": "L'enseignement"
+     "sous_titre": "Elles apprenaient"
     },
     {
-     "texte": "Ils persévéraient dans l'enseignement des apôtres : ils voulaient apprendre la Parole. L'église est le lieu où l'on est enseigné et où l'on grandit dans la connaissance de Dieu."
+     "texte": "Elles écoutaient l'enseignement des apôtres. Elles voulaient connaître la Parole de Dieu. À l'église, nous venons aussi pour apprendre."
     },
     {
-     "sous_titre": "La communion fraternelle"
+     "sous_titre": "Elles partageaient leur vie"
     },
     {
-     "texte": "Ils vivaient ensemble, partageaient leurs biens, prenaient leurs repas avec joie et simplicité. L'église n'est pas un spectacle que l'on regarde, mais une famille dont on fait partie."
+     "texte": "Elles mangeaient ensemble avec joie. Elles partageaient ce qu'elles avaient. L'église n'est pas un spectacle qu'on regarde. C'est une famille."
     },
     {
-     "sous_titre": "La fraction du pain"
+     "sous_titre": "Elles rompaient le pain"
     },
     {
-     "texte": "Ils célébraient la cène, en souvenir de la mort de Jésus. Nous verrons dans une prochaine leçon le sens du baptême et de la cène."
+     "texte": "Elles prenaient ensemble le repas du Seigneur, pour se souvenir de la mort de Jésus. La leçon « La nuit où il fut livré » t'expliquera ce repas."
     },
     {
-     "sous_titre": "Les prières"
+     "sous_titre": "Elles priaient"
     },
     {
-     "texte": "Ils priaient ensemble. La prière en commun a une force particulière : Jésus a promis d'être au milieu de deux ou trois réunis en son nom."
+     "texte": "Elles priaient ensemble. Jésus a promis d'être là quand deux ou trois personnes se réunissent en son nom."
     },
     {
      "verset": "Mt 18:20"
     },
     {
-     "texte": "Et le résultat ? Le Seigneur ajoutait chaque jour à l'Église ceux qui étaient sauvés. Une église vivante attire les perdus."
+     "texte": "Et que s'est-il passé ? Chaque jour, d'autres personnes étaient sauvées et rejoignaient l'Église. Une église vivante attire ceux qui sont perdus."
     },
     {
      "verset": "Ac 2:47"
@@ -133,7 +134,7 @@
    "numero": "3"
   },
   {
-   "titre": "Ce que je reçois, ce que j'apporte",
+   "titre": "Deux mains ouvertes",
    "references": [
     "Éphésiens 4:11-12",
     "1 Pierre 4:10",
@@ -141,28 +142,28 @@
    ],
    "blocs": [
     {
-     "sous_titre": "Je reçois"
+     "sous_titre": "Une main pour recevoir"
     },
     {
-     "texte": "Dieu a donné à l'Église des serviteurs : apôtres, prophètes, évangélistes, pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère. À l'église, tu reçois l'enseignement, l'encouragement, la correction, la prière dans les moments difficiles, et l'exemple de chrétiens plus avancés."
+     "texte": "Dieu a donné des serviteurs à l'Église : des apôtres, des prophètes, des évangélistes, des pasteurs et des docteurs. Un docteur, ici, c'est quelqu'un qui enseigne la Bible. À l'église, tu reçois un enseignement, des encouragements et des corrections. Tu reçois aussi la prière des autres quand ta vie est difficile."
     },
     {
      "verset": "Ép 4:11-12"
     },
     {
-     "sous_titre": "J'apporte"
+     "sous_titre": "Une main pour donner"
     },
     {
-     "texte": "Mais l'église n'est pas seulement un lieu où l'on reçoit. Pierre écrit : que chacun de vous mette au service des autres le don qu'il a reçu. Chaque membre a quelque chose à donner : accueillir, chanter, prier, nettoyer, enseigner les enfants, visiter les malades, encourager, aider financièrement. Une église où seuls quelques-uns servent est une église fatiguée."
+     "texte": "On ne vient pas seulement pour recevoir. Pierre dit que chacun doit mettre son don au service des autres. Tu peux accueillir, chanter, prier, nettoyer, enseigner les enfants ou visiter les malades. Quand quelques personnes font tout le travail, elles se fatiguent. Prends ta part."
     },
     {
      "verset": "1 Pi 4:10"
     },
     {
-     "sous_titre": "Honorer ses conducteurs"
+     "sous_titre": "Respecte tes responsables"
     },
     {
-     "texte": "La Bible demande d'avoir de la considération pour ceux qui nous dirigent dans le Seigneur, et de leur faciliter la tâche, car ils veillent sur nos âmes. Prie pour ton pasteur, encourage-le, et quand tu n'es pas d'accord, parle-lui avec respect plutôt que de critiquer derrière lui."
+     "texte": "Tes responsables veillent sur ton âme. Prie pour ton pasteur, et encourage-le. Si tu n'es pas d'accord avec lui, parle-lui avec respect. Ne le critique pas derrière son dos."
     },
     {
      "verset": "Hé 13:17"
@@ -172,80 +173,77 @@
   },
   {
    "numero": "5",
-   "titre": "Les mauvaises raisons de quitter son église",
+   "titre": "Avant de claquer la porte",
    "references": [
-    "He 13:17",
-    "1 Co 1:10-13",
-    "Pr 18:1"
+    "1 Corinthiens 1:10-13",
+    "Proverbes 18:1",
+    "Hébreux 13:17"
    ],
    "blocs": [
     {
-     "sous_titre": "Partir pour une blessure"
+     "sous_titre": "Je suis blessé"
     },
     {
-     "texte": "On quitte souvent son église parce qu'on a été blessé : le pasteur ne nous a pas visités, on n'a pas été choisi pour un service, un frère a dit une parole dure. Avant de partir, va parler à la personne concernée, comme Jésus l'a enseigné. Si tu pars sans régler, tu emportes ta blessure dans la prochaine église."
+     "texte": "On quitte souvent une église à cause d'une blessure. Le pasteur n'est pas venu nous voir. On ne nous a pas choisis pour un service. Un frère a dit une parole dure. Avant de partir, va parler à la personne. Si tu pars sans régler le problème, tu emportes ta blessure dans la prochaine église."
     },
     {
-     "sous_titre": "Suivre un homme"
+     "sous_titre": "Je suis un homme célèbre"
     },
     {
-     "texte": "À Corinthe, chacun disait : « Moi, je suis de Paul ! Et moi, d'Apollos ! Et moi, de Céphas ! » Paul a répondu : « Christ est-il divisé ? » Beaucoup changent d'église pour suivre un prédicateur célèbre, une chorale, un « prophète ». L'église n'est pas un fan-club. Elle est la famille de Dieu."
+     "texte": "À Corinthe, l'un disait : « Moi, je suis de Paul ! » Un autre disait : « Et moi, d'Apollos ! » Paul leur a demandé : « Christ est-il divisé ? » Aujourd'hui aussi, on change d'église pour suivre un prédicateur célèbre ou une chorale. Mais l'Église n'appartient pas à un homme. Elle est la famille de Dieu."
     },
     {
      "verset": "1 Co 1:10-13"
     },
     {
-     "sous_titre": "S'isoler"
+     "sous_titre": "Je veux rester seul"
     },
     {
-     "texte": "Celui qui se tient à l'écart cherche ce qui lui plaît, il s'irrite contre tout ce qui est sage. Il y a de bonnes raisons de changer d'église : un faux enseignement, un péché grave couvert par les responsables, un déménagement. Mais il n'y a aucune bonne raison de n'appartenir à aucune église."
+     "texte": "Il y a de bonnes raisons de changer d'église. On déménage. On découvre un faux enseignement. Les responsables cachent un péché grave. Mais ne reste pas sans église. Cherche une autre famille chrétienne."
     },
     {
      "verset": "Pr 18:1"
     },
     {
-     "sous_titre": "Se soumettre à ses conducteurs"
+     "sous_titre": "Obéir, mais pas les yeux fermés"
     },
     {
-     "texte": "Obéissez à vos conducteurs et ayez pour eux de la déférence, car ils veillent sur vos âmes comme devant en rendre compte. Cette soumission n'est pas aveugle : elle s'arrête là où un responsable demande de désobéir à la Parole. Mais dans le cours normal de la vie d'église, le chrétien honore ses responsables, prie pour eux et facilite leur travail."
+     "texte": "La Bible nous demande d'obéir à nos responsables. Mais cette obéissance a une limite. Si un responsable te demande de désobéir à la Parole de Dieu, tu dois refuser. Pour le reste, respecte-le, et rends son travail plus facile."
     },
     {
-     "verset": "He 13:17"
+     "verset": "Hé 13:17"
     }
    ]
   },
   {
    "numero": "6",
-   "titre": "La joie d'aller à la maison de Dieu",
+   "titre": "La joie du dimanche matin",
    "references": [
-    "Ps 122:1-2",
-    "Ps 84:2-6",
-    "Ps 84:11"
+    "Psaume 122:1-2",
+    "Psaume 84:2-6",
+    "Psaume 84:11"
    ],
    "blocs": [
     {
-     "sous_titre": "« Allons à la maison de l'Éternel »"
+     "sous_titre": "David était content d'y aller"
     },
     {
-     "texte": "David a écrit un petit psaume pour les pèlerins qui montaient à Jérusalem pour les fêtes : je suis dans la joie quand on me dit : allons à la maison de l'Éternel ! Nos pieds s'arrêtent dans tes portes, Jérusalem !"
+     "texte": "David dit : « Je suis dans la joie quand on me dit : Allons à la maison de l'Éternel ! »"
     },
     {
      "verset": "Ps 122:1-2"
     },
     {
-     "texte": "Pour beaucoup de chrétiens, aller à l'église est devenu une obligation, une habitude, parfois une corvée. On arrive en retard, on regarde l'heure, on sort vite. David, lui, était dans la joie à l'idée même d'y aller. Ce n'était pas pour le bâtiment, mais pour la présence de Dieu au milieu de son peuple."
+     "texte": "Pour certains chrétiens, le culte est devenu une corvée. Ils arrivent en retard. Ils regardent l'heure. Ils sortent vite. David, lui, était heureux avant même de partir. Il allait rencontrer Dieu avec son peuple."
     },
     {
-     "sous_titre": "Mon âme soupire"
+     "sous_titre": "Plus heureux que l'oiseau"
     },
     {
-     "texte": "Les fils de Koré ont écrit : que tes demeures sont aimables, Éternel des armées ! Mon âme soupire et languit après les parvis de l'Éternel. Le passereau même trouve une maison, et l'hirondelle un nid où elle dépose ses petits, tes autels, Éternel des armées ! Heureux ceux qui habitent ta maison ! Ils peuvent te célébrer encore. Heureux ceux qui placent en toi leur appui ! Ils trouvent dans leur cœur des chemins tout tracés."
+     "texte": "Dans un autre psaume, un homme pense aux oiseaux qui font leur nid près de l'autel de Dieu. Il voudrait être là, comme eux. Il dit qu'un seul jour dans la maison de Dieu vaut mieux que mille jours ailleurs."
     },
     {
      "verset": "Ps 84:2-6"
-    },
-    {
-     "texte": "Le psalmiste envie même les oiseaux qui font leur nid près de l'autel. Il voudrait être là tout le temps. Et il ajoute : mieux vaut un jour dans tes parvis que mille ailleurs ; je préfère me tenir sur le seuil de la maison de mon Dieu, plutôt que d'habiter sous les tentes de la méchanceté."
     },
     {
      "verset": "Ps 84:11"
@@ -254,181 +252,162 @@
      "sous_titre": "Retrouver la joie"
     },
     {
-     "texte": "Si tu as perdu la joie d'aller à l'église, demande-toi pourquoi. Est-ce une blessure ? Une fatigue ? Un péché qui éloigne de Dieu ? Une église où l'on ne rencontre plus Dieu ? Chacune de ces causes a sa réponse. Mais ne te contente pas de l'indifférence. Demande à Dieu de te redonner la joie du psalmiste. Prépare ton cœur le samedi soir. Prie avant de partir. Arrive à l'heure. Viens pour rencontrer Dieu et servir tes frères, pas seulement pour regarder."
+     "texte": "As-tu perdu cette joie ? Demande-toi pourquoi. Tu es peut-être blessé ou fatigué. Un péché t'éloigne peut-être de Dieu. Parles-en à Dieu, et demande-lui de te rendre la joie."
     },
     {
-     "texte": "On raconte l'histoire d'une vieille femme qui marchait chaque dimanche sept kilomètres à pied pour aller au culte, sous le soleil ou sous la pluie. Un jeune homme qui avait une moto et habitait à cinq minutes de l'église arrivait souvent en retard, et parfois ne venait pas. Un jour, il lui a proposé de la transporter. Elle a souri : « Merci, mon fils. Mais pendant ces sept kilomètres, je prépare mon cœur. Quand j'arrive, je suis prête à rencontrer Dieu. » Le jeune homme a compris que ce n'était pas la distance qui faisait la différence, mais le désir."
+     "texte": "Prépare ton cœur le samedi soir. Prie avant de partir. Arrive à l'heure. Viens pour rencontrer Dieu, et pour servir tes frères et tes sœurs."
     }
    ]
   },
   {
    "numero": "7",
-   "titre": "Corinthe : une église imparfaite que Paul appelle sainte",
+   "titre": "Des saints qui se disputent",
    "references": [
-    "1 Co 1:2",
-    "1 Co 1:4-9",
-    "1 Co 3:1-3",
-    "2 Co 2:4"
+    "1 Corinthiens 3:1-3",
+    "1 Corinthiens 1:2",
+    "1 Corinthiens 1:4-9",
+    "2 Corinthiens 2:4"
    ],
    "blocs": [
     {
      "sous_titre": "Une église pleine de problèmes"
     },
     {
-     "texte": "L'église de Corinthe avait de nombreux problèmes : divisions entre groupes qui se réclamaient de différents prédicateurs, un cas d'immoralité grave toléré, des procès entre frères, le désordre dans la Cène, des disputes sur les dons spirituels, et même des membres qui doutaient de la résurrection. Si une église aujourd'hui avait tous ces problèmes, beaucoup de chrétiens la quitteraient."
-    },
-    {
-     "texte": "Paul lui-même dit : je n'ai pu vous parler comme à des hommes spirituels, mais comme à des hommes charnels, comme à des enfants en Christ. Car il y a parmi vous de la jalousie et des disputes."
+     "texte": "L'église de Corinthe avait beaucoup de problèmes. Les gens formaient des groupes et se disputaient. Des frères se faisaient des procès. Un homme vivait dans un péché sexuel grave, et l'église ne disait rien. Certains prenaient mal le repas du Seigneur. Beaucoup de gens, aujourd'hui, quitteraient une telle église."
     },
     {
      "verset": "1 Co 3:1-3"
     },
     {
-     "sous_titre": "Mais Paul les appelle saints"
+     "sous_titre": "Paul les appelle « saints »"
     },
     {
-     "texte": "Et pourtant, regarde comment Paul commence sa lettre : à l'Église de Dieu qui est à Corinthe, à ceux qui ont été sanctifiés en Jésus-Christ, appelés à être saints."
+     "texte": "Regarde pourtant comment Paul commence sa lettre. Il dit qu'ils sont l'Église de Dieu, et qu'ils sont appelés à être saints."
     },
     {
      "verset": "1 Co 1:2"
     },
     {
-     "texte": "Il ajoute : je rends à mon Dieu de continuelles actions de grâces à votre sujet, pour la grâce de Dieu qui vous a été accordée en Jésus-Christ. Il vous affermira aussi jusqu'à la fin, pour que vous soyez irréprochables au jour de notre Seigneur Jésus-Christ. Dieu est fidèle."
+     "texte": "Puis il remercie Dieu pour eux. Il dit que Dieu est fidèle, et qu'il les gardera jusqu'à la fin."
     },
     {
      "verset": "1 Co 1:4-9"
     },
     {
-     "texte": "Paul ne ferme pas les yeux sur les problèmes : il va les traiter un par un, avec fermeté, dans le reste de la lettre. Mais il commence par remercier Dieu, par rappeler ce que ces chrétiens sont en Christ, et par affirmer que Dieu est fidèle et achèvera son œuvre."
+     "texte": "Paul ne ferme pas les yeux. Dans la suite de la lettre, il parle de chaque problème avec fermeté. Mais il commence par remercier Dieu."
     },
     {
-     "sous_titre": "Écrire avec des larmes"
+     "sous_titre": "Il a écrit en pleurant"
     },
     {
-     "texte": "Plus tard, Paul écrit dans une autre lettre : c'est dans une grande affliction, le cœur angoissé, et avec beaucoup de larmes, que je vous ai écrit, non pas afin que vous fussiez attristés, mais afin que vous connussiez l'amour extrême que j'ai pour vous."
+     "texte": "Plus tard, Paul leur dit qu'il a écrit une autre lettre avec beaucoup de larmes. Il ne voulait pas les rendre tristes. Il voulait leur montrer son amour."
     },
     {
      "verset": "2 Co 2:4"
     },
     {
-     "sous_titre": "La leçon pour nous"
+     "sous_titre": "Et ton église ?"
     },
     {
-     "texte": "Il n'existe pas d'église parfaite. Si tu en trouvais une, elle cesserait de l'être le jour où tu y entrerais, parce que tu n'es pas parfait non plus. L'Église est un hôpital pour pécheurs, pas un musée pour saints. Aime ton église réelle, avec ses défauts, comme Paul aimait Corinthe. Prie pour elle, rends grâces pour ce que Dieu y fait, et contribue humblement à corriger ce qui doit l'être, au lieu de critiquer de loin."
+     "texte": "Aucune église n'est parfaite. D'ailleurs, toi non plus, tu n'es pas parfait. L'Église ressemble à un hôpital : on y trouve des gens que Jésus est en train de guérir. Aime ton église comme elle est. Prie pour elle. Aide-la à changer, au lieu de la critiquer de loin."
     }
    ]
   },
   {
    "numero": "8",
-   "titre": "Thessalonique : une église qui rayonne",
+   "titre": "L'église dont tout le monde parlait",
    "references": [
-    "1 Th 1:2-10",
-    "1 Th 2:13"
+    "1 Thessaloniciens 1:2-10",
+    "1 Thessaloniciens 2:13"
    ],
    "blocs": [
     {
      "sous_titre": "Une église toute jeune"
     },
     {
-     "texte": "Paul n'était resté que quelques semaines à Thessalonique avant d'être chassé par la persécution. Il a laissé derrière lui une église toute jeune, composée de nouveaux convertis. Il était inquiet. Mais quand il a eu de leurs nouvelles, il a écrit avec joie : nous rendons continuellement grâces à Dieu pour vous tous, faisant mention de vous dans nos prières, nous rappelant sans cesse l'œuvre de votre foi, le travail de votre charité, et la fermeté de votre espérance en notre Seigneur Jésus-Christ."
+     "texte": "Paul est resté peu de temps à Thessalonique. Des gens violents l'ont obligé à partir. Il a laissé une église toute jeune, et il était inquiet pour elle. Puis il a reçu de bonnes nouvelles. Ces nouveaux chrétiens tenaient ferme."
     },
     {
      "verset": "1 Th 1:2-10"
     },
     {
-     "sous_titre": "Un modèle pour les autres"
+     "sous_titre": "Leur vie parlait"
     },
     {
-     "texte": "Paul continue : vous êtes devenus un modèle pour tous les croyants de la Macédoine et de l'Achaïe. Non seulement la parole du Seigneur a retenti de chez vous dans la Macédoine et dans l'Achaïe, mais votre foi en Dieu s'est fait connaître en tout lieu. On raconte comment vous vous êtes convertis à Dieu, en abandonnant les idoles pour servir le Dieu vivant et vrai, et pour attendre des cieux son Fils."
+     "texte": "Partout, on racontait ce qui s'était passé dans cette ville. Des gens avaient quitté leurs idoles pour servir le Dieu vivant. Une idole, c'est un faux dieu. Leur vie avait changé, et tout le monde le voyait."
     },
     {
-     "texte": "Les gens racontaient ce qui s'était passé à Thessalonique : des personnes avaient abandonné leurs idoles, leurs statues, leurs pratiques païennes, pour servir le Dieu vivant. Leur transformation était visible, et leur réputation a voyagé dans toute la région."
+     "sous_titre": "Leur secret"
     },
     {
-     "sous_titre": "Recevoir la Parole comme la parole de Dieu"
-    },
-    {
-     "texte": "Paul ajoute : c'est pourquoi nous rendons continuellement grâces à Dieu de ce qu'en recevant la parole de Dieu, que nous vous avons fait entendre, vous l'avez reçue, non comme la parole des hommes, mais, ainsi qu'elle l'est véritablement, comme la parole de Dieu, qui agit en vous qui croyez."
+     "texte": "Quand Paul leur annonçait la Parole, ils ne disaient pas : « Ce sont les paroles d'un homme. » Ils la recevaient comme la parole de Dieu. Et cette parole les changeait."
     },
     {
      "verset": "1 Th 2:13"
     },
     {
-     "texte": "Le secret de l'église de Thessalonique : elle recevait la prédication comme la parole de Dieu, pas comme un simple discours humain. Quand une église écoute ainsi la Parole, elle est transformée, et elle transforme son entourage."
+     "sous_titre": "Que dit ton quartier ?"
     },
     {
-     "sous_titre": "Ce que ta ville dit de ton église"
-    },
-    {
-     "texte": "Que disent les gens de ton quartier sur ton église ? Qu'elle fait beaucoup de bruit le soir ? Qu'elle demande beaucoup d'argent ? Qu'elle est pleine de disputes ? Ou bien : « Ces gens-là ont changé, ils aident les pauvres, ils sont honnêtes, leurs familles sont unies » ? Une église locale peut devenir, comme Thessalonique, un modèle pour toute une région."
+     "texte": "Que disent les voisins de ton église ? Disent-ils qu'elle fait du bruit, qu'elle demande de l'argent ou qu'elle est pleine de disputes ? Ou disent-ils : « Ces gens ont changé. Ils sont honnêtes. Ils aident les pauvres » ? Une petite église peut devenir un exemple pour toute une région."
     }
    ]
   },
   {
    "numero": "9",
-   "titre": "Sardes et Philadelphie : une église vivante ou morte ?",
+   "titre": "Trois lettres de Jésus",
    "references": [
-    "Ap 3:1-3",
-    "Ap 3:7-11",
-    "Ap 3:15-17"
+    "Apocalypse 3:1-3",
+    "Apocalypse 3:7-11",
+    "Apocalypse 3:15-17"
    ],
    "blocs": [
     {
-     "sous_titre": "Sardes : une réputation de vie"
+     "sous_titre": "Sardes : elle semblait vivante"
     },
     {
-     "texte": "Dans l'Apocalypse, Jésus envoie des lettres à sept églises d'Asie. À l'église de Sardes, il dit : je connais tes œuvres. Je sais que tu passes pour être vivant, et tu es mort. Sois vigilant, et affermis le reste qui est près de mourir ; car je n'ai pas trouvé tes œuvres parfaites devant mon Dieu. Rappelle-toi donc comment tu as reçu et entendu, et garde, et repens-toi."
+     "texte": "Dans l'Apocalypse, Jésus envoie des lettres à sept églises. Il dit à celle de Sardes : « Je sais que tu passes pour être vivant, et tu es mort. » Tout le monde pensait que cette église allait bien. Mais Jésus voyait le cœur. Une église peut avoir beaucoup d'activités et de musique, et très peu de prière et d'amour."
     },
     {
      "verset": "Ap 3:1-3"
     },
     {
-     "texte": "Tu passes pour être vivant, et tu es mort. Sardes avait une bonne réputation : peut-être beaucoup de membres, de belles activités, de beaux bâtiments. Mais Jésus voyait au-delà des apparences. La vie spirituelle s'était éteinte. Beaucoup d'églises aujourd'hui sont comme Sardes : beaucoup d'activités, de programmes, de musique, mais peu de prière, peu de repentance, peu d'amour réel."
+     "sous_titre": "Philadelphie : petite et fidèle"
     },
     {
-     "sous_titre": "Philadelphie : peu de puissance, beaucoup de fidélité"
-    },
-    {
-     "texte": "À l'église de Philadelphie, Jésus dit : je connais tes œuvres. Voici, parce que tu as peu de puissance, et que tu as gardé ma parole, et que tu n'as pas renié mon nom, j'ai mis devant toi une porte ouverte, que personne ne peut fermer. Parce que tu as gardé la parole de la persévérance en moi, je te garderai aussi à l'heure de la tentation. Je viens bientôt. Retiens ce que tu as, afin que personne ne prenne ta couronne."
+     "texte": "L'église de Philadelphie avait peu de force. Mais elle gardait la parole de Jésus, et elle n'avait pas renié son nom. Renier, c'est dire : « Je ne le connais pas. » Jésus ne lui fait aucun reproche. Il ouvre devant elle une porte que personne ne peut fermer."
     },
     {
      "verset": "Ap 3:7-11"
     },
     {
-     "texte": "Philadelphie n'était pas une grande église. Elle avait peu de puissance. Mais elle était fidèle : elle gardait la Parole, elle ne reniait pas le nom de Jésus. Et Jésus ne lui fait aucun reproche. Il lui ouvre une porte que personne ne peut fermer."
+     "sous_titre": "Laodicée : ni froide ni chaude"
     },
     {
-     "sous_titre": "Laodicée : ni froid ni bouillant"
-    },
-    {
-     "texte": "La dernière des sept lettres est adressée à Laodicée, une ville riche. Jésus lui dit : je connais tes œuvres. Je sais que tu n'es ni froid ni bouillant. Puisses-tu être froid ou bouillant ! Ainsi, parce que tu es tiède, et que tu n'es ni froid ni bouillant, je te vomirai de ma bouche. Parce que tu dis : je suis riche, je me suis enrichi, et je n'ai besoin de rien, et parce que tu ne sais pas que tu es malheureux, misérable, pauvre, aveugle et nu."
+     "texte": "Laodicée se croyait riche. Elle disait qu'elle n'avait besoin de rien. Mais Jésus lui dit qu'elle est tiède. Une église devient tiède quand elle ne sent plus le besoin de prier, et quand elle ne pleure plus pour les perdus."
     },
     {
      "verset": "Ap 3:15-17"
     },
     {
-     "texte": "Laodicée était satisfaite d'elle-même. Elle avait de l'argent, du confort, et pensait ne manquer de rien. Mais elle était tiède : ni vraiment contre Dieu, ni vraiment brûlante pour lui. La tiédeur est peut-être le danger le plus courant pour une église établie et confortable. Quand une église n'a plus besoin de prier, plus besoin de pleurer pour les perdus, plus besoin de Dieu, elle devient Laodicée."
-    },
-    {
      "sous_titre": "Ce que Jésus regarde"
     },
     {
-     "texte": "Jésus ne regarde pas d'abord la taille d'une église, ni la richesse de ses membres, ni la célébrité de son pasteur. Il regarde la fidélité à sa Parole, l'amour, la vie spirituelle réelle. Une petite église de quartier, fidèle et humble, peut être plus précieuse à ses yeux qu'une grande église brillante mais morte. Si tu es dans une petite église, ne la méprise pas. Si tu es dans une grande église, ne te glorifie pas. Demande-toi simplement : sommes-nous Sardes ou Philadelphie ?"
+     "texte": "Jésus ne regarde pas d'abord le nombre de chaises. Il ne regarde pas si le pasteur est célèbre. Il regarde la fidélité, l'amour et la vraie vie avec Dieu. Es-tu dans une petite église ? Ne la méprise pas. Es-tu dans une grande église ? Ne te vante pas. Demande-toi : « Que nous écrirait Jésus ? »"
     }
    ]
   },
   {
-   "titre": "Choisir et trouver sa place",
+   "titre": "Trouver ma place",
    "references": [
-    "1 Timothée 3:15",
-    "Colossiens 3:16"
+    "1 Timothée 3:15"
    ],
    "blocs": [
     {
-     "sous_titre": "Comment reconnaître une bonne église ?"
+     "sous_titre": "Reconnaître une bonne église"
     },
     {
-     "texte": "Aucune église n'est parfaite, car elle est faite de pécheurs pardonnés. Mais une église fidèle a quelques marques : Jésus-Christ y est annoncé comme le seul Sauveur ; la Bible y est enseignée et respectée ; on y appelle à la repentance et à la sainteté ; on y prie ; on s'y aime ; on n'y exploite pas les fidèles pour l'argent ; et les responsables y vivent ce qu'ils prêchent."
+     "texte": "Voici quelques signes d'une église fidèle. On y annonce Jésus comme le seul Sauveur. On y enseigne la Bible. On y appelle les gens à changer de vie. On y prie, et on s'y aime. On n'y exploite pas les gens pour leur argent. Les responsables vivent ce qu'ils enseignent."
     },
     {
      "verset": "1 Ti 3:15"
@@ -437,13 +416,13 @@
      "sous_titre": "S'engager"
     },
     {
-     "texte": "Une fois que tu as trouvé une église fidèle, engage-toi. Viens régulièrement, pas seulement quand tu as un problème. Fais connaissance avec le pasteur et avec quelques frères et sœurs. Entre dans un petit groupe de prière ou d'étude biblique. Propose ton aide. Et persévère, même quand tu es déçu : c'est en restant planté qu'on porte du fruit."
+     "texte": "Quand tu as trouvé une église fidèle, engage-toi. Viens chaque semaine, et pas seulement quand tu as un problème. Fais connaissance avec le pasteur et avec quelques frères et sœurs. Entre dans un petit groupe. Propose ton aide. Et reste, même quand tu es déçu."
     },
     {
      "sous_titre": "Quand on a été blessé"
     },
     {
-     "texte": "Si tu as été blessé par des chrétiens, ce n'est pas une raison pour abandonner la famille de Dieu. Parles-en, pardonne, et laisse Dieu te guérir. Jésus n'a pas abandonné ses disciples quand ils l'ont déçu ; il les a restaurés. Il veut faire de même avec toi."
+     "texte": "Des chrétiens t'ont peut-être fait du mal. C'est une vraie douleur. Parles-en à une personne de confiance, et laisse Dieu te guérir. Pardonner ne veut pas dire que le mal n'était pas grave. Les disciples ont abandonné Jésus la nuit de son arrestation. Pourtant, il est revenu vers eux. Il veut aussi prendre soin de toi. Ne reste pas loin du feu."
     }
    ],
    "numero": "10"
@@ -472,13 +451,13 @@
     "Un club religieux"
    ],
    "reponse": 1,
-   "explication": "Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part (1 Corinthiens 12:27).",
+   "explication": "Nous sommes le corps de Christ (1 Corinthiens 12:27).",
    "section": "1"
   },
   {
    "question": "Que faisaient les premiers chrétiens ?",
    "choix": [
-    "Ils persévéraient dans l'enseignement, la communion, la fraction du pain et les prières",
+    "Ils apprenaient, partageaient leur vie, rompaient le pain et priaient ensemble",
     "Ils restaient chacun chez soi",
     "Ils se réunissaient seulement à Pâques"
    ],
@@ -494,7 +473,7 @@
     "Seulement de l'argent"
    ],
    "reponse": 1,
-   "explication": "Que chacun de vous mette au service des autres le don qu'il a reçu (1 Pierre 4:10).",
+   "explication": "Chacun met son don au service des autres (1 Pierre 4:10).",
    "section": "4"
   },
   {
