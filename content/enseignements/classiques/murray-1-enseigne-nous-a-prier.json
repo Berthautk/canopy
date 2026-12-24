@@ -6,11 +6,17 @@
  "auteur": "Andrew Murray",
  "resume": "Jésus a ouvert une école de prière. Elle est toujours ouverte. Viens t'inscrire.",
  "decision": "Je demande à Jésus de m'apprendre à prier, comme ses disciples l'ont fait.",
- "image": "/assets/priere/mains-levees.webp",
+ "image": "/assets/jesus/jesus-en-priere.webp",
  "verset_de_base": "Lc 11:1",
- "lecture_minutes": 9,
+ "lecture_minutes": 12,
  "titre_original": "With Christ in the School of Prayer, première leçon : « Lord, teach us to pray », or, The Only Teacher (1885)",
- "introduction": "As-tu déjà eu envie de mieux prier, sans savoir comment faire ? Les disciples de Jésus ont connu cela. Un jour, ils lui ont demandé : « Seigneur, enseigne-nous à prier. »\n\nAndrew Murray était pasteur en Afrique du Sud. En 1885, il a écrit un livre sur la prière. Voici ce qu'il dit dans sa première leçon, avec des mots simples. Tu verras pourquoi nous devons apprendre à prier, et pourquoi Jésus est le meilleur maître.",
+ "objectifs": [
+  "Comprendre pourquoi la prière s'apprend.",
+  "Voir la différence entre une prière récitée et une prière qui s'appuie sur Dieu.",
+  "Savoir pourquoi Jésus est le meilleur maître.",
+  "Commencer un mois à son école, avec un moment fixe chaque jour."
+ ],
+ "introduction": "As-tu déjà eu envie de mieux prier, sans savoir comment faire ? Les disciples de Jésus ont connu cela. Un jour, ils lui ont demandé : « Seigneur, enseigne-nous à prier. »\n\nAndrew Murray était pasteur en Afrique du Sud. En 1885, il a écrit un livre sur la prière. Voici ce qu'il dit dans sa première leçon, avec des mots simples. Nous le suivrons pas à pas. D'abord, nous regarderons les disciples regarder Jésus. Puis nous verrons ce qu'est la prière, et pourquoi elle devient parfois difficile. Enfin, nous rencontrerons le maître, et tu pourras t'inscrire à son école.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +39,21 @@
     },
     {
      "texte": "L'école de Jésus est toujours ouverte. Viens t'inscrire. Dis-lui aujourd'hui : « Seigneur, enseigne-nous à prier. »"
+    },
+    {
+     "sous_titre": "Ce que les disciples n'ont pas demandé"
+    },
+    {
+     "texte": "Remarque leur demande. Ils avaient vu Jésus parler à des foules entières. Ils l'avaient vu chasser des démons et guérir des malades. Ils auraient pu dire : « Apprends-nous à faire des miracles. » Ce jour-là, ils ont dit : « Apprends-nous à prier. »"
+    },
+    {
+     "texte": "Et remarque le moment. Ils ne l'ont pas interrompu. Ils ont attendu qu'il ait fini de prier. C'est en voyant quelqu'un prier que l'envie leur est venue."
+    },
+    {
+     "texte": "Peut-être que ton envie est née ainsi. Tu as entendu ta mère prier derrière un mur. Tu as vu un ancien de l'église fermer les yeux, et son visage t'a parlé. Tu t'es dit : « Moi, je ne sais pas prier comme cela. » Cette phrase n'est pas une honte. C'est la première phrase d'un élève."
+    },
+    {
+     "texte": "Mais que demandons-nous, au juste, quand nous disons « apprends-nous à prier » ? Regardons d'abord ce qu'est la prière."
     }
    ]
   },
@@ -72,6 +93,12 @@
     },
     {
      "texte": "Les promesses de Dieu sont aussi pour nous. Alors disons-lui : « Seigneur, apprends-nous à prier comme eux. »"
+    },
+    {
+     "texte": "Murray s'arrête sur deux petits mots de cette demande : « enseigne-nous ». Nous, avec notre fatigue, nos soucis et notre foi parfois si petite. Dieu nous a confié son travail, à nous aussi. Des gens autour de nous ont besoin que quelqu'un prie pour eux. Nous avons donc le droit de demander à apprendre."
+    },
+    {
+     "texte": "Tu es décidé. Tu commences. Et au bout de quelques jours, une surprise t'attend : c'est plus difficile que tu ne croyais."
     }
    ]
   },
@@ -99,6 +126,18 @@
     },
     {
      "texte": "Ne sois donc pas découragé si tu pries mal. Jésus veille sur toi, et il continue de t'apprendre. Il te demande une seule chose : accepte d'être un élève."
+    },
+    {
+     "sous_titre": "La difficulté n'est pas un échec"
+    },
+    {
+     "texte": "Murray dit une chose qui console. Cette difficulté arrive justement à ceux qui avancent. Celui qui ne prie jamais ne la rencontre pas. Le jour où tu découvres que tu ne sais pas prier, tu n'as pas reculé. Tu viens d'entrer en classe."
+    },
+    {
+     "texte": "Pense à quelqu'un qui apprend à coudre. Le premier jour, il croit que c'est simple. Le dixième jour, il voit que sa couture n'est pas droite. Son travail n'est pas devenu plus mauvais. C'est son œil qui est devenu meilleur."
+    },
+    {
+     "texte": "Il y a donc une grande question. Qui sera assez bon, et assez patient, pour nous apprendre ?"
     }
    ]
   },
@@ -142,6 +181,24 @@
     },
     {
      "verset": "1 P 2:5"
+    },
+    {
+     "sous_titre": "Un moment fixe"
+    },
+    {
+     "texte": "Voici une façon simple de commencer dès demain. Choisis une heure que tu peux tenir, même courte. Lis une parole de Jésus, une seule. Dis-lui ce que tu as compris, et ce que tu n'as pas compris. Puis reste un peu en silence avant de te lever."
+    },
+    {
+     "texte": "Si tu manques un jour, reviens le lendemain. À l'école, l'élève absent ne perd pas sa place."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La prière est assez simple pour un enfant, et assez grande pour toute une vie. Si tu trouves cela difficile, tu n'es pas mauvais : tu apprends. Ton maître a prié avant toi, il prie pour toi, et il est patient."
+    },
+    {
+     "texte": "Les disciples ont osé une phrase, un jour, près de Jésus qui se relevait. L'école est toujours ouverte. Dis-la à ton tour."
     }
    ]
   },

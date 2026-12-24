@@ -3,11 +3,17 @@
  "titre": "L'offrande laissée devant l'autel",
  "resume": "Un homme vient prier, et il se souvient de son frère. Dieu accepte d'attendre. Pourquoi le pardon ouvre le chemin à nos prières.",
  "decision": "Je pardonne, et je vais demander pardon. Puis je reviens prier.",
- "image": "/assets/vie-chretienne/priere-au-pied-de-la-croix.webp",
+ "image": "/assets/evangelisation/priere-pour-quelqu-un.webp",
  "verset_de_base": "Mc 11:25",
- "lecture_minutes": 16,
+ "lecture_minutes": 15,
  "titre_original": "With Christ in the School of Prayer, quatorzième leçon : « When ye stand praying, forgive », or, Prayer and Love",
- "introduction": "Un homme a marché longtemps pour arriver au temple. Il amène un animal pour l'offrir à Dieu. Devant l'autel, un souvenir lui revient. Il revoit le visage de son frère, et il se rappelle ce qu'il lui a fait.\n\nJésus lui dit de laisser son offrande là, et d'aller d'abord faire la paix. Dieu accepte donc d'attendre devant un autel, pour que deux frères se parlent.\n\nJésus répète la même chose dans son enseignement sur la prière : « lorsque vous êtes debout faisant votre prière, si vous avez quelque chose contre quelqu'un, pardonnez » (Marc 11:25). Andrew Murray s'arrête sur ce petit mot, « pardonnez ». Il pense que beaucoup de nos prières restent faibles parce que nous n'avons pas pardonné.",
+ "objectifs": [
+  "Comprendre pourquoi Jésus lie le pardon et la prière.",
+  "Savoir ce que pardonner veut dire, et ce que cela ne veut pas dire.",
+  "Voir que ta vie de tous les jours parle dans ta prière.",
+  "Faire un premier pas vers une personne précise."
+ ],
+ "introduction": "Un homme a marché longtemps pour arriver au temple. Il amène un animal pour l'offrir à Dieu. Devant l'autel, un souvenir lui revient. Il revoit le visage de son frère, et il se rappelle ce qu'il lui a fait.\n\nJésus lui dit de laisser son offrande là, et d'aller d'abord faire la paix. Dieu accepte donc d'attendre devant un autel, pour que deux frères se parlent.\n\nJésus répète la même chose dans son enseignement sur la prière : « lorsque vous êtes debout faisant votre prière, si vous avez quelque chose contre quelqu'un, pardonnez » (Marc 11:25). Andrew Murray s'arrête sur ce petit mot, « pardonnez ». Il pense que beaucoup de nos prières restent faibles parce que nous n'avons pas pardonné.\n\nNous écouterons d'abord les deux phrases de Jésus. Puis nous suivrons les trois leçons de Murray : un cœur pardonné qui pardonne, une vie qui ressemble à ses prières, et l'amour. En chemin, je parlerai à ceux qui ont été gravement blessés.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +39,9 @@
     },
     {
      "texte": "Un oiseau a besoin de ses deux ailes. Une foi sans amour tourne en rond sur le sol."
+    },
+    {
+     "texte": "Jésus avait déjà parlé de ces deux ailes, devant un autel."
     }
    ],
    "image": "/assets/etude-biblique/bible-et-tasse.webp"
@@ -61,6 +70,9 @@
     },
     {
      "texte": "Et s'il refuse ? Paul nous dit : « S'il est possible, autant que cela dépende de vous, soyez en paix avec tous les hommes » (Romains 12:18). Tu réponds de ta part, et non de la sienne."
+    },
+    {
+     "texte": "Demander pardon coûte. Le donner coûte aussi. Où trouver de quoi payer ?"
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -86,6 +98,9 @@
     },
     {
      "texte": "Murray nous connaît bien. Il pense aussi aux petites excuses de tous les jours : « Je suis comme cela, je m'emporte vite, mais je ne suis pas méchant. » Il ne les accepte pas. La Bible nous dit : « De même que Christ vous a pardonné, pardonnez-vous aussi » (Colossiens 3:13). Christ ne t'a pas pardonné à moitié."
+    },
+    {
+     "texte": "Quelqu'un lit peut-être ces lignes les poings serrés. C'est à toi que je parle maintenant."
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -117,6 +132,9 @@
     },
     {
      "texte": "Un jeune homme gardait les vêtements de ces hommes. Il s'appelait Saul (Actes 7:58). Plus tard, il est devenu l'apôtre Paul."
+    },
+    {
+     "texte": "Pardonner est parfois le travail d'une longue route. Mais l'amour se montre aussi dans les petites choses d'une journée."
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -145,6 +163,9 @@
     },
     {
      "texte": "Ce soir, avant de prier, repense à ta journée. Comment as-tu parlé au vendeur, à l'enfant qui a renversé son verre, à l'employé qui est arrivé en retard ? Si Dieu te montre une parole dure, avoue-la, et répare-la dès demain."
+    },
+    {
+     "texte": "Nous avons parlé de ceux qui vivent près de nous. Et ceux pour qui nous prions, les aimons-nous ?"
     }
    ],
    "image": "/assets/famille-quotidien/commercante-au-marche.webp"
@@ -173,6 +194,9 @@
     },
     {
      "texte": "Choisis une personne difficile pour laquelle tu pries. Cette semaine, fais aussi quelque chose pour elle. Rends-lui visite, écoute-la, ou porte-lui un repas. Jean nous demande d'aimer « en actions et avec vérité » (1 Jean 3:18). Ensuite, prie de nouveau pour elle. Ta prière n'aura plus la même voix."
+    },
+    {
+     "texte": "Il reste à faire une chose délicate : laisser Dieu regarder."
     }
    ],
    "image": "/assets/paysages/moutons-au-paturage.webp"
@@ -201,6 +225,15 @@
     },
     {
      "texte": "Reviens au temple. L'autel est toujours là, et l'offrande aussi. L'homme est parti voir son frère. Quand il revient, il pose la même offrande au même endroit. Mais il n'est plus le même homme."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "La promesse de Jésus est entourée de deux paroles : aie foi en Dieu, et pardonne. Tu vis du pardon, alors donne-le. Pardonner n'est ni oublier, ni te remettre en danger. Et Dieu écoute aussi ce que tu es entre deux prières."
+    },
+    {
+     "texte": "L'offrande peut attendre un peu. Ton frère, lui, attend peut-être depuis longtemps."
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"

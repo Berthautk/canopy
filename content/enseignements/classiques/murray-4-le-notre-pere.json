@@ -3,11 +3,17 @@
  "titre": "Six demandes et deux mots : « Notre Père »",
  "resume": "Jésus nous donne les mots pour parler à Dieu : d'abord lui, puis nos besoins.",
  "decision": "Je prie le Notre Père en mettant Dieu en premier, puis je lui confie mes besoins.",
- "image": "/assets/priere/mains-levees.webp",
+ "image": "/assets/priere/priere-en-famille.webp",
  "verset_de_base": "Mt 6:9",
- "lecture_minutes": 8,
+ "lecture_minutes": 10,
  "titre_original": "With Christ in the School of Prayer, quatrième leçon : « After this manner pray », or, the Model Prayer",
- "introduction": "Un bon maître ne donne pas seulement des explications. Il montre. Un jour, Jésus a donné à ses disciples les mots pour prier. Un petit enfant peut les apprendre. Et pourtant, on n'a jamais fini de les comprendre.\n\nDans cette quatrième leçon, Andrew Murray nous fait relire le Notre Père. Beaucoup de gens le récitent très vite, sans y penser. Nous allons le dire lentement.",
+ "objectifs": [
+  "Redécouvrir ce que veut dire « Notre Père ».",
+  "Comprendre pourquoi Jésus nous fait commencer par Dieu, et non par nos besoins.",
+  "Savoir apporter à Dieu le pain, le pardon et la protection.",
+  "Prier le Notre Père lentement, une phrase à la fois."
+ ],
+ "introduction": "Un bon maître ne donne pas seulement des explications. Il montre. Un jour, Jésus a donné à ses disciples les mots pour prier. Un petit enfant peut les apprendre. Et pourtant, on n'a jamais fini de les comprendre.\n\nDans cette quatrième leçon, Andrew Murray nous fait relire le Notre Père. Beaucoup de gens le récitent très vite, sans y penser. Nous allons le dire lentement. D'abord les deux premiers mots. Puis trois demandes pour Dieu. Et enfin, trois demandes pour nous.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,21 @@
     },
     {
      "texte": "Ne passe pas trop vite sur ces deux mots. Dis-les, puis attends un peu. Laisse l'Esprit te montrer combien ton Père t'aime."
+    },
+    {
+     "sous_titre": "Des mots que l'on n'osait pas dire"
+    },
+    {
+     "texte": "Murray remarque une chose étonnante. Abraham, Moïse et David ont parlé à Dieu, et avec quelle foi ! Mais aucun d'eux, dans les prières que la Bible nous a gardées, ne commence en lui disant simplement « mon Père ». Le peuple l'a dit quelquefois, dans sa détresse (Ésaïe 63:16). Jésus, lui, en fait la porte d'entrée de toute prière, pour tout le monde."
+    },
+    {
+     "texte": "Et il dit « notre », et non « mon ». Quand tu pries ainsi, même tout seul, tu n'es pas seul. Tu pries avec celui qui est assis près de toi le dimanche, avec celui qui t'agace, et avec des frères et sœurs que tu ne connais pas."
+    },
+    {
+     "texte": "Murray écrit que c'est la première leçon de l'école de la prière, et aussi la dernière. Un petit enfant peut dire ces deux mots. Et une vie entière ne suffit pas pour les comprendre."
+    },
+    {
+     "texte": "Nous avons dit son nom de Père. Qu'allons-nous lui demander en premier ? La réponse de Jésus va peut-être te surprendre."
     }
    ]
   },
@@ -73,6 +94,15 @@
     },
     {
      "verset": "Mt 6:10"
+    },
+    {
+     "sous_titre": "Ce que l'on ne perd jamais"
+    },
+    {
+     "texte": "Tu as peut-être une crainte : « Si je prie d'abord pour Dieu, qui va penser à mes problèmes ? » Murray répond que l'on ne perd jamais ce que l'on donne au Père. Celui qui s'occupe de la maison de son père n'a pas besoin de crier pour avoir à manger."
+    },
+    {
+     "texte": "Justement, Jésus n'a pas oublié ton assiette."
     }
    ]
   },
@@ -117,6 +147,21 @@
     },
     {
      "texte": "Retiens donc l'ordre de Jésus. D'abord le nom du Père, son règne et sa volonté. Ensuite, le pain, le pardon et la protection. Quand Dieu est le premier dans notre cœur, nous pouvons lui confier tout le reste."
+    },
+    {
+     "sous_titre": "Une semaine avec le Notre Père"
+    },
+    {
+     "texte": "Murray avoue qu'il faudrait des jours et des semaines pour chaque demande. Tu peux essayer. Lundi, dis seulement : « Notre Père qui es aux cieux », et parle-lui comme à un père. Mardi, prends son nom. Mercredi, son règne. Jeudi, sa volonté. Vendredi, le pain. Samedi, le pardon, et pense à une personne précise. Dimanche, la protection."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "« Notre Père » ouvre toute la prière. Jésus nous fait commencer par Dieu : son nom, son règne, sa volonté. Puis il nous permet de tout demander : le pain, le pardon, la protection. Et l'on ne peut pas recevoir le pardon d'une main, et le refuser de l'autre."
+    },
+    {
+     "texte": "Ce soir, tu diras peut-être ces mots que tu connais depuis longtemps. Dis-les lentement. Arrête-toi après les deux premiers."
     }
    ]
   },

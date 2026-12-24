@@ -3,11 +3,17 @@
  "titre": "Onze hommes et le monde entier",
  "resume": "Jésus s'en va, et il laisse un travail immense à onze hommes. Il leur laisse aussi un secret : prier et agir, d'un même mouvement.",
  "decision": "Je prie pour mon travail pour Dieu, et je travaille pour lui avec prière.",
- "image": "/assets/vie-chretienne/evangelisation-dans-la-rue.webp",
+ "image": "/assets/scenes-bibliques/dernier-repas.webp",
  "verset_de_base": "Jn 14:12-13",
  "lecture_minutes": 12,
  "titre_original": "With Christ in the School of Prayer, dix-neuvième leçon : « I go unto the Father ! », or, Power for Praying and Working",
- "introduction": "Ils sont onze autour de la table. Le douzième vient de sortir dans la nuit. Jésus leur a lavé les pieds, et il leur dit qu'il s'en va.\n\nOn imagine leurs visages. Trois ans qu'ils le suivent. Quand un malade arrivait, ils se tournaient vers lui. Quand la tempête se levait, ils le réveillaient. Et maintenant ?\n\nJésus leur répond par une phrase presque impossible à croire. Celui qui croit en moi fera les œuvres que je fais, « et il en fera de plus grandes, parce que je m'en vais au Père » (Jean 14:12).\n\nDe plus grandes ! Onze hommes qui vont tous s'enfuir avant le matin.\n\nAndrew Murray s'arrête sur cette phrase, et sur la suivante, qui parle de prière. Entre les deux, dit-il, il y a un secret pour tous ceux qui veulent servir Dieu.",
+ "objectifs": [
+  "Comprendre ce que Jésus voulait dire par « de plus grandes œuvres ».",
+  "Voir pourquoi prier et travailler vont ensemble.",
+  "Lire la promesse « tout ce que vous demanderez » à sa vraie place.",
+  "Trouver ton petit chantier de la semaine."
+ ],
+ "introduction": "Ils sont onze autour de la table. Le douzième vient de sortir dans la nuit. Jésus leur a lavé les pieds, et il leur dit qu'il s'en va.\n\nOn imagine leurs visages. Trois ans qu'ils le suivent. Quand un malade arrivait, ils se tournaient vers lui. Quand la tempête se levait, ils le réveillaient. Et maintenant ?\n\nJésus leur répond par une phrase presque impossible à croire. Celui qui croit en moi fera les œuvres que je fais, « et il en fera de plus grandes, parce que je m'en vais au Père » (Jean 14:12).\n\nDe plus grandes ! Onze hommes qui vont tous s'enfuir avant le matin.\n\nAndrew Murray s'arrête sur cette phrase, et sur la suivante, qui parle de prière. Entre les deux, dit-il, il y a un secret pour tous ceux qui veulent servir Dieu.\n\nNous nous assiérons d'abord avec ces onze hommes. Puis nous verrons pourquoi le départ de Jésus les rend plus forts. Et nous tirerons deux leçons : qui veut travailler doit prier, et qui veut prier doit travailler.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Voilà ce soir-là. Et la prière change aussi. Tu peux toujours demander ton pain. Mais Jésus t'invite à demander maintenant pour son travail. Quand as-tu prié, la dernière fois, pour une chose qui ne te rapportait rien ?"
+    },
+    {
+     "texte": "Le travail et la prière sont maintenant dans la même main. Jésus les attache avec un mot minuscule."
     }
    ],
    "image": "/assets/scenes-bibliques/sermon-sur-la-montagne.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "De quel côté tombes-tu ? Tu cours partout, et tu ne pries plus ? Ou tu pries beaucoup, et la vaisselle de la fête reste toujours pour les autres ?"
+    },
+    {
+     "texte": "Avant de répondre, une question demeure. Pourquoi Jésus parle-t-il de tout cela en disant adieu ?"
     }
    ],
    "image": "/assets/etude-biblique/bible-annotee.webp"
@@ -80,6 +92,9 @@
     },
     {
      "texte": "« Plus grandes » ne veut pas dire que Pierre était plus grand que Jésus. C'est Jésus qui continuait, avec les mains de Pierre."
+    },
+    {
+     "texte": "Le même Jésus agit aujourd'hui. Alors, pourquoi notre travail semble-t-il parfois si faible ?"
     }
    ],
    "image": "/assets/symboles/couronne-de-gloire.webp"
@@ -105,6 +120,9 @@
     },
     {
      "texte": "Et si tu te sens faible, écoute bien. Murray ne dit pas : « Fais un effort. » Il dit : crois en Jésus, et demande. Ta faiblesse n'est pas un obstacle. Elle te montre la prise."
+    },
+    {
+     "texte": "C'était la première leçon : qui veut travailler doit prier. Passons à l'autre moitié."
     }
    ],
    "image": "/assets/objets-quotidien/lampe-de-bureau.webp"
@@ -133,6 +151,9 @@
     },
     {
      "texte": "Quel est ton chantier ? Si tu n'en as pas, ta prière manque peut-être seulement d'une raison de grandir."
+    },
+    {
+     "texte": "Un chantier fait peur, quand on ne sait pas bien prier. Moïse aussi avait peur."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -158,6 +179,15 @@
     },
     {
      "texte": "N'attends pas de savoir bien prier pour servir. Prends une petite tâche. Elle t'enverra à genoux, et tu te relèveras avec de quoi la faire. Si tu es déjà épuisé, n'ajoute rien. Pose d'abord le sac, et demande de l'aide."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jésus est auprès du Père, et il agit par des gens ordinaires. Branche la lampe avant d'éclairer. Demande tout ce qu'il faut, mais pour le chantier. Et n'attends pas de savoir bien prier pour servir : on apprend en portant."
+    },
+    {
+     "texte": "Ils étaient onze, et ils avaient peur. Il reste de la place à la table."
     }
    ],
    "image": "/assets/lieux-bibliques/sentier-coucher-de-soleil.webp"

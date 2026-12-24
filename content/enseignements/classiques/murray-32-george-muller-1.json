@@ -5,9 +5,15 @@
  "decision": "Je confie à Dieu un besoin précis, et je le lui demande d'abord, avant de compter sur les hommes.",
  "image": "/assets/famille-quotidien/mere-aide-aux-devoirs.webp",
  "verset_de_base": "Ps 34:11",
- "lecture_minutes": 15,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, annexe : George Müller, and the Secret of his Power in Prayer (première partie)",
- "introduction": "Prusse, décembre 1821. Une clé tourne, un verrou claque. Un garçon de seize ans est enfermé dans une cellule, au milieu des voleurs. Il a dormi dans des hôtels, et il est parti sans payer. Il restera là jusqu'au douze janvier.\n\nIl s'appelle George Müller. Son père lui donne beaucoup d'argent, et il en vole encore. Deux ans plus tôt, la nuit où sa mère mourait, il jouait aux cartes jusqu'à deux heures du matin. Il ne savait pas qu'elle était malade. C'est lui-même qui raconte tout cela dans son journal.\n\nUn homme sage, en le regardant, aurait dit : « Celui-là finira mal. »\n\nIl est devenu le père de deux mille orphelins à la fois. Et il ne demandait de l'argent qu'à Dieu.\n\nAndrew Murray place cet homme à la fin de son livre. Après trente et une leçons, il nous dit : maintenant, regarde quelqu'un qui l'a fait.",
+ "objectifs": [
+  "Voir ce que Dieu peut faire d'un garçon perdu.",
+  "Découvrir pourquoi Müller ne parlait de ses besoins qu'à Dieu.",
+  "Comprendre le vrai secret de sa prière : la Bible ouverte.",
+  "Lire un Évangile pendant un mois, avec une seule question."
+ ],
+ "introduction": "Prusse, décembre 1821. Une clé tourne, un verrou claque. Un garçon de seize ans est enfermé dans une cellule, au milieu des voleurs. Il a dormi dans des hôtels, et il est parti sans payer. Il restera là jusqu'au douze janvier.\n\nIl s'appelle George Müller. Son père lui donne beaucoup d'argent, et il en vole encore. Deux ans plus tôt, la nuit où sa mère mourait, il jouait aux cartes jusqu'à deux heures du matin. Il ne savait pas qu'elle était malade. C'est lui-même qui raconte tout cela dans son journal.\n\nUn homme sage, en le regardant, aurait dit : « Celui-là finira mal. »\n\nIl est devenu le père de deux mille orphelins à la fois. Et il ne demandait de l'argent qu'à Dieu.\n\nAndrew Murray place cet homme à la fin de son livre. Après trente et une leçons, il nous dit : maintenant, regarde quelqu'un qui l'a fait.\n\nNous suivrons George depuis sa cellule jusqu'aux grandes maisons de Bristol. Nous le verrons apprendre à prier, à lire, à obéir et à compter sur Dieu. Et nous chercherons où était son secret.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Personne n'a fait un grand discours. Une porte ouverte, un chant, un homme à genoux. Ta prochaine soirée à la maison pourrait être celle de quelqu'un."
+    },
+    {
+     "texte": "Le garçon a trouvé une maison. Il lui faut maintenant trouver une voix."
     }
    ],
    "image": "/assets/personnages/homme-en-priere.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Fais-le aussi avec cette leçon. Et fais-le avec les vidéos que l'on t'envoie, même quand la voix est très sûre d'elle."
+    },
+    {
+     "texte": "La pierre est sur la table. Que va-t-il faire de ce qu'il y lit ?"
     }
    ],
    "image": "/assets/objets-quotidien/bible-ouverte-sur-table.webp"
@@ -80,6 +92,9 @@
     },
     {
      "texte": "Aimer un ennemi ne veut pas dire rester à portée de ses coups. Mais il y a peut-être une parole que tu as comprise depuis longtemps, et que tu discutes encore. Laquelle ?"
+    },
+    {
+     "texte": "Et l'argent ? C'est souvent là que l'on discute le plus longtemps."
     }
    ],
    "image": "/assets/lieux-bibliques/sentier-coucher-de-soleil.webp"
@@ -105,6 +120,9 @@
     },
     {
      "texte": "Mais apprends de lui une chose : quand l'argent manque, à qui en parles-tu en premier ?"
+    },
+    {
+     "texte": "Müller ne vivait pas ainsi pour le plaisir d'avoir peu. Il pensait à d'autres."
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -130,6 +148,9 @@
     },
     {
      "texte": "Regarde bien la liste. Presque tout est ordinaire. Un royaume se construit aussi avec des dés à coudre. Qu'y a-t-il dans ton placard ?"
+    },
+    {
+     "texte": "Les maisons sont ouvertes. Il faut maintenant remplir les assiettes, chaque jour."
     }
    ],
    "image": "/assets/famille-quotidien/aide-colis.webp"
@@ -155,6 +176,9 @@
     },
     {
      "texte": "Mais souviens-toi de la rue froide. La plupart du temps, la foi ressemble à cela. On rentre à pied, et l'on ne sait pas encore."
+    },
+    {
+     "texte": "Où trouvait-il cette confiance ? Il va nous avouer quelque chose."
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -180,6 +204,9 @@
     },
     {
      "texte": "Beaucoup de gens admirent la foi de Müller. Peu regardent sa table, avec la Bible ouverte, tôt le matin."
+    },
+    {
+     "texte": "Et pour celui qui n'y comprend rien ?"
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -202,6 +229,15 @@
     },
     {
      "texte": "Essaie ceci pendant un mois : un Évangile, un chapitre par jour, et une seule question. Qu'est-ce que je viens d'apprendre sur Jésus ? Écris la réponse en une ligne."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu a pris un voleur, et il en a fait un père. Müller a obéi à ce qu'il comprenait, et il a parlé de ses besoins à Dieu d'abord. Son secret était sur sa table : une Bible ouverte. Sa façon de vivre sans salaire était son appel, et non une loi pour tous."
+    },
+    {
+     "sous_titre": "Une clé de plus"
     },
     {
      "texte": "Le garçon de la prison a lu ainsi toute sa vie. Il est mort très vieux, à quatre-vingt-douze ans. Entre-temps, des milliers d'enfants avaient appris à lire, à coudre, à rire et à prier."

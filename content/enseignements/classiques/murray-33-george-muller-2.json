@@ -3,11 +3,17 @@
  "titre": "La nuit où le vent a tourné",
  "resume": "Une chaudière cassée, trois cents enfants, un vent glacé. Comment George Müller priait, attendait et prenait ses décisions.",
  "decision": "Avant ma prochaine grande décision, je cherche la volonté de Dieu sans me presser.",
- "image": "/assets/famille-quotidien/mentorat-jeune.webp",
+ "image": "/assets/famille-quotidien/aide-colis.webp",
  "verset_de_base": "Pr 3:5-6",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "titre_original": "With Christ in the School of Prayer, annexe : George Müller, and the Secret of his Power in Prayer (seconde partie)",
- "introduction": "Bristol, hiver 1857. Dans une grande maison dorment trois cents enfants. En bas, dans la cave, une énorme chaudière donne la chaleur à toutes les chambres. Et cette chaudière fuit.\n\nGeorge Müller descend, et il regarde. Pour la réparer, il faut éteindre le feu, casser un mur de briques, et chercher le trou. Combien de jours ? Personne ne sait. Il fixe un mercredi.\n\nAlors, le vent du nord se lève. C'est le premier grand froid de l'hiver.\n\nMüller demande deux choses à Dieu. Que le vent tourne au sud. Et que les ouvriers travaillent de bon cœur, comme ceux du temps de Néhémie. Le mardi soir, le vent du nord souffle toujours.\n\nNous saurons la fin tout à l'heure. Andrew Murray veut d'abord nous montrer comment un tel homme prenait ses décisions. Il ouvre devant nous son journal.",
+ "objectifs": [
+  "Apprendre comment Müller prenait ses décisions.",
+  "Savoir attendre sans être pressé, et avancer sans peur.",
+  "Prier longtemps pour une personne, sans choisir à sa place.",
+  "Suivre quatre étapes pour ta prochaine décision."
+ ],
+ "introduction": "Bristol, hiver 1857. Dans une grande maison dorment trois cents enfants. En bas, dans la cave, une énorme chaudière donne la chaleur à toutes les chambres. Et cette chaudière fuit.\n\nGeorge Müller descend, et il regarde. Pour la réparer, il faut éteindre le feu, casser un mur de briques, et chercher le trou. Combien de jours ? Personne ne sait. Il fixe un mercredi.\n\nAlors, le vent du nord se lève. C'est le premier grand froid de l'hiver.\n\nMüller demande deux choses à Dieu. Que le vent tourne au sud. Et que les ouvriers travaillent de bon cœur, comme ceux du temps de Néhémie. Le mardi soir, le vent du nord souffle toujours.\n\nNous saurons la fin tout à l'heure. Andrew Murray veut d'abord nous montrer comment un tel homme prenait ses décisions. Il ouvre devant nous son journal.\n\nNous lirons d'abord ce journal, d'un hiver à l'autre. Nous y verrons comment on cherche, comment on attend, comment on décide. Puis nous verrons pourquoi Müller faisait tout cela. Et nous redescendrons à la cave.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Pense à une chose que tu veux commencer. As-tu demandé à Dieu de la bénir ? Ou lui as-tu demandé s'il la voulait ?"
+    },
+    {
+     "texte": "Il posait cette question par écrit. Ouvrons la page."
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Mais nous, nous annonçons nos projets le lundi, et nous demandons à Dieu le vendredi. Essaie de renverser la semaine."
+    },
+    {
+     "texte": "Le calme est là. Va-t-il se lancer ?"
     }
    ],
    "image": "/assets/objets-quotidien/carnet-et-stylo.webp"
@@ -86,6 +98,9 @@
     },
     {
      "texte": "On peut donc désirer très fort, et tenir doucement."
+    },
+    {
+     "texte": "Il attend donc. Mais il n'attend pas les bras croisés : il lit."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-lac.webp"
@@ -111,6 +126,9 @@
     },
     {
      "texte": "Voilà l'avantage de lire régulièrement. Dieu n'a pas besoin de te trouver un verset. Il lui suffit de t'attendre sur la page."
+    },
+    {
+     "texte": "Trois phrases ont parlé. Va-t-il laisser sa tête dehors ?"
     }
    ],
    "image": "/assets/etude-biblique/livres-des-testaments.webp"
@@ -136,6 +154,9 @@
     },
     {
      "texte": "Prends donc ces quatre étapes pour ta prochaine décision. Prie avec les mains ouvertes. Lis ta Bible chaque jour. Écris le pour et le contre, et demande l'avis d'une personne sage. Puis attends que l'eau redevienne claire. Dans un seau que l'on secoue, on ne voit jamais le fond."
+    },
+    {
+     "texte": "Voilà comment il décidait. Mais pourquoi cette œuvre-là, et pas une autre ?"
     }
    ],
    "image": "/assets/objets-quotidien/crayons-et-notes.webp"
@@ -161,6 +182,9 @@
     },
     {
      "texte": "Quelle peur ta manière de vivre pourrait-elle calmer chez quelqu'un ?"
+    },
+    {
+     "texte": "On ne calme pas la peur avec des mots seulement. Il fallait que l'on puisse entrer et voir."
     }
    ],
    "image": "/assets/eglise/ecole-du-dimanche.webp"
@@ -183,6 +207,9 @@
     },
     {
      "texte": "Le jeune Müller avait volé son père. Le vieux Müller faisait imprimer ses comptes. On pouvait savoir combien il avait reçu, et à quoi cela avait servi. Quand Dieu change quelqu'un, il change aussi sa façon de tenir la caisse. Si tu gères l'argent d'une église ou d'une association, montre les comptes. C'est une belle manière de prêcher."
+    },
+    {
+     "texte": "Ces visiteurs voyaient les réponses. Ils ne voyaient pas les attentes."
     }
    ],
    "image": "/assets/vie-chretienne/evangelisation-dans-la-rue.webp"
@@ -211,6 +238,9 @@
     },
     {
      "texte": "As-tu cessé de dire un prénom ? Reprends-le ce soir. Tu n'as pas besoin d'expliquer ton absence."
+    },
+    {
+     "texte": "Attendre dix ans, et dire quand même merci ? Müller savait le faire."
     }
    ],
    "image": "/assets/personnages/vieillard-biblique-en-priere.webp"
@@ -252,6 +282,15 @@
     },
     {
      "verset": "Pr 19:2"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Cherche d'abord ce que Dieu veut, et tu avanceras en paix. Prie les mains ouvertes, lis chaque jour, écris le pour et le contre, demande un avis sage. Continue de dire les prénoms, même après dix ans. Et remercie pour ce que tu sais de Dieu."
+    },
+    {
+     "sous_titre": "Ce que le vent a fait"
     },
     {
      "texte": "Et la chaudière ? Le mercredi matin arrive. On éteint le feu. Müller sort. L'air est doux. Le vent a tourné pendant la nuit, et il souffle du sud. On n'a même pas besoin de chauffage."

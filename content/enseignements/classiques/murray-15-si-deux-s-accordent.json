@@ -3,11 +3,17 @@
  "titre": "On frappe à la porte de Marie",
  "resume": "Pierre est en prison, et une maison prie dans la nuit. Ce que Jésus a promis à deux personnes qui prient ensemble.",
  "decision": "Je cherche une personne avec qui prier chaque semaine, pour une demande précise.",
- "image": "/assets/eglise/etude-biblique-en-groupe.webp",
+ "image": "/assets/famille-quotidien/groupe-mains-jointes.webp",
  "verset_de_base": "Mt 18:19-20",
- "lecture_minutes": 18,
+ "lecture_minutes": 16,
  "titre_original": "With Christ in the School of Prayer, quinzième leçon : « If two agree », or, the Power of United Prayer",
- "introduction": "Il fait nuit à Jérusalem. Le roi Hérode a déjà fait mourir Jacques, et il a mis Pierre en prison. Demain, Pierre doit passer devant lui. Deux chaînes l'attachent, et il dort entre deux soldats.\n\nAilleurs dans la ville, une maison ne dort pas. C'est la maison de Marie, la mère de Marc. Beaucoup de chrétiens y sont réunis, et ils prient. Ils ne peuvent pas ouvrir la prison. Mais ils peuvent parler à Dieu.\n\nTout à coup, on frappe à la porte.\n\nAndrew Murray nous a appris à prier seul, la porte fermée. Aujourd'hui, il ouvre la porte à d'autres. Jésus a fait une promesse à ceux qui prient ensemble, et elle commence avec deux personnes.",
+ "objectifs": [
+  "Comprendre pourquoi nous avons besoin de prier seuls, et aussi ensemble.",
+  "Connaître les trois signes d'une prière à plusieurs.",
+  "Savoir demander aux autres de prier pour toi.",
+  "Choisir une personne, un jour et une demande."
+ ],
+ "introduction": "Il fait nuit à Jérusalem. Le roi Hérode a déjà fait mourir Jacques, et il a mis Pierre en prison. Demain, Pierre doit passer devant lui. Deux chaînes l'attachent, et il dort entre deux soldats.\n\nAilleurs dans la ville, une maison ne dort pas. C'est la maison de Marie, la mère de Marc. Beaucoup de chrétiens y sont réunis, et ils prient. Ils ne peuvent pas ouvrir la prison. Mais ils peuvent parler à Dieu.\n\nTout à coup, on frappe à la porte.\n\nAndrew Murray nous a appris à prier seul, la porte fermée. Aujourd'hui, il ouvre la porte à d'autres. Jésus a fait une promesse à ceux qui prient ensemble, et elle commence avec deux personnes.\n\nNous regarderons d'abord un arbre, puis une famille. Ensuite viendront les trois signes de la prière à plusieurs : s'accorder, se tenir dans le nom de Jésus, attendre la réponse. Et nous irons ouvrir la porte de Marie.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Où en es-tu ? Certains n'osent pas prier devant quelqu'un. Ils ont peur de mal parler. Commence avec une seule phrase : « Seigneur, merci pour cette journée. » Dieu ne note pas ton français."
+    },
+    {
+     "texte": "Voilà pour l'arbre. Mais Jésus nous a laissé une image encore plus proche."
     }
    ],
    "image": "/assets/paysages/arbre-coucher-de-soleil.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Murray rappelle comment l'Église est née. Environ cent vingt personnes priaient ensemble après le départ de Jésus. « Tous d'un commun accord persévéraient dans la prière » (Actes 1:14). Persévérer, c'est continuer sans lâcher. C'est sur ces gens réunis que l'Esprit est descendu, le jour de la Pentecôte."
+    },
+    {
+     "texte": "Une famille est réunie. Que doit-elle faire, pour vraiment prier ensemble ?"
     }
    ],
    "image": "/assets/famille-quotidien/famille-lecture.webp"
@@ -86,6 +98,9 @@
     },
     {
      "texte": "Écrivez la demande dans un cahier, avec la date."
+    },
+    {
+     "texte": "On s'est mis d'accord. Et qui d'autre est dans la pièce ?"
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -114,6 +129,9 @@
     },
     {
      "texte": "Il est difficile de rester fâchés quand on sait qu'il est assis entre nous. Si tu es en colère contre celui qui prie avec toi, parle-lui d'abord."
+    },
+    {
+     "texte": "Deux personnes, une demande, et Jésus au milieu. Que se passe-t-il ensuite ?"
     }
    ],
    "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
@@ -142,6 +160,9 @@
     },
     {
      "texte": "Mais souvent, la réponse est déjà devant la porte. Reprends ton cahier, et cherche ce que Dieu a fait. Puis dis-lui merci avec celui qui a prié avec toi."
+    },
+    {
+     "texte": "Dieu répond encore ainsi. Parfois, tout commence avec un homme seul dans une salle vide."
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -170,6 +191,9 @@
     },
     {
      "texte": "Si tu es marié, essaie ce soir. Prends la main de ta femme ou de ton mari, et demande : « Pour quoi veux-tu que je prie ? » Une minute suffit. Et si tu attends seul dans une salle vide, ne ferme pas trop vite. Quelqu'un est peut-être dans l'escalier."
+    },
+    {
+     "texte": "On croit parfois que les grands croyants n'ont pas besoin de cela. Regarde le plus grand d'entre eux."
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -198,6 +222,9 @@
     },
     {
      "texte": "Pense aussi à ton pasteur. Tout le monde lui apporte ses problèmes. Demande-lui : « Et toi, comment puis-je prier pour toi ? »"
+    },
+    {
+     "texte": "Paul demandait du courage. Un jour, une église entière a demandé la même chose."
     }
    ],
    "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
@@ -223,6 +250,15 @@
     },
     {
      "texte": "Jésus n'a pas dit qu'il fallait être mille. Il a dit deux. Il te manque peut-être une seule personne. Et elle attend peut-être que tu frappes à sa porte."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Garde ta porte fermée pour la racine, et ouvre-la pour la branche. À deux, choisissez une demande claire, restez dans le nom de Jésus, et guettez la réponse. N'aie pas honte de dire : « Prie pour moi. »"
+    },
+    {
+     "texte": "Dans la maison de Marie, on a frappé, et l'on n'y croyait pas. Va ouvrir."
     }
    ],
    "image": "/assets/eglise/priere-assemblee.webp"

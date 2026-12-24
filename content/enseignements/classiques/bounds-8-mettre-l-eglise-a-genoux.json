@@ -5,9 +5,15 @@
  "decision": "Je prie chaque semaine pour les serviteurs de Dieu de mon église.",
  "image": "/assets/priere/priere-en-groupe.webp",
  "verset_de_base": "Ac 6:4",
- "lecture_minutes": 30,
+ "lecture_minutes": 24,
  "titre_original": "Power Through Prayer, chapitres XVII à XX",
- "introduction": "Le combat a commencé dans la vallée. Josué est en bas, avec les hommes et les épées. Moïse est en haut, sur la colline. Il a quatre-vingts ans passés. Il lève les mains vers Dieu.\n\nQuand ses mains sont levées, Israël est le plus fort. Quand elles descendent, l'ennemi avance. Et les bras d'un vieil homme finissent toujours par descendre.\n\nDeux amis l'ont suivi, Aaron et Hur. Ils apportent une pierre, et ils l'assoient dessus. Puis ils se placent, l'un à gauche et l'autre à droite, et ils tiennent ses mains. Elles restent fermes « jusqu'au coucher du soleil » (Exode 17:12).\n\nEn bas, les soldats ne savent peut-être pas qui a tenu.\n\nC'est la dernière leçon d'Edward Bounds. Il ne parle plus seulement à celui qui lève les mains. Il cherche ceux qui viendront de chaque côté.",
+ "objectifs": [
+  "Comprendre pourquoi ceux qui conduisent ont besoin de nos prières.",
+  "Transformer une critique en prière.",
+  "Laisser du silence et du temps dans ta vie avec Dieu.",
+  "Choisir un jour pour prier pour ton pasteur, et trouver quelqu'un avec toi."
+ ],
+ "introduction": "Le combat a commencé dans la vallée. Josué est en bas, avec les hommes et les épées. Moïse est en haut, sur la colline. Il a quatre-vingts ans passés. Il lève les mains vers Dieu.\n\nQuand ses mains sont levées, Israël est le plus fort. Quand elles descendent, l'ennemi avance. Et les bras d'un vieil homme finissent toujours par descendre.\n\nDeux amis l'ont suivi, Aaron et Hur. Ils apportent une pierre, et ils l'assoient dessus. Puis ils se placent, l'un à gauche et l'autre à droite, et ils tiennent ses mains. Elles restent fermes « jusqu'au coucher du soleil » (Exode 17:12).\n\nEn bas, les soldats ne savent peut-être pas qui a tenu.\n\nC'est la dernière leçon d'Edward Bounds. Il ne parle plus seulement à celui qui lève les mains. Il cherche ceux qui viendront de chaque côté.\n\nNous verrons d'abord ce que portent ceux qui conduisent. Puis nous apprendrons à tenir leurs mains, à gauche et à droite. Ensuite, nous parlerons du temps, du silence et du feu. Et nous attendrons, sur la colline, le coucher du soleil.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Servir à table n'est pas moins noble. Étienne, qui servait, est mort comme un héros. Mais personne ne peut tout faire. Quand un serviteur de Dieu répond à tous les appels, répare le micro et conduit la voiture, demande-toi quand il prie. Peut-être que tu sais réparer un micro."
+    },
+    {
+     "texte": "Les apôtres avaient choisi. Paul, plus tard, a fait le même choix."
     }
    ],
    "image": "/assets/eglise/distribution-de-dons.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Prends cette prière, et mets-y les prénoms des tiens. « Que Samuel, que Lydie, que mon frère connaissent l'amour de Christ. » On demande souvent pour nos enfants un bon travail et une bonne santé. Demande-le. Et demande aussi cela."
+    },
+    {
+     "texte": "Il priait pour ceux qu'il conduisait. Car il savait ce qu'un conducteur laisse derrière lui."
     }
    ],
    "image": "/assets/personnages/vieillard-biblique-en-priere.webp"
@@ -80,6 +92,9 @@
     },
     {
      "texte": "Et toi, qui conduis-tu ? Une équipe de trois personnes, un petit frère ? Quelqu'un prend ton goût."
+    },
+    {
+     "texte": "Un vase donne son goût. Encore faut-il que quelqu'un l'ait rempli."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -105,6 +120,9 @@
     },
     {
      "texte": "Si tu dois parler de Dieu cette semaine, à deux cents personnes ou à une seule, commence par lui dire : « Seigneur, as-tu quelque chose pour elle ? » Puis tais-toi un peu. Il te donnera peut-être moins de phrases que prévu. Elles seront plus chaudes."
+    },
+    {
+     "texte": "Voilà pour celui qui parle. Et nous, sur nos chaises, que faisons-nous ?"
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"
@@ -130,6 +148,9 @@
     },
     {
      "texte": "Essaie pendant un mois. Chaque fois qu'une critique te vient, transforme-la en prière. S'il faut ensuite lui parler, tu lui parleras en ami."
+    },
+    {
+     "texte": "Prier pour lui… Mais un homme si expérimenté en a-t-il vraiment besoin ?"
     }
    ],
    "image": "/assets/eglise/accueil-poignee-de-main.webp"
@@ -152,6 +173,9 @@
     },
     {
      "texte": "Bounds va jusqu'à dire que le Saint-Esprit n'habite pas dans un cœur sans prière. Ne prends pas cette phrase comme une menace. Si l'Esprit est en toi, il te fera soupirer vers le Père, même sans mots. Et si tu ne pries plus depuis longtemps, ce regret que tu sens en ce moment est déjà sa main sur ton épaule."
+    },
+    {
+     "texte": "Le plus grand des guides vérifiait sa corde, lui aussi."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -177,6 +201,9 @@
     },
     {
      "texte": "À qui oses-tu dire : « Prie pour moi, je n'y arrive pas » ? Si personne ne te vient à l'esprit, demande un tel ami à Dieu. Et sois-le pour quelqu'un."
+    },
+    {
+     "texte": "Un ami qui tient bon : c'est toute l'histoire de la colline."
     }
    ],
    "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp"
@@ -202,6 +229,9 @@
     },
     {
      "texte": "Pries-tu pour ton pasteur dans le secret, là où il ne le saura pas ? Choisis un jour de la semaine. Prends le bras gauche. Et trouve quelqu'un pour le droit."
+    },
+    {
+     "texte": "Deux amis ont suffi pour deux bras. Mais la vallée est grande."
     }
    ],
    "image": "/assets/priere/mains-levees.webp"
@@ -227,6 +257,9 @@
     },
     {
      "texte": "Bounds dit que les apôtres avaient un grand but : mettre toute l'Église en prière. Pas quelques spécialistes. La dame du troisième rang aussi, et le garçon qui s'ennuie. Si tu diriges un groupe, ne prie pas toujours à la place des autres. Fais une petite place, et supporte le silence. Une voix qui n'a jamais prié se prépare peut-être."
+    },
+    {
+     "texte": "Une voix se prépare. Pourtant, une chose l'empêche souvent de se lever : nous n'avons pas le temps."
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -255,6 +288,9 @@
     },
     {
      "texte": "Qu'est-ce qui pourrait attendre demain, dans ta liste de ce soir ?"
+    },
+    {
+     "texte": "Tu cherches du silence. Combien en faut-il ?"
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -280,6 +316,9 @@
     },
     {
      "texte": "Ne cherche donc pas à faire de longues prières devant les gens. Jésus n'aimait pas cela. Fais-les courtes en public, et prends ton temps à la maison."
+    },
+    {
+     "texte": "Les longues heures font peur. On commence donc par en couper un petit bout."
     }
    ],
    "image": "/assets/paysages/montagne.webp"
@@ -305,6 +344,9 @@
     },
     {
      "texte": "La bonne nouvelle, c'est qu'il tourne dans les deux sens. N'essaie pas de rattraper trois ans en une nuit. Ouvre un quart de tour ce soir."
+    },
+    {
+     "texte": "Un quart de tour, et l'eau revient. Elle revient surtout quand le bruit s'arrête."
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -333,6 +375,9 @@
     },
     {
      "texte": "Sers-tu dans l'église presque tous les soirs ? Demande la permission d'arrêter un mois. L'Église tiendra. Elle est à Jésus."
+    },
+    {
+     "texte": "Il a pris du temps à part. Que fait-on, quand on a fini de parler ?"
     }
    ],
    "image": "/assets/objets-quotidien/pile-de-livres.webp"
@@ -358,6 +403,9 @@
     },
     {
      "texte": "Mets une montre, si cela t'aide, pour ne plus y penser. Respire. Dis : « Je suis là. » Si ta tête s'agite, redis un verset, lentement. Au début, trois minutes paraissent longues. Ne juge pas ce moment sur ce que tu as senti. Un champ non plus ne sent pas qu'il boit."
+    },
+    {
+     "texte": "Un champ boit sans bruit. Quelqu'un, sans bruit, garde peut-être toute une ville."
     }
    ],
    "image": "/assets/priere/femme-en-priere.webp"
@@ -386,9 +434,12 @@
     },
     {
      "texte": "Et s'il cherchait encore, ce soir, dans ton quartier ?"
+    },
+    {
+     "texte": "Pour rester debout à cet endroit, il faut entretenir le feu."
     }
    ],
-   "image": "/assets/lieux-bibliques/ruines-antiques.webp"
+   "image": "/assets/personnages/femme-foulard-en-priere.webp"
   },
   {
    "numero": "16",
@@ -411,6 +462,9 @@
     },
     {
      "texte": "Un feu ne reproche rien à celui qui l'oublie. Il baisse, simplement. Mais il reste presque toujours une braise sous la cendre. Ne pleure pas sur les bûches brûlées. Mets-toi à genoux, et souffle."
+    },
+    {
+     "texte": "Le feu brûle. Il éclaire maintenant le mur, et le trou dans le mur."
     }
    ],
    "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
@@ -436,6 +490,9 @@
     },
     {
      "texte": "Quelle ruine t'empêche de dormir ? Les jeunes qui traînent en bas ? La solitude des vieux ? Ce qui te fait pleurer est peut-être ton morceau de mur."
+    },
+    {
+     "texte": "C'est un gros travail pour une seule personne. Mais combien en faut-il ?"
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -461,6 +518,9 @@
     },
     {
      "texte": "Ces personnes ne sont pas des surhommes. Bounds pense à des gens simples qui laissent à Dieu toute la place. Tu n'as pas à changer le cours de l'histoire. Tu as à ouvrir ta porte jeudi soir, et à mettre une deuxième chaise. Laisse Dieu s'occuper de l'histoire."
+    },
+    {
+     "texte": "Deux chaises, et Dieu au milieu. Cela peut-il encore changer quelque chose aujourd'hui ?"
     }
    ],
    "image": "/assets/vie-chretienne/groupe-de-priere.webp"
@@ -480,6 +540,15 @@
     },
     {
      "texte": "Bounds a prêché, il a été aumônier pendant une guerre, et il a enterré plusieurs de ses proches. Il a écrit beaucoup de pages sur la prière, et peu de gens les ont lues de son vivant. Presque tous ses livres ont été publiés après sa mort. Il n'a pas vu la moisson."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Ceux qui conduisent sont des vases de terre : prie pour eux avant de les juger, et dis la vérité quand il le faut. Ralentis. Reste après les mots. Garde la braise. Dieu commence à compter à deux."
+    },
+    {
+     "sous_titre": "Le soir, sur la colline"
     },
     {
      "texte": "Sur la colline, le soleil descend. Le bruit diminue dans la vallée. Josué a gagné. Aaron et Hur peuvent enfin baisser les bras. Ils ont mal aux épaules, sans doute, et ils se regardent."

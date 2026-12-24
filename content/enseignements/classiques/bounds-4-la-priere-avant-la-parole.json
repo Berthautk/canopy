@@ -5,9 +5,15 @@
  "decision": "Je prie d'abord, et je parle ensuite.",
  "image": "/assets/eglise/pasteur-predication.webp",
  "verset_de_base": "Mc 1:35",
- "lecture_minutes": 7,
+ "lecture_minutes": 9,
  "titre_original": "Power Through Prayer, chapitre V",
- "introduction": "La gare est pleine. La locomotive est superbe, noire et brillante. Les roues sont graissées. Le chef de gare a sifflé. Les voyageurs sont assis, avec leurs paniers sur les genoux.\n\nRien ne bouge.\n\nOn a tout préparé. On a seulement oublié d'allumer le feu.\n\nEdward Bounds vivait au temps des trains à vapeur, et il a pris cette image. Pour lui, voilà un beau discours sur Dieu quand personne n'a prié. Tout y est, sauf la vapeur.\n\nJésus, lui, n'a jamais mis les choses dans cet ordre-là. « Vers le matin, pendant qu'il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria » (Marc 1:35). La veille, il avait guéri toute une ville. Et la journée suivante allait être longue.",
+ "objectifs": [
+  "Comprendre pourquoi une belle préparation ne suffit pas.",
+  "Connaître les trois sources d'une vraie prière.",
+  "Prier avant, pendant et après une parole importante.",
+  "Donner à Dieu un peu plus que deux minutes."
+ ],
+ "introduction": "La gare est pleine. La locomotive est superbe, noire et brillante. Les roues sont graissées. Le chef de gare a sifflé. Les voyageurs sont assis, avec leurs paniers sur les genoux.\n\nRien ne bouge.\n\nOn a tout préparé. On a seulement oublié d'allumer le feu.\n\nEdward Bounds vivait au temps des trains à vapeur, et il a pris cette image. Pour lui, voilà un beau discours sur Dieu quand personne n'a prié. Tout y est, sauf la vapeur.\n\nJésus, lui, n'a jamais mis les choses dans cet ordre-là. « Vers le matin, pendant qu'il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria » (Marc 1:35). La veille, il avait guéri toute une ville. Et la journée suivante allait être longue.\n\nNous allumerons d'abord le feu, avec Jésus, avant l'aube. Puis nous verrons de quoi est faite une vraie prière. Et nous parlerons franchement de ces deux minutes que nous donnons parfois.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,18 @@
     },
     {
      "texte": "Fais-en l'expérience avec la chose la plus banale de ta semaine. Avant ta réunion de travail, avant la visite chez le médecin, avant d'aider aux devoirs, arrête-toi dans le couloir. Allume. Puis entre."
+    },
+    {
+     "sous_titre": "Une échelle dans le bureau"
+    },
+    {
+     "texte": "Bounds voudrait que la pièce où l'on prépare ressemble à Béthel. C'est là que Jacob, la tête sur une pierre, a vu en rêve une échelle qui allait de la terre au ciel (Genèse 28:12). Chaque pensée devrait monter vers Dieu avant de descendre vers les gens."
+    },
+    {
+     "texte": "Essaie avec une lettre difficile, ou avec un message. Écris-le. Ne l'envoie pas. Lis-le d'abord à Dieu, tout haut. Tu entendras toi-même la phrase qu'il faut enlever."
+    },
+    {
+     "texte": "Mais on peut aussi prier beaucoup, et que rien ne chauffe. De quoi est faite la flamme ?"
     }
    ],
    "image": "/assets/objets-bibliques/lanterne.webp"
@@ -58,6 +76,18 @@
     },
     {
      "texte": "Bounds est dur avec les beaux discours qui ne changent rien. Mais je pense aussi à cette vieille femme qui ne parle pas en public. Personne ne sait que, certains dimanches, si tout le monde a été touché, c'est parce qu'elle avait allumé le feu."
+    },
+    {
+     "sous_titre": "Gagner auprès de Dieu, puis auprès des hommes"
+    },
+    {
+     "texte": "Ceux qui ont touché beaucoup de cœurs, dit Bounds, ont d'abord plaidé longtemps devant Dieu. Ils n'arrivaient pas devant les gens pour gagner une bataille. Elle avait été livrée le matin, à genoux."
+    },
+    {
+     "texte": "Cela enlève un grand poids. Tu n'as pas à convaincre ton frère à la force de tes arguments. Tu peux lui parler simplement, et rentrer dormir. Tu as déjà remis l'affaire à quelqu'un de plus fort que toi."
+    },
+    {
+     "texte": "Si cela est vrai, pourquoi prions-nous si peu ?"
     }
    ],
    "image": "/assets/priere/priere-pour-un-malade.webp"
@@ -85,10 +115,25 @@
      "texte": "Mais Bounds pose une bonne question. Est-ce que deux minutes sont tout ce que j'ai ? Ou tout ce que je donne ? Regarde le temps d'écran sur ton téléphone. Prends-en le dixième."
     },
     {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "On peut tout préparer, et oublier d'allumer le feu. Une vraie prière vient de l'amour de Jésus, de l'amour des gens, et du besoin de Dieu. Prie avant, pendant et après. Si tu n'as que deux minutes, donne-les. Si tu en as davantage, donne-les aussi."
+    },
+    {
+     "sous_titre": "Le train avance"
+    },
+    {
      "texte": "Un feu demande du temps. On souffle doucement sur les braises. On ajoute un petit bois, puis un plus gros. Au bout d'un moment, l'eau frémit."
     },
     {
      "texte": "Et sur le quai, sans que personne n'ait poussé, le train commence à avancer."
+    },
+    {
+     "sous_titre": "Prier et parler"
+    },
+    {
+     "texte": "On demande à un pasteur de prêcher. On oublie parfois qu'on lui demande aussi de prier, ajoute Bounds, et que la moitié du travail manque quand il ne fait que l'une des deux choses. C'est vrai de tous ceux qui servent. Une église peut donc offrir à son pasteur un très beau cadeau : du temps. Prends à sa place une course, une réparation ou un trajet, et dis-lui : « Va prier. »"
     }
    ],
    "image": "/assets/famille-quotidien/meditation-face-a-la-croix.webp"

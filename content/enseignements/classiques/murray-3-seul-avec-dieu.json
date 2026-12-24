@@ -5,9 +5,15 @@
  "decision": "Je choisis un lieu secret où je rencontre mon Père chaque jour.",
  "image": "/assets/vie-chretienne/mains-en-priere-sur-bible.webp",
  "verset_de_base": "Mt 6:6",
- "lecture_minutes": 9,
+ "lecture_minutes": 11,
  "titre_original": "With Christ in the School of Prayer, troisième leçon : « Pray to thy Father, which is in secret », or, Alone with God",
- "introduction": "Imagine une petite pièce. Il n'y a presque rien dedans. La porte est fermée, et le bruit reste dehors. Pourtant, quelqu'un est déjà là. Il t'attend. C'est ton Père.\n\nDans cette troisième leçon, Andrew Murray parle du lieu secret. Jésus demande à chacun de ses disciples d'avoir un endroit pour prier seul avec Dieu. Il nous dit aussi trois choses sur le Père : il est là, il nous répond, et il sait déjà ce qu'il nous faut.",
+ "objectifs": [
+  "Choisir un endroit et un moment pour être seul avec Dieu.",
+  "Savoir quoi faire quand ton cœur est froid.",
+  "Comprendre que la réponse ne dépend pas de tes émotions.",
+  "Garder trois vérités : mon Père me voit, il m'entend, il sait."
+ ],
+ "introduction": "Imagine une petite pièce. Il n'y a presque rien dedans. La porte est fermée, et le bruit reste dehors. Pourtant, quelqu'un est déjà là. Il t'attend. C'est ton Père.\n\nDans cette troisième leçon, Andrew Murray parle du lieu secret. Jésus demande à chacun de ses disciples d'avoir un endroit pour prier seul avec Dieu. Il nous dit aussi trois choses sur le Père : il est là, il nous répond, et il sait déjà ce qu'il nous faut. Nous les prendrons dans cet ordre. Mais d'abord, entrons dans la pièce.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,21 @@
     },
     {
      "texte": "Jésus veut que nous ayons envie d'y aller. Alors il nous parle du Père. Il dit : « prie ton Père ». Il dit que « ton Père » nous le rendra. Il dit que « votre Père » connaît nos besoins. Dans cette pièce, tu ne vas pas voir un juge en colère. Tu vas voir ton Père."
+    },
+    {
+     "sous_titre": "Quand on n'a pas de chambre à soi"
+    },
+    {
+     "texte": "Tu vis peut-être à six dans deux pièces. Personne ne te laisse jamais seul. Jésus aussi manquait de calme. Il se levait quand il faisait encore nuit, et il sortait."
+    },
+    {
+     "verset": "Mc 1:35"
+    },
+    {
+     "texte": "Ta porte fermée sera peut-être une heure, et non un mur : le petit matin, avant que la maison se réveille. Ce sera peut-être un arbre, un banc, un chemin. Murray dit que l'endroit peut changer. Mais il doit exister. Un élève qui n'entre jamais dans la classe n'apprend pas beaucoup."
+    },
+    {
+     "texte": "Tu as trouvé ton endroit. Tu as fermé la porte. Et maintenant, qui est dans la pièce ?"
     }
    ]
   },
@@ -57,6 +78,21 @@
     },
     {
      "texte": "Dis-lui simplement ce qui ne va pas. Son amour réchauffera ton cœur."
+    },
+    {
+     "sous_titre": "Pourquoi fermer la porte"
+    },
+    {
+     "texte": "Murray explique ce geste. Fermer la porte, ce n'est pas fuir les gens. C'est dire à Dieu : « Pendant ce moment, il n'y a que toi. » La porte que l'on ferme avec la main nous aide à fermer une autre porte, celle des pensées qui courent partout."
+    },
+    {
+     "texte": "Elles reviendront, c'est normal. La marmite, la dette, la dispute d'hier. Ne te fâche pas contre toi-même. Prends chaque pensée, et donne-la au Père : « Père, voici ma dette. Voici cette dispute. » Alors ce qui te gênait devient ta prière."
+    },
+    {
+     "texte": "Et ne reste pas à compter ce que tu lui apportes. Nous arrivons souvent les mains vides. Il aime remplir des mains vides."
+    },
+    {
+     "texte": "Voilà ce qui se passe dans la pièce. Mais que se passe-t-il quand on en sort ?"
     }
    ]
   },
@@ -81,6 +117,15 @@
     },
     {
      "texte": "Alors, quand tu te relèves, pars avec cette pensée : mon Père m'a entendu, et il me répondra."
+    },
+    {
+     "sous_titre": "Sortir en confiance"
+    },
+    {
+     "texte": "Pense à quelqu'un qui confie une lettre importante à un ami sûr. Il ne court pas derrière lui pour vérifier à chaque coin de rue. Il rentre chez lui, tranquille. Fais de même. Tu as confié ta vie de dehors à ton Père dans le secret. Il s'en occupe, là où tu ne le vois pas."
+    },
+    {
+     "texte": "Il reste une question, et tu te l'es sûrement déjà posée."
     }
    ]
   },
@@ -116,6 +161,15 @@
     },
     {
      "verset": "Ph 4:19"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Choisis un endroit et une heure. Ferme la porte. Viens, même avec un cœur froid, car c'est ton Père qui réchauffe. Puis relève-toi avec confiance. Il t'a vu, il t'a entendu, et il sait."
+    },
+    {
+     "texte": "Demain, la petite pièce sera là. Le bruit restera dehors. Et quelqu'un t'attendra."
     }
    ]
   },

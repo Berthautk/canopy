@@ -5,9 +5,15 @@
  "decision": "Je nourris ma foi par la prière, et je pose ce qui m'empêche de chercher Dieu.",
  "image": "/assets/priere/priere-avec-larmes.webp",
  "verset_de_base": "Mt 17:20-21",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "titre_original": "With Christ in the School of Prayer, treizième leçon : « Prayer and fasting », or, the Cure of Unbelief",
- "introduction": "Un père cherche de l'aide pour son fils. Depuis son enfance, le garçon tombe, se raidit et se met en danger. Il est tombé souvent dans le feu, et souvent dans l'eau. Le père l'amène aux disciples de Jésus. Ils essaient de le délivrer, et ils n'y arrivent pas (Matthieu 17:14-16).\n\nPeut-être que tu connais cette douleur. Tu as prié pour quelqu'un que tu aimes, et rien n'a changé. Les disciples ont posé à Jésus la question que nous n'osons pas toujours poser : « Pourquoi n'avons-nous pu ? » Andrew Murray écoute avec nous la réponse de Jésus.",
+ "objectifs": [
+  "Comprendre pourquoi les disciples ont échoué devant l'enfant.",
+  "Savoir pourquoi la foi a besoin de prière chaque jour.",
+  "Comprendre le sens du jeûne, et le pratiquer sans danger.",
+  "Poser une chose cette semaine pour avoir les mains libres."
+ ],
+ "introduction": "Un père cherche de l'aide pour son fils. Depuis son enfance, le garçon tombe, se raidit et se met en danger. Il est tombé souvent dans le feu, et souvent dans l'eau. Le père l'amène aux disciples de Jésus. Ils essaient de le délivrer, et ils n'y arrivent pas (Matthieu 17:14-16).\n\nPeut-être que tu connais cette douleur. Tu as prié pour quelqu'un que tu aimes, et rien n'a changé. Les disciples ont posé à Jésus la question que nous n'osons pas toujours poser : « Pourquoi n'avons-nous pu ? » Andrew Murray écoute avec nous la réponse de Jésus.\n\nNous irons d'abord au pied de la montagne, au milieu de la foule. Puis nous écouterons la réponse de Jésus, en deux parties : la prière et le jeûne. Et nous verrons ce que l'on peut poser pour mieux courir.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +39,9 @@
     },
     {
      "texte": "Jésus demande qu'on lui amène l'enfant. Il ordonne à l'esprit de sortir, puis il prend le garçon par la main, et il le relève (Marc 9:25-27). Ce que les disciples n'ont pas pu faire, Jésus le fait."
+    },
+    {
+     "texte": "La foule s'en va. L'enfant est debout. Mais neuf hommes gardent une question dans la gorge."
     }
    ],
    "image": "/assets/paysages/sentier-de-montagne.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Une ampoule éclaire toute la pièce. Mais coupe le courant, et tu ne vois plus rien. L'ampoule n'a pas de lumière en réserve. Nous sommes comme elle. Dieu s'est servi de toi hier. Cela ne veut pas dire que tu peux te passer de lui aujourd'hui. Jésus a dit : « sans moi vous ne pouvez rien faire » (Jean 15:5)."
+    },
+    {
+     "texte": "Jésus a parlé de leur foi. Il va maintenant dire ce qui lui manquait."
     }
    ],
    "image": "/assets/jesus/jesus-assis-coucher-de-soleil.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Ce jour-là n'est pas la fin. Pour les disciples, cet échec est devenu une leçon. Si tu viens de découvrir ta faiblesse, ne fuis pas. Fais comme eux : va voir Jésus en privé, et demande-lui pourquoi."
+    },
+    {
+     "texte": "Comment ce feu se rallume-t-il ? Voici la première partie de la réponse."
     }
    ],
    "image": "/assets/symboles/semence-dans-la-main.webp"
@@ -108,6 +123,9 @@
     },
     {
      "texte": "Ces chrétiens étaient persécutés. Leur foi n'a pas grandi parce que la vie était facile. Elle a grandi pendant l'épreuve, près de Dieu."
+    },
+    {
+     "texte": "Prier, oui. Mais combien de temps, quand la journée est déjà pleine ?"
     }
    ],
    "image": "/assets/symboles/jeune-pousse.webp"
@@ -130,6 +148,9 @@
     },
     {
      "verset": "Ps 62:2"
+    },
+    {
+     "texte": "Jésus a dit : la prière, et le jeûne. Pourquoi le jeûne ?"
     }
    ],
    "image": "/assets/priere/priere-et-bible.webp"
@@ -155,6 +176,9 @@
     },
     {
      "texte": "Quand on a très peur ou très mal, on n'a plus envie de manger. Le jeûne parle un peu de cette façon. Notre corps dit à Dieu : « Ce que je te demande compte plus pour moi que mon repas. »"
+    },
+    {
+     "texte": "Cette image est belle. Elle peut aussi être mal comprise, et faire du mal."
     }
    ],
    "image": "/assets/priere/priere-en-groupe.webp"
@@ -186,6 +210,9 @@
     },
     {
      "texte": "Un enfant qui a des crises doit aussi voir un médecin. L'épilepsie est une maladie, et elle se soigne. N'arrête jamais son traitement, et ne laisse personne l'attacher, le frapper ou le priver de nourriture au nom de la prière. Prie pour lui, et soigne-le. Et si la guérison ne vient pas, ne dis pas à ses parents que leur foi est trop petite. Jésus a accueilli un père qui avait encore des doutes."
+    },
+    {
+     "texte": "Le jeûne finit, et l'on se remet à table. Mais il a peut-être changé quelque chose dans notre façon de vivre."
     }
    ],
    "image": "/assets/objets-quotidien/eau-et-the.webp"
@@ -211,6 +238,9 @@
     },
     {
      "texte": "Choisis une seule chose cette semaine. Dis à Dieu : « Je pose cela, parce que je te veux plus que cela. »"
+    },
+    {
+     "texte": "Un homme a connu ce combat, bien après les disciples."
     }
    ],
    "image": "/assets/paysages/chemin-oliviers.webp"
@@ -225,6 +255,15 @@
     },
     {
      "texte": "Un ami lui a rappelé les paroles de Jésus sur le jeûne. Il a alors décidé de jeûner, sans en parler à personne. Il a dit plus tard que le combat était devenu plus léger, et qu'il parlait avec plus de calme. Pour lui, le jeûne était comme une prière sans paroles."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Une foi petite, mais vivante, suffit. Elle vit de la prière de chaque jour. Le jeûne libère une main, sans mettre ta santé en danger. Et devant un échec, on ne s'enfuit pas : on va voir Jésus, et on lui demande pourquoi."
+    },
+    {
+     "texte": "Le père avait dit : « Viens à notre secours. » Tu peux le dire ce soir, pour toute ta maison."
     },
     {
      "sous_titre": "Prière"

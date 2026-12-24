@@ -3,11 +3,17 @@
  "titre": "Un petit nuage au-dessus de la mer",
  "resume": "Élie a prié sept fois avant de voir un petit nuage. Comment croire avant de voir.",
  "decision": "Je crois que Dieu m'a entendu, et j'attends sa réponse avec patience.",
- "image": "/assets/symboles/mains-ouvertes-lumiere.webp",
+ "image": "/assets/paysages/rivage-du-lac.webp",
  "verset_de_base": "Mc 11:24",
- "lecture_minutes": 8,
+ "lecture_minutes": 12,
  "titre_original": "With Christ in the School of Prayer, onzième leçon : « Believe that ye have received », or, the Faith that Takes",
- "introduction": "Il n'a pas plu depuis plus de trois ans. Le prophète Élie est à genoux sur une montagne. Dieu lui a promis la pluie. Élie prie, puis il envoie son serviteur regarder vers la mer. Le serviteur ne voit rien. Élie recommence. Le ciel reste vide. À la septième fois, le serviteur voit un petit nuage, grand comme la main d'un homme (1 Rois 18:42-44).\n\nComment croire quand le ciel est encore vide ? C'est la question d'Andrew Murray dans cette onzième leçon.",
+ "objectifs": [
+  "Écouter la grande promesse de Marc 11:24 sans la réduire et sans la déformer.",
+  "Comprendre que la foi grandit pendant que l'on prie.",
+  "Distinguer deux façons de prier, toutes les deux bonnes.",
+  "Savoir remercier Dieu avant de voir la réponse."
+ ],
+ "introduction": "Il n'a pas plu depuis plus de trois ans. Le prophète Élie est à genoux sur une montagne. Dieu lui a promis la pluie. Élie prie, puis il envoie son serviteur regarder vers la mer. Le serviteur ne voit rien. Élie recommence. Le ciel reste vide. À la septième fois, le serviteur voit un petit nuage, grand comme la main d'un homme (1 Rois 18:42-44).\n\nComment croire quand le ciel est encore vide ? C'est la question d'Andrew Murray dans cette onzième leçon. Nous écouterons d'abord la promesse de Jésus, telle qu'elle est. Puis nous verrons où naît la foi, et comment elle remercie avant de voir. Et nous retournerons sur la montagne, avec Élie.",
  "sections": [
   {
    "numero": "1",
@@ -24,6 +30,18 @@
     },
     {
      "texte": "La foi n'est pas une idée que nous nous mettons dans la tête. Elle écoute ce que Dieu a dit, et elle compte sur lui."
+    },
+    {
+     "sous_titre": "L'oreille avant la bouche"
+    },
+    {
+     "texte": "Voici un enfant à qui son père a dit : « Samedi, je t'emmène à la mer. » Toute la semaine, il en parle à ses amis. Il n'a encore rien vu. Il ne s'est pas inventé un voyage. Il a entendu une voix qu'il connaît."
+    },
+    {
+     "texte": "Croire, c'est cela. Celui qui se répète très fort une chose que Dieu n'a jamais dite ne croit pas : il rêve. Celui qui compte sur une parole de Dieu, même en tremblant, celui-là croit."
+    },
+    {
+     "texte": "Mais regarde les premiers mots de Jésus. Ils sont immenses."
     }
    ]
   },
@@ -45,6 +63,18 @@
     },
     {
      "texte": "Mais quand Dieu a promis une chose, ne dis pas qu'elle est impossible pour lui."
+    },
+    {
+     "sous_titre": "Ne pas couper la promesse, ne pas la tordre"
+    },
+    {
+     "texte": "On peut abîmer cette parole de deux façons. Le premier la coupe : il ajoute tant de « peut-être » qu'il n'en reste rien, et il ne demande plus. Le second la tord : il en fait un ticket pour obtenir une voiture ou une victoire sur son voisin. Murray veut nous garder des deux."
+    },
+    {
+     "texte": "Jésus a dit ces mots à des hommes qui marchaient avec lui. C'est en marchant avec lui que l'on apprend quoi demander."
+    },
+    {
+     "texte": "Tu penses peut-être : « Moi, je n'ai pas cette foi-là. »"
     }
    ]
   },
@@ -63,6 +93,15 @@
     },
     {
      "texte": "Quand tu pries, tu mets ton désir devant Dieu. Tu vois mieux s'il est bon. Tu vois aussi tes doutes, et tu peux les lui dire. Reste près de lui. Il t'apprendra à lui faire confiance."
+    },
+    {
+     "sous_titre": "Le feu et le bois"
+    },
+    {
+     "texte": "Personne n'attend d'avoir chaud pour allumer le feu. On allume, et ensuite on se réchauffe. De même, n'attends pas d'être plein de foi pour prier. Viens avec ta foi d'aujourd'hui, même si elle tient dans le creux de ta main."
+    },
+    {
+     "texte": "Pendant que tu pries, tu découvriras que toutes tes demandes ne se ressemblent pas."
     }
    ]
   },
@@ -84,6 +123,18 @@
     },
     {
      "texte": "Ces deux prières sont bonnes. Dans les deux, tu fais confiance à ton Père."
+    },
+    {
+     "sous_titre": "Comment savoir laquelle prier ?"
+    },
+    {
+     "texte": "Demande-toi simplement : « Dieu a-t-il promis cette chose à tous ses enfants ? » Il a promis son pardon à celui qui avoue son péché. Il a promis la sagesse à celui qui la demande. Il a promis sa présence. Là, tu peux t'appuyer de tout ton poids."
+    },
+    {
+     "texte": "Pour un visa, un mariage, un emploi ou une guérison, demande aussi, et avec foi. Mais laisse ta main ouverte. Et méfie-toi de celui qui te vend une promesse que Dieu ne t'a pas faite."
+    },
+    {
+     "texte": "Quand la promesse est claire, Murray nous invite à faire un pas étonnant."
     }
    ]
   },
@@ -102,6 +153,15 @@
     },
     {
      "texte": "Murray dit que nous pouvons recevoir d'autres promesses de la même façon. D'abord, nous croyons. Ensuite, nous voyons."
+    },
+    {
+     "sous_titre": "Une signature"
+    },
+    {
+     "texte": "Pense à quelqu'un qui reçoit un papier signé pour un terrain. Il n'a pas encore construit. Il n'a même pas encore vu l'endroit. Mais il dit déjà merci, parce que la signature est bonne. La foi regarde la signature."
+    },
+    {
+     "texte": "Et si le terrain tarde à venir ? Retournons auprès d'Élie."
     }
    ]
   },
@@ -123,6 +183,18 @@
     },
     {
      "texte": "Puis un petit nuage est monté. Élie n'a pas attendu que le ciel soit tout noir. Il s'est préparé pour la pluie."
+    },
+    {
+     "sous_titre": "Ce que le serviteur a vu"
+    },
+    {
+     "texte": "Six fois, le serviteur est revenu avec les mêmes mots : il n'y avait rien. Six fois, Élie l'a renvoyé. Il ne s'est pas mis en colère contre le ciel. Il ne s'est pas relevé en disant que Dieu avait menti. Il est resté, le visage entre les genoux."
+    },
+    {
+     "texte": "Peut-être en es-tu à ta troisième fois, ou à ta sixième. Personne ne peut te dire laquelle sera la dernière. Mais tu peux y retourner."
+    },
+    {
+     "texte": "Une dernière chose peut te donner du courage."
     }
    ]
   },
@@ -144,6 +216,15 @@
     },
     {
      "texte": "Des chrétiens qui ont une foi vraie prient parfois longtemps pour une guérison, et elle ne vient pas. Ne leur dis jamais que c'est leur faute. Paul aussi a demandé trois fois une chose, et Dieu ne la lui a pas donnée comme il voulait (2 Corinthiens 12:8-9). Et si tu es malade, prie, mais continue à prendre tes médicaments."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Ne réduis pas la promesse de Jésus, et ne la tords pas non plus. Écoute d'abord ce que Dieu a dit. Prie avec la foi que tu as : elle grandira en priant. Remercie avant de voir, et ne te lasse pas. Et ne mets jamais sur les épaules d'un malade le poids d'une guérison qui n'est pas venue."
+    },
+    {
+     "texte": "Sur la montagne, le ciel était vide. Puis il y a eu un petit nuage, grand comme la main d'un homme. Retourne regarder vers la mer."
     }
    ]
   },

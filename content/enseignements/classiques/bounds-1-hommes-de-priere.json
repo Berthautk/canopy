@@ -6,11 +6,17 @@
  "auteur": "E. M. Bounds",
  "resume": "Sept fils passent devant Samuel, et sept fois Dieu dit non. Que cherche Dieu quand il veut changer quelque chose ?",
  "decision": "Je choisis d'être un homme ou une femme de prière avant d'être quelqu'un d'actif.",
- "image": "/assets/priere/femme-en-priere.webp",
+ "image": "/assets/personnages/enfant-biblique.webp",
  "verset_de_base": "2 Ch 16:9",
- "lecture_minutes": 11,
+ "lecture_minutes": 10,
  "titre_original": "Power Through Prayer, chapitre I",
- "introduction": "Samuel est entré dans la maison d'Isaï pour choisir un roi. Un premier fils s'avance, grand et beau. Samuel se dit : c'est lui. Dieu répond non. Un deuxième. Non. Sept garçons passent devant le vieux prophète, et sept fois c'est non.\n\n« Sont-ce là tous tes fils ? » (1 Samuel 16:11) Il en reste un, dit le père. Le plus jeune. Il garde les moutons.\n\nPersonne n'avait pensé à l'appeler.\n\n« L'homme regarde à ce qui frappe les yeux, mais l'Éternel regarde au cœur » (1 Samuel 16:7).\n\nEdward Bounds était un pasteur américain, mort en 1913. Il avait été avocat avant de prêcher. Dans son petit livre sur la prière, il commence par cette question : que cherche Dieu, quand il veut changer quelque chose dans le monde ?",
+ "objectifs": [
+  "Comprendre que Dieu cherche des personnes avant de chercher des méthodes.",
+  "Voir pourquoi nos paroles prennent le goût de notre vie.",
+  "Apprendre de Jésus à former quelqu'un, lentement.",
+  "Répondre à Dieu dans un lieu où personne ne regarde."
+ ],
+ "introduction": "Samuel est entré dans la maison d'Isaï pour choisir un roi. Un premier fils s'avance, grand et beau. Samuel se dit : c'est lui. Dieu répond non. Un deuxième. Non. Sept garçons passent devant le vieux prophète, et sept fois c'est non.\n\n« Sont-ce là tous tes fils ? » (1 Samuel 16:11) Il en reste un, dit le père. Le plus jeune. Il garde les moutons.\n\nPersonne n'avait pensé à l'appeler.\n\n« L'homme regarde à ce qui frappe les yeux, mais l'Éternel regarde au cœur » (1 Samuel 16:7).\n\nEdward Bounds était un pasteur américain, mort en 1913. Il avait été avocat avant de prêcher. Dans son petit livre sur la prière, il commence par cette question : que cherche Dieu, quand il veut changer quelque chose dans le monde ?\n\nNous verrons d'abord ce que Dieu cherche, et pourquoi il passe par des visages. Puis nous verrons comment il prépare quelqu'un, et combien de temps cela prend. Et nous irons chercher le garçon, aux champs.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +39,9 @@
     },
     {
      "texte": "Dieu n'a pas besoin de nous comme un patron en difficulté a besoin d'ouvriers. Il pourrait tout faire seul. Il a choisi de passer par des visages. Peut-être le tien."
+    },
+    {
+     "texte": "Un visage, donc. Mais que fait Dieu à travers lui ?"
     }
    ],
    "image": "/assets/etude-biblique/boussole-et-carnet.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Tu penses peut-être : « Je n'ai rien d'intéressant. » La maison d'Isaï pensait la même chose du plus jeune. Dieu ne s'est pas trompé de porte. Il a attendu que l'on aille chercher celui qui était aux champs."
+    },
+    {
+     "texte": "Il peut faire passer l'eau par toi. Quel goût aura-t-elle en arrivant ?"
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Cela vaut pour le pasteur, et pour toi aussi, quand tu parles à ton enfant. Il n'écoute pas seulement tes mots. Il goûte la jarre."
+    },
+    {
+     "texte": "Vingt ans, c'est long. Que se passe-t-il à l'intérieur, pendant tout ce temps ?"
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -108,6 +123,9 @@
     },
     {
      "texte": "Être saint, ce n'est pas avoir l'air triste. C'est appartenir à quelqu'un. Un enfant qui porte le maillot de son équipe ne le cache pas. Il est content, et cela se voit de loin."
+    },
+    {
+     "texte": "Un tel cœur ne se fabrique pas dans un cours du soir. Regarde comment Jésus s'y est pris."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -133,6 +151,9 @@
     },
     {
      "texte": "Et ensuite, regarde qui est près de toi. Un nouveau chrétien n'a pas toujours besoin d'une conférence. Il a besoin que tu l'invites à midi, un dimanche ordinaire, et qu'il te voie demander pardon à ta femme."
+    },
+    {
+     "texte": "Tout cela se voit, à table ou dans la rue. Mais la racine, elle, est cachée."
     }
    ],
    "image": "/assets/scenes-bibliques/appel-des-pecheurs.webp"
@@ -158,6 +179,15 @@
     },
     {
      "texte": "Ne le dis pas trop vite de ton pasteur. Commence par ta chambre. Ferme la porte. Pose le téléphone dehors. Dis : « Seigneur, me voici. Personne ne m'a appelé. Mais j'ai entendu que tu cherchais quelqu'un. »"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu cherche quelqu'un avant de chercher une méthode. Il veut un cœur entier, même avec des défauts. Tes paroles auront le goût de ta vie. Et c'est dans le lieu caché, porte fermée, que cette vie se forme."
+    },
+    {
+     "sous_titre": "Va le chercher"
     },
     {
      "texte": "Chez Isaï, on a envoyé un serviteur jusqu'au pâturage. Le garçon est arrivé, blond, avec de beaux yeux. Et Dieu a dit à Samuel : lève-toi, « car c'est lui ! » (1 Samuel 16:12)"

@@ -3,11 +3,17 @@
  "titre": "Le figuier plein de promesses",
  "resume": "De loin, un bel arbre. De près, des feuilles et rien d'autre. Dieu nous a choisis pour nourrir quelqu'un.",
  "decision": "J'obéis d'abord à ce que Dieu m'a déjà montré, et je prie pour porter du fruit.",
- "image": "/assets/symboles/jeune-pousse.webp",
+ "image": "/assets/temoignage/nouvelle-pousse.webp",
  "verset_de_base": "Jn 15:16",
- "lecture_minutes": 14,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, vingt-troisième leçon : « Bear fruit, that the Father may give what ye ask », or, Obedience the Path to Power in Prayer",
- "introduction": "Un matin, Jésus a faim. Au bord de la route, il voit un figuier couvert de feuilles. De loin, c'est le plus bel arbre du chemin. Il s'approche, il écarte les branches, il cherche.\n\nDes feuilles. Rien d'autre (Marc 11:13).\n\nOn peut donc avoir belle allure, et n'avoir rien à donner à quelqu'un qui a faim.\n\nQuelques jours plus tard, le dernier soir, Jésus parle à ses amis de fruits et de prière. Il met les deux dans la même phrase : « Mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne » (Jean 15:16).\n\nD'abord le fruit. Ensuite, la prière. Andrew Murray pense que nous avons souvent lu cette phrase à l'envers.",
+ "objectifs": [
+  "Comprendre pourquoi Jésus nous a choisis.",
+  "Voir comment la grâce et l'obéissance vont ensemble.",
+  "Remettre dans l'ordre la phrase de Jésus : aller, porter, demander.",
+  "Choisir un fruit, un seul, pour aujourd'hui."
+ ],
+ "introduction": "Un matin, Jésus a faim. Au bord de la route, il voit un figuier couvert de feuilles. De loin, c'est le plus bel arbre du chemin. Il s'approche, il écarte les branches, il cherche.\n\nDes feuilles. Rien d'autre (Marc 11:13).\n\nOn peut donc avoir belle allure, et n'avoir rien à donner à quelqu'un qui a faim.\n\nQuelques jours plus tard, le dernier soir, Jésus parle à ses amis de fruits et de prière. Il met les deux dans la même phrase : « Mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne » (Jean 15:16).\n\nD'abord le fruit. Ensuite, la prière. Andrew Murray pense que nous avons souvent lu cette phrase à l'envers.\n\nNous verrons d'abord pourquoi Jésus choisit des gens. Puis nous parlerons de la grâce, de l'obéissance et de la joie. Et nous remettrons sa phrase à l'endroit.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Voilà ceux à qui il promet que le Père donnera ce qu'ils demandent, dit Murray. Des gens en route, avec les bras chargés pour les autres. Leur prière ressemble à celle d'un cuisinier qui réclame du riz : il y a du monde à table."
+    },
+    {
+     "texte": "Travailler, porter, donner… Quelqu'un lève déjà la main au fond de la salle."
     }
    ],
    "image": "/assets/paysages/oliveraie-ensoleillee.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Et si tu as pris la voiture, va lui parler. Il t'attend dans la cuisine."
+    },
+    {
+     "texte": "On n'obéit donc pas pour être aimé. Pourquoi, alors ?"
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "As-tu déjà connu cela ? Tu as passé ton samedi à repeindre la chambre d'un malade. Tu rentres sale, et tu as mal au dos. Et tu chantes dans l'escalier. Cherche ta joie de ce côté. Elle y habite souvent."
+    },
+    {
+     "texte": "Cette joie de servir a une compagne. Jésus les met toujours ensemble."
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -108,6 +123,9 @@
     },
     {
      "texte": "Cela marche aussi dans l'autre sens. Quand tu n'as plus la force d'obéir, arrête-toi, et regarde combien tu es aimé."
+    },
+    {
+     "texte": "Une jambe, puis l'autre. Mais nous attendons souvent, assis, que tout soit prêt."
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -139,6 +157,9 @@
     },
     {
      "texte": "Je ne parle pas à celui qui est à bout de forces. Pour lui, obéir à Jésus, c'est peut-être dormir. Il l'a dit aussi à ses amis."
+    },
+    {
+     "texte": "Un homme avait compris cela, et ce n'était pas un disciple."
     }
    ],
    "image": "/assets/objets-quotidien/boussole-et-jumelles.webp"
@@ -164,6 +185,9 @@
     },
     {
      "texte": "Mais attention. Il s'agit d'obéir à Dieu. Personne, même un pasteur, n'a le droit d'exiger de toi une obéissance aveugle. Quand un homme te demande une chose que Jésus refuserait, la bonne réponse est non."
+    },
+    {
+     "texte": "Obéir à un tel Seigneur n'a rien d'une prison. Voici comment commencer."
     }
    ],
    "image": "/assets/personnages/soldat-romain.webp"
@@ -195,6 +219,15 @@
     },
     {
      "texte": "Certains fruits demeurent. Quelqu'un que tu as aidé aidera un autre, longtemps après toi, et il ne connaîtra pas ton nom."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Tu es choisi, exprès, pour nourrir quelqu'un. L'obéissance n'achète pas l'amour de Dieu : elle te permet de lever la tête. N'attends pas de te sentir prêt. Mets-toi en route, et demande en chemin ce qu'il te faut."
+    },
+    {
+     "texte": "Jésus s'approche de l'arbre. Une seule figue, aujourd'hui, et quelqu'un aura mangé."
     }
    ],
    "image": "/assets/objets-quotidien/sac-a-dos.webp"

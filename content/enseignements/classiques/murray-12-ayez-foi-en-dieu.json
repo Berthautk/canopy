@@ -3,11 +3,17 @@
  "titre": "L'œil, l'oreille et la main",
  "resume": "Pour croire une promesse, il faut connaître celui qui promet. Comment la confiance grandit en regardant Dieu.",
  "decision": "Avant de demander, je prends du temps pour regarder Dieu et pour l'écouter.",
- "image": "/assets/paysages/coucher-soleil-montagnes.webp",
+ "image": "/assets/paysages/arbre-coucher-de-soleil.webp",
  "verset_de_base": "Mc 11:22",
- "lecture_minutes": 14,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, douzième leçon : « Have faith in God », or, the Secret of Believing Prayer",
- "introduction": "Tu rencontres dans la rue un inconnu. Il te dit : « Demain, je paierai l'école de tes enfants. » Tu souris, mais tu ne le crois pas vraiment. Maintenant, imagine que c'est ton grand frère qui te le dit, celui qui n'a jamais manqué à sa parole. Cette fois, tu dors tranquille.\n\nLa promesse est la même. Ce qui change, c'est la personne qui la fait. Voilà toute la leçon d'Andrew Murray aujourd'hui. Avant de promettre une réponse à nos prières, Jésus dit quatre mots : « Ayez foi en Dieu » (Marc 11:22).",
+ "objectifs": [
+  "Comprendre l'ordre de Jésus : d'abord la foi en Dieu, puis la promesse.",
+  "Découvrir trois images de la foi : un œil, une oreille, une main.",
+  "Savoir nourrir une foi fatiguée, sans te condamner.",
+  "Garder chaque jour un moment où tu ne demandes rien."
+ ],
+ "introduction": "Tu rencontres dans la rue un inconnu. Il te dit : « Demain, je paierai l'école de tes enfants. » Tu souris, mais tu ne le crois pas vraiment. Maintenant, imagine que c'est ton grand frère qui te le dit, celui qui n'a jamais manqué à sa parole. Cette fois, tu dors tranquille.\n\nLa promesse est la même. Ce qui change, c'est la personne qui la fait. Voilà toute la leçon d'Andrew Murray aujourd'hui. Avant de promettre une réponse à nos prières, Jésus dit quatre mots : « Ayez foi en Dieu » (Marc 11:22).\n\nNous partirons d'un figuier séché, au bord d'une route. Puis nous verrons la foi devenir un œil, une oreille, une main. Et nous finirons dehors, sous les étoiles, avec Abraham.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Tu essaies peut-être de croire plus fort. Tu fermes les yeux, tu serres les poings, et tu te répètes que cela va marcher. Ce n'est pas ce que Jésus te demande. Il te demande de regarder ton Père."
+    },
+    {
+     "texte": "Mais comment regarde-t-on quelqu'un que l'on ne voit pas ?"
     }
    ],
    "image": "/assets/paysages/oliveraie-ensoleillee.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Quand tu pries, que regardes-tu ? Si tu ne regardes que la facture, le résultat de l'examen ou le visage fermé de ton mari, ta prière devient seulement une longue liste de peurs. Commence par regarder Dieu. Dis-lui qui il est : « Tu as fait le ciel. Tu as nourri ton peuple dans le désert. Tu es mon Père. » Puis présente-lui ta facture. Elle n'a pas changé, mais tu ne la vois plus de la même façon."
+    },
+    {
+     "texte": "L'œil a vu. Pourtant, il y a des nuits où l'on ne voit plus rien. Alors, il reste l'oreille."
     }
    ],
    "image": "/assets/symboles/chemin-sur-la-colline.webp"
@@ -77,6 +89,9 @@
     },
     {
      "texte": "Fais cet essai. Avant de demander quelque chose, lis un seul verset, lentement. Lis-le une deuxième fois. Puis reste deux minutes en silence, et demande : « Seigneur, que me dis-tu ? »"
+    },
+    {
+     "texte": "Tu as regardé, puis tu as écouté. Il est temps d'avancer la main."
     }
    ],
    "image": "/assets/personnages/femme-biblique.webp"
@@ -99,6 +114,9 @@
     },
     {
      "texte": "Pour Murray, la prière pleine de foi n'est donc pas une technique. Elle pousse comme un fruit, dans une vie passée près de Dieu. Celui qui connaît bien son Père trouve simple de lui demander."
+    },
+    {
+     "texte": "Et si ta main tremble, ou si elle n'a plus de force ?"
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -119,6 +137,9 @@
     },
     {
      "texte": "Ne te condamne pas si ta foi est petite. Un malade n'a pas honte de manger pour reprendre des forces. Viens simplement te nourrir."
+    },
+    {
+     "texte": "Un homme de la Bible a enfoncé ses racines ainsi, pendant de longues années."
     }
    ],
    "image": "/assets/symboles/jeune-pousse.webp"
@@ -144,6 +165,9 @@
     },
     {
      "texte": "Remarque ce que Dieu fait chaque fois. Avant de répéter sa promesse, il montre qui il est. Si tu attends depuis longtemps, ne demande pas seulement : « Quand vas-tu répondre ? » Demande aussi : « Montre-moi qui tu es. »"
+    },
+    {
+     "texte": "Abraham attendait un fils. Dieu lui a donné ce fils, mais il voulait lui donner davantage encore."
     }
    ],
    "image": "/assets/personnages/vieillard-biblique.webp"
@@ -172,6 +196,15 @@
     },
     {
      "texte": "Cette semaine, garde cinq minutes chaque jour où tu ne demandes rien. Regarde-le, écoute-le et remercie-le. C'est là que la confiance grandit."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Avant de regarder ta demande, regarde ton Père. Écoute une de ses paroles. Puis ouvre la main. Si ta foi est faible, nourris-la au lieu de la gronder. Et cherche Dieu plus que ses cadeaux."
+    },
+    {
+     "texte": "L'inconnu de la rue ne t'a pas fait dormir tranquille. Ton Père, lui, n'a jamais manqué à sa parole."
     }
    ],
    "image": "/assets/jesus/jesus-main-tendue.webp"

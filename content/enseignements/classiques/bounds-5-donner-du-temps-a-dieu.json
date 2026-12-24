@@ -3,11 +3,17 @@
  "titre": "Jusqu'au lever de l'aurore",
  "resume": "Jacob lutte toute une nuit, et il ne lâche pas. Pourquoi l'on ne fait pas connaissance avec Dieu en courant.",
  "decision": "J'arrête de prier en courant, et je donne à Dieu un vrai temps de prière.",
- "image": "/assets/priere/priere-et-bible.webp",
+ "image": "/assets/objets-quotidien/reveil.webp",
  "verset_de_base": "Lc 6:12",
- "lecture_minutes": 13,
+ "lecture_minutes": 12,
  "titre_original": "Power Through Prayer, chapitres VI à VIII",
- "introduction": "La nuit tombe sur le torrent de Jabbok. Jacob a fait passer sa famille et ses troupeaux de l'autre côté. Il reste seul. Demain, il va revoir Ésaü, son frère, qu'il a trompé vingt ans plus tôt. On lui a dit qu'Ésaü arrive avec quatre cents hommes.\n\nAlors quelqu'un vient dans le noir, et lutte avec lui.\n\nCela ne dure pas cinq minutes. Cela dure « jusqu'au lever de l'aurore » (Genèse 32:24). Jacob a la hanche blessée. Il ne lâche pas. « Je ne te laisserai point aller, que tu ne m'aies béni » (Genèse 32:26).\n\nEdward Bounds aimait cette nuit. Il pensait que certaines bénédictions ne tombent pas dans une main qui passe en courant. Il faut rester.",
+ "objectifs": [
+  "Comprendre pourquoi l'on ne connaît pas Dieu en courant.",
+  "Découvrir des hommes qui prenaient du temps pour prier.",
+  "Apprendre d'eux sans te comparer, et sans abîmer ton corps.",
+  "Prendre un vrai rendez-vous avec Dieu."
+ ],
+ "introduction": "La nuit tombe sur le torrent de Jabbok. Jacob a fait passer sa famille et ses troupeaux de l'autre côté. Il reste seul. Demain, il va revoir Ésaü, son frère, qu'il a trompé vingt ans plus tôt. On lui a dit qu'Ésaü arrive avec quatre cents hommes.\n\nAlors quelqu'un vient dans le noir, et lutte avec lui.\n\nCela ne dure pas cinq minutes. Cela dure « jusqu'au lever de l'aurore » (Genèse 32:24). Jacob a la hanche blessée. Il ne lâche pas. « Je ne te laisserai point aller, que tu ne m'aies béni » (Genèse 32:26).\n\nEdward Bounds aimait cette nuit. Il pensait que certaines bénédictions ne tombent pas dans une main qui passe en courant. Il faut rester.\n\nNous verrons d'abord ce qui arrive quand on ne prie plus. Puis nous ouvrirons la porte de quelques chambres, tôt le matin. Et nous finirons avec un rendez-vous, sur ton calendrier.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Et cette prière fait autre chose, que l'on n'attendait pas. Elle nous rapproche des gens. On regarde autrement un enfant pour qui l'on a prié à six heures du matin."
+    },
+    {
+     "texte": "L'huile manque, et l'on s'en aperçoit parfois trop tard."
     }
    ],
    "image": "/assets/objets-bibliques/jarre-argile.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Que voudras-tu avoir fait davantage ? Tu n'as pas besoin d'attendre le dernier lit pour répondre."
+    },
+    {
+     "texte": "Prier davantage, oui. Mais pourquoi faudrait-il du temps ? Dieu n'entend-il pas une seule phrase ?"
     }
    ],
    "image": "/assets/personnages/vieillard-biblique.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "On ne mesure pas l'amour avec une montre. Mais quand on aime, on oublie un peu la montre."
+    },
+    {
+     "texte": "Bounds connaissait des amis de Dieu qui avaient oublié la montre. Entrons sans bruit."
     }
    ],
    "image": "/assets/jesus/jesus-assis-coucher-de-soleil.webp"
@@ -111,6 +126,9 @@
     },
     {
      "texte": "Ne sors pas d'ici écrasé. Ces hommes avaient leur vie, et souvent quelqu'un préparait leur repas. Si tu te lèves déjà à quatre heures pour attraper le premier bus, Dieu ne te demande pas trois heures du matin. Et ton corps a besoin de dormir. Prends seulement leur désir. Le tien trouvera son heure."
+    },
+    {
+     "texte": "Leur désir, donc, et non leur horaire. Et ce désir finit par faire une chose étrange avec le temps."
     }
    ],
    "image": "/assets/paysages/coucher-soleil-montagnes.webp"
@@ -139,6 +157,9 @@
     },
     {
      "texte": "Edward Payson, un pasteur américain, a creusé des marques dans son plancher, à l'endroit des genoux. Personne ne les lui avait demandées. Il revenait, c'est tout."
+    },
+    {
+     "texte": "Ces marques dans le bois disent une longue fidélité. D'autres ont laissé des traces plus loin encore."
     }
    ],
    "image": "/assets/priere/combat-spirituel.webp"
@@ -164,6 +185,9 @@
     },
     {
      "texte": "Il y a des œuvres écrites dans le sable, dit Bounds. La vague suivante les emporte. Celle-ci était gravée dans la pierre. Il y a encore aujourd'hui, dans ce pays, des chrétiens qui lisent sa Bible."
+    },
+    {
+     "texte": "Est-ce toujours doux et facile ? Bounds ne veut pas nous mentir."
     }
    ],
    "image": "/assets/paysages/montagne.webp"
@@ -189,6 +213,15 @@
     },
     {
      "texte": "Alors fais une chose simple. Prends rendez-vous. Écris l'heure et le lieu. Prépare ta Bible et une feuille le soir d'avant. Commence avec dix minutes de plus que d'habitude. Si ton esprit s'échappe vingt fois, ramène-le vingt fois. Ce sont vingt retours vers Dieu."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "On devient l'ami de Dieu en restant avec lui, et non en passant. Prends le désir de ces croyants, sans copier leur horaire. Certains jours, la prière est un repos. D'autres jours, c'est un travail. Prends rendez-vous, et reviens vingt fois s'il le faut."
+    },
+    {
+     "sous_titre": "Le matin de Jacob"
     },
     {
      "texte": "Au bord du torrent, le ciel devient clair. Jacob avance vers son frère. Il boite. Il a reçu un nouveau nom et une bénédiction. Ésaü court à sa rencontre, et il ne tient pas d'épée. Il ouvre les bras, et tous les deux se mettent à pleurer (Genèse 33:4)."

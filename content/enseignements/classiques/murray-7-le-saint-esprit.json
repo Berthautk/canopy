@@ -3,15 +3,21 @@
  "titre": "Le plus beau cadeau du Père",
  "resume": "Le Père aime donner le Saint-Esprit à ceux qui le lui demandent.",
  "decision": "Je demande d'abord au Père le don du Saint-Esprit, avec foi.",
- "image": "/assets/symboles/colombe-dans-le-ciel.webp",
+ "image": "/assets/objets-bibliques/colombe.webp",
  "verset_de_base": "Lc 11:13",
- "lecture_minutes": 8,
+ "lecture_minutes": 11,
  "titre_original": "With Christ in the School of Prayer, septième leçon : « How much more the Holy Spirit », or, the All-Comprehensive Gift",
- "introduction": "Si tu pouvais demander une seule chose à Dieu, que choisirais-tu ? La santé ? Un travail ? La paix dans ta maison ? Jésus nous parle d'un cadeau plus grand que tous les autres.\n\nDans cette septième leçon, Andrew Murray nous parle du Saint-Esprit. Le Père veut nous le donner. Il nous invite à le demander avec confiance.",
+ "objectifs": [
+  "Comprendre pourquoi le Saint-Esprit est le meilleur cadeau du Père.",
+  "Connaître ce qu'il fait dans la vie d'un croyant.",
+  "Savoir pourquoi le demander encore, quand on l'a déjà reçu.",
+  "Apprendre à le demander pour toi et pour les autres."
+ ],
+ "introduction": "Si tu pouvais demander une seule chose à Dieu, que choisirais-tu ? La santé ? Un travail ? La paix dans ta maison ? Jésus nous parle d'un cadeau plus grand que tous les autres.\n\nDans cette septième leçon, Andrew Murray nous parle du Saint-Esprit. Le Père veut nous le donner. Il nous invite à le demander avec confiance. Nous verrons d'abord pourquoi ce cadeau dépasse les autres. Puis nous verrons ce que l'Esprit fait en nous. Enfin, nous apprendrons à le demander, à le recevoir, et à le demander pour les autres.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Le plus beau cadeau du Père",
+   "titre": "Un cadeau plus grand que les autres",
    "references": [
     "Luc 11:13"
    ],
@@ -24,6 +30,18 @@
     },
     {
      "texte": "Qu'est-ce qu'un bon père désire pour son enfant ? Il ne veut pas seulement lui donner des objets. Il veut que son enfant le comprenne, et qu'il lui ressemble. Dieu veut la même chose. C'est pour cela qu'il met son propre Esprit en nous."
+    },
+    {
+     "sous_titre": "Un roi et son fils"
+    },
+    {
+     "texte": "Murray prend l'image d'un roi qui élève son fils. Il peut lui donner des chevaux, des habits et des terres. Mais ce qu'il désire vraiment, c'est que son fils ait un cœur de roi. Tout le reste, sans cela, ne servirait à rien."
+    },
+    {
+     "texte": "Les pères de la terre peuvent donner un exemple, des conseils, un métier. Ils ne peuvent pas mettre leur propre esprit dans leur enfant. Dieu, lui, le peut. Et il le fait."
+    },
+    {
+     "texte": "À quoi cela ressemble-t-il, quand l'Esprit du Père vient sur un fils ? Nous l'avons vu une fois, au bord d'une rivière."
     }
    ]
   },
@@ -45,6 +63,15 @@
     },
     {
      "texte": "Il nous fait connaître l'amour du Père. Il nous apprend aussi à aimer Dieu et à lui obéir, comme Jésus."
+    },
+    {
+     "sous_titre": "La fin de la peur"
+    },
+    {
+     "texte": "Un serviteur se demande chaque soir s'il gardera sa place. Un enfant ne se le demande pas. L'Esprit de Dieu ne vient pas te faire trembler devant un patron. Il vient mettre dans ta bouche un mot de la maison : « Père »."
+    },
+    {
+     "texte": "Si ce cadeau est si grand, pourquoi le demandons-nous si rarement ?"
     }
    ]
   },
@@ -61,6 +88,15 @@
     },
     {
      "texte": "Alors laisse-le agir. Ne lui ferme aucune porte de ta vie."
+    },
+    {
+     "sous_titre": "Le fleuve et le seau"
+    },
+    {
+     "texte": "Nous venons souvent à Dieu avec un petit seau : un peu de patience pour aujourd'hui, un peu de courage pour demain. Il ne nous le reproche pas. Mais il nous propose la source. Tout ce que Jésus a gagné pour nous, c'est l'Esprit qui nous l'apporte."
+    },
+    {
+     "texte": "Regardons de plus près ce que cette source fait couler."
     }
    ]
   },
@@ -82,6 +118,18 @@
     },
     {
      "texte": "Il nous aide à croire et à prier. Il nous montre notre péché, et il nous apprend à vivre pour Dieu. Il nous donne la force de parler de Jésus. Il nous donne déjà un petit goût du ciel."
+    },
+    {
+     "sous_titre": "Il ne parle pas de lui-même"
+    },
+    {
+     "texte": "Comment reconnaître son travail ? Il conduit toujours vers Jésus. S'il te montre un péché, ce n'est pas pour t'écraser : c'est pour te ramener à la croix. S'il te donne de la force, ce n'est pas pour que l'on t'admire : c'est pour que tu serves."
+    },
+    {
+     "verset": "Jn 16:14"
+    },
+    {
+     "texte": "Tu te dis peut-être : « Mais je suis déjà chrétien. J'ai déjà reçu l'Esprit. » C'est vrai. Alors, faut-il encore demander ?"
     }
    ]
   },
@@ -103,6 +151,15 @@
     },
     {
      "verset": "Ép 5:18"
+    },
+    {
+     "texte": "La branche ne demande pas la sève parce qu'elle est morte. Elle la demande parce qu'elle est vivante. De même, avoir encore soif de Dieu n'est pas un mauvais signe. C'est le signe que la vie est là."
+    },
+    {
+     "texte": "Et la mesure ? Murray répond : ne demande pas selon tes habitudes. Demande selon ce que Dieu a promis."
+    },
+    {
+     "texte": "Il reste à savoir comment recevoir."
     }
    ]
   },
@@ -119,6 +176,18 @@
     },
     {
      "texte": "Tu peux être sûr d'une chose. Tu n'as pas besoin de forcer Dieu. Il est heureux de te donner son Esprit."
+    },
+    {
+     "sous_titre": "Et si je ne sens rien ?"
+    },
+    {
+     "texte": "Certains pleurent quand ils prient ainsi. D'autres restent calmes, et ne sentent rien de spécial. Ne compare pas. Le signe à regarder n'est pas une émotion d'un soir. C'est le fruit qui pousse avec le temps."
+    },
+    {
+     "verset": "Ga 5:22"
+    },
+    {
+     "texte": "Celui qui a reçu ne garde pas la source pour lui."
     }
    ]
   },
@@ -132,6 +201,15 @@
     },
     {
      "texte": "Le Père aime donner son Esprit. Il aime aussi que ses enfants pensent aux autres."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Le Père a beaucoup de cadeaux, mais le plus grand, c'est lui-même, par son Esprit. Demande-le d'abord, demande-le chaque jour, et reçois-le avec confiance, même sans rien sentir. Puis demande-le pour ton église et pour ta maison."
+    },
+    {
+     "texte": "Au début, je te demandais ce que tu choisirais, si tu n'avais qu'une seule demande. Tu as peut-être maintenant ta réponse."
     }
    ]
   },

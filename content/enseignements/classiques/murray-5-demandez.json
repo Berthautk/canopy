@@ -3,11 +3,17 @@
  "titre": "Ne pars pas avant qu'on t'ouvre",
  "resume": "Jésus répète six fois la même promesse : celui qui demande reçoit.",
  "decision": "Je demande à Dieu avec confiance, parce qu'il a promis : celui qui demande reçoit.",
- "image": "/assets/priere/femme-en-priere.webp",
+ "image": "/assets/personnages/femme-foulard-en-priere.webp",
  "verset_de_base": "Mt 7:7-8",
- "lecture_minutes": 7,
+ "lecture_minutes": 10,
  "titre_original": "With Christ in the School of Prayer, cinquième leçon : « Ask, and it shall be given you », or, the Certainty of the Answer to Prayer",
- "introduction": "Tu frappes à une porte. Tu attends un peu, puis tu repars avant qu'on t'ouvre. Beaucoup de gens prient ainsi. Ils demandent, puis ils s'en vont sans attendre de réponse.\n\nDans cette cinquième leçon, Andrew Murray nous fait écouter une promesse de Jésus : « Demandez, et l'on vous donnera. » Il pose une question simple. Est-ce que nous y croyons vraiment ?",
+ "objectifs": [
+  "Connaître la promesse que Jésus répète six fois.",
+  "Comprendre la différence entre demander, chercher et frapper.",
+  "Apprendre à examiner ta prière quand la réponse ne vient pas.",
+  "Savoir reconnaître un refus de Dieu, et l'accepter."
+ ],
+ "introduction": "Tu frappes à une porte. Tu attends un peu, puis tu repars avant qu'on t'ouvre. Beaucoup de gens prient ainsi. Ils demandent, puis ils s'en vont sans attendre de réponse.\n\nDans cette cinquième leçon, Andrew Murray nous fait écouter une promesse de Jésus : « Demandez, et l'on vous donnera. » Il pose une question simple. Est-ce que nous y croyons vraiment ?\n\nNous écouterons d'abord la promesse, puis les trois mots que Jésus emploie. Ensuite, nous parlerons franchement de nos doutes, du silence, et de ces jours où Dieu dit non.",
  "sections": [
   {
    "numero": "1",
@@ -27,6 +33,12 @@
     },
     {
      "texte": "Dans les leçons précédentes, nous avons appris que Dieu est notre Père. Voici maintenant la leçon suivante : ce Père répond."
+    },
+    {
+     "texte": "Et regarde pour qui est la promesse. Jésus ne dit pas : « Le pasteur qui demande reçoit. » Il ne dit pas : « Celui qui prie bien reçoit. » Il dit « quiconque ». Ce mot n'a pas de porte. Tu es dedans."
+    },
+    {
+     "texte": "Jésus emploie pourtant trois mots, et non un seul. Pourquoi ?"
     }
    ]
   },
@@ -43,6 +55,15 @@
     },
     {
      "texte": "On peut recevoir un cadeau sans connaître celui qui le donne. Dieu veut plus que cela. Il veut nous donner ce qu'il nous faut, et il veut aussi que nous le connaissions."
+    },
+    {
+     "texte": "Pense à un enfant dont le père travaille loin. Au téléphone, il demande d'abord un cadeau. Plus tard, il demande : « Papa, quand est-ce que tu rentres ? » Et un soir, il court ouvrir la porte. Il a oublié le cadeau. Il voulait son père."
+    },
+    {
+     "texte": "Voilà le chemin que Jésus nous ouvre. Demande, il donne. Cherche, tu le trouves, lui. Frappe, et la maison du Père s'ouvre."
+    },
+    {
+     "texte": "C'est beau. Mais une petite voix dit peut-être en toi : « J'ai déjà frappé, et personne n'est venu. » Jésus connaît cette voix."
     }
    ]
   },
@@ -59,6 +80,15 @@
     },
     {
      "texte": "Murray donne un conseil. Écris cette phrase là où tu pries : « Quiconque demande reçoit. »"
+    },
+    {
+     "sous_titre": "L'élève et son calcul"
+    },
+    {
+     "texte": "Murray compare la prière à un calcul. L'élève fait son opération, puis il la vérifie. Si le résultat n'est pas bon, il ne dit pas que les chiffres sont menteurs. Il reprend son travail. De la même façon, quand la réponse ne vient pas, ne dis pas trop vite que la promesse est fausse. Reprends ta prière avec Jésus."
+    },
+    {
+     "texte": "Cela demande du courage, car il y a une solution plus facile : s'habituer au silence."
     }
    ]
   },
@@ -87,6 +117,15 @@
     },
     {
      "verset": "Ps 116:1-2"
+    },
+    {
+     "sous_titre": "Un cahier à deux colonnes"
+    },
+    {
+     "texte": "Prends un cahier. À gauche, écris la date et ta demande, en une phrase. À droite, laisse la place vide. Quand la réponse vient, écris-la, même si elle ne ressemble pas à ce que tu attendais. Relis ce cahier dans les jours difficiles. Il te parlera de Dieu."
+    },
+    {
+     "texte": "Et parfois, dans la colonne de droite, tu devras écrire un petit mot de trois lettres : « Non. »"
     }
    ]
   },
@@ -108,6 +147,18 @@
     },
     {
      "texte": "Sinon, continuons à demander. La réponse peut prendre du temps."
+    },
+    {
+     "sous_titre": "Un père qui parle"
+    },
+    {
+     "texte": "Murray fait remarquer que les idoles sont muettes. Elles ne disent ni oui ni non. Un père, lui, explique. Moïse a su que Dieu refusait, et il a vu le pays de loin. Jésus, au jardin, a prié, puis il s'est relevé, prêt. Aucun des deux n'a été laissé dans le noir."
+    },
+    {
+     "texte": "Attention pourtant. Si Dieu t'a refusé une chose, ou si tu attends depuis longtemps une guérison, ne conclus pas que ta foi est mauvaise. Jésus avait une foi parfaite, et la coupe ne s'est pas éloignée. Demande, écoute, et laisse le Père être Père."
+    },
+    {
+     "texte": "Entre le « non » et le « pas encore », comment tenir ? Murray nous ramène au plus simple."
     }
    ]
   },
@@ -124,6 +175,15 @@
     },
     {
      "texte": "Avant de prier, arrête-toi un instant. Écoute sa promesse. Puis parle à ton Père avec confiance."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Jésus promet six fois que l'on n'appelle pas le Père pour rien. Demande des choses précises, et souviens-t'en. Si le silence dure, examine ta prière sans t'accuser de tout. Si Dieu dit non, fais-lui confiance. Et cherche-le, lui, plus que ses cadeaux."
+    },
+    {
+     "texte": "Tu te tiens devant la porte. Tu as frappé. Cette fois, reste encore un peu."
     }
    ]
   },

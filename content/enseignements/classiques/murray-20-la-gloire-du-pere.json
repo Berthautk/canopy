@@ -3,11 +3,17 @@
  "titre": "La lampe que l'on ne voyait plus",
  "resume": "Une bonne lampe ne se fait pas regarder : elle montre les visages. Pour qui est-ce que je prie, au fond ?",
  "decision": "Je fais de la gloire de Dieu le but de mes prières et de ma vie.",
- "image": "/assets/symboles/croix-coucher-de-soleil.webp",
+ "image": "/assets/objets-quotidien/croix-et-lanterne.webp",
  "verset_de_base": "Jn 14:13",
- "lecture_minutes": 15,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, vingtième leçon : « That the Father may be glorified », or, the Chief End of Prayer",
- "introduction": "Une lampe est cachée sous un seau. Elle brûle, et personne n'y voit rien. Quelqu'un soulève le seau, il pose la lampe en haut, et toute la pièce apparaît : la table, le pain, les visages.\n\nPersonne ne dit : « Quelle belle lampe ! » On se regarde enfin.\n\nJésus a pris cette image. « Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux » (Matthieu 5:16). Glorifier quelqu'un, c'est montrer combien il est grand et bon.\n\nAndrew Murray nous pose aujourd'hui une question toute simple, et un peu gênante. Quand tu demandes quelque chose à Dieu, c'est pour qui ?",
+ "objectifs": [
+  "Comprendre pourquoi Jésus répond à nos prières : pour que l'on voie le Père.",
+  "Apprendre à examiner tes raisons, sans te décourager.",
+  "Vivre pour Dieu le lundi autant que le dimanche.",
+  "Ajouter à tes demandes : « pour que l'on te voie »."
+ ],
+ "introduction": "Une lampe est cachée sous un seau. Elle brûle, et personne n'y voit rien. Quelqu'un soulève le seau, il pose la lampe en haut, et toute la pièce apparaît : la table, le pain, les visages.\n\nPersonne ne dit : « Quelle belle lampe ! » On se regarde enfin.\n\nJésus a pris cette image. « Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux » (Matthieu 5:16). Glorifier quelqu'un, c'est montrer combien il est grand et bon.\n\nAndrew Murray nous pose aujourd'hui une question toute simple, et un peu gênante. Quand tu demandes quelque chose à Dieu, c'est pour qui ?\n\nNous chercherons d'abord le but de la prière dans les mots de Jésus. Puis nous laisserons cette lumière entrer dans nos demandes, et dans nos lundis. Enfin, nous verrons comment Jésus change le moteur.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "La gloire de Dieu n'est pas un caprice de roi qui veut des applaudissements. Quand on voit Dieu comme il est, les captifs respirent, et les enfants n'ont plus peur. Sa gloire est la meilleure nouvelle du monde."
+    },
+    {
+     "texte": "La flèche de Jésus est claire. Et la mienne, vers quoi part-elle ?"
     }
    ],
    "image": "/assets/etude-biblique/loupe-et-carte.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Il te demande de soulever le seau. Ajoute quatre mots à ta prière d'aujourd'hui : « pour que l'on te voie ». Seigneur, guéris-la, pour que l'on te voie. Donne-moi ce travail, pour que l'on te voie. Si ces mots ne vont pas avec ta demande, tu as appris quelque chose."
+    },
+    {
+     "texte": "Quatre mots à la fin d'une prière, c'est peu. Il faut aussi une vie qui aille avec."
     }
    ],
    "image": "/assets/personnages/homme-en-priere.webp"
@@ -80,6 +92,9 @@
     },
     {
      "texte": "Puis le soir, à genoux, la prière n'a pas besoin de changer de vêtement."
+    },
+    {
+     "texte": "Tu te dis peut-être que tu n'es pas ce maçon, ni cette vendeuse. Murray t'attendait là."
     }
    ],
    "image": "/assets/famille-quotidien/travail-ordinateur.webp"
@@ -105,6 +120,9 @@
     },
     {
      "texte": "Comment cela se passe-t-il ? En le regardant. Plus tu vois combien le Père est bon, moins tu as besoin que l'on te regarde, toi. Essaie, un soir de ciel clair. Reste dehors dix minutes, et regarde les étoiles. Personne ne se recoiffe devant les étoiles."
+    },
+    {
+     "texte": "Personne ne se recoiffe devant les étoiles. Mais devant les gens, si."
     }
    ],
    "image": "/assets/paysages/champ-de-fleurs.webp"
@@ -130,6 +148,9 @@
     },
     {
      "texte": "Et si le mari meurt, ne va pas dire à cette femme que ses raisons n'étaient pas assez pures. Murray parle à celui qui examine son propre cœur. Il ne te donne pas une loupe pour le cœur du voisin."
+    },
+    {
+     "texte": "Chacun pour soi, donc, et devant Dieu. Voici comment."
     }
    ],
    "image": "/assets/famille-quotidien/mere-et-enfants.webp"
@@ -155,6 +176,9 @@
     },
     {
      "texte": "Il ne sera pas surpris. Et tu sentiras un poids tomber. C'est fatigant, de porter partout sa propre statue."
+    },
+    {
+     "texte": "La statue est posée par terre. Que mettre à la place ?"
     }
    ],
    "image": "/assets/personnages/femme-voilee-regard-ciel.webp"
@@ -183,6 +207,9 @@
     },
     {
      "texte": "Aujourd'hui, la graine peut être très petite. Laisser un collègue raconter ton idée. Ne pas corriger celui qui oublie de te remercier. Quelque chose meurt, et cela pique un peu. Attends la saison suivante."
+    },
+    {
+     "texte": "Après la graine vient la moisson, et avec elle une grande liberté."
     }
    ],
    "image": "/assets/symboles/semence-dans-la-main.webp"
@@ -205,6 +232,15 @@
     },
     {
      "texte": "Murray parle d'une merveilleuse association. Nous demandons, et Jésus agit, pour que l'on voie comment est le Père. On peut alors prier très grand. Seigneur, que cette rue change. Que cette famille se retrouve. Que ce pays ait la paix. Et que l'on dise : il n'y a que Dieu pour faire une chose pareille."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu répond pour que l'on voie combien il est bon. Nos raisons sont souvent mêlées : dis-le-lui, et demande quand même. Vis le lundi comme tu pries le soir. Laisse Jésus vivre en toi, et ose demander très grand."
+    },
+    {
+     "texte": "Soulève le seau. On ne regardera pas la lampe. On se regardera enfin."
     }
    ],
    "image": "/assets/symboles/bible-dans-la-lumiere.webp"

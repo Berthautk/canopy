@@ -5,9 +5,15 @@
  "decision": "Je cherche la volonté de Dieu dans sa Parole, et je prie avec assurance selon elle.",
  "image": "/assets/etude-biblique/bible-et-tasse.webp",
  "verset_de_base": "1 Jn 5:14-15",
- "lecture_minutes": 15,
+ "lecture_minutes": 14,
  "titre_original": "With Christ in the School of Prayer, vingt-neuvième leçon : « According to His will », or, Our Boldness in Prayer",
- "introduction": "Deux passagers montent dans un bus. Le premier s'assied et lit son journal. Il sait où il va. Le second se lève à chaque arrêt. Il regarde par la vitre, il demande au voisin, il se rassied au bord du siège. Ils font le même trajet. L'un voyage, et l'autre a peur.\n\nBeaucoup de chrétiens prient comme le second passager. À chaque phrase, une petite question les fait lever : et si Dieu ne voulait pas ?\n\nJean, le vieil apôtre, a écrit une lettre pour ces gens-là. « Nous avons auprès de lui cette assurance, que si nous demandons quelque chose selon sa volonté, il nous écoute » (1 Jean 5:14).\n\nAssurance ! On peut donc savoir ? Andrew Murray répond oui, et il nous montre comment.",
+ "objectifs": [
+  "Prier avec assurance, au lieu de prier au bord du siège.",
+  "Savoir comment Dieu fait connaître sa volonté : par la Bible et par l'Esprit.",
+  "Éviter deux erreurs : les impressions sans la Bible, et la Bible sans l'Esprit.",
+  "Prendre trois soirs avant une grande demande."
+ ],
+ "introduction": "Deux passagers montent dans un bus. Le premier s'assied et lit son journal. Il sait où il va. Le second se lève à chaque arrêt. Il regarde par la vitre, il demande au voisin, il se rassied au bord du siège. Ils font le même trajet. L'un voyage, et l'autre a peur.\n\nBeaucoup de chrétiens prient comme le second passager. À chaque phrase, une petite question les fait lever : et si Dieu ne voulait pas ?\n\nJean, le vieil apôtre, a écrit une lettre pour ces gens-là. « Nous avons auprès de lui cette assurance, que si nous demandons quelque chose selon sa volonté, il nous écoute » (1 Jean 5:14).\n\nAssurance ! On peut donc savoir ? Andrew Murray répond oui, et il nous montre comment.\n\nNous sortirons d'abord du brouillard. Puis nous lirons la lettre ouverte sur la table, et nous écouterons le guide. Et nous apprendrons à tenir les deux rames.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Dieu garde des secrets, c'est vrai. Moïse l'a dit : « Les choses cachées sont à l'Éternel » (Deutéronome 29:29). Mais il ajoute aussitôt que les choses révélées sont à nous. Nous passons beaucoup de temps devant le coffre. Pendant ce temps, une lettre à notre nom est ouverte sur la table."
+    },
+    {
+     "texte": "C'est un vieil ami de Jésus qui l'a écrite."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Quand ta demande ressemble au cœur de Dieu, tu peux prier avec l'assiette dans les mains. Le résultat peut prendre du temps. Mais tu sais qu'il a dit : « Je t'ai entendu. »"
+    },
+    {
+     "texte": "L'assiette est dans mes mains. Mais comment savoir que ma demande lui ressemble ?"
     }
    ],
    "image": "/assets/personnages/vieillard-biblique.webp"
@@ -80,6 +92,9 @@
     },
     {
      "texte": "Commence donc petit. Avant ta prochaine grande demande, prends trois soirs. Le premier, dis à Dieu ce que tu veux. Le second, demande-lui ce qu'il veut. Le troisième, reviens, et regarde ce qui a bougé en toi."
+    },
+    {
+     "texte": "Et où regarder, pendant ces trois soirs ?"
     }
    ],
    "image": "/assets/objets-quotidien/boussole-et-jumelles.webp"
@@ -105,6 +120,9 @@
     },
     {
      "texte": "Mais ne déforme pas la lettre. On trouve toujours un verset pour nous donner raison, si on le coupe assez court. Demande qui parle, à qui, et ce qui est écrit juste avant. Un ami honnête et une Bible entière évitent bien des accidents."
+    },
+    {
+     "texte": "La lettre dit beaucoup. Elle ne dit pas tout."
     }
    ],
    "image": "/assets/objets-quotidien/bible-ouverte-sur-table.webp"
@@ -130,6 +148,9 @@
     },
     {
      "texte": "Tu peux te tromper. Moi aussi. Ne dis donc pas trop vite « Dieu m'a dit », surtout pour la vie de quelqu'un d'autre. Dis plutôt : « Voici ce que je crois comprendre. Prie avec moi. »"
+    },
+    {
+     "texte": "Une lettre, et un guide. Que se passe-t-il quand on garde seulement l'un des deux ?"
     }
    ],
    "image": "/assets/personnages/berger-biblique.webp"
@@ -155,6 +176,9 @@
     },
     {
      "texte": "Et ces deux rames ne servent pas seulement les jours de tempête. Celui qui écoute Dieu pour les petites choses du mardi le reconnaîtra plus facilement le jour de la grande décision."
+    },
+    {
+     "texte": "Les rames sont dans l'eau. Et si la barque n'avance pas ?"
     }
    ],
    "image": "/assets/scenes-bibliques/marche-sur-les-eaux.webp"
@@ -177,6 +201,15 @@
     },
     {
      "texte": "Prends la question comme une lampe, pas comme un fouet. Elle est pour toi, devant Dieu. Elle n'est pas pour le malade que tu visites. Des hommes et des femmes ont tout bien demandé, et ils ont quand même enterré quelqu'un. Jésus n'a pas dit aux sœurs de Lazare : « Vous avez mal prié. » Il a pleuré avec elles."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Dieu ne cache pas sa volonté pour t'effrayer. Lis la lettre en entier, demande l'aide de l'Esprit, et garde les deux rames. Prends du temps avant de demander. Et sers-toi de tes questions comme d'une lampe, jamais comme d'un fouet sur un malade."
+    },
+    {
+     "texte": "Le bus roule. Tu sais qui conduit. Tu peux t'asseoir."
     }
    ],
    "image": "/assets/symboles/porte-ouverte.webp"

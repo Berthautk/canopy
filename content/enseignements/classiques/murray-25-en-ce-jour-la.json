@@ -5,9 +5,15 @@
  "decision": "Je demande au Saint-Esprit de prier en moi et de m'unir à la prière de Jésus.",
  "image": "/assets/scenes-bibliques/pentecote.webp",
  "verset_de_base": "Jn 16:23-24",
- "lecture_minutes": 15,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, vingt-cinquième leçon : « At that day », or, the Holy Spirit and Prayer",
- "introduction": "Pierre, Jean, Thomas, Marie la mère de Jésus, et d'autres femmes. Ils sont environ cent vingt, à Jérusalem. Jésus est monté au ciel, et il leur a dit d'attendre. Alors ils attendent, et ils prient. Un jour passe, puis un autre.\n\nLe matin de la fête, un bruit remplit la maison, comme un vent violent. Pourtant, rien ne s'envole. Quelque chose qui ressemble à du feu se pose sur chacun d'eux (Actes 2:1-4).\n\nJésus avait parlé de ce jour, le dernier soir : « En ce jour, vous demanderez en mon nom » (Jean 16:26). Les disciples n'avaient pas compris.\n\nConnais-tu ce moment où l'on est à genoux, et où aucun mot ne vient ? La gorge est serrée. On ne sait même pas quoi demander.\n\nAndrew Murray a une nouvelle à t'annoncer. À ce moment-là, tu n'es pas seul dans la chambre. Quelqu'un prie en toi.",
+ "objectifs": [
+  "Savoir que le Saint-Esprit prie en toi, même quand tu n'as plus de mots.",
+  "Comprendre ce que la Pentecôte a changé dans la prière.",
+  "Apprendre ce que veut dire être rempli de l'Esprit.",
+  "Essayer une prière toute simple, comme une respiration."
+ ],
+ "introduction": "Pierre, Jean, Thomas, Marie la mère de Jésus, et d'autres femmes. Ils sont environ cent vingt, à Jérusalem. Jésus est monté au ciel, et il leur a dit d'attendre. Alors ils attendent, et ils prient. Un jour passe, puis un autre.\n\nLe matin de la fête, un bruit remplit la maison, comme un vent violent. Pourtant, rien ne s'envole. Quelque chose qui ressemble à du feu se pose sur chacun d'eux (Actes 2:1-4).\n\nJésus avait parlé de ce jour, le dernier soir : « En ce jour, vous demanderez en mon nom » (Jean 16:26). Les disciples n'avaient pas compris.\n\nConnais-tu ce moment où l'on est à genoux, et où aucun mot ne vient ? La gorge est serrée. On ne sait même pas quoi demander.\n\nAndrew Murray a une nouvelle à t'annoncer. À ce moment-là, tu n'es pas seul dans la chambre. Quelqu'un prie en toi.\n\nNous verrons d'abord que l'on grandit dans la prière. Puis nous irons de la croix à la Pentecôte, pour comprendre ce que l'Esprit nous apporte. Enfin, nous lui ouvrirons la maison, pièce après pièce.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +39,9 @@
     },
     {
      "texte": "Où en es-tu ? Ne triche pas sur ton âge. On ne tire pas un enfant par les cheveux pour qu'il grandisse. Et même un grand-père a besoin, certains soirs, de dire simplement : « Papa »."
+    },
+    {
+     "texte": "Les disciples ont grandi, eux aussi. Et un jour, tout a changé d'un coup."
     }
    ],
    "image": "/assets/famille-quotidien/famille-lecture.webp"
@@ -61,6 +70,9 @@
     },
     {
      "texte": "Pour Murray, l'un des signes de ce jour est une nouvelle manière de prier. Les disciples ne récitent plus de loin. Ils parlent comme des gens de la maison. Quelques jours plus tard, Pierre et Jean passent devant un infirme, et ils osent."
+    },
+    {
+     "texte": "Qui donc a allumé cette maison ?"
     }
    ],
    "image": "/assets/objets-quotidien/calendrier.webp"
@@ -86,6 +98,9 @@
     },
     {
      "texte": "Voilà pourquoi, certains jours, tu te lèves avec l'envie de prier pour quelqu'un à qui tu ne pensais plus. Suis cette envie. Et téléphone-lui."
+    },
+    {
+     "texte": "L'Esprit agissait pourtant déjà avant ce matin-là. Qu'y a-t-il de nouveau ?"
     }
    ],
    "image": "/assets/symboles/colombe-dans-le-ciel.webp"
@@ -111,6 +126,9 @@
     },
     {
      "texte": "L'Esprit vient maintenant de la part de Jésus. Il nous apporte tout ce que Jésus a gagné pour nous : le pardon, la vie nouvelle, la victoire sur la mort. Quand il prie en toi pour un enfant malade, il ne parle pas de loin. Jésus a tenu la main d'une petite fille de douze ans."
+    },
+    {
+     "texte": "Il connaît nos chemins. Il connaît donc aussi nos nuits."
     }
    ],
    "image": "/assets/jesus/jesus-marche-sur-le-chemin.webp"
@@ -139,6 +157,9 @@
     },
     {
      "texte": "Alors, un soir de deuil, ne te force pas. Assieds-toi. Dis « Père », et tais-toi si tu veux. Tu as prié."
+    },
+    {
+     "texte": "Il prie en moi. Lui ai-je laissé assez de place ?"
     }
    ],
    "image": "/assets/personnages/femme-voilee-regard-ciel.webp"
@@ -164,6 +185,9 @@
     },
     {
      "texte": "Voilà à quoi l'on reconnaît qu'il est chez lui. On peut trembler, pleurer ou chanter très fort. Le lendemain, à table, ta famille verra s'il y a plus de patience."
+    },
+    {
+     "texte": "L'Esprit est chez lui dans la maison. Il l'est aussi à dix-huit heures."
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -189,6 +213,15 @@
     },
     {
      "texte": "Cette semaine, avant de répondre à quelqu'un qui t'énerve, respire, et dis tout bas : « Esprit de Dieu, aide-moi. » Ce n'est pas long. C'est déjà vivre avec lui."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Quand tu pries, tu n'es jamais seul : le Père écoute, Jésus parle pour toi, l'Esprit prie en toi. S'il te reste un soupir, il le porte. Ouvre-lui les portes, une par une, et vis avec lui entre deux prières."
+    },
+    {
+     "texte": "Cent vingt personnes attendaient dans une maison. Le vent est entré, et il n'est jamais reparti."
     }
    ],
    "image": "/assets/paysages/riviere.webp"

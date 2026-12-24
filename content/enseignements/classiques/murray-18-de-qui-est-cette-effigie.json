@@ -3,11 +3,17 @@
  "titre": "Le visage sur la pièce",
  "resume": "On tend un piège à Jésus avec une pièce de monnaie. Sa réponse te dit à qui tu appartiens, et pourquoi tu peux prier.",
  "decision": "Je prends ma place d'enfant de Dieu qui prie pour que sa volonté se fasse sur la terre.",
- "image": "/assets/symboles/couronne-de-gloire.webp",
+ "image": "/assets/objets-bibliques/couronne-or.webp",
  "verset_de_base": "Gn 1:26",
- "lecture_minutes": 14,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, dix-huitième leçon : « Whose is this image ? », or, Prayer in Harmony with the Destiny of Man",
- "introduction": "Des hommes tendent un piège à Jésus. Leur question a l'air simple : faut-il payer l'impôt à César, l'empereur de Rome ? S'il dit oui, le peuple sera en colère. S'il dit non, les soldats viendront le chercher.\n\nJésus demande une pièce de monnaie. On lui en apporte une. Un petit rond de métal, avec le visage de l'empereur.\n\n« De qui sont cette effigie et cette inscription ? » (Matthieu 22:20) Une effigie, c'est un visage gravé.\n\nDe César, répondent-ils. Alors rendez à César ce qui est à César, dit Jésus, et à Dieu ce qui est à Dieu.\n\nLe piège est cassé. Mais Andrew Murray garde la question dans sa main, et il la retourne vers nous. La pièce porte le visage de César, donc elle est à César. Et toi, quel visage portes-tu ?",
+ "objectifs": [
+  "Savoir que tu portes l'image de Dieu, et que l'autre la porte aussi.",
+  "Comprendre la prière comme les lettres d'un gouverneur à son roi.",
+  "Voir comment Jésus rend à l'homme le visage perdu.",
+  "Prier cette semaine pour ta rue, et pas seulement pour toi."
+ ],
+ "introduction": "Des hommes tendent un piège à Jésus. Leur question a l'air simple : faut-il payer l'impôt à César, l'empereur de Rome ? S'il dit oui, le peuple sera en colère. S'il dit non, les soldats viendront le chercher.\n\nJésus demande une pièce de monnaie. On lui en apporte une. Un petit rond de métal, avec le visage de l'empereur.\n\n« De qui sont cette effigie et cette inscription ? » (Matthieu 22:20) Une effigie, c'est un visage gravé.\n\nDe César, répondent-ils. Alors rendez à César ce qui est à César, dit Jésus, et à Dieu ce qui est à Dieu.\n\nLe piège est cassé. Mais Andrew Murray garde la question dans sa main, et il la retourne vers nous. La pièce porte le visage de César, donc elle est à César. Et toi, quel visage portes-tu ?\n\nNous retournerons la pièce dans tous les sens. D'abord, le visage gravé. Puis la tâche que Dieu a confiée à l'homme, ce que le péché a cassé, et comment Jésus répare tout.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Murray en tire une conclusion. Si l'homme ressemble à Dieu, il est fait pour parler avec lui. On ne parle pas à une pierre. La prière n'est donc pas un devoir ajouté à ta journée, comme un formulaire de plus. Tu as été créé pour cela, comme l'oiseau pour l'air."
+    },
+    {
+     "texte": "Une pièce sert à quelque chose. Et toi, pour quel travail as-tu été frappé à ce visage ?"
     }
    ],
    "image": "/assets/objets-bibliques/tables-de-la-loi.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Ce n'est pas un droit d'écraser. Un gouverneur qui vole la province trahit le roi. Celui qui abîme la terre, ou qui frappe les faibles, n'a rien compris à son travail."
+    },
+    {
+     "texte": "Le premier gouverneur n'a pas bien fini. Que va faire le roi ?"
     }
    ],
    "image": "/assets/personnages/roi-biblique.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Regarde la liste de tes prières de cette semaine. Combien de fois as-tu dit « moi » ? Tu as le droit de demander pour toi. Mais ajoute un nom, puis un autre."
+    },
+    {
+     "texte": "Abraham parlait à Dieu pour les autres. Il n'était pas un ange. D'où vient cette capacité ?"
     }
    ],
    "image": "/assets/personnages/vieillard-biblique-en-priere.webp"
@@ -108,9 +123,12 @@
     },
     {
      "texte": "La prière n'est donc pas seulement le cri d'un mendiant, dit Murray. C'est aussi la voix de quelqu'un que Dieu a voulu près de lui."
+    },
+    {
+     "texte": "Tout cela est beau. Mais regarde l'état de la pièce."
     }
    ],
-   "image": "/assets/objets-bibliques/couronne-or.webp"
+   "image": "/assets/symboles/couronne-de-gloire.webp"
   },
   {
    "numero": "5",
@@ -136,6 +154,9 @@
     },
     {
      "texte": "Quand quelqu'un vit ainsi, son désir change peu à peu. Il voulait une plus grande maison. Il commence à demander que le voisin ait un toit."
+    },
+    {
+     "texte": "Le visage revient. Et avec lui, revient la tâche."
     }
    ],
    "image": "/assets/jesus/jesus-portrait-serein.webp"
@@ -158,6 +179,15 @@
     },
     {
      "texte": "Murray va très loin : il dit que Dieu a choisi de faire dépendre une partie de son œuvre des prières de son peuple. Comprenons-le bien. Dieu n'est pas faible, et il n'est pas coincé quand nous dormons. Mais il aime travailler avec ses enfants. Un père peut porter la table tout seul. Il dit quand même à son fils : « Prends ce côté. »"
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Tu portes l'image de Dieu, même couvert de boue. Tu as été créé pour lui parler, et pour lui écrire au sujet de ta rue. Le péché a tout abîmé, mais Jésus rend le visage. Et ce que Dieu te confie est toujours pour les autres."
+    },
+    {
+     "texte": "La pièce est à César. Toi, tu es à Dieu."
     }
    ],
    "image": "/assets/vie-chretienne/communaute-silhouettes.webp"

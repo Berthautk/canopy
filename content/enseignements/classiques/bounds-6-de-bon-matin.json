@@ -3,11 +3,17 @@
  "titre": "L'homme qui priait dans les bois",
  "resume": "David Brainerd meurt à vingt-neuf ans, presque inconnu. Ses prières ont traversé les mers. Chercher Dieu en premier, avec tout son cœur.",
  "decision": "Je cherche Dieu dès le matin, avant toute autre occupation.",
- "image": "/assets/paysages/lever-soleil-collines.webp",
+ "image": "/assets/symboles/chemin-sur-la-colline.webp",
  "verset_de_base": "Ps 5:4",
- "lecture_minutes": 25,
+ "lecture_minutes": 20,
  "titre_original": "Power Through Prayer, chapitres IX à XII",
- "introduction": "Amérique, dans les années 1740. Le soleil est encore à une demi-heure au-dessus de l'horizon. Un jeune homme est à genoux. Il prie pour ses amis qui sont loin. Il prie pour beaucoup de gens perdus. Quand il se relève, il fait presque nuit, et ses habits sont trempés de sueur.\n\nIl écrit dans son journal qu'il lui semble n'avoir rien fait.\n\nIl s'appelle David Brainerd. Il est malade des poumons, et il crache du sang. Il pourrait avoir une belle église en ville, car on la lui propose. Il vit dans les bois, parmi des Indiens que presque personne ne veut aimer. Il mourra à vingt-neuf ans.\n\nEdward Bounds a lu ce journal, et il n'en est pas sorti le même. Il l'ouvre pour nous. Et il commence par une question gênante : à quelle heure te lèves-tu pour Dieu ?",
+ "objectifs": [
+  "Donner à Dieu la première place de ta journée.",
+  "Comprendre que le cœur compte plus que les moyens et les diplômes.",
+  "Connaître la vie de David Brainerd, avec sa lumière et ses ombres.",
+  "Laisser Dieu nettoyer la source avant de parler."
+ ],
+ "introduction": "Amérique, dans les années 1740. Le soleil est encore à une demi-heure au-dessus de l'horizon. Un jeune homme est à genoux. Il prie pour ses amis qui sont loin. Il prie pour beaucoup de gens perdus. Quand il se relève, il fait presque nuit, et ses habits sont trempés de sueur.\n\nIl écrit dans son journal qu'il lui semble n'avoir rien fait.\n\nIl s'appelle David Brainerd. Il est malade des poumons, et il crache du sang. Il pourrait avoir une belle église en ville, car on la lui propose. Il vit dans les bois, parmi des Indiens que presque personne ne veut aimer. Il mourra à vingt-neuf ans.\n\nEdward Bounds a lu ce journal, et il n'en est pas sorti le même. Il l'ouvre pour nous. Et il commence par une question gênante : à quelle heure te lèves-tu pour Dieu ?\n\nNous parlerons d'abord du matin, et de ce qui nous réveille. Puis nous verrons ce que Dieu regarde : le feu, le cœur, la raison pour laquelle on agit. Nous suivrons ensuite Brainerd dans sa forêt. Et nous finirons à la source.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Bounds est parfois sévère avec ceux qui dorment. Disons-le donc clairement. Dieu ne t'aime pas moins à huit heures qu'à cinq heures. L'infirmière de nuit cherche Dieu en rentrant, quand les autres se lèvent, et c'est son matin. Ce qui compte, c'est de lui donner la première place, et pas la dernière goutte."
+    },
+    {
+     "texte": "La première place. Mais qu'est-ce qui nous donne envie de nous lever ?"
     }
    ],
    "image": "/assets/paysages/coucher-soleil-lac.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Tu n'as pas envie ? Alors demande l'envie. « Seigneur, donne-moi faim. » C'est déjà une prière du matin."
+    },
+    {
+     "texte": "L'envie vient, et elle demande à grandir."
     }
    ],
    "image": "/assets/famille-quotidien/mere-et-enfants.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Dans quel domaine de ta foi marches-tu encore en tenant les meubles ?"
+    },
+    {
+     "texte": "Grandir demande de la force. D'où vient-elle ?"
     }
    ],
    "image": "/assets/famille-quotidien/famille-lecture.webp"
@@ -111,6 +126,9 @@
     },
     {
      "texte": "La prière et le don de soi vont ensemble, comme le cœur et le sang. On ne peut pas dire longtemps « Seigneur, je t'aime » sans qu'il nous demande : « Et ceci, tu me le donnes ? » Et l'on ne peut pas donner longtemps, si l'on ne revient jamais se réchauffer."
+    },
+    {
+     "texte": "Le feu brûle. Il éclaire aussi une question que l'on préfère laisser dans l'ombre."
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -136,6 +154,9 @@
     },
     {
      "texte": "Voici un petit test. Fais cette semaine une bonne chose que personne ne saura. N'en parle à personne, pas même « pour encourager les autres ». Puis regarde ce qui se passe en toi. Si cela te coûte, tu viens d'apprendre quelque chose."
+    },
+    {
+     "texte": "Une personne seule peut se tromper sur ses raisons. Une ville entière aussi."
     }
    ],
    "image": "/assets/objets-quotidien/croix-et-lanterne.webp"
@@ -161,6 +182,9 @@
     },
     {
      "texte": "Un temps n'est pas bon parce qu'il a de plus beaux bâtiments, dit Bounds. Il est bon quand des gens y ressemblent à Jésus. Et ces gens-là ne poussent pas en public. Ils se forment dans la chambre fermée."
+    },
+    {
+     "texte": "Une chambre fermée, un homme inconnu. Il est temps de retrouver celui du début."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -186,6 +210,9 @@
     },
     {
      "texte": "Dieu n'appelle pas tout le monde dans les bois. Il a besoin de croyants dans les banques et dans les cuisines. Mais demande-toi une fois : est-ce que je suis là parce que Dieu m'y a mis, ou parce que c'est l'endroit où l'on me remarque ?"
+    },
+    {
+     "texte": "Il a choisi la forêt. Que pouvait-il y faire, avec si peu ?"
     }
    ],
    "image": "/assets/personnages/jeune-homme-joyeux.webp"
@@ -211,6 +238,9 @@
     },
     {
      "texte": "Le Dieu de Brainerd aimait ces hommes et ces femmes avant lui. Ils n'étaient pas un « désert ». Ils étaient des enfants qu'il attendait."
+    },
+    {
+     "texte": "Par où cette eau passait-elle ? Lui-même nous le raconte."
     }
    ],
    "image": "/assets/lieux-bibliques/riviere.webp"
@@ -236,6 +266,9 @@
     },
     {
      "texte": "D'autres pages sont sombres. Brainerd ne ménageait pas son corps, et il était très dur avec lui-même. Aime son feu, mais ne copie pas cela. Si tu es malade, soigne-toi, repose-toi, mange. Dieu a nourri Élie avant de lui parler."
+    },
+    {
+     "texte": "Ce feu a brûlé très vite. Mais il n'est pas mort avec lui."
     }
    ],
    "image": "/assets/objets-quotidien/carnet-et-stylo.webp"
@@ -264,6 +297,9 @@
     },
     {
      "texte": "Tu as peut-être prié pour un enfant pendant des années, et tu n'as rien vu. L'histoire n'est pas finie avec toi."
+    },
+    {
+     "texte": "Que retenir d'une telle vie ? Bounds ne nous demande pas d'acheter un cheval. Il nous ramène au cœur."
     }
    ],
    "image": "/assets/symboles/mains-ouvertes-lumiere.webp"
@@ -289,6 +325,9 @@
     },
     {
      "texte": "Demain, tu auras une parole à dire à quelqu'un. Prie d'abord pour ton cœur, et ensuite pour ta bouche."
+    },
+    {
+     "texte": "Un cœur préparé, voilà ce qui manque souvent. Nous avons pourtant tant de cours et tant de conseils."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -317,6 +356,9 @@
     },
     {
      "texte": "Avant de partager un verset, garde-le trois jours. Laisse-le te déranger. Puis raconte ce qu'il a changé chez toi."
+    },
+    {
+     "texte": "Il manque encore une chose pour que quelqu'un habite cette maison : l'humilité."
     }
    ],
    "image": "/assets/lieux-bibliques/ruines-antiques.webp"
@@ -342,6 +384,9 @@
     },
     {
      "texte": "L'Évangile n'a pas besoin que nous soyons brillants. Il a besoin que nous soyons vrais. Dieu se sert aussi des gens très intelligents, comme Paul. Mais il a fallu que Paul tombe par terre, et que quelqu'un le prenne par la main."
+    },
+    {
+     "texte": "On s'est mis à genoux. On peut maintenant regarder au fond."
     }
    ],
    "image": "/assets/jesus/jesus-etreinte-enfant.webp"
@@ -364,6 +409,15 @@
     },
     {
      "texte": "Que faut-il enlever de la source, ce soir ? Une rancune, une jalousie, une image que tu regardes en cachette ? Tu n'as pas à la nettoyer tout seul. Demande à Dieu, et si la chose est lourde, parle à une personne sûre."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Donne à Dieu tes premières pensées, à l'heure qui est ton matin. Demande-lui l'envie si tu ne l'as pas. Il ne cherche ni ta santé, ni tes diplômes, ni ton public : il cherche ton cœur. Prends soin de la source, et prends soin aussi de ton corps. Tes prières ne mourront pas."
+    },
+    {
+     "sous_titre": "Une fenêtre s'ouvre"
     },
     {
      "texte": "La forêt où priait Brainerd a changé. Il y a sans doute des routes, là où il se mettait à genoux. Mais demain, avant le bruit, quelqu'un ouvrira une fenêtre quelque part, et il dira le nom de Dieu. Il ne sera pas le premier. Et tu pourrais être avec lui."

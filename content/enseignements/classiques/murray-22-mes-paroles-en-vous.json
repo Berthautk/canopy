@@ -5,9 +5,15 @@
  "decision": "Je laisse la Parole de Jésus habiter en moi, et je prie à partir d'elle.",
  "image": "/assets/etude-biblique/bible-surlignee.webp",
  "verset_de_base": "Jn 15:7",
- "lecture_minutes": 14,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, vingt-deuxième leçon : « My words in you », or, the Word and Prayer",
- "introduction": "Il fait encore nuit. Quelqu'un dort. Une main se pose sur son épaule, et une voix lui dit : écoute.\n\nC'est le prophète Ésaïe qui décrit ce réveil : « Il éveille, chaque matin, il éveille mon oreille, Pour que j'écoute comme écoutent des disciples » (Ésaïe 50:4).\n\nRemarque bien ce que Dieu réveille en premier. Pas la bouche. L'oreille.\n\nNous faisons souvent le contraire. Nous commençons à parler avant d'avoir ouvert les yeux. Seigneur, aide-moi, donne-moi, protège-moi, amen. Et nous partons, sans attendre un mot en retour.\n\nDans cette leçon, Andrew Murray reprend la phrase de Jésus sur la vigne. Il s'arrête sur le milieu, que l'on saute toujours : « et que mes paroles demeurent en vous » (Jean 15:7).",
+ "objectifs": [
+  "Apprendre à écouter Dieu avant de lui parler.",
+  "Comprendre pourquoi Jésus et ses paroles ne se séparent pas.",
+  "Savoir prier avec les promesses de la Bible.",
+  "Garder une seule parole pendant toute une semaine."
+ ],
+ "introduction": "Il fait encore nuit. Quelqu'un dort. Une main se pose sur son épaule, et une voix lui dit : écoute.\n\nC'est le prophète Ésaïe qui décrit ce réveil : « Il éveille, chaque matin, il éveille mon oreille, Pour que j'écoute comme écoutent des disciples » (Ésaïe 50:4).\n\nRemarque bien ce que Dieu réveille en premier. Pas la bouche. L'oreille.\n\nNous faisons souvent le contraire. Nous commençons à parler avant d'avoir ouvert les yeux. Seigneur, aide-moi, donne-moi, protège-moi, amen. Et nous partons, sans attendre un mot en retour.\n\nDans cette leçon, Andrew Murray reprend la phrase de Jésus sur la vigne. Il s'arrête sur le milieu, que l'on saute toujours : « et que mes paroles demeurent en vous » (Jean 15:7).\n\nNous apprendrons d'abord à écouter. Puis nous découvrirons la force des paroles de Jésus. Enfin, nous verrons comment lui rendre ses propres mots dans la prière.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +39,9 @@
     },
     {
      "texte": "Demain, commence par lire cinq lignes. Ensuite seulement, parle."
+    },
+    {
+     "texte": "Écouter, oui. Mais qui parle, au juste, dans ces cinq lignes ?"
     }
    ],
    "image": "/assets/objets-quotidien/telephone.webp"
@@ -58,6 +67,9 @@
     },
     {
      "verset": "Jn 15:7"
+    },
+    {
+     "texte": "On retrouve la personne dans ses mots. Et ces mots-là ont encore quelque chose de plus."
     }
    ],
    "image": "/assets/etude-biblique/manuscrit.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Prends donc chaque promesse comme une main tendue, dit Murray. Et prends chaque commandement de la même façon. « Pardonne. » Je ne peux pas. C'est vrai. Mais celui qui te le demande vient avec ses mots."
+    },
+    {
+     "texte": "Les ordres de Jésus nous portent. Ses mots nous apprennent aussi à parler."
     }
    ],
    "image": "/assets/paysages/cascade.webp"
@@ -108,6 +123,9 @@
     },
     {
      "texte": "Tu trouves que tu pries toujours avec les mêmes dix phrases ? N'achète pas un livre de formules. Reste plus longtemps près de sa voix. L'accent viendra."
+    },
+    {
+     "texte": "On peut pourtant passer beaucoup de temps avec la Bible, et ne pas entendre la voix."
     }
    ],
    "image": "/assets/famille-quotidien/famille-lecture.webp"
@@ -136,6 +154,9 @@
     },
     {
      "texte": "Savoir qu'il faut pardonner ne m'a jamais fait pardonner, pourrait dire Murray. Mais quand celui qui m'a pardonné me le demande lui-même, c'est différent."
+    },
+    {
+     "texte": "Quelqu'un me parle. Que va-t-il se passer si je fais ce qu'il dit ?"
     }
    ],
    "image": "/assets/lieux-bibliques/sentier-coucher-de-soleil.webp"
@@ -161,6 +182,9 @@
     },
     {
      "texte": "Les paroles de Jésus ne sont donc pas à garder dans un tiroir. Elles doivent passer dans ma manière de répondre au téléphone, de payer, de regarder les gens."
+    },
+    {
+     "texte": "Et parfois, ce que je demande, c'est lui qui l'a dit le premier."
     }
    ],
    "image": "/assets/objets-bibliques/pain-et-raisin.webp"
@@ -189,6 +213,9 @@
     },
     {
      "texte": "Choisis une promesse. Vérifie à qui Dieu parle, et ce qu'il dit vraiment. Puis présente-la-lui avec le prénom de quelqu'un : « Tu as dit que tu es près de ceux qui ont le cœur brisé. Sois près de Fatou ce soir. »"
+    },
+    {
+     "texte": "Une promesse, c'est bien. Mais il nous en faut une chaque jour."
     }
    ],
    "image": "/assets/personnages/vieillard-biblique.webp"
@@ -214,6 +241,15 @@
     },
     {
      "texte": "Ne commence pas par trois chapitres par jour. Tu arrêterais mercredi. Prends une seule parole pour la semaine. Écris-la sur la main de ta journée : près de l'évier, sur l'écran du téléphone. Et lundi, fais ce qu'elle dit."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Commence par l'oreille. Garder les paroles de Jésus, c'est le garder, lui. Ses ordres apportent la force de les suivre. Rends-lui ses promesses, avec le prénom de quelqu'un. Et laisse une parole habiter chez toi toute la semaine."
+    },
+    {
+     "texte": "Demain matin, il fera peut-être encore nuit. Une main se posera sur ton épaule. Écoute d'abord."
     }
    ],
    "image": "/assets/objets-bibliques/pains-et-poissons.webp"

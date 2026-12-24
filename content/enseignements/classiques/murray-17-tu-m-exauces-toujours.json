@@ -3,11 +3,17 @@
  "titre": "Il a dit merci devant le tombeau",
  "resume": "Lazare est encore mort, et Jésus remercie déjà son Père. D'où lui venait cette assurance ? Elle peut devenir la tienne.",
  "decision": "Je prie avec la confiance de Jésus : le Père m'écoute.",
- "image": "/assets/symboles/bible-dans-la-lumiere.webp",
+ "image": "/assets/scenes-bibliques/resurrection-de-lazare.webp",
  "verset_de_base": "Jn 11:41-42",
- "lecture_minutes": 15,
+ "lecture_minutes": 13,
  "titre_original": "With Christ in the School of Prayer, dix-septième leçon : « I know that Thou hearest me always », or, Prayer in Harmony with the Being of God",
- "introduction": "La pierre est roulée. Devant Jésus, il y a un trou noir. Lazare est là-dedans depuis quatre jours. Marthe a prévenu tout le monde de l'odeur. Personne ne parle.\n\nJésus lève les yeux. On attend un cri, une longue prière, une supplication. Il dit merci.\n\n« Père, je te rends grâces de ce que tu m'as exaucé. Pour moi, je savais que tu m'exauces toujours » (Jean 11:41-42).\n\nExaucer, c'est écouter et répondre. Jésus dit merci pendant que son ami est encore mort.\n\nComment peut-on parler à Dieu avec une telle assurance ? Et surtout, une question se cache derrière celle-là. Beaucoup de chrétiens n'osent pas la poser. Si Dieu sait déjà tout et décide de tout, est-ce que ma prière change vraiment quelque chose ?\n\nAndrew Murray n'a pas peur de cette question. Cette leçon est l'une des plus profondes de son livre. Nous allons la prendre doucement.",
+ "objectifs": [
+  "Regarder en face la grande question : ma prière change-t-elle quelque chose ?",
+  "Comprendre que Dieu, Père, Fils et Saint-Esprit, est depuis toujours un Dieu qui écoute.",
+  "Refuser l'idée que « tout est écrit » et que prier ne sert à rien.",
+  "Apprendre à dire merci devant ce qui semble fermé."
+ ],
+ "introduction": "La pierre est roulée. Devant Jésus, il y a un trou noir. Lazare est là-dedans depuis quatre jours. Marthe a prévenu tout le monde de l'odeur. Personne ne parle.\n\nJésus lève les yeux. On attend un cri, une longue prière, une supplication. Il dit merci.\n\n« Père, je te rends grâces de ce que tu m'as exaucé. Pour moi, je savais que tu m'exauces toujours » (Jean 11:41-42).\n\nExaucer, c'est écouter et répondre. Jésus dit merci pendant que son ami est encore mort.\n\nComment peut-on parler à Dieu avec une telle assurance ? Et surtout, une question se cache derrière celle-là. Beaucoup de chrétiens n'osent pas la poser. Si Dieu sait déjà tout et décide de tout, est-ce que ma prière change vraiment quelque chose ?\n\nAndrew Murray n'a pas peur de cette question. Cette leçon est l'une des plus profondes de son livre. Nous allons la prendre doucement.\n\nNous poserons d'abord la question tout haut. Puis nous chercherons la réponse dans le cœur de Dieu lui-même, avant le commencement du monde. Et nous reviendrons devant le tombeau.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Poser une question n'est donc pas un manque de foi. Tu peux chercher à comprendre, comme on démonte un moteur que l'on admire. Et quand on n'arrive plus à suivre, on finit à genoux, et l'on dit que Dieu est grand."
+    },
+    {
+     "texte": "Alors, ouvrons le capot, et regardons."
     }
    ],
    "image": "/assets/famille-quotidien/mentorat-jeune.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "« À ceux qui les lui demandent. » Ces mots ont un sens, sinon il ne les aurait pas dits."
+    },
+    {
+     "texte": "Il les a dits, et il savait de quoi il parlait. Pour le comprendre, il faut remonter très loin."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -86,6 +98,9 @@
     },
     {
      "texte": "Voilà pourquoi Jésus parle si librement devant le tombeau. Sur la terre, il continue la conversation qu'il a toujours eue. Et quand tu pries, tu n'entres pas dans une pièce silencieuse. Tu entres dans une maison où l'on se parle depuis toujours."
+    },
+    {
+     "texte": "Dans cette maison, y avait-il une place pour toi, avant que tu existes ?"
     }
    ],
    "image": "/assets/paysages/lever-soleil-collines.webp"
@@ -111,6 +126,9 @@
     },
     {
      "texte": "« Intercéder », c'est parler pour quelqu'un. Jésus vit pour cela. Ta prière mal dite, à voix basse, au fond d'un hôpital, passe par lui. Il la porte au Père. Elle arrive avec son nom."
+    },
+    {
+     "texte": "Ta place est prête. Mais une pensée revient : Dieu a déjà tout décidé, non ?"
     }
    ],
    "image": "/assets/famille-quotidien/famille-lecture.webp"
@@ -139,6 +157,9 @@
     },
     {
      "texte": "Est-ce que je comprends tout ? Non. Murray non plus. Il parle d'un mystère que l'on ne peut pas mesurer."
+    },
+    {
+     "texte": "Un mystère, oui. Mais ce mystère a un visage, et non des barreaux."
     }
    ],
    "image": "/assets/paysages/montagne.webp"
@@ -167,6 +188,15 @@
     },
     {
      "texte": "Alors ne dis pas trop vite « c'était écrit ». Une fille violente n'est pas née pour l'être. Un village sans eau n'est pas condamné. Prie. Et prends aussi ta pelle."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Tu peux prier sans tout comprendre. Dieu n'a jamais été seul : depuis toujours, le Père écoute le Fils. Il avait prévu ta place et ta voix. Il ne change pas, et il répond vraiment. Sa volonté n'est pas une cage, c'est un amour."
+    },
+    {
+     "texte": "Jésus a pleuré devant le tombeau, puis il a dit merci. Il y a de la place pour les deux."
     }
    ],
    "image": "/assets/symboles/colombe-dans-le-ciel.webp"

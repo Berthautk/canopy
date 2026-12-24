@@ -5,9 +5,15 @@
  "decision": "Je vis comme un sacrificateur : je m'approche de Dieu et je prie pour les autres.",
  "image": "/assets/objets-bibliques/lampe-a-huile.webp",
  "verset_de_base": "1 P 2:5",
- "lecture_minutes": 16,
+ "lecture_minutes": 14,
  "titre_original": "With Christ in the School of Prayer, trentième leçon : « An holy priesthood », or, the Ministry of Intercession",
- "introduction": "Une goutte de sang sur l'oreille droite. Une goutte sur le pouce de la main droite. Une goutte sur le gros orteil du pied droit.\n\nAaron et ses fils ne bougent pas. Moïse les a lavés, puis il les a habillés avec des vêtements neufs. Une odeur d'huile parfumée flotte devant la tente. À partir de ce jour, ils seront prêtres. L'oreille devra écouter Dieu. La main devra servir. Le pied devra marcher droit (Exode 29:20).\n\nUn seul groupe d'hommes, dans une seule famille, d'un seul peuple. Les autres regardaient de loin.\n\nDes siècles plus tard, un ancien pêcheur prend la plume. Il écrit à des chrétiens dispersés, des esclaves, des femmes, des étrangers. « Vous-mêmes, comme des pierres vivantes, édifiez-vous pour former une maison spirituelle, un saint sacerdoce » (1 Pierre 2:5). Le sacerdoce, c'est le travail du prêtre.\n\nVous tous, écrit Pierre. Andrew Murray se demande si nous l'avons bien lu.",
+ "objectifs": [
+  "Comprendre que tout chrétien est appelé à prier pour les autres.",
+  "Connaître les deux mouvements du prêtre : entrer, puis sortir.",
+  "Savoir répondre à « je ne suis pas digne » et à « je ne suis pas capable ».",
+  "Choisir une personne ou un lieu, et le garder dans ta prière."
+ ],
+ "introduction": "Une goutte de sang sur l'oreille droite. Une goutte sur le pouce de la main droite. Une goutte sur le gros orteil du pied droit.\n\nAaron et ses fils ne bougent pas. Moïse les a lavés, puis il les a habillés avec des vêtements neufs. Une odeur d'huile parfumée flotte devant la tente. À partir de ce jour, ils seront prêtres. L'oreille devra écouter Dieu. La main devra servir. Le pied devra marcher droit (Exode 29:20).\n\nUn seul groupe d'hommes, dans une seule famille, d'un seul peuple. Les autres regardaient de loin.\n\nDes siècles plus tard, un ancien pêcheur prend la plume. Il écrit à des chrétiens dispersés, des esclaves, des femmes, des étrangers. « Vous-mêmes, comme des pierres vivantes, édifiez-vous pour former une maison spirituelle, un saint sacerdoce » (1 Pierre 2:5). Le sacerdoce, c'est le travail du prêtre.\n\nVous tous, écrit Pierre. Andrew Murray se demande si nous l'avons bien lu.\n\nNous suivrons d'abord l'huile qui descend jusqu'à nous. Puis nous verrons ce que faisait un prêtre, comment il vivait, et comment il commençait. Et nous reviendrons aux trois gouttes.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Demande à ton pasteur de prier pour toi, c'est bien. Puis demande-lui comment tu peux prier pour lui. Il en a peut-être plus besoin qu'il ne le dit."
+    },
+    {
+     "texte": "Nous sommes donc tous prêtres. Mais que fait un prêtre, de ses journées ?"
     }
    ],
    "image": "/assets/lieux-bibliques/tente.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Murray regarde autour de lui, et il voit des foules sans personne pour prier pour elles. Dans ton immeuble, combien de portes ? Combien de gens derrière ces portes n'ont pas une seule personne qui dise leur nom à Dieu ? Entre avec eux. Puis sors, et dis bonjour dans l'escalier."
+    },
+    {
+     "texte": "Entrer, sortir, porter des noms. Cela demande une certaine façon de vivre."
     }
    ],
    "image": "/assets/lieux-bibliques/temple.webp"
@@ -80,6 +92,9 @@
     },
     {
      "texte": "Une précision. En ce temps-là, un prêtre ne devait pas avoir de défaut dans son corps. C'était une image pour ce temps-là. Jésus, lui, a fait entrer les boiteux et les aveugles jusque dans le temple (Matthieu 21:14). Ton fauteuil roulant ne t'éloigne pas de l'autel."
+    },
+    {
+     "texte": "C'était la vie d'Aaron, dans le désert. Et la nôtre ?"
     }
    ],
    "image": "/assets/personnages/homme-biblique-joyeux.webp"
@@ -108,6 +123,9 @@
     },
     {
      "texte": "Qu'est-ce qui prend trop de place dans tes mains, en ce moment ? Une série jusqu'à deux heures du matin ? Une dispute que tu entretiens ? Pose-la un mois, et regarde qui Dieu met dans tes bras."
+    },
+    {
+     "texte": "Les mains sont libres. Il manque encore un mot."
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -133,6 +151,9 @@
     },
     {
      "texte": "Dans la cérémonie, dit Murray, il y avait le sang et l'huile. Le sang répond à celui qui dit : « Je ne suis pas digne. » L'huile, image de l'Esprit, répond à celui qui dit : « Je ne suis pas capable. » Ces deux phrases gardent beaucoup de violons sur les armoires."
+    },
+    {
+     "texte": "Le sang, puis l'huile. Approchons-nous du premier."
     }
    ],
    "image": "/assets/symboles/colombe-dans-le-ciel.webp"
@@ -158,6 +179,9 @@
     },
     {
      "texte": "Une conscience propre donne du courage. Celui qui se sait pardonné n'entre pas chez Dieu en longeant les murs."
+    },
+    {
+     "texte": "Le premier donne le courage d'entrer. Et la force de rester ?"
     }
    ],
    "image": "/assets/lieux-bibliques/ruelle-de-village.webp"
@@ -183,6 +207,9 @@
     },
     {
      "texte": "« Dieu a besoin de prêtres », écrit Murray. Il veut dire : Dieu cherche des gens qui acceptent de porter les autres. Et le monde aussi en a besoin, même s'il ne sait pas les appeler ainsi."
+    },
+    {
+     "texte": "Ce besoin a peut-être ton adresse."
     }
    ],
    "image": "/assets/objets-bibliques/lanterne.webp"
@@ -208,6 +235,15 @@
     },
     {
      "texte": "Choisis une chose, et garde-la. Un bâtiment. Une école. Une équipe de nuit à l'hôpital. Une famille de réfugiés. Dis à Dieu : « Celle-ci, je la prends. » Tu n'as pas à porter toute la terre. Même Aaron n'avait que douze pierres sur la poitrine."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'huile descend jusqu'au bord du vêtement : tu es prêtre, toi aussi. Entre devant Dieu avec des noms, puis sors vers les gens. Garde leurs secrets. Le sang de Jésus répond à ta honte, et l'Esprit répond à ta faiblesse."
+    },
+    {
+     "texte": "Une goutte sur l'oreille, une sur la main, une sur le pied. Rien de toi n'est oublié."
     }
    ],
    "image": "/assets/personnages/femme-foulard-en-priere.webp"

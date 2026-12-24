@@ -3,11 +3,17 @@
  "titre": "La note qui ne s'arrête jamais",
  "resume": "Paul cousait des tentes, et il a écrit : « Priez sans cesse. » Comment une vie entière devient une prière.",
  "decision": "J'offre toute ma journée à Dieu et je reste en prière dans tout ce que je fais.",
- "image": "/assets/paysages/coucher-soleil-lac.webp",
+ "image": "/assets/vie-chretienne/femme-en-priere.webp",
  "verset_de_base": "1 Th 5:16-18",
  "lecture_minutes": 12,
  "titre_original": "With Christ in the School of Prayer, trente et unième leçon : « Pray without ceasing », or, a Life of Prayer",
- "introduction": "Trois mots. C'est l'un des ordres les plus courts de la Bible, et il paraît impossible : « Priez sans cesse » (1 Thessaloniciens 5:17).\n\nSans cesse ? Et le travail ? Et la petite qui a renversé son bol ? Et le client qui attend ?\n\nL'homme qui a écrit cela avait lui aussi un métier. Paul cousait des tentes. Il avait les doigts durs et piqués. Il écrivait à des chrétiens de Thessalonique qui se levaient avant le soleil pour gagner leur pain. Il ne leur a pas dit : « Quittez vos ateliers. » Il leur a dit : « Priez sans cesse », au milieu du bruit.\n\nAndrew Murray a gardé ce mot pour sa dernière leçon. Après trente leçons sur la prière, il pose une question toute simple. Et si le but n'était pas de faire plus de prières, mais de devenir quelqu'un qui prie ?",
+ "objectifs": [
+  "Comprendre ce que veut dire « priez sans cesse ».",
+  "Découvrir ce qui garde la prière vivante toute la journée.",
+  "Savoir quoi faire les jours où tu ne sens rien.",
+  "Coudre la prière dans ta journée, point par point."
+ ],
+ "introduction": "Trois mots. C'est l'un des ordres les plus courts de la Bible, et il paraît impossible : « Priez sans cesse » (1 Thessaloniciens 5:17).\n\nSans cesse ? Et le travail ? Et la petite qui a renversé son bol ? Et le client qui attend ?\n\nL'homme qui a écrit cela avait lui aussi un métier. Paul cousait des tentes. Il avait les doigts durs et piqués. Il écrivait à des chrétiens de Thessalonique qui se levaient avant le soleil pour gagner leur pain. Il ne leur a pas dit : « Quittez vos ateliers. » Il leur a dit : « Priez sans cesse », au milieu du bruit.\n\nAndrew Murray a gardé ce mot pour sa dernière leçon. Après trente leçons sur la prière, il pose une question toute simple. Et si le but n'était pas de faire plus de prières, mais de devenir quelqu'un qui prie ?\n\nNous écouterons d'abord la note grave, sous la mélodie. Puis nous chercherons ce qui la fait tenir : une raison, une certitude, un souffle, un maître. Et nous prendrons un fil et une aiguille.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Une maman peut discuter avec son amie dans une pièce pleine de monde. Le bébé dort à côté. Au premier petit bruit, elle tourne la tête. Personne d'autre n'a rien entendu. Elle ne pensait pas « sans cesse » à lui avec des mots. Elle était à lui."
+    },
+    {
+     "texte": "Être à quelqu'un, voilà le secret. Mais à qui, et pour quoi ?"
     }
    ],
    "image": "/assets/personnages/femme-louange.webp"
@@ -58,6 +67,9 @@
     },
     {
      "texte": "Qui est derrière ton mur ?"
+    },
+    {
+     "texte": "Une sentinelle qui crie dans le vide se fatigue. Quelqu'un l'entend-il ?"
     }
    ],
    "image": "/assets/lieux-bibliques/village-sur-colline.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Alors, commence à noter. Pas seulement ce que tu demandes. Note aussi ce qui arrive. « Mardi, elle m'a répondu. » « Jeudi, j'ai pu dormir. » On oublie les réponses beaucoup plus vite que les questions. Au bout de trois mois, relis ton cahier. Tu auras envie de rappeler."
+    },
+    {
+     "texte": "On m'écoute. Mais il y a des jours où je n'ai plus la force d'appeler."
     }
    ],
    "image": "/assets/objets-quotidien/telephone.webp"
@@ -108,6 +123,9 @@
     },
     {
      "texte": "Et si l'absence de goût dure des semaines, pour tout, même pour manger ou pour te lever, parles-en à un médecin. Ce n'est pas un manque de foi. On soigne aussi cela."
+    },
+    {
+     "texte": "Le vent vient de lui. Et la main sur le gouvernail aussi."
     }
    ],
    "image": "/assets/paysages/rivage-du-lac.webp"
@@ -136,6 +154,9 @@
     },
     {
      "texte": "Il ne dit pas cela contre le travail. Il pense à une source. Plus elle est profonde, plus le ruisseau va loin."
+    },
+    {
+     "texte": "Il est temps de poser le livre, et de retourner au travail."
     }
    ],
    "image": "/assets/jesus/jesus-en-priere.webp"
@@ -164,6 +185,15 @@
     },
     {
      "texte": "Chaque point est minuscule. À la fin, cela tient toute la toile."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Prier sans cesse, c'est rester tourné vers Dieu sous le bruit de la journée. Porte quelqu'un, et tes yeux resteront ouverts. Souviens-toi que l'on t'écoute. Lève la voile quand le vent vient. Garde la joie d'un côté, et le merci de l'autre."
+    },
+    {
+     "texte": "Paul posait son aiguille, et il la reprenait. La note, elle, ne s'arrêtait pas."
     }
    ],
    "image": "/assets/vie-chretienne/homme-louange-soleil.webp"

@@ -3,11 +3,17 @@
  "titre": "La nuit où Jésus a parlé de toi",
  "resume": "La veille de sa mort, Jésus prie à voix haute. Il parle de ses amis, puis il parle de ceux qui croiront plus tard.",
  "decision": "Je prie pour les autres comme Jésus : pour leur unité, leur sainteté et leur foi.",
- "image": "/assets/eglise/priere-assemblee.webp",
+ "image": "/assets/priere/priere-pour-eglise.webp",
  "verset_de_base": "Jn 17:24",
- "lecture_minutes": 12,
+ "lecture_minutes": 11,
  "titre_original": "With Christ in the School of Prayer, vingt-septième leçon : « Father, I will », or, Christ the High Priest",
- "introduction": "Le repas est fini. Jésus a tout dit. Dans quelques heures, des hommes viendront avec des lanternes et des bâtons.\n\nSes amis sont inquiets, et ils ont sommeil. Lui, il lève les yeux au ciel. « Père, l'heure est venue ! » (Jean 17:1)\n\nQue demande un homme qui va mourir demain ? Il pourrait demander du courage, ou la fuite, ou que tout aille vite.\n\nÉcoute. Il parle de ses amis. Puis il parle de gens qui ne sont pas encore nés. Il parle de toi.\n\nC'est la plus longue prière de Jésus dans les Évangiles. Andrew Murray nous fait asseoir dans un coin de la salle, et il nous dit : regarde bien comment il fait.",
+ "objectifs": [
+  "Apprendre à prier en trois cercles : moi, les miens, les autres.",
+  "Voir ce que Jésus demande pour ses amis et pour toi.",
+  "Comprendre quand on peut dire « Père, je veux ».",
+  "Prier cette semaine pour une église qui n'est pas la tienne."
+ ],
+ "introduction": "Le repas est fini. Jésus a tout dit. Dans quelques heures, des hommes viendront avec des lanternes et des bâtons.\n\nSes amis sont inquiets, et ils ont sommeil. Lui, il lève les yeux au ciel. « Père, l'heure est venue ! » (Jean 17:1)\n\nQue demande un homme qui va mourir demain ? Il pourrait demander du courage, ou la fuite, ou que tout aille vite.\n\nÉcoute. Il parle de ses amis. Puis il parle de gens qui ne sont pas encore nés. Il parle de toi.\n\nC'est la plus longue prière de Jésus dans les Évangiles. Andrew Murray nous fait asseoir dans un coin de la salle, et il nous dit : regarde bien comment il fait.\n\nNous regarderons d'abord la forme de cette prière. Puis nous avancerons d'un cercle à l'autre. Et nous nous arrêterons devant deux mots étonnants.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Beaucoup de prières n'ont qu'un seul cercle. D'autres sautent tout de suite à l'autre rive : « Seigneur, bénis le monde entier. » Murray nous propose d'apprendre à faire les trois, dans l'ordre."
+    },
+    {
+     "texte": "Commençons par le plus petit."
     }
    ],
    "image": "/assets/scenes-bibliques/dernier-repas.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Voici une manière simple de commencer ta prière. Dis à Dieu ce qu'il t'a confié en ce moment. « Père, tu m'as donné ces deux enfants, ce travail, et ce groupe du jeudi. J'ai besoin de toi pour cela. » Et demande-lui de quoi le faire bien. Prendre soin du premier cercle n'est pas égoïste. On ne donne pas à boire avec une cruche fêlée."
+    },
+    {
+     "texte": "La cruche est réparée. Pour qui l'as-tu remplie ?"
     }
    ],
    "image": "/assets/objets-bibliques/lampe-a-huile.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Prends-les un par un. Et n'oublie pas un détail, dit Murray. Jésus peut dire : « Je leur ai donné ta parole. » Il ne parlait pas seulement à Dieu de ses amis. Il parlait aussi à ses amis de Dieu. As-tu déjà dit à ton fils ce que Dieu est pour toi ?"
+    },
+    {
+     "texte": "Puis Jésus lève les yeux plus loin, au-delà des murs."
     }
    ],
    "image": "/assets/eglise/ecole-du-dimanche.webp"
@@ -108,6 +123,9 @@
     },
     {
      "texte": "Murray précise que Jésus ne parle pas d'une grande organisation, où tout le monde se ressemblerait. Il parle d'un même cœur. Cette semaine, prie pour une église qui n'est pas la tienne. Pas pour qu'elle change d'avis. Pour qu'elle porte du fruit. Dis son nom à Dieu, avec le nom de son pasteur. C'est difficile de mépriser quelqu'un pour qui l'on prie."
+    },
+    {
+     "texte": "Il ne lui reste qu'une demande. Et il change de ton."
     }
    ],
    "image": "/assets/vie-chretienne/communaute-silhouettes.webp"
@@ -139,6 +157,15 @@
     },
     {
      "texte": "Et si la réponse n'arrive pas, tu n'as pas mal parlé. Tu as aimé tout haut."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Prie d'abord pour ce que Dieu t'a confié. Puis pour ceux qu'il t'a donnés, par leur prénom. Puis pour ceux que tu ne connais pas, et pour l'unité. Donne ta volonté au Père, et ose ensuite vouloir de belles choses."
+    },
+    {
+     "texte": "Les lanternes approchaient. Jésus priait encore. Et dans sa prière, il y avait toi."
     }
    ],
    "image": "/assets/paysages/lever-soleil-collines.webp"

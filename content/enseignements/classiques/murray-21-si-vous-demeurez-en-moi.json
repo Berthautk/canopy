@@ -5,9 +5,15 @@
  "decision": "Je choisis de demeurer en Jésus chaque jour, dans sa Parole et dans l'obéissance.",
  "image": "/assets/paysages/oliveraie-ensoleillee.webp",
  "verset_de_base": "Jn 15:7",
- "lecture_minutes": 18,
+ "lecture_minutes": 15,
  "titre_original": "With Christ in the School of Prayer, vingt et unième leçon : « If ye abide in me », or, the All-Inclusive Condition",
- "introduction": "Regarde une vigne au mois de mars. Le bois est gris, tordu, presque mort. Une petite branche sort du tronc. Elle ne pousse pas de cri. Elle ne serre pas les dents pour fabriquer un raisin. Elle tient au tronc, et c'est tout.\n\nAu-dedans, sans bruit, quelque chose monte. Cela s'appelle la sève.\n\nLa nuit d'avant sa mort, Jésus dit à ses amis : « Je suis le cep, vous êtes les sarments » (Jean 15:5). Le cep est le tronc de la vigne. Les sarments sont ses branches. Puis il leur fait une promesse si grande que l'on a envie de la relire deux fois : « Si vous demeurez en moi, et que mes paroles demeurent en vous, demandez ce que vous voudrez, et cela vous sera accordé » (Jean 15:7).\n\nDemeurer, c'est rester, habiter. Andrew Murray a écrit un livre entier sur ce mot. Dans cette leçon, il nous montre comment on y entre, pas à pas.",
+ "objectifs": [
+  "Comprendre ce que veut dire « demeurer » en Jésus.",
+  "Connaître trois pas : croire qu'il me tient, obéir, le laisser habiter chez moi.",
+  "Savoir pourquoi la promesse est si grande.",
+  "Cesser de te surveiller, et regarder celui qui te tient."
+ ],
+ "introduction": "Regarde une vigne au mois de mars. Le bois est gris, tordu, presque mort. Une petite branche sort du tronc. Elle ne pousse pas de cri. Elle ne serre pas les dents pour fabriquer un raisin. Elle tient au tronc, et c'est tout.\n\nAu-dedans, sans bruit, quelque chose monte. Cela s'appelle la sève.\n\nLa nuit d'avant sa mort, Jésus dit à ses amis : « Je suis le cep, vous êtes les sarments » (Jean 15:5). Le cep est le tronc de la vigne. Les sarments sont ses branches. Puis il leur fait une promesse si grande que l'on a envie de la relire deux fois : « Si vous demeurez en moi, et que mes paroles demeurent en vous, demandez ce que vous voudrez, et cela vous sera accordé » (Jean 15:7).\n\nDemeurer, c'est rester, habiter. Andrew Murray a écrit un livre entier sur ce mot. Dans cette leçon, il nous montre comment on y entre, pas à pas.\n\nNous lirons d'abord la promesse en entier, avec son petit « si ». Puis nous monterons trois marches : croire, obéir, le laisser habiter chez nous. Et nous verrons ce que devient alors la prière.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Le Père écoute toujours son Fils. Plus tu restes près du Fils, plus ta prière ressemble à la sienne. « Ce que vous voudrez » ne fait plus peur, car tu commences à vouloir ce qu'il veut."
+    },
+    {
+     "texte": "Si tout est si simple, pourquoi tant de prières semblent-elles sans réponse ?"
     }
    ],
    "image": "/assets/symboles/semence-dans-la-main.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Pose-toi cette question doucement. Mais ne l'utilise pas contre quelqu'un. Paul était très proche de Jésus. Il a prié trois fois pour une souffrance, et elle est restée (2 Corinthiens 12:8-9). Une prière sans réponse ne prouve pas que tu es loin de Dieu."
+    },
+    {
+     "texte": "La question est posée. Pour y répondre, il faut entrer dans ce mot : demeurer."
     }
    ],
    "image": "/assets/personnages/homme-lunettes-reflexion.webp"
@@ -80,6 +92,9 @@
     },
     {
      "texte": "Ne te compare donc pas à cette vieille chrétienne si paisible du troisième rang. Un sarment tout jeune, long comme un doigt, est déjà vraiment dans la vigne."
+    },
+    {
+     "texte": "Tout le monde commence petit. Voici le premier pas."
     }
    ],
    "image": "/assets/vie-chretienne/homme-etudie-la-bible.webp"
@@ -102,6 +117,9 @@
     },
     {
      "texte": "Pendant ce premier temps, le chrétien regarde surtout l'amour du Seigneur, sa force et sa fidélité. Murray ne dit pas de sauter cette étape. Si tu viens de rencontrer Jésus, reste là. Couche-toi sur l'eau. Dis-lui chaque matin : « Je suis à toi. »"
+    },
+    {
+     "texte": "On apprend à flotter. Puis on apprend à nager."
     }
    ],
    "image": "/assets/vie-chretienne/femme-lit-la-bible.webp"
@@ -127,6 +145,9 @@
     },
     {
      "texte": "Que t'a-t-il demandé, que tu as mis de côté ? Mets tes chaussures. Fais-le aujourd'hui, et reviens lui raconter."
+    },
+    {
+     "texte": "Croire, obéir. On pense que l'on est arrivé. Et puis…"
     }
    ],
    "image": "/assets/lieux-bibliques/oliveraie.webp"
@@ -152,6 +173,9 @@
     },
     {
      "texte": "Ne te décourage pas à cet endroit. Beaucoup s'arrêtent là, et ils se disent : « Je suis comme ça. » Murray dit au contraire : c'est ici que tu comprends que tu as besoin de plus que d'une bonne volonté."
+    },
+    {
+     "texte": "De quoi avons-nous besoin, alors ? De quelqu'un."
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -180,6 +204,9 @@
     },
     {
      "texte": "Tu ne sentiras peut-être rien de spécial. La sève ne fait pas de bruit. Un jour, quelqu'un t'insultera, et tu seras le premier surpris de ta réponse."
+    },
+    {
+     "texte": "Et quand il habite là, que devient la prière ?"
     }
    ],
    "image": "/assets/lieux-bibliques/maison-en-pierre.webp"
@@ -202,6 +229,9 @@
     },
     {
      "texte": "Murray est convaincu que l'Église reste faible parce qu'elle visite Jésus, sans habiter avec lui. Imagine ton groupe, ta famille, si chacun restait une saison entière attaché au tronc."
+    },
+    {
+     "texte": "Une inquiétude peut naître ici, et je voudrais te l'enlever."
     }
    ],
    "image": "/assets/priere/femme-en-priere.webp"
@@ -227,6 +257,15 @@
     },
     {
      "texte": "On ne fait pas pousser le raisin en tirant dessus. Demain, fais les trois choses toutes simples. Dis : « Je suis à toi. » Fais ce qu'il te montre. Et laisse-le habiter chez toi."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Demeurer n'est pas un effort de plus. C'est rester là où l'on te tient. Dis : « Je suis à toi. » Fais ce que Jésus te montre. Laisse-le habiter chez toi, même à la cave. Alors, ta prière commencera à ressembler à la sienne."
+    },
+    {
+     "texte": "La petite branche ne serre pas les dents. Elle tient au tronc, et c'est tout."
     }
    ],
    "image": "/assets/symboles/jeune-pousse.webp"

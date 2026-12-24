@@ -3,11 +3,17 @@
  "titre": "Dix mille pas dans le champ",
  "resume": "Un homme sème, et il ne voit que de la terre. Pourquoi certaines réponses mettent si longtemps, et comment tenir.",
  "decision": "Je continue à prier pour un sujet jusqu'à voir la réponse de Dieu.",
- "image": "/assets/paysages/cascade.webp",
+ "image": "/assets/scenes-bibliques/parabole-du-semeur.webp",
  "verset_de_base": "Lc 18:7-8",
- "lecture_minutes": 17,
+ "lecture_minutes": 15,
  "titre_original": "With Christ in the School of Prayer, seizième leçon : « Speedily, though bearing long », or, the Power of Persevering Prayer",
- "introduction": "Un homme marche dans un champ. Un sac pend à son épaule. Il plonge la main, il jette le grain, il avance. Encore un pas. Encore une poignée. Il n'y a rien à voir derrière lui, seulement de la terre.\n\nDemain, il reviendra, et il n'y aura toujours rien. Après-demain non plus. Pourtant, cet homme n'est pas inquiet. Il sait ce qu'il a mis en terre.\n\nAndrew Murray pense à lui quand il parle des prières qui durent. As-tu déjà prié des mois, ou des années, pour la même personne ? As-tu déjà regardé ton champ, et vu seulement de la terre ?\n\nJésus savait que cela arriverait. Il a raconté l'histoire d'une veuve « pour montrer qu'il faut toujours prier, et ne point se relâcher » (Luc 18:1). Se relâcher, c'est baisser les bras.",
+ "objectifs": [
+  "Comprendre pourquoi Dieu fait parfois attendre.",
+  "Faire la différence entre accepter et se décourager.",
+  "Reconnaître les premiers signes de la réponse.",
+  "Reprendre une prière que tu avais laissée."
+ ],
+ "introduction": "Un homme marche dans un champ. Un sac pend à son épaule. Il plonge la main, il jette le grain, il avance. Encore un pas. Encore une poignée. Il n'y a rien à voir derrière lui, seulement de la terre.\n\nDemain, il reviendra, et il n'y aura toujours rien. Après-demain non plus. Pourtant, cet homme n'est pas inquiet. Il sait ce qu'il a mis en terre.\n\nAndrew Murray pense à lui quand il parle des prières qui durent. As-tu déjà prié des mois, ou des années, pour la même personne ? As-tu déjà regardé ton champ, et vu seulement de la terre ?\n\nJésus savait que cela arriverait. Il a raconté l'histoire d'une veuve « pour montrer qu'il faut toujours prier, et ne point se relâcher » (Luc 18:1). Se relâcher, c'est baisser les bras.\n\nNous écouterons d'abord la petite voix qui dit d'arrêter. Puis nous regarderons l'eau, le blé et la pluie, pour comprendre le temps de Dieu. Enfin, nous retrouverons la veuve, devant le tribunal.",
  "sections": [
   {
    "numero": "1",
@@ -30,6 +36,9 @@
     },
     {
      "texte": "Alors, avant d'arrêter, demande-toi : est-ce que Dieu m'a répondu non ? Ou est-ce que je suis seulement fatigué ? Si tu es fatigué, dis-le-lui. Repose-toi. Demande à un ami de prier à ta place cette semaine. Puis reprends."
+    },
+    {
+     "texte": "Reprendre, d'accord. Mais où vont toutes ces prières que l'on ne voit pas revenir ?"
     }
    ],
    "image": "/assets/personnages/femme-foulard-en-priere.webp"
@@ -55,6 +64,9 @@
     },
     {
      "texte": "Tu ne sais pas quelle graine lèvera. La prière du lundi, dite en bâillant dans le bus ? Celle de la nuit où tu as pleuré ? Sème-les toutes."
+    },
+    {
+     "texte": "L'eau monte, la graine est en terre. Et Jésus ajoute un mot qui étonne."
     }
    ],
    "image": "/assets/paysages/riviere.webp"
@@ -83,6 +95,9 @@
     },
     {
      "texte": "Dieu n'est donc pas le juge de l'histoire, celui qui n'aimait personne. Tu ne l'ennuies pas. Il est de ton côté de la porte."
+    },
+    {
+     "texte": "Dieu a hâte. Et pourtant, il attend. Il faut un paysan pour nous l'expliquer."
     }
    ],
    "image": "/assets/objets-quotidien/reveil.webp"
@@ -111,6 +126,9 @@
     },
     {
      "texte": "Cela n'explique pas toutes les attentes. Il y a des souffrances dont nous ne connaîtrons pas la raison ici. Ne donne jamais cette leçon à une mère qui vient de perdre son enfant. Assieds-toi près d'elle."
+    },
+    {
+     "texte": "Nous savons un peu mieux pourquoi l'on attend. Mais comment prier, pendant ce temps ?"
     }
    ],
    "image": "/assets/paysages/champ-de-ble.webp"
@@ -133,6 +151,9 @@
     },
     {
      "texte": "Murray ajoute une chose utile. Notre prière touche souvent d'autres personnes. Tu demandes que ta sœur et ton frère se parlent de nouveau. Mais Dieu travaille avec deux cœurs, et il ne les force pas. Il prépare une rencontre, une parole, un regret. Laisse-lui le temps d'aller dans chaque maison."
+    },
+    {
+     "texte": "Laisser du temps à Dieu : Murray n'a pas fini d'en parler."
     }
    ],
    "image": "/assets/etude-biblique/carnet-etude.webp"
@@ -158,6 +179,9 @@
     },
     {
      "texte": "Regarde bien autour de ta prière. Ton fils n'est pas revenu à l'église, mais il t'a appelé hier, et il a demandé de tes nouvelles. Ton mari n'a pas changé, mais il a baissé la voix devant les enfants. Ce sont de petites choses vertes. Remercie Dieu pour l'herbe."
+    },
+    {
+     "texte": "L'herbe pousse dans le champ. Quelque chose pousse aussi en toi."
     }
    ],
    "image": "/assets/symboles/jeune-pousse.webp"
@@ -183,6 +207,9 @@
     },
     {
      "texte": "Tout métier demande du temps, continue Murray. On n'apprend pas à réparer un moteur en une matinée. Pourquoi la prière serait-elle le seul travail que l'on finit en trois minutes ?"
+    },
+    {
+     "texte": "Ce long travail, la veuve le connaissait."
     }
    ],
    "image": "/assets/paysages/collines-vertes.webp"
@@ -195,7 +222,7 @@
    ],
    "blocs": [
     {
-     "texte": "Reviens à la veuve de Jésus. Elle n'a pas de mari pour la défendre, et pas d'argent pour l'avocat. Elle a deux pieds et une voix. Elle revient."
+     "texte": "Reviens à la veuve dont Jésus parlait. Elle n'a pas de mari pour la défendre, et pas d'argent pour l'avocat. Elle a deux pieds et une voix. Elle revient."
     },
     {
      "texte": "Murray voit en elle toute l'Église. Son Seigneur est monté au ciel, et on se moque d'elle. Elle a l'air faible. Dans certains pays, on la persécute. Dans d'autres, elle s'est endormie sur sa chaise."
@@ -208,6 +235,15 @@
     },
     {
      "texte": "Choisis une église, la tienne ou une autre. Choisis un pays où les chrétiens souffrent. Et reviens chaque semaine."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Avant d'arrêter, demande-toi si Dieu a dit non, ou si tu es seulement fatigué. Aucune prière confiante ne se perd. Dieu n'attend pas une minute de trop. Dis merci avant, regarde l'herbe, et laisse-le aussi travailler en toi."
+    },
+    {
+     "texte": "La veuve est revenue demain, et encore demain. Reviens, toi aussi."
     }
    ],
    "image": "/assets/lieux-bibliques/cour-bancs-de-pierre.webp"

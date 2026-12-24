@@ -3,11 +3,17 @@
  "titre": "Le parfum remplit la maison",
  "resume": "Marie n'a rien expliqué, et toute la maison a senti. Ce que les anciens appelaient l'onction, et ce qu'elle n'est pas.",
  "decision": "Je demande l'onction du Saint-Esprit dans la prière avant de servir.",
- "image": "/assets/symboles/colombe-dans-le-ciel.webp",
+ "image": "/assets/lieux-bibliques/maison-en-pierre.webp",
  "verset_de_base": "1 Jn 2:20",
- "lecture_minutes": 20,
+ "lecture_minutes": 17,
  "titre_original": "Power Through Prayer, chapitres XIII à XVI",
- "introduction": "On est à table, à Béthanie. Lazare est assis là, vivant. Marthe sert. Jésus partira dans quelques jours vers la croix.\n\nMarie s'approche avec une livre de parfum. C'est du nard pur, et il coûte presque une année de salaire. Elle le répand sur les pieds de Jésus. Elle les essuie avec ses cheveux. Et Jean, qui était présent, écrit cette petite phrase : « la maison fut remplie de l'odeur du parfum » (Jean 12:3).\n\nMarie n'a rien expliqué. Mais personne, ce soir-là, n'est sorti sans porter un peu de cette odeur sur ses habits.\n\nEdward Bounds cherche un mot pour une chose semblable. Certaines paroles sont justes, et elles ne sentent rien. D'autres remplissent la maison. Qu'est-ce qui fait la différence ? Les chrétiens d'autrefois répondaient avec un vieux mot : l'onction.",
+ "objectifs": [
+  "Comprendre ce que la Bible appelle l'onction.",
+  "Reconnaître la différence entre le bruit et l'œuvre de l'Esprit.",
+  "Te protéger de ceux qui vendent l'onction.",
+  "Venir chaque jour à Dieu les mains ouvertes."
+ ],
+ "introduction": "On est à table, à Béthanie. Lazare est assis là, vivant. Marthe sert. Jésus partira dans quelques jours vers la croix.\n\nMarie s'approche avec une livre de parfum. C'est du nard pur, et il coûte presque une année de salaire. Elle le répand sur les pieds de Jésus. Elle les essuie avec ses cheveux. Et Jean, qui était présent, écrit cette petite phrase : « la maison fut remplie de l'odeur du parfum » (Jean 12:3).\n\nMarie n'a rien expliqué. Mais personne, ce soir-là, n'est sorti sans porter un peu de cette odeur sur ses habits.\n\nEdward Bounds cherche un mot pour une chose semblable. Certaines paroles sont justes, et elles ne sentent rien. D'autres remplissent la maison. Qu'est-ce qui fait la différence ? Les chrétiens d'autrefois répondaient avec un vieux mot : l'onction.\n\nNous verrons d'abord que tout commence par le cœur, et par la prière. Puis nous chercherons le sens de ce vieux mot : onction. Nous apprendrons à ne pas la confondre avec le bruit. Et nous verrons comment la recevoir, chaque matin.",
  "sections": [
   {
    "numero": "1",
@@ -27,6 +33,9 @@
     },
     {
      "texte": "Les gens peuvent admirer l'intelligence d'un pasteur, dit Bounds, et même en être fiers. Mais ils suivent son cœur. Il voudrait que l'on ouvre une école pour agrandir les cœurs. Cette école existe déjà, et les cours sont gratuits. On y entre chaque fois que l'on prie pour quelqu'un que l'on trouve difficile."
+    },
+    {
+     "texte": "Un cœur agrandi, à quoi cela sert-il ? On le voit la nuit, quand vient le loup."
     }
    ],
    "image": "/assets/symboles/croix-coucher-de-soleil.webp"
@@ -52,6 +61,9 @@
     },
     {
      "texte": "Il ajoute un verset où Dieu demande une seule chose : « Mon fils, donne-moi ton cœur » (Proverbes 23:26). Et il fait remarquer que les gens autour de nous demandent la même chose. Ton fils adolescent ne te dira jamais : « Papa, donne-moi ton cœur. » Il te dira : « De toute façon, tu regardes ton téléphone. »"
+    },
+    {
+     "texte": "Ce cœur-là ne se commande pas. Il s'apprend. Mais où ?"
     }
    ],
    "image": "/assets/personnages/berger-biblique.webp"
@@ -74,6 +86,9 @@
     },
     {
      "texte": "Il exagère peut-être un peu quand il dit que l'on apprend plus en une heure de prière qu'en beaucoup d'heures d'étude. N'essaie pas de passer ton permis de conduire ainsi ! Mais, pour connaître le cœur de Dieu et celui des gens, il a raison. Il y a dans la chambre fermée des livres qui ne se vendent nulle part."
+    },
+    {
+     "texte": "Et quand quelqu'un sort de cette école, que sentent ceux qui l'écoutent ?"
     }
    ],
    "image": "/assets/priere/priere-avec-larmes.webp"
@@ -99,6 +114,9 @@
     },
     {
      "texte": "Tu connais peut-être ce moment. Une phrase toute simple, dite par quelqu'un de tout simple. Et pourtant, elle est entrée, et elle n'est plus sortie."
+    },
+    {
+     "texte": "Ouvrons enfin ce mot."
     }
    ],
    "image": "/assets/etude-biblique/rouleau-ancien.webp"
@@ -121,6 +139,9 @@
     },
     {
      "texte": "Charles Spurgeon, qui prêchait à des milliers de gens, a essayé d'expliquer ce que c'est, et il a renoncé. Celui qui prêche le sent, disait-il à peu près, et celui qui écoute remarque très vite quand elle manque. Tu sais ce qu'est la fraîcheur du matin, quand chaque brin d'herbe porte une perle. Essaie de la fabriquer !"
+    },
+    {
+     "texte": "Personne ne fabrique la rosée. Regardons-la de plus près."
     }
    ],
    "image": "/assets/objets-bibliques/couronne-or.webp"
@@ -146,6 +167,9 @@
     },
     {
      "texte": "As-tu quelqu'un d'abattu près de toi ? Ne lui apporte pas ton discours. Écoute Dieu, puis écoute cette personne. Souvent, elle ne se rappellera pas tes mots. Elle dira : « Je ne sais pas ce que tu as fait, mais je respire mieux. »"
+    },
+    {
+     "texte": "Elle est silencieuse. Alors, que penser de tout ce bruit que l'on fait parfois en son nom ?"
     }
    ],
    "image": "/assets/paysages/champ-de-fleurs.webp"
@@ -171,6 +195,9 @@
     },
     {
      "texte": "Méfie-toi beaucoup de celui qui vend l'onction, qui la promet contre de l'argent, ou qui dit : « Ne me critique pas, je suis l'oint de Dieu. » Un homme a voulu un jour acheter ce don avec de l'argent. Pierre a répondu très durement (Actes 8:20)."
+    },
+    {
+     "texte": "Si ce n'est pas l'orateur qui compte, qui agit donc ?"
     }
    ],
    "image": "/assets/scenes-bibliques/pentecote.webp"
@@ -196,6 +223,9 @@
     },
     {
      "texte": "Ne prends donc pas l'épée pour frapper les autres. Un verset lancé à la tête de ton mari pendant une dispute n'est pas l'épée de l'Esprit. C'est ta colère, avec un verset autour."
+    },
+    {
+     "texte": "L'épée est à lui. Peut-on faire semblant de l'avoir ?"
     }
    ],
    "image": "/assets/objets-bibliques/bible-noire-croix.webp"
@@ -218,6 +248,9 @@
     },
     {
      "texte": "Cela pourrait nous décourager. Moi, cela me repose. La mère fatiguée qui explique Noël à ses enfants n'a pas besoin d'être une oratrice. Elle peut dire : « Esprit de Dieu, prends mes mots maladroits. » Il aime faire cela."
+    },
+    {
+     "texte": "Ce que l'on ne peut pas fabriquer, on peut le recevoir. Et ce n'est pas une chose."
     }
    ],
    "image": "/assets/symboles/jeune-pousse.webp"
@@ -243,6 +276,9 @@
     },
     {
      "texte": "Quand cela arrive, on ne pense plus à celui qui parle. On oublie parfois même son nom. C'est un très bon signe. À Béthanie, on se souvient du parfum. On ne se souvient pas de la bouteille."
+    },
+    {
+     "texte": "Il vient. Quelle place lui laisse-t-on ?"
     }
    ],
    "image": "/assets/jesus/jesus-main-tendue.webp"
@@ -268,6 +304,9 @@
     },
     {
      "texte": "Ouvre-lui la chambre du fond ce soir, celle que tu gardes fermée. Il sait déjà ce qu'il y a dedans."
+    },
+    {
+     "texte": "La chambre est ouverte ce soir. Et demain ?"
     }
    ],
    "image": "/assets/objets-bibliques/coupe-or.webp"
@@ -293,6 +332,15 @@
     },
     {
      "texte": "Et si tu n'as rien senti aujourd'hui, ne fais pas semblant. Reste près de lui. Marie avait souvent été assise aux pieds de Jésus, avant le soir du parfum."
+    },
+    {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "L'onction, c'est le Saint-Esprit présent, et non du bruit ni une énergie. Tous ceux qui sont à Jésus l'ont reçue. Elle ne s'achète pas, et personne n'a le droit de la vendre. Donne ton cœur, ouvre la chambre du fond, et reviens chaque matin."
+    },
+    {
+     "sous_titre": "Le parfum de Marie"
     },
     {
      "texte": "Quand elle est rentrée se coucher, ses cheveux sentaient encore le nard. Elle avait voulu parfumer Jésus. Et elle s'était parfumée elle-même."

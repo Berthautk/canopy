@@ -3,11 +3,17 @@
  "titre": "Le prophète que l'on avait remercié",
  "resume": "On a mis Samuel de côté. Il promet pourtant de prier pour ceux qui l'ont blessé. Parler des hommes à Dieu, avant de leur parler de lui.",
  "decision": "Avant de parler aux autres de Dieu, je parle à Dieu pour eux.",
- "image": "/assets/priere/priere-en-groupe.webp",
+ "image": "/assets/personnages/vieillard-biblique.webp",
  "verset_de_base": "Hé 5:7",
- "lecture_minutes": 8,
+ "lecture_minutes": 10,
  "titre_original": "Power Through Prayer, chapitre IV",
- "introduction": "Le peuple d'Israël a choisi un roi contre l'avis de Samuel. On n'a plus besoin du vieux prophète. On le remercie, et on le met de côté.\n\nPuis le tonnerre gronde, en pleine saison sèche. Les gens prennent peur. Ils courent vers celui qu'ils ont blessé : prie pour nous !\n\nQue va-t-il répondre ? Il pourrait dire : demandez donc à votre roi. Il dit : « Loin de moi aussi de pécher contre l'Éternel, de cesser de prier pour vous ! Je vous enseignerai le bon et le droit chemin » (1 Samuel 12:23).\n\nÉcoute l'ordre des deux verbes. Prier pour vous. Vous enseigner.\n\nEdward Bounds aurait pu écrire cette phrase au-dessus de sa porte. Avant de parler aux hommes de la part de Dieu, parle à Dieu en faveur des hommes.",
+ "objectifs": [
+  "Reconnaître les deux fossés : fuir les gens, ou perdre Dieu parmi les gens.",
+  "Donner à la prière le cœur de ton temps, et pas les restes.",
+  "Apprendre à parler à Dieu de quelqu'un, avant de lui parler de Dieu.",
+  "Prier trois jours avant une conversation difficile."
+ ],
+ "introduction": "Le peuple d'Israël a choisi un roi contre l'avis de Samuel. On n'a plus besoin du vieux prophète. On le remercie, et on le met de côté.\n\nPuis le tonnerre gronde, en pleine saison sèche. Les gens prennent peur. Ils courent vers celui qu'ils ont blessé : prie pour nous !\n\nQue va-t-il répondre ? Il pourrait dire : demandez donc à votre roi. Il dit : « Loin de moi aussi de pécher contre l'Éternel, de cesser de prier pour vous ! Je vous enseignerai le bon et le droit chemin » (1 Samuel 12:23).\n\nÉcoute l'ordre des deux verbes. Prier pour vous. Vous enseigner.\n\nEdward Bounds aurait pu écrire cette phrase au-dessus de sa porte. Avant de parler aux hommes de la part de Dieu, parle à Dieu en faveur des hommes.\n\nNous verrons d'abord deux façons de se perdre, quand on sert Dieu. Puis nous verrons quelle place donner à la prière dans une journée. Enfin, nous apprendrons l'ordre de Samuel : prier, puis enseigner.",
  "sections": [
   {
    "numero": "1",
@@ -33,6 +39,21 @@
     },
     {
      "texte": "Cela arrive aussi à une maman qui prépare la leçon du dimanche, et à toi, quand tu publies un verset chaque matin. De quel côté penches-tu ? La grotte, ou la place ? La prière te ramène au milieu. Elle te remplit de Dieu, et elle te rend les gens."
+    },
+    {
+     "sous_titre": "Ceux qui se cachaient pour prier"
+    },
+    {
+     "texte": "Bounds pense aux moines et aux ermites d'autrefois. Certains voulaient quitter les hommes pour être davantage avec Dieu. Il dit que cela ne pouvait pas suffire. Ce que Dieu nous donne dans le secret, il nous le donne pour quelqu'un. On ne garde pas le pain chaud dans une armoire."
+    },
+    {
+     "texte": "Il prévient aussi l'autre camp. Remplir une salle, créer du mouvement, faire parler de soi : tout cela peut arriver sans Dieu. On compte alors les chaises, et l'on croit compter les fruits."
+    },
+    {
+     "texte": "On se dit parfois : « Je fais mon devoir, cela suffit pour garder mon cœur en forme. » C'est une grande erreur, répond Bounds. Même le travail le plus saint peut durcir celui qui ne prie plus."
+    },
+    {
+     "texte": "Alors, quelle place faut-il donner à la prière ?"
     }
    ],
    "image": "/assets/lieux-bibliques/grotte.webp"
@@ -61,6 +82,21 @@
     },
     {
      "texte": "Donne donc à Dieu un bon morceau, et pas la croûte. Si tu es du matin, le matin. Si tu travailles la nuit, cherche ton heure claire, même au milieu de l'après-midi. Une mère avec un nouveau-né n'a pas une heure à elle. Dieu le sait. Il prend ce qu'elle donne, entre deux biberons, et il en fait du pain."
+    },
+    {
+     "sous_titre": "La chambre d'abord"
+    },
+    {
+     "texte": "Bounds donne un ordre très simple. D'abord la chambre. Ensuite le bureau, puis les activités. Il ne dit pas que les activités sont mauvaises. Il dit que la chambre les rend fraîches."
+    },
+    {
+     "texte": "Il se moque aussi de cette petite habitude de prière que l'on nous a accrochée quand nous étions enfants, et que nous portons encore, sans y penser, comme un vieux bouton. Une prière d'enfant est belle chez un enfant. Mais nous avons aujourd'hui des peines d'adulte, et des combats d'adulte. Apportons-les."
+    },
+    {
+     "texte": "Tu peux commencer par une question. À quel moment de la journée es-tu le plus réveillé ? Ce moment-là, à qui le donnes-tu ?"
+    },
+    {
+     "texte": "Et quand tu seras dans la chambre, de qui parleras-tu ?"
     }
    ],
    "image": "/assets/objets-bibliques/pains-et-poissons.webp"
@@ -85,10 +121,28 @@
      "texte": "Aucune étude ne remplace cela, dit Bounds. Aucun talent, aucun zèle. Il faut avoir son diplôme de l'école de la prière. Et dans cette école, on peut entrer sans argent, à tout âge, et l'on ne redouble jamais tout seul."
     },
     {
+     "sous_titre": "Ce que tu gardes"
+    },
+    {
+     "texte": "Ne fuis pas les gens pour Dieu, et ne perds pas Dieu parmi les gens. Donne à la prière ton meilleur moment. Avant de parler de Dieu à quelqu'un, parle de lui à Dieu. Ta voix changera, et ton cœur aussi."
+    },
+    {
+     "sous_titre": "Prier pour vous, vous enseigner"
+    },
+    {
      "texte": "Revoyons Samuel. Les gens l'ont rejeté, et ils ont peur. Il aurait eu mille reproches à leur faire. Il leur dit la vérité, sans la cacher. Mais on sent un homme qui a l'habitude de parler d'eux à quelqu'un qui les aime."
     },
     {
      "texte": "À qui dois-tu parler cette semaine ? Commence par parler de lui."
+    },
+    {
+     "sous_titre": "Ce que la prière met dans la voix"
+    },
+    {
+     "texte": "Bounds remarque une chose que les gens sentent, sans pouvoir l'expliquer. Une prière légère donne une parole légère. Une prière sérieuse donne une parole qui reste. Celui qui écoute ne sait pas combien d'heures tu as passées à genoux. Mais il sait très bien s'il compte pour toi."
+    },
+    {
+     "texte": "Un maître d'école peut lire la liste de sa classe à Dieu, un prénom après l'autre, avant que la cloche sonne. Une vendeuse peut prier pour les trois premiers clients. Personne n'en saura rien. Et pourtant, quelque chose sera différent dans la façon de dire bonjour."
     }
    ],
    "image": "/assets/vie-chretienne/priere-au-pied-de-la-croix.webp"
