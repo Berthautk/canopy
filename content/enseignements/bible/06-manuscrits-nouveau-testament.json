@@ -1,585 +1,591 @@
 {
  "id": "bible-06-manuscrits-nouveau-testament",
- "titre": "Les manuscrits du Nouveau Testament : un trésor sans égal",
+ "titre": "Qu'est-ce que la vérité ?",
  "serie": "Connaître la Bible",
  "theme": "Bible",
  "auteur": "Yeshaya",
- "resume": "Comment le Nouveau Testament a été écrit et copié, combien de manuscrits nous possédons, quels sont les plus anciens, comment on les compare aux autres livres de l'Antiquité, et ce que signifient honnêtement les différences entre les copies.",
- "decision": "Je lis le Nouveau Testament avec confiance, et je remercie Dieu d'avoir gardé sa Parole.",
+ "resume": "Pilate pose la question, puis il sort. Un petit morceau de papier retrouvé en Égypte raconte cette scène. Et si l'Évangile n'avait pas été changé ?",
+ "decision": "Je ne sors pas comme Pilate. J'ouvre l'évangile, et j'attends la réponse de Jésus.",
  "image": "/assets/scenes-bibliques/paul-ecrit-une-lettre.webp",
  "verset_de_base": "1 Jn 1:1-3",
- "lecture_minutes": 30,
+ "lecture_minutes": 33,
  "objectifs": [
-  "Savoir comment et quand le Nouveau Testament a été écrit.",
-  "Connaître les grands manuscrits : papyrus anciens et grands codex.",
-  "Comparer la transmission du Nouveau Testament avec celle des autres livres antiques.",
-  "Comprendre honnêtement les variantes, y compris les passages discutés.",
-  "Pouvoir répondre à l'idée que les évangiles ont été changés."
+  "Savoir qui a écrit et copié le Nouveau Testament.",
+  "Connaître quelques très vieux manuscrits.",
+  "Parler honnêtement des différences entre les copies.",
+  "Répondre avec douceur à celui qui dit que l'Évangile a été changé."
  ],
- "introduction": "Des écrivains et des vidéos sur internet affirment parfois que le Nouveau Testament que nous lisons aujourd'hui n'a plus grand-chose à voir avec ce que les apôtres ont écrit. Ils disent que les textes ont été recopiés tant de fois, pendant tant de siècles, qu'ils ont forcément été déformés, comme un message qui passe de bouche en bouche dans un grand cercle d'enfants et qui arrive tout changé à la fin.\n\nEst-ce vrai ? Pour répondre, il ne suffit pas de répéter « la Bible est la Parole de Dieu ». Il faut regarder les manuscrits eux-mêmes. Et là, les faits sont impressionnants : aucun livre de l'Antiquité n'a été transmis avec autant de témoins, aussi anciens et aussi nombreux, que le Nouveau Testament. Dans cet enseignement, nous allons voir pourquoi.",
+ "introduction": "C'est le matin, à Jérusalem. Jésus est debout devant Pilate, le gouverneur romain. Il a passé la nuit entre les mains de ses ennemis. Il dit : « Je suis venu dans le monde pour rendre témoignage à la vérité » (Jean 18:37).\n\nPilate répond par une question : « Qu'est-ce que la vérité ? » (Jean 18:38). Puis il sort. Il n'attend même pas la réponse.\n\nLe plus vieux morceau connu du Nouveau Testament raconte justement cette scène. Il est à peine plus grand qu'une carte d'identité, et il a dormi longtemps en Égypte. On t'a peut-être dit que les évangiles ont été changés. Suis ce petit morceau, et cherche la vérité jusqu'au bout. Ne sors pas avant la réponse.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Comment le Nouveau Testament a été écrit",
+   "titre": "Des mains qui ont touché",
    "references": [
-    "1 Jn 1:1-3",
-    "Lc 1:1-4"
+    "1 Jean 1:1"
    ],
    "blocs": [
     {
-     "sous_titre": "Des témoins qui écrivent"
+     "sous_titre": "Des témoins, pas des rêveurs"
     },
     {
-     "texte": "L'apôtre Jean commence sa première lettre ainsi : ce qui était dès le commencement, ce que nous avons entendu, ce que nous avons vu de nos yeux, ce que nous avons contemplé et que nos mains ont touché, concernant la parole de vie, nous vous l'annonçons. Le Nouveau Testament a été écrit par des témoins oculaires ou par des proches de ces témoins."
+     "texte": "Imagine un accident au carrefour. Tu veux savoir ce qui s'est passé. Tu n'écoutes pas celui qui en a entendu parler au marché. Tu cherches celui qui était là. L'apôtre Jean était là. Écoute comment il commence sa lettre :"
     },
     {
-     "sous_titre": "Dans la langue de tout le monde"
+     "verset": "1 Jn 1:1"
     },
     {
-     "texte": "Le Nouveau Testament a été écrit en grec. Pas le grec savant des philosophes, mais le grec courant, appelé « koinè », c'est-à-dire « commun ». C'était la langue des marchés, des lettres familiales et du commerce dans tout l'empire romain, un peu comme le français ou l'anglais aujourd'hui dans beaucoup de pays africains. Dieu a voulu que sa Parole soit écrite dans la langue des gens ordinaires."
+     "texte": "Jean parle de ses oreilles, de ses yeux et de ses mains. Il a mangé avec Jésus. Il l'a vu mourir, puis il l'a vu vivant."
     },
     {
-     "sous_titre": "Quand ?"
+     "sous_titre": "Du vivant des témoins"
     },
     {
-     "texte": "Les lettres de Paul ont été écrites entre environ l'an 48 et l'an 67. La plupart des spécialistes datent les évangiles de Marc, Matthieu et Luc entre les années 60 et 80 environ, et l'évangile de Jean vers la fin du premier siècle. Certains savants proposent des dates plus anciennes. Dans tous les cas, ces livres ont été écrits du vivant de nombreux témoins de Jésus, dans les quelques décennies après sa mort et sa résurrection."
+     "texte": "Les lettres de Paul ont été écrites environ vingt à trente-cinq ans après la mort de Jésus. La plupart des savants pensent que les quatre évangiles ont été écrits avant la fin du premier siècle. Des gens qui avaient vu Jésus vivaient encore. Ils pouvaient dire : « Oui, c'est vrai », ou bien : « Non, tu te trompes. »"
     },
     {
-     "sous_titre": "Des lettres dictées"
-    },
-    {
-     "texte": "Paul dictait souvent ses lettres à un secrétaire, puis il ajoutait une salutation de sa propre main pour les authentifier. À la fin de la lettre aux Romains, le secrétaire se présente lui-même : je vous salue dans le Seigneur, moi Tertius, qui ai écrit cette lettre (Romains 16:22). Et Paul écrit aux Thessaloniciens : je vous salue, moi Paul, de ma propre main. C'est là ma signature dans toutes mes lettres (2 Thessaloniciens 3:17)."
-    },
-    {
-     "verset": "Rm 16:22"
+     "texte": "Paul écrit que Jésus ressuscité est apparu « à plus de cinq cents frères à la fois, dont la plupart sont encore vivants » (1 Corinthiens 15:6). C'est comme s'il disait : « Va leur demander. »"
     }
-   ]
+   ],
+   "image": "/assets/scenes-bibliques/jesus-ressuscite-et-disciples.webp"
   },
   {
    "numero": "2",
-   "titre": "Les premiers chrétiens et le livre",
+   "titre": "Tertius lève la tête",
    "references": [
-    "2 Tm 4:13",
-    "Col 4:16"
+    "Romains 16:22"
    ],
    "blocs": [
     {
-     "sous_titre": "Copier pour partager"
+     "sous_titre": "Un homme que personne ne remarque"
     },
     {
-     "texte": "Les lettres des apôtres étaient lues dans les églises, puis copiées et envoyées à d'autres églises. Paul demande aux Colossiens de faire lire sa lettre à Laodicée, et de lire celle qu'il avait envoyée là-bas. Très vite, chaque église voulait sa propre copie des évangiles et des lettres. Ces copies étaient faites par des chrétiens ordinaires, puis par des copistes plus professionnels."
+     "texte": "Paul dicte sa longue lettre aux Romains. Un homme écrit. Il trace les mots l'un après l'autre, pendant des heures. Et tout à coup, presque à la fin, il ajoute une phrase pour lui-même :"
     },
     {
-     "sous_titre": "Le codex : un livre moderne"
+     "verset": "Rm 16:22"
     },
     {
-     "texte": "Les premiers chrétiens ont adopté très tôt une forme de livre nouvelle pour l'époque : le codex. Au lieu d'un long rouleau qu'il faut dérouler, on pliait et cousait des feuilles pour former des pages, comme nos livres d'aujourd'hui. Le codex était plus pratique pour chercher un passage, moins cher, et pouvait contenir plusieurs livres ensemble, par exemple les quatre évangiles ou toutes les lettres de Paul. Alors que la plupart des livres non chrétiens de l'époque étaient encore des rouleaux, presque tous les plus anciens manuscrits chrétiens sont des codex."
+     "texte": "C'est la seule fois qu'on entend sa voix dans la Bible. Sans la main de Tertius, nous n'aurions pas ces pages sous cette forme. Dieu connaît le nom de ceux qui travaillent derrière les autres. Si tu nettoies la salle ou si tu écris les annonces, pense à Tertius."
     },
     {
-     "sous_titre": "Des copies faites dans la persécution"
+     "sous_titre": "La signature de Paul"
     },
     {
-     "texte": "Pendant les trois premiers siècles, les chrétiens ont souvent été persécutés. Sous l'empereur Dioclétien, au début du quatrième siècle, l'ordre fut donné de brûler les Écritures des chrétiens. Certains chrétiens ont préféré mourir plutôt que de livrer leurs livres. Ceux qui les livraient étaient appelés, en latin, des « traditores », c'est-à-dire ceux qui ont livré : c'est l'origine du mot « traître ». Les copies du Nouveau Testament ont donc été faites et cachées au milieu des dangers, par amour pour la Parole."
+     "texte": "De fausses lettres pouvaient circuler. Alors Paul prenait la plume à la fin, et il écrivait quelques mots lui-même. « Je vous salue, moi Paul, de ma propre main. C'est là ma signature dans toutes mes lettres » (2 Thessaloniciens 3:17). Les premiers chrétiens faisaient donc attention. Ils ne recevaient pas n'importe quel papier."
+    },
+    {
+     "sous_titre": "Une langue pour tout le monde"
+    },
+    {
+     "texte": "Le Nouveau Testament a été écrit en grec. Ce n'était pas la langue difficile des grands poètes. C'était le grec du marché, du port et des lettres de famille. Un marchand, une servante et un soldat pouvaient le comprendre. Dieu n'a pas choisi des mots pour impressionner. Il a choisi des mots pour être compris."
     }
-   ]
+   ],
+   "image": "/assets/personnages/homme-biblique-joyeux.webp"
   },
   {
    "numero": "3",
-   "titre": "Combien de manuscrits ?",
+   "titre": "Un livre qui tient dans la main",
    "references": [
-    "Mt 24:35",
-    "És 40:8"
+    "Colossiens 4:16"
    ],
    "blocs": [
     {
-     "sous_titre": "Plus de cinq mille huit cents en grec"
+     "sous_titre": "Faites passer"
     },
     {
-     "texte": "Aujourd'hui, les spécialistes ont répertorié plus de cinq mille huit cents manuscrits grecs du Nouveau Testament, complets ou partiels. Certains sont de petits fragments de papyrus, d'autres des livres entiers. On en découvre encore régulièrement dans des bibliothèques et des monastères."
+     "texte": "Une lettre arrivait dans une ville. On la lisait à toute l'église. Puis on la copiait, et on l'envoyait plus loin. Paul le demande lui-même :"
     },
     {
-     "sous_titre": "Des milliers d'autres en d'autres langues"
+     "verset": "Col 4:16"
     },
     {
-     "texte": "À cela s'ajoutent environ dix mille manuscrits de traductions latines, et des milliers d'autres en syriaque, en copte, l'ancienne langue des chrétiens d'Égypte, en arménien, en géorgien, en guèze, l'ancienne langue de l'Éthiopie, et dans d'autres langues anciennes. Certaines de ces traductions ont été faites dès le deuxième et le troisième siècle."
+     "texte": "Ainsi, très vite, il n'y avait pas une seule copie cachée dans une seule maison. Il y en avait dans beaucoup de villes."
     },
     {
-     "sous_titre": "Des citations par milliers"
+     "sous_titre": "Des pages au lieu d'un rouleau"
     },
     {
-     "texte": "Enfin, les écrivains chrétiens des premiers siècles, qu'on appelle les Pères de l'Église, ont cité le Nouveau Testament dans leurs sermons, leurs lettres et leurs commentaires, des dizaines de milliers de fois. Les spécialistes disent qu'on pourrait retrouver presque tout le texte du Nouveau Testament uniquement à partir de ces citations, même si tous les manuscrits avaient disparu."
+     "texte": "À cette époque, un livre était presque toujours un rouleau. Pour trouver une phrase au milieu, il fallait dérouler longtemps. Les chrétiens ont vite préféré une autre forme : des feuilles pliées et cousues, avec des pages que l'on tourne. On appelle ce livre un codex."
     },
     {
-     "sous_titre": "Une abondance unique"
+     "texte": "On pouvait y écrire des deux côtés, le cacher sous un vêtement, et mettre quatre évangiles ensemble. Le livre que tu ouvres le dimanche a gardé cette forme."
     },
     {
-     "texte": "Jésus avait dit : le ciel et la terre passeront, mais mes paroles ne passeront point (Matthieu 24:35). Dieu a multiplié les témoins de sa Parole à travers le monde, comme un père qui ferait des milliers de copies de son testament et les confierait à des familles dans des pays différents, pour que personne ne puisse jamais le falsifier."
+     "sous_titre": "Quand il fallait le cacher"
+    },
+    {
+     "texte": "En l'an 303, l'empereur Dioclétien a ordonné de brûler les livres des chrétiens. Certains ont eu peur, et ils les ont donnés aux soldats. On les a appelés en latin des « traditores », ceux qui ont livré. Notre mot « traître » vient de là. D'autres ont préféré mourir. Les pages que tu lis ont coûté cher à quelqu'un."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/bible-cuir.webp"
   },
   {
    "numero": "4",
-   "titre": "Les plus anciens papyrus",
-   "references": [
-    "Jn 18:31-33",
-    "Jn 18:37-38"
-   ],
+   "titre": "Le morceau retrouvé",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Un petit morceau de Jean"
+     "sous_titre": "Une découverte dans un tiroir"
     },
     {
-     "verset": "Jn 18:37-38"
+     "texte": "En 1920, un savant anglais achète en Égypte un lot de vieux papiers déchirés. Il meurt avant d'avoir tout étudié. Une quinzaine d'années plus tard, un jeune chercheur, Colin Roberts, trie ces restes à Manchester, en Angleterre. Il en remarque un, haut d'environ neuf centimètres. Il est écrit en grec, des deux côtés."
     },
     {
-     "texte": "Dans une bibliothèque de Manchester, en Angleterre, est conservé un petit fragment de papyrus, à peine plus grand qu'une carte de crédit. On l'appelle P52. Il a été trouvé en Égypte. Sur une face, on lit quelques mots de Jean 18:31-33, quand Jésus est conduit devant Pilate ; sur l'autre, quelques mots des versets 37 et 38, avec la question de Pilate : qu'est-ce que la vérité ?"
+     "texte": "Il reconnaît le texte. C'est l'évangile de Jean, au chapitre 18. Sur une face, Jésus est amené devant Pilate. Sur l'autre face, on lit encore une partie du mot « vérité », et les mots « lui dit ». La question de Pilate se trouvait juste à côté, sur le bord déchiré."
     },
     {
-     "sous_titre": "Une date importante"
+     "sous_titre": "Quel âge a-t-il ?"
     },
     {
-     "texte": "Beaucoup de spécialistes datent ce fragment de la première moitié du deuxième siècle, souvent autour de l'an 125 ; d'autres proposent une date un peu plus tardive, dans le deuxième siècle. Dans tous les cas, cela veut dire qu'une copie de l'évangile de Jean, écrit à la fin du premier siècle, probablement en Asie Mineure, circulait déjà en Égypte quelques dizaines d'années plus tard. Pendant longtemps, certains critiques avaient affirmé que l'évangile de Jean avait été écrit très tard, vers l'an 160 ou même après. Ce petit morceau de papyrus a mis fin à cette idée."
+     "texte": "On appelle ce morceau P52. Beaucoup de spécialistes pensent qu'il a été écrit au deuxième siècle, entre l'an 125 et l'an 175 environ. D'autres disent qu'il peut être un peu plus jeune. On juge d'après la forme des lettres, et ce n'est pas une horloge exacte."
     },
     {
-     "sous_titre": "Les grands papyrus"
+     "texte": "Mais regarde le chemin. Jean a écrit vers la fin du premier siècle, sans doute loin de l'Égypte. Et son évangile était déjà copié, porté et lu au bord du Nil, peu de générations après lui. Autrefois, des savants disaient que cet évangile avait été écrit très tard. Un bout de papier les a obligés à réfléchir."
     },
     {
-     "texte": "D'autres papyrus plus importants datent d'environ l'an 200. Le papyrus appelé P66 contient la plus grande partie de l'évangile de Jean. Le papyrus P75 contient de longues parties de Luc et de Jean. Le papyrus P46 contient la plupart des lettres de Paul. Ils sont conservés notamment à Genève, à Dublin, au Vatican et aux États-Unis. Quand on compare P75 avec le grand Codex Vaticanus copié plus d'un siècle plus tard, on constate qu'ils sont extrêmement proches : le texte avait été transmis avec un grand soin."
+     "sous_titre": "Dieu et les petites choses"
+    },
+    {
+     "texte": "Personne n'aurait payé cher ce déchet. Pourtant, il parle encore. Ne méprise pas la petite chose que tu as dans la main : un verset, une prière, un mot gentil. Dieu sait la garder."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/loupe-et-carte.webp"
   },
   {
    "numero": "5",
-   "titre": "Les grands codex",
+   "titre": "Des milliers de témoins",
    "references": [
-    "Ps 119:89",
-    "2 Tm 2:9"
+    "Matthieu 24:35"
    ],
    "blocs": [
     {
-     "sous_titre": "Le Codex Sinaïticus"
+     "sous_titre": "Compter les copies"
     },
     {
-     "texte": "En 1844, un savant allemand nommé Constantin Tischendorf visita le monastère Sainte-Catherine, au pied du mont Sinaï, en Égypte. Il y découvrit des feuilles d'un manuscrit grec très ancien. Il revint en 1859 et obtint de voir le reste : un immense codex contenant une grande partie de l'Ancien Testament grec et le Nouveau Testament complet. On l'appelle le Codex Sinaïticus. Il a été copié au quatrième siècle, vers le milieu du siècle. C'est le plus ancien manuscrit complet du Nouveau Testament que nous possédons. La plus grande partie est aujourd'hui conservée à Londres, et on peut le consulter en entier sur internet."
+     "texte": "P52 n'est pas seul. On connaît plus de cinq mille manuscrits grecs du Nouveau Testament. Un manuscrit est un texte écrit à la main. Certains sont de petits morceaux, et d'autres sont des livres entiers."
     },
     {
-     "sous_titre": "Le Codex Vaticanus"
+     "texte": "Il faut ajouter environ dix mille manuscrits en latin, et des milliers d'autres dans les vieilles langues d'Égypte, de Syrie, d'Arménie et d'Éthiopie. Enfin, les premiers responsables de l'Église citaient sans cesse les évangiles dans leurs lettres et leurs prédications."
     },
     {
-     "texte": "Le Codex Vaticanus, conservé à la bibliothèque du Vatican, à Rome, date lui aussi du quatrième siècle, peut-être un peu avant le Sinaïticus. Il contient presque toute la Bible grecque, à part quelques pages perdues à la fin."
+     "sous_titre": "Pourquoi c'est important"
     },
     {
-     "sous_titre": "D'autres codex"
+     "texte": "Imagine un père qui laisse une lettre pour ses enfants. S'il n'y a qu'une copie, dans la valise d'un seul oncle, l'oncle peut changer une phrase. Personne ne le saura. Mais si chaque enfant a reçu sa copie, dans dix villes différentes, l'oncle ne peut plus tricher. Il suffit de poser les lettres côte à côte."
     },
     {
-     "texte": "Il y a encore le Codex Alexandrinus, du cinquième siècle, venu d'Alexandrie en Égypte, et beaucoup d'autres. Remarque combien de ces manuscrits majeurs ont été trouvés en Égypte ou viennent d'Afrique du Nord : le climat sec a protégé les papyrus, et les chrétiens d'Égypte ont été parmi les plus fidèles gardiens des Écritures."
+     "texte": "Pour changer l'Évangile, il aurait fallu entrer dans toutes les maisons, tous les monastères et toutes les églises de trois continents, la même nuit. Personne n'a jamais pu faire cela."
     },
     {
-     "sous_titre": "Avant l'islam"
+     "sous_titre": "Une comparaison juste"
     },
     {
-     "texte": "Un fait est important dans nos pays, où l'on entend souvent que la Bible aurait été falsifiée. Ces grands codex ont été copiés environ deux cent cinquante à trois cents ans avant la naissance de Mahomet. Ils contiennent les mêmes évangiles que nous, avec la même croix et la même résurrection. Le texte n'a donc pas pu être changé après l'apparition de l'islam."
+     "texte": "À l'école, on étudie Jules César et l'historien Tacite. Personne ne dit : « Ces livres ont été inventés au Moyen Âge. » Pourtant, nos plus vieilles copies de leurs livres ont été faites bien des siècles après eux, souvent huit cents ans ou plus. Et elles sont peu nombreuses."
+    },
+    {
+     "texte": "Pour le Nouveau Testament, il y a des milliers de copies. Les premiers morceaux viennent peu de temps après les auteurs. Les premiers livres entiers viennent environ trois cents ans après Jésus."
+    },
+    {
+     "sous_titre": "Ce que cela prouve, et ce que cela ne prouve pas"
+    },
+    {
+     "texte": "Sois honnête. Avoir beaucoup de copies ne prouve pas que Jésus est le Fils de Dieu. Cela prouve autre chose : nous lisons bien ce que les premiers chrétiens ont écrit."
+    },
+    {
+     "texte": "Après cela, il reste la vraie question. Ce qu'ils ont écrit est-il vrai ? Paul a dit un jour au roi Agrippa : « ce n'est pas en cachette qu'elles se sont passées » (Actes 26:26). Il parlait de la mort et de la résurrection de Jésus. Le roi connaissait les faits. Il devait choisir quoi en faire."
+    },
+    {
+     "sous_titre": "Une promesse"
+    },
+    {
+     "texte": "Jésus avait dit :"
+    },
+    {
+     "verset": "Mt 24:35"
+    },
+    {
+     "texte": "Il l'a dit à quelques hommes assis sur une colline. Aujourd'hui, tu le lis sur ton téléphone."
     }
-   ]
+   ],
+   "image": "/assets/objets-quotidien/pile-de-livres.webp"
   },
   {
    "numero": "6",
-   "titre": "Comparé aux autres livres de l'Antiquité",
-   "references": [
-    "Ac 26:26",
-    "Lc 1:3-4"
-   ],
+   "titre": "Les feuilles du mont Sinaï",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Les grands auteurs anciens"
+     "sous_titre": "Un monastère dans le désert"
     },
     {
-     "texte": "Personne ne doute aujourd'hui de ce qu'ont écrit Jules César sur la guerre des Gaules, ou l'historien romain Tacite sur l'empire. Pourtant, pour ces auteurs, nous n'avons que quelques dizaines ou quelques centaines de manuscrits, et les plus anciens copies complètes ont souvent été faites environ mille ans après l'original, au Moyen Âge. Pour certains auteurs grecs célèbres, comme les philosophes et les poètes, la situation est semblable."
+     "texte": "Au pied du mont Sinaï, en Égypte, des moines vivent dans un monastère entouré de hauts murs. En 1844, un savant allemand, Constantin Tischendorf, y voit des feuilles très anciennes de la Bible en grec. Il revient en 1859, et on lui montre un énorme livre. Il contient tout le Nouveau Testament."
     },
     {
-     "sous_titre": "Le Nouveau Testament"
+     "texte": "On l'appelle le Codex Sinaïticus. Il a été copié vers le milieu du quatrième siècle. C'est la plus ancienne copie complète du Nouveau Testament que nous connaissons. La plus grande partie est à Londres. La façon dont il a quitté le monastère reste discutée, et il est honnête de le dire. Tu peux voir toutes ses pages sur internet."
     },
     {
-     "texte": "Pour le Nouveau Testament, nous avons des milliers de manuscrits grecs, des fragments copiés quelques décennies après l'original, des livres entiers copiés environ cent cinquante ans après, et des Bibles complètes copiées environ deux cent cinquante ans après. Aucun autre livre de l'Antiquité ne s'en approche."
+     "sous_titre": "Avant Mahomet"
     },
     {
-     "sous_titre": "Une question d'honnêteté"
+     "texte": "Un autre grand livre, le Codex Vaticanus, a presque le même âge. Il est gardé à Rome."
     },
     {
-     "texte": "Si quelqu'un accepte ce que disent les manuscrits de César ou de Tacite, mais refuse ceux du Nouveau Testament, ce n'est pas pour une raison historique. C'est souvent parce que le Nouveau Testament parle de Jésus, et qu'il demande une réponse personnelle. Paul disait au roi Agrippa : ce n'est pas en cachette que ces choses se sont passées (Actes 26:26)."
+     "texte": "Retiens bien ce point, car on te posera la question. Ces deux livres ont été copiés environ deux cents ans avant la naissance de Mahomet. Ils racontent déjà que Jésus est mort sur la croix et qu'il est ressuscité. L'Évangile n'a donc pas été changé après l'arrivée de l'islam. Si un ami musulman t'en parle, dis-le-lui sans te moquer, et propose-lui de regarder les pages avec toi."
     }
-   ]
+   ],
+   "image": "/assets/paysages/montagne.webp"
   },
   {
    "numero": "7",
-   "titre": "Les variantes : la vérité sans peur",
-   "references": [
-    "Pr 12:17",
-    "Jn 8:32"
-   ],
+   "titre": "Quand la main du copiste glisse",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Il y a des différences"
+     "sous_titre": "Oui, il y a des différences"
     },
     {
-     "texte": "Il faut être honnête. Les milliers de manuscrits du Nouveau Testament ne sont pas tous parfaitement identiques. Les copistes, même très soigneux, ont parfois fait des erreurs. Les spécialistes comptent des centaines de milliers de variantes. Ce chiffre impressionne, mais il faut le comprendre."
+     "texte": "Pense à un homme qui copie à la main, le soir, avec une petite lampe. Il est fatigué. Il saute un mot, il écrit deux fois le même, ou il change l'ordre d'une phrase. C'est arrivé souvent. Quand on compare tous les manuscrits, on compte plusieurs centaines de milliers de différences."
     },
     {
-     "sous_titre": "Pourquoi tant de variantes ?"
+     "texte": "Ce chiffre fait peur, et certains s'en servent pour t'effrayer. Comprends d'où il vient. Quand le même mot est mal écrit dans mille copies, on peut compter beaucoup de différences pour une seule petite faute. Plus il y a de copies, plus il y a de différences. Mais plus il y a de copies, plus on peut retrouver le bon texte."
     },
     {
-     "texte": "Il y a beaucoup de variantes justement parce qu'il y a beaucoup de manuscrits. Si un livre antique n'a que dix copies, il a peu de variantes, mais aussi peu de moyens de vérifier. Si un texte a des milliers de copies, chaque petite différence d'orthographe dans chaque copie compte comme une variante. Plus on a de témoins, plus on a de petites différences, mais aussi plus on peut retrouver le texte original."
+     "sous_titre": "À quoi elles ressemblent"
     },
     {
-     "sous_titre": "La plupart ne changent rien"
+     "texte": "La plus grande partie concerne l'orthographe ou l'ordre des mots. Un copiste écrit « Jésus-Christ », et un autre écrit « Christ-Jésus ». Tu comprends la même chose."
     },
     {
-     "texte": "L'immense majorité des variantes sont des fautes d'orthographe, des mots inversés, des articles oubliés, ou des manières différentes d'écrire un nom. En grec, on peut dire « Jésus Christ » ou « Christ Jésus », « le Seigneur Jésus » ou « Jésus » : le sens est le même. Seule une petite partie des variantes ont un effet sur le sens d'une phrase, et une partie encore plus petite pose une vraie question."
-    },
-    {
-     "sous_titre": "Aucune doctrine en danger"
-    },
-    {
-     "texte": "Les spécialistes, croyants ou non, reconnaissent que les variantes ne mettent en danger aucune doctrine centrale de la foi chrétienne. La divinité de Jésus, sa mort pour nos péchés, sa résurrection, le salut par la grâce sont enseignés dans de nombreux passages dont le texte est certain. La vérité vous affranchira, disait Jésus (Jean 8:32) : nous n'avons pas peur de regarder les faits."
+     "texte": "Un petit nombre change un peu le sens d'une phrase. Aucune ne fait disparaître le cœur de la foi. Jésus est le Fils de Dieu, il est mort pour nos péchés, il est ressuscité, et nous sommes sauvés par grâce. Tout cela est écrit dans de nombreux passages que personne ne discute."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/lampe-a-huile.webp"
   },
   {
    "numero": "8",
-   "titre": "Trois passages discutés",
-   "references": [
-    "Mc 16:8",
-    "Jn 7:53",
-    "1 Jn 5:7-8"
-   ],
+   "titre": "Trois passages à connaître",
+   "references": [],
    "blocs": [
     {
      "sous_titre": "La fin de l'évangile de Marc"
     },
     {
-     "texte": "Dans ta Bible, l'évangile de Marc se termine au chapitre 16, verset 20. Mais les deux plus anciens grands manuscrits, le Sinaïticus et le Vaticanus, s'arrêtent au verset 8, avec les femmes qui fuient le tombeau, effrayées. Les versets 9 à 20 se trouvent dans la grande majorité des manuscrits plus tardifs, et ils étaient connus dès le deuxième siècle. Beaucoup de spécialistes pensent qu'ils ont été ajoutés tôt pour compléter la fin, et c'est pourquoi beaucoup de Bibles les mettent entre crochets ou avec une note. Remarque : ce que ces versets racontent, les apparitions de Jésus ressuscité et l'envoi des disciples, se trouve aussi dans les autres évangiles."
+     "texte": "Les deux plus vieux grands livres s'arrêtent à Marc 16:8. Les femmes sortent du tombeau et elles ont peur. Les versets 9 à 20 se trouvent dans la plupart des autres manuscrits, et des chrétiens les connaissaient déjà au deuxième siècle. Beaucoup de savants pensent qu'ils ont été ajoutés très tôt. Presque tout ce qu'ils racontent se trouve aussi ailleurs dans le Nouveau Testament."
     },
     {
-     "sous_titre": "La femme adultère"
+     "texte": "Une chose est importante : ne prends pas un serpent dans la main et ne bois pas de poison pour montrer ta foi, à cause de ces versets. Jésus a dit au diable : « Tu ne tenteras point le Seigneur, ton Dieu » (Matthieu 4:7)."
     },
     {
-     "texte": "Le récit de la femme surprise en adultère, en Jean 7:53 à 8:11, est absent des plus anciens manuscrits de Jean, et il apparaît à des endroits différents dans certains manuscrits plus tardifs, parfois même dans l'évangile de Luc. Beaucoup de spécialistes pensent qu'il s'agit d'un récit ancien et vrai de la vie de Jésus, transmis oralement, puis ajouté plus tard dans l'évangile de Jean. Les Bibles le gardent généralement, avec une note."
+     "sous_titre": "La femme que l'on voulait tuer"
     },
     {
-     "sous_titre": "Le verset des trois témoins au ciel"
+     "texte": "Des hommes amènent à Jésus une femme surprise en adultère. Il leur répond : « Que celui de vous qui est sans péché jette le premier la pierre contre elle » (Jean 8:7). Ce récit manque dans les plus vieux manuscrits de Jean. Beaucoup de savants pensent pourtant qu'il raconte un vrai moment de la vie de Jésus, gardé par la mémoire des chrétiens. Nos Bibles le gardent, souvent avec une note."
     },
     {
-     "texte": "Dans certaines anciennes Bibles, 1 Jean 5:7 dit : il y en a trois qui rendent témoignage dans le ciel, le Père, la Parole et le Saint-Esprit, et ces trois sont un. Cette phrase ne se trouve dans aucun manuscrit grec ancien : elle vient de manuscrits latins tardifs, et elle est entrée dans certaines éditions imprimées au seizième siècle. La Bible Louis Segond 1910, utilisée dans Yeshaya, ne la contient pas : elle dit simplement, il y en a trois qui rendent témoignage, l'Esprit, l'eau et le sang. La doctrine de la Trinité ne dépend pas de ce verset : elle repose sur de nombreux autres passages, comme Matthieu 28:19."
+     "sous_titre": "Une phrase ajoutée"
     },
     {
-     "sous_titre": "Pourquoi en parler ?"
+     "texte": "Dans certaines vieilles Bibles, 1 Jean 5:7 parle de trois témoins « dans le ciel », le Père, la Parole et le Saint-Esprit. Cette phrase ne se trouve pas dans les anciens manuscrits grecs. Elle est venue du latin, beaucoup plus tard. La Bible de Yeshaya ne la contient pas. Nous croyons au Père, au Fils et au Saint-Esprit à cause de beaucoup d'autres passages, comme Matthieu 28:19."
     },
     {
-     "texte": "Certains chrétiens sont troublés quand ils découvrent ces passages. Mais le fait que les Bibles signalent honnêtement ces questions est une bonne nouvelle : rien n'est caché. Et le fait que les spécialistes puissent identifier ces ajouts tardifs montre justement qu'on peut retrouver le texte original avec une grande précision."
+     "sous_titre": "Pourquoi je te le dis"
+    },
+    {
+     "texte": "Je préfère que tu l'apprennes ici, dans la paix, plutôt que dans une vidéo moqueuse. Personne ne te cache rien. Une foi qui a regardé les questions en face devient plus solide."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/bible-surlignee.webp"
   },
   {
    "numero": "9",
-   "titre": "Comment on retrouve le texte original",
-   "references": [
-    "Ac 17:11",
-    "1 Th 5:21"
-   ],
+   "titre": "Comme un puzzle aux pièces trop nombreuses",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Comparer les familles de manuscrits"
+     "sous_titre": "Comparer les copies"
     },
     {
-     "texte": "Les spécialistes classent les manuscrits par familles, selon leur région d'origine : Alexandrie en Égypte, l'Occident autour de Rome, Byzance autour de Constantinople. Quand une lecture est appuyée par des manuscrits anciens de plusieurs régions différentes, elle a toutes les chances d'être originale. Une erreur faite dans une région ne se retrouve pas dans les copies d'une autre région qui n'en dépendent pas."
+     "texte": "Voici cinq élèves qui ont copié la même phrase au tableau. Le premier a écrit : « Le maître arrive demain. » Le deuxième, le troisième et le quatrième ont écrit la même chose. Le cinquième a écrit : « Le mètre arrive demain. » Tu n'as pas vu le tableau, mais tu sais ce qui était écrit."
     },
     {
-     "sous_titre": "Quelques principes simples"
+     "texte": "Les spécialistes font ce travail avec des milliers de copies. Ils regardent l'âge de chaque manuscrit et l'endroit d'où il vient. Si l'Égypte, Rome et la Syrie disent la même chose, l'erreur n'est pas là."
     },
     {
-     "texte": "Une lecture plus ancienne a souvent plus de poids qu'une plus récente. Une lecture qui explique comment les autres sont nées est probablement l'originale. Une lecture difficile, qu'un copiste aurait été tenté de « simplifier », est souvent plus ancienne qu'une lecture qui semble avoir été arrangée."
+     "sous_titre": "Quelques règles simples"
     },
     {
-     "sous_titre": "Des savants au service de la Parole"
+     "texte": "Une copie plus vieille a souvent plus de poids. Une phrase difficile est souvent la vraie, car un copiste a plutôt envie de rendre une phrase plus facile. Et l'on se demande toujours : quelle phrase explique le mieux les erreurs des autres ?"
     },
     {
-     "texte": "Au seizième siècle, le savant Érasme de Rotterdam publia en 1516 la première édition imprimée du Nouveau Testament grec, à partir des quelques manuscrits qu'il avait sous la main. Depuis, avec la découverte des papyrus et des grands codex, le travail s'est énormément amélioré. Des savants comme Bruce Metzger, professeur à Princeton au vingtième siècle, ont consacré leur vie à ce travail. Les éditions grecques utilisées aujourd'hui par les traducteurs s'appuient sur l'ensemble des manuscrits connus."
+     "sous_titre": "Une vie pour quelques mots"
+    },
+    {
+     "texte": "Des hommes et des femmes passent leur vie à ce travail. Ils abîment leurs yeux sur une lettre à moitié effacée. Grâce à eux, tu ouvres ta Bible sans y penser. Dis merci à Dieu pour les gens patients."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/boussole-et-carnet.webp"
   },
   {
    "numero": "10",
-   "titre": "Une chaîne de témoins",
-   "references": [
-    "Jn 21:24",
-    "2 Jn 12"
-   ],
+   "titre": "Du vieux Jean au jeune Irénée",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "De Jean à Irénée"
+     "sous_titre": "Un garçon qui écoute"
     },
     {
-     "texte": "Nous avons vu que Polycarpe, évêque de Smyrne, avait été selon la tradition un disciple de l'apôtre Jean. Et Irénée, devenu évêque de Lyon, raconte dans une lettre qu'il se souvenait, quand il était jeune, d'avoir entendu Polycarpe parler de ses conversations avec Jean et avec d'autres qui avaient vu le Seigneur. On a donc une chaîne vivante : Jésus, l'apôtre Jean, Polycarpe, Irénée. Quand Irénée affirme, vers l'an 180, que l'Église reçoit les quatre évangiles, il ne parle pas de livres découverts récemment, mais de livres transmis par cette chaîne de témoins."
+     "texte": "Au deuxième siècle, un jeune garçon écoute un vieil homme, dans la ville de Smyrne. Le vieil homme s'appelle Polycarpe. Il raconte ce que Jean lui a dit de Jésus. Le garçon s'appelle Irénée. Plus tard, il écrit qu'il se souvient de l'endroit où Polycarpe s'asseyait pour parler."
     },
     {
-     "sous_titre": "Papias et l'évangile de Marc"
+     "texte": "Compte les personnes : Jésus, Jean, Polycarpe, Irénée. Entre Irénée et Jésus, il n'y a que deux hommes. Quand Irénée écrit, vers l'an 180, que l'Église a quatre évangiles, il ne parle pas d'une nouveauté. Il parle des livres de son enfance."
     },
     {
-     "texte": "Un autre responsable chrétien du début du deuxième siècle, Papias, évêque de Hiérapolis, en Asie Mineure, a écrit des livres aujourd'hui perdus, mais dont l'historien Eusèbe a conservé des extraits. Papias rapporte qu'un ancien lui avait dit que Marc avait été l'interprète de Pierre, et qu'il avait écrit avec exactitude ce dont il se souvenait de l'enseignement de Pierre sur ce que Jésus avait dit et fait. Cela correspond à ce que nous voyons dans l'évangile de Marc : un récit vivant, plein de détails de témoin oculaire."
+     "sous_titre": "Le dimanche à Rome"
     },
     {
-     "sous_titre": "Justin et le culte du dimanche"
+     "texte": "Vers l'an 150, un philosophe devenu chrétien, Justin, explique à l'empereur ce que les chrétiens font le dimanche. Ils se réunissent. On lit les souvenirs des apôtres, que l'on appelle évangiles, ou les écrits des prophètes. Puis on prie, et l'on partage le pain. Justin est mort plus tard pour sa foi."
     },
     {
-     "texte": "Vers l'an 150, un philosophe converti nommé Justin, qui fut plus tard martyrisé à Rome, décrit le culte des chrétiens à l'empereur. Il explique que le jour qu'on appelle le jour du soleil, c'est-à-dire le dimanche, les chrétiens se réunissent, et qu'on lit les « mémoires des apôtres », qu'on appelle évangiles, ou les écrits des prophètes, aussi longtemps que le temps le permet. Les évangiles étaient donc déjà lus publiquement chaque semaine, comme les Écritures de l'Ancien Testament."
+     "texte": "Dimanche prochain, quand quelqu'un ouvrira la Bible à l'église, pense à cela. Tu fais ce qu'ils faisaient."
     },
     {
-     "sous_titre": "Le témoignage de Jean lui-même"
+     "sous_titre": "À ton tour"
     },
     {
-     "verset": "Jn 21:24"
-    },
-    {
-     "texte": "À la fin de l'évangile de Jean, on lit : c'est ce disciple qui rend témoignage de ces choses, et qui les a écrites. Et nous savons que son témoignage est vrai. Les premiers chrétiens savaient d'où venaient leurs évangiles."
+     "texte": "Tu es peut-être le Polycarpe d'un enfant de ta maison. Raconte-lui ce que Jésus a fait pour toi. Il s'en souviendra peut-être encore quand il sera vieux."
     }
-   ]
+   ],
+   "image": "/assets/personnages/vieillard-biblique.webp"
   },
   {
    "numero": "11",
-   "titre": "Ce n'est pas le « téléphone arabe »",
+   "titre": "Ce n'est pas une parole soufflée à l'oreille",
    "references": [
-    "1 Co 15:3",
-    "Lc 1:2"
+    "Jean 14:26"
    ],
    "blocs": [
     {
-     "sous_titre": "Une image trompeuse"
+     "sous_titre": "Le jeu du cercle"
     },
     {
-     "texte": "On compare parfois la transmission du Nouveau Testament au jeu où une phrase est chuchotée d'oreille en oreille dans un cercle, et arrive complètement déformée au bout. Mais cette image ne correspond pas du tout à la réalité, pour plusieurs raisons."
+     "texte": "Tu connais ce jeu. Des enfants sont assis en rond. Le premier souffle une phrase à l'oreille du deuxième, et ainsi de suite. À la fin, la phrase est devenue drôle, et tout le monde rit. On te dira : « L'Évangile, c'est pareil. »"
     },
     {
-     "sous_titre": "Pas une seule ligne de transmission"
+     "texte": "Ce n'est pas pareil, et tu peux expliquer pourquoi."
     },
     {
-     "texte": "Dans le jeu, la phrase passe par une seule ligne : chaque personne n'entend qu'une fois, de la bouche d'une seule autre, et on ne peut pas vérifier. Pour le Nouveau Testament, il y avait des centaines de copies, dans des dizaines de villes, qui pouvaient être comparées. Si une copie à Corinthe avait une erreur, celle d'Éphèse ou d'Alexandrie permettait de la corriger."
+     "sous_titre": "Trois grandes différences"
     },
     {
-     "sous_titre": "Un texte écrit, pas seulement chuchoté"
+     "texte": "Dans le jeu, la phrase passe par un seul chemin. L'Évangile est passé par des centaines de chemins, dans beaucoup de villes."
     },
     {
-     "texte": "Dans le jeu, on ne peut pas revenir au message de départ. Pour le Nouveau Testament, le texte était écrit, et des copies très anciennes nous permettent de remonter tout près de l'original."
+     "texte": "Dans le jeu, personne n'écrit rien. Les apôtres et leurs amis ont écrit, et l'on peut relire."
     },
     {
-     "sous_titre": "Des témoins encore vivants"
+     "texte": "Dans le jeu, on ne peut pas retourner voir le premier enfant. Dans l'Église, les témoins sont restés vivants pendant des dizaines d'années. Luc dit qu'il a écrit d'après « ceux qui ont été des témoins oculaires dès le commencement » (Luc 1:2)."
     },
     {
-     "texte": "Paul transmettait ce qu'il avait lui-même reçu (1 Corinthiens 15:3). Luc dit qu'il a écrit selon ce que nous ont transmis ceux qui ont été des témoins oculaires dès le commencement (Luc 1:2). Pendant les premières décennies, si quelqu'un avait déformé l'histoire de Jésus, les témoins encore vivants auraient pu le corriger."
+     "sous_titre": "Des têtes bien exercées"
     },
     {
-     "sous_titre": "Une culture de la mémoire"
+     "texte": "Les Juifs de ce temps apprenaient par cœur de longs passages. Dans beaucoup de nos villages aussi, des anciens savent réciter les noms de toute une famille, et l'assemblée corrige celui qui se trompe. Et Jésus avait fait une promesse à ses disciples :"
     },
     {
-     "texte": "Enfin, dans les cultures orales, comme dans beaucoup de nos villages africains, la mémoire est entraînée. Les anciens, les conteurs et les griots apprennent par cœur de longues généalogies et des récits, et l'assemblée corrige celui qui se trompe. Les disciples de Jésus, élevés dans une culture où l'on apprenait par cœur les Écritures, ont retenu ses paroles avec soin, d'autant plus que Jésus leur avait promis que le Saint-Esprit leur rappellerait tout ce qu'il leur avait dit (Jean 14:26)."
+     "verset": "Jn 14:26"
     }
-   ]
+   ],
+   "image": "/assets/eglise/etude-biblique-en-groupe.webp"
   },
   {
    "numero": "12",
-   "titre": "Les manuscrits d'Afrique : copte et guèze",
-   "references": [
-    "Ac 8:27-28",
-    "Ps 68:32"
-   ],
+   "titre": "Les livres peints d'Éthiopie",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Les chrétiens d'Égypte"
+     "sous_titre": "Dans les montagnes"
     },
     {
-     "texte": "Très tôt, l'Évangile s'est répandu en Égypte. Dès le troisième siècle, le Nouveau Testament a été traduit en copte, la langue des Égyptiens de cette époque, écrite avec un alphabet dérivé du grec. Les moines et les chrétiens d'Égypte ont copié, lu et gardé les Écritures pendant des siècles. Beaucoup de papyrus bibliques parmi les plus anciens ont été trouvés dans le sable d'Égypte."
+     "texte": "Dans le nord de l'Éthiopie, il y a un vieux monastère qui porte le nom d'Abba Garima. Les moines y gardent des livres des évangiles, écrits en guèze, l'ancienne langue du pays. Des images en couleurs les décorent."
     },
     {
-     "sous_titre": "Les évangiles de Garima"
+     "texte": "Pendant longtemps, des savants d'Europe ont pensé que ces livres avaient environ neuf cents ans. Puis on a mesuré l'âge de petits morceaux de leurs pages. Ils sont bien plus vieux. Ils datent de la période entre le quatrième et le septième siècle. Ils sont parmi les plus anciens évangiles illustrés du monde."
     },
     {
-     "texte": "En Éthiopie, l'Évangile a été traduit en guèze, l'ancienne langue liturgique du pays. Dans un monastère des montagnes du nord de l'Éthiopie, appelé Abba Garima, sont conservés deux magnifiques livres des évangiles, ornés de peintures. Des analyses scientifiques réalisées ces dernières années les datent, selon les études, entre le quatrième et le septième siècle. Ils sont considérés comme faisant partie des plus anciens livres d'évangiles illustrés du monde. Pendant des siècles, ils ont été gardés par des moines africains, loin de l'Europe."
+     "sous_titre": "Gardés par des mains africaines"
     },
     {
-     "sous_titre": "Un héritage africain"
+     "texte": "Pense à ces moines. Des guerres sont passées, des rois sont tombés, et ils ont gardé les livres. En Égypte aussi, des chrétiens ont traduit et copié l'Évangile dans leur langue, le copte, dès les premiers siècles."
     },
     {
-     "texte": "Ces trésors rappellent encore une fois que la Bible n'est pas arrivée en Afrique seulement avec les missionnaires européens du dix-neuvième siècle. Depuis l'eunuque éthiopien qui lisait Ésaïe sur son char (Actes 8:27-28), des Africains ont lu, copié, traduit et gardé les Écritures. Les chrétiens d'Afrique d'aujourd'hui sont les héritiers de cette longue histoire."
+     "texte": "Si l'on te dit que la Bible est arrivée en Afrique avec les Blancs, raconte cette histoire. Des Africains lisaient les évangiles bien avant que beaucoup de pays d'Europe les connaissent."
     }
-   ]
+   ],
+   "image": "/assets/objets-bibliques/livres-et-diplome.webp"
   },
   {
    "numero": "13",
-   "titre": "Quatre récits, un seul témoignage",
-   "references": [
-    "Mt 28:1",
-    "Mc 16:1-2",
-    "Lc 24:1",
-    "Jn 20:1"
-   ],
+   "titre": "L'homme qui voulait un seul évangile",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Des différences de détail"
+     "sous_titre": "Quatre récits, c'est gênant"
     },
     {
-     "texte": "Quand on lit les quatre évangiles côte à côte, on remarque des différences de détail. Par exemple, au matin de la résurrection : Matthieu parle de Marie de Magdala et de l'autre Marie ; Marc ajoute Salomé ; Luc mentionne Jeanne et d'autres femmes ; Jean ne parle que de Marie de Magdala. Certains disent : voilà une contradiction !"
+     "texte": "Matthieu, Marc, Luc et Jean ne racontent pas toujours les choses de la même façon. Au deuxième siècle, un chrétien nommé Tatien a une idée. Il prend les quatre évangiles, il les coupe et il les mélange pour faire un seul récit, sans rien qui se répète. Son livre plaît beaucoup. En Syrie, on le lit à l'église pendant longtemps."
     },
     {
-     "sous_titre": "Ce que fait un bon témoin"
+     "texte": "Au cinquième siècle, un évêque de Syrie, Théodoret, en trouve encore plus de deux cents copies dans ses églises. Il les retire, et il met à la place les quatre évangiles."
     },
     {
-     "texte": "Mais chacun de ces auteurs choisit qui il nomme, selon ce qu'il veut mettre en avant et selon ses sources. Aucun ne dit qu'il n'y avait qu'une seule femme : Jean lui-même fait dire à Marie : nous ne savons où ils l'ont mis, au pluriel (Jean 20:2). Quand un juge entend quatre témoins d'un accident, il se méfie s'ils racontent tous la même chose avec exactement les mêmes mots : cela ressemble à une histoire préparée. Des témoins honnêtes racontent les mêmes faits essentiels, avec des détails différents."
+     "sous_titre": "Pourquoi l'Église a gardé les quatre"
     },
     {
-     "sous_titre": "Une preuve d'indépendance"
+     "texte": "Un seul livre aurait été plus facile à défendre. Mais les chrétiens ne voulaient pas arranger les témoins. Ils ont préféré garder leurs quatre voix, même avec des détails différents."
     },
     {
-     "texte": "Ces petites différences montrent que les évangiles n'ont pas été harmonisés artificiellement par l'Église, alors qu'il aurait été facile de le faire. Les copistes et les responsables chrétiens ont gardé les quatre récits tels qu'ils les avaient reçus, avec leurs particularités. C'est un signe de respect pour le texte, et une raison de plus d'avoir confiance. Un autre enseignement de cette série examine plusieurs contradictions apparentes."
+     "texte": "C'est un signe de vérité. Quand quatre personnes racontent un accident avec exactement les mêmes mots, le juge pense qu'elles se sont mises d'accord. Quand elles disent la même chose, chacune à sa manière, il les croit. La leçon « Le coq a chanté deux fois » regarde ces différences de près."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/livres-des-testaments.webp"
   },
   {
    "numero": "14",
-   "titre": "Lire sa Bible avec intelligence",
-   "references": [
-    "Pr 18:15",
-    "Ac 17:11"
-   ],
+   "titre": "Les petites lettres en bas de la page",
+   "references": [],
    "blocs": [
     {
-     "sous_titre": "Les notes en bas de page"
+     "sous_titre": "Lis les notes"
     },
     {
-     "texte": "Beaucoup de Bibles contiennent de petites notes en bas de page ou dans la marge. Certaines expliquent un mot ; d'autres disent : « certains manuscrits ajoutent… » ou « les manuscrits les plus anciens n'ont pas… ». Ne saute pas ces notes et ne t'en effraie pas. Elles montrent le sérieux des traducteurs, qui te disent honnêtement où se trouvent les rares questions de texte."
+     "texte": "Beaucoup de Bibles ont des notes en bas de la page. On y lit parfois : « Certains manuscrits ajoutent ces mots. » Ne saute pas ces notes, et n'aie pas peur d'elles. Le traducteur est honnête avec toi. Il te montre l'endroit où les copies ne sont pas toutes d'accord."
     },
     {
-     "sous_titre": "Les crochets"
+     "texte": "Parfois, un passage est mis entre crochets, comme ceci : [ ]. Cela veut dire que les traducteurs ne sont pas sûrs qu'il était dans le livre au départ."
     },
     {
-     "texte": "Certaines Bibles mettent quelques versets entre crochets, comme la fin de Marc ou le récit de la femme adultère. Cela ne veut pas dire que ces passages sont mauvais ou faux. Cela veut dire que les traducteurs ont des doutes sur le fait qu'ils faisaient partie du texte original du livre. Le lecteur est informé, et peut juger avec sagesse."
+     "sous_titre": "Pose tes questions"
     },
     {
-     "sous_titre": "Comparer les traductions"
+     "texte": "Écris tes questions dans un cahier. Apporte-les à ton accompagnateur ou à ton pasteur. Une question que l'on pose peut recevoir une réponse. Une question que l'on cache devient lourde."
     },
     {
-     "texte": "Quand un verset te semble difficile, compare-le dans deux ou trois traductions différentes, par exemple la Louis Segond, la Bible du Semeur et la Parole de Vie. Les différences t'aideront souvent à mieux comprendre le sens. Un enseignement de cette série parle de l'histoire des traductions françaises."
-    },
-    {
-     "sous_titre": "L'humilité qui apprend"
-    },
-    {
-     "texte": "Le cœur de l'homme intelligent acquiert la science, et l'oreille des sages cherche la science (Proverbes 18:15). Le chrétien n'a pas peur d'apprendre. Plus il connaît l'histoire de sa Bible, plus il l'aime, et mieux il peut répondre à ceux qui l'interrogent. Mais il garde toujours le but en vue : non pas devenir un spécialiste des manuscrits, mais connaître Jésus, qui est la Parole faite chair, et le suivre."
+     "texte": "« Un cœur intelligent acquiert la science, Et l'oreille des sages cherche la science » (Proverbes 18:15). Le chrétien n'a pas peur d'apprendre."
     }
-   ]
+   ],
+   "image": "/assets/etude-biblique/bible-annotee.webp"
   },
   {
    "numero": "15",
-   "titre": "Ce que cela change pour ma foi",
+   "titre": "Reste jusqu'à la réponse",
    "references": [
-    "2 P 1:16",
-    "Lc 1:4"
+    "Jean 20:31"
    ],
    "blocs": [
     {
-     "sous_titre": "Une confiance fondée"
+     "sous_titre": "Pilate est sorti trop tôt"
     },
     {
-     "texte": "Luc écrivait à Théophile pour qu'il reconnaisse la certitude des enseignements qu'il avait reçus (Luc 1:4). Toi aussi, tu peux avoir cette certitude. Quand tu lis les évangiles, tu lis ce que les témoins de Jésus ont écrit, transmis avec un soin et une abondance de témoins sans égal dans l'histoire."
+     "texte": "Reviens dans la salle, à côté de Pilate. Il demande : « Qu'est-ce que la vérité ? » Et la vérité est debout devant lui, avec les mains liées. Quelques heures plus tôt, Jésus avait dit à ses amis : « Je suis le chemin, la vérité, et la vie » (Jean 14:6)."
     },
     {
-     "sous_titre": "Répondre avec douceur"
+     "texte": "Pilate avait les bonnes questions et la bonne personne. Il lui manquait le temps d'écouter. Il avait peur de la foule, et il pensait à sa place."
     },
     {
-     "texte": "Quand quelqu'un te dit que les évangiles ont été changés, ne te fâche pas. Pose-lui calmement deux questions : quand, et par qui ? Explique-lui que nous avons des manuscrits de toutes les époques, de toutes les régions, en plusieurs langues, et que les plus anciens disent la même chose que nos Bibles. Invite-le à lire lui-même un évangile."
+     "sous_titre": "Et toi ?"
     },
     {
-     "sous_titre": "Une Parole qui vit"
+     "texte": "On peut tout savoir sur les manuscrits et faire comme Pilate. On pose une question, puis on sort. Jean nous dit pourquoi il a écrit son livre :"
     },
     {
-     "texte": "Mais n'oublie pas l'essentiel : le but de tout ce travail n'est pas de gagner des débats, c'est que des hommes et des femmes rencontrent Jésus en lisant sa Parole. Pierre disait : ce n'est pas en suivant des fables habilement conçues que nous vous avons fait connaître la puissance et l'avènement de notre Seigneur Jésus-Christ, mais c'est comme ayant vu sa majesté de nos propres yeux."
+     "verset": "Jn 20:31"
     },
     {
-     "texte": "On raconte l'histoire d'un étudiant musulman, à l'université, qui avait souvent entendu dire que l'Injil, l'Évangile, avait été falsifié par les chrétiens. Un jour, un camarade chrétien lui montra sur son téléphone des photos du Codex Sinaïticus, disponible en ligne, et lui dit simplement : « Ce livre a été copié environ deux cent cinquante ans avant la naissance du Prophète que tu respectes. Lis la croix et la résurrection dedans, et compare avec ma Bible. » L'étudiant passa plusieurs soirées à comparer, avec un ami qui lisait le grec. Il ne se convertit pas tout de suite. Mais il dit à son camarade : « Je ne pourrai plus répéter que l'Évangile a été changé. Maintenant, il faut que je sache qui est vraiment ce Jésus. »"
+     "texte": "Ces pages ont traversé le feu, le sable et les siècles pour une raison. Dieu veut que tu croies, et que tu vives."
+    },
+    {
+     "sous_titre": "Aujourd'hui"
+    },
+    {
+     "texte": "Lis Jean 18 et 19 lentement, sans te presser. Quand tu arrives à la question de Pilate, arrête-toi. Ne sors pas. Dis à Jésus : « Me voici. Réponds-moi. »"
     }
-   ]
+   ],
+   "image": "/assets/jesus/jesus-portrait-serein.webp"
   }
  ],
  "questions": [
   {
-   "question": "En quelle langue le Nouveau Testament a-t-il été écrit ?",
+   "question": "Qui est Tertius ?",
    "choix": [
-    "En hébreu",
-    "En grec courant, la langue commune de l'empire romain",
-    "En latin"
+    "L'homme qui a écrit la lettre aux Romains sous la dictée de Paul",
+    "Un empereur romain",
+    "Le frère de Pilate"
    ],
-   "reponse": 1,
-   "explication": "Le grec « koinè », la langue des gens ordinaires.",
-   "section": "1"
-  },
-  {
-   "question": "Quelle forme de livre les premiers chrétiens ont-ils adoptée très tôt ?",
-   "choix": [
-    "Le rouleau",
-    "Le codex, avec des pages cousues comme nos livres",
-    "La tablette d'argile"
-   ],
-   "reponse": 1,
-   "explication": "Plus pratique pour chercher un passage et réunir plusieurs livres.",
+   "reponse": 0,
+   "explication": "Il se nomme lui-même dans Romains 16:22.",
    "section": "2"
   },
   {
-   "question": "Combien de manuscrits grecs du Nouveau Testament connaît-on ?",
+   "question": "Que raconte le petit morceau appelé P52 ?",
    "choix": [
-    "Une dizaine",
-    "Plus de cinq mille huit cents",
-    "Exactement vingt-sept"
+    "La naissance de Jésus",
+    "Le voyage de Paul",
+    "Jésus devant Pilate"
    ],
-   "reponse": 1,
-   "explication": "Sans compter des milliers de traductions anciennes et de citations.",
-   "section": "3"
-  },
-  {
-   "question": "Qu'a montré le petit fragment P52 de l'évangile de Jean ?",
-   "choix": [
-    "Que Jean a été écrit au Moyen Âge",
-    "Qu'une copie de Jean circulait déjà en Égypte au deuxième siècle, donc que l'évangile est ancien",
-    "Que Jean n'a pas existé"
-   ],
-   "reponse": 1,
-   "explication": "Il a mis fin à l'idée d'une date très tardive.",
+   "reponse": 2,
+   "explication": "C'est un passage de Jean 18, copié en Égypte, sans doute au deuxième siècle.",
    "section": "4"
   },
   {
-   "question": "Pourquoi les grands codex du quatrième siècle sont-ils importants face à l'idée d'une falsification ?",
+   "question": "Un ami dit : « Les évangiles ont été changés après l'arrivée de l'islam. » Que peux-tu répondre ?",
    "choix": [
-    "Parce qu'ils sont en arabe",
-    "Parce qu'ils ont été copiés bien avant l'islam et contiennent les mêmes évangiles, avec la croix et la résurrection",
-    "Parce qu'ils sont cachés"
+    "Rien, il a raison",
+    "Deux grandes Bibles copiées environ deux cents ans avant Mahomet parlent déjà de la croix et de la résurrection",
+    "Je refuse de lui parler"
    ],
    "reponse": 1,
-   "explication": "Le Sinaïticus et le Vaticanus datent du IVe siècle.",
-   "section": "5"
+   "explication": "Ce sont le Codex Sinaïticus et le Codex Vaticanus. On peut les voir sur internet.",
+   "section": "6"
   },
   {
-   "question": "Les variantes entre manuscrits mettent-elles en danger une doctrine centrale ?",
+   "question": "Pourquoi y a-t-il beaucoup de différences entre les manuscrits ?",
    "choix": [
-    "Oui, beaucoup",
-    "Non : la plupart sont des détails, et aucune doctrine centrale n'en dépend",
-    "On ne sait pas"
+    "Parce qu'on a menti",
+    "Parce que personne ne savait écrire",
+    "Parce qu'il y a des milliers de copies faites à la main"
+   ],
+   "reponse": 2,
+   "explication": "La plupart sont des fautes d'orthographe ou des mots changés de place.",
+   "section": "7"
+  },
+  {
+   "question": "Que faire devant une note qui dit : « Certains manuscrits ajoutent ces mots » ?",
+   "choix": [
+    "La cacher",
+    "La lire, car le traducteur est honnête avec moi",
+    "Jeter ma Bible"
    ],
    "reponse": 1,
-   "explication": "La divinité, la mort et la résurrection de Jésus sont enseignées dans de nombreux passages sûrs.",
-   "section": "7"
+   "explication": "Personne ne te cache rien.",
+   "section": "14"
+  },
+  {
+   "question": "Qu'a fait Pilate après sa question sur la vérité ?",
+   "choix": [
+    "Il est sorti sans attendre la réponse",
+    "Il a prié",
+    "Il a suivi Jésus"
+   ],
+   "reponse": 0,
+   "explication": "Tu le lis dans Jean 18:38. Toi, reste jusqu'à la réponse.",
+   "section": "15"
   }
  ],
  "devoir": [
-  "Ouvre ta Bible à Marc 16 et à Jean 8, et regarde si ta Bible contient une note sur ces passages. Explique avec tes mots pourquoi.",
-  "Prépare une réponse de cinq phrases à quelqu'un qui dit : « Les évangiles ont été falsifiés. »",
-  "Lis Luc 1:1-4 et 1 Jean 1:1-3, et note ce qu'ils disent des témoins."
+  "Lis Jean 18 et 19 lentement. Arrête-toi à la question de Pilate, et parle à Jésus.",
+  "Ouvre ta Bible à Marc 16 et à Jean 8. Regarde s'il y a une note, et explique-la avec tes mots.",
+  "Prépare une réponse de quatre phrases à celui qui dit : « Les évangiles ont été changés. »",
+  "Raconte à un enfant une chose que Jésus a faite pour toi."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya, à relire par un pasteur.",
