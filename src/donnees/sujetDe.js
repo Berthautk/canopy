@@ -17,5 +17,10 @@ const MOTS = {
   'mensonges-16-le-machisme': 'homme père violence conjugale frapper',
   'mensonges-17-hommes-de-verite': 'mariage couple mari infidélité adultère',
   'mensonges-18-la-femme-moderne': 'femme soumission célibataire veuve héritage',
+  'mensonges-19-l-evangile-et-la-prosperite': 'richesse argent dîme offrande pauvre',
+  'mensonges-20-la-prosperite-2': 'foi guérison maladie malade prière non exaucée',
+  'mensonges-21-suis-je-encore-sauve': 'salut assurance du salut perdre',
+  'mensonges-22-questions-avant-de-recevoir-christ': 'conversion se convertir salut hésiter pas prêt',
+  'mensonges-23-la-verite-ou-le-mensonge': 'mentir menteur fausses nouvelles',
 };
 export const sujetDe = (id) => id.replace(/^(enseignement|disciple|classique)-/, '').replace(/^v\d-/, '').replace(/[-\d]+/g, ' ').trim() + (MOTS[id] ? ' ' + MOTS[id] : '');
