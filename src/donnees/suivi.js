@@ -28,13 +28,21 @@ export const formaterCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0
 // ---------- Côté disciple ----------
 // { mode: 'relie' | 'seul', code, cle, prenom, pas }
 export const lienDisciple = signal(lire('yeshaya:suivi-disciple', null));
-const garderLien = (l) => { lienDisciple.valeur = l; ecrire('yeshaya:suivi-disciple', l); };
+const garderLien = (l) => { if (l?.reste) l = { ...l, reste: l.reste.filter((x) => x !== l.pas) }; lienDisciple.valeur = l; ecrire('yeshaya:suivi-disciple', l); };
 // Le lien n'existe plus côté serveur : le berger a arrêté le suivi (« berger »), ou le carnet est relié sur un autre
 // téléphone (« telephone »). La personne garde ses réponses et continue seule ; on garde le code pour réessayer.
 const couper = (fin) => { const l = lienDisciple.valeur; if (l?.mode === 'relie') garderLien({ ...l, mode: 'seul', arret: fin, rdv: '', lieu: '' }); };
+// L'ordre du volume 1 a changé le 24 déc. 2026 (Bible, prière et rendez-vous quotidien juste après l'assurance du salut).
+// Ceux qui étaient déjà en route gardent « reste » : les thèmes qu'ils n'ont pas encore faits, dans le nouvel ordre.
+// Personne ne saute un thème, personne n'en refait un.
+const ANCIEN = ['pas-01-le-salut', 'pas-02-assurance-du-salut', 'pas-03-la-tentation', 'pas-04-jesus-seigneur', 'pas-05-vivre-par-l-esprit', 'pas-06-dieu-me-parle', 'pas-07-je-parle-a-dieu', 'pas-08-rendez-vous-quotidien', 'pas-09-mon-eglise-locale', 'pas-10-temoigner', 'pas-11-bapteme-et-cene', 'pas-12-foyer-chretien', 'pas-13-suivre-jesus'];
+const NOUVEAU = [0, 1, 5, 6, 7, 2, 4, 8, 10, 3, 9, 11, 12].map((i) => ANCIEN[i]);
+const enRoute = (x) => { if (!x || x.ordre) return x; const i = ANCIEN.indexOf(x.pas); return { ...x, ordre: 2, ...(i > 1 ? { reste: NOUVEAU.filter((p) => ANCIEN.indexOf(p) > i) } : {}) }; };
+if (lienDisciple.valeur && !lienDisciple.valeur.ordre) garderLien(enRoute(lienDisciple.valeur));
+{ const l = lireDisciples(); if (l.some((x) => !x.ordre)) ecrireDisciples(l.map(enRoute)); }
 export async function rejoindre(code, prenom) {
   const d = await api('rejoindre', { code: formaterCode(code), prenom });
-  garderLien({ mode: 'relie', code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null, depuis: new Date().toISOString() });
+  garderLien({ ordre: 2, mode: 'relie', code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null, depuis: new Date().toISOString() });
   // Reconnexion après un changement de téléphone : les réponses déjà envoyées reviennent sur ce téléphone.
   for (const [pas, data] of Object.entries(d.carnets || {})) { try { if (!localStorage.getItem('yeshaya:carnet:' + pas)) localStorage.setItem('yeshaya:carnet:' + pas, JSON.stringify(data)); } catch {} }
   // ce qui a déjà été écrit est envoyé tout de suite
@@ -44,8 +52,8 @@ export async function rejoindre(code, prenom) {
 }
 const toutRenvoyer = () => Object.keys(localStorage).filter((k) => /^yeshaya:carnet:(v\d-)?pas-/.test(k)).forEach((k) => aEnvoyer.add(k.slice('yeshaya:carnet:'.length)));
 // Sans berger, c'est la personne qui passe au thème suivant : « Mon parcours » la suit (jamais en arrière).
-export const avancerSeul = (pas, ordre) => { const l = lienDisciple.valeur; if (l?.mode === 'seul' && ordre.indexOf(pas) > ordre.indexOf(l.pas)) garderLien({ ...l, pas, semaine: null, depuis: new Date().toISOString() }); };
-export const travaillerSeul = (prenom) => garderLien({ mode: 'seul', prenom: (prenom || '').trim(), pas: 'pas-01-le-salut', depuis: new Date().toISOString() });
+export const avancerSeul = (pas, ordre) => { const l = lienDisciple.valeur; if (l?.mode === 'seul' && (l.reste?.includes(pas) || ordre.indexOf(pas) > ordre.indexOf(l.pas))) garderLien({ ...l, pas, semaine: null, depuis: new Date().toISOString() }); };
+export const travaillerSeul = (prenom) => garderLien({ ordre: 2, mode: 'seul', prenom: (prenom || '').trim(), pas: 'pas-01-le-salut', depuis: new Date().toISOString() });
 export async function quitterLien(effacerServeur) {
   const l = lienDisciple.valeur;
   if (effacerServeur && l?.mode === 'relie') { try { await api('supprimer', { code: l.code, cle: l.cle }); } catch {} }
@@ -79,7 +87,7 @@ if (typeof window !== 'undefined') { addEventListener('online', envoyerTout); se
 // ---------- Côté berger ----------
 export async function creerDisciple(prenom) {
   const d = await api('creer', { prenom: prenom.trim() });
-  const nouveau = { id: 'd' + Date.now().toString(36), prenom: prenom.trim(), code: d.code, cle: d.cle, pas: 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false };
+  const nouveau = { ordre: 2, id: 'd' + Date.now().toString(36), prenom: prenom.trim(), code: d.code, cle: d.cle, pas: 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false };
   ecrireDisciples([...lireDisciples(), nouveau]);
   return nouveau;
 }
@@ -114,7 +122,7 @@ export async function etatDuDisciple(dsc) {
 export async function rouvrirCode(dsc) { return api('rouvrir', { code: dsc.code, cle: dsc.cle }); }
 export async function avancerDisciple(dsc, pas) {
   if (dsc.code) await api('avancer', { code: dsc.code, cle: dsc.cle, pas });
-  ecrireDisciples(lireDisciples().map((x) => (x.id === dsc.id ? { ...x, pas } : x)));
+  ecrireDisciples(lireDisciples().map((x) => (x.id === dsc.id ? { ...x, pas, dernier: x.pas, ...(x.reste ? { reste: x.reste.filter((y) => y !== pas) } : {}) } : x)));
 }
 export async function retirerDisciple(dsc) {
   if (dsc.code) { try { await api('supprimer', { code: dsc.code, cle: dsc.cle }); } catch {} }

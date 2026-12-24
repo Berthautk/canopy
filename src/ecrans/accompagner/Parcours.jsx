@@ -230,7 +230,8 @@ function MaSemaine() {
   const s = l.semaine?.pas === p.id ? l.semaine : null;
   const suite = s && !s.fini && f?.parties[(s.partie ?? -1) + 1]?.titre;
   const liste = tousLesPas().filter((x) => x.id && x.volume === p.volume);
-  const faits = liste.slice(0, liste.findIndex((x) => x.id === p.id));
+  // En route avant le nouvel ordre : tout ce qui n'est plus à faire est déjà fait.
+  const faits = l.reste && p.volume === 1 ? liste.filter((x) => x.id !== p.id && !l.reste.includes(x.id)) : liste.slice(0, liste.findIndex((x) => x.id === p.id));
   return (
     <div class="page acn acn-semaine">
       <Haut titre="Mon parcours" retour={berger ? 'accompagner' : 'accueil'} />
@@ -459,10 +460,7 @@ export function Rencontre({ id, f, d, partie }) {
         <Barres n={k + 1} total={N} texte={`Thème ${f.numero} · ${f.titre}`} />
         <p class="acn-etat">{etatLigne}</p>
         {x.intro && <p class="acn-intro"><b>Consigne donnée à {d.prenom} :</b> <TexteRefs texte={x.intro} /></p>}
-        {x.elements.map((e) => e.type === 'question' ? <QuestionBerger q={e} n={numeros.get(e)} valeur={cv.r[e.id] || ''} qui={d.prenom} relie={relie} />
-          : e.type === 'vf' ? e.items.map((it) => <VraiFauxBerger it={it} n={numeros.get(it)} v={(cv.vf || {})[it.id]} qui={d.prenom} relie={relie} />)
-          : e.type === 'encadre' ? <Encadre e={e} valeur={e.id ? cv.r[e.id] || '' : ''} acc qui={d.prenom} />
-          : e.type === 'bilan' ? <BlocBilan e={e} acc qui={d.prenom} bilan={serveur?.carnets?.[PAS_BILAN]?.bilan || cv.bilan || {}} /> : null)}
+        <PartieBerger x={x} cv={cv} numeros={numeros} qui={d.prenom} relie={relie} bilan={serveur?.carnets?.[PAS_BILAN]?.bilan || cv.bilan} />
         {dernier && <>
           <section class="acn-carte acn-bloc"><h3>Verset à mémoriser</h3><CarteCitation reference={f.verset_memoire} /></section>
           <section class="acn-carte acn-bloc"><h3>{f.lecture.titre}</h3><p class="acn-intro">{lectureCourte(f.lecture.jours)}</p></section>
@@ -473,51 +471,80 @@ export function Rencontre({ id, f, d, partie }) {
   );
 }
 
-function QuestionBerger({ q, n, valeur, qui, relie }) {
-  const a = q.accompagnateur || {};
+// La carte du berger, la même partout : la question, « Réponse de … », puis « Réponse attendue ». L'aide pour expliquer s'ouvre en dessous.
+// etat : 'juste' | 'revoir' (Vrai ou faux seulement : une réponse écrite, c'est le berger qui la juge).
+function CarteBerger({ n, texte, refs, qui, relie, reponse, etat, attendue, aide }) {
+  const autres = (refs || []).filter((r) => !texte.includes(r));
   return (
-    <div class="acn-q">
-      <span class="acn-q__n">{n}</span>
-      <div class="acn-q__corps">
-        <p class="acn-q__texte"><TexteRefs texte={q.texte} /></p>
-        <Refs refs={q.refs} />
-        {relie && <p class={'acn-q__rep' + (valeur ? '' : ' acn-q__rep--vide')}><b>{qui} :</b> {valeur || 'pas encore écrite'}</p>}
-        {!relie && <i class="acn-pointilles" aria-hidden="true" />}
-        <details class="acn-q__aide" open>
-          <summary>Réponse attendue</summary>
-          <p><TexteRefs texte={a.attendu || ''} /></p>
-          {a.expliquer && <><b>À expliquer</b><ul>{a.expliquer.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></>}
-          {a.erreurs && <><b>Erreurs fréquentes</b><ul>{a.erreurs.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></>}
-          {a.relance && <><b>Question de relance</b><p><TexteRefs texte={a.relance} /></p></>}
-        </details>
+    <article class="cb">
+      <header class="cb-tete">{n && <span class="cb-n">{n}</span>}<p class="cb-q"><TexteRefs texte={texte} /></p></header>
+      {autres.length > 0 && <Refs refs={autres} />}
+      <div class={'cb-bloc cb-lui' + (relie && !reponse ? ' cb-lui--vide' : '')}>
+        <h4><Icone nom="note" taille={17} /> Réponse de {qui}{etat && <em class={'cb-etat cb-etat--' + etat}>{etat === 'juste' ? 'Juste' : 'À revoir ensemble'}</em>}</h4>
+        {relie ? <p>{reponse || 'Pas encore écrite'}</p> : <i class="acn-pointilles" aria-hidden="true" />}
       </div>
-    </div>
+      {attendue && <div class="cb-bloc cb-attendue">
+        <h4><Icone nom="verifie" taille={17} /> Réponse attendue</h4>
+        <p>{attendue}</p>
+      </div>}
+      {aide && <details class="cb-aide"><summary><Icone nom="ampoule" taille={17} /> Pour l'aider à comprendre <Icone nom="chevron" taille={17} /></summary>{aide}</details>}
+    </article>
   );
 }
+function QuestionBerger({ q, n, valeur, qui, relie }) {
+  const a = q.accompagnateur || {}, L = ({ t, l }) => (l?.length ? <><b>{t}</b><ul>{l.map((x) => <li><TexteRefs texte={x} /></li>)}</ul></> : null);
+  return <CarteBerger n={n} texte={q.texte} refs={q.refs} qui={qui} relie={relie} reponse={String(valeur || '').trim()}
+    attendue={a.attendu && <TexteRefs texte={a.attendu} />}
+    aide={(a.expliquer?.length || a.erreurs?.length || a.relance) && <><L t="À expliquer" l={a.expliquer} /><L t="Erreurs fréquentes" l={a.erreurs} />{a.relance && <><b>Question à lui poser</b><p><TexteRefs texte={a.relance} /></p></>}</>} />;
+}
 function VraiFauxBerger({ it, n, v, qui, relie }) {
+  return <CarteBerger n={n} texte={it.texte} qui={qui} relie={relie} reponse={v === undefined ? '' : <b>{v ? 'Vrai' : 'Faux'}</b>}
+    etat={relie && v !== undefined ? (v === it.reponse ? 'juste' : 'revoir') : null}
+    attendue={<><b>{it.reponse ? 'Vrai' : 'Faux'}.</b> <TexteRefs texte={it.explication} /></>} />;
+}
+// Un encadré où il écrit (son histoire, sa décision, son plan) : pas de réponse attendue, c'est sa vie.
+function EncadreBerger({ e, valeur, qui, relie }) {
+  if (!e.champ) return <Encadre e={e} valeur="" acc qui={qui} />;
   return (
-    <div class="acn-q">
-      <span class="acn-q__n">{n}</span>
-      <div class="acn-q__corps">
-        <p class="acn-q__texte">{it.texte}</p>
-        {relie && v !== undefined && <p class="acn-vf__qui">Réponse de {qui} :</p>}
-        <div class="acn-vf" aria-label={relie ? 'Réponse de ' + qui : 'Vrai ou faux'}>
-          <span class={v === true ? 'on' : ''}><i />Vrai</span><span class={v === false ? 'on' : ''}><i />Faux</span>
-          {relie && v === undefined && <small>{qui} n'a pas encore répondu</small>}
-        </div>
-        <details class="acn-q__aide" open>
-          <summary>La bonne réponse</summary>
-          <p><b>{it.reponse ? 'Vrai' : 'Faux'}.</b> <TexteRefs texte={it.explication} /></p>
-        </details>
-      </div>
-    </div>
+    <article class="cb">
+      <header class="cb-tete"><p class="cb-q">{e.titre}</p></header>
+      <div class={'cb-bloc cb-lui' + (relie && !valeur ? ' cb-lui--vide' : '')}><h4><Icone nom="note" taille={17} /> Réponse de {qui}</h4>
+        {relie ? <p>{valeur || 'Pas encore écrite'}</p> : <i class="acn-pointilles" aria-hidden="true" />}</div>
+      <details class="cb-aide"><summary><Icone nom="info" taille={17} /> Ce qui lui est demandé <Icone nom="chevron" taille={17} /></summary>{e.texte.map((t) => <p><TexteRefs texte={t} /></p>)}</details>
+    </article>
   );
+}
+// Son bilan de vie : seulement ce qu'il a rempli, domaine par domaine.
+const texteDe = (v) => (Array.isArray(v) ? v.join(', ') : String(v));
+const ecrit = (v) => (Array.isArray(v) ? v.length > 0 : v !== undefined && v !== null && String(v).trim() !== '');
+function BilanBerger({ b, qui }) {
+  const bil = useFiche('bilan-de-vie').f;
+  const Rep = ({ q, children }) => <div class="rep-ligne"><p class="rep-q">{q}</p><p class="acn-q__rep">{children}</p></div>;
+  const sections = (bil?.sections || []).map((s) => ({ titre: s.titre, l: s.blocs.flatMap((x) =>
+    x.type === 'ouinon' ? x.items.filter((it) => ecrit(b[it.id])).map((it) => <Rep q={it.texte}>{b[it.id] === 'oui' ? 'Oui' : 'Non'}{ecrit(b[it.id + ':precision']) ? ' : ' + b[it.id + ':precision'] : ''}</Rep>)
+    : ecrit(b[x.id]) ? [<Rep q={x.label || x.titre}>{texteDe(b[x.id])}</Rep>] : []) })).filter((s) => s.l.length);
+  return (
+    <article class="cb cb--bilan">
+      <header class="cb-tete"><p class="cb-q">Son bilan de vie</p></header>
+      <p class="cb-note">{qui} te l'a confié : lis-le sans juger, garde-le pour toi, et priez ensemble.</p>
+      {!bil ? <p class="cb-note">Chargement du bilan…</p> : sections.length ? sections.map((s) => <details class="rep-section" open><summary>{s.titre} <small>({s.l.length})</small></summary>{s.l}</details>)
+        : <div class="cb-bloc cb-lui cb-lui--vide"><p>Rien d'écrit pour le moment.</p></div>}
+      <a class="acn-bouton acn-bouton--contour" href="#/accompagner/orientations">Les orientations par domaine</a>
+    </article>
+  );
+}
+// Une partie du thème, telle que le berger la lit : pendant la rencontre et dans « Ce que … a écrit ».
+function PartieBerger({ x, cv, numeros, qui, relie, bilan }) {
+  return x.elements.map((e) => e.type === 'question' ? <QuestionBerger q={e} n={numeros.get(e)} valeur={cv.r?.[e.id] || ''} qui={qui} relie={relie} />
+    : e.type === 'vf' ? e.items.map((it) => <VraiFauxBerger it={it} n={numeros.get(it)} v={(cv.vf || {})[it.id]} qui={qui} relie={relie} />)
+    : e.type === 'encadre' ? <EncadreBerger e={e} valeur={e.id ? cv.r?.[e.id] || '' : ''} qui={qui} relie={relie} />
+    : e.type === 'bilan' ? (relie ? <BilanBerger b={bilan || {}} qui={qui} /> : <BlocBilan e={e} acc qui={qui} bilan={{}} />) : null);
 }
 
 function TerminerRencontre({ f, d, id, k, fermer }) {
   const [coches, setCoches] = useState(() => f.parties.map((_, i) => i <= k));
   const [envoi, setEnvoi] = useState(false);
-  const suivant = pasSuivant(id);
+  const suivant = pasSuivant(id, d.reste);
   const premier = coches.indexOf(false), fini = premier === -1;
   const envoyer = async () => {
     setEnvoi(true);
@@ -574,7 +601,7 @@ export function Envoye({ id, fin }) {
   const papier = !d.code && <button class="acn-bouton acn-bouton--contour" onClick={() => partager({ titre: 'Pour cette semaine', texte: messageSemaine(d.prenom, f, s, c) })}><Icone nom="partager" taille={18} /> Envoyer ces activités par WhatsApp</button>;
   const vu = <p class="acn-note">{d.code ? `${d.prenom} voit ces activités dans son application.` : `${d.prenom} n'a pas de code : envoie-lui ces activités.`}</p>;
   if (s.fini) {
-    const l = tousLesPas(), prec = l[l.findIndex((x) => x.id === s.pas) - 1];
+    const l = tousLesPas(), prec = pasDe(d.dernier) || l[l.findIndex((x) => x.id === s.pas) - 1];
     const Tuile = ({ ic, titre, texte }) => <div class="acn-tuile"><Ic n={ic} t={34} /><b>{titre}</b><small>{texte}</small></div>;
     return (
       <div class="page acn acn-fin-page">
@@ -609,25 +636,16 @@ export function Envoye({ id, fin }) {
 }
 
 // ---------- Tout ce que le disciple a écrit dans un thème, d'un seul tenant (lecture seule) ----------
-const texteDe = (v) => (Array.isArray(v) ? v.join(', ') : String(v));
 export function ReponsesDisciple({ id, pas }) {
   const d = lireDisciples().find((x) => x.id === id), p = pasDe(pas) || pasDe('pas-01-le-salut');
-  const etat = useFiche(p.id), bil = useFiche('bilan-de-vie'), f = etat.f;
+  const etat = useFiche(p.id), f = etat.f;
   const [serveur, setServeur] = useState(null);
   const charger = () => { if (d?.code) etatDuDisciple(d).then(setServeur).catch(() => setServeur({ horsLigne: true })); };
   useEffect(charger, [id]);
   if (!d) return <div class="page acn"><p class="acn-sous">Personne introuvable. <a class="acn-lien" href="#/accompagner/encadreur">Mes disciples</a></p></div>;
   if (!f) return <Attente etat={etat} />;
-  const c = serveur?.carnets?.[p.id], { numeros } = numerotation(f), rep = compteReponses(f, c), b = c?.bilan || {};
-  const ecrit = (v) => (Array.isArray(v) ? v.length > 0 : v !== undefined && v !== null && String(v).trim() !== '');
-  const Rep = ({ n, q, children }) => <div class="rep-ligne"><p class="rep-q">{n ? <b>{n}. </b> : null}{q}</p><p class="acn-q__rep">{children}</p></div>;
-  const parties = f.parties.map((x) => ({ titre: nomPartie(x.titre), l: x.elements.flatMap((e) =>
-    e.type === 'question' ? (ecrit(c?.r?.[e.id]) ? [<Rep n={numeros.get(e)} q={e.texte}>{c.r[e.id]}</Rep>] : [])
-    : e.type === 'vf' ? e.items.filter((it) => c?.vf?.[it.id] !== undefined).map((it) => <Rep n={numeros.get(it)} q={it.texte}>{c.vf[it.id] ? 'Vrai' : 'Faux'}{c.vf[it.id] === it.reponse ? '' : <small class="rep-revoir"> · à revoir ensemble</small>}</Rep>)
-    : e.type === 'encadre' && e.id && ecrit(c?.r?.[e.id]) ? [<Rep q={e.titre}>{c.r[e.id]}</Rep>] : []) }));
-  const sections = (bil.f?.sections || []).map((s) => ({ titre: s.titre, l: s.blocs.flatMap((x) =>
-    x.type === 'ouinon' ? x.items.filter((it) => ecrit(b[it.id])).map((it) => <Rep q={it.texte}>{b[it.id] === 'oui' ? 'Oui' : 'Non'}{ecrit(b[it.id + ':precision']) ? ' : ' + b[it.id + ':precision'] : ''}</Rep>)
-    : ecrit(b[x.id]) ? [<Rep q={x.label || x.titre}>{texteDe(b[x.id])}</Rep>] : []) })).filter((s) => s.l.length);
+  const c = serveur?.carnets?.[p.id], { numeros } = numerotation(f), rep = compteReponses(f, c);
+  const revoir = f.parties.flatMap((x) => x.elements).filter((e) => e.type === 'vf').flatMap((e) => e.items).filter((it) => c?.vf?.[it.id] !== undefined && c.vf[it.id] !== it.reponse).length;
   const semaines = Object.entries(c?.bilan_sem || {}).filter(([, v]) => ecrit(v)).sort().reverse();
   return (
     <div class="page acn acn-reponses">
@@ -639,12 +657,9 @@ export function ReponsesDisciple({ id, pas }) {
         : serveur.horsLigne ? <p class="acn-note">Pas de réseau : ses réponses s'afficheront quand tu seras connecté. <button class="acn-lien" onClick={charger}>Réessayer</button></p>
         : !aEcrit(c) ? <p class="acn-note">Rien d'écrit dans ce thème pour le moment.</p>
         : <>
-          <p class="acn-sous">{rep.fait} réponse{rep.fait > 1 ? 's' : ''} sur {rep.total} · écrit {ilYA(c.maj)}</p>
-          {semaines.length > 0 && <section class="acn-carte acn-bloc"><h3>Ce que Dieu lui a appris</h3>{semaines.map(([k, v]) => <Rep q={'Semaine du ' + new Date(k + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}>{v}</Rep>)}</section>}
-          {parties.map((x) => <section class="acn-carte acn-bloc"><h3>{x.titre}</h3>{x.l.length ? x.l : <p class="acn-q__rep--vide">Pas encore de réponse ici.</p>}</section>)}
-          {sections.length > 0 && <section class="acn-carte acn-bloc"><h3>Son bilan de vie</h3><p class="acn-note">Il te l'a confié : lis-le sans juger, garde-le pour toi, et priez ensemble.</p>
-            {sections.map((s) => <details class="rep-section" open><summary>{s.titre}</summary>{s.l}</details>)}
-            <a class="acn-bouton acn-bouton--contour" href="#/accompagner/orientations">Les orientations par domaine</a></section>}
+          <p class="acn-sous">{rep.fait} réponse{rep.fait > 1 ? 's' : ''} sur {rep.total} · écrit {ilYA(c.maj)}{revoir ? ` · ${revoir} « vrai ou faux » à revoir` : ''}</p>
+          {semaines.length > 0 && <section class="acn-carte acn-bloc"><h3>Ce que Dieu lui a appris</h3>{semaines.map(([k, v]) => <div class="rep-ligne"><p class="rep-q">{'Semaine du ' + new Date(k + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</p><p class="acn-q__rep">{v}</p></div>)}</section>}
+          {f.parties.map((x) => <section class="cb-partie"><h3>{nomPartie(x.titre)}</h3><PartieBerger x={x} cv={c} numeros={numeros} qui={d.prenom} relie bilan={c.bilan} /></section>)}
         </>}
     </div>
   );
@@ -673,7 +688,7 @@ export function Inscrire({ fermer }) {
     catch (err) { setEtat({ erreur: err.message }); }
   };
   const sansCode = () => {
-    const n = { id: 'd' + Date.now().toString(36), prenom: nom, pas: 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false };
+    const n = { ordre: 2, id: 'd' + Date.now().toString(36), prenom: nom, pas: 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false };
     ecrireDisciples([...lireDisciples(), n]); setD(n); setEtat({}); setEcran(3);
   };
   const terminer = async () => {

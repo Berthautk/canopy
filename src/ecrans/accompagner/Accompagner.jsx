@@ -29,7 +29,7 @@ import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.
 
 export const tousLesPas = () => ACCOMPAGNEMENT.volumes.flatMap((v) => v.pas.map((p) => ({ ...p, volume: v.numero })));
 export const pasDe = (id) => tousLesPas().find((p) => p.id === id);
-export const pasSuivant = (id) => { const l = tousLesPas(), i = l.findIndex((p) => p.id === id); const v0 = l[i]?.volume === 0; return l.slice(i + 1).find((p) => p.id && (v0 ? p.volume === 0 : p.volume !== 0)) || null; };
+export const pasSuivant = (id, reste) => { const l = tousLesPas(), r = l.some((p) => p.id === id && p.volume === 1) && (reste || []).filter((x) => x !== id); if (r?.length) return pasDe(r[0]); const i = l.findIndex((p) => p.id === id); const v0 = l[i]?.volume === 0; return l.slice(i + 1).find((p) => p.id && (v0 ? p.volume === 0 : p.volume !== 0)) || null; };
 // Les numéros de pas recommencent à 1 dans chaque volume : on dit toujours le volume, sauf pour le volume 1.
 export const nomPas = (p) => (!p ? '' : (p.volume != null && p.volume !== 1 ? `Volume ${p.volume} · ` : '') + `Thème ${p.numero} · ${p.titre}`);
 // Le message à envoyer au nouveau converti. Le code et le prénom sont seuls sur leur ligne :
@@ -352,7 +352,7 @@ export function NouveauDisciple() {
       compter('suivi-disciple-inscrit'); setD(n); setEtat({});
     } catch (err) { setEtat({ erreur: err.message }); }
   };
-  const sansCode = () => { const n = { id: 'd' + Date.now().toString(36), prenom: prenom.trim(), pas: pas || 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false }; ecrireDisciples([...lireDisciples(), n]); remplacer('accompagner/encadreur/' + n.id + '/accueil'); };
+  const sansCode = () => { const n = { ordre: 2, id: 'd' + Date.now().toString(36), prenom: prenom.trim(), pas: pas || 'pas-01-le-salut', versets: [], notes: '', rdv: '', accueil: false }; ecrireDisciples([...lireDisciples(), n]); remplacer('accompagner/encadreur/' + n.id + '/accueil'); };
   const retour = (e) => <button type="button" class="lien" style="margin:10px 4px 0" onClick={() => setEcran(e)}>← Retour</button>;
   if (d) return (
     <div class="page">
@@ -597,7 +597,7 @@ export function Pas({ id, role, imprimer, disciple, partie }) {
   const maj = (k, v) => { if (vierge || acc) return; const n = { ...c, [k]: v }; setC(n); ecrireCarnet(id, n); };
   const repondre = (qid, v) => maj('r', { ...c.r, [qid]: v });
   const ens = ENSEIGNEMENTS.find((e) => e.id === f.enseignement);
-  const suivant = pasSuivant(id);
+  const suivant = pasSuivant(id, acc ? d?.reste : lien?.pas === id ? lien?.reste : null);
   const questions = f.parties.flatMap((p) => p.elements.filter((e) => e.type === 'question'));
   // Une seule numérotation, de la première à la dernière question du thème (questions et « Vrai ou faux »).
   const numeros = new Map(); let nq = 0;
