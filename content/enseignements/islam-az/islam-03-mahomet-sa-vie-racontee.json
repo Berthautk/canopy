@@ -1,384 +1,300 @@
 {
  "id": "islam-03-mahomet-sa-vie-racontee",
- "titre": "Mahomet : sa vie racontée",
+ "titre": "Le marchand de La Mecque",
  "serie": "L'islam de A à Z",
  "theme": "Islam",
  "auteur": "Yeshaya",
- "resume": "La vie de Mahomet, de La Mecque à Médine, racontée avec les textes musulmans : la peur de la grotte, les guerres, les épouses, et le Prophète qui demande pardon.",
- "decision": "Je présente Jésus avec douceur et respect, sans mépriser personne.",
+ "resume": "Un orphelin, des caravanes, une grotte, une ville conquise. La vie de Mahomet racontée avec les livres des musulmans, sans moquerie, et une seule question à la fin.",
+ "decision": "Je parle de Mahomet sans moquerie, et de Jésus sans honte.",
  "image": "/assets/islam/mahomet-ange-grotte.webp",
  "verset_de_base": "Hébreux 4:15",
- "lecture_minutes": 20,
+ "lecture_minutes": 25,
  "objectifs": [
-  "Connaître la vie de Mahomet à partir des textes musulmans.",
+  "Connaître la vie de Mahomet d'après les textes musulmans.",
   "Voir ce qui change entre La Mecque et Médine.",
-  "Voir le test du vrai prophète que le Coran pose lui-même, et la mort de Mahomet.",
-  "Comprendre pourquoi Mahomet n'est pas un modèle sans péché.",
-  "Savoir présenter Jésus comme celui qui seul peut pardonner."
+  "Savoir quels arguments éviter.",
+  "Présenter Jésus comme un Sauveur, et pas seulement comme un modèle."
  ],
- "introduction": "Si tu veux comprendre l'islam, il faut regarder l'homme qui l'a fondé. Pour un musulman, Mahomet est le modèle parfait, le dernier prophète, celui dont on imite les gestes jusque dans les détails de la vie. Le Coran dit : « Vous avez dans le Messager d'Allah un excellent modèle. » Coran, sourate 33, verset 21. Alors regardons sa vie, comme on regarde un film, de sa naissance à sa mort. Nous ne dirons rien qui ne vienne de leurs propres livres. À chaque étape, nous nous poserons une question simple : est-ce vraiment là le modèle que Dieu a donné à toute l'humanité ?",
+ "introduction": "États-Unis, année 2001. Deux étudiants partagent une chambre pendant un voyage de leur université. L'un sort une Bible et se met à lire. Il s'appelle David. L'autre le regarde avec surprise. Il s'appelle Nabeel Qureshi. Il est musulman, il aime sa religion, et il aime ses parents.\n\nUne longue discussion commence. Elle va durer des années. Ils se disputent, ils rient, ils mangent ensemble. Ils deviennent comme des frères.\n\nUn jour, la question tombe sur Mahomet. Nabeel est sûr de lui. Depuis l'enfance, on lui a parlé d'un homme bon, sage, courageux. Mais son ami lui demande : as-tu lu toi-même les anciens textes ?\n\nAlors il les ouvre.\n\nNous allons les ouvrir aussi. Pas pour nous moquer. Pour un musulman, Mahomet est plus cher que son propre père. Le Coran dit : « vous avez dans le Messager d'Allah un excellent modèle » (Coran, sourate 33, verset 21). Nous allons raconter sa vie avec les livres des musulmans, sans rien ajouter. Et nous poserons, à la fin, une seule question.",
  "sections": [
   {
    "numero": "1",
-   "titre": "Avant la grotte.",
+   "titre": "L'orphelin des caravanes",
    "references": [
-    "Luc 2:52"
+    "Actes 17:26-27"
    ],
    "blocs": [
     {
-     "sous_titre": "Un orphelin de La Mecque."
+     "texte": "Vers l'an 570, un enfant naît à La Mecque. Son père est déjà mort. Sa mère meurt quand il est encore petit. Son grand-père le prend chez lui, puis son oncle, Abou Talib. Si tu as grandi sans tes parents, tu peux comprendre quelque chose de cet enfant."
     },
     {
-     "texte": "Selon la tradition musulmane, Mahomet naît vers l'an 570 à La Mecque, une ville d'Arabie. Il perd son père avant sa naissance et sa mère quand il est petit. Son grand-père, puis son oncle Abu Talib, l'élèvent. À cette époque, La Mecque est un centre de commerce et de religion. Autour de la Kaaba, le cube de pierre, les Arabes adorent des dizaines d'idoles. Selon Bukhari, il y en avait trois cent soixante. Bukhari, numéro 2478."
+     "texte": "La Mecque vit du commerce. Des caravanes de chameaux y passent. On y vient aussi pour prier, car il y a au centre un bâtiment de pierre en forme de cube, la Kaaba. Un hadith parle de trois cent soixante idoles tout autour (Bukhari, numéro 2478)."
     },
     {
-     "sous_titre": "Un marchand qui épouse sa patronne."
+     "texte": "Mahomet devient marchand. Il travaille pour une veuve riche, Khadija. Elle remarque son honnêteté, dit la tradition, et c'est elle qui propose le mariage. Il a environ vingt-cinq ans, elle environ quarante. Pendant à peu près vingt-cinq ans, elle sera sa seule épouse."
     },
     {
-     "texte": "Quand il grandit, Mahomet conduit des caravanes pour le compte d'une riche veuve, Khadija. Selon la tradition, elle a environ quarante ans et lui vingt-cinq quand ils se marient, vers l'an 595. Pendant vingt-cinq ans, il n'aura qu'une seule épouse : elle. Retiens bien cela, car nous verrons ce qui change après sa mort."
+     "texte": "Il faut le dire simplement : dans cette première partie, on voit un homme sérieux, fidèle à sa femme, fatigué des idoles de sa ville. La Bible dit que Dieu a mis chez tous les hommes ce besoin de le chercher :"
+    },
+    {
+     "verset": "Ac 17:26-27"
+    },
+    {
+     "texte": "Il cherchait. Que va-t-il trouver ?"
     }
    ],
    "image": "/assets/islam/mahomet-caravane.webp"
   },
   {
    "numero": "2",
-   "titre": "La grotte : la nuit de la peur.",
+   "titre": "« Couvrez-moi ! »",
    "references": [
-    "1 Jean 4:1",
-    "Galates 1:8",
-    "Marc 1:10-11"
+    "Galates 1:8"
    ],
    "blocs": [
     {
-     "sous_titre": "Ce que raconte Aïcha."
+     "texte": "Mahomet a pris l'habitude de se retirer dans une grotte, sur la montagne de Hira. Il a environ quarante ans. C'est Aïcha, sa future épouse, qui racontera la suite."
     },
     {
-     "texte": "Vers l'âge de quarante ans, Mahomet a l'habitude de se retirer dans une grotte de la montagne de Hira. Un jour, selon Aïcha, un ange apparaît et lui dit : « Lis ! » Il répond : « Je ne sais pas lire. » L'ange le serre très fort, trois fois, jusqu'à ce qu'il n'en puisse plus, et lui dit les premiers mots de la sourate 96. Bukhari, numéro 3."
+     "texte": "Un ange vient et lui dit : « Lis ! » Il répond : « Je ne sais pas lire. » L'ange le serre très fort, trois fois. Puis il lui dit les premiers mots : « Lis, au nom de ton Seigneur qui a créé » (Coran, sourate 96, verset 1)."
     },
     {
-     "sous_titre": "Sa première réaction : la terreur."
+     "texte": "Mahomet rentre chez lui, le cœur battant. Il dit à Khadija : « Couvrez-moi ! » Elle le rassure. Elle le conduit chez son cousin Waraqa, un vieil homme aveugle devenu chrétien. Et c'est ce chrétien qui lui dit : c'est l'ange que Dieu a envoyé à Moïse (Bukhari, numéro 3)."
     },
     {
-     "texte": "Écoute maintenant comment Mahomet a réagi. D'après le même récit, il retourne chez lui, le cœur battant, et dit à Khadija : « Couvrez-moi ! Couvrez-moi ! » Puis il lui raconte tout et ajoute : « Je crains pour moi-même. » Bukhari, numéro 3. Dans une autre version, ses muscles du cou tremblaient de terreur. Bukhari, numéro 6982. Il n'est pas sûr que ce soit un ange. Il a peur d'avoir été attaqué par un esprit."
+     "texte": "Peut-on dire : il a eu peur, donc cela ne venait pas de Dieu ? Non. Ce serait injuste. Dans la Bible aussi, des prophètes ont tremblé. Ésaïe a crié : « Malheur à moi! je suis perdu » (Ésaïe 6:5). La peur ne prouve rien, ni pour, ni contre."
     },
     {
-     "sous_titre": "C'est Khadija qui le rassure."
+     "texte": "La Bible nous donne une autre manière d'examiner. Paul écrit une phrase étonnante, bien avant la naissance de Mahomet :"
     },
     {
-     "texte": "Khadija l'emmène chez son cousin Waraqa, un vieil homme devenu chrétien, qui connaissait l'Évangile. Waraqa lui dit que c'est le même ange que celui qui est venu à Moïse. Et il ajoute : « Ton peuple te chassera. » Bukhari, numéro 3. Voilà un fait important. La première personne qui a confirmé la mission de Mahomet n'était pas un prêtre arabe, mais un chrétien. Et pourtant, Mahomet n'est devenu ni chrétien ni disciple de l'Évangile."
+     "verset": "Ga 1:8"
     },
     {
-     "sous_titre": "Le doute et le désespoir."
+     "texte": "Même un ange. La question n'est donc pas : as-tu vu un ange ? La question est : le message que l'on t'apporte est-il le même Évangile ? Dit-il que le Fils de Dieu est mort pour nos péchés, et qu'il est ressuscité ?"
     },
     {
-     "texte": "Après cela, il y a un long silence. Aucune révélation ne vient. Selon une version rapportée par Bukhari, Mahomet est alors si triste qu'il pense plusieurs fois à se jeter du haut des montagnes, et chaque fois l'ange lui apparaît pour le calmer. Bukhari, numéro 6982. Il faut dire honnêtement que cette dernière partie est rapportée comme une information que le narrateur a entendue, non comme une parole de Mahomet. Mais elle est dans le recueil que les musulmans estiment le plus sûr."
-    },
-    {
-     "sous_titre": "Compare avec Jésus."
-    },
-    {
-     "texte": "Lors de son baptême, Jésus entend la voix du Père, et il n'a aucune peur."
-    },
-    {
-     "verset": "Marc 1:10-11"
-    },
-    {
-     "texte": "Jésus ne s'est jamais demandé s'il était possédé. Il n'a jamais eu besoin d'une autre personne pour lui confirmer sa mission. Et la Bible demande d'examiner les messages avec soin."
-    },
-    {
-     "verset": "1 Jean 4:1"
-    },
-    {
-     "texte": "Paul va encore plus loin. Même si un ange vient du ciel avec un autre évangile, il ne faut pas le croire."
-    },
-    {
-     "verset": "Galates 1:8"
+     "texte": "Garde cela pour ta propre vie. Un rêve très fort, une voix, une vision, un frisson pendant la prière : rien de cela ne suffit. Pose toujours la même question : qu'est-ce que cela dit de Jésus ?"
     }
    ],
-   "image": "/assets/islam/mahomet-ange-grotte.webp"
+   "image": "/assets/islam/mahomet-grotte-nuit.webp"
   },
   {
    "numero": "3",
-   "titre": "Treize ans à La Mecque.",
+   "titre": "Treize années sans épée",
    "references": [
-    "Matthieu 5:44"
+    "Luc 9:54-56"
    ],
    "blocs": [
     {
-     "sous_titre": "Peu de gens le suivent."
+     "texte": "Mahomet commence à prêcher. Un seul Dieu. Plus d'idoles. Un jugement. Et les riches doivent s'occuper des pauvres."
     },
     {
-     "texte": "Mahomet commence à prêcher à La Mecque : il n'y a qu'un seul Dieu, il faut abandonner les idoles. Ses premiers disciples sont sa femme Khadija, son cousin Ali, son ami Abu Bakr. Mais les chefs de la ville ne veulent pas perdre leurs profits : le pèlerinage aux idoles faisait vivre le commerce. Ils s'opposent à lui. Ses fidèles sont persécutés, certains s'enfuient en Éthiopie."
+     "texte": "Peu de gens le suivent. Il y a Khadija, son cousin Ali, son ami Abou Bakr, et aussi des esclaves et des gens simples. Les grands de la ville se fâchent. Des croyants sont battus. Certains fuient en Éthiopie, où un roi chrétien les protège. Oui, un roi chrétien. Tu peux le rappeler à ton voisin : dans l'histoire de sa religion, les premiers réfugiés ont été accueillis par des chrétiens."
     },
     {
-     "sous_titre": "L'année de la tristesse."
+     "texte": "Vers l'an 619, Khadija meurt. Son oncle, qui le défendait, meurt aussi. Mahomet est seul. Pendant toutes ces années, il n'a pas d'armée. Il parle, et on se moque de lui."
     },
     {
-     "texte": "Vers l'an 619, Khadija meurt, et peu après son oncle Abu Talib, qui le protégeait. Mahomet est alors sans appui. Pendant ces treize ans, il n'a ni armée ni pouvoir. Il parle. Et les versets de cette époque sont plus doux. C'est la période de « Nulle contrainte en religion ». Mais le résultat est maigre : peu de convertis."
+     "texte": "En 622, des gens d'une autre ville l'invitent. Il part avec les siens. Cette ville s'appellera Médine. Ce départ est si important que les musulmans comptent leurs années à partir de lui."
     },
     {
-     "sous_titre": "La fuite."
+     "texte": "Arrête-toi un instant ici. Voici un homme rejeté dans sa ville. Jésus aussi l'a été. On a voulu le jeter du haut d'une montagne, à Nazareth. Que fait un homme rejeté, le jour où il reçoit enfin la force ?"
     },
     {
-     "texte": "En 622, des habitants de la ville de Yathrib, qui deviendra Médine, l'invitent chez eux. Les musulmans partent en secret. C'est l'Hégire, la fuite, et c'est l'an un du calendrier musulman. Mahomet comprend qu'il a besoin d'une ville à lui."
+     "verset": "Lc 9:54-56"
+    },
+    {
+     "texte": "Des disciples de Jésus voulaient faire descendre le feu sur un village qui les avait mal reçus. Jésus les a repris, et ils sont allés dans un autre village."
     }
    ],
    "image": "/assets/islam/mahomet-predication-ville.webp"
   },
   {
    "numero": "4",
-   "titre": "Médine : le prophète devient chef de guerre.",
+   "titre": "Le chef de Médine",
    "references": [
-    "Jean 18:36",
-    "Matthieu 26:52"
+    "1 Pierre 2:21-23"
    ],
    "blocs": [
     {
-     "sous_titre": "Un prédicateur qui devient chef."
+     "texte": "À Médine, tout change. Mahomet est maintenant prédicateur, juge et chef d'armée. Les paroles qu'il annonce parlent de lois, de mariage, de combat et de butin."
     },
     {
-     "texte": "À Médine, tout change. Mahomet n'est plus seulement un prédicateur. Il devient chef de la ville, juge et chef d'armée. Les versets de cette période ne sont plus les mêmes : ils parlent de loi, de combat, de butin, d'impôt. Le Coran ordonne : « Lutte contre les mécréants et les hypocrites, et sois rude avec eux. » Coran, sourate 9, verset 73."
+     "texte": "En 624, il gagne la bataille de Badr. En 625, il est blessé et battu à Uhud. En 627, ses ennemis entourent Médine, puis ils repartent."
     },
     {
-     "sous_titre": "Les batailles et le butin."
+     "texte": "Alors vient l'épisode le plus dur. Une tribu juive de la ville, les Banu Qurayza, est accusée d'avoir trahi. Le Coran en parle : « un groupe d'entre eux vous tuiez, et un groupe vous faisiez prisonniers » (Coran, sourate 33, verset 26). La tradition musulmane raconte que les hommes ont été mis à mort, et que les femmes et les enfants sont devenus captifs. Des musulmans répondent : c'était la loi de la guerre, et c'était une trahison. Quelques historiens discutent les détails."
     },
     {
-     "texte": "En 624, c'est la bataille de Badr. Mahomet y est vainqueur. Le Coran règle le partage du butin : un cinquième appartient à Allah et à son messager. Coran, sourate 8, verset 41. En 625, les musulmans perdent à Uhud. En 627, la ville est assiégée, c'est la bataille de la Tranchée. Après cette bataille, selon la tradition, Mahomet s'en prend à une tribu juive de Médine, les Banu Qurayza. Le Coran en parle : « Un groupe d'entre eux, vous tuiez ; et un groupe, vous faisiez prisonniers. » Coran, sourate 33, verset 26. La tradition dit que les hommes ont été tués, et les femmes et les enfants pris comme captifs. Ce n'est pas un détail : c'est un fait que les musulmans enseignent eux-mêmes."
+     "texte": "Ton voisin te dira peut-être : et Josué ? Et David ? C'est une bonne question. Ne la fuis pas. Oui, il y a des guerres terribles dans l'Ancien Testament. Mais nous ne disons pas que David est le modèle parfait de tous les hommes. Dieu lui a même refusé de construire le temple, parce qu'il avait versé beaucoup de sang."
     },
     {
-     "sous_titre": "Un modèle qui frappe."
+     "texte": "Notre modèle est un autre. Quand on l'a trahi, il a lavé les pieds de celui qui le trahissait. Quand on l'a cloué, il a dit : « Père, pardonne-leur, car ils ne savent ce qu'ils font » (Luc 23:34)."
     },
     {
-     "texte": "Le Coran avait dit que ce serait un modèle. Mais quel modèle ? Le Christ a dit à Pierre de remettre son épée à sa place."
+     "verset": "1 P 2:21-23"
     },
     {
-     "verset": "Matthieu 26:52"
-    },
-    {
-     "texte": "Et il a dit à Pilate :"
-    },
-    {
-     "verset": "Jean 18:36"
-    },
-    {
-     "texte": "Pose-toi la question : si ton Dieu est un Dieu de paix, son messager peut-il commander des armées ?"
+     "texte": "Regarde donc les deux hommes, chacun devant ses ennemis. Prends ton temps."
     }
    ],
-   "image": "/assets/islam/mahomet-bataille.webp"
+   "image": "/assets/islam/mosquee-medine.webp"
   },
   {
    "numero": "5",
-   "titre": "Les épouses.",
+   "titre": "Dans la maison",
    "references": [
-    "Matthieu 19:4-6",
     "Éphésiens 5:25"
    ],
    "blocs": [
     {
-     "sous_titre": "De une à plus de dix."
+     "texte": "Après la mort de Khadija, Mahomet se marie plusieurs fois. La tradition compte une dizaine d'épouses, ou un peu plus. Certaines étaient des veuves de guerre, et les musulmans rappellent qu'il les a protégées."
     },
     {
-     "texte": "Après la mort de Khadija, tout change dans la vie familiale de Mahomet. Selon la tradition, il épouse plus de dix femmes. Parmi elles, Aïcha, qu'il épouse alors qu'elle a six ans et avec qui il vit quand elle a neuf ans. Bukhari, numéro 5133. Il y a aussi Zaynab, qui était l'épouse de son fils adoptif Zayd. Quand Zayd divorce, Mahomet l'épouse. Le Coran donne alors un verset : « Quand Zayd eut cessé toute relation avec elle, Nous te la fîmes épouser. » Coran, sourate 33, verset 37."
+     "texte": "Le Coran permet aux hommes jusqu'à quatre femmes (Coran, sourate 4, verset 3). Mais il donne à Mahomet une permission plus large : « c'est là un privilège pour toi, à l'exclusion des autres croyants » (Coran, sourate 33, verset 50)."
     },
     {
-     "sous_titre": "Un privilège pour lui seul."
+     "texte": "Il y a aussi Zaynab. Elle était la femme de Zayd, son fils adoptif. Zayd la quitte. Et une parole arrive : « Nous te la fîmes épouser » (Coran, sourate 33, verset 37). Le Coran donne la raison : montrer que l'on peut épouser l'ancienne femme d'un fils adoptif."
     },
     {
-     "texte": "Le Coran dit aux croyants de se limiter à quatre épouses. Coran, sourate 4, verset 3. Mais pour Mahomet, Allah fait une exception : « Ô Prophète, Nous t'avons rendu licites tes épouses… » avec une permission qui ne vaut que pour lui. Coran, sourate 33, verset 50. Un modèle qui reçoit des permissions que les autres n'ont pas, est-ce encore un modèle ?"
+     "texte": "Et il y a Aïcha. Selon Bukhari, elle avait six ans au mariage, et neuf ans quand la vie commune a commencé (Bukhari, numéro 5133). Aujourd'hui, des musulmans contestent cet âge. D'autres répondent que les coutumes étaient différentes. Mais ce récit est dans le recueil le plus respecté, et on s'en est servi pour marier des petites filles."
     },
     {
-     "sous_titre": "Le modèle de Jésus."
+     "texte": "Nous devons donc le dire clairement, à tout le monde, aux chrétiens aussi : une enfant n'est pas une épouse. Si l'on prépare le mariage d'une petite fille près de chez toi, ne te tais pas. Parle à un responsable, à une association, aux autorités."
     },
     {
-     "texte": "Jésus n'a jamais été marié, et il a enseigné ce que doit être l'amour d'un mari."
+     "texte": "Que dit l'Évangile aux maris ? Il ne parle pas de privilège. Il parle de donner sa vie."
     },
     {
-     "verset": "Éphésiens 5:25"
+     "verset": "Ép 5:25"
+    },
+    {
+     "texte": "Voilà la mesure : Christ. Il n'a rien pris pour lui. Et toi, dans ta maison, de quoi te sers-tu en disant que Dieu te l'a permis ?"
     }
    ],
-   "image": "/assets/islam/mahomet-mariage-khadija.webp"
+   "image": "/assets/islam/trois-femmes.webp"
   },
   {
    "numero": "6",
-   "titre": "La victoire et la mort.",
+   "titre": "Le retour à La Mecque",
    "references": [
-    "Apocalypse 1:18",
-    "Jean 10:17-18"
+    "Apocalypse 1:17-18"
    ],
    "blocs": [
     {
-     "sous_titre": "La Mecque conquise."
+     "texte": "En 630, Mahomet revient à La Mecque avec dix mille hommes. La ville s'ouvre presque sans combat. Il pardonne à la plupart de ses anciens ennemis. Il faut le reconnaître."
     },
     {
-     "texte": "En 630, Mahomet entre à La Mecque avec dix mille hommes. Selon Bukhari, il frappe les trois cent soixante idoles autour de la Kaaba avec un bâton, en disant : « La vérité est venue, et le mensonge a disparu. » Bukhari, numéro 2478. En 632, il fait son dernier pèlerinage. Quelques mois plus tard, il tombe malade et meurt à Médine. Il avait environ soixante-trois ans. Sa tombe est dans la mosquée de Médine."
+     "texte": "Il entre près de la Kaaba. Il frappe les idoles avec un bâton et dit : « La vérité est venue, et le mensonge a disparu » (Bukhari, numéro 2478)."
     },
     {
-     "sous_titre": "Il est mort, et le Coran l'avait dit."
+     "texte": "Deux ans plus tard, il tombe malade. Il meurt à Médine, en 632, dans la chambre d'Aïcha. Il a environ soixante-trois ans. Ses amis n'arrivent pas à y croire. Alors Abou Bakr leur récite cette parole : « Mohammad n'est qu'un Messager - des Messagers avant lui sont passés » (Coran, sourate 3, verset 144)."
     },
     {
-     "texte": "Quand il est mort, certains de ses compagnons n'arrivaient pas à y croire. Le Coran avait annoncé : « Mohammad n'est qu'un messager. Des messagers avant lui sont passés. S'il mourait ou s'il était tué, retourneriez-vous sur vos talons ? » Coran, sourate 3, verset 144. Sa tombe est toujours là. Jésus, lui, est sorti du tombeau."
+     "texte": "Des millions de musulmans visitent Médine. Ils savent qu'il est enterré là. Personne ne dit le contraire."
     },
     {
-     "verset": "Apocalypse 1:18"
+     "texte": "Il y a, à Jérusalem, une autre histoire de tombeau. Des femmes y sont allées avec des parfums. Elles ont trouvé la pierre roulée. Et beaucoup plus tard, Jean, vieux et prisonnier, a entendu une voix lui dire :"
     },
     {
-     "texte": "Mais la manière dont Mahomet est mort pose un problème bien plus grave. Il faut s'y arrêter."
+     "verset": "Ap 1:17-18"
+    },
+    {
+     "texte": "Mahomet n'a jamais dit qu'il vaincrait la mort. Jésus l'a annoncé, puis il l'a fait. Toute notre foi tient là. Si le tombeau de Jésus est plein, oublie tout ce que nous disons."
     }
    ],
-   "image": "/assets/islam/mahomet-kaaba-idoles-brisees.webp"
+   "image": "/assets/islam/kaaba-foule.webp"
   },
   {
    "numero": "7",
-   "titre": "Le test que le Coran pose lui-même.",
+   "titre": "La question du poison",
    "references": [
-    "Deutéronome 18:20-22",
-    "Matthieu 7:15-20",
-    "Jean 10:37-38",
-    "Jean 10:17-18"
+    "1 Jean 4:1-3"
    ],
    "blocs": [
     {
-     "sous_titre": "Une promesse de protection."
+     "texte": "Il y a dans les livres musulmans un sujet délicat. Des chrétiens s'en servent souvent, et souvent mal. Voici ce que disent les textes, et ce qu'ils ne disent pas."
     },
     {
-     "texte": "Le Coran contient deux versets très importants. Le premier est adressé à Mahomet : « Transmets ce qui t'a été révélé. Et Allah te protégera des gens. » Coran, sourate 5, verset 67. Allah promet donc de protéger son messager contre les hommes qui voudraient le tuer."
+     "texte": "Le Coran dit que si Mahomet avait inventé des paroles, Dieu l'aurait puni : « ensuite, Nous lui aurions tranché l'aorte » (Coran, sourate 69, verset 46). L'aorte est la grosse artère qui part du cœur."
     },
     {
-     "sous_titre": "Un test mortel."
+     "texte": "Or, à Khaybar, une femme juive lui a donné de la viande empoisonnée. Elle a expliqué : « Si tu étais un prophète, cela ne te nuirait pas » (Abu Dawud, numéro 4512). Quelques années plus tard, très malade, Mahomet a dit à Aïcha : « j'ai l'impression que mon aorte est coupée par ce poison » (Bukhari, numéro 4428)."
     },
     {
-     "texte": "Le second verset est encore plus fort. Il dit ce qui arriverait si Mahomet s'était permis d'inventer des paroles et de les attribuer à Allah : « S'il avait forgé quelques paroles contre Nous, Nous l'aurions saisi de la main droite, puis Nous lui aurions tranché l'aorte. » Coran, sourate 69, versets 44 à 46. Remarque le mot : l'aorte, la grosse artère du cœur. Allah dit qu'il couperait l'aorte du faux prophète. Les musulmans utilisent ce verset comme preuve : Mahomet a vécu vingt-trois ans de mission sans que son aorte soit coupée, donc il n'est pas un menteur."
+     "texte": "Certains chrétiens disent alors : voilà la preuve, il a échoué à son propre test. Est-ce une preuve ? Soyons exacts. En arabe, le Coran et le hadith n'emploient pas le même mot, même si on traduit les deux par « aorte ». Mahomet décrit une douleur. Et les musulmans répondent qu'il est mort plusieurs années après, sa mission finie, comme un martyr."
     },
     {
-     "sous_titre": "Ce qui s'est passé à Khaybar."
+     "texte": "Ce rapprochement peut donc faire réfléchir. Il ne prouve pas tout. Et si tu le lances au visage d'un musulman, il entendra seulement que tu te réjouis de la mort d'un homme qu'il aime."
     },
     {
-     "texte": "Regardons maintenant ce que racontent les hadiths. En 628 ou 629, Mahomet conquiert l'oasis juive de Khaybar. Une femme juive lui offre alors un mouton rôti qu'elle a empoisonné. Bukhari, numéro 2617. Abu Dawud rapporte la suite : Mahomet mange, puis dit à ses compagnons de retirer leurs mains, car la viande lui a annoncé qu'elle était empoisonnée. Un des compagnons, Bishr, meurt. Mahomet fait venir la femme et lui demande pourquoi elle a fait cela. Voici sa réponse : « Si tu es un prophète, cela ne te nuira pas. Mais si tu es un roi, je délivrerai les gens de toi. » Abu Dawud, numéro 4512. Cette femme a donc posé le test : un vrai prophète ne peut pas être empoisonné. Un autre hadith ajoute qu'Anas voyait encore l'effet du poison sur le palais de Mahomet. Bukhari, numéro 2617 et Muslim, numéro 2190."
+     "texte": "Il y a un chemin plus sûr. La Bible donne d'autres moyens d'examiner un prophète. Est-ce que ce qu'il annonce arrive ? Quels sont ses fruits ? Et surtout, que dit-il de Jésus ?"
     },
     {
-     "sous_titre": "Ses derniers jours."
+     "verset": "1 Jn 4:1-3"
     },
     {
-     "texte": "Quelques années plus tard, dans la maladie qui l'emportera, Mahomet dit à Aïcha : « Ô Aïcha, je ressens encore la douleur de la nourriture que j'ai mangée à Khaybar. En ce moment, je sens que mon aorte est coupée à cause de ce poison. » Bukhari, numéro 4428. Relis ces mots. Le Prophète sent son aorte coupée, à cause du poison. C'est exactement le mot du verset 69:46."
-    },
-    {
-     "sous_titre": "La question qui s'impose."
-    },
-    {
-     "texte": "Posons donc la question avec calme. Selon le Coran, Allah devait protéger Mahomet contre les hommes. Selon le Coran, Allah couperait l'aorte d'un faux prophète. Selon les hadiths, des hommes l'ont empoisonné, et il est mort en disant que son aorte était coupée par ce poison. Que doit conclure un musulman ? Soit ce test compte, et alors Mahomet l'a échoué selon ses propres critères. Soit ce test ne compte pas, et alors le verset 69:44-46 ne prouve plus rien et on ne peut plus l'utiliser comme preuve de sa véracité. On ne peut pas garder le test quand il arrange et le retirer quand il gêne."
-    },
-    {
-     "texte": "Les musulmans répondent souvent : Mahomet est mort en martyr, et Allah l'a protégé jusqu'à la fin de sa mission. Mais le verset 5:67 ne dit pas « Allah te protégera jusqu'à la fin de ta mission ». Il dit : « Allah te protégera des gens », et c'est bien un homme qui l'a empoisonné. Et un test qui ne marche que lorsqu'il donne raison à celui qui est testé n'est plus un test. La réponse ne tient pas."
-    },
-    {
-     "sous_titre": "Comment Jésus est mort, lui."
-    },
-    {
-     "texte": "Jésus, lui aussi, est mort de la main des hommes. Mais il y a une différence immense : il l'avait annoncé, et il a dit que personne ne lui prenait la vie."
-    },
-    {
-     "verset": "Jean 10:17-18"
-    },
-    {
-     "texte": "Sa mort n'a pas été un échec de la protection de Dieu, mais le plan de Dieu. Il avait prédit qu'il serait tué et qu'il ressusciterait le troisième jour. Et la tombe vide a confirmé sa parole. Mahomet, lui, est mort sans l'avoir prévu, et sa tombe est restée fermée."
-    },
-    {
-     "sous_titre": "Les vrais signes d'un prophète."
-    },
-    {
-     "texte": "La Bible donne des critères clairs pour reconnaître un faux prophète. L'un d'eux : ce qu'il annonce arrive-t-il ?"
-    },
-    {
-     "verset": "Deutéronome 18:20-22"
-    },
-    {
-     "texte": "Un autre : regarde ses fruits."
-    },
-    {
-     "verset": "Matthieu 7:15-20"
-    },
-    {
-     "texte": "Et Jésus donne un troisième test : ses œuvres."
-    },
-    {
-     "verset": "Jean 10:37-38"
-    },
-    {
-     "texte": "Compare maintenant. Quand les gens de La Mecque ont demandé à Mahomet un signe, un prodige, il a répondu : « Les prodiges sont auprès d'Allah. Moi, je ne suis qu'un avertisseur bien clair. » Coran, sourate 29, verset 50. Même réponse ailleurs : « Tu n'es qu'un avertisseur. » Coran, sourate 13, verset 7. Et quand on lui a demandé de faire jaillir une source ou de monter au ciel, il a dit : « Ne suis-je qu'un être humain, messager ? » Coran, sourate 17, versets 90 à 93."
-    },
-    {
-     "texte": "Or, le même Coran dit de Jésus qu'il a donné des signes : il a guéri l'aveugle-né et le lépreux, et il a ressuscité les morts. Coran, sourate 3, verset 49. Voilà un fait que les musulmans eux-mêmes ne peuvent pas contester : leur livre reconnaît à Jésus ce qu'il refuse à Mahomet. Alors à qui un homme honnête doit-il confier son salut ?"
+     "texte": "Voilà le cœur. Le Coran dit de Jésus : « ils ne l'ont ni tué ni crucifié » (Coran, sourate 4, verset 157). Or Jésus avait annoncé sa mort et sa résurrection. C'est sur ce point que les deux messages se séparent, et nulle part ailleurs autant que là."
     }
    ],
-   "image": "/assets/islam/mahomet-priere-grotte.webp"
+   "image": "/assets/islam/lanterne-chapelet.webp"
   },
   {
    "numero": "8",
-   "titre": "Un modèle qui demande pardon.",
+   "titre": "« Implore le pardon »",
    "references": [
-    "1 Pierre 2:22",
-    "Hébreux 4:15",
-    "Jean 8:46"
+    "Hébreux 4:15"
    ],
    "blocs": [
     {
-     "sous_titre": "Ce que le Coran dit de son péché."
+     "texte": "Voici maintenant un texte que tout musulman peut lire. Dieu y parle à Mahomet : « implore le pardon pour ton péché » (Coran, sourate 47, verset 19). Ailleurs, il est question que Dieu lui pardonne ses « péchés , passés et futurs » (Coran, sourate 48, verset 2)."
     },
     {
-     "texte": "Le Coran dit à Mahomet : « Implore le pardon pour ton péché. » Coran, sourate 47, verset 19. Et ailleurs : « Afin qu'Allah te pardonne tes péchés, passés et futurs. » Coran, sourate 48, verset 2. Le Prophète des musulmans avait donc des péchés, et le Coran le lui dit. Et nous avons vu dans l'introduction qu'il ne savait pas s'il serait sauvé. Bukhari, numéro 5673."
+     "texte": "Beaucoup de savants musulmans expliquent que les prophètes ne font pas de grands péchés. Il s'agirait de petites fautes, ou d'une leçon d'humilité. Écoute cette réponse. Mais remarque ceci : Mahomet lui-même disait qu'il demandait pardon à Dieu plus de soixante-dix fois par jour (Bukhari, numéro 6307). Ce n'est pas une honte. Tout homme doit le faire. Moi aussi, et toi aussi."
     },
     {
-     "sous_titre": "Ce que la Bible dit de Jésus."
+     "texte": "Et Jésus ? Le Coran raconte que l'ange a promis à Marie « un fils pur » (Coran, sourate 19, verset 19). Il ne raconte aucun péché de lui. Et dans l'Évangile, Jésus pose devant ses ennemis une question que je n'oserais jamais poser devant les miens : « Qui de vous me convaincra de péché ? » (Jean 8:46)."
     },
     {
-     "texte": "Jésus a posé cette question à ses ennemis : « Qui de vous me convaincra de péché ? »"
+     "texte": "Il apprend aux autres à demander pardon. Lui ne le demande jamais pour lui-même. Au contraire, il dit à un homme paralysé : « Mon enfant, tes péchés sont pardonnés » (Marc 2:5)."
     },
     {
-     "verset": "Jean 8:46"
+     "verset": "Hé 4:15"
     },
     {
-     "texte": "Personne n'a répondu. Les apôtres, qui ont vécu avec lui trois ans, disent la même chose."
-    },
-    {
-     "verset": "1 Pierre 2:22"
-    },
-    {
-     "verset": "Hébreux 4:15"
-    },
-    {
-     "sous_titre": "L'un a besoin de pardon, l'autre le donne."
-    },
-    {
-     "texte": "Voilà la plus grande différence. L'un est mort en ayant besoin du pardon. L'autre n'a jamais péché, a donné sa vie pour pardonner les péchés des autres, et il est vivant. Un chrétien n'a donc pas besoin d'imiter un homme dans ses moindres gestes pour aller au ciel. Il lui suffit de croire en Jésus, qui a déjà tout accompli pour lui."
+     "texte": "Il connaît ma faiblesse, et il n'a pas ma faute. C'est exactement celui qu'il me fallait. Un malade a besoin d'un médecin, pas d'un autre malade, même très respecté."
     }
    ],
-   "image": "/assets/islam/mahomet-regard-soleil.webp"
+   "image": "/assets/priere/priere-avec-larmes.webp"
   },
   {
    "numero": "9",
-   "titre": "Ce que tu peux retenir et faire.",
+   "titre": "La seule question",
    "references": [
-    "Romains 10:1",
-    "1 Pierre 3:15"
+    "1 Pierre 3:15-16"
    ],
    "blocs": [
     {
-     "sous_titre": "Six idées à garder."
+     "texte": "Revenons à Nabeel. Après des années de recherche, il ne pouvait plus fermer les yeux. Mais il savait le prix à payer : briser le cœur de son père et de sa mère. Il a raconté qu'il avait beaucoup pleuré avant de donner sa vie à Jésus. Il est mort d'un cancer en 2017, à trente-quatre ans, en aimant toujours sa famille."
     },
     {
-     "texte": "Un : Mahomet a eu peur à la grotte, et c'est un chrétien qui l'a rassuré. Deux : à La Mecque, faible, il parlait doucement. À Médine, fort, il a combattu. Trois : il a reçu des permissions que les autres n'ont pas. Quatre : le Coran donne un test, l'aorte coupée, et Mahomet est mort en disant que son aorte était coupée par le poison. Cinq : il n'a donné aucun signe, alors que le Coran dit que Jésus en a donné. Six : le Coran lui demande de prier pour obtenir le pardon de ses péchés."
+     "texte": "Qu'a fait David, son ami ? Il est resté. Il n'a pas eu peur des questions, et il ne s'est pas lassé après la première dispute. Voilà ce que beaucoup de musulmans attendent : un ami qui ne part pas."
     },
     {
-     "sous_titre": "Pas de moquerie."
+     "texte": "Alors, quand on te parlera de Mahomet, ne te moque jamais. Reconnais ce qui est juste. Ne cache pas ce que disent les textes, mais ne commence pas par là. Si tu dois poser une seule question, pose celle-ci : veux-tu lire avec moi un Évangile, un chapitre par semaine, et me dire ce que tu penses de Jésus ?"
     },
     {
-     "texte": "Quand tu parles avec un musulman, ne te moque jamais de Mahomet. Il est profondément respecté. Pose plutôt des questions : « Le Coran dit qu'Allah couperait l'aorte d'un faux prophète. Que penses-tu de ce que Mahomet a dit à Aïcha avant de mourir ? » Laisse-le réfléchir. Et amène-le à Jésus, celui qui n'a pas besoin de pardon, mais qui peut pardonner."
+     "verset": "1 P 3:15-16"
     },
     {
-     "verset": "Romains 10:1"
+     "texte": "Car nous n'essayons pas de remplacer un héros par un autre. Nous annonçons un Sauveur. Un modèle me montre jusqu'où je devrais sauter. Un Sauveur descend me chercher au fond du trou."
+    },
+    {
+     "texte": "Quand tu fermeras cette leçon, ne garde pas seulement ce que tu sais sur Mahomet. Demande-toi ce que tu dis de Jésus. Et demande-toi pour qui tu pourrais être, pendant des années s'il le faut, l'ami qui reste."
     }
    ],
-   "image": "/assets/islam/mahomet-predication-montagne.webp"
+   "image": "/assets/photos/plus-lecture-banc.webp"
   }
  ],
  "sujets": [
@@ -397,100 +313,77 @@
  ],
  "questions": [
   {
-   "question": "Que dit Bukhari 3 sur la première réaction de Mahomet à la grotte ?",
+   "question": "Mahomet a tremblé dans la grotte. Que peut-on en conclure ?",
    "choix": [
-    "Il est rempli de joie et de certitude",
-    "Il rentre en tremblant et dit : « Couvrez-moi ! »",
-    "Il court prêcher dans la ville"
+    "C'est la preuve que c'était faux",
+    "La peur ne prouve rien : il faut examiner le message",
+    "C'est la preuve que c'était vrai"
    ],
    "reponse": 1,
-   "explication": "Il avait peur et disait craindre pour lui-même.",
+   "explication": "Des prophètes de la Bible ont tremblé aussi. Paul demande de regarder l'Évangile annoncé (Galates 1:8).",
    "section": "2"
   },
   {
-   "question": "Qui a rassuré Mahomet après la grotte ?",
+   "question": "Qui a protégé les premiers réfugiés musulmans ?",
    "choix": [
-    "Un prêtre arabe",
-    "Khadija et son cousin Waraqa, un chrétien",
-    "Un ange envoyé à la Kaaba"
+    "Un roi chrétien d'Éthiopie",
+    "Un empereur de Rome",
+    "Personne"
    ],
-   "reponse": 1,
-   "explication": "Khadija l'a rassuré et l'a emmené chez Waraqa, un vieil homme devenu chrétien.",
-   "section": "2"
-  },
-  {
-   "question": "Que s'est-il passé en 622 ?",
-   "choix": [
-    "La mort de Mahomet",
-    "L'Hégire : la fuite vers Médine",
-    "La conquête de Jérusalem"
-   ],
-   "reponse": 1,
-   "explication": "C'est l'an un du calendrier musulman.",
+   "reponse": 0,
+   "explication": "C'est la tradition musulmane elle-même qui le raconte.",
    "section": "3"
   },
   {
-   "question": "Quel changement voit-on à Médine ?",
+   "question": "Qu'est-ce qui change à Médine ?",
    "choix": [
-    "Mahomet devient chef, juge et chef de guerre",
-    "Mahomet cesse de prêcher",
-    "Mahomet quitte l'Arabie"
+    "Mahomet arrête de prêcher",
+    "Mahomet part en Égypte",
+    "Mahomet devient aussi juge et chef d'armée"
    ],
-   "reponse": 0,
-   "explication": "Les versets deviennent des versets de loi, de combat et de butin.",
+   "reponse": 2,
+   "explication": "Les paroles parlent alors de lois, de combat et de butin.",
    "section": "4"
   },
   {
-   "question": "Que dit le Coran 47:19 à Mahomet ?",
+   "question": "On prépare le mariage d'une petite fille. Que dois-je faire ?",
    "choix": [
-    "Implore le pardon pour ton péché",
-    "Tu n'as jamais péché",
-    "Tu es le sauveur du monde"
-   ],
-   "reponse": 0,
-   "explication": "Le Prophète avait lui-même besoin de pardon.",
-   "section": "8"
-  },
-  {
-   "question": "Que dit la Bible de Jésus (1 Pierre 2:22) ?",
-   "choix": [
-    "Il a commis peu de péchés",
-    "Il n'a point commis de péché",
-    "Il a demandé pardon pour ses péchés"
+    "Me taire, c'est la coutume",
+    "En parler à un responsable, à une association, aux autorités",
+    "Attendre l'année prochaine"
    ],
    "reponse": 1,
-   "explication": "Jésus n'a commis aucun péché.",
-   "section": "8"
+   "explication": "Une enfant n'est pas une épouse, chez personne.",
+   "section": "5"
   },
   {
-   "question": "Que dit le Coran 69:44-46 d'un faux prophète ?",
+   "question": "Le récit du poison prouve-t-il que Mahomet était un faux prophète ?",
    "choix": [
-    "Allah lui couperait l'aorte",
-    "Allah le ferait roi",
-    "Allah le laisserait en paix"
+    "Il peut faire réfléchir, mais il ne prouve pas tout",
+    "Oui, et il faut le crier partout",
+    "Non, ce récit n'existe pas"
    ],
    "reponse": 0,
-   "explication": "Selon le verset, Allah couperait l'aorte de celui qui invente des paroles. Mahomet a dit sentir son aorte coupée par le poison de Khaybar (Bukhari 4428).",
+   "explication": "En arabe, les deux textes n'emploient pas le même mot. Un chrétien n'a pas besoin d'exagérer.",
    "section": "7"
   },
   {
-   "question": "Quelle différence y a-t-il entre la mort de Jésus et celle de Mahomet ?",
+   "question": "Que dit Jésus que personne d'autre n'ose dire ?",
    "choix": [
-    "Aucune",
-    "Jésus l'avait annoncée et il est ressuscité ; la tombe de Mahomet est restée fermée",
-    "Mahomet est ressuscité"
+    "« Pardonne-moi, Père »",
+    "« Je ne sais pas ce que l'on fera de moi »",
+    "« Qui de vous me convaincra de péché ? »"
    ],
-   "reponse": 1,
-   "explication": "Jean 10:17-18 : Jésus donne sa vie de lui-même, et il la reprend.",
-   "section": "7"
+   "reponse": 2,
+   "explication": "Jean 8:46. Il n'a pas demandé pardon : il l'a donné.",
+   "section": "8"
   }
  ],
  "devoir": [
-  "Lis Bukhari 3 dans la rubrique Islam, puis Marc 1:10-11. Note la différence entre les deux récits.",
-  "Lis Coran 69:44-46 et Bukhari 4428 ensemble. Que remarques-tu ?",
-  "Lis Coran 47:19 et 48:2, puis Hébreux 4:15 et 1 Pierre 2:22.",
-  "Prie pour un musulman que tu connais, pour qu'il rencontre Jésus.",
-  "Prépare une question douce que tu peux poser à un musulman sur Mahomet, sans te moquer."
+  "Lis Bukhari 3 dans la rubrique Islam, puis Galates 1:6-12.",
+  "Lis Luc 23:33-43, et regarde comment Jésus parle à ses ennemis.",
+  "Propose à une personne de lire un Évangile avec toi, un chapitre par semaine.",
+  "Prie pour les jeunes qui cherchent la vérité et qui ont peur de blesser leurs parents."
  ],
  "prieres_liees": [],
  "source": "Enseignement rédigé pour Yeshaya à partir des textes musulmans (Coran, hadiths, biographie de Mahomet), citations vérifiées, à relire par un pasteur.",

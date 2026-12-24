@@ -1025,23 +1025,23 @@
      "description": "D'où vient l'islam, qui est Mahomet, quels sont ses deux livres.",
      "plan": [
       {
-       "titre": "Introduction : qui sont les musulmans, et pourquoi cette série ?",
+       "titre": "Deux plateaux et une croix",
        "id": "islam-01-introduction"
       },
       {
-       "titre": "Comment l'islam s'est répandu : l'épée, les avantages, la naissance",
+       "titre": "Remets ton épée à sa place",
        "id": "islam-02-comment-islam-s-est-repandu"
       },
       {
-       "titre": "Mahomet : sa vie racontée",
+       "titre": "Le marchand de La Mecque",
        "id": "islam-03-mahomet-sa-vie-racontee"
       },
       {
-       "titre": "Le Coran : d'où vient-il, comment a-t-il été rassemblé ?",
+       "titre": "Les parchemins sous le toit",
        "id": "islam-04-le-coran-d-ou-vient-il"
       },
       {
-       "titre": "Les hadiths : pourquoi tout revient à Mahomet",
+       "titre": "Je sais que tu n'es qu'une pierre",
        "id": "islam-05-les-hadiths"
       }
      ],
@@ -1101,7 +1101,7 @@
        "id": null
       },
       {
-       "titre": "Suivre et affermir un ancien musulman",
+       "titre": "Saul, mon frère",
        "id": "islam-15-accompagner-un-ancien-musulman"
       }
      ],
