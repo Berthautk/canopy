@@ -489,6 +489,7 @@ function VraiFauxBerger({ it, n, v, qui, relie }) {
       <span class="acn-q__n">{n}</span>
       <div class="acn-q__corps">
         <p class="acn-q__texte">{it.texte}</p>
+        {relie && v !== undefined && <p class="acn-vf__qui">Réponse de {qui} :</p>}
         <div class="acn-vf" aria-label={relie ? 'Réponse de ' + qui : 'Vrai ou faux'}>
           <span class={v === true ? 'on' : ''}><i />Vrai</span><span class={v === false ? 'on' : ''}><i />Faux</span>
           {relie && v === undefined && <small>{qui} n'a pas encore répondu</small>}

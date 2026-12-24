@@ -446,3 +446,4 @@ body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92
 .rep-revoir { color: var(--acn-doux); }
 .rep-section { border-top: 1px solid var(--acn-bord); margin-top: 12px; padding: 10px 0 2px; }
 .rep-section summary { font-weight: 700; cursor: pointer; }
+.acn-vf__qui { margin: 8px 0 0; font-size: .92rem; font-weight: 700; color: var(--acn-texte); }
