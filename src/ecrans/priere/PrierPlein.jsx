@@ -114,7 +114,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   const dureeDe = (k) => sujets[k]?.duree ?? rythme;   // la nuit de prière donne un temps propre à chaque sujet
   const dRythme = (k) => (rythme ? dureeDe(k) : 0);
   const vid = id + '-plein';
-  const lireSujet = () => lireAVoixHaute(vid, [{ texte: `${s.titre ? s.titre + '. ' : ''}${s.texte}` }]);
+  const lireSujet = () => lireAVoixHaute(vid, [{ texte: `${s.titre ? s.titre + '\n' : ''}${s.texte}` }]);
 
   // Nouveau sujet : la voix le lit (si choisie), puis le temps de prière commence. Le progrès est gardé.
   useEffect(() => {

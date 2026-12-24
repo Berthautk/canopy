@@ -15,7 +15,7 @@ export function Chemin({ etape }) {
       <div class="page">
         <Banniere image="/assets/jesus/jesus-main-tendue.webp" titre={C.titre} sous={C.etapes.length + ' étapes, une à la fois'} bas="top" retour="bible" />
         <p class="page-intro">{C.introduction}</p>
-        <BarreEcoute id="chemin-du-salut" titre="Écouter tout le chemin du salut" blocs={[{ texte: C.titre + '. ' + C.introduction }, ...C.etapes.flatMap((e, i) => [{ texte: `Étape ${i + 1} : ${e.titre}.` }, { reference: e.reference }, { texte: e.explication }])]} />
+        <BarreEcoute id="chemin-du-salut" titre="Écouter tout le chemin du salut" blocs={[{ texte: C.titre + '\n' + C.introduction }, ...C.etapes.flatMap((e, i) => [{ texte: `Étape ${i + 1} : ${e.titre}.` }, { reference: e.reference }, { texte: e.explication }])]} />
         <ol class="etapes">
           {C.etapes.map((e, i) => (
             <li><a class="carte etape" href={`#/bible/chemin/${i + 1}`}>

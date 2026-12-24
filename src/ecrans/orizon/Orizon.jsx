@@ -163,7 +163,7 @@ function JourRedige({ n }) {
   // Les questions du journal de bord : blocs « li » (ou « p » commençant par un tiret) après le titre « Journal de bord ».
   let section = '';
   const blocs = d.blocs.map((b) => { if (b.t === 'h') section = b.x; return { ...b, journal: section.startsWith('Journal de bord') && b.t !== 'h' } });
-  const lecture = [{ texte: `Jour ${n}. ${d.titre}.` }, d.accroche && { texte: d.accroche }, ...blocs.map((b) => ({ texte: b.x }))].filter(Boolean);
+  const lecture = [{ texte: `Jour ${n}\n${d.titre}` }, d.accroche && { texte: d.accroche }, ...blocs.map((b) => ({ texte: b.x }))].filter(Boolean);
   return (
     <div class="page orizon-texte">
       <p class="orizon-jour__phase">{PHASES[phaseDe(n)]}</p>

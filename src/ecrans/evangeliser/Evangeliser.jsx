@@ -138,7 +138,7 @@ export function Article({ id }) {
         <div class="theme-hero__texte"><span class="pastille pastille--or">{RUBRIQUES.find((s) => s.id === a.type)?.titre}</span><h2>{a.titre}</h2></div>
       </div>
       {a.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      <BarreEcoute id={a.id} titre="Écouter" blocs={[{ texte: a.titre + (a.question ? '. La question : ' + a.question : '') }, ...a.texte.map((t) => ({ texte: t })), ...a.versets.map((r) => ({ reference: r }))]} />
+      <BarreEcoute id={a.id} titre="Écouter" blocs={[{ texte: a.titre + (a.question ? '\nLa question : ' + a.question : '') }, ...a.texte.map((t) => ({ texte: t })), ...a.versets.map((r) => ({ reference: r }))]} />
       {a.question && <section class="carte bloc question"><Icone nom="info" taille={20} /><p><b>La question :</b> {a.question}</p></section>}
       <section class="carte bloc article">
         {a.texte.map((t) => <p>{t}</p>)}

@@ -9,7 +9,7 @@ import { useSignal } from '../../outils/signal.js';
 // puis passe au suivant. « À mon rythme » : la voix dit le sujet et attend la flèche.
 const PAUSES = [{ s: 0, t: 'À mon rythme' }, { s: 30, t: '30 s' }, { s: 60, t: '1 min' }, { s: 120, t: '2 min' }];
 const lireChoix = () => { try { const n = parseInt(localStorage.getItem('yeshaya:pause-priere') || '60', 10); return PAUSES.some((p) => p.s === n) ? n : 60; } catch { return 60; } };
-const phraseSujet = (s) => `${s.titre ? s.titre + '. ' : ''}${s.texte}`;
+const phraseSujet = (s) => `${s.titre ? s.titre + '\n' : ''}${s.texte}`;
 
 export function SujetsUnParUn({ sujets, voixId, intro, faits: faitsExt, setFaits: setFaitsExt, libelle = 'Écouter et prier avec la voix' }) {
   const [faitsLocal, setFaitsLocal] = useState({});

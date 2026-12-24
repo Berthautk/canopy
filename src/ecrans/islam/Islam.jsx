@@ -183,7 +183,7 @@ export function HadithPage({ recueil, numero }) {
     </div>
   );
   const pts = h.explication || [];
-  const blocs = [{ texte: `Hadith. ${titre}.` }, { texte: finir(h.texte) }, ...(pts.length ? [{ texte: 'Ce qu\'il faut comprendre.' }, ...pts.map((p) => ({ texte: finir(p) }))] : [])];
+  const blocs = [{ texte: `Hadith\n${titre}` }, { texte: finir(h.texte) }, ...(pts.length ? [{ texte: 'Ce qu\'il faut comprendre.' }, ...pts.map((p) => ({ texte: finir(p) }))] : [])];
   return (
     <div class="page">
       <p class="pastille pastille--or" style="margin-top:14px">{h.theme}</p>

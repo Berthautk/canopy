@@ -20,7 +20,7 @@ export function LeconPaul({ n }) {
       <a class="bouton bouton--contour" href="#/grandir">Voir les enseignements</a></div>);
   const passages = passagesLisibles(f.passage);
   const aujourdhui = f.jour === (numeroDuJour() || 1);
-  const blocs = [{ texte: f.lecon.titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour. ' + f.defi }] : [])];
+  const blocs = [{ texte: f.lecon.titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])];
   return (
     <div class="page meditation">
       <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={f.lecon.titre} sous={'Ma leçon · ' + dateLongue(f.jour)} retour="accueil" />

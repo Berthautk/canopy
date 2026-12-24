@@ -29,7 +29,7 @@ export function MonTemoignage() {
       <BarreEcoute id="atelier-temoignage" titre="Écouter les conseils" blocs={[
         { texte: "Ton témoignage, c'est l'histoire de ce que Jésus a fait dans ta vie. Personne ne peut le contester, parce que c'est ton histoire. L'apôtre Paul a raconté son témoignage devant le roi Agrippa en trois temps : sa vie avant, sa rencontre avec Jésus, et sa vie depuis." },
         { texte: "Écris ton témoignage en trois parties, pour qu'il dure environ trois minutes. Évite les mots d'église que les gens ne comprennent pas. Parle de Jésus, pas seulement de toi. Et termine par une question qui invite la personne à réfléchir." },
-        ...PARTIES.map((p) => ({ texte: `${p.titre}. ${p.aide}` })),
+        ...PARTIES.map((p) => ({ texte: `${p.titre}\n${p.aide}` })),
       ]} />
       <p class="guide-phase" style="margin-top:12px"><Icone nom="info" taille={18} /><span>Ce que tu écris reste sur ton téléphone. Vise environ 400 mots : trois minutes, le temps d'un trajet ou d'un café.</span></p>
       {PARTIES.map((p) => (

@@ -63,10 +63,10 @@ function MeditationListe() {
 
   // Ce que la voix lit à chaque étape (seulement ce qui est à l'écran).
   const blocs = [
-    [{ texte: 'Méditation du jour. ' + m.titre + '.' }, { reference: m.reference }],
+    [{ texte: 'Méditation du jour\n' + m.titre + '.' }, { reference: m.reference }],
     [{ texte: toutes[q] }],
     m.texte.map((t) => ({ texte: t })),
-    [{ texte: 'Le défi du jour. ' + m.defi }, { texte: 'Le verset à mémoriser.' }, { texte: 'Prière. ' + m.priere }],
+    [{ texte: 'Le défi du jour\n' + m.defi }, { texte: 'Le verset à mémoriser.' }, { texte: 'Prière. ' + m.priere }],
   ][etape];
 
   return (
@@ -157,9 +157,9 @@ function MeditationPaul({ f }) {
   const d = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const date = d.charAt(0).toUpperCase() + d.slice(1);
   const blocs = [
-    [{ texte: 'Méditation du jour. ' + titre + '.' }, ...passages.map((r) => ({ reference: r }))],
+    [{ texte: 'Méditation du jour\n' + titre + '.' }, ...passages.map((r) => ({ reference: r }))],
     [{ texte: QUESTIONS[q] }],
-    [{ texte: 'La leçon du jour. ' + titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour. ' + f.defi }] : [])],
+    [{ texte: 'La leçon du jour\n' + titre + '.' }, ...f.lecon.paragraphes.map((t) => ({ texte: t })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])],
     [{ texte: 'Le verset à mémoriser.' }],
   ][etape];
   return (

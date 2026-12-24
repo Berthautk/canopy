@@ -455,7 +455,7 @@ function planLecon(l, titre) {
   const blocs = [], pos = {};
   const ajout = (cle, b) => { pos[cle] = blocs.length; blocs.push(b); };
   ajout('titre', { texte: titre + '.' });
-  if (l.objectifs?.length) ajout('objectifs', { texte: 'Dans cet enseignement, tu vas apprendre. ' + l.objectifs.join(' ') });
+  if (l.objectifs?.length) ajout('objectifs', { texte: 'Dans cet enseignement, tu vas apprendre\n' + l.objectifs.join('\n') });
   if (l.introduction) ajout('intro', { texte: l.introduction });
   l.sections.forEach((s, i) => {
     ajout(`s${i}`, { texte: `Point ${s.numero}. ${s.titre}` });

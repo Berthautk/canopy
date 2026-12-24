@@ -43,13 +43,13 @@ function plan(e) {
   const blocs = [], pos = {};
   const ajout = (cle, b) => { pos[cle] = blocs.length; blocs.push(b); };
   const par = !e.auteur || e.auteur === 'Yeshaya' ? '' : e.auteur.startsWith('Pasteur') ? '. Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : '. Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '');
-  ajout('titre', { texte: `${e.titre}. ${e.resume || ''}${par}.` });
+  ajout('titre', { texte: `${e.titre}\n${(e.resume || '').replace(/\.$/, '')}${par}` });
   if (e.verset_de_base) ajout('base', { reference: e.verset_de_base });
-  if (e.objectifs?.length) ajout('objectifs', { texte: 'Objectifs. ' + e.objectifs.join('. ') });
+  if (e.objectifs?.length) ajout('objectifs', { texte: 'Objectifs\n' + e.objectifs.join('\n') });
   if (e.introduction) ajout('intro', { texte: e.introduction });
   e.sections.forEach((s, i) => {
     ajout(`s${i}`, { texte: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${s.titre}${/[.!?…]$/.test(s.titre) ? '' : '.'}` });
-    s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || (b.sous_titre && /[.!?…:;»)]$/.test(b.sous_titre.trim()) ? b.sous_titre : b.sous_titre + '.') }));
+    s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || b.sous_titre }));
   });
   return { blocs, pos };
 }

@@ -12,7 +12,7 @@ export const voix = signal({ id: null, index: 0, total: 0, lecture: false, termi
 // le texte défile et se colore à un rythme de lecture, avec pause / précédent / suivant.
 const maj = (c) => { voix.valeur = { ...voix.valeur, ...c }; };
 
-let blocs = [], phrases = [], iPhrase = 0, generation = 0;
+let blocs = [], phrases = [], silences = [], iPhrase = 0, generation = 0;
 const CPS_LECTURE = 13, DELAI_DEMARRAGE = 9000;   // rythme de lecture sans voix (caractères par seconde) ; attente avant de conclure que la voix est muette
 const synthese = () => (typeof speechSynthesis !== 'undefined' ? speechSynthesis : null);
 const arretSynthese = () => { try { synthese()?.cancel(); } catch {} };
@@ -103,14 +103,42 @@ function decouper(t) {
   return out;
 }
 
+// La voix ne sait pas reconnaître un titre : sans point, elle enchaîne le titre avec la phrase suivante.
+// On termine donc chaque titre par un point (dit, jamais affiché) et on laisse un vrai silence après lui.
+const SILENCE_TITRE = 800, SILENCE_PARAGRAPHE = 300;
+const FINI = /[.!?…]$/, SUITE = /[,;:]$/;
+export function preparerLignes(texte, bible) {
+  const lignes = [];
+  for (const l of (texte || '').split(/\n+/)) {
+    const x = pourLaVoix(l); if (!x) continue;
+    const d = lignes.length - 1;
+    if (d >= 0 && SUITE.test(lignes[d])) lignes[d] += ' ' + x;   // une même phrase écrite sur deux lignes
+    else lignes.push(x);
+  }
+  const ph = [], si = [];
+  for (const l of lignes) {
+    const suite = SUITE.test(l), titre = !FINI.test(l) && !suite && !bible;
+    const intitule = titre || (l.length < 90 && !bible && /^(Point|Étape|Jour|Leçon) \d+/.test(l)) || (l.length < 70 && lignes.length === 1 && !bible && FINI.test(l));
+    ph.push(...decouper(titre ? l + '.' : l));
+    while (si.length < ph.length) si.push(0);
+    si[ph.length - 1] = bible || suite ? 0 : intitule ? SILENCE_TITRE : SILENCE_PARAGRAPHE;
+  }
+  return { ph, si };
+}
+
 // Un bloc = { texte } ou { reference } (texte lu dans la Bible LSG au moment de la lecture).
 async function preparerBloc(i) {
+  silences = [];
   const b = blocs[i]; if (!b) return [];
   if (b.reference) {
     const r = lireReference(b.reference); if (!r) return [];
-    try { const vs = await textePassage(r); return decouper(pourLaVoix(`${NOMS_LONGS(r)}. ${vs.map((x) => x.texte.replace(/\n/g, ' ')).join(' ')}`)); } catch { return []; }
+    try {
+      const vs = await textePassage(r), ph = [NOMS_LONGS(r) + '.', ...decouper(pourLaVoix(vs.map((x) => x.texte.replace(/\n/g, ' ')).join(' ')))];
+      silences = ph.map((_, k) => (k === 0 || k === ph.length - 1 ? SILENCE_PARAGRAPHE : 0)); return ph;
+    } catch { return []; }
   }
-  return decouper(pourLaVoix(b.texte));
+  const { ph, si } = preparerLignes(b.texte, i > 0 && /^bible-/.test(voix.valeur.id || ''));
+  silences = si; return ph;
 }
 
 // Position d'écoute gardée pour chaque contenu (passage + phrase), pour reprendre là où l'on s'était arrêté,
@@ -166,6 +194,11 @@ function attendre(s, suite, g) {
     if (reste <= 0) { clearInterval(minuteurPause); suite(); }
   }, 1000);
 }
+// Phrase suivante, après le silence prévu (titre ou fin de paragraphe).
+function phraseSuivante(i, g) {
+  const s = silences[iPhrase] || 0; iPhrase++;
+  if (s) setTimeout(() => direPhrase(i, g), s / voix.valeur.vitesse); else direPhrase(i, g);
+}
 function direPhrase(i, g) {
   if (g !== generation) return;
   if (iPhrase >= phrases.length) {
@@ -187,12 +220,12 @@ function direPhrase(i, g) {
   // Mot prononcé (si la voix du téléphone le signale) : sert à colorer le texte au rythme de la voix.
   u.onboundary = (e) => { if (g !== generation || e.name === 'sentence') return; suivi.recu(); maj({ mot: { debut: e.charIndex, longueur: e.charLength || 0 } }); };
   const v = voixFrancaise(); if (v) u.voice = v; u.lang = v?.lang || 'fr-FR'; u.rate = voix.valeur.vitesse;
-  u.onend = () => { clearTimeout(garde); suivi.fin(true); if (g !== generation) return; iPhrase++; direPhrase(i, g); };
+  u.onend = () => { clearTimeout(garde); suivi.fin(true); if (g !== generation) return; phraseSuivante(i, g); };
   u.onerror = (e) => {
     clearTimeout(garde); suivi.fin(); if (g !== generation || e.error === 'interrupted' || e.error === 'canceled') return;
     if (e.error === 'not-allowed' && !demarre) { attendreGeste(i, g); return; }
     if (!demarre || /unavailable|synthesis-failed|audio-|network|invalid-argument/.test(e.error || '')) { basculerMuet(i); return; }
-    iPhrase++; direPhrase(i, g);
+    phraseSuivante(i, g);
   };
   try { synthese().speak(u); } catch { clearTimeout(garde); basculerMuet(i); }
 }
@@ -203,7 +236,7 @@ function direMuet(i, g) {
   maj({ iPhrase, mot: null });
   garderPos(voix.valeur.id, i, iPhrase);
   const suivi = suivreMot(p, g, CPS_LECTURE); suivi.debut();
-  minuteurMuet = setTimeout(() => { suivi.fin(false); if (g !== generation) return; iPhrase++; direPhrase(i, g); }, Math.max(1500, (p.length / (CPS_LECTURE * voix.valeur.vitesse)) * 1000));
+  minuteurMuet = setTimeout(() => { suivi.fin(false); if (g !== generation) return; phraseSuivante(i, g); }, Math.max(1500, (p.length / (CPS_LECTURE * voix.valeur.vitesse)) * 1000));
 }
 function basculerMuet(i) {
   clearInterval(minuteurMot); arretSynthese();
