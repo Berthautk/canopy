@@ -3,7 +3,7 @@ import { json, memeOrigine, memeTexte, cleAnonyme, tropDEssais, oublierEssais, c
 // Suivi des nouveaux convertis : relie un berger et un disciple par un code.
 // Le berger crée le code (avec le prénom du disciple) ; le disciple l'entre avec son prénom.
 // Ensuite, les réponses du carnet du disciple sont visibles par son berger, et seulement par lui.
-// Le bilan de vie n'est JAMAIS envoyé ici : il reste sur le téléphone du disciple.
+// Le bilan de vie fait partie du carnet du thème 1 : il est envoyé avec lui, et seul le berger le lit.
 //
 // Le code d'invitation ne sert qu'UNE FOIS : une fois le disciple relié, il est fermé.
 // Si le disciple change de téléphone, le berger le rouvre depuis sa fiche (action « rouvrir »),

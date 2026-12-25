@@ -14,7 +14,7 @@ export async function onRequestGet({ request, env }) {
     const { results } = await env.DB.prepare('SELECT cle, n FROM stats WHERE jour = ? AND cle IN (?, ?, ?)').bind(jour, ...Object.values(CLES)).all();
     const par = Object.fromEntries(results.map((r) => [r.cle, r.n]));
     const r = new Response(JSON.stringify({ ok: true, jour, aube: par[CLES.aube] || 0, midi: par[CLES.midi] || 0, soir: par[CLES.soir] || 0 }), {
-      status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' } });
+      status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60', 'x-content-type-options': 'nosniff' } });
     return r;
   } catch { return json({ ok: false }, 500); }
 }

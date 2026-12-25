@@ -59,7 +59,7 @@ export function memeTexte(a = '', b = '') {
   for (let i = 0; i < Math.max(x.length, y.length); i++) d |= (x[i] || 0) ^ (y[i] || 0);
   return d === 0;
 }
-export const json = (o, statut = 200) => new Response(JSON.stringify(o), { status: statut, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+export const json = (o, statut = 200) => new Response(JSON.stringify(o), { status: statut, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' } });
 
 // Refuse les envois qui viennent d'un autre site (un navigateur indique toujours l'origine d'un POST).
 export function memeOrigine(request) {
@@ -70,8 +70,17 @@ export function memeOrigine(request) {
 // ---------- Freins contre les attaques par tâtonnement ----------
 // On ne garde jamais l'adresse IP : seulement une empreinte courte et irréversible (SHA-256),
 // qui sert uniquement à compter les essais ratés et s'efface d'elle-même au bout d'un jour.
+// En IPv6, une seule connexion possède des milliards d'adresses (tout un bloc /64) : on compte le bloc, pas l'adresse,
+// sinon il suffirait de changer d'adresse à chaque essai pour échapper au frein.
+export function blocAdresse(ip) {
+  if (!ip.includes(':') || ip.includes('.')) return ip;                    // IPv4 (ou IPv4 écrite en IPv6) : telle quelle
+  const [g, d] = ip.toLowerCase().split('%')[0].split('::');
+  const a = g ? g.split(':') : [], b = d ? d.split(':') : [];
+  const tout = d === undefined ? a : [...a, ...Array(Math.max(0, 8 - a.length - b.length)).fill('0'), ...b];
+  return tout.slice(0, 4).map((x) => x.replace(/^0+(?=.)/, '')).join(':') + '::/64';
+}
 export async function cleAnonyme(request, usage) {
-  const ip = request.headers.get('CF-Connecting-IP') || '';
+  const ip = blocAdresse(request.headers.get('CF-Connecting-IP') || '');
   // Sans adresse (en-tête absent ou falsifié), tous ces envois partagent un seul seau : ils restent freinés
   // au lieu d'échapper à tout frein. Un navigateur normal a toujours cette adresse ; seul un script sans en-tête tombe ici.
   if (!ip) return usage + ':sans-adresse';

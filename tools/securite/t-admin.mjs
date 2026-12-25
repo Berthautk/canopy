@@ -3,6 +3,7 @@
 //  - les envois sans adresse ne contournent plus le frein (ils partagent un seul seau).
 import { faireDB, req, lireRep } from './d1.mjs';
 import { onRequestGet as statsGet } from '../../functions/api/stats.js';
+import { blocAdresse } from '../../functions/_stats.js';
 
 let ko = 0; const ok = (c, m) => { if (!c) { ko++; console.log('  ÉCHEC :', m); } else console.log('  ok :', m); };
 const essai = (env, o) => lireRep(statsGet({ request: req({}, o), env }).then((r) => r));
@@ -40,6 +41,20 @@ async function statsGetSync(env, o) { return statsGet({ request: req({}, o), env
     if (r.statut === 401) refus++; else if (r.statut === 429) bloque++;
   }
   ok(refus === 10 && bloque === 4, 'sans adresse, les essais sont freinés comme les autres, pas de contournement (' + refus + ' refus, ' + bloque + ' blocages)');
+}
+
+// --- D. IPv6 : changer d'adresse dans le même bloc /64 ne contourne pas le frein ---
+{
+  const DB = faireDB(), env = { DB, ADMIN_MOT_DE_PASSE: 'un-vrai-mot-de-passe-long', SANS_DELAI: true };
+  let refus = 0, bloque = 0;
+  for (let i = 0; i < 14; i++) {
+    const r = await lireRep(await statsGet({ request: req({}, { auth: 'Bearer faux' + i, ip: '2001:db8:1:2::' + (i + 1).toString(16) }), env }));
+    if (r.statut === 401) refus++; else if (r.statut === 429) bloque++;
+  }
+  ok(refus === 10 && bloque === 4, 'IPv6 : une connexion qui change d\'adresse à chaque essai est freinée comme les autres (' + refus + ' refus, ' + bloque + ' blocages)');
+  const voisin = await lireRep(await statsGet({ request: req({}, { auth: 'Bearer un-vrai-mot-de-passe-long', ip: '2001:db8:1:3::1' }), env }));
+  ok(voisin.ok, 'IPv6 : une autre connexion n\'est pas punie');
+  ok(blocAdresse('2001:0db8:0001:0002:0:0:0:5') === blocAdresse('2001:db8:1:2::9') && blocAdresse('::1') === '0:0:0:0::/64' && blocAdresse('1.2.3.4') === '1.2.3.4', 'IPv6 : toutes les écritures d\'une adresse donnent le même bloc, IPv4 inchangée');
 }
 
 console.log(ko ? '\n>>> ' + ko + ' ÉCHEC(S)' : '\n>>> tout passe');

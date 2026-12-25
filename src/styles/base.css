@@ -210,4 +210,6 @@ a { color: inherit; text-decoration: none; }
 html { touch-action: manipulation; }
 a, button, summary, label, [role='button'], .carte { touch-action: manipulation; }
 a:active, button:active, summary:active, .carte:active { opacity: .86; transition: opacity 0s; }
-@media (prefers-reduced-motion: no-preference) { .tuile:active, .carte:active, .bouton:active { transform: scale(.985); } }
+/* Seules les cartes que l'on touche en entier rétrécissent. Une longue carte de texte ne doit pas bouger :
+   ses liens du bas se déplaceraient sous le doigt, et le toucher serait perdu (« Recevoir Jésus »). */
+@media (prefers-reduced-motion: no-preference) { .tuile:active, a.carte:active, button.carte:active, .bouton:active { transform: scale(.985); } }

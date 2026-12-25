@@ -19,7 +19,7 @@ export async function onRequestGet({ request, env }) {
   const maintenant = new Date().toISOString(), jour = maintenant.slice(0, 10);
   const { results } = await env.DB.prepare("SELECT * FROM publications WHERE statut = 'publie' AND (publie_le = '' OR publie_le <= ?) AND (fin = '' OR fin >= ? OR (length(fin) = 10 AND fin >= ?)) ORDER BY epingle DESC, publie_le DESC LIMIT 200").bind(maintenant, maintenant, jour).all();
   return new Response(JSON.stringify({ ok: true, publications: results.map(publique) }), {
-    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' } });
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60', 'x-content-type-options': 'nosniff' } });
 }
 
 // POST : créer ou modifier une publication (corps JSON ; id présent = modification).
