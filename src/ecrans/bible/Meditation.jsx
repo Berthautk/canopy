@@ -9,7 +9,7 @@ import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { ecrireReference } from '../../bible/references.js';
 import { partager } from '../../outils/partage.js';
 import { compter } from '../../donnees/mesure.js';
-import { numeroDuJour, chargerJour, aLecon, passageMedite, texteLecon } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, suffixeTour, chargerJour, aLecon, passageMedite, texteLecon } from '../../donnees/priereDuJour.js';
 import { PassageCite } from '../priere/Priere.jsx';
 import { TexteLecon } from '../priere/LeconPaul.jsx';
 
@@ -139,22 +139,22 @@ function MeditationListe() {
 // Méditation sur le passage du jour de « Prier comme Paul » : le passage (le même que « Ma prière »), les 7 questions,
 // la narration du jour comme explication, le défi, le verset du jour à mémoriser, puis la prière du jour.
 function MeditationPaul({ f }) {
-  const id = 'paul-' + f.jour;
+  const id = 'paul-' + f.jour, cle = id + suffixeTour(f.jour);   // cle : ce qui reste sur le téléphone, nouveau à chaque tour
   const titre = f.lecon.titre;
   const passages = passageMedite(f);
   const memoriser = f.verset_du_jour || f.verset?.reference;
-  const [etape, setEtapeBrute] = useState(() => { try { return +localStorage.getItem(cleEtape(id)) || 0; } catch { return 0; } });
+  const [etape, setEtapeBrute] = useState(() => { try { return +localStorage.getItem(cleEtape(cle)) || 0; } catch { return 0; } });
   const [q, setQ] = useState(0);
   const idVoix = id + ':' + etape;
   const va = useVoixActive(idVoix);
   const [rep, setRep] = useState({});
-  useEffect(() => { get(CLE).then((t) => { const x = (t || {})[id]; if (x?.reponses) setRep(x.reponses); }).catch(() => {}); }, [id]);
+  useEffect(() => { get(CLE).then((t) => { const x = (t || {})[cle]; if (x?.reponses) setRep(x.reponses); }).catch(() => {}); }, [id]);
   const enregistrer = async () => {
     const t = (await get(CLE).catch(() => ({}))) || {};
-    t[id] = { reponses: rep, date: new Date().toISOString() };
+    t[cle] = { reponses: rep, date: new Date().toISOString() };
     await set(CLE, t).catch(() => {}); compter('meditation', id);
   };
-  const setEtape = (k) => { setEtapeBrute(k); try { localStorage.setItem(cleEtape(id), String(k)); } catch {} scrollTo(0, 0); };
+  const setEtape = (k) => { setEtapeBrute(k); try { localStorage.setItem(cleEtape(cle), String(k)); } catch {} scrollTo(0, 0); };
   const d = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const date = d.charAt(0).toUpperCase() + d.slice(1);
   const blocs = [

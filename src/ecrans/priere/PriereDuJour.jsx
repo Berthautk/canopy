@@ -4,14 +4,14 @@ import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { lireProgres } from '../../composants/PileCartes.jsx';
 import { PrierPlein } from './PrierPlein.jsx';
-import { numeroDuJour, dateLongue, theme, chargerJour, sujetsDe, sujetsCourts, ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, dejaPriee, suffixeTour, dateLongue, theme, chargerJour, sujetsDe, sujetsCourts, ficheDuJour, ficheAujourdhui, aLecon } from '../../donnees/priereDuJour.js';
 import { aiPrie } from '../../donnees/priere.js';
 import { compter } from '../../donnees/mesure.js';
 import { useSignal } from '../../outils/signal.js';
 
 // La prière du jour existe en deux durées : « courte » (le premier point de chacun des 7 temps) et « complete » (tous les points).
 const RYTHME = 60;
-const cleDe = (n, mode) => 'paul-' + n + (mode === 'courte' ? '-courte' : '');
+const cleDe = (n, mode) => 'paul-' + n + (mode === 'courte' ? '-courte' : '') + suffixeTour(n);
 const sujetsDuMode = (j, mode) => (mode === 'courte' ? sujetsCourts(j) : sujetsDe(j));
 export const voixChoisie = () => { try { return JSON.parse(localStorage.getItem('yeshaya:voix-priere')) === true; } catch { return false; } };
 
@@ -42,7 +42,7 @@ export function CartePriere() {
   useSignal(leJour);
   useSignal(ficheDuJour);
   const n = numeroDuJour() || 1, t = theme(n), j = ficheAujourdhui();
-  const priee = (useSignal(aiPrie)['paul-' + n] || []).length > 0;
+  const priee = dejaPriee(useSignal(aiPrie), n);
   const [mode, setMode] = useState('courte');
   const [seance, setSeance] = useState(null);
   if (!t) return null;

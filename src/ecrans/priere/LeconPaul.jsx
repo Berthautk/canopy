@@ -4,7 +4,7 @@ import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
 import { PassageCite } from './Priere.jsx';
-import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passageMedite, estSousTitre, texteLecon, DERNIER_JOUR } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passageMedite, estSousTitre, texteLecon, THEMES, rangFiche } from '../../donnees/priereDuJour.js';
 
 // Le texte de la leçon : sous-titres et paragraphes, suivis par la voix (le premier paragraphe porte le numéro `de`).
 export function TexteLecon({ f, va, de = 1 }) {
@@ -55,12 +55,12 @@ export function LeconPaul({ n }) {
 
 // Onglet Enseignements : les leçons du jour déjà parues (jusqu'à aujourd'hui, jamais les jours à venir), la plus récente en haut.
 export function LeconsDuJour() {
-  const fin = Math.min(Math.max(1, joursEcoules()), DERNIER_JOUR);
+  const fin = Math.max(1, joursEcoules());
   const [jours, setJours] = useState(null);
   useEffect(() => {
     let actif = true;
-    Promise.all(Array.from({ length: fin }, (_, i) => chargerJour(i + 1).catch(() => null)))
-      .then((xs) => actif && setJours(xs.filter(aLecon).reverse()));
+    Promise.all(THEMES.map((x) => x.jour).filter((n) => rangFiche(n) <= fin).sort((a, b) => rangFiche(b) - rangFiche(a)).map((n) => chargerJour(n).catch(() => null)))
+      .then((xs) => actif && setJours(xs.filter(aLecon)));
     return () => { actif = false; };
   }, [fin]);
   return (

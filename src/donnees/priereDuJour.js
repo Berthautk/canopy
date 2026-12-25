@@ -1,33 +1,32 @@
 // « Prier comme Paul » : une fiche de prière par jour. Le texte vient de /content/priere-paul/ (un fichier par mois de 30 jours).
 // Jour 1 = mardi 15 décembre 2026. À minuit, heure de Douala (UTC+1), la fiche du lendemain remplace celle de la veille.
-// Après le dernier jour écrit, on reste sur ce dernier jour jusqu'à l'arrivée du mois suivant.
+// Les 365 jours sont écrits (mois-1 à mois-13) : le 15 décembre 2027, le parcours recommence au jour 1. Le calcul est dans anneePaul.js.
 // Ajouter un mois : déposer mois-2.json et index-2.json dans content/priere-paul/ (jours 31 à 60, et ainsi de suite jusqu'à 365).
 import { signal } from '../outils/signal.js';
 import { lireReference } from '../bible/references.js';
+import { rangDe, ficheDuRang, rangDeFiche, dateDuRang, prieeAuRang, suffixeDuRang } from './anneePaul.js';
 const index = import.meta.glob('/content/priere-paul/index-*.json', { eager: true, import: 'default' });
 const mois = import.meta.glob('/content/priere-paul/mois-*.json', { import: 'default' });
 
-export const DEBUT = '2026-12-15';
-export const JOURS_MAX = 365;
 export const THEMES = Object.values(index).flatMap((m) => m.jours).sort((a, b) => a.jour - b.jour);
 export const DERNIER_JOUR = THEMES.length ? THEMES[THEMES.length - 1].jour : 0;
 
-const decalage = 60 * 60 * 1000;   // Douala : UTC+1, toute l'année
-const jourDouala = (t) => Math.floor((t + decalage) / 864e5);
-const debutJ = jourDouala(Date.parse(DEBUT + 'T00:00:00Z') - decalage);
+// Numéro de la fiche du jour (0 si le parcours n'a pas encore commencé). Après le jour 365, on repart du jour 1.
+export const joursEcoules = (t = Date.now()) => rangDe(t);
+export const numeroDuJour = (t = Date.now()) => ficheDuRang(rangDe(t), DERNIER_JOUR);
+export const avantLeDebut = (t = Date.now()) => rangDe(t) < 1;
+export const rangFiche = (n, t = Date.now()) => rangDeFiche(n, rangDe(t), DERNIER_JOUR);
+export const ficheDeRang = (r) => ficheDuRang(r, DERNIER_JOUR);
+export const dejaPriee = (faits, n, r = rangFiche(n)) => prieeAuRang(faits['paul-' + n], r);
+export const suffixeTour = (n) => suffixeDuRang(rangFiche(n));
 
-// Numéro de la fiche du jour (0 si le parcours n'a pas encore commencé).
-export const numeroDuJour = (t = Date.now()) => {
-  const n = jourDouala(t) - debutJ + 1;
-  return n < 1 ? 0 : Math.min(n, DERNIER_JOUR);
-};
-export const avantLeDebut = (t = Date.now()) => jourDouala(t) < debutJ;
-// Numéro réellement écoulé depuis le début (peut dépasser le dernier jour écrit).
-export const joursEcoules = (t = Date.now()) => jourDouala(t) - debutJ + 1;
-export const dateDuJour = (n) => new Date(Date.parse(DEBUT + 'T12:00:00Z') + (n - 1) * 864e5).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
-
-export const dateLongue = (n) => { const d = dateDuJour(n); return d.charAt(0).toUpperCase() + d.slice(1); };   // « Mardi 15 décembre »
-export const jourDuMois = (n) => new Date(Date.parse(DEBUT + 'T12:00:00Z') + (n - 1) * 864e5).getUTCDate();
+const ecrireDate = (r) => dateDuRang(r).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+const majuscule = (d) => d.charAt(0).toUpperCase() + d.slice(1);
+export const dateDuJour = (n) => ecrireDate(rangFiche(n));
+export const dateLongue = (n) => majuscule(dateDuJour(n));   // « Mardi 15 décembre »
+export const dateLongueDuRang = (r) => majuscule(ecrireDate(r));
+export const jourDuMois = (n) => dateDuRang(rangFiche(n)).getUTCDate();
+export const jourDuMoisDuRang = (r) => dateDuRang(r).getUTCDate();
 export const theme = (n) => THEMES.find((x) => x.jour === n) || null;
 export const themeDuJour = (t = Date.now()) => theme(numeroDuJour(t) || 1);
 

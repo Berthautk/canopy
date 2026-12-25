@@ -19,7 +19,7 @@ import { Carrousel, Diapo } from '../composants/Carrousel.jsx';
 import { ReprendreLecture, lectureAReprendre } from './bible/ReprendreLecture.jsx';
 import { positionLecture, lectureFermee } from '../donnees/annotations.js';
 import { ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS } from '../donnees/contenu.js';
-import { themeDuJour, numeroDuJour, dateLongue, ficheDuJour } from '../donnees/priereDuJour.js';
+import { themeDuJour, numeroDuJour, dateLongue, ficheDuJour, suffixeTour } from '../donnees/priereDuJour.js';
 import { parcours } from '../donnees/priere.js';
 import { lectures } from '../donnees/lectures.js';
 import { profil } from '../donnees/profil.js';
@@ -311,7 +311,7 @@ const lireFerme = () => { try { return localStorage.getItem(CLE_FERME) || ''; } 
 // La prière du jour (« Prier comme Paul »), seulement si elle est commencée et pas terminée (le progrès est effacé à la fin).
 function priereCommencee() {
   const n = numeroDuJour(); if (!n) return null;
-  const p = lireProgres('priere:paul-' + n);
+  const p = lireProgres('priere:paul-' + n + suffixeTour(n));
   if (!p || !(p.i > 0) || !(p.total > 0) || p.i >= p.total) return null;
   return { id: 'paul-' + n + '-' + p.i, n, fraction: p.i / p.total, t: themeDuJour() };
 }

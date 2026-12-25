@@ -23,7 +23,7 @@ import { SerieDeVeilles, SemaineDePriere, MesDernieresNotes } from './Veille.jsx
  './Veille.jsx';
 import { statistiques } from '../../donnees/priere.js';
  '../../donnees/priere.js';
-import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue, jourDuMois, joursEcoules, DERNIER_JOUR } from '../../donnees/priereDuJour.js';
+import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue, joursEcoules, ficheDeRang, dejaPriee, dateLongueDuRang, jourDuMoisDuRang } from '../../donnees/priereDuJour.js';
  '../../donnees/priereDuJour.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
  '../../composants/Ecouter.jsx';
@@ -246,9 +246,9 @@ function SemainePaul({ faits }) {
       <TitreLien titre="Prier comme Paul" lien="#/priere/jours" texte="Toutes les prières" />
       <div class="mq-carte pj-semaine">
         {['L', 'M', 'M', 'J', 'V', 'S', 'D'].map((l, i) => {
-          const n = lundi + i, fait = (faits['paul-' + n] || []).length > 0, ouvert = n >= 1 && n <= auj && n <= DERNIER_JOUR;
+          const r = lundi + i, n = ficheDeRang(r), fait = r >= 1 && r <= auj && dejaPriee(faits, n, r), ouvert = r >= 1 && r <= auj;
           const T = ouvert ? 'a' : 'span';
-          return <T {...(ouvert ? { href: '#/priere/jour/' + n } : { 'aria-disabled': 'true' })} aria-label={dateLongue(n) + (fait ? ', priée' : ouvert ? '' : ', pas encore ouverte')} class={(n === auj ? 'pj-auj' : '') + (fait ? ' pj-ok' : '')}><small>{l}</small><b>{fait ? <Icone nom="verifie" taille={18} /> : jourDuMois(n)}</b></T>;
+          return <T {...(ouvert ? { href: '#/priere/jour/' + n } : { 'aria-disabled': 'true' })} aria-label={dateLongueDuRang(r) + (fait ? ', priée' : ouvert ? '' : ', pas encore ouverte')} class={(r === auj ? 'pj-auj' : '') + (fait ? ' pj-ok' : '')}><small>{l}</small><b>{fait ? <Icone nom="verifie" taille={18} /> : jourDuMoisDuRang(r)}</b></T>;
         })}
       </div>
     </section>

@@ -4,7 +4,7 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { lireReference, ecrireReference, PAR_CODE } from '../../bible/references.js';
 import { SeancePaul, ChoixDuree } from './PriereDuJour.jsx';
 import { PlanTheme, PassageCite, useHauteurEntete } from './Priere.jsx';
-import { THEMES, DERNIER_JOUR, numeroDuJour, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
+import { THEMES, numeroDuJour, rangFiche, dejaPriee, ficheDeRang, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
 import { useSignal } from '../../outils/signal.js';
 import { TexteLecon } from './LeconPaul.jsx';
 import { aiPrie } from '../../donnees/priere.js';
@@ -47,7 +47,7 @@ export function JourPriere({ n, guide, courte }) {
   const avecLecon = aLecon(j);
   const decision = avecLecon ? j.lecon.paragraphes.find((x) => /^Ma décision\s*:/.test(x)) : null;
   const chapitres = chapitresDuPassage(j.passage);
-  const suivantOk = num < DERNIER_JOUR && num + 1 <= joursEcoules();
+  const suivant = ficheDeRang(rangFiche(num) + 1), suivantOk = suivant !== num && rangFiche(num) + 1 <= joursEcoules();
   const allerA = (a) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   return (
     <div class="page theme-page">
@@ -97,9 +97,9 @@ export function JourPriere({ n, guide, courte }) {
         <section class="carte bloc jp-fin" style="margin-top:12px"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>
         <blockquote class="passage-cite" style="margin-top:12px"><p class="theme-etape__intertitre" style="margin-top:0">Verset à garder en tête</p><p>« {j.verset.texte} »</p><span class="passage-cite__ref"><Icone nom="bible" taille={16} /> {j.verset.reference}</span></blockquote>
       </section>
-      {suivantOk && <a class="carte ligne theme-suivant" href={'#/priere/jour/' + (num + 1)}>
+      {suivantOk && <a class="carte ligne theme-suivant" href={'#/priere/jour/' + suivant}>
         <span class="ligne__icone"><Icone nom="priere" /></span>
-        <span class="ligne__corps"><span class="pastille pastille--mini">Demain · {dateLongue(num + 1)}</span><span class="ligne__titre" style="display:block">{theme(num + 1).titre}</span></span>
+        <span class="ligne__corps"><span class="pastille pastille--mini">Demain · {dateLongue(suivant)}</span><span class="ligne__titre" style="display:block">{theme(suivant).titre}</span></span>
         <Icone nom="chevron" taille={20} />
       </a>}
       <a class="lien theme-page__retour" href="#/priere/jours">Voir tous les jours</a>
@@ -117,7 +117,7 @@ export function JoursPriere() {
       <h2 class="titre-section">Prier comme Paul</h2>
       <p class="ligne__desc" style="margin:-4px 4px 10px">{avantLeDebut() ? `Le parcours commence le ${dateDuJour(1)}.` : `Du ${dateDuJour(THEMES[0].jour).replace(/^\S+ /, '')} au ${dateDuJour(THEMES[THEMES.length - 1].jour).replace(/^\S+ /, '')}. À minuit, la fiche suivante remplace celle de la veille.`}</p>
       <div class="liste">{THEMES.map((x) => {
-        const ouvert = x.jour <= Math.max(1, ecoule) && !(avantLeDebut() && x.jour > 1), fait = (faits['paul-' + x.jour] || []).length > 0;
+        const ouvert = x.jour <= Math.max(1, ecoule) && !(avantLeDebut() && x.jour > 1), fait = dejaPriee(faits, x.jour);
         return (
           <a class={'carte ligne' + (x.jour === auj ? ' theme--maintenant' : '')} href={ouvert ? '#/priere/jour/' + x.jour : undefined} style={ouvert ? '' : 'opacity:.55'} aria-disabled={!ouvert}>
             <span class="ligne__icone" style="font-weight:700">{jourDuMois(x.jour)}</span>
