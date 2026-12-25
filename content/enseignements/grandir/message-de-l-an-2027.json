@@ -454,7 +454,7 @@
  ],
  "source": "Message de l'an 2027.",
  "date_ajout": "2027-01-01",
- "relu": false,
+ "relu": true,
  "appel": "L'année est neuve, et la route est devant toi. Deux conducteurs veulent le volant. Jésus ne te l'arrache pas : il te demande de le lui donner. Fais-le maintenant, avec tes mots.",
  "lecture_minutes": 16
 }
