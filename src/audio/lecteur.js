@@ -81,7 +81,7 @@ function majMediaSession(p) {
   if (!('mediaSession' in navigator)) return;
   navigator.mediaSession.metadata = new MediaMetadata({
     title: p.titre, artist: p.auteur, album: 'Yeshaya',
-    artwork: [{ src: new URL(p.image, location.href).href, sizes: '512x512', type: 'image/webp' }, { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
+    artwork: [{ src: new URL(p.image, location.href).href, sizes: '512x512', type: 'image/webp' }, { src: '/icons/logo-y-icon-512.png', sizes: '512x512', type: 'image/png' }],
   });
   const h = navigator.mediaSession.setActionHandler.bind(navigator.mediaSession);
   const actions = {

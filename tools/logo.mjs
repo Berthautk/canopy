@@ -13,7 +13,10 @@ for (const [nom, t, champ, r] of LISTE) {
   const p = await b.newPage({ viewport: { width: t, height: t } });
   await p.setContent(`<style>html,body{margin:0;height:100%;overflow:hidden}svg{display:block}</style>${svg(champ, r)}`);
   png[nom] = await p.screenshot({ omitBackground: true });
-  writeFileSync(I + nom + '.png', png[nom]); await p.close();
+  // Un téléphone garde l'image tant que son ADRESSE ne change pas (Chrome 144 et plus). Si le logo change encore :
+  // choisir un nouveau préfixe ici, puis dans le manifeste, index.html et src. Les anciens noms restent servis.
+  for (const prefixe of ['', 'logo-y-']) writeFileSync(I + prefixe + nom + '.png', png[nom]);
+  await p.close();
 }
 await b.close();
 // favicon.ico : contient les deux petites tailles en PNG.

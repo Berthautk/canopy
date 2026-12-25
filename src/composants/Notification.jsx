@@ -15,7 +15,7 @@ export function FenetreMiseAJour() {
   return (
     <div class="maj-voile" role="dialog" aria-modal="true" aria-labelledby="maj-titre">
       <div class="maj-fenetre">
-        <img src="/icons/icon-192.png" alt="" width="64" height="64" />
+        <img src="/icons/logo-y-icon-192.png" alt="" width="64" height="64" />
         <h2 id="maj-titre">Nouvelle mise à jour</h2>
         <p>Une nouvelle version de Yeshaya est prête, avec de nouveaux contenus et des améliorations.</p>
         <button class="bouton bouton--or" style="width:100%" onClick={recharger}>Recharger</button>

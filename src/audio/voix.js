@@ -63,7 +63,7 @@ function sessionMedia(actif) {
     const a = sonSilencieux();
     if (!actif) { a?.pause(); navigator.mediaSession.playbackState = 'paused'; return; }
     a?.play().catch(() => {});
-    navigator.mediaSession.metadata = new MediaMetadata({ title: voix.valeur.nom || 'Écoute', artist: 'Yeshaya', artwork: [{ src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }] });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: voix.valeur.nom || 'Écoute', artist: 'Yeshaya', artwork: [{ src: '/icons/logo-y-icon-192.png', sizes: '192x192', type: 'image/png' }] });
     navigator.mediaSession.playbackState = 'playing';
     for (const [k, f] of [['play', () => reprendreVoix()], ['pause', () => pauseVoix()], ['previoustrack', () => sauterVoix(-1)], ['nexttrack', () => sauterVoix(1)], ['stop', () => arreterVoix()]]) { try { navigator.mediaSession.setActionHandler(k, f); } catch {} }
   } catch {}
