@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'preact/hooks';
-import { DOCS, PHASES, CONTACT, COMBATS, VOIES, combats, voies, purete, prealables, titrePrealable, doc, redige, pratique, charger, chargerPurete, chargerVoie, nomJour, useParcours, estLu, pretes, prochainTexte, docOuvert, jourCourant, phaseDe, typeJour, etatJour, marquerLu, vivreJour, noter, noterChute, dateChute, arreterCombat, garderAmi, toutEffacer, telecharger, reprendre, reglages, appliquer } from './donnees.js';
+import { useEffect, useRef, useState } from 'preact/hooks';
+import { enRelecture, relire, quitterRelecture, DOCS, PHASES, CONTACT, COMBATS, VOIES, combats, voies, purete, prealables, titrePrealable, doc, redige, pratique, charger, chargerPurete, chargerVoie, nomJour, useParcours, estLu, pretes, prochainTexte, docOuvert, jourCourant, phaseDe, typeJour, etatJour, marquerLu, vivreJour, noter, noterChute, dateChute, arreterCombat, garderAmi, toutEffacer, telecharger, reprendre, reglages, appliquer } from './donnees.js';
 import { Icone, pt, Texte, Fenetre, useTexte, Attente, Ecoute, useMarque, Soleil } from './outils.jsx';
 import { Bible } from './Bible.jsx';
 import { Depart, Soignant, Compteurs, Argent, Vague, Noter, Envies, Plans, Bilan, PetitBilan, PETITS, Fiche, jourBilan } from './Aide.jsx';
@@ -8,7 +8,7 @@ const lire = () => location.hash.replace(/^#\/?/, '').split('/');
 const ONGLETS = [['', 'jour', "Aujourd'hui"], ['parcours', 'parcours', 'Parcours'], ['secours', 'secours', 'Secours'], ['bible', 'bible', 'Bible'], ['plus', 'plus', 'Plus']];
 const ONGLET_DE = { jour: 'parcours', lire: 'parcours', purete: 'parcours', bilan: 'parcours', tenue: 'secours', releve: 'secours', prieres: 'secours', vague: 'secours', noter: 'secours', envies: 'secours', plans: 'secours', argent: 'secours', fiche: 'secours', carnet: 'plus', depart: 'plus' };
 // Ce qui s'ouvre même avant l'inscription : on ne fait jamais attendre quelqu'un qui est en danger.
-const LIBRES = ['secours', 'tenue', 'vague', 'bible', 'prieres', 'depart'];
+const LIBRES = ['relecture', 'secours', 'tenue', 'vague', 'bible', 'prieres', 'depart'];
 const positions = {};
 
 export function App() {
@@ -21,20 +21,33 @@ export function App() {
   }, []);
   const [a, b] = r, cle = r.join('/');
   useEffect(() => { scrollTo(0, ['', 'parcours', 'secours', 'plus'].includes(cle) ? positions[location.hash] || 0 : 0); }, [cle]);
-  if (!o.debut && !LIBRES.includes(a) && cle !== 'lire/urgence') return <Bienvenue />;
+  if (!o.debut && !LIBRES.includes(a) && cle !== 'lire/urgence') return <>{enRelecture() && <Bandeau o={o} />}<Bienvenue /></>;
   const ecrans = {
     parcours: () => <Parcours o={o} />, jour: () => <Jour o={o} n={Math.min(90, Math.max(1, +b || 1))} key={b} />, purete: () => <LeconPurete o={o} n={+b} key={b} />, lire: () => <Lire o={o} id={b} key={b} />, bilan: () => <Bilan o={o} j={+b} key={b} />,
     secours: () => <Secours o={o} />, tenue: () => <Tenir o={o} />, releve: () => <SeRelever o={o} deja={b === 'note'} />, prieres: () => <Prieres o={o} />, vague: () => <Vague o={o} />, noter: () => <Noter o={o} />, envies: () => <Envies o={o} />, plans: () => <Plans o={o} />, argent: () => <Argent o={o} />, fiche: () => <Fiche o={o} />,
-    bible: () => <Bible r={r} />, carnet: () => <Carnet o={o} />, plus: () => <Plus o={o} />, depart: () => <Depart o={o} />,
+    bible: () => <Bible r={r} />, carnet: () => <Carnet o={o} />, plus: () => <Plus o={o} />, relecture: () => <Relecture />, depart: () => <Depart o={o} />,
   };
   const ecran = (ecrans[a] || (() => <Accueil o={o} />))();
   const actif = cle === 'lire/urgence' ? 'secours' : ONGLET_DE[a] ?? a, racine = !b && !ONGLET_DE[a];
   return <>
     {!racine && <header class="haut"><button aria-label="Retour" onClick={() => (history.length > 1 ? history.back() : (location.hash = '#/' + (ONGLET_DE[a] || '')))}><Icone n="retour" /></button><b>Debout</b></header>}
-    {ecran}
+    {enRelecture() && a !== 'relecture' && <Bandeau o={o} jour={a === 'jour' ? Math.min(90, Math.max(1, +b || 1)) : 0} />}{ecran}
     {o.debut && <nav class="barre" aria-label="Menu">{ONGLETS.map(([l, i, t]) => <a href={'#/' + l} class={actif === l ? 'on' : ''} aria-current={actif === l ? 'page' : undefined}><Icone n={i} t={24} /><span>{t}</span></a>)}</nav>}
     <Fenetre />
   </>;
+}
+
+// Pour la personne qui a conçu l'application : tout ouvrir, dépendance par dépendance.
+function Bandeau({ o, jour }) {
+  return <div class="relit"><b>Relecture{o.combats.length ? ` : ${voies(o).map((v) => VOIES[v]).join(' et ')}` : ''}.</b>{jour > 1 && <a class="puce" href={'#/jour/' + (jour - 1)}>Jour {jour - 1}</a>}{jour > 0 && jour < 90 && <a class="puce" href={'#/jour/' + (jour + 1)}>Jour {jour + 1}</a>}<a class="puce" href="#/relecture">Changer</a></div>;
+}
+function Relecture() {
+  const [l, f] = useState([]), v = [...new Set(l.map((c) => COMBATS[c].voie))], lancer = (x) => { relire(x); location.hash = x ? '#/parcours' : '#/'; };
+  return <main class="page"><h1>Relecture.</h1><p>Ici, tout est ouvert : les lectures, les 90 jours, les bilans et les outils. Ce que tu essaies n'est pas enregistré, et ton vrai parcours ne change pas. Seuls les versets que tu marques dans la Bible sont gardés.</p>
+    <h2>Un seul combat.</h2><div class="liste">{Object.entries(COMBATS).map(([k, x]) => <button class="ligne" onClick={() => lancer([k])}><span><b>{x.nom}.</b></span><Icone n="chevron" /></button>)}</div>
+    <h2>Deux combats ensemble.</h2><p>Touche d'abord le principal, puis le second.</p><div class="puces">{Object.entries(COMBATS).map(([k, x]) => <button class="puce" aria-pressed={l.includes(k)} disabled={!l.includes(k) && v.length > 1} onClick={() => f(l.includes(k) ? l.filter((y) => y !== k) : [...l, k])}>{x.nom}</button>)}</div><button class="bouton" disabled={v.length < 2} onClick={() => lancer(l)}>Ouvrir ce parcours</button>
+    <h2>Comme une nouvelle personne.</h2><p>Tu vois l'accueil, le choix du combat et les questions de santé. Les jours s'ouvrent alors un par un.</p><button class="bouton contour" onClick={() => lancer(null)}>Voir le départ</button>
+    {enRelecture() && <button class="lien" onClick={async () => { await quitterRelecture(); location.hash = '#/'; }}>Quitter la relecture</button>}</main>;
 }
 
 function Bienvenue() {
@@ -227,14 +240,14 @@ function PageCarnet({ o, j }) {
 }
 
 function Plus({ o }) {
-  const [, f] = useState(0), regler = (c) => { appliquer(c); f((x) => x + 1); };
-  return <main class="page"><h1>Plus.</h1>
+  const [, f] = useState(0), touches = useRef(0), regler = (c) => { appliquer(c); f((x) => x + 1); };
+  return <main class="page"><h1 onClick={() => { if (++touches.current >= 5) location.hash = '#/relecture'; }}>Plus.</h1>
     <div class="liste"><Lien h="carnet" i="carnet" t="Mon carnet." s="Mes réponses, mes bilans, mes envies" /><Lien h="depart" i="parcours" t="Mes combats." s={combats(o).map((c) => COMBATS[c].nom).join(', ')} /></div>
     <h2>Pour durer.</h2><div class="liste">{['garder', 'accompagner', 'questions', 'urgence', 'sources'].map((id) => <a class="ligne" href={'#/lire/' + id}><span>{pt(doc(id).titre)}</span><Icone n="chevron" t={18} /></a>)}</div>
     {voies(o).includes('purete') && [['apres', 'Pour la pureté, aller plus loin.'], ['annexes', 'Pour la pureté, à garder sous la main.']].map(([g, t]) => <><h2>{t}</h2><div class="liste">{DOCS.filter((d) => d.groupe === g).map((d) => <a class="ligne" href={'#/lire/' + d.id}><span>{pt(d.titre.replace(/^(Annexe|Chapitre) \d — /, '').replace(/^FAQ — /, ''))}</span><Icone n="chevron" t={18} /></a>)}</div></>)}
     <h2>Mon affichage.</h2><section class="carte"><div class="choix" role="group" aria-label="Couleurs">{[['auto', 'Automatique'], ['clair', 'Clair'], ['sombre', 'Sombre']].map(([k, t]) => <button aria-pressed={reglages.theme === k} onClick={() => regler({ theme: k })}>{t}</button>)}</div>
       <div class="choix" role="group" aria-label="Taille du texte">{[[1, 'Texte normal'], [1.15, 'Grand'], [1.3, 'Très grand']].map(([k, t]) => <button aria-pressed={reglages.taille === k} onClick={() => regler({ taille: k })}>{t}</button>)}</div></section>
-    <h2>Mes réponses.</h2><section class="carte"><p>Avant de changer de téléphone, garde un fichier de tes réponses. <b>Ne le donne à personne.</b></p><button class="bouton contour" onClick={telecharger}>Garder un fichier</button><Reprise texte="Reprendre un fichier" />
-      <button class="lien rouge" onClick={async () => { if (confirm('Effacer tout ton parcours et toutes tes réponses de ce téléphone ? Tu ne pourras pas revenir en arrière.')) { await toutEffacer(); location.hash = '#/'; } }}>Tout effacer</button></section>
+    {!enRelecture() && <><h2>Mes réponses.</h2><section class="carte"><p>Avant de changer de téléphone, garde un fichier de tes réponses. <b>Ne le donne à personne.</b></p><button class="bouton contour" onClick={telecharger}>Garder un fichier</button><Reprise texte="Reprendre un fichier" />
+      <button class="lien rouge" onClick={async () => { if (confirm('Effacer tout ton parcours et toutes tes réponses de ce téléphone ? Tu ne pourras pas revenir en arrière.')) { await toutEffacer(); location.hash = '#/'; } }}>Tout effacer</button></section></>}
     <h2>À propos.</h2><section class="carte"><p>Par Yeshaya. Debout est gratuit, sans publicité et sans compte. L'application n'envoie rien : ni tes réponses, ni tes visites.</p><p>Ce parcours est spirituel. Il ne remplace pas un médecin ni un psychologue.</p><p>Nous écrire : <a href={'mailto:' + CONTACT}>{CONTACT}</a></p></section></main>;
 }

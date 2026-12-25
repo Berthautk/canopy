@@ -27,9 +27,13 @@ export const nomJour = (n) => 'jour-' + String(n).padStart(2, '0');
 const VIDE = { debut: null, faits: [], journal: {}, chutes: [], lus: [], dates: {}, ami: { nom: '', tel: '' },
   combats: [], produits: [], alertes: [], soignant: false, bilans: {}, petits: {}, envies: [], raisons: [], plans: [], argent: { semaine: 0, but: '' }, arrets: {} };
 const CLE = 'debout:parcours';
-let etat = VIDE; const abonnes = new Set();
+let etat = VIDE, relecture = false; const abonnes = new Set();
 const poser = (v) => { etat = v; abonnes.forEach((f) => f(v)); };
-const changer = (c) => { poser({ ...etat, debut: etat.debut || new Date().toISOString(), ...c }); return set(CLE, etat).catch(() => {}); };
+const changer = (c) => { poser({ ...etat, debut: etat.debut || new Date().toISOString(), ...c }); return relecture ? Promise.resolve() : set(CLE, etat).catch(() => {}); };
+// Relecture : parcourir toute l'application sans toucher au vrai parcours. Rien n'est enregistré tant qu'elle dure.
+export const enRelecture = () => relecture;
+export function relire(l) { relecture = true; poser(l ? { ...VIDE, debut: new Date().toISOString(), combats: l, faits: Array.from({ length: 90 }, (_, i) => i + 1) } : { ...VIDE }); }
+export async function quitterRelecture() { let v = VIDE; try { v = { ...VIDE, ...((await get(CLE)) || {}) }; } catch {} relecture = false; poser(v); }
 export async function demarrer() { try { poser({ ...VIDE, ...((await get(CLE)) || {}) }); } catch {} await Promise.all([chargerAnnotations(), chargerPosition()]); }
 export function useParcours() { const [v, f] = useState(etat); useEffect(() => { f(etat); abonnes.add(f); return () => abonnes.delete(f); }, []); return v; }
 
@@ -80,7 +84,7 @@ export const ALERTES = {
 export const PRODUITS = { cannabis: 'Le cannabis (chanvre, banga, haschich)', opioide: 'Le tramadol, la codéine ou un autre antidouleur fort', calmant: 'Des comprimés pour dormir ou se calmer (diazépam…)', stimulant: 'La cocaïne, le crack ou les amphétamines', solvant: "La colle, l'essence ou les solvants", autre: 'Un autre produit, ou je ne sais pas' };
 export const soignantDAbord = (o) => { const v = voies(o), a = o.alertes, p = v.includes('drogue') ? o.produits : []; return (v.includes('alcool') || v.includes('drogue')) && (a.some((x) => x !== 'mort') || ['opioide', 'calmant', 'autre'].some((x) => p.includes(x)) || (v.includes('alcool') && [0, 1, 2].reduce((s, i) => s + (o.bilans?.[0]?.r?.['alcool.' + i] || 0), 0) >= 10)); };
 export const garderAmi = (ami) => changer({ ami });
-export async function toutEffacer() { poser(VIDE); await Promise.all([CLE, 'debout:annotations', 'debout:lecture'].map((k) => del(k).catch(() => {}))); annotations.valeur = {}; }
+export async function toutEffacer() { if (relecture) return; poser(VIDE); await Promise.all([CLE, 'debout:annotations', 'debout:lecture'].map((k) => del(k).catch(() => {}))); annotations.valeur = {}; }
 
 // Sauvegarde : un fichier que la personne garde. On sait aussi lire une sauvegarde de Yeshaya (l'ancien parcours).
 const fichier = () => new File([JSON.stringify({ format: 'debout-parcours', version: 1, date: new Date().toISOString(), parcours: etat, versets: annotations.valeur })], `debout-${jourLocal()}.json`, { type: 'application/json' });
@@ -101,6 +105,7 @@ const nouveaux = (p) => ({
   argent: { semaine: nombre(p.argent?.semaine, 1e9), but: mot(p.argent?.but, 100) }, arrets: Object.fromEntries(Object.entries(objet(p.arrets)).filter(([c, d]) => COMBATS[c] && date(d))),
 });
 export async function reprendre(f) {
+  if (relecture) await quitterRelecture();
   let s; try { s = JSON.parse(await f.text()); } catch { throw new Error("Ce fichier n'est pas une sauvegarde."); }
   const p = s?.format === 'debout-parcours' ? s.parcours : s?.format === 'yeshaya-sauvegarde' ? s.donnees?.orizon : null;
   if (!p || typeof p !== 'object') throw new Error("Ce fichier ne contient pas de parcours de 90 jours.");
