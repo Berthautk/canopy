@@ -71,6 +71,15 @@
    ]
   ],
   [
+   "Supprimer vos données",
+   [
+    "Yeshaya n'a pas de compte : il n'y a donc pas de compte à supprimer. Voici comment effacer ce que vous avez envoyé.",
+    "Votre carnet de suivi : dans l'application, ouvrez « Accompagner », puis « Mon berger et mon code », puis « Arrêter le lien avec mon berger » ou « Tout effacer de ce téléphone ». Vos réponses sont effacées aussitôt du serveur.",
+    "Une demande de prière ou un message, ou si vous n'avez plus l'application : écrivez à {contact} avec le titre « Supprimer mes données Yeshaya ». Donnez le prénom utilisé et la date approximative de l'envoi, ou le code de votre suivi, pour que nous puissions retrouver ce qu'il faut effacer.",
+    "Le comptage de visites : arrêtez-le dans Paramètres → Compter ma visite. Ce qui est seulement sur votre téléphone disparaît quand vous effacez les données de l'application ou quand vous la désinstallez."
+   ]
+  ],
+  [
    "Vos droits",
    [
     "Selon la loi de votre pays (par exemple le Règlement général sur la protection des données dans l'Union européenne, ou les lois de protection des données personnelles en vigueur en Afrique), vous disposez notamment des droits d'accès, de rectification, d'effacement, d'opposition, de limitation et de retrait du consentement.",
