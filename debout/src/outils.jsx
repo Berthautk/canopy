@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import VERSETS from '../content/versets.json';
+import { lireReference } from './bible/references.js';
 import { useVoix, ecouter, pause, reprendreVoix, sauter, arreter } from './voix.js';
 
 const T = {
@@ -7,6 +8,11 @@ const T = {
   parcours: <><path d="M6 20c0-5 12-3 12-8S6 9 6 4" /><circle cx="6" cy="4" r="1.6" fill="currentColor" /><circle cx="6" cy="20" r="1.6" fill="currentColor" /></>,
   secours: <><path d="M12 3 4.5 6v5.5c0 4.6 3.2 7.8 7.5 9.5 4.3-1.7 7.5-4.9 7.5-9.5V6z" /><path d="M12 8.5v6M9 11.5h6" /></>,
   carnet: <><path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM6 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2M9.5 8H15M9.5 12H15" /></>,
+  bible: <><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z" /><path d="M12 6.5v13" /></>,
+  livres: <><rect x="4" y="4" width="7" height="7" rx="1.5" /><rect x="13" y="4" width="7" height="7" rx="1.5" /><rect x="4" y="13" width="7" height="7" rx="1.5" /><rect x="13" y="13" width="7" height="7" rx="1.5" /></>,
+  loupe: <><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></>, coeur: <path d="M12 20S4 15 4 9.3A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.3C20 15 12 20 12 20z" />,
+  copier: <><rect x="8" y="8" width="12" height="12" rx="2" /><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" /></>, partager: <><path d="M12 15V4M8 7.5 12 4l4 3.5" /><path d="M6 12v7h12v-7" /></>,
+  image: <><rect x="4" y="5" width="16" height="14" rx="2" /><path d="m5 17 5-5 4 4 2-2 3 3" /></>, agrandir: <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />, vague: <path d="M2 14c3 0 3-5 6-5s3 5 6 5 3-5 6-5M2 19c3 0 3-3 6-3s3 3 6 3 3-3 6-3" />, soin: <><rect x="4" y="4" width="16" height="16" rx="4" /><path d="M12 8v8M8 12h8" /></>,
   plus: <><path d="M4 7h16M4 12h16M4 17h16" /></>,
   retour: <path d="M19 12H5M12 19l-7-7 7-7" />, chevron: <path d="m9 6 6 6-6 6" />, fait: <path d="m5 12.5 4.5 4.5L19 7.5" />,
   cadenas: <><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></>,
@@ -27,10 +33,13 @@ export function Fenetre() {
   if (!r) return null;
   return <div class="voile" onClick={() => f(null)}><section class="fenetre" role="dialog" aria-label={r} onClick={(e) => e.stopPropagation()}>
     <header><h2>{pt(r)}</h2><button aria-label="Fermer" onClick={() => f(null)}><Icone n="fermer" /></button></header>
-    {VERSETS[r].map(([n, t]) => <p><sup>{n}</sup> {t}</p>)}<small>Louis Segond 1910</small></section></div>;
+    {VERSETS[r].map(([n, t]) => <p><sup>{n}</sup> {t}</p>)}<small>Louis Segond 1910</small><a class="bouton contour" href={((x) => `#/bible/lire/${x.code}/${x.c}/${x.v}`)(lireReference(r))}>Lire dans la Bible</a></section></div>;
 }
 const RE = /((?:Cantique des cantiques|(?:[1-3]\s?)?[A-ZÉÈ][a-zéèëêïîôûüç]+\.?)\s\d{1,3}:\d{1,3}(?:\s?[-–]\s?\d{1,3})?)/g;
-export const Texte = ({ x }) => insecables(x).split(RE).map((m, i) => { const k = m.replace(/\s/g, ' '); return i % 2 && VERSETS[k] ? <button class="ref" onClick={() => ouvrir(k)}>{m}</button> : m; });
+const Refs = ({ x }) => insecables(x).split(RE).map((m, i) => { const k = m.replace(/\s/g, ' '); return i % 2 && VERSETS[k] ? <button class="ref" onClick={() => ouvrir(k)}>{m}</button> : m; });
+
+// **gras** et références à toucher.
+export const Texte = ({ x }) => x.split('**').map((m, i) => (i % 2 ? <b><Refs x={m} /></b> : <Refs x={m} />));
 
 export function useTexte(charge, cle) {
   const [e, f] = useState({});

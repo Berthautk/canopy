@@ -9,9 +9,9 @@ const { lireReference, PAR_CODE } = await import(pathToFileURL(f));
 export const RE = /((?:Cantique des cantiques|(?:[1-3]\s?)?[A-ZÉÈ][a-zéèëêïîôûüç]+\.?)\s\d{1,3}:\d{1,3}(?:\s?[-–]\s?\d{1,3})?)/g;
 const livres = {}, bible = (code) => (livres[code] ||= JSON.parse(readFileSync(R + 'public/bible/' + readdirSync(R + 'public/bible').find((x) => x.endsWith(`-${code}.json`)), 'utf8')).chapitres);
 const sortie = {}; let rates = [];
-for (const n of readdirSync(C + 'textes')) {
-  const d = JSON.parse(readFileSync(C + 'textes/' + n, 'utf8'));
-  for (const b of [...(d.intro_phase || []), ...d.blocs]) for (const m of b.x.matchAll(RE)) {
+for (const n of [...readdirSync(C + 'textes').map((x) => 'textes/' + x), ...readdirSync(C + 'voie').map((x) => 'voie/' + x)]) {
+  const d = JSON.parse(readFileSync(C + n, 'utf8'));
+  for (const b of [...(d.intro_phase || []), ...d.blocs, ...Object.values(d.ajouts || {}).flat().map((x) => ({ x }))]) for (const m of `${b.x} ${b.r || ''}`.matchAll(RE)) {
     const cle = m[0].replace(/\s/g, ' '), r = lireReference(cle);
     if (!r?.v) { rates.push(cle); continue; }
     sortie[cle] = Array.from({ length: (r.fin || r.v) - r.v + 1 }, (_, i) => [r.v + i, bible(r.code)[r.c - 1][r.v + i - 1]]);

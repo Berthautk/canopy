@@ -6,7 +6,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig({
   plugins: [preact(), VitePWA({
     registerType: 'autoUpdate', injectRegister: false, manifest: false,
-    workbox: { clientsClaim: true, skipWaiting: true, globPatterns: ['**/*.{js,css,html,woff2,png,webmanifest}'], navigateFallback: '/index.html' },
+    workbox: { runtimeCaching: [{ urlPattern: ({ url }) => url.pathname.startsWith('/bible/'), handler: 'CacheFirst', options: { cacheName: 'debout-bible' } }], clientsClaim: true, skipWaiting: true, globPatterns: ['**/*.{js,css,html,woff2,png,webmanifest}'], navigateFallback: '/index.html', navigateFallbackDenylist: [/^\/bible\//] },
   })],
   build: { target: 'es2019', assetsInlineLimit: 0, assetsDir: 'app' },
 });

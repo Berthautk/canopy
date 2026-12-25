@@ -16,3 +16,6 @@
   Cache-Control: no-cache
 /manifest.webmanifest
   Cache-Control: no-cache
+
+/bible/*
+  Cache-Control: public, max-age=604800
