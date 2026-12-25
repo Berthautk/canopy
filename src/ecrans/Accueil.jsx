@@ -18,7 +18,7 @@ import { Icone, Vignette } from '../composants/Icone.jsx';
 import { Carrousel, Diapo } from '../composants/Carrousel.jsx';
 import { ReprendreLecture, lectureAReprendre } from './bible/ReprendreLecture.jsx';
 import { positionLecture, lectureFermee } from '../donnees/annotations.js';
-import { ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS } from '../donnees/contenu.js';
+import { ENSEIGNEMENTS, NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS, ouvrirProgrammes, messageDeLAn } from '../donnees/contenu.js';
 import { themeDuJour, numeroDuJour, dateLongue, ficheDuJour, suffixeTour } from '../donnees/priereDuJour.js';
 import { parcours } from '../donnees/priere.js';
 import { lectures } from '../donnees/lectures.js';
@@ -55,6 +55,13 @@ const VITRINES = [
 
 // Sur l'accueil, une bannière qui défile : les deux vitrines, puis l'enseignement du jour. Celui-ci est pris dans une série suivie si la personne en suit une, sinon dans son niveau.
 function Vitrines() {
+  // À l'heure prévue (ou au retour sur l'application), un message programmé apparaît sans rien toucher.
+  const [, refaire] = useState(0);
+  useEffect(() => {
+    const f = () => { if (!document.hidden && ouvrirProgrammes()) refaire((n) => n + 1); };
+    f(); const t = setInterval(f, 30000); document.addEventListener('visibilitychange', f);
+    return () => { clearInterval(t); document.removeEventListener('visibilitychange', f); };
+  }, []);
   const jour = jourNumero(), par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
   let suivies = [], niv = 'fondations';
   try { suivies = JSON.parse(localStorage.getItem('yeshaya:series-suivies') || '[]'); niv = localStorage.getItem('yeshaya:niveau-grandir') || niv; } catch { /* stockage indisponible */ }
@@ -62,7 +69,9 @@ function Vitrines() {
   const liste = (n?.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
   const e = liste.length ? liste[(jour + NIVEAUX.indexOf(n) * 7) % liste.length] : null;
   const diapos = VITRINES.map(([id, badge, texte]) => par[id] && <Diapo lien={'#/grandir/enseignement/' + id} image={par[id].image} badge={badge} titre={par[id].titre} texte={texte} />);
-  if (e && !VITRINES.some(([id]) => id === e.id)) diapos.push(<Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} badge={'Enseignement du jour · ' + n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min' : null} />);
+  const an = messageDeLAn();
+  if (an) diapos.unshift(<Diapo lien={'#/grandir/enseignement/' + an.id} image={an.image} badge={an.serie} titre={an.titre} texte={`Bonne année ! Lecture : ${an.lecture_minutes} min`} />);
+  if (e && e !== an && !VITRINES.some(([id]) => id === e.id)) diapos.push(<Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} badge={'Enseignement du jour · ' + n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min' : null} />);
   return (
     <section class="mq-vitrines" aria-label="À écouter aujourd'hui">
       <Entete titre="À écouter aujourd'hui" lien="#/grandir" suite="Tous les niveaux" />

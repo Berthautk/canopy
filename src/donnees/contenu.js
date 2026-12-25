@@ -15,7 +15,19 @@ export const CHEMIN_DU_SALUT = fichiers['/content/chemin-du-salut.json'];
 export const VERSETS_DU_JOUR = fichiers['/content/versets-du-jour.json']?.versets ?? [];
 export const PLANS = fichiers['/content/plans/plans.json']?.plans ?? [];
 // Les exemples de démonstration (faux audios) ne sont plus affichés.
-export const ENSEIGNEMENTS = [...INDEX_ENSEIGNEMENTS].filter((e) => !e.exemple).sort((a, b) => (b.date_ajout || '').localeCompare(a.date_ajout || '') || a.titre.localeCompare(b.titre));
+// Un enseignement avec « visible_des » (heure du téléphone, ex. 2027-01-01T06:00) reste invisible jusqu'à cette heure, puis s'ouvre tout seul, même sans réseau.
+// Avant l'heure, seule son adresse directe permet de le relire.
+export const estOuvert = (x, d = new Date()) => !x.visible_des || d >= new Date(x.visible_des);
+export const ENSEIGNEMENTS = [...INDEX_ENSEIGNEMENTS].filter((e) => !e.exemple && estOuvert(e)).sort((a, b) => (b.date_ajout || '').localeCompare(a.date_ajout || '') || a.titre.localeCompare(b.titre));
+const EN_ATTENTE = INDEX_ENSEIGNEMENTS.filter((e) => !estOuvert(e));
+// Si l'application est restée ouverte pendant l'heure prévue : on ajoute l'enseignement à la liste. Renvoie vrai si quelque chose s'est ouvert.
+export function ouvrirProgrammes() {
+  let ouvert = false;
+  for (let i = EN_ATTENTE.length - 1; i >= 0; i--) if (estOuvert(EN_ATTENTE[i])) { ENSEIGNEMENTS.unshift(...EN_ATTENTE.splice(i, 1)); ouvert = true; }
+  return ouvert;
+}
+// Le message de l'année : en tête de l'accueil jusqu'à la date prévue, puis il reste dans les enseignements.
+export const messageDeLAn = (d = new Date()) => ENSEIGNEMENTS.find((e) => e.visible_accueil_jusqu_au && d <= new Date(e.visible_accueil_jusqu_au));
 // Nos propres enseignements sont signés « Par Yeshaya ».
 export const estDeNous = (a) => !a || /Yeshaya$/.test(a);
 export const nomAuteur = (a) => (estDeNous(a) ? 'Par Yeshaya' : a);

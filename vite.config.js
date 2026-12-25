@@ -8,7 +8,7 @@ import { join, relative } from 'node:path';
 // Index des enseignements : seules les informations de la liste (titre, auteur, résumé…) entrent dans l'app.
 // Le texte complet de chaque enseignement est un fichier séparé, téléchargé à l'ouverture (dossier dist/contenus/).
 const CHAMPS_INDEX = ['id', 'titre', 'theme', 'serie', 'auteur', 'resume', 'image', 'lecture_minutes', 'video', 'audio', 'duree',
-  'exemple', 'date_ajout', 'autorisation'];
+  'exemple', 'visible_des', 'visible_accueil_jusqu_au', 'date_ajout', 'autorisation'];
 function indexEnseignements() {
   const ID = 'virtual:enseignements-index', RID = '\0' + ID, racine = new URL('./content/enseignements', import.meta.url).pathname;
   const fichiers = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? fichiers(p) : p.endsWith('.json') ? [p] : []; });

@@ -3,10 +3,12 @@ import { Icone } from '../composants/Icone.jsx';
 import { signal, useSignal } from '../outils/signal.js';
 import { publications, chargerPublications, GENRES } from '../donnees/publications.js';
 import { PublicationCarte } from './Publications.jsx';
+import { estOuvert } from '../donnees/contenu.js';
 import NOUVEAUTES from '../../content/nouveautes.json';
 
 const CLE = 'yeshaya:nouveautes-vu';
-export const ELEMENTS = NOUVEAUTES.elements;
+// Une nouveauté avec « visible_des » attend son heure, comme l'enseignement qu'elle annonce.
+export const ELEMENTS = NOUVEAUTES.elements.filter((x) => estOuvert(x));
 const lire = () => { try { return localStorage.getItem(CLE) || ''; } catch { return ''; } };
 export const dernierVu = signal(lire());
 // Y a-t-il du nouveau depuis la dernière visite de la page ?
