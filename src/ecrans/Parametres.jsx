@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { VERSION_PLAY } from '../outils/play.js';
 import { Icone } from '../composants/Icone.jsx';
 import { choisirComptage } from '../donnees/mesure.js';
 import { reglages, modifierReglages, COULEURS_MOT } from '../donnees/reglages.js';
@@ -218,8 +219,8 @@ export function Parametres() {
         <p class="param-apercu">« <span style={{ color: 'var(--mot-lu)' }}>Car Dieu a tant</span> <mark style={{ background: 'var(--mot-fond)', color: 'var(--mot-texte)', borderRadius: '4px', padding: '0 2px' }}>aimé</mark> le monde… »</p>
       </div>
 
-      <h2 class="titre-section">Discrétion</h2>
-      <ModeDiscret />
+      {(!VERSION_PLAY || discret.valeur.actif) && <><h2 class="titre-section">Discrétion</h2>
+      <ModeDiscret /></>}
 
       <h2 class="titre-section">Mes données</h2>
       <div class="liste">

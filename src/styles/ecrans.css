@@ -468,28 +468,18 @@
 .courbe figcaption { font-size: .8rem; color: var(--texte-doux); display: flex; justify-content: space-between; margin-top: 4px; }
 .courbe figcaption b { color: var(--titre); }
 
-/* ORIZON · Vaincre en 90 jours */
-.orizon-hero { margin: 12px 0; padding: 18px 16px; border-radius: var(--rayon); background: linear-gradient(135deg, #14213A, #1B2D50); color: #fff; text-align: center; }
-.orizon-hero h2 { color: #fff; margin: 10px 0 8px; }
-.orizon-hero__marque { color: var(--or); margin: 0; font-size: 1.05rem; }
-.orizon-hero__marque .nom-logo { margin: 0 auto; }
-.orizon-hero__verset { font-style: italic; color: #EBD29B; margin: 8px 0 0; }
-.orizon-grille { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
-.orizon-case { aspect-ratio: 1; border-radius: 10px; display: grid; place-items: center; font-weight: 700; text-decoration: none; font-size: .9rem; }
-.orizon-case--structure { background: #1B2D50; color: #fff; }
-.orizon-case--pratique { background: var(--surface-2, #F3E9D2); color: var(--titre); border: 1px solid var(--bord); }
-.orizon-case--sabbat { background: #F3E9D2; color: #14213A; }
-.orizon-case--fait { background: #2e9d5b !important; color: #fff !important; }
-.orizon-case--courant { outline: 3px solid var(--or); outline-offset: 2px; }
-.orizon-jour__phase { color: var(--accent-texte); font-weight: 600; margin: 14px 4px 2px; font-size: .85rem; }
-.orizon-jour__titre { margin: 0 4px 8px; }
-.orizon-texte .orizon-p { line-height: 1.65; margin: 0 4px 12px; }
-.orizon-sous { margin: 22px 4px 8px; color: var(--titre); font-size: 1.05rem; border-bottom: 2px solid var(--or); padding-bottom: 4px; }
-.orizon-li { line-height: 1.6; margin: 0 4px 8px; padding-left: 14px; border-left: 3px solid var(--or); }
-.orizon-cit { margin: 10px 4px 14px; padding: 10px 14px; background: var(--surface); border-radius: 10px; font-style: italic; line-height: 1.6; border-left: 4px solid var(--or-fonce); }
-.orizon-journal { margin: 0 0 12px; }
-.orizon-journal textarea { margin-top: 4px; }
-.orizon-nav { display: flex; justify-content: space-between; gap: 6px; margin: 14px 0; }
+/* Textes et calendrier des programmes de prière */
+.pq-grille { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.pq-case { aspect-ratio: 1; border-radius: 10px; display: grid; place-items: center; font-weight: 700; text-decoration: none; font-size: .9rem; }
+.pq-case--structure { background: #1B2D50; color: #fff; }
+.pq-case--fait { background: #2e9d5b !important; color: #fff !important; }
+.pq-case--courant { outline: 3px solid var(--or); outline-offset: 2px; }
+.pq-jour__phase { color: var(--accent-texte); font-weight: 600; margin: 14px 4px 2px; font-size: .85rem; }
+.pq-jour__titre { margin: 0 4px 8px; }
+.pq-texte .pq-p { line-height: 1.65; margin: 0 4px 12px; }
+.pq-sous { margin: 22px 4px 8px; color: var(--titre); font-size: 1.05rem; border-bottom: 2px solid var(--or); padding-bottom: 4px; }
+.pq-li { line-height: 1.6; margin: 0 4px 8px; padding-left: 14px; border-left: 3px solid var(--or); }
+.pq-cit { margin: 10px 4px 14px; padding: 10px 14px; background: var(--surface); border-radius: 10px; font-style: italic; line-height: 1.6; border-left: 4px solid var(--or-fonce); }
 
 .formation { list-style: none; padding: 0; margin: 8px 0 0; }
 .formation__lecon a, .formation__lecon > span { display: flex; align-items: center; gap: 10px; padding: 8px 2px; border-bottom: 1px solid var(--bord); text-decoration: none; color: inherit; }
@@ -569,24 +559,14 @@
 .aujourdhui__carte svg { color: var(--accent-texte); }
 .aujourdhui__carte span { font-size: .8rem; color: var(--texte-doux); line-height: 1.3; }
 
-/* ORIZON : parcours guidé */
-.orizon-etapes { list-style: none; margin: 0; padding: 6px; display: grid; gap: 4px; }
-.orizon-etape { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 12px; color: var(--titre); }
-.orizon-etape > span:nth-child(2) { flex: 1; }
-.orizon-etape__num { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .85rem; background: var(--surface-2, #eee); }
-.orizon-etape--lu .orizon-etape__num { background: #2E9E5B; color: #fff; }
-.orizon-etape--active { background: var(--or); color: var(--bleu-nuit, #14213A); font-weight: 600; }
-.orizon-etape--active .orizon-etape__num { background: var(--principal); color: var(--or); }
-.orizon-etape--fermee { opacity: .45; }
-.orizon-case--fermee { opacity: .35; filter: grayscale(1); }
-.orizon-attente { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 10px; border-radius: 12px; background: var(--surface-2, #F3E9D2); }
+.pq-case--fermee { opacity: .35; filter: grayscale(1); }
+.pq-attente { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 10px; border-radius: 12px; background: var(--surface-2, #F3E9D2); }
 .section-ens__image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; margin: 18px 0 10px; box-shadow: var(--ombre); }
 /* Jeûner et prier pour quelqu'un */
 .pq-tete { text-align: center; border: 2px solid var(--or); }
 .pq-etapes { display: grid; gap: 6px; }
 .pq-etape { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--bord); background: var(--surface); color: var(--titre); text-align: left; font-weight: 600; }
 .pq-etape--active { background: var(--principal); color: #fff; border-color: var(--bleu-nuit, #14213A); }
-.pq-etape--active .orizon-etape__num { background: var(--or); color: var(--bleu-nuit, #14213A); }
 .pq-jour { text-align: center; }
 .pq-jour__n { font-family: var(--police-titre); font-size: 1.8rem; font-weight: 700; color: var(--titre); margin: 4px 0 8px; }
 .pq-jour__n span { font-size: 1rem; color: var(--texte-doux); font-weight: 500; }

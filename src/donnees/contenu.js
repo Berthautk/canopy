@@ -4,7 +4,7 @@ import { urlAudio } from './config.js';
 // Ces fichiers ne contiennent que des RÉFÉRENCES bibliques : le texte est toujours lu dans la Bible LSG 1910.
 import INDEX_ENSEIGNEMENTS from 'virtual:enseignements-index';
 // Les enseignements ne sont pas chargés ici (voir INDEX_ENSEIGNEMENTS et chargerEnseignement) : seuls les autres contenus le sont.
-const fichiers = import.meta.glob(['/content/**/*.json', '!/content/_modeles/**', '!/content/enseignements/**', '!/content/orizon/**', '!/content/programmes/**', '!/content/accompagnement/**', '!/content/islam/**', '!/content/prieres-lecons/**', '!/content/priere-paul/**', '!/content/quiz/**', '!/content/jeux/qui-suis-je.json', '!/content/jeux/remets-dans-l-ordre.json'], { eager: true, import: 'default' });
+const fichiers = import.meta.glob(['/content/**/*.json', '!/content/_modeles/**', '!/content/enseignements/**', '!/content/programmes/**', '!/content/accompagnement/**', '!/content/islam/**', '!/content/prieres-lecons/**', '!/content/priere-paul/**', '!/content/quiz/**', '!/content/jeux/qui-suis-je.json', '!/content/jeux/remets-dans-l-ordre.json'], { eager: true, import: 'default' });
 const corpsEnseignements = import.meta.glob('/content/enseignements/**/*.json', { import: 'default' });   // un fichier séparé par enseignement
 const dossier = (d) => Object.entries(fichiers).filter(([k]) => k.startsWith(`/content/${d}/`)).map(([, v]) => v);
 
@@ -64,21 +64,18 @@ for (const n of NIVEAUX) n.etapes ||= (n.groupes?.length ? n.groupes : [{ titre:
 export const suiteDuNiveau = (n) => {
   const existe = new Set(ENSEIGNEMENTS.map((e) => e.id)), titreDe = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e.titre]));
   let num = 0;
-  // Un élément est un enseignement (par défaut), une leçon de « Découvrir Jésus » (dj), un jour de « Nouveau converti » (nc) ou le parcours des 90 jours (orizon).
+  // Un élément est un enseignement (par défaut), une leçon de « Découvrir Jésus » (dj) ou un jour de « Nouveau converti » (nc).
   return n.etapes.flatMap((et, ei) => et.items.filter((x) => x.type || existe.has(x.id)).map((x) => ({ num: ++num, id: x.id, type: x.type || 'ens', n: x.n, titre: (x.type === 'nc' ? NOUVEAU_CONVERTI.find((j) => j.jour === x.n)?.titre : x.type === 'dj' ? DECOUVRIR_JESUS.find((j) => j.jour === x.n)?.titre : null) || x.titre || titreDe[x.id], etape: ei })));
 };
 // Où se trouve un enseignement : son niveau et son numéro (ENS3).
 export const numeroEns = (id) => { for (const n of NIVEAUX) { const s = suiteDuNiveau(n).find((x) => x.id === id); if (s) return { niv: n.id, nom: n.nom, num: s.num }; } return null; };
-export const lienDe = (x) => (x.type === 'nc' ? '#/grandir/nouveau-converti/' + x.n : x.type === 'dj' ? '#/grandir/decouvrir-jesus/' + x.n : x.type === 'orizon' ? '#/orizon' : '#/grandir/enseignement/' + x.id);
-export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: null, orizon: 'Parcours guidé de 90 jours' };
+export const lienDe = (x) => (x.type === 'nc' ? '#/grandir/nouveau-converti/' + x.n : x.type === 'dj' ? '#/grandir/decouvrir-jesus/' + x.n : '#/grandir/enseignement/' + x.id);
+export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: null };
 // Où se trouve un élément (leçon, jour…) dans la suite d'un niveau : { niveau, suite, i }.
 export const placeDans = (type, n) => { for (const niv of NIVEAUX) { const suite = suiteDuNiveau(niv), i = suite.findIndex((x) => x.type === type && x.n === n); if (i >= 0) return { niveau: niv, suite, i }; } return null; };
-export const ORIZON = fichiers['/content/orizon-index.json'];
 export const POUR_QUELQUUN = fichiers['/content/programmes-index.json'];
 const corpsProgrammes = import.meta.glob('/content/programmes/*.json', { import: 'default' });   // textes des programmes, chargés à l'ouverture
 export const chargerProgramme = (id) => corpsProgrammes[`/content/programmes/${id}.json`]?.() ?? Promise.reject(new Error('introuvable'));
-const corpsOrizon = import.meta.glob('/content/orizon/*.json', { import: 'default' });   // texte du parcours, chargé à l'ouverture
-export const chargerOrizon = (nom) => corpsOrizon[`/content/orizon/${nom}.json`]?.() ?? Promise.reject(new Error('introuvable'));
 export const ACCOMPAGNEMENT = fichiers['/content/series/accompagnement.json'];
 const corpsAccompagnement = import.meta.glob('/content/accompagnement/*.json', { import: 'default' });   // fiches d'accompagnement, chargées à l'ouverture
 export const chargerFiche = (id) => corpsAccompagnement[`/content/accompagnement/${id}.json`]?.() ?? Promise.reject(new Error('introuvable'));

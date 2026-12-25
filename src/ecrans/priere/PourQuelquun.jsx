@@ -16,10 +16,10 @@ const etapeDe = (id) => I.etapes.find((e) => e.id === id) || I.etapes[0];
 
 function Bloc({ b, c }) {
   const x = adapter(b.x, c);
-  if (b.t === 'h') return <h3 class="orizon-sous">{x}</h3>;
-  if (b.t === 'li') return <p class="orizon-li">{x}</p>;
-  if (b.t === 'cit') return <blockquote class="orizon-cit"><TexteRefs texte={x} /></blockquote>;
-  return <p class="orizon-p"><TexteRefs texte={x} /></p>;
+  if (b.t === 'h') return <h3 class="pq-sous">{x}</h3>;
+  if (b.t === 'li') return <p class="pq-li">{x}</p>;
+  if (b.t === 'cit') return <blockquote class="pq-cit"><TexteRefs texte={x} /></blockquote>;
+  return <p class="pq-p"><TexteRefs texte={x} /></p>;
 }
 
 // Une carte de programme (choix ou changement de programme).
@@ -116,7 +116,7 @@ export function PourQuelquun({ jour }) {
         <p class="pq-jour__n">Jour {n} <span>sur {e.duree}</span></p>
         <div class="progression"><span style={{ width: (faits.length / e.duree) * 100 + '%' }} /></div>
         {et === 'demain'
-          ? <p class="orizon-attente" style="margin-top:10px"><Icone nom="cadenas" taille={18} /> Tu as prié aujourd'hui. Le jour {n} s'ouvrira demain, après minuit.</p>
+          ? <p class="pq-attente" style="margin-top:10px"><Icone nom="cadenas" taille={18} /> Tu as prié aujourd'hui. Le jour {n} s'ouvrira demain, après minuit.</p>
           : <a class="bouton bouton--or" style="width:100%;margin-top:10px" href={'#/priere/pour-quelqu-un/jour/' + n}><Icone nom="lecture" taille={20} /> Prier le jour {n}</a>}
       </section>
       <p class="niveau-description">{adapter(e.description, c)}</p>
@@ -127,10 +127,10 @@ export function PourQuelquun({ jour }) {
       </details>
 
       <h2 class="titre-section">Tous les jours</h2>
-      <div class="orizon-grille">
+      <div class="pq-grille">
         {Array.from({ length: e.duree }, (_, k) => k + 1).map((j) => {
           const s = bloque && !faits.includes(j) ? 'ferme' : etatJourPQ(e.id, j, c);
-          const cl = 'orizon-case orizon-case--structure' + (faits.includes(j) ? ' orizon-case--fait' : '') + (j === n && s === 'ouvert' ? ' orizon-case--courant' : '') + (s !== 'ouvert' ? ' orizon-case--fermee' : '');
+          const cl = 'pq-case pq-case--structure' + (faits.includes(j) ? ' pq-case--fait' : '') + (j === n && s === 'ouvert' ? ' pq-case--courant' : '') + (s !== 'ouvert' ? ' pq-case--fermee' : '');
           return s === 'ouvert' ? <a class={cl} href={'#/priere/pour-quelqu-un/jour/' + j}>{j}</a> : <span class={cl} aria-disabled="true">{j}</span>;
         })}
       </div>
@@ -173,20 +173,20 @@ function JourPQ({ n, c }) {
       <p class="guide-phase"><Icone nom="coeur" taille={18} /><span><b>Courage pour aujourd'hui.</b> {a(j.courage)}</span></p>
       <h3 class="pq-moment">1 · Le matin, avant 6 h</h3>
       <p class="ligne__titre">Le texte du jour : <TexteRefs texte={j.ref} /></p>
-      <blockquote class="orizon-cit">« {a(j.citation, true)} »</blockquote>
-      <p class="orizon-p"><b>Méditation (5 à 10 minutes).</b> {a(j.meditation)}</p>
+      <blockquote class="pq-cit">« {a(j.citation, true)} »</blockquote>
+      <p class="pq-p"><b>Méditation (5 à 10 minutes).</b> {a(j.meditation)}</p>
       <p class="ligne__titre">Les sept proclamations du matin, à voix haute</p>
       <ol class="pq-liste">{d.matin.map((x) => <li><TexteRefs texte={a(x)} /></li>)}</ol>
-      <p class="orizon-p">À 6 h, confie ta journée à Dieu et commence le jeûne jusqu'à 18 h.</p>
+      <p class="pq-p">À 6 h, confie ta journée à Dieu et commence le jeûne jusqu'à 18 h.</p>
       <h3 class="pq-moment">2 · Dans la journée, de 6 h à 18 h</h3>
-      <p class="orizon-p">Prie pour {c.nom} chaque fois que tu le peux. Bois de l'eau. Quand la faim se fait sentir, transforme-la en prière.</p>
+      <p class="pq-p">Prie pour {c.nom} chaque fois que tu le peux. Bois de l'eau. Quand la faim se fait sentir, transforme-la en prière.</p>
       <p class="pq-cri"><b>Cri du jour :</b> {a(j.cri)}</p>
-      <p class="orizon-p">À 18 h, romps le jeûne doucement : de l'eau, un fruit, puis un repas léger.</p>
+      <p class="pq-p">À 18 h, romps le jeûne doucement : de l'eau, un fruit, puis un repas léger.</p>
       <h3 class="pq-moment">3 · Le soir</h3>
-      <p class="orizon-p"><b>Question de partage :</b> {a(j.question)}</p>
+      <p class="pq-p"><b>Question de partage :</b> {a(j.question)}</p>
       <p class="ligne__titre">Les sept proclamations du soir</p>
       <ol class="pq-liste">{d.soir.map((x) => <li><TexteRefs texte={a(x)} /></li>)}</ol>
-      <p class="orizon-p">Priez ensemble selon le cri du jour, puis rendez grâce d'avance. Avant de dormir : « {a('{nom} vivra et ne mourra pas, et {il} racontera les œuvres de l\'Éternel.')} » (Psaume 118:17)</p>
+      <p class="pq-p">Priez ensemble selon le cri du jour, puis rendez grâce d'avance. Avant de dormir : « {a('{nom} vivra et ne mourra pas, et {il} racontera les œuvres de l\'Éternel.')} » (Psaume 118:17)</p>
     </>;
   } else if ((e.format || e.id) === 'veille') {
     guide = { introduction: `Texte du jour, ${j.refs} : ${a(j.citation, true)} ${a(j.partage)} Ce que je contemple de Dieu : ${a(j.contemple)}`,
@@ -198,22 +198,22 @@ function JourPQ({ n, c }) {
         <li><b>Louange et adoration</b> : quelques chants ; on loue avant de demander.</li>
       </ol>
       <h3 class="pq-moment">4 · Le texte du jour : <TexteRefs texte={j.refs} /></h3>
-      <blockquote class="orizon-cit">« {a(j.citation, true)} »</blockquote>
+      <blockquote class="pq-cit">« {a(j.citation, true)} »</blockquote>
       <h3 class="pq-moment">5 · Partage</h3>
-      <p class="orizon-p">{a(j.partage)}</p>
+      <p class="pq-p">{a(j.partage)}</p>
       <p class="pq-cri"><b>Ce que je contemple de Dieu :</b> {a(j.contemple)}</p>
       <h3 class="pq-moment">6 · Prière, supplication et action de grâce</h3>
       <ul class="pq-liste">{j.prieres.map((x) => <li>{a(x)}</li>)}</ul>
       <p class="pq-cri"><b>Pour la gloire de Dieu :</b> {a(j.axe)}</p>
       <h3 class="pq-moment">7 · Prière de clôture</h3>
-      <p class="orizon-p">Bénédiction finale, et engagement à se retrouver demain.</p>
+      <p class="pq-p">Bénédiction finale, et engagement à se retrouver demain.</p>
     </>;
   } else if (j.type === 'nuit') {
     guide = { introduction: `${a(j.intro)} ${a(j.comment)}`, etapes: j.creneaux.map((k) => ({ titre: `${k.heure.replace('–', ' à ')} : ${k.titre}`, sujets: k.puces.map(S) })) };
     contenu = <>
-      <p class="orizon-p">{a(j.intro)}</p>
+      <p class="pq-p">{a(j.intro)}</p>
       <p class="guide-phase"><Icone nom="info" taille={18} /><span><b>Comment mener cette nuit.</b> {a(j.comment)}</span></p>
-      <p class="orizon-p"><b>Lecture du jour :</b> {j.lecture}</p>
+      <p class="pq-p"><b>Lecture du jour :</b> {j.lecture}</p>
       {j.creneaux.map((k) => <section class="pq-creneau"><h3 class="pq-moment">{k.heure} · {k.titre}</h3>{k.refs && <p class="ligne__desc"><TexteRefs texte={k.refs.replace(/(\d)\.(\d)/g, '$1:$2')} /></p>}<ul class="pq-liste">{k.puces.map((x) => <li>{a(x)}</li>)}</ul></section>)}
     </>;
   } else if (j.type === 'louange') {
@@ -222,22 +222,22 @@ function JourPQ({ n, c }) {
   } else {
     guide = { introduction: `${a(j.ouverture)} Texte du jour, ${j.ref} : ${a(j.citation, true)} ${a(j.partage)}`, etapes: j.volets.map((v) => ({ titre: casse(v.titre), sujets: v.puces.map(S) })) };
     contenu = <>
-      <h3 class="pq-moment">1 · Prière d'ouverture et repentance</h3><p class="orizon-p">{a(j.ouverture)}</p>
-      <h3 class="pq-moment">2 · Les nouvelles et le suivi</h3><p class="orizon-p">As-tu lu le passage d'hier ? Qu'en as-tu retenu ? As-tu prié seul dans la journée ? As-tu écouté un enseignement ?</p>
-      <h3 class="pq-moment">3 · Louange et adoration</h3><p class="orizon-p">Quelques cantiques. On loue avant de demander.</p>
-      <h3 class="pq-moment">4 · Le texte du jour : <TexteRefs texte={j.ref} /></h3><blockquote class="orizon-cit">« {a(j.citation, true)} »</blockquote>
-      <h3 class="pq-moment">5 · Partage</h3><p class="orizon-p">{a(j.partage)}</p><p class="pq-cri"><b>Ce que je contemple de Dieu :</b> {a(j.contemple)}</p>
+      <h3 class="pq-moment">1 · Prière d'ouverture et repentance</h3><p class="pq-p">{a(j.ouverture)}</p>
+      <h3 class="pq-moment">2 · Les nouvelles et le suivi</h3><p class="pq-p">As-tu lu le passage d'hier ? Qu'en as-tu retenu ? As-tu prié seul dans la journée ? As-tu écouté un enseignement ?</p>
+      <h3 class="pq-moment">3 · Louange et adoration</h3><p class="pq-p">Quelques cantiques. On loue avant de demander.</p>
+      <h3 class="pq-moment">4 · Le texte du jour : <TexteRefs texte={j.ref} /></h3><blockquote class="pq-cit">« {a(j.citation, true)} »</blockquote>
+      <h3 class="pq-moment">5 · Partage</h3><p class="pq-p">{a(j.partage)}</p><p class="pq-cri"><b>Ce que je contemple de Dieu :</b> {a(j.contemple)}</p>
       <h3 class="pq-moment">6 · Prière, supplication et action de grâce</h3>
       {j.volets.map((v) => <section class="pq-creneau"><p class="ligne__titre">{v.lettre} · {casse(v.titre)}</p><p class="ligne__desc"><i>{v.verset}</i></p><ul class="pq-liste">{v.puces.map((x) => <li>{a(x)}</li>)}</ul></section>)}
-      <h3 class="pq-moment">7 · Prière de clôture</h3><p class="orizon-p">{a(j.cloture)}</p>
+      <h3 class="pq-moment">7 · Prière de clôture</h3><p class="pq-p">{a(j.cloture)}</p>
     </>;
   }
 
   const fait = faitsDe(e.id, c).includes(n);
   return (
-    <div class="page orizon-texte">
-      <p class="orizon-jour__phase">{e.titre}{sem ? ' · ' + casse(sem.titre) : ''}</p>
-      <h2 class="orizon-jour__titre">Jour {n} · {a(j.titre)}</h2>
+    <div class="page pq-texte">
+      <p class="pq-jour__phase">{e.titre}{sem ? ' · ' + casse(sem.titre) : ''}</p>
+      <h2 class="pq-jour__titre">Jour {n} · {a(j.titre)}</h2>
       <p class="ligne__desc" style="margin:0 0 4px">Pour {c.nom}</p>
       <PriereGuidee id={`pq-${e.id}-${n}`} titre={`Jour ${n} · ${a(j.titre)}`} introduction={guide.introduction} etapes={guide.etapes} />
       {contenu}

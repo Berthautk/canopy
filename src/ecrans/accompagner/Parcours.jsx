@@ -213,7 +213,7 @@ function EntreeConverti() {
       <p class="acn-sous">{seul ? 'Pour que l\'application te parle par ton prénom' : 'Le même que celui donné par ton berger'}</p>
       <label class="sr-only" for="acn-prenom">Ton prénom</label>
       <div class="acn-champ"><Icone nom="groupe" taille={22} /><input id="acn-prenom" value={prenom} onInput={(e) => setPrenom(e.currentTarget.value)} autocomplete="given-name" placeholder="Ton prénom" /></div>
-      {!seul && <p class="acn-note"><Icone nom="info" taille={16} /> En continuant, tu acceptes que ton berger voie ce que tu écris dans ton carnet, bilan de vie compris. C'est à deux qu'on avance (Jacques 5:16).</p>}
+      {!seul && <p class="acn-note"><Icone nom="info" taille={16} /> En continuant, tu acceptes que ton berger voie ce que tu écris dans ton carnet, bilan de vie compris. C'est à deux qu'on avance (Jacques 5:16). Vous vous respectez : pas d'argent demandé, pas de paroles blessantes, pas de rendez-vous caché.</p>}
       {etat.erreur && <p class="acn-erreur acn-erreur--petit"><Icone nom="info" taille={18} /> <span>{etat.erreur}</span></p>}
       <div class="acn-bas">
         <button class="acn-bouton" disabled={prenom.trim().length < 2 || etat.envoi} onClick={valider}>{etat.envoi ? 'Vérification…' : "C'est parti"}</button>
@@ -292,6 +292,7 @@ function MaSemaine() {
         <p>{relie ? <>Mon code : <b>{l.code}</b>. Ton berger voit ce que tu écris dans ton carnet{env.statut === 'attente' ? ' (envoi en attente de réseau)' : ''}.</> : attente ? <>Mon code : <b>{l.code}</b>. Ta demande attend l'accord de ton berger.</> : "Tu n'as pas encore de berger. Quand tu en auras un, il te donnera un code à entrer ici."}</p>
         <button class="acn-bouton acn-bouton--contour" onClick={async () => { if (relie && !confirm('Arrêter le lien avec ton berger ? Il ne verra plus tes réponses.')) return; await quitterLien(relie || attente); if (!relie) aller('accompagner/disciple'); }}>
           {attente ? 'Annuler ma demande' : relie ? 'Arrêter le lien avec mon berger' : 'Entrer le code de mon berger'}</button>
+        {relie && <a class="acn-lien" style="display:block;text-align:center" href="#/ecrire?sujet=signaler">Signaler un problème</a>}
         <button class="acn-bouton acn-bouton--contour acn-danger" onClick={async () => { if (confirm('Tout effacer de ce téléphone : ton prénom, tes réponses, ton bilan de vie et le lien avec ton berger ? Cela ne peut pas être annulé.')) { await effacerMesDonnees(); notifier('Tout a été effacé'); } }}>
           <Icone nom="corbeille" taille={18} /> Tout effacer de ce téléphone</button>
       </Pli>

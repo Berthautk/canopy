@@ -29,7 +29,7 @@ export const cocherPas = (id) => {
 export const journeeDejaFinie = () => { try { return !!localStorage.getItem(CLE_FINIE); } catch { return false; } };
 export const noterJourneeFinie = () => { try { localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } };
 
-const estFaitNiveau = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
+const estFaitNiveau = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : lus.includes(x.id));
 
 // Les trois pas du jour : [id, lien, icône, titre, description]. Le niveau et la leçon suivent la personne.
 export function pasDuJour() {

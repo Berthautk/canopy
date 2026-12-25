@@ -23,15 +23,15 @@ const J = {
 };
 // Dans chaque bloc, les jeux sont rangés par envie : [titre, jeux]. « debut » : le jeu proposé à quelqu'un qui n'a encore rien joué.
 export const BLOCS = [
-  { id: 'petits', photo: 'jouer-enfants-chantent', titre: 'Petits enfants', age: '2 à 6 ans', lien: 'jouer/petits' },
-  { id: 'enfants', photo: 'jouer-cartes-enfants', titre: 'Enfants', age: '6 à 12 ans', debut: 'berger', rayons: [
+  { id: 'enfants', photo: 'plus-telephone', titre: 'Pour commencer', sous: 'Des jeux faciles', debut: 'berger', rayons: [
     ['Action', ['berger', 'course', 'david', 'tempete']], ['Réfléchir', ['moisson', 'canaan', 'muraille']],
     ['Connaître la Bible', ['mystere', 'fil', 'voyages']], ['Apprendre des versets', ['lanternes', 'grave']]] },
-  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Jeunes et adultes', age: '12 ans et plus', debut: 'montee', rayons: [
+  { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Pour aller plus loin', sous: 'Tous les jeux et le défi du jour', debut: 'montee', rayons: [
     ['Chaque jour', ['defi', 'manne', 'montee']], ['Réfléchir', ['moisson', 'canaan', 'muraille']],
     ['Connaître la Bible', ['mystere', 'fil', 'voyages']], ['Apprendre des versets', ['parole', 'lanternes', 'grave']],
     ['Action', ['berger', 'course', 'david', 'tempete']]] },
-  { id: 'groupe', photo: 'jouer-pere-fille', titre: 'En groupe', age: 'En famille, entre amis', rayons: [['Jouer ensemble', ['tribunal', 'duel']]] },
+  { id: 'petits', photo: 'jouer-pere-fille', titre: 'En famille', sous: 'À faire ensemble, parent et enfant', lien: 'jouer/petits' },
+  { id: 'groupe', photo: 'jouer-duel', titre: 'En groupe', sous: 'Entre amis', rayons: [['Jouer ensemble', ['tribunal', 'duel']]] },
 ];
 export const TITRES_JEUX = Object.fromEntries(Object.values(J).map(([l, t]) => [l, t]));
 
@@ -81,8 +81,8 @@ function MaPartie({ b }) {
     </a>);
 }
 
-// Accueil des jeux (validé le 24 déc. 2026) : « Qui joue ? », les progrès, les réglages des parents.
-// Les jeux ne sont que dans les blocs : rien ici ne mène directement à un jeu, sauf le bloc des petits (un seul jeu).
+// Accueil des jeux (validé le 24 déc. 2026) : le choix, les progrès, les réglages des parents.
+// Les jeux ne sont que dans les blocs : rien ici ne mène directement à un jeu, sauf « En famille » (un seul jeu).
 export function Jouer() {
   useRetourDeJeu();
   const s = useSignal(stats), c = useSignal(chemin), r = rang(c.xp), obtenus = Object.keys(s.badges).length, dernierBloc = dernier().bloc;
@@ -92,12 +92,12 @@ export function Jouer() {
         <img src="/assets/photos/banniere-jeux.webp" alt="" />
         <div><h1>Jeux</h1><p>On s'amuse et on<br />retient la Parole.</p></div>
       </section>
-      <section class="pj-bloc"><h2 class="mq-titre">Qui joue ?</h2>
-        <nav class="jx-blocs" aria-label="Qui joue ?">
+      <section class="pj-bloc"><h2 class="mq-titre">Choisis tes jeux</h2>
+        <nav class="jx-blocs" aria-label="Choisis tes jeux">
           {BLOCS.map((b) => (
             <a class={b.id === dernierBloc ? 'on' : ''} href={'#/' + (b.lien || 'jouer/bloc/' + b.id)} onClick={() => noter(b.id)} onPointerDown={() => lireAVoixHaute('bloc', [{ texte: b.titre }])}>
               <img src={'/assets/photos/' + b.photo + '.webp'} alt="" />{b.id === dernierBloc && <em>La dernière fois</em>}
-              <span><b>{b.titre}</b><small>{b.age}</small></span></a>))}
+              <span><b>{b.titre}</b><small>{b.sous}</small></span></a>))}
         </nav>
       </section>
       <section class="pj-bloc"><h2 class="mq-titre">Mes progrès</h2>

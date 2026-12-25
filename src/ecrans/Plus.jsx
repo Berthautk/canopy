@@ -1,4 +1,5 @@
 import { useState } from 'preact/hooks';
+import { VERSION_PLAY } from '../outils/play.js';
 import { Icone, Vignette } from '../composants/Icone.jsx';
 import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
@@ -88,12 +89,12 @@ export function Plus() {
         <Ligne lien="equilibre" image={P('equilibre')} titre="Mon rythme et mes rappels" texte="Mes heures de prière et de lecture" />
         <Ligne lien="telechargements" image={P('installer')} titre="Mes téléchargements" texte="À lire et à écouter sans internet" />
         <Ligne lien="sauvegarde" image={P('sauvegarde')} titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
-        <Ligne lien="parametres" image={P('reglages')} titre="Réglages" texte="Texte, voix, thème, mode discret" />
+        <Ligne lien="parametres" image={P('reglages')} titre="Réglages" texte={VERSION_PLAY ? "Texte, voix, thème" : "Texte, voix, thème, mode discret"} />
       </section>
       <a class="bouton bouton--or pa-bouton" href="#/partager"><Icone nom="partager" taille={22} />Partager Yeshaya</a>
       <nav class="me-pied" aria-label="Yeshaya">
         <a href="#/ecrire">Nous écrire</a><a href="#/a-propos">À propos</a><a href="#/confidentialite">Confidentialité</a>
-        <a href="#/admin">Espace des responsables</a><a href="#/accompagner/essai">Fiche d'essai des bergers</a>
+        {!VERSION_PLAY && <a href="#/admin">Espace des responsables</a>}<a href="#/accompagner/essai">Fiche d'essai des bergers</a>
       </nav>
     </div>
   );

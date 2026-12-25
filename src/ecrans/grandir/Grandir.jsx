@@ -13,6 +13,7 @@ import { nomAuteur, ENSEIGNEMENTS, AUDIOS, JOURS_PARCOURS, NIVEAUX, NOMS_NIVEAUX
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
+import { ancienParcours } from '../../donnees/ancienParcours.js';
 import { aller, route } from '../../outils/routeur.js';
 import { sujetDe } from '../../donnees/sujetDe.js';
 
@@ -37,7 +38,6 @@ const PARCOURS = {
   'nouveau-converti': { lien: '#/grandir/nouveau-converti', image: '/assets/nouveau-converti/joie-de-la-rencontre.webp', titre: 'Nouveau converti : 30 jours', desc: (p) => (p.faits.length ? `${p.faits.length} jour${p.faits.length > 1 ? 's' : ''} sur ${JOURS_PARCOURS} terminé${p.faits.length > 1 ? 's' : ''}` : 'Bien commencer sa marche avec Jésus.'), progres: (p) => p.faits.length / JOURS_PARCOURS },
   accompagner: { lien: '#/accompagner', image: '/assets/photos/grandir-accompagnement.webp', titre: 'Accompagner', desc: () => 'À deux : un thème par semaine, puis une rencontre avec ton berger. Carnet, bilan de vie, fiches du berger.' },
   formation: { lien: '#/grandir/formation', image: '/assets/symboles/croix-coucher-de-soleil.webp', titre: 'Leçons d\'affermissement · 38 leçons', desc: () => "L'affermissement sur deux ans : enseignements, questions et travail de la semaine." },
-  orizon: { lien: '#/orizon', image: '/assets/temoignage/chaines-brisees.webp', titre: '90 jours pour se libérer de la masturbation et de la pornographie', desc: () => 'Vaincre en 90 jours : chaque jour, un enseignement et une prière.' },
 };
 
 function CarteParcours({ id, p }) {
@@ -134,9 +134,9 @@ function maLecon(lus, p, dernier, profil) {
     const x = DJ_FONDUS[l.jour] ? { type: 'ens', id: DJ_FONDUS[l.jour] } : { type: 'dj', n: l.jour };
     return { x: { ...x, titre: l.titre }, ou: `Découvrir Jésus · leçon ${l.jour} sur ${DECOUVRIR_JESUS.length}`, debut: l.jour === 1 };
   }
-  const suites = NIVEAUX.map((n) => ({ n, suite: suiteDuNiveau(n) })).map((y) => ({ ...y, reste: y.suite.filter((x) => x.type !== 'orizon' && !estFait(x, lus, p)) }));
+  const suites = NIVEAUX.map((n) => ({ n, suite: suiteDuNiveau(n) })).map((y) => ({ ...y, reste: y.suite.filter((x) => !estFait(x, lus, p)) }));
   const ici = dernier && suites.find((y) => y.suite.some((x) => x.id === dernier));
-  const y = (ici?.reste.length && ici) || suites.find((z) => z.reste.length && z.reste.length < z.suite.filter((x) => x.type !== 'orizon').length) || suites.find((z) => z.reste.length);
+  const y = (ici?.reste.length && ici) || suites.find((z) => z.reste.length && z.reste.length < z.suite.length) || suites.find((z) => z.reste.length);
   if (!y) return null;
   const x = y.reste.find((z) => z.id === dernier) || y.reste[0], et = y.n.etapes[x.etape], voisins = y.suite.filter((z) => z.etape === x.etape);
   const debut = !dernier && !lus.length && !(p.faits || []).length && !(p.dj || []).length;
@@ -145,8 +145,15 @@ function maLecon(lus, p, dernier, profil) {
 
 // Pour « Mon espace » : le niveau de la dernière leçon ouverte, sinon le premier commencé et pas fini.
 export function niveauEnCours(lus, p, dernier) {
-  const tous = NIVEAUX.map((n) => { const s = suiteDuNiveau(n).filter((x) => x.type !== 'orizon'); return { nom: nomDe(n), total: s.length, faits: s.filter((x) => estFait(x, lus, p)).length, ici: !!dernier && s.some((x) => x.id === dernier) }; });
+  const tous = NIVEAUX.map((n) => { const s = suiteDuNiveau(n); return { nom: nomDe(n), total: s.length, faits: s.filter((x) => estFait(x, lus, p)).length, ici: !!dernier && s.some((x) => x.id === dernier) }; });
   return tous.find((n) => n.ici && n.faits) || tous.find((n) => n.faits && n.faits < n.total) || tous.filter((n) => n.faits).pop() || null;
+}
+
+// Seulement pour les personnes qui avaient commencé l'ancien parcours de 90 jours : leurs réponses sont gardées.
+function AncienParcours() {
+  const [la, setLa] = useState(false);
+  useEffect(() => { ancienParcours().then((o) => setLa(!!o)); }, []);
+  return la && <a class="mq-ligne" style="margin-top:14px" href="#/orizon"><i class="vig"><Icone nom="info" taille={26} /></i><span><b>Ton parcours de 90 jours déménage</b><small>Tes réponses sont gardées sur ce téléphone</small></span><Icone nom="chevron" taille={20} /></a>;
 }
 
 function CarteLecon() {
@@ -179,7 +186,7 @@ function LesNiveaux() {
       <div class="mq-equipe__entete"><h2 class="mq-titre">Les {NIVEAUX.length} niveaux, dans l'ordre</h2></div>
       <nav class="eg-niveaux" aria-label="Les niveaux">
         {NIVEAUX.map((n, i) => {
-          const suite = suiteDuNiveau(n), aLire = suite.filter((x) => x.type !== 'orizon'), faits = aLire.filter((x) => estFait(x, lus, p)).length, fini = aLire.length > 0 && faits === aLire.length;
+          const suite = suiteDuNiveau(n), aLire = suite, faits = aLire.filter((x) => estFait(x, lus, p)).length, fini = aLire.length > 0 && faits === aLire.length;
           return (
             <a href={'#/grandir/niveau/' + n.id}>
               <img src={PHOTOS_NIVEAUX[i]} alt="" loading="lazy" />
@@ -232,6 +239,7 @@ export function Enseignements() {
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
       </div> : <>
         <CarteLecon />
+        <AncienParcours />
         <LesNiveaux />
         <section class="pj-bloc">
           <div class="mq-equipe__entete"><h2 class="mq-titre">Un sujet qui te parle</h2><a href="#/grandir/tous">Voir tout ›</a></div>
@@ -279,7 +287,7 @@ const PLUS_LUS = ['affermissement-1-le-salut', 'enseignement-religieux-ou-chreti
 
 
 // Un élément de la suite est « fait » selon sa nature : enseignement lu, leçon ou jour terminé.
-const estFait = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : x.type === 'orizon' ? false : lus.includes(x.id));
+const estFait = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : lus.includes(x.id));
 
 // Une carte par niveau : on voit tout de suite où l'on en est (« 5 lus sur 42 »).
 function CarteNiveau({ n, i, lus, p }) {
@@ -321,7 +329,7 @@ function LigneEns({ x, lu, suivant }) {
 export function NiveauEnseignements({ id }) {
   const n = NIVEAUX.find((x) => x.id === id), { lus, dernier } = useSignal(lectures), p = useSignal(parcours);
   // En arrivant (ou en revenant d'une leçon), l'étape où l'on se trouve est déjà ouverte : on voit tout de suite la suite.
-  const [ouverte, setOuverte] = useState(() => { if (!n) return null; const s = suiteDuNiveau(n), x = s.find((y) => y.id === dernier && !estFait(y, lus, p)) || s.find((y) => y.type !== 'orizon' && !estFait(y, lus, p)); return x ? x.etape : null; });
+  const [ouverte, setOuverte] = useState(() => { if (!n) return null; const s = suiteDuNiveau(n), x = s.find((y) => y.id === dernier && !estFait(y, lus, p)) || s.find((y) => !estFait(y, lus, p)); return x ? x.etape : null; });
   useEffect(() => { if (n) try { localStorage.setItem('yeshaya:niveau-grandir', n.id); } catch { /* stockage indisponible */ } }, [id]);   // la leçon du jour suit le dernier niveau ouvert
   if (!n) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Niveau introuvable.</p></div>;
   const i = NIVEAUX.indexOf(n), suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length;

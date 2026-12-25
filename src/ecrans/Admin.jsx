@@ -49,7 +49,7 @@ const ACTIONS = [
   ['rappel-parcours', 'Mes 30 premiers jours avec Christ : rappel quotidien réglé'],
   ['rythme-cree', 'Mon équilibre : rythme créé'], ['rythme-calendrier', 'Mon équilibre : ajouté au calendrier du téléphone'], ['rappel-enregistre', 'Mon équilibre : rappels enregistrés'],
   ['defi-jour', 'Mes outils de disciple › Défi de 21 jours : jours vécus'], ['verset-appris', 'Le verset de la semaine : appris par cœur'],
-  ['liste5-prie', 'Ma liste des 5 : « J\'ai prié pour lui/elle »'], ['liste5-parle', 'Ma liste des 5 : « Je lui ai parlé de Jésus »'], ['orizon-jour', 'Vaincre en 90 jours : jours vécus'],
+  ['liste5-prie', 'Ma liste des 5 : « J\'ai prié pour lui/elle »'], ['liste5-parle', 'Ma liste des 5 : « Je lui ai parlé de Jésus »'], ['orizon-jour', '90 jours (retiré) : jours vécus'],
   ['formation-berger', 'Suivi › Formation du berger : leçons terminées', (k) => LECONS.find((l) => l.id === k)?.titre || k],
   ['suivi-disciple-inscrit', 'Suivi : personnes inscrites par un berger'], ['suivi-rejoint', 'Suivi : convertis reliés à leur berger (code entré)'], ['suivi-seul', 'Suivi : convertis qui avancent seuls, sans berger'],
   ['suivi-pas-en-cours', 'Suivi : rencontres faites, thème à continuer', nomTheme], ['suivi-pas-fini', 'Suivi : thèmes validés terminés par le berger', nomTheme], ['fiche-imprimee', 'Suivi : fiches ou carnets imprimés', nomTheme],

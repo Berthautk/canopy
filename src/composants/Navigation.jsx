@@ -72,8 +72,7 @@ const GROUPES = [
     ['jeune', 'lune', 'Jeûne', 'priere/jeune', 'jeuner priere'],
     ['retraite', 'soleil', 'Retraite', 'priere/retraite', 'retraite spirituelle silence seul isoler desert priere'],
     ['ecouter', 'casque', 'Écouter', 'ecouter', 'audio son voix'],
-    ['jeux', 'jeu', 'Jeux', 'jouer', 'jouer quiz enfants'],
-    ['vaincre', 'drapeau', 'Vaincre en 90 jours', 'orizon', 'pornographie masturbation dependance addiction liberer purete'],
+    ['jeux', 'jeu', 'Jeux', 'jouer', 'jouer quiz enfants famille'],
     ['equilibre', 'balance', 'Mon équilibre', 'equilibre', 'rythme rappels emploi temps objectifs'],
     ['islam', 'bible', 'Comprendre l\'islam', 'islam', 'coran hadiths musulman'],
   ]],
@@ -95,7 +94,7 @@ const APPLICATION = [
   ['confid', 'cadenas', 'Confidentialité', 'confidentialite', 'donnees'],
 ];
 // Les icônes fines du panneau « Plus ».
-const IMAGES = { accompagner: 'accompagner', evangeliser: 'evangeliser', jeux: 'jeux', ecouter: 'ecouter', vaincre: 'vaincre90', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', islam: 'islam',
+const IMAGES = { accompagner: 'accompagner', evangeliser: 'evangeliser', jeux: 'jeux', ecouter: 'ecouter', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', islam: 'islam',
   temoignages: 'temoignages', annonces: 'annonces', nouveautes: 'nouveautes', disciples: 'disciples', journal: 'journal', demander: 'demander-priere', favoris: 'favoris', telephone: 'installer', espace: 'mon-espace', reglages: 'reglages', partager: 'partager', ecrire: 'nous-ecrire', apropos: 'a-propos', confid: 'confidentialite' };
 const imageDe = (id) => 'f-' + (IMAGES[id] || id);
 const CASES = [DEMANDER, ...GROUPES.flatMap(([, l]) => l), ...APPLICATION];

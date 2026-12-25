@@ -21,6 +21,11 @@ const SUJETS = {
   message: { icone: 'info', nom: 'Une question', marque: '', titre: 'Une question, un problème',
     intro: 'Une question sur la foi ou sur la Bible ? Un problème dans l\'application, une idée ? Écris-nous.',
     champ: 'Ton message', exemple: 'Écris ici ta question ou ton problème…', choix: [] },
+  // N'apparaît pas dans la liste : on y arrive depuis l'accompagnement.
+  signaler: { cache: true, icone: 'bouclier', nom: 'Signaler un problème', marque: 'Signalement', titre: 'Signaler un problème',
+    intro: 'Quelqu\'un t\'a mal traité pendant l\'accompagnement ? Dis-le ici. Seul le responsable de Yeshaya lit ce message. Ton berger ou ton disciple ne le voit pas.',
+    champ: 'Ce qui s\'est passé', exemple: 'Dis-le avec tes mots : qui, quand, et ce qui a été dit ou fait…',
+    choix: ['Paroles blessantes ou menaces', 'Demande d\'argent', 'Comportement déplacé', 'Quelqu\'un est en danger', 'Autre chose'] },
 };
 
 export function EcrireEquipe() {
@@ -59,12 +64,14 @@ export function EcrireEquipe() {
   return (
     <div class="page">
       <div class="ecrire-sujets" role="group" aria-label="Pourquoi nous écris-tu ?">
-        {Object.entries(SUJETS).map(([k, x]) => <button type="button" aria-pressed={k === sujet} onClick={() => choisir(k)}><Icone nom={x.icone} taille={22} /><span>{x.nom}</span></button>)}
+        {Object.entries(SUJETS).filter(([k, x]) => !x.cache || k === sujet).map(([k, x]) => <button type="button" aria-pressed={k === sujet} onClick={() => choisir(k)}><Icone nom={x.icone} taille={22} /><span>{x.nom}</span></button>)}
       </div>
       <section class="carte bloc" style="margin-top:12px">
         <h3>{s.titre}</h3>
         <p class="ligne__desc">{s.intro}</p>
         {sujet === 'temoignage' && <p class="ligne__desc">Tu ne sais pas comment l'écrire ? <a class="lien" href="#/evangeliser/temoignage">L'atelier « Mon témoignage »</a> t'aide, pas à pas.</p>}
+        {sujet === 'signaler' && <><p class="ligne__desc"><b>Nos règles.</b> On se respecte. Personne ne demande d'argent. Personne n'impose un rendez-vous caché. Ce qui est confié reste entre vous deux, sauf si quelqu'un est en danger.</p>
+          <p class="ligne__desc"><b>Si tu es en danger maintenant,</b> n'attends pas notre réponse : va vers une personne sûre et appelle la police ou les secours de ton pays.</p></>}
         <form onSubmit={envoyer}>
           {s.choix.map((c) => <label class="choix-ens"><input type="checkbox" checked={f.choix.includes(c)} onChange={() => cocher(c)} /><span>{c}</span></label>)}
           <label class="etiquette-champ" for="ec-texte">{s.champ}</label>

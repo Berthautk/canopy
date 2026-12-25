@@ -212,7 +212,7 @@ export function EspaceDisciple() {
         <input id="acc-code" class="champ acc-code" value={code} onInput={(e) => setCode(formaterCode(e.currentTarget.value))} placeholder="_ _ _ - _ _ _ _" autocapitalize="characters" autocomplete="off" inputmode="text" />
         <label class="etiquette-champ" for="acc-prenom">Ton prénom</label>
         <input id="acc-prenom" class="champ" value={prenom} onInput={(e) => setPrenom(e.currentTarget.value)} autocomplete="given-name" />
-        <p class="ligne__desc acc-accord"><Icone nom="info" taille={16} /> En validant, tu acceptes que ton berger voie ce que tu écris dans ton carnet, bilan de vie compris. C'est à deux qu'on avance : « Confessez vos péchés les uns aux autres… afin que vous soyez guéris » (Jacques 5:16).</p>
+        <p class="ligne__desc acc-accord"><Icone nom="info" taille={16} /> En validant, tu acceptes que ton berger voie ce que tu écris dans ton carnet, bilan de vie compris. C'est à deux qu'on avance : « Confessez vos péchés les uns aux autres… afin que vous soyez guéris » (Jacques 5:16). Vous vous respectez : pas d'argent demandé, pas de paroles blessantes, pas de rendez-vous caché.</p>
         {etat.erreur && <p class="verset__erreur">{etat.erreur}</p>}
         <button class="bouton bouton--or" style="width:100%" disabled={code.replace('-', '').length < 7 || prenom.trim().length < 2 || etat.envoi}>{etat.envoi ? 'Vérification…' : 'Valider'}</button>
       </form>
@@ -270,6 +270,7 @@ export function EspaceDisciple() {
           : <p style="margin-top:0">Tu n'as pas encore de berger. Quand tu en auras un, il te donnera un code de 7 signes à entrer ici.</p>}
         <button class="bouton bouton--contour" style="width:100%" onClick={async () => { if (l.mode === 'relie' && !confirm('Arrêter le lien avec ton berger ? Il ne verra plus tes réponses.')) return; await quitterLien(l.mode === 'relie'); }}>
           {l.mode === 'relie' ? 'Arrêter le lien avec mon berger' : 'Entrer le code de mon berger'}</button>
+        {l.mode === 'relie' && <p style="text-align:center;margin:12px 0 0"><a class="lien" href="#/ecrire?sujet=signaler">Signaler un problème</a></p>}
         <p class="ligne__desc" style="margin-top:14px">Pour repartir à zéro (par exemple après un essai), tu peux tout effacer : ton prénom, tes réponses, ton bilan de vie et ton lien.</p>
         <button class="bouton bouton--contour acc-danger" style="width:100%" onClick={async () => { if (confirm('Tout effacer de ce téléphone : ton prénom, tes réponses, ton bilan de vie et le lien avec ton berger ? Cela ne peut pas être annulé.')) { await effacerMesDonnees(); notifier('Tout a été effacé'); } }}>
           <Icone nom="corbeille" taille={18} /> Tout effacer de ce téléphone</button>
@@ -551,6 +552,7 @@ export function FicheDisciple({ id }) {
         {d.code && <p class="ligne__desc">Son lien ne bouge pas : seul le prénom affiché change.</p>}
         <button class="bouton bouton--contour acc-danger" style="width:100%;margin-top:12px" onClick={async () => { if (confirm('Arrêter le suivi de ' + d.prenom + ' ? Il disparaîtra de ta liste et ses réponses seront effacées du serveur.')) { await retirerDisciple(d); revenirOuRemplacer('accompagner/encadreur'); } }}>
           <Icone nom="corbeille" taille={18} /> Arrêter le suivi de {d.prenom}</button>
+        <p style="text-align:center;margin:12px 0 0"><a class="lien" href="#/ecrire?sujet=signaler">Signaler un problème</a></p>
       </Pli>
     </div>
   );

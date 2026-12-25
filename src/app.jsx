@@ -58,7 +58,7 @@ import { pasDe } from './ecrans/accompagner/Accompagner.jsx';
 import { lienDisciple } from './donnees/suivi.js';
 import { RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, FicheDisciple, Orientations, Volumes } from './ecrans/accompagner/Accompagner.jsx';
 import { DefiJour, VersetSemaine, Temoignages, ListeCinq } from './ecrans/grandir/Disciple.jsx';
-import { OrizonAccueil, OrizonDoc, OrizonJour } from './ecrans/orizon/Orizon.jsx';
+import { Demenagement } from './ecrans/Demenagement.jsx';
 import { suivreRubrique } from './donnees/rythme.js';
 import { Confidentialite, VERSION_POLITIQUE } from './ecrans/Confidentialite.jsx';
 import { DemanderPriere } from './ecrans/priere/DemanderPriere.jsx';
@@ -95,7 +95,7 @@ function titre([a, b, c, d]) {
   if (a === 'sauvegarde') return 'Sauvegarder mes progrès';
   if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
-  if (a === 'orizon') return b === 'jour' ? 'Vaincre en 90 jours · Jour ' + c : 'Vaincre en 90 jours';
+  if (a === 'orizon') return 'Ton parcours déménage';
   if (a === 'confidentialite') return 'Confidentialité';
   if (a === 'ecrire') return 'Nous écrire';
   if (a === 'recevoir-jesus') return 'Recevoir Jésus';
@@ -178,7 +178,7 @@ function Ecran({ r }) {
     : b === 'formation' ? <FormationBerger /> : b === 'disciple' ? <EspaceConverti /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <MesDisciples ajout /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c && d === 'avant' ? <AvantRencontre id={c} /> : c && d === 'reponses' ? <ReponsesDisciple id={c} pas={r.params.pas} /> : c && d === 'envoye' ? <Envoye id={c} fin={r.params.fin} /> : c ? <FicheDisciple key={c + (r.params.voir || '')} id={c} /> : <MesDisciples />)
     : b === 'volumes' ? <Volumes /> : b === 'orientations' ? <Orientations /> : b === 'essai' ? <Essai /> : b === 'accueil' ? <RencontreAccueil /> : <AccompagnerMenu />;
   if (a === 'disciple') return b === 'defi' ? <DefiJour id={c} /> : b === 'verset' ? <VersetSemaine /> : b === 'temoignages' ? <Temoignages /> : b === 'cinq' ? <ListeCinq /> : <VersFondations />;   // les outils du disciple sont au début de Fondations
-  if (a === 'orizon') return b === 'jour' ? <OrizonJour j={c} /> : b === 'doc' ? <OrizonDoc id={c} /> : <OrizonAccueil />;
+  if (a === 'orizon') return <Demenagement />;
   if (a === 'confidentialite') return <Confidentialite />;
   if (a === 'ecrire') return <EcrireEquipe />;
   if (a === 'recevoir-jesus') return <RecevoirJesus />;

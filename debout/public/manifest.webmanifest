@@ -1,0 +1,11 @@
+{
+  "id": "/", "name": "Debout", "short_name": "Debout",
+  "description": "90 jours pour te relever, un jour à la fois, avec Jésus.",
+  "lang": "fr", "dir": "ltr", "start_url": "/", "scope": "/", "display": "standalone", "orientation": "portrait",
+  "background_color": "#182534", "theme_color": "#182534",
+  "icons": [
+    { "src": "/icones/debout-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icones/debout-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icones/debout-plein-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

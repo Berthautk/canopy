@@ -1,0 +1,11 @@
+{
+  "name": "debout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Debout — 90 jours pour sortir de la pornographie et de la masturbation, avec Jésus. Sans compte, hors connexion.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "versets": "node tools/versets.mjs", "icones": "node tools/icones.mjs" },
+  "dependencies": { "@fontsource/poppins": "^5.3.0", "@fontsource/roboto": "^5.3.0", "idb-keyval": "^6.3.0", "preact": "^11.2.0" },
+  "devDependencies": { "@preact/preset-vite": "^2.10.6", "vite": "^8.3.8", "vite-plugin-pwa": "^2.0.0" }
+}

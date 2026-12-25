@@ -12,14 +12,14 @@ export const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[
 export const SECTIONS = {
   accueil: 'Accueil', priere: 'Prière', bible: 'Bible', grandir: 'Enseignements', evangeliser: 'Évangéliser',
   accompagner: 'Accompagner', jouer: 'Jeux', ecouter: 'Écouter', islam: 'Comprendre l\'islam',
-  disciple: 'Mes outils de disciple', equilibre: 'Mon équilibre', fidelite: 'Ma fidélité', orizon: 'Vaincre en 90 jours',
+  disciple: 'Mes outils de disciple', equilibre: 'Mon équilibre', fidelite: 'Ma fidélité', orizon: '90 jours (retiré, autre application)',
   temoignages: 'Témoignages', annonces: 'Annonces', nouveautes: 'Nouveautés', plus: 'Mon espace', parametres: 'Réglages',
   telechargements: 'Installer l\'application', confidentialite: 'Confidentialité', 'a-propos': 'À propos de Yeshaya',
   sauvegarde: 'Ma sauvegarde', ecrire: 'Nous écrire', 'recevoir-jesus': 'Recevoir Jésus', admin: 'Espace administrateur', montrer: 'Un verset en grand',
 };
 
 export const JEUX = {
-  petits: 'L\'arche de Noé (Petits enfants)', bloc: 'Jeux : « Qui joue ? » (Enfants, Jeunes et adultes, En groupe)', themes: 'Quiz par thème', course: 'La course de la vie', berger: 'Le bon berger', muraille: 'La muraille', moisson: 'La terre promise', manne: 'La manne du matin', canaan: 'Le voyage vers Canaan',
+  petits: 'L\'arche de Noé (En famille)', bloc: 'Jeux : un groupe de jeux', themes: 'Quiz par thème', course: 'La course de la vie', berger: 'Le bon berger', muraille: 'La muraille', moisson: 'La terre promise', manne: 'La manne du matin', canaan: 'Le voyage vers Canaan',
   chemin: 'La Montée', 'qui-suis-je': 'Le témoin mystère', ordre: 'Le fil de l\'histoire', complete: 'Les lanternes',
   memoriser: 'Gravé dans mon cœur', duel: 'Face-à-face', pelerin: 'Les voyages de Paul', badges: 'Mes badges', defi: 'Défi du jour',
   tribunal: 'Le Tribunal de la Parole', 'quiz-du-jour': 'Défi du jour (ancien lien)', yeux: '(retiré) Ouvre les yeux',
@@ -44,7 +44,7 @@ const PAGES = {
     volumes: 'Accompagner : les volumes', orientations: 'Accompagner : orientations par domaine', accueil: 'Accompagner : rencontre d\'accueil', essai: 'Accompagner : fiche d\'essai' },
   disciple: { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' },
   equilibre: { rappels: 'Mon équilibre : mes rappels', modifier: 'Mon équilibre : modifier mon rythme' },
-  orizon: { jour: 'Vaincre en 90 jours : un jour', doc: 'Vaincre en 90 jours : un document' },
+  orizon: { jour: '90 jours (retiré) : un jour', doc: '90 jours (retiré) : un document' },
   islam: { coran: 'Comprendre l\'islam : le Coran', hadiths: 'Comprendre l\'islam : les hadiths', hadith: 'Comprendre l\'islam : un hadith' },
   jouer: JEUX,
 };
