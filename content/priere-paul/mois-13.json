@@ -1,0 +1,641 @@
+{
+  "mois": 13,
+  "premier_jour": 361,
+  "jours": [
+    {
+      "jour": 361,
+      "titre": "Femme, pourquoi pleures-tu ?",
+      "passage": "Jean 20.11-18",
+      "debut": "le remerciement",
+      "introduction": "Elle est venue quand il faisait encore nuit. Les autres ont couru, regardé, et ils sont rentrés chez eux. Elle est restée dehors, à pleurer. Elle n'attend plus rien, sinon de trouver un corps et de l'envelopper. Derrière elle, un homme pose une question. Elle le prend pour le jardinier. Il ne lui fait pas de discours. Il dit son nom, un seul mot, et le monde entier recommence. Aujourd'hui, nous remercions le Vivant, qui connaît le nôtre.",
+      "temps": [
+        {
+          "titre": "Remerciement",
+          "minutes": 5,
+          "points": [
+            "Seigneur, merci, tu es vivant, au nom de Jésus-Christ de Nazareth (v. 14, 18).",
+            "Seigneur, merci de nous appeler par notre nom, au nom de Jésus-Christ (v. 16).",
+            "Seigneur, merci de nous demander pourquoi nous pleurons, au nom de Jésus-Christ (v. 13, 15).",
+            "Père, merci, toi, le Père de Jésus, et notre Père, au nom de Jésus-Christ (v. 17).",
+            "Seigneur, merci de nous appeler tes frères, au nom de Jésus-Christ (v. 17)."
+          ]
+        },
+        {
+          "titre": "Adoration",
+          "minutes": 4,
+          "points": [
+            "Seigneur Jésus, nous t'adorons, toi, debout au milieu du jardin, au nom de Jésus-Christ (v. 14).",
+            "Rabbouni, notre Maître, nous t'adorons, au nom de Jésus-Christ (v. 16).",
+            "Père, nous t'adorons, toi, le Dieu de Jésus, et notre Dieu, au nom de Jésus-Christ de Nazareth (v. 17).",
+            "Seigneur Jésus, nous t'adorons, toi qui es monté vers le Père, au nom de Jésus-Christ (v. 17)."
+          ]
+        },
+        {
+          "titre": "Repentance et purification",
+          "minutes": 5,
+          "points": [
+            "Seigneur, pardonne-nous de t'avoir cherché parmi les morts, au nom de Jésus-Christ (v. 11 ; Luc 24.5).",
+            "Père, pardonne-nous de ne pas avoir reconnu celui qui nous parlait, au nom de Jésus-Christ (v. 14).",
+            "Seigneur, pardonne-nous d'avoir voulu te retenir pour nous seuls, au nom de Jésus-Christ (v. 17).",
+            "Père, pardonne-nous de ne pas avoir cru le témoignage des femmes, au nom de Jésus-Christ (v. 18).",
+            "Seigneur, pardonne-nous d'avoir gardé la nouvelle pour nous, au nom de Jésus-Christ (v. 17-18)."
+          ]
+        },
+        {
+          "titre": "Son règne et sa volonté",
+          "minutes": 10,
+          "points": [
+            "Seigneur, viens près de ceux qui pleurent devant une tombe, au nom de Jésus-Christ de Nazareth (v. 11).",
+            "Père, que beaucoup entendent leur nom de ta bouche, au nom de Jésus-Christ (v. 16).",
+            "Seigneur, retrouve ceux qui te cherchent sans savoir où tu es, au nom de Jésus-Christ (v. 13, 15).",
+            "Père, relève les femmes que l'on n'écoute pas, au nom de Jésus-Christ (v. 18).",
+            "Seigneur, essuie les larmes des familles sans nouvelles d'un disparu, au nom de Jésus-Christ (v. 13).",
+            "Père, envoie des messagers dans tous les pays : il est vivant, au nom de Jésus-Christ (v. 17-18).",
+            "Seigneur, console-nous sans nous presser, au nom de Jésus-Christ (v. 15).",
+            "Seigneur, appelle nos enfants par leur nom (cite des noms), au nom de Jésus-Christ de Nazareth (v. 16).",
+            "Père, fais entrer la joie de la résurrection dans nos couples et dans nos familles (cite des noms), au nom de Jésus-Christ (v. 18).",
+            "Seigneur, que notre église dise : nous avons vu le Seigneur (cite des noms), au nom de Jésus-Christ (v. 18)."
+          ]
+        },
+        {
+          "titre": "Combat spirituel",
+          "minutes": 6,
+          "points": [
+            "Au nom de Jésus-Christ, nous proclamons que le tombeau est vide (v. 12).",
+            "Par le sang de Jésus, Dieu est notre Père, au nom de Jésus-Christ (v. 17).",
+            "Au nom de Jésus-Christ, nous résistons au désespoir (v. 13).",
+            "Au nom de Jésus-Christ, nous rejetons la peur de la mort (v. 14).",
+            "Par le sang de Jésus, nous sommes les frères de Jésus, au nom de Jésus-Christ (v. 17).",
+            "Nous déclarons, avec Marie, que le Seigneur est vivant (v. 18)."
+          ]
+        },
+        {
+          "titre": "Intercession",
+          "minutes": 5,
+          "points": [
+            "Seigneur, appelle nos proches, et qu'ils se retournent (cite des noms), au nom de Jésus-Christ (v. 16).",
+            "Seigneur, parle doucement aux malades (cite des noms), au nom de Jésus-Christ (v. 15).",
+            "Père, sèche les larmes des élèves en examen et des chômeurs (cite des noms), au nom de Jésus-Christ de Nazareth (v. 13, 15).",
+            "Seigneur, que tes serviteurs annoncent ce qu'ils ont vu (cite des noms), au nom de Jésus-Christ (v. 18)."
+          ]
+        },
+        {
+          "titre": "Sceau et remerciement final",
+          "minutes": 2,
+          "points": [
+            "Par le sang de Jésus-Christ, nous scellons ces prières ; nous nous sommes retournés, et tu étais là, au nom de Jésus-Christ de Nazareth.",
+            "Père, merci parce que ton Père est notre Père, et ton Dieu notre Dieu, au nom de Jésus-Christ. Amen ! (v. 17)"
+          ]
+        }
+      ],
+      "declaration": "Jésus est vivant. Il connaît mon nom. Son Père est mon Père, et j'irai le dire.",
+      "verset": {
+        "texte": "Jésus lui dit : Marie ! Elle se retourna, et lui dit en hébreu : Rabbouni ! C'est-à-dire, Maître !",
+        "reference": "Jean 20.16"
+      },
+      "verset_du_jour": "Jean 20.15-17",
+      "lecon": {
+        "titre": "Le jardinier.",
+        "paragraphes": [
+          "## Que se passe-t-il ?",
+          "Le premier jour de la semaine, dans un jardin. La pierre a été ôtée. Pierre et un autre disciple sont venus en courant, ils ont vu les linges, et ils sont repartis.",
+          "« Cependant Marie se tenait dehors près du sépulcre, et pleurait. » Elle était restée au pied de la croix. Elle reste encore.",
+          "## 1. Des larmes devant deux anges.",
+          "Elle se penche, et elle voit deux anges. D'habitude, dans la Bible, on tombe à la renverse. Elle leur répond comme à des gardiens de musée : « Ils ont enlevé mon Seigneur, et je ne sais où ils l'ont mis. » Puis elle leur tourne le dos. Son chagrin est si grand que les anges ne comptent plus.",
+          "Jésus l'avait délivrée, autrefois, d'un mal terrible. Luc le dit, et il ne dit rien d'autre de son passé. Beaucoup de choses que l'on raconte sur elle ne sont pas dans la Bible.",
+          "Elle sait ce qu'elle lui doit. Elle ne demande qu'un corps. « Je le prendrai », dit-elle. Toute seule ? On ne calcule pas, quand on aime.",
+          "## 2. Le jardinier.",
+          "« Elle vit Jésus debout ; mais elle ne savait pas que c'était Jésus. » Les larmes, peut-être, ou le petit jour.",
+          "« Femme, pourquoi pleures-tu ? Qui cherches-tu ? » Ce sont, dans l'évangile de Jean, ses premiers mots de ressuscité. On attendrait une déclaration au monde. Il demande à une femme pourquoi elle pleure.",
+          "Elle le prend pour le jardinier. Elle ne se trompe qu'à moitié. La Bible commence dans un jardin, où un homme et une femme se cachent. Ici, un homme se tient dans un jardin, au premier matin d'une nouvelle semaine, et il cherche quelqu'un.",
+          "Il ne lui dit pas d'arrêter de pleurer. Il demande pourquoi. Fais de même, avec ceux qui pleurent. Et attends la réponse.",
+          "## 3. « Marie ! »",
+          "Un mot. Il avait sa façon de le dire, et personne d'autre ne le disait comme cela. « Elle se retourna. »",
+          "Le bon berger, nous l'avions lu, appelle ses brebis par leur nom. Il ne l'a pas convaincue avec des preuves. Les preuves étaient là, bien pliées. Elle avait besoin de sa voix.",
+          "Toi aussi, il t'a peut-être appelé ainsi. Pas avec un son. Une phrase lue cent fois, un matin, s'est tournée vers toi.",
+          "« Rabbouni ! » Mon maître. Et elle a dû s'accrocher à lui, puisqu'il lui dit : « Ne me touche pas ; car je ne suis pas encore monté vers mon Père. » On comprend souvent : ne me retiens pas. Elle croyait avoir retrouvé celui d'avant. Il ne revient pas comme Lazare, pour quelques années. Il sera plus près encore, et autrement.",
+          "## « Va. »",
+          "« Va trouver mes frères. » Ses frères ! Ils l'avaient abandonné. Trois jours avant, il disait : mes amis. Il a monté d'un cran, après leur fuite.",
+          "« Je monte vers mon Père et votre Père, vers mon Dieu et votre Dieu. » Voilà ce que la croix a fait. Ce qui était à lui est à nous.",
+          "Et la première personne envoyée annoncer la résurrection est une femme. Devant un tribunal, à l'époque, son témoignage n'aurait pas pesé lourd. Celui qui invente une histoire choisit mieux ses témoins. Lui l'a choisie.",
+          "Elle a couru. Luc raconte que les disciples ont pris cela pour des sornettes. Si l'on ne t'a pas cru, tu es en bonne compagnie.",
+          "## Ce que Dieu te demande aujourd'hui.",
+          "Tiens-toi dehors, un instant, avec ce qui te fait pleurer. Réponds à sa question. Pourquoi ? Qui cherches-tu ?",
+          "Puis ne dis plus rien, et laisse-le dire ton nom.",
+          "Ensuite, dis merci, et va le raconter. Une phrase suffit. « J'ai vu le Seigneur » est tout le sermon de Marie, et l'on en parle encore.",
+          "Il y a des gens qui ont enterré Dieu, en silence, il y a longtemps. Un enfant est mort, ou une prière. Ils viennent encore de temps en temps, ils nettoient la tombe. Si tu es de ceux-là, je ne te demande pas de faire semblant. Il est mort, vraiment, un vendredi, pour nos péchés, et l'on a roulé la pierre. Mais la tombe est vide. Quelqu'un marche derrière toi, dans l'allée. Tu l'as peut-être pris pour le jardinier. Écoute. Il connaît ton nom.",
+          "Ma décision : Aujourd'hui, je remercie Jésus, vivant. Je lui dis pourquoi je pleure, j'écoute sa voix, et je vais dire à quelqu'un qu'il est ressuscité."
+        ]
+      },
+      "defi": "Dis à une personne, aujourd'hui, avec tes mots : « Jésus est vivant », et raconte ce qu'il a fait pour toi. Va aussi auprès de quelqu'un qui pleure, et demande-lui pourquoi."
+    },
+    {
+      "jour": 362,
+      "titre": "La paix soit avec vous",
+      "passage": "Jean 20.19-23",
+      "debut": "l'adoration",
+      "introduction": "Dix hommes sont enfermés dans une pièce, et ils ont poussé le verrou. Le matin, une femme leur a dit qu'il était vivant. Ils ne savent pas ce qui leur fait le plus peur : que ce soit faux, ou que ce soit vrai. S'il revient, il faudra le regarder en face, après ce qu'ils ont fait. Et soudain, il est là, au milieu, sans que l'on ait touché à la porte. Aujourd'hui, nous adorons celui qui entre où il veut, et dont le premier mot est : paix.",
+      "temps": [
+        {
+          "titre": "Adoration",
+          "minutes": 7,
+          "points": [
+            "Seigneur Jésus, nous t'adorons, toi, vivant, au milieu de nous, au nom de Jésus-Christ de Nazareth (v. 19).",
+            "Seigneur Jésus, nous t'adorons, toi que nos verrous n'arrêtent pas, au nom de Jésus-Christ (v. 19).",
+            "Seigneur Jésus, nous t'adorons, toi, dont les mains portent encore les marques, au nom de Jésus-Christ (v. 20).",
+            "Seigneur Jésus, nous t'adorons, toi qui donnes la paix, au nom de Jésus-Christ (v. 21).",
+            "Père, nous t'adorons, toi qui as envoyé ton Fils, au nom de Jésus-Christ (v. 21).",
+            "Saint-Esprit, nous t'adorons, toi, le souffle du Ressuscité, au nom de Jésus-Christ (v. 22)."
+          ]
+        },
+        {
+          "titre": "Remerciement",
+          "minutes": 4,
+          "points": [
+            "Seigneur, merci pour ta paix, au nom de Jésus-Christ (v. 19, 21).",
+            "Seigneur, merci pour la joie de te voir, au nom de Jésus-Christ de Nazareth (v. 20).",
+            "Seigneur, merci pour le Saint-Esprit, au nom de Jésus-Christ (v. 22).",
+            "Père, merci pour nos péchés pardonnés, au nom de Jésus-Christ (v. 23)."
+          ]
+        },
+        {
+          "titre": "Repentance et purification",
+          "minutes": 5,
+          "points": [
+            "Seigneur, pardonne-nous de nous être enfermés dans la peur, au nom de Jésus-Christ (v. 19).",
+            "Père, pardonne-nous d'avoir laissé des portes closes à ceux qui avaient besoin de nous, au nom de Jésus-Christ (v. 19).",
+            "Seigneur, pardonne-nous d'être restés, quand tu nous envoyais, au nom de Jésus-Christ (v. 21).",
+            "Père, pardonne-nous d'avoir voulu servir sans ton Souffle, au nom de Jésus-Christ (v. 22).",
+            "Seigneur, pardonne-nous de ne pas avoir annoncé le pardon, au nom de Jésus-Christ de Nazareth (v. 23)."
+          ]
+        },
+        {
+          "titre": "Son règne et sa volonté",
+          "minutes": 9,
+          "points": [
+            "Seigneur, entre là où tout est verrouillé, au nom de Jésus-Christ (v. 19).",
+            "Père, donne ta paix aux pays en guerre, au nom de Jésus-Christ (v. 19, 21).",
+            "Seigneur, souffle sur ton Église, au nom de Jésus-Christ (v. 22).",
+            "Père, protège les croyants qui se réunissent portes fermées, au nom de Jésus-Christ (v. 19).",
+            "Seigneur, envoie-nous comme le Père t'a envoyé, au nom de Jésus-Christ (v. 21).",
+            "Père, libère ceux que la culpabilité tient enfermés, au nom de Jésus-Christ (v. 23).",
+            "Seigneur, donne ta paix à nos enfants (cite des noms), au nom de Jésus-Christ de Nazareth (v. 19).",
+            "Père, ouvre les portes fermées dans nos couples et dans nos familles (cite des noms), au nom de Jésus-Christ (v. 19).",
+            "Seigneur, tiens-toi au milieu de notre église (cite des noms), au nom de Jésus-Christ (v. 19)."
+          ]
+        },
+        {
+          "titre": "Combat spirituel",
+          "minutes": 6,
+          "points": [
+            "Au nom de Jésus-Christ, nous résistons à la peur des hommes (v. 19).",
+            "Par le sang de Jésus, nous avons la paix, au nom de Jésus-Christ (v. 20-21).",
+            "Au nom de Jésus-Christ, nous recevons le Saint-Esprit (v. 22).",
+            "Au nom de Jésus-Christ, nous ouvrons les portes (v. 21).",
+            "Par le sang de Jésus, nos péchés sont pardonnés, au nom de Jésus-Christ (v. 23).",
+            "Nous déclarons que le Seigneur est ressuscité (v. 20)."
+          ]
+        },
+        {
+          "titre": "Intercession",
+          "minutes": 5,
+          "points": [
+            "Seigneur, entre chez nos proches (cite des noms), au nom de Jésus-Christ (v. 19).",
+            "Seigneur, montre tes mains percées aux malades (cite des noms), au nom de Jésus-Christ (v. 20).",
+            "Père, donne ta paix aux élèves en examen et aux chômeurs (cite des noms), au nom de Jésus-Christ de Nazareth (v. 21).",
+            "Seigneur, souffle sur tes serviteurs fatigués (cite des noms), au nom de Jésus-Christ (v. 22)."
+          ]
+        },
+        {
+          "titre": "Sceau et remerciement final",
+          "minutes": 2,
+          "points": [
+            "Par le sang de Jésus-Christ, nous scellons ces prières ; les portes étaient fermées, et tu es au milieu de nous, au nom de Jésus-Christ de Nazareth.",
+            "Père, merci pour ton Fils, qui nous a dit : La paix soit avec vous, au nom de Jésus-Christ. Amen ! (v. 19)"
+          ]
+        }
+      ],
+      "declaration": "Jésus est vivant, il est au milieu de nous. Il me donne sa paix et son Esprit. J'ouvre la porte, et il m'envoie.",
+      "verset": {
+        "texte": "Jésus leur dit de nouveau : La paix soit avec vous ! Comme le Père m'a envoyé, moi aussi je vous envoie.",
+        "reference": "Jean 20.21"
+      },
+      "verset_du_jour": "Jean 20.19-21",
+      "lecon": {
+        "titre": "Les portes étaient fermées.",
+        "paragraphes": [
+          "## Que se passe-t-il ?",
+          "« Le soir de ce jour. » Le même dimanche. Les portes sont fermées « à cause de la crainte ». On a exécuté leur maître, et les amis d'un condamné sont souvent les suivants.",
+          "Thomas est sorti. On ne sait pas pourquoi.",
+          "## 1. Sans frapper.",
+          "Tu connais des pièces de ce genre. On tire le rideau. On ne répond plus au téléphone. Il y a aussi des verrous qui ne se voient pas, chez des gens très souriants.",
+          "« Jésus vint, se présenta au milieu d'eux. » Il n'a pas enfoncé la porte. Il n'a pas attendu non plus qu'ils aient le courage d'ouvrir. Parfois, on n'a pas la force de tourner la clé, et il vient quand même.",
+          "Au milieu. On cherche souvent Dieu au bout de quelque chose, quand on ira mieux. Il se tient au centre de la pièce où l'on a peur.",
+          "## 2. Le premier mot.",
+          "Le dernier regard qu'il avait échangé avec Pierre, c'était dans la cour, avec le coq. Ils s'attendent à une question : où étiez-vous ?",
+          "« La paix soit avec vous ! » C'était le bonjour ordinaire de tout le monde, shalom. Ce soir-là, personne ne l'a entendu comme un bonjour.",
+          "« Et quand il eut dit cela, il leur montra ses mains et son côté. » La paix d'abord, puis les plaies. Il ne les montre pas pour accuser. Il montre d'où vient la paix. Quelqu'un l'a payée.",
+          "Dieu l'avait relevé, il aurait pu effacer les marques. Il les a gardées. Celui qui a des cicatrices les cache souvent, avec des manches longues. Le Ressuscité a gardé les siennes, au milieu de la gloire. Les tiennes ne t'empêcheront pas d'entrer.",
+          "« Les disciples furent dans la joie. » Jean, qui y était, dit cela avec une grande retenue. On imagine le bruit.",
+          "## 3. Un souffle.",
+          "« Comme le Père m'a envoyé, moi aussi je vous envoie. » Ils n'ont pas encore ouvert la porte, et il leur parle de sortir. Il ne recrute pas de héros. Il envoie ceux qui étaient cachés sous la table.",
+          "Et comment le Père l'avait-il envoyé ? Pas dans un palais. Dans une étable, avec les mains nues, vers des gens qui avaient soif.",
+          "« Il souffla sur eux, et leur dit : Recevez le Saint-Esprit. » Un geste étrange. Un Juif pensait aussitôt au premier homme, une forme en terre, couchée, et Dieu qui se penche et lui souffle dans les narines. Ils étaient là, inertes, depuis vendredi. Il recommence l'homme.",
+          "Cinquante jours après la Pâque, il y aura un grand vent, et des portes qui s'ouvrent pour de bon. Ce soir, c'est un souffle, assez près pour le sentir sur la joue.",
+          "Il parle enfin du pardon : « Ceux à qui vous pardonnerez les péchés, ils leur seront pardonnés. » Les Églises n'expliquent pas toutes ce verset de la même manière. Une chose est claire. C'est Dieu qui pardonne, et il a mis cette nouvelle dans des bouches humaines. Quelqu'un, dehors, attend qu'on la lui dise.",
+          "## Nos portes.",
+          "La semaine suivante, ils y sont encore, avec Thomas, « les portes étant fermées ». Jean ne l'a pas caché. Ils l'avaient vu vivant, et ils avaient remis le verrou. Il est revenu. Il a redit : paix.",
+          "Alors ne te gronde pas trop, si tu avais ouvert, et si tu as refermé. On guérit d'une peur en plusieurs dimanches.",
+          "Il y a des verrous qu'il faut garder. Celui d'une femme que son ancien mari menace, par exemple. La paix de Jésus n'oblige pas à ouvrir aux loups. Il est aussi de ce côté-ci de la porte, avec elle.",
+          "## Ce que Dieu te demande aujourd'hui.",
+          "Assieds-toi dans ta pièce fermée. Imagine-le debout, au milieu. Il n'est pas pressé. Regarde ses mains.",
+          "Respire lentement, plusieurs fois. En inspirant, dis : ton souffle. En expirant : ma peur. C'est une manière d'adorer.",
+          "Puis ouvre une porte, une vraie, à quelqu'un.",
+          "Je ne sais pas ce que tu as poussé contre la tienne. Une honte, un deuil, une mauvaise expérience avec des chrétiens. Tu n'es même pas certain de vouloir qu'il entre. Eux non plus ne l'avaient pas invité. Il est mort pour des gens qui se cachaient, il est ressuscité, et il est venu le leur dire le soir même. S'il te semble, en ce moment, que quelqu'un se tient près de toi, tu n'as rien à préparer. Il va parler le premier. Tu connais déjà le mot.",
+          "Ma décision : Aujourd'hui, j'adore Jésus, vivant au milieu de ma peur. Je reçois sa paix et son souffle, et j'ouvre une porte."
+        ]
+      },
+      "defi": "Reste cinq minutes en silence, en respirant lentement, et reçois la paix de Jésus. Puis ouvre ta porte ou appelle une personne enfermée dans sa peur, et souhaite-lui la paix."
+    },
+    {
+      "jour": 363,
+      "titre": "M'aimes-tu ?",
+      "passage": "Jean 21.15-19",
+      "debut": "la repentance",
+      "introduction": "Du poisson grille sur la plage, et Jésus a préparé le petit déjeuner. Tout le monde a mangé, et personne n'a osé parler de la chose. Pierre fixe la braise. La dernière fois qu'il s'est chauffé à un feu pareil, il a juré trois fois qu'il ne connaissait pas cet homme. Jésus se tourne vers lui. Il ne demande pas pourquoi il a fait cela. Il ne pose qu'une question. Aujourd'hui, nous la laissons venir jusqu'à nous, et nous demandons pardon, comme on revient à un ami.",
+      "temps": [
+        {
+          "titre": "Repentance et purification",
+          "minutes": 9,
+          "points": [
+            "Seigneur, tu sais toutes choses, pardonne-nous, au nom de Jésus-Christ de Nazareth (v. 17).",
+            "Seigneur, pardonne-nous de t'avoir aimé du bout des lèvres, au nom de Jésus-Christ (v. 15).",
+            "Seigneur, pardonne-nous de nous être crus meilleurs que les autres, au nom de Jésus-Christ (v. 15).",
+            "Seigneur, pardonne-nous de t'avoir renié, au nom de Jésus-Christ (v. 17 ; Jean 18.27).",
+            "Père, pardonne-nous d'avoir aimé le service plus que le Maître, au nom de Jésus-Christ (v. 15-16).",
+            "Seigneur, pardonne-nous d'avoir négligé tes agneaux, au nom de Jésus-Christ (v. 15).",
+            "Père, pardonne-nous d'avoir traité tes brebis comme les nôtres, au nom de Jésus-Christ (v. 16).",
+            "Seigneur, pardonne-nous d'avoir fui la conversation que tu voulais avoir, au nom de Jésus-Christ de Nazareth (v. 17).",
+            "Père, pardonne-nous d'avoir voulu choisir le chemin, au nom de Jésus-Christ (v. 18).",
+            "Par le sang de Jésus-Christ, Père, guéris notre amour, et dis-nous encore : suis-moi, au nom de Jésus-Christ (v. 19)."
+          ]
+        },
+        {
+          "titre": "Remerciement",
+          "minutes": 4,
+          "points": [
+            "Seigneur, merci de nous attendre avec un repas, au nom de Jésus-Christ (v. 15).",
+            "Seigneur, merci parce que tu nous demandes si nous t'aimons, au nom de Jésus-Christ (v. 15).",
+            "Seigneur, merci de nous rendre ta confiance, au nom de Jésus-Christ (v. 16).",
+            "Père, merci parce que notre histoire ne s'arrête pas à notre faute, au nom de Jésus-Christ (v. 17, 19)."
+          ]
+        },
+        {
+          "titre": "Adoration",
+          "minutes": 4,
+          "points": [
+            "Seigneur Jésus, nous t'adorons, toi qui sais toutes choses, au nom de Jésus-Christ de Nazareth (v. 17).",
+            "Seigneur Jésus, nous t'adorons, toi, le berger des agneaux, au nom de Jésus-Christ (v. 15).",
+            "Seigneur Jésus, nous t'adorons, toi qui guéris sans humilier, au nom de Jésus-Christ (v. 15-17).",
+            "Seigneur Jésus, nous t'adorons, toi que nous voulons suivre jusqu'au bout, au nom de Jésus-Christ (v. 19)."
+          ]
+        },
+        {
+          "titre": "Son règne et sa volonté",
+          "minutes": 9,
+          "points": [
+            "Seigneur, fais grandir notre amour pour toi, au nom de Jésus-Christ (v. 15-17).",
+            "Père, ramène ceux qui se croient disqualifiés, au nom de Jésus-Christ (v. 17).",
+            "Seigneur, donne à tes brebis des bergers qui t'aiment, au nom de Jésus-Christ (v. 16).",
+            "Père, prends soin de ceux qui vieillissent, et que l'on conduit par la main, au nom de Jésus-Christ de Nazareth (v. 18).",
+            "Seigneur, soutiens ceux qui glorifient Dieu jusque dans la mort, au nom de Jésus-Christ (v. 19).",
+            "Seigneur, prends soin de nos enfants, tes agneaux (cite des noms), au nom de Jésus-Christ (v. 15).",
+            "Père, rallume l'amour dans nos couples et dans nos familles (cite des noms), au nom de Jésus-Christ (v. 15-17).",
+            "Seigneur, que notre église t'aime plus que ses activités (cite des noms), au nom de Jésus-Christ (v. 15)."
+          ]
+        },
+        {
+          "titre": "Combat spirituel",
+          "minutes": 5,
+          "points": [
+            "Au nom de Jésus-Christ, nous résistons à la honte qui nous éloigne (v. 17).",
+            "Par le sang de Jésus, nos reniements sont pardonnés, au nom de Jésus-Christ (v. 17).",
+            "Au nom de Jésus-Christ, nous rejetons la voix qui dit : tu ne serviras plus à rien (v. 15-17).",
+            "Au nom de Jésus-Christ, nous renonçons à la comparaison (v. 15).",
+            "Nous déclarons : Seigneur, tu sais que nous t'aimons (v. 17)."
+          ]
+        },
+        {
+          "titre": "Intercession",
+          "minutes": 5,
+          "points": [
+            "Seigneur, demande à nos proches : m'aimes-tu (cite des noms), au nom de Jésus-Christ (v. 15).",
+            "Seigneur, prends soin des malades, et de ceux que l'on doit porter (cite des noms), au nom de Jésus-Christ de Nazareth (v. 18).",
+            "Père, redonne confiance aux élèves en examen et aux chômeurs (cite des noms), au nom de Jésus-Christ (v. 16).",
+            "Seigneur, que tes serviteurs t'aiment avant de te servir (cite des noms), au nom de Jésus-Christ (v. 15-17)."
+          ]
+        },
+        {
+          "titre": "Sceau et remerciement final",
+          "minutes": 2,
+          "points": [
+            "Par le sang de Jésus-Christ, nous scellons ces prières ; tu nous as demandé si nous t'aimions, et nous te suivons, au nom de Jésus-Christ de Nazareth.",
+            "Père, merci parce que tu sais toutes choses, et que tu sais que nous t'aimons, au nom de Jésus-Christ. Amen ! (v. 17)"
+          ]
+        }
+      ],
+      "declaration": "Seigneur, tu sais toutes choses, tu sais que je t'aime. Tu me pardonnes, tu me fais confiance, et je te suis.",
+      "verset": {
+        "texte": "Il lui dit pour la troisième fois : Simon, fils de Jonas, m'aimes-tu ? Pierre fut attristé de ce qu'il lui avait dit pour la troisième fois : M'aimes-tu ? Et il lui répondit : Seigneur, tu sais toutes choses, tu sais que je t'aime. Jésus lui dit : Pais mes brebis.",
+        "reference": "Jean 21.17"
+      },
+      "verset_du_jour": "Jean 21.15-17",
+      "lecon": {
+        "titre": "Un feu de braise au bord du lac.",
+        "paragraphes": [
+          "## Que se passe-t-il ?",
+          "Ils sont retournés à la pêche. Une nuit entière, et rien. À l'aube, un homme sur le rivage leur a dit de jeter le filet à droite. Pierre a reconnu la scène, et il s'est jeté à l'eau tout habillé.",
+          "Sur la plage, il y a « des charbons allumés ». Jean n'emploie ce mot que deux fois. L'autre fois, c'est dans la cour du grand prêtre.",
+          "## 1. Trois fois.",
+          "« Après qu'ils eurent mangé. » Jésus attend la fin du repas. On ne parle pas de ces choses à quelqu'un qui grelotte.",
+          "« Simon, fils de Jonas. » Son nom d'état civil. Pas « Pierre », cette fois.",
+          "« M'aimes-tu plus que ne m'aiment ceux-ci ? » Pierre avait dit : même si tous tombent, moi jamais. Aujourd'hui, il ne se compare plus à personne. Il dit : « Tu sais que je t'aime. »",
+          "La question revient. Puis encore. À la troisième, « Pierre fut attristé ». Il a compris le compte. Trois reniements, trois questions. Jésus repasse par chaque endroit, comme un médecin qui rouvre une plaie mal fermée pour la nettoyer. Cela fait mal, et cela ne s'infectera plus.",
+          "Il aurait été plus confortable de ne rien dire. Beaucoup de familles vivent ainsi, autour d'un grand poisson que personne ne mentionne. Jésus est assez tendre pour en parler, et il l'a fait après le petit déjeuner.",
+          "## 2. Une seule question.",
+          "Il ne demande pas : est-ce que tu regrettes ? Est-ce que tu promets ?",
+          "« M'aimes-tu ? » Il a tout pouvoir, et il demande cela.",
+          "On peut avoir servi trente ans, et avoir du mal à répondre. On a monté des chaises, dirigé des chorales. L'as-tu aimé, lui ? Ne réponds pas trop vite.",
+          "Pierre ne dit pas « beaucoup ». Il n'ose plus. « Seigneur, tu sais toutes choses, tu sais que je t'aime. » Il a vu, dans la cour, ce que valaient ses déclarations. Il s'appuie sur ce que Jésus sait. Quand tu ne sais plus toi-même si tu l'aimes, tu peux lui dire : toi, tu le sais. Regarde s'il y en a encore un peu.",
+          "## 3. « Pais mes brebis. »",
+          "À chaque réponse, un travail. Il ne lui rend pas une médaille. Il lui confie ce qu'il a de plus précieux.",
+          "« Mes » agneaux. « Mes » brebis. Pierre n'en sera jamais le propriétaire. On pourrait écrire ce petit mot sur la porte des pasteurs, et sur le berceau des enfants.",
+          "Et il commence par les agneaux. Les petits, les nouveaux, ceux qui se blessent facilement. Pierre saura leur parler, maintenant qu'il a pleuré.",
+          "Cela n'est pas une excuse pour remettre en place celui qui a mordu le troupeau. Aimer les brebis, c'est d'abord les protéger. Pierre avait renié par peur, et Jésus lui-même l'a interrogé devant les autres.",
+          "## « Un autre te ceindra. »",
+          "Puis Jésus lui parle de sa vieillesse. « Tu étendras tes mains, et un autre te ceindra, et te mènera où tu ne voudras pas. » Pierre voulait mourir pour lui, un soir, en un éclair. Cela lui sera accordé, et beaucoup plus tard. Il y aura d'abord des milliers de jours ordinaires.",
+          "Beaucoup de gens âgés comprennent cette phrase. On t'habille, on décide pour toi. On t'emmène dans une maison que tu n'as pas choisie. On peut encore glorifier Dieu, là. Jean le dit de Pierre.",
+          "« Suis-moi. » C'était le premier mot que Pierre avait entendu de lui, près de ce même lac. C'est aussi le dernier. Entre les deux, il y a eu tout le reste.",
+          "## Ce que Dieu te demande aujourd'hui.",
+          "Assieds-toi avec Jésus, si possible après un repas. Laisse-le te poser sa question, trois fois, à voix haute. Réponds ce qui est vrai.",
+          "S'il touche un endroit douloureux, ne retire pas ta main.",
+          "Puis occupe-toi d'un de ses agneaux.",
+          "Et si tu réponds : non, je ne t'aime pas, je ne te connais même pas ? Il l'a déjà entendu, ce « je ne le connais pas », et il a quand même allumé le feu. La Bible dit que nous l'aimons « parce qu'il nous a aimés le premier ». Il est mort pour des gens qui ne lui avaient rien demandé, Dieu l'a relevé, et on l'a retrouvé sur une plage, en train de griller du poisson pour eux. Les mains qui tendent le pain sont percées. Viens manger. La question, il te la posera après.",
+          "Ma décision : Aujourd'hui, je demande pardon à Jésus pour mes reniements. Je lui dis que je l'aime, même un peu, et je prends soin d'un de ses agneaux."
+        ]
+      },
+      "defi": "Après un repas, laisse Jésus te demander trois fois : « M'aimes-tu ? » et réponds à voix haute. Puis rends service à un enfant ou à une personne nouvelle dans la foi."
+    },
+    {
+      "jour": 364,
+      "titre": "Je suis avec vous tous les jours",
+      "passage": "Matthieu 28.16-20",
+      "debut": "le remerciement",
+      "introduction": "Onze hommes sur une montagne. Il manque une place, et tout le monde y pense. Certains sont à genoux, et d'autres, écrit Matthieu, ont des doutes. Jésus ne renvoie personne. Il s'approche, et il leur confie la terre entière. Puis il ajoute la phrase qui rend tout le reste possible, et qui a tenu compagnie à des millions de gens, dans des bateaux et dans des chambres. Aujourd'hui, nous le remercions d'avoir été avec nous, tous les jours de cette année.",
+      "temps": [
+        {
+          "titre": "Remerciement",
+          "minutes": 5,
+          "points": [
+            "Seigneur, merci d'avoir été avec nous tous les jours, au nom de Jésus-Christ de Nazareth (v. 20).",
+            "Seigneur, merci de t'être approché de nous malgré nos doutes, au nom de Jésus-Christ (v. 17-18).",
+            "Père, merci d'avoir donné tout pouvoir à ton Fils, au nom de Jésus-Christ (v. 18).",
+            "Seigneur, merci pour ceux qui sont allés jusqu'à nous, au nom de Jésus-Christ (v. 19).",
+            "Seigneur, merci pour tout ce que tu nous as enseigné cette année, au nom de Jésus-Christ (v. 20)."
+          ]
+        },
+        {
+          "titre": "Adoration",
+          "minutes": 4,
+          "points": [
+            "Seigneur Jésus, nous nous prosternons devant toi, au nom de Jésus-Christ (v. 17).",
+            "Seigneur Jésus, nous t'adorons, toi, à qui tout pouvoir est donné, au nom de Jésus-Christ (v. 18).",
+            "Père, Fils et Saint-Esprit, nous t'adorons, toi, le seul Dieu, au nom de Jésus-Christ de Nazareth (v. 19).",
+            "Seigneur Jésus, nous t'adorons, toi, Emmanuel, Dieu avec nous, au nom de Jésus-Christ (v. 20 ; Matthieu 1.23)."
+          ]
+        },
+        {
+          "titre": "Repentance et purification",
+          "minutes": 5,
+          "points": [
+            "Seigneur, pardonne-nous de ne pas être allés, au nom de Jésus-Christ (v. 19).",
+            "Père, pardonne-nous d'avoir oublié que tu étais avec nous, au nom de Jésus-Christ (v. 20).",
+            "Seigneur, pardonne-nous d'avoir enseigné sans observer, au nom de Jésus-Christ (v. 20).",
+            "Père, pardonne-nous d'avoir caché nos doutes, au lieu de te les apporter, au nom de Jésus-Christ (v. 17).",
+            "Seigneur, pardonne-nous d'avoir fait des admirateurs, et non des disciples, au nom de Jésus-Christ (v. 19)."
+          ]
+        },
+        {
+          "titre": "Son règne et sa volonté",
+          "minutes": 10,
+          "points": [
+            "Père, fais des disciples dans toutes les nations, au nom de Jésus-Christ de Nazareth (v. 19).",
+            "Seigneur, envoie des ouvriers là où ton nom n'est pas connu, au nom de Jésus-Christ (v. 19).",
+            "Père, donne à chaque peuple ta parole dans sa langue, au nom de Jésus-Christ (v. 19-20).",
+            "Seigneur, affermis les nouveaux baptisés, au nom de Jésus-Christ (v. 19).",
+            "Père, soutiens ceux qui prient et qui doutent en même temps, au nom de Jésus-Christ (v. 17).",
+            "Seigneur, sois avec ceux qui se croient seuls, au nom de Jésus-Christ (v. 20).",
+            "Père, apprends-nous à observer ce que Jésus a prescrit, au nom de Jésus-Christ (v. 20).",
+            "Seigneur, fais de nos enfants des disciples (cite des noms), au nom de Jésus-Christ de Nazareth (v. 19).",
+            "Père, sois avec nos couples et avec nos familles, tous les jours (cite des noms), au nom de Jésus-Christ (v. 20).",
+            "Seigneur, que notre église aille, baptise et enseigne (cite des noms), au nom de Jésus-Christ (v. 19-20)."
+          ]
+        },
+        {
+          "titre": "Combat spirituel",
+          "minutes": 6,
+          "points": [
+            "Au nom de Jésus-Christ, à qui tout pouvoir est donné, nous allons (v. 18-19).",
+            "Par le sang de Jésus, nous sommes à lui, parmi toutes les nations, au nom de Jésus-Christ (v. 19).",
+            "Au nom de Jésus-Christ, nous résistons à la peur de témoigner (v. 19).",
+            "Au nom de Jésus-Christ, nous rejetons le mensonge qui dit : tu es seul (v. 20).",
+            "Par le sang de Jésus, nous restons ses disciples jusqu'au bout, au nom de Jésus-Christ (v. 19-20).",
+            "Nous déclarons qu'il est avec nous tous les jours (v. 20)."
+          ]
+        },
+        {
+          "titre": "Intercession",
+          "minutes": 5,
+          "points": [
+            "Seigneur, fais de nos proches tes disciples (cite des noms), au nom de Jésus-Christ (v. 19).",
+            "Seigneur, sois avec les malades, aujourd'hui, et demain (cite des noms), au nom de Jésus-Christ (v. 20).",
+            "Père, sois avec les élèves en examen et avec les chômeurs, chaque jour (cite des noms), au nom de Jésus-Christ de Nazareth (v. 20).",
+            "Seigneur, accompagne tes serviteurs au loin (cite des noms), au nom de Jésus-Christ (v. 19-20)."
+          ]
+        },
+        {
+          "titre": "Sceau et remerciement final",
+          "minutes": 2,
+          "points": [
+            "Par le sang de Jésus-Christ, nous scellons ces prières ; tu étais là hier, tu es là aujourd'hui, au nom de Jésus-Christ de Nazareth.",
+            "Père, merci parce que tu es avec nous tous les jours, jusqu'à la fin du monde, au nom de Jésus-Christ. Amen ! (v. 20)"
+          ]
+        }
+      ],
+      "declaration": "Jésus a tout pouvoir, et il est avec moi. Hier, aujourd'hui et demain. Il m'envoie, et je ne pars pas seul.",
+      "verset": {
+        "texte": "Et enseignez-leur à observer tout ce que je vous ai prescrit. Et voici, je suis avec vous tous les jours, jusqu'à la fin du monde.",
+        "reference": "Matthieu 28.20"
+      },
+      "verset_du_jour": "Matthieu 28.18-20",
+      "lecon": {
+        "titre": "Tous les jours, même un mardi.",
+        "paragraphes": [
+          "## Que se passe-t-il ?",
+          "« Les onze disciples allèrent en Galilée. » Loin de la capitale, chez eux, dans la région que l'on regardait de haut. C'est là qu'il leur avait donné rendez-vous.",
+          "## 1. À genoux, avec des doutes.",
+          "« Quand ils le virent, ils se prosternèrent devant lui. Mais quelques-uns eurent des doutes. » Ils le voient, de leurs yeux, et ils doutent ! Matthieu aurait pu laisser cette ligne de côté. Un évangile inventé n'aurait pas mis cela à la dernière page.",
+          "Tu pries, et il y a une petite voix. Tu te dis que tu es un imposteur, au milieu des vrais croyants. Bienvenue sur la montagne. On peut être à genoux, et ne pas tout comprendre.",
+          "« Jésus, s'étant approché. » Il n'a pas demandé aux douteurs de sortir. Il a réduit la distance.",
+          "## 2. « Allez. »",
+          "« Tout pouvoir m'a été donné dans le ciel et sur la terre. » Au début, sur une autre montagne, le diable lui avait offert tous les royaumes, sans la croix. Il avait refusé. Il les reçoit du Père, et il a les mains percées.",
+          "« Allez, faites de toutes les nations des disciples. » Ils sont onze, ils n'ont pas de voiture, ils parlent avec un accent. Deux mille ans plus tard, tu lis cela en français.",
+          "Il ne dit pas : faites des admirateurs, ni des chiffres. Un disciple apprend. Cela se fait à pied, à deux, pendant des mois. On ne force personne, et l'on n'achète personne avec un sac de riz. On marche avec quelqu'un, on le baptise quand il croit, et l'on continue.",
+          "« Enseignez-leur à observer. » Pas seulement à savoir. Cette année, tu as lu beaucoup. Je te pose la question que l'on devrait poser à tout le monde, à commencer par celui qui enseigne : qu'est-ce que tu fais autrement ?",
+          "Aller, pour la plupart d'entre nous, ce n'est pas prendre un avion. C'est traverser le palier.",
+          "## 3. « Tous les jours. »",
+          "« Et voici, je suis avec vous tous les jours, jusqu'à la fin du monde. » En grec, on entend : toutes les journées, une par une. La grande, et la petite. Le jour du mariage, et le jour où l'on attend le plombier.",
+          "Un mardi de février, on a l'impression qu'il ne se passe rien. Il est avec toi ce mardi-là. Le jour où l'on a honte aussi. Il n'a pas dit « tous les jours où vous le mériterez ».",
+          "Son évangile avait commencé par un nom donné à un enfant : Emmanuel, « Dieu avec nous ». Il se referme sur la même chose. Entre les deux couvertures, il n'y a que cela.",
+          "Une grand-mère la dit en montant son escalier, une marche pour chaque mot.",
+          "## Regarde derrière toi.",
+          "Il y a presque un an, nous ouvrions la première page de cette prière. Nous n'étions pas les mêmes. Certains ont commencé à la moitié, d'autres ont sauté des semaines, et c'est très bien.",
+          "Repasse les mois. Il y a eu des jours où tu n'aurais pas parié sur toi. Il était avec toi celui-là. Quelqu'un est parti, peut-être, et la chaise est vide. Ce jour-là aussi, même si tu ne l'as pas vu. Quelqu'un est né. Tu as tenu, tu es tombé, tu as recommencé.",
+          "Et devant toi, il y a des jours que tu ne connais pas. Il les connaît, et il y est.",
+          "## Ce que Dieu te demande aujourd'hui.",
+          "Prends une feuille, et écris un souvenir par mois de cette année. Un bon, ou un mauvais. À côté de chacun, écris : avec moi. Puis remercie, en commençant par le plus difficile, si tu y arrives.",
+          "Choisis ensuite une personne. Une seule. Propose-lui de lire un évangile avec toi, une page par semaine. C'est ainsi que l'on fait des disciples.",
+          "Et si tu as suivi tout cela de loin, sans jamais te décider ? Tu as fait une longue route avec lui, plus longue que tu ne crois. Il est mort pour toi, il est ressuscité, il a tout pouvoir, et il ne s'en est pas servi pour te forcer. Il s'est approché. Tu peux te mettre à genoux avec tes doutes, il y a de la place entre les onze. Dis-lui : je veux être ton disciple. Demande ensuite à une église de t'accompagner, et de te baptiser. Demain matin, quand tu ouvriras les yeux, il sera là. Après-demain aussi.",
+          "Ma décision : Aujourd'hui, je remercie Jésus, qui a été avec moi chaque jour. Je m'approche avec mes doutes, et je choisis une personne à accompagner."
+        ]
+      },
+      "defi": "Écris un souvenir pour chaque mois de l'année, et à côté : « avec moi ». Puis propose à une personne de lire avec toi un évangile, une page par semaine."
+    },
+    {
+      "jour": 365,
+      "titre": "Viens, Seigneur Jésus",
+      "passage": "Apocalypse 22.16-21",
+      "debut": "l'adoration",
+      "introduction": "Voici le dernier jour de notre année de prière. Voici aussi la dernière page de la Bible. On pourrait s'attendre à un adieu, ou à une porte qui se ferme. On y trouve une étoile du matin, de l'eau gratuite, et quelqu'un qui promet d'arriver bientôt. La Bible se termine comme on se tient à une fenêtre, à la fin de la nuit. Aujourd'hui, nous adorons celui qui vient, et nous lui répondons par les plus vieux mots de l'Église : viens, Seigneur Jésus.",
+      "temps": [
+        {
+          "titre": "Adoration",
+          "minutes": 7,
+          "points": [
+            "Seigneur Jésus, nous t'adorons, toi, l'étoile brillante du matin, au nom de Jésus-Christ de Nazareth (v. 16).",
+            "Seigneur Jésus, nous t'adorons, toi, le rejeton et la postérité de David, au nom de Jésus-Christ (v. 16).",
+            "Seigneur Jésus, nous t'adorons, toi qui viens bientôt, au nom de Jésus-Christ (v. 20).",
+            "Seigneur Jésus, nous t'adorons, toi qui donnes l'eau de la vie, gratuitement, au nom de Jésus-Christ (v. 17).",
+            "Saint-Esprit, nous t'adorons, et nous disons avec toi : Viens, au nom de Jésus-Christ (v. 17).",
+            "Père, nous t'adorons, toi, dont la parole demeure, au nom de Jésus-Christ (v. 18-19 ; 1 Pierre 1.25)."
+          ]
+        },
+        {
+          "titre": "Remerciement",
+          "minutes": 4,
+          "points": [
+            "Seigneur, merci pour ta grâce, qui a été avec nous toute l'année, au nom de Jésus-Christ (v. 21).",
+            "Père, merci pour ta parole, de la première page à la dernière, au nom de Jésus-Christ de Nazareth (v. 18).",
+            "Seigneur, merci pour l'eau de la vie, que nous n'avons pas payée, au nom de Jésus-Christ (v. 17).",
+            "Seigneur, merci pour ta promesse : je viens bientôt, au nom de Jésus-Christ (v. 20)."
+          ]
+        },
+        {
+          "titre": "Repentance et purification",
+          "minutes": 5,
+          "points": [
+            "Seigneur, pardonne-nous d'avoir vécu sans t'attendre, au nom de Jésus-Christ (v. 20).",
+            "Père, pardonne-nous d'avoir ajouté à ta parole, ou d'en avoir retranché, au nom de Jésus-Christ (v. 18-19).",
+            "Seigneur, pardonne-nous d'avoir gardé l'eau pour nous, au nom de Jésus-Christ (v. 17).",
+            "Père, pardonne-nous d'avoir aimé la nuit plus que l'étoile du matin, au nom de Jésus-Christ (v. 16).",
+            "Seigneur, pardonne-nous les prières de cette année que nous avons dites sans cœur, au nom de Jésus-Christ de Nazareth (v. 17)."
+          ]
+        },
+        {
+          "titre": "Son règne et sa volonté",
+          "minutes": 9,
+          "points": [
+            "Viens, Seigneur Jésus, au nom de Jésus-Christ (v. 20).",
+            "Père, que ceux qui ont soif viennent et boivent, au nom de Jésus-Christ (v. 17).",
+            "Seigneur, fais lever ton étoile sur ceux qui sont dans la nuit, au nom de Jésus-Christ (v. 16).",
+            "Père, garde ta parole pure dans ton Église, au nom de Jésus-Christ (v. 18-19).",
+            "Seigneur, que ta grâce soit avec tous, au nom de Jésus-Christ (v. 21).",
+            "Père, donne-nous de continuer à prier demain, au nom de Jésus-Christ (v. 17, 20).",
+            "Seigneur, que nos enfants t'attendent avec joie (cite des noms), au nom de Jésus-Christ de Nazareth (v. 20).",
+            "Père, que ta grâce soit sur nos couples et sur nos familles (cite des noms), au nom de Jésus-Christ (v. 21).",
+            "Seigneur, que l'Esprit et ton épouse disent ensemble : Viens (cite des noms), au nom de Jésus-Christ (v. 17)."
+          ]
+        },
+        {
+          "titre": "Combat spirituel",
+          "minutes": 6,
+          "points": [
+            "Au nom de Jésus-Christ, nous déclarons que la nuit aura une fin (v. 16).",
+            "Par le sang de Jésus, nous avons droit à l'eau de la vie, au nom de Jésus-Christ (v. 17).",
+            "Au nom de Jésus-Christ, nous résistons au découragement jusqu'à son retour (v. 20).",
+            "Au nom de Jésus-Christ, nous gardons les paroles de ce livre (v. 18-19).",
+            "Par le sang de Jésus, nous attendons le Roi, au nom de Jésus-Christ (v. 20).",
+            "Nous déclarons que le Seigneur Jésus vient bientôt (v. 20)."
+          ]
+        },
+        {
+          "titre": "Intercession",
+          "minutes": 5,
+          "points": [
+            "Seigneur, dis à nos proches : Viens (cite des noms), au nom de Jésus-Christ (v. 17).",
+            "Seigneur, que ta grâce soit avec les malades (cite des noms), au nom de Jésus-Christ (v. 21).",
+            "Père, fais briller l'étoile du matin sur les élèves en examen et sur les chômeurs (cite des noms), au nom de Jésus-Christ de Nazareth (v. 16).",
+            "Seigneur, garde tes serviteurs fidèles jusqu'à ton retour (cite des noms), au nom de Jésus-Christ (v. 20-21)."
+          ]
+        },
+        {
+          "titre": "Sceau et remerciement final",
+          "minutes": 2,
+          "points": [
+            "Par le sang de Jésus-Christ, nous scellons ces prières ; l'année s'achève, et tu viens, au nom de Jésus-Christ de Nazareth.",
+            "Père, merci parce que ta grâce est avec nous tous, au nom de Jésus-Christ. Amen ! (v. 21)"
+          ]
+        }
+      ],
+      "declaration": "Jésus vient bientôt. Il est l'étoile du matin. J'ai bu l'eau de la vie, gratuitement. Amen ! Viens, Seigneur Jésus !",
+      "verset": {
+        "texte": "Celui qui atteste ces choses dit : Oui, je viens bientôt. Amen ! Viens, Seigneur Jésus !",
+        "reference": "Apocalypse 22.20"
+      },
+      "verset_du_jour": "Apocalypse 22.16-17",
+      "lecon": {
+        "titre": "La dernière page.",
+        "paragraphes": [
+          "## Qui parle, et à qui ?",
+          "Jean est vieux, sur son île. Il a vu des choses qu'il a eu du mal à écrire. Le livre est presque plein, et l'on dirait que chacun veut encore dire un mot : l'ange, l'Esprit, l'épouse, Jésus lui-même.",
+          "« Moi, Jésus. » Il ne met aucun titre devant. Il signe de son prénom.",
+          "## 1. L'étoile du matin.",
+          "« Je suis… l'étoile brillante du matin. » Elle se lève quand il fait encore noir. C'est même l'heure la plus froide. Rien n'a changé dans la rue, les gens dorment. Mais celui qui la voit sait que l'affaire est entendue. La nuit peut faire ce qu'elle veut, elle a perdu.",
+          "Il n'a pas dit, ici, qu'il était le soleil de midi. Il sait à quelle heure nous vivons.",
+          "Nous n'avons pas prié toute cette année en plein jour. Il y a encore des guerres, et le résultat des examens. L'étoile est levée depuis un dimanche matin, dans un jardin. On attend l'aube en la regardant.",
+          "## 2. « Viens. »",
+          "« L'Esprit et l'épouse disent : Viens. » L'épouse, c'est l'Église. Elle n'est pas toujours très belle, on lui a fait des reproches, et quelquefois à raison. Elle est à la fenêtre, et l'Esprit prie avec elle.",
+          "Puis l'appel se retourne. « Que celui qui a soif vienne ; que celui qui veut, prenne de l'eau de la vie, gratuitement. » Nous disons à Jésus de venir, et il dit au monde de venir. Voilà toute la prière, et toute la mission.",
+          "« Celui qui veut. » Dans les dernières lignes de la Bible, la porte est grande ouverte. On n'y a pas mis de condition, sauf d'avoir soif.",
+          "« Gratuitement. » C'est presque le dernier mot de Dieu aux hommes. Celui qui te demande de payer pour une bénédiction n'a pas lu jusqu'au bout.",
+          "## 3. N'ajoute rien, n'enlève rien.",
+          "Jean met ensuite en garde celui qui voudrait ajouter à ce livre, ou en retrancher. Il parle de l'Apocalypse. On fait bien de l'entendre pour le reste.",
+          "Ajouter, c'est facile : une règle, une date, une révélation privée. Retrancher aussi. On saute la page où il est question de l'ennemi à aimer. On garde la grâce et l'on perd l'appel, ou l'inverse.",
+          "Nous avons lu ensemble une année de cette parole. Nous n'avons pas tout compris, et nous avons sans doute mal expliqué des choses. Elle est plus grande que nos commentaires. Garde la source, et ne garde nos mots que s'ils t'y ramènent.",
+          "## « Oui, je viens bientôt. »",
+          "C'est la dernière parole de Jésus dans la Bible. « Oui, je viens bientôt. » On sourit un peu. Bientôt ? Une femme qui aime, dont le mari est en mer, met la table tous les soirs. Elle ne calcule pas, elle l'attend. Personne n'a la date, et celui qui la vend est un menteur.",
+          "Et l'Église répond : « Amen ! Viens, Seigneur Jésus ! » Les premiers chrétiens le disaient dans la langue de Jésus : Maranatha. Paul l'a écrit à la fin d'une lettre, sans le traduire. Tout le monde connaissait.",
+          "Au fond, nous n'avons pas prié autre chose. Donne du pain, guéris cette femme, arrête cette guerre, pardonne-nous. Cela voulait dire : viens.",
+          "Puis la toute dernière ligne : « Que la grâce du Seigneur Jésus soit avec tous ! » La Bible commence par « au commencement Dieu ». Elle s'arrête sur le mot « tous ». Tu es dedans.",
+          "## Ce que Dieu te demande aujourd'hui.",
+          "Lève-toi tôt, demain, ou reste un instant ce soir devant la fenêtre. Cherche la première lumière. Dis : viens.",
+          "Remercie pour cette année. Paul nous a appris à tomber à genoux, Moïse à insister, David à pleurer et à danser, Pierre à revenir. Jésus nous a prêté ses propres mots.",
+          "Et continue. On peut recommencer à la première page. On ne lira pas la même chose, on n'est plus la même personne. On peut aussi fermer le livre, et ouvrir la bouche. Tu sais prier, maintenant. Tu savais déjà. Apprends-le à quelqu'un.",
+          "Il me reste une chose à te dire, si tu n'as jamais bu. L'eau est toujours là, à la dernière page. Jésus est mort pour toi, il est ressuscité, et il revient. Entre ces deux matins, il y a le tien. « Que celui qui veut. » Le veux-tu ? Alors prends. Dis-lui oui, avec tes mots, avant de tourner la page. Il n'y a pas de prix.",
+          "Ma décision : Aujourd'hui, j'adore Jésus, qui vient bientôt. Je bois l'eau de la vie, je l'offre à d'autres, et demain, je prierai encore."
+        ]
+      },
+      "defi": "Écris une courte lettre à Dieu pour le remercier de cette année. Puis choisis une personne, et apprends-lui à prier, en commençant par ces mots : « Viens, Seigneur Jésus ! »"
+    }
+  ]
+}
