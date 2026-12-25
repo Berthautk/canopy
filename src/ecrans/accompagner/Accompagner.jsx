@@ -21,7 +21,7 @@ import {
 import { lireLeBilan, motsPourToi, sansEffet, texteOrientation } from '../../donnees/bilan.js';
 import { BilanDomaines } from './BilanDomaines.jsx';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
-import { Rencontre, Seance, dureeDe, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure } from './Parcours.jsx';
+import { Rencontre, Seance, dureeDe, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure, DemandeTelephone } from './Parcours.jsx';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
@@ -207,7 +207,7 @@ export function EspaceDisciple() {
     <div class="page">
       <h2 style="margin:16px 4px 4px">Bienvenue !</h2>
       <p class="ligne__desc" style="margin:0 4px 12px">Entre le <b>code</b> que ton berger t'a donné (comme ABC-1234) et ton prénom, écrit comme il l'a noté.</p>
-      <form class="carte bloc acc-form" onSubmit={async (e) => { e.preventDefault(); setEtat({ envoi: true }); try { await rejoindre(code, prenom); compter('suivi-rejoint'); notifier('Tu es relié à ton berger'); setEtat({}); } catch (err) { setEtat({ erreur: err.message }); } }}>
+      <form class="carte bloc acc-form" onSubmit={async (e) => { e.preventDefault(); setEtat({ envoi: true }); try { await rejoindre(code, prenom); compter('suivi-rejoint'); notifier(lienDisciple.valeur?.mode === 'attente' ? 'Ta demande est arrivée chez ton berger' : 'Tu es relié à ton berger'); setEtat({}); } catch (err) { setEtat({ erreur: err.message }); } }}>
         <label class="etiquette-champ" for="acc-code">Le code de ton berger</label>
         <input id="acc-code" class="champ acc-code" value={code} onInput={(e) => setCode(formaterCode(e.currentTarget.value))} placeholder="_ _ _ - _ _ _ _" autocapitalize="characters" autocomplete="off" inputmode="text" />
         <label class="etiquette-champ" for="acc-prenom">Ton prénom</label>
@@ -217,7 +217,7 @@ export function EspaceDisciple() {
         <button class="bouton bouton--or" style="width:100%" disabled={code.replace('-', '').length < 7 || prenom.trim().length < 2 || etat.envoi}>{etat.envoi ? 'Vérification…' : 'Valider'}</button>
       </form>
       <details class="carte bloc" style="margin-top:12px"><summary><b>Nouveau téléphone ou application réinstallée ?</b></summary>
-        <p class="ligne__desc" style="margin-bottom:0">Entre le <b>même code</b> et le <b>même prénom</b> qu'avant : tu seras relié de nouveau, et ton berger retrouvera tes réponses déjà envoyées.</p></details>
+        <p class="ligne__desc" style="margin-bottom:0">Entre le <b>même code</b> et le <b>même prénom</b> qu'avant. Ton berger donne son accord, puis tes réponses reviennent.</p></details>
       <section class="carte bloc" style="margin-top:12px">
         <p class="ligne__desc" style="margin-top:0">Tu n'as pas encore de berger ? Tu peux commencer seul : écris ton prénom ci-dessus, puis touche ce bouton. Tu pourras entrer un code plus tard.</p>
         <button class="bouton bouton--contour" style="width:100%" disabled={prenom.trim().length < 2} onClick={() => travaillerSeul(prenom)}>Commencer seul</button>
@@ -470,6 +470,7 @@ export function FicheDisciple({ id }) {
     <div class="page acn acn-fiche">
       <Haut titre={d.prenom} retour="accompagner/encadreur" />
       <Tete titre={d.prenom} texte={nomPas(p)} />
+      {serveur?.demande && <DemandeTelephone d={d} demande={serveur.demande} apres={() => etatDuDisciple(d).then(setServeur).catch(() => setServeur({ horsLigne: true }))} />}
       {d.code
         ? <p class={'acc-statut' + (relie ? ' acc-statut--ok' : '')}><Icone nom={relie ? 'verifie' : 'info'} taille={16} />
             <span>{serveur?.horsLigne ? 'Pas de réseau : ses réponses s\'afficheront plus tard.'
@@ -528,7 +529,7 @@ export function FicheDisciple({ id }) {
       {d.code && <CarteCode d={d} titre={`Le code de ${d.prenom}, à entrer dans son téléphone avec son prénom`}
         apres={relie && (serveur.ouvert
           ? <p class="ligne__desc" style="margin-bottom:0"><Icone nom="info" taille={15} /> Le code est ouvert : {d.prenom} peut se relier depuis un nouveau téléphone. Il se refermera tout seul après.</p>
-          : <><p class="ligne__desc">{d.prenom} s'est relié. S'il change de téléphone ou réinstalle l'application, il peut se reconnecter lui-même avec le même code et son prénom{serveur.reconnexions > 0 ? ` (déjà ${serveur.reconnexions} fois ces 30 jours : si ce n'est pas lui, rouvre puis change le code en l'arrêtant)` : ''}.</p>
+          : <><p class="ligne__desc">{d.prenom} s'est relié. S'il change de téléphone ou réinstalle l'application, il entre le même code et son prénom. Tu recevras alors une demande ici, et tu devras l'accepter{serveur.reconnexions > 0 ? ` (${serveur.reconnexions} demande${serveur.reconnexions > 1 ? 's' : ''} ces 30 derniers jours)` : ''}.</p>
             <button class="bouton bouton--contour" style="width:100%" onClick={async () => { try { await rouvrirCode(d); setServeur({ ...serveur, ouvert: true }); notifier('Code rouvert : ' + d.prenom + ' peut se relier une fois. Son ancien téléphone perdra l\'accès.'); } catch (err) { notifier(err.message); } }}>Rouvrir le code pour un nouveau téléphone</button></>)} />}
 
       </Pli>}

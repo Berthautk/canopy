@@ -55,11 +55,12 @@ function MesDonnees() {
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Sauvegarder ma progression</span>
             <span class="ligne__desc">Favoris, notes, journal, plan, parcours, badges, réglages et photo, dans un fichier à garder.{date && <><br /><b>Dernière sauvegarde : {date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</b></>}</span></span>
         </div>
+        <p class="ligne__desc" style="margin:0;padding:0 14px 12px"><b>Ne donne ce fichier à personne.</b> Il contient tes notes, ton journal et ton carnet. Celui qui l'a peut tout lire.</p>
         <div class="verset__actions" style="padding:0 12px 12px">
           <button class="bouton bouton--plein bouton--petit" onClick={async () => { const k = await telechargerSauvegarde(); setDate(derniereSauvegarde()); notifier(`Sauvegarde enregistrée (${k.length} éléments)`); }}>
             <Icone nom="telecharger" taille={18} /> Enregistrer le fichier</button>
           <button class="bouton bouton--whatsapp bouton--petit" onClick={async () => { const r = await partagerSauvegarde(); setDate(derniereSauvegarde()); if (r === 'impossible') notifier('Partage impossible ici : enregistrez le fichier, puis envoyez-le.'); }}>
-            <Icone nom="partager" taille={18} /> Envoyer (WhatsApp…)</button>
+            <Icone nom="partager" taille={18} /> Me l'envoyer (WhatsApp…)</button>
         </div>
       </div>
       <div class="carte ligne-bloc">

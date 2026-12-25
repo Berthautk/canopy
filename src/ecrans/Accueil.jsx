@@ -185,7 +185,7 @@ function MesDisciples() {
           <Icone nom="chevron" taille={18} />
         </span>
         <span class={'mq-disc__rdv' + (proche ? '' : ' mq-disc__rdv--vide')}><Icone nom="calendrier" taille={16} />{proche ? <span>{quand(d.rdv)}{d.lieu ? ' · ' + d.lieu : ''}</span> : <span>Rencontre pas encore fixée</span>}</span>
-        <span class="mq-disc__etat">{d.code ? (etats[d.id]?.arrete ? <span class="ligne__desc">A arrêté le lien : prends de ses nouvelles</span> : etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">{chargees ? 'Pas de réseau pour le moment' : 'Chargement…'}</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
+        <span class="mq-disc__etat">{d.code ? (etats[d.id]?.demande ? <span class="ligne__desc"><b>Demande à revenir depuis un autre téléphone</b></span> : etats[d.id]?.arrete ? <span class="ligne__desc">A arrêté le lien : prends de ses nouvelles</span> : etats[d.id] ? <Pastilles carnets={etats[d.id].carnets} /> : <span class="ligne__desc">{chargees ? 'Pas de réseau pour le moment' : 'Chargement…'}</span>) : <span class="ligne__desc">Sur papier, sans code</span>}</span>
       </a>);
   };
   return (

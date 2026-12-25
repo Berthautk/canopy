@@ -13,23 +13,43 @@ const { code, cle: cleB } = cr;
 const j1 = await P({ action: 'rejoindre', code, prenom: 'emmanuel' }, { ip: '9.9.9.1' });
 ok(j1.ok && j1.cle, 'le disciple se relie');
 
-// 3. Le converti perd son lien (autre téléphone, réinstallation) : il se reconnecte avec le MÊME code et le MÊME prénom.
-const j2 = await P({ action: 'rejoindre', code, prenom: 'Emmanuel' }, { ip: '6.6.6.6' });
-ok(j2.ok && j2.cle && j2.cle !== j1.cle, 'reconnexion avec le même code et le même prénom (clé neuve)');
-ok(!(await P({ action: 'rejoindre', code, prenom: 'Pirate' }, { ip: '6.6.6.7' })).ok, 'un mauvais prénom reste refusé');
-ok(!(await P({ action: 'etat', code, cle: j1.cle })).ok, "l'ancien téléphone perd l'accès après la reconnexion");
-// 5 reconnexions en 30 jours au maximum : ensuite le berger doit rouvrir le code.
-let dernier = j2; for (let i = 0; i < 4; i++) dernier = await P({ action: 'rejoindre', code, prenom: 'Emmanuel' }, { ip: '8.8.8.' + i });
-ok(dernier.ok, 'jusqu\'à 5 reconnexions acceptées');
-const trop = await P({ action: 'rejoindre', code, prenom: 'Emmanuel' }, { ip: '8.8.8.9' });
-ok(!trop.ok && trop.statut === 409, 'la 6e est refusée : le berger doit rouvrir (409)');
-const jr = dernier;
-await P({ action: 'envoyer', code, cle: jr.cle, pas: 'pas-02-essai', data: { r: { q1: 'gardé' } } });
-const re = await P({ action: 'rouvrir', code, cle: cleB }).then(() => P({ action: 'rejoindre', code, prenom: 'Emmanuel' }, { ip: '8.8.7.1' }));
-ok(re.ok && re.carnets === null, 'première liaison : pas de carnet à rendre');
-const re2 = await P({ action: 'rejoindre', code, prenom: 'Emmanuel' }, { ip: '8.8.7.2' });
-ok(re2.ok && re2.carnets?.['pas-02-essai']?.r?.q1 === 'gardé', 'à la reconnexion, ses réponses déjà envoyées lui sont rendues');
-const jr2 = re2;
+// 3. Le converti change de téléphone : même code, même prénom. Ce n'est qu'une demande, le berger doit accepter.
+const D = (ip) => P({ action: 'rejoindre', code, prenom: 'Emmanuel', attendre: true }, { ip });
+const etat = (cle, plus) => P({ action: 'etat', code, cle, ...plus });
+await P({ action: 'envoyer', code, cle: j1.cle, pas: 'pas-02-essai', data: { r: { q1: 'secret' } } });
+const vieilleVersion = await P({ action: 'rejoindre', code, prenom: 'Emmanuel' }, { ip: '6.6.6.5' });
+ok(!vieilleVersion.ok && vieilleVersion.statut === 409 && !(await etat(cleB)).demande, 'une ancienne version de l\'application est invitée à se mettre à jour');
+const d1 = await D('6.6.6.6');
+ok(d1.ok && d1.attente && /^\d{4}$/.test(d1.numero) && !d1.carnets && !JSON.stringify(d1).includes('secret'), 'nouveau téléphone : une demande avec un numéro, aucune réponse rendue');
+const e0 = await etat(d1.cle, { rendre: true });
+ok(e0.ok && e0.attente && !JSON.stringify(e0).includes('secret') && !('rdv' in e0), 'avant l\'accord, il ne lit ni réponse ni rendez-vous');
+ok((await P({ action: 'envoyer', code, cle: d1.cle, pas: 'pas-02-essai', data: { r: { q1: 'écrasé' } } })).statut === 409, 'avant l\'accord, il n\'écrase rien');
+ok((await etat(j1.cle)).ok, "l'ancien téléphone garde l'accès tant que le berger n'a pas accepté");
+ok(!(await P({ action: 'repondre', code, cle: d1.cle, numero: d1.numero, accord: true })).ok && (await P({ action: 'repondre', code, cle: j1.cle, numero: d1.numero, accord: true })).statut >= 400 && (await etat(d1.cle)).attente, 'seul le berger peut accepter');
+ok(!(await P({ action: 'rejoindre', code, prenom: 'Pirate', attendre: true }, { ip: '6.6.6.7' })).ok, 'un mauvais prénom reste refusé');
+const vb = await etat(cleB);
+ok(vb.demande?.numero === d1.numero && vb.carnets['pas-02-essai'].r.q1 === 'secret', 'le berger voit la demande et le même numéro');
+ok(!JSON.stringify(vb).includes(d1.cle), 'la clé du nouveau téléphone n\'est pas montrée');
+// Refus : la demande disparaît, rien d'autre ne change.
+ok((await P({ action: 'repondre', code, cle: cleB, numero: d1.numero, accord: false })).ok && (await etat(d1.cle)).statut === 403 && (await etat(j1.cle)).ok, 'refus : le nouveau téléphone n\'a rien, l\'ancien continue');
+// Une autre demande remplace la première : l'ancien numéro n'est plus accepté.
+const d2 = await D('6.6.6.8'), d3 = await D('6.6.6.9');
+ok(d2.numero === d3.numero || (await P({ action: 'repondre', code, cle: cleB, numero: d2.numero, accord: true })).statut === 409, 'le numéro d\'une demande remplacée n\'est plus accepté');
+ok((await P({ action: 'supprimer', code, cle: d3.cle })).ok && !(await etat(cleB)).demande && (await etat(cleB)).carnets['pas-02-essai'], 'annuler sa demande n\'efface aucune réponse');
+// Accord : les réponses reviennent, l'ancien téléphone perd l'accès.
+const d4 = await D('6.6.6.10');
+ok((await P({ action: 'repondre', code, cle: cleB, numero: d4.numero, accord: true })).ok, 'le berger accepte');
+const rendu = await etat(d4.cle, { rendre: true });
+ok(rendu.ok && !rendu.attente && rendu.carnets['pas-02-essai'].r.q1 === 'secret', 'après l\'accord, ses réponses lui sont rendues');
+ok(!(await etat(d4.cle)).carnets, 'elles ne sont envoyées que sur demande');
+ok((await etat(j1.cle)).statut === 403 && !(await etat(cleB)).demande, "l'ancien téléphone perd l'accès, la demande est close");
+// 5 demandes en 30 jours au maximum : ensuite le berger rouvre le code.
+await D('8.8.8.1');
+const trop = await D('8.8.8.9');
+ok(!trop.ok && trop.statut === 409, 'la 6e demande est refusée : le berger doit rouvrir (409)');
+const re = await P({ action: 'rouvrir', code, cle: cleB }).then(() => D('8.8.7.1'));
+ok(re.ok && !re.attente && re.carnets === null, 'code rouvert par le berger : relié tout de suite');
+const jr2 = re;
 
 // 4. L'ancienne clé du disciple marche toujours, et le berger voit le carnet.
 const e1 = await P({ action: 'envoyer', code, cle: jr2.cle, pas: 'pas-01-le-salut', data: { r: { q1: 'ma réponse' } } });

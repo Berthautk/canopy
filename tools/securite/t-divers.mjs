@@ -11,8 +11,8 @@ let ko = 0; const ok = (c, m) => { if (!c) { ko++; console.log('  ÉCHEC :', m);
   const t = new Date().toISOString();
   await DB.prepare('INSERT INTO suivis VALUES (?,?,?,?,?,?,?,?)').bind('ABC-1234', 'Jean', 'cleb', 'cled', 'pas-01-le-salut', t, t, t).run();
   await DB.prepare('INSERT INTO suivis VALUES (?,?,?,?,?,?,?,?)').bind('XYZ-9876', 'Paul', 'cleb2', null, 'pas-01-le-salut', null, t, t).run();
-  const r = await lireRep(await suiviPost({ request: req({ action: 'rejoindre', code: 'ABC-1234', prenom: 'jean' }), env }));
-  ok(r.ok && r.cle, 'un suivi déjà rejoint avant la mise à jour : le converti peut se reconnecter avec son code et son prénom');
+  const r = await lireRep(await suiviPost({ request: req({ action: 'rejoindre', code: 'ABC-1234', prenom: 'jean', attendre: true }), env }));
+  ok(r.ok && r.cle && r.attente && !r.carnets, 'un suivi déjà rejoint avant la mise à jour : le converti demande à revenir avec son code et son prénom');
   const r2 = await lireRep(await suiviPost({ request: req({ action: 'rejoindre', code: 'XYZ-9876', prenom: 'paul' }, { ip: '5.5.5.5' }), env }));
   ok(r2.ok, 'un suivi jamais rejoint reste utilisable après la mise à jour');
 }

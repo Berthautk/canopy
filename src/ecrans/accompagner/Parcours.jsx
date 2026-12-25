@@ -11,7 +11,7 @@ import { partager, copier } from '../../outils/partage.js';
 import { lireCarnet, ecrireCarnet, lireDisciples, ecrireDisciples, compteReponses } from '../../donnees/carnet.js';
 import {
   lienDisciple, etatEnvoi, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, formaterCode, extraireCode,
-  etatDuDisciple, avancerDisciple, fixerSemaine, effacerMesDonnees, creerDisciple,
+  etatDuDisciple, avancerDisciple, fixerSemaine, effacerMesDonnees, creerDisciple, repondreDemande,
 } from '../../donnees/suivi.js';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
@@ -165,7 +165,7 @@ function EntreeConverti() {
   const valider = async () => {
     if (seul) { travaillerSeul(prenom); compter('suivi-seul'); return; }
     setEtat({ envoi: true });
-    try { await rejoindre(code, prenom); compter('suivi-rejoint'); notifier('Tu es relié à ton berger'); }
+    try { await rejoindre(code, prenom); compter('suivi-rejoint'); notifier(lienDisciple.valeur?.mode === 'attente' ? 'Ta demande est arrivée chez ton berger' : 'Tu es relié à ton berger'); }
     catch (err) {
       if (/code n'existe pas/i.test(err.message)) { setEtat({}); setEtape('refuse'); }
       else setEtat({ erreur: err.message });
@@ -195,7 +195,7 @@ function EntreeConverti() {
       <button class="acn-bouton acn-bouton--contour" onClick={coller}><Ic n="coller" t={22} /> Coller le code</button>
       <details class="acn-plie">
         <summary>Pas encore de berger ? Nouveau téléphone ?</summary>
-        <p>Nouveau téléphone ou application réinstallée : entre le <b>même code</b> et le <b>même prénom</b> qu'avant. Ton berger retrouvera tes réponses.</p>
+        <p>Nouveau téléphone ou application réinstallée : entre le <b>même code</b> et le <b>même prénom</b> qu'avant. Ton berger donne son accord, puis tes réponses reviennent.</p>
         <p>Pas encore de berger : tu peux commencer seul et entrer un code plus tard.</p>
         <button class="acn-bouton acn-bouton--contour" onClick={() => { setSeul(true); setEtape('prenom'); }}>Commencer seul</button>
       </details>
@@ -223,10 +223,46 @@ function EntreeConverti() {
   );
 }
 
+// Nouveau téléphone : le berger compare ce numéro avec celui de sa fiche, puis il accepte.
+function AttenteBerger({ l }) {
+  const message = `Bonjour ! J'ai changé de téléphone. J'ai besoin de ton accord dans Yeshaya pour retrouver mon carnet. Mon numéro : ${l.numero}. Ouvre « Accompagner », puis mon nom.`;
+  return (
+    <section class="ac2-demande" aria-label="En attente de ton berger">
+      <h2>Ton berger doit donner son accord</h2>
+      <p>Tu as changé de téléphone. Donne-lui ce numéro :</p>
+      <p class="acn-code" aria-label={'Numéro ' + l.numero}>{l.numero}</p>
+      <p>Dès qu'il accepte, tes réponses reviennent ici. Personne d'autre ne peut les ouvrir.</p>
+      <button class="acn-bouton" onClick={() => partager({ titre: 'Mon numéro Yeshaya', texte: message })}><Icone nom="partager" taille={20} /> Prévenir mon berger</button>
+      <button class="acn-lien" onClick={actualiserDisciple}>Il a accepté : vérifier maintenant</button>
+    </section>
+  );
+}
+// Côté berger : la demande, en haut de la fiche.
+export function DemandeTelephone({ d, demande, apres }) {
+  const [envoi, setEnvoi] = useState(false);
+  const repondre = async (accord) => {
+    if (!accord && !confirm(`Refuser cette demande ? Ce téléphone ne verra rien. ${d.prenom} garde l'accès sur son ancien téléphone.`)) return;
+    setEnvoi(true);
+    try { await repondreDemande(d, demande.numero, accord); notifier(accord ? `Accepté : ${d.prenom} retrouve son carnet` : 'Demande refusée'); } catch (err) { notifier(err.message); }
+    setEnvoi(false); apres();
+  };
+  return (
+    <section class="ac2-demande" aria-label="Demande de changement de téléphone">
+      <h2>{d.prenom} a changé de téléphone ?</h2>
+      <p>Quelqu'un demande à ouvrir son carnet sur un autre téléphone. Appelle {d.prenom} et demande-lui le numéro affiché sur son écran. Ce doit être :</p>
+      <p class="acn-code" aria-label={'Numéro ' + demande.numero}>{demande.numero}</p>
+      <p>Si c'est bien {d.prenom} et si le numéro est le même, accepte. Sinon, refuse : personne ne verra ses réponses.</p>
+      <button class="acn-bouton" disabled={envoi} onClick={() => repondre(true)}>C'est bien {d.prenom}, j'accepte</button>
+      <button class="acn-bouton acn-bouton--contour" disabled={envoi} onClick={() => repondre(false)}>Refuser</button>
+    </section>
+  );
+}
+
 // E13 · Mon parcours : le thème et le carnet en haut, puis les gestes du jour.
 function MaSemaine() {
   const l = useSignal(lienDisciple), env = useSignal(etatEnvoi);
-  useEffect(() => { actualiserDisciple(); }, []);
+  const attente = l.mode === 'attente';
+  useEffect(() => { actualiserDisciple(); if (!attente) return; const t = setInterval(actualiserDisciple, 20000); return () => clearInterval(t); }, [attente]);
   const p = pasDe(l.pas) || pasDe('pas-01-le-salut'), f = useFiche(p.id).f;
   const relie = l.mode === 'relie', rdv = rdvAVenir(l.rdv), berger = lireDisciples().length > 0;
   const s = l.semaine?.pas === p.id ? l.semaine : null;
@@ -237,13 +273,14 @@ function MaSemaine() {
   return (
     <div class="page acn acn-semaine">
       <Haut titre="Mon parcours" retour={berger ? 'accompagner' : 'accueil'} />
-      {l.arret && <p class="ac2-attention">{l.arret === 'berger' ? 'Ton berger a arrêté ce suivi. Tes réponses restent sur ce téléphone : tu peux continuer seul. Si tu reçois un nouveau code, entre-le plus bas.' : 'Ton carnet est maintenant relié sur un autre téléphone. Ici, ton berger ne voit plus ce que tu écris. Pour revenir sur ce téléphone, entre de nouveau ton code plus bas.'}</p>}
+      {l.arret && <p class="ac2-attention">{l.arret === 'refus' ? "Ta demande n'a pas été acceptée, ou une autre demande l'a remplacée. Parle avec ton berger, puis entre de nouveau ton code plus bas." : l.arret === 'berger' ? 'Ton berger a arrêté ce suivi. Tes réponses restent sur ce téléphone : tu peux continuer seul. Si tu reçois un nouveau code, entre-le plus bas.' : 'Ton carnet est maintenant relié sur un autre téléphone. Ici, ton berger ne voit plus ce que tu écris. Pour revenir sur ce téléphone, entre de nouveau ton code plus bas.'}</p>}
       <Tete titre={l.prenom ? <>Bonjour<br />{l.prenom}</> : 'Bonjour'} texte={<>Un pas de plus<br />avec Jésus.</>} />
+      {attente && <AttenteBerger l={l} />}
       <section class="ac2-carte" aria-label="Mon thème de la semaine">
         <small>Mon thème de la semaine</small>
         <h2>{nomPas(p)}</h2>
         {suite && <p>À reprendre : {suite}</p>}
-        <p>{!relie ? "Tu avances seul pour l'instant." : rdv ? <>Rencontre avec ton berger :<br />{jourHeure(rdv)}{l.lieu ? ' · ' + l.lieu : ''}</> : 'Prochaine rencontre : pas encore fixée'}</p>
+        <p>{attente ? 'Tu peux déjà travailler : ce que tu écris reste sur ce téléphone.' : !relie ? "Tu avances seul pour l'instant." : rdv ? <>Rencontre avec ton berger :<br />{jourHeure(rdv)}{l.lieu ? ' · ' + l.lieu : ''}</> : 'Prochaine rencontre : pas encore fixée'}</p>
         <div class="ac2-boutons"><a class="ac2-bouton" href={'#/accompagner/pas/' + p.id}><Icone nom="note" taille={20} /> Ouvrir mon carnet</a></div>
       </section>
       <ProgrammeNC />
@@ -251,10 +288,10 @@ function MaSemaine() {
       <Pli titre="Ce que Dieu m'a appris cette semaine" sous={relie ? 'Quelques lignes que ton berger lira' : 'Quelques lignes pour garder le fil'}><BilanSemaine /></Pli>
       {faits.length > 0 && <Pli titre={`Mes thèmes déjà faits (${faits.length})`} sous="À relire quand tu veux">
         {faits.map((x) => <a class="acn-rang" href={'#/accompagner/pas/' + x.id}><Coche on /><span class="acn-rang__texte">{nomPas(x)}</span></a>)}</Pli>}
-      <Pli titre={relie ? 'Mon berger et mon code' : "J'ai un code de berger"} sous={relie ? `Code ${l.code}, arrêter le lien, effacer` : 'Entrer le code, ou tout effacer'}>
-        <p>{relie ? <>Mon code : <b>{l.code}</b>. Ton berger voit ce que tu écris dans ton carnet{env.statut === 'attente' ? ' (envoi en attente de réseau)' : ''}.</> : "Tu n'as pas encore de berger. Quand tu en auras un, il te donnera un code à entrer ici."}</p>
-        <button class="acn-bouton acn-bouton--contour" onClick={async () => { if (relie && !confirm('Arrêter le lien avec ton berger ? Il ne verra plus tes réponses.')) return; await quitterLien(relie); if (!relie) aller('accompagner/disciple'); }}>
-          {relie ? 'Arrêter le lien avec mon berger' : 'Entrer le code de mon berger'}</button>
+      <Pli titre={relie || attente ? 'Mon berger et mon code' : "J'ai un code de berger"} sous={attente ? 'Annuler ma demande, effacer' : relie ? `Code ${l.code}, arrêter le lien, effacer` : 'Entrer le code, ou tout effacer'}>
+        <p>{relie ? <>Mon code : <b>{l.code}</b>. Ton berger voit ce que tu écris dans ton carnet{env.statut === 'attente' ? ' (envoi en attente de réseau)' : ''}.</> : attente ? <>Mon code : <b>{l.code}</b>. Ta demande attend l'accord de ton berger.</> : "Tu n'as pas encore de berger. Quand tu en auras un, il te donnera un code à entrer ici."}</p>
+        <button class="acn-bouton acn-bouton--contour" onClick={async () => { if (relie && !confirm('Arrêter le lien avec ton berger ? Il ne verra plus tes réponses.')) return; await quitterLien(relie || attente); if (!relie) aller('accompagner/disciple'); }}>
+          {attente ? 'Annuler ma demande' : relie ? 'Arrêter le lien avec mon berger' : 'Entrer le code de mon berger'}</button>
         <button class="acn-bouton acn-bouton--contour acn-danger" onClick={async () => { if (confirm('Tout effacer de ce téléphone : ton prénom, tes réponses, ton bilan de vie et le lien avec ton berger ? Cela ne peut pas être annulé.')) { await effacerMesDonnees(); notifier('Tout a été effacé'); } }}>
           <Icone nom="corbeille" taille={18} /> Tout effacer de ce téléphone</button>
       </Pli>
@@ -322,6 +359,7 @@ function LigneDisciple({ d, e, charge }) {
     : charge ? 'Chargement de son travail…'
     : !e ? "Pas de réseau : son travail s'affichera plus tard"
     : !e.rejoint ? `N'a pas encore entré son code (${d.code})`
+    : e.demande ? 'Demande à revenir depuis un autre téléphone : ouvre sa fiche'
     : e.arrete ? 'A arrêté le lien : prends de ses nouvelles'
     : (rep?.fait ? `${rep.fait} réponse${rep.fait > 1 ? 's' : ''} sur ${rep.total}` : 'Pas encore de réponse') + (a && !a.sansDonnee ? ` · actif ${a.actifs} jour${a.actifs > 1 ? 's' : ''} sur 7` : '');
   const proche = rdv && rdv - Date.now() < 6 * 864e5;

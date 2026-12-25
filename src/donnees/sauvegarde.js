@@ -53,7 +53,7 @@ export async function partagerSauvegarde() {
   const s = await creerSauvegarde();
   const fichier = new File([JSON.stringify(s)], nomFichier(), { type: 'application/json' });
   if (navigator.canShare?.({ files: [fichier] })) {
-    try { await navigator.share({ files: [fichier], title: 'Ma sauvegarde Yeshaya', text: 'Sauvegarde de ma progression Yeshaya. Garde ce fichier précieusement.' }); noterDate(CLE_DATE); return 'partage'; }
+    try { await navigator.share({ files: [fichier], title: 'Ma sauvegarde Yeshaya', text: 'Sauvegarde de ma progression Yeshaya. Garde ce fichier pour toi : ne le donne à personne.' }); noterDate(CLE_DATE); return 'partage'; }
     catch (e) { if (e?.name === 'AbortError') return 'annule'; }
   }
   return 'impossible';

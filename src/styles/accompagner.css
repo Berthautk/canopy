@@ -438,6 +438,11 @@ body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92
 @media (max-width: 374px) { .ac2-ligne:has(em) > svg { display: none; } .ac2-ligne:has(em) { gap: 9px; } .ac2-lettre { width: 40px; height: 40px; } }
 
 /* Ce que le disciple a écrit (lecture seule, chez le berger) et messages importants du suivi */
+.ac2-demande { margin: 12px 0; padding: 16px; border-radius: 16px; border: 2px solid var(--or); background: var(--acn-carte-2); color: var(--acn-texte); }
+.ac2-demande h2 { margin: 0 0 6px; font-size: 1.2rem; line-height: 1.25; }
+.ac2-demande p { margin: 0 0 8px; line-height: 1.45; }
+.ac2-demande .acn-code { font-size: 2rem; margin: 10px 0 12px; }
+.ac2-demande .acn-lien { display: block; margin: 12px auto 0; }
 .ac2-attention { margin: 10px 0; padding: 11px 14px; border-radius: 12px; border: 1.5px solid var(--or); background: var(--acn-carte-2); color: var(--acn-texte); font-size: .96rem; line-height: 1.45; }
 .acn-reponses .acn-bloc { margin-top: 12px; }
 .rep-ligne { margin-top: 12px; }

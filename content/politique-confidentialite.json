@@ -29,7 +29,7 @@
     "Quand un berger inscrit un nouveau converti, le serveur de Yeshaya garde son prénom et un code. Quand le nouveau converti entre ce code, il accepte que les réponses écrites dans son carnet (questions, vrai ou faux, lectures cochées, bilan de vie, et les jours où il a travaillé) soient envoyées au serveur pour être lues par son berger, et seulement par lui.",
     "Si le berger fixe un rendez-vous, la date, l'heure et le lieu (s'il les écrit) sont gardés avec le suivi, pour que le nouveau converti les voie. Le responsable de l'application voit seulement des totaux (nombre de suivis, de convertis reliés, de rendez-vous), jamais un prénom ni une réponse.",
     "Le bilan de vie fait partie du carnet du thème 1 : son berger le lit, pour prier avec lui et l'accompagner. Personne d'autre ne le voit dans l'application. Le nouveau converti écrit seulement ce qu'il veut. S'il avance sans berger, rien n'est envoyé : tout reste sur son téléphone.",
-    "L'un ou l'autre peut arrêter le suivi à tout moment (« Arrêter le lien » ou « Arrêter le suivi ») : les réponses sont alors effacées du serveur. Un suivi inactif depuis deux ans est effacé automatiquement."
+    "L'un ou l'autre peut arrêter le suivi à tout moment (« Arrêter le lien » ou « Arrêter le suivi ») : les réponses sont alors effacées du serveur. Si le nouveau converti change de téléphone, ses réponses ne reviennent sur le nouveau téléphone qu'après l'accord de son berger. Un suivi inactif depuis deux ans est effacé automatiquement."
    ]
   ],
   [

@@ -9,6 +9,10 @@ import { json, memeOrigine, memeTexte, cleAnonyme, tropDEssais, oublierEssais, c
 // Si le disciple change de téléphone, le berger le rouvre depuis sa fiche (action « rouvrir »),
 // et la nouvelle liaison annule l'ancienne. Sans cela, n'importe qui recevant le message
 // d'invitation transféré pourrait, des mois plus tard, lire et écraser le carnet du disciple.
+//
+// Reconnexion depuis un autre téléphone (même code, même prénom) : ce n'est plus qu'une DEMANDE. Le berger la voit avec
+// un numéro à quatre chiffres, le même que sur le nouveau téléphone. Tant qu'il n'a pas accepté, le nouveau téléphone ne
+// reçoit aucune réponse et n'envoie rien, et l'ancien garde l'accès. Un prénom et un code ne suffisent donc plus pour lire.
 const SCHEMAS = [
   'CREATE TABLE IF NOT EXISTS suivis (code TEXT PRIMARY KEY, prenom TEXT NOT NULL, cle_encadreur TEXT NOT NULL, cle_disciple TEXT, pas TEXT, rejoint TEXT, cree TEXT NOT NULL, maj TEXT NOT NULL)',
   'CREATE TABLE IF NOT EXISTS carnets (code TEXT NOT NULL, pas TEXT NOT NULL, data TEXT NOT NULL, maj TEXT NOT NULL, PRIMARY KEY (code, pas))',
@@ -22,6 +26,7 @@ const lireCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').
 const PAS = /^(v\d-)?pas-\d{2}-[a-z0-9-]{1,60}$/;   // volume 1 : pas-01-… ; autres volumes : v2-pas-01-…
 const MAX_CARNETS = 100;          // le parcours complet en compte environ 70
 const maintenant = () => new Date().toISOString();
+const nouveauNumero = () => hasard(4, '0123456789');
 const lenteur = () => new Promise((r) => setTimeout(r, 600));
 
 async function preparer(db) {
@@ -32,7 +37,7 @@ async function preparer(db) {
     await db.prepare('UPDATE suivis SET ouvert = 0 WHERE cle_disciple IS NOT NULL').run();
   } catch { /* la colonne existe déjà */ }
   // Rendez-vous fixé par le berger : date-heure locale (AAAA-MM-JJTHH:MM) et lieu.
-  for (const c of ['rdv TEXT', 'rdv_lieu TEXT', 'reco_n INTEGER NOT NULL DEFAULT 0', 'reco_dernier TEXT', 'semaine TEXT']) { try { await db.prepare('ALTER TABLE suivis ADD COLUMN ' + c).run(); } catch { /* déjà là */ } }
+  for (const c of ['rdv TEXT', 'rdv_lieu TEXT', 'reco_n INTEGER NOT NULL DEFAULT 0', 'reco_dernier TEXT', 'semaine TEXT', 'attente_cle TEXT', 'attente_num TEXT', 'attente_quand TEXT']) { try { await db.prepare('ALTER TABLE suivis ADD COLUMN ' + c).run(); } catch { /* déjà là */ } }
 }
 const lire = (db, code) => db.prepare('SELECT * FROM suivis WHERE code = ?').bind(code).first();
 const semaineDe = (s) => { try { return s.semaine ? JSON.parse(s.semaine) : null; } catch { return null; } };
@@ -76,33 +81,41 @@ export async function onRequestPost({ request, env }) {
   if (c.action === 'rejoindre') {
     if (await tropDEssais(db, frein, 20)) return json({ ok: false, erreur: 'Trop d\'essais depuis cet appareil. Réessaie dans une heure.' }, 429);
     if (propre(c.prenom) !== propre(s.prenom)) { await lenteur(); return json({ ok: false, erreur: 'Le prénom ne correspond pas à ce code. Écris-le comme ton berger l\'a noté.' }, 403); }
-    // Le converti a perdu son lien (autre téléphone, application réinstallée, données effacées) : il peut se reconnecter
-    // avec le MÊME code et le MÊME prénom, jusqu'à 5 fois en 30 jours. Le berger voit ces reconnexions dans sa fiche,
-    // et l'ancien téléphone perd aussitôt l'accès (clé neuve). Au-delà, le berger doit rouvrir le code.
     let reco = s.reco_n || 0;
     if (s.reco_dernier && Date.now() - new Date(s.reco_dernier) > 30 * 864e5) reco = 0;
-    const reconnexion = !!s.cle_disciple && !s.ouvert;
-    if (reconnexion && reco >= 5) {
-      await lenteur();
-      return json({ ok: false, erreur: 'Tu t\'es reconnecté plusieurs fois ces derniers jours. Demande à ton berger de rouvrir ton code depuis ta fiche, puis réessaie.' }, 409);
-    }
-    // Clé neuve à chaque liaison : un ancien téléphone relié perd aussitôt l'accès.
     const cle = nouvelleCle(), t = maintenant();
-    await db.prepare('UPDATE suivis SET cle_disciple = ?, ouvert = 0, rejoint = COALESCE(rejoint, ?), maj = ?, reco_n = ?, reco_dernier = ? WHERE code = ?')
-      .bind(cle, t, t, reconnexion ? reco + 1 : reco, reconnexion ? t : s.reco_dernier || null, code).run();
-    await oublierEssais(db, frein);
-    // Reconnexion : on lui rend ses propres réponses déjà envoyées, pour qu'elle reparte où elle en était.
-    let carnets = null;
-    if (reconnexion) {
-      const { results } = await db.prepare('SELECT pas, data FROM carnets WHERE code = ?').bind(code).all();
-      carnets = Object.fromEntries(results.map((x) => [x.pas, JSON.parse(x.data)]));
+    // Le converti a perdu son lien (autre téléphone, application réinstallée, données effacées) : il demande à revenir,
+    // jusqu'à 5 fois en 30 jours. Rien ne change avant l'accord du berger. Une nouvelle demande remplace la précédente.
+    if (s.cle_disciple && !s.ouvert) {
+      if (reco >= 5) {
+        await lenteur();
+        return json({ ok: false, erreur: 'Tu as déjà fait plusieurs demandes ces derniers jours. Demande à ton berger de rouvrir ton code depuis ta fiche, puis réessaie.' }, 409);
+      }
+      // Une ancienne version de l'application ne sait pas attendre : on lui demande de se mettre à jour, sans rien toucher.
+      if (c.attendre !== true) return json({ ok: false, erreur: 'Ferme l\'application, ouvre-la de nouveau pour la mettre à jour, puis entre ton code.' }, 409);
+      const numero = nouveauNumero();
+      await db.prepare('UPDATE suivis SET attente_cle = ?, attente_num = ?, attente_quand = ?, reco_n = ?, reco_dernier = ? WHERE code = ?').bind(cle, numero, t, reco + 1, t, code).run();
+      await oublierEssais(db, frein);
+      return json({ ok: true, cle, prenom: s.prenom, pas: s.pas, attente: true, numero });
     }
-    return json({ ok: true, cle, prenom: s.prenom, pas: s.pas, rdv: s.rdv || null, lieu: s.rdv_lieu || null, semaine: semaineDe(s), carnets });
+    // Première liaison, ou code rouvert par le berger. Clé neuve : un ancien téléphone relié perd aussitôt l'accès.
+    await db.prepare('UPDATE suivis SET cle_disciple = ?, ouvert = 0, rejoint = COALESCE(rejoint, ?), maj = ?, attente_cle = NULL, attente_num = NULL, attente_quand = NULL WHERE code = ?').bind(cle, t, t, code).run();
+    await oublierEssais(db, frein);
+    return json({ ok: true, cle, prenom: s.prenom, pas: s.pas, rdv: s.rdv || null, lieu: s.rdv_lieu || null, semaine: semaineDe(s), carnets: null });
   }
 
   const donnee = typeof c.cle === 'string' ? c.cle : '';
   const berger = !!donnee && memeTexte(donnee, s.cle_encadreur);                      // comparaison en temps constant
   const disciple = !!donnee && !!s.cle_disciple && memeTexte(donnee, s.cle_disciple);
+  // Téléphone qui attend l'accord du berger : il sait seulement qu'il attend. Aucune réponse, aucun rendez-vous.
+  if (!berger && !disciple && donnee && s.attente_cle && memeTexte(donnee, s.attente_cle)) {
+    if (c.action === 'etat') return json({ ok: true, prenom: s.prenom, pas: s.pas, attente: true, numero: s.attente_num });
+    if (c.action === 'supprimer') {   // il renonce à sa demande : seule la demande disparaît
+      await db.prepare('UPDATE suivis SET attente_cle = NULL, attente_num = NULL, attente_quand = NULL WHERE code = ? AND attente_cle = ?').bind(code, s.attente_cle).run();
+      return json({ ok: true });
+    }
+    return json({ ok: false, erreur: 'Ton berger n\'a pas encore donné son accord.' }, 409);
+  }
   if (!berger && !disciple) {
     if (await tropDEssais(db, frein, 20)) return json({ ok: false, erreur: 'Trop d\'essais depuis cet appareil. Réessaie dans une heure.' }, 429);
     await lenteur();
@@ -134,8 +147,22 @@ export async function onRequestPost({ request, env }) {
       r.reconnexions = s.reco_dernier && Date.now() - new Date(s.reco_dernier) <= 30 * 864e5 ? s.reco_n || 0 : 0;
       const { results } = await db.prepare('SELECT pas, data, maj FROM carnets WHERE code = ?').bind(code).all();
       r.carnets = Object.fromEntries(results.map((x) => [x.pas, { ...JSON.parse(x.data), maj: x.maj }]));
+      if (s.attente_cle) r.demande = { numero: s.attente_num, quand: s.attente_quand };
+    } else if (c.rendre === true) {   // son téléphone vient d'être accepté : ses réponses déjà envoyées lui reviennent
+      const { results } = await db.prepare('SELECT pas, data FROM carnets WHERE code = ?').bind(code).all();
+      r.carnets = Object.fromEntries(results.map((x) => [x.pas, JSON.parse(x.data)]));
     }
     return json(r);
+  }
+
+  // Le berger répond à la demande de reconnexion. Il renvoie le numéro qu'il a comparé : si une autre demande est arrivée
+  // entre-temps, le numéro a changé, et rien n'est accepté.
+  if (c.action === 'repondre' && berger) {
+    if (!s.attente_cle || String(c.numero || '') !== s.attente_num) return json({ ok: false, erreur: 'Cette demande a changé. Regarde de nouveau le numéro avec lui.' }, 409);
+    if (c.accord === true)
+      await db.prepare('UPDATE suivis SET cle_disciple = attente_cle, ouvert = 0, maj = ?, attente_cle = NULL, attente_num = NULL, attente_quand = NULL WHERE code = ? AND attente_num = ?').bind(maintenant(), code, s.attente_num).run()
+    else await db.prepare('UPDATE suivis SET attente_cle = NULL, attente_num = NULL, attente_quand = NULL WHERE code = ? AND attente_num = ?').bind(code, s.attente_num).run();
+    return json({ ok: true, accord: c.accord === true });
   }
 
   // Rencontre terminée : le berger remet le pas suivant.
@@ -174,7 +201,7 @@ export async function onRequestPost({ request, env }) {
 
   // Le disciple a changé de téléphone : le berger rouvre le code pour une nouvelle liaison.
   if (c.action === 'rouvrir' && berger) {
-    await db.prepare('UPDATE suivis SET ouvert = 1, reco_n = 0, maj = ? WHERE code = ?').bind(maintenant(), code).run();
+    await db.prepare('UPDATE suivis SET ouvert = 1, reco_n = 0, attente_cle = NULL, attente_num = NULL, attente_quand = NULL, maj = ? WHERE code = ?').bind(maintenant(), code).run();
     return json({ ok: true, code });
   }
 
@@ -183,7 +210,7 @@ export async function onRequestPost({ request, env }) {
   if (c.action === 'supprimer') {
     await db.prepare('DELETE FROM carnets WHERE code = ?').bind(code).run();
     if (berger) await db.prepare('DELETE FROM suivis WHERE code = ?').bind(code).run();
-    else await db.prepare('UPDATE suivis SET cle_disciple = NULL, ouvert = 0, maj = ? WHERE code = ?').bind(maintenant(), code).run();
+    else await db.prepare('UPDATE suivis SET cle_disciple = NULL, ouvert = 0, attente_cle = NULL, attente_num = NULL, attente_quand = NULL, maj = ? WHERE code = ?').bind(maintenant(), code).run();
     return json({ ok: true });
   }
   return json({ ok: false }, 400);
