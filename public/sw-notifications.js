@@ -8,3 +8,9 @@ self.addEventListener('notificationclick', (e) => {
     return self.clients.openWindow(url);
   }));
 });
+
+// Notification venue du serveur, même application fermée (prière en couple : « Marie a ouvert la prière »).
+self.addEventListener('push', (e) => {
+  let d = {}; try { d = e.data.json(); } catch { /* message illisible */ }
+  e.waitUntil(self.registration.showNotification(d.titre || 'Yeshaya', { body: d.corps || 'Un message pour toi.', tag: d.tag, renotify: !!d.tag, icon: '/icons/logo-y-icon-192.png', data: { lien: String(d.lien || '').replace(/^\/+/, '') } }));
+});

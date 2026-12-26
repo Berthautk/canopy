@@ -1,7 +1,7 @@
 {
- "version": 7,
+ "version": 8,
  "version_consentement": 3,
- "date": "24 décembre 2026",
+ "date": "26 décembre 2026",
  "contact": "yeshaya61@gmail.com",
  "resume": [
   "Yeshaya est gratuit, sans publicité et sans compte. Votre profil, votre journal, vos notes et votre progression restent sur votre téléphone.",
@@ -30,6 +30,14 @@
     "Si le berger fixe un rendez-vous, la date, l'heure et le lieu (s'il les écrit) sont gardés avec le suivi, pour que le nouveau converti les voie. Le responsable de l'application voit seulement des totaux (nombre de suivis, de convertis reliés, de rendez-vous), jamais un prénom ni une réponse.",
     "Le bilan de vie fait partie du carnet du thème 1 : son berger le lit, pour prier avec lui et l'accompagner. Personne d'autre ne le voit dans l'application. Le nouveau converti écrit seulement ce qu'il veut. S'il avance sans berger, rien n'est envoyé : tout reste sur son téléphone.",
     "L'un ou l'autre peut arrêter le suivi à tout moment (« Arrêter le lien » ou « Arrêter le suivi ») : les réponses sont alors effacées du serveur. Si le nouveau converti change de téléphone, ses réponses ne reviennent sur le nouveau téléphone qu'après l'accord de son berger. Un suivi inactif depuis deux ans est effacé automatiquement."
+   ]
+  ],
+  [
+   "Prier en couple sur deux téléphones (seulement si vous les reliez)",
+   [
+    "Quand un mari ou une épouse crée un code pour inviter son conjoint, le serveur de Yeshaya garde leurs deux prénoms, ceux des enfants s'ils sont écrits, le jour où ils en sont dans le programme, l'heure et la nuit de prière choisies ensemble, et l'heure à laquelle chacun a ouvert et terminé la prière. Ces informations servent uniquement à afficher la même fiche sur les deux téléphones et à montrer à chacun la fidélité du couple. Vos paroles, vos réponses et vos sujets personnels ne sont jamais envoyés.",
+    "Si vous activez les notifications, le serveur garde aussi l'adresse technique que votre navigateur lui donne pour les recevoir. Le message, chiffré, passe par le service de notification de votre navigateur (Google, Apple, Mozilla ou Microsoft). Vous pouvez arrêter à tout moment.",
+    "« Couper le lien » efface aussitôt vos heures de prière et votre accès. Quand les deux ont coupé le lien, tout est effacé. Un couple qui n'a rien ouvert depuis deux ans est effacé automatiquement. Sans code, rien n'est envoyé : tout reste sur le téléphone."
    ]
   ],
   [
@@ -75,6 +83,7 @@
    [
     "Yeshaya n'a pas de compte : il n'y a donc pas de compte à supprimer. Voici comment effacer ce que vous avez envoyé.",
     "Votre carnet de suivi : dans l'application, ouvrez « Accompagner », puis « Mon berger et mon code », puis « Arrêter le lien avec mon berger » ou « Tout effacer de ce téléphone ». Vos réponses sont effacées aussitôt du serveur.",
+    "Prier en couple : ouvrez « Prier en couple », puis « Relié avec… », puis « Couper le lien ». Vos heures de prière sont effacées aussitôt du serveur.",
     "Une demande de prière ou un message, ou si vous n'avez plus l'application : écrivez à {contact} avec le titre « Supprimer mes données Yeshaya ». Donnez le prénom utilisé et la date approximative de l'envoi, ou le code de votre suivi, pour que nous puissions retrouver ce qu'il faut effacer.",
     "Le comptage de visites : arrêtez-le dans Paramètres → Compter ma visite. Ce qui est seulement sur votre téléphone disparaît quand vous effacez les données de l'application ou quand vous la désinstallez."
    ]

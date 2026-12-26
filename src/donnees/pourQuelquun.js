@@ -44,13 +44,22 @@ export function etatJourPQ(etape, n, v = pq.valeur) {
   return r !== null && r >= 0 && r < 8 - n ? 'ouvert' : 'demain';
 }
 export function joursAvant(date) { if (!date) return null; const [a, m, j] = date.split('-').map(Number), d = new Date(); return Math.round((new Date(a, m - 1, j) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5); }
-export function terminerJourPQ(etape, n, duree, perpetuel) {
+export function terminerJourPQ(etape, n, duree, perpetuel, date = aujourdhui()) {
   const v = pq.valeur; let faits = [...new Set([...faitsDe(etape, v), n])];
-  const dates = { ...v.dates, [`${etape}-${n}`]: aujourdhui() };
+  const dates = { ...v.dates, [`${etape}-${n}`]: date };
   const cycles = { ...v.cycles };
   // La Veille recommence : le jour 31 terminé, on repart au jour 1 (le jour 1 s'ouvre après minuit).
-  if (perpetuel && n === duree) { cycles[etape] = (cycles[etape] || 1) + 1; faits = []; dates[`${etape}-0`] = aujourdhui(); }
+  if (perpetuel && n === duree) { cycles[etape] = (cycles[etape] || 1) + 1; faits = []; dates[`${etape}-0`] = date; }
   return sauver({ ...v, etape, faits: { ...v.faits, [etape]: faits }, dates, cycles });
+}
+// L'avancement reçu de l'autre téléphone (prière en couple) : { cycle, faits, dates }, déjà réuni par le serveur. Rien ne recule.
+export function poserAvancement(etape, e) {
+  const v = { faits: {}, dates: {}, cycles: {}, profils: {}, ...(pq.valeur || {}) }, moi = v.cycles[etape] || 1;
+  if (!e || e.cycle < moi) return;
+  const faits = e.cycle > moi ? e.faits : [...new Set([...(v.faits[etape] || []), ...e.faits])];
+  const dates = Object.fromEntries(Object.entries(v.dates).filter(([k]) => !k.startsWith(etape + '-') || (e.cycle === moi && faits.includes(+k.slice(etape.length + 1)))));
+  for (const [n, d] of Object.entries(e.dates)) dates[`${etape}-${n}`] = d;
+  return sauver({ ...v, faits: { ...v.faits, [etape]: faits }, dates, cycles: { ...v.cycles, [etape]: e.cycle } });
 }
 export const debutCycleBloque = (etape, v = pq.valeur) => (v?.dates?.[`${etape}-0`] || '') >= aujourdhui() && !faitsDe(etape, v).length;
 

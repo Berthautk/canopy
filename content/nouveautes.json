@@ -10,6 +10,14 @@
       "image": "/assets/photos/an-2027-volant.webp"
     },
     {
+      "id": "2026-12-26-couple-deux-telephones",
+      "date": "2026-12-26",
+      "titre": "Prier en couple, même loin l'un de l'autre",
+      "texte": "Reliez vos deux téléphones avec un code. Vous choisissez la même heure et vos nuits de prière, vous lisez le même texte, et vos écrans avancent ensemble, phase après phase.",
+      "lien": "#/priere/couple",
+      "image": "/assets/famille-quotidien/couple-en-priere.webp"
+    },
+    {
       "id": "2026-12-26-prier-en-couple",
       "date": "2026-12-26",
       "titre": "Prier en couple",

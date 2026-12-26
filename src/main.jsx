@@ -22,6 +22,7 @@ import { demarrerMesure } from './donnees/mesure.js';
 import { chargerRythme, verifierRappels } from './donnees/rythme.js';
 import { notifier } from './composants/Notification.jsx';
 import { chargerPourQuelquun } from './donnees/pourQuelquun.js';
+import { demarrerCouple } from './donnees/couple.js';
 import { chargerDisciple } from './donnees/disciple.js';
 import { chargerStats } from './jeux/stats.js';
 import { chargerChemin } from './jeux/chemin.js';
@@ -40,7 +41,7 @@ chargerNotesVeilles();
 demarrerMesure();
 chargerRythme();
 setInterval(() => verifierRappels(notifier), 30000);   // rappels pendant que l'application est ouverte
-chargerPourQuelquun();
+chargerPourQuelquun().then(() => demarrerCouple(notifier));
 chargerDisciple();
 chargerStats();
 chargerChemin();

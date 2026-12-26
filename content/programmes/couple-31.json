@@ -6,41 +6,92 @@
    "type": "normal",
    "titre": "Le salut, don gratuit de Dieu",
    "ref": "Éphésiens 2:8-9",
-   "ouverture": "Seigneur, nous venons devant toi avec humilité. Nous ne méritons rien. Nous déposons tout orgueil et nous recevons ton salut comme un pur don. Couvre-nous du sang de Jésus.",
    "citation": "Car c’est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c’est le don de Dieu. Ce n’est point par les œuvres, afin que personne ne se glorifie.",
    "partage": "Le salut n'est pas un salaire. C'est un cadeau. Tu ne l'as pas gagné, Dieu te l'a donné. Paul le dit trois fois dans ce passage : c'est par la grâce, c'est par la foi, ce n'est pas de vous. Si tu n'as rien fait pour l'obtenir, tu ne peux rien faire pour le perdre par simple faiblesse. Ta valeur ne dépend plus de tes efforts, mais de l'amour de Dieu. C'est sur cette base que tout le reste se construit.",
    "contemple": "Je suis sauvé par grâce. C'est un don, pas un salaire.",
    "question": "Quel cadeau de Dieu vois-tu dans notre vie à deux ?",
    "lecture": "Jean 1",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Mon âme, bénis l’Éternel, Et n’oublie aucun de ses bienfaits ! C’est lui qui pardonne toutes tes iniquités, Qui guérit toutes tes maladies ; C’est lui qui délivre ta vie de la fosse, Qui te couronne de bonté et de miséricorde. » (Psaume 103:2-4)",
-     "puces": [
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous venons devant toi avec humilité. Nous ne méritons rien. Nous déposons tout orgueil et nous recevons ton salut comme un pur don. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous chaque fois que nous avons voulu acheter ton amour par nos efforts (Éphésiens 2.9).",
+      "Pardonne-nous de nous être vantés l'un devant l'autre : « Moi, je prie plus que toi. » Brise cet orgueil.",
+      "Pardonne-nous d'avoir fait payer à l'autre une faute que tu as déjà pardonnée."
+     ]
+    },
+    {
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Père, nous t'adorons : tu donnes la vie à ceux qui ne méritaient rien (Éphésiens 2.8).",
+      "Seigneur Jésus, nous t'adorons : tu as payé à notre place, et tu as tout payé.",
+      "Saint-Esprit, nous t'adorons : c'est toi qui as ouvert notre cœur pour croire."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
       "Merci, Seigneur, pour le salut que tu nous as donné gratuitement en Jésus-Christ.",
       "Merci de nous avoir donnés l'un à l'autre. Garde {nom} et {conjoint} dans ta grâce.",
-      "Que notre foyer vive de ta grâce : qu'aucun de nous deux ne cherche à mériter l'amour de l'autre."
+      "Merci pour la foi. Elle ne vient pas de nous, c'est ton don (Éphésiens 2.8).",
+      "Merci pour le jour où chacun de nous a cru. Racontons-le devant toi, en quelques mots.",
+      "Merci, car notre salut ne dépend pas de notre force d'aujourd'hui. Il dépend de ta grâce."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Mon âme, bénis l’Éternel, Et n’oublie aucun de ses bienfaits ! C’est lui qui pardonne toutes tes iniquités, Qui guérit toutes tes maladies ; C’est lui qui délivre ta vie de la fosse, Qui te couronne de bonté et de miséricorde. » (Psaume 103:2-4)",
+     "points": [
+      "Que notre foyer vive de ta grâce : qu'aucun de nous deux ne cherche à mériter l'amour de l'autre.",
+      "Que la grâce soit la loi de notre maison : donne-nous de donner à l'autre ce qu'il n'a pas mérité.",
+      "Quand l'un de nous tombe, que l'autre le relève par la grâce, et non par le mépris."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Cela est bon et agréable devant Dieu notre Sauveur, qui veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité. » (1 Timothée 2:3-4)",
-     "puces": [
+     "points": [
       "Seigneur, sauve {enfants}. Fais-toi connaître {à lui personnellement|à chacun personnellement}.",
       "Nous te nommons une personne de nos deux familles qui ne te connaît pas encore. Sauve-la.",
-      "Ouvre-nous une porte cette semaine pour parler de toi autour de nous."
+      "Ouvre-nous une porte cette semaine pour parler de toi autour de nous.",
+      "Seigneur, que nos parents, nos frères et nos sœurs reçoivent le salut comme un cadeau. Citons leurs noms devant toi."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« … il a effacé l’acte dont les ordonnances nous condamnaient et qui subsistait contre nous, et il l’a détruit en le clouant à la croix ; il a dépouillé les dominations et les autorités, et les a livrées publiquement en spectacle, en triomphant d’elles par la croix. » (Colossiens 2:14-15)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous brisons toute chaîne de culpabilité qui pèse sur notre couple, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous renversons tout tribunal que l'accusateur a dressé contre notre maison (Apocalypse 12.10-11) !",
+      "Par le tonnerre de Dieu, que toute voix qui dit « Dieu ne veut plus de vous » soit réduite au silence, au nom de Jésus-Christ !",
+      "Par le sang de Jésus, nous effaçons tout acte écrit contre nous dans le monde des ténèbres (Colossiens 2.14) !",
+      "Nous brisons toute forme de religion sans grâce qui veut remplacer Jésus dans notre foyer, au nom de Jésus-Christ !",
+      "Que tout esprit d'orgueil qui veut diviser le mari et la femme soit chassé de notre maison, au nom de Jésus-Christ !",
       "Par le sang de Jésus, nous refusons toute accusation contre notre vie et contre notre foyer.",
       "Toute dette que l'ennemi prétend encore nous réclamer a été clouée à la croix. Nous sommes libres, au nom de Jésus.",
       "Que toute œuvre des ténèbres dressée contre notre famille soit détruite, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, nous recevons ta grâce ce jour. À toi seul la gloire, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -50,41 +101,92 @@
    "type": "normal",
    "titre": "L'assurance du salut",
    "ref": "1 Jean 5:11-13",
-   "ouverture": "Seigneur, nous confessons tout doute sur notre salut. Nous nous appuyons sur ta Parole, pas sur nos sentiments. Couvre-nous du sang de Jésus.",
    "citation": "Et voici ce témoignage, c’est que Dieu nous a donné la vie éternelle, et que cette vie est dans son Fils. Celui qui a le Fils a la vie ; celui qui n’a pas le Fils de Dieu n’a pas la vie. Je vous ai écrit ces choses, afin que vous sachiez que vous avez la vie éternelle, vous qui croyez au nom du Fils de Dieu.",
    "partage": "Jean n'écrit pas « afin que vous espériez » mais « afin que vous sachiez ». L'assurance du salut ne repose pas sur nos sentiments, qui changent chaque jour. Elle repose sur un fait : celui qui a le Fils a la vie. La question n'est donc pas « est-ce que je me sens sauvé ? » mais « est-ce que j'ai reçu Jésus ? ». Si oui, c'est réglé. Un enfant qui doute de l'amour de son père vit dans l'angoisse. Celui qui en est sûr vit dans le repos.",
    "contemple": "J'ai le Fils, donc j'ai la vie éternelle. C'est écrit, c'est certain.",
    "question": "Dans quels moments doutes-tu de l'amour de Dieu ? Comment puis-je t'encourager ?",
    "lecture": "Jean 2",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Je leur donne la vie éternelle ; et elles ne périront jamais, et personne ne les ravira de ma main. Mon Père, qui me les a données, est plus grand que tous ; et personne ne peut les ravir de la main de mon Père. » (Jean 10:28-29)",
-     "puces": [
-      "Merci, Père, de nous garder dans ta main. Personne ne peut nous en arracher.",
-      "Donne à {nom} et à {conjoint} la même certitude : nous appartenons à Christ.",
-      "Garde cette paix dans notre maison, même dans les jours difficiles."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons tout doute sur notre salut. Nous nous appuyons sur ta Parole, pas sur nos sentiments. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir cru nos sentiments plus que ta Parole (1 Jean 5.13).",
+      "Pardonne-nous d'avoir vécu comme si nous étions seuls, alors que nous avons le Fils.",
+      "Pardonne-nous nos paroles de peur devant les enfants et devant la famille."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Père, nous t'adorons : tu es la source de la vie éternelle (1 Jean 5.11).",
+      "Seigneur Jésus, nous t'adorons : la vie est en toi, et celui qui t'a trouvé a la vie (1 Jean 5.12).",
+      "Dieu fidèle, nous t'adorons : ce que tu écris, tu l'accomplis."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Père, de nous garder dans ta main. Personne ne peut nous en arracher.",
+      "Merci de nous avoir donné la vie éternelle. Elle a déjà commencé (1 Jean 5.11).",
+      "Merci d'avoir écrit ces choses pour que nous sachions, et pas seulement pour que nous espérions (1 Jean 5.13).",
+      "Merci, car la mort elle-même ne peut pas nous séparer de ton amour (Romains 8.38-39)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Je leur donne la vie éternelle ; et elles ne périront jamais, et personne ne les ravira de ma main. Mon Père, qui me les a données, est plus grand que tous ; et personne ne peut les ravir de la main de mon Père. » (Jean 10:28-29)",
+     "points": [
+      "Donne à {nom} et à {conjoint} la même certitude : nous appartenons à Christ.",
+      "Garde cette paix dans notre maison, même dans les jours difficiles.",
+      "Que l'assurance de ton amour chasse la peur entre nous : la peur d'être quitté, trompé ou jugé.",
+      "Donne-nous de prier l'un pour l'autre quand l'un de nous doute."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Car Dieu a tant aimé le monde qu’il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu’il ait la vie éternelle. » (Jean 3:16)",
-     "puces": [
+     "points": [
       "Donne à {enfants} l'assurance de ton amour dès maintenant.",
       "Que l'un de nos proches arrive à cette certitude du salut.",
-      "Donne-nous le courage de dire simplement : « Je sais que j'ai la vie éternelle. »"
+      "Donne-nous le courage de dire simplement : « Je sais que j'ai la vie éternelle. »",
+      "Que ceux de nos familles qui ont peur de la mort trouvent la vie en ton Fils. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Je leur donne la vie éternelle ; et elles ne périront jamais, et personne ne les ravira de ma main. Mon Père, qui me les a données, est plus grand que tous ; et personne ne peut les ravir de la main de mon Père. » (Jean 10:28-29)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous brisons toute chaîne de doute et d'angoisse attachée à notre maison, au nom de Jésus-Christ !",
+      "Celui qui a le Fils a la vie : esprit de mort, tu n'as aucun droit sur notre foyer, au nom de Jésus-Christ (1 Jean 5.12) !",
+      "Par le tonnerre de Dieu, nous renversons toute parole de mort prononcée sur notre couple et sur {enfants} !",
+      "Au nom de Jésus-Christ, nous détruisons tout projet de mort prématurée, d'accident et de deuil contre notre famille !",
+      "Par le feu du Saint-Esprit, que toute flèche de peur envoyée la nuit soit consumée, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous déclarons : nous ne mourrons pas, nous vivrons, et nous raconterons les œuvres de l'Éternel (Psaume 118.17) !",
       "Nous faisons taire toute voix qui accuse et qui sème le doute dans notre cœur, au nom de Jésus.",
       "Aucune puissance ne peut arracher notre famille de la main de Dieu.",
       "Nous fermons la porte à la peur, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, nous savons que nous avons la vie éternelle. Merci, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -94,41 +196,92 @@
    "type": "normal",
    "titre": "Qui est Dieu",
    "ref": "Exode 34:6-7",
-   "ouverture": "Seigneur, pardonne-nous toute fausse image que nous avons eue de toi — un Dieu dur, distant ou impatient. Montre-nous ton vrai visage ce soir. Couvre-nous du sang de Jésus.",
    "citation": "Et l’Éternel passa devant lui, et s’écria : L’Éternel, l’Éternel, Dieu miséricordieux et compatissant, lent à la colère, riche en bonté et en fidélité, qui conserve son amour jusqu’à mille générations, qui pardonne l’iniquité, la rébellion et le péché, mais qui ne tient point le coupable pour innocent, et qui punit l’iniquité des pères sur les enfants et sur les enfants des enfants jusqu’à la troisième et à la quatrième génération !",
    "partage": "C'est l'un des rares passages où Dieu décrit lui-même son caractère. Et ce qu'il met en avant, ce n'est pas sa sévérité. C'est sa miséricorde, sa patience, sa bonté et sa fidélité. « Lent à la colère » : il n'est pas un tyran qui attend la moindre erreur pour punir. Plus tu connais le vrai visage de Dieu, plus ta prière devient confiante. On ne fait confiance qu'à celui qu'on connaît vraiment.",
    "contemple": "Mon Dieu est bon, patient et fidèle. Il n'est pas un tyran.",
    "question": "Quelle qualité de Dieu as-tu besoin de voir davantage en moi ?",
    "lecture": "Jean 3",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« L’Éternel est miséricordieux et compatissant, Lent à la colère et plein de bonté. L’Éternel est bon envers tous, Et ses compassions s’étendent sur toutes ses œuvres. » (Psaume 145:8-9)",
-     "puces": [
-      "Merci, Seigneur, parce que tu es bon, patient et fidèle envers nous.",
-      "Montre ta bonté à {nom}, à {conjoint} et à toute notre maison.",
-      "Rends-nous lents à la colère l'un envers l'autre, comme tu es lent à la colère envers nous."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, pardonne-nous toute fausse image que nous avons eue de toi, un Dieu dur, distant ou impatient. Montre-nous ton vrai visage ce soir. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous de t'avoir vu comme un Dieu dur et lointain, alors que tu es compatissant (Exode 34.6).",
+      "Pardonne-nous notre colère rapide. Tu es lent à la colère, et nous, nous nous emportons pour un détail.",
+      "Pardonne les fautes de nos deux familles. Que tes compassions coulent sur notre maison (Exode 34.7)."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Éternel, Dieu miséricordieux et compatissant, nous t'adorons (Exode 34.6).",
+      "Dieu lent à la colère, nous t'adorons : tu ne nous as pas traités comme nous le méritions.",
+      "Dieu riche en bonté et en fidélité, nous t'adorons : tu ne changes pas."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, parce que tu es bon, patient et fidèle envers nous.",
+      "Merci pour chaque fois où tu nous as supportés avec patience.",
+      "Merci, car tu pardonnes l'iniquité, la rébellion et le péché (Exode 34.7).",
+      "Merci de garder ton amour jusqu'à mille générations. Nos descendants sont dans ta main (Exode 34.7)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« L’Éternel est miséricordieux et compatissant, Lent à la colère et plein de bonté. L’Éternel est bon envers tous, Et ses compassions s’étendent sur toutes ses œuvres. » (Psaume 145:8-9)",
+     "points": [
+      "Montre ta bonté à {nom}, à {conjoint} et à toute notre maison.",
+      "Rends-nous lents à la colère l'un envers l'autre, comme tu es lent à la colère envers nous.",
+      "Mets ton caractère dans notre manière de nous parler, surtout quand nous sommes fatigués.",
+      "Que notre fidélité l'un à l'autre ressemble à ta fidélité."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« … il a voulu qu’ils cherchassent le Seigneur, et qu’ils s’efforçassent de le trouver en tâtonnant, bien qu’il ne soit pas loin de chacun de nous. » (Actes 17:27)",
-     "puces": [
+     "points": [
       "Que {enfants} {grandisse|grandissent} avec une image vraie de toi, et non une image de peur.",
       "Que nos voisins et nos collègues te cherchent et te trouvent.",
-      "Que notre manière de parler à la maison donne envie de te connaître."
+      "Que notre manière de parler à la maison donne envie de te connaître.",
+      "Que ta bonté poursuive ceux de nos familles qui sont en colère contre toi. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Dieu se lève, ses ennemis se dispersent, Et ses adversaires fuient devant sa face. » (Psaume 68:2)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous brisons toute chaîne de colère et de violence transmise dans nos familles, au nom de Jésus-Christ !",
+      "Christ nous a rachetés de la malédiction : nous renversons toute malédiction qui poursuit notre maison, au nom de Jésus-Christ (Galates 3.13) !",
+      "Par le tonnerre de Dieu, que toute alliance ancienne qui parle encore contre notre mariage soit brisée, au nom de Jésus-Christ !",
+      "Par le feu du Saint-Esprit, nous détruisons tout autel caché dressé contre notre foyer, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, que tout esprit de dispute, de cris et de portes claquées sorte de notre maison !",
+      "Nous brisons toute forme de dureté qui s'est installée dans nos cœurs, au nom de Jésus-Christ !",
       "Seigneur, lève-toi, et que tout ce qui s'oppose à ta paix dans notre foyer se disperse.",
       "Nous rejetons toute fausse image de Dieu que l'ennemi a mise dans nos pensées.",
       "Que toute puissance qui veut troubler notre maison ou notre sommeil soit chassée, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Dieu de miséricorde, fais passer ta bonté sur notre maison ce jour, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -138,41 +291,92 @@
    "type": "normal",
    "titre": "Jésus-Christ, Seigneur de tout",
    "ref": "Philippiens 2:9-11",
-   "ouverture": "Seigneur, nous confessons tout domaine que nous avons gardé loin de toi. Nous te remettons tout ce soir. Couvre-nous du sang de l'Agneau.",
    "citation": "C’est pourquoi aussi Dieu l’a souverainement élevé, et lui a donné le nom qui est au-dessus de tout nom, afin qu’au nom de Jésus tout genou fléchisse dans les cieux, sur la terre et sous la terre, et que toute langue confesse que Jésus-Christ est Seigneur, à la gloire de Dieu le Père.",
    "partage": "Jésus n'est pas seulement le Sauveur qui pardonne. Il est le Seigneur qui règne. Son nom est au-dessus de tout : au-dessus de la maladie, de tout esprit, de toute situation. Tout genou doit plier devant lui, dans les cieux, sur la terre et sous la terre. Si Jésus est Seigneur, alors il doit l'être de chaque domaine de notre vie : le couple, le travail, l'argent, les projets, les enfants. Dans un foyer, la vraie question n'est donc pas « qui commande ? », mais « est-ce que Jésus est obéi ici ? ».",
    "contemple": "Jésus est Seigneur de tout. Aucun nom ne surpasse le sien.",
    "question": "Quel domaine de notre vie n'avons-nous pas encore remis à Jésus ?",
    "lecture": "Jean 4",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons tout domaine que nous avons gardé loin de toi. Nous te remettons tout ce soir. Couvre-nous du sang de l'Agneau.",
+      "Seigneur Jésus, pardonne-nous de t'appeler Seigneur sans te demander ton avis.",
+      "Pardonne-nous nos luttes pour commander. C'est toi qui as reçu le nom au-dessus de tout nom (Philippiens 2.9).",
+      "Pardonne-nous d'avoir caché une décision, un achat ou un projet à l'autre et à toi."
+     ]
+    },
+    {
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Seigneur Jésus, nous plions le genou devant toi, ici, dans notre maison (Philippiens 2.10).",
+      "Ton nom est au-dessus de tout nom : au-dessus de la maladie, de l'argent et des autorités.",
+      "Notre langue le confesse : Jésus-Christ est Seigneur, à la gloire de Dieu le Père (Philippiens 2.11)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Jésus, de t'être abaissé jusqu'à la croix pour nous (Philippiens 2.8).",
+      "Merci d'avoir donné à notre famille un nom à invoquer dans la détresse.",
+      "Merci, car aucune situation de notre maison n'est plus haute que toi."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
      "verset": "« Il avait sur son vêtement et sur sa cuisse un nom écrit : Roi des rois et Seigneur des seigneurs. » (Apocalypse 19:16)",
-     "puces": [
+     "points": [
       "Seigneur Jésus, nous t'adorons. Tu règnes sur notre maison.",
       "Nous te remettons nos décisions, notre argent, notre travail et nos projets.",
-      "Que {nom} et {conjoint} t'obéissent d'abord, avant de vouloir avoir raison."
+      "Que {nom} et {conjoint} t'obéissent d'abord, avant de vouloir avoir raison.",
+      "Mets dans notre couple les sentiments qui étaient en Jésus : que chacun sache s'abaisser (Philippiens 2.5).",
+      "Que notre maison soit un lieu où l'on demande : « Seigneur, que veux-tu ? »"
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l’a ressuscité des morts, tu seras sauvé. » (Romains 10:9)",
-     "puces": [
+     "points": [
       "Deviens le Seigneur de {enfants}, et pas seulement un nom que l'on entend à la maison.",
       "Que nos proches reconnaissent que tu es Seigneur.",
-      "Que notre famille te confesse sans honte, partout où elle passe."
+      "Que notre famille te confesse sans honte, partout où elle passe.",
+      "Que nos deux familles plient le genou devant Jésus, de leur plein gré et avec joie. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« … afin qu’au nom de Jésus tout genou fléchisse dans les cieux, sur la terre et sous la terre. » (Philippiens 2:10)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, que toute puissance qui a refusé de plier devant lui plie maintenant et quitte notre foyer (Philippiens 2.10) !",
+      "Par le nom de Jésus-Christ, nous renversons tout trône que Satan a voulu dresser dans notre mariage !",
+      "Par le tonnerre de Dieu, que tout pouvoir étranger qui prétend gouverner notre maison soit renversé, au nom de Jésus-Christ !",
+      "Par le sang de Jésus, nous brisons tout lien avec les idoles et les divinités servies avant nous dans nos familles !",
+      "Au nom de Jésus-Christ, nous arrachons notre travail, notre argent et nos projets des mains de l'ennemi !",
+      "Nous brisons toute forme de domination, de menace et de manipulation entre nous, au nom de Jésus-Christ !",
       "Au nom de Jésus, devant qui tout genou fléchit, toute puissance contraire doit lâcher notre famille.",
       "Nous déclarons la seigneurie de Jésus sur notre couple, sur notre maison et sur {enfants}.",
       "Que tout esprit de domination et d'orgueil quitte notre foyer, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Jésus-Christ est Seigneur de cette maison. À Dieu le Père la gloire. Amen !"
      ]
     }
    ]
@@ -182,41 +386,92 @@
    "type": "normal",
    "titre": "Une nouvelle créature en Christ",
    "ref": "2 Corinthiens 5:17",
-   "ouverture": "Seigneur, nous confessons toute tendance à nous définir par notre passé. Nous rejetons le vieil homme et nous recevons l'homme nouveau. Couvre-nous du sang de Jésus.",
    "citation": "Si quelqu’un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées ; voici, toutes choses sont devenues nouvelles.",
    "partage": "En Christ, chacun de nous deux est devenu une personne nouvelle. Ce n'est pas une réparation de l'ancien, c'est une création nouvelle. Les vieilles hontes et les vieilles chaînes n'ont plus autorité sur nous. Pour un couple, c'est libérateur : Dieu ne vous définit pas par vos échecs, ni par vos anciennes disputes, ni par ce que vous étiez avant. Ne rappelle donc pas à l'autre le vieil homme que Dieu a enterré. Regarde-le comme Dieu le regarde.",
    "contemple": "En Christ, je suis nouveau. L'ancien est passé.",
    "question": "Quel changement Dieu a-t-il fait en moi et que tu as remarqué ?",
    "lecture": "Jean 5",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Je vous donnerai un cœur nouveau, et je mettrai en vous un esprit nouveau ; j’ôterai de votre corps le cœur de pierre, et je vous donnerai un cœur de chair. » (Ézéchiel 36:26)",
-     "puces": [
-      "Merci, Seigneur, pour la vie nouvelle que tu nous as donnée.",
-      "Renouvelle le cœur, la foi et la force de {nom} et de {conjoint}.",
-      "Renouvelle aussi notre joie d'être ensemble."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute tendance à nous définir par notre passé. Nous rejetons le vieil homme et nous recevons l'homme nouveau. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'être retournés vers les choses anciennes (2 Corinthiens 5.17).",
+      "Pardonne-nous d'avoir ressorti les fautes passées de l'autre pendant une dispute.",
+      "Pardonne-nous de dire : « Je suis comme ça, je ne changerai pas. »"
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu créateur, nous t'adorons : tu fais toutes choses nouvelles (Apocalypse 21.5).",
+      "Seigneur Jésus, nous t'adorons : en toi, notre vie a recommencé.",
+      "Saint-Esprit, nous t'adorons : tu travailles en nous chaque jour."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour la vie nouvelle que tu nous as donnée.",
+      "Merci : les choses anciennes sont passées (2 Corinthiens 5.17).",
+      "Merci pour une habitude que tu as déjà enlevée de notre vie. Nommons-la.",
+      "Merci de nous avoir réconciliés avec toi par Christ (2 Corinthiens 5.18)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Je vous donnerai un cœur nouveau, et je mettrai en vous un esprit nouveau ; j’ôterai de votre corps le cœur de pierre, et je vous donnerai un cœur de chair. » (Ézéchiel 36:26)",
+     "points": [
+      "Renouvelle le cœur, la foi et la force de {nom} et de {conjoint}.",
+      "Renouvelle aussi notre joie d'être ensemble.",
+      "Que notre mariage aussi soit une chose nouvelle : de nouvelles paroles, de nouveaux gestes, un nouveau regard.",
+      "Guéris ce que nos histoires d'avant ont abîmé en nous."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Car ce n’est rien que d’être circoncis ou incirconcis ; ce qui est quelque chose, c’est d’être une nouvelle créature. » (Galates 6:15)",
-     "puces": [
+     "points": [
       "Que {enfants} {naisse|naissent} de nouveau, {personnellement|chacun personnellement}.",
       "Que l'un de nos proches vive cette nouvelle naissance.",
-      "Que notre foyer montre à quoi ressemble une vie changée."
+      "Que notre foyer montre à quoi ressemble une vie changée.",
+      "Que la vie nouvelle entre dans la maison de nos parents, de nos frères et de nos sœurs. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Ne pensez plus aux événements passés, Et ne considérez plus ce qui est ancien. Voici, je vais faire une chose nouvelle, sur le point d’arriver : Ne la connaîtrez-vous pas ? Je mettrai un chemin dans le désert, Et des fleuves dans la solitude. » (Ésaïe 43:18-19)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous brisons toute chaîne qui nous attache à une ancienne relation, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous annulons tout pacte et toute promesse faits avant notre mariage qui s'opposent à lui !",
+      "Par le tonnerre de Dieu, que tout esprit du passé qui frappe à notre porte soit chassé, au nom de Jésus-Christ !",
+      "Par le feu du Saint-Esprit, que toute racine de honte et de secret soit consumée dans notre vie !",
+      "Les choses anciennes sont passées : Satan, tu n'as plus rien à réclamer dans notre maison, au nom de Jésus-Christ (2 Corinthiens 5.17) !",
+      "Nous brisons toute forme de dépendance qui revient nous prendre, au nom de Jésus-Christ !",
       "Au nom de Jésus, nous brisons toute chaîne du passé qui voudrait nous suivre.",
       "Nous annulons toute parole qui nous enferme dans nos anciennes fautes.",
       "Que toute ancienne habitude qui revient dans notre foyer perde sa force, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, toutes choses sont devenues nouvelles. Nous marchons dans cette vie, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -226,72 +481,85 @@
    "type": "nuit",
    "titre": "Nuit de prière en couple : remercier et bénir",
    "intro": "« Exaltez avec moi l’Éternel ! Célébrons tous son nom ! » (Psaume 34:4) Voici votre première nuit de prière à deux. Vous venez remercier Dieu pour votre foyer, lui confier vos enfants et vos familles, et placer votre maison sous sa protection.",
-   "comment": "C'est votre première nuit de prière à deux. Pas de panique. Suivez l'horaire créneau par créneau. Un des deux lit les consignes à voix haute, l'autre prie. Puis vous inversez au point suivant. Priez avec vos propres mots. Prévoyez de quoi boire. Marchez un peu si le sommeil vient. Le silence fait partie de la nuit.",
-   "lecture": "Jean 6 (un chapitre), à lire avant ou après la nuit.",
-   "creneaux": [
+   "comment": "C'est votre première nuit de prière à deux. Pas de panique. Avancez phase après phase, sans courir. Un des deux lit les consignes à voix haute, l'autre prie. Puis vous inversez au point suivant. Priez avec vos propres mots. Prévoyez de quoi boire. Marchez un peu si le sommeil vient. Le silence fait partie de la nuit.",
+   "lecture": "Jean 6",
+   "phases": [
     {
-     "heure": "22h00–22h05",
+     "id": "ouverture",
      "titre": "Prière d'ouverture",
-     "refs": "Psaume 63.2",
-     "puces": [
+     "minutes": 5,
+     "refs": "Psaume 63:2",
+     "points": [
       "Invoquer la présence du Saint-Esprit sur toute la nuit.",
       "Lire le Psaume 91 à voix haute, verset par verset, comme protection."
      ]
     },
     {
-     "heure": "22h05–22h20",
+     "id": "ouverture",
      "titre": "Repentance",
-     "refs": "1 Jean 1.9",
-     "puces": [
+     "minutes": 15,
+     "refs": "1 Jean 1:9",
+     "points": [
       "Confesser tout péché, chacun personnellement puis ensemble.",
       "Se pardonner mutuellement toute offense récente.",
-      "Se couvrir du sang de Jésus — la maison, les enfants, toute la nuit."
+      "Se couvrir du sang de Jésus, la maison, les enfants, toute la nuit."
      ]
     },
     {
-     "heure": "22h20–22h40",
+     "id": "louange",
      "titre": "Louange et adoration",
-     "refs": "Psaume 103.1-5",
-     "puces": [
+     "minutes": 20,
+     "refs": "Psaume 103:1-5",
+     "points": [
       "Chanter des cantiques sans hâte. Célébrer Dieu pour qui il est.",
       "Énumérer à voix haute, l'un après l'autre, les bienfaits que Dieu a donnés à votre foyer."
      ]
     },
     {
-     "heure": "22h40–23h00",
+     "id": "merci",
      "titre": "Action de grâce pour votre foyer",
+     "minutes": 20,
      "refs": "Psaume 118:24 · Genèse 2:18",
-     "puces": [
+     "points": [
       "Rendre grâce en détail : votre rencontre, votre mariage, les jours où Dieu vous a gardés.",
       "Que {nom} dise devant Dieu un merci précis pour {conjoint}.",
       "Que {conjoint} dise devant Dieu un merci précis pour {nom}."
      ]
     },
     {
-     "heure": "23h00–23h30",
+     "id": "foyer",
      "titre": "Prière pour la famille",
-     "refs": "Psaume 127.1 · Actes 16.31",
-     "puces": [
+     "minutes": 30,
+     "refs": "Psaume 127:1 · Actes 16:31",
+     "points": [
       "Prier l'un pour l'autre, {nom} pour {conjoint} et {conjoint} pour {nom} : la santé, la force, la paix.",
       "Prier pour {enfants}, {par son nom|chacun par son nom} : salut, protection, éducation, avenir.",
       "Prier pour l'unité du couple et pour la provision financière du foyer."
      ]
     },
     {
-     "heure": "23h30–00h00",
+     "id": "foyer",
      "titre": "Sujets personnels du couple",
+     "minutes": 30,
      "refs": "",
-     "puces": [
+     "points": [
       "C'est le moment de prier pour tout ce qui vous pèse et que nous n'avons pas nommé.",
-      "Parlez à Dieu de vos projets, de vos peurs, de vos espoirs — ensemble, à voix haute.",
+      "Parlez à Dieu de vos projets, de vos peurs, de vos espoirs, ensemble, à voix haute.",
       "Chacun à son tour : l'un parle, l'autre soutient en prière."
      ]
     },
     {
-     "heure": "00h00–01h00",
+     "id": "combat",
      "titre": "Combat spirituel : garder la maison",
-     "refs": "Colossiens 2.15 · Psaume 29",
-     "puces": [
+     "minutes": 60,
+     "refs": "Colossiens 2:15 · Psaume 29",
+     "points": [
+      "Que Dieu se lève, et que tout ennemi de notre foyer se disperse, au nom de Jésus-Christ (Psaume 68.2) !",
+      "Par le tonnerre de Dieu, nous renversons tout ce qui est dressé contre l'unité et la paix de notre maison, au nom de Jésus-Christ !",
+      "Par le sang de Jésus, nous éteignons toute flèche tirée contre notre mariage, contre notre santé et contre notre travail !",
+      "Au nom de Jésus-Christ, nous reprenons des mains de l'ennemi tout ce qu'il a volé à notre foyer !",
+      "Par le feu du Saint-Esprit, que tout esprit destructeur de mariage soit chassé loin de nous !",
+      "Que Jésus-Christ, le Prince de la paix, règne sur notre mariage (Ésaïe 9.5) !",
       "Levez-vous debout et priez avec fermeté. Minuit est l'heure du changement.",
       "Par le sang de Jésus, nous plaçons notre couple et notre maison sous la protection de Dieu.",
       "Nous chassons tout esprit de division, de peur et de mort de notre foyer, au nom de Jésus.",
@@ -303,40 +571,44 @@
      ]
     },
     {
-     "heure": "01h00–01h30",
+     "id": "proches",
      "titre": "Intercession pour le salut des âmes",
-     "refs": "Matthieu 9.37-38",
-     "puces": [
+     "minutes": 30,
+     "refs": "Matthieu 9:37-38",
+     "points": [
       "Prier nommément pour des proches non-convertis.",
       "Prier pour le salut de vos collègues et de vos voisins.",
       "Demander à Dieu de faire de ce couple des ouvriers dans sa moisson."
      ]
     },
     {
-     "heure": "01h30–02h00",
+     "id": "cloture",
      "titre": "Écoute et prière silencieuse",
-     "refs": "Habacuc 2.1 · Psaume 46.11",
-     "puces": [
+     "minutes": 30,
+     "refs": "Habacuc 2:1 · Psaume 46:11",
+     "points": [
       "Faites silence. Pas de parole pendant plusieurs minutes.",
       "Écoutez ce que Dieu dit au cœur de chacun.",
       "Notez ce qui vous a touchés, et vérifiez-le ensemble avec la Bible."
      ]
     },
     {
-     "heure": "02h00–02h30",
+     "id": "cloture",
      "titre": "Consécration et déclarations",
-     "refs": "Romains 12.1",
-     "puces": [
+     "minutes": 30,
+     "refs": "Romains 12:1",
+     "points": [
       "Offrez vos corps, votre foyer et vos enfants à Dieu comme un sacrifice vivant.",
       "Bénissez à voix haute {enfants} et toute votre maison.",
       "Prononcer la bénédiction de Nombres 6.24-26 l'un sur l'autre."
      ]
     },
     {
-     "heure": "02h30–03h00",
+     "id": "louange",
      "titre": "Louange de clôture",
+     "minutes": 30,
      "refs": "Psaume 121",
-     "puces": [
+     "points": [
       "Chanter un dernier cantique de victoire.",
       "Lire le Psaume 121 ensemble.",
       "Déclarer : cette nuit, nous avons veillé. Ce que nous avons lié est lié dans les cieux.",
@@ -349,82 +621,42 @@
    "n": 7,
    "type": "louange",
    "titre": "Louer Dieu pour qui il est",
-   "blocs": [
+   "intro": "Ce soir, nous ne demandons rien. Nous adorons Dieu pour son caractère et sa grandeur.",
+   "lecture": "Jean 7",
+   "phases": [
     {
-     "t": "p",
-     "x": "Ce soir, nous ne demandons rien. Nous adorons Dieu pour son caractère et sa grandeur."
+     "id": "ouverture",
+     "titre": "Prière d'ouverture",
+     "points": [
+      "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     ]
     },
     {
-     "t": "h",
-     "x": "Prière d'ouverture"
+     "id": "louange",
+     "titre": "Passages qui invitent à la louange",
+     "points": [
+      "« Venez, chantons avec allégresse à l’Éternel ! Poussons des cris de joie vers le rocher de notre salut. Allons au-devant de lui avec des louanges, Faisons retentir des cantiques en son honneur ! Car l’Éternel est un grand Dieu, Il est un grand roi au-dessus de tous les dieux. » (Psaume 95.1-3)",
+      "« Je t’exalterai, ô mon Dieu, mon roi ! Et je bénirai ton nom à toujours et à perpétuité. Chaque jour je te bénirai, Et je célébrerai ton nom à toujours et à perpétuité. L’Éternel est grand et très digne de louange, Et sa grandeur est insondable. » (Psaume 145.1-3)",
+      "« Éternel, notre Seigneur ! Que ton nom est magnifique sur toute la terre ! Ta majesté s’élève au-dessus des cieux. » (Psaume 8.2)",
+      "« Tu es digne, notre Seigneur et notre Dieu, de recevoir la gloire et l’honneur et la puissance ; car tu as créé toutes choses, et c’est par ta volonté qu’elles existent et qu’elles ont été créées. » (Apocalypse 4.11)"
+     ]
     },
     {
-     "t": "p",
-     "x": "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     "id": "merci",
+     "titre": "Chants et cantiques",
+     "points": [
+      "Chantez : « À toi la gloire, ô Ressuscité »",
+      "Chantez : « Grand Dieu, nous te bénissons »",
+      "Chantez : « Que ma bouche chante ta louange »",
+      "Un cantique que vous aimez tous les deux"
+     ]
     },
     {
-     "t": "h",
-     "x": "Passages qui invitent à la louange (à lire à voix haute)"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 95:1-3"
-    },
-    {
-     "t": "cit",
-     "x": "« Venez, chantons avec allégresse à l’Éternel ! Poussons des cris de joie vers le rocher de notre salut. Allons au-devant de lui avec des louanges, Faisons retentir des cantiques en son honneur ! Car l’Éternel est un grand Dieu, Il est un grand roi au-dessus de tous les dieux. »"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 145:1-3"
-    },
-    {
-     "t": "cit",
-     "x": "« Je t’exalterai, ô mon Dieu, mon roi ! Et je bénirai ton nom à toujours et à perpétuité. Chaque jour je te bénirai, Et je célébrerai ton nom à toujours et à perpétuité. L’Éternel est grand et très digne de louange, Et sa grandeur est insondable. »"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 8:2"
-    },
-    {
-     "t": "cit",
-     "x": "« Éternel, notre Seigneur ! Que ton nom est magnifique sur toute la terre ! Ta majesté s’élève au-dessus des cieux. »"
-    },
-    {
-     "t": "h",
-     "x": "Apocalypse 4:11"
-    },
-    {
-     "t": "cit",
-     "x": "« Tu es digne, notre Seigneur et notre Dieu, de recevoir la gloire et l’honneur et la puissance ; car tu as créé toutes choses, et c’est par ta volonté qu’elles existent et qu’elles ont été créées. »"
-    },
-    {
-     "t": "h",
-     "x": "Chants et cantiques : louer sans hâte"
-    },
-    {
-     "t": "li",
-     "x": "« À toi la gloire, ô Ressuscité »"
-    },
-    {
-     "t": "li",
-     "x": "« Grand Dieu, nous te bénissons »"
-    },
-    {
-     "t": "li",
-     "x": "« Que ma bouche chante ta louange »"
-    },
-    {
-     "t": "li",
-     "x": "Un cantique que vous aimez tous les deux"
-    },
-    {
-     "t": "h",
-     "x": "Prière de clôture"
-    },
-    {
-     "t": "p",
-     "x": "Rendre grâce, bénir la maison. Objectif pour demain — lecture : Jean 7 (un chapitre) et un temps de prière personnelle."
+     "id": "cloture",
+     "titre": "Prière de clôture",
+     "points": [
+      "Rendre grâce, bénir la maison."
+     ]
     }
    ]
   },
@@ -433,41 +665,92 @@
    "type": "normal",
    "titre": "Qui suis-je en Christ",
    "ref": "Éphésiens 1:3-6",
-   "ouverture": "Seigneur, nous confessons tout sentiment de rejet ou d'indignité. Nous recevons notre identité d'enfants adoptés. Couvre-nous du sang de Jésus.",
    "citation": "Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui nous a bénis de toutes sortes de bénédictions spirituelles dans les lieux célestes en Christ ! En lui Dieu nous a élus avant la fondation du monde, pour que nous soyons saints et irrépréhensibles devant lui, nous ayant prédestinés dans son amour à être ses enfants d’adoption par Jésus-Christ, selon le bon plaisir de sa volonté, à la louange de la gloire de sa grâce qu’il nous a accordée en son bien-aimé.",
    "partage": "Après avoir vu que nous sommes une nouvelle créature, il faut apprendre ce que nous sommes désormais. Ce passage dit que tu es béni de toute bénédiction spirituelle, élu avant la fondation du monde, et adopté comme enfant de Dieu. Avant même votre naissance, Dieu pensait déjà à vous deux. Ton identité ne se trouve plus dans ce que les gens disent de toi, mais dans ce que Dieu déclare. Ton conjoint n'est pas seulement ton mari ou ta femme : il est aussi un enfant de Dieu, et il faut le traiter ainsi.",
    "contemple": "En Christ, je suis élu, adopté et béni. C'est mon identité.",
    "question": "Quelle parole de moi t'a fait du bien ? Et laquelle t'a fait mal ?",
    "lecture": "Jean 8",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu ! Et nous le sommes. Si le monde ne nous connaît pas, c’est qu’il ne l’a pas connu. » (1 Jean 3:1)",
-     "puces": [
-      "Merci, Père, de nous avoir adoptés comme tes enfants.",
-      "Que {nom} et {conjoint} sachent chaque jour qu'ils sont choisis et aimés.",
-      "Apprends-nous à nous parler comme on parle à un enfant de Dieu."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons tout sentiment de rejet ou d'indignité. Nous recevons notre identité d'enfants adoptés. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir cherché notre valeur dans l'argent, le regard des gens ou la réussite.",
+      "Pardonne-nous les mots qui ont abaissé l'autre, alors que tu l'as choisi (Éphésiens 1.4).",
+      "Pardonne-nous de vivre comme des orphelins, alors que tu nous as adoptés (Éphésiens 1.5)."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Béni sois-tu, Dieu et Père de notre Seigneur Jésus-Christ (Éphésiens 1.3) !",
+      "Père, nous t'adorons : tu nous as choisis avant la fondation du monde (Éphésiens 1.4).",
+      "Nous louons la gloire de ta grâce, que tu nous as accordée en ton bien-aimé (Éphésiens 1.6)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Père, de nous avoir adoptés comme tes enfants.",
+      "Merci pour chaque bénédiction spirituelle que tu nous as donnée en Christ (Éphésiens 1.3).",
+      "Merci de nous avoir adoptés, par amour, parce que tu l'as bien voulu (Éphésiens 1.5).",
+      "Merci pour notre nouvelle famille : le peuple de Dieu."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu ! Et nous le sommes. Si le monde ne nous connaît pas, c’est qu’il ne l’a pas connu. » (1 Jean 3:1)",
+     "points": [
+      "Que {nom} et {conjoint} sachent chaque jour qu'ils sont choisis et aimés.",
+      "Apprends-nous à nous parler comme on parle à un enfant de Dieu.",
+      "Fais de nous un couple saint et sans reproche devant toi (Éphésiens 1.4).",
+      "Donne à chacun de nous une parole qui relève l'autre aujourd'hui."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Mais à tous ceux qui l’ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu, lesquels sont nés. » (Jean 1:12)",
-     "puces": [
+     "points": [
       "Que {enfants} {sache que sa vie a du prix|sachent que leur vie a du prix} en toi, sans honte et sans se comparer.",
       "Que des proches découvrent qu'ils peuvent devenir enfants de Dieu.",
-      "Que ceux qui se sentent rejetés trouvent un accueil dans notre maison."
+      "Que ceux qui se sentent rejetés trouvent un accueil dans notre maison.",
+      "Que ceux de nos familles qui se croient sans valeur sachent que tu les appelles tes enfants. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Vous, petits enfants, vous êtes de Dieu, et vous les avez vaincus, parce que celui qui est en vous est plus grand que celui qui est dans le monde. » (1 Jean 4:4)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous brisons toute étiquette que l'ennemi a collée sur nous : maudit, incapable, rejeté, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous renversons toute parole de malheur dite sur notre naissance, notre nom ou notre mariage !",
+      "Nous sommes bénis en Christ : par le tonnerre de Dieu, que toute malédiction se brise devant cette bénédiction (Éphésiens 1.3) !",
+      "Par le sang de Jésus, nous annulons toute consécration faite sur nous sans que nous le sachions. Nous appartenons au Père !",
+      "Au nom de Jésus-Christ, que tout esprit de jalousie et de comparaison soit chassé de notre foyer !",
+      "Nous brisons toute forme d'humiliation qui voudrait habiter dans notre maison, au nom de Jésus-Christ !",
       "Nous rejetons tout esprit de rejet et de mépris, au nom de Jésus.",
       "Nous brisons toute parole d'humiliation prononcée sur l'un de nous.",
       "Celui qui est en nous est plus grand que celui qui est dans le monde. Que l'ennemi se retire de notre maison."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, nous sommes tes enfants, pour la louange de ta gloire, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -477,41 +760,92 @@
    "type": "normal",
    "titre": "Christ vit en moi",
    "ref": "Galates 2:20",
-   "ouverture": "Seigneur, nous confessons avoir essayé de vivre la vie chrétienne par nos propres forces. Nous nous abandonnons à toi. Couvre-nous du sang de Jésus.",
    "citation": "J’ai été crucifié avec Christ ; et si je vis, ce n’est plus moi qui vis, c’est Christ qui vit en moi ; si je vis maintenant dans la chair, je vis dans la foi au Fils de Dieu, qui m’a aimé et qui s’est livré lui-même pour moi.",
    "partage": "Le chrétien n'est pas quelqu'un qui imite Jésus de loin. C'est quelqu'un en qui Jésus habite et agit. Quand tes propres forces sont limitées, Christ en toi ne faiblit pas. La vie chrétienne n'est pas « fais de ton mieux pour Dieu ». C'est « laisse Christ vivre en toi ». C'est le secret d'une vie qui porte du fruit sans s'épuiser. Dans le couple aussi : quand l'un est fatigué, Christ en l'autre le soutient.",
    "contemple": "Ce n'est plus moi qui vis. C'est Christ qui vit en moi.",
    "question": "En ce moment, où te sens-tu fatigué, et comment puis-je t'aider ?",
    "lecture": "Jean 9",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« … à qui Dieu a voulu faire connaître quelle est la glorieuse richesse de ce mystère parmi les païens, savoir : Christ en vous, l’espérance de la gloire. » (Colossiens 1:27)",
-     "puces": [
-      "Merci, Seigneur Jésus, parce que tu vis en nous.",
-      "Quand {nom} est fatigué, soutiens-le. Quand {conjoint} est fatiguée, soutiens-la.",
-      "Que ce ne soit plus notre caractère qui conduise notre foyer, mais ta vie en nous."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons avoir essayé de vivre la vie chrétienne par nos propres forces. Nous nous abandonnons à toi. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir compté sur notre force et non sur Christ qui vit en nous (Galates 2.20).",
+      "Pardonne-nous quand c'est notre « moi » qui a parlé et décidé dans la maison.",
+      "Pardonne-nous d'avoir laissé l'autre porter seul une charge trop lourde."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Fils de Dieu, nous t'adorons : tu nous as aimés et tu t'es livré pour nous (Galates 2.20).",
+      "Seigneur, nous t'adorons : tu as choisi d'habiter en nous.",
+      "Christ en nous, l'espérance de la gloire, reçois notre adoration (Colossiens 1.27)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur Jésus, parce que tu vis en nous.",
+      "Merci : nous ne sommes plus seuls pour aimer, pardonner et tenir.",
+      "Merci, Jésus, d'avoir porté notre vieille vie sur la croix (Galates 2.20).",
+      "Merci pour les jours où tu nous as portés quand nous n'avions plus de force."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« … à qui Dieu a voulu faire connaître quelle est la glorieuse richesse de ce mystère parmi les païens, savoir : Christ en vous, l’espérance de la gloire. » (Colossiens 1:27)",
+     "points": [
+      "Quand {nom} est fatigué, soutiens-le. Quand {conjoint} est fatiguée, soutiens-la.",
+      "Que ce ne soit plus notre caractère qui conduise notre foyer, mais ta vie en nous.",
+      "Que notre égoïsme meure, et que ta vie grandisse dans notre couple (Galates 2.20).",
+      "Aime {conjoint} à travers {nom}, et aime {nom} à travers {conjoint}."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Nous portons ce trésor dans des vases de terre, afin que cette grande puissance soit attribuée à Dieu, et non pas à nous. » (2 Corinthiens 4:7)",
-     "puces": [
+     "points": [
       "Viens habiter dans le cœur de {enfants}.",
       "Que nos proches te voient en nous, chaque jour, dans les petites choses.",
-      "Sers-toi de notre couple pour montrer Christ à d'autres couples."
+      "Sers-toi de notre couple pour montrer Christ à d'autres couples.",
+      "Que nos proches qui s'épuisent à vivre seuls reçoivent Christ dans leur cœur. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Et vous n’avez point reçu un esprit de servitude, pour être encore dans la crainte ; mais vous avez reçu un Esprit d’adoption, par lequel nous crions : Abba ! Père ! » (Romains 8:15)",
-     "puces": [
+     "points": [
+      "Nous avons été crucifiés avec Christ : péché, tu n'es plus notre maître, au nom de Jésus-Christ (Galates 2.20) !",
+      "Par le sang de Jésus, nous brisons toute chaîne de fatigue et de découragement qui étouffe notre foyer !",
+      "Christ vit en nous : esprit étranger, tu n'as plus de place dans notre corps, dans notre lit ni dans notre maison, au nom de Jésus-Christ !",
+      "Par le feu du Saint-Esprit, que tout lien spirituel qui prétend nous marier à un autre soit brisé et consumé, au nom de Jésus-Christ !",
+      "Par le tonnerre de Dieu, nous renversons tout ce qui veut éteindre la vie de Christ entre nous !",
+      "Nous brisons toute forme d'égoïsme et de froideur entre nous, au nom de Jésus-Christ !",
       "Christ vit en nous : que toute présence étrangère quitte notre maison, au nom de Jésus.",
       "Que toute œuvre cachée des ténèbres dans notre pensée et dans notre foyer soit mise en lumière et détruite.",
       "Nous rejetons la peur de la mort et la peur du lendemain, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Seigneur Jésus, vis en nous et à travers nous ce jour. Amen !"
      ]
     }
    ]
@@ -521,41 +855,92 @@
    "type": "normal",
    "titre": "Dieu me parle : la Parole",
    "ref": "2 Timothée 3:16-17",
-   "ouverture": "Seigneur, nous confessons toute négligence de ta Parole, toute lecture distraite. Nous choisissons de faire de ta Parole notre pain quotidien. Couvre-nous du sang de Jésus.",
    "citation": "Toute Écriture est inspirée de Dieu, et utile pour enseigner, pour convaincre, pour corriger, pour instruire dans la justice, afin que l’homme de Dieu soit accompli et propre à toute bonne œuvre.",
    "partage": "La Bible est le moyen principal par lequel Dieu nous parle. Elle fait quatre choses : elle enseigne, elle convainc, elle corrige, elle forme. Une Bible qui prend la poussière ne peut rien faire de tout cela. La lecture que vous faites chaque soir n'est pas un devoir religieux : c'est le moyen par lequel Dieu vous forme jour après jour. Lisez la Bible non comme un devoir, mais comme une lettre que Dieu vous écrit personnellement.",
    "contemple": "La Parole de Dieu m'enseigne, me corrige et me forme chaque jour.",
    "question": "Quel verset t'a parlé cette semaine ?",
    "lecture": "Jean 10",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier. » (Psaume 119:105)",
-     "puces": [
-      "Merci, Seigneur, pour ta Parole qui éclaire notre maison.",
-      "Donne à {nom} et à {conjoint} la faim de lire la Bible, seuls et ensemble.",
-      "Que ta Parole corrige notre manière de nous parler et de décider."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute négligence de ta Parole, toute lecture distraite. Nous choisissons de faire de ta Parole notre pain quotidien. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous les jours où la Bible est restée fermée dans notre maison.",
+      "Pardonne-nous d'avoir utilisé un verset pour frapper l'autre, et non pour nous corriger nous-mêmes.",
+      "Pardonne-nous d'avoir écouté d'autres voix avant la tienne."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu qui parles, nous t'adorons : toute Écriture vient de toi (2 Timothée 3.16).",
+      "Seigneur Jésus, Parole faite chair, nous t'adorons (Jean 1.14).",
+      "Dieu vrai, nous t'adorons : le ciel et la terre passeront, mais tes paroles ne passeront pas (Matthieu 24.35)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour ta Parole qui éclaire notre maison.",
+      "Merci de nous enseigner par ta Parole quand nous ne savons pas quoi faire (2 Timothée 3.16).",
+      "Merci de nous reprendre et de nous redresser avec amour (2 Timothée 3.16).",
+      "Merci pour un verset qui a porté notre couple. Disons-le ensemble."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier. » (Psaume 119:105)",
+     "points": [
+      "Donne à {nom} et à {conjoint} la faim de lire la Bible, seuls et ensemble.",
+      "Que ta Parole corrige notre manière de nous parler et de décider.",
+      "Rends-nous préparés pour toute bonne œuvre : comme époux, comme parents, comme serviteurs (2 Timothée 3.17).",
+      "Que nos grandes décisions soient prises Bible ouverte."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Ainsi la foi vient de ce qu’on entend, et ce qu’on entend vient de la parole de Christ. » (Romains 10:17)",
-     "puces": [
+     "points": [
       "Que {enfants} {aime la Bible et la lise|aiment la Bible et la lisent} avec plaisir.",
       "Que l'un de nos proches commence à lire ta Parole, et que la foi naisse en lui.",
-      "Donne-nous une occasion de partager un verset cette semaine."
+      "Donne-nous une occasion de partager un verset cette semaine.",
+      "Que la Bible entre dans la maison de nos proches, et qu'elle y soit lue. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Ma parole n’est-elle pas comme un feu, dit l’Éternel, Et comme un marteau qui brise le roc ? » (Jérémie 23:29)",
-     "puces": [
+     "points": [
+      "Ta Parole est un marteau qui brise le roc : que tout ce qui résiste dans notre foyer soit brisé, au nom de Jésus-Christ (Jérémie 23.29) !",
+      "Par l'épée de l'Esprit, nous tranchons tout lien de mensonge entre nous, au nom de Jésus-Christ (Éphésiens 6.17) !",
+      "Il est écrit : « Toute arme forgée contre toi sera sans effet. » Nous le proclamons sur notre foyer, au nom de Jésus-Christ (Ésaïe 54.17) !",
+      "Par le tonnerre de Dieu, nous renversons toute fausse prophétie dite sur notre mariage et sur {enfants} !",
+      "Par le sang de Jésus, nous annulons toute parole de devin, de voyant ou de marabout prononcée sur notre famille !",
+      "Nous brisons toute forme de paresse et de sommeil qui nous éloigne de ta Parole, au nom de Jésus-Christ !",
       "Que ta Parole brise tout mensonge installé dans nos pensées, au nom de Jésus.",
       "Que tout doute semé par l'ennemi soit consumé par ta vérité.",
       "Ta Parole ne reviendra pas à toi sans effet dans notre famille."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, que ta Parole demeure en nous ce jour, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -565,41 +950,92 @@
    "type": "normal",
    "titre": "Je parle à Dieu : la prière",
    "ref": "Philippiens 4:6-7",
-   "ouverture": "Seigneur, nous confessons toute inquiétude que nous avons portée seuls au lieu de te la remettre. Nous déposons tout souci devant toi ce soir. Couvre-nous du sang de Jésus.",
    "citation": "Ne vous inquiétez de rien ; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces. Et la paix de Dieu, qui surpasse toute intelligence, gardera vos cœurs et vos pensées en Jésus-Christ.",
-   "partage": "Si la Parole est Dieu qui nous parle, la prière est nous qui parlons à Dieu. Ce passage dit trois choses simples. Premièrement, remplace l'inquiétude par la prière. Deuxièmement, parle à Dieu de tout — rien n'est trop petit. Troisièmement, accompagne toujours tes demandes de remerciements. Pour un couple, prier ensemble est l'un des plus grands cadeaux : c'est dans la prière commune que Jésus devient vraiment le troisième brin.",
+   "partage": "Si la Parole est Dieu qui nous parle, la prière est nous qui parlons à Dieu. Ce passage dit trois choses simples. Premièrement, remplace l'inquiétude par la prière. Deuxièmement, parle à Dieu de tout, rien n'est trop petit. Troisièmement, accompagne toujours tes demandes de remerciements. Pour un couple, prier ensemble est l'un des plus grands cadeaux : c'est dans la prière commune que Jésus devient vraiment le troisième brin.",
    "contemple": "Je remplace l'inquiétude par la prière. Sa paix garde mon cœur.",
    "question": "Quel souci portes-tu tout seul en ce moment ?",
    "lecture": "Jean 11",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Priez sans cesse. Rendez grâces en toutes choses, car c’est à votre égard la volonté de Dieu en Jésus-Christ. » (1 Thessaloniciens 5:17-18)",
-     "puces": [
-      "Merci, Père, parce que nous pouvons te parler à tout moment.",
-      "Que la prière à deux devienne simple et quotidienne pour {nom} et {conjoint}.",
-      "Nous te remettons maintenant nos soucis, un par un. Disons-les à voix haute."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute inquiétude que nous avons portée seuls au lieu de te la remettre. Nous déposons tout souci devant toi ce soir. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous de nous être inquiétés avant d'avoir prié (Philippiens 4.6).",
+      "Pardonne-nous nos plaintes. Nous avons oublié de te dire merci.",
+      "Pardonne-nous d'avoir déchargé notre inquiétude sur l'autre, par des mots durs."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu de paix, nous t'adorons : rien ne te surprend et rien ne te dépasse.",
+      "Père, nous t'adorons : tu écoutes même la prière d'un cœur fatigué.",
+      "Dieu dont la paix surpasse toute intelligence, nous t'adorons (Philippiens 4.7)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Père, parce que nous pouvons te parler à tout moment.",
+      "Merci pour une prière à laquelle tu as déjà répondu. Racontons-la.",
+      "Merci, car nous pouvons te parler de tout, même des petites choses (Philippiens 4.6).",
+      "Merci d'avance pour ce que nous ne voyons pas encore."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Priez sans cesse. Rendez grâces en toutes choses, car c’est à votre égard la volonté de Dieu en Jésus-Christ. » (1 Thessaloniciens 5:17-18)",
+     "points": [
+      "Que la prière à deux devienne simple et quotidienne pour {nom} et {conjoint}.",
+      "Nous te remettons maintenant nos soucis, un par un. Disons-les à voix haute.",
+      "Garde nos cœurs et nos pensées en Jésus-Christ, le jour et la nuit (Philippiens 4.7).",
+      "Que notre premier réflexe, dans un problème, soit de nous tenir la main et de prier."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« J’exhorte donc, avant toutes choses, à faire des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes. » (1 Timothée 2:1)",
-     "puces": [
+     "points": [
       "Apprends à {enfants} à te parler avec {ses|leurs} propres mots.",
       "Que nos proches découvrent que tu écoutes ceux qui t'appellent.",
-      "Rappelle-nous le nom de quelqu'un qui a besoin de notre prière aujourd'hui."
+      "Rappelle-nous le nom de quelqu'un qui a besoin de notre prière aujourd'hui.",
+      "Donne ta paix à ceux de nos familles qui sont dans l'angoisse. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace. » (Jacques 5:16)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, esprit d'inquiétude, lâche notre foyer et sors de notre maison !",
+      "Par le sang de Jésus, nous brisons toute chaîne d'insomnie, de tristesse et de peur du lendemain !",
+      "Par le tonnerre de Dieu, que tout bruit de l'ennemi dans nos pensées soit réduit au silence, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous renversons tout mur dressé contre nos prières !",
+      "Que la paix de Dieu monte la garde devant notre porte : tout ce qui vient troubler doit reculer, au nom de Jésus-Christ (Philippiens 4.7) !",
+      "Nous brisons toute forme de silence entre nous qui empêche la prière à deux, au nom de Jésus-Christ (1 Pierre 3.7) !",
       "Nous chassons l'inquiétude qui vole notre sommeil et notre joie, au nom de Jésus.",
       "Que tout ce qui veut nous empêcher de prier ensemble soit écarté.",
       "Que la paix de Dieu garde nos cœurs et nos pensées en Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, nos soucis sont dans ta main et ta paix est dans notre cœur, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -609,41 +1045,92 @@
    "type": "normal",
    "titre": "Mes rencontres quotidiennes avec Dieu",
    "ref": "Marc 1:35",
-   "ouverture": "Seigneur, nous confessons les jours où nous avons négligé ce rendez-vous avec toi. Nous te donnons la première place. Couvre-nous du sang de Jésus.",
    "citation": "Vers le matin, pendant qu’il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria.",
    "partage": "Même Jésus avait besoin d'un temps seul avec le Père. Si lui en avait besoin, combien plus nous ! Ce verset montre trois choses : un moment (le matin), un lieu (à l'écart), et une priorité (il se lève tôt). Le secret d'une vie chrétienne solide n'est pas dans les grands événements, mais dans ce rendez-vous quotidien, discret, régulier. Fixez-vous un moment et un lieu chaque jour. C'est ce que l'on fait dans le secret qui détermine ce que l'on est en public.",
    "contemple": "Chaque jour, je me réserve un temps pour rencontrer Dieu.",
    "question": "À quelle heure pouvons-nous nous retrouver chaque jour pour prier ?",
    "lecture": "Jean 12",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Éternel ! Le matin tu entends ma voix ; Le matin je me tourne vers toi, et je regarde. » (Psaume 5:4)",
-     "puces": [
-      "Merci, Seigneur, pour ce rendez-vous que tu nous donnes chaque jour.",
-      "Aide {nom} et {conjoint} à garder aussi un temps seul avec toi.",
-      "Montre-nous l'heure et le lieu qui conviennent à notre maison."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons les jours où nous avons négligé ce rendez-vous avec toi. Nous te donnons la première place. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir donné au téléphone la première heure du jour.",
+      "Pardonne-nous d'avoir dit « je n'ai pas le temps », alors que Jésus s'est levé avant le jour (Marc 1.35).",
+      "Pardonne-nous d'avoir empêché l'autre de prier, par nos moqueries ou nos occupations."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Seigneur Jésus, nous t'adorons : tu cherchais la présence du Père avant tout (Marc 1.35).",
+      "Père, nous t'adorons : tu nous attends chaque matin.",
+      "Éternel, nous t'adorons : tes bontés se renouvellent chaque matin (Lamentations 3.22-23)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour ce rendez-vous que tu nous donnes chaque jour.",
+      "Merci de nous avoir réveillés ce matin, en vie.",
+      "Merci pour l'exemple de Jésus, qui priait dans un lieu désert (Marc 1.35).",
+      "Merci pour chaque rendez-vous tenu à deux jusqu'à aujourd'hui."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Éternel ! Le matin tu entends ma voix ; Le matin je me tourne vers toi, et je regarde. » (Psaume 5:4)",
+     "points": [
+      "Aide {nom} et {conjoint} à garder aussi un temps seul avec toi.",
+      "Montre-nous l'heure et le lieu qui conviennent à notre maison.",
+      "Donne-nous la force de garder ce rendez-vous, même quand la journée est pleine.",
+      "Que chacun encourage l'autre à prier, sans le forcer et sans le juger."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Le Seigneur, l’Éternel, m’a donné une langue exercée, Pour que je sache soutenir par la parole celui qui est abattu ; Il éveille, chaque matin, il éveille mon oreille, Pour que j’écoute comme écoutent des disciples. » (Ésaïe 50:4)",
-     "puces": [
+     "points": [
       "Éveille l'oreille de {enfants}, pour que ta voix soit reconnue.",
       "Que les familles autour de nous retrouvent la prière.",
-      "Que l'un de nos proches apprenne à te réserver du temps."
+      "Que l'un de nos proches apprenne à te réserver du temps.",
+      "Réveille la prière dans la maison de nos proches. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Arrêtez, et sachez que je suis Dieu : Je domine sur les nations, je domine sur la terre. » (Psaume 46:11)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous brisons toute chaîne de lourdeur et de sommeil qui nous vole l'heure de la prière !",
+      "Par le tonnerre de Dieu, nous renversons tout obstacle dressé entre nous et la présence de Dieu !",
+      "Par le sang de Jésus, nous reprenons le temps que l'ennemi nous a volé !",
+      "Au nom de Jésus-Christ, nous déclarons nos matins bénis : que tout mal préparé pendant la nuit soit annulé !",
+      "Par le feu du Saint-Esprit, rallume l'autel de prière de notre maison, et que rien ne l'éteigne !",
+      "Nous brisons toute forme de distraction qui prend la place de Dieu, au nom de Jésus-Christ !",
       "Nous chassons la distraction et l'agitation qui volent notre temps avec Dieu, au nom de Jésus.",
       "Que nos journées ne soient pas remplies au point d'étouffer la prière.",
       "Nous plaçons ce rendez-vous sous la protection du sang de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, nous te donnons rendez-vous demain. Garde-nous fidèles, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -653,70 +1140,84 @@
    "type": "nuit",
    "titre": "Nuit de prière en couple : la liberté",
    "intro": "« C’est pour la liberté que Christ nous a affranchis. Demeurez donc fermes, et ne vous laissez pas mettre de nouveau sous le joug de la servitude. » (Galates 5:1) Cette nuit est consacrée à la liberté. Vous déposez le passé devant Dieu, vous fermez les portes qui doivent être fermées, et vous lui consacrez votre maison.",
-   "comment": "Un des deux lit, l'autre prie, puis vous inversez. Si l'un de vous porte une peur, un mauvais souvenir ou des cauchemars, il le dit simplement avant 0 h 30, sans tout raconter. L'autre ne juge pas : il prie. Si une blessure est trop lourde, parlez-en aussi à votre pasteur ou à un conseiller de confiance.",
-   "lecture": "Jean 13 (un chapitre), à lire avant ou après la nuit.",
-   "creneaux": [
+   "comment": "Un des deux lit, l'autre prie, puis vous inversez. Si l'un de vous porte une peur, un mauvais souvenir ou des cauchemars, il le dit simplement avant le combat spirituel, sans tout raconter. L'autre ne juge pas : il prie. Si une blessure est trop lourde, parlez-en aussi à votre pasteur ou à un conseiller de confiance.",
+   "lecture": "Jean 13",
+   "phases": [
     {
-     "heure": "22h00–22h05",
+     "id": "ouverture",
      "titre": "Prière d'ouverture",
-     "refs": "Jean 8.36",
-     "puces": [
+     "minutes": 5,
+     "refs": "Jean 8:36",
+     "points": [
       "Invoquer le Saint-Esprit. Lire le Psaume 91 comme couverture."
      ]
     },
     {
-     "heure": "22h05–22h20",
+     "id": "ouverture",
      "titre": "Repentance et renoncement",
-     "refs": "1 Jean 1.9 · Actes 19.18-19",
-     "puces": [
+     "minutes": 15,
+     "refs": "1 Jean 1:9 · Actes 19:18-19",
+     "points": [
       "Confesser tout péché. Se couvrir du sang de l'Agneau.",
       "Renoncer à toute pratique occulte ou pacte qui aurait existé dans l'histoire de la famille, des deux côtés.",
       "Fermer toute porte ouverte et la sceller par le sang de Jésus."
      ]
     },
     {
-     "heure": "22h20–22h40",
+     "id": "louange",
      "titre": "Louange au Dieu libérateur",
-     "refs": "Exode 15.1-2 · Psaume 124",
-     "puces": [
+     "minutes": 20,
+     "refs": "Exode 15:1-2 · Psaume 124",
+     "points": [
       "Chanter des cantiques de délivrance.",
       "Proclamer : notre secours est dans le nom de l'Éternel."
      ]
     },
     {
-     "heure": "22h40–23h00",
+     "id": "merci",
      "titre": "Action de grâce",
-     "refs": "Psaume 103.3",
-     "puces": [
+     "minutes": 20,
+     "refs": "Psaume 103:3",
+     "points": [
       "Rendre grâce pour chaque chaîne que Dieu a déjà brisée dans votre vie.",
       "Remercier pour la fidélité de Dieu, même dans les difficultés financières."
      ]
     },
     {
-     "heure": "23h00–23h30",
+     "id": "foyer",
      "titre": "Prière pour la famille et les enfants",
-     "refs": "Actes 16.31",
-     "puces": [
+     "minutes": 30,
+     "refs": "Actes 16:31",
+     "points": [
       "Prier pour {enfants}, {par son nom|chacun par son nom} : salut, protection, éducation.",
       "Prier l'un pour l'autre : la force, la paix, la joie.",
       "Prier pour la provision financière : scolarité, loyer, besoins quotidiens."
      ]
     },
     {
-     "heure": "23h30–00h00",
+     "id": "foyer",
      "titre": "Sujets personnels du couple",
+     "minutes": 30,
      "refs": "",
-     "puces": [
+     "points": [
       "Priez pour tout ce qui vous pèse personnellement.",
       "Relations difficiles, projets en attente, décisions à prendre.",
       "Chacun à son tour, l'autre soutient en prière."
      ]
     },
     {
-     "heure": "00h00–00h30",
+     "id": "combat",
      "titre": "Combat : renoncer et sortir libres",
-     "refs": "Colossiens 2.14-15 · Nombres 23.23",
-     "puces": [
+     "minutes": 30,
+     "refs": "Colossiens 2:14-15 · Nombres 23:23",
+     "points": [
+      "C'est pour la liberté que Christ nous a affranchis : au nom de Jésus-Christ, que toute chaîne tombe maintenant (Galates 5.1) !",
+      "Par le sang de Jésus, nous annulons toute alliance contre notre mariage faite en notre nom, au nom de Jésus-Christ !",
+      "Par le marteau de la Parole de Dieu, nous brisons tout autel qui parle contre notre foyer (Jérémie 23.29) !",
+      "Par le tonnerre de Dieu, que toute malédiction de divorce, de stérilité ou de malheur soit brisée, au nom de Jésus-Christ !",
+      "Esprit qui prétends être le mari ou la femme de l'un de nous, il n'y a plus de place pour toi. Sors, au nom de Jésus-Christ !",
+      "Par le feu du Saint-Esprit, que tout ce qui trouble nos nuits, nos rêves et notre lit soit consumé !",
+      "Au nom de Jésus-Christ, que tout objet, tout cadeau et toute parole de notre mariage qui portaient une malédiction perdent leur pouvoir !",
       "Debout, à voix ferme. Christ nous a rachetés : refuser toute malédiction prononcée sur vos deux familles.",
       "Renoncer, au nom de Jésus, à tout rituel, à tout serment et à tout pacte contraire à Dieu.",
       "Chasser tout esprit qui voudrait dominer votre famille, au nom de Jésus.",
@@ -724,10 +1225,11 @@
      ]
     },
     {
-     "heure": "00h30–01h15",
+     "id": "combat",
      "titre": "Combat : le travail et le sommeil",
+     "minutes": 45,
      "refs": "Ésaïe 54:17 · Psaume 4:9",
-     "puces": [
+     "points": [
       "Demander à Dieu de garder votre travail et ceux avec qui vous travaillez.",
       "Déposer devant Dieu toute accusation injuste, et lui laisser votre défense.",
       "Dites simplement ce qui trouble votre sommeil ou ce qui vous fait peur.",
@@ -737,20 +1239,22 @@
      ]
     },
     {
-     "heure": "01h15–01h45",
+     "id": "proches",
      "titre": "Intercession pour les âmes",
-     "refs": "Matthieu 9.37-38",
-     "puces": [
+     "minutes": 30,
+     "refs": "Matthieu 9:37-38",
+     "points": [
       "Prier pour le salut de la famille élargie, des deux côtés.",
       "Prier pour vos collègues et vos voisins.",
       "Bénir les enfants et la descendance, un par un."
      ]
     },
     {
-     "heure": "01h45–02h15",
+     "id": "cloture",
      "titre": "Consécration de la maison",
-     "refs": "Josué 24.15",
-     "puces": [
+     "minutes": 30,
+     "refs": "Josué 24:15",
+     "points": [
       "Déclarer : moi et ma maison, nous servirons l'Éternel.",
       "Consacrer chaque pièce de la maison à Christ.",
       "Demander que la paix de Dieu habite chaque pièce.",
@@ -758,10 +1262,11 @@
      ]
     },
     {
-     "heure": "02h15–02h30",
+     "id": "cloture",
      "titre": "Clôture",
-     "refs": "Psaume 121 · Romains 8.37",
-     "puces": [
+     "minutes": 15,
+     "refs": "Psaume 121 · Romains 8:37",
+     "points": [
       "Lire le Psaume 121.",
       "Déclarer : plus que vainqueurs par celui qui nous a aimés.",
       "Bénédiction mutuelle. Reposez-vous."
@@ -773,82 +1278,42 @@
    "n": 14,
    "type": "louange",
    "titre": "Louer Dieu pour son salut et sa grâce",
-   "blocs": [
+   "intro": "Ce soir, nous célébrons le salut reçu et la grâce imméritée.",
+   "lecture": "Jean 14",
+   "phases": [
     {
-     "t": "p",
-     "x": "Ce soir, nous célébrons le salut reçu et la grâce imméritée."
+     "id": "ouverture",
+     "titre": "Prière d'ouverture",
+     "points": [
+      "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     ]
     },
     {
-     "t": "h",
-     "x": "Prière d'ouverture"
+     "id": "louange",
+     "titre": "Passages qui invitent à la louange",
+     "points": [
+      "« Mon âme, bénis l’Éternel ! Que tout ce qui est en moi bénisse son saint nom ! Mon âme, bénis l’Éternel, Et n’oublie aucun de ses bienfaits ! C’est lui qui pardonne toutes tes iniquités, Qui guérit toutes tes maladies ; C’est lui qui délivre ta vie de la fosse, Qui te couronne de bonté et de miséricorde. » (Psaume 103.1-4)",
+      "« Voici, Dieu est ma délivrance, Je serai plein de confiance, et je ne craindrai rien ; Car l’Éternel, l’Éternel est ma force et le sujet de mes louanges ; C’est lui qui m’a sauvé. Vous puiserez de l’eau avec joie Aux sources du salut. » (Ésaïe 12.2-3)",
+      "« Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui nous a bénis de toutes sortes de bénédictions spirituelles dans les lieux célestes en Christ ! » (Éphésiens 1.3)",
+      "« Et ils chantaient un cantique nouveau, en disant : Tu es digne de prendre le livre, et d’en ouvrir les sceaux ; car tu as été immolé, et tu as racheté pour Dieu par ton sang des hommes de toute tribu, de toute langue, de tout peuple, et de toute nation. » (Apocalypse 5.9)"
+     ]
     },
     {
-     "t": "p",
-     "x": "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     "id": "merci",
+     "titre": "Chants et cantiques",
+     "points": [
+      "Chantez : « Merci Seigneur pour ton salut »",
+      "Chantez : « Grâce infinie »",
+      "Chantez : « Jésus, tu es mon Sauveur »",
+      "Un cantique que vous aimez tous les deux"
+     ]
     },
     {
-     "t": "h",
-     "x": "Passages qui invitent à la louange (à lire à voix haute)"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 103:1-4"
-    },
-    {
-     "t": "cit",
-     "x": "« Mon âme, bénis l’Éternel ! Que tout ce qui est en moi bénisse son saint nom ! Mon âme, bénis l’Éternel, Et n’oublie aucun de ses bienfaits ! C’est lui qui pardonne toutes tes iniquités, Qui guérit toutes tes maladies ; C’est lui qui délivre ta vie de la fosse, Qui te couronne de bonté et de miséricorde. »"
-    },
-    {
-     "t": "h",
-     "x": "Ésaïe 12:2-3"
-    },
-    {
-     "t": "cit",
-     "x": "« Voici, Dieu est ma délivrance, Je serai plein de confiance, et je ne craindrai rien ; Car l’Éternel, l’Éternel est ma force et le sujet de mes louanges ; C’est lui qui m’a sauvé. Vous puiserez de l’eau avec joie Aux sources du salut. »"
-    },
-    {
-     "t": "h",
-     "x": "Éphésiens 1:3"
-    },
-    {
-     "t": "cit",
-     "x": "« Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui nous a bénis de toutes sortes de bénédictions spirituelles dans les lieux célestes en Christ ! »"
-    },
-    {
-     "t": "h",
-     "x": "Apocalypse 5:9"
-    },
-    {
-     "t": "cit",
-     "x": "« Et ils chantaient un cantique nouveau, en disant : Tu es digne de prendre le livre, et d’en ouvrir les sceaux ; car tu as été immolé, et tu as racheté pour Dieu par ton sang des hommes de toute tribu, de toute langue, de tout peuple, et de toute nation. »"
-    },
-    {
-     "t": "h",
-     "x": "Chants et cantiques : louer sans hâte"
-    },
-    {
-     "t": "li",
-     "x": "« Merci Seigneur pour ton salut »"
-    },
-    {
-     "t": "li",
-     "x": "« Grâce infinie »"
-    },
-    {
-     "t": "li",
-     "x": "« Jésus, tu es mon Sauveur »"
-    },
-    {
-     "t": "li",
-     "x": "Un cantique que vous aimez tous les deux"
-    },
-    {
-     "t": "h",
-     "x": "Prière de clôture"
-    },
-    {
-     "t": "p",
-     "x": "Rendre grâce, bénir la maison. Objectif pour demain — lecture : Jean 14 (un chapitre) et un temps de prière personnelle."
+     "id": "cloture",
+     "titre": "Prière de clôture",
+     "points": [
+      "Rendre grâce, bénir la maison."
+     ]
     }
    ]
   },
@@ -857,41 +1322,92 @@
    "type": "normal",
    "titre": "Vivre par l'Esprit",
    "ref": "Galates 5:16,22-23",
-   "ouverture": "Seigneur, nous confessons les moments où nous avons marché selon la chair — impatience, colère, dureté. Remplis-nous de ton Esprit. Couvre-nous du sang de Jésus.",
    "citation": "Je dis donc : Marchez selon l’Esprit, et vous n’accomplirez pas les désirs de la chair. Mais le fruit de l’Esprit, c’est l’amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité, la douceur, la tempérance ; la loi n’est pas contre ces choses.",
-   "partage": "Le chrétien porte en lui deux natures : la chair et l'Esprit. Chaque jour, tu choisis selon lequel tu marches. Paul donne la clé : marche selon l'Esprit, et la chair perd sa domination. Le résultat est décrit comme un « fruit » — quelque chose qui pousse naturellement quand on reste connecté à l'Esprit. Un couple qui vit par l'Esprit voit ces qualités grandir dans son foyer : amour, patience, douceur. On ne produit pas ce fruit par effort. On le porte en restant connecté.",
+   "partage": "Le chrétien porte en lui deux natures : la chair et l'Esprit. Chaque jour, tu choisis selon lequel tu marches. Paul donne la clé : marche selon l'Esprit, et la chair perd sa domination. Le résultat est décrit comme un « fruit », quelque chose qui pousse naturellement quand on reste connecté à l'Esprit. Un couple qui vit par l'Esprit voit ces qualités grandir dans son foyer : amour, patience, douceur. On ne produit pas ce fruit par effort. On le porte en restant connecté.",
    "contemple": "Je marche selon l'Esprit. Je porte son fruit jour après jour.",
    "question": "Quel fruit de l'Esprit manque le plus à notre maison ces jours-ci ?",
    "lecture": "Jean 15",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« … car tous ceux qui sont conduits par l’Esprit de Dieu sont fils de Dieu. » (Romains 8:14)",
-     "puces": [
-      "Merci pour ton Esprit qui habite en nous.",
-      "Fais grandir ton fruit dans notre foyer : l'amour, la joie, la paix, la patience, la douceur.",
-      "Conduis {nom} et {conjoint} dans chaque réaction et dans chaque parole."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons les moments où nous avons marché selon la chair, impatience, colère, dureté. Remplis-nous de ton Esprit. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir marché selon la chair : colère, jalousie, paroles dures (Galates 5.16).",
+      "Pardonne-nous d'avoir attristé ton Esprit par notre manière de nous parler (Éphésiens 4.30).",
+      "Pardonne-nous d'avoir demandé à l'autre un fruit que nous ne portons pas nous-mêmes."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Saint-Esprit, nous t'adorons : tu habites en nous.",
+      "Esprit d'amour, de joie et de paix, nous t'adorons (Galates 5.22).",
+      "Père, nous t'adorons : tu ne nous as pas laissés seuls."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci pour ton Esprit qui habite en nous.",
+      "Merci pour chaque fruit que nous voyons déjà chez l'autre. Disons-le-lui maintenant.",
+      "Merci, Saint-Esprit, de nous avertir avant une mauvaise parole.",
+      "Merci pour la patience et la bonté que tu fais pousser en nous (Galates 5.22)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« … car tous ceux qui sont conduits par l’Esprit de Dieu sont fils de Dieu. » (Romains 8:14)",
+     "points": [
+      "Fais grandir ton fruit dans notre foyer : l'amour, la joie, la paix, la patience, la douceur.",
+      "Conduis {nom} et {conjoint} dans chaque réaction et dans chaque parole.",
+      "Donne-nous la maîtrise de soi : dans la bouche, dans la colère, dans le désir et dans l'argent (Galates 5.22).",
+      "Fais de notre lit et de notre table des lieux de douceur et de joie."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu’aux extrémités de la terre. » (Actes 1:8)",
-     "puces": [
+     "points": [
       "Remplis {enfants} de ton Esprit.",
       "Que l'un de nos proches se laisse conduire par toi.",
-      "Donne-nous la puissance de l'Esprit pour témoigner."
+      "Donne-nous la puissance de l'Esprit pour témoigner.",
+      "Que ton Esprit touche ceux de nos familles qui sont esclaves de leurs désirs. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Alors il reprit et me dit : C’est ici la parole que l’Éternel adresse à Zorobabel : Ce n’est ni par la puissance ni par la force, mais c’est par mon esprit, dit l’Éternel des armées. » (Zacharie 4:6)",
-     "puces": [
+     "points": [
+      "Nous marchons par l'Esprit : désirs de la chair, vous ne régnerez pas sur nous, au nom de Jésus-Christ (Galates 5.16) !",
+      "Par le feu du Saint-Esprit, que toute mauvaise racine plantée dans notre foyer soit brûlée, au nom de Jésus-Christ !",
+      "Par le sang de Jésus, nous brisons toute chaîne d'impureté, d'adultère et de pornographie !",
+      "Au nom de Jésus-Christ, nous renversons tout esprit de séduction envoyé pour briser notre mariage !",
+      "Par le tonnerre de Dieu, que tout esprit de colère et de dispute quitte notre maison maintenant !",
+      "Nous brisons toute forme de haine, de rivalité et de division entre nous, au nom de Jésus-Christ (Galates 5.20) !",
       "Par l'Esprit de Dieu, nous refusons la colère, l'impatience et la division dans notre foyer.",
       "Que tout ce qui résiste à la conduite de l'Esprit dans notre vie soit brisé.",
       "Que toute œuvre dirigée contre notre foyer soit mise en lumière et détruite, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Saint-Esprit, conduis chacun de nos pas ce jour, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -901,41 +1417,92 @@
    "type": "normal",
    "titre": "Tentation et victoire",
    "ref": "1 Corinthiens 10:13",
-   "ouverture": "Seigneur, nous confessons les fois où nous avons cédé à la tentation au lieu de saisir ta porte de sortie. Pardonne-nous et donne-nous la force de vaincre. Couvre-nous du sang de Jésus.",
    "citation": "Aucune tentation ne vous est survenue qui n’ait été humaine, et Dieu, qui est fidèle, ne permettra pas que vous soyez tentés au-delà de vos forces ; mais avec la tentation il préparera aussi le moyen d’en sortir, afin que vous puissiez la supporter.",
-   "partage": "La tentation n'est pas un péché. Jésus lui-même a été tenté. Ce qui compte, c'est ce qu'on en fait. Ce verset apporte trois consolations. D'abord, ta tentation n'est pas unique — d'autres l'ont traversée. Ensuite, Dieu la limite à tes forces. Enfin, il prépare toujours une porte de sortie. Les tentations viendront : le découragement, le retour aux anciennes habitudes, le doute. Mais il y a toujours une sortie.",
+   "partage": "La tentation n'est pas un péché. Jésus lui-même a été tenté. Ce qui compte, c'est ce qu'on en fait. Ce verset apporte trois consolations. D'abord, ta tentation n'est pas unique, d'autres l'ont traversée. Ensuite, Dieu la limite à tes forces. Enfin, il prépare toujours une porte de sortie. Les tentations viendront : le découragement, le retour aux anciennes habitudes, le doute. Mais il y a toujours une sortie.",
    "contemple": "Dieu limite chaque tentation et prépare toujours une issue.",
    "question": "Qu'est-ce qui pourrait nous éloigner l'un de l'autre ? Que décidons-nous pour nous protéger ?",
    "lecture": "Jean 16",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Heureux l’homme qui supporte patiemment la tentation ; car, après avoir été éprouvé, il recevra la couronne de vie, que le Seigneur a promise à ceux qui l’aiment. » (Jacques 1:12)",
-     "puces": [
-      "Merci, Seigneur : tu limites chaque tentation et tu prépares une issue.",
-      "Garde les yeux, les pensées et le téléphone de {nom} et de {conjoint}.",
-      "Rends-nous honnêtes l'un avec l'autre avant la chute, et non après."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons les fois où nous avons cédé à la tentation au lieu de saisir ta porte de sortie. Pardonne-nous et donne-nous la force de vaincre. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir joué avec la tentation au lieu de prendre l'issue que tu avais préparée (1 Corinthiens 10.13).",
+      "Pardonne-nous ce que nous avons regardé, écrit ou effacé en secret.",
+      "Pardonne-nous d'avoir condamné l'autre pour une faiblesse, au lieu de prier avec lui."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu fidèle, nous t'adorons : tu ne permets pas que nous soyons tentés au-delà de nos forces (1 Corinthiens 10.13).",
+      "Seigneur Jésus, nous t'adorons : tu as été tenté comme nous, sans commettre de péché (Hébreux 4.15).",
+      "Père, nous t'adorons : tu vois la sortie avant même que nous voyions le piège."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur : tu limites chaque tentation et tu prépares une issue.",
+      "Merci pour les pièges que tu as brisés sans que nous le sachions.",
+      "Merci, car nous pouvons venir au trône de la grâce, même après une chute (Hébreux 4.16).",
+      "Merci pour chaque « non » que tu nous as donné la force de dire."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Heureux l’homme qui supporte patiemment la tentation ; car, après avoir été éprouvé, il recevra la couronne de vie, que le Seigneur a promise à ceux qui l’aiment. » (Jacques 1:12)",
+     "points": [
+      "Garde les yeux, les pensées et le téléphone de {nom} et de {conjoint}.",
+      "Rends-nous honnêtes l'un avec l'autre avant la chute, et non après.",
+      "Montre-nous l'issue que tu as préparée, et donne-nous le courage de la prendre (1 Corinthiens 10.13).",
+      "Rends chacun de nous assez proche de l'autre pour qu'il ne cherche pas ailleurs."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« … car, ayant été tenté lui-même dans ce qu’il a souffert, il peut secourir ceux qui sont tentés. » (Hébreux 2:18)",
-     "puces": [
+     "points": [
       "Protège {enfants} des pièges de {son|leur} âge et des mauvaises influences.",
       "Secours un proche qui lutte contre une dépendance.",
-      "Sers-toi de nous pour soutenir quelqu'un dans son combat."
+      "Sers-toi de nous pour soutenir quelqu'un dans son combat.",
+      "Délivre ceux de nos familles qui sont pris dans un piège. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Jésus répondit : Il est écrit : L’homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu. » (Matthieu 4:4)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous brisons tout filet que l'ennemi a tendu sous les pas de {nom} et de {conjoint} !",
+      "Par le sang de Jésus, nous fermons la porte à toute relation cachée, à tout message secret et à tout mensonge !",
+      "Par le tonnerre de Dieu, nous renversons tout esprit d'adultère et de séduction assigné contre notre foyer, au nom de Jésus-Christ !",
+      "Il est écrit : « Soumettez-vous donc à Dieu ; résistez au diable, et il fuira loin de vous. » Nous te résistons, fuis (Jacques 4.7) !",
+      "Par le feu du Saint-Esprit, que toute chaîne d'alcool, de jeu, de drogue ou d'images impures soit consumée !",
+      "Nous brisons toute forme de double vie, au nom de Jésus-Christ !",
       "Comme Jésus, nous répondons à la tentation : « Il est écrit. »",
       "Nous fermons toute porte à l'infidélité, au mensonge et aux secrets, au nom de Jésus.",
       "Que tout piège tendu à notre couple soit découvert et brisé, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, ne nous laisse pas entrer dans la tentation, et délivre-nous du malin, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -945,41 +1512,92 @@
    "type": "normal",
    "titre": "Le combat spirituel et les armes de Dieu",
    "ref": "Éphésiens 6:11-13",
-   "ouverture": "Seigneur, nous nous humilions avant d'entrer dans ce combat. Nous confessons tout péché. Nous nous revêtons de ton armure et nous nous couvrons du sang de l'Agneau.",
    "citation": "Revêtez-vous de toutes les armes de Dieu, afin de pouvoir tenir ferme contre les ruses du diable. Car nous n’avons pas à lutter contre la chair et le sang, mais contre les dominations, contre les autorités, contre les princes de ce monde de ténèbres, contre les esprits méchants dans les lieux célestes. C’est pourquoi, prenez toutes les armes de Dieu, afin de pouvoir résister dans le mauvais jour, et tenir ferme après avoir tout surmonté.",
    "partage": "Tout chrétien est un soldat, qu'il le veuille ou non. Ce passage révèle trois vérités. L'adversaire est réel mais invisible : ce ne sont pas les personnes, mais des puissances spirituelles. Votre ennemi n'est donc jamais votre conjoint, ni votre belle-famille. Dieu a prévu une armure complète. Et le but est de « tenir ferme » : garder le terrain que Christ a conquis. Apprenez à porter cette armure chaque jour, côte à côte.",
    "contemple": "Revêtu de l'armure de Dieu, je tiens ferme.",
    "question": "Contre quoi devons-nous combattre ensemble en ce moment ?",
    "lecture": "Jean 17",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Car les armes avec lesquelles nous combattons ne sont pas charnelles ; mais elles sont puissantes, par la vertu de Dieu, pour renverser des forteresses. » (2 Corinthiens 10:4)",
-     "puces": [
-      "Merci, Seigneur, pour l'armure que tu nous donnes.",
-      "Protège {nom}, {conjoint} et notre maison.",
-      "Apprends-nous à combattre côte à côte, et jamais l'un contre l'autre."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous nous humilions avant d'entrer dans ce combat. Nous confessons tout péché. Nous nous revêtons de ton armure et nous nous couvrons du sang de l'Agneau.",
+      "Père, pardonne-nous d'avoir combattu l'un contre l'autre, alors que l'ennemi n'est pas de chair et de sang (Éphésiens 6.12).",
+      "Pardonne-nous d'avoir accusé des personnes de la famille au lieu de prier pour elles.",
+      "Pardonne-nous d'être sortis sans nos armes : sans prière, sans foi, sans ta Parole."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu puissant dans les combats, nous t'adorons (Psaume 24.8).",
+      "Seigneur Jésus, nous t'adorons : tu as dépouillé les dominations et triomphé d'elles par la croix (Colossiens 2.15).",
+      "Notre rocher et notre forteresse, nous t'adorons (Psaume 18.3)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour l'armure que tu nous donnes.",
+      "Merci de ne pas nous envoyer au combat les mains vides (Éphésiens 6.11).",
+      "Merci pour les attaques que tu as arrêtées avant qu'elles n'entrent chez nous.",
+      "Merci, car après avoir tout surmonté, nous tiendrons ferme (Éphésiens 6.13)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Car les armes avec lesquelles nous combattons ne sont pas charnelles ; mais elles sont puissantes, par la vertu de Dieu, pour renverser des forteresses. » (2 Corinthiens 10:4)",
+     "points": [
+      "Protège {nom}, {conjoint} et notre maison.",
+      "Apprends-nous à combattre côte à côte, et jamais l'un contre l'autre.",
+      "Mets entre nous la ceinture de la vérité : plus de cachettes, plus de demi-vérités (Éphésiens 6.14).",
+      "Donne à chacun de nous le bouclier de la foi pour couvrir l'autre les jours où il est faible (Éphésiens 6.16)."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Car il ordonnera à ses anges De te garder dans toutes tes voies. » (Psaume 91:11)",
-     "puces": [
+     "points": [
       "Couvre {enfants} de ton armure et de ta protection contre tout mal.",
       "Que ceux qui sont opprimés autour de nous découvrent la liberté en Christ.",
-      "Équipe-nous pour aider un autre couple à tenir ferme."
+      "Équipe-nous pour aider un autre couple à tenir ferme.",
+      "Bénis ceux qui nous veulent du mal, et libère-les de l'ennemi qui les utilise. Citons leurs noms devant toi seul."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Car nous n’avons pas à lutter contre la chair et le sang, mais contre les dominations, contre les autorités, contre les princes de ce monde de ténèbres, contre les esprits méchants dans les lieux célestes. » (Éphésiens 6:12)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous tenons ferme contre toutes les ruses du diable dans notre mariage (Éphésiens 6.11) !",
+      "Par le tonnerre de Dieu, nous renversons les dominations, les autorités et les princes des ténèbres dressés contre notre foyer (Éphésiens 6.12) !",
+      "Par le sang de Jésus, nous brisons tout décret, tout complot et tout rendez-vous de l'ennemi contre notre famille !",
+      "Par le bouclier de la foi, nous éteignons toute flèche enflammée tirée contre notre mariage, au nom de Jésus-Christ (Éphésiens 6.16) !",
+      "Par le feu du Saint-Esprit, que tout esprit destructeur de foyer soit chassé loin de notre maison, au nom de Jésus-Christ !",
+      "Nous brisons toute forme de sorcellerie, d'envoûtement et de liens invisibles dressée contre nous, au nom de Jésus-Christ !",
       "Au nom de Jésus, nous revêtons toute notre famille de l'armure de Dieu.",
       "Que toute puissance dressée contre notre foyer soit renversée.",
       "Que chaque brèche soit fermée par le sang de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Seigneur, nous sommes debout, revêtus de tes armes, côte à côte, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -989,41 +1607,92 @@
    "type": "normal",
    "titre": "Pardonné pour être libre",
    "ref": "Colossiens 3:13",
-   "ouverture": "Seigneur, nous confessons toute rancune et toute amertume. Nous choisissons de pardonner comme Christ nous a pardonnés. Couvre-nous du sang de Jésus.",
    "citation": "Supportez-vous les uns les autres, et, si l’un a sujet de se plaindre de l’autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi.",
    "partage": "Le pardon reçu et le pardon donné sont les deux faces d'une même liberté. Refuser de pardonner, c'est comme boire du poison en espérant que l'autre meure. Dans un couple, le pardon quotidien est vital. Sans lui, les rancœurs s'accumulent et étouffent l'amour. L'amertume est aussi une porte ouverte à l'ennemi. Un cœur qui pardonne est un cœur libre, sur lequel l'ennemi n'a aucune prise.",
    "contemple": "Pardonné par Christ, je pardonne à mon tour. Je reste libre.",
    "question": "Y a-t-il une chose que je ne t'ai pas encore demandé de me pardonner ?",
    "lecture": "Jean 18",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ. » (Éphésiens 4:32)",
-     "puces": [
-      "Merci, Seigneur, pour le pardon complet que tu nous as donné.",
-      "Apprends à {nom} et à {conjoint} à demander pardon les premiers.",
-      "Que le soleil ne se couche pas sur notre colère."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute rancune et toute amertume. Nous choisissons de pardonner comme Christ nous a pardonnés. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir gardé la liste des fautes de l'autre (Colossiens 3.13).",
+      "Nous nous demandons pardon maintenant, à voix haute, pour une chose précise.",
+      "Pardonne-nous d'avoir puni l'autre par le silence, par l'argent ou par le refus."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu qui pardonnes, nous t'adorons : tu jettes nos péchés au fond de la mer (Michée 7.19).",
+      "Seigneur Jésus, nous t'adorons : sur la croix, tu as prié pour ceux qui te tuaient (Luc 23.34).",
+      "Père, nous t'adorons : autant l'orient est éloigné de l'occident, autant tu éloignes de nous nos fautes (Psaume 103.12)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour le pardon complet que tu nous as donné.",
+      "Merci de nous avoir pardonné plus que nous n'aurons jamais à pardonner.",
+      "Merci pour les jours où l'autre m'a pardonné. Disons-le-lui.",
+      "Merci pour les réconciliations que tu as déjà données dans nos familles."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ. » (Éphésiens 4:32)",
+     "points": [
+      "Apprends à {nom} et à {conjoint} à demander pardon les premiers.",
+      "Que le soleil ne se couche pas sur notre colère.",
+      "Donne-nous de pardonner comme Christ nous a pardonné (Colossiens 3.13).",
+      "Guéris la confiance là où elle a été blessée. Donne-nous du temps et de la vérité."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Car Dieu était en Christ, réconciliant le monde avec lui-même, en n’imputant point aux hommes leurs offenses, et il a mis en nous la parole de la réconciliation. » (2 Corinthiens 5:19)",
-     "puces": [
+     "points": [
       "Apprends à {enfants} à pardonner. Qu'aucune amertume ne prenne racine dans {son|leur} cœur.",
       "Réconcilie les relations brisées dans nos deux familles.",
-      "Fais de notre maison un lieu où les gens se réconcilient."
+      "Fais de notre maison un lieu où les gens se réconcilient.",
+      "Ramène la paix entre les membres de nos familles qui ne se parlent plus. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« … et ne donnez pas accès au diable. » (Éphésiens 4:27)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous brisons toute chaîne de rancune entre nous, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous arrachons toute racine d'amertume plantée dans notre foyer (Hébreux 12.15) !",
+      "Par le tonnerre de Dieu, nous renversons tout esprit de divorce et de séparation envoyé contre nous !",
+      "Diable, nous ne te donnons aucun accès : sors de nos disputes, au nom de Jésus-Christ (Éphésiens 4.27) !",
+      "Par le sang de Jésus, nous annulons toute parole dure que nous avons nous-mêmes prononcée sur notre mariage !",
+      "Nous brisons toute forme de vengeance, au nom de Jésus-Christ !",
       "Par le pardon, nous fermons toute porte que la rancune a ouverte, au nom de Jésus.",
       "Nous chassons l'amertume et la division de notre foyer.",
       "Nous annulons toute parole de malédiction prononcée contre nous, et nous bénissons ceux qui l'ont dite, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, nous sommes pardonnés et nous pardonnons, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1033,41 +1702,92 @@
    "type": "normal",
    "titre": "Appelé à être saint",
    "ref": "1 Pierre 1:15-16",
-   "ouverture": "Seigneur, nous confessons toute zone de compromis dans notre vie. Purifie-nous et sanctifie-nous. Couvre-nous du sang de Jésus.",
    "citation": "Mais, puisque celui qui vous a appelés est saint, vous aussi soyez saints dans toute votre conduite, selon qu’il est écrit : Vous serez saints, car je suis saint.",
    "partage": "« Saint » veut dire « mis à part pour Dieu ». Ce n'est pas réservé à une élite. C'est pour tous ceux qui appartiennent à Christ. La sainteté touche toute la conduite : les paroles, les regards, l'argent, l'intimité du couple, les loisirs. Viser la sainteté, ce n'est pas devenir rigide. C'est laisser Dieu purifier chaque domaine pour notre bien et notre joie. Un vase pur est un vase que Dieu peut remplir et utiliser.",
    "contemple": "Appelé par un Dieu saint, je suis mis à part pour lui.",
    "question": "Qu'est-ce que Dieu nous demande d'enlever de notre maison ?",
    "lecture": "Jean 19",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Recherchez la paix avec tous, et la sanctification, sans laquelle personne ne verra le Seigneur. » (Hébreux 12:14)",
-     "puces": [
-      "Merci, Dieu saint, de nous avoir mis à part pour toi.",
-      "Garde pure l'intimité de {nom} et de {conjoint}.",
-      "Purifie nos paroles, nos regards, notre argent et nos loisirs."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute zone de compromis dans notre vie. Purifie-nous et sanctifie-nous. Couvre-nous du sang de Jésus.",
+      "Dieu saint, pardonne-nous ce que nous avons appelé « petit » et que tu appelles péché.",
+      "Pardonne-nous les conversations, les films et les moqueries qui ont souillé notre maison.",
+      "Purifie notre lit, notre bouche, notre bourse et nos pensées par le sang de Jésus (1 Jean 1.7)."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Saint, saint, saint est l'Éternel des armées ! Nous t'adorons (Ésaïe 6.3).",
+      "Dieu qui nous as appelés, tu es saint, et nous t'adorons (1 Pierre 1.15).",
+      "Seigneur Jésus, agneau sans défaut et sans tache, nous t'adorons (1 Pierre 1.19)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Dieu saint, de nous avoir mis à part pour toi.",
+      "Merci de nous avoir mis à part pour toi (1 Pierre 1.15).",
+      "Merci : ce que tu demandes, tu nous donnes la force de le vivre.",
+      "Merci de nous avoir rachetés par le sang précieux de Christ (1 Pierre 1.18-19)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Recherchez la paix avec tous, et la sanctification, sans laquelle personne ne verra le Seigneur. » (Hébreux 12:14)",
+     "points": [
+      "Garde pure l'intimité de {nom} et de {conjoint}.",
+      "Purifie nos paroles, nos regards, notre argent et nos loisirs.",
+      "Rends-nous saints dans toute notre conduite : au travail, au marché, au téléphone, à la maison (1 Pierre 1.15).",
+      "Que notre fidélité soit la même quand l'autre ne nous voit pas."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Que votre lumière luise ainsi devant les hommes, afin qu’ils voient vos bonnes œuvres, et qu’ils glorifient votre Père qui est dans les cieux. » (Matthieu 5:16)",
-     "puces": [
+     "points": [
       "Garde {enfants} dans la pureté, dans {ses|leurs} amitiés comme sur les écrans.",
       "Que notre conduite attire quelqu'un vers Christ.",
-      "Que notre lumière brille dans notre quartier."
+      "Que notre lumière brille dans notre quartier.",
+      "Purifie la maison de nos proches, et donne-leur la crainte de Dieu. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Que le Dieu de paix vous sanctifie lui-même tout entiers, et que tout votre être, l’esprit, l’âme et le corps, soit conservé irrépréhensible, lors de l’avènement de notre Seigneur Jésus-Christ ! » (1 Thessaloniciens 5:23)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous purifions notre maison de toute souillure, pièce après pièce, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous chassons de notre lit tout esprit d'impureté et tout esprit qui se dit mari ou femme !",
+      "Par le feu du Saint-Esprit, que toute image impure gardée dans nos pensées soit consumée !",
+      "Par le tonnerre de Dieu, nous renversons tout autel que la famille ou la maison a dressé à un autre dieu, au nom de Jésus-Christ !",
+      "Il est écrit : « Vous serez saints, car je suis saint. » Péché, tu ne règnes plus ici, au nom de Jésus-Christ (1 Pierre 1.16) !",
+      "Nous brisons toute forme de mélange entre la foi en Jésus et les pratiques occultes, au nom de Jésus-Christ !",
       "Nous consacrons toute notre famille à Dieu : esprit, âme et corps.",
       "Que tout esprit d'impureté quitte notre maison, au nom de Jésus.",
       "Nous renonçons à tout objet, à toute pratique et à tout lien qui ne plaît pas à Dieu, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Dieu saint, notre maison t'appartient, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1078,69 +1798,82 @@
    "titre": "Nuit de prière en couple : l'appel et l'avenir",
    "intro": "« Car je connais les projets que j’ai formés sur vous, dit l’Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l’espérance. » (Jérémie 29:11) Cette nuit regarde vers l'avant. Vous demandez à Dieu de montrer ce qu'il veut faire de votre couple, et vous lui remettez vos projets, votre travail et ce qui semble bloqué.",
    "comment": "Avant de commencer, écrivez ensemble trois choses : un projet, un besoin, une décision à prendre. Vous les présenterez à Dieu dans la nuit. Le Psaume 29 sera lu à voix haute avant le combat.",
-   "lecture": "Jean 20 (un chapitre), à lire avant ou après la nuit.",
-   "creneaux": [
+   "lecture": "Jean 20",
+   "phases": [
     {
-     "heure": "22h00–22h05",
+     "id": "ouverture",
      "titre": "Prière d'ouverture",
-     "refs": "Éphésiens 1.17-18",
-     "puces": [
+     "minutes": 5,
+     "refs": "Éphésiens 1:17-18",
+     "points": [
       "Invoquer le Saint-Esprit. Lire le Psaume 91 comme couverture.",
       "Demander que Dieu illumine les yeux du cœur pour connaître son appel."
      ]
     },
     {
-     "heure": "22h05–22h20",
+     "id": "ouverture",
      "titre": "Repentance",
-     "refs": "1 Jean 1.9 · Psaume 51",
-     "puces": [
+     "minutes": 15,
+     "refs": "1 Jean 1:9 · Psaume 51",
+     "points": [
       "Confesser tout péché. Se couvrir du sang de l'Agneau.",
       "Renoncer à tout découragement ou amertume liés aux portes fermées."
      ]
     },
     {
-     "heure": "22h20–22h40",
+     "id": "louange",
      "titre": "Louange au Dieu qui a un plan",
-     "refs": "Psaume 138.8",
-     "puces": [
+     "minutes": 20,
+     "refs": "Psaume 138:8",
+     "points": [
       "Chanter des cantiques célébrant la fidélité et les desseins de Dieu.",
       "Célébrer d'avance ce que Dieu va accomplir, même ce qui semble bloqué."
      ]
     },
     {
-     "heure": "22h40–23h00",
+     "id": "merci",
      "titre": "Action de grâce malgré l'attente",
-     "refs": "Joël 2.25-26",
-     "puces": [
+     "minutes": 20,
+     "refs": "Joël 2:25-26",
+     "points": [
       "Rendre grâce pour ce que Dieu a déjà donné, même au milieu des soucis.",
       "Remercier pour ce qui tient debout dans votre foyer.",
       "Remercier d'avance pour la réponse de Dieu, quelle qu'elle soit."
      ]
     },
     {
-     "heure": "23h00–23h30",
+     "id": "foyer",
      "titre": "Prière pour la famille et les projets",
+     "minutes": 30,
      "refs": "3 Jean 2 · Psaume 128",
-     "puces": [
+     "points": [
       "Prier pour {enfants} : scolarité, santé, avenir.",
       "Prier pour les finances du foyer : provision, emploi, projets.",
       "Prier l'un pour l'autre : la force, la paix, la joie, la protection."
      ]
     },
     {
-     "heure": "23h30–00h00",
+     "id": "foyer",
      "titre": "Sujets personnels",
+     "minutes": 30,
      "refs": "",
-     "puces": [
+     "points": [
       "Parlez à Dieu de tout ce qui est sur votre cœur ce soir.",
       "Chacun à son tour."
      ]
     },
     {
-     "heure": "00h00–01h00",
+     "id": "combat",
      "titre": "Combat : les portes et les projets",
+     "minutes": 60,
      "refs": "Psaume 29 · Psaume 31:16 · Apocalypse 3:7",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, toi qui ouvres et personne ne fermera, ouvre devant nous la porte que tu as choisie (Apocalypse 3.7) !",
+      "Par le tonnerre de Dieu, nous renversons toute montagne placée devant notre avenir !",
+      "Par le sang de Jésus, nous annulons tout décret de retard, d'échec et de honte prononcé sur notre foyer !",
+      "Par le feu du Saint-Esprit, que tout nuage de confusion soit chassé, et que nous voyions clairement ta volonté !",
+      "Au nom de Jésus-Christ, nous brisons toute limite que l'ennemi a posée à notre travail et à nos projets !",
+      "Que toute accusation portée contre nous soit effacée par le sang de Jésus-Christ !",
       "Lire le Psaume 29 à voix haute avant de commencer. Que la voix de Dieu tonne !",
       "Refuser le découragement et la peur d'avancer, au nom de Jésus.",
       "Demander à Dieu d'ouvrir la porte qu'il veut ouvrir, et de fermer celle qui vous ferait du mal.",
@@ -1153,39 +1886,43 @@
      ]
     },
     {
-     "heure": "01h00–01h30",
+     "id": "proches",
      "titre": "Intercession pour la moisson",
-     "refs": "Matthieu 9.37-38 · Actes 1.8",
-     "puces": [
+     "minutes": 30,
+     "refs": "Matthieu 9:37-38 · Actes 1:8",
+     "points": [
       "Prier pour les âmes autour de vous et là où vous travaillez.",
       "Demander la puissance de l'Esprit pour témoigner.",
       "Intercéder pour l'Église locale."
      ]
     },
     {
-     "heure": "01h30–02h00",
+     "id": "cloture",
      "titre": "Écoute et silence",
-     "refs": "Habacuc 2.1-3",
-     "puces": [
+     "minutes": 30,
+     "refs": "Habacuc 2:1-3",
+     "points": [
       "Silence. Écouter ce que Dieu met dans vos cœurs pour l'avenir.",
       "Notez ce qui vous a touchés, et vérifiez-le ensemble avec la Bible avant de décider."
      ]
     },
     {
-     "heure": "02h00–02h30",
+     "id": "cloture",
      "titre": "Consécration au service",
-     "refs": "Ésaïe 6.8 · Romains 12.1",
-     "puces": [
+     "minutes": 30,
+     "refs": "Ésaïe 6:8 · Romains 12:1",
+     "points": [
       "Répondre : me voici, Seigneur, envoie-moi.",
-      "Offrir toute la famille — couple, enfants, projets — au service de Dieu.",
+      "Offrir toute la famille, couple, enfants, projets, au service de Dieu.",
       "Prononcer la bénédiction l'un sur l'autre et sur chaque enfant."
      ]
     },
     {
-     "heure": "02h30–03h00",
+     "id": "cloture",
      "titre": "Clôture",
-     "refs": "Psaume 121 · Philippiens 1.6",
-     "puces": [
+     "minutes": 30,
+     "refs": "Psaume 121 · Philippiens 1:6",
+     "points": [
       "Lire le Psaume 121.",
       "Déclarer : celui qui a commencé en nous cette bonne œuvre la rendra parfaite.",
       "Bénédiction mutuelle. Reposez-vous."
@@ -1197,82 +1934,42 @@
    "n": 21,
    "type": "louange",
    "titre": "Louer Dieu pour sa fidélité et sa délivrance",
-   "blocs": [
+   "intro": "Ce soir, nous célébrons la fidélité de Dieu et tout ce qu'il a fait pour notre famille.",
+   "lecture": "Jean 21",
+   "phases": [
     {
-     "t": "p",
-     "x": "Ce soir, nous célébrons la fidélité de Dieu et tout ce qu'il a fait pour notre famille."
+     "id": "ouverture",
+     "titre": "Prière d'ouverture",
+     "points": [
+      "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     ]
     },
     {
-     "t": "h",
-     "x": "Prière d'ouverture"
+     "id": "louange",
+     "titre": "Passages qui invitent à la louange",
+     "points": [
+      "« Je t’exalte, ô Éternel, car tu m’as relevé, Tu n’as pas voulu que mes ennemis se réjouissent à mon sujet. Et tu as changé mes lamentations en allégresse, Tu as délié mon sac, et tu m’as ceint de joie, Afin que mon cœur te chante et ne soit pas muet. Éternel, mon Dieu ! Je te louerai toujours. » (Psaume 30.2,12-13)",
+      "« Les bontés de l’Éternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme ; Elles se renouvellent chaque matin. Oh ! Que ta fidélité est grande ! » (Lamentations 3.22-23)",
+      "« J’avais mis en l’Éternel mon espérance ; Et il s’est incliné vers moi, il a écouté mes cris. Il m’a retiré de la fosse de destruction, Du fond de la boue ; Et il a dressé mes pieds sur le roc, Il a affermi mes pas. Il a mis dans ma bouche un cantique nouveau, Une louange à notre Dieu ; Beaucoup l’ont vu, et ont eu de la crainte, Et ils se sont confiés en l’Éternel. » (Psaume 40.2-4)",
+      "« Louez l’Éternel, car il est bon, Car sa miséricorde dure à toujours ! » (Psaume 118.1)"
+     ]
     },
     {
-     "t": "p",
-     "x": "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     "id": "merci",
+     "titre": "Chants et cantiques",
+     "points": [
+      "Chantez : « Grande est ta fidélité »",
+      "Chantez : « Tu as changé mes lamentations en danse »",
+      "Chantez : « Il est bon, l'Éternel »",
+      "Un cantique que vous aimez tous les deux"
+     ]
     },
     {
-     "t": "h",
-     "x": "Passages qui invitent à la louange (à lire à voix haute)"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 30:2,12-13"
-    },
-    {
-     "t": "cit",
-     "x": "« Je t’exalte, ô Éternel, car tu m’as relevé, Tu n’as pas voulu que mes ennemis se réjouissent à mon sujet. Et tu as changé mes lamentations en allégresse, Tu as délié mon sac, et tu m’as ceint de joie, Afin que mon cœur te chante et ne soit pas muet. Éternel, mon Dieu ! Je te louerai toujours. »"
-    },
-    {
-     "t": "h",
-     "x": "Lamentations 3:22-23"
-    },
-    {
-     "t": "cit",
-     "x": "« Les bontés de l’Éternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme ; Elles se renouvellent chaque matin. Oh ! Que ta fidélité est grande ! »"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 40:2-4"
-    },
-    {
-     "t": "cit",
-     "x": "« J’avais mis en l’Éternel mon espérance ; Et il s’est incliné vers moi, il a écouté mes cris. Il m’a retiré de la fosse de destruction, Du fond de la boue ; Et il a dressé mes pieds sur le roc, Il a affermi mes pas. Il a mis dans ma bouche un cantique nouveau, Une louange à notre Dieu ; Beaucoup l’ont vu, et ont eu de la crainte, Et ils se sont confiés en l’Éternel. »"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 118:1"
-    },
-    {
-     "t": "cit",
-     "x": "« Louez l’Éternel, car il est bon, Car sa miséricorde dure à toujours ! »"
-    },
-    {
-     "t": "h",
-     "x": "Chants et cantiques : louer sans hâte"
-    },
-    {
-     "t": "li",
-     "x": "« Grande est ta fidélité »"
-    },
-    {
-     "t": "li",
-     "x": "« Tu as changé mes lamentations en danse »"
-    },
-    {
-     "t": "li",
-     "x": "« Il est bon, l'Éternel »"
-    },
-    {
-     "t": "li",
-     "x": "Un cantique que vous aimez tous les deux"
-    },
-    {
-     "t": "h",
-     "x": "Prière de clôture"
-    },
-    {
-     "t": "p",
-     "x": "Rendre grâce, bénir la maison. Objectif pour demain — lecture : Jean 21 (un chapitre) et un temps de prière personnelle."
+     "id": "cloture",
+     "titre": "Prière de clôture",
+     "points": [
+      "Rendre grâce, bénir la maison."
+     ]
     }
    ]
   },
@@ -1281,41 +1978,92 @@
    "type": "normal",
    "titre": "Appelé pour servir",
    "ref": "1 Pierre 4:10",
-   "ouverture": "Seigneur, nous confessons toute passivité. Nous nous offrons à toi comme instruments. Couvre-nous du sang de Jésus.",
    "citation": "Comme de bons dispensateurs des diverses grâces de Dieu, que chacun de vous mette au service des autres le don qu’il a reçu.",
    "partage": "Dieu ne sauve jamais quelqu'un seulement pour lui-même. Il le sauve pour en faire un instrument. Ce verset dit deux choses simples : chacun a reçu un don, et ce don est fait pour servir les autres. Dans un couple, les dons sont souvent différents : l'un accueille, l'autre enseigne ; l'un donne, l'autre organise. Ce n'est pas un problème, c'est une équipe. Souvent, l'épreuve traversée devient elle-même le lieu du service : elle vous permet de comprendre et d'encourager d'autres foyers.",
    "contemple": "J'ai reçu un don. Je le mets au service des autres.",
    "question": "Quel don vois-tu en moi ?",
    "lecture": "1 Jean 1",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d’avance, afin que nous les pratiquions. » (Éphésiens 2:10)",
-     "puces": [
-      "Merci, Seigneur, pour le don que tu as mis en {nom} et pour celui que tu as mis en {conjoint}.",
-      "Montre-nous comment servir ensemble, sans jalousie et sans nous épuiser.",
-      "Confirme l'appel que tu as sur notre couple."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute passivité. Nous nous offrons à toi comme instruments. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir enterré le don que tu nous as confié (1 Pierre 4.10).",
+      "Pardonne-nous d'avoir servi pour être vus, ou d'avoir servi dehors en négligeant la maison.",
+      "Pardonne-nous d'avoir jalousé le don de l'autre."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu de toute grâce, nous t'adorons : tes dons sont nombreux et variés (1 Pierre 4.10).",
+      "Seigneur Jésus, nous t'adorons : tu es venu pour servir et pour donner ta vie (Marc 10.45).",
+      "Saint-Esprit, nous t'adorons : tu donnes à chacun comme tu veux (1 Corinthiens 12.11)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour le don que tu as mis en {nom} et pour celui que tu as mis en {conjoint}.",
+      "Merci pour ce que l'autre fait chaque jour et que personne ne remarque. Nommons-le.",
+      "Merci de faire confiance à des gens comme nous.",
+      "Merci pour ceux qui nous ont servis quand nous étions dans le besoin."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d’avance, afin que nous les pratiquions. » (Éphésiens 2:10)",
+     "points": [
+      "Montre-nous comment servir ensemble, sans jalousie et sans nous épuiser.",
+      "Confirme l'appel que tu as sur notre couple.",
+      "Fais de nous de bons gestionnaires de ta grâce, avec notre temps, notre toit et notre table (1 Pierre 4.10).",
+      "Que nous servions d'abord ici, l'un l'autre, avant de servir dehors."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Alors il dit à ses disciples : La moisson est grande, mais il y a peu d’ouvriers. Priez donc le maître de la moisson d’envoyer des ouvriers dans sa moisson. » (Matthieu 9:37-38)",
-     "puces": [
+     "points": [
       "Prépare {enfants} à te servir.",
       "Envoie des ouvriers dans ta moisson, et fais de nous des ouvriers.",
-      "Montre-nous une personne à servir cette semaine."
+      "Montre-nous une personne à servir cette semaine.",
+      "Réveille les dons de Dieu chez les membres de nos familles. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« L’Esprit du Seigneur est sur moi, Parce qu’il m’a oint pour annoncer une bonne nouvelle aux pauvres ; Il m’a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés. » (Luc 4:18)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous déterrons tout don que l'ennemi a voulu enterrer en nous !",
+      "Par le sang de Jésus, nous brisons toute chaîne de honte et d'incapacité posée sur nos mains !",
+      "Par le tonnerre de Dieu, nous renversons tout obstacle dressé sur le chemin de notre appel !",
+      "Au nom de Jésus-Christ, que tout ce qui dévore nos forces, notre temps et notre joie de servir soit arrêté !",
+      "Par le feu du Saint-Esprit, ranime le don de Dieu qui est en {nom} et en {conjoint} (2 Timothée 1.6) !",
+      "Nous brisons toute forme de rivalité entre nous dans l'œuvre de Dieu, au nom de Jésus-Christ !",
       "Nous brisons la paresse, la peur et la comparaison qui nous empêchent de servir, au nom de Jésus.",
       "Que tout talent endormi dans notre famille se réveille pour la gloire de Dieu.",
       "Que toute porte que Dieu a ouverte devant nous reste ouverte, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Seigneur, voici nos mains. Sers-toi d'elles ce jour, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1325,41 +2073,92 @@
    "type": "normal",
    "titre": "Le témoignage : parler de Christ",
    "ref": "Actes 1:8",
-   "ouverture": "Seigneur, nous confessons toute peur ou toute honte qui nous a empêchés de parler de toi. Donne-nous la hardiesse de l'Esprit. Couvre-nous du sang de Jésus.",
    "citation": "Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu’aux extrémités de la terre.",
    "partage": "Un témoin raconte simplement ce qu'il a vu et vécu. Vous avez une histoire : comment Dieu vous a trouvés, comment il vous a gardés, ce qu'il a changé dans votre maison. Elle n'a pas besoin d'être extraordinaire. Votre plus grande prédication ne sera pas vos mots, mais votre vie transformée et la manière dont vous vous aimez. Racontez simplement ce que Dieu a fait. Il se charge du reste.",
    "contemple": "Je suis témoin de ce que Dieu a fait. Je le raconte simplement.",
    "question": "Si tu devais raconter une seule chose que Dieu a faite pour nous, laquelle choisirais-tu ?",
    "lecture": "1 Jean 2",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Jésus ne le lui permit pas, mais il lui dit : Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t’a fait, et comment il a eu pitié de toi. » (Marc 5:19)",
-     "puces": [
-      "Merci, Seigneur, pour tout ce que tu as fait dans notre vie. Racontons-le maintenant devant toi.",
-      "Donne à {nom} et à {conjoint} des mots simples pour témoigner.",
-      "Que notre vie à la maison ressemble à ce que nous disons dehors."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute peur ou toute honte qui nous a empêchés de parler de toi. Donne-nous la hardiesse de l'Esprit. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous notre silence. Nous parlons de tout, sauf de toi.",
+      "Pardonne-nous d'avoir détruit par notre conduite ce que nous disons par nos paroles.",
+      "Pardonne-nous d'avoir voulu témoigner sans la puissance de ton Esprit (Actes 1.8)."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Saint-Esprit, nous t'adorons : tu donnes la puissance d'être témoins (Actes 1.8).",
+      "Seigneur Jésus, témoin fidèle et véritable, nous t'adorons (Apocalypse 3.14).",
+      "Père, nous t'adorons : tu veux être connu jusqu'aux extrémités de la terre (Actes 1.8)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour tout ce que tu as fait dans notre vie. Racontons-le maintenant devant toi.",
+      "Merci pour la personne qui nous a parlé de Jésus. Citons son nom.",
+      "Merci, car tu te sers de gens simples.",
+      "Merci pour chaque combat devenu un témoignage."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Jésus ne le lui permit pas, mais il lui dit : Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t’a fait, et comment il a eu pitié de toi. » (Marc 5:19)",
+     "points": [
+      "Donne à {nom} et à {conjoint} des mots simples pour témoigner.",
+      "Que notre vie à la maison ressemble à ce que nous disons dehors.",
+      "Commence par notre « Jérusalem » : que notre maison soit le premier lieu où l'on voit Jésus (Actes 1.8).",
+      "Que notre amour l'un pour l'autre parle avant notre bouche."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Car je n’ai point honte de l’Évangile : c’est une puissance de Dieu pour le salut de quiconque croit, du Juif premièrement, puis du Grec. » (Romains 1:16)",
-     "puces": [
+     "points": [
       "Que {enfants} {n'ait|n'aient} pas honte de parler de Jésus.",
       "Nous te nommons une personne à qui nous allons raconter ce que tu as fait.",
-      "Que nos collègues et nos voisins soient touchés."
+      "Que nos collègues et nos voisins soient touchés.",
+      "Ouvre une porte pour ta Parole dans la maison de nos parents et de nos beaux-parents. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Ils l’ont vaincu à cause du sang de l’agneau et à cause de la parole de leur témoignage, et ils n’ont pas aimé leur vie jusqu’à craindre la mort. » (Apocalypse 12:11)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous brisons tout bâillon que l'ennemi a mis sur notre bouche !",
+      "Par le sang de l'Agneau et par la parole de notre témoignage, nous vainquons l'accusateur (Apocalypse 12.11) !",
+      "Par le tonnerre de Dieu, nous renversons toute forteresse d'incrédulité dressée dans nos deux familles !",
+      "Par le nom de Jésus-Christ, que tout voile sur les yeux de nos proches soit déchiré (2 Corinthiens 4.4) !",
+      "Au nom de Jésus-Christ, nous détruisons tout projet pour salir notre témoignage, notre nom ou notre mariage !",
+      "Nous brisons toute forme de peur des hommes, au nom de Jésus-Christ (Proverbes 29.25) !",
       "Nous rejetons la honte et la peur de parler, au nom de Jésus.",
       "Que toute opposition à l'Évangile dans notre entourage tombe.",
       "Que le nom de Jésus-Christ soit honoré là où nous vivons et là où nous travaillons."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Saint-Esprit, remplis-nous de puissance. Nous sommes tes témoins, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1369,41 +2168,92 @@
    "type": "normal",
    "titre": "Mon église locale",
    "ref": "Hébreux 10:24-25",
-   "ouverture": "Seigneur, nous confessons toute tendance à l'isolement. Enracine-nous dans ton corps. Couvre-nous du sang de Jésus.",
    "citation": "Veillons les uns sur les autres, pour nous exciter à la charité et aux bonnes œuvres. N’abandonnons pas notre assemblée, comme c’est la coutume de quelques-uns ; mais exhortons-nous réciproquement, et cela d’autant plus que vous voyez s’approcher le jour.",
    "partage": "Aucun chrétien n'est appelé à marcher seul. Un charbon retiré du feu s'éteint vite. En communauté, il reste chaud. L'Église locale offre ce que la prière à la maison ne peut donner seule : l'enseignement, la communion, la correction fraternelle, les dons des autres. Cette veille en couple est précieuse, mais elle ne remplace pas l'Église : elle la complète. Enracinez-vous dans une assemblée locale saine.",
    "contemple": "Je ne marche pas seul. J'ai besoin de mon église locale.",
    "question": "Quelle place pouvons-nous prendre ensemble dans notre église ?",
    "lecture": "1 Jean 3",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part. » (1 Corinthiens 12:27)",
-     "puces": [
-      "Merci, Seigneur, pour l'Église où tu nous as placés.",
-      "Enracine {nom} et {conjoint} dans une assemblée saine.",
-      "Bénis nos pasteurs et leurs familles."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute tendance à l'isolement. Enracine-nous dans ton corps. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir abandonné l'assemblée pour un rien (Hébreux 10.25).",
+      "Pardonne-nous d'avoir mal parlé des serviteurs et des frères devant les enfants.",
+      "Pardonne-nous de n'avoir pas remarqué ceux qui souffraient à côté de nous."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Père, nous t'adorons : tu as fait de nous un peuple, et non des isolés.",
+      "Seigneur Jésus, tête de l'Église, nous t'adorons (Colossiens 1.18).",
+      "Tu bâtis ton Église, et les portes du séjour des morts ne prévaudront pas contre elle (Matthieu 16.18)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour l'Église où tu nous as placés.",
+      "Merci pour les frères et les sœurs qui ont prié pour nous. Citons leurs noms.",
+      "Merci pour chaque enseignement qui a fortifié notre foyer.",
+      "Merci pour les couples plus âgés que tu mets sur notre route."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part. » (1 Corinthiens 12:27)",
+     "points": [
+      "Enracine {nom} et {conjoint} dans une assemblée saine.",
+      "Bénis nos pasteurs et leurs familles.",
+      "Donne-nous de nous encourager l'un l'autre à l'amour et aux bonnes œuvres (Hébreux 10.24).",
+      "Rends-nous fidèles ensemble : que l'un entraîne l'autre vers l'assemblée, et jamais loin d'elle."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« … louant Dieu, et trouvant grâce auprès de tout le peuple. Et le Seigneur ajoutait chaque jour à l’Église ceux qui étaient sauvés. » (Actes 2:47)",
-     "puces": [
+     "points": [
       "Que {enfants} {aime l'Église et y trouve sa place|aiment l'Église et y trouvent leur place}.",
       "Que des âmes s'ajoutent à notre église.",
-      "Montre-nous un couple isolé que nous pouvons inviter."
+      "Montre-nous un couple isolé que nous pouvons inviter.",
+      "Ramène à l'assemblée ceux de nos familles qui l'ont quittée. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Église, et que les portes du séjour des morts ne prévaudront point contre elle. » (Matthieu 16:18)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous brisons tout piège qui veut isoler notre couple pour mieux le frapper !",
+      "Par le tonnerre de Dieu, nous renversons tout esprit de division envoyé contre l'Église et contre nos foyers !",
+      "Par le sang de Jésus, nous annulons toute offense qui nous a éloignés de l'assemblée !",
+      "Par le feu du Saint-Esprit, que tout faux enseignement qui veut entrer chez nous soit démasqué et rejeté !",
+      "Au nom de Jésus-Christ, nous protégeons par la prière les couples de nos pasteurs et de nos responsables !",
+      "Nous brisons toute forme de froideur envers la maison de Dieu, au nom de Jésus-Christ !",
       "Nous rejetons l'esprit d'isolement, au nom de Jésus.",
       "Que toute division dans notre église soit arrêtée.",
       "Que rien ne nous sépare de la communion des frères et des sœurs, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Seigneur, garde-nous unis à ton peuple jusqu'au jour de ta venue, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1413,41 +2263,92 @@
    "type": "normal",
    "titre": "S'aimer les uns les autres",
    "ref": "Jean 13:34-35",
-   "ouverture": "Seigneur, nous confessons tout manque d'amour — dureté, indifférence, égoïsme. Répands ton amour dans nos cœurs. Couvre-nous du sang de Jésus.",
    "citation": "Je vous donne un commandement nouveau : Aimez-vous les uns les autres ; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l’amour les uns pour les autres.",
    "partage": "La mesure de l'amour chrétien est nouvelle : « comme je vous ai aimés ». Ce n'est plus un sentiment. C'est une décision et une action : servir, pardonner, supporter, chercher le bien de l'autre. Cet amour commence dans le foyer : un couple qui s'aime comme Christ est un puissant témoignage. Il s'étend ensuite aux frères, puis à tous. Faites de votre foyer un lieu où cet amour se pratique chaque jour. Ce sera votre première prédication.",
    "contemple": "J'aime les autres comme Christ m'a aimé. C'est le signe du disciple.",
    "question": "Quel geste simple te ferait sentir que je t'aime ?",
    "lecture": "1 Jean 4",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Or, l’espérance ne trompe point, parce que l’amour de Dieu est répandu dans nos cœurs par le Saint-Esprit qui nous a été donné. » (Romains 5:5)",
-     "puces": [
-      "Merci, Père, pour ton amour répandu dans nos cœurs.",
-      "Que {nom} et {conjoint} s'aiment comme Christ nous a aimés : par des actes, et pas seulement par des paroles.",
-      "Réveille la tendresse là où l'habitude s'est installée."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons tout manque d'amour, dureté, indifférence, égoïsme. Répands ton amour dans nos cœurs. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir aimé seulement quand l'autre était aimable (Jean 13.34).",
+      "Pardonne-nous d'avoir donné le meilleur dehors et les restes à la maison.",
+      "Pardonne-nous d'avoir dit « je t'aime » sans le montrer."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu d'amour, nous t'adorons : tu nous as aimés le premier (1 Jean 4.19).",
+      "Seigneur Jésus, nous t'adorons : tu as aimé les tiens jusqu'au bout (Jean 13.1).",
+      "Toi qui as lavé les pieds de tes disciples, nous t'adorons (Jean 13.5)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Père, pour ton amour répandu dans nos cœurs.",
+      "Merci pour une preuve d'amour reçue de l'autre cette semaine. Disons-la.",
+      "Merci pour ton commandement nouveau : il protège notre maison (Jean 13.34).",
+      "Merci pour les gens qui nous ont montré ce qu'est un amour vrai."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Or, l’espérance ne trompe point, parce que l’amour de Dieu est répandu dans nos cœurs par le Saint-Esprit qui nous a été donné. » (Romains 5:5)",
+     "points": [
+      "Que {nom} et {conjoint} s'aiment comme Christ nous a aimés : par des actes, et pas seulement par des paroles.",
+      "Réveille la tendresse là où l'habitude s'est installée.",
+      "Apprends-nous à nous laver les pieds l'un à l'autre : à servir sans compter (Jean 13.14).",
+      "Que tous voient, à notre amour, que nous sommes tes disciples (Jean 13.35)."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres. » (1 Jean 4:11)",
-     "puces": [
+     "points": [
       "Que {enfants} {grandisse|grandissent} dans un foyer où l'amour se voit.",
       "Rends l'amour à un foyer en difficulté que nous connaissons. Nommons-le.",
-      "Fais de nous un canal de ton amour."
+      "Fais de nous un canal de ton amour.",
+      "Que nos beaux-parents et nos familles se sachent aimés de nous. Citons leurs noms et bénissons-les."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection. » (Colossiens 3:14)",
-     "puces": [
+     "points": [
+      "Par le sang de Jésus, nous brisons toute chaîne qui retient l'amour entre nous, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, nous renversons tout esprit de haine, de dégoût et d'indifférence envoyé entre le mari et la femme !",
+      "Par le tonnerre de Dieu, que toute main étrangère posée sur notre mariage soit écartée, au nom de Jésus-Christ !",
+      "Par le feu du Saint-Esprit, rallume l'amour du début, et consume tout ce qui l'a refroidi !",
+      "Il est écrit : « Les grandes eaux ne peuvent éteindre l'amour. » Tempête, tu n'éteindras pas le nôtre, au nom de Jésus-Christ (Cantique 8.7) !",
+      "Nous brisons toute forme de violence, en paroles et en actes, au nom de Jésus-Christ !",
       "Nous chassons la froideur, l'égoïsme et la discorde de notre foyer, au nom de Jésus.",
       "Que les soucis d'argent ne deviennent jamais une arme entre nous.",
       "Ton amour est plus fort que toute épreuve de notre maison, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Seigneur Jésus, apprends-nous à aimer comme toi, dès ce jour. Amen !"
      ]
     }
    ]
@@ -1457,41 +2358,92 @@
    "type": "normal",
    "titre": "Se supporter et se pardonner",
    "ref": "Colossiens 3:12-13",
-   "ouverture": "Seigneur, nous confessons toute impatience et toute blessure gardée. Nous nous revêtons de patience. Couvre-nous du sang de Jésus.",
    "citation": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d’entrailles de miséricorde, de bonté, d’humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l’un a sujet de se plaindre de l’autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi.",
    "partage": "Vivre ensemble révèle vite que l'amour a besoin de deux compagnons pratiques : se supporter et se pardonner. « Se supporter » ne veut pas dire tolérer avec agacement. C'est porter patiemment les défauts de l'autre. Personne n'est parfait. Sans pardon régulier, les petites frictions deviennent des murs. Un foyer où l'on se supporte et se pardonne vite est un foyer que l'ennemi ne peut pas diviser.",
    "contemple": "Je me revêts de patience. Je supporte et je pardonne chaque jour.",
    "question": "Quel petit détail du quotidien te pèse, et que je peux changer ?",
    "lecture": "1 Jean 5",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« … en toute humilité et douceur, avec patience, vous supportant les uns les autres avec charité. » (Éphésiens 4:2)",
-     "puces": [
-      "Merci, Seigneur, pour ta patience envers nous.",
-      "Donne à {nom} et à {conjoint} la douceur pour porter les défauts de l'autre.",
-      "Garde notre unité quand nous ne sommes pas d'accord."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute impatience et toute blessure gardée. Nous nous revêtons de patience. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous notre impatience pour de petites choses (Colossiens 3.12).",
+      "Pardonne-nous d'avoir ri des défauts de l'autre devant les gens.",
+      "Pardonne-nous d'avoir voulu changer l'autre par des reproches, au lieu de prier pour lui."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu patient, nous t'adorons : tu nous supportes depuis si longtemps.",
+      "Seigneur Jésus, doux et humble de cœur, nous t'adorons (Matthieu 11.29).",
+      "Père, nous t'adorons : tu nous appelles tes élus, saints et bien-aimés (Colossiens 3.12)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour ta patience envers nous.",
+      "Merci pour la qualité de l'autre qui m'aide le plus. Disons-la.",
+      "Merci de nous avoir donné quelqu'un qui connaît nos défauts et qui reste.",
+      "Merci pour les désaccords que tu nous as aidés à traverser."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« … en toute humilité et douceur, avec patience, vous supportant les uns les autres avec charité. » (Éphésiens 4:2)",
+     "points": [
+      "Donne à {nom} et à {conjoint} la douceur pour porter les défauts de l'autre.",
+      "Garde notre unité quand nous ne sommes pas d'accord.",
+      "Revêts-nous de bonté, d'humilité, de douceur et de patience (Colossiens 3.12).",
+      "Par-dessus tout, revêts-nous de l'amour, qui est le lien de la perfection (Colossiens 3.14)."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ. » (Galates 6:2)",
-     "puces": [
+     "points": [
       "Apprends à {enfants} la patience et la paix.",
       "Répare une relation tendue autour de nous.",
-      "Aide-nous à porter le fardeau de quelqu'un cette semaine."
+      "Aide-nous à porter le fardeau de quelqu'un cette semaine.",
+      "Donne la patience aux foyers de nos familles qui sont au bord de la rupture. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Si vous vous mettez en colère, ne péchez point ; que le soleil ne se couche pas sur votre colère, et ne donnez pas accès au diable. » (Éphésiens 4:26-27)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous brisons tout esprit de querelle qui se réveille dans notre maison pour un rien !",
+      "Par le sang de Jésus, nous fermons toute brèche que la fatigue, l'argent ou la famille ont ouverte entre nous !",
+      "Par le tonnerre de Dieu, nous renversons toute langue de feu qui souffle la dispute dans notre foyer !",
+      "Que la paix de Christ règne dans nos cœurs : trouble et confusion, sortez, au nom de Jésus-Christ (Colossiens 3.15) !",
+      "Par le feu du Saint-Esprit, que tout orgueil qui refuse de dire « pardon » soit consumé !",
+      "Nous brisons toute forme de mépris entre nous, au nom de Jésus-Christ !",
       "Nous réglons chaque offense avant la fin du jour, au nom de Jésus.",
       "Que l'irritation et la rancune quittent notre maison.",
       "Que toute ruse de l'ennemi pour nous dresser l'un contre l'autre échoue, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, nous nous supportons et nous nous pardonnons, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1502,50 +2454,55 @@
    "titre": "Nuit de prière en couple : reconnaissance et consécration",
    "intro": "« Comment rendrai-je à l’Éternel Tous ses bienfaits envers moi ? J’élèverai la coupe des délivrances, Et j’invoquerai le nom de l’Éternel. » (Psaume 116:12-13) Dernière nuit du mois. D'abord la reconnaissance, pour tout ce que Dieu a fait. Puis la consécration : lui remettre votre couple, vos enfants et l'avenir.",
    "comment": "Vous avez déjà mené trois nuits. Prenez le temps de raconter ce que Dieu a fait pendant ce mois : ne le survolez pas. C'est ce qui construit la foi pour la suite.",
-   "lecture": "Jacques 1 (un chapitre), à lire avant ou après la nuit.",
-   "creneaux": [
+   "lecture": "Jacques 1",
+   "phases": [
     {
-     "heure": "22h00–22h05",
+     "id": "ouverture",
      "titre": "Prière d'ouverture",
+     "minutes": 5,
      "refs": "Psaume 100",
-     "puces": [
+     "points": [
       "Ouvrir dans la joie. Invoquer l'Esprit. Lire le Psaume 91."
      ]
     },
     {
-     "heure": "22h05–22h20",
+     "id": "ouverture",
      "titre": "Repentance",
-     "refs": "1 Jean 1.9",
-     "puces": [
+     "minutes": 15,
+     "refs": "1 Jean 1:9",
+     "points": [
       "Confesser tout péché. Déposer toute plainte ou murmure.",
       "Se pardonner mutuellement toute offense de ce mois.",
       "Se couvrir du sang de l'Agneau."
      ]
     },
     {
-     "heure": "22h20–22h50",
+     "id": "louange",
      "titre": "Grande louange",
-     "refs": "Psaume 150 · Apocalypse 5.12",
-     "puces": [
+     "minutes": 30,
+     "refs": "Psaume 150 · Apocalypse 5:12",
+     "points": [
       "Chanter longuement. Célébrer l'Agneau digne de gloire et de louange.",
       "Que tout ce qui respire loue l'Éternel."
      ]
     },
     {
-     "heure": "22h50–23h20",
+     "id": "merci",
      "titre": "Raconter les bienfaits de Dieu",
-     "refs": "Psaume 103.2 · 1 Samuel 7.12",
-     "puces": [
+     "minutes": 30,
+     "refs": "Psaume 103:2 · 1 Samuel 7:12",
+     "points": [
       "Raconter ensemble, sans se presser, ce que Dieu a fait pendant ce mois.",
       "Nommer chaque délivrance, chaque progrès, chaque exaucement.",
       "Dresser une pierre du souvenir : jusqu'ici l'Éternel nous a secourus."
      ]
     },
     {
-     "heure": "23h20–23h50",
+     "id": "foyer",
      "titre": "Prière pour la famille et les enfants",
-     "refs": "Nombres 6.24-26",
-     "puces": [
+     "minutes": 30,
+     "refs": "Nombres 6:24-26",
+     "points": [
       "Prier l'un pour l'autre : la force, la santé, la joie.",
       "Prier pour {enfants}, {par son nom|chacun par son nom} : salut, éducation, protection, avenir.",
       "Prier pour les finances et les projets en cours.",
@@ -1553,19 +2510,27 @@
      ]
     },
     {
-     "heure": "23h50–00h20",
+     "id": "foyer",
      "titre": "Sujets personnels",
+     "minutes": 30,
      "refs": "",
-     "puces": [
+     "points": [
       "Parlez à Dieu de tout ce qui est encore sur votre cœur ce mois-ci.",
       "Chacun à son tour, l'autre soutient."
      ]
     },
     {
-     "heure": "00h20–01h00",
+     "id": "combat",
      "titre": "Combat : tenir ferme",
-     "refs": "Romains 16.20 · Apocalypse 12.11",
-     "puces": [
+     "minutes": 40,
+     "refs": "Romains 16:20 · Apocalypse 12:11",
+     "points": [
+      "Par le sang de l'Agneau, nous avons vaincu : ce que Dieu a libéré restera libre, au nom de Jésus-Christ (Apocalypse 12.11) !",
+      "Par le tonnerre de Dieu, que tout ennemi qui voudrait revenir soit renversé, au nom de Jésus-Christ !",
+      "Nous chassons de notre maison tout ce qui n'appartient pas à Jésus-Christ : cette maison est à lui !",
+      "Par le feu du Saint-Esprit, garde l'autel de prière de notre foyer allumé, le jour et la nuit !",
+      "Au nom de Jésus-Christ, nous proclamons la paix sur notre lit, sur notre table, sur notre porte et sur {enfants} !",
+      "Moi et ma maison, nous servirons l'Éternel (Josué 24.15) !",
       "Debout. Proclamer : le Dieu de paix écrasera bientôt Satan sous nos pieds.",
       "Confier à Dieu chaque victoire de ce mois, pour qu'il la garde.",
       "Fermer par avance tout accès futur que l'ennemi chercherait à reconstituer.",
@@ -1575,38 +2540,42 @@
      ]
     },
     {
-     "heure": "01h00–01h30",
+     "id": "cloture",
      "titre": "Consécration du couple et du foyer",
-     "refs": "Josué 24.15 · Romains 12.1",
-     "puces": [
+     "minutes": 30,
+     "refs": "Josué 24:15 · Romains 12:1",
+     "points": [
       "Consacrer solennellement le couple, chaque enfant, et le foyer entier à Dieu.",
       "Offrir leurs corps, leur temps, leurs biens comme sacrifice vivant.",
       "Déclarer : moi et ma maison, nous servirons l'Éternel."
      ]
     },
     {
-     "heure": "01h30–02h00",
+     "id": "cloture",
      "titre": "Engagement pour la suite",
-     "refs": "Philippiens 3.14 · Hébreux 12.1",
-     "puces": [
+     "minutes": 30,
+     "refs": "Philippiens 3:14 · Hébreux 12:1",
+     "points": [
       "S'engager à continuer de prier à deux chaque jour.",
       "Fixer ensemble comment continuer : lecture, prière en couple, église, service.",
       "Courir les regards fixés sur Jésus."
      ]
     },
     {
-     "heure": "02h00–02h30",
+     "id": "cloture",
      "titre": "Écoute et repos",
-     "refs": "Habacuc 2.1",
-     "puces": [
+     "minutes": 30,
+     "refs": "Habacuc 2:1",
+     "points": [
       "Silence. Écouter. Noter toute parole reçue pour la suite."
      ]
     },
     {
-     "heure": "02h30–03h00",
+     "id": "cloture",
      "titre": "Clôture",
-     "refs": "Psaume 121 · Psaume 118.24",
-     "puces": [
+     "minutes": 30,
+     "refs": "Psaume 121 · Psaume 118:24",
+     "points": [
       "Lire le Psaume 118.",
       "Déclarer : c'est ici la journée que l'Éternel a faite. Réjouissons-nous.",
       "Bénédiction finale. Reposez-vous."
@@ -1618,82 +2587,42 @@
    "n": 28,
    "type": "louange",
    "titre": "Louer Dieu pour l'espérance et l'avenir",
-   "blocs": [
+   "intro": "Ce soir, nous célébrons l'espérance et l'avenir que Dieu prépare pour notre famille.",
+   "lecture": "Jacques 2",
+   "phases": [
     {
-     "t": "p",
-     "x": "Ce soir, nous célébrons l'espérance et l'avenir que Dieu prépare pour notre famille."
+     "id": "ouverture",
+     "titre": "Prière d'ouverture",
+     "points": [
+      "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     ]
     },
     {
-     "t": "h",
-     "x": "Prière d'ouverture"
+     "id": "louange",
+     "titre": "Passages qui invitent à la louange",
+     "points": [
+      "« Quand l’Éternel ramena les captifs de Sion, Nous étions comme ceux qui font un rêve. Alors notre bouche était remplie de cris de joie, Et notre langue de chants d’allégresse ; Alors on disait parmi les nations : L’Éternel a fait pour eux de grandes choses ! L’Éternel a fait pour nous de grandes choses ; Nous sommes dans la joie. » (Psaume 126.1-3)",
+      "« Car je connais les projets que j’ai formés sur vous, dit l’Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l’espérance. » (Jérémie 29.11)",
+      "« Tu me feras connaître le sentier de la vie ; Il y a d’abondantes joies devant ta face, Des délices éternelles à ta droite. » (Psaume 16.11)",
+      "« La louange, la gloire, la sagesse, l’action de grâces, l’honneur, la puissance, et la force, soient à notre Dieu, aux siècles des siècles ! Amen ! » (Apocalypse 7.12)"
+     ]
     },
     {
-     "t": "p",
-     "x": "Invoquer la présence du Saint-Esprit et disposer les cœurs à adorer, sans rien demander d'abord."
+     "id": "merci",
+     "titre": "Chants et cantiques",
+     "points": [
+      "Chantez : « Bénis l'Éternel, ô mon âme »",
+      "Chantez : « Tu es fidèle, Seigneur »",
+      "Chantez : « Je marche par la foi »",
+      "Un cantique que vous aimez tous les deux"
+     ]
     },
     {
-     "t": "h",
-     "x": "Passages qui invitent à la louange (à lire à voix haute)"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 126:1-3"
-    },
-    {
-     "t": "cit",
-     "x": "« Quand l’Éternel ramena les captifs de Sion, Nous étions comme ceux qui font un rêve. Alors notre bouche était remplie de cris de joie, Et notre langue de chants d’allégresse ; Alors on disait parmi les nations : L’Éternel a fait pour eux de grandes choses ! L’Éternel a fait pour nous de grandes choses ; Nous sommes dans la joie. »"
-    },
-    {
-     "t": "h",
-     "x": "Jérémie 29:11"
-    },
-    {
-     "t": "cit",
-     "x": "« Car je connais les projets que j’ai formés sur vous, dit l’Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l’espérance. »"
-    },
-    {
-     "t": "h",
-     "x": "Psaume 16:11"
-    },
-    {
-     "t": "cit",
-     "x": "« Tu me feras connaître le sentier de la vie ; Il y a d’abondantes joies devant ta face, Des délices éternelles à ta droite. »"
-    },
-    {
-     "t": "h",
-     "x": "Apocalypse 7:12"
-    },
-    {
-     "t": "cit",
-     "x": "« La louange, la gloire, la sagesse, l’action de grâces, l’honneur, la puissance, et la force, soient à notre Dieu, aux siècles des siècles ! Amen ! »"
-    },
-    {
-     "t": "h",
-     "x": "Chants et cantiques : louer sans hâte"
-    },
-    {
-     "t": "li",
-     "x": "« Bénis l'Éternel, ô mon âme »"
-    },
-    {
-     "t": "li",
-     "x": "« Tu es fidèle, Seigneur »"
-    },
-    {
-     "t": "li",
-     "x": "« Je marche par la foi »"
-    },
-    {
-     "t": "li",
-     "x": "Un cantique que vous aimez tous les deux"
-    },
-    {
-     "t": "h",
-     "x": "Prière de clôture"
-    },
-    {
-     "t": "p",
-     "x": "Rendre grâce, bénir la maison. Objectif pour demain — lecture : Jacques 2 (un chapitre) et un temps de prière personnelle."
+     "id": "cloture",
+     "titre": "Prière de clôture",
+     "points": [
+      "Rendre grâce, bénir la maison."
+     ]
     }
    ]
   },
@@ -1702,41 +2631,92 @@
    "type": "normal",
    "titre": "Le foyer chrétien : Christ, troisième brin",
    "ref": "Ecclésiaste 4:9-12",
-   "ouverture": "Seigneur, nous confessons les moments où nous avons tenu notre foyer par nos seules forces. Nous te plaçons de nouveau au centre. Couvre-nous du sang de Jésus.",
    "citation": "Deux valent mieux qu’un, parce qu’ils retirent un bon salaire de leur travail. Car, s’ils tombent, l’un relève son compagnon ; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever ! De même, si deux couchent ensemble, ils auront chaud ; mais celui qui est seul, comment aura-t-il chaud ? Et si quelqu’un est plus fort qu’un seul, les deux peuvent lui résister ; et la corde à trois fils ne se rompt pas facilement.",
    "partage": "Ce passage est le fondement du foyer chrétien. Deux fils tressés ensemble sont déjà solides. Mais ajoutez le troisième fil, Christ, et la corde devient impossible à rompre. C'est pourquoi cette veille en couple est si importante : en priant ensemble chaque jour, vous tressez Christ dans votre mariage. Ce n'est pas deux personnes fortes qui font un mariage solide, mais deux personnes attachées à Christ.",
    "contemple": "Christ est le troisième brin de notre foyer. Notre corde ne rompra pas.",
    "question": "Qu'est-ce que nous voulons construire ensemble cette année ?",
    "lecture": "Jacques 3",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Et si vous ne trouvez pas bon de servir l’Éternel, choisissez aujourd’hui qui vous voulez servir, ou les dieux que servaient vos pères au-delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l’Éternel. » (Josué 24:15)",
-     "puces": [
-      "Merci, Seigneur, pour notre foyer et pour tout ce que nous avons traversé ensemble.",
-      "Reste au centre de notre maison. Sois le troisième fil de notre corde.",
-      "Que {nom} et {conjoint} tiennent à toi avant de tenir l'un à l'autre."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons les moments où nous avons tenu notre foyer par nos seules forces. Nous te plaçons de nouveau au centre. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir vécu comme deux personnes seules sous le même toit (Ecclésiaste 4.9).",
+      "Pardonne-nous de n'avoir pas relevé l'autre quand il tombait (Ecclésiaste 4.10).",
+      "Pardonne-nous d'avoir oublié le troisième fil : toi (Ecclésiaste 4.12)."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Dieu créateur, nous t'adorons : tu as dit qu'il n'est pas bon que l'homme soit seul (Genèse 2.18).",
+      "Père, nous t'adorons : le mariage est ton idée, et elle est bonne.",
+      "Seigneur Jésus, nous t'adorons : tu es présent là où deux s'assemblent en ton nom (Matthieu 18.20)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour notre foyer et pour tout ce que nous avons traversé ensemble.",
+      "Merci pour un jour où l'un de nous est tombé et où l'autre l'a relevé (Ecclésiaste 4.10).",
+      "Merci pour la chaleur de notre maison, même quand elle est simple (Ecclésiaste 4.11).",
+      "Merci pour ce que nous avons construit à deux. Nommons-le."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Et si vous ne trouvez pas bon de servir l’Éternel, choisissez aujourd’hui qui vous voulez servir, ou les dieux que servaient vos pères au-delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l’Éternel. » (Josué 24:15)",
+     "points": [
+      "Reste au centre de notre maison. Sois le troisième fil de notre corde.",
+      "Que {nom} et {conjoint} tiennent à toi avant de tenir l'un à l'autre.",
+      "Tresse nos deux vies avec la tienne, si fort que rien ne les sépare (Ecclésiaste 4.12).",
+      "Donne-nous des projets communs, et la joie d'y travailler ensemble."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Paul et Silas répondirent : Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille. » (Actes 16:31)",
-     "puces": [
+     "points": [
       "Que {enfants} {apprenne|apprennent} de nous ce qu'est un foyer où Christ habite.",
       "Sauve chaque membre de nos deux familles.",
-      "Que notre foyer encourage d'autres couples à te suivre."
+      "Que notre foyer encourage d'autres couples à te suivre.",
+      "Fortifie les couples de nos familles. Relève celui qui est seul et qui est tombé. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Je vous dis encore que, si deux d’entre vous s’accordent sur la terre pour demander une chose quelconque, elle leur sera accordée par mon Père qui est dans les cieux. Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d’eux. » (Matthieu 18:19-20)",
-     "puces": [
+     "points": [
+      "Ce que Dieu a joint, que nul ne le sépare : par le tonnerre de Dieu, nous renversons tout projet de séparation, au nom de Jésus-Christ (Matthieu 19.6) !",
+      "Par le sang de Jésus, nous annulons toute alliance signée contre notre mariage dans le monde des ténèbres !",
+      "Au nom de Jésus-Christ, que tout pied étranger qui marche dans notre mariage soit chassé !",
+      "Si quelqu'un est plus fort que l'un de nous, à deux nous lui résistons : ennemi de notre foyer, recule, au nom de Jésus-Christ (Ecclésiaste 4.12) !",
+      "Par le feu du Saint-Esprit, que tout parasite attaché à notre foyer soit consumé, au nom de Jésus-Christ !",
+      "Nous brisons toute forme de vieille malédiction de divorce ou d'échec du mariage dans nos deux familles, au nom de Jésus-Christ !",
       "Nous renversons toute puissance de division, au nom de Jésus.",
       "Nous brisons tout lien et toute alliance qui voudraient prendre la place de notre mariage.",
       "Cette maison appartient à l'Éternel. Que l'ennemi n'y trouve aucune place, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Seigneur, tu es le troisième fil. Notre corde tient en toi, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1746,41 +2726,92 @@
    "type": "normal",
    "titre": "Le chrétien et son argent",
    "ref": "Malachie 3:10 · Matthieu 6:33",
-   "ouverture": "Seigneur, nous confessons toute inquiétude financière et tout mauvais usage de l'argent. Nous remettons nos finances sous ta seigneurie. Couvre-nous du sang de Jésus.",
    "citation": "Apportez à la maison du trésor toutes les dîmes, Afin qu’il y ait de la nourriture dans ma maison ; Mettez-moi de la sorte à l’épreuve, Dit l’Éternel des armées. Et vous verrez si je n’ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance. — Cherchez premièrement le royaume et la justice de Dieu ; et toutes ces choses vous seront données par-dessus.",
    "partage": "L'argent est un bon serviteur, mais un mauvais maître. La manière dont un chrétien gère son argent montre où est son cœur. Dieu invite à le mettre en premier, y compris dans les finances, et à faire confiance à sa provision. Dans un couple, l'argent caché abîme la confiance plus vite que l'argent qui manque. Parlez-en donc ouvertement, sans crier et sans accuser. Travaillez honnêtement, donnez fidèlement, dépensez sagement, évitez les dettes inutiles.",
    "contemple": "Je cherche d'abord le royaume de Dieu. Il pourvoit au reste.",
    "question": "Y a-t-il une dépense ou une dette dont nous devons parler ?",
    "lecture": "Jacques 4",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ. » (Philippiens 4:19)",
-     "puces": [
-      "Merci, Père, pour chaque besoin que tu as comblé.",
-      "Donne à {nom} et à {conjoint} la sagesse et la transparence avec l'argent.",
-      "Pourvois à ce qui nous manque aujourd'hui. Disons-le précisément."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute inquiétude financière et tout mauvais usage de l'argent. Nous remettons nos finances sous ta seigneurie. Couvre-nous du sang de Jésus.",
+      "Père, pardonne-nous d'avoir cherché l'argent d'abord et ton royaume ensuite (Matthieu 6.33).",
+      "Pardonne-nous nos dépenses cachées, nos mensonges et nos dettes tenues secrètes.",
+      "Pardonne-nous d'avoir retenu notre main devant ton œuvre et devant le pauvre (Malachie 3.10)."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Éternel qui pourvois, nous t'adorons (Genèse 22.14).",
+      "Père, nous t'adorons : tu nourris les oiseaux et tu connais nos besoins (Matthieu 6.26).",
+      "À toi l'argent et à toi l'or, Éternel des armées. Nous t'adorons (Aggée 2.8)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Père, pour chaque besoin que tu as comblé.",
+      "Merci pour le repas d'aujourd'hui.",
+      "Merci pour le travail, le champ, le commerce ou l'aide par lesquels tu nous fais vivre.",
+      "Merci pour les fois où tu as ouvert les écluses des cieux pour nous (Malachie 3.10)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ. » (Philippiens 4:19)",
+     "points": [
+      "Donne à {nom} et à {conjoint} la sagesse et la transparence avec l'argent.",
+      "Pourvois à ce qui nous manque aujourd'hui. Disons-le précisément.",
+      "Aide-nous à chercher d'abord ton royaume et ta justice, même quand le mois est difficile (Matthieu 6.33).",
+      "Donne-nous une seule bourse, un seul cœur et un plan clair pour nos dettes."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Que chacun donne comme il l’a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. » (2 Corinthiens 9:7)",
-     "puces": [
+     "points": [
       "Pourvois aux besoins de {enfants} : l'école, la santé, les vêtements.",
       "Apprends-nous à être généreux avec ceux qui ont moins que nous.",
-      "Que nous donnions avec joie pour ton œuvre."
+      "Que nous donnions avec joie pour ton œuvre.",
+      "Ouvre une porte de travail à ceux de nos familles qui n'en ont pas. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Honore l’Éternel avec tes biens, Et avec les prémices de tout ton revenu : Alors tes greniers seront remplis d’abondance, Et tes cuves regorgeront de moût. » (Proverbes 3:9-10)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, que tout dévoreur qui mange le fruit de notre travail soit arrêté (Malachie 3.11) !",
+      "Par le sang de Jésus, nous brisons toute chaîne de pauvreté, de dette et d'échec attachée à notre maison !",
+      "Par le tonnerre de Dieu, nous renversons tout mur dressé devant notre travail et nos projets, au nom de Jésus-Christ !",
+      "Au nom de Jésus-Christ, que toute main cachée qui vide notre maison soit paralysée !",
+      "Par le feu du Saint-Esprit, que l'amour de l'argent, qui divise les couples, soit consumé (1 Timothée 6.10) !",
+      "Nous brisons toute forme de gaspillage, de jeu d'argent et de tromperie, au nom de Jésus-Christ !",
       "Nous rejetons l'amour de l'argent, le mensonge et la fraude, au nom de Jésus.",
       "Que tout ce qui dévore les ressources de notre foyer soit arrêté.",
       "Que la peur de manquer ne conduise plus nos décisions, au nom de Jésus-Christ."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Père, ton royaume d'abord. Le reste est dans ta main, au nom de Jésus-Christ. Amen !"
      ]
     }
    ]
@@ -1790,41 +2821,92 @@
    "type": "normal",
    "titre": "Suivre Jésus jusqu'au bout",
    "ref": "Luc 9:23 · Philippiens 3:14",
-   "ouverture": "Seigneur, nous confessons toute tentation d'abandonner ou de ralentir. Nous nous engageons à te suivre jusqu'au bout. Couvre-nous du sang de Jésus.",
    "citation": "Puis il dit à tous : Si quelqu’un veut venir après moi, qu’il renonce à lui-même, qu’il se charge chaque jour de sa croix, et qu’il me suive. — je cours vers le but, pour remporter le prix de la vocation céleste de Dieu en Jésus-Christ.",
    "partage": "Suivre Jésus n'est pas une décision unique. C'est un choix de chaque jour. Beaucoup commencent bien, puis abandonnent. Celui qui persévère jusqu'au bout termine la course. Ces trente et un jours s'achèvent, mais votre marche continue. Ce que vous avez appris, connaître Dieu, prier ensemble, lire la Parole, combattre, aimer, servir, doit devenir votre manière de vivre. Demain, recommencez au jour 1 : le même texte vous dira autre chose, parce que vous aurez grandi.",
    "contemple": "Je suis Jésus chaque jour. Je cours jusqu'à la ligne d'arrivée.",
    "question": "Qu'est-ce que Dieu a changé entre nous pendant ces jours ?",
    "lecture": "Jacques 5",
-   "volets": [
+   "phases": [
     {
-     "lettre": "A",
-     "titre": "NOTRE COUPLE",
-     "verset": "« J’ai combattu le bon combat, j’ai achevé la course, j’ai gardé la foi. » (2 Timothée 4:7)",
-     "puces": [
-      "Merci, Seigneur, pour le chemin parcouru pendant ces trente et un jours.",
-      "Donne à {nom} et à {conjoint} la persévérance pour te suivre jusqu'au bout.",
-      "Que notre prière à deux ne s'arrête pas aujourd'hui."
+     "id": "ouverture",
+     "titre": "Ouverture et repentance",
+     "points": [
+      "Seigneur, nous confessons toute tentation d'abandonner ou de ralentir. Nous nous engageons à te suivre jusqu'au bout. Couvre-nous du sang de Jésus.",
+      "Seigneur, pardonne-nous d'avoir voulu te suivre sans porter notre croix (Luc 9.23).",
+      "Pardonne-nous de regarder en arrière, vers les échecs et vers les regrets (Philippiens 3.13).",
+      "Pardonne-nous les jours de prière que nous avons laissés tomber ce mois-ci. Nous revenons."
      ]
     },
     {
-     "lettre": "B",
-     "titre": "NOS ENFANTS ET NOS PROCHES",
+     "id": "nouvelles",
+     "titre": "Les nouvelles",
+     "points": [
+      "Racontez-vous une bonne nouvelle depuis votre dernière prière.",
+      "Qu'avez-vous retenu de votre dernière lecture de la Bible ?"
+     ]
+    },
+    {
+     "id": "louange",
+     "titre": "Louange et adoration",
+     "points": [
+      "Seigneur Jésus, tu marches devant nous. Nous t'adorons (Luc 9.23).",
+      "Nous t'adorons, toi qui fais naître la foi et qui la mènes à la perfection (Hébreux 12.2).",
+      "Père, nous t'adorons : ton appel vient d'en haut (Philippiens 3.14)."
+     ]
+    },
+    {
+     "id": "merci",
+     "titre": "Action de grâce",
+     "points": [
+      "Merci, Seigneur, pour le chemin parcouru pendant ces trente et un jours.",
+      "Merci pour une chose que tu as changée en nous pendant ces trente et un jours. Disons-la.",
+      "Merci pour chaque nuit et chaque soirée passées ensemble devant toi.",
+      "Merci : celui qui a commencé en nous cette bonne œuvre la rendra parfaite (Philippiens 1.6)."
+     ]
+    },
+    {
+     "id": "foyer",
+     "titre": "Pour notre couple",
+     "verset": "« J’ai combattu le bon combat, j’ai achevé la course, j’ai gardé la foi. » (2 Timothée 4:7)",
+     "points": [
+      "Donne à {nom} et à {conjoint} la persévérance pour te suivre jusqu'au bout.",
+      "Que notre prière à deux ne s'arrête pas aujourd'hui.",
+      "Donne-nous de renoncer chaque jour à nous-mêmes pour te suivre, et pour mieux nous aimer (Luc 9.23).",
+      "Que nous courions vers le but ensemble, au même pas (Philippiens 3.14)."
+     ]
+    },
+    {
+     "id": "proches",
+     "titre": "Pour nos enfants et nos proches",
      "verset": "« Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint-Esprit, et enseignez-leur à observer tout ce que je vous ai prescrit. Et voici, je suis avec vous tous les jours, jusqu’à la fin du monde. » (Matthieu 28:19-20)",
-     "puces": [
+     "points": [
       "Que {enfants} {marche avec toi toute sa vie|marchent avec toi toute leur vie}.",
       "Montre-nous un jeune couple à accompagner.",
-      "Fais de nous des faiseurs de disciples."
+      "Fais de nous des faiseurs de disciples.",
+      "Que nos familles entendent ton appel et te suivent, elles aussi. Citons leurs noms."
      ]
     },
     {
-     "lettre": "C",
-     "titre": "COMBAT SPIRITUEL",
+     "id": "combat",
+     "titre": "Combat spirituel",
      "verset": "« Nous donc aussi, puisque nous sommes environnés d’une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte. » (Hébreux 12:1)",
-     "puces": [
+     "points": [
+      "Au nom de Jésus-Christ, nous brisons toute chaîne qui veut nous ramener en arrière !",
+      "Par le sang de Jésus, nous gardons chaque victoire de ce mois : ennemi, tu ne reprendras rien !",
+      "Par le tonnerre de Dieu, nous renversons tout obstacle placé sur notre course, au nom de Jésus-Christ !",
+      "Par le nom de Jésus-Christ, esprit de découragement et d'abandon, quitte notre maison !",
+      "Toute arme forgée contre notre foyer sera sans effet, au nom de Jésus-Christ (Ésaïe 54.17) !",
+      "Nous brisons toute forme de tiédeur dans notre marche avec Dieu, au nom de Jésus-Christ (Apocalypse 3.16) !",
       "Nous déposons tout fardeau qui ralentit notre course, au nom de Jésus.",
       "Que le découragement n'ait pas le dernier mot dans notre maison.",
       "Que le Dieu de paix écrase bientôt Satan sous nos pieds. À Dieu seul la gloire. Amen."
+     ]
+    },
+    {
+     "id": "cloture",
+     "titre": "Clôture et bénédiction",
+     "points": [
+      "Seigneur, nous te suivons, aujourd'hui et demain, jusqu'au bout. Amen !"
      ]
     }
    ]
