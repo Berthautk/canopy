@@ -11,6 +11,7 @@ import MOTS_SOIR from '../../content/series/mots-accueil-soir.json';
 import { lireProgres } from '../composants/PileCartes.jsx';
 import { activites, enCours, lienRetire } from '../donnees/activites.js';
 import { RappelRetraite } from './priere/Retraite.jsx';
+import { CarteCouple } from './priere/Couple.jsx';
 import { RappelJeune } from './priere/Jeune.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
 import { rendezVousAVenir, quand, dateDe, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
@@ -448,6 +449,7 @@ export function Accueil() {
       <RappelJeune />
       <RappelRetraite />
       <MaJournee />
+      <CarteCouple />
       <Reprendre reprendre={reprendre} />
       <MesDisciples />
       <Vitrines />

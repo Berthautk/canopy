@@ -3,7 +3,7 @@
 //  alerte : ce qu'il faut savoir avant de commencer.   deroule : comment la prière du jour s'ouvre.   gestes : un acte concret, qui change chaque jour.
 export const OUVERTURES = {
   'couple-31': { nom: 'Prier en couple', image: 'famille-quotidien/couple-en-priere', titre: 'Prier en couple.', phrase: 'Un jour, une prière, à deux.',
-    promesse: ['Un texte, une question pour vous parler, puis la prière.', 'Pour votre couple, vos enfants et vos deux familles.', 'Une nuit de prière et une soirée de louange chaque semaine.'] },
+    promesse: ['Un texte, une question pour vous parler, puis la prière.', 'Pour votre couple, vos enfants et vos deux familles.', 'Une prière nouvelle chaque jour, toute l\'année.'] },
   'jeune-21': { nom: 'Un malade', image: 'priere/priere-pour-un-malade', titre: 'Prier pour un malade.', phrase: 'Vingt et un jours à son chevet, de près ou de loin.',
     promesse: ['Le matin : un texte et sept proclamations.', 'Dans la journée : un cri vers Dieu, avec ou sans jeûne.', 'Le soir : sept proclamations, puis la prière.'],
     alerte: 'La prière accompagne les soins, elle ne les remplace pas : que le malade garde son médecin et ses traitements. Un malade ne jeûne pas de nourriture sans l\'avis de son médecin.' },

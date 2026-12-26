@@ -33,10 +33,10 @@ const dechiffrer = async (c) => {
   const t = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, await crypto.subtle.importKey('raw', cek, 'AES-GCM', false, ['decrypt']), c.slice(86))); return JSON.parse(new TextDecoder().decode(t.slice(0, -1)));
 };
 await A('sync', { etat, date: J, mes: [{ date: J, jour: 4, debut: '20:58' }] });
-ok(envois.length === 1 && /Élie a ouvert la prière du jour 4/.test((await dechiffrer(envois[0].o.body)).corps), 'Ruth prévenue quand Élie ouvre (message déchiffré)');
+ok(envois.length === 1 && /Élie a ouvert la prière du jour\./.test((await dechiffrer(envois[0].o.body)).corps), 'Ruth prévenue quand Élie ouvre (message déchiffré)');
 await A('sync', { etat, date: J, mes: [{ date: J, jour: 4, debut: '20:58' }] }); ok(envois.length === 1, 'une seule notification par ouverture');
 const f = await A('sync', { etat: { cycle: 1, faits: [1, 2, 4], dates: { 4: J } }, date: J, mes: [{ date: J, jour: 4, debut: '20:58', fin: '21:10' }] });
-ok(envois.length === 2 && /terminé la prière du jour 4 à 21 h 10/.test((await dechiffrer(envois[1].o.body)).corps) && f.etat.faits.join() === '1,2,3,4', 'Ruth prévenue de la fin');
+ok(envois.length === 2 && /terminé la prière du jour à 21 h 10/.test((await dechiffrer(envois[1].o.body)).corps) && f.etat.faits.join() === '1,2,3,4', 'Ruth prévenue de la fin');
 const v = await B('sync', { etat: { cycle: 1, faits: [], dates: {} }, mes: [] }); ok(v.jours.some((x) => x.role === 'mari' && x.fin === '21:10') && v.etat.faits.length === 4, 'Ruth voit l\'heure d\'Élie, rien ne recule');
 // jeton signé
 { const c = await clesPush(DB), t = await jeton(c, abo.endpoint), [a, b, s] = t.split('.'); const pk = await crypto.subtle.importKey('raw', deB64(c.publique), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']);

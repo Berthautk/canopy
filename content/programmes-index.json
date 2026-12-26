@@ -8,12 +8,12 @@
    "id": "couple-31",
    "titre": "Un jour, une prière : prier en couple",
    "court": "Prier en couple",
-   "duree": 31,
+   "duree": 365,
    "perpetuel": true,
    "couple": true,
    "categorie": "Mari et femme, ensemble",
    "icone": "groupe",
-   "description": "Chaque jour, vous priez à deux pour votre couple, vos enfants et vos familles. Au bout de 31 jours, vous recommencez.",
+   "description": "Chaque jour, une prière s'ouvre pour votre couple, vos enfants, vos familles et les nations. Elle change à minuit, toute l'année, et l'année recommence.",
    "intro": [
     {
      "t": "h",
@@ -45,19 +45,19 @@
     },
     {
      "t": "h",
-     "x": "Le rythme de la semaine"
+     "x": "Toute l'année"
     },
     {
      "t": "li",
-     "x": "Cinq jours de prière."
+     "x": "Quand vous ouvrez, la prière du jour est prête. Vous n'avez rien à choisir."
     },
     {
      "t": "li",
-     "x": "Le sixième jour (6, 13, 20, 27) : une nuit de prière à deux. Si vous travaillez le lendemain, ou si les enfants sont petits, faites seulement la première heure."
+     "x": "À minuit, une nouvelle prière la remplace. Un jour manqué ne bloque rien : vous priez celle d'aujourd'hui."
     },
     {
      "t": "li",
-     "x": "Le septième jour (7, 14, 21, 28) : une soirée de louange, sans rien demander."
+     "x": "Une nuit de prière ou une soirée de louange se programme quand vous le voulez, dans « Notre couple »."
     },
     {
      "t": "h",
@@ -73,7 +73,7 @@
     },
     {
      "t": "li",
-     "x": "Un jour manqué n'est pas un échec : reprenez le lendemain, là où vous étiez."
+     "x": "Un jour manqué n'est pas un échec : on revient, et on prie."
     },
     {
      "t": "p",

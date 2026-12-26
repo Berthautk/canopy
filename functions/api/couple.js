@@ -16,7 +16,8 @@ const lireCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').
 const prenom = (s) => String(s || '').replace(/[<>\n\r]/g, ' ').trim().slice(0, 40);
 const maintenant = () => new Date().toISOString();
 const lenteur = () => new Promise((r) => setTimeout(r, 600));
-const DUREE = 31, AUTRE = { mari: 'epouse', epouse: 'mari' };
+// DUREE : l'ancien programme de 31 jours, dont l'avancement est gardé. Aujourd'hui, une prière par date (1 à 365), et 1000 + la fiche pour une soirée programmée.
+const DUREE = 31, SOIREES = [6, 7, 13, 14, 20, 21, 27, 28], jourOk = (n) => Number.isInteger(n) && ((n > 0 && n <= 366) || SOIREES.includes(n - 1000)), AUTRE = { mari: 'epouse', epouse: 'mari' };
 
 // L'avancement : { cycle, faits: [1, 2…], dates: { 2: 'AAAA-MM-JJ' } }. Deux avancements se rejoignent sans jamais reculer.
 export function etatPropre(e) {
@@ -33,7 +34,7 @@ export function reunir(a, b) {
 // Le rendez-vous de chaque jour { heure, jours: [0…6] } et la nuit programmée { date, debut, fin, fiche } : l'un propose, l'autre accepte.
 export function accordPropre(quoi, x) {
   if (quoi === 'rdv') { const jours = [...new Set((Array.isArray(x?.jours) ? x.jours : []).filter((j) => Number.isInteger(j) && j >= 0 && j < 7))].sort(); return HEURE.test(x?.heure || '') && jours.length ? { heure: x.heure, jours } : null; }
-  return dateOk(x?.date, 120) && HEURE.test(x.debut || '') && HEURE.test(x.fin || '') && x.debut !== x.fin && [6, 13, 20, 27].includes(x.fiche) ? { date: x.date, debut: x.debut, fin: x.fin, fiche: x.fiche } : null;
+  return dateOk(x?.date, 120) && HEURE.test(x.debut || '') && HEURE.test(x.fin || '') && x.debut !== x.fin && SOIREES.includes(x.fiche) ? { date: x.date, debut: x.debut, fin: x.fin, fiche: x.fiche } : null;
 }
 const direHeure = (h) => h.replace(/^0/, '').replace(':', ' h ').replace(/ 00$/, '');
 const HEURE = /^([01]\d|2[0-3]):[0-5]\d$/;
@@ -43,7 +44,7 @@ const dateOk = (d, avance = 2) => /^\d{4}-\d{2}-\d{2}$/.test(d || '') && Date.pa
 async function noter(db, code, role, mes, aujourdhui) {
   const neuf = {};
   for (const x of (Array.isArray(mes) ? mes : []).slice(-60)) {
-    if (!dateOk(x?.date) || !Number.isInteger(x.jour) || x.jour < 1 || x.jour > DUREE) continue;
+    if (!dateOk(x?.date) || !jourOk(x.jour)) continue;
     const debut = HEURE.test(x.debut) ? x.debut : null, fin = HEURE.test(x.fin) ? x.fin : null;
     const avant = await db.prepare('SELECT debut, fin FROM couples_jours WHERE code = ? AND date = ? AND role = ?').bind(code, x.date, role).first();
     await db.prepare('INSERT INTO couples_jours (code, date, role, jour, debut, fin) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT (code, date, role) DO UPDATE SET jour = excluded.jour, debut = COALESCE(couples_jours.debut, excluded.debut), fin = COALESCE(couples_jours.fin, excluded.fin)').bind(code, x.date, role, x.jour, debut, fin).run();
@@ -121,8 +122,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const etat = JSON.stringify(reunir(etatPropre(JSON.parse(s.etat)), etatPropre(c.etat)));
     const neuf = await noter(db, code, role, c.mes, dateOk(c.date) ? c.date : null);
     await db.prepare('UPDATE couples SET etat = ?, maj = ? WHERE code = ?').bind(etat, t, code).run();
-    if (neuf.debut) await prevenir(db, s, role, `${s[role]} a ouvert la prière du jour ${neuf.debut.jour}. Tu peux entrer dans la prière maintenant.`, 'jour', plusTard);
-    if (neuf.fin) await prevenir(db, s, role, `${s[role]} a terminé la prière du jour ${neuf.fin.jour} à ${neuf.fin.heure.replace(':', ' h ')}.`, 'jour', plusTard);
+    if (neuf.debut) await prevenir(db, s, role, `${s[role]} a ouvert la prière du jour. Tu peux entrer dans la prière maintenant.`, 'jour', plusTard);
+    if (neuf.fin) await prevenir(db, s, role, `${s[role]} a terminé la prière du jour à ${neuf.fin.heure.replace(':', ' h ')}.`, 'jour', plusTard);
     return json(await rendre(db, { ...s, etat }, role));
   }
   // Où j'en suis dans la prière, pour que l'autre téléphone avance au même sujet.
@@ -143,7 +144,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
       x = { ...actuel, ok: true };
     } else if (c.valeur) { x = accordPropre(q, c.valeur); if (!x) return json({ ok: false, erreur: 'Choisis une heure et au moins un jour.' }, 400); x = { ...x, par: role, ok: false }; }
     await db.prepare(`UPDATE couples SET ${q} = ?, maj = ? WHERE code = ?`).bind(x ? JSON.stringify(x) : null, t, code).run();
-    if (x) { const quand = q === 'rdv' ? `chaque prière à ${direHeure(x.heure)}` : `une nuit de prière le ${x.date.split('-').reverse().slice(0, 2).join('/')}, de ${direHeure(x.debut)} à ${direHeure(x.fin)}`;
+    if (x) { const quand = q === 'rdv' ? `chaque prière à ${direHeure(x.heure)}` : `une ${x.fiche % 7 ? 'nuit de prière' : 'soirée de louange'} le ${x.date.split('-').reverse().slice(0, 2).join('/')}, de ${direHeure(x.debut)} à ${direHeure(x.fin)}`;
       await prevenir(db, s, role, x.ok ? `${s[role]} est d'accord : ${quand}.` : `${s[role]} propose ${quand}.`, 'accord', plusTard); }
     return json(await rendre(db, { ...s, [q]: x ? JSON.stringify(x) : null }, role));
   }

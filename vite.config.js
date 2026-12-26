@@ -46,7 +46,8 @@ export default defineConfig({
         // Coquille de l'app : précachée pour fonctionner hors ligne dès la 1re visite.
         globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.png', 'jeux/portraits/*.webp', 'jeux/scenes/*.webp', 'jeux/affiches/*.webp'],
         // Les illustrations ne sont pas précachées (poids) : mises en cache à la demande, ou toutes d'un coup (Mes téléchargements).
-        globIgnores: ['assets/**', 'bible/**', 'islam/**'],   // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
+        globIgnores: ['assets/**', 'bible/**', 'islam/**', 'contenus/couple-an-*'],   // l'année du couple : le mois en cours et le suivant sont gardés à la demande (donnees/couple.js)
+          // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
         navigateFallback: '/index.html',
         navigateFallbackDenylist: [/^\/api\//, /^\/audio\//, /^\/confidentialite\.html/, /^\/jeux\//, /^\/decouvrir/, /^\/partage\//],
         runtimeCaching: [

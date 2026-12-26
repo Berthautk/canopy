@@ -33,6 +33,7 @@ import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
 import { CartePriere, voixChoisie } from './PriereDuJour.jsx';
 import { pq, profilDe, commences, faitsDe, jourCourantPQ, etatJourPQ, debutCycleBloque } from '../../donnees/pourQuelquun.js';
 import { OUVERTURES, lienPQ } from '../../donnees/ouverturesPriere.js';
+import { lien, mesHeures, maFinDuJour, autreAujourdhui, prenomDe, direHeure, AUTRE } from '../../donnees/couple.js';
 import { prochaineNuit } from '../../donnees/nuit.js';
  './PrierPlein.jsx';
 import { PileCartes, effacerProgres, lireProgres } from '../../composants/PileCartes.jsx';
@@ -60,9 +61,7 @@ export function Priere({ section = null }) {
       {!section && <EnteteHero />}
       {!section && <>
         <CartePriere />
-        <ProgrammeEnCours />
-        <MesSujets sujets={j.filter((r) => !r.exaucee)} />
-        <PrierPour />
+        <ChambreDePriere sujets={j.filter((r) => !r.exaucee)} />
         <AllerPlusLoin />
         <SemainePaul faits={priees} />
       </>}
@@ -162,23 +161,43 @@ function CarteNuit() {
   );
 }
 
-// « Prier pour Esther · jour 5 sur 21 » : les programmes commencés, le dernier ouvert en premier.
-function ProgrammeEnCours() {
-  const v = useSignal(pq), ids = commences(v).sort((a, b) => (b === v.etape) - (a === v.etape));
-  return ids.slice(0, 2).map((id) => {
-    const e = POUR_QUELQUUN.etapes.find((x) => x.id === id), c = profilDe(id, v);
-    if (!e) return null;
-    const faits = faitsDe(id, v), n = jourCourantPQ(id, e.duree, v);
-    const attend = debutCycleBloque(id, v) || etatJourPQ(id, n, v) === 'demain', fini = !e.perpetuel && faits.length >= e.duree;
-    return (
-      <a class="mq-ligne pj-programme" href={lienPQ(id, attend || fini ? 0 : n)}>
-        <img class="pq-vignette" src={`/assets/${OUVERTURES[id].image}.webp`} alt="" />
-        <span><b>{id === 'couple-31' ? 'Prier en couple' : `Prier pour ${c.nom}`}</b>
-          <small>{fini ? `${e.duree} jours terminés` : attend ? `Prié aujourd'hui · jour ${n} demain` : `Jour ${n} sur ${e.duree}`}</small>
-          <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.min(100, (faits.length / e.duree) * 100) + '%' }} /></i></span>
-        <Icone nom="chevron" taille={20} />
-      </a>);
-  });
+// « Ma chambre de prière » : tout ce que la personne porte devant Dieu, au même endroit (demande du 26 décembre 2026).
+// La prière à deux, les personnes suivies jour après jour, ses propres sujets, puis les autres portes.
+function ChambreDePriere({ sujets }) {
+  const v = useSignal(pq); useSignal(mesHeures); useSignal(lien);
+  const encours = commences(v).filter((id) => id !== 'couple-31').sort((a, b) => (b === v.etape) - (a === v.etape)).slice(0, 2);
+  const couple = !!profilDe('couple-31', v), autre = lien.valeur?.relie && autreAujourdhui(), prie = maFinDuJour();
+  return (
+    <section class="pj-bloc" aria-label="Ma chambre de prière">
+      <TitreLien titre="Ma chambre de prière." lien="#/priere/section/journal" texte="Mon journal" />
+      <div class="mq-carte pj-chambre">
+        <a class="pj-rang" href="#/priere/couple"><img class="pq-vignette" src={`/assets/${OUVERTURES['couple-31'].image}.webp`} alt="" />
+          <span><b>Prier en couple</b><small>{!couple ? 'Un jour, une prière, à deux' : prie ? `Prié à ${direHeure(prie.fin)}. La suite à minuit` : autre ? `${prenomDe(AUTRE[lien.valeur.moi])} ${autre.fin ? 'a prié. À ton tour' : 'est dans la prière'}` : 'La prière d\'aujourd\'hui vous attend'}</small></span>
+          <Icone nom="chevron" taille={20} /></a>
+        {encours.map((id) => <EnCours id={id} v={v} />)}
+        <MesSujets sujets={sujets} />
+        <nav class="pj-portes" aria-label="Prier pour">
+          <Tuile lien="#/priere/pour-quelqu-un" image="prier-proche" titre="Un proche" texte="Maladie, foyer, emploi" />
+          <Tuile lien="#/priere/section/evangelisation" image="evangeliser" titre="Les perdus" texte="Avant d'évangéliser" />
+          <Tuile lien="#/priere/demander" image="demander-priere" titre="Demander la prière" texte="L'équipe prie pour toi" />
+        </nav>
+      </div>
+    </section>);
+}
+// « Prier pour Esther · jour 5 sur 21 » : un programme commencé.
+function EnCours({ id, v }) {
+  const e = POUR_QUELQUUN.etapes.find((x) => x.id === id), c = profilDe(id, v);
+  if (!e) return null;
+  const faits = faitsDe(id, v), n = jourCourantPQ(id, e.duree, v);
+  const attend = debutCycleBloque(id, v) || etatJourPQ(id, n, v) === 'demain', fini = !e.perpetuel && faits.length >= e.duree;
+  return (
+    <a class="pj-rang" href={lienPQ(id, attend || fini ? 0 : n)}>
+      <img class="pq-vignette" src={`/assets/${OUVERTURES[id].image}.webp`} alt="" />
+      <span><b>{`Prier pour ${c.nom}`}</b>
+        <small>{fini ? `${e.duree} jours terminés` : attend ? `Prié aujourd'hui · jour ${n} demain` : `Jour ${n} sur ${e.duree}`}</small>
+        <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.min(100, (faits.length / e.duree) * 100) + '%' }} /></i></span>
+      <Icone nom="chevron" taille={20} />
+    </a>);
 }
 
 const TitreLien = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte} ›</a>}</div>;
@@ -188,45 +207,19 @@ const estAujourdhui = (x) => new Date(x).toDateString() === new Date().toDateStr
 function MesSujets({ sujets }) {
   const faits = useSignal(aiPrie), [prie, setPrie] = useState(null);
   return (
-    <section class="pj-bloc">
-      <TitreLien titre="Mes sujets de prière" lien="#/priere/section/journal" texte="Mon journal" />
-      {sujets.length ? (
-        <div class="mq-carte pj-sujets">
+    <div class="pj-sujets">
           {sujets.slice(0, 3).map((r) => { const ok = (faits[cleSujet(r.id)] || []).some(estAujourdhui); return (
             <div class="pj-sujet" key={r.id}><span><b>{r.titre}</b><small>Depuis le {new Date(r.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</small></span>
               <button type="button" class={ok ? 'pj-sujet--fait' : ''} onClick={() => setPrie(r)} aria-label={(ok ? 'Prié aujourd\'hui, prier encore : ' : 'Prier : ') + r.titre}>{ok ? <><Icone nom="verifie" taille={16} /> Prié</> : 'Prier'}</button></div>); })}
           {sujets.length > 3 && <a class="pj-ajout" href="#/priere/journal">Voir mes {sujets.length} sujets</a>}
-          <a class="pj-ajout" href="#/priere/journal?nouveau=1"><Icone nom="ajouter" taille={18} /> Ajouter un sujet</a>
-        </div>
-      ) : (
-        <div class="mq-carte">
-          <h3 class="pj-vide">Pour quoi veux-tu prier ?</h3>
-          <p>Écris ton premier sujet. Tu pourras prier pour lui chaque jour, et noter la réponse de Dieu.</p>
-          <a class="pj-ecrire" href="#/priere/journal?nouveau=1">Écrire un sujet</a>
-        </div>
-      )}
+          <a class="pj-ajout" href="#/priere/journal?nouveau=1"><Icone nom="ajouter" taille={18} /> {sujets.length ? 'Ajouter un sujet' : 'Écrire mon premier sujet'}</a>
       {prie && <PrierPlein id={cleSujet(prie.id)} titre={prie.titre} rythme={0} avecVoix={voixChoisie()} fermer={() => setPrie(null)} retour="Revenir à l'écran Prière" surFin={() => noterSujetPerso(prie.id)}
         sujets={[{ titre: prie.titre, texte: prie.detail || 'Parle à Dieu de ce sujet, avec tes propres mots.' }]} />}
-    </section>
+    </div>
   );
 }
 
 const Tuile = ({ lien, image, titre, texte }) => <a href={lien}><span class="mq-portes__ic"><Icone nom={'f-' + image} /></span><b>{titre}</b><small>{texte}</small></a>;
-function PrierPour() {
-  const v = useSignal(pq);
-  return (
-    <section class="pj-bloc">
-      <TitreLien titre="Prier pour…" />
-      <nav class="mq-portes" aria-label="Prier pour">
-        <Tuile lien="#/priere/pour-quelqu-un" image="prier-proche" titre="Un proche" texte="Maladie, foyer, emploi" />
-        <Tuile lien="#/priere/section/evangelisation" image="evangeliser" titre="Les perdus" texte="Avant d'évangéliser" />
-        <Tuile lien="#/priere/demander" image="demander-priere" titre="Demander la prière" texte="L'équipe prie pour toi" />
-      </nav>
-      {!profilDe('couple-31', v) && <a class="mq-ligne pq-ligne-couple" href="#/priere/couple"><img class="pq-vignette" src="/assets/famille-quotidien/couple-en-priere.webp" alt="" loading="lazy" /><span><b>Prier en couple</b><small>Un jour, une prière, à deux</small></span><Icone nom="chevron" taille={20} /></a>}
-    </section>
-  );
-}
-
 const nuitCommencee = () => { try { const e = JSON.parse(localStorage.getItem('yeshaya:nuit-en-cours')); return !!e && Date.now() - e.depuis < 20 * 3600e3; } catch { return false; } };
 function AllerPlusLoin() {
   const v = prochaineNuit(new Date());

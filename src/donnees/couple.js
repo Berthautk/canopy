@@ -1,11 +1,13 @@
-// Prier en couple sur deux téléphones (serveur : /api/couple). Le même programme, le même jour, chacun sur son téléphone.
+// Prier en couple sur deux téléphones (serveur : /api/couple). La même prière, le même jour, chacun sur son téléphone.
+// Une prière par date, du 1er janvier au 31 décembre, puis on recommence : à minuit, celle du jour suivant s'ouvre seule. Un jour manqué ne bloque rien.
 // Sans lien, tout marche quand même : la fiche et les heures restent alors sur ce téléphone.
 import { signal } from '../outils/signal.js';
-import { pq, configurer, profilDe, aujourdhui, faitsDe, terminerJourPQ, debutCycleBloque, poserAvancement } from './pourQuelquun.js';
+import { pq, configurer, profilDe, aujourdhui, faitsDe, poserAvancement } from './pourQuelquun.js';
+import { chargerProgramme } from './contenu.js';
 import { formaterCode } from './suivi.js';
 import { estDiscret } from './discret.js';
 
-const ID = 'couple-31', JOURS = 31;
+const ID = 'couple-31';
 const lire = (c, d) => { try { return JSON.parse(localStorage.getItem(c)) ?? d; } catch { return d; } };
 const ecrire = (c, v) => { try { v == null ? localStorage.removeItem(c) : localStorage.setItem(c, JSON.stringify(v)); } catch {} };
 // { code, cle, moi: 'mari' | 'epouse', relie, jours: [ce que chacun a prié], notif, arret }
@@ -34,7 +36,16 @@ const monEtat = () => {
 // L'heure commune et la nuit programmée. Reliés : celles du serveur, acceptées par les deux. Sinon : celles de ce téléphone.
 export const prevu = signal(lire('yeshaya:couple-prevu', { rdv: null, nuit: null }));
 const poserPrevu = (x) => { prevu.valeur = { ...prevu.valeur, ...x }; ecrire('yeshaya:couple-prevu', prevu.valeur); };
-export const NUITS = [6, 13, 20, 27];
+// Le numéro de la prière d'une date (1 à 365) et le fichier de son mois. Le 29 février reprend la prière du 28.
+const AVANT = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+export const jourDe = (date) => { const [, m, j] = date.split('-').map(Number); return AVANT[m - 1] + (m === 2 ? Math.min(j, 28) : j); };
+export const fichierDe = (date) => 'couple-an-' + date.slice(5, 7);
+// Les nuits de prière et les soirées de louange se prient quand le couple les programme. Leur numéro sur le serveur : 1000 + la fiche.
+export const NUITS = [6, 13, 20, 27], LOUANGES = [7, 14, 21, 28], NUIT = 1000;
+export const estNuit = (fiche) => NUITS.includes(fiche);
+export const nomSoiree = (fiche) => (estNuit(fiche) ? 'Nuit de prière' : 'Soirée de louange');
+// La fiche d'une soirée suit la semaine : d'une semaine à l'autre, ce n'est jamais la même.
+export const ficheSoiree = (date, louange) => (louange ? LOUANGES : NUITS)[Math.floor(Date.parse(date + 'T12:00:00Z') / 6048e5) % 4];
 const recevoir = async (d) => {
   await poserAvancement(ID, d.etat);
   const c = profilDe(ID) || {};
@@ -63,13 +74,8 @@ export function synchroniser() {
   })();
 }
 // Écrit une heure, puis attend un éventuel envoi déjà parti avant d'envoyer la nouvelle.
-// Une prière commencée le soir et finie après minuit appartient au jour où elle a commencé.
-const hier = () => { const d = new Date(); d.setDate(d.getDate() - 1); return aujourdhui(d); };
-export const dateDe = (jour) => {
-  const n = prevu.valeur.nuit; if (n?.fiche === jour && [hier(), aujourdhui()].includes(n.date)) return n.date;
-  return (new Date().getHours() < 12 && mesHeures.valeur.some((x) => x.date === hier() && x.jour === jour && x.debut >= '17:00' && !x.fin) ? hier() : aujourdhui());
-};
-const marquer = async (jour, champ, date = dateDe(jour)) => {
+// Une prière commencée avant minuit garde la date de son début : l'écran la donne avec « date ».
+const marquer = async (jour, champ, date) => {
   const l = [...mesHeures.valeur], i = l.findIndex((x) => x.date === date);
   const x = i < 0 ? { date } : { ...l[i] };
   if (champ === 'debut' ? x.debut : x.fin && x.jour === jour) return;
@@ -78,13 +84,12 @@ const marquer = async (jour, champ, date = dateDe(jour)) => {
   if (enCours) await enCours; return synchroniser();
 };
 export const ouvrirPriere = (jour, date) => marquer(jour, 'debut', date);
-export async function finirPriere(jour, date = dateDe(jour)) {
-  // Déjà prié par l'autre : l'avancement du couple ne bouge pas, seule ma prière est ajoutée.
-  if (!faitsDe(ID).includes(jour) && !(jour === JOURS && debutCycleBloque(ID))) await terminerJourPQ(ID, jour, JOURS, true, date);
-  if (prevu.valeur.nuit?.fiche === jour) proposer('nuit', null).catch(() => {});
+export async function finirPriere(jour, date) {
+  if (prevu.valeur.nuit && prevu.valeur.nuit.fiche + NUIT === jour) proposer('nuit', null).catch(() => {});
   await marquer(jour, 'fin', date);
 }
-export const maFinDuJour = () => mesHeures.valeur.find((x) => x.date === aujourdhui() && x.fin) || null;
+// Ma prière d'aujourd'hui, terminée : sur ce téléphone, ou sur l'ancien (le serveur l'a gardée).
+export const maFinDuJour = (l = lien.valeur) => [...mesHeures.valeur, ...(l?.jours || []).filter((x) => x.role === l.moi)].find((x) => x.date === aujourdhui() && x.fin) || null;
 export const envoyerPlace = (place) => api('place', { ...cles(), ...(place === undefined ? {} : { place }) });
 export const appeler = () => api('appeler', cles());
 export async function proposer(quoi, valeur) {
@@ -92,11 +97,6 @@ export async function proposer(quoi, valeur) {
   poserPrevu({ [quoi]: valeur && { ...valeur, ok: true } });
 }
 export const accepter = async (quoi) => recevoir(await api('accepter', { ...cles(), quoi, valeur: prevu.valeur[quoi] }));
-// Une nuit gardée pour le week-end n'arrête pas le programme : le jour suivant s'ouvre, et la nuit reste à faire.
-export function vueCouple(v = pq.valeur, nuit = prevu.valeur.nuit) {
-  const f = faitsDe(ID, v); if (!v || !nuit || f.includes(nuit.fiche)) return v;
-  return { ...v, faits: { ...v.faits, [ID]: [...f, nuit.fiche] }, dates: { ...v.dates, [`${ID}-${nuit.fiche}`]: v.dates?.[`${ID}-${nuit.fiche - 1}`] || '' } };
-}
 export const minutesDe = (h) => +h.slice(0, 2) * 60 + +h.slice(3);
 export const dureeNuit = (x) => (minutesDe(x.fin) - minutesDe(x.debut) + 1440) % 1440;
 // Le prochain moment commun, en { date, heure, nuit } ; celui qui a commencé depuis moins d'une heure compte encore.
@@ -111,7 +111,7 @@ export function agenda(quoi) {
   const x = prevu.valeur[quoi], deux = (n) => String(n).padStart(2, '0'), CODES = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
   const loc = (d) => `${d.getFullYear()}${deux(d.getMonth() + 1)}${deux(d.getDate())}T${deux(d.getHours())}${deux(d.getMinutes())}00`;
   const d = quoi === 'nuit' ? prochain({ nuit: x })?.d || new Date(`${x.date}T${x.debut}`) : prochain({ rdv: x }).d;
-  const f = new Date(+d + (quoi === 'nuit' ? dureeNuit(x) : 30) * 6e4), titre = estDiscret() ? 'Rendez-vous' : quoi === 'nuit' ? 'Nuit de prière en couple' : 'Prier en couple';
+  const f = new Date(+d + (quoi === 'nuit' ? dureeNuit(x) : 30) * 6e4), titre = estDiscret() ? 'Rendez-vous' : quoi === 'nuit' ? nomSoiree(x.fiche) + ' en couple' : 'Prier en couple';
   const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Yeshaya//Couple//FR', 'BEGIN:VEVENT', `UID:couple-${quoi}-${+d}@yeshaya`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`, `DTSTART:${loc(d)}`, `DTEND:${loc(f)}`, `SUMMARY:${titre}`,
     ...(quoi === 'rdv' ? [`RRULE:FREQ=WEEKLY;BYDAY=${x.jours.map((j) => CODES[j]).join(',')}`] : []), ...['-PT10M', 'PT0M'].flatMap((t) => ['BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${titre}`, `TRIGGER:${t}`, 'END:VALARM']), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
   const u = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })), a = document.createElement('a');
@@ -152,6 +152,8 @@ export function demarrerCouple(notifier) {
     if (x && !maFinDuJour() && lire('yeshaya:couple-vu', '') !== k && !/priere\/couple/.test(location.hash) && !estDiscret()) { ecrire('yeshaya:couple-vu', k); notifier?.(x.fin ? `${n} a prié à ${direHeure(x.fin)}. À ton tour, dans Prier en couple.` : `${n} a ouvert la prière du couple à ${direHeure(x.debut)}.`); }
     if (l.notif && notifsPossibles() && Notification.permission === 'granted' && (l.abonneLe !== aujourdhui() || !!l.discret !== estDiscret())) abonner().catch(() => {});
   };
+  // La prière de demain et celle du mois suivant sont gardées d'avance, pour s'ouvrir sans réseau.
+  setTimeout(() => { if (!profilDe(ID)) return; const d = new Date(), m = (k) => fichierDe(aujourdhui(new Date(d.getFullYear(), d.getMonth() + k, 1))); chargerProgramme(m(0)).then(() => chargerProgramme(m(1))).catch(() => {}); }, 8000);
   document.addEventListener('visibilitychange', passer); addEventListener('online', () => { derniere = 0; passer(); });
   setTimeout(passer, 2500);
   // L'heure commune : rappel sur l'écran tant que l'application est ouverte ou gardée en arrière-plan.
@@ -159,7 +161,7 @@ export function demarrerCouple(notifier) {
     const p = prochain(), k = p && String(+p.d); if (!p || Math.abs(Date.now() - p.d) > 5 * 6e4 || Date.now() < +p.d || lire('yeshaya:couple-sonne', '') === k) return;
     if (!p.nuit && maFinDuJour()) return;
     ecrire('yeshaya:couple-sonne', k);
-    const discret = estDiscret(), texte = p.nuit ? 'Votre nuit de prière commence.' : 'C\'est votre heure de prière à deux.';
+    const discret = estDiscret(), texte = p.nuit ? `Votre ${nomSoiree(p.nuit.fiche).toLowerCase()} commence.` : 'C\'est votre heure de prière à deux.';
     if ('Notification' in window && Notification.permission === 'granted') navigator.serviceWorker?.ready.then((sw) => sw.showNotification(discret ? 'Rappel' : 'Prier en couple', { body: discret ? 'C\'est l\'heure.' : texte, tag: 'couple-heure', icon: '/icons/logo-y-icon-192.png', data: { lien: '#/priere/couple' } })).catch(() => {});
     if (!discret) notifier?.(texte);
   }, 20000);
@@ -168,9 +170,11 @@ export const autreAujourdhui = (l = lien.valeur) => (l?.jours || []).find((x) =>
 
 // ---------- La fidélité ----------
 // Les sept derniers jours et les trente derniers, pour chacun et pour les deux. Aucun classement, aucun reproche.
-export function fidelite(l = lien.valeur, mes = mesHeures.valeur) {
+export function fidelite(l = lien.valeur, mes = mesHeures.valeur, v = pq.valeur) {
   const moi = l?.moi || 'mari', autre = AUTRE[moi], fini = { [moi]: new Map(mes.filter((x) => x.fin).map((x) => [x.date, x])), [autre]: new Map() };
   for (const x of l?.jours || []) if (x.fin) fini[x.role].set(x.date, x);
+  // Les jours cochés avant que les heures ne soient notées comptent aussi.
+  for (const [k, d] of Object.entries(v?.dates || {})) if (k.startsWith(ID + '-') && !k.endsWith('-0') && !fini[moi].has(d)) fini[moi].set(d, { date: d });
   const jour = (k) => { const d = new Date(); d.setDate(d.getDate() - k); return aujourdhui(d); };
   const semaine = Array.from({ length: 7 }, (_, k) => jour(6 - k)), mois = Array.from({ length: 30 }, (_, k) => jour(k));
   const deux = (d) => fini.mari.has(d) && fini.epouse.has(d), compter = (t, f) => t.filter(f).length;

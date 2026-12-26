@@ -10,6 +10,14 @@
       "image": "/assets/photos/an-2027-volant.webp"
     },
     {
+      "id": "2026-12-26-couple-annee",
+      "date": "2026-12-26",
+      "titre": "Une année entière de prière à deux",
+      "texte": "Prier en couple a maintenant une prière pour chaque jour de l'année. Vous ouvrez, vous priez. À minuit, la suivante s'ouvre. Sur l'accueil, vous voyez où en est votre prière, la tienne et celle de ton conjoint si vos téléphones sont reliés.",
+      "lien": "#/priere/couple",
+      "image": "/assets/famille-quotidien/couple-en-priere.webp"
+    },
+    {
       "id": "2026-12-26-couple-deux-telephones",
       "date": "2026-12-26",
       "titre": "Prier en couple, même loin l'un de l'autre",

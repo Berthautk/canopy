@@ -1,17 +1,19 @@
 // Prier en couple : relier les deux téléphones, lire ensemble, prier phase après phase, et voir la fidélité de chacun.
 import { useState, useEffect, useRef } from 'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
 import { useSignal } from '../../outils/signal.js';
 import { copier } from '../../outils/partage.js';
 import { voix, lireAVoixHaute, arreterVoix } from '../../audio/voix.js';
-import { adapter, profilDe, aujourdhui, faitsDe } from '../../donnees/pourQuelquun.js';
+import { adapter, profilDe, aujourdhui, retirer, pq } from '../../donnees/pourQuelquun.js';
+import { chargerProgramme, POUR_QUELQUUN } from '../../donnees/contenu.js';
+import { leJour } from '../../outils/jour.js';
 import { noterPriere } from '../../donnees/priere.js';
 import { compter } from '../../donnees/mesure.js';
 import { extraireCode, formaterCode } from '../../donnees/suivi.js';
-import { lien, mesHeures, AUTRE, prenomDe, direHeure, creerLien, rejoindre, synchroniser, ouvrirPriere, finirPriere, maFinDuJour, autreAujourdhui, envoyerPlace, appeler, rouvrir, quitter, oublierArret, notifsPossibles, prevu, proposer, accepter, prochain, agenda, dureeNuit, minutesDe, dateDe, NUITS, activerNotifs, couperNotifs, fidelite } from '../../donnees/couple.js';
+import { lien, mesHeures, heure, AUTRE, prenomDe, direHeure, creerLien, rejoindre, synchroniser, ouvrirPriere, finirPriere, maFinDuJour, autreAujourdhui, envoyerPlace, appeler, rouvrir, quitter, oublierArret, notifsPossibles, prevu, proposer, accepter, prochain, agenda, dureeNuit, minutesDe, NUIT, estNuit, nomSoiree, ficheSoiree, jourDe, fichierDe, activerNotifs, couperNotifs, fidelite } from '../../donnees/couple.js';
 
 const ID = 'couple-31';
 const BENEDICTION = "Que l’Éternel te bénisse, et qu’il te garde ! Que l’Éternel fasse luire sa face sur toi, et qu’il t’accorde sa grâce ! Que l’Éternel tourne sa face vers toi, et qu’il te donne la paix ! (Nombres 6.24-26)";
@@ -103,10 +105,9 @@ export function LienCouple({ c }) {
 }
 
 // ---------- L'autre, aujourd'hui ----------
-export function AutreAujourdhui({ c }) {
+export function AutreAujourdhui({ c, bouton = true }) {
   const l = useSignal(lien); useSignal(mesHeures);
   const [att, setAtt] = useState(false);
-  useEffect(() => { synchroniser(); const t = setInterval(() => !document.hidden && synchroniser(), 60000); return () => clearInterval(t); }, []);
   if (!l?.relie) return null;
   const a = prenomDe(AUTRE[l.moi], c), x = autreAujourdhui(l), fini = maFinDuJour();
   const inviter = async () => {
@@ -117,16 +118,15 @@ export function AutreAujourdhui({ c }) {
   return (
     <section class="carte bloc cp-autre">
       <p class="cp-autre__etat"><i class={x?.fin ? 'cp-point cp-point--fini' : x ? 'cp-point cp-point--ici' : 'cp-point'} />
-        <span>{x?.fin ? <><b>{a} a prié aujourd'hui.</b> Terminé à {direHeure(x.fin)}.</> : x ? <><b>{a} a ouvert la prière.</b> À {direHeure(x.debut)}.</> : <><b>{a} n'a pas encore ouvert la prière.</b></>}</span></p>
+        <span>{x?.fin ? <><b>{a} a prié aujourd'hui.</b> Terminé à {direHeure(x.fin)}.{fini ? '' : ' À ton tour.'}</> : x ? <><b>{a} a ouvert la prière.</b> À {direHeure(x.debut)}.</> : <b>{a} n'a pas encore ouvert la prière.</b>}</span></p>
       {fini && x?.fin ? <p class="cp-encourage">Vous avez prié tous les deux aujourd'hui. Merci, Seigneur.</p>
-        : !x?.fin && <button class="bouton bouton--contour" style="width:100%" disabled={att} onClick={inviter}><Icone nom="cloche" taille={18} /> Dire à {a} : « Je t'attends »</button>}
+        : bouton && !x?.fin && <button class="bouton bouton--contour" style="width:100%" disabled={att} onClick={inviter}><Icone nom="cloche" taille={18} /> Dire à {a} : « Je t'attends »</button>}
       {!l.notif && notifsPossibles() && Notification.permission !== 'denied' && <button class="lien" style="margin-top:10px" disabled={att} onClick={async () => { setAtt(true); try { await activerNotifs(); notifier('Notifications activées.'); } catch (e) { notifier(e.message); } finally { setAtt(false); } }}>Être prévenu quand {a} prie</button>}
     </section>);
 }
 
 // ---------- Le rendez-vous : la même heure chaque jour, et les nuits de prière ----------
 const SEMAINE = [[1, 'Lun'], [2, 'Mar'], [3, 'Mer'], [4, 'Jeu'], [5, 'Ven'], [6, 'Sam'], [0, 'Dim']];
-const NOMS_NUITS = { 6: 'Remercier et bénir', 13: 'La liberté', 20: 'L\'appel et l\'avenir', 27: 'Reconnaissance et consécration' };
 const direH = (h) => direHeure(h).replace(/\u00a000$/, '');
 const direDuree = (m) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''}`);
 const direJours = (l) => (l.length === 7 ? 'tous les jours' : SEMAINE.filter(([j]) => l.includes(j)).map(([, t]) => t.toLowerCase()).join(', '));
@@ -138,7 +138,9 @@ export function RendezVous({ c }) {
   useEffect(() => { const t = setInterval(() => battre((x) => x + 1), 30000); return () => clearInterval(t); }, []);
   const faire = async (f, dit) => { setAtt(true); try { await f(); dit && notifier(dit); setEdit(null); } catch (e) { notifier(e.message); } finally { setAtt(false); } };
   const suivant = prochain(p), min = suivant && Math.ceil((suivant.d - Date.now()) / 6e4);
-  const faits = faitsDe(ID), neuve = { quoi: 'nuit', date: samedi(), debut: '22:00', fin: '01:00', fiche: NUITS.find((n) => !faits.includes(n)) || 6 };
+  const neuve = { quoi: 'nuit', date: samedi(), debut: '22:00', fin: '01:00' }, louange = p.nuit && !estNuit(p.nuit.fiche);
+  const tropTard = edit?.quoi === 'nuit' && edit.date && edit.debut && edit.fin && !prochain({ nuit: { ...edit, ok: true } });
+  const genre = (l) => setEdit({ ...edit, louange: l, ...(l ? { debut: '20:00', fin: '21:00' } : { debut: '22:00', fin: '01:00' }) });
   const etat = (quoi, x, dire) => !x ? null : relie && !x.ok && x.par !== l.moi
     ? <><p class="cp-rdv"><b>{a} propose {dire}.</b></p><button class="bouton bouton--or" style="width:100%" disabled={att} onClick={() => faire(() => accepter(quoi), 'C\'est convenu.')}>D'accord</button></>
     : <><p class="cp-rdv"><b>{dire.replace(/^./, (y) => y.toUpperCase())}</b>{relie && !x.ok && <span>{a} doit encore répondre.</span>}</p>
@@ -148,25 +150,25 @@ export function RendezVous({ c }) {
   return (
     <section class="carte bloc cp-lien cp-rendezvous">
       <h2>Votre rendez-vous.</h2>
-      {suivant && <p class="cp-compte">{min <= 0 ? <b>{suivant.nuit ? 'Votre nuit de prière a commencé.' : 'C\'est votre heure.'}</b> : <>{suivant.nuit ? 'Nuit de prière dans' : 'On se retrouve dans'} <b>{min < 60 ? `${min} min` : min < 1440 ? `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, '0')}` : `${Math.floor(min / 1440)} jour${min >= 2880 ? 's' : ''}`}</b></>}</p>}
+      {suivant && <p class="cp-compte">{min <= 0 ? <b>{suivant.nuit ? `Votre ${nomSoiree(suivant.nuit.fiche).toLowerCase()} a commencé.` : 'C\'est votre heure.'}</b> : <>{suivant.nuit ? nomSoiree(suivant.nuit.fiche) + ' dans' : 'On se retrouve dans'} <b>{min < 60 ? `${min} min` : min < 1440 ? `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, '0')}` : `${Math.floor(min / 1440)} jour${min >= 2880 ? 's' : ''}`}</b></>}</p>}
       {edit?.quoi === 'rdv' ? <><label class="pq-question" for="cp-heure">À quelle heure ?</label><input id="cp-heure" type="time" class="champ" value={edit.heure} onInput={(x) => setEdit({ ...edit, heure: x.currentTarget.value })} />
         <p class="pq-question">Quels jours ?</p><div class="chips cp-jours">{SEMAINE.map(([j, t]) => <button type="button" class={'chip' + (edit.jours.includes(j) ? ' chip--actif' : '')} aria-pressed={edit.jours.includes(j)} onClick={() => setEdit({ ...edit, jours: edit.jours.includes(j) ? edit.jours.filter((y) => y !== j) : [...edit.jours, j].sort() })}>{t}</button>)}</div>
         {Boutons({ heure: edit.heure, jours: edit.jours }, edit.heure && edit.jours.length)}</>
         : <>{p.rdv ? etat('rdv', p.rdv, `${direH(p.rdv.heure)}, ${direJours(p.rdv.jours)}`) : <p class="pq-p" style="margin-top:0">Choisissez une heure, et retrouvez-vous chaque jour devant Dieu, où que vous soyez.</p>}
           <button class={'bouton ' + (p.rdv ? 'bouton--contour' : 'bouton--or')} style="width:100%;margin-top:8px" onClick={() => setEdit({ quoi: 'rdv', heure: p.rdv?.heure || '21:00', jours: p.rdv?.jours || [0, 1, 2, 3, 4, 5, 6] })}>{p.rdv ? 'Changer l\'heure' : 'Choisir notre heure'}</button></>}
-      <h3 class="cp-sous"><Icone nom="lune" taille={20} /> Nuit de prière</h3>
-      {edit?.quoi === 'nuit' ? <><label class="pq-question" for="cp-date">Quel soir ?</label><input id="cp-date" type="date" class="champ" min={aujourdhui()} value={edit.date} onInput={(x) => setEdit({ ...edit, date: x.currentTarget.value })} />
+      <h3 class="cp-sous"><Icone nom={louange ? 'musique' : 'lune'} taille={20} /> {louange ? 'Soirée de louange' : 'Nuit de prière'}</h3>
+      {edit?.quoi === 'nuit' ? <><div class="segments" style="margin-bottom:4px" role="group" aria-label="Nuit ou soirée"><button type="button" aria-pressed={!edit.louange} onClick={() => genre(false)}>Nuit de prière</button><button type="button" aria-pressed={!!edit.louange} onClick={() => genre(true)}>Soirée de louange</button></div><label class="pq-question" for="cp-date">Quel soir ?</label><input id="cp-date" type="date" class="champ" min={aujourdhui()} value={edit.date} onInput={(x) => setEdit({ ...edit, date: x.currentTarget.value })} />
         <p class="pq-question">De quelle heure à quelle heure ?</p>
-        <div class="chips">{[['22:00', '00:00'], ['22:00', '01:00'], ['22:00', '04:30']].map(([d, f]) => { const oui = edit.debut === d && edit.fin === f; return <button type="button" class={'chip' + (oui ? ' chip--actif' : '')} aria-pressed={oui} onClick={() => setEdit({ ...edit, debut: d, fin: f })}>{direH(d)} à {f === '00:00' ? 'minuit' : direH(f)}</button>; })}</div>
+        <div class="chips">{(edit.louange ? [['20:00', '21:00'], ['21:00', '22:00'], ['20:00', '22:00']] : [['22:00', '00:00'], ['22:00', '01:00'], ['22:00', '04:30']]).map(([d, f]) => { const oui = edit.debut === d && edit.fin === f; return <button type="button" class={'chip' + (oui ? ' chip--actif' : '')} aria-pressed={oui} onClick={() => setEdit({ ...edit, debut: d, fin: f })}>{direH(d)} à {f === '00:00' ? 'minuit' : direH(f)}</button>; })}</div>
         <div class="cp-deux"><label>Début<input type="time" class="champ" value={edit.debut} onInput={(x) => setEdit({ ...edit, debut: x.currentTarget.value })} /></label><label>Fin<input type="time" class="champ" value={edit.fin} onInput={(x) => setEdit({ ...edit, fin: x.currentTarget.value })} /></label></div>
-        {edit.debut && edit.fin && edit.debut !== edit.fin && <p class="ligne__desc" style="margin:8px 0 0">{direDuree(dureeNuit(edit))} de prière. Le temps est partagé entre toutes les phases.</p>}
-        <p class="pq-question">Le thème de la nuit</p><div class="chips">{NUITS.map((n) => <button type="button" class={'chip' + (edit.fiche === n ? ' chip--actif' : '')} aria-pressed={edit.fiche === n} onClick={() => setEdit({ ...edit, fiche: n })}>{NOMS_NUITS[n]}</button>)}</div>
-        {Boutons({ date: edit.date, debut: edit.debut, fin: edit.fin, fiche: edit.fiche }, edit.date >= aujourdhui() && edit.debut && edit.fin && edit.debut !== edit.fin)}</>
-        : p.nuit ? <>{passee ? <p class="cp-rdv"><b>Le moment prévu est passé.</b><span>Choisissez un autre soir quand vous serez prêts.</span></p> : <>{etat('nuit', p.nuit, direNuit(p.nuit))}<p class="ligne__desc" style="margin:8px 0 0">{NOMS_NUITS[p.nuit.fiche]}</p></>}
-          {!passee && suivant?.nuit && min <= 60 && <a class="bouton bouton--or" style="width:100%;margin-top:8px" href={'#/priere/couple/' + p.nuit.fiche}><Icone nom="lune" taille={18} /> Entrer dans la nuit de prière</a>}
-          <button class="bouton bouton--contour" style="width:100%;margin-top:8px" onClick={() => setEdit({ quoi: 'nuit', ...p.nuit, ...(passee ? { date: samedi() } : {}) })}>Changer cette nuit</button>
-          <button class="lien" style="margin-top:12px" disabled={att} onClick={() => faire(() => proposer('nuit', null), 'La nuit est retirée.')}>Retirer cette nuit</button></>
-        : <><p class="pq-p" style="margin-top:0">Un week-end, trois heures ou presque toute la nuit : c'est vous qui décidez.</p><button class="bouton bouton--contour" style="width:100%" onClick={() => setEdit(neuve)}>Programmer une nuit</button></>}
+        {edit.debut && edit.fin && edit.debut !== edit.fin && <p class="ligne__desc" style="margin:8px 0 0">{direDuree(dureeNuit(edit))} {edit.louange ? 'de louange, sans rien demander.' : 'de prière. Le temps est partagé entre toutes les phases.'}</p>}
+        {tropTard && <p class="cp-erreur" role="alert">Cette heure est déjà passée. Choisissez un autre soir.</p>}
+        {Boutons({ date: edit.date, debut: edit.debut, fin: edit.fin, fiche: ficheSoiree(edit.date, edit.louange) }, edit.date && edit.debut && edit.fin && edit.debut !== edit.fin && !tropTard)}</>
+        : p.nuit ? <>{passee ? <p class="cp-rdv"><b>Le moment prévu est passé.</b><span>Choisissez un autre soir quand vous serez prêts.</span></p> : etat('nuit', p.nuit, direNuit(p.nuit))}
+          {!passee && suivant?.nuit && min <= 60 && <a class="bouton bouton--or" style="width:100%;margin-top:8px" href="#/priere/couple/nuit"><Icone nom={louange ? 'musique' : 'lune'} taille={18} /> {louange ? 'Entrer dans la louange' : 'Entrer dans la nuit de prière'}</a>}
+          <button class="bouton bouton--contour" style="width:100%;margin-top:8px" onClick={() => setEdit({ quoi: 'nuit', ...p.nuit, louange, ...(passee ? { date: samedi() } : {}) })}>Changer ce moment</button>
+          <button class="lien" style="margin-top:12px" disabled={att} onClick={() => faire(() => proposer('nuit', null), 'C\'est retiré.')}>Retirer ce moment</button></>
+        : <><p class="pq-p" style="margin-top:0">Un week-end, trois heures ou presque toute la nuit : c'est vous qui décidez.</p><button class="bouton bouton--contour" style="width:100%" onClick={() => setEdit(neuve)}>Programmer une nuit ou une soirée</button></>}
     </section>);
 }
 
@@ -198,25 +200,53 @@ export function Fidelite({ c }) {
     </section>);
 }
 
-// ---------- La fiche du jour : d'abord le texte à lire ensemble, puis la prière ----------
-export function JourCouple({ j, n, fait }) {
-  const l = useSignal(lien), c = profilDe(ID), a = (t, cit) => adapter(t, c, cit), v = useSignal(voix), [prier, setPrier] = useState(false);
+// ---------- La prière d'aujourd'hui : d'abord le texte à lire ensemble, puis la prière ----------
+export function useProgramme(id) {
+  const [d, setD] = useState(null);
+  useEffect(() => { let ok = true; setD(null); chargerProgramme(id).then((x) => ok && setD({ ...x, de: id })).catch(() => ok && setD({ de: id, erreur: true })); return () => { ok = false; }; }, [id]);
+  return d?.de === id ? d : null;
+}
+const Attente = ({ d }) => <div class="page"><p class={d ? 'verset__erreur' : 'verset__attente'} style="margin-top:16px">{d ? 'Cette prière n\'est pas encore sur ton téléphone. Connecte-toi une fois à internet pour l\'ouvrir.' : 'Chargement…'}</p></div>;
+
+// #/priere/couple : la prière du jour, et rien d'autre à choisir. À minuit, la suivante la remplace, sauf si le couple est en train de prier.
+export function EcranCouple({ page, fiche, modifier }) {
+  useSignal(leJour); const l = useSignal(lien), [gele, setGele] = useState('');
+  useEffect(() => { if (!l?.cle) return; synchroniser(); const t = setInterval(() => !document.hidden && synchroniser(), 60000); return () => clearInterval(t); }, [l?.cle]);
+  const c = profilDe(ID), date = gele || aujourdhui(), d = useProgramme(fichierDe(date));
+  if (page === 'nous') return <NotreCouple c={c} modifier={modifier} />;
+  if (page === 'nuit') return <Soiree fiche={fiche} />;
+  const j = d?.jours?.find((x) => x.n === jourDe(date));
+  return j ? <JourCouple key={date} {...{ j, n: j.n, date }} occuper={(oui) => setGele(oui ? date : '')} /> : <Attente d={d} />;
+}
+// La nuit de prière ou la soirée de louange que le couple a programmée. Elle reste la même jusqu'à la fin, même après minuit.
+function Soiree({ fiche }) {
+  const [x] = useState(() => { const p = prevu.valeur.nuit; return p && (!fiche || p.fiche === fiche) ? { fiche: p.fiche, date: p.date <= aujourdhui() ? p.date : aujourdhui(), nuit: p } : { fiche: fiche || ficheSoiree(aujourdhui()), date: aujourdhui(), nuit: null }; });
+  const d = useProgramme(ID), j = d?.jours?.find((y) => y.n === x.fiche);
+  return j ? <JourCouple j={j} n={x.fiche} date={x.date} nuit={x.nuit} /> : <Attente d={d} />;
+}
+
+function JourCouple({ j, n, date, nuit = null, occuper }) {
+  const l = useSignal(lien), c = profilDe(ID), a = (t, cit) => adapter(t, c, cit), v = useSignal(voix), [prier, setPrier] = useState(false), pr = useSignal(prevu);
   useSignal(mesHeures);
-  const lit = n % 2 ? c.nom : c.conjoint, benit = n % 2 ? c.conjoint : c.nom, normal = j.type === 'normal';
-  const pr = useSignal(prevu), nuit = pr.nuit?.fiche === n ? pr.nuit : null, [date] = useState(() => dateDe(n));
-  const autre = l?.relie && prenomDe(AUTRE[l.moi], c), x = l?.relie && autreAujourdhui(l), maFin = maFinDuJour();
-  // Ouvrir la fiche d'un jour déjà passé, pour la relire, ne prévient personne.
-  const aFaire = (nuit && !fait) || (!maFin && (!fait || (x?.fin && x.jour === n)));
-  useEffect(() => { if (aFaire && !(nuit && nuit.date > aujourdhui())) ouvrirPriere(n, date); return arreterVoix; }, [n]);
+  const lit = n % 2 ? c.nom : c.conjoint, benit = n % 2 ? c.conjoint : c.nom, normal = j.type === 'normal', numero = normal ? n : NUIT + n;
+  const maFin = normal ? maFinDuJour() : null, moment = prochain(pr), bientot = normal && moment?.nuit && moment.d - Date.now() < 36e5;
+  const attend = l?.relie && ['rdv', 'nuit'].some((q) => pr[q] && !pr[q].ok && pr[q].par !== l.moi), autre = l?.relie ? prenomDe(AUTRE[l.moi], c) : '';
+  // Une soirée ouverte avant l'heure, pour la lire, ne prévient personne. La prière du jour est notée après quelques secondes de lecture.
+  const aFaire = normal ? !maFin : !nuit || Date.now() > new Date(`${nuit.date}T${nuit.debut}`) - 36e5;
+  const noter = () => { if (aFaire) ouvrirPriere(numero, date); };
+  useEffect(() => { const t = setTimeout(noter, 12000); return () => { clearTimeout(t); arreterVoix(); }; }, []);
+  const ouvrir = (oui) => { occuper?.(oui); setPrier(oui); if (oui) { arreterVoix(); noter(); } };
   const phases = j.phases.map((p, k) => ({ ...p, titre: a(p.titre), points: [...p.points.map((t) => a(t)), ...(normal && k === j.phases.length - 1 ? [BENEDICTION] : [])] }));
-  const lire = `Jour ${n}. ${a(j.titre)}. ` + (normal ? `Texte du jour, ${j.ref} : ${a(j.citation, true)} ${a(j.partage)} Ce que nous contemplons de Dieu : ${a(j.contemple)} À vous dire : ${a(j.question)}` : [j.intro, j.comment].filter(Boolean).map((t) => a(t)).join(' '));
+  const lire = `${a(j.titre)} ` + (normal ? `Texte du jour, ${j.ref} : ${a(j.citation, true)} ${a(j.partage)} Ce que nous contemplons de Dieu : ${a(j.contemple)} À vous dire : ${a(j.question)}` : [j.intro, j.comment].filter(Boolean).map((t) => a(t)).join(' '));
   const enLecture = v.id === 'cp-lire' && v.lecture;
   return (
     <div class="page pq-texte cp-jour">
-      <p class="pq-jour__phase">Jour {n} sur 31 · {c.nom} et {c.conjoint}</p>
+      <p class="pq-jour__phase">{normal ? quand(date).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, (x) => x.toUpperCase()) : nomSoiree(n)} · {c.nom} et {c.conjoint}</p>
       <h2 class="pq-jour__titre">{a(j.titre)}</h2>
-      {x && !x.fin && !maFin && <p class="cp-autre__etat cp-bandeau"><i class="cp-point cp-point--ici" /><span><b>{autre} est dans la prière.</b> Depuis {direHeure(x.debut)}.</span></p>}
-      {x?.fin && !maFin && <p class="cp-autre__etat cp-bandeau"><i class="cp-point cp-point--fini" /><span><b>{autre} a terminé à {direHeure(x.fin)}.</b> À ton tour.</span></p>}
+      {maFin && <p class="cp-autre__etat cp-bandeau"><i class="cp-point cp-point--fini" /><span><b>{l?.relie ? 'Tu as prié' : 'Vous avez prié'} aujourd'hui, à {direHeure(maFin.fin)}.</b> Une nouvelle prière s'ouvre à minuit.</span></p>}
+      {bientot && <a class="bouton bouton--or" style="width:100%;margin:10px 0" href="#/priere/couple/nuit"><Icone nom={estNuit(moment.nuit.fiche) ? 'lune' : 'musique'} taille={20} /> Entrer dans votre {nomSoiree(moment.nuit.fiche).toLowerCase()}</a>}
+      {attend && normal && <a class="mq-ligne" href="#/priere/couple/nous"><Vignette image="f-prier-proche" /><span><b>{autre} te propose un rendez-vous</b><small>Regarde et réponds</small></span><Icone nom="chevron" taille={20} /></a>}
+      <AutreAujourdhui c={c} bouton={normal} />
       <h3 class="cp-etape"><i>1</i> {normal ? 'Lisez ensemble' : 'Avant de commencer'}</h3>
       <button class="bouton bouton--contour cp-ecouter" onClick={() => (enLecture ? arreterVoix() : lireAVoixHaute('cp-lire', [{ texte: lire }]))}><Icone nom={enLecture ? 'pause' : 'son'} taille={18} /> {enLecture ? 'Arrêter' : 'Écouter'}</button>
       {normal ? <section class="carte bloc cp-lecture">
@@ -229,16 +259,60 @@ export function JourCouple({ j, n, fait }) {
       </section> : <section class="carte bloc cp-lecture"><p style="margin-top:0"><TexteRefs texte={a(j.intro)} /></p>{j.comment && <p>{a(j.comment)}</p>}
         {j.type === 'nuit' && <p class="cp-contemple"><b>Vous travaillez demain, ou les enfants sont petits ?</b> Choisissez la version courte, puis couchez-vous en paix. Dieu regarde le cœur, pas l'horloge.</p>}</section>}
       <h3 class="cp-etape"><i>2</i> Priez ensemble</h3>
-      <button class="bouton bouton--or" style="width:100%" onClick={() => { arreterVoix(); setPrier(true); }}><Icone nom="priere" taille={20} /> Entrer dans la prière</button>
+      <button class={'bouton ' + (maFin ? 'bouton--contour' : 'bouton--or')} style="width:100%" onClick={() => ouvrir(true)}><Icone nom="priere" taille={20} /> {maFin ? 'Prier encore' : 'Entrer dans la prière'}</button>
       <p class="ligne__desc" style="margin:10px 4px">Vous êtes loin l'un de l'autre ? Appelez-vous, puis entrez dans la prière.{l?.relie ? ' Vos deux écrans avancent ensemble.' : ''}</p>
-      <details class="carte bloc pq-comment"><summary><Icone nom="liste" taille={18} /> Tous les sujets, phase par phase</summary>
+      <details class="carte bloc pq-comment"><summary><Icone nom="liste" taille={18} /> Tous les sujets d'aujourd'hui</summary>
         {phases.map((p, k) => <section class="pq-creneau"><h4 class="pq-moment">{k + 1} · {p.titre}</h4>{p.refs && <p class="ligne__desc"><TexteRefs texte={p.refs} /></p>}<ul class="pq-liste">{p.points.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></section>)}
         {phases.some((p) => p.id === 'combat') && <p class="source-mention">Les prières de combat s'inspirent aussi de celles de l'évangéliste Sophonie Blaise, ministère Amoureux de Jésus, avec son autorisation.</p>}</details>
       {j.lecture && <p class="pq-p"><b>Avant demain, lisez ensemble :</b> <TexteRefs texte={j.lecture} />.</p>}
-      {(maFin?.jour === n || (fait && !aFaire)) && <p class="carte bloc" style="text-align:center"><Icone nom="verifie" /> Jour {n} prié{maFin?.jour === n ? ` à ${direHeure(maFin.fin)}` : ''}.</p>}
-      <a class="bouton bouton--contour" href="#/priere/couple" style="width:100%;margin-top:10px">Retour</a>
-      {prier && <SeanceCouple {...{ n, phases, c, lit, benit, normal, type: j.type, lecture: j.lecture, nuit, date, compte: aFaire, fermer: () => setPrier(false) }} />}
+      {normal ? <a class="mq-ligne cp-nous" href="#/priere/couple/nous"><Vignette image="f-accompagner" /><span><b>Notre couple</b><small>{l?.relie ? 'Rendez-vous, nuit de prière, fidélité' : 'Relier nos deux téléphones, choisir notre heure'}</small></span><Icone nom="chevron" taille={20} /></a>
+        : <a class="bouton bouton--contour" href="#/priere/couple" style="width:100%;margin-top:10px">Retour</a>}
+      {prier && <SeanceCouple {...{ n: numero, cle: 'couple-' + (normal ? date : 'soiree-' + n), phases, c, lit, benit, normal, type: j.type, lecture: j.lecture, nuit, date, compte: aFaire, fermer: () => ouvrir(false) }} />}
     </div>);
+}
+
+// Tout le reste, sur une page à part : relier, s'accorder sur une heure, programmer une nuit, voir sa fidélité.
+function NotreCouple({ c, modifier }) {
+  const l = useSignal(lien), [arret, setArret] = useState(false), e = POUR_QUELQUUN.etapes.find((x) => x.id === ID);
+  return (
+    <div class="page">
+      <h2 class="titre-section">{c.nom} et {c.conjoint}</h2>
+      {l?.relie ? <><RendezVous c={c} /><Fidelite c={c} /><LienCouple c={c} /></> : <><LienCouple c={c} /><RendezVous c={c} /><Fidelite c={c} /></>}
+      <details class="carte bloc pq-comment"><summary><Icone nom="info" taille={18} /> Comment ça marche ?</summary><p class="pq-p">{e.description}</p>{e.intro.map((b) => (b.t === 'h' ? <h3 class="pq-sous">{b.x}</h3> : <p class={b.t === 'li' ? 'pq-li' : 'pq-p'}><TexteRefs texte={b.x} /></p>))}</details>
+      <a class="bouton bouton--or" style="width:100%;margin-top:10px" href="#/priere/couple"><Icone nom="priere" taille={20} /> La prière d'aujourd'hui</a>
+      <button class="bouton bouton--contour" style="width:100%;margin-top:8px" onClick={modifier}>Changer nos prénoms</button>
+      {arret ? <div class="pq-attente" style="display:grid;margin-top:10px"><span>Prier en couple quittera ton accueil. Tes autres prières ne changent pas.</span><button class="bouton bouton--contour" onClick={async () => { if (l) { try { await quitter(); } catch (x) { return notifier(x.message); } } retirer(ID); location.hash = '#/priere'; }}>Oui, arrêter</button><button class="lien" onClick={() => setArret(false)}>Non, continuer</button></div>
+        : <button class="lien" style="display:block;margin:12px auto 0" onClick={() => setArret(true)}>Arrêter de prier en couple</button>}
+    </div>);
+}
+
+// ---------- Sur l'accueil : où en est la prière de cette personne, ou des deux ----------
+export function CarteCouple() {
+  const v = useSignal(pq), c = profilDe(ID, v), l = useSignal(lien), m = useSignal(mesHeures), pr = useSignal(prevu); useSignal(leJour);
+  const [, battre] = useState(0);
+  useEffect(() => { if (!c) return; const t = setInterval(() => { battre((x) => x + 1); if (l?.cle && !document.hidden) synchroniser(); }, 60000); return () => clearInterval(t); }, [!!c, l?.cle]);
+  if (!c) return null;
+  const f = fidelite(l, m, v), relie = !!l?.relie, auj = aujourdhui(), roles = relie ? [f.moi, f.autre] : [f.moi];
+  const mien = [...m, ...(l?.jours || []).filter((x) => x.role === f.moi)].filter((x) => x.date === auj), pour = { [f.moi]: mien.find((x) => x.fin) || mien[0], [f.autre]: relie ? autreAujourdhui(l) : null };
+  const moiFini = !!pour[f.moi]?.fin, autreFini = !!pour[f.autre]?.fin, p = prochain(pr), min = p && Math.ceil((p.d - Date.now()) / 6e4);
+  const etat = (x) => (x?.fin ? `A prié à ${direHeure(x.fin)}` : x ? `En prière depuis ${direHeure(x.debut)}` : 'Pas encore aujourd\'hui');
+  const nb = (r) => f.semaine.filter((d) => f.a(r, d)).length;
+  const dans = p && (p.nuit || min > 0 || !moiFini) && (min <= 0 ? (p.nuit ? `Votre ${nomSoiree(p.nuit.fiche).toLowerCase()} a commencé.` : 'C\'est votre heure de prière.') : `${p.nuit ? nomSoiree(p.nuit.fiche) : 'Prochain rendez-vous'} ${min < 60 ? `dans ${min} min` : p.d.toDateString() === new Date().toDateString() ? `à ${direHeure(heure(p.d))}` : p.d.toLocaleDateString('fr-FR', { weekday: 'long' }) + ' à ' + direHeure(heure(p.d))}`);
+  return (
+    <section class="cp-accueil" aria-label="Notre prière à deux">
+      <div class="mq-equipe__entete"><h2 class="mq-titre">Notre prière à deux.</h2><a href="#/priere/couple/nous">Notre couple ›</a></div>
+      <div class="mq-carte cp-accueil__carte">
+        <div class="cp-accueil__gens">{roles.map((r) => <p><i class={'cp-point' + (pour[r]?.fin ? ' cp-point--fini' : pour[r] ? ' cp-point--ici' : '')} /><span><b>{relie ? prenomDe(r, c) : `${c.nom} et ${c.conjoint}`}</b><small>{!relie && pour[r]?.fin ? `Vous avez prié à ${direHeure(pour[r].fin)}` : etat(pour[r])}</small></span></p>)}</div>
+        <div class="cp-semaine" role="img" aria-label={roles.map((r) => `${relie ? prenomDe(r, c) : 'Prière'} : ${nb(r)} jours sur 7`).join('. ')}>
+          <span />{f.semaine.map((d) => <small>{JOURS[quand(d).getDay()]}</small>)}
+          {roles.map((r) => [<b>{relie ? prenomDe(r, c) : 'Prié'}</b>, ...f.semaine.map((d) => <i class={f.a(r, d) ? (relie && f.deux(d) ? 'cp-j cp-j--deux' : 'cp-j cp-j--un') : 'cp-j'}>{f.a(r, d) && <Icone nom="verifie" taille={14} />}</i>)])}
+        </div>
+        <p class="cp-accueil__mot"><span>{relie ? <><b>{f.semaineDeux}</b> {f.semaineDeux > 1 ? 'jours' : 'jour'} à deux cette semaine · <b>{f.moisDeux}</b> en trente jours</> : <><b>{nb(f.moi)}</b> {nb(f.moi) > 1 ? 'jours' : 'jour'} cette semaine · <b>{f.mois[f.moi]}</b> en trente jours</>}</span></p>
+        {dans && <p class="cp-accueil__mot"><Icone nom={p.nuit ? 'lune' : 'cloche'} taille={18} /> <span>{dans}</span></p>}
+        {moiFini ? <p class="cp-encourage">{relie ? (autreFini ? 'Vous avez prié tous les deux aujourd\'hui. Merci, Seigneur.' : `Tu as prié. ${prenomDe(f.autre, c)} peut encore te rejoindre aujourd'hui.`) : 'C\'est fait pour aujourd\'hui. Une nouvelle prière s\'ouvre à minuit.'}</p>
+          : <a class="mq-bouton" href={p?.nuit && min <= 60 ? '#/priere/couple/nuit' : '#/priere/couple'}><Icone nom="priere" taille={22} /> {autreFini ? 'Prier à mon tour' : pour[f.autre] ? `Rejoindre ${prenomDe(f.autre, c)}` : 'Prier maintenant'}</a>}
+      </div>
+    </section>);
 }
 
 // Chaque phase s'ouvre par son propre écran, puis ses sujets viennent un par un.
@@ -249,14 +323,14 @@ const APPEL = {
 const RE_REF = /\s*\(((?:[123] )?[A-ZÉ][a-zéèêïëô]+ \d+[.:][^()]*)\)/;
 const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
-function SeanceCouple({ n, phases, c, lit, benit, normal, type, lecture, nuit, date, compte: compte0, fermer }) {
+function SeanceCouple({ n, cle, phases, c, lit, benit, normal, type, lecture, nuit, date, compte: compte0, fermer }) {
   const [compte] = useState(compte0);
   useConcentre();
   const l = useSignal(lien), v = useSignal(voix), relie = !!l?.relie, autre = relie ? prenomDe(AUTRE[l.moi], c) : '', moi = relie ? prenomDe(l.moi, c) : '';
   // La liste complète : un écran d'entrée, puis les sujets de la phase. Le numéro « k » est le même sur les deux téléphones, quelle que soit la durée choisie.
   const toutes = phases.flatMap((p, x) => [{ phase: x, entree: true }, ...p.points.map((t, y) => ({ phase: x, t, y }))]).map((s, k) => ({ ...s, k }));
   const courtes = toutes.filter((s) => s.entree || s.y < (phases[s.phase].id === 'combat' ? 3 : 1) || (normal && s.phase === phases.length - 1));
-  const nb = (x) => x.filter((s) => !s.entree).length, cle = 'couple-' + n;
+  const nb = (x) => x.filter((s) => !s.entree).length;
   const [reprise] = useState(() => { const p = lireProgres(cle); return p?.k > 0 && p.k < toutes.length && Date.now() - p.date < 864e5 ? p : null; });
   const [reg, setReg] = useState(null), [k, setK] = useState(0), [reste, setReste] = useState(0), [fini, setFini] = useState(false), [pause, setPause] = useState(false);
   const [place, setPlace] = useState(null);
@@ -264,7 +338,7 @@ function SeanceCouple({ n, phases, c, lit, benit, normal, type, lecture, nuit, d
   const slides = reg?.mode === 'courte' ? courtes : toutes, i = Math.max(0, slides.findIndex((s) => s.k >= k)), s = slides[i], p = phases[s.phase];
   const sujets = slides.filter((x) => !x.entree), num = sujets.indexOf(s) + 1, combat = p.id === 'combat';
   // Le temps d'un sujet : le même pour tous, ou, pendant une nuit, la part de sa phase dans la nuit entière.
-  const somme = phases.reduce((t, x) => t + (x.minutes || 0), 0), dureePhase = (x, r) => (phases[x].minutes / somme) * r.nuit;
+  const poids = (x) => (phases.some((y) => y.minutes) ? x.minutes || 0 : x.points.length), somme = phases.reduce((t, x) => t + poids(x), 0), dureePhase = (x, r) => (poids(phases[x]) / somme) * r.nuit;
   const temps = (x, r) => (!r || x.entree ? 0 : r.nuit ? Math.round((dureePhase(x.phase, r) * 60) / phases[x.phase].points.length) : r.min ? Math.round((r.min * 60) / nb(r.mode === 'courte' ? courtes : toutes)) : 0);
   const parSujet = temps(s, reg);
   // L'horaire de la phase, calculé sur les heures que le couple a choisies.
@@ -305,7 +379,7 @@ function SeanceCouple({ n, phases, c, lit, benit, normal, type, lecture, nuit, d
   if (!reg) {
     const enDirect = place && toutes[place.i];
     const choix = type === 'nuit' ? [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : [['3 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 180 }], ['5 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 300 }]]), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ['Une heure', `${nb(courtes)} sujets`, { mode: 'courte', min: 60 }]]
-      : [['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ...(type === 'louange' ? [] : [['15 minutes', `${nb(courtes)} sujets`, { mode: 'courte', min: 15 }]]), ['30 minutes', `${nb(toutes)} sujets`, { mode: 'complete', min: 30 }], ['1 heure', `${nb(toutes)} sujets`, { mode: 'complete', min: 60 }]];
+      : [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : []), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ...(type === 'louange' ? [] : [['15 minutes', `${nb(courtes)} sujets`, { mode: 'courte', min: 15 }]]), ['30 minutes', `${nb(toutes)} sujets`, { mode: 'complete', min: 30 }], ['1 heure', `${nb(toutes)} sujets`, { mode: 'complete', min: 60 }]];
     return <div class="cp-seance" role="dialog" aria-modal="true" aria-label="Choisir la durée">{Tete}<div class="cp-corps cp-corps--choix"><h2>Combien de temps avez-vous ?</h2>
       {enDirect && <button class="cp-choix cp-choix--or" onClick={() => commencer({ mode: place.mode, min: 0, ...(nuit && place.mode === 'complete' ? { nuit: dureeNuit(nuit), debut: nuit.debut } : {}) }, place.i)}><b>Rejoindre {autre}</b><small>{phases[enDirect.phase].titre}</small></button>}
       {reprise && <button class="cp-choix cp-choix--or" onClick={() => commencer(reprise.reg, reprise.k)}><b>Reprendre</b><small>{phases[toutes[reprise.k].phase].titre}</small></button>}

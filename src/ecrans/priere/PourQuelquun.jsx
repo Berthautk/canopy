@@ -3,14 +3,14 @@ import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { PriereGuidee } from '../../composants/PriereGuidee.jsx';
 import { notifier } from '../../composants/Notification.jsx';
-import { POUR_QUELQUUN, chargerProgramme } from '../../donnees/contenu.js';
+import { POUR_QUELQUUN } from '../../donnees/contenu.js';
 import { pq, configurer, retirer, profilDe, commences, joursAvant, adapter, faitsDe, jourCourantPQ, etatJourPQ, terminerJourPQ, debutCycleBloque } from '../../donnees/pourQuelquun.js';
 import { OUVERTURES, QUESTIONS, SITUATIONS, lienPQ } from '../../donnees/ouverturesPriere.js';
 import { noterPriere } from '../../donnees/priere.js';
 import { compter } from '../../donnees/mesure.js';
 import { useSignal } from '../../outils/signal.js';
-import { lien, mesHeures, prevu, vueCouple, maFinDuJour, changerProfil, quitter } from '../../donnees/couple.js';
-import { LienCouple, RendezVous, EntrerCode, AutreAujourdhui, Fidelite, JourCouple } from './Couple.jsx';
+import { lien, changerProfil } from '../../donnees/couple.js';
+import { EntrerCode, EcranCouple, useProgramme } from './Couple.jsx';
 
 const I = POUR_QUELQUUN;
 // « PARLER À DIEU : s'approcher » -> « Parler à Dieu : s'approcher »
@@ -24,7 +24,7 @@ const Alerte = ({ texte }) => texte ? <p class="pq-alerte"><Icone nom="info" tai
 // « Paul et Marie » pour un couple, sinon le prénom.
 const qui = (e, c) => (e.couple && c.conjoint ? `${c.nom} et ${c.conjoint}` : c.nom);
 const sujet = (c) => [c.lien, c.cause, c.detail].filter((x) => x && x !== 'Non').join(' · ');
-const typeJour = (e, n) => (!['couple-31', 'vie-nouvelle'].includes(e.id) || n > 28 ? '' : n % 7 === 6 ? 'nuit' : n % 7 === 0 ? 'louange' : '');
+const typeJour = (e, n) => (e.id !== 'vie-nouvelle' || n > 28 ? '' : n % 7 === 6 ? 'nuit' : n % 7 === 0 ? 'louange' : '');
 
 function Bloc({ b, c }) {
   const x = adapter(b.x, c);
@@ -36,6 +36,7 @@ function Bloc({ b, c }) {
 
 // La liste : ce qui est en cours, puis les situations. Chaque carte ouvre sa propre fiche.
 const etatCourt = (e, c) => {
+  if (estCouple(e)) return 'La prière d\'aujourd\'hui';
   const n = jourCourantPQ(e.id, e.duree, c), faits = faitsDe(e.id, c);
   if (!e.perpetuel && faits.length >= e.duree) return `${e.duree} jours terminés`;
   return debutCycleBloque(e.id, c) || etatJourPQ(e.id, n, c) === 'demain' ? `Prié aujourd'hui · jour ${n} demain` : `Jour ${n} sur ${e.duree}`;
@@ -117,7 +118,7 @@ function Echeance({ c, faits, duree }) {
   return <p class="pq-echeance"><Icone nom="calendrier" taille={18} /> {r < 0 ? 'L\'examen est passé. Remerciez Dieu, et continuez à lui confier le résultat.' : r === 0 ? 'C\'est aujourd\'hui. Que la paix de Dieu garde ton cœur.' : `${r === 1 ? 'C\'est demain' : `Dans ${r} jours`}.${r > 7 && !faits.length ? ` Le mieux est de commencer 7 jours avant.` : r < duree - faits.length ? ' Les jours s\'ouvrent plus vite, pour tout prier à temps.' : ''}`}</p>;
 }
 
-export function PourQuelquun({ id, jour, code, prenom }) {
+export function PourQuelquun({ id, jour, fiche, code, prenom }) {
   const v = useSignal(pq), [modif, setModif] = useState(false);
   useEffect(() => { setModif(false); }, [id]);
   const e = etapeDe(id === 'jour' ? v?.etape : id);
@@ -125,44 +126,38 @@ export function PourQuelquun({ id, jour, code, prenom }) {
   const c = profilDe(e.id, v);
   if (estCouple(e) && c && code && !lien.valeur?.cle) return <div class="page"><Hero o={OUVERTURES[e.id]} /><EntrerCode code={code} prenom={prenom} retour={() => { location.hash = lienPQ(e.id); }} /></div>;
   if (!c || modif) return <Ouverture key={e.id + modif} e={e} c={c} code={code} prenom={prenom} fini={() => setModif(false)} />;
+  if (estCouple(e)) return <EcranCouple page={jour} fiche={fiche} modifier={() => { setModif(true); scrollTo(0, 0); }} />;
   if (jour) return <JourPQ n={+jour} c={c} e={e} v={v} />;
   return <Tableau e={e} c={c} v={v} modifier={() => { setModif(true); scrollTo(0, 0); }} />;
 }
 
-function Tableau({ e, c, v: v0, modifier }) {
-  const pr = useSignal(prevu), nuit = estCouple(e) ? pr.nuit : null, v = estCouple(e) ? vueCouple(v0, nuit) : v0;
-  const o = OUVERTURES[e.id], couple = estCouple(e), faits = faitsDe(e.id, v), n = jourCourantPQ(e.id, e.duree, v);
+function Tableau({ e, c, v, modifier }) {
+  const o = OUVERTURES[e.id], faits = faitsDe(e.id, v), n = jourCourantPQ(e.id, e.duree, v);
   const bloque = debutCycleBloque(e.id, v), et = bloque ? 'demain' : etatJourPQ(e.id, n, v), termine = !e.perpetuel && faits.length >= e.duree;
-  const relie = useSignal(lien); useSignal(mesHeures);
-  // L'autre a déjà prié le jour, moi pas encore : la fiche du jour reste la mienne aussi.
-  const autreDate = couple && relie?.relie && et === 'demain' && !maFinDuJour() && (bloque ? e.duree : n - 1);
   const [arret, setArret] = useState(false), cycle = v.cycles?.[e.id] || 1, type = typeJour(e, n);
   // Les suites possibles, avec les mêmes prénoms. Une fiche déjà commencée pour quelqu'un d'autre n'est jamais écrasée.
   const suites = faits.length >= e.duree - 1 ? (e.id === 'jeune-21' ? ['vie-nouvelle', 'veille'] : e.suite ? [e.suite] : []).map(etapeDe) : [];
   const suivre = (x) => { if (!profilDe(x.id, v)) { configurer(x.id, { ...c, lien: '', cause: '' }); compter('pour-quelqu-un', x.id); } location.hash = lienPQ(x.id); };
   return (
     <div class="page">
-      <Hero o={o} sur={couple ? 'Prier en couple' : o.nom} titre={couple || e.id === 'foyer-14' ? qui(e, c) : `Prier pour ${c.nom}`} phrase={couple ? 'Un jour, une prière, à deux.' : sujet(c) || o.phrase} />
+      <Hero o={o} sur={o.nom} titre={e.id === 'foyer-14' ? qui(e, c) : `Prier pour ${c.nom}`} phrase={sujet(c) || o.phrase} />
       <section class="carte bloc pq-jour">
         <p class="ligne__desc" style="margin:0">{e.titre}{e.perpetuel && cycle > 1 ? ` · ${cycle}e mois` : ''}</p>
-        <p class="pq-jour__n">Jour {autreDate || n} <span>sur {e.duree}</span></p>
+        <p class="pq-jour__n">Jour {n} <span>sur {e.duree}</span></p>
         <div class="progression"><span style={{ width: (faits.length / e.duree) * 100 + '%' }} /></div>
         <Echeance c={c} faits={faits} duree={e.duree} />
-        {type && et === 'ouvert' && !termine && <p class="pq-echeance"><Icone nom={type === 'nuit' ? 'lune' : 'musique'} taille={18} /> {type === 'nuit' ? couple ? 'Aujourd\'hui : une nuit de prière à deux. Vous pouvez la garder pour le week-end : programmez-la plus bas, et le jour suivant s\'ouvre.' : 'Aujourd\'hui : une nuit de prière à deux. La première heure suffit si vous travaillez demain.' : 'Aujourd\'hui : une soirée de louange, sans rien demander.'}</p>}
+        {type && et === 'ouvert' && !termine && <p class="pq-echeance"><Icone nom={type === 'nuit' ? 'lune' : 'musique'} taille={18} /> {type === 'nuit' ? 'Aujourd\'hui : une nuit de prière à deux. La première heure suffit si vous travaillez demain.' : 'Aujourd\'hui : une soirée de louange, sans rien demander.'}</p>}
         {termine ? <p class="pq-attente" style="margin-top:10px"><Icone nom="verifie" taille={18} /> Les {e.duree} jours sont terminés. Chaque jour reste ouvert ci-dessous.</p>
-          : autreDate ? <a class="bouton bouton--or" style="width:100%;margin-top:10px" href={lienPQ(e.id, autreDate)}><Icone nom="lecture" taille={20} /> Prier le jour {autreDate} à mon tour</a>
           : et === 'demain'
-          ? <p class="pq-attente" style="margin-top:10px"><Icone nom="cadenas" taille={18} /> {couple ? 'Vous avez prié' : 'Tu as prié'} aujourd'hui. Le jour {n} s'ouvrira demain, après minuit.</p>
+          ? <p class="pq-attente" style="margin-top:10px"><Icone nom="cadenas" taille={18} /> Tu as prié aujourd'hui. Le jour {n} s'ouvrira demain, après minuit.</p>
           : <a class="bouton bouton--or" style="width:100%;margin-top:10px" href={lienPQ(e.id, n)}><Icone nom="lecture" taille={20} /> Prier le jour {n}</a>}
-        {couple && et === 'ouvert' && <p class="ligne__desc" style="margin:10px 0 0">{n % 2 ? c.nom : c.conjoint} lit et conduit. {n % 2 ? c.conjoint : c.nom} bénit à la fin.</p>}
       </section>
-      {couple && <><AutreAujourdhui c={c} />{relie?.relie ? <><RendezVous c={c} /><LienCouple c={c} /></> : <><LienCouple c={c} /><RendezVous c={c} /></>}<Fidelite c={c} /></>}
       <Alerte texte={o.alerte} />
       <h2 class="titre-section">Tous les jours</h2>
       <div class="pq-grille">
         {Array.from({ length: e.duree }, (_, k) => k + 1).map((j) => {
           const s = bloque && !faits.includes(j) ? 'ferme' : etatJourPQ(e.id, j, v), t = typeJour(e, j);
-          const cl = 'pq-case pq-case--structure' + (faits.includes(j) && !(nuit?.fiche === j && !faitsDe(e.id, v0).includes(j)) ? ' pq-case--fait' : '') + (j === n && s === 'ouvert' ? ' pq-case--courant' : '') + (s !== 'ouvert' ? ' pq-case--fermee' : '');
+          const cl = 'pq-case pq-case--structure' + (faits.includes(j) ? ' pq-case--fait' : '') + (j === n && s === 'ouvert' ? ' pq-case--courant' : '') + (s !== 'ouvert' ? ' pq-case--fermee' : '');
           const x = <>{j}{t && <Icone nom={t === 'nuit' ? 'lune' : 'musique'} taille={13} />}</>, nom = `Jour ${j}${t ? (t === 'nuit' ? ', nuit de prière' : ', louange') : ''}`;
           return s === 'ouvert' ? <a class={cl} aria-label={nom} href={lienPQ(e.id, j)}>{x}</a> : <span class={cl} aria-label={nom + ', pas encore ouvert'}>{x}</span>;
         })}
@@ -170,34 +165,24 @@ function Tableau({ e, c, v: v0, modifier }) {
       <p class="ligne__desc" style="margin:6px 4px">Un jour s'ouvre chaque jour, après minuit. Les jours déjà priés restent ouverts.{typeJour(e, 6) ? ' La lune annonce une nuit de prière, la note une soirée de louange.' : ''}</p>
       {suites.map((x) => <button class="carte guide-phase" style="width:100%;text-align:left" onClick={() => suivre(x)}><Icone nom="chevron" taille={18} /><span>{x.id === 'vie-nouvelle' ? <><b>Dieu a répondu ?</b> Marchez avec lui à deux : {x.duree} jours pour grandir en couple.</> : <><b>Continuer à veiller.</b> Un jour, une prière, même si Dieu a déjà répondu.</>}</span></button>)}
       <details class="carte bloc pq-comment"><summary><Icone nom="info" taille={18} /> Comment ça marche ?</summary><p class="pq-p">{adapter(e.description, c)}</p>{e.intro.map((b) => <Bloc b={b} c={c} />)}</details>
-      <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={modifier}>{couple ? 'Changer nos prénoms' : 'Modifier cette fiche'}</button>
-      <a class="bouton bouton--contour" href="#/priere/pour-quelqu-un" style="width:100%;margin-top:8px">{couple ? 'Prier pour un proche' : 'Prier pour une autre personne'}</a>
-      {arret ? <div class="pq-attente" style="display:grid;margin-top:10px"><span>Les jours cochés dans cette fiche seront effacés. Tes autres fiches ne changent pas.</span><button class="bouton bouton--contour" onClick={async () => { if (couple && relie) { try { await quitter(); } catch (x) { return notifier(x.message); } } retirer(e.id); location.hash = '#/priere/pour-quelqu-un'; }}>Oui, arrêter</button><button class="lien" onClick={() => setArret(false)}>Non, continuer</button></div>
+      <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={modifier}>Modifier cette fiche</button>
+      <a class="bouton bouton--contour" href="#/priere/pour-quelqu-un" style="width:100%;margin-top:8px">Prier pour une autre personne</a>
+      {arret ? <div class="pq-attente" style="display:grid;margin-top:10px"><span>Les jours cochés dans cette fiche seront effacés. Tes autres fiches ne changent pas.</span><button class="bouton bouton--contour" onClick={() => { retirer(e.id); location.hash = '#/priere/pour-quelqu-un'; }}>Oui, arrêter</button><button class="lien" onClick={() => setArret(false)}>Non, continuer</button></div>
         : <button class="lien" style="display:block;margin:12px auto 0" onClick={() => setArret(true)}>Arrêter ce programme</button>}
     </div>
   );
 }
 
-function useProgramme(id) {
-  const [d, setD] = useState(null);
-  useEffect(() => { let ok = true; setD(null); chargerProgramme(id).then((x) => ok && setD(x)).catch(() => ok && setD({ erreur: true })); return () => { ok = false; }; }, [id]);
-  return d;
-}
-
-
 // Une journée : tout le déroulé, avec « Écouter et prier » en haut.
-function JourPQ({ n, c, e, v: v0 }) {
-  const v = estCouple(e) ? vueCouple(v0) : v0;
-  const o = OUVERTURES[e.id], couple = estCouple(e), d = useProgramme(e.textes || e.id);
+function JourPQ({ n, c, e, v }) {
+  const o = OUVERTURES[e.id], d = useProgramme(e.textes || e.id);
   const a = (t, cit) => adapter(t, c, cit);
   if (!d) return <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement…</p></div>;
   if (d.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Ce programme n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir.</p></div>;
-  const bloq31 = n === e.duree && debutCycleBloque(e.id, v) && lien.valeur?.relie && !maFinDuJour();
   const et = debutCycleBloque(e.id, v) && !faitsDe(e.id, v).includes(n) ? 'demain' : etatJourPQ(e.id, n, v);
-  if (et !== 'ouvert' && !(couple && bloq31)) return <div class="page"><section class="carte bloc" style="margin-top:16px;text-align:center"><Icone nom="cadenas" taille={28} /><p>{et === 'demain' ? `Le jour ${n} s'ouvrira demain, après minuit.` : `Le jour ${n} s'ouvrira quand tu auras prié le jour ${n - 1}.`}</p><a class="bouton bouton--or" href={lienPQ(e.id)} style="width:100%">Retour</a></section></div>;
+  if (et !== 'ouvert') return <div class="page"><section class="carte bloc" style="margin-top:16px;text-align:center"><Icone nom="cadenas" taille={28} /><p>{et === 'demain' ? `Le jour ${n} s'ouvrira demain, après minuit.` : `Le jour ${n} s'ouvrira quand tu auras prié le jour ${n - 1}.`}</p><a class="bouton bouton--or" href={lienPQ(e.id)} style="width:100%">Retour</a></section></div>;
   const j = (d.jours || []).find((x) => x.n === n);
   if (!j) return <div class="page"><p class="ligne__desc">Jour introuvable.</p></div>;
-  if (couple) return <JourCouple key={n} j={j} n={n} fait={faitsDe(e.id, v0).includes(n) || !!bloq31} />;
   const sem = (d.semaines || []).filter((s) => s.apres < n).pop();
   const S = (t) => ({ texte: a(t) });
   let guide, contenu;
