@@ -10,6 +10,14 @@
       "image": "/assets/photos/an-2027-volant.webp"
     },
     {
+      "id": "2026-12-26-arche-3d",
+      "date": "2026-12-26",
+      "titre": "L'arche de Noé, en 3D",
+      "texte": "Pars en voyage avec Noé. Fais monter les animaux deux par deux, traverse la pluie, envoie la colombe, puis allume l'arc-en-ciel. Les lettres, les mots et les chiffres sont toujours là.",
+      "lien": "#/jouer/petits",
+      "image": "/assets/jeux/arche-3d.webp"
+    },
+    {
       "id": "2026-12-26-couple-annee",
       "date": "2026-12-26",
       "titre": "Une année entière de prière à deux",
