@@ -10,6 +10,14 @@
       "image": "/assets/photos/an-2027-volant.webp"
     },
     {
+      "id": "2026-12-26-apprendre-a-lire",
+      "date": "2026-12-26",
+      "titre": "Apprendre à lire avec Noé",
+      "texte": "Dans L'arche de Noé, touche « Lettres ». L'enfant trace les petites lettres, puis les grandes. Il forme ensuite des syllabes, des mots, et enfin des phrases. Il monte une étape à la fois.",
+      "lien": "#/jouer/petits",
+      "image": "/assets/jeux/arche-3d.webp"
+    },
+    {
       "id": "2026-12-26-arche-3d",
       "date": "2026-12-26",
       "titre": "L'arche de Noé, en 3D",
