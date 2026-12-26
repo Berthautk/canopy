@@ -43,6 +43,7 @@ import { Parcours, PARCOURS } from './ecrans/grandir/NouveauConverti.jsx';
 import { Evangeliser, Article, Rubrique } from './ecrans/evangeliser/Evangeliser.jsx';
 import { Dialogue } from './ecrans/evangeliser/Dialogue.jsx';
 import { PourQuelquun } from './ecrans/priere/PourQuelquun.jsx';
+import { OUVERTURES } from './donnees/ouverturesPriere.js';
 import { Conversation } from './ecrans/evangeliser/Conversation.jsx';
 import { MonTemoignage } from './ecrans/evangeliser/MonTemoignage.jsx';
 import { Outil } from './ecrans/evangeliser/Outil.jsx';
@@ -111,7 +112,8 @@ function titre([a, b, c, d]) {
     : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : null;  // titre et retour dans l'image
   if (a === 'telechargements') return 'Mon téléphone';
   if (a === 'ecouter') return 'Écouter';
-  if (a === 'priere' && b === 'pour-quelqu-un') return c === 'jour' ? 'Prier pour un proche · Jour ' + arguments[0][3] : 'Prier pour un proche';
+  if (a === 'priere' && b === 'couple') return 'Prier en couple' + (c ? ' · Jour ' + c : '');
+  if (a === 'priere' && b === 'pour-quelqu-un') return (OUVERTURES[c]?.nom || 'Prier pour un proche') + (d ? ' · Jour ' + d : '');
   if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return null;  // titre et retour dans l'image
   if (a === 'priere' && b === 'maintenant') return 'Prier maintenant';
   if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
@@ -186,7 +188,7 @@ function Ecran({ r }) {
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
   if (a === 'jouer') return estUnJeu(b) ? <VersJeu jeu={b} id={c} /> : b === 'badges' ? <Badges /> : b === 'bloc' ? <BlocJeux id={c} /> : <Jouer />;
-  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} courte={r.params.courte === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'pour-quelqu-un' ? <PourQuelquun jour={c === 'jour' ? r.segments[3] : null} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'retraite' ? (c === 'maintenant' ? <RetraiteEnCours /> : RETRAITE.fiches[c] ? <FicheRetraite id={c} key={c} /> : <Retraite />) : b === 'jeune' ? (c === 'aujourdhui' ? <JourDeJeune /> : FICHES_JEUNE[c] ? <FicheJeune id={c} key={c} /> : <Jeune />) : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
+  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} courte={r.params.courte === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' ? <JourPriere n="aujourdhui" /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'couple' ? <PourQuelquun id="couple-31" jour={c} /> : b === 'pour-quelqu-un' ? <PourQuelquun id={c} jour={d} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'retraite' ? (c === 'maintenant' ? <RetraiteEnCours /> : RETRAITE.fiches[c] ? <FicheRetraite id={c} key={c} /> : <Retraite />) : b === 'jeune' ? (c === 'aujourdhui' ? <JourDeJeune /> : FICHES_JEUNE[c] ? <FicheJeune id={c} key={c} /> : <Jeune />) : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements key={c} id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
   if (a === 'grandir' && b === 'lecons-du-jour') return <LeconsDuJour />;

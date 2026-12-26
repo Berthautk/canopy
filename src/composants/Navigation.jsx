@@ -29,6 +29,7 @@ export const RUBRIQUES = {
   priere: { libelle: 'Prière', icone: 'priere', route: 'priere', subs: [
     ['maintenant', 'Prière du jour', 'soleil', 'Prier comme Paul : une fiche par jour, et la nuit de prière', 'priere/jour/aujourdhui', ['priere', 'priere/jour', 'priere/jours', 'priere/veille', 'priere/maintenant', 'priere/nuit', 'priere/sommeil', 'priere/section/veilles', 'priere/besoin', 'priere/theme', 'priere/chercher']],
     ['proche', 'Prier pour un proche', 'groupe', 'Prier pour quelqu\'un, un jour à la fois', 'priere/pour-quelqu-un', ['priere/section/proche']],
+    ['couple', 'Prier en couple', 'coeur', 'Mari et femme : un jour, une prière, à deux', 'priere/couple', []],
     ['jeune', 'Jeûne', 'lune', 'Mon rythme de jeûne, les programmes, l\'enseignement', 'priere/jeune', []],
     ['retraite', 'Retraite spirituelle', 'soleil', 'Deux heures, une matinée ou une journée seul avec Dieu', 'priere/retraite', []],
     ['evangelisation', 'Prier pour l\'évangélisation', 'evangeliser', 'Des sujets de prière à prier avant d\'évangéliser', 'priere/section/evangelisation', ['priere/combat', 'priere/section/combat']],
@@ -63,6 +64,7 @@ const GROUPES = [
     ['accompagner', 'groupe', 'Accompagner', 'accompagner', 'nouveau converti berger suivi disciple affermissement'],
     ['evangeliser', 'evangeliser', 'Évangéliser', 'evangeliser', 'evangile evangelisation temoigner methodes parler jesus'],
     ['proche', 'groupe', 'Prier pour un proche', 'priere/pour-quelqu-un', 'priere famille ami malade intercession'],
+    ['couple', 'coeur', 'Prier en couple', 'priere/couple', 'priere couple mari femme epoux epouse mariage famille ensemble un jour une priere'],
     ['temoignages', 'radio', 'Témoignages', 'temoignages', 'videos vies changees'],
     ['disciples', 'groupe', 'Mes disciples', 'accompagner/encadreur', 'berger suivi'],
   ]],

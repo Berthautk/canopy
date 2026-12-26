@@ -10,6 +10,14 @@
       "image": "/assets/photos/an-2027-volant.webp"
     },
     {
+      "id": "2026-12-26-prier-en-couple",
+      "date": "2026-12-26",
+      "titre": "Prier en couple",
+      "texte": "Un jour, une prière, à deux : un texte, une question pour vous parler, et des prières pour votre couple, vos enfants et vos familles. Les fiches pour prier pour un malade, un foyer, un enfant éloigné, un emploi ou un examen ont aussi chacune leur propre ouverture.",
+      "lien": "#/priere/couple",
+      "image": "/assets/famille-quotidien/couple-en-priere.webp"
+    },
+    {
       "id": "2026-12-22-tous-les-jeux",
       "date": "2026-12-22",
       "titre": "Tous les jeux sont refaits",

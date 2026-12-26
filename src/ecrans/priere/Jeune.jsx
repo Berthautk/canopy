@@ -75,7 +75,7 @@ export function Jeune() {
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Programmes</h2>
-        <Ligne lien="priere/pour-quelqu-un" image="f-prier-proche" titre="21 jours pour un proche" texte="Chaque jour, quoi lire et pour quoi prier" />
+        <Ligne lien="priere/pour-quelqu-un/jeune-21" image="f-prier-proche" titre="21 jours pour un malade" texte="Chaque jour, quoi lire et pour quoi prier" />
         <Ligne lien="priere/jeune/conges" image="f-conges" titre="Une semaine pendant mes congés" texte="Je dis quand, Yeshaya me le rappelle" />
         <Ligne lien="priere/retraite" image="f-retraite" titre="Une retraite spirituelle" texte="Deux heures, une matinée ou une journée" />
       </section>

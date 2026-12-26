@@ -31,7 +31,8 @@ import { PRIERES, AUDIOS, A_UNE_LECON, POUR_QUELQUUN, chargerLeconPriere } from 
  '../../donnees/contenu.js';
 import { DemarrerPriere, PrierPlein } from './PrierPlein.jsx';
 import { CartePriere, voixChoisie } from './PriereDuJour.jsx';
-import { pq, faitsDe, jourCourantPQ, etatJourPQ, debutCycleBloque } from '../../donnees/pourQuelquun.js';
+import { pq, profilDe, commences, faitsDe, jourCourantPQ, etatJourPQ, debutCycleBloque } from '../../donnees/pourQuelquun.js';
+import { OUVERTURES, lienPQ } from '../../donnees/ouverturesPriere.js';
 import { prochaineNuit } from '../../donnees/nuit.js';
  './PrierPlein.jsx';
 import { PileCartes, effacerProgres, lireProgres } from '../../composants/PileCartes.jsx';
@@ -161,21 +162,23 @@ function CarteNuit() {
   );
 }
 
-// « Prier pour Esther · jour 5 sur 21 » : seulement si un programme est commencé.
+// « Prier pour Esther · jour 5 sur 21 » : les programmes commencés, le dernier ouvert en premier.
 function ProgrammeEnCours() {
-  const c = useSignal(pq), e = c && POUR_QUELQUUN.etapes.find((x) => x.id === c.etape);
-  if (!e) return null;
-  const faits = faitsDe(e.id, c), n = jourCourantPQ(e.id, e.duree, c);
-  const attend = debutCycleBloque(e.id, c) || etatJourPQ(e.id, n, c) === 'demain', fini = !e.perpetuel && faits.length >= e.duree;
-  return (
-    <a class="mq-ligne pj-programme" href={'#/priere/pour-quelqu-un' + (attend || fini ? '' : '/jour/' + n)}>
-      <Vignette image="f-prier-proche" />
-      <span><b>Prier pour {c.nom}</b>
-        <small>{fini ? `${e.duree} jours terminés` : attend ? `Prié aujourd'hui · jour ${n} demain` : `Jour ${n} sur ${e.duree}`}</small>
-        <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.min(100, (faits.length / e.duree) * 100) + '%' }} /></i></span>
-      <Icone nom="chevron" taille={20} />
-    </a>
-  );
+  const v = useSignal(pq), ids = commences(v).sort((a, b) => (b === v.etape) - (a === v.etape));
+  return ids.slice(0, 2).map((id) => {
+    const e = POUR_QUELQUUN.etapes.find((x) => x.id === id), c = profilDe(id, v);
+    if (!e) return null;
+    const faits = faitsDe(id, v), n = jourCourantPQ(id, e.duree, v);
+    const attend = debutCycleBloque(id, v) || etatJourPQ(id, n, v) === 'demain', fini = !e.perpetuel && faits.length >= e.duree;
+    return (
+      <a class="mq-ligne pj-programme" href={lienPQ(id, attend || fini ? 0 : n)}>
+        <img class="pq-vignette" src={`/assets/${OUVERTURES[id].image}.webp`} alt="" />
+        <span><b>{id === 'couple-31' ? 'Prier en couple' : `Prier pour ${c.nom}`}</b>
+          <small>{fini ? `${e.duree} jours terminés` : attend ? `Prié aujourd'hui · jour ${n} demain` : `Jour ${n} sur ${e.duree}`}</small>
+          <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.min(100, (faits.length / e.duree) * 100) + '%' }} /></i></span>
+        <Icone nom="chevron" taille={20} />
+      </a>);
+  });
 }
 
 const TitreLien = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte} ›</a>}</div>;
@@ -210,6 +213,7 @@ function MesSujets({ sujets }) {
 
 const Tuile = ({ lien, image, titre, texte }) => <a href={lien}><span class="mq-portes__ic"><Icone nom={'f-' + image} /></span><b>{titre}</b><small>{texte}</small></a>;
 function PrierPour() {
+  const v = useSignal(pq);
   return (
     <section class="pj-bloc">
       <TitreLien titre="Prier pour…" />
@@ -218,6 +222,7 @@ function PrierPour() {
         <Tuile lien="#/priere/section/evangelisation" image="evangeliser" titre="Les perdus" texte="Avant d'évangéliser" />
         <Tuile lien="#/priere/demander" image="demander-priere" titre="Demander la prière" texte="L'équipe prie pour toi" />
       </nav>
+      {!profilDe('couple-31', v) && <a class="mq-ligne pq-ligne-couple" href="#/priere/couple"><img class="pq-vignette" src="/assets/famille-quotidien/couple-en-priere.webp" alt="" loading="lazy" /><span><b>Prier en couple</b><small>Un jour, une prière, à deux</small></span><Icone nom="chevron" taille={20} /></a>}
     </section>
   );
 }

@@ -2,14 +2,91 @@
  "id": "pour-quelqu-un",
  "titre": "Prier pour un proche",
  "resume": "Des programmes de prière spécialisés pour les couples et les familles qui traversent une situation précise : une maladie, un foyer en crise, un enfant qui s'est éloigné, un proche qui ne connaît pas Jésus, un chômage, un examen. Tu choisis la situation, tu écris le prénom, et chaque jour l'application te guide : quoi lire, quoi proclamer et pour quoi prier. Tu peux jeûner pendant ces jours si tu le souhaites.",
- "source": "Ces fiches ont été écrites et utilisées pour Magloire SIMEU, gravement malade, par son épouse et un frère qui priaient avec lui. Dieu a répondu : il va bien. Elles sont adaptées ici pour que d'autres puissent prier de la même manière.",
+ "source": "Le premier programme a été écrit et utilisé pour un homme gravement malade, par son épouse et un frère qui priaient avec lui. Dieu a répondu : il va bien. Ces fiches sont adaptées ici pour que d'autres puissent prier de la même manière.",
  "etapes": [
+  {
+   "id": "couple-31",
+   "titre": "Un jour, une prière : prier en couple",
+   "court": "Prier en couple",
+   "duree": 31,
+   "perpetuel": true,
+   "couple": true,
+   "categorie": "Mari et femme, ensemble",
+   "icone": "groupe",
+   "description": "Chaque jour, vous priez à deux pour votre couple, vos enfants et vos familles. Au bout de 31 jours, vous recommencez.",
+   "intro": [
+    {
+     "t": "h",
+     "x": "Pourquoi prier à deux"
+    },
+    {
+     "t": "p",
+     "x": "La corde à trois fils ne se rompt pas facilement (Ecclésiaste 4:12). Vous êtes déjà trois : vous deux, et Jésus au milieu de vous. Le but n'est pas de prier longtemps, mais de vous retrouver chaque jour devant Dieu."
+    },
+    {
+     "t": "h",
+     "x": "Chaque jour"
+    },
+    {
+     "t": "li",
+     "x": "Choisissez une heure et un endroit. Posez les téléphones, sauf celui qui sert à lire."
+    },
+    {
+     "t": "li",
+     "x": "Un seul lit, l'autre écoute. Le lendemain, vous échangez : l'application vous dit qui conduit."
+    },
+    {
+     "t": "li",
+     "x": "Parlez-vous quelques minutes avec la question du jour, puis priez, chacun à voix haute, avec vos propres mots."
+    },
+    {
+     "t": "li",
+     "x": "Terminez en vous bénissant l'un l'autre."
+    },
+    {
+     "t": "h",
+     "x": "Le rythme de la semaine"
+    },
+    {
+     "t": "li",
+     "x": "Cinq jours de prière."
+    },
+    {
+     "t": "li",
+     "x": "Le sixième jour (6, 13, 20, 27) : une nuit de prière à deux. Si vous travaillez le lendemain, ou si les enfants sont petits, faites seulement la première heure."
+    },
+    {
+     "t": "li",
+     "x": "Le septième jour (7, 14, 21, 28) : une soirée de louange, sans rien demander."
+    },
+    {
+     "t": "h",
+     "x": "Trois règles entre vous"
+    },
+    {
+     "t": "li",
+     "x": "On ne se sert jamais de la prière pour faire un reproche à l'autre."
+    },
+    {
+     "t": "li",
+     "x": "Ce qui est dit ici reste entre vous deux et Dieu."
+    },
+    {
+     "t": "li",
+     "x": "Un jour manqué n'est pas un échec : reprenez le lendemain, là où vous étiez."
+    },
+    {
+     "t": "p",
+     "x": "Si l'un de vous subit des coups ou des menaces, la prière à deux ne suffit pas et ne doit pas servir à le faire taire. Mets-toi à l'abri, et parle à une personne de confiance, à ton pasteur ou aux autorités."
+    }
+   ]
+  },
   {
    "id": "jeune-21",
    "titre": "21 jours de jeûne et de prière",
    "court": "21 jours de jeûne",
    "duree": 21,
-   "description": "Le combat de départ, quand la situation est grave. Chaque jour : un texte, une méditation, sept proclamations le matin, un cri pendant la journée de jeûne, et une prière le soir.",
+   "description": "Vingt et un jours pour porter un malade devant Dieu. Chaque jour : un texte, une méditation, sept proclamations le matin, un cri dans la journée, et une prière le soir.",
    "intro": [
     {
      "t": "h",
@@ -72,10 +149,80 @@
      "x": "Dans l'application, le bouton « Écouter et prier » te lit tout cela dans l'ordre : tu n'as rien à chercher. Le jour suivant s'ouvre après minuit."
     }
    ],
-   "categorie": "Une maladie grave ou une épreuve lourde",
+   "categorie": "Un malade",
    "icone": "coeur",
    "adaptable": true,
    "suite": "veille"
+  },
+  {
+   "id": "epreuve-21",
+   "titre": "21 jours dans une épreuve lourde",
+   "court": "Épreuve",
+   "duree": 21,
+   "description": "Un procès, une dette, un deuil, un danger, une porte fermée. Vingt et un jours pour crier à Dieu avec un texte, sept proclamations le matin, un cri dans la journée et une prière le soir.",
+   "intro": [
+    {
+     "t": "h",
+     "x": "Au seuil de ces vingt et un jours"
+    },
+    {
+     "t": "p",
+     "x": "Tu t'engages dans un combat de foi pour {nom}. Peut-être n'as-tu jamais jeûné : n'aie aucune crainte. Dieu ne demande pas des spécialistes, mais des cœurs qui se tournent vers lui. Tant qu'il y a un Dieu vivant, il y a de l'espérance. Nous ne fixons pas les yeux sur la peur, mais sur celui qui tient la vie dans sa main."
+    },
+    {
+     "t": "p",
+     "x": "La démarche suit trois forces que le Seigneur met à notre disposition. D'abord nous prions : nous parlons à Dieu (semaine 1). Quand l'épreuve résiste, nous crions à Dieu de toute notre âme (semaine 2). Et quand il faut engager la pleine mesure du combat, nous jeûnons, car certaines situations ne cèdent, selon la parole de Jésus, que par la prière et le jeûne (semaine 3)."
+    },
+    {
+     "t": "cit",
+     "x": "« Le Fils de Dieu a paru afin de détruire les œuvres du diable. » 1 Jean 3:8"
+    },
+    {
+     "t": "h",
+     "x": "Comment jeûner, surtout si tu n'as jamais jeûné"
+    },
+    {
+     "t": "li",
+     "x": "De 6 h à 18 h, on s'abstient de nourriture pour consacrer ce temps à Dieu. L'eau n'est pas interdite : bois régulièrement."
+    },
+    {
+     "t": "li",
+     "x": "Les premiers jours, la faim, un peu de mal de tête ou de fatigue sont normaux. Transforme chaque sensation de faim en prière : chaque fois que ton ventre crie, crie à Dieu pour {nom}."
+    },
+    {
+     "t": "li",
+     "x": "Ce n'est pas un concours. Si tu te sens vraiment mal, bois ou mange un peu, sans te condamner, puis reprends."
+    },
+    {
+     "t": "li",
+     "x": "À 18 h, romps le jeûne doucement : de l'eau, un fruit ou un bouillon, puis un repas simple."
+    },
+    {
+     "t": "h",
+     "x": "Comment se déroule chaque journée"
+    },
+    {
+     "t": "li",
+     "x": "Le matin, avant 6 h : lis le texte du jour, médite-le cinq à dix minutes, puis proclame à voix haute les sept proclamations du matin. À 6 h, le jeûne commence."
+    },
+    {
+     "t": "li",
+     "x": "Dans la journée, de 6 h à 18 h : prie pour {nom} chaque fois que tu le peux, en revenant au texte et au cri du jour. À 18 h, romps le jeûne."
+    },
+    {
+     "t": "li",
+     "x": "Le soir : retrouvez-vous si vous êtes plusieurs (à la maison ou par téléphone), relisez le texte, partagez sur la question du jour, proclamez les sept proclamations du soir, puis priez ensemble."
+    },
+    {
+     "t": "p",
+     "x": "Dans l'application, le bouton « Écouter et prier » te lit tout cela dans l'ordre : tu n'as rien à chercher. Le jour suivant s'ouvre après minuit."
+    }
+   ],
+   "categorie": "Une épreuve lourde",
+   "icone": "bouclier",
+   "adaptable": true,
+   "suite": "veille",
+   "textes": "jeune-21"
   },
   {
    "id": "foyer-14",
@@ -83,7 +230,7 @@
    "titre": "14 jours pour un foyer en crise",
    "court": "Foyer en crise",
    "duree": 14,
-   "description": "Pour un couple en difficulté : disputes, infidélité, séparation, menace de divorce, problèmes d'argent. Chaque jour : un texte, un partage, des sujets de prière et un axe pour la gloire de Dieu. Indique le prénom du conjoint dans les réglages.",
+   "description": "Pour un couple qui souffre : disputes, infidélité, séparation, problèmes d'argent. Chaque jour : un texte, un partage, des sujets de prière et un axe pour la gloire de Dieu.",
    "intro": [
     {
      "t": "h",
@@ -337,7 +484,7 @@
   },
   {
    "id": "vie-nouvelle",
-   "titre": "La vie nouvelle en Christ (en couple)",
+   "titre": "Dieu a répondu : la vie nouvelle à deux",
    "court": "Vie nouvelle en couple",
    "duree": 31,
    "couple": true,
@@ -380,7 +527,7 @@
      "x": "Édification d'abord, combat ensuite, jamais l'inverse. Et tout cela accompagne le suivi médical, sans jamais le remplacer."
     }
    ],
-   "categorie": "Après la réponse : la vie nouvelle en couple",
+   "categorie": "Après la guérison",
    "icone": "soleil",
    "adaptable": true
   }

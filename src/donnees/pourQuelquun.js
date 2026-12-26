@@ -3,11 +3,32 @@ import { get, set } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 
 const CLE = 'yeshaya:pour-quelqu-un';
-export const pq = signal(null);   // { nom, sexe: 'h'|'f', situation: 'maladie'|'epreuve', detail, conjoint, etape, faits: { etape: [n] }, dates: { 'etape-n': 'AAAA-MM-JJ' }, cycles: { etape: n } }
-export async function chargerPourQuelquun() { try { pq.valeur = (await get(CLE)) || null; } catch {} }
+// { etape (le dernier programme ouvert), profils: { etape: { nom, sexe, situation, detail, conjoint, enfants, … } }, faits: { etape: [n] }, dates: { 'etape-n': 'AAAA-MM-JJ' }, cycles: { etape: n } }
+// Avant le 26 décembre 2026, un seul prénom servait à tous les programmes (nom, sexe… à la racine) : il est rendu à chaque programme déjà commencé.
+export const pq = signal(null);
+const CHAMPS = ['nom', 'sexe', 'situation', 'detail', 'conjoint'];
+export function reprendre(v) {
+  if (!v || v.profils) return v;
+  const p = Object.fromEntries(CHAMPS.map((k) => [k, v[k] || '']));
+  const ids = [...new Set([v.etape, ...Object.keys(v.faits || {}).filter((k) => v.faits[k]?.length || v.cycles?.[k])])].filter(Boolean);
+  return { ...v, profils: p.nom ? Object.fromEntries(ids.map((id) => [id, p])) : {} };
+}
+export async function chargerPourQuelquun() { try { pq.valeur = reprendre((await get(CLE)) || null); } catch {} }
 const sauver = (v) => { pq.valeur = v; return set(CLE, v).catch(() => {}); };
-export const configurer = (c) => sauver({ faits: {}, dates: {}, cycles: {}, etape: 'jeune-21', ...(pq.valeur || {}), ...c });
-export const effacerPourQuelquun = () => sauver(null);
+export const profilDe = (etape, v = pq.valeur) => v?.profils?.[etape] || null;
+export const commences = (v = pq.valeur) => Object.keys(v?.profils || {});
+// Enregistre les réponses d'un programme et l'ouvre. « neuf » : on recommence au jour 1 (une autre personne).
+export function configurer(etape, profil, neuf) {
+  const v = { faits: {}, dates: {}, cycles: {}, profils: {}, ...(pq.valeur || {}) };
+  const sans = (o) => Object.fromEntries(Object.entries(o).filter(([k]) => k !== etape && !k.startsWith(etape + '-')));
+  return sauver({ ...v, etape, profils: { ...v.profils, [etape]: profil }, ...(neuf ? { faits: sans(v.faits), dates: sans(v.dates), cycles: sans(v.cycles) } : {}) });
+}
+// « Ne plus suivre ce programme » : seulement celui-là.
+export function retirer(etape) {
+  const v = pq.valeur; if (!v) return;
+  const profils = { ...v.profils }; delete profils[etape];
+  return sauver({ ...v, profils, etape: v.etape === etape ? Object.keys(profils)[0] || '' : v.etape });
+}
 
 export const aujourdhui = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export const faitsDe = (etape, v = pq.valeur) => v?.faits?.[etape] || [];
@@ -17,15 +38,19 @@ export function etatJourPQ(etape, n, v = pq.valeur) {
   const f = faitsDe(etape, v);
   if (f.includes(n) || n === 1) return 'ouvert';
   if (!f.includes(n - 1)) return 'ferme';
-  return (v.dates?.[`${etape}-${n - 1}`] || '') >= aujourdhui() ? 'demain' : 'ouvert';
+  if ((v.dates?.[`${etape}-${n - 1}`] || '') < aujourdhui()) return 'ouvert';
+  // Un examen n'attend pas : s'il reste moins de jours que de fiches, la suivante s'ouvre tout de suite.
+  const r = joursAvant(profilDe(etape, v)?.date);
+  return r !== null && r >= 0 && r < 8 - n ? 'ouvert' : 'demain';
 }
+export function joursAvant(date) { if (!date) return null; const [a, m, j] = date.split('-').map(Number), d = new Date(); return Math.round((new Date(a, m - 1, j) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5); }
 export function terminerJourPQ(etape, n, duree, perpetuel) {
   const v = pq.valeur; let faits = [...new Set([...faitsDe(etape, v), n])];
   const dates = { ...v.dates, [`${etape}-${n}`]: aujourdhui() };
   const cycles = { ...v.cycles };
   // La Veille recommence : le jour 31 terminé, on repart au jour 1 (le jour 1 s'ouvre après minuit).
   if (perpetuel && n === duree) { cycles[etape] = (cycles[etape] || 1) + 1; faits = []; dates[`${etape}-0`] = aujourdhui(); }
-  return sauver({ ...v, faits: { ...v.faits, [etape]: faits }, dates, cycles });
+  return sauver({ ...v, etape, faits: { ...v.faits, [etape]: faits }, dates, cycles });
 }
 export const debutCycleBloque = (etape, v = pq.valeur) => (v?.dates?.[`${etape}-0`] || '') >= aujourdhui() && !faitsDe(etape, v).length;
 
@@ -36,9 +61,18 @@ const MOTS_EPREUVE = [
   [/\bguéri\{e\}/g, 'délivré{e}'], [/\bguérie\b/g, 'délivrée'], [/\bguéri\b/g, 'délivré'], [/\bguérir\b/g, 'délivrer'], [/\bguérisse\b/g, 'délivre'],
   [/\ble malade\b/g, 'celui qui souffre'], [/\bdans le corps de\b/g, 'dans la vie de'], [/\ble corps de\b/g, 'la vie de'], [/\bdans son corps\b(?! mortel)/g, 'dans sa vie'], [/\bson corps\b(?! mortel)/g, 'sa vie'], [/\bguérit\b/g, 'délivre'],
 ];
+const prenoms = (x) => (x || '').split(/\s*(?:,|;|\bet\b|&|\n)\s*/).map((e) => e.trim()).filter(Boolean);
+export const liste = (l) => (l.length > 1 ? l.slice(0, -1).join(', ') + ' et ' + l[l.length - 1] : l[0] || '');
 export function adapter(t, c, citation = false) {
   if (!t || !c) return t;
   let s = t;
+  if (/\{enfants\}|\|/.test(s)) {
+    // {a|b} : a pour un seul enfant, b pour plusieurs. Sans enfant, le couple prie pour ceux de sa famille.
+    const l = c.sansEnfant ? [] : prenoms(c.enfants), e = l.length ? liste(l) : c.sansEnfant ? 'les enfants de notre famille' : 'nos enfants';
+    s = s.replace(/\{([^{}|]*)\|([^{}|]*)\}/g, (m, un, plus) => (l.length === 1 ? un : plus));
+    if (/^[aeiouyéèêâîôûh]/i.test(e)) s = s.replace(/\b([dD]e|[qQ]ue) \{enfants\}/g, (m, mot) => mot.slice(0, -1) + "'{enfants}");
+    s = s.replaceAll('{enfants}', e);
+  }
   if (c.situation === 'epreuve' && !citation) for (const [re, r] of MOTS_EPREUVE) s = s.replace(re, r);
   const f = c.sexe === 'f';
   const conj = c.conjoint?.trim() || (f ? 'son époux' : 'son épouse');
