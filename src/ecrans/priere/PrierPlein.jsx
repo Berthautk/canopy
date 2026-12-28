@@ -8,13 +8,14 @@ import { CarteCitation } from '../../composants/Verset.jsx';
 import { lireReference } from '../../bible/references.js';
 import { voix, lireAVoixHaute, arreterVoix } from '../../audio/voix.js';
 import { useSignal } from '../../outils/signal.js';
-import { revenirA } from '../../outils/routeur.js';
+import { revenirA, remplacerPlein } from '../../outils/routeur.js';
 import { lienDisciple } from '../../donnees/suivi.js';
 import { cocherPriereDuJour } from '../../donnees/programme.js';
 import { noterPriere, noterSujetPrie } from '../../donnees/priere.js';
 import { partager } from '../../outils/partage.js';
 import { TetePas, FlammeTemps } from '../../composants/Lecteur.jsx';
-import { ChoixTemps } from './Temps.jsx';
+import { ChoixTemps, Reprendre } from './Temps.jsx';
+import { sansPoint } from '../../outils/typographie.js';
 import { useRetourFerme, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
 
 // Le rythme se choisit AVANT de prier : temps laissé pour chaque sujet, et voix ou non.
@@ -40,14 +41,14 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
 // sujets = [{ titre?, texte, phase?, phaseTexte?, aide? }]
 // rythme et avecVoix donnés d'avance (mode guidé) : on passe directement à la prière.
 export function PrierPlein({ id, titre, sujets: sujets0, rythme: rythme0, avecVoix: voix0, depart: depart0 = 0, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement",
-  cle, appel, surFin, surProgres, finExtra, versetBas, quitter = fermer, versAccueil }) {
+  cle, appel, surFin, surProgres, finExtra, versetBas, quitter = fermer, versAccueil, apresFin }) {
   // La prière écrite qui termine un thème se prie comme les autres sujets, à la fin.
   const sujets = priereFinale ? [...sujets0, { phase: 'Pour finir', texte: priereFinale }] : sujets0;
   const cleP = 'priere:' + (cle || id);
   const total = sujets.length;
   const direct = rythme0 !== undefined, v = useSignal(voix);
   // Lu une seule fois à l'ouverture : changer de durée dans les cartes ne doit pas déplacer la pile.
-  const [reprise] = useState(() => { const x = lireProgres(cleP); return !direct && x && x.i > 0 && x.i < total && (x.total === total || x.total === sujets0.length) ? x : null; });
+  const [reprise, oublierReprise] = useState(() => { const x = lireProgres(cleP); return !direct && x && x.i > 0 && x.i < total && (x.total === total || x.total === sujets0.length) ? x : null; });
   const [phase, setPhase] = useState(direct ? 'prier' : 'cartes');
   const [rythme, setRythme] = useState(() => { if (direct) return rythme0; const n = lire('yeshaya:pause-priere', 60); return RYTHMES.some((r) => r.s === n) ? n : 60; });
   const [avecVoix] = useState(() => (direct ? !!voix0 : !!lire('yeshaya:voix-priere', false)));
@@ -60,27 +61,28 @@ export function PrierPlein({ id, titre, sujets: sujets0, rythme: rythme0, avecVo
   if (phase === 'cartes') {
     // Un texte long se lit d'abord, seul sur son écran.
     const long = String(appel || '').length > 220;
+    if (reprise) return <Reprendre sous={titre} ou={`Tu t'es arrêté au sujet ${reprise.i + 1} sur ${total}`} retour={fermer} recommencer={() => { effacerProgres(cleP); oublierReprise(null); }}
+      continuer={() => { if (reprise.rythme !== undefined) setRythme(reprise.rythme); setDepart(reprise.i); setPhase('prier'); }} />;
     const lancer = (n) => { setRythme(n); garder('yeshaya:pause-priere', n); setDepart(0); setPhase(long ? 'lire' : 'prier'); };
     return <ChoixTemps titre="Combien de temps pour chaque sujet ?" sous={titre} retour={fermer} options={[
-      reprise && { or: true, t: 'Reprendre', d: `Sujet ${reprise.i + 1} sur ${total}`, faire: () => { if (reprise.rythme !== undefined) setRythme(reprise.rythme); setDepart(reprise.i); setPhase('prier'); } },
       { t: 'À mon rythme', d: `${total} sujet${total > 1 ? 's' : ''}, sans minuterie`, faire: () => lancer(0) },
       { t: '1 min', d: `Par sujet, ${total} min en tout`, faire: () => lancer(60) },
       { t: '2 min', d: `Par sujet, ${total * 2} min en tout`, faire: () => lancer(120) },
     ]} />;
   }
   if (phase === 'lire') {
-    const dit = v.id === id + '-lire' && v.lecture, suite = () => { arreterVoix(); setPhase('prier'); };
+    const dit = v.id === id + '-lire' && v.lecture, ditFini = v.id === id + '-lire' && v.termine, suite = () => { arreterVoix(); setPhase('prier'); };
     return (
       <div class="prier-plein ps pas" role="dialog" aria-modal="true" aria-label={'À lire : ' + titre}>
         <TetePas total={total + 1} n={0} nom="Lis d'abord" sous={titre} retour={() => { arreterVoix(); setPhase('cartes'); }} fermer={quitter} />
         <div class="ps-corps" data-defile><section class="ps-cadre ps-cadre--ouvert">{appel.split('\n').filter(Boolean).map((t) => <p><TexteRefs texte={t} /></p>)}</section></div>
         <div class="pas-bas">
-          <button class={'pas-bas__second' + (dit ? ' pas-bas__second--on' : '')} onClick={() => (dit ? arreterVoix() : lireAVoixHaute(id + '-lire', [{ texte: appel }]))}><Icone nom={dit ? 'pause' : 'son'} taille={20} /> {dit ? 'Arrêter' : 'Écouter'}</button>
-          <button class="pas-bas__suite" onClick={suite}>Suivant <Icone nom="chevron" taille={20} /></button>
+          <button class={'pas-bas__second' + (dit ? ' pas-bas__second--on' : '')} onClick={() => (dit ? arreterVoix() : lireAVoixHaute(id + '-lire', [{ texte: appel }]))}><Icone nom={dit ? 'pause' : ditFini ? 'rejouer' : 'son'} taille={20} /> {dit ? 'Arrêter' : ditFini ? 'Réécouter' : 'Écouter'}</button>
+          <button class={'pas-bas__suite' + (ditFini ? ' halo' : '')} onClick={suite}>Suivant <Icone nom="chevron" taille={20} /></button>
         </div>
       </div>);
   }
-  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, retour, cleP, depart, surFin, surProgres, finExtra, versetBas, quitter, versAccueil }} />;
+  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, retour, cleP, depart, surFin, surProgres, finExtra, versetBas, quitter, versAccueil, apresFin, dureesFixes: sujets.some((x) => x.duree) }} />;
 }
 
 // La phase de la prière (adoration, repentance…), en doré, sans numéro et sans durée.
@@ -92,8 +94,8 @@ const court = (t, n = 46) => { const x = String(t || '').replace(/\s+/g, ' ').tr
 const cleNote = (c) => 'yeshaya:note-priere:' + c;
 
 // La séance : un sujet par écran, dans le même cadre que les leçons. « Écouter » le fait lire, « Suivant » passe au sujet d'après.
-function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, retour, cleP, depart, surFin, surProgres, finExtra, versetBas, quitter, versAccueil }) {
-  const [i, setI] = useState(depart);
+function PrierSujets({ id, titre, sujets, rythme: rythme0, dureesFixes, apresFin, avecVoix, fermer, suivant, partage, retour, cleP, depart, surFin, surProgres, finExtra, versetBas, quitter, versAccueil }) {
+  const [i, setI] = useState(depart), [rythme, setRythme] = useState(rythme0), [choixTemps, setChoixTemps] = useState(false);
   const [reste, setReste] = useState(() => (rythme ? (sujets[depart]?.duree ?? rythme) : rythme));
   const [enPause, setEnPause] = useState(false);
   const [voixOn, setVoixOn] = useState(avecVoix);
@@ -101,7 +103,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   const [ouvertTexte, setOuvertTexte] = useState(false);
   const [onglet, setOnglet] = useState('texte'), [outils, setOutils] = useState(false);
   const [note, setNote] = useState(() => { try { return localStorage.getItem(cleNote(cleP)) || ''; } catch { return ''; } });
-  const dejaNote = useRef(false), corps = useRef(null);
+  const dejaNote = useRef(false), corps = useRef(null), sujetLu = useRef(-1);   // sujetLu : le sujet déjà lu en entier par la voix
   const v = useSignal(voix);
   const total = sujets.length, fini = i >= total, s = sujets[i];
   const dureeDe = (k) => sujets[k]?.duree ?? rythme;   // la nuit de prière donne un temps propre à chaque sujet
@@ -123,7 +125,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
     if (voixOn && !enPause) lireSujet();
     corps.current?.scrollTo?.(0, 0);
   }, [i]);
-  useEffect(() => { if (ecoute && v.id === vid && v.termine) setEcoute(false); }, [v.termine, v.id]);
+  useEffect(() => { if (ecoute && v.id === vid && v.termine) setEcoute(false); if (v.id === vid && v.termine) sujetLu.current = i; }, [v.termine, v.id]);
   // Si le téléphone n'a pas de voix, ou si elle ne répond pas, le temps de prière commence quand même.
   useEffect(() => {
     if (!ecoute || fini) return;
@@ -134,19 +136,22 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   // Le compte à rebours ne tourne que pendant le temps de prière.
   useEffect(() => {
     if (fini || !rythme || enPause || ecoute) return;
-    if (reste <= 0) { avancer(); return; }
+    if (reste <= 0) return;   // le temps est passé : la page reste, on attend « Suivant »
     const t = setTimeout(() => setReste(reste - 1), 1000);
     return () => clearTimeout(t);
   }, [reste, enPause, ecoute, i]);
 
+  const tempsPasse = !!rythme && reste <= 0, sujetEcoute = v.id === vid && v.termine;
+  const repeter = () => { arreterVoix(); setOutils(false); setOnglet('texte'); setEnPause(false); setReste(dRythme(i)); if (voixOn) { setEcoute(true); lireSujet(); } corps.current?.scrollTo?.(0, 0); };
   const aller = (n) => { arreterVoix(); setReste(rythme ? dureeDe(n) : rythme); setEcoute(voixOn && !enPause && n < total); setI(n); };
   const avancer = () => { if (!fini) { noterSujetPrie(); aller(i + 1); } };
   const reculer = () => { if (i > 0) aller(i - 1); };
   const jouerPause = () => {
-    if (enPause) { setEnPause(false); if (voixOn) { setEcoute(true); lireSujet(); } }
+    if (enPause) { setEnPause(false); if (voixOn && sujetLu.current !== i) { setEcoute(true); lireSujet(); } }
     else { setEnPause(true); setEcoute(false); arreterVoix(); }
   };
-  const basculerVoix = () => { garder('yeshaya:voix-priere', !voixOn); if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
+  const voixParle = v.id === vid && v.lecture;
+  const basculerVoix = () => { const couper = voixOn && voixParle; garder('yeshaya:voix-priere', !couper); if (couper) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
 
   const phaseChange = s?.phase && (i === 0 || sujets[i - 1].phase !== s.phase);
   const voixEnCours = ecoute && v.id === vid && !v.muet;
@@ -156,12 +161,16 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   // Le verset affiché sous le sujet est celui du sujet en cours (sinon le premier de la prière).
   const refSujet = s ? ((`${s.titre || ''} ${s.texte}`.match(RE_REF) || []).find((r) => lireReference(r)) || refs[0]) : refs[0];
 
-  if (fini) return <FinPriere {...{ versetBas, refs, id, titre, sujets, fermer, suivant, finExtra, versAccueil, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
+  if (fini) return <FinPriere {...{ versetBas, refs, id, titre, sujets, fermer, suivant, finExtra, versAccueil, apresFin, partage, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
 
+  if (choixTemps) return <ChoixTemps titre="Combien de temps pour chaque sujet ?" sous={titre} retour={() => { setChoixTemps(false); setEnPause(false); }}
+    options={RYTHMES.map((r) => ({ or: r.s === rythme, t: r.t, d: r.d, faire: () => { garder('yeshaya:pause-priere', r.s); setRythme(r.s); setReste(r.s); setChoixTemps(false); setEnPause(false); } }))} />;
   return (
     <div class="prier-plein ps pas" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
       <TetePas total={total} n={i} nom={/^Phrase /.test(s?.titre) ? titre : `Sujet ${i + 1} sur ${total}`} retour={i ? reculer : fermer} fermer={quitter}
-        menu={[outils ? ['Revenir au sujet', 'priere', () => { setOutils(false); setOnglet('texte'); }] : ['Notes et liste des sujets', 'liste', () => { setOutils(true); setOnglet('sujets'); }], partage && ['Partager', 'partager', () => partager(partage)]].filter(Boolean)} />
+        menu={[outils ? ['Revenir au sujet', 'priere', () => { setOutils(false); setOnglet('texte'); }] : ['Notes et liste des sujets', 'liste', () => { setOutils(true); setOnglet('sujets'); }], ['Répéter ce sujet', 'rejouer', repeter],
+          !dureesFixes && ['Changer le temps par sujet', 'horloge', () => { arreterVoix(); setEcoute(false); setEnPause(true); setChoixTemps(true); }],
+          ['Ajouter un sujet à mon journal', 'ajouter', () => { remplacerPlein('priere/journal?nouveau=1'); }], partage && ['Partager', 'partager', () => partager(partage)]].filter(Boolean)} />
 
       {outils && <nav class="ps-onglets" role="tablist" aria-label="Contenu de la prière">
         {[['texte', 'bible', 'Texte'], ['versets', 'bible', 'Versets'], ['notes', 'note', 'Notes'], ['sujets', 'liste', 'Sujets']].map(([k, ic, l]) => (
@@ -174,7 +183,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
             {s.phase && <NomPhase phase={s.phase} />}
             {phaseChange && s.phaseTexte && <p class="ps-phase"><TexteRefs texte={s.phaseTexte} /></p>}
             <div class={'ps-texte ps-texte--' + tailleTexte(s.texte.length)} key={i}>
-              {s.titre && <h2>{s.titre}</h2>}
+              {s.titre && <h2>{sansPoint(s.titre)}</h2>}
               <p><TexteRefs texte={s.texte} /></p>
               {ouvertTexte && s.aide && <p class="ps-cadre__aide"><b>Comment prier ce temps ?</b> <TexteRefs texte={s.aide} /></p>}
             </div>
@@ -204,11 +213,11 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
           </section>
         )}
       </div>
-      {onglet === 'texte' && <FlammeTemps part={rythme ? (dRythme(i) - reste) / dRythme(i) : 0} pause={enPause} basculer={rythme ? jouerPause : null}>
-        {v.muet && v.id === vid ? "Ton téléphone n'a pas de voix : lis le texte à l'écran. " : ''}{enPause ? 'En pause.' : voixEnCours ? 'La voix lit le sujet…' : rythme ? 'Prie maintenant, avec tes mots.' : 'Prie avec tes mots, puis touche « Suivant ».'}</FlammeTemps>}
+      {onglet === 'texte' && <FlammeTemps part={rythme ? (dRythme(i) - reste) / dRythme(i) : 0} pause={enPause} finie={tempsPasse} basculer={rythme && !tempsPasse ? jouerPause : null}>
+        {v.muet && v.id === vid ? "Ton téléphone n'a pas de voix : lis le texte à l'écran. " : ''}{enPause ? 'En pause.' : voixEnCours ? 'La voix lit le sujet…' : tempsPasse ? 'Le temps de ce sujet est passé. Prie encore, ou touche « Suivant ».' : rythme ? 'Prie maintenant, avec tes mots.' : 'Prie avec tes mots, puis touche « Suivant ».'}</FlammeTemps>}
       <div class="pas-bas">
-        <button class={'pas-bas__second pas-bas__second--carre' + (voixOn ? ' pas-bas__second--on' : '')} onClick={basculerVoix} aria-pressed={voixOn} aria-label={voixOn ? 'Arrêter la voix' : 'Écouter'}><Icone nom={voixOn ? 'pause' : 'son'} taille={24} /></button>
-        <button class="pas-bas__suite" onClick={avancer}>{i === total - 1 ? 'Amen, terminer' : 'Suivant'} <Icone nom={i === total - 1 ? 'verifie' : 'chevron'} taille={21} trait={2.8} /></button>
+        <button class={'pas-bas__second pas-bas__second--carre' + (voixParle ? ' pas-bas__second--on' : '')} onClick={basculerVoix} aria-pressed={voixParle} aria-label={voixParle ? 'Arrêter la voix' : sujetEcoute ? 'Réécouter' : 'Écouter'}><Icone nom={voixParle ? 'pause' : sujetEcoute ? 'rejouer' : 'son'} taille={24} /></button>
+        <button class={'pas-bas__suite' + (tempsPasse || (sujetEcoute && !rythme) ? ' halo' : '')} onClick={avancer}>{i === total - 1 ? 'Amen, terminer' : 'Suivant'} <Icone nom={i === total - 1 ? 'verifie' : 'chevron'} taille={21} trait={2.8} /></button>
       </div>
     </div>
   );
@@ -225,10 +234,10 @@ function VersetBas({ v }) {
 }
 
 // Fin de prière : la flamme bouge, « Amen ! », « Terminer ». Ce qu'on peut garder (le verset, la déclaration…) attend derrière un petit lien.
-function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, finExtra, versAccueil, recommencer }) {
+function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, finExtra, versAccueil, apresFin, partage, recommencer }) {
   const [garder, setGarder] = useState(false), [tousSujets, setTousSujets] = useState(false);
   const duJour = id === 'paul-' + numeroDuJour();
-  const terminer = () => { if (versAccueil) revenirA('accueil'); else fermer(); };
+  const terminer = () => { if (versAccueil) revenirA('accueil'); else (apresFin || fermer)(); };
   if (!garder) return (
     <div class="prier-plein ps pas ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
       <div class="fin-amen">
@@ -237,6 +246,7 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, f
         <p>{duJour ? "Ta prière d'aujourd'hui est terminée." : 'Ta prière est terminée.'}</p>
       </div>
       <button type="button" class="fin-amen__lien" onClick={() => setGarder(true)}>Garder le verset</button>
+      {partage && <button type="button" class="fin-amen__lien" onClick={() => partager(partage)}>Partager cette prière</button>}
       <div class="pas-bas"><button type="button" class="pas-bas__suite" onClick={terminer}>Terminer</button></div>
     </div>);
   return (

@@ -235,12 +235,14 @@ export class Livre {
   toucher(el) { const v = el?.closest?.('.v'); this.surToucher?.(v && this.racine.contains(v) ? +v.dataset.v : null); }
 
   /* ---------- la voix ---------- */
-  // La page où se trouve la voix : un verset coupé en deux tourne la page au bon mot.
-  suivreVoix(code, c, v, part) {
-    if (!this.pos || this.geste || this.anim || !this.texte(code)) return;
-    const ch = this.pages(code, c), k = (ch.debut[v || 1] ?? 0) + Math.min((ch.nb[v] || 1) - 1, Math.floor((ch.nb[v] || 1) * part)), p = this.pageDuMot(ch, k);
-    if (this.pos.code === code && this.pos.c === c && this.pos.p === p) return;
-    const s = this.voisin(this.pos, 1);
-    if (s && !s.manque && s.code === code && s.c === c && s.p === p) this.tourner(1, 'voix'); else { this.pos = { code, c, p }; this.repos('voix'); }
+  // Ce que la voix lit : seulement la page ouverte. Un verset coupé en deux est lu jusqu'au dernier mot de la page.
+  pageLue() {
+    if (!this.pos || !this.texte(this.pos.code)) return null;
+    const { code, c, p } = this.pos, x = this.pages(code, c).pages[p], versets = [];
+    for (const { v, m } of this.pages(code, c).mots.slice(x.a, x.b)) {
+      const mot = m.replace(/\u2060/g, '').replace(/&lt;/g, '<').replace(/&amp;/g, '&'), d = versets[versets.length - 1];
+      if (d?.v === v) d.texte += ' ' + mot; else versets.push({ v, texte: mot });
+    }
+    return { code, c, p, a: x.a, b: x.b, versets };
   }
 }

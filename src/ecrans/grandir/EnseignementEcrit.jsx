@@ -1,7 +1,8 @@
 import { jourTexte } from '../../outils/jour.js';
 import { illustrations } from '../../donnees/illustrations.js';
 import { Icone, Embleme } from '../../composants/Icone.jsx';
-import { retour, oublierOrdre } from '../../outils/routeur.js';
+import { retour, oublierOrdre, quitterVers, remplacerPlein } from '../../outils/routeur.js';
+import { sansPoint } from '../../outils/typographie.js';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { AppelFinal, blocsAppel } from '../../composants/DonnerSaVie.jsx';
@@ -124,6 +125,12 @@ export function Decision({ e }) {
   );
 }
 
+// La leçon d'avant et celle d'après, dans la suite du niveau.
+export const LeconsVoisines = ({ avant, apres }) => (avant || apres) && (
+  <nav class="couv-voisines" aria-label="Les leçons voisines">
+    {[avant && ['avant', 'Leçon d\'avant', avant], apres && ['apres', 'Leçon d\'après', apres]].filter(Boolean).map(([k, t, x]) => (
+      <a class={'couv-voisines__' + k} href={lienDe(x)}>{k === 'avant' && <Icone nom="precedent" taille={18} />}<span><small>{t}</small><b>{sansPoint(x.titre)}</b></span>{k === 'apres' && <Icone nom="chevron" taille={18} />}</a>))}
+  </nav>);
 // Les détails d'une leçon (plan, notes, versets) restent repliés : la couverture ne propose qu'une chose, commencer.
 export const PlusLecon = ({ ouvert, basculer, children }) => (
   <details class="couv-plus" open={ouvert} onToggle={(ev) => { if (ev.currentTarget.open !== ouvert) basculer(ev.currentTarget.open); }}>
@@ -131,10 +138,11 @@ export const PlusLecon = ({ ouvert, basculer, children }) => (
   </details>);
 // Le bouton de la couverture : commencer, continuer là où l'on s'était arrêté, ou relire.
 export const actionsLecon = ({ r, lu, id, ouvrir }) => ({
-  principal: { t: r ? 'Continuer' : lu ? 'Relire' : 'Commencer', faire: () => ouvrir(r ? { partie: r.partie, etape: r.etape, voix: false } : { depuisDebut: true }) },
-  second: { t: r?.voix ? "Reprendre l'écoute" : 'Écouter', faire: () => ouvrir(r ? { partie: r.partie, etape: r.voix ? undefined : r.etape, voix: true } : { voix: true, depuisDebut: true }) },
+  principal: { t: r ? 'Continuer' : lu ? 'Relire' : 'Commencer', faire: () => ouvrir(r ? { partie: r.partie, etape: r.etape } : { depuisDebut: true }) },
   petit: r ? { t: 'Recommencer au début', faire: () => { oublierLecture(id); ouvrir({ depuisDebut: true }); } } : null,
 });
+// Ouvrir la leçon en l'écoutant (menu, lien « écouter ») : l'écoute se lance dans la page, là où l'on en était.
+export const ecouterLecon = ({ r, ouvrir }) => ouvrir(r ? { partie: r.partie, etape: r.etape, voix: true } : { voix: true, depuisDebut: true });
 
 // Enseignement : une couverture avec un seul grand bouton, puis la leçon, une étape par écran.
 export function EnseignementEcrit({ id, ecouter, reprendre }) {
@@ -172,13 +180,14 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
   const actions = actionsLecon({ r, lu, id, ouvrir });
   // « Reprendre », touché sur l'accueil : la leçon s'ouvre là où elle s'était arrêtée, sans passer par la couverture.
   if (reprendre && !lance.current) { lance.current = true; setTimeout(() => { oublierOrdre('reprendre'); actions.principal.faire(); }, 0); }
-  if (ecouter && !lance.current) { lance.current = true; setTimeout(() => { oublierOrdre('ecouter'); actions.second.faire(); }, 0); }
-  const finir = () => { marquerLu(id); terminer('ens-' + id); oublierLecture(id); setLecture(null); scrollTo(0, 0); };
+  if (ecouter && !lance.current) { lance.current = true; setTimeout(() => { oublierOrdre('ecouter'); ecouterLecon({ r, ouvrir }); }, 0); }
+  const noterFin = () => { marquerLu(id); terminer('ens-' + id); };
+  const partir = () => quitterVers('grandir');   // la leçon est finie : on revient là d'où l'on vient
   const pl = placeDans(e.id);
   const estSuivie = pl && (suivi ?? seriesSuivies().includes(pl.niv));
   const partagerEns = () => partager({ titre: e.titre, texte: `${e.titre}\n${e.resume}${e.video ? '\nVidéo : ' + e.video : ''}`, chemin: 'grandir/enseignement/' + e.id });
   const menu = [
-    ['Écouter l\'enseignement', 'son', () => actions.second.faire()],
+    ['Écouter l\'enseignement', 'son', () => ecouterLecon({ r, ouvrir })],
     ['Mes notes', 'note', () => { setPlus(true); setOnglet('notes'); }],
     ['Les versets cités', 'bible', () => { setPlus(true); setOnglet('versets'); }],
     pl && ['Tous les enseignements de ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
@@ -195,7 +204,7 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
         {r?.partie >= 1 && <p class="couv__ou">Tu t'es arrêté au point {r.partie} sur {nb}.</p>}
         {lu && !r && <p class="couv__ou"><Icone nom="verifie" taille={18} /> Leçon terminée</p>}
       </Couverture>
-      {lu && pl?.suivant && <a class="mq-ligne couv-suite" href={lienDe(pl.suivant)}><span><b>Leçon suivante</b><small>{pl.suivant.titre}</small></span><Icone nom="chevron" taille={20} /></a>}
+      <LeconsVoisines avant={pl?.avant} apres={pl?.suivant} />
       <PlusLecon ouvert={plus} basculer={setPlus}>
       {(e.auteur || pl) && (
         <div class="en-auteur">
@@ -222,7 +231,7 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
         <h2 class="en-titre">Points clés</h2>
         <ol class="en-points">
           {e.sections.map((x, i) => (
-            <li><button onClick={() => ouvrir({ partie: i + 1, voix: false })}><span class="en-points__num">{x.numero}</span><span>{x.titre}</span><Icone nom="chevron" taille={18} /></button></li>))}
+            <li><button onClick={() => ouvrir({ partie: i + 1, voix: false })}><span class="en-points__num">{x.numero}</span><span>{sansPoint(x.titre)}</span><Icone nom="chevron" taille={18} /></button></li>))}
         </ol>
         {e.decision && <Decision e={e} />}
       </div>}
@@ -247,20 +256,20 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
       {e.source && <p class="source-mention">{e.source === 'Yeshaya' ? 'Source : Yeshaya' : e.source}</p>}
       </PlusLecon>
 
-      {priereOuverte && e.sujets?.length > 0 && <PrierPlein id={'ens-' + id} titre={'Prière : ' + e.titre} sujets={e.sujets} appel="L'enseignement est terminé. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPriereOuverte(false)} retour="Revenir à l'enseignement" />}
+      {priereOuverte && e.sujets?.length > 0 && <PrierPlein id={'ens-' + id} titre={'Prière : ' + e.titre} sujets={e.sujets} appel="L'enseignement est terminé. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPriereOuverte(false)} apresFin={partir} retour="Revenir à l'enseignement" />}
       {lecture && (
         <LecteurConcentre id={id} titre={e.titre} blocs={blocs} depart={lecture} nbParties={nb}
-          priere={e.sujets?.length ? { ouvrir: () => { finir(); setPriereOuverte(true); } } : undefined} fermer={() => setLecture(null)} finir={finir} surBas={() => { marquerLu(id); terminer('ens-' + id); }}
+          priere={e.sujets?.length ? { ouvrir: () => { setLecture(null); setPriereOuverte(true); } } : undefined} fermer={() => setLecture(null)} finir={partir} surFin={noterFin} surBas={noterFin}
           libelleFin="Terminer" suivante={pl?.suivant && { titre: pl.suivant.titre, lien: lienDe(pl.suivant) }}
           surPartie={(n, ratio) => { retenirPartie(id, n); avancer({ cle: 'ens-' + id, type: 'enseignement', titre: e.titre, lien: '#/grandir/enseignement/' + id, fraction: ratio, libelle: `partie ${n} sur ${nb}` }); }}>
           <div {...va(pos.titre)}>
-            <h1 class="lecteur__grand-titre">{avecPoint(e.titre)}</h1>
+            <h2 class="phase__titre">Pour commencer</h2>
             <p class="lecteur__resume lecteur__resume--auteur">{estDeNous(e.auteur) ? 'Par Yeshaya' : e.auteur.startsWith('Pasteur') ? 'Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? 'D\'après ' + e.auteur + ', en français simple' : 'Par ' + e.auteur + (e.traduction ? ', traduit de l\'anglais' : '')}</p>
           </div>
           {e.introduction && <div class="ens-intro" {...va(pos.intro)}>{e.introduction.split('\n\n').map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div>}
           {e.verset_de_base && <div {...va(pos.base)}><CarteCitation reference={e.verset_de_base} /></div>}
           {e.objectifs?.length > 0 && (
-            <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Les objectifs de cette leçon.</h3>
+            <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Les objectifs de cette leçon</h3>
               <ul class="objectifs">{e.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
           )}
           {e.sections.map((s, i) => (
@@ -268,13 +277,13 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
               {imgs[i] && <img class="section-ens__image" src={imgs[i]} alt="" loading="lazy" />}
               <div {...va(pos[`s${i}`])}>
                 {s.transition && <p class="section-ens__transition"><TexteRefs texte={s.transition} /></p>}
-                <h2 class="phase__titre ens-point"><span class="phase__num">{s.numero}</span>{avecPoint(s.titre)}</h2>
+                <h2 class="phase__titre ens-point"><span class="phase__num">{s.numero}</span>{sansPoint(s.titre)}</h2>
                 {s.references.length > 0 && <p class="section-ens__refs">{s.references.map((x) => <TexteRefs texte={x} />).reduce((a, b) => [a, ' · ', b])}</p>}
               </div>
               {s.blocs.map((b, j) => {
                 const attr = va(pos[`s${i}b${j}`]);
                 return b.verset ? <div {...attr}><CarteCitation reference={b.verset} /></div>
-                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{avecPoint(b.sous_titre)}</h3>
+                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{sansPoint(b.sous_titre)}</h3>
                   : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
               })}
             </section>
@@ -329,6 +338,7 @@ export function Questions({ e }) {
         : <>
             <p class="score-ens">{bonnes} bonne{bonnes > 1 ? 's' : ''} réponse{bonnes > 1 ? 's' : ''} sur {qs.length}. {bonnes === qs.length ? 'Bravo, tu as compris l\'essentiel !' : 'Relis les points indiqués, puis réessaie.'}</p>
             <button class="bouton bouton--contour" style="width:100%" onClick={() => { setRep({}); setVerifie(false); }}>Recommencer</button>
+            <button type="button" class="lien-doux" onClick={() => remplacerPlein('priere/journal?nouveau=1')}>Noter mes réponses dans mon journal</button>
           </>}
     </section>
   );

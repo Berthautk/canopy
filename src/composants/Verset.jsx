@@ -4,7 +4,7 @@ import { lireReference, ecrireReference, cleVerset } from '../bible/references.j
 import { textePassage } from '../bible/bible.js';
 import { annotations, basculerFavori } from '../donnees/annotations.js';
 import { useSignal } from '../outils/signal.js';
-import { partager } from '../outils/partage.js';
+import { partagerVerset } from './PartagerVerset.jsx';
 
 // Charge le texte LSG d'une référence écrite dans un fichier de contenu (« Jn 3:16 »).
 export function usePassage(refTexte) {
@@ -47,7 +47,7 @@ export function CarteVerset({ reference }) {
       {etat.texte && (
         <div class="verset__actions">
           <a class="bouton bouton--contour bouton--petit" href={'#/' + cheminMontrer(r)}><Icone nom="agrandir" taille={18} /> Montrer</a>
-          <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre: ecrireReference(r), texte: `« ${etat.texte} » — ${ecrireReference(r)} (LSG)`, chemin: cheminLire(r) })}>
+          <button class="bouton bouton--contour bouton--petit" onClick={() => partagerVerset({ r, texte: etat.texte })}>
             <Icone nom="partager" taille={18} /> Partager
           </button>
         </div>
@@ -75,7 +75,7 @@ export function CarteCitation({ reference }) {
       {actions && etat.texte && (
         <div class="cite__actions">
           <a class="cite__action" href={'#/' + cheminMontrer(r)}><Icone nom="agrandir" taille={16} /> Montrer</a>
-          <button class="cite__action" onClick={() => partager({ titre: ecrireReference(r), texte: `« ${etat.texte} » — ${ecrireReference(r)} (LSG)`, chemin: cheminLire(r) })}><Icone nom="partager" taille={16} /> Partager</button>
+          <button class="cite__action" onClick={() => partagerVerset({ r, texte: etat.texte })}><Icone nom="partager" taille={16} /> Partager</button>
           <button class={'cite__action' + (favori ? ' actif' : '')} onClick={() => basculerFavori(cle)} aria-pressed={!!favori}><Icone nom="coeur" taille={16} /> {favori ? 'Dans mes favoris' : 'Ajouter aux favoris'}</button>
         </div>
       )}

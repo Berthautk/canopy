@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icone } from './Icone.jsx';
-import { voix, lireAVoixHaute, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, decrireVoix, essayerVoix, VITESSES_VOIX, positionVoix, reprendreDepuisMemoire } from '../audio/voix.js';
+import { voix, lireAVoixHaute, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, nommerVoix, essayerVoix, VITESSES_VOIX, positionVoix, reprendreDepuisMemoire } from '../audio/voix.js';
 import { lecteur } from '../audio/lecteur.js';
 import { useSignal } from '../outils/signal.js';
 
@@ -10,8 +10,8 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
   const actif = v.id === id;
   const ref = useRef(null), [horsVue, setHorsVue] = useState(false);
   const nomPage = () => document.querySelector('.entete h1, .entete__passage')?.textContent || titre;
-  const lancer = (f) => { f(); decrireVoix(location.hash, nomPage()); };   // la lecture continue quand on change de rubrique
-  useEffect(() => () => { if (voix.valeur.id === id && !voix.valeur.fond) arreterVoix(); }, [id]);
+  const lancer = (f) => { f(); nommerVoix(nomPage()); };
+  useEffect(() => () => { if (voix.valeur.id === id) arreterVoix(); }, [id]);   // quitter l'écran arrête toujours la voix
   useEffect(() => { if (audio.lecture && voix.valeur.lecture) pauseVoix(); }, [audio.lecture]);   // un audio démarre : la voix se tait
   useEffect(() => {   // la barre sort de l'écran : une petite commande flottante la remplace
     if (!ref.current || typeof IntersectionObserver === 'undefined') return;

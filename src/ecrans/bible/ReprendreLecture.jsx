@@ -33,7 +33,7 @@ export function ReprendreLecture() {
     <div class="mq-reprendre-boite">
       <a class="mq-reprendre" href={lien}>
         <span class="mq-play"><Icone nom="lecture" taille={22} /></span>
-        <span class="mq-reprendre__txt"><b>Reprendre : {nom} {p.c}{p.v ? ':' + p.v : ''}</b><small>Ta lecture de la Bible · chapitre {p.c} sur {nb}</small></span>
+        <span class="mq-reprendre__txt"><b>Reprendre : {nom} {p.c}{p.v ? '.' + p.v : ''}</b><small>Ta lecture de la Bible · chapitre {p.c} sur {nb}</small></span>
         <span class="mq-barre" aria-hidden="true"><i style={{ width: Math.max(8, Math.round((p.c / nb) * 100)) + '%' }} /></span>
         <Icone nom="chevron" taille={20} />
       </a>

@@ -5,7 +5,7 @@ import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
 import { aDuNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
 import { publications, chargerPublications } from '../donnees/publications.js';
-import { voix, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, VITESSES_VOIX } from '../audio/voix.js';
+import { voix, pauseVoix, reprendreVoix, sauterVoix, vitesseVoix, VITESSES_VOIX } from '../audio/voix.js';
 import { sommeil, programmerSommeil, annulerSommeil, minutesRestantes } from '../audio/sommeil.js';
 
 // Lecteur de la Bible : pendant l'écoute, il se tient sous la Bible ouverte.
@@ -17,16 +17,21 @@ export function LecteurBible({ lecture }) {
   return (
     <div class="lecteur-bible" role="group" aria-label="Lecture à voix haute">
       <button class={'rond rond--haut rond--plat' + (sommeilActif ? ' lecteur-bible__reglages--sommeil' : '')} onClick={() => setMenu(!menu)} aria-label={"Options d'écoute" + (sommeilActif ? ' (minuterie de sommeil active)' : '')} aria-expanded={menu}><Icone nom="reglages" taille={18} /></button>
+      {lecture.active && !lecture.finie ? <>
       <button class="rond rond--haut rond--plat" onClick={() => sauterVoix(-1)} aria-label="Verset précédent"><Icone nom="precedent" taille={20} /></button>
       <button class="lecteur-bible__jouer" onClick={v.lecture ? pauseVoix : reprendreVoix} aria-label={v.lecture ? 'Pause' : 'Reprendre'}><Icone nom={v.lecture ? 'pause' : 'lecture'} taille={22} /></button>
       <button class="rond rond--haut rond--plat" onClick={() => sauterVoix(1)} aria-label="Verset suivant"><Icone nom="chevron" taille={20} /></button>
       <button class="lecteur-bible__ref" onClick={() => lecture.montrerVerset(v.index)} aria-label="Voir le verset lu">{v.attente > 0 ? `Pause ${v.attente} s` : lecture.refVoix(v.index)}</button>
       <button class="lecteur-bible__vitesse" onClick={() => vitesseVoix(VITESSES_VOIX[(iv + 1) % VITESSES_VOIX.length])} aria-label={'Vitesse de la voix : ' + v.vitesse + '. Changer'}>{String(v.vitesse).replace('.', ',')}×</button>
-      <button class="rond rond--haut rond--plat" onClick={() => { setMenu(false); arreterVoix(); }} aria-label="Arrêter la lecture"><Icone nom="fermer" taille={18} /></button>
+      </> : <>
+        <button class="lecteur-bible__page" onClick={lecture.ecouter}><Icone nom={lecture.finie ? 'rejouer' : 'son'} taille={20} /> {lecture.finie ? 'Réécouter' : 'Écouter cette page'}</button>
+        {lecture.finie && <button class="lecteur-bible__suite halo" onClick={lecture.suivant}>Suivant <Icone nom="chevron" taille={18} /></button>}
+        {lecture.finie && <span class="lb-cache" role="status">Page écoutée</span>}
+      </>}
+      <button class="rond rond--haut rond--plat" onClick={() => { setMenu(false); lecture.fermer(); }} aria-label="Arrêter la lecture"><Icone nom="fermer" taille={18} /></button>
       {menu && (
         <div class="lecteur-bible__menu" role="dialog" aria-label="Options d'écoute">
-          <button class={'puce' + (rg.enchainerBible !== false ? ' puce--active' : '')} aria-pressed={rg.enchainerBible !== false} onClick={() => modifierReglages({ enchainerBible: rg.enchainerBible === false })}>Enchaîner les chapitres : {rg.enchainerBible !== false ? 'oui' : 'non'}</button>
-          <button class={'puce' + (rg.boucleBible ? ' puce--active' : '')} aria-pressed={!!rg.boucleBible} onClick={() => modifierReglages({ boucleBible: !rg.boucleBible })}>Relire en boucle : {rg.boucleBible ? 'oui' : 'non'}</button>
+          <button class={'puce' + (rg.boucleBible ? ' puce--active' : '')} aria-pressed={!!rg.boucleBible} onClick={() => modifierReglages({ boucleBible: !rg.boucleBible })}>Relire la page en boucle : {rg.boucleBible ? 'oui' : 'non'}</button>
           <p class="lecteur-bible__sous">Minuterie de sommeil : {so.fin ? `arrêt dans ${minutesRestantes(so)} min` : so.finChapitre ? 'arrêt à la fin du chapitre' : 'non'}</p>
           <div class="lecteur-bible__puces" role="group" aria-label="Minuterie de sommeil">
             {[[15, '15 min'], [30, '30 min'], [60, '1 h'], ['chapitre', 'Fin du chapitre']].map(([m, lib]) => (
@@ -83,7 +88,7 @@ export function Entete({ titre, onglet, outils }) {
 // Bouton « Revenir » : visible dans la Bible quand on y est arrivé depuis une autre page (un verset dans une prière…).
 export function BoutonRevenir() {
   const p = useSignal(provenance), r = useSignal(route);
-  if (!p || !(r.segments[0] === 'bible' || r.segments[0] === 'montrer')) return null;
+  if (!p || !(r.segments[0] === 'bible' || r.segments[0] === 'montrer') || ['meditation', 'chemin'].includes(r.segments[1])) return null;
   return (
     <button class="revenir-pastille" onClick={revenir} aria-label={'Revenir à ' + (p.titre || 'la page précédente')}>
       <Icone nom="retour" taille={16} /><span>{p.titre || 'Revenir'}</span>

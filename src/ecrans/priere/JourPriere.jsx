@@ -71,6 +71,7 @@ export function JoursPriere() {
   return (
     <div class="page">
       <h2 class="titre-section">Prier comme Paul</h2>
+      <a class="mq-ligne mq-ligne--carre" style="margin-bottom:12px" href="#/grandir/lecons-du-jour"><i class="carre carre--prune"><Icone nom="enseignements" taille={22} /></i><span><b>Toutes les leçons du jour</b><small>Relire la leçon d'un jour passé</small></span><Icone nom="chevron" taille={22} /></a>
       <p class="ligne__desc" style="margin:-4px 4px 10px">{avantLeDebut() ? `Le parcours commence le ${dateDuJour(1)}.` : `Du ${dateDuJour(THEMES[0].jour).replace(/^\S+ /, '')} au ${dateDuJour(THEMES[THEMES.length - 1].jour).replace(/^\S+ /, '')}. À minuit, la fiche suivante remplace celle de la veille.`}</p>
       <div class="liste">{THEMES.map((x) => {
         const ouvert = x.jour <= Math.max(1, ecoule) && !(avantLeDebut() && x.jour > 1), fait = dejaPriee(faits, x.jour);

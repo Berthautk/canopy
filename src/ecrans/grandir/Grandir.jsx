@@ -4,7 +4,8 @@ import { Fermable } from '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
-import { BanniereNiveaux, leconJesus } from '../Accueil.jsx';
+import { BanniereNiveaux, leconJesus, leconDeLaSerie } from '../Accueil.jsx';
+import { sansPoint } from '../../outils/typographie.js';
 import { ouEnEsTu } from '../../donnees/ouEnEsTu.js';
 import { repriseLecture } from '../../composants/Lecteur.jsx';
 import { ficheDuJour, ficheAujourdhui, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
@@ -193,6 +194,21 @@ function TonChemin() {
   );
 }
 
+// « À lire aujourd'hui » : la leçon du jour, prise dans une série suivie (bouton « Suivre » d'une leçon) ou dans le niveau en cours,
+// et les deux leçons que Yeshaya propose toujours : naître de nouveau, et s'examiner (demande du responsable : ne pas les retirer).
+const TOUJOURS = [['enseignement-nouvelle-naissance', 'Es-tu né de nouveau ?', 'coeur', 'rose'], ['enseignement-examine-toi', "Et si c'était cette nuit ?", 'lampe', 'orange']];
+function ALire() {
+  useSignal(leJour); const par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e])), e = leconDeLaSerie(par);
+  const Rang = ({ x, sur, icone, couleur }) => <a class="mq-ligne mq-ligne--carre" href={'#/grandir/enseignement/' + x.id}><i class={'carre carre--' + couleur}><Icone nom={icone} taille={23} /></i><span><small>{sur}</small><b>{sansPoint(x.titre)}</b></span><Icone nom="chevron" taille={22} /></a>;
+  return (
+    <section class="pj-bloc lc-alire">
+      <h2 class="mq-titre">À lire aujourd'hui</h2>
+      {e && !TOUJOURS.some(([id]) => id === e.id) && <Rang x={e} sur="Leçon du jour" icone="enseignements" couleur="prune" />}
+      {TOUJOURS.map(([id, sur, icone, couleur]) => par[id] && <Rang x={par[id]} sur={sur} icone={icone === 'lampe' ? 'lune' : icone} couleur={couleur} />)}
+      <a class="mq-ligne mq-ligne--carre" href="#/grandir/lecons-du-jour"><i class="carre carre--bleu"><Icone nom="calendrier" taille={22} /></i><span><b>Les leçons des jours passés</b></span><Icone nom="chevron" taille={22} /></a>
+    </section>);
+}
+
 // L'onglet Leçons : la leçon à faire, puis le chemin. La recherche est en haut, à droite du titre.
 export function Enseignements() {
   if (route.valeur.params.q || route.valeur.params.theme) return <TousEnseignements />;   // anciens liens de recherche
@@ -219,6 +235,7 @@ export function TousEnseignements() {
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
         <button class="bouton bouton--contour" style="width:100%;margin-top:14px" onClick={() => { setQ(''); if (theme || r.params.q) remplacer('grandir/tous'); }}>Toutes les leçons</button>
       </> : <>
+        <ALire />
         <section class="pj-bloc">
           <h2 class="mq-titre">Un sujet qui te parle</h2>
           <nav class="ba-sujets" aria-label="Leçons par sujet">

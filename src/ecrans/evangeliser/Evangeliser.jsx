@@ -134,7 +134,7 @@ export function Article({ id }) {
   const V = (r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><CarteVerset reference={r} /></div> });
   return <LeconEnEtapes key={a.id} id={a.id} image={a.image} haut={RUBRIQUES.find((s) => s.id === a.type)?.titre} titre={a.titre} resume={a.question && 'La question : ' + a.question}
     etapes={[
-      { nom: a.question ? 'La réponse' : 'Comprendre', titre: a.titre, blocs: a.texte.map((t) => ({ lire: { texte: t }, rendu: (x) => <p class="section-ens__texte" {...x}>{t}</p> })) },
+      { nom: a.question ? 'La réponse' : 'Comprendre', blocs: a.texte.map((t) => ({ lire: { texte: t }, rendu: (x) => <p class="section-ens__texte" {...x}>{t}</p> })) },
       a.versets.length > 0 && { nom: 'Ce que dit la Bible', blocs: a.versets.map(V), libre: <button type="button" class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => partager({ titre: a.titre, texte: `${a.titre}\n\n${a.texte.join('\n')}`, chemin: 'evangeliser/article/' + a.id })}><Icone nom="partager" taille={18} /> Partager</button> },
     ]} />;
 }

@@ -16,7 +16,7 @@ import { lien, mesHeures, maFinDuJour, autreAujourdhui, prenomDe, AUTRE } from '
 import { jeune, rappelJeune } from '../../donnees/jeune.js';
 import { retraite, rappelRetraite } from '../../donnees/retraite.js';
 import { SeancePaul, cleDe } from './PriereDuJour.jsx';
-import { ChoixTemps } from './Temps.jsx';
+import { ChoixTemps, Reprendre } from './Temps.jsx';
 import { Sante } from './Jeune.jsx';
 
 // Une prière du jour commencée et pas terminée : on repart du même sujet.
@@ -56,15 +56,15 @@ export function EcranPriere() {
 export function TempsPriere({ n }) {
   useSignal(leJour); useSignal(ficheDuJour);
   const num = Number(n) || numeroDuJour() || 1, ouvert = !!theme(num) && num <= Math.max(1, joursEcoules());
-  const [j, setJ] = useState(() => (num === numeroDuJour() ? ficheAujourdhui() : null) || null), [absent, setAbsent] = useState(false), [seance, setSeance] = useState(null);
+  const [j, setJ] = useState(() => (num === numeroDuJour() ? ficheAujourdhui() : null) || null), [absent, setAbsent] = useState(false), [seance, setSeance] = useState(null), [neuf, setNeuf] = useState(false);
   useConcentre();
   useEffect(() => { let actif = true; setSeance(null); setAbsent(false); if (ouvert) chargerJour(num).then((x) => actif && setJ(x)).catch(() => actif && setAbsent(true)); return () => { actif = false; }; }, [num]);
   const lancer = (x) => { compter('priere-du-jour', 'paul-' + num); setSeance(x); };
   if (seance && j) return <SeancePaul j={j} {...seance} fermer={() => setSeance(null)} quitter={() => quitterVers('priere')} />;
-  const reprise = j && repriseDe(num), duree = (l) => `${l.length} min`;
+  const reprise = j && !neuf && repriseDe(num), duree = (l) => `${l.length} min`;
+  if (reprise) return <Reprendre ou={`Tu t'es arrêté au sujet ${reprise.p.i + 1} sur ${reprise.p.total}`} retour={() => retour('priere')} continuer={() => lancer(enSeance(reprise))} recommencer={() => setNeuf(true)} />;
   return <ChoixTemps titre="Combien de temps as-tu ?" retour={() => retour('priere')}
     options={!j ? [] : [
-      reprise && { or: true, t: 'Reprendre', d: `Sujet ${reprise.p.i + 1} sur ${reprise.p.total}`, faire: () => lancer(enSeance(reprise)) },
       { t: duree(sujetsCourts(j)), d: `L'essentiel, ${sujetsCourts(j).length} sujets`, faire: () => lancer({ mode: 'courte' }) },
       { t: duree(sujetsDe(j)), d: `Complète, ${sujetsDe(j).length} sujets`, faire: () => lancer({ mode: 'complete' }) },
     ]}>

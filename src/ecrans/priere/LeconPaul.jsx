@@ -9,12 +9,12 @@ import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passageMed
 
 // La leçon du jour en écrans : un sous-titre commence une nouvelle étape, puis vient le défi.
 export function etapesLecon(f) {
-  const l = [{ nom: 'La leçon', titre: f.lecon.titre, blocs: [] }];
+  const l = [{ nom: 'La leçon', blocs: [] }];
   f.lecon.paragraphes.forEach((t) => {
-    if (estSousTitre(t)) { const nom = texteLecon(t), e = { nom, blocs: [{ lire: { texte: nom }, rendu: () => null }] }; if (l[0].blocs.length || l.length > 1) l.push(e); else l[0] = { ...e, nom: 'La leçon', titre: nom }; }
+    if (estSousTitre(t)) { const nom = texteLecon(t), e = { nom, blocs: [{ titre: true, lire: { texte: nom }, rendu: () => null }] }; if (l[0].blocs.length || l.length > 1) l.push(e); else l[0] = { ...e, nom: 'La leçon', titre: nom }; }
     else l[l.length - 1].blocs.push({ lire: { texte: texteLecon(t) }, rendu: (x) => <p class="section-ens__texte" {...x}>{t}</p> });
   });
-  return [...l, ...(f.defi ? [{ nom: 'Le défi du jour', blocs: [{ lire: { texte: 'Le défi du jour\n' + f.defi }, rendu: (x) => <p class="section-ens__texte" {...x}>{f.defi}</p> }] }] : [])];
+  return [...l, ...(f.defi ? [{ nom: 'Le défi du jour', blocs: [{ titre: true, lire: { texte: 'Le défi du jour' }, rendu: () => null }, { lire: { texte: f.defi }, rendu: (x) => <p class="section-ens__texte" {...x}>{f.defi}</p> }] }] : [])];
 }
 
 // Le texte de la leçon : sous-titres et paragraphes, suivis par la voix (le premier paragraphe porte le numéro `de`).

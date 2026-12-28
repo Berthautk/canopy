@@ -5,6 +5,7 @@ import { usePassage, CarteCitation } from '../../composants/Verset.jsx';
 import { LeconEnEtapes } from '../../composants/Lecteur.jsx';
 import { meditationDuJour } from '../../donnees/contenu.js';
 import { ecrireReference, lireReference } from '../../bible/references.js';
+import { revenirA } from '../../outils/routeur.js';
 import { partager } from '../../outils/partage.js';
 import { compter } from '../../donnees/mesure.js';
 import { SeancePaul, ChoixDuree } from '../priere/PriereDuJour.jsx';
@@ -44,9 +45,8 @@ function useReponses(cle, id) {
 }
 // Les questions, une par écran.
 const etapesQuestions = (questions, rep, ecrire, apres, cleQ = (i) => i) => questions.map((q, i) => ({
-  nom: `Question ${i + 1} sur ${questions.length}`, titre: false,
+  nom: `Question ${i + 1} sur ${questions.length}`, blocs: [{ lire: { texte: q }, rendu: (x) => <p class="meditation__q" {...x}>{q}</p> }],
   libre: <>
-    <p class="meditation__q">{q}</p>
     <textarea class="champ champ--zone" rows={5} value={rep[cleQ(i)] || ''} placeholder="Ma réponse (elle reste sur ton téléphone)…" aria-label={q} onInput={(e) => ecrire(cleQ(i), e.currentTarget.value)} />
     <button type="button" class="lien" onClick={() => passer(apres)}>Passer les questions</button>
   </>,
@@ -68,7 +68,7 @@ function MeditationListe() {
   const P = (t) => ({ lire: { texte: t }, rendu: (x) => <p class="section-ens__texte" {...x}>{t}</p> });
   const partage = () => partager({ titre: m.titre, texte: `${m.titre}\n« ${etat.texte} » — ${ecrireReference(etat.ref)} (LSG)\n\nDéfi du jour : ${m.defi}`, chemin: 'bible/meditation' });
   return <LeconEnEtapes id={'meditation-' + m.id} image={IMAGE} haut={'Méditation du jour · ' + dateDuJour()} titre={m.titre}
-    sous={`Un texte, ${QUESTIONS.length + 1} questions, une explication`} motFin="Ta méditation est terminée !"
+    sous={`Un texte, ${QUESTIONS.length + 1} questions, une explication`} motFin="Ta méditation est terminée !" reprend direct={0} finir={() => revenirA('accueil')}
     etapes={[
       { nom: 'Lire le texte', blocs: [{ lire: { reference: m.reference }, rendu: (x) => <div {...x}><PassageCite reference={m.reference} /></div> }], libre: <p class="ligne__desc">Lis le texte lentement, une ou deux fois.</p> },
       ...etapesQuestions([...QUESTIONS, 'Et pour aller plus loin : ' + m.question], rep, ecrire, "L'explication", (i) => (i < QUESTIONS.length ? i : 'q')),
@@ -91,14 +91,14 @@ function MeditationPaul({ f, journee }) {
   const [duree, setDuree] = useState('courte'), [seance, setSeance] = useState(false);
   const [rep, ecrire] = useReponses(cle, id);
   const place = journee ? placeDuPas('meditation') : null;
-  const fini = () => { cocherPas('verset'); cocherPas('meditation'); };
+  const fini = () => { cocherPas('verset'); cocherPas('meditation'); };   // dès l'écran de fin : la flamme de l'accueil monte
   // La méditation est finie : on prie tout de suite, ici même, sans repasser par la fiche du jour.
   const prier = () => { fini(); compter('priere-du-jour', id); setSeance(true); };
   const lecon = etapesLecon(f);
   return <LeconEnEtapes id={'meditation-' + cle} image={IMAGE} haut={place ? `Ma journée avec Dieu · ${place.n} sur ${place.total}` : 'Méditation du jour · ' + dateDuJour()} titre={titre}
-    sous={`Un texte, ${QUESTIONS.length} questions, une leçon`} motFin="Ta méditation est terminée !" finir={fini} priere={prier}
+    sous={`Un texte, ${QUESTIONS.length} questions, une leçon`} motFin="Ta méditation est terminée !" surFin={fini} finir={() => revenirA('accueil')} priere={prier}
     finContenu={<><p><b>Maintenant, prie ce passage.</b> Combien de temps as-tu ?</p><ChoixDuree j={f} mode={duree} choisir={setDuree} /></>}
-    reprend direct={journee ? (dejaLu ? 1 : 0) : undefined}
+    quitter={journee ? () => revenirA('accueil') : undefined} reprend direct={dejaLu ? 1 : 0}
     etapes={[
       { nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><div class="passage-du-jour"><PassageCite reference={r} /></div></div> })), libre: <p class="ligne__desc">Il est court. Lis-le lentement, deux ou trois fois, et arrête-toi sur chaque mot.</p> },
       ...etapesQuestions(QUESTIONS, rep, ecrire, lecon[0].nom),
@@ -106,5 +106,5 @@ function MeditationPaul({ f, journee }) {
       memoriser && { nom: 'Le verset à mémoriser', blocs: [{ lire: { reference: memoriser }, rendu: (x) => <div {...x}><CarteCitation reference={memoriser} /></div> }],
         libre: <p><a class="lien" href="#/jouer/memoriser">M'exercer à le mémoriser</a> <button type="button" class="lien" onClick={() => partager({ titre, texte: `${titre}\nPassage du jour : ${passages.join(' ; ')}${f.defi ? '\n\nDéfi du jour : ' + f.defi : ''}`, chemin: 'bible/meditation' })}>Partager</button></p> },
     ]}
-    reserve={seance && <SeancePaul j={f} mode={duree} fermer={() => setSeance(false)} retour="Revenir à la méditation" />} />;
+    reserve={seance && <SeancePaul j={f} mode={duree} fermer={() => setSeance(false)} quitter={() => revenirA('accueil')} retour="Revenir à la méditation" />} />;
 }

@@ -5,7 +5,7 @@ import { notifier } from '../../composants/Notification.jsx';
 import { LecteurBible } from '../../composants/Structure.jsx';
 import { useConcentre, useRetourFerme } from '../../composants/PileCartes.jsx';
 import { Livre } from '../../bible/livre.js';
-import { chargerLivre, etatsVersions, verifierVersion } from '../../bible/bible.js';
+import { etatsVersions, verifierVersion } from '../../bible/bible.js';
 import { ChoixVersion } from './Versions.jsx';
 import { ChoixReference } from './ChoixReference.jsx';
 import { PresentationLivre } from './Presentation.jsx';
@@ -14,9 +14,10 @@ import { versionActive, PAR_ID } from '../../bible/versions.js';
 import { PAR_CODE, LIVRES, cleVerset, ecrireReference, lireReference } from '../../bible/references.js';
 import { annotations, COULEURS, surligner, basculerFavori, ecrireNote, memoriserPosition, positionLecture } from '../../donnees/annotations.js';
 import { useSignal } from '../../outils/signal.js';
-import { partager, copier, partagerImageVerset } from '../../outils/partage.js';
+import { copier } from '../../outils/partage.js';
+import { partagerVerset } from '../../composants/PartagerVerset.jsx';
 import { oublierOrdre, aller, remplacer, retourVers, quitterVers, route } from '../../outils/routeur.js';
-import { lireAVoixHaute, voix, reprendreVoix, arreterVoix, decrireVoix, positionVoix, reprendreDepuisMemoire } from '../../audio/voix.js';
+import { lireAVoixHaute, voix, arreterVoix, nommerVoix } from '../../audio/voix.js';
 import { plan, basculerLu, etapesPortee, clesDuChapitre } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
 import { pasDuJour } from '../../donnees/journee.js';
@@ -54,7 +55,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const rg = useSignal(reglages), version = versionActive(), langue = PAR_ID[version]?.langue || 'fr';
   const taille = rg.tailleBible || (rg.taille && rg.taille !== 'normal' ? 'grand' : 'moyen');
   const themeNuit = document.documentElement.dataset.theme === 'sombre', nuit = rg.lumiereBible ? rg.lumiereBible === 'nuit' : themeNuit;
-  const racine = useRef(null), boite = useRef(null), livre = useRef(null), demande = useRef(''), dernierEssai = useRef(0), suivi = useRef(true);
+  const racine = useRef(null), boite = useRef(null), livre = useRef(null), demande = useRef(''), dernierEssai = useRef(0), suivi = useRef(false);
   const [page, setPage] = useState(null), [erreur, setErreur] = useState(null), [essai, setEssai] = useState(0);
   const [sels, setSels] = useState([]), [ouvert, setOuvert] = useState(''), [note, setNote] = useState(null), [aide, setAide] = useState(false);
   const notes = useSignal(annotations), vx = useSignal(voix), pl = useSignal(plan), etat = useSignal(etatsVersions)[version] || {};
@@ -77,7 +78,11 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   };
   const surPage = (x, raison) => {
     setPage(x); setSels([...livre.current.choisis].sort((a, b) => a - b));
-    if (raison === 'tourner') { suivi.current = false; setOuvert(''); }
+    if (raison === 'tourner' || raison === 'suivant') setOuvert('');
+    // Changer de page arrête la voix ; après « Suivant », elle lit la nouvelle page. Si la page est redécoupée (taille du texte), elle reprend le verset en cours.
+    const v = voix.valeur;
+    if (raison === 'suivant') { suivi.current = false; lirePage(); }
+    else if (deLaVoix(v.id) && !suivi.current) { if (raison === 'recouper') { if (v.lecture) lirePage(v.index); } else arreterVoix(); }
     clearTimeout(surPage.t); surPage.t = setTimeout(() => memoriserPosition(x.code, x.c, x.de > 1 ? x.de : null), 500);
     noterAdresse(x);
   };
@@ -116,7 +121,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   }, [code, c, vise, essai]);
   const ouvrirPassage = (cd, ch, v) => {
     if (page && (cd !== page.code || ch !== page.c)) ecrirePile([...lirePile(), { code: page.code, c: page.c, v: page.de }]);
-    setOuvert(''); setErreur(null); suivi.current = false;
+    setOuvert(''); setErreur(null);
     livre.current.aller(cd, ch, v, { eclat: v > 1 }).catch(() => setErreur({ code: cd, c: ch }));
   };
   const avant = lirePile().filter((x) => !page || x.code !== page.code || x.c !== page.c).pop();
@@ -127,33 +132,41 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
 
   /* ---------- la voix ---------- */
   const lu = deLaVoix(vx.id);
-  const blocs = async (cd, ch) => { const l = await chargerLivre(cd); return [{ texte: (cd === 'PSA' ? ecrireReference({ code: cd, c: ch }) : ecrireReference({ code: cd, c: ch }).replace(/ (\d+)$/, ', chapitre $1')) + '.' }, ...l.chapitres[ch - 1].map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))]; };
-  const lire = async (cd, ch, depuis) => {
-    const b = await blocs(cd, ch), id = idVoix(cd, ch); suivi.current = true;
-    if (depuis === undefined && positionVoix(id)) reprendreDepuisMemoire(id, b); else lireAVoixHaute(id, b, depuis || 0);
-    decrireVoix(`#/bible/lire/${cd}/${ch}`, ecrireReference({ code: cd, c: ch }));
+  // La voix lit la page ouverte, puis elle s'arrête. « Suivant » tourne la page et relance la voix ; feuilleter du doigt l'arrête.
+  const [ecoute, setEcoute] = useState(false), ecouteOn = useRef(false); ecouteOn.current = ecoute;
+  const fil = useRef(null);   // le chapitre écouté sans rien sauter : noté comme lu à la dernière page
+  const nomDit = (cd, ch) => (cd === 'PSA' ? ecrireReference({ code: cd, c: ch }) : ecrireReference({ code: cd, c: ch }).replace(/ (\d+)$/, ', chapitre $1')) + '.';
+  const lirePage = async (depuis) => {
+    const l = livre.current; let q = l?.pageLue(); if (!q) return;
+    if (depuis > 0 && !q.versets.some((x) => x.v === depuis)) { suivi.current = true; await l.aller(q.code, q.c, depuis, { raison: 'voix' }); suivi.current = false; q = l.pageLue(); }
+    const b = [], debut = q.p === 0, k = q.code + q.c, e = P.current.etape;
+    if (debut) b[0] = { texte: nomDit(q.code, q.c) };
+    q.versets.forEach((x) => { b[x.v] = { texte: x.texte }; });
+    const suite = fil.current?.k === k && q.a <= fil.current.b;
+    fil.current = { k, b: q.a, ok: suite ? fil.current.ok : !(depuis > 1) && (debut || (!!e?.v && q.versets[0].v <= e.v)) };
+    const page = q.versets.map((x) => x.v); if (debut) page.unshift(0);
+    lireAVoixHaute(idVoix(q.code, q.c), Array.from(b, (x) => x || {}), depuis, 0, page);
+    nommerVoix(ecrireReference({ code: q.code, c: q.c }));
   };
+  // La barre d'écoute s'ouvre d'abord (la page raccourcit un peu), puis la voix commence.
+  const lire = (depuis) => { if (ecouteOn.current) { lirePage(depuis); return; } setEcoute(true); setTimeout(() => lirePage(depuis), 160); };
   const peutEcouter = langue === 'fr' && version === 'LSG';
   useEffect(() => {        // ouvert avec « Écouter » : la voix commence seule
     if (!page || !ecouter || page.code !== code || page.c !== c) return;
     oublierOrdre('ecouter');
-    if (vx.id === idVoix(code, c) && !vx.termine) { if (!vx.lecture) reprendreVoix(); suivi.current = true; return; }
-    lire(code, c);
+    lire(vise > 1 ? vise : undefined);
   }, [ecouter, page?.code, page?.c]);
-  // La page suit la voix ; le verset lu est coloré, mot après mot.
+  // Le verset lu est coloré, mot après mot.
   useEffect(() => {
     const l = livre.current; if (!l) return;
     l.voix = lu && vx.index > 0 && vx.lecture ? { ...lu, v: vx.index } : null; l.redecorer();
-    if (!lu || !vx.lecture || !suivi.current) return;
-    const long = (vx.phrases || []).map((p) => p.length), total = long.reduce((a, b) => a + b, 0);
-    const dit = long.slice(0, vx.iPhrase).reduce((a, b) => a + b, 0) + (vx.mot?.debut || 0);
-    if (l.texte(lu.code)) l.suivreVoix(lu.code, lu.c, vx.index, total ? dit / total : 0); else l.charger(lu.code).catch(() => {});
-  }, [vx.id, vx.index, vx.iPhrase, vx.mot, vx.lecture]);
-  // On quitte la Bible sans que la voix continue en fond : elle se tait.
-  useEffect(() => () => { if (deLaVoix(voix.valeur.id) && !voix.valeur.fond) arreterVoix(); }, []);
-  const barreVoix = lu && {
-    refVoix: (i) => abrege(lu.code) + ' ' + lu.c + (i > 0 ? '.' + i : ''),
-    montrerVerset: (i) => { suivi.current = true; livre.current.aller(lu.code, lu.c, i || 1, { eclat: i > 0, raison: 'voix' }).catch(() => {}); },
+  }, [vx.id, vx.index, vx.lecture]);
+  useEffect(() => () => { if (deLaVoix(voix.valeur.id)) arreterVoix(); }, []);   // quitter la Bible arrête toujours la voix
+  const barreVoix = ecoute && {
+    active: !!lu, finie: !!lu && vx.termine,
+    refVoix: (i) => (lu ? abrege(lu.code) + ' ' + lu.c + (i > 0 ? '.' + i : '') : ''),
+    montrerVerset: (i) => livre.current.eclairer(i || 1),
+    ecouter: () => lirePage(), suivant: () => pageSuivante(), fermer: () => { arreterVoix(); setEcoute(false); },
   };
 
   /* ---------- le plan de lecture ---------- */
@@ -166,34 +179,35 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const noterLu = (x) => { const k = cles(x), p = plan.valeur; if (p && k.length && !k.every((y) => p.lus.includes(y))) basculerLu(p, k, true); };
   const lienEtape = (x, ecoute) => `bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;
   const finDuPlan = () => { flammeVive(); notifier(portee === 'retard' ? 'Retard rattrapé. Bravo !' : portee ? 'Lecture terminée. Bravo !' : 'Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
-  const jaiLu = () => { noterLu(ici); if (etapeSuivante) { suivi.current = false; remplacer(lienEtape(etapeSuivante)); } else finDuPlan(); };
+  const jaiLu = () => { noterLu(ici); if (etapeSuivante) { remplacer(lienEtape(etapeSuivante)); } else finDuPlan(); };
 
-  // Fin de l'écoute d'un chapitre : noté comme lu dans le plan ; puis on enchaîne (lecture du jour suivante, ou chapitre suivant), ou on relit en boucle.
+  P.current.etape = etape;
+  // « Suivant », quand la page est écoutée : la page d'après, ou la lecture suivante du plan. La voix reprend toute seule, puisque la personne écoutait.
+  const pageSuivante = () => {
+    if (etape && finPassage) { if (etapeSuivante) { arreterVoix(); remplacer(lienEtape(etapeSuivante, true)); } else { arreterVoix(); finDuPlan(); } return; }
+    suivi.current = true; if (!livre.current.tourner(1, 'suivant')) suivi.current = false;
+  };
+  // La page est écoutée : elle reste ouverte. À la fin du passage, il est noté comme lu dans le plan.
   useEffect(() => {
     if (!lu || !vx.termine) return;
-    noterLu(lu);
-    if (arretFinChapitre()) { notifier("Minuterie : la lecture s'arrête ici. Bonne nuit !"); return; }
-    let t; const plusTard = (f, d = 1500) => { t = setTimeout(f, d); };
-    if (reglages.valeur.boucleBible) { plusTard(() => lire(lu.code, lu.c, 0), 1200); return () => clearTimeout(t); }
-    const i = etapes.findIndex((x) => x.code === lu.code && x.c === lu.c);
-    if (depuisPlan && i >= 0) { const s = apres(i); if (s) { notifier('Lecture suivante : ' + s.libelle); plusTard(() => remplacer(lienEtape(s, true))); } else finDuPlan(); return () => clearTimeout(t); }
-    const s = suivant(lu.code, lu.c);
-    if (reglages.valeur.enchainerBible !== false && s) { notifier('Chapitre suivant : ' + ecrireReference({ code: s[0], c: s[1] })); plusTard(() => lire(s[0], s[1], 0)); }
-    return () => clearTimeout(t);
+    const q = livre.current?.pageLue(); if (q && fil.current) fil.current.b = q.b;
+    if (page && (page.derniere || finPassage) && fil.current?.ok) noterLu(lu);
+    if (page?.derniere && arretFinChapitre()) { notifier("Minuterie : la lecture s'arrête ici. Bonne nuit !"); return; }
+    if (reglages.valeur.boucleBible) { const t = setTimeout(() => lirePage(), 1200); return () => clearTimeout(t); }
   }, [vx.termine, vx.id]);
 
   /* ---------- les versets touchés ---------- */
   const annuler = () => { livre.current.choisis.clear(); setSels([]); setOuvert(''); setNote(null); livre.current.redecorer(); };
   const clesSel = sels.map((v) => cleVerset(ici.code, ici.c, v)), favoris = clesSel.length > 0 && clesSel.every((k) => notes[k]?.favori);
   const plages = []; sels.forEach((v) => { const p = plages[plages.length - 1]; if (p && v === p[1] + 1) p[1] = v; else plages.push([v, v]); });
-  const nums = plages.map(([d, f]) => (d === f ? d : `${d}-${f}`)).join(', '), chapitre = ecrireReference({ code: ici.code, c: ici.c }), refSel = sels.length ? `${chapitre}:${nums}` : '';
+  const nums = plages.map(([d, f]) => (d === f ? d : `${d}-${f}`)).join(', '), chapitre = ecrireReference({ code: ici.code, c: ici.c }), refSel = sels.length ? `${chapitre}.${nums}` : '';
   const court = chapitre.length + nums.length > 9 ? `${abrege(ici.code)} ${ici.c}.${nums}` : `${chapitre}.${nums}`;
   const versets = livre.current?.texte(ici.code)?.[ici.c - 1] || [];
   const texteSel = sels.map((v) => (sels.length > 1 ? v + ' ' : '') + (versets[v - 1] || '').replace(/\n/g, ' ')).join(' ');
   const plus = (f) => () => { setOuvert(''); f(); };
   const nb = sels.length;
   if (!PAR_CODE[code]) return <div class="page"><p>Livre inconnu.</p></div>;
-  const bas = lu ? 'voix' : etape ? 'plan' : '';
+  const bas = ecoute ? 'voix' : etape ? 'plan' : '';
 
   return (
     <div class={'lb' + (nuit ? ' lb--nuit' : '') + (bas ? ' lb--bas' : '')} ref={racine} data-sans-defilement>
@@ -210,8 +224,8 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
           <button class="lb-tete__b" onClick={() => setOuvert(ouvert === 'couleurs' ? '' : 'couleurs')} aria-expanded={ouvert === 'couleurs'} aria-label="Surligner"><Icone nom="surligner" taille={22} trait={2.2} /></button>
           <button class="lb-tete__b" onClick={() => { setOuvert('note'); setNote(notes[clesSel[0]]?.note || ''); }} aria-label="Noter"><Icone nom="note" taille={22} trait={2.2} /></button>
           <button class="lb-tete__b" onClick={async () => { notifier((await copier(`« ${texteSel} » — ${refSel} (${version})`)) ? (nb > 1 ? 'Versets copiés' : 'Verset copié') : 'Copie impossible'); annuler(); }} aria-label="Copier"><Icone nom="copier" taille={21} trait={2.2} /></button>
-          <button class="lb-tete__b" onClick={() => partager({ titre: refSel, texte: `« ${texteSel} » — ${refSel} (${version})`, chemin: `bible/lire/${ici.code}/${ici.c}/${sels[0]}` })} aria-label="Partager"><Icone nom="partager" taille={21} trait={2.2} /></button>
-          {peutEcouter && <button class="lb-tete__b" onClick={() => { const v = sels[0]; annuler(); lire(ici.code, ici.c, v); }} aria-label="Écouter à partir de ce verset"><Icone nom="son" taille={22} trait={2.2} /></button>}
+          <button class="lb-tete__b" onClick={() => partagerVerset({ r: { code: ici.code, c: ici.c, v: sels[0] }, texte: texteSel, reference: refSel, version })} aria-label="Partager"><Icone nom="partager" taille={21} trait={2.2} /></button>
+          {peutEcouter && <button class="lb-tete__b" onClick={() => { const v = sels[0]; annuler(); lire(v); }} aria-label="Écouter à partir de ce verset"><Icone nom="son" taille={22} trait={2.2} /></button>}
           <button class="lb-tete__b lb-tete__points" onClick={() => setOuvert(ouvert === 'plus' ? '' : 'plus')} aria-expanded={ouvert === 'plus'} aria-label="Autres actions"><Icone nom="points" taille={22} trait={2.6} /></button>
         </div>
       )}
@@ -223,7 +237,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       {nb > 0 && ouvert === 'plus' && (
         <div class="lb-plus" role="menu" aria-label="Autres actions">
           <button role="menuitem" onClick={plus(() => { basculerFavori(clesSel, !favoris); notifier(favoris ? 'Retiré des favoris' : nb > 1 ? nb + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); annuler(); })}><Icone nom="coeur" taille={21} /> {favoris ? 'Retirer des favoris' : 'Mettre en favori'}</button>
-          <button role="menuitem" onClick={plus(async () => { if ((await partagerImageVerset({ texte: texteSel, reference: refSel })) === 'telecharge') notifier('Image enregistrée'); })}><Icone nom="appareil" taille={21} /> Partager en image</button>
+          <button role="menuitem" onClick={plus(() => partagerVerset({ r: { code: ici.code, c: ici.c, v: sels[0] }, texte: texteSel, reference: refSel, version }))}><Icone nom="appareil" taille={21} /> Partager en image</button>
           <button role="menuitem" onClick={plus(() => { const [d, f] = plages[0]; annuler(); aller(`montrer/${ici.code}/${ici.c}/${d}${plages.length === 1 && f > d ? '-' + f : ''}`); })}><Icone nom="agrandir" taille={21} /> Montrer en grand</button>
         </div>)}
 
@@ -251,7 +265,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       {ouvert === 'presentation' && <Panneau titre="Présentation du livre" fermer={() => setOuvert('')}><PresentationLivre code={ici.code} /></Panneau>}
       {ouvert === 'note' && nb > 0 && note !== null && (
         <Panneau titre={'Ma note sur ' + chapitre + '.' + sels[0]} haut fermer={() => { setOuvert(''); setNote(null); }}>
-          <textarea class="champ" rows="4" maxLength={500} value={note} onInput={(e) => setNote(e.currentTarget.value)} aria-label={'Ma note sur ' + chapitre + ':' + sels[0]} ref={(el) => { if (el && !el.dataset.vu) { el.dataset.vu = 1; el.focus(); } }} />
+          <textarea class="champ" rows="4" maxLength={500} value={note} onInput={(e) => setNote(e.currentTarget.value)} aria-label={'Ma note sur ' + chapitre + '.' + sels[0]} ref={(el) => { if (el && !el.dataset.vu) { el.dataset.vu = 1; el.focus(); } }} />
           <div class="note-edition__pied">
             <span class="ligne__desc">{note.length} / 500</span>
             {notes[clesSel[0]]?.note && <button class="bouton bouton--contour bouton--petit" onClick={() => { ecrireNote(clesSel[0], ''); annuler(); notifier('Note supprimée'); }}>Supprimer</button>}
@@ -268,7 +282,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
             {[['jour', 'Jour'], ['nuit', 'Nuit']].map(([k, t]) => <button aria-pressed={nuit === (k === 'nuit')} onClick={() => modifierReglages({ lumiereBible: (k === 'nuit') === themeNuit ? '' : k })}>{t}</button>)}
           </div>
           <div class="lb-lignes">
-            {peutEcouter && <button onClick={() => { setOuvert(''); lire(ici.code, ici.c, page?.de > 1 && !positionVoix(idVoix(ici.code, ici.c)) ? page.de : undefined); }}><Icone nom="son" taille={22} /> Écouter ce chapitre</button>}
+            {peutEcouter && <button onClick={() => { setOuvert(''); lire(); }}><Icone nom="son" taille={22} /> Écouter</button>}
             <button onClick={() => setOuvert('presentation')}><Icone nom="info" taille={22} /> Présentation du livre</button>
             <button onClick={() => setOuvert('versions')}><Icone nom="livres" taille={22} /> Version <small>{version}</small></button>
             {clesPlan.length > 0 && <button aria-pressed={dejaLu} onClick={() => { basculerLu(pl, clesPlan, !dejaLu); notifier(dejaLu ? 'Ce chapitre est remis à lire dans ton plan' : `${chapitre} noté comme lu dans ton plan`); }}><Icone nom="verifie" taille={22} /> {dejaLu ? 'Lu dans mon plan (annuler)' : "J'ai lu ce chapitre (mon plan)"}</button>}

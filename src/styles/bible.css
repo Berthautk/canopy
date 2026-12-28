@@ -117,22 +117,23 @@ mark { background: var(--or); color: inherit; border-radius: 3px; padding: 0 1px
 .populaires h3 { font-size: 1rem; margin-bottom: 10px; }
 
 /* ===== Écran 23 : montrer ===== */
-.montrer { position: fixed; inset: 0; z-index: 80; display: flex; flex-direction: column; color: var(--blanc); background: var(--principal); }
-.montrer__fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.montrer__voile { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(var(--voile-rgb), .86), rgba(var(--voile-rgb), .8) 50%, rgba(var(--voile-rgb), .9)); }
-.montrer__barre { position: relative; display: grid; grid-template-columns: 48px 1fr 48px; align-items: center; padding: calc(6px + env(safe-area-inset-top)) 4px 0;
-  font-family: var(--police-titre); font-weight: 600; text-align: center; }
-.montrer__centre { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 18px;
-  padding: 10px 22px; text-align: center; overflow-y: auto; }
-.montrer__ref { font-family: var(--police-titre); font-weight: 700; font-size: 20px; background: var(--or); color: var(--sur-orange); padding: 6px 18px; border-radius: 999px; }
-.montrer__texte { font-family: var(--police-serif); font-style: italic; font-size: 30px; line-height: 1.35; text-shadow: 0 2px 8px rgba(var(--noir-rgb), .45); }
-.montrer__texte--long { font-size: 24px; }
-.montrer__source { font-size: 13px; opacity: .8; letter-spacing: .06em; }
-.montrer__actions { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); }
-.montrer__actions button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 62px; justify-content: center; border-radius: 14px;
-  background: rgba(var(--blanc-rgb), .12); color: var(--blanc); font-size: .8rem; }
-.montrer .montrer__suite { position: relative; align-self: center; flex: none; margin: 10px 16px calc(26px + env(safe-area-inset-bottom)); }
-.montrer__actions .actif svg { fill: var(--blanc); }
+.montrer { position: fixed; inset: 0; overflow: hidden; z-index: 80; display: flex; flex-direction: column; color: var(--blanc); background: var(--principal); }
+.montrer__fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.05); }
+.montrer__barre { position: relative; display: flex; align-items: center; justify-content: space-between; padding: calc(env(safe-area-inset-top, 0px) + 14px) 14px 0; font: 700 1rem/1.2 var(--police-titre); text-shadow: 0 1px 6px rgba(var(--voile-photo-rgb), .9); }
+.montrer__barre > :first-child, .montrer__barre > :last-child { flex: none; width: 44px; height: 44px; }
+.montrer__barre button { display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: rgba(var(--voile-photo-rgb), .5); color: var(--blanc); }
+.montrer__barre .actif { background: var(--etape-faite); color: var(--sur-etape); } .montrer__barre .actif svg { fill: currentColor; }
+.montrer__ref { position: relative; margin: 14px 16px 0; text-align: center; }
+.montrer__ref b { display: inline-block; padding: 8px 20px; border-radius: 22px; background: var(--flamme-2); color: var(--sur-etape); font: 800 1.125rem/1.3 var(--police-titre); }
+/* Le voile prune est léger, et seulement derrière le texte : la photo reste claire au-dessus et au-dessous. */
+.montrer__centre { position: relative; flex: 0 1 auto; min-height: 0; margin: 8px 0 0; padding: 16px 24px 26px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; background: linear-gradient(180deg, rgba(var(--voile-photo-rgb), 0), rgba(var(--voile-photo-rgb), .56) 26px, rgba(var(--voile-photo-rgb), .56) calc(100% - 34px), rgba(var(--voile-photo-rgb), 0)); outline: none; }
+.montrer__centre::-webkit-scrollbar { display: none; }
+.montrer__texte { margin: 0; text-align: center; font: 500 var(--t, 19.5px)/1.43 var(--police-serif); color: var(--blanc); text-shadow: 0 2px 8px rgba(var(--voile-photo-rgb), .9); text-wrap: pretty; }
+.montrer__texte--erreur { font-size: 1.1rem; }
+.montrer__bas { position: relative; flex: none; display: grid; gap: 12px; margin-top: auto; padding: 14px 16px calc(24px + env(safe-area-inset-bottom, 0px)); }
+.montrer__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.montrer__actions button { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 8px; border: 0; border-radius: 16px; background: rgba(var(--voile-photo-rgb), .79); color: var(--blanc); font: 700 1rem/1.2 var(--police-titre); }
+.montrer .montrer__suite { width: 100%; min-height: 58px; margin: 0; text-decoration: none; }
 
 /* ===== Écran 24 : ressources ===== */
 .onglets-internes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
@@ -311,8 +312,6 @@ button.selecteur { font: inherit; cursor: pointer; }
 .jp-lecon .meditation__texte { display: flex; flex-direction: column; padding-top: 6px; }
 .meditation__une-question .pastille { justify-self: start; margin: 0; }
 /* Premier pas de la journée : sur un petit téléphone, le verset reste entier au-dessus du bouton. */
-.montrer--journee .montrer__centre { min-height: 0; overflow-y: auto; justify-content: safe center; }
-@media (max-height: 640px) { .montrer--journee .montrer__texte { font-size: 20px; } .montrer--journee .montrer__centre { gap: 10px; } }
 
 /* ===== LA BIBLE À FEUILLETER (lot 2) ===== */
 /* L'onglet : la Bible fermée, le bouton, trois portes. Tout tient dans l'écran, sans défiler. */

@@ -6,14 +6,15 @@ import { BoutonLecture } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { PrierPlein } from '../priere/PrierPlein.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
-import { LecteurConcentre, Couverture, repriseLecture, oublierLecture } from '../../composants/Lecteur.jsx';
+import { LecteurConcentre, Couverture, repriseLecture } from '../../composants/Lecteur.jsx';
 import { nomAuteur, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans, lienDe } from '../../donnees/contenu.js';
 import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
-import { Questions, PlusLecon, actionsLecon, EnteteEns, Decision, seriesSuivies, basculerSerie } from './EnseignementEcrit.jsx';
+import { sansPoint } from '../../outils/typographie.js';
+import { Questions, PlusLecon, LeconsVoisines, actionsLecon, ecouterLecon, EnteteEns, Decision, seriesSuivies, basculerSerie } from './EnseignementEcrit.jsx';
 import { partager } from '../../outils/partage.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
-import { aller, retourVers, retour, remplacer, oublierOrdre } from '../../outils/routeur.js';
+import { aller, retourVers, retour, remplacer, oublierOrdre, quitterVers } from '../../outils/routeur.js';
 import { profil } from '../../donnees/profil.js';
 import { rythme, chargerRythme, rappelParcours, aRappelParcours } from '../../donnees/rythme.js';
 import { useEffect, useState } from 'preact/hooks';
@@ -107,7 +108,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
   // Lien « écouter » (depuis l'écran Enseignements) : la leçon s'ouvre avec la voix, là où elle s'était arrêtée.
   useEffect(() => {
     if ((!ecouter && !reprendre) || !j) return; const a = actionsLecon({ r: repriseLecture(vid), id: vid, ouvrir: setLecture });
-    if (ecouter) { oublierOrdre('ecouter'); a.second.faire(); } else { oublierOrdre('reprendre'); a.principal.faire(); }   // « Continuer » : la leçon s'ouvre là où elle s'était arrêtée
+    if (ecouter) { oublierOrdre('ecouter'); ecouterLecon({ r: repriseLecture(vid), ouvrir: setLecture }); } else { oublierOrdre('reprendre'); a.principal.faire(); }   // « Continuer » : la leçon s'ouvre là où elle s'était arrêtée
   }, [vid]);
   if (!j) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Cette étape est en préparation.</p></div>;
   const piste = AUDIOS[j.id], fait = faits.includes(n), total = cfg.total();
@@ -128,7 +129,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
     ...(j.priere ? [{ texte: (j.decision ? 'Prière pour recevoir Jésus\n' : 'Prière\n') + j.priere }] : [])];
   // La fin de chaque leçon : recevoir Jésus, s'examiner, ne pas marcher seul.
   const iAppel = blocs.length; blocs.push(...blocsAppel(j));
-  const iPlus = 1 + corps.length, iV = iPlus + plus.length, iQ = iV + j.versets.length, iP = iQ + 1;
+  const iPlus = 1 + corps.length, iMem = iPlus + (j.retenir?.length ? j.retenir.length + 1 : 0), iPra = iMem + (j.memoriser ? 2 : 0), iV = iPlus + plus.length, iQ = iV + j.versets.length, iP = iQ + 1;
   const terminer = () => { terminerJour(n, cfg.cle); notifier(place ? 'Bravo, enseignement terminé !' : `Bravo, ${cfg.unite.toLowerCase()} ${n} terminé${cfg.unite === 'Leçon' ? 'e' : ''} !`); };
   // Une leçon rangée dans un niveau (Fondations) : la suite est celle du niveau, pas celle de l'ancien parcours.
   const place = placeDans(cfg.cle === 'dj' ? 'dj' : 'nc', n), apres = place?.suite[place.i + 1];
@@ -136,19 +137,18 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
   const nbPoints = items.filter((x) => x.point).length;
   const lecteur = (
     <LecteurConcentre id={vid} titre={j.titre} blocs={blocs} depart={lecture || {}} nbParties={nbPoints} fermer={() => setLecture(null)}
-      priere={j.sujets?.length ? { ouvrir: () => { if (!fait) terminer(); oublierLecture(vid); setLecture(null); setPriereOuverte(true); } } : undefined}
-      finir={() => { if (!fait) terminer(); oublierLecture(vid); setLecture(null); scrollTo(0, 0); }}
+      priere={j.sujets?.length ? { ouvrir: () => { setLecture(null); setPriereOuverte(true); } } : undefined}
+      surFin={() => { if (!fait) terminer(); }} finir={() => quitterVers('grandir')}
       libelleFin="Terminer" suivante={apres ? { titre: apres.titre, lien: lienDe(apres) } : suivante ? { titre: suivante.titre, lien: `#/grandir/${id}/${n + 1}` } : null}>
-      <h1 class="lecteur__grand-titre" {...va(0)}>{j.titre}</h1>
-      <p class="lecteur__resume lecteur__resume--auteur">{nomAuteur(j.auteur)}</p>
+      <p class="lecteur__resume lecteur__resume--auteur" {...va(0)}>{nomAuteur(j.auteur)}</p>
       {j.objectifs?.length > 0 && <section class="lecteur__objectifs"><h3>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir" : 'Dans cet enseignement'}</h3><ul class="objectifs">{j.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span>{o}</span></li>)}</ul></section>}
-      {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} data-partie={x.point || undefined} data-etape={x.fin ? 'Pour conclure' : undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
-        : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{x.texte}</h4>
+      {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} data-partie={x.point || undefined} data-etape={x.fin ? 'Pour conclure' : undefined} class="ens-point lecon-point" {...va(1 + k)}>{sansPoint(x.texte)}</h3>
+        : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{sansPoint(x.texte)}</h4>
         : x.k === 'v' ? <div {...va(1 + k)}><CarteCitation reference={x.ref} /></div>
         : <p class="section-ens__texte" {...va(1 + k)}><TexteRefs texte={x.texte} /></p>)}
       {(j.retenir?.length > 0 || j.memoriser) && <div data-etape="À retenir">
-      {j.retenir?.length > 0 && <section class="carte bloc a-retenir" {...va(iPlus)}><h3><span class="ligne__icone"><Icone nom="ampoule" /></span> À retenir</h3><ul>{j.retenir.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></section>}
-      {j.memoriser && <><h2 class="titre-section">Verset à apprendre par cœur</h2><div {...va(iPlus + (j.retenir?.length ? j.retenir.length + 1 : 0))}><CarteCitation reference={j.memoriser} /></div></>}
+      {j.retenir?.length > 0 && <section class="carte bloc a-retenir"><h3 {...va(iPlus)}><span class="ligne__icone"><Icone nom="ampoule" /></span> À retenir</h3><ul>{j.retenir.map((t, k) => <li {...va(iPlus + 1 + k)}><TexteRefs texte={t} /></li>)}</ul></section>}
+      {j.memoriser && <><h2 class="titre-section" {...va(iMem)}>Verset à apprendre par cœur</h2><div {...va(iMem + 1)}><CarteCitation reference={j.memoriser} /></div></>}
       </div>}
       <div data-etape="À lire dans la Bible">
       {j.versets.length > 0 && <><h2 class="titre-section">À lire dans la Bible</h2><div class="liste">{j.versets.map((r, k) => <div {...va(iV + k)}><CarteCitation reference={r} /></div>)}</div></>}
@@ -165,7 +165,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
       <AppelFinal data-etape="La paix avec Dieu" e={{ ...j, id: vid }} premier={iAppel} />
       {j.quiz?.length > 0 && <div data-etape="As-tu bien compris ?"><Questions e={{ id: j.id, questions: j.quiz }} /></div>}
       {(j.pratique || j.partage || j.decision) && <div data-etape="Ma décision">
-        {j.pratique && <Decision e={{ id: vid, decision: j.pratique }} />}
+        {j.pratique && <div {...va(iPra)}><Decision e={{ id: vid, decision: j.pratique }} /></div>}
         {j.partage && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="coeur" /></span> Parles-en</h3><p>{j.partage}</p></section>}
         {j.decision && (decision
           ? <p class="hors-ligne-ok" style="justify-content:center;margin-top:12px"><Icone nom="verifie" taille={18} /> Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>
@@ -181,7 +181,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
   const nomParcours = id === 'nouveau-converti' ? `Nouveau converti · jour ${n}` : `Découvrir Jésus · leçon ${n}`;
   const partagerEns = () => partager({ titre: j.titre, texte: `${j.titre}\n${j.objectifs?.[0] || ''}`, chemin: `grandir/${id}/${n}` });
   const menu = [
-    ['Écouter l\'enseignement', 'son', () => actions.second.faire()],
+    ['Écouter l\'enseignement', 'son', () => ecouterLecon({ r, ouvrir: setLecture })],
     ['Mes notes', 'note', () => { setDetails(true); setOnglet('notes'); }],
     ['Les versets cités', 'bible', () => { setDetails(true); setOnglet('versets'); }],
     pl && ['Tous les enseignements de ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
@@ -197,7 +197,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
         {r?.partie >= 1 && <p class="couv__ou">Tu t'es arrêté au point {r.partie} sur {nbPoints}.</p>}
         {fait && !r && <p class="couv__ou"><Icone nom="verifie" taille={18} /> Leçon terminée</p>}
       </Couverture>
-      {fait && (apres || suivante) && <a class="mq-ligne couv-suite" href={apres ? lienDe(apres) : `#/grandir/${id}/${n + 1}`}><span><b>Leçon suivante</b><small>{(apres || suivante).titre}</small></span><Icone nom="chevron" taille={20} /></a>}
+      {place && <LeconsVoisines avant={place.suite[place.i - 1]} apres={apres} />}
       <PlusLecon ouvert={details} basculer={setDetails}>
       <div class="en-auteur">
         <span class="en-auteur__rond"><Embleme class="en-auteur__logo" /></span>
@@ -237,7 +237,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
       {pl && <a class="bouton bouton--contour" style="width:100%;margin-top:12px" href={'#/grandir/niveau/' + pl.niv}>Toutes les leçons : {pl.nom}</a>}
       {j.inspiration && <p class="source-mention">{j.inspiration}</p>}
       </PlusLecon>
-      {priereOuverte && j.sujets?.length > 0 && <PrierPlein id={'parcours-' + vid} titre={'Prière : ' + j.titre} sujets={j.sujets} appel="La leçon est terminée. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPriereOuverte(false)} retour="Revenir à la leçon" />}
+      {priereOuverte && j.sujets?.length > 0 && <PrierPlein id={'parcours-' + vid} titre={'Prière : ' + j.titre} sujets={j.sujets} appel="La leçon est terminée. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPriereOuverte(false)} apresFin={() => quitterVers('grandir')} retour="Revenir à la leçon" />}
       {lecture && lecteur}
     </div>
     </>

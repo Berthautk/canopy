@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
 import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
+import { FeuillePartage } from './composants/PartagerVerset.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
 import { Accueil } from './ecrans/Accueil.jsx';
 import { Plus } from './ecrans/Plus.jsx';
@@ -23,7 +24,7 @@ import { Meditation } from './ecrans/bible/Meditation.jsx';
 import { Plan } from './ecrans/bible/Plan.jsx';
 import { Ecouter } from './ecrans/audio/Ecouter.jsx';
 import { Telechargements } from './ecrans/audio/Telechargements.jsx';
-import { MiniLecteur, MiniVoix } from './composants/Audio.jsx';
+import { MiniLecteur } from './composants/Audio.jsx';
 import { EcranPriere, TempsPriere, AutresPrieres, JeuneRetraite } from './ecrans/priere/ParcoursPriere.jsx';
 import { Priere, ThemePriere } from './ecrans/priere/Priere.jsx';
 import { Journal } from './ecrans/priere/Journal.jsx';
@@ -155,10 +156,11 @@ function titre([a, b, c, d]) {
   if (a === 'evangeliser' && b === 'approche') return APPROCHES.find((x) => x.id === c)?.nom_court ?? 'Évangéliser';
   if (a !== 'bible' || !b) return null;
   // Pages Bible au nouveau style : le titre et le retour sont dans la grande photo.
-  if (['lire', 'livres', 'recherche', 'plan', 'meditation', 'sujets', 'ressources'].includes(b) || (b === 'chemin' && !c)) return null;
+  if (['lire', 'livres', 'recherche', 'plan', 'sujets', 'ressources'].includes(b)) return null;
+  if (b === 'meditation' || (b === 'chemin' && !c)) return 'Bible';   // le titre est sur la page : on ne le répète pas
   return {
     livres: c && PAR_CODE[c] ? PAR_CODE[c].nom : 'Livres de la Bible', recherche: 'Rechercher dans la Bible',
-    plan: 'La Bible en un an', meditation: 'Méditation du jour', sujets: c ? SUJETS.find((s) => s.id === c)?.titre ?? 'Un verset pour moi' : 'Un verset pour moi',
+    plan: 'La Bible en un an', sujets: c ? SUJETS.find((s) => s.id === c)?.titre ?? 'Un verset pour moi' : 'Un verset pour moi',
     chemin: 'Le chemin du salut', ressources: 'Mes favoris et notes',
   }[b] ?? 'Bible';
 }
@@ -268,7 +270,7 @@ export function App() {
   // Mode « Montrer » : plein écran, sans en-tête ni onglets.
   if (r.segments[0] === 'montrer') {
     const [, code, c, v] = r.segments;
-    return <><Montrer code={code} c={c} v={v} journee={r.params.journee === '1'} /><Notification /><EcranDiscret /></>;
+    return <><Montrer code={code} c={c} v={v} journee={r.params.journee === '1'} /><FeuillePartage /><Notification /><EcranDiscret /></>;
   }
 
   return (
@@ -278,8 +280,8 @@ export function App() {
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
       <MiniLecteur />
-      <MiniVoix />
       <BarreOnglets actif={ongletDe(r.segments)} />
+      <FeuillePartage />
       <Notification />
       <SortieAvantFin />
       <BasculeFicheBible />

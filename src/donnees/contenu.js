@@ -1,4 +1,5 @@
 import { urlAudio } from './config.js';
+import { sansPoint } from '../outils/typographie.js';
 
 // Contenus éditoriaux (dossier /content) : ajoutés sans toucher au code, simplement en déposant un fichier JSON.
 // Ces fichiers ne contiennent que des RÉFÉRENCES bibliques : le texte est toujours lu dans la Bible LSG 1910.
@@ -90,7 +91,7 @@ export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: null };
 export const placeDans = (type, n) => { for (const niv of NIVEAUX) { const suite = suiteDuNiveau(niv), i = suite.findIndex((x) => x.type === type && x.n === n); if (i >= 0) return { niveau: niv, suite, i }; } return null; };
 export const POUR_QUELQUUN = fichiers['/content/programmes-index.json'];
 const corpsProgrammes = import.meta.glob('/content/programmes/*.json', { import: 'default' });   // textes des programmes, chargés à l'ouverture
-export const chargerProgramme = (id) => corpsProgrammes[`/content/programmes/${id}.json`]?.() ?? Promise.reject(new Error('introuvable'));
+export const chargerProgramme = (id) => corpsProgrammes[`/content/programmes/${id}.json`]?.().then((d) => ({ ...d, jours: d.jours?.map((j) => ({ ...j, titre: sansPoint(j.titre) })) })) ?? Promise.reject(new Error('introuvable'));
 export const ACCOMPAGNEMENT = fichiers['/content/series/accompagnement.json'];
 const corpsAccompagnement = import.meta.glob('/content/accompagnement/*.json', { import: 'default' });   // fiches d'accompagnement, chargées à l'ouverture
 export const chargerFiche = (id) => corpsAccompagnement[`/content/accompagnement/${id}.json`]?.() ?? Promise.reject(new Error('introuvable'));

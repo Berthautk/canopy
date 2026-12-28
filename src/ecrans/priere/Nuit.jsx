@@ -10,6 +10,9 @@ import { construireNuit, LONGUEURS, prochaineNuit } from '../../donnees/nuit.js'
 import { notesVeilles, dernieresNotes } from '../../donnees/notesVeilles.js';
 import { useSignal } from '../../outils/signal.js';
 import { avancer, terminer } from '../../donnees/activites.js';
+import { lireProgres, effacerProgres } from '../../composants/PileCartes.jsx';
+import { Reprendre } from './Temps.jsx';
+import { quitterVers } from '../../outils/routeur.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 
 const CLE = 'yeshaya:nuit-en-cours';
@@ -22,14 +25,18 @@ const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
 export function Nuit() {
   const [enCours, setEnCours] = useState(() => { const e = lire(); return e && Date.now() - e.depuis < 20 * 3600e3 ? e : null; });
-  const [vue, setVue] = useState(() => (enCours ? 'nuit' : 'plan'));
+  const [vue, setVue] = useState(() => (enCours ? 'reprise' : 'plan')), [depart, setDepart] = useState(0);
   // L'introduction s'ouvre en cartes, une à la fois, quand on touche « Comment ça marche ? ».
   const [intro, setIntro] = useState(false);
   const finIntro = () => { try { localStorage.setItem('yeshaya:nuit-intro-vue', '1'); } catch {} setIntro(false); };
   const sauve = (v) => { setEnCours(v); ecrire(v); };
-  if (vue === 'nuit' && enCours) return <NuitEnCours etat={enCours} sauve={sauve} fin={() => { sauve(null); setVue('plan'); }} />;
+  const partir = () => quitterVers('priere/autres');
+  // Nuit commencée puis fermée : la bonne étape et un seul bouton. Finie, il n'en reste rien : la prochaine repart du début.
+  if (vue === 'reprise' && enCours) { const p = lireProgres('priere:' + cleDeNuit(enCours)); return <Reprendre sous="Nuit de prière" ou={p?.i ? `Tu t'es arrêté au sujet ${p.i + 1} sur ${p.total}` : 'Ta nuit est commencée'} retour={partir}
+    continuer={() => { setDepart(p?.i || 0); setVue('nuit'); }} recommencer={() => { effacerProgres('priere:' + cleDeNuit(enCours)); sauve(null); setVue('plan'); }} />; }
+  if (vue === 'nuit' && enCours) return <NuitEnCours etat={enCours} depart={depart} sauve={sauve} fin={partir} oublier={() => ecrire(null)} />;
   return <>
-    <Plan revoir={() => setIntro(true)} commencer={(e) => { sauve(e); setVue('nuit'); }} />
+    <Plan revoir={() => setIntro(true)} commencer={(e) => { effacerProgres('priere:' + cleDeNuit(e)); sauve(e); setDepart(0); setVue('nuit'); }} />
     {intro && <LecteurConcentre id="nuit-intro" titre="Nuit de prière" depart={{ depuisDebut: true }} blocs={N.intro.flatMap((e) => [{ texte: e.titre + '.' }, { texte: [].concat(e.texte).join('\n') }])} fermer={finIntro} finir={finIntro} motFin="Tu es prêt." libelleFin="Préparer ma nuit">
       {N.intro.map((e, i) => <section data-etape={`${i + 1} sur ${N.intro.length}`} class="section-ens pas-lecon"><h2 class="phase__titre" data-voix={i * 2}>{e.titre}</h2><div data-voix={i * 2 + 1}>{[].concat(e.texte).map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div></section>)}
     </LecteurConcentre>}
@@ -78,7 +85,8 @@ function Plan({ revoir, commencer }) {
 }
 
 // ---------- 3. Pendant la nuit : une phase à la fois, chronométrée ----------
-function NuitEnCours({ etat, sauve, fin }) {
+const cleDeNuit = (e) => 'nuit-' + new Date(e.depuis).toISOString().slice(0, 10);
+function NuitEnCours({ etat, depart = 0, sauve, fin, oublier }) {
   const notes = useSignal(notesVeilles);
   const recentes = dernieresNotes(notes, 20).filter((x) => Date.now() - new Date(x.date + 'T12:00:00') < 8 * 864e5).map((x) => x.texte);
   const nuit = construireNuit({ cycle: CYCLE_VEILLES, adoration: ADORATION, contenu: N, longueur: etat.longueur, debut: etat.debut, reglages: etat.reglages, notes: recentes });
@@ -97,7 +105,7 @@ function NuitEnCours({ etat, sauve, fin }) {
   }, []);
   const ecoule = Math.max(0, Math.floor((Date.now() - etat.tPhase) / 1000)), cible = p.minutes * 60;
   const atteint = ecoule >= cible;
-  const cleNuit = 'nuit-' + new Date(etat.depuis).toISOString().slice(0, 10);
+  const cleNuit = cleDeNuit(etat);
   useEffect(() => { avancer({ cle: cleNuit, type: 'nuit', titre: 'Nuit de prière', lien: '#/priere/nuit', fraction: (n + 1) / nuit.phases.length, libelle: `phase ${n + 1} sur ${nuit.phases.length} : ${p.titre}` }); }, [n]);
   useGardeSortie(() => ({ cle: cleNuit, type: 'nuit', titre: 'Nuit de prière', libelle: `phase ${n + 1} sur ${nuit.phases.length}`, lien: '#/priere/nuit' }));
   const aller = (i) => sauve({ ...etat, n: i, tPhase: Date.now() });
@@ -112,7 +120,7 @@ function NuitEnCours({ etat, sauve, fin }) {
     const d = Math.max(30, Math.round((ph.minutes * 60) / liste.length));
     return liste.map((x, k) => ({ ...x, phase: `${ph.titre} · ${ph.debut}`, duree: d, aide: k === 0 ? ph.aide : undefined }));
   });
-  return <PrierPlein id={'nuit-' + cleNuit} cle={cleNuit} titre="Nuit de prière" sujets={sujets} rythme={60} avecVoix={false}
+  return <PrierPlein id={'nuit-' + cleNuit} cle={cleNuit} titre="Nuit de prière" sujets={sujets} rythme={60} avecVoix={false} depart={depart} versAccueil
     appel="Veiller avec Dieu pendant que le monde dort." fermer={fin} retour="Revenir à la nuit de prière"
-    surFin={() => { terminer(cleNuit); notifier('Amen. Que Dieu exauce ta prière. Va te reposer.'); }} />;
+    surFin={() => { oublier(); terminer(cleNuit); notifier('Amen. Que Dieu exauce ta prière. Va te reposer.'); }} />;
 }

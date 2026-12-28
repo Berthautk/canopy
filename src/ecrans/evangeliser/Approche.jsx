@@ -14,8 +14,8 @@ export function Approche({ id }) {
   return <LeconEnEtapes key={a.id} id={a.id} image={a.image} haut={a.public === 'Témoignage' ? 'Témoignage' : 'Approche · ' + a.public} titre={a.titre} resume={a.resume}
     etapes={[
       ...a.parties.map((p, i) => ({ nom: `Partie ${i + 1} sur ${a.parties.length}`, titre: p.titre, blocs: [
-        { lire: { texte: p.titre + '.' }, rendu: () => (p.image ? <img class="pas-image" src={p.image} alt="" loading="lazy" /> : null) }, ...p.texte.map(P)] })),
-      ...objections.map((o, i) => ({ nom: `Objection ${i + 1} sur ${objections.length}`, titre: `« ${o.question} »`, blocs: [{ lire: { texte: 'Objection : ' + o.question }, rendu: () => null }, P(o.reponse)] })),
+        { titre: true, lire: { texte: p.titre + '.' }, rendu: () => (p.image ? <img class="pas-image" src={p.image} alt="" loading="lazy" /> : null) }, ...p.texte.map(P)] })),
+      ...objections.map((o, i) => ({ nom: `Objection ${i + 1} sur ${objections.length}`, titre: `« ${o.question} »`, blocs: [{ titre: true, lire: { texte: 'Objection : ' + o.question }, rendu: () => null }, P(o.reponse)] })),
       d && { nom: 'Un dialogue', titre: 'Écoute comment ils parlent', blocs: [P(d.situation), ...d.repliques.map((r) => {
         const chretien = (role[r.personne] || '').startsWith('chretien');
         return { lire: { texte: `${r.personne} : ${r.texte}` }, rendu: (x) => (

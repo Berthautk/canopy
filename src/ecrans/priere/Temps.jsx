@@ -1,5 +1,11 @@
 import { Icone } from '../../composants/Icone.jsx';
 
+// Une prière arrêtée au milieu : la bonne étape, un seul bouton « Continuer », et un petit lien pour recommencer (on choisit alors son temps).
+export function Reprendre({ sous, ou, continuer, recommencer, retour }) {
+  return <ChoixTemps titre="Ta prière t'attend" sous={sous} retour={retour} options={[{ or: true, t: 'Continuer', d: ou, faire: continuer }]}>
+    <button type="button" class="couv__petit temps__petit" onClick={recommencer}>Recommencer au début</button></ChoixTemps>;
+}
+
 // « Combien de temps ? » : le même écran avant toutes les prières. Toucher une durée ouvre directement la prière.
 // options : [{ t, d, faire, or }] (« or » : la prière commencée, à reprendre).
 export function ChoixTemps({ titre, sous, options, retour, children }) {

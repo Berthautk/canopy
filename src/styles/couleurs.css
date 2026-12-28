@@ -35,6 +35,8 @@
   --encre: #22083F; --encre-rgb: 43, 10, 87;
   --lavande: #9434F6; --lavande-rgb: 148, 52, 246; --lavande-pale: #EBDCFF;
   --voile-rgb: 109, 18, 209;    /* bande prune vive sous un texte posé en bas d'une photo : la photo reste claire */
+  --halo: rgba(255, 182, 43, .32);   /* autour de « Suivant » quand la page est écoutée */
+  --voile-photo-rgb: 75, 10, 152;   /* voile prune léger, seulement derrière le texte d'un verset posé sur une photo */
   --voile-page: rgba(43, 10, 87, .5);   /* derrière une fenêtre ouverte */
   --orange-fonce: #6D12D1;
   --creme: #FBF8FF; --creme-2: #F1E7FF;

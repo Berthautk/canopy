@@ -51,3 +51,12 @@ export function ecrireReference({ code, c, v, fin }) {
 
 export const cleVerset = (code, c, v) => `${code}.${c}.${v}`;
 export const lireCle = (k) => { const [code, c, v] = k.split('.'); return { code, c: +c, v: +v }; };
+
+// Une seule écriture des références, à l'écran comme dans ce qu'on partage : « Philippiens 2.5-8 », avec un point.
+// Les textes gardent leur écriture d'origine. Une heure (« 7:30 ») ou une sourate (« Coran 65:4 ») n'est pas un livre de la Bible : elle ne change pas.
+const DEUX_POINTS = /((?:Cantique des cantiques|(?:\b[1-3]\s?)?\p{Lu}\p{L}*)\.?\s)(\d{1,3}):(?=\d)/gu, SUITE = /((?:[;,(]|et|à|ou)\s)(\d{1,3}):(?=\d{1,3}(?!\d|:))/g;
+export function enPoint(t, suite = false) {   // suite : le texte continue une référence déjà commencée (« Jean 3.16 ; 4.5 »)
+  if (typeof t !== 'string' || !/\d:\d/.test(t)) return t;
+  const n = t.replace(DEUX_POINTS, (m, nom, c) => { if (!trouverLivre(nom.trim())) return m; suite = true; return nom + c + '.'; });
+  return suite ? n.replace(SUITE, '$1$2.') : n;
+}

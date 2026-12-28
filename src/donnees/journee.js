@@ -63,5 +63,6 @@ export function pasDuJour() {
     tp && ['priere', '#/priere/temps', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
     lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
   ]).filter(Boolean);
-  return { pas, niveau: N, fait, total: suite.length };
+  const titre = avecLecon ? f.lecon.titre : tp?.titre || lecon?.titre || '';   // le titre du jour, en grand sur l'accueil
+  return { pas, titre, niveau: N, fait, total: suite.length };
 }

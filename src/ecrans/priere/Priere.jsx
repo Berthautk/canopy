@@ -12,8 +12,9 @@ import { useVoixActive } from '../../composants/Ecouter.jsx';
 import { VEILLES, veilleDuMoment, PRIERES, AUDIOS, A_UNE_LECON, chargerLeconPriere } from '../../donnees/contenu.js';
 import { PrierPlein } from './PrierPlein.jsx';
 import { voixChoisie } from './PriereDuJour.jsx';
-import { effacerProgres } from '../../composants/PileCartes.jsx';
-import { LecteurConcentre, Couverture, repriseLecture } from '../../composants/Lecteur.jsx';
+import { sansPoint } from '../../outils/typographie.js';
+import { quitterVers } from '../../outils/routeur.js';
+import { LecteurConcentre, Couverture, repriseLecture, oublierLecture } from '../../composants/Lecteur.jsx';
 import { aiPrie, journal, cleSujet, noterSujetPerso } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 
@@ -163,7 +164,8 @@ export function ThemePriere({ id, guide }) {
     <div class="page theme-page">
       <Couverture image={p.image} haut={comprendre ? 'Enseignement et prière' : 'Prière'} titre={p.titre} sous={`${aLecon ? 'Un enseignement, puis ' : ''}${sujets.length} sujets, un à la fois`}
         principal={lire ? { t: lire.r ? "Continuer l'enseignement" : 'Commencer', faire: () => setLecture(lire.depart) } : { t: 'Prier maintenant', faire: () => setPriere({}) }}
-        second={lire && { t: 'Prier maintenant', icone: 'priere', faire: () => setPriere({}) }}>
+        second={lire && { t: 'Prier maintenant', icone: 'priere', faire: () => setPriere({}) }}
+        petit={lire?.r && { t: 'Recommencer au début', faire: () => { oublierLecture(id + '-lecon'); setLecture({ depuisDebut: true }); } }}>
         {p0.lieu_modifiable && <label class="couv__champ">Pour quelle ville ou quel quartier pries-tu ?
           <input id="lieu" class="champ" value={lieu} maxLength={60} placeholder="Le nom de ta ville" onInput={(e) => { const v = e.currentTarget.value; setLieu(v); try { localStorage.setItem('yeshaya:lieu-priere', v); } catch { /* stockage indisponible */ } }} /></label>}
         {!norme(p.titre).includes(norme(sansPrefixe(p.resume))) && <p class="couv__texte">{sansPrefixe(p.resume)}</p>}
@@ -217,11 +219,9 @@ function planLecon(l, titre) {
 const ouvrirLecon = (id) => { const r = repriseLecture(id + '-lecon'); return { r, depart: r ? { partie: r.partie, etape: r.etape } : { depuisDebut: true } }; };
 function LeconPriere({ id, l, titre, lancer, lecture, setLecture }) {
   const vid = id + '-lecon', va = useVoixActive(vid), { blocs, pos } = planLecon(l, titre), nb = l.sections.length;
-  const clore = () => { effacerProgres('lecture:' + vid); setLecture(null); };
   return (
         <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} libelleFin="Terminer"
-          priere={{ ouvrir: () => { clore(); lancer(); } }} finir={clore}>
-          <h1 class="lecteur__grand-titre">{titre}</h1>
+          priere={{ ouvrir: () => { setLecture(null); lancer(); } }} finir={() => quitterVers('priere')}>
           {l.objectifs?.length > 0 && (
             <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Dans cet enseignement, tu vas apprendre</h3>
               <ul class="objectifs">{l.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
@@ -229,11 +229,11 @@ function LeconPriere({ id, l, titre, lancer, lecture, setLecture }) {
           {l.introduction && <div class="ens-intro" {...va(pos.intro)}>{l.introduction.split('\n\n').map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div>}
           {l.sections.map((s, i) => (
             <section class="section-ens lecon-priere__point" data-partie={i + 1}>
-              <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{s.titre}</h2>
+              <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{sansPoint(s.titre)}</h2>
               {s.blocs.map((b, j) => {
                 const attr = va(pos[`s${i}b${j}`]);
                 return b.verset ? <div {...attr}><CarteCitation reference={b.verset} /></div>
-                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{b.sous_titre}</h3>
+                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{sansPoint(b.sous_titre)}</h3>
                   : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
               })}
             </section>

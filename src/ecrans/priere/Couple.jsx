@@ -4,6 +4,7 @@ import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { useRetourFerme, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
+import { Reprendre } from './Temps.jsx';
 import { TetePas, Couverture, FlammeTemps } from '../../composants/Lecteur.jsx';
 import { OUVERTURES } from '../../donnees/ouverturesPriere.js';
 import { useSignal } from '../../outils/signal.js';
@@ -312,7 +313,7 @@ function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, no
   const toutes = phases.flatMap((p, x) => [{ phase: x, entree: true }, ...p.points.map((t, y) => ({ phase: x, t, y }))]).map((s, k) => ({ ...s, k }));
   const courtes = toutes.filter((s) => s.entree || s.y < (phases[s.phase].id === 'combat' ? 3 : 1) || (normal && s.phase === phases.length - 1));
   const nb = (x) => x.filter((s) => !s.entree).length;
-  const [reprise] = useState(() => { const p = lireProgres(cle); return p?.k > 0 && p.k < toutes.length && Date.now() - p.date < 864e5 ? p : null; });
+  const [reprise, oublierReprise] = useState(() => { const p = lireProgres(cle); return p?.k > 0 && p.k < toutes.length && Date.now() - p.date < 864e5 ? p : null; });
   const [reg, setReg] = useState(null), [k, setK] = useState(0), [reste, setReste] = useState(0), [fini, setFini] = useState(false), [pause, setPause] = useState(false);
   const [place, setPlace] = useState(null);
   const vu = useRef(-1), ici = useRef(null), corps = useRef();
@@ -358,16 +359,19 @@ function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, no
   const enPriere = reg && !fini, reculer = () => (enPriere && i > 0 ? aller(slides[i - 1].k) : !reg && lu ? setLu(false) : fermer());
   const parle = (id) => v.id === id && v.lecture;
   const tete = (nom) => <TetePas total={slides.length + 2} n={fini ? slides.length + 1 : reg ? i + 2 : lu ? 1 : 0} nom={nom} sous={titre} retour={reculer} fermer={fermer} />;
-  const Ecouter = ({ id, texte }) => <button type="button" class={'pas-bas__second' + (parle(id) ? ' pas-bas__second--on' : '')} onClick={() => (parle(id) ? arreterVoix() : lireAVoixHaute(id, [{ texte }]))}><Icone nom={parle(id) ? 'pause' : 'son'} taille={20} /> {parle(id) ? 'Arrêter' : 'Écouter'}</button>;
-  const Suite = ({ faire, children }) => <button type="button" class="pas-bas__suite" onClick={faire}>{children} <Icone nom="chevron" taille={20} /></button>;
+  const lue = (id) => v.id === id && v.termine;
+  const Ecouter = ({ id, texte }) => <button type="button" class={'pas-bas__second' + (parle(id) ? ' pas-bas__second--on' : '')} onClick={() => (parle(id) ? arreterVoix() : lireAVoixHaute(id, [{ texte }]))}><Icone nom={parle(id) ? 'pause' : lue(id) ? 'rejouer' : 'son'} taille={20} /> {parle(id) ? 'Arrêter' : lue(id) ? 'Réécouter' : 'Écouter'}</button>;
+  const Suite = ({ faire, halo, children }) => <button type="button" class={'pas-bas__suite' + (halo ? ' halo' : '')} onClick={faire}>{children} <Icone nom="chevron" taille={20} /></button>;
   const Avec = relie && reg && !fini && (() => { const ecart = place && slides.findIndex((x) => x.k >= place.i) - i; return <p class="cp-avec" aria-live="polite"><i class={place ? 'cp-point cp-point--ici' : 'cp-point'} />{place ? (ecart > 0 ? <><span>{autre} est plus loin.</span><button onClick={() => aller(place.i)}>Rejoindre</button></> : `${autre} prie avec toi`) : `${autre} n'est pas dans la prière`}</p>; })();
 
   if (!reg && !lu && !reprise) return (
     <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Lisez ensemble">{tete('Lisez ensemble')}
       <div class="cp-corps" data-defile><section class="carte bloc cp-lecture pq-texte">{ensemble}</section></div>
-      <footer class="pas-bas"><Ecouter id="cp-lire" texte={lire} /><Suite faire={() => { arreterVoix(); setLu(true); }}>Suivant</Suite></footer></div>);
+      <footer class="pas-bas"><Ecouter id="cp-lire" texte={lire} /><Suite halo={lue('cp-lire')} faire={() => { arreterVoix(); setLu(true); }}>Suivant</Suite></footer></div>);
   if (!reg) {
     const enDirect = place && toutes[place.i];
+    // Prière arrêtée au milieu : la bonne étape et un seul bouton (sauf si l'autre prie déjà : on peut le rejoindre).
+    if (reprise && !enDirect) return <Reprendre sous={titre} ou={'Vous vous êtes arrêtés ici : ' + phases[toutes[reprise.k].phase].titre} retour={fermer} continuer={() => commencer(reprise.reg, reprise.k)} recommencer={() => { effacerProgres(cle); oublierReprise(null); }} />;
     const choix = type === 'nuit' ? [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : [['3 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 180 }], ['5 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 300 }]]), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ['Une heure', `${nb(courtes)} sujets`, { mode: 'courte', min: 60 }]]
       : [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : []), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ...(type === 'louange' ? [] : [['15 minutes', `${nb(courtes)} sujets`, { mode: 'courte', min: 15 }]]), ['30 minutes', `${nb(toutes)} sujets`, { mode: 'complete', min: 30 }], ['1 heure', `${nb(toutes)} sujets`, { mode: 'complete', min: 60 }]];
     return <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Choisir la durée">{tete('Le temps')}<div class="cp-corps cp-corps--choix"><h2>Combien de temps avez-vous ?</h2>
@@ -394,8 +398,8 @@ function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, no
         <section class="ps-cadre ps-cadre--ouvert" key={s.k}><span class="ps-cadre__guillemet" aria-hidden="true">“</span><div class="ps-cadre__texte"><p>{texte}</p>{ref && <p class="cp-ref"><TexteRefs texte={ref} /></p>}</div></section>
         <p class="cp-tour">{tour}</p>
       </div>
-      {parSujet > 0 && <FlammeTemps part={Math.max(0, 1 - reste / parSujet)} pause={pause} basculer={() => setPause(!pause)}>
+      {parSujet > 0 && <FlammeTemps part={Math.max(0, 1 - reste / parSujet)} pause={pause} finie={reste <= 0} basculer={reste > 0 ? () => setPause(!pause) : null}>
         {reste > 0 ? 'Priez maintenant ce sujet.' : 'Quand vous êtes prêts, passez au sujet suivant.'} <button type="button" class="cp-plus" onClick={() => setReste(reste + 60)}>+ 1 min</button></FlammeTemps>}
-      <footer class="pas-bas"><Ecouter id="cp-sujet" texte={s.t} /><Suite faire={suivant}>{i + 1 < slides.length ? 'Suivant' : 'Amen, terminer'}</Suite></footer>
+      <footer class="pas-bas"><Ecouter id="cp-sujet" texte={s.t} /><Suite halo={parSujet > 0 ? reste <= 0 : lue('cp-sujet')} faire={suivant}>{i + 1 < slides.length ? 'Suivant' : 'Amen, terminer'}</Suite></footer>
     </div>);
 }

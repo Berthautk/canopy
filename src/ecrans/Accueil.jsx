@@ -28,7 +28,7 @@ import { parcours } from '../donnees/priere.js';
 import { lectures } from '../donnees/lectures.js';
 import { profil } from '../donnees/profil.js';
 import { ouEnEsTu, repondre } from '../donnees/ouEnEsTu.js';
-import { usePassage } from '../composants/Verset.jsx';
+import { sansPoint } from '../outils/typographie.js';
 import { ouvrirPlus } from '../composants/Navigation.jsx';
 import { aller } from '../outils/routeur.js';
 import { derniereEcoute, jouer, formatTemps, lecteur } from '../audio/lecteur.js';
@@ -49,6 +49,15 @@ export function BanniereNiveaux() {
   }).filter(Boolean);
   if (diapos.length < 2) return null;
   return <Carrousel diapos={diapos} delai={6000} etiquette="Enseignements du jour" />;
+}
+
+// La leçon du jour : prise dans une série suivie si la personne en suit une, sinon dans son niveau. Elle change chaque jour.
+export function leconDeLaSerie(par) {
+  let suivies = [], niv = 'fondations';
+  try { suivies = JSON.parse(localStorage.getItem('yeshaya:series-suivies') || '[]'); niv = localStorage.getItem('yeshaya:niveau-grandir') || niv; } catch { /* stockage indisponible */ }
+  const n = NIVEAUX.find((x) => suivies.includes(x.id)) || NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
+  const liste = (n?.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
+  return liste.length ? liste[(jourNumero() + NIVEAUX.indexOf(n) * 7) % liste.length] : null;
 }
 
 // ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
@@ -84,11 +93,11 @@ function Salut() {
 const majuscule = (x) => x[0].toUpperCase() + x.slice(1);
 const ouvrirPas = (id, lien) => (e) => { e.preventDefault(); cocherEnPartant(id); aller(lien.replace(/^#\//, '')); };
 
-// « Ma journée avec Dieu » : le verset écrit en entier, trois pas, et un seul bouton qui annonce le pas suivant.
+// « Ma journée avec Dieu » : le titre du jour et sa référence (le verset se lit à la première étape), trois pas, et un seul bouton qui annonce le pas suivant.
 const PAS = { verset: ['Lire', 'bible', 'lire'], meditation: ['Méditer', 'mediter', 'méditer'], priere: ['Prier', 'priere', 'prier'], lecon: ['Apprendre', 'enseignements', 'apprendre'] };
 function MaJournee() {
   const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours); useSignal(ficheDuJour);
-  const { pas } = pasDuJour();
+  const { pas, titre } = pasDuJour();
   const nb = pas.filter(([id]) => faits.includes(id)).length, fini = pas.length > 0 && nb === pas.length;
   const suivant = pas.find(([id]) => !faits.includes(id));
   const verset = pas.find(([id]) => id === 'verset');
@@ -96,9 +105,10 @@ function MaJournee() {
   const part = !pas.length ? 0 : fini ? 1 : nb / pas.length;
   return (
     <section class="mq-journee" aria-label="Ma journée avec Dieu">
-      <span class="mq-journee__flamme" role="img" aria-label={`${nb} étape${nb > 1 ? 's' : ''} sur ${pas.length}`}><FlammeJour part={part} /></span>
+      <span class="mq-journee__flamme" role="img" aria-label={`${nb} étape${nb > 1 ? 's' : ''} sur ${pas.length}`}><FlammeJour part={part} taille={92} /></span>
       <h2>Ma journée avec Dieu</h2>
-      {verset && <VersetJournee pas={verset} />}
+      {titre && <p class="mq-journee__titre">{sansPoint(titre)}</p>}
+      {verset && <p class="mq-journee__ref">{verset[4]}</p>}
       <ol class="mq-trois" style={{ '--n': pas.length }}>
         {pas.map(([id, lien, , titre, desc], k) => { const fait = faits.includes(id), [verbe, icone] = PAS[id]; return (
           <li class={fait ? 'mq-trois--fait' : suivant?.[0] === id ? 'mq-trois--suivant' : ''}>
@@ -108,24 +118,11 @@ function MaJournee() {
           </li>); })}
       </ol>
       {suivant
-        ? <a class="mq-bouton" href={suivant[1]} onClick={ouvrirPas(suivant[0], suivant[1])}>{(nb === 0 ? 'Commencer : ' : 'Continuer : ') + PAS[suivant[0]][2]}<Icone nom="chevron" taille={21} trait={2.8} /></a>
+        ? <a class="mq-bouton" href={suivant[1]} onClick={ouvrirPas(suivant[0], suivant[1])}>{nb === 0 ? 'Commencer' : 'Continuer : ' + PAS[suivant[0]][2]}<Icone nom="chevron" taille={21} trait={2.8} /></a>
         : <p class="mq-termine"><Icone nom="verifie" taille={22} trait={3} /> Journée terminée</p>}
     </section>
   );
 }
-// Le texte vient de la Bible de l'application. Sans réseau et sans Bible téléchargée, on montre seulement la référence.
-function VersetJournee({ pas: [, lien, , , ref] }) {
-  const { ref: r, versets, erreur } = usePassage(ref);
-  // L'en-tête d'un psaume (« Cantique de David. ») est rangé dans le verset 1 : il ne fait pas partie du verset à méditer.
-  const texte = versets?.map((x) => (r.code === 'PSA' && x.v === 1 ? x.texte.replace(/^(De David|Cantique|Psaume|Au chef des chantres)[^\n]*\.\n/, '') : x.texte).replace(/\n/g, ' ')).join(' ');
-  return (
-    <a class={'mq-journee__verset' + ((texte || '').length > 220 ? ' mq-journee__verset--tres-long' : (texte || '').length > 110 ? ' mq-journee__verset--long' : '')} href={lien} onClick={ouvrirPas('verset', lien)}>
-      {!erreur && <span>{texte ? `« ${texte.trim()} »` : '…'}</span>}
-      <small>{ref}</small>
-    </a>
-  );
-}
-
 const Ligne = ({ image, titre, texte, ...x }) => {
   const T = x.href ? 'a' : 'button';
   return <T class="mq-ligne" {...(x.href ? {} : { type: 'button' })} {...x}><Vignette image={'f-' + image} /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></T>;
@@ -205,7 +202,7 @@ function UneLigne({ lien, ecoute }) {
   const T = x.lien ? 'a' : 'button';
   return (
     <T class="mq-ligne mq-ligne--carre une-ligne" {...(x.lien ? { href: x.lien } : { type: 'button', onClick: x.faire })}>
-      <i class="carre carre--prune"><Icone nom={x.icone} taille={23} /></i><span><small>{x.sur}</small><b>{x.titre}</b></span><Icone nom="chevron" taille={22} /></T>);
+      <i class="carre carre--orange"><Icone nom={x.icone} taille={23} /></i><span><small>{x.sur}</small><b>{x.titre}</b></span><Icone nom="chevron" taille={22} /></T>);
 }
 
 // Rendez-vous d'accompagnement : visible par le berger et par le disciple, avec rappel.

@@ -4,11 +4,12 @@
 // Ajouter un mois : déposer mois-2.json et index-2.json dans content/priere-paul/ (jours 31 à 60, et ainsi de suite jusqu'à 365).
 import { signal } from '../outils/signal.js';
 import { lireReference } from '../bible/references.js';
+import { sansPoint } from '../outils/typographie.js';
 import { rangDe, ficheDuRang, rangDeFiche, dateDuRang, prieeAuRang, suffixeDuRang } from './anneePaul.js';
 const index = import.meta.glob('/content/priere-paul/index-*.json', { eager: true, import: 'default' });
 const mois = import.meta.glob('/content/priere-paul/mois-*.json', { import: 'default' });
 
-export const THEMES = Object.values(index).flatMap((m) => m.jours).sort((a, b) => a.jour - b.jour);
+export const THEMES = Object.values(index).flatMap((m) => m.jours).map((x) => ({ ...x, titre: sansPoint(x.titre) })).sort((a, b) => a.jour - b.jour);
 export const DERNIER_JOUR = THEMES.length ? THEMES[THEMES.length - 1].jour : 0;
 
 // Numéro de la fiche du jour (0 si le parcours n'a pas encore commencé). Après le jour 365, on repart du jour 1.
@@ -37,7 +38,8 @@ export async function chargerJour(n) {
   if (!mois[chemin]) return null;
   cache[m] ||= mois[chemin]();
   const d = await cache[m];
-  return d.jours.find((j) => j.jour === n) || null;
+  const j = d.jours.find((x) => x.jour === n);
+  return j ? { ...j, titre: sansPoint(j.titre), ...(j.lecon ? { lecon: { ...j.lecon, titre: sansPoint(j.lecon.titre) } } : {}) } : null;   // aucun titre ne finit par un point
 }
 
 // ----- Le jour comme base unique : verset du jour, leçon et méditation -----
