@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
-import { Entete, Bientot, BasculeFicheBible, EcouterChapitre } from './composants/Structure.jsx';
+import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
 import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
@@ -12,8 +12,7 @@ import { Parametres, Sauvegarde } from './ecrans/Parametres.jsx';
 import { MessageAudio } from './ecrans/evangeliser/MessageAudio.jsx';
 import { FormationBerger } from './ecrans/accompagner/Formation.jsx';
 import { APropos } from './ecrans/APropos.jsx';
-import { BibleAccueil } from './ecrans/bible/BibleAccueil.jsx';
-import { Livres } from './ecrans/bible/Livres.jsx';
+import { BibleAccueil, VersChoix } from './ecrans/bible/BibleAccueil.jsx';
 import { Lecture, allerLecture } from './ecrans/bible/Lecture.jsx';
 import { Recherche } from './ecrans/bible/Recherche.jsx';
 import { Montrer } from './ecrans/bible/Montrer.jsx';
@@ -139,7 +138,7 @@ function titre([a, b, c, d]) {
   if (a === 'grandir' && b === 'enseignements') return null;  // le titre est dans l'image (maquette 14)
   if (a === 'grandir' && b === 'formation') return 'Formation';
   if (a === 'grandir' && b === 'serie') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Série';
-  if (a === 'grandir' && b === 'tous') return 'Tous les enseignements';
+  if (a === 'grandir' && b === 'tous') return 'Chercher une leçon';
   if (a === 'grandir' && b === 'lecons-du-jour') return null;  // titre et retour dans l'image
   if (a === 'grandir' && b === 'niveau') return NOMS_NIVEAUX[c] ?? 'Leçons';
   if (a === 'grandir' && b === 'enseignement') return ENSEIGNEMENTS.find((x) => x.id === c)?.titre ?? 'Enseignement';
@@ -156,10 +155,10 @@ function titre([a, b, c, d]) {
   if (a === 'evangeliser' && b === 'approche') return APPROCHES.find((x) => x.id === c)?.nom_court ?? 'Évangéliser';
   if (a !== 'bible' || !b) return null;
   // Pages Bible au nouveau style : le titre et le retour sont dans la grande photo.
-  if (['livres', 'recherche', 'plan', 'meditation', 'sujets', 'ressources'].includes(b) || (b === 'chemin' && !c)) return null;
+  if (['lire', 'livres', 'recherche', 'plan', 'meditation', 'sujets', 'ressources'].includes(b) || (b === 'chemin' && !c)) return null;
   return {
-    livres: c && PAR_CODE[c] ? PAR_CODE[c].nom : 'Livres de la Bible', lire: 'Lire la Bible', recherche: 'Rechercher dans la Bible',
-    plan: 'Plan de lecture', meditation: 'Méditation du jour', sujets: c ? SUJETS.find((s) => s.id === c)?.titre ?? 'Versets par sujet' : 'Versets par sujet',
+    livres: c && PAR_CODE[c] ? PAR_CODE[c].nom : 'Livres de la Bible', recherche: 'Rechercher dans la Bible',
+    plan: 'La Bible en un an', meditation: 'Méditation du jour', sujets: c ? SUJETS.find((s) => s.id === c)?.titre ?? 'Un verset pour moi' : 'Un verset pour moi',
     chemin: 'Le chemin du salut', ressources: 'Mes favoris et notes',
   }[b] ?? 'Bible';
 }
@@ -200,12 +199,12 @@ function Ecran({ r }) {
   if (a === 'grandir' && b === 'lecons-du-jour') return <LeconsDuJour />;
   if (a === 'grandir' && b === 'formation') return <VersNiveaux />;   // les 38 leçons sont déjà rangées dans Fondations et Maturité
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
-  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
+  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
   if (a === 'evangeliser') return b === 'message' ? <MessageAudio id={c} ecouter={r.params.ecouter === '1'} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
   if (a === 'ecouter') return <Ecouter id={b} />;
   if (a === 'bible') {
     if (!b) return <BibleAccueil />;
-    if (b === 'livres') return <Livres code={c} />;
+    if (b === 'livres') return <VersChoix depart={c} />;
     if (b === 'lire') { if (!c || !d) { allerLecture(pos); return null; } return <Lecture code={c} c={+d} vise={e ? +e : null} ecouter={r.params.ecouter === '1'} depuisPlan={r.params.plan === '1'} portee={r.params.portee || ''} />; }
     if (b === 'recherche') return <Recherche q={r.params.q || ''} />;
     if (b === 'ressources') return <Ressources />;
@@ -221,6 +220,9 @@ function Ecran({ r }) {
 
 // Les écrans des onglets : un grand titre en haut, sans bouton retour.
 const ongletRacine = ([a, b]) => ({ bible: !b && 'Bible', grandir: !b && 'Leçons' }[a] || '');
+
+// À droite du titre : ce que l'on garde, et la recherche.
+const OUTILS_ONGLET = { bible: [['bible/ressources', 'signet', 'Mes favoris et mes notes'], ['bible/recherche', 'recherche', 'Rechercher dans la Bible']], grandir: [['grandir/tous', 'recherche', 'Chercher une leçon']] };
 
 // Un jeu s'ouvre : les barres du haut et du bas se rangent.
 const enPartie = ([, b]) => estUnJeu(b);
@@ -272,10 +274,9 @@ export function App() {
   return (
     <div class={'app' + (r.segments[0] === 'jouer' ? (enPartie(r.segments) ? ' app--partie' : ' app--jeux') : '') + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
       {/* Les enseignements ont leur propre en-tête : retour, partager, menu. */}
-      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || ((r.segments[1] === 'decouvrir-jesus' || r.segments[1] === 'nouveau-converti') && r.segments[2]))) && <Entete titre={titre(r.segments)} onglet={ongletRacine(r.segments)} />}
+      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || ((r.segments[1] === 'decouvrir-jesus' || r.segments[1] === 'nouveau-converti') && r.segments[2]))) && <Entete titre={titre(r.segments)} onglet={ongletRacine(r.segments)} outils={OUTILS_ONGLET[r.segments[0]]} />}
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
-      <EcouterChapitre />
       <MiniLecteur />
       <MiniVoix />
       <BarreOnglets actif={ongletDe(r.segments)} />

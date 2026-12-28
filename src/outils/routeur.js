@@ -104,6 +104,12 @@ addEventListener('popstate', () => {
   p.fermer();
   setTimeout(() => { if (pleins.length) { history.pushState({ plein: 1 }, '', location.href); marche = true; } }, 80);
 });
+// Partir depuis un écran plein vers une autre page : elle prend sa place dans l'historique. Le retour ramène à la page qui était dessous.
+export const remplacerPlein = (chemin) => {
+  if (!history.state?.plein) { location.hash = '#/' + chemin; return; }
+  positions[route.valeur.hash] = scrollY; marche = false;
+  history.replaceState(null, '', '#/' + chemin); route.valeur = lire(); pile.push(route.valeur.hash); garderPile(); scrollTo(0, 0);
+};
 // Fin d'une étape : revenir à la page d'avant si c'est la bonne, sinon la remplacer (jamais deux fois la même page dans l'historique).
 export const revenirOuRemplacer = (chemin) => {
   const h = '#/' + chemin;

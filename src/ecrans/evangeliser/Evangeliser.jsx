@@ -102,7 +102,7 @@ export function Evangeliser() {
         <Ligne href="#/evangeliser/approche/approche-rue" image="f-rue" titre="Dans la rue, pas à pas" texte="Aborder un inconnu" />
         <Ligne href="#/evangeliser/rubrique/apprendre" image="f-apprendre" titre="Apprendre à témoigner" texte="Des leçons courtes et des exemples de conversations" />
         <Ligne href="#/evangeliser/rubrique/temoignages" image="f-ecouter" titre="Témoignages à écouter" texte="Des vies changées par Jésus" />
-        <Ligne href="#/islam" image="f-islam" titre="Comprendre l'islam" texte="Le Coran et les hadiths en français" />
+        <Ligne href="#/disciple/cinq" image="f-prier-proche" titre="Ma liste des 5" texte="Cinq personnes pour qui prier, et à qui parler de Jésus" />
       </Bloc>
       <Bloc titre="Il veut suivre Jésus">
         <Ligne href="#/bible/chemin" image="f-salut" titre="Le chemin du salut" texte="8 versets à montrer, un par un" />

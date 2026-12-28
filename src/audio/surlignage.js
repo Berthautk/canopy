@@ -62,7 +62,9 @@ function mettreAJour(v) {
   if (v.mot) avant += compter(p.slice(0, v.mot.debut));
   const mots = motsDe(el);
   if (!mots.length || !total) { effacer(); return; }
-  const k = Math.min(mots.length - 1, Math.round((avant * mots.length) / total));
+  // Dans la Bible à feuilleter, un verset peut être coupé entre deux pages : la page dit combien de mots sont avant elle, et combien il y en a en tout.
+  const enTout = +el.dataset.motsTotal || mots.length, dejaPasses = +el.dataset.motsAvant || 0;
+  const k = Math.max(0, Math.min(mots.length - 1, Math.round((avant * enTout) / total) - dejaPasses));
   try {
     const r = new Range(); r.setStart(mots[k].n, mots[k].d); r.setEnd(mots[k].n, mots[k].f);
     CSS.highlights.set('voix-mot', new Highlight(r));

@@ -85,7 +85,7 @@ export function Plus() {
       <section class="pj-bloc">
         <h2 class="mq-titre">Ma marche</h2>
         <Ligne lien="priere" image={P('priere')} titre="Prière" texte={prie ? `J'ai prié ${prie} jour${s(prie)} cette semaine` : 'La prière du jour t\'attend'} />
-        <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `Ma Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
+        <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `La Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
         <Ligne lien="grandir/enseignements" image={P('enseignements')} titre="Leçons" texte={niveau ? `${niveau.nom} · ${niveau.faits} leçon${s(niveau.faits)} lue${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
         {lien && <Ligne lien="accompagner/disciple" image={P('debut')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
         {!lien && <OuJEnSuis />}

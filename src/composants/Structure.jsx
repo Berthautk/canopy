@@ -5,13 +5,11 @@ import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
 import { aDuNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
 import { publications, chargerPublications } from '../donnees/publications.js';
-import { barreLecture } from './barreLecture.js';
-import { RUBRIQUES, ouvrirRoute } from './Navigation.jsx';
 import { voix, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, VITESSES_VOIX } from '../audio/voix.js';
 import { sommeil, programmerSommeil, annulerSommeil, minutesRestantes } from '../audio/sommeil.js';
 
-// Lecteur de la Bible : quand la voix lit le chapitre, il prend la place de la bande du haut.
-function LecteurBible({ lecture }) {
+// Lecteur de la Bible : pendant l'écoute, il se tient sous la Bible ouverte.
+export function LecteurBible({ lecture }) {
   const v = useSignal(voix), rg = useSignal(reglages), so = useSignal(sommeil);
   const [menu, setMenu] = useState(false);
   const sommeilActif = !!(so.fin || so.finChapitre);
@@ -53,50 +51,11 @@ export function Cloche({ taille = 21 }) {
       {neuf && <i class="entete__pastille" aria-hidden="true" />}</a>);
 }
 
-// La lecture de la Bible : retour, le passage (on le touche pour en choisir un autre), et « Aa » pour tout ce qui règle la lecture.
-function EnteteBible({ lecture }) {
-  const [menu, setMenu] = useState(false), rg = useSignal(reglages);
-  useEffect(() => setMenu(false), [lecture.livre, lecture.c]);
-  return (
-    <div class="entete__detail entete__detail--bible">
-      <button class="entete__rond" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={21} trait={2.3} /></button>
-      <button class="entete__passage" onClick={lecture.ouvrirPassage} aria-label="Choisir un autre livre ou chapitre"><span>{lecture.livre} {lecture.c}</span><Icone nom="bas" taille={20} trait={2.5} /></button>
-      <button class="entete__rond" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-label="Taille du texte, version, recherche, favoris…"><Icone nom="texte" taille={23} /></button>
-      {menu && <>
-        <div class="menu-bible__fond" onClick={() => setMenu(false)} />
-        <div class="menu-bible" role="dialog" aria-label="Régler la lecture">
-          <p class="menu-bible__titre">Taille du texte</p>
-          <div class="segments" role="group" aria-label="Taille du texte">
-            {[['normal', 'Normal'], ['grand', 'Grand'], ['tres-grand', 'Très grand']].map(([k, l], n) => <button type="button" aria-pressed={rg.taille === k} aria-label={l} onClick={() => modifierReglages({ taille: k })}><span style={{ fontSize: 15 + n * 5 + 'px' }}>A</span></button>)}
-          </div>
-          <div class="menu-bible__pages">
-            <button disabled={!lecture.prec} onClick={lecture.allerPrec} aria-label="Chapitre précédent"><Icone nom="precedent" taille={20} /> Précédent</button>
-            <button disabled={!lecture.suiv} onClick={lecture.allerSuiv} aria-label="Chapitre suivant">Suivant <Icone nom="chevron" taille={20} /></button>
-          </div>
-          <button class="menu-bible__el" onClick={() => { setMenu(false); lecture.ouvrirVersions(); }} aria-label={'Version de la Bible : ' + lecture.version + '. Changer de version'}><Icone nom="livres" taille={20} /><span>Version</span><b>{lecture.version}</b></button>
-          {RUBRIQUES.bible.subs.map((x) => (
-            <button class="menu-bible__el" onClick={() => { setMenu(false); ouvrirRoute(x[4]); }}><Icone nom={x[2]} taille={20} /><span>{x[0] === 'lire' ? 'Tous les livres' : x[1]}</span></button>))}
-        </div>
-      </>}
-    </div>
-  );
-}
-
-// En bas de la lecture : écouter le chapitre. Pendant l'écoute, la même barre devient le lecteur.
-export function EcouterChapitre() {
-  const lecture = useSignal(barreLecture), v = useSignal(voix);
-  if (!lecture?.ecoute) return null;
-  if (v.id === lecture.idVoix) return <LecteurBible lecture={lecture} />;
-  return (
-    <button class="ecouter-chapitre" onClick={lecture.ecouter} aria-label="Écouter ce chapitre">
-      <i><Icone nom="lecture" taille={21} trait={2.5} /></i><span><b>Écouter le chapitre</b><small>{lecture.livre} {lecture.c}</small></span>
-    </button>);
-}
-
 // En-tête des pages : « onglet » donne un grand titre (la cloche est seulement sur l'accueil) ; « titre » donne le bouton retour et le nom de la page (écrans de détail).
 // L'accueil et les pages dont le titre est posé sur une photo n'ont pas d'en-tête.
-export function Entete({ titre, onglet }) {
-  const lecture = useSignal(barreLecture), genre = onglet ? 'onglet' : titre ? (lecture ? 'bible' : 'detail') : '';
+// « outils » : les boutons ronds à droite du grand titre, [route, icône, libellé].
+export function Entete({ titre, onglet, outils }) {
+  const genre = onglet ? 'onglet' : titre ? 'detail' : '';
   // Hauteur réelle de l'en-tête : les barres collantes se placent dessous.
   const ref = useRef(null);
   useEffect(() => {
@@ -109,8 +68,8 @@ export function Entete({ titre, onglet }) {
   if (!genre) return null;
   return (
     <header class={'entete entete--' + genre} ref={ref}>
-      {genre === 'onglet' && <div class="entete__onglet"><h1>{onglet}</h1></div>}
-      {genre === 'bible' && <EnteteBible lecture={lecture} />}
+      {genre === 'onglet' && <div class="entete__onglet"><h1>{onglet}</h1>
+        {outils && <div class="entete__outils">{outils.map(([l, ic, t]) => <a class="entete__rond" href={'#/' + l} aria-label={t}><Icone nom={ic} taille={22} trait={2.1} /></a>)}</div>}</div>}
       {genre === 'detail' && (
         <div class="entete__detail">
           <button class="entete__rond" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={21} trait={2.3} /></button>
@@ -149,7 +108,7 @@ export function Bientot({ image, titre, texte }) {
 export function BasculeFicheBible() {
   const p = useSignal(provenance), r = useSignal(route);
   const surFiche = r.segments[0] === 'accompagner' && r.segments[1] === 'pas' && r.params.imprimer !== 'vierge';
-  const dansBible = (r.segments[0] === 'bible' || r.segments[0] === 'montrer') && p && /^#\/accompagner\/pas\//.test(p.hash);
+  const dansBible = ((r.segments[0] === 'bible' && r.segments[1] !== 'lire') || r.segments[0] === 'montrer') && p && /^#\/accompagner\/pas\//.test(p.hash);
   if (surFiche) return (
     <button class="bascule-fiche" onClick={() => { location.hash = '#/bible/lire'; }} aria-label="Ouvrir la Bible (la fiche reste ouverte)">
       <Icone nom="bible" taille={20} /><span>Bible</span>

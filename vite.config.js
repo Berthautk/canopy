@@ -70,7 +70,7 @@ export default defineConfig({
         globIgnores: ['assets/**', 'bible/**', 'islam/**', 'contenus/couple-an-*'],   // l'année du couple : le mois en cours et le suivant sont gardés à la demande (donnees/couple.js)
           // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
         // Les deux photos du haut (Accueil et Prière) : là dès l'installation, même sans connexion.
-        additionalManifestEntries: ['accueil-priere-prune', 'bible-ouverte-prune'].map((n) => { const f = `assets/accueil/${n}.webp`; return { url: f, revision: createHash('md5').update(readFileSync('public/' + f)).digest('hex') }; }),
+        additionalManifestEntries: ['accueil/accueil-priere-prune', 'accueil/bible-ouverte-prune', 'bible/couverture'].map((n) => { const f = `assets/${n}.webp`; return { url: f, revision: createHash('md5').update(readFileSync('public/' + f)).digest('hex') }; }),
         navigateFallback: '/index.html',
         navigateFallbackDenylist: [/^\/api\//, /^\/audio\//, /^\/confidentialite\.html/, /^\/jeux\//, /^\/decouvrir/, /^\/partage\//],
         runtimeCaching: [

@@ -85,15 +85,15 @@ export const PARCOURS = {
     image: '/assets/nouveau-converti/joie-de-la-rencontre.webp' },
 };
 
-export function Parcours({ id, jour, ecouter }) {
+export function Parcours({ id, jour, ecouter, reprendre }) {
   const cfg = PARCOURS[id], p = useSignal(parcours), faits = p[cfg.cle] || [];
   // Plus de page de parcours à part : les jours et les leçons sont rangés dans le niveau « Fondations ».
   useEffect(() => { if (!jour) remplacer('grandir/niveau/fondations'); }, [jour]);
   if (!jour) return null;
-  return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} ecouter={ecouter} />;
+  return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} ecouter={ecouter} reprendre={reprendre} />;
 }
 
-function Etape({ cfg, id, n, faits, decision, ecouter }) {
+function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
   const j = cfg.liste().find((x) => x.jour === n);
   const vid = `${id}-${n}`, va = useVoixActive(vid);
   const [details, setDetails] = useState(false);
@@ -105,7 +105,10 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleN, t); } catch { /* stockage indisponible */ } };
   useEffect(() => { setDetails(false); setLecture(null); setPriereOuverte(false); setOnglet('contenu'); try { setNote(localStorage.getItem(cleN) || ''); } catch { /* stockage indisponible */ } }, [vid]);
   // Lien « écouter » (depuis l'écran Enseignements) : la leçon s'ouvre avec la voix, là où elle s'était arrêtée.
-  useEffect(() => { if (!ecouter || !j) return; oublierOrdre('ecouter'); actionsLecon({ r: repriseLecture(vid), id: vid, ouvrir: setLecture }).second.faire(); }, [vid]);
+  useEffect(() => {
+    if ((!ecouter && !reprendre) || !j) return; const a = actionsLecon({ r: repriseLecture(vid), id: vid, ouvrir: setLecture });
+    if (ecouter) { oublierOrdre('ecouter'); a.second.faire(); } else { oublierOrdre('reprendre'); a.principal.faire(); }   // « Continuer » : la leçon s'ouvre là où elle s'était arrêtée
+  }, [vid]);
   if (!j) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Cette étape est en préparation.</p></div>;
   const piste = AUDIOS[j.id], fait = faits.includes(n), total = cfg.total();
   // Corps de la leçon : introduction, points numérotés (un ou plusieurs paragraphes), conclusion.

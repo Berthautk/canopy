@@ -244,6 +244,7 @@ function AccueilSimple({ lien, etape }) {
     <div class="page accueil mq mq--simple">
       <Salut />
       {!lien && etape === 'decouvre' && <DecouvrirJesus />}
+      {!lien && etape === 'decouvre' && <Ligne image="salut" titre="Le chemin du salut" texte="Comprendre comment être sauvé, en 8 étapes" href="#/bible/chemin" />}
       {!lien && etape === 'nouveau' && <PremiersPas />}
       {programme ? <AccueilNC /> : lien && <MaJournee />}
       <RappelJeune />

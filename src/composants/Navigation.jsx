@@ -38,7 +38,6 @@ export const RUBRIQUES = {
   bible: { libelle: 'Bible', icone: 'bible', route: 'bible', subs: [
     ['lire', 'Lire', 'bible', 'Tous les livres, chapitre par chapitre, avec la voix', 'bible', ['bible/lire', 'bible/livres', 'montrer']],
     ['cherche', 'Rechercher', 'recherche', 'Un mot, un verset, une phrase', 'bible/recherche', []],
-    ['salut', 'Chemin du salut', 'croix', 'L\'Évangile en quelques versets', 'bible/chemin', []],
     ['favoris', 'Mes favoris', 'surligner', 'Mes versets gardés, surlignés, annotés', 'bible/ressources', []],
   ] },
   grandir: { libelle: 'Leçons', icone: 'couches', route: 'grandir', subs: [
@@ -52,7 +51,7 @@ export const RUBRIQUES = {
     ['questions', 'Questions difficiles', 'info', 'Répondre avec douceur et vérité', 'evangeliser/rubrique/objection', ['evangeliser/article/objection-']],
     ['religion', 'Selon sa religion', 'bible', 'Parler de Jésus avec respect', 'evangeliser/rubrique/approches', ['evangeliser/approche']],
     ['temoin', 'Mon témoignage', 'note', 'Mon témoignage en 3 minutes', 'evangeliser/temoignage', []],
-    ['islam', 'Comprendre l\'islam', 'bible', 'Le Coran et les hadiths en français', 'islam', []],
+    ['islam', 'Lire le Coran et les hadiths', 'bible', 'Les textes, en français', 'islam', []],
   ] },
 };
 
@@ -76,7 +75,6 @@ const GROUPES = [
     ['ecouter', 'casque', 'Écouter', 'ecouter', 'audio son voix'],
     ['jeux', 'jeu', 'Jeux', 'jouer', 'jouer quiz enfants famille'],
     ['equilibre', 'balance', 'Mon équilibre', 'equilibre', 'rythme rappels emploi temps objectifs'],
-    ['islam', 'bible', 'Comprendre l\'islam', 'islam', 'coran hadiths musulman'],
   ]],
   ['Pour moi', [
     ['journal', 'note', 'Mon journal', 'priere/journal', 'notes ecrire'],
@@ -105,8 +103,8 @@ const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
 const CLE = 'yeshaya:barre-du-bas';
 // Les quatre onglets sont les mêmes pour tout le monde (on peut s'entraider et s'expliquer plus facilement).
 const barre = signal(DEFAUT);
-// Accueil, Prière, Enseignements et Évangéliser n'ont plus de petite barre : tout est sur la page.
-const SANS_PETITE_BARRE = ['accueil', 'priere', 'grandir', 'evangeliser'];
+// Accueil, Prière, Bible, Leçons et Évangéliser n'ont plus de petite barre : tout est sur la page.
+const SANS_PETITE_BARRE = ['accueil', 'priere', 'bible', 'grandir', 'evangeliser'];
 
 // Mode « concentré » : un écran de prière ou d'enseignement en plein écran cache toute la navigation.
 export const concentre = signal(0);

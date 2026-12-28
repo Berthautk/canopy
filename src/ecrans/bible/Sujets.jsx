@@ -24,7 +24,7 @@ export function Sujets({ id }) {
   const visibles = SUJETS.filter((s) => !f || simplifier(s.titre + ' ' + s.description).includes(f));
   return (
     <div class="page">
-      <Banniere image="/assets/photos/plus-lecture-banc.webp" titre="Versets par sujet" sous="Des promesses de la Bible pour chaque situation de la vie." retour="bible" />
+      <Banniere image="/assets/photos/plus-lecture-banc.webp" titre="Un verset pour moi" sous="Des promesses de la Bible pour chaque situation de la vie." retour="bible" />
       <div class="barre-recherche">
         <Icone nom="recherche" taille={20} />
         <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)}

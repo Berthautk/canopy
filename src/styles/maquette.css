@@ -2048,3 +2048,19 @@ button.mq-ligne { width: 100%; text-align: left; font: inherit; }
 .premiere, .prt { align-items: stretch; }
 /* Un verset très long s'écrit plus petit : le bouton reste proche du pouce */
 .mq-journee__verset--tres-long span { font-size: 1rem; line-height: 1.36; }
+
+/* ===== Leçons (lot 2) ===== */
+.page.lc { padding-top: 6px; }
+.lc-carte { padding: 20px 18px 18px; border-radius: 26px; background: var(--degrade-prune); color: var(--blanc); box-shadow: var(--ombre-prune); }
+.lc-carte p { margin: 0; font: 500 .98rem/1.35 var(--police-titre); color: var(--blanc); } .lc-carte .lc-carte__sur { font-weight: 700; color: var(--or-sur-prune); }
+.lc-carte h2 { margin: 4px 0 6px; font: 600 1.6rem/1.22 var(--police-serif); color: var(--blanc); text-wrap: balance; }
+.lc-carte__part { display: block; height: 7px; margin: 14px 0 16px; border-radius: 4px; background: rgba(var(--blanc-rgb), .24); overflow: hidden; } .lc-carte__part u { display: block; height: 100%; border-radius: 4px; background: var(--etape-faite); }
+.lc-carte .mq-bouton { width: 100%; margin: 0; text-decoration: none; }
+.lc-chemin { margin-top: 26px; } .lc-chemin .mq-titre { margin: 0 6px 8px; }
+.lc-chemin a { position: relative; display: flex; align-items: center; gap: 14px; min-height: 66px; padding: 0 8px; color: var(--titre); text-decoration: none; } .lc-chemin a > svg { flex: none; margin-left: auto; color: var(--accent-texte); }
+.lc-chemin a:not(:last-child)::before { content: ''; position: absolute; left: 28px; top: 50%; width: 2px; height: 100%; background: var(--contour); }
+.lc-chemin i { position: relative; flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--contour); background: var(--fond); color: var(--texte-doux); font: 800 1.05rem/1 var(--police-titre); font-style: normal; }
+.lc-chemin .lc-ici i { border-color: var(--prune); background: var(--prune); color: var(--blanc); } .lc-chemin .lc-fini i { border-color: var(--reussite); background: var(--reussite); color: var(--sur-reussite); }
+:root[data-theme='sombre'] .lc-chemin .lc-ici i { border-color: var(--etape-faite); background: var(--etape-faite); color: var(--sur-etape); }
+.lc-chemin b { display: block; font: 700 1.08rem/1.25 var(--police-titre); } .lc-chemin small { display: block; font: 500 .92rem/1.3 var(--police-titre); color: var(--texte-doux); }
+.plan2__suite { width: 100%; text-align: left; } .plan2__suite[aria-expanded='true'] > svg { transform: rotate(90deg); } .plan2__aujourdhui .plan2__chiffres { margin: 0 0 8px; }

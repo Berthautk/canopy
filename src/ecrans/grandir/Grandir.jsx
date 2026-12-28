@@ -14,7 +14,7 @@ import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
 import { ancienParcours } from '../../donnees/ancienParcours.js';
-import { aller, route } from '../../outils/routeur.js';
+import { aller, remplacer, route } from '../../outils/routeur.js';
 import { sujetDe } from '../../donnees/sujetDe.js';
 
 function Enseignement({ e, n }) {
@@ -124,7 +124,6 @@ const dansTheme = (e, re) => re.test(simple(e.titre + ' ' + sujetDe(e.id) + ' ' 
 
 // Le vrai nom de chaque niveau : il dit de quoi il parle. « Maturité 1 » reste écrit dans la page du niveau.
 const nomDe = (n) => NOMS_NIVEAUX[n.id] || n.sous_titre;
-const fiche = (x) => (x.type === 'nc' ? NOUVEAU_CONVERTI : x.type === 'dj' ? DECOUVRIR_JESUS : ENSEIGNEMENTS).find((e) => (x.type === 'ens' ? e.id === x.id : e.jour === x.n));
 
 // La leçon à faire : celle qu'on a ouverte sans la finir, sinon la suivante du niveau en cours, sinon la toute première.
 function maLecon(lus, p, dernier, profil) {
@@ -132,15 +131,15 @@ function maLecon(lus, p, dernier, profil) {
   const l = profil === 'decouvre' && leconJesus(p, lus);
   if (l) {
     const x = DJ_FONDUS[l.jour] ? { type: 'ens', id: DJ_FONDUS[l.jour] } : { type: 'dj', n: l.jour };
-    return { x: { ...x, titre: l.titre }, ou: `Découvrir Jésus · leçon ${l.jour} sur ${DECOUVRIR_JESUS.length}`, debut: l.jour === 1 };
+    return { x: { ...x, titre: l.titre }, ou: `Découvrir Jésus, leçon ${l.jour} sur ${DECOUVRIR_JESUS.length}`, part: (l.jour - 1) / DECOUVRIR_JESUS.length, debut: l.jour === 1 };
   }
   const suites = NIVEAUX.map((n) => ({ n, suite: suiteDuNiveau(n) })).map((y) => ({ ...y, reste: y.suite.filter((x) => !estFait(x, lus, p)) }));
   const ici = dernier && suites.find((y) => y.suite.some((x) => x.id === dernier));
   const y = (ici?.reste.length && ici) || suites.find((z) => z.reste.length && z.reste.length < z.suite.length) || suites.find((z) => z.reste.length);
   if (!y) return null;
-  const x = y.reste.find((z) => z.id === dernier) || y.reste[0], et = y.n.etapes[x.etape], voisins = y.suite.filter((z) => z.etape === x.etape);
+  const x = y.reste.find((z) => z.id === dernier) || y.reste[0];
   const debut = !dernier && !lus.length && !(p.faits || []).length && !(p.dj || []).length;
-  return { x, debut, ou: `${debut ? `${nomDe(y.n)} · étape ${x.etape + 1} sur ${y.n.etapes.length}` : et.titre || nomDe(y.n)} · leçon ${voisins.indexOf(x) + 1} sur ${voisins.length}` };
+  return { x, debut, ou: `${nomDe(y.n)}, leçon ${y.suite.indexOf(x) + 1} sur ${y.suite.length}`, part: (y.suite.length - y.reste.length) / y.suite.length };
 }
 
 // Pour « Mon espace » : le niveau de la dernière leçon ouverte, sinon le premier commencé et pas fini.
@@ -156,128 +155,90 @@ function AncienParcours() {
   return la && <a class="mq-ligne" style="margin-top:14px" href="#/orizon"><i class="vig"><Icone nom="info" taille={26} /></i><span><b>Ton parcours de 90 jours déménage</b><small>Tes réponses sont gardées sur ce téléphone</small></span><Icone nom="chevron" taille={20} /></a>;
 }
 
+// La leçon à faire, en grand : un appui l'ouvre à l'endroit où l'on s'est arrêté.
 function CarteLecon() {
   const p = useSignal(parcours), { lus, dernier } = useSignal(lectures), m = maLecon(lus, p, dernier, useSignal(ouEnEsTu));
   if (!m) return null;
-  const { x, ou, debut } = m, f = fiche(x), lien = lienDe(x);
+  const { x, ou, part, debut } = m;
   const { partie = 0, total } = repriseLecture(x.type === 'nc' ? 'nouveau-converti-' + x.n : x.type === 'dj' ? 'decouvrir-jesus-' + x.n : x.id) || {};
-  const parties = f?.sections?.length, duree = f?.lecture_minutes && `environ ${f.lecture_minutes} min en tout`;
-  const aide = partie >= 2 ? [`Tu es à la partie ${partie}${total ? ` sur ${total}` : ''}`, duree].filter(Boolean).join(' · ')
-    : duree ? `${duree.charAt(0).toUpperCase() + duree.slice(1)}, en plusieurs parties` : parties > 1 ? `${parties} petites parties : tu peux t'arrêter et reprendre` : '';
+  const reprise = partie >= 2;
   return (
-    <section class="pj ba-lecture" aria-label="Ma leçon">
-      <img class="pj__photo" src={f?.image || PHOTOS_NIVEAUX[0]} alt="" />
-      <p class="pj__quand">{debut ? 'Par où commencer ?' : partie >= 2 ? 'Continue ta leçon' : 'Ta prochaine leçon'}</p>
+    <section class="lc-carte" aria-label="Ta prochaine leçon">
+      <p class="lc-carte__sur">{reprise ? 'Continue ta leçon' : 'Ta prochaine leçon'}</p>
       <h2>{x.titre}</h2>
-      <p class="pj__passage">{ou}</p>
-      {aide && <p class="eg-aide">{aide}</p>}
-      <div class="ba-boutons">
-        <a class="mq-bouton" href={lien}>{partie >= 2 ? 'Continuer' : 'Commencer'}</a>
-        <a class="ba-ecouter" href={lien + '?ecouter=1'}><Icone nom="son" taille={20} /> Écouter</a>
-      </div>
+      <p>{ou}{reprise ? ` · partie ${partie}${total ? ' sur ' + total : ''}` : ''}</p>
+      <i class="lc-carte__part" aria-hidden="true"><u style={{ width: Math.max(2, part * 100) + '%' }} /></i>
+      <a class="mq-bouton" href={lienDe(x) + '?reprendre=1'}>{debut ? 'Commencer' : 'Continuer'} <Icone nom="chevron" taille={20} trait={2.6} /></a>
     </section>
   );
 }
 
-function LesNiveaux() {
-  const p = useSignal(parcours), { lus } = useSignal(lectures);
+// « Ton chemin » : les niveaux, dans l'ordre, reliés par un trait. Rien n'est verrouillé.
+function TonChemin() {
+  const p = useSignal(parcours), { lus, dernier } = useSignal(lectures);
+  const etats = NIVEAUX.map((n) => { const suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length; return { n, total: suite.length, faits, fini: suite.length > 0 && faits === suite.length, ici: !!dernier && suite.some((x) => x.id === dernier) }; });
+  const ici = etats.find((e) => e.ici && !e.fini) || etats.find((e) => e.faits && !e.fini) || etats.find((e) => !e.fini);
   return (
-    <section class="pj-bloc">
-      <div class="mq-equipe__entete"><h2 class="mq-titre">Les {NIVEAUX.length} niveaux, dans l'ordre</h2></div>
-      <nav class="eg-niveaux" aria-label="Les niveaux">
-        {NIVEAUX.map((n, i) => {
-          const suite = suiteDuNiveau(n), aLire = suite, faits = aLire.filter((x) => estFait(x, lus, p)).length, fini = aLire.length > 0 && faits === aLire.length;
-          return (
-            <a href={'#/grandir/niveau/' + n.id}>
-              <img src={PHOTOS_NIVEAUX[i]} alt="" loading="lazy" />
-              <i class={fini ? 'eg-ok' : ''} aria-hidden="true">{fini ? <Icone nom="verifie" taille={18} /> : i + 1}</i>
-              <span><b>{nomDe(n)}</b><small>{fini ? 'Terminé' : faits ? `${faits} lue${faits > 1 ? 's' : ''} sur ${aLire.length}` : suite.length + ' leçons'}</small>
-                {faits > 0 && !fini && <em aria-hidden="true"><u style={{ width: (faits / aLire.length) * 100 + '%' }} /></em>}</span>
-            </a>);
-        })}
+    <section class="lc-chemin">
+      <h2 class="mq-titre">Ton chemin</h2>
+      <nav aria-label="Les niveaux">
+        {etats.map((e, i) => (
+          <a href={'#/grandir/niveau/' + e.n.id} class={e.fini ? 'lc-fini' : e === ici ? 'lc-ici' : ''} aria-current={e === ici ? 'step' : undefined}>
+            <i aria-hidden="true">{e.fini ? <Icone nom="verifie" taille={20} trait={2.6} /> : i + 1}</i>
+            <span><b>{nomDe(e.n)}</b><small>{e.fini ? 'Terminé' : e.faits ? `${e.faits} leçon${e.faits > 1 ? 's' : ''} sur ${e.total}` : e.total + ' leçons'}</small></span>
+            <Icone nom="chevron" taille={22} trait={2.2} />
+          </a>))}
       </nav>
     </section>
   );
 }
 
-function AujourdhuiEns() {
-  useSignal(ficheDuJour);
-  const f = ficheAujourdhui(), l = aLecon(f);
-  return (
-    <section class="pj-bloc">
-      <div class="mq-equipe__entete"><h2 class="mq-titre">Choisir autrement</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées</a>}</div>
-      <a class="mq-ligne" href={l ? '#/priere/lecon/' + f.jour : '#/grandir/lecons-du-jour'}><Vignette image="f-lecon" />
-        <span><b>{l ? 'Leçon du jour' : 'Leçons du jour'}</b><small>{l ? `${passageMedite(f).join(' ; ')} · ${f.lecon.titre}` : 'Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter'}</small></span><Icone nom="chevron" taille={20} /></a>
-      <a class="mq-ligne" href="#/grandir/tous"><Vignette image="f-livres" />
-        <span><b>Chercher par sujet</b><small>Famille, travail, délivrance… {ENSEIGNEMENTS.length} enseignements</small></span><Icone nom="chevron" taille={20} /></a>
-    </section>
-  );
+// L'onglet Leçons : la leçon à faire, puis le chemin. La recherche est en haut, à droite du titre.
+export function Enseignements() {
+  if (route.valeur.params.q || route.valeur.params.theme) return <TousEnseignements />;   // anciens liens de recherche
+  return <div class="page lc"><CarteLecon /><AncienParcours /><TonChemin /></div>;
 }
 
-export function Enseignements() {
-  const [q, setQ] = useState(() => route.valeur.params.q || '');
-  const theme = THEMES_ENS.find((t) => t[0] === route.valeur.params.theme);
-  const mot = simple(q.trim());
-  const trouves = theme && mot.length < 2 ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + sujetDe(e.id) + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
-    .sort((a, b) => simple(b.titre + ' ' + sujetDe(b.id)).includes(mot) - simple(a.titre + ' ' + sujetDe(a.id)).includes(mot)) : null;
+// Chercher une leçon : par mot, par sujet, par auteur, ou dans la liste complète.
+export function TousEnseignements() {
+  const r = useSignal(route), [vue, setVue] = useState('themes'), [q, setQ] = useState(r.params.q || '');
+  const theme = THEMES_ENS.find((t) => t[0] === r.params.theme), mot = simple(q.trim());
+  const trouves = mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + sujetDe(e.id) + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
+    .sort((a, b) => simple(b.titre + ' ' + sujetDe(b.id)).includes(mot) - simple(a.titre + ' ' + sujetDe(a.id)).includes(mot)) : theme ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : null;
+  const cle = vue === 'themes' ? 'theme' : 'serie', groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
   return (
-    <div class="page mq">
-      <section class="mq-prierehero ba-hero eg-hero">
-        <img src="/assets/photos/grandir-pasteur-enseigne.webp" alt="" />
-        <div><p>Grandis avec Dieu,<br />une leçon à la fois.</p></div>
-      </section>
+    <div class="page lc-recherche">
       <form class="ba-cherche" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur(); }} role="search">
         <Icone nom="recherche" taille={20} />
-        <input type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder="Pardon, mariage, argent…" aria-label="Chercher un enseignement" enterkeyhint="search" />
+        <input type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder="Pardon, mariage, argent…" aria-label="Chercher une leçon" enterkeyhint="search" />
         <button type="submit">Chercher</button>
       </form>
-
-      {trouves ? <div>
-        <a class="cat-retour" style="margin-top:4px" href="#/grandir/enseignements" onClick={() => setQ('')}><Icone nom="retour" taille={18} /> Tous les enseignements</a>
-        {theme && mot.length < 2 && <h2 class="titre-section en-titre">{theme[2]}</h2>}
-        <p class="ligne__desc" style="margin:10px 4px">{trouves.length} enseignement{trouves.length > 1 ? 's' : ''} trouvé{trouves.length > 1 ? 's' : ''}</p>
+      {trouves ? <>
+        {theme && mot.length < 2 && <h2 class="titre-section">{theme[2]}</h2>}
+        <p class="ligne__desc" style="margin:10px 4px" role="status">{trouves.length ? `${trouves.length} leçon${trouves.length > 1 ? 's' : ''} trouvée${trouves.length > 1 ? 's' : ''}` : 'Aucune leçon avec ce mot. Essaie un mot plus simple.'}</p>
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
-      </div> : <>
-        <CarteLecon />
-        <AncienParcours />
-        <LesNiveaux />
-        <AujourdhuiEns />
+        <button class="bouton bouton--contour" style="width:100%;margin-top:14px" onClick={() => { setQ(''); if (theme || r.params.q) remplacer('grandir/tous'); }}>Toutes les leçons</button>
+      </> : <>
+        <section class="pj-bloc">
+          <h2 class="mq-titre">Un sujet qui te parle</h2>
+          <nav class="ba-sujets" aria-label="Leçons par sujet">
+            {THEMES_ENS.map(([id, , nom, img, , court]) => <a href={'#/grandir/tous?theme=' + id} aria-label={nom}><img src={img} alt="" loading="lazy" /><b>{court}</b></a>)}
+          </nav>
+        </section>
+        <div class="onglets-internes" role="tablist" style="margin-top:12px">
+          <button role="tab" aria-selected={vue === 'themes'} onClick={() => setVue('themes')}>Par thème</button>
+          <button role="tab" aria-selected={vue === 'series'} onClick={() => setVue('series')}>Auteurs</button>
+          <button role="tab" aria-selected={vue === 'tous'} onClick={() => setVue('tous')}>Tous<span class="onglets-internes__nb">{ENSEIGNEMENTS.length}</span></button>
+        </div>
+        {vue === 'tous'
+          ? <div class="liste" style="margin-top:10px">{ENSEIGNEMENTS.map((e) => <Enseignement e={e} />)}</div>
+          : groupes.map((g) => (
+            <section>
+              <h2 class="titre-section">{g}</h2>
+              <div class="liste">{ENSEIGNEMENTS.filter((e) => (e[cle] || 'Autres') === g).map((e) => <Enseignement e={e} />)}</div>
+            </section>
+          ))}
       </>}
-    </div>
-  );
-}
-
-// La liste complète : par thème, par auteur, ou tous. Page à part (avec retour), ouverte par « Voir tout ».
-export function TousEnseignements() {
-  const [vue, setVue] = useState('themes');
-  const cle = vue === 'themes' ? 'theme' : 'serie';
-  const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
-  return (
-    <div class="page cat">
-      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .88), rgba(var(--voile-rgb), .96)), url(${PHOTOS_NIVEAUX[6]})` }}>
-        <h1>Tous les enseignements</h1>
-        <p class="niveau-page__sous">Par thème, par auteur, ou la liste complète</p>
-        <p class="ligne__desc"><b>{ENSEIGNEMENTS.length} enseignements</b></p>
-      </header>
-      <section class="pj-bloc">
-        <div class="mq-equipe__entete"><h2 class="mq-titre">Un sujet qui te parle</h2></div>
-        <nav class="ba-sujets" aria-label="Enseignements par sujet">
-          {THEMES_ENS.map(([id, , nom, img, , court]) => <a href={'#/grandir/enseignements?theme=' + id} aria-label={nom}><img src={img} alt="" loading="lazy" /><b>{court}</b></a>)}
-        </nav>
-      </section>
-      <div class="onglets-internes" role="tablist" style="margin-top:12px">
-        <button role="tab" aria-selected={vue === 'themes'} onClick={() => setVue('themes')}>Par thème</button>
-        <button role="tab" aria-selected={vue === 'series'} onClick={() => setVue('series')}>Auteurs</button>
-        <button role="tab" aria-selected={vue === 'tous'} onClick={() => setVue('tous')}>Tous<span class="onglets-internes__nb">{ENSEIGNEMENTS.length}</span></button>
-      </div>
-      {vue === 'tous'
-        ? <div class="liste" style="margin-top:10px">{ENSEIGNEMENTS.map((e) => <Enseignement e={e} />)}</div>
-        : groupes.map((g) => (
-          <section>
-            <h2 class="titre-section">{g}</h2>
-            <div class="liste">{ENSEIGNEMENTS.filter((e) => (e[cle] || 'Autres') === g).map((e) => <Enseignement e={e} />)}</div>
-          </section>
-        ))}
     </div>
   );
 }

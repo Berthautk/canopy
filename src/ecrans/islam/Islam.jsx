@@ -9,7 +9,7 @@ import { indexCoran, sourate, hadiths, RECUEILS, MENTION_CORAN, simplifier, lire
 export function IslamAccueil() {
   return (
     <div class="page">
-      <Banniere image="/assets/evangelisation/dialogue-avec-un-ancien.webp" titre="Comprendre l'islam" sous="Lire les textes eux-mêmes : le Coran et les hadiths, en français." retour="" />
+      <Banniere image="/assets/evangelisation/dialogue-avec-un-ancien.webp" titre="Lire le Coran et les hadiths" sous="Les textes eux-mêmes, en français." retour="" />
       <div class="liste">
         <a class="carte theme islam-carte" href="#/islam/coran">
           <img src="/assets/objets-quotidien/pile-de-livres.webp" alt="" loading="lazy" />

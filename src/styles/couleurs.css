@@ -101,3 +101,23 @@
 }
 /* Les carrés d'icônes de « Autres prières », tels que dans les maquettes. */
 :root { --carre-vert: linear-gradient(160deg, #1FA463, #0B7A3B); --carre-bleu: linear-gradient(160deg, #4C8DF6, #1D5FD1); --carre-corail: linear-gradient(160deg, #FF7A6B, #DE4436); }
+/* La Bible à feuilleter : papier, pli de la reliure, encre, titre courant, filet, dorure de la tranche. « lb-nuit » : la même, la nuit. */
+:root {
+  --lb-fond: linear-gradient(180deg, #F3EAFF, #E6D5FB); --lb-papier: #FFFBF0; --lb-pli: #CDBE9C; --lb-pli-2: #F3EAD4; --lb-encre: #2B1545; --lb-accent: #6D12D1; --lb-verso: #F7EFDD; --lb-filet: #D9C28A;
+  --lb-ref: #FFFFFF; --lb-ref-texte: #4A0A96; --lb-choisi: rgba(109, 18, 209, .14); --lb-eclat: #FFD24D; --lb-jour: #FFE9A8; --lb-lu: rgba(255, 192, 46, .3);
+  --lb-couverture: linear-gradient(120deg, #8A2AF0, #4B0A98); --lb-dos: #3A0778; --lb-or: #DDB65A; --lb-or-clair: #FFEDBE; --lb-ruban: linear-gradient(90deg, #E06A00, #FF9A2E);
+  --lb-ombre: rgba(34, 8, 63, .33); --lb-ombre-page: rgba(58, 28, 8, .5); --lb-ombre-page-2: rgba(58, 28, 8, .33); --lb-ombre-0: rgba(58, 28, 8, 0); --lb-halo: rgba(255, 227, 160, .75); --lb-halo-0: rgba(255, 227, 160, 0);
+  --famille-1: #F1E7FF; --famille-1-t: #6D12D1; --famille-2: #FFF0D6; --famille-2-t: #A84F00; --famille-3: #FFE4EF; --famille-3-t: #B51A5B; --famille-4: #DFF1FF; --famille-4-t: #0B5FAE; --famille-5: #E1F7E6; --famille-5-t: #14743C;
+}
+:root[data-theme='sombre'] {
+  --lb-papier: #35125F; --lb-pli: #1D0640; --lb-pli-2: #2B0C52;
+  --lb-halo: rgba(255, 200, 58, .2); --lb-halo-0: rgba(255, 200, 58, 0);
+  --famille-1: #52209A; --famille-1-t: #FFFFFF; --famille-2: #5F3A1E; --famille-2-t: #FFDFA6; --famille-3: #6E2358; --famille-3-t: #FFD3E6; --famille-4: #24407E; --famille-4-t: #D3E8FF; --famille-5: #1F5548; --famille-5-t: #C9F5D8;
+}
+/* Pages claires choisies dans la Bible alors que l'application est en nuit. */
+:root[data-theme='sombre'] .lb:not(.lb--nuit) { --lb-papier: #FFFBF0; --lb-pli: #CDBE9C; --lb-pli-2: #F3EAD4; }
+:root .lb.lb--nuit {
+  --lb-fond: linear-gradient(180deg, #1E0742, #1E0742); --lb-papier: #35125F; --lb-pli: #1D0640; --lb-pli-2: #2B0C52; --lb-encre: #F6EEFF; --lb-accent: #FFC83A; --lb-verso: #2B0C52; --lb-filet: #7A4DB5;
+  --lb-ref: #52209A; --lb-ref-texte: #FFFFFF; --lb-choisi: rgba(255, 200, 58, .17); --lb-eclat: #A4780C; --lb-jour: #6B35B8; --lb-lu: rgba(255, 200, 58, .16);
+  --surligne-jaune: #8A6A12; --surligne-vert: #1F6B45; --surligne-bleu: #1F4F96; --surligne-rose: #8E2D5C;
+}

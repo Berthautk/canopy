@@ -1,4 +1,4 @@
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { CarteVerset } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { APPROCHES } from '../../donnees/contenu.js';
@@ -30,5 +30,7 @@ export function Approche({ id }) {
           <span class="ligne__corps"><span class="ligne__titre" style="display:block">Présenter l'Évangile : « Le cœur de l'homme »</span><span class="ligne__desc">5 images et la prière pour recevoir Jésus.</span></span>
           <Icone nom="chevron" taille={20} /></a>
         <p class="source-mention">{a.source || "Contenu rédigé pour Yeshaya, à relire par un responsable d'évangélisation."}</p></> },
-    ]} />;
+    ]}>
+    {a.id === 'approche-musulmans' && <a class="mq-ligne" href="#/islam"><Vignette image="f-islam" /><span><b>Lire le Coran et les hadiths</b><small>Les textes, en français</small></span><Icone nom="chevron" taille={20} /></a>}
+  </LeconEnEtapes>;
 }
