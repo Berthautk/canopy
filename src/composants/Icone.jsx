@@ -14,6 +14,8 @@ const P = {
   priere: <><path d="M12 3c-1.3 0-2.1 1-2.3 2.3L8.8 11c-.2 1.3-.9 2.3-1.8 3.2L4.6 16.6" /><path d="M12 3c1.3 0 2.1 1 2.3 2.3l.9 5.7c.2 1.3.9 2.3 1.8 3.2l2.4 2.4" /><path d="M12 3v13" /><path d="M9.3 8.8c1.2.4 2 1.4 2.7 2.7M14.7 8.8c-1.2.4-2 1.4-2.7 2.7" /><path d="M3.2 18 6.2 21M20.8 18l-3 3" /><path d="M4.6 16.6 8 20l2.6-2.4c.9-.8 1.4-1.6 1.4-1.6s.5.8 1.4 1.6L16 20l3.4-3.4" /></>,
   grandir: <><path d="M12 21v-9" /><path d="M12 12C12 7.5 8.8 5 4 5c0 4.6 3.2 7 8 7z" /><path d="M12 14c0-4 2.8-6.5 7.5-6.5 0 4-2.8 6.5-7.5 6.5z" /><path d="M7 21h10" /></>,
   evangeliser: <><path d="M3 10v4a1 1 0 0 0 1 1h2l9 5V4L6 9H4a1 1 0 0 0-1 1z" /><path d="M6 15l1.5 5.5h2.5L9 16" /><path d="M18.5 9a4 4 0 0 1 0 6" /></>,
+  // « Méditer » : une Bible ouverte avec un cœur. Jamais de posture de yoga.
+  mediter: <><path d="M12 11.6v9.6" /><path d="M3.8 9H8a4 4 0 0 1 4 2.6A4 4 0 0 1 16 9h4.2a.8.8 0 0 1 .8.8v9.2a.8.8 0 0 1-.8.8H15a3.2 3.2 0 0 0-3 1.4 3.2 3.2 0 0 0-3-1.4H3.8a.8.8 0 0 1-.8-.8V9.8a.8.8 0 0 1 .8-.8z" /><path d="M12 7.7 9.1 4.8a1.8 1.8 0 0 1 2.9-2.1 1.8 1.8 0 0 1 2.9 2.1z" fill="currentColor" stroke="none" /></>,
   bible: <><path d="M2 4.5h6a4 4 0 0 1 4 4V21a3 3 0 0 0-3-3H2z" /><path d="M22 4.5h-6a4 4 0 0 0-4 4V21a3 3 0 0 1 3-3h7z" /></>,
   lecture: <><path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none" /></>,
   pause: <><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z" fill="currentColor" stroke="none" /></>,
@@ -73,6 +75,8 @@ const P = {
 };
 
 export function Icone({ nom, taille = 24, ...rest }) {
+  if (nom === 'f-meditation') nom = 'mediter';
+  if (nom?.startsWith('f-') && !FINES[nom.slice(2)]) nom = nom.slice(2);   // pas d'icône fine : l'icône simple du même nom
   const fine = nom?.startsWith('f-') && FINES[nom.slice(2)];
   if (fine) return (
     <svg class="ic-fine" viewBox="0 0 256 256" width={taille} height={taille} fill="currentColor" aria-hidden="true" focusable="false" {...rest}>

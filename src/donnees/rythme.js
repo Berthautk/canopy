@@ -7,7 +7,7 @@ import { signal } from '../outils/signal.js';
 export const ACTIVITES = {
   priere: { nom: 'Prière', icone: 'priere', conseil: "Prends un moment fixe chaque jour pour prier, même 10 minutes. La prière du jour, en 7 minutes ou complète, peut t'aider." },
   parole: { nom: 'Lecture de la Bible', icone: 'bible', conseil: "Lis un chapitre par jour, par exemple avec un plan de lecture. Tu peux aussi l'écouter : l'application lit la Bible à voix haute." },
-  meditation: { nom: 'Méditation', icone: 'ampoule', conseil: "Choisis un verset, lis-le lentement plusieurs fois, et demande : que me dit Dieu aujourd'hui ? La méditation du jour est faite pour cela." },
+  meditation: { nom: 'Méditation', icone: 'mediter', conseil: "Choisis un verset, lis-le lentement plusieurs fois, et demande : que me dit Dieu aujourd'hui ? La méditation du jour est faite pour cela." },
   enseignement: { nom: 'Enseignements', icone: 'grandir', conseil: "Écoute un enseignement par semaine, puis réponds aux questions pour vérifier que tu as compris." },
   evangelisation: { nom: 'Évangélisation', icone: 'evangeliser', conseil: "Prie pour une personne de ton entourage et cherche une occasion de lui parler de Jésus cette semaine." },
   communion: { nom: 'Église et communion', icone: 'groupe', conseil: "Ne reste pas seul : retrouve tes frères et sœurs au culte et dans un petit groupe chaque semaine." },
@@ -114,7 +114,7 @@ export function verifierRappels(notifier) {
     const texte = `C'est l'heure : ${it.libelle || ACTIVITES[it.activite].nom}`;
     try {
       if ('Notification' in window && Notification.permission === 'granted') {
-        navigator.serviceWorker?.ready.then((sw) => sw.showNotification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte, icon: '/icons/yeshaya-lumiere-192.png', tag: cle, data: { lien: it.lien } })).catch(() => new Notification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte }));
+        navigator.serviceWorker?.ready.then((sw) => sw.showNotification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte, icon: '/icons/yeshaya-v4-192.png', tag: cle, data: { lien: it.lien } })).catch(() => new Notification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte }));
       }
     } catch {}
     notifier?.(texte);

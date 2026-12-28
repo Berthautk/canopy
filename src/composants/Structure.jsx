@@ -69,12 +69,20 @@ export function Logo() {
     <div class="logo">
       <Embleme class="logo__embleme" />
       <div>
-        <div class="logo__nom">Yeshaya</div>
-        <div class="logo__slogan">L'ÉTERNEL EST SALUT</div>
+        <img class="logo__nom" src="/icons/yeshaya-nom-blanc.svg" alt="Yeshaya" width="556" height="98" />
+        <div class="logo__slogan">L'Éternel est salut</div>
       </div>
     </div>
   );
 }
+
+// La courbe jaune sous l'en-tête, sur les écrans des onglets (les écrans de détail ont un trait jaune droit).
+const Courbe = () => (
+  <svg class="entete__courbe" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="entete-degrade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--bleu-vif)" /><stop offset="1" stop-color="var(--bleu-vif-2)" /></linearGradient></defs>
+    <path d="M0 0V18Q50 182 100 18V0Z" fill="var(--courbe)" /><path d="M0 0Q50 164 100 0Z" fill="url(#entete-degrade)" />
+  </svg>
+);
 
 // En-tête commun. `titre` ajoute la barre secondaire avec le bouton retour (écrans de détail).
 export function Entete({ titre }) {
@@ -99,7 +107,7 @@ export function Entete({ titre }) {
         <a class="entete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Logo /></a>
         <a class="entete__btn entete__profil" href="#/plus" aria-label="Mon espace"><Avatar taille={34} /></a>
       </div>
-      <BandeauInstaller />
+      {!titre && <Courbe />}
       {titre && lecteur && <LecteurBible lecture={lecture} />}
       {titre && lecture && !lecteur && (
         <div class="sous-titre sous-titre--lecture" style="position:relative">

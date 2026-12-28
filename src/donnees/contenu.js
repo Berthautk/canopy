@@ -58,6 +58,9 @@ export const RETRAITE = fichiers['/content/retraite.json'] || { durees: [], etap
 export const CYCLE_VEILLES = fichiers['/content/veilles/cycle.json']?.jours ?? [];   // le thème de chaque jour de la semaine
 export const COMBAT = dossier('combat').sort((a, b) => a.ordre - b.ordre);
 export const PLAN_THEMATIQUE = fichiers['/content/plans/thematique.json'];
+// Les veilles restent cachées tant que leur contenu n'est pas validé : aucun lien, aucune page. Rien n'est effacé
+// (ni les fichiers, ni ce que les gens ont déjà prié). Pour les remettre : passer cette ligne à true.
+export const VEILLES_OUVERTES = false;
 // Veille du moment selon l'heure : aube (3h-11h), midi (11h-18h), soir (18h-3h).
 export function veilleDuMoment(d = new Date()) {
   const h = d.getHours(); const k = h >= 3 && h < 11 ? 'aube' : h >= 11 && h < 18 ? 'midi' : 'soir';

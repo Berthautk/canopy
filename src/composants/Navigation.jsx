@@ -41,7 +41,7 @@ export const RUBRIQUES = {
     ['salut', 'Chemin du salut', 'croix', 'L\'Évangile en quelques versets', 'bible/chemin', []],
     ['favoris', 'Mes favoris', 'surligner', 'Mes versets gardés, surlignés, annotés', 'bible/ressources', []],
   ] },
-  grandir: { libelle: 'Enseignements', icone: 'couches', route: 'grandir', subs: [
+  grandir: { libelle: 'Leçons', icone: 'couches', route: 'grandir', subs: [
     ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/tous', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement', 'grandir/formation']],
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
@@ -70,7 +70,7 @@ const GROUPES = [
   ]],
   ['Grandir chaque jour', [
     ['plan', 'calendrier', 'Plan Bible 1\u00a0an', 'bible/plan', 'lecture lire annee'],
-    ['meditation', 'ampoule', 'Méditation', 'bible/meditation', 'mediter parole jour'],
+    ['meditation', 'mediter', 'Méditation', 'bible/meditation', 'mediter parole jour'],
     ['jeune', 'lune', 'Jeûne', 'priere/jeune', 'jeuner priere'],
     ['retraite', 'soleil', 'Retraite', 'priere/retraite', 'retraite spirituelle silence seul isoler desert priere'],
     ['ecouter', 'casque', 'Écouter', 'ecouter', 'audio son voix'],
@@ -96,7 +96,7 @@ const APPLICATION = [
   ['confid', 'cadenas', 'Confidentialité', 'confidentialite', 'donnees'],
 ];
 // Les icônes fines du panneau « Plus ».
-const IMAGES = { accompagner: 'accompagner', evangeliser: 'evangeliser', jeux: 'jeux', ecouter: 'ecouter', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', equilibre: 'equilibre', islam: 'islam',
+const IMAGES = { accompagner: 'accompagner', evangeliser: 'evangeliser', jeux: 'jeux', ecouter: 'ecouter', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', couple: 'groupe', equilibre: 'equilibre', islam: 'islam',
   temoignages: 'temoignages', annonces: 'annonces', nouveautes: 'nouveautes', disciples: 'disciples', journal: 'journal', demander: 'demander-priere', favoris: 'favoris', telephone: 'installer', espace: 'mon-espace', reglages: 'reglages', partager: 'partager', ecrire: 'nous-ecrire', apropos: 'a-propos', confid: 'confidentialite' };
 const imageDe = (id) => 'f-' + (IMAGES[id] || id);
 const CASES = [DEMANDER, ...GROUPES.flatMap(([, l]) => l), ...APPLICATION];
@@ -149,7 +149,7 @@ export function ouvrirRoute(r, ancre) {
 
 // La recherche du panneau : les rubriques, puis les versets, prières et enseignements qui répondent au mot écrit.
 const motsDe = (t) => simplifier(t).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((m) => m.length > 2);
-const ONGLETS_CHERCHES = [['priere', 'Prière', 'prier'], ['bible', 'Bible', 'verset lire parole livre'], ['grandir', 'Enseignements', 'lecon formation grandir']]
+const ONGLETS_CHERCHES = [['priere', 'Prière', 'prier'], ['bible', 'Bible', 'verset lire parole livre'], ['grandir', 'Leçons', 'enseignements lecon formation grandir']]
   .map(([id, nom, m]) => ({ nom, lien: RUBRIQUES[id].route, image: 'f-' + { priere: 'priere', bible: 'bible', grandir: 'enseignements' }[id], mots: motsDe(nom + ' ' + m) }));
 function chercherPartout(texte) {
   const q = motsDe(texte); if (!q.length) return null;

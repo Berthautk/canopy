@@ -7,8 +7,6 @@ import { programmeActif } from '../donnees/programme.js';
 import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
 import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import MOTS from '../../content/series/mots-accueil.json';
-import MOTS_SOIR from '../../content/series/mots-accueil-soir.json';
 import { lireProgres } from '../composants/PileCartes.jsx';
 import { activites, enCours, lienRetire } from '../donnees/activites.js';
 import { RappelRetraite } from './priere/Retraite.jsx';
@@ -88,40 +86,24 @@ const Entete = ({ titre, lien, suite, surClic }) => (
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
 // ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
-// Le mot d'accueil change chaque jour à minuit (heure du téléphone) : le message, la photo et les couleurs.
-// Les messages sont des bénédictions écrites ici, sans citation inventée.
-// Les photos viennent de la bibliothèque de l'application (position = ce qu'on garde du cadre, pour montrer le visage).
-const PHOTOS = [
-  ['maquette/h-accueil', '78% center'], ['maquette/h-veille-femme', '60% 30%'], ['maquette/h-priere-homme', '8% center'], ['maquette/h-seance', '65% 30%'], ['maquette/h-fin', '70% 25%'],
-  ['photos/prier-colline-soleil', 'center 35%'], ['photos/prier-femme-bible-matin', 'center 25%'], ['photos/prier-mere-ainee', 'center 30%'], ['photos/plus-lecture-banc', 'center 30%'],
-  ['photos/bible-ouverte-table', 'center 45%'], ['photos/bible-enfant-lit', 'center 35%'], ['photos/bible-vieil-homme', 'center 30%'], ['photos/fardeau-paix-retrouvee', 'center 30%'],
-  ['photos/prier-famille-repas', 'center 35%'], ['photos/plus-bible-cahier', 'center 50%'], ['photos/grandir-notes-lampe', 'center 35%'], ['photos/grandir-groupe-manguier', 'center 40%'],
-  ['photos/grandir-pasteur-enseigne', 'center 40%'], ['priere/femme-en-priere', 'center 25%'], ['priere/mains-levees', 'center 30%'], ['priere/priere-en-famille', 'center 35%'],
-  ['priere/priere-en-groupe', 'center 35%'],
-];
-const jourLocal = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
+// Une seule photo, celle du design définitif (28 décembre 2026) ; tous les textes sont écrits ici, jamais dans l'image.
 function Salut() {
   const prenom = useSignal(profil).prenom || useSignal(lienDisciple)?.prenom;
-  const [jour, setJour] = useState(jourLocal);
-  // À minuit pile, le mot change, même si l'application est restée ouverte ; et au retour sur l'application.
+  const premiere = useSignal(ouEnEsTu) === 'question';
+  // Le bonjour suit l'heure du téléphone, aussi quand on revient sur l'application restée ouverte.
+  const [h, setH] = useState(() => new Date().getHours());
   useEffect(() => {
-    let t;
-    const programmer = () => { const n = new Date(); const minuit = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); t = setTimeout(() => { setJour(jourLocal()); programmer(); }, minuit - n); };
-    const retour = () => { if (!document.hidden) setJour(jourLocal()); };
-    programmer(); document.addEventListener('visibilitychange', retour);
-    return () => { clearTimeout(t); document.removeEventListener('visibilitychange', retour); };
+    const maj = () => setH(new Date().getHours()), t = setInterval(maj, 6e4);
+    document.addEventListener('visibilitychange', maj);
+    return () => { clearInterval(t); document.removeEventListener('visibilitychange', maj); };
   }, []);
-  const h = new Date().getHours(), soir = h >= 18 || h < 4, premiere = useSignal(ouEnEsTu) === 'question';
-  // Après midi, on ne dit plus « Commence ta journée » ni « Bonne journée ».
-  const mots = soir ? MOTS_SOIR : h >= 12 ? MOTS.filter((m) => !/^(Commence|Bonne) /.test(m)) : MOTS;
-  const [img, pos] = PHOTOS[jour % PHOTOS.length], mot = premiere ? 'Yeshaya t\'aide à marcher avec Jésus, un jour à la fois.' : mots[jour % mots.length];
-  const bonjour = premiere ? 'Bienvenue' : soir ? 'Bonsoir' : h >= 12 ? 'Bon après-midi' : 'Bonjour';
+  const bonjour = premiere ? 'Bienvenue' : h >= 18 || h < 4 ? 'Bonsoir' : h >= 12 ? 'Bon après-midi' : 'Bonjour';
   return (
     <section class="mq-salut">
-      <img class="mq-salut__photo" src={`/assets/${img}.webp`} alt="" style={{ objectPosition: pos }} />
+      <img class="mq-salut__photo" src="/assets/accueil/accueil-priere.webp" alt="" width="852" height="556" />
       <div class="mq-salut__texte">
-        <h1>{bonjour}{prenom ? ' ' + prenom : ''},</h1>
-        <p>{mot}</p>
+        <h1>{bonjour}{prenom ? ' ' + prenom : ''}&nbsp;!</h1>
+        <p>{premiere ? 'Marche avec Jésus, un jour à la fois.' : 'Dieu a une parole pour toi.'}</p>
       </div>
     </section>
   );
@@ -206,7 +188,7 @@ function MesDisciples() {
 const ouvrirPas = (id, lien) => (e) => { e.preventDefault(); cocherPas(id); aller(lien.replace(/^#\//, '')); };
 
 // « Ma journée avec Dieu » : le verset écrit en entier, trois pas, et un seul bouton qui annonce le pas suivant.
-const PAS = { verset: ['Lire', 'le verset', 'lire'], meditation: ['Méditer', 'la leçon', 'méditer'], priere: ['Prier', 'le passage', 'prier'], lecon: ['Apprendre', 'ma leçon', 'apprendre'] };
+const PAS = { verset: ['Lire', 'bible', 'lire', 'lire'], meditation: ['Méditer', 'mediter', 'mediter', 'méditer'], priere: ['Prier', 'f-priere', 'prier', 'prier'], lecon: ['Apprendre', 'f-enseignements', 'mediter', 'apprendre'] };
 function MaJournee() {
   const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours); useSignal(ficheDuJour);
   const { pas } = pasDuJour();
@@ -214,27 +196,28 @@ function MaJournee() {
   const suivant = pas.find(([id]) => !faits.includes(id));
   const verset = pas.find(([id]) => id === 'verset');
   useEffect(() => { if (fini) noterJourneeFinie(); }, [fini]);
-  return (
+  return (<>
     <section class="mq-journee" aria-label="Ma journée avec Dieu">
       <div class="mq-journee__haut">
-        <h2>Ma journée<br />avec Dieu <span class="mq-duree">15 min</span></h2>
-        <span class="mq-prog" aria-label={nb + ' sur ' + pas.length}><b>{nb}/{pas.length}</b><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i></span>
+        <h2>Ma journée avec Dieu</h2>
+        <span class="mq-duree"><Icone nom="horloge" taille={18} /> 15 min</span>
       </div>
       {verset && <VersetJournee pas={verset} />}
       <ol class="mq-trois">
-        {pas.map(([id, lien, , titre, desc], k) => { const fait = faits.includes(id), [verbe, quoi] = PAS[id]; return (
+        {pas.map(([id, lien, , titre, desc], k) => { const fait = faits.includes(id), [verbe, icone, couleur] = PAS[id]; return (
           <li class={fait ? 'mq-trois--fait' : suivant?.[0] === id ? 'mq-trois--suivant' : ''}>
             <a href={lien} onClick={ouvrirPas(id, lien)} aria-label={`${titre} : ${desc}${fait ? ' (fait)' : ''}`}>
-              <i aria-hidden="true">{fait ? <Icone nom="verifie" taille={16} /> : k + 1}</i><b>{verbe}</b><small>{quoi}</small>
+              <i class={'mq-rond mq-rond--' + couleur} aria-hidden="true"><Icone nom={icone} taille={25} />{fait && <em><Icone nom="verifie" taille={13} /></em>}</i><b>{k + 1} {verbe}</b>
             </a>
           </li>); })}
       </ol>
       {suivant && suivant[0] !== 'verset' && <p class="mq-journee__suite">{suivant[4]}</p>}
       {suivant
-        ? <a class="mq-bouton" href={suivant[1]} onClick={ouvrirPas(suivant[0], suivant[1])}><Icone nom="lecture" taille={22} /> {nb === 0 ? 'Commencer' : 'Continuer : ' + PAS[suivant[0]][2]}</a>
+        ? <a class="mq-bouton" href={suivant[1]} onClick={ouvrirPas(suivant[0], suivant[1])}>{nb === 0 ? 'Commencer' : 'Continuer : ' + PAS[suivant[0]][3]}<Icone nom="chevron" taille={22} /></a>
         : <p class="mq-termine"><Icone nom="verifie" taille={22} /> Journée terminée</p>}
     </section>
-  );
+    <p class="mq-prog" aria-label={nb + ' sur ' + pas.length}><span>Ma journée</span><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i><b>{nb}/{pas.length}</b></p>
+  </>);
 }
 // Le texte vient de la Bible de l'application. Sans réseau et sans Bible téléchargée, on montre seulement la référence.
 function VersetJournee({ pas: [, lien, , , ref] }) {
@@ -242,8 +225,8 @@ function VersetJournee({ pas: [, lien, , , ref] }) {
   // L'en-tête d'un psaume (« Cantique de David. ») est rangé dans le verset 1 : il ne fait pas partie du verset à méditer.
   const texte = versets?.map((x) => (r.code === 'PSA' && x.v === 1 ? x.texte.replace(/^(De David|Cantique|Psaume|Au chef des chantres)[^\n]*\.\n/, '') : x.texte).replace(/\n/g, ' ')).join(' ');
   return (
-    <a class={'mq-journee__verset' + ((texte || '').length > 150 ? ' mq-journee__verset--long' : '')} href={lien} onClick={ouvrirPas('verset', lien)}>
-      {!erreur && <span>{texte ? <>«&nbsp;{texte}&nbsp;»</> : '…'}</span>}
+    <a class={'mq-journee__verset' + ((texte || '').length > 110 ? ' mq-journee__verset--long' : '')} href={lien} onClick={ouvrirPas('verset', lien)}>
+      {!erreur && <span>{texte || '…'}</span>}
       <small>{ref}</small>
     </a>
   );

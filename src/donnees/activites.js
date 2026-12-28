@@ -3,7 +3,7 @@
 import { jourTexte } from '../outils/jour.js';
 import { signal } from '../outils/signal.js';
 import { compter } from './mesure.js';
-import { PRIERES } from './contenu.js';
+import { PRIERES, VEILLES_OUVERTES } from './contenu.js';
 
 const CLE = 'yeshaya:activites';
 // Un lien qui mène à un contenu retiré (combat spirituel, besoins, anciens thèmes) n'est plus proposé.
@@ -59,7 +59,7 @@ export function oublier(cle) { const { [cle]: _, ...reste } = activites.valeur; 
 const JOURS = 864e5;
 // Ce qui est commencé et pas fini, le plus récent d'abord. Sur l'accueil : 7 jours au plus, et pas les rappels fermés.
 export const enCours = (v = activites.valeur, maintenant = Date.now(), jours = 7, avecMasques = false) =>
-  Object.values(v).filter((a) => !a.fini && (avecMasques || !a.masque) && maintenant - new Date(a.maj) < jours * JOURS).sort((a, b) => b.maj.localeCompare(a.maj));
+  Object.values(v).filter((a) => !a.fini && (VEILLES_OUVERTES || a.type !== 'veille') && (avecMasques || !a.masque) && maintenant - new Date(a.maj) < jours * JOURS).sort((a, b) => b.maj.localeCompare(a.maj));
 
 // Ma fidélité : sur les 30 derniers jours, combien de choses commencées, combien terminées.
 export function fidelite(v = activites.valeur, maintenant = Date.now()) {

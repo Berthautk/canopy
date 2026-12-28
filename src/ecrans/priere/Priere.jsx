@@ -27,7 +27,7 @@ import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue, joursE
  '../../donnees/priereDuJour.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
  '../../composants/Ecouter.jsx';
-import { VEILLES, veilleDuMoment, PRIERES, AUDIOS, A_UNE_LECON, POUR_QUELQUUN, chargerLeconPriere } from '../../donnees/contenu.js';
+import { VEILLES, VEILLES_OUVERTES, veilleDuMoment, PRIERES, AUDIOS, A_UNE_LECON, POUR_QUELQUUN, chargerLeconPriere } from '../../donnees/contenu.js';
  '../../donnees/contenu.js';
 import { PrierPlein } from './PrierPlein.jsx';
 import { CartePriere, voixChoisie } from './PriereDuJour.jsx';
@@ -51,6 +51,7 @@ import { listeObjectifs } from '../../outils/typographie.js';
 
 // Écran 3 : prier maintenant, thèmes par catégorie, combat spirituel.
 export function Priere({ section = null }) {
+  if (section === 'veilles' && !VEILLES_OUVERTES) section = null;
   const j = useSignal(journal), priees = useSignal(aiPrie);
   const st = useSignal(statistiques); useSignal(leJour);
   const sujetsSemaine = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return st.sujets?.[jourTexte(d)] || 0; }).reduce((a, b) => a + b, 0);
@@ -64,7 +65,7 @@ export function Priere({ section = null }) {
         <MesPrieresEnCours />
         <section class="pj-bloc" aria-label="Choisis une prière">
           <TitreLien titre="Choisis une prière" />
-          <Bloc lien="#/priere/section/veilles" image="paysages/lever-soleil-collines" titre="Les veilles" texte="Prier à l'aube, à midi, le soir" />
+          {VEILLES_OUVERTES && <Bloc lien="#/priere/section/veilles" image="paysages/lever-soleil-collines" titre="Les veilles" texte="Prier à l'aube, à midi, le soir" />}
           <Bloc lien="#/priere/couple" image={OUVERTURES['couple-31'].image} titre="Prier en couple" texte="Un jour, une prière, à deux" />
           <Bloc lien="#/priere/pour-quelqu-un" image="priere/priere-pour-un-malade" titre="Prier pour un proche" texte="Maladie, foyer, enfant, emploi" />
           <Bloc lien="#/priere/section/evangelisation" image="photos/prier-pour-un-ami" titre="Prier pour les perdus" texte="Avant d'évangéliser" />

@@ -54,7 +54,7 @@ export function pasDuJour() {
   const pas = (avecLecon ? [
     // Jour qui a sa narration : lire (le verset), méditer (le passage, puis la leçon), prier (le même passage).
     ref && ['verset', '#/' + cheminMontrer(ref) + '?journee=1', 'bible', 'Le verset du jour', ecrireReference(ref)],
-    ['meditation', '#/bible/meditation?journee=1', 'ampoule', 'Méditation du jour', f.lecon.titre],
+    ['meditation', '#/bible/meditation?journee=1', 'mediter', 'Méditation du jour', f.lecon.titre],
     tp && ['priere', '#/priere/jour/aujourdhui', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
   ] : [
     ref && ['verset', '#/' + cheminMontrer(ref) + '?journee=1', 'bible', 'Le verset du jour', ecrireReference(ref)],

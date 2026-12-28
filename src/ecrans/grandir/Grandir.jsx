@@ -224,7 +224,7 @@ export function Enseignements() {
     <div class="page mq">
       <section class="mq-prierehero ba-hero eg-hero">
         <img src="/assets/photos/grandir-pasteur-enseigne.webp" alt="" />
-        <div><h1>Enseignements</h1><p>Grandis avec Dieu,<br />une leçon à la fois.</p></div>
+        <div><h1>Leçons</h1><p>Grandis avec Dieu,<br />une leçon à la fois.</p></div>
       </section>
       <form class="ba-cherche" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur(); }} role="search">
         <Icone nom="recherche" taille={20} />
@@ -254,7 +254,7 @@ export function TousEnseignements() {
   const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
   return (
     <div class="page cat">
-      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .55), rgba(var(--voile-rgb), .9)), url(${PHOTOS_NIVEAUX[6]})` }}>
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .88), rgba(var(--voile-rgb), .96)), url(${PHOTOS_NIVEAUX[6]})` }}>
         <h1>Tous les enseignements</h1>
         <p class="niveau-page__sous">Par thème, par auteur, ou la liste complète</p>
         <p class="ligne__desc"><b>{ENSEIGNEMENTS.length} enseignements</b></p>
@@ -336,7 +336,7 @@ export function NiveauEnseignements({ id }) {
   const prochain = suite.find((x) => x.id === dernier && !estFait(x, lus, p)) || suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
   return (
     <div class="page niveau-page">
-      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .55), rgba(var(--voile-rgb), .9)), url(${PHOTOS_NIVEAUX[i]})` }}>
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .88), rgba(var(--voile-rgb), .96)), url(${PHOTOS_NIVEAUX[i]})` }}>
         <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
         <p class="niveau-page__sous">Niveau {i + 1} sur {NIVEAUX.length} · {n.nom}</p>
         <h1>{nomDe(n)}</h1>

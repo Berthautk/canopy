@@ -2,13 +2,13 @@
 // Au menu, elle ferme tout de suite. En pleine partie, elle met le jeu en pause et demande d'abord.
 (() => {
   const st = document.createElement('style');
-  st.textContent = `#croix{position:fixed;z-index:85;top:max(12px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:rgba(12,17,33,.72);color:#fff;cursor:pointer}
+  st.textContent = `#croix{position:fixed;z-index:85;top:max(12px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:rgba(10,44,134,.72);color:#fff;cursor:pointer}
 #croix:focus-visible,#feuille button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 /* place réservée à la croix dans les barres du haut */.v .h,.ma>.h{padding-right:46px}#hud{padding-right:64px!important}
 #feuille{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:20px;background:rgba(8,12,26,.72)}
-#feuille div{width:min(340px,100%);display:grid;gap:12px;padding:24px 20px;border-radius:22px;background:#142340;color:#fff;text-align:center;font:500 16px/1.45 Poppins,system-ui,sans-serif}
+#feuille div{width:min(340px,100%);display:grid;gap:12px;padding:24px 20px;border-radius:22px;background:#0A2C86;color:#fff;text-align:center;font:500 16px/1.45 Poppins,system-ui,sans-serif}
 #feuille h2{margin:0;font:700 24px/1.25 'Playfair Display',Georgia,serif;color:#fff}#feuille p{margin:0 0 4px}
-#feuille button{min-height:52px;border-radius:26px;border:0;font:700 16px Poppins,system-ui,sans-serif;cursor:pointer;background:#F2C879;color:#141c33}#feuille button+button{background:none;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}`;
+#feuille button{min-height:52px;border-radius:26px;border:0;font:700 16px Poppins,system-ui,sans-serif;cursor:pointer;background:#FFBE1A;color:#0A1F5C}#feuille button+button{background:none;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}`;
   document.head.append(st);
   const x = document.createElement('button'); x.id = 'croix'; x.type = 'button'; x.setAttribute('aria-label', 'Quitter le jeu');
   x.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
