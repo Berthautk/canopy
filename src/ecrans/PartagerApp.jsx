@@ -26,9 +26,9 @@ export function PartagerApp() {
       <h1>Fais connaître Yeshaya</h1>
       <p class="pa-intro">Une vidéo de 30 secondes pour inviter un ami, un nouveau converti, ta famille ou ton groupe.</p>
       <div class="pa-video">
-        {src ? <video src={src} controls autoplay playsinline poster="/partage/apercu.jpg?v=6" />
+        {src ? <video src={src} controls autoplay playsinline poster="/partage/apercu.jpg?v=7" />
           : <button type="button" onClick={voir} disabled={etat === 'charge'} aria-label={'Voir la vidéo, ' + POIDS}>
-            <img src="/partage/apercu.jpg?v=6" alt="" width="720" height="1280" /><i aria-hidden="true"><Icone nom="lecture" taille={34} /></i></button>}
+            <img src="/partage/apercu.jpg?v=7" alt="" width="720" height="1280" /><i aria-hidden="true"><Icone nom="lecture" taille={34} /></i></button>}
       </div>
       <div class="pa-actions">
         <button type="button" class="bouton bouton--or" onClick={envoyer} disabled={etat === 'charge'}><Icone nom="partager" taille={22} />{etat === 'charge' ? 'Je prépare la vidéo…' : 'Envoyer la vidéo'}</button>

@@ -11,7 +11,7 @@ import { sansPoint } from '../../outils/typographie.js';
 import { jourTexte } from '../../outils/jour.js';
 import { compter } from '../../donnees/mesure.js';
 import { useSignal } from '../../outils/signal.js';
-import { lectures } from '../../donnees/lectures.js';
+import { lectures, marquerOuvert } from '../../donnees/lectures.js';
 import { parcours } from '../../donnees/priere.js';
 import { estFait, placeEns, apresEns } from '../../donnees/suiteEns.js';
 import { chemin, dansMonChemin, finirDansChemin, enPaix } from '../../donnees/paix.js';
@@ -128,6 +128,7 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
   const noterFin = () => { d.noterFin(); finirDansChemin(d.x); };
   const partir = () => quitterVers('grandir');   // terminé, ou fermé : on revient là d'où l'on vient
   useConcentre();
+  useEffect(() => marquerOuvert(d.id), [d.id]);   // la liste montre où l'on en est, pour tous les enseignements
   const lance = useRef(false);
   useEffect(() => {   // « Continuer » reprend à la page où l'on s'était arrêté ; « Écouter » lance la voix
     if (lance.current) return; lance.current = true;

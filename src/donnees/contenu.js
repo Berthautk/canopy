@@ -85,6 +85,8 @@ export const suiteDuNiveau = (n) => {
 };
 // Où se trouve un enseignement : son niveau et son numéro (ENS3).
 export const numeroEns = (id) => { for (const n of NIVEAUX) { const s = suiteDuNiveau(n).find((x) => x.id === id); if (s) return { niv: n.id, nom: n.nom, num: s.num }; } return null; };
+// Le nom sous lequel un enseignement est gardé sur le téléphone (la page où l'on s'est arrêté, le dernier ouvert).
+export const cleEns = (x) => (x.type === 'nc' ? 'nouveau-converti-' + x.n : x.type === 'dj' ? 'decouvrir-jesus-' + x.n : x.id);
 export const lienDe = (x) => (x.type === 'nc' ? '#/grandir/nouveau-converti/' + x.n : x.type === 'dj' ? '#/grandir/decouvrir-jesus/' + x.n : '#/grandir/enseignement/' + x.id);
 export const ORIGINE_ENS = { nc: 'Nouveau converti · jour', dj: null };
 // Où se trouve un élément (leçon, jour…) dans la suite d'un niveau : { niveau, suite, i }.

@@ -7,7 +7,7 @@ import { chemin, monChemin } from '../../donnees/paix.js';
 import { sansPoint } from '../../outils/typographie.js';
 import { repriseLecture } from '../../composants/Lecteur.jsx';
 import { estFait, etapesDe, nomNiveau } from '../../donnees/suiteEns.js';
-import { nomAuteur, ENSEIGNEMENTS, AUDIOS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
+import { nomAuteur, ENSEIGNEMENTS, AUDIOS, NIVEAUX, suiteDuNiveau, lienDe, cleEns } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
@@ -99,17 +99,17 @@ function maLecon(lus, p, dernier, m) {
   // Sur un chemin vers la prière : ses enseignements d'abord.
   if (m?.suivante) return { x: m.suivante, ou: `${m.titre}, ${m.rang} sur ${m.total}`, part: m.faits / m.total, debut: !m.faits };
   const suites = NIVEAUX.map((n) => ({ n, suite: suiteDuNiveau(n) })).map((y) => ({ ...y, reste: y.suite.filter((x) => !estFait(x, lus, p)) }));
-  const ici = dernier && suites.find((y) => y.suite.some((x) => x.id === dernier));
+  const ici = dernier && suites.find((y) => y.suite.some((x) => cleEns(x) === dernier));
   const y = (ici?.reste.length && ici) || suites.find((z) => z.reste.length && z.reste.length < z.suite.length) || suites.find((z) => z.reste.length);
   if (!y) return null;
-  const x = y.reste.find((z) => z.id === dernier) || y.reste[0];
+  const x = y.reste.find((z) => cleEns(z) === dernier) || y.reste[0];
   const debut = !dernier && !lus.length && !(p.faits || []).length && !(p.dj || []).length;
   return { x, debut, ou: `${nomDe(y.n)}, ${y.suite.indexOf(x) + 1} sur ${y.suite.length}`, part: (y.suite.length - y.reste.length) / y.suite.length };
 }
 
 // Pour « Mon espace » : le niveau de la dernière leçon ouverte, sinon le premier commencé et pas fini.
 export function niveauEnCours(lus, p, dernier) {
-  const tous = NIVEAUX.map((n) => { const s = suiteDuNiveau(n); return { nom: nomDe(n), total: s.length, faits: s.filter((x) => estFait(x, lus, p)).length, ici: !!dernier && s.some((x) => x.id === dernier) }; });
+  const tous = NIVEAUX.map((n) => { const s = suiteDuNiveau(n); return { nom: nomDe(n), total: s.length, faits: s.filter((x) => estFait(x, lus, p)).length, ici: !!dernier && s.some((x) => cleEns(x) === dernier) }; });
   return tous.find((n) => n.ici && n.faits) || tous.find((n) => n.faits && n.faits < n.total) || tous.filter((n) => n.faits).pop() || null;
 }
 
@@ -128,7 +128,7 @@ function CarteLecon() {
   const p = useSignal(parcours), { lus, dernier } = useSignal(lectures), m = maLecon(lus, p, dernier, monChemin(useSignal(chemin)));
   if (!m || fermee === jourTexte()) return null;
   const { x, ou, part, debut } = m, fermer = () => { const j = jourTexte(); try { localStorage.setItem(CLE_CARTE, j); } catch { /* stockage indisponible */ } setFermee(j); };
-  const { partie = 0, total, etape, pages } = repriseLecture(x.type === 'nc' ? 'nouveau-converti-' + x.n : x.type === 'dj' ? 'decouvrir-jesus-' + x.n : x.id) || {};
+  const { partie = 0, total, etape, pages } = repriseLecture(cleEns(x)) || {};
   const reprise = partie >= 2 || pages > 0;
   return (
     <section class="lc-carte" aria-label="Ton prochain enseignement">
@@ -235,16 +235,17 @@ export function TousEnseignements() {
   );
 }
 
-const premier = (l, lus, p) => l.find((x) => !estFait(x, lus, p));
+// Où la personne en est : l'enseignement qu'elle a ouvert en dernier, s'il n'est pas terminé ; sinon le premier qui reste.
+const premier = (l, lus, p, dernier) => { const reste = l.filter((x) => !estFait(x, lus, p)); return reste.find((x) => cleEns(x) === dernier) || reste[0]; };
 const enseignements = (n) => `${n} enseignement${n > 1 ? 's' : ''}`;
 
 // La page d'un niveau : « Continuer », puis les étapes, en chemin. Rien d'autre. « Continuer » ouvre le premier enseignement qui n'est pas terminé.
 export function NiveauEnseignements({ id }) {
-  const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures), p = useSignal(parcours);
+  const n = NIVEAUX.find((x) => x.id === id), { lus, dernier } = useSignal(lectures), p = useSignal(parcours);
   useEffect(() => { if (n) try { localStorage.setItem('yeshaya:niveau-grandir', n.id); } catch { /* stockage indisponible */ } }, [id]);   // l'enseignement du jour suit le dernier niveau ouvert
   if (!n) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Niveau introuvable.</p></div>;
-  const etapes = etapesDe(n), ici = etapes.find((e) => premier(e.l, lus, p)), x = ici && premier(ici.l, lus, p), apres = NIVEAUX[NIVEAUX.indexOf(n) + 1];
-  const commence = etapes.some((e) => e.l.some((y) => estFait(y, lus, p)));
+  const etapes = etapesDe(n), ici = etapes.find((e) => e.l.some((y) => cleEns(y) === dernier && !estFait(y, lus, p))) || etapes.find((e) => premier(e.l, lus, p)), x = ici && premier(ici.l, lus, p, dernier), apres = NIVEAUX[NIVEAUX.indexOf(n) + 1];
+  const commence = (x && cleEns(x) === dernier) || etapes.some((e) => e.l.some((y) => estFait(y, lus, p)));
   return (
     <div class="page nv">
       {x ? <section class="nv-carte"><p>Étape {ici.num} sur {etapes.length}</p><h2>{sansPoint(x.titre)}</h2>
@@ -275,21 +276,21 @@ export function InfoNiveau({ id }) {
 // La page d'une étape : la liste de ses enseignements dans une seule carte, et « Continuer », toujours visible en bas.
 export const titreEtape = (id, k) => { const n = NIVEAUX.find((x) => x.id === id); return n && sansPoint(etapesDe(n)[k - 1]?.titre || nomNiveau(n)); };
 export function EtapeEnseignements({ id, k }) {
-  const n = NIVEAUX.find((x) => x.id === id), { lus } = useSignal(lectures), p = useSignal(parcours);
+  const n = NIVEAUX.find((x) => x.id === id), { lus, dernier } = useSignal(lectures), p = useSignal(parcours);
   useEffect(() => { if (n) try { localStorage.setItem('yeshaya:niveau-grandir', n.id); } catch { /* stockage indisponible */ } }, [id]);
   const etapes = n ? etapesDe(n) : [], e = etapes[k - 1];
   if (!e) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Étape introuvable.</p></div>;
-  const x = premier(e.l, lus, p), faits = e.l.filter((y) => estFait(y, lus, p)).length, apres = etapes[k], niv = NIVEAUX[NIVEAUX.indexOf(n) + 1];
+  const x = premier(e.l, lus, p, dernier), ouvert = !!x && cleEns(x) === dernier, faits = e.l.filter((y) => estFait(y, lus, p)).length, apres = etapes[k], niv = NIVEAUX[NIVEAUX.indexOf(n) + 1];
   return (
     <div class="page nv nv--etape">
       <p class="nv-compte" role="status">{faits} terminé{faits > 1 ? 's' : ''} sur {e.l.length}</p>
       <ol class="nv-liste">
         {e.l.map((y, i) => {
           const fait = estFait(y, lus, p);
-          return <li class={fait ? 'nv-fini' : y === x ? 'nv-ici' : ''}><a href={lienDe(y)}><i aria-hidden="true">{fait ? <Icone nom="verifie" taille={21} trait={3} /> : i + 1}</i><b>{sansPoint(y.titre)}{fait && <span class="lb-cache">, terminé</span>}</b><Icone nom="chevron" taille={22} /></a></li>;
+          return <li class={fait ? 'nv-fini' : y === x ? 'nv-ici' : ''}><a href={lienDe(y)}><i aria-hidden="true">{fait ? <Icone nom="verifie" taille={21} trait={3} /> : i + 1}</i><b>{sansPoint(y.titre)}{fait && <span class="lb-cache">, terminé</span>}{y === x && <small>{ouvert ? 'Tu en es ici' : faits ? 'Le prochain' : 'Commence ici'}</small>}</b><Icone nom="chevron" taille={22} /></a></li>;
         })}
       </ol>
-      <div class="nv-bas">{x ? <a class="mq-bouton" href={lienDe(x) + '?reprendre=1'}>{faits ? 'Continuer' : 'Commencer'} <Icone nom="chevron" taille={21} trait={2.6} /></a>
+      <div class="nv-bas">{x ? <a class="mq-bouton" href={lienDe(x) + '?reprendre=1'}>{faits || ouvert ? 'Continuer' : 'Commencer'} <Icone nom="chevron" taille={21} trait={2.6} /></a>
         : <a class="mq-bouton" href={apres ? `#/grandir/niveau/${id}/${apres.num}` : niv ? '#/grandir/niveau/' + niv.id : '#/grandir/enseignements'}>{apres ? 'Étape suivante' : niv ? 'Niveau suivant' : 'Mes enseignements'} <Icone nom="chevron" taille={21} trait={2.6} /></a>}</div>
     </div>
   );

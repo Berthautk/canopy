@@ -82,7 +82,7 @@ export function FlammeTemps({ part = 0, pause, finie, basculer, children }) {
   const TOUR = 2 * Math.PI * 54, T = basculer ? 'button' : 'div';
   return (
     <div class="ps-flamme" ref={moi}>
-      <T class={'ps-flamme__rond' + (pause ? ' ps-flamme__rond--pause' : '') + (finie ? ' ps-flamme__rond--finie' : '')} {...(basculer ? { type: 'button', onClick: basculer, 'aria-label': pause ? 'Reprendre le temps' : 'Mettre le temps en pause' } : { 'aria-hidden': true })}>
+      <T class={'ps-flamme__rond' + (pause ? ' ps-flamme__rond--pause' : '') + (finie ? ' ps-flamme__rond--finie' : '') + (pause ? '' : ' ps-flamme__rond--vive')} {...(basculer ? { type: 'button', onClick: basculer, 'aria-label': pause ? 'Reprendre le temps' : 'Mettre le temps en pause' } : { 'aria-hidden': true })}>
         <svg viewBox="0 0 116 116" fill="none" stroke-width="5" aria-hidden="true"><circle cx="58" cy="58" r="54" stroke="rgba(var(--blanc-rgb), .22)" />
           {part > 0 && <circle class="ps-flamme__temps" cx="58" cy="58" r="54" stroke="var(--or-sur-prune)" stroke-linecap="round" stroke-dasharray={TOUR} stroke-dashoffset={TOUR * (1 - Math.min(1, part))} transform="rotate(-90 58 58)" />}</svg>
         <FlammeJour taille={66} />

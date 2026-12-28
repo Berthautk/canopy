@@ -16,7 +16,7 @@ import { leJour } from '../../outils/jour.js';
 import { noterPriere } from '../../donnees/priere.js';
 import { compter } from '../../donnees/mesure.js';
 import { extraireCode, formaterCode } from '../../donnees/suivi.js';
-import { lien, mesHeures, heure, AUTRE, prenomDe, direHeure, creerLien, rejoindre, synchroniser, ouvrirPriere, finirPriere, maFinDuJour, autreAujourdhui, envoyerPlace, appeler, rouvrir, quitter, oublierArret, notifsPossibles, prevu, proposer, accepter, prochain, agenda, dureeNuit, minutesDe, NUIT, estNuit, nomSoiree, ficheSoiree, jourDe, fichierDe, activerNotifs, couperNotifs, fidelite } from '../../donnees/couple.js';
+import { lien, mesHeures, heure, AUTRE, prenomDe, direHeure, creerLien, rejoindre, synchroniser, ouvrirPriere, finirPriere, maFinDuJour, autreAujourdhui, envoyerPlace, appeler, rouvrir, quitter, oublierArret, notifsPossibles, prevu, proposer, accepter, prochain, agenda, dureeNuit, ordreSeance, minutesDe, NUIT, estNuit, nomSoiree, ficheSoiree, jourDe, fichierDe, activerNotifs, couperNotifs, fidelite } from '../../donnees/couple.js';
 
 const ID = 'couple-31';
 const BENEDICTION = "Que l’Éternel te bénisse, et qu’il te garde ! Que l’Éternel fasse luire sa face sur toi, et qu’il t’accorde sa grâce ! Que l’Éternel tourne sa face vers toi, et qu’il te donne la paix ! (Nombres 6.24-26)";
@@ -239,7 +239,8 @@ function JourCouple({ j, n, date, nuit = null, occuper }) {
   const noter = () => { if (aFaire) ouvrirPriere(numero, date); };
   useEffect(() => { const t = setTimeout(noter, 12000); return () => { clearTimeout(t); arreterVoix(); }; }, []);
   const ouvrir = (oui) => { occuper?.(oui); setPrier(oui); if (oui) { arreterVoix(); noter(); } };
-  const phases = j.phases.map((p, k) => ({ ...p, titre: a(p.titre), points: [...p.points.map((t) => a(t)), ...(normal && k === j.phases.length - 1 ? [BENEDICTION] : [])] }));
+  // Les nouvelles d'abord, puis la prière d'ouverture, puis les autres parties dans l'ordre que demande le thème du jour.
+  const { nouvelles, phases } = ordreSeance(j.phases.map((p, k) => ({ ...p, titre: a(p.titre), points: [...p.points.map((t) => a(t)), ...(normal && k === j.phases.length - 1 ? [BENEDICTION] : [])] })), normal, n);
   const lire = `${a(j.titre)} ` + (normal ? `Texte du jour, ${j.ref} : ${a(j.citation, true)} ${a(j.partage)} Ce que nous contemplons de Dieu : ${a(j.contemple)} À vous dire : ${a(j.question)}` : [j.intro, j.comment].filter(Boolean).map((t) => a(t)).join(' '));
   // Le premier écran : on lit ensemble, avant de prier.
   const ensemble = normal ? <>
@@ -264,10 +265,11 @@ function JourCouple({ j, n, date, nuit = null, occuper }) {
       {normal ? <a class="mq-ligne couv-suite cp-nous" href="#/priere/couple/nous"><Vignette image="f-accompagner" /><span><b>Notre couple</b><small>{l?.relie ? 'Rendez-vous, nuit de prière, fidélité' : 'Relier nos deux téléphones, choisir notre heure'}</small></span><Icone nom="chevron" taille={20} /></a>
         : <a class="bouton bouton--contour" href="#/priere/couple" style="width:100%;margin-top:14px">Retour</a>}
       <details class="couv-plus pq-texte"><summary>Tous les sujets d'aujourd'hui</summary>
+        <section class="pq-creneau"><h4 class="pq-moment">Avant de prier · Les nouvelles</h4><ul class="pq-liste">{nouvelles.map((t) => <li>{t}</li>)}</ul></section>
         {phases.map((p, k) => <section class="pq-creneau"><h4 class="pq-moment">{k + 1} · {p.titre}</h4>{p.refs && <p class="ligne__desc"><TexteRefs texte={p.refs} /></p>}<ul class="pq-liste">{p.points.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></section>)}
         {phases.some((p) => p.id === 'combat') && <p class="source-mention">Les prières de combat s'inspirent aussi de celles de l'évangéliste Sophonie Blaise, ministère Amoureux de Jésus, avec son autorisation.</p>}
         {j.lecture && <p class="pq-p"><b>Avant demain, lisez ensemble :</b> <TexteRefs texte={j.lecture} />.</p>}</details>
-      {prier && <SeanceCouple {...{ lire, ensemble, titre: a(j.titre), n: numero, cle: 'couple-' + (normal ? date : 'soiree-' + n), phases, c, lit, benit, normal, type: j.type, lecture: j.lecture, nuit, date, compte: aFaire, fermer: () => ouvrir(false) }} />}
+      {prier && <SeanceCouple {...{ lire, ensemble, nouvelles, titre: a(j.titre), n: numero, cle: 'couple-' + (normal ? date : 'soiree-' + n), phases, c, lit, benit, normal, type: j.type, lecture: j.lecture, nuit, date, compte: aFaire, fermer: () => ouvrir(false) }} />}
     </div>);
 }
 
@@ -296,31 +298,34 @@ export function ligneCouple() {
   return { sur: 'Prier en couple', titre: x ? (x.fin ? `${a} a prié, à ton tour` : `${a} est dans la prière`) : 'La prière d\'aujourd\'hui vous attend', icone: 'coeur', lien: '#/priere/couple' };
 }
 
-// Chaque phase s'ouvre par son propre écran, puis ses sujets viennent un par un.
+// L'ordre d'une séance : les nouvelles, le temps, la lecture, la prière d'ouverture, puis les autres parties.
+// Chaque partie s'ouvre par son propre écran, puis ses sujets viennent un par un. La prière d'ouverture tient sur un seul écran.
 const APPEL = {
-  ouverture: 'Déposez tout ce qui vous sépare de Dieu, et l\'un de l\'autre.', nouvelles: 'Racontez-vous ce que Dieu a fait.', louange: 'Ne demandez rien. Regardez à Dieu.', merci: 'Dites merci, chose après chose.',
+  ouverture: 'Déposez tout ce qui vous sépare de Dieu, et l\'un de l\'autre.', louange: 'Ne demandez rien. Regardez à Dieu.', merci: 'Dites merci, chose après chose.',
   foyer: 'Tenez-vous par la main, et priez l\'un pour l\'autre.', proches: 'Appelez chacun par son nom devant Dieu.', combat: 'Levez-vous. Priez à haute voix, avec autorité, au nom de Jésus-Christ. Votre ennemi n\'est jamais une personne.', cloture: 'Remettez tout à Dieu, et bénissez-vous.',
 };
 const RE_REF = /\s*\(((?:[123] )?[A-ZÉ][a-zéèêïëô]+ \d+[.:][^()]*)\)/;
+// La place envoyée à l'autre téléphone. Le décalage évite de mélanger ce nouvel ordre avec celui d'un téléphone pas encore mis à jour.
+const DECALE = 200, ORDRE = 2;
 const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
-function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, normal, type, lecture, nuit, date, compte: compte0, fermer }) {
-  const [compte] = useState(compte0), [lu, setLu] = useState(false);
+function SeanceCouple({ lire, ensemble, nouvelles, titre, n, cle, phases, c, lit, benit, normal, type, lecture, nuit, date, compte: compte0, fermer }) {
+  const [compte] = useState(compte0), [avant, setAvant] = useState(0), [choisi, setChoisi] = useState(null);   // avant de prier : 0 les nouvelles, 1 le temps, 2 la lecture
   useConcentre();
   useRetourFerme(fermer);
   const l = useSignal(lien), v = useSignal(voix), relie = !!l?.relie, autre = relie ? prenomDe(AUTRE[l.moi], c) : '', moi = relie ? prenomDe(l.moi, c) : '';
   // La liste complète : un écran d'entrée, puis les sujets de la phase. Le numéro « k » est le même sur les deux téléphones, quelle que soit la durée choisie.
-  const toutes = phases.flatMap((p, x) => [{ phase: x, entree: true }, ...p.points.map((t, y) => ({ phase: x, t, y }))]).map((s, k) => ({ ...s, k }));
+  const toutes = phases.flatMap((p, x) => [{ phase: x, entree: true }, ...(p.seul ? [] : p.points.map((t, y) => ({ phase: x, t, y })))]).map((s, k) => ({ ...s, k }));
   const courtes = toutes.filter((s) => s.entree || s.y < (phases[s.phase].id === 'combat' ? 3 : 1) || (normal && s.phase === phases.length - 1));
   const nb = (x) => x.filter((s) => !s.entree).length;
-  const [reprise, oublierReprise] = useState(() => { const p = lireProgres(cle); return p?.k > 0 && p.k < toutes.length && Date.now() - p.date < 864e5 ? p : null; });
+  const [reprise, oublierReprise] = useState(() => { const p = lireProgres(cle); return p?.ordre === ORDRE && p.k > 0 && p.k < toutes.length && Date.now() - p.date < 864e5 ? p : null; });
   const [reg, setReg] = useState(null), [k, setK] = useState(0), [reste, setReste] = useState(0), [fini, setFini] = useState(false), [pause, setPause] = useState(false);
   const [place, setPlace] = useState(null);
   const vu = useRef(-1), ici = useRef(null), corps = useRef();
   const slides = reg?.mode === 'courte' ? courtes : toutes, i = Math.max(0, slides.findIndex((s) => s.k >= k)), s = slides[i], p = phases[s.phase];
   const sujets = slides.filter((x) => !x.entree), num = sujets.indexOf(s) + 1, combat = p.id === 'combat';
   // Le temps d'un sujet : le même pour tous, ou, pendant une nuit, la part de sa phase dans la nuit entière.
-  const poids = (x) => (phases.some((y) => y.minutes) ? x.minutes || 0 : x.points.length), somme = phases.reduce((t, x) => t + poids(x), 0), dureePhase = (x, r) => (poids(phases[x]) / somme) * r.nuit;
+  const poids = (x) => (phases.some((y) => y.minutes) ? x.minutes || 0 : x.seul ? 0 : x.points.length), somme = phases.reduce((t, x) => t + poids(x), 0), dureePhase = (x, r) => (poids(phases[x]) / somme) * r.nuit;
   const temps = (x, r) => (!r || x.entree ? 0 : r.nuit ? Math.round((dureePhase(x.phase, r) * 60) / phases[x.phase].points.length) : r.min ? Math.round((r.min * 60) / nb(r.mode === 'courte' ? courtes : toutes)) : 0);
   const parSujet = temps(s, reg);
   // L'horaire de la phase, calculé sur les heures que le couple a choisies.
@@ -331,13 +336,13 @@ function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, no
   useEffect(() => { const t = (e) => { if (e.key === 'Escape') fermer(); }; addEventListener('keydown', t); return () => removeEventListener('keydown', t); }, []);
 
   // Où en est l'autre : demandé toutes les dix secondes, seulement pendant la prière.
-  ici.current = reg && !fini ? { jour: n, i: s.k, mode: reg.mode } : null;
+  ici.current = reg && !fini ? { jour: n, i: s.k + DECALE, mode: reg.mode } : null;
   const parler = async (envoi) => {
     if (!relie || document.hidden) return;
-    try { const d = await envoyerPlace(envoi); setPlace(d.place && d.place.jour === n && d.heure - d.place.quand < 90000 ? d.place : null); } catch { /* pas de réseau : chacun continue sur son téléphone */ }
+    try { const d = await envoyerPlace(envoi); setPlace(d.place && d.place.jour === n && d.heure - d.place.quand < 90000 ? { ...d.place, i: d.place.i >= DECALE ? d.place.i - DECALE : -1 } : null); } catch { /* pas de réseau : chacun continue sur son téléphone */ }
   };
   useEffect(() => { if (!relie) return; let tour = 0; parler(undefined); const t = setInterval(() => parler(ici.current && ++tour % 4 === 0 ? ici.current : undefined), 10000); return () => { clearInterval(t); envoyerPlace(null).catch(() => {}); }; }, [relie]);
-  useEffect(() => { if (reg && !fini) { garderProgres(cle, { k: s.k, reg }); parler(ici.current); } }, [k, reg, fini]);
+  useEffect(() => { if (reg && !fini) { garderProgres(cle, { k: s.k, reg, ordre: ORDRE }); parler(ici.current); } }, [k, reg, fini]);
   // L'autre a touché « Amen » : cet écran avance avec lui. S'il est bien plus loin, on propose seulement de le rejoindre.
   useEffect(() => {
     if (!reg || fini || !place || place.i <= vu.current) return;
@@ -356,33 +361,45 @@ function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, no
   const suivant = () => (i + 1 < slides.length ? aller(slides[i + 1].k) : terminer());
 
   // Même cadre que toutes les prières et toutes les leçons : l'avancement, « Retour », l'étape, la croix.
-  const enPriere = reg && !fini, reculer = () => (enPriere && i > 0 ? aller(slides[i - 1].k) : !reg && lu ? setLu(false) : fermer());
+  const enPriere = reg && !fini, reculer = () => { if (enPriere && i > 0) return aller(slides[i - 1].k); arreterVoix(); if (enPriere && choisi) return setReg(null); if (!reg && avant) return setAvant(avant - 1); fermer(); };
   const parle = (id) => v.id === id && v.lecture;
-  const tete = (nom) => <TetePas total={slides.length + 2} n={fini ? slides.length + 1 : reg ? i + 2 : lu ? 1 : 0} nom={nom} sous={titre} retour={reculer} fermer={fermer} />;
+  const tete = (nom) => <TetePas total={slides.length + 4} n={fini ? slides.length + 3 : reg ? i + 3 : avant} nom={nom} sous={titre} retour={reculer} fermer={fermer} />;
   const lue = (id) => v.id === id && v.termine;
   const Ecouter = ({ id, texte }) => <button type="button" class={'pas-bas__second' + (parle(id) ? ' pas-bas__second--on' : '')} onClick={() => (parle(id) ? arreterVoix() : lireAVoixHaute(id, [{ texte }]))}><Icone nom={parle(id) ? 'pause' : lue(id) ? 'rejouer' : 'son'} taille={20} /> {parle(id) ? 'Arrêter' : lue(id) ? 'Réécouter' : 'Écouter'}</button>;
   const Suite = ({ faire, halo, children }) => <button type="button" class={'pas-bas__suite' + (halo ? ' halo' : '')} onClick={faire}>{children} <Icone nom="chevron" taille={20} /></button>;
   const Avec = relie && reg && !fini && (() => { const ecart = place && slides.findIndex((x) => x.k >= place.i) - i; return <p class="cp-avec" aria-live="polite"><i class={place ? 'cp-point cp-point--ici' : 'cp-point'} />{place ? (ecart > 0 ? <><span>{autre} est plus loin.</span><button onClick={() => aller(place.i)}>Rejoindre</button></> : `${autre} prie avec toi`) : `${autre} n'est pas dans la prière`}</p>; })();
 
-  if (!reg && !lu && !reprise) return (
-    <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Lisez ensemble">{tete('Lisez ensemble')}
+  const enDirect = !reg && place && toutes[place.i];   // l'autre prie déjà : on peut le rejoindre tout de suite
+  const Rejoindre = () => enDirect && <button class="cp-choix cp-choix--or" onClick={() => commencer({ mode: place.mode, min: 0, ...(nuit && place.mode === 'complete' ? { nuit: dureeNuit(nuit), debut: nuit.debut } : {}) }, place.i)}><b>Rejoindre {autre}</b><small>{phases[enDirect.phase].titre}</small></button>;
+  // Prière arrêtée au milieu : la bonne étape et un seul bouton (sauf si l'autre prie déjà : on peut le rejoindre).
+  if (!reg && reprise && !enDirect) return <Reprendre sous={titre} ou={'Vous vous êtes arrêtés ici : ' + phases[toutes[reprise.k].phase].titre} retour={fermer} continuer={() => commencer(reprise.reg, reprise.k)} recommencer={() => { effacerProgres(cle); oublierReprise(null); }} />;
+  if (!reg && avant === 0) return (
+    <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Les nouvelles" key="nouvelles">{tete('Avant de prier')}
+      <div class="cp-corps cp-corps--choix"><h2>Les nouvelles</h2><p class="cp-phrase">Prenez d'abord des nouvelles l'un de l'autre.</p>
+        <Rejoindre />
+        <ul class="cp-nouvelles">{nouvelles.map((t) => <li>{t}</li>)}</ul></div>
+      <footer class="pas-bas"><Suite faire={() => setAvant(1)}>Suivant</Suite></footer></div>);
+  if (!reg && avant === 2) return (
+    <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Lisez ensemble" key="lecture">{tete('Lisez ensemble')}
       <div class="cp-corps" data-defile><section class="carte bloc cp-lecture pq-texte">{ensemble}</section></div>
-      <footer class="pas-bas"><Ecouter id="cp-lire" texte={lire} /><Suite halo={lue('cp-lire')} faire={() => { arreterVoix(); setLu(true); }}>Suivant</Suite></footer></div>);
+      <footer class="pas-bas"><Ecouter id="cp-lire" texte={lire} /><Suite halo={lue('cp-lire')} faire={() => commencer(choisi)}>Suivant</Suite></footer></div>);
   if (!reg) {
-    const enDirect = place && toutes[place.i];
-    // Prière arrêtée au milieu : la bonne étape et un seul bouton (sauf si l'autre prie déjà : on peut le rejoindre).
-    if (reprise && !enDirect) return <Reprendre sous={titre} ou={'Vous vous êtes arrêtés ici : ' + phases[toutes[reprise.k].phase].titre} retour={fermer} continuer={() => commencer(reprise.reg, reprise.k)} recommencer={() => { effacerProgres(cle); oublierReprise(null); }} />;
     const choix = type === 'nuit' ? [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : [['3 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 180 }], ['5 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 300 }]]), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ['Une heure', `${nb(courtes)} sujets`, { mode: 'courte', min: 60 }]]
       : [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : []), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ...(type === 'louange' ? [] : [['15 minutes', `${nb(courtes)} sujets`, { mode: 'courte', min: 15 }]]), ['30 minutes', `${nb(toutes)} sujets`, { mode: 'complete', min: 30 }], ['1 heure', `${nb(toutes)} sujets`, { mode: 'complete', min: 60 }]];
-    return <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Choisir la durée">{tete('Le temps')}<div class="cp-corps cp-corps--choix"><h2>Combien de temps avez-vous ?</h2>
-      {enDirect && <button class="cp-choix cp-choix--or" onClick={() => commencer({ mode: place.mode, min: 0, ...(nuit && place.mode === 'complete' ? { nuit: dureeNuit(nuit), debut: nuit.debut } : {}) }, place.i)}><b>Rejoindre {autre}</b><small>{phases[enDirect.phase].titre}</small></button>}
-      {reprise && <button class="cp-choix cp-choix--or" onClick={() => commencer(reprise.reg, reprise.k)}><b>Reprendre</b><small>{phases[toutes[reprise.k].phase].titre}</small></button>}
-      {choix.map(([t, d, r]) => <button class="cp-choix" onClick={() => commencer(r)}><b>{t}</b><small>{d}</small></button>)}</div></div>;
+    return <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Choisir la durée">{tete('Le temps')}<div class="cp-corps cp-corps--choix"><h2>Combien de temps <span class="insecable">avez-vous ?</span></h2>
+      <Rejoindre />
+      {choix.map(([t, d, r]) => <button class="cp-choix" onClick={() => { setChoisi(r); setAvant(2); }}><b>{t}</b><small>{d}</small></button>)}</div></div>;
   }
   if (fini) return <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Prière terminée">{tete('Terminé')}<div class="cp-corps cp-corps--centre"><Icone nom="priere" taille={46} />
     <h2>Amen !</h2><p class="cp-phrase">Dieu vous a entendus. {relie ? `${autre} verra que tu as terminé.` : 'Gardez ce moment dans votre cœur.'}</p>
     {lecture && <p class="cp-phrase cp-petit">Avant demain, lisez ensemble : {lecture}.</p>}</div>
     <footer class="pas-bas"><button class="pas-bas__suite" onClick={() => { fermer(); if (!normal) location.hash = '#/priere/couple'; }}>Terminer</button></footer></div>;
+
+  if (p.id === 'debut' && s.entree) return <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label={p.titre} key={s.k}>{tete(`Partie ${s.phase + 1} sur ${phases.length}`)}<div class="cp-corps cp-corps--centre">{Avec}
+    {horaire && <small class="cp-num">{horaire}</small>}<h2 class="cp-titre-phase">{p.titre}</h2><p class="cp-phrase"><b>{benit}</b> prie pour confier ce moment au Seigneur.</p>
+    <p class="cp-phrase cp-petit">Demande-lui d'être présent, de vous inspirer pendant la prière et de vous montrer ce que vous ne voyez pas.</p>
+    {p.seul && p.points[0] && <p class="cp-debut"><TexteRefs texte={p.points[0]} /></p>}</div>
+    <footer class="pas-bas"><Suite faire={suivant}>{p.seul ? 'Suivant' : 'Entrer'}</Suite></footer></div>;
 
   if (s.entree) return <div class={'cp-seance pas' + (combat ? ' cp-seance--combat' : '')} role="dialog" aria-modal="true" aria-label={p.titre} key={s.k}>{tete(`Partie ${s.phase + 1} sur ${phases.length}`)}<div class="cp-corps cp-corps--centre">{Avec}
     {horaire && <small class="cp-num">{horaire}</small>}<h2 class="cp-titre-phase">{p.titre}</h2><p class="cp-phrase">{APPEL[p.id]}</p>

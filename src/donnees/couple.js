@@ -181,3 +181,22 @@ export function fidelite(l = lien.valeur, mes = mesHeures.valeur, v = pq.valeur)
   const dernier = (r) => [...fini[r].values()].sort((a, b) => (a.date < b.date ? 1 : -1))[0] || null;
   return { semaine, moi, autre, a: (r, d) => fini[r].has(d), deux, semaineDeux: compter(semaine, deux), moisDeux: compter(mois, deux), mois: { mari: compter(mois, (d) => fini.mari.has(d)), epouse: compter(mois, (d) => fini.epouse.has(d)) }, dernier: { mari: dernier('mari'), epouse: dernier('epouse') } };
 }
+
+// ---------- L'ordre d'une prière à deux ----------
+// Les nouvelles se prennent avant de prier. Ensuite la prière d'ouverture vient toujours en premier ; après elle, le thème du jour décide :
+// la repentance (le plus souvent), la louange, ou l'action de grâce. Les textes ne changent pas, seulement leur place.
+const D_ABORD = {
+  louange: [2, 18, 23, 28, 30, 39, 46, 50, 53, 54, 58, 89, 97, 119, 120, 150, 156, 157, 160, 169, 170, 174, 175, 177, 178, 179, 187, 194, 198, 213, 215, 216, 217, 218, 223, 226, 231, 232, 237, 240, 242, 243, 244, 245, 298, 304, 312, 316, 333, 334, 335, 342, 344, 346, 347, 348, 349, 352, 353, 354, 357, 358, 359, 360, 364, 365],
+  merci: [1, 3, 6, 8, 10, 14, 16, 17, 19, 29, 49, 55, 56, 60, 63, 69, 72, 80, 83, 87, 96, 115, 136, 140, 148, 154, 164, 172, 180, 181, 185, 204, 211, 212, 221, 222, 224, 246, 249, 261, 273, 274, 276, 286, 293, 331, 341, 355, 356, 361],
+};
+const DE_REPENTANCE = /pardon|confess|purifie|mal fait/i;
+export function ordreSeance(phases, normal, n) {
+  const dites = phases.find((p) => p.id === 'nouvelles')?.points || [], nouvelles = ['Comment s\'est passée ta journée ?', ...dites], l = phases.filter((p) => p.id !== 'nouvelles');
+  if (!normal) return { nouvelles, phases: l.map((p, i) => (i ? p : { ...p, id: 'debut' })) };   // les soirées commencent déjà par la prière d'ouverture
+  const [o, ...suite] = l, i = o.points.findIndex((t) => !DE_REPENTANCE.test(t));
+  const debut = { id: 'debut', titre: 'Prière d\'ouverture', seul: true, points: i < 0 ? [] : [o.points[i]] }, repentance = { ...o, titre: 'Repentance', points: o.points.filter((_, k) => k !== i) };
+  const quoi = D_ABORD.louange.includes(n) ? 'louange' : D_ABORD.merci.includes(n) ? 'merci' : '';
+  if (!quoi) return { nouvelles, phases: [debut, repentance, ...suite] };
+  const tete = [suite.find((p) => p.id === quoi), suite.find((p) => p.id === (quoi === 'merci' ? 'louange' : 'merci'))];
+  return { nouvelles, phases: [debut, ...tete, repentance, ...suite.filter((p) => !tete.includes(p))] };
+}
