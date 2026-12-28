@@ -33,8 +33,10 @@ let dernierBloc = '';
 function suivre(el, rectMot) {
   if (el.closest('[data-sans-defilement]')) return;   // écrans en « scène » : l'image reste fixe
   // Lecture plein écran : c'est la zone de texte qui défile, pas la page.
-  const boite = el.closest('[data-defile]');
-  if (boite) {
+  let boite = el.closest('[data-defile]');
+  if (boite) {   // la carte défile ; si elle tient en entier, c'est la zone autour d'elle
+    const defile = (x) => x.scrollHeight > x.clientHeight + 1 && getComputedStyle(x).overflowY !== 'visible';
+    while (!defile(boite)) { boite = boite.parentElement?.closest('[data-defile]'); if (!boite) return; }
     const b = boite.getBoundingClientRect(), r = rectMot || el.getBoundingClientRect(), haut = b.top + 24, bas = b.bottom - 40;
     if (r.bottom > bas) boite.scrollBy({ top: Math.min(r.bottom - bas + 48, r.top - haut), behavior: 'smooth' });
     else if (r.top < haut) boite.scrollBy({ top: r.top - haut, behavior: 'smooth' });

@@ -15,6 +15,7 @@ import { voixChoisie } from './PriereDuJour.jsx';
 import { citer, sansPoint } from '../../outils/typographie.js';
 import { quitterVers } from '../../outils/routeur.js';
 import { LecteurConcentre, Couverture, repriseLecture, oublierLecture } from '../../composants/Lecteur.jsx';
+import { atelier } from '../grandir/pagesEns.jsx';
 import { aiPrie, journal, cleSujet, noterSujetPerso } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 
@@ -203,42 +204,17 @@ function MessageLie({ id }) {
 
 // L'enseignement d'un sujet de prière, sur le modèle UB David : objectifs, introduction, points numérotés,
 // les versets dans le fil du texte. On peut l'écouter. Aucun sujet de prière ici : ils viennent ensuite, un par un.
-function planLecon(l, titre) {
-  const blocs = [], pos = {};
-  const ajout = (cle, b) => { pos[cle] = blocs.length; blocs.push(b); };
-  ajout('titre', { texte: titre + '.' });
-  if (l.objectifs?.length) ajout('objectifs', { texte: 'Dans cet enseignement, tu vas apprendre\n' + l.objectifs.join('\n') });
-  if (l.introduction) ajout('intro', { texte: l.introduction });
-  l.sections.forEach((s, i) => {
-    ajout(`s${i}`, { texte: `Point ${s.numero}. ${s.titre}` });
-    s.blocs.forEach((b, j) => ajout(`s${i}b${j}`, b.verset ? { reference: b.verset } : { texte: b.texte || b.sous_titre + '.' }));
-  });
-  if (l.appel) ajout('appel', { texte: l.appel });
-  return { blocs, pos };
-}
 const ouvrirLecon = (id) => { const r = repriseLecture(id + '-lecon'); return { r, depart: r ? { partie: r.partie, etape: r.etape } : { depuisDebut: true } }; };
 function LeconPriere({ id, l, titre, lancer, lecture, setLecture }) {
-  const vid = id + '-lecon', va = useVoixActive(vid), { blocs, pos } = planLecon(l, titre), nb = l.sections.length;
+  const vid = id + '-lecon', a = atelier(useVoixActive(vid)), nb = l.sections.length;
+  a.chapitre({ etape: 'Pour commencer', titre: 'Pour commencer', dit: titre + '.', items: [
+    l.objectifs?.length && a.libre(<section class="lecteur__objectifs" {...a.lire({ texte: 'Dans cet enseignement, tu vas apprendre\n' + l.objectifs.join('\n') })}><h3>Dans cet enseignement, tu vas apprendre</h3>
+      <ul class="objectifs">{l.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>),
+    ...(l.introduction || '').split('\n\n').filter(Boolean).map(a.texte)] });
+  l.sections.forEach((s, i) => a.chapitre({ partie: i + 1, titre: s.titre, dit: `Point ${s.numero}. ${s.titre}`, items: s.blocs.map(a.bloc) }));
   return (
-        <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} continu={false} nbParties={nb} fermer={() => setLecture(null)} libelleFin="Terminer"
-          priere={{ ouvrir: () => { setLecture(null); lancer(); } }} finir={() => quitterVers('priere')}>
-          {l.objectifs?.length > 0 && (
-            <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Dans cet enseignement, tu vas apprendre</h3>
-              <ul class="objectifs">{l.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span><TexteRefs texte={o} /></span></li>)}</ul></section>
-          )}
-          {l.introduction && <div class="ens-intro" {...va(pos.intro)}>{l.introduction.split('\n\n').map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div>}
-          {l.sections.map((s, i) => (
-            <section class="section-ens lecon-priere__point" data-partie={i + 1}>
-              <h2 class="phase__titre ens-point" {...va(pos[`s${i}`])}><span class="phase__num">{s.numero}</span>{sansPoint(s.titre)}</h2>
-              {s.blocs.map((b, j) => {
-                const attr = va(pos[`s${i}b${j}`]);
-                return b.verset ? <div {...attr}><CarteCitation reference={b.verset} /></div>
-                  : b.sous_titre ? <h3 class="section-ens__sous" {...attr}>{sansPoint(b.sous_titre)}</h3>
-                  : <p class="section-ens__texte" {...attr}><TexteRefs texte={b.texte} /></p>;
-              })}
-            </section>
-          ))}
-        </LecteurConcentre>
+    <LecteurConcentre id={vid} titre={titre} blocs={a.blocs} depart={lecture} continu={false} nbParties={nb} fermer={() => setLecture(null)} libelleFin="Terminer"
+      priere={{ ouvrir: () => { setLecture(null); lancer(); } }} finir={() => quitterVers('priere')}>{a.pages}</LecteurConcentre>
   );
 }
 

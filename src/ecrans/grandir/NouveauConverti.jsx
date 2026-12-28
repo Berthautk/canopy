@@ -93,20 +93,20 @@ export function Parcours({ id, jour, ecouter, reprendre }) {
 // Les pages d'un jour ou d'un enseignement de Découvrir Jésus : l'introduction, les points, à retenir, la Bible, la prière, l'invitation, les questions, la décision.
 const paras = (t) => (Array.isArray(t) ? t : [t]).filter(Boolean);
 const composer = (j, cfg, decision) => (va, { Decision, questions }) => {
-  const a = atelier(va), nb = j.sections?.length || 0, jour = cfg.unite === 'Jour';
-  a.chapitre({ etape: 'Pour commencer', titre: 'Pour commencer', dit: `${avecPoint(j.titre)}\n${nomAuteur(j.auteur)}.`, items: [a.libre(<p class="ens-page__auteur">{nomAuteur(j.auteur)}</p>, 4), ...paras(j.sections ? j.introduction : j.texte).map(a.texte)] });
-  if (j.objectifs?.length) a.chapitre({ etape: 'Ce que tu vas découvrir', titre: jour ? "Aujourd'hui, tu vas découvrir" : 'Ce que tu vas découvrir', items: [{ mots: 60, v: () => <ul class="objectifs" {...a.lire({ texte: j.objectifs.join('\n') })}>{j.objectifs.map((o) => <li><Icone nom="verifie" taille={18} /><span>{o}</span></li>)}</ul> }] });
-  (j.sections || []).forEach((s, i) => a.chapitre({ partie: i + 1, sur: `Point ${i + 1} sur ${nb}`, titre: s.titre, dit: `Point ${i + 1}. ${avecPoint(s.titre)}`,
+  const a = atelier(va), jour = cfg.unite === 'Jour';
+  a.chapitre({ etape: 'Pour commencer', titre: 'Pour commencer', dit: `${avecPoint(j.titre)}\n${nomAuteur(j.auteur)}.`, items: [...paras(j.sections ? j.introduction : j.texte).map(a.texte), a.libre(<p class="ens-page__auteur">{nomAuteur(j.auteur)}</p>)] });
+  if (j.objectifs?.length) a.chapitre({ etape: 'Ce que tu vas découvrir', titre: jour ? "Aujourd'hui, tu vas découvrir" : 'Ce que tu vas découvrir', items: [{ v: () => <ul class="objectifs" {...a.lire({ texte: j.objectifs.join('\n') })}>{j.objectifs.map((o) => <li><Icone nom="verifie" taille={18} /><span>{o}</span></li>)}</ul> }] });
+  (j.sections || []).forEach((s, i) => a.chapitre({ partie: i + 1, titre: s.titre, dit: `Point ${i + 1}. ${avecPoint(s.titre)}`,
     items: paras(s.texte).map((t) => (t.startsWith('### ') ? a.sous(t.slice(4)) : t.startsWith('> ') ? a.verset(t.slice(2)) : a.texte(t))) }));
   if (j.conclusion) a.chapitre({ etape: 'Pour conclure', titre: 'Pour conclure', items: paras(j.conclusion).map(a.texte) });
-  if (j.retenir?.length) a.chapitre({ etape: 'À retenir', titre: 'À retenir', items: j.retenir.map((t) => ({ mots: t.split(' ').length + 3, v: () => <p class="ens-page__retenir" {...a.lire({ texte: t })}><Icone nom="verifie" taille={20} trait={2.6} /><span><TexteRefs texte={t} /></span></p> })) });
+  if (j.retenir?.length) a.chapitre({ etape: 'À retenir', titre: 'À retenir', items: j.retenir.map((t) => ({ v: () => <p class="ens-page__retenir" {...a.lire({ texte: t })}><Icone nom="verifie" taille={20} trait={2.6} /><span><TexteRefs texte={t} /></span></p> })) });
   if (j.memoriser) a.chapitre({ etape: 'À retenir', titre: 'Un verset à apprendre par cœur', items: [a.verset(j.memoriser)] });
   if (j.versets.length) a.chapitre({ etape: 'À lire dans la Bible', titre: 'À lire dans la Bible', items: j.versets.map(a.verset) });
   a.chapitre({ etape: 'Pour réfléchir', titre: 'Pour réfléchir', items: [a.texte(j.question)] });
   if (j.priere) a.chapitre({ etape: 'Prier', titre: j.decision ? 'Prière pour recevoir Jésus' : 'Prière', items: [j.decision && a.texte('Si tu le désires de tout ton cœur, dis cette prière à Dieu, avec tes propres mots si tu préfères.'), a.texte(j.priere)] });
   chapitresAppel(a, { ...j, id: j.vid });
   questions.forEach((q, i) => a.chapitre({ etape: 'As-tu bien compris ?', titre: 'As-tu bien compris ?', muet: true, items: [a.libre(<><p class="ens-page__sur">Question {i + 1} sur {questions.length}</p>{q}</>)] }));
-  if (j.pratique) a.chapitre({ etape: 'Ma décision', titre: jour ? "À vivre aujourd'hui" : 'À vivre cette semaine', items: [a.texte(j.pratique), a.libre(<Decision />, 10)] });
+  if (j.pratique) a.chapitre({ etape: 'Ma décision', titre: jour ? "À vivre aujourd'hui" : 'À vivre cette semaine', items: [a.texte(j.pratique), a.libre(<Decision />)] });
   if (j.partage) a.chapitre({ etape: 'Parles-en', titre: 'Parles-en', items: [a.texte(j.partage)] });
   if (j.decision && decision) a.chapitre({ etape: 'Ma vie à Jésus', titre: 'Ta vie à Jésus', muet: true, items: [a.libre(<p class="section-ens__texte">Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>)] });
   return a;

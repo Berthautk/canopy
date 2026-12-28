@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icone, Embleme, FlammeJour } from '../../composants/Icone.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
-import { LecteurConcentre, repriseLecture, oublierLecture, departDe } from '../../composants/Lecteur.jsx';
+import { LecteurConcentre, repriseLecture, oublierLecture, departDe, ouEnEst } from '../../composants/Lecteur.jsx';
 import { useConcentre, useRetourFerme } from '../../composants/PileCartes.jsx';
 import { retour, quitterVers, remplacerPlein, oublierOrdre } from '../../outils/routeur.js';
 import { sansPoint } from '../../outils/typographie.js';
@@ -162,7 +162,7 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
         <p class="ouv__ou">{ch || place ? <>{ch ? ch.m.titre : sansPoint(place.etape.titre)}, <span class="insecable">{ch ? ch.rang : place.rang} sur {ch ? ch.m.total : place.etape.l.length}</span></> : d.ou || 'Enseignement'}</p>
         <h1>{sansPoint(d.titre)}</h1>
         <p class="ouv__phrase">{d.phrase}</p>
-        <p class="ouv__duree">{r ? `Tu t'es arrêté${r.partie ? ' au point ' + r.partie + ' sur ' + d.nb : ' au début'}` : `${d.minutes} min, en ${d.nb} point${d.nb > 1 ? 's' : ''}${d.lu ? '. Déjà terminé' : ''}`}</p>
+        <p class="ouv__duree">{r ? `Tu t'es arrêté${ouEnEst(r, d.nb)}` : `${d.minutes} min, en ${d.nb} point${d.nb > 1 ? 's' : ''}${d.lu ? '. Déjà terminé' : ''}`}</p>
         <div class="ouv__deux">
           <button type="button" class="ouv__son" onClick={() => setLecture({ ...departDe(r), voix: true })} aria-label="Écouter l'enseignement"><Icone nom="son" taille={26} /></button>
           <button type="button" class="mq-bouton" onClick={() => setLecture(departDe(r))}>{r ? 'Continuer' : d.lu ? 'Relire' : 'Commencer'} <Icone nom="chevron" taille={21} trait={2.6} /></button>

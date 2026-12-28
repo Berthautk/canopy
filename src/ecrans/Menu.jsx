@@ -24,11 +24,11 @@ export function MenuPlus() {
       </nav>
       <h2 class="mn-titre">Yeshaya</h2>
       <div class="mn-bloc">
+        {ily('annonce') && <Rang lien={GENRES.annonce.route} icone="annonce" couleur="orange" titre="Annonces" texte="Les nouvelles de l'équipe" />}
+        {ily('temoignage') && <Rang lien={GENRES.temoignage.route} icone="radio" couleur="bleu" titre="Témoignages de l'équipe" texte="Des vies changées par Jésus" />}
         <Rang lien="jouer" icone="puzzle" couleur="vert" titre="Jeux bibliques" texte="Seul, en famille, en groupe" />
         <Rang lien="partager" icone="partager" couleur="rose" titre="Partager Yeshaya" texte="Envoyer l'application à un ami" />
         <Rang lien="parametres" icone="reglages" couleur="ardoise" titre="Réglages et aide" texte="Texte, voix, nous écrire" />
-        {ily('annonce') && <Rang lien={GENRES.annonce.route} icone="annonce" couleur="orange" titre="Annonces" texte="Les nouvelles de l'équipe" />}
-        {ily('temoignage') && <Rang lien={GENRES.temoignage.route} icone="radio" couleur="bleu" titre="Témoignages de l'équipe" texte="Des vies changées par Jésus" />}
       </div>
     </div>
   );

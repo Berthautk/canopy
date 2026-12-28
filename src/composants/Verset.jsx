@@ -72,20 +72,22 @@ export function CarteVerset({ reference }) {
 
 // Carte de verset au style des maquettes : fond vert d'eau, grands guillemets dorés, texte en italique, pastille de référence.
 // Un toucher sur la carte montre ses actions (Montrer, Partager, Favori) ; la pastille ouvre le passage dans la Bible.
-export function CarteCitation({ reference, phrase }) {
+// « dabord » : dans un enseignement, la référence vient en premier, soulignée, puis le verset.
+export function CarteCitation({ reference, phrase, dabord }) {
   const etat = usePassage(reference, phrase);
   const notes = useSignal(annotations);
   const [actions, setActions] = useState(false);
   const r = etat.ref;
   const cle = r ? cleVerset(r.code, r.c, r.v) : null;
   const favori = cle && notes[cle]?.favori;
+  const ou = <a class="cite__ref" href={r ? '#/' + cheminLire(r) : undefined}>{r ? ecrireReference(r) : reference}</a>;
   return (
-    <figure class={'cite' + (actions ? ' cite--ouverte' : '')}>
-      <span class="cite__guillemet" aria-hidden="true">“</span>
+    <figure class={'cite' + (dabord ? ' cite--dabord' : '') + (actions ? ' cite--ouverte' : '')}>
+      {dabord ? ou : <span class="cite__guillemet" aria-hidden="true">“</span>}
       <blockquote class="cite__texte" onClick={() => etat.texte && setActions(!actions)}>
         {etat.erreur ? etat.erreur : etat.chargement ? 'Chargement du verset…' : '« ' + citer(etat.texte) + ' »'}
       </blockquote>
-      <a class="cite__ref" href={r ? '#/' + cheminLire(r) : undefined}>{r ? ecrireReference(r) : reference}</a>
+      {!dabord && ou}
       {actions && etat.texte && (
         <div class="cite__actions">
           <a class="cite__action" href={'#/' + cheminMontrer(r)}><Icone nom="agrandir" taille={16} /> Montrer</a>

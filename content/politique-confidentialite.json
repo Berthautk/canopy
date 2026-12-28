@@ -1,7 +1,7 @@
 {
- "version": 8,
+ "version": 9,
  "version_consentement": 3,
- "date": "26 décembre 2026",
+ "date": "28 décembre 2026",
  "contact": "yeshaya61@gmail.com",
  "resume": [
   "Yeshaya est gratuit, sans publicité et sans compte. Votre profil, votre journal, vos notes et votre progression restent sur votre téléphone.",
@@ -20,6 +20,7 @@
    [
     "Votre prénom et votre photo de profil, votre journal de prière, vos notes, surlignages et favoris, vos réponses aux quiz, votre progression, vos réglages et vos téléchargements sont enregistrés uniquement dans la mémoire de votre téléphone (stockage de l'application). Nous n'y avons pas accès et ils ne sont jamais envoyés.",
     "La sauvegarde (Paramètres → Mes données) crée un fichier sur votre téléphone ; vous seul décidez où le conserver.",
+    "Ce fichier contient aussi vos conversations et leurs clés : une personne qui l'obtient pourrait lire vos messages. Ne le donnez à personne.",
     "Ces données sont effacées si vous supprimez les données de l'application ou la désinstallez."
    ]
   ],
@@ -54,6 +55,9 @@
     "Si vous utilisez « Demander la prière », votre message nous est transmis avec, si vous le souhaitez, votre prénom et un moyen de vous recontacter. Un sujet de prière peut révéler vos convictions religieuses ou votre santé : nous ne le recevons qu'avec votre accord explicite, donné en cochant la case prévue avant l'envoi.",
     "Il en est de même avec « Nous écrire » : votre témoignage, une demande d'accompagnement, une demande de Bible ou de livre, ou une question. Votre témoignage n'est partagé que si vous cochez la case prévue, et toujours sans votre nom ni votre contact.",
     "Votre message sert uniquement à prier pour vous, à vous accompagner et, si vous le demandez, à vous répondre. Il n'est lu que par le responsable de Yeshaya. Il est supprimé au plus tard 12 mois après réception, ou plus tôt sur simple demande.",
+    "Quand la messagerie est ouverte, la réponse peut venir dans l'application, à la page « Mes messages ». À l'envoi, votre téléphone crée une clé secrète. Elle seule permet de lire la conversation. Elle reste sur votre téléphone ; le serveur la reçoit pour vérifier votre accès, mais n'en garde qu'une empreinte, qui ne permet pas de la retrouver. Le serveur garde votre message, nos réponses et les vôtres. Aucun autre utilisateur ne peut les lire.",
+    "Aucune notification ne montre le contenu d'une réponse : seul un point apparaît sur la cloche, dans l'application. Une personne qui ouvre l'application sur votre téléphone peut lire vos messages.",
+    "Vous pouvez effacer une conversation à tout moment : ouvrez-la, puis touchez « Effacer cette conversation ». Votre message et les réponses sont alors effacés du serveur et de votre téléphone.",
     "Base légale : votre consentement explicite, que vous pouvez retirer en nous demandant de supprimer votre message."
    ]
   ],
@@ -75,7 +79,7 @@
   [
    "Durées de conservation",
    [
-    "Comptages d'utilisation : conservés sous forme de totaux par jour, tant qu'ils sont utiles à l'amélioration de l'application. Le nombre de personnes connectées est conservé par minute pendant 10 jours seulement. Demandes de prière et messages : 12 mois au plus. Données sur votre téléphone : tant que vous ne les effacez pas."
+    "Comptages d'utilisation : conservés sous forme de totaux par jour, tant qu'ils sont utiles à l'amélioration de l'application. Le nombre de personnes connectées est conservé par minute pendant 10 jours seulement. Demandes de prière, messages et réponses : 12 mois au plus sur le serveur. La copie gardée sur votre téléphone y reste jusqu'à ce que vous l'effaciez. Données sur votre téléphone : tant que vous ne les effacez pas."
    ]
   ],
   [
@@ -85,6 +89,7 @@
     "Votre carnet de suivi : dans l'application, ouvrez « Accompagner », puis « Mon berger et mon code », puis « Arrêter le lien avec mon berger » ou « Tout effacer de ce téléphone ». Vos réponses sont effacées aussitôt du serveur.",
     "Prier en couple : ouvrez « Prier en couple », puis « Notre couple », puis « Relié avec… », puis « Couper le lien ». Vos heures de prière sont effacées aussitôt du serveur.",
     "Une demande de prière ou un message, ou si vous n'avez plus l'application : écrivez à {contact} avec le titre « Supprimer mes données Yeshaya ». Donnez le prénom utilisé et la date approximative de l'envoi, ou le code de votre suivi, pour que nous puissions retrouver ce qu'il faut effacer.",
+    "Une conversation : dans « Mes messages », ouvrez-la, puis touchez « Effacer cette conversation ». Si vous l'avez envoyée avant l'ouverture de la messagerie, écrivez-nous.",
     "Le comptage de visites : arrêtez-le dans Paramètres → Compter ma visite. Ce qui est seulement sur votre téléphone disparaît quand vous effacez les données de l'application ou quand vous la désinstallez."
    ]
   ],

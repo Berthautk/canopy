@@ -169,7 +169,7 @@ export function chapitresAppel({ chapitre, texte, verset, libre }, e) {
   const f = finDe(e), b = (x) => (x.reference ? verset(x.reference) : texte(x.texte));
   chapitre({ etape: 'La paix avec Dieu', titre: f.titre, items: [e.appel && texte(e.appel), ...f.blocs.map(b), libre(<BoutonPaix e={e} />)] });
   chapitre({ etape: TITRE_EXAMEN, titre: TITRE_EXAMEN, items: [texte(EXAMEN), e.examen && texte(e.examen), texte(PARDON), verset('1 Jean 1:9')] });
-  chapitre({ etape: 'Ne marche pas seul', titre: TITRE_SEUL, items: [texte(SEUL), libre(<NousEcrire />, 34)] });
+  chapitre({ etape: 'Ne marche pas seul', titre: TITRE_SEUL, items: [texte(SEUL), libre(<NousEcrire />)] });
 }
 
 // Les trois raisons de nous écrire, d'abord pour grandir dans la foi.

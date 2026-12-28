@@ -128,14 +128,14 @@ function CarteLecon() {
   const p = useSignal(parcours), { lus, dernier } = useSignal(lectures), m = maLecon(lus, p, dernier, monChemin(useSignal(chemin)));
   if (!m || fermee === jourTexte()) return null;
   const { x, ou, part, debut } = m, fermer = () => { const j = jourTexte(); try { localStorage.setItem(CLE_CARTE, j); } catch { /* stockage indisponible */ } setFermee(j); };
-  const { partie = 0, total } = repriseLecture(x.type === 'nc' ? 'nouveau-converti-' + x.n : x.type === 'dj' ? 'decouvrir-jesus-' + x.n : x.id) || {};
-  const reprise = partie >= 2;
+  const { partie = 0, total, etape, pages } = repriseLecture(x.type === 'nc' ? 'nouveau-converti-' + x.n : x.type === 'dj' ? 'decouvrir-jesus-' + x.n : x.id) || {};
+  const reprise = partie >= 2 || pages > 0;
   return (
     <section class="lc-carte" aria-label="Ton prochain enseignement">
       <button type="button" class="lc-carte__x" onClick={fermer} aria-label="Fermer pour aujourd'hui"><Icone nom="fermer" taille={20} trait={2.4} /></button>
       <p class="lc-carte__sur">{reprise ? 'Continue ton enseignement' : 'Ton prochain enseignement'}</p>
       <h2>{x.titre}</h2>
-      <p>{ou}{reprise ? ` · point ${partie}${total ? ' sur ' + total : ''}` : ''}</p>
+      <p>{ou}{reprise ? pages ? ` · page ${Math.min(etape + 1, pages)} sur ${pages}` : ` · point ${partie}${total ? ' sur ' + total : ''}` : ''}</p>
       <i class="lc-carte__part" aria-hidden="true"><u style={{ width: Math.max(2, part * 100) + '%' }} /></i>
       <div class="lc-carte__deux"><a class="mq-bouton" href={lienDe(x) + '?reprendre=1'}>{debut ? 'Commencer' : 'Continuer'} <Icone nom="chevron" taille={20} trait={2.6} /></a>
         <a class="lc-carte__son" href={lienDe(x) + '?ecouter=1'} aria-label="Écouter l'enseignement"><Icone nom="son" taille={24} /></a></div>

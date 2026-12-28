@@ -1675,10 +1675,6 @@ section.ac2-tete, .acn .ac2-tete, .me-profil { background: var(--degrade-prune);
 .pas .ps-cadre h2 { font-family: var(--police-serif); font-size: 1.45rem; line-height: 1.2; margin-bottom: 8px; }
 .pas .ps-cadre p { font-style: normal; font-size: 1.14rem; line-height: 1.6; }
 .prier-plein.pas .ps-defile { padding-top: 12px; }
-.pas-lecon { padding-top: 18px !important; }
-.pas-lecon > .phase__titre { font-family: var(--police-serif); font-size: 1.5rem; line-height: 1.2; }
-.pas-lecon .meditation__q { font-size: 1.25rem; font-weight: 700; line-height: 1.4; color: var(--titre); margin: 0 0 14px; }
-.pas-lecon textarea { width: 100%; box-sizing: border-box; }
 .pas-image { display: block; width: 100%; max-height: 200px; object-fit: cover; border-radius: 14px; margin: 0 0 12px; }
 .couv__champ { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; }
 .couv .pj-choix { margin: 0; }
@@ -2069,9 +2065,6 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 .pas-tete__ou b { font: 800 1.03rem/1.24 var(--police-titre); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-wrap: balance; }
 .pas-pages { left: 16px; right: 16px; max-height: 62dvh; overflow-y: auto; overscroll-behavior: contain; }
 .pas-pages button { text-align: left; } .pas-pages i { flex: none; width: 26px; font-style: normal; font-weight: 700; color: #65557A; } .pas-pages [aria-current] { background: #F1E7FF; font-weight: 800; }
-.pas-lecon:not(.frm) > .phase__titre { margin: 4px 0 10px; font: 700 1.69rem/1.2 var(--police-serif); color: var(--accent-texte); text-wrap: balance; }
-.pas-lecon:not(.frm) .section-ens__texte { font: 450 1.16rem/1.62 var(--police-serif); }
-.pas-lecon .meditation__q { font: 600 1.31rem/1.42 var(--police-serif); }
 .temps__petit { color: var(--blanc); margin: 6px auto 0; }
 
 /* Les leçons voisines */
@@ -2089,8 +2082,6 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 .pv__image img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .pv .mq-ligne { min-height: 68px; border-radius: 18px; } .pv .mq-ligne b { font-size: 1.03rem; }
 @media (max-height: 620px) { .pv__image { width: 128px; height: 160px; } }
-/* Une page de lecture : le texte directement sur le fond, sans cadre. */
-:root .lecteur__corps .pas-lecon.section-ens:not(.frm) { margin-top: 0; padding: 14px 8px 18px !important; border: 0; border-radius: 0; background: none; box-shadow: none; }
 .lc-alire { display: grid; gap: 10px; margin-top: 16px; } .lc-alire .mq-titre { margin: 0; }
 /* « Combien de temps as-tu ? » à la fin d'une page claire : le bouton choisi est plein, l'autre a un bord visible */
 .lecteur__fin .pj-choix button { color: var(--texte); border: 2px solid var(--bord); background: var(--surface); }
@@ -2243,21 +2234,44 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 .ouv__deux { display: flex; gap: 12px; } .ouv__deux .mq-bouton { flex: 1; width: auto; min-height: 64px; margin: 0; font-size: 1.15rem; } .ouv__son { flex: none; display: grid; place-items: center; width: 64px; height: 64px; border: 0; border-radius: 18px; background: rgba(var(--blanc-rgb), .17); color: var(--blanc); }
 @media (max-height: 640px) { .ouv__photo { height: 30vh; } .ouv h1 { font-size: 1.7rem; } .ouv__phrase { font-size: 1.08rem; } }
 .ouv-attente { padding: 14px 16px; } .ouv-attente p { margin: 24px 4px; } .ouv-attente .pas-rond { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--surface-2); color: var(--accent-texte); }
-/* Une idée par page */
-:root .lecteur__corps .ens-page.section-ens { padding: 6px 8px 20px !important; }
-.ens-page > div > .phase__titre { margin: 4px 0 14px; font: 700 1.62rem/1.2 var(--police-serif); color: var(--accent-texte); text-wrap: balance; }
-.ens-page--suite > div > .phase__titre { margin-bottom: 12px; font-size: 1.16rem; line-height: 1.3; }
-.ens-page__sur { margin: 0 0 2px; font: 700 .9rem/1.4 var(--police-titre); color: var(--texte-doux); } .ens-page__avant { margin: 2px 0 8px; font: italic 450 1.06rem/1.5 var(--police-serif); color: var(--texte-doux); }
-.lecteur__corps .ens-page__sous { margin: 0 0 8px; padding: 0; border: 0; font: 800 1.18rem/1.3 var(--police-titre); color: var(--titre); }
-.lecteur__corps .ens-page__image { display: block; width: 100%; height: clamp(96px, 19vh, 170px); margin: 0 0 14px; border-radius: 20px; object-fit: cover; object-position: center 22%; }
-.lecteur__corps .ens-page .section-ens__texte { margin: 0 0 14px; font: 450 1.2rem/1.62 var(--police-serif); color: var(--texte); } .ens-page .section-ens__refs { font: 600 .92rem/1.5 var(--police-titre); }
-.ens-page__auteur { margin: -8px 0 14px; font: 600 .95rem/1.4 var(--police-titre); color: var(--texte-doux); }
+/* ===== La page de lecture d'une leçon : tout l'écran, le nom en étiquette, le titre en grand, une grande carte qui défile ===== */
+.lecteur.pas > .pas-traits--serres { gap: 3px; }
+.lecteur.pas > .pas-tete:has(+ .lecteur__corps--pl) { padding: 10px 14px 8px; } .lecteur.pas:has(> .lecteur__corps--pl) > .pas-traits { padding-left: 15px; padding-right: 15px; }
+.lecteur:has(> .lecteur__corps--pl) > .pas-tete > .pas-rond { width: 50px; height: 50px; border: 1px solid var(--contour); border-radius: 18px; background: var(--surface); color: var(--accent-texte); }
+.lecteur:has(> .lecteur__corps--pl) > .pas-tete > .pas-tete__ou b { color: var(--texte-doux); }
+.lecteur__corps--pl { min-height: 0; display: flex; flex-direction: column; overflow: hidden; padding: 6px 14px 0; line-height: 1.6; }
+.pl-nom { flex: none; margin: 0 5px 10px; } .pl-nom span { display: inline-block; padding: 8px 15px; border-radius: 18px; background: var(--banniere-prune); color: var(--or-sur-prune); font: 700 .92rem/1.25 var(--police-titre); }
+.lecteur__corps--pl > .pas-ecran:not([hidden]) { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.pl { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.pl-titre { flex: none; margin: 0 6px 16px; font: 800 1.75rem/1.17 var(--police-titre); letter-spacing: -.02em; color: var(--texte); text-wrap: balance; }
+.pl-carte { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 19px 18px 30px; border: 1px solid var(--contour); border-radius: 28px 28px 0 0; background: var(--surface); color: var(--texte); font: 450 1.0625rem/1.68 var(--police-titre); }
+.lecteur__corps--tout { overflow-y: auto; } .lecteur__corps--tout > .pas-ecran:not([hidden]), .lecteur__corps--tout .pl { flex: 1 0 auto; } .lecteur__corps--tout .pl-carte { flex: 1 0 auto; overflow: visible; }
+.lecteur__corps--pl .lecteur__fin { margin: 4px 0 20px; }
+.lecteur:has(> .lecteur__corps--pl) > .pas-bas { padding: 16px 14px calc(env(safe-area-inset-bottom, 0px) + 18px); border-top: 1px solid var(--contour); } .lecteur:has(> .lecteur__corps--pl) > .lect-continue { border-top: 1px solid var(--contour); padding-top: 10px; } .lecteur > .lect-continue + .pas-bas.pas-bas { padding-top: 8px; border-top: 0; }
+.lecteur:has(> .lecteur__corps--pl) > .pas-bas button { min-height: 62px; border-radius: 22px; font-size: 1.09rem; white-space: nowrap; } .lecteur:has(> .lecteur__corps--pl) > .pas-bas .pas-bas__second { flex: 1; min-width: 0; padding: 0 8px; } .lecteur:has(> .lecteur__corps--pl) > .pas-bas .pas-bas__suite { flex: 1.72; min-width: 0; font-size: 1.16rem; }
+.lecteur:has(> .lecteur__corps--pl) > .page-ecoutee { border-top: 1px solid var(--contour); padding-top: 10px; } .lecteur > .page-ecoutee + .lect-continue.lect-continue { border-top: 0; padding-top: 2px; }
+/* dans la carte : le verset (référence soulignée, barre dorée), puis le texte */
+.pl-carte .section-ens__texte, .pl-carte .frm-p { margin: 0 0 18px; font: 450 1.0625rem/1.68 var(--police-titre); color: var(--texte); }
+.pl-carte .meditation__q { margin: 0 0 14px; font: 700 1.2rem/1.42 var(--police-titre); color: var(--titre); } .pl-carte textarea { width: 100%; box-sizing: border-box; }
+.pl-carte :is(.cite, .passage-cite) { display: block; margin: 0 0 22px; padding: 1px 0 1px 15px; border: 0; border-left: 4px solid var(--flamme-2); border-radius: 0; background: none; box-shadow: none; color: var(--texte); text-align: left; }
+.pl-carte .passage-cite { display: flex; flex-direction: column; } .pl-carte .passage-cite__ref { order: -1; align-self: flex-start; } .pl-carte .passage-cite__ref svg, .pl-carte .cite__guillemet { display: none; }
+.pl-carte :is(.cite__ref, .passage-cite__ref), .pl-carte .ens-page__rappel a { display: inline-block; margin: 0 0 9px; padding: 0 0 1px; border: 0; border-bottom: 2px solid var(--flamme-2); border-radius: 0; background: none; color: var(--accent-texte); font: 700 1.06rem/1.3 var(--police-titre); text-decoration: none; position: relative; }
+.pl-carte :is(.cite__ref, .passage-cite__ref)::after, .pl-carte .ens-page__rappel a::after { content: ''; position: absolute; inset: -11px -14px; }
+.pl-carte .passage-du-jour .passage-cite { background: none; color: var(--texte); } .pl-carte .passage-du-jour .passage-cite p { color: var(--texte); } .pl-carte .passage-du-jour .passage-cite a.passage-cite__ref { color: var(--accent-texte); }
+.pl-carte .cite .cite__texte, .pl-carte .passage-cite p { margin: 0; font: 500 1.0625rem/1.64 var(--police-titre); color: var(--texte); }
+.pl-carte .cite .cite__actions { margin-top: 10px; } .pl-carte .cite .cite__action { border: 0; background: var(--surface-2); color: var(--accent-texte); }
+.ens-page__rappel { margin: -8px 0 18px; } .pl-carte .ens-page__rappel a { margin: 0; }
+.pl-carte .ens-page__sous { margin: 26px 0 8px; padding: 0; border: 0; font: 800 1.2rem/1.3 var(--police-titre); color: var(--titre); } .pl-carte > .ens-page__sous:first-child { margin-top: 0; }
+.pl-carte .ens-page__image { display: block; width: 100%; height: clamp(120px, 21vh, 190px); margin: 6px 0 4px; border-radius: 20px; object-fit: cover; object-position: center 22%; }
+.pl-carte .ens-page__auteur { margin: 0 0 8px; font: 600 .95rem/1.4 var(--police-titre); color: var(--texte-doux); } .ens-page__sur { margin: 0 0 8px; font: 700 .95rem/1.4 var(--police-titre); color: var(--texte-doux); }
+.pl-carte .lecteur__objectifs { margin: 0 0 20px; } .pl-carte > :last-child { margin-bottom: 0; }
+.pl [data-voix-actif='oui'], .pl[data-voix-actif='oui'] { outline: 0; }
+:root[data-theme='sombre'] .pl-carte .cite { background: none; border-color: var(--flamme-2); }
+:root[data-theme='sombre'] .pl-nom span { background: var(--surface-2); } :root[data-theme='sombre'] .pl-carte .lecteur__objectifs { background: var(--surface-2); }
 .ens-page .objectifs, .ens-page__devoir { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; font: 500 1.08rem/1.45 var(--police-titre); } .ens-page .objectifs li { display: flex; gap: 12px; } .ens-page .objectifs svg { flex: none; margin-top: 4px; color: var(--accent-texte); }
 .ens-page__devoir { padding-left: 24px; list-style: decimal; } .ens-page__retenir { display: flex; gap: 12px; margin: 0 0 16px; font: 500 1.12rem/1.5 var(--police-titre); } .ens-page__retenir svg { flex: none; margin-top: 4px; color: var(--accent-texte); }
 .ens-page__prier, .ens-page__engage { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 58px; margin: 6px 0 4px; padding: 10px 16px; box-sizing: border-box; border: 2px solid var(--accent-texte); border-radius: 18px; background: var(--surface); color: var(--accent-texte); font: 800 1.08rem/1.25 var(--police-titre); text-decoration: none; }
 .ens-page__prier svg, .ens-page__engage svg { flex: none; } .ens-page__engage--pris { border-color: transparent; background: var(--fait-fond); color: var(--fait-texte); }
-.lecteur__corps .ens-page .cite { display: block; margin: 4px 0 16px; padding: 22px 20px 16px; border: 0; border-radius: 24px; background: var(--degrade-prune); } .ens-page .cite .cite__guillemet { display: none; } .ens-page .cite .cite__texte { margin: 0; font: 500 1.24rem/1.52 var(--police-serif); color: var(--blanc); } .ens-page .cite .cite__ref { display: inline-block; margin: 8px 0 0; padding: 8px 0; border: 0; background: none; color: var(--or-sur-prune); font: 700 1rem/1.3 var(--police-titre); }
-.ens-page .cite .cite__actions { margin-top: 6px; } .ens-page .cite .cite__action { border: 0; background: rgba(var(--blanc-rgb), .17); color: var(--blanc); }
 .ens-question__q { margin: 0 0 16px; font: 600 1.28rem/1.4 var(--police-serif); color: var(--titre); } .ens-question [role='radiogroup'] { display: grid; gap: 10px; }
 .ens-question button.choix-ens { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 58px; margin: 0; padding: 12px 16px; box-sizing: border-box; border: 1.5px solid var(--contour); border-radius: 18px; background: var(--surface); color: var(--texte); font: 600 1.04rem/1.38 var(--police-titre); text-align: left; } .ens-question button.choix-ens:disabled { opacity: 1; } .ens-question .choix-ens svg { flex: none; }
 .ens-question button.choix-ens--bon { border-color: var(--fait-texte); background: var(--fait-fond); color: var(--fait-texte); } .ens-question button.choix-ens--faux { border-color: var(--texte-doux); background: var(--surface-2); color: var(--texte); }
@@ -2352,3 +2366,10 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 /* Nuit : la liste des pages et le verset de la fin d'un enseignement */
 :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-menu { --surface: var(--surface-2); background: var(--surface-2); color: var(--texte); border: 1px solid var(--contour); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-menu button { color: var(--texte); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-menu button svg { color: var(--accent-texte); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-pages i { color: var(--texte-doux); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-pages [aria-current] { background: rgba(var(--blanc-rgb), .14); }
 :root[data-theme='sombre'] .fin-ens .fin-ens__verset .cite { background: none; border: 0; box-shadow: none; }
+/* Espace administrateur : les noms des rubriques en entier, et « Envoyer dans Yeshaya » toujours au-dessus de la barre du bas */
+.admin-onglets { grid-auto-columns: auto; }
+.adm-rep { padding-bottom: 24px; } .adm-rep .adm-rep__texte { min-height: 130px; } .adm-rep > .mq-bouton:disabled { background: var(--piste); color: var(--texte-doux); opacity: 1; }
+@media (min-height: 641px) { .adm-rep > .mq-bouton { position: sticky; bottom: calc(var(--barre-h) + 10px); z-index: 3; box-shadow: 0 0 0 10px var(--fond); } }
+@media (max-width: 345px) { :root[data-taille='tres-grand'] .admin-onglets.segments { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 345px) { :root[data-taille='tres-grand'] .lecteur > .lecteur__corps--pl ~ .pas-bas.pas-bas .pas-bas__second { flex: 1.35; font-size: .95rem; } :root[data-taille='tres-grand'] .lecteur > .lecteur__corps--pl ~ .pas-bas.pas-bas .pas-bas__second svg { display: none; } }
+.pl-carte .section-ens__refs { margin: 0 0 14px; font: 600 .95rem/1.5 var(--police-titre); } .pl-carte .objectifs { font: 500 1.0625rem/1.5 var(--police-titre); } .pl-carte .ens-question__q { font: 700 1.2rem/1.4 var(--police-titre); }

@@ -23,19 +23,18 @@ export const Attente = ({ children, erreur }) => <div class="ouv-attente"><butto
 
 const mention = (e) => (estDeNous(e.auteur) ? 'Par Yeshaya' : e.auteur.startsWith('Pasteur') ? 'Enseignement du ' + e.auteur.replace(/^Pasteur/, 'pasteur') : e.adapte ? "D'après " + e.auteur + ', en français simple' : 'Par ' + e.auteur + (e.traduction ? ", traduit de l'anglais" : ''));
 
-// Les pages, dans l'ordre : pour commencer, le passage, les objectifs, les points, l'invitation, les questions, la décision, le travail de la semaine.
+// Les pages, dans l'ordre : pour commencer (le passage, puis l'introduction), les objectifs, les points, l'invitation, les questions, la décision, le travail de la semaine.
 const composer = (e) => (va, { Decision, questions }) => {
-  const a = atelier(va), imgs = illustrations(e), nb = e.sections.length;
-  a.chapitre({ etape: 'Pour commencer', titre: 'Pour commencer', dit: `${avecPoint(e.titre)}\n${mention(e)}.`, items: [a.libre(<p class="ens-page__auteur">{mention(e)}</p>, 4), ...(e.introduction || '').split('\n\n').filter(Boolean).map(a.texte)] });
-  if (e.verset_de_base) a.chapitre({ etape: 'Le passage', titre: 'Le passage', items: [a.verset(e.verset_de_base)] });
-  if (e.objectifs?.length) a.chapitre({ etape: 'Ce que tu vas apprendre', titre: 'Ce que tu vas apprendre', items: [{ mots: 60, v: () => <ul class="objectifs" {...a.lire({ texte: e.objectifs.join('\n') })}>{e.objectifs.map((o) => <li><Icone nom="verifie" taille={18} /><span><TexteRefs texte={o} /></span></li>)}</ul> }] });
+  const a = atelier(va), imgs = illustrations(e);
+  a.chapitre({ etape: 'Pour commencer', titre: 'Pour commencer', dit: `${avecPoint(e.titre)}\n${mention(e)}.`, items: [e.verset_de_base && a.verset(e.verset_de_base), ...(e.introduction || '').split('\n\n').filter(Boolean).map(a.texte), a.libre(<p class="ens-page__auteur">{mention(e)}</p>)] });
+  if (e.objectifs?.length) a.chapitre({ etape: 'Ce que tu vas apprendre', titre: 'Ce que tu vas apprendre', items: [{ v: () => <ul class="objectifs" {...a.lire({ texte: e.objectifs.join('\n') })}>{e.objectifs.map((o) => <li><Icone nom="verifie" taille={18} /><span><TexteRefs texte={o} /></span></li>)}</ul> }] });
   e.sections.forEach((s, i) => a.chapitre({
-    partie: i + 1, sur: `Point ${i + 1} sur ${nb}`, titre: s.titre, avant: s.transition, image: imgs[i], dit: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${avecPoint(s.titre)}`,
-    items: [...s.blocs.map(a.bloc), s.references.length > 0 && a.libre(<p class="section-ens__refs">{s.references.map((x) => <TexteRefs texte={x} />).reduce((x, b) => [x, ' · ', b])}</p>, 5)],
+    partie: i + 1, titre: s.titre, avant: s.transition, image: imgs[i], dit: `${s.transition ? s.transition + ' ' : ''}Point ${s.numero}. ${avecPoint(s.titre)}`,
+    items: [...s.blocs.map(a.bloc), s.references.length > 0 && a.libre(<p class="section-ens__refs">{s.references.map((x) => <TexteRefs texte={x} />).reduce((x, b) => [x, ' · ', b])}</p>)],
   }));
   chapitresAppel(a, e);
   questions.forEach((q, i) => a.chapitre({ etape: 'As-tu bien compris ?', titre: 'As-tu bien compris ?', muet: true, items: [a.libre(<><p class="ens-page__sur">Question {i + 1} sur {questions.length}</p>{q}</>)] }));
-  if (e.decision) a.chapitre({ etape: 'Ma décision', titre: "Ma décision aujourd'hui", items: [a.texte(e.decision), a.libre(<Decision />, 10)] });
+  if (e.decision) a.chapitre({ etape: 'Ma décision', titre: "Ma décision aujourd'hui", items: [a.texte(e.decision), a.libre(<Decision />)] });
   if (e.devoir?.length) a.chapitre({ etape: 'Travail de la semaine', titre: 'Travail de la semaine', muet: true, items: [a.libre(<><p class="ligne__desc">À faire seul avec ta Bible, puis à partager ou corriger avec ton groupe ou ton responsable.</p><ol class="ens-page__devoir">{e.devoir.map((x) => <li><TexteRefs texte={x} /></li>)}</ol></>)] });
   return a;
 };

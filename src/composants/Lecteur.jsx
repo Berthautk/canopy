@@ -1,5 +1,5 @@
 import { toChildArray } from 'preact';
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { Icone, FlammeJour } from './Icone.jsx';
 import { useConcentre, useRetourFerme, garderProgres, lireProgres, effacerProgres } from './PileCartes.jsx';
 import { voix, lireAVoixHaute, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, VITESSES_VOIX, reprendreDepuisMemoire, positionVoix, oublierPosition } from '../audio/voix.js';
@@ -12,11 +12,12 @@ import { reglages, modifierReglages } from '../donnees/reglages.js';
 // Où en est-on dans une leçon commencée et pas finie : la page atteinte. Finie, il n'en reste rien : elle se rouvre au début.
 export function repriseLecture(id) {
   const p = lireProgres('lecture:' + id);
-  return p?.etape >= 1 || p?.partie >= 2 ? { partie: p.partie || 0, etape: p.etape, total: p.total, fin: p.fin } : null;
+  return p?.etape >= 1 || p?.partie >= 2 ? { partie: p.partie || 0, etape: p.etape, total: p.total, pages: p.pages } : null;
 }
-// Un enseignement se lit maintenant une idée par page (« fin » note cette nouvelle numérotation).
-// Une place gardée avant ce changement comptait les points : on rouvre au début du même point.
-export const departDe = (r) => (!r ? { depuisDebut: true } : r.fin ? { etape: r.etape, partie: r.partie } : { partie: r.partie || Math.min(r.etape || 1, r.total || 1) });
+// Dans un enseignement, une page est un point entier (« pages » note cette numérotation : le nombre de pages).
+// Une place gardée avant ce changement comptait autrement : on rouvre au début du même point.
+export const departDe = (r) => (!r ? { depuisDebut: true } : r.pages ? { etape: r.etape } : r.partie ? { partie: r.partie } : { depuisDebut: true });
+export const ouEnEst = (r, nb) => (r.pages ? ` à la page ${Math.min(r.etape + 1, r.pages)} sur ${r.pages}` : r.partie ? ` au point ${r.partie} sur ${nb}` : ' au début');
 export const oublierLecture = (id) => { effacerProgres('lecture:' + id); oublierPosition(id); };
 
 // La couverture : une photo, un titre, un grand bouton. La même avant une leçon et avant une veille.
@@ -40,17 +41,19 @@ export function Couverture({ image, haut, titre, sous, children, principal, seco
 // Le cadre commun à toutes les leçons et à toutes les prières : l'avancement, « Retour », le titre (toujours le même), la croix.
 // Peu de pages : un trait par page ; au-delà de dix, une seule barre continue.
 // « menu » (facultatif) : [[texte, icône, action]…], ouvert par le bouton rond placé à côté de la croix.
+// « compte » (facultatif) : la page de lecture d'une leçon. Un trait par page, toujours, et « Page 3 sur 14 » à la place du titre.
 // « pages » (facultatif) : les noms des pages ; on touche le titre pour avancer ou reculer d'un coup, « allerA » ouvre la page choisie.
-export function TetePas({ total, n, nom, sous, retour, fermer, etiquette = 'Fermer', menu, pages, allerA }) {
+export function TetePas({ total, n, nom, sous, retour, fermer, etiquette = 'Fermer', menu, pages, allerA, compte }) {
   const [ouvert, setOuvert] = useState('');
-  const barre = total > 10;
+  const barre = total > 10 && !compte;
   return (
     <>
-      <div class={'pas-traits' + (barre ? ' pas-traits--barre' : '')} role="img" aria-label={`Page ${n + 1} sur ${total}`}>
+      <div class={'pas-traits' + (barre ? ' pas-traits--barre' : '') + (total > 24 ? ' pas-traits--serres' : '')} role="img" aria-label={`Page ${n + 1} sur ${total}`}>
         {barre ? <b><i style={{ width: ((n + 1) / total) * 100 + '%' }} /></b> : Array.from({ length: total }, (_, k) => <i class={k <= n ? 'on' : ''} />)}</div>
       <div class="pas-tete">
         <button type="button" class="pas-rond" onClick={retour} aria-label="Retour"><Icone nom="retour" taille={22} /></button>
-        {pages ? <button type="button" class="pas-tete__ou" onClick={() => setOuvert(ouvert ? '' : 'pages')} aria-expanded={ouvert === 'pages'} aria-label={sansPoint(nom) + '. Toutes les pages'}><b>{sansPoint(nom)}</b></button>
+        {compte ? <button type="button" class="pas-tete__ou" onClick={() => setOuvert(ouvert ? '' : 'pages')} aria-expanded={ouvert === 'pages'} aria-label={`Page ${n + 1} sur ${total}. Toutes les pages`}><b>Page {n + 1} sur {total}</b></button>
+          : pages ? <button type="button" class="pas-tete__ou" onClick={() => setOuvert(ouvert ? '' : 'pages')} aria-expanded={ouvert === 'pages'} aria-label={sansPoint(nom) + '. Toutes les pages'}><b>{sansPoint(nom)}</b></button>
           : <span class="pas-tete__ou"><b>{sansPoint(nom)}</b>{sous && <small>{sansPoint(sous)}</small>}</span>}
         {menu?.length > 0 && <button type="button" class="pas-rond" onClick={() => setOuvert(ouvert ? '' : 'menu')} aria-expanded={ouvert === 'menu'} aria-label="Plus d'options"><Icone nom="points" taille={22} /></button>}
         <button type="button" class="pas-rond" onClick={fermer} aria-label={etiquette}><Icone nom="fermer" taille={22} /></button>
@@ -89,12 +92,20 @@ export function FlammeTemps({ part = 0, pause, finie, basculer, children }) {
     </div>);
 }
 
+// Une page de lecture : le titre en grand, puis une grande carte qui descend jusqu'aux boutons et qui défile.
+// attrs : data-partie ou data-etape ; dit : les attributs de la voix pour le titre.
+export const pageLecon = ({ attrs, titre, dit, classe = '', corps }) => (
+  <section class={'pl' + (classe && ' ' + classe)} {...attrs}>
+    {titre && <h2 class="pl-titre" {...dit}>{sansPoint(titre)}</h2>}
+    <div class="pl-carte" data-defile>{corps}</div>
+  </section>);
+
 // Une leçon, une étape par écran : « Suivant », « Retour », « Écouter », et la croix pour fermer.
 // Un enfant qui porte data-partie (un point de la leçon) ou data-etape (le reste) commence un nouvel écran.
 // Les enfants portent aussi data-voix : la voix lit les passages de la page ouverte, puis elle s'arrête. Elle ne tourne jamais la page.
 // surFin : appelé une fois, quand la dernière page s'ouvre (la leçon est notée comme lue). finir : on quitte la leçon finie. fermer : on s'arrête au milieu.
 const debuteEtape = (x) => x?.props && (x.props['data-partie'] || x.props['data-etape']);
-// ecranFin : un écran entier à la place de la dernière page (« Enseignement terminé »). fines : la leçon est découpée en petites pages, une idée par page.
+// ecranFin : un écran entier à la place de la dernière page (« Enseignement terminé »). fines : un enseignement, une page par point.
 // Lecture continue (réglage gardé sur le téléphone, éteint au départ) : quand la voix a fini la page, la page tourne et la voix lit la suivante. continu={false} : jamais ici (la prière).
 export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, priere, suivante, surEcran, surFin, motFin, finContenu, ecranFin, fines, continu = true, children }) {
   const enContinu = !!useSignal(reglages).lectureContinue && continu;
@@ -122,16 +133,23 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
 
   // Chaque écran atteint est retenu : on revient toujours là où l'on s'était arrêté. À la dernière page, la leçon est finie : plus rien à reprendre.
   useEffect(() => {
-    const c = corps.current; if (c) c.scrollTop = 0;
+    const c = corps.current; if (c) { c.scrollTop = 0; c.querySelectorAll('.pl-carte').forEach((x) => { x.scrollTop = 0; }); }
     setSeLit(passages(n).length > 0);
     if (n === fin && !finie.current) { finie.current = true; oublierLecture(id); surFin?.(); }
-    if (n >= 1 && n < fin && !finie.current) garderProgres('lecture:' + id, { etape: n, fin: fines ? fin : undefined, partie: partieDe(n) || lireProgres('lecture:' + id)?.partie || 0, total: nbParties });
+    if (n >= 1 && n < fin && !finie.current) garderProgres('lecture:' + id, { etape: n, pages: fines ? fin : undefined, partie: partieDe(n) || lireProgres('lecture:' + id)?.partie || 0, total: nbParties });
     surEcran?.(n, n === fin);
     if (partieDe(n)) surPartie?.(partieDe(n), n / fin);
     else if (n >= 2 && n < fin && !etapes.some((_, k) => k < n && partieDe(k))) surPartie?.(1, n / fin);   // arrêtée dans les premières pages : l'accueil propose quand même de la reprendre
     if (n > 0 && !partieDe(n) && etapes.some((_, k) => k < n && partieDe(k))) surBas?.();
     if (!aLancer.current) return;
     aLancer.current = false; const t = setTimeout(lirePage, 200); return () => clearTimeout(t);
+  }, [n]);
+
+  // Un titre long, un petit téléphone, un texte « Très grande » : si la carte n'a plus assez de place, le titre défile avec elle.
+  useLayoutEffect(() => {
+    const c = corps.current; if (!c) return;
+    const mesurer = () => { c.classList.remove('lecteur__corps--tout'); const x = c.querySelector(`[data-ecran="${n}"] .pl-carte`); if (!x || x.clientHeight < Math.min(330, innerHeight * .46)) c.classList.add('lecteur__corps--tout'); };
+    mesurer(); addEventListener('resize', mesurer); return () => removeEventListener('resize', mesurer);
   }, [n]);
 
   // La voix et la page avancent toujours ensemble. Changer de page arrête la voix ; elle lit la nouvelle page après « Suivant » si l'écoute était lancée,
@@ -178,9 +196,10 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
   if (ecranFin && n === fin) return <div class="lecteur pas fin-ens" role="dialog" aria-modal="true" aria-label={'Terminé : ' + titre} onTouchStart={poser} onTouchEnd={lever}>{ecranFin({ avant: () => aller(n - 1), fermer: finir })}</div>;
   return (
     <div class="lecteur pas" role="dialog" aria-modal="true" aria-label={'Lecture : ' + titre}>
-      <TetePas total={total} n={n} nom={titre} retour={() => (n ? aller(n - 1) : fermer())} fermer={sortir} etiquette="Fermer la lecture" pages={pages} allerA={aller} />
+      <TetePas compte total={ecranFin ? fin : total} n={n} nom={titre} retour={() => (n ? aller(n - 1) : fermer())} fermer={sortir} etiquette="Fermer la lecture" pages={pages} allerA={aller} />
 
-      <div class="lecteur__corps" ref={corps} data-defile onTouchStart={poser} onTouchEnd={lever}>
+      <div class="lecteur__corps lecteur__corps--pl" ref={corps} data-defile onTouchStart={poser} onTouchEnd={lever}>
+        <p class="pl-nom"><span>{sansPoint(titre)}</span></p>
         {etapes.map((l, k) => <div class="pas-ecran" data-ecran={k} hidden={k !== n} key={k}>{l}</div>)}
         <div class="pas-ecran" data-ecran={fin} hidden={n !== fin}>
           <div class="lecteur__fin">
@@ -243,12 +262,7 @@ export function LeconEnEtapes({ id, image, haut, titre, sous, resume, etapes, pr
       {children}
       {lecture && <LecteurConcentre id={id} titre={titre} blocs={blocs} depart={lecture} fermer={direct != null ? partir : () => setLecture(null)} surFin={surFin} motFin={motFin} finContenu={finContenu}
         finir={finir || partir} libelleFin={libelleFin} suivante={suivante} priere={priere && { ouvrir: priere }}>
-        {liste.map((e) => (
-          <section data-etape={e.nom} class="section-ens pas-lecon">
-            {e.titre !== false && <h2 class="phase__titre" {...(e.blocs[0]?.titre ? va(e.blocs[0].i) : {})}>{sansPoint(e.titre || e.nom)}</h2>}
-            {e.blocs.map((b) => b.rendu(b.i == null ? {} : va(b.i)))}
-            {e.libre}
-          </section>))}
+        {liste.map((e) => pageLecon({ attrs: { 'data-etape': e.nom }, titre: e.titre !== false && (e.titre || e.nom), dit: e.blocs[0]?.titre ? va(e.blocs[0].i) : {}, corps: <>{e.blocs.map((b) => b.rendu(b.i == null ? {} : va(b.i)))}{e.libre}</> }))}
       </LecteurConcentre>}
       {reserve}
     </div>);

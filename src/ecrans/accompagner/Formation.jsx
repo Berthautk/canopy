@@ -5,7 +5,7 @@ import { aller, remplacer } from '../../outils/routeur.js';
 import { compter } from '../../donnees/mesure.js';
 import { useFiche } from './Accompagner.jsx';
 import { Haut } from './Parcours.jsx';
-import { LecteurConcentre } from '../../composants/Lecteur.jsx';
+import { LecteurConcentre, pageLecon } from '../../composants/Lecteur.jsx';
 
 // « Ta formation de berger » (19 déc. 2026) : six leçons courtes, dans l'ordre, avant le premier disciple.
 // Chaque leçon s'ouvre en grand ; « Terminer » s'active quand elle est lue jusqu'en bas,
@@ -111,8 +111,7 @@ export function FormationBerger() {
       </div>
       {L && <LecteurConcentre key={ouverte} id={'berger-' + L.id} titre={L.titre} blocs={[]} depart={{}} fermer={() => setOuverte(null)} motFin="Leçon terminée !"
         finir={() => terminer(ouverte)} libelleFin={L.id === 'premier' ? 'Ajouter une personne' : 'Terminer'}>
-        <section data-etape={`Leçon ${ouverte + 1} sur ${LECONS.length}`} class="section-ens pas-lecon acn frm"><h2 class="phase__titre">{L.titre}</h2>
-          {L.corps(L.fiche ? donnees[L.fiche] : null)}</section>
+        {pageLecon({ attrs: { 'data-etape': `Leçon ${ouverte + 1} sur ${LECONS.length}` }, titre: L.titre, classe: 'acn frm', corps: L.corps(L.fiche ? donnees[L.fiche] : null) })}
       </LecteurConcentre>}
     </div>
   );
