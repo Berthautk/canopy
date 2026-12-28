@@ -1790,7 +1790,7 @@ img.logo__nom { display: block; width: 128px; height: auto; }
 .onglet[aria-current='page']::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 36px; height: 4px; margin-left: -18px; border-radius: 3px; background: var(--barre-actif); }
 .entete__pastille { background: var(--pastille); color: var(--blanc); }
 .onglet { font-size: clamp(11px, 3.2vw, 12.5px); font-weight: 600; }
-.plus-prier .vig { background: var(--blanc); border: 0; } .plus-prier .vig svg { color: var(--bleu-vif); }
+:root .plus-prier span.vig, :root .plus-prier i.vig { background: var(--blanc) !important; border: 0; } :root .plus-prier .vig svg { color: var(--bleu-vif); }
 /* Bouton principal pas encore utilisable : bleu pâle, pas un orange terni */
 :is(.bouton--plein, .bouton--or, .jr-enregistrer, .acn-bouton, .pas-bas .pas-bas__suite):disabled { background: var(--piste); color: var(--texte-doux); opacity: 1; box-shadow: none; }
 :root[data-theme='sombre'] :is(.bouton--plein, .bouton--or, .jr-enregistrer, .acn-bouton, .pas-bas .pas-bas__suite):disabled { background: var(--surface-2); }
