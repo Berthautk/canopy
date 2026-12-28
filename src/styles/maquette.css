@@ -2349,3 +2349,6 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 /* « Nous écrire » et les cartes de messages, texte « Très grande » sur un petit téléphone */
 .ecrire-sujets { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ecrire-sujets button, .ecrire-sujets button span { min-width: 0; }
 @media (max-width: 345px) { :root[data-taille='tres-grand'] .ecrire-sujets { grid-template-columns: 1fr; } :root[data-taille='tres-grand'] .msg-carte { flex-wrap: wrap; } :root[data-taille='tres-grand'] .msg-carte > span { flex: 1 1 60%; } }
+/* Nuit : la liste des pages et le verset de la fin d'un enseignement */
+:root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-menu { --surface: var(--surface-2); background: var(--surface-2); color: var(--texte); border: 1px solid var(--contour); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-menu button { color: var(--texte); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-menu button svg { color: var(--accent-texte); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-pages i { color: var(--texte-doux); } :root[data-theme='sombre'] .lecteur:not(.ps, .prier-plein) .pas-pages [aria-current] { background: rgba(var(--blanc-rgb), .14); }
+:root[data-theme='sombre'] .fin-ens .fin-ens__verset .cite { background: none; border: 0; box-shadow: none; }
