@@ -1992,16 +1992,7 @@ button.mq-ligne { width: 100%; text-align: left; font: inherit; }
 .ecran-prune { position: fixed; inset: 0; z-index: 5; box-sizing: border-box; max-width: 560px; margin: 0 auto; overflow-y: auto; display: flex; flex-direction: column; background: var(--degrade-priere); color: var(--blanc); }
 :where(.ecran-prune) :is(h1, h2, p) { color: var(--blanc); }   /* sans poids : un mot doré reste doré */
 .ecran-prune .mq-bouton { width: 100%; margin: 0; text-decoration: none; }
-.premiere { z-index: 100; justify-content: center; gap: 12px; padding: calc(env(safe-area-inset-top, 0px) + 20px) 18px calc(env(safe-area-inset-bottom, 0px) + 14px); }
-.premiere__logo { display: block; margin: auto auto 0; }
-.premiere h1 { margin: 6px 0 10px; text-align: center; font: 800 1.75rem/1.18 var(--police-titre); letter-spacing: -.025em; text-wrap: balance; }
-.premiere__choix { display: flex; align-items: center; gap: 13px; min-height: 78px; padding: 12px 14px; border: 0; border-radius: 20px; background: var(--blanc); color: var(--encre); text-align: left; }
-.premiere__choix b { flex: 1; font: 800 1.125rem/1.25 var(--police-titre); } .premiere__choix > svg { flex: none; color: var(--prune); }
 :root .premiere__choix .vig svg { color: #6D12D1; }
-.premiere__choix .vig { flex: none; width: 48px; height: 48px; background: #F1E7FF; color: #6D12D1; }
-.premiere__accord { margin: auto 0 0; padding-top: 14px; text-align: center; font: 500 .86rem/1.5 var(--police-titre); }
-.premiere__accord .lien-texte { min-height: 40px; color: var(--or-sur-prune); font-weight: 700; }
-.premiere .feuille-politique :is(h1, h2, h3) { color: var(--titre); } .premiere .feuille-politique p { color: var(--texte); }
 /* Prière : le thème du jour */
 .prt { padding: calc(env(safe-area-inset-top, 0px) + 14px) 18px calc(var(--barre-h) + 10px); }
 .prt h1 { margin: 0 0 10px; font: 800 1.94rem/1.2 var(--police-titre); letter-spacing: -.026em; }
@@ -2042,7 +2033,7 @@ button.mq-ligne { width: 100%; text-align: left; font: inherit; }
 .me-ou { display: grid; gap: 8px; padding: 2px 0 6px; }
 .me-ou button { display: flex; align-items: center; justify-content: space-between; min-height: 50px; padding: 0 16px; border: 1.5px solid var(--contour); border-radius: 14px; background: var(--surface); color: var(--titre); font: 700 .95rem/1.3 var(--police-titre); text-align: left; }
 .me-ou button[aria-checked='true'] { border-color: var(--accent-texte); color: var(--accent-texte); }
-.premiere, .prt { align-items: stretch; }
+.prt { align-items: stretch; }
 /* Un verset très long s'écrit plus petit : le bouton reste proche du pouce */
 
 /* ===== Leçons (lot 2) ===== */
@@ -2112,3 +2103,54 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 .lecteur__fin .pj-choix button { color: var(--texte); border: 2px solid var(--bord); background: var(--surface); }
 .lecteur__fin .pj-choix button[aria-pressed="true"] { color: var(--blanc); border-color: transparent; background: var(--degrade-prune); }
 .lecteur__fin .pj-choix button :is(b, span) { color: inherit; }
+
+/* ===== Un accueil selon la personne (complément du lot 3) ===== */
+/* Le premier choix */
+.premiere { position: fixed; inset: 0; z-index: 100; overflow-y: auto; box-sizing: border-box; max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; padding: calc(env(safe-area-inset-top, 0px) + 22px) 16px calc(env(safe-area-inset-bottom, 0px) + 16px); background: var(--fond); color: var(--texte); }
+.premiere::before { content: ''; margin: auto; }
+.premiere__logo { flex: none; align-self: center; }
+.premiere h1 { align-self: center; max-width: 9.2em; margin: 4px 0 0; text-align: center; font: 800 1.85rem/1.17 var(--police-titre); letter-spacing: -.028em; color: var(--titre); text-wrap: balance; }
+.premiere__sous { margin: -4px 0 16px; text-align: center; font: 500 1rem/1.4 var(--police-titre); color: var(--texte-doux); }
+.premiere__choix { flex: none; display: flex; align-items: center; gap: 14px; min-height: 92px; padding: 12px 14px; border: 1.5px solid var(--contour); border-radius: 22px; background: var(--surface); color: var(--titre); text-align: left; box-shadow: var(--ombre-carte, none); }
+.premiere__choix > .carre { width: 54px; height: 54px; border-radius: 15px; }
+.premiere__choix > span { flex: 1; min-width: 0; } .premiere__choix b { display: block; font: 800 1.09rem/1.25 var(--police-titre); } .premiere__choix small { display: block; margin-top: 2px; font: 500 .92rem/1.35 var(--police-titre); color: var(--texte-doux); }
+.premiere__choix > svg { flex: none; color: var(--accent-texte); }
+.premiere__code { flex: none; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; margin-top: 12px; padding: 8px 14px; border-radius: 20px; background: var(--surface-2); color: var(--accent-texte); font: 800 1.03rem/1.25 var(--police-titre); text-align: center; text-decoration: none; } .premiere__code svg { flex: none; }
+.premiere__pied { margin: 12px 0 auto; text-align: center; font: 500 .9rem/1.4 var(--police-titre); color: var(--texte-doux); }
+@media (max-height: 700px) { .premiere { gap: 9px; padding-top: calc(env(safe-area-inset-top, 0px) + 14px); } .premiere__logo { width: 64px; height: 62px; } .premiere h1 { font-size: 1.6rem; } .premiere__sous { margin-bottom: 6px; } .premiere__choix { min-height: 78px; } .premiere__code { min-height: 54px; margin-top: 4px; } .premiere__pied { margin-top: 6px; } }
+/* L'accueil du converti */
+.mq-journee__auj { max-width: 236px; text-wrap: pretty; } .mq-journee__cale { clear: both; height: 16px; }
+.mq-trois--4 b { font-size: .86rem; }
+.mq-journee__fin { clear: both; padding-top: 16px; } .mq-journee__fin a { display: grid; place-items: center; min-height: 46px; margin-bottom: -8px; color: var(--blanc); font: 700 .95rem/1.3 var(--police-titre); text-underline-offset: 3px; }
+.carre { font: 800 1.2rem/1 var(--police-titre); font-style: normal; }
+.mot-accueil { display: flex; align-items: center; gap: 12px; margin: 0 2px; padding: 12px 8px 12px 16px; border-radius: 18px; background: var(--surface-2); } .mot-accueil p { flex: 1; margin: 0; font: 600 .95rem/1.4 var(--police-titre); color: var(--titre); }
+.mot-accueil button { flex: none; min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--accent-texte); font: 800 .95rem/1.2 var(--police-titre); }
+.ac2-mot { display: grid; gap: 6px; margin: 14px 0; padding: 12px 14px; border-radius: 16px; background: var(--voile-blanc, rgb(255 255 255 / 12%)); color: var(--blanc); } .ac2-mot small { font: 700 .88rem/1.3 var(--police-titre); color: var(--or-sur-prune); } .ac2-mot a { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; color: var(--blanc); font: 700 1rem/1.35 var(--police-titre); text-decoration: none; } .ac2-mot svg { flex: none; } .ac2-mot span { font: 500 1.03rem/1.45 var(--police-serif); }
+.demarrage__choix .bouton:only-child { grid-column: 1 / -1; }
+/* Entrer son code */
+.ent { box-sizing: border-box; min-height: 100dvh; max-width: 560px; margin: 0 auto; padding: calc(env(safe-area-inset-top, 0px) + 14px) 18px calc(env(safe-area-inset-bottom, 0px) + 16px); display: flex; flex-direction: column; background: var(--fond); color: var(--texte); }
+.ent > form { flex: 1; display: flex; flex-direction: column; }
+.ent__tete { position: relative; text-align: center; padding-top: 6px; } .ent__tete .entete__rond { position: absolute; left: 0; top: 0; } .ent__logo { margin: 0 auto; }
+.ent__tete h1 { margin: 12px 0 6px; font: 800 1.7rem/1.18 var(--police-titre); letter-spacing: -.026em; color: var(--titre); text-wrap: balance; } .ent__tete p { margin: 0 0 20px; font: 500 1.05rem/1.45 var(--police-titre); color: var(--texte); text-wrap: balance; }
+.ent__champ { box-sizing: border-box; width: 100%; min-height: 58px; padding: 0 18px; border: 1.5px solid var(--contour); border-radius: 18px; background: var(--surface); color: var(--titre); font: 600 1.09rem/1.3 var(--police-titre); } .ent__champ::placeholder { color: var(--texte-doux); font-weight: 500; }
+.ent__champ--code { min-height: 72px; text-align: center; font-size: 1.7rem; font-weight: 800; letter-spacing: .06em; }
+.ent__label { margin: 18px 4px 8px; font: 800 1rem/1.3 var(--police-titre); color: var(--titre); } .ent__aide { margin: 8px 4px 0; font: 500 .92rem/1.4 var(--police-titre); color: var(--texte-doux); }
+.ent__code { display: flex; align-items: center; gap: 10px; margin: 0; padding: 14px 18px; border-radius: 18px; background: var(--surface-2); color: var(--accent-texte); font: 600 1rem/1.3 var(--police-titre); } .ent__code b { margin-left: auto; font: 800 1.2rem/1.2 var(--police-titre); letter-spacing: .05em; color: var(--titre); }
+.ent__note { margin: 16px 4px 0; font: 500 .9rem/1.5 var(--police-titre); color: var(--texte-doux); }
+.ent__erreur { display: flex; gap: 8px; margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); color: var(--titre); font: 600 .95rem/1.4 var(--police-titre); } .ent__erreur svg { flex: none; margin-top: 1px; }
+.ent__second { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; min-height: 52px; margin-top: 12px; border: 1.5px solid var(--contour); border-radius: 16px; background: none; color: var(--accent-texte); font: 800 1rem/1.2 var(--police-titre); }
+.ent__lien { display: block; width: 100%; min-height: 50px; border: 0; background: none; color: var(--accent-texte); font: 700 1rem/1.3 var(--police-titre); }
+.ent__bas { margin-top: auto; padding-top: 20px; } .ent__bas .mq-bouton { width: 100%; margin: 0; text-decoration: none; } .mq-bouton:disabled { opacity: .5; }
+.ent__points { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; } .ent__points li { display: flex; gap: 12px; padding: 14px 16px; border: 1.5px solid var(--contour); border-radius: 18px; background: var(--surface); font: 600 1rem/1.45 var(--police-titre); color: var(--titre); } .ent__points svg { flex: none; margin-top: 1px; color: var(--accent-texte); }
+.ent__plie { margin-top: 18px; border: 0; } .ent__plie summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 4px; list-style: none; font: 700 1rem/1.3 var(--police-titre); color: var(--accent-texte); cursor: pointer; } .ent__plie summary::-webkit-details-marker { display: none; } .ent__plie[open] summary svg { transform: rotate(90deg); } .ent__plie p { margin: 8px 4px; font: 500 .95rem/1.5 var(--police-titre); color: var(--texte); }
+/* Le berger */
+.brg { padding-top: 8px; } .brg__carte { margin: 0 0 6px; padding: 22px 18px 18px; border-radius: 26px; background: var(--degrade-prune); color: var(--blanc); box-shadow: var(--ombre-prune); }
+.brg__carte small { font: 700 .94rem/1.35 var(--police-titre); color: var(--or-sur-prune); } .brg__carte h2 { margin: 6px 0 8px; font: 600 1.6rem/1.22 var(--police-serif); color: var(--blanc); text-wrap: balance; } .brg__carte p { margin: 0 0 16px; font: 500 1rem/1.4 var(--police-titre); color: var(--blanc); } .brg__carte .mq-bouton { width: 100%; margin: 0; text-decoration: none; }
+.brg__titre { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 26px 6px 4px; font: 800 1.06rem/1.3 var(--police-titre); color: var(--titre); } .brg__titre em { font: 700 .88rem/1.3 var(--police-titre); color: var(--accent-texte); }
+.brg .mq-ligne--carre { min-height: 82px; } .brg .ac2-pli { margin-top: 14px; }
+.brg--ajout > label, .brg details > label:not(.brg__case) { display: block; margin: 20px 4px 8px; font: 800 1rem/1.3 var(--police-titre); color: var(--titre); } .brg--ajout > label:first-child { margin-top: 8px; } .brg--ajout > label small { font-weight: 500; color: var(--texte-doux); }
+.brg--ajout > .mq-bouton { width: 100%; margin: 22px 0 0; } .brg__apres { margin: 14px 0 0; text-align: center; font: 500 .95rem/1.4 var(--police-titre); color: var(--texte-doux); }
+.brg__choix { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 58px; padding: 6px 16px 6px 18px; border: 1.5px solid var(--contour); border-radius: 18px; background: var(--surface); color: var(--titre); font: 600 1.09rem/1.3 var(--police-titre); } .brg__choix small { display: block; font: 500 .9rem/1.35 var(--police-titre); color: var(--texte-doux); } .brg__choix .vide { font-weight: 500; color: var(--texte-doux); } .brg__choix > svg { flex: none; }
+.brg__choix :is(input, select) { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font-size: 1rem; cursor: pointer; } .brg__choix:focus-within { outline: 3px solid var(--accent-texte); outline-offset: 2px; }
+.brg__case { display: flex; align-items: center; gap: 14px; margin: 16px 0 0; padding: 12px 16px; border: 1.5px solid var(--contour); border-radius: 18px; background: var(--surface); } .brg__case input { width: 24px; height: 24px; accent-color: var(--prune); } .brg__case b { display: block; font: 700 1rem/1.3 var(--police-titre); color: var(--titre); } .brg__case small { font: 500 .9rem/1.35 var(--police-titre); color: var(--texte-doux); }
+.brg__message { margin: 6px 0 0; padding: 16px 18px; border-radius: 18px; background: var(--surface-2); color: var(--texte); font: 500 .95rem/1.5 var(--police-titre); white-space: pre-wrap; overflow-wrap: anywhere; } .brg__deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }

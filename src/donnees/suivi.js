@@ -40,10 +40,18 @@ const NOUVEAU = [0, 1, 5, 6, 7, 2, 4, 8, 10, 3, 9, 11, 12].map((i) => ANCIEN[i])
 const enRoute = (x) => { if (!x || x.ordre) return x; const i = ANCIEN.indexOf(x.pas); return { ...x, ordre: 2, ...(i > 1 ? { reste: NOUVEAU.filter((p) => ANCIEN.indexOf(p) > i) } : {}) }; };
 if (lienDisciple.valeur && !lienDisciple.valeur.ordre) garderLien(enRoute(lienDisciple.valeur));
 { const l = lireDisciples(); if (l.some((x) => !x.ordre)) ecrireDisciples(l.map(enRoute)); }
+// « Ton accueil a changé » : dit une seule fois, aux personnes qui suivaient déjà un parcours avant le nouvel accueil.
+const CLE_ACCUEIL = 'yeshaya:accueil-change-vu';
+export const accueilConnu = () => { try { localStorage.setItem(CLE_ACCUEIL, '1'); } catch { /* sans importance */ } };
+export const accueilAChange = () => { try { return !localStorage.getItem(CLE_ACCUEIL); } catch { return false; } };
+// Le parcours quitté reste sur ce téléphone, pour reprendre au même thème.
+const CLE_QUITTE = 'yeshaya:parcours-quitte';
+const garderQuitte = (l) => { if (l?.pas) ecrire(CLE_QUITTE, { pas: l.pas, prenom: l.prenom, ordre: l.ordre, ...(l.reste ? { reste: l.reste } : {}) }); };
 export async function rejoindre(code, prenom) {
   const d = await api('rejoindre', { code: formaterCode(code), prenom, attendre: true });
   // Code déjà utilisé sur un autre téléphone : le berger doit d'abord accepter. Rien n'est reçu, rien n'est envoyé.
-  if (d.attente) { garderLien({ ordre: 2, mode: 'attente', numero: d.numero, code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: '', lieu: '', semaine: null, depuis: new Date().toISOString() }); return d; }
+  if (d.attente) { accueilConnu(); garderLien({ ordre: 2, mode: 'attente', numero: d.numero, code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: '', lieu: '', semaine: null, depuis: new Date().toISOString() }); return d; }
+  accueilConnu();
   garderLien({ ordre: 2, mode: 'relie', code: formaterCode(code), cle: d.cle, prenom: d.prenom, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null, depuis: new Date().toISOString() });
   // ce qui a déjà été écrit est envoyé tout de suite
   toutRenvoyer();
@@ -67,11 +75,17 @@ async function reprendreApresAccord(l) {
 const toutRenvoyer = () => Object.keys(localStorage).filter((k) => /^yeshaya:carnet:(v\d-)?pas-/.test(k)).forEach((k) => aEnvoyer.add(k.slice('yeshaya:carnet:'.length)));
 // Sans berger, c'est la personne qui passe au thème suivant : « Mon parcours » la suit (jamais en arrière).
 export const avancerSeul = (pas, ordre) => { const l = lienDisciple.valeur; if (l?.mode === 'seul' && (l.reste?.includes(pas) || ordre.indexOf(pas) > ordre.indexOf(l.pas))) garderLien({ ...l, pas, semaine: null, depuis: new Date().toISOString() }); };
-export const travaillerSeul = (prenom) => garderLien({ ordre: 2, mode: 'seul', prenom: (prenom || '').trim(), pas: 'pas-01-le-salut', depuis: new Date().toISOString() });
+export const travaillerSeul = (prenom) => { const q = lire(CLE_QUITTE, null); accueilConnu(); garderLien({ ordre: 2, pas: 'pas-01-le-salut', ...q, mode: 'seul', prenom: (prenom || q?.prenom || '').trim(), depuis: new Date().toISOString() }); };
+// Arrêter le lien avec son berger, et continuer à son rythme : même thème, même carnet.
+export async function continuerSeul() {
+  const l = lienDisciple.valeur;
+  if (l?.mode === 'relie' || l?.mode === 'attente') { try { await api('supprimer', { code: l.code, cle: l.cle }); } catch {} }
+  garderQuitte(l); travaillerSeul(l?.prenom);
+}
 export async function quitterLien(effacerServeur) {
   const l = lienDisciple.valeur;
   if (effacerServeur && (l?.mode === 'relie' || l?.mode === 'attente')) { try { await api('supprimer', { code: l.code, cle: l.cle }); } catch {} }
-  garderLien(null);
+  garderQuitte(l); garderLien(null);
 }
 export async function actualiserDisciple() {
   const l = lienDisciple.valeur;
@@ -83,6 +97,9 @@ export async function actualiserDisciple() {
   if ((l?.mode !== 'relie' && !l?.arret) || l.arret === 'refus') return;
   try { const d = await api('etat', { code: l.code, cle: l.cle }); if (l.arret) { const { arret, ...reste } = l; garderLien({ ...reste, mode: 'relie', pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null }); toutRenvoyer(); envoyerTout(); } else if (d.pas !== l.pas || (d.rdv || '') !== (l.rdv || '') || (d.lieu || '') !== (l.lieu || '') || JSON.stringify(d.semaine || null) !== JSON.stringify(l.semaine || null)) garderLien({ ...l, depuis: d.pas !== l.pas ? new Date().toISOString() : l.depuis, pas: d.pas, rdv: d.rdv || '', lieu: d.lieu || '', semaine: d.semaine || null }); } catch (err) { if (err.fin) couper(err.fin); }
 }
+// À l'ouverture et à chaque retour sur l'application : le thème, le rendez-vous et la recommandation du berger. Sans réseau, on garde ce qu'on sait.
+let demande = 0;
+export const nouvellesDuBerger = () => { if (Date.now() - demande < 15000) return Promise.resolve(); demande = Date.now(); return actualiserDisciple().catch(() => {}); };
 export const etatEnvoi = signal({ statut: 'ok', quand: null });   // 'ok' | 'envoi' | 'attente'
 const aEnvoyer = new Set(lire('yeshaya:suivi-a-envoyer', []));
 let minuteur = null;
@@ -122,7 +139,7 @@ export async function renommerDisciple(dsc, prenom) {
 export async function effacerMesDonnees() {
   const l = lienDisciple.valeur;
   if (l?.mode === 'relie' || l?.mode === 'attente') { try { await api('supprimer', { code: l.code, cle: l.cle }); } catch {} }
-  garderLien(null);
+  garderLien(null); ecrire(CLE_QUITTE, null);
   try { Object.keys(localStorage).filter((k) => k.startsWith('yeshaya:carnet:') || k === 'yeshaya:suivi-a-envoyer').forEach((k) => localStorage.removeItem(k)); } catch {}
   aEnvoyer.clear();
   effacerBilan();
@@ -153,8 +170,9 @@ export async function retirerDisciple(dsc) {
 
 // Fin de rencontre : le berger dit où ils se sont arrêtés. Le disciple voit ses conseils pour la semaine.
 export async function fixerSemaine(dsc, semaine) {
-  const s = { pas: semaine.pas, fini: !!semaine.fini, partie: semaine.partie ?? -1, quand: new Date().toISOString() };
-  if (dsc.code) await api('semaine', { code: dsc.code, cle: dsc.cle, ...s });
+  const { lecon, mot, termine, garder } = semaine;
+  const s = { pas: semaine.pas, fini: !!semaine.fini, partie: semaine.partie ?? -1, quand: (garder && dsc.semaine?.quand) || new Date().toISOString(), ...(lecon && { lecon }), ...(mot && { mot }), ...(termine && { termine }) };
+  if (dsc.code) await api('semaine', { code: dsc.code, cle: dsc.cle, ...s, ...(garder && { garder }) });
   ecrireDisciples(lireDisciples().map((x) => (x.id === dsc.id ? { ...x, semaine: s } : x)));
   return s;
 }

@@ -3,7 +3,11 @@ import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
 import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { FeuillePartage } from './composants/PartagerVerset.jsx';
-import { Demarrage } from './ecrans/Demarrage.jsx';
+import { Demarrage, PremierChoix } from './ecrans/Demarrage.jsx';
+import { EntreeCode, TrouverBerger } from './ecrans/accompagner/Entree.jsx';
+import { AjouterDisciple } from './ecrans/accompagner/Berger.jsx';
+import { lireDisciples } from './donnees/carnet.js';
+import { choisirReponse } from './donnees/monAccueil.js';
 import { Accueil } from './ecrans/Accueil.jsx';
 import { Plus } from './ecrans/Plus.jsx';
 import { PartagerApp } from './ecrans/PartagerApp.jsx';
@@ -76,7 +80,7 @@ import { lecteur } from './audio/lecteur.js';
 import { voix } from './audio/voix.js';
 import { route, ongletDe, remplacer } from './outils/routeur.js';
 import { useSignal } from './outils/signal.js';
-import { ouEnEsTu, repondre } from './donnees/ouEnEsTu.js';
+import { ouEnEsTu } from './donnees/ouEnEsTu.js';
 import { reglages, modifierReglages, demanderStockagePersistant } from './donnees/reglages.js';
 import { positionLecture } from './donnees/annotations.js';
 import { SUJETS } from './donnees/contenu.js';
@@ -134,8 +138,9 @@ function titre([a, b, c, d]) {
     const th = b === 'pas' ? pasDe(c) : null;
     if (!b) return 'Accompagner';
     if (b === 'suivi') return 'Accompagner';
+    if (b === 'trouver') return 'Trouver un berger';
     if (b === 'pas' && th && p.imprimer !== 'vierge' && (p.role === 'encadreur' || p.role === 'accompagnateur')) return `Thème ${th.numero} · ${th.titre}`;
-    return b === 'pas' ? (p.imprimer === 'vierge' ? 'Fiche vierge' : p.role === 'encadreur' || p.role === 'accompagnateur' ? 'Fiche du berger' : 'Mon carnet') : b === 'bilan' ? (c === 'synthese' ? 'Synthèse du bilan' : 'Mon bilan de vie') : b === 'formation' ? 'Formation du berger' : b === 'disciple' ? (lienDisciple.valeur ? 'Mon programme' : 'Nouveau converti') : b === 'encadreur' ? (c === 'nouveau' ? 'Mes disciples' : d === 'accueil' ? 'Rencontre d\'accueil' : d === 'envoye' ? 'Rencontre terminée' : d === 'reponses' ? 'Ses réponses' : dsc || 'Mes disciples') : b === 'disciples' ? 'Mes disciples' : b === 'orientations' ? 'Orientations' : b === 'volumes' ? 'Les volumes' : b === 'essai' ? 'Fiche d\'essai' : b === 'accueil' ? 'Rencontre d\'accueil' : 'Suivi des nouveaux convertis'; }
+    return b === 'pas' ? (p.imprimer === 'vierge' ? 'Fiche vierge' : p.role === 'encadreur' || p.role === 'accompagnateur' ? 'Fiche du berger' : 'Mon carnet') : b === 'bilan' ? (c === 'synthese' ? 'Synthèse du bilan' : 'Mon bilan de vie') : b === 'formation' ? 'Formation du berger' : b === 'disciple' ? (lienDisciple.valeur ? 'Mon programme' : 'Nouveau converti') : b === 'encadreur' ? (c === 'nouveau' ? 'Mon disciple' : !c && !lireDisciples().length ? 'Accompagner' : d === 'accueil' ? 'Rencontre d\'accueil' : d === 'envoye' ? 'Rencontre terminée' : d === 'reponses' ? 'Ses réponses' : dsc || 'Mes disciples') : b === 'disciples' ? 'Mes disciples' : b === 'orientations' ? 'Orientations' : b === 'volumes' ? 'Les volumes' : b === 'essai' ? 'Fiche d\'essai' : b === 'accueil' ? 'Rencontre d\'accueil' : 'Suivi des nouveaux convertis'; }
   if (a === 'grandir' && b === 'enseignements') return null;  // le titre est dans l'image (maquette 14)
   if (a === 'grandir' && b === 'formation') return 'Formation';
   if (a === 'grandir' && b === 'serie') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Série';
@@ -184,7 +189,7 @@ function Ecran({ r }) {
   if (a === 'admin') return <Admin page={b} />;
   if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <Equilibre modifier={b === 'modifier'} />;
   if (a === 'accompagner') return b === 'pas' ? <Pas key={c} id={c} role={r.params.role} imprimer={r.params.imprimer} disciple={r.params.disciple} partie={r.params.partie} /> : b === 'bilan' ? (c === 'synthese' ? <BilanSynthese /> : <VersCarnetBilan />)
-    : b === 'formation' ? <FormationBerger /> : b === 'disciple' ? <EspaceConverti /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <MesDisciples ajout /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c && d === 'avant' ? <AvantRencontre id={c} /> : c && d === 'reponses' ? <ReponsesDisciple id={c} pas={r.params.pas} /> : c && d === 'envoye' ? <Envoye id={c} fin={r.params.fin} /> : c ? <FicheDisciple key={c + (r.params.voir || '')} id={c} /> : <MesDisciples />)
+    : b === 'formation' ? <FormationBerger /> : b === 'disciple' ? <EspaceConverti /> : b === 'trouver' ? <TrouverBerger /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <AjouterDisciple /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c && d === 'avant' ? <AvantRencontre id={c} /> : c && d === 'reponses' ? <ReponsesDisciple id={c} pas={r.params.pas} /> : c && d === 'envoye' ? <Envoye id={c} fin={r.params.fin} /> : c ? <FicheDisciple key={c + (r.params.voir || '')} id={c} /> : <MesDisciples />)
     : b === 'volumes' ? <Volumes /> : b === 'orientations' ? <Orientations /> : b === 'essai' ? <Essai /> : b === 'accueil' ? <RencontreAccueil /> : <AccompagnerMenu />;
   if (a === 'disciple') return b === 'defi' ? <DefiJour id={c} /> : b === 'verset' ? <VersetSemaine /> : b === 'temoignages' ? <Temoignages /> : b === 'cinq' ? <ListeCinq /> : <VersFondations />;   // les outils du disciple sont au début de Fondations
   if (a === 'orizon') return <Demenagement />;
@@ -257,15 +262,11 @@ export function App() {
   // L'écran d'ouverture (index.html) attend ce signal : l'écran est dessiné, ses images et ses lettres sont là.
   useEffect(() => { ecranPret(); }, []);
 
-  // À la première ouverture, une seule question : « Où en es-tu avec Jésus ? ». On ne la revoit plus ; la réponse se change dans Mon espace.
-  // Quand la politique de confidentialité change, on le dit une fois, sans reposer la question à qui y a répondu.
-  const aRepondre = etape === 'question' && !lienNC && r.segments[0] === 'accueil';
-  if (!accepte || aRepondre) {
-    return (
-      <Demarrage miseAJour={!accepte && !!reg.premierLancementVu} dejaAccepte={accepte}
-        surCommencer={(rep) => { if (rep) { repondre(rep); scrollTo(0, 0); } if (accepte) return; modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); }} />
-    );
-  }
+  // Première ouverture : la vision et l'accord, puis une seule question. Celui qui ouvre le lien de son berger arrive directement sur son code.
+  // On ne revoit plus la question ; la réponse se change dans Mon espace. Quand la politique de confidentialité change, on le dit une fois.
+  if (!accepte) return <Demarrage miseAJour={!!reg.premierLancementVu} surCommencer={() => { scrollTo(0, 0); modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); }} />;
+  if (etape === 'question' && !lienNC && r.segments[0] === 'accueil') return <PremierChoix choisir={(rep) => { choisirReponse(rep); scrollTo(0, 0); }} />;
+  if (r.segments[0] === 'accompagner' && (r.segments[1] === 'code' || (r.segments[1] === 'disciple' && r.params.code))) return <><EntreeCode key={r.params.code || ''} code0={r.params.code} /><Notification /></>;
 
   // Mode « Montrer » : plein écran, sans en-tête ni onglets.
   if (r.segments[0] === 'montrer') {

@@ -5,7 +5,9 @@ import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 import { RendezVous } from './Accueil.jsx';
-import { ouEnEsTu, repondre, REPONSES } from '../donnees/ouEnEsTu.js';
+import { ouEnEsTu, REPONSES } from '../donnees/ouEnEsTu.js';
+import { choisirReponse } from '../donnees/monAccueil.js';
+import { ouvrirPlus } from '../composants/Navigation.jsx';
 import { notifier } from '../composants/Notification.jsx';
 import { niveauEnCours } from './grandir/Grandir.jsx';
 import { nomPas, pasDe } from './accompagner/Accompagner.jsx';
@@ -57,13 +59,18 @@ function Rappel({ utile }) {
     </section>);
 }
 
-// « Où en es-tu avec Jésus ? » : la réponse donnée à la première ouverture se change ici. L'accueil suit la nouvelle réponse.
-function OuJEnSuis() {
-  const e = useSignal(ouEnEsTu), [ouvert, setOuvert] = useState(false);
-  const choisir = (id) => { try { localStorage.removeItem('yeshaya:accueil-complet'); } catch { /* stockage indisponible */ } repondre(id); setOuvert(false); notifier('Ton accueil est à jour.'); };
+// « Où en es-tu avec Jésus ? » : la réponse donnée à la première ouverture se change ici. L'accueil suit aussitôt. Le code d'un berger compte plus que la réponse :
+// quitter un parcours avec un berger demande une confirmation, et le carnet est gardé.
+function OuJEnSuis({ lien }) {
+  const rep = useSignal(ouEnEsTu), [ouvert, setOuvert] = useState(false), relie = lien?.mode === 'relie' || lien?.mode === 'attente', e = lien ? 'nouveau' : rep;
+  const choisir = async (id) => {
+    if (relie && id !== 'nouveau' && !confirm('Quitter le parcours avec ton berger ? Il ne verra plus tes réponses. Ton carnet reste sur ce téléphone.')) return;
+    await choisirReponse(id); setOuvert(false); notifier('Ton accueil est à jour.');
+  };
   return <>
     <button type="button" class="mq-ligne" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)}><Vignette image={P('marche')} /><span><b>Où j'en suis avec Jésus</b><small>{REPONSES[e] || 'Répondre'}</small></span><Icone nom="chevron" taille={20} /></button>
-    {ouvert && <div class="me-ou" role="radiogroup" aria-label="Où en es-tu avec Jésus ?">{Object.entries(REPONSES).map(([id, t]) => <button type="button" role="radio" aria-checked={e === id} onClick={() => choisir(id)}>{t}{e === id && <Icone nom="verifie" taille={20} />}</button>)}</div>}
+    {ouvert && <div class="me-ou" role="radiogroup" aria-label="Où en es-tu avec Jésus ?">{Object.entries(REPONSES).map(([id, t]) => <button type="button" role="radio" aria-checked={e === id} onClick={() => choisir(id)}>{t}{e === id && <Icone nom="verifie" taille={20} />}</button>)}
+      <a class="premiere__code" href="#/accompagner/code"><Icone nom="cle" taille={20} /> J'ai reçu un code de mon berger</a></div>}
   </>;
 }
 
@@ -88,7 +95,7 @@ export function Plus() {
         <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `La Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
         <Ligne lien="grandir/enseignements" image={P('enseignements')} titre="Leçons" texte={niveau ? `${niveau.nom} · ${niveau.faits} leçon${s(niveau.faits)} lue${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
         {lien && <Ligne lien="accompagner/disciple" image={P('debut')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
-        {!lien && <OuJEnSuis />}
+        <OuJEnSuis lien={lien} />
         <Ligne lien="jouer/badges" image={P('jeux')} titre="Jeux" texte={`${badges} badge${s(badges)} sur ${BADGES.length}`} part={badges / BADGES.length} />
       </section>
       <section class="pj-bloc">
@@ -103,6 +110,10 @@ export function Plus() {
         <Ligne lien="telechargements" image={P('installer')} titre="Mes téléchargements" texte="À lire et à écouter sans internet" />
         <Ligne lien="sauvegarde" image={P('sauvegarde')} titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
         <Ligne lien="parametres" image={P('reglages')} titre="Réglages" texte={VERSION_PLAY ? "Texte, voix, thème" : "Texte, voix, thème, mode discret"} />
+      </section>
+      <section class="pj-bloc">
+        <Ligne lien="ecrire?sujet=accompagnement" image={P('nous-ecrire')} titre="J'ai besoin d'aide" texte="Une question, une prière : écris-nous" />
+        <button type="button" class="mq-ligne" onClick={ouvrirPlus}><Vignette image={P('partager')} /><span><b>Voir tout Yeshaya</b><small>Toutes les rubriques de l'application</small></span><Icone nom="chevron" taille={20} /></button>
       </section>
       <a class="bouton bouton--or pa-bouton" href="#/partager"><Icone nom="partager" taille={22} />Partager Yeshaya</a>
       <nav class="me-pied" aria-label="Yeshaya">

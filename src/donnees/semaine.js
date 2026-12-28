@@ -8,7 +8,7 @@ const RESERVE = import.meta.glob('/content/series/lectures-semaine.json', { eage
 const PLUS = import.meta.glob('/content/series/conseils-semaine.json', { eager: true, import: 'default' })['/content/series/conseils-semaine.json'] || {};
 
 // Titre et lien d'une référence : « nc5 », « dj4 » ou l'identifiant d'un enseignement.
-function resoudre(ref) {
+export function resoudre(ref) {
   const m = /^(nc|dj)(\d+)$/.exec(ref);
   const x = m ? { type: m[1], n: +m[2] } : { type: 'ens', id: ref };
   let titre = null;
@@ -17,7 +17,7 @@ function resoudre(ref) {
   }
   if (!m) titre = titre || ENSEIGNEMENTS.find((e) => e.id === ref)?.titre;
   if (!titre) return null;
-  return { titre, lien: lienDe(x), court: m?.[1] === 'nc' };
+  return { ref, titre, lien: lienDe(x), court: m?.[1] === 'nc' };
 }
 
 // Conseils pour la semaine, à partir de la fiche du thème à travailler (le même, ou le suivant).
@@ -26,12 +26,12 @@ export function conseilsSemaine(fiche, s) {
   const restantes = s.fini ? [] : fiche.parties.slice((s.partie ?? -1) + 1).map((p) => p.titre);
   const lie = ENSEIGNEMENTS.find((e) => e.id === fiche.enseignement);
   const lecons = [
-    lie && { titre: lie.titre, lien: '#/grandir/enseignement/' + lie.id, minutes: lie.lecture_minutes, principal: true },
+    lie && { ref: lie.id, titre: lie.titre, lien: '#/grandir/enseignement/' + lie.id, minutes: lie.lecture_minutes, principal: true },
     ...(PLUS[fiche.id] || []).map(resoudre),
   ].filter(Boolean);
   // D'autres enseignements du même thème : pour changer chaque jour sans revenir sur ce qui est fait.
   const memes = lie ? ENSEIGNEMENTS.filter((e) => e.theme === lie.theme && e.id !== lie.id && !lecons.some((x) => x.lien.endsWith(e.id))).sort((a, b) => a.id.localeCompare(b.id)) : [];
-  const autres = memes.map((e) => ({ titre: e.titre, lien: '#/grandir/enseignement/' + e.id, minutes: e.lecture_minutes }));
+  const autres = memes.map((e) => ({ ref: e.id, titre: e.titre, lien: '#/grandir/enseignement/' + e.id, minutes: e.lecture_minutes }));
   const lecture = lectureRestante(fiche, s);
   // Pour lire un chapitre par jour sans se répéter, même si la rencontre tarde ou si le thème revient : la réserve de chapitres du thème, à la suite.
   const jours = [...(lecture?.jours || [])];
@@ -59,6 +59,9 @@ export function messageSemaine(prenom, fiche, s, c) {
   else if (c.restantes.length) l.push('', `Finir le thème « ${fiche.titre} » : ${c.restantes.join(' ; ')}.`);
   if (c.lecture?.jours?.length) l.push('', `Lire la Bible : ${c.lecture.jours.join(', ')}.`);
   if (c.verset) l.push('', `Verset à apprendre : ${c.verset}.`);
+  const reco = s.lecon && resoudre(s.lecon);
+  if (reco) l.push('', `Je te recommande : ${reco.titre}.`);
+  if (s.mot) l.push('', s.mot);
   if (c.lecons.length) l.push('', 'À lire ou écouter dans l\'application Yeshaya :', ...c.lecons.map((x) => '• ' + x.titre));
   return l.join('\n');
 }

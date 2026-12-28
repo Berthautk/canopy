@@ -85,21 +85,21 @@ export function FormationBerger() {
       <Haut titre="Formation du berger" />
       <div class="frm-tete">
         <h2 class="acn-titre">Ta formation de berger</h2>
-        <p class="acn-sous">{fini ? 'Toutes les leçons sont lues. Tu peux les relire quand tu veux.' : 'Six leçons courtes, dans l\'ordre. Lis-les avant ta première rencontre.'}</p>
+        <p class="acn-sous">{fini ? 'Toutes les leçons sont lues. Tu peux les relire quand tu veux.' : 'Six leçons courtes, recommandées. Lis-les quand tu veux, dans l\'ordre que tu veux.'}</p>
         <div class="frm-avance" aria-label={`${lues.filter((x) => LECONS.some((l) => l.id === x)).length} leçons lues sur ${LECONS.length}`}>
           {LECONS.map((l) => <i class={lues.includes(l.id) ? 'on' : ''} />)}
         </div>
       </div>
       <ol class="frm-liste">
         {LECONS.map((l, i) => {
-          const fait = lues.includes(l.id), actif = i === prochaine, ferme = !fait && !actif;
+          const fait = lues.includes(l.id), actif = i === prochaine;
           return (
             <li id={'frm-' + i}>
-              <button class={'frm-lecon' + (fait ? ' frm-lecon--faite' : '') + (actif ? ' frm-lecon--active' : '') + (ferme ? ' frm-lecon--fermee' : '') + (allumee === i ? ' frm-lecon--allumee' : '')}
-                disabled={ferme} onClick={() => setOuverte(i)} aria-label={`Leçon ${i + 1} : ${l.titre}${fait ? ', lue' : ferme ? ', pas encore ouverte' : ''}`}>
-                <span class="frm-lecon__n">{fait ? <Icone nom="verifie" taille={20} /> : ferme ? <Icone nom="cadenas" taille={18} /> : i + 1}</span>
+              <button class={'frm-lecon' + (fait ? ' frm-lecon--faite' : '') + (actif ? ' frm-lecon--active' : '') + (allumee === i ? ' frm-lecon--allumee' : '')}
+                onClick={() => setOuverte(i)} aria-label={`Leçon ${i + 1} : ${l.titre}${fait ? ', lue' : ''}`}>
+                <span class="frm-lecon__n">{fait ? <Icone nom="verifie" taille={20} /> : i + 1}</span>
                 <span class="frm-lecon__corps"><b>{l.titre}</b><small>{l.sous} · {l.minutes} min</small></span>
-                <span class="frm-lecon__action">{fait ? 'Relire' : actif ? 'Lire' : ''}</span>
+                <span class="frm-lecon__action">{fait ? 'Relire' : 'Lire'}</span>
               </button>
             </li>);
         })}

@@ -1,11 +1,11 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { ACCOMPAGNEMENT, ENSEIGNEMENTS, chargerFiche, numeroEns } from '../../donnees/contenu.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
-import { aller, remplacer, retourVers, revenirOuRemplacer, route } from '../../outils/routeur.js';
+import { aller, oublierOrdre, remplacer, retourVers, revenirOuRemplacer, route } from '../../outils/routeur.js';
 import { useSignal } from '../../outils/signal.js';
 import { compter } from '../../donnees/mesure.js';
 import { partager, copier } from '../../outils/partage.js';
@@ -16,12 +16,13 @@ import {
 } from '../../donnees/carnet.js';
 import {
   lienDisciple, avancerSeul, rejoindre, travaillerSeul, quitterLien, actualiserDisciple, etatEnvoi, formaterCode,
-  creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv, fixerSemaine,
+  creerDisciple, etatDuDisciple, avancerDisciple, retirerDisciple, renommerDisciple, effacerMesDonnees, rouvrirCode, fixerRdv,
 } from '../../donnees/suivi.js';
 import { lireLeBilan, motsPourToi, sansEffet, texteOrientation } from '../../donnees/bilan.js';
 import { BilanDomaines } from './BilanDomaines.jsx';
 import { conseilsSemaine, messageSemaine } from '../../donnees/semaine.js';
-import { Rencontre, Seance, dureeDe, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure, DemandeTelephone } from './Parcours.jsx';
+import { leconRecommandee } from '../../donnees/programme.js';
+import { Rencontre, Recommander, Seance, dureeDe, useAllerAuRdv, Fenetre, Haut, Tete, Titre, Pli, rdvAVenir, jourHeure, DemandeTelephone } from './Parcours.jsx';
 import { ProgrammeNC, BilanSemaine } from '../../composants/ProgrammeNC.jsx';
 import { Assiduite, Pastilles } from '../../composants/Assiduite.jsx';
 import { chargerEtats, carnetsLocaux, assiduite } from '../../donnees/assiduite.js';
@@ -36,18 +37,17 @@ export const pasSuivant = (id, reste) => { const l = tousLesPas(), r = l.some((p
 export const nomPas = (p) => (!p ? '' : (p.volume != null && p.volume !== 1 ? `Volume ${p.volume} · ` : '') + `Thème ${p.numero} · ${p.titre}`);
 // Le message à envoyer au nouveau converti. Le code et le prénom sont seuls sur leur ligne :
 // sur WhatsApp, un appui long sélectionne alors la ligne entière, sans le reste de la phrase.
+// Le lien ouvre Yeshaya avec le code déjà rempli. Le code est aussi écrit en clair : le lien s'ouvre parfois dans un autre navigateur.
+export const lienDuCode = (code) => `${location.origin}/#/accompagner/disciple?code=${code}`;
 export const messageCode = (d) => `Bonjour ${d.prenom} !
 
-Pour notre suivi, ouvre l'application Yeshaya :
-${location.origin}
+Commençons ton parcours avec Jésus. Touche ce lien, puis écris ton prénom :
+${lienDuCode(d.code)}
 
-Touche « Plus », puis « Accompagner », puis « Je suis nouveau converti ».
+Si ton code n'apparaît pas, ouvre Yeshaya et touche « J'ai reçu un code de mon berger ».
 
-Ton code :
-${d.code}
-
-Ton prénom à écrire :
-${d.prenom}`;
+Ton code : ${d.code}
+Ton prénom à écrire : ${d.prenom}`;
 
 // Le bloc du code : on peut le copier, copier le prénom, copier tout le message, ou l'envoyer.
 // Copier est important : sur WhatsApp, recopier un code à la main est pénible et source d'erreurs.
@@ -67,7 +67,7 @@ function CarteCode({ d, titre, apres }) {
         <button class="bouton bouton--contour bouton--petit" onClick={() => copie('Prénom', d.prenom)}><Icone nom="copier" taille={16} /> Copier le prénom</button>
       </div>
       <p class="ligne__desc">Prénom à écrire : <b class="acc-selection">{d.prenom}</b></p>
-      <button class="bouton bouton--or" style="width:100%" onClick={envoyer}><Icone nom="partager" taille={18} /> Envoyer le code par WhatsApp</button>
+      <button class="bouton bouton--or" style="width:100%" onClick={envoyer}><Icone nom="partager" taille={18} /> Envoyer son lien par WhatsApp</button>
       <button class="bouton bouton--contour" style="width:100%;margin-top:8px" onClick={() => copie('Message', messageCode(d))}><Icone nom="copier" taille={18} /> Copier le message (SMS, Telegram…)</button>
       {apres}
     </section>
@@ -521,6 +521,7 @@ export function FicheDisciple({ id }) {
       {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger carnet={serveur?.carnets?.[d.pas]} />}
 
       </Pli>}
+      <Pli titre="Je lui recommande" sous={leconRecommandee(d)?.titre || 'Une leçon et un petit mot, si tu veux'}><Recommander d={d} apres={() => setL(lireDisciples())} /></Pli>
       <Pli titre="Mes notes" sous="Points à reprendre, sujets de prière">
         <label class="etiquette-champ" style="margin-top:0" for="fd-notes">Mes notes : points à reprendre, sujets de prière</label>
         <textarea id="fd-notes" class="champ champ--zone" rows={4} value={d.notes} onInput={(e) => maj('notes', e.currentTarget.value)} />
@@ -696,7 +697,7 @@ export function Pas({ id, role, imprimer, disciple, partie }) {
 // Rien n'est bloqué : toutes les parties du thème sont ouvertes, dans l'ordre ; Suivant s'active quand la partie est lue.
 // Le converti ne voit ni les réponses attendues ni le thème suivant tant que son berger ne l'a pas remis.
 function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lien, env, ens, suivant }) {
-  const [ouvert, setOuvert] = useState(null), [bilAncien] = useState(() => (id === PAS_BILAN ? lireBilan() : {}));
+  const [ouvert, setOuvert] = useState(null), pageDemandee = useRef(route.valeur.params?.suite === '1'), [bilAncien] = useState(() => (id === PAS_BILAN ? lireBilan() : {}));
   const ecrans = [{ titre: 'Pour bien commencer', intro: true }, ...f.parties.map((p) => ({ titre: p.titre, p }))];
   const compte = (p) => {
     const qs = p.elements.filter((e) => e.type === 'question'), vf = p.elements.filter((e) => e.type === 'vf').flatMap((e) => e.items);
@@ -706,6 +707,8 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
   const tot = f.parties.map(compte).reduce((a, n) => ({ fait: a.fait + n.fait, total: a.total + n.total }), { fait: 0, total: 0 });
   const fini = (k) => { const e = ecrans[k]; if (e.intro) return vus.includes(0); const n = compte(e.p); return n.total ? n.fait >= n.total : vus.includes(k); };
   const prochain = ecrans.findIndex((_, k) => !fini(k));
+  // « Répondre », sur l'accueil : le carnet s'ouvre à la page où la personne s'est arrêtée.
+  useEffect(() => { if (pageDemandee.current) { pageDemandee.current = false; oublierOrdre('suite'); setOuvert(prochain < 0 ? 0 : prochain); } }, []);
   const voir = (k) => { if (!vus.includes(k)) maj('vus', [...vus, k]); };
   const E = ouvert != null ? ecrans[ouvert] : null;
   const nom = (t) => { const x = t.replace(/^Pour commencer : /, ''); return x.charAt(0).toUpperCase() + x.slice(1); };

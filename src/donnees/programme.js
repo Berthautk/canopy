@@ -2,7 +2,10 @@
 // Le thème en cours (donné par le berger) décide de la lecture, du verset et des enseignements ;
 // le volume décide des gestes envers le prochain. Rien n'est inventé : ce sont des consignes simples.
 import { ACCOMPAGNEMENT } from './contenu.js';
-import { conseilsSemaine } from './semaine.js';
+import { conseilsSemaine, resoudre } from './semaine.js';
+import { lectures } from './lectures.js';
+import { parcours } from './priere.js';
+import { faitsJour } from './journee.js';
 import { lireCarnet, ecrireCarnet } from './carnet.js';
 
 const JOUR = 864e5;
@@ -79,16 +82,22 @@ export function etatSemaine(l) {
   return { jours, jour: jours + 1, enAttente, retard: Math.max(0, jours - 6) };
 }
 
-// Le programme du jour n'existe que si le berger a dit « on n'a pas fini ce thème » : il reste des parties à voir, il garde le fil
-// jusqu'à la rencontre. Quand le thème est fini, le suivant commence : il travaille sa fiche (son carnet), sans programme.
-// Avant la première rencontre (pas encore de thème donné par le berger) et sans berger, le programme du jour est là.
-export const programmeActif = (l) => !!l && (l.mode !== 'relie' || !l.semaine || (l.semaine.pas === l.pas && l.semaine.fini === false));
+// Le programme du jour est toujours là : si une semaine passe sans rencontre, la personne garde son thème et continue de lire. Jamais d'écran vide.
+export const programmeActif = (l) => !!l;
 
 // La prière du jour est terminée jusqu'au bout : le geste « Prier » se coche tout seul (la clé est celle de tachesDuJour).
 export function cocherPriereDuJour(l) {
   if (!programmeActif(l) || !l.pas) return;
   const c = lireCarnet(l.pas), cle = 'j:' + cleJour() + ':priere';
   if (!c.sem?.[cle]) ecrireCarnet(l.pas, { ...c, sem: { ...(c.sem || {}), [cle]: true } });
+}
+
+// La leçon que le berger a recommandée, tant qu'elle n'est pas lue.
+export const leconRecommandee = (l) => (l?.semaine?.lecon && resoudre(l.semaine.lecon)) || null;
+function recommandation(l) {
+  const r = leconRecommandee(l); if (!r) return null;
+  const m = /^(nc|dj)(\d+)$/.exec(r.ref), p = parcours.valeur;
+  return (m ? (p[m[1] === 'nc' ? 'faits' : 'dj'] || []).includes(+m[2]) : lectures.valeur.lus.includes(r.ref)) ? null : r;
 }
 
 // Les tâches du jour. Chaque tâche a une clé stable, cochée dans le carnet du thème (le berger la voit).
@@ -103,14 +112,34 @@ export function tachesDuJour(l, fiche, date = new Date(), devoir = []) {
   else t.push({ cat: 'parole', titre: 'Lire la Parole', texte: 'Lis un chapitre de ta Bible, lentement.', lien: '#/bible' });
   t.push({ cat: 'priere', titre: 'Prier', texte: 'La prière du jour : prier comme Paul, avec des mots simples.', lien: '#/priere/temps' });
   devoir = devoir.filter((d) => !/^Lis\b/.test(d));
-  const lecons = [...(c?.lecons || []), ...(c?.autres || [])];
-  if (lecons.length) { const x = lecons[jours % lecons.length]; t.push({ cat: 'enseignement', titre: 'Écouter ou lire un enseignement', texte: x.titre, lien: x.lien }); }
+  // Ce que le berger recommande passe avant les propositions, même si le thème n'est pas fini.
+  const reco = recommandation(l), lecons = [...(c?.lecons || []), ...(c?.autres || [])];
+  if (reco || lecons.length) { const x = reco || lecons[jours % lecons.length]; t.push({ cat: 'enseignement', reco: !!reco, titre: 'Écouter ou lire un enseignement', texte: x.titre, lien: x.lien }); }
   const liste = PROCHAIN[v] || PROCHAIN[1];
   // L'activité du jour : le devoir de la semaine, un point par jour ; à défaut, un geste simple envers son prochain.
   if (devoir.length) t.push({ cat: 'prochain', titre: 'Mon activité du jour', texte: devoir[jours % devoir.length], lien: null });
   else t.push({ cat: 'prochain', titre: 'Mon activité du jour', texte: liste[(jours + date.getDate()) % liste.length], lien: null });
   return t.map((x) => ({ ...x, cle: 'j:' + cleJour(date) + ':' + x.cat }));
 }
+// L'accueil du nouveau converti : quatre activités, dans l'ordre. [id, verbe, icône, lien, fait]
+// « Répondre » se coche quand la personne a écrit dans son carnet aujourd'hui ; un carnet déjà rempli se relit. « Prier » se coche à la fin de la prière.
+export function activitesDuJour(l, fiche, carnetRempli) {
+  const sem = lireCarnet(l.pas).sem || {}, t = Object.fromEntries(tachesDuJour(l, fiche).map((x) => [x.cat, x])), jour = 'j:' + cleJour() + ':';
+  return {
+    lecture: t.parole.lien === '#/bible' ? '' : t.parole.texte, reco: !!t.enseignement?.reco,
+    pas: [
+      ['parole', 'Lire', 'bible', t.parole.lien, !!sem[jour + 'parole']],
+      t.enseignement && ['enseignement', 'Apprendre', 'casque', t.enseignement.lien, !!sem[jour + 'enseignement']],
+      ['carnet', carnetRempli ? 'Relire' : 'Répondre', 'crayon', `#/accompagner/pas/${l.pas}?suite=1`, !!sem[jour + 'carnet']],
+      ['priere', 'Prier', 'priere', '#/priere/temps', !!sem[jour + 'priere'] || faitsJour.valeur.includes('priere')],
+    ].filter(Boolean),
+  };
+}
+export function cocherActivite(l, id) {
+  const c = lireCarnet(l.pas), cle = 'j:' + cleJour() + ':' + id;
+  if (!c.sem?.[cle]) ecrireCarnet(l.pas, { ...c, sem: { ...(c.sem || {}), [cle]: true } });
+}
+
 // « Jean 3:16-18 » → « JHN/3/16 » pour ouvrir la Bible (repli : Bible).
 import { lireReference } from '../bible/references.js';
 function refLien(txt) { const r = lireReference(txt); return r ? `${r.code}/${r.c}${r.v ? '/' + r.v : ''}` : ''; }

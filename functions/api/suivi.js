@@ -177,7 +177,11 @@ export async function onRequestPost({ request, env }) {
   if (c.action === 'semaine' && berger) {
     const pas = String(c.pas || ''), partie = Number.isInteger(c.partie) ? c.partie : -1;
     if (!PAS.test(pas) || partie < -1 || partie > 30) return json({ ok: false }, 400);
-    const semaine = JSON.stringify({ pas, fini: !!c.fini, partie, quand: maintenant() });
+    // Facultatif : un enseignement que le berger recommande, un petit mot, et la fin du parcours. Changer sa recommandation entre deux
+    // rencontres (« garder ») ne déplace pas la date de la dernière rencontre.
+    const lecon = /^[a-z0-9-]{2,90}$/.test(c.lecon || '') ? c.lecon : '', mot = String(c.mot || '').replace(/\s+/g, ' ').trim().slice(0, 200);
+    const quand = (c.garder === true && semaineDe(s)?.quand) || maintenant();
+    const semaine = JSON.stringify({ pas, fini: !!c.fini, partie, quand, ...(lecon && { lecon }), ...(mot && { mot }), ...(c.termine === true && { termine: true }) });
     await db.prepare('UPDATE suivis SET semaine = ?, maj = ? WHERE code = ?').bind(semaine, maintenant(), code).run();
     return json({ ok: true, semaine: JSON.parse(semaine) });
   }
