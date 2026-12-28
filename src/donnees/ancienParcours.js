@@ -2,7 +2,7 @@
 // elles restent sur le téléphone, et la personne peut en garder un fichier que la nouvelle application sait lire.
 import { get } from 'idb-keyval';
 
-export const NOUVELLE_ADRESSE = '';   // à remplir quand la nouvelle application sera en ligne
+export const NOUVELLE_ADRESSE = 'https://debout90.pages.dev/';   // Debout ; son accueil sait lire le fichier des réponses
 export async function ancienParcours() {
   try { const o = await get('yeshaya:orizon'); return o && (o.faits?.length || o.lus?.length || Object.keys(o.journal || {}).length) ? o : null; } catch { return null; }
 }
