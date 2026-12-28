@@ -18,7 +18,7 @@ function montee() {
   let n = 11; while (e['etape-' + n]) n++; return n;
 }
 const combien = (o) => (o && typeof o === 'object' ? Object.keys(o).length : 0);
-const SUITE = { berger: 'jeux:berger', canaan: 'jeux:canaan', moisson: 'jeux:moisson', muraille: 'jeux:muraille', mystere: 'jeux:mystere-niv', manne: 'jeux:manne-niv' };
+const SUITE = { berger: 'jeux:berger', char: 'jeux:char', canaan: 'jeux:canaan', moisson: 'jeux:moisson', muraille: 'jeux:muraille', mystere: 'jeux:mystere-niv', manne: 'jeux:manne-niv' };
 const nb = (n, mot) => (n > 0 ? `${n} ${mot}${n > 1 ? 's' : ''}` : '');
 
 // Le texte à montrer (« Niv. 12 », ou « Niveau 12 » en entier). Vide tant que le premier niveau n'est pas passé.

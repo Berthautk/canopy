@@ -13,7 +13,7 @@ import { lireAVoixHaute } from '../../audio/voix.js';
 
 // Tous les jeux sont des pages à part (public/jeux), en plein écran : [adresse, titre, description].
 const J = {
-  defi: ['defi', 'Défi du jour', '10 questions, les mêmes pour tous'], montee: ['chemin', 'La Montée', 'Allume les lampes jusqu\'au sommet'], course: ['course', 'La course de la vie', 'Évite le péché, Jésus te relève'], david: ['david', 'David et Goliath', 'Cinq pierres, une fronde et la foi'],
+  defi: ['defi', 'Défi du jour', '10 questions, les mêmes pour tous'], montee: ['chemin', 'La Montée', 'Allume les lampes jusqu\'au sommet'], course: ['course', 'La course de la vie', 'Évite le péché, Jésus te relève'], char: ['char', 'Le char de l\'Éthiopien', 'Sur la route avec Philippe, Actes 8'], david: ['david', 'David et Goliath', 'Cinq pierres, une fronde et la foi'],
   tempete: ['tempete', 'Paul dans la tempête', 'Tiens la barre jusqu\'à l\'île'], voyages: ['pelerin', 'Les voyages de Paul', 'Retrouve les villes sur la vraie carte'], parole: ['parole', 'La Parole cachée', 'Relie les lettres, retrouve le verset'],
   lanternes: ['complete', 'Les lanternes', 'Rends au verset son mot perdu'], grave: ['memoriser', 'Gravé dans mon cœur', 'Apprends un verset par cœur'], fil: ['ordre', 'Le fil de l\'histoire', 'Remets les scènes dans l\'ordre'],
   canaan: ['canaan', 'Le voyage vers Canaan', 'Trace le chemin de Caleb'],
@@ -29,7 +29,7 @@ export const BLOCS = [
   { id: 'jeunes', photo: 'jouer-quiz-telephone', titre: 'Pour aller plus loin', sous: 'Tous les jeux et le défi du jour', debut: 'montee', rayons: [
     ['Chaque jour', ['defi', 'manne', 'montee']], ['Réfléchir', ['moisson', 'canaan', 'muraille']],
     ['Connaître la Bible', ['mystere', 'fil', 'voyages']], ['Apprendre des versets', ['parole', 'lanternes', 'grave']],
-    ['Action', ['berger', 'course', 'david', 'tempete']]] },
+    ['Action', ['char', 'berger', 'course', 'david', 'tempete']]] },
   { id: 'petits', photo: 'jouer-pere-fille', titre: 'En famille', sous: 'À faire ensemble, parent et enfant', lien: 'jouer/petits' },
   { id: 'groupe', photo: 'jouer-duel', titre: 'En groupe', sous: 'Entre amis', rayons: [['Jouer ensemble', ['tribunal', 'duel']]] },
 ];

@@ -10,6 +10,14 @@
       "image": "/assets/photos/an-2027-volant.webp"
     },
     {
+      "id": "2026-12-28-char-ethiopien",
+      "date": "2026-12-28",
+      "titre": "Le char de l'Éthiopien",
+      "texte": "Un nouveau grand jeu. Conduis le char sur la route de Gaza, rassemble les mots d'Ésaïe, fais monter Philippe et arrête-toi près de l'eau. Actes 8.",
+      "lien": "#/jouer/bloc/jeunes",
+      "image": "/assets/jeux/char-ethiopien.webp"
+    },
+    {
       "id": "2026-12-26-apprendre-a-lire",
       "date": "2026-12-26",
       "titre": "Apprendre à lire avec Noé",
