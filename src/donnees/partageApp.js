@@ -1,6 +1,12 @@
 // Partager Yeshaya : la vidéo de 30 secondes, le lien et le message qui les accompagne.
 export const LIEN = 'https://yeshaya.pages.dev/decouvrir';   // la page qui joue la vidéo, puis ouvre l'application
-export const MESSAGE = 'Je te partage Yeshaya, une application pour prier, lire la Bible et grandir avec Jésus. Elle est aussi adaptée à l\'affermissement des nouveaux convertis. C\'est gratuit, sans publicité et sans compte.';
+// Le message de Yeshaya : l'Éternel sauve (Ésaïe 45.22, mot pour mot dans public/bible/23-ISA.json).
+export const MESSAGE = [
+  'L\'Éternel sauve.',
+  '« Tournez-vous vers moi, et vous serez sauvés,\nVous tous qui êtes aux extrémités de la terre ! »\nÉsaïe 45.22',
+  'Jésus est venu pour te sauver. Découvre-le dans Yeshaya.',
+  'Pour prier, lire la Bible et affermir les nouveaux convertis. Gratuit, sans publicité et sans compte.',
+].join('\n\n');
 // ?v= : à augmenter quand la vidéo ou la carte change, sinon les téléphones gardent l'ancienne une semaine.
 export const VIDEO = '/partage/yeshaya.mp4?v=7', POIDS = '2 Mo';
 let video = null;

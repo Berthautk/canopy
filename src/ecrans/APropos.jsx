@@ -21,7 +21,10 @@ export function APropos() {
       <section class="carte apropos__nom">
         <h2><LogoComplet carte class="apropos__embleme" width="190" height="190" /></h2>
         <span class="pastille pastille--or">Signification du nom</span>
-        <p>Yeshaya est le nom hébreu du prophète Isaïe. Il signifie : "l'Éternel est salut".</p>
+        <p class="apropos__sauve">L'Éternel sauve.</p>
+        <p>Ce salut est en Jésus :</p>
+        <blockquote>« tu lui donneras le nom de Jésus ; c’est lui qui sauvera son peuple de ses péchés. »<small>Matthieu 1.21</small></blockquote>
+        <p>Yeshaya est le nom hébreu du prophète Ésaïe. Il signifie : « l'Éternel est salut ».</p>
       </section>
 
       <nav class="mn-bloc" aria-label="Nouveautés"><a class="mq-ligne mq-ligne--carre" href="#/nouveautes"><i class="carre carre--orange"><Icone nom="nouveautes" taille={22} /></i><span><b>Nouveautés</b><small>Ce qui a changé dans l'application</small></span><Icone nom="chevron" taille={22} /></a></nav>

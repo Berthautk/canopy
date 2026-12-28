@@ -2388,3 +2388,8 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 /* Petit téléphone ou grands caractères : l'écran de l'accord défile en entier, rien n'est coupé */
 .demarrage { overflow: hidden auto; } .demarrage__bandeau { flex: none; } .demarrage__politique { max-height: none; overflow: visible; box-sizing: border-box; }
 .demarrage__change { margin: 0; font: 500 1rem/1.5 var(--police-titre); color: var(--texte); } .demarrage__politique h2 { margin: 0; } .demarrage__change + .demarrage__accord { margin: 0; }
+/* Partage et nom de Yeshaya : l'Éternel sauve */
+.pa-apercu p { white-space: pre-line; }
+.apropos__nom .apropos__sauve { font: 700 1.7rem/1.15 var(--police-titre); color: var(--titre); }
+.apropos__nom blockquote { margin: 0; padding: 14px 16px; border-radius: 16px; background: var(--surface-2); color: var(--titre); font-size: 1.08rem; line-height: 1.5; }
+.apropos__nom blockquote small { display: block; margin-top: 6px; font-weight: 700; color: var(--accent-texte); }
