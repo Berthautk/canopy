@@ -128,6 +128,7 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
     if (n >= 1 && n < fin && !finie.current) garderProgres('lecture:' + id, { etape: n, fin: fines ? fin : undefined, partie: partieDe(n) || lireProgres('lecture:' + id)?.partie || 0, total: nbParties });
     surEcran?.(n, n === fin);
     if (partieDe(n)) surPartie?.(partieDe(n), n / fin);
+    else if (n >= 2 && n < fin && !etapes.some((_, k) => k < n && partieDe(k))) surPartie?.(1, n / fin);   // arrêtée dans les premières pages : l'accueil propose quand même de la reprendre
     if (n > 0 && !partieDe(n) && etapes.some((_, k) => k < n && partieDe(k))) surBas?.();
     if (!aLancer.current) return;
     aLancer.current = false; const t = setTimeout(lirePage, 200); return () => clearTimeout(t);

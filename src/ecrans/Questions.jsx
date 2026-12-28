@@ -53,7 +53,7 @@ export function Questions({ finir, quitter }) {
       {quitter && (lien?.mode === 'relie'
         ? <a class="premiere__lien" href="#/accompagner/disciple">En parler à mon berger</a>
         : <a class="premiere__lien" href="#/ecrire?sujet=accompagnement">Nous écrire</a>)}
-      <a class="premiere__code" href="#/accompagner/code"><Icone nom="cle" taille={21} /> J'ai reçu un code de mon berger</a>
+      {lien?.mode !== 'relie' && <a class="premiere__code" href="#/accompagner/code"><Icone nom="cle" taille={21} /> J'ai reçu un code de mon berger</a>}
     </div>);
 }
 function DeuxiemeRetour({ retour }) { useRetourFerme(retour); return <Retour faire={retour} />; }

@@ -107,7 +107,7 @@
   color-scheme: dark;
 }
 /* Les carrés d'icônes de « Autres prières », tels que dans les maquettes. */
-:root { --carre-vert: linear-gradient(160deg, #1FA463, #0B7A3B); --carre-bleu: linear-gradient(160deg, #4C8DF6, #1D5FD1); --carre-corail: linear-gradient(160deg, #FF7A6B, #DE4436); }
+:root { --carre-vert: linear-gradient(160deg, #1FA463, #0B7A3B); --carre-bleu: linear-gradient(160deg, #4C8DF6, #1D5FD1); --carre-corail: linear-gradient(160deg, #EC5A4A, #C93528); }
 /* La Bible à feuilleter : papier, pli de la reliure, encre, titre courant, filet, dorure de la tranche. « lb-nuit » : la même, la nuit. */
 :root {
   --lb-fond: linear-gradient(180deg, #F3EAFF, #E6D5FB); --lb-papier: #FFFBF0; --lb-pli: #CDBE9C; --lb-pli-2: #F3EAD4; --lb-encre: #2B1545; --lb-accent: #6D12D1; --lb-verso: #F7EFDD; --lb-filet: #D9C28A;
