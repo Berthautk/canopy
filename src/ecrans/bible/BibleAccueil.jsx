@@ -54,7 +54,7 @@ export function BibleAccueil() {
     const partir = () => { annoncerOuverture(); if (plein) remplacerPlein(lien); else aller(lien); };
     if (matchMedia('(prefers-reduced-motion: reduce)').matches || !couv.current?.animate) { partir(); return; }
     page.current.classList.add('bible-onglet--ouvre');
-    couv.current.animate([{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-112deg)' }], { duration: 520, easing: 'cubic-bezier(.45,.05,.55,1)', fill: 'forwards' });
+    couv.current.animate([{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-94deg)' }], { duration: 500, easing: 'cubic-bezier(.45,.05,.55,1)', fill: 'forwards' });
     const fin = corps.current.animate([{ transform: 'none' }, { transform: 'scale(1.5)' }], { duration: 440, delay: 180, easing: 'ease-in', fill: 'forwards' });
     let parti = false; const une = () => { if (!parti) { parti = true; partir(); } };
     fin.onfinish = une; setTimeout(une, 900);

@@ -2064,3 +2064,4 @@ button.mq-ligne { width: 100%; text-align: left; font: inherit; }
 :root[data-theme='sombre'] .lc-chemin .lc-ici i { border-color: var(--etape-faite); background: var(--etape-faite); color: var(--sur-etape); }
 .lc-chemin b { display: block; font: 700 1.08rem/1.25 var(--police-titre); } .lc-chemin small { display: block; font: 500 .92rem/1.3 var(--police-titre); color: var(--texte-doux); }
 .plan2__suite { width: 100%; text-align: left; } .plan2__suite[aria-expanded='true'] > svg { transform: rotate(90deg); } .plan2__aujourdhui .plan2__chiffres { margin: 0 0 8px; }
+.lc-recherche .ba-cherche { margin: 6px 0 0; }
