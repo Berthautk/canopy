@@ -33,7 +33,7 @@ export function DemanderPriere() {
           <input id="dp-prenom" class="champ" maxLength={40} value={f.prenom} onInput={maj('prenom')} />
           <label class="choix-ens" style="margin-top:12px"><input type="checkbox" checked={f.repondre} onChange={maj('repondre')} /><span>{dedans ? "Je souhaite aussi qu'on me recontacte ailleurs (WhatsApp ou e-mail)" : "Je souhaite qu'on me recontacte"}</span></label>
           {f.repondre && <><label class="etiquette-champ" for="dp-contact">Numéro WhatsApp ou e-mail</label>
-            <input id="dp-contact" class="champ" maxLength={80} value={f.contact} onInput={maj('contact')} required /></>}
+            <input id="dp-contact" class="champ" maxLength={80} value={f.contact} onInput={maj('contact')} placeholder="Avec l'indicatif du pays : +237…" required /></>}
           <label class="choix-ens" style="margin-top:12px"><input type="checkbox" checked={f.accord} onChange={maj('accord')} required />
             <span>J'accepte que ce message (qui peut parler de ma foi ou de ma santé) soit envoyé à l'équipe de Yeshaya pour prier pour moi, et conservé 12 mois au plus. J'ai au moins 15 ans, ou un parent est d'accord.</span></label>
           <button class="bouton bouton--plein" style="width:100%;margin-top:14px" disabled={f.texte.trim().length < 3 || !f.accord || etat === 'envoi'}>{etat === 'envoi' ? 'Envoi…' : 'Envoyer ma demande'}</button>

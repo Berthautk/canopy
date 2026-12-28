@@ -127,7 +127,7 @@ export function Admin({ page }) {
   );
 
   const L = etat.lignes;
-  const nouvelles = (etat.requetes || []).filter((r) => !r.lu).length;
+  const nouvelles = (etat.requetes || []).filter((r) => (etat.conversations?.[r.id] ? etat.conversations[r.id].etat === 'nouveau' : !r.lu)).length;
   const total = (f) => L.filter((l) => f(l.cle)).reduce((s, l) => s + l.n, 0);
   const parType = (t, liste) => { const x = parCle(t); return STRICT.has(t) ? x.filter(([k]) => liste.some((e) => propre(e.id) === k)) : x; };
   const parCle = (prefixe) => {

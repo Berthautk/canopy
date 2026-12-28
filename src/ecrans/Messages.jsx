@@ -64,9 +64,9 @@ export function Conversation({ id }) {
       {!n && !c.fermee && <p class="msg-note">Ton message est bien arrivé. La réponse viendra ici.</p>}
       {c.fermee && <p class="msg-note">Cette conversation est terminée : elle n'est plus chez l'équipe. Tu peux lui écrire de nouveau.</p>}
       <div ref={fin} class="msg-fin" />
-      {effacer ? <div class="msg-effacer"><p>Effacer cette conversation ? Ton message et les réponses seront effacés de ce téléphone et chez l'équipe.</p><div><button type="button" onClick={() => setEffacer(false)}>Garder</button><button type="button" onClick={async () => { const x = await effacerConversation(c); if (x) { setEffacer(false); setEtat(x); } else { notifier('Conversation effacée'); quitterVers('messages'); } }}>Effacer</button></div></div>
+      {effacer ? <div class="msg-effacer" ref={(e) => e?.scrollIntoView({ block: 'center' })}><p>Effacer cette conversation ? Ton message et les réponses seront effacés de ce téléphone et chez l'équipe.</p><div><button type="button" onClick={() => setEffacer(false)}>Garder</button><button type="button" onClick={async () => { const x = await effacerConversation(c); if (x) { setEffacer(false); setEtat(x); } else { notifier('Conversation effacée'); quitterVers('messages'); } }}>Effacer</button></div></div>
         : <button type="button" class="msg-lien" onClick={() => setEffacer(true)}>Effacer cette conversation</button>}
-      {!c.fermee && <form class="msg-champ" onSubmit={envoyer}>
+      {!c.fermee && !effacer && <form class="msg-champ" onSubmit={envoyer}>
         {etat && etat !== 'envoi' && <p role="alert">{etat}</p>}
         <textarea rows={1} maxLength={3000} value={texte} onInput={(e) => { setTexte(e.currentTarget.value); e.currentTarget.style.height = 'auto'; e.currentTarget.style.height = Math.min(150, e.currentTarget.scrollHeight) + 'px'; }} placeholder="Écris ta réponse" aria-label="Écris ta réponse" />
         <button type="submit" disabled={!texte.trim() || etat === 'envoi'} aria-label="Envoyer"><Icone nom="envoyer" taille={26} /></button>

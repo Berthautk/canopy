@@ -74,7 +74,7 @@ export function EcrireEquipe() {
           <label class="etiquette-champ" for="ec-prenom">Ton prénom (facultatif)</label>
           <input id="ec-prenom" class="champ" maxLength={40} value={f.prenom} onInput={maj('prenom')} />
           <label class="etiquette-champ" for="ec-contact">{dedans ? 'Pour te joindre aussi ailleurs : WhatsApp ou e-mail' : 'Pour te répondre : numéro WhatsApp ou e-mail'}{oblige ? '' : ' (facultatif)'}</label>
-          <input id="ec-contact" class="champ" maxLength={80} required={oblige} value={f.contact} onInput={maj('contact')} />
+          <input id="ec-contact" class="champ" maxLength={80} required={oblige} value={f.contact} onInput={maj('contact')} placeholder="Avec l'indicatif du pays : +237…" />
           {sujet === 'temoignage' && <label class="choix-ens" style="margin-top:12px"><input type="checkbox" checked={f.partage} onChange={maj('partage')} />
             <span>Vous pouvez partager mon témoignage pour encourager d'autres personnes, sans mon nom ni mon contact (facultatif).</span></label>}
           <label class="choix-ens" style="margin-top:12px"><input type="checkbox" checked={f.accord} onChange={maj('accord')} required />

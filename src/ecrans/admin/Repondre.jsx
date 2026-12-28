@@ -13,8 +13,9 @@ export const texteDemande = (r) => r.texte.replace(/^\[Message\] (\[[^\]]+\] ?)?
 // Un numéro de téléphone complet, avec l'indicatif du pays : sinon WhatsApp ne trouve personne.
 export function whatsapp(contact) {
   if (!contact || /@/.test(contact)) return '';
-  const n = contact.replace(/[^\d+]/g, '').replace(/^\+/, '').replace(/^00/, '');
-  return n.length >= 8 && n.length <= 15 ? 'https://wa.me/' + n : '';
+  const brut = contact.replace(/[^\d+]/g, ''), n = brut.replace(/^\+/, '').replace(/^00/, '');
+  const complet = /^(\+|00)/.test(brut) || n.length >= 11;   // sans indicatif, on ne devine pas le pays : le numéro reste visible, sans lien
+  return complet && n.length >= 8 && n.length <= 15 ? 'https://wa.me/' + n : '';
 }
 
 const CHOIX = [['enseignement', 'Un enseignement'], ['verset', 'Un verset'], ['priere', 'Une prière']];

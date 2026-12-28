@@ -44,9 +44,10 @@ export function ajouterConversation(d) {
 
 // Les réponses sont demandées à l'ouverture de l'application, au retour dessus, et sur la page « Mes messages ».
 let dernier = 0, enCours = null;
-export function chercherReponses(force = false) {
+export async function chercherReponses(force = false) {
+  if (enCours) { if (!force) return enCours; await enCours; }   // une lecture partie avant l'envoi ne contient pas le nouveau message : on relit après elle
   const l = conversations.valeur.filter((c) => !c.fermee).slice(0, 40);
-  if (!l.length || enCours || (!force && Date.now() - dernier < 60000)) return enCours || Promise.resolve();
+  if (!l.length || (!force && Date.now() - dernier < 60000)) return;
   dernier = Date.now();
   enCours = (async () => {
     try {

@@ -34,6 +34,7 @@ const GROUPES = [
     ['islam', 'vert', 'Lire le Coran et les hadiths', 'islam', 'musulman islam'],
   ]],
   ['Pour moi', [
+    ['cle', 'ardoise', "J'ai reçu un code de mon berger", 'accompagner/code', 'code disciple parcours rejoindre'],
     ['mon-espace', 'rose', 'Mon espace', 'plus', 'profil parcours semaine'],
     ['nous-ecrire', 'orange', 'Mes messages', 'messages', 'reponse conversation equipe'],
     ['journal', 'prune', 'Mon journal', 'priere/journal', 'notes ecrire'],

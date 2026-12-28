@@ -9,6 +9,6 @@ export function Joint({ j, retirer }) {
   useEffect(() => { let ici = true; setVerset(''); const r = bible && lireReference(j.titre); if (r) textePassage(r).then((l) => ici && setVerset(l.map((v) => v.texte).join(' '))).catch(() => {}); return () => { ici = false; }; }, [j?.lien, j?.titre]);
   if (!j) return null;
   const nom = bible ? 'Un verset' : j.lien.startsWith('priere/') ? 'Une prière' : 'Un enseignement';
-  const dedans = <><i class={'carre carre--' + (bible ? 'bleu' : 'prune')}><Icone nom={bible ? 'bible' : j.lien.startsWith('priere/') ? 'priere' : 'enseignements'} taille={22} /></i><span><small>{nom}</small><b>{j.titre}</b>{verset && <q>{verset}</q>}</span></>;
-  return retirer ? <div class="msg-joint">{dedans}<button type="button" onClick={retirer} aria-label="Retirer"><Icone nom="fermer" taille={20} /></button></div> : <a class="msg-joint" href={'#/' + j.lien}>{dedans}<Icone nom="chevron" taille={20} /></a>;
+  const dedans = <><i class={'carre carre--' + (bible ? 'bleu' : 'prune')}><Icone nom={bible ? 'bible' : j.lien.startsWith('priere/') ? 'priere' : 'enseignements'} taille={22} /></i><span><small>{nom}</small><b>{j.titre}</b></span></>, texte = verset && <q>{verset}</q>;
+  return retirer ? <div class="msg-joint">{dedans}<button type="button" onClick={retirer} aria-label="Retirer"><Icone nom="fermer" taille={20} /></button>{texte}</div> : <a class="msg-joint" href={'#/' + j.lien}>{dedans}<Icone nom="chevron" taille={20} />{texte}</a>;
 }
