@@ -12,7 +12,7 @@ import { useVoixActive } from '../../composants/Ecouter.jsx';
 import { VEILLES, veilleDuMoment, PRIERES, AUDIOS, A_UNE_LECON, chargerLeconPriere } from '../../donnees/contenu.js';
 import { PrierPlein } from './PrierPlein.jsx';
 import { voixChoisie } from './PriereDuJour.jsx';
-import { sansPoint } from '../../outils/typographie.js';
+import { citer, sansPoint } from '../../outils/typographie.js';
 import { quitterVers } from '../../outils/routeur.js';
 import { LecteurConcentre, Couverture, repriseLecture, oublierLecture } from '../../composants/Lecteur.jsx';
 import { aiPrie, journal, cleSujet, noterSujetPerso } from '../../donnees/priere.js';
@@ -121,7 +121,7 @@ export function PassageCite({ reference }) {
   const e = usePassage(reference);
   return (
     <blockquote class="passage-cite">
-      <p>{e.texte ? '« ' + e.texte + ' »' : e.erreur ? e.erreur : 'Chargement…'}</p>
+      <p>{e.texte ? '« ' + citer(e.texte) + ' »' : e.erreur ? e.erreur : 'Chargement…'}</p>
       <a class="passage-cite__ref" href={e.ref ? '#/' + cheminLire(e.ref) : undefined}><Icone nom="bible" taille={16} /> {e.ref ? ecrireReference(e.ref) : reference}</a>
     </blockquote>
   );

@@ -36,6 +36,7 @@ export function EcranPriere() {
     compter('priere-du-jour', 'paul-' + n);
     setSeance({ j, ...enSeance(reprise) });
   };
+  if (seance) return <SeancePaul {...seance} fermer={() => setSeance(null)} />;
   return (
     <div class="ecran-prune prt">
       <h1>Prière</h1>
@@ -47,7 +48,6 @@ export function EcranPriere() {
           : <a class="mq-bouton" href="#/priere/temps"><Icone nom="priere" taille={22} trait={2.3} /> {priee ? 'Prier encore' : 'Prier maintenant'}</a>}
         <a class="prt__lien" href="#/priere/autres">Autres prières <Icone nom="chevron" taille={17} trait={2.6} /></a>
       </div>
-      {seance && <SeancePaul {...seance} fermer={() => setSeance(null)} />}
     </div>
   );
 }

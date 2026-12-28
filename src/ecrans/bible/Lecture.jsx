@@ -1,11 +1,11 @@
 import { flammeVive } from '../../outils/flamme.js';
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { FlammeJour, Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { LecteurBible } from '../../composants/Structure.jsx';
 import { useConcentre, useRetourFerme } from '../../composants/PileCartes.jsx';
 import { Livre } from '../../bible/livre.js';
-import { etatsVersions, verifierVersion } from '../../bible/bible.js';
+import { etatsVersions, reprendreTelechargement, verifierVersion } from '../../bible/bible.js';
 import { ChoixVersion } from './Versions.jsx';
 import { ChoixReference } from './ChoixReference.jsx';
 import { PresentationLivre } from './Presentation.jsx';
@@ -55,8 +55,8 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const rg = useSignal(reglages), version = versionActive(), langue = PAR_ID[version]?.langue || 'fr';
   const taille = rg.tailleBible || (rg.taille && rg.taille !== 'normal' ? 'grand' : 'moyen');
   const themeNuit = document.documentElement.dataset.theme === 'sombre', nuit = rg.lumiereBible ? rg.lumiereBible === 'nuit' : themeNuit;
-  const racine = useRef(null), boite = useRef(null), livre = useRef(null), demande = useRef(''), dernierEssai = useRef(0), suivi = useRef(false);
-  const [page, setPage] = useState(null), [erreur, setErreur] = useState(null), [essai, setEssai] = useState(0);
+  const racine = useRef(null), boite = useRef(null), livre = useRef(null), demande = useRef(''), suivi = useRef(false), versionVue = useRef(version);
+  const [page, setPage] = useState(null), [attente, setAttente] = useState(null);   // attente : le passage choisi, tant qu'il n'est pas affiché ; « echec » quand le réseau n'a pas répondu
   const [sels, setSels] = useState([]), [ouvert, setOuvert] = useState(''), [note, setNote] = useState(null), [aide, setAide] = useState(false);
   const notes = useSignal(annotations), vx = useSignal(voix), pl = useSignal(plan), etat = useSignal(etatsVersions)[version] || {};
   useSignal(ficheDuJour); useSignal(route);
@@ -77,7 +77,8 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     adresse.current = setTimeout(poser, 30);
   };
   const surPage = (x, raison) => {
-    setPage(x); setSels([...livre.current.choisis].sort((a, b) => a - b));
+    if (raison !== 'recouper') setAttente(null);
+    versionVue.current = livre.current.version; setPage(x); setSels([...livre.current.choisis].sort((a, b) => a - b));
     if (raison === 'tourner' || raison === 'suivant') setOuvert('');
     // Changer de page arrête la voix ; après « Suivant », elle lit la nouvelle page. Si la page est redécoupée (taille du texte), elle reprend le verset en cours.
     const v = voix.valeur;
@@ -92,7 +93,12 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       const l = livre.current; if (v === null) l.choisis.clear(); else if (l.choisis.has(v)) l.choisis.delete(v); else l.choisis.add(v);
       setSels([...l.choisis].sort((a, b) => a - b)); setOuvert(''); l.redecorer();
     },
-    surBord: (s, manque) => notifier(manque ? `${PAR_CODE[manque].nom} n'est pas encore sur ton téléphone. Télécharge la Bible pour lire sans internet.` : s > 0 ? "C'est la dernière page de la Bible." : "C'est la première page de la Bible."),
+    // La page d'après n'est pas encore arrivée sur le téléphone : on l'attend, elle s'ouvre toute seule.
+    surBord: (s, manque, raison) => {
+      if (!manque) return notifier(s > 0 ? "C'est la dernière page de la Bible." : "C'est la première page de la Bible.");
+      if (deLaVoix(voix.valeur.id)) arreterVoix();
+      ouvrir(manque.code, manque.c, s > 0 ? 1 : PAR_CODE[manque.code].chapitres[manque.c - 1], raison === 'suivant' ? { raison } : {});
+    },
     surGeste: () => setAide(false),
   };
   useLayoutEffect(() => {
@@ -100,7 +106,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     livre.current = l; l.version = version; l.langue = langue; l.taille = taille; l.poserTaille(boite.current);
     const o = new ResizeObserver(() => l.recouper()); o.observe(boite.current);
     const touches = (e) => { if (/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName) || document.querySelector('.cr, .lb-voile, .versions')) return; if (e.key === 'ArrowRight') l.tourner(1); if (e.key === 'ArrowLeft') l.tourner(-1); };
-    addEventListener('keydown', touches); verifierVersion(version);
+    addEventListener('keydown', touches); verifierVersion(version).then(reprendreTelechargement);
     if (ouverture && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       racine.current.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' });
       boite.current.animate([{ transform: 'scale(.86)' }, { transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.2,.7,.2,1)' });
@@ -110,20 +116,35 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     const t1 = !vue && setTimeout(() => setAide(true), 700), t2 = !vue && setTimeout(() => setAide(false), 5200);
     return () => { o.disconnect(); removeEventListener('keydown', touches); clearTimeout(t1); clearTimeout(t2); clearTimeout(adresse.current); l.detruire(); livre.current = null; };
   }, []);
-  useEffect(() => { const l = livre.current; if (l && (l.version !== version || l.taille !== taille)) l.regler({ version, langue, taille }).catch(() => setErreur({ code, c })); }, [version, taille]);
+  useEffect(() => { const l = livre.current; if (l && (l.version !== version || l.taille !== taille)) l.regler({ version, langue, taille }).catch(() => { const x = l.pos || { code, c }; setAttente({ code: x.code, c: x.c, v: 1, o: {}, echec: true }); }); }, [version, taille]);
 
-  // Un passage est demandé (lien, plan, recherche, choix) : on ouvre la bonne page, et le verset s'éclaire un instant.
+  // Ouvrir un passage. Son nom s'affiche tout de suite en haut ; s'il faut l'attendre, l'ancienne page disparaît et on le dit.
+  const ouvrir = (cd, ch, v = 1, o = {}, discret = false) => {
+    const x = { code: cd, c: ch, v, o };
+    if (!discret) { setAttente(x); if (deLaVoix(voix.valeur.id) && !suivi.current) arreterVoix(); }
+    return livre.current.aller(cd, ch, v, o).catch(() => setAttente((y) => (y && y.code === cd && y.c === ch && !y.echec ? { ...x, echec: true } : y)));
+  };
+  const reessayer = () => { if (attente && livre.current) ouvrir(attente.code, attente.c, attente.v, attente.o, true); };
+  // Le réseau n'a pas répondu : on réessaie tout seul, au retour du réseau, toutes les 12 secondes, et dès que le livre attendu est téléchargé.
   useEffect(() => {
-    const cle = `${code}/${c}/${vise || ''}`; if (!PAR_CODE[code] || (demande.current === cle && dernierEssai.current === essai)) return;
-    demande.current = cle; dernierEssai.current = essai; setErreur(null);
+    if (!attente?.echec) return;
+    const t = setInterval(() => { if (document.visibilityState === 'visible' && navigator.onLine !== false) reessayer(); }, 12000);
+    addEventListener('online', reessayer); if (etat.statut === 'en-cours' && etat.fait) reessayer();
+    return () => { clearInterval(t); removeEventListener('online', reessayer); };
+  }, [attente, etat.fait > 0]);
+  // Un passage est demandé (lien, plan, recherche) : on ouvre la bonne page, et le verset s'éclaire un instant.
+  useEffect(() => {
+    const cle = `${code}/${c}/${vise || ''}`; if (!PAR_CODE[code] || demande.current === cle) return;
+    demande.current = cle;
     const p = positionLecture.valeur, reprise = !!p && p.code === code && p.c === c && p.v === vise;
-    livre.current.aller(code, Math.min(Math.max(1, c || 1), PAR_CODE[code].chapitres.length), vise || 1, { eclat: !!vise && !reprise }).catch(() => setErreur({ code, c }));
-  }, [code, c, vise, essai]);
+    ouvrir(code, Math.min(Math.max(1, c || 1), PAR_CODE[code].chapitres.length), vise || 1, { eclat: !!vise && !reprise });
+  }, [code, c, vise]);
   const ouvrirPassage = (cd, ch, v) => {
     if (page && (cd !== page.code || ch !== page.c)) ecrirePile([...lirePile(), { code: page.code, c: page.c, v: page.de }]);
-    setOuvert(''); setErreur(null);
-    livre.current.aller(cd, ch, v, { eclat: v > 1 }).catch(() => setErreur({ code: cd, c: ch }));
+    setOuvert(''); ouvrir(cd, ch, v, { eclat: v > 1 });
   };
+  // Ne plus attendre : la page d'avant est toujours là.
+  const renoncer = () => { livre.current.appel++; setAttente(null); noterAdresse(page); if (versionVue.current !== version) modifierReglages({ versionBible: versionVue.current }); };
   const avant = lirePile().filter((x) => !page || x.code !== page.code || x.c !== page.c).pop();
 
   // Ce que la personne a posé sur les versets, et le verset du jour de « Ma journée avec Dieu ».
@@ -171,11 +192,11 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
 
   /* ---------- le plan de lecture ---------- */
   // Le plan avance quand la personne dit « J'ai lu », ou quand elle a écouté le chapitre en entier. Jamais parce qu'on feuillette.
-  const ici = page || { code, c, de: 1, fin: 0 }, cles = (x) => clesDuChapitre(plan.valeur, x.code, x.c, portee);
+  const ici = attente ? { code: attente.code, c: attente.c, de: 1, fin: 0 } : page || { code, c, de: 1, fin: 0 }, cles = (x) => clesDuChapitre(plan.valeur, x.code, x.c, portee);
   const clesPlan = clesDuChapitre(pl, ici.code, ici.c, portee), dejaLu = clesPlan.length > 0 && clesPlan.every((k) => pl.lus.includes(k));
   const etapes = pl && depuisPlan ? etapesPortee(pl, portee) : [], iEtape = etapes.findIndex((x) => x.code === ici.code && x.c === ici.c), etape = etapes[iEtape];
   const apres = (i) => etapes.slice(i + 1).find((x) => !x.lu) || etapes[i + 1], etapeSuivante = iEtape >= 0 ? apres(iEtape) : null;
-  const finPassage = etape && page && (etape.v ? page.fin >= (etape.fin || etape.v) : page.derniere);
+  const finPassage = !attente && etape && page && (etape.v ? page.fin >= (etape.fin || etape.v) : page.derniere);
   const noterLu = (x) => { const k = cles(x), p = plan.valeur; if (p && k.length && !k.every((y) => p.lus.includes(y))) basculerLu(p, k, true); };
   const lienEtape = (x, ecoute) => `bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;
   const finDuPlan = () => { flammeVive(); notifier(portee === 'retard' ? 'Retard rattrapé. Bravo !' : portee ? 'Lecture terminée. Bravo !' : 'Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
@@ -246,11 +267,15 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       <button class="lb-cache" onClick={() => livre.current.tourner(1)}>Page suivante</button>
       <p class="lb-cache" role="status">{page ? `${chapitre}, versets ${page.de} à ${page.fin}` : ''}</p>
       <p class={'lb-aide' + (aide ? ' lb-aide--vue' : '')} aria-hidden={!aide}><span>Glisse le doigt pour tourner la page</span></p>
-      {erreur && <div class="lb-erreur" role="alert">
-        <p>{ecrireReference({ code: erreur.code, c: erreur.c })} n'est pas encore sur ton téléphone.</p>
-        <p>Avec internet, télécharge la Bible une fois : tu pourras ensuite la lire partout.</p>
-        <button class="mq-bouton" disabled={etat.statut === 'en-cours'} onClick={async () => { await telechargerIci(version); setEssai((n) => n + 1); }}>{etat.statut === 'en-cours' ? `Téléchargement… ${etat.fait} / ${etat.total}` : 'Télécharger la Bible'}</button>
-        <button class="lien" onClick={() => setEssai((n) => n + 1)}>Réessayer</button>
+      {attente && <div class={'lb-attente' + (attente.echec ? ' lb-attente--echec' : '')} key={attente.code + attente.c + !!attente.echec} role="status">
+        <FlammeJour taille={92} />
+        <h2>{attente.echec ? `${chapitre} n'est pas encore sur ton téléphone` : `${chapitre} arrive…`}</h2>
+        {attente.echec ? <>
+          <p>Le réseau ne répond pas. Yeshaya réessaie tout seul.</p>
+          <button class="mq-bouton" onClick={() => ouvrir(attente.code, attente.c, attente.v, attente.o)}><Icone nom="rejouer" taille={21} /> Réessayer</button>
+          {etat.statut !== 'complet' && etat.statut !== 'indisponible' && <button class="lb-attente__second" disabled={etat.statut === 'en-cours'} onClick={() => telechargerIci(version, attente.code)}>{etat.statut === 'en-cours' ? `Téléchargement… ${etat.fait} / ${etat.total}` : 'Télécharger toute la Bible'}</button>}
+        </> : <p class="lb-attente__lent">Le réseau est lent, un instant.</p>}
+        {page && <button class="lb-attente__lien" onClick={renoncer}>Revenir à {ecrireReference({ code: page.code, c: page.c })}</button>}
       </div>}
 
       {bas === 'voix' && <div class="lb-pied"><LecteurBible lecture={barreVoix} /></div>}

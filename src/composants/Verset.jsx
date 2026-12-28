@@ -5,6 +5,7 @@ import { textePassage } from '../bible/bible.js';
 import { annotations, basculerFavori } from '../donnees/annotations.js';
 import { useSignal } from '../outils/signal.js';
 import { partagerVerset } from './PartagerVerset.jsx';
+import { citer } from '../outils/typographie.js';
 
 // Charge le texte LSG d'une référence écrite dans un fichier de contenu (« Jn 3:16 »).
 export function usePassage(refTexte) {
@@ -12,10 +13,12 @@ export function usePassage(refTexte) {
   useEffect(() => {
     const r = typeof refTexte === 'string' ? lireReference(refTexte) : refTexte;
     if (!r) { setEtat({ erreur: 'Référence inconnue : ' + refTexte }); return; }
-    let actif = true; setEtat({ chargement: true, ref: r });
-    textePassage(r).then((vs) => actif && setEtat({ ref: r, versets: vs, texte: vs.map((x) => x.texte.replace(/\n/g, ' ')).join(' ') }))
-      .catch(() => actif && setEtat({ ref: r, erreur: 'Texte indisponible hors connexion. Téléchargez la Bible pour l\'utiliser sans internet.' }));
-    return () => { actif = false; };
+    let actif = true, manque = false; setEtat({ chargement: true, ref: r });
+    const charger = () => textePassage(r).then((vs) => { manque = false; if (actif) setEtat({ ref: r, versets: vs, texte: vs.map((x) => x.texte.replace(/\n/g, ' ')).join(' ') }); })
+      .catch(() => { manque = true; if (actif) setEtat({ ref: r, erreur: "Ce verset n'est pas encore sur ton téléphone. Il s'affichera au retour du réseau." }); });
+    const relancer = () => { if (manque) charger(); };
+    charger(); addEventListener('online', relancer);
+    return () => { actif = false; removeEventListener('online', relancer); };
   }, [typeof refTexte === 'string' ? refTexte : JSON.stringify(refTexte)]);
   return etat;
 }
@@ -27,7 +30,7 @@ export const cheminLire = (r) => `bible/lire/${r.code}/${r.c}${r.v ? '/' + r.v :
 export function TextePassage({ etat, grand }) {
   if (etat.erreur) return <p class="verset__erreur">{etat.erreur}</p>;
   if (etat.chargement) return <p class="verset__attente">Chargement du verset…</p>;
-  return <p class={'verset__texte' + (grand ? ' verset__texte--grand' : '')}>«&nbsp;{etat.texte}&nbsp;»</p>;
+  return <p class={'verset__texte' + (grand ? ' verset__texte--grand' : '')}>«&nbsp;{citer(etat.texte)}&nbsp;»</p>;
 }
 
 // Carte de verset (sujets, chemin du salut…) : texte + Montrer / Partager / Favori.
@@ -69,7 +72,7 @@ export function CarteCitation({ reference }) {
     <figure class={'cite' + (actions ? ' cite--ouverte' : '')}>
       <span class="cite__guillemet" aria-hidden="true">“</span>
       <blockquote class="cite__texte" onClick={() => etat.texte && setActions(!actions)}>
-        {etat.erreur ? etat.erreur : etat.chargement ? 'Chargement du verset…' : '« ' + etat.texte + ' »'}
+        {etat.erreur ? etat.erreur : etat.chargement ? 'Chargement du verset…' : '« ' + citer(etat.texte) + ' »'}
       </blockquote>
       <a class="cite__ref" href={r ? '#/' + cheminLire(r) : undefined}>{r ? ecrireReference(r) : reference}</a>
       {actions && etat.texte && (

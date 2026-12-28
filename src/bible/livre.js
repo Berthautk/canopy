@@ -1,7 +1,7 @@
 // La Bible à feuilleter : découpe d'un chapitre en pages entières et pages qui tournent sous le doigt.
 // Tout se passe en dehors de Preact : pendant le geste, seuls « transform » et « opacity » changent, et il n'y a jamais plus de trois pages dessinées
 // (celle du dessous, le recto et le verso de la feuille qui tourne).
-import { chargerLivre } from './bible.js';
+import { chargerChapitre, chargerLivre } from './bible.js';
 import { LIVRES, PAR_CODE, cleVerset } from './references.js';
 
 export const TAILLES_LIVRE = { petit: [15.5, 24], moyen: [17.5, 27], grand: [21, 33] };   // [lettres, interligne] en pixels entiers : les lignes tombent toujours juste
@@ -15,7 +15,7 @@ const souder = (m) => (/[-–—/]/.test(m) ? m.replace(/([-–—/])(?=.)/g, '$
 export const nomCourant = (code, c) => (code === 'PSA' ? (c ? 'Psaume' : 'Psaumes') : PAR_CODE[code].nom) + (c ? ' ' + c : '');
 
 export class Livre {
-  // surPage(page, raison) ; surToucher(numéro de verset ou null) ; surBord(sens, manque) : début ou fin de la Bible, ou livre pas encore sur le téléphone
+  // surPage(page, raison) ; surToucher(numéro de verset ou null) ; surBord(sens, manque, raison) : début ou fin de la Bible, ou chapitre pas encore arrivé sur le téléphone
   constructor(racine, { surPage, surToucher, surBord, surGeste }) {
     Object.assign(this, { racine, surPage, surToucher, surBord, surGeste });
     racine.innerHTML = '<div class="lb-couv"></div><div class="lb-ruban"></div><div class="lb-tranche"></div><div class="lb-bas"></div><div class="lb-gauche"></div>'
@@ -25,7 +25,7 @@ export class Livre {
     this.sous = q('[data-p="sous"]'); this.recto = q('[data-p="recto"]'); this.feuille = q('.lb-feuille');
     this.ombreSous = q('.lb-omb--sous'); this.ombreRecto = q('.lb-omb--recto');
     this.mesure = document.createElement('div'); this.mesure.className = 'lb-mesure'; this.mesure.setAttribute('aria-hidden', 'true'); document.body.append(this.mesure);
-    this.version = 'LSG'; this.taille = 'moyen'; this.textes = new Map(); this.coupes = new Map();
+    this.version = 'LSG'; this.taille = 'moyen'; this.textes = new Map(); this.entiers = new Set(); this.coupes = new Map();
     this.pos = null; this.choisis = new Set(); this.notes = {}; this.jour = null; this.voix = null; this.anim = null; this.geste = null;
     this.policeArrivee = (e) => { if (e.fontfaces?.some((f) => /Literata/.test(f.family))) this.recouper(true); };
     document.fonts.addEventListener?.('loadingdone', this.policeArrivee);
@@ -36,7 +36,17 @@ export class Livre {
   /* ---------- le texte ---------- */
   cleTexte(code) { return this.version + '/' + code; }
   texte(code) { return this.textes.get(this.cleTexte(code)); }
-  async charger(code) { const k = this.cleTexte(code); if (!this.textes.has(k)) { const l = await chargerLivre(code, this.version); this.textes.set(k, l.chapitres); } return this.textes.get(k); }
+  a(code, c) { return !!this.texte(code)?.[c - 1]; }
+  // Le chapitre demandé d'abord (sur un réseau lent il arrive bien avant le livre), puis tout le livre pendant la lecture.
+  async charger(code, c) {
+    if (this.a(code, c)) return;
+    const k = this.cleTexte(code), versets = await chargerChapitre(code, c, this.version);
+    if (!this.textes.get(k)?.[c - 1]) { const l = [...(this.textes.get(k) || [])]; l[c - 1] = versets; this.textes.set(k, l); }
+  }
+  async completer(code) {
+    const k = this.cleTexte(code); if (this.entiers.has(k)) return;
+    const l = await chargerLivre(code, this.version); this.textes.set(k, l.chapitres); this.entiers.add(k);
+  }
 
   /* ---------- la découpe en pages ---------- */
   // Le chapitre est posé une seule fois, d'un trait, dans une colonne invisible de la bonne largeur. On regarde à quelle ligne tombe chaque mot,
@@ -44,7 +54,7 @@ export class Livre {
   mots(code, c) {
     const l = [];
     let vers = false;
-    (this.texte(code)[c - 1] || []).forEach((t, i) => {
+    (this.texte(code)?.[c - 1] || []).forEach((t, i) => {
       if (!t) return;
       const lignes = t.split('\n');
       lignes.forEach((ligne, j) => ligne.split(' ').filter(Boolean).forEach((m, k) => l.push({ v: i + 1, m: echapper(souder(m)), debut: !j && !k, ligne: !k && (j > 0 || (l.length > 0 && (vers || lignes.length > 1))) })));
@@ -71,7 +81,8 @@ export class Livre {
     ch.mots.forEach((x, k) => { ch.debut[x.v] ??= k; ch.nb[x.v] = (ch.nb[x.v] || 0) + 1; });
     const n = ch.mots.length, parPage = Math.max(3, Math.floor((H - TETE) / IL));
     this.mesure.innerHTML = `<div class="lb-tx" lang="${this.langue || 'fr'}">${this.html(ch, 0, n)}</div>`;
-    const tx = this.mesure.firstChild; tx.style.width = zone.clientWidth + 'px'; this.poserTaille(tx);
+    const tx = this.mesure.firstChild; tx.style.width = getComputedStyle(zone).width;   // la largeur exacte (324,73 px…) : arrondie, une ligne se coupe autrement et la dernière sort de la page
+    this.poserTaille(tx);
     // Chaque mot retrouve sa place dans le texte posé.
     const noeuds = [], places = [];
     tx.querySelectorAll('.v').forEach((el) => el.childNodes.forEach((nd) => { if (nd.nodeType !== 3) return; let o = 0; nd.data.split(' ').forEach((m) => { if (m) { noeuds.push(nd); places.push([o, o + m.length]); } o += m.length + 1; }); }));
@@ -98,9 +109,9 @@ export class Livre {
     c += s;
     if (c < 1 || c > PAR_CODE[code].chapitres.length) {
       const l = LIVRES[LIVRES.indexOf(PAR_CODE[code]) + s]; if (!l) return null;
-      code = l.code; if (!this.texte(code)) return { manque: code };
-      c = s > 0 ? 1 : l.chapitres.length;
+      code = l.code; c = s > 0 ? 1 : l.chapitres.length;
     }
+    if (!this.a(code, c)) return { manque: { code, c } };
     return { code, c, p: s > 0 ? 0 : this.pages(code, c).pages.length - 1 };
   }
 
@@ -128,7 +139,7 @@ export class Livre {
   redecorer() { if (this.pos) this.decorer(this.sous, this.pos); if (this.anim || this.geste?.s) this.decorer(this.recto, this.rectoPos); }
   info() {
     const { code, c, p } = this.pos, ch = this.pages(code, c), x = ch.pages[p];
-    return { code, c, p, de: x.de, fin: x.fin, np: ch.pages.length, derniere: p === ch.pages.length - 1, versets: (this.texte(code)[c - 1] || []).length };
+    return { code, c, p, de: x.de, fin: x.fin, np: ch.pages.length, derniere: p === ch.pages.length - 1, versets: (this.texte(code)?.[c - 1] || []).length };
   }
   repos(raison) {
     this.mettre(this.sous, this.pos); this.feuille.style.display = 'none'; this.ombreSous.style.opacity = 0;
@@ -142,7 +153,10 @@ export class Livre {
     this.minuteur = setTimeout(async () => {
       if (this.fini || !this.pos) return;
       const { code, c } = this.pos, i = LIVRES.indexOf(PAR_CODE[code]);
-      for (const [l, pres] of [[LIVRES[i + 1], c >= PAR_CODE[code].chapitres.length - 1], [LIVRES[i - 1], c <= 2]]) if (l && pres && !this.texte(l.code)) { try { await this.charger(l.code); } catch { /* pas de réseau : on réessaiera */ } }
+      try {
+        await this.completer(code);
+        for (const [l, pres] of [[LIVRES[i + 1], c >= PAR_CODE[code].chapitres.length - 1], [LIVRES[i - 1], c <= 2]]) if (l && pres) await this.completer(l.code);
+      } catch { /* pas de réseau : on réessaiera à la page suivante */ }
       const pause = () => new Promise((ok) => (window.requestIdleCallback ? requestIdleCallback(ok, { timeout: 600 }) : setTimeout(ok, 60)));
       for (const s of [1, -1]) { await pause(); if (this.fini || this.anim || this.geste) return; this.voisin(this.pos, s); }
     }, 120);
@@ -150,7 +164,7 @@ export class Livre {
 
   async aller(code, c, v = 1, { eclat = false, raison = 'aller' } = {}) {
     const n = (this.appel = (this.appel || 0) + 1);
-    await Promise.all([this.charger(code), policePrete()]);
+    try { await Promise.all([this.charger(code, c), policePrete()]); } catch (e) { if (this.fini || n !== this.appel) return false; throw e; }   // la personne a choisi un autre passage entre-temps : cet échec ne la regarde plus
     if (this.fini || n !== this.appel) return false;
     this.finir(); const change = !this.pos || this.pos.code !== code || this.pos.c !== c; if (change) this.choisis.clear();
     const ch = this.pages(code, c); this.pos = { code, c, p: this.pageDuVerset(ch, v || 1) };
@@ -164,22 +178,22 @@ export class Livre {
     if (version !== this.version || langue !== this.langue) {
       const v = this.pos ? this.versetIci : 1;
       this.version = version; this.langue = langue; this.coupes.clear();
-      if (this.pos) { const { code, c } = this.pos; await this.charger(code); this.pos = null; await this.aller(code, c, v, { raison: 'regler' }); }
+      if (this.pos) { const { code, c } = this.pos; await this.charger(code, c); this.pos = null; await this.aller(code, c, v, { raison: 'regler' }); }
       return;
     }
     if (taille !== this.taille) { this.taille = taille; this.poserTaille(this.racine); this.recouper(true); }
   }
   recouper(force) {
-    const z = this.sous.firstChild, g = z.clientWidth + 'x' + z.clientHeight; if (!z.clientHeight || (!force && g === this.geometrie)) return;
-    this.geometrie = g; this.coupes.clear(); if (!this.pos || !this.texte(this.pos.code)) return;
+    const z = this.sous.firstChild, g = getComputedStyle(z).width + 'x' + z.clientHeight; if (!z.clientHeight || (!force && g === this.geometrie)) return;
+    this.geometrie = g; this.coupes.clear(); if (!this.pos || !this.a(this.pos.code, this.pos.c)) return;
     this.finir(); const ch = this.pages(this.pos.code, this.pos.c); this.pos.p = this.pageDuMot(ch, this.mot || 0); this.repos('recouper');
   }
   get versetIci() { const ch = this.coupes.get(this.cleTexte(this.pos.code) + '.' + this.pos.c); return ch ? ch.pages[this.pos.p].de : 1; }
 
   /* ---------- tourner la page ---------- */
-  preparer(s) {
+  preparer(s, raison) {
     const but = this.voisin(this.pos, s);
-    if (!but || but.manque) { this.surBord?.(s, but?.manque); return false; }
+    if (!but || but.manque) { this.surBord?.(s, but?.manque, raison); return false; }
     this.but = but; this.rectoPos = s > 0 ? this.pos : but;
     this.mettre(this.recto, this.rectoPos); this.mettre(this.sous, s > 0 ? but : this.pos);
     this.feuille.style.display = 'block'; return true;
@@ -197,7 +211,7 @@ export class Livre {
   finir() { this.anim?.conclure(); if (this.geste?.s) { this.geste = null; this.mettre(this.sous, this.pos); this.feuille.style.display = 'none'; } }
   arrive(raison) { if (this.but.c !== this.pos.c || this.but.code !== this.pos.code) this.choisis.clear(); this.pos = this.but; this.repos(raison); }
   tourner(s, raison = 'tourner') {
-    this.finir(); if (!this.pos || !this.preparer(s)) return false;
+    this.finir(); if (!this.pos || !this.preparer(s, raison)) return false;
     if (calme()) { this.arrive(raison); return true; }
     this.glisser(s, 0, 1, () => this.arrive(raison)); return true;
   }
@@ -237,7 +251,7 @@ export class Livre {
   /* ---------- la voix ---------- */
   // Ce que la voix lit : seulement la page ouverte. Un verset coupé en deux est lu jusqu'au dernier mot de la page.
   pageLue() {
-    if (!this.pos || !this.texte(this.pos.code)) return null;
+    if (!this.pos || !this.a(this.pos.code, this.pos.c)) return null;
     const { code, c, p } = this.pos, x = this.pages(code, c).pages[p], versets = [];
     for (const { v, m } of this.pages(code, c).mots.slice(x.a, x.b)) {
       const mot = m.replace(/\u2060/g, '').replace(/&lt;/g, '<').replace(/&amp;/g, '&'), d = versets[versets.length - 1];

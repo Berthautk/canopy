@@ -6,34 +6,68 @@ import { PAR_ID } from './versions.js';
 export const CACHE_BIBLE = 'yeshaya-bible';          // partagé avec le service worker (vite.config.js)
 const memoire = new Map();
 const url = (code, version = 'LSG') => '/bible/' + (PAR_ID[version]?.dossier || '') + PAR_CODE[code].fichier;
+const urlChapitre = (code, c) => '/bible/ch/' + PAR_CODE[code].fichier.replace('.json', '/') + c + '.json';   // écrits à la construction (vite.config.js)
 
-// `version` : « LSG » par défaut (les citations de l'application sont toujours en Louis Segond) ; la lecture passe la version choisie.
-export async function chargerLivre(code, version = 'LSG') {
-  const cle = version + '/' + code;
+// Un réseau faible coupe souvent. On n'attend pas une réponse qui ne vient plus (9 s sans rien recevoir) : on redemande, trois fois au plus.
+const pause = (ms) => new Promise((ok) => setTimeout(ok, ms));
+async function demander(u) {
+  let erreur;
+  for (let n = 0; n < 3; n++) {
+    if (n) await pause(500 * n);
+    const arret = new AbortController(); let t = 0;
+    const veiller = () => { clearTimeout(t); t = setTimeout(() => arret.abort(), 9000); };
+    try {
+      veiller();
+      const rep = await fetch(u, { signal: arret.signal });
+      if (!rep.ok || /html/.test(rep.headers.get('content-type') || '')) throw Object.assign(new Error('Fichier absent'), { absent: true });
+      if (!rep.body?.getReader) return await rep.text();
+      const lecteur = rep.body.getReader(), morceaux = [];
+      for (;;) { veiller(); const { done, value } = await lecteur.read(); if (done) break; morceaux.push(value); }
+      return await new Blob(morceaux).text();
+    } catch (e) { erreur = e; if (e.absent || navigator.onLine === false) break; } finally { clearTimeout(t); }
+  }
+  throw erreur;
+}
+const ouvrirCache = () => caches.open(CACHE_BIBLE).catch(() => null);
+const garder = (cache, u, texte) => cache?.put(u, new Response(texte, { headers: { 'content-type': 'application/json' } }));
+async function lireFichier(u) {
+  const cache = await ouvrirCache(), rep = await cache?.match(u).catch(() => null);
+  if (rep) { try { return await rep.json(); } catch { cache.delete(u); } }   // copie abîmée : on la redemande
+  const texte = await demander(u), donnees = JSON.parse(texte);
+  garder(cache, u, texte)?.catch(() => {});
+  return donnees;
+}
+function partagee(cle, faire) {
   if (memoire.has(cle)) return memoire.get(cle);
-  const promesse = (async () => {
-    let rep = null;
-    try { rep = await (await caches.open(CACHE_BIBLE)).match(url(code, version)); } catch {}
-    if (!rep) {
-      rep = await fetch(url(code, version));
-      if (!rep.ok) throw new Error('Livre indisponible');
-      try { (await caches.open(CACHE_BIBLE)).put(url(code, version), rep.clone()); } catch {}
-    }
-    return rep.json();
-  })();
-  memoire.set(cle, promesse);
-  promesse.catch(() => memoire.delete(cle));
+  const promesse = faire(); memoire.set(cle, promesse); promesse.catch(() => memoire.delete(cle));
   return promesse;
 }
 
+// `version` : « LSG » par défaut (les citations de l'application sont toujours en Louis Segond) ; la lecture passe la version choisie.
+const arrives = new Set();   // les livres déjà lus en entier
+export function chargerLivre(code, version = 'LSG') {
+  const cle = version + '/' + code;
+  return partagee(cle, () => lireFichier(url(code, version)).then((l) => { arrives.add(cle); return l; }));
+}
+
+// Un seul chapitre (quelques Ko) : sur un réseau lent, le passage choisi s'ouvre tout de suite. Le livre entier vient ensuite, pour la suite et pour lire sans internet.
+export async function chargerChapitre(code, c, version = 'LSG') {
+  const entier = async () => (await chargerLivre(code, version)).chapitres[c - 1] || [];
+  if (version !== 'LSG' || arrives.has('LSG/' + code) || await (await ouvrirCache())?.match(url(code)).catch(() => null)) return entier();
+  try {
+    const versets = await partagee(`LSG/${code}.${c}`, () => lireFichier(urlChapitre(code, c)));
+    setTimeout(() => chargerLivre(code).catch(() => {}), 1200);
+    return versets;
+  } catch (e) { if (e.absent) return entier(); throw e; }
+}
+
 export async function texteVerset(code, c, v) {
-  const l = await chargerLivre(code);
-  return l.chapitres[c - 1]?.[v - 1] ?? null;
+  return (await chargerChapitre(code, c))[v - 1] ?? null;
 }
 
 // Texte d'une référence (avec plage éventuelle) : [{v, texte}]
 export async function textePassage({ code, c, v, fin }) {
-  const l = await chargerLivre(code); const ch = l.chapitres[c - 1] || [];
+  const ch = await chargerChapitre(code, c);
   const de = v || 1, a = fin || v || ch.length;
   const r = []; for (let n = de; n <= a; n++) if (ch[n - 1]) r.push({ v: n, texte: ch[n - 1] });
   return r;
@@ -62,41 +96,33 @@ export async function verifierVersion(version) {
     poser(version, { statut: fait === LIVRES.length ? 'complet' : fait ? 'partiel' : 'absent', fait });
   } catch { poser(version, { statut: 'indisponible', fait: 0 }); }
 }
-export async function telechargerVersion(version) {
-  const cache = await caches.open(CACHE_BIBLE);
-  let fait = 0; poser(version, { statut: 'en-cours', fait });
-  try {
-    for (const l of LIVRES) {
-      if (!(await cache.match(url(l.code, version)))) {
-        const rep = await fetch(url(l.code, version), { cache: 'no-cache' });
-        if (!rep.ok) throw new Error('réseau');
-        await cache.put(url(l.code, version), rep);
-      }
-      fait++; poser(version, { statut: 'en-cours', fait });
-    }
-    poser(version, { statut: 'complet', fait });
-  } catch { poser(version, { statut: 'erreur', fait }); }
+// Un téléchargement voulu par la personne et coupé par le réseau reprend tout seul, là où il s'est arrêté.
+const CLE_VOULUE = 'yeshaya:bible-a-finir';
+const vouloir = (v) => { try { v ? localStorage.setItem(CLE_VOULUE, v) : localStorage.removeItem(CLE_VOULUE); } catch { /* sans importance */ } };
+export function reprendreTelechargement() {
+  let v = null; try { v = localStorage.getItem(CLE_VOULUE); } catch { /* sans importance */ }
+  if (v && PAR_ID[v] && navigator.onLine !== false && etatsVersions.valeur[v]?.statut !== 'en-cours') telechargerVersion(v);
 }
+addEventListener('online', () => setTimeout(reprendreTelechargement, 1500));
 
-export async function telechargerBible() {
-  const cache = await caches.open(CACHE_BIBLE);
-  let fait = 0;
-  etatTelechargement.valeur = { statut: 'en-cours', fait, total: LIVRES.length };
+// Un livre à la fois : doux pour un réseau lent. « premier » : le livre que la personne attend.
+async function toutPrendre(version, premier, noter) {
+  const cache = await caches.open(CACHE_BIBLE); let fait = 0;
+  noter({ statut: 'en-cours', fait });
   try {
-    for (const l of LIVRES) {                               // un livre à la fois : doux pour un réseau lent
-      if (!(await cache.match(url(l.code)))) {
-        const rep = await fetch(url(l.code), { cache: 'no-cache' });
-        if (!rep.ok) throw new Error('réseau');
-        await cache.put(url(l.code), rep);
-      }
-      fait++;
-      etatTelechargement.valeur = { statut: 'en-cours', fait, total: LIVRES.length };
+    for (const l of [...LIVRES].sort((a, b) => (b.code === premier) - (a.code === premier))) {
+      const u = url(l.code, version);
+      if (!(await cache.match(u))) await garder(cache, u, await demander(u));
+      fait++; noter({ statut: 'en-cours', fait });
     }
-    etatTelechargement.valeur = { statut: 'complet', fait, total: LIVRES.length };
-  } catch {
-    etatTelechargement.valeur = { statut: 'erreur', fait, total: LIVRES.length };
-  }
+    noter({ statut: 'complet', fait }); return true;
+  } catch { noter({ statut: 'erreur', fait }); return false; }
 }
+export async function telechargerVersion(version, premier) {
+  vouloir(version);
+  if (await toutPrendre(version, premier, (e) => poser(version, e))) vouloir(null);
+}
+export const telechargerBible = () => toutPrendre('LSG', null, (e) => { etatTelechargement.valeur = { total: LIVRES.length, ...e }; });
 
 // ===== Recherche par mot (Web Worker) =====
 let worker = null, compteur = 0;

@@ -387,8 +387,16 @@ button.selecteur { font: inherit; cursor: pointer; }
 .lb-cache { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); }
 .lb-aide { position: absolute; z-index: 8; left: 0; right: 0; bottom: calc(var(--lb-sous) + 34px); margin: 0; text-align: center; pointer-events: none; opacity: 0; transition: opacity .3s; } .lb-aide--vue { opacity: 1; }
 .lb-aide span { display: inline-block; padding: 10px 16px; border-radius: 20px; background: var(--encre); color: var(--blanc); font: 700 .92rem/1.2 var(--police-titre); box-shadow: 0 5px 14px var(--lb-ombre); }
-.lb-erreur { position: absolute; z-index: 8; inset: calc(64px + var(--lb-haut)) 0 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px 44px; text-align: center; color: var(--lb-encre); } .lb-erreur p { margin: 0; } .lb-erreur p:first-child { font: 700 1.15rem/1.35 var(--police-titre); } .lb-erreur .mq-bouton { width: 100%; }
-.lb-erreur .lien { min-height: 44px; color: var(--lb-accent); }
+/* Le passage choisi n'est pas encore là : une page blanche le dit, l'ancienne ne reste jamais sous le mauvais nom. */
+.lb-attente { position: absolute; z-index: 8; left: 18px; right: 16px; top: calc(70px + var(--lb-haut)); bottom: calc(var(--lb-sous) + 11px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 20px 26px; border-radius: 0 7px 7px 0; background: linear-gradient(90deg, var(--lb-pli), var(--lb-pli-2) 13px, var(--lb-papier) 36px); color: var(--lb-encre); text-align: center; animation: lb-paraitre .2s .2s both; }
+.lb-attente--echec { animation: none; }
+.lb-attente h2 { margin: 0; font: 700 1.3rem/1.3 var(--police-serif); color: var(--lb-encre); text-wrap: balance; } .lb-attente p { margin: 0; font: 500 1rem/1.45 var(--police-titre); color: var(--lb-encre); }
+.lb-attente [data-feu] { transform-box: fill-box; transform-origin: 50% 100%; animation: feu-doux 2.6s ease-in-out infinite; } .lb-attente--echec [data-feu] { animation: none; }
+.lb-attente .mq-bouton { width: 100%; margin: 6px 0 0; }
+.lb-attente__second { width: 100%; min-height: 50px; border: 1.5px solid var(--lb-accent); border-radius: 16px; background: none; color: var(--lb-accent); font: 700 1rem/1.2 var(--police-titre); }
+.lb-attente__lien { min-height: 46px; border: 0; background: none; color: var(--lb-accent); font: 700 .95rem/1.2 var(--police-titre); text-decoration: underline; text-underline-offset: 3px; }
+.lb-attente:not(.lb-attente--echec) :is(.lb-attente__lent, .lb-attente__lien) { animation: lb-paraitre .3s 4s both; }
+@media (prefers-reduced-motion: reduce) { .lb-attente [data-feu] { animation: none; } }
 
 .lb-pied { position: absolute; z-index: 9; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); height: 56px; display: grid; align-items: center; }
 .lb-pied .lecteur-bible { position: relative; left: auto; right: auto; bottom: auto; width: 100%; max-width: none; min-height: 56px; margin: 0; }

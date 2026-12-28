@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
-import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, relative } from 'node:path';
 
@@ -48,6 +48,20 @@ function ouverture() {
   };
 }
 
+// Chaque chapitre de la Bible (Louis Segond) dans son petit fichier : sur un réseau lent, le chapitre choisi arrive tout de suite, le livre entier ensuite (src/bible/bible.js).
+function chapitres() {
+  return {
+    name: 'chapitres',
+    closeBundle() {
+      const d = new URL('./dist/bible/', import.meta.url).pathname;
+      for (const l of JSON.parse(readFileSync(d + 'index.json', 'utf8')).livres) {
+        const dossier = d + 'ch/' + l.fichier.replace('.json', '/'); mkdirSync(dossier, { recursive: true });
+        JSON.parse(readFileSync(d + l.fichier, 'utf8')).chapitres.forEach((ch, i) => writeFileSync(dossier + (i + 1) + '.json', JSON.stringify(ch)));
+      }
+    },
+  };
+}
+
 const { version } = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 
 export default defineConfig({
@@ -56,6 +70,7 @@ export default defineConfig({
     indexEnseignements(),
     preact(),
     ouverture(),
+    chapitres(),
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: false,       // enregistrement fait à la main dans src/main.jsx
@@ -84,7 +99,7 @@ export default defineConfig({
             // La Bible : téléchargée une fois, puis lue depuis le téléphone (même cache que src/bible/bible.js).
             urlPattern: ({ url }) => url.pathname.startsWith('/bible/'),
             handler: 'CacheFirst',
-            options: { cacheName: 'yeshaya-bible' },
+            options: { cacheName: 'yeshaya-bible', plugins: [{ cacheWillUpdate: async ({ response }) => (response.status === 200 && !(response.headers.get('content-type') || '').includes('text/html') ? response : null) }] },
           },
           {
             // Le Coran en français : une sourate par fichier, téléchargée à l'ouverture, puis lue depuis le téléphone.

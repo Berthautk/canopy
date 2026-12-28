@@ -17,6 +17,8 @@ import { lectures } from '../../donnees/lectures.js';
 import { ancienParcours } from '../../donnees/ancienParcours.js';
 import { aller, remplacer, route } from '../../outils/routeur.js';
 import { sujetDe } from '../../donnees/sujetDe.js';
+import { versetDeLaSemaine } from '../../donnees/disciple.js';
+import { ecrireReference, lireReference } from '../../bible/references.js';
 
 function Enseignement({ e, n }) {
   const piste = AUDIOS[e.id], lu = useSignal(lectures).lus.includes(e.id);
@@ -323,15 +325,8 @@ export function NiveauEnseignements({ id }) {
         <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
         {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}><span class="bouton__duo"><b>{faits ? 'Continuer' : 'Commencer'}</b><small>{prochain.titre}</small></span> <Icone nom="chevron" taille={18} /></a>}
       </header>
-      {n.outils && (
-        <section class="mq-liste-bloc" style="margin-top:14px">
-          <h2 class="mq-liste-titre">{n.outils.titre}</h2>
-          <p class="ligne__desc" style="margin:0 4px">{n.outils.texte}</p>
-          <div class="bb-outils" role="list">
-            {n.outils.items.map((o) => (
-              <a role="listitem" href={o.lien}><span class="mq-liste__ic"><Icone nom={o.icone} /></span><b>{o.titre}</b><small>{o.texte}</small></a>))}
-          </div>
-        </section>)}
+      {n.verset_semaine && <a class="mq-ligne mq-ligne--carre niveau-verset" href="#/disciple/verset"><i class="carre carre--rose"><Icone nom="coeur" taille={22} /></i>
+        <span><b>Le verset de la semaine</b><small>{ecrireReference(lireReference(versetDeLaSemaine()))}, à apprendre par cœur</small></span><Icone nom="chevron" taille={22} /></a>}
       {n.etapes.map((et, ei) => {
         const l = suite.filter((x) => x.etape === ei); if (!l.length) return null;
         const lusIci = l.filter((x) => estFait(x, lus, p)).length, est = ouverte === ei;

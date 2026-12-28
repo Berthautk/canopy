@@ -577,18 +577,7 @@
      ]
     }
    ],
-   "outils": {
-    "titre": "Pour bien commencer : le verset de la semaine",
-    "texte": "Un verset par semaine à garder dans ton cœur. Il t'aidera à tenir chaque jour.",
-    "items": [
-     {
-      "titre": "Le verset de la semaine",
-      "texte": "Un verset à apprendre par cœur",
-      "lien": "#/disciple/verset",
-      "icone": "bible"
-     }
-    ]
-   }
+   "verset_semaine": true
   },
   {
    "id": "maturite-1",

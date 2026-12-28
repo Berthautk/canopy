@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
+import { citer } from '../../outils/typographie.js';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { usePassage } from '../../composants/Verset.jsx';
@@ -44,7 +45,7 @@ export function Montrer({ code, c, v, journee }) {
       <p class="montrer__ref"><b>{ref}</b></p>
       <div class="montrer__centre" ref={centre} tabIndex={0} role="document">
         {etat.erreur && <p class="montrer__texte montrer__texte--erreur">{etat.erreur}</p>}
-        {etat.texte && <p class="montrer__texte">«&nbsp;{etat.texte}&nbsp;»</p>}
+        {etat.texte && <p class="montrer__texte">«&nbsp;{citer(etat.texte)}&nbsp;»</p>}
       </div>
       {(etat.texte || suite) && <div class="montrer__bas">
         {etat.texte && <div class="montrer__actions">

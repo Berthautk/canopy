@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { etatsVersions, verifierVersion } from '../../bible/bible.js';
-import { chargerLivre } from '../../bible/bible.js';
+import { chargerChapitre, etatsVersions, reprendreTelechargement, verifierVersion } from '../../bible/bible.js';
 import { Icone } from '../../composants/Icone.jsx';
 import { useRetourFerme } from '../../composants/PileCartes.jsx';
 import { positionLecture } from '../../donnees/annotations.js';
@@ -43,14 +42,14 @@ export function BibleAccueil() {
   const pos = useSignal(positionLecture), version = versionActive(), etat = useSignal(etatsVersions)[version] || {};
   const [choix, setChoix] = useState(() => { const x = choixDemande; choixDemande = null; return x; }), [demander, setDemander] = useState(false);
   const couv = useRef(null), corps = useRef(null), page = useRef(null), occupe = useRef(false);
-  useEffect(() => { verifierVersion(version); }, [version]);
+  useEffect(() => { verifierVersion(version).then(reprendreTelechargement); }, [version]);
   const lue = pos && PAR_CODE[pos.code] ? pos : null, code = lue?.code || 'JHN', c = lue?.c || 1;
   const lien = `bible/lire/${code}/${c}${lue?.v ? '/' + lue.v : ''}`;
 
   // La couverture tourne sur sa reliure, la page approche, puis la Bible ouverte prend tout l'écran.
   const ouvrir = async (plein) => {
     if (occupe.current) return; occupe.current = true;
-    chargerLivre(code, version).catch(() => {});
+    chargerChapitre(code, c, version).catch(() => {});
     const partir = () => { annoncerOuverture(); if (plein) remplacerPlein(lien); else aller(lien); };
     if (matchMedia('(prefers-reduced-motion: reduce)').matches || !couv.current?.animate) { partir(); return; }
     page.current.classList.add('bible-onglet--ouvre');

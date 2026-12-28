@@ -62,7 +62,8 @@ export function VersetSemaine() {
   const masque = mots.map((m, i) => (niveau && (i * 7 + niveau * 3) % 4 < niveau ? m.replace(/[\p{L}\p{N}]/gu, '_') : m)).join(' ');
   return (
     <div class="page">
-      <div style="margin-top:14px">{niveau === 0 && <CarteCitation reference={ref} />}</div>
+      <p class="ligne__desc" style="margin:14px 4px 10px">Un verset par semaine à garder dans ton cœur. Il t'aidera à tenir chaque jour.</p>
+      {niveau === 0 && <CarteCitation reference={ref} />}
       <section class="carte bloc">
         <h3>Apprendre par cœur</h3>
         <p class="ligne__desc">{niveau === 0 ? 'Lis le verset ci-dessus à voix haute trois fois. Puis cache des mots, et récite-le sans regarder.' : 'Récite le verset en remplissant les trous. Touche « Tout voir » pour vérifier.'}</p>
