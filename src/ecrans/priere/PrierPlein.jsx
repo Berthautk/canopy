@@ -9,6 +9,8 @@ import { lireReference } from '../../bible/references.js';
 import { voix, lireAVoixHaute, arreterVoix } from '../../audio/voix.js';
 import { useSignal } from '../../outils/signal.js';
 import { aller } from '../../outils/routeur.js';
+import { lienDisciple } from '../../donnees/suivi.js';
+import { programmeActif, cocherPriereDuJour } from '../../donnees/programme.js';
 import { noterPriere, noterSujetPrie } from '../../donnees/priere.js';
 import { partager } from '../../outils/partage.js';
 import { PileCartes, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
@@ -122,7 +124,7 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
     if (fini) {
       arreterVoix();
       effacerProgres(cleP);
-      if (!dejaNote.current) { dejaNote.current = true; cocherPas('priere'); surFin ? surFin() : noterPriere(id); }
+      if (!dejaNote.current) { dejaNote.current = true; cocherPas('priere'); if (id === 'paul-' + numeroDuJour()) cocherPriereDuJour(lienDisciple.valeur); surFin ? surFin() : noterPriere(id); }
       return;
     }
     if (i > 0) garderProgres(cleP, { i, total, rythme, avecVoix: voixOn });
@@ -279,8 +281,9 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, p
   const [tousSujets, setTousSujets] = useState(false);
   useSignal(faitsJour); useSignal(ficheDuJour);
   // La prière du jour termine « Ma journée avec Dieu » : on le dit clairement, et le seul grand bouton ramène à l'accueil.
-  const pas = pasDuJour().pas, finie = id === 'paul-' + numeroDuJour() && pas.length > 0 && pas.every(([x]) => faitsJour.valeur.includes(x));
-  const rentrer = () => { fermer(); if (finie) aller('accueil'); };
+  const duJour = id === 'paul-' + numeroDuJour(), suivi = programmeActif(lienDisciple.valeur);   // suivi : son programme à lui est sur l'accueil
+  const pas = pasDuJour().pas, finie = !suivi && duJour && pas.length > 0 && pas.every(([x]) => faitsJour.valeur.includes(x));
+  const rentrer = () => { fermer(); if (finie || (suivi && duJour)) aller('accueil'); };
   return (
     <div class="prier-plein ps ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
       <header class="ps-tete">
@@ -302,8 +305,8 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, p
           <div><b>{finie ? 'Ta journée avec Dieu est terminée.' : 'Ta prière est terminée !'}</b><small>{finie ? "C'est tout pour aujourd'hui. Va en paix, vis ce que tu as prié, et à demain !" : 'Reste dans la paix, vis ce que tu as prié et attends la réponse de Dieu avec foi.'}</small></div>
         </section>
         {priereFinale && <p class="ps-fin-priere"><em>{priereFinale}</em></p>}
-        <button class="mq-bouton ps-fin-amen" onClick={rentrer}>{finie ? "Amen, revenir à l'accueil" : 'Amen, terminer'}</button>
-        {!finie && <SuiteJournee fermer={fermer} />}
+        <button class="mq-bouton ps-fin-amen" onClick={rentrer}>{finie || (suivi && duJour) ? "Amen, revenir à l'accueil" : 'Amen, terminer'}</button>
+        {!finie && !suivi && <SuiteJournee fermer={fermer} />}
         {suivant && <a class="ps-lien ps-lien--centre" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
         {finExtra}
         {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}

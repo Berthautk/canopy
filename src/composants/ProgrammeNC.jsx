@@ -27,39 +27,29 @@ export function ProgrammeNC({ accueil = false }) {
   const fait = (k) => !!sem[k];
   const basculer = (k) => { const n = { ...sem, [k]: !sem[k] }; setSem(n); ecrireCarnet(l.pas, { ...lireCarnet(l.pas), sem: n }); };
   const nb = taches.filter((t) => fait(t.cle)).length;
-  // Dans « Mon parcours » : une ligne par geste. On touche la case pour cocher, le texte pour ouvrir.
+  const attente = l.mode === 'relie' && envoi.statut === 'attente', tout = nb === taches.length;
+  // Une ligne par geste, la même sur l'accueil et dans « Mon parcours ». On touche la case pour cocher, le texte pour ouvrir.
+  const gestes = taches.map((t) => { const corps = <><span><b>{t.titre}</b><small>{t.texte}</small></span>{t.lien && <Icone nom="chevron" taille={20} />}</>; return (
+    <div class={'ac2-ligne ac2-geste' + (fait(t.cle) ? ' ac2-geste--fait' : '')}>
+      <button type="button" class="ac2-coche" aria-pressed={fait(t.cle)} aria-label={'Fait : ' + t.titre} onClick={() => basculer(t.cle)}><i>{fait(t.cle) && <Icone nom="verifie" taille={18} />}</i></button>
+      {t.lien ? <a href={t.lien}>{corps}</a> : <button type="button" onClick={() => basculer(t.cle)}>{corps}</button>}
+    </div>); });
   if (!accueil) return (
     <section aria-label="Mon programme du jour">
       <h2 class="ac2-titre">Mes devoirs du jour · {nb} sur {taches.length}</h2>
       {e.enAttente && l.mode === 'relie' && <p class="pgm__attente"><Icone nom="info" taille={16} /> Ta prochaine rencontre n'a pas encore eu lieu. En attendant, continue chaque jour : tu ne restes pas sans rien faire.</p>}
-      {taches.map((t) => { const corps = <><span><b>{t.titre}</b><small>{t.texte}</small></span>{t.lien && <Icone nom="chevron" taille={20} />}</>; return (
-        <div class={'ac2-ligne ac2-geste' + (fait(t.cle) ? ' ac2-geste--fait' : '')}>
-          <button type="button" class="ac2-coche" aria-pressed={fait(t.cle)} aria-label={'Fait : ' + t.titre} onClick={() => basculer(t.cle)}><i>{fait(t.cle) && <Icone nom="verifie" taille={18} />}</i></button>
-          {t.lien ? <a href={t.lien}>{corps}</a> : <button type="button" onClick={() => basculer(t.cle)}>{corps}</button>}
-        </div>); })}
-      <p class={'pgm__sync' + (l.mode === 'relie' && envoi.statut === 'attente' ? ' pgm__sync--attente' : '')}><Icone nom={l.mode === 'relie' && envoi.statut !== 'attente' ? 'verifie' : 'info'} taille={14} /> {l.mode !== 'relie' ? 'Touche la case quand c\'est fait. Ces gestes changent chaque jour.' : envoi.statut === 'attente' ? 'En attente de réseau : tes gestes partiront chez ton berger dès que possible.' : 'Ton berger voit ce que tu coches. Ces gestes changent chaque jour.'}</p>
+      {gestes}
+      <p class={'pgm__sync' + (attente ? ' pgm__sync--attente' : '')}><Icone nom={l.mode === 'relie' && !attente ? 'verifie' : 'info'} taille={14} /> {l.mode !== 'relie' ? 'Touche la case quand c\'est fait. Ces gestes changent chaque jour.' : attente ? 'En attente de réseau : tes gestes partiront chez ton berger dès que possible.' : 'Ton berger voit ce que tu coches. Ces gestes changent chaque jour.'}</p>
     </section>
   );
   return (
-    <section class="pgm" aria-label="Mon programme du jour">
+    <section class="pgm pgm--jour" aria-label="Mon programme du jour">
       <div class="pgm__tete">
-        <span class="pgm__ic"><Icone nom="cible" taille={22} /></span>
-        <div><h2>Mes devoirs du jour</h2><p>{l.prenom ? l.prenom + ', v' : 'V'}oici ce que tu fais aujourd'hui. Pas plus : juste de quoi garder le fil.</p></div>
+        <div><h2>Ma journée avec Dieu</h2><p>{tout ? "C'est tout pour aujourd'hui. À demain !" : 'Touche le texte pour ouvrir, la case quand c\'est fait.'}</p></div>
         <b class="pgm__n">{nb}/{taches.length}</b>
       </div>
-      {e.enAttente && <p class="pgm__attente"><Icone nom="info" taille={16} /> Ta prochaine rencontre n'a pas encore eu lieu{e.retard > 0 ? ` (${e.retard} jour${e.retard > 1 ? 's' : ''} de plus)` : ''}. En attendant, continue chaque jour : tu ne restes pas sans rien faire.</p>}
-      <div class="acc-cases">
-        {taches.map((t) => (
-          <div class="acc-case-ligne">
-            <button type="button" class={'acc-case' + (fait(t.cle) ? ' acc-case--faite' : '')} aria-pressed={fait(t.cle)} onClick={() => basculer(t.cle)}>
-              <i aria-hidden="true">{fait(t.cle) ? '✓' : ''}</i>
-              <span><b>{t.titre}</b><small>{t.texte}</small></span>
-            </button>
-            {t.lien && <a class="chip" href={t.lien}>Ouvrir</a>}
-          </div>))}
-      </div>
-      {l.mode === 'relie' && <p class={'pgm__sync' + (envoi.statut === 'attente' ? ' pgm__sync--attente' : '')}><Icone nom={envoi.statut === 'attente' ? 'info' : 'verifie'} taille={14} /> {envoi.statut === 'attente' ? 'En attente de réseau : tes gestes partiront chez ton berger dès que possible.' : envoi.statut === 'envoi' ? 'Envoi à ton berger…' : 'Envoyé à ton berger.'}</p>}
-      {accueil && <a class="bouton bouton--or pgm__bouton" href="#/accompagner/disciple">Ouvrir mon espace de nouveau converti <Icone nom="chevron" taille={18} /></a>}
+      {gestes}
+      {attente && <p class="pgm__sync pgm__sync--attente"><Icone nom="info" taille={14} /> En attente de réseau : tes gestes partiront chez ton berger dès que possible.</p>}
     </section>
   );
 }

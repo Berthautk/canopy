@@ -1645,3 +1645,10 @@ section.ac2-tete, .acn .ac2-tete, .me-profil { background: linear-gradient(120de
 .ps-fin-plus[open] > summary svg { transform: rotate(-90deg); }
 .ps-fin-plus[open] { display: grid; gap: 12px; }
 .ps-fin-amen { justify-self: center; }
+
+/* Accueil simple du nouveau converti. */
+.pgm--jour { background: var(--surface); border-width: 1.5px; }
+.pgm--jour .pgm__tete { margin-bottom: 10px; }
+.pgm--jour h2 { font-size: 1.35rem; color: var(--titre); }
+.pgm--jour .ac2-geste { box-shadow: none; }
+.mq-tout { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 48px; margin-top: 4px; border: 0; background: none; color: var(--accent-texte); font-weight: 700; font-size: 1rem; }

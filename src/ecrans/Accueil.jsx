@@ -3,6 +3,7 @@ import { AccueilNC } from '../composants/ProgrammeNC.jsx';
 import { Pastilles } from '../composants/Assiduite.jsx';
 import { chargerEtats } from '../donnees/assiduite.js';
 import { lireDisciples } from '../donnees/carnet.js';
+import { programmeActif } from '../donnees/programme.js';
 import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
 import { faitsJour, cocherPas, pasDuJour, noterJourneeFinie } from '../donnees/journee.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
@@ -108,7 +109,7 @@ const PALETTES = [
 ];
 const jourLocal = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
 function Salut() {
-  const prenom = useSignal(profil).prenom;
+  const prenom = useSignal(profil).prenom || useSignal(lienDisciple)?.prenom;
   const [jour, setJour] = useState(jourLocal);
   // À minuit pile, le mot change, même si l'application est restée ouverte ; et au retour sur l'application.
   useEffect(() => {
@@ -432,12 +433,48 @@ export function RendezVous() {
 //  - première visite : la question « Où en es-tu avec Jésus ? » ;  - découvre Jésus : sa prochaine leçon ;
 //  - nouveau converti : ses premiers pas, puis son programme et sa rencontre dès qu'il est suivi ;
 //  - berger : ses disciples, après sa propre journée avec Dieu.
+// L'accueil simple, pour la personne qui découvre Jésus ou qui vient de lui donner sa vie : une seule chose à faire,
+// une ligne vers son parcours, et tout le reste derrière « Voir tout Yeshaya ». Le choix reste sur ce téléphone.
+const CLE_COMPLET = 'yeshaya:accueil-complet';
+const lireComplet = () => { try { return localStorage.getItem(CLE_COMPLET) === '1'; } catch { return false; } };
+const Changer = ({ etape }) => (
+  <button type="button" class="mq-changer" onClick={() => { repondre('question'); scrollTo({ top: 0, behavior: 'smooth' }); }}>
+    <span>Où en es-tu avec Jésus ?{etape ? <b> {REPONSES[etape]}</b> : null}</span><u>{etape ? 'Changer' : 'Répondre'}</u>
+  </button>);
+function MonParcours({ lien }) {
+  const r = rendezVousAVenir(new Date(), lien).find((x) => x.role === 'disciple');
+  return <Ligne image="accompagner" titre={r ? 'Ma rencontre et mon parcours' : 'Mon parcours'} texte={r ? quand(r.rdv) + (r.lieu ? ' · ' + r.lieu : '') : lien.mode === 'relie' ? 'Mon thème, mon carnet, mon berger' : 'Mon thème et mon carnet'} href="#/accompagner/disciple" />;
+}
+function AccueilSimple({ lien, etape, toutVoir }) {
+  const programme = programmeActif(lien);
+  return (
+    <div class="page accueil mq mq--simple">
+      <Salut />
+      {!lien && etape === 'decouvre' && <DecouvrirJesus />}
+      {!lien && etape === 'nouveau' && <PremiersPas />}
+      <AccueilNC />
+      <RappelJeune />
+      <RappelRetraite />
+      {!programme && etape !== 'decouvre' && <MaJournee />}
+      {lien && <MonParcours lien={lien} />}
+      <Ligne image="nous-ecrire" titre="J'ai besoin d'aide" texte="Une question, une prière : écris-nous" href="#/ecrire?sujet=accompagnement" />
+      {!lien && <Changer etape={etape} />}
+      <button type="button" class="mq-tout" onClick={toutVoir}>Voir tout Yeshaya <Icone nom="chevron" taille={18} /></button>
+    </div>
+  );
+}
+
 export function Accueil() {
   useSignal(leJour);
   const derniere = useSignal(derniereEcoute), piste = useSignal(lecteur).piste;
   const lien = useSignal(lienDisciple), etape = useSignal(ouEnEsTu);
   const reprendre = derniere && derniere.position > 5 && derniere.position < derniere.duree - 5 && piste?.id !== derniere.piste.id ? derniere : null;
   const question = etape === 'question' && !lien;
+  const [complet, setComplet] = useState(lireComplet);
+  // Celui qui accompagne déjà des disciples garde l'accueil complet.
+  const debutant = (lien || etape === 'decouvre' || etape === 'nouveau') && !lireDisciples().length;
+  const basculer = (v) => { setComplet(v); try { v ? localStorage.setItem(CLE_COMPLET, '1') : localStorage.removeItem(CLE_COMPLET); } catch { /* stockage indisponible */ } scrollTo(0, 0); };
+  if (debutant && !complet) return <AccueilSimple lien={lien} etape={lien ? '' : etape} toutVoir={() => basculer(true)} />;
   return (
     <div class="page accueil mq">
       <Salut />
@@ -448,18 +485,18 @@ export function Accueil() {
       <MaRencontre />
       <RappelJeune />
       <RappelRetraite />
-      <MaJournee />
+      {!programmeActif(lien) && <MaJournee />}
       <CarteCouple />
       <Reprendre reprendre={reprendre} />
       <MesDisciples />
       <Vitrines />
-      <Portes titre={question ? 'Découvre aussi' : 'De quoi as-tu besoin ?'} />
-      <DeLEquipe />
+      {/* Première ouverture : la question, la journée et les deux vitrines suffisent. */}
+      {(!question || complet) && <><Portes titre={question ? 'Découvre aussi' : 'De quoi as-tu besoin ?'} />
+      <DeLEquipe /></>}
       <Ligne image="nous-ecrire" titre="Besoin d'aide pour grandir ?" texte="Un berger, une Bible, un témoignage : écris-nous" href="#/ecrire?sujet=accompagnement" />
-      {!question && !lien && (
-        <button type="button" class="mq-changer" onClick={() => { repondre('question'); scrollTo({ top: 0, behavior: 'smooth' }); }}>
-          <span>Où en es-tu avec Jésus ?{etape ? <b> {REPONSES[etape]}</b> : null}</span><u>{etape ? 'Changer' : 'Répondre'}</u>
-        </button>)}
+      {!question && !lien && <Changer etape={etape} />}
+      {question && !complet && <button type="button" class="mq-tout" onClick={() => basculer(true)}>Voir tout Yeshaya <Icone nom="chevron" taille={18} /></button>}
+      {debutant && <button type="button" class="mq-tout" onClick={() => basculer(false)}>Revenir à l'accueil simple</button>}
     </div>
   );
 }

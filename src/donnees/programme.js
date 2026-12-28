@@ -3,6 +3,7 @@
 // le volume décide des gestes envers le prochain. Rien n'est inventé : ce sont des consignes simples.
 import { ACCOMPAGNEMENT } from './contenu.js';
 import { conseilsSemaine } from './semaine.js';
+import { lireCarnet, ecrireCarnet } from './carnet.js';
 
 const JOUR = 864e5;
 export const cleJour = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -82,6 +83,13 @@ export function etatSemaine(l) {
 // jusqu'à la rencontre. Quand le thème est fini, le suivant commence : il travaille sa fiche (son carnet), sans programme.
 // Avant la première rencontre (pas encore de thème donné par le berger) et sans berger, le programme du jour est là.
 export const programmeActif = (l) => !!l && (l.mode !== 'relie' || !l.semaine || (l.semaine.pas === l.pas && l.semaine.fini === false));
+
+// La prière du jour est terminée jusqu'au bout : le geste « Prier » se coche tout seul (la clé est celle de tachesDuJour).
+export function cocherPriereDuJour(l) {
+  if (!programmeActif(l) || !l.pas) return;
+  const c = lireCarnet(l.pas), cle = 'j:' + cleJour() + ':priere';
+  if (!c.sem?.[cle]) ecrireCarnet(l.pas, { ...c, sem: { ...(c.sem || {}), [cle]: true } });
+}
 
 // Les tâches du jour. Chaque tâche a une clé stable, cochée dans le carnet du thème (le berger la voit).
 export function tachesDuJour(l, fiche, date = new Date(), devoir = []) {
