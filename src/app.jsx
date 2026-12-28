@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect} from 'preact/hooks';
 import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
 import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
@@ -217,24 +217,31 @@ function Ecran({ r }) {
 // Un jeu s'ouvre : les barres du haut et du bas se rangent.
 const enPartie = ([, b]) => estUnJeu(b);
 
+async function ecranPret() {
+  try {
+    const debut = Date.now();
+    while (!document.querySelector('#contenu > *, .demarrage') && Date.now() - debut < 3000) await new Promise((r) => setTimeout(r, 40));
+    const images = [...document.querySelectorAll('#app img')].filter((i) => { const r = i.getBoundingClientRect(); return r.width && r.top < innerHeight; });
+    await Promise.race([Promise.all([document.fonts.ready, ...images.map((i) => i.decode().catch(() => {}))]), new Promise((r) => setTimeout(r, 2000))]);
+  } finally { window.__yeshayaPret = true; }
+}
+
 export function App() {
   const r = useSignal(route);
   const cleRoute = r.segments.join('/');
   useEffect(() => { compterPage(r.segments); suivreRubrique(r.segments); }, [cleRoute]);
   const reg = useSignal(reglages);
   const l = useSignal(lecteur), vx = useSignal(voix);
-  const [demarrage, setDemarrage] = useState(true);
   const accepte = reg.premierLancementVu && (reg.politiqueAcceptee || 0) >= VERSION_POLITIQUE;
 
-  // Écran de démarrage : court à chaque ouverture, bandeau des engagements au premier lancement.
-  useEffect(() => {
-    if (accepte) { const t = setTimeout(() => setDemarrage(false), 900); return () => clearTimeout(t); }
-  }, [accepte]);
+  // L'écran d'ouverture (index.html) attend ce signal : l'écran est dessiné, ses images et ses lettres sont là.
+  useEffect(() => { ecranPret(); }, []);
 
-  if (demarrage) {
+  // Au premier lancement : notre vision, puis les engagements.
+  if (!accepte) {
     return (
-      <Demarrage premierLancement={!accepte} miseAJour={!!reg.premierLancementVu}
-        surCommencer={() => { modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); setDemarrage(false); }} />
+      <Demarrage miseAJour={!!reg.premierLancementVu}
+        surCommencer={() => { modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); }} />
     );
   }
 

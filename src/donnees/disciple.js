@@ -1,4 +1,5 @@
 // Outils du disciple : défis de 21 jours, verset de la semaine, liste des 5. Tout reste sur le téléphone.
+import { flammeVive } from '../outils/flamme.js';
 import { jourTexte } from '../outils/jour.js';
 import { get, set } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
@@ -25,6 +26,7 @@ export function ajouterPersonne(prenom, note = '') {
 }
 export const retirerPersonne = (id) => sauver({ ...disciple.valeur, cinq: disciple.valeur.cinq.filter((p) => p.id !== id) });
 export function noterPour(id, quoi) {   // quoi : 'prie' | 'parle'
+  if (quoi === 'prie') flammeVive();
   return sauver({ ...disciple.valeur, cinq: disciple.valeur.cinq.map((p) => (p.id === id && !p[quoi].includes(auj()) ? { ...p, [quoi]: [...p[quoi], auj()] } : p)) });
 }
 

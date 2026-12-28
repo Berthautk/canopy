@@ -310,7 +310,7 @@ body:has(.acn-bas--fixe) .bascule-fiche:not(.bascule-fiche--retour) { bottom: ca
 body:has(.acn-haut) { --barre-h: 0px; }
 body:has(.acn-haut) .entete, body:has(.acn-haut) .pile-bas { display: none !important; }
 .acn-haut { position: sticky; top: 0; z-index: 40; display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; gap: 8px;
-  margin: -14px -12px 0; padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px; background: var(--entete); }
+  margin: -14px -12px 0; padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px; background: var(--degrade-bleu); }
 .acn-haut__titre { text-align: center; font-family: var(--police-titre); font-weight: 700; font-size: 1rem; color: var(--entete-texte); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .acn-haut__btn { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; border: 1.5px solid var(--contour); background: var(--acn-carte); color: var(--acn-texte); cursor: pointer; }
 .acn-haut__btn:first-child { background: var(--acn-or); border-color: var(--acn-or); color: var(--acn-sur-or); }
@@ -399,8 +399,7 @@ body:has(.acn-haut) .bascule-fiche:not(.bascule-fiche--retour) { bottom: calc(92
 .ac2-etapes { list-style: none; counter-reset: e; margin: 0 0 16px; padding: 0; display: grid; gap: 9px; }
 .ac2-etapes li { counter-increment: e; display: flex; gap: 11px; align-items: center; font-size: 1rem; line-height: 1.35; color: var(--acn-texte); }
 .ac2-etapes li::before { content: counter(e); flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--or); color: var(--sur-orange); font: 700 1rem var(--police-titre); }
-.ac2-carte { margin-top: 12px; padding: 15px; border-radius: 20px; background: var(--bleu); color: var(--blanc); }
-:root[data-theme='sombre'] .ac2-carte { background: var(--surface-2); }
+.ac2-carte { margin-top: 12px; padding: 15px; border-radius: 20px; background: var(--degrade-bleu); color: var(--blanc); }
 .ac2-carte > small { font-size: .95rem; font-weight: 600; }
 .acn .ac2-carte h2 { margin: 4px 0; font: 700 1.4rem/1.2 var(--police-serif); color: var(--blanc); }
 .ac2-carte h2::first-letter { text-transform: uppercase; }

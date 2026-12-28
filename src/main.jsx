@@ -26,6 +26,7 @@ import { demarrerCouple } from './donnees/couple.js';
 import { chargerDisciple } from './donnees/disciple.js';
 import { chargerStats } from './jeux/stats.js';
 import { chargerChemin } from './jeux/chemin.js';
+import { ondeAuToucher } from './outils/toucher.js';
 import { nettoyerImages, reessayerImages } from './outils/horsLigne.js';
 
 appliquer();                 // thème et taille du texte depuis la copie locale, avant le premier rendu
@@ -49,6 +50,7 @@ reessayerImages();
 nettoyerImages();
 render(<App />, document.getElementById('app'));
 typographieFrancaise(document.body);
+ondeAuToucher();
 
 // Service worker : hors ligne après la première ouverture (uniquement dans la version construite).
 if ('serviceWorker' in navigator && import.meta.env.PROD) {

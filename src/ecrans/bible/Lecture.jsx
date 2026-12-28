@@ -1,3 +1,4 @@
+import { flammeVive } from '../../outils/flamme.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
@@ -183,7 +184,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const etapeSuivante = iEtape >= 0 ? etapes.slice(iEtape + 1).find((x) => !x.lu) || etapes[iEtape + 1] : null;
   const lienEtape = (x, ecoute) => `bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;
   const noterLu = (silence) => { if (pl && clesPlan.length && !dejaLu) { basculerLu(pl, clesPlan, true); if (!silence) notifier(`${ecrireReference({ code, c })} noté comme lu dans ton plan`); } };
-  const finDuPlan = () => { notifier(portee === 'retard' ? 'Retard rattrapé. Bravo !' : portee ? 'Lecture terminée. Bravo !' : 'Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
+  const finDuPlan = () => { flammeVive(); notifier(portee === 'retard' ? 'Retard rattrapé. Bravo !' : portee ? 'Lecture terminée. Bravo !' : 'Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
   const continuerPlan = (ecoute) => { noterLu(true); if (etapeSuivante) remplacer(lienEtape(etapeSuivante, ecoute)); else finDuPlan(); };
 
   // Arrivé en bas du chapitre : il est noté comme lu dans le plan, sans avoir à revenir cocher.

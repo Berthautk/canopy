@@ -2,7 +2,8 @@ import { defineConfig } from 'vite';
 import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, relative } from 'node:path';
 
 // Index des enseignements : seules les informations de la liste (titre, auteur, résumé…) entrent dans l'app.
@@ -28,6 +29,25 @@ function indexEnseignements() {
   };
 }
 
+// Écran d'ouverture : il doit s'afficher avant tout le reste, et la sécurité du site (_headers) n'accepte que ses scripts à lui.
+function ouverture() {
+  return {
+    name: 'ouverture',
+    // La feuille de style de l'application passe après l'écran d'ouverture : il s'affiche sans l'attendre.
+    transformIndexHtml: { order: 'post', handler: (html) => {
+      const styles = html.match(/<link rel="stylesheet"[^>]*>/g) || [];
+      return styles.reduce((h, l) => h.replace(l, ''), html).replace('<div id="app">', styles.join('') + '<div id="app">');
+    } },
+    closeBundle() {
+      const d = new URL('./dist/', import.meta.url).pathname, html = readFileSync(d + 'index.html', 'utf8');
+      const cles = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`);
+      const h = readFileSync(d + '_headers', 'utf8');
+      if (!cles.length || !h.includes("script-src 'self'")) throw new Error("Ouverture : autorisation du script introuvable dans _headers");
+      writeFileSync(d + '_headers', h.replace(/script-src 'self'[^;]*/, "script-src 'self' " + cles.join(' ')));
+    },
+  };
+}
+
 const { version } = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 
 export default defineConfig({
@@ -35,6 +55,7 @@ export default defineConfig({
   plugins: [
     indexEnseignements(),
     preact(),
+    ouverture(),
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: false,       // enregistrement fait à la main dans src/main.jsx

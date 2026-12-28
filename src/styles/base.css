@@ -16,7 +16,7 @@ a { color: inherit; text-decoration: none; }
 .page { padding: 0 12px calc(var(--barre-h) + 20px + env(safe-area-inset-bottom)); }
 
 /* ===== En-tête ===== */
-.entete { position: sticky; top: 0; z-index: 20; background: var(--entete); color: var(--entete-texte);
+.entete { position: sticky; top: 0; z-index: 20; background: var(--degrade-bleu); color: var(--entete-texte);
   padding-top: env(safe-area-inset-top); }
 .entete__ligne { height: 60px; display: grid; grid-template-columns: 48px 1fr 48px; align-items: center; padding: 0 4px; }
 .entete__btn { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--blanc); }
@@ -26,10 +26,10 @@ a { color: inherit; text-decoration: none; }
 :root[data-theme='sombre'] .logo-jour, :root:not([data-theme='sombre']) .logo-nuit { display: none; }
 .logo__nom { font-family: var(--police-titre); font-weight: 700; font-size: 23px; line-height: 1; }
 .logo__slogan { font-size: 9.5px; letter-spacing: .14em; color: var(--orange-sur-bleu); font-weight: 500; margin-top: 5px; white-space: nowrap; }
-.sous-titre { display: flex; align-items: center; gap: 6px; height: 46px; padding: 0 8px; background: var(--bleu-nuit-2);
+.sous-titre { display: flex; align-items: center; gap: 6px; height: 46px; padding: 0 8px; background: var(--degrade-bleu);
   border-top: 1px solid rgba(var(--blanc-rgb), .08); }
 .sous-titre h1 { color: var(--blanc); font-size: 17px; font-weight: 600; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.entete__courbe { display: block; width: 100%; height: 14px; color: var(--entete); background: transparent; }
+.entete__courbe { display: block; width: 100%; height: 14px; color: var(--bleu-vif-2); background: transparent; }
 
 /* ===== Navigation du bas : petite barre de rubriques + 4 boutons + ⋮ ===== */
 .pile-bas { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; max-width: 560px; margin: 0 auto; }
@@ -207,7 +207,16 @@ a { color: inherit; text-decoration: none; }
 /* Réactivité au toucher : pas de délai de double-toucher, et un retour visuel immédiat dès que le doigt touche. */
 html { touch-action: manipulation; }
 a, button, summary, label, [role='button'], .carte { touch-action: manipulation; }
-a:active, button:active, summary:active, .carte:active { opacity: .86; transition: opacity 0s; }
 /* Seules les cartes que l'on touche en entier rétrécissent. Une longue carte de texte ne doit pas bouger :
    ses liens du bas se déplaceraient sous le doigt, et le toucher serait perdu (« Recevoir Jésus »). */
-@media (prefers-reduced-motion: no-preference) { .tuile:active, a.carte:active, button.carte:active, .bouton:active { transform: scale(.985); } }
+@media (prefers-reduced-motion: no-preference) {
+  button, a.carte, a.tuile, .bouton, a[class] { transition: scale .15s ease-out; }
+  :is(button, a.carte, a.tuile, .bouton):active:not(:disabled) { scale: .97; }
+  .onde { position: fixed; z-index: 8500; overflow: hidden; pointer-events: none; }
+  .onde i { position: absolute; border-radius: 50%; background: rgba(var(--blanc-rgb), .5); animation: onde .15s ease-out forwards, onde-fin .1s .15s forwards; }
+  /* Prière et lecture : l'écran reste calme. */
+  :is(.prier-plein, .priere-guidee, .lecture, .lecture-islam, .lecteur, .cp-seance) :is(button, a):active { scale: none !important; opacity: .86; }
+}
+@keyframes onde { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes onde-fin { to { opacity: 0; } }
+.flamme-vive { position: fixed; z-index: 9500; overflow: visible; pointer-events: none; }

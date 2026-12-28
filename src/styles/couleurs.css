@@ -7,7 +7,12 @@
   --fond: #FBE3BC;              /* toutes les pages */
   --surface: #FFFFFF;           /* cartes */
   --contour: #E3B873;           /* trait fin autour des cartes */
-  --entete: #152E66; --entete-texte: #FFFFFF;
+  --degrade-bleu: linear-gradient(180deg, #2F80FF, #1457E0);     /* en-tête et cartes bleues : texte blanc en gras */
+  --degrade-orange: linear-gradient(180deg, #FFB020, #FF8A00);   /* boutons principaux : texte #152E66 */
+  --bleu-vif: #2F80FF; --bleu-vif-2: #1457E0; --bleu-vif-rgb: 20, 87, 224;
+  --ouverture-1: #3D92FF; --ouverture-2: #1668F7;   /* écran d'ouverture (index.html) et fond de l'icône */
+  --barre-telephone: #2A7DFF;   /* barre du haut du téléphone, la même que dans le manifeste */
+  --entete-texte: #FFFFFF;
   --texte: #152E66; --titre: #152E66;
   --texte-doux: #465069;        /* dates, sous-titres */
   --orange: #F89111; --orange-rgb: 248, 145, 17;   /* boutons */
@@ -15,7 +20,7 @@
   --accent-texte: #8F4A00;      /* liens et petits textes */
   --reussite: #256247; --reussite-rgb: 37, 98, 71; --sur-reussite: #FFFFFF;
   --erreur: #A93226; --erreur-rgb: 169, 50, 38; --sur-erreur: #FFFFFF;
-  --verset-fond: #152E66; --verset-texte: #FFFFFF; --verset-ref: #FFB55C;   /* carte du verset du jour */
+  --verset-fond: var(--degrade-bleu); --verset-texte: #FFFFFF; --verset-ref: #FFFFFF;   /* carte du verset du jour */
 
   /* Couleurs fixes : les mêmes le jour et la nuit */
   --blanc: #FFFFFF; --blanc-rgb: 255, 255, 255; --noir: #000000; --noir-rgb: 0, 0, 0;
@@ -41,7 +46,7 @@
   --tuile-priere: #FFF1D9; --tuile-grandir: #FFF1D9; --tuile-evang: #FFF1D9; --tuile-bible: #FFF1D9;
   --verre: rgba(255, 255, 255, .1); --verre-bord: rgba(255, 255, 255, .3);
   --ombre: 0 1px 2px rgba(21, 46, 102, .05), 0 8px 20px -12px rgba(21, 46, 102, .22);
-  --voile: linear-gradient(105deg, rgba(21, 46, 102, .98) 30%, rgba(21, 46, 102, .9) 65%, rgba(21, 46, 102, .62) 100%);
+  --voile: linear-gradient(180deg, rgba(47, 128, 255, .93), rgba(20, 87, 224, .93));
 
   /* Quelques teintes à part : pastilles des temps de prière, « Vie équilibrée » */
   --teinte-7c3aed: #7C3AED;

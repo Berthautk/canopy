@@ -12,5 +12,5 @@ self.addEventListener('notificationclick', (e) => {
 // Notification venue du serveur, même application fermée (prière en couple : « Marie a ouvert la prière »).
 self.addEventListener('push', (e) => {
   let d = {}; try { d = e.data.json(); } catch { /* message illisible */ }
-  e.waitUntil(self.registration.showNotification(d.titre || 'Yeshaya', { body: d.corps || 'Un message pour toi.', tag: d.tag, renotify: !!d.tag, icon: '/icons/yeshaya-flamme-192.png', data: { lien: String(d.lien || '').replace(/^\/+/, '') } }));
+  e.waitUntil(self.registration.showNotification(d.titre || 'Yeshaya', { body: d.corps || 'Un message pour toi.', tag: d.tag, renotify: !!d.tag, icon: '/icons/yeshaya-lumiere-192.png', data: { lien: String(d.lien || '').replace(/^\/+/, '') } }));
 });

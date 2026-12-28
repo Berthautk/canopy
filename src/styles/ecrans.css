@@ -4,12 +4,7 @@
   calc(28px + env(safe-area-inset-bottom)); background: var(--principal); }
 .demarrage__fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .demarrage__voile { position: absolute; inset: 0;
-  background: linear-gradient(180deg, var(--bleu) 0, var(--bleu) 330px, rgba(var(--bleu-rgb), .1) 78%, rgba(var(--bleu-rgb), .5) 100%); }
-.demarrage { background: var(--bleu); }
-.demarrage--ouverture { justify-content: center; padding: 0; }
-.demarrage--ouverture .demarrage__embleme { width: 260px; height: 260px; margin: 0; }
-.demarrage--ouverture .demarrage__slogan { position: absolute; left: 0; right: 0; top: 100%; margin: 0; white-space: nowrap; }
-.demarrage--ouverture .demarrage__chargement { position: absolute; bottom: calc(64px + env(safe-area-inset-bottom)); }
+  background: linear-gradient(180deg, var(--ouverture-1) 0, var(--ouverture-2) 330px, rgba(var(--bleu-vif-rgb), .1) 78%, rgba(var(--bleu-vif-rgb), .5) 100%); }
 .demarrage__logo { position: relative; text-align: center; color: var(--blanc); }
 .demarrage__embleme { display: block; width: 230px; height: 230px; margin: -30px auto -16px; }
 .demarrage__nom { margin: 0; line-height: 0; }
@@ -19,11 +14,6 @@
 .demarrage__bandeau li { display: flex; gap: 8px; align-items: flex-start; font-size: .95rem; color: var(--texte); }
 .demarrage__bandeau li::before { content: ''; flex: none; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%;
   background: var(--sauge) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat; }
-.demarrage__chargement { position: relative; width: 200px; height: 8px; border-radius: 99px; background: rgba(var(--blanc-rgb), .75); overflow: hidden; }
-.demarrage__chargement span { position: absolute; inset: 0; width: 40%; background: var(--or); border-radius: 99px;
-  animation: charge 1.1s ease-in-out infinite; }
-@keyframes charge { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
-@media (prefers-reduced-motion: reduce) { .demarrage__chargement span { animation: none; width: 100%; } }
 
 /* ===== Écran 2 : accueil ===== */
 .verset-jour { position: relative; margin-top: -70px; padding: 26px 16px 14px; text-align: center; background: var(--surface-2); }
@@ -69,7 +59,7 @@
 .apropos__hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 55%, var(--fond)); }
 .apropos__nom { position: relative; margin-top: -54px; padding: 16px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .apropos__embleme { width: 190px; height: 190px; margin: -14px auto -10px; }
-:root[data-theme='sombre'] .apropos__nom { background: var(--entete); }
+
 .apropos__nom h2 { font-size: 2rem; line-height: 1; }
 .apropos__nom p { font-size: 1rem; color: var(--texte); }
 .apropos__texte { padding: 14px; display: grid; gap: 8px; font-size: .95rem; }
@@ -589,7 +579,7 @@
 .categorie-priere__voir { margin-left: auto; font-size: .78rem; font-weight: 700; color: var(--accent-texte); }
 .etape-commandes--collant { position: sticky; top: calc(108px + env(safe-area-inset-top)); z-index: 12; background: var(--fond); padding: 8px 0; margin: 8px 0 0; }
 /* Prier pour s'endormir */
-.sommeil__tete { text-align: center; padding: 18px 12px; margin-top: 12px; border-radius: 18px; background: linear-gradient(160deg, var(--bleu), var(--bleu-clair)); color: var(--bleu-pale); }
+.sommeil__tete { text-align: center; padding: 18px 12px; margin-top: 12px; border-radius: 18px; background: var(--degrade-bleu); color: var(--bleu-pale); }
 .sommeil__tete h2 { color: var(--blanc); margin: 6px 0; }
 .sommeil__tete p { margin: 0; line-height: 1.5; font-size: .92rem; }
 .sommeil__choix { width: 100%; text-align: left; color: var(--titre); }
@@ -643,7 +633,7 @@ a.lien[style] { display: inline-block; padding-top: 10px; padding-bottom: 10px; 
 .yeux-bouton--on b { color: var(--vert, var(--reussite)); }
 html.yeux-proteges #contenu { filter: brightness(.88) sepia(.18) saturate(.92); }
 html.yeux-proteges[data-theme='clair'] body { background: var(--creme-2); }
-.yeux-repos { position: fixed; inset: 0; z-index: 100; background: var(--bleu); color: var(--blanc); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+.yeux-repos { position: fixed; inset: 0; z-index: 100; background: var(--degrade-bleu); color: var(--blanc); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; }
 .yeux-repos > span { font-size: 4rem; } .yeux-repos h2 { color: var(--blanc); margin: 10px 0 4px; } .yeux-repos > b { font-size: 3.4rem; color: var(--orange-sur-bleu); margin-top: 12px; } @keyframes sauter { from { transform: scale(0) translateY(20px); } to { transform: none; } }
 
 .course { padding-bottom: 8px; }
@@ -799,11 +789,11 @@ html.yeux-proteges[data-theme='clair'] body { background: var(--creme-2); }
   .acc-reponse-imprimee { display: block; white-space: pre-wrap; border-left: 3px solid var(--gris); padding: 4px 8px; margin-top: 6px; }
   a { color: var(--noir) !important; text-decoration: none !important; }
 }
-.suivi-carte { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 14px 12px; background: linear-gradient(135deg, var(--bleu-nuit, var(--bleu)), var(--bleu-clair)); color: var(--blanc); border: 2px solid var(--or); }
+.suivi-carte { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 14px 12px; background: var(--degrade-bleu); color: var(--blanc); border: 2px solid var(--or); }
 .suivi-carte b { font-family: var(--police-titre); font-size: 1.05rem; color: var(--blanc); display: block; }
 .suivi-carte span span, .suivi-carte .ligne__corps span { font-size: .82rem; color: var(--orange-sur-bleu); }
 .suivi-carte__icone { width: 48px; height: 48px; border-radius: 50%; background: var(--or); color: var(--sur-orange); display: grid; place-items: center; flex: none; }
-.suivi-accueil { margin-bottom: 12px; padding: 14px; background: linear-gradient(135deg, var(--bleu-nuit, var(--bleu)), var(--bleu-clair)); color: var(--blanc); border: 2px solid var(--or); }
+.suivi-accueil { margin-bottom: 12px; padding: 14px; background: var(--degrade-bleu); color: var(--blanc); border: 2px solid var(--or); }
 .suivi-accueil__tete { display: flex; align-items: center; gap: 12px; }
 .suivi-accueil__tete svg { color: var(--orange-sur-bleu); flex: none; }
 .suivi-accueil__tete b { display: block; font-family: var(--police-titre); font-size: 1.05rem; }
@@ -1136,7 +1126,7 @@ html.yeux-proteges[data-theme='clair'] body { background: var(--creme-2); }
 .un-par-un__nav { margin: 6px 4px; }
 .quiz__compteur { margin: 4px 0; }
 /* Nuit de prière */
-.nuit__tete { text-align: center; padding: 16px 12px; margin-top: 10px; border-radius: 18px; background: linear-gradient(160deg, var(--bleu), var(--bleu-clair)); color: var(--blanc); }
+.nuit__tete { text-align: center; padding: 16px 12px; margin-top: 10px; border-radius: 18px; background: var(--degrade-bleu); color: var(--blanc); }
 .nuit__tete h2 { color: var(--blanc); margin: 6px 0 0; font-size: 1.2rem; }
 .nuit__texte { line-height: 1.6; font-size: 1.02rem; }
 .nuit__semaine h2 { font-family: var(--police-titre); margin: 6px 0; font-size: 1.2rem; color: var(--titre); }
@@ -1196,7 +1186,7 @@ html.yeux-proteges[data-theme='clair'] body { background: var(--creme-2); }
 .niveau-carte__marche i { width: 7px; height: 9px; background: var(--or); border-radius: 2px; }
 .niveau-carte__marche i:nth-child(2) { height: 13px; } .niveau-carte__marche i:nth-child(3) { height: 17px; } .niveau-carte__marche i:nth-child(4) { height: 21px; } .niveau-carte__marche i:nth-child(5) { height: 25px; }
 /* Page d'un niveau : ENS1, ENS2… */
-.niveau-page__tete { margin: 14px 0 8px; padding: 18px 16px; border-radius: 20px; background: linear-gradient(160deg, var(--bleu), var(--bleu-clair)); color: var(--blanc); }
+.niveau-page__tete { margin: 14px 0 8px; padding: 18px 16px; border-radius: 20px; background: var(--degrade-bleu); color: var(--blanc); }
 .niveau-page__tete h1 { font-family: var(--police-titre); font-size: 2rem; line-height: 1.1; margin: 6px 0 2px; color: var(--blanc); }
 .niveau-page__sous { font-weight: 700; color: var(--orange-sur-bleu); margin: 0 0 8px; }
 .niveau-page__tete p { margin: 0 0 6px; line-height: 1.5; }
@@ -1724,4 +1714,3 @@ body:has(.app--partie) { --barre-h: 0px !important; }
 .ecrire-sujets svg { flex: none; color: var(--or-fonce); }
 .tel__logo { display: block; width: 150px; height: 150px; margin: -6px auto 0; }
 :root:not([data-theme='sombre']) .tel__logo.logo-nuit, :root[data-theme='sombre'] .tel__logo.logo-jour { display: none; }
-:root[data-theme='sombre'] .tel__logo { border-radius: 24px; margin: 0 auto 8px; }

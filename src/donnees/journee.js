@@ -1,5 +1,6 @@
 // « Ma journée avec Dieu » : chaque jour, trois pas d'environ 10 minutes (un verset, une prière, une leçon).
 // Tout reste sur ce téléphone : le niveau choisi dans Enseignements et les pas faits aujourd'hui.
+import { flammeVive } from '../outils/flamme.js';
 import { jourDeDouala, leJour } from '../outils/jour.js';
 import { signal } from '../outils/signal.js';
 import { lectures } from './lectures.js';
@@ -27,7 +28,7 @@ export const cocherPas = (id) => {
   try { localStorage.setItem(CLE, JSON.stringify({ date: aujourdhui(), faits: faitsJour.valeur })); } catch { /* stockage indisponible */ }
 };
 export const journeeDejaFinie = () => { try { return !!localStorage.getItem(CLE_FINIE); } catch { return false; } };
-export const noterJourneeFinie = () => { try { localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } };
+export const noterJourneeFinie = () => { try { if (localStorage.getItem(CLE_FINIE) !== aujourdhui()) flammeVive(); localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } };
 
 // Le pas qui vient après celui-ci, pour que chaque écran de la journée mène au suivant sans repasser par l'accueil.
 export const VERBES = { verset: 'lire', meditation: 'méditer', priere: 'prier', lecon: 'apprendre' };

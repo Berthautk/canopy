@@ -2,7 +2,7 @@ import { suggerer } from '../../donnees/suggestions.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { faitsJour, cocherPas, pasDuJour } from '../../donnees/journee.js';
 import { ficheDuJour, numeroDuJour } from '../../donnees/priereDuJour.js';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, Embleme } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { lireReference } from '../../bible/references.js';
@@ -256,7 +256,7 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, p
       <TetePas total={1} n={1} nom="Terminé" sous={titre} retour={fermer} fermer={fermer} />
       <div class="ps-defile">
         <section class="ps-fin-carte">
-          <span class="ps-fin-carte__ok"><Icone nom="verifie" taille={26} /></span>
+          <Embleme carte class="ps-fin-carte__logo" width="66" height="66" />
           <div><b>{finie ? 'Ta journée avec Dieu est terminée.' : 'Ta prière est terminée !'}</b><small>{finie ? "C'est tout pour aujourd'hui. Va en paix, vis ce que tu as prié, et à demain !" : 'Reste dans la paix, vis ce que tu as prié et attends la réponse de Dieu avec foi.'}</small></div>
         </section>
         {priereFinale && <p class="ps-fin-priere"><em>{priereFinale}</em></p>}
