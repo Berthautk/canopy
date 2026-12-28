@@ -45,7 +45,7 @@ export function Demarrage({ surCommencer, miseAJour, ancien }) {
         </div>
       ) : (
         <div class="demarrage__bandeau carte demarrage__politique">
-          {miseAJour ? <h2>Notre politique de confidentialité a changé</h2> : <ul>{PROMESSES.map((p) => <li>{p}</li>)}</ul>}
+          {miseAJour ? <><h2>Notre politique de confidentialité a changé</h2><p class="demarrage__change">Quand tu écris à l'équipe, le serveur garde ton message et nos réponses, 12 mois au plus. Tu peux les effacer à tout moment.</p></> : <ul>{PROMESSES.map((p) => <li>{p}</li>)}</ul>}
           <p class="demarrage__accord">
             En {miseAJour ? 'continuant' : 'touchant Commencer'}, tu acceptes notre{' '}
             <button type="button" class="lien-texte" onClick={() => setPolitique(true)}>politique de confidentialité</button>.
