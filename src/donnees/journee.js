@@ -27,6 +27,8 @@ export const cocherPas = (id) => {
   faitsJour.valeur = [...f, id];
   try { localStorage.setItem(CLE, JSON.stringify({ date: aujourdhui(), faits: faitsJour.valeur })); } catch { /* stockage indisponible */ }
 };
+// En partant vers un pas, on le coche déjà ; sauf « Prier », coché seulement quand la prière est finie.
+export const cocherEnPartant = (id) => { if (id !== 'priere') cocherPas(id); };
 export const journeeDejaFinie = () => { try { return !!localStorage.getItem(CLE_FINIE); } catch { return false; } };
 export const noterJourneeFinie = () => { try { if (localStorage.getItem(CLE_FINIE) !== aujourdhui()) flammeVive(); localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } };
 
@@ -55,10 +57,10 @@ export function pasDuJour() {
     // Jour qui a sa narration : lire (le verset), méditer (le passage, puis la leçon), prier (le même passage).
     ref && ['verset', '#/' + cheminMontrer(ref) + '?journee=1', 'bible', 'Le verset du jour', ecrireReference(ref)],
     ['meditation', '#/bible/meditation?journee=1', 'mediter', 'Méditation du jour', f.lecon.titre],
-    tp && ['priere', '#/priere/jour/aujourdhui', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
+    tp && ['priere', '#/priere/temps', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
   ] : [
     ref && ['verset', '#/' + cheminMontrer(ref) + '?journee=1', 'bible', 'Le verset du jour', ecrireReference(ref)],
-    tp && ['priere', '#/priere/jour/aujourdhui', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
+    tp && ['priere', '#/priere/temps', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
     lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
   ]).filter(Boolean);
   return { pas, niveau: N, fait, total: suite.length };

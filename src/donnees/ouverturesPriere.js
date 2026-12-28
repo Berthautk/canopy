@@ -33,7 +33,7 @@ export const OUVERTURES = {
     promesse: ['Une prière courte, avant d\'ouvrir le cahier.', 'La sagesse, la mémoire, l\'honnêteté et la paix.', 'Un conseil pratique pour la journée.'],
     deroule: ['Priez avant de réviser, pas à la place de réviser.', 'Pose le cahier fermé devant toi, et respire calmement.', 'Lis le texte du jour à voix haute.'],
     gestes: ['Fais la liste de ce qui reste à revoir, et commence par le plus difficile.', 'Révise par temps de 45 minutes, avec une pause de 10 minutes.', 'Explique une leçon à quelqu\'un, sans regarder le cahier.', 'Refais un ancien sujet, en respectant le temps.', 'Couche-toi tôt : la mémoire travaille pendant le sommeil.', 'Prépare tes papiers, tes stylos et le trajet.', 'Le jour venu, lis tout le sujet avant de répondre.'] },
-  veille: { nom: 'La Veille', image: 'photos/prier-colline-soleil', titre: 'La Veille.', phrase: 'Un jour, une prière, mois après mois.',
+  veille: { nom: 'Veiller pour une personne', image: 'photos/prier-colline-soleil', titre: 'Veiller pour une personne.', phrase: 'Un jour, une prière, mois après mois.',
     promesse: ['Un texte, un partage et des sujets de prière.', 'Un axe chaque jour pour la gloire de Dieu.', 'Après 31 jours, on recommence.'],
     deroule: ['Invoque la présence et la conduite du Saint-Esprit.', 'Raconte ce que Dieu a fait depuis hier.', 'Loue Dieu par un chant avant de demander.'] },
   'vie-nouvelle': { nom: 'Après la guérison', image: 'photos/fardeau-paix-retrouvee', titre: 'Dieu a répondu.', phrase: 'Trente et un jours pour marcher avec lui, à deux.',

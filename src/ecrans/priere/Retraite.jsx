@@ -54,8 +54,8 @@ export function Retraite() {
       <section class="mq-prierehero ba-hero jn-hero rt-hero"><img src={A('paysages/chemin-oliviers')} alt="" /><div><h1>Retraite spirituelle</h1><p>Seul avec Dieu, loin du bruit.</p></div></section>
       <MaProchaine />
       <MesRetraites />
+      <details class="couv-plus comprendre"><summary>Bien me préparer</summary>
       <section class="pj-bloc">
-        <h2 class="mq-titre">Bien me préparer</h2>
         <div class="rt-deux"><div><b>J'emporte</b><p>Bible, cahier, stylo, eau, nourriture simple</p></div><div><b>Je laisse</b><p>Téléphone en mode avion, travail, soucis</p></div></div>
         <Ligne lien="priere/retraite/preparer" image="f-preparer" titre="Où aller, comment me préparer" texte="Une pièce, une colline, une église vide" />
         <Ligne lien="priere/retraite/situation" image="f-situation" titre="Dans ma situation" texte="Enfants, peu de temps, peu de moyens, fatigue" />
@@ -68,6 +68,7 @@ export function Retraite() {
         <Ligne lien="grandir/enseignement/classique-murray-3-seul-avec-dieu" image="f-lecon" titre="Ferme la porte, quelqu'un t'attend" texte="Une leçon d'Andrew Murray · 15 min" />
         <Ligne lien="grandir/enseignement/jeune-2-consecration" image="f-jeune" titre="Retraite et jeûne" texte="Le jeûne de consécration" />
       </section>
+      </details>
     </div>);
 }
 
@@ -137,9 +138,13 @@ function Fin({ e }) {
 
 export const FicheRetraite = ({ id }) => <div class="page mq jn"><div class="jn-fiche rt-fiche" style="margin-top:14px"><Blocs blocs={R.fiches[id]} /></div></div>;
 
-export function RappelRetraite() {
-  const r = useSignal(retraite), q = rappelRetraite(r);
+export function ligneRetraite(r) {
+  const q = rappelRetraite(r);
   if (!q) return null;
-  const [t, d, l] = { enCours: ['Ma retraite', 'Continuer là où j\'en suis', '/maintenant'], aujourdhui: ['Aujourd\'hui, ta retraite avec Dieu', dureeDe(r.duree).titre, ''], demain: ['Demain, ta retraite avec Dieu', 'Préparer mes affaires et prévenir mes proches', '/preparer'] }[q];
-  return <Ligne lien={'priere/retraite' + l} image="f-retraite" titre={t} texte={d} />;
+  const [sur, titre, l] = { enCours: ['Ma retraite', 'Continuer là où j\'en suis', '/maintenant'], aujourdhui: ['Aujourd\'hui, ta retraite avec Dieu', dureeDe(r.duree).titre, ''], demain: ['Demain, ta retraite avec Dieu', 'Préparer mes affaires et prévenir mes proches', '/preparer'] }[q];
+  return { sur, titre, icone: 'retraite', lien: '#/priere/retraite' + l };
+}
+export function RappelRetraite() {
+  const x = ligneRetraite(useSignal(retraite));
+  return x ? <Ligne lien={x.lien.slice(2)} image="f-retraite" titre={x.sur} texte={x.titre} /> : null;
 }

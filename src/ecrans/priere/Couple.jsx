@@ -285,33 +285,14 @@ function NotreCouple({ c, modifier }) {
     </div>);
 }
 
-// ---------- Sur l'accueil : où en est la prière de cette personne, ou des deux ----------
-export function CarteCouple() {
-  const v = useSignal(pq), c = profilDe(ID, v), l = useSignal(lien), m = useSignal(mesHeures), pr = useSignal(prevu); useSignal(leJour);
-  const [, battre] = useState(0);
-  useEffect(() => { if (!c) return; const t = setInterval(() => { battre((x) => x + 1); if (l?.cle && !document.hidden) synchroniser(); }, 60000); return () => clearInterval(t); }, [!!c, l?.cle]);
+// Sur l'accueil : la prière à deux du jour, tant qu'elle n'est pas faite. La semaine de chacun se lit dans « Notre couple ».
+export function ligneCouple() {
+  const c = profilDe(ID), l = lien.valeur, p = prochain(prevu.valeur), min = p && Math.ceil((p.d - Date.now()) / 6e4);
   if (!c) return null;
-  const f = fidelite(l, m, v), relie = !!l?.relie, auj = aujourdhui(), roles = relie ? [f.moi, f.autre] : [f.moi];
-  const mien = [...m, ...(l?.jours || []).filter((x) => x.role === f.moi)].filter((x) => x.date === auj), pour = { [f.moi]: mien.find((x) => x.fin) || mien[0], [f.autre]: relie ? autreAujourdhui(l) : null };
-  const moiFini = !!pour[f.moi]?.fin, autreFini = !!pour[f.autre]?.fin, p = prochain(pr), min = p && Math.ceil((p.d - Date.now()) / 6e4);
-  const etat = (x) => (x?.fin ? `A prié à ${direHeure(x.fin)}` : x ? `En prière depuis ${direHeure(x.debut)}` : 'Pas encore aujourd\'hui');
-  const nb = (r) => f.semaine.filter((d) => f.a(r, d)).length;
-  const dans = p && (p.nuit || min > 0 || !moiFini) && (min <= 0 ? (p.nuit ? `Votre ${nomSoiree(p.nuit.fiche).toLowerCase()} a commencé.` : 'C\'est votre heure de prière.') : `${p.nuit ? nomSoiree(p.nuit.fiche) : 'Prochain rendez-vous'} ${min < 60 ? `dans ${min} min` : p.d.toDateString() === new Date().toDateString() ? `à ${direHeure(heure(p.d))}` : p.d.toLocaleDateString('fr-FR', { weekday: 'long' }) + ' à ' + direHeure(heure(p.d))}`);
-  return (
-    <section class="cp-accueil" aria-label="Notre prière à deux">
-      <div class="mq-equipe__entete"><h2 class="mq-titre">Notre prière à deux.</h2><a href="#/priere/couple/nous">Notre couple</a></div>
-      <div class="mq-carte cp-accueil__carte">
-        <div class="cp-accueil__gens">{roles.map((r) => <p><i class={'cp-point' + (pour[r]?.fin ? ' cp-point--fini' : pour[r] ? ' cp-point--ici' : '')} /><span><b>{relie ? prenomDe(r, c) : `${c.nom} et ${c.conjoint}`}</b><small>{!relie && pour[r]?.fin ? `Vous avez prié à ${direHeure(pour[r].fin)}` : etat(pour[r])}</small></span></p>)}</div>
-        <div class="cp-semaine" role="img" aria-label={roles.map((r) => `${relie ? prenomDe(r, c) : 'Prière'} : ${nb(r)} jours sur 7`).join('. ')}>
-          <span />{f.semaine.map((d) => <small>{JOURS[quand(d).getDay()]}</small>)}
-          {roles.map((r) => [<b>{relie ? prenomDe(r, c) : 'Prié'}</b>, ...f.semaine.map((d) => <i class={f.a(r, d) ? (relie && f.deux(d) ? 'cp-j cp-j--deux' : 'cp-j cp-j--un') : 'cp-j'}>{f.a(r, d) && <Icone nom="verifie" taille={14} />}</i>)])}
-        </div>
-        <p class="cp-accueil__mot"><span>{relie ? <><b>{f.semaineDeux}</b> {f.semaineDeux > 1 ? 'jours' : 'jour'} à deux cette semaine · <b>{f.moisDeux}</b> en trente jours</> : <><b>{nb(f.moi)}</b> {nb(f.moi) > 1 ? 'jours' : 'jour'} cette semaine · <b>{f.mois[f.moi]}</b> en trente jours</>}</span></p>
-        {dans && <p class="cp-accueil__mot"><Icone nom={p.nuit ? 'lune' : 'cloche'} taille={18} /> <span>{dans}</span></p>}
-        {moiFini ? <p class="cp-encourage">{relie ? (autreFini ? 'Vous avez prié tous les deux aujourd\'hui. Merci, Seigneur.' : `Tu as prié. ${prenomDe(f.autre, c)} peut encore te rejoindre aujourd'hui.`) : 'C\'est fait pour aujourd\'hui. Une nouvelle prière s\'ouvre à minuit.'}</p>
-          : <a class="mq-bouton" href={p?.nuit && min <= 60 ? '#/priere/couple/nuit' : '#/priere/couple'}><Icone nom="priere" taille={22} /> {autreFini ? 'Prier à mon tour' : pour[f.autre] ? `Rejoindre ${prenomDe(f.autre, c)}` : 'Prier maintenant'}</a>}
-      </div>
-    </section>);
+  if (p?.nuit && min <= 60) return { sur: min <= 0 ? 'C\'est commencé' : `Dans ${min} min`, titre: 'Votre ' + nomSoiree(p.nuit.fiche).toLowerCase(), icone: 'lune', lien: '#/priere/couple/nuit' };
+  if (maFinDuJour()) return null;
+  const x = l?.relie ? autreAujourdhui(l) : null, a = x && prenomDe(AUTRE[l.moi], c);
+  return { sur: 'Prier en couple', titre: x ? (x.fin ? `${a} a prié, à ton tour` : `${a} est dans la prière`) : 'La prière d\'aujourd\'hui vous attend', icone: 'coeur', lien: '#/priere/couple' };
 }
 
 // Chaque phase s'ouvre par son propre écran, puis ses sujets viennent un par un.

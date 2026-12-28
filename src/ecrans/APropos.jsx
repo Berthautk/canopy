@@ -31,6 +31,11 @@ export function APropos() {
           dans une application légère qui fonctionne même sans internet.</p>
       </section>
 
+      <h2 class="titre-section">Notre vision</h2>
+      <section class="carte apropos__texte">
+        <p>Conduire chaque personne à Jésus-Christ, l'affermir dans la foi, et en faire un disciple qui prie, qui grandit dans la sainteté et qui annonce l'Évangile autour de lui.</p>
+      </section>
+
       <section class="carte apropos__mission">
         <span class="apropos__mission-icone"><Icone nom="cible" taille={30} /></span>
         <div>

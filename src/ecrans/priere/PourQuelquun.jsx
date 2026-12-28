@@ -10,6 +10,7 @@ import { OUVERTURES, QUESTIONS, SITUATIONS, lienPQ } from '../../donnees/ouvertu
 import { noterPriere } from '../../donnees/priere.js';
 import { compter } from '../../donnees/mesure.js';
 import { useSignal } from '../../outils/signal.js';
+import { oublierOrdre } from '../../outils/routeur.js';
 import { lien, changerProfil } from '../../donnees/couple.js';
 import { EntrerCode, EcranCouple, useProgramme } from './Couple.jsx';
 
@@ -44,16 +45,18 @@ const etatCourt = (e, c) => {
 };
 const Carte = ({ id }) => { const e = etapeDe(id), o = OUVERTURES[id]; return <a class="pq-choix pq-carte-image" href={lienPQ(id)}><img src={`/assets/${o.image}.webp`} alt="" loading="lazy" /><b>{o.nom}</b><small>{e.duree} jours</small></a>; };
 function Liste({ v }) {
-  const enCours = commences(v).map(etapeDe).filter(Boolean);
+  const enCours = commences(v).map(etapeDe).filter((e) => e && !estCouple(e));   // le couple a sa propre rubrique
   return (
     <div class="page">
-      <Hero o={{ image: 'priere/priere-en-famille' }} titre="Prier pour un proche." phrase="Un jour à la fois, avec un texte et des mots pour prier." />
+      <Hero o={{ image: 'priere/priere-en-famille' }} titre="Pour qui veux-tu prier ?" phrase="Un jour à la fois, avec un texte et des mots pour prier." />
       {enCours.length > 0 && <><h2 class="titre-section">En cours</h2>
         <div class="liste">{enCours.map((e) => <a class="mq-ligne pj-programme" href={lienPQ(e.id)}><img class="pq-vignette" src={`/assets/${OUVERTURES[e.id].image}.webp`} alt="" /><span><b>{estCouple(e) ? 'Prier en couple' : qui(e, profilDe(e.id, v))}</b><small>{OUVERTURES[e.id].nom} · {etatCourt(e, v)}</small></span><Icone nom="chevron" taille={20} /></a>)}</div></>}
-      <h2 class="titre-section">Que traverse cette personne ?</h2>
+      <h2 class="titre-section">Un proche</h2>
       <nav class="pq-cartes" aria-label="Les situations">{SITUATIONS.map((id) => <Carte id={id} />)}</nav>
-      <h2 class="titre-section">Prier chaque jour, sans s'arrêter</h2>
-      <div class="liste">{['couple-31', 'veille'].map((id) => <a class="mq-ligne" href={lienPQ(id)}><img class="pq-vignette" src={`/assets/${OUVERTURES[id].image}.webp`} alt="" loading="lazy" /><span><b>{OUVERTURES[id].nom}</b><small>{id === 'veille' ? 'Pour une personne : un jour, une prière' : 'Mari et femme : un jour, une prière'}</small></span><Icone nom="chevron" taille={20} /></a>)}</div>
+      <div class="liste" style="margin-top:14px">
+        <a class="mq-ligne" href={lienPQ('veille')}><img class="pq-vignette" src={`/assets/${OUVERTURES.veille.image}.webp`} alt="" loading="lazy" /><span><b>{OUVERTURES.veille.nom}</b><small>Un jour, une prière, sans s'arrêter</small></span><Icone nom="chevron" taille={20} /></a>
+        <a class="mq-ligne" href="#/priere/section/evangelisation"><img class="pq-vignette" src="/assets/photos/prier-pour-un-ami.webp" alt="" loading="lazy" /><span><b>Prier pour les perdus</b><small>Pour que beaucoup viennent à Jésus</small></span><Icone nom="chevron" taille={20} /></a>
+      </div>
       <p class="source-mention">{I.source}</p>
     </div>
   );
@@ -119,7 +122,7 @@ function Echeance({ c, faits, duree }) {
   return <p class="pq-echeance"><Icone nom="calendrier" taille={18} /> {r < 0 ? 'L\'examen est passé. Remerciez Dieu, et continuez à lui confier le résultat.' : r === 0 ? 'C\'est aujourd\'hui. Que la paix de Dieu garde ton cœur.' : `${r === 1 ? 'C\'est demain' : `Dans ${r} jours`}.${r > 7 && !faits.length ? ` Le mieux est de commencer 7 jours avant.` : r < duree - faits.length ? ' Les jours s\'ouvrent plus vite, pour tout prier à temps.' : ''}`}</p>;
 }
 
-export function PourQuelquun({ id, jour, fiche, code, prenom }) {
+export function PourQuelquun({ id, jour, fiche, code, prenom, prier }) {
   const v = useSignal(pq), [modif, setModif] = useState(false);
   useEffect(() => { setModif(false); }, [id]);
   const e = etapeDe(id === 'jour' ? v?.etape : id);
@@ -128,7 +131,7 @@ export function PourQuelquun({ id, jour, fiche, code, prenom }) {
   if (estCouple(e) && c && code && !lien.valeur?.cle) return <div class="page"><Hero o={OUVERTURES[e.id]} /><EntrerCode code={code} prenom={prenom} retour={() => { location.hash = lienPQ(e.id); }} /></div>;
   if (!c || modif) return <Ouverture key={e.id + modif} e={e} c={c} code={code} prenom={prenom} fini={() => setModif(false)} />;
   if (estCouple(e)) return <EcranCouple page={jour} fiche={fiche} modifier={() => { setModif(true); scrollTo(0, 0); }} />;
-  if (jour) return <JourPQ n={+jour} c={c} e={e} v={v} />;
+  if (jour) return <JourPQ key={e.id + jour} n={+jour} c={c} e={e} v={v} direct={prier} />;
   return <Tableau e={e} c={c} v={v} modifier={() => { setModif(true); scrollTo(0, 0); }} />;
 }
 
@@ -151,7 +154,7 @@ function Tableau({ e, c, v, modifier }) {
         {termine ? <p class="pq-attente" style="margin-top:10px"><Icone nom="verifie" taille={18} /> Les {e.duree} jours sont terminés. Chaque jour reste ouvert ci-dessous.</p>
           : et === 'demain'
           ? <p class="pq-attente" style="margin-top:10px"><Icone nom="cadenas" taille={18} /> Tu as prié aujourd'hui. Le jour {n} s'ouvrira demain, après minuit.</p>
-          : <a class="bouton bouton--or" style="width:100%;margin-top:10px" href={lienPQ(e.id, n)}><Icone nom="lecture" taille={20} /> Prier le jour {n}</a>}
+          : <a class="bouton bouton--or" style="width:100%;margin-top:10px" href={lienPQ(e.id, n) + '?prier=1'}><Icone nom="lecture" taille={20} /> Prier le jour {n}</a>}
       </section>
       <Alerte texte={o.alerte} />
       <h2 class="titre-section">Tous les jours</h2>
@@ -175,8 +178,10 @@ function Tableau({ e, c, v, modifier }) {
 }
 
 // Une journée : tout le déroulé, avec « Écouter et prier » en haut.
-function JourPQ({ n, c, e, v }) {
+function JourPQ({ n, c, e, v, direct }) {
   const o = OUVERTURES[e.id], d = useProgramme(e.textes || e.id), [prier, setPrier] = useState(false);
+  // « Prier le jour 5 », touché dans le programme : la prière s'ouvre tout de suite, sans repasser par une page.
+  useEffect(() => { if (direct) { oublierOrdre('prier'); setPrier(true); } }, []);
   const a = (t, cit) => adapter(t, c, cit);
   if (!d) return <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement…</p></div>;
   if (d.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Ce programme n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir.</p></div>;
@@ -267,7 +272,7 @@ function JourPQ({ n, c, e, v }) {
       </Couverture>
       <details class="couv-plus pq-texte"><summary>Lire le texte et le déroulement du jour</summary>{contenu}</details>
       <a class="bouton bouton--contour" href={lienPQ(e.id)} style="width:100%">Tout le programme</a>
-      {prier && <PrierPlein id={`pq-${e.id}-${n}`} titre={`Jour ${n} · ${a(j.titre)}`} image={`/assets/${OUVERTURES[e.id]?.image || 'priere/priere-pour-un-malade'}.webp`} appel={guide.introduction.replace(/ (?=Texte du jour, |Ce que je contemple)/g, '\n')}
+      {prier && <PrierPlein id={`pq-${e.id}-${n}`} titre={`Jour ${n} · ${a(j.titre)}`} versAccueil appel={guide.introduction.replace(/ (?=Texte du jour, |Ce que je contemple)/g, '\n')}
         sujets={guide.etapes.flatMap((x) => x.sujets.map((s) => ({ ...s, phase: x.titre })))} fermer={() => setPrier(false)} retour="Revenir au jour" surFin={() => { if (!fait) noter(); }} />}
     </div>
   );

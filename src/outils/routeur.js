@@ -114,6 +114,18 @@ export const retourVers = (chemin) => {
   const h = '#/' + chemin;
   if (pile.length > 1 && pile[pile.length - 2] === h) { restaurerAuProchain = true; enArriere(); } else location.hash = h;
 };
+// Quitter une prière par la croix : la page d'avant, sans rien perdre. Ouverte directement par un lien : la page « defaut ».
+export const quitterVers = (defaut) => { if (pile.length > 1) { restaurerAuProchain = true; enArriere(); } else location.hash = '#/' + defaut; };
+// Revenir à une page déjà ouverte plus tôt, en sautant celles d'entre deux (fin d'une prière : l'accueil).
+// Si le téléphone n'a plus cette page dans son historique, on y va simplement.
+export const revenirA = (chemin) => {
+  const h = '#/' + chemin, k = pile.lastIndexOf(h), pas = pile.length - 1 - k;
+  if (route.valeur.hash === h) return;
+  if (k < 0) { location.hash = h; return; }
+  pile.length = k + 2;
+  history.go(-(pas + (history.state?.plein ? 1 : 0)));
+  setTimeout(() => { if (route.valeur.hash !== h) location.hash = h; }, 400);
+};
 export const retour = (defaut = 'accueil') => {
   if (estBible(route.valeur.segments) && revenir()) return;
   restaurerAuProchain = true;

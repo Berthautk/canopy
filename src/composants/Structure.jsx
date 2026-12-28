@@ -3,7 +3,7 @@ import { Icone } from './Icone.jsx';
 import { retour, revenir, provenance, route } from '../outils/routeur.js';
 import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
-import { aDuNouveau, nombreNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
+import { aDuNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
 import { publications, chargerPublications } from '../donnees/publications.js';
 import { barreLecture } from './barreLecture.js';
 import { RUBRIQUES, ouvrirRoute } from './Navigation.jsx';
@@ -47,10 +47,10 @@ function LecteurBible({ lecture }) {
 export function Cloche({ taille = 21 }) {
   useSignal(dernierVu); useSignal(pubsVues); useSignal(publications);
   useEffect(() => { chargerPublications(); }, []);
-  const n = nombreNouveau();
+  const neuf = aDuNouveau();
   return (
-    <a class="entete__rond entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" taille={taille} />
-      {aDuNouveau() && <i class="entete__pastille" aria-hidden="true">{Math.min(n, 9) || ''}{n > 9 ? '+' : ''}</i>}</a>);
+    <a class="entete__rond entete__cloche" href="#/nouveautes" aria-label={neuf ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" taille={taille} />
+      {neuf && <i class="entete__pastille" aria-hidden="true" />}</a>);
 }
 
 // La lecture de la Bible : retour, le passage (on le touche pour en choisir un autre), et « Aa » pour tout ce qui règle la lecture.
@@ -93,7 +93,7 @@ export function EcouterChapitre() {
     </button>);
 }
 
-// En-tête des pages : « onglet » donne un grand titre et la cloche ; « titre » donne le bouton retour et le nom de la page (écrans de détail).
+// En-tête des pages : « onglet » donne un grand titre (la cloche est seulement sur l'accueil) ; « titre » donne le bouton retour et le nom de la page (écrans de détail).
 // L'accueil et les pages dont le titre est posé sur une photo n'ont pas d'en-tête.
 export function Entete({ titre, onglet }) {
   const lecture = useSignal(barreLecture), genre = onglet ? 'onglet' : titre ? (lecture ? 'bible' : 'detail') : '';
@@ -109,7 +109,7 @@ export function Entete({ titre, onglet }) {
   if (!genre) return null;
   return (
     <header class={'entete entete--' + genre} ref={ref}>
-      {genre === 'onglet' && <div class="entete__onglet"><h1>{onglet}</h1><Cloche /></div>}
+      {genre === 'onglet' && <div class="entete__onglet"><h1>{onglet}</h1></div>}
       {genre === 'bible' && <EnteteBible lecture={lecture} />}
       {genre === 'detail' && (
         <div class="entete__detail">

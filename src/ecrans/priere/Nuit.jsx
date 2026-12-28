@@ -4,9 +4,7 @@ import { Banniere } from '../../composants/Banniere.jsx';
 import { LecteurConcentre } from '../../composants/Lecteur.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
-import { Accordeon } from '../../composants/Accordeon.jsx';
 import { notifier } from '../../composants/Notification.jsx';
-import { SujetsUnParUn } from './SujetsUnParUn.jsx';
 import { NUIT_PRIERE as N, CYCLE_VEILLES, ADORATION } from '../../donnees/contenu.js';
 import { construireNuit, LONGUEURS, prochaineNuit } from '../../donnees/nuit.js';
 import { notesVeilles, dernieresNotes } from '../../donnees/notesVeilles.js';
@@ -17,7 +15,6 @@ import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 const CLE = 'yeshaya:nuit-en-cours';
 const lire = () => { try { return JSON.parse(localStorage.getItem(CLE)); } catch { return null; } };
 const ecrire = (v) => { try { v ? localStorage.setItem(CLE, JSON.stringify(v)) : localStorage.removeItem(CLE); } catch {} };
-const lireVu = () => { try { return localStorage.getItem('yeshaya:nuit-intro-vue') === '1'; } catch { return false; } };
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const duree = (m) => (m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''}` : `${m} min`);
@@ -26,8 +23,8 @@ const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 export function Nuit() {
   const [enCours, setEnCours] = useState(() => { const e = lire(); return e && Date.now() - e.depuis < 20 * 3600e3 ? e : null; });
   const [vue, setVue] = useState(() => (enCours ? 'nuit' : 'plan'));
-  // L'introduction s'ouvre en cartes, une à la fois, par-dessus la page (la première fois, puis sur demande).
-  const [intro, setIntro] = useState(() => !enCours && !lireVu());
+  // L'introduction s'ouvre en cartes, une à la fois, quand on touche « Comment ça marche ? ».
+  const [intro, setIntro] = useState(false);
   const finIntro = () => { try { localStorage.setItem('yeshaya:nuit-intro-vue', '1'); } catch {} setIntro(false); };
   const sauve = (v) => { setEnCours(v); ecrire(v); };
   if (vue === 'nuit' && enCours) return <NuitEnCours etat={enCours} sauve={sauve} fin={() => { sauve(null); setVue('plan'); }} />;
@@ -40,45 +37,42 @@ export function Nuit() {
 }
 
 // ---------- 2. Préparer la nuit ----------
+const maintenant = () => { const d = new Date(); return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; };
+const NUITS = [['courte', '3 h', 'Pour commencer'], ['moyenne', '5 h', 'Une bonne partie de la nuit'], ['complete', '6 h 30', 'Toute la nuit']];
+// On touche une durée, et la nuit commence. L'heure, le déroulement et les explications attendent dans de petits liens.
 function Plan({ revoir, commencer }) {
   const [longueur, setLongueur] = useState('complete');
-  const [debut, setDebut] = useState('22:00');
+  const [debut, setDebut] = useState(maintenant), [choisie, setChoisie] = useState(false);
   const notes = useSignal(notesVeilles);
   const recentes = dernieresNotes(notes, 20).filter((x) => Date.now() - new Date(x.date + 'T12:00:00') < 8 * 864e5).map((x) => x.texte);
   const nuit = construireNuit({ cycle: CYCLE_VEILLES, adoration: ADORATION, contenu: N, longueur, debut, notes: recentes });
-  const v = prochaineNuit(new Date());
+  const v = prochaineNuit(new Date()), theme = nuit.phases.find((p) => p.id === 'theme');
   return (
     <div class="page nuit">
-      <Banniere image="/assets/photos/banniere-priere.webp" titre="Nuit de prière" sous="Veiller avec Dieu pendant que le monde dort." retour="priere" />
-      <section class="carte bloc nuit__semaine">
-        <span class="pastille pastille--or pastille--mini">Cette semaine</span>
-        <h2>{nuit.phases.find((p) => p.id === 'theme').titre}</h2>
-        <p>{nuit.phases.find((p) => p.id === 'theme').consigne.replace(/^C'est le thème de cette semaine : [^.]*\. /, '')}</p>
-        <p class="ligne__desc">Nuit conseillée : <b>{JOURS[v.getDay()]} {v.getDate()} {MOIS[v.getMonth()]}</b>, la nuit du vendredi au samedi.</p>
-      </section>
-
-      <h2 class="titre-section">Choisis ta nuit</h2>
-      <div class="nuit__choix" role="radiogroup" aria-label="Durée de la nuit">
-        {LONGUEURS.map((l) => (
-          <button role="radio" aria-checked={longueur === l.id} class={'chip' + (longueur === l.id ? ' chip--actif' : '')} onClick={() => setLongueur(l.id)}>
-            <b>{l.titre}</b><small>{l.detail}</small></button>))}
-      </div>
-      <label class="etiquette-champ" for="nuit-debut">Heure de début</label>
-      <input id="nuit-debut" class="champ" type="time" value={debut} onInput={(e) => setDebut(e.currentTarget.value || '22:00')} />
-      <p class="ligne__desc">De {nuit.phases[0].debut} à {nuit.fin} · {duree(nuit.total)}. Si tu débutes, prends la nuit courte.</p>
-
-      <h2 class="titre-section">Le déroulement</h2>
-      <ol class="nuit__etapes">
-        {nuit.phases.map((p, i) => (
-          <li><span class="nuit__heure">{p.debut}</span><span class="nuit__nom"><b>{p.titre}</b><small>au moins {duree(p.minutes)}</small></span></li>))}
-      </ol>
-      <button class="bouton bouton--or" style="width:100%;margin-top:14px" onClick={() => commencer({ depuis: Date.now(), longueur, debut, n: 0, tPhase: Date.now(), reglages: {} })}>
-        <Icone nom="lune" taille={20} /> Commencer la nuit</button>
-      <p class="ligne__desc" style="margin-top:8px">Chaque durée est un minimum conseillé. Tu restes libre de rester plus longtemps ou de passer avant.</p>
-      <div class="liste" style="margin-top:12px">
-        <a class="carte ligne" href={'#/grandir/enseignement/' + N.enseignement}><span class="ligne__corps"><span class="ligne__titre" style="display:block">Lire l'enseignement</span><span class="ligne__desc">La nuit de prière : le modèle biblique et les dangers à éviter.</span></span><Icone nom="chevron" taille={20} /></a>
-        <button class="carte ligne" onClick={revoir} style="width:100%;text-align:left"><span class="ligne__corps"><span class="ligne__titre" style="display:block">Revoir l'introduction</span><span class="ligne__desc">Pourquoi prier la nuit, comment se préparer.</span></span><Icone nom="chevron" taille={20} /></button>
-      </div>
+      <Banniere image="/assets/photos/banniere-priere.webp" titre="Nuit de prière" sous="Veiller avec Dieu pendant que le monde dort." retour="priere/autres" />
+      <h2 class="titre-section">Combien de temps ?</h2>
+      {NUITS.map(([id, t, d]) => (
+        <button type="button" class="mq-ligne mq-ligne--carre nuit__go" onClick={() => commencer({ depuis: Date.now(), longueur: id, debut: choisie ? debut : maintenant(), n: 0, tPhase: Date.now(), reglages: {} })}>
+          <i class="carre carre--prune"><Icone nom="lune" taille={22} /></i><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={22} /></button>))}
+      <p class="ligne__desc" style="margin:12px 4px">Cette semaine : {theme.titre}. Nuit conseillée : <b>{JOURS[v.getDay()]} {v.getDate()} {MOIS[v.getMonth()]}</b>.</p>
+      <details class="couv-plus"><summary>Voir le déroulement</summary>
+        <p>{theme.consigne.replace(/^C'est le thème de cette semaine : [^.]*\. /, '')}</p>
+        <div class="nuit__choix" role="radiogroup" aria-label="Durée de la nuit">
+          {LONGUEURS.map((l) => (
+            <button role="radio" aria-checked={longueur === l.id} class={'chip' + (longueur === l.id ? ' chip--actif' : '')} onClick={() => setLongueur(l.id)}>
+              <b>{l.titre}</b><small>{l.detail}</small></button>))}
+        </div>
+        <label class="etiquette-champ" for="nuit-debut">Heure de début</label>
+        <input id="nuit-debut" class="champ" type="time" value={debut} onInput={(e) => { setDebut(e.currentTarget.value || '22:00'); setChoisie(true); }} />
+        <p class="ligne__desc">De {nuit.phases[0].debut} à {nuit.fin} · {duree(nuit.total)}.</p>
+        <ol class="nuit__etapes">
+          {nuit.phases.map((p) => (
+            <li><span class="nuit__heure">{p.debut}</span><span class="nuit__nom"><b>{p.titre}</b><small>au moins {duree(p.minutes)}</small></span></li>))}
+        </ol>
+        <p class="ligne__desc" style="margin-top:8px">Chaque durée est un minimum conseillé. Tu restes libre de rester plus longtemps ou de passer avant.</p>
+      </details>
+      <button type="button" class="lien-doux" onClick={revoir}>Comment ça marche ?</button>
+      <a class="lien-doux" href={'#/grandir/enseignement/' + N.enseignement}>Lire l'enseignement sur la nuit de prière</a>
     </div>
   );
 }

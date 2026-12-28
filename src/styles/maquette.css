@@ -1978,3 +1978,73 @@ h1, h2, h3, b, strong { letter-spacing: -.01em; }
 .pgm--jour .ac2-geste small { font-weight: 600; }
 .pgm--jour .ac2-coche i { border-color: var(--blanc); background: none; border-radius: 50%; }
 .pgm--jour .ac2-geste--fait .ac2-coche i { border-color: var(--etape-faite); background: var(--etape-faite); color: var(--sur-etape); } .pgm--jour .ac2-geste--fait .ac2-coche svg { color: var(--sur-etape); }
+
+/* ---------- Parcours simplifiés, lot 1 (28 décembre 2026) : un écran, une seule action ---------- */
+.carre--vert { background: var(--carre-vert); } .carre--bleu { background: var(--carre-bleu); } .carre--corail { background: var(--carre-corail); }
+/* La cloche : un simple point doré */
+.entete__pastille { top: 0; right: 0; min-width: 0; width: 12px; height: 12px; padding: 0; border-radius: 50%; background: var(--orange); }
+/* Accueil : une seule ligne sous la journée */
+button.mq-ligne { width: 100%; text-align: left; font: inherit; }
+.une-ligne small { font-weight: 600; } .une-ligne b { display: block; font-size: 1.03rem; }
+.carte-simple { display: grid; gap: 8px; } .carte-simple > img { width: 100%; height: clamp(110px, 34vw, 160px); object-fit: cover; object-position: center 30%; border-radius: 16px; }
+.carte-simple h2, .carte-simple p { margin: 0; } .carte-simple__titre { font: 600 1.31rem/1.25 var(--police-serif); color: var(--titre); }
+.carte-simple .mq-bouton { width: 100%; margin: 6px 0 0; text-decoration: none; }
+/* Un petit lien, avec toute la place qu'il faut au doigt */
+.lien-doux { display: grid; place-items: center; width: 100%; min-height: 48px; padding: 0 12px; border: 0; background: none; font: 700 .92rem/1.3 var(--police-titre); color: var(--accent-texte); text-decoration: underline; text-underline-offset: 3px; }
+/* Écrans pleins, sur prune : la question de la première ouverture et le thème du jour */
+.ecran-prune { position: fixed; inset: 0; z-index: 5; box-sizing: border-box; max-width: 560px; margin: 0 auto; overflow-y: auto; display: flex; flex-direction: column; background: var(--degrade-priere); color: var(--blanc); }
+.ecran-prune :is(h1, h2, p) { color: var(--blanc); }
+.ecran-prune .mq-bouton { width: 100%; margin: 0; text-decoration: none; }
+.premiere { z-index: 100; justify-content: center; gap: 12px; padding: calc(env(safe-area-inset-top, 0px) + 20px) 18px calc(env(safe-area-inset-bottom, 0px) + 14px); }
+.premiere__logo { display: block; margin: auto auto 0; }
+.premiere h1 { margin: 6px 0 10px; text-align: center; font: 800 1.75rem/1.18 var(--police-titre); letter-spacing: -.025em; text-wrap: balance; }
+.premiere__choix { display: flex; align-items: center; gap: 13px; min-height: 78px; padding: 12px 14px; border: 0; border-radius: 20px; background: var(--blanc); color: var(--encre); text-align: left; }
+.premiere__choix b { flex: 1; font: 800 1.125rem/1.25 var(--police-titre); } .premiere__choix > svg { flex: none; color: var(--prune); }
+:root .premiere__choix .vig svg { color: #6D12D1; }
+.premiere__choix .vig { flex: none; width: 48px; height: 48px; background: #F1E7FF; color: #6D12D1; }
+.premiere__accord { margin: auto 0 0; padding-top: 14px; text-align: center; font: 500 .86rem/1.5 var(--police-titre); }
+.premiere__accord .lien-texte { min-height: 40px; color: var(--or-sur-prune); font-weight: 700; }
+.premiere .feuille-politique :is(h1, h2, h3) { color: var(--titre); } .premiere .feuille-politique p { color: var(--texte); }
+/* Prière : le thème du jour */
+.prt { padding: calc(env(safe-area-inset-top, 0px) + 14px) 18px calc(var(--barre-h) + 10px); }
+.prt h1 { margin: 0 0 10px; font: 800 1.94rem/1.2 var(--police-titre); letter-spacing: -.026em; }
+.prt__photo { display: block; max-width: none; flex: 1 1 200px; min-height: 120px; max-height: 330px; width: calc(100% + 36px); margin: 0 -18px; object-fit: cover; object-position: center bottom; -webkit-mask: linear-gradient(180deg, transparent, #000 9%, #000 88%, transparent); mask: linear-gradient(180deg, transparent, #000 9%, #000 88%, transparent); }
+.prt__bas { flex: none; margin: auto 0 0; padding-top: 14px; }
+.prt .prt__quand { margin: 0; font: 700 .92rem/1.4 var(--police-titre); color: var(--or-sur-prune); }
+.prt h2 { margin: 4px 0 18px; font: 600 1.75rem/1.2 var(--police-serif); letter-spacing: -.01em; text-wrap: balance; }
+.prt__fait { display: flex; align-items: center; gap: 7px; margin: -8px 0 14px; font: 700 .92rem/1.3 var(--police-titre); }
+.prt__lien { display: flex; align-items: center; justify-content: center; gap: 3px; min-height: 52px; color: var(--blanc); font: 700 .97rem/1.3 var(--police-titre); text-decoration: none; }
+/* Le temps */
+.temps__cale { flex: none; width: 42px; }
+.temps__corps { flex: 1; min-height: 0; overflow-y: auto; box-sizing: border-box; padding: 18px 18px calc(env(safe-area-inset-bottom, 0px) + 24px); display: flex; flex-direction: column; gap: 14px; }
+.temps__corps h1 { margin: 0 0 12px; font: 800 2rem/1.14 var(--police-titre); letter-spacing: -.028em; color: var(--blanc); text-wrap: balance; }
+.temps__corps > p { margin: 0; color: var(--blanc); font: 500 1.06rem/1.5 var(--police-titre); }
+.temps__choix { flex: none; display: flex; align-items: center; gap: 12px; min-height: 104px; padding: 14px 16px 14px 20px; border: 0; border-radius: 22px; background: var(--blanc); color: var(--encre); text-align: left; }
+.temps__choix > span { flex: 1; min-width: 0; } .temps__choix b { display: block; font: 800 1.75rem/1.15 var(--police-titre); letter-spacing: -.02em; }
+.temps__choix small { display: block; margin-top: 4px; font: 600 1rem/1.35 var(--police-titre); color: #65557A; }
+.temps__choix > i { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--degrade-orange); color: var(--sur-orange); }
+.temps__choix--or { background: var(--degrade-orange); } .temps__choix--or b, .temps__choix--or small { color: var(--sur-orange); } .temps__choix--or > i { background: var(--blanc); }
+.temps__choix:nth-of-type(n+3):last-of-type { margin-bottom: 0; }
+.temps__corps:has(.temps__choix:nth-of-type(3)) { gap: 11px; } .temps__corps:has(.temps__choix:nth-of-type(3)) .temps__choix { min-height: 88px; }
+.temps__corps:has(.temps__choix:nth-of-type(3)) .temps__choix b { font-size: 1.44rem; }
+/* La fin : la flamme bouge */
+.fin-amen { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+.fin-amen h1 { margin: 18px 0 8px; font: 800 2.6rem/1.1 var(--police-titre); letter-spacing: -.03em; color: var(--blanc); }
+.fin-amen p { margin: 0; max-width: 300px; font: 500 1.16rem/1.45 var(--police-titre); color: var(--blanc); text-wrap: balance; }
+.fin-amen__lien { flex: none; align-self: center; min-height: 48px; padding: 0 16px; border: 0; background: none; color: var(--blanc); font: 700 .95rem/1.3 var(--police-titre); text-decoration: underline; text-underline-offset: 3px; }
+.fin-amen__flamme svg { overflow: visible; }
+.fin-amen__flamme [data-feu] { transform-box: fill-box; transform-origin: 50% 100%; animation: feu-doux 2.6s ease-in-out infinite; }
+@keyframes feu-doux { 0%, 100% { transform: none; } 25% { transform: scale(.97, 1.05) skewX(-1.6deg); } 50% { transform: scale(1.02, .975); } 75% { transform: scale(.98, 1.04) skewX(1.6deg); } }
+@media (prefers-reduced-motion: reduce) { .fin-amen__flamme [data-feu] { animation: none; } }
+/* Autres prières */
+.autres { display: grid; gap: 10px; padding-top: 8px; } .autres > * { margin: 0; }
+.autres .mq-ligne { min-height: 76px; } .autres .mq-ligne b { font-size: 1.06rem; }
+.comprendre > .pj-bloc:first-of-type { margin-top: 4px; }
+.nuit__go { margin: 0 0 10px; min-height: 76px; } .nuit__go b { font-size: 1.19rem; }
+/* Mon espace : changer sa réponse */
+.me-ou { display: grid; gap: 8px; padding: 2px 0 6px; }
+.me-ou button { display: flex; align-items: center; justify-content: space-between; min-height: 50px; padding: 0 16px; border: 1.5px solid var(--contour); border-radius: 14px; background: var(--surface); color: var(--titre); font: 700 .95rem/1.3 var(--police-titre); text-align: left; }
+.me-ou button[aria-checked='true'] { border-color: var(--accent-texte); color: var(--accent-texte); }
+.premiere, .prt { align-items: stretch; }
+/* Un verset très long s'écrit plus petit : le bouton reste proche du pouce */
+.mq-journee__verset--tres-long span { font-size: 1rem; line-height: 1.36; }

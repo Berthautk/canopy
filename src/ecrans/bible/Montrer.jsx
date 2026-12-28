@@ -6,7 +6,7 @@ import { annotations, basculerFavori } from '../../donnees/annotations.js';
 import { useSignal } from '../../outils/signal.js';
 import { partager, copier, partagerImageVerset } from '../../outils/partage.js';
 import { retour, aller } from '../../outils/routeur.js';
-import { placeDuPas, cocherPas, VERBES } from '../../donnees/journee.js';
+import { placeDuPas, cocherPas, cocherEnPartant, VERBES } from '../../donnees/journee.js';
 import { ficheDuJour } from '../../donnees/priereDuJour.js';
 
 // Écran 23 : mode « Montrer », verset en plein écran pour le faire lire à quelqu'un.
@@ -38,7 +38,7 @@ export function Montrer({ code, c, v, journee }) {
         <span class="montrer__source">Louis Segond 1910</span>
       </div>
       {suite && (
-        <a class="mq-bouton montrer__suite" href={suite[1]} onClick={(e) => { e.preventDefault(); cocherPas('verset'); cocherPas(suite[0]); aller(suite[1].replace(/^#\//, '')); }}>
+        <a class="mq-bouton montrer__suite" href={suite[1]} onClick={(e) => { e.preventDefault(); cocherPas('verset'); cocherEnPartant(suite[0]); aller(suite[1].replace(/^#\//, '')); }}>
           Continuer : {VERBES[suite[0]]} <Icone nom="chevron" taille={22} /></a>)}
       {etat.texte && !journee && (
         <div class="montrer__actions">

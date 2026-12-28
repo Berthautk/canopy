@@ -5,6 +5,8 @@ import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 import { RendezVous } from './Accueil.jsx';
+import { ouEnEsTu, repondre, REPONSES } from '../donnees/ouEnEsTu.js';
+import { notifier } from '../composants/Notification.jsx';
 import { niveauEnCours } from './grandir/Grandir.jsx';
 import { nomPas, pasDe } from './accompagner/Accompagner.jsx';
 import { lienDisciple } from '../donnees/suivi.js';
@@ -55,6 +57,16 @@ function Rappel({ utile }) {
     </section>);
 }
 
+// « Où en es-tu avec Jésus ? » : la réponse donnée à la première ouverture se change ici. L'accueil suit la nouvelle réponse.
+function OuJEnSuis() {
+  const e = useSignal(ouEnEsTu), [ouvert, setOuvert] = useState(false);
+  const choisir = (id) => { try { localStorage.removeItem('yeshaya:accueil-complet'); } catch { /* stockage indisponible */ } repondre(id); setOuvert(false); notifier('Ton accueil est à jour.'); };
+  return <>
+    <button type="button" class="mq-ligne" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)}><Vignette image={P('marche')} /><span><b>Où j'en suis avec Jésus</b><small>{REPONSES[e] || 'Répondre'}</small></span><Icone nom="chevron" taille={20} /></button>
+    {ouvert && <div class="me-ou" role="radiogroup" aria-label="Où en es-tu avec Jésus ?">{Object.entries(REPONSES).map(([id, t]) => <button type="button" role="radio" aria-checked={e === id} onClick={() => choisir(id)}>{t}{e === id && <Icone nom="verifie" taille={20} />}</button>)}</div>}
+  </>;
+}
+
 export function Plus() {
   const p = useSignal(profil), lien = useSignal(lienDisciple), { lus = [], dernier } = useSignal(lectures), pa = useSignal(parcours);
   const jours = maSemaine({ aiPrie: useSignal(aiPrie), temps: useSignal(temps), activites: useSignal(activites) });
@@ -76,6 +88,7 @@ export function Plus() {
         <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `Ma Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
         <Ligne lien="grandir/enseignements" image={P('enseignements')} titre="Leçons" texte={niveau ? `${niveau.nom} · ${niveau.faits} leçon${s(niveau.faits)} lue${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
         {lien && <Ligne lien="accompagner/disciple" image={P('debut')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
+        {!lien && <OuJEnSuis />}
         <Ligne lien="jouer/badges" image={P('jeux')} titre="Jeux" texte={`${badges} badge${s(badges)} sur ${BADGES.length}`} part={badges / BADGES.length} />
       </section>
       <section class="pj-bloc">

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { lireReference, ecrireReference, PAR_CODE } from '../../bible/references.js';
-import { SeancePaul, ChoixDuree } from './PriereDuJour.jsx';
+import { SeancePaul } from './PriereDuJour.jsx';
 import { PassageCite } from './Priere.jsx';
 import { Couverture } from '../../composants/Lecteur.jsx';
 import { aller } from '../../outils/routeur.js';
@@ -35,7 +35,6 @@ export function JourPriere({ n, guide, courte }) {
   const t = theme(num);
   const [j, setJ] = useState(null);
   const [priere, setPriere] = useState(null);
-  const [mode, setMode] = useState('courte');
   useEffect(() => { setJ(null); setPriere(null); let actif = true; chargerJour(num).then((x) => actif && setJ(x)).catch(() => {}); return () => { actif = false; }; }, [num]);
   useEffect(() => { if (guide && j) setPriere({ mode: courte ? 'courte' : 'complete', avecVoix: true }); }, [j]);
   if (!t) return <div class="page"><p class="ligne__desc">Cette fiche n'existe pas.</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>;
@@ -49,12 +48,8 @@ export function JourPriere({ n, guide, courte }) {
   return (
     <div class="page theme-page">
       <Couverture image={IMAGE} haut={'Prier comme Paul · ' + dateLongue(j.jour)} titre={j.titre} sous={j.passage}
-        principal={{ t: 'Prier maintenant', faire: () => setPriere({ mode }) }}
-        second={avecLecon ? { t: auj ? "Lire d'abord la méditation" : "Lire d'abord la leçon", icone: 'bible', faire: () => aller(auj ? 'bible/meditation' : 'priere/lecon/' + num) } : null}
-        petit={{ t: 'Choisir le temps par point et la voix', faire: () => setPriere({ mode, cartes: true }) }}>
-        <p class="couv__ou">Combien de temps as-tu ?</p>
-        <ChoixDuree j={j} mode={mode} choisir={setMode} />
-      </Couverture>
+        principal={{ t: 'Prier maintenant', faire: () => aller('priere/temps' + (auj ? '' : '/' + num)) }}
+        second={avecLecon ? { t: auj ? "Lire d'abord la méditation" : "Lire d'abord la leçon", icone: 'bible', faire: () => aller(auj ? 'bible/meditation' : 'priere/lecon/' + num) } : null} />
       <details class="couv-plus" open={!avecLecon}><summary>Le passage et la déclaration du jour</summary>
         {!avecLecon && <p>{j.introduction}</p>}
         {(avecLecon ? passageMedite(j) : lisibles).map((r) => <PassageCite reference={r} />)}

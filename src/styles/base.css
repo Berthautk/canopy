@@ -210,7 +210,7 @@ a, button, summary, label, [role='button'], .carte { touch-action: manipulation;
    ses liens du bas se déplaceraient sous le doigt, et le toucher serait perdu (« Recevoir Jésus »). */
 @media (prefers-reduced-motion: no-preference) {
   button, a.carte, a.tuile, .bouton, a[class] { transition: scale .15s ease-out; }
-  :is(button, a.carte, a.tuile, .bouton):active:not(:disabled) { scale: .97; }
+  :is(button, a.carte, a.tuile, .bouton, .mq-bouton):active:not(:disabled) { scale: .97; }
   .onde { position: fixed; z-index: 8500; overflow: hidden; pointer-events: none; }
   .onde i { position: absolute; border-radius: 50%; background: rgba(var(--blanc-rgb), .5); animation: onde .15s ease-out forwards, onde-fin .1s .15s forwards; }
   /* Prière et lecture : l'écran reste calme. */

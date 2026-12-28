@@ -1,19 +1,20 @@
 import { suggerer } from '../../donnees/suggestions.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { faitsJour, cocherPas, pasDuJour } from '../../donnees/journee.js';
-import { ficheDuJour, numeroDuJour } from '../../donnees/priereDuJour.js';
-import { Icone, Embleme } from '../../composants/Icone.jsx';
+import { cocherPas } from '../../donnees/journee.js';
+import { numeroDuJour } from '../../donnees/priereDuJour.js';
+import { Icone, FlammeJour } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { lireReference } from '../../bible/references.js';
 import { voix, lireAVoixHaute, arreterVoix } from '../../audio/voix.js';
 import { useSignal } from '../../outils/signal.js';
-import { aller } from '../../outils/routeur.js';
+import { revenirA } from '../../outils/routeur.js';
 import { lienDisciple } from '../../donnees/suivi.js';
-import { programmeActif, cocherPriereDuJour } from '../../donnees/programme.js';
+import { cocherPriereDuJour } from '../../donnees/programme.js';
 import { noterPriere, noterSujetPrie } from '../../donnees/priere.js';
 import { partager } from '../../outils/partage.js';
-import { TetePas, Couverture, FlammeTemps } from '../../composants/Lecteur.jsx';
+import { TetePas, FlammeTemps } from '../../composants/Lecteur.jsx';
+import { ChoixTemps } from './Temps.jsx';
 import { useRetourFerme, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
 
 // Le rythme se choisit AVANT de prier : temps laissé pour chaque sujet, et voix ou non.
@@ -38,51 +39,40 @@ export function DemarrerPriere({ appel, sujets, ouvrir }) {
 // Plein écran en deux temps : une couverture (le temps, la voix, un grand bouton), puis la prière, un sujet par écran.
 // sujets = [{ titre?, texte, phase?, phaseTexte?, aide? }]
 // rythme et avecVoix donnés d'avance (mode guidé) : on passe directement à la prière.
-export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0, depart: depart0 = 0, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement",
-  cle, appel, image = '/assets/priere/mains-levees.webp', surFin, surProgres, finExtra, versetBas }) {
+export function PrierPlein({ id, titre, sujets: sujets0, rythme: rythme0, avecVoix: voix0, depart: depart0 = 0, fermer, suivant, partage, priereFinale, retour = "Revenir à l'enseignement",
+  cle, appel, surFin, surProgres, finExtra, versetBas, quitter = fermer, versAccueil }) {
+  // La prière écrite qui termine un thème se prie comme les autres sujets, à la fin.
+  const sujets = priereFinale ? [...sujets0, { phase: 'Pour finir', texte: priereFinale }] : sujets0;
   const cleP = 'priere:' + (cle || id);
   const total = sujets.length;
   const direct = rythme0 !== undefined, v = useSignal(voix);
   // Lu une seule fois à l'ouverture : changer de durée dans les cartes ne doit pas déplacer la pile.
-  const [reprise] = useState(() => { const x = lireProgres(cleP); return !direct && x && x.i > 0 && x.i < total && x.total === total ? x : null; });
+  const [reprise] = useState(() => { const x = lireProgres(cleP); return !direct && x && x.i > 0 && x.i < total && (x.total === total || x.total === sujets0.length) ? x : null; });
   const [phase, setPhase] = useState(direct ? 'prier' : 'cartes');
   const [rythme, setRythme] = useState(() => { if (direct) return rythme0; const n = lire('yeshaya:pause-priere', 60); return RYTHMES.some((r) => r.s === n) ? n : 60; });
-  const [avecVoix, setAvecVoix] = useState(() => (direct ? !!voix0 : !!lire('yeshaya:voix-priere', false)));
+  const [avecVoix] = useState(() => (direct ? !!voix0 : !!lire('yeshaya:voix-priere', false)));
   const [depart, setDepart] = useState(direct ? depart0 : 0);
   useConcentre();
   useRetourFerme(fermer);
   useEffect(() => () => arreterVoix(), []);
 
+  // Un seul choix avant de prier : le temps par sujet. On le touche, et la prière s'ouvre. La voix se règle pendant la prière.
   if (phase === 'cartes') {
-    const choisirR = (n) => { setRythme(n); garder('yeshaya:pause-priere', n); };
-    const choisirV = (oui) => { setAvecVoix(oui); garder('yeshaya:voix-priere', oui); };
-    // Un texte long se lit d'abord, seul sur son écran ; la couverture reste courte.
+    // Un texte long se lit d'abord, seul sur son écran.
     const long = String(appel || '').length > 220;
-    const lancer = (i) => { setDepart(i); setPhase(long && !i ? 'lire' : 'prier'); };
-    return (
-      <div class="prier-plein ps pas" role="dialog" aria-modal="true" aria-label={'Préparer la prière : ' + titre}>
-        <TetePas total={1} n={-1} nom="Prière" sous={titre} retour={fermer} fermer={fermer} />
-        <div class="pas-defile">
-          <Couverture image={image} haut={`${total} sujet${total > 1 ? 's' : ''}, un à la fois`} titre={titre}
-            principal={{ t: reprise ? 'Continuer' : 'Commencer', faire: () => lancer(reprise ? reprise.i : 0) }}
-            petit={reprise && { t: 'Recommencer au début', faire: () => { effacerProgres(cleP); lancer(0); } }}>
-            {appel && !long && <p class="couv__texte"><TexteRefs texte={appel} /></p>}
-            <p class="couv__ou">Combien de temps pour chaque sujet ?</p>
-            <div class="couv__choix" role="radiogroup" aria-label="Temps pour chaque sujet">
-              {[[0, 'Libre', 'à mon rythme'], [60, '1 min', 'par sujet'], [120, '2 min', 'par sujet']].map(([n, t, d]) => <button type="button" role="radio" aria-checked={rythme === n || (n === 60 && ![0, 60, 120].includes(rythme))} onClick={() => choisirR(n)}><b>{t}</b><small>{d}</small></button>)}
-            </div>
-            <button type="button" class="couv__second" aria-pressed={avecVoix} onClick={() => choisirV(!avecVoix)}><Icone nom={avecVoix ? 'verifie' : 'son'} taille={20} /> {avecVoix ? 'La voix lit chaque sujet' : 'Faire lire par la voix'}</button>
-            {reprise && <p class="couv__ou">Tu t'es arrêté au sujet {reprise.i + 1} sur {total}.</p>}
-          </Couverture>
-        </div>
-      </div>
-    );
+    const lancer = (n) => { setRythme(n); garder('yeshaya:pause-priere', n); setDepart(0); setPhase(long ? 'lire' : 'prier'); };
+    return <ChoixTemps titre="Combien de temps pour chaque sujet ?" sous={titre} retour={fermer} options={[
+      reprise && { or: true, t: 'Reprendre', d: `Sujet ${reprise.i + 1} sur ${total}`, faire: () => { if (reprise.rythme !== undefined) setRythme(reprise.rythme); setDepart(reprise.i); setPhase('prier'); } },
+      { t: 'À mon rythme', d: `${total} sujet${total > 1 ? 's' : ''}, sans minuterie`, faire: () => lancer(0) },
+      { t: '1 min', d: `Par sujet, ${total} min en tout`, faire: () => lancer(60) },
+      { t: '2 min', d: `Par sujet, ${total * 2} min en tout`, faire: () => lancer(120) },
+    ]} />;
   }
   if (phase === 'lire') {
     const dit = v.id === id + '-lire' && v.lecture, suite = () => { arreterVoix(); setPhase('prier'); };
     return (
       <div class="prier-plein ps pas" role="dialog" aria-modal="true" aria-label={'À lire : ' + titre}>
-        <TetePas total={total + 1} n={0} nom="Lis d'abord" sous={titre} retour={() => { arreterVoix(); setPhase('cartes'); }} fermer={fermer} />
+        <TetePas total={total + 1} n={0} nom="Lis d'abord" sous={titre} retour={() => { arreterVoix(); setPhase('cartes'); }} fermer={quitter} />
         <div class="ps-corps" data-defile><section class="ps-cadre ps-cadre--ouvert">{appel.split('\n').filter(Boolean).map((t) => <p><TexteRefs texte={t} /></p>)}</section></div>
         <div class="pas-bas">
           <button class={'pas-bas__second' + (dit ? ' pas-bas__second--on' : '')} onClick={() => (dit ? arreterVoix() : lireAVoixHaute(id + '-lire', [{ texte: appel }]))}><Icone nom={dit ? 'pause' : 'son'} taille={20} /> {dit ? 'Arrêter' : 'Écouter'}</button>
@@ -90,7 +80,7 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
         </div>
       </div>);
   }
-  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra, versetBas }} />;
+  return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, retour, cleP, depart, surFin, surProgres, finExtra, versetBas, quitter, versAccueil }} />;
 }
 
 // La phase de la prière (adoration, repentance…), en doré, sans numéro et sans durée.
@@ -102,7 +92,7 @@ const court = (t, n = 46) => { const x = String(t || '').replace(/\s+/g, ' ').tr
 const cleNote = (c) => 'yeshaya:note-priere:' + c;
 
 // La séance : un sujet par écran, dans le même cadre que les leçons. « Écouter » le fait lire, « Suivant » passe au sujet d'après.
-function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra, versetBas }) {
+function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, retour, cleP, depart, surFin, surProgres, finExtra, versetBas, quitter, versAccueil }) {
   const [i, setI] = useState(depart);
   const [reste, setReste] = useState(() => (rythme ? (sujets[depart]?.duree ?? rythme) : rythme));
   const [enPause, setEnPause] = useState(false);
@@ -166,11 +156,11 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   // Le verset affiché sous le sujet est celui du sujet en cours (sinon le premier de la prière).
   const refSujet = s ? ((`${s.titre || ''} ${s.texte}`.match(RE_REF) || []).find((r) => lireReference(r)) || refs[0]) : refs[0];
 
-  if (fini) return <FinPriere {...{ versetBas, refs, id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
+  if (fini) return <FinPriere {...{ versetBas, refs, id, titre, sujets, fermer, suivant, finExtra, versAccueil, recommencer: () => { setI(0); setReste(dRythme(0)); setEnPause(false); setEcoute(voixOn); dejaNote.current = false; } }} />;
 
   return (
     <div class="prier-plein ps pas" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
-      <TetePas total={total} n={i} nom={/^Phrase /.test(s?.titre) ? titre : `Sujet ${i + 1} sur ${total}`} retour={i ? reculer : fermer} fermer={fermer}
+      <TetePas total={total} n={i} nom={/^Phrase /.test(s?.titre) ? titre : `Sujet ${i + 1} sur ${total}`} retour={i ? reculer : fermer} fermer={quitter}
         menu={[outils ? ['Revenir au sujet', 'priere', () => { setOutils(false); setOnglet('texte'); }] : ['Notes et liste des sujets', 'liste', () => { setOutils(true); setOnglet('sujets'); }], partage && ['Partager', 'partager', () => partager(partage)]].filter(Boolean)} />
 
       {outils && <nav class="ps-onglets" role="tablist" aria-label="Contenu de la prière">
@@ -234,29 +224,28 @@ function VersetBas({ v }) {
   );
 }
 
-// Fin de prière : une seule chose à faire (terminer). Le reste attend, replié, plus bas.
-function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, finExtra, recommencer }) {
-  const [tousSujets, setTousSujets] = useState(false);
-  useSignal(faitsJour); useSignal(ficheDuJour);
-  // La prière du jour termine « Ma journée avec Dieu » : on le dit clairement, et le seul grand bouton ramène à l'accueil.
-  const duJour = id === 'paul-' + numeroDuJour(), suivi = programmeActif(lienDisciple.valeur);   // suivi : son programme à lui est sur l'accueil
-  const pas = pasDuJour().pas, finie = !suivi && duJour && pas.length > 0 && pas.every(([x]) => faitsJour.valeur.includes(x));
-  const rentrer = () => { fermer(); if (finie || (suivi && duJour)) aller('accueil'); };
-  return (
+// Fin de prière : la flamme bouge, « Amen ! », « Terminer ». Ce qu'on peut garder (le verset, la déclaration…) attend derrière un petit lien.
+function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, finExtra, versAccueil, recommencer }) {
+  const [garder, setGarder] = useState(false), [tousSujets, setTousSujets] = useState(false);
+  const duJour = id === 'paul-' + numeroDuJour();
+  const terminer = () => { if (versAccueil) revenirA('accueil'); else fermer(); };
+  if (!garder) return (
     <div class="prier-plein ps pas ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
-      <TetePas total={1} n={1} nom="Terminé" sous={titre} retour={fermer} fermer={fermer} />
+      <div class="fin-amen">
+        <span class="fin-amen__flamme"><FlammeJour taille={190} /></span>
+        <h1>Amen !</h1>
+        <p>{duJour ? "Ta prière d'aujourd'hui est terminée." : 'Ta prière est terminée.'}</p>
+      </div>
+      <button type="button" class="fin-amen__lien" onClick={() => setGarder(true)}>Garder le verset</button>
+      <div class="pas-bas"><button type="button" class="pas-bas__suite" onClick={terminer}>Terminer</button></div>
+    </div>);
+  return (
+    <div class="prier-plein ps pas ps--fin" role="dialog" aria-modal="true" aria-label="À garder de cette prière">
+      <TetePas total={1} n={1} nom="À garder" sous={titre} retour={() => setGarder(false)} fermer={terminer} />
       <div class="ps-defile">
-        <section class="ps-fin-carte">
-          <Embleme carte class="ps-fin-carte__logo" width="66" height="66" />
-          <div><b>{finie ? 'Ta journée avec Dieu est terminée.' : 'Ta prière est terminée !'}</b><small>{finie ? "C'est tout pour aujourd'hui. Va en paix, vis ce que tu as prié, et à demain !" : 'Reste dans la paix, vis ce que tu as prié et attends la réponse de Dieu avec foi.'}</small></div>
-        </section>
-        {priereFinale && <p class="ps-fin-priere"><em>{priereFinale}</em></p>}
-        <button class="mq-bouton ps-fin-amen" onClick={rentrer}>{finie || (suivi && duJour) ? "Amen, revenir à l'accueil" : 'Amen, terminer'}</button>
-        {!finie && !suivi && duJour && <SuiteJournee fermer={fermer} />}
-        {suivant && <a class="ps-lien ps-lien--centre" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
-        {finExtra}
         {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
-        {/* Tout le reste est facultatif : replié, pour que la fin soit une vraie fin. */}
+        {finExtra}
+        {suivant && <a class="ps-lien ps-lien--centre" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
         <details class="ps-fin-plus"><summary>Si tu veux aller plus loin <Icone nom="chevron" taille={20} /></summary>
           <button class="ps-lien ps-lien--centre" onClick={recommencer}><Icone nom="rejouer" taille={18} /> Reprendre la prière</button>
           <ul class="ps-fin-sujets">
@@ -273,18 +262,6 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, p
       </div>
     </div>
   );
-}
-
-// Après la prière : la suite de « Ma journée avec Dieu », s'il reste un pas à faire.
-function SuiteJournee({ fermer }) {
-  useSignal(faitsJour); useSignal(ficheDuJour);
-  const suite = pasDuJour().pas.find(([id]) => !faitsJour.valeur.includes(id));
-  if (!suite) return null;
-  return <a class="carte ligne" href={suite[1]} onClick={(e) => { e.preventDefault(); cocherPas(suite[0]); fermer(); aller(suite[1].replace(/^#\//, '')); }}>
-    <span class="ligne__icone"><Icone nom={suite[2]} /></span>
-    <span class="ligne__corps"><span class="ligne__desc" style="display:block">Suite de ma journée</span><span class="ligne__titre">{suite[3]} : {suite[4]}</span></span>
-    <Icone nom="chevron" taille={20} />
-  </a>;
 }
 
 function PlusLoin({ titre, id, fermer }) {

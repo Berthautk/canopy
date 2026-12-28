@@ -137,7 +137,7 @@ export const actionsLecon = ({ r, lu, id, ouvrir }) => ({
 });
 
 // Enseignement : une couverture avec un seul grand bouton, puis la leçon, une étape par écran.
-export function EnseignementEcrit({ id, ecouter }) {
+export function EnseignementEcrit({ id, ecouter, reprendre }) {
   const [suivi, setSuivi] = useState(null);
   const lance = useRef(false);
   const [etat, setEtat] = useState({ chargement: true });
@@ -170,6 +170,8 @@ export function EnseignementEcrit({ id, ecouter }) {
   // Lien « écouter » (depuis une autre page) : la leçon s'ouvre avec la voix, là où elle s'était arrêtée.
   const ouvrir = setLecture;
   const actions = actionsLecon({ r, lu, id, ouvrir });
+  // « Reprendre », touché sur l'accueil : la leçon s'ouvre là où elle s'était arrêtée, sans passer par la couverture.
+  if (reprendre && !lance.current) { lance.current = true; setTimeout(() => { oublierOrdre('reprendre'); actions.principal.faire(); }, 0); }
   if (ecouter && !lance.current) { lance.current = true; setTimeout(() => { oublierOrdre('ecouter'); actions.second.faire(); }, 0); }
   const finir = () => { marquerLu(id); terminer('ens-' + id); oublierLecture(id); setLecture(null); scrollTo(0, 0); };
   const pl = placeDans(e.id);

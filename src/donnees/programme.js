@@ -101,7 +101,7 @@ export function tachesDuJour(l, fiche, date = new Date(), devoir = []) {
   const lect = c?.lectureDuJour || c?.lecture?.jours || [];
   if (lect.length) { const r = lect[jours % lect.length]; t.push({ cat: 'parole', titre: 'Lire la Parole', texte: r, lien: '#/bible/lire/' + refLien(r) }); }
   else t.push({ cat: 'parole', titre: 'Lire la Parole', texte: 'Lis un chapitre de ta Bible, lentement.', lien: '#/bible' });
-  t.push({ cat: 'priere', titre: 'Prier', texte: 'La prière du jour : prier comme Paul, avec des mots simples.', lien: '#/priere/jour/aujourdhui' });
+  t.push({ cat: 'priere', titre: 'Prier', texte: 'La prière du jour : prier comme Paul, avec des mots simples.', lien: '#/priere/temps' });
   devoir = devoir.filter((d) => !/^Lis\b/.test(d));
   const lecons = [...(c?.lecons || []), ...(c?.autres || [])];
   if (lecons.length) { const x = lecons[jours % lecons.length]; t.push({ cat: 'enseignement', titre: 'Écouter ou lire un enseignement', texte: x.titre, lien: x.lien }); }

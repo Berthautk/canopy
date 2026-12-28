@@ -99,3 +99,5 @@
   --ombre: none; --ombre-prune: none;
   color-scheme: dark;
 }
+/* Les carrés d'icônes de « Autres prières », tels que dans les maquettes. */
+:root { --carre-vert: linear-gradient(160deg, #1FA463, #0B7A3B); --carre-bleu: linear-gradient(160deg, #4C8DF6, #1D5FD1); --carre-corail: linear-gradient(160deg, #FF7A6B, #DE4436); }

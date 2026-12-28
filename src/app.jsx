@@ -25,6 +25,7 @@ import { Plan } from './ecrans/bible/Plan.jsx';
 import { Ecouter } from './ecrans/audio/Ecouter.jsx';
 import { Telechargements } from './ecrans/audio/Telechargements.jsx';
 import { MiniLecteur, MiniVoix } from './composants/Audio.jsx';
+import { EcranPriere, TempsPriere, AutresPrieres, JeuneRetraite } from './ecrans/priere/ParcoursPriere.jsx';
 import { Priere, ThemePriere } from './ecrans/priere/Priere.jsx';
 import { Journal } from './ecrans/priere/Journal.jsx';
 import { Retraite, RetraiteEnCours, FicheRetraite, TITRES_RETRAITE } from './ecrans/priere/Retraite.jsx';
@@ -75,6 +76,7 @@ import { lecteur } from './audio/lecteur.js';
 import { voix } from './audio/voix.js';
 import { route, ongletDe, remplacer } from './outils/routeur.js';
 import { useSignal } from './outils/signal.js';
+import { ouEnEsTu, repondre } from './donnees/ouEnEsTu.js';
 import { reglages, modifierReglages, demanderStockagePersistant } from './donnees/reglages.js';
 import { positionLecture } from './donnees/annotations.js';
 import { SUJETS } from './donnees/contenu.js';
@@ -102,21 +104,23 @@ function titre([a, b, c, d]) {
   if (a === 'ecrire') return 'Nous écrire';
   if (a === 'recevoir-jesus') return 'Recevoir Jésus';
   if (a === 'fidelite') return 'Ma fidélité';
+  if (a === 'priere' && (!b || b === 'temps' || b === 'maintenant')) return null;  // le titre est dans l'écran
+  if (a === 'priere' && b === 'autres') return 'Autres prières';
+  if (a === 'priere' && b === 'jeune-retraite') return 'Jeûne et retraite';
   if (a === 'priere' && b === 'chercher') return 'Prière sur mesure';
   if (a === 'priere' && b === 'retraite') return TITRES_RETRAITE[c] || 'Retraite spirituelle';
   if (a === 'priere' && b === 'jeune') return TITRES_JEUNE[c] || 'Jeûne';
   if (a === 'priere' && b === 'demander') return 'Demander la prière';
   if (a === 'priere' && b === 'section' && c === 'journal') return null;  // titre et retour dans l'image
-  if (a === 'priere' && b === 'section') return { veilles: 'Les veilles', proche: 'Prier pour un proche', journal: 'Journal et demandes', combat: "Prier pour l'évangélisation", evangelisation: "Prier pour l'évangélisation" }[c] || 'Prière';
+  if (a === 'priere' && b === 'section') return { veilles: 'Les veilles', proche: 'Prier pour quelqu\'un', combat: 'Prier pour les perdus', evangelisation: 'Prier pour les perdus' }[c] || 'Prière';
   if (a === 'jouer') return { ...TITRES_JEUX, bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux', badges: 'Mes badges', }[b] ?? 'Jeux';
   if (a === 'islam') return b === 'coran' ? (c ? `Sourate ${c}` : 'Le Coran en français')
     : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : null;  // titre et retour dans l'image
   if (a === 'telechargements') return 'Mon téléphone';
   if (a === 'ecouter') return 'Écouter';
   if (a === 'priere' && b === 'couple') return c === 'nous' ? 'Notre couple' : 'Prier en couple';
-  if (a === 'priere' && b === 'pour-quelqu-un') return (OUVERTURES[c]?.nom || 'Prier pour un proche') + (d ? ' · Jour ' + d : '');
+  if (a === 'priere' && b === 'pour-quelqu-un') return (OUVERTURES[c]?.nom || 'Prier pour quelqu\'un') + (d ? ' · Jour ' + d : '');
   if (a === 'priere' && (b === 'nuit' || b === 'sommeil')) return null;  // titre et retour dans l'image
-  if (a === 'priere' && b === 'maintenant') return 'Prier maintenant';
   if (a === 'priere' && b === 'journal') return null;  // le titre est dans l'image (maquette 12)
   if (a === 'priere' && b === 'jour') return c === 'aujourdhui' || !c ? 'Prière du jour' : (themePaul(Number(c)) ? dateLongue(Number(c)) : 'Prière du jour');
   if (a === 'priere' && b === 'jours') return 'Prier comme Paul';
@@ -190,13 +194,13 @@ function Ecran({ r }) {
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
   if (a === 'jouer') return estUnJeu(b) ? <VersJeu jeu={b} id={c} /> : b === 'badges' ? <Badges /> : b === 'bloc' ? <BlocJeux id={c} /> : <Jouer />;
-  if (a === 'priere') return b === 'section' ? <Priere section={c} /> : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <Priere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} courte={r.params.courte === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' && !VEILLES_OUVERTES ? <Priere /> : b === 'veille' ? <Veille key={c} id={VEILLES.some((x) => x.id === 'veille-' + c) ? c : veilleDuMoment().id.slice(7)} /> : b === 'combat' || b === 'besoin' ? <Priere /> : b === 'couple' ? <PourQuelquun id="couple-31" jour={c} fiche={+d} code={r.params.code} prenom={r.params.prenom} /> : b === 'pour-quelqu-un' ? <PourQuelquun id={c} jour={d} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'retraite' ? (c === 'maintenant' ? <RetraiteEnCours /> : RETRAITE.fiches[c] ? <FicheRetraite id={c} key={c} /> : <Retraite />) : b === 'jeune' ? (c === 'aujourdhui' ? <JourDeJeune /> : FICHES_JEUNE[c] ? <FicheJeune id={c} key={c} /> : <Jeune />) : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : b === 'maintenant' ? <JourPriere n="aujourdhui" /> : <Priere />;
+  if (a === 'priere') return b === 'temps' || b === 'maintenant' ? <TempsPriere n={c} key={c} /> : b === 'autres' ? <AutresPrieres /> : b === 'jeune-retraite' ? <JeuneRetraite /> : b === 'section' ? (c === 'proche' ? <PourQuelquun /> : c === 'journal' || c === 'evangelisation' || c === 'combat' || (c === 'veilles' && VEILLES_OUVERTES) ? <Priere section={c} /> : <EcranPriere />) : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <EcranPriere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} courte={r.params.courte === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' && !VEILLES_OUVERTES ? <EcranPriere /> : b === 'veille' ? <Veille key={c} id={VEILLES.some((x) => x.id === 'veille-' + c) ? c : veilleDuMoment().id.slice(7)} /> : b === 'combat' || b === 'besoin' ? <EcranPriere /> : b === 'couple' ? <PourQuelquun id="couple-31" jour={c} fiche={+d} code={r.params.code} prenom={r.params.prenom} /> : b === 'pour-quelqu-un' ? <PourQuelquun id={c} jour={d} prier={r.params.prier === '1'} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'retraite' ? (c === 'maintenant' ? <RetraiteEnCours /> : RETRAITE.fiches[c] ? <FicheRetraite id={c} key={c} /> : <Retraite />) : b === 'jeune' ? (c === 'aujourdhui' ? <JourDeJeune /> : FICHES_JEUNE[c] ? <FicheJeune id={c} key={c} /> : <Jeune />) : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : <EcranPriere />;
   if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements key={c} id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
   if (a === 'grandir' && b === 'lecons-du-jour') return <LeconsDuJour />;
   if (a === 'grandir' && b === 'formation') return <VersNiveaux />;   // les 38 leçons sont déjà rangées dans Fondations et Maturité
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
-  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
+  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
   if (a === 'evangeliser') return b === 'message' ? <MessageAudio id={c} ecouter={r.params.ecouter === '1'} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
   if (a === 'ecouter') return <Ecouter id={b} />;
   if (a === 'bible') {
@@ -216,7 +220,7 @@ function Ecran({ r }) {
 }
 
 // Les écrans des onglets : un grand titre en haut, sans bouton retour.
-const ongletRacine = ([a, b]) => ({ priere: (!b || (b === 'veille' && !VEILLES_OUVERTES)) && 'Prière', bible: !b && 'Bible', grandir: !b && 'Leçons' }[a] || '');
+const ongletRacine = ([a, b]) => ({ bible: !b && 'Bible', grandir: !b && 'Leçons' }[a] || '');
 
 // Un jeu s'ouvre : les barres du haut et du bas se rangent.
 const enPartie = ([, b]) => estUnJeu(b);
@@ -243,16 +247,19 @@ export function App() {
   }, [cleRoute]);
   const reg = useSignal(reglages);
   const l = useSignal(lecteur), vx = useSignal(voix);
+  const etape = useSignal(ouEnEsTu), lienNC = useSignal(lienDisciple);
   const accepte = reg.premierLancementVu && (reg.politiqueAcceptee || 0) >= VERSION_POLITIQUE;
 
   // L'écran d'ouverture (index.html) attend ce signal : l'écran est dessiné, ses images et ses lettres sont là.
   useEffect(() => { ecranPret(); }, []);
 
-  // Au premier lancement : notre vision, puis les engagements.
-  if (!accepte) {
+  // À la première ouverture, une seule question : « Où en es-tu avec Jésus ? ». On ne la revoit plus ; la réponse se change dans Mon espace.
+  // Quand la politique de confidentialité change, on le dit une fois, sans reposer la question à qui y a répondu.
+  const aRepondre = etape === 'question' && !lienNC && r.segments[0] === 'accueil';
+  if (!accepte || aRepondre) {
     return (
-      <Demarrage miseAJour={!!reg.premierLancementVu}
-        surCommencer={() => { modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); }} />
+      <Demarrage miseAJour={!accepte && !!reg.premierLancementVu} dejaAccepte={accepte}
+        surCommencer={(rep) => { if (rep) { repondre(rep); scrollTo(0, 0); } if (accepte) return; modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); }} />
     );
   }
 

@@ -21,7 +21,7 @@ const P = (n) => `/assets/photos/${n}.webp`;
 export const TITRES_JEUNE = { aujourdhui: 'Mon jour de jeûne', sante: 'Ta santé d\'abord', pourquoi: 'Pourquoi jeûner ?', choisir: 'Quel jeûne choisir ?', etapes: 'Un jour de jeûne, pas à pas', converti: 'Je viens de me convertir', rythme: 'Mon rythme de jeûne', conges: 'Pendant mes congés' };
 
 const Ligne = ({ lien, image, titre, texte }) => <a class="mq-ligne" href={'#/' + lien}><Vignette image={image} /><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={20} /></a>;
-const Sante = () => (
+export const Sante = () => (
   <a class="jn-sante" href="#/priere/jeune/sante"><Icone nom="coeur" taille={28} />
     <span><b>Ta santé d'abord</b><small>Malade, sous traitement, enceinte ou tu allaites : ne jeûne pas de nourriture. D'autres jeûnes existent.</small></span><Icone nom="chevron" taille={20} /></a>);
 
@@ -59,6 +59,7 @@ export function Jeune() {
       <section class="mq-prierehero ba-hero jn-hero"><img src={P('prier-eglise-genoux')} alt="" /><div><p>Se détacher du monde pour s'attacher à Dieu.</p></div></section>
       <MonProchain />
       <Sante />
+      <details class="couv-plus comprendre"><summary>Bien jeûner</summary>
       <section class="pj-bloc">
         <h2 class="mq-titre">Pour quoi jeûner ?</h2>
         <nav class="jn-buts" aria-label="Les enseignements sur le jeûne">
@@ -67,25 +68,22 @@ export function Jeune() {
         <a class="jn-suite" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>Voir aussi : intercéder, veiller</a>
       </section>
       <section class="pj-bloc">
-        <h2 class="mq-titre">Bien jeûner</h2>
         <Ligne lien="priere/jeune/pourquoi" image="f-pourquoi" titre="Pourquoi jeûner ?" texte="Le jeûne ne force pas Dieu : il me change" />
         <Ligne lien="priere/jeune/choisir" image="f-choisir" titre="Quel jeûne choisir ?" texte={`${C.types.length} façons de jeûner, selon ma santé`} />
         <Ligne lien="priere/jeune/etapes" image="f-etapes" titre="Un jour de jeûne, pas à pas" texte="La veille, le matin, à midi, le soir" />
         <Ligne lien="priere/jeune/converti" image="f-debut" titre="Je viens de me convertir" texte="Commencer doucement" />
       </section>
       <section class="pj-bloc">
-        <h2 class="mq-titre">Programmes</h2>
-        <Ligne lien="priere/pour-quelqu-un/jeune-21" image="f-prier-proche" titre="21 jours pour un malade" texte="Chaque jour, quoi lire et pour quoi prier" />
         <Ligne lien="priere/jeune/conges" image="f-conges" titre="Une semaine pendant mes congés" texte="Je dis quand, Yeshaya me le rappelle" />
-        <Ligne lien="priere/retraite" image="f-retraite" titre="Une retraite spirituelle" texte="Deux heures, une matinée ou une journée" />
       </section>
+      </details>
     </div>
   );
 }
 
 // ---------- Mon jour de jeûne ----------
 const IDEES = ['Chercher Dieu', 'Lâcher une habitude', 'Porter quelqu\'un dans la prière'];   // d'après « La veille au soir »
-const MOMENTS = [['Le matin', '#/priere/jour/aujourdhui', 'La prière du jour'], ['Au milieu du jour', '#/priere/jour/aujourdhui?guide=1&courte=1', 'Prier 7 minutes'], ['Le soir', '#/priere/journal', 'Écrire dans mon journal']];
+const MOMENTS = [['Le matin', '#/priere/temps', 'La prière du jour'], ['Au milieu du jour', '#/priere/jour/aujourdhui?guide=1&courte=1', 'Prier 7 minutes'], ['Le soir', '#/priere/journal', 'Écrire dans mon journal']];
 
 export function JourDeJeune() {
   const etat = useSignal(jeune), e = jeuneDuJour(etat);
@@ -114,7 +112,7 @@ export function JourDeJeune() {
       {e.type !== 3 && <section class="jn-sante"><Icone nom="coeur" taille={28} /><span><b>Mange doucement</b><small>{C.precautions[5]}</small></span></section>}
       <section class="pj-bloc"><h2 class="mq-titre">Et maintenant</h2>
         <Ligne lien="priere/journal" image="f-journal" titre="Écrire dans mon journal" texte="Ce que j'ai laissé, ce que j'ai reçu" />
-        <Ligne lien="priere/jour/aujourdhui" image="f-priere" titre="Prier encore" texte="La prière du jour" /></section>
+        <Ligne lien="priere/temps" image="f-priere" titre="Prier encore" texte="La prière du jour" /></section>
       <div class="jn-boutons"><a class="jn-or" href="#/priere/jeune">Retour au jeûne</a></div>
     </div>);
   return (
@@ -162,10 +160,14 @@ export function FicheJeune({ id }) {
 }
 
 // Sur l'accueil : seulement ce que la personne a choisi elle-même (son jour, ses congés, son jeûne en cours).
-export function RappelJeune() {
-  const r = rappelJeune(useSignal(jeune));
+export function ligneJeune(etat) {
+  const r = rappelJeune(etat);
   if (!r) return null;
-  const [t, d, l] = { enCours: ['Mon jour de jeûne', r.e?.pour || 'Continuer ma journée avec Dieu', '/aujourdhui'], aujourdhui: ['Aujourd\'hui, tu as choisi de jeûner', 'Commencer mon jour de jeûne', '/aujourdhui'],
+  const [sur, titre, l] = { enCours: ['Mon jour de jeûne', r.e?.pour || 'Continuer ma journée avec Dieu', '/aujourdhui'], aujourdhui: ['Aujourd\'hui, tu as choisi de jeûner', 'Commencer mon jour de jeûne', '/aujourdhui'],
     demain: ['Demain, tu as choisi de jeûner', 'Se préparer la veille au soir', '/etapes'], conges: ['Ta semaine de jeûne et de prière', r.s ? `Du ${long(r.s.du)} au ${long(r.s.au)}` : '', ''] }[r.quoi];
-  return <Ligne lien={'priere/jeune' + l} image="f-jeune" titre={t} texte={d} />;
+  return { sur, titre, icone: 'jeune', lien: '#/priere/jeune' + l };
+}
+export function RappelJeune() {
+  const x = ligneJeune(useSignal(jeune));
+  return x ? <Ligne lien={x.lien.slice(2)} image="f-jeune" titre={x.sur} texte={x.titre} /> : null;
 }

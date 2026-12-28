@@ -94,6 +94,7 @@ export function Journal({ nouveau }) {
         <a href="#/fidelite"><Icone nom="trophee" taille={30} /><b>Voir mes progrès</b></a>
         <button onClick={() => choisir('temoignages')}><Icone nom="lecture" taille={30} /><b>Mes témoignages</b></button>
       </div>
+      <a class="lien-doux" href="#/priere/section/journal">Mes notes et ma semaine de prière</a>
     </div>
   );
 }
