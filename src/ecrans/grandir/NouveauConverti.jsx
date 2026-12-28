@@ -4,7 +4,7 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { BoutonLecture } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { nomAuteur, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans } from '../../donnees/contenu.js';
-import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
+import { parcours, terminerJour } from '../../donnees/priere.js';
 import { Attente, premierePhrase } from './EnseignementEcrit.jsx';
 import { FicheEns } from './FicheEns.jsx';
 import { atelier, avecPoint } from './pagesEns.jsx';
@@ -87,7 +87,7 @@ export function Parcours({ id, jour, ecouter, reprendre }) {
   // Plus de page de parcours à part : les jours et les leçons sont rangés dans le niveau « Fondations ».
   useEffect(() => { if (!jour) remplacer('grandir/niveau/fondations'); }, [jour]);
   if (!jour) return null;
-  return <Etape cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} ecouter={ecouter} reprendre={reprendre} />;
+  return <Etape key={id + jour} cfg={cfg} id={id} n={+jour} faits={faits} decision={p.decision} ecouter={ecouter} reprendre={reprendre} />;
 }
 
 // Les pages d'un jour ou d'un enseignement de Découvrir Jésus : l'introduction, les points, à retenir, la Bible, la prière, l'invitation, les questions, la décision.
@@ -108,13 +108,12 @@ const composer = (j, cfg, decision) => (va, { Decision, questions }) => {
   questions.forEach((q, i) => a.chapitre({ etape: 'As-tu bien compris ?', titre: 'As-tu bien compris ?', muet: true, items: [a.libre(<><p class="ens-page__sur">Question {i + 1} sur {questions.length}</p>{q}</>)] }));
   if (j.pratique) a.chapitre({ etape: 'Ma décision', titre: jour ? "À vivre aujourd'hui" : 'À vivre cette semaine', items: [a.texte(j.pratique), a.libre(<Decision />, 10)] });
   if (j.partage) a.chapitre({ etape: 'Parles-en', titre: 'Parles-en', items: [a.texte(j.partage)] });
-  if (j.decision) a.chapitre({ etape: 'Ma vie à Jésus', titre: 'Ta vie à Jésus', muet: true, items: [a.libre(decision
-    ? <p class="section-ens__texte">Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>
-    : <button type="button" class="ens-page__prier" onClick={() => { noterDecision('parcours'); notifier('Bienvenue dans la famille de Dieu !'); }}><Icone nom="coeur" taille={22} /> J'ai donné ma vie à Jésus</button>)] });
+  if (j.decision && decision) a.chapitre({ etape: 'Ma vie à Jésus', titre: 'Ta vie à Jésus', muet: true, items: [a.libre(<p class="section-ens__texte">Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>)] });
   return a;
 };
 
-function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
+function Etape({ cfg, id, n, faits, decision: d0, ecouter, reprendre }) {
+  const [decision] = useState(d0);   // la décision prise pendant la lecture ne change pas les pages déjà ouvertes
   const j = cfg.liste().find((x) => x.jour === n), vid = `${id}-${n}`;
   if (!j) return <Attente>Cet enseignement est en préparation.</Attente>;
   const type = cfg.cle === 'dj' ? 'dj' : 'nc', fait = faits.includes(n), piste = AUDIOS[j.id], place = placeDans(type, n);
@@ -122,7 +121,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
   // Un jour qui n'est pas rangé dans un niveau : la suite est le jour d'après.
   const suivante = !place && cfg.liste().find((x) => x.jour === n + 1);
   const d = {
-    id: vid, x: { type, n }, titre: j.titre, image: j.image, phrase: premierePhrase(j.resume || paras(j.introduction || j.texte)[0]), resume: '', minutes: Math.max(3, Math.round(mots / 136)), nb: j.sections?.length || 1,
+    id: vid, x: { type, n }, invite: !!j.decision || j.fin === 'complet', titre: j.titre, image: j.image, phrase: premierePhrase(j.resume || paras(j.introduction || j.texte)[0]), resume: '', minutes: Math.max(3, Math.round(mots / 136)), nb: j.sections?.length || 1,
     ou: `${cfg.titre}, ${cfg.unite === 'Jour' ? 'jour ' + n : n + ' sur ' + cfg.total()}`, mention: nomAuteur(j.auteur), auteur: nomAuteur(j.auteur), embleme: true, verset: j.memoriser || j.versets[0], versets: [j.memoriser, ...j.versets], objectifs: j.objectifs,
     points: (j.sections || []).map((s) => s.titre), decision: j.pratique, questions: j.quiz, sujets: j.sujets, lu: fait, noterFin: () => { if (!fait) terminerJour(n, cfg.cle); },
     partager: () => partager({ titre: j.titre, texte: `${j.titre}\n${j.objectifs?.[0] || ''}`, chemin: `grandir/${id}/${n}` }),

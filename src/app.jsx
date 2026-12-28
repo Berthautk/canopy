@@ -3,11 +3,13 @@ import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
 import { BarreOnglets, ouvrirPlus } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { FeuillePartage } from './composants/PartagerVerset.jsx';
-import { Demarrage, PremierChoix } from './ecrans/Demarrage.jsx';
+import { Demarrage } from './ecrans/Demarrage.jsx';
+import { Questions } from './ecrans/Questions.jsx';
+import { MonChemin, Consolation, titreChemin } from './ecrans/MonChemin.jsx';
+import { depart, avancerDepart, repondrePaix, CHEMINS } from './donnees/paix.js';
 import { EntreeCode, TrouverBerger } from './ecrans/accompagner/Entree.jsx';
 import { AjouterDisciple } from './ecrans/accompagner/Berger.jsx';
 import { lireDisciples } from './donnees/carnet.js';
-import { choisirReponse } from './donnees/monAccueil.js';
 import { Accueil } from './ecrans/Accueil.jsx';
 import { Plus } from './ecrans/Plus.jsx';
 import { PartagerApp } from './ecrans/PartagerApp.jsx';
@@ -79,9 +81,8 @@ import { Badges } from './ecrans/jeux/Badges.jsx';
 import { VEILLES, VEILLES_OUVERTES, veilleDuMoment, PRIERES, EVANGELISATION, DIALOGUES, ENSEIGNEMENTS, NIVEAUX, NOMS_NIVEAUX, DECOUVRIR_JESUS, placeDans, DJ_FONDUS, OUTILS, APPROCHES, CONVERSATIONS } from './donnees/contenu.js';
 import { lecteur } from './audio/lecteur.js';
 import { voix } from './audio/voix.js';
-import { route, ongletDe, remplacer } from './outils/routeur.js';
+import { route, ongletDe, remplacer, remplacerPlein, quitterVers } from './outils/routeur.js';
 import { useSignal } from './outils/signal.js';
-import { ouEnEsTu } from './donnees/ouEnEsTu.js';
 import { reglages, modifierReglages, demanderStockagePersistant } from './donnees/reglages.js';
 import { positionLecture } from './donnees/annotations.js';
 import { SUJETS } from './donnees/contenu.js';
@@ -108,6 +109,7 @@ function titre([a, b, c, d]) {
   if (a === 'confidentialite') return 'Confidentialité';
   if (a === 'ecrire') return 'Nous écrire';
   if (a === 'recevoir-jesus') return 'Recevoir Jésus';
+  if (a === 'mon-chemin') return b ? 'Dieu console' : titreChemin();
   if (a === 'fidelite') return 'Mon historique';
   if (a === 'priere' && (!b || b === 'temps' || b === 'maintenant')) return null;  // le titre est dans l'écran
   if (a === 'priere' && b === 'autres') return 'Autres prières';
@@ -201,6 +203,7 @@ function Ecran({ r }) {
   if (a === 'confidentialite') return <Confidentialite />;
   if (a === 'ecrire') return <EcrireEquipe />;
   if (a === 'recevoir-jesus') return <RecevoirJesus />;
+  if (a === 'mon-chemin') return b ? <Consolation /> : <MonChemin />;
   if (a === 'a-propos') return <APropos />;
   if (a === 'telechargements') return <Telechargements />;
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
@@ -261,16 +264,24 @@ export function App() {
   }, [cleRoute]);
   const reg = useSignal(reglages);
   const l = useSignal(lecteur), vx = useSignal(voix);
-  const etape = useSignal(ouEnEsTu), lienNC = useSignal(lienDisciple);
+  const debut = useRef(cleRoute), bouge = useRef(false), dep = useSignal(depart); useSignal(lienDisciple);
+  if (cleRoute !== debut.current) bouge.current = true;
   const accepte = reg.premierLancementVu && (reg.politiqueAcceptee || 0) >= VERSION_POLITIQUE;
 
   // L'écran d'ouverture (index.html) attend ce signal : l'écran est dessiné, ses images et ses lettres sont là.
   useEffect(() => { ecranPret(); }, []);
 
-  // Première ouverture : la vision et l'accord, puis une seule question. Celui qui ouvre le lien de son berger arrive directement sur son code.
-  // On ne revoit plus la question ; la réponse se change dans Mon espace. Quand la politique de confidentialité change, on le dit une fois.
-  if (!accepte) return <Demarrage miseAJour={!!reg.premierLancementVu} surCommencer={() => { scrollTo(0, 0); modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); }} />;
-  if (etape === 'question' && !lienNC && r.segments[0] === 'accueil') return <PremierChoix choisir={(rep) => { choisirReponse(rep); scrollTo(0, 0); }} />;
+  // Le nouveau départ, une seule fois pour tout le monde : la vision, l'accord, puis les deux questions. Rien n'est effacé.
+  // Ouverte par un lien partagé ou un rappel, l'application montre d'abord ce contenu ; le départ vient dès que la personne va vers l'accueil ou un onglet.
+  // Le lien d'un berger et les pages où l'on écrit demandent l'accord avant, comme aujourd'hui. Quand la politique de confidentialité change, on le dit une fois.
+  const [a, b] = r.segments, racine = a === 'accueil' || (bouge.current && (!b || ongletRacine(r.segments)) && ['priere', 'bible', 'grandir', 'menu', 'plus', 'evangeliser', 'accompagner', 'jouer'].includes(a));
+  const vision = !dep && a !== 'accompagner' || !reg.premierLancementVu, accorder = () => { scrollTo(0, 0); if (vision && dep !== '2') avancerDepart('questions'); modifierReglages({ premierLancementVu: true, politiqueAcceptee: VERSION_POLITIQUE }); demanderStockagePersistant(); };
+  if ((racine && (!accepte || !dep)) || (!accepte && ['accompagner', 'ecrire'].includes(a))) return <><Demarrage key={vision ? 'v' : 'p'} miseAJour={!vision} ancien={!!reg.premierLancementVu} surCommencer={accorder} /><EcranDiscret /></>;
+  if (a === 'ma-paix' || (racine && dep !== '2')) return <><Questions key={a === 'ma-paix' ? 'm' : 'q'} quitter={a === 'ma-paix' ? () => quitterVers('plus') : null} finir={async (rep) => {
+    await repondrePaix(rep); if (dep !== '2') avancerDepart('2');
+    // L'Évangile s'ouvre d'abord pour celui qui a un berger ou des disciples : son accueil reste le sien. Celui qui revient voit aussi tout son chemin.
+    (history.state?.plein ? remplacerPlein : remplacer)(CHEMINS[rep] && (rep === 'eloigne' || lienDisciple.valeur?.code || lireDisciples().length) ? 'mon-chemin' : 'accueil');
+  }} /><EcranDiscret /></>;
   if (r.segments[0] === 'accompagner' && (r.segments[1] === 'code' || (r.segments[1] === 'disciple' && r.params.code))) return <><EntreeCode key={r.params.code || ''} code0={r.params.code} /><Notification /></>;
 
   // Mode « Montrer » : plein écran, sans en-tête ni onglets.

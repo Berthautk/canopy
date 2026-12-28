@@ -14,6 +14,9 @@ import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
 import { parcours } from '../../donnees/priere.js';
 import { estFait, placeEns, apresEns } from '../../donnees/suiteEns.js';
+import { chemin, dansMonChemin, finirDansChemin, enPaix } from '../../donnees/paix.js';
+import { JaiPrie } from '../../composants/JaiPrie.jsx';
+import { PriereSalut } from '../../composants/DonnerSaVie.jsx';
 import { PrierPlein } from '../priere/PrierPlein.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
 
@@ -88,18 +91,19 @@ function Question({ d, i, rep, repondre, recommencer }) {
 }
 
 // L'écran de la fin (maquette 6) : un verset à garder, la progression, et une seule suite.
-function Fin({ d, place, fermer, avant, prier, notes, suite }) {
+function Fin({ d, place, ch, fermer, avant, prier, donner, notes, suite }) {
   const { lus } = useSignal(lectures), p = useSignal(parcours);
-  const total = place?.etape.l.length || 0, faits = place ? Math.min(total, place.etape.l.filter((x) => x === place.moi || estFait(x, lus, p)).length) : 0;
+  const total = ch ? ch.m.total : place?.etape.l.length || 0, faits = ch ? Math.min(total, ch.m.faits + (ch.x.fait ? 0 : 1)) : place ? Math.min(total, place.etape.l.filter((x) => x === place.moi || estFait(x, lus, p)).length) : 0;
   return <>
     <div class="fin-ens__haut"><button type="button" class="pas-rond" onClick={avant} aria-label="Revenir à la page d'avant"><Icone nom="retour" taille={22} /></button><button type="button" class="pas-rond" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={22} /></button></div>
     <div class="fin-ens__corps">
       <FlammeJour taille={118} />
       <h1>Enseignement terminé</h1>
       <p class="fin-ens__titre">{sansPoint(d.titre)}</p>
-      {place && <div class="fin-ens__part"><i aria-hidden="true"><u style={{ width: (faits / total) * 100 + '%' }} /></i><span>{sansPoint(place.etape.titre)}, {faits} sur {total}</span></div>}
+      {(ch || place) && <div class="fin-ens__part"><i aria-hidden="true"><u style={{ width: (faits / total) * 100 + '%' }} /></i><span>{ch ? ch.m.titre : sansPoint(place.etape.titre)}, {faits} sur {total}</span></div>}
       {d.verset && <div class="fin-ens__verset"><small>Un verset à garder</small><CarteCitation reference={d.verset} phrase /></div>}
       {prier && <button type="button" class="fin-ens__lien" onClick={prier}><Icone nom="priere" taille={21} /> Prier ce que j'ai appris</button>}
+      {donner && <button type="button" class="fin-ens__lien" onClick={donner}><Icone nom="coeur" taille={21} /> Je veux donner ma vie à Jésus maintenant</button>}
     </div>
     <div class="fin-ens__bas">
       <div class="fin-ens__deux"><button type="button" onClick={notes}><Icone nom="note" taille={21} /> Mes notes</button><button type="button" onClick={d.partager}><Icone nom="partager" taille={21} /> Partager</button></div>
@@ -109,6 +113,9 @@ function Fin({ d, place, fermer, avant, prier, notes, suite }) {
   </>;
 }
 
+// Dans un chemin vers la prière, la suite est la suite du chemin ; à la fin, l'accueil.
+const suiteChemin = (ch) => { if (!ch) return null; const l = ch.m.etapes, i = ch.rang - 1, x = l.find((y, k) => k > i && !y.fait) || l.find((y, k) => k !== i && !y.fait); return x ? { t: 'Enseignement suivant', lien: x.lien, titre: x.titre } : ch.m.prie || enPaix() ? { t: "Aller à l'accueil", lien: '#/accueil' } : { t: 'Prier maintenant', lien: '#/recevoir-jesus' }; };
+
 // d = { id, x (sa place dans la suite), titre, image, phrase, minutes, nb, mention, auteur, embleme, verset, versets, objectifs, points: [titre], decision, questions, sujets,
 //   ressources (page « Pour aller plus loin »), sources (mentions), lu, chemin, texte, composer(atelier) → ajoute les pages, surPartie, noterFin }
 export function FicheEns({ d, composer, ecouter, reprendre }) {
@@ -116,6 +123,9 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
   const { lus } = useSignal(lectures), p = useSignal(parcours);
   const [lecture, setLecture] = useState(null), [vue, setVue] = useState(''), [prie, setPrie] = useState(false), [menu, setMenu] = useState(false);
   const [rep, setRep] = useState({}), [suivi, setSuivi] = useState(() => !!place && seriesSuivies().includes(place.niveau.id));
+  const ch = dansMonChemin(d.x, useSignal(chemin)), [salut, setSalut] = useState(''), [dit, setDit] = useState(false), montre = useRef(false);   // affiché une fois, « J'ai prié » reste jusqu'à la bienvenue
+  const invite = (d.invite || ch?.x.priere) && !dit && (montre.current || !enPaix());
+  const noterFin = () => { d.noterFin(); finirDansChemin(d.x); };
   const partir = () => quitterVers('grandir');   // terminé, ou fermé : on revient là d'où l'on vient
   useConcentre();
   const lance = useRef(false);
@@ -125,7 +135,7 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
   }, []);
   const repondre = (i, k) => {
     const n = { ...rep, [i]: k }; setRep(n);
-    if (Object.keys(n).length === d.questions.length) { d.noterFin(); compter('enseignement-fini', d.id); if (d.questions.every((q, j) => n[j] === q.reponse)) compter('questions-reussies', d.id); }
+    if (Object.keys(n).length === d.questions.length) { noterFin(); compter('enseignement-fini', d.id); if (d.questions.every((q, j) => n[j] === q.reponse)) compter('questions-reussies', d.id); }
   };
   const outils = { Decision: (o) => <Decision id={d.id} {...o} />, questions: (d.questions || []).map((_, i) => <Question d={d} i={i} rep={rep} repondre={repondre} recommencer={() => setRep({})} />) };
   const { blocs, pages } = lecture ? composer(va, outils) : { blocs: [], pages: [] };
@@ -149,7 +159,7 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
           <div class="en-menu" role="menu">{choix.map(([t, ic, f]) => <button type="button" role="menuitem" onClick={() => { setMenu(false); f(); }}><Icone nom={ic} taille={20} /> {t}</button>)}</div></>}
       </div>
       <div class="ouv__corps">
-        <p class="ouv__ou">{place ? <>{sansPoint(place.etape.titre)}, <span class="insecable">{place.rang} sur {place.etape.l.length}</span></> : d.ou || 'Enseignement'}</p>
+        <p class="ouv__ou">{ch || place ? <>{ch ? ch.m.titre : sansPoint(place.etape.titre)}, <span class="insecable">{ch ? ch.rang : place.rang} sur {ch ? ch.m.total : place.etape.l.length}</span></> : d.ou || 'Enseignement'}</p>
         <h1>{sansPoint(d.titre)}</h1>
         <p class="ouv__phrase">{d.phrase}</p>
         <p class="ouv__duree">{r ? `Tu t'es arrêté${r.partie ? ' au point ' + r.partie + ' sur ' + d.nb : ' au début'}` : `${d.minutes} min, en ${d.nb} point${d.nb > 1 ? 's' : ''}${d.lu ? '. Déjà terminé' : ''}`}</p>
@@ -159,10 +169,14 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
         </div>
       </div>
 
-      {lecture && <LecteurConcentre id={d.id} titre={d.titre} blocs={blocs} depart={lecture} nbParties={d.nb} fines fermer={() => setLecture(null)} finir={partir} surFin={d.noterFin} surBas={d.noterBas} surPartie={d.surPartie}
-        ecranFin={({ avant, fermer }) => <Fin d={d} place={place} avant={avant} fermer={fermer} notes={() => setVue('notes')} suite={d.suite || apresEns(place, lus, p)}
+      {lecture && <LecteurConcentre id={d.id} titre={d.titre} blocs={blocs} depart={lecture} nbParties={d.nb} fines fermer={() => setLecture(null)} finir={partir} surFin={noterFin} surBas={d.noterBas} surPartie={d.surPartie}
+        ecranFin={({ avant, fermer }) => invite && (montre.current = true) ? <JaiPrie source="enseignement" fermer={() => setDit(true)} /> : <Fin d={d} place={place} ch={ch}
+          donner={ch?.m.nom === 'pas-encore' && ch.avantPriere && !enPaix() ? () => { setLecture(null); setSalut('prier'); } : null} avant={avant} fermer={fermer} notes={() => setVue('notes')} suite={suiteChemin(ch) || d.suite || apresEns(place, lus, p)}
           prier={d.sujets?.length ? () => { setLecture(null); setPrie(true); } : null} />}>{pages}</LecteurConcentre>}
       {prie && <PrierPlein id={'ens-' + d.id} titre={'Prière : ' + d.titre} sujets={d.sujets} appel="L'enseignement est terminé. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPrie(false)} apresFin={partir} retour="Revenir à l'enseignement" />}
+
+      {salut === 'prier' && <PriereSalut id={'direct-' + d.id} fermer={() => setSalut('')} fin={() => setSalut('fait')} />}
+      {salut === 'fait' && <JaiPrie source="enseignement" fermer={partir} />}
 
       {vue === 'plan' && <Panneau titre="Le plan" fermer={() => setVue('')}>
         <div class="en-auteur">

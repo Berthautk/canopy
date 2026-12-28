@@ -56,7 +56,13 @@ function LigneConverti({ l }) {
   return <LigneAccueil {...x} />;
 }
 
-export function CarteParcours({ finir }) {
+// Sous la carte du chemin : le parcours qui l'attend juste après.
+export function LigneThemeParcours({ l }) {
+  const p = pasDe(l.pas) || pasDe('pas-01-le-salut');
+  return <LigneAccueil sur={`Ensuite, mon parcours, thème ${p.numero}`} titre={p.titre} icone="debut" lien="#/accompagner/disciple" />;
+}
+
+export function CarteParcours({ finir, avant }) {
   const l = useSignal(lienDisciple);
   useSignal(leJour); useSignal(faitsJour); useSignal(lectures); useSignal(parcours);
   const p = pasDe(l.pas) || pasDe('pas-01-le-salut'), f = useFiche(p.id).f;
@@ -91,6 +97,7 @@ export function CarteParcours({ finir }) {
             : <p class="mq-termine"><Icone nom="verifie" taille={22} trait={3} /> Journée terminée</p>}</>}
       </section>
       {mot && <div class="mot-accueil" role="status"><p>Ton accueil a changé. Ton parcours et tes réponses sont toujours là.</p><button type="button" onClick={() => setMot(false)}>D'accord</button></div>}
+      {avant}
       <LigneConverti l={l} />
     </>
   );

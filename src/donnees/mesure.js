@@ -43,7 +43,7 @@ export async function compter(type, detail) {
 let enEnvoi = false;
 const numero = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (x) => x.toString(16).padStart(2, '0')).join('');
 export async function envoyer({ balise = false } = {}) {
-  if (!actif() || !navigator.onLine) return;
+  if (!actif() || !navigator.onLine || !reglages.valeur.premierLancementVu) return;   // rien ne part avant l'accord de la première ouverture
   const f = await charger();
   f.paquets = f.paquets || [];
   if (Object.keys(f.jours).length) { f.paquets.push({ id: numero(), jours: f.jours }); f.jours = {}; clearTimeout(minuteur); set(CLE_FILE, f).catch(() => {}); }
@@ -79,7 +79,7 @@ function idAppareil() {
   } catch { return idMemoire || (idMemoire = Math.random().toString(16).slice(2).padEnd(20, '0') + Date.now().toString(16)); }
 }
 function battre() {
-  if (!actif() || !navigator.onLine || document.visibilityState !== 'visible') return;
+  if (!actif() || !reglages.valeur.premierLancementVu || !navigator.onLine || document.visibilityState !== 'visible') return;
   if (Date.now() - dernierBattement < 50000 && jourEnvoye === jour()) return;   // jamais deux battements dans la même minute (sortir et revenir ne compte pas double)
   dernierBattement = Date.now();
   const debut = jourEnvoye !== jour(), avant = jourEnvoye; jourEnvoye = jour();

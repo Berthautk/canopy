@@ -8,6 +8,8 @@ import { parcours, noterDecision } from '../donnees/priere.js';
 import { compter } from '../donnees/mesure.js';
 import { notifier } from './Notification.jsx';
 import { useSignal } from '../outils/signal.js';
+import { enPaix } from '../donnees/paix.js';
+import { JaiPrie } from './JaiPrie.jsx';
 
 // Fin de chaque approche d'évangélisation : « As-tu donné ta vie à Jésus ? »
 //  - oui  → vers les enseignements de fondation et un berger ;
@@ -49,7 +51,7 @@ const PHRASES = [
 export function FinEvangile({ source = 'evangelisation', depart = 'question' }) {
   const p = useSignal(parcours);
   const [etat, setEtat] = useState(p.decision && depart === 'question' ? 'oui' : depart);   // question | oui | non | fait
-  const [prie, setPrie] = useState(false);
+  const [prie, setPrie] = useState(false), [demande, setDemande] = useState(false);
   const id = 'donner-sa-vie-' + source;
   const va = useVoixActive(id);
 
@@ -103,7 +105,8 @@ export function FinEvangile({ source = 'evangelisation', depart = 'question' }) 
 
     </section>
       {prie && <PriereSalut id={id + '-priere'} fermer={() => { arreterVoix(); setPrie(false); }}
-        fin={() => { noterDecision(source); notifier('Bienvenue dans la famille de Dieu !'); setPrie(false); setEtat('fait'); setTimeout(() => document.getElementById('donner-sa-vie')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }} />}
+        fin={() => { if (!enPaix()) { setPrie(false); setDemande(true); return; } noterDecision(source); notifier('Bienvenue dans la famille de Dieu !'); setPrie(false); setEtat('fait'); setTimeout(() => document.getElementById('donner-sa-vie')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }} />}
+      {demande && <JaiPrie source={source} fermer={() => setDemande(false)} />}
     </>
   );
 }
@@ -118,7 +121,7 @@ function Berger() {
 }
 
 // La prière pour recevoir Jésus : la même séance que toutes les prières, une phrase à répéter à la fois, sur tout l'écran.
-function PriereSalut({ id, fermer, fin }) {
+export function PriereSalut({ id, fermer, fin }) {
   const sujets = PHRASES.map((t, k) => ({ titre: `Phrase ${k + 1} sur ${PHRASES.length}`, texte: t, phase: 'Répète après moi, à voix haute ou dans ton cœur' }));
   return <PrierPlein id={id} cle={id} titre="Prière pour recevoir Jésus" sujets={sujets} rythme={0} avecVoix={true}
     appel="Je te donne une phrase à la fois. Tu la répètes, puis tu passes à la suivante. Prends ton temps : Dieu t'écoute."
@@ -183,7 +186,7 @@ export function NousEcrire() {
 // Le bouton qui mène à la prière : ici même après une invitation complète, sinon par la page « Recevoir Jésus ».
 function BoutonPaix({ e }) {
   const p = useSignal(parcours);
-  const [prie, setPrie] = useState(false), [fait, setFait] = useState(false);
+  const [prie, setPrie] = useState(false), [fait, setFait] = useState(false), [demande, setDemande] = useState(false);
   if (fait) return <div class="appel-final__fait" role="status"><p><b>Si tu as prié du fond du cœur, Jésus habite maintenant en toi.</b> Dieu l'a promis, et il ne ment pas. Ne reste pas seul : fais tes premiers pas avec lui.</p>
     <a class="bouton bouton--plein" style="width:100%" href="#/grandir/nouveau-converti">Mes 30 premiers jours avec Jésus</a></div>;
   return <>
@@ -191,7 +194,8 @@ function BoutonPaix({ e }) {
       ? <button type="button" class="ens-page__prier" onClick={() => { arreterVoix(); compter('priere-salut-debut', 'enseignement'); setPrie(true); }}><Icone nom="priere" taille={22} /> Je veux faire la paix avec Dieu</button>
       : <a class="ens-page__prier" href="#/recevoir-jesus" onClick={arreterVoix}><Icone nom="priere" taille={22} /> Comment recevoir Jésus ?</a>}
     {prie && <PriereSalut id={e.id + '-salut'} fermer={() => { arreterVoix(); setPrie(false); }}
-      fin={() => { arreterVoix(); if (!p.decision) noterDecision('enseignement'); notifier('Bienvenue dans la famille de Dieu !'); setPrie(false); setFait(true); }} />}
+      fin={() => { arreterVoix(); if (!enPaix()) { setPrie(false); setDemande(true); return; } if (!p.decision) noterDecision('enseignement'); notifier('Bienvenue dans la famille de Dieu !'); setPrie(false); setFait(true); }} />}
+    {demande && <JaiPrie source="enseignement" fermer={() => setDemande(false)} />}
   </>;
 }
 

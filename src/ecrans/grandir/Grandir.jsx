@@ -2,12 +2,12 @@ import { leJour, jourTexte } from '../../outils/jour.js';
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
-import { leconJesus, leconDeLaSerie } from '../Accueil.jsx';
+import { leconDeLaSerie } from '../Accueil.jsx';
+import { chemin, monChemin } from '../../donnees/paix.js';
 import { sansPoint } from '../../outils/typographie.js';
-import { ouEnEsTu } from '../../donnees/ouEnEsTu.js';
 import { repriseLecture } from '../../composants/Lecteur.jsx';
 import { estFait, etapesDe, nomNiveau } from '../../donnees/suiteEns.js';
-import { nomAuteur, ENSEIGNEMENTS, AUDIOS, NIVEAUX, suiteDuNiveau, lienDe, DECOUVRIR_JESUS, DJ_FONDUS } from '../../donnees/contenu.js';
+import { nomAuteur, ENSEIGNEMENTS, AUDIOS, NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
 import { parcours } from '../../donnees/priere.js';
 import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
@@ -95,13 +95,9 @@ const dansTheme = (e, re) => re.test(simple(e.titre + ' ' + sujetDe(e.id) + ' ' 
 const nomDe = nomNiveau;
 
 // La leçon à faire : celle qu'on a ouverte sans la finir, sinon la suivante du niveau en cours, sinon la toute première.
-function maLecon(lus, p, dernier, profil) {
-  // Pour la personne qui découvre Jésus : ses leçons d'abord.
-  const l = profil === 'decouvre' && leconJesus(p, lus);
-  if (l) {
-    const x = DJ_FONDUS[l.jour] ? { type: 'ens', id: DJ_FONDUS[l.jour] } : { type: 'dj', n: l.jour };
-    return { x: { ...x, titre: l.titre }, ou: `Découvrir Jésus, ${l.jour} sur ${DECOUVRIR_JESUS.length}`, part: (l.jour - 1) / DECOUVRIR_JESUS.length, debut: l.jour === 1 };
-  }
+function maLecon(lus, p, dernier, m) {
+  // Sur un chemin vers la prière : ses enseignements d'abord.
+  if (m?.suivante) return { x: m.suivante, ou: `${m.titre}, ${m.rang} sur ${m.total}`, part: m.faits / m.total, debut: !m.faits };
   const suites = NIVEAUX.map((n) => ({ n, suite: suiteDuNiveau(n) })).map((y) => ({ ...y, reste: y.suite.filter((x) => !estFait(x, lus, p)) }));
   const ici = dernier && suites.find((y) => y.suite.some((x) => x.id === dernier));
   const y = (ici?.reste.length && ici) || suites.find((z) => z.reste.length && z.reste.length < z.suite.length) || suites.find((z) => z.reste.length);
@@ -129,7 +125,7 @@ function AncienParcours() {
 const CLE_CARTE = 'yeshaya:carte-ens-fermee', lireFermee = () => { try { return localStorage.getItem(CLE_CARTE); } catch { return null; } };
 function CarteLecon() {
   const [fermee, setFermee] = useState(lireFermee); useSignal(leJour);
-  const p = useSignal(parcours), { lus, dernier } = useSignal(lectures), m = maLecon(lus, p, dernier, useSignal(ouEnEsTu));
+  const p = useSignal(parcours), { lus, dernier } = useSignal(lectures), m = maLecon(lus, p, dernier, monChemin(useSignal(chemin)));
   if (!m || fermee === jourTexte()) return null;
   const { x, ou, part, debut } = m, fermer = () => { const j = jourTexte(); try { localStorage.setItem(CLE_CARTE, j); } catch { /* stockage indisponible */ } setFermee(j); };
   const { partie = 0, total } = repriseLecture(x.type === 'nc' ? 'nouveau-converti-' + x.n : x.type === 'dj' ? 'decouvrir-jesus-' + x.n : x.id) || {};

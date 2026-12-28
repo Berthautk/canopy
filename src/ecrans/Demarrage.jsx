@@ -1,9 +1,7 @@
 import { useState } from 'preact/hooks';
-import { Icone, LogoComplet, Embleme } from '../composants/Icone.jsx';
-import { REPONSES } from '../donnees/ouEnEsTu.js';
+import { LogoComplet } from '../composants/Icone.jsx';
 import { TextePolitique } from './Confidentialite.jsx';
 
-const CHOIX = [['decouvre', 'debut', 'prune', 'Je veux savoir qui il est'], ['nouveau', 'coeur', 'orange', 'Je veux bien commencer'], ['marche', 'marche', 'bleu', 'Je veux grandir chaque jour']];
 const PROMESSES = [
   '100 % gratuit',
   'Aucune publicité',
@@ -25,22 +23,9 @@ function Politique({ fermer }) {
     </div>);
 }
 
-// « Où en es-tu avec Jésus ? » : la réponse, ou le code de son berger, décide de l'accueil.
-export function PremierChoix({ choisir }) {
-  return (
-    <div class="premiere">
-      <Embleme carte class="premiere__logo" width="84" height="82" />
-      <h1>Où en es-tu avec Jésus ?</h1>
-      <p class="premiere__sous">Ta réponse prépare ton accueil.</p>
-      {CHOIX.map(([id, icone, couleur, texte]) => <button type="button" class="premiere__choix" onClick={() => choisir(id)}><i class={'carre carre--' + couleur} aria-hidden="true"><Icone nom={icone} taille={26} /></i><span><b>{REPONSES[id]}</b><small>{texte}</small></span><Icone nom="chevron" taille={22} trait={2.6} /></button>)}
-      <a class="premiere__code" href="#/accompagner/code"><Icone nom="cle" taille={21} /> J'ai reçu un code de mon berger</a>
-      <p class="premiere__pied">Tu pourras changer plus tard, dans Mon espace.</p>
-    </div>);
-}
-
-// Première ouverture : la vision de Yeshaya, puis nos engagements et l'accord. Ensuite vient « Où en es-tu avec Jésus ? ».
+// Première ouverture : la vision de Yeshaya, puis nos engagements et l'accord. Ensuite viennent les deux questions (Questions.jsx).
 // (L'ouverture animée est dans index.html.)
-export function Demarrage({ surCommencer, miseAJour }) {
+export function Demarrage({ surCommencer, miseAJour, ancien }) {
   const [etape, setEtape] = useState(miseAJour ? 'politique' : 'vision'), [politique, setPolitique] = useState(false);
   return (
     <div class="demarrage">
@@ -52,6 +37,7 @@ export function Demarrage({ surCommencer, miseAJour }) {
       </div>
       {etape === 'vision' ? (
         <div class="demarrage__bandeau carte demarrage__vision">
+          {ancien && <p class="demarrage__ancien"><b>Yeshaya a changé.</b> Tout ce que tu as fait est gardé.</p>}
           <h2>Notre vision</h2>
           <p>Conduire chaque personne à Jésus-Christ, l'affermir dans la foi, et en faire un disciple qui prie, qui grandit dans la sainteté et qui annonce l'Évangile autour de lui.</p>
           <p class="ligne__desc">Prière · Bible · Enseignements · Évangélisation · Jeux bibliques</p>

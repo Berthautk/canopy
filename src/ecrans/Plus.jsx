@@ -5,10 +5,8 @@ import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
 import { RendezVous } from './Accueil.jsx';
-import { ouEnEsTu, REPONSES } from '../donnees/ouEnEsTu.js';
-import { choisirReponse } from '../donnees/monAccueil.js';
+import { ouEnEsTu } from '../donnees/ouEnEsTu.js';
 import { ouvrirPlus } from '../composants/Navigation.jsx';
-import { notifier } from '../composants/Notification.jsx';
 import { niveauEnCours } from './grandir/Grandir.jsx';
 import { nomPas, pasDe } from './accompagner/Accompagner.jsx';
 import { lienDisciple } from '../donnees/suivi.js';
@@ -61,21 +59,7 @@ function Rappel({ utile }) {
     </section>);
 }
 
-// « Où en es-tu avec Jésus ? » : la réponse donnée à la première ouverture se change ici. L'accueil suit aussitôt. Le code d'un berger compte plus que la réponse :
-// quitter un parcours avec un berger demande une confirmation, et le carnet est gardé.
-function OuJEnSuis({ lien }) {
-  const rep = useSignal(ouEnEsTu), [ouvert, setOuvert] = useState(false), relie = lien?.mode === 'relie' || lien?.mode === 'attente', e = lien ? 'nouveau' : rep;
-  const choisir = async (id) => {
-    if (relie && id !== 'nouveau' && !confirm('Quitter le parcours avec ton berger ? Il ne verra plus tes réponses. Ton carnet reste sur ce téléphone.')) return;
-    await choisirReponse(id); setOuvert(false); notifier('Ton accueil est à jour.');
-  };
-  return <>
-    <button type="button" class="mq-ligne mq-ligne--carre" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)}><Carre image={P('marche')} /><span><b>Où j'en suis avec Jésus</b><small>{REPONSES[e] || 'Répondre'}</small></span><Icone nom="chevron" taille={20} /></button>
-    {ouvert && <div class="me-ou" role="radiogroup" aria-label="Où en es-tu avec Jésus ?">{Object.entries(REPONSES).map(([id, t]) => <button type="button" role="radio" aria-checked={e === id} onClick={() => choisir(id)}>{t}{e === id && <Icone nom="verifie" taille={20} />}</button>)}
-      <a class="premiere__code" href="#/accompagner/code"><Icone nom="cle" taille={20} /> J'ai reçu un code de mon berger</a></div>}
-  </>;
-}
-
+const REPONSE = { decouvre: 'Je suis en chemin', nouveau: 'Je viens de lui donner ma vie', marche: 'Je marche avec lui chaque jour' };
 export function Plus() {
   const p = useSignal(profil), lien = useSignal(lienDisciple), { lus = [], dernier } = useSignal(lectures), pa = useSignal(parcours);
   const jours = maSemaine({ aiPrie: useSignal(aiPrie), temps: useSignal(temps), activites: useSignal(activites) });
@@ -97,7 +81,7 @@ export function Plus() {
         <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `La Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
         <Ligne lien="grandir/enseignements" image={P('enseignements')} titre="Enseignements" texte={niveau ? `${niveau.nom} · ${niveau.faits} enseignement${s(niveau.faits)} terminé${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
         {lien && <Ligne lien="accompagner/disciple" image={P('debut')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
-        <OuJEnSuis lien={lien} />
+        <Ligne lien="ma-paix" image={P('marche')} titre="Ma paix avec Jésus" texte={REPONSE[ouEnEsTu.valeur] || 'Répondre aux deux questions'} />
         <Ligne lien="jouer/badges" image={P('jeux')} titre="Jeux" texte={`${badges} badge${s(badges)} sur ${BADGES.length}`} part={badges / BADGES.length} />
       </section>
       <section class="pj-bloc">

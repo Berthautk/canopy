@@ -15,13 +15,13 @@ const mots = (t) => (t || '').split(/\s+/).filter(Boolean).length;
 
 // Atelier : écrire son témoignage en trois parties (avant, rencontre, après), l'écouter et le partager.
 export function MonTemoignage() {
-  const [t, setT] = useState({ avant: '', rencontre: '', apres: '' });
+  const [t, setT] = useState({ avant: '', rencontre: '', apres: '', libre: '' });
   const [charge, setCharge] = useState(false);
   useEffect(() => { get(CLE).then((x) => { if (x) setT(x); setCharge(true); }).catch(() => setCharge(true)); }, []);
   const maj = (k, v) => { const n = { ...t, [k]: v }; setT(n); set(CLE, n).catch(() => {}); };
-  const total = mots(t.avant) + mots(t.rencontre) + mots(t.apres);
+  const total = mots(t.libre) + mots(t.avant) + mots(t.rencontre) + mots(t.apres);
   const minutes = total / 130;
-  const texte = PARTIES.map((p) => t[p.cle].trim()).filter(Boolean).join('\n\n');
+  const texte = [t.libre, ...PARTIES.map((p) => t[p.cle])].map((x) => (x || '').trim()).filter(Boolean).join('\n\n');
   return (
     <div class="page">
       <div class="theme-hero"><img src="/assets/temoignage/temoignage-au-micro.webp" alt="" />
@@ -32,6 +32,10 @@ export function MonTemoignage() {
         ...PARTIES.map((p) => ({ texte: `${p.titre}\n${p.aide}` })),
       ]} />
       <p class="guide-phase" style="margin-top:12px"><Icone nom="info" taille={18} /><span>Ce que tu écris reste sur ton téléphone, sauf si tu choisis de nous l'envoyer. Vise environ 400 mots : trois minutes, le temps d'un trajet ou d'un café.</span></p>
+      {t.libre && <section class="carte bloc">
+        <h3 style="margin-top:0">Comment j'ai donné ma vie à Jésus</h3>
+        <textarea class="champ champ--zone" rows={6} aria-label="Comment j'ai donné ma vie à Jésus" value={t.libre} onInput={(e) => maj('libre', e.currentTarget.value)} />
+      </section>}
       {PARTIES.map((p) => (
         <section class="carte bloc">
           <h3 style="margin-top:0">{p.titre}</h3>
@@ -45,7 +49,7 @@ export function MonTemoignage() {
         <p style="margin:0"><b>{total} mot{total > 1 ? 's' : ''}</b>{total > 0 && <> · {minutes < 1 ? 'moins d\'une minute' : 'environ ' + Math.round(minutes) + ' min'} à l'oral</>}</p>
         {minutes > 4 && <p class="ligne__desc">Un peu long : essaie de garder l'essentiel pour rester autour de trois minutes.</p>}
       </section>
-      {texte && <BarreEcoute id="mon-temoignage" titre="Écouter mon témoignage" blocs={PARTIES.map((p) => ({ texte: t[p.cle] || ' ' }))} />}
+      {texte && <BarreEcoute id="mon-temoignage" titre="Écouter mon témoignage" blocs={[{ texte: t.libre || ' ' }, ...PARTIES.map((p) => ({ texte: t[p.cle] || ' ' }))]} />}
       {texte && <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => partager({ titre: 'Mon témoignage', texte, chemin: 'evangeliser' })}><Icone nom="partager" taille={18} /> Partager mon témoignage</button>}
       {texte && <a class="bouton bouton--or" style="width:100%;margin-top:8px" href="#/ecrire?sujet=temoignage"><Icone nom="etoile" taille={18} /> L'envoyer à l'équipe de Yeshaya</a>}
       <h2 class="titre-section">Pour t'inspirer</h2>

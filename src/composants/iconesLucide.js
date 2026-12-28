@@ -131,4 +131,6 @@ export const LUCIDE = {
   // Dans le code des maquettes : les mains qui prient, et « Méditer » (une Bible avec un cœur, jamais de posture de yoga).
   'priere': '<path d="M11.7 3.2c-.9-.3-1.6.2-1.8 1.1L8.7 10l-3.6 5.4c-.3.5-.3 1 0 1.5l1.8 2.9c.3.5.9.7 1.4.4l2.4-1.6c.8-.5 1.3-1.4 1.3-2.4V3.2zM12.3 3.2c.9-.3 1.6.2 1.8 1.1l1.2 5.7 3.6 5.4c.3.5.3 1 0 1.5l-1.8 2.9c-.3.5-.9.7-1.4.4l-2.4-1.6c-.8-.5-1.3-1.4-1.3-2.4"/>',
   'mediter': '<path d="M12 11.5C10 10 6.5 9.5 3 10v10c3.5-.5 7 0 9 1.5 2-1.5 5.5-2 9-1.5V10c-3.5-.5-7 0-9 1.5v10"/><path fill="currentColor" stroke="none" d="M12 8.5C9.5 6.8 8.2 5.6 8.2 4c0-1.2.9-2.1 2-2.1.8 0 1.4.4 1.8 1.1.4-.7 1-1.1 1.8-1.1 1.1 0 2 .9 2 2.1 0 1.6-1.3 2.8-3.8 4.5z"/>',
+  'question': '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
+  'revenir': '<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',
 };

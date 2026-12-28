@@ -5,6 +5,7 @@ import { Icone } from '../../composants/Icone.jsx';
 import { LeconEnEtapes } from '../../composants/Lecteur.jsx';
 import { PassageCite } from './Priere.jsx';
 import { aller } from '../../outils/routeur.js';
+import { chemin, MEDITATIONS_OUVERTES } from '../../donnees/paix.js';
 import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passageMedite, estSousTitre, texteLecon, THEMES, rangFiche } from '../../donnees/priereDuJour.js';
 
 // La leçon du jour en écrans : un sous-titre commence une nouvelle étape, puis vient le défi.
@@ -28,15 +29,17 @@ export function LeconPaul({ n }) {
   const num = n === 'aujourdhui' || !n ? numeroDuJour() || 1 : Number(n);
   const [f, setF] = useState(undefined);
   useEffect(() => { setF(undefined); let actif = true; chargerJour(num).then((x) => actif && setF(x || null)).catch(() => actif && setF(null)); return () => { actif = false; }; }, [num]);
-  if (num > Math.max(1, joursEcoules())) return <div class="page"><p class="ligne__desc">Cet enseignement n'est pas encore disponible.</p></div>;
+  // Dans le chemin « Revenir à Jésus », trois méditations de consolation s'ouvrent avant leur date.
+  const avance = num > Math.max(1, joursEcoules());
+  if (avance && !(chemin.valeur.peine && MEDITATIONS_OUVERTES.includes(num))) return <div class="page"><p class="ligne__desc">Cet enseignement n'est pas encore disponible.</p></div>;
   if (f === undefined) return <div class="page"><p class="verset__attente">Chargement de l'enseignement du jour…</p></div>;
   if (!aLecon(f)) return (
     <div class="page"><p class="ligne__desc">L'enseignement de ce jour n'est pas encore écrit.</p>
       <a class="bouton bouton--contour" href="#/grandir">Voir les enseignements</a></div>);
   const passages = passageMedite(f);
   const aujourdhui = f.jour === (numeroDuJour() || 1);
-  return <LeconEnEtapes key={num} id={'lecon-paul-' + num} image="/assets/photos/prier-colline-soleil.webp" haut={'Enseignement du jour · ' + dateLongue(f.jour)} titre={f.lecon.titre}
-    priere={() => aller('priere/jour/' + (aujourdhui ? 'aujourdhui' : f.jour))}
+  return <LeconEnEtapes key={num} id={'lecon-paul-' + num} image="/assets/photos/prier-colline-soleil.webp" haut={avance ? 'Dieu console' : 'Enseignement du jour · ' + dateLongue(f.jour)} titre={f.lecon.titre}
+    priere={avance ? undefined : () => aller('priere/jour/' + (aujourdhui ? 'aujourdhui' : f.jour))}
     etapes={[{ nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><div class="passage-du-jour"><PassageCite reference={r} /></div></div> })) }, ...etapesLecon(f)]} />;
 }
 
