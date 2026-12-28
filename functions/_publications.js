@@ -12,6 +12,15 @@ export const SCHEMAS = [
     complet INTEGER NOT NULL DEFAULT 0, cree TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS media_morceaux (id TEXT NOT NULL, n INTEGER NOT NULL, donnees BLOB NOT NULL, PRIMARY KEY (id, n))`,
 ];
+// L'aperçu montre les annonces et les témoignages en ligne : une simple lecture publique (GET, sans mot de passe). Il ne peut rien y écrire.
+const EN_LIGNE = 'https://yeshaya.pages.dev';
+export const estApercu = (request) => new URL(request.url).hostname.endsWith('.yeshaya.pages.dev');
+export async function lireEnLigne(request) {
+  const u = new URL(request.url), range = request.headers.get('range');
+  const r = await fetch(EN_LIGNE + u.pathname, { headers: range ? { range } : {} });
+  const h = new Headers(); for (const k of ['content-type', 'content-length', 'content-range', 'accept-ranges', 'cache-control', 'x-content-type-options']) if (r.headers.get(k)) h.set(k, r.headers.get(k));
+  return new Response(r.body, { status: r.status, headers: h });
+}
 export async function preparer(db) { await db.batch(SCHEMAS.map((s) => db.prepare(s))); }
 
 export const GENRES = ['temoignage', 'annonce'];

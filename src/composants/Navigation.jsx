@@ -1,11 +1,8 @@
-import { lireDisciples } from '../donnees/carnet.js';
 import { useState, useEffect, useRef, useLayoutEffect } from 'preact/hooks';
-import { Icone, Vignette } from './Icone.jsx';
+import { Icone } from './Icone.jsx';
 import { route, viaOnglet, provenance } from '../outils/routeur.js';
 import { useSignal, signal } from '../outils/signal.js';
 import { numeroEns } from '../donnees/contenu.js';
-import { chercherBesoin } from '../donnees/chercherBesoin.js';
-import { simplifier } from '../bible/references.js';
 
 // Navigation façon « grande app » : 4 boutons en bas + ⋮, une petite barre de rubriques au-dessus du bouton actif
 // (on la tire vers le haut pour tout voir, vers le bas pour la cacher), et une grille « Plus » qui permet de
@@ -55,52 +52,7 @@ export const RUBRIQUES = {
   ] },
 };
 
-// Le panneau « Plus » : quatre groupes, l'essentiel d'abord, l'application en petit tout en bas.
-// [id, icône, libellé, route, mots que la recherche reconnaît en plus du libellé]
-const DEMANDER = ['demander', 'coeur', 'Demander la prière', 'priere/demander', 'fardeau aide besoin sujet malade'];
-const GROUPES = [
-  ['Servir les autres', [
-    ['accompagner', 'groupe', 'Accompagner', 'accompagner', 'nouveau converti berger suivi disciple affermissement'],
-    ['evangeliser', 'evangeliser', 'Évangéliser', 'evangeliser', 'evangile evangelisation temoigner methodes parler jesus'],
-    ['proche', 'groupe', 'Prier pour un proche', 'priere/pour-quelqu-un', 'priere famille ami malade intercession'],
-    ['couple', 'coeur', 'Prier en couple', 'priere/couple', 'priere couple mari femme epoux epouse mariage famille ensemble un jour une priere'],
-    ['temoignages', 'radio', 'Témoignages à écouter', 'evangeliser/rubrique/temoignages', 'videos vies changees'],
-    ['disciples', 'groupe', 'Mes disciples', 'accompagner/encadreur', 'berger suivi'],
-  ]],
-  ['Grandir chaque jour', [
-    ['plan', 'calendrier', 'Plan Bible 1\u00a0an', 'bible/plan', 'lecture lire annee'],
-    ['meditation', 'mediter', 'Méditation', 'bible/meditation', 'mediter parole jour'],
-    ['jeune', 'lune', 'Jeûne', 'priere/jeune', 'jeuner priere'],
-    ['retraite', 'soleil', 'Retraite', 'priere/retraite', 'retraite spirituelle silence seul isoler desert priere'],
-    ['ecouter', 'casque', 'Écouter', 'ecouter', 'audio son voix'],
-    ['jeux', 'jeu', 'Jeux', 'jouer', 'jouer quiz enfants famille'],
-    ['equilibre', 'balance', 'Mon équilibre', 'equilibre', 'rythme rappels emploi temps objectifs'],
-  ]],
-  ['Pour moi', [
-    ['journal', 'note', 'Mon journal', 'priere/journal', 'notes ecrire'],
-    ['favoris', 'surligner', 'Mes favoris', 'bible/ressources', 'versets gardes surlignes notes'],
-    ['fidelite', 'flamme', 'Mon historique', 'fidelite', 'fidelite historique progres commence termine'],
-    ['espace', 'cible', 'Mon espace', 'plus', 'profil parcours'],
-  ]],
-];
-const APPLICATION = [
-  ['reglages', 'reglages', 'Réglages et aide', 'parametres', 'aide parametres notifications voix texte theme sombre photo'],
-  ['telephone', 'telecharger', 'Installer l\'application', 'telechargements', 'telecharger telechargements hors ligne internet'],
-  ['nouveautes', 'cloche', 'Nouveautés', 'nouveautes', ''],
-  ['annonces', 'annonce', 'Annonces', 'annonces', 'nouvelles rendez vous'],
-  ['partager', 'partager', 'Partager Yeshaya', 'partager', 'envoyer app application inviter video lien'],
-  ['ecrire', 'info', 'Nous écrire', 'ecrire', 'contact message whatsapp aide berger accompagnement conseil bible livre manuel témoignage'],
-  ['apropos', 'info', 'À propos', 'a-propos', 'qui sommes nous'],
-  ['confid', 'cadenas', 'Confidentialité', 'confidentialite', 'donnees'],
-];
-// Les icônes fines du panneau « Plus ».
-const IMAGES = { accompagner: 'accompagner', evangeliser: 'evangeliser', jeux: 'jeux', ecouter: 'ecouter', plan: 'plan-bible', meditation: 'meditation', jeune: 'jeune', proche: 'prier-proche', couple: 'groupe', equilibre: 'equilibre', islam: 'islam',
-  temoignages: 'temoignages', annonces: 'annonces', nouveautes: 'nouveautes', disciples: 'disciples', journal: 'journal', demander: 'demander-priere', favoris: 'favoris', telephone: 'installer', espace: 'mon-espace', reglages: 'reglages', partager: 'partager', ecrire: 'nous-ecrire', apropos: 'a-propos', confid: 'confidentialite' };
-const imageDe = (id) => 'f-' + (IMAGES[id] || id);
-const CASES = [DEMANDER, ...GROUPES.flatMap(([, l]) => l), ...APPLICATION];
-const SIMPLE = Object.fromEntries(CASES.map((x) => [x[0], x]));
 const DEFAUT = ['accueil', 'priere', 'bible', 'grandir'];
-const CLE = 'yeshaya:barre-du-bas';
 // Les quatre onglets sont les mêmes pour tout le monde (on peut s'entraider et s'expliquer plus facilement).
 const barre = signal(DEFAUT);
 // Accueil, Prière, Bible, Leçons et Évangéliser n'ont plus de petite barre : tout est sur la page.
@@ -108,9 +60,6 @@ const SANS_PETITE_BARRE = ['accueil', 'priere', 'bible', 'grandir', 'evangeliser
 
 // Mode « concentré » : un écran de prière ou d'enseignement en plein écran cache toute la navigation.
 export const concentre = signal(0);
-// Ouvrir le panneau de recherche, avec toutes les rubriques, depuis la page « Plus » ou Mon espace.
-const demandePlus = signal(0);
-export const ouvrirPlus = () => { demandePlus.valeur = demandePlus.valeur + 1; };
 
 // Onglet et rubrique de la page ouverte.
 const debut = (chemin, r) => chemin === r || chemin.startsWith(r + '/') || chemin.startsWith(r + '?') || (r.endsWith('-') && chemin.startsWith(r));
@@ -145,78 +94,9 @@ export function ouvrirRoute(r, ancre) {
   if (location.hash === h) { if (!ancre) scrollTo({ top: 0, behavior: 'smooth' }); montrer(); } else { location.hash = h; montrer(); }
 }
 
-// La recherche du panneau : les rubriques, puis les versets, prières et enseignements qui répondent au mot écrit.
-const motsDe = (t) => simplifier(t).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((m) => m.length > 2);
-const ONGLETS_CHERCHES = [['priere', 'Prière', 'prier'], ['bible', 'Bible', 'verset lire parole livre'], ['grandir', 'Enseignements', 'enseignements lecon formation grandir']]
-  .map(([id, nom, m]) => ({ nom, lien: RUBRIQUES[id].route, image: 'f-' + { priere: 'priere', bible: 'bible', grandir: 'enseignements' }[id], mots: motsDe(nom + ' ' + m) }));
-function chercherPartout(texte) {
-  const q = motsDe(texte); if (!q.length) return null;
-  const disciples = lireDisciples().length > 0;
-  const rubriques = [...ONGLETS_CHERCHES, ...CASES.filter((x) => x[3] && (x[0] !== 'disciples' || disciples)).map((x) => ({ nom: x[2], lien: x[3], image: imageDe(x[0]), mots: motsDe(x[2] + ' ' + x[4]), titre: motsDe(x[2]) }))]
-    .map((x) => ({ ...x, note: q.reduce((n, m) => n + ((x.titre || x.mots).some((t) => t.startsWith(m)) ? 2 : x.mots.some((t) => t.startsWith(m) || (t.length > 4 && m.startsWith(t))) ? 1 : 0), 0) }))
-    .filter((x) => x.note).sort((a, b) => b.note - a.note).slice(0, 4);
-  const c = chercherBesoin(texte) || {}, sans = (l) => l.slice(2);   // les liens de la recherche commencent par « #/ »
-  const groupes = [
-    ['Rubriques', rubriques],
-    ['Dans la Bible', c.versets ? [{ nom: c.versets.objet.titre, aide: 'Des versets sur ce sujet', lien: sans(c.versets.lien), image: 'f-bible' }] : []],
-    ['Prières', (c.prieres || []).map((x) => ({ nom: x.objet.nom_court || x.objet.titre, aide: 'Un sujet pour prier', lien: sans(x.lien), image: 'f-priere' }))],
-    // Les réponses aux mensonges (« Mensonge : … ») viennent après les autres enseignements.
-    ['Enseignements', [...(c.enseignements || [])].sort((a, b) => /^Mensonge/.test(a.objet.titre) - /^Mensonge/.test(b.objet.titre)).map((x) => ({ nom: x.objet.titre, aide: 'À lire ou à écouter', lien: sans(x.lien), image: x.objet.image || 'f-enseignements' }))],
-  ].filter(([, l]) => l.length);
-  return { groupes };
-}
-
-function Plus({ ouvert, fermer }) {
-  const [q, setQ] = useState(''), feuille = useRef(null);
-  useEffect(() => { if (!ouvert) return; const k = (e) => e.key === 'Escape' && fermer(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [ouvert]);
-  // À chaque ouverture, le panneau repart du haut, sans l'ancienne recherche.
-  useEffect(() => { if (ouvert) { setQ(''); feuille.current?.scrollTo(0, 0); } }, [ouvert]);
-  const ouvrir = (r) => { document.activeElement?.blur(); fermer(); ouvrirRoute(r); };
-  const choisir = (id) => {
-    ouvrir(SIMPLE[id][3]);
-  };
-  const res = ouvert ? chercherPartout(q) : null;
-  const demander = (
-    <button class="plus-prier" onClick={() => choisir('demander')}><Vignette image={imageDe('demander')} />
-      <span><b>Un fardeau ? Nous prions pour toi</b><small>Demander la prière</small></span><Icone nom="chevron" taille={20} /></button>);
-  return (
-    <>
-      <div class={'plus-voile' + (ouvert ? ' plus-voile--ouvert' : '')} onClick={fermer} />
-      <div ref={feuille} class={'plus-feuille' + (ouvert ? ' plus-feuille--ouverte' : '') + (res ? ' plus-feuille--cherche' : '')} role="dialog" aria-modal="true" aria-label="Tout Yeshaya" aria-hidden={!ouvert}>
-        <div class="plus-feuille__poignee" aria-hidden="true"><i /></div>
-        <div class="plus-feuille__tete">
-          <h2>Tout Yeshaya</h2>
-          <button class="plus-feuille__fermer" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
-        </div>
-        <form class="ba-cherche plus-cherche" role="search" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur(); }}>
-          <Icone nom="recherche" taille={20} />
-          <input type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder="Peur, mariage, jeûne…" aria-label="Chercher dans Yeshaya" enterkeyhint="search" />
-          <button type="submit">Chercher</button>
-        </form>
-        {res ? <div class="plus-resultats" aria-live="polite">
-          {!res.groupes.length && <p>Rien trouvé pour « {q.trim()} ». Essaie un mot plus simple, par exemple : peur, pardon, famille.</p>}
-          {res.groupes.map(([t, l]) => <section><h3>{t}</h3>{l.map((x) => (
-            <button class="mq-ligne" onClick={() => ouvrir(x.lien)}><Vignette image={x.image} /><span><b>{x.nom}</b>{x.aide && <small>{x.aide}</small>}</span><Icone nom="chevron" taille={20} /></button>))}</section>)}
-          {demander}
-        </div> : <>
-          {demander}
-          <div class="plus-grille">
-            {GROUPES.map(([g, l]) => <><h3>{g}</h3>{l.filter((x) => x[0] !== 'disciples' || lireDisciples().length > 0).map(([id, , nom]) => (
-              <button class="plus-grille__el" onClick={() => choisir(id)}><span class="plus-grille__ic"><Icone nom={imageDe(id)} taille={29} /></span><span>{nom}</span></button>))}</>)}
-            <h3>L'application</h3>
-          </div>
-          <div class="plus-app">{APPLICATION.map(([id, , nom]) => <button onClick={() => choisir(id)}><Icone nom={imageDe(id)} taille={24} /><span>{nom}</span></button>)}</div>
-        </>}
-      </div>
-    </>
-  );
-}
-
 export function BarreOnglets({ actif }) {
   const r = useSignal(route), b = useSignal(barre), c = useSignal(concentre);
   const [etat, setEtat] = useState('ligne');   // ligne | ouvert | cache
-  const [plus, setPlus] = useState(false);
-  useEffect(() => demandePlus.abonner(() => setPlus(true)), []);
   const pile = useRef(null), ligne = useRef(null), feuille = useRef(null), glisse = useRef(0);
   const onglet = RUBRIQUES[actif] ? actif : null;
   // Pendant la lecture de la Bible, la petite barre se range dans la bande du haut (menu ⋮) : le texte respire.
@@ -275,7 +155,6 @@ export function BarreOnglets({ actif }) {
   const allerSub = (s) => { if (Date.now() < glisse.current) return; setEtat('ligne'); ouvrirRoute(s[4], s[6]); };
   const toucherOnglet = (id, e) => {
     e.preventDefault();
-    if (SIMPLE[id]) { ouvrirRoute(SIMPLE[id][3]); return; }
     // Toucher le bouton déjà actif : la petite barre s'ouvre, puis se referme.
     if (id === onglet && t && r.chemin === RUBRIQUES[id].route) { setEtat((s) => s === 'cache' ? 'ligne' : s === 'ligne' ? 'ouvert' : 'ligne'); return; }
     setEtat('ligne'); ouvrirRoute(RUBRIQUES[id].route);
@@ -312,14 +191,13 @@ export function BarreOnglets({ actif }) {
         )}
         <nav class="onglets" aria-label="Navigation principale">
           {b.map((id) => {
-            const R = RUBRIQUES[id], S = SIMPLE[id];
-            const on = R ? actif === id : S && S[3] && debut(r.chemin, S[3]);
+            const R = RUBRIQUES[id], on = actif === id;
             return (
-              <a class="onglet" href={'#/' + (R ? R.route : S[3] || 'accueil')} onClick={(e) => toucherOnglet(id, e)} aria-current={on ? 'page' : undefined}>
+              <a class="onglet" href={'#/' + R.route} onClick={(e) => toucherOnglet(id, e)} aria-current={on ? 'page' : undefined}>
                 <span class="onglet__ic">{ICONES_BARRE[id]
                   ? <Icone nom={ICONES_BARRE[id]} taille={22} />
-                  : <Glyphe nom={R ? R.icone : S[1]} taille={22} />}</span>
-                <span class="onglet__lib">{R ? R.libelle : S[2]}</span>
+                  : <Glyphe nom={R.icone} taille={22} />}</span>
+                <span class="onglet__lib">{R.libelle}</span>
               </a>
             );
           })}
@@ -329,7 +207,6 @@ export function BarreOnglets({ actif }) {
           </a>
         </nav>
       </div>
-      <Plus ouvert={plus} fermer={() => setPlus(false)} />
     </>
   );
 }

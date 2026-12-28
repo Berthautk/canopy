@@ -10,7 +10,7 @@ import { discret, reglerDiscret, cacherMaintenant } from '../donnees/discret.js'
 import { FormulaireDiscret } from '../composants/FormulaireDiscret.jsx';
 import { Avatar } from '../composants/Avatar.jsx';
 import { notifier } from '../composants/Notification.jsx';
-import { telechargerSauvegarde, partagerSauvegarde, lireSauvegarde, restaurer, libelle, derniereSauvegarde } from '../donnees/sauvegarde.js';
+import { telechargerSauvegarde, partagerSauvegarde, lireSauvegarde, restaurer, libelle, derniereSauvegarde, rappelerPlusTard } from '../donnees/sauvegarde.js';
 
 // Voix de lecture : femme ou homme, ou une voix précise du téléphone. Le choix vaut pour toute l'application.
 function ChoixVoix({ r }) {
@@ -92,6 +92,7 @@ function MesDonnees() {
 
 // Page à part, ouverte depuis « Mon espace » : sauvegarder, restaurer. (Aussi dans les Paramètres.)
 export function Sauvegarde() {
+  useEffect(rappelerPlusTard, []);   // la page est ouverte : le petit rappel de Mon espace attendra un mois
   return (
     <div class="page mq me">
       <p class="me-intro">Yeshaya n'a pas de compte : tes notes, ton journal et tes progrès sont gardés seulement sur ce téléphone. Fais un fichier de sauvegarde et garde-le ailleurs, par exemple en te l'envoyant sur WhatsApp.</p>
@@ -162,7 +163,6 @@ function ModeDiscret() {
   const [change, setChange] = useState('');
   return (
     <div class="carte param-bloc">
-      <div class="param-bloc__titre"><span class="ligne__icone"><Icone nom="oeil" /></span> Mode discret</div>
       <p class="ligne__desc">Pour cacher que tu utilises Yeshaya. Un bouton cache l'application derrière une calculatrice. <b>Rien n'est effacé</b> : tape ton code puis « = » et tu retrouves tout, exactement comme avant.</p>
       {d.actif ? <>
         <p class="ligne__desc"><Icone nom="verifie" taille={15} /> Mode discret actif. Un petit œil barré apparaît dans l'application : touche-le pour tout cacher.</p>
@@ -182,17 +182,38 @@ function ModeDiscret() {
   );
 }
 
-export function Parametres() {
-  const r = useSignal(reglages);
-  const [persistant, setPersistant] = useState(null);
-  useEffect(() => { navigator.storage?.persisted?.().then(setPersistant).catch(() => {}); }, []);
+// « Réglages et aide » : une liste courte, chaque ligne ouvre sa propre page.
+export const REGLAGES = { profil: 'Mon profil', affichage: 'Affichage', voix: 'Lecture à voix haute', discret: 'Mode discret', donnees: 'Mes données et sauvegarde' };
+const avecDiscret = () => !VERSION_PLAY || discret.valeur.actif;
+const NOMS_TAILLE = { normal: 'normal', grand: 'grand', 'tres-grand': 'très grand' }, NOMS_THEME = Object.fromEntries(THEMES);
 
+export function Parametres() {
+  const r = useSignal(reglages), p = useSignal(profil), d = useSignal(discret), sauve = derniereSauvegarde();
+  const lignes = [
+    ['parametres/profil', 'mon-espace', 'rose', 'Mon profil', p.prenom || 'Mon prénom et ma photo'],
+    ['parametres/affichage', 'texte', 'orange', 'Affichage', `Texte ${NOMS_TAILLE[r.taille || 'normal']}, thème ${NOMS_THEME[r.theme || 'auto'].toLowerCase()}`],
+    ['parametres/voix', 'casque', 'bleu', 'Lecture à voix haute', 'La voix et la couleur des mots'],
+    avecDiscret() && ['parametres/discret', 'oeil', 'ardoise', 'Mode discret', d.actif ? 'Activé' : "Cacher l'application"],
+    ['parametres/donnees', 'sauvegarde', 'vert', 'Mes données et sauvegarde', sauve ? 'Sauvegardé le ' + sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }) : 'Garder ou retrouver mes progrès'],
+    ['telechargements', 'installer', 'prune', 'Installer Yeshaya', "Sur ton téléphone, même sans internet"],
+    ['ecrire', 'nous-ecrire', 'rose', 'Nous écrire', 'Une question, un problème, une idée'],
+    ['confidentialite', 'confidentialite', 'prune', 'Confidentialité', 'Ce qui reste sur ton téléphone'],
+    ['a-propos', 'a-propos', 'bleu', 'À propos', `Version ${__VERSION__}, nouveautés, crédits`],
+    !VERSION_PLAY && ['admin', 'cle', 'ardoise', 'Espace des responsables', "Réservé à l'équipe de Yeshaya"],
+  ].filter(Boolean);
   return (
     <div class="page mq reg">
-      <h2 class="titre-section">Mon profil</h2>
-      <MonProfil />
+      <nav class="mn-bloc" aria-label="Réglages et aide">
+        {lignes.map(([l, ic, c, t, x]) => <a class="mq-ligne mq-ligne--carre" href={'#/' + l}><i class={'carre carre--' + c}><Icone nom={ic} taille={22} /></i><span><b>{t}</b><small>{x}</small></span><Icone nom="chevron" taille={22} /></a>)}
+      </nav>
+    </div>
+  );
+}
 
-      <h2 class="titre-section">Affichage</h2>
+function Affichage() {
+  const r = useSignal(reglages);
+  return (
+    <>
       <div class="carte param-bloc">
         <div class="param-bloc__titre"><span class="ligne__icone"><Icone nom="texte" /></span> Taille du texte</div>
         <Segments libelle="Taille du texte" options={TAILLES} valeur={r.taille} surChoix={(taille) => modifierReglages({ taille })} />
@@ -203,9 +224,12 @@ export function Parametres() {
         <Segments libelle="Thème" options={THEMES} valeur={r.theme} surChoix={(theme) => modifierReglages({ theme })} />
         <p class="ligne__desc" style="margin-top:8px">« Auto » suit le réglage de ton téléphone.</p>
       </div>
-
+    </>);
+}
+function Voix() {
+  const r = useSignal(reglages);
+  return (
       <div class="carte param-bloc">
-        <div class="param-bloc__titre"><span class="ligne__icone"><Icone nom="lecture" /></span> Lecture à voix haute</div>
         <ChoixVoix r={r} />
         <p class="ligne__desc" style="margin:14px 0 8px">Pendant que la voix lit, le texte change de couleur au fur et à mesure.</p>
         <Segments libelle="Suivi du texte" options={[['mot', 'Mot par mot'], ['paragraphe', 'Paragraphe']]} valeur={r.suivi} surChoix={(suivi) => modifierReglages({ suivi })} />
@@ -218,11 +242,12 @@ export function Parametres() {
         </div>
         <p class="param-apercu">« <span style={{ color: 'var(--mot-lu)' }}>Car Dieu a tant</span> <mark style={{ background: 'var(--mot-fond)', color: 'var(--mot-texte)', borderRadius: '4px', padding: '0 2px' }}>aimé</mark> le monde… »</p>
       </div>
-
-      {(!VERSION_PLAY || discret.valeur.actif) && <><h2 class="titre-section">Discrétion</h2>
-      <ModeDiscret /></>}
-
-      <h2 class="titre-section">Mes données</h2>
+  );
+}
+function Donnees() {
+  const r = useSignal(reglages), [persistant, setPersistant] = useState(null);
+  useEffect(() => { navigator.storage?.persisted?.().then(setPersistant).catch(() => {}); }, []);
+  return (
       <div class="liste">
         <MesDonnees />
         <div class="carte param-bloc">
@@ -234,14 +259,8 @@ export function Parametres() {
           <a class="lien" href="#/confidentialite" style="display:inline-block;margin-top:8px">Lire la politique de confidentialité</a>
         </div>
       </div>
-
-      <h2 class="titre-section">Aide</h2>
-      <nav class="mn-bloc" aria-label="Aide">
-        {[['telechargements', 'installer', 'vert', 'Installer et télécharger', "Yeshaya sur ton téléphone, même sans internet"], ['nouveautes', 'nouveautes', 'orange', 'Nouveautés', "Ce qui a changé dans l'application"],
-          ['ecrire', 'nous-ecrire', 'rose', 'Nous écrire', "Une question, un problème, une idée"], ['a-propos', 'a-propos', 'bleu', 'À propos de Yeshaya', `Version ${__VERSION__}, principes, crédits`],
-          ['confidentialite', 'confidentialite', 'prune', 'Confidentialité', 'Ce qui reste sur ton téléphone'], !VERSION_PLAY && ['admin', 'cle', 'ardoise', 'Espace des responsables', "Réservé à l'équipe de Yeshaya"]].filter(Boolean)
-          .map(([l, ic, c, t, d]) => <a class="mq-ligne mq-ligne--carre" href={'#/' + l}><i class={'carre carre--' + c}><Icone nom={ic} taille={22} /></i><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={22} /></a>)}
-      </nav>
-    </div>
   );
+}
+export function PageReglage({ id }) {
+  return <div class="page mq reg reg--page">{{ profil: <MonProfil />, affichage: <Affichage />, voix: <Voix />, discret: <ModeDiscret />, donnees: <Donnees /> }[id]}</div>;
 }

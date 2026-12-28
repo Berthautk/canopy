@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
-import { BarreOnglets, ouvrirPlus } from './composants/Navigation.jsx';
+import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { FeuillePartage } from './composants/PartagerVerset.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
@@ -10,12 +10,13 @@ import { depart, avancerDepart, repondrePaix, CHEMINS } from './donnees/paix.js'
 import { EntreeCode, TrouverBerger } from './ecrans/accompagner/Entree.jsx';
 import { AjouterDisciple } from './ecrans/accompagner/Berger.jsx';
 import { lireDisciples } from './donnees/carnet.js';
-import { Accueil } from './ecrans/Accueil.jsx';
+import { Accueil, RendezVous } from './ecrans/Accueil.jsx';
 import { Plus } from './ecrans/Plus.jsx';
 import { PartagerApp } from './ecrans/PartagerApp.jsx';
 import { Publications } from './ecrans/Publications.jsx';
 import { Nouveautes } from './ecrans/Nouveautes.jsx';
-import { Parametres, Sauvegarde } from './ecrans/Parametres.jsx';
+import { Parametres, PageReglage, REGLAGES, Sauvegarde } from './ecrans/Parametres.jsx';
+import { Chercher } from './ecrans/Chercher.jsx';
 import { MessageAudio } from './ecrans/evangeliser/MessageAudio.jsx';
 import { FormationBerger } from './ecrans/accompagner/Formation.jsx';
 import { APropos } from './ecrans/APropos.jsx';
@@ -94,7 +95,8 @@ const A_VENIR = {
 
 // Titre de la barre secondaire (avec bouton retour) selon l'écran.
 function titre([a, b, c, d]) {
-  if (a === 'parametres') return 'Réglages et aide';
+  if (a === 'parametres') return REGLAGES[b] || 'Réglages et aide';
+  if (a === 'chercher') return 'Chercher';
   if (a === 'a-propos') return 'À propos de Yeshaya';
   if (a === 'nouveautes') return 'Nouveautés';
   if (a === 'temoignages') return b ? 'Témoignage' : "Témoignages de l'équipe";
@@ -103,7 +105,7 @@ function titre([a, b, c, d]) {
   if (a === 'plus') return 'Mon espace';
   if (a === 'partager') return 'Partager Yeshaya';
   if (a === 'sauvegarde') return 'Sauvegarder mes progrès';
-  if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon équilibre avec Dieu';
+  if (a === 'equilibre') return b === 'rappels' ? 'Mes rappels' : 'Mon rythme et mes rappels';
   if (a === 'disciple') return { defi: 'Défi de 21 jours', verset: 'Le verset de la semaine', temoignages: 'Mes témoignages', cinq: 'Ma liste des 5' }[b] || 'Mes outils de disciple';
   if (a === 'orizon') return 'Ton parcours déménage';
   if (a === 'confidentialite') return 'Confidentialité';
@@ -123,7 +125,7 @@ function titre([a, b, c, d]) {
   if (a === 'jouer') return { ...TITRES_JEUX, bloc: BLOCS.find((x) => x.id === c)?.titre ?? 'Jeux', badges: 'Mes badges', }[b] ?? 'Jeux';
   if (a === 'islam') return b === 'coran' ? (c ? `Sourate ${c}` : 'Le Coran en français')
     : b === 'hadiths' ? 'Les hadiths' : b === 'hadith' ? `${RECUEILS[c] || 'Hadith'}, numéro ${d}` : null;  // titre et retour dans l'image
-  if (a === 'telechargements') return 'Mon téléphone';
+  if (a === 'telechargements') return 'Installer et télécharger';
   if (a === 'ecouter') return 'Écouter';
   if (a === 'priere' && b === 'couple') return c === 'nous' ? 'Notre couple' : 'Prier en couple';
   if (a === 'priere' && b === 'pour-quelqu-un') return (OUVERTURES[c]?.nom || 'Prier pour quelqu\'un') + (d ? ' · Jour ' + d : '');
@@ -191,10 +193,11 @@ function Ecran({ r }) {
   if (a === 'temoignages') return <Publications genre="temoignage" id={b} key={'t' + (b || '')} />;
   if (a === 'annonces') return <Publications genre="annonce" id={b} key={'a' + (b || '')} />;
   if (a === 'fidelite') return <Fidelite />;
-  if (a === 'parametres') return <Parametres />;
+  if (a === 'parametres') return REGLAGES[b] ? <PageReglage id={b} key={b} /> : <Parametres />;
+  if (a === 'chercher') return <Chercher />;
   if (a === 'sauvegarde') return <Sauvegarde />;
   if (a === 'admin') return <Admin page={b} />;
-  if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <Equilibre modifier={b === 'modifier'} />;
+  if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <>{!b && <div class="page eq-rdv"><RendezVous /></div>}<Equilibre modifier={b === 'modifier'} /></>;
   if (a === 'accompagner') return b === 'pas' ? <Pas key={c} id={c} role={r.params.role} imprimer={r.params.imprimer} disciple={r.params.disciple} partie={r.params.partie} /> : b === 'bilan' ? (c === 'synthese' ? <BilanSynthese /> : <VersCarnetBilan />)
     : b === 'aide' ? <AideBerger /> : b === 'formation' ? <FormationBerger /> : b === 'disciple' ? <EspaceConverti /> : b === 'trouver' ? <TrouverBerger /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <AjouterDisciple /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c && d === 'avant' ? <AvantRencontre id={c} /> : c && d === 'reponses' ? <ReponsesDisciple id={c} pas={r.params.pas} /> : c && d === 'envoye' ? <Envoye id={c} fin={r.params.fin} /> : c ? <FicheDisciple key={c + (r.params.voir || '')} id={c} /> : <MesDisciples />)
     : b === 'volumes' ? <Volumes /> : b === 'orientations' ? <Orientations /> : b === 'essai' ? <Essai /> : b === 'accueil' ? <RencontreAccueil /> : <AccompagnerMenu />;
@@ -237,7 +240,7 @@ function Ecran({ r }) {
 const ongletRacine = ([a, b]) => ({ menu: 'Plus', bible: !b && 'Bible', grandir: (!b || b === 'enseignements') && 'Enseignements' }[a] || '');
 
 // À droite du titre : ce que l'on garde, et la recherche.
-const OUTILS_ONGLET = { menu: [[() => ouvrirPlus(), 'recherche', 'Chercher dans Yeshaya']], bible: [['bible/ressources', 'signet', 'Mes favoris et mes notes'], ['bible/recherche', 'recherche', 'Rechercher dans la Bible']], grandir: [['grandir/tous', 'recherche', 'Chercher un enseignement']] };
+const OUTILS_ONGLET = { menu: [['chercher', 'recherche', 'Chercher dans Yeshaya']], bible: [['bible/ressources', 'signet', 'Mes favoris et mes notes'], ['bible/recherche', 'recherche', 'Rechercher dans la Bible']], grandir: [['grandir/tous', 'recherche', 'Chercher un enseignement']] };
 
 // Un jeu s'ouvre : les barres du haut et du bas se rangent.
 const enPartie = ([, b]) => estUnJeu(b);

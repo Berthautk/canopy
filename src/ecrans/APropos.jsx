@@ -24,6 +24,8 @@ export function APropos() {
         <p>Yeshaya est le nom hébreu du prophète Isaïe. Il signifie : "l'Éternel est salut".</p>
       </section>
 
+      <nav class="mn-bloc" aria-label="Nouveautés"><a class="mq-ligne mq-ligne--carre" href="#/nouveautes"><i class="carre carre--orange"><Icone nom="nouveautes" taille={22} /></i><span><b>Nouveautés</b><small>Ce qui a changé dans l'application</small></span><Icone nom="chevron" taille={22} /></a></nav>
+
       <h2 class="titre-section">Pourquoi Yeshaya ?</h2>
       <section class="carte apropos__texte">
         <p>Beaucoup de chrétiens ont un téléphone simple, une connexion lente et peu de données.

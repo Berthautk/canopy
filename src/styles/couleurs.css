@@ -49,6 +49,7 @@
   --bord: #E9DDFB;              /* séparations */
   --reussite-pale: #E1F4E8; --erreur-pale: #FCE9E8;
   --fait-fond: #DCEDE3; --fait-texte: #0B6B3A;   /* terminé : coche verte */
+  --degrade-banniere: linear-gradient(120deg, #6D12D1, #7A1CE0); --banniere-prune: #6D12D1;
   --case-fond: #FFFFFF; --case-texte: #22083F; --case-bord: #6D12D1; --case-coche: #0B6B3A;   /* la case « J'ai prié » */
   --ouverture-bas: #6510C4; --ouverture-fond: linear-gradient(180deg, #7A1CE0 30%, #6410C2);   /* ouverture d'un enseignement */
   --piste: #F1E7FF;             /* barre de progression vide */

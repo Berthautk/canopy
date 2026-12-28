@@ -1,37 +1,26 @@
-import { useState } from 'preact/hooks';
-import { VERSION_PLAY } from '../outils/play.js';
 import { Icone } from '../composants/Icone.jsx';
 import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
-import { RendezVous } from './Accueil.jsx';
 import { ouEnEsTu } from '../donnees/ouEnEsTu.js';
-import { ouvrirPlus } from '../composants/Navigation.jsx';
-import { niveauEnCours } from './grandir/Grandir.jsx';
 import { nomPas, pasDe } from './accompagner/Accompagner.jsx';
 import { lienDisciple } from '../donnees/suivi.js';
-import { lectures } from '../donnees/lectures.js';
-import { parcours, aiPrie } from '../donnees/priere.js';
+import { aiPrie } from '../donnees/priere.js';
 import { activites } from '../donnees/activites.js';
 import { temps } from '../donnees/rythme.js';
 import { maSemaine } from '../donnees/semaineAvecDieu.js';
-import { plan, bilan } from '../bible/plans.js';
-import { stats, BADGES } from '../jeux/stats.js';
-import { derniereSauvegarde, sauvegardeARappeler, rappelerPlusTard } from '../donnees/sauvegarde.js';
+import { derniereSauvegarde, sauvegardeARappeler } from '../donnees/sauvegarde.js';
+import { nonLus } from '../donnees/messages.js';
 
-// Mon espace (validé le 24 déc. 2026) : ma semaine, où j'en suis, ce que je garde, mon téléphone.
-const P = (n) => 'f-' + n;
-const COULEURS = { priere: 'rose', 'plan-bible': 'bleu', enseignements: 'prune', debut: 'orange', jeux: 'vert', journal: 'prune', favoris: 'orange', fidelite: 'rose', equilibre: 'bleu', installer: 'vert', sauvegarde: 'ardoise', marche: 'orange', 'nous-ecrire': 'rose', partager: 'prune', reglages: 'ardoise' };
-const Carre = ({ image }) => <i class={'carre carre--' + (COULEURS[image.slice(2)] || 'prune')}><Icone nom={image} taille={22} /></i>;
+// Mon espace : la photo et le prénom, la semaine avec Dieu, puis une seule liste. Prière, Bible, Enseignements et Jeux sont dans les onglets et dans « Plus ».
 const s = (n) => (n > 1 ? 's' : '');
 
-function Ligne({ lien, image, titre, texte, part }) {
+function Ligne({ lien, icone, couleur, titre, texte, neuf }) {
   return (
     <a class="mq-ligne mq-ligne--carre" href={'#/' + lien}>
-      <Carre image={image} />
-      <span><b>{titre}</b><small>{texte}</small>
-        {part > 0 && <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.max(1, Math.min(100, part * 100)) + '%' }} /></i>}</span>
-      <Icone nom="chevron" taille={20} />
+      <i class={'carre carre--' + couleur}><Icone nom={icone} taille={22} /></i>
+      <span><b>{titre}</b><small>{texte}</small></span>
+      {neuf && <i class="me-neuf" aria-label={neuf} />}<Icone nom="chevron" taille={22} />
     </a>);
 }
 
@@ -47,60 +36,30 @@ function Semaine({ jours }) {
     </section>);
 }
 
-// Une fois par mois au plus, et seulement s'il y a quelque chose à perdre.
-function Rappel({ utile }) {
-  const [vu, setVu] = useState(sauvegardeARappeler), d = derniereSauvegarde();
-  if (!vu || !utile) return null;
-  return (
-    <section class="me-rappel" aria-label="Rappel de sauvegarde">
-      <div><b>{d ? `Ta dernière sauvegarde date du ${d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}` : 'Garde tes progrès en sécurité'}</b>
-        <p>{d ? 'Refais-en une : si tu perds ton téléphone, tu retrouves tout.' : 'Si tu perds ton téléphone sans sauvegarde, tes notes et tes progrès sont perdus.'}</p></div>
-      <div><a href="#/sauvegarde">Sauvegarder</a><button type="button" onClick={() => { rappelerPlusTard(); setVu(false); }}>Plus tard</button></div>
-    </section>);
-}
-
 const REPONSE = { decouvre: 'Je suis en chemin', nouveau: 'Je viens de lui donner ma vie', marche: 'Je marche avec lui chaque jour' };
 export function Plus() {
-  const p = useSignal(profil), lien = useSignal(lienDisciple), { lus = [], dernier } = useSignal(lectures), pa = useSignal(parcours);
-  const jours = maSemaine({ aiPrie: useSignal(aiPrie), temps: useSignal(temps), activites: useSignal(activites) });
-  const pl = useSignal(plan), b = pl && bilan(pl), niveau = niveauEnCours(lus, pa, dernier), st = useSignal(stats);
-  const prie = jours.filter((j) => j.prie).length, badges = BADGES.filter(([id]) => st.badges[id]).length, sauve = derniereSauvegarde();
-  const vide = !p.prenom && !p.photo;
+  const p = useSignal(profil), lien = useSignal(lienDisciple), n = useSignal(nonLus);
+  const prie = useSignal(aiPrie), jours = maSemaine({ aiPrie: prie, temps: useSignal(temps), activites: useSignal(activites) });
+  const sauve = derniereSauvegarde(), aSauver = sauvegardeARappeler() && Object.keys(prie).length > 0;
   return (
     <div class="page mq me">
-      <a class="me-profil" href="#/parametres">
+      <a class="me-profil" href="#/parametres/profil">
         <span class="me-profil__photo"><Avatar taille={80} /></span>
-        <span><h1>{p.prenom || 'Mon espace'}</h1><small>{vide ? 'Ajouter mon prénom et ma photo' : 'Modifier mon profil'}</small></span>
+        <span><h1>{p.prenom || 'Bienvenue'}</h1><small>{!p.prenom && !p.photo ? 'Ajouter mon prénom et ma photo' : 'Modifier mon profil'}</small></span>
       </a>
       <Semaine jours={jours} />
-      <Rappel utile={!!(lus.length || niveau || pl || lien || badges || Object.keys(aiPrie.valeur).length)} />
-      <RendezVous />
-      <section class="pj-bloc">
-        <h2 class="mq-titre">Ma marche</h2>
-        <Ligne lien="priere" image={P('priere')} titre="Prière" texte={prie ? `J'ai prié ${prie} jour${s(prie)} cette semaine` : 'La prière du jour t\'attend'} />
-        <Ligne lien="bible/plan" image={P('plan-bible')} titre="Bible" texte={b ? `La Bible en un an · ${b.lus} ${pl.id === 'thematique' ? 'passage' : 'chapitre'}${s(b.lus)} lu${s(b.lus)}` : 'Lire la Bible en un an, à ton rythme'} part={b ? b.lus / b.total : 0} />
-        <Ligne lien="grandir/enseignements" image={P('enseignements')} titre="Enseignements" texte={niveau ? `${niveau.nom} · ${niveau.faits} enseignement${s(niveau.faits)} terminé${s(niveau.faits)} sur ${niveau.total}` : 'Commence par Les fondations'} part={niveau ? niveau.faits / niveau.total : 0} />
-        {lien && <Ligne lien="accompagner/disciple" image={P('debut')} titre={lien.mode === 'seul' ? 'Mon parcours de nouveau converti' : 'Avec mon berger'} texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
-        <Ligne lien="ma-paix" image={P('marche')} titre="Ma paix avec Jésus" texte={REPONSE[ouEnEsTu.valeur] || 'Répondre aux deux questions'} />
-        <Ligne lien="jouer/badges" image={P('jeux')} titre="Jeux" texte={`${badges} badge${s(badges)} sur ${BADGES.length}`} part={badges / BADGES.length} />
-      </section>
-      <section class="pj-bloc">
-        <h2 class="mq-titre">Ce que je garde</h2>
-        <Ligne lien="priere/journal" image={P('journal')} titre="Mon journal" texte="Mes prières, mes notes, les réponses de Dieu" />
-        <Ligne lien="bible/ressources" image={P('favoris')} titre="Mes favoris" texte="Les versets et les notes que je garde" />
-        <Ligne lien="fidelite" image={P('fidelite')} titre="Mon historique" texte="Ce que j'ai commencé et terminé" />
-      </section>
-      <section class="pj-bloc">
-        <h2 class="mq-titre">Mon téléphone</h2>
-        <Ligne lien="equilibre" image={P('equilibre')} titre="Mon rythme et mes rappels" texte="Mes heures de prière et de lecture" />
-        <Ligne lien="telechargements" image={P('installer')} titre="Mes téléchargements" texte="À lire et à écouter sans internet" />
-        <Ligne lien="sauvegarde" image={P('sauvegarde')} titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
-        <Ligne lien="parametres" image={P('reglages')} titre="Réglages et aide" texte={VERSION_PLAY ? "Texte, voix, thème" : "Texte, voix, thème, mode discret"} />
-      </section>
-      <section class="pj-bloc">
-        <Ligne lien="ecrire?sujet=accompagnement" image={P('nous-ecrire')} titre="J'ai besoin d'aide" texte="Une question, une prière : écris-nous" />
-        <button type="button" class="mq-ligne mq-ligne--carre" onClick={ouvrirPlus}><i class="carre carre--prune"><Icone nom="recherche" taille={22} /></i><span><b>Voir tout Yeshaya</b><small>Toutes les rubriques de l'application</small></span><Icone nom="chevron" taille={20} /></button>
-      </section>
+      <nav class="mn-bloc" aria-label="Mon espace">
+        {lien && <Ligne lien="accompagner/disciple" icone="debut" couleur="orange" titre="Mon parcours" texte={nomPas(pasDe(lien.pas) || pasDe('pas-01-le-salut'))} />}
+        <Ligne lien="messages" icone="nous-ecrire" couleur="rose" titre="Mes messages" texte={n ? `${n} réponse${s(n)} à lire` : "Mes échanges avec l'équipe"} neuf={n > 0 && 'nouveau'} />
+        <Ligne lien="priere/journal" icone="journal" couleur="prune" titre="Mon journal" texte="Mes prières et les réponses de Dieu" />
+        <Ligne lien="bible/ressources" icone="favoris" couleur="corail" titre="Mes favoris" texte="Les versets et les notes que je garde" />
+        <Ligne lien="fidelite" icone="fidelite" couleur="bleu" titre="Mon historique" texte="Ce que j'ai commencé et terminé" />
+        <Ligne lien="equilibre" icone="equilibre" couleur="vert" titre="Mon rythme et mes rappels" texte="Mes heures avec Dieu, mes rendez-vous" />
+        <Ligne lien="telechargements" icone="installer" couleur="prune" titre="Mes téléchargements" texte="À lire et à écouter sans internet" />
+        <Ligne lien="sauvegarde" icone="sauvegarde" couleur="ardoise" titre="Sauvegarder mes progrès" texte={sauve ? `Dernière fois : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}` : 'Pour tout retrouver sur un autre téléphone'} neuf={aSauver && 'à faire'} />
+        <Ligne lien="ma-paix" icone="marche" couleur="orange" titre="Ma paix avec Jésus" texte={REPONSE[ouEnEsTu.valeur] || 'Répondre aux deux questions'} />
+        <Ligne lien="ecrire?sujet=accompagnement" icone="main-coeur" couleur="rose" titre="J'ai besoin d'aide" texte="Une question, une prière : écris-nous" />
+      </nav>
     </div>
   );
 }

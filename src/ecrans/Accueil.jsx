@@ -15,6 +15,7 @@ import { lienDisciple, actualiserDisciple, nouvellesDuBerger } from '../donnees/
 import { choisirReponse } from '../donnees/monAccueil.js';
 import { CarteParcours, LigneAccueil, LigneThemeParcours, ligneRencontre, parcoursQuitte } from './MonParcours.jsx';
 import { CarteChemin } from './MonChemin.jsx';
+import { BanniereAccueil } from './BanniereAccueil.jsx';
 import { chemin, monChemin, repondrePaix } from '../donnees/paix.js';
 import { rendezVousAVenir, quand, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
 import { Icone, FlammeJour } from '../composants/Icone.jsx';
@@ -23,7 +24,7 @@ import { Cloche } from '../composants/Structure.jsx';
 import { lectureAReprendre } from './bible/ReprendreLecture.jsx';
 import { positionLecture, lectureFermee } from '../donnees/annotations.js';
 import { PAR_CODE } from '../bible/references.js';
-import { NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS, ouvrirProgrammes, messageDeLAn } from '../donnees/contenu.js';
+import { NIVEAUX, DECOUVRIR_JESUS, DJ_FONDUS } from '../donnees/contenu.js';
 import { ficheDuJour } from '../donnees/priereDuJour.js';
 import { parcours } from '../donnees/priere.js';
 import { lectures } from '../donnees/lectures.js';
@@ -65,7 +66,7 @@ function Salut() {
       </div>
       <div class="mq-salut__texte">
         <p class="mq-salut__date">{majuscule(new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }))}</p>
-        <h1 class={(bonjour + prenom).length > 11 ? 'mq-salut__long' : ''}>{bonjour === 'Bon après-midi' ? <>Bon <span class="insecable">après-midi</span></> : bonjour}{prenom ? ' ' + prenom : ''}&nbsp;!</h1>
+        <h1 class={(bonjour + prenom).length > 11 ? 'mq-salut__long' : ''}>{bonjour === 'Bon après-midi' ? <>Bon <span class="insecable">après-midi{!prenom && ' !'}</span></> : bonjour}{prenom ? <> <span class="insecable">{prenom} !</span></> : bonjour === 'Bon après-midi' ? '' : ' !'}</h1>
         <p>Dieu a une parole pour toi.</p>
       </div>
     </section>
@@ -124,21 +125,18 @@ function ligneReprise(ecoute) {
   return null;
 }
 function UneLigne({ lien, ecoute }) {
-  useSignal(activites); useSignal(faitsJour); useSignal(ficheDuJour); useSignal(positionLecture); useSignal(lectureFermee); const { lus } = useSignal(lectures);
+  useSignal(activites); useSignal(faitsJour); useSignal(ficheDuJour); useSignal(positionLecture); useSignal(lectureFermee); useSignal(lectures);
   const j = useSignal(jeune), r = useSignal(retraite), couple = !!profilDe('couple-31', useSignal(pq)), lc = useSignal(lienCouple); useSignal(mesHeures); useSignal(prevu);
   const [, refaire] = useState(0);
-  // À l'heure prévue (ou au retour sur l'application), un message programmé s'ouvre dans les Leçons sans rien toucher.
+  // L'heure passe (rendez-vous, prière en couple) : la ligne se met à jour sans rien toucher.
   useEffect(() => {
-    const f = () => { if (!document.hidden) { ouvrirProgrammes(); refaire((n) => n + 1); } };
-    f(); const t = setInterval(f, 30000); document.addEventListener('visibilitychange', f);
+    const f = () => !document.hidden && refaire((n) => n + 1), t = setInterval(f, 30000); document.addEventListener('visibilitychange', f);
     return () => { clearInterval(t); document.removeEventListener('visibilitychange', f); };
   }, []);
   // Les nouvelles des disciples et du conjoint arrivent en silence.
   useEffect(() => { const d = lireDisciples(); if (d.length) chargerEtats(d).then(() => refaire((n) => n + 1)).catch(() => {}); }, []);
   useEffect(() => { if (!couple || !lc?.cle) return; synchroniser(); const t = setInterval(() => !document.hidden && synchroniser(), 60000); return () => clearInterval(t); }, [couple, lc?.cle]);
-  const an = messageDeLAn();
-  const x = ligneJeune(j) || ligneRetraite(r) || ligneRencontre(rendezVousAVenir(new Date(), lien)[0]) || ligneCouple() || ligneReprise(ecoute)
-    || (an && !lus.includes(an.id) ? { sur: an.serie, titre: an.titre, icone: 'enseignements', lien: '#/grandir/enseignement/' + an.id } : null);
+  const x = ligneJeune(j) || ligneRetraite(r) || ligneRencontre(rendezVousAVenir(new Date(), lien)[0]) || ligneCouple() || ligneReprise(ecoute);
   if (!x) return null;
   return <LigneAccueil {...x} />;
 }
@@ -193,6 +191,7 @@ export function Accueil() {
     <div class="page accueil mq">
       <Salut />
       {genre === 'chemin' ? <><CarteChemin />{m.prie && lien && <LigneThemeParcours l={lien} />}</> : genre === 'parcours' ? <CarteParcours avant={<LigneChemin m={sien && enChemin ? m : null} />} finir={() => { refaire((n) => n + 1); scrollTo(0, 0); }} /> : genre && <><MaJournee /><LigneChemin m={sien && enChemin ? m : null} /><UneLigne lien={lien} ecoute={ecoute} /></>}
+      <BanniereAccueil />
     </div>
   );
 }

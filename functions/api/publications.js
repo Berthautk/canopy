@@ -1,10 +1,11 @@
 import { json, memeOrigine, corpsJson } from '../_stats.js';
 import { refusAdmin } from './priere.js';
-import { preparer, GENRES, texte, lienHttps, youtube, ID_MEDIA, publique, BUDGET_MEDIAS } from '../_publications.js';
+import { estApercu, lireEnLigne, preparer, GENRES, texte, lienHttps, youtube, ID_MEDIA, publique, BUDGET_MEDIAS } from '../_publications.js';
 
 // GET : l'application lit les publications publiées (copie gardée 1 minute).
 // GET ?tout=1 avec le mot de passe : l'administrateur voit aussi les brouillons et la place utilisée.
 export async function onRequestGet({ request, env }) {
+  if (estApercu(request) && !new URL(request.url).searchParams.has('tout')) return lireEnLigne(request);
   if (!env.DB) return json({ ok: false, erreur: 'base non configurée' }, 503);
   const u = new URL(request.url);
   await preparer(env.DB);

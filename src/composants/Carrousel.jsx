@@ -71,16 +71,16 @@ export function Carrousel({ diapos, delai = 6000, decalage = 0, etiquette = 'À 
     return () => { clearTimeout(d); clearInterval(t); };
   }, [boucle, n, delai, decalage]);
 
-  // Dès qu'on touche ou qu'on fait défiler à la main, on laisse 15 secondes de tranquillité.
-  const attendre = () => { repos.current = Date.now() + 15000; };
+  // Dès qu'on la touche, elle ne tourne plus toute seule : c'est la personne qui la tourne.
+  const attendre = () => { repos.current = Infinity; };
   const allerA = (k) => { attendre(); piste.current?.scrollTo({ left: (k + depart) * pas(), behavior: 'smooth' }); };
 
   return (
     <section class="carrousel" aria-roledescription="carrousel" aria-label={etiquette}>
-      <div class="carrousel__piste" ref={piste} onPointerDown={attendre} onTouchStart={attendre} onWheel={attendre}>
+      <div class="carrousel__piste" ref={piste} onPointerDown={attendre} onTouchStart={attendre} onWheel={attendre} onFocusIn={attendre}>
         {ordre.map((k, rang) => (
           <div class="carrousel__case" role="group" aria-roledescription="diapositive"
-            aria-label={`${k + 1} sur ${n}`} aria-hidden={rang === i + depart ? undefined : 'true'}>{diapos[k]}</div>
+            aria-label={`${k + 1} sur ${n}`} aria-hidden={rang === i + depart ? undefined : 'true'} inert={rang !== i + depart}>{diapos[k]}</div>
         ))}
       </div>
       {boucle && (
@@ -91,20 +91,5 @@ export function Carrousel({ diapos, delai = 6000, decalage = 0, etiquette = 'À 
         </div>
       )}
     </section>
-  );
-}
-
-// Une bannière : photo, petite étiquette, titre, et une ligne d'explication.
-export function Diapo({ lien, image, etiquette, badge, titre, texte, bas = 'center' }) {
-  return (
-    <a class="diapo" href={lien}>
-      <img src={image} alt="" loading="lazy" style={{ objectPosition: 'center ' + bas }} />
-      <span class="diapo__texte">
-        {etiquette && <span class="diapo__etiquette">{etiquette}</span>}
-        {badge && <span class="diapo__badge">{badge}</span>}
-        <b>{titre}</b>
-        {texte && <span>{texte}</span>}
-      </span>
-    </a>
   );
 }

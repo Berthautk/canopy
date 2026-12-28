@@ -1,4 +1,4 @@
-import { ID_MEDIA, MORCEAU } from '../../_publications.js';
+import { ID_MEDIA, MORCEAU, estApercu, lireEnLigne } from '../../_publications.js';
 
 // Lecture d'une photo ou d'un audio publié. Les requêtes partielles (Range) sont servies :
 // le lecteur audio des téléphones (surtout iPhone) en a besoin pour démarrer et avancer dans l'audio.
@@ -7,6 +7,7 @@ const PAR_REPONSE = MORCEAU;   // chaque réponse partielle renvoie au plus 512 
 
 export async function onRequestGet({ request, env, params }) {
   const id = String(params.id || '').replace(/\.[a-z0-9]{2,4}$/i, '');
+  if (ID_MEDIA.test(id) && estApercu(request)) return lireEnLigne(request);
   if (!ID_MEDIA.test(id) || !env.DB) return new Response('Introuvable', { status: 404 });
   let m;
   try { m = await env.DB.prepare('SELECT type, taille, morceaux FROM medias WHERE id = ? AND complet = 1').bind(id).first(); } catch { m = null; }
