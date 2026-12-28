@@ -96,7 +96,7 @@ function MeditationPaul({ f, journee }) {
   const prier = () => { fini(); compter('priere-du-jour', id); setSeance(true); };
   const lecon = etapesLecon(f);
   return <LeconEnEtapes id={'meditation-' + cle} image={IMAGE} haut={place ? `Ma journée avec Dieu · ${place.n} sur ${place.total}` : 'Méditation du jour · ' + dateDuJour()} titre={titre}
-    sous={`Un texte, ${QUESTIONS.length} questions, une leçon`} motFin="Ta méditation est terminée !" surFin={fini} finir={() => revenirA('accueil')} priere={prier}
+    sous={`Un texte, ${QUESTIONS.length} questions, un enseignement`} motFin="Ta méditation est terminée !" surFin={fini} finir={() => revenirA('accueil')} priere={prier}
     finContenu={<><p><b>Maintenant, prie ce passage.</b> Combien de temps as-tu ?</p><ChoixDuree j={f} mode={duree} choisir={setDuree} /></>}
     quitter={journee ? () => revenirA('accueil') : undefined} reprend direct={dejaLu ? 1 : 0}
     etapes={[

@@ -70,7 +70,7 @@ export function CarteParcours({ finir }) {
   // On retient le lien avant de cocher : sinon le bouton passe au pas suivant pendant le toucher.
   const ouvrir = ([id, , , lien]) => (e) => { e.preventDefault(); if (id === 'parole' || id === 'enseignement' || (id === 'carnet' && rempli)) cocherActivite({ ...l, pas: p.id }, id); refaire((n) => n + 1); aller(lien.replace(/^#\//, '')); };
   const r = lecture && lireReference(lecture), lu = r ? ecrireReference(r) : lecture;
-  const ligne = [lu, reco ? 'et la leçon choisie par ton berger' : rempli ? 'et ton carnet à relire' : 'et ta question du jour'].filter(Boolean).join(', ');
+  const ligne = [lu, reco ? "et l'enseignement choisi par ton berger" : rempli ? 'et ton carnet à relire' : 'et ta question du jour'].filter(Boolean).join(', ');
   return (
     <>
       <section class="mq-journee" aria-label="Mon parcours">

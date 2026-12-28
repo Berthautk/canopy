@@ -29,12 +29,12 @@ export const JEUX = {
 const PAGES = {
   priere: { jour: 'Prière du jour (Prier comme Paul)', maintenant: 'Prière du jour (Prier comme Paul)', veille: 'Prière du jour (Prier comme Paul)', veilles: 'Prière du jour (Prier comme Paul)',
     jours: 'Prier comme Paul : tous les jours', chercher: 'Prière sur mesure', demander: 'Demander la prière', journal: 'Mon journal de prière',
-    theme: 'Prier pour l\'évangélisation : une fiche de prière', evangelisation: 'Prier pour l\'évangélisation : sujets de prière', combat: 'Prier pour l\'évangélisation : sujets de prière', besoin: '(ancienne page) Prière par besoin', lecon: 'Prier comme Paul : la leçon du jour',
+    theme: 'Prier pour l\'évangélisation : une fiche de prière', evangelisation: 'Prier pour l\'évangélisation : sujets de prière', combat: 'Prier pour l\'évangélisation : sujets de prière', besoin: '(ancienne page) Prière par besoin', lecon: "Prier comme Paul : l'enseignement du jour",
     'pour-quelqu-un': 'Prier pour un proche', proche: 'Prier pour un proche', jeune: 'Jeûne', nuit: 'Nuit de prière', retraite: 'Retraite spirituelle', sommeil: 'Nuit de prière' },
   bible: { lire: 'Bible : lire un chapitre', livres: 'Bible : livres de la Bible', recherche: 'Bible : rechercher', sujets: 'Bible : versets par sujet',
     chemin: 'Bible : chemin du salut', ressources: 'Bible : mes favoris', plan: 'Bible en un an (plan de lecture)', meditation: 'Bible : méditation du jour' },
   grandir: { enseignements: 'Enseignements : par niveau', tous: 'Enseignements : tous les enseignements', niveau: 'Enseignements : un niveau (Fondations, Maturité…)',
-    serie: 'Enseignements : une série', enseignement: 'Enseignements : lecture d\'un enseignement', formation: '(ancienne page) Enseignements : formation', 'lecons-du-jour': 'Enseignements : les leçons du jour',
+    serie: 'Enseignements : une série', enseignement: 'Enseignements : lecture d\'un enseignement', formation: '(ancienne page) Enseignements : formation', 'lecons-du-jour': 'Enseignements : les enseignements du jour',
     'nouveau-converti': 'Mes 30 premiers jours avec Christ', 'decouvrir-jesus': 'Découvrir Jésus' },
   evangeliser: { methodes: '(ancienne page) Évangéliser : méthodes faciles', rubrique: 'Évangéliser : une rubrique (Annoncer l\'Évangile, Conversations, Questions difficiles…)',
     outil: 'Annoncer l\'Évangile : une méthode', article: 'Évangéliser : un article', approche: 'Selon sa religion : une approche', dialogue: 'Conversations : un dialogue',
@@ -71,7 +71,7 @@ export function nomDe(liste, id, AUTRES = {}) {
 // Les jours des deux parcours, pour les nommer partout où un compteur porte leur identifiant.
 export const JOURS_PARCOURS_LISTE = [
   ...NOUVEAU_CONVERTI.map((j) => ({ id: j.id, titre: `Mes 30 premiers jours avec Christ · jour ${j.jour} : ${j.titre}` })),
-  ...DECOUVRIR_JESUS.map((j) => ({ id: j.id, titre: `Découvrir Jésus · leçon ${j.jour} : ${j.titre}` })),
+  ...DECOUVRIR_JESUS.map((j) => ({ id: j.id, titre: `Découvrir Jésus · enseignement ${j.jour} : ${j.titre}` })),
 ];
 export const nomParcours = (k) => {
   const m = k.match(/^(decouvrir-jesus|nouveau-converti)(?:-(\d+))?$/); if (!m) return k;
@@ -79,7 +79,7 @@ export const nomParcours = (k) => {
   if (!m[2]) return 'Découvrir Jésus · page d\'accueil';
   const f = DJ_FONDUS[m[2]], j = DECOUVRIR_JESUS.find((x) => x.jour === +m[2]);
   const t = f ? ENSEIGNEMENTS.find((e) => e.id === f)?.titre : j?.titre;
-  return `Découvrir Jésus · leçon ${m[2]}${t ? ' : ' + t : ''}`;
+  return `Découvrir Jésus · enseignement ${m[2]}${t ? ' : ' + t : ''}`;
 };
 
 export const livreBible = (code) => PAR_CODE[String(code).toUpperCase()]?.nom || code;

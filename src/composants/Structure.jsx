@@ -31,7 +31,8 @@ export function LecteurBible({ lecture }) {
       <button class="rond rond--haut rond--plat" onClick={() => { setMenu(false); lecture.fermer(); }} aria-label="Arrêter la lecture"><Icone nom="fermer" taille={18} /></button>
       {menu && (
         <div class="lecteur-bible__menu" role="dialog" aria-label="Options d'écoute">
-          <button class={'puce' + (rg.boucleBible ? ' puce--active' : '')} aria-pressed={!!rg.boucleBible} onClick={() => modifierReglages({ boucleBible: !rg.boucleBible })}>Relire la page en boucle : {rg.boucleBible ? 'oui' : 'non'}</button>
+          <button type="button" class="lect-continue__menu" role="switch" aria-checked={!!rg.lectureContinue} onClick={() => modifierReglages({ lectureContinue: !rg.lectureContinue, boucleBible: false })}><Icone nom="enchainer" taille={21} /><b>Lecture continue<small>La page tourne avec la voix</small></b><i aria-hidden="true" /></button>
+          <button class={'puce' + (rg.boucleBible ? ' puce--active' : '')} aria-pressed={!!rg.boucleBible} onClick={() => modifierReglages({ boucleBible: !rg.boucleBible, lectureContinue: rg.boucleBible ? rg.lectureContinue : false })}>Relire la page en boucle : {rg.boucleBible ? 'oui' : 'non'}</button>
           <p class="lecteur-bible__sous">Minuterie de sommeil : {so.fin ? `arrêt dans ${minutesRestantes(so)} min` : so.finChapitre ? 'arrêt à la fin du chapitre' : 'non'}</p>
           <div class="lecteur-bible__puces" role="group" aria-label="Minuterie de sommeil">
             {[[15, '15 min'], [30, '30 min'], [60, '1 h'], ['chapitre', 'Fin du chapitre']].map(([m, lib]) => (
@@ -59,7 +60,7 @@ export function Cloche({ taille = 21 }) {
 // En-tête des pages : « onglet » donne un grand titre (la cloche est seulement sur l'accueil) ; « titre » donne le bouton retour et le nom de la page (écrans de détail).
 // L'accueil et les pages dont le titre est posé sur une photo n'ont pas d'en-tête.
 // « outils » : les boutons ronds à droite du grand titre, [route, icône, libellé].
-export function Entete({ titre, onglet, outils }) {
+export function Entete({ titre, onglet, outils, droite }) {
   const genre = onglet ? 'onglet' : titre ? 'detail' : '';
   // Hauteur réelle de l'en-tête : les barres collantes se placent dessous.
   const ref = useRef(null);
@@ -79,7 +80,7 @@ export function Entete({ titre, onglet, outils }) {
         <div class="entete__detail">
           <button class="entete__rond" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={21} trait={2.3} /></button>
           <h1>{titre}</h1>
-          <BoutonRevenir />
+          <BoutonRevenir />{droite}
         </div>)}
     </header>
   );

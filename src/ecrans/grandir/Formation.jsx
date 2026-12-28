@@ -16,10 +16,10 @@ export function Formation() {
       <a class="carte ligne" href="#/accompagner" style="margin:0 0 10px;border:2px solid var(--or)">
         <span class="ligne__icone"><Icone nom="groupe" /></span>
         <span class="ligne__corps"><span class="ligne__titre" style="display:block">À faire avec un berger ?</span>
-          <span class="ligne__desc">« Accompagner » reprend ces leçons pas à pas : carnet, questions, rencontre chaque semaine.</span></span>
+          <span class="ligne__desc">« Accompagner » reprend ces enseignements pas à pas : carnet, questions, rencontre chaque semaine.</span></span>
         <Icone nom="chevron" taille={20} />
       </a>
-      {ecrites < total && <p class="ligne__desc" style="margin:0 4px 8px">{ecrites} leçon{ecrites > 1 ? 's' : ''} disponible{ecrites > 1 ? 's' : ''} sur {total} · les suivantes arrivent au fil des mises à jour.</p>}
+      {ecrites < total && <p class="ligne__desc" style="margin:0 4px 8px">{ecrites} enseignement{ecrites > 1 ? 's' : ''} disponible{ecrites > 1 ? 's' : ''} sur {total} · les suivantes arrivent au fil des mises à jour.</p>}
       {FORMATION.volumes.map((v, vi) => {
         const debut = n; n += v.lecons.length;
         const est = ouvert === vi;
@@ -27,7 +27,7 @@ export function Formation() {
         <section class={'carte niveau-etape' + (est ? ' niveau-etape--ouverte' : '')}>
           <button class="niveau-etape__titre" aria-expanded={est} onClick={() => setOuvert(est ? -1 : vi)}>
             <span class="niveau-etape__num">{vi + 1}</span>
-            <span class="ligne__corps"><b>{v.titre.replace(/^Volume \d+ · /, '')}</b><small>{v.sous_titre} · leçons {debut + 1} à {n}</small></span>
+            <span class="ligne__corps"><b>{v.titre.replace(/^Volume \d+ · /, '')}</b><small>{v.sous_titre} · enseignements {debut + 1} à {n}</small></span>
             <span class="accordeon__rond"><Icone nom="chevron" taille={20} /></span>
           </button>
           {est && <div class="niveau-etape__corps"><ol class="formation">

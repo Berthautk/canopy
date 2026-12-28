@@ -130,10 +130,10 @@ function DecouvrirJesus() {
   const l = leconJesus(p, lus), total = DECOUVRIR_JESUS.length, faites = l ? l.jour - 1 : total;
   return <>
     <section class="mq-journee" aria-label="Découvrir Jésus">
-      <span class="mq-journee__flamme" role="img" aria-label={`${faites} leçon${faites > 1 ? 's' : ''} sur ${total}`}><FlammeJour part={faites / total} taille={92} /></span>
+      <span class="mq-journee__flamme" role="img" aria-label={`${faites} enseignement${faites > 1 ? 's' : ''} sur ${total}`}><FlammeJour part={faites / total} taille={92} /></span>
       <h2>Découvrir Jésus</h2>
-      <p class="mq-journee__titre">{l ? sansPoint(l.titre) : 'Tu as terminé les leçons'}</p>
-      <p class="mq-journee__ref">{l ? `Leçon ${l.jour} sur ${total}` : `${total} leçons sur ${total}`}</p>
+      <p class="mq-journee__titre">{l ? sansPoint(l.titre) : 'Tu as terminé les enseignements'}</p>
+      <p class="mq-journee__ref">{l ? `Enseignement ${l.jour} sur ${total}` : `${total} enseignements sur ${total}`}</p>
       <div class="mq-journee__cale" />
       {l ? <a class="mq-bouton" href={'#/grandir/decouvrir-jesus/' + l.jour}>{faites ? 'Continuer' : 'Commencer'}<Icone nom="chevron" taille={21} trait={2.8} /></a>
         : <button type="button" class="mq-bouton" onClick={versPremiersPas}>J'ai donné ma vie à Jésus<Icone nom="chevron" taille={21} trait={2.8} /></button>}

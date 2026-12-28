@@ -48,6 +48,8 @@
   /* Nuances de la palette */
   --bord: #E9DDFB;              /* séparations */
   --reussite-pale: #E1F4E8; --erreur-pale: #FCE9E8;
+  --fait-fond: #DCEDE3; --fait-texte: #0B6B3A;   /* terminé : coche verte */
+  --ouverture-bas: #6510C4; --ouverture-fond: linear-gradient(180deg, #7A1CE0 30%, #6410C2);   /* ouverture d'un enseignement */
   --piste: #F1E7FF;             /* barre de progression vide */
   --principal: #6D12D1; --prune-2: #6D12D1;   /* deuxième bouton */
   --tuile-ic: #F1E7FF; --tuile-trait: #6D12D1; --tuile-bord: transparent;
@@ -95,6 +97,7 @@
 
   --bord: #5E2AA6;
   --reussite-pale: rgba(140, 240, 181, .16); --erreur-pale: rgba(255, 180, 174, .16);
+  --fait-fond: #1E4A3A; --fait-texte: #8FE3B0;
   --piste: #52209A;
   --tuile-ic: #52209A; --tuile-trait: #FFC83A;
   --tuile-priere: #3E1478; --tuile-grandir: #3E1478; --tuile-evang: #3E1478; --tuile-bible: #3E1478;

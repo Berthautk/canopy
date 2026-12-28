@@ -80,10 +80,10 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     if (raison !== 'recouper') setAttente(null);
     versionVue.current = livre.current.version; setPage(x); setSels([...livre.current.choisis].sort((a, b) => a - b));
     if (raison === 'tourner' || raison === 'suivant') setOuvert('');
-    // Changer de page arrête la voix ; après « Suivant », elle lit la nouvelle page. Si la page est redécoupée (taille du texte), elle reprend le verset en cours.
+    // La voix et la page avancent ensemble : après « Suivant », ou si on tourne la page pendant la lecture, elle lit la page affichée. Si la page est redécoupée (taille du texte), elle reprend le verset en cours.
     const v = voix.valeur;
     if (raison === 'suivant') { suivi.current = false; lirePage(); }
-    else if (deLaVoix(v.id) && !suivi.current) { if (raison === 'recouper') { if (v.lecture) lirePage(v.index); } else arreterVoix(); }
+    else if (deLaVoix(v.id) && !suivi.current) { if (v.lecture && raison === 'recouper') lirePage(v.index); else if (v.lecture && raison === 'tourner') lirePage(); else if (raison !== 'recouper') arreterVoix(); }
     clearTimeout(surPage.t); surPage.t = setTimeout(() => memoriserPosition(x.code, x.c, x.de > 1 ? x.de : null), 500);
     noterAdresse(x);
   };
@@ -153,7 +153,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
 
   /* ---------- la voix ---------- */
   const lu = deLaVoix(vx.id);
-  // La voix lit la page ouverte, puis elle s'arrête. « Suivant » tourne la page et relance la voix ; feuilleter du doigt l'arrête.
+  // La voix lit la page ouverte, puis elle s'arrête. « Suivant » tourne la page et relance la voix ; avec « Lecture continue », la page tourne toute seule.
   const [ecoute, setEcoute] = useState(false), ecouteOn = useRef(false); ecouteOn.current = ecoute;
   const fil = useRef(null);   // le chapitre écouté sans rien sauter : noté comme lu à la dernière page
   const nomDit = (cd, ch) => (cd === 'PSA' ? ecrireReference({ code: cd, c: ch }) : ecrireReference({ code: cd, c: ch }).replace(/ (\d+)$/, ', chapitre $1')) + '.';
@@ -215,7 +215,8 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     if (page && (page.derniere || finPassage) && fil.current?.ok) noterLu(lu);
     if (page?.derniere && arretFinChapitre()) { notifier("Minuterie : la lecture s'arrête ici. Bonne nuit !"); return; }
     if (reglages.valeur.boucleBible) { const t = setTimeout(() => lirePage(), 1200); return () => clearTimeout(t); }
-  }, [vx.termine, vx.id]);
+    if (reglages.valeur.lectureContinue) { const t = setTimeout(() => pageSuivante(), 650); return () => clearTimeout(t); }   // Lecture continue : la page tourne avec la voix
+  }, [vx.termine, vx.id, rg.lectureContinue, rg.boucleBible]);
 
   /* ---------- les versets touchés ---------- */
   const annuler = () => { livre.current.choisis.clear(); setSels([]); setOuvert(''); setNote(null); livre.current.redecorer(); };

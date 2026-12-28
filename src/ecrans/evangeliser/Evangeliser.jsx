@@ -95,14 +95,14 @@ export function GroupeEvangeliser({ id }) {
       {id === 'a-qui' && <>{images(A_QUI)}
         <h2 class="mq-titre">Pour parler avec un musulman</h2>
         <Ligne href="#/islam" image="f-musulman" titre="Lire le Coran et les hadiths" texte="Les textes, en français" />
-        <Ligne href="#/grandir/niveau/maturite-5" image="f-enseignements" titre="Comprendre l'islam" texte="20 leçons pour mieux aimer" /></>}
+        <Ligne href="#/grandir/niveau/maturite-5" image="f-enseignements" titre="Comprendre l'islam" texte="20 enseignements pour mieux aimer" /></>}
       {id === 'questions' && EVANGELISATION.filter((x) => x.type === 'objection').map((x) => <Ligne href={liensArticle(x)} image={x.image} titre={x.titre} />)}
       {id === 'preparer' && <>
         <Ligne href="#/priere/section/evangelisation" image="f-priere" titre="Prier avant d'y aller" texte="Des prières pour l'évangélisation" />
         <Ligne href="#/disciple/cinq" image="f-prier-proche" titre="Ma liste des 5" texte="Cinq personnes pour qui prier, et à qui parler de Jésus" />
         <Ligne href="#/evangeliser/temoignage" image="f-temoigner" titre="Mon témoignage en 3 minutes" texte="L'écrire, l'écouter, le partager" />
         <Ligne href="#/evangeliser/approche/approche-rue" image="f-rue" titre="Dans la rue, pas à pas" texte="Aborder un inconnu" />
-        <Ligne href="#/evangeliser/rubrique/apprendre" image="f-apprendre" titre="Apprendre à témoigner" texte="Des leçons courtes et des exemples de conversations" />
+        <Ligne href="#/evangeliser/rubrique/apprendre" image="f-apprendre" titre="Apprendre à témoigner" texte="Des enseignements courts et des exemples de conversations" />
         <h2 class="mq-titre">À écouter et à partager</h2>
         <Ligne href={`#/evangeliser/message/${m.id}`} image="f-ecouter" titre={m.titre} texte="Un message de 2 minutes, à écouter ou à envoyer" />
         <Ligne href="#/evangeliser/rubrique/temoignages" image="f-temoignages" titre="Témoignages à écouter" texte="Des vies changées par Jésus" />

@@ -19,7 +19,7 @@ const ICONES_BARRE = { accueil: 'accueil', priere: 'priere', bible: 'bible', gra
 export const RUBRIQUES = {
   accueil: { libelle: 'Accueil', icone: 'accueil', route: 'accueil', subs: [
     ['auj', 'Aujourd\'hui', 'soleil', 'Prier maintenant, la Parole du jour', 'accueil', []],
-    ['chemin', 'Mon chemin', 'cible', 'Mes 15 minutes avec Dieu et ma leçon du jour', 'accueil', [], '.mon-chemin'],
+    ['chemin', 'Mon chemin', 'cible', 'Mes 15 minutes avec Dieu et mon enseignement du jour', 'accueil', [], '.mon-chemin'],
     ['fid', 'Ma fidélité', 'flamme', 'Ma série de jours, ce que j\'ai commencé et terminé', 'fidelite', []],
     ['equi', 'Mon équilibre', 'calendrier', 'Mon rythme de prière, de Parole et de méditation, avec rappels', 'equilibre', []],
     ['temoins', 'Témoignages', 'radio', 'Des vies changées, en vidéo, en audio ou par écrit', 'temoignages', []],
@@ -40,7 +40,7 @@ export const RUBRIQUES = {
     ['cherche', 'Rechercher', 'recherche', 'Un mot, un verset, une phrase', 'bible/recherche', []],
     ['favoris', 'Mes favoris', 'surligner', 'Mes versets gardés, surlignés, annotés', 'bible/ressources', []],
   ] },
-  grandir: { libelle: 'Leçons', icone: 'couches', route: 'grandir', subs: [
+  grandir: { libelle: 'Enseignements', icone: 'couches', route: 'grandir', subs: [
     ['niveaux', 'Par niveau', 'liste', 'Du nouveau converti au serviteur, série par série', 'grandir', ['grandir/enseignements', 'grandir/tous', 'grandir/niveau', 'grandir/serie', 'grandir/enseignement', 'grandir/formation']],
     ['fondations', 'Fondations', 'grandir', 'Les bases : qui est Dieu, Jésus, le salut, la marche avec Dieu, la Bible', 'grandir/niveau/fondations', ['grandir/decouvrir-jesus', 'grandir/nouveau-converti']],
     ['maturite', 'Maturité', 'etoile', 'Prière, caractère, combat, missions : les niveaux suivants', 'grandir/niveau/maturite-1', ['grandir/niveau/maturite-2', 'grandir/niveau/maturite-3', 'grandir/niveau/maturite-4', 'grandir/niveau/maturite-5']],
@@ -147,7 +147,7 @@ export function ouvrirRoute(r, ancre) {
 
 // La recherche du panneau : les rubriques, puis les versets, prières et enseignements qui répondent au mot écrit.
 const motsDe = (t) => simplifier(t).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((m) => m.length > 2);
-const ONGLETS_CHERCHES = [['priere', 'Prière', 'prier'], ['bible', 'Bible', 'verset lire parole livre'], ['grandir', 'Leçons', 'enseignements lecon formation grandir']]
+const ONGLETS_CHERCHES = [['priere', 'Prière', 'prier'], ['bible', 'Bible', 'verset lire parole livre'], ['grandir', 'Enseignements', 'enseignements lecon formation grandir']]
   .map(([id, nom, m]) => ({ nom, lien: RUBRIQUES[id].route, image: 'f-' + { priere: 'priere', bible: 'bible', grandir: 'enseignements' }[id], mots: motsDe(nom + ' ' + m) }));
 function chercherPartout(texte) {
   const q = motsDe(texte); if (!q.length) return null;

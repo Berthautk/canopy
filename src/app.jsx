@@ -44,7 +44,7 @@ import { Fidelite } from './ecrans/Fidelite.jsx';
 import { PriereSurMesure } from './ecrans/priere/Mesure.jsx';
 import { SortieAvantFin } from './composants/SortieAvantFin.jsx';
 import { EnseignementEcrit } from './ecrans/grandir/EnseignementEcrit.jsx';
-import { Grandir, Enseignements, SerieEnseignements, NiveauEnseignements, TousEnseignements } from './ecrans/grandir/Grandir.jsx';
+import { Enseignements, SerieEnseignements, NiveauEnseignements, TousEnseignements, EtapeEnseignements, InfoNiveau, titreEtape } from './ecrans/grandir/Grandir.jsx';
 import { Parcours, PARCOURS } from './ecrans/grandir/NouveauConverti.jsx';
 import { Evangeliser, GroupeEvangeliser, TITRES_GROUPES, Article, Rubrique } from './ecrans/evangeliser/Evangeliser.jsx';
 import { Dialogue } from './ecrans/evangeliser/Dialogue.jsx';
@@ -147,9 +147,9 @@ function titre([a, b, c, d]) {
   if (a === 'grandir' && b === 'enseignements') return null;  // le titre est dans l'image (maquette 14)
   if (a === 'grandir' && b === 'formation') return 'Formation';
   if (a === 'grandir' && b === 'serie') return NIVEAUX.find((x) => x.id === c)?.nom ?? 'Série';
-  if (a === 'grandir' && b === 'tous') return 'Chercher une leçon';
+  if (a === 'grandir' && b === 'tous') return 'Chercher un enseignement';
   if (a === 'grandir' && b === 'lecons-du-jour') return null;  // titre et retour dans l'image
-  if (a === 'grandir' && b === 'niveau') return NOMS_NIVEAUX[c] ?? 'Leçons';
+  if (a === 'grandir' && b === 'niveau') return (d && titreEtape(c, +d)) || (NOMS_NIVEAUX[c] ?? 'Enseignements');
   if (a === 'grandir' && b === 'enseignement') return ENSEIGNEMENTS.find((x) => x.id === c)?.titre ?? 'Enseignement';
   if (a === 'grandir' && b === 'nouveau-converti') return c ? (placeDans('nc', +c)?.niveau.nom || 'Enseignement') : null;
   if (a === 'grandir' && b === 'decouvrir-jesus') return c ? ((DJ_FONDUS[c] ? ENSEIGNEMENTS.find((x) => x.id === DJ_FONDUS[c]) : DECOUVRIR_JESUS.find((x) => x.jour === +c))?.titre || 'Enseignement') : null;
@@ -206,12 +206,12 @@ function Ecran({ r }) {
   if (a === 'islam') return b === 'coran' ? (c ? <CoranLecture key={c} n={c} vise={d} /> : <CoranListe />) : b === 'hadiths' ? <HadithsListe /> : b === 'hadith' ? <HadithPage key={c + d} recueil={c} numero={d} /> : <IslamAccueil />;
   if (a === 'jouer') return estUnJeu(b) ? <VersJeu jeu={b} id={c} /> : b === 'badges' ? <Badges /> : b === 'bloc' ? <BlocJeux id={c} /> : <Jouer />;
   if (a === 'priere') return b === 'temps' || b === 'maintenant' ? <TempsPriere n={c} key={c} /> : b === 'autres' ? <AutresPrieres /> : b === 'jeune-retraite' ? <JeuneRetraite /> : b === 'section' ? (c === 'proche' ? <PourQuelquun /> : c === 'journal' || c === 'evangelisation' || c === 'combat' || (c === 'veilles' && VEILLES_OUVERTES) ? <Priere section={c} /> : <EcranPriere />) : b === 'demander' ? <DemanderPriere /> : b === 'journal' ? <Journal nouveau={r.params.nouveau} /> : b === 'theme' ? (PRIERES.some((x) => x.id === c) ? <ThemePriere id={c} guide={r.params.guide === '1'} /> : <EcranPriere />) : b === 'jour' ? <JourPriere n={c} guide={r.params.guide === '1'} courte={r.params.courte === '1'} /> : b === 'jours' ? <JoursPriere /> : b === 'lecon' ? <LeconPaul n={c} /> : b === 'veille' && !VEILLES_OUVERTES ? <EcranPriere /> : b === 'veille' ? <Veille key={c} id={VEILLES.some((x) => x.id === 'veille-' + c) ? c : veilleDuMoment().id.slice(7)} /> : b === 'combat' || b === 'besoin' ? <EcranPriere /> : b === 'couple' ? <PourQuelquun id="couple-31" jour={c} fiche={+d} code={r.params.code} prenom={r.params.prenom} /> : b === 'pour-quelqu-un' ? <PourQuelquun id={c} jour={d} prier={r.params.prier === '1'} /> : b === 'chercher' ? <PriereSurMesure q={r.params.q || ''} /> : b === 'retraite' ? (c === 'maintenant' ? <RetraiteEnCours /> : RETRAITE.fiches[c] ? <FicheRetraite id={c} key={c} /> : <Retraite />) : b === 'jeune' ? (c === 'aujourdhui' ? <JourDeJeune /> : FICHES_JEUNE[c] ? <FicheJeune id={c} key={c} /> : <Jeune />) : b === 'nuit' ? <Nuit /> : b === 'sommeil' ? <Nuit /> : <EcranPriere />;
-  if (a === 'grandir' && b === 'niveau') return <NiveauEnseignements key={c} id={c} />;
+  if (a === 'grandir' && b === 'niveau') return d ? <EtapeEnseignements key={c + d} id={c} k={+d} /> : <NiveauEnseignements key={c} id={c} />;
   if (a === 'grandir' && b === 'tous') return <TousEnseignements />;
   if (a === 'grandir' && b === 'lecons-du-jour') return <LeconsDuJour />;
   if (a === 'grandir' && b === 'formation') return <VersNiveaux />;   // les 38 leçons sont déjà rangées dans Fondations et Maturité
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
-  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
+  if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <VersNiveaux />;
   if (a === 'evangeliser') return b === 'message' ? <MessageAudio id={c} ecouter={r.params.ecouter === '1'} /> : b === 'groupe' ? <GroupeEvangeliser id={c} key={c} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
   if (a === 'ecouter') return <Ecouter id={b} />;
   if (a === 'bible') {
@@ -231,10 +231,10 @@ function Ecran({ r }) {
 }
 
 // Les écrans des onglets : un grand titre en haut, sans bouton retour.
-const ongletRacine = ([a, b]) => ({ menu: 'Plus', bible: !b && 'Bible', grandir: (!b || b === 'enseignements') && 'Leçons' }[a] || '');
+const ongletRacine = ([a, b]) => ({ menu: 'Plus', bible: !b && 'Bible', grandir: (!b || b === 'enseignements') && 'Enseignements' }[a] || '');
 
 // À droite du titre : ce que l'on garde, et la recherche.
-const OUTILS_ONGLET = { menu: [[() => ouvrirPlus(), 'recherche', 'Chercher dans Yeshaya']], bible: [['bible/ressources', 'signet', 'Mes favoris et mes notes'], ['bible/recherche', 'recherche', 'Rechercher dans la Bible']], grandir: [['grandir/tous', 'recherche', 'Chercher une leçon']] };
+const OUTILS_ONGLET = { menu: [[() => ouvrirPlus(), 'recherche', 'Chercher dans Yeshaya']], bible: [['bible/ressources', 'signet', 'Mes favoris et mes notes'], ['bible/recherche', 'recherche', 'Rechercher dans la Bible']], grandir: [['grandir/tous', 'recherche', 'Chercher un enseignement']] };
 
 // Un jeu s'ouvre : les barres du haut et du bas se rangent.
 const enPartie = ([, b]) => estUnJeu(b);
@@ -282,7 +282,7 @@ export function App() {
   return (
     <div class={'app' + (r.segments[0] === 'jouer' ? (enPartie(r.segments) ? ' app--partie' : ' app--jeux') : '') + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
       {/* Les enseignements ont leur propre en-tête : retour, partager, menu. */}
-      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || ((r.segments[1] === 'decouvrir-jesus' || r.segments[1] === 'nouveau-converti') && r.segments[2]))) && <Entete titre={titre(r.segments)} onglet={ongletRacine(r.segments)} outils={OUTILS_ONGLET[r.segments[0]]} />}
+      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || ((r.segments[1] === 'decouvrir-jesus' || r.segments[1] === 'nouveau-converti') && r.segments[2]))) && <Entete titre={titre(r.segments)} onglet={ongletRacine(r.segments)} droite={r.segments[1] === 'niveau' && !r.segments[3] && r.segments[0] === 'grandir' ? <InfoNiveau key={r.segments[2]} id={r.segments[2]} /> : null} outils={OUTILS_ONGLET[r.segments[0]]} />}
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
       <MiniLecteur />

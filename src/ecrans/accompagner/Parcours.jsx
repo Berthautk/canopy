@@ -483,7 +483,7 @@ function ChoixRecommande({ pas, v, changer, qui }) {
   const groupe = (titre, l) => l?.length > 0 && <optgroup label={titre}>{l.map((x) => <option value={x.ref}>{x.titre}</option>)}</optgroup>;
   const connue = [...(c?.lecons || []), ...(c?.autres || [])].some((x) => x.ref === v.lecon);
   return <>
-    <label class="etiquette-champ" style="margin-top:0" for="rec-lecon">Une leçon pour {qui}</label>
+    <label class="etiquette-champ" style="margin-top:0" for="rec-lecon">Un enseignement pour {qui}</label>
     <select id="rec-lecon" class="champ" value={v.lecon || ''} onChange={(e) => changer({ ...v, lecon: e.currentTarget.value })}>
       <option value="">Aucune</option>{choisie && !connue && <option value={v.lecon}>{choisie.titre}</option>}
       {groupe('Pour ce thème', c?.lecons)}{groupe('Dans le même sujet', c?.autres)}
@@ -545,7 +545,7 @@ function TerminerRencontre({ f, d, id, k, fermer }) {
             </label>))}
         </div>
       </>}
-      <Pli titre="Je te recommande" sous="Facultatif : une leçon et un petit mot"><ChoixRecommande pas={fini && suivant ? suivant.id : id} v={reco} changer={setReco} qui={d.prenom} /></Pli>
+      <Pli titre="Je te recommande" sous="Facultatif : un enseignement et un petit mot"><ChoixRecommande pas={fini && suivant ? suivant.id : id} v={reco} changer={setReco} qui={d.prenom} /></Pli>
     </Fenetre>
   );
 }

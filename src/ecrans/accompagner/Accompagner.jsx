@@ -521,7 +521,7 @@ export function FicheDisciple({ id }) {
       {d.semaine?.pas === d.pas && <ConseilsDeLaSemaine s={d.semaine} prenom={d.prenom} pourBerger carnet={serveur?.carnets?.[d.pas]} />}
 
       </Pli>}
-      <Pli titre="Je lui recommande" sous={leconRecommandee(d)?.titre || 'Une leçon et un petit mot, si tu veux'}><Recommander d={d} apres={() => setL(lireDisciples())} /></Pli>
+      <Pli titre="Je lui recommande" sous={leconRecommandee(d)?.titre || 'Un enseignement et un petit mot, si tu veux'}><Recommander d={d} apres={() => setL(lireDisciples())} /></Pli>
       <Pli titre="Mes notes" sous="Points à reprendre, sujets de prière">
         <label class="etiquette-champ" style="margin-top:0" for="fd-notes">Mes notes : points à reprendre, sujets de prière</label>
         <textarea id="fd-notes" class="champ champ--zone" rows={4} value={d.notes} onInput={(e) => maj('notes', e.currentTarget.value)} />

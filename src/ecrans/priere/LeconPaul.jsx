@@ -9,9 +9,9 @@ import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passageMed
 
 // La leçon du jour en écrans : un sous-titre commence une nouvelle étape, puis vient le défi.
 export function etapesLecon(f) {
-  const l = [{ nom: 'La leçon', blocs: [] }];
+  const l = [{ nom: "L'enseignement", blocs: [] }];
   f.lecon.paragraphes.forEach((t) => {
-    if (estSousTitre(t)) { const nom = texteLecon(t), e = { nom, blocs: [{ titre: true, lire: { texte: nom }, rendu: () => null }] }; if (l[0].blocs.length || l.length > 1) l.push(e); else l[0] = { ...e, nom: 'La leçon', titre: nom }; }
+    if (estSousTitre(t)) { const nom = texteLecon(t), e = { nom, blocs: [{ titre: true, lire: { texte: nom }, rendu: () => null }] }; if (l[0].blocs.length || l.length > 1) l.push(e); else l[0] = { ...e, nom: "L'enseignement", titre: nom }; }
     else l[l.length - 1].blocs.push({ lire: { texte: texteLecon(t) }, rendu: (x) => <p class="section-ens__texte" {...x}>{t}</p> });
   });
   return [...l, ...(f.defi ? [{ nom: 'Le défi du jour', blocs: [{ titre: true, lire: { texte: 'Le défi du jour' }, rendu: () => null }, { lire: { texte: f.defi }, rendu: (x) => <p class="section-ens__texte" {...x}>{f.defi}</p> }] }] : [])];
@@ -28,21 +28,21 @@ export function LeconPaul({ n }) {
   const num = n === 'aujourdhui' || !n ? numeroDuJour() || 1 : Number(n);
   const [f, setF] = useState(undefined);
   useEffect(() => { setF(undefined); let actif = true; chargerJour(num).then((x) => actif && setF(x || null)).catch(() => actif && setF(null)); return () => { actif = false; }; }, [num]);
-  if (num > Math.max(1, joursEcoules())) return <div class="page"><p class="ligne__desc">Cette leçon n'est pas encore disponible.</p></div>;
-  if (f === undefined) return <div class="page"><p class="verset__attente">Chargement de la leçon du jour…</p></div>;
+  if (num > Math.max(1, joursEcoules())) return <div class="page"><p class="ligne__desc">Cet enseignement n'est pas encore disponible.</p></div>;
+  if (f === undefined) return <div class="page"><p class="verset__attente">Chargement de l'enseignement du jour…</p></div>;
   if (!aLecon(f)) return (
-    <div class="page"><p class="ligne__desc">La leçon de ce jour n'est pas encore écrite.</p>
+    <div class="page"><p class="ligne__desc">L'enseignement de ce jour n'est pas encore écrit.</p>
       <a class="bouton bouton--contour" href="#/grandir">Voir les enseignements</a></div>);
   const passages = passageMedite(f);
   const aujourdhui = f.jour === (numeroDuJour() || 1);
-  return <LeconEnEtapes key={num} id={'lecon-paul-' + num} image="/assets/photos/prier-colline-soleil.webp" haut={'Leçon du jour · ' + dateLongue(f.jour)} titre={f.lecon.titre}
+  return <LeconEnEtapes key={num} id={'lecon-paul-' + num} image="/assets/photos/prier-colline-soleil.webp" haut={'Enseignement du jour · ' + dateLongue(f.jour)} titre={f.lecon.titre}
     priere={() => aller('priere/jour/' + (aujourdhui ? 'aujourdhui' : f.jour))}
     etapes={[{ nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><div class="passage-du-jour"><PassageCite reference={r} /></div></div> })) }, ...etapesLecon(f)]} />;
 }
 
 // Onglet Enseignements : les leçons du jour déjà parues (jusqu'à aujourd'hui, jamais les jours à venir), la plus récente en haut.
 export function LeconsDuJour() {
-  return <div class="page"><Banniere image="/assets/photos/prier-colline-soleil.webp" titre="Leçons du jour" sous="Les leçons de Prier comme Paul, à relire ou à réécouter." retour="grandir" /><ListeLeconsDuJour /></div>;
+  return <div class="page"><Banniere image="/assets/photos/prier-colline-soleil.webp" titre="Enseignements du jour" sous="Les enseignements de Prier comme Paul, à relire ou à réécouter." retour="grandir" /><ListeLeconsDuJour /></div>;
 }
 // La liste seule : aussi un filtre de « Chercher une leçon ».
 export function ListeLeconsDuJour() {
@@ -56,8 +56,8 @@ export function ListeLeconsDuJour() {
   }, [fin]);
   return (
     <>
-      {!jours ? <p class="verset__attente">Chargement des leçons…</p>
-        : !jours.length ? <p class="ligne__desc" style="margin:12px 4px">Aucune leçon du jour pour le moment.</p>
+      {!jours ? <p class="verset__attente">Chargement des enseignements…</p>
+        : !jours.length ? <p class="ligne__desc" style="margin:12px 4px">Aucun enseignement du jour pour le moment.</p>
         : <div class="liste" style="margin-top:12px">{jours.map((f) => (
           <a class="carte ligne" href={'#/priere/lecon/' + f.jour}>
             <span class="ligne__icone"><Icone nom="ampoule" /></span>

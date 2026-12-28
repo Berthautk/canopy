@@ -2,8 +2,9 @@ import { useId } from 'preact/hooks';
 // Toutes les icônes de Yeshaya : la famille Lucide, au trait (24×24). Elles prennent la couleur du texte autour d'elles.
 import { LUCIDE } from './iconesLucide.js';
 import { FLAMME, MAINS, CROIX } from './logoTrace.js';
-// Les deux seules qui portent un chiffre.
+// Les deux seules qui portent un chiffre, et « Lecture continue » (la page tourne toute seule).
 const P = {
+  enchainer: <><path d="M3 5h11" /><path d="M3 10h11" /><path d="M3 15h7" /><path d="M19 5v11a3 3 0 0 1-3 3h-3" /><path d="m16 16-3 3 3 3" /></>,
   reculer15: <><path d="M3 12a9 9 0 1 0 3-6.7L3 8" /><path d="M3 3v5h5" /><text x="12" y="15.5" font-size="7.5" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">15</text></>,
   avancer15: <><path d="M21 12a9 9 0 1 1-3-6.7L21 8" /><path d="M21 3v5h-5" /><text x="12" y="15.5" font-size="7.5" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">15</text></>,
 };

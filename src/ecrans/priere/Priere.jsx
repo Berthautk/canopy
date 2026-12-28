@@ -220,7 +220,7 @@ const ouvrirLecon = (id) => { const r = repriseLecture(id + '-lecon'); return { 
 function LeconPriere({ id, l, titre, lancer, lecture, setLecture }) {
   const vid = id + '-lecon', va = useVoixActive(vid), { blocs, pos } = planLecon(l, titre), nb = l.sections.length;
   return (
-        <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} nbParties={nb} fermer={() => setLecture(null)} libelleFin="Terminer"
+        <LecteurConcentre id={vid} titre={titre} blocs={blocs} depart={lecture} continu={false} nbParties={nb} fermer={() => setLecture(null)} libelleFin="Terminer"
           priere={{ ouvrir: () => { setLecture(null); lancer(); } }} finir={() => quitterVers('priere')}>
           {l.objectifs?.length > 0 && (
             <section class="lecteur__objectifs" {...va(pos.objectifs)}><h3>Dans cet enseignement, tu vas apprendre</h3>

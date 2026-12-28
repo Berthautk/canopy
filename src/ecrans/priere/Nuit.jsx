@@ -37,7 +37,7 @@ export function Nuit() {
   if (vue === 'nuit' && enCours) return <NuitEnCours etat={enCours} depart={depart} sauve={sauve} fin={partir} oublier={() => ecrire(null)} />;
   return <>
     <Plan revoir={() => setIntro(true)} commencer={(e) => { effacerProgres('priere:' + cleDeNuit(e)); sauve(e); setDepart(0); setVue('nuit'); }} />
-    {intro && <LecteurConcentre id="nuit-intro" titre="Nuit de prière" depart={{ depuisDebut: true }} blocs={N.intro.flatMap((e) => [{ texte: e.titre + '.' }, { texte: [].concat(e.texte).join('\n') }])} fermer={finIntro} finir={finIntro} motFin="Tu es prêt." libelleFin="Préparer ma nuit">
+    {intro && <LecteurConcentre continu={false} id="nuit-intro" titre="Nuit de prière" depart={{ depuisDebut: true }} blocs={N.intro.flatMap((e) => [{ texte: e.titre + '.' }, { texte: [].concat(e.texte).join('\n') }])} fermer={finIntro} finir={finIntro} motFin="Tu es prêt." libelleFin="Préparer ma nuit">
       {N.intro.map((e, i) => <section data-etape={`${i + 1} sur ${N.intro.length}`} class="section-ens pas-lecon"><h2 class="phase__titre" data-voix={i * 2}>{e.titre}</h2><div data-voix={i * 2 + 1}>{[].concat(e.texte).map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div></section>)}
     </LecteurConcentre>}
   </>;

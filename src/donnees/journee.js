@@ -61,7 +61,7 @@ export function pasDuJour() {
   ] : [
     ref && ['verset', '#/' + cheminMontrer(ref) + '?journee=1', 'bible', 'Le verset du jour', ecrireReference(ref)],
     tp && ['priere', '#/priere/temps', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
-    lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
+    lecon && ['lecon', lienDe(lecon), 'ampoule', 'Mon enseignement', lecon.titre],
   ]).filter(Boolean);
   const titre = avecLecon ? f.lecon.titre : tp?.titre || lecon?.titre || '';   // le titre du jour, en grand sur l'accueil
   return { pas, titre, niveau: N, fait, total: suite.length };

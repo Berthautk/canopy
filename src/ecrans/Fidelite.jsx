@@ -44,7 +44,7 @@ export function Fidelite() {
       {finies.length > 0 && <><h2 class="titre-section">Terminés</h2>
         <section class="carte bloc reprises">{finies.map((a) => (
           <div class="reprises__ligne"><span class="ligne__icone"><Icone nom="verifie" /></span><span><b>{a.titre}</b><small>{depuis(a.finiLe)}</small></span></div>))}</section></>}
-      {!reste.length && !finies.length && <Vide icone="fidelite" titre="Rien pour l'instant" texte="Commence une prière ou une leçon : tu la retrouveras ici, pour la continuer." lien="accueil" bouton="Commencer ma journée" />}
+      {!reste.length && !finies.length && <Vide icone="fidelite" titre="Rien pour l'instant" texte="Commence une prière ou un enseignement : tu le retrouveras ici, pour continuer." lien="accueil" bouton="Commencer ma journée" />}
     </div>
   );
 }

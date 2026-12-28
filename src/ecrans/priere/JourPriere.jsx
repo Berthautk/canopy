@@ -49,7 +49,7 @@ export function JourPriere({ n, guide, courte }) {
     <div class="page theme-page">
       <Couverture image={IMAGE} haut={'Prier comme Paul · ' + dateLongue(j.jour)} titre={j.titre} sous={j.passage}
         principal={{ t: 'Prier maintenant', faire: () => aller('priere/temps' + (auj ? '' : '/' + num)) }}
-        second={avecLecon ? { t: auj ? "Lire d'abord la méditation" : "Lire d'abord la leçon", icone: 'bible', faire: () => aller(auj ? 'bible/meditation' : 'priere/lecon/' + num) } : null} />
+        second={avecLecon ? { t: auj ? "Lire d'abord la méditation" : "Lire d'abord l'enseignement", icone: 'bible', faire: () => aller(auj ? 'bible/meditation' : 'priere/lecon/' + num) } : null} />
       <details class="couv-plus" open={!avecLecon}><summary>Le passage et la déclaration du jour</summary>
         {!avecLecon && <p>{j.introduction}</p>}
         {(avecLecon ? passageMedite(j) : lisibles).map((r) => <PassageCite reference={r} />)}
@@ -71,7 +71,7 @@ export function JoursPriere() {
   return (
     <div class="page">
       <h2 class="titre-section">Prier comme Paul</h2>
-      <a class="mq-ligne mq-ligne--carre" style="margin-bottom:12px" href="#/grandir/lecons-du-jour"><i class="carre carre--prune"><Icone nom="enseignements" taille={22} /></i><span><b>Toutes les leçons du jour</b><small>Relire la leçon d'un jour passé</small></span><Icone nom="chevron" taille={22} /></a>
+      <a class="mq-ligne mq-ligne--carre" style="margin-bottom:12px" href="#/grandir/lecons-du-jour"><i class="carre carre--prune"><Icone nom="enseignements" taille={22} /></i><span><b>Tous les enseignements du jour</b><small>Relire l'enseignement d'un jour passé</small></span><Icone nom="chevron" taille={22} /></a>
       <p class="ligne__desc" style="margin:-4px 4px 10px">{avantLeDebut() ? `Le parcours commence le ${dateDuJour(1)}.` : `Du ${dateDuJour(THEMES[0].jour).replace(/^\S+ /, '')} au ${dateDuJour(THEMES[THEMES.length - 1].jour).replace(/^\S+ /, '')}. À minuit, la fiche suivante remplace celle de la veille.`}</p>
       <div class="liste">{THEMES.map((x) => {
         const ouvert = x.jour <= Math.max(1, ecoule) && !(avantLeDebut() && x.jour > 1), fait = dejaPriee(faits, x.jour);

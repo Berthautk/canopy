@@ -1,10 +1,9 @@
-import { useState, useEffect } from 'preact/hooks';
+import { useState } from 'preact/hooks';
 import { PrierPlein } from '../ecrans/priere/PrierPlein.jsx';
 import { Icone } from './Icone.jsx';
 import { CarteCitation } from './Verset.jsx';
-import { TexteRefs } from './TexteRefs.jsx';
 import { BarreEcoute, useVoixActive } from './Ecouter.jsx';
-import { voix, lireAVoixHaute, arreterVoix } from '../audio/voix.js';
+import { arreterVoix } from '../audio/voix.js';
 import { parcours, noterDecision } from '../donnees/priere.js';
 import { compter } from '../donnees/mesure.js';
 import { notifier } from './Notification.jsx';
@@ -162,11 +161,13 @@ const TITRE_SEUL = 'Ne marche pas seul.';
 const SEUL = "Si tu as prié, ou si Dieu a fait quelque chose pour toi, raconte-le-nous : ton histoire peut relever quelqu'un d'autre. Et si tu veux grandir, nous sommes là pour toi : pour t'accompagner, te conseiller, prier avec toi, et t'aider à trouver une Bible, un manuel ou un enseignement.";
 
 const finDe = (e) => APPEL[e.fin] || APPEL.court;
-export const blocsAppel = (e) => [
-  { texte: finDe(e).titre }, ...(e.appel ? [{ texte: e.appel }] : []), ...finDe(e).blocs,
-  { texte: TITRE_EXAMEN }, { texte: EXAMEN }, ...(e.examen ? [{ texte: e.examen }] : []), { texte: PARDON }, { reference: '1 Jean 1:9' },
-  { texte: TITRE_SEUL }, { texte: SEUL },
-];
+// Les trois dernières pages d'un enseignement : l'invitation, l'examen, ne pas marcher seul. pages = l'atelier de pagesEns.jsx.
+export function chapitresAppel({ chapitre, texte, verset, libre }, e) {
+  const f = finDe(e), b = (x) => (x.reference ? verset(x.reference) : texte(x.texte));
+  chapitre({ etape: 'La paix avec Dieu', titre: f.titre, items: [e.appel && texte(e.appel), ...f.blocs.map(b), libre(<BoutonPaix e={e} />)] });
+  chapitre({ etape: TITRE_EXAMEN, titre: TITRE_EXAMEN, items: [texte(EXAMEN), e.examen && texte(e.examen), texte(PARDON), verset('1 Jean 1:9')] });
+  chapitre({ etape: 'Ne marche pas seul', titre: TITRE_SEUL, items: [texte(SEUL), libre(<NousEcrire />, 34)] });
+}
 
 // Les trois raisons de nous écrire, d'abord pour grandir dans la foi.
 export function NousEcrire() {
@@ -179,32 +180,19 @@ export function NousEcrire() {
   );
 }
 
-export function AppelFinal({ e, premier }) {
+// Le bouton qui mène à la prière : ici même après une invitation complète, sinon par la page « Recevoir Jésus ».
+function BoutonPaix({ e }) {
   const p = useSignal(parcours);
   const [prie, setPrie] = useState(false), [fait, setFait] = useState(false);
-  const va = useVoixActive(e.id), l = blocsAppel(e), complet = e.fin === 'complet';
-  const iExamen = l.findIndex((b) => b.texte === TITRE_EXAMEN), iSeul = l.findIndex((b) => b.texte === TITRE_SEUL);
-  const rendre = (b, i) => (b.reference ? <div {...va(premier + i)}><CarteCitation reference={b.reference} /></div> : <p class="section-ens__texte" {...va(premier + i)}><TexteRefs texte={b.texte} /></p>);
-  const morceau = (de, a) => l.slice(de, a).map((b, k) => rendre(b, de + k));
-  return (
-    <section class="section-ens appel-final">
-      <h2 class="phase__titre" {...va(premier)}>{l[0].texte}</h2>
-      {morceau(1, iExamen)}
-      {fait
-        ? <div class="appel-final__fait" role="status"><p><b>Si tu as prié du fond du cœur, Jésus habite maintenant en toi.</b> Dieu l'a promis, et il ne ment pas. Ne reste pas seul : fais tes premiers pas avec lui.</p>
-            <a class="bouton bouton--plein" style="width:100%" href="#/grandir/nouveau-converti">Mes 30 premiers jours avec Jésus</a></div>
-        : complet
-          ? <button class="bouton bouton--or lecteur__large" onClick={() => { arreterVoix(); compter('priere-salut-debut', 'enseignement'); setPrie(true); }}><Icone nom="priere" taille={20} /> Je veux faire la paix avec Dieu</button>
-          : <a class="bouton bouton--or lecteur__large" href="#/recevoir-jesus" onClick={arreterVoix}><Icone nom="priere" taille={20} /> Comment recevoir Jésus ?</a>}
-      <h3 class="section-ens__sous" {...va(premier + iExamen)}>{TITRE_EXAMEN}</h3>
-      {morceau(iExamen + 1, iSeul)}
-      <h3 class="section-ens__sous" {...va(premier + iSeul)}>{TITRE_SEUL}</h3>
-      {morceau(iSeul + 1, l.length)}
-      <NousEcrire />
-      {prie && <PriereSalut id={e.id + '-salut'} fermer={() => { arreterVoix(); setPrie(false); }}
-        fin={() => { arreterVoix(); if (!p.decision) noterDecision('enseignement'); notifier('Bienvenue dans la famille de Dieu !'); setPrie(false); setFait(true); }} />}
-    </section>
-  );
+  if (fait) return <div class="appel-final__fait" role="status"><p><b>Si tu as prié du fond du cœur, Jésus habite maintenant en toi.</b> Dieu l'a promis, et il ne ment pas. Ne reste pas seul : fais tes premiers pas avec lui.</p>
+    <a class="bouton bouton--plein" style="width:100%" href="#/grandir/nouveau-converti">Mes 30 premiers jours avec Jésus</a></div>;
+  return <>
+    {e.fin === 'complet'
+      ? <button type="button" class="ens-page__prier" onClick={() => { arreterVoix(); compter('priere-salut-debut', 'enseignement'); setPrie(true); }}><Icone nom="priere" taille={22} /> Je veux faire la paix avec Dieu</button>
+      : <a class="ens-page__prier" href="#/recevoir-jesus" onClick={arreterVoix}><Icone nom="priere" taille={22} /> Comment recevoir Jésus ?</a>}
+    {prie && <PriereSalut id={e.id + '-salut'} fermer={() => { arreterVoix(); setPrie(false); }}
+      fin={() => { arreterVoix(); if (!p.decision) noterDecision('enseignement'); notifier('Bienvenue dans la famille de Dieu !'); setPrie(false); setFait(true); }} />}
+  </>;
 }
 
 // La page « Recevoir Jésus » : pourquoi, comment, puis la prière à répéter.

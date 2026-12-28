@@ -7,12 +7,16 @@ import { useSignal } from '../outils/signal.js';
 import { useVoixActive } from './Ecouter.jsx';
 import { oublierOrdre, quitterVers, remplacerPlein } from '../outils/routeur.js';
 import { sansPoint } from '../outils/typographie.js';
+import { reglages, modifierReglages } from '../donnees/reglages.js';
 
 // Où en est-on dans une leçon commencée et pas finie : la page atteinte. Finie, il n'en reste rien : elle se rouvre au début.
 export function repriseLecture(id) {
   const p = lireProgres('lecture:' + id);
-  return p?.etape >= 1 || p?.partie >= 2 ? { partie: p.partie || 0, etape: p.etape, total: p.total } : null;
+  return p?.etape >= 1 || p?.partie >= 2 ? { partie: p.partie || 0, etape: p.etape, total: p.total, fin: p.fin } : null;
 }
+// Un enseignement se lit maintenant une idée par page (« fin » note cette nouvelle numérotation).
+// Une place gardée avant ce changement comptait les points : on rouvre au début du même point.
+export const departDe = (r) => (!r ? { depuisDebut: true } : r.fin ? { etape: r.etape, partie: r.partie } : { partie: r.partie || Math.min(r.etape || 1, r.total || 1) });
 export const oublierLecture = (id) => { effacerProgres('lecture:' + id); oublierPosition(id); };
 
 // La couverture : une photo, un titre, un grand bouton. La même avant une leçon et avant une veille.
@@ -53,7 +57,7 @@ export function TetePas({ total, n, nom, sous, retour, fermer, etiquette = 'Ferm
         {ouvert && <>
           <div class="en-menu__fond" onClick={() => setOuvert('')} />
           {ouvert === 'menu' ? <div class="en-menu pas-menu" role="menu">{menu.map(([t, ic, f]) => <button type="button" role="menuitem" onClick={() => { setOuvert(''); f(); }}><Icone nom={ic} taille={20} /> {t}</button>)}</div>
-            : <div class="en-menu pas-menu pas-pages" role="menu" aria-label="Toutes les pages">{pages().map((t, k) => <button type="button" role="menuitem" aria-current={k === n ? 'page' : undefined} onClick={() => { setOuvert(''); allerA(k); }}><i>{k + 1}</i> <span>{t}</span></button>)}</div>}
+            : <div class="en-menu pas-menu pas-pages" role="menu" aria-label="Toutes les pages">{pages().map(([pg, t], k, l) => <button type="button" role="menuitem" aria-current={pg <= n && !(l[k + 1]?.[0] <= n) ? 'page' : undefined} onClick={() => { setOuvert(''); allerA(pg); }}><i>{k + 1}</i> <span>{t}</span></button>)}</div>}
         </>}
       </div>
     </>);
@@ -90,14 +94,17 @@ export function FlammeTemps({ part = 0, pause, finie, basculer, children }) {
 // Les enfants portent aussi data-voix : la voix lit les passages de la page ouverte, puis elle s'arrête. Elle ne tourne jamais la page.
 // surFin : appelé une fois, quand la dernière page s'ouvre (la leçon est notée comme lue). finir : on quitte la leçon finie. fermer : on s'arrête au milieu.
 const debuteEtape = (x) => x?.props && (x.props['data-partie'] || x.props['data-etape']);
-export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, priere, suivante, surEcran, surFin, motFin, finContenu, children }) {
+// ecranFin : un écran entier à la place de la dernière page (« Enseignement terminé »). fines : la leçon est découpée en petites pages, une idée par page.
+// Lecture continue (réglage gardé sur le téléphone, éteint au départ) : quand la voix a fini la page, la page tourne et la voix lit la suivante. continu={false} : jamais ici (la prière).
+export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, priere, suivante, surEcran, surFin, motFin, finContenu, ecranFin, fines, continu = true, children }) {
+  const enContinu = !!useSignal(reglages).lectureContinue && continu;
   const corps = useRef(null), v = useSignal(voix), actif = v.id === id;
   const etapes = [];
   toChildArray(children).forEach((x) => { if (!etapes.length || debuteEtape(x)) etapes.push([x]); else etapes[etapes.length - 1].push(x); });
   const partieDe = (k) => +(etapes[k]?.[0]?.props?.['data-partie'] || 0), nomDe = (k) => (k === 0 && !debuteEtape(etapes[0]?.[0]) ? 'Pour commencer' : partieDe(k) ? `Point ${partieDe(k)} sur ${nbParties}` : etapes[k]?.[0]?.props?.['data-etape'] || '');
   const total = etapes.length + 1, fin = total - 1, bornee = (k) => Math.max(0, Math.min(fin, k));   // le dernier écran est la fin
   const [n, setN] = useState(() => bornee(depart.depuisDebut ? 0 : depart.etape ?? Math.max(0, etapes.findIndex((_, k) => depart.partie && partieDe(k) === depart.partie))));
-  const [vitesse, setVitesse] = useState(false), [seLit, setSeLit] = useState(false);
+  const [vitesse, setVitesse] = useState(false), [seLit, setSeLit] = useState(false), [lancee, setLancee] = useState(!!depart.voix);   // lancee : la voix a été lancée, on montre « Lecture continue »
   const ici = useRef(n); ici.current = n;
   const suite = useRef(!!depart.voix), aLancer = useRef(!!depart.voix), finie = useRef(false);   // suite : la personne a lancé l'écoute, la page suivante se lira après « Suivant »
   const sortir = () => (ici.current === fin ? finir : fermer)();
@@ -118,7 +125,7 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
     const c = corps.current; if (c) c.scrollTop = 0;
     setSeLit(passages(n).length > 0);
     if (n === fin && !finie.current) { finie.current = true; oublierLecture(id); surFin?.(); }
-    if (n >= 1 && n < fin && !finie.current) garderProgres('lecture:' + id, { etape: n, partie: partieDe(n) || lireProgres('lecture:' + id)?.partie || 0, total: nbParties });
+    if (n >= 1 && n < fin && !finie.current) garderProgres('lecture:' + id, { etape: n, fin: fines ? fin : undefined, partie: partieDe(n) || lireProgres('lecture:' + id)?.partie || 0, total: nbParties });
     surEcran?.(n, n === fin);
     if (partieDe(n)) surPartie?.(partieDe(n), n / fin);
     if (n > 0 && !partieDe(n) && etapes.some((_, k) => k < n && partieDe(k))) surBas?.();
@@ -126,8 +133,13 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
     aLancer.current = false; const t = setTimeout(lirePage, 200); return () => clearTimeout(t);
   }, [n]);
 
-  // Changer de page arrête toujours la voix. Après « Suivant », elle lit la nouvelle page si la personne avait lancé l'écoute.
-  const aller = (k, avance) => { const cible = bornee(k); if (actif) arreterVoix(); if (cible === n) return; oublierPosition(id); aLancer.current = !!avance && suite.current; setVitesse(false); setN(cible); };
+  // La voix et la page avancent toujours ensemble. Changer de page arrête la voix ; elle lit la nouvelle page après « Suivant » si l'écoute était lancée,
+  // et aussi en revenant en arrière si elle était en train de lire.
+  const aller = (k, avance) => {
+    const cible = bornee(k), parlait = voix.valeur.id === id && voix.valeur.lecture;
+    if (voix.valeur.id === id) arreterVoix(); if (cible === n) return;
+    oublierPosition(id); aLancer.current = (!!avance && suite.current) || parlait; setLancee(aLancer.current); setVitesse(false); setN(cible);
+  };
   // « Revoir le point 3 », depuis les questions.
   useEffect(() => {
     const f = (e) => { const k = etapes.findIndex((_, i) => partieDe(i) === +e.detail); if (k >= 0) aller(k); };
@@ -141,27 +153,43 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
   const enLecture = actif && v.lecture, ecoutee = actif && v.termine;
   const ecouter = () => {
     if (enLecture) { suite.current = false; pauseVoix(); return; }
-    suite.current = true;
+    suite.current = true; setLancee(true);
     if (actif && !v.termine) reprendreVoix(); else lirePage();
   };
-  // Les noms des pages, pour en ouvrir une directement.
-  const pages = () => [...etapes.map((_, k) => sansPoint((!partieDe(k) && k ? '' : corps.current?.querySelector(`[data-ecran="${k}"] :is(h2, h3)`)?.textContent.replace(/^\d+\.?\s*/, '')) || nomDe(k))), 'Fin'];
+  // Lecture continue : la page est lue, on tourne. Une page sans rien à lire (des questions à cocher) est passée ; tout s'arrête sur l'écran de la fin.
+  useEffect(() => {
+    if (!ecoutee || !enContinu || n >= fin) return;
+    const t = setTimeout(() => { let k = n + 1; while (k < fin && !passages(k).length) k++; suite.current = true; aller(k, true); }, 650);
+    return () => clearTimeout(t);
+  }, [ecoutee, enContinu, n]);
+  // Tourner la page avec le doigt : vers la gauche, la suivante ; vers la droite, celle d'avant.
+  const doigt = useRef(null);
+  const poser = (e) => { const t = e.touches[0], c = e.target.closest?.('textarea, input, select, [data-glisse]'); doigt.current = e.touches.length === 1 && !c && t.clientX > 18 && t.clientX < innerWidth - 18 ?   /* le bord : le geste « retour » du téléphone */ { x: t.clientX, y: t.clientY } : null; };
+  const lever = (e) => {
+    const d = doigt.current, t = e.changedTouches[0]; doigt.current = null; if (!d || String(getSelection?.() || '')) return;
+    const x = t.clientX - d.x, y = t.clientY - d.y; if (Math.abs(x) < 56 || Math.abs(x) < 1.8 * Math.abs(y)) return;
+    if (x < 0 && n < fin) aller(n + 1, true); else if (x > 0 && n) aller(n - 1);
+  };
+  // Les noms des pages, pour en ouvrir une directement. Dans un enseignement, un nom par point, pas un par petite page.
+  const nomPage = (k) => sansPoint((!partieDe(k) && k ? '' : corps.current?.querySelector(`[data-ecran="${k}"] :is(h2, h3)`)?.textContent.replace(/^\d+\.?\s*/, '')) || nomDe(k));
+  const pages = () => { const l = [...etapes.map((_, k) => [k, nomPage(k)]), [fin, 'Fin']]; return fines ? l.filter(([k]) => k === 0 || k === fin || (partieDe(k) ? partieDe(k) !== partieDe(k - 1) : nomDe(k) !== nomDe(k - 1))) : l; };
 
+  if (ecranFin && n === fin) return <div class="lecteur pas fin-ens" role="dialog" aria-modal="true" aria-label={'Terminé : ' + titre} onTouchStart={poser} onTouchEnd={lever}>{ecranFin({ avant: () => aller(n - 1), fermer: finir })}</div>;
   return (
     <div class="lecteur pas" role="dialog" aria-modal="true" aria-label={'Lecture : ' + titre}>
       <TetePas total={total} n={n} nom={titre} retour={() => (n ? aller(n - 1) : fermer())} fermer={sortir} etiquette="Fermer la lecture" pages={pages} allerA={aller} />
 
-      <div class="lecteur__corps" ref={corps} data-defile>
+      <div class="lecteur__corps" ref={corps} data-defile onTouchStart={poser} onTouchEnd={lever}>
         {etapes.map((l, k) => <div class="pas-ecran" data-ecran={k} hidden={k !== n} key={k}>{l}</div>)}
         <div class="pas-ecran" data-ecran={fin} hidden={n !== fin}>
           <div class="lecteur__fin">
             <span class="lecteur__fin-icone"><Icone nom={priere ? 'priere' : 'verifie'} taille={34} /></span>
             <h2>{motFin || "L'enseignement est terminé !"}</h2>
-            <p>{priere ? "Ce que tu viens d'apprendre peut devenir ta prière. Tu peux aussi t'arrêter ici." : 'Garde un seul point de cette leçon, et vis-le aujourd\'hui.'}</p>
+            <p>{priere ? "Ce que tu viens d'apprendre peut devenir ta prière. Tu peux aussi t'arrêter ici." : 'Garde une seule chose, et vis-la aujourd\'hui.'}</p>
             {finContenu}
             {priere && <button class="mq-bouton couv__go" onClick={priere.ouvrir}>Prier maintenant</button>}
             <button class={priere ? 'couv__second' : 'mq-bouton couv__go'} onClick={finir}>{libelleFin}</button>
-            {suivante && <a class="couv__petit" href={suivante.lien} onClick={(e) => { e.preventDefault(); remplacerPlein(suivante.lien.slice(2)); }}>Leçon suivante : {sansPoint(suivante.titre)}</a>}
+            {suivante && <a class="couv__petit" href={suivante.lien} onClick={(e) => { e.preventDefault(); remplacerPlein(suivante.lien.slice(2)); }}>Enseignement suivant : {sansPoint(suivante.titre)}</a>}
           </div>
         </div>
       </div>
@@ -174,10 +202,15 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
             {VITESSES_VOIX.map((x) => <button aria-pressed={v.vitesse === x} onClick={() => vitesseVoix(x)}>{String(x).replace('.', ',')}×</button>)}
             <button onClick={() => sauterVoix(1)} aria-label="Passage suivant"><Icone nom="chevron" taille={18} /></button>
           </div>)}
-        {ecoutee && <p class="page-ecoutee" role="status"><Icone nom="verifie" taille={18} trait={3} /> Page écoutée</p>}
+        {ecoutee && !enContinu ? <p class="page-ecoutee" role="status"><Icone nom="verifie" taille={18} trait={3} /> Page écoutée. Touche « Suivant ».</p>
+          : enContinu && lancee && (enLecture || ecoutee) ? <p class="page-ecoutee"><Icone nom="son" taille={18} /> La page tourne avec la voix.</p> : null}
+        {lancee && seLit && (
+          <div class="lect-continue">
+            {continu && <button type="button" role="switch" aria-checked={enContinu} onClick={() => modifierReglages({ lectureContinue: !enContinu })}><Icone nom="enchainer" taille={21} /><b>Lecture continue</b><i aria-hidden="true" /></button>}
+            {enLecture && <button type="button" class="pas-bas__vitesse" onClick={() => setVitesse(!vitesse)} aria-pressed={vitesse} aria-label="Vitesse de la voix">{String(v.vitesse || 1).replace('.', ',')}×</button>}
+          </div>)}
         <div class="pas-bas">
           {seLit && <button class={'pas-bas__second' + (enLecture ? ' pas-bas__second--on' : '')} onClick={ecouter}><Icone nom={enLecture ? 'pause' : ecoutee ? 'rejouer' : 'son'} taille={20} /> {enLecture ? 'Pause' : ecoutee ? 'Réécouter' : 'Écouter'}</button>}
-          {enLecture && <button class="pas-bas__vitesse" onClick={() => setVitesse(!vitesse)} aria-pressed={vitesse} aria-label="Vitesse de la voix">{String(v.vitesse || 1).replace('.', ',')}×</button>}
           <button class={'pas-bas__suite' + (ecoutee ? ' halo' : '')} onClick={() => aller(n + 1, true)}>Suivant <Icone nom="chevron" taille={20} /></button>
         </div>
       </>}
