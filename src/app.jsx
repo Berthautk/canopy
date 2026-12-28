@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
-import { BarreOnglets } from './composants/Navigation.jsx';
+import { BarreOnglets, ouvrirPlus } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { FeuillePartage } from './composants/PartagerVerset.jsx';
 import { Demarrage, PremierChoix } from './ecrans/Demarrage.jsx';
@@ -46,7 +46,7 @@ import { SortieAvantFin } from './composants/SortieAvantFin.jsx';
 import { EnseignementEcrit } from './ecrans/grandir/EnseignementEcrit.jsx';
 import { Grandir, Enseignements, SerieEnseignements, NiveauEnseignements, TousEnseignements } from './ecrans/grandir/Grandir.jsx';
 import { Parcours, PARCOURS } from './ecrans/grandir/NouveauConverti.jsx';
-import { Evangeliser, Article, Rubrique } from './ecrans/evangeliser/Evangeliser.jsx';
+import { Evangeliser, GroupeEvangeliser, TITRES_GROUPES, Article, Rubrique } from './ecrans/evangeliser/Evangeliser.jsx';
 import { Dialogue } from './ecrans/evangeliser/Dialogue.jsx';
 import { PourQuelquun } from './ecrans/priere/PourQuelquun.jsx';
 import { OUVERTURES } from './donnees/ouverturesPriere.js';
@@ -57,10 +57,11 @@ import { Approche } from './ecrans/evangeliser/Approche.jsx';
 import { IslamAccueil, CoranListe, CoranLecture, HadithsListe, HadithPage } from './ecrans/islam/Islam.jsx';
 import { RECUEILS } from './ecrans/islam/donnees.js';
 import { Admin } from './ecrans/Admin.jsx';
+import { MenuPlus } from './ecrans/Menu.jsx';
 import { Equilibre, Rappels } from './ecrans/Equilibre.jsx';
 import { Formation } from './ecrans/grandir/Formation.jsx';
 import { EcranDiscret, BoutonDiscret, SuiteDiscret } from './composants/EcranDiscret.jsx';
-import { VersCarnetBilan, AccompagnerMenu, EspaceConverti, MesDisciples, AvantRencontre, Envoye, ReponsesDisciple } from './ecrans/accompagner/Parcours.jsx';
+import { AideBerger, VersCarnetBilan, AccompagnerMenu, EspaceConverti, MesDisciples, AvantRencontre, Envoye, ReponsesDisciple } from './ecrans/accompagner/Parcours.jsx';
 import { pasDe } from './ecrans/accompagner/Accompagner.jsx';
 import { lienDisciple } from './donnees/suivi.js';
 import { RencontreAccueil, Essai, Pas, Bilan, BilanSynthese, FicheDisciple, Orientations, Volumes } from './ecrans/accompagner/Accompagner.jsx';
@@ -92,10 +93,10 @@ const A_VENIR = {
 
 // Titre de la barre secondaire (avec bouton retour) selon l'écran.
 function titre([a, b, c, d]) {
-  if (a === 'parametres') return "Paramètres de l'application";
+  if (a === 'parametres') return 'Réglages et aide';
   if (a === 'a-propos') return 'À propos de Yeshaya';
   if (a === 'nouveautes') return 'Nouveautés';
-  if (a === 'temoignages') return b ? 'Témoignage' : 'Témoignages';
+  if (a === 'temoignages') return b ? 'Témoignage' : "Témoignages de l'équipe";
   if (a === 'annonces') return b ? 'Annonce' : 'Annonces';
   if (a === 'admin') return { detail: 'Tout le détail', suivi: 'Suivi des convertis', historique: 'Historique', rapport: 'Envoyer le rapport' }[b] || 'Espace administrateur';
   if (a === 'plus') return 'Mon espace';
@@ -107,7 +108,7 @@ function titre([a, b, c, d]) {
   if (a === 'confidentialite') return 'Confidentialité';
   if (a === 'ecrire') return 'Nous écrire';
   if (a === 'recevoir-jesus') return 'Recevoir Jésus';
-  if (a === 'fidelite') return 'Ma fidélité';
+  if (a === 'fidelite') return 'Mon historique';
   if (a === 'priere' && (!b || b === 'temps' || b === 'maintenant')) return null;  // le titre est dans l'écran
   if (a === 'priere' && b === 'autres') return 'Autres prières';
   if (a === 'priere' && b === 'jeune-retraite') return 'Jeûne et retraite';
@@ -138,6 +139,8 @@ function titre([a, b, c, d]) {
     const th = b === 'pas' ? pasDe(c) : null;
     if (!b) return 'Accompagner';
     if (b === 'suivi') return 'Accompagner';
+    if (b === 'aide') return "Pour t'aider";
+    if (b === 'encadreur' && !c) return 'Accompagner';
     if (b === 'trouver') return 'Trouver un berger';
     if (b === 'pas' && th && p.imprimer !== 'vierge' && (p.role === 'encadreur' || p.role === 'accompagnateur')) return `Thème ${th.numero} · ${th.titre}`;
     return b === 'pas' ? (p.imprimer === 'vierge' ? 'Fiche vierge' : p.role === 'encadreur' || p.role === 'accompagnateur' ? 'Fiche du berger' : 'Mon carnet') : b === 'bilan' ? (c === 'synthese' ? 'Synthèse du bilan' : 'Mon bilan de vie') : b === 'formation' ? 'Formation du berger' : b === 'disciple' ? (lienDisciple.valeur ? 'Mon programme' : 'Nouveau converti') : b === 'encadreur' ? (c === 'nouveau' ? 'Mon disciple' : !c && !lireDisciples().length ? 'Accompagner' : d === 'accueil' ? 'Rencontre d\'accueil' : d === 'envoye' ? 'Rencontre terminée' : d === 'reponses' ? 'Ses réponses' : dsc || 'Mes disciples') : b === 'disciples' ? 'Mes disciples' : b === 'orientations' ? 'Orientations' : b === 'volumes' ? 'Les volumes' : b === 'essai' ? 'Fiche d\'essai' : b === 'accueil' ? 'Rencontre d\'accueil' : 'Suivi des nouveaux convertis'; }
@@ -151,8 +154,9 @@ function titre([a, b, c, d]) {
   if (a === 'grandir' && b === 'nouveau-converti') return c ? (placeDans('nc', +c)?.niveau.nom || 'Enseignement') : null;
   if (a === 'grandir' && b === 'decouvrir-jesus') return c ? ((DJ_FONDUS[c] ? ENSEIGNEMENTS.find((x) => x.id === DJ_FONDUS[c]) : DECOUVRIR_JESUS.find((x) => x.jour === +c))?.titre || 'Enseignement') : null;
   if (a === 'evangeliser' && (!b || b === 'methodes')) return 'Évangéliser';
+  if (a === 'evangeliser' && b === 'groupe') return TITRES_GROUPES[c] || 'Évangéliser';
   if (a === 'evangeliser' && b === 'message') return 'Message à écouter';
-  if (a === 'evangeliser' && b === 'rubrique') return { presenter: 'Annoncer l\'Évangile', approches: 'Selon sa religion', temoignages: 'Témoignages', apprendre: 'Apprendre à témoigner', dialogues: 'Conversations', motivation: 'Pourquoi partager', formation: 'Apprendre à témoigner', objection: 'Questions difficiles', suite: 'Après la décision' }[c] ?? 'Évangéliser';
+  if (a === 'evangeliser' && b === 'rubrique') return { presenter: 'Annoncer l\'Évangile', approches: 'Selon sa religion', temoignages: 'Témoignages à écouter', apprendre: 'Apprendre à témoigner', dialogues: 'Conversations', motivation: 'Pourquoi partager', formation: 'Apprendre à témoigner', objection: 'Questions difficiles', suite: 'Après la décision' }[c] ?? 'Évangéliser';
   if (a === 'evangeliser' && b === 'article') return EVANGELISATION.find((x) => x.id === c)?.titre ?? 'Évangéliser';
   if (a === 'evangeliser' && b === 'dialogue') return 'Dialogue';
   if (a === 'evangeliser' && b === 'temoignage') return 'Mon témoignage en 3 minutes';
@@ -178,6 +182,7 @@ function Ecran({ r }) {
   const [a, b, c, d, e] = r.segments;
   const pos = useSignal(positionLecture);
   if (a === 'accueil') return <Accueil />;
+  if (a === 'menu') return <MenuPlus />;
   if (a === 'plus') return <Plus />;
   if (a === 'partager') return <PartagerApp />;
   if (a === 'nouveautes') return <Nouveautes />;
@@ -189,7 +194,7 @@ function Ecran({ r }) {
   if (a === 'admin') return <Admin page={b} />;
   if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <Equilibre modifier={b === 'modifier'} />;
   if (a === 'accompagner') return b === 'pas' ? <Pas key={c} id={c} role={r.params.role} imprimer={r.params.imprimer} disciple={r.params.disciple} partie={r.params.partie} /> : b === 'bilan' ? (c === 'synthese' ? <BilanSynthese /> : <VersCarnetBilan />)
-    : b === 'formation' ? <FormationBerger /> : b === 'disciple' ? <EspaceConverti /> : b === 'trouver' ? <TrouverBerger /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <AjouterDisciple /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c && d === 'avant' ? <AvantRencontre id={c} /> : c && d === 'reponses' ? <ReponsesDisciple id={c} pas={r.params.pas} /> : c && d === 'envoye' ? <Envoye id={c} fin={r.params.fin} /> : c ? <FicheDisciple key={c + (r.params.voir || '')} id={c} /> : <MesDisciples />)
+    : b === 'aide' ? <AideBerger /> : b === 'formation' ? <FormationBerger /> : b === 'disciple' ? <EspaceConverti /> : b === 'trouver' ? <TrouverBerger /> : b === 'encadreur' || b === 'disciples' ? (c === 'nouveau' ? <AjouterDisciple /> : c && d === 'accueil' ? <RencontreAccueil disciple={c} /> : c && d === 'avant' ? <AvantRencontre id={c} /> : c && d === 'reponses' ? <ReponsesDisciple id={c} pas={r.params.pas} /> : c && d === 'envoye' ? <Envoye id={c} fin={r.params.fin} /> : c ? <FicheDisciple key={c + (r.params.voir || '')} id={c} /> : <MesDisciples />)
     : b === 'volumes' ? <Volumes /> : b === 'orientations' ? <Orientations /> : b === 'essai' ? <Essai /> : b === 'accueil' ? <RencontreAccueil /> : <AccompagnerMenu />;
   if (a === 'disciple') return b === 'defi' ? <DefiJour id={c} /> : b === 'verset' ? <VersetSemaine /> : b === 'temoignages' ? <Temoignages /> : b === 'cinq' ? <ListeCinq /> : <VersFondations />;   // les outils du disciple sont au début de Fondations
   if (a === 'orizon') return <Demenagement />;
@@ -207,7 +212,7 @@ function Ecran({ r }) {
   if (a === 'grandir' && b === 'formation') return <VersNiveaux />;   // les 38 leçons sont déjà rangées dans Fondations et Maturité
   if (a === 'grandir' && b === 'decouvrir-jesus' && (!c || DJ_FONDUS[c])) return c ? <EnseignementEcrit id={DJ_FONDUS[c]} /> : <NiveauEnseignements id="fondations" />;
   if (a === 'grandir') return PARCOURS[b] ? <Parcours id={b} jour={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'enseignement' ? <EnseignementEcrit id={c} ecouter={r.params.ecouter === '1'} reprendre={r.params.reprendre === '1'} /> : b === 'formation' ? <Formation /> : b === 'serie' ? <SerieEnseignements niv={c} gi={d} /> : b === 'enseignements' || !b ? <Enseignements /> : <Grandir />;
-  if (a === 'evangeliser') return b === 'message' ? <MessageAudio id={c} ecouter={r.params.ecouter === '1'} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
+  if (a === 'evangeliser') return b === 'message' ? <MessageAudio id={c} ecouter={r.params.ecouter === '1'} /> : b === 'groupe' ? <GroupeEvangeliser id={c} key={c} /> : b === 'rubrique' ? <Rubrique id={c} /> : b === 'article' ? <Article id={c} /> : b === 'dialogue' ? <Dialogue id={c} /> : b === 'outil' ? <Outil id={c} key={c} /> : b === 'conversation' ? <Conversation id={c} key={c} /> : b === 'temoignage' ? <MonTemoignage /> : b === 'approche' ? <Approche id={c} /> : <Evangeliser />;
   if (a === 'ecouter') return <Ecouter id={b} />;
   if (a === 'bible') {
     if (!b) return <BibleAccueil />;
@@ -226,10 +231,10 @@ function Ecran({ r }) {
 }
 
 // Les écrans des onglets : un grand titre en haut, sans bouton retour.
-const ongletRacine = ([a, b]) => ({ bible: !b && 'Bible', grandir: !b && 'Leçons' }[a] || '');
+const ongletRacine = ([a, b]) => ({ menu: 'Plus', bible: !b && 'Bible', grandir: (!b || b === 'enseignements') && 'Leçons' }[a] || '');
 
 // À droite du titre : ce que l'on garde, et la recherche.
-const OUTILS_ONGLET = { bible: [['bible/ressources', 'signet', 'Mes favoris et mes notes'], ['bible/recherche', 'recherche', 'Rechercher dans la Bible']], grandir: [['grandir/tous', 'recherche', 'Chercher une leçon']] };
+const OUTILS_ONGLET = { menu: [[() => ouvrirPlus(), 'recherche', 'Chercher dans Yeshaya']], bible: [['bible/ressources', 'signet', 'Mes favoris et mes notes'], ['bible/recherche', 'recherche', 'Rechercher dans la Bible']], grandir: [['grandir/tous', 'recherche', 'Chercher une leçon']] };
 
 // Un jeu s'ouvre : les barres du haut et du bas se rangent.
 const enPartie = ([, b]) => estUnJeu(b);

@@ -123,3 +123,8 @@
   --lb-ref: #52209A; --lb-ref-texte: #FFFFFF; --lb-choisi: rgba(255, 200, 58, .17); --lb-eclat: #A4780C; --lb-jour: #6B35B8; --lb-lu: rgba(255, 200, 58, .16);
   --surligne-jaune: #8A6A12; --surligne-vert: #1F6B45; --surligne-bleu: #1F4F96; --surligne-rose: #8E2D5C;
 }
+
+/* Les six niveaux des leçons (lot 3) : le texte est blanc, sauf sur l'orange. */
+:root { --niveau-1: linear-gradient(150deg, #9434F6, #6410C2); --niveau-2: linear-gradient(150deg, #FFC02E, #FF8F1F); --niveau-3: linear-gradient(150deg, #D4306F, #A81753); --niveau-4: linear-gradient(150deg, #CF4230, #A32116); --niveau-5: linear-gradient(150deg, #2F86F0, #1450C2); --niveau-6: linear-gradient(150deg, #128350, #08663A);
+  --carre-ardoise: linear-gradient(160deg, #75688C, #54476B);
+  --degrade-evangeliser: linear-gradient(155deg, #FFA62B, #EE6417); --evangeliser-sur: #5A2400; --evangeliser-texte: #3A1500; --evangeliser-bouton: #A84300; }

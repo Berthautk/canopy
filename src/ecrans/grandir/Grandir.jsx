@@ -16,6 +16,7 @@ import { useSignal } from '../../outils/signal.js';
 import { lectures } from '../../donnees/lectures.js';
 import { ancienParcours } from '../../donnees/ancienParcours.js';
 import { aller, remplacer, route } from '../../outils/routeur.js';
+import { ListeLeconsDuJour } from '../priere/LeconPaul.jsx';
 import { sujetDe } from '../../donnees/sujetDe.js';
 import { versetDeLaSemaine } from '../../donnees/disciple.js';
 import { ecrireReference, lireReference } from '../../bible/references.js';
@@ -112,7 +113,6 @@ const simple = (t) => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 
 // Écran 6 : Grandir. Les enseignements sont rangés par niveaux qui montent (Fondations, puis Maturité 1, 2, 3).
 // Tout reste libre : on peut ouvrir n'importe quel enseignement, dans n'importe quel ordre.
-const PHOTOS_NIVEAUX = ['/assets/photos/grandir-planter-arbre.webp', '/assets/photos/grandir-groupe-manguier.webp', '/assets/photos/grandir-etude-bureau.webp', '/assets/photos/prier-colline-soleil.webp', '/assets/photos/grandir-notes-lampe.webp', '/assets/photos/grandir-accompagnement.webp', '/assets/photos/banniere-grandir.webp'];
 
 // Explorer par thèmes (maquette 14) : six grands thèmes, trouvés par mots dans le titre, le résumé et le thème.
 const THEMES_ENS = [
@@ -171,26 +171,37 @@ function CarteLecon() {
       <h2>{x.titre}</h2>
       <p>{ou}{reprise ? ` · partie ${partie}${total ? ' sur ' + total : ''}` : ''}</p>
       <i class="lc-carte__part" aria-hidden="true"><u style={{ width: Math.max(2, part * 100) + '%' }} /></i>
-      <a class="mq-bouton" href={lienDe(x) + '?reprendre=1'}>{debut ? 'Commencer' : 'Continuer'} <Icone nom="chevron" taille={20} trait={2.6} /></a>
+      <div class="lc-carte__deux"><a class="mq-bouton" href={lienDe(x) + '?reprendre=1'}>{debut ? 'Commencer' : 'Continuer'} <Icone nom="chevron" taille={20} trait={2.6} /></a>
+        <a class="lc-carte__son" href={lienDe(x) + '?ecouter=1'} aria-label="Écouter la leçon"><Icone nom="son" taille={24} /></a></div>
     </section>
   );
 }
 
-// « Ton chemin » : les niveaux, dans l'ordre, reliés par un trait. Rien n'est verrouillé.
+// Ce que montre la carte de chaque niveau : le nom court, une phrase simple, son dessin. Les couleurs sont dans couleurs.css (--niveau-1 à 6).
+export const CARTES_NIVEAUX = {
+  fondations: ['Les fondations', 'Bien commencer avec Jésus', 'debut'], 'maturite-1': ['Marcher avec Dieu', 'Vivre la foi chaque jour', 'marche'], 'maturite-2': ['Le caractère de Christ', 'Lui ressembler', 'coeur'],
+  'maturite-3': ['La sainteté', 'Vivre à part pour Dieu', 'flamme'], 'maturite-4': ['Les apôtres', "Ce qu'ils ont enseigné", 'rouleau'], 'maturite-5': ["Comprendre l'islam", 'Connaître pour mieux aimer', 'accompagner'],
+};
+const lecons = (n) => `${n} leçon${n > 1 ? 's' : ''}`;
+
+// « Ton chemin » : les niveaux en grandes cartes de couleur, avec la progression réelle. Rien n'est verrouillé.
 function TonChemin() {
-  const p = useSignal(parcours), { lus, dernier } = useSignal(lectures);
-  const etats = NIVEAUX.map((n) => { const suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length; return { n, total: suite.length, faits, fini: suite.length > 0 && faits === suite.length, ici: !!dernier && suite.some((x) => x.id === dernier) }; });
-  const ici = etats.find((e) => e.ici && !e.fini) || etats.find((e) => e.faits && !e.fini) || etats.find((e) => !e.fini);
+  const p = useSignal(parcours), { lus } = useSignal(lectures);
   return (
     <section class="lc-chemin">
       <h2 class="mq-titre">Ton chemin</h2>
-      <nav aria-label="Les niveaux">
-        {etats.map((e, i) => (
-          <a href={'#/grandir/niveau/' + e.n.id} class={e.fini ? 'lc-fini' : e === ici ? 'lc-ici' : ''} aria-current={e === ici ? 'step' : undefined}>
-            <i aria-hidden="true">{e.fini ? <Icone nom="verifie" taille={20} trait={2.6} /> : i + 1}</i>
-            <span><b>{nomDe(e.n)}</b><small>{e.fini ? 'Terminé' : e.faits ? `${e.faits} leçon${e.faits > 1 ? 's' : ''} sur ${e.total}` : e.total + ' leçons'}</small></span>
-            <Icone nom="chevron" taille={22} trait={2.2} />
-          </a>))}
+      <nav class="lc-niveaux" aria-label="Les niveaux">
+        {NIVEAUX.map((n, i) => {
+          const suite = suiteDuNiveau(n), faits = suite.filter((x) => estFait(x, lus, p)).length, [nom, phrase, dessin] = CARTES_NIVEAUX[n.id] || [nomDe(n), '', 'enseignements'];
+          return (
+            <a class={'lc-niveau niveau-c' + (i + 1)} href={'#/grandir/niveau/' + n.id}>
+              <em aria-hidden="true"><Icone nom={dessin} taille={84} trait={1.3} /></em>
+              <u aria-hidden="true">{faits && faits === suite.length ? <Icone nom="verifie" taille={17} trait={3} /> : i + 1}</u>
+              <b>{nom}</b><small>{phrase}</small>
+              <i aria-hidden="true"><s style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></i>
+              <span>{!faits ? lecons(suite.length) : faits === suite.length ? 'Terminé' : `${faits} sur ${suite.length}`}</span>
+            </a>);
+        })}
       </nav>
     </section>
   );
@@ -207,7 +218,6 @@ function ALire() {
       <h2 class="mq-titre">À lire aujourd'hui</h2>
       {e && !TOUJOURS.some(([id]) => id === e.id) && <Rang x={e} sur="Leçon du jour" icone="enseignements" couleur="prune" />}
       {TOUJOURS.map(([id, sur, icone, couleur]) => par[id] && <Rang x={par[id]} sur={sur} icone={icone === 'lampe' ? 'lune' : icone} couleur={couleur} />)}
-      <a class="mq-ligne mq-ligne--carre" href="#/grandir/lecons-du-jour"><i class="carre carre--bleu"><Icone nom="calendrier" taille={22} /></i><span><b>Les leçons des jours passés</b></span><Icone nom="chevron" taille={22} /></a>
     </section>);
 }
 
@@ -219,11 +229,11 @@ export function Enseignements() {
 
 // Chercher une leçon : par mot, par sujet, par auteur, ou dans la liste complète.
 export function TousEnseignements() {
-  const r = useSignal(route), [vue, setVue] = useState('themes'), [q, setQ] = useState(r.params.q || '');
+  const r = useSignal(route), [vue, setVue] = useState('toi'), [q, setQ] = useState(r.params.q || '');
   const theme = THEMES_ENS.find((t) => t[0] === r.params.theme), mot = simple(q.trim());
   const trouves = mot.length > 1 ? ENSEIGNEMENTS.filter((e) => simple(e.titre + ' ' + sujetDe(e.id) + ' ' + e.resume + ' ' + e.theme + ' ' + e.auteur).includes(mot))
     .sort((a, b) => simple(b.titre + ' ' + sujetDe(b.id)).includes(mot) - simple(a.titre + ' ' + sujetDe(a.id)).includes(mot)) : theme ? ENSEIGNEMENTS.filter((e) => dansTheme(e, theme[4])) : null;
-  const cle = vue === 'themes' ? 'theme' : 'serie', groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
+  const cle = vue === 'series' ? 'serie' : 'theme', groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
   return (
     <div class="page lc-recherche">
       <form class="ba-cherche" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur(); }} role="search">
@@ -237,26 +247,24 @@ export function TousEnseignements() {
         <div class="liste">{trouves.map((e) => <Enseignement e={e} />)}</div>
         <button class="bouton bouton--contour" style="width:100%;margin-top:14px" onClick={() => { setQ(''); if (theme || r.params.q) remplacer('grandir/tous'); }}>Toutes les leçons</button>
       </> : <>
-        <ALire />
-        <section class="pj-bloc">
-          <h2 class="mq-titre">Un sujet qui te parle</h2>
-          <nav class="ba-sujets" aria-label="Leçons par sujet">
-            {THEMES_ENS.map(([id, , nom, img, , court]) => <a href={'#/grandir/tous?theme=' + id} aria-label={nom}><img src={img} alt="" loading="lazy" /><b>{court}</b></a>)}
-          </nav>
-        </section>
-        <div class="onglets-internes" role="tablist" style="margin-top:12px">
-          <button role="tab" aria-selected={vue === 'themes'} onClick={() => setVue('themes')}>Par thème</button>
-          <button role="tab" aria-selected={vue === 'series'} onClick={() => setVue('series')}>Auteurs</button>
-          <button role="tab" aria-selected={vue === 'tous'} onClick={() => setVue('tous')}>Tous<span class="onglets-internes__nb">{ENSEIGNEMENTS.length}</span></button>
+        <div class="lc-filtres" role="tablist" aria-label="Trier les leçons">
+          {[['toi', 'Pour toi'], ['themes', 'Par thème'], ['series', 'Par auteur'], ['passees', 'Leçons passées'], ['tous', 'Toutes']].map(([k, t]) => <button role="tab" aria-selected={vue === k} onClick={() => setVue(k)}>{t}</button>)}
         </div>
-        {vue === 'tous'
-          ? <div class="liste" style="margin-top:10px">{ENSEIGNEMENTS.map((e) => <Enseignement e={e} />)}</div>
-          : groupes.map((g) => (
-            <section>
-              <h2 class="titre-section">{g}</h2>
-              <div class="liste">{ENSEIGNEMENTS.filter((e) => (e[cle] || 'Autres') === g).map((e) => <Enseignement e={e} />)}</div>
-            </section>
-          ))}
+        {vue === 'toi' && <><ALire />
+          <section class="pj-bloc">
+            <h2 class="mq-titre">Un sujet qui te parle</h2>
+            <nav class="ba-sujets" aria-label="Leçons par sujet">
+              {THEMES_ENS.map(([id, , nom, img, , court]) => <a href={'#/grandir/tous?theme=' + id} aria-label={nom}><img src={img} alt="" loading="lazy" /><b>{court}</b></a>)}
+            </nav>
+          </section></>}
+        {vue === 'passees' && <ListeLeconsDuJour />}
+        {vue === 'tous' && <><p class="ligne__desc" style="margin:12px 4px 0">{ENSEIGNEMENTS.length} leçons</p><div class="liste" style="margin-top:10px">{ENSEIGNEMENTS.map((e) => <Enseignement e={e} />)}</div></>}
+        {(vue === 'themes' || vue === 'series') && groupes.map((g) => (
+          <section>
+            <h2 class="titre-section">{g}</h2>
+            <div class="liste">{ENSEIGNEMENTS.filter((e) => (e[cle] || 'Autres') === g).map((e) => <Enseignement e={e} />)}</div>
+          </section>
+        ))}
       </>}
     </div>
   );
@@ -291,14 +299,13 @@ function CarteNiveau({ n, i, lus, p }) {
 // Une ligne de la suite d'un niveau : ENS3 + le titre. On sait tout de suite lequel est lu.
 function LigneEns({ x, lu, suivant }) {
   const e = x.type === 'ens' ? ENSEIGNEMENTS.find((y) => y.id === x.id) : null, piste = x.type === 'ens' ? AUDIOS[x.id] : null;
-  const detail = x.type === 'ens' || !ORIGINE_ENS[x.type] ? `${piste ? 'À écouter' : 'À lire ou écouter'}${e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : ''}` : `${ORIGINE_ENS[x.type]}${x.n ? ' ' + x.n : ''}`;
+  const detail = 'À venir' + (e?.lecture_minutes ? ` · ${e.lecture_minutes} min` : '');
   return (
     <a class={'carte ligne ens-ligne' + (lu ? ' ens-ligne--lu' : '') + (suivant ? ' ens-ligne--suivant' : '')} href={lienDe(x)}>
       <span class="ens-ligne__num" aria-hidden="true">{lu ? <Icone nom="verifie" taille={16} /> : <b>{x.num}</b>}</span>
       <span class="ligne__corps">
-        <span class="ligne__titre" style="display:block">{x.titre}</span>
-        <span class="ligne__desc">{detail}</span>
-        {suivant && <span class="pastille pastille--or pastille--mini" style="margin-top:4px;justify-self:start">À faire maintenant</span>}
+        <span class="ligne__titre" style="display:block">{sansPoint(x.titre)}</span>
+        <span class="ligne__desc">{lu ? 'Terminée' : suivant ? <span class="pastille pastille--or pastille--mini" style="margin:4px 0 0">En cours</span> : detail}</span>
       </span>
       <Icone nom="chevron" taille={20} />
     </a>
@@ -316,14 +323,13 @@ export function NiveauEnseignements({ id }) {
   const prochain = suite.find((x) => x.id === dernier && !estFait(x, lus, p)) || suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
   return (
     <div class="page niveau-page">
-      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .88), rgba(var(--voile-rgb), .96)), url(${PHOTOS_NIVEAUX[i]})` }}>
-        <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
-        <p class="niveau-page__sous">Niveau {i + 1} sur {NIVEAUX.length} · {n.nom}</p>
-        <h1>{nomDe(n)}</h1>
+      <header class={'niveau-tete niveau-c' + (i + 1)}>
+        <em aria-hidden="true"><Icone nom={(CARTES_NIVEAUX[id] || [])[2] || 'enseignements'} taille={132} trait={1.1} /></em>
+        <small>Niveau {i + 1} sur {NIVEAUX.length}</small>
         <p>{n.description}</p>
-        <p class="ligne__desc"><b>{suite.length} enseignements</b> · {faits} lu{faits > 1 ? 's' : ''}</p>
-        <div class="progression progression--fine"><span style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></div>
-        {prochain && <a class="bouton bouton--or" style="width:100%;margin-top:12px" href={lienDe(prochain)}><span class="bouton__duo"><b>{faits ? 'Continuer' : 'Commencer'}</b><small>{prochain.titre}</small></span> <Icone nom="chevron" taille={18} /></a>}
+        <i class="niveau-tete__part" aria-hidden="true"><s style={{ width: (faits / Math.max(1, suite.length)) * 100 + '%' }} /></i>
+        <b>{faits ? `${faits} sur ${lecons(suite.length)}` : lecons(suite.length)}</b>
+        {prochain && <a class="mq-bouton" href={lienDe(prochain) + '?reprendre=1'}><span>{faits ? 'Continuer' : 'Commencer'}<small>{sansPoint(prochain.titre)}</small></span><Icone nom="chevron" taille={21} trait={2.8} /></a>}
       </header>
       {n.verset_semaine && <a class="mq-ligne mq-ligne--carre niveau-verset" href="#/disciple/verset"><i class="carre carre--rose"><Icone nom="coeur" taille={22} /></i>
         <span><b>Le verset de la semaine</b><small>{ecrireReference(lireReference(versetDeLaSemaine()))}, à apprendre par cœur</small></span><Icone nom="chevron" taille={22} /></a>}
@@ -336,7 +342,7 @@ export function NiveauEnseignements({ id }) {
           <section class={'carte niveau-etape' + (est ? ' niveau-etape--ouverte' : '')}>
             <button class="niveau-etape__titre" aria-expanded={est} onClick={() => setOuverte(est ? -1 : ei)}>
               <span class="niveau-etape__num">{lusIci === l.length ? <Icone nom="verifie" taille={16} /> : ei + 1}</span>
-              <span class="ligne__corps"><b>{et.titre}</b><small>{l.length} enseignement{l.length > 1 ? 's' : ''}{lusIci ? ` · ${lusIci} lu${lusIci > 1 ? 's' : ''}` : ''}</small></span>
+              <span class="ligne__corps"><b>{et.titre}</b><small>{lusIci === l.length ? 'Terminée' : lusIci ? `${lusIci} sur ${lecons(l.length)}` : lecons(l.length)}</small></span>
               <span class="accordeon__rond"><Icone nom="chevron" taille={20} /></span>
             </button>
             {est && <div class="niveau-etape__corps">

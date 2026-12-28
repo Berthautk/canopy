@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { VERSION_PLAY } from '../outils/play.js';
-import { Icone, Vignette } from '../composants/Icone.jsx';
+import { Icone } from '../composants/Icone.jsx';
 import { Avatar } from '../composants/Avatar.jsx';
 import { profil } from '../donnees/profil.js';
 import { useSignal } from '../outils/signal.js';
@@ -23,12 +23,14 @@ import { derniereSauvegarde, sauvegardeARappeler, rappelerPlusTard } from '../do
 
 // Mon espace (validé le 24 déc. 2026) : ma semaine, où j'en suis, ce que je garde, mon téléphone.
 const P = (n) => 'f-' + n;
+const COULEURS = { priere: 'rose', 'plan-bible': 'bleu', enseignements: 'prune', debut: 'orange', jeux: 'vert', journal: 'prune', favoris: 'orange', fidelite: 'rose', equilibre: 'bleu', installer: 'vert', sauvegarde: 'ardoise', marche: 'orange', 'nous-ecrire': 'rose', partager: 'prune', reglages: 'ardoise' };
+const Carre = ({ image }) => <i class={'carre carre--' + (COULEURS[image.slice(2)] || 'prune')}><Icone nom={image} taille={22} /></i>;
 const s = (n) => (n > 1 ? 's' : '');
 
 function Ligne({ lien, image, titre, texte, part }) {
   return (
-    <a class="mq-ligne" href={'#/' + lien}>
-      <Vignette image={image} />
+    <a class="mq-ligne mq-ligne--carre" href={'#/' + lien}>
+      <Carre image={image} />
       <span><b>{titre}</b><small>{texte}</small>
         {part > 0 && <i class="pj-barre" aria-hidden="true"><u style={{ width: Math.max(1, Math.min(100, part * 100)) + '%' }} /></i>}</span>
       <Icone nom="chevron" taille={20} />
@@ -68,7 +70,7 @@ function OuJEnSuis({ lien }) {
     await choisirReponse(id); setOuvert(false); notifier('Ton accueil est à jour.');
   };
   return <>
-    <button type="button" class="mq-ligne" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)}><Vignette image={P('marche')} /><span><b>Où j'en suis avec Jésus</b><small>{REPONSES[e] || 'Répondre'}</small></span><Icone nom="chevron" taille={20} /></button>
+    <button type="button" class="mq-ligne mq-ligne--carre" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)}><Carre image={P('marche')} /><span><b>Où j'en suis avec Jésus</b><small>{REPONSES[e] || 'Répondre'}</small></span><Icone nom="chevron" taille={20} /></button>
     {ouvert && <div class="me-ou" role="radiogroup" aria-label="Où en es-tu avec Jésus ?">{Object.entries(REPONSES).map(([id, t]) => <button type="button" role="radio" aria-checked={e === id} onClick={() => choisir(id)}>{t}{e === id && <Icone nom="verifie" taille={20} />}</button>)}
       <a class="premiere__code" href="#/accompagner/code"><Icone nom="cle" taille={20} /> J'ai reçu un code de mon berger</a></div>}
   </>;
@@ -100,26 +102,21 @@ export function Plus() {
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Ce que je garde</h2>
-        <nav class="me-garde" aria-label="Ce que je garde">
-          {[['priere/journal', P('journal'), 'Mon journal'], ['bible/ressources', P('favoris'), 'Mes favoris'], ['fidelite', P('fidelite'), 'Mon historique']].map(([l, img, t]) => <a href={'#/' + l}><Vignette image={img} /><b>{t}</b></a>)}
-        </nav>
+        <Ligne lien="priere/journal" image={P('journal')} titre="Mon journal" texte="Mes prières, mes notes, les réponses de Dieu" />
+        <Ligne lien="bible/ressources" image={P('favoris')} titre="Mes favoris" texte="Les versets et les notes que je garde" />
+        <Ligne lien="fidelite" image={P('fidelite')} titre="Mon historique" texte="Ce que j'ai commencé et terminé" />
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Mon téléphone</h2>
         <Ligne lien="equilibre" image={P('equilibre')} titre="Mon rythme et mes rappels" texte="Mes heures de prière et de lecture" />
         <Ligne lien="telechargements" image={P('installer')} titre="Mes téléchargements" texte="À lire et à écouter sans internet" />
         <Ligne lien="sauvegarde" image={P('sauvegarde')} titre="Sauvegarder mes progrès" texte={sauve ? `Dernière sauvegarde : ${sauve.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'Pour tout retrouver sur un autre téléphone'} />
-        <Ligne lien="parametres" image={P('reglages')} titre="Réglages" texte={VERSION_PLAY ? "Texte, voix, thème" : "Texte, voix, thème, mode discret"} />
+        <Ligne lien="parametres" image={P('reglages')} titre="Réglages et aide" texte={VERSION_PLAY ? "Texte, voix, thème" : "Texte, voix, thème, mode discret"} />
       </section>
       <section class="pj-bloc">
         <Ligne lien="ecrire?sujet=accompagnement" image={P('nous-ecrire')} titre="J'ai besoin d'aide" texte="Une question, une prière : écris-nous" />
-        <button type="button" class="mq-ligne" onClick={ouvrirPlus}><Vignette image={P('partager')} /><span><b>Voir tout Yeshaya</b><small>Toutes les rubriques de l'application</small></span><Icone nom="chevron" taille={20} /></button>
+        <button type="button" class="mq-ligne mq-ligne--carre" onClick={ouvrirPlus}><i class="carre carre--prune"><Icone nom="recherche" taille={22} /></i><span><b>Voir tout Yeshaya</b><small>Toutes les rubriques de l'application</small></span><Icone nom="chevron" taille={20} /></button>
       </section>
-      <a class="bouton bouton--or pa-bouton" href="#/partager"><Icone nom="partager" taille={22} />Partager Yeshaya</a>
-      <nav class="me-pied" aria-label="Yeshaya">
-        <a href="#/ecrire">Nous écrire</a><a href="#/a-propos">À propos</a><a href="#/confidentialite">Confidentialité</a>
-        {!VERSION_PLAY && <a href="#/admin">Espace des responsables</a>}<a href="#/accompagner/essai">Fiche d'essai des bergers</a>
-      </nav>
     </div>
   );
 }

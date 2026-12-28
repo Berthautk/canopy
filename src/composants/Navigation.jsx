@@ -64,7 +64,7 @@ const GROUPES = [
     ['evangeliser', 'evangeliser', 'Évangéliser', 'evangeliser', 'evangile evangelisation temoigner methodes parler jesus'],
     ['proche', 'groupe', 'Prier pour un proche', 'priere/pour-quelqu-un', 'priere famille ami malade intercession'],
     ['couple', 'coeur', 'Prier en couple', 'priere/couple', 'priere couple mari femme epoux epouse mariage famille ensemble un jour une priere'],
-    ['temoignages', 'radio', 'Témoignages', 'temoignages', 'videos vies changees'],
+    ['temoignages', 'radio', 'Témoignages à écouter', 'evangeliser/rubrique/temoignages', 'videos vies changees'],
     ['disciples', 'groupe', 'Mes disciples', 'accompagner/encadreur', 'berger suivi'],
   ]],
   ['Grandir chaque jour', [
@@ -79,12 +79,12 @@ const GROUPES = [
   ['Pour moi', [
     ['journal', 'note', 'Mon journal', 'priere/journal', 'notes ecrire'],
     ['favoris', 'surligner', 'Mes favoris', 'bible/ressources', 'versets gardes surlignes notes'],
-    ['fidelite', 'flamme', 'Ma fidélité', 'fidelite', 'historique progres commence termine'],
+    ['fidelite', 'flamme', 'Mon historique', 'fidelite', 'fidelite historique progres commence termine'],
     ['espace', 'cible', 'Mon espace', 'plus', 'profil parcours'],
   ]],
 ];
 const APPLICATION = [
-  ['reglages', 'reglages', 'Réglages', 'parametres', 'parametres notifications voix texte theme sombre photo'],
+  ['reglages', 'reglages', 'Réglages et aide', 'parametres', 'aide parametres notifications voix texte theme sombre photo'],
   ['telephone', 'telecharger', 'Installer l\'application', 'telechargements', 'telecharger telechargements hors ligne internet'],
   ['nouveautes', 'cloche', 'Nouveautés', 'nouveautes', ''],
   ['annonces', 'annonce', 'Annonces', 'annonces', 'nouvelles rendez vous'],
@@ -108,7 +108,7 @@ const SANS_PETITE_BARRE = ['accueil', 'priere', 'bible', 'grandir', 'evangeliser
 
 // Mode « concentré » : un écran de prière ou d'enseignement en plein écran cache toute la navigation.
 export const concentre = signal(0);
-// Ouvrir le panneau « Plus » depuis une page (« Tout voir » sur l'accueil).
+// Ouvrir le panneau de recherche, avec toutes les rubriques, depuis la page « Plus » ou Mon espace.
 const demandePlus = signal(0);
 export const ouvrirPlus = () => { demandePlus.valeur = demandePlus.valeur + 1; };
 
@@ -182,10 +182,10 @@ function Plus({ ouvert, fermer }) {
   return (
     <>
       <div class={'plus-voile' + (ouvert ? ' plus-voile--ouvert' : '')} onClick={fermer} />
-      <div ref={feuille} class={'plus-feuille' + (ouvert ? ' plus-feuille--ouverte' : '') + (res ? ' plus-feuille--cherche' : '')} role="dialog" aria-modal="true" aria-label="Plus" aria-hidden={!ouvert}>
+      <div ref={feuille} class={'plus-feuille' + (ouvert ? ' plus-feuille--ouverte' : '') + (res ? ' plus-feuille--cherche' : '')} role="dialog" aria-modal="true" aria-label="Tout Yeshaya" aria-hidden={!ouvert}>
         <div class="plus-feuille__poignee" aria-hidden="true"><i /></div>
         <div class="plus-feuille__tete">
-          <h2>Plus</h2>
+          <h2>Tout Yeshaya</h2>
           <button class="plus-feuille__fermer" onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={20} /></button>
         </div>
         <form class="ba-cherche plus-cherche" role="search" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur(); }}>
@@ -323,10 +323,10 @@ export function BarreOnglets({ actif }) {
               </a>
             );
           })}
-          <button class="onglet onglet--plus" onClick={() => setPlus(true)} aria-label="Plus : autres rubriques et personnaliser la barre" aria-expanded={plus}>
+          <a class="onglet onglet--plus" href="#/menu" onClick={(e) => { e.preventDefault(); ouvrirRoute('menu'); }} aria-current={actif === 'plus' ? 'page' : undefined}>
             <span class="onglet__ic"><Icone nom="points" /></span>
             <span class="onglet__lib">Plus</span>
-          </button>
+          </a>
         </nav>
       </div>
       <Plus ouvert={plus} fermer={() => setPlus(false)} />

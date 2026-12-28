@@ -74,7 +74,7 @@ export function Entete({ titre, onglet, outils }) {
   return (
     <header class={'entete entete--' + genre} ref={ref}>
       {genre === 'onglet' && <div class="entete__onglet"><h1>{onglet}</h1>
-        {outils && <div class="entete__outils">{outils.map(([l, ic, t]) => <a class="entete__rond" href={'#/' + l} aria-label={t}><Icone nom={ic} taille={22} trait={2.1} /></a>)}</div>}</div>}
+        {outils && <div class="entete__outils">{outils.map(([l, ic, t]) => typeof l === 'function' ? <button type="button" class="entete__rond" onClick={l} aria-label={t}><Icone nom={ic} taille={22} trait={2.1} /></button> : <a class="entete__rond" href={'#/' + l} aria-label={t}><Icone nom={ic} taille={22} trait={2.1} /></a>)}</div>}</div>}
       {genre === 'detail' && (
         <div class="entete__detail">
           <button class="entete__rond" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={21} trait={2.3} /></button>

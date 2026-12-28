@@ -20,6 +20,8 @@ import { chargerEtats, assiduite } from '../../donnees/assiduite.js';
 import { lireLeBilan } from '../../donnees/bilan.js';
 import { BilanDomaines } from './BilanDomaines.jsx';
 import { LECONS, leconsLues } from './Formation.jsx';
+import { quandCourt } from '../MonParcours.jsx';
+import { sansPoint } from '../../outils/typographie.js';
 import { BergerSansDisciple } from './Berger.jsx';
 import { EntreeCode } from './Entree.jsx';
 import {
@@ -118,7 +120,6 @@ const Lien = ({ href, titre, sous }) => <a class="ac2-ligne" href={href}><span><
 // Une rencontre reste « prochaine » jusqu'à trois heures après son début.
 export const rdvAVenir = (r) => { const t = r ? Date.parse(r) : NaN; return !isNaN(t) && t > Date.now() - 3 * 36e5 ? new Date(t) : null; };
 export const jourHeure = (d) => d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) + ' à ' + d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }).replace(':', ' h ');
-const maj1 = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
 // ---------- E01 · Accompagner : l'écran s'adapte à la personne ----------
 // Berger : ses disciples. Nouveau converti : son thème et ses gestes du jour. Sinon : « Ajouter mon disciple », et le code reçu d'un berger.
@@ -224,39 +225,31 @@ export function MesDisciples() {
   useEffect(() => { chargerEtats(l).then((e) => { setEtats(e); setL(lireDisciples()); }).catch(() => {}); }, []);
   if (!l.length) return <BergerSansDisciple code={!moi} />;
   return (
-    <div class="page acn">
-      <Haut titre="Accompagner" retour="accueil" />
-      <Tete titre="Mes disciples" texte={l.length === 1 ? <>Une personne<br />à accompagner</> : <>{l.length} personnes<br />à accompagner</>} />
+    <div class="page mq brg">
       <AFaire l={l} />
-      <Titre>Mes disciples</Titre>
-      {l.map((x) => <LigneDisciple d={x} e={etats[x.id]} charge={!!x.code && !(x.id in etats)} />)}
-      <a class="acn-bouton acn-bouton--contour" href="#/accompagner/encadreur/nouveau"><Ic n="ajouter-personne" t={22} /> Ajouter une personne</a>
-      <Aide />
-      {moi && <Lien href="#/accompagner/disciple" titre="Mon propre parcours" sous={'Je suis aussi accompagné · ' + nomPas(pasDe(moi.pas) || pasDe('pas-01-le-salut'))} />}
+      <h3 class="brg__titre">Mes disciples <a href="#/accompagner/encadreur/nouveau">Ajouter</a></h3>
+      {l.map((x, i) => <LigneDisciple d={x} i={i} e={etats[x.id]} charge={!!x.code && !(x.id in etats)} />)}
+      <a class="mq-ligne mq-ligne--carre brg__aide" href="#/accompagner/aide"><i class="carre carre--prune"><Icone nom="pourquoi" taille={24} /></i><span><b>Pour t'aider</b><small>Formation, volumes, orientations</small></span><Icone nom="chevron" taille={22} /></a>
+      {moi && <a class="mq-ligne mq-ligne--carre" href="#/accompagner/disciple"><i class="carre carre--orange"><Icone nom="debut" taille={22} /></i><span><b>Mon propre parcours</b><small>Je suis aussi accompagné · {nomPas(pasDe(moi.pas) || pasDe('pas-01-le-salut'))}</small></span><Icone nom="chevron" taille={22} /></a>}
     </div>
   );
 }
 
 // La carte du haut : la prochaine rencontre ; sinon la rencontre d'accueil à faire ; sinon un rendez-vous à fixer.
 function AFaire({ l }) {
-  const prevu = l.map((d) => ({ d, r: rdvAVenir(d.rdv) })).filter((x) => x.r).sort((a, b) => a.r - b.r)[0];
+  const prevu = l.map((d) => ({ d, r: rdvAVenir(d.rdv) })).filter((x) => x.r).sort((a, b) => a.r - b.r)[0], q = prevu && quandCourt(prevu.d.rdv);
   const d = prevu?.d || l.find((x) => !x.accueil) || l[0], p = pasDe(d.pas) || pasDe('pas-01-le-salut'), fiche = '#/accompagner/encadreur/' + d.id;
   return (
-    <section class="ac2-carte" aria-label="À faire">
-      <small>{prevu ? 'Ta prochaine rencontre' : d.accueil ? 'Rendez-vous à fixer' : "À faire d'abord"}</small>
-      <h2>{d.prenom}</h2>
-      {prevu && <p>{maj1(jourHeure(prevu.r))}{d.lieu ? ' · ' + d.lieu : ''}</p>}
-      <p>{d.accueil ? nomPas(p) : "La rencontre d'accueil"}</p>
-      <div class="ac2-boutons">
-        <a class="ac2-bouton" href={fiche + '/avant'}>Préparer</a>
-        {prevu ? <a class="ac2-bouton ac2-bouton--vide" href={fiche}>Son suivi</a> : <a class="ac2-bouton ac2-bouton--vide" href={fiche + '?voir=rdv'}>Fixer la date</a>}
-      </div>
+    <section class="brg__carte" aria-label="À faire">
+      <small>{prevu ? 'Prochaine rencontre, ' + q[0].toLowerCase() + q.slice(1) : 'Pas encore de date'}</small>
+      <h2>Avec {d.prenom}</h2>
+      <p>{d.accueil ? `Thème ${p.numero} : ${sansPoint(p.titre)}` : "La rencontre d'accueil"}{prevu && d.lieu ? ' · ' + d.lieu : ''}</p>
+      <a class="mq-bouton" href={prevu ? fiche + '/avant' : fiche + '?voir=rdv'}>{prevu ? 'Préparer la rencontre' : 'Fixer la date'}<Icone nom="chevron" taille={21} trait={2.8} /></a>
     </section>
   );
 }
-
-// Une ligne par disciple : où il en est, ce qu'il a fait cette semaine, et sa prochaine rencontre.
-function LigneDisciple({ d, e, charge }) {
+const TEINTES = ['rose', 'bleu', 'prune', 'vert'];
+function LigneDisciple({ d, e, charge, i = 0 }) {
   const p = pasDe(d.pas) || pasDe('pas-01-le-salut'), c = e?.carnets?.[d.pas], rdv = rdvAVenir(d.rdv);
   const enCours = d.semaine?.pas === d.pas && !d.semaine.fini;
   const f = useFiche(p.id).f, rep = f ? compteReponses(f, c) : null;
@@ -270,24 +263,27 @@ function LigneDisciple({ d, e, charge }) {
     : (rep?.fait ? `${rep.fait} réponse${rep.fait > 1 ? 's' : ''} sur ${rep.total}` : 'Pas encore de réponse') + (a && !a.sansDonnee ? ` · actif ${a.actifs} jour${a.actifs > 1 ? 's' : ''} sur 7` : '');
   const proche = rdv && rdv - Date.now() < 6 * 864e5;
   return (
-    <a class="ac2-ligne" href={'#/accompagner/encadreur/' + d.id}>
-      <i class="ac2-lettre" aria-hidden="true">{(d.prenom[0] || '?').toUpperCase()}</i>
+    <a class="mq-ligne mq-ligne--carre" href={'#/accompagner/encadreur/' + d.id}>
+      <i class={'carre carre--rond carre--' + TEINTES[i % 4]} aria-hidden="true">{(d.prenom[0] || '?').toUpperCase()}</i>
       <span><b>{d.prenom}</b><small>{!d.accueil ? "Rencontre d'accueil à faire" : nomPas(p) + (enCours ? `, partie ${(d.semaine.partie ?? -1) + 2}` : '')}</small><small>{travail}</small></span>
-      {(rdv || !d.accueil) && <em>{rdv ? rdv.toLocaleDateString('fr-FR', proche ? { weekday: 'long' } : { day: 'numeric', month: 'short' }) : 'à faire'}</em>}
+      {rdv && <em>{rdv.toLocaleDateString('fr-FR', proche ? { weekday: 'long' } : { day: 'numeric', month: 'short' })}</em>}
       <Icone nom="chevron" taille={20} />
     </a>
   );
 }
-function Aide() {
+// « Pour t'aider » : tout ce qui sert au berger, sur une seule page.
+export function AideBerger() {
+  const n = leconsLues().filter((x) => LECONS.some((y) => y.id === x)).length;
+  const Rang = ({ lien, icone, couleur, titre, sous }) => <a class="mq-ligne mq-ligne--carre" href={lien}><i class={'carre carre--' + couleur}><Icone nom={icone} taille={22} /></i><span><b>{titre}</b><small>{sous}</small></span><Icone nom="chevron" taille={22} /></a>;
   return (
-    <>
-      <Titre>Pour t'aider</Titre>
-      <Lien href="#/accompagner/formation" titre="Me former" sous={(() => { const n = leconsLues().filter((x) => LECONS.some((y) => y.id === x)).length; return n === LECONS.length ? 'Toutes les leçons lues · à relire quand tu veux' : `${n} leçon${n > 1 ? 's' : ''} lue${n > 1 ? 's' : ''} sur ${LECONS.length} · à continuer`; })()} />
-      <Lien href="#/accompagner/accueil" titre="La rencontre d'accueil" sous="Le déroulé de la toute première rencontre" />
-      <Lien href="#/accompagner/volumes" titre="Les volumes et leurs thèmes" sous="Imprimer la fiche vierge de chaque thème" />
-      <Lien href="#/accompagner/orientations" titre="Les orientations par domaine" sous="Selon ce que révèle le bilan de vie" />
-      <Lien href="#/grandir/enseignement/islam-15-accompagner-un-ancien-musulman" titre="Tu accompagnes un ancien musulman ?" sous="La méthode, les précautions, les thèmes" />
-    </>
+    <div class="page mq brg">
+      <Rang lien="#/accompagner/formation" icone="enseignements" couleur="rose" titre="Me former" sous={!n ? '6 leçons courtes, quand tu veux' : n === LECONS.length ? 'Leçons lues, à relire quand tu veux' : `${n} sur ${LECONS.length} leçons lues`} />
+      <Rang lien="#/accompagner/accueil" icone="main-coeur" couleur="prune" titre="La rencontre d'accueil" sous="Le déroulé de la toute première rencontre" />
+      <Rang lien="#/accompagner/volumes" icone="livres" couleur="bleu" titre="Les volumes et leurs thèmes" sous="Imprimer la fiche vierge de chaque thème" />
+      <Rang lien="#/accompagner/orientations" icone="chemin-route" couleur="vert" titre="Les orientations par domaine" sous="Selon ce que révèle le bilan de vie" />
+      <Rang lien="#/grandir/enseignement/islam-15-accompagner-un-ancien-musulman" icone="musulman" couleur="orange" titre="Tu accompagnes un ancien musulman ?" sous="La méthode, les précautions, les thèmes" />
+      <Rang lien="#/accompagner/essai" icone="note" couleur="ardoise" titre="Fiche d'essai des bergers" sous="Pour nous dire ce qui marche, et ce qui manque" />
+    </div>
   );
 }
 

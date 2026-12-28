@@ -188,7 +188,7 @@ export function Parametres() {
   useEffect(() => { navigator.storage?.persisted?.().then(setPersistant).catch(() => {}); }, []);
 
   return (
-    <div class="page">
+    <div class="page mq reg">
       <h2 class="titre-section">Mon profil</h2>
       <MonProfil />
 
@@ -233,13 +233,15 @@ export function Parametres() {
           <Segments libelle="Compter ma visite" options={[['oui', 'Oui'], ['non', 'Non']]} valeur={r.compterVisite === false ? 'non' : 'oui'} surChoix={(v) => choisirComptage(v === 'oui')} />
           <a class="lien" href="#/confidentialite" style="display:inline-block;margin-top:8px">Lire la politique de confidentialité</a>
         </div>
-        <a class="carte ligne" href="#/a-propos">
-          <span class="ligne__icone"><Icone nom="info" /></span>
-          <span class="ligne__corps"><span class="ligne__titre">À propos de Yeshaya</span>
-            <span class="ligne__desc" style="display:block">Version {__VERSION__} · Principes · Crédits</span></span>
-          <span class="ligne__fin"><Icone nom="chevron" taille={20} /></span>
-        </a>
       </div>
+
+      <h2 class="titre-section">Aide</h2>
+      <nav class="mn-bloc" aria-label="Aide">
+        {[['telechargements', 'installer', 'vert', 'Installer et télécharger', "Yeshaya sur ton téléphone, même sans internet"], ['nouveautes', 'nouveautes', 'orange', 'Nouveautés', "Ce qui a changé dans l'application"],
+          ['ecrire', 'nous-ecrire', 'rose', 'Nous écrire', "Une question, un problème, une idée"], ['a-propos', 'a-propos', 'bleu', 'À propos de Yeshaya', `Version ${__VERSION__}, principes, crédits`],
+          ['confidentialite', 'confidentialite', 'prune', 'Confidentialité', 'Ce qui reste sur ton téléphone'], !VERSION_PLAY && ['admin', 'cle', 'ardoise', 'Espace des responsables', "Réservé à l'équipe de Yeshaya"]].filter(Boolean)
+          .map(([l, ic, c, t, d]) => <a class="mq-ligne mq-ligne--carre" href={'#/' + l}><i class={'carre carre--' + c}><Icone nom={ic} taille={22} /></i><span><b>{t}</b><small>{d}</small></span><Icone nom="chevron" taille={22} /></a>)}
+      </nav>
     </div>
   );
 }

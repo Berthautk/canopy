@@ -76,8 +76,9 @@ export function basculerSerie(niv) {
 const CLE_ENGAGEMENTS = 'yeshaya:engagements';
 const engagements = () => { try { return JSON.parse(localStorage.getItem(CLE_ENGAGEMENTS) || '{}'); } catch { return {}; } };
 
-// En-tête bleu des enseignements (maquette 07) : retour, logo, partager, menu ⋮.
-export function EnteteEns({ partage, menu }) {
+// En-tête d'une leçon : retour, et un seul menu (écouter, plan, notes, versets, partager…).
+export function EnteteEns({ partage, menu: choix }) {
+  const menu = choix && [...choix, partage && ['Partager', 'partager', partage]].filter(Boolean);
   const [ouvert, setOuvert] = useState(false);
   const ref = useRef(null);
   useEffect(() => {
@@ -89,8 +90,7 @@ export function EnteteEns({ partage, menu }) {
   return (
     <header class="en-tete" ref={ref}>
       <button class="ps-btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={26} /></button>
-      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme carte class="en-tete__embleme" /><span><img class="logo__nom" src="/icons/yeshaya-nom-prune.svg" alt="Yeshaya" width="556" height="98" /><small>L'Éternel est salut</small></span></a>
-      {partage ? <button class="ps-btn" onClick={partage} aria-label="Partager cet enseignement"><Icone nom="partager" taille={24} /></button> : <span class="ps-btn" />}
+      <b class="en-tete__titre">Leçon</b>
       {menu?.length ? <button class="ps-btn" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert} aria-label="Plus d'options"><Icone nom="points" taille={24} /></button> : <span class="ps-btn" />}
       {ouvert && <>
         <div class="en-menu__fond" onClick={() => setOuvert(false)} />
@@ -132,10 +132,12 @@ export const LeconsVoisines = ({ avant, apres }) => (avant || apres) && (
       <a class={'couv-voisines__' + k} href={lienDe(x)}>{k === 'avant' && <Icone nom="precedent" taille={18} />}<span><small>{t}</small><b>{sansPoint(x.titre)}</b></span>{k === 'apres' && <Icone nom="chevron" taille={18} />}</a>))}
   </nav>);
 // Les détails d'une leçon (plan, notes, versets) restent repliés : la couverture ne propose qu'une chose, commencer.
-export const PlusLecon = ({ ouvert, basculer, children }) => (
-  <details class="couv-plus" open={ouvert} onToggle={(ev) => { if (ev.currentTarget.open !== ouvert) basculer(ev.currentTarget.open); }}>
-    <summary>Le plan, mes notes et les versets</summary>{ouvert && children}
-  </details>);
+// Ils s'ouvrent depuis le menu du haut.
+export const PlusLecon = ({ ouvert, basculer, children }) => {
+  const ici = useRef(null);
+  useEffect(() => { if (ouvert) ici.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, [ouvert]);
+  return ouvert ? <section class="couv-plus" ref={ici} aria-label="Le plan, mes notes et les versets"><button type="button" class="couv-plus__fermer" onClick={() => basculer(false)}>Le plan, mes notes et les versets<Icone nom="fermer" taille={20} /></button>{children}</section> : null;
+};
 // Le bouton de la couverture : commencer, continuer là où l'on s'était arrêté, ou relire.
 export const actionsLecon = ({ r, lu, id, ouvrir }) => ({
   principal: { t: r ? 'Continuer' : lu ? 'Relire' : 'Commencer', faire: () => ouvrir(r ? { partie: r.partie, etape: r.etape } : { depuisDebut: true }) },
@@ -187,10 +189,11 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
   const estSuivie = pl && (suivi ?? seriesSuivies().includes(pl.niv));
   const partagerEns = () => partager({ titre: e.titre, texte: `${e.titre}\n${e.resume}${e.video ? '\nVidéo : ' + e.video : ''}`, chemin: 'grandir/enseignement/' + e.id });
   const menu = [
-    ['Écouter l\'enseignement', 'son', () => ecouterLecon({ r, ouvrir })],
+    ['Écouter la leçon', 'son', () => ecouterLecon({ r, ouvrir })],
+    ['Le plan de la leçon', 'liste', () => { setPlus(true); setOnglet('contenu'); }],
     ['Mes notes', 'note', () => { setPlus(true); setOnglet('notes'); }],
     ['Les versets cités', 'bible', () => { setPlus(true); setOnglet('versets'); }],
-    pl && ['Tous les enseignements de ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
+    pl && ['Toutes les leçons : ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
     ['Écrire dans mon journal', 'note', () => { location.hash = '#/priere/journal?nouveau=1'; }],
   ].filter(Boolean);
   const photoResume = imgs.find((x) => x && x !== e.image);
@@ -236,7 +239,7 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
         {e.decision && <Decision e={e} />}
       </div>}
       {onglet === 'notes' && <div class="en-contenu">
-        <label class="ps-note__label" for="en-note">Mes notes pour cet enseignement</label>
+        <label class="ps-note__label" for="en-note">Mes notes pour cette leçon</label>
         <textarea id="en-note" class="ps-note" rows="8" value={note} onInput={(ev) => garderNote(ev.currentTarget.value)} placeholder="Écris ici ce que Dieu te dit…" />
         <a class="ps-lien" href="#/priere/journal?nouveau=1"><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
       </div>}

@@ -1,5 +1,6 @@
 import { compter } from '../donnees/mesure.js';
 import { Icone } from '../composants/Icone.jsx';
+import { Vide } from '../composants/Vide.jsx';
 import { useSignal } from '../outils/signal.js';
 import { activites, enCours, fidelite, motFidelite, masquer, TYPES } from '../donnees/activites.js';
 
@@ -32,7 +33,7 @@ export function Fidelite() {
   return (
     <div class="page">
       <section class="carte bloc reprises" style="margin-top:12px">
-        <h2>Ma fidélité</h2>
+        <h2>Mes 30 derniers jours</h2>
         <p class="reprises__mot">{motFidelite(f)}</p>
         <div class="fidelite__chiffres"><div><b>{f.commencees}</b><span>commencés</span></div><div><b>{f.finies}</b><span>terminés</span></div><div><b>{f.jours}</b><span>jours avec Dieu</span></div></div>
         <div class="fidelite__barre"><i style={{ width: Math.round(f.taux * 100) + '%' }} /></div>
@@ -43,7 +44,7 @@ export function Fidelite() {
       {finies.length > 0 && <><h2 class="titre-section">Terminés</h2>
         <section class="carte bloc reprises">{finies.map((a) => (
           <div class="reprises__ligne"><span class="ligne__icone"><Icone nom="verifie" /></span><span><b>{a.titre}</b><small>{depuis(a.finiLe)}</small></span></div>))}</section></>}
-      {!reste.length && !finies.length && <p class="ligne__desc">Rien pour l'instant. Commence une prière ou une leçon : tu le retrouveras ici.</p>}
+      {!reste.length && !finies.length && <Vide icone="fidelite" titre="Rien pour l'instant" texte="Commence une prière ou une leçon : tu la retrouveras ici, pour la continuer." lien="accueil" bouton="Commencer ma journée" />}
     </div>
   );
 }

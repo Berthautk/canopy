@@ -181,10 +181,11 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
   const nomParcours = id === 'nouveau-converti' ? `Nouveau converti · jour ${n}` : `Découvrir Jésus · leçon ${n}`;
   const partagerEns = () => partager({ titre: j.titre, texte: `${j.titre}\n${j.objectifs?.[0] || ''}`, chemin: `grandir/${id}/${n}` });
   const menu = [
-    ['Écouter l\'enseignement', 'son', () => ecouterLecon({ r, ouvrir: setLecture })],
+    ['Écouter la leçon', 'son', () => ecouterLecon({ r, ouvrir: setLecture })],
+    ['Le plan de la leçon', 'liste', () => { setDetails(true); setOnglet('contenu'); }],
     ['Mes notes', 'note', () => { setDetails(true); setOnglet('notes'); }],
     ['Les versets cités', 'bible', () => { setDetails(true); setOnglet('versets'); }],
-    pl && ['Tous les enseignements de ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
+    pl && ['Toutes les leçons : ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
     ['Écrire dans mon journal', 'note', () => { location.hash = '#/priere/journal?nouveau=1'; }],
   ].filter(Boolean);
   const versets = [...new Set([j.memoriser, ...(j.versets || [])].filter(Boolean))];
@@ -220,7 +221,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter, reprendre }) {
         {j.pratique && <Decision e={{ id: vid, decision: j.pratique }} />}
       </div>}
       {onglet === 'notes' && <div class="en-contenu">
-        <label class="ps-note__label" for="en-note">Mes notes pour cet enseignement</label>
+        <label class="ps-note__label" for="en-note">Mes notes pour cette leçon</label>
         <textarea id="en-note" class="ps-note" rows="8" value={note} onInput={(ev) => garderNote(ev.currentTarget.value)} placeholder="Écris ici ce que Dieu te dit…" />
         <a class="ps-lien" href="#/priere/journal?nouveau=1"><Icone nom="note" taille={18} /> Écrire dans mon journal</a>
       </div>}

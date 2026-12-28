@@ -2,7 +2,7 @@ import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { CarteVerset } from '../../composants/Verset.jsx';
 import { EVANGELISATION, DIALOGUES, OUTILS, APPROCHES, CONVERSATIONS } from '../../donnees/contenu.js';
 import { partager } from '../../outils/partage.js';
-import { MESSAGES_AUDIO, partagerMessage } from './MessageAudio.jsx';
+import { MESSAGES_AUDIO } from './MessageAudio.jsx';
 import { LeconEnEtapes } from '../../composants/Lecteur.jsx';
 
 // Rubriques d'Évangéliser : des listes complètes, ouvertes depuis l'accueil, la recherche ou un ancien lien.
@@ -60,55 +60,59 @@ const A_QUI = [
   ['approche/approche-bouddhistes', '/assets/paysages/coucher-soleil-lac.webp', 'Bouddhiste'],
   ['outil/outil-premier-amour', '/assets/evangelisation/etreinte.webp', "S'est éloigné de Jésus"],
 ];
-const Vignettes = ({ liste, nom }) => (
-  <nav class="ba-sujets ev-vignettes" aria-label={nom}>
-    {liste.map(([route, image, titre]) => <a href={'#/evangeliser/' + route}><img src={image} alt="" loading="lazy" decoding="async" /><b>{titre}</b></a>)}
-  </nav>);
 const Ligne = ({ href, image, titre, texte }) => (
   <a class="mq-ligne" href={href}>
     <Vignette image={image} />
     <span><b>{titre}</b>{texte && <small>{texte}</small>}</span>
     <Icone nom="chevron" taille={20} />
   </a>);
-const Bloc = ({ titre, children }) => <section class="pj-bloc ev-bloc"><h2 class="mq-titre">{titre}</h2>{children}</section>;
+const Rang = ({ href, icone, couleur, titre, texte }) => (
+  <a class="mq-ligne mq-ligne--carre" href={href}><i class={'carre carre--' + couleur}><Icone nom={icone} taille={22} /></i><span><b>{titre}</b><small>{texte}</small></span><Icone nom="chevron" taille={22} /></a>);
 
-// Écran « Évangéliser » (validé le 23 déc. 2026) : un seul écran, dans l'ordre de la rencontre.
-// Ce qu'on montre à la personne d'abord, ce qu'on prépare chez soi ensuite, et la suite quand elle dit oui.
+// Évangéliser (lot 3) : une carte, puis quatre lignes. Tout le reste est rangé dedans.
 export function Evangeliser() {
-  const m = MESSAGES_AUDIO[0];
   return (
     <div class="page mq ev-accueil">
-      <section class="ac2-tete ev-tete">
-        <img src="/assets/photos/partager-conversation-boutique.webp" alt="" />
-        <div><p>Parler de Jésus,<br />avec amour.</p></div>
-      </section>
-      <section class="ac2-carte">
-        <small>À faire écouter · 2 minutes</small>
-        <h2>{m.titre}</h2>
-        <p>Un message à écouter ou à envoyer</p>
-        <div class="ac2-boutons">
-          <a class="ac2-bouton" href={`#/evangeliser/message/${m.id}?ecouter=1`}><Icone nom="lecture" taille={20} /> Écouter</a>
-          <button class="ac2-bouton ac2-bouton--vide" onClick={() => partagerMessage(m)}><Icone nom="partager" taille={18} /> Partager</button>
-        </div>
-      </section>
-      <Bloc titre="Annoncer Jésus, pas à pas"><Vignettes liste={OUTILS_ACCUEIL} nom="Outils pour annoncer Jésus" /></Bloc>
-      <Bloc titre="À qui parles-tu ?"><Vignettes liste={A_QUI} nom="Selon la personne" /></Bloc>
-      <Bloc titre="On te pose une question difficile">
-        {EVANGELISATION.filter((x) => x.type === 'objection').map((x) => <Ligne href={liensArticle(x)} image={x.image} titre={x.titre} />)}
-      </Bloc>
-      <Bloc titre="Me préparer">
+      <section class="ev-carte"><small>Pour commencer</small><h2>Annonce Jésus, pas à pas</h2><p>Six façons simples de le faire</p>
+        <a class="mq-bouton" href="#/evangeliser/groupe/annoncer">Commencer<Icone nom="chevron" taille={21} trait={2.8} /></a></section>
+      <Rang href="#/evangeliser/groupe/a-qui" icone="personnes" couleur="prune" titre="À qui parles-tu ?" texte="Musulman, athée, religieux…" />
+      <Rang href="#/evangeliser/groupe/questions" icone="question-bulle" couleur="bleu" titre="Une question difficile" texte="Des réponses à donner" />
+      <Rang href="#/evangeliser/groupe/preparer" icone="preparer" couleur="rose" titre="Me préparer" texte="Prier, témoigner, aller dans la rue" />
+      <Rang href="#/evangeliser/groupe/suivre" icone="chemin-route" couleur="vert" titre="Il veut suivre Jésus" texte="Le chemin du salut, et après" />
+    </div>
+  );
+}
+
+// Ce que contient chaque ligne.
+export const TITRES_GROUPES = { annoncer: 'Annoncer Jésus', 'a-qui': 'À qui parles-tu ?', questions: 'Une question difficile', preparer: 'Me préparer', suivre: 'Il veut suivre Jésus' };
+const DESC_OUTILS = { 'conversation/conversation-bonne-personne': 'Des questions, et ses réponses', 'conversation/conversation-route-des-romains': "L'Évangile dans la lettre aux Romains", 'outil/outil-coeur-de-l-homme': 'En images, du péché à la vie nouvelle',
+  'outil/outil-quatre-symboles': 'Quatre signes à dessiner', 'outil/outil-livre-sans-mots': 'Des couleurs qui racontent le salut', 'outil/outil-le-pont': 'Un dessin à faire pendant que tu parles' };
+export function GroupeEvangeliser({ id }) {
+  const m = MESSAGES_AUDIO[0], images = (l) => l.map(([route, image, titre]) => <Ligne href={'#/evangeliser/' + route} image={image} titre={titre} texte={DESC_OUTILS[route]} />);
+  return (
+    <div class="page mq ev-groupe">
+      {id === 'annoncer' && <><p class="ev-mot">Choisis une présentation, et montre-la à la personne.</p>{images(OUTILS_ACCUEIL)}</>}
+      {id === 'a-qui' && <>{images(A_QUI)}
+        <h2 class="mq-titre">Pour parler avec un musulman</h2>
+        <Ligne href="#/islam" image="f-musulman" titre="Lire le Coran et les hadiths" texte="Les textes, en français" />
+        <Ligne href="#/grandir/niveau/maturite-5" image="f-enseignements" titre="Comprendre l'islam" texte="20 leçons pour mieux aimer" /></>}
+      {id === 'questions' && EVANGELISATION.filter((x) => x.type === 'objection').map((x) => <Ligne href={liensArticle(x)} image={x.image} titre={x.titre} />)}
+      {id === 'preparer' && <>
         <Ligne href="#/priere/section/evangelisation" image="f-priere" titre="Prier avant d'y aller" texte="Des prières pour l'évangélisation" />
+        <Ligne href="#/disciple/cinq" image="f-prier-proche" titre="Ma liste des 5" texte="Cinq personnes pour qui prier, et à qui parler de Jésus" />
         <Ligne href="#/evangeliser/temoignage" image="f-temoigner" titre="Mon témoignage en 3 minutes" texte="L'écrire, l'écouter, le partager" />
         <Ligne href="#/evangeliser/approche/approche-rue" image="f-rue" titre="Dans la rue, pas à pas" texte="Aborder un inconnu" />
         <Ligne href="#/evangeliser/rubrique/apprendre" image="f-apprendre" titre="Apprendre à témoigner" texte="Des leçons courtes et des exemples de conversations" />
-        <Ligne href="#/evangeliser/rubrique/temoignages" image="f-ecouter" titre="Témoignages à écouter" texte="Des vies changées par Jésus" />
-        <Ligne href="#/disciple/cinq" image="f-prier-proche" titre="Ma liste des 5" texte="Cinq personnes pour qui prier, et à qui parler de Jésus" />
-      </Bloc>
-      <Bloc titre="Il veut suivre Jésus">
+        <h2 class="mq-titre">À écouter et à partager</h2>
+        <Ligne href={`#/evangeliser/message/${m.id}`} image="f-ecouter" titre={m.titre} texte="Un message de 2 minutes, à écouter ou à envoyer" />
+        <Ligne href="#/evangeliser/rubrique/temoignages" image="f-temoignages" titre="Témoignages à écouter" texte="Des vies changées par Jésus" />
+      </>}
+      {id === 'suivre' && <>
         <Ligne href="#/bible/chemin" image="f-salut" titre="Le chemin du salut" texte="8 versets à montrer, un par un" />
         <Ligne href="#/accompagner" image="f-accompagner" titre="L'accompagner" texte="Un thème par semaine, à deux" />
         <Ligne href="#/grandir/enseignement/islam-15-accompagner-un-ancien-musulman" image="f-musulman" titre="Il était musulman ?" texte="La méthode, les précautions, les thèmes" />
-      </Bloc>
+      </>}
+      {!TITRES_GROUPES[id] && <a class="mq-bouton" href="#/evangeliser">Tout Évangéliser</a>}
     </div>
   );
 }
@@ -119,7 +123,7 @@ export function Rubrique({ id }) {
   if (!r) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Rubrique introuvable.</p><a class="bouton bouton--contour" href="#/evangeliser">Revenir à Évangéliser</a></div>;
   return (
     <div class="page mq ev-rubrique">
-      <header><h1>{r.titre}</h1><p>{r.desc}</p></header>
+      <header><p>{r.desc}</p></header>
       {r.liste().map((x) => <Ligne href={r.lien(x)} image={x.image} titre={x.titre} texte={x.resume || x.question || x.situation || x.texte?.[0]} />)}
       {(r.plus || []).map((x) => <Ligne href={x.href} image={x.image} titre={x.titre} texte={x.resume} />)}
       <a class="bouton bouton--contour" style="width:100%;margin-top:14px" href="#/evangeliser">Tout Évangéliser</a>

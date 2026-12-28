@@ -42,6 +42,10 @@ export function LeconPaul({ n }) {
 
 // Onglet Enseignements : les leçons du jour déjà parues (jusqu'à aujourd'hui, jamais les jours à venir), la plus récente en haut.
 export function LeconsDuJour() {
+  return <div class="page"><Banniere image="/assets/photos/prier-colline-soleil.webp" titre="Leçons du jour" sous="Les leçons de Prier comme Paul, à relire ou à réécouter." retour="grandir" /><ListeLeconsDuJour /></div>;
+}
+// La liste seule : aussi un filtre de « Chercher une leçon ».
+export function ListeLeconsDuJour() {
   const fin = Math.max(1, joursEcoules());
   const [jours, setJours] = useState(null);
   useEffect(() => {
@@ -51,8 +55,7 @@ export function LeconsDuJour() {
     return () => { actif = false; };
   }, [fin]);
   return (
-    <div class="page">
-      <Banniere image="/assets/photos/prier-colline-soleil.webp" titre="Leçons du jour" sous="Les leçons de Prier comme Paul, à relire ou à réécouter." retour="grandir" />
+    <>
       {!jours ? <p class="verset__attente">Chargement des leçons…</p>
         : !jours.length ? <p class="ligne__desc" style="margin:12px 4px">Aucune leçon du jour pour le moment.</p>
         : <div class="liste" style="margin-top:12px">{jours.map((f) => (
@@ -62,6 +65,6 @@ export function LeconsDuJour() {
               <span class="ligne__titre" style="display:block">{f.lecon.titre}</span></span>
             <Icone nom="chevron" taille={20} />
           </a>))}</div>}
-    </div>
+    </>
   );
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../composants/Icone.jsx';
+import { Vide } from '../composants/Vide.jsx';
 import { useSignal } from '../outils/signal.js';
 import { partager } from '../outils/partage.js';
 import { publications, etatPublications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
@@ -91,7 +92,9 @@ export function Publications({ genre = 'temoignage', id }) {
     <div class="page pubs">
       <p class="ligne__desc pubs__intro">{genre === 'temoignage' ? 'Des vies changées par Jésus : en vidéo, en audio ou par écrit.' : 'Les nouvelles et les rendez-vous de l\'équipe de Yeshaya.'}</p>
       {etat.erreur && miens.length > 0 && <p class="ligne__desc pubs__reseau">Pas de réseau : voici ce qui était déjà sur ton téléphone.</p>}
-      {!miens.length && <p class="ligne__desc pubs__vide">{etat.charge ? 'Chargement…' : genre === 'temoignage' ? 'Les premiers témoignages arrivent bientôt.' : 'Aucune annonce pour le moment.'}</p>}
+      {!miens.length && (etat.charge ? <p class="ligne__desc pubs__vide">Chargement…</p> : <Vide icone={genre === 'temoignage' ? 'temoignages' : 'annonces'}
+        titre={genre === 'temoignage' ? 'Pas encore de témoignage' : 'Pas encore d\'annonce'} texte={genre === 'temoignage' ? "Quand l'équipe en publiera un, il s'affichera ici. Et toi, qu'est-ce que Dieu a fait dans ta vie ?" : "Quand l'équipe aura une nouvelle ou un rendez-vous à donner, tu le verras ici."}
+        lien={genre === 'temoignage' ? 'evangeliser/temoignage' : 'accueil'} bouton={genre === 'temoignage' ? 'Écrire mon témoignage' : "Retour à l'accueil"} />)}
       {miens.map((p) => <PublicationCarte p={p} />)}
     </div>
   );
