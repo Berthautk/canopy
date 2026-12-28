@@ -4,6 +4,7 @@
 // Ce qui ne part jamais : nom, profil, journal de prière, notes, adresse, pays. L'identifiant du téléphone est un nombre aléatoire, sans lien avec la personne.
 // En plus : un battement par minute tant que l'application est ouverte à l'écran (« personnes connectées en ce moment »).
 // Hors ligne, les compteurs attendent sur le téléphone et partent au retour d'internet.
+import { nouvelleCle, ajouterConversation, messagerieOuverte } from './messages.js';
 import { numeroDuJour } from './priereDuJour.js';
 import { jourDeDouala } from '../outils/jour.js';
 import { get, set, del } from 'idb-keyval';
@@ -142,13 +143,15 @@ export function compterPage(segments) {
 const CLE_REQ = 'yeshaya:priere-a-envoyer';
 export async function envoyerDemande(d) {
   let liste = []; try { liste = (await get(CLE_REQ)) || []; } catch {}
-  if (d) liste.push({ ...d, date: new Date().toISOString() });
+  if (d) liste.push({ ...d, cle: nouvelleCle(), date: new Date().toISOString() });   // la clé secrète qui permettra de lire la réponse
   const restent = [];
   for (const r of liste) {
-    try { const x = await fetch('/api/priere', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(r) }); if (!x.ok) restent.push(r); }
+    try { const x = await fetch('/api/priere', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ texte: r.texte, prenom: r.prenom, contact: r.contact, repondre: r.repondre, cle: r.cle }) });
+      if (!x.ok) restent.push(r); else if ((await x.json().catch(() => ({}))).conversation) { messagerieOuverte.valeur = true; ajouterConversation(r); } }
     catch { restent.push(r); }
   }
   try { restent.length ? await set(CLE_REQ, restent) : await del(CLE_REQ); } catch {}
   return { envoye: !d || restent.length < liste.length || !restent.includes(liste[liste.length - 1]), enAttente: restent.length };
 }
+export const demandesEnAttente = async () => { try { return (await get(CLE_REQ)) || []; } catch { return []; } };
 addEventListener?.('online', () => envoyerDemande());

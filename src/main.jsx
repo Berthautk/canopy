@@ -1,3 +1,4 @@
+import { demarrerMessages } from './donnees/messages.js';
 import { surveillerMisesAJour } from './outils/miseAJour.js';
 import { typographieFrancaise } from './outils/typographie.js';
 import { render } from 'preact';
@@ -51,6 +52,7 @@ nettoyerImages();
 render(<App />, document.getElementById('app'));
 typographieFrancaise(document.body);
 ondeAuToucher();
+demarrerMessages();
 
 // Service worker : hors ligne après la première ouverture (uniquement dans la version construite).
 if ('serviceWorker' in navigator && import.meta.env.PROD) {

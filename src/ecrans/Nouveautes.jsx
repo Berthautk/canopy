@@ -4,6 +4,7 @@ import { signal, useSignal } from '../outils/signal.js';
 import { publications, chargerPublications, GENRES } from '../donnees/publications.js';
 import { PublicationCarte } from './Publications.jsx';
 import { estOuvert } from '../donnees/contenu.js';
+import { nonLus, conversations } from '../donnees/messages.js';
 import NOUVEAUTES from '../../content/nouveautes.json';
 
 const CLE = 'yeshaya:nouveautes-vu';
@@ -19,7 +20,7 @@ export const pubsVues = signal(liresPubs());
 const plusRecent = (genre) => publications.valeur.filter((x) => x.genre === genre).reduce((a, x) => (String(x.date || '') > a ? String(x.date || '') : a), '');
 export const nouveauPubs = (genre) => { const m = plusRecent(genre); return !!m && m > (pubsVues.valeur[genre] || ''); };
 const marquerPubs = (genre) => { const m = plusRecent(genre); if (!m) return; pubsVues.valeur = { ...pubsVues.valeur, [genre]: m }; try { localStorage.setItem(CLE_PUBS, JSON.stringify(pubsVues.valeur)); } catch { /* stockage indisponible */ } };
-export const aDuNouveau = () => ELEMENTS.some((x) => x.id > dernierVu.valeur) || nouveauPubs('annonce') || nouveauPubs('temoignage');
+export const aDuNouveau = () => nonLus.valeur > 0 || ELEMENTS.some((x) => x.id > dernierVu.valeur) || nouveauPubs('annonce') || nouveauPubs('temoignage');
 // Combien de choses nouvelles : pour le chiffre rouge sur la cloche.
 const nbPubs = (genre) => publications.valeur.filter((x) => x.genre === genre && String(x.date || '') > (pubsVues.valeur[genre] || '')).length;
 export const nombreNouveau = () => ELEMENTS.filter((x) => x.id > dernierVu.valeur).length + nbPubs('annonce') + nbPubs('temoignage');
@@ -40,11 +41,12 @@ export function Nouveautes() {
     const t = setTimeout(() => { if (onglet === 'nouveautes') toutVu(); else marquerPubs(onglet); }, 1500);
     return () => clearTimeout(t);
   }, [onglet, publications.valeur.length]);
-  const vu = pubsVues.valeur;
+  const reponses = useSignal(nonLus), echanges = useSignal(conversations).length;
   const parties = [['annonce', 'Annonces', nouvAnn], ['temoignage', 'Témoignages', nouvTem], ['nouveautes', 'Nouveautés', nouvApp]];
   const miens = publications.valeur.filter((x) => x.genre === onglet);
   return (
     <div class="page">
+      {echanges > 0 && <a class="msg-carte" href="#/messages"><i class="carre carre--rose"><Icone nom="nous-ecrire" taille={26} /></i><span><b>Mes messages</b><small>{reponses ? 'Une réponse t\'attend' : "Mes échanges avec l'équipe"}</small></span>{reponses ? <em>Réponse</em> : <Icone nom="chevron" taille={22} />}</a>}
       <div class="segments" role="group" aria-label="Cloche" style="margin-top:12px">
         {parties.map(([id, nom, neuf]) => <button aria-pressed={onglet === id} onClick={() => setOnglet(id)}>{nom}{neuf && <i class="entete__pastille" style="position:static;display:inline-block;margin-left:6px" aria-label="nouveau" />}</button>)}
       </div>

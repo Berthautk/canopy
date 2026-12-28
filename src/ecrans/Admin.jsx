@@ -3,6 +3,7 @@ import { jourDeDouala } from '../outils/jour.js';
 import { Icone } from '../composants/Icone.jsx';
 import { partager, copier } from '../outils/partage.js';
 import { notifier } from '../composants/Notification.jsx';
+import { Repondre, ETATS, whatsapp } from './admin/Repondre.jsx';
 import { Publier } from './admin/Publier.jsx';
 import { testerComptage } from '../donnees/mesure.js';
 import { Historique } from './admin/Historique.jsx';
@@ -100,7 +101,9 @@ export function Admin({ page }) {
       if (!r.ok || !d.ok) { if (!silencieux) setEtat({ erreur: d.erreur || 'Service indisponible (' + r.status + ').' }); return; }
       try { sessionStorage.setItem('yeshaya:admin', m); } catch {}
       const q = await fetch('/api/priere', { headers: { authorization: 'Bearer ' + m }, cache: 'no-store', signal: AbortSignal.timeout?.(20000) }).then((x) => x.json()).catch(() => ({}));
-      setEtat({ lignes: d.lignes, depuis: d.depuis, suivi: d.suivi, presence: d.presence, debut: d.depuisLeDebut, majLe: new Date().toISOString(), requetes: q.requetes || [] });
+      // Messagerie : tant qu'elle n'est pas ouverte sur le serveur, cette partie reste comme avant.
+      const c = await fetch('/api/messages?tout=1', { headers: { authorization: 'Bearer ' + m }, cache: 'no-store', signal: AbortSignal.timeout?.(20000) }).then((x) => x.json()).catch(() => ({}));
+      setEtat({ conversations: c.conversations, lignes: d.lignes, depuis: d.depuis, suivi: d.suivi, presence: d.presence, debut: d.depuisLeDebut, majLe: new Date().toISOString(), requetes: q.requetes || [] });
     } catch (e) { if (silencieux) return; setEtat({ erreur: e?.name === 'TimeoutError' ? 'Le serveur ne répond pas (20 s). Réessaie dans un moment.' : 'Pas de connexion internet.' }); }
   }
   // Mot de passe déjà donné pendant cette session : on entre directement en revenant dans l'espace administrateur.
@@ -194,7 +197,7 @@ export function Admin({ page }) {
       </div>}
       {!vue && onglet !== 'chiffres' && <p class="admin-resume">{etat.presence && <span><b>{nombre(etat.presence.enLigne)}</b> connecté{etat.presence.enLigne > 1 ? 's' : ''} maintenant</span>}<span><b>{nombre(actifsParJour[aujourdhui] || 0)}</b> actifs aujourd'hui</span><span><b>{nouvelles}</b> demande{nouvelles > 1 ? 's' : ''} de prière nouvelle{nouvelles > 1 ? 's' : ''}</span></p>}
       {onglet === 'publier' && <Publier mdp={mdp} />}
-      {onglet === 'demandes' && <Requetes liste={etat.requetes} mdp={mdp} recharger={() => charger()} />}
+      {onglet === 'demandes' && <Requetes liste={etat.requetes} conversations={etat.conversations} mdp={mdp} recharger={() => charger(mdp, true)} />}
       {onglet === 'plus' && <>
         <CetAppareil />
         <section class="carte bloc"><h3>Quitter l'espace administrateur</h3>
@@ -320,9 +323,11 @@ export function Admin({ page }) {
   );
 }
 
-function Requetes({ liste = [], mdp, recharger }) {
+function Requetes({ liste = [], conversations, mdp, recharger }) {
+  const [ouvert, setOuvert] = useState(0), choisi = liste.find((r) => r.id === ouvert && conversations?.[r.id]);
   const action = (methode, id, q = '') => fetch(`/api/priere?id=${id}${q}`, { method: methode, headers: { authorization: 'Bearer ' + mdp } }).then(recharger);
-  const nonLues = liste.filter((r) => !r.lu).length;
+  const nonLues = liste.filter((r) => (conversations?.[r.id] ? conversations[r.id].etat === 'nouveau' : !r.lu)).length;
+  if (choisi) return <Repondre r={choisi} conv={conversations[ouvert]} mdp={mdp} recharger={recharger} fermer={() => setOuvert(0)} />;
   return (
     <>
       <h2 class="titre-section">Demandes de prière et messages ({nonLues} nouvelle{nonLues > 1 ? 's' : ''})</h2>
@@ -330,10 +335,12 @@ function Requetes({ liste = [], mdp, recharger }) {
       {!liste.length && <p class="ligne__desc">Aucune demande pour le moment.</p>}
       {liste.map((r) => (
         <section class={'carte bloc requete' + (r.lu ? ' requete--lue' : '')}>
-          <p class="ligne__desc">{new Date(r.recu).toLocaleString('fr-FR')}{r.prenom ? ' · ' + r.prenom : ''}</p>
+          <p class="ligne__desc">{new Date(r.recu).toLocaleString('fr-FR')}{r.prenom ? ' · ' + r.prenom : ''}{conversations?.[r.id] && <em class={'adm-etat adm-etat--' + conversations[r.id].etat}>{ETATS[conversations[r.id].etat]}</em>}</p>
           {r.texte.startsWith('[Message] ') ? <p style="white-space:pre-line"><b>{r.texte.match(/^\[Message\] \[([^\]]+)\]/)?.[1] || "Message à l'équipe"} :</b> {r.texte.replace(/^\[Message\] (\[[^\]]+\] ?)?/, '')}</p> : <p>{r.texte}</p>}
           {r.repondre ? <p><b>Souhaite être recontacté :</b> {r.contact}</p> : null}
           <div class="verset__actions">
+            {conversations?.[r.id] ? <button class="bouton bouton--petit bouton--or" onClick={() => setOuvert(r.id)}>Répondre</button>
+              : r.repondre && whatsapp(r.contact) ? <a class="bouton bouton--petit bouton--contour" href={whatsapp(r.contact)} target="_blank" rel="noopener noreferrer">Répondre sur WhatsApp</a> : null}
             <button class="bouton bouton--petit bouton--contour" onClick={() => action('PATCH', r.id, r.lu ? '&lu=0' : '&lu=1')}>{r.texte.startsWith('[Message] ') ? (r.lu ? 'Remettre à traiter' : 'Traité') : r.lu ? 'Remettre en prière' : "J'ai prié"}</button>
             <button class="bouton bouton--petit bouton--contour" onClick={() => confirm('Supprimer cette demande ?') && action('DELETE', r.id)}>Supprimer</button>
           </div>

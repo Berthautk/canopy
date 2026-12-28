@@ -12,7 +12,7 @@ const LOCALES = (k) => (k.startsWith(PREFIXE) && k !== 'yeshaya:admin' && k !== 
 // Ce que contient la sauvegarde, en clair (affiché avant de restaurer)
 const LIBELLES = { reglages: 'Réglages', 'profil-photo': 'Photo de profil', 'profil-prenom': 'Prénom', annotations: 'Favoris, surlignages et notes',
   lecture: 'Position de lecture', plan: 'Plan de lecture', journal: 'Journal de prière', 'j-ai-prie': 'Prières faites', 'parcours-nc': 'Parcours Nouveau converti',
-  jeux: 'Scores et badges', reflexions: 'Réflexions de méditation', positions: 'Positions d\'écoute', 'derniere-ecoute': 'Dernière écoute' };
+  jeux: 'Scores et badges', conversations: 'Mes messages', reflexions: 'Réflexions de méditation', positions: 'Positions d\'écoute', 'derniere-ecoute': 'Dernière écoute' };
 export const libelle = (k) => LIBELLES[k] || k;
 
 export async function creerSauvegarde() {

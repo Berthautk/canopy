@@ -16,6 +16,8 @@ import { PartagerApp } from './ecrans/PartagerApp.jsx';
 import { Publications } from './ecrans/Publications.jsx';
 import { Nouveautes } from './ecrans/Nouveautes.jsx';
 import { Parametres, PageReglage, REGLAGES, Sauvegarde } from './ecrans/Parametres.jsx';
+import { Messages, Conversation as MonEchange, titreConversation } from './ecrans/Messages.jsx';
+import { conversations } from './donnees/messages.js';
 import { Chercher } from './ecrans/Chercher.jsx';
 import { MessageAudio } from './ecrans/evangeliser/MessageAudio.jsx';
 import { FormationBerger } from './ecrans/accompagner/Formation.jsx';
@@ -97,6 +99,7 @@ const A_VENIR = {
 function titre([a, b, c, d]) {
   if (a === 'parametres') return REGLAGES[b] || 'Réglages et aide';
   if (a === 'chercher') return 'Chercher';
+  if (a === 'messages') return b ? titreConversation(b) : 'Mes messages';
   if (a === 'a-propos') return 'À propos de Yeshaya';
   if (a === 'nouveautes') return 'Nouveautés';
   if (a === 'temoignages') return b ? 'Témoignage' : "Témoignages de l'équipe";
@@ -195,6 +198,7 @@ function Ecran({ r }) {
   if (a === 'fidelite') return <Fidelite />;
   if (a === 'parametres') return REGLAGES[b] ? <PageReglage id={b} key={b} /> : <Parametres />;
   if (a === 'chercher') return <Chercher />;
+  if (a === 'messages') return b ? <MonEchange id={b} key={b} /> : <Messages />;
   if (a === 'sauvegarde') return <Sauvegarde />;
   if (a === 'admin') return <Admin page={b} />;
   if (a === 'equilibre') return b === 'rappels' ? <Rappels /> : <>{!b && <div class="page eq-rdv"><RendezVous /></div>}<Equilibre modifier={b === 'modifier'} /></>;
@@ -267,7 +271,7 @@ export function App() {
   }, [cleRoute]);
   const reg = useSignal(reglages);
   const l = useSignal(lecteur), vx = useSignal(voix);
-  const debut = useRef(cleRoute), bouge = useRef(false), dep = useSignal(depart); useSignal(lienDisciple);
+  const debut = useRef(cleRoute), bouge = useRef(false), dep = useSignal(depart); useSignal(lienDisciple); useSignal(conversations);
   if (cleRoute !== debut.current) bouge.current = true;
   const accepte = reg.premierLancementVu && (reg.politiqueAcceptee || 0) >= VERSION_POLITIQUE;
 

@@ -3,6 +3,7 @@ import { Icone } from './Icone.jsx';
 import { retour, revenir, provenance, route } from '../outils/routeur.js';
 import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
+import { nonLus } from '../donnees/messages.js';
 import { aDuNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
 import { publications, chargerPublications } from '../donnees/publications.js';
 import { voix, pauseVoix, reprendreVoix, sauterVoix, vitesseVoix, VITESSES_VOIX } from '../audio/voix.js';
@@ -49,7 +50,7 @@ export function LecteurBible({ lecture }) {
 
 // La cloche des nouveautés, avec leur nombre.
 export function Cloche({ taille = 21 }) {
-  useSignal(dernierVu); useSignal(pubsVues); useSignal(publications);
+  useSignal(dernierVu); useSignal(pubsVues); useSignal(publications); useSignal(nonLus);
   useEffect(() => { chargerPublications(); }, []);
   const neuf = aDuNouveau();
   return (

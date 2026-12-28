@@ -2,6 +2,9 @@ import { useState, useEffect } from 'preact/hooks';
 import { get } from 'idb-keyval';
 import { Icone } from '../composants/Icone.jsx';
 import { envoyerDemande } from '../donnees/mesure.js';
+import { useSignal } from '../outils/signal.js';
+import { messagerieOuverte, verifierMessagerie } from '../donnees/messages.js';
+import { BienArrive, Urgence } from './Messages.jsx';
 import { route, remplacer } from '../outils/routeur.js';
 
 // « Nous écrire » : d'abord pour grandir dans la foi (témoignage, accompagnement, Bible et livres), puis une question ou un problème.
@@ -31,7 +34,8 @@ const SUJETS = {
 export function EcrireEquipe() {
   const voulu = route.valeur.params?.sujet, sujet = SUJETS[voulu] ? voulu : 'accompagnement', s = SUJETS[sujet];
   const [f, setF] = useState({ texte: '', prenom: '', contact: '', accord: false, partage: false, choix: [] });
-  const [etat, setEtat] = useState(null);
+  const [etat, setEtat] = useState(null), dedans = useSignal(messagerieOuverte), oblige = !!s.contact && !dedans;   // avec « Mes messages », le contact n'est plus obligatoire
+  useEffect(() => { verifierMessagerie(); }, []);
   // Après un envoi, revenir ici pour une autre raison ouvre un formulaire neuf.
   useEffect(() => { if (etat === 'ok' || etat === 'attente') { setEtat(null); setF((g) => ({ ...g, texte: '', choix: [], accord: false, partage: false })); } }, [sujet]);
   // Le témoignage déjà écrit dans l'atelier « Mon témoignage » arrive tout prêt ; il ne part que si la personne l'envoie.
@@ -48,19 +52,10 @@ export function EcrireEquipe() {
     const contact = f.contact.trim();
     const texte = ['[Message] ' + (s.marque ? `[${s.marque}] ` : '') + choix.join(', '), f.texte.trim(),
       sujet === 'temoignage' ? (f.partage ? 'Accepte que son témoignage soit partagé, sans son nom.' : 'Ne souhaite pas que son témoignage soit partagé.') : ''].filter(Boolean).join('\n').replace(/^(\[Message\][^\n]*?) ?\n/, (_, a) => (choix.length ? a + '\n' : a + ' '));
-    const r = await envoyerDemande({ texte, prenom: f.prenom, contact, repondre: !!contact });
+    const r = await envoyerDemande({ texte, prenom: f.prenom, contact, repondre: !!contact, sujet: s.nom, icone: { message: 'question-bulle' }[sujet] || s.icone, texteVu: [choix.join(', '), f.texte.trim()].filter(Boolean).join('\n') });
     setEtat(r.envoye ? 'ok' : 'attente');
   }
-  if (etat === 'ok' || etat === 'attente') return (
-    <div class="page"><section class="carte bloc" style="margin-top:12px;text-align:center">
-      <Icone nom="verifie" taille={36} />
-      <h3 style="justify-content:center">{sujet === 'temoignage' ? 'Merci d\'avoir raconté cela' : 'Merci, ton message est bien reçu'}</h3>
-      <p>{etat === 'ok' ? (sujet === 'temoignage' ? 'Nous le lirons avec joie, et nous remercierons Dieu avec toi.' : 'Nous le lirons avec attention.') : 'Tu n\'as pas internet pour le moment : ton message partira automatiquement dès que tu seras connecté.'}</p>
-      {f.contact.trim() ? <p class="ligne__desc">Nous te répondrons sur le contact que tu as laissé.</p> : <p class="ligne__desc">Tu n'as pas laissé de contact : nous ne pourrons pas te répondre, mais nous lisons tous les messages.</p>}
-      <a class="bouton bouton--plein" href="#/grandir" style="width:100%;margin-top:10px">Continuer à grandir</a>
-      <a class="bouton bouton--contour" href="#/accueil" style="width:100%;margin-top:8px">Retour à l'accueil</a>
-    </section></div>
-  );
+  if (etat === 'ok' || etat === 'attente') return <BienArrive etat={etat} contact={f.contact.trim()} titre={sujet === 'temoignage' ? "Merci d'avoir raconté cela" : 'Merci de nous avoir écrit'} />;
   return (
     <div class="page">
       <div class="ecrire-sujets" role="group" aria-label="Pourquoi nous écris-tu ?">
@@ -78,14 +73,15 @@ export function EcrireEquipe() {
           <textarea id="ec-texte" class="champ champ--zone" rows={6} maxLength={3000} required={!choix.length} value={f.texte} onInput={maj('texte')} placeholder={s.exemple} />
           <label class="etiquette-champ" for="ec-prenom">Ton prénom (facultatif)</label>
           <input id="ec-prenom" class="champ" maxLength={40} value={f.prenom} onInput={maj('prenom')} />
-          <label class="etiquette-champ" for="ec-contact">Pour te répondre : numéro WhatsApp ou e-mail{s.contact ? '' : ' (facultatif)'}</label>
-          <input id="ec-contact" class="champ" maxLength={80} required={!!s.contact} value={f.contact} onInput={maj('contact')} />
+          <label class="etiquette-champ" for="ec-contact">{dedans ? 'Pour te joindre aussi ailleurs : WhatsApp ou e-mail' : 'Pour te répondre : numéro WhatsApp ou e-mail'}{oblige ? '' : ' (facultatif)'}</label>
+          <input id="ec-contact" class="champ" maxLength={80} required={oblige} value={f.contact} onInput={maj('contact')} />
           {sujet === 'temoignage' && <label class="choix-ens" style="margin-top:12px"><input type="checkbox" checked={f.partage} onChange={maj('partage')} />
             <span>Vous pouvez partager mon témoignage pour encourager d'autres personnes, sans mon nom ni mon contact (facultatif).</span></label>}
           <label class="choix-ens" style="margin-top:12px"><input type="checkbox" checked={f.accord} onChange={maj('accord')} required />
             <span>J'accepte que ce message (qui peut parler de ma foi) soit envoyé au responsable de Yeshaya, et conservé 12 mois au plus. J'ai au moins 15 ans, ou un parent est d'accord.</span></label>
           <button class="bouton bouton--plein" style="width:100%;margin-top:14px" disabled={(f.texte.trim().length < 3 && !choix.length) || !f.accord || etat === 'envoi'}>{etat === 'envoi' ? 'Envoi…' : 'Envoyer'}</button>
         </form>
+        <Urgence />
         <p class="ligne__desc" style="margin-top:10px">Voir la <a class="lien" href="#/confidentialite">politique de confidentialité</a>.</p>
       </section>
     </div>
