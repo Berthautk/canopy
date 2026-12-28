@@ -8,19 +8,30 @@ import { partagerVerset } from './PartagerVerset.jsx';
 import { citer } from '../outils/typographie.js';
 
 // Charge le texte LSG d'une référence écrite dans un fichier de contenu (« Jn 3:16 »).
-export function usePassage(refTexte) {
+// phrase : un verset qui s'arrête au milieu d'une phrase est suivi jusqu'à son point (deux versets de plus, au maximum) ; la référence le dit.
+export function usePassage(refTexte, phrase) {
   const [etat, setEtat] = useState({ chargement: true });
   useEffect(() => {
     const r = typeof refTexte === 'string' ? lireReference(refTexte) : refTexte;
     if (!r) { setEtat({ erreur: 'Référence inconnue : ' + refTexte }); return; }
     let actif = true, manque = false; setEtat({ chargement: true, ref: r });
-    const charger = () => textePassage(r).then((vs) => { manque = false; if (actif) setEtat({ ref: r, versets: vs, texte: vs.map((x) => x.texte.replace(/\n/g, ' ')).join(' ') }); })
+    const charger = () => textePassage(r).then(async (vs) => { manque = false; let ref = r; if (phrase && r.v) [ref, vs] = await finirPhrase(r, vs); if (actif) setEtat({ ref, versets: vs, texte: vs.map((x) => x.texte.replace(/\n/g, ' ')).join(' ') }); })
       .catch(() => { manque = true; if (actif) setEtat({ ref: r, erreur: "Ce verset n'est pas encore sur ton téléphone. Il s'affichera au retour du réseau." }); });
     const relancer = () => { if (manque) charger(); };
     charger(); addEventListener('online', relancer);
     return () => { actif = false; removeEventListener('online', relancer); };
   }, [typeof refTexte === 'string' ? refTexte : JSON.stringify(refTexte)]);
   return etat;
+}
+
+const FINI = /[.!?…]\s*[»”"’]?\s*(— Pause\.)?$/;
+async function finirPhrase(r, vs) {
+  const x = [...vs]; if (!x.length || FINI.test(x[x.length - 1].texte)) return [r, vs];
+  for (let n = 1; n <= 2; n++) {
+    const de = (r.fin || r.v) + n, [s] = await textePassage({ code: r.code, c: r.c, v: de }); if (!s) break;
+    x.push(s); if (FINI.test(s.texte)) return [{ ...r, fin: de }, x];
+  }
+  return [r, vs];
 }
 
 export const cheminMontrer = (r) => `montrer/${r.code}/${r.c}/${r.v}${r.fin ? '-' + r.fin : ''}`;
@@ -61,8 +72,8 @@ export function CarteVerset({ reference }) {
 
 // Carte de verset au style des maquettes : fond vert d'eau, grands guillemets dorés, texte en italique, pastille de référence.
 // Un toucher sur la carte montre ses actions (Montrer, Partager, Favori) ; la pastille ouvre le passage dans la Bible.
-export function CarteCitation({ reference }) {
-  const etat = usePassage(reference);
+export function CarteCitation({ reference, phrase }) {
+  const etat = usePassage(reference, phrase);
   const notes = useSignal(annotations);
   const [actions, setActions] = useState(false);
   const r = etat.ref;

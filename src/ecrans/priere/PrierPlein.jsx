@@ -188,12 +188,12 @@ function PrierSujets({ id, titre, sujets, rythme: rythme0, dureesFixes, apresFin
               {ouvertTexte && s.aide && <p class="ps-cadre__aide"><b>Comment prier ce temps ?</b> <TexteRefs texte={s.aide} /></p>}
             </div>
             {s.aide && <button class="ps-lien ps-lien--doux" onClick={() => setOuvertTexte(!ouvertTexte)} aria-expanded={ouvertTexte}><Icone nom="ampoule" taille={18} /> {ouvertTexte ? "Fermer l'aide" : 'Comment prier ce temps ?'}</button>}
-            {s.refs ? s.refs.filter((r) => lireReference(r)).map((r) => <CarteCitation reference={r} key={i + r} />) : refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
+            {s.refs ? s.refs.filter((r) => lireReference(r)).map((r) => <CarteCitation phrase reference={r} key={i + r} />) : refSujet && <CarteCitation phrase reference={refSujet} key={refSujet} />}
           </>
         )}
         {onglet === 'versets' && (
           <section class="ps-liste">
-            {refs.length ? refs.map((r) => <CarteCitation reference={r} />) : <p class="ps-vide">Aucun verset n'est cité dans cette prière.</p>}
+            {refs.length ? refs.map((r) => <CarteCitation phrase reference={r} />) : <p class="ps-vide">Aucun verset n'est cité dans cette prière.</p>}
           </section>
         )}
         {onglet === 'notes' && (
@@ -253,7 +253,7 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, f
     <div class="prier-plein ps pas ps--fin" role="dialog" aria-modal="true" aria-label="À garder de cette prière">
       <TetePas total={1} n={1} nom="À garder" sous={titre} retour={() => setGarder(false)} fermer={terminer} />
       <div class="ps-defile">
-        {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
+        {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation phrase reference={refs[0]} /></>}
         {finExtra}
         {suivant && <a class="ps-lien ps-lien--centre" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
         <details class="ps-fin-plus"><summary>Si tu veux aller plus loin <Icone nom="chevron" taille={20} /></summary>

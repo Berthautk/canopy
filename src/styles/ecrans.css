@@ -631,7 +631,7 @@ a.lien[style] { display: inline-block; padding-top: 10px; padding-bottom: 10px; 
 .yeux-bouton { display: flex; gap: 12px; align-items: center; width: 100%; background: none; border: 0; padding: 4px 0; text-align: left; color: var(--titre); font: inherit; cursor: pointer; }
 .yeux-bouton > span:first-child { font-size: 1.8rem; } .yeux-bouton small { display: block; color: var(--texte-doux); font-size: .8rem; }
 .yeux-bouton--on b { color: var(--vert, var(--reussite)); }
-html.yeux-proteges #contenu { filter: brightness(.94);   /* plus doux, sans jaunir les couleurs */ }
+html.yeux-proteges #contenu img { filter: brightness(.94);   /* des images plus douces ; les cartes restent blanches */ }
 html.yeux-proteges[data-theme='clair'] body { background: var(--creme-2); }
 .yeux-repos { position: fixed; inset: 0; z-index: 100; background: var(--degrade-prune); color: var(--blanc); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; }
 .yeux-repos > span { font-size: 4rem; } .yeux-repos h2 { color: var(--blanc); margin: 10px 0 4px; } .yeux-repos > b { font-size: 3.4rem; color: var(--or-sur-prune); margin-top: 12px; } @keyframes sauter { from { transform: scale(0) translateY(20px); } to { transform: none; } }

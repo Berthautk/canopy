@@ -62,10 +62,19 @@ export function TetePas({ total, n, nom, sous, retour, fermer, etiquette = 'Ferm
 // Le temps de prière tourne autour de la flamme. On touche la flamme pour mettre le temps en pause, et encore pour reprendre.
 // « part » : le temps déjà passé pour ce sujet, de 0 à 1. Sans temps choisi, l'anneau reste vide.
 // « finie » : le temps du sujet est passé, la flamme s'illumine et on attend « Suivant ».
+// Un texte long : la flamme se fait petite pour lui laisser la place ; s'il reste trop long, il défile. Le texte ne touche jamais la flamme.
 export function FlammeTemps({ part = 0, pause, finie, basculer, children }) {
+  const moi = useRef(null);
+  useEffect(() => {
+    const el = moi.current, zone = el?.previousElementSibling; if (!zone || typeof ResizeObserver === 'undefined') return;
+    const mesurer = () => { el.classList.remove('ps-flamme--petite'); if (zone.scrollHeight > zone.clientHeight + 1) el.classList.add('ps-flamme--petite'); };
+    const r = new ResizeObserver(mesurer), suivre = () => { r.disconnect(); r.observe(zone); [...zone.children].forEach((x) => r.observe(x)); mesurer(); }, m = new MutationObserver(suivre);
+    m.observe(zone, { childList: true }); suivre();
+    return () => { r.disconnect(); m.disconnect(); };
+  }, []);
   const TOUR = 2 * Math.PI * 54, T = basculer ? 'button' : 'div';
   return (
-    <div class="ps-flamme">
+    <div class="ps-flamme" ref={moi}>
       <T class={'ps-flamme__rond' + (pause ? ' ps-flamme__rond--pause' : '') + (finie ? ' ps-flamme__rond--finie' : '')} {...(basculer ? { type: 'button', onClick: basculer, 'aria-label': pause ? 'Reprendre le temps' : 'Mettre le temps en pause' } : { 'aria-hidden': true })}>
         <svg viewBox="0 0 116 116" fill="none" stroke-width="5" aria-hidden="true"><circle cx="58" cy="58" r="54" stroke="rgba(var(--blanc-rgb), .22)" />
           {part > 0 && <circle class="ps-flamme__temps" cx="58" cy="58" r="54" stroke="var(--or-sur-prune)" stroke-linecap="round" stroke-dasharray={TOUR} stroke-dashoffset={TOUR * (1 - Math.min(1, part))} transform="rotate(-90 58 58)" />}</svg>

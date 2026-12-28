@@ -18,7 +18,7 @@ const ICONES_BARRE = { accueil: 'accueil', priere: 'priere', bible: 'bible', gra
 
 export const RUBRIQUES = {
   accueil: { libelle: 'Accueil', icone: 'accueil', route: 'accueil', subs: [
-    ['auj', 'Aujourd\'hui', 'soleil', 'Prier maintenant, la Parole du jour', 'accueil', ['ecouter']],
+    ['auj', 'Aujourd\'hui', 'soleil', 'Prier maintenant, la Parole du jour', 'accueil', []],
     ['chemin', 'Mon chemin', 'cible', 'Mes 15 minutes avec Dieu et ma leçon du jour', 'accueil', [], '.mon-chemin'],
     ['fid', 'Ma fidélité', 'flamme', 'Ma série de jours, ce que j\'ai commencé et terminé', 'fidelite', []],
     ['equi', 'Mon équilibre', 'calendrier', 'Mon rythme de prière, de Parole et de méditation, avec rappels', 'equilibre', []],

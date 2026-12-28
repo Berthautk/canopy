@@ -61,7 +61,7 @@ export function ListeLeconsDuJour() {
         : <div class="liste" style="margin-top:12px">{jours.map((f) => (
           <a class="carte ligne" href={'#/priere/lecon/' + f.jour}>
             <span class="ligne__icone"><Icone nom="ampoule" /></span>
-            <span class="ligne__corps"><span class="pastille pastille--mini">{dateLongue(f.jour)} · {passageMedite(f).join(' ; ')}</span>
+            <span class="ligne__corps"><small class="ligne__date">{dateLongue(f.jour)} · <span class="insecable">{passageMedite(f).join(" ; ")}</span></small>
               <span class="ligne__titre" style="display:block">{f.lecon.titre}</span></span>
             <Icone nom="chevron" taille={20} />
           </a>))}</div>}

@@ -77,7 +77,7 @@ export function AjouterDisciple() {
       <label for="aj-prenom">Son prénom</label>
       <input id="aj-prenom" class="ent__champ" value={prenom} disabled={bloque} onInput={(e) => setPrenom(e.currentTarget.value)} placeholder="Écris son prénom" autocomplete="off" />
       <label for="aj-rdv">Première rencontre <small>(si tu la connais)</small></label>
-      <div class="brg__choix"><span class={rdv ? '' : 'vide'}>{rdv ? quandCourt(rdv) : 'Choisir le jour et l\'heure'}</span><Icone nom="chevron" taille={20} trait={2.4} />
+      <div class="brg__choix"><span class={rdv ? '' : 'brg__rien'}>{rdv ? quandCourt(rdv) : 'Choisir le jour et l\'heure'}</span><Icone nom="chevron" taille={20} trait={2.4} />
         <input id="aj-rdv" ref={date} type="datetime-local" value={rdv} onInput={(e) => setRdv(e.currentTarget.value)} onClick={() => { try { date.current.showPicker(); } catch { /* le téléphone l'ouvre lui-même */ } }} /></div>
       <label for="aj-pas">On commence par</label>
       <div class="brg__choix"><span>{p.volume !== 1 ? `Volume ${p.volume}, thème ${p.numero}` : `Thème ${p.numero}`}<small>{p.titre}</small></span><Icone nom="chevron" taille={20} trait={2.4} />

@@ -81,7 +81,7 @@ function Salut() {
       </div>
       <div class="mq-salut__texte">
         <p class="mq-salut__date">{majuscule(new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }))}</p>
-        <h1 class={(bonjour + prenom).length > 11 ? 'mq-salut__long' : ''}>{bonjour}{prenom ? ' ' + prenom : ''}&nbsp;!</h1>
+        <h1 class={(bonjour + prenom).length > 11 ? 'mq-salut__long' : ''}>{bonjour === 'Bon après-midi' ? <>Bon <span class="insecable">après-midi</span></> : bonjour}{prenom ? ' ' + prenom : ''}&nbsp;!</h1>
         <p>Dieu a une parole pour toi.</p>
       </div>
     </section>

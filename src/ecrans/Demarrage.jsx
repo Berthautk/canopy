@@ -44,7 +44,7 @@ export function Demarrage({ surCommencer, miseAJour }) {
   const [etape, setEtape] = useState(miseAJour ? 'politique' : 'vision'), [politique, setPolitique] = useState(false);
   return (
     <div class="demarrage">
-      <img class="demarrage__fond" src="/assets/lieux-bibliques/sentier-coucher-de-soleil.webp" alt="" />
+      <img class="demarrage__fond" src="/assets/accueil/accueil-priere-prune.webp" alt="" width="852" height="556" />
       <div class="demarrage__voile" />
       <div class="demarrage__logo">
         <h1 class="demarrage__nom"><LogoComplet class="demarrage__embleme" width="230" height="230" /></h1>

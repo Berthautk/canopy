@@ -756,8 +756,8 @@ function CarnetEcrans({ id, f, c, maj, repondre, numeros, questions, faites, lie
         pied={(lu) => <div class={ouvert > 0 ? 'acn-f__deux' : ''}>
           {ouvert > 0 && <button class="acn-bouton acn-bouton--contour" onClick={() => { voir(ouvert); setOuvert(ouvert - 1); }}>Précédent</button>}
           {ouvert < ecrans.length - 1
-            ? <button class="acn-bouton" disabled={!lu} onClick={() => { voir(ouvert); setOuvert(ouvert + 1); }}>Suivant <Icone nom="chevron" taille={18} /></button>
-            : <button class="acn-bouton" disabled={!lu} onClick={() => { voir(ouvert); setOuvert(null); }}>Terminer</button>}
+            ? <button class="acn-bouton" onClick={() => { voir(ouvert); setOuvert(ouvert + 1); }}>Suivant <Icone nom="chevron" taille={18} /></button>
+            : <button class="acn-bouton" onClick={() => { voir(ouvert); setOuvert(null); }}>Terminer</button>}
         </div>}>
         {E.intro ? f.introduction.map((t) => <p class="frm-p"><TexteRefs texte={t} /></p>) : <>
           {E.p.intro && <p class="acn-intro"><TexteRefs texte={E.p.intro} /></p>}

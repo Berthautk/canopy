@@ -96,7 +96,6 @@ export function Fenetre({ pastille, titre, fermer, pied, grand, sansIndice, chil
         <div class="acn-f__corps" ref={corps} onScroll={verifier}>{children}</div>
         {pied && <div class="acn-f__pied">
           {pied(lu)}
-          {!lu && !sansIndice && <p class="acn-f__indice" aria-live="polite">Fais défiler jusqu'en bas pour continuer</p>}
         </div>}
       </div>
     </div>
@@ -356,8 +355,8 @@ export function AvantRencontre({ id }) {
       </>}
       {c && <Fenetre key={vue} pastille={`Consigne ${vue + 1} sur ${consignes.length}`} titre={c.titre} fermer={() => setVue(-1)}
         pied={(lu) => vue < consignes.length - 1
-          ? <button class="acn-bouton" disabled={!lu} onClick={() => setVue(vue + 1)}>Suivant</button>
-          : <button class="acn-bouton" disabled={!lu} onClick={() => { marquerConsignes(cle); setVue(-1); }}>J'ai compris : voir la rencontre</button>}>
+          ? <button class="acn-bouton" onClick={() => setVue(vue + 1)}>Suivant</button>
+          : <button class="acn-bouton" onClick={() => { marquerConsignes(cle); setVue(-1); }}>J'ai compris : voir la rencontre</button>}>
         {c.corps}
       </Fenetre>}
     </div>
@@ -396,7 +395,7 @@ export function Rencontre({ id, f, d, partie }) {
           {finSeance && <p class="acn-f__indice acn-f__seance">Fin de la {finSeance.titre.toLowerCase()} : touche « Rencontre terminée ».</p>}
           <div class={dernier ? '' : 'acn-f__deux'}>
             <button class={'acn-bouton' + (dernier || finSeance ? '' : ' acn-bouton--contour')} onClick={() => setFin(true)}>Rencontre terminée</button>
-            {!dernier && <button class={'acn-bouton' + (finSeance ? ' acn-bouton--contour' : '')} disabled={!lu} onClick={() => vers(k + 1)}>Suivant <Icone nom="chevron" taille={18} /></button>}
+            {!dernier && <button class={'acn-bouton' + (finSeance ? ' acn-bouton--contour' : '')} onClick={() => vers(k + 1)}>Suivant <Icone nom="chevron" taille={18} /></button>}
           </div>
         </>}>
         <Barres n={k + 1} total={N} texte={`Thème ${f.numero} · ${f.titre}`} />
