@@ -4,7 +4,8 @@ import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { aller, remplacer } from '../../outils/routeur.js';
 import { compter } from '../../donnees/mesure.js';
 import { useFiche } from './Accompagner.jsx';
-import { Fenetre, Haut } from './Parcours.jsx';
+import { Haut } from './Parcours.jsx';
+import { LecteurConcentre } from '../../composants/Lecteur.jsx';
 
 // « Ta formation de berger » (19 déc. 2026) : six leçons courtes, dans l'ordre, avant le premier disciple.
 // Chaque leçon s'ouvre en grand ; « Terminer » s'active quand elle est lue jusqu'en bas,
@@ -108,11 +109,11 @@ export function FormationBerger() {
           ? <button class="acn-bouton" onClick={() => remplacer('accompagner/encadreur')}>Voir mes disciples</button>
           : <button class="acn-bouton" onClick={() => setOuverte(prochaine)}>{prochaine === 0 ? 'Commencer la leçon 1' : `Continuer : leçon ${prochaine + 1}`}</button>}
       </div>
-      {L && <Fenetre key={ouverte} grand pastille={`Leçon ${ouverte + 1} sur ${LECONS.length}`} titre={L.titre} fermer={() => setOuverte(null)}
-        pied={(lu) => <button class="acn-bouton" disabled={!lu} onClick={() => terminer(ouverte)}>{L.id === 'premier' ? 'Ajouter une personne' : 'Terminer'}</button>}>
-        <div class="frm-ic"><span class="acn-ic"><img src={`/assets/accompagner/ic-${L.ic}-v1.svg`} alt="" width="30" height="30" /></span><small>{L.sous}</small></div>
-        {L.corps(L.fiche ? donnees[L.fiche] : null)}
-      </Fenetre>}
+      {L && <LecteurConcentre key={ouverte} id={'berger-' + L.id} titre={L.titre} blocs={[]} depart={{}} fermer={() => setOuverte(null)} motFin="Leçon terminée !"
+        finir={() => terminer(ouverte)} libelleFin={L.id === 'premier' ? 'Ajouter une personne' : 'Terminer'}>
+        <section data-etape={`Leçon ${ouverte + 1} sur ${LECONS.length}`} class="section-ens pas-lecon acn frm"><h2 class="phase__titre">{L.titre}</h2>
+          {L.corps(L.fiche ? donnees[L.fiche] : null)}</section>
+      </LecteurConcentre>}
     </div>
   );
 }

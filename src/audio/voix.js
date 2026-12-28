@@ -145,7 +145,7 @@ async function preparerBloc(i) {
 // même après avoir quitté la page ou fermé l'application.
 const CLE_POS = 'yeshaya:voix-positions';
 const lirePos = () => { try { return JSON.parse(localStorage.getItem(CLE_POS) || '{}'); } catch { return {}; } };
-export function positionVoix(id) { const p = lirePos()[id]; return p && p.index > 0 ? p : null; }
+export function positionVoix(id) { const p = lirePos()[id]; return p && (p.index > 0 || p.phrase > 1) ? p : null; }
 function garderPos(id, index, phrase) {
   if (!id) return; const t = lirePos();
   if (index == null) delete t[id]; else t[id] = { index, phrase: phrase || 0, total: blocs.length, quand: Date.now() };

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { PrierPlein } from './PrierPlein.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
-import { PileCartes } from '../../composants/PileCartes.jsx';
+import { LecteurConcentre } from '../../composants/Lecteur.jsx';
 import { Icone } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { Accordeon } from '../../composants/Accordeon.jsx';
@@ -33,8 +33,9 @@ export function Nuit() {
   if (vue === 'nuit' && enCours) return <NuitEnCours etat={enCours} sauve={sauve} fin={() => { sauve(null); setVue('plan'); }} />;
   return <>
     <Plan revoir={() => setIntro(true)} commencer={(e) => { sauve(e); setVue('nuit'); }} />
-    {intro && <PileCartes etiquette="Comprendre la nuit de prière" fermer={finIntro} terminer={finIntro} libelleFin="Préparer ma nuit"
-      cartes={N.intro.map((e, i) => ({ cle: 'intro-' + i, icone: 'lune', titre: e.titre, texte: e.texte }))} />}
+    {intro && <LecteurConcentre id="nuit-intro" titre="Nuit de prière" depart={{ depuisDebut: true }} blocs={N.intro.flatMap((e) => [{ texte: e.titre + '.' }, { texte: [].concat(e.texte).join('\n') }])} fermer={finIntro} finir={finIntro} motFin="Tu es prêt." libelleFin="Préparer ma nuit">
+      {N.intro.map((e, i) => <section data-etape={`${i + 1} sur ${N.intro.length}`} class="section-ens pas-lecon"><h2 class="phase__titre" data-voix={i * 2}>{e.titre}</h2><div data-voix={i * 2 + 1}>{[].concat(e.texte).map((t) => <p class="section-ens__texte"><TexteRefs texte={t} /></p>)}</div></section>)}
+    </LecteurConcentre>}
   </>;
 }
 

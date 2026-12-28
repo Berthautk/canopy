@@ -3,7 +3,7 @@ import { CarteVerset } from '../../composants/Verset.jsx';
 import { EVANGELISATION, DIALOGUES, OUTILS, APPROCHES, CONVERSATIONS } from '../../donnees/contenu.js';
 import { partager } from '../../outils/partage.js';
 import { MESSAGES_AUDIO, partagerMessage } from './MessageAudio.jsx';
-import { BarreEcoute } from '../../composants/Ecouter.jsx';
+import { LeconEnEtapes } from '../../composants/Lecteur.jsx';
 
 // Rubriques d'Évangéliser : des listes complètes, ouvertes depuis l'accueil, la recherche ou un ancien lien.
 const liensArticle = (x) => '#/evangeliser/article/' + x.id;
@@ -131,22 +131,10 @@ export function Rubrique({ id }) {
 export function Article({ id }) {
   const a = EVANGELISATION.find((x) => x.id === id);
   if (!a) return <div class="page"><p class="ligne__desc">Contenu introuvable.</p></div>;
-  return (
-    <div class="page">
-      <div class="theme-hero">
-        <img src={a.image} alt="" />
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{RUBRIQUES.find((s) => s.id === a.type)?.titre}</span><h2>{a.titre}</h2></div>
-      </div>
-      {a.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      <BarreEcoute id={a.id} titre="Écouter" blocs={[{ texte: a.titre + (a.question ? '\nLa question : ' + a.question : '') }, ...a.texte.map((t) => ({ texte: t })), ...a.versets.map((r) => ({ reference: r }))]} />
-      {a.question && <section class="carte bloc question"><Icone nom="info" taille={20} /><p><b>La question :</b> {a.question}</p></section>}
-      <section class="carte bloc article">
-        {a.texte.map((t) => <p>{t}</p>)}
-      </section>
-      <h2 class="titre-section">Versets</h2>
-      <div class="liste">{a.versets.map((r) => <CarteVerset reference={r} />)}</div>
-      <button class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => partager({ titre: a.titre, texte: `${a.titre}\n\n${a.texte.join('\n')}`, chemin: 'evangeliser/article/' + a.id })}>
-        <Icone nom="partager" taille={18} /> Partager</button>
-    </div>
-  );
+  const V = (r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><CarteVerset reference={r} /></div> });
+  return <LeconEnEtapes key={a.id} id={a.id} image={a.image} haut={RUBRIQUES.find((s) => s.id === a.type)?.titre} titre={a.titre} resume={a.question && 'La question : ' + a.question}
+    etapes={[
+      { nom: a.question ? 'La réponse' : 'Comprendre', titre: a.titre, blocs: a.texte.map((t) => ({ lire: { texte: t }, rendu: (x) => <p class="section-ens__texte" {...x}>{t}</p> })) },
+      a.versets.length > 0 && { nom: 'Ce que dit la Bible', blocs: a.versets.map(V), libre: <button type="button" class="bouton bouton--contour" style="width:100%;margin-top:12px" onClick={() => partager({ titre: a.titre, texte: `${a.titre}\n\n${a.texte.join('\n')}`, chemin: 'evangeliser/article/' + a.id })}><Icone nom="partager" taille={18} /> Partager</button> },
+    ]} />;
 }

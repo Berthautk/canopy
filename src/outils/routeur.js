@@ -78,21 +78,46 @@ export const aller = (chemin) => {
   if (a.length >= 3 && a.length === b.length && a[0] === b[0] && a[1] === b[1]) { history.replaceState(null, '', '#/' + chemin); route.valeur = lire(); pile[pile.length - 1] = route.valeur.hash; garderPile(); scrollTo(0, 0); return; }
   location.hash = '#/' + chemin;
 };
-export const remplacer = (chemin) => { history.replaceState(null, '', '#/' + chemin); route.valeur = lire(); pile[pile.length - 1] = route.valeur.hash; garderPile(); scrollTo(0, 0); };
+// Un ordre donné dans l'adresse (« ?ecouter=1 ») ne sert qu'une fois : sinon, revenir sur la page relancerait tout depuis le début.
+export const oublierOrdre = (nom) => {
+  const [c, q = ''] = location.hash.split('?'), p = new URLSearchParams(q); if (!p.has(nom)) return;
+  p.delete(nom); const h = c + (p.toString() ? '?' + p : '');
+  history.replaceState(history.state, '', h); route.valeur = lire(); pile[pile.length - 1] = route.valeur.hash; garderPile();
+};
+export const remplacer = (chemin) => { history.replaceState(history.state, '', '#/' + chemin); route.valeur = lire(); pile[pile.length - 1] = route.valeur.hash; garderPile(); scrollTo(0, 0); };
+// Un écran plein (leçon, prière) posé sur une page : la touche retour du téléphone le ferme et laisse la page, au lieu de tout quitter.
+const pleins = []; let marche = false;
+const enArriere = () => (history.state?.plein ? history.go(-2) : history.back());
+export function ouvrirPlein(fermer) {
+  const x = { fermer }; pleins.push(x);
+  if (!history.state?.plein) history.pushState({ plein: 1 }, '', location.href);
+  marche = true;
+  return () => {
+    pleins.splice(pleins.indexOf(x), 1);
+    setTimeout(() => { if (!pleins.length && marche && history.state?.plein) { marche = false; history.back(); } }, 60);
+  };
+}
+addEventListener('popstate', () => {
+  if (!marche || history.state?.plein) return;
+  marche = false;
+  const p = pleins[pleins.length - 1]; if (!p || route.valeur.hash !== (location.hash || '#/accueil')) return;
+  p.fermer();
+  setTimeout(() => { if (pleins.length) { history.pushState({ plein: 1 }, '', location.href); marche = true; } }, 80);
+});
 // Fin d'une étape : revenir à la page d'avant si c'est la bonne, sinon la remplacer (jamais deux fois la même page dans l'historique).
 export const revenirOuRemplacer = (chemin) => {
   const h = '#/' + chemin;
-  if (pile.length > 1 && pile[pile.length - 2] === h) { restaurerAuProchain = true; history.back(); } else remplacer(chemin);
+  if (pile.length > 1 && pile[pile.length - 2] === h) { restaurerAuProchain = true; enArriere(); } else remplacer(chemin);
 };
 // Revenir à une page précise : par l'historique si elle est juste avant (on retrouve sa place), sinon en y allant.
 export const retourVers = (chemin) => {
   const h = '#/' + chemin;
-  if (pile.length > 1 && pile[pile.length - 2] === h) { restaurerAuProchain = true; history.back(); } else location.hash = h;
+  if (pile.length > 1 && pile[pile.length - 2] === h) { restaurerAuProchain = true; enArriere(); } else location.hash = h;
 };
 export const retour = (defaut = 'accueil') => {
   if (estBible(route.valeur.segments) && revenir()) return;
   restaurerAuProchain = true;
-  if (history.length > 1) history.back(); else { restaurerAuProchain = false; aller(defaut); }
+  if (history.length > 1) enArriere(); else { restaurerAuProchain = false; aller(defaut); }
 };
 
 // Onglet principal auquel appartient chaque écran (premier segment de la route).

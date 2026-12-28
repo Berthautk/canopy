@@ -1652,3 +1652,108 @@ section.ac2-tete, .acn .ac2-tete, .me-profil { background: linear-gradient(120de
 .pgm--jour h2 { font-size: 1.35rem; color: var(--titre); }
 .pgm--jour .ac2-geste { box-shadow: none; }
 .mq-tout { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 48px; margin-top: 4px; border: 0; background: none; color: var(--accent-texte); font-weight: 700; font-size: 1rem; }
+
+/* Une chose à la fois : la couverture, puis une étape par écran. */
+.couv { margin: 0 -12px; }
+.couv__photo { display: block; width: 100%; height: 230px; object-fit: cover; object-position: center 25%; }
+.couv__corps { position: relative; display: grid; gap: 10px; margin-top: -26px; padding: 22px 18px 18px; border-radius: 26px 26px 0 0; background: linear-gradient(180deg, #1B2A49, #14213A); color: #fff; }
+.couv__corps > * { margin: 0; }
+.couv__haut { font-weight: 700; font-size: .85rem; color: #EBC77A; }
+.couv h1 { font-family: var(--police-serif); font-weight: 800; font-size: 1.75rem; line-height: 1.12; color: #fff; }
+.couv__sous { font-size: .95rem; opacity: .85; }
+.couv__texte { line-height: 1.5; }
+.couv__ou { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: .92rem; color: #EBC77A; }
+.couv__go { width: 100%; margin-top: 6px; }
+.couv__second { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 50px; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, .45); background: transparent; color: #fff; font: inherit; font-weight: 700; }
+.couv__petit { display: block; min-height: 44px; padding: 10px; border: 0; background: none; color: inherit; font: inherit; font-weight: 600; font-size: .92rem; text-align: center; text-decoration: underline; text-underline-offset: 4px; }
+.couv__choix { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.couv__choix button { min-height: 58px; border-radius: 14px; border: 1.5px solid rgba(255, 255, 255, .3); background: transparent; color: #fff; font: inherit; display: grid; align-content: center; justify-items: center; }
+.couv__choix button[aria-checked='true'] { background: var(--or); border-color: var(--or); color: #14213A; }
+.couv-plus { margin: 14px 0; padding: 0 14px; border-radius: 18px; background: var(--surface); box-shadow: 0 2px 10px rgba(23, 43, 73, .08); }
+.couv-plus > summary { min-height: 52px; display: flex; align-items: center; font-weight: 700; color: var(--titre); cursor: pointer; }
+.couv-plus[open] { padding-bottom: 14px; }
+.couv-plus > .en-onglets, .couv-plus > .en-auteur { margin-left: 0; margin-right: 0; }
+.couv-suite { margin-top: 14px; }
+.pas-traits { display: flex; gap: 4px; padding: calc(10px + env(safe-area-inset-top)) 14px 0; background: var(--fond); }
+.pas-traits i { flex: 1; height: 5px; border-radius: 3px; background: rgba(120, 125, 140, .3); }
+.pas-traits i.on { background: var(--or); }
+.pas-tete { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--fond); }
+.pas-tete__ou { flex: 1; min-width: 0; text-align: center; display: grid; }
+.pas-tete__ou b { font-size: .95rem; color: var(--titre); }
+.pas-tete__ou small { font-size: .8rem; color: var(--texte-doux); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pas-rond { flex: none; width: 46px; height: 46px; border-radius: 14px; border: 0; background: var(--surface); color: var(--titre); display: grid; place-items: center; box-shadow: 0 2px 8px rgba(23, 43, 73, .1); }
+.pas .pas-ecran[hidden] { display: none; }
+.pas .pas-ecran > .section-ens:first-child { margin-top: 4px; }
+.pas .lecteur__fin { margin-top: 24px; display: grid; gap: 10px; justify-items: center; }
+.pas .lecteur__fin h2 { margin: 6px 0 0; font-family: var(--police-serif); color: var(--titre); }
+.pas .lecteur__fin p { margin: 0; }
+.pas .lecteur__fin .couv__second { border-color: var(--bord); color: var(--titre); }
+.pas-bas { flex: none; display: flex; gap: 10px; padding: 10px 14px calc(12px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--bord); }
+.pas-bas button { min-height: 54px; border-radius: 16px; border: 0; font: inherit; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.pas-bas__second { flex: 1; background: #F3E9D2; color: #14213A; }
+.pas-bas__second--on { box-shadow: inset 0 0 0 2px var(--or); }
+.pas-bas__second:disabled { opacity: .4; }
+.pas-bas__vitesse { flex: none; min-width: 48px; background: transparent; color: var(--titre); box-shadow: inset 0 0 0 1.5px var(--bord); }
+.pas-bas .pas-bas__suite { flex: 1.6; background: var(--or); color: #14213A; font-size: 1.05rem; }
+.bloc-photo > img { flex: none; width: 60px; height: 60px; border-radius: 14px; object-fit: cover; }
+.bloc-photo__go { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: #14213A; color: #fff; }
+.bloc-photo__go svg { color: #fff; }
+.bloc-photo--ici { box-shadow: inset 0 0 0 2px var(--or); }
+.couv-plus > summary { justify-content: space-between; list-style: none; }
+.couv-plus > summary::-webkit-details-marker { display: none; }
+.couv-plus > summary::after { content: ''; flex: none; width: 9px; height: 9px; margin: 0 6px 4px 12px; border: solid var(--or); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.couv-plus[open] > summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+.page > .bloc-photo + .bloc-photo { margin-top: 10px; }
+.ps-lien--doux { justify-self: center; min-height: 44px; border: 0; background: none; color: var(--accent-texte); font: inherit; font-weight: 700; font-size: .92rem; display: inline-flex; align-items: center; gap: 6px; }
+.ps .ps-cadre--ouvert { padding-bottom: 18px; }
+
+/* Toutes les prières et toutes les leçons : le même cadre. */
+.pas-traits--barre b { flex: 1; height: 5px; border-radius: 3px; background: rgba(120, 125, 140, .3); overflow: hidden; }
+.pas-traits--barre b i { display: block; height: 100%; }
+.pas-traits--barre i { background: var(--or); }
+.prier-plein.pas { padding: 0; background: var(--fond); color: var(--texte); }
+.prier-plein.pas > * { width: 100%; max-width: 640px; margin-inline: auto; box-sizing: border-box; }
+.prier-plein.pas > .pas-bas, .cp-seance.pas > .pas-bas { max-width: none; }
+.pas-defile { flex: 1; min-height: 0; overflow-y: auto; background: #14213A; }
+.pas-defile .couv { margin: 0; min-height: 100%; }
+.pas-defile .couv__photo { height: 200px; }
+.ps-ou { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 14px 6px; }
+.ps-ou .ps-pastille { flex: 0 1 auto; min-width: 0; font-size: .82rem; padding: 5px 12px; }
+.ps-chrono { flex: none; display: inline-flex; align-items: center; gap: 5px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 999px; background: var(--surface); color: var(--titre); font: inherit; font-weight: 700; font-size: .88rem; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(23, 43, 73, .1); }
+.ps-chrono .ps-temps, .ps-chrono .ps-temps--fin { min-width: 0; color: inherit; font-size: inherit; }
+.prier-plein.pas .ps-onglets { margin: 0 auto 6px; width: calc(100% - 24px); }
+.ps-liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; }
+.prier-plein.pas .ps-corps { padding: 6px 14px 18px; }
+.prier-plein.pas .ps-cadre, .cp-seance.pas .ps-cadre { padding: 22px 18px 20px 20px; border: 0; background: var(--surface); }
+.pas .ps-cadre__guillemet { position: static; height: 30px; display: block; }
+.pas .ps-cadre h2 { font-family: var(--police-serif); font-size: 1.45rem; line-height: 1.2; margin-bottom: 8px; }
+.pas .ps-cadre p { font-style: normal; font-size: 1.14rem; line-height: 1.6; }
+.prier-plein.pas .ps-defile { padding-top: 12px; }
+.pas-lecon { padding-top: 18px !important; }
+.pas-lecon > .phase__titre { font-family: var(--police-serif); font-size: 1.5rem; line-height: 1.2; }
+.pas-lecon .meditation__q { font-size: 1.25rem; font-weight: 700; line-height: 1.4; color: var(--titre); margin: 0 0 14px; }
+.pas-lecon textarea { width: 100%; box-sizing: border-box; }
+.pas-image { display: block; width: 100%; max-height: 200px; object-fit: cover; border-radius: 14px; margin: 0 0 12px; }
+.couv__champ { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; }
+.couv .pj-choix { margin: 0; }
+.cp-seance.pas { background: var(--fond); color: var(--texte); padding: 0; }
+.cp-seance.pas a { color: var(--accent-texte); }
+.cp-seance.pas h2 { color: var(--titre); font-family: var(--police-serif); }
+.cp-seance.pas .cp-num, .cp-seance.pas .cp-tour, .cp-seance.pas .cp-phrase, .cp-seance.pas .cp-avec { color: var(--texte); }
+.cp-seance.pas .cp-num { color: var(--accent-texte); }
+.cp-seance.pas .cp-corps { padding: 8px 14px 18px; }
+.cp-seance.pas .cp-temps { color: var(--texte); background: transparent; }
+.cp-seance.pas .cp-horloge span { background: var(--surface); color: var(--titre); }
+.cp-seance.pas .cp-choix { background: var(--surface); color: var(--titre); border-color: var(--bord); }
+.cp-seance.pas .cp-choix small { color: var(--texte-doux); }
+.cp-seance.pas .cp-choix--or { background: var(--or); color: #14213A; } .cp-seance.pas .cp-choix--or small { color: #14213A; }
+.diaporama.pas .pas-traits { padding-left: 0; padding-right: 0; } .diaporama.pas .pas-tete { background: none; padding-left: 0; padding-right: 0; }
+.diaporama.pas .pas-bas { border: 0; background: none; padding-left: 0; padding-right: 0; }
+.pas-bas .pas-bas__suite:disabled { opacity: .55; }
+.couv__photo { height: clamp(110px, 27vh, 250px); }
+.pas-defile .couv__photo { height: clamp(90px, 22vh, 220px); }
+@media (max-height: 620px) { .couv h1 { font-size: 1.45rem; } .couv__corps { gap: 8px; padding: 16px 16px 14px; } .couv__texte { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; } }
+.ps-ou .ps-pastille { display: block; border: 0; box-shadow: none; background: transparent; color: var(--accent-texte); padding: 0; font-weight: 700; font-size: .88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ps-chrono, .ps-chrono * { text-shadow: none; }
+.cp-seance.pas .cp-temps button:not(.cp-horloge) { color: var(--titre); border-color: var(--bord); background: var(--surface); }
+.prier-plein.pas .ps-fin-carte { margin-top: 0; }

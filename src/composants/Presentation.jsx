@@ -1,5 +1,7 @@
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from './Icone.jsx';
+import { TetePas } from './Lecteur.jsx';
+import { useRetourFerme } from './PileCartes.jsx';
 import { voix, lireAVoixHaute, pauseVoix, reprendreVoix, arreterVoix } from '../audio/voix.js';
 import { useSignal } from '../outils/signal.js';
 import { usePassage, TextePassage } from './Verset.jsx';
@@ -10,6 +12,7 @@ import { lireReference, ecrireReference } from '../bible/references.js';
 // diapos = [{ image, titre, blocs: [{ texte } | { reference }] }]
 export function Presentation({ id, titre, diapos, fermer, finale, surEtape }) {
   const [k, setK] = useState(0);
+  useRetourFerme(fermer);
   const vid = id + '-presentation';
   const v = useSignal(voix);
   const d = diapos[k];
@@ -29,10 +32,8 @@ export function Presentation({ id, titre, diapos, fermer, finale, surEtape }) {
     : b.texte || d.titre;
 
   return (
-    <div class="priere-guidee diaporama" role="dialog" aria-modal="true" aria-label={'Présentation : ' + titre}>
-      <div class="priere-guidee__tete"><span>{d.titre}</span>
-        <button class="rond" onClick={fermer} aria-label="Quitter"><Icone nom="fermer" taille={20} /></button></div>
-      <div class="priere-guidee__progres" aria-hidden="true"><span style={{ width: `${((k + (fini ? 1 : 0.5)) / diapos.length) * 100}%` }} /></div>
+    <div class="priere-guidee diaporama pas" role="dialog" aria-modal="true" aria-label={'Présentation : ' + titre}>
+      <TetePas total={diapos.length} n={k} nom={`Image ${k + 1} sur ${diapos.length}`} sous={titre} retour={() => (k ? setK(k - 1) : fermer())} fermer={fermer} etiquette="Quitter" />
       <img class="diaporama__image" src={d.image} alt="" key={d.image + k} />
       <div class="priere-guidee__corps diaporama__texte">
         {b.reference && <EnteteVerset reference={b.reference} />}
@@ -40,17 +41,12 @@ export function Presentation({ id, titre, diapos, fermer, finale, surEtape }) {
           : b.reference ? <VersetDiapo reference={b.reference} /> : <p class="priere-guidee__texte">{texte}</p>}
       </div>
       {fini && derniere && finale}
-      <div class="priere-guidee__commandes">
-        <button class="rond rond--grand" onClick={() => setK(Math.max(0, k - 1))} disabled={k === 0} aria-label="Image précédente"><Icone nom="precedent" taille={26} /></button>
+      <div class="pas-bas">
         {v.disponible && (fini
-          ? <button class="rond rond--grand" onClick={() => lireAVoixHaute(vid, d.blocs)} aria-label="Réécouter"><Icone nom="rejouer" taille={24} /></button>
-          : <button class="rond rond--grand" onClick={v.lecture ? pauseVoix : reprendreVoix} aria-label={v.lecture ? 'Pause' : 'Reprendre'}><Icone nom={v.lecture ? 'pause' : 'lecture'} taille={24} /></button>)}
-        {derniere
-          ? <button class="bouton bouton--plein priere-guidee__ok" disabled={!fini} onClick={fermer}><Icone nom="verifie" taille={24} /> Terminer</button>
-          : <button class="bouton bouton--plein priere-guidee__ok" disabled={!fini} onClick={() => setK(k + 1)}>
-              {fini ? <>Suivant <Icone nom="chevron" taille={24} /></> : <span class="ligne__desc" style="color:inherit">Écoute…</span>}</button>}
+          ? <button class="pas-bas__second" onClick={() => lireAVoixHaute(vid, d.blocs)}><Icone nom="rejouer" taille={20} /> Réécouter</button>
+          : <button class="pas-bas__second" onClick={v.lecture ? pauseVoix : reprendreVoix}><Icone nom={v.lecture ? 'pause' : 'lecture'} taille={20} /> {v.lecture ? 'Pause' : 'Reprendre'}</button>)}
+        <button class="pas-bas__suite" disabled={!fini} onClick={() => (derniere ? fermer() : setK(k + 1))}>{!fini ? 'Écoute…' : derniere ? 'Terminer' : 'Suivant'} <Icone nom={derniere ? 'verifie' : 'chevron'} taille={20} /></button>
       </div>
-      <p class="diaporama__etape">{k + 1} / {diapos.length}</p>
     </div>
   );
 }

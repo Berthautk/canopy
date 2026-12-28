@@ -9,9 +9,9 @@ import { PAR_CODE, LIVRES, cleVerset, ecrireReference, lireReference } from '../
 import { annotations, COULEURS, surligner, basculerFavori, ecrireNote, memoriserPosition } from '../../donnees/annotations.js';
 import { useSignal } from '../../outils/signal.js';
 import { partager, copier, partagerImageVerset } from '../../outils/partage.js';
-import { aller, remplacer, retourVers } from '../../outils/routeur.js';
+import { oublierOrdre, aller, remplacer, retourVers } from '../../outils/routeur.js';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
-import { lireAVoixHaute, voix, pauseVoix, arreterVoix, decrireVoix, positionVoix, reprendreDepuisMemoire } from '../../audio/voix.js';
+import { lireAVoixHaute, voix, pauseVoix, reprendreVoix, arreterVoix, decrireVoix, positionVoix, reprendreDepuisMemoire } from '../../audio/voix.js';
 import { plan, basculerLu, etapesPortee, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
 import { arretFinChapitre } from '../../audio/sommeil.js';
@@ -86,14 +86,23 @@ function voisin(code, c, sens) {
   return c > 1 ? [code, c - 1] : LIVRES[i - 1] ? [LIVRES[i - 1].code, LIVRES[i - 1].chapitres.length] : null;
 }
 
-// Écran 16 : lecture libre. Toucher (ou appui long) sur un verset ouvre les actions.
-export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
+// La barre du chapitre suit le doigt toute seule : le texte n'est pas redessiné à chaque mouvement (écran fluide sur un petit téléphone).
+function BarreChapitre({ lacher }) {
   const [ratio, setRatio] = useState(0);
   useEffect(() => {
-    const f = () => { const d = document.documentElement, m = Math.max(1, d.scrollHeight - innerHeight); setRatio(Math.min(1, Math.max(0, d.scrollTop / m))); };
-    f(); addEventListener('scroll', f, { passive: true }); return () => removeEventListener('scroll', f);
-  }, [code, c]);
-  const glisserBarre = (e) => { const d = document.documentElement, r = Number(e.currentTarget.value) / 1000; setRatio(r); scrollTo(0, r * Math.max(1, d.scrollHeight - innerHeight)); };
+    let image = 0;
+    const f = () => { if (image) return; image = requestAnimationFrame(() => { image = 0; const d = document.documentElement; setRatio(Math.min(1, Math.max(0, d.scrollTop / Math.max(1, d.scrollHeight - innerHeight)))); }); };
+    f(); addEventListener('scroll', f, { passive: true }); return () => { cancelAnimationFrame(image); removeEventListener('scroll', f); };
+  }, []);
+  const glisser = (e) => { const r = Number(e.currentTarget.value) / 1000; setRatio(r); scrollTo(0, r * Math.max(1, document.documentElement.scrollHeight - innerHeight)); };
+  return <input type="range" min="0" max="1000" value={Math.round(ratio * 1000)} style={{ '--pct': ratio * 100 + '%' }}
+    aria-label={'Avancer ou reculer dans le chapitre : ' + Math.round(ratio * 100) + ' %'} onInput={glisser} onChange={lacher} />;
+}
+
+// Écran 16 : lecture libre. Toucher (ou appui long) sur un verset ouvre les actions.
+let enchaine = false;   // chapitre suivant pendant l'écoute : il commence à son premier verset
+
+export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   // Quand la voix lit ce chapitre, on la relance au verset qui est maintenant en haut de l'écran.
   const lacherBarre = () => {
     if (voix.valeur.id !== `bible-${code}-${c}`) return;
@@ -152,7 +161,13 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   useEffect(() => () => { if (voix.valeur.id === `bible-${code}-${c}` && !voix.valeur.fond) arreterVoix(); }, [code, c]);
 
   // Ouvert depuis le plan de lecture avec « Écouter » : la lecture démarre seule.
-  useEffect(() => { if (chap && ecouter) setTimeout(() => { lireAVoixHaute(`bible-${code}-${c}`, [{ texte: ecrireReference({ code, c }) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))]); decrireVoix(location.hash, ecrireReference({ code, c })); }, 300); }, [chap]);
+  useEffect(() => { if (chap && ecouter) setTimeout(() => {
+    const id = `bible-${code}-${c}`, suite = enchaine; enchaine = false;
+    oublierOrdre('ecouter');
+    if (voix.valeur.id === id && !voix.valeur.termine) { if (!voix.valeur.lecture) reprendreVoix(); return; }   // déjà en cours : on ne recommence pas
+    if (suite) lireAVoixHaute(id, blocsLectureRef.current); else reprendreDepuisMemoire(id, blocsLectureRef.current);
+    decrireVoix(location.hash, ecrireReference({ code, c }));
+  }, 300); }, [chap]);
   useEffect(() => {        // aller au verset demandé
     if (chap && vise) {
       const el = document.getElementById('v' + vise);
@@ -205,7 +220,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
     if (arretFinChapitre()) { notifier('Minuterie : la lecture s\'arrête ici. Bonne nuit !'); return; }
     if (reglages.valeur.boucleBible) { setTimeout(() => lireAVoixHaute(`bible-${code}-${c}`, blocsLecture), 1200); return; }
     if (depuisPlan && iEtape >= 0) { if (etapeSuivante) { notifier('Lecture suivante : ' + etapeSuivante.libelle); setTimeout(() => continuerPlan(true), 1500); } else finDuPlan(); return; }
-    if (reglages.valeur.enchainerBible !== false && suiv) { notifier('Chapitre suivant : ' + PAR_CODE[suiv[0]].nom + ' ' + suiv[1]); setTimeout(() => aller(`bible/lire/${suiv[0]}/${suiv[1]}?ecouter=1`), 1500); }
+    if (reglages.valeur.enchainerBible !== false && suiv) { notifier('Chapitre suivant : ' + PAR_CODE[suiv[0]].nom + ' ' + suiv[1]); setTimeout(() => { enchaine = true; aller(`bible/lire/${suiv[0]}/${suiv[1]}?ecouter=1`); }, 1500); }
   }, [vx.termine, vx.id]);
   const blocsLecture = chap ? [{ texte: (code === 'PSA' ? ecrireReference({ code, c }) : ecrireReference({ code, c }).replace(/ (\d+)$/, ', chapitre $1')) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))] : [];
   blocsLectureRef.current = blocsLecture;
@@ -234,8 +249,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         <button class="revenir-passage" onClick={revenir}><Icone nom="precedent" taille={16} /> Revenir à {ecrireReference({ code: retourA.code, c: retourA.c, v: retourA.v || undefined })}</button>
       )}
       <div class="lecture__barre">
-        <input type="range" min="0" max="1000" value={Math.round(ratio * 1000)} style={{ '--pct': ratio * 100 + '%' }}
-          aria-label={'Avancer ou reculer dans le chapitre : ' + Math.round(ratio * 100) + ' %'} onInput={glisserBarre} onChange={lacherBarre} />
+        <BarreChapitre lacher={lacherBarre} key={code + c} />
       </div>
       <article class="page lecture__texte" lang={langue}>
         {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> {portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture · jour ' + portee.slice(5) : 'Plan de lecture · jour ' + bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}

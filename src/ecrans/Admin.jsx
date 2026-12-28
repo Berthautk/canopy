@@ -17,7 +17,7 @@ const NOMS_JEUX = Object.entries(JEUX).map(([id, titre]) => ({ id, titre }));
 const JOURS_PAUL = THEMES.map((t) => ({ id: 'paul-' + t.jour, titre: dateLongue(t.jour) + ' · ' + t.titre }));
 const STRICT = new Set(['priere-du-jour', 'theme-priere']);   // on n'affiche que ce qui existe encore
 const AUTRES_PRIE = { mesure: 'Prière sur mesure' };
-const nomPrie = (k) => (k.startsWith('pq-') ? 'Pour un proche : un jour prié' : k.startsWith('veille-') ? '(retiré) Veille de prière' : nomDe([...JOURS_PAUL, ...PRIERES], k, AUTRES_PRIE));
+const nomPrie = (k) => (k.startsWith('pq-') ? 'Pour un proche : un jour prié' : k.startsWith('veille-') ? 'Veille de prière' : nomDe([...JOURS_PAUL, ...PRIERES], k, AUTRES_PRIE));
 const TYPES = [
   ['enseignement', 'Enseignements', [...ENSEIGNEMENTS, ...JOURS_PARCOURS_LISTE]], ['priere-du-jour', 'Prier comme Paul : jours ouverts', JOURS_PAUL],
   ['theme-priere', 'Prière › Évangélisation : fiches de prière ouvertes', PRIERES], ['outil', 'Annoncer l\'Évangile : méthodes ouvertes', OUTILS],
@@ -25,11 +25,11 @@ const TYPES = [
   ['version-bible', 'Versions de la Bible choisies', [{ id: 'lsg', titre: 'Louis Segond' }, { id: 'dby', titre: 'Darby' }, { id: 'mar', titre: 'David Martin' }, { id: 'pgr', titre: 'Perret-Gentil et Rilliet' }, { id: 'kjv', titre: 'King James' }]],
   ['plan', 'Bible en un an', [{ id: 'commence-classique', titre: 'Plans commencés : classique' }, { id: 'commence-parallele', titre: 'Plans commencés : Ancien et Nouveau Testament' }, { id: 'commence-thematique', titre: 'Plans commencés : thématique (Yeshaya)' }, { id: 'chapitre-lu', titre: 'Chapitres lus' }, { id: 'jour-termine', titre: 'Jours de lecture terminés' }]],
   ['bible-livre', 'Bible : livres les plus lus (chapitres ouverts)', []],
-  ['etape-priere', 'Prière sur mesure : jusqu\'où vont les gens', []], ['etape-nuit', 'Nuit de prière : jusqu\'où vont les gens', []], ['etape-veille', '(retiré) Veille de prière : jusqu\'où allaient les gens', []],
+  ['etape-priere', 'Prière sur mesure : jusqu\'où vont les gens', []], ['etape-nuit', 'Nuit de prière : jusqu\'où vont les gens', []], ['etape-veille', 'Veille de prière : jusqu\'où allaient les gens', []],
   ['reprendre', 'Accueil : « Reprendre » appuyé', []], ['parcours', 'Parcours (jours suivis)', []], ['j-ai-prie', '« J\'ai prié » (prières terminées)', []],
   ['jeu', 'Jeux ouverts', NOMS_JEUX], ['questions-reussies', 'Enseignements compris (toutes les questions réussies)', [...ENSEIGNEMENTS, ...JOURS_PARCOURS_LISTE]],
 ];
-const NOMS_ACTIVITE = { nuit: 'Nuit de prière', priere: 'Prière sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', retraite: 'Retraite spirituelle', plan: 'Bible en un an (lecture du jour)', veille: '(retiré) Veille de prière, remplacée par la Prière du jour' };
+const NOMS_ACTIVITE = { nuit: 'Nuit de prière', priere: 'Prière sur mesure', enseignement: 'Enseignements', jeune: 'Jeûne', retraite: 'Retraite spirituelle', plan: 'Bible en un an (lecture du jour)', veille: 'Veille de prière, remplacée par la Prière du jour' };
 const nomReprise = (k) => NOMS_ACTIVITE[k] || k;
 // Nom d'une ligne d'un type de contenu.
 const nomLigne = (t, liste, k) => t === 'parcours' ? nomParcours(k) : t.startsWith('etape-') ? k.replace('a-', '') + ' % atteint' : t === 'bible-livre' ? livreBible(k)

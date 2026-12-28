@@ -3,7 +3,9 @@ import { useState, useEffect, useRef } from 'preact/hooks';
 import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
-import { useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
+import { useRetourFerme, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
+import { TetePas, Couverture } from '../../composants/Lecteur.jsx';
+import { OUVERTURES } from '../../donnees/ouverturesPriere.js';
 import { useSignal } from '../../outils/signal.js';
 import { copier } from '../../outils/partage.js';
 import { voix, lireAVoixHaute, arreterVoix } from '../../audio/voix.js';
@@ -226,7 +228,7 @@ function Soiree({ fiche }) {
 }
 
 function JourCouple({ j, n, date, nuit = null, occuper }) {
-  const l = useSignal(lien), c = profilDe(ID), a = (t, cit) => adapter(t, c, cit), v = useSignal(voix), [prier, setPrier] = useState(false), pr = useSignal(prevu);
+  const l = useSignal(lien), c = profilDe(ID), a = (t, cit) => adapter(t, c, cit), [prier, setPrier] = useState(false), pr = useSignal(prevu);
   useSignal(mesHeures);
   const lit = n % 2 ? c.nom : c.conjoint, benit = n % 2 ? c.conjoint : c.nom, normal = j.type === 'normal', numero = normal ? n : NUIT + n;
   const maFin = normal ? maFinDuJour() : null, moment = prochain(pr), bientot = normal && moment?.nuit && moment.d - Date.now() < 36e5;
@@ -238,36 +240,33 @@ function JourCouple({ j, n, date, nuit = null, occuper }) {
   const ouvrir = (oui) => { occuper?.(oui); setPrier(oui); if (oui) { arreterVoix(); noter(); } };
   const phases = j.phases.map((p, k) => ({ ...p, titre: a(p.titre), points: [...p.points.map((t) => a(t)), ...(normal && k === j.phases.length - 1 ? [BENEDICTION] : [])] }));
   const lire = `${a(j.titre)} ` + (normal ? `Texte du jour, ${j.ref} : ${a(j.citation, true)} ${a(j.partage)} Ce que nous contemplons de Dieu : ${a(j.contemple)} À vous dire : ${a(j.question)}` : [j.intro, j.comment].filter(Boolean).map((t) => a(t)).join(' '));
-  const enLecture = v.id === 'cp-lire' && v.lecture;
+  // Le premier écran : on lit ensemble, avant de prier.
+  const ensemble = normal ? <>
+    <p class="ligne__desc" style="margin-top:0">{lit} lit à voix haute.</p>
+    <blockquote class="cp-verset">« {a(j.citation, true)} »<cite><TexteRefs texte={j.ref} /></cite></blockquote>
+    <p>{a(j.partage)}</p>
+    <p class="cp-contemple"><b>Ce que nous contemplons de Dieu.</b> {a(j.contemple)}</p>
+    <p class="cp-question"><small>À vous dire</small>{a(j.question)}</p>
+    <p class="ligne__desc" style="margin-bottom:0">Répondez l'un après l'autre. Celui qui écoute ne se défend pas.</p>
+  </> : <><p style="margin-top:0"><TexteRefs texte={a(j.intro)} /></p>{j.comment && <p>{a(j.comment)}</p>}
+    {j.type === 'nuit' && <p class="cp-contemple"><b>Vous travaillez demain, ou les enfants sont petits ?</b> Choisissez la version courte, puis couchez-vous en paix. Dieu regarde le cœur, pas l'horloge.</p>}</>;
   return (
-    <div class="page pq-texte cp-jour">
-      <p class="pq-jour__phase">{normal ? quand(date).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, (x) => x.toUpperCase()) : nomSoiree(n)} · {c.nom} et {c.conjoint}</p>
-      <h2 class="pq-jour__titre">{a(j.titre)}</h2>
-      {maFin && <p class="cp-autre__etat cp-bandeau"><i class="cp-point cp-point--fini" /><span><b>{l?.relie ? 'Tu as prié' : 'Vous avez prié'} aujourd'hui, à {direHeure(maFin.fin)}.</b> Une nouvelle prière s'ouvre à minuit.</span></p>}
-      {bientot && <a class="bouton bouton--or" style="width:100%;margin:10px 0" href="#/priere/couple/nuit"><Icone nom={estNuit(moment.nuit.fiche) ? 'lune' : 'musique'} taille={20} /> Entrer dans votre {nomSoiree(moment.nuit.fiche).toLowerCase()}</a>}
-      {attend && normal && <a class="mq-ligne" href="#/priere/couple/nous"><Vignette image="f-prier-proche" /><span><b>{autre} te propose un rendez-vous</b><small>Regarde et réponds</small></span><Icone nom="chevron" taille={20} /></a>}
+    <div class="page cp-jour">
+      <Couverture image={`/assets/${OUVERTURES[ID].image}.webp`} haut={`${normal ? quand(date).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, (x) => x.toUpperCase()) : nomSoiree(n)} · ${c.nom} et ${c.conjoint}`} titre={a(j.titre)} sous="Lire ensemble, puis prier ensemble"
+        principal={{ t: maFin ? 'Prier encore' : 'Commencer', faire: () => ouvrir(true) }}>
+        {maFin && <p class="couv__ou"><Icone nom="verifie" taille={18} /> {l?.relie ? 'Tu as prié' : 'Vous avez prié'} aujourd'hui, à {direHeure(maFin.fin)}. La suite s'ouvre à minuit.</p>}
+        {!maFin && <p class="couv__texte">Vous êtes loin l'un de l'autre ? Appelez-vous, puis commencez.{l?.relie ? ' Vos deux écrans avancent ensemble.' : ''}</p>}
+      </Couverture>
+      {bientot && <a class="bouton bouton--or" style="width:100%;margin:14px 0 0" href="#/priere/couple/nuit"><Icone nom={estNuit(moment.nuit.fiche) ? 'lune' : 'musique'} taille={20} /> Entrer dans votre {nomSoiree(moment.nuit.fiche).toLowerCase()}</a>}
+      {attend && normal && <a class="mq-ligne couv-suite" href="#/priere/couple/nous"><Vignette image="f-prier-proche" /><span><b>{autre} te propose un rendez-vous</b><small>Regarde et réponds</small></span><Icone nom="chevron" taille={20} /></a>}
       <AutreAujourdhui c={c} bouton={normal} />
-      <h3 class="cp-etape"><i>1</i> {normal ? 'Lisez ensemble' : 'Avant de commencer'}</h3>
-      <button class="bouton bouton--contour cp-ecouter" onClick={() => (enLecture ? arreterVoix() : lireAVoixHaute('cp-lire', [{ texte: lire }]))}><Icone nom={enLecture ? 'pause' : 'son'} taille={18} /> {enLecture ? 'Arrêter' : 'Écouter'}</button>
-      {normal ? <section class="carte bloc cp-lecture">
-        <p class="ligne__desc" style="margin-top:0">{lit} lit à voix haute.</p>
-        <blockquote class="cp-verset">« {a(j.citation, true)} »<cite><TexteRefs texte={j.ref} /></cite></blockquote>
-        <p>{a(j.partage)}</p>
-        <p class="cp-contemple"><b>Ce que nous contemplons de Dieu.</b> {a(j.contemple)}</p>
-        <p class="cp-question"><small>À vous dire</small>{a(j.question)}</p>
-        <p class="ligne__desc" style="margin-bottom:0">Répondez l'un après l'autre. Celui qui écoute ne se défend pas.</p>
-      </section> : <section class="carte bloc cp-lecture"><p style="margin-top:0"><TexteRefs texte={a(j.intro)} /></p>{j.comment && <p>{a(j.comment)}</p>}
-        {j.type === 'nuit' && <p class="cp-contemple"><b>Vous travaillez demain, ou les enfants sont petits ?</b> Choisissez la version courte, puis couchez-vous en paix. Dieu regarde le cœur, pas l'horloge.</p>}</section>}
-      <h3 class="cp-etape"><i>2</i> Priez ensemble</h3>
-      <button class={'bouton ' + (maFin ? 'bouton--contour' : 'bouton--or')} style="width:100%" onClick={() => ouvrir(true)}><Icone nom="priere" taille={20} /> {maFin ? 'Prier encore' : 'Entrer dans la prière'}</button>
-      <p class="ligne__desc" style="margin:10px 4px">Vous êtes loin l'un de l'autre ? Appelez-vous, puis entrez dans la prière.{l?.relie ? ' Vos deux écrans avancent ensemble.' : ''}</p>
-      <details class="carte bloc pq-comment"><summary><Icone nom="liste" taille={18} /> Tous les sujets d'aujourd'hui</summary>
+      {normal ? <a class="mq-ligne couv-suite cp-nous" href="#/priere/couple/nous"><Vignette image="f-accompagner" /><span><b>Notre couple</b><small>{l?.relie ? 'Rendez-vous, nuit de prière, fidélité' : 'Relier nos deux téléphones, choisir notre heure'}</small></span><Icone nom="chevron" taille={20} /></a>
+        : <a class="bouton bouton--contour" href="#/priere/couple" style="width:100%;margin-top:14px">Retour</a>}
+      <details class="couv-plus pq-texte"><summary>Tous les sujets d'aujourd'hui</summary>
         {phases.map((p, k) => <section class="pq-creneau"><h4 class="pq-moment">{k + 1} · {p.titre}</h4>{p.refs && <p class="ligne__desc"><TexteRefs texte={p.refs} /></p>}<ul class="pq-liste">{p.points.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></section>)}
-        {phases.some((p) => p.id === 'combat') && <p class="source-mention">Les prières de combat s'inspirent aussi de celles de l'évangéliste Sophonie Blaise, ministère Amoureux de Jésus, avec son autorisation.</p>}</details>
-      {j.lecture && <p class="pq-p"><b>Avant demain, lisez ensemble :</b> <TexteRefs texte={j.lecture} />.</p>}
-      {normal ? <a class="mq-ligne cp-nous" href="#/priere/couple/nous"><Vignette image="f-accompagner" /><span><b>Notre couple</b><small>{l?.relie ? 'Rendez-vous, nuit de prière, fidélité' : 'Relier nos deux téléphones, choisir notre heure'}</small></span><Icone nom="chevron" taille={20} /></a>
-        : <a class="bouton bouton--contour" href="#/priere/couple" style="width:100%;margin-top:10px">Retour</a>}
-      {prier && <SeanceCouple {...{ n: numero, cle: 'couple-' + (normal ? date : 'soiree-' + n), phases, c, lit, benit, normal, type: j.type, lecture: j.lecture, nuit, date, compte: aFaire, fermer: () => ouvrir(false) }} />}
+        {phases.some((p) => p.id === 'combat') && <p class="source-mention">Les prières de combat s'inspirent aussi de celles de l'évangéliste Sophonie Blaise, ministère Amoureux de Jésus, avec son autorisation.</p>}
+        {j.lecture && <p class="pq-p"><b>Avant demain, lisez ensemble :</b> <TexteRefs texte={j.lecture} />.</p>}</details>
+      {prier && <SeanceCouple {...{ lire, ensemble, titre: a(j.titre), n: numero, cle: 'couple-' + (normal ? date : 'soiree-' + n), phases, c, lit, benit, normal, type: j.type, lecture: j.lecture, nuit, date, compte: aFaire, fermer: () => ouvrir(false) }} />}
     </div>);
 }
 
@@ -323,9 +322,10 @@ const APPEL = {
 const RE_REF = /\s*\(((?:[123] )?[A-ZÉ][a-zéèêïëô]+ \d+[.:][^()]*)\)/;
 const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
-function SeanceCouple({ n, cle, phases, c, lit, benit, normal, type, lecture, nuit, date, compte: compte0, fermer }) {
-  const [compte] = useState(compte0);
+function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, normal, type, lecture, nuit, date, compte: compte0, fermer }) {
+  const [compte] = useState(compte0), [lu, setLu] = useState(false);
   useConcentre();
+  useRetourFerme(fermer);
   const l = useSignal(lien), v = useSignal(voix), relie = !!l?.relie, autre = relie ? prenomDe(AUTRE[l.moi], c) : '', moi = relie ? prenomDe(l.moi, c) : '';
   // La liste complète : un écran d'entrée, puis les sujets de la phase. Le numéro « k » est le même sur les deux téléphones, quelle que soit la durée choisie.
   const toutes = phases.flatMap((p, x) => [{ phase: x, entree: true }, ...p.points.map((t, y) => ({ phase: x, t, y }))]).map((s, k) => ({ ...s, k }));
@@ -373,44 +373,47 @@ function SeanceCouple({ n, cle, phases, c, lit, benit, normal, type, lecture, nu
   };
   const suivant = () => (i + 1 < slides.length ? aller(slides[i + 1].k) : terminer());
 
-  const Tete = <header class="cp-tete"><button onClick={fermer} aria-label="Fermer"><Icone nom="fermer" taille={24} /></button>
-    <div class="cp-segments" role="progressbar" aria-label="Avancement" aria-valuenow={i} aria-valuemax={slides.length}>{phases.map((_, x) => { const g = slides.filter((y) => y.phase === x), a = g.filter((y) => slides.indexOf(y) < i).length; return <i><b style={{ width: (reg ? (fini ? 100 : (a / g.length) * 100) : 0) + '%' }} /></i>; })}</div></header>;
+  // Même cadre que toutes les prières et toutes les leçons : l'avancement, « Retour », l'étape, la croix.
+  const enPriere = reg && !fini, reculer = () => (enPriere && i > 0 ? aller(slides[i - 1].k) : !reg && lu ? setLu(false) : fermer());
+  const parle = (id) => v.id === id && v.lecture;
+  const tete = (nom) => <TetePas total={slides.length + 2} n={fini ? slides.length + 1 : reg ? i + 2 : lu ? 1 : 0} nom={nom} sous={titre} retour={reculer} fermer={fermer} />;
+  const Ecouter = ({ id, texte }) => <button type="button" class={'pas-bas__second' + (parle(id) ? ' pas-bas__second--on' : '')} onClick={() => (parle(id) ? arreterVoix() : lireAVoixHaute(id, [{ texte }]))}><Icone nom={parle(id) ? 'pause' : 'son'} taille={20} /> {parle(id) ? 'Arrêter' : 'Écouter'}</button>;
+  const Suite = ({ faire, children }) => <button type="button" class="pas-bas__suite" onClick={faire}>{children} <Icone nom="chevron" taille={20} /></button>;
+  const Avec = relie && reg && !fini && (() => { const ecart = place && slides.findIndex((x) => x.k >= place.i) - i; return <p class="cp-avec" aria-live="polite"><i class={place ? 'cp-point cp-point--ici' : 'cp-point'} />{place ? (ecart > 0 ? <><span>{autre} est plus loin.</span><button onClick={() => aller(place.i)}>Rejoindre</button></> : `${autre} prie avec toi`) : `${autre} n'est pas dans la prière`}</p>; })();
 
+  if (!reg && !lu && !reprise) return (
+    <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Lisez ensemble">{tete('Lisez ensemble')}
+      <div class="cp-corps" data-defile><section class="carte bloc cp-lecture pq-texte">{ensemble}</section></div>
+      <footer class="pas-bas"><Ecouter id="cp-lire" texte={lire} /><Suite faire={() => { arreterVoix(); setLu(true); }}>Suivant</Suite></footer></div>);
   if (!reg) {
     const enDirect = place && toutes[place.i];
     const choix = type === 'nuit' ? [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : [['3 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 180 }], ['5 heures', `${nb(toutes)} sujets`, { mode: 'complete', nuit: 300 }]]), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ['Une heure', `${nb(courtes)} sujets`, { mode: 'courte', min: 60 }]]
       : [...(nuit ? [[`De ${direH(nuit.debut)} à ${direH(nuit.fin)}`, `${nb(toutes)} sujets, ${direDuree(dureeNuit(nuit))}`, { mode: 'complete', nuit: dureeNuit(nuit), debut: nuit.debut }]] : []), ['À notre rythme', `${nb(toutes)} sujets, sans minuterie`, { mode: 'complete', min: 0 }], ...(type === 'louange' ? [] : [['15 minutes', `${nb(courtes)} sujets`, { mode: 'courte', min: 15 }]]), ['30 minutes', `${nb(toutes)} sujets`, { mode: 'complete', min: 30 }], ['1 heure', `${nb(toutes)} sujets`, { mode: 'complete', min: 60 }]];
-    return <div class="cp-seance" role="dialog" aria-modal="true" aria-label="Choisir la durée">{Tete}<div class="cp-corps cp-corps--choix"><h2>Combien de temps avez-vous ?</h2>
+    return <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Choisir la durée">{tete('Le temps')}<div class="cp-corps cp-corps--choix"><h2>Combien de temps avez-vous ?</h2>
       {enDirect && <button class="cp-choix cp-choix--or" onClick={() => commencer({ mode: place.mode, min: 0, ...(nuit && place.mode === 'complete' ? { nuit: dureeNuit(nuit), debut: nuit.debut } : {}) }, place.i)}><b>Rejoindre {autre}</b><small>{phases[enDirect.phase].titre}</small></button>}
       {reprise && <button class="cp-choix cp-choix--or" onClick={() => commencer(reprise.reg, reprise.k)}><b>Reprendre</b><small>{phases[toutes[reprise.k].phase].titre}</small></button>}
       {choix.map(([t, d, r]) => <button class="cp-choix" onClick={() => commencer(r)}><b>{t}</b><small>{d}</small></button>)}</div></div>;
   }
-  if (fini) return <div class="cp-seance" role="dialog" aria-modal="true" aria-label="Prière terminée">{Tete}<div class="cp-corps cp-corps--centre"><Icone nom="priere" taille={46} />
+  if (fini) return <div class="cp-seance pas" role="dialog" aria-modal="true" aria-label="Prière terminée">{tete('Terminé')}<div class="cp-corps cp-corps--centre"><Icone nom="priere" taille={46} />
     <h2>Amen !</h2><p class="cp-phrase">Dieu vous a entendus. {relie ? `${autre} verra que tu as terminé.` : 'Gardez ce moment dans votre cœur.'}</p>
     {lecture && <p class="cp-phrase cp-petit">Avant demain, lisez ensemble : {lecture}.</p>}</div>
-    <footer class="cp-pied"><button class="cp-suivant" onClick={() => { fermer(); location.hash = '#/priere/couple'; }}>Terminer</button></footer></div>;
+    <footer class="pas-bas"><button class="pas-bas__suite" onClick={() => { fermer(); if (!normal) location.hash = '#/priere/couple'; }}>Terminer</button></footer></div>;
 
-  const ecart = place && slides.findIndex((x) => x.k >= place.i) - i;
-  const Avec = relie && <p class="cp-avec" aria-live="polite"><i class={place ? 'cp-point cp-point--ici' : 'cp-point'} />{place ? (ecart > 0 ? <><span>{autre} est plus loin.</span><button onClick={() => aller(place.i)}>Rejoindre</button></> : `${autre} prie avec toi`) : `${autre} n'est pas dans la prière`}</p>;
-  if (s.entree) return <div class={'cp-seance' + (combat ? ' cp-seance--combat' : '')} role="dialog" aria-modal="true" aria-label={p.titre} key={s.k}>{Tete}<div class="cp-corps cp-corps--centre">{Avec}
-    <small class="cp-num">Phase {s.phase + 1} sur {phases.length}{horaire && ` · ${horaire}`}</small><h2 class="cp-titre-phase">{p.titre}</h2><p class="cp-phrase">{APPEL[p.id]}</p>
+  if (s.entree) return <div class={'cp-seance pas' + (combat ? ' cp-seance--combat' : '')} role="dialog" aria-modal="true" aria-label={p.titre} key={s.k}>{tete(`Partie ${s.phase + 1} sur ${phases.length}`)}<div class="cp-corps cp-corps--centre">{Avec}
+    {horaire && <small class="cp-num">{horaire}</small>}<h2 class="cp-titre-phase">{p.titre}</h2><p class="cp-phrase">{APPEL[p.id]}</p>
     {p.verset ? <p class="cp-phrase cp-petit"><TexteRefs texte={p.verset} /></p> : p.refs && <p class="cp-phrase cp-petit"><TexteRefs texte={p.refs} /></p>}</div>
-    <footer class="cp-pied">{i > 0 && <button class="cp-rond" onClick={() => aller(slides[i - 1].k)} aria-label="Précédent"><Icone nom="retour" taille={22} /></button>}<button class="cp-suivant" onClick={suivant}>Entrer</button></footer></div>;
+    <footer class="pas-bas"><Suite faire={suivant}>Entrer</Suite></footer></div>;
 
   const ref = RE_REF.exec(s.t)?.[1], texte = s.t.replace(RE_REF, '').replace(/\s+([.!])/g, (m, x) => (x === '!' ? ' !' : '.')).trim(), benir = normal && s.phase === phases.length - 1 && s.t === BENEDICTION;
-  const parle = v.id === 'cp-sujet' && v.lecture, tour = benir ? `${benit} pose la main sur ${lit} et dit :` : `${(num % 2 ? lit : benit)} lit. Puis priez tous les deux.`;
+  const tour = benir ? `${benit} pose la main sur ${lit} et dit :` : `${(num % 2 ? lit : benit)} lit. Puis priez tous les deux.`;
   return (
-    <div class={'cp-seance' + (combat ? ' cp-seance--combat' : '')} role="dialog" aria-modal="true" aria-label={`${p.titre}, sujet ${num} sur ${sujets.length}`}>{Tete}
+    <div class={'cp-seance pas' + (combat ? ' cp-seance--combat' : '')} role="dialog" aria-modal="true" aria-label={`${p.titre}, sujet ${num} sur ${sujets.length}`}>{tete(`Sujet ${num} sur ${sujets.length}`)}
       <div class="cp-corps" ref={corps}>{Avec}
-        <small class="cp-num">{p.titre} · {num} sur {sujets.length}</small>
-        <div class="cp-sujet" key={s.k}><span class="cp-guillemet" aria-hidden="true">“</span><p class={texte.length > 210 ? 'cp-long' : texte.length > 125 ? 'cp-moyen' : ''}>{texte}</p>{ref && <p class="cp-ref"><TexteRefs texte={ref} /></p>}</div>
+        <small class="cp-num">{p.titre}</small>
+        <section class="ps-cadre ps-cadre--ouvert" key={s.k}><span class="ps-cadre__guillemet" aria-hidden="true">“</span><div class="ps-cadre__texte"><p>{texte}</p>{ref && <p class="cp-ref"><TexteRefs texte={ref} /></p>}</div></section>
         <p class="cp-tour">{tour}</p>
       </div>
       {parSujet > 0 && <div class="cp-temps"><button class="cp-horloge" onClick={() => setPause(!pause)} aria-label={pause ? 'Reprendre le temps' : 'Mettre le temps en pause'} style={{ '--p': reste / parSujet }}><span>{pause ? <Icone nom="lecture" taille={20} /> : reste > 0 ? fmt(reste) : 'Amen'}</span></button><span>{reste > 0 ? 'Priez maintenant ce sujet.' : 'Quand vous êtes prêts, passez au sujet suivant.'}</span><button class="cp-plus" onClick={() => setReste(reste + 60)}>+ 1 min</button></div>}
-      <footer class="cp-pied">
-        <button class="cp-rond" onClick={() => aller(slides[i - 1].k)} aria-label="Précédent"><Icone nom="retour" taille={22} /></button>
-        <button class="cp-rond" aria-pressed={parle} onClick={() => (parle ? arreterVoix() : lireAVoixHaute('cp-sujet', [{ texte: s.t }]))} aria-label={parle ? 'Arrêter la voix' : 'Écouter ce sujet'}><Icone nom={parle ? 'pause' : 'son'} taille={22} /></button>
-        <button class="cp-suivant" onClick={suivant}>{i + 1 < slides.length ? 'Amen, suivant' : 'Amen, terminer'}</button>
-      </footer>
+      <footer class="pas-bas"><Ecouter id="cp-sujet" texte={s.t} /><Suite faire={suivant}>{i + 1 < slides.length ? 'Suivant' : 'Amen, terminer'}</Suite></footer>
     </div>);
 }

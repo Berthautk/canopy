@@ -6,21 +6,19 @@ import { BoutonLecture } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { PrierPlein } from '../priere/PrierPlein.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
-import { PileCartes } from '../../composants/PileCartes.jsx';
-import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
+import { LecteurConcentre, Couverture, repriseLecture, oublierLecture } from '../../composants/Lecteur.jsx';
 import { nomAuteur, NOUVEAU_CONVERTI, DECOUVRIR_JESUS, AUDIOS, JOURS_PARCOURS, placeDans, lienDe } from '../../donnees/contenu.js';
 import { parcours, terminerJour, noterDecision } from '../../donnees/priere.js';
-import { Questions, AvantLecture, EnteteEns, Decision, seriesSuivies, basculerSerie } from './EnseignementEcrit.jsx';
+import { Questions, PlusLecon, actionsLecon, EnteteEns, Decision, seriesSuivies, basculerSerie } from './EnseignementEcrit.jsx';
 import { partager } from '../../outils/partage.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 import { useSignal } from '../../outils/signal.js';
-import { aller, retourVers, retour, remplacer } from '../../outils/routeur.js';
+import { aller, retourVers, retour, remplacer, oublierOrdre } from '../../outils/routeur.js';
 import { profil } from '../../donnees/profil.js';
 import { rythme, chargerRythme, rappelParcours, aRappelParcours } from '../../donnees/rythme.js';
 import { useEffect, useState } from 'preact/hooks';
 import { compter } from '../../donnees/mesure.js';
 import { AppelFinal, blocsAppel } from '../../composants/DonnerSaVie.jsx';
-import { listeObjectifs } from '../../outils/typographie.js';
 
 // Bouton « Me rappeler chaque jour » : pour ne pas perdre le fil d'un parcours.
 export function RappelParcours({ id }) {
@@ -98,17 +96,16 @@ export function Parcours({ id, jour, ecouter }) {
 function Etape({ cfg, id, n, faits, decision, ecouter }) {
   const j = cfg.liste().find((x) => x.jour === n);
   const vid = `${id}-${n}`, va = useVoixActive(vid);
-  const [pile, setPile] = useState(false);
+  const [details, setDetails] = useState(false);
   const [lecture, setLecture] = useState(null);
   const [priereOuverte, setPriereOuverte] = useState(false);
-  const [voixChoisie, setVoixChoisie] = useState(voixLectureAvant);
   const [onglet, setOnglet] = useState('contenu'), [suivi, setSuivi] = useState(null);
   const cleN = 'yeshaya:note-ens:' + vid;
   const [note, setNote] = useState(() => { try { return localStorage.getItem(cleN) || ''; } catch { return ''; } });
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleN, t); } catch { /* stockage indisponible */ } };
-  useEffect(() => { setPile(false); setLecture(null); setPriereOuverte(false); setOnglet('contenu'); try { setNote(localStorage.getItem(cleN) || ''); } catch { /* stockage indisponible */ } }, [vid]);
-  // Lien « écouter » (depuis l'écran Enseignements) : la leçon s'ouvre directement avec la voix.
-  useEffect(() => { if (ecouter && j) setLecture({ partie: 0, voix: true, depuisDebut: true }); }, [vid]);
+  useEffect(() => { setDetails(false); setLecture(null); setPriereOuverte(false); setOnglet('contenu'); try { setNote(localStorage.getItem(cleN) || ''); } catch { /* stockage indisponible */ } }, [vid]);
+  // Lien « écouter » (depuis l'écran Enseignements) : la leçon s'ouvre avec la voix, là où elle s'était arrêtée.
+  useEffect(() => { if (!ecouter || !j) return; oublierOrdre('ecouter'); actionsLecon({ r: repriseLecture(vid), id: vid, ouvrir: setLecture }).second.faire(); }, [vid]);
   if (!j) return <div class="page"><p class="ligne__desc" style="margin-top:16px">Cette étape est en préparation.</p></div>;
   const piste = AUDIOS[j.id], fait = faits.includes(n), total = cfg.total();
   // Corps de la leçon : introduction, points numérotés (un ou plusieurs paragraphes), conclusion.
@@ -116,7 +113,7 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
   const items = j.sections ? [
     ...paras(j.introduction).map((t) => ({ k: 'p', texte: t })),
     ...j.sections.flatMap((s, i) => [{ k: 'h', texte: (j.introduction ? `${i + 1}. ` : '') + s.titre, point: i + 1 }, ...paras(s.texte).map((t) => (t.startsWith('### ') ? { k: 's', texte: t.slice(4) } : t.startsWith('> ') ? { k: 'v', ref: t.slice(2) } : { k: 'p', texte: t }))]),
-    ...(j.conclusion ? [{ k: 'h', texte: 'Pour conclure' }, ...paras(j.conclusion).map((t) => ({ k: 'p', texte: t }))] : []),
+    ...(j.conclusion ? [{ k: 'h', texte: 'Pour conclure', fin: true }, ...paras(j.conclusion).map((t) => ({ k: 'p', texte: t }))] : []),
   ] : [{ k: 'p', texte: j.texte }];
   const corps = items.map((x) => (x.k === 'v' ? { reference: x.ref } : { texte: x.k === 'h' ? x.texte.replace(/^(\d+)\. /, 'Point $1. ') : x.texte }));
   const plus = [
@@ -136,40 +133,54 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
   const nbPoints = items.filter((x) => x.point).length;
   const lecteur = (
     <LecteurConcentre id={vid} titre={j.titre} blocs={blocs} depart={lecture || {}} nbParties={nbPoints} fermer={() => setLecture(null)}
-      priere={j.sujets?.length ? { ouvrir: () => { if (!fait) terminer(); setLecture(null); setPriereOuverte(true); } } : undefined}
-      finir={() => { if (!fait) terminer(); setLecture(null); setTimeout(() => document.getElementById('apres-lecture')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }}
-      libelleFin={fait ? 'Fermer la lecture' : `J'ai terminé ${cfg.unite === 'Jour' && !place ? 'ce jour' : 'cet enseignement'}`}>
+      priere={j.sujets?.length ? { ouvrir: () => { if (!fait) terminer(); oublierLecture(vid); setLecture(null); setPriereOuverte(true); } } : undefined}
+      finir={() => { if (!fait) terminer(); oublierLecture(vid); setLecture(null); scrollTo(0, 0); }}
+      libelleFin="Terminer" suivante={apres ? { titre: apres.titre, lien: lienDe(apres) } : suivante ? { titre: suivante.titre, lien: `#/grandir/${id}/${n + 1}` } : null}>
       <h1 class="lecteur__grand-titre" {...va(0)}>{j.titre}</h1>
       <p class="lecteur__resume lecteur__resume--auteur">{nomAuteur(j.auteur)}</p>
       {j.objectifs?.length > 0 && <section class="lecteur__objectifs"><h3>{cfg.unite === 'Jour' ? "Aujourd'hui, tu vas découvrir" : 'Dans cet enseignement'}</h3><ul class="objectifs">{j.objectifs.map((o) => <li><Icone nom="verifie" taille={16} /><span>{o}</span></li>)}</ul></section>}
-      {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} data-partie={x.point || undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
+      {items.map((x, k) => x.k === 'h' ? <h3 id={x.point ? 'point-' + x.point : undefined} data-partie={x.point || undefined} data-etape={x.fin ? 'Pour conclure' : undefined} class="ens-point lecon-point" {...va(1 + k)}>{x.texte}</h3>
         : x.k === 's' ? <h4 class="section-ens__sous lecon-sous" {...va(1 + k)}>{x.texte}</h4>
         : x.k === 'v' ? <div {...va(1 + k)}><CarteCitation reference={x.ref} /></div>
         : <p class="section-ens__texte" {...va(1 + k)}><TexteRefs texte={x.texte} /></p>)}
+      {(j.retenir?.length > 0 || j.memoriser) && <div data-etape="À retenir">
       {j.retenir?.length > 0 && <section class="carte bloc a-retenir" {...va(iPlus)}><h3><span class="ligne__icone"><Icone nom="ampoule" /></span> À retenir</h3><ul>{j.retenir.map((t) => <li><TexteRefs texte={t} /></li>)}</ul></section>}
       {j.memoriser && <><h2 class="titre-section">Verset à apprendre par cœur</h2><div {...va(iPlus + (j.retenir?.length ? j.retenir.length + 1 : 0))}><CarteCitation reference={j.memoriser} /></div></>}
+      </div>}
+      <div data-etape="À lire dans la Bible">
       {j.versets.length > 0 && <><h2 class="titre-section">À lire dans la Bible</h2><div class="liste">{j.versets.map((r, k) => <div {...va(iV + k)}><CarteCitation reference={r} /></div>)}</div></>}
       <section class="carte bloc" style="margin-top:12px" {...va(iQ)}><h3><span class="ligne__icone"><Icone nom="cible" /></span> Pour réfléchir</h3><p>{j.question}</p></section>
-      {j.priere && (
+      </div>
+      {j.priere && <div data-etape="Prier">
+      
         <section class={'carte bloc priere-modele' + (j.decision ? ' priere-decision' : '')} {...va(iP)}>
           <h3><span class="ligne__icone"><Icone nom="priere" /></span> {j.decision ? 'Prière pour recevoir Jésus' : 'Prière'}</h3>
           {j.decision && <p class="ligne__desc">Si tu le désires de tout ton cœur, dis cette prière à Dieu, avec tes propres mots si tu préfères.</p>}
           <p><em>{j.priere}</em></p>
         </section>
-      )}
-      <AppelFinal e={{ ...j, id: vid }} premier={iAppel} />
+      </div>}
+      <AppelFinal data-etape="La paix avec Dieu" e={{ ...j, id: vid }} premier={iAppel} />
+      {j.quiz?.length > 0 && <div data-etape="As-tu bien compris ?"><Questions e={{ id: j.id, questions: j.quiz }} /></div>}
+      {(j.pratique || j.partage || j.decision) && <div data-etape="Ma décision">
+        {j.pratique && <Decision e={{ id: vid, decision: j.pratique }} />}
+        {j.partage && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="coeur" /></span> Parles-en</h3><p>{j.partage}</p></section>}
+        {j.decision && (decision
+          ? <p class="hors-ligne-ok" style="justify-content:center;margin-top:12px"><Icone nom="verifie" taille={18} /> Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>
+          : <button class="bouton bouton--plein" style="width:100%;margin-top:12px" onClick={() => { noterDecision('parcours'); notifier('Bienvenue dans la famille de Dieu !'); }}>
+              <Icone nom="coeur" taille={18} /> J'ai donné ma vie à Jésus</button>)}
+      </div>}
     </LecteurConcentre>
   );
-  const r = repriseLecture(vid);
+  const r = repriseLecture(vid), actions = actionsLecon({ r, lu: fait, id: vid, ouvrir: setLecture });
   const pl = place ? { niv: place.niveau.id, nom: place.niveau.nom } : null;
   const estSuivie = pl && (suivi ?? seriesSuivies().includes(pl.niv));
   const points = items.filter((x) => x.k === 'h');
   const nomParcours = id === 'nouveau-converti' ? `Nouveau converti · jour ${n}` : `Découvrir Jésus · leçon ${n}`;
   const partagerEns = () => partager({ titre: j.titre, texte: `${j.titre}\n${j.objectifs?.[0] || ''}`, chemin: `grandir/${id}/${n}` });
   const menu = [
-    ['Écouter l\'enseignement', 'son', () => { setPile(false); setLecture({ partie: 0, voix: true, depuisDebut: true }); }],
-    ['Mes notes', 'note', () => setOnglet('notes')],
-    ['Les versets cités', 'bible', () => setOnglet('versets')],
+    ['Écouter l\'enseignement', 'son', () => actions.second.faire()],
+    ['Mes notes', 'note', () => { setDetails(true); setOnglet('notes'); }],
+    ['Les versets cités', 'bible', () => { setDetails(true); setOnglet('versets'); }],
     pl && ['Tous les enseignements de ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
     ['Écrire dans mon journal', 'note', () => { location.hash = '#/priere/journal?nouveau=1'; }],
   ].filter(Boolean);
@@ -178,18 +189,13 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
     <>
     <EnteteEns partage={partagerEns} menu={menu} />
     <div class="page enseignement-ecrit">
-      <div class="en-hero"><img src={j.image} alt="" />
-        <div class="en-hero__texte">
-          <span class="en-chip">Enseignement</span>
-          <h1>{j.titre}</h1>
-          <p>{nomParcours}</p>
-        </div>
-        <div class="en-lecteur">
-          <button class="en-play" onClick={() => setPile(true)} aria-label={r ? 'Continuer la lecture' : fait ? 'Relire' : 'Lire'}><Icone nom={r ? 'rejouer' : 'lecture'} taille={26} /></button>
-          <div class="en-barre"><span style={{ width: (fait ? 100 : r?.partie ? Math.min(100, (r.partie / Math.max(1, nbPoints)) * 100) : 0) + '%' }} /></div>
-          <span class="en-temps">{fait ? 'Terminé' : r?.partie >= 2 ? `Reprendre (${r.partie}/${nbPoints})` : r ? 'Reprendre la lecture' : `${nbPoints} parties`}</span>
-        </div>
-      </div>
+      <Couverture image={j.image} haut={place ? `${place.niveau.nom} · leçon ${place.suite[place.i].num} sur ${place.suite.length}` : nomParcours} titre={j.titre} sous={`${nomAuteur(j.auteur)} · ${nbPoints} points`} {...actions}>
+        {j.objectifs?.[0] && <p class="couv__texte">{j.objectifs[0]}</p>}
+        {r?.partie >= 1 && <p class="couv__ou">Tu t'es arrêté au point {r.partie} sur {nbPoints}.</p>}
+        {fait && !r && <p class="couv__ou"><Icone nom="verifie" taille={18} /> Leçon terminée</p>}
+      </Couverture>
+      {fait && (apres || suivante) && <a class="mq-ligne couv-suite" href={apres ? lienDe(apres) : `#/grandir/${id}/${n + 1}`}><span><b>Leçon suivante</b><small>{(apres || suivante).titre}</small></span><Icone nom="chevron" taille={20} /></a>}
+      <PlusLecon ouvert={details} basculer={setDetails}>
       <div class="en-auteur">
         <span class="en-auteur__rond"><Embleme class="en-auteur__logo" /></span>
         <span class="ligne__corps"><b>{nomAuteur(j.auteur)}</b>
@@ -207,9 +213,8 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
           <ul class="en-objectifs__liste">{j.objectifs.map((x) => <li><Icone nom="verifie" taille={18} /><span>{x}</span></li>)}</ul></div></div>}
         {j.memoriser && <CarteCitation reference={j.memoriser} />}
         {points.length > 0 && <><h2 class="en-titre">Points clés</h2>
-          <ol class="en-points">{points.map((x, i) => <li><button onClick={() => { setLecture({ partie: x.point || i + 1, voix: voixChoisie }); }}><span class="en-points__num">{i + 1}</span><span>{String(x.texte).replace(/^\d+\.\s*/, '')}</span><Icone nom="chevron" taille={18} /></button></li>)}</ol></>}
+          <ol class="en-points">{points.map((x, i) => <li><button onClick={() => { setLecture({ partie: x.point || i + 1, voix: false }); }}><span class="en-points__num">{i + 1}</span><span>{String(x.texte).replace(/^\d+\.\s*/, '')}</span><Icone nom="chevron" taille={18} /></button></li>)}</ol></>}
         {j.pratique && <Decision e={{ id: vid, decision: j.pratique }} />}
-        {!fait && <AvantLecture questions={j.quiz?.length} pl={pl} retour={!pl ? <button class="avant-lecture__retour" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button> : null} />}
       </div>}
       {onglet === 'notes' && <div class="en-contenu">
         <label class="ps-note__label" for="en-note">Mes notes pour cet enseignement</label>
@@ -225,35 +230,10 @@ function Etape({ cfg, id, n, faits, decision, ecouter }) {
         {!piste && !pl && <p class="ps-vide">Pas de ressource pour cet enseignement.</p>}
       </div>}
       {j.exemple && <p style="margin:8px 4px 0"><span class="etiquette-exemple">EXEMPLE</span> Contenu de démonstration.</p>}
-      {fait && <div id="apres-lecture">
-        {j.quiz?.length > 0 && <Questions e={{ id: j.id, questions: j.quiz }} />}
-        {j.partage && <section class="carte bloc" style="margin-top:12px"><h3><span class="ligne__icone"><Icone nom="coeur" /></span> Parles-en</h3><p>{j.partage}</p></section>}
-        {j.decision && (decision
-          ? <p class="hors-ligne-ok" style="justify-content:center;margin-top:12px"><Icone nom="verifie" taille={18} /> Tu as donné ta vie à Jésus le {new Date(decision).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}. Bienvenue dans la famille de Dieu !</p>
-          : <button class="bouton bouton--plein" style="width:100%;margin-top:12px" onClick={() => { noterDecision('parcours'); notifier('Bienvenue dans la famille de Dieu !'); }}>
-              <Icone nom="coeur" taille={18} /> J'ai donné ma vie à Jésus</button>)}
-        <section class="carte bloc suite-ens">
-          {place && <p class="ligne__desc" style="margin-top:0">Enseignement {place.suite[place.i].num} sur {place.suite.length} · {place.niveau.nom}{place.niveau.etapes[place.suite[place.i].etape]?.titre ? ' · ' + place.niveau.etapes[place.suite[place.i].etape].titre : ''}</p>}
-          {fait ? <p class="hors-ligne-ok" style="justify-content:center;margin:0 0 10px"><Icone nom="verifie" taille={18} /> {place || cfg.unite === 'Leçon' ? 'Enseignement terminé' : 'Jour terminé'}</p>
-            : <button class="bouton bouton--or" style="width:100%;margin-bottom:8px" onClick={terminer}><Icone nom="verifie" taille={18} /> J'ai terminé {cfg.unite === 'Leçon' ? 'cet enseignement' : 'ce jour'}</button>}
-          {suivante && (fait
-            ? <div class="felicitation"><b>Bravo, tu avances !</b><span>{cfg.unite === 'Leçon' ? 'Prochaine leçon' : 'Prochain jour'} : {suivante.titre}</span>
-                <button class="bouton bouton--or" style="width:100%" onClick={() => aller(`grandir/${id}/${n + 1}`)}>Continuer : {cfg.unite.toLowerCase()} {n + 1} <Icone nom="chevron" taille={18} /></button></div>
-            : <button class="bouton bouton--contour" style="width:100%" onClick={() => { terminer(); aller(`grandir/${id}/${n + 1}`); }}>{cfg.unite} suivant{cfg.unite === 'Leçon' ? 'e' : ''} : {suivante.titre} <Icone nom="chevron" taille={18} /></button>)}
-          {fait && suivante && <RappelParcours id={id} />}
-          {apres && <a class={fait ? 'mq-bouton' : 'bouton bouton--contour'} style="width:100%;height:auto;min-height:56px;padding:12px 18px;line-height:1.25;white-space:normal;text-align:center" href={lienDe(apres)} onClick={() => { if (!fait) terminerJour(n, cfg.cle); }}>Enseignement suivant : {apres.titre} <Icone nom="chevron" taille={18} /></a>}
-          {!place && !suivante && cfg.suite && fait && <a class="bouton bouton--or" style="width:100%" href={'#/' + cfg.suite.lien}>{cfg.suite.texte}</a>}
-          {place
-            ? <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => retourVers('grandir/niveau/' + place.niveau.id)}>Voir tous les enseignements de {place.niveau.nom}</button>
-            : <button class="bouton bouton--contour" style="width:100%;margin-top:10px" onClick={() => retourVers('grandir/' + id)}>Revenir à la liste des {cfg.unite === 'Leçon' ? 'leçons' : 'jours'}</button>}
-        </section>
-      </div>}
-      {fait && <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={partagerEns}><Icone nom="partager" taille={18} /> Partager cet enseignement</button>}
+      {fait && suivante && <RappelParcours id={id} />}
+      {pl && <a class="bouton bouton--contour" style="width:100%;margin-top:12px" href={'#/grandir/niveau/' + pl.niv}>Toutes les leçons : {pl.nom}</a>}
       {j.inspiration && <p class="source-mention">{j.inspiration}</p>}
-      {pile && <PileCartes etiquette={'Avant de lire : ' + j.titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
-        terminer={() => { setPile(false); setLecture({ partie: 0, voix: voixChoisie, depuisDebut: true }); }}
-        cartes={cartesAvantLecture({ id: vid, titre: j.titre, icone: 'grandir', voixChoisie, choisirVoix: setVoixChoisie, ouvrir: (d) => { setPile(false); setLecture(d); },
-          texte: j.objectifs?.length ? (cfg.unite === 'Jour' ? "Aujourd'hui : " : 'Tu vas apprendre : ') + listeObjectifs(j.objectifs) + '.' : `${cfg.unite} ${n}. Lis tranquillement, ou laisse la voix du téléphone te lire le texte.` })} />}
+      </PlusLecon>
       {priereOuverte && j.sujets?.length > 0 && <PrierPlein id={'parcours-' + vid} titre={'Prière : ' + j.titre} sujets={j.sujets} appel="La leçon est terminée. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPriereOuverte(false)} retour="Revenir à la leçon" />}
       {lecture && lecteur}
     </div>

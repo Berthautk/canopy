@@ -6,16 +6,16 @@ import { compter } from './mesure.js';
 import { PRIERES } from './contenu.js';
 
 const CLE = 'yeshaya:activites';
-// Un lien qui mène à un contenu retiré (anciennes veilles, combat spirituel, besoins, anciens thèmes) n'est plus proposé.
+// Un lien qui mène à un contenu retiré (combat spirituel, besoins, anciens thèmes) n'est plus proposé.
 export function lienRetire(lien = '') {
-  if (/^#\/priere\/(veille|combat|besoin|maintenant|chercher)/.test(lien)) return true;
+  if (/^#\/priere\/(combat|besoin|maintenant|chercher)/.test(lien)) return true;
   const m = lien.match(/^#\/priere\/theme\/([^/?]+)/);
   return !!m && !PRIERES.some((p) => p.id === m[1]);
 }
 const lire = () => {
   try {
     const v = JSON.parse(localStorage.getItem(CLE) || '{}') || {};
-    const propre = Object.fromEntries(Object.entries(v).filter(([, a]) => a.type !== 'veille' && !lienRetire(a.lien)));
+    const propre = Object.fromEntries(Object.entries(v).filter(([, a]) => !lienRetire(a.lien)));
     if (Object.keys(propre).length !== Object.keys(v).length) localStorage.setItem(CLE, JSON.stringify(propre));
     return propre;
   } catch { return {}; }

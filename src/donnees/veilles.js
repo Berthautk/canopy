@@ -76,7 +76,9 @@ export function veilleDuJour(veille, cycle, d = new Date(), taille = 'complet', 
   const phases = veille.phases.map((p) => {
     const cle = clePhase(p.titre), duTheme = (cle && jour?.phases?.[cle]) || [];
     const devant = cle === 'adoration' ? enTete : [];
-    const sujets = choisirSujets(duTheme, p.sujets, isFinite(gardes) ? gardes - devant.length : gardes, semaineAbsolue(d), veille.id + ':' + p.titre);
+    // « Si tu as mal dormi… » : ces cas particuliers ne concernent pas tout le monde, ils ne sont que dans la version complète.
+    const autres = isFinite(gardes) ? p.sujets.filter((s) => !/^Si tu\b/.test(s.titre || '')) : p.sujets;
+    const sujets = choisirSujets(duTheme, autres, isFinite(gardes) ? gardes - devant.length : gardes, semaineAbsolue(d), veille.id + ':' + p.titre);
     return { ...p, titre: lib[p.titre] || p.titre, theme: duTheme.length ? (jour.priere || 'prière pour ' + jour.court) : null, sujets: [...devant, ...sujets].slice(0, gardes) };
   });
   const proclamations = melanger(veille.proclamations || [], veille.id + ':proc:' + semaineAbsolue(d)).slice(0, PROCLAMATIONS[taille] ?? Infinity);

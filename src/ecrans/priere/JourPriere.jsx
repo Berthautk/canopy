@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { lireReference, ecrireReference, PAR_CODE } from '../../bible/references.js';
 import { SeancePaul, ChoixDuree } from './PriereDuJour.jsx';
-import { PlanTheme, PassageCite, useHauteurEntete } from './Priere.jsx';
+import { PassageCite } from './Priere.jsx';
+import { Couverture } from '../../composants/Lecteur.jsx';
+import { aller } from '../../outils/routeur.js';
 import { THEMES, numeroDuJour, rangFiche, dejaPriee, ficheDeRang, joursEcoules, avantLeDebut, dateDuJour, dateLongue, jourDuMois, theme, chargerJour, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
 import { useSignal } from '../../outils/signal.js';
-import { TexteLecon } from './LeconPaul.jsx';
 import { aiPrie } from '../../donnees/priere.js';
 
 const IMAGE = '/assets/priere/mains-levees.webp';
@@ -36,7 +36,6 @@ export function JourPriere({ n, guide, courte }) {
   const [j, setJ] = useState(null);
   const [priere, setPriere] = useState(null);
   const [mode, setMode] = useState('courte');
-  useHauteurEntete();
   useEffect(() => { setJ(null); setPriere(null); let actif = true; chargerJour(num).then((x) => actif && setJ(x)).catch(() => {}); return () => { actif = false; }; }, [num]);
   useEffect(() => { if (guide && j) setPriere({ mode: courte ? 'courte' : 'complete', avecVoix: true }); }, [j]);
   if (!t) return <div class="page"><p class="ligne__desc">Cette fiche n'existe pas.</p><a class="bouton bouton--contour" href="#/priere/jours">Voir les jours</a></div>;
@@ -46,56 +45,24 @@ export function JourPriere({ n, guide, courte }) {
   const lisibles = passagesLisibles(j.passage);
   const avecLecon = aLecon(j);
   const chapitres = chapitresDuPassage(j.passage);
-  const suivant = ficheDeRang(rangFiche(num) + 1), suivantOk = suivant !== num && rangFiche(num) + 1 <= joursEcoules();
-  const allerA = (a) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const suivant = ficheDeRang(rangFiche(num) + 1), suivantOk = suivant !== num && rangFiche(num) + 1 <= joursEcoules(), auj = num === numeroDuJour();
   return (
     <div class="page theme-page">
-      <div class="theme-hero">
-        <img src={IMAGE} alt="" />
-        <p class="jp-titre-fixe">Prier comme Paul</p>
-        <div class="theme-hero__texte"><span class="pastille pastille--or">{dateLongue(j.jour)}</span><h2>{j.titre}</h2></div>
-      </div>
-      {!avecLecon && <><button class="bouton bouton--or pj-haut" onClick={() => allerA('t-prier')}><Icone nom="priere" taille={20} /> Prier maintenant</button>
-      <PlanTheme etapes={[['t-comprendre', 'La leçon'], ['t-prier', 'Prière']]} /></>}
-      {avecLecon ? (
-      // Le jour a sa leçon : cette page sert à prier. La méditation a son propre écran, on ne la répète pas ici ;
-      // la leçon et la décision restent à portée de main, repliées sous le bouton de prière.
-      null
-      ) : (
-      <section id="t-comprendre" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> La leçon du jour</h2>
-        <div class="carte bloc theme-etape__corps">
-          <p class="theme-etape__intertitre">Passage du jour : <TexteRefs texte={j.passage} /></p>
-          <p>{j.introduction}</p>
-          {lisibles.map((r) => <PassageCite reference={r} />)}
-          {chapitres.length > 0 && <div class="jp-lire">
-            {chapitres.map((r) => <a class="bouton bouton--contour jp-lire__bouton" href={`#/bible/lire/${r.code}/${r.c}${r.v ? '/' + r.v : ''}`}>
-              <Icone nom="bible" taille={18} /> Lire le chapitre : {ecrireReference({ code: r.code, c: r.c })}</a>)}
-          </div>}
-        </div>
-      </section>
-      )}
-      <section id="t-prier" class="theme-etape">
-        <section class="carte demarrer-priere">
-          <h3><Icone nom="priere" taille={22} /> Combien de temps as-tu ?</h3>
-          <ChoixDuree j={j} mode={mode} choisir={setMode} />
-          <button class="bouton bouton--or demarrer-priere__go" onClick={() => setPriere({ mode })}><Icone nom="lecture" taille={20} /><span class="demarrer-priere__go-txt">Prier maintenant<small>Un point à la fois, à voix haute si tu peux</small></span></button>
-          <button class="lien pj-reglages" onClick={() => setPriere({ mode, cartes: true })}>Choisir le temps par point et la voix</button>
-        </section>
-        {avecLecon && <details class="carte bloc jp-lecon"><summary>Lire le passage et la leçon</summary>
-          {passageMedite(j).map((r) => <PassageCite reference={r} />)}
-          <h3>{j.lecon.titre}</h3>
-          <div class="meditation__texte"><TexteLecon f={j} va={() => ({})} /></div>
-          <p class="ligne__desc">Ta prière suit tout le passage : <TexteRefs texte={j.passage} />.</p>
-        </details>}
-        <section class="carte bloc jp-fin" style="margin-top:12px"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>
-        <blockquote class="passage-cite" style="margin-top:12px"><p class="theme-etape__intertitre" style="margin-top:0">Verset à garder en tête</p><p>« {j.verset.texte} »</p><span class="passage-cite__ref"><Icone nom="bible" taille={16} /> {j.verset.reference}</span></blockquote>
-      </section>
-      {suivantOk && <a class="carte ligne theme-suivant" href={'#/priere/jour/' + suivant}>
-        <span class="ligne__icone"><Icone nom="priere" /></span>
-        <span class="ligne__corps"><span class="pastille pastille--mini">Demain · {dateLongue(suivant)}</span><span class="ligne__titre" style="display:block">{theme(suivant).titre}</span></span>
-        <Icone nom="chevron" taille={20} />
-      </a>}
+      <Couverture image={IMAGE} haut={'Prier comme Paul · ' + dateLongue(j.jour)} titre={j.titre} sous={j.passage}
+        principal={{ t: 'Prier maintenant', faire: () => setPriere({ mode }) }}
+        second={avecLecon ? { t: auj ? "Lire d'abord la méditation" : "Lire d'abord la leçon", icone: 'bible', faire: () => aller(auj ? 'bible/meditation' : 'priere/lecon/' + num) } : null}
+        petit={{ t: 'Choisir le temps par point et la voix', faire: () => setPriere({ mode, cartes: true }) }}>
+        <p class="couv__ou">Combien de temps as-tu ?</p>
+        <ChoixDuree j={j} mode={mode} choisir={setMode} />
+      </Couverture>
+      <details class="couv-plus" open={!avecLecon}><summary>Le passage et la déclaration du jour</summary>
+        {!avecLecon && <p>{j.introduction}</p>}
+        {(avecLecon ? passageMedite(j) : lisibles).map((r) => <PassageCite reference={r} />)}
+        {chapitres.map((r) => <a class="bouton bouton--contour jp-lire__bouton" href={`#/bible/lire/${r.code}/${r.c}${r.v ? '/' + r.v : ''}`}><Icone nom="bible" taille={18} /> Lire le chapitre : {ecrireReference({ code: r.code, c: r.c })}</a>)}
+        <h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p>
+        <h3>Verset à garder en tête</h3><p>« {j.verset.texte} » ({j.verset.reference})</p>
+      </details>
+      {suivantOk && <a class="mq-ligne couv-suite" href={'#/priere/jour/' + suivant}><span><b>Le jour suivant</b><small>{theme(suivant).titre}</small></span><Icone nom="chevron" taille={20} /></a>}
       <a class="lien theme-page__retour" href="#/priere/jours">Voir tous les jours</a>
       {priere && <SeancePaul j={j} {...priere} fermer={() => setPriere(null)} retour="Revenir à la fiche du jour" />}
     </div>

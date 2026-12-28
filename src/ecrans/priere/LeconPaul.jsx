@@ -2,9 +2,20 @@
 import { useEffect, useState } from 'preact/hooks';
 import { Banniere } from '../../composants/Banniere.jsx';
 import { Icone } from '../../composants/Icone.jsx';
-import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
+import { LeconEnEtapes } from '../../composants/Lecteur.jsx';
 import { PassageCite } from './Priere.jsx';
+import { aller } from '../../outils/routeur.js';
 import { numeroDuJour, joursEcoules, dateLongue, chargerJour, aLecon, passageMedite, estSousTitre, texteLecon, THEMES, rangFiche } from '../../donnees/priereDuJour.js';
+
+// La leçon du jour en écrans : un sous-titre commence une nouvelle étape, puis vient le défi.
+export function etapesLecon(f) {
+  const l = [{ nom: 'La leçon', titre: f.lecon.titre, blocs: [] }];
+  f.lecon.paragraphes.forEach((t) => {
+    if (estSousTitre(t)) { const nom = texteLecon(t), e = { nom, blocs: [{ lire: { texte: nom }, rendu: () => null }] }; if (l[0].blocs.length || l.length > 1) l.push(e); else l[0] = { ...e, nom: 'La leçon', titre: nom }; }
+    else l[l.length - 1].blocs.push({ lire: { texte: texteLecon(t) }, rendu: (x) => <p class="section-ens__texte" {...x}>{t}</p> });
+  });
+  return [...l, ...(f.defi ? [{ nom: 'Le défi du jour', blocs: [{ lire: { texte: 'Le défi du jour\n' + f.defi }, rendu: (x) => <p class="section-ens__texte" {...x}>{f.defi}</p> }] }] : [])];
+}
 
 // Le texte de la leçon : sous-titres et paragraphes, suivis par la voix (le premier paragraphe porte le numéro `de`).
 export function TexteLecon({ f, va, de = 1 }) {
@@ -17,8 +28,6 @@ export function LeconPaul({ n }) {
   const num = n === 'aujourdhui' || !n ? numeroDuJour() || 1 : Number(n);
   const [f, setF] = useState(undefined);
   useEffect(() => { setF(undefined); let actif = true; chargerJour(num).then((x) => actif && setF(x || null)).catch(() => actif && setF(null)); return () => { actif = false; }; }, [num]);
-  const idVoix = 'lecon-paul-' + num;
-  const va = useVoixActive(idVoix);
   if (num > Math.max(1, joursEcoules())) return <div class="page"><p class="ligne__desc">Cette leçon n'est pas encore disponible.</p></div>;
   if (f === undefined) return <div class="page"><p class="verset__attente">Chargement de la leçon du jour…</p></div>;
   if (!aLecon(f)) return (
@@ -26,31 +35,9 @@ export function LeconPaul({ n }) {
       <a class="bouton bouton--contour" href="#/grandir">Voir les enseignements</a></div>);
   const passages = passageMedite(f);
   const aujourdhui = f.jour === (numeroDuJour() || 1);
-  const blocs = [{ texte: f.lecon.titre }, ...f.lecon.paragraphes.map((t) => ({ texte: texteLecon(t) })), ...(f.defi ? [{ texte: 'Le défi du jour\n' + f.defi }] : [])];
-  return (
-    <div class="page meditation">
-      <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={f.lecon.titre} sous={'Ma leçon · ' + dateLongue(f.jour)} retour="accueil" />
-      <BarreEcoute id={idVoix} titre="Écouter la leçon" blocs={blocs} />
-      <section class="carte meditation__bloc">
-        <h3>Le passage du jour</h3>
-        {passages.map((r) => <PassageCite reference={r} />)}
-      </section>
-      <section class="carte meditation__bloc meditation__texte">
-        <TexteLecon f={f} va={va} />
-      </section>
-      {f.defi && <section class="carte meditation__bloc meditation__defi" {...va(f.lecon.paragraphes.length + 1)}>
-        <h3><span class="ligne__icone"><Icone nom="verifie" /></span> Le défi du jour</h3>
-        <p>{f.defi}</p>
-      </section>}
-      <div class="verset__actions" style="justify-content:center;margin-top:14px;flex-wrap:wrap;gap:10px">
-        {aujourdhui
-          ? <><a class="bouton bouton--or" href="#/priere/jour/aujourdhui"><Icone nom="priere" taille={18} /> Ma prière du jour</a>
-            <a class="bouton bouton--contour" href="#/bible/meditation"><Icone nom="ampoule" taille={18} /> Méditer ce passage</a></>
-          : <><a class="bouton bouton--or" href={'#/priere/jour/' + f.jour}><Icone nom="priere" taille={18} /> La prière de ce jour</a>
-            <a class="bouton bouton--contour" href="#/grandir/lecons-du-jour">Toutes les leçons du jour</a></>}
-      </div>
-    </div>
-  );
+  return <LeconEnEtapes key={num} id={'lecon-paul-' + num} image="/assets/photos/prier-colline-soleil.webp" haut={'Leçon du jour · ' + dateLongue(f.jour)} titre={f.lecon.titre}
+    priere={() => aller('priere/jour/' + (aujourdhui ? 'aujourdhui' : f.jour))}
+    etapes={[{ nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><PassageCite reference={r} /></div> })) }, ...etapesLecon(f)]} />;
 }
 
 // Onglet Enseignements : les leçons du jour déjà parues (jusqu'à aujourd'hui, jamais les jours à venir), la plus récente en haut.

@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'preact/hooks';
 import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
-import { PriereGuidee } from '../../composants/PriereGuidee.jsx';
+import { PrierPlein } from './PrierPlein.jsx';
+import { Couverture } from '../../composants/Lecteur.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { POUR_QUELQUUN } from '../../donnees/contenu.js';
 import { pq, configurer, retirer, profilDe, commences, joursAvant, adapter, faitsDe, jourCourantPQ, etatJourPQ, terminerJourPQ, debutCycleBloque } from '../../donnees/pourQuelquun.js';
@@ -175,7 +176,7 @@ function Tableau({ e, c, v, modifier }) {
 
 // Une journée : tout le déroulé, avec « Écouter et prier » en haut.
 function JourPQ({ n, c, e, v }) {
-  const o = OUVERTURES[e.id], d = useProgramme(e.textes || e.id);
+  const o = OUVERTURES[e.id], d = useProgramme(e.textes || e.id), [prier, setPrier] = useState(false);
   const a = (t, cit) => adapter(t, c, cit);
   if (!d) return <div class="page"><p class="verset__attente" style="margin-top:16px">Chargement…</p></div>;
   if (d.erreur) return <div class="page"><p class="verset__erreur" style="margin-top:16px">Ce programme n'est pas encore sur ton téléphone. Connecte-toi une fois pour l'ouvrir.</p></div>;
@@ -256,17 +257,18 @@ function JourPQ({ n, c, e, v }) {
   }
 
   const fait = faitsDe(e.id, v).includes(n);
+  const noter = () => { terminerJourPQ(e.id, n, e.duree, e.perpetuel); noterPriere(`pq-${e.id}`); compter('pour-quelqu-un-jour', e.id); notifier("Amen ! Le jour suivant s'ouvrira demain."); };
   return (
-    <div class="page pq-texte">
-      <p class="pq-jour__phase">{e.titre}{sem ? ' · ' + casse(sem.titre) : ''}</p>
-      <h2 class="pq-jour__titre">Jour {n} · {a(j.titre)}</h2>
-      <p class="ligne__desc" style="margin:0 0 4px">{`Pour ${qui(e, c)}`}</p>
-      <PriereGuidee id={`pq-${e.id}-${n}`} titre={`Jour ${n} · ${a(j.titre)}`} introduction={guide.introduction} etapes={guide.etapes} />
-      {contenu}
-      {fait ? <p class="carte bloc" style="text-align:center;margin-top:14px"><Icone nom="verifie" /> Jour {n} prié. Le jour suivant s'ouvre après minuit.</p>
-        : <button class="bouton bouton--or" style="width:100%;margin-top:14px" onClick={() => { terminerJourPQ(e.id, n, e.duree, e.perpetuel); noterPriere(`pq-${e.id}`); compter('pour-quelqu-un-jour', e.id); notifier('Amen ! Le jour suivant s\'ouvrira demain.'); location.hash = lienPQ(e.id); }}>
-          <Icone nom="verifie" taille={20} /> J'ai prié le jour {n}</button>}
-      <a class="bouton bouton--contour" href={lienPQ(e.id)} style="width:100%;margin-top:10px">Retour</a>
+    <div class="page">
+      <Couverture image={`/assets/${OUVERTURES[e.id]?.image || 'priere/priere-pour-un-malade'}.webp`} haut={`${e.titre} · jour ${n}${sem ? ' · ' + casse(sem.titre) : ''}`} titre={a(j.titre)} sous={`Pour ${qui(e, c)}`}
+        principal={{ t: fait ? 'Prier encore' : 'Prier maintenant', faire: () => setPrier(true) }}
+        petit={!fait && { t: `J'ai déjà prié le jour ${n}`, faire: () => { noter(); location.hash = lienPQ(e.id); } }}>
+        {fait && <p class="couv__ou"><Icone nom="verifie" taille={18} /> Jour {n} prié. Le jour suivant s'ouvre après minuit.</p>}
+      </Couverture>
+      <details class="couv-plus pq-texte"><summary>Lire le texte et le déroulement du jour</summary>{contenu}</details>
+      <a class="bouton bouton--contour" href={lienPQ(e.id)} style="width:100%">Tout le programme</a>
+      {prier && <PrierPlein id={`pq-${e.id}-${n}`} titre={`Jour ${n} · ${a(j.titre)}`} image={`/assets/${OUVERTURES[e.id]?.image || 'priere/priere-pour-un-malade'}.webp`} appel={guide.introduction.replace(/ (?=Texte du jour, |Ce que je contemple)/g, '\n')}
+        sujets={guide.etapes.flatMap((x) => x.sujets.map((s) => ({ ...s, phase: x.titre })))} fermer={() => setPrier(false)} retour="Revenir au jour" surFin={() => { if (!fait) noter(); }} />}
     </div>
   );
 }

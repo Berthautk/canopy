@@ -205,11 +205,11 @@ function AujourdhuiEns() {
   const f = ficheAujourdhui(), l = aLecon(f);
   return (
     <section class="pj-bloc">
-      <div class="mq-equipe__entete"><h2 class="mq-titre">Aujourd'hui</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées ›</a>}</div>
+      <div class="mq-equipe__entete"><h2 class="mq-titre">Choisir autrement</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées ›</a>}</div>
       <a class="mq-ligne" href={l ? '#/priere/lecon/' + f.jour : '#/grandir/lecons-du-jour'}><Vignette image="f-lecon" />
         <span><b>{l ? 'Leçon du jour' : 'Leçons du jour'}</b><small>{l ? `${passageMedite(f).join(' ; ')} · ${f.lecon.titre}` : 'Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter'}</small></span><Icone nom="chevron" taille={20} /></a>
       <a class="mq-ligne" href="#/grandir/tous"><Vignette image="f-livres" />
-        <span><b>Tous les enseignements</b><small>Les {ENSEIGNEMENTS.length}, par thème ou par auteur</small></span><Icone nom="chevron" taille={20} /></a>
+        <span><b>Chercher par sujet</b><small>Famille, travail, délivrance… {ENSEIGNEMENTS.length} enseignements</small></span><Icone nom="chevron" taille={20} /></a>
     </section>
   );
 }
@@ -241,12 +241,6 @@ export function Enseignements() {
         <CarteLecon />
         <AncienParcours />
         <LesNiveaux />
-        <section class="pj-bloc">
-          <div class="mq-equipe__entete"><h2 class="mq-titre">Un sujet qui te parle</h2><a href="#/grandir/tous">Voir tout ›</a></div>
-          <nav class="ba-sujets" aria-label="Enseignements par sujet">
-            {THEMES_ENS.map(([id, , nom, img, , court]) => <a href={'#/grandir/enseignements?theme=' + id} aria-label={nom}><img src={img} alt="" loading="lazy" /><b>{court}</b></a>)}
-          </nav>
-        </section>
         <AujourdhuiEns />
       </>}
     </div>
@@ -265,6 +259,12 @@ export function TousEnseignements() {
         <p class="niveau-page__sous">Par thème, par auteur, ou la liste complète</p>
         <p class="ligne__desc"><b>{ENSEIGNEMENTS.length} enseignements</b></p>
       </header>
+      <section class="pj-bloc">
+        <div class="mq-equipe__entete"><h2 class="mq-titre">Un sujet qui te parle</h2></div>
+        <nav class="ba-sujets" aria-label="Enseignements par sujet">
+          {THEMES_ENS.map(([id, , nom, img, , court]) => <a href={'#/grandir/enseignements?theme=' + id} aria-label={nom}><img src={img} alt="" loading="lazy" /><b>{court}</b></a>)}
+        </nav>
+      </section>
       <div class="onglets-internes" role="tablist" style="margin-top:12px">
         <button role="tab" aria-selected={vue === 'themes'} onClick={() => setVue('themes')}>Par thème</button>
         <button role="tab" aria-selected={vue === 'series'} onClick={() => setVue('series')}>Auteurs</button>

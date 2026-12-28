@@ -1,13 +1,12 @@
 import { jourTexte } from '../../outils/jour.js';
 import { illustrations } from '../../donnees/illustrations.js';
 import { Icone, Embleme, NomLogo } from '../../composants/Icone.jsx';
-import { retour } from '../../outils/routeur.js';
+import { retour, oublierOrdre } from '../../outils/routeur.js';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { AppelFinal, blocsAppel } from '../../composants/DonnerSaVie.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
-import { PileCartes, effacerProgres } from '../../composants/PileCartes.jsx';
-import { LecteurConcentre, cartesAvantLecture, repriseLecture, voixLectureAvant } from '../../composants/Lecteur.jsx';
+import { LecteurConcentre, Couverture, repriseLecture, oublierLecture } from '../../composants/Lecteur.jsx';
 import { LienVideo } from '../../composants/LienVideo.jsx';
 import { useEffect, useState, useRef } from 'preact/hooks';
 import { chargerEnseignement } from '../../donnees/contenu.js';
@@ -19,7 +18,6 @@ import { avancer, terminer } from '../../donnees/activites.js';
 import { useGardeSortie } from '../../composants/SortieAvantFin.jsx';
 import { useSignal } from '../../outils/signal.js';
 import { estDeNous, nomAuteur, PRIERES, ENSEIGNEMENTS, NIVEAUX, NOMS_NIVEAUX, suiteDuNiveau, lienDe } from '../../donnees/contenu.js';
-import { listeObjectifs } from '../../outils/typographie.js';
 
 // Le niveau qui contient cet enseignement, son numéro (ENS3) et l'enseignement suivant dans la suite du niveau.
 function placeDans(id) {
@@ -126,39 +124,33 @@ export function Decision({ e }) {
   );
 }
 
-// Enseignement : une page courte (titre, résumé, un seul bouton), puis la lecture seule, sur tout l'écran.
-// Avant de lire, des cartes une à la fois : reprendre ou recommencer, le sujet, lire ou écouter.
-// Avant la lecture, la page reste légère : les questions et le travail viennent après l'enseignement.
-export function AvantLecture({ questions, devoir, pl, retour }) {
-  const apres = [questions ? `${questions} question${questions > 1 ? 's' : ''} pour vérifier que tu as compris` : null, devoir ? 'le travail de la semaine' : null].filter(Boolean);
-  if (!apres.length) apres.push('tu pourras noter ce que tu as retenu dans l\'onglet Notes');
-  return (
-    <>
-      {apres.length > 0 && <p class="avant-lecture">Après la lecture : {apres.join(', puis ')}.</p>}
-      {pl && (pl.avant || pl.suivant) && <nav class="en-voisins" aria-label="Leçons voisines">
-        {pl.avant && <a href={lienDe(pl.avant)}><Icone nom="precedent" taille={18} /><span><small>Leçon d'avant</small><b>{pl.avant.titre}</b></span></a>}
-        {pl.suivant && <a class="en-voisins__apres" href={lienDe(pl.suivant)}><span><small>Leçon d'après</small><b>{pl.suivant.titre}</b></span><Icone nom="chevron" taille={18} /></a>}
-      </nav>}
-      {pl && <a class="avant-lecture__retour" href={'#/grandir/niveau/' + pl.niv}>Voir toutes les leçons : {pl.nom}</a>}
-      {retour}
-    </>
-  );
-}
+// Les détails d'une leçon (plan, notes, versets) restent repliés : la couverture ne propose qu'une chose, commencer.
+export const PlusLecon = ({ ouvert, basculer, children }) => (
+  <details class="couv-plus" open={ouvert} onToggle={(ev) => { if (ev.currentTarget.open !== ouvert) basculer(ev.currentTarget.open); }}>
+    <summary>Le plan, mes notes et les versets</summary>{ouvert && children}
+  </details>);
+// Le bouton de la couverture : commencer, continuer là où l'on s'était arrêté, ou relire.
+export const actionsLecon = ({ r, lu, id, ouvrir }) => ({
+  principal: { t: r ? 'Continuer' : lu ? 'Relire' : 'Commencer', faire: () => ouvrir(r ? { partie: r.partie, etape: r.etape, voix: false } : { depuisDebut: true }) },
+  second: { t: r?.voix ? "Reprendre l'écoute" : 'Écouter', faire: () => ouvrir(r ? { partie: r.partie, etape: r.voix ? undefined : r.etape, voix: true } : { voix: true, depuisDebut: true }) },
+  petit: r ? { t: 'Recommencer au début', faire: () => { oublierLecture(id); ouvrir({ depuisDebut: true }); } } : null,
+});
 
+// Enseignement : une couverture avec un seul grand bouton, puis la leçon, une étape par écran.
 export function EnseignementEcrit({ id, ecouter }) {
   const [suivi, setSuivi] = useState(null);
+  const lance = useRef(false);
   const [etat, setEtat] = useState({ chargement: true });
-  const [pile, setPile] = useState(false);
+  const [plus, setPlus] = useState(false);
   const [lecture, setLecture] = useState(null);
   const [priereOuverte, setPriereOuverte] = useState(false);          // { partie, voix } quand la lecture est ouverte
-  const [voixChoisie, setVoixChoisie] = useState(voixLectureAvant);
   const l = useSignal(lectures);
   const [onglet, setOnglet] = useState('contenu');
   const cleN = 'yeshaya:note-ens:' + id;
   const [note, setNote] = useState(() => { try { return localStorage.getItem(cleN) || ''; } catch { return ''; } });
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleN, t); } catch {} };
   useEffect(() => {
-    let actif = true; setEtat({ chargement: true }); setPile(false); setLecture(null); setPriereOuverte(false);
+    let actif = true; setEtat({ chargement: true }); setPlus(false); setOnglet('contenu'); lance.current = false; setLecture(null); setPriereOuverte(false);
     chargerEnseignement(id).then((e) => actif && setEtat({ e })).catch(() => actif && setEtat({ erreur: true }));
     return () => { actif = false; };
   }, [id]);
@@ -168,7 +160,6 @@ export function EnseignementEcrit({ id, ecouter }) {
     const x = lectures.valeur, n = x.parties?.[id] || 0;
     return etat.e && n >= 2 && !x.lus.includes(id) ? { cle: 'ens-' + id, type: 'enseignement', titre: etat.e.titre, libelle: `partie ${n} sur ${etat.e.sections.length}`, lien: '#/grandir/enseignement/' + id } : null;
   });
-  const lance = useRef(false);
   const e = etat.e;
   if (etat.chargement) return <><EnteteEns /><div class="page"><p class="verset__attente" style="margin-top:16px">Chargement de l'enseignement…</p></div></>;
   if (etat.erreur) return <><EnteteEns /><div class="page"><p class="verset__erreur" style="margin-top:16px">Cet enseignement n'est pas encore sur ton téléphone. Connecte-toi une fois à Internet pour l'ouvrir : il restera ensuite disponible hors ligne.</p></div></>;
@@ -176,20 +167,18 @@ export function EnseignementEcrit({ id, ecouter }) {
   const { blocs, pos } = plan(e);
   const imgs = illustrations(e);
   const nb = e.sections.length, lu = l.lus.includes(id), r = repriseLecture(id);
-  // Lien « écouter » (depuis une autre page) : la lecture s'ouvre directement avec la voix.
-  if (ecouter && !lance.current) { lance.current = true; setTimeout(() => setLecture({ partie: 0, voix: true, depuisDebut: true }), 0); }
-  const ouvrir = (d) => { setPile(false); setLecture(d); };
-  const finir = () => {
-    marquerLu(id); terminer('ens-' + id); effacerProgres('lecture:' + id); setLecture(null);
-    setTimeout(() => document.getElementById('apres-lecture')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
-  };
+  // Lien « écouter » (depuis une autre page) : la leçon s'ouvre avec la voix, là où elle s'était arrêtée.
+  const ouvrir = setLecture;
+  const actions = actionsLecon({ r, lu, id, ouvrir });
+  if (ecouter && !lance.current) { lance.current = true; setTimeout(() => { oublierOrdre('ecouter'); actions.second.faire(); }, 0); }
+  const finir = () => { marquerLu(id); terminer('ens-' + id); oublierLecture(id); setLecture(null); scrollTo(0, 0); };
   const pl = placeDans(e.id);
   const estSuivie = pl && (suivi ?? seriesSuivies().includes(pl.niv));
   const partagerEns = () => partager({ titre: e.titre, texte: `${e.titre}\n${e.resume}${e.video ? '\nVidéo : ' + e.video : ''}`, chemin: 'grandir/enseignement/' + e.id });
   const menu = [
-    ['Écouter l\'enseignement', 'son', () => ouvrir({ partie: 0, voix: true, depuisDebut: true })],
-    ['Mes notes', 'note', () => setOnglet('notes')],
-    ['Les versets cités', 'bible', () => setOnglet('versets')],
+    ['Écouter l\'enseignement', 'son', () => actions.second.faire()],
+    ['Mes notes', 'note', () => { setPlus(true); setOnglet('notes'); }],
+    ['Les versets cités', 'bible', () => { setPlus(true); setOnglet('versets'); }],
     pl && ['Tous les enseignements de ' + pl.nom, 'liste', () => { location.hash = '#/grandir/niveau/' + pl.niv; }],
     ['Écrire dans mon journal', 'note', () => { location.hash = '#/priere/journal?nouveau=1'; }],
   ].filter(Boolean);
@@ -198,18 +187,14 @@ export function EnseignementEcrit({ id, ecouter }) {
     <>
     <EnteteEns partage={partagerEns} menu={menu} />
     <div class="page enseignement-ecrit">
-      <div class="en-hero"><img src={e.image} alt="" />
-        <div class="en-hero__texte">
-          <span class="en-chip">Enseignement</span>
-          <h1>{e.titre}</h1>
-          <p>{e.theme} · {e.lecture_minutes} min de lecture</p>
-        </div>
-        <div class="en-lecteur">
-          <button class="en-play" onClick={() => setPile(true)} aria-label={r ? 'Continuer la lecture' : lu ? "Relire l'enseignement" : "Lire l'enseignement"}><Icone nom={r ? 'rejouer' : 'lecture'} taille={26} /></button>
-          <div class="en-barre"><span style={{ width: (lu ? 100 : r?.partie ? Math.min(100, (r.partie / nb) * 100) : 0) + '%' }} /></div>
-          <span class="en-temps">{lu ? 'Lu' : r?.partie >= 2 ? `${r.partie}/${nb}` : `${nb} parties`}</span>
-        </div>
-      </div>
+      <Couverture image={e.image} haut={pl ? `${pl.etape || pl.nom} · leçon ${pl.etape ? pl.rang : pl.num} sur ${pl.etape ? pl.dansEtape : pl.total}` : 'Enseignement'} titre={e.titre}
+        sous={`${nomAuteur(e.auteur)} · ${e.lecture_minutes} min · ${nb} points`} {...actions}>
+        <p class="couv__texte">{e.resume}</p>
+        {r?.partie >= 1 && <p class="couv__ou">Tu t'es arrêté au point {r.partie} sur {nb}.</p>}
+        {lu && !r && <p class="couv__ou"><Icone nom="verifie" taille={18} /> Leçon terminée</p>}
+      </Couverture>
+      {lu && pl?.suivant && <a class="mq-ligne couv-suite" href={lienDe(pl.suivant)}><span><b>Leçon suivante</b><small>{pl.suivant.titre}</small></span><Icone nom="chevron" taille={20} /></a>}
+      <PlusLecon ouvert={plus} basculer={setPlus}>
       {(e.auteur || pl) && (
         <div class="en-auteur">
           <span class="en-auteur__rond">{estDeNous(e.auteur) ? <Embleme class="en-auteur__logo" /> : e.auteur.replace(/^Pasteur\s+/, '').charAt(0)}</span>
@@ -235,10 +220,9 @@ export function EnseignementEcrit({ id, ecouter }) {
         <h2 class="en-titre">Points clés</h2>
         <ol class="en-points">
           {e.sections.map((x, i) => (
-            <li><button onClick={() => ouvrir({ partie: i + 1, voix: voixChoisie })}><span class="en-points__num">{x.numero}</span><span>{x.titre}</span><Icone nom="chevron" taille={18} /></button></li>))}
+            <li><button onClick={() => ouvrir({ partie: i + 1, voix: false })}><span class="en-points__num">{x.numero}</span><span>{x.titre}</span><Icone nom="chevron" taille={18} /></button></li>))}
         </ol>
         {e.decision && <Decision e={e} />}
-        {!lu && <AvantLecture questions={e.questions?.length} devoir={e.devoir?.length > 0} pl={pl} />}
       </div>}
       {onglet === 'notes' && <div class="en-contenu">
         <label class="ps-note__label" for="en-note">Mes notes pour cet enseignement</label>
@@ -255,41 +239,17 @@ export function EnseignementEcrit({ id, ecouter }) {
         {e.video && <LienVideo url={e.video} duree={e.video_duree} auteur={e.auteur} />}
         {!e.prieres_liees?.length && !e.ressources?.length && !e.video && !pl && <p class="ps-vide">Pas de ressource pour cet enseignement.</p>}
       </div>}
-      {lu && <p class="hors-ligne-ok" style="justify-content:center;margin-top:8px"><Icone nom="verifie" taille={18} /> Enseignement terminé</p>}
-      {lu && <div id="apres-lecture">
-        {e.questions?.length > 0 && <Questions e={e} />}
-        {e.devoir?.length > 0 && (
-          <section class="carte bloc devoir">
-            <h3><span class="ligne__icone"><Icone nom="note" /></span> Travail de la semaine</h3>
-            <p class="ligne__desc">À faire seul avec ta Bible, puis à partager ou corriger avec ton groupe ou ton responsable.</p>
-            <ol>{e.devoir.map((d) => <li><TexteRefs texte={d} /></li>)}</ol>
-            <a class="bouton bouton--contour bouton--petit" href="#/priere/journal?nouveau=1">Noter mes réponses dans mon journal</a>
-          </section>
-        )}
-        {e.ressources?.length > 0 && <Ressources items={e.ressources} />}
-        {pl && (
-          <section class="carte bloc suite-ens">
-            <p class="ligne__desc" style="margin-top:0">Enseignement {pl.num} sur {pl.total} · {pl.nom}{pl.etape ? ' · ' + pl.etape : ''}</p>
-            {pl.suivant && <a class="mq-bouton" style="width:100%;height:auto;min-height:56px;padding:12px 18px;line-height:1.25;white-space:normal;text-align:center" href={lienDe(pl.suivant)}>Enseignement suivant : {pl.suivant.titre} <Icone nom="chevron" taille={18} /></a>}
-            <a class="bouton bouton--contour" style="width:100%;margin-top:8px" href={'#/grandir/niveau/' + pl.niv}>Voir tous les enseignements de {pl.nom}</a>
-          </section>)}
-        <button class="bouton bouton--contour" style="width:100%;margin-top:16px" onClick={partagerEns}>
-          <Icone nom="partager" taille={18} /> Partager cet enseignement</button>
-        {e.titre_original && <p class="source-mention"><b>Titre original :</b> {e.titre_original}</p>}
-        {e.traduction && <p class="source-mention">{e.traduction}</p>}
-        {e.source && <p class="source-mention">{e.source === 'Yeshaya' ? 'Source : Yeshaya' : e.source}</p>}
-      </div>}
-
-      {pile && <PileCartes etiquette={'Avant de lire : ' + e.titre} fermer={() => setPile(false)} libelleFin="Commencer la lecture"
-        terminer={() => ouvrir({ partie: 0, voix: voixChoisie, depuisDebut: true })}
-        cartes={cartesAvantLecture({ id, titre: e.titre, icone: 'grandir', voixChoisie, choisirVoix: setVoixChoisie, ouvrir,
-          texte: e.objectifs?.length ? 'Tu vas apprendre : ' + listeObjectifs(e.objectifs) + '.' : e.resume })} />}
+      {pl && <a class="bouton bouton--contour" style="width:100%;margin-top:12px" href={'#/grandir/niveau/' + pl.niv}>Toutes les leçons : {pl.nom}</a>}
+      {e.titre_original && <p class="source-mention"><b>Titre original :</b> {e.titre_original}</p>}
+      {e.traduction && <p class="source-mention">{e.traduction}</p>}
+      {e.source && <p class="source-mention">{e.source === 'Yeshaya' ? 'Source : Yeshaya' : e.source}</p>}
+      </PlusLecon>
 
       {priereOuverte && e.sujets?.length > 0 && <PrierPlein id={'ens-' + id} titre={'Prière : ' + e.titre} sujets={e.sujets} appel="L'enseignement est terminé. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPriereOuverte(false)} retour="Revenir à l'enseignement" />}
       {lecture && (
         <LecteurConcentre id={id} titre={e.titre} blocs={blocs} depart={lecture} nbParties={nb}
           priere={e.sujets?.length ? { ouvrir: () => { finir(); setPriereOuverte(true); } } : undefined} fermer={() => setLecture(null)} finir={finir} surBas={() => { marquerLu(id); terminer('ens-' + id); }}
-          libelleFin={e.questions?.length ? 'J\'ai fini : répondre aux questions' : "J'ai fini de lire"}
+          libelleFin="Terminer" suivante={pl?.suivant && { titre: pl.suivant.titre, lien: lienDe(pl.suivant) }}
           surPartie={(n, ratio) => { retenirPartie(id, n); avancer({ cle: 'ens-' + id, type: 'enseignement', titre: e.titre, lien: '#/grandir/enseignement/' + id, fraction: ratio, libelle: `partie ${n} sur ${nb}` }); }}>
           <div {...va(pos.titre)}>
             <h1 class="lecteur__grand-titre">{avecPoint(e.titre)}</h1>
@@ -317,7 +277,17 @@ export function EnseignementEcrit({ id, ecouter }) {
               })}
             </section>
           ))}
-          <AppelFinal e={e} premier={pos.appel} />
+          <AppelFinal data-etape="La paix avec Dieu" e={e} premier={pos.appel} />
+          {e.questions?.length > 0 && <div data-etape="As-tu bien compris ?"><Questions e={e} /></div>}
+          {(e.decision || e.devoir?.length > 0) && <div data-etape="Ma décision">
+            {e.decision && <Decision e={e} />}
+            {e.devoir?.length > 0 && (
+              <section class="carte bloc devoir">
+                <h3><span class="ligne__icone"><Icone nom="note" /></span> Travail de la semaine</h3>
+                <p class="ligne__desc">À faire seul avec ta Bible, puis à partager ou corriger avec ton groupe ou ton responsable.</p>
+                <ol>{e.devoir.map((d) => <li><TexteRefs texte={d} /></li>)}</ol>
+              </section>)}
+          </div>}
         </LecteurConcentre>
       )}
     </div>
@@ -349,7 +319,7 @@ export function Questions({ e }) {
           })}
           {verifie && <p class={'reponse-ens ' + (rep[i] === q.reponse ? 'reponse-ens--bon' : 'reponse-ens--faux')}>
             <b>{rep[i] === q.reponse ? 'Juste !' : 'Pas tout à fait.'}</b> <TexteRefs texte={q.explication} />
-            {rep[i] !== q.reponse && q.section && <> <a class="lien" href={'#point-' + q.section} onClick={(ev) => { ev.preventDefault(); document.getElementById('point-' + q.section)?.scrollIntoView({ behavior: 'smooth' }); }}>Revoir le point {q.section}</a></>}</p>}
+            {rep[i] !== q.reponse && q.section && <> <a class="lien" href={'#point-' + q.section} onClick={(ev) => { ev.preventDefault(); dispatchEvent(new CustomEvent('yeshaya:revoir', { detail: q.section })); }}>Revoir le point {q.section}</a></>}</p>}
         </fieldset>
       ))}
       {!verifie

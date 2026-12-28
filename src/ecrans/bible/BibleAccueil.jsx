@@ -75,9 +75,6 @@ function MaMeditation() {
   return <Ligne lien="#/bible/meditation" image="f-meditation" titre="Méditation du jour" texte={aLecon(f) ? `${passageMedite(f).join(' ; ')} · ${f.lecon.titre}` : 'Un verset, quelques mots pour le comprendre, une prière'} />;
 }
 
-const SIX_SUJETS = ['paix', 'peur', 'pardon', 'maladie', 'famille', 'esperance'];
-const SIX_LIVRES = ['GEN', 'PSA', 'PRO', 'MAT', 'JHN', 'ROM'];
-
 // « La Bible sur mon téléphone » : un toucher la télécharge en entier (version choisie), pour la lire sans réseau.
 function BibleHorsLigne() {
   useSignal(reglages);
@@ -117,20 +114,14 @@ export function BibleAccueil() {
           <a href="#/bible/livres/AT"><img src="/assets/objets-bibliques/rouleau-parchemin.webp" alt="" /><b>Ancien Testament<small>39 livres · dès la Genèse</small></b></a>
           <a href="#/bible/livres/NT"><img src="/assets/objets-bibliques/bible-ouverte.webp" alt="" /><b>Nouveau Testament<small>27 livres · dès Matthieu</small></b></a>
         </nav>
-        <nav class="ba-livres" aria-label="Livres">{SIX_LIVRES.map((c) => <a href={'#/bible/livres/' + c}>{PAR_CODE[c].nom}</a>)}</nav>
-      </section>
-      <MonPlan />
-      <MaMeditation />
-      <section class="pj-bloc">
-        <Titre titre="Un verset pour ce que tu vis" lien="#/bible/sujets" texte={SUJETS.length + ' sujets'} />
-        <nav class="ba-sujets" aria-label="Versets par sujet">
-          {SIX_SUJETS.map((id) => SUJETS.find((s) => s.id === id)).filter(Boolean).map((s) => <a href={'#/bible/sujets/' + s.id}><img src={s.image} alt="" loading="lazy" /><b>{s.titre}</b></a>)}
-        </nav>
       </section>
       <section class="pj-bloc">
-        <Titre titre="Garder et partager" />
-        <Ligne lien="#/bible/ressources" image="f-favoris" titre="Mes favoris et mes notes" texte={[pluriel(gardes, 'verset gardé'), pluriel(ecrites, 'note')].filter(Boolean).join(' · ') || 'Touche un verset en lisant pour le garder'} />
+        <Titre titre="Chaque jour" />
+        <MaMeditation />
+        <MonPlan />
+        <Ligne lien="#/bible/sujets" image="f-decouvrir" titre="Un verset pour ce que tu vis" texte={`Paix, peur, pardon… ${SUJETS.length} sujets`} />
         <Ligne lien="#/bible/chemin" image="f-salut" titre="Le chemin du salut" texte="Comprendre comment être sauvé, en 8 étapes" />
+        <Ligne lien="#/bible/ressources" image="f-favoris" titre="Mes favoris et mes notes" texte={[pluriel(gardes, 'verset gardé'), pluriel(ecrites, 'note')].filter(Boolean).join(' · ') || 'Touche un verset en lisant pour le garder'} />
         <BibleHorsLigne />
       </section>
     </div>

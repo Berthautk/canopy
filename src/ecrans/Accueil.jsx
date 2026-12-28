@@ -344,7 +344,7 @@ function Reprendre({ reprendre }) {
     </div>
   );
   const liens = pasDuJour().pas.map((x) => x[1].split('?')[0]);
-  const a = enCours(v).find((x) => !liens.includes(x.lien) && !lienRetire(x.lien) && x.type !== 'veille' && ferme !== x.cle + '@' + x.maj);
+  const a = enCours(v).find((x) => !liens.includes(x.lien) && !lienRetire(x.lien) && ferme !== x.cle + '@' + x.maj);
   const lec = lectureAReprendre();
   if (lec && (!a || (lec.maj || 0) > Date.parse(a.maj))) return <ReprendreLecture />;
   if (a) return (
