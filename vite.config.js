@@ -48,6 +48,24 @@ function ouverture() {
   };
 }
 
+// Le logo de l'onglet : les navigateurs gardent l'image longtemps, d'après son adresse. L'adresse porte donc l'empreinte de l'image :
+// un nouveau logo a une nouvelle adresse, et le navigateur le redemande aussitôt.
+// Le logo de l'application installée (manifest) : le téléphone ne le change que si le NOM du fichier change. Si l'image change sous le même nom, on arrête tout.
+const LOGOS_INSTALLES = { 'yeshaya-prune-192.png': 'effeba0b', 'yeshaya-prune-512.png': '6efb8905', 'yeshaya-prune-maskable-1024.png': '2e268fda' };
+function logos() {
+  const lire = (f) => createHash('sha256').update(readFileSync(new URL('./public/' + f, import.meta.url))).digest('hex').slice(0, 8);
+  const marquer = (html) => html.replace(/(<link rel="(?:icon|apple-touch-icon)" href="\/)([^"?]+)"/g, (_, a, f) => `${a}${f}?i=${lire(f)}"`);
+  return {
+    name: 'logos',
+    buildStart() {
+      const noms = new Set([...readFileSync(new URL('./public/manifest.webmanifest', import.meta.url), 'utf8').matchAll(/"\/icons\/([^"]+)"/g)].map((m) => m[1]));
+      for (const n of noms) if (LOGOS_INSTALLES[n] !== lire('icons/' + n)) throw new Error(`Logo « ${n} » : l'image a changé. Donne-lui un nouveau nom, dans le manifest et dans LOGOS_INSTALLES (${lire('icons/' + n)}).`);
+    },
+    transformIndexHtml: marquer,
+    closeBundle() { const f = new URL('./dist/decouvrir.html', import.meta.url); writeFileSync(f, marquer(readFileSync(f, 'utf8'))); },
+  };
+}
+
 // Chaque chapitre de la Bible (Louis Segond) dans son petit fichier : sur un réseau lent, le chapitre choisi arrive tout de suite, le livre entier ensuite (src/bible/bible.js).
 function chapitres() {
   return {
@@ -70,12 +88,14 @@ export default defineConfig({
     indexEnseignements(),
     preact(),
     ouverture(),
+    logos(),
     chapitres(),
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: false,       // enregistrement fait à la main dans src/main.jsx
       manifest: false,             // on garde public/manifest.webmanifest
       workbox: {
+        ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^i$/],   // i : empreinte des logos (logos)
         importScripts: ['sw-notifications.js?v=' + version],   // la version du cache : la changer dans package.json fait passer tous les téléphones à la nouvelle version.   // clic sur une notification de rappel
         clientsClaim: true,   // contrôle la page dès la 1re visite : ce qui est ouvert est gardé pour le hors ligne
         skipWaiting: true,
