@@ -8,7 +8,7 @@ export const MESSAGE = [
   'Pour prier, lire la Bible et affermir les nouveaux convertis. Gratuit, sans publicité et sans compte.',
 ].join('\n\n');
 // ?v= : à augmenter quand la vidéo ou la carte change, sinon les téléphones gardent l'ancienne une semaine.
-export const VIDEO = '/partage/yeshaya.mp4?v=7', POIDS = '2 Mo';
+export const VIDEO = '/partage/yeshaya.mp4?v=8', POIDS = '2 Mo';
 let video = null;
 // La vidéo est chargée en entier, seulement à la demande : l'hébergement ne sait pas l'envoyer par morceaux, et l'iPhone l'exige.
 export async function chargerVideo() {
