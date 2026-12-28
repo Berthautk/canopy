@@ -10,7 +10,7 @@ import { Joint } from '../composants/Joint.jsx';
 
 const maj = (t) => t[0].toUpperCase() + t.slice(1);
 export const quandLong = (d) => { const x = new Date(d); return maj(x.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })); };
-export const quandHeure = (d) => { const x = new Date(d); return `${quandLong(d)}, ${x.getHours()} h ${String(x.getMinutes()).padStart(2, '0')}`; };
+export const quandHeure = (d) => { const x = new Date(d); return `${quandLong(d)}, ${x.getHours()}\u00A0h\u00A0${String(x.getMinutes()).padStart(2, '0')}`; };
 const COULEURS = { 'main-coeur': 'prune', 'question-bulle': 'bleu', groupe: 'rose', bible: 'vert', etoile: 'orange', bouclier: 'ardoise' };
 
 // Une parole claire pour la personne en danger : sous l'accusé de réception et sur les deux pages où l'on écrit.
