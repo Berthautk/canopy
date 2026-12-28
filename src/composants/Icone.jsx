@@ -1,6 +1,5 @@
 // Icônes SVG au trait (24×24), dessinées pour Yeshaya et inspirées du style de Lucide (licence ISC).
 // Elles prennent la couleur du texte (currentColor) : elles s'adaptent donc au mode sombre.
-import { Y_LOGO, NOM_LOGO, NOM_LARGEUR } from '../donnees/logo.js';
 import { FINES } from './iconesFines.js';
 const P = {
   points: <><circle cx="12" cy="5" r="1.7" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none" /><circle cx="12" cy="19" r="1.7" fill="currentColor" stroke="none" /></>,
@@ -91,11 +90,18 @@ export const Vignette = ({ image }) => image?.startsWith('f-')
   ? <i class="vig" aria-hidden="true"><Icone nom={image} taille={27} /></i>
   : <img src={image} alt="" loading="lazy" />;
 
-// Emblème du logo : le Y doré et sa croix. Doré clair sur fond sombre ; ajouter la classe « logo-clair » sur fond clair.
-export function Embleme(props) {
-  return <svg viewBox="-400 -400 800 800" aria-hidden="true" {...props}><path d={Y_LOGO} fill="currentColor" /></svg>;
+// Le logo officiel de Yeshaya (deux mains, une flamme, une croix) : toujours les fichiers fournis, jamais redessinés.
+// Fichiers d'origine : design/identite/logo-officiel. « carte » : sur une carte, blanche le jour et bleue la nuit ; sinon le fond est bleu.
+export function Embleme({ carte, ...props }) {
+  const c = props.class || '';
+  return carte
+    ? <><img src="/icons/yeshaya-symbole-sur-clair.svg" alt="" {...props} class={c + ' logo-jour'} /><img src="/icons/yeshaya-symbole-sur-bleu.svg" alt="" {...props} class={c + ' logo-nuit'} /></>
+    : <img src="/icons/yeshaya-symbole-sur-bleu.svg" alt="" {...props} />;
 }
-// Le nom YESHAYA du logo. Sa hauteur suit la taille du texte autour.
-export function NomLogo(props) {
-  return <svg viewBox={`-2 -1 ${NOM_LARGEUR + 4} 104`} role="img" aria-label="Yeshaya" {...props} class={'nom-logo ' + (props.class || '')}><path d={NOM_LOGO} fill="currentColor" /></svg>;
+// Le logo complet, avec le nom.
+export function LogoComplet({ carte, ...props }) {
+  const c = props.class || '';
+  return carte
+    ? <><img src="/icons/yeshaya-logo-clair.svg" alt="Yeshaya" {...props} class={c + ' logo-jour'} /><img src="/icons/yeshaya-logo-bleu.svg" alt="Yeshaya" {...props} class={c + ' logo-nuit'} /></>
+    : <img src="/icons/yeshaya-logo-bleu.svg" alt="Yeshaya" {...props} />;
 }

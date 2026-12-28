@@ -118,7 +118,7 @@ export function Admin({ page }) {
           <input class="champ" type="password" autocomplete="current-password" placeholder="Mot de passe" value={mdp} onInput={(e) => setMdp(e.currentTarget.value)} />
           <button class="bouton bouton--plein" style="width:100%;margin-top:10px" disabled={!mdp || etat.charge}>{etat.charge ? 'Chargement…' : 'Entrer'}</button>
         </form>
-        {etat.erreur && <p class="ligne__desc" style="color:var(--rouge, #b3261e);margin-top:8px">{etat.erreur}</p>}
+        {etat.erreur && <p class="ligne__desc" style="color:var(--rouge);margin-top:8px">{etat.erreur}</p>}
       </section>
     </div>
   );

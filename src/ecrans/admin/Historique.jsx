@@ -58,10 +58,10 @@ export function Historique({ mdp, nomCompteur, exacts = {} }) {
       <p class="admin__ligne"><span>Total : choses terminées</span><b>{nombre(tot.termines)}</b></p>
 
       <h4 style="margin:14px 0 6px">Jour par jour</h4>
-      <div style="overflow:auto;max-height:340px;border:1px solid var(--bordure, #ddd);border-radius:10px">
+      <div style="overflow:auto;max-height:340px;border:1px solid var(--bordure);border-radius:10px">
         <table style="border-collapse:collapse;width:100%;font-size:.82rem">
-          <thead><tr style="position:sticky;top:0;background:var(--surface, #fff)"><th style="padding:4px 6px;text-align:left">Jour</th><th style={cellule}>Actifs</th><th style={cellule}>Nouv.</th><th style={cellule}>Ouv.</th><th style={cellule}>Déc.</th><th style={cellule}>Term.</th></tr></thead>
-          <tbody>{liste.map((j) => { const c = col(jours[j]); return <tr style="border-top:1px solid var(--bordure, #eee)"><td style="padding:4px 6px;white-space:nowrap">{dateCourte(j)}{j < '2026-12-15' ? ' *' : ''}</td><td style={cellule}>{nombre(actifsDe(j))}</td><td style={cellule}>{nombre(c.nouveaux)}</td><td style={cellule}>{nombre(c.ouvertures)}</td><td style={cellule}>{nombre(c.decisions)}</td><td style={cellule}>{nombre(c.termines)}</td></tr>; })}</tbody>
+          <thead><tr style="position:sticky;top:0;background:var(--surface)"><th style="padding:4px 6px;text-align:left">Jour</th><th style={cellule}>Actifs</th><th style={cellule}>Nouv.</th><th style={cellule}>Ouv.</th><th style={cellule}>Déc.</th><th style={cellule}>Term.</th></tr></thead>
+          <tbody>{liste.map((j) => { const c = col(jours[j]); return <tr style="border-top:1px solid var(--bordure)"><td style="padding:4px 6px;white-space:nowrap">{dateCourte(j)}{j < '2026-12-15' ? ' *' : ''}</td><td style={cellule}>{nombre(actifsDe(j))}</td><td style={cellule}>{nombre(c.nouveaux)}</td><td style={cellule}>{nombre(c.ouvertures)}</td><td style={cellule}>{nombre(c.decisions)}</td><td style={cellule}>{nombre(c.termines)}</td></tr>; })}</tbody>
         </table>
       </div>
       <p class="ligne__desc">Nouv. = nouveaux téléphones · Ouv. = ouvertures de rubriques · Déc. = décisions pour Jésus · Term. = choses terminées. * avant le 15 décembre : approximatif.</p>

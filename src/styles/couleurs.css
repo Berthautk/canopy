@@ -1,0 +1,92 @@
+/* ===== TOUTES les couleurs de Yeshaya sont ici, et seulement ici =====
+   Palette définitive du 28 décembre 2026. Pour changer une couleur : la changer dans ce fichier.
+   Le mode jour d'abord, puis ce qui change la nuit. Les noms en « -rgb » servent aux couleurs transparentes.
+   Règles : jamais de texte blanc sur l'orange ; jamais d'orange vif en texte sur un fond clair. */
+:root {
+  /* La palette */
+  --fond: #FBE3BC;              /* toutes les pages */
+  --surface: #FFFFFF;           /* cartes */
+  --contour: #E3B873;           /* trait fin autour des cartes */
+  --entete: #152E66; --entete-texte: #FFFFFF;
+  --texte: #152E66; --titre: #152E66;
+  --texte-doux: #465069;        /* dates, sous-titres */
+  --orange: #F89111; --orange-rgb: 248, 145, 17;   /* boutons */
+  --sur-orange: #152E66;        /* texte et dessins posés sur l'orange */
+  --accent-texte: #8F4A00;      /* liens et petits textes */
+  --reussite: #256247; --reussite-rgb: 37, 98, 71; --sur-reussite: #FFFFFF;
+  --erreur: #A93226; --erreur-rgb: 169, 50, 38; --sur-erreur: #FFFFFF;
+  --verset-fond: #152E66; --verset-texte: #FFFFFF; --verset-ref: #FFB55C;   /* carte du verset du jour */
+
+  /* Couleurs fixes : les mêmes le jour et la nuit */
+  --blanc: #FFFFFF; --blanc-rgb: 255, 255, 255; --noir: #000000; --noir-rgb: 0, 0, 0;
+  --bleu: #152E66; --bleu-rgb: 21, 46, 102; --bleu-clair: #1C3A7D;
+  --bleu-moyen: #4A6DBE; --bleu-moyen-rgb: 74, 109, 190; --bleu-pale: #E1E9F9;
+  --voile-rgb: 8, 19, 48;       /* voile posé sur les photos pour lire le texte */
+  --orange-sur-bleu: #FFB55C;   /* petits textes orange sur le bleu ou sur une photo sombre */
+  --orange-fonce: #8F4A00;      /* orange lisible sur une carte claire fixe */
+  --creme: #FFF7EA; --creme-2: #FFEBCB;
+  --gris: #465069; --gris-clair: #C9D2E8; --gris-rgb: 70, 80, 105;
+  --reussite-fonce: #17402E; --reussite-sur-bleu: #6CC5A0;
+  --erreur-fonce: #7A1F16; --erreur-sur-bleu: #FF9C8E;
+  --whatsapp: #25D366;
+
+  /* Nuances de la palette */
+  --surface-2: #FFF1D9;         /* zone à l'intérieur d'une carte */
+  --bord: rgba(227, 184, 115, .75);   /* séparations */
+  --reussite-pale: #DDEFE5; --erreur-pale: #FBE4E0;
+  --piste: #C9D2E8;             /* barre de progression vide */
+  --principal: #152E66; --bleu-nuit-2: #1C3A7D;   /* deuxième bouton */
+  --barre: #FFFFFF; --barre-texte: #465069; --barre-actif: #8F4A00; --barre-pastille: #F89111;
+  --tuile-ic: #F89111; --tuile-trait: #152E66; --tuile-bord: rgba(248, 145, 17, 0);
+  --tuile-priere: #FFF1D9; --tuile-grandir: #FFF1D9; --tuile-evang: #FFF1D9; --tuile-bible: #FFF1D9;
+  --verre: rgba(255, 255, 255, .1); --verre-bord: rgba(255, 255, 255, .3);
+  --ombre: 0 1px 2px rgba(21, 46, 102, .05), 0 8px 20px -12px rgba(21, 46, 102, .22);
+  --voile: linear-gradient(105deg, rgba(21, 46, 102, .98) 30%, rgba(21, 46, 102, .9) 65%, rgba(21, 46, 102, .62) 100%);
+
+  /* Quelques teintes à part : pastilles des temps de prière, « Vie équilibrée » */
+  --teinte-7c3aed: #7C3AED;
+  --teinte-7e3b6a: #7E3B6A;
+  --teinte-b9578f: #B9578F;
+  --teinte-f4e4f0: #F4E4F0;
+  /* Le mot suivi pendant la lecture à voix haute (choix de la personne dans Paramètres) : fond, texte du mot, mots déjà lus (jour), mots déjà lus (nuit) */
+  --mot-or-1: #F89111; --mot-or-2: #152E66; --mot-or-3: #8F4A00; --mot-or-4: #FFB55C;
+  --mot-vert-1: #256247; --mot-vert-2: #FFFFFF; --mot-vert-3: #256247; --mot-vert-4: #6CC5A0;
+  --mot-bleu-1: #2F6FDB; --mot-bleu-2: #FFFFFF; --mot-bleu-3: #2459B5; --mot-bleu-4: #B5D1FF;
+  --mot-rose-1: #C2387A; --mot-rose-2: #FFFFFF; --mot-rose-3: #A32A64; --mot-rose-4: #FFB3D4;
+  --mot-orange-1: #FFD166; --mot-orange-2: #152E66; --mot-orange-3: #7A5200; --mot-orange-4: #FFD98A;
+
+  /* Surlignages de la Bible (choisis par la personne) */
+  --surligne-jaune: #FCE9A6; --surligne-vert: #CFEBD3; --surligne-bleu: #CFE3F7; --surligne-rose: #F8D4DD;
+
+  /* Une couleur par groupe de livres de la Bible */
+  --livre-at: #8A5A12; --livre-pentateuque: #B5301E; --livre-historiques: #B87E1E; --livre-poetiques: #8E9A1A; --livre-prophetes: #3E9A26; --livre-majeurs: #2E8E2A; --livre-mineurs: #17934B; --livre-nt: #2B3A9A; --livre-evangiles: #C0392B; --livre-actes: #2C2DB0; --livre-epitres: #6E22A8; --livre-paul: #7B24AE; --livre-generales: #A8209C; --livre-apocalypse: #B01E52; --livre-autre: #6B7280;
+  /* Anciens noms, encore utilisés dans les styles */
+  --bleu-nuit: var(--bleu); --or: var(--orange); --or-fonce: var(--accent-texte); --ivoire: var(--creme);
+  --sauge: var(--reussite); --vert: var(--reussite); --rouge: var(--erreur); --accent: var(--orange); --bordure: var(--bord); --carte: var(--surface); --fond-doux: var(--surface-2); --or-pale: var(--creme-2);
+  color-scheme: light;
+}
+
+:root[data-theme='sombre'] {
+  --fond: #081330;
+  --surface: #1C3A7D;
+  --contour: #4A6DBE;
+  --texte: #FFF7EA; --titre: #FFF7EA;
+  --texte-doux: #C9D2E8;
+  --orange: #FFA63D; --orange-rgb: 255, 166, 61;
+  --sur-orange: #0B1A3D;
+  --accent-texte: #FFB55C;
+  --reussite: #6CC5A0; --reussite-rgb: 108, 197, 160; --sur-reussite: #0B1A3D;
+  --erreur: #FF9C8E; --erreur-rgb: 255, 156, 142; --sur-erreur: #0B1A3D;
+  --verset-fond: #FFF7EA; --verset-texte: #152E66; --verset-ref: #8F4A00;
+
+  --surface-2: #152E66;
+  --bord: rgba(74, 109, 190, .8);
+  --reussite-pale: #143C4A; --erreur-pale: #4A2A4C;
+  --piste: #081330;
+  --principal: #2B4C9B; --bleu-nuit-2: #1C3A7D;
+  --barre: #0D1F4B; --barre-texte: #C9D2E8; --barre-actif: #FFA63D; --barre-pastille: #FFA63D;
+  --tuile-ic: #FFA63D; --tuile-trait: #0B1A3D;
+  --tuile-priere: #152E66; --tuile-grandir: #152E66; --tuile-evang: #152E66; --tuile-bible: #152E66;
+  --ombre: none;
+  color-scheme: dark;
+}

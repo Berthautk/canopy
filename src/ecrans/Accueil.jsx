@@ -99,14 +99,6 @@ const PHOTOS = [
   ['photos/grandir-pasteur-enseigne', 'center 40%'], ['priere/femme-en-priere', 'center 25%'], ['priere/mains-levees', 'center 30%'], ['priere/priere-en-famille', 'center 35%'],
   ['priere/priere-en-groupe', 'center 35%'],
 ];
-// Cinq palettes : le fond est toujours uni à gauche (là où est le texte), clair avec texte sombre ou foncé avec texte blanc.
-const PALETTES = [
-  { clair: true, fond: 'linear-gradient(120deg,#FBF3E1 0%,#F3DDB0 60%,#E2B977 100%)', texte: '#14213A', corps: '#14213A', trait: '#96722A' },
-  { fond: 'linear-gradient(120deg,#1B2D50 0%,#22375F 55%,#2D4675 100%)', texte: '#FFFFFF', corps: '#ECE9E0', trait: '#D9B160' },
-  { clair: true, fond: 'linear-gradient(120deg,#F8F4EA 0%,#EADFC8 60%,#D5C19A 100%)', texte: '#14213A', corps: '#14213A', trait: '#96722A' },
-  { fond: 'linear-gradient(120deg,#14213A 0%,#1B2D50 60%,#3A3A4C 100%)', texte: '#FFFFFF', corps: '#ECE9E0', trait: '#D9B160' },
-  { clair: true, fond: 'linear-gradient(120deg,#FAF0E4 0%,#EFD5B8 60%,#DCAE84 100%)', texte: '#14213A', corps: '#14213A', trait: '#96722A' },
-];
 const jourLocal = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
 function Salut() {
   const prenom = useSignal(profil).prenom || useSignal(lienDisciple)?.prenom;
@@ -122,10 +114,10 @@ function Salut() {
   const h = new Date().getHours(), soir = h >= 18 || h < 4, premiere = useSignal(ouEnEsTu) === 'question';
   // Après midi, on ne dit plus « Commence ta journée » ni « Bonne journée ».
   const mots = soir ? MOTS_SOIR : h >= 12 ? MOTS.filter((m) => !/^(Commence|Bonne) /.test(m)) : MOTS;
-  const [img, pos] = PHOTOS[jour % PHOTOS.length], f = PALETTES[jour % PALETTES.length], mot = premiere ? 'Yeshaya t\'aide à marcher avec Jésus, un jour à la fois.' : mots[jour % mots.length];
+  const [img, pos] = PHOTOS[jour % PHOTOS.length], mot = premiere ? 'Yeshaya t\'aide à marcher avec Jésus, un jour à la fois.' : mots[jour % mots.length];
   const bonjour = premiere ? 'Bienvenue' : soir ? 'Bonsoir' : h >= 12 ? 'Bon après-midi' : 'Bonjour';
   return (
-    <section class={'mq-salut' + (f.clair ? ' mq-salut--clair' : '')} style={{ '--salut-fond': f.fond, '--salut-texte': f.texte, '--salut-corps': f.corps, '--salut-trait': f.trait }}>
+    <section class="mq-salut">
       <img class="mq-salut__photo" src={`/assets/${img}.webp`} alt="" style={{ objectPosition: pos }} />
       <div class="mq-salut__texte">
         <h1>{bonjour}{prenom ? ' ' + prenom : ''},</h1>
@@ -224,7 +216,6 @@ function MaJournee() {
   useEffect(() => { if (fini) noterJourneeFinie(); }, [fini]);
   return (
     <section class="mq-journee" aria-label="Ma journée avec Dieu">
-      <img class="mq-journee__fond" src="/assets/priere/priere-et-bible.webp" alt="" loading="eager" />
       <div class="mq-journee__haut">
         <h2>Ma journée<br />avec Dieu <span class="mq-duree">15 min</span></h2>
         <span class="mq-prog" aria-label={nb + ' sur ' + pas.length}><b>{nb}/{pas.length}</b><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i></span>

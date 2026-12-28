@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { Icone } from '../../composants/Icone.jsx';
+import { Icone, LogoComplet } from '../../composants/Icone.jsx';
 import { BoutonLecture } from '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { telecharges, enCours, supprimer, toutSupprimer, tailleTotale, formatTaille } from '../../audio/telechargements.js';
@@ -28,6 +28,7 @@ export function Telechargements() {
       </div>
 
       <section class="carte bloc tel">
+        <LogoComplet carte class="tel__logo" width="150" height="150" />
         <h3 style="margin-top:0">1 · Installer l'application</h3>
         {inst.installee
           ? <p class="hors-ligne-ok" style="margin:0"><Icone nom="verifie" taille={18} /> Yeshaya est installée sur ce téléphone.</p>

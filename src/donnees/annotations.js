@@ -3,7 +3,7 @@ import { get, set } from 'idb-keyval';
 import { signal } from '../outils/signal.js';
 
 const CLE = 'yeshaya:annotations';
-export const COULEURS = { jaune: '#FCE9A6', vert: '#CFEBD3', bleu: '#CFE3F7', rose: '#F8D4DD' };
+export const COULEURS = { jaune: 'var(--surligne-jaune)', vert: 'var(--surligne-vert)', bleu: 'var(--surligne-bleu)', rose: 'var(--surligne-rose)' };
 export const annotations = signal({});          // { "JHN.3.16": { couleur, favori: date, note, noteDate } }
 
 export async function chargerAnnotations() {

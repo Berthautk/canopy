@@ -257,7 +257,7 @@ function Recompense({ fini, total }) {
       </section>
       {fini && voir && (
         <section class="certificat" id="certificat">
-          <Embleme class="certificat__embleme" />
+          <Embleme carte class="certificat__embleme" />
           <p class="certificat__haut">Yeshaya · L'Éternel est salut</p>
           <h2>Certificat de croissance spirituelle</h2>
           <p>Ce certificat est remis à</p>

@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { Embleme, NomLogo } from '../composants/Icone.jsx';
+import { LogoComplet } from '../composants/Icone.jsx';
 import { TextePolitique } from './Confidentialite.jsx';
 
 const PROMESSES = [
@@ -15,12 +15,12 @@ export function Demarrage({ premierLancement, surCommencer, miseAJour }) {
   const [etape, setEtape] = useState(miseAJour ? 'politique' : 'vision');   // vision → accueil (engagements + accord)
   const [politique, setPolitique] = useState(false);
   return (
-    <div class="demarrage">
-      <img class="demarrage__fond" src="/assets/lieux-bibliques/sentier-coucher-de-soleil.webp" alt="" />
-      <div class="demarrage__voile" />
+    <div class={'demarrage' + (premierLancement ? '' : ' demarrage--ouverture')}>
+      {/* À l'ouverture : le même écran bleu et le même logo que ceux du téléphone, sans changement d'image. */}
+      {premierLancement && <img class="demarrage__fond" src="/assets/lieux-bibliques/sentier-coucher-de-soleil.webp" alt="" />}
+      {premierLancement && <div class="demarrage__voile" />}
       <div class="demarrage__logo">
-        <Embleme class="demarrage__embleme" />
-        <h1 class="demarrage__nom"><NomLogo /></h1>
+        <h1 class="demarrage__nom"><LogoComplet class="demarrage__embleme" width="230" height="230" /></h1>
         <p class="demarrage__slogan">« L'Éternel est salut »</p>
       </div>
       {premierLancement && etape === 'vision' ? (

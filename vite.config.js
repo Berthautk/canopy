@@ -40,11 +40,11 @@ export default defineConfig({
       injectRegister: false,       // enregistrement fait à la main dans src/main.jsx
       manifest: false,             // on garde public/manifest.webmanifest
       workbox: {
-        importScripts: ['sw-notifications.js'],   // clic sur une notification de rappel
+        importScripts: ['sw-notifications.js?v=' + version],   // la version du cache : la changer dans package.json fait passer tous les téléphones à la nouvelle version.   // clic sur une notification de rappel
         clientsClaim: true,   // contrôle la page dès la 1re visite : ce qui est ouvert est gardé pour le hors ligne
         skipWaiting: true,
         // Coquille de l'app : précachée pour fonctionner hors ligne dès la 1re visite.
-        globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.png', 'jeux/portraits/*.webp', 'jeux/scenes/*.webp', 'jeux/affiches/*.webp'],
+        globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.{png,svg}', 'jeux/portraits/*.webp', 'jeux/scenes/*.webp', 'jeux/affiches/*.webp'],
         // Les illustrations ne sont pas précachées (poids) : mises en cache à la demande, ou toutes d'un coup (Mes téléchargements).
         globIgnores: ['assets/**', 'bible/**', 'islam/**', 'contenus/couple-an-*'],   // l'année du couple : le mois en cours et le suivant sont gardés à la demande (donnees/couple.js)
           // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne

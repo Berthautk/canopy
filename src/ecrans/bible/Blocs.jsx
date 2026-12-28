@@ -6,24 +6,24 @@ import { LIVRES } from '../../bible/references.js';
 const entre = (a, b) => LIVRES.filter((l) => l.n >= a && l.n <= b).map((l) => l.code);
 export const BLOCS = [
   { id: 'tout', nom: 'Bible entière', sous: 'Genèse – Apocalypse', codes: null, grand: true },
-  { id: 'at', nom: 'Ancien Testament', sous: 'Gn – Ml', codes: entre(1, 39), grand: true, couleur: '#8A5A12' },
-  { id: 'pentateuque', nom: 'Pentateuque', sous: 'Gn – Dt', codes: entre(1, 5), couleur: '#B5301E' },
-  { id: 'historiques', nom: 'Livres historiques', sous: 'Jos – Est', codes: entre(6, 17), couleur: '#B87E1E' },
-  { id: 'poetiques', nom: 'Livres poétiques', sous: 'Job – Ct', codes: entre(18, 22), couleur: '#8E9A1A' },
-  { id: 'prophetes', nom: 'Prophètes', sous: 'És – Ml', codes: entre(23, 39), couleur: '#3E9A26' },
-  { id: 'majeurs', nom: 'Prophètes majeurs', sous: 'És – Dn', codes: entre(23, 27), couleur: '#2E8E2A' },
-  { id: 'mineurs', nom: 'Prophètes mineurs', sous: 'Os – Ml', codes: entre(28, 39), couleur: '#17934B' },
-  { id: 'nt', nom: 'Nouveau Testament', sous: 'Mt – Ap', codes: entre(40, 66), grand: true, couleur: '#2B3A9A' },
-  { id: 'evangiles', nom: 'Évangiles', sous: 'Mt – Jn', codes: entre(40, 43), couleur: '#C0392B' },
-  { id: 'actes', nom: 'Actes', sous: 'Ac', codes: entre(44, 44), couleur: '#2C2DB0' },
-  { id: 'epitres', nom: 'Épîtres', sous: 'Rm – Jd', codes: entre(45, 65), couleur: '#6E22A8' },
-  { id: 'paul', nom: 'Épîtres de Paul', sous: 'Rm – Phm', codes: entre(45, 57), couleur: '#7B24AE' },
-  { id: 'generales', nom: 'Épîtres générales', sous: 'Hé – Jd', codes: entre(58, 65), couleur: '#A8209C' },
-  { id: 'apocalypse', nom: 'Apocalypse', sous: 'Ap', codes: entre(66, 66), couleur: '#B01E52' },
+  { id: 'at', nom: 'Ancien Testament', sous: 'Gn – Ml', codes: entre(1, 39), grand: true, couleur: 'var(--livre-at)' },
+  { id: 'pentateuque', nom: 'Pentateuque', sous: 'Gn – Dt', codes: entre(1, 5), couleur: 'var(--livre-pentateuque)' },
+  { id: 'historiques', nom: 'Livres historiques', sous: 'Jos – Est', codes: entre(6, 17), couleur: 'var(--livre-historiques)' },
+  { id: 'poetiques', nom: 'Livres poétiques', sous: 'Job – Ct', codes: entre(18, 22), couleur: 'var(--livre-poetiques)' },
+  { id: 'prophetes', nom: 'Prophètes', sous: 'És – Ml', codes: entre(23, 39), couleur: 'var(--livre-prophetes)' },
+  { id: 'majeurs', nom: 'Prophètes majeurs', sous: 'És – Dn', codes: entre(23, 27), couleur: 'var(--livre-majeurs)' },
+  { id: 'mineurs', nom: 'Prophètes mineurs', sous: 'Os – Ml', codes: entre(28, 39), couleur: 'var(--livre-mineurs)' },
+  { id: 'nt', nom: 'Nouveau Testament', sous: 'Mt – Ap', codes: entre(40, 66), grand: true, couleur: 'var(--livre-nt)' },
+  { id: 'evangiles', nom: 'Évangiles', sous: 'Mt – Jn', codes: entre(40, 43), couleur: 'var(--livre-evangiles)' },
+  { id: 'actes', nom: 'Actes', sous: 'Ac', codes: entre(44, 44), couleur: 'var(--livre-actes)' },
+  { id: 'epitres', nom: 'Épîtres', sous: 'Rm – Jd', codes: entre(45, 65), couleur: 'var(--livre-epitres)' },
+  { id: 'paul', nom: 'Épîtres de Paul', sous: 'Rm – Phm', codes: entre(45, 57), couleur: 'var(--livre-paul)' },
+  { id: 'generales', nom: 'Épîtres générales', sous: 'Hé – Jd', codes: entre(58, 65), couleur: 'var(--livre-generales)' },
+  { id: 'apocalypse', nom: 'Apocalypse', sous: 'Ap', codes: entre(66, 66), couleur: 'var(--livre-apocalypse)' },
 ];
 // Couleur du livre, d'après son bloc (comme dans le sélecteur de livres).
 const SPECIFIQUES = ['pentateuque', 'historiques', 'poetiques', 'majeurs', 'mineurs', 'evangiles', 'actes', 'paul', 'generales', 'apocalypse'];
-export const couleurLivre = (n) => (BLOCS.find((b) => SPECIFIQUES.includes(b.id) && b.codes.includes(LIVRES[n - 1].code)) || { couleur: '#6B7280' }).couleur;
+export const couleurLivre = (n) => (BLOCS.find((b) => SPECIFIQUES.includes(b.id) && b.codes.includes(LIVRES[n - 1].code)) || { couleur: 'var(--livre-autre)' }).couleur;
 export const blocDe = (id) => BLOCS.find((b) => b.id === id) || BLOCS[0];
 
 const CLE = 'yeshaya:bible-bloc';

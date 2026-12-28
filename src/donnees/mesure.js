@@ -13,7 +13,7 @@ const CLE_FILE = 'yeshaya:mesure-file';
 const URL_ENVOI = '/api/evenements';
 let file = null, minuteur = null;
 
-const ecarte = () => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1' || navigator.webdriver === true; } catch { return false; } };   // un robot de test n'est pas une personne ; appareil de l'administrateur ou de test
+const ecarte = () => { try { return localStorage.getItem('yeshaya:ne-pas-compter') === '1' || navigator.webdriver === true || /\.yeshaya\.pages\.dev$/.test(location.hostname); } catch { return false; } };   // un robot de test n'est pas une personne ; appareil de l'administrateur ou de test ; les visites de l'aperçu ne comptent pas
 const actif = () => reglages.valeur.compterVisite !== false && !ecarte();   // actif, sauf si la personne l'a coupé dans les Paramètres
 const jour = () => jourDeDouala();   // la journée commence à minuit, heure du Cameroun
 const propre = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);

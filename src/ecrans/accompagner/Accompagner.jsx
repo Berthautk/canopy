@@ -893,7 +893,7 @@ export function Essai() {
   };
   const envoyer = async () => { const r = await partager({ titre: "Compte rendu de l'essai", texte: texte() }); if (r === 'whatsapp') notifier('WhatsApp ouvert'); };
   const copierTout = async () => notifier((await copier(texte())) ? 'Compte rendu copié' : 'Copie impossible');
-  const zone = { width: '100%', minHeight: '64px', marginTop: '6px', padding: '8px', borderRadius: '10px', border: '1px solid var(--bord, #ccc)', font: 'inherit', background: 'transparent', color: 'inherit' };
+  const zone = { width: '100%', minHeight: '64px', marginTop: '6px', padding: '8px', borderRadius: '10px', border: '1px solid var(--bord)', font: 'inherit', background: 'transparent', color: 'inherit' };
   return (
     <div class="page">
       <h2 style="margin:14px 4px 2px">{f.titre}</h2>

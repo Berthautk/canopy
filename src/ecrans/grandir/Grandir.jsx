@@ -254,7 +254,7 @@ export function TousEnseignements() {
   const groupes = [...new Set(ENSEIGNEMENTS.map((e) => e[cle] || 'Autres'))];
   return (
     <div class="page cat">
-      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(14, 20, 40, .66), rgba(14, 20, 40, .9)), url(${PHOTOS_NIVEAUX[6]})` }}>
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .55), rgba(var(--voile-rgb), .9)), url(${PHOTOS_NIVEAUX[6]})` }}>
         <h1>Tous les enseignements</h1>
         <p class="niveau-page__sous">Par thème, par auteur, ou la liste complète</p>
         <p class="ligne__desc"><b>{ENSEIGNEMENTS.length} enseignements</b></p>
@@ -336,7 +336,7 @@ export function NiveauEnseignements({ id }) {
   const prochain = suite.find((x) => x.id === dernier && !estFait(x, lus, p)) || suite.find((x) => !estFait(x, lus, p)), suivantNiveau = NIVEAUX[i + 1];
   return (
     <div class="page niveau-page">
-      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(14, 20, 40, .66), rgba(14, 20, 40, .9)), url(${PHOTOS_NIVEAUX[i]})` }}>
+      <header class="niveau-page__tete niveau-page__tete--photo" style={{ backgroundImage: `linear-gradient(180deg, rgba(var(--voile-rgb), .55), rgba(var(--voile-rgb), .9)), url(${PHOTOS_NIVEAUX[i]})` }}>
         <span class="niveau-carte__marche" aria-hidden="true">{Array.from({ length: i + 1 }, () => <i />)}</span>
         <p class="niveau-page__sous">Niveau {i + 1} sur {NIVEAUX.length} · {n.nom}</p>
         <h1>{nomDe(n)}</h1>

@@ -162,7 +162,7 @@ export function demarrerCouple(notifier) {
     if (!p.nuit && maFinDuJour()) return;
     ecrire('yeshaya:couple-sonne', k);
     const discret = estDiscret(), texte = p.nuit ? `Votre ${nomSoiree(p.nuit.fiche).toLowerCase()} commence.` : 'C\'est votre heure de prière à deux.';
-    if ('Notification' in window && Notification.permission === 'granted') navigator.serviceWorker?.ready.then((sw) => sw.showNotification(discret ? 'Rappel' : 'Prier en couple', { body: discret ? 'C\'est l\'heure.' : texte, tag: 'couple-heure', icon: '/icons/logo-y-icon-192.png', data: { lien: '#/priere/couple' } })).catch(() => {});
+    if ('Notification' in window && Notification.permission === 'granted') navigator.serviceWorker?.ready.then((sw) => sw.showNotification(discret ? 'Rappel' : 'Prier en couple', { body: discret ? 'C\'est l\'heure.' : texte, tag: 'couple-heure', icon: '/icons/yeshaya-flamme-192.png', data: { lien: '#/priere/couple' } })).catch(() => {});
     if (!discret) notifier?.(texte);
   }, 20000);
 }

@@ -49,7 +49,7 @@ function Fin({ surDebloquer }) {
   return (
     <div class="yeux-repos" role="dialog" aria-label="Temps de jeu terminé">
       <span aria-hidden="true">🌙</span><h2>C'est fini pour aujourd'hui</h2><p>Tes yeux ont besoin de repos. À demain !</p>
-      <details style="margin-top:18px"><summary class="lien" style="color:#fff">Parent : continuer</summary>
+      <details style="margin-top:18px"><summary class="lien" style="color:var(--blanc)">Parent : continuer</summary>
         <p style="margin:8px 0">Combien font {a} × {b} ?</p>
         <input class="champ" inputMode="numeric" value={v} onInput={(e) => setV(e.target.value)} style="max-width:120px;text-align:center" />
         <button class="bouton bouton--or bouton--petit" style="margin-left:8px" onClick={() => { if (+v === a * b) surDebloquer(); }}>OK</button></details>

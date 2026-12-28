@@ -1,4 +1,4 @@
-import { Icone, Embleme, NomLogo } from '../composants/Icone.jsx';
+import { Icone, LogoComplet } from '../composants/Icone.jsx';
 
 const ENGAGEMENTS = [
   ['bible', 'Une Parole fiable', 'La Bible Louis Segond 1910 et des enseignements fondés sur l\'Écriture.', '/assets/objets-bibliques/bible-ouverte.webp'],
@@ -19,8 +19,7 @@ export function APropos() {
       </div>
 
       <section class="carte apropos__nom">
-        <Embleme class="apropos__embleme logo-clair" />
-        <h2><NomLogo /></h2>
+        <h2><LogoComplet carte class="apropos__embleme" width="190" height="190" /></h2>
         <span class="pastille pastille--or">Signification du nom</span>
         <p>Yeshaya est le nom hébreu du prophète Isaïe. Il signifie : "l'Éternel est salut".</p>
       </section>

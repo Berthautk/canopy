@@ -1,6 +1,6 @@
 import { jourTexte } from '../../outils/jour.js';
 import { illustrations } from '../../donnees/illustrations.js';
-import { Icone, Embleme, NomLogo } from '../../composants/Icone.jsx';
+import { Icone, Embleme } from '../../composants/Icone.jsx';
 import { retour, oublierOrdre } from '../../outils/routeur.js';
 import { CarteCitation } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
@@ -75,7 +75,7 @@ export function basculerSerie(niv) {
 const CLE_ENGAGEMENTS = 'yeshaya:engagements';
 const engagements = () => { try { return JSON.parse(localStorage.getItem(CLE_ENGAGEMENTS) || '{}'); } catch { return {}; } };
 
-// En-tête vert des enseignements (maquette 07) : retour, logo, partager, menu ⋮.
+// En-tête bleu des enseignements (maquette 07) : retour, logo, partager, menu ⋮.
 export function EnteteEns({ partage, menu }) {
   const [ouvert, setOuvert] = useState(false);
   const ref = useRef(null);
@@ -88,7 +88,7 @@ export function EnteteEns({ partage, menu }) {
   return (
     <header class="en-tete" ref={ref}>
       <button class="ps-btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={26} /></button>
-      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme class="en-tete__embleme" /><span><b><NomLogo /></b><small>L'ÉTERNEL EST SALUT</small></span></a>
+      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme class="en-tete__embleme" /><span><b>Yeshaya</b><small>L'ÉTERNEL EST SALUT</small></span></a>
       {partage ? <button class="ps-btn" onClick={partage} aria-label="Partager cet enseignement"><Icone nom="partager" taille={24} /></button> : <span class="ps-btn" />}
       {menu?.length ? <button class="ps-btn" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert} aria-label="Plus d'options"><Icone nom="points" taille={24} /></button> : <span class="ps-btn" />}
       {ouvert && <>

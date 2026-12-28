@@ -37,7 +37,7 @@ export function LeconPaul({ n }) {
   const aujourdhui = f.jour === (numeroDuJour() || 1);
   return <LeconEnEtapes key={num} id={'lecon-paul-' + num} image="/assets/photos/prier-colline-soleil.webp" haut={'Leçon du jour · ' + dateLongue(f.jour)} titre={f.lecon.titre}
     priere={() => aller('priere/jour/' + (aujourdhui ? 'aujourdhui' : f.jour))}
-    etapes={[{ nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><PassageCite reference={r} /></div> })) }, ...etapesLecon(f)]} />;
+    etapes={[{ nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><div class="passage-du-jour"><PassageCite reference={r} /></div></div> })) }, ...etapesLecon(f)]} />;
 }
 
 // Onglet Enseignements : les leçons du jour déjà parues (jusqu'à aujourd'hui, jamais les jours à venir), la plus récente en haut.

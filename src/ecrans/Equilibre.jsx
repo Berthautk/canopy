@@ -92,7 +92,7 @@ function LigneItem({ it, fait, surFait }) {
       <span class="ligne__icone"><Icone nom={a.icone} /></span>
       <span class="ligne__corps"><span class="ligne__titre" style="display:block">{a.nom} · {it.minutes} min</span>
         <span class="ligne__desc">{it.heure.replace(':', ' h ')} · {nomsJours(it.jours)}</span></span>
-      {surFait && (fait ? <span class="ligne__fin" style="color:#2e9d5b"><Icone nom="verifie" /></span>
+      {surFait && (fait ? <span class="ligne__fin" style="color:var(--reussite)"><Icone nom="verifie" /></span>
         : <button class="bouton bouton--petit bouton--contour" onClick={surFait}>Fait</button>)}
     </div>
   );
@@ -230,7 +230,7 @@ export function Rappels() {
   return (
     <div class="page">
       <p class="ligne__desc" style="margin:0 4px 10px">C'est toi qui choisis tes moments avec Dieu. Chaque jour peut être différent : ajoute, modifie ou supprime tes rappels selon ton programme.</p>
-      {msg && <section class="carte bloc" style="border:2px solid #2e9d5b"><p style="margin:0"><Icone nom="verifie" /> {msg}</p></section>}
+      {msg && <section class="carte bloc" style="border:2px solid var(--reussite)"><p style="margin:0"><Icone nom="verifie" /> {msg}</p></section>}
       <div class="liste">
         {items.map((it) => (
           <div class="carte ligne">

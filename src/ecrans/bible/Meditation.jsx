@@ -100,7 +100,7 @@ function MeditationPaul({ f, journee }) {
     finContenu={<><p><b>Maintenant, prie ce passage.</b> Combien de temps as-tu ?</p><ChoixDuree j={f} mode={duree} choisir={setDuree} /></>}
     reprend direct={journee ? (dejaLu ? 1 : 0) : undefined}
     etapes={[
-      { nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><PassageCite reference={r} /></div> })), libre: <p class="ligne__desc">Il est court. Lis-le lentement, deux ou trois fois, et arrête-toi sur chaque mot.</p> },
+      { nom: 'Le passage du jour', blocs: passages.map((r) => ({ lire: { reference: r }, rendu: (x) => <div {...x}><div class="passage-du-jour"><PassageCite reference={r} /></div></div> })), libre: <p class="ligne__desc">Il est court. Lis-le lentement, deux ou trois fois, et arrête-toi sur chaque mot.</p> },
       ...etapesQuestions(QUESTIONS, rep, ecrire, lecon[0].nom),
       ...lecon,
       memoriser && { nom: 'Le verset à mémoriser', blocs: [{ lire: { reference: memoriser }, rendu: (x) => <div {...x}><CarteCitation reference={memoriser} /></div> }],
