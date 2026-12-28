@@ -45,7 +45,6 @@ export function JourPriere({ n, guide, courte }) {
   if (!j) return <div class="page"><p class="verset__attente">Chargement de la prière du jour…</p></div>;
   const lisibles = passagesLisibles(j.passage);
   const avecLecon = aLecon(j);
-  const decision = avecLecon ? j.lecon.paragraphes.find((x) => /^Ma décision\s*:/.test(x)) : null;
   const chapitres = chapitresDuPassage(j.passage);
   const suivant = ficheDeRang(rangFiche(num) + 1), suivantOk = suivant !== num && rangFiche(num) + 1 <= joursEcoules();
   const allerA = (a) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -56,23 +55,12 @@ export function JourPriere({ n, guide, courte }) {
         <p class="jp-titre-fixe">Prier comme Paul</p>
         <div class="theme-hero__texte"><span class="pastille pastille--or">{dateLongue(j.jour)}</span><h2>{j.titre}</h2></div>
       </div>
-      <button class="bouton bouton--or pj-haut" onClick={() => allerA('t-prier')}><Icone nom="priere" taille={20} /> Prier maintenant</button>
-      <PlanTheme etapes={[['t-comprendre', 'La leçon'], ['t-prier', 'Prière']]} />
+      {!avecLecon && <><button class="bouton bouton--or pj-haut" onClick={() => allerA('t-prier')}><Icone nom="priere" taille={20} /> Prier maintenant</button>
+      <PlanTheme etapes={[['t-comprendre', 'La leçon'], ['t-prier', 'Prière']]} /></>}
       {avecLecon ? (
-      // Le jour a sa leçon : on arrive ici après la méditation. On relit le passage et sa décision, puis on prie.
-      <section id="t-comprendre" class="theme-etape">
-        <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> La leçon du jour</h2>
-        <div class="carte bloc theme-etape__corps">
-          <p class="theme-etape__intertitre">Le passage du jour</p>
-          {passageMedite(j).map((r) => <PassageCite reference={r} />)}
-          <details class="jp-lecon"><summary>Relire la leçon : {j.lecon.titre}</summary>
-            <div class="meditation__texte"><TexteLecon f={j} va={() => ({})} /></div></details>
-          {decision && <><p class="theme-etape__intertitre">Ma décision du jour</p><p>{decision.replace(/^Ma décision\s*:\s*/, '')}</p></>}
-          <p class="ligne__desc">Pour aller plus loin, ta prière suit tout le passage : <TexteRefs texte={j.passage} />.</p>
-          <a class="bouton bouton--contour jp-lire__bouton" href={num === (numeroDuJour() || 1) ? '#/bible/meditation' : '#/priere/lecon/' + num}>
-            <Icone nom="ampoule" taille={18} /> Revoir la méditation</a>
-        </div>
-      </section>
+      // Le jour a sa leçon : cette page sert à prier. La méditation a son propre écran, on ne la répète pas ici ;
+      // la leçon et la décision restent à portée de main, repliées sous le bouton de prière.
+      null
       ) : (
       <section id="t-comprendre" class="theme-etape">
         <h2 class="theme-etape__titre"><span class="theme-etape__num">1</span> La leçon du jour</h2>
@@ -94,6 +82,12 @@ export function JourPriere({ n, guide, courte }) {
           <button class="bouton bouton--or demarrer-priere__go" onClick={() => setPriere({ mode })}><Icone nom="lecture" taille={20} /><span class="demarrer-priere__go-txt">Prier maintenant<small>Un point à la fois, à voix haute si tu peux</small></span></button>
           <button class="lien pj-reglages" onClick={() => setPriere({ mode, cartes: true })}>Choisir le temps par point et la voix</button>
         </section>
+        {avecLecon && <details class="carte bloc jp-lecon"><summary>Lire le passage et la leçon</summary>
+          {passageMedite(j).map((r) => <PassageCite reference={r} />)}
+          <h3>{j.lecon.titre}</h3>
+          <div class="meditation__texte"><TexteLecon f={j} va={() => ({})} /></div>
+          <p class="ligne__desc">Ta prière suit tout le passage : <TexteRefs texte={j.passage} />.</p>
+        </details>}
         <section class="carte bloc jp-fin" style="margin-top:12px"><h3>Déclaration à redire dans la journée</h3><p>{j.declaration}</p></section>
         <blockquote class="passage-cite" style="margin-top:12px"><p class="theme-etape__intertitre" style="margin-top:0">Verset à garder en tête</p><p>« {j.verset.texte} »</p><span class="passage-cite__ref"><Icone nom="bible" taille={16} /> {j.verset.reference}</span></blockquote>
       </section>

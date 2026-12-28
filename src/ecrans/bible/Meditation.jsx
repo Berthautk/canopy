@@ -6,9 +6,11 @@ import { notifier } from '../../composants/Notification.jsx';
 import { usePassage, TextePassage, CarteCitation } from '../../composants/Verset.jsx';
 import { meditationDuJour } from '../../donnees/contenu.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
-import { ecrireReference } from '../../bible/references.js';
+import { ecrireReference, lireReference } from '../../bible/references.js';
 import { partager } from '../../outils/partage.js';
 import { compter } from '../../donnees/mesure.js';
+import { SeancePaul, ChoixDuree } from '../priere/PriereDuJour.jsx';
+import { cocherPas, placeDuPas } from '../../donnees/journee.js';
 import { numeroDuJour, suffixeTour, chargerJour, aLecon, passageMedite, texteLecon } from '../../donnees/priereDuJour.js';
 import { PassageCite } from '../priere/Priere.jsx';
 import { TexteLecon } from '../priere/LeconPaul.jsx';
@@ -34,12 +36,12 @@ const cleEtape = (id) => 'yeshaya:meditation-etape:' + id;
 
 // Quand le jour de « Prier comme Paul » a sa narration, la méditation se fait sur ce même passage (voir MeditationPaul).
 // Sinon, la méditation de la liste, comme avant.
-export function Meditation() {
+export function Meditation({ journee }) {
   const n = numeroDuJour() || 1;
   const [f, setF] = useState(undefined);
   useEffect(() => { let actif = true; chargerJour(n).then((x) => actif && setF(x || null)).catch(() => actif && setF(null)); return () => { actif = false; }; }, [n]);
   if (f === undefined) return <div class="page"><p class="verset__attente">Chargement de la méditation du jour…</p></div>;
-  return aLecon(f) ? <MeditationPaul f={f} /> : <MeditationListe />;
+  return aLecon(f) ? <MeditationPaul f={f} journee={journee} /> : <MeditationListe />;
 }
 
 function MeditationListe() {
@@ -138,12 +140,19 @@ function MeditationListe() {
 
 // Méditation sur le passage du jour de « Prier comme Paul » : le passage (le même que « Ma prière »), les 7 questions,
 // la narration du jour comme explication, le défi, le verset du jour à mémoriser, puis la prière du jour.
-function MeditationPaul({ f }) {
+function MeditationPaul({ f, journee }) {
   const id = 'paul-' + f.jour, cle = id + suffixeTour(f.jour);   // cle : ce qui reste sur le téléphone, nouveau à chaque tour
   const titre = f.lecon.titre;
   const passages = passageMedite(f);
   const memoriser = f.verset_du_jour || f.verset?.reference;
-  const [etape, setEtapeBrute] = useState(() => { try { return +localStorage.getItem(cleEtape(cle)) || 0; } catch { return 0; } });
+  // On vient de lire ce même passage au premier pas de la journée : on ne le fait pas relire, on commence par les questions.
+  const net = (r) => { const x = r && lireReference(r); return x ? ecrireReference(x) : r; };
+  const dejaLu = journee && passages.length === 1 && net(passages[0]) === net(memoriser);
+  const [etape, setEtapeBrute] = useState(() => { let e = 0; try { e = +localStorage.getItem(cleEtape(cle)) || 0; } catch { /* stockage indisponible */ } return e || (dejaLu ? 1 : 0); });
+  const [duree, setDuree] = useState('courte'), [seance, setSeance] = useState(false);
+  const place = journee ? placeDuPas('meditation') : null;
+  // La méditation est finie : on prie tout de suite, ici même, sans repasser par la fiche du jour.
+  const prier = () => { cocherPas('verset'); cocherPas('meditation'); compter('priere-du-jour', id); setSeance(true); };
   const [q, setQ] = useState(0);
   const idVoix = id + ':' + etape;
   const va = useVoixActive(idVoix);
@@ -165,7 +174,7 @@ function MeditationPaul({ f }) {
   ][etape];
   return (
     <div class="page meditation">
-      <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={titre} sous={'Méditation du jour · ' + date} retour="bible" />
+      <Banniere image="/assets/photos/prier-colline-soleil.webp" titre={titre} sous={place ? `Ma journée avec Dieu · ${place.n} sur ${place.total}` : 'Méditation du jour · ' + date} retour="bible" />
       <ol class="meditation__etapes" aria-label="Étapes de la méditation">
         {ETAPES_PAUL.map((t, i) => <li class={i === etape ? 'actif' : i < etape ? 'fait' : ''} aria-current={i === etape ? 'step' : undefined}><span>{i + 1}</span>{t}</li>)}
       </ol>
@@ -217,14 +226,19 @@ function MeditationPaul({ f }) {
           {memoriser && <section class="meditation__bloc" {...va(0)}>
             <h3 style="margin:14px 4px 8px">Le verset à mémoriser</h3>
             <CarteCitation reference={memoriser} />
-            <a class="lien" href="#/jouer/memoriser" style="display:inline-block;margin:6px 4px 0">M'exercer à le mémoriser</a>
           </section>}
-          <a class="bouton bouton--or meditation__suite" href="#/priere/jour/aujourdhui" style="margin-top:14px"><Icone nom="priere" taille={18} /> Prier ce passage : ma prière du jour</a>
+          <section class="carte demarrer-priere">
+            <h3><Icone nom="priere" taille={22} /> Maintenant, prie ce passage</h3>
+            <ChoixDuree j={f} mode={duree} choisir={setDuree} />
+            <button class="bouton bouton--or demarrer-priere__go" onClick={prier}><Icone nom="lecture" taille={20} /><span class="demarrer-priere__go-txt">Prier maintenant<small>Un point à la fois, à voix haute si tu peux</small></span></button>
+          </section>
           <div class="verset__actions" style="justify-content:center;margin-top:12px">
             <button class="bouton bouton--contour bouton--petit" onClick={() => { setQ(0); setEtape(0); }}><Icone nom="rejouer" taille={18} /> Recommencer</button>
             <button class="bouton bouton--contour bouton--petit" onClick={() => partager({ titre, texte: `${titre}\nPassage du jour : ${passages.join(' ; ')}${f.defi ? '\n\nDéfi du jour : ' + f.defi : ''}`, chemin: 'bible/meditation' })}>
               <Icone nom="partager" taille={18} /> Partager</button>
+            {memoriser && <a class="bouton bouton--contour bouton--petit" href="#/jouer/memoriser"><Icone nom="etoile" taille={18} /> Mémoriser</a>}
           </div>
+          {seance && <SeancePaul j={f} mode={duree} fermer={() => setSeance(false)} retour="Revenir à la méditation" />}
         </>
       )}
     </div>

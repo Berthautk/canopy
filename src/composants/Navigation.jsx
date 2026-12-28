@@ -225,7 +225,9 @@ export function BarreOnglets({ actif }) {
   const lectureBible = r.segments[0] === 'bible' && r.segments[1] === 'lire';
   // L'écran d'accueil de la Bible montre déjà toutes ses rubriques : la petite barre n'y paraît pas (elle reste sur les pages intérieures).
   const accueilBible = r.segments[0] === 'bible' && !r.segments[1];
-  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && !lectureBible && !accueilBible && RUBRIQUES[onglet];
+  // Pendant la méditation, on avance étape par étape : pas de rubriques à côté pour se perdre.
+  const meditation = r.segments[0] === 'bible' && r.segments[1] === 'meditation';
+  const t = onglet && !SANS_PETITE_BARRE.includes(onglet) && !lectureBible && !accueilBible && !meditation && RUBRIQUES[onglet];
   const sub = t ? rubriqueDe(r.chemin, onglet) : null;
   // Rubrique allumée : celle de la page, sinon la première (page d'accueil de l'onglet).
   const allumee = sub ? sub[0] : t ? t.subs[0][0] : null;

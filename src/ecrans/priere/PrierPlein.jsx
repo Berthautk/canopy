@@ -1,7 +1,7 @@
 import { suggerer } from '../../donnees/suggestions.js';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { faitsJour, cocherPas, pasDuJour } from '../../donnees/journee.js';
-import { ficheDuJour } from '../../donnees/priereDuJour.js';
+import { ficheDuJour, numeroDuJour } from '../../donnees/priereDuJour.js';
 import { Icone, NomLogo } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { CarteCitation } from '../../composants/Verset.jsx';
@@ -274,9 +274,13 @@ function VersetBas({ v }) {
   );
 }
 
-// Fin de prière, d'après la maquette : merci, mes sujets, que faire ensuite.
-function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, retour, finExtra, total, recommencer }) {
+// Fin de prière : une seule chose à faire (terminer). Le reste attend, replié, plus bas.
+function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, partage, priereFinale, finExtra, recommencer }) {
   const [tousSujets, setTousSujets] = useState(false);
+  useSignal(faitsJour); useSignal(ficheDuJour);
+  // La prière du jour termine « Ma journée avec Dieu » : on le dit clairement, et le seul grand bouton ramène à l'accueil.
+  const pas = pasDuJour().pas, finie = id === 'paul-' + numeroDuJour() && pas.length > 0 && pas.every(([x]) => faitsJour.valeur.includes(x));
+  const rentrer = () => { fermer(); if (finie) aller('accueil'); };
   return (
     <div class="prier-plein ps ps--fin" role="dialog" aria-modal="true" aria-label="Prière terminée">
       <header class="ps-tete">
@@ -295,38 +299,33 @@ function FinPriere({ versetBas, refs = [], id, titre, sujets, fermer, suivant, p
         </section>
         <section class="ps-fin-carte">
           <span class="ps-fin-carte__ok"><Icone nom="verifie" taille={26} /></span>
-          <div><b>Ta prière est terminée !</b><small>Confie tes sujets à Dieu et continue de lui faire confiance.</small></div>
-          <button class="ps-fin-carte__rejouer" onClick={recommencer}><Icone nom="rejouer" taille={20} /> Reprendre la prière</button>
+          <div><b>{finie ? 'Ta journée avec Dieu est terminée.' : 'Ta prière est terminée !'}</b><small>{finie ? "C'est tout pour aujourd'hui. Va en paix, vis ce que tu as prié, et à demain !" : 'Reste dans la paix, vis ce que tu as prié et attends la réponse de Dieu avec foi.'}</small></div>
         </section>
         {priereFinale && <p class="ps-fin-priere"><em>{priereFinale}</em></p>}
-        <div class="ps-fin-titre"><h2>Mes sujets de prière</h2><a class="ps-ajouter" href="#/priere/journal?nouveau=1" onClick={fermer}><Icone nom="ajouter" taille={16} /> Ajouter un sujet</a></div>
-        <ul class="ps-fin-sujets">
-          {(tousSujets ? sujets : sujets.slice(0, 3)).map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
-        </ul>
-        {sujets.length > 3 && <button class="ps-fin-tous" onClick={() => setTousSujets(!tousSujets)}>{tousSujets ? 'Voir moins' : `Voir les ${sujets.length} sujets priés`}</button>}
-        {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
-        {finExtra}
-        <div class="ps-fin-tuiles">
-          <a href="#/priere/journal?nouveau=1" onClick={fermer}><img src="/assets/maquette/ic-journal.webp" alt="" /><b>Écrire mes notes spirituelles</b></a>
-          <a href="#/priere/journal" onClick={fermer}><Icone nom="grandir" taille={30} /><b>Noter une réponse de Dieu</b></a>
-          <a href="#/evangeliser/temoignage" onClick={fermer}><Icone nom="trophee" taille={30} /><b>Partager un témoignage</b></a>
-        </div>
-        <button class="mq-bouton ps-fin-amen" onClick={fermer}>Amen, terminer</button>
-        <SuiteJournee fermer={fermer} />
-        <section class="ps-maintenant">
-          <Icone nom="ampoule" taille={30} />
-          <div><b>Et maintenant ?</b><small>Reste dans la paix, vis ce que tu as prié et attends la réponse de Dieu avec foi.</small></div>
-          <a class="ps-maintenant__bouton" href="#/priere" onClick={fermer}><Icone nom="bible" taille={18} /> Voir d'autres prières</a>
-        </section>
+        <button class="mq-bouton ps-fin-amen" onClick={rentrer}>{finie ? "Amen, revenir à l'accueil" : 'Amen, terminer'}</button>
+        {!finie && <SuiteJournee fermer={fermer} />}
         {suivant && <a class="ps-lien ps-lien--centre" href={suivant.lien} onClick={fermer}>Sujet suivant : {suivant.titre}</a>}
-        <PlusLoin titre={titre} id={id} fermer={fermer} />
-        <button class="ps-lien ps-lien--centre" onClick={fermer}>{retour}</button>
+        {finExtra}
+        {versetBas ? <><h2 class="ps-fin-verset-titre">Verset à garder en tête</h2><VersetBas v={versetBas} /></> : refs[0] && <><h2 class="ps-fin-verset-titre">Verset d'encouragement</h2><CarteCitation reference={refs[0]} /></>}
+        {/* Tout le reste est facultatif : replié, pour que la fin soit une vraie fin. */}
+        <details class="ps-fin-plus"><summary>Si tu veux aller plus loin <Icone nom="chevron" taille={20} /></summary>
+          <button class="ps-lien ps-lien--centre" onClick={recommencer}><Icone nom="rejouer" taille={18} /> Reprendre la prière</button>
+          <ul class="ps-fin-sujets">
+            {(tousSujets ? sujets : sujets.slice(0, 3)).map((x) => <li><span class="ps-fin-coche"><Icone nom="verifie" taille={14} /></span><span>{x.titre || court(x.texte, 64)}</span></li>)}
+          </ul>
+          {sujets.length > 3 && <button class="ps-fin-tous" onClick={() => setTousSujets(!tousSujets)}>{tousSujets ? 'Voir moins' : `Voir les ${sujets.length} sujets priés`}</button>}
+          <div class="ps-fin-tuiles">
+            <a href="#/priere/journal?nouveau=1" onClick={fermer}><img src="/assets/maquette/ic-journal.webp" alt="" /><b>Écrire mes notes ou un sujet</b></a>
+            <a href="#/priere/journal" onClick={fermer}><Icone nom="grandir" taille={30} /><b>Noter une réponse de Dieu</b></a>
+            <a href="#/evangeliser/temoignage" onClick={fermer}><Icone nom="trophee" taille={30} /><b>Partager un témoignage</b></a>
+          </div>
+          <PlusLoin titre={titre} id={id} fermer={fermer} />
+        </details>
       </div>
     </div>
   );
 }
 
-// Fin de prière : ne pas laisser la personne devant un écran vide. Un enseignement, une autre prière, la Bible.
 // Après la prière : la suite de « Ma journée avec Dieu », s'il reste un pas à faire.
 function SuiteJournee({ fermer }) {
   useSignal(faitsJour); useSignal(ficheDuJour);

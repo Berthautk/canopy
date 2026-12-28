@@ -131,6 +131,7 @@ mark { background: var(--or); color: inherit; border-radius: 3px; padding: 0 1px
 .montrer__actions { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); }
 .montrer__actions button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 62px; justify-content: center; border-radius: 14px;
   background: rgba(255,255,255,.12); color: #fff; font-size: .8rem; }
+.montrer .montrer__suite { position: relative; align-self: center; flex: none; margin: 10px 16px calc(26px + env(safe-area-inset-bottom)); }
 .montrer__actions .actif svg { fill: #fff; }
 
 /* ===== Écran 24 : ressources ===== */
@@ -309,3 +310,6 @@ button.selecteur { font: inherit; cursor: pointer; }
 .meditation__texte > .pastille { align-self: start; justify-self: start; width: fit-content; }
 .jp-lecon .meditation__texte { display: flex; flex-direction: column; padding-top: 6px; }
 .meditation__une-question .pastille { justify-self: start; margin: 0; }
+/* Premier pas de la journée : sur un petit téléphone, le verset reste entier au-dessus du bouton. */
+.montrer--journee .montrer__centre { min-height: 0; overflow-y: auto; justify-content: safe center; }
+@media (max-height: 640px) { .montrer--journee .montrer__texte { font-size: 20px; } .montrer--journee .montrer__centre { gap: 10px; } }

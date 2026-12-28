@@ -29,6 +29,13 @@ export const cocherPas = (id) => {
 export const journeeDejaFinie = () => { try { return !!localStorage.getItem(CLE_FINIE); } catch { return false; } };
 export const noterJourneeFinie = () => { try { localStorage.setItem(CLE_FINIE, aujourdhui()); } catch { /* stockage indisponible */ } };
 
+// Le pas qui vient après celui-ci, pour que chaque écran de la journée mène au suivant sans repasser par l'accueil.
+export const VERBES = { verset: 'lire', meditation: 'méditer', priere: 'prier', lecon: 'apprendre' };
+export function placeDuPas(id) {
+  const { pas } = pasDuJour(), k = pas.findIndex((x) => x[0] === id);
+  return { n: k + 1, total: pas.length, suivant: k < 0 ? null : pas[k + 1] || null };
+}
+
 const estFaitNiveau = (x, lus, p) => (x.type === 'nc' ? (p.faits || []).includes(x.n) : x.type === 'dj' ? (p.dj || []).includes(x.n) : lus.includes(x.id));
 
 // Les trois pas du jour : [id, lien, icône, titre, description]. Le niveau et la leçon suivent la personne.
@@ -45,11 +52,11 @@ export function pasDuJour() {
   const avecLecon = aLecon(f);
   const pas = (avecLecon ? [
     // Jour qui a sa narration : lire (le verset), méditer (le passage, puis la leçon), prier (le même passage).
-    ref && ['verset', '#/' + cheminMontrer(ref), 'bible', 'Le verset du jour', ecrireReference(ref)],
-    ['meditation', '#/bible/meditation', 'ampoule', 'Méditation du jour', f.lecon.titre],
+    ref && ['verset', '#/' + cheminMontrer(ref) + '?journee=1', 'bible', 'Le verset du jour', ecrireReference(ref)],
+    ['meditation', '#/bible/meditation?journee=1', 'ampoule', 'Méditation du jour', f.lecon.titre],
     tp && ['priere', '#/priere/jour/aujourdhui', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
   ] : [
-    ref && ['verset', '#/' + cheminMontrer(ref), 'bible', 'Le verset du jour', ecrireReference(ref)],
+    ref && ['verset', '#/' + cheminMontrer(ref) + '?journee=1', 'bible', 'Le verset du jour', ecrireReference(ref)],
     tp && ['priere', '#/priere/jour/aujourdhui', 'priere', 'Ma prière', dateLongue(numeroDuJour() || 1) + ' · ' + tp.titre],
     lecon && ['lecon', lienDe(lecon), 'ampoule', 'Ma leçon', lecon.titre],
   ]).filter(Boolean);

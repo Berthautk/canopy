@@ -1636,3 +1636,12 @@ section.ac2-tete, .acn .ac2-tete, .me-profil { background: linear-gradient(120de
 .cp-accueil .cp-encourage { margin: 0; }
 .cp-nous { margin-top: 14px; }
 .cp-accueil .mq-bouton { width: 100%; box-sizing: border-box; }
+
+/* Fin de prière : le facultatif est replié. */
+.ps-fin-plus { border-top: 1px solid var(--bord); padding-top: 6px; }
+.ps-fin-plus > summary { min-height: 48px; display: flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; list-style: none; font-weight: 700; color: var(--accent-texte); }
+.ps-fin-plus > summary::-webkit-details-marker { display: none; }
+.ps-fin-plus > summary svg { transform: rotate(90deg); }
+.ps-fin-plus[open] > summary svg { transform: rotate(-90deg); }
+.ps-fin-plus[open] { display: grid; gap: 12px; }
+.ps-fin-amen { justify-self: center; }

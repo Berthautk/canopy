@@ -205,7 +205,7 @@ function Ecran({ r }) {
     if (b === 'ressources') return <Ressources />;
     if (b === 'sujets') return <Sujets id={c} />;
     if (b === 'chemin') return <Chemin etape={c} />;
-    if (b === 'meditation') return <Meditation />;
+    if (b === 'meditation') return <Meditation journee={r.params.journee === '1'} />;
     if (b === 'plan') return <Plan jourVu={r.params.jour || ''} />;
   }
   const v = A_VENIR[a];
@@ -240,7 +240,7 @@ export function App() {
   // Mode « Montrer » : plein écran, sans en-tête ni onglets.
   if (r.segments[0] === 'montrer') {
     const [, code, c, v] = r.segments;
-    return <><Montrer code={code} c={c} v={v} /><Notification /><EcranDiscret /></>;
+    return <><Montrer code={code} c={c} v={v} journee={r.params.journee === '1'} /><Notification /><EcranDiscret /></>;
   }
 
   return (
