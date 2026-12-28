@@ -44,7 +44,7 @@ function MonProchain() {
       <small>{choisi ? 'Mon prochain jeûne' : etat.jeunes?.length ? 'Prochain jeûne proposé' : 'Premier jeûne proposé'}</small>
       <h2>{date === auj ? 'Aujourd\'hui' : maj(long(date))}</h2>
       {fait && <p>Tu as jeûné aujourd'hui. Que Dieu te rencontre.</p>}
-      <a class="jn-rythme" href="#/priere/jeune/rythme">{palier.titre.split(' : ')[1] ? maj(palier.titre.split(' : ')[1]) : palier.titre} ›</a>
+      <a class="jn-rythme" href="#/priere/jeune/rythme">{palier.titre.split(' : ')[1] ? maj(palier.titre.split(' : ')[1]) : palier.titre}</a>
       <div class="jn-boutons">
         {!fait && <a class="jn-or" href="#/priere/jeune/aujourdhui">Je jeûne aujourd'hui</a>}
         <button type="button" aria-expanded={choix} onClick={() => setChoix(!choix)}>{choisi ? 'Changer de jour' : 'Choisir mon jour'}</button>
@@ -56,7 +56,7 @@ function MonProchain() {
 export function Jeune() {
   return (
     <div class="page mq jn">
-      <section class="mq-prierehero ba-hero jn-hero"><img src={P('prier-eglise-genoux')} alt="" /><div><h1>Jeûne</h1><p>Se détacher du monde pour s'attacher à Dieu.</p></div></section>
+      <section class="mq-prierehero ba-hero jn-hero"><img src={P('prier-eglise-genoux')} alt="" /><div><p>Se détacher du monde pour s'attacher à Dieu.</p></div></section>
       <MonProchain />
       <Sante />
       <section class="pj-bloc">
@@ -64,7 +64,7 @@ export function Jeune() {
         <nav class="jn-buts" aria-label="Les enseignements sur le jeûne">
           {BUTS.map(([id, t]) => [ENSEIGNEMENTS.find((x) => x.id === id), t]).filter(([e]) => e).map(([e, t]) => <a href={'#/grandir/enseignement/' + e.id} aria-label={`${t}. ${e.titre}, ${e.lecture_minutes} minutes de lecture`}><img src={e.image} alt="" loading="lazy" /><b>{t}</b></a>)}
         </nav>
-        <a class="jn-suite" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>Voir aussi : intercéder, veiller ›</a>
+        <a class="jn-suite" href={'#/grandir/serie/maturite-1/' + GROUPE_JEUNE}>Voir aussi : intercéder, veiller</a>
       </section>
       <section class="pj-bloc">
         <h2 class="mq-titre">Bien jeûner</h2>
@@ -124,7 +124,7 @@ export function JourDeJeune() {
         <h2 class="mq-titre">Ma journée</h2>
         {MOMENTS.map(([m, lien, action], i) => { const x = C.jour.find((y) => y.moment === m), ok = (e.faits || []).includes(i); return (
           <article class="jn-moment"><button type="button" aria-pressed={ok} aria-label={m + ' : fait'} onClick={() => cocherMoment(i)}><i>{ok && <Icone nom="verifie" taille={20} />}</i></button>
-            <div><b>{m}</b><p><TexteRefs texte={x?.texte || ''} /></p><a href={lien}>{action} ›</a></div></article>); })}
+            <div><b>{m}</b><p><TexteRefs texte={x?.texte || ''} /></p><a href={lien}>{action}</a></div></article>); })}
       </section>
       <a class="jn-sante" href="#/priere/jeune/sante"><Icone nom="coeur" taille={28} /><span><b>Vertiges, tremblements, grande faiblesse ?</b><small>Arrête-toi et mange un peu. Ce n'est pas un échec.</small></span><Icone nom="chevron" taille={20} /></a>
       <div class="jn-boutons"><button type="button" class="jn-or" onClick={() => finirJeune('termine')}>J'ai terminé mon jeûne</button><button type="button" onClick={() => finirJeune('arrete')}>Je m'arrête là</button></div>

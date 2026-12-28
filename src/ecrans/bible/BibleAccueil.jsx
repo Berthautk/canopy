@@ -15,7 +15,7 @@ import { reglages } from '../../donnees/reglages.js';
 import { SUJETS } from '../../donnees/contenu.js';
 import { ficheDuJour, ficheAujourdhui, aLecon, passageMedite } from '../../donnees/priereDuJour.js';
 
-const Titre = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte} ›</a>}</div>;
+const Titre = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte}</a>}</div>;
 const Ligne = ({ lien, image, titre, texte, children }) => (
   <a class="mq-ligne" href={lien}><Vignette image={image} /><span><b>{titre}</b><small>{texte}</small>{children}</span><Icone nom="chevron" taille={20} /></a>);
 
@@ -45,7 +45,7 @@ function MaLecture() {
       : { quand: 'Par où commencer ?', titre: "L'Évangile de Jean", sous: `${PAR_CODE.JHN.chapitres.length} chapitres · Découvre qui est Jésus`, bouton: 'Commencer', lien: '#/bible/lire/JHN/1', ecoute: '#/bible/lire/JHN/1?ecouter=1' };
   return (
     <section class="pj ba-lecture" aria-label={c.quand}>
-      <img src="/assets/photos/bible-ouverte-table.webp" alt="" />
+      <img class="pj__photo" src="/assets/photos/bible-ouverte-table.webp" alt="" />
       <p class="pj__quand">{c.quand}</p>
       <h2>{c.titre}</h2>
       <p class="pj__passage">{c.sous.charAt(0).toUpperCase() + c.sous.slice(1)}</p>
@@ -104,7 +104,7 @@ export function BibleAccueil() {
     <div class="page mq bible-accueil">
       <section class="mq-prierehero ba-hero">
         <img src="/assets/photos/bible-vieil-homme.webp" alt="" />
-        <div><h1>Bible</h1><p>Dieu te parle<br />par sa Parole.</p></div>
+        <div><p>Dieu te parle<br />par sa Parole.</p></div>
       </section>
       <Chercher />
       <MaLecture />

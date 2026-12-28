@@ -15,6 +15,8 @@ import { useVoixActive } from '../../composants/Ecouter.jsx';
 import { lireAVoixHaute, voix, pauseVoix, reprendreVoix, arreterVoix, decrireVoix, positionVoix, reprendreDepuisMemoire } from '../../audio/voix.js';
 import { plan, basculerLu, etapesPortee, clesDuChapitre, bilan as bilanPlan } from '../../bible/plans.js';
 import { reglages, modifierReglages } from '../../donnees/reglages.js';
+import { pasDuJour } from '../../donnees/journee.js';
+import { ficheDuJour } from '../../donnees/priereDuJour.js';
 import { arretFinChapitre } from '../../audio/sommeil.js';
 import { PresentationLivre } from './Presentation.jsx';
 
@@ -107,7 +109,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   // Quand la voix lit ce chapitre, on la relance au verset qui est maintenant en haut de l'écran.
   const lacherBarre = () => {
     if (voix.valeur.id !== `bible-${code}-${c}`) return;
-    const haut = (document.querySelector('.sous-titre--lecture')?.getBoundingClientRect().bottom || 0) + 40;
+    const haut = (document.querySelector('.entete')?.getBoundingClientRect().bottom || 0) + 40;
     for (const el of document.querySelectorAll('.lecture [data-voix]')) { if (el.getBoundingClientRect().bottom > haut) { lireAVoixHaute(`bible-${code}-${c}`, blocsLectureRef.current, +el.dataset.voix || 0); break; } }
   };
   const blocsLectureRef = useRef([]);
@@ -153,7 +155,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         else lireAVoixHaute(id, b, document.documentElement.scrollTop > 200 ? versetVisible() || 0 : 0);
         decrireVoix(location.hash, ecrireReference({ code, c }));
       },
-      refVoix: (i) => { const ab = livre ? livre.abr[0][0].toUpperCase() + livre.abr[0].slice(1) : ''; return i > 0 ? `${ab} ${c}:${i}` : ecrireReference({ code, c }); },
+      refVoix: (i) => { const ab = livre ? livre.abr[0][0].toUpperCase() + livre.abr[0].slice(1) : ''; return ab + ' ' + c + (i > 0 ? ':' + i : ''); },
       montrerVerset: (i) => document.querySelector(`.lecture [data-voix="${i}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }),
     };
   }, [code, c, version, !!chap]);
@@ -177,9 +179,11 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   }, [chap, vise]);
 
   // Plan de lecture : clés du plan pour ce chapitre, étapes du jour, étape suivante.
+  useSignal(ficheDuJour);
   const vx = useSignal(voix), pl = useSignal(plan), rg = useSignal(reglages);
   const clesPlan = clesDuChapitre(pl, code, c, portee), dejaLu = clesPlan.length > 0 && clesPlan.every((k) => pl.lus.includes(k));
   const etapes = pl && depuisPlan ? etapesPortee(pl, portee) : [];
+  const lusPlan = etapes.filter((x) => x.lu).length;
   const iEtape = etapes.findIndex((x) => x.code === code && x.c === c);
   const etapeSuivante = iEtape >= 0 ? etapes.slice(iEtape + 1).find((x) => !x.lu) || etapes[iEtape + 1] : null;
   const lienEtape = (x, ecoute) => `bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;
@@ -225,6 +229,9 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   }, [vx.termine, vx.id]);
   const blocsLecture = chap ? [{ texte: (code === 'PSA' ? ecrireReference({ code, c }) : ecrireReference({ code, c }).replace(/ (\d+)$/, ', chapitre $1')) + '.' }, ...chap.map((t) => ({ texte: (t || '').replace(/\n/g, ' ') }))] : [];
   blocsLectureRef.current = blocsLecture;
+  // Le verset du jour, celui de « Ma journée avec Dieu », est coloré dans le texte. Le surlignage choisi par la personne passe avant.
+  const vj = lireReference(pasDuJour().pas.find((x) => x[0] === 'verset')?.[4] || '');
+  const duJour = (v) => !!vj && vj.code === code && vj.c === c && v >= vj.v && v <= (vj.fin || vj.v);
   if (!livre) return <div class="page"><p>Livre inconnu.</p></div>;
   const prec = voisin(code, c, -1), suiv = voisin(code, c, 1);
   const cle = sel ? cleVerset(code, c, sel) : null;
@@ -253,16 +260,19 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         <BarreChapitre lacher={lacherBarre} key={code + c} />
       </div>
       <article class="page lecture__texte" lang={langue}>
-        {depuisPlan && iEtape >= 0 && <div class="plan-bandeau"><Icone nom="calendrier" taille={16} /> {portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture · jour ' + portee.slice(5) : 'Plan de lecture · jour ' + bilanPlan(pl).jour} · lecture {iEtape + 1} sur {etapes.length}{etapes[iEtape].theme ? ' · ' + etapes[iEtape].theme : ''}</div>}
+        {depuisPlan && iEtape >= 0 && <div class="plan-ligne">
+          <p><b>{portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture, jour ' + portee.slice(5) : 'Lecture du jour'}</b><span>{lusPlan} chapitre{lusPlan > 1 ? 's' : ''} sur {etapes.length}</span></p>
+          <i aria-hidden="true"><u style={{ width: (lusPlan / etapes.length) * 100 + '%' }} /></i>
+          {etapes[iEtape].theme && <small>{etapes[iEtape].theme}</small>}</div>}
         {c === 1 && <PresentationLivre code={code} />}
-        <h2 class="lecture__titre">{ecrireReference({ code, c })}</h2>
+        <h2 class="lecture__titre lu-seul">{ecrireReference({ code, c })}</h2>
         {erreur && <p class="verset__erreur">{erreur}</p>}
         {!chap && !erreur && <p class="verset__attente">Chargement…</p>}
         {chap && chap.map((t, i) => {
           if (!t) return null;
           const v = i + 1, k = cleVerset(code, c, v), an = notes[k] || {};
           return (
-            <p id={'v' + v} {...va(v)} class={'v' + (sels.includes(v) ? ' v--sel' : '') + (an.couleur ? ' v--surligne' : '')} style={an.couleur ? { background: COULEURS[an.couleur] } : undefined}
+            <p id={'v' + v} {...va(v)} class={'v' + (sels.includes(v) ? ' v--sel' : '') + (an.couleur ? ' v--surligne' : duJour(v) ? ' v--jour' : '')} style={an.couleur ? { background: COULEURS[an.couleur] } : undefined}
               onClick={() => { if (appui.current === 'fait') { appui.current = null; return; } basculer(v); setPalette(false); setNote(null); }}
               onTouchStart={() => debutAppui(v)} onTouchEnd={finAppui} onTouchMove={finAppui}
               role="button" tabIndex={0} aria-pressed={sels.includes(v)} onKeyDown={(e) => e.key === 'Enter' && basculer(v)}>

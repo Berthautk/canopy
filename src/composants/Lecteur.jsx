@@ -1,6 +1,6 @@
 import { toChildArray } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { Icone } from './Icone.jsx';
+import { Icone, FlammeJour } from './Icone.jsx';
 import { useConcentre, useRetourFerme, garderProgres, lireProgres, effacerProgres } from './PileCartes.jsx';
 import { voix, lireAVoixHaute, pauseVoix, reprendreVoix, arreterVoix, vitesseVoix, VITESSES_VOIX, reprendreDepuisMemoire, positionVoix } from '../audio/voix.js';
 import { useSignal } from '../outils/signal.js';
@@ -33,17 +33,40 @@ export function Couverture({ image, haut, titre, sous, children, principal, seco
 }
 
 // Le cadre commun à toutes les leçons et à toutes les prières : l'avancement, « Retour », le nom de l'étape, la croix.
-export function TetePas({ total, n, nom, sous, retour, fermer, etiquette = 'Fermer' }) {
+// « menu » (facultatif) : [[texte, icône, action]…], ouvert par le bouton rond placé à côté de la croix.
+export function TetePas({ total, n, nom, sous, retour, fermer, etiquette = 'Fermer', menu }) {
+  const [ouvert, setOuvert] = useState(false);
   return (
     <>
       <div class={'pas-traits' + (total > 24 ? ' pas-traits--barre' : '')} aria-hidden="true">
         {total > 24 ? <b><i style={{ width: ((n + 1) / total) * 100 + '%' }} /></b> : Array.from({ length: total }, (_, k) => <i class={k <= n ? 'on' : ''} />)}</div>
       <div class="pas-tete">
         <button type="button" class="pas-rond" onClick={retour} aria-label="Retour"><Icone nom="retour" taille={22} /></button>
-        <span class="pas-tete__ou"><b>{nom}</b><small>{sous}</small></span>
+        <span class="pas-tete__ou"><b>{nom}</b>{sous && <small>{sous}</small>}</span>
+        {menu?.length > 0 && <button type="button" class="pas-rond" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert} aria-label="Plus d'options"><Icone nom="points" taille={22} /></button>}
         <button type="button" class="pas-rond" onClick={fermer} aria-label={etiquette}><Icone nom="fermer" taille={22} /></button>
+        {ouvert && <>
+          <div class="en-menu__fond" onClick={() => setOuvert(false)} />
+          <div class="en-menu pas-menu" role="menu">{menu.map(([t, ic, f]) => <button type="button" role="menuitem" onClick={() => { setOuvert(false); f(); }}><Icone nom={ic} taille={20} /> {t}</button>)}</div>
+        </>}
       </div>
     </>);
+}
+
+// Le temps de prière tourne autour de la flamme. On touche la flamme pour mettre le temps en pause, et encore pour reprendre.
+// « part » : le temps déjà passé pour ce sujet, de 0 à 1. Sans temps choisi, l'anneau reste vide.
+export function FlammeTemps({ part = 0, pause, basculer, children }) {
+  const TOUR = 2 * Math.PI * 54, T = basculer ? 'button' : 'div';
+  return (
+    <div class="ps-flamme">
+      <T class={'ps-flamme__rond' + (pause ? ' ps-flamme__rond--pause' : '')} {...(basculer ? { type: 'button', onClick: basculer, 'aria-label': pause ? 'Reprendre le temps' : 'Mettre le temps en pause' } : { 'aria-hidden': true })}>
+        <svg viewBox="0 0 116 116" fill="none" stroke-width="5" aria-hidden="true"><circle cx="58" cy="58" r="54" stroke="rgba(var(--blanc-rgb), .22)" />
+          {part > 0 && <circle class="ps-flamme__temps" cx="58" cy="58" r="54" stroke="var(--or-sur-prune)" stroke-linecap="round" stroke-dasharray={TOUR} stroke-dashoffset={TOUR * (1 - Math.min(1, part))} transform="rotate(-90 58 58)" />}</svg>
+        <FlammeJour taille={66} />
+        {pause && <i><Icone nom="lecture" taille={30} trait={2.6} /></i>}
+      </T>
+      <p class="ps-consigne" aria-live="polite">{children}</p>
+    </div>);
 }
 
 // Une leçon, une étape par écran : « Suivant », « Retour », « Écouter », et la croix pour fermer.

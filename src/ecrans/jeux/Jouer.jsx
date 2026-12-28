@@ -90,7 +90,7 @@ export function Jouer() {
     <div class="page mq jx">
       <section class="ac2-tete jx-tete">
         <img src="/assets/photos/banniere-jeux.webp" alt="" />
-        <div><h1>Jeux</h1><p>On s'amuse et on<br />retient la Parole.</p></div>
+        <div><p>On s'amuse et on<br />retient la Parole.</p></div>
       </section>
       <section class="pj-bloc"><h2 class="mq-titre">Choisis tes jeux</h2>
         <nav class="jx-blocs" aria-label="Choisis tes jeux">

@@ -16,7 +16,7 @@ a { color: inherit; text-decoration: none; }
 .page { padding: 0 12px calc(var(--barre-h) + 20px + env(safe-area-inset-bottom)); }
 
 /* ===== En-tête ===== */
-.entete { position: sticky; top: 0; z-index: 20; background: var(--degrade-bleu); color: var(--entete-texte);
+.entete { position: sticky; top: 0; z-index: 20; background: var(--degrade-prune); color: var(--blanc);
   padding-top: env(safe-area-inset-top); }
 .entete__ligne { height: 60px; display: grid; grid-template-columns: 48px 1fr 48px; align-items: center; padding: 0 4px; }
 .entete__btn { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--blanc); }
@@ -25,8 +25,8 @@ a { color: inherit; text-decoration: none; }
 .logo__embleme { width: 46px; height: 46px; flex: none; }
 :root[data-theme='sombre'] .logo-jour, :root:not([data-theme='sombre']) .logo-nuit { display: none; }
 .logo__nom { font-family: var(--police-titre); font-weight: 700; font-size: 23px; line-height: 1; }
-.logo__slogan { font-size: 9.5px; letter-spacing: .14em; color: var(--orange-sur-bleu); font-weight: 500; margin-top: 5px; white-space: nowrap; }
-.sous-titre { display: flex; align-items: center; gap: 6px; height: 46px; padding: 0 8px; background: var(--degrade-bleu);
+.logo__slogan { font-size: 9.5px; letter-spacing: .14em; color: var(--or-sur-prune); font-weight: 500; margin-top: 5px; white-space: nowrap; }
+.sous-titre { display: flex; align-items: center; gap: 6px; height: 46px; padding: 0 8px; background: var(--degrade-prune);
   border-top: 1px solid rgba(var(--blanc-rgb), .08); }
 .sous-titre h1 { color: var(--blanc); font-size: 17px; font-weight: 600; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
@@ -36,7 +36,7 @@ a { color: inherit; text-decoration: none; }
 .onglets { background: var(--principal); padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) 44px; gap: 2px; box-shadow: 0 -4px 16px rgba(var(--noir-rgb), .18); }
 .onglet { min-height: 56px; min-width: 0; padding: 3px 1px; display: flex; flex-direction: column; align-items: center;
-  justify-content: center; gap: 2px; color: var(--bleu-pale); font-family: var(--police-titre); font-weight: 500;
+  justify-content: center; gap: 2px; color: var(--lavande-pale); font-family: var(--police-titre); font-weight: 500;
   font-size: clamp(9.5px, 2.75vw, 11px); letter-spacing: -.02em; white-space: nowrap; }
 .onglet__ic { display: grid; place-items: center; width: min(56px, 100%); height: 30px; border-radius: 999px; }
 .onglet__lib { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; line-height: 1.25; }
@@ -44,7 +44,7 @@ a { color: inherit; text-decoration: none; }
 .onglet[aria-current='page'] .onglet__ic { background: var(--or); color: var(--sur-orange); }
 .onglet--plus { color: var(--blanc); }
 .sous-barre { background: var(--surface); border: 1.5px solid var(--contour); border-bottom: 0; border-radius: 20px 20px 0 0;
-  box-shadow: 0 -6px 22px rgba(var(--bleu-rgb), .1); user-select: none; -webkit-user-select: none; touch-action: pan-x; }
+  box-shadow: 0 -6px 22px rgba(var(--encre-rgb), .1); user-select: none; -webkit-user-select: none; touch-action: pan-x; }
 .sous-barre__poignee { display: grid; place-items: center; width: 100%; height: 18px; cursor: grab; touch-action: none; }
 .sous-barre__poignee i { width: 40px; height: 4px; border-radius: 9px; background: var(--bord); }
 .sous-barre--cache { background: transparent; border-color: transparent; box-shadow: none; }
@@ -101,7 +101,7 @@ a { color: inherit; text-decoration: none; }
 .pastille { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px;
   font-family: var(--police-titre); font-weight: 600; font-size: .8rem; }
 .pastille--or { background: var(--or); color: var(--sur-orange); }
-.pastille--ref { background: var(--creme-2); color: var(--bleu-nuit); }
+.pastille--ref { background: var(--creme-2); color: var(--encre); }
 :root[data-theme='sombre'] .pastille--ref { background: var(--surface-2); color: var(--accent-texte); }
 .etiquette-exemple { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .08em; padding: 2px 7px;
   border-radius: 6px; background: var(--creme-2); color: var(--orange-fonce); vertical-align: middle; }
@@ -125,7 +125,7 @@ a { color: inherit; text-decoration: none; }
 .ligne__fin { color: var(--texte-doux); flex: none; }
 
 /* Interrupteur */
-.inter { width: 52px; height: 30px; border-radius: 999px; background: var(--bleu-pale); position: relative; flex: none;
+.inter { width: 52px; height: 30px; border-radius: 999px; background: var(--lavande-pale); position: relative; flex: none;
   transition: background .2s; }
 .inter::after { content: ''; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%;
   background: var(--blanc); box-shadow: 0 1px 3px rgba(var(--noir-rgb), .25); transition: transform .2s; }
@@ -155,7 +155,7 @@ a { color: inherit; text-decoration: none; }
 /* ===== Avatar et profil ===== */
 .avatar { display: grid; place-items: center; border-radius: 50%; object-fit: cover; flex: none;
   border: 3px solid var(--or); background: var(--surface-2); }
-.avatar--vide { background: var(--creme-2); color: var(--bleu-nuit); font-family: var(--police-titre); font-weight: 700; }
+.avatar--vide { background: var(--creme-2); color: var(--encre); font-family: var(--police-titre); font-weight: 700; }
 :root[data-theme='sombre'] .avatar--vide { background: var(--surface-2); color: var(--accent-texte); }
 .champ { width: 100%; min-height: 46px; padding: 0 12px; border-radius: 10px; border: 1.5px solid var(--bord);
   background: var(--surface-2); color: var(--texte); font: inherit; }
@@ -201,7 +201,7 @@ a { color: inherit; text-decoration: none; }
 .maj-fenetre p { margin: 0 0 14px; color: var(--texte-doux); }
 
 .entete__cloche { position: relative; }
-.entete__pastille { position: absolute; top: 4px; right: 3px; min-width: 18px; height: 18px; padding: 0 4px; box-sizing: border-box; border-radius: 9px; background: var(--erreur); color: var(--sur-erreur); border: 2px solid var(--bleu-vif); font: 700 .68rem/14px var(--police-titre, sans-serif); text-align: center; font-style: normal; }
+.entete__pastille { position: absolute; top: 4px; right: 3px; min-width: 18px; height: 18px; padding: 0 4px; box-sizing: border-box; border-radius: 9px; background: var(--erreur); color: var(--sur-erreur); border: 2px solid var(--prune); font: 700 .68rem/14px var(--police-titre, sans-serif); text-align: center; font-style: normal; }
 
 /* Réactivité au toucher : pas de délai de double-toucher, et un retour visuel immédiat dès que le doigt touche. */
 html { touch-action: manipulation; }

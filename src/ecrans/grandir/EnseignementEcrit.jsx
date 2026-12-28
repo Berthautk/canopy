@@ -88,7 +88,7 @@ export function EnteteEns({ partage, menu }) {
   return (
     <header class="en-tete" ref={ref}>
       <button class="ps-btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={26} /></button>
-      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme class="en-tete__embleme" /><span><img class="logo__nom" src="/icons/yeshaya-nom-blanc.svg" alt="Yeshaya" width="556" height="98" /><small>L'Éternel est salut</small></span></a>
+      <a class="en-tete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Embleme carte class="en-tete__embleme" /><span><img class="logo__nom" src="/icons/yeshaya-nom-prune.svg" alt="Yeshaya" width="556" height="98" /><small>L'Éternel est salut</small></span></a>
       {partage ? <button class="ps-btn" onClick={partage} aria-label="Partager cet enseignement"><Icone nom="partager" taille={24} /></button> : <span class="ps-btn" />}
       {menu?.length ? <button class="ps-btn" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert} aria-label="Plus d'options"><Icone nom="points" taille={24} /></button> : <span class="ps-btn" />}
       {ouvert && <>

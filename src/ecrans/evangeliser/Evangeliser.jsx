@@ -80,7 +80,7 @@ export function Evangeliser() {
     <div class="page mq ev-accueil">
       <section class="ac2-tete ev-tete">
         <img src="/assets/photos/partager-conversation-boutique.webp" alt="" />
-        <div><h1>Évangéliser</h1><p>Parler de Jésus,<br />avec amour.</p></div>
+        <div><p>Parler de Jésus,<br />avec amour.</p></div>
       </section>
       <section class="ac2-carte">
         <small>À faire écouter · 2 minutes</small>

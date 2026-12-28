@@ -1,53 +1,31 @@
 import { jourTexte, leJour } from '../../outils/jour.js';
 import { Fermable } from '../../composants/Fermable.jsx';
- '../../composants/Fermable.jsx';
 import { Banniere } from '../../composants/Banniere.jsx';
- '../../composants/Banniere.jsx';
 import { useState, useEffect, useRef } from 'preact/hooks';
- 'preact/hooks';
 import { Icone, Vignette } from '../../composants/Icone.jsx';
- '../../composants/Icone.jsx';
 import { CarteCitation, usePassage, cheminLire } from '../../composants/Verset.jsx';
- '../../composants/Verset.jsx';
 import { ecrireReference } from '../../bible/references.js';
- '../../bible/references.js';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
- '../../composants/TexteRefs.jsx';
 import { BoutonLecture, BoutonTelecharger } from '../../composants/Audio.jsx';
- '../../composants/Audio.jsx';
 import { notifier } from '../../composants/Notification.jsx';
- '../../composants/Notification.jsx';
 import { SujetsACocher, blocsSujets } from './Veille.jsx';
- './Veille.jsx';
 import { SerieDeVeilles, SemaineDePriere, MesDernieresNotes } from './Veille.jsx';
- './Veille.jsx';
 import { statistiques } from '../../donnees/priere.js';
- '../../donnees/priere.js';
 import { numeroDuJour, themeDuJour, avantLeDebut, dateDuJour, dateLongue, joursEcoules, ficheDeRang, dejaPriee, dateLongueDuRang, jourDuMoisDuRang } from '../../donnees/priereDuJour.js';
- '../../donnees/priereDuJour.js';
 import { BarreEcoute, useVoixActive } from '../../composants/Ecouter.jsx';
- '../../composants/Ecouter.jsx';
 import { VEILLES, VEILLES_OUVERTES, veilleDuMoment, PRIERES, AUDIOS, A_UNE_LECON, POUR_QUELQUUN, chargerLeconPriere } from '../../donnees/contenu.js';
- '../../donnees/contenu.js';
 import { PrierPlein } from './PrierPlein.jsx';
 import { CartePriere, voixChoisie } from './PriereDuJour.jsx';
 import { pq, profilDe, commences, faitsDe, jourCourantPQ, etatJourPQ, debutCycleBloque } from '../../donnees/pourQuelquun.js';
 import { OUVERTURES, lienPQ } from '../../donnees/ouverturesPriere.js';
 import { lien, mesHeures, maFinDuJour, autreAujourdhui, prenomDe, direHeure, AUTRE } from '../../donnees/couple.js';
 import { prochaineNuit } from '../../donnees/nuit.js';
- './PrierPlein.jsx';
 import { effacerProgres, lireProgres } from '../../composants/PileCartes.jsx';
- '../../composants/PileCartes.jsx';
 import { LecteurConcentre, Couverture, repriseLecture } from '../../composants/Lecteur.jsx';
- '../../composants/Lecteur.jsx';
 import { aiPrie, noterPriere, journal, cleSujet, noterSujetPerso } from '../../donnees/priere.js';
- '../../donnees/priere.js';
 import { useSignal, useMemoire } from '../../outils/signal.js';
- '../../outils/signal.js';
 import { partager } from '../../outils/partage.js';
- '../../outils/partage.js';
 import { listeObjectifs } from '../../outils/typographie.js';
- '../../outils/typographie.js';
 
 // Écran 3 : prier maintenant, thèmes par catégorie, combat spirituel.
 export function Priere({ section = null }) {
@@ -59,29 +37,29 @@ export function Priere({ section = null }) {
   const enPriere = j.filter((r) => !r.exaucee).length, exaucees = j.length - enPriere;
   return (
     <div class={'page' + (section ? '' : ' mq')}>
-      {!section && <EnteteHero />}
       {!section && <>
+        <SemaineFlammes priees={priees} />
         <CartePriere />
         <MesPrieresEnCours />
         <section class="pj-bloc" aria-label="Choisis une prière">
           <TitreLien titre="Choisis une prière" />
-          {VEILLES_OUVERTES && <Bloc lien="#/priere/section/veilles" image="paysages/lever-soleil-collines" titre="Les veilles" texte="Prier à l'aube, à midi, le soir" />}
-          <Bloc lien="#/priere/couple" image={OUVERTURES['couple-31'].image} titre="Prier en couple" texte="Un jour, une prière, à deux" />
-          <Bloc lien="#/priere/pour-quelqu-un" image="priere/priere-pour-un-malade" titre="Prier pour un proche" texte="Maladie, foyer, enfant, emploi" />
-          <Bloc lien="#/priere/section/evangelisation" image="photos/prier-pour-un-ami" titre="Prier pour les perdus" texte="Avant d'évangéliser" />
-          <Bloc lien="#/priere/nuit" image="maquette/h-veille-femme" titre="Nuit de prière" texte={nuitCommencee() ? 'Ta nuit est commencée : continue' : 'Veiller avec Dieu, étape par étape'} />
-          <Bloc lien="#/priere/jeune" image="priere/mains-levees" titre="Jeûne" texte="Apprendre, choisir, commencer" />
-          <Bloc lien="#/priere/retraite" image="paysages/chemin-oliviers" titre="Retraite spirituelle" texte="Deux heures, une matinée ou une journée" />
-          <Bloc lien="#/priere/jours" image="photos/prier-colline-soleil" titre="Prier comme Paul" texte="Les prières des jours passés" />
-          <Bloc lien="#/priere/section/journal" image="photos/grandir-notes-lampe" titre="Mon journal de prière" texte={enPriere ? `${enPriere} sujet${enPriere > 1 ? 's' : ''} en prière` : 'Mes sujets, et les réponses de Dieu'} />
-          <Bloc lien="#/priere/demander" image="photos/prier-femme-bible-matin" titre="Demander la prière" texte="L'équipe prie pour toi" />
+          {VEILLES_OUVERTES && <Bloc lien="#/priere/section/veilles" icone="aube" titre="Les veilles" texte="Prier à l'aube, à midi, le soir" />}
+          <Bloc lien="#/priere/couple" icone="groupe" couleur="rose" titre="Prier en couple" texte="Un jour, une prière, à deux" />
+          <Bloc lien="#/priere/pour-quelqu-un" icone="prier-proche" couleur="prune" titre="Prier pour un proche" texte="Maladie, foyer, enfant, emploi" />
+          <Bloc lien="#/priere/section/evangelisation" icone="monde" titre="Prier pour les perdus" texte="Avant d'évangéliser" />
+          <Bloc lien="#/priere/nuit" icone="nuit" couleur="prune" titre="Nuit de prière" texte={nuitCommencee() ? 'Ta nuit est commencée : continue' : 'Veiller avec Dieu, étape par étape'} />
+          <Bloc lien="#/priere/jeune" icone="jeune" titre="Jeûne" texte="Apprendre, choisir, commencer" />
+          <Bloc lien="#/priere/retraite" icone="retraite" couleur="prune" titre="Retraite spirituelle" texte="Deux heures, une matinée ou une journée" />
+          <Bloc lien="#/priere/jours" icone="priere" titre="Prier comme Paul" texte="Les prières des jours passés" />
+          <Bloc lien="#/priere/section/journal" icone="journal" couleur="rose" titre="Mon journal de prière" texte={enPriere ? `${enPriere} sujet${enPriere > 1 ? 's' : ''} en prière` : 'Mes sujets, et les réponses de Dieu'} />
+          <Bloc lien="#/priere/demander" icone="demander-priere" couleur="prune" titre="Demander la prière" texte="L'équipe prie pour toi" />
         </section>
       </>}
       {section === 'veilles' && <>
         <p class="ligne__desc" style="margin:14px 4px 10px">Choisis ton heure. Chaque veille suit le Notre Père, un sujet à la fois.</p>
         {VEILLES.map((v) => { const ici = v.id === veilleDuMoment().id, prie = (priees[v.id] || []).some(estAujourdhui); return (
-          <Bloc lien={'#/priere/veille/' + v.id.slice(7)} image={v.image.replace(/^\/assets\/|\.webp$/g, '')} titre={v.titre} texte={prie ? "Priée aujourd'hui" : `${v.heures}${ici ? " · conseillée maintenant" : ''}`} fait={prie} ici={ici && !prie} />); })}
-        <Bloc lien="#/priere/nuit" image="maquette/h-veille-femme" titre="Nuit de prière" texte="Veiller avec Dieu, étape par étape" />
+          <Bloc lien={'#/priere/veille/' + v.id.slice(7)} icone="aube" titre={v.titre} texte={prie ? "Priée aujourd'hui" : `${v.heures}${ici ? " · conseillée maintenant" : ''}`} fait={prie} ici={ici && !prie} />); })}
+        <Bloc lien="#/priere/nuit" icone="nuit" couleur="prune" titre="Nuit de prière" texte="Veiller avec Dieu, étape par étape" />
       </>}
       {section === 'proche' && <>
       <h2 class="titre-section" id="p-proche">Prier pour un proche</h2>
@@ -132,20 +110,26 @@ export function Priere({ section = null }) {
   );
 }
 
-// « De quoi as-tu besoin ? » : les sept besoins concrets, en tête de la page Prière.
-function EnteteHero() {
+// Trois jours avant, aujourd'hui, trois jours après. Un jour prié : une flamme. Un jour sans prière : un rond neutre, sans reproche.
+function SemaineFlammes({ priees }) {
+  const pries = new Set(Object.values(priees).flat().map((x) => jourTexte(new Date(x))));
+  const jours = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + i - 3); return { d, ici: i === 3, passe: i < 3, prie: pries.has(jourTexte(d)) }; });
   return (
-    <section class="mq-prierehero">
-      <img src="/assets/maquette/h-priere-homme.webp" alt="" />
-      <div><h1>Prière</h1><p>Parle à Dieu,<br />Il t'écoute.</p><i aria-hidden="true" /></div>
-    </section>
-  );
+    <ol class="semaine-flammes" aria-label="Mes jours de prière">
+      {jours.map(({ d, ici, passe, prie }) => {
+        const nom = d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+        return (
+          <li class={(ici ? 'est-ici' : passe ? 'est-passe' : '') + (prie ? ' est-prie' : '')} aria-current={ici ? 'date' : undefined}>
+            <span class="lu-seul">{nom}{prie ? ', prié' : ''}</span>
+            <small aria-hidden="true">{nom[0].toUpperCase()}</small><i aria-hidden="true">{prie && !ici ? <Icone nom="flamme" taille={17} trait={2.2} /> : d.getDate()}{prie && ici && <em><Icone nom="flamme" taille={11} trait={2.6} /></em>}</i>
+          </li>); })}
+    </ol>);
 }
 
-// Un bloc : une image, un nom, et on y va. Toute la page Prière est faite de ces blocs.
-const Bloc = ({ lien, image, titre, texte, fait, ici }) => (
-  <a class={'mq-ligne bloc-photo' + (ici ? ' bloc-photo--ici' : '')} href={lien}><img src={`/assets/${image}.webp`} alt="" loading="lazy" />
-    <span><b>{titre}</b><small>{fait && <Icone nom="verifie" taille={15} />} {texte}</small></span><i class="bloc-photo__go" aria-hidden="true"><Icone nom="chevron" taille={20} /></i></a>);
+// Un bloc : une icône dans un carré de couleur, un nom, et on y va. Toute la page Prière est faite de ces blocs.
+const Bloc = ({ lien, icone, couleur = 'orange', titre, texte, fait, ici }) => (
+  <a class={'mq-ligne mq-ligne--carre' + (ici ? ' mq-ligne--ici' : '')} href={lien}><i class={'carre carre--' + couleur}><Icone nom={icone} taille={22} /></i>
+    <span><b>{titre}</b><small>{fait && <Icone nom="verifie" taille={15} />} {texte}</small></span><Icone nom="chevron" taille={22} /></a>);
 
 // Ce que la personne a déjà commencé (un proche, son couple) : à continuer d'abord.
 function MesPrieresEnCours() {
@@ -180,7 +164,7 @@ function EnCours({ id, v }) {
     </a>);
 }
 
-const TitreLien = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte} ›</a>}</div>;
+const TitreLien = ({ titre, lien, texte }) => <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien && <a href={lien}>{texte}</a>}</div>;
 const estAujourdhui = (x) => new Date(x).toDateString() === new Date().toDateString();
 
 // Les sujets écrits dans le journal, à prier ici même. Ils restent sur le téléphone.

@@ -64,7 +64,7 @@ const lectureCourte = (jours) => (!jours?.length ? '' : jours.length === 1 ? jou
 export function Haut({ titre, retour }) {
   return (
     <div class="acn-haut">
-      <button class="acn-haut__btn" onClick={() => (retour ? remplacer(retour) : history.back())} aria-label="Retour"><Icone nom="retour" taille={22} /></button>
+      <button class="acn-haut__btn" onClick={() => (retour ? remplacer(retour) : history.back())} aria-label="Retour"><Icone nom="retour" taille={21} trait={2.3} /></button>
       <span class="acn-haut__titre">{titre}</span>
       <button class="acn-haut__btn" onClick={() => aller('accueil')} aria-label="Quitter Accompagner, revenir à l'accueil"><Icone nom="accueil" taille={20} /></button>
     </div>
@@ -110,7 +110,7 @@ export function VersCarnetBilan() {
 
 // ---------- Pièces communes de l'écran « Accompagner » (réorganisé le 23 déc. 2026) ----------
 export const Tete = ({ titre, texte }) => (
-  <section class="ac2-tete"><img src="/assets/photos/grandir-accompagnement.webp" alt="" /><div><h1>{titre}</h1>{texte && <p>{texte}</p>}</div></section>);
+  <section class="ac2-tete"><img src="/assets/photos/grandir-accompagnement.webp" alt="" /><div>{titre && <h1>{titre}</h1>}{texte && <p>{texte}</p>}</div></section>);
 export const Titre = ({ children }) => <h2 class="ac2-titre">{children}</h2>;
 // Une ligne qui s'ouvre quand on la touche : ce qui sert moins souvent ne prend pas de place.
 export const Pli = ({ titre, sous, ouvert, children }) => (
@@ -127,11 +127,11 @@ export function AccompagnerMenu() {
   const l = useSignal(lienDisciple);
   if (lireDisciples().length) return <MesDisciples />;
   if (l) return <MaSemaine />;
-  const Choix = ({ href, image, titre, texte }) => <a class="ac2-choix" href={href}><img src={image} alt="" /><span><b>{titre}</b><small>{texte}</small><em>Commencer ›</em></span></a>;
+  const Choix = ({ href, image, titre, texte }) => <a class="ac2-choix" href={href}><img src={image} alt="" /><span><b>{titre}</b><small>{texte}</small><em>Commencer</em></span></a>;
   return (
     <div class="page acn acn-menu">
       <Haut titre="Accompagner" retour="accueil" />
-      <Tete titre="Accompagner" texte={<>Un thème<br />par semaine,<br />jamais seul.</>} />
+      <Tete texte={<>Un thème<br />par semaine,<br />jamais seul.</>} />
       <Titre>Qui es-tu ?</Titre>
       <Choix href="#/accompagner/disciple" image="/assets/photos/grandir-etude-bureau.webp" titre="Je suis nouveau converti" texte="J'ai un code de mon berger, ou je commence seul" />
       <Choix href={formationFinie() ? '#/accompagner/encadreur' : '#/accompagner/formation'} image="/assets/photos/grandir-groupe-manguier.webp" titre="Je suis berger" texte="J'accompagne une ou plusieurs personnes" />

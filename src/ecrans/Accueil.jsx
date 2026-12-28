@@ -14,7 +14,9 @@ import { CarteCouple } from './priere/Couple.jsx';
 import { RappelJeune } from './priere/Jeune.jsx';
 import { lienDisciple, actualiserDisciple } from '../donnees/suivi.js';
 import { rendezVousAVenir, quand, dateDe, telechargerAgenda, rappelerSiProche, rappelsPossibles, rappelsEtat, autoriserRappels } from '../donnees/rendezVous.js';
-import { Icone, Vignette } from '../composants/Icone.jsx';
+import { Icone, Vignette, FlammeJour } from '../composants/Icone.jsx';
+import { Avatar } from '../composants/Avatar.jsx';
+import { Cloche } from '../composants/Structure.jsx';
 import { Carrousel, Diapo } from '../composants/Carrousel.jsx';
 import { ReprendreLecture, lectureAReprendre } from './bible/ReprendreLecture.jsx';
 import { positionLecture, lectureFermee } from '../donnees/annotations.js';
@@ -68,27 +70,29 @@ function Vitrines() {
   const n = NIVEAUX.find((x) => suivies.includes(x.id)) || NIVEAUX.find((x) => x.id === niv) || NIVEAUX[0];
   const liste = (n?.enseignements || []).map((id) => par[id]).filter((e) => e && e.image);
   const e = liste.length ? liste[(jour + NIVEAUX.indexOf(n) * 7) % liste.length] : null;
-  const diapos = VITRINES.map(([id, badge, texte]) => par[id] && <Diapo lien={'#/grandir/enseignement/' + id} image={par[id].image} badge={badge} titre={par[id].titre} texte={texte} />);
+  const lignes = VITRINES.map(([id, badge, texte]) => par[id] && [par[id], badge, texte]);
   const an = messageDeLAn();
-  if (an) diapos.unshift(<Diapo lien={'#/grandir/enseignement/' + an.id} image={an.image} badge={an.serie} titre={an.titre} texte={`Bonne année ! Lecture : ${an.lecture_minutes} min`} />);
-  if (e && e !== an && !VITRINES.some(([id]) => id === e.id)) diapos.push(<Diapo lien={'#/grandir/enseignement/' + e.id} image={e.image} badge={'Enseignement du jour · ' + n.nom} titre={e.titre} texte={e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min' : null} />);
+  if (an) lignes.unshift([an, an.serie, `Bonne année ! Lecture : ${an.lecture_minutes} min`]);
+  if (e && e !== an && !VITRINES.some(([id]) => id === e.id)) lignes.push([e, 'Enseignement du jour · ' + n.nom, e.lecture_minutes ? 'Lecture : ' + e.lecture_minutes + ' min' : null]);
   return (
     <section class="mq-vitrines" aria-label="À écouter aujourd'hui">
-      <Entete titre="À écouter aujourd'hui" lien="#/grandir" suite="Tous les niveaux" />
-      <Carrousel diapos={diapos.filter(Boolean)} delai={6000} etiquette="À écouter aujourd'hui" />
+      <Entete titre="À écouter aujourd'hui" lien="#/grandir" suite="Tout voir" />
+      {lignes.filter(Boolean).map(([x, badge, texte]) => (
+        <a class="mq-ligne mq-ligne--carre" href={'#/grandir/enseignement/' + x.id} key={x.id}><i class="carre carre--orange"><Icone nom="ecouter" taille={22} /></i>
+          <span><b>{x.titre}</b><small>{badge}</small>{texte && <small>{texte}</small>}</span><Icone nom="lecture" taille={22} /></a>))}
     </section>
   );
 }
 
 const Entete = ({ titre, lien, suite, surClic }) => (
-  <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien ? <a href={lien}>{suite} ›</a> : surClic ? <button type="button" onClick={surClic}>{suite} ›</button> : null}</div>
+  <div class="mq-equipe__entete"><h2 class="mq-titre">{titre}</h2>{lien ? <a href={lien}>{suite}</a> : surClic ? <button type="button" onClick={surClic}>{suite}</button> : null}</div>
 );
 
 // Une seule carte : la meilleure prochaine étape pour cette personne, choisie selon ce qu'elle a déjà commencé.
 // ---------- Accueil, d'après la maquette « Ma journée avec Dieu » ----------
 // Une seule photo, celle du design définitif (28 décembre 2026) ; tous les textes sont écrits ici, jamais dans l'image.
 function Salut() {
-  const prenom = useSignal(profil).prenom || useSignal(lienDisciple)?.prenom;
+  const prenom = useSignal(profil).prenom || useSignal(lienDisciple)?.prenom || '';
   const premiere = useSignal(ouEnEsTu) === 'question';
   // Le bonjour suit l'heure du téléphone, aussi quand on revient sur l'application restée ouverte.
   const [h, setH] = useState(() => new Date().getHours());
@@ -100,9 +104,15 @@ function Salut() {
   const bonjour = premiere ? 'Bienvenue' : h >= 18 || h < 4 ? 'Bonsoir' : h >= 12 ? 'Bon après-midi' : 'Bonjour';
   return (
     <section class="mq-salut">
-      <img class="mq-salut__photo" src="/assets/accueil/accueil-priere.webp" alt="" width="852" height="556" />
+      <img class="mq-salut__photo" src="/assets/accueil/accueil-priere-prune.webp" alt="" width="852" height="556" />
+      <div class="mq-salut__haut">
+        <a class="mq-salut__logo" href="#/accueil" aria-label="Yeshaya, accueil"><img src="/icons/yeshaya-symbole-prune-sur-clair.svg" alt="" width="42" height="41" /><img class="logo__nom" src="/icons/yeshaya-nom-prune.svg" alt="Yeshaya" width="104" height="18" /></a>
+        <Cloche />
+        <a class="entete__rond" href="#/plus" aria-label="Mon espace et mes réglages">{profil.valeur.photo ? <Avatar taille={36} /> : <Icone nom="profil" taille={21} />}</a>
+      </div>
       <div class="mq-salut__texte">
-        <h1>{bonjour}{prenom ? ' ' + prenom : ''}&nbsp;!</h1>
+        <p class="mq-salut__date">{majuscule(new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }))}</p>
+        <h1 class={(bonjour + prenom).length > 11 ? 'mq-salut__long' : ''}>{bonjour}{prenom ? ' ' + prenom : ''}&nbsp;!</h1>
         <p>{premiere ? 'Marche avec Jésus, un jour à la fois.' : 'Dieu a une parole pour toi.'}</p>
       </div>
     </section>
@@ -185,10 +195,11 @@ function MesDisciples() {
 }
 
 // On retient le lien avant de cocher : sinon le bouton passe au pas suivant pendant le toucher, et on saute une étape.
+const majuscule = (x) => x[0].toUpperCase() + x.slice(1);
 const ouvrirPas = (id, lien) => (e) => { e.preventDefault(); cocherPas(id); aller(lien.replace(/^#\//, '')); };
 
 // « Ma journée avec Dieu » : le verset écrit en entier, trois pas, et un seul bouton qui annonce le pas suivant.
-const PAS = { verset: ['Lire', 'bible', 'lire', 'lire'], meditation: ['Méditer', 'mediter', 'mediter', 'méditer'], priere: ['Prier', 'f-priere', 'prier', 'prier'], lecon: ['Apprendre', 'f-enseignements', 'mediter', 'apprendre'] };
+const PAS = { verset: ['Lire', 'bible', 'lire'], meditation: ['Méditer', 'mediter', 'méditer'], priere: ['Prier', 'priere', 'prier'], lecon: ['Apprendre', 'enseignements', 'apprendre'] };
 function MaJournee() {
   const faits = useSignal(faitsJour); useSignal(lectures); useSignal(parcours); useSignal(ficheDuJour);
   const { pas } = pasDuJour();
@@ -196,28 +207,25 @@ function MaJournee() {
   const suivant = pas.find(([id]) => !faits.includes(id));
   const verset = pas.find(([id]) => id === 'verset');
   useEffect(() => { if (fini) noterJourneeFinie(); }, [fini]);
-  return (<>
+  const part = !pas.length ? 0 : fini ? 1 : nb / pas.length;
+  return (
     <section class="mq-journee" aria-label="Ma journée avec Dieu">
-      <div class="mq-journee__haut">
-        <h2>Ma journée avec Dieu</h2>
-        <span class="mq-duree"><Icone nom="horloge" taille={18} /> 15 min</span>
-      </div>
+      <span class="mq-journee__flamme" role="img" aria-label={`${nb} étape${nb > 1 ? 's' : ''} sur ${pas.length}`}><FlammeJour part={part} /></span>
+      <h2>Ma journée avec Dieu</h2>
       {verset && <VersetJournee pas={verset} />}
-      <ol class="mq-trois">
-        {pas.map(([id, lien, , titre, desc], k) => { const fait = faits.includes(id), [verbe, icone, couleur] = PAS[id]; return (
+      <ol class="mq-trois" style={{ '--n': pas.length }}>
+        {pas.map(([id, lien, , titre, desc], k) => { const fait = faits.includes(id), [verbe, icone] = PAS[id]; return (
           <li class={fait ? 'mq-trois--fait' : suivant?.[0] === id ? 'mq-trois--suivant' : ''}>
             <a href={lien} onClick={ouvrirPas(id, lien)} aria-label={`${titre} : ${desc}${fait ? ' (fait)' : ''}`}>
-              <i class={'mq-rond mq-rond--' + couleur} aria-hidden="true"><Icone nom={icone} taille={25} />{fait && <em><Icone nom="verifie" taille={13} /></em>}</i><b>{k + 1} {verbe}</b>
+              <i class="mq-rond" aria-hidden="true"><Icone nom={fait ? 'verifie' : icone} taille={fait ? 22 : 23} trait={fait ? 3 : 2} /></i><b>{verbe}</b>
             </a>
           </li>); })}
       </ol>
-      {suivant && suivant[0] !== 'verset' && <p class="mq-journee__suite">{suivant[4]}</p>}
       {suivant
-        ? <a class="mq-bouton" href={suivant[1]} onClick={ouvrirPas(suivant[0], suivant[1])}>{nb === 0 ? 'Commencer' : 'Continuer : ' + PAS[suivant[0]][3]}<Icone nom="chevron" taille={22} /></a>
-        : <p class="mq-termine"><Icone nom="verifie" taille={22} /> Journée terminée</p>}
+        ? <a class="mq-bouton" href={suivant[1]} onClick={ouvrirPas(suivant[0], suivant[1])}>{(nb === 0 ? 'Commencer : ' : 'Continuer : ') + PAS[suivant[0]][2]}<Icone nom="chevron" taille={21} trait={2.8} /></a>
+        : <p class="mq-termine"><Icone nom="verifie" taille={22} trait={3} /> Journée terminée</p>}
     </section>
-    <p class="mq-prog" aria-label={nb + ' sur ' + pas.length}><span>Ma journée</span><i><em style={{ width: (pas.length ? (nb / pas.length) * 100 : 0) + '%' }} /></i><b>{nb}/{pas.length}</b></p>
-  </>);
+  );
 }
 // Le texte vient de la Bible de l'application. Sans réseau et sans Bible téléchargée, on montre seulement la référence.
 function VersetJournee({ pas: [, lien, , , ref] }) {
@@ -226,7 +234,7 @@ function VersetJournee({ pas: [, lien, , , ref] }) {
   const texte = versets?.map((x) => (r.code === 'PSA' && x.v === 1 ? x.texte.replace(/^(De David|Cantique|Psaume|Au chef des chantres)[^\n]*\.\n/, '') : x.texte).replace(/\n/g, ' ')).join(' ');
   return (
     <a class={'mq-journee__verset' + ((texte || '').length > 110 ? ' mq-journee__verset--long' : '')} href={lien} onClick={ouvrirPas('verset', lien)}>
-      {!erreur && <span>{texte || '…'}</span>}
+      {!erreur && <span>{texte ? `« ${texte.trim()} »` : '…'}</span>}
       <small>{ref}</small>
     </a>
   );

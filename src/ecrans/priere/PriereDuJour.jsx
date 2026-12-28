@@ -17,11 +17,11 @@ export const voixChoisie = () => { try { return JSON.parse(localStorage.getItem(
 
 // « Combien de temps as-tu ? » : deux boutons, un seul choisi. Une minute par point, comme dans la séance.
 export function ChoixDuree({ j, mode, choisir }) {
-  const c = [['courte', j ? `${sujetsCourts(j).length} min` : '…', "L'essentiel", j && sujetsCourts(j).length], ['complete', j ? `${sujetsDe(j).length} min` : '…', 'Complète', j && sujetsDe(j).length]];
+  const c = [['courte', j ? `${sujetsCourts(j).length} min` : '…', "L'essentiel"], ['complete', j ? `${sujetsDe(j).length} min` : '…', 'Complète']];
   return (
     <div class="pj-choix" role="group" aria-label="Combien de temps as-tu ?">
-      {c.map(([id, duree, nom, n]) => (
-        <button type="button" aria-pressed={mode === id} onClick={() => choisir(id)}><b>{duree}</b><span>{nom}</span><span>{n ? n + ' points' : ''}</span></button>))}
+      {c.map(([id, duree, nom]) => (
+        <button type="button" aria-pressed={mode === id} onClick={() => choisir(id)}><b>{duree}</b><span>{nom}</span></button>))}
     </div>
   );
 }
@@ -65,14 +65,12 @@ export function CartePriere() {
           <Icone nom="chevron" taille={20} />
         </button>)}
       <section class="pj" aria-label="Prière du jour">
-        <img src="/assets/priere/mains-levees.webp" alt="" />
-        <p class="pj__quand">Prière du jour · {dateLongue(n)}</p>
+        <img class="pj__photo" src="/assets/accueil/bible-ouverte-prune.webp" alt="" width="772" height="372" />
+        <p class="pj__quand">Prière du jour, {t.passage}</p>
         <h2>{t.titre}</h2>
-        <p class="pj__passage">{t.passage}</p>
         {priee && <p class="pj__fait"><Icone nom="verifie" taille={18} /> Déjà priée</p>}
-        <h3>Combien de temps as-tu ?</h3>
         <ChoixDuree j={j} mode={mode} choisir={setMode} />
-        <button type="button" class="mq-bouton" onClick={() => lancer({ mode })}><Icone nom="lecture" taille={22} /> {priee ? 'Prier encore' : 'Prier maintenant'}</button>
+        <button type="button" class="mq-bouton" onClick={() => lancer({ mode })}><Icone nom="priere" taille={22} trait={2.3} /> {priee ? 'Prier encore' : 'Prier maintenant'}</button>
         <a class="pj__lien" href={aLecon(j) ? '#/bible/meditation' : '#/priere/jour/aujourdhui'}>{aLecon(j) ? "Lire d'abord la méditation du jour" : "Lire d'abord le passage du jour"}</a>
       </section>
       {seance && <SeancePaul {...seance} fermer={() => setSeance(null)} retour="Revenir à l'écran Prière" />}

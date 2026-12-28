@@ -1,12 +1,12 @@
-html, body { margin: 0; background: #0A2C86; }
-.dc { box-sizing: border-box; height: 100vh; height: 100dvh; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: max(12px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); background: linear-gradient(#0057FF, #0A2C86); color: #fff; font-family: system-ui, Roboto, sans-serif; }
-.dc-cadre { position: relative; flex: 1; min-height: 0; aspect-ratio: 9 / 16; max-width: 100%; border-radius: 22px; overflow: hidden; background: #0A2C86; }
+html, body { margin: 0; background: #2B0A57; }
+.dc { box-sizing: border-box; height: 100vh; height: 100dvh; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: max(12px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); background: linear-gradient(#6D12D1, #2B0A57); color: #fff; font-family: system-ui, Roboto, sans-serif; }
+.dc-cadre { position: relative; flex: 1; min-height: 0; aspect-ratio: 9 / 16; max-width: 100%; border-radius: 22px; overflow: hidden; background: #2B0A57; }
 .dc-video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.dc-cadre button { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; min-height: 48px; padding: 0 20px; border: 0; border-radius: 24px; background: rgba(0,87,255,.92); color: #fff; font: 600 17px system-ui, Roboto, sans-serif; }
+.dc-cadre button { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; min-height: 48px; padding: 0 20px; border: 0; border-radius: 24px; background: rgba(109,18,209,.92); color: #fff; font: 600 17px system-ui, Roboto, sans-serif; }
 .dc-cadre button[hidden] { display: none; }
-.dc-cadre .dc-son { bottom: 14px; border: 1px solid #FFBE1A; }
-.dc-cadre .dc-lire { top: 42%; background: #FFBE1A; color: #0A1F5C; }
+.dc-cadre .dc-son { bottom: 14px; border: 1px solid #FFC02E; }
+.dc-cadre .dc-lire { top: 42%; background: #FFC02E; color: #22083F; }
 .dc-bas { width: 100%; max-width: 420px; text-align: center; }
-.dc-ouvrir { display: block; min-height: 56px; line-height: 56px; border-radius: 28px; background: #FFBE1A; color: #0A1F5C; font-size: 20px; font-weight: 700; text-decoration: none; }
+.dc-ouvrir { display: block; min-height: 56px; line-height: 56px; border-radius: 28px; background: #FFC02E; color: #22083F; font-size: 20px; font-weight: 700; text-decoration: none; }
 .dc-bas p { margin: 10px 0 0; font-size: 15px; color: #FFFFFF; }
 .dc-bas .dc-pour { font-weight: 600; margin-bottom: -4px; }

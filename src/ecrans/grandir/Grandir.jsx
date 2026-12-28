@@ -166,7 +166,7 @@ function CarteLecon() {
     : duree ? `${duree.charAt(0).toUpperCase() + duree.slice(1)}, en plusieurs parties` : parties > 1 ? `${parties} petites parties : tu peux t'arrêter et reprendre` : '';
   return (
     <section class="pj ba-lecture" aria-label="Ma leçon">
-      <img src={f?.image || PHOTOS_NIVEAUX[0]} alt="" />
+      <img class="pj__photo" src={f?.image || PHOTOS_NIVEAUX[0]} alt="" />
       <p class="pj__quand">{debut ? 'Par où commencer ?' : partie >= 2 ? 'Continue ta leçon' : 'Ta prochaine leçon'}</p>
       <h2>{x.titre}</h2>
       <p class="pj__passage">{ou}</p>
@@ -205,7 +205,7 @@ function AujourdhuiEns() {
   const f = ficheAujourdhui(), l = aLecon(f);
   return (
     <section class="pj-bloc">
-      <div class="mq-equipe__entete"><h2 class="mq-titre">Choisir autrement</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées ›</a>}</div>
+      <div class="mq-equipe__entete"><h2 class="mq-titre">Choisir autrement</h2>{l && <a href="#/grandir/lecons-du-jour">Leçons passées</a>}</div>
       <a class="mq-ligne" href={l ? '#/priere/lecon/' + f.jour : '#/grandir/lecons-du-jour'}><Vignette image="f-lecon" />
         <span><b>{l ? 'Leçon du jour' : 'Leçons du jour'}</b><small>{l ? `${passageMedite(f).join(' ; ')} · ${f.lecon.titre}` : 'Les leçons de Prier comme Paul déjà parues, à relire ou à réécouter'}</small></span><Icone nom="chevron" taille={20} /></a>
       <a class="mq-ligne" href="#/grandir/tous"><Vignette image="f-livres" />
@@ -224,7 +224,7 @@ export function Enseignements() {
     <div class="page mq">
       <section class="mq-prierehero ba-hero eg-hero">
         <img src="/assets/photos/grandir-pasteur-enseigne.webp" alt="" />
-        <div><h1>Leçons</h1><p>Grandis avec Dieu,<br />une leçon à la fois.</p></div>
+        <div><p>Grandis avec Dieu,<br />une leçon à la fois.</p></div>
       </section>
       <form class="ba-cherche" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur(); }} role="search">
         <Icone nom="recherche" taille={20} />

@@ -5,7 +5,7 @@
   --rayon-s: 10px;
   --barre-h: 120px;               /* hauteur de la navigation du bas (mesurée en direct) */
   --echelle: 1;                     /* taille du texte (Paramètres) */
-  --police-titre: 'Poppins', system-ui, sans-serif;
-  --police-serif: 'Playfair Display', Georgia, serif;
-  --police-texte: 'Roboto', system-ui, sans-serif;
+  --police-titre: Figtree, system-ui, sans-serif;
+  --police-serif: Literata, Georgia, serif;
+  --police-texte: Figtree, system-ui, sans-serif;
 }

@@ -1,5 +1,5 @@
-import { useEffect} from 'preact/hooks';
-import { Entete, Bientot, BasculeFicheBible } from './composants/Structure.jsx';
+import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
+import { Entete, Bientot, BasculeFicheBible, EcouterChapitre } from './composants/Structure.jsx';
 import { BarreOnglets } from './composants/Navigation.jsx';
 import { Notification, FenetreMiseAJour } from './composants/Notification.jsx';
 import { Demarrage } from './ecrans/Demarrage.jsx';
@@ -215,6 +215,9 @@ function Ecran({ r }) {
   return <div class="page" style="padding-top:12px"><Bientot titre="Page introuvable" texte="Cette page n'existe pas." /></div>;
 }
 
+// Les écrans des onglets : un grand titre en haut, sans bouton retour.
+const ongletRacine = ([a, b]) => ({ priere: (!b || (b === 'veille' && !VEILLES_OUVERTES)) && 'Prière', bible: !b && 'Bible', grandir: !b && 'Leçons' }[a] || '');
+
 // Un jeu s'ouvre : les barres du haut et du bas se rangent.
 const enPartie = ([, b]) => estUnJeu(b);
 
@@ -231,6 +234,13 @@ export function App() {
   const r = useSignal(route);
   const cleRoute = r.segments.join('/');
   useEffect(() => { compterPage(r.segments); suivreRubrique(r.segments); }, [cleRoute]);
+  // Changement d'écran : un fondu de 200 ms, sauf pour lire la Bible et si le téléphone demande moins d'animations.
+  const premier = useRef(true);
+  useLayoutEffect(() => {
+    if (premier.current) { premier.current = false; return; }
+    if ((r.segments[0] === 'bible' && r.segments[1] === 'lire') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.getElementById('contenu')?.animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out' });
+  }, [cleRoute]);
   const reg = useSignal(reglages);
   const l = useSignal(lecteur), vx = useSignal(voix);
   const accepte = reg.premierLancementVu && (reg.politiqueAcceptee || 0) >= VERSION_POLITIQUE;
@@ -254,10 +264,11 @@ export function App() {
 
   return (
     <div class={'app' + (r.segments[0] === 'jouer' ? (enPartie(r.segments) ? ' app--partie' : ' app--jeux') : '') + ((l.piste && r.segments[0] !== 'ecouter') || (vx.id && vx.fond && !l.piste) ? ' app--mini' : '')}>
-      {/* Les enseignements ont leur propre en-tête bleu (maquette 07) : retour, logo, partager, menu. */}
-      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || ((r.segments[1] === 'decouvrir-jesus' || r.segments[1] === 'nouveau-converti') && r.segments[2]))) && <Entete titre={titre(r.segments)} />}
+      {/* Les enseignements ont leur propre en-tête : retour, partager, menu. */}
+      {!(r.segments[0] === 'grandir' && (r.segments[1] === 'enseignement' || ((r.segments[1] === 'decouvrir-jesus' || r.segments[1] === 'nouveau-converti') && r.segments[2]))) && <Entete titre={titre(r.segments)} onglet={ongletRacine(r.segments)} />}
       <main id="contenu"><Ecran r={r} /></main>
       <ProtectionYeux actif={r.segments[0] === 'jouer'} />
+      <EcouterChapitre />
       <MiniLecteur />
       <MiniVoix />
       <BarreOnglets actif={ongletDe(r.segments)} />

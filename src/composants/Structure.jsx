@@ -1,16 +1,12 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
-import { Icone, Embleme } from './Icone.jsx';
-import { aller, retour, revenir, provenance, route } from '../outils/routeur.js';
-import { Avatar } from './Avatar.jsx';
-import { profil } from '../donnees/profil.js';
+import { Icone } from './Icone.jsx';
+import { retour, revenir, provenance, route } from '../outils/routeur.js';
 import { useSignal } from '../outils/signal.js';
 import { reglages, modifierReglages } from '../donnees/reglages.js';
-import { installation, installer } from '../outils/telephone.js';
 import { aDuNouveau, nombreNouveau, dernierVu, pubsVues } from '../ecrans/Nouveautes.jsx';
 import { publications, chargerPublications } from '../donnees/publications.js';
 import { barreLecture } from './barreLecture.js';
 import { RUBRIQUES, ouvrirRoute } from './Navigation.jsx';
-import { journeeDejaFinie, faitsJour } from '../donnees/journee.js';
 import { voix, pauseVoix, reprendreVoix, arreterVoix, sauterVoix, vitesseVoix, VITESSES_VOIX } from '../audio/voix.js';
 import { sommeil, programmerSommeil, annulerSommeil, minutesRestantes } from '../audio/sommeil.js';
 
@@ -21,7 +17,7 @@ function LecteurBible({ lecture }) {
   const sommeilActif = !!(so.fin || so.finChapitre);
   const iv = VITESSES_VOIX.indexOf(v.vitesse);
   return (
-    <div class="sous-titre sous-titre--lecture sous-titre--lecteur" role="group" aria-label="Lecture à voix haute">
+    <div class="lecteur-bible" role="group" aria-label="Lecture à voix haute">
       <button class={'rond rond--haut rond--plat' + (sommeilActif ? ' lecteur-bible__reglages--sommeil' : '')} onClick={() => setMenu(!menu)} aria-label={"Options d'écoute" + (sommeilActif ? ' (minuterie de sommeil active)' : '')} aria-expanded={menu}><Icone nom="reglages" taille={18} /></button>
       <button class="rond rond--haut rond--plat" onClick={() => sauterVoix(-1)} aria-label="Verset précédent"><Icone nom="precedent" taille={20} /></button>
       <button class="lecteur-bible__jouer" onClick={v.lecture ? pauseVoix : reprendreVoix} aria-label={v.lecture ? 'Pause' : 'Reprendre'}><Icone nom={v.lecture ? 'pause' : 'lecture'} taille={22} /></button>
@@ -47,94 +43,80 @@ function LecteurBible({ lecture }) {
   );
 }
 
-// Bandeau « Installer » sous l'en-tête, sur toutes les pages, tant que l'app n'est pas installée.
-// Un toucher : la fenêtre d'installation du téléphone s'ouvre. Sinon, on montre comment faire.
-function BandeauInstaller() {
-  const i = useSignal(installation), r = useSignal(route); useSignal(faitsJour);
-  const [cache, setCache] = useState(() => { try { return Date.now() - Number(localStorage.getItem('yeshaya:installer-cache') || 0) < 7 * 864e5; } catch { return false; } });
-  if (i.installee || cache || !['accueil', 'plus'].includes(r.segments[0]) || r.segments[0] === 'telechargements') return null;
-  if (r.segments[0] === 'accueil' && !journeeDejaFinie()) return null;   // proposé une fois la première journée finie
-  const toucher = async () => { if (i.pret) { await installer(); } else aller('telechargements'); };
-  return (
-    <div class="bandeau-installer">
-      <button class="bandeau-installer__btn" onClick={toucher}><Icone nom="telecharger" taille={18} /><span>Installer Yeshaya sur mon téléphone</span></button>
-      <button class="bandeau-installer__fermer" aria-label="Masquer pendant une semaine"
-        onClick={() => { setCache(true); try { localStorage.setItem('yeshaya:installer-cache', String(Date.now())); } catch {} }}><Icone nom="fermer" taille={16} /></button>
-    </div>
-  );
-}
-
-export function Logo() {
-  return (
-    <div class="logo">
-      <Embleme class="logo__embleme" />
-      <div>
-        <img class="logo__nom" src="/icons/yeshaya-nom-blanc.svg" alt="Yeshaya" width="556" height="98" />
-        <div class="logo__slogan">L'Éternel est salut</div>
-      </div>
-    </div>
-  );
-}
-
-// La courbe jaune sous l'en-tête, sur les écrans des onglets (les écrans de détail ont un trait jaune droit).
-const Courbe = () => (
-  <svg class="entete__courbe" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-    <defs><linearGradient id="entete-degrade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="var(--bleu-vif)" /><stop offset="1" stop-color="var(--bleu-vif-2)" /></linearGradient></defs>
-    <path d="M0 0V18Q50 182 100 18V0Z" fill="var(--courbe)" /><path d="M0 0Q50 164 100 0Z" fill="url(#entete-degrade)" />
-  </svg>
-);
-
-// En-tête commun. `titre` ajoute la barre secondaire avec le bouton retour (écrans de détail).
-export function Entete({ titre }) {
+// La cloche des nouveautés, avec leur nombre.
+export function Cloche({ taille = 21 }) {
   useSignal(dernierVu); useSignal(pubsVues); useSignal(publications);
   useEffect(() => { chargerPublications(); }, []);
-  const lecture = useSignal(barreLecture), vx = useSignal(voix);
-  const lecteur = lecture && vx.id === lecture.idVoix;
-  const [menuBible, setMenuBible] = useState(false);
-  useEffect(() => setMenuBible(false), [lecture && lecture.livre, lecture && lecture.c]);
-  // Hauteur réelle de l'en-tête (elle varie avec le bandeau « Installer » et le titre) : les barres collantes se placent dessous.
+  const n = nombreNouveau();
+  return (
+    <a class="entete__rond entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" taille={taille} />
+      {aDuNouveau() && <i class="entete__pastille" aria-hidden="true">{Math.min(n, 9) || ''}{n > 9 ? '+' : ''}</i>}</a>);
+}
+
+// La lecture de la Bible : retour, le passage (on le touche pour en choisir un autre), et « Aa » pour tout ce qui règle la lecture.
+function EnteteBible({ lecture }) {
+  const [menu, setMenu] = useState(false), rg = useSignal(reglages);
+  useEffect(() => setMenu(false), [lecture.livre, lecture.c]);
+  return (
+    <div class="entete__detail entete__detail--bible">
+      <button class="entete__rond" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={21} trait={2.3} /></button>
+      <button class="entete__passage" onClick={lecture.ouvrirPassage} aria-label="Choisir un autre livre ou chapitre"><span>{lecture.livre} {lecture.c}</span><Icone nom="bas" taille={20} trait={2.5} /></button>
+      <button class="entete__rond" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-label="Taille du texte, version, recherche, favoris…"><Icone nom="texte" taille={23} /></button>
+      {menu && <>
+        <div class="menu-bible__fond" onClick={() => setMenu(false)} />
+        <div class="menu-bible" role="dialog" aria-label="Régler la lecture">
+          <p class="menu-bible__titre">Taille du texte</p>
+          <div class="segments" role="group" aria-label="Taille du texte">
+            {[['normal', 'Normal'], ['grand', 'Grand'], ['tres-grand', 'Très grand']].map(([k, l], n) => <button type="button" aria-pressed={rg.taille === k} aria-label={l} onClick={() => modifierReglages({ taille: k })}><span style={{ fontSize: 15 + n * 5 + 'px' }}>A</span></button>)}
+          </div>
+          <div class="menu-bible__pages">
+            <button disabled={!lecture.prec} onClick={lecture.allerPrec} aria-label="Chapitre précédent"><Icone nom="precedent" taille={20} /> Précédent</button>
+            <button disabled={!lecture.suiv} onClick={lecture.allerSuiv} aria-label="Chapitre suivant">Suivant <Icone nom="chevron" taille={20} /></button>
+          </div>
+          <button class="menu-bible__el" onClick={() => { setMenu(false); lecture.ouvrirVersions(); }} aria-label={'Version de la Bible : ' + lecture.version + '. Changer de version'}><Icone nom="livres" taille={20} /><span>Version</span><b>{lecture.version}</b></button>
+          {RUBRIQUES.bible.subs.map((x) => (
+            <button class="menu-bible__el" onClick={() => { setMenu(false); ouvrirRoute(x[4]); }}><Icone nom={x[2]} taille={20} /><span>{x[0] === 'lire' ? 'Tous les livres' : x[1]}</span></button>))}
+        </div>
+      </>}
+    </div>
+  );
+}
+
+// En bas de la lecture : écouter le chapitre. Pendant l'écoute, la même barre devient le lecteur.
+export function EcouterChapitre() {
+  const lecture = useSignal(barreLecture), v = useSignal(voix);
+  if (!lecture?.ecoute) return null;
+  if (v.id === lecture.idVoix) return <LecteurBible lecture={lecture} />;
+  return (
+    <button class="ecouter-chapitre" onClick={lecture.ecouter} aria-label="Écouter ce chapitre">
+      <i><Icone nom="lecture" taille={21} trait={2.5} /></i><span><b>Écouter le chapitre</b><small>{lecture.livre} {lecture.c}</small></span>
+    </button>);
+}
+
+// En-tête des pages : « onglet » donne un grand titre et la cloche ; « titre » donne le bouton retour et le nom de la page (écrans de détail).
+// L'accueil et les pages dont le titre est posé sur une photo n'ont pas d'en-tête.
+export function Entete({ titre, onglet }) {
+  const lecture = useSignal(barreLecture), genre = onglet ? 'onglet' : titre ? (lecture ? 'bible' : 'detail') : '';
+  // Hauteur réelle de l'en-tête : les barres collantes se placent dessous.
   const ref = useRef(null);
   useEffect(() => {
-    const el = ref.current; if (!el) return;
-    const maj = () => document.documentElement.style.setProperty('--haut-entete', el.getBoundingClientRect().height + 'px');
+    const el = ref.current, poser = (h) => document.documentElement.style.setProperty('--haut-entete', h + 'px');
+    if (!el) { poser(0); return; }
+    const maj = () => poser(el.getBoundingClientRect().height);
     maj(); if (typeof ResizeObserver === 'undefined') return;
     const o = new ResizeObserver(maj); o.observe(el); return () => o.disconnect();
-  }, []);
+  }, [genre]);
+  if (!genre) return null;
   return (
-    <header class={'entete' + (titre && lecture ? ' entete--lecture' : '')} ref={ref}>
-      <div class="entete__ligne">
-        <a class="entete__btn entete__cloche" href="#/nouveautes" aria-label={aDuNouveau() ? 'Nouveautés : il y a du nouveau' : 'Nouveautés'}><Icone nom="cloche" />{aDuNouveau() && <i class="entete__pastille" aria-hidden="true">{Math.min(nombreNouveau(), 9) || ''}{nombreNouveau() > 9 ? '+' : ''}</i>}</a>
-        <a class="entete__logo" href="#/accueil" aria-label="Yeshaya, accueil"><Logo /></a>
-        <a class="entete__btn entete__profil" href="#/plus" aria-label="Mon espace"><Avatar taille={34} /></a>
-      </div>
-      {!titre && <Courbe />}
-      {titre && lecteur && <LecteurBible lecture={lecture} />}
-      {titre && lecture && !lecteur && (
-        <div class="sous-titre sous-titre--lecture" style="position:relative">
-          <button class="entete__btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" /></button>
-          <button class="puce-version puce-version--haut" onClick={lecture.ouvrirVersions} aria-label={'Version de la Bible : ' + lecture.version + '. Changer de version'}>{lecture.version} <span aria-hidden="true">▾</span></button>
-          <button class="selecteur selecteur--haut" onClick={lecture.ouvrirPassage} aria-label="Choisir un autre livre ou chapitre">{lecture.livre} {lecture.c} <span aria-hidden="true">▾</span></button>
-          {lecture.ecoute && <button class="rond rond--haut" onClick={lecture.ecouter} aria-label="Écouter ce chapitre"><Icone nom="son" taille={20} /></button>}
-          <button class="rond rond--haut" disabled={!lecture.prec} onClick={lecture.allerPrec} aria-label="Chapitre précédent"><Icone nom="precedent" taille={20} /></button>
-          <button class="rond rond--haut" disabled={!lecture.suiv} onClick={lecture.allerSuiv} aria-label="Chapitre suivant"><Icone nom="chevron" taille={20} /></button>
-          <button class="rond rond--haut rond--plat" onClick={() => setMenuBible(!menuBible)} aria-label="Plus : rechercher, versets par sujet, favoris…" aria-expanded={menuBible}>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5h.01M12 12h.01M12 19h.01" /></svg></button>
-          {menuBible && (
-            <div class="menu-bible" role="menu" aria-label="Bible">
-              {RUBRIQUES.bible.subs.map((x) => (
-                <button role="menuitem" onClick={() => { setMenuBible(false); ouvrirRoute(x[4]); }}><Icone nom={x[2]} taille={20} /><span>{x[0] === 'lire' ? 'Tous les livres' : x[1]}</span></button>
-              ))}
-            </div>
-          )}
-        </div>
-      )}
-      {titre && !lecture && (
-        <div class="sous-titre">
-          <button class="entete__btn" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" /></button>
+    <header class={'entete entete--' + genre} ref={ref}>
+      {genre === 'onglet' && <div class="entete__onglet"><h1>{onglet}</h1><Cloche /></div>}
+      {genre === 'bible' && <EnteteBible lecture={lecture} />}
+      {genre === 'detail' && (
+        <div class="entete__detail">
+          <button class="entete__rond" onClick={() => retour()} aria-label="Retour"><Icone nom="retour" taille={21} trait={2.3} /></button>
           <h1>{titre}</h1>
           <BoutonRevenir />
-        </div>
-      )}
+        </div>)}
     </header>
   );
 }

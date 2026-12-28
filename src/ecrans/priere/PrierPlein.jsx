@@ -13,7 +13,7 @@ import { lienDisciple } from '../../donnees/suivi.js';
 import { programmeActif, cocherPriereDuJour } from '../../donnees/programme.js';
 import { noterPriere, noterSujetPrie } from '../../donnees/priere.js';
 import { partager } from '../../outils/partage.js';
-import { TetePas, Couverture } from '../../composants/Lecteur.jsx';
+import { TetePas, Couverture, FlammeTemps } from '../../composants/Lecteur.jsx';
 import { useRetourFerme, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
 
 // Le rythme se choisit AVANT de prier : temps laissé pour chaque sujet, et voix ou non.
@@ -93,12 +93,11 @@ export function PrierPlein({ id, titre, sujets, rythme: rythme0, avecVoix: voix0
   return <PrierSujets {...{ id, titre, sujets, rythme, avecVoix, fermer, suivant, partage, priereFinale, retour, cleP, depart, surFin, surProgres, finExtra, versetBas }} />;
 }
 
-// La phase de la prière (adoration, repentance…) : une pastille de couleur différente selon le temps, sans durée.
-const sansDuree = (t) => String(t || '').replace(/\s*\(\s*\d+\s*(?:min|minutes?|h)[^)]*\)/gi, '').trim();
-const PHASES = [[/remerci/i, 0], [/adorat/i, 1], [/repent|purific|pardon/i, 2], [/r[èe]gne|volont/i, 3], [/combat/i, 4], [/interc/i, 5], [/sceau|amen/i, 6]];
-const couleurPhase = (t) => { const n = sansDuree(t).split('·').pop(); const f = PHASES.find(([r]) => r.test(n)); if (f) return f[1]; let h = 0; for (const c of n) h = (h * 31 + c.charCodeAt(0)) % 7; return h; };
-const PastillePhase = ({ phase }) => <span class={'ps-pastille ps-pastille--' + couleurPhase(phase)}>{sansDuree(phase)}</span>;
-const fmt = (n) => { const m = Math.floor(n / 60), x = Math.floor(n % 60); return String(m).padStart(2, '0') + ':' + String(x).padStart(2, '0'); };
+// La phase de la prière (adoration, repentance…), en doré, sans numéro et sans durée.
+const nomPhase = (t) => String(t || '').replace(/\s*\(\s*\d+\s*(?:min|minutes?|h)[^)]*\)/gi, '').replace(/^Temps\s+\d+\s*·\s*/i, '').trim();
+const NomPhase = ({ phase }) => <p class="ps-nom-phase">{nomPhase(phase)}</p>;
+// Un texte long s'écrit un peu plus petit ; s'il ne tient pas, il défile et les boutons restent visibles.
+const tailleTexte = (n) => (n < 110 ? 'court' : n < 210 ? 'moyen' : n < 380 ? 'long' : 'tres-long');
 const court = (t, n = 46) => { const x = String(t || '').replace(/\s+/g, ' ').trim(); return x.length > n ? x.slice(0, n).replace(/\s+\S*$/, '') + '…' : x; };
 const cleNote = (c) => 'yeshaya:note-priere:' + c;
 
@@ -159,8 +158,6 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
   };
   const basculerVoix = () => { garder('yeshaya:voix-priere', !voixOn); if (voixOn) { arreterVoix(); setEcoute(false); setVoixOn(false); } else { setVoixOn(true); if (!enPause) { setEcoute(true); lireSujet(); } } };
 
-  const avant = (n) => sujets.slice(0, n).reduce((t, x) => t + (x.duree ?? rythme), 0);
-  const ecoule = rythme ? avant(i) + (dRythme(i) - reste) : 0, duree = rythme ? avant(total) : 0;
   const phaseChange = s?.phase && (i === 0 || sujets[i - 1].phase !== s.phase);
   const voixEnCours = ecoute && v.id === vid && !v.muet;
   const garderNote = (t) => { setNote(t); try { localStorage.setItem(cleNote(cleP), t); } catch { /* stockage indisponible */ } };
@@ -173,11 +170,8 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
 
   return (
     <div class="prier-plein ps pas" role="dialog" aria-modal="true" aria-label={'Prier : ' + titre}>
-      <TetePas total={total} n={i} nom={`Sujet ${i + 1} sur ${total}`} sous={titre} retour={i ? reculer : fermer} fermer={fermer} />
-      <div class="ps-ou">
-        {s.phase ? <PastillePhase phase={s.phase} /> : <span />}
-        {rythme > 0 && <button type="button" class="ps-chrono" onClick={jouerPause} aria-label={enPause ? 'Reprendre le temps' : 'Mettre le temps en pause'}><Icone nom={enPause ? 'lecture' : 'pause'} taille={18} /> <span class="ps-temps">{fmt(ecoule)}</span> / <span class="ps-temps--fin">{fmt(duree)}</span></button>}
-      </div>
+      <TetePas total={total} n={i} nom={/^Phrase /.test(s?.titre) ? titre : `Sujet ${i + 1} sur ${total}`} retour={i ? reculer : fermer} fermer={fermer}
+        menu={[outils ? ['Revenir au sujet', 'priere', () => { setOutils(false); setOnglet('texte'); }] : ['Notes et liste des sujets', 'liste', () => { setOutils(true); setOnglet('sujets'); }], partage && ['Partager', 'partager', () => partager(partage)]].filter(Boolean)} />
 
       {outils && <nav class="ps-onglets" role="tablist" aria-label="Contenu de la prière">
         {[['texte', 'bible', 'Texte'], ['versets', 'bible', 'Versets'], ['notes', 'note', 'Notes'], ['sujets', 'liste', 'Sujets']].map(([k, ic, l]) => (
@@ -187,20 +181,15 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
       <div class="ps-corps" ref={corps} data-defile>
         {onglet === 'texte' && (
           <>
+            {s.phase && <NomPhase phase={s.phase} />}
             {phaseChange && s.phaseTexte && <p class="ps-phase"><TexteRefs texte={s.phaseTexte} /></p>}
-            <section class="ps-cadre ps-cadre--ouvert" key={i}>
-              <span class="ps-cadre__guillemet" aria-hidden="true">“</span>
-              <div class="ps-cadre__texte">
-                {s.titre && <h2>{s.titre}</h2>}
-                <p><TexteRefs texte={s.texte} /></p>
-                {ouvertTexte && s.aide && <p class="ps-cadre__aide"><b>Comment prier ce temps ?</b> <TexteRefs texte={s.aide} /></p>}
-              </div>
-            </section>
+            <div class={'ps-texte ps-texte--' + tailleTexte(s.texte.length)} key={i}>
+              {s.titre && <h2>{s.titre}</h2>}
+              <p><TexteRefs texte={s.texte} /></p>
+              {ouvertTexte && s.aide && <p class="ps-cadre__aide"><b>Comment prier ce temps ?</b> <TexteRefs texte={s.aide} /></p>}
+            </div>
             {s.aide && <button class="ps-lien ps-lien--doux" onClick={() => setOuvertTexte(!ouvertTexte)} aria-expanded={ouvertTexte}><Icone nom="ampoule" taille={18} /> {ouvertTexte ? "Fermer l'aide" : 'Comment prier ce temps ?'}</button>}
             {s.refs ? s.refs.filter((r) => lireReference(r)).map((r) => <CarteCitation reference={r} key={i + r} />) : refSujet && <CarteCitation reference={refSujet} key={refSujet} />}
-            <p class="ps-consigne">{v.muet && v.id === vid ? "Ton téléphone n'a pas de voix : lis le texte à l'écran. " : ''}{enPause ? 'En pause.' : voixEnCours ? 'La voix lit le sujet…' : rythme ? 'Prie maintenant, avec tes mots.' : 'Prie avec tes mots, puis touche « Suivant ».'}</p>
-            <div class="ps-liens">{!outils && <button class="ps-lien ps-lien--doux" onClick={() => setOutils(true)}><Icone nom="liste" taille={18} /> Notes et liste des sujets</button>}
-              {partage && <button class="ps-lien ps-lien--doux" onClick={() => partager(partage)}><Icone nom="partager" taille={18} /> Partager</button>}</div>
           </>
         )}
         {onglet === 'versets' && (
@@ -218,16 +207,18 @@ function PrierSujets({ id, titre, sujets, rythme, avecVoix, fermer, suivant, par
         {onglet === 'sujets' && (
           <section class="ps-liste">
             {sujets.map((x, k) => [
-              x.phase && (k === 0 || sujets[k - 1].phase !== x.phase) && <div class="ps-liste__phase"><PastillePhase phase={x.phase} /></div>,
+              x.phase && (k === 0 || sujets[k - 1].phase !== x.phase) && <div class="ps-liste__phase"><NomPhase phase={x.phase} /></div>,
               <button class={'ps-sujet' + (k === i ? ' ps-sujet--actif' : '') + (k < i ? ' ps-sujet--fait' : '')} onClick={() => { aller(k); setOnglet('texte'); }}>
                 <span class="ps-sujet__num">{k < i ? <Icone nom="verifie" taille={16} /> : k + 1}</span><span>{x.titre || court(x.texte)}</span>
               </button>])}
           </section>
         )}
       </div>
+      {onglet === 'texte' && <FlammeTemps part={rythme ? (dRythme(i) - reste) / dRythme(i) : 0} pause={enPause} basculer={rythme ? jouerPause : null}>
+        {v.muet && v.id === vid ? "Ton téléphone n'a pas de voix : lis le texte à l'écran. " : ''}{enPause ? 'En pause.' : voixEnCours ? 'La voix lit le sujet…' : rythme ? 'Prie maintenant, avec tes mots.' : 'Prie avec tes mots, puis touche « Suivant ».'}</FlammeTemps>}
       <div class="pas-bas">
-        <button class={'pas-bas__second' + (voixOn ? ' pas-bas__second--on' : '')} onClick={basculerVoix} aria-pressed={voixOn}><Icone nom={voixOn ? 'pause' : 'son'} taille={20} /> {voixOn ? 'Arrêter' : 'Écouter'}</button>
-        <button class="pas-bas__suite" onClick={avancer}>{i === total - 1 ? 'Amen, terminer' : 'Suivant'} <Icone nom={i === total - 1 ? 'verifie' : 'chevron'} taille={20} /></button>
+        <button class={'pas-bas__second pas-bas__second--carre' + (voixOn ? ' pas-bas__second--on' : '')} onClick={basculerVoix} aria-pressed={voixOn} aria-label={voixOn ? 'Arrêter la voix' : 'Écouter'}><Icone nom={voixOn ? 'pause' : 'son'} taille={24} /></button>
+        <button class="pas-bas__suite" onClick={avancer}>{i === total - 1 ? 'Amen, terminer' : 'Suivant'} <Icone nom={i === total - 1 ? 'verifie' : 'chevron'} taille={21} trait={2.8} /></button>
       </div>
     </div>
   );

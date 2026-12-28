@@ -1,6 +1,6 @@
 {
   "name": "yeshaya",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "description": "Yeshaya — « L'Éternel est salut ». Application chrétienne gratuite, sans compte, hors ligne (PWA).",
   "license": "UNLICENSED",
@@ -13,9 +13,6 @@
     "veilles": "node tools/veilles/test-annee-paul.mjs && node tools/veilles/test.mjs && node tools/veilles/test-serie.mjs && node tools/veilles/test-ado.mjs && node tools/veilles/test-ensemble.mjs && node tools/veilles/test-jeune.mjs && node tools/veilles/test-nuit.mjs && node tools/veilles/test-variete.mjs"
   },
   "dependencies": {
-    "@fontsource/playfair-display": "^5.3.0",
-    "@fontsource/poppins": "^5.3.0",
-    "@fontsource/roboto": "^5.3.0",
     "idb-keyval": "^6.3.0",
     "preact": "^11.2.0"
   },

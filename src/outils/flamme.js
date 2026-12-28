@@ -17,7 +17,7 @@ function onduler(morceaux, t, g, force) {
 
 // Le logo réellement visible : celui de l'écran posé au-dessus des autres.
 function logoVisible() {
-  return [...document.querySelectorAll('img[src*="yeshaya-symbole"]')].reverse().find((im) => {
+  return [...document.querySelectorAll('svg[data-flamme], img[src*="yeshaya-symbole"]')].reverse().find((im) => {
     const r = im.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
     if (!r.width || y < 0 || y > innerHeight) return false;
     const e = document.elementFromPoint(x, y);
@@ -40,6 +40,7 @@ async function jouer() {
   try {
     img = logoVisible();
     if (!img) return;
+    if (img.tagName !== 'IMG') return bouger(img);
     const doc = new DOMParser().parseFromString(await (await fetch(img.getAttribute('src'))).text(), 'image/svg+xml');
     svg = document.importNode(doc.documentElement, true);
     const chemin = svg.querySelector('path'), morceaux = chemin.getAttribute('d').split(/(-?[\d.]+ -?[\d.]+)/), r = img.getBoundingClientRect();
@@ -57,4 +58,17 @@ async function jouer() {
       requestAnimationFrame(image);
     });
   } catch { svg?.remove(); if (img) img.style.visibility = ''; }
+}
+
+// La flamme de l'accueil est déjà un dessin de la page : elle bouge sur place, puis reprend sa forme exacte.
+function bouger(svg) {
+  const feu = svg.querySelector('[data-feu]'); if (!feu) return;
+  const d = feu.getAttribute('d'), morceaux = d.split(/(-?[\d.]+ -?[\d.]+)/);
+  let t0;
+  requestAnimationFrame(function image(n) {
+    t0 ??= n; const t = (n - t0) / 1000;
+    if (t >= DUREE || !feu.isConnected) { feu.setAttribute('d', d); return; }
+    feu.setAttribute('d', onduler(morceaux, t, 1, lim(t / .2) * lim((DUREE - t) / .3)));
+    requestAnimationFrame(image);
+  });
 }

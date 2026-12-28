@@ -1,56 +1,59 @@
 /* ===== TOUTES les couleurs de Yeshaya sont ici, et seulement ici =====
-   Design définitif du 28 décembre 2026 (design/identite/COULEURS.md). Pour changer une couleur : la changer dans ce fichier.
+   Design « prune spirituelle » (design/identite/COULEURS.md et BRIEF.md). Pour changer une couleur : la changer dans ce fichier.
    Le mode jour d'abord, puis ce qui change la nuit. Les noms en « -rgb » servent aux couleurs transparentes.
-   Règles : #0A1F5C sert seulement pour le texte ; jamais de texte blanc sur l'orange ; aucun voile sombre sur les photos. */
+   Règles : jamais de texte blanc sur l'orange, jamais d'orange en petit texte sur fond clair, aucun fond noir, aucun voile sombre sur les photos.
+   Le texte doré (#FFD766) sur prune : au moins 13,5 px, en gras. */
 :root {
   /* La palette */
-  --fond: #F3F8FF;              /* toutes les pages */
+  --fond: #FBF8FF; --fond-rgb: 251, 248, 255;   /* toutes les pages */
   --surface: #FFFFFF;           /* cartes */
-  --surface-2: #F8FBFF;         /* petites cartes (étapes) */
-  --contour: #CFE2FF;           /* trait fin autour des cartes */
-  --texte: #0A1F5C; --titre: #0A1F5C;
-  --texte-doux: #44547A;        /* texte secondaire */
-  --accent-texte: #0057FF;      /* liens, onglet actif */
-  --barre: #FFFFFF; --barre-texte: #44547A; --barre-actif: #0057FF;   /* barre du bas */
-  --entete-fond: linear-gradient(90deg, #0057FF, #1F85FF); --entete-texte: #FFFFFF;
-  --courbe: #FFC928;            /* courbe sous l'en-tête */
-  --degrade-orange: linear-gradient(180deg, #FFBE1A, #FF8F00);   /* bouton principal : texte #0A1F5C */
-  --lire: linear-gradient(180deg, #2C86FF, #0057FF);
-  --mediter: linear-gradient(180deg, #FFB91F, #FF9500);
-  --prier: linear-gradient(180deg, #23C464, #12A150);
-  --rond-contour: 0 0 0 0 transparent;   /* la nuit : contour blanc de 2 px autour de Lire, Méditer, Prier */
+  --surface-2: #F1E7FF;         /* fond clair des icônes, petites cartes, onglet actif */
+  --contour: #E9DDFB;           /* trait fin autour des cartes */
+  --texte: #22083F; --titre: #22083F;
+  --texte-doux: #65557A;        /* texte secondaire */
+  --accent-texte: #6D12D1;      /* liens, onglet actif */
+  --barre: #FFFFFF; --barre-texte: #65557A; --barre-actif: #6D12D1; --barre-pastille: #F1E7FF;   /* barre du bas */
+  --verset-du-jour: #FFE9A8;    /* dans la Bible, le verset du jour */
   --reussite: #0B7A3B; --reussite-rgb: 11, 122, 59; --sur-reussite: #FFFFFF;
   --erreur: #C62828; --erreur-rgb: 198, 40, 40; --sur-erreur: #FFFFFF;
 
   /* Les mêmes le jour et la nuit */
-  --bleu-vif: #0057FF; --bleu-vif-2: #1F85FF; --bleu-vif-rgb: 0, 87, 255;
-  --degrade-bleu: linear-gradient(180deg, #0057FF, #0057FF);   /* cartes bleues : texte blanc */
-  --barre-telephone: #0057FF;   /* barre du haut du téléphone, la même que dans le manifeste */
-  --orange: #FFBE1A; --orange-rgb: 255, 190, 26; --sur-orange: #0A1F5C;
-  --verset-fond: var(--degrade-bleu); --verset-texte: #FFFFFF; --verset-ref: #FFFFFF;
-  --blanc: #FFFFFF; --blanc-rgb: 255, 255, 255; --noir: #000000; --noir-rgb: 10, 44, 134;   /* les ombres sont bleues */
-  --bleu: #0A1F5C; --bleu-rgb: 10, 44, 134; --bleu-clair: #0057FF;
-  --bleu-moyen: #4F8BFF; --bleu-moyen-rgb: 79, 139, 255; --bleu-pale: #D3E2FF;
-  --voile-rgb: 0, 87, 255;      /* bande bleue vive sous un texte posé en bas d'une photo : la photo reste claire */
-  --voile-page: rgba(10, 44, 134, .55);   /* derrière une fenêtre ouverte */
-  --orange-sur-bleu: #FFFFFF;
-  --orange-fonce: #0A1F5C;
-  --creme: #F8FBFF; --creme-2: #CFE2FF;
-  --gris: #44547A; --gris-clair: #D3E2FF; --gris-rgb: 68, 84, 122;
-  --reussite-fonce: #0B7A3B; --reussite-sur-bleu: #7DF0AE;
-  --erreur-fonce: #C62828; --erreur-sur-bleu: #FFC2BC;
+  --prune: #6D12D1; --prune-clair: #9434F6; --prune-rgb: 109, 18, 209;
+  --degrade-prune: linear-gradient(160deg, #9434F6, #6D12D1 78%);            /* grande carte : texte blanc */
+  --degrade-priere: linear-gradient(170deg, #9A3AFA, #7A1CE0 48%, #6410C2);  /* écran de prière */
+  --or-sur-prune: #FFD766;      /* petits textes dorés sur prune */
+  --degrade-orange: linear-gradient(180deg, #FFC02E, #FF9417); --sur-orange: #2A0A4A;   /* bouton principal */
+  --flamme-1: #FFE27A; --flamme-2: #FFBB2B; --flamme-3: #FF8A1F; --flamme-mains: #FF9A1F;   /* la flamme et les mains du logo */
+  --etape-faite: #FFC02E; --sur-etape: #3A0F66;
+  --jour-prie: #FFEFC7; --sur-jour-prie: #C25A00;
+  --carre-orange: linear-gradient(160deg, #FFB62B, #FF8A1F); --carre-rose: linear-gradient(160deg, #F0468A, #D9266E); --carre-prune: linear-gradient(160deg, #9434F6, #6D12D1);
+  --logo-nom: #4A0A96;          /* le nom et l'emblème posés sur le ciel */
+  --barre-telephone: #6D12D1;   /* barre du haut du téléphone, la même que dans le manifeste */
+  --orange: #FFC02E; --orange-rgb: 255, 192, 46;
+  --verset-fond: var(--degrade-prune); --verset-texte: #FFFFFF; --verset-ref: #FFD766;
+  --blanc: #FFFFFF; --blanc-rgb: 255, 255, 255; --noir: #22083F; --noir-rgb: 43, 10, 87;   /* les ombres sont prune */
+  --encre: #22083F; --encre-rgb: 43, 10, 87;
+  --lavande: #9434F6; --lavande-rgb: 148, 52, 246; --lavande-pale: #EBDCFF;
+  --voile-rgb: 109, 18, 209;    /* bande prune vive sous un texte posé en bas d'une photo : la photo reste claire */
+  --voile-page: rgba(43, 10, 87, .5);   /* derrière une fenêtre ouverte */
+  --orange-fonce: #6D12D1;
+  --creme: #FBF8FF; --creme-2: #F1E7FF;
+  --gris: #65557A; --gris-clair: #EBDCFF; --gris-rgb: 101, 85, 122;
+  --reussite-fonce: #0B7A3B; --reussite-sur-prune: #8CF0B5;
+  --erreur-fonce: #C62828; --erreur-sur-prune: #FFB4AE;
   --whatsapp: #25D366; --pastille: #C62828;
 
   /* Nuances de la palette */
-  --bord: #CFE2FF;              /* séparations */
+  --bord: #E9DDFB;              /* séparations */
   --reussite-pale: #E1F4E8; --erreur-pale: #FCE9E8;
-  --piste: #CFE2FF;             /* barre de progression vide */
-  --principal: #0057FF; --bleu-nuit-2: #0057FF;   /* deuxième bouton */
-  --tuile-ic: linear-gradient(180deg, #2C86FF, #0057FF); --tuile-trait: #FFFFFF; --tuile-bord: transparent;
-  --tuile-priere: #F8FBFF; --tuile-grandir: #F8FBFF; --tuile-evang: #F8FBFF; --tuile-bible: #F8FBFF;
-  --verre: rgba(255, 255, 255, .14); --verre-bord: rgba(255, 255, 255, .5);
-  --ombre: 0 8px 22px -12px rgba(0, 87, 255, .28);
-  --voile: linear-gradient(180deg, rgba(0, 87, 255, .93), rgba(0, 87, 255, .93));
+  --piste: #F1E7FF;             /* barre de progression vide */
+  --principal: #6D12D1; --prune-2: #6D12D1;   /* deuxième bouton */
+  --tuile-ic: #F1E7FF; --tuile-trait: #6D12D1; --tuile-bord: transparent;
+  --tuile-priere: #FFFFFF; --tuile-grandir: #FFFFFF; --tuile-evang: #FFFFFF; --tuile-bible: #FFFFFF;
+  --verre: rgba(255, 255, 255, .15); --verre-bord: rgba(255, 255, 255, .4);
+  --ombre: 0 8px 22px -14px rgba(109, 18, 209, .28);
+  --ombre-prune: 0 14px 30px rgba(109, 18, 209, .22);
+  --voile: linear-gradient(180deg, rgba(109, 18, 209, .93), rgba(109, 18, 209, .93));
 
   /* Quelques teintes à part : pastilles des temps de prière, « Vie équilibrée » */
   --teinte-7c3aed: #7C3AED;
@@ -58,11 +61,11 @@
   --teinte-b9578f: #B9578F;
   --teinte-f4e4f0: #F4E4F0;
   /* Le mot suivi pendant la lecture à voix haute (choix de la personne dans Paramètres) : fond, texte du mot, mots déjà lus (jour), mots déjà lus (nuit) */
-  --mot-or-1: #FFBE1A; --mot-or-2: #0A1F5C; --mot-or-3: #0057FF; --mot-or-4: #FFD34D;
-  --mot-vert-1: #0B7A3B; --mot-vert-2: #FFFFFF; --mot-vert-3: #0B7A3B; --mot-vert-4: #7DF0AE;
-  --mot-bleu-1: #0057FF; --mot-bleu-2: #FFFFFF; --mot-bleu-3: #0057FF; --mot-bleu-4: #D3E2FF;
+  --mot-or-1: #FFC02E; --mot-or-2: #22083F; --mot-or-3: #6D12D1; --mot-or-4: #FFC83A;
+  --mot-vert-1: #0B7A3B; --mot-vert-2: #FFFFFF; --mot-vert-3: #0B7A3B; --mot-vert-4: #8CF0B5;
+  --mot-bleu-1: #1D5FD1; --mot-bleu-2: #FFFFFF; --mot-bleu-3: #1D5FD1; --mot-bleu-4: #BFD6FF;
   --mot-rose-1: #C2387A; --mot-rose-2: #FFFFFF; --mot-rose-3: #A32A64; --mot-rose-4: #FFB3D4;
-  --mot-orange-1: #FF8F00; --mot-orange-2: #0A1F5C; --mot-orange-3: #A34E00; --mot-orange-4: #FFD34D;
+  --mot-orange-1: #FF9417; --mot-orange-2: #22083F; --mot-orange-3: #A34E00; --mot-orange-4: #FFC83A;
 
   /* Surlignages de la Bible (choisis par la personne) */
   --surligne-jaune: #FCE9A6; --surligne-vert: #CFEBD3; --surligne-bleu: #CFE3F7; --surligne-rose: #F8D4DD;
@@ -70,29 +73,29 @@
   /* Une couleur par groupe de livres de la Bible */
   --livre-at: #8A5A12; --livre-pentateuque: #B5301E; --livre-historiques: #B87E1E; --livre-poetiques: #8E9A1A; --livre-prophetes: #3E9A26; --livre-majeurs: #2E8E2A; --livre-mineurs: #17934B; --livre-nt: #2B3A9A; --livre-evangiles: #C0392B; --livre-actes: #2C2DB0; --livre-epitres: #6E22A8; --livre-paul: #7B24AE; --livre-generales: #A8209C; --livre-apocalypse: #B01E52; --livre-autre: #6B7280;
   /* Anciens noms, encore utilisés dans les styles */
-  --bleu-nuit: var(--bleu); --or: var(--orange); --or-fonce: var(--accent-texte); --ivoire: var(--creme);
+  --or: var(--orange); --or-fonce: var(--accent-texte); --ivoire: var(--creme);
   --sauge: var(--reussite); --vert: var(--reussite); --rouge: var(--erreur); --accent: var(--orange); --bordure: var(--bord); --carte: var(--surface); --fond-doux: var(--surface-2); --or-pale: var(--creme-2);
   color-scheme: light;
 }
 
 :root[data-theme='sombre'] {
-  --fond: #0A2C86;
-  --surface: #1444B4;
-  --surface-2: #1B54D0;
-  --contour: #4F8BFF;
+  --fond: #2B0A57; --fond-rgb: 43, 10, 87;
+  --surface: #3E1478;
+  --surface-2: #52209A;
+  --contour: #5E2AA6;
   --texte: #FFFFFF; --titre: #FFFFFF;
-  --texte-doux: #D3E2FF;
-  --accent-texte: #FFD34D;
-  --barre: #0F3AA0; --barre-texte: #D3E2FF; --barre-actif: #FFD34D;
-  --rond-contour: 0 0 0 2px #FFFFFF;
-  --reussite: #7DF0AE; --reussite-rgb: 125, 240, 174; --sur-reussite: #0A1F5C;
-  --erreur: #FFC2BC; --erreur-rgb: 255, 194, 188; --sur-erreur: #0A1F5C;
+  --texte-doux: #D9C8F2;
+  --accent-texte: #FFC83A;
+  --barre: #35106A; --barre-texte: #D9C8F2; --barre-actif: #FFC83A; --barre-pastille: #52209A;
+  --verset-du-jour: #6B35B8;
+  --reussite: #8CF0B5; --reussite-rgb: 140, 240, 181; --sur-reussite: #22083F;
+  --erreur: #FFB4AE; --erreur-rgb: 255, 180, 174; --sur-erreur: #22083F;
 
-  --bord: rgba(79, 139, 255, .8);
-  --reussite-pale: rgba(125, 240, 174, .16); --erreur-pale: rgba(255, 194, 188, .16);
-  --piste: #0A2C86;
-  --tuile-ic: #1B54D0; --tuile-trait: #FFD34D; --tuile-bord: #4F8BFF;
-  --tuile-priere: #1B54D0; --tuile-grandir: #1B54D0; --tuile-evang: #1B54D0; --tuile-bible: #1B54D0;
-  --ombre: none;
+  --bord: #5E2AA6;
+  --reussite-pale: rgba(140, 240, 181, .16); --erreur-pale: rgba(255, 180, 174, .16);
+  --piste: #52209A;
+  --tuile-ic: #52209A; --tuile-trait: #FFC83A;
+  --tuile-priere: #3E1478; --tuile-grandir: #3E1478; --tuile-evang: #3E1478; --tuile-bible: #3E1478;
+  --ombre: none; --ombre-prune: none;
   color-scheme: dark;
 }

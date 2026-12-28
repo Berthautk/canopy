@@ -4,7 +4,7 @@ import { Icone, Vignette } from '../../composants/Icone.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { useRetourFerme, useConcentre, lireProgres, garderProgres, effacerProgres } from '../../composants/PileCartes.jsx';
-import { TetePas, Couverture } from '../../composants/Lecteur.jsx';
+import { TetePas, Couverture, FlammeTemps } from '../../composants/Lecteur.jsx';
 import { OUVERTURES } from '../../donnees/ouverturesPriere.js';
 import { useSignal } from '../../outils/signal.js';
 import { copier } from '../../outils/partage.js';
@@ -299,7 +299,7 @@ export function CarteCouple() {
   const dans = p && (p.nuit || min > 0 || !moiFini) && (min <= 0 ? (p.nuit ? `Votre ${nomSoiree(p.nuit.fiche).toLowerCase()} a commencé.` : 'C\'est votre heure de prière.') : `${p.nuit ? nomSoiree(p.nuit.fiche) : 'Prochain rendez-vous'} ${min < 60 ? `dans ${min} min` : p.d.toDateString() === new Date().toDateString() ? `à ${direHeure(heure(p.d))}` : p.d.toLocaleDateString('fr-FR', { weekday: 'long' }) + ' à ' + direHeure(heure(p.d))}`);
   return (
     <section class="cp-accueil" aria-label="Notre prière à deux">
-      <div class="mq-equipe__entete"><h2 class="mq-titre">Notre prière à deux.</h2><a href="#/priere/couple/nous">Notre couple ›</a></div>
+      <div class="mq-equipe__entete"><h2 class="mq-titre">Notre prière à deux.</h2><a href="#/priere/couple/nous">Notre couple</a></div>
       <div class="mq-carte cp-accueil__carte">
         <div class="cp-accueil__gens">{roles.map((r) => <p><i class={'cp-point' + (pour[r]?.fin ? ' cp-point--fini' : pour[r] ? ' cp-point--ici' : '')} /><span><b>{relie ? prenomDe(r, c) : `${c.nom} et ${c.conjoint}`}</b><small>{!relie && pour[r]?.fin ? `Vous avez prié à ${direHeure(pour[r].fin)}` : etat(pour[r])}</small></span></p>)}</div>
         <div class="cp-semaine" role="img" aria-label={roles.map((r) => `${relie ? prenomDe(r, c) : 'Prière'} : ${nb(r)} jours sur 7`).join('. ')}>
@@ -413,7 +413,8 @@ function SeanceCouple({ lire, ensemble, titre, n, cle, phases, c, lit, benit, no
         <section class="ps-cadre ps-cadre--ouvert" key={s.k}><span class="ps-cadre__guillemet" aria-hidden="true">“</span><div class="ps-cadre__texte"><p>{texte}</p>{ref && <p class="cp-ref"><TexteRefs texte={ref} /></p>}</div></section>
         <p class="cp-tour">{tour}</p>
       </div>
-      {parSujet > 0 && <div class="cp-temps"><button class="cp-horloge" onClick={() => setPause(!pause)} aria-label={pause ? 'Reprendre le temps' : 'Mettre le temps en pause'} style={{ '--p': reste / parSujet }}><span>{pause ? <Icone nom="lecture" taille={20} /> : reste > 0 ? fmt(reste) : 'Amen'}</span></button><span>{reste > 0 ? 'Priez maintenant ce sujet.' : 'Quand vous êtes prêts, passez au sujet suivant.'}</span><button class="cp-plus" onClick={() => setReste(reste + 60)}>+ 1 min</button></div>}
+      {parSujet > 0 && <FlammeTemps part={Math.max(0, 1 - reste / parSujet)} pause={pause} basculer={() => setPause(!pause)}>
+        {reste > 0 ? 'Priez maintenant ce sujet.' : 'Quand vous êtes prêts, passez au sujet suivant.'} <button type="button" class="cp-plus" onClick={() => setReste(reste + 60)}>+ 1 min</button></FlammeTemps>}
       <footer class="pas-bas"><Ecouter id="cp-sujet" texte={s.t} /><Suite faire={suivant}>{i + 1 < slides.length ? 'Suivant' : 'Amen, terminer'}</Suite></footer>
     </div>);
 }

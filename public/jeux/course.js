@@ -42,7 +42,7 @@ const DEC={
  case(p){const q=pick(['#e2b07a','#d98f5c','#f0d6a4']);me(p,'c',q,0,1.1,0,1.7,2.2,1.7);me(p,'c','#a8442c',0,.35,0,1.73,.5,1.73);me(p,'k','#b98b45',0,3.05,0,2.4,1.9,2.4);me(p,'b','#4a2c1c',0,.8,1.62,.8,1.6,.2);ombre(p,2.6)},
  ecole(p){me(p,'b','#f3dfb4',0,1.4,0,3,2.8,5.4);me(p,'b','#2f6f8f',0,.4,0,3.06,.8,5.46);me(p,'b','#a9432e',0,3,0,3.7,.35,6.1);for(const z of[-1.6,0,1.6])for(const x of[-1.5,1.5])me(p,'b','#355a72',x,1.7,z,.1,.9,.9);ombre(p,3.4)},
  immeuble(p){const h=6+R()*7,q=pick(['#d9a066','#c6cbd0','#9fb4c4','#e4d2b0']);me(p,'b',q,0,h/2,0,3.6,h,3.6);for(let y=1.4;y<h-.6;y+=1.5)me(p,'b','#3b5470',0,y,0,3.7,.65,2.8);ombre(p,3)},
- fleur(p){for(let i=0;i<5;i++){const x=R()*2-1,z=R()*2-1;me(p,'c','#4b8a3a',x,.25,z,.05,.5,.05);me(p,'s',pick(['#ffd34d','#f2688a','#ffffff']),x,.55,z,.18)}},
+ fleur(p){for(let i=0;i<5;i++){const x=R()*2-1,z=R()*2-1;me(p,'c','#4b8a3a',x,.25,z,.05,.5,.05);me(p,'s',pick(['#FFC83A','#f2688a','#ffffff']),x,.55,z,.18)}},
  cactus(p){me(p,'c','#4f8a55',0,1.5,0,.36,3,.36);me(p,'c','#4f8a55',.65,1.7,0,.6,.26,.26);me(p,'c','#4f8a55',1,2.2,0,.22,1.2,.22);me(p,'c','#4f8a55',-.8,1.7,0,.22,1.2,.22);me(p,'c','#4f8a55',-.5,1.25,0,.5,.24,.24);ombre(p,1.1)},
  dune(p){me(p,'s3','#efc678',0,-.6,0,5,2.6,6,{flatShading:false})},
  roc(p){me(p,'d','#b4763f',0,.7,0,1.5,1.3,1.4).rotation.y=R()*3;me(p,'d','#c98a4e',1.3,.3,.4,.7);ombre(p,2)},
@@ -61,7 +61,7 @@ const JS=new THREE.Group();sc.add(JS);JS.visible=false;const jz={};{
 const bulle=new THREE.Mesh(new THREE.SphereGeometry(1.35,20,14),new THREE.MeshBasicMaterial({color:'#7fd0ff',transparent:true,opacity:.28,depthWrite:false}));bulle.position.y=1.1;J.add(bulle);
 const rayon=new THREE.Mesh(new THREE.CylinderGeometry(1.1,2,22,24,1,true),new THREE.MeshBasicMaterial({color:'#fff0ae',transparent:true,opacity:0,side:2,depthWrite:false,blending:THREE.AdditiveBlending}));rayon.position.y=11;sc.add(rayon);
 // Étiquettes
-const etqs={};const etq=(t,c='#8c1414')=>etqs[t+c]??=new THREE.MeshBasicMaterial({transparent:true,map:toile(512,128,x=>{let s=62;x.font=`800 ${s}px Poppins,sans-serif`;while(x.measureText(t).width>440)x.font=`800 ${--s}px Poppins,sans-serif`;const w=x.measureText(t).width+56;x.fillStyle=c;x.beginPath();x.roundRect(256-w/2,14,w,100,30);x.fill();x.lineWidth=6;x.strokeStyle='#fff';x.stroke();x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(t,256,67)})});
+const etqs={};const etq=(t,c='#8c1414')=>etqs[t+c]??=new THREE.MeshBasicMaterial({transparent:true,map:toile(512,128,x=>{let s=62;x.font=`800 ${s}px Figtree,sans-serif`;while(x.measureText(t).width>440)x.font=`800 ${--s}px Figtree,sans-serif`;const w=x.measureText(t).width+56;x.fillStyle=c;x.beginPath();x.roundRect(256-w/2,14,w,100,30);x.fill();x.lineWidth=6;x.strokeStyle='#fff';x.stroke();x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(t,256,67)})});
 const pq=new THREE.PlaneGeometry(1,.25),plaque=(p,t,y,w,z=0,c)=>{const m=new THREE.Mesh(pq,etq(t,c));m.position.set(0,y,z);m.scale.set(w,w,1);m.renderOrder=3;p.add(m)};
 // Objets de la piste
 let objs=[];const lumM=new THREE.MeshLambertMaterial({color:'#ffc83d',emissive:'#ff9d00',emissiveIntensity:.55}),lumG=new THREE.OctahedronGeometry(.34,0);

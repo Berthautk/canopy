@@ -9,7 +9,7 @@ export function BarreEcoute({ id, blocs, titre = 'Écouter' }) {
   const v = useSignal(voix), audio = useSignal(lecteur);
   const actif = v.id === id;
   const ref = useRef(null), [horsVue, setHorsVue] = useState(false);
-  const nomPage = () => document.querySelector('.sous-titre h1')?.textContent || document.querySelector('.sous-titre--lecture')?.textContent || titre;
+  const nomPage = () => document.querySelector('.entete h1, .entete__passage')?.textContent || titre;
   const lancer = (f) => { f(); decrireVoix(location.hash, nomPage()); };   // la lecture continue quand on change de rubrique
   useEffect(() => () => { if (voix.valeur.id === id && !voix.valeur.fond) arreterVoix(); }, [id]);
   useEffect(() => { if (audio.lecture && voix.valeur.lecture) pauseVoix(); }, [audio.lecture]);   // un audio démarre : la voix se tait

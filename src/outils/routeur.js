@@ -20,7 +20,7 @@ const lireProvenance = () => { try { return JSON.parse(sessionStorage.getItem('y
 export const provenance = signal(lireProvenance());
 const fixerProvenance = (v) => { provenance.valeur = v; try { v ? sessionStorage.setItem('yeshaya:provenance', JSON.stringify(v)) : sessionStorage.removeItem('yeshaya:provenance'); } catch {} };
 const titrePage = () => {
-  const t = document.querySelector('.page h2, .sous-titre h1');
+  const t = document.querySelector('.page h2, .entete h1');
   if (!t) return '';
   // Un retour à la ligne compte comme une espace (« Ma journée<br>avec Dieu ») ; la durée affichée à côté n'est pas le titre.
   const c = t.cloneNode(true);

@@ -319,7 +319,7 @@ export function BarreOnglets({ actif }) {
             return (
               <a class="onglet" href={'#/' + (R ? R.route : S[3] || 'accueil')} onClick={(e) => toucherOnglet(id, e)} aria-current={on ? 'page' : undefined}>
                 <span class="onglet__ic">{ICONES_BARRE[id]
-                  ? <Icone nom={'f-' + ICONES_BARRE[id]} taille={25} />
+                  ? <Icone nom={ICONES_BARRE[id]} taille={22} />
                   : <Glyphe nom={R ? R.icone : S[1]} taille={22} />}</span>
                 <span class="onglet__lib">{R ? R.libelle : S[2]}</span>
               </a>

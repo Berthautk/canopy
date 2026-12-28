@@ -114,7 +114,7 @@ export function verifierRappels(notifier) {
     const texte = `C'est l'heure : ${it.libelle || ACTIVITES[it.activite].nom}`;
     try {
       if ('Notification' in window && Notification.permission === 'granted') {
-        navigator.serviceWorker?.ready.then((sw) => sw.showNotification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte, icon: '/icons/yeshaya-v4-192.png', tag: cle, data: { lien: it.lien } })).catch(() => new Notification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte }));
+        navigator.serviceWorker?.ready.then((sw) => sw.showNotification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte, icon: '/icons/yeshaya-prune-192.png', tag: cle, data: { lien: it.lien } })).catch(() => new Notification(estDiscret() ? 'Rappel' : 'Yeshaya', { body: estDiscret() ? "C'est l'heure." : texte }));
       }
     } catch {}
     notifier?.(texte);

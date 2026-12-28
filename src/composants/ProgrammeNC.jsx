@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { Icone } from './Icone.jsx';
+import { Icone, FlammeJour } from './Icone.jsx';
 import { lienDisciple, etatEnvoi } from '../donnees/suivi.js';
 import { chargerFiche, chargerEnseignement } from '../donnees/contenu.js';
 import { lireCarnet, ecrireCarnet } from '../donnees/carnet.js';
@@ -46,7 +46,7 @@ export function ProgrammeNC({ accueil = false }) {
     <section class="pgm pgm--jour" aria-label="Mon programme du jour">
       <div class="pgm__tete">
         <div><h2>Ma journée avec Dieu</h2><p>{tout ? "C'est tout pour aujourd'hui. À demain !" : 'Touche le texte pour ouvrir, la case quand c\'est fait.'}</p></div>
-        <b class="pgm__n">{nb}/{taches.length}</b>
+        <span class="mq-journee__flamme" role="img" aria-label={`${nb} étape${nb > 1 ? 's' : ''} sur ${taches.length}`}><FlammeJour part={taches.length ? nb / taches.length : 0} taille={84} /></span>
       </div>
       {gestes}
       {attente && <p class="pgm__sync pgm__sync--attente"><Icone nom="info" taille={14} /> En attente de réseau : tes gestes partiront chez ton berger dès que possible.</p>}
