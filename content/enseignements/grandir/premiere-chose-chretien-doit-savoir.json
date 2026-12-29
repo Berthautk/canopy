@@ -19,6 +19,7 @@
   {
    "numero": "1",
    "titre": "Pourquoi Jésus devait mourir",
+   "image": "/assets/symboles/agneau.webp",
    "references": [
     "Genèse 2:17",
     "Romains 6:23",
@@ -99,6 +100,7 @@
   {
    "numero": "2",
    "titre": "Avant la croix : la dernière nuit",
+   "image": "/assets/scenes-bibliques/dernier-repas.webp",
    "references": [
     "Jean 10:18",
     "Luc 22:42"
@@ -114,7 +116,8 @@
      "texte": "On avait déjà essayé de le tuer. À Nazareth, on avait voulu le jeter d'une montagne. Au temple, on avait ramassé des pierres. Chaque fois, il était passé au milieu d'eux et il était parti. Personne ne pouvait le prendre tant que l'heure n'était pas venue."
     },
     {
-     "verset": "Jean 10:18"
+     "verset": "Jean 10:18",
+     "rappel": true
     },
     {
      "texte": "Il parlait de sa vie. On n'a pas arraché la vie à Jésus. Il l'a déposée."
@@ -169,6 +172,7 @@
   {
    "numero": "3",
    "titre": "Pendant la croix : six heures qui ont tout changé",
+   "image": "/assets/objets-bibliques/couronne-epines.webp",
    "references": [
     "Luc 23:34",
     "Ésaïe 53:5",
@@ -195,7 +199,8 @@
      "texte": "Tous se moquaient : les passants, les chefs, les soldats. N'importe quel homme aurait maudit ses bourreaux. La première parole de Jésus en croix a été une prière pour eux."
     },
     {
-     "verset": "Luc 23:34"
+     "verset": "Luc 23:34",
+     "rappel": true
     },
     {
      "texte": "Il avait enseigné d'aimer ses ennemis. Il l'a fait avec des clous dans les mains."
@@ -262,6 +267,7 @@
   {
    "numero": "4",
    "titre": "Après la croix : le tombeau, la victoire, le trône",
+   "image": "/assets/symboles/tombeau-lumineux.webp",
    "references": [
     "Matthieu 28:6"
    ],
@@ -322,6 +328,7 @@
   {
    "numero": "5",
    "titre": "Ce que la croix a changé pour toi",
+   "image": "/assets/temoignage/chaines-brisees.webp",
    "references": [],
    "blocs": [
     {
@@ -353,6 +360,7 @@
   {
    "numero": "6",
    "titre": "Ma décision et ma prière",
+   "image": "/assets/vie-chretienne/priere-au-pied-de-la-croix.webp",
    "references": [],
    "blocs": [
     {
@@ -372,6 +380,7 @@
   {
    "numero": "7",
    "titre": "Pour réfléchir",
+   "image": "/assets/etude-biblique/bible-surlignee.webp",
    "references": [],
    "blocs": [
     {
