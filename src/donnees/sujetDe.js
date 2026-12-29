@@ -1,10 +1,11 @@
 // Les titres sont imagés (« Le lingot sous la tente ») : le sujet de la leçon se lit dans son identifiant (« chretien-et-argent »).
 // Quand l'identifiant ne contient pas le mot que les gens écrivent, on l'ajoute ici. Ces mots ne s'affichent jamais.
 const MOTS = {
-  'enseignement-premiere-chose-chretien-doit-savoir': 'croix crucifixion mort résurrection salut évangile tombeau calvaire golgotha barabbas agneau',
-  'enseignement-mon-identite-en-christ': 'identité enfant de Dieu nouvelle créature honte culpabilité condamnation accusateur valeur adoption héritier ambassadeur Mephiboscheth Gédéon',
-  'enseignement-fidele-ami': 'fidélité de Dieu amitié trahison trahi abandon solitude seul oublié attente épreuve fournaise Joseph Pierre reniement',
-  'enseignement-vivre-en-vainqueur': 'victoire vainqueur croix tentation péché diable Satan chair monde armure armes combat David Goliath Joseph pensées chute rechute se relever Josaphat louange',
+  'enseignement-premiere-chose-chretien-doit-savoir': 'croix crucifixion mort résurrection salut évangile tombeau calvaire golgotha barabbas agneau serpent d’airain Ésaïe 53 preuves histoire',
+  'enseignement-mon-identite-en-christ': 'identité enfant de Dieu nouvelle créature honte culpabilité condamnation accusateur valeur adoption héritier ambassadeur Mephiboscheth Gédéon Babylone Daniel Perpétue',
+  'enseignement-fidele-ami': 'fidélité de Dieu amitié trahison trahi abandon solitude seul oublié attente épreuve fournaise Joseph Pierre reniement David Jonathan Lazare Marthe Polycarpe Scriven',
+  'enseignement-vivre-en-vainqueur': 'victoire vainqueur croix tentation péché diable Satan chair monde armure armes combat David Goliath Joseph pensées chute rechute se relever Josaphat louange esclavage liberté Josué',
+  'enseignement-sang-de-l-alliance': 'sang de Jésus alliance nouvelle alliance sceau testament nom de Jésus autorité plaider le sang accusateur culpabilité conscience sainte cène Pâque expiation protection délivrance malédiction familiale',
   'enseignement-foyer-selon-le-coeur-de-dieu': 'mariage couple mari femme époux famille dot divorce',
   'enseignement-chretien-et-copinage': 'fiançailles petit ami petite amie amoureux célibat célibataire couple sexualité',
   'enseignement-chretien-et-polygamie': 'mariage couple deuxième femme deuxième bureau maîtresse infidélité stérilité veuve',
