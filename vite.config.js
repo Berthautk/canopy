@@ -96,18 +96,18 @@ export default defineConfig({
       manifest: false,             // on garde public/manifest.webmanifest
       workbox: {
         ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^i$/],   // i : empreinte des logos (logos)
-        importScripts: ['sw-protection.js?v=' + version, 'sw-notifications.js?v=' + version],   // la version du cache : la changer dans package.json fait passer tous les téléphones à la nouvelle version.   // clic sur une notification de rappel
+        importScripts: ['sw-essai.js', 'sw-protection.js?v=' + version, 'sw-notifications.js?v=' + version],   // la version du cache : la changer dans package.json fait passer tous les téléphones à la nouvelle version.   // clic sur une notification de rappel
         clientsClaim: true,   // contrôle la page dès la 1re visite : ce qui est ouvert est gardé pour le hors ligne
         skipWaiting: true,
         // Coquille de l'app : précachée pour fonctionner hors ligne dès la 1re visite.
         globPatterns: ['**/*.{js,css,html,woff2,ico,webmanifest}', 'icons/*.{png,svg}', 'jeux/portraits/*.webp', 'jeux/scenes/*.webp', 'jeux/affiches/*.webp'],
         // Les illustrations ne sont pas précachées (poids) : mises en cache à la demande, ou toutes d'un coup (Mes téléchargements).
-        globIgnores: ['**/404.html', 'assets/**', 'bible/**', 'islam/**', 'contenus/couple-an-*'],   // l'année du couple : le mois en cours et le suivant sont gardés à la demande (donnees/couple.js)
+        globIgnores: ['**/404.html', '**/essai.*', 'assets/**', 'bible/**', 'islam/**', 'contenus/couple-an-*'],   // l'année du couple : le mois en cours et le suivant sont gardés à la demande (donnees/couple.js)
           // les textes (contenus/) sont précachés : toute l'app fonctionne hors ligne
         // Les deux photos du haut (Accueil et Prière) : là dès l'installation, même sans connexion.
         additionalManifestEntries: ['accueil/accueil-priere-prune', 'accueil/bible-ouverte-prune', 'bible/couverture'].map((n) => { const f = `assets/${n}.webp`; return { url: f, revision: createHash('md5').update(readFileSync('public/' + f)).digest('hex') }; }),
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//, /^\/audio\//, /^\/confidentialite\.html/, /^\/jeux\//, /^\/decouvrir/, /^\/partage\//],
+        navigateFallbackDenylist: [/^\/essai/, /^\/api\//, /^\/audio\//, /^\/confidentialite\.html/, /^\/jeux\//, /^\/decouvrir/, /^\/partage\//],
         runtimeCaching: [
           {
             // Texte des enseignements : téléchargé à l'ouverture, puis gardé pour la lecture hors ligne.
