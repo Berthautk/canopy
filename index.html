@@ -21,7 +21,7 @@
   <link rel="icon" href="/icons/yeshaya-prune-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/icons/yeshaya-prune-180.png">
   <script>
-/* Protection contre la page blanche : si le code de l'app n'arrive pas, on retire les copies abîmées, on le redemande au serveur, puis on rouvre.
+/* Protection contre la page blanche : si le code de l'app n'arrive pas, on remplace les copies abîmées par celles du serveur, puis on rouvre.
    Ne touche jamais au journal, à la progression ni au carnet. Voir aussi public/sw-protection.js. */
 (function(){
 var CLE='yeshaya:reparation',occupe=false;
@@ -31,16 +31,15 @@ var bon=function(u){return fetch(u,{cache:'reload'}).then(function(r){return r.o
 var tous=function(l){return Promise.all(l.map(bon)).then(function(x){return x.length>0&&x.every(Boolean)})};
 var precaches=async function(){return window.caches?(await caches.keys()).filter(function(n){return /precache/.test(n)}):[]};
 async function nettoyer(){for(var n of await precaches()){var c=await caches.open(n);for(var q of await c.keys()){var u=new URL(q.url);if(!/^\/(app|contenus)\//.test(u.pathname))continue;
-  var r=await c.match(q);if(!r||!estPage(r))continue;await c.delete(q);var neuf=await bon(u.pathname);if(neuf)await c.put(q,neuf)}}}
-function dire(texte,bouton){var s=document.getElementById('splash'),a=document.getElementById('app');if(s)s.remove();if(!a)return;a.innerHTML='<div role="status" style="min-height:100vh;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;color:#fff;font:600 18px/1.45 Figtree,system-ui,sans-serif"><p style="margin:0;max-width:22em"></p></div>';
+  var r=await c.match(q);if(!r||!estPage(r))continue;await c.delete(q);await c.put(q,await bon(u.pathname)||r)}}}
+function dire(texte,bouton){var s=document.getElementById('splash'),a=document.getElementById('app');if(s)s.remove();if(!a)return;a.innerHTML='<div role="status" style="min-height:100vh;background:linear-gradient(180deg,#A044FF,#6A12CE);box-sizing:border-box;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;color:#fff;font:600 18px/1.45 Figtree,system-ui,sans-serif"><p style="margin:0;max-width:22em"></p></div>';
   a.querySelector('p').textContent=texte;if(!bouton)return;var b=document.createElement('button');b.textContent='Réessayer';b.style.cssText='border:0;border-radius:18px;padding:15px 30px;background:#FFB52E;color:#23093F;font:800 18px Figtree,system-ui,sans-serif';b.onclick=function(){noter(0);location.reload()};a.firstChild.appendChild(b)}
 async function reparer(){
   if(occupe||window.__yeshayaPret)return;occupe=true;var n=compte(),echec='Yeshaya n’a pas pu s’ouvrir. Vérifie ta connexion à Internet, puis touche « Réessayer ». Tout ce que tu as écrit est gardé.';
   if(n>=3)return dire(echec,true);
   dire('Un instant, Yeshaya se remet en ordre…');
-  try{await nettoyer()}catch(e){}
   var miens=[].map.call(document.querySelectorAll('script[type=module][src],link[rel=stylesheet][href],link[rel=modulepreload][href]'),function(x){return new URL(x.src||x.href).pathname});
-  for(var t of [0,1500,4000,8000]){await attendre(t);
+  for(var t of [0,1500,4000,8000]){await attendre(t);try{await nettoyer()}catch(e){}
     if(await tous(miens)){noter(n+1);return location.reload()}
     // Le serveur a peut-être déjà une version plus neuve, complète : on la prend.
     var h=await fetch('/index.html?reparation='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).catch(function(){return ''});

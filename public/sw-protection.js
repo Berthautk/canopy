@@ -27,15 +27,12 @@
     return (await redemander(u)) || new Response('', { status: 404, statusText: 'Fichier absent' });
   };
 
-  // Une copie abîmée est retirée et remplacée par le bon fichier. Sans réseau, elle est seulement ignorée.
+  // Une copie abîmée est remplacée, à sa place, par le bon fichier : il servira aussi hors connexion. Si le serveur ne l'a pas encore, elle est ignorée, et on réessaie à la prochaine ouverture.
   self.caches.match = async (req, options) => {
     const rep = await chercher(req, options), u = rep && lire(req);
     if (!rep || !estCode(u) || !estPage(rep)) return rep;
     const nom = options && options.cacheName, bon = await redemander(u);
-    if (nom) {
-      const c = await self.caches.open(nom);
-      if (bon) await c.put(req, bon.clone()); else await c.delete(req, options);
-    }
+    if (nom && bon) await (await self.caches.open(nom)).put(req, bon.clone());
     return bon || undefined;
   };
 })();
