@@ -5,6 +5,8 @@ const MOTS = {
   'enseignement-mon-identite-en-christ': 'identité enfant de Dieu nouvelle créature honte culpabilité condamnation accusateur valeur adoption héritier ambassadeur Mephiboscheth Gédéon Babylone Daniel Perpétue',
   'enseignement-fidele-ami': 'fidélité de Dieu amitié trahison trahi abandon solitude seul oublié attente épreuve fournaise Joseph Pierre reniement David Jonathan Lazare Marthe Polycarpe Scriven',
   'enseignement-vivre-en-vainqueur': 'victoire vainqueur croix tentation péché diable Satan chair monde armure armes combat David Goliath Joseph pensées chute rechute se relever Josaphat louange esclavage liberté Josué',
+  'enseignement-adorer-en-esprit-et-en-verite': 'adoration adorer louange louer remercier action de grâce esprit vérité Samaritaine puits Jean 4 culte chant Saint-Esprit Père Abraham Isaac Marie parfum Paul Silas veau d’or psaumes types de prière',
+  'enseignement-meme-le-vent-lui-obeit': 'tempête vent mer barque Jésus dort calme peur épreuve création Créateur nature obéissance Marc 4 Jonas Pierre marche sur l’eau Wesley qui est Jésus',
   'enseignement-sang-de-l-alliance': 'sang de Jésus alliance nouvelle alliance sceau testament nom de Jésus autorité plaider le sang accusateur culpabilité conscience sainte cène Pâque expiation protection délivrance malédiction familiale',
   'enseignement-foyer-selon-le-coeur-de-dieu': 'mariage couple mari femme époux famille dot divorce',
   'enseignement-chretien-et-copinage': 'fiançailles petit ami petite amie amoureux célibat célibataire couple sexualité',
