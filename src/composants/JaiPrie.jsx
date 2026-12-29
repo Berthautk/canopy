@@ -1,12 +1,13 @@
 // « J'ai prié » et la bienvenue : à la fin de chaque endroit qui invite à recevoir Jésus. Jamais pour celui qui marche déjà avec lui.
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { Icone, FlammeJour } from './Icone.jsx';
 import { usePassage } from './Verset.jsx';
 import { useConcentre } from './PileCartes.jsx';
 import { arreterVoix } from '../audio/voix.js';
 import { remplacerPlein } from '../outils/routeur.js';
 import { ecrireReference, lireReference } from '../bible/references.js';
-import { aPrie, pasEncore, revient } from '../donnees/paix.js';
+import { aPrie, pasEncore, revient, enPaix } from '../donnees/paix.js';
+import { parcours, noterDecision } from '../donnees/priere.js';
 import { lienDisciple } from '../donnees/suivi.js';
 import { lireDisciples } from '../donnees/carnet.js';
 
@@ -16,24 +17,28 @@ function Bienvenue({ retour }) {
     <div class="lecteur fin-ens jai-prie" role="dialog" aria-modal="true" aria-label={retour ? 'Bon retour à la maison' : 'Bienvenue dans la famille de Dieu'}>
       <div class="fin-ens__corps">
         <FlammeJour taille={150} />
-        <h1>{retour ? 'Bon retour à la maison !' : 'Bienvenue dans la famille de Dieu !'}</h1>
+        <h1>{retour ? 'Bravo ! Bon retour à la maison !' : 'Bravo ! Bienvenue dans la famille de Dieu !'}</h1>
         {texte && <p class="jai-prie__verset">« {texte} »</p>}
         <p class="jai-prie__ref">{ecrireReference(lireReference(ref))}</p>
+        <p class="jai-prie__aide">Nous voulons t'encourager. Si tu as besoin d'une Bible, d'un livre, ou d'être accompagné dans ta foi, écris-nous : nous marcherons avec toi.</p>
       </div>
       <div class="fin-ens__bas">
         <button type="button" class="mq-bouton" onClick={() => remplacerPlein('accueil')}>{relie ? 'Continuer mon parcours' : lireDisciples().length ? "Aller à l'accueil" : 'Commencer mon parcours'} <Icone nom="chevron" taille={21} trait={2.6} /></button>
         {relie ? <button type="button" class="jai-prie__second" onClick={() => remplacerPlein('accompagner/disciple')}><Icone nom="main-coeur" taille={22} /> En parler à mon berger</button>
           : <button type="button" class="jai-prie__second" onClick={() => remplacerPlein('accompagner/trouver')}><Icone nom="main-coeur" taille={22} /> Trouver un berger</button>}
+        <button type="button" class="jai-prie__lien" onClick={() => remplacerPlein('ecrire?sujet=accompagnement')}>Nous écrire</button>
       </div>
     </div>);
 }
 
+// Celui qui marche déjà avec Jésus et qui vient de prier arrive tout de suite à la bienvenue : son accueil ne change pas.
 // source : d'où vient la prière (compté sans nom, comme avant). fermer : ce qui se passe après « Pas encore ».
-export function JaiPrie({ source, fermer }) {
-  const [coche, setCoche] = useState(false), [fait, setFait] = useState(false), [retour] = useState(revient);
+export function JaiPrie({ source, fermer, prie }) {
+  const [coche, setCoche] = useState(false), [deja] = useState(enPaix), [fait, setFait] = useState(deja), [retour] = useState(revient);
   useConcentre();
+  useEffect(() => { if (!deja) return; if (!parcours.valeur.decision) noterDecision(source); prie?.(); }, []);
   if (fait) return <Bienvenue retour={retour} />;
-  const continuer = async () => { arreterVoix(); await aPrie(source); setFait(true); };
+  const continuer = async () => { arreterVoix(); await aPrie(source); prie?.(); setFait(true); };
   return (
     <div class="lecteur fin-ens jai-prie" role="dialog" aria-modal="true" aria-label="J'ai prié">
       <div class="fin-ens__corps">

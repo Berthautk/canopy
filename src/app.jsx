@@ -76,7 +76,7 @@ import { suivreRubrique } from './donnees/rythme.js';
 import { Confidentialite, VERSION_POLITIQUE } from './ecrans/Confidentialite.jsx';
 import { DemanderPriere } from './ecrans/priere/DemanderPriere.jsx';
 import { EcrireEquipe } from './ecrans/EcrireEquipe.jsx';
-import { RecevoirJesus } from './composants/DonnerSaVie.jsx';
+import { CheminSalut } from './composants/CheminSalut.jsx';
 import { compterPage } from './donnees/mesure.js';
 import { Jouer, BlocJeux, BLOCS, TITRES_JEUX, VersJeu, estUnJeu } from './ecrans/jeux/Jouer.jsx';
 import { ProtectionYeux } from './ecrans/jeux/Yeux.jsx';
@@ -209,7 +209,7 @@ function Ecran({ r }) {
   if (a === 'orizon') return <Demenagement />;
   if (a === 'confidentialite') return <Confidentialite />;
   if (a === 'ecrire') return <EcrireEquipe />;
-  if (a === 'recevoir-jesus') return <RecevoirJesus />;
+  if (a === 'recevoir-jesus') return <CheminSalut source={r.params.source || 'enseignement'} fermer={() => quitterVers('accueil')} />;
   if (a === 'mon-chemin') return b ? <Consolation /> : <MonChemin />;
   if (a === 'a-propos') return <APropos />;
   if (a === 'telechargements') return <Telechargements />;

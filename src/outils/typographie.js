@@ -37,7 +37,8 @@ export function listeObjectifs(objectifs, n = 3) {
 }
 
 // À l'écran, un titre ne finit jamais par un point (« ? », « ! » et « … » restent). Les textes d'origine ne changent pas : la voix garde le point, pour marquer l'arrêt.
-export const sansPoint = (t) => (typeof t === 'string' ? t.replace(/([^.…])\s*\.\s*$/, '$1') : t);
+// « es-tu » ne se coupe pas au trait d'union : un signe invisible (U+2060) tient les deux mots ensemble.
+export const sansPoint = (t) => (typeof t === 'string' ? t.replace(/([^.…])\s*\.\s*$/, '$1').replace(/-(?=(?:t-)?(?:tu|vous|nous|il|elle|on|ils|elles|je|ce|moi|toi|le|la|les|lui|leur|en|y)(?![\wà-ÿ-]))/gi, '-\u2060') : t);
 
 // Un verset cité seul peut commencer ou finir au milieu d'une phrase : les points de suspension le montrent. Aucun mot n'est changé.
 export const citer = (t) => {

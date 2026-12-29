@@ -121,7 +121,7 @@ function Etape({ cfg, id, n, faits, decision: d0, ecouter, reprendre }) {
   // Un jour qui n'est pas rangé dans un niveau : la suite est le jour d'après.
   const suivante = !place && cfg.liste().find((x) => x.jour === n + 1);
   const d = {
-    id: vid, x: { type, n }, invite: !!j.decision || j.fin === 'complet', titre: j.titre, image: j.image, phrase: premierePhrase(j.resume || paras(j.introduction || j.texte)[0]), resume: '', minutes: Math.max(3, Math.round(mots / 136)), nb: j.sections?.length || 1,
+    id: vid, x: { type, n }, priereEcrite: !!j.decision, titre: j.titre, image: j.image, phrase: premierePhrase(j.resume || paras(j.introduction || j.texte)[0]), resume: '', minutes: Math.max(3, Math.round(mots / 136)), nb: j.sections?.length || 1,
     ou: `${cfg.titre}, ${cfg.unite === 'Jour' ? 'jour ' + n : n + ' sur ' + cfg.total()}`, mention: nomAuteur(j.auteur), auteur: nomAuteur(j.auteur), embleme: true, verset: j.memoriser || j.versets[0], versets: [j.memoriser, ...j.versets], objectifs: j.objectifs,
     points: (j.sections || []).map((s) => s.titre), decision: j.pratique, questions: j.quiz, sujets: j.sujets, lu: fait, noterFin: () => { if (!fait) terminerJour(n, cfg.cle); },
     partager: () => partager({ titre: j.titre, texte: `${j.titre}\n${j.objectifs?.[0] || ''}`, chemin: `grandir/${id}/${n}` }),

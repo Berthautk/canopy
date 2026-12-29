@@ -2321,6 +2321,18 @@ button.pas-tete__ou { padding: 0 2px; border: 0; background: none; font: inherit
 .mc-peine { display: flex; align-items: center; gap: 12px; min-height: 52px; margin: 14px 2px 0; padding: 4px 8px; color: var(--accent-texte); font: 600 1rem/1.35 var(--police-titre); text-decoration: none; } .mc-peine span { flex: 1; } .mc-peine svg { flex: none; }
 @media (max-height: 640px) { .premiere--texte { padding-top: calc(env(safe-area-inset-top, 0px) + 72px); } .premiere--texte h1 { font-size: 1.35rem; } .jai-prie__case { min-height: 62px; } .jai-prie__verset { font-size: 1.05rem; } }
 
+/* ----- « Es-tu en paix avec Dieu ? » : la question, puis l'explication ----- */
+.pl-carte .sal-question { margin: 4px 0 16px; font: 800 1.2rem/1.35 var(--police-titre); color: var(--titre); }
+.sal-choix { display: grid; gap: 10px; } .sal-choix .mq-bouton, .sal-choix .ens-page__prier { width: 100%; min-height: 62px; margin: 0; } .sal-choix .mq-bouton { justify-content: center; gap: 10px; font-size: 1.08rem; line-height: 1.25; } .sal-choix svg { flex: none; }
+.sal-choix [aria-pressed='true'] { outline: 3px solid var(--accent-texte); outline-offset: 2px; }
+.sal-choix__tard { display: grid; place-items: center; min-height: 48px; padding: 6px 10px; border: 0; border-radius: 14px; background: none; color: var(--accent-texte); font: 700 1.03rem/1.3 var(--police-titre); text-align: center; text-decoration: none; }
+.sal-miroir { display: grid; gap: 12px; margin: 0 0 20px; padding: 0; list-style: none; } .sal-miroir li { padding: 13px 15px; border-radius: 18px; background: var(--surface-2); color: var(--texte); font: 500 1.06rem/1.48 var(--police-titre); }
+.sal-compte { margin: 4px 0 20px; padding: 16px; border-radius: 22px; background: var(--surface-2); } .sal-compte p { margin: 0; font: 700 1.03rem/1.35 var(--police-titre); color: var(--titre); }
+.sal-compte [role='radiogroup'] { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0 16px; } .sal-compte [role='radio'] { min-height: 48px; padding: 0 6px; border: 1.5px solid var(--contour); border-radius: 15px; background: var(--surface); color: var(--texte); font: 700 1.05rem/1 var(--police-titre); } .sal-compte [aria-checked='true'] { border-color: transparent; background: var(--flamme-2); color: var(--sur-orange); }
+.sal-compte__total b { display: block; font: 800 2.3rem/1.1 var(--police-titre); color: var(--titre); } .sal-compte__total span { font: 600 1.03rem/1.35 var(--police-titre); color: var(--texte); }
+.jai-prie__aide { margin: 18px 0 0; font: 500 1.03rem/1.5 var(--police-titre); color: var(--blanc); text-wrap: pretty; }
+.sal-lien { text-decoration: none; padding: 4px 12px; text-align: center; } .fin-ens .sal-tard { min-height: 48px; border: 0; background: none; color: var(--blanc); font: 700 1.05rem/1.3 var(--police-titre); }
+
 /* ----- La bannière de l'accueil ----- */
 .accueil .carrousel { position: relative; margin: 14px -4px 0; } .accueil .carrousel__case { display: flex; padding: 0 4px; }
 .ban { position: relative; isolation: isolate; flex: 1; min-width: 0; display: flex; align-items: center; min-height: 118px; padding: 14px 64px 26px 18px; box-sizing: border-box; border-radius: 22px; overflow: hidden; background: var(--degrade-banniere); color: var(--blanc); text-decoration: none; }

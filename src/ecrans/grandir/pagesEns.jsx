@@ -28,11 +28,12 @@ export function atelier(va) {
   const libre = (v) => ({ v: () => v });
   const rappel = (ref) => { const r = lireReference(ref), t = r ? ecrireReference(r) : ref; return <p class="ens-page__rappel" {...lire({ texte: t + '.' })}><a href={r ? '#/' + cheminLire(r) : undefined}>{t}</a></p>; };
 
+  // attend : la page pose une question ; on n'avance qu'en choisissant une réponse.
   // Un chapitre est une page : { etape } ou { partie }, son titre, et ses passages. muet : une page à toucher (questions), que la voix ne lit pas.
-  const chapitre = ({ etape, partie, titre, dit, muet, avant, image, items }) => {
+  const chapitre = ({ etape, partie, titre, dit, muet, avant, image, attend, items }) => {
     const voixTitre = muet ? {} : lire({ texte: dit || avecPoint(titre) });
     pages.push(pageLecon({
-      attrs: partie ? { 'data-partie': partie } : { 'data-etape': etape }, classe: 'ens-page', titre, dit: voixTitre,
+      attrs: partie ? { 'data-partie': partie } : { 'data-etape': etape, 'data-attend': attend || undefined }, classe: 'ens-page', titre, dit: voixTitre,
       corps: <>
         {versetDabord([avant && libre(<p class="ens-page__avant"><TexteRefs texte={avant} /></p>), ...items]).map((x) => (x.rappel ? rappel(x.rappel) : x.v()))}
         {image && <img class="ens-page__image" src={image} alt="" loading="lazy" />}

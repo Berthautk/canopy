@@ -116,6 +116,14 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
   const total = etapes.length + 1, fin = total - 1, bornee = (k) => Math.max(0, Math.min(fin, k));   // le dernier écran est la fin
   const [n, setN] = useState(() => bornee(depart.depuisDebut ? 0 : depart.etape ?? Math.max(0, etapes.findIndex((_, k) => depart.partie && partieDe(k) === depart.partie))));
   const [vitesse, setVitesse] = useState(false), [seLit, setSeLit] = useState(false), [lancee, setLancee] = useState(!!depart.voix);   // lancee : la voix a été lancée, on montre « Lecture continue »
+  const attend = !!etapes[n]?.[0]?.props?.['data-attend'];   // la page pose une question : on avance en choisissant une réponse, jamais tout seul
+  // Les réponses sont plus bas que l'écran (petit téléphone, texte « Très grande ») : un bouton « Répondre » y conduit.
+  const [plusBas, setPlusBas] = useState(false), choixIci = () => corps.current?.querySelector(`[data-ecran="${n}"] .sal-choix`);
+  useEffect(() => {
+    const c = attend && choixIci(); if (!c || typeof IntersectionObserver === 'undefined') { setPlusBas(false); return; }
+    const o = new IntersectionObserver(([x]) => setPlusBas(x.intersectionRatio < .5 && x.boundingClientRect.top > innerHeight * .3), { threshold: [0, .5] });
+    o.observe(c); return () => o.disconnect();
+  }, [n, attend]);
   const ici = useRef(n); ici.current = n;
   const suite = useRef(!!depart.voix), aLancer = useRef(!!depart.voix), finie = useRef(false);   // suite : la personne a lancé l'écoute, la page suivante se lira après « Suivant »
   const sortir = () => (ici.current === fin ? finir : fermer)();
@@ -177,17 +185,17 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
   };
   // Lecture continue : la page est lue, on tourne. Une page sans rien à lire (des questions à cocher) est passée ; tout s'arrête sur l'écran de la fin.
   useEffect(() => {
-    if (!ecoutee || !enContinu || n >= fin) return;
+    if (!ecoutee || !enContinu || attend || n >= fin) return;
     const t = setTimeout(() => { let k = n + 1; while (k < fin && !passages(k).length) k++; suite.current = true; aller(k, true); }, 650);
     return () => clearTimeout(t);
-  }, [ecoutee, enContinu, n]);
+  }, [ecoutee, enContinu, attend, n]);
   // Tourner la page avec le doigt : vers la gauche, la suivante ; vers la droite, celle d'avant.
   const doigt = useRef(null);
   const poser = (e) => { const t = e.touches[0], c = e.target.closest?.('textarea, input, select, [data-glisse]'); doigt.current = e.touches.length === 1 && !c && t.clientX > 18 && t.clientX < innerWidth - 18 ?   /* le bord : le geste « retour » du téléphone */ { x: t.clientX, y: t.clientY } : null; };
   const lever = (e) => {
     const d = doigt.current, t = e.changedTouches[0]; doigt.current = null; if (!d || String(getSelection?.() || '')) return;
     const x = t.clientX - d.x, y = t.clientY - d.y; if (Math.abs(x) < 56 || Math.abs(x) < 1.8 * Math.abs(y)) return;
-    if (x < 0 && n < fin) aller(n + 1, true); else if (x > 0 && n) aller(n - 1);
+    if (x < 0 && n < fin && !attend) aller(n + 1, true); else if (x > 0 && n) aller(n - 1);
   };
   // Les noms des pages, pour en ouvrir une directement. Dans un enseignement, un nom par point, pas un par petite page.
   const nomPage = (k) => sansPoint((!partieDe(k) && k ? '' : corps.current?.querySelector(`[data-ecran="${k}"] :is(h2, h3)`)?.textContent.replace(/^\d+\.?\s*/, '')) || nomDe(k));
@@ -222,8 +230,9 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
             {VITESSES_VOIX.map((x) => <button aria-pressed={v.vitesse === x} onClick={() => vitesseVoix(x)}>{String(x).replace('.', ',')}×</button>)}
             <button onClick={() => sauterVoix(1)} aria-label="Passage suivant"><Icone nom="chevron" taille={18} /></button>
           </div>)}
-        {ecoutee && !enContinu ? <p class="page-ecoutee" role="status"><Icone nom="verifie" taille={18} trait={3} /> Page écoutée. Touche « Suivant ».</p>
-          : enContinu && lancee && (enLecture || ecoutee) ? <p class="page-ecoutee"><Icone nom="son" taille={18} /> La page tourne avec la voix.</p> : null}
+        {ecoutee && attend ? <p class="page-ecoutee" role="status"><Icone nom="verifie" taille={18} trait={3} /> Touche ta réponse.</p>
+          : ecoutee && !enContinu ? <p class="page-ecoutee" role="status"><Icone nom="verifie" taille={18} trait={3} /> Page écoutée. Touche « Suivant ».</p>
+          : enContinu && lancee && !attend && (enLecture || ecoutee) ? <p class="page-ecoutee"><Icone nom="son" taille={18} /> La page tourne avec la voix.</p> : null}
         {lancee && seLit && (
           <div class="lect-continue">
             {continu && <button type="button" role="switch" aria-checked={enContinu} onClick={() => modifierReglages({ lectureContinue: !enContinu })}><Icone nom="enchainer" taille={21} /><b>Lecture continue</b><i aria-hidden="true" /></button>}
@@ -231,7 +240,8 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
           </div>)}
         <div class="pas-bas">
           {seLit && <button class={'pas-bas__second' + (enLecture ? ' pas-bas__second--on' : '')} onClick={ecouter}><Icone nom={enLecture ? 'pause' : ecoutee ? 'rejouer' : 'son'} taille={20} /> {enLecture ? 'Pause' : ecoutee ? 'Réécouter' : 'Écouter'}</button>}
-          <button class={'pas-bas__suite' + (ecoutee ? ' halo' : '')} onClick={() => aller(n + 1, true)}>Suivant <Icone nom="chevron" taille={20} /></button>
+          {attend && plusBas && <button type="button" class="pas-bas__suite pas-bas__repondre" onClick={() => choixIci()?.scrollIntoView({ block: 'end', behavior: 'smooth' })}>Répondre <Icone nom="bas" taille={20} /></button>}
+          {!attend && <button class={'pas-bas__suite' + (ecoutee ? ' halo' : '')} onClick={() => aller(n + 1, true)}>Suivant <Icone nom="chevron" taille={20} /></button>}
         </div>
       </>}
     </div>

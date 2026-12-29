@@ -14,9 +14,11 @@ import { useSignal } from '../../outils/signal.js';
 import { lectures, marquerOuvert } from '../../donnees/lectures.js';
 import { parcours } from '../../donnees/priere.js';
 import { estFait, placeEns, apresEns } from '../../donnees/suiteEns.js';
-import { chemin, dansMonChemin, finirDansChemin, enPaix } from '../../donnees/paix.js';
+import { chemin, dansMonChemin, finirDansChemin, enPaix, pasEncore } from '../../donnees/paix.js';
 import { JaiPrie } from '../../composants/JaiPrie.jsx';
-import { PriereSalut } from '../../composants/DonnerSaVie.jsx';
+import { PriereSalut, reponses, noterReponse, pageReponse } from '../../composants/DonnerSaVie.jsx';
+import { CheminSalut } from '../../composants/CheminSalut.jsx';
+import { voix, arreterVoix } from '../../audio/voix.js';
 import { PrierPlein } from '../priere/PrierPlein.jsx';
 import { useVoixActive } from '../../composants/Ecouter.jsx';
 
@@ -124,7 +126,13 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
   const [lecture, setLecture] = useState(null), [vue, setVue] = useState(''), [prie, setPrie] = useState(false), [menu, setMenu] = useState(false);
   const [rep, setRep] = useState({}), [suivi, setSuivi] = useState(() => !!place && seriesSuivies().includes(place.niveau.id));
   const ch = dansMonChemin(d.x, useSignal(chemin)), [salut, setSalut] = useState(''), [dit, setDit] = useState(false), montre = useRef(false);   // affiché une fois, « J'ai prié » reste jusqu'à la bienvenue
-  const invite = (d.invite || ch?.x.priere) && !dit && (montre.current || !enPaix());
+  const rep0 = useSignal(reponses)[d.id];   // la réponse à « Es-tu en paix avec Dieu ? »
+  // « J'ai prié » à la fin : seulement quand la leçon porte elle-même la prière écrite, et que la personne n'a pas répondu « pas maintenant ».
+  const invite = (d.priereEcrite || ch?.x.priere) && !dit && rep0 !== 'tard' && (montre.current || !enPaix());
+  useEffect(() => { noterReponse(d.id, undefined); }, [d.id]);
+  useEffect(() => { if (rep0 === 'tard' && ch?.x.priere) pasEncore(); }, [rep0]);
+  const suivait = useRef(false); if (rep0 === 'oui' && voix.valeur.id === d.id && (voix.valeur.lecture || voix.valeur.termine)) suivait.current = true;   // la voix lisait : elle continue avec l'explication
+  useEffect(() => { if (rep0 === 'oui' && !suivait.current) arreterVoix(); }, [rep0]);
   const noterFin = () => { d.noterFin(); finirDansChemin(d.x); };
   const partir = () => quitterVers('grandir');   // terminé, ou fermé : on revient là d'où l'on vient
   useConcentre();
@@ -174,6 +182,8 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
         ecranFin={({ avant, fermer }) => invite && (montre.current = true) ? <JaiPrie source="enseignement" fermer={() => setDit(true)} /> : <Fin d={d} place={place} ch={ch}
           donner={ch?.m.nom === 'pas-encore' && ch.avantPriere && !enPaix() ? () => { setLecture(null); setSalut('prier'); } : null} avant={avant} fermer={fermer} notes={() => setVue('notes')} suite={suiteChemin(ch) || d.suite || apresEns(place, lus, p)}
           prier={d.sujets?.length ? () => { setLecture(null); setPrie(true); } : null} />}>{pages}</LecteurConcentre>}
+      {lecture && rep0 === 'oui' && <CheminSalut source="enseignement" ecoute={suivait.current} fermer={() => { suivait.current = false; noterReponse(d.id, undefined); }}
+        tard={() => { suivait.current = false; noterReponse(d.id, 'tard'); setTimeout(pageReponse, 0); }} prie={noterFin} />}
       {prie && <PrierPlein id={'ens-' + d.id} titre={'Prière : ' + d.titre} sujets={d.sujets} appel="L'enseignement est terminé. Maintenant, prie : un sujet à la fois, sur tout l'écran." fermer={() => setPrie(false)} apresFin={partir} retour="Revenir à l'enseignement" />}
 
       {salut === 'prier' && <PriereSalut id={'direct-' + d.id} fermer={() => setSalut('')} fin={() => setSalut('fait')} />}

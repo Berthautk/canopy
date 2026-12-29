@@ -58,7 +58,7 @@ export function EnseignementEcrit({ id, ecouter, reprendre }) {
   const nb = e.sections.length, noterFin = () => { marquerLu(id); terminer('ens-' + id); };
   const versets = [e.verset_de_base, ...e.sections.flatMap((s) => s.blocs.map((b) => b.verset))];
   const d = {
-    id, x: { type: 'ens', id }, invite: e.fin === 'complet', titre: e.titre, image: e.image, phrase: premierePhrase(e.resume), resume: e.resume, minutes: e.lecture_minutes, nb, mention: mention(e), auteur: nomAuteur(e.auteur), embleme: estDeNous(e.auteur),
+    id, x: { type: 'ens', id }, titre: e.titre, image: e.image, phrase: premierePhrase(e.resume), resume: e.resume, minutes: e.lecture_minutes, nb, mention: mention(e), auteur: nomAuteur(e.auteur), embleme: estDeNous(e.auteur),
     verset: e.verset_de_base, versets, objectifs: e.objectifs, points: e.sections.map((s) => s.titre), decision: e.decision, questions: e.questions, sujets: e.sujets, lu: l.lus.includes(id), noterFin, noterBas: noterFin,
     droits: e.autorisation === 'domaine_public' ? " · Domaine public, traduit de l'anglais" : e.autorisation === 'oui' ? ' · Utilisé avec autorisation' : '',
     partager: () => partager({ titre: e.titre, texte: `${e.titre}\n${e.resume}${e.video ? '\nVidéo : ' + e.video : ''}`, chemin: 'grandir/enseignement/' + id }),
