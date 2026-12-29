@@ -1,6 +1,7 @@
 // Les titres sont imagés (« Le lingot sous la tente ») : le sujet de la leçon se lit dans son identifiant (« chretien-et-argent »).
 // Quand l'identifiant ne contient pas le mot que les gens écrivent, on l'ajoute ici. Ces mots ne s'affichent jamais.
 const MOTS = {
+  'enseignement-premiere-chose-chretien-doit-savoir': 'croix crucifixion mort résurrection salut évangile tombeau calvaire golgotha barabbas agneau',
   'enseignement-foyer-selon-le-coeur-de-dieu': 'mariage couple mari femme époux famille dot divorce',
   'enseignement-chretien-et-copinage': 'fiançailles petit ami petite amie amoureux célibat célibataire couple sexualité',
   'enseignement-chretien-et-polygamie': 'mariage couple deuxième femme deuxième bureau maîtresse infidélité stérilité veuve',

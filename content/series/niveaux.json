@@ -10,6 +10,7 @@
    "enseignements": [
     "enseignement-religieux-ou-chretien",
     "enseignement-nouvelle-naissance",
+    "enseignement-premiere-chose-chretien-doit-savoir",
     "enseignement-sens-de-la-croix",
     "enseignement-doctrines-elementaires",
     "enseignement-renoncer-oeuvres-mortes",
@@ -62,6 +63,7 @@
      "enseignements": [
       "enseignement-religieux-ou-chretien",
       "enseignement-nouvelle-naissance",
+      "enseignement-premiere-chose-chretien-doit-savoir",
       "enseignement-sens-de-la-croix",
       "enseignement-doctrines-elementaires",
       "enseignement-renoncer-oeuvres-mortes",
@@ -207,6 +209,10 @@
       {
        "id": "enseignement-nouvelle-naissance",
        "titre": "Personne n'a vu passer le vent"
+      },
+      {
+       "id": "enseignement-premiere-chose-chretien-doit-savoir",
+       "titre": "La première chose qu'un chrétien doit savoir"
       },
       {
        "id": "enseignement-sens-de-la-croix",
