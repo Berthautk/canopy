@@ -4,7 +4,7 @@ const pre=async()=>(await caches.keys()).filter(n=>/precache/.test(n));
 const principal=async()=>{const h=await fetch('/index.html?x='+Date.now(),{cache:'no-store'}).then(r=>r.text());return h.match(/src="(\/app\/[^"]+)"/)[1]};
 const estPage=r=>/text\/html/.test(r.headers.get('content-type')||'');
 const html=()=>new Response('<!doctype html><p>mauvais',{headers:{'content-type':'text/html; charset=utf-8'}});
-async function donnees(){const o={ls:{...localStorage}};for(const d of await indexedDB.databases()){const db=await new Promise((ok,ko)=>{const q=indexedDB.open(d.name);q.onsuccess=()=>ok(q.result);q.onerror=ko});for(const s of db.objectStoreNames){const st=db.transaction(s).objectStore(s);const [k,v]=await Promise.all(['getAllKeys','getAll'].map(m=>new Promise(ok=>{const q=st[m]();q.onsuccess=()=>ok(q.result)})));o[d.name+'/'+s]=k.map((x,i)=>[x,v[i]])}db.close()}
+async function donnees(){const o={ls:{...localStorage}};for(const d of await indexedDB.databases()){const db=await new Promise((ok,ko)=>{if(d.name==='workbox-expiration')return ok(null);const q=indexedDB.open(d.name);q.onsuccess=()=>ok(q.result);q.onerror=ko});if(!db)continue;for(const s of db.objectStoreNames){const st=db.transaction(s).objectStore(s);const [k,v]=await Promise.all(['getAllKeys','getAll'].map(m=>new Promise(ok=>{const q=st[m]();q.onsuccess=()=>ok(q.result)})));o[d.name+'/'+s]=k.map((x,i)=>[x,v[i]])}db.close()}
  return o}
 const A={
  async etat(){const reg=await navigator.serviceWorker.getRegistration();dit('SW actif',!!reg?.active,'attente',!!reg?.waiting,'installe',!!reg?.installing,'contrôle',!!navigator.serviceWorker.controller);
@@ -13,6 +13,8 @@ const A={
  async temoin(){localStorage.setItem('essai:temoin','mon journal');dit('témoin écrit')},
  async abimerPrincipal(){const p=await principal();for(const n of await pre()){const c=await caches.open(n);for(const q of await c.keys())if(new URL(q.url).pathname===p){await c.put(q,html());dit('abîmé',n,q.url)}}},
  async abimerLecon(){for(const n of await pre()){const c=await caches.open(n);for(const q of await c.keys())if(/contenus\/(adorer|meme-le-vent)/.test(q.url)){await c.put(q,html());dit('abîmé',q.url)}}},
+ async abimeEtAbsent12s(){await A.abimerPrincipal();await poser({absent:await principal(),jusque:Date.now()+12000})},
+ async abimeEtAbsent(){await A.abimerPrincipal();await poser({absent:await principal()})},
  async absent12s(){const p=await principal();for(const n of await pre()){const c=await caches.open(n);for(const q of await c.keys())if(new URL(q.url).pathname===p)await c.delete(q)}await poser({absent:p,jusque:Date.now()+12000})},
  async absentToujours(){const p=await principal();for(const n of await pre()){const c=await caches.open(n);for(const q of await c.keys())if(new URL(q.url).pathname===p)await c.delete(q)}await poser({absent:p})},
  async misAJourCassee(){await A.absentToujours();const avant=(await navigator.serviceWorker.getRegistration()).active.scriptURL;try{const reg=await navigator.serviceWorker.register('/sw.js?essai='+Date.now());const w=reg.installing;if(w)await new Promise(ok=>w.addEventListener('statechange',()=>{dit('installation :',w.state);if(/activated|redundant/.test(w.state))ok()}));dit('actif avant',avant,'après',reg.active.scriptURL)}catch(e){dit('refusée',String(e))}},
