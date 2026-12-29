@@ -109,6 +109,7 @@
 .aller-ref { margin-top: 12px; color: var(--titre); }
 .resultats__tete { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 18px 4px 8px; }
 .resultats__tete h2 { font-size: 1.05rem; }
+.resultats__tete .pastille { flex: none; white-space: nowrap; }
 .resultat { padding: 10px 12px; display: grid; gap: 3px; }
 .resultat__ref { font-family: var(--police-titre); font-weight: 700; color: var(--titre); }
 .resultat__texte { font-size: .92rem; color: var(--texte); line-height: 1.45; }
@@ -348,7 +349,12 @@ button.selecteur { font: inherit; cursor: pointer; }
 .lb-tete--sel { gap: 0; padding-inline: 4px; background: var(--prune); color: var(--blanc); animation: lb-descend .18s ease-out; }
 .lb-tete--sel .lb-tete__b { width: 39px; } .lb-tete--sel .lb-tete__points { width: 32px; }
 .lb-tete__ref { flex: 1; min-width: 0; padding-left: 2px; font: 800 1.04rem/1.3 var(--police-titre); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-@media (max-width: 345px) { .lb-tete--sel .lb-tete__b { width: 34px; } .lb-tete--sel .lb-tete__points { width: 28px; } .lb-tete__ref { font-size: .9rem; } }
+/* Référence longue : sur deux lignes, à côté de la loupe. Écran étroit : la loupe passe dans « Autres actions ». */
+.lb-tete__ref--long { font-size: .86rem; line-height: 1.15; white-space: normal; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.lb-plus .lb-plus__loupe { display: none; }
+@media (max-width: 392px) { .lb-tete--sel .lb-tete__b { width: 34px; } .lb-tete--sel .lb-tete__points { width: 28px; } }
+@media (max-width: 345px) { .lb-tete--sel .lb-tete__loupe { display: none; } .lb-plus .lb-plus__loupe { display: flex; } }
+@media (max-width: 345px) { .lb-tete { gap: 0; } .lb-tete:not(.lb-tete--sel) .lb-tete__b { width: 40px; } .lb-ref { padding: 0 8px; } .lb-tete--sel .lb-tete__b { width: 34px; } .lb-tete--sel .lb-tete__points { width: 28px; } .lb-tete__ref { font-size: .9rem; } }
 @keyframes lb-descend { from { transform: translateY(-100%); } }
 .lb-couleurs { position: absolute; z-index: 10; right: 10px; top: calc(68px + var(--lb-haut)); display: flex; gap: 8px; padding: 8px 10px; border-radius: 30px; background: var(--surface); box-shadow: 0 10px 26px var(--lb-ombre); }
 .lb-couleurs button { width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--contour); display: grid; place-items: center; color: var(--texte-doux); background: none; }

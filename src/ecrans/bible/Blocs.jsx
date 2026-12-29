@@ -1,6 +1,8 @@
 import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
-import { LIVRES } from '../../bible/references.js';
+import { LIVRES, PAR_CODE } from '../../bible/references.js';
+import { useRetourFerme } from '../../composants/PileCartes.jsx';
+import { positionLecture } from '../../donnees/annotations.js';
 
 // Les lots de livres où l'on peut concentrer une recherche (numéros des livres, de 1 à 66).
 const entre = (a, b) => LIVRES.filter((l) => l.n >= a && l.n <= b).map((l) => l.code);
@@ -24,7 +26,9 @@ export const BLOCS = [
 // Couleur du livre, d'après son bloc (comme dans le sélecteur de livres).
 const SPECIFIQUES = ['pentateuque', 'historiques', 'poetiques', 'majeurs', 'mineurs', 'evangiles', 'actes', 'paul', 'generales', 'apocalypse'];
 export const couleurLivre = (n) => (BLOCS.find((b) => SPECIFIQUES.includes(b.id) && b.codes.includes(LIVRES[n - 1].code)) || { couleur: 'var(--livre-autre)' }).couleur;
-export const blocDe = (id) => BLOCS.find((b) => b.id === id) || BLOCS[0];
+// Un seul livre : celui que la personne est en train de lire (« livre:EXO »).
+const unLivre = (code) => (PAR_CODE[code] ? { id: 'livre:' + code, nom: PAR_CODE[code].nom, sous: 'Dans ce livre seulement', codes: [code] } : null);
+export const blocDe = (id) => (String(id).startsWith('livre:') && unLivre(id.slice(6))) || BLOCS.find((b) => b.id === id) || BLOCS[0];
 
 const CLE = 'yeshaya:bible-bloc';
 export const blocChoisi = () => { try { return localStorage.getItem(CLE) || 'tout'; } catch { return 'tout'; } };
@@ -49,6 +53,8 @@ export function PuceBloc({ bloc, onClick }) {
 
 // Page « Sélection d'un lot de livres » : on touche un bloc, la recherche se limite à ces livres.
 export function ChoixBloc({ choisi, choisir, fermer }) {
+  useRetourFerme(fermer);
+  const enCours = unLivre(positionLecture.valeur?.code);
   const tuile = (b) => (
     <button class={'bloc-tuile' + (b.grand ? ' bloc-tuile--titre' : '') + (b.id === choisi ? ' bloc-tuile--on' : '')} style={b.couleur && !b.grand ? { background: b.couleur } : undefined}
       onClick={() => { choisir(b.id); fermer(); }} aria-pressed={b.id === choisi}>
@@ -63,6 +69,9 @@ export function ChoixBloc({ choisi, choisir, fermer }) {
         <h2>Sélection d'un lot de livres</h2>
       </header>
       <div class="bloc-choix__corps">
+        {enCours && <button class={'bloc-tuile bloc-tuile--livre' + (enCours.id === choisi ? ' bloc-tuile--on' : '')} onClick={() => { choisir(enCours.id); fermer(); }} aria-pressed={enCours.id === choisi}>
+          <small>Livre en cours</small><b>{enCours.nom}</b>
+        </button>}
         {tuile(BLOCS[0])}
         {tuile(BLOCS[1])}
         <div class="bloc-grille">{AT.map(tuile)}</div>

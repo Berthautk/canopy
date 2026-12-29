@@ -399,6 +399,8 @@
 .bloc-tuile b { font-size: 1.05rem; }
 .bloc-tuile small { opacity: .9; font-size: .8rem; }
 .bloc-tuile--titre { min-height: 64px; background: transparent; color: var(--titre); font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+.bloc-tuile--livre { background: var(--prune); min-height: 72px; }
+.bloc-partout { margin: 10px 0 4px; }
 .bloc-tuile--on { box-shadow: inset 0 0 0 4px var(--or); }
 .bloc-tuile--titre.bloc-tuile--on { background: var(--creme-2); color: var(--encre); }
 :root[data-theme='sombre'] .bloc-grille { background: var(--surface); }

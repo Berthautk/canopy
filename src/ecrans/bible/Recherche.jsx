@@ -3,7 +3,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { lireReference, ecrireReference, simplifier } from '../../bible/references.js';
 import { chercherMot } from '../../bible/bible.js';
-import { remplacer, aller } from '../../outils/routeur.js';
+import { remplacer, aller, quitterVers } from '../../outils/routeur.js';
 import { THEMES_BIBLE, ENSEIGNEMENTS } from '../../donnees/contenu.js';
 const ENS = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e]));
 import { useBloc, PuceBloc, ChoixBloc } from './Blocs.jsx';
@@ -84,7 +84,7 @@ export function Recherche({ q: qInitial = '' }) {
 
   return (
     <div class="page">
-      <Banniere image="/assets/photos/bible-surligner.webp" titre="Rechercher dans la Bible" sous="Un mot, un thème ou une référence." retour="bible" />
+      <Banniere image="/assets/photos/bible-surligner.webp" titre="Rechercher dans la Bible" sous="Un mot, un thème ou une référence." retour="bible" quitter={() => quitterVers('bible')} />
       <form class="barre-recherche barre-recherche--active" onSubmit={valider} role="search">
         <Icone nom="recherche" taille={20} />
         <input class="barre-recherche__champ" type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} autoFocus={!qInitial}
@@ -120,7 +120,7 @@ export function Recherche({ q: qInitial = '' }) {
         <span class="ligne__icone"><Icone nom="ampoule" /></span>
         <span class="ligne__corps"><span class="ligne__desc" style="display:block">Thème proche</span><span class="ligne__titre">{themeLie.nom}</span></span>
         <Icone nom="chevron" taille={20} /></a>}
-      {encours && <p class="verset__attente" style="margin-top:16px">Recherche dans toute la Bible…</p>}
+      {encours && <p class="verset__attente" style="margin-top:16px">{bloc.id === 'tout' ? 'Recherche dans toute la Bible…' : `Recherche dans : ${bloc.nom}…`}</p>}
       {res?.erreur && <p class="verset__erreur">{res.erreur}</p>}
       {res && !res.erreur && !encours && (
         <>
@@ -130,8 +130,9 @@ export function Recherche({ q: qInitial = '' }) {
           </div>
           {theme && <p class="ligne__desc">Mots recherchés : {theme.mots.join(', ')}…</p>}
           {res.total > res.resultats.length && <p class="ligne__desc">Les {res.resultats.length} {theme ? 'plus proches du thème' : 'premiers'} sont affichés.{theme ? '' : ' Ajoutez un mot pour préciser.'}</p>}
-          {res.racine && <p class="ligne__desc">Aucun verset ne contient ce mot exact : voici les versets avec des mots de la même famille.</p>}
-          {res.total === 0 && <p class="ligne__desc">Aucun verset ne contient ce mot. Essaie un mot proche, ou choisis un thème ci-dessous.</p>}
+          {res.racine && <p class="ligne__desc">{bloc.id === 'tout' ? 'Aucun verset ne contient ce mot exact' : `Aucun verset ne contient ce mot exact dans : ${bloc.nom}`} ; voici les versets avec des mots de la même famille.</p>}
+          {res.total === 0 && <p class="ligne__desc">{bloc.id === 'tout' ? 'Aucun verset ne contient ce mot.' : `Aucun verset ne contient ce mot dans : ${bloc.nom}.`} Essaie un mot proche, ou choisis un thème ci-dessous.</p>}
+          {bloc.id !== 'tout' && (res.total === 0 || res.racine) && <button class="bouton bouton--contour bloc-partout" onClick={() => setBloc('tout')}><Icone nom="bible" taille={20} /> Chercher dans toute la Bible</button>}
           {res.total === 0 && <div class="puces" style="margin-top:8px">{THEMES_BIBLE.map((t) => <button class="puce" onClick={() => remplacer('bible/recherche?q=' + encodeURIComponent(t.nom))}>{t.nom}</button>)}</div>}
           <div class="liste">
             {res.resultats.map((x) => (

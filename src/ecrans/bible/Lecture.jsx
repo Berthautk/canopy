@@ -227,6 +227,8 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
   const versets = livre.current?.texte(ici.code)?.[ici.c - 1] || [];
   const texteSel = sels.map((v) => (sels.length > 1 ? v + ' ' : '') + (versets[v - 1] || '').replace(/\n/g, ' ')).join(' ');
   const plus = (f) => () => { setOuvert(''); f(); };
+  // La loupe : la recherche s'ouvre, et sa flèche ramène à cette page.
+  const chercher = () => { memoriserPosition(ici.code, ici.c, page?.de || null); aller('bible/recherche'); };
   const nb = sels.length;
   if (!PAR_CODE[code]) return <div class="page"><p>Livre inconnu.</p></div>;
   const bas = ecoute ? 'voix' : etape ? 'plan' : '';
@@ -237,12 +239,14 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
         <div class="lb-tete">
           <button class="lb-tete__b" onClick={() => quitterVers('bible')} aria-label="Fermer la Bible"><Icone nom="retour" taille={24} trait={2.2} /></button>
           <button class="lb-ref" onClick={() => setOuvert('choix')} aria-label={`${chapitre}. Choisir un autre passage`}><span class={chapitre.length > 16 ? 'lb-ref__long' : ''}>{chapitre}</span><Icone nom="bas" taille={20} trait={2.4} /></button>
+          <button class="lb-tete__b" onClick={chercher} aria-label="Rechercher dans la Bible"><Icone nom="recherche" taille={24} trait={2.2} /></button>
           <button class="lb-tete__b" onClick={() => setOuvert('aa')} aria-label="Taille du texte, lumière, écoute"><Icone nom="texte" taille={26} trait={2.2} /></button>
         </div>
       ) : (
         <div class="lb-tete lb-tete--sel" role="toolbar" aria-label={'Actions pour ' + refSel}>
           <button class="lb-tete__b" onClick={annuler} aria-label="Annuler"><Icone nom="fermer" taille={23} trait={2.2} /></button>
-          <b class="lb-tete__ref" aria-label={refSel}>{court}</b>
+          <b class={'lb-tete__ref' + (court.length > 8 ? ' lb-tete__ref--long' : '')} aria-label={refSel}>{court}</b>
+          <button class="lb-tete__b lb-tete__loupe" onClick={chercher} aria-label="Rechercher dans la Bible"><Icone nom="recherche" taille={22} trait={2.2} /></button>
           <button class="lb-tete__b" onClick={() => setOuvert(ouvert === 'couleurs' ? '' : 'couleurs')} aria-expanded={ouvert === 'couleurs'} aria-label="Surligner"><Icone nom="surligner" taille={22} trait={2.2} /></button>
           <button class="lb-tete__b" onClick={() => { setOuvert('note'); setNote(notes[clesSel[0]]?.note || ''); }} aria-label="Noter"><Icone nom="note" taille={22} trait={2.2} /></button>
           <button class="lb-tete__b" onClick={async () => { notifier((await copier(`« ${texteSel} » — ${refSel} (${version})`)) ? (nb > 1 ? 'Versets copiés' : 'Verset copié') : 'Copie impossible'); annuler(); }} aria-label="Copier"><Icone nom="copier" taille={21} trait={2.2} /></button>
@@ -261,6 +265,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
           <button role="menuitem" onClick={plus(() => { basculerFavori(clesSel, !favoris); notifier(favoris ? 'Retiré des favoris' : nb > 1 ? nb + ' versets ajoutés aux favoris' : 'Ajouté aux favoris'); annuler(); })}><Icone nom="coeur" taille={21} /> {favoris ? 'Retirer des favoris' : 'Mettre en favori'}</button>
           <button role="menuitem" onClick={plus(() => partagerVerset({ r: { code: ici.code, c: ici.c, v: sels[0] }, texte: texteSel, reference: refSel, version }))}><Icone nom="appareil" taille={21} /> Partager en image</button>
           <button role="menuitem" onClick={plus(() => { const [d, f] = plages[0]; annuler(); aller(`montrer/${ici.code}/${ici.c}/${d}${plages.length === 1 && f > d ? '-' + f : ''}`); })}><Icone nom="agrandir" taille={21} /> Montrer en grand</button>
+          <button class="lb-plus__loupe" role="menuitem" onClick={plus(chercher)}><Icone nom="recherche" taille={21} /> Rechercher dans la Bible</button>
         </div>)}
 
       <div class="lb-livre" ref={boite} role="document" aria-label={'Bible ouverte, ' + chapitre} />
