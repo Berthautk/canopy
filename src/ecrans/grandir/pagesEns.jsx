@@ -8,12 +8,12 @@ import { lireReference, ecrireReference } from '../../bible/references.js';
 export const avecPoint = (t) => (/[.!?…](\s*»)?$/.test(t.trim()) ? t : t.trim() + '.');
 
 // Le premier verset de la page monte en tête. Là où il était, une phrase comme « Voici ce que dit Jésus : », ou un sous-titre seul,
-// garde la référence : on sait toujours de quel verset le texte parle.
+// garde la référence, comme un verset marqué « rappel » dans la leçon : on sait toujours de quel verset le texte parle.
 export function versetDabord(items) {
   const l = items.filter(Boolean), i = l.findIndex((x) => x.ref);
   if (i < 1) return l;
   const v = l[i], avant = l[i - 1], apres = l[i + 1];
-  const rappel = avant.annonce || (avant.sous && (!apres || apres.sous));
+  const rappel = v.garde || avant.annonce || (avant.sous && (!apres || apres.sous));
   return [v, ...l.slice(0, i), ...(rappel ? [{ rappel: v.ref }] : []), ...l.slice(i + 1)];
 }
 
@@ -22,9 +22,9 @@ export function atelier(va) {
   const blocs = [], pages = [];
   const lire = (b) => va(blocs.push(b) - 1);
   const texte = (t) => ({ annonce: /:$/.test(t.trim()), v: () => <p class="section-ens__texte" {...lire({ texte: t })}><TexteRefs texte={t} /></p> });
-  const verset = (ref) => ({ ref, v: () => <div {...lire({ reference: ref })}><CarteCitation reference={ref} dabord /></div> });
+  const verset = (ref, garde) => ({ ref, garde: garde === true, v: () => <div {...lire({ reference: ref })}><CarteCitation reference={ref} dabord /></div> });
   const sous = (t) => ({ sous: t, v: () => <h3 class="ens-page__sous" {...lire({ texte: avecPoint(t) })}>{sansPoint(t)}</h3> });
-  const bloc = (b) => (b.verset ? verset(b.verset) : b.sous_titre ? sous(b.sous_titre) : texte(b.texte));
+  const bloc = (b) => (b.verset ? verset(b.verset, b.rappel) : b.sous_titre ? sous(b.sous_titre) : texte(b.texte));
   const libre = (v) => ({ v: () => v });
   const rappel = (ref) => { const r = lireReference(ref), t = r ? ecrireReference(r) : ref; return <p class="ens-page__rappel" {...lire({ texte: t + '.' })}><a href={r ? '#/' + cheminLire(r) : undefined}>{t}</a></p>; };
 

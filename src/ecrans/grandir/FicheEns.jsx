@@ -178,7 +178,7 @@ export function FicheEns({ d, composer, ecouter, reprendre }) {
         </div>
       </div>
 
-      {lecture && <LecteurConcentre id={d.id} titre={d.titre} blocs={blocs} depart={lecture} nbParties={d.nb} fines fermer={() => setLecture(null)} finir={partir} surFin={noterFin} surBas={d.noterBas} surPartie={d.surPartie}
+      {lecture && <LecteurConcentre id={d.id} titre={d.titre} titreCourt={d.titreCourt} blocs={blocs} depart={lecture} nbParties={d.nb} fines fermer={() => setLecture(null)} finir={partir} surFin={noterFin} surBas={d.noterBas} surPartie={d.surPartie}
         ecranFin={({ avant, fermer }) => invite && (montre.current = true) ? <JaiPrie source="enseignement" fermer={() => setDit(true)} /> : <Fin d={d} place={place} ch={ch}
           donner={ch?.m.nom === 'pas-encore' && ch.avantPriere && !enPaix() ? () => { setLecture(null); setSalut('prier'); } : null} avant={avant} fermer={fermer} notes={() => setVue('notes')} suite={suiteChemin(ch) || d.suite || apresEns(place, lus, p)}
           prier={d.sujets?.length ? () => { setLecture(null); setPrie(true); } : null} />}>{pages}</LecteurConcentre>}

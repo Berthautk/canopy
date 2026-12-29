@@ -10,6 +10,7 @@
    "enseignements": [
     "enseignement-religieux-ou-chretien",
     "enseignement-nouvelle-naissance",
+    "enseignement-premiere-chose-chretien-doit-savoir",
     "enseignement-sens-de-la-croix",
     "enseignement-doctrines-elementaires",
     "enseignement-renoncer-oeuvres-mortes",
@@ -62,6 +63,7 @@
      "enseignements": [
       "enseignement-religieux-ou-chretien",
       "enseignement-nouvelle-naissance",
+      "enseignement-premiere-chose-chretien-doit-savoir",
       "enseignement-sens-de-la-croix",
       "enseignement-doctrines-elementaires",
       "enseignement-renoncer-oeuvres-mortes",
@@ -207,6 +209,10 @@
       {
        "id": "enseignement-nouvelle-naissance",
        "titre": "Personne n'a vu passer le vent"
+      },
+      {
+       "id": "enseignement-premiere-chose-chretien-doit-savoir",
+       "titre": "La première chose qu'un chrétien doit savoir"
       },
       {
        "id": "enseignement-sens-de-la-croix",
@@ -588,10 +594,16 @@
    "enseignements": [
     "disciple-v2-01-connaitre-dieu",
     "disciple-v2-02-jesus-mon-modele",
+    "enseignement-meme-le-vent-lui-obeit",
+    "enseignement-fidele-ami",
     "disciple-v2-04-qui-je-suis-en-christ",
+    "enseignement-mon-identite-en-christ",
+    "enseignement-adorer-en-esprit-et-en-verite",
     "disciple-v2-07-le-pardon",
     "disciple-v2-09-chretien-et-argent",
     "disciple-v2-11-le-discernement",
+    "enseignement-vivre-en-vainqueur",
+    "enseignement-sang-de-l-alliance",
     "disciple-v2-05-le-combat-spirituel",
     "disciple-v2-06-les-armes-de-dieu",
     "classique-murray-enseigne-nous-a-prier",
@@ -656,7 +668,11 @@
      "enseignements": [
       "disciple-v2-01-connaitre-dieu",
       "disciple-v2-02-jesus-mon-modele",
-      "disciple-v2-04-qui-je-suis-en-christ"
+      "enseignement-meme-le-vent-lui-obeit",
+      "enseignement-fidele-ami",
+      "disciple-v2-04-qui-je-suis-en-christ",
+      "enseignement-mon-identite-en-christ",
+      "enseignement-adorer-en-esprit-et-en-verite"
      ]
     },
     {
@@ -672,6 +688,8 @@
      "titre": "Tu tiens dans le combat",
      "description": "Le chrétien a un ennemi. Il a aussi des armes, et Dieu combat avec lui.",
      "enseignements": [
+      "enseignement-vivre-en-vainqueur",
+      "enseignement-sang-de-l-alliance",
       "disciple-v2-05-le-combat-spirituel",
       "disciple-v2-06-les-armes-de-dieu"
      ]

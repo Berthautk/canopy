@@ -1,4 +1,4 @@
-// La bannière de l'accueil, la même sur les quatre accueils : les annonces, les deux messages d'évangélisation, les témoignages, puis le reste.
+// La bannière de l'accueil, la même sur les quatre accueils : les annonces, les messages d'évangélisation, les témoignages, puis le reste.
 // Elle défile doucement, s'arrête dès qu'on la touche, et se tourne avec le doigt. Une vidéo montre son image : rien ne se charge avant qu'on la touche.
 import { useEffect, useState } from 'preact/hooks';
 import { Icone } from '../composants/Icone.jsx';
@@ -10,8 +10,9 @@ import { ENSEIGNEMENTS, ouvrirProgrammes, messageDeLAn } from '../donnees/conten
 import { publications, chargerPublications, urlMedia, miniatureYouTube, GENRES } from '../donnees/publications.js';
 import { leconDeLaSerie } from './Accueil.jsx';
 
-// Les deux messages d'évangélisation, toujours présents (demande du responsable : ne pas les retirer).
+// Les messages d'évangélisation, toujours présents (demande du responsable : ne pas les retirer).
 const MESSAGES = [
+  ['enseignement-premiere-chose-chretien-doit-savoir', "La première chose qu'un chrétien doit savoir", 'Jésus et la croix'],   // demande du responsable, 29 décembre 2026 : sans date de fin
   ['enseignement-nouvelle-naissance', 'Es-tu né de nouveau ?', 'Même Nicodème ne le savait pas'],
   ['enseignement-examine-toi', "Et si c'était cette nuit ?", 'Cinq lampes à vérifier avant minuit'],
 ];
