@@ -20,6 +20,38 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/icons/yeshaya-prune-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/icons/yeshaya-prune-180.png">
+  <script>
+/* Protection contre la page blanche : si le code de l'app n'arrive pas, on retire les copies abîmées, on le redemande au serveur, puis on rouvre.
+   Ne touche jamais au journal, à la progression ni au carnet. Voir aussi public/sw-protection.js. */
+(function(){
+var CLE='yeshaya:reparation',occupe=false;
+var estPage=function(r){return /text\/html/i.test(r.headers.get('content-type')||'')},attendre=function(ms){return new Promise(function(ok){setTimeout(ok,ms)})};
+var noter=function(n){try{n?sessionStorage.setItem(CLE,n):sessionStorage.removeItem(CLE)}catch(e){}},compte=function(){try{return +sessionStorage.getItem(CLE)||0}catch(e){return 9}};
+var bon=function(u){return fetch(u,{cache:'reload'}).then(function(r){return r.ok&&!estPage(r)?r:null}).catch(function(){return null})};
+var tous=function(l){return Promise.all(l.map(bon)).then(function(x){return x.length>0&&x.every(Boolean)})};
+var precaches=async function(){return window.caches?(await caches.keys()).filter(function(n){return /precache/.test(n)}):[]};
+async function nettoyer(){for(var n of await precaches()){var c=await caches.open(n);for(var q of await c.keys()){var u=new URL(q.url);if(!/^\/(app|contenus)\//.test(u.pathname))continue;
+  var r=await c.match(q);if(!r||!estPage(r))continue;await c.delete(q);var neuf=await bon(u.pathname);if(neuf)await c.put(q,neuf)}}}
+function dire(texte,bouton){var s=document.getElementById('splash'),a=document.getElementById('app');if(s)s.remove();if(!a)return;a.innerHTML='<div role="status" style="min-height:100vh;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;color:#fff;font:600 18px/1.45 Figtree,system-ui,sans-serif"><p style="margin:0;max-width:22em"></p></div>';
+  a.querySelector('p').textContent=texte;if(!bouton)return;var b=document.createElement('button');b.textContent='Réessayer';b.style.cssText='border:0;border-radius:18px;padding:15px 30px;background:#FFB52E;color:#23093F;font:800 18px Figtree,system-ui,sans-serif';b.onclick=function(){noter(0);location.reload()};a.firstChild.appendChild(b)}
+async function reparer(){
+  if(occupe||window.__yeshayaPret)return;occupe=true;var n=compte(),echec='Yeshaya n’a pas pu s’ouvrir. Vérifie ta connexion à Internet, puis touche « Réessayer ». Tout ce que tu as écrit est gardé.';
+  if(n>=3)return dire(echec,true);
+  dire('Un instant, Yeshaya se remet en ordre…');
+  try{await nettoyer()}catch(e){}
+  var miens=[].map.call(document.querySelectorAll('script[type=module][src],link[rel=stylesheet][href],link[rel=modulepreload][href]'),function(x){return new URL(x.src||x.href).pathname});
+  for(var t of [0,1500,4000,8000]){await attendre(t);
+    if(await tous(miens)){noter(n+1);return location.reload()}
+    // Le serveur a peut-être déjà une version plus neuve, complète : on la prend.
+    var h=await fetch('/index.html?reparation='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).catch(function(){return ''});
+    var neufs=[...h.matchAll(/(?:src|href)="(\/app\/[^"]+)"/g)].map(function(m){return m[1]});
+    if(neufs.length&&neufs.slice().sort().join()!==miens.slice().sort().join()&&await tous(neufs)){for(var c of await precaches())await caches.delete(c);
+      try{(await navigator.serviceWorker.getRegistration()).update()}catch(e){}noter(n+1);return location.reload()}}
+  dire(echec,true)}
+addEventListener('error',function(e){var x=e.target;if(x&&x.tagName&&(x.tagName==='SCRIPT'&&x.type==='module'||x.tagName==='LINK'&&x.rel==='stylesheet'))reparer()},true);
+addEventListener('load',function(){setTimeout(function(){if(window.__yeshayaPret)noter(0)},15000)});
+})();
+  </script>
   <style>
 @font-face{font-family:Figtree;font-weight:300 900;font-display:block;src:url(./src/polices/figtree-latin-wght-normal.woff2) format('woff2')}
 html,body{margin:0;background:#6D12D1}

@@ -107,7 +107,7 @@ export const pageLecon = ({ attrs, titre, dit, classe = '', corps }) => (
 const debuteEtape = (x) => x?.props && (x.props['data-partie'] || x.props['data-etape']);
 // ecranFin : un écran entier à la place de la dernière page (« Enseignement terminé »). fines : un enseignement, une page par point.
 // Lecture continue (réglage gardé sur le téléphone, éteint au départ) : quand la voix a fini la page, la page tourne et la voix lit la suivante. continu={false} : jamais ici (la prière).
-export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, priere, suivante, surEcran, surFin, motFin, finContenu, ecranFin, fines, continu = true, children }) {
+export function LecteurConcentre({ id, titre, titreCourt, blocs, fermer, finir, libelleFin = "J'ai fini", depart = {}, nbParties, surPartie, surBas, priere, suivante, surEcran, surFin, motFin, finContenu, ecranFin, fines, continu = true, children }) {
   const enContinu = !!useSignal(reglages).lectureContinue && continu;
   const corps = useRef(null), v = useSignal(voix), actif = v.id === id;
   const etapes = [];
@@ -199,7 +199,7 @@ export function LecteurConcentre({ id, titre, blocs, fermer, finir, libelleFin =
       <TetePas compte total={ecranFin ? fin : total} n={n} nom={titre} retour={() => (n ? aller(n - 1) : fermer())} fermer={sortir} etiquette="Fermer la lecture" pages={pages} allerA={aller} />
 
       <div class="lecteur__corps lecteur__corps--pl" ref={corps} data-defile onTouchStart={poser} onTouchEnd={lever}>
-        <p class="pl-nom"><span>{sansPoint(titre)}</span></p>
+        <p class="pl-nom"><span>{sansPoint(titreCourt || titre)}</span></p>
         {etapes.map((l, k) => <div class="pas-ecran" data-ecran={k} hidden={k !== n} key={k}>{l}</div>)}
         <div class="pas-ecran" data-ecran={fin} hidden={n !== fin}>
           <div class="lecteur__fin">
