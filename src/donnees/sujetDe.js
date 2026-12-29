@@ -4,6 +4,7 @@ const MOTS = {
   'enseignement-premiere-chose-chretien-doit-savoir': 'croix crucifixion mort résurrection salut évangile tombeau calvaire golgotha barabbas agneau',
   'enseignement-mon-identite-en-christ': 'identité enfant de Dieu nouvelle créature honte culpabilité condamnation accusateur valeur adoption héritier ambassadeur Mephiboscheth Gédéon',
   'enseignement-fidele-ami': 'fidélité de Dieu amitié trahison trahi abandon solitude seul oublié attente épreuve fournaise Joseph Pierre reniement',
+  'enseignement-vivre-en-vainqueur': 'victoire vainqueur croix tentation péché diable Satan chair monde armure armes combat David Goliath Joseph pensées chute rechute se relever Josaphat louange',
   'enseignement-foyer-selon-le-coeur-de-dieu': 'mariage couple mari femme époux famille dot divorce',
   'enseignement-chretien-et-copinage': 'fiançailles petit ami petite amie amoureux célibat célibataire couple sexualité',
   'enseignement-chretien-et-polygamie': 'mariage couple deuxième femme deuxième bureau maîtresse infidélité stérilité veuve',
