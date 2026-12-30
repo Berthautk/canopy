@@ -2,6 +2,7 @@
 import { CarteCitation, cheminLire } from '../../composants/Verset.jsx';
 import { TexteRefs } from '../../composants/TexteRefs.jsx';
 import { pageLecon } from '../../composants/Lecteur.jsx';
+import { FriseFin, ditFrise } from '../../composants/FriseFin.jsx';
 import { sansPoint } from '../../outils/typographie.js';
 import { lireReference, ecrireReference } from '../../bible/references.js';
 
@@ -24,7 +25,9 @@ export function atelier(va) {
   const texte = (t) => ({ annonce: /:$/.test(t.trim()), v: () => <p class="section-ens__texte" {...lire({ texte: t })}><TexteRefs texte={t} /></p> });
   const verset = (ref, garde) => ({ ref, garde: garde === true, v: () => <div {...lire({ reference: ref })}><CarteCitation reference={ref} dabord /></div> });
   const sous = (t) => ({ sous: t, v: () => <h3 class="ens-page__sous" {...lire({ texte: avecPoint(t) })}>{sansPoint(t)}</h3> });
-  const bloc = (b) => (b.verset ? verset(b.verset, b.rappel) : b.sous_titre ? sous(b.sous_titre) : texte(b.texte));
+  // Le tableau de la fin des temps : la voix dit les étapes, l'écran les dessine.
+  const frise = (ici) => ({ v: () => <FriseFin ici={ici} {...lire({ texte: ditFrise(ici) })} /> });
+  const bloc = (b) => (b.frise ? frise(b.ici) : b.verset ? verset(b.verset, b.rappel) : b.sous_titre ? sous(b.sous_titre) : texte(b.texte));
   const libre = (v) => ({ v: () => v });
   const rappel = (ref) => { const r = lireReference(ref), t = r ? ecrireReference(r) : ref; return <p class="ens-page__rappel" {...lire({ texte: t + '.' })}><a href={r ? '#/' + cheminLire(r) : undefined}>{t}</a></p>; };
 
