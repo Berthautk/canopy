@@ -180,7 +180,16 @@ mark { background: var(--or); color: inherit; border-radius: 3px; padding: 0 1px
 .meditation__priere { background: linear-gradient(135deg, var(--surface), var(--surface-2)); }
 
 /* ===== Écran 18 : plan ===== */
-.plan-choix { display: flex; align-items: center; gap: 12px; padding: 12px; }
+.plan-choix { display: grid; justify-items: start; gap: 8px; padding: 16px; }
+.plan-choix h2, .plan-choix p { margin: 0; } .plan-choix .bouton { width: 100%; min-height: 52px; margin-top: 4px; }
+.plan-choix .pastille { margin: 0; } .mq-ligne.plan2__suite { margin-top: 12px; } .plan2__retard .plan2__grand { margin-top: 12px; }
+.plan2__note { text-align: center; margin: 6px 8px; }
+.plan2__lien { display: block; margin: 10px auto 0; min-height: 44px; }
+.plan2__retard { border: 2px solid var(--or); } .plan2__retard .progression { margin-top: 10px; }
+.plan2__aujourdhui.plan2__aujourdhui--apres { border: 0; } .plan2__aujourdhui h3, .plan2__change h3, .plan2__change h2 { margin: 0 0 4px; font-family: var(--police-titre); color: var(--titre); }
+.plan2__change p { margin: 8px 0; }
+.plan2__aide { display: grid; gap: 8px; margin-top: 8px; } .plan2__aide h4 { margin: 10px 0 0; }
+.plan2__ajour { display: flex; gap: 10px; align-items: center; padding: 14px; margin-top: 12px; } .plan2__ajour svg { flex: none; color: var(--reussite); }
 .plan-tete { margin-top: 12px; display: flex; align-items: center; gap: 12px; padding: 12px; }
 .plan-tete__pct { font-family: var(--police-titre); color: var(--sauge); font-size: 1.1rem; }
 .rattrapage { margin-top: 10px; padding: 12px; display: grid; gap: 10px; background: var(--creme-2); border-color: var(--bord); }

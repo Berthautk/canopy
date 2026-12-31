@@ -2,6 +2,13 @@
  "id": "plans-de-lecture",
  "plans": [
   {
+   "id": "yeshaya",
+   "titre": "Toute la Bible avec Yeshaya",
+   "description": "Chaque jour, un passage court avec son thème, puis des chapitres entiers de l'Ancien et du Nouveau Testament.",
+   "type": "genere",
+   "disponible": true
+  },
+  {
    "id": "classique",
    "titre": "Classique",
    "description": "Toute la Bible dans l'ordre, de la Genèse à l'Apocalypse.",
@@ -20,7 +27,8 @@
    "titre": "Thématique (Yeshaya)",
    "description": "Un passage et un thème par jour, en quatre étapes : fondements de la foi, maturité, sanctification, engagement et mission.",
    "type": "fichier",
-   "disponible": true
+   "disponible": false,
+   "note": "N'est plus proposé : il ne fait pas lire toute la Bible. Les personnes qui le suivent déjà le gardent."
   },
   {
    "id": "chronologique",

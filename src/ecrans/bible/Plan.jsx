@@ -3,24 +3,44 @@ import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { PLANS } from '../../donnees/contenu.js';
-import { plan, commencerPlan, arreterPlan, bilan, basculerLu, rattraper, grouper, programme, JOURS, etapesDuJour, etapesDeCles, etapesPortee, aLireEnAvance, joursManques, etatDuJour, lienLecture } from '../../bible/plans.js';
+import { plan, commencerPlan, changerPlan, apercuChangement, suiviRetard, iso, bilan, basculerLu, rattraper, grouper, programme, JOURS, etapesDuJour, etapesDeCles, etapesPortee, aLireEnAvance, joursManques, etatDuJour, lienLecture } from '../../bible/plans.js';
 import { useSignal } from '../../outils/signal.js';
 
-function Choix() {
+// « Genèse 1 », « Éphésiens 2.1-10 » : le chiffre ne se sépare jamais du livre.
+const ins = (t) => t.replace(/ (?=[\d.,-]+$)/, '\u00a0').replace(/(\d)-(?=\d)/g, '$1\u2060-\u2060');
+const nombre = (n) => n.toLocaleString('fr-FR', { maximumFractionDigits: 0 });
+// Choisir un plan, ou en changer (« p » est alors le plan en cours) : rien de ce qui est lu n'est perdu.
+function Choix({ p, fermer }) {
+  const [id, setId] = useState('');
+  const choisi = p && id && PLANS.find((x) => x.id === id), a = choisi && apercuChangement(p, id);
   return (
     <div class="page">
-      <Banniere image="/assets/photos/bible-vieil-homme.webp" titre="La Bible en un an" sous="Choisis un plan. Tu liras un peu chaque jour, à ton rythme." retour="bible" />
-      <div class="liste">
-        {PLANS.filter((p) => p.disponible).map((p) => (
-          <div class="carte plan-choix">
-            <div class="ligne__corps">
-              <span class="ligne__titre">{p.titre}</span>
-              <span class="ligne__desc" style="display:block">{p.description}</span>
+      <Banniere image="/assets/photos/bible-vieil-homme.webp" titre="La Bible en un an" sous={p ? 'Change de plan sans rien perdre.' : 'Toute la Bible, du premier au dernier chapitre.'} retour="bible" />
+      {choisi ? (
+        <section class="carte plan2__detail plan2__change">
+          <h2>{choisi.titre}</h2>
+          <p>Tout ce que tu as déjà lu reste noté.</p>
+          <p>{a.garde
+            ? <>Tu continues au <b>jour {a.jour}</b>, avec la même date de fin. Tu liras environ {Math.max(1, Math.round(a.parJour))} chapitres par jour.</>
+            : <>Pour que ce ne soit pas trop lourd, l'année repart d'<b>aujourd'hui</b>. Les chapitres déjà lus ne reviennent pas. Tu liras environ {Math.max(1, Math.round(a.parJour))} chapitres par jour.</>}</p>
+          <button class="bouton bouton--or plan2__grand" onClick={async () => { await changerPlan(p, id); fermer(); scrollTo(0, 0); notifier('Ton plan a changé. Tes lectures sont gardées.'); }}>Prendre ce plan</button>
+          <button class="lien plan2__lien" onClick={() => setId('')}>Voir les autres plans</button>
+        </section>
+      ) : (
+        <div class="liste">
+          {PLANS.filter((x) => x.disponible).map((x) => (
+            <div class="carte plan-choix">
+              <span class="pastille pastille--mini plan2__etat--lu">100 % de la Bible</span>
+              <h2 class="ligne__titre">{x.titre}</h2>
+              <p class="ligne__desc">{x.description}</p>
+              {p?.id === x.id ? <p class="plan-fait"><Icone nom="verifie" taille={18} /> C'est ton plan actuel</p>
+                : <button class={x.id === 'yeshaya' ? 'bouton bouton--or' : 'bouton bouton--contour'} onClick={() => (p ? (setId(x.id), scrollTo(0, 0)) : commencerPlan(x.id))}>{p ? 'Choisir' : 'Commencer'}</button>}
             </div>
-            <button class="bouton bouton--plein bouton--petit" onClick={() => commencerPlan(p.id)}>Commencer</button>
-          </div>
-        ))}
-      </div>
+          ))}
+          <p class="ligne__desc plan2__note">1 189 chapitres en 365 jours : 3 ou 4 chapitres par jour, environ un quart d'heure à voix haute.</p>
+          {p && <button class="lien plan2__lien" onClick={fermer}>Garder mon plan actuel</button>}
+        </div>
+      )}
     </div>
   );
 }
@@ -39,7 +59,7 @@ function PassagesDuJour({ p, cles, portee }) {
         return (
           <li class={fait ? 'plan2__passage plan2__passage--fait' : 'plan2__passage'}>
             <button class="plan2__case" aria-pressed={fait} aria-label={fait ? 'Lu : décocher' : 'Marquer comme lu'} onClick={() => basculerLu(p, g.cles, !fait)}>{fait ? <Icone nom="verifie" taille={18} /> : ''}</button>
-            <a class="plan2__texte" href={lienLecture(x, { portee })}><b>{g.libelle}</b>{g.theme && <small>{g.theme}</small>}</a>
+            <a class="plan2__texte" href={lienLecture(x, { portee })}><b>{ins(g.libelle)}</b>{g.theme && <small>{g.theme}</small>}</a>
             <a class="plan2__lire" href={lienLecture(x, { portee })}>{fait ? 'Relire' : 'Lire'}</a>
           </li>
         );
@@ -59,8 +79,8 @@ function JourDuPlan({ p, n }) {
       <section class="carte plan2__detail">
         <span class={'pastille pastille--mini plan2__etat plan2__etat--' + etat}>{etat === 'lu' ? 'Lu' : etat === 'manque' ? 'À rattraper' : etat === 'aujourdhui' ? "Aujourd'hui" : 'À venir'}</span>
         <h2>Jour {n} <small>{NOMS_JOURS[d.getDay()]} {d.getDate()}/{d.getMonth() + 1}</small></h2>
-        {prog.length ? <PassagesDuJour p={p} cles={prog} portee={'jour:' + n} /> : <p class="ligne__desc">Rien de prévu ce jour-là.</p>}
-        {prochaine && <a class="bouton bouton--or plan2__grand" href={lienLecture(prochaine, { portee: 'jour:' + n })}><Icone nom="bible" taille={20} /> {etapes.some((x) => x.lu) ? 'Continuer' : 'Lire ce jour'} : {prochaine.libelle}</a>}
+        {prog.length ? <PassagesDuJour p={p} cles={prog} portee={'jour:' + n} /> : <p class="ligne__desc">{n < b.jour ? 'Ce jour est derrière toi. Ce qui restait à lire est réparti sur les jours suivants.' : 'Rien de prévu ce jour-là.'}</p>}
+        {prochaine && <a class="bouton bouton--or plan2__grand" href={lienLecture(prochaine, { portee: 'jour:' + n })}><Icone nom="bible" taille={20} /> {etapes.some((x) => x.lu) ? 'Continuer' : 'Lire ce jour'} : {ins(prochaine.libelle)}</a>}
         {!prochaine && etapes.length > 0 && <p class="plan-fait"><Icone nom="verifie" taille={18} /> Tout est lu pour ce jour.</p>}
       </section>
       <p class="ligne__desc" style="text-align:center">Jour {b.jour} aujourd'hui · à la fin de chaque lecture, touche « J'ai lu ».</p>
@@ -71,46 +91,64 @@ function JourDuPlan({ p, n }) {
 // Écran 18 : la Bible en un an, simple : ce que je lis aujourd'hui, ce que j'ai manqué, ma semaine d'un coup d'œil.
 export function Plan({ jourVu = '' }) {
   const p = useSignal(plan);
-  const [suite, setSuite] = useState(false), [toutRetard, setToutRetard] = useState(false);
+  const [suite, setSuite] = useState(false), [toutRetard, setToutRetard] = useState(false), [change, setChange] = useState(false);
   if (!p) return <Choix />;
+  if (change) return <Choix p={p} fermer={() => { setChange(false); setSuite(false); }} />;
   if (jourVu) return <JourDuPlan p={p} n={Math.max(1, Math.min(JOURS, +jourVu || 1))} />;
   const b = bilan(p), manques = joursManques(p);
   const nomPlan = PLANS.find((x) => x.id === p.id)?.titre ?? p.id;
   const fin = new Date(); fin.setDate(fin.getDate() + b.joursRestants - 1);
   const etapes = etapesDuJour(p), prochaine = etapes.find((x) => !x.lu);
   const lus = etapes.filter((x) => x.lu).length;
-  const premiersManques = manques.slice(0, 4), restantsManques = manques.slice(4);
+  const unite = p.id === 'thematique' ? 'passage' : 'chapitre';
+  const courts = p.id === 'yeshaya' ? p.lus.filter((k) => k.startsWith('T.')).length : 0;
+  const sr = suiviRetard(p), retard = etapesPortee(p, 'retard').find((x) => !x.lu), chapitres = (n) => `${n} ${unite}${n > 1 ? 's' : ''}`;
+  const parJour = Math.ceil(b.restants.length / b.joursRestants);
   const debutSemaine = Math.max(1, Math.min(b.jour - 3, JOURS - 6));
   const semaine = Array.from({ length: 7 }, (_, i) => debutSemaine + i);
-  const unite = p.id === 'thematique' ? 'passage' : 'chapitre';
 
   return (
     <div class="page plan2">
       <Banniere image="/assets/photos/bible-vieil-homme.webp" titre="La Bible en un an" sous={nomPlan} retour="bible" />
-      <section class="carte plan2__aujourdhui">
-        <p class="plan2__chiffres"><b>Jour {b.jour}</b> sur {JOURS} · {b.lus} {unite}{b.lus > 1 ? 's' : ''} lu{b.lus > 1 ? 's' : ''} sur {b.total}</p>
+      {sr.reste > 0 && (
+        <section class="carte plan2__retard" aria-label="Mon retard">
+          <h3>{sr.faits ? `Encore ${chapitres(sr.reste)} à rattraper` : `${chapitres(sr.reste)} à rattraper`}</h3>
+          {sr.faits > 0 && <><div class="progression progression--fine"><span style={{ width: (sr.faits / sr.total) * 100 + '%' }} /></div>
+            <p class="plan2__chiffres"><b>{sr.faits} sur {sr.total}</b> déjà rattrapé{sr.faits > 1 ? 's' : ''}</p></>}
+          <p class="ligne__desc">{sr.faits ? 'Tu avances bien.' : `Tu as manqué ${manques.length} jour${manques.length > 1 ? 's' : ''}. Ce n'est pas grave.`} Lis à ton rythme : tu peux t'arrêter quand tu veux, Yeshaya retient où tu es.</p>
+          {retard && <a class="bouton bouton--or plan2__grand" href={lienLecture(retard, { portee: 'retard' })}><Icone nom="bible" taille={20} /> {sr.faits ? 'Continuer' : 'Rattraper'} : {ins(retard.libelle)}</a>}
+          {retard && <a class="plan2__ecoute" href={lienLecture(retard, { portee: 'retard', ecoute: true })}><Icone nom="musique" taille={16} /> Écouter plutôt que lire</a>}
+          <button class="lien plan2__lien" aria-expanded={toutRetard} onClick={() => setToutRetard(!toutRetard)}>{toutRetard ? 'Fermer' : "C'est trop pour toi ?"}</button>
+          {toutRetard && <div class="plan2__aide">
+            <button class="mq-ligne" onClick={async () => { await rattraper(p); setToutRetard(false); scrollTo(0, 0); notifier('Ton retard est étalé. Tu es à jour.'); }}><span><b>Étaler mon retard</b><small>Tu es à jour tout de suite. Tu liras environ {chapitres(parJour)} par jour, et tu finiras à la même date.</small></span><Icone nom="chevron" taille={20} /></button>
+            <button class="mq-ligne" onClick={() => { if (confirm(`Noter ${chapitres(sr.reste)} comme lu${sr.reste > 1 ? 's' : ''} ?`)) { basculerLu(p, b.retard, true); setToutRetard(false); scrollTo(0, 0); } }}><span><b>Je les ai déjà lus</b><small>Dans ma Bible papier, par exemple. Yeshaya les note comme lus.</small></span><Icone nom="chevron" taille={20} /></button>
+            <h4>Ou choisis un jour</h4>
+            <ul class="plan2__jours-manques">
+              {manques.map((m) => <li><a href={'#/bible/plan?jour=' + m.jour}><span class="plan2__num">J{m.jour}</span><span class="plan2__lib">{m.libelle}</span><Icone nom="chevron" taille={16} /></a></li>)}
+            </ul>
+          </div>}
+        </section>
+      )}
+      {!sr.reste && p.retardFini === iso(new Date()) && <p class="carte plan2__ajour" role="status"><Icone nom="verifie" taille={22} /> <span><b>Tu as tout rattrapé.</b> Tu es à jour : continue au jour{'\u00a0'}{b.jour}.</span></p>}
+      <section class={'carte plan2__aujourdhui' + (sr.reste ? ' plan2__aujourdhui--apres' : '')}>
+        {sr.reste > 0 && <h3>Ma lecture d'aujourd'hui</h3>}
+        <p class="plan2__chiffres"><b>Jour {b.jour}</b> sur {JOURS} · {nombre(b.lus)} {unite}{b.lus > 1 ? 's' : ''} lu{b.lus > 1 ? 's' : ''} sur {nombre(b.total)}{courts > 0 && ` · ${courts} passage${courts > 1 ? 's' : ''} court${courts > 1 ? 's' : ''} lu${courts > 1 ? 's' : ''}`}</p>
         <div class="progression progression--fine"><span style={{ width: Math.max(b.lus ? 1 : 0, (b.lus / b.total) * 100) + '%' }} /></div>
         {etapes.length === 0 && <p class="ligne__desc">Rien de prévu aujourd'hui : profite-en pour relire un passage.</p>}
         {etapes.length > 0 && <PassagesDuJour p={p} cles={b.aujourdhui} portee="" />}
         {prochaine
           ? <>
-              <a class="bouton bouton--or plan2__grand" href={lienLecture(prochaine)}><Icone nom="bible" taille={20} /> {lus ? 'Continuer' : 'Lire maintenant'} : {prochaine.libelle}</a>
+              <a class={(sr.reste ? 'bouton bouton--contour' : 'bouton bouton--or') + ' plan2__grand'} href={lienLecture(prochaine)}><Icone nom="bible" taille={20} /> {lus ? 'Continuer' : 'Lire maintenant'} : {ins(prochaine.libelle)}</a>
               <a class="plan2__ecoute" href={lienLecture(prochaine, { ecoute: true })}><Icone nom="musique" taille={16} /> Écouter plutôt que lire</a>
             </>
           : etapes.length > 0 && <p class="plan-fait"><Icone nom="verifie" taille={18} /> Lecture du jour terminée. Bravo !</p>}
       </section>
 
-      {manques.length > 0 && (
-        <section class="carte plan2__retard">
-          <h3>À rattraper : {manques.length} jour{manques.length > 1 ? 's' : ''}</h3>
-          <p class="ligne__desc">Voici ce que tu n'as pas encore lu. Ce n'est pas grave : touche un jour pour le lire.</p>
-          <ul class="plan2__jours-manques">
-            {(toutRetard ? manques : premiersManques).map((m) => (
-              <li><a href={'#/bible/plan?jour=' + m.jour}><span class="plan2__num">J{m.jour}</span><span class="plan2__lib">{m.libelle}</span><Icone nom="chevron" taille={16} /></a></li>))}
-          </ul>
-          {restantsManques.length > 0 && !toutRetard && <button class="lien" onClick={() => setToutRetard(true)}>Voir les {restantsManques.length} autres jours</button>}
-          <a class="bouton bouton--contour plan2__grand" href={lienLecture(etapesPortee(p, 'retard')[0] || { code: 'GEN', c: 1 }, { portee: 'retard' })}><Icone nom="bible" taille={20} /> Tout rattraper dans l'ordre</a>
-          <button class="lien" onClick={() => { if (confirm('Étaler le retard ? Les chapitres manqués seront ajoutés petit à petit à tes lectures des jours qui restent. Tu ne verras plus la liste « À rattraper ».')) { rattraper(p); notifier('Retard étalé sur les prochains jours'); } }}>Plutôt étaler ce retard sur les jours qui restent</button>
+      {p.id === 'thematique' && (
+        <section class="carte plan2__detail plan2__change">
+          <h3>Tu veux lire toute la Bible ?</h3>
+          <p>Ton plan actuel donne un passage court par jour. Il ne fait pas lire toute la Bible. Avec « Toute la Bible avec Yeshaya », tu gardes tes {b.lus > 1 ? b.lus + ' passages lus' : 'lectures'} et tu lis aussi les chapitres entiers.</p>
+          <button class="bouton bouton--contour plan2__grand" onClick={() => { setChange(true); scrollTo(0, 0); }}>Voir les plans complets</button>
         </section>
       )}
 
@@ -148,7 +186,7 @@ export function Plan({ jourVu = '' }) {
       <ul class="carte apercu-plan">
         {Array.from({ length: 7 }, (_, i) => b.jour + 1 + i).filter((n) => n <= JOURS).map((n) => <li><a href={'#/bible/plan?jour=' + n}><b>Jour {n}</b> {grouper(programme(p)[n - 1] || []).map((g) => g.libelle).join(', ') || '—'}</a></li>)}
       </ul>
-      <button class="lien" style="margin:10px auto;display:block" onClick={() => { if (confirm('Changer de plan ? Ta progression actuelle sera effacée.')) arreterPlan(); }}>Changer de plan</button>
+      <button class="lien" style="margin:10px auto;display:block" onClick={() => { setChange(true); scrollTo(0, 0); }}>Changer de plan</button>
       </>}
     </div>
   );
@@ -159,16 +197,16 @@ export function CartePlanJour({ style }) {
   const p = useSignal(plan);
   if (!p) return null;
   const b = bilan(p), etapes = etapesDuJour(p), prochaine = etapes.find((x) => !x.lu);
-  const libelle = grouper(b.aujourdhui).map((g) => g.libelle).join(', '), retard = joursManques(p).length;
+  const libelle = grouper(b.aujourdhui).map((g) => g.libelle).join(', '), retard = bilan(p).retard.length, un = p.id === 'thematique' ? 'passage' : 'chapitre';
   return (
-    <a class="carte ligne carte-plan-jour" style={style} href={prochaine ? `#/bible/lire/${prochaine.code}/${prochaine.c}${prochaine.v ? '/' + prochaine.v : ''}?plan=1` : '#/bible/plan'}>
+    <a class="carte ligne carte-plan-jour" style={style} href={prochaine && !retard ? `#/bible/lire/${prochaine.code}/${prochaine.c}${prochaine.v ? '/' + prochaine.v : ''}?plan=1` : '#/bible/plan'}>
       <span class="ligne__icone"><Icone nom={prochaine ? 'bible' : 'verifie'} /></span>
       <span class="ligne__corps"><span class="pastille pastille--or pastille--mini">La Bible en un an · jour {b.jour}</span>
         <span class="ligne__titre" style="display:block">{prochaine ? (etapes.some((x) => x.lu) ? 'Continuer : ' : 'Lire : ') + prochaine.libelle : 'Lecture du jour terminée'}</span>
         {(() => {
           // La ligne du dessous ne répète pas le passage déjà écrit au-dessus.
           const tout = prochaine && libelle === prochaine.libelle ? '' : (libelle || 'Rien de prévu aujourd\'hui');
-          const r = retard > 0 ? `${retard} jour${retard > 1 ? 's' : ''} à rattraper` : '';
+          const r = retard > 0 ? `${retard} ${un}${retard > 1 ? 's' : ''} à rattraper` : '';
           const txt = [tout, r].filter(Boolean).join(' · ');
           return txt && <span class="ligne__desc">{txt}</span>;
         })()}</span>

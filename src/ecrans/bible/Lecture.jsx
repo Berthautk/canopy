@@ -192,14 +192,14 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
 
   /* ---------- le plan de lecture ---------- */
   // Le plan avance quand la personne dit « J'ai lu », ou quand elle a écouté le chapitre en entier. Jamais parce qu'on feuillette.
-  const ici = attente ? { code: attente.code, c: attente.c, de: 1, fin: 0 } : page || { code, c, de: 1, fin: 0 }, cles = (x) => clesDuChapitre(plan.valeur, x.code, x.c, portee);
-  const clesPlan = clesDuChapitre(pl, ici.code, ici.c, portee), dejaLu = clesPlan.length > 0 && clesPlan.every((k) => pl.lus.includes(k));
+  const ici = attente ? { code: attente.code, c: attente.c, de: 1, fin: 0 } : page || { code, c, de: 1, fin: 0 }, cles = (x) => clesDuChapitre(plan.valeur, x.code, x.c, depuisPlan ? portee : null);
+  const clesPlan = clesDuChapitre(pl, ici.code, ici.c, depuisPlan ? portee : null), dejaLu = clesPlan.length > 0 && clesPlan.every((k) => pl.lus.includes(k));
   const etapes = pl && depuisPlan ? etapesPortee(pl, portee) : [], iEtape = etapes.findIndex((x) => x.code === ici.code && x.c === ici.c), etape = etapes[iEtape];
   const apres = (i) => etapes.slice(i + 1).find((x) => !x.lu) || etapes[i + 1], etapeSuivante = iEtape >= 0 ? apres(iEtape) : null;
   const finPassage = !attente && etape && page && (etape.v ? page.fin >= (etape.fin || etape.v) : page.derniere);
   const noterLu = (x) => { const k = cles(x), p = plan.valeur; if (p && k.length && !k.every((y) => p.lus.includes(y))) basculerLu(p, k, true); };
   const lienEtape = (x, ecoute) => `bible/lire/${x.code}/${x.c}${x.v ? '/' + x.v : ''}?plan=1${portee ? '&portee=' + portee : ''}${ecoute ? '&ecouter=1' : ''}`;
-  const finDuPlan = () => { flammeVive(); notifier(portee === 'retard' ? 'Retard rattrapé. Bravo !' : portee ? 'Lecture terminée. Bravo !' : 'Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
+  const finDuPlan = () => { flammeVive(); notifier(portee === 'retard' ? 'Retard rattrapé. Tu es à jour !' : portee ? 'Lecture terminée. Bravo !' : 'Lecture du jour terminée. Bravo !'); retourVers('bible/plan'); };
   const jaiLu = () => { noterLu(ici); if (etapeSuivante) { remplacer(lienEtape(etapeSuivante)); } else finDuPlan(); };
 
   P.current.etape = etape;
@@ -288,7 +288,7 @@ export function Lecture({ code, c, vise, ecouter, depuisPlan, portee = '' }) {
       {bas === 'plan' && <div class="lb-pied">
         {finPassage
           ? <button class="mq-bouton lb-lu" onClick={jaiLu}><Icone nom="verifie" taille={20} trait={2.4} /><span>J'ai lu<small>{etapeSuivante ? 'Suivant : ' + etapeSuivante.libelle : 'Terminer'}</small></span></button>
-          : <p class="lb-plan"><b>{portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture, jour ' + portee.slice(5) : 'Lecture du jour'}</b><span>{etape.theme || `${etapes.filter((x) => x.lu).length} sur ${etapes.length}`}</span><i aria-hidden="true"><u style={{ width: (etapes.filter((x) => x.lu).length / etapes.length) * 100 + '%' }} /></i></p>}
+          : <p class="lb-plan"><b>{portee === 'retard' ? 'Je rattrape mon retard' : portee.startsWith('avance:') ? 'Je lis plus loin' : portee ? 'Plan de lecture, jour ' + portee.slice(5) : 'Lecture du jour'}</b><span>{(portee !== 'retard' && etape.theme) || `${etapes.filter((x) => x.lu).length} sur ${etapes.length}`}</span><i aria-hidden="true"><u style={{ width: (etapes.filter((x) => x.lu).length / etapes.length) * 100 + '%' }} /></i></p>}
       </div>}
 
       {ouvert === 'choix' && <ChoixReference ici={page} avant={avant} fermer={() => setOuvert('')} choisir={ouvrirPassage} />}
