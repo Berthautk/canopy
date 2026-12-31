@@ -262,7 +262,7 @@ button.selecteur { font: inherit; cursor: pointer; }
 .plan2__jour--ici { outline: 3px solid var(--or); }
 .plan2__legende { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 0; }
 .plan2__pt { display: inline-block; width: 12px; height: 12px; border-radius: 4px; margin-left: 6px; }
-.plan2__pt--lu { background: var(--sauge); } .plan2__pt--manque { background: var(--or); } .plan2__pt--avenir { background: var(--orange); }
+.plan2__pt--lu { background: var(--sauge); } .plan2__pt--manque { background: none; color: var(--accent-texte); font-weight: 800; line-height: 12px; text-align: center; } .plan2__pt--manque::before { content: '!'; } .plan2__pt--avenir { background: var(--surface-2); border: 1px solid var(--texte-doux); }
 .plan2__fin { text-align: center; margin: 12px 0 8px; }
 .plan2__retour { display: inline-flex; gap: 4px; align-items: center; margin: 12px 4px 0; color: var(--accent-texte); font-weight: 700; text-decoration: none; }
 
@@ -296,7 +296,7 @@ button.selecteur { font: inherit; cursor: pointer; }
 .lecture__barre { display: none; }
 .plan2__avance h3 { margin: 0 0 4px; font-family: var(--police-titre); color: var(--titre); }
 .plan2__avance-boutons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.plan2__avance-boutons .bouton { flex: 1 1 30%; min-width: 0; text-align: center; white-space: nowrap; padding-left: 8px; padding-right: 8px; }
+.plan2__avance-boutons .bouton { flex: 1 1 auto; min-width: 30%; text-align: center; white-space: nowrap; padding-left: 8px; padding-right: 8px; }
 
 /* Verset surligné : fond pâle, donc texte toujours foncé, même en thème sombre (sinon texte clair sur fond clair). */
 .v--surligne, .v--surligne .v__n { color: var(--sur-orange) !important; }

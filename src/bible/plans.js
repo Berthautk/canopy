@@ -109,6 +109,16 @@ export function changerPlan(p, id) {
   return enregistrer({ ...p, id, debut: a.garde ? p.debut : iso(new Date()), rattrapes: [], retardFini: null, rattrapage: { jour: a.jour, chapitres: a.chapitres } });
 }
 
+// Recommencer au jour 1, aujourd'hui. « garder » : les chapitres déjà lus restent notés et ne reviennent pas ; sinon, tout est à relire.
+// La progression d'avant est mise de côté : on peut la retrouver.
+export function recommencerPlan(p, garder) {
+  const { avant, ...ancien } = p, lus = garder ? p.lus : [];
+  compter('plan', 'commence-' + p.id);
+  return enregistrer({ id: p.id, debut: iso(new Date()), lus, avant: ancien,
+    rattrapage: garder ? { jour: 1, chapitres: base(p.id).flat().filter((k) => !lus.includes(k)) } : null });
+}
+export const retrouverPlan = (p) => enregistrer(p.avant);
+
 export function basculerLu(p, chapitres, lu) {
   const s = new Set(p.lus); chapitres.forEach((k) => (lu ? s.add(k) : s.delete(k)));
   // Ce qui est rattrapé est compté jusqu'à la fin du rattrapage, puis on repart à zéro.

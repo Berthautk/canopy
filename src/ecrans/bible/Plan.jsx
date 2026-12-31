@@ -3,7 +3,7 @@ import { useState } from 'preact/hooks';
 import { Icone } from '../../composants/Icone.jsx';
 import { notifier } from '../../composants/Notification.jsx';
 import { PLANS } from '../../donnees/contenu.js';
-import { plan, commencerPlan, changerPlan, apercuChangement, suiviRetard, iso, bilan, basculerLu, rattraper, grouper, programme, JOURS, etapesDuJour, etapesDeCles, etapesPortee, aLireEnAvance, joursManques, etatDuJour, lienLecture } from '../../bible/plans.js';
+import { plan, commencerPlan, changerPlan, recommencerPlan, retrouverPlan, apercuChangement, jourActuel, suiviRetard, iso, bilan, basculerLu, rattraper, grouper, programme, JOURS, etapesDuJour, etapesDeCles, etapesPortee, aLireEnAvance, joursManques, etatDuJour, lienLecture } from '../../bible/plans.js';
 import { useSignal } from '../../outils/signal.js';
 
 // « Genèse 1 », « Éphésiens 2.1-10 » : le chiffre ne se sépare jamais du livre.
@@ -41,6 +41,26 @@ function Choix({ p, fermer }) {
           {p && <button class="lien plan2__lien" onClick={fermer}>Garder mon plan actuel</button>}
         </div>
       )}
+    </div>
+  );
+}
+
+// Repartir du jour 1 : en gardant ce qui est lu, ou en relisant tout.
+function Recommencer({ p, fermer }) {
+  const lus = p.lus.length, fait = async (garder) => { await recommencerPlan(p, garder); fermer(); scrollTo(0, 0); notifier("C'est reparti : jour 1."); };
+  return (
+    <div class="page">
+      <Banniere image="/assets/photos/bible-vieil-homme.webp" titre="La Bible en un an" sous="Recommencer au jour 1." retour="bible" />
+      <section class="carte plan2__detail plan2__change">
+        <h2>Tu repars d'aujourd'hui</h2>
+        <p>Aujourd'hui devient le jour 1. Tu gardes le même plan, et tu n'as plus de retard.</p>
+        <div class="plan2__aide">
+          <button class="mq-ligne" onClick={() => fait(false)}><span><b>Tout relire depuis le début</b><small>Le plan repart à zéro, comme la première fois.</small></span><Icone nom="chevron" taille={20} /></button>
+          {lus > 0 && <button class="mq-ligne" onClick={() => fait(true)}><span><b>Garder ce que j'ai lu</b><small>Tes lectures restent notées. Tu lis seulement ce qui te manque.</small></span><Icone nom="chevron" taille={20} /></button>}
+        </div>
+        <p class="ligne__desc">Si tu changes d'avis, tu pourras retrouver ta progression d'avant dans « Mon plan en détail ».</p>
+        <button class="lien plan2__lien" onClick={fermer}>Annuler</button>
+      </section>
     </div>
   );
 }
@@ -91,9 +111,10 @@ function JourDuPlan({ p, n }) {
 // Écran 18 : la Bible en un an, simple : ce que je lis aujourd'hui, ce que j'ai manqué, ma semaine d'un coup d'œil.
 export function Plan({ jourVu = '' }) {
   const p = useSignal(plan);
-  const [suite, setSuite] = useState(false), [toutRetard, setToutRetard] = useState(false), [change, setChange] = useState(false);
+  const [suite, setSuite] = useState(false), [toutRetard, setToutRetard] = useState(false), [change, setChange] = useState(false), [zero, setZero] = useState(false);
   if (!p) return <Choix />;
   if (change) return <Choix p={p} fermer={() => { setChange(false); setSuite(false); }} />;
+  if (zero) return <Recommencer p={p} fermer={() => { setZero(false); setSuite(false); }} />;
   if (jourVu) return <JourDuPlan p={p} n={Math.max(1, Math.min(JOURS, +jourVu || 1))} />;
   const b = bilan(p), manques = joursManques(p);
   const nomPlan = PLANS.find((x) => x.id === p.id)?.titre ?? p.id;
@@ -152,7 +173,7 @@ export function Plan({ jourVu = '' }) {
         </section>
       )}
 
-      <button class="mq-ligne plan2__suite" aria-expanded={suite} onClick={() => setSuite(!suite)}><span><b>Mon plan en détail</b><small>Ma semaine, les prochains jours, lire plus loin</small></span><Icone nom="chevron" taille={20} /></button>
+      <button class="mq-ligne plan2__suite" aria-expanded={suite} onClick={() => setSuite(!suite)}><span><b>Mon plan en détail</b><small>Ma semaine, lire plus loin, recommencer, changer de plan</small></span><Icone nom="chevron" taille={20} /></button>
       {suite && <>
       <section class="carte plan2__semaine">
         <h3>Ma semaine</h3>
@@ -186,7 +207,9 @@ export function Plan({ jourVu = '' }) {
       <ul class="carte apercu-plan">
         {Array.from({ length: 7 }, (_, i) => b.jour + 1 + i).filter((n) => n <= JOURS).map((n) => <li><a href={'#/bible/plan?jour=' + n}><b>Jour {n}</b> {grouper(programme(p)[n - 1] || []).map((g) => g.libelle).join(', ') || '—'}</a></li>)}
       </ul>
-      <button class="lien" style="margin:10px auto;display:block" onClick={() => { setChange(true); scrollTo(0, 0); }}>Changer de plan</button>
+      <button class="mq-ligne plan2__suite" onClick={() => { setZero(true); scrollTo(0, 0); }}><span><b>Recommencer au jour 1</b><small>Aujourd'hui devient ton premier jour</small></span><Icone nom="chevron" taille={20} /></button>
+      <button class="mq-ligne plan2__suite" onClick={() => { setChange(true); scrollTo(0, 0); }}><span><b>Changer de plan</b><small>Tes lectures sont gardées</small></span><Icone nom="chevron" taille={20} /></button>
+      {p.avant && <button class="mq-ligne plan2__suite" onClick={async () => { if (!confirm("Retrouver ta progression d'avant ? Elle remplacera celle d'aujourd'hui.")) return; await retrouverPlan(p); setSuite(false); scrollTo(0, 0); notifier("Ta progression d'avant est revenue."); }}><span><b>Retrouver ma progression d'avant</b><small>Jour {jourActuel(p.avant)}, avant de recommencer</small></span><Icone nom="chevron" taille={20} /></button>}
       </>}
     </div>
   );
