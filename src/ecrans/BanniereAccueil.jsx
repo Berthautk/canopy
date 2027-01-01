@@ -39,11 +39,15 @@ export function BanniereAccueil() {
   }, []);
   const par = Object.fromEntries(ENSEIGNEMENTS.map((e) => [e.id, e])), an = messageDeLAn(), e = leconDeLaSerie(par), de = (g) => liste.filter((p) => p.genre === g).slice(0, 5).map(dePublication);
   const ens = (x) => '#/grandir/enseignement/' + x.id;
+  // Le message de l'an ouvre la bannière la première semaine de janvier, puis il reprend sa place.
+  const d = new Date(), tete = d.getMonth() === 0 && d.getDate() <= 7;
+  const carteAn = an && <Carte lien={ens(an)} image={an.image} genre={an.serie} titre={sansPoint(an.titre)} texte="Bonne année !" />;
   const diapos = [
+    tete && carteAn,
     ...de('annonce'),
     ...MESSAGES.map(([id, titre, texte]) => par[id] && <Carte lien={ens(par[id])} image={par[id].image} genre="Message" titre={titre} texte={texte} />),
     ...de('temoignage'),
-    an && <Carte lien={ens(an)} image={an.image} genre={an.serie} titre={sansPoint(an.titre)} texte="Bonne année !" />,
+    !tete && carteAn,
     e && e !== an && !MESSAGES.some(([id]) => id === e.id) && <Carte lien={ens(e)} image={e.image} genre="Enseignement du jour" titre={sansPoint(e.titre)} texte={e.lecture_minutes ? `${e.lecture_minutes} min` : null} />,
   ].filter(Boolean);
   return <Carrousel diapos={diapos} delai={7000} etiquette="Annonces, messages et témoignages" />;
